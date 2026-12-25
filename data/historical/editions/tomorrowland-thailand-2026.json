@@ -1,0 +1,2570 @@
+{
+ "id": "tomorrowland-thailand-2026",
+ "festivalId": "tomorrowland-thailand",
+ "name": "Tomorrowland Thailand 2026",
+ "year": 2026,
+ "timezone": "Asia/Bangkok",
+ "rolloverHour": 8,
+ "completeness": "complete_schedule",
+ "days": [
+  {
+   "day": 1,
+   "date": "2026-12-11",
+   "label": "Friday"
+  },
+  {
+   "day": 2,
+   "date": "2026-12-12",
+   "label": "Saturday"
+  },
+  {
+   "day": 3,
+   "date": "2026-12-13",
+   "label": "Sunday"
+  }
+ ],
+ "stages": [
+  {
+   "id": "tomorrowland-thailand-2026:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "name": "Freedom by Budweiser"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "name": "Crystal Garden by Anker"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:codex",
+   "name": "Codex"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:core",
+   "name": "CORE"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:papillon",
+   "name": "Papillon"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:moose-bar",
+   "name": "Moose Bar"
+  }
+ ],
+ "artists": [
+  {
+   "id": "tomorrowland-thailand-2026:goldfish",
+   "name": "Goldfish",
+   "key": "goldfish",
+   "performers": [
+    "goldfish"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:rave-republic",
+   "name": "Rave Republic",
+   "key": "rave-republic",
+   "performers": [
+    "rave-republic"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:youna",
+   "name": "Youna",
+   "key": "youna",
+   "performers": [
+    "youna"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:henri-pfr",
+   "name": "Henri PFR",
+   "key": "henri-pfr",
+   "performers": [
+    "henri-pfr"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:lilly-palmer",
+   "name": "Lilly Palmer",
+   "key": "lilly-palmer",
+   "performers": [
+    "lilly-palmer"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:kevin-de-vries",
+   "name": "Kevin de Vries",
+   "key": "kevin-de-vries",
+   "performers": [
+    "kevin-de-vries"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:halo",
+   "name": "HALŌ",
+   "key": "halo",
+   "performers": [
+    "halo"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:vini-vici",
+   "name": "Vini Vici",
+   "key": "vini-vici",
+   "performers": [
+    "vini-vici"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:riviere",
+   "name": "Riviere",
+   "key": "riviere",
+   "performers": [
+    "riviere"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:karty",
+   "name": "KARTY",
+   "key": "karty",
+   "performers": [
+    "karty"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:meaghan",
+   "name": "Meaghan",
+   "key": "meaghan",
+   "performers": [
+    "meaghan"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:ian-asher",
+   "name": "Ian Asher",
+   "key": "ian-asher",
+   "performers": [
+    "ian-asher"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:miss-monique",
+   "name": "Miss Monique",
+   "key": "miss-monique",
+   "performers": [
+    "miss-monique"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:sub-zero-project",
+   "name": "Sub Zero Project",
+   "key": "sub-zero-project",
+   "performers": [
+    "sub-zero-project"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:artbat",
+   "name": "Artbat",
+   "key": "artbat",
+   "performers": [
+    "artbat"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
+   "performers": [
+    "dimitri-vegas-and-like-mike"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:nuttrix",
+   "name": "Nuttrix",
+   "key": "nuttrix",
+   "performers": [
+    "nuttrix"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:botcash",
+   "name": "Botcash",
+   "key": "botcash",
+   "performers": [
+    "botcash"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:mattn",
+   "name": "MATTN",
+   "key": "mattn",
+   "performers": [
+    "mattn"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:novah",
+   "name": "Novah",
+   "key": "novah",
+   "performers": [
+    "novah"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
+   "performers": [
+    "r3hab"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
+   "performers": [
+    "lost-frequencies"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:swedish-house-mafia",
+   "name": "Swedish House Mafia",
+   "key": "swedish-house-mafia",
+   "performers": [
+    "swedish-house-mafia"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:mike-bond",
+   "name": "Mike Bond",
+   "key": "mike-bond",
+   "performers": [
+    "mike-bond"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:sm1le",
+   "name": "Sm1le",
+   "key": "sm1le",
+   "performers": [
+    "sm1le"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:kryder",
+   "name": "Kryder",
+   "key": "kryder",
+   "performers": [
+    "kryder"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:raiden",
+   "name": "Raiden",
+   "key": "raiden",
+   "performers": [
+    "raiden"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:honey-gee",
+   "name": "Honey Gee",
+   "key": "honey-gee",
+   "performers": [
+    "honey-gee"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:wukong",
+   "name": "Wukong",
+   "key": "wukong",
+   "performers": [
+    "wukong"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:bassjackers",
+   "name": "Bassjackers",
+   "key": "bassjackers",
+   "performers": [
+    "bassjackers"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:mandy",
+   "name": "MANDY",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:da-tweekaz",
+   "name": "Da Tweekaz",
+   "key": "da-tweekaz",
+   "performers": [
+    "da-tweekaz"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:flosstradamus-b2b-yellow-claw",
+   "name": "Flosstradamus b2b Yellow Claw",
+   "key": "flosstradamus-b2b-yellow-claw",
+   "performers": [
+    "flosstradamus",
+    "yellow-claw"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:row1",
+   "name": "Row1",
+   "key": "row1",
+   "performers": [
+    "row1"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:xy",
+   "name": "XY",
+   "key": "xy",
+   "performers": [
+    "xy"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:meguru",
+   "name": "Meguru",
+   "key": "meguru",
+   "performers": [
+    "meguru"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:nakadia",
+   "name": "Nakadia",
+   "key": "nakadia",
+   "performers": [
+    "nakadia"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:amber-broos-b2b-space-92",
+   "name": "Amber Broos b2b Space 92",
+   "key": "amber-broos-b2b-space-92",
+   "performers": [
+    "amber-broos",
+    "space-92"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:hannah-laing",
+   "name": "Hannah Laing",
+   "key": "hannah-laing",
+   "performers": [
+    "hannah-laing"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:nico-moreno",
+   "name": "Nico Moreno",
+   "key": "nico-moreno",
+   "performers": [
+    "nico-moreno"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:yukio",
+   "name": "Yukio",
+   "key": "yukio",
+   "performers": [
+    "yukio"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:xenia-dia",
+   "name": "Xenia Dia",
+   "key": "xenia-dia",
+   "performers": [
+    "xenia-dia"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:luna-and-lenthe",
+   "name": "Luna & Lenthe",
+   "key": "luna-and-lenthe",
+   "performers": [
+    "luna-and-lenthe"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:henri-bergmann",
+   "name": "Henri Bergmann",
+   "key": "henri-bergmann",
+   "performers": [
+    "henri-bergmann"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:agents-of-time",
+   "name": "Agents Of Time",
+   "key": "agents-of-time",
+   "performers": [
+    "agents-of-time"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:kevin-de-vries-b2b-morten",
+   "name": "Kevin de Vries b2b MORTEN",
+   "key": "kevin-de-vries-b2b-morten",
+   "performers": [
+    "kevin-de-vries",
+    "morten"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:artbat-b2b-r3hab",
+   "name": "Artbat b2b R3hab",
+   "key": "artbat-b2b-r3hab",
+   "performers": [
+    "artbat",
+    "r3hab"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:jonnie-b",
+   "name": "Jonnie B",
+   "key": "jonnie-b",
+   "performers": [
+    "jonnie-b"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:lonskii",
+   "name": "Lonskii",
+   "key": "lonskii",
+   "performers": [
+    "lonskii"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:amy-wiles",
+   "name": "Amy Wiles",
+   "key": "amy-wiles",
+   "performers": [
+    "amy-wiles"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:marsh",
+   "name": "Marsh",
+   "key": "marsh",
+   "performers": [
+    "marsh"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:eli-and-fur-b2b-yotto",
+   "name": "Eli & Fur b2b Yotto",
+   "key": "eli-and-fur-b2b-yotto",
+   "performers": [
+    "eli-and-fur",
+    "yotto"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:cosmic-gate",
+   "name": "Cosmic Gate",
+   "key": "cosmic-gate",
+   "performers": [
+    "cosmic-gate"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:ferry-corsten-b2b-marsh",
+   "name": "Ferry Corsten b2b Marsh",
+   "key": "ferry-corsten-b2b-marsh",
+   "performers": [
+    "ferry-corsten",
+    "marsh"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:ferry-corsten",
+   "name": "Ferry Corsten",
+   "key": "ferry-corsten",
+   "performers": [
+    "ferry-corsten"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:puffer-p",
+   "name": "Puffer P",
+   "key": "puffer-p",
+   "performers": [
+    "puffer-p"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:tripical-note",
+   "name": "Tripical Note",
+   "key": "tripical-note",
+   "performers": [
+    "tripical-note"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:firaga",
+   "name": "Firaga",
+   "key": "firaga",
+   "performers": [
+    "firaga"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:ghost-rider",
+   "name": "Ghost Rider",
+   "key": "ghost-rider",
+   "performers": [
+    "ghost-rider"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:somnia",
+   "name": "Somnia",
+   "key": "somnia",
+   "performers": [
+    "somnia"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:blazy",
+   "name": "Blazy",
+   "key": "blazy",
+   "performers": [
+    "blazy"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:blastoyz-b2b-whiteno1se",
+   "name": "Blastoyz b2b WHITENO1SE",
+   "key": "blastoyz-b2b-whiteno1se",
+   "performers": [
+    "blastoyz",
+    "whiteno1se"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:vegas",
+   "name": "Vegas",
+   "key": "vegas",
+   "performers": [
+    "vegas"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:mad-maxx-b2b-stryker",
+   "name": "Mad Maxx b2b Stryker",
+   "key": "mad-maxx-b2b-stryker",
+   "performers": [
+    "mad-maxx",
+    "stryker"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:infected-mushroom",
+   "name": "Infected Mushroom",
+   "key": "infected-mushroom",
+   "performers": [
+    "infected-mushroom"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:lora-matia",
+   "name": "Lora Matia",
+   "key": "lora-matia",
+   "performers": [
+    "lora-matia"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:angemi",
+   "name": "Angemi",
+   "key": "angemi",
+   "performers": [
+    "angemi"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:tiger-drama",
+   "name": "Tiger Drama",
+   "key": "tiger-drama",
+   "performers": [
+    "tiger-drama"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:whisnu-santika",
+   "name": "Whisnu Santika",
+   "key": "whisnu-santika",
+   "performers": [
+    "whisnu-santika"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:matisse-and-sadko",
+   "name": "Matisse & Sadko",
+   "key": "matisse-and-sadko",
+   "performers": [
+    "matisse-and-sadko"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:lucas-and-steve",
+   "name": "Lucas & Steve",
+   "key": "lucas-and-steve",
+   "performers": [
+    "lucas-and-steve"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
+   "performers": [
+    "laidback-luke"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:quintino",
+   "name": "Quintino",
+   "key": "quintino",
+   "performers": [
+    "quintino"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:brennan-heart",
+   "name": "Brennan Heart",
+   "key": "brennan-heart",
+   "performers": [
+    "brennan-heart"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dadoo",
+   "name": "DaDoo",
+   "key": "dadoo",
+   "performers": [
+    "dadoo"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dj-licious",
+   "name": "DJ Licious",
+   "key": "dj-licious",
+   "performers": [
+    "dj-licious"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:camila-jun",
+   "name": "Camila Jun",
+   "key": "camila-jun",
+   "performers": [
+    "camila-jun"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:elfigo",
+   "name": "Elfigo",
+   "key": "elfigo",
+   "performers": [
+    "elfigo"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:linska",
+   "name": "Linska",
+   "key": "linska",
+   "performers": [
+    "linska"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:solardo",
+   "name": "Solardo",
+   "key": "solardo",
+   "performers": [
+    "solardo"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:camelphat",
+   "name": "Camelphat",
+   "key": "camelphat",
+   "performers": [
+    "camelphat"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:petra",
+   "name": "PETRA",
+   "key": "petra",
+   "performers": [
+    "petra"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:romeo-blanco",
+   "name": "Romeo Blanco",
+   "key": "romeo-blanco",
+   "performers": [
+    "romeo-blanco"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:manuals",
+   "name": "Manuals",
+   "key": "manuals",
+   "performers": [
+    "manuals"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:nome",
+   "name": "NOME.",
+   "key": "nome",
+   "performers": [
+    "nome"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dj-sally",
+   "name": "DJ Sally",
+   "key": "dj-sally",
+   "performers": [
+    "dj-sally"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:22-bullets",
+   "name": "22 Bullets",
+   "key": "22-bullets",
+   "performers": [
+    "22-bullets"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dubvision",
+   "name": "Dubvision",
+   "key": "dubvision",
+   "performers": [
+    "dubvision"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:yves-v",
+   "name": "Yves V",
+   "key": "yves-v",
+   "performers": [
+    "yves-v"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:third-party",
+   "name": "Third Party",
+   "key": "third-party",
+   "performers": [
+    "third-party"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
+   "performers": [
+    "dvbbs"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:j-nana",
+   "name": "J-Nana",
+   "key": "j-nana",
+   "performers": [
+    "j-nana"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:maysaa",
+   "name": "Maysaa",
+   "key": "maysaa",
+   "performers": [
+    "maysaa"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:pixzy",
+   "name": "Pixzy",
+   "key": "pixzy",
+   "performers": [
+    "pixzy"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:merow",
+   "name": "Merow",
+   "key": "merow",
+   "performers": [
+    "merow"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:rayray",
+   "name": "Rayray",
+   "key": "rayray",
+   "performers": [
+    "rayray"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:sabai",
+   "name": "Sabai",
+   "key": "sabai",
+   "performers": [
+    "sabai"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:andromedik",
+   "name": "Andromedik",
+   "key": "andromedik",
+   "performers": [
+    "andromedik"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:apashe",
+   "name": "APASHE",
+   "key": "apashe",
+   "performers": [
+    "apashe"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:netsky",
+   "name": "Netsky",
+   "key": "netsky",
+   "performers": [
+    "netsky"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:claudine",
+   "name": "CLAUDINE",
+   "key": "claudine",
+   "performers": [
+    "claudine"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:hyalyte",
+   "name": "Hyalyte",
+   "key": "hyalyte",
+   "performers": [
+    "hyalyte"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:saint-ludo",
+   "name": "Saint Ludo",
+   "key": "saint-ludo",
+   "performers": [
+    "saint-ludo"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:oppidan",
+   "name": "Oppidan",
+   "key": "oppidan",
+   "performers": [
+    "oppidan"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:pegassi",
+   "name": "Pegassi",
+   "key": "pegassi",
+   "performers": [
+    "pegassi"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:x-club",
+   "name": "X CLUB.",
+   "key": "x-club",
+   "performers": [
+    "x-club"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:funk-tribu",
+   "name": "Funk Tribu",
+   "key": "funk-tribu",
+   "performers": [
+    "funk-tribu"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:an-ka",
+   "name": "An!ka",
+   "key": "an-ka",
+   "performers": [
+    "an-ka"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:meltmode",
+   "name": "Meltmode",
+   "key": "meltmode",
+   "performers": [
+    "meltmode"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:bibi-seck",
+   "name": "Bibi Seck",
+   "key": "bibi-seck",
+   "performers": [
+    "bibi-seck"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:luuk-van-dijk",
+   "name": "Luuk van Dijk",
+   "key": "luuk-van-dijk",
+   "performers": [
+    "luuk-van-dijk"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dj-boring-b2b-luuk-van-dijk",
+   "name": "DJ Boring b2b Luuk van Dijk",
+   "key": "dj-boring-b2b-luuk-van-dijk",
+   "performers": [
+    "dj-boring",
+    "luuk-van-dijk"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dj-boring",
+   "name": "DJ Boring",
+   "key": "dj-boring",
+   "performers": [
+    "dj-boring"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
+   "performers": [
+    "mind-against"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dennis-gold",
+   "name": "Dennis Gold",
+   "key": "dennis-gold",
+   "performers": [
+    "dennis-gold"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:capoon",
+   "name": "Capoon",
+   "key": "capoon",
+   "performers": [
+    "capoon"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dino-lenny",
+   "name": "Dino Lenny",
+   "key": "dino-lenny",
+   "performers": [
+    "dino-lenny"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:maxi-meraki",
+   "name": "Maxi Meraki",
+   "key": "maxi-meraki",
+   "performers": [
+    "maxi-meraki"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:ameme-b2b-honeyluv",
+   "name": "AMÉMÉ b2b Honeyluv",
+   "key": "ameme-b2b-honeyluv",
+   "performers": [
+    "ameme",
+    "honeyluv"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:joris-voorn-b2b-krystal-klear",
+   "name": "Joris Voorn b2b Krystal Klear",
+   "key": "joris-voorn-b2b-krystal-klear",
+   "performers": [
+    "joris-voorn",
+    "krystal-klear"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:jijie",
+   "name": "Jijie",
+   "key": "jijie",
+   "performers": [
+    "jijie"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:vicky-kroon",
+   "name": "Vicky Kroon",
+   "key": "vicky-kroon",
+   "performers": [
+    "vicky-kroon"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:makasi",
+   "name": "Makasi",
+   "key": "makasi",
+   "performers": [
+    "makasi"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:palmera",
+   "name": "Palmera",
+   "key": "palmera",
+   "performers": [
+    "palmera"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:lennert-wolfs",
+   "name": "Lennert Wolfs",
+   "key": "lennert-wolfs",
+   "performers": [
+    "lennert-wolfs"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:ta-rek",
+   "name": "TA:REK",
+   "key": "ta-rek",
+   "performers": [
+    "ta-rek"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:arten",
+   "name": "Arten",
+   "key": "arten",
+   "performers": [
+    "arten"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:semsei",
+   "name": "Semsei",
+   "key": "semsei",
+   "performers": [
+    "semsei"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:rebeca-ark",
+   "name": "Rebeca Ark",
+   "key": "rebeca-ark",
+   "performers": [
+    "rebeca-ark"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:carly-wilford",
+   "name": "Carly Wilford",
+   "key": "carly-wilford",
+   "performers": [
+    "carly-wilford"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:coco-bevan",
+   "name": "Coco Bevan",
+   "key": "coco-bevan",
+   "performers": [
+    "coco-bevan"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:joulie",
+   "name": "JOULIE",
+   "key": "joulie",
+   "performers": [
+    "joulie"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:neon",
+   "name": "Neon",
+   "key": "neon",
+   "performers": [
+    "neon"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:onfaya",
+   "name": "Onfaya",
+   "key": "onfaya",
+   "performers": [
+    "onfaya"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:adamk",
+   "name": "AdamK",
+   "key": "adamk",
+   "performers": [
+    "adamk"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:jowaves",
+   "name": "JoWaves",
+   "key": "jowaves",
+   "performers": [
+    "jowaves"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:jelle-dk",
+   "name": "Jelle DK",
+   "key": "jelle-dk",
+   "performers": [
+    "jelle-dk"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:jan-v",
+   "name": "Jan V",
+   "key": "jan-v",
+   "performers": [
+    "jan-v"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026:jerrooo",
+   "name": "Jerrooo",
+   "key": "jerrooo",
+   "performers": [
+    "jerrooo"
+   ]
+  }
+ ],
+ "sets": [
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1300:goldfish",
+   "artistId": "tomorrowland-thailand-2026:goldfish",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "13:00",
+   "end": "14:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1425:rave-republic",
+   "artistId": "tomorrowland-thailand-2026:rave-republic",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "14:25",
+   "end": "15:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1525:youna",
+   "artistId": "tomorrowland-thailand-2026:youna",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1630:henri-pfr",
+   "artistId": "tomorrowland-thailand-2026:henri-pfr",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1735:lilly-palmer",
+   "artistId": "tomorrowland-thailand-2026:lilly-palmer",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1835:john-newman",
+   "artistId": "tomorrowland-thailand-2026:john-newman",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:1940:kevin-de-vries",
+   "artistId": "tomorrowland-thailand-2026:kevin-de-vries",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:2040:halo",
+   "artistId": "tomorrowland-thailand-2026:halo",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:2145:vini-vici",
+   "artistId": "tomorrowland-thailand-2026:vini-vici",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:2250:alan-walker",
+   "artistId": "tomorrowland-thailand-2026:alan-walker",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:mainstage:2350:martin-garrix",
+   "artistId": "tomorrowland-thailand-2026:martin-garrix",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1300:riviere",
+   "artistId": "tomorrowland-thailand-2026:riviere",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "13:00",
+   "end": "14:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1425:karty",
+   "artistId": "tomorrowland-thailand-2026:karty",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "14:25",
+   "end": "15:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1525:meaghan",
+   "artistId": "tomorrowland-thailand-2026:meaghan",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1630:ian-asher",
+   "artistId": "tomorrowland-thailand-2026:ian-asher",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1735:miss-monique",
+   "artistId": "tomorrowland-thailand-2026:miss-monique",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1835:nervo",
+   "artistId": "tomorrowland-thailand-2026:nervo",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:1940:sub-zero-project",
+   "artistId": "tomorrowland-thailand-2026:sub-zero-project",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:2040:artbat",
+   "artistId": "tomorrowland-thailand-2026:artbat",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:2145:afrojack",
+   "artistId": "tomorrowland-thailand-2026:afrojack",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:2250:dimitri-vegas-and-like-mike",
+   "artistId": "tomorrowland-thailand-2026:dimitri-vegas-and-like-mike",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:mainstage:2350:steve-aoki",
+   "artistId": "tomorrowland-thailand-2026:steve-aoki",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "23:50",
+   "end": "00:50"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1300:nuttrix",
+   "artistId": "tomorrowland-thailand-2026:nuttrix",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "13:00",
+   "end": "14:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1425:halo",
+   "artistId": "tomorrowland-thailand-2026:halo",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "14:25",
+   "end": "15:25",
+   "billing": "Halo"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1525:botcash",
+   "artistId": "tomorrowland-thailand-2026:botcash",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1630:mattn",
+   "artistId": "tomorrowland-thailand-2026:mattn",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1735:kolsch",
+   "artistId": "tomorrowland-thailand-2026:kolsch",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "17:35",
+   "end": "18:35"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1835:novah",
+   "artistId": "tomorrowland-thailand-2026:novah",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "18:35",
+   "end": "19:35"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:1940:r3hab",
+   "artistId": "tomorrowland-thailand-2026:r3hab",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "19:40",
+   "end": "20:40"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:2040:alok",
+   "artistId": "tomorrowland-thailand-2026:alok",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "20:40",
+   "end": "21:40"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:2145:lost-frequencies",
+   "artistId": "tomorrowland-thailand-2026:lost-frequencies",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:mainstage:2250:swedish-house-mafia",
+   "artistId": "tomorrowland-thailand-2026:swedish-house-mafia",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:mainstage",
+   "start": "22:50",
+   "end": "23:50"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:1300:mike-bond",
+   "artistId": "tomorrowland-thailand-2026:mike-bond",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:1430:sm1le",
+   "artistId": "tomorrowland-thailand-2026:sm1le",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:1600:kryder",
+   "artistId": "tomorrowland-thailand-2026:kryder",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:1730:raiden",
+   "artistId": "tomorrowland-thailand-2026:raiden",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:1900:honey-gee",
+   "artistId": "tomorrowland-thailand-2026:honey-gee",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:2000:wukong",
+   "artistId": "tomorrowland-thailand-2026:wukong",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:2100:bassjackers",
+   "artistId": "tomorrowland-thailand-2026:bassjackers",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:2200:mandy",
+   "artistId": "tomorrowland-thailand-2026:mandy",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:2300:da-tweekaz",
+   "artistId": "tomorrowland-thailand-2026:da-tweekaz",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:freedom-by-budweiser:0000:flosstradamus-b2b-yellow-claw",
+   "artistId": "tomorrowland-thailand-2026:flosstradamus-b2b-yellow-claw",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:1300:row1",
+   "artistId": "tomorrowland-thailand-2026:row1",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:1430:xy",
+   "artistId": "tomorrowland-thailand-2026:xy",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:1600:meguru",
+   "artistId": "tomorrowland-thailand-2026:meguru",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:1800:nakadia",
+   "artistId": "tomorrowland-thailand-2026:nakadia",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:1930:amber-broos-b2b-space-92",
+   "artistId": "tomorrowland-thailand-2026:amber-broos-b2b-space-92",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:2100:hannah-laing",
+   "artistId": "tomorrowland-thailand-2026:hannah-laing",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:freedom-by-budweiser:2230:nico-moreno",
+   "artistId": "tomorrowland-thailand-2026:nico-moreno",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:1300:yukio",
+   "artistId": "tomorrowland-thailand-2026:yukio",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:1500:xenia-dia",
+   "artistId": "tomorrowland-thailand-2026:xenia-dia",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:1630:luna-and-lenthe",
+   "artistId": "tomorrowland-thailand-2026:luna-and-lenthe",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:1800:henri-bergmann",
+   "artistId": "tomorrowland-thailand-2026:henri-bergmann",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:1930:agents-of-time",
+   "artistId": "tomorrowland-thailand-2026:agents-of-time",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:2100:kevin-de-vries-b2b-morten",
+   "artistId": "tomorrowland-thailand-2026:kevin-de-vries-b2b-morten",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:freedom-by-budweiser:2230:artbat-b2b-r3hab",
+   "artistId": "tomorrowland-thailand-2026:artbat-b2b-r3hab",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:freedom-by-budweiser",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:1300:jonnie-b",
+   "artistId": "tomorrowland-thailand-2026:jonnie-b",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:1500:lonskii",
+   "artistId": "tomorrowland-thailand-2026:lonskii",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:1630:amy-wiles",
+   "artistId": "tomorrowland-thailand-2026:amy-wiles",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:1800:marsh",
+   "artistId": "tomorrowland-thailand-2026:marsh",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:1930:eli-and-fur-b2b-yotto",
+   "artistId": "tomorrowland-thailand-2026:eli-and-fur-b2b-yotto",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:2100:cosmic-gate",
+   "artistId": "tomorrowland-thailand-2026:cosmic-gate",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:2200:aly-and-fila",
+   "artistId": "tomorrowland-thailand-2026:aly-and-fila",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:2330:ferry-corsten-b2b-marsh",
+   "artistId": "tomorrowland-thailand-2026:ferry-corsten-b2b-marsh",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "23:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:crystal-garden-by-anker:0000:ferry-corsten",
+   "artistId": "tomorrowland-thailand-2026:ferry-corsten",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:1300:puffer-p",
+   "artistId": "tomorrowland-thailand-2026:puffer-p",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:1430:tripical-note",
+   "artistId": "tomorrowland-thailand-2026:tripical-note",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:1600:firaga",
+   "artistId": "tomorrowland-thailand-2026:firaga",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:1730:ghost-rider",
+   "artistId": "tomorrowland-thailand-2026:ghost-rider",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:1900:somnia",
+   "artistId": "tomorrowland-thailand-2026:somnia",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:2000:blazy",
+   "artistId": "tomorrowland-thailand-2026:blazy",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:2100:blastoyz-b2b-whiteno1se",
+   "artistId": "tomorrowland-thailand-2026:blastoyz-b2b-whiteno1se",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:2200:vegas",
+   "artistId": "tomorrowland-thailand-2026:vegas",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:2300:mad-maxx-b2b-stryker",
+   "artistId": "tomorrowland-thailand-2026:mad-maxx-b2b-stryker",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:crystal-garden-by-anker:0000:infected-mushroom",
+   "artistId": "tomorrowland-thailand-2026:infected-mushroom",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:1300:lora-matia",
+   "artistId": "tomorrowland-thailand-2026:lora-matia",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:1430:angemi",
+   "artistId": "tomorrowland-thailand-2026:angemi",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:1600:tiger-drama",
+   "artistId": "tomorrowland-thailand-2026:tiger-drama",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:1730:whisnu-santika",
+   "artistId": "tomorrowland-thailand-2026:whisnu-santika",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:1830:matisse-and-sadko",
+   "artistId": "tomorrowland-thailand-2026:matisse-and-sadko",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:1930:lucas-and-steve",
+   "artistId": "tomorrowland-thailand-2026:lucas-and-steve",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:2030:laidback-luke",
+   "artistId": "tomorrowland-thailand-2026:laidback-luke",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:2200:quintino",
+   "artistId": "tomorrowland-thailand-2026:quintino",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:crystal-garden-by-anker:2300:brennan-heart",
+   "artistId": "tomorrowland-thailand-2026:brennan-heart",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:crystal-garden-by-anker",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:1300:dadoo",
+   "artistId": "tomorrowland-thailand-2026:dadoo",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:1500:dj-licious",
+   "artistId": "tomorrowland-thailand-2026:dj-licious",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:1630:camila-jun",
+   "artistId": "tomorrowland-thailand-2026:camila-jun",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:1800:elfigo",
+   "artistId": "tomorrowland-thailand-2026:elfigo",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:1930:linska",
+   "artistId": "tomorrowland-thailand-2026:linska",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:2100:solardo",
+   "artistId": "tomorrowland-thailand-2026:solardo",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:codex:2230:camelphat",
+   "artistId": "tomorrowland-thailand-2026:camelphat",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:1300:petra",
+   "artistId": "tomorrowland-thailand-2026:petra",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:1430:romeo-blanco",
+   "artistId": "tomorrowland-thailand-2026:romeo-blanco",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:1600:manuals",
+   "artistId": "tomorrowland-thailand-2026:manuals",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:1730:nome",
+   "artistId": "tomorrowland-thailand-2026:nome",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:1900:dj-sally",
+   "artistId": "tomorrowland-thailand-2026:dj-sally",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:2000:22-bullets",
+   "artistId": "tomorrowland-thailand-2026:22-bullets",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:2100:dubvision",
+   "artistId": "tomorrowland-thailand-2026:dubvision",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:2200:yves-v",
+   "artistId": "tomorrowland-thailand-2026:yves-v",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:2300:third-party",
+   "artistId": "tomorrowland-thailand-2026:third-party",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:codex:0000:dvbbs",
+   "artistId": "tomorrowland-thailand-2026:dvbbs",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:1300:j-nana",
+   "artistId": "tomorrowland-thailand-2026:j-nana",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:1430:maysaa",
+   "artistId": "tomorrowland-thailand-2026:maysaa",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:1600:pixzy",
+   "artistId": "tomorrowland-thailand-2026:pixzy",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:1700:merow",
+   "artistId": "tomorrowland-thailand-2026:merow",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:1800:rayray",
+   "artistId": "tomorrowland-thailand-2026:rayray",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:1900:sabai",
+   "artistId": "tomorrowland-thailand-2026:sabai",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:2000:andromedik",
+   "artistId": "tomorrowland-thailand-2026:andromedik",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:2100:apashe",
+   "artistId": "tomorrowland-thailand-2026:apashe",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:2200:netsky",
+   "artistId": "tomorrowland-thailand-2026:netsky",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:codex:2300:yellow-claw",
+   "artistId": "tomorrowland-thailand-2026:yellow-claw",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:codex",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:1300:claudine",
+   "artistId": "tomorrowland-thailand-2026:claudine",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "13:00",
+   "end": "14:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:1430:hyalyte",
+   "artistId": "tomorrowland-thailand-2026:hyalyte",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:1600:saint-ludo",
+   "artistId": "tomorrowland-thailand-2026:saint-ludo",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:1730:oppidan",
+   "artistId": "tomorrowland-thailand-2026:oppidan",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:1900:pegassi",
+   "artistId": "tomorrowland-thailand-2026:pegassi",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:2100:x-club",
+   "artistId": "tomorrowland-thailand-2026:x-club",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:core:2300:funk-tribu",
+   "artistId": "tomorrowland-thailand-2026:funk-tribu",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:1300:an-ka",
+   "artistId": "tomorrowland-thailand-2026:an-ka",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:1500:meltmode",
+   "artistId": "tomorrowland-thailand-2026:meltmode",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:1700:bibi-seck",
+   "artistId": "tomorrowland-thailand-2026:bibi-seck",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:1900:luuk-van-dijk",
+   "artistId": "tomorrowland-thailand-2026:luuk-van-dijk",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:2030:dj-boring-b2b-luuk-van-dijk",
+   "artistId": "tomorrowland-thailand-2026:dj-boring-b2b-luuk-van-dijk",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:2130:dj-boring",
+   "artistId": "tomorrowland-thailand-2026:dj-boring",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:core:2300:mind-against",
+   "artistId": "tomorrowland-thailand-2026:mind-against",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:1300:dennis-gold",
+   "artistId": "tomorrowland-thailand-2026:dennis-gold",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:1500:capoon",
+   "artistId": "tomorrowland-thailand-2026:capoon",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:1630:dino-lenny",
+   "artistId": "tomorrowland-thailand-2026:dino-lenny",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:1800:maxi-meraki",
+   "artistId": "tomorrowland-thailand-2026:maxi-meraki",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:1930:ameme-b2b-honeyluv",
+   "artistId": "tomorrowland-thailand-2026:ameme-b2b-honeyluv",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:2100:dj-tennis",
+   "artistId": "tomorrowland-thailand-2026:dj-tennis",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:core:2230:joris-voorn-b2b-krystal-klear",
+   "artistId": "tomorrowland-thailand-2026:joris-voorn-b2b-krystal-klear",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:core",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:papillon:1300:jijie",
+   "artistId": "tomorrowland-thailand-2026:jijie",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:papillon:1500:vicky-kroon",
+   "artistId": "tomorrowland-thailand-2026:vicky-kroon",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:papillon:1700:makasi",
+   "artistId": "tomorrowland-thailand-2026:makasi",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:papillon:1900:palmera",
+   "artistId": "tomorrowland-thailand-2026:palmera",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:papillon:2030:lennert-wolfs",
+   "artistId": "tomorrowland-thailand-2026:lennert-wolfs",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:papillon:2200:ta-rek",
+   "artistId": "tomorrowland-thailand-2026:ta-rek",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:papillon:1300:arten",
+   "artistId": "tomorrowland-thailand-2026:arten",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:papillon:1500:semsei",
+   "artistId": "tomorrowland-thailand-2026:semsei",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:papillon:1700:rebeca-ark",
+   "artistId": "tomorrowland-thailand-2026:rebeca-ark",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:papillon:1900:dj-licious",
+   "artistId": "tomorrowland-thailand-2026:dj-licious",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:papillon:2100:carly-wilford",
+   "artistId": "tomorrowland-thailand-2026:carly-wilford",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:papillon:2230:coco-bevan",
+   "artistId": "tomorrowland-thailand-2026:coco-bevan",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:papillon:1300:joulie",
+   "artistId": "tomorrowland-thailand-2026:joulie",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:papillon:1500:neon",
+   "artistId": "tomorrowland-thailand-2026:neon",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:papillon:1830:onfaya",
+   "artistId": "tomorrowland-thailand-2026:onfaya",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:papillon:2000:adamk",
+   "artistId": "tomorrowland-thailand-2026:adamk",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:papillon:2130:jowaves",
+   "artistId": "tomorrowland-thailand-2026:jowaves",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:papillon",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:moose-bar:1300:jelle-dk",
+   "artistId": "tomorrowland-thailand-2026:jelle-dk",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "13:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:moose-bar:1700:jan-v",
+   "artistId": "tomorrowland-thailand-2026:jan-v",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "17:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d1:moose-bar:2100:jerrooo",
+   "artistId": "tomorrowland-thailand-2026:jerrooo",
+   "day": 1,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "21:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:moose-bar:1300:jan-v",
+   "artistId": "tomorrowland-thailand-2026:jan-v",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "13:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:moose-bar:1700:jerrooo",
+   "artistId": "tomorrowland-thailand-2026:jerrooo",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "17:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d2:moose-bar:2100:jelle-dk",
+   "artistId": "tomorrowland-thailand-2026:jelle-dk",
+   "day": 2,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "21:00",
+   "end": "01:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:moose-bar:1300:jerrooo",
+   "artistId": "tomorrowland-thailand-2026:jerrooo",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "13:00",
+   "end": "17:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:moose-bar:1700:jelle-dk",
+   "artistId": "tomorrowland-thailand-2026:jelle-dk",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "17:00",
+   "end": "21:00"
+  },
+  {
+   "id": "tomorrowland-thailand-2026:d3:moose-bar:2100:jan-v",
+   "artistId": "tomorrowland-thailand-2026:jan-v",
+   "day": 3,
+   "stageId": "tomorrowland-thailand-2026:moose-bar",
+   "start": "21:00",
+   "end": "00:00"
+  }
+ ],
+ "provenance": {
+  "extractionMethod": "live_dataset",
+  "dataset": {
+   "registryId": "tomorrowland-thailand-2026",
+   "file": "data/festivals/tomorrowland-thailand-2026.js",
+   "sha256": "a60eed46bdd5834be9925513a24d8dbedc6ab0f5575f1c886d2c2810e658b640"
+  },
+  "sources": {
+   "scheduleSource": {
+    "url": "https://thailand.tomorrowland.com/en/line-up/?page=timetable",
+    "observedAt": "2026-11-16",
+    "official": true
+   },
+   "lineupSource": {
+    "url": "https://thailand.tomorrowland.com/en/line-up/",
+    "observedAt": "2026-11-11",
+    "official": true
+   }
+  },
+  "sourceComments": [
+   "// SOURCE set times: the official timetable,",
+   "// SOURCE lineup + day + stage: thailand.tomorrowland.com/en/line-up/,",
+   "// SOURCE dates, hours, venue, age: thailand.tomorrowland.com/en/sales-info/",
+   "// SOURCE gps: NOT OFFICIAL. tmlunite.com's fan guide map"
+  ],
+  "captures": [
+   {
+    "page": "dataset",
+    "file": "data/festivals/tomorrowland-thailand-2026.js",
+    "registryId": "tomorrowland-thailand-2026",
+    "sha256": "a60eed46bdd5834be9925513a24d8dbedc6ab0f5575f1c886d2c2810e658b640"
+   }
+  ]
+ }
+}

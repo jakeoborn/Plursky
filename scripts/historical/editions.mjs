@@ -1116,6 +1116,9 @@ export const EDITIONS = {
   "dreamstate-socal-2026": { festivalId: "dreamstate-socal", name: "Dreamstate SoCal 2026", year: 2026,
     timezone: "America/Los_Angeles", rolloverHour: 8, method: "live_dataset", dataset: "dreamstate-socal-2026",
     dates: [["2026-11-20", "Friday"], ["2026-11-21", "Saturday"]] },
+  "tomorrowland-thailand-2026": { festivalId: "tomorrowland-thailand", name: "Tomorrowland Thailand 2026", year: 2026,
+    timezone: "Asia/Bangkok", rolloverHour: 8, method: "live_dataset", dataset: "tomorrowland-thailand-2026",
+    dates: [["2026-12-11", "Friday"], ["2026-12-12", "Saturday"], ["2026-12-13", "Sunday"]] },
 };
 
 // Rows the official schedule prints that are NOT part of the library (founder
