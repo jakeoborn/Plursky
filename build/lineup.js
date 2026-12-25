@@ -2865,6 +2865,9 @@ function ScheduleReviewSheet({
   var apply = () => {
     var next = applyScheduleReview(st.r, saved);
     try {
+      window.sbNoteSavedChange?.(saved, next);
+    } catch {}
+    try {
       localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(next));
     } catch {}
     window.location.reload();

@@ -95,12 +95,16 @@ async function sbSignInWithApple() {
       if (!identityToken) return {
         error: "Apple did not return an identity token."
       };
-      try {
-        var given = res?.response?.givenName || "";
-        var family = res?.response?.familyName || "";
-        var full = `${given} ${family}`.trim();
-        if (full) localStorage.setItem("plursky_apple_name", full);
-      } catch {}
+      var who = res.response;
+      if (who.user && (who.givenName || who.familyName)) {
+        _appleWho = {
+          user: who.user,
+          given: who.givenName,
+          family: who.familyName,
+          email: who.email
+        };
+        _withRoom(() => localStorage.setItem(_APPLE_KEY, JSON.stringify(_appleWho)));
+      }
       var out = await _sb.auth.signInWithIdToken({
         provider: "apple",
         token: identityToken,
@@ -120,18 +124,6 @@ async function sbSignInWithApple() {
           error: out.error.message
         };
       }
-      var who = res?.response || {};
-      if (who.givenName || who.familyName || who.email) {
-        try {
-          await _sb.auth.updateUser({
-            data: {
-              full_name: [who.givenName, who.familyName].filter(Boolean).join(" ") || undefined,
-              email: who.email || undefined
-            }
-          });
-        } catch {}
-      }
-      plurskyClaimProviderName(who.givenName);
       return {
         error: null
       };
@@ -192,21 +184,27 @@ async function sbDeleteAccount() {
       }
     });
     var body = await res.json().catch(() => ({}));
-    if (!res.ok) return {
+    if (!res.ok && !(res.status === 401 && (await _sb.auth.getUser(accessToken)).error?.code === "user_not_found")) return {
       error: body?.error || `delete failed (${res.status})`
     };
-    try {
-      await _sb.auth.signOut();
-    } catch {}
-    try {
-      localStorage.removeItem("plursky_apple_name");
-      localStorage.removeItem("spotify_profile");
-      localStorage.removeItem("spotify_token");
-      localStorage.removeItem("spotify_refresh_token");
-      localStorage.removeItem("spotify_expires");
-      for (var fid of Object.keys(_readLocalSaved())) localStorage.removeItem(`${fid}_saved_v1`);
-      for (var k of ["artist_notes_v1", "plursky_saved_at_v1", "plursky_removed_at_v1", "plursky_cloud_user_v1"]) localStorage.removeItem(k);
-    } catch {}
+    _dropSession();
+    var owner = _readMarks(_OWNER_KEY),
+      photo = _totemId();
+    if (!owner || owner === session.user?.id) {
+      _stopTracking();
+      _cancelAlerts(_alertIds());
+      _moveThings(() => {
+        for (var k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || _isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k)) localStorage.removeItem(k);
+        var ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
+        if (ids.length) try {
+          localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])]));
+        } catch {}
+      });
+      _leaving = true;
+      if (typeof indexedDB !== "undefined") await Promise.race([_totem(s => s.delete(photo)), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+    }
+    _cloudSeen = null;
+    _restart();
     return {
       error: null
     };
@@ -217,8 +215,44 @@ async function sbDeleteAccount() {
   }
 }
 async function sbSignOut() {
-  if (!_sb) return;
-  await _sb.auth.signOut();
+  if (!_sb) return {
+    error: null
+  };
+  var {
+    data
+  } = await _sb.auth.getSession();
+  var user = data?.session?.user;
+  await _keepTracking();
+  var {
+    error
+  } = await _sb.auth.signOut();
+  if (error) return {
+    error: "failed"
+  };
+  var owner = _readMarks(_OWNER_KEY) || user?.id;
+  if (!owner || user && user.id !== owner) return {
+    error: null
+  };
+  if (!_moveThings(() => _setAside(owner))) return {
+    error: "full"
+  };
+  _stopTracking();
+  localStorage.removeItem(_OWNER_KEY);
+  _restart();
+  return {
+    error: null
+  };
+}
+function _dropSession() {
+  for (var k of _storedKeys()) if (/^sb-.+-auth-token$/.test(k)) localStorage.removeItem(k);
+}
+async function _keepTracking() {
+  if (typeof setTrackDrainNative === "function") await Promise.race([setTrackDrainNative(), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+}
+function _stopTracking() {
+  try {
+    if (typeof _setTrackNative === "function") _setTrackNative()?.disarm()?.catch?.(() => {});
+  } catch {}
 }
 async function sbGetUser() {
   if (!_sb) return null;
@@ -281,7 +315,12 @@ function sbOnAuthChange(cb) {
   var {
     data
   } = _sb.auth.onAuthStateChange((event, session) => {
-    cb(event, session?.user || null, session);
+    var user = session?.user,
+      theirs = !user || _claimDevice(user.id) || _stillTheirs(user.id);
+    if (!theirs && (_leaving || _readMarks(_OWNER_KEY))) return;
+    cb(event, user || null, session);
+    if (!theirs) return;
+    if (user) _finishAppleName(user);
     if (event === "SIGNED_IN" && session?.provider_token) {
       try {
         localStorage.setItem("spotify_token", session.provider_token);
@@ -333,7 +372,7 @@ function _slimMomentsForSync(all) {
   return out;
 }
 var _MOMENTS_SYNC_BUDGET = 2000000;
-async function sbPush(artistIds) {
+async function sbPush(artistIds, tries = 0) {
   if (!_sb) return {
     error: "offline"
   };
@@ -344,22 +383,29 @@ async function sbPush(artistIds) {
   if (!user) return {
     error: "signin"
   };
+  if (!_claimDevice(user.id)) return {
+    error: _leaving ? "switched" : "full"
+  };
+  _finishAppleName(user);
   var row = {
-    user_id: user.id,
-    updated_at: new Date().toISOString()
+    user_id: user.id
   };
   var read = await _readCloudRow(user.id);
   if (read.error) return {
     error: "unread"
   };
+  if (!_stillTheirs(user.id)) return {
+    error: "switched"
+  };
   var server = read.row || {};
+  row.updated_at = new Date(Math.max(Date.now(), (Date.parse(server.updated_at) || 0) + 1)).toISOString();
   if (_mergeCloudRow(user, read.row)) return _cloudPush;
   var serverMeta = server.meta && typeof server.meta === "object" ? server.meta : {};
   row.meta = {
     ...serverMeta
   };
   delete row.meta.momentsSyncWarning;
-  var marks = _savedMarks(server, user.id);
+  var marks = _savedMarks(server);
   row.notes = _mergeNotes(_readMarks("artist_notes_v1"), server, marks);
   var lists = _readLocalSaved(),
     open = _openFestivalId();
@@ -386,7 +432,7 @@ async function sbPush(artistIds) {
   try {
     var momentsRaw = localStorage.getItem("plursky_moments_v1");
     if (momentsRaw) {
-      var here = _dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments;
+      var here = _accountMoments(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
       var slim = _slimMomentsForSync(_mergeCloudMoments(here, serverMeta.moments, momentRemoved).local);
       var size = JSON.stringify(slim).length;
       if (size <= _MOMENTS_SYNC_BUDGET) {
@@ -400,22 +446,308 @@ async function sbPush(artistIds) {
       }
     }
   } catch {}
-  var {
-    error
-  } = await _sb.from("user_data").upsert(row);
-  if (error) return {
+  var wrote = await _writeCloudRow(row, read.row);
+  if (wrote === "raced") return tries < 4 ? sbPush(artistIds, tries + 1) : {
+    error: "failed"
+  };
+  if (wrote !== "ok") return {
     error: "failed"
   };
   _cloudSeen = {
     user: user.id,
     at: Date.parse(row.updated_at)
   };
-  try {
-    localStorage.setItem("plursky_cloud_user_v1", JSON.stringify(user.id));
-  } catch {}
   return {
     error: null
   };
+}
+var _OWNER_KEY = "plursky_cloud_user_v1";
+function _asideKey(userId, key) {
+  return `plursky_aside_v1~${userId}~${key}~`;
+}
+var _pageUser = (() => {
+  try {
+    return JSON.parse(localStorage.getItem(_OWNER_KEY)) || null;
+  } catch {
+    return null;
+  }
+})();
+function _isPersonal(key) {
+  if (key.startsWith("plursky_plus_")) return false;
+  return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key)) || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_scan_seen_v1", "am_native_connected_v1"].includes(key);
+}
+function _storedKeys() {
+  var out = [];
+  for (var i = 0; i < localStorage.length; i++) out.push(localStorage.key(i));
+  return out;
+}
+function _claimDevice(userId) {
+  return !_leaving && _moveThings(() => _claim(userId));
+}
+function _claim(userId) {
+  var owner = _readMarks(_OWNER_KEY) || null;
+  if (owner !== _pageUser) {
+    _restart();
+    return false;
+  }
+  if (owner && owner !== userId) {
+    if (!_setAside(owner)) {
+      _noRoom();
+      return false;
+    }
+    _stopTracking();
+  }
+  if (owner !== userId && !_withRoom(() => _putKey(_OWNER_KEY, JSON.stringify(userId)))) {
+    window.plurskyToast?.("Not backed up: this device's storage is full");
+    if (owner) {
+      localStorage.removeItem(_OWNER_KEY);
+      _restart();
+    }
+    return false;
+  }
+  if (_bringBack(userId) || owner && owner !== userId) {
+    _restart(_dropTwicePhotos());
+    return false;
+  }
+  if (_pageUser !== userId) {
+    _pageUser = userId;
+    _claimTotem();
+  }
+  return true;
+}
+function _stillTheirs(userId) {
+  return _readMarks(_OWNER_KEY) === userId;
+}
+try {
+  var check = () => {
+    if ((_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart();
+  };
+  window.addEventListener("storage", e => {
+    if (e.key === _OWNER_KEY) check();
+  });
+  window.addEventListener("pageshow", e => {
+    if (e.persisted) check();
+  });
+} catch {}
+var _leaving = false,
+  _moving = false;
+function _restart(first) {
+  _leaving = true;
+  var go = () => window.location.reload();
+  if (first) Promise.race([first, new Promise(r => setTimeout(r, 2000))]).then(go, go);else go();
+}
+function _staleWrite(key) {
+  if (_moving || !_isPersonal(key)) return false;
+  if (_leaving) return true;
+  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;
+  _restart();
+  return true;
+}
+function _guardStorage(proto) {
+  var _loop = function () {
+    var real = proto[name];
+    proto[name] = function (key, value) {
+      var stale = false;
+      try {
+        stale = this === localStorage && _staleWrite(String(key));
+      } catch {}
+      if (!stale) return real.call(this, key, value);
+    };
+  };
+  for (var name of ["setItem", "removeItem"]) {
+    _loop();
+  }
+}
+function _moveThings(fn) {
+  _moving = true;
+  try {
+    return fn();
+  } finally {
+    _moving = false;
+  }
+}
+var _APPLE_KEY = "plursky_apple_pending_v1";
+var _namingApple = false,
+  _appleWho = null;
+function _finishAppleName(user) {
+  var who = _appleWho || _readMarks(_APPLE_KEY);
+  if (!who?.user || _namingApple || !_stillTheirs(user?.id)) return;
+  if (![...(user.identities || []).map(i => i?.identity_data?.sub || i?.id), user.user_metadata?.sub].includes(who.user)) return;
+  var full = [who.given, who.family].filter(Boolean).join(" ");
+  if (full) try {
+    localStorage.setItem("plursky_apple_name", full);
+  } catch {}
+  plurskyClaimProviderName(who.given);
+  _namingApple = true;
+  setTimeout(() => {
+    _sb.auth.updateUser({
+      data: {
+        full_name: full || undefined,
+        email: who.email || undefined
+      }
+    }).then(r => {
+      if (!r?.error) {
+        _appleWho = null;
+        localStorage.removeItem(_APPLE_KEY);
+      }
+    }).catch(() => {}).then(() => {
+      _namingApple = false;
+    });
+  }, 0);
+}
+var _noRoomSaid = false;
+function _noRoom() {
+  if (_noRoomSaid) return;
+  _noRoomSaid = true;
+  setTimeout(() => {
+    _sb.auth.signOut({
+      scope: "local"
+    }).catch(() => ({
+      error: true
+    })).then(r => {
+      if (r?.error) _dropSession();
+      _noRoomSaid = false;
+      window.plurskyToast?.("Not signed in: this device's storage is full, and it still holds another account's data");
+    });
+  }, 0);
+}
+function _setAside(owner) {
+  var alerts = _alertIds(),
+    done = [];
+  for (var k of _storedKeys()) {
+    if (k.startsWith("plursky_aside_v1~") || !_isPersonal(k)) continue;
+    var to = _asideKey(owner, k),
+      had = _readKey(_asideKey(owner, k));
+    if (_moveKey(to, k, had === null ? null : _mergeStored(k, had, _readKey(k), false))) done.push([k, to, had]);else {
+      for (var [from, was, old] of done.reverse()) {
+        _moveKey(from, was, null);
+        if (old !== null) try {
+          _putKey(was, old);
+        } catch {}
+      }
+      return false;
+    }
+  }
+  _cancelAlerts(alerts);
+  return true;
+}
+function _bringBack(userId) {
+  var prefix = _asideKey(userId, "").slice(0, -1);
+  var any = false;
+  for (var k of _storedKeys().filter(k => k.startsWith(prefix))) {
+    var own = k.slice(prefix.length, -1),
+      here = _readKey(own);
+    if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;else _twicePhotos.length = 0;
+  }
+  return any;
+}
+var _twicePhotos = [];
+function _dropTwicePhotos() {
+  var ids = _twicePhotos.splice(0);
+  return ids.length ? _totem(s => {
+    for (var id of ids) {
+      s.delete(id);
+    }
+  }).catch(() => {}) : null;
+}
+function _mergeStored(key, old, now, keepOld) {
+  if (key.startsWith("spotify_")) return keepOld ? old : now;
+  var a, b;
+  try {
+    a = JSON.parse(old);
+    b = JSON.parse(now);
+  } catch {
+    return keepOld ? old : now;
+  }
+  var rec = v => v && typeof v === "object" && !Array.isArray(v);
+  var list = (x, y) => {
+    var seen = new Set();
+    return [...x, ...y].filter(v => {
+      var s = JSON.stringify(v);
+      return !seen.has(s) && seen.add(s);
+    });
+  };
+  if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify(list(a, b));
+  if (!rec(a) || !rec(b)) return keepOld ? old : now;
+  if (key === "plursky_moments_v1") {
+    var print = m => m?._contentSha256 || m?._fingerprint,
+      had = new Map(Object.values(a).flat().filter(print).map(m => [print(m), m]));
+    for (var n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => {
+      var kept = had.get(print(m));
+      if (!kept) return true;
+      var byHand = m.tagSource && m.autoTagged === false,
+        own = ["id", "photoId", "posterId", "createdAt", "backedUp", "backedUpBytes"];
+      for (var [k, v] of Object.entries(m)) if (!own.includes(k) && (byHand && /^(artistId|stageId|night|festivalId|autoTagged|needsRetag|tag[A-Z].*)$/.test(k) || v && !kept[k])) kept[k] = v;
+      if (keepOld && m.photoId && m.photoId !== kept.photoId) _twicePhotos.push(m.photoId);
+      return false;
+    });
+    return JSON.stringify(_mergeCloudMoments(b, a).local);
+  }
+  if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
+  var join = (x, y) => {
+    if (Array.isArray(x) && Array.isArray(y)) return list(x, y);
+    if (!rec(x) || !rec(y)) return y === undefined ? x : y;
+    var out = {
+      ...x,
+      ...y
+    };
+    for (var k of Object.keys(x)) out[k] = join(x[k], y[k]);
+    return out;
+  };
+  return JSON.stringify(join(a, b));
+}
+function _alertIds() {
+  try {
+    return (_readMarks("reminders_v1") || []).map(p => p && p.notifId).filter(n => typeof n === "number");
+  } catch {
+    return [];
+  }
+}
+function _cancelAlerts(ids) {
+  try {
+    if (ids.length) _capLocalNotifications()?.cancel({
+      notifications: ids.map(id => ({
+        id
+      }))
+    })?.catch?.(() => {});
+  } catch {}
+}
+function _moveKey(to, from, value) {
+  var v = _takeKey(from);
+  if (_withRoom(() => localStorage.setItem(to, value === null ? v : value))) return true;
+  try {
+    _putKey(from, v);
+  } catch {}
+  return false;
+}
+function _takeKey(key) {
+  var v = localStorage.getItem(key);
+  localStorage.removeItem(key);
+  return v;
+}
+function _readKey(key) {
+  return localStorage.getItem(key);
+}
+function _putKey(key, v) {
+  localStorage.setItem(key, v);
+}
+function _withRoom(write) {
+  try {
+    write();
+    return true;
+  } catch {}
+  for (var k of _storedKeys()) if (_storageKeyClass(k) === "cache" && !/^(plursky_packs|spotify_)/.test(k)) localStorage.removeItem(k);
+  try {
+    write();
+    return true;
+  } catch {
+    return false;
+  }
+}
+function _accountMoments(all) {
+  var skip = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  if (!skip.size || !all || typeof all !== "object") return all;
+  return Object.fromEntries(Object.entries(all).map(([n, arr]) => [n, Array.isArray(arr) ? arr.filter(m => !skip.has(m?.id)) : arr]));
 }
 async function _readCloudRow(userId) {
   try {
@@ -432,6 +764,92 @@ async function _readCloudRow(userId) {
     return {
       error: "failed"
     };
+  }
+}
+function _totemId() {
+  return _pageUser ? "crew_totem~" + _pageUser : "crew_totem";
+}
+function _totem(run) {
+  return new Promise((done, fail) => {
+    var open = indexedDB.open("plursky_memories", 1);
+    open.onupgradeneeded = () => {
+      if (!open.result.objectStoreNames.contains("photos")) open.result.createObjectStore("photos", {
+        keyPath: "id"
+      });
+    };
+    open.onerror = () => fail(open.error);
+    open.onsuccess = () => {
+      var tx = open.result.transaction("photos", "readwrite"),
+        out = run(tx.objectStore("photos"));
+      tx.oncomplete = () => {
+        open.result.close();
+        done(out?.result);
+      };
+      tx.onerror = tx.onabort = () => {
+        open.result.close();
+        fail(tx.error);
+      };
+    };
+  });
+}
+function _claimTotem() {
+  var id = _totemId();
+  if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
+  return _totem(s => {
+    var r = s.get("crew_totem"),
+      mine = s.get(id);
+    mine.onsuccess = () => {
+      if (r.result) {
+        if (!mine.result) s.put({
+          ...r.result,
+          id
+        });
+        s.delete("crew_totem");
+      }
+    };
+  }).catch(() => {});
+}
+function _unlinkedCount() {
+  var ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  return ids.size ? Object.values(_readMarks("plursky_moments_v1") || {}).flat().filter(m => ids.has(m?.id)).length : 0;
+}
+function sbKeepUnlinked() {
+  var ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []),
+    all = _readMarks("plursky_moments_v1") || {};
+  for (var n of Object.keys(all)) if (Array.isArray(all[n])) all[n] = all[n].map(m => {
+    if (!ids.has(m?.id)) return m;
+    var {
+      backedUp,
+      backedUpBytes,
+      ...rest
+    } = m;
+    return rest;
+  });
+  try {
+    localStorage.setItem("plursky_moments_v1", JSON.stringify(all));
+    localStorage.removeItem("plursky_moments_unlinked_v1");
+  } catch {
+    return;
+  }
+  window.dispatchEvent(new Event("plursky-moments-change"));
+}
+async function _writeCloudRow(row, was) {
+  var t = _sb.from("user_data");
+  try {
+    if (!was) {
+      var {
+        error: _error
+      } = await t.insert(row);
+      return !_error ? "ok" : _error.code === "23505" ? "raced" : "failed";
+    }
+    var same = t.update(row).eq("user_id", row.user_id);
+    var {
+      data,
+      error
+    } = await (was.updated_at ? same.eq("updated_at", was.updated_at) : same.is("updated_at", null)).select("user_id");
+    return error ? "failed" : data?.length ? "ok" : "raced";
+  } catch {
+    return "failed";
   }
 }
 function _openFestivalId() {
@@ -460,12 +878,12 @@ function sbUseCloudState(setState) {
   _cloudSetState = setState;
 }
 async function sbMergeCloud(user) {
-  if (!_sb || !user) return;
+  if (!_sb || !user || !_claimDevice(user.id)) return;
   var {
     row,
     error
   } = await _readCloudRow(user.id);
-  if (!error) _mergeCloudRow(user, row);
+  if (!error && _stillTheirs(user.id)) _mergeCloudRow(user, row);
 }
 function _mergeCloudRow(user, row) {
   var at = row && Date.parse(row.updated_at) || 0;
@@ -492,7 +910,8 @@ function _localMarks() {
   var saved = _readMarks("plursky_saved_at_v1");
   if (!saved) {
     saved = {};
-    for (var id of Object.values(_readLocalSaved()).flat()) if (removed[id]) saved[id] = removed[id];
+    var now = new Date().toISOString();
+    for (var id of Object.values(_readLocalSaved()).flat()) saved[id] = removed[id] > now ? removed[id] : now;
     try {
       localStorage.setItem("plursky_saved_at_v1", JSON.stringify(saved));
     } catch {}
@@ -531,13 +950,9 @@ function sbQuietSaved(list) {
   _notTheirChange.add(list);
   return list;
 }
-function _savedMarks(cloud, userId) {
+function _savedMarks(cloud) {
   var meta = cloud.meta || {};
-  var other = _readMarks("plursky_cloud_user_v1");
-  var local = other && other !== userId ? {
-    removed: {},
-    saved: {}
-  } : _localMarks();
+  var local = _localMarks();
   var removed = _mergeMomentTombstones(meta.removed_at, local.removed),
     saved = _mergeMomentTombstones(meta.saved_at, local.saved);
   for (var id of _freshList(cloud)) if (removed[id] && removed[id] <= _rowTime(cloud) && !(saved[id] >= removed[id])) saved[id] = _rowTime(cloud);
@@ -596,7 +1011,7 @@ function _applyCloudRow(cloud, setState) {
       return {};
     }
   };
-  var marks = _savedMarks(cloud, cloud.user_id);
+  var marks = _savedMarks(cloud);
   var notes = _mergeNotes(read("artist_notes_v1"), cloud, marks);
   var open = _openFestivalId();
   setState(st => ({
@@ -613,7 +1028,6 @@ function _applyCloudRow(cloud, setState) {
     localStorage.setItem("plursky_removed_at_v1", JSON.stringify(marks.removed));
     localStorage.setItem("plursky_saved_at_v1", JSON.stringify(marks.saved));
     localStorage.setItem("artist_notes_v1", JSON.stringify(notes));
-    localStorage.setItem("plursky_cloud_user_v1", JSON.stringify(cloud.user_id));
   } catch {}
   try {
     var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
@@ -769,7 +1183,7 @@ var _STORAGE_KEY_CLASSES = {
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
-  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1"]
+  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1"]
 };
 var _EXPORTED_CLASSES = ["mine", "setting"];
 var _storageKeyRules = Object.entries(_STORAGE_KEY_CLASSES).flatMap(([cls, globs]) => globs.map(g => ({
@@ -784,6 +1198,9 @@ function _storageKeyClass(k) {
   var hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
   return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
 }
+try {
+  _guardStorage(Storage.prototype);
+} catch {}
 var _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|api[_-]?key|session|authorization|cookie|(^|_)code$/i;
 function _exportScrub(v) {
   if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
@@ -944,7 +1361,13 @@ function AccountCard({
     }
   };
   var handleSignOut = async () => {
-    await sbSignOut();
+    var {
+      error
+    } = await sbSignOut();
+    if (error === "full") window.plurskyToast?.("Signed out. This device's storage is full, so your saves and Memories are still on it");else if (error) {
+      window.plurskyToast?.("Not signed out. Check your connection and try again.");
+      return;
+    }
     setSbUser(null);
   };
   var handleDelete = async () => {
@@ -972,7 +1395,7 @@ function AccountCard({
       error
     } = await sbPush(state.saved);
     setSyncing(false);
-    setSyncMsg(error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
+    setSyncMsg(error === "full" ? "Not saved. This device's storage is full." : error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
     setTimeout(() => setSyncMsg(""), 2500);
   };
   var summary = !configured ? "NOT CONFIGURED" : sbUser ? React.createElement("span", {
@@ -1188,6 +1611,40 @@ function AccountCard({
       }
     }, "SIGN OUT")), React.createElement("div", {
       style: {
+        fontSize: 12,
+        color: "var(--ink-2)",
+        lineHeight: 1.45,
+        marginTop: 8
+      }
+    }, "Signing out puts your saves and Memories on this device away until you sign in again."), _unlinkedCount() > 0 && React.createElement("div", {
+      style: {
+        fontSize: 12,
+        color: "var(--ink)",
+        lineHeight: 1.45,
+        marginTop: 10
+      }
+    }, _unlinkedCount() === 1 ? "1 Memory" : `${_unlinkedCount()} Memories`, " on this device came from a deleted account, so this account does not back ", _unlinkedCount() === 1 ? "it" : "them", " up.", React.createElement("button", {
+      onClick: async () => {
+        sbKeepUnlinked();
+        setSyncMsg("");
+        await sbPushMoments();
+        setSyncMsg("Added ✓");
+        setTimeout(() => setSyncMsg(""), 2500);
+      },
+      style: {
+        display: "block",
+        marginTop: 6,
+        minHeight: 44,
+        padding: "0 14px",
+        borderRadius: "var(--rad-sm)",
+        cursor: "pointer",
+        background: "transparent",
+        border: "1px solid var(--line-2)",
+        color: "var(--ink)",
+        fontSize: 12
+      }
+    }, "Add to this account")), React.createElement("div", {
+      style: {
         marginTop: 10,
         paddingTop: 12,
         borderTop: "1px solid var(--line)"
@@ -1230,7 +1687,7 @@ function AccountCard({
         lineHeight: 1.45,
         marginBottom: 10
       }
-    }, "Permanently removes your saved sets, notes, and sign-in. This can't be undone."), React.createElement("div", {
+    }, "Permanently removes your saved sets, sets you watched, notes, pins, past festivals and sign-in. Photos and videos in Memories stay on this device only. This can't be undone."), React.createElement("div", {
       style: {
         display: "flex",
         gap: 8
@@ -4053,20 +4510,9 @@ function CrewCard({
   React.useEffect(() => {
     (async () => {
       try {
-        var db = await new Promise((res, rej) => {
-          var r = indexedDB.open("plursky_memories", 1);
-          r.onsuccess = e => res(e.target.result);
-          r.onerror = e => rej(e.target.error);
-          r.onupgradeneeded = e => {
-            if (!e.target.result.objectStoreNames.contains("photos")) e.target.result.createObjectStore("photos", {
-              keyPath: "id"
-            });
-          };
-        });
-        var r = db.transaction("photos", "readonly").objectStore("photos").get("crew_totem");
-        r.onsuccess = () => {
-          if (r.result?.blob) setTotemUrl(URL.createObjectURL(r.result.blob));
-        };
+        await _claimTotem();
+        var kept = await _totem(s => s.get(_totemId()));
+        if (kept?.blob) setTotemUrl(URL.createObjectURL(kept.blob));
       } catch {}
     })();
   }, []);
@@ -4089,17 +4535,11 @@ function CrewCard({
     ctx.drawImage(img, (256 - dw) / 2, (256 - dh) / 2, dw, dh);
     var blob = await new Promise(r => canvas.toBlob(r, "image/jpeg", 0.85));
     try {
-      var db = await new Promise((res, rej) => {
-        var r = indexedDB.open("plursky_memories", 1);
-        r.onsuccess = e => res(e.target.result);
-        r.onerror = e => rej(e.target.error);
-      });
-      var tx = db.transaction("photos", "readwrite");
-      tx.objectStore("photos").put({
-        id: "crew_totem",
+      await _totem(s => s.put({
+        id: _totemId(),
         blob,
         createdAt: Date.now()
-      });
+      }));
     } catch {}
     setTotemUrl(URL.createObjectURL(blob));
   };
@@ -4835,6 +5275,9 @@ Object.assign(window, {
   sbMarkRemoved,
   sbPushMoments,
   sbMarkMomentsRemoved,
+  _accountMoments,
+  _stillTheirs,
+  sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin,
   sbPresenceUpdate,

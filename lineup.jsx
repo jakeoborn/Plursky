@@ -1997,6 +1997,7 @@ function ScheduleReviewSheet({ saved, onClose }) {
   React.useEffect(() => { check(); }, [check]);
   const apply = () => {
     const next = applyScheduleReview(st.r, saved);
+    try { window.sbNoteSavedChange?.(saved, next); } catch {} // the page reloads before App can note it
     try { localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(next)); } catch {}
     window.location.reload();
   };

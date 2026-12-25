@@ -34,7 +34,7 @@ function decl(src, name) {
 const NAMES = ["MOMENT_REMOVED_KEY", "_MOMENT_TOMBSTONE_CAP", "_MOMENT_LOCAL_FIELDS", "_MOMENTS_SYNC_BUDGET",
   "_readMomentTombstones", "_mergeMomentTombstones", "sbMarkMomentsRemoved", "_dropRemovedMoments",
   "_mergeCloudMoments", "_slimMomentsForSync", "_readCloudRow", "_openFestivalId", "_savedByFestival", "_readLocalSaved",
-  "_readMarks", "_localMarks", "_savedMarks", "_rowTime", "_fromOlderApp", "_freshList", "mergeCloudSaved", "_mergeFestival", "_mergeNotes", "sbPush"];
+  "_readMarks", "_localMarks", "_savedMarks", "_rowTime", "_fromOlderApp", "_freshList", "mergeCloudSaved", "_mergeFestival", "_mergeNotes", "_accountMoments", "_writeCloudRow", "sbPush"];
 
 function harness(sbSrc) {
   const store = new Map();
@@ -49,12 +49,13 @@ function harness(sbSrc) {
   const _sb = {
     from: () => ({
       select: () => ({ eq: () => ({ maybeSingle: async () => ({ data: fake.row, error: null }) }) }),
-      upsert: async r => { fake.upserts.push(JSON.parse(JSON.stringify(r))); fake.row = r; return {}; },
+      insert: async r => { fake.upserts.push(JSON.parse(JSON.stringify(r))); fake.row = r; return {}; },
+      update: r => { const u = { eq: () => u, is: () => u, select: async () => { fake.upserts.push(JSON.parse(JSON.stringify(r))); fake.row = r; return { data: [{}] }; } }; return u; },
     }),
   };
   const ctx = { localStorage, _sb, sbGetUser: async () => ({ id: "u1" }), console, JSON, Date, Object, Array, Set, Map,
     // Merging before a push is test-cloud-backup.mjs's subject; here it has happened.
-    _cloudSetState: () => {}, _cloudPush: null, _unstored: { removed: {}, saved: {} }, _cloudSeen: null, _mergeCloudRow: () => false };
+    _cloudSetState: () => {}, _cloudPush: null, _unstored: { removed: {}, saved: {} }, _cloudSeen: null, _mergeCloudRow: () => false, _claimDevice: () => true, _stillTheirs: () => true, _finishAppleName: () => {}, _leaving: false };
   vm.createContext(ctx);
   vm.runInContext(NAMES.map(n => decl(sbSrc, n)).join("\n"), ctx);
   return { ctx, store, fake };

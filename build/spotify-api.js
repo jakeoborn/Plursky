@@ -739,6 +739,9 @@ async function _buildSpotifyAuthUrl() {
   try {
     sessionStorage.setItem("spotify_pkce_verifier", verifier);
   } catch {}
+  try {
+    sessionStorage.setItem("spotify_pkce_owner", localStorage.getItem("plursky_cloud_user_v1") || "");
+  } catch {}
   var params = new URLSearchParams({
     client_id: SPOTIFY_CLIENT_ID,
     response_type: "code",

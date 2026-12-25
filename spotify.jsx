@@ -1565,6 +1565,8 @@ async function _sweepOrphanPosters() {
   try {
     const keys = (await _allPhotoKeys()).filter(k => typeof k === "string" && k.startsWith(_POSTER_PREFIX));
     if (!keys.length) return 0;
+    // Another account's moments, set aside on this device, still use theirs.
+    for (let i = 0; i < localStorage.length; i++) if (/^plursky_aside_v1~.*~plursky_moments_v1~$/.test(localStorage.key(i))) return 0;
     const live = new Set();
     const all = _readMoments();
     for (const night of Object.keys(all)) {
@@ -1978,7 +1980,7 @@ async function _backupMyWeekend(onProgress) {
   if (typeof window.sbUploadMomentMedia !== "function") return { error: "offline" };
   const user = window.sbGetUser ? await window.sbGetUser() : null;
   if (!user) return { error: "signin" };
-  const all = _readMoments();
+  const all = _accountMoments(_readMoments());
   let usedBytes = _backedUpBytes(all);
   const pending = [];
   for (const n of Object.keys(all)) for (const m of (all[n] || [])) {
@@ -1988,6 +1990,7 @@ async function _backupMyWeekend(onProgress) {
   const succeeded = {}; // id -> bytes
   let gpsHeld = 0;
   for (const m of pending) {
+    if (!_stillTheirs(user.id)) return { error: "signin" }; // another account's photos now
     let blob = await _getPhoto(m.photoId).catch(() => null);
     if (!blob) { failed++; onProgress?.({ done, failed, total: pending.length }); continue; }
     if (usedBytes + blob.size > _BACKUP_HARD_CAP) { capped = true; break; }
@@ -7430,13 +7433,17 @@ function MemoriesScreen({ state, setState }) {
   // auto-backup gate below stopped catching up the rest for good once the
   // active festival was clean.
   const everyMoment = React.useMemo(
-    () => Object.values(rawAll || {}).flatMap(a => Array.isArray(a) ? a : []),
+    () => Object.values(_accountMoments(rawAll) || {}).flatMap(a => Array.isArray(a) ? a : []),
     [rawAll]);
   const backupStat = React.useMemo(() => {
     let total = 0, done = 0, bytes = 0;
     for (const m of everyMoment) { if (!m.photoId) continue; total++; if (m.backedUp) { done++; bytes += (m.backedUpBytes || 0); } }
     return { total, done, bytes };
   }, [everyMoment]);
+  // Still here from a deleted account, so not in this one's backup.
+  const unlinkedPhotos = React.useMemo(
+    () => Object.values(rawAll || {}).flat().filter(m => m?.photoId).length - backupStat.total,
+    [rawAll, backupStat.total]);
   // The header above this row reads "3 MOMENTS · ACL 2026" and this row now
   // reads 42, because 42 is genuinely what the button uploads. Say which,
   // rather than leaving the reader to reconcile two numbers on one screen.
@@ -7769,11 +7776,12 @@ function MemoriesScreen({ state, setState }) {
               <span style={{ fontSize: 16 }}>☁️</span>
               <div style={{ textAlign: "left", minWidth: 0 }}>
                 <div className="serif" style={{ fontSize: 15, lineHeight: 1.1 }}>
-                  {backupBusy ? "Backing up…" : (backupStat.done >= backupStat.total ? "Memories backed up" : "Back up my weekend")}
+                  {backupBusy ? "Backing up…" : (backupStat.done < backupStat.total ? "Back up my weekend" : unlinkedPhotos > 0 ? `${unlinkedPhotos} not backed up` : "Memories backed up")}
                 </div>
                 <div style={{ fontSize: 13, lineHeight: 1.38, marginTop: 2, fontVariantNumeric: "tabular-nums",
                   color: backupStat.bytes >= _BACKUP_SOFT_CAP ? "var(--warn)" : "var(--text-2)" }}>
                   {backupBusy && backupProg ? `BACKING UP… ${backupProg.done}/${backupProg.total}`
+                    : backupStat.done >= backupStat.total && unlinkedPhotos > 0 ? "From a deleted account. Add them on the Me tab."
                     : backupStat.done >= backupStat.total ? `ALL SAFE${backupScopeHint} · ${_fmtSize(backupStat.bytes)}`
                     : `${backupStat.done}/${backupStat.total}${backupScopeHint} · ${_fmtSize(backupStat.bytes)} · WI-FI`}
                   {backupStat.bytes >= _BACKUP_SOFT_CAP ? ` · NEAR ${_fmtSize(_BACKUP_HARD_CAP)} LIMIT` : ""}
@@ -7781,7 +7789,7 @@ function MemoriesScreen({ state, setState }) {
               </div>
             </div>
             <span style={{ flexShrink: 0, fontSize: 15, lineHeight: 1.33, fontWeight: 600, color: _isPlusSub() ? "var(--ink)" : "var(--text-2)" }}>
-              {_isPlusSub() ? (backupStat.done >= backupStat.total ? "✓" : "Back up") : "Plursky+"}
+              {_isPlusSub() ? (backupStat.done < backupStat.total ? "Back up" : unlinkedPhotos > 0 ? "" : "✓") : "Plursky+"}
             </span>
           </button>
         )}
