@@ -2444,7 +2444,7 @@ function TonightsPlan({ plan, state, setState }) {
                 conflicts={conflicts}
                 onKeep={(keepId, dropId) => {
                   noteClashLoser(dropId);
-                  setState({ ...state, saved: state.saved.filter(id => id !== dropId) });
+                  setState(s => ({ ...s, saved: s.saved.filter(id => id !== dropId) }));
                   setResolverOpen(false);
                 }}
                 onKeepBoth={(pair) => acceptClash(pair[0], pair[1])}
@@ -2790,15 +2790,13 @@ function FriendLineupBanner({ state, setState }) {
   const dismiss = () => setState({ ...state, friendLineup: null, friendName: null });
 
   const addAll = () => {
-    const merged = [...new Set([...(state.saved || []), ...friendIds])];
-    setState({ ...state, saved: merged });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...friendIds])] }));
   };
   const addOverlap = () => {
     // Already-overlapping IDs are by definition already saved — meaningful only
     // when the friend has sets you don't yet. Falls back to addAll otherwise.
     if (!fresh.length) return;
-    const merged = [...new Set([...(state.saved || []), ...fresh])];
-    setState({ ...state, saved: merged });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...fresh])] }));
   };
 
   return (

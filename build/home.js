@@ -3706,10 +3706,10 @@ function TonightsPlan({
     conflicts: conflicts,
     onKeep: (keepId, dropId) => {
       noteClashLoser(dropId);
-      setState({
-        ...state,
-        saved: state.saved.filter(id => id !== dropId)
-      });
+      setState(s => ({
+        ...s,
+        saved: s.saved.filter(id => id !== dropId)
+      }));
       setResolverOpen(false);
     },
     onKeepBoth: pair => acceptClash(pair[0], pair[1]),
@@ -4289,19 +4289,17 @@ function FriendLineupBanner({
     friendName: null
   });
   var addAll = () => {
-    var merged = [...new Set([...(state.saved || []), ...friendIds])];
-    setState({
-      ...state,
-      saved: merged
-    });
+    setState(s => ({
+      ...s,
+      saved: [...new Set([...s.saved, ...friendIds])]
+    }));
   };
   var addOverlap = () => {
     if (!fresh.length) return;
-    var merged = [...new Set([...(state.saved || []), ...fresh])];
-    setState({
-      ...state,
-      saved: merged
-    });
+    setState(s => ({
+      ...s,
+      saved: [...new Set([...s.saved, ...fresh])]
+    }));
   };
   return React.createElement("div", {
     className: "duo-card",

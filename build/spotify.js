@@ -81,11 +81,10 @@ function SpotifyScreen({
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   var recs = matched.length ? matched : fallback;
   var handleSaveAll = () => {
-    var newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
-    setState({
-      ...state,
-      saved: newSaved
-    });
+    setState(s => ({
+      ...s,
+      saved: [...new Set([...s.saved, ...matched.map(a => a._realId || a.id)])]
+    }));
     setSaveFlash(true);
     setTimeout(() => setSaveFlash(false), 2200);
   };
@@ -322,11 +321,10 @@ function SpotifyScreen({
     }
   }, amMatched.length > 0 && React.createElement("button", {
     onClick: () => {
-      var newSaved = [...new Set([...state.saved, ...amMatched.map(a => a.id)])];
-      setState({
-        ...state,
-        saved: newSaved
-      });
+      setState(s => ({
+        ...s,
+        saved: [...new Set([...s.saved, ...amMatched.map(a => a.id)])]
+      }));
     },
     style: {
       background: "var(--apple-music)",

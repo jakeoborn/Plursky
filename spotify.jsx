@@ -79,8 +79,7 @@ function SpotifyScreen({ state, setState }) {
   const recs        = matched.length ? matched : fallback;
 
   const handleSaveAll = () => {
-    const newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
-    setState({ ...state, saved: newSaved });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...matched.map(a => a._realId || a.id)])] }));
     setSaveFlash(true);
     setTimeout(() => setSaveFlash(false), 2200);
   };
@@ -217,8 +216,7 @@ function SpotifyScreen({ state, setState }) {
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               {amMatched.length > 0 && (
                 <button onClick={() => {
-                  const newSaved = [...new Set([...state.saved, ...amMatched.map(a => a.id)])];
-                  setState({ ...state, saved: newSaved });
+                  setState(s => ({ ...s, saved: [...new Set([...s.saved, ...amMatched.map(a => a.id)])] }));
                 }} style={{
                   background: "var(--apple-music)", color: "var(--on-apple-music)", border: "none",
                   borderRadius: 999, padding: "10px 16px", cursor: "pointer",
