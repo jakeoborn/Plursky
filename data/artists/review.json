@@ -126,6 +126,13 @@
   "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "primavera-sound-2027:pv27-s-a-s-s-saoirse-moxie-peach-shanti-celeste",
+  "printed": "S.A.S.S (Saoirse, Moxie, Peach, Shanti Celeste)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Primavera Sound 2027 prints the collective with its four members in brackets: left as printed, one act. Splitting credit to each DJ needs a ruling."
+ },
+ {
   "id": "acl-2012:d1:bud-light:1830:florence-the-machine",
   "printed": "Florence + The Machine",
   "reason": "\"+\" billing",
@@ -6746,6 +6753,13 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:jt",
+  "printed": "JT",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name: Primavera Sound 2027 prints JT, and Portola 2026 bills a JT too. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
   "id": "key:b3k",

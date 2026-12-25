@@ -73,6 +73,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Festival | Id | Dates | Acts | Timed | No stage | Stages | Needs |
 |---|---|---|---|---|---|---|---|
 | Ultra Miami 2027 | `ultra-miami-2027` | Mar 26–28, 2027 | 87 | 0 | 87 | 0 | stage and time |
+| Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 145 | 0 | 145 | 0 | stage and time |
 | World Club Dome 2027 | `world-club-dome-2027` | Jun 4–6, 2027 | 43 | 0 | 43 | 0 | stage and time |
 | Sónar Barcelona 2027 | `sonar-2027` | Jun 17–19, 2027 | 29 | 0 | 29 | 0 | stage and time |
 | Awakenings Festival 2027 | `awakenings-2027` | Jul 9–11, 2027 | 24 | 0 | 24 | 0 | stage and time |
@@ -106,7 +107,6 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | O.Z.O.R.A. Festival 2027 | `ozora-2027` | Jul 23 – Aug 3, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Outside Lands 2027 | `outside-lands-2027` | Aug 6–8, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Parookaville 2027 | `parookaville-2027` | Jul 16–18, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
-| Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Project GLOW 2027 | `project-glow-2027` | Jun 5–6, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Shambhala 2027 | `shambhala-2027` | Jul 23–26, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |
 | Sueños Music Festival 2027 | `suenos-2027` | May 29–30, 2027 | 0 | 0 | 0 | 0 | page only (no data set) |

@@ -839,32 +839,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🦜",
     region:    "Latin America",
   },
-  {
-    // ── Primavera Sound Barcelona 2027 — Parc del Fòrum, Barcelona ──
-    // Added 2026-11-11 as a gated preview. Dates from primaverasound.com's
-    // early-bird page, read 2026-11-11: "Primavera Sound Barcelona will
-    // celebrate the main days of its 25th edition from 3rd to 5th June at
-    // Parc del Fòrum." Loaded as the three main days; the city shows around
-    // them are not. No full 2027 lineup read yet.
-    config: {
-      id:        "primavera-sound-2027",
-      officialEvent: { website: "https://www.primaverasound.com/en/barcelona", observedAt: "2026-11-11" },
-      name:      "Primavera Sound Barcelona 2027",
-      shortName: "Primavera Sound",
-      brand:     "Primavera Sound",
-      tagline:   "The 25th edition by the sea",
-      location:  "Parc del Fòrum · Barcelona, Spain",
-      locationShort: "Parc del Fòrum",
-      dates:     "Jun 3–5, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.primaverasound.com/en/barcelona", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#f472b6",
-    emoji:     "🌊",
-    region:    "Europe",
-  },
+  // Primavera Sound Barcelona 2027 lives in data/festivals/primavera-sound-2027.js.
   {
     // ── Boom Festival 2027 — Idanha-a-Nova, Portugal ──
     // Added 2026-11-11 as a gated preview. Dates from boomfestival.org's own
@@ -5711,6 +5686,7 @@ const _WAVE1_IDS = [
   "awakenings-2027",
   "sonar-2027",
   "creamfields-2027",
+  "primavera-sound-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
