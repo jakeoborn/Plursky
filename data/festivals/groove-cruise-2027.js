@@ -182,6 +182,7 @@
     print: { accent: null, source: { url: "https://www.groovecruise.com/", observedAt: "2026-11-12" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
     officialEvent: {
       website: "https://www.groovecruise.com/",
+      tickets: "https://www.groovecruise.com/pricing-2027",
       observedAt: "2026-11-12",
     },
     // Miami and Nassau are both Eastern Time (EST, UTC-5, in January).
