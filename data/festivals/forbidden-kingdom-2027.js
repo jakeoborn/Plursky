@@ -175,7 +175,7 @@
   const CONFIG = {
     id: "forbidden-kingdom-2027",
     lineupSource: { url: "https://www.forbiddenkingdomfestival.com/lineup/", observedAt: "2026-11-23", official: true },
-    officialEvent: { website: "https://www.forbiddenkingdomfestival.com/", observedAt: "2026-11-23" },
+    officialEvent: { website: "https://www.forbiddenkingdomfestival.com/", tickets: "https://www.forbiddenkingdomfestival.com/passes/", observedAt: "2026-11-23" },
     name: "Forbidden Kingdom 2027",
     shortName: "Forbidden Kingdom",
     brand: "Forbidden Kingdom",

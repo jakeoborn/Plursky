@@ -91,7 +91,9 @@
   const CONFIG = {
     id: "jackpot-2026",
     lineupSource: { url: "https://jackpotfestlv.com/lineup/", observedAt: "2026-12-23", official: true },
-    officialEvent: { website: "https://jackpotfestlv.com/", observedAt: "2026-12-23" },
+    // Eventim's wl. pages open only with the organizer's own afflky key, as its
+    // site links them; without it the page says the event does not exist.
+    officialEvent: { website: "https://jackpotfestlv.com/", tickets: "https://wl.eventim.us/event/RVLTN-Presents-JACKPOT-18/704183?afflky=RVLTNEvents", observedAt: "2026-12-24" },
     name: "Jackpot Festival 2026",
     shortName: "Jackpot",
     brand: "Jackpot Festival",
