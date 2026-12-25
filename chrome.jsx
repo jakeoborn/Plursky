@@ -1059,12 +1059,13 @@ function _duoInitials(name) {
   return pick.map(w => w.match(/[A-Za-z0-9]/)[0].toUpperCase()).join("") || "?";
 }
 // The current festival's identity colour (registry accent), for initials.
-function _duoFaceAccent() {
-  try {
-    const id = typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id;
-    const e = id && (typeof FESTIVALS_REGISTRY !== "undefined" ? FESTIVALS_REGISTRY : []).find(f => f && f.config && f.config.id === id);
-    return e && /^#[0-9a-f]{6}$/i.test(e.accent || "") ? e.accent : null;
-  } catch { return null; }
+// No photo: each act keeps one colour of the night sky, picked from its name,
+// so a lineup of initials still reads as different people.
+const _NIGHT_TINTS = ["#E0559B", "#9A7BF0", "#F08A4B", "#3FC2AC", "#5B9BEE", "#EBB840"];
+function _nightTint(name) {
+  let h = 0;
+  for (const c of String(name || "")) h = (h * 31 + c.codePointAt(0)) >>> 0;
+  return _NIGHT_TINTS[h % _NIGHT_TINTS.length];
 }
 function DuoFace({ name, size, ring = "", style, className = "" }) {
   const resolved = useArtistPhoto(name);
@@ -1077,7 +1078,7 @@ function DuoFace({ name, size, ring = "", style, className = "" }) {
   return (
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
       data-photo-source={photo ? (rec?.source || "") : "initials"}
-      style={{ ...(!photo && _duoFaceAccent() ? { "--face-acc": _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
+      style={{ ...(!photo ? { "--face-acc": _nightTint(name) } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
       {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );

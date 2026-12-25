@@ -95,7 +95,11 @@ function _ArtFace({
   return React.createElement("span", {
     className: "duo-av",
     "aria-hidden": "true",
+    "data-photo-source": rec ? rec.source : "initials",
     style: {
+      ...(rec ? {} : {
+        "--face-acc": _nightTint(name)
+      }),
       width: size,
       height: size,
       fontSize: Math.round(size * 0.32)
