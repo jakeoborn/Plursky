@@ -19,6 +19,7 @@
 
 const CLIENT_ID = Deno.env.get("SPOTIFY_CLIENT_ID") || "2219c68606c54629a8799f467a996a81";
 const DAY_MS = 24 * 60 * 60 * 1000;
+const SOLE_PAGES = 3;
 
 const EXACT_ORIGINS = new Set([
   "https://plursky.com",
@@ -80,31 +81,49 @@ Deno.serve(async (req) => {
   const secret = spotifySecret();
   if (!secret) return json({ error: "not_configured" }, 503);
 
-  const name = (new URL(req.url).searchParams.get("name") || "").trim().slice(0, 120);
-  const key = foldName(name);
-  if (!key) return json({ error: "missing_name" }, 400);
+  const params = new URL(req.url).searchParams;
+  const name = (params.get("name") || "").trim().slice(0, 120);
+  // `sole=1`: the caller also needs to know that nobody else has this name.
+  const sole = params.get("sole") === "1";
+  const nameKey = foldName(name), key = nameKey + (sole ? "|sole" : "");
+  if (!nameKey) return json({ error: "missing_name" }, 400);
 
   const hit = memo.get(key);
   if (hit && Date.now() - hit.at < DAY_MS) return json(hit.body, 200, { "Cache-Control": "public, max-age=86400" });
 
   try {
-    const q = new URLSearchParams({ q: name, type: "artist", limit: "10" });
-    let res = await fetch("https://api.spotify.com/v1/search?" + q, { headers: { Authorization: "Bearer " + await appToken(secret) } });
-    if (res.status === 401) { token = null; res = await fetch("https://api.spotify.com/v1/search?" + q, { headers: { Authorization: "Bearer " + await appToken(secret) } }); }
+    const search = async (offset: number) => fetch("https://api.spotify.com/v1/search?" +
+      new URLSearchParams({ q: name, type: "artist", limit: "10", offset: String(offset) }), { headers: { Authorization: "Bearer " + await appToken(secret) } });
+    let res = await search(0);
+    if (res.status === 401) { token = null; res = await search(0); }
     if (res.status === 429) return json({ error: "rate_limited" }, 429, { "Retry-After": res.headers.get("Retry-After") || "30" });
     if (!res.ok) return json({ error: "upstream_" + res.status }, 502);
-    const items: any[] = (await res.json())?.artists?.items || [];
+    const first = (await res.json())?.artists;
+    const items: any[] = first?.items || [];
     // Spotify ranks by relevance; the first exact-name artist with a photo.
-    // `only` says no other artist in the answer has this name. The public
-    // artist pages need it: with a namesake about, the first one is a guess.
-    const same = items.filter(a => a && foldName(a.name) === key);
+    const exact = (list: any[]) => list.filter(a => a && foldName(a.name) === nameKey);
+    const same = exact(items);
     const m = same.find(a => Array.isArray(a.images) && a.images.length);
     const img = m ? [...m.images].sort((a, b) => (a.width || 0) - (b.width || 0)).find(i => (i.width || 0) >= 300) || m.images[0] : null;
+    // `only` says no other artist has this name, which the public artist pages
+    // need: with a namesake about, the first one is a guess. Ten results do not
+    // show that, so the next SOLE_PAGES pages are read too. A page that cannot be
+    // read leaves the question open, so the answer is no, and is not remembered.
+    let only = false, sure = true;
+    if (sole && m && same.length === 1) {
+      const offsets = Array.from({ length: SOLE_PAGES }, (_, i) => (i + 1) * 10).filter(o => o < Number(first?.total ?? Infinity));
+      const more = await Promise.all(offsets.map(async o => {
+        const r = await search(o).catch(() => null);
+        return r?.ok ? ((await r.json().catch(() => null))?.artists?.items ?? null) : null;
+      }));
+      sure = more.every(Array.isArray);
+      only = sure && !more.some(list => exact(list).some(a => a.id !== m.id));
+    }
     const body = m && img
-      ? { url: img.url, spotifyId: m.id, spotifyUrl: m.external_urls?.spotify || `https://open.spotify.com/artist/${m.id}`, only: same.length === 1 }
+      ? { url: img.url, spotifyId: m.id, spotifyUrl: m.external_urls?.spotify || `https://open.spotify.com/artist/${m.id}`, ...(sole ? { only } : {}) }
       : { url: null };
-    memo.set(key, { at: Date.now(), body });
-    return json(body, 200, { "Cache-Control": "public, max-age=86400" });
+    if (sure) memo.set(key, { at: Date.now(), body });
+    return json(body, 200, { "Cache-Control": sure ? "public, max-age=86400" : "no-store" });
   } catch (err) {
     return json({ error: "upstream_failed", detail: String(err).slice(0, 120) }, 502);
   }

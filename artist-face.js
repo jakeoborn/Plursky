@@ -45,7 +45,7 @@
     };
     img.src = d.url;
   }
-  fetch(FN + encodeURIComponent(name)).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+  fetch(FN + encodeURIComponent(name) + (known ? "" : "&sole=1")).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
     if (!d || !IMG.test(d.url || "") || !ID.test(d.spotifyId || "")) return;
     if (known ? d.spotifyId === known : d.only === true) show(d);
   }).catch(function () {});
