@@ -50,6 +50,7 @@ const ADDRESSES = readJson(path.join(HIST, 'venue-addresses.json')).editions;
 for (const [id, a] of Object.entries(ADDRESSES)) {
   if (CAL.get(id)?.venue !== a.venue) throw new Error(`venue-addresses.json: ${id} is at "${CAL.get(id)?.venue || 'no recorded venue'}", not "${a.venue}"`);
   if (!a.editionSource || !a.addressSources?.length) throw new Error(`venue-addresses.json: ${id} has no source`);
+  if (a.eventStatus && a.eventStatus !== 'EventScheduled') throw new Error(`venue-addresses.json: ${id} has an unknown eventStatus "${a.eventStatus}"`);
 }
 // Every registry festival has a /f/<id>/ page (gen-festival-pages.mjs).
 const FEST_PAGES = new Set(loadRegistry(ROOT).REG.map(e => e.config.id));
@@ -212,7 +213,7 @@ function editionPage(row) {
   const fest = row.festivalName, year = row.year, fid = row.festivalId;
   const cal = CAL.get(row.id) || {};
   const venue = cal.venue || null;
-  const address = ADDRESSES[row.id]?.address;
+  const address = ADDRESSES[row.id]?.address, eventStatus = ADDRESSES[row.id]?.eventStatus;
   const street = address ? (address.addressRegion ? [address.streetAddress, address.addressLocality, [address.addressRegion, address.postalCode].filter(Boolean).join(' ')]
     : [address.streetAddress, [address.postalCode, address.addressLocality].filter(Boolean).join(' ')]).join(', ') : '';
   const first = ed.days[0]?.date, last = ed.days[ed.days.length - 1]?.date;
@@ -344,6 +345,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
     ] },
     { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url,
       startDate: first, endDate: last, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      ...(eventStatus && { eventStatus: `https://schema.org/${eventStatus}` }),
       ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },
   ];
