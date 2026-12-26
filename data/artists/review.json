@@ -5488,6 +5488,34 @@
   "why": "Whether the second name is a billed act or a guest is not settled by the source."
  },
  {
+  "id": "summerfest-2011:d1:harley-davidson-roadhouse:1600:leroy-airmaster-with-greg-koch",
+  "printed": "Leroy Airmaster with Greg Koch",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Summerfest 2011's newspaper schedule prints it on one line; whether it is one billing or an act and a guest is not checked yet."
+ },
+ {
+  "id": "summerfest-2011:d1:potawatomi-bingo-casino-stage-and-pavilion:1200:elements-with-ellen-winter",
+  "printed": "Elements with Ellen Winter",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Summerfest 2011's newspaper schedule prints it on one line; whether it is one billing or an act and a guest is not checked yet."
+ },
+ {
+  "id": "summerfest-2011:d3:harley-davidson-roadhouse:1600:big-bob-and-the-ballroom-blitz-with-greg-koch",
+  "printed": "Big Bob & the Ballroom Blitz with Greg Koch",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Summerfest 2011's newspaper schedule prints it on one line; whether it is one billing or an act and a guest is not checked yet."
+ },
+ {
+  "id": "summerfest-2011:d7:marcus-amphitheater:1930:florence-the-machine",
+  "printed": "Florence + the Machine",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "summerfest-2014:d1:harley-davidson-roadhouse:1600:ahvantsoul-with-jon-pierre-gee-and-kat-webb",
   "printed": "AhVantSoul with Jon Pierre Gee and Kat Webb",
   "reason": "feat / with billing",
@@ -7588,6 +7616,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:ume",
+  "printed": "Ume",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at Summerfest 2011 (from a newspaper schedule) and at another festival brand. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+ },
+ {
   "id": "key:nao",
   "printed": "NAO",
   "reason": "very short name billed at more than one festival brand",
@@ -8454,6 +8489,13 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:k-os",
+  "printed": "K-OS",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Medusa 2026 bills a Spanish club DJ as K-OS; k-os is also a Canadian rapper, and other festivals bill the name. Not checked yet."
  },
  {
   "id": "key:s-p-y",

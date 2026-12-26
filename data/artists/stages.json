@@ -4647,6 +4647,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "das-energi:temple-of-boom",
+     "names": [
+      {
+       "printed": "Temple of Boom",
+       "editions": [
+        "das-energi-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "das-energi:the-bass-connection",
+     "names": [
+      {
+       "printed": "The Bass Connection",
+       "editions": [
+        "das-energi-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "das-energi:mechanized-vip-lounge",
+     "names": [
+      {
+       "printed": "Mechanized VIP Lounge",
+       "editions": [
+        "das-energi-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -9054,6 +9093,58 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:the-crystal-spire",
+     "names": [
+      {
+       "printed": "The Crystal Spire",
+       "editions": [
+        "forbidden-kingdom-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:the-dragon-s-lair",
+     "names": [
+      {
+       "printed": "The Dragon's Lair",
+       "editions": [
+        "forbidden-kingdom-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:the-forbidden-realm",
+     "names": [
+      {
+       "printed": "The Forbidden Realm",
+       "editions": [
+        "forbidden-kingdom-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "forbidden-kingdom:the-mystic-garden",
+     "names": [
+      {
+       "printed": "The Mystic Garden",
+       "editions": [
+        "forbidden-kingdom-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -11623,6 +11714,32 @@
        "printed": "No set time found",
        "editions": [
         "kappa-futurfestival-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "kappa-futurfestival:kappa-stage",
+     "names": [
+      {
+       "printed": "KAPPA Stage",
+       "editions": [
+        "kappa-futurfestival-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "kappa-futurfestival:house-stage",
+     "names": [
+      {
+       "printed": "HOUSE Stage",
+       "editions": [
+        "kappa-futurfestival-2017"
        ]
       }
      ],
@@ -14878,6 +14995,84 @@
        "printed": "No set time found",
        "editions": [
         "medusa-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "medusa:beach-club-by-idealista",
+     "names": [
+      {
+       "printed": "Beach Club by Idealista",
+       "editions": [
+        "medusa-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "medusa:beyond-by-pepsi",
+     "names": [
+      {
+       "printed": "Beyond by Pepsi",
+       "editions": [
+        "medusa-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "medusa:the-club-by-vertigo-plato-o-plomo",
+     "names": [
+      {
+       "printed": "The Club by Vertigo Plato o Plomo",
+       "editions": [
+        "medusa-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "medusa:arcade-land-by-budweiser",
+     "names": [
+      {
+       "printed": "Arcade Land by Budweiser",
+       "editions": [
+        "medusa-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "medusa:resonance-by-cutty-sark",
+     "names": [
+      {
+       "printed": "Resonance by Cutty Sark",
+       "editions": [
+        "medusa-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "medusa:apsaras-by-negrita",
+     "names": [
+      {
+       "printed": "Apsaras by Negrita",
+       "editions": [
+        "medusa-2026"
        ]
       }
      ],
@@ -19536,6 +19731,45 @@
        "printed": "CASCIO INTERSTATE MUSIC GROOVE GARAGE",
        "editions": [
         "summerfest-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:cascio-interstate-music-groove-stage",
+     "names": [
+      {
+       "printed": "Cascio Interstate Music Groove Stage",
+       "editions": [
+        "summerfest-2011"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:m-and-i-classic-rock-stage",
+     "names": [
+      {
+       "printed": "M&I Classic Rock Stage",
+       "editions": [
+        "summerfest-2011"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "summerfest:summerfest-rock-stage",
+     "names": [
+      {
+       "printed": "Summerfest Rock Stage",
+       "editions": [
+        "summerfest-2011"
        ]
       }
      ],

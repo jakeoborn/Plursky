@@ -270,7 +270,7 @@
     "year": 2026,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-08-13",
@@ -288,6 +288,30 @@
         "2026-08-16",
         "Sunday"
       ]
-    ]
+    ],
+    "coverage": {
+      "asOf": "2026-12-26",
+      "missing": [
+        {
+          "stage": "Acts with no stage named",
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "when": "the timetable lists 47 more acts with no stage or time"
+        }
+      ]
+    },
+    "billedWithoutTime": {
+      "why": "The timetable gives some acts the lineup billed no set time; they are kept from the lineup with no time.",
+      "sameAs": {
+        "Relajita": "Relajadita"
+      }
+    },
+    "billingSpellings": {
+      "Olivier Heldens": "Oliver Heldens"
+    },
+    "billingSpellingsWhy": "The timetable's misspelling of an act its own lineup bills."
   }
 }

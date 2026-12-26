@@ -65,8 +65,7 @@
     "year": 2011,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-06-29",
@@ -87,10 +86,6 @@
       [
         "2011-07-03",
         "Sunday"
-      ],
-      [
-        "2011-07-04",
-        "Monday"
       ],
       [
         "2011-07-05",
@@ -116,7 +111,20 @@
         "2011-07-10",
         "Sunday"
       ]
-    ]
+    ],
+    "closedDays": [
+      {
+        "date": "2011-07-04",
+        "why": "The festival did not open on Monday, July 4, 2011: the Milwaukee Journal Sentinel prints a schedule for each day from June 29 to July 3 and July 5 to 10."
+      }
+    ],
+    "sharedBills": {
+      "stages": [
+        "Cascio Interstate Music Groove Stage",
+        "Marcus Amphitheater"
+      ],
+      "why": "The source prints one start time for a whole bill, so it is when the bill starts, not when each act played."
+    }
   },
   "summerfest-2012": {
     "festivalId": "summerfest",
