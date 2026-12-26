@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "Europe/Rome",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,31 +20,33 @@
  ],
  "stages": [
   {
-   "id": "kappa-futurfestival-2017:jagermeister-stage",
-   "name": "Jägermeister Stage"
+   "id": "kappa-futurfestival-2017:kappa-stage",
+   "name": "KAPPA Stage"
   },
   {
    "id": "kappa-futurfestival-2017:burn-stage",
-   "name": "Burn Stage"
+   "name": "BURN Stage"
   },
   {
    "id": "kappa-futurfestival-2017:house-stage",
-   "name": "House Stage"
+   "name": "HOUSE Stage"
   }
  ],
  "artists": [
+  {
+   "id": "kappa-futurfestival-2017:gandalf",
+   "name": "Gandalf",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ]
+  },
   {
    "id": "kappa-futurfestival-2017:carl-cox",
    "name": "Carl Cox",
    "key": "carl-cox",
    "performers": [
     "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
    ]
   },
   {
@@ -53,26 +55,6 @@
    "key": "fatboy-slim",
    "performers": [
     "fatboy-slim"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:ilario-alicante",
-   "name": "Ilario Alicante",
-   "key": "ilario-alicante",
-   "performers": [
-    "ilario-alicante"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
    ]
   },
   {
@@ -81,12 +63,14 @@
    "key": "jamie-jones",
    "performers": [
     "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
    ]
   },
   {
@@ -95,12 +79,6 @@
    "key": "nina-kraviz",
    "performers": [
     "nina-kraviz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
    ]
   },
   {
@@ -109,12 +87,14 @@
    "key": "sasha-and-john-digweed",
    "performers": [
     "sasha-and-john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:jonny-n-travis",
+   "name": "Jonny N’Travis",
+   "key": "jonny-n-travis",
+   "performers": [
+    "jonny-n-travis"
    ]
   },
   {
@@ -123,40 +103,6 @@
    "key": "honey-dijon",
    "performers": [
     "honey-dijon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:jackmaster",
-   "name": "Jackmaster",
-   "key": "jackmaster",
-   "performers": [
-    "jackmaster"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:kolsch",
-   "name": "Kölsch",
-   "key": "kolsch",
-   "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
    ]
   },
   {
@@ -165,55 +111,64 @@
    "key": "the-black-madonna",
    "performers": [
     "the-black-madonna"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
    ]
   },
   {
    "id": "kappa-futurfestival-2017:seth-troxler-b2b-the-martinez-brothers",
-   "name": "Seth Troxler B2B The Martinez Brothers",
+   "name": "Seth Troxler b2b The Martinez Brothers",
    "key": "seth-troxler-b2b-the-martinez-brothers",
    "performers": [
     "seth-troxler",
     "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2017:boo-williams",
-   "name": "Boo Williams",
-   "key": "boo-williams",
+   "id": "kappa-futurfestival-2017:jackmaster",
+   "name": "Jackmaster",
+   "key": "jackmaster",
    "performers": [
+    "jackmaster"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:mdc",
+   "name": "MDC",
+   "key": "mdc",
+   "performers": [
+    "mdc"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:rude",
+   "name": "Rude",
+   "key": "rude",
+   "performers": [
+    "rude"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:moreno-pezzolato",
+   "name": "Moreno Pezzolato",
+   "key": "moreno-pezzolato",
+   "performers": [
+    "moreno-pezzolato"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:glenn-underground-b2b-boo-williams",
+   "name": "Glenn Underground b2b Boo Williams",
+   "key": "glenn-underground-b2b-boo-williams",
+   "performers": [
+    "glenn-underground",
     "boo-williams"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:house-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:glenn-underground",
-   "name": "Glenn Underground",
-   "key": "glenn-underground",
-   "performers": [
-    "glenn-underground"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:house-stage"
-    }
    ]
   },
   {
@@ -222,26 +177,14 @@
    "key": "masters-at-work",
    "performers": [
     "masters-at-work"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2017:house-stage"
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2017:maceo-plex",
-   "name": "Maceo Plex",
-   "key": "maceo-plex",
+   "id": "kappa-futurfestival-2017:lollino",
+   "name": "Lollino",
+   "key": "lollino",
    "performers": [
-    "maceo-plex"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
+    "lollino"
    ]
   },
   {
@@ -250,54 +193,6 @@
    "key": "marcel-dettmann",
    "performers": [
     "marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:joseph-capriati",
-   "name": "Joseph Capriati",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:paul-kalkbrenner",
-   "name": "Paul Kalkbrenner",
-   "key": "paul-kalkbrenner",
-   "performers": [
-    "paul-kalkbrenner"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2017:tale-of-us",
-   "name": "Tale of US",
-   "key": "tale-of-us",
-   "performers": [
-    "tale-of-us"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
    ]
   },
   {
@@ -306,26 +201,70 @@
    "key": "sven-vath",
    "performers": [
     "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:jagermeister-stage"
-    }
    ]
   },
   {
-   "id": "kappa-futurfestival-2017:ame-live",
-   "name": "Âme (live)",
-   "key": "ame-live",
+   "id": "kappa-futurfestival-2017:maceo-plex",
+   "name": "Maceo Plex",
+   "key": "maceo-plex",
    "performers": [
-    "ame-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
+    "maceo-plex"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:tale-of-us",
+   "name": "Tale of US",
+   "key": "tale-of-us",
+   "performers": [
+    "tale-of-us"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:paul-kalkbrenner",
+   "name": "Paul Kalkbrenner",
+   "key": "paul-kalkbrenner",
+   "performers": [
+    "paul-kalkbrenner"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:tapeout",
+   "name": "Tapeout",
+   "key": "tapeout",
+   "performers": [
+    "tapeout"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:denaila",
+   "name": "Denaila",
+   "key": "denaila",
+   "performers": [
+    "denaila"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:rills",
+   "name": "Rills",
+   "key": "rills",
+   "performers": [
+    "rills"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:marcelo-tag",
+   "name": "Marcelo Tag",
+   "key": "marcelo-tag",
+   "performers": [
+    "marcelo-tag"
    ]
   },
   {
@@ -334,12 +273,14 @@
    "key": "carola-pisaturo",
    "performers": [
     "carola-pisaturo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:ame-live",
+   "name": "ÂME Live",
+   "key": "ame-live",
+   "performers": [
+    "ame-live"
    ]
   },
   {
@@ -348,12 +289,6 @@
    "key": "dixon",
    "performers": [
     "dixon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
    ]
   },
   {
@@ -362,12 +297,30 @@
    "key": "mano-le-tough",
    "performers": [
     "mano-le-tough"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:burn-stage"
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:degio-s",
+   "name": "Degio’s",
+   "key": "degio-s",
+   "performers": [
+    "degio-s"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:the-taste",
+   "name": "The Taste",
+   "key": "the-taste",
+   "performers": [
+    "the-taste"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2017:claudio-chiavegato",
+   "name": "Claudio Chiavegato",
+   "key": "claudio-chiavegato",
+   "performers": [
+    "claudio-chiavegato"
    ]
   },
   {
@@ -376,38 +329,329 @@
    "key": "body-and-soul",
    "performers": [
     "body-and-soul"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2017:house-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:1200:gandalf",
+   "artistId": "kappa-futurfestival-2017:gandalf",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:1400:carl-cox",
+   "artistId": "kappa-futurfestival-2017:carl-cox",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "14:00",
+   "end": "16:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:1600:fatboy-slim",
+   "artistId": "kappa-futurfestival-2017:fatboy-slim",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:1730:jamie-jones",
+   "artistId": "kappa-futurfestival-2017:jamie-jones",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:1900:ilario-alicante",
+   "artistId": "kappa-futurfestival-2017:ilario-alicante",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:2030:nina-kraviz",
+   "artistId": "kappa-futurfestival-2017:nina-kraviz",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:kappa-stage:2200:sasha-and-john-digweed",
+   "artistId": "kappa-futurfestival-2017:sasha-and-john-digweed",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:burn-stage:1330:jonny-n-travis",
+   "artistId": "kappa-futurfestival-2017:jonny-n-travis",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:burn-stage:1500:honey-dijon",
+   "artistId": "kappa-futurfestival-2017:honey-dijon",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:burn-stage:1630:the-black-madonna",
+   "artistId": "kappa-futurfestival-2017:the-black-madonna",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:burn-stage:1800:kolsch",
+   "artistId": "kappa-futurfestival-2017:kolsch",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:burn-stage:1930:seth-troxler-b2b-the-martinez-brothers",
+   "artistId": "kappa-futurfestival-2017:seth-troxler-b2b-the-martinez-brothers",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "19:30",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:burn-stage:2230:jackmaster",
+   "artistId": "kappa-futurfestival-2017:jackmaster",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:house-stage:1200:mdc",
+   "artistId": "kappa-futurfestival-2017:mdc",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:house-stage:1400:rude",
+   "artistId": "kappa-futurfestival-2017:rude",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:house-stage:1530:moreno-pezzolato",
+   "artistId": "kappa-futurfestival-2017:moreno-pezzolato",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:house-stage:1700:glenn-underground-b2b-boo-williams",
+   "artistId": "kappa-futurfestival-2017:glenn-underground-b2b-boo-williams",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "17:00",
+   "end": "20:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d1:house-stage:2000:masters-at-work",
+   "artistId": "kappa-futurfestival-2017:masters-at-work",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "20:00",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:1200:lollino",
+   "artistId": "kappa-futurfestival-2017:lollino",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:1330:marcel-dettmann",
+   "artistId": "kappa-futurfestival-2017:marcel-dettmann",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:1500:sven-vath",
+   "artistId": "kappa-futurfestival-2017:sven-vath",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "15:00",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:1800:maceo-plex",
+   "artistId": "kappa-futurfestival-2017:maceo-plex",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:1930:tale-of-us",
+   "artistId": "kappa-futurfestival-2017:tale-of-us",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:2100:paul-kalkbrenner",
+   "artistId": "kappa-futurfestival-2017:paul-kalkbrenner",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:kappa-stage:2230:joseph-capriati",
+   "artistId": "kappa-futurfestival-2017:joseph-capriati",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:kappa-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:1200:tapeout",
+   "artistId": "kappa-futurfestival-2017:tapeout",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "12:00",
+   "end": "13:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:1330:denaila",
+   "artistId": "kappa-futurfestival-2017:denaila",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "13:30",
+   "end": "15:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:1500:rills",
+   "artistId": "kappa-futurfestival-2017:rills",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "15:00",
+   "end": "16:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:1630:marcelo-tag",
+   "artistId": "kappa-futurfestival-2017:marcelo-tag",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "16:30",
+   "end": "18:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:1800:carola-pisaturo",
+   "artistId": "kappa-futurfestival-2017:carola-pisaturo",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:1930:ame-live",
+   "artistId": "kappa-futurfestival-2017:ame-live",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:2030:dixon",
+   "artistId": "kappa-futurfestival-2017:dixon",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "20:30",
+   "end": "22:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:burn-stage:2230:mano-le-tough",
+   "artistId": "kappa-futurfestival-2017:mano-le-tough",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:burn-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:house-stage:1200:degio-s",
+   "artistId": "kappa-futurfestival-2017:degio-s",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:house-stage:1400:the-taste",
+   "artistId": "kappa-futurfestival-2017:the-taste",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "14:00",
+   "end": "15:30"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:house-stage:1530:claudio-chiavegato",
+   "artistId": "kappa-futurfestival-2017:claudio-chiavegato",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "kappa-futurfestival-2017:d2:house-stage:1700:body-and-soul",
+   "artistId": "kappa-futurfestival-2017:body-and-soul",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2017:house-stage",
+   "start": "17:00",
+   "end": "00:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "lostingroove.com",
-   "url": "https://lostingroove.com/2017/06/21/kappa-futurfestival-2017-le-informazioni-sulla-line-up-completa-e-progetti-speciali/",
-   "title": "Kappa FuturFestival 2017 – Le informazioni sulla line up completa e progetti speciali",
-   "publisher": "Lost In Groove",
-   "published": "2017-06-21",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "e689b06dd7f46409ef6fe0e9144cb9bac8ae2477d44b493994182a3e28797725",
-   "bytes": 2913
+   "site": "outsidersweb.it",
+   "url": "https://outsidersweb.it/2017/07/07/kappa-futurfestival-tutti-gli-orari/",
+   "title": "Kappa FuturFestival 2017: tutti gli orari",
+   "publisher": "OUTsiders webzine",
+   "published": "2017-07-07",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "70aea036cd17913680bb75c59ec026101679b946d839e1d8c978f78e62a92816",
+   "bytes": 4307
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://lostingroove.com/2017/06/21/kappa-futurfestival-2017-le-informazioni-sulla-line-up-completa-e-progetti-speciali/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "e689b06dd7f46409ef6fe0e9144cb9bac8ae2477d44b493994182a3e28797725"
+    "page": "schedule",
+    "url": "https://outsidersweb.it/2017/07/07/kappa-futurfestival-tutti-gli-orari/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "70aea036cd17913680bb75c59ec026101679b946d839e1d8c978f78e62a92816"
    }
   ]
  }

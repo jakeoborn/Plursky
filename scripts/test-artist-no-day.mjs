@@ -10,7 +10,10 @@
 //
 // A FIXTURE act, not Escape's live data: Escape's acts gain days the moment
 // its set times publish, and a test pinned to them would go vacuous then.
-// Cases: no day; a day but no set time; a control act with both.
+// Cases: no day; a day but no set time; a control act with both; a
+// lineup-only act (provisional, no stage) whose day the festival announced.
+// Then every festival in the app: an act's day is announced unless its lineup
+// is the one bucket labelled "TBA" (no day split published) or it has no day.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -58,8 +61,10 @@ try {
     const noTime = { ...base, id: "fixture-no-time-act", name: "Fixture No Time Act", day: window.DAYS[0].n, start: null, end: null };
     // W11: no stage either (a lineup-only festival's act). The card says what is missing once.
     const noStage = { ...base, stage: null, id: "fixture-no-stage-act", name: "Fixture No Stage Act", day: null, start: null, end: null };
-    window.ARTISTS = [...window.ARTISTS, noDay, noTime, noStage];
-    return { noDay, noTime, noStage };
+    // Lollapalooza India 2027's shape: the poster splits the days, no stages or times.
+    const lineupDay = { ...base, stage: null, id: "fixture-lineup-day-act", name: "Fixture Lineup Day Act", day: window.DAYS[0].n, start: "", end: "", provisional: true };
+    window.ARTISTS = [...window.ARTISTS, noDay, noTime, noStage, lineupDay];
+    return { noDay, noTime, noStage, lineupDay };
   });
 
   const open = async (a) => {
@@ -102,6 +107,28 @@ try {
   check(nt.text.includes("SET TIME NOT PUBLISHED") && !nt.text.includes("DAY + SET TIME NOT PUBLISHED"), "no-time act: names its day and says the set time is not published");
   check(nt.schedule, "no-time act: keeps the SCHEDULE jump to its day");
   check(nt.pill.length === 1 && nt.pill[0] === `DAY ${fixtures.noTime.day}`, `no-time act: the hero pill is exactly its day, no placeholder time (got ${JSON.stringify(nt.pill)})`);
+
+  const ld = await open(fixtures.lineupDay);
+  const dayName = await page.evaluate(n => FESTIVAL_CONFIG.dayDates[n].name, fixtures.lineupDay.day);
+  check(ld.errs.length === 0, `lineup-only act: the artist screen throws nothing (got ${JSON.stringify(ld.errs)})`);
+  check(ld.pill.length === 1 && ld.pill[0] === `DAY ${fixtures.lineupDay.day}`, `lineup-only act: the hero pill is its announced day (got ${JSON.stringify(ld.pill)})`);
+  check(ld.card.includes(dayName) && ld.card.includes("STAGE + SET TIME NOT PUBLISHED") && !/DAY, STAGE|Not on the schedule/i.test(ld.card), `lineup-only act: the set card names ${dayName} and says only the stage and set time are missing (got ${JSON.stringify(ld.card)})`);
+
+  const sweep = await page.evaluate(() => {
+    const out = { festivals: 0, announced: 0, bucket: 0, none: 0, wrong: [] };
+    for (const [id, ds] of Object.entries(_DATA_SETS)) {
+      const days = _daysFor(ds.config); out.festivals++;
+      for (const a of ds.artists || []) {
+        const kind = a.day == null ? "none" : ds.config.dayDates?.[a.day]?.short === "TBA" ? "bucket" : "announced";
+        out[kind]++;
+        const got = announcedDay(a, days);
+        if ((kind === "announced") !== !!got || (got && got.n !== a.day)) out.wrong.push(`${id}: ${a.name}`);
+      }
+    }
+    return out;
+  });
+  check(sweep.wrong.length === 0, `every festival: the announced day shows, and only that (wrong: ${JSON.stringify(sweep.wrong.slice(0, 5))})`);
+  check(sweep.announced > 0 && sweep.bucket > 0 && sweep.none > 0, `every festival: the sweep saw all three cases (${JSON.stringify(sweep)})`);
 
   const c = await open(control);
   check(c.errs.length === 0, "control: a timed act's screen throws nothing");

@@ -1,23 +1,22 @@
 {
   "id": "defqon1-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "de.wikipedia.org",
-    "url": "https://de.wikipedia.org/wiki/Defqon.1",
-    "title": "Defqon.1",
-    "publisher": "Wikipedia (German)",
-    "published": "2026-08-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "mixesdb.com",
+    "url": "https://www.mixesdb.com/w/MixesDB:Line-ups/Defqon_1",
+    "title": "Line-ups/Defqon 1",
+    "publisher": "MixesDB",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "45b557131445cc95187dc9d8e1a089bdf14341d8fc0b4b01b694b90f0a7b149d",
-    "bytes": 1724
+    "sha256": "b157a5ed9827c77683f4738df11494af8f7c5b0176ed8e251d2ceb362fd724c9",
+    "bytes": 2974
   },
   "printed": {
     "days": {
-      "1": "12. Juni 2010"
+      "1": "2010-06-12"
     }
   },
   "datesFrom": {
@@ -29,22 +28,23 @@
     "evidence": "https://www.nu.nl/algemeen/2268761/bijna-tachtig-arrestaties-op-dancefeest.html",
     "published": "2010-06-13"
   },
-  "note": "The German Wikipedia article's lineup for the one-day festival on 12 June 2010 at Almere beach, per stage, printed with acts run together and split here at each act; hosts are left out, and the date is the page date Exa gave.",
+  "note": "Host lines are not acts.",
   "verified": {
     "billings": 99,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 100
   },
   "stageOrder": [
     "Red",
-    "Black",
     "Blue",
-    "Silver",
-    "Green",
-    "Brown",
-    "Purple",
+    "Black",
     "Grey",
     "Orange",
-    "White",
+    "Brown",
+    "Green",
+    "Silver",
+    "Purple",
+    "White - Qlub Underground",
     "Heineken Star Club"
   ],
   "dropped": []

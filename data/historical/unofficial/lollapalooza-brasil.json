@@ -212,5 +212,57 @@
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
     }
+  },
+  "lollapalooza-brasil-2015": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2015",
+    "year": 2015,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2015-03-28",
+        "Saturday"
+      ],
+      [
+        "2015-03-29",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    },
+    "billingSpellings": {
+      "Pharell Williams": "Pharrell Williams",
+      "E-cologik Vs Jakko": "E-cologyk vs jakko",
+      "DJ Anna": "Anna"
+    },
+    "billingSpellingsWhy": "The timetable prints \"Pharell Williams\", \"E-cologik Vs Jakko\" and \"DJ Anna\" for the acts the festival's own lineup bills as Pharrell Williams, E-cologyk vs jakko and Anna."
+  },
+  "lollapalooza-brasil-2018": {
+    "festivalId": "lollapalooza-brasil",
+    "name": "Lollapalooza Brasil 2018",
+    "year": 2018,
+    "timezone": "America/Sao_Paulo",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2018-03-23",
+        "Friday"
+      ],
+      [
+        "2018-03-24",
+        "Saturday"
+      ],
+      [
+        "2018-03-25",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   }
 }

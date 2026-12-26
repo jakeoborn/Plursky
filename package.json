@@ -9,7 +9,11 @@
     "cap:open": "npx cap open ios",
     "cap:build": "npm run cap:sync && npm run cap:open",
     "verify": "node scripts/verify.mjs",
-    "bump": "node scripts/bump.mjs"
+    "bump": "node scripts/bump.mjs",
+    "lint": "eslint \"*.jsx\"",
+    "typecheck": "node scripts/check-types.mjs",
+    "check": "node scripts/check.mjs",
+    "check:update": "node scripts/check.mjs --update"
   },
   "dependencies": {
     "@capacitor-community/apple-sign-in": "^6.0.0",
@@ -32,6 +36,8 @@
     "@babel/preset-react": "^8.0.1",
     "@capacitor/cli": "^6.2.4",
     "agent-device": "0.21.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
     "playwright": "^1.60.0",
     "typescript": "^6.0.3"
   },

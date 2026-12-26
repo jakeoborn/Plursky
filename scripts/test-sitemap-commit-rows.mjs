@@ -58,6 +58,7 @@ const cases = [
       if (n === t) throw new Error('fixture: index.html has no ?v= string to bump');
       return n;
     }), 1, /sitemap-lastmod\.json \(\/: fingerprint/],
+  ['about.html edited without regenerating', dir => edit(dir, 'about.html', t => t + '\n<!-- edited -->\n'), 1, /sitemap-lastmod\.json \(\/about\.html:/],
   ['terms.html edited without regenerating', dir => edit(dir, 'terms.html', t => t + '\n<!-- edited -->\n'), 1, /sitemap-lastmod\.json \(\/terms\.html:/],
   // #563: gen-festival-pages ran before gen-welcome-page, so the welcome row
   // fingerprinted the old page and plain --check still passed.

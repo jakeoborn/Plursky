@@ -97,7 +97,12 @@ export function lookback(rows, festivals, asOf) {
       }
       const sa = new Set(a.sets.map(x => stageFold(x.stage)).filter(Boolean)), sb = b.sets.map(x => stageFold(x.stage)).filter(Boolean);
       if (sa.size && sb.length && !sb.some(x => sa.has(x))) move.stageChange = true;
-      if (!a.sets.some(x => x.main) && b.sets.some(x => x.main)) move.toMain = true;
+      // "To the main stage" only when the year before played none of this
+      // year's main-flagged stages: the flag is sparse, so an unflagged
+      // printing of the same stage (ULTRA MAIN STAGE, then ULTRA Main Stage) is
+      // not a step up.
+      const mainB = new Set(b.sets.filter(x => x.main).map(x => stageFold(x.stage)));
+      if (!a.sets.some(x => x.main) && mainB.size && !a.sets.some(x => mainB.has(stageFold(x.stage)))) move.toMain = true;
       if (Object.keys(move).length) b.move = move;
     }
     festivalsOut.push({ brand: br, name: String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), years, steps });
@@ -127,7 +132,11 @@ export function lookback(rows, festivals, asOf) {
   const top = festivalsOut[0];
   if (top) facts.push({ k: 'regular', ids: top.steps.flatMap(s => s.sets.map(x => x.id)), label: 'Most years at one festival', value: `${top.name}`, sub: `${top.years.length} years: ${yearRange(top.years)}` });
   const closes = played.filter(x => x.closing);
-  if (closes.length) facts.push({ k: 'closing', ids: closes.map(x => x.id), label: 'Closed the stage', value: `${closes.length} time${closes.length === 1 ? '' : 's'}`, sub: 'last set on its stage that night' });
+  if (closes.length) {
+    const mains = closes.filter(x => x.main).length;
+    facts.push({ k: 'closing', ids: closes.map(x => x.id), label: 'Closed the stage', value: `${closes.length} time${closes.length === 1 ? '' : 's'}`,
+      sub: mains ? `last set on its stage that night; ${mains === closes.length ? (mains === 1 ? 'on the main stage' : 'all on the main stage') : `${mains} on the main stage`}` : 'last set on its stage that night' });
+  }
 
   return { played, timed, byYear, festivals: festivalsOut, facts };
 }
@@ -150,4 +159,52 @@ export function chartFrame(timed) {
   let lo = Math.floor(Math.min(...timed.map(x => x.n)) / 60) * 60, hi = Math.ceil(Math.max(...timed.map(x => x.n)) / 60) * 60;
   while (hi - lo < 360) { if (lo > 12 * 60) lo -= 60; if (hi - lo < 360) hi += 60; }
   return { lo, hi };
+}
+
+// The career map: one row per festival (brand) played in two or more years,
+// then one row for the festivals played once, one column per year from the
+// first played year to the last; each cell the strongest thing the rows say
+// about that year. Tiers, strongest first:
+//   close   closed its stage (the registry's closing flag)
+//   timed   a timed set
+//   billed  billed, no published time
+// "Main stage" stays off the map: the flag is set only where a source rules
+// it, so most main-stage sets carry none and a mark would mislead. A year the
+// act was not on that festival's records is empty: it says nothing about
+// whether they played.
+export const MAP_TIERS = ['close', 'timed', 'billed'];
+export const ONCE = '\u0000once';
+export function tierOf(x) {
+  return x.closing ? 'close' : x.n != null ? 'timed' : 'billed';
+}
+export function careerMap(L) {
+  const ys = L.played.map(x => x.year).filter(Boolean);
+  if (!ys.length) return null;
+  const y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const brands = [];
+  for (const x of L.played) if (x.brand && x.year && !brands.includes(x.brand)) brands.push(x.brand);
+  const yearsOf = br => new Set(L.played.filter(x => x.brand === br && x.year).map(x => x.year)).size;
+  const multi = brands.filter(br => yearsOf(br) >= 2), once = brands.filter(br => yearsOf(br) === 1);
+  const build = (key, name, mine, extra = {}) => {
+    const cells = new Map();
+    for (const x of mine) {
+      const c = cells.get(x.year) || { year: x.year, sets: [] };
+      c.sets.push(x);
+      cells.set(x.year, c);
+    }
+    for (const c of cells.values()) {
+      c.tier = MAP_TIERS[Math.min(...c.sets.map(x => MAP_TIERS.indexOf(tierOf(x))))];
+      c.sets.sort((a, b) => String(a.date).localeCompare(String(b.date)) || (a.n ?? 9e9) - (b.n ?? 9e9));
+    }
+    const years = [...cells.keys()].sort((a, b) => a - b);
+    return { brand: key, name, first: years[0], years, cells, ...extra };
+  };
+  const rows = multi.map(br => {
+    const mine = L.played.filter(x => x.brand === br && x.year);
+    return build(br, String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), mine);
+  });
+  // First festival first; the same first year, more years first.
+  rows.sort((a, b) => a.first - b.first || b.years.length - a.years.length || a.name.localeCompare(b.name));
+  if (once.length) rows.push(build(ONCE, `${once.length} more, once each`, L.played.filter(x => once.includes(x.brand) && x.year), { once: once.length }));
+  return { y0, y1, rows };
 }

@@ -5,7 +5,7 @@
     "year": 2010,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-08-06",
@@ -19,6 +19,19 @@
         "2010-08-08",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The printed schedule cuts off or leaves out these acts' times, or does not list them; each keeps the stage the lineup gave it, with no set time.",
+      "stages": {
+        "BMI Stage": "BMI",
+        "adidas Stage": "adidas",
+        "Perry's Stage": "Perry's",
+        "Kidzapalooza Stage": "Kidzapalooza"
+      }
+    },
+    "billingSpellings": {
+      "F**k Buttons": "Fuck Buttons"
+    },
+    "billingSpellingsWhy": "The picture masks two letters of the act's name; the lineup prints it in full."
   }
 }

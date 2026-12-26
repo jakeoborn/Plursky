@@ -25,7 +25,7 @@ const BASE = `http://127.0.0.1:${server.address().port}`;
 const PAGES = [
   ['/welcome/', 'night-dusk'], ['/artists/', 'night-booth'], ['/artists/lyny/', 'night-booth'], ['/artists/martin-garrix/', 'night-booth'], ['/artists/sara-landry/', 'night-booth'], ['/artists/above-and-beyond/', 'night-booth'], ['/genres/', 'night-speakers'], ['/genres/house/', 'night-speakers'],
   ['/past/', 'night-morning'], ['/past/acl-2015/', 'night-morning'], ['/past/tomorrowland-2015/', 'night-morning'], ['/no-such-page/', 'night-fog'], ['/plan.html', 'night-peak'], ['/share.html', 'night-fog'],
-  ['/privacy.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null], ['/f/tomorrowland-2027/', null],
+  ['/privacy.html', null], ['/about.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null], ['/f/tomorrowland-2027/', null],
   ['/plan.html#long', 'night-peak'], ['/index.html?tab=memories', 'night-prints'],
 ];
 let bad = 0, lines = 0;

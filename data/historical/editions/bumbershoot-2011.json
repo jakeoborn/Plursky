@@ -5,7 +5,7 @@
  "year": 2011,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,812 +23,47 @@
    "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2011:sky-church",
+   "name": "Sky Church"
+  },
+  {
+   "id": "bumbershoot-2011:emp-level-3",
+   "name": "EMP Level 3"
+  },
+  {
+   "id": "bumbershoot-2011:exhibition-hall",
+   "name": "Exhibition Hall"
+  },
+  {
+   "id": "bumbershoot-2011:fountain-lawn",
+   "name": "Fountain Lawn"
+  },
+  {
+   "id": "bumbershoot-2011:keyarena",
+   "name": "KeyArena"
+  },
+  {
+   "id": "bumbershoot-2011:fisher-green",
+   "name": "Fisher Green"
+  },
+  {
+   "id": "bumbershoot-2011:mural-amphitheatre",
+   "name": "Mural Amphitheatre"
+  },
+  {
+   "id": "bumbershoot-2011:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "bumbershoot-2011:ray-lamontagne-and-the-pariah-dogs",
-   "name": "Ray LaMontagne and the Pariah Dogs",
-   "key": "ray-lamontagne-and-the-pariah-dogs",
+   "id": "bumbershoot-2011:214",
+   "name": "214",
+   "key": "214",
    "performers": [
-    "ray-lamontagne-and-the-pariah-dogs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:minus-the-bear",
-   "name": "Minus the Bear",
-   "key": "minus-the-bear",
-   "performers": [
-    "minus-the-bear"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:mavis-staples",
-   "name": "Mavis Staples",
-   "key": "mavis-staples",
-   "performers": [
-    "mavis-staples"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:little-dragon",
-   "name": "Little Dragon",
-   "key": "little-dragon",
-   "performers": [
-    "little-dragon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:trombone-shorty-and-orleans-avenue",
-   "name": "Trombone Shorty and Orleans Avenue",
-   "key": "trombone-shorty-and-orleans-avenue",
-   "performers": [
-    "trombone-shorty-and-orleans-avenue"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:strfkr",
-   "name": "STRFKR",
-   "key": "strfkr",
-   "performers": [
-    "strfkr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:shabazz-palaces",
-   "name": "Shabazz Palaces",
-   "key": "shabazz-palaces",
-   "performers": [
-    "shabazz-palaces"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:warpaint",
-   "name": "Warpaint",
-   "key": "warpaint",
-   "performers": [
-    "warpaint"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:vusi-mahlasela",
-   "name": "Vusi Mahlasela",
-   "key": "vusi-mahlasela",
-   "performers": [
-    "vusi-mahlasela"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:marchfourth-marching-band",
-   "name": "MarchFourth Marching Band",
-   "key": "marchfourth-marching-band",
-   "performers": [
-    "marchfourth-marching-band"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:eyehategod",
-   "name": "Eyehategod",
-   "key": "eyehategod",
-   "performers": [
-    "eyehategod"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:nortec-collective-presents-bostich-fussible",
-   "name": "Nortec Collective Presents: Bostich + Fussible",
-   "key": "nortec-collective-presents-bostich-fussible",
-   "performers": [
-    "nortec-collective-presents-bostich-fussible"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:vasen",
-   "name": "Väsen",
-   "key": "vasen",
-   "performers": [
-    "vasen"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:champagne-champagne",
-   "name": "Champagne Champagne",
-   "key": "champagne-champagne",
-   "performers": [
-    "champagne-champagne"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:astronautalis",
-   "name": "Astronautalis",
-   "key": "astronautalis",
-   "performers": [
-    "astronautalis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:ps-i-love-you",
-   "name": "PS I Love You",
-   "key": "ps-i-love-you",
-   "performers": [
-    "ps-i-love-you"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:yuni-in-taxco",
-   "name": "Yuni in Taxco",
-   "key": "yuni-in-taxco",
-   "performers": [
-    "yuni-in-taxco"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:campfire-ok",
-   "name": "Campfire Ok",
-   "key": "campfire-ok",
-   "performers": [
-    "campfire-ok"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:meklit-hadero",
-   "name": "Meklit Hadero",
-   "key": "meklit-hadero",
-   "performers": [
-    "meklit-hadero"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:craft-spells",
-   "name": "Craft Spells",
-   "key": "craft-spells",
-   "performers": [
-    "craft-spells"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:caleb-klauder-country-band",
-   "name": "Caleb Klauder Country Band",
-   "key": "caleb-klauder-country-band",
-   "performers": [
-    "caleb-klauder-country-band"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:valient-thorr",
-   "name": "Valient Thorr",
-   "key": "valient-thorr",
-   "performers": [
-    "valient-thorr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:jayme-stone-room-of-wonders",
-   "name": "Jayme Stone: Room of Wonders",
-   "key": "jayme-stone-room-of-wonders",
-   "performers": [
-    "jayme-stone-room-of-wonders"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:pickwick",
-   "name": "Pickwick",
-   "key": "pickwick",
-   "performers": [
-    "pickwick"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:red-fang",
-   "name": "Red Fang",
-   "key": "red-fang",
-   "performers": [
-    "red-fang"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:scribes",
-   "name": "Scribes",
-   "key": "scribes",
-   "performers": [
-    "scribes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:wagons",
-   "name": "Wagons",
-   "key": "wagons",
-   "performers": [
-    "wagons"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:shelby-earl",
-   "name": "Shelby Earl",
-   "key": "shelby-earl",
-   "performers": [
-    "shelby-earl"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:free-the-robots",
-   "name": "Free the Robots",
-   "key": "free-the-robots",
-   "performers": [
-    "free-the-robots"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:witchburn",
-   "name": "Witchburn",
-   "key": "witchburn",
-   "performers": [
-    "witchburn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:emancipator",
-   "name": "Emancipator",
-   "key": "emancipator",
-   "performers": [
-    "emancipator"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:nice-nice",
-   "name": "Nice Nice",
-   "key": "nice-nice",
-   "performers": [
-    "nice-nice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:kris-orlowski-and-the-passenger-string-quartet",
-   "name": "Kris Orlowski and the Passenger String Quartet",
-   "key": "kris-orlowski-and-the-passenger-string-quartet",
-   "performers": [
-    "kris-orlowski-and-the-passenger-string-quartet"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:tomten",
-   "name": "Tomten",
-   "key": "tomten",
-   "performers": [
-    "tomten"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:pezzner",
-   "name": "Pezzner",
-   "key": "pezzner",
-   "performers": [
-    "pezzner"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:lawnchair-generals",
-   "name": "LawnChair Generals",
-   "key": "lawnchair-generals",
-   "performers": [
-    "lawnchair-generals"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:natasha-kmeto",
-   "name": "Natasha Kmeto",
-   "key": "natasha-kmeto",
-   "performers": [
-    "natasha-kmeto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-great-mundane",
-   "name": "The Great Mundane",
-   "key": "the-great-mundane",
-   "performers": [
-    "the-great-mundane"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:dj-nordic-soul",
-   "name": "DJ Nordic Soul",
-   "key": "dj-nordic-soul",
-   "performers": [
-    "dj-nordic-soul"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:wiz-khalifa",
-   "name": "Wiz Khalifa",
-   "key": "wiz-khalifa",
-   "performers": [
-    "wiz-khalifa"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:broken-social-scene",
-   "name": "Broken Social Scene",
-   "key": "broken-social-scene",
-   "performers": [
-    "broken-social-scene"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:macklemore-and-ryan-lewis",
-   "name": "Macklemore and Ryan Lewis",
-   "key": "macklemore-and-ryan-lewis",
-   "performers": [
-    "macklemore-and-ryan-lewis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-kills",
-   "name": "the Kills",
-   "key": "the-kills",
-   "performers": [
-    "the-kills"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:butthole-surfers",
-   "name": "Butthole Surfers",
-   "key": "butthole-surfers",
-   "performers": [
-    "butthole-surfers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:carbon-leaf",
-   "name": "Carbon Leaf",
-   "key": "carbon-leaf",
-   "performers": [
-    "carbon-leaf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:leon-russell",
-   "name": "Leon Russell",
-   "key": "leon-russell",
-   "performers": [
-    "leon-russell"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:toro-y-moi",
-   "name": "Toro y Moi",
-   "key": "toro-y-moi",
-   "performers": [
-    "toro-y-moi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:anti-flag",
-   "name": "Anti-Flag",
-   "key": "anti-flag",
-   "performers": [
-    "anti-flag"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:das-racist",
-   "name": "Das Racist",
-   "key": "das-racist",
-   "performers": [
-    "das-racist"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-lonely-forest",
-   "name": "the Lonely Forest",
-   "key": "the-lonely-forest",
-   "performers": [
-    "the-lonely-forest"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:vetiver",
-   "name": "Vetiver",
-   "key": "vetiver",
-   "performers": [
-    "vetiver"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:jessica-lea-mayfield",
-   "name": "Jessica Lea Mayfield",
-   "key": "jessica-lea-mayfield",
-   "performers": [
-    "jessica-lea-mayfield"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:dam-funk-master-blazter",
-   "name": "DåM-FunK + Master Blazter",
-   "key": "dam-funk-master-blazter",
-   "performers": [
-    "dam-funk-master-blazter"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:nomeansno",
-   "name": "NoMeansNo",
-   "key": "nomeansno",
-   "performers": [
-    "nomeansno"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:atari-teenage-riot",
-   "name": "Atari Teenage Riot",
-   "key": "atari-teenage-riot",
-   "performers": [
-    "atari-teenage-riot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:tennis",
-   "name": "Tennis",
-   "key": "tennis",
-   "performers": [
-    "tennis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:thee-oh-sees",
-   "name": "Thee Oh Sees",
-   "key": "thee-oh-sees",
-   "performers": [
-    "thee-oh-sees"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:mad-rad",
-   "name": "Mad Rad",
-   "key": "mad-rad",
-   "performers": [
-    "mad-rad"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-jim-jones-revue",
-   "name": "the Jim Jones Revue",
-   "key": "the-jim-jones-revue",
-   "performers": [
-    "the-jim-jones-revue"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:school-of-seven-bells",
-   "name": "School of Seven Bells",
-   "key": "school-of-seven-bells",
-   "performers": [
-    "school-of-seven-bells"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:joe-pug-and-the-hundred-mile-band",
-   "name": "Joe Pug and the Hundred Mile Band",
-   "key": "joe-pug-and-the-hundred-mile-band",
-   "performers": [
-    "joe-pug-and-the-hundred-mile-band"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:davila-666",
-   "name": "Davila 666",
-   "key": "davila-666",
-   "performers": [
-    "davila-666"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "214"
    ]
   },
   {
@@ -837,63 +72,6 @@
    "key": "agesandages",
    "performers": [
     "agesandages"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:wayne-horvitz-cafe-paloma-band",
-   "name": "Wayne Horvitz Cafe Paloma Band",
-   "key": "wayne-horvitz-cafe-paloma-band",
-   "performers": [
-    "wayne-horvitz-cafe-paloma-band"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:kore-ionz",
-   "name": "Kore Ionz",
-   "key": "kore-ionz",
-   "performers": [
-    "kore-ionz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:sol",
-   "name": "Sol",
-   "key": "sol",
-   "performers": [
-    "sol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:whalebones",
-   "name": "Whalebones",
-   "key": "whalebones",
-   "performers": [
-    "whalebones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -902,466 +80,30 @@
    "key": "allen-stone",
    "performers": [
     "allen-stone"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bumbershoot-2011:massy-ferguson",
-   "name": "Massy Ferguson",
-   "key": "massy-ferguson",
+   "id": "bumbershoot-2011:anti-flag",
+   "name": "Anti-Flag",
+   "key": "anti-flag",
    "performers": [
-    "massy-ferguson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anti-flag"
    ]
   },
   {
-   "id": "bumbershoot-2011:tycho",
-   "name": "Tycho",
-   "key": "tycho",
+   "id": "bumbershoot-2011:astronautalis",
+   "name": "Astronautalis",
+   "key": "astronautalis",
    "performers": [
-    "tycho"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "astronautalis"
    ]
   },
   {
-   "id": "bumbershoot-2011:thomas-marriott-s-human-spirit",
-   "name": "Thomas Marriott’s Human Spirit",
-   "key": "thomas-marriott-s-human-spirit",
+   "id": "bumbershoot-2011:atari-teenage-riot",
+   "name": "Atari Teenage Riot",
+   "key": "atari-teenage-riot",
    "performers": [
-    "thomas-marriott-s-human-spirit"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:kaylee-cole",
-   "name": "Kaylee Cole",
-   "key": "kaylee-cole",
-   "performers": [
-    "kaylee-cole"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:com-truise",
-   "name": "Com Truise",
-   "key": "com-truise",
-   "performers": [
-    "com-truise"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:lusine",
-   "name": "Lusine",
-   "key": "lusine",
-   "performers": [
-    "lusine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:htrk",
-   "name": "HTRK",
-   "key": "htrk",
-   "performers": [
-    "htrk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:gail-pettis-quartet",
-   "name": "Gail Pettis Quartet",
-   "key": "gail-pettis-quartet",
-   "performers": [
-    "gail-pettis-quartet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:kasey-anderson-and-the-honkies",
-   "name": "Kasey Anderson and the Honkies",
-   "key": "kasey-anderson-and-the-honkies",
-   "performers": [
-    "kasey-anderson-and-the-honkies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:shigeto",
-   "name": "Shigeto",
-   "key": "shigeto",
-   "performers": [
-    "shigeto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-sight-below",
-   "name": "the Sight Below",
-   "key": "the-sight-below",
-   "performers": [
-    "the-sight-below"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:dj-justin-timbreline",
-   "name": "DJ Justin Timbreline",
-   "key": "dj-justin-timbreline",
-   "performers": [
-    "dj-justin-timbreline"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:daryl-hall-and-john-oates",
-   "name": "Daryl Hall and John Oates",
-   "key": "daryl-hall-and-john-oates",
-   "performers": [
-    "daryl-hall-and-john-oates"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-presidents-of-the-united-states-of-america",
-   "name": "The Presidents of the United States of America",
-   "key": "the-presidents-of-the-united-states-of-america",
-   "performers": [
-    "the-presidents-of-the-united-states-of-america"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:the-reverend-horton-heat",
-   "name": "The Reverend Horton Heat",
-   "key": "the-reverend-horton-heat",
-   "performers": [
-    "the-reverend-horton-heat"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:fitz-and-the-tantrums",
-   "name": "Fitz and the Tantrums",
-   "key": "fitz-and-the-tantrums",
-   "performers": [
-    "fitz-and-the-tantrums"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:over-the-rhine",
-   "name": "Over the Rhine",
-   "key": "over-the-rhine",
-   "performers": [
-    "over-the-rhine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:phantogram",
-   "name": "Phantogram",
-   "key": "phantogram",
-   "performers": [
-    "phantogram"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:grant-lee-buffalo",
-   "name": "Grant Lee Buffalo",
-   "key": "grant-lee-buffalo",
-   "performers": [
-    "grant-lee-buffalo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:urge-overkill",
-   "name": "Urge Overkill",
-   "key": "urge-overkill",
-   "performers": [
-    "urge-overkill"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:charles-bradley",
-   "name": "Charles Bradley",
-   "key": "charles-bradley",
-   "performers": [
-    "charles-bradley"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:vendetta-red",
-   "name": "Vendetta Red",
-   "key": "vendetta-red",
-   "performers": [
-    "vendetta-red"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:sharon-van-etten",
-   "name": "Sharon Van Etten",
-   "key": "sharon-van-etten",
-   "performers": [
-    "sharon-van-etten"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:brite-futures",
-   "name": "Brite Futures",
-   "key": "brite-futures",
-   "performers": [
-    "brite-futures"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:dennis-coffey",
-   "name": "Dennis Coffey",
-   "key": "dennis-coffey",
-   "performers": [
-    "dennis-coffey"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:head-like-a-kite",
-   "name": "Head Like a Kite",
-   "key": "head-like-a-kite",
-   "performers": [
-    "head-like-a-kite"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:yacht",
-   "name": "YACHT",
-   "key": "yacht",
-   "performers": [
-    "yacht"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:greensky-bluegrass",
-   "name": "Greensky Bluegrass",
-   "key": "greensky-bluegrass",
-   "performers": [
-    "greensky-bluegrass"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:quadron",
-   "name": "Quadron",
-   "key": "quadron",
-   "performers": [
-    "quadron"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:ian-moore-and-the-lossy-coils",
-   "name": "Ian Moore & The Lossy Coils",
-   "key": "ian-moore-and-the-lossy-coils",
-   "performers": [
-    "ian-moore-and-the-lossy-coils"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:grand-hallway",
-   "name": "Grand Hallway",
-   "key": "grand-hallway",
-   "performers": [
-    "grand-hallway"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:you-am-i",
-   "name": "You Am I",
-   "key": "you-am-i",
-   "performers": [
-    "you-am-i"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:sallie-ford-and-the-sound-outside",
-   "name": "Sallie Ford and the Sound Outside",
-   "key": "sallie-ford-and-the-sound-outside",
-   "performers": [
-    "sallie-ford-and-the-sound-outside"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:my-goodness",
-   "name": "My Goodness",
-   "key": "my-goodness",
-   "performers": [
-    "my-goodness"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2011:lake",
-   "name": "LAKE",
-   "key": "lake",
-   "performers": [
-    "lake"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "atari-teenage-riot"
    ]
   },
   {
@@ -1370,115 +112,102 @@
    "key": "beat-connection",
    "performers": [
     "beat-connection"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2011:purity-ring",
-   "name": "Purity Ring",
-   "key": "purity-ring",
+   "id": "bumbershoot-2011:big-boi",
+   "name": "Big Boi",
+   "key": "big-boi",
    "performers": [
-    "purity-ring"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "big-boi"
    ]
   },
   {
-   "id": "bumbershoot-2011:truckasauras",
-   "name": "Truckasauras",
-   "key": "truckasauras",
+   "id": "bumbershoot-2011:brite-futures",
+   "name": "Brite Futures",
+   "key": "brite-futures",
    "performers": [
-    "truckasauras"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "brite-futures"
    ]
   },
   {
-   "id": "bumbershoot-2011:ravenna-woods",
-   "name": "Ravenna Woods",
-   "key": "ravenna-woods",
+   "id": "bumbershoot-2011:broken-social-scene",
+   "name": "Broken Social Scene",
+   "key": "broken-social-scene",
    "performers": [
-    "ravenna-woods"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "broken-social-scene"
    ]
   },
   {
-   "id": "bumbershoot-2011:lemolo",
-   "name": "Lemolo",
-   "key": "lemolo",
+   "id": "bumbershoot-2011:butthole-surfers",
+   "name": "Butthole Surfers",
+   "key": "butthole-surfers",
    "performers": [
-    "lemolo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "butthole-surfers"
    ]
   },
   {
-   "id": "bumbershoot-2011:splatinum",
-   "name": "SPLATINUM",
-   "key": "splatinum",
+   "id": "bumbershoot-2011:caleb-klauder-country-band",
+   "name": "Caleb Klauder Country Band",
+   "key": "caleb-klauder-country-band",
    "performers": [
-    "splatinum"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "caleb-klauder-country-band"
    ]
   },
   {
-   "id": "bumbershoot-2011:legendary-oaks",
-   "name": "Legendary Oaks",
-   "key": "legendary-oaks",
+   "id": "bumbershoot-2011:campfire-ok",
+   "name": "Campfire Ok",
+   "key": "campfire-ok",
    "performers": [
-    "legendary-oaks"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "campfire-ok"
    ]
   },
   {
-   "id": "bumbershoot-2011:mash-hall",
-   "name": "Mash Hall",
-   "key": "mash-hall",
+   "id": "bumbershoot-2011:carbon-leaf",
+   "name": "Carbon Leaf",
+   "key": "carbon-leaf",
    "performers": [
-    "mash-hall"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "carbon-leaf"
    ]
   },
   {
-   "id": "bumbershoot-2011:the-horde-and-the-harem",
-   "name": "the Horde and The Harem",
-   "key": "the-horde-and-the-harem",
+   "id": "bumbershoot-2011:champagne-champagne",
+   "name": "Champagne Champagne",
+   "key": "champagne-champagne",
    "performers": [
-    "the-horde-and-the-harem"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "champagne-champagne"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:charles-bradley",
+   "name": "Charles Bradley",
+   "key": "charles-bradley",
+   "performers": [
+    "charles-bradley"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:com-truise",
+   "name": "Com Truise",
+   "key": "com-truise",
+   "performers": [
+    "com-truise"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:craft-spells",
+   "name": "Craft Spells",
+   "key": "craft-spells",
+   "performers": [
+    "craft-spells"
    ]
   },
   {
@@ -1487,50 +216,54 @@
    "key": "curtains-for-you",
    "performers": [
     "curtains-for-you"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2011:214",
-   "name": "214",
-   "key": "214",
+   "id": "bumbershoot-2011:dam-funk-and-master-blazter",
+   "name": "DåM-FUNK & MASTER BLAZTER",
+   "key": "dam-funk-and-master-blazter",
    "performers": [
-    "214"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dam-funk-and-master-blazter"
    ]
   },
   {
-   "id": "bumbershoot-2011:wd4d",
-   "name": "WD4D",
-   "key": "wd4d",
+   "id": "bumbershoot-2011:daryl-hall-and-john-oates",
+   "name": "Daryl Hall & John Oates",
+   "key": "daryl-hall-and-john-oates",
    "performers": [
-    "wd4d"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "daryl-hall-and-john-oates"
    ]
   },
   {
-   "id": "bumbershoot-2011:ill-cosby",
-   "name": "Ill Cosby",
-   "key": "ill-cosby",
+   "id": "bumbershoot-2011:das-racist",
+   "name": "Das Racist",
+   "key": "das-racist",
    "performers": [
-    "ill-cosby"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "das-racist"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:davila-666",
+   "name": "Davila 666",
+   "key": "davila-666",
+   "performers": [
+    "davila-666"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:dennis-coffey",
+   "name": "Dennis Coffey",
+   "key": "dennis-coffey",
+   "performers": [
+    "dennis-coffey"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:dj-craze",
+   "name": "DJ Craze",
+   "key": "dj-craze",
+   "performers": [
+    "dj-craze"
    ]
   },
   {
@@ -1539,38 +272,2027 @@
    "key": "dj-introcut",
    "performers": [
     "dj-introcut"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:dj-justin-timbreline",
+   "name": "DJ Justin Timbreline",
+   "key": "dj-justin-timbreline",
+   "performers": [
+    "dj-justin-timbreline"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:dj-nordic-soul",
+   "name": "DJ Nordic Soul",
+   "key": "dj-nordic-soul",
+   "performers": [
+    "dj-nordic-soul"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:dj-z-trip",
+   "name": "DJ Z-Trip",
+   "key": "dj-z-trip",
+   "performers": [
+    "dj-z-trip"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:dom",
+   "name": "DOM",
+   "key": "dom",
+   "performers": [
+    "dom"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:eisley",
+   "name": "Eisley",
+   "key": "eisley",
+   "performers": [
+    "eisley"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:emancipator",
+   "name": "Emancipator",
+   "key": "emancipator",
+   "performers": [
+    "emancipator"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:fitz-and-the-tantrums",
+   "name": "Fitz and the Tantrums",
+   "key": "fitz-and-the-tantrums",
+   "performers": [
+    "fitz-and-the-tantrums"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:fly-moon-royalty",
+   "name": "Fly Moon Royalty",
+   "key": "fly-moon-royalty",
+   "performers": [
+    "fly-moon-royalty"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:four-tet",
+   "name": "Four Tet",
+   "key": "four-tet",
+   "performers": [
+    "four-tet"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:free-the-robots",
+   "name": "Free the Robots",
+   "key": "free-the-robots",
+   "performers": [
+    "free-the-robots"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:gail-pettis-quartet",
+   "name": "Gail Pettis Quartet",
+   "key": "gail-pettis-quartet",
+   "performers": [
+    "gail-pettis-quartet"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:grand-hallway",
+   "name": "Grand Hallway",
+   "key": "grand-hallway",
+   "performers": [
+    "grand-hallway"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:grant-lee-buffalo",
+   "name": "Grant Lee Buffalo",
+   "key": "grant-lee-buffalo",
+   "performers": [
+    "grant-lee-buffalo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-great-mundane",
+   "name": "The Great Mundane",
+   "key": "the-great-mundane",
+   "performers": [
+    "the-great-mundane"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:greensky-bluegrass",
+   "name": "Greensky Bluegrass",
+   "key": "greensky-bluegrass",
+   "performers": [
+    "greensky-bluegrass"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:head-like-a-kite",
+   "name": "Head Like a Kite",
+   "key": "head-like-a-kite",
+   "performers": [
+    "head-like-a-kite"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-horde-and-the-harem",
+   "name": "The Horde and The Harem",
+   "key": "the-horde-and-the-harem",
+   "performers": [
+    "the-horde-and-the-harem"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:htrk",
+   "name": "HTRK",
+   "key": "htrk",
+   "performers": [
+    "htrk"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:ian-moore-and-the-lossy-coils",
+   "name": "Ian Moore & The Lossy Coils",
+   "key": "ian-moore-and-the-lossy-coils",
+   "performers": [
+    "ian-moore-and-the-lossy-coils"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:ill-cosby",
+   "name": "Ill Cosby",
+   "key": "ill-cosby",
+   "performers": [
+    "ill-cosby"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:jayme-stone",
+   "name": "Jayme Stone",
+   "key": "jayme-stone",
+   "performers": [
+    "jayme-stone"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:jessica-lea-mayfield",
+   "name": "Jessica Lea Mayfield",
+   "key": "jessica-lea-mayfield",
+   "performers": [
+    "jessica-lea-mayfield"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-jim-jones-revue",
+   "name": "The Jim Jones Revue",
+   "key": "the-jim-jones-revue",
+   "performers": [
+    "the-jim-jones-revue"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:joe-pug-and-the-hundred-mile-band",
+   "name": "Joe Pug and the Hundred Mile Band",
+   "key": "joe-pug-and-the-hundred-mile-band",
+   "performers": [
+    "joe-pug-and-the-hundred-mile-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:jokers-of-the-scene",
+   "name": "Jokers of the Scene",
+   "key": "jokers-of-the-scene",
+   "performers": [
+    "jokers-of-the-scene"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:kasey-anderson-and-the-honkies",
+   "name": "Kasey Anderson and the Honkies",
+   "key": "kasey-anderson-and-the-honkies",
+   "performers": [
+    "kasey-anderson-and-the-honkies"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:kaylee-cole",
+   "name": "Kaylee Cole",
+   "key": "kaylee-cole",
+   "performers": [
+    "kaylee-cole"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:kendrick-lamar",
+   "name": "Kendrick Lamar",
+   "key": "kendrick-lamar",
+   "performers": [
+    "kendrick-lamar"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-kills",
+   "name": "The Kills",
+   "key": "the-kills",
+   "performers": [
+    "the-kills"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:kore-ionz",
+   "name": "Kore Ionz",
+   "key": "kore-ionz",
+   "performers": [
+    "kore-ionz"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:kris-orlowski-and-the-passenger-string-quartet",
+   "name": "Kris Orlowski & the Passenger String Quartet",
+   "key": "kris-orlowski-and-the-passenger-string-quartet",
+   "performers": [
+    "kris-orlowski-and-the-passenger-string-quartet"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:lake",
+   "name": "LAKE",
+   "key": "lake",
+   "performers": [
+    "lake"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:lawnchair-generals",
+   "name": "LawnChair Generals",
+   "key": "lawnchair-generals",
+   "performers": [
+    "lawnchair-generals"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:legendary-oaks",
+   "name": "Legendary Oaks",
+   "key": "legendary-oaks",
+   "performers": [
+    "legendary-oaks"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:lemolo",
+   "name": "Lemolo",
+   "key": "lemolo",
+   "performers": [
+    "lemolo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:leon-russell",
+   "name": "Leon Russell",
+   "key": "leon-russell",
+   "performers": [
+    "leon-russell"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:little-dragon",
+   "name": "Little Dragon",
+   "key": "little-dragon",
+   "performers": [
+    "little-dragon"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-lonely-forest",
+   "name": "The Lonely Forest",
+   "key": "the-lonely-forest",
+   "performers": [
+    "the-lonely-forest"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:lusine",
+   "name": "Lusine",
+   "key": "lusine",
+   "performers": [
+    "lusine"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:macklemore-and-ryan-lewis",
+   "name": "Macklemore & Ryan Lewis",
+   "key": "macklemore-and-ryan-lewis",
+   "performers": [
+    "macklemore-and-ryan-lewis"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:mad-rad",
+   "name": "Mad Rad",
+   "key": "mad-rad",
+   "performers": [
+    "mad-rad"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:marchfourth-marching-band",
+   "name": "MarchFourth Marching Band",
+   "key": "marchfourth-marching-band",
+   "performers": [
+    "marchfourth-marching-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:mash-hall",
+   "name": "Mash Hall",
+   "key": "mash-hall",
+   "performers": [
+    "mash-hall"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:massy-ferguson",
+   "name": "Massy Ferguson",
+   "key": "massy-ferguson",
+   "performers": [
+    "massy-ferguson"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:mavis-staples",
+   "name": "Mavis Staples",
+   "key": "mavis-staples",
+   "performers": [
+    "mavis-staples"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:meklit-hadero",
+   "name": "Meklit Hadero",
+   "key": "meklit-hadero",
+   "performers": [
+    "meklit-hadero"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:minus-the-bear",
+   "name": "Minus the Bear",
+   "key": "minus-the-bear",
+   "performers": [
+    "minus-the-bear"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:motopony",
+   "name": "Motopony",
+   "key": "motopony",
+   "performers": [
+    "motopony"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:my-goodness",
+   "name": "My Goodness",
+   "key": "my-goodness",
+   "performers": [
+    "my-goodness"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:natasha-kmeto",
+   "name": "Natasha Kmeto",
+   "key": "natasha-kmeto",
+   "performers": [
+    "natasha-kmeto"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:nice-nice",
+   "name": "Nice Nice",
+   "key": "nice-nice",
+   "performers": [
+    "nice-nice"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:nomeansno",
+   "name": "NoMeansNo",
+   "key": "nomeansno",
+   "performers": [
+    "nomeansno"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:nortec-collective",
+   "name": "Nortec Collective",
+   "key": "nortec-collective",
+   "performers": [
+    "nortec-collective"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:over-the-rhine",
+   "name": "Over the Rhine",
+   "key": "over-the-rhine",
+   "performers": [
+    "over-the-rhine"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:pentagram",
+   "name": "Pentagram",
+   "key": "pentagram",
+   "performers": [
+    "pentagram"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:pezzner",
+   "name": "Pezzner",
+   "key": "pezzner",
+   "performers": [
+    "pezzner"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:phantogram",
+   "name": "Phantogram",
+   "key": "phantogram",
+   "performers": [
+    "phantogram"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:pickwick",
+   "name": "Pickwick",
+   "key": "pickwick",
+   "performers": [
+    "pickwick"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-presidents-of-the-united-states-of-america",
+   "name": "The Presidents of the United States of America",
+   "key": "the-presidents-of-the-united-states-of-america",
+   "performers": [
+    "the-presidents-of-the-united-states-of-america"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:ps-i-love-you",
+   "name": "PS I Love You",
+   "key": "ps-i-love-you",
+   "performers": [
+    "ps-i-love-you"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:purity-ring",
+   "name": "Purity Ring",
+   "key": "purity-ring",
+   "performers": [
+    "purity-ring"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:quadron",
+   "name": "Quadron",
+   "key": "quadron",
+   "performers": [
+    "quadron"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:ravenna-woods",
+   "name": "Ravenna Woods",
+   "key": "ravenna-woods",
+   "performers": [
+    "ravenna-woods"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:ray-lamontagne-and-the-pariah-dogs",
+   "name": "Ray LaMontagne & the Pariah Dogs",
+   "key": "ray-lamontagne-and-the-pariah-dogs",
+   "performers": [
+    "ray-lamontagne-and-the-pariah-dogs"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:red-fang",
+   "name": "Red Fang",
+   "key": "red-fang",
+   "performers": [
+    "red-fang"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:reverend-horton-heat",
+   "name": "Reverend Horton Heat",
+   "key": "reverend-horton-heat",
+   "performers": [
+    "reverend-horton-heat"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:sallie-ford-and-the-sound-outside",
+   "name": "Sallie Ford & the Sound Outside",
+   "key": "sallie-ford-and-the-sound-outside",
+   "performers": [
+    "sallie-ford-and-the-sound-outside"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:school-of-seven-bells",
+   "name": "School of Seven Bells",
+   "key": "school-of-seven-bells",
+   "performers": [
+    "school-of-seven-bells"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:scribes",
+   "name": "Scribes",
+   "key": "scribes",
+   "performers": [
+    "scribes"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:shabazz-palaces",
+   "name": "Shabazz Palaces",
+   "key": "shabazz-palaces",
+   "performers": [
+    "shabazz-palaces"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:sharon-van-etten",
+   "name": "Sharon Van Etten",
+   "key": "sharon-van-etten",
+   "performers": [
+    "sharon-van-etten"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:shelby-earl",
+   "name": "Shelby Earl",
+   "key": "shelby-earl",
+   "performers": [
+    "shelby-earl"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:shigeto",
+   "name": "Shigeto",
+   "key": "shigeto",
+   "performers": [
+    "shigeto"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:the-sight-below",
+   "name": "The Sight Below",
+   "key": "the-sight-below",
+   "performers": [
+    "the-sight-below"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:sol",
+   "name": "Sol",
+   "key": "sol",
+   "performers": [
+    "sol"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:splatinum",
+   "name": "SPLATINUM",
+   "key": "splatinum",
+   "performers": [
+    "splatinum"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:strfkr",
+   "name": "STRFKR",
+   "key": "strfkr",
+   "performers": [
+    "strfkr"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:tennis",
+   "name": "Tennis",
+   "key": "tennis",
+   "performers": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:thee-oh-sees",
+   "name": "Thee Oh Sees",
+   "key": "thee-oh-sees",
+   "performers": [
+    "thee-oh-sees"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:thomas-marriott-s-human-spirit",
+   "name": "Thomas Marriott’s Human Spirit",
+   "key": "thomas-marriott-s-human-spirit",
+   "performers": [
+    "thomas-marriott-s-human-spirit"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:tomten",
+   "name": "Tomten",
+   "key": "tomten",
+   "performers": [
+    "tomten"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:toro-y-moi",
+   "name": "Toro y Moi",
+   "key": "toro-y-moi",
+   "performers": [
+    "toro-y-moi"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:trombone-shorty-and-orleans-avenue",
+   "name": "Trombone Shorty & Orleans Avenue",
+   "key": "trombone-shorty-and-orleans-avenue",
+   "performers": [
+    "trombone-shorty-and-orleans-avenue"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:truckasauras",
+   "name": "Truckasauras",
+   "key": "truckasauras",
+   "performers": [
+    "truckasauras"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:tycho",
+   "name": "Tycho",
+   "key": "tycho",
+   "performers": [
+    "tycho"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:urge-overkill",
+   "name": "Urge Overkill",
+   "key": "urge-overkill",
+   "performers": [
+    "urge-overkill"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:valient-thorr",
+   "name": "Valient Thorr",
+   "key": "valient-thorr",
+   "performers": [
+    "valient-thorr"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:vasen",
+   "name": "Väsen",
+   "key": "vasen",
+   "performers": [
+    "vasen"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:vendetta-red",
+   "name": "Vendetta Red",
+   "key": "vendetta-red",
+   "performers": [
+    "vendetta-red"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:vetiver",
+   "name": "Vetiver",
+   "key": "vetiver",
+   "performers": [
+    "vetiver"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:vusi-mahlasela",
+   "name": "Vusi Mahlasela",
+   "key": "vusi-mahlasela",
+   "performers": [
+    "vusi-mahlasela"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:wagons",
+   "name": "Wagons",
+   "key": "wagons",
+   "performers": [
+    "wagons"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:warpaint",
+   "name": "Warpaint",
+   "key": "warpaint",
+   "performers": [
+    "warpaint"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:wayne-horvitz",
+   "name": "Wayne Horvitz",
+   "key": "wayne-horvitz",
+   "performers": [
+    "wayne-horvitz"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:wd4d",
+   "name": "WD4D",
+   "key": "wd4d",
+   "performers": [
+    "wd4d"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:whalebones",
+   "name": "Whalebones",
+   "key": "whalebones",
+   "performers": [
+    "whalebones"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:witchburn",
+   "name": "Witchburn",
+   "key": "witchburn",
+   "performers": [
+    "witchburn"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:wiz-khalifa",
+   "name": "Wiz Khalifa",
+   "key": "wiz-khalifa",
+   "performers": [
+    "wiz-khalifa"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:yacht",
+   "name": "YACHT",
+   "key": "yacht",
+   "performers": [
+    "yacht"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:you-am-i",
+   "name": "You Am I",
+   "key": "you-am-i",
+   "performers": [
+    "you-am-i"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:yuni-in-taxco",
+   "name": "Yuni in Taxco",
+   "key": "yuni-in-taxco",
+   "performers": [
+    "yuni-in-taxco"
+   ]
+  },
+  {
+   "id": "bumbershoot-2011:eyehategod",
+   "name": "Eyehategod",
+   "key": "eyehategod",
+   "performers": [
+    "eyehategod"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2011:d3:sky-church:1900:214",
+   "artistId": "bumbershoot-2011:214",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:1630:agesandages",
+   "artistId": "bumbershoot-2011:agesandages",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:1930:allen-stone",
+   "artistId": "bumbershoot-2011:allen-stone",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:exhibition-hall:1830:anti-flag",
+   "artistId": "bumbershoot-2011:anti-flag",
+   "day": 2,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fountain-lawn:1515:astronautalis",
+   "artistId": "bumbershoot-2011:astronautalis",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:exhibition-hall:1645:atari-teenage-riot",
+   "artistId": "bumbershoot-2011:atari-teenage-riot",
+   "day": 2,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:1800:beat-connection",
+   "artistId": "bumbershoot-2011:beat-connection",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:keyarena:1500:big-boi",
+   "artistId": "bumbershoot-2011:big-boi",
+   "day": 3,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:keyarena:1315:brite-futures",
+   "artistId": "bumbershoot-2011:brite-futures",
+   "day": 1,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:keyarena:1500:broken-social-scene",
+   "artistId": "bumbershoot-2011:broken-social-scene",
+   "day": 2,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fisher-green:1930:butthole-surfers",
+   "artistId": "bumbershoot-2011:butthole-surfers",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:mural-amphitheatre:1245:caleb-klauder-country-band",
+   "artistId": "bumbershoot-2011:caleb-klauder-country-band",
+   "day": 1,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fountain-lawn:1200:campfire-ok",
+   "artistId": "bumbershoot-2011:campfire-ok",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:mural-amphitheatre:2130:carbon-leaf",
+   "artistId": "bumbershoot-2011:carbon-leaf",
+   "day": 2,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fisher-green:1415:champagne-champagne",
+   "artistId": "bumbershoot-2011:champagne-champagne",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fisher-green:1745:charles-bradley",
+   "artistId": "bumbershoot-2011:charles-bradley",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:2200:claude-vonstroke",
+   "artistId": "bumbershoot-2011:claude-vonstroke",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": null,
+   "end": null,
+   "billStart": "22:00"
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:1700:com-truise",
+   "artistId": "bumbershoot-2011:com-truise",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fountain-lawn:1330:craft-spells",
+   "artistId": "bumbershoot-2011:craft-spells",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:1330:curtains-for-you",
+   "artistId": "bumbershoot-2011:curtains-for-you",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fisher-green:1600:dam-funk-and-master-blazter",
+   "artistId": "bumbershoot-2011:dam-funk-and-master-blazter",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:keyarena:2115:daryl-hall-and-john-oates",
+   "artistId": "bumbershoot-2011:daryl-hall-and-john-oates",
+   "day": 3,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fisher-green:1745:das-racist",
+   "artistId": "bumbershoot-2011:das-racist",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:exhibition-hall:1300:davila-666",
+   "artistId": "bumbershoot-2011:davila-666",
+   "day": 2,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fisher-green:1600:dennis-coffey",
+   "artistId": "bumbershoot-2011:dennis-coffey",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:2200:dj-craze",
+   "artistId": "bumbershoot-2011:dj-craze",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": null,
+   "end": null,
+   "billStart": "22:00"
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:1400:dj-introcut",
+   "artistId": "bumbershoot-2011:dj-introcut",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:1400:dj-justin-timbreline",
+   "artistId": "bumbershoot-2011:dj-justin-timbreline",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:1500:dj-nordic-soul",
+   "artistId": "bumbershoot-2011:dj-nordic-soul",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:exhibition-hall:2200:dj-z-trip",
+   "artistId": "bumbershoot-2011:dj-z-trip",
+   "day": 2,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": null,
+   "end": null,
+   "billStart": "22:00"
+  },
+  {
+   "id": "bumbershoot-2011:d3:exhibition-hall:1545:dom",
+   "artistId": "bumbershoot-2011:dom",
+   "day": 3,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:exhibition-hall:1730:eisley",
+   "artistId": "bumbershoot-2011:eisley",
+   "day": 3,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:1600:emancipator",
+   "artistId": "bumbershoot-2011:emancipator",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:keyarena:1945:fitz-and-the-tantrums",
+   "artistId": "bumbershoot-2011:fitz-and-the-tantrums",
+   "day": 3,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fisher-green:1245:fly-moon-royalty",
+   "artistId": "bumbershoot-2011:fly-moon-royalty",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:exhibition-hall:2200:four-tet",
+   "artistId": "bumbershoot-2011:four-tet",
+   "day": 2,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": null,
+   "end": null,
+   "billStart": "22:00"
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:1900:free-the-robots",
+   "artistId": "bumbershoot-2011:free-the-robots",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:1200:gail-pettis-quartet",
+   "artistId": "bumbershoot-2011:gail-pettis-quartet",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:mural-amphitheatre:1415:grand-hallway",
+   "artistId": "bumbershoot-2011:grand-hallway",
+   "day": 3,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:mural-amphitheatre:2130:grant-lee-buffalo",
+   "artistId": "bumbershoot-2011:grant-lee-buffalo",
+   "day": 3,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:1400:the-great-mundane",
+   "artistId": "bumbershoot-2011:the-great-mundane",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:mural-amphitheatre:1745:greensky-bluegrass",
+   "artistId": "bumbershoot-2011:greensky-bluegrass",
+   "day": 3,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fisher-green:1415:head-like-a-kite",
+   "artistId": "bumbershoot-2011:head-like-a-kite",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:1200:the-horde-and-the-harem",
+   "artistId": "bumbershoot-2011:the-horde-and-the-harem",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:1800:htrk",
+   "artistId": "bumbershoot-2011:htrk",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:mural-amphitheatre:1600:ian-moore-and-the-lossy-coils",
+   "artistId": "bumbershoot-2011:ian-moore-and-the-lossy-coils",
+   "day": 3,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:1800:ill-cosby",
+   "artistId": "bumbershoot-2011:ill-cosby",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:1930:jayme-stone",
+   "artistId": "bumbershoot-2011:jayme-stone",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:mural-amphitheatre:1745:jessica-lea-mayfield",
+   "artistId": "bumbershoot-2011:jessica-lea-mayfield",
+   "day": 2,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:mural-amphitheatre:1600:the-jim-jones-revue",
+   "artistId": "bumbershoot-2011:the-jim-jones-revue",
+   "day": 2,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:2100:joe-pug-and-the-hundred-mile-band",
+   "artistId": "bumbershoot-2011:joe-pug-and-the-hundred-mile-band",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:2200:jokers-of-the-scene",
+   "artistId": "bumbershoot-2011:jokers-of-the-scene",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": null,
+   "end": null,
+   "billStart": "22:00"
+  },
+  {
+   "id": "bumbershoot-2011:d2:mural-amphitheatre:1230:kasey-anderson-and-the-honkies",
+   "artistId": "bumbershoot-2011:kasey-anderson-and-the-honkies",
+   "day": 2,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:1800:kaylee-cole",
+   "artistId": "bumbershoot-2011:kaylee-cole",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:keyarena:1345:kendrick-lamar",
+   "artistId": "bumbershoot-2011:kendrick-lamar",
+   "day": 3,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fisher-green:2115:the-kills",
+   "artistId": "bumbershoot-2011:the-kills",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fisher-green:1245:kore-ionz",
+   "artistId": "bumbershoot-2011:kore-ionz",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:1330:kris-orlowski-and-the-passenger-string-quartet",
+   "artistId": "bumbershoot-2011:kris-orlowski-and-the-passenger-string-quartet",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:1800:lake",
+   "artistId": "bumbershoot-2011:lake",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:2000:lawnchair-generals",
+   "artistId": "bumbershoot-2011:lawnchair-generals",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:mural-amphitheatre:1230:legendary-oaks",
+   "artistId": "bumbershoot-2011:legendary-oaks",
+   "day": 3,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:1630:lemolo",
+   "artistId": "bumbershoot-2011:lemolo",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:mural-amphitheatre:1930:leon-russell",
+   "artistId": "bumbershoot-2011:leon-russell",
+   "day": 2,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fisher-green:1930:little-dragon",
+   "artistId": "bumbershoot-2011:little-dragon",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:keyarena:1330:the-lonely-forest",
+   "artistId": "bumbershoot-2011:the-lonely-forest",
+   "day": 2,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:2100:lusine",
+   "artistId": "bumbershoot-2011:lusine",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:keyarena:2000:macklemore-and-ryan-lewis",
+   "artistId": "bumbershoot-2011:macklemore-and-ryan-lewis",
+   "day": 2,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fisher-green:1415:mad-rad",
+   "artistId": "bumbershoot-2011:mad-rad",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:mural-amphitheatre:1800:marchfourth-marching-band",
+   "artistId": "bumbershoot-2011:marchfourth-marching-band",
+   "day": 1,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:1700:mash-hall",
+   "artistId": "bumbershoot-2011:mash-hall",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:mural-amphitheatre:1415:massy-ferguson",
+   "artistId": "bumbershoot-2011:massy-ferguson",
+   "day": 2,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:mural-amphitheatre:2130:mavis-staples",
+   "artistId": "bumbershoot-2011:mavis-staples",
+   "day": 1,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:2100:meklit-hadero",
+   "artistId": "bumbershoot-2011:meklit-hadero",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fisher-green:2115:minus-the-bear",
+   "artistId": "bumbershoot-2011:minus-the-bear",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fountain-lawn:1200:motopony",
+   "artistId": "bumbershoot-2011:motopony",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:exhibition-hall:1400:my-goodness",
+   "artistId": "bumbershoot-2011:my-goodness",
+   "day": 3,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:1500:natasha-kmeto",
+   "artistId": "bumbershoot-2011:natasha-kmeto",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:1700:nice-nice",
+   "artistId": "bumbershoot-2011:nice-nice",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:exhibition-hall:1445:nomeansno",
+   "artistId": "bumbershoot-2011:nomeansno",
+   "day": 2,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fisher-green:1600:nortec-collective",
+   "artistId": "bumbershoot-2011:nortec-collective",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:mural-amphitheatre:1930:over-the-rhine",
+   "artistId": "bumbershoot-2011:over-the-rhine",
+   "day": 3,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:1815:pentagram",
+   "artistId": "bumbershoot-2011:pentagram",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:sky-church:2100:pezzner",
+   "artistId": "bumbershoot-2011:pezzner",
+   "day": 1,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fountain-lawn:2030:phantogram",
+   "artistId": "bumbershoot-2011:phantogram",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:1800:pickwick",
+   "artistId": "bumbershoot-2011:pickwick",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:keyarena:1445:the-presidents-of-the-united-states-of-america",
+   "artistId": "bumbershoot-2011:the-presidents-of-the-united-states-of-america",
+   "day": 1,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fountain-lawn:1700:ps-i-love-you",
+   "artistId": "bumbershoot-2011:ps-i-love-you",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:1500:purity-ring",
+   "artistId": "bumbershoot-2011:purity-ring",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fountain-lawn:1330:quadron",
+   "artistId": "bumbershoot-2011:quadron",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:1930:ravenna-woods",
+   "artistId": "bumbershoot-2011:ravenna-woods",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:keyarena:2115:ray-lamontagne-and-the-pariah-dogs",
+   "artistId": "bumbershoot-2011:ray-lamontagne-and-the-pariah-dogs",
+   "day": 1,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:1445:red-fang",
+   "artistId": "bumbershoot-2011:red-fang",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fisher-green:2115:reverend-horton-heat",
+   "artistId": "bumbershoot-2011:reverend-horton-heat",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:emp-level-3:2100:sallie-ford-and-the-sound-outside",
+   "artistId": "bumbershoot-2011:sallie-ford-and-the-sound-outside",
+   "day": 3,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:2000:school-of-seven-bells",
+   "artistId": "bumbershoot-2011:school-of-seven-bells",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:1630:scribes",
+   "artistId": "bumbershoot-2011:scribes",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fisher-green:1745:shabazz-palaces",
+   "artistId": "bumbershoot-2011:shabazz-palaces",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fountain-lawn:1845:sharon-van-etten",
+   "artistId": "bumbershoot-2011:sharon-van-etten",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:1500:shelby-earl",
+   "artistId": "bumbershoot-2011:shelby-earl",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:1600:shigeto",
+   "artistId": "bumbershoot-2011:shigeto",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:1500:the-sight-below",
+   "artistId": "bumbershoot-2011:the-sight-below",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fountain-lawn:1200:sol",
+   "artistId": "bumbershoot-2011:sol",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:2000:splatinum",
+   "artistId": "bumbershoot-2011:splatinum",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fountain-lawn:2030:strfkr",
+   "artistId": "bumbershoot-2011:strfkr",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fountain-lawn:1700:tennis",
+   "artistId": "bumbershoot-2011:tennis",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fountain-lawn:1515:thee-oh-sees",
+   "artistId": "bumbershoot-2011:thee-oh-sees",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:1500:thomas-marriott-s-human-spirit",
+   "artistId": "bumbershoot-2011:thomas-marriott-s-human-spirit",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:emp-level-3:1200:tomten",
+   "artistId": "bumbershoot-2011:tomten",
+   "day": 1,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fountain-lawn:2030:toro-y-moi",
+   "artistId": "bumbershoot-2011:toro-y-moi",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:mural-amphitheatre:1945:trombone-shorty-and-orleans-avenue",
+   "artistId": "bumbershoot-2011:trombone-shorty-and-orleans-avenue",
+   "day": 1,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:2100:truckasauras",
+   "artistId": "bumbershoot-2011:truckasauras",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:sky-church:1900:tycho",
+   "artistId": "bumbershoot-2011:tycho",
+   "day": 2,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fisher-green:1930:urge-overkill",
+   "artistId": "bumbershoot-2011:urge-overkill",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:1630:valient-thorr",
+   "artistId": "bumbershoot-2011:valient-thorr",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:mural-amphitheatre:1615:vasen",
+   "artistId": "bumbershoot-2011:vasen",
+   "day": 1,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:exhibition-hall:1915:vendetta-red",
+   "artistId": "bumbershoot-2011:vendetta-red",
+   "day": 3,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fountain-lawn:1845:vetiver",
+   "artistId": "bumbershoot-2011:vetiver",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:keyarena:1915:vusi-mahlasela",
+   "artistId": "bumbershoot-2011:vusi-mahlasela",
+   "day": 1,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:mural-amphitheatre:1430:wagons",
+   "artistId": "bumbershoot-2011:wagons",
+   "day": 1,
+   "stageId": "bumbershoot-2011:mural-amphitheatre",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fountain-lawn:1845:warpaint",
+   "artistId": "bumbershoot-2011:warpaint",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:emp-level-3:1330:wayne-horvitz",
+   "artistId": "bumbershoot-2011:wayne-horvitz",
+   "day": 2,
+   "stageId": "bumbershoot-2011:emp-level-3",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:sky-church:1600:wd4d",
+   "artistId": "bumbershoot-2011:wd4d",
+   "day": 3,
+   "stageId": "bumbershoot-2011:sky-church",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:fountain-lawn:1330:whalebones",
+   "artistId": "bumbershoot-2011:whalebones",
+   "day": 2,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:exhibition-hall:1300:witchburn",
+   "artistId": "bumbershoot-2011:witchburn",
+   "day": 1,
+   "stageId": "bumbershoot-2011:exhibition-hall",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d2:keyarena:2130:wiz-khalifa",
+   "artistId": "bumbershoot-2011:wiz-khalifa",
+   "day": 2,
+   "stageId": "bumbershoot-2011:keyarena",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fountain-lawn:1515:yacht",
+   "artistId": "bumbershoot-2011:yacht",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d3:fountain-lawn:1700:you-am-i",
+   "artistId": "bumbershoot-2011:you-am-i",
+   "day": 3,
+   "stageId": "bumbershoot-2011:fountain-lawn",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:fisher-green:1245:yuni-in-taxco",
+   "artistId": "bumbershoot-2011:yuni-in-taxco",
+   "day": 1,
+   "stageId": "bumbershoot-2011:fisher-green",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2011:d1:no-set-time-found:billed:eyehategod",
+   "artistId": "bumbershoot-2011:eyehategod",
+   "day": 1,
+   "stageId": "bumbershoot-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "seattlemet.com",
-   "url": "https://www.seattlemet.com/arts-and-culture/the-full-lineup-of-bumbershoot-2011-june-2011/",
-   "title": "The Full Lineup of Bumbershoot 2011",
-   "publisher": "Seattle Met",
-   "published": "2011-06-01",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "thestranger.com",
+   "url": "https://www.thestranger.com/pullout/2011/08/31/9744076/the-strangers-2011-bumbershoot-guide",
+   "title": "The Stranger’s 2011 Bumbershoot Guide!",
+   "publisher": "The Stranger",
+   "published": "2011-08-31",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "7b7af8311d01d46634e83d04f063a32427786c2b7da2822a00006aa6367dd187",
-   "bytes": 3131
+   "sha256": "7c934c1198754219c1d51e0231caabc596eaad90558d7b3d1f67df90dcad57fa",
+   "bytes": 111383
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.seattlemet.com/arts-and-culture/the-full-lineup-of-bumbershoot-2011-june-2011/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "7b7af8311d01d46634e83d04f063a32427786c2b7da2822a00006aa6367dd187"
+    "page": "schedule",
+    "url": "https://www.thestranger.com/pullout/2011/08/31/9744076/the-strangers-2011-bumbershoot-guide",
+    "fetchedAt": "2026-12-26",
+    "sha256": "7c934c1198754219c1d51e0231caabc596eaad90558d7b3d1f67df90dcad57fa"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "seattlemet.com",
+    "url": "https://www.seattlemet.com/arts-and-culture/the-full-lineup-of-bumbershoot-2011-june-2011/",
+    "title": "The Full Lineup of Bumbershoot 2011",
+    "publisher": "Seattle Met",
+    "published": "2011-06-01",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "7b7af8311d01d46634e83d04f063a32427786c2b7da2822a00006aa6367dd187",
+    "bytes": 3131
+   },
+   "acts": 1
+  }
  }
 }

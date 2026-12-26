@@ -1,19 +1,19 @@
 {
   "id": "sonar-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "altafidelidad.org",
     "url": "https://www.altafidelidad.org/sonar-2010-horarios/",
     "title": "Sónar 2010: horarios",
-    "publisher": "AltaFidelidad.org",
+    "publisher": "AltaFidelidad",
     "published": "2010-05-20",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "57b7aa2a399a354cfb0c34c7b8a0437a0211deedff4ad6873033cc207a4993ea",
-    "bytes": 7875
+    "sha256": "84c707b7b710ed2a2a75a31db91998a62c1d02b1ec78832b1fd988a225f51c06",
+    "bytes": 7860
   },
   "printed": {
     "days": {
@@ -31,10 +31,11 @@
     "evidence": "https://www.catalannews.com/culture/item/the-sonar-festival-europes-cathedral-of-electronic-music",
     "published": "2010-06-23"
   },
-  "note": "AltaFidelidad's copy of the festival's day-by-day, stage-by-stage timetable for Barcelona as released on 20 May 2010; later changes are not shown, and its slot times and label tags are not used. A showcase it prints under a stage keeps that stage, an act repeated on the same stage and day is listed once, and the Sónar Galicia programme printed below it is left out.",
+  "note": "Only the Barcelona half of the page; it also prints Sónar Galicia. The page prints start times only.",
   "verified": {
     "billings": 127,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 142
   },
   "stageOrder": [
     "Sonar Village",

@@ -75,5 +75,61 @@
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
     }
+  },
+  "time-warp-2012": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2012",
+    "year": 2012,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2012-03-31",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2013": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2013",
+    "year": 2013,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2013-04-06",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2014": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2014",
+    "year": 2014,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2014-04-05",
+        "Saturday"
+      ]
+    ]
+  },
+  "time-warp-2023": {
+    "festivalId": "time-warp",
+    "name": "Time Warp Germany 2023",
+    "year": 2023,
+    "timezone": "Europe/Berlin",
+    "rolloverHour": 16,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2023-04-01",
+        "Saturday"
+      ]
+    ]
   }
 }

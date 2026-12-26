@@ -2,7 +2,8 @@
 // WORLD CLUB DOME 2027 — Deutsche Bank Park, Frankfurt
 // Fri Jun 4 – Sun Jun 6, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
+// LINEUP ONLY, OPEN (available + scheduleTBA, Jake 2026-12-23: "Show all four").
+// Was a gated preview in data.jsx; added gated in #798.
 // The billings are official; days, stages, set times, hours, a 2027 map,
 // sun times and a site GPS point are NOT published here and none are
 // invented below. Switching it on in the app is a flip: its own PR, on
@@ -86,7 +87,7 @@
   const CONFIG = {
     id: "world-club-dome-2027",
     lineupSource: { url: "https://worldclubdome.com/de/lineup", observedAt: "2026-12-22", official: true },
-    officialEvent: { website: "https://www.worldclubdome.com/", observedAt: "2026-11-17" },
+    officialEvent: { website: "https://www.worldclubdome.com/", tickets: "https://www.worldclubdome.com/en/tickets", observedAt: "2026-11-17" },
     name: "World Club Dome 2027",
     shortName: "World Club Dome",
     brand: "World Club Dome",
@@ -107,6 +108,10 @@
            midnightUtc: Date.UTC(2027, 5, 4, -OFF, 0, 0) },
     },
     venue: {name: "Deutsche Bank Park",address: "Frankfurt, Germany"},
+    // The venue's point, NOT a stage or map position: the row in
+    // data/historical/scan-calendar/venues.tsv (Deutsche Bank Park (Waldstadion), Frankfurt; Wikipedia infobox).
+    // The app reads gps for on-site checks and the map's centre.
+    gps: { lat: 50.068056, lng: 8.645806, onSiteRadiusMi: 0.6 },
     weatherEndpoint: null,
     mainStageId: null,
     mapMode: "real",
@@ -117,7 +122,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["world-club-dome-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#6366f1", emoji: "🏟️", region: "Europe" },
+    // Open as lineup-only: available + scheduleTBA, no set times (flip on Jake's word, 2026-12-23).
+    registry: { available: true, scheduleTBA: true, accent: "#6366f1", emoji: "🏟️", region: "Europe" },
   };
 })();

@@ -5,8 +5,7 @@
  "year": 2010,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -24,268 +23,44 @@
    "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2010:fisher-green",
+   "name": "Fisher Green"
+  },
+  {
+   "id": "bumbershoot-2010:center-square",
+   "name": "Center Square"
+  },
+  {
+   "id": "bumbershoot-2010:broad-street",
+   "name": "Broad Street"
+  },
+  {
+   "id": "bumbershoot-2010:mural-amphitheatre",
+   "name": "Mural Amphitheatre"
+  },
+  {
+   "id": "bumbershoot-2010:emp",
+   "name": "EMP"
+  },
+  {
+   "id": "bumbershoot-2010:memorial-stadium",
+   "name": "Memorial Stadium"
+  },
+  {
+   "id": "bumbershoot-2010:northwest-court",
+   "name": "Northwest Court"
+  }
+ ],
  "artists": [
-  {
-   "id": "bumbershoot-2010:bob-dylan",
-   "name": "Bob Dylan",
-   "key": "bob-dylan",
-   "performers": [
-    "bob-dylan"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:mary-j-blige",
-   "name": "Mary J. Blige",
-   "key": "mary-j-blige",
-   "performers": [
-    "mary-j-blige"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:weezer",
-   "name": "Weezer",
-   "key": "weezer",
-   "performers": [
-    "weezer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:hole",
-   "name": "Hole",
-   "key": "hole",
-   "performers": [
-    "hole"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:rise-against",
-   "name": "Rise Against",
-   "key": "rise-against",
-   "performers": [
-    "rise-against"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:neko-case",
-   "name": "Neko Case",
-   "key": "neko-case",
-   "performers": [
-    "neko-case"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-decemberists",
-   "name": "The Decemberists",
-   "key": "the-decemberists",
-   "performers": [
-    "the-decemberists"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:j-cole",
-   "name": "J. Cole",
-   "key": "j-cole",
-   "performers": [
-    "j-cole"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:lmfao",
-   "name": "LMFAO",
-   "key": "lmfao",
-   "performers": [
-    "lmfao"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:billy-bragg",
-   "name": "Billy Bragg",
-   "key": "billy-bragg",
-   "performers": [
-    "billy-bragg"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:ozomatli",
-   "name": "Ozomatli",
-   "key": "ozomatli",
-   "performers": [
-    "ozomatli"
-   ],
-   "appearances": []
-  },
   {
    "id": "bumbershoot-2010:angelique-kidjo",
    "name": "Angelique Kidjo",
    "key": "angelique-kidjo",
    "performers": [
     "angelique-kidjo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:solomon-burke",
-   "name": "Solomon Burke",
-   "key": "solomon-burke",
-   "performers": [
-    "solomon-burke"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-dandy-warhols",
-   "name": "The Dandy Warhols",
-   "key": "the-dandy-warhols",
-   "performers": [
-    "the-dandy-warhols"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:edward-sharpe-and-the-magnetic-zeros",
-   "name": "Edward Sharpe & The Magnetic Zeros",
-   "key": "edward-sharpe-and-the-magnetic-zeros",
-   "performers": [
-    "edward-sharpe-and-the-magnetic-zeros"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:jenny-and-johnny",
-   "name": "Jenny and Johnny",
-   "key": "jenny-and-johnny",
-   "performers": [
-    "jenny-and-johnny"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:jamie-lidell",
-   "name": "Jamie Lidell",
-   "key": "jamie-lidell",
-   "performers": [
-    "jamie-lidell"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-raveonettes",
-   "name": "The Raveonettes",
-   "key": "the-raveonettes",
-   "performers": [
-    "the-raveonettes"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:balkan-beat-box",
-   "name": "Balkan Beat Box",
-   "key": "balkan-beat-box",
-   "performers": [
-    "balkan-beat-box"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:motion-city-soundtrack",
-   "name": "Motion City Soundtrack",
-   "key": "motion-city-soundtrack",
-   "performers": [
-    "motion-city-soundtrack"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-thermals",
-   "name": "The Thermals",
-   "key": "the-thermals",
-   "performers": [
-    "the-thermals"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:ra-ra-riot",
-   "name": "Ra Ra Riot",
-   "key": "ra-ra-riot",
-   "performers": [
-    "ra-ra-riot"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-english-beat",
-   "name": "The English Beat",
-   "key": "the-english-beat",
-   "performers": [
-    "the-english-beat"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:justin-townes-earle",
-   "name": "Justin Townes Earle",
-   "key": "justin-townes-earle",
-   "performers": [
-    "justin-townes-earle"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:booker-t",
-   "name": "Booker T.",
-   "key": "booker-t",
-   "performers": [
-    "booker-t"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:surfer-blood",
-   "name": "Surfer Blood",
-   "key": "surfer-blood",
-   "performers": [
-    "surfer-blood"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-bouncing-souls",
-   "name": "The Bouncing Souls",
-   "key": "the-bouncing-souls",
-   "performers": [
-    "the-bouncing-souls"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:japandroids",
-   "name": "Japandroids",
-   "key": "japandroids",
-   "performers": [
-    "japandroids"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:bob-schneider",
-   "name": "Bob Schneider",
-   "key": "bob-schneider",
-   "performers": [
-    "bob-schneider"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "bumbershoot-2010:anvil",
@@ -293,26 +68,7 @@
    "key": "anvil",
    "performers": [
     "anvil"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:bomba-estereo",
-   "name": "Bomba Estereo",
-   "key": "bomba-estereo",
-   "performers": [
-    "bomba-estereo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:jay-electronica",
-   "name": "Jay Electronica",
-   "key": "jay-electronica",
-   "performers": [
-    "jay-electronica"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "bumbershoot-2010:aterciopelados",
@@ -320,125 +76,7 @@
    "key": "aterciopelados",
    "performers": [
     "aterciopelados"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:baroness",
-   "name": "Baroness",
-   "key": "baroness",
-   "performers": [
-    "baroness"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:james-cotton-superharp-blues-band",
-   "name": "James Cotton \"Superharp\" Blues Band",
-   "key": "james-cotton-superharp-blues-band",
-   "performers": [
-    "james-cotton-superharp-blues-band"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:david-bazan",
-   "name": "David Bazan",
-   "key": "david-bazan",
-   "performers": [
-    "david-bazan"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:meat-puppets",
-   "name": "Meat Puppets",
-   "key": "meat-puppets",
-   "performers": [
-    "meat-puppets"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:crash-kings",
-   "name": "Crash Kings",
-   "key": "crash-kings",
-   "performers": [
-    "crash-kings"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:this-providence",
-   "name": "This Providence",
-   "key": "this-providence",
-   "performers": [
-    "this-providence"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:brian-auger-s-oblivion-express",
-   "name": "Brian Auger’s Oblivion Express",
-   "key": "brian-auger-s-oblivion-express",
-   "performers": [
-    "brian-auger-s-oblivion-express"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-moondoggies",
-   "name": "The Moondoggies",
-   "key": "the-moondoggies",
-   "performers": [
-    "the-moondoggies"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-whigs",
-   "name": "The Whigs",
-   "key": "the-whigs",
-   "performers": [
-    "the-whigs"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:greg-laswell",
-   "name": "Greg Laswell",
-   "key": "greg-laswell",
-   "performers": [
-    "greg-laswell"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:civil-twilight",
-   "name": "Civil Twilight",
-   "key": "civil-twilight",
-   "performers": [
-    "civil-twilight"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:trampled-by-turtles",
-   "name": "Trampled By Turtles",
-   "key": "trampled-by-turtles",
-   "performers": [
-    "trampled-by-turtles"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-clientele",
-   "name": "The Clientele",
-   "key": "the-clientele",
-   "performers": [
-    "the-clientele"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "bumbershoot-2010:atlas-sound",
@@ -446,530 +84,23 @@
    "key": "atlas-sound",
    "performers": [
     "atlas-sound"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2010:laura-veirs-and-the-hall-of-flames",
-   "name": "Laura Veirs & The Hall of Flames",
-   "key": "laura-veirs-and-the-hall-of-flames",
+   "id": "bumbershoot-2010:balkan-beat-box",
+   "name": "Balkan Beat Box",
+   "key": "balkan-beat-box",
    "performers": [
-    "laura-veirs-and-the-hall-of-flames"
-   ],
-   "appearances": []
+    "balkan-beat-box"
+   ]
   },
   {
-   "id": "bumbershoot-2010:the-budos-band",
-   "name": "The Budos Band",
-   "key": "the-budos-band",
+   "id": "bumbershoot-2010:baroness",
+   "name": "Baroness",
+   "key": "baroness",
    "performers": [
-    "the-budos-band"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:bobby-bare-jr",
-   "name": "Bobby Bare Jr.",
-   "key": "bobby-bare-jr",
-   "performers": [
-    "bobby-bare-jr"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:horse-feathers",
-   "name": "Horse Feathers",
-   "key": "horse-feathers",
-   "performers": [
-    "horse-feathers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:vienna-teng-trio",
-   "name": "Vienna Teng Trio",
-   "key": "vienna-teng-trio",
-   "performers": [
-    "vienna-teng-trio"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:health",
-   "name": "HEALTH",
-   "key": "health",
-   "performers": [
-    "health"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:plants-and-animals",
-   "name": "Plants and Animals",
-   "key": "plants-and-animals",
-   "performers": [
-    "plants-and-animals"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:georgia-anne-muldrow-and-declaime",
-   "name": "Georgia Anne Muldrow & Declaime",
-   "key": "georgia-anne-muldrow-and-declaime",
-   "performers": [
-    "georgia-anne-muldrow-and-declaime"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:wheedle-s-groove",
-   "name": "Wheedle's Groove",
-   "key": "wheedle-s-groove",
-   "performers": [
-    "wheedle-s-groove"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:hey-marseilles",
-   "name": "Hey Marseilles",
-   "key": "hey-marseilles",
-   "performers": [
-    "hey-marseilles"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:kings-go-forth",
-   "name": "Kings Go Forth",
-   "key": "kings-go-forth",
-   "performers": [
-    "kings-go-forth"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:sweet-water",
-   "name": "Sweet Water",
-   "key": "sweet-water",
-   "performers": [
-    "sweet-water"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:delorean",
-   "name": "Delorean",
-   "key": "delorean",
-   "performers": [
-    "delorean"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:jeff-the-brotherhood",
-   "name": "JEFF The Brotherhood",
-   "key": "jeff-the-brotherhood",
-   "performers": [
-    "jeff-the-brotherhood"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:chris-pureka",
-   "name": "Chris Pureka",
-   "key": "chris-pureka",
-   "performers": [
-    "chris-pureka"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:shawn-lee-s-ping-pong-orchestra",
-   "name": "Shawn Lee's Ping Pong Orchestra",
-   "key": "shawn-lee-s-ping-pong-orchestra",
-   "performers": [
-    "shawn-lee-s-ping-pong-orchestra"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:garotas-suecas",
-   "name": "Garotas Suecas",
-   "key": "garotas-suecas",
-   "performers": [
-    "garotas-suecas"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-maldives",
-   "name": "The Maldives",
-   "key": "the-maldives",
-   "performers": [
-    "the-maldives"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-constellations",
-   "name": "The Constellations",
-   "key": "the-constellations",
-   "performers": [
-    "the-constellations"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:coryell-auger-sample-trio",
-   "name": "Coryell, Auger, Sample Trio",
-   "key": "coryell-auger-sample-trio",
-   "performers": [
-    "coryell-auger-sample-trio"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:grynch",
-   "name": "Grynch",
-   "key": "grynch",
-   "performers": [
-    "grynch"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:visqueen",
-   "name": "Visqueen",
-   "key": "visqueen",
-   "performers": [
-    "visqueen"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:victor-shade",
-   "name": "Victor Shade",
-   "key": "victor-shade",
-   "performers": [
-    "victor-shade"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:star-anna-and-the-laughing-dogs",
-   "name": "Star Anna & The Laughing Dogs",
-   "key": "star-anna-and-the-laughing-dogs",
-   "performers": [
-    "star-anna-and-the-laughing-dogs"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:fresh-espresso",
-   "name": "Fresh Espresso",
-   "key": "fresh-espresso",
-   "performers": [
-    "fresh-espresso"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:pete-molinari",
-   "name": "Pete Molinari",
-   "key": "pete-molinari",
-   "performers": [
-    "pete-molinari"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:sista-monica-s-singin-in-the-spirit",
-   "name": "Sista Monica's \"Singin in the Spirit\"",
-   "key": "sista-monica-s-singin-in-the-spirit",
-   "performers": [
-    "sista-monica-s-singin-in-the-spirit"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:lay-low",
-   "name": "Lay Low",
-   "key": "lay-low",
-   "performers": [
-    "lay-low"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:unnatural-helpers",
-   "name": "Unnatural Helpers",
-   "key": "unnatural-helpers",
-   "performers": [
-    "unnatural-helpers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:idiot-pilot",
-   "name": "Idiot Pilot",
-   "key": "idiot-pilot",
-   "performers": [
-    "idiot-pilot"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-round",
-   "name": "The Round",
-   "key": "the-round",
-   "performers": [
-    "the-round"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:wild-orchid-children",
-   "name": "Wild Orchid Children",
-   "key": "wild-orchid-children",
-   "performers": [
-    "wild-orchid-children"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-cute-lepers",
-   "name": "The Cute Lepers",
-   "key": "the-cute-lepers",
-   "performers": [
-    "the-cute-lepers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:feral-children",
-   "name": "Feral Children",
-   "key": "feral-children",
-   "performers": [
-    "feral-children"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:fences",
-   "name": "Fences",
-   "key": "fences",
-   "performers": [
-    "fences"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:caspar-babypants",
-   "name": "Caspar Babypants",
-   "key": "caspar-babypants",
-   "performers": [
-    "caspar-babypants"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-tripwires",
-   "name": "The Tripwires",
-   "key": "the-tripwires",
-   "performers": [
-    "the-tripwires"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:fatal-lucciauno",
-   "name": "Fatal Lucciauno",
-   "key": "fatal-lucciauno",
-   "performers": [
-    "fatal-lucciauno"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:loch-lomond",
-   "name": "Loch Lomond",
-   "key": "loch-lomond",
-   "performers": [
-    "loch-lomond"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-physics",
-   "name": "The Physics",
-   "key": "the-physics",
-   "performers": [
-    "the-physics"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:theesatisfaction",
-   "name": "THEESatisfaction",
-   "key": "theesatisfaction",
-   "performers": [
-    "theesatisfaction"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:school-of-rock-all-stars",
-   "name": "School of Rock All Stars",
-   "key": "school-of-rock-all-stars",
-   "performers": [
-    "school-of-rock-all-stars"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:see-me-river",
-   "name": "See Me River",
-   "key": "see-me-river",
-   "performers": [
-    "see-me-river"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:zoe-muth-and-the-lost-high-rollers",
-   "name": "Zoe Muth and The Lost High Rollers",
-   "key": "zoe-muth-and-the-lost-high-rollers",
-   "performers": [
-    "zoe-muth-and-the-lost-high-rollers"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:people-eating-people",
-   "name": "People Eating People",
-   "key": "people-eating-people",
-   "performers": [
-    "people-eating-people"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:eldridge-gravy-and-the-court-supreme",
-   "name": "Eldridge Gravy & The Court Supreme",
-   "key": "eldridge-gravy-and-the-court-supreme",
-   "performers": [
-    "eldridge-gravy-and-the-court-supreme"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:brent-amaker-and-the-rodeo",
-   "name": "Brent Amaker & The Rodeo",
-   "key": "brent-amaker-and-the-rodeo",
-   "performers": [
-    "brent-amaker-and-the-rodeo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:born-anchors",
-   "name": "Born Anchors",
-   "key": "born-anchors",
-   "performers": [
-    "born-anchors"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:slender-means",
-   "name": "Slender Means",
-   "key": "slender-means",
-   "performers": [
-    "slender-means"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:boat",
-   "name": "BOAT",
-   "key": "boat",
-   "performers": [
-    "boat"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:mctuff-trio",
-   "name": "McTuff Trio",
-   "key": "mctuff-trio",
-   "performers": [
-    "mctuff-trio"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:parlour-steps",
-   "name": "Parlour Steps",
-   "key": "parlour-steps",
-   "performers": [
-    "parlour-steps"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-redwood-plan",
-   "name": "The Redwood Plan",
-   "key": "the-redwood-plan",
-   "performers": [
-    "the-redwood-plan"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:helladope",
-   "name": "Helladope",
-   "key": "helladope",
-   "performers": [
-    "helladope"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:lisa-dank",
-   "name": "Lisa Dank",
-   "key": "lisa-dank",
-   "performers": [
-    "lisa-dank"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:greta-matassa-quartet",
-   "name": "Greta Matassa Quartet",
-   "key": "greta-matassa-quartet",
-   "performers": [
-    "greta-matassa-quartet"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:the-lonely-h",
-   "name": "The Lonely H",
-   "key": "the-lonely-h",
-   "performers": [
-    "the-lonely-h"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2010:matt-jorgensen-quintet",
-   "name": "Matt Jorgensen Quintet",
-   "key": "matt-jorgensen-quintet",
-   "performers": [
-    "matt-jorgensen-quintet"
-   ],
-   "appearances": []
+    "baroness"
+   ]
   },
   {
    "id": "bumbershoot-2010:becki-sue-and-her-big-rockin-daddies",
@@ -977,17 +108,95 @@
    "key": "becki-sue-and-her-big-rockin-daddies",
    "performers": [
     "becki-sue-and-her-big-rockin-daddies"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2010:great-waves",
-   "name": "Great Waves",
-   "key": "great-waves",
+   "id": "bumbershoot-2010:billy-bragg",
+   "name": "Billy Bragg",
+   "key": "billy-bragg",
    "performers": [
-    "great-waves"
-   ],
-   "appearances": []
+    "billy-bragg"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:boat",
+   "name": "BOAT",
+   "key": "boat",
+   "performers": [
+    "boat"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:bob-dylan",
+   "name": "Bob Dylan",
+   "key": "bob-dylan",
+   "performers": [
+    "bob-dylan"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:bob-schneider",
+   "name": "Bob Schneider",
+   "key": "bob-schneider",
+   "performers": [
+    "bob-schneider"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:bobby-bare-jr",
+   "name": "Bobby Bare Jr.",
+   "key": "bobby-bare-jr",
+   "performers": [
+    "bobby-bare-jr"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:bomba-estereo",
+   "name": "Bomba Estereo",
+   "key": "bomba-estereo",
+   "performers": [
+    "bomba-estereo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:booker-t",
+   "name": "Booker T.",
+   "key": "booker-t",
+   "performers": [
+    "booker-t"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:born-anchors",
+   "name": "Born Anchors",
+   "key": "born-anchors",
+   "performers": [
+    "born-anchors"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-bouncing-souls",
+   "name": "The Bouncing Souls",
+   "key": "the-bouncing-souls",
+   "performers": [
+    "the-bouncing-souls"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:brent-amaker-and-the-rodeo",
+   "name": "Brent Amaker & The Rodeo",
+   "key": "brent-amaker-and-the-rodeo",
+   "performers": [
+    "brent-amaker-and-the-rodeo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:brian-auger-s-oblivion-express",
+   "name": "Brian Auger’s Oblivion Express",
+   "key": "brian-auger-s-oblivion-express",
+   "performers": [
+    "brian-auger-s-oblivion-express"
+   ]
   },
   {
    "id": "bumbershoot-2010:brian-vogan",
@@ -995,8 +204,327 @@
    "key": "brian-vogan",
    "performers": [
     "brian-vogan"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-budos-band",
+   "name": "The Budos Band",
+   "key": "the-budos-band",
+   "performers": [
+    "the-budos-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:caspar-babypants",
+   "name": "Caspar Babypants",
+   "key": "caspar-babypants",
+   "performers": [
+    "caspar-babypants"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:chris-pureka",
+   "name": "Chris Pureka",
+   "key": "chris-pureka",
+   "performers": [
+    "chris-pureka"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:civil-twilight",
+   "name": "Civil Twilight",
+   "key": "civil-twilight",
+   "performers": [
+    "civil-twilight"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-clientele",
+   "name": "The Clientele",
+   "key": "the-clientele",
+   "performers": [
+    "the-clientele"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-constellations",
+   "name": "The Constellations",
+   "key": "the-constellations",
+   "performers": [
+    "the-constellations"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:coryell-auger-sample-trio",
+   "name": "Coryell, Auger, Sample Trio",
+   "key": "coryell-auger-sample-trio",
+   "performers": [
+    "coryell-auger-sample-trio"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:crash-kings",
+   "name": "Crash Kings",
+   "key": "crash-kings",
+   "performers": [
+    "crash-kings"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-cute-lepers",
+   "name": "The Cute Lepers",
+   "key": "the-cute-lepers",
+   "performers": [
+    "the-cute-lepers"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-dandy-warhols",
+   "name": "The Dandy Warhols",
+   "key": "the-dandy-warhols",
+   "performers": [
+    "the-dandy-warhols"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:david-bazan",
+   "name": "David Bazan",
+   "key": "david-bazan",
+   "performers": [
+    "david-bazan"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-decemberists",
+   "name": "The Decemberists",
+   "key": "the-decemberists",
+   "performers": [
+    "the-decemberists"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:delorean",
+   "name": "Delorean",
+   "key": "delorean",
+   "performers": [
+    "delorean"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:drake",
+   "name": "Drake",
+   "key": "drake",
+   "performers": [
+    "drake"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe & The Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "performers": [
+    "edward-sharpe-and-the-magnetic-zeros"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:eldridge-gravy-and-the-court-supreme",
+   "name": "Eldridge Gravy and The Court Supreme",
+   "key": "eldridge-gravy-and-the-court-supreme",
+   "performers": [
+    "eldridge-gravy-and-the-court-supreme"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-english-beat",
+   "name": "The English Beat",
+   "key": "the-english-beat",
+   "performers": [
+    "the-english-beat"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:fatal-lucciauno",
+   "name": "Fatal Lucciauno",
+   "key": "fatal-lucciauno",
+   "performers": [
+    "fatal-lucciauno"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:fences",
+   "name": "Fences",
+   "key": "fences",
+   "performers": [
+    "fences"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:feral-children",
+   "name": "Feral Children",
+   "key": "feral-children",
+   "performers": [
+    "feral-children"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:fresh-espresso",
+   "name": "Fresh Espresso",
+   "key": "fresh-espresso",
+   "performers": [
+    "fresh-espresso"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:garotas-suecas",
+   "name": "Garotas Suecas",
+   "key": "garotas-suecas",
+   "performers": [
+    "garotas-suecas"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:georgia-anne-muldrow-and-declaime",
+   "name": "Georgia Anne Muldrow & Declaime",
+   "key": "georgia-anne-muldrow-and-declaime",
+   "performers": [
+    "georgia-anne-muldrow-and-declaime"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:great-waves",
+   "name": "Great Waves",
+   "key": "great-waves",
+   "performers": [
+    "great-waves"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:greg-laswell",
+   "name": "Greg Laswell",
+   "key": "greg-laswell",
+   "performers": [
+    "greg-laswell"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:greta-matassa-quartet",
+   "name": "Greta Matassa Quartet",
+   "key": "greta-matassa-quartet",
+   "performers": [
+    "greta-matassa-quartet"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:grynch",
+   "name": "Grynch",
+   "key": "grynch",
+   "performers": [
+    "grynch"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:health",
+   "name": "HEALTH",
+   "key": "health",
+   "performers": [
+    "health"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:helladope",
+   "name": "Helladope",
+   "key": "helladope",
+   "performers": [
+    "helladope"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:hey-marseilles",
+   "name": "Hey Marseilles",
+   "key": "hey-marseilles",
+   "performers": [
+    "hey-marseilles"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:hole",
+   "name": "Hole",
+   "key": "hole",
+   "performers": [
+    "hole"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:horse-feathers",
+   "name": "Horse Feathers",
+   "key": "horse-feathers",
+   "performers": [
+    "horse-feathers"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:idiot-pilot",
+   "name": "Idiot Pilot",
+   "key": "idiot-pilot",
+   "performers": [
+    "idiot-pilot"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:j-cole",
+   "name": "J. Cole",
+   "key": "j-cole",
+   "performers": [
+    "j-cole"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:james-cotton-superharp-blues-band",
+   "name": "James Cotton \"Superharp\" Blues Band",
+   "key": "james-cotton-superharp-blues-band",
+   "performers": [
+    "james-cotton-superharp-blues-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:jamie-lidell",
+   "name": "Jamie Lidell",
+   "key": "jamie-lidell",
+   "performers": [
+    "jamie-lidell"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:japandroids",
+   "name": "Japandroids",
+   "key": "japandroids",
+   "performers": [
+    "japandroids"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:jay-electronica",
+   "name": "Jay Electronica",
+   "key": "jay-electronica",
+   "performers": [
+    "jay-electronica"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:jeff-the-brotherhood",
+   "name": "JEFF The Brotherhood",
+   "key": "jeff-the-brotherhood",
+   "performers": [
+    "jeff-the-brotherhood"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:jenny-and-johnny",
+   "name": "Jenny and Johnny",
+   "key": "jenny-and-johnny",
+   "performers": [
+    "jenny-and-johnny"
+   ]
   },
   {
    "id": "bumbershoot-2010:johnny-bregar",
@@ -1004,33 +532,1457 @@
    "key": "johnny-bregar",
    "performers": [
     "johnny-bregar"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:justin-townes-earle",
+   "name": "Justin Townes Earle",
+   "key": "justin-townes-earle",
+   "performers": [
+    "justin-townes-earle"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:kings-go-forth",
+   "name": "Kings Go Forth",
+   "key": "kings-go-forth",
+   "performers": [
+    "kings-go-forth"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:laura-veirs-and-the-hall-of-flames",
+   "name": "Laura Veirs & The Hall of Flames",
+   "key": "laura-veirs-and-the-hall-of-flames",
+   "performers": [
+    "laura-veirs-and-the-hall-of-flames"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:lay-low",
+   "name": "Lay Low",
+   "key": "lay-low",
+   "performers": [
+    "lay-low"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:lisa-dank",
+   "name": "Lisa Dank",
+   "key": "lisa-dank",
+   "performers": [
+    "lisa-dank"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:lmfao",
+   "name": "LMFAO",
+   "key": "lmfao",
+   "performers": [
+    "lmfao"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:loch-lomond",
+   "name": "Loch Lomond",
+   "key": "loch-lomond",
+   "performers": [
+    "loch-lomond"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-lonely-h",
+   "name": "The Lonely H",
+   "key": "the-lonely-h",
+   "performers": [
+    "the-lonely-h"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-maldives",
+   "name": "The Maldives",
+   "key": "the-maldives",
+   "performers": [
+    "the-maldives"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:mary-j-blige",
+   "name": "Mary J. Blige",
+   "key": "mary-j-blige",
+   "performers": [
+    "mary-j-blige"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:matt-jorgensen-quintet",
+   "name": "Matt Jorgensen Quintet",
+   "key": "matt-jorgensen-quintet",
+   "performers": [
+    "matt-jorgensen-quintet"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:mctuff-trio",
+   "name": "McTUFF TRIO",
+   "key": "mctuff-trio",
+   "performers": [
+    "mctuff-trio"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:meat-puppets",
+   "name": "Meat Puppets",
+   "key": "meat-puppets",
+   "performers": [
+    "meat-puppets"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-moondoggies",
+   "name": "The Moondoggies",
+   "key": "the-moondoggies",
+   "performers": [
+    "the-moondoggies"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:motion-city-soundtrack",
+   "name": "Motion City Soundtrack",
+   "key": "motion-city-soundtrack",
+   "performers": [
+    "motion-city-soundtrack"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:neko-case",
+   "name": "Neko Case",
+   "key": "neko-case",
+   "performers": [
+    "neko-case"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:ozomatli",
+   "name": "Ozomatli",
+   "key": "ozomatli",
+   "performers": [
+    "ozomatli"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:parlour-steps",
+   "name": "Parlour Steps",
+   "key": "parlour-steps",
+   "performers": [
+    "parlour-steps"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:people-eating-people",
+   "name": "People Eating People",
+   "key": "people-eating-people",
+   "performers": [
+    "people-eating-people"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:pete-molinari",
+   "name": "Pete Molinari",
+   "key": "pete-molinari",
+   "performers": [
+    "pete-molinari"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-physics",
+   "name": "The Physics",
+   "key": "the-physics",
+   "performers": [
+    "the-physics"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:plants-and-animals",
+   "name": "Plants and Animals",
+   "key": "plants-and-animals",
+   "performers": [
+    "plants-and-animals"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:ra-ra-riot",
+   "name": "Ra Ra Riot",
+   "key": "ra-ra-riot",
+   "performers": [
+    "ra-ra-riot"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-raveonettes",
+   "name": "The Raveonettes",
+   "key": "the-raveonettes",
+   "performers": [
+    "the-raveonettes"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-redwood-plan",
+   "name": "The Redwood Plan",
+   "key": "the-redwood-plan",
+   "performers": [
+    "the-redwood-plan"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:rise-against",
+   "name": "Rise Against",
+   "key": "rise-against",
+   "performers": [
+    "rise-against"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-round",
+   "name": "The Round",
+   "key": "the-round",
+   "performers": [
+    "the-round"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:school-of-rock-all-stars",
+   "name": "School of Rock All Stars",
+   "key": "school-of-rock-all-stars",
+   "performers": [
+    "school-of-rock-all-stars"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:see-me-river",
+   "name": "See Me River",
+   "key": "see-me-river",
+   "performers": [
+    "see-me-river"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:shawn-lee-s-ping-pong-orchestra",
+   "name": "Shawn Lee's Ping Pong Orchestra",
+   "key": "shawn-lee-s-ping-pong-orchestra",
+   "performers": [
+    "shawn-lee-s-ping-pong-orchestra"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:sista-monica-s-singin-in-the-spirit",
+   "name": "Sista Monica's \"Singin in the Spirit\"",
+   "key": "sista-monica-s-singin-in-the-spirit",
+   "performers": [
+    "sista-monica-s-singin-in-the-spirit"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:slender-means",
+   "name": "Slender Means",
+   "key": "slender-means",
+   "performers": [
+    "slender-means"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:solomon-burke",
+   "name": "Solomon Burke",
+   "key": "solomon-burke",
+   "performers": [
+    "solomon-burke"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-spits",
+   "name": "The Spits",
+   "key": "the-spits",
+   "performers": [
+    "the-spits"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:star-anna-and-the-laughing-dogs",
+   "name": "Star Anna & The Laughing Dogs",
+   "key": "star-anna-and-the-laughing-dogs",
+   "performers": [
+    "star-anna-and-the-laughing-dogs"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-submarines",
+   "name": "The Submarines",
+   "key": "the-submarines",
+   "performers": [
+    "the-submarines"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:surfer-blood",
+   "name": "Surfer Blood",
+   "key": "surfer-blood",
+   "performers": [
+    "surfer-blood"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:sweet-water",
+   "name": "Sweet Water",
+   "key": "sweet-water",
+   "performers": [
+    "sweet-water"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:theesatisfaction",
+   "name": "THEESatisfaction",
+   "key": "theesatisfaction",
+   "performers": [
+    "theesatisfaction"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-thermals",
+   "name": "The Thermals",
+   "key": "the-thermals",
+   "performers": [
+    "the-thermals"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:this-providence",
+   "name": "This Providence",
+   "key": "this-providence",
+   "performers": [
+    "this-providence"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:trampled-by-turtles",
+   "name": "Trampled By Turtles",
+   "key": "trampled-by-turtles",
+   "performers": [
+    "trampled-by-turtles"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-tripwires",
+   "name": "The Tripwires",
+   "key": "the-tripwires",
+   "performers": [
+    "the-tripwires"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:unnatural-helpers",
+   "name": "Unnatural Helpers",
+   "key": "unnatural-helpers",
+   "performers": [
+    "unnatural-helpers"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:victor-shade",
+   "name": "Victor Shade",
+   "key": "victor-shade",
+   "performers": [
+    "victor-shade"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:vienna-teng-trio",
+   "name": "Vienna Teng Trio",
+   "key": "vienna-teng-trio",
+   "performers": [
+    "vienna-teng-trio"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:visqueen",
+   "name": "Visqueen",
+   "key": "visqueen",
+   "performers": [
+    "visqueen"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:weezer",
+   "name": "Weezer",
+   "key": "weezer",
+   "performers": [
+    "weezer"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:wheedle-s-groove",
+   "name": "Wheedle's Groove",
+   "key": "wheedle-s-groove",
+   "performers": [
+    "wheedle-s-groove"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:the-whigs",
+   "name": "The Whigs",
+   "key": "the-whigs",
+   "performers": [
+    "the-whigs"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:wild-orchid-children",
+   "name": "Wild Orchid Children",
+   "key": "wild-orchid-children",
+   "performers": [
+    "wild-orchid-children"
+   ]
+  },
+  {
+   "id": "bumbershoot-2010:zoe-muth",
+   "name": "Zoe Muth",
+   "key": "zoe-muth",
+   "performers": [
+    "zoe-muth"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2010:d3:fisher-green:1930:angelique-kidjo",
+   "artistId": "bumbershoot-2010:angelique-kidjo",
+   "day": 3,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:center-square:1830:anvil",
+   "artistId": "bumbershoot-2010:anvil",
+   "day": 3,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:fisher-green:1930:aterciopelados",
+   "artistId": "bumbershoot-2010:aterciopelados",
+   "day": 2,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:broad-street:1600:atlas-sound",
+   "artistId": "bumbershoot-2010:atlas-sound",
+   "day": 1,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:fisher-green:1930:balkan-beat-box",
+   "artistId": "bumbershoot-2010:balkan-beat-box",
+   "day": 1,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:center-square:1645:baroness",
+   "artistId": "bumbershoot-2010:baroness",
+   "day": 3,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:mural-amphitheatre:1145:becki-sue-and-her-big-rockin-daddies",
+   "artistId": "bumbershoot-2010:becki-sue-and-her-big-rockin-daddies",
+   "day": 1,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:mural-amphitheatre:2030:billy-bragg",
+   "artistId": "bumbershoot-2010:billy-bragg",
+   "day": 2,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:1400:boat",
+   "artistId": "bumbershoot-2010:boat",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:memorial-stadium:2100:bob-dylan",
+   "artistId": "bumbershoot-2010:bob-dylan",
+   "day": 1,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:mural-amphitheatre:1845:bob-schneider",
+   "artistId": "bumbershoot-2010:bob-schneider",
+   "day": 1,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:broad-street:1230:bobby-bare-jr",
+   "artistId": "bumbershoot-2010:bobby-bare-jr",
+   "day": 3,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:fisher-green:1745:bomba-estereo",
+   "artistId": "bumbershoot-2010:bomba-estereo",
+   "day": 3,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:mural-amphitheatre:2030:booker-t",
+   "artistId": "bumbershoot-2010:booker-t",
+   "day": 3,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:1400:born-anchors",
+   "artistId": "bumbershoot-2010:born-anchors",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:center-square:1645:the-bouncing-souls",
+   "artistId": "bumbershoot-2010:the-bouncing-souls",
+   "day": 2,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:mural-amphitheatre:1145:brent-amaker-and-the-rodeo",
+   "artistId": "bumbershoot-2010:brent-amaker-and-the-rodeo",
+   "day": 3,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:mural-amphitheatre:1645:brian-auger-s-oblivion-express",
+   "artistId": "bumbershoot-2010:brian-auger-s-oblivion-express",
+   "day": 2,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:northwest-court:1300:brian-vogan",
+   "artistId": "bumbershoot-2010:brian-vogan",
+   "day": 3,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:fisher-green:1730:the-budos-band",
+   "artistId": "bumbershoot-2010:the-budos-band",
+   "day": 1,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:northwest-court:1300:caspar-babypants",
+   "artistId": "bumbershoot-2010:caspar-babypants",
+   "day": 1,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:northwest-court:1445:chris-pureka",
+   "artistId": "bumbershoot-2010:chris-pureka",
+   "day": 3,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:center-square:1645:civil-twilight",
+   "artistId": "bumbershoot-2010:civil-twilight",
+   "day": 1,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:broad-street:1415:the-clientele",
+   "artistId": "bumbershoot-2010:the-clientele",
+   "day": 3,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:fisher-green:1400:the-constellations",
+   "artistId": "bumbershoot-2010:the-constellations",
+   "day": 1,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:northwest-court:1830:coryell-auger-sample-trio",
+   "artistId": "bumbershoot-2010:coryell-auger-sample-trio",
+   "day": 2,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:center-square:1500:crash-kings",
+   "artistId": "bumbershoot-2010:crash-kings",
+   "day": 2,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:2015:the-cute-lepers",
+   "artistId": "bumbershoot-2010:the-cute-lepers",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:broad-street:2115:the-dandy-warhols",
+   "artistId": "bumbershoot-2010:the-dandy-warhols",
+   "day": 2,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:broad-street:1600:david-bazan",
+   "artistId": "bumbershoot-2010:david-bazan",
+   "day": 2,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:memorial-stadium:1730:the-decemberists",
+   "artistId": "bumbershoot-2010:the-decemberists",
+   "day": 1,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:broad-street:1930:delorean",
+   "artistId": "bumbershoot-2010:delorean",
+   "day": 2,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:memorial-stadium:1930:drake",
+   "artistId": "bumbershoot-2010:drake",
+   "day": 3,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:broad-street:1930:edward-sharpe-and-the-magnetic-zeros",
+   "artistId": "bumbershoot-2010:edward-sharpe-and-the-magnetic-zeros",
+   "day": 1,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:fisher-green:1230:eldridge-gravy-and-the-court-supreme",
+   "artistId": "bumbershoot-2010:eldridge-gravy-and-the-court-supreme",
+   "day": 2,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:fisher-green:2130:the-english-beat",
+   "artistId": "bumbershoot-2010:the-english-beat",
+   "day": 3,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:2130:fatal-lucciauno",
+   "artistId": "bumbershoot-2010:fatal-lucciauno",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:1845:fences",
+   "artistId": "bumbershoot-2010:fences",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:1700:feral-children",
+   "artistId": "bumbershoot-2010:feral-children",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:fisher-green:1415:fresh-espresso",
+   "artistId": "bumbershoot-2010:fresh-espresso",
+   "day": 2,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:fisher-green:1415:garotas-suecas",
+   "artistId": "bumbershoot-2010:garotas-suecas",
+   "day": 3,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:fisher-green:1600:georgia-anne-muldrow-and-declaime",
+   "artistId": "bumbershoot-2010:georgia-anne-muldrow-and-declaime",
+   "day": 2,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:1230:great-waves",
+   "artistId": "bumbershoot-2010:great-waves",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:mural-amphitheatre:1515:greg-laswell",
+   "artistId": "bumbershoot-2010:greg-laswell",
+   "day": 3,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:northwest-court:1315:greta-matassa-quartet",
+   "artistId": "bumbershoot-2010:greta-matassa-quartet",
+   "day": 2,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:fisher-green:1215:grynch",
+   "artistId": "bumbershoot-2010:grynch",
+   "day": 1,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "12:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:center-square:1500:health",
+   "artistId": "bumbershoot-2010:health",
+   "day": 1,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:1530:helladope",
+   "artistId": "bumbershoot-2010:helladope",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:broad-street:1415:hey-marseilles",
+   "artistId": "bumbershoot-2010:hey-marseilles",
+   "day": 2,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:memorial-stadium:1930:hole",
+   "artistId": "bumbershoot-2010:hole",
+   "day": 2,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:mural-amphitheatre:1315:horse-feathers",
+   "artistId": "bumbershoot-2010:horse-feathers",
+   "day": 2,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:center-square:1315:idiot-pilot",
+   "artistId": "bumbershoot-2010:idiot-pilot",
+   "day": 1,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:memorial-stadium:1800:j-cole",
+   "artistId": "bumbershoot-2010:j-cole",
+   "day": 3,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:mural-amphitheatre:1845:james-cotton-superharp-blues-band",
+   "artistId": "bumbershoot-2010:james-cotton-superharp-blues-band",
+   "day": 2,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:broad-street:1745:jamie-lidell",
+   "artistId": "bumbershoot-2010:jamie-lidell",
+   "day": 1,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:broad-street:1745:japandroids",
+   "artistId": "bumbershoot-2010:japandroids",
+   "day": 3,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:fisher-green:1745:jay-electronica",
+   "artistId": "bumbershoot-2010:jay-electronica",
+   "day": 2,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:center-square:1315:jeff-the-brotherhood",
+   "artistId": "bumbershoot-2010:jeff-the-brotherhood",
+   "day": 3,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:memorial-stadium:1845:jenny-and-johnny",
+   "artistId": "bumbershoot-2010:jenny-and-johnny",
+   "day": 3,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:northwest-court:1200:johnny-bregar",
+   "artistId": "bumbershoot-2010:johnny-bregar",
+   "day": 2,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:mural-amphitheatre:1645:justin-townes-earle",
+   "artistId": "bumbershoot-2010:justin-townes-earle",
+   "day": 1,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:fisher-green:1600:kings-go-forth",
+   "artistId": "bumbershoot-2010:kings-go-forth",
+   "day": 3,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:northwest-court:2000:laura-veirs-and-the-hall-of-flames",
+   "artistId": "bumbershoot-2010:laura-veirs-and-the-hall-of-flames",
+   "day": 3,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:northwest-court:1630:lay-low",
+   "artistId": "bumbershoot-2010:lay-low",
+   "day": 3,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:1815:lisa-dank",
+   "artistId": "bumbershoot-2010:lisa-dank",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:fisher-green:2115:lmfao",
+   "artistId": "bumbershoot-2010:lmfao",
+   "day": 2,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:northwest-court:1815:loch-lomond",
+   "artistId": "bumbershoot-2010:loch-lomond",
+   "day": 3,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:1400:the-lonely-h",
+   "artistId": "bumbershoot-2010:the-lonely-h",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:mural-amphitheatre:1500:the-maldives",
+   "artistId": "bumbershoot-2010:the-maldives",
+   "day": 1,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:memorial-stadium:2100:mary-j-blige",
+   "artistId": "bumbershoot-2010:mary-j-blige",
+   "day": 3,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:northwest-court:1645:matt-jorgensen-quintet",
+   "artistId": "bumbershoot-2010:matt-jorgensen-quintet",
+   "day": 2,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:northwest-court:1500:mctuff-trio",
+   "artistId": "bumbershoot-2010:mctuff-trio",
+   "day": 2,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:broad-street:1600:meat-puppets",
+   "artistId": "bumbershoot-2010:meat-puppets",
+   "day": 3,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:mural-amphitheatre:1700:the-moondoggies",
+   "artistId": "bumbershoot-2010:the-moondoggies",
+   "day": 3,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:center-square:1830:motion-city-soundtrack",
+   "artistId": "bumbershoot-2010:motion-city-soundtrack",
+   "day": 2,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:memorial-stadium:1915:neko-case",
+   "artistId": "bumbershoot-2010:neko-case",
+   "day": 1,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:fisher-green:2130:ozomatli",
+   "artistId": "bumbershoot-2010:ozomatli",
+   "day": 1,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:1530:parlour-steps",
+   "artistId": "bumbershoot-2010:parlour-steps",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:1230:people-eating-people",
+   "artistId": "bumbershoot-2010:people-eating-people",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:northwest-court:1845:pete-molinari",
+   "artistId": "bumbershoot-2010:pete-molinari",
+   "day": 1,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:2015:the-physics",
+   "artistId": "bumbershoot-2010:the-physics",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:broad-street:1415:plants-and-animals",
+   "artistId": "bumbershoot-2010:plants-and-animals",
+   "day": 1,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:broad-street:1745:ra-ra-riot",
+   "artistId": "bumbershoot-2010:ra-ra-riot",
+   "day": 2,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:broad-street:2130:the-raveonettes",
+   "artistId": "bumbershoot-2010:the-raveonettes",
+   "day": 1,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:1530:the-redwood-plan",
+   "artistId": "bumbershoot-2010:the-redwood-plan",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:memorial-stadium:1745:rise-against",
+   "artistId": "bumbershoot-2010:rise-against",
+   "day": 2,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:northwest-court:1630:the-round",
+   "artistId": "bumbershoot-2010:the-round",
+   "day": 1,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:1230:school-of-rock-all-stars",
+   "artistId": "bumbershoot-2010:school-of-rock-all-stars",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:1845:see-me-river",
+   "artistId": "bumbershoot-2010:see-me-river",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:northwest-court:2030:shawn-lee-s-ping-pong-orchestra",
+   "artistId": "bumbershoot-2010:shawn-lee-s-ping-pong-orchestra",
+   "day": 1,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:mural-amphitheatre:1500:sista-monica-s-singin-in-the-spirit",
+   "artistId": "bumbershoot-2010:sista-monica-s-singin-in-the-spirit",
+   "day": 2,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:emp:1700:slender-means",
+   "artistId": "bumbershoot-2010:slender-means",
+   "day": 2,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:mural-amphitheatre:2045:solomon-burke",
+   "artistId": "bumbershoot-2010:solomon-burke",
+   "day": 1,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:2115:the-spits",
+   "artistId": "bumbershoot-2010:the-spits",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:mural-amphitheatre:1315:star-anna-and-the-laughing-dogs",
+   "artistId": "bumbershoot-2010:star-anna-and-the-laughing-dogs",
+   "day": 1,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:broad-street:1230:the-submarines",
+   "artistId": "bumbershoot-2010:the-submarines",
+   "day": 1,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:broad-street:1930:surfer-blood",
+   "artistId": "bumbershoot-2010:surfer-blood",
+   "day": 3,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:center-square:1315:sweet-water",
+   "artistId": "bumbershoot-2010:sweet-water",
+   "day": 2,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:1645:theesatisfaction",
+   "artistId": "bumbershoot-2010:theesatisfaction",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:broad-street:2115:the-thermals",
+   "artistId": "bumbershoot-2010:the-thermals",
+   "day": 3,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:center-square:1830:this-providence",
+   "artistId": "bumbershoot-2010:this-providence",
+   "day": 1,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:mural-amphitheatre:1315:trampled-by-turtles",
+   "artistId": "bumbershoot-2010:trampled-by-turtles",
+   "day": 3,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:mural-amphitheatre:1145:the-tripwires",
+   "artistId": "bumbershoot-2010:the-tripwires",
+   "day": 2,
+   "stageId": "bumbershoot-2010:mural-amphitheatre",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:broad-street:1230:unnatural-helpers",
+   "artistId": "bumbershoot-2010:unnatural-helpers",
+   "day": 2,
+   "stageId": "bumbershoot-2010:broad-street",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:fisher-green:1230:victor-shade",
+   "artistId": "bumbershoot-2010:victor-shade",
+   "day": 3,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:northwest-court:2030:vienna-teng-trio",
+   "artistId": "bumbershoot-2010:vienna-teng-trio",
+   "day": 2,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:emp:2145:visqueen",
+   "artistId": "bumbershoot-2010:visqueen",
+   "day": 1,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d2:memorial-stadium:2115:weezer",
+   "artistId": "bumbershoot-2010:weezer",
+   "day": 2,
+   "stageId": "bumbershoot-2010:memorial-stadium",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:fisher-green:1545:wheedle-s-groove",
+   "artistId": "bumbershoot-2010:wheedle-s-groove",
+   "day": 1,
+   "stageId": "bumbershoot-2010:fisher-green",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:center-square:1500:the-whigs",
+   "artistId": "bumbershoot-2010:the-whigs",
+   "day": 3,
+   "stageId": "bumbershoot-2010:center-square",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d3:emp:1945:wild-orchid-children",
+   "artistId": "bumbershoot-2010:wild-orchid-children",
+   "day": 3,
+   "stageId": "bumbershoot-2010:emp",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2010:d1:northwest-court:1445:zoe-muth",
+   "artistId": "bumbershoot-2010:zoe-muth",
+   "day": 1,
+   "stageId": "bumbershoot-2010:northwest-court",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "sunbreakmagazine.com",
-   "url": "https://sunbreakmagazine.com/2010/06/01/bumbershoot-2010-lineup-announced",
-   "title": "Bumbershoot 2010 Lineup Announced",
-   "publisher": "The SunBreak",
-   "published": "2010-06-01",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "thestranger.com",
+   "url": "https://www.thestranger.com/pullout/2010/09/02/4808627/every-bumbershoot-review-on-one-really-long-page",
+   "title": "Previews of Every Single Thing Happening at Bumbershoot On One Really Long Page!",
+   "publisher": "The Stranger",
+   "published": "2010-09-02",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "6940481a8cbf14eff1f2d917c9a1878d9ae947d5c13e576206752d9d7c142d88",
-   "bytes": 3743
+   "sha256": "9ee6f1a39256c63f22788460231190c4489af10b010e350a25ab30eb36fa0265",
+   "bytes": 117720
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://sunbreakmagazine.com/2010/06/01/bumbershoot-2010-lineup-announced",
-    "fetchedAt": "2026-12-02",
-    "sha256": "6940481a8cbf14eff1f2d917c9a1878d9ae947d5c13e576206752d9d7c142d88"
+    "page": "schedule",
+    "url": "https://www.thestranger.com/pullout/2010/09/02/4808627/every-bumbershoot-review-on-one-really-long-page",
+    "fetchedAt": "2026-12-26",
+    "sha256": "9ee6f1a39256c63f22788460231190c4489af10b010e350a25ab30eb36fa0265"
    }
   ]
  }

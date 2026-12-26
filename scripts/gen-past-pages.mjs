@@ -50,6 +50,7 @@ const ADDRESSES = readJson(path.join(HIST, 'venue-addresses.json')).editions;
 for (const [id, a] of Object.entries(ADDRESSES)) {
   if (CAL.get(id)?.venue !== a.venue) throw new Error(`venue-addresses.json: ${id} is at "${CAL.get(id)?.venue || 'no recorded venue'}", not "${a.venue}"`);
   if (!a.editionSource || !a.addressSources?.length) throw new Error(`venue-addresses.json: ${id} has no source`);
+  if (a.eventStatus && a.eventStatus !== 'EventScheduled') throw new Error(`venue-addresses.json: ${id} has an unknown eventStatus "${a.eventStatus}"`);
 }
 // Every registry festival has a /f/<id>/ page (gen-festival-pages.mjs).
 const FEST_PAGES = new Set(loadRegistry(ROOT).REG.map(e => e.config.id));
@@ -116,7 +117,10 @@ function sourceSentence(row, ed) {
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
   if (un) {
     const b = pv.billedWithoutTime, ls = b?.lineupSource || {};
-    const more = b ? ` ${b.acts === 1 ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${b.acts === 1 ? 'is' : 'are'} not on that timetable, so ${b.acts === 1 ? 'it is' : 'they are'} listed under “No set time found”.` : '';
+    // An act whose lineup names its stage stays on that stage with no time
+    // (onStage); any other is under "No set time found".
+    const on = b?.onStage || 0, one = b?.acts === 1;
+    const more = b ? ` ${one ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${on && on === b.acts ? `${one ? 'has' : 'have'} no time on that timetable, so ${one ? 'it is listed on its stage' : 'they are listed on their stages'} with no time.` : `${one ? 'is' : 'are'} not on that timetable, so ${on ? `${on} ${on === 1 ? 'is' : 'are'} listed on ${on === 1 ? 'its stage' : 'their stages'} with no time and the rest are` : one ? 'it is' : 'they are'} listed under “No set time found”.`}` : '';
     const bill = (ed.sets || []).some(s => s.billStart) ? ' “Bill from” is the start of a bill several acts shared; the source gives no time for each act.' : '';
     return `The day, stage and time of each set are from ${esc(un.name)}.${bill}${ed.partial ? ` ${esc(ed.partial.text)}` : ''}${(ed.notes || []).filter(n => n.report).map(n => ` ${esc(n.text)}`).join('')}${more}`;
   }
@@ -218,7 +222,7 @@ function editionPage(row) {
   const fest = row.festivalName, year = row.year, fid = row.festivalId;
   const cal = CAL.get(row.id) || {};
   const venue = cal.venue || null;
-  const address = ADDRESSES[row.id]?.address;
+  const address = ADDRESSES[row.id]?.address, eventStatus = ADDRESSES[row.id]?.eventStatus;
   const street = address ? (address.addressRegion ? [address.streetAddress, address.addressLocality, [address.addressRegion, address.postalCode].filter(Boolean).join(' ')]
     : [address.streetAddress, [address.postalCode, address.addressLocality].filter(Boolean).join(' ')]).join(', ') : '';
   const first = ed.days[0]?.date, last = ed.days[ed.days.length - 1]?.date;
@@ -347,8 +351,10 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
       { '@type': 'ListItem', position: 2, name: 'Past festivals', item: `${ORIGIN}/past/` },
       { '@type': 'ListItem', position: 3, name: `${fest} ${year}`, item: url },
     ] },
-    { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url,
+    // Google asks every Event for a description: the page's own summary line.
+    { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url, description: desc,
       startDate: first, endDate: last, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      ...(eventStatus && { eventStatus: `https://schema.org/${eventStatus}` }),
       ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },
   ];

@@ -2256,7 +2256,7 @@ function HomeScreen({
     gap: 24,
     padding: "24px 0"
   };
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement(ScrollBody, {
     ref: scrollRef,

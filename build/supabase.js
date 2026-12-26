@@ -2816,6 +2816,12 @@ function sbOutboxBumpAttempts(id) {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
   } catch {}
 }
+function _wholeText(t) {
+  return (t || "").replace(/[\ud800-\udbff]$/, "").trim();
+}
+function _msgText(t) {
+  return _wholeText((t || "").trim().slice(0, 500));
+}
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return {
     error: "no_supabase"
@@ -2826,12 +2832,12 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     } = await _sb.from("crew_messages").insert({
       crew_code: code,
       sender_pid: pid,
-      sender_name: name || "Friend",
-      body
+      sender_name: _wholeText(name) || "Friend",
+      body: _wholeText(body)
     });
     return {
       error: error?.message || null,
-      refused: /^(22|23|42)/.test(error?.code || "")
+      refused: /^(22|23|42|PGRST1)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -2876,8 +2882,8 @@ async function _outSend(e) {
     key = dm && (dm.key || _dmSecret());
   var sent = dm ? await _dmSendAs(key, {
     p_other: dm.to,
-    p_name: e.name,
-    p_body: e.body,
+    p_name: _wholeText(e.name),
+    p_body: _wholeText(e.body),
     p_send_id: e.id
   }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
   if (sent.missing) {
@@ -2933,12 +2939,15 @@ async function sbCrewSendMessage(code, pid, name, body) {
     error: "no_code",
     queued: false
   };
-  var trimmed = (body || "").trim().slice(0, 500);
+  var trimmed = _msgText(body);
   if (!trimmed) return {
     error: "empty",
     queued: false
   };
-  if (!_sb) {
+  var behind = () => sbOutboxList().some(e => _outTalk(e) === code);
+  if (_sb && behind()) await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+  if (!_sb || behind()) {
+    if (_sb) window.plurskyNoteNetQueued?.(true);
     if (!sbOutboxAdd({
       type: "crew_msg",
       code,
@@ -3260,7 +3269,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
       error: error?.message || null,
       missing,
       dead,
-      refused: !missing && /^(22|23|28|42)/.test(error?.code || "")
+      refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -3405,7 +3414,7 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
 }
 var _DM_RETRY_MS = 5000;
 async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
-  var text = (body || "").trim().slice(0, 500),
+  var text = _msgText(body),
     talk = sbDMRoomCode(myPid, friend.presId),
     to = _dmTo(friend);
   if (!text) return {

@@ -25,7 +25,7 @@
     line-height:1.6;padding:40px 22px 80px;max-width:680px;margin:0 auto;
   }
   h1{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:clamp(52px,14vw,84px);line-height:1;margin-bottom:6px}
-  h2{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:24px;margin:30px 0 8px}
+  h2{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:24px;line-height:1.15;margin:30px 0 8px}
   .mono{font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif;font-size:14px;color:#A6B4AF;}
   p{margin-bottom:10px;font-size:15px}
   ul{margin:6px 0 12px 22px}
@@ -42,7 +42,7 @@
 
 <div class="mono">Plursky privacy policy</div>
 <h1>Privacy.</h1>
-<p class="mono">Last updated 3 December 2026</p>
+<p class="mono">Last updated 26 December 2026</p>
 
 <p class="lede">
   Plursky is a festival companion app supporting EDC, ACL, and more. We try to
@@ -95,18 +95,27 @@
 <h2>What we don't collect</h2>
 <ul>
   <li>No analytics of any kind in the iOS app. On the website, only the anonymous visit counts described under PostHog below: no Google Analytics and no advertising or cross-site tracking, and those counts use no cookies.</li>
-  <li>No advertising identifiers (IDFA, etc.). Plursky displays no ads.</li>
+  <li>No advertising identifiers (IDFA, etc.). Plursky displays no ads today, in the app or on the website. See <a href="#ads">Ads on plursky.com</a> for what would change on the website if that does.</li>
   <li>No browsing history outside the app.</li>
   <li>No contacts, no health data.</li>
   <li>No passive listening or recording: the microphone and camera/gallery open only when you deliberately start Shazam or add a moment.</li>
   <li>No card or payment details — Apple and RevenueCat handle purchases end to end.</li>
 </ul>
 
+<h2 id="ads">Ads on plursky.com</h2>
+<p>There are no ads on Plursky today. We plan to show ads from Google on the website, plursky.com, and this is what will apply once they're on:</p>
+<ul>
+  <li>Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to plursky.com or other websites.</li>
+  <li>Google's advertising cookies let Google and its partners show you ads based on your visits to plursky.com and other sites. To do that, they may also use technical details such as your IP address. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data when you use our partners' sites or apps</a>.</li>
+  <li>You can turn off personalized ads from Google in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google's Ads Settings</a>, and from many other vendors at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</li>
+  <li>Where the law asks for your consent first, you'll be asked before any advertising cookie is set.</li>
+</ul>
+
 <h2>Who we share data with</h2>
 <p>We share what's necessary with the following service providers, and nothing more:</p>
 <ul>
   <li><strong>Supabase</strong> — hosts the backend database, sign-in verification, and (if you enable backup) your backed-up Moments media. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
-  <li><strong>Spotify</strong> — in the app, only if you connect; data flows directly browser ↔ Spotify. Separately, some festival pages on plursky.com show the festival's official Spotify playlist player, which loads from Spotify when you scroll to it and may set Spotify's own cookies. <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">spotify.com/legal/privacy-policy</a></li>
+  <li><strong>Spotify</strong> — in the app, only if you connect; data flows directly browser ↔ Spotify. Separately, some festival pages on plursky.com show the festival's official Spotify playlist player, which loads from Spotify when you scroll to it and may set Spotify's own cookies. Many artist photos, in the app and on artist pages, also load from Spotify when they are shown, so Spotify receives technical details such as your IP address and browser. We send nothing that identifies you to look them up, only the artist's name. <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">spotify.com/legal/privacy-policy</a></li>
   <li><strong>Apple</strong> — for Sign in with Apple identity tokens, Apple Music (MusicKit) library access, Shazam song recognition, and App Store payment processing. <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
   <li><strong>RevenueCat</strong> — processes Plursky+ purchase status (no card details; a purchase identifier tied to your install). <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
   <li><strong>YouTube</strong> — fetched read-only for artist trailer thumbnails. Some festival pages on plursky.com also show the festival's official trailer or aftermovie in YouTube's privacy-enhanced mode (youtube-nocookie.com); the player loads from YouTube when you scroll to it. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
@@ -135,7 +144,7 @@
 
 <hr>
 <footer>
-  <a href="./index.html">← Back to Plursky</a>
+  <a href="./index.html">← Back to Plursky</a> · <a href="https://plursky.com/about.html">About Plursky</a>
 </footer>
 
 </body>

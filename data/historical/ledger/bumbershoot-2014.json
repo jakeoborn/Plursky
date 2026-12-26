@@ -1,25 +1,25 @@
 {
   "id": "bumbershoot-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "diffuser.fm",
-    "url": "https://diffuser.fm/bumbershoot-2014/",
-    "title": "Bumbershoot 2014 Lineup Revealed",
-    "publisher": "Diffuser",
-    "published": "2014-05-09",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "thestranger.com",
+    "url": "https://www.thestranger.com/pullout/2014/08/20/20410704/what-we-think-of-every-single-band-playing-bumbershoot-this-year",
+    "title": "The Entire Lineup",
+    "publisher": "The Stranger",
+    "published": "2014-08-20",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "d740fcef4ada6867a2d5a7f064c1f1a6ef1f648de8bda25340381a1d750ddc19",
-    "bytes": 2757
+    "sha256": "9199f75e8daf53e93b093083d634d7f89085896e9c0255d82443bc928e8f65d9",
+    "bytes": 89422
   },
   "printed": {
     "days": {
-      "1": "SATURDAY, AUG. 30",
-      "2": "SUNDAY, AUG. 31",
-      "3": "MONDAY, SEPT. 1"
+      "1": "Sat",
+      "2": "Sun",
+      "3": "Mon"
     }
   },
   "datesFrom": {
@@ -31,11 +31,57 @@
     "evidence": "https://www.thesnipenews.com/2014/09/bumbershoot-2014/",
     "published": "2014-09-02"
   },
-  "note": "The music lineup by day as announced on 9 May 2014; later changes are not shown.",
-  "verified": {
-    "billings": 97,
-    "inSourceText": true
+  "note": "Each act’s preview prints its day, start time and stage, with no end time. Only the music section is listed; the comedy, theater, film, words and visual art sections are left out.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "G-Easy": "G-Eazy"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "diffuser.fm",
+        "url": "https://diffuser.fm/bumbershoot-2014/",
+        "title": "Bumbershoot 2014 Lineup Revealed",
+        "publisher": "Diffuser",
+        "published": "2014-05-09",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "d740fcef4ada6867a2d5a7f064c1f1a6ef1f648de8bda25340381a1d750ddc19",
+        "bytes": 2757
+      },
+      "dates": "2014-08-30..2014-09-01",
+      "sheetSha256": "e7faea60fc2a4ae6a84c37be2f3885dd70c6a25d8ef569f5ce276a1c390e5854"
+    },
+    "acts": [
+      {
+        "billing": "Bobby Womack",
+        "day": 1
+      },
+      {
+        "billing": "Architecture in Helsinki",
+        "day": 2
+      },
+      {
+        "billing": "Highlands",
+        "day": 2
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 115,
+    "inSourceText": true,
+    "sets": 115
+  },
+  "stageOrder": [
+    "Starbucks Stage",
+    "Pavilion Stage",
+    "Fisher Green Stage",
+    "End Zone Stage",
+    "Fountain Lawn Stage",
+    "Mainstage",
+    "No set time found"
+  ],
   "dropped": []
 }

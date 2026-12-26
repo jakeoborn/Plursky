@@ -530,7 +530,7 @@ function _HistLibrary({ state, setState }) {
   const barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
   const n = v => v.toLocaleString("en-US");
   return (
-    <Screen>
+    <ScreenFrame>
       <div className="np hist-page" data-past-library>
         <div className="hist-bar">
           <button onClick={() => _histBack(state, setState)} aria-label="Back" style={fieldIconBtn}>
@@ -658,7 +658,7 @@ function _HistLibrary({ state, setState }) {
           </div>
         </ScrollBody>
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -727,9 +727,14 @@ function _HistProvenance({ edition, onClose }) {
           )}
           {timed && p.billedWithoutTime && (() => {
             const b = p.billedWithoutTime, ls = b.lineupSource || {}, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+            // An act whose lineup names its stage stays on that stage with no
+            // time (onStage); any other is under "No set time found".
+            const on = b.onStage || 0, one = b.acts === 1;
             return (
               <p data-billed-without-time style={{ margin: 0, color: "var(--text-2)" }}>
-                {b.acts === 1 ? "One act" : `${b.acts} acts`} on the lineup from {lsite || "another source"} {b.acts === 1 ? "is" : "are"} not on that timetable, so {b.acts === 1 ? "it is" : "they are"} listed under “No set time found”.
+                {one ? "One act" : `${b.acts} acts`} on the lineup from {lsite || "another source"} {on && on === b.acts
+                  ? `${one ? "has" : "have"} no time on that timetable, so ${one ? "it is listed on its stage" : "they are listed on their stages"} with no time.`
+                  : `${one ? "is" : "are"} not on that timetable, so ${on ? `${on} ${on === 1 ? "is" : "are"} listed on ${on === 1 ? "its stage" : "their stages"} with no time and the rest are` : one ? "it is" : "they are"} listed under “No set time found”.`}
               </p>
             );
           })()}
@@ -850,7 +855,7 @@ function HistoricalEditionView({ state, setState }) {
   const [idx, retryIdx] = useHistorical("index.json");
   const meta = idx.status === "ready" ? _histListedEditions(idx.data).find(e => e.id === state.pastEdition) : null;
   const back = () => _histBack(state, setState);
-  if (idx.status !== "ready") return <Screen><_HistHeader title="Past festivals" onBack={back} /><_HistStatus res={idx} retry={retryIdx} what="past festivals" /></Screen>;
+  if (idx.status !== "ready") return <ScreenFrame><_HistHeader title="Past festivals" onBack={back} /><_HistStatus res={idx} retry={retryIdx} what="past festivals" /></ScreenFrame>;
   if (!meta) return <_HistCalendarYear id={state.pastEdition} back={back} />;
   const listed = _histListedEditions(idx.data);
   // The festival's other years in the library, newest first: the cover's
@@ -873,11 +878,11 @@ function HistoricalEditionView({ state, setState }) {
 function _HistCalendarYear({ id, back }) {
   const [cal, retry] = useHistorical("scan-calendar.json");
   const entry = cal.status === "ready" ? ((cal.data && cal.data.editions) || []).find(e => e.id === id) : null;
-  if (cal.status !== "ready") return <Screen><_HistHeader title="Past festivals" onBack={back} /><_HistStatus res={cal} retry={retry} what="past festivals" /></Screen>;
-  if (!entry) return <Screen><_HistHeader title="Past festivals" onBack={back} /><p style={{ margin: "24px 20px", color: "var(--text-2)" }}>That edition isn't in the library.</p></Screen>;
+  if (cal.status !== "ready") return <ScreenFrame><_HistHeader title="Past festivals" onBack={back} /><_HistStatus res={cal} retry={retry} what="past festivals" /></ScreenFrame>;
+  if (!entry) return <ScreenFrame><_HistHeader title="Past festivals" onBack={back} /><p style={{ margin: "24px 20px", color: "var(--text-2)" }}>That edition isn't in the library.</p></ScreenFrame>;
   const hasPhotos = _histMomentEditionIds().has(entry.id);
   return (
-    <Screen>
+    <ScreenFrame>
       <_HistHeader title={entry.festivalName} sub={String(entry.year)} onBack={back} />
       <ScrollBody style={{ padding: "8px 20px 94px" }}>
         <div data-calendar-year={entry.id} style={{ display: "grid", gap: 8 }}>
@@ -895,7 +900,7 @@ function _HistCalendarYear({ id, back }) {
           </p>
         </div>
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -1304,7 +1309,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   // The page is the Home print (.np): paper, ink and Sora. The cover leads
   // and scrolls away; days and search stay pinned while the list scrolls.
   return (
-    <Screen>
+    <ScreenFrame>
       <div className="np hist-page" data-past-edition={meta.id}>
         <div className="hist-bar">
           <button onClick={back} aria-label="Back" style={fieldIconBtn}>
@@ -1352,6 +1357,6 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
         </ScrollBody>
         {about && e && <_HistProvenance edition={e} onClose={() => setAbout(false)} />}
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }

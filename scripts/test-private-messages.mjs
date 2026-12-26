@@ -253,6 +253,24 @@ async function turns(src) {
   await ann.c.sbOutboxDrain(); assert.equal((await got()).at(-1), "f1", "and one shown as not sent never goes out later");
   ann.disk.leaving = true; assert.deepEqual(asked(await ann.send(B, "f4")), ["no_room", false], "nor is one written as the page leaves, which nothing keeps"); ann.disk.leaving = false;
 
+  // A crew message goes at once, unless earlier ones to that crew still wait: then it goes after them.
+  const say = (t, c = "crew") => ann.c.sbCrewSendMessage(c, "p_ann", "N", t).then(plain), group = () => srv.old.filter(m => /^q\d$/.test(m.body)).map(m => m.body);
+  assert.deepEqual([asked(await say("q0")), group()], [[null, false], ["q0"]], "with nothing waiting it goes at once");
+  srv.up = false; assert.deepEqual(asked(await say("q1")), [null, true]); srv.up = true;
+  assert.deepEqual([asked(await say("q9", "crew2")), group()], [[null, false], ["q0", "q9"]], "another crew's message is not held up");
+assert.deepEqual([asked(await say("q2")), group(), left()], [[null, false], ["q0", "q9", "q1", "q2"], []], "the one that waits goes first, then this one, and it is called sent");
+  srv.up = false; await say("q3"); assert.deepEqual([asked(await say("q4")), left()], [[null, true], ["q3", "q4"]], "while they cannot go it waits behind them");
+  srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q5" ? { error: { code: "23514", message: "no" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("q5")), left()], [["no", false], []], "one turned down is said so, not called waiting"); srv.from = from;
+  assert.equal(ann.c._msgText(" " + "a".repeat(499) + "\u{1F60A}"), "a".repeat(499), "cut to length, an emoji is kept whole or left out"); assert.equal(ann.c._msgText("hi \u{1F60A}"), "hi \u{1F60A}");
+  // Names saved, and messages kept, before that rule: put right as they go.
+  const half = "\ud83d", names = []; srv.from = (t) => ({ insert: async (row) => { names.push(row.sender_name, row.body); return from(t).insert(row); } });
+  ann.c.sbOutboxAdd({ type: "crew_msg", code: "crew", pid: "p_ann", name: "Ann" + half, body: "kept" + half }); await ann.c.sbOutboxDrain(); srv.from = from; assert.deepEqual([names, left()], [["Ann", "kept"], []]);
+  ann.c.sbOutboxAdd({ type: "dm", to: B.dm, pid: "p_ann", presId: "p_bo", name: "Ann" + half, body: "kept too" + half }); await ann.c.sbOutboxDrain(); assert.deepEqual([JSON.stringify(srv).includes("kept too\\ud83d"), left()], [false, []]);
+  srv.up = false; await say("q8"); srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q8" ? { error: { code: "PGRST102", message: "Empty or invalid json" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("later")), left()], [[null, false], []], "one the server cannot read does not hold up the rest"); srv.from = from;
+  const slow = phone(src.replace("_OUT_PATIENCE_MS = 8000", "_OUT_PATIENCE_MS = 20"), srv, "p_slow"), tell = (t) => slow.c.sbCrewSendMessage("crew", "p_slow", "N", t).then(plain); srv.up = false; await tell("q6"); srv.up = true;
+  let free3; const gate3 = new Promise(f => { free3 = f; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "q6") await gate3; return from(t).insert(row); } });
+  assert.deepEqual(asked(await Promise.race([tell("q7"), settle().then(() => settle()).then(() => ({ error: "held", queued: false }))])), [null, true], "behind one that hangs it waits, and the screen is told"); free3(); await settle(); srv.from = from; assert.deepEqual([group().slice(-2), slow.c.sbOutboxList().length], [["q6", "q7"], 0], "and it still goes, once");
+
   ann.store.set("plursky_pid", "p_ann"); const N = { presId: "p_new" }; let free; const g = new Promise(r => { free = r; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "g1") await g; return from(t).insert(row); } }); const g1 = ann.send(N, "g1"), g2 = ann.send(N, "g2"); await settle();
   const nia = phone(src, srv, "p_new"); await nia.c.sbDMReady(); ann.c._dmSeen("p_new", nia.ping().dm); free(); await g1; await g2; srv.from = from;
   assert.deepEqual([srv.old.filter(m => /^g\d$/.test(m.body)).map(m => m.body), await got(key, { dm: nia.ping().dm })], [["g1"], ["g2"]], "one waiting its turn goes private once the friend is known");
@@ -281,7 +299,7 @@ async function turns(src) {
 }
 // The thread on screen.
 function screen(src) {
-  const c = vm.createContext({}); vm.runInContext(src.match(/^const _msgNo = .*$/m)[0] + fn(src, "function _joinThread(") + fn(src, "function _isLater("), c); const join = (t, r) => plain(c._joinThread(t, r)), me = (text, o) => ({ from: "me", text, ts: 5, status: "sent", ...o });
+  const c = vm.createContext({}); vm.runInContext(SRC.match(/^function _wholeText.*$/m)[0] + "\n" + src.match(/^const _msgNo = .*$/m)[0] + fn(src, "function _joinThread(") + fn(src, "function _isLater("), c); const join = (t, r) => plain(c._joinThread(t, r)), me = (text, o) => ({ from: "me", text, ts: 5, status: "sent", ...o });
   assert.deepEqual(join([me("here")], []), [me("here")], "a reload built before my message keeps it");
   assert.deepEqual(join([{ id: 1, from: "them", text: "old", ts: 1 }], []).length, 1, "an empty answer clears nothing");
   assert.deepEqual(join([me("here", { status: "queued" })], [me("here", { id: "d4" })]), [me("here", { id: "d4" })], "a waiting message becomes its server copy");
@@ -290,6 +308,7 @@ function screen(src) {
   assert.deepEqual(join([me("mine", { ts: 9 })], [me("from my iPad", { id: "d2", ts: 7 })]).map(m => m.text), ["from my iPad", "mine"], "one from another phone is added, in order");
   assert.equal(join([me("ok", { id: "d1" })], [me("ok", { id: "d2" })]).length, 2, "a later message with the same words is its own");
   assert.equal(join([me("OMW", { ts: 9e8 })], [me("OMW", { id: "d9", ts: 1 })]).length, 2, "last week's quick reply does not replace today's");
+  assert.equal(c._joinThread([me("cut\ud83d")], [me("cut", { id: "d8", ts: 1 })], true).length, 1, "one put right as it was sent is the same message");
   assert.equal(c._joinThread([me("hi", { ts: 9e8 })], [me("hi", { id: "d9", ts: 1 })], true).length, 1, "a live copy counts on a phone with a fast clock");
   vm.runInContext(fn(src, "function _threadAfter("), c); // the numbers decide when known
   assert.deepEqual(plain(c._threadAfter([{ id: 4 }, { id: "d9" }, { id: "d7" }, {}], { "": 0, d: 0 })), { "": 4, d: 9 });
@@ -339,6 +358,15 @@ if (process.argv.includes("--self-test")) {
     "lost and called waiting": [" || sbOutboxList().length < list.length) return false;", ") return false;"],
     "full phone called waiting": ["if (!_outKept.includes(e) || _outStore()) return", "return"],
     "not sent, then sent": ["  sbOutboxRemove(e.id);\n  return { error: \"no_room\"", "  return { error: \"no_room\""],
+    "a crew message goes ahead of one that waits": ["const behind = () => sbOutboxList().some(e => _outTalk(e) === code);", "const behind = () => false;"],
+    "another crew's message waits too": ["sbOutboxList().some(e => _outTalk(e) === code)", "sbOutboxList().length"],
+    "half an emoji": ['.replace(/[\\ud800-\\udbff]$/, "")', ""],
+    "a kept crew message goes as it is": ["body: _wholeText(body),", "body,"],
+    "a name goes as it is": ["_wholeText(name) || ", "name || "],
+    "a kept private message goes as it is": ["p_body: _wholeText(e.body)", "p_body: e.body"],
+    "an unreadable one is tried for ever": ["/^(22|23|42|PGRST1)/", "/^(22|23|42)/"],
+    "the ones that wait are not tried first": ["if (_sb && behind()) await", "if (false) await"],
+    "held by one that hangs": ["await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);", "await _outLine(code);"],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
     "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  if (!_outKept", "  if (!_outKept"],
     "last older read misses one": ["if (again) continue;", ""],
@@ -346,7 +374,7 @@ if (process.argv.includes("--self-test")) {
     "failed read taken as empty": ["if (!rows) { timerOlder", "if (!rows) { onRows([], \"\"); timerOlder"],
     "failed older read not retried": ["timerOlder = setTimeout(older, _DM_RETRY_MS); break;", "break;"],
     "restart before the message is marked": ["if (dead) setTimeout(() => _dmRefused(secret), 0);", "if (dead) _dmRefused(secret);"],
-    "refused message shown as waiting": ["/^(22|23|28|42)/", "/^(22|23|42)/"],
+    "refused message shown as waiting": ["/^(22|23|28|42|PGRST1)/", "/^(22|23|42|PGRST1)/"],
     "sent to the shared room": ["...(to ? {", "...(false ? {"],
     "refused with a restart, still waiting": ["if (dead && !asked && ", "if (dead && "],
     "never the older room": ["if (r.missing && !pin?.used) return older();", "if (r.missing && !pin?.used) return;"],
@@ -392,6 +420,7 @@ if (process.argv.includes("--self-test")) {
   for (const [name, [a, b]] of Object.entries({
     "sent twice shown once": ["m.id == null && m.from", "m.from"],
     "waiting message shown twice": ["if (i >= 0) out[i] = r; else out.push(r);", "out.push(r);"],
+    "one put right as it went shown twice": ["_wholeText(m.text) === r.text", "m.text === r.text"],
     "an old message takes a new one's place": [" && (live || _isLater(r, m))", ""],
     "a stored number trusted": ["(!heard || n[0] in out)", "true"],
     "a fast clock shows it twice": ["if (after != null) return n[1] > after;", ""],
