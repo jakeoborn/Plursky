@@ -8,13 +8,17 @@
 // careers.json billing row: [id, festIdx, date, stage, start, end, setTag, role,
 //   closing, mainStage, partners, published, openEnd, liveId, date2?, billStart? (0: time disputed)]
 
-// Generated: a timed 2026 set, or billings in two or more editions. Collisions
+// The first year whose festivals the app carries live. Later years need no
+// change here.
+export const LIVE_FROM = 2026;
+
+// Generated: a timed set since LIVE_FROM, or billings in two or more editions. Collisions
 // under review get no page.
 export function pageEligible(a, festivals) {
   if (!a || a.pending) return { ok: false, why: 'under review' };
-  const timed26 = a.b.some(r => festivals[r[1]]?.year === 2026 && r[4]);
+  const timed = a.b.some(r => festivals[r[1]]?.year >= LIVE_FROM && r[4]);
   const editions = new Set(a.b.map(r => festivals[r[1]]?.id)).size;
-  return timed26 || editions >= 2 ? { ok: true } : { ok: false, why: 'one edition, no timed 2026 set' };
+  return timed || editions >= 2 ? { ok: true } : { ok: false, why: 'one edition, no timed set since 2026' };
 }
 
 // Which of those pages search engines are asked to list. An act billed at only
