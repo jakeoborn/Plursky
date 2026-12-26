@@ -2439,16 +2439,18 @@ async function sbOutboxDrain() {
   if (_dmOld().length) sbDMReady(); // a move that had no signal
   _outboxDraining = true;
   try {
-    for (const talk of new Set(_outAll().map(_outTalk))) await _outLine(talk);
+    // In turn, but a slow one is left to finish by itself while the next begins.
+    for (const talk of new Set(_outAll().map(_outTalk))) await Promise.race([_outLine(talk), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
   } finally {
     _outboxDraining = false;
   }
 }
 // Each conversation has one line. Its messages go out one at a time in the
 // order written, and one that cannot go yet holds up only its own line.
+const _OUT_PATIENCE_MS = 8000;
 const _outLines = new Map();
 const _outAsked = new Map(); // sends whose screen waits for the answer
-let _outKept = [];           // sends storage had no room for: tried once, from memory
+let _outKept = [];           // sends storage had no room for, and any written after them: tried from memory
 const _outTalk = (e) => e.type === "dm" ? sbDMRoomCode(e.pid, e.presId) : e.code;
 const _outAll = () => [...sbOutboxList(), ..._outKept].filter(e => e.type === "crew_msg" || e.type === "dm");
 function _outLine(talk) {
@@ -2458,20 +2460,26 @@ function _outLine(talk) {
 async function _outRun(talk) {
   await null; // the line is known by now
   try {
-    const tried = new Set(); // read again each time: one written meanwhile goes too
-    // Once the page is leaving, the list may already be the next person's.
-    for (let e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
-      tried.add(e.id);
-      if (!await _outSend(e)) return;
-    }
+    // One open page at a time, as they share the list. Another one's turn: it waits.
+    const locks = typeof navigator !== "undefined" && navigator.locks;
+    await (locks ? locks.request("plursky-out " + talk, { ifAvailable: true }, (l) => l && _outGo(talk)) : _outGo(talk));
   } finally {
     _outLines.delete(talk);
   }
 }
-// Sends one, and answers whether the next in its line may go.
+async function _outGo(talk) {
+  const tried = new Set(); // read again each time: one written meanwhile goes too
+  // Once the page is leaving, the list may already be the next person's.
+  for (let e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+    tried.add(e.id);
+    if (!await _outSend(e)) return;
+  }
+}
+// Sends one, and answers whether the next in its line may go. One sent again
+// because its answer was lost has the same id, and the server keeps the first.
 async function _outSend(e) {
   const dm = e.type === "dm" ? e : _dmWaiting(e), key = dm && (dm.key || _dmSecret());
-  let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: e.name, p_body: e.body }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: e.name, p_body: e.body, p_send_id: e.id }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
   if (sent.missing) {
     if (_dmPinOf(dm.presId)?.used) { sbOutboxBumpAttempts(e.id); return false; } // stays private; it waits
     sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
@@ -2798,15 +2806,14 @@ async function sbDMSend(myPid, friend, myName, body) {
   const e = { id: _outId(), ts: Date.now(), attempts: 0, pid: myPid, name: myName, body: text,
     ...(to ? { type: "dm", key: _dmSecret(), to, presId: friend.presId } : { type: "crew_msg", code: talk }) };
   _outAsked.set(e.id, null);
-  if (!sbOutboxAdd(e)) _outKept.push(e);
+  if (_outKept.some(x => _outTalk(x) === talk) || !sbOutboxAdd(e)) _outKept.push(e);
   await _outLine(talk);
-  const answer = _outAsked.get(e.id), kept = !_outKept.includes(e);
+  const answer = _outAsked.get(e.id), late = _outKept.includes(e);
   _outAsked.delete(e.id);
   if (answer) return answer;
   window.plurskyNoteNetQueued?.(true);
-  if (kept) return { error: null, queued: true };
-  sbOutboxRemove(e.id);
-  return { error: "no_room", queued: false };
+  _outKept = _outKept.filter(x => x !== e);
+  return late && !sbOutboxAdd(e) ? { error: "no_room", queued: false } : { error: null, queued: true };
 }
 
 // ─── Live Share links ───────────────────────────────────────────

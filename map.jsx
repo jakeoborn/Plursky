@@ -7855,6 +7855,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   // Every change goes through here, from the latest thread and not the last draw.
   // A send can finish after closing, when the stored copy may be ahead of this one.
   const openRef = React.useRef(true), heardRef = React.useRef({});
+  const sendingRef = React.useRef(new Set()); // on their way now; every other queued one waits for signal
   const put = (change) => {
     threadRef.current = change(openRef.current ? threadRef.current : loadThread(friend.id));
     setThread(threadRef.current); return saveThread(friend.id, threadRef.current);
@@ -7897,15 +7898,17 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
       (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed)
         ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim(); // what the server keeps
     const optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1)); // last, and its own
-    const optimistic = { from: "me", text: stamped, ts: optimisticTs, status: navigator.onLine ? "sent" : "queued", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
+    const optimistic = { from: "me", text: stamped, ts: optimisticTs, status: isRealDM || !navigator.onLine ? "queued" : "sent", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
+    if (isRealDM) sendingRef.current.add(optimisticTs);
     put(t => [...t, optimistic]);
     setDraft("");
 
     if (isRealDM) {
       const { error, queued, id } = await sbDMSend(myPresId, friend, myName, stamped);
+      sendingRef.current.delete(optimisticTs);
       const sent = (m) => m.ts === optimisticTs && m.from === "me" && m.id == null;
       if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? { ...m, id, status: "sent" } : m));
-      if (queued) put(t => t.map(m => sent(m) ? { ...m, status: "queued" } : m));
+      else if (!error) put(t => t.map(m => sent(m) ? { ...m, status: queued ? "queued" : "sent" } : m));
       if (error && error !== "queued") {
         // Mark the optimistic stub as failed so the user can see it.
         put(t => t.map(m => sent(m) ? { ...m, status: "failed" } : m));
@@ -8046,9 +8049,9 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
                     Not sent
                   </div>
                 )}
-                {mine && m.status === "queued" && i === thread.length - 1 && (
+                {mine && m.status === "queued" && thread[i + 1]?.status !== "queued" && (
                   <div className="mono" style={{ textAlign: "right", fontSize: 8, letterSpacing: 1.2, color: "var(--ember-ink)", marginRight: 4, marginBottom: 4 }}>
-                    QUEUED
+                    {sendingRef.current.has(m.ts) ? "SENDING" : "QUEUED"}
                   </div>
                 )}
               </React.Fragment>

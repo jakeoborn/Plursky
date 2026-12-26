@@ -26,7 +26,7 @@ function server() {
     if (process.env.DM_PG) try {
       if (fn === "dm_move") { pg(`select public.dm_move(${q(a.p_secret)}, ${q(a.p_old)})`); for (const r of pg("reset role; select distinct topic from realtime.sent where event = 'moved'; delete from realtime.sent").split("\n")) if (r) tell(r, {}, "moved"); return { data: null, error: null }; }
       if (fn === "dm_open") return { data: JSON.parse(pg(`select public.dm_open(${q(a.p_secret)}, ${q(a.p_other)}, ${a.p_limit})`)), error: null };
-      const id = +pg(`select public.dm_send(${q(a.p_secret)}, ${q(a.p_other)}, ${q(a.p_name)}, ${q(a.p_body)})`), t = JSON.parse(pg(`select public.dm_open(${q(a.p_secret)}, ${q(a.p_other)}, 100)`));
+      const id = +pg(`select public.dm_send(${q(a.p_secret)}, ${q(a.p_other)}, ${q(a.p_name)}, ${q(a.p_body)}, ${q(a.p_send_id ?? null)})`), t = JSON.parse(pg(`select public.dm_open(${q(a.p_secret)}, ${q(a.p_other)}, 100)`));
       tell(t.channel, t.messages.find(m => m.id === id)); return { data: id, error: null };
     } catch (e) { return { data: null, error: { code: /key replaced/.test(e.stderr) ? "28000" : "22023", message: String(e.stderr) } }; }
     if (s.moved.has(idOf(a.p_secret))) return { data: null, error: { code: "28000", message: "key replaced" } };
@@ -40,9 +40,10 @@ function server() {
     }
     if (!/^[0-9a-f]{64}$/.test(a.p_secret) || !/^d_[0-9a-f]{32}$/.test(a.p_other)) return { data: null, error: { code: "22023", message: "bad" } };
     const me = idOf(a.p_secret), other = now(a.p_other), r = room(me, other);
-    if (fn === "dm_open") return { data: { channel: r, me, other, messages: s.rows.filter(m => m.room === r).map(({ room: _, to: __, ...m }) => m) }, error: null };
+    if (fn === "dm_open") return { data: { channel: r, me, other, messages: s.rows.filter(m => m.room === r).map(({ room: _, to: __, sid: ___, ...m }) => m) }, error: null };
+    const had = a.p_send_id && s.rows.find(m => m.sender_pid === me && m.sid === a.p_send_id); if (had) return { data: had.id, error: null }; // the same send again
     const m = { id: ++s.n, sender_pid: me, sender_name: a.p_name, body: a.p_body, created_at: "2026-12-25T00:00:00Z" };
-    s.rows.push({ room: r, to: other, ...m }); tell(r, m); return { data: m.id, error: null };
+    s.rows.push({ room: r, to: other, sid: a.p_send_id, ...m }); tell(r, m); return { data: m.id, error: null };
   };
   s.channel = (name) => { const ch = { f: {}, on(_, { event }, f) { ch.f[event || "msg"] = f; return ch; }, subscribe(cb) { s.live.set(name, [...(s.live.get(name) || []), ch]); setTimeout(() => cb?.("SUBSCRIBED"), 0); return ch; } }; return ch; };
   s.removeChannel = (ch) => { for (const [k, v] of s.live) s.live.set(k, v.filter(c => c !== ch)); };
@@ -55,7 +56,7 @@ function phone(src, srv, pid, store = new Map(), disk = { full: false }) {
   c._withRoom = (w) => { try { w(); return true; } catch { return false; } }; c._storedKeys = () => [...store.keys()]; c.clearTimeout = clearTimeout; c._sha256Hex = async (t) => sha(t); // the app's own is checked once below: it answers from another thread, at the machine's pace
   vm.runInContext(`let _myLoc = { pid: "${pid}" }; const sent = []; function _broadcastMyLoc() { sent.push(_crewLocPayload(_myLoc)); }\nlet _leaving = false;\n`
     + src.slice(src.indexOf('const _DM_KEY = "'), src.indexOf("// ─── Live Share links")).replace("_DM_RETRY_MS = 5000", "_DM_RETRY_MS = 5")
-    + src.slice(src.indexOf('const OUTBOX_KEY = "'), src.indexOf("// ── Direct messages ──")).replace("plursky_outbox_v1", "o")
+    + src.slice(src.indexOf('const OUTBOX_KEY = "'), src.indexOf("// ── Direct messages ──")).replace("plursky_outbox_v1", "o").replace("_OUT_PATIENCE_MS = 8000", "_OUT_PATIENCE_MS = 40")
     + ["function _crewLocPayload(", "async function sbCrewFetchMessages(", "function sbCrewSubscribeMessages("].map(s => fn(src, s)).join("\n"), c);
   const seen = { rows: [], live: [], ok: true }; c.restarts = 0; let gone = false; Object.defineProperty(disk, "leaving", { get: () => gone, set: v => { gone = v; vm.runInContext(`_leaving = ${v}`, c); } }); // false again: the page has loaded
   c._restart = () => { c.restarts++; disk.leaving = true; };
@@ -252,6 +253,18 @@ async function turns(src) {
   const nia = phone(src, srv, "p_new"); await nia.c.sbDMReady(); ann.c._dmSeen("p_new", nia.ping().dm); free(); await g1; await g2; srv.from = from;
   assert.deepEqual([srv.old.filter(m => /^g\d$/.test(m.body)).map(m => m.body), await got(key, { dm: nia.ping().dm })], [["g1"], ["g2"]], "one waiting its turn goes private once the friend is known");
 
+  // The server has it, but the answer is lost on the way back.
+  let sends = 0; srv.rpc = async (f, a) => { const was = await rpc(f, a); if (f === "dm_send" && ++sends === 1) throw new Error("timeout"); return was; };
+  assert.deepEqual(asked(await ann.send(B, "j1")), [null, true]); await ann.c.sbOutboxDrain(); srv.rpc = rpc; assert.deepEqual([sends, (await got()).filter(t => t === "j1").length, left()], [2, 1, []], "one sent again after a lost answer arrives once");
+  // The app is open twice, and both copies share what waits.
+  const busy = new Set(), locks = { request: async (n, o, f) => { if (busy.has(n)) return f(null); busy.add(n); try { return await f({}); } finally { busy.delete(n); } } }, two = phone(src, srv, "p_ann", ann.store); ann.c.navigator = two.c.navigator = { locks };
+  held("k1"); const k1 = ann.send(B, "k1"); await settle(); sends = 0; const slow = srv.rpc; srv.rpc = async (f, a) => { if (f === "dm_send") sends++; return slow(f, a); };
+  await two.c.sbOutboxDrain(); const k2 = await two.send(B, "k2"); assert.deepEqual([sends, asked(k2)], [0, [null, true]], "a second open copy leaves it to the first"); hold(); await k1; assert.deepEqual([(await got()).slice(-2), left()], [["k1", "k2"], []], "which sends both, in order"); delete ann.c.navigator;
+  // One friend's line hangs with others waiting behind it.
+  srv.rpc = rpc; srv.up = false; await ann.send(B, "l1"); await ann.send(F, "l2"); srv.up = true; held("l1"); const hung = ann.c.sbOutboxDrain(); await new Promise(f => setTimeout(f, process.env.DM_PG ? 1500 : 150)); assert.equal((await got(key, F)).at(-1), "l2", "a line that hangs does not hold up the next"); hold(); await hung; await settle();
+  // Room comes back between two messages written on a full phone.
+  held("m1"); const m1 = ann.send(B, "m1"); await settle(); ann.disk.full = "o"; const m2 = ann.send(B, "m2"); ann.disk.full = false; const m3 = ann.send(B, "m3"); hold(); await Promise.all([m1, m2, m3]); assert.deepEqual((await got()).slice(-3), ["m1", "m2", "m3"], "nor does room coming back change the order");
+
   const w1 = ann.c._dmSecret(); held("h1"); const h = [ann.send(B, "h1"), ann.send(B, "h2")]; await settle(); ann.store.set("plursky_dm_secret_v1", "89".repeat(32)); hold(); await Promise.all(h); assert.deepEqual([(await got(w1)).slice(-2), await got("89".repeat(32))], [["h1", "h2"], []], "and stays its writer's");
   ann.store.set("plursky_dm_secret_v1", w1); srv.up = false; await ann.send(B, "i1"); srv.up = true; held("i1"); const last = ann.c.sbOutboxDrain(); await settle();
   ann.store.set("o", JSON.stringify([{ id: "z", type: "dm", key: "98".repeat(32), to: B.dm, presId: "p_bo", pid: "p_ann", name: "N", body: "the next person's" }])); ann.c._restart(); hold(); await last; assert.deepEqual(await got("98".repeat(32)), [], "once the page is leaving, nothing more goes out");
@@ -296,19 +309,23 @@ if (process.argv.includes("--self-test")) {
     "a change on the way is not followed": ["if (!r.dead || _dmKeyOf(key) === k) return r;", "return r;"],
     "followed one step only": ["while (key !== _dmSecret()", "if (key !== _dmSecret()"],
     "changed with no room to rewrite": ["JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e))))) return false;", "JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e)))))\n;"],
-    "not on the phone while it goes": ["  if (!sbOutboxAdd(e)) _outKept.push(e);", "  _outKept.push(e);"],
+    "not on the phone while it goes": ["|| !sbOutboxAdd(e)) _outKept.push(e);", "|| true) _outKept.push(e);"],
+    "one sent again is another message": [", p_send_id: e.id }", " }"],
+    "two open copies both send": ["locks ? locks.request(", "false ? locks.request("],
+    "one that hangs holds up the rest": ["await Promise.race([_outLine(talk),", "await Promise.all([_outLine(talk),"],
+    "room coming back changes the order": ["_outKept.some(x => _outTalk(x) === talk) || ", ""],
     "one line for everyone": ["_outTalk(x) === talk && ", ""],
     "goes on past one that waits": ["if (!await _outSend(e)) return;", "await _outSend(e);"],
     "a second line for the same friend": ["if (!_outLines.has(talk)) ", ""],
     "written while going out is left": ["(e = _outAll().find(", "(e = (tried.all ||= _outAll()).find("],
     "goes on while leaving": ["!_leaving && (e =", "(e ="],
     "answer never told": ["if (asked) _outAsked.set(", "if (false) _outAsked.set("],
-    "full phone never sends": ["if (!sbOutboxAdd(e)) _outKept.push(e);", "sbOutboxAdd(e);"],
+    "full phone never sends": ["|| !sbOutboxAdd(e)) _outKept.push(e);", "|| !sbOutboxAdd(e));"],
     "lost and called waiting": [" && sbOutboxList().some(x => x.id === e.id);", ";"],
-    "full phone called waiting": ["if (kept) return { error: null, queued: true };", "return { error: null, queued: true };"],
-    "not sent, then sent": ["  sbOutboxRemove(e.id);\n  return { error: \"no_room\"", "  return { error: \"no_room\""],
+    "full phone called waiting": ["late && !sbOutboxAdd(e) ?", "false ?"],
+    "not sent, then sent": ["  _outKept = _outKept.filter(x => x !== e);\n", ""],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
-    "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  if (kept)", "  if (kept)"],
+    "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  _outKept", "  _outKept"],
     "last older read misses one": ["if (again) continue;", ""],
     "older live message trusted": ["for (const m of rows) if (heard.delete(m.id)) onMessage(m);", "for (const h of heard) onMessage(rows.find(m => m.id === h) || { id: h, body: \"elsewhere\" }); heard.clear();"],
     "failed read taken as empty": ["if (!rows) { timerOlder", "if (!rows) { onRows([], \"\"); timerOlder"],

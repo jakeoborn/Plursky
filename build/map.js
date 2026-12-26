@@ -10793,6 +10793,7 @@ function MessageDrawer({
   var threadRef = React.useRef(thread);
   var openRef = React.useRef(true),
     heardRef = React.useRef({});
+  var sendingRef = React.useRef(new Set());
   var put = change => {
     threadRef.current = change(openRef.current ? threadRef.current : loadThread(friend.id));
     setThread(threadRef.current);
@@ -10839,10 +10840,11 @@ function MessageDrawer({
       from: "me",
       text: stamped,
       ts: optimisticTs,
-      status: navigator.onLine ? "sent" : "queued",
+      status: isRealDM || !navigator.onLine ? "queued" : "sent",
       after: _threadAfter(threadRef.current, heardRef.current),
       seen: _threadAfter(threadRef.current)
     };
+    if (isRealDM) sendingRef.current.add(optimisticTs);
     put(t => [...t, optimistic]);
     setDraft("");
     if (isRealDM) {
@@ -10851,15 +10853,15 @@ function MessageDrawer({
         queued,
         id
       } = await sbDMSend(myPresId, friend, myName, stamped);
+      sendingRef.current.delete(optimisticTs);
       var sent = m => m.ts === optimisticTs && m.from === "me" && m.id == null;
       if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? {
         ...m,
         id,
         status: "sent"
-      } : m));
-      if (queued) put(t => t.map(m => sent(m) ? {
+      } : m));else if (!error) put(t => t.map(m => sent(m) ? {
         ...m,
-        status: "queued"
+        status: queued ? "queued" : "sent"
       } : m));
       if (error && error !== "queued") {
         put(t => t.map(m => sent(m) ? {
@@ -11118,7 +11120,7 @@ function MessageDrawer({
         marginRight: 4,
         marginBottom: 4
       }
-    }, "Not sent"), mine && m.status === "queued" && i === thread.length - 1 && React.createElement("div", {
+    }, "Not sent"), mine && m.status === "queued" && thread[i + 1]?.status !== "queued" && React.createElement("div", {
       className: "mono",
       style: {
         textAlign: "right",
@@ -11128,7 +11130,7 @@ function MessageDrawer({
         marginRight: 4,
         marginBottom: 4
       }
-    }, "QUEUED"));
+    }, sendingRef.current.has(m.ts) ? "SENDING" : "QUEUED"));
   }), typing && React.createElement("div", {
     style: {
       display: "flex",

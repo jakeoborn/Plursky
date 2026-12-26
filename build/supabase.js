@@ -2834,11 +2834,12 @@ async function sbOutboxDrain() {
   if (_dmOld().length) sbDMReady();
   _outboxDraining = true;
   try {
-    for (var talk of new Set(_outAll().map(_outTalk))) await _outLine(talk);
+    for (var talk of new Set(_outAll().map(_outTalk))) await Promise.race([_outLine(talk), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
   } finally {
     _outboxDraining = false;
   }
 }
+var _OUT_PATIENCE_MS = 8000;
 var _outLines = new Map();
 var _outAsked = new Map();
 var _outKept = [];
@@ -2851,13 +2852,19 @@ function _outLine(talk) {
 async function _outRun(talk) {
   await null;
   try {
-    var tried = new Set();
-    for (var e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
-      tried.add(e.id);
-      if (!(await _outSend(e))) return;
-    }
+    var locks = typeof navigator !== "undefined" && navigator.locks;
+    await (locks ? locks.request("plursky-out " + talk, {
+      ifAvailable: true
+    }, l => l && _outGo(talk)) : _outGo(talk));
   } finally {
     _outLines.delete(talk);
+  }
+}
+async function _outGo(talk) {
+  var tried = new Set();
+  for (var e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+    tried.add(e.id);
+    if (!(await _outSend(e))) return;
   }
 }
 async function _outSend(e) {
@@ -2866,7 +2873,8 @@ async function _outSend(e) {
   var sent = dm ? await _dmSendAs(key, {
     p_other: dm.to,
     p_name: e.name,
-    p_body: e.body
+    p_body: e.body,
+    p_send_id: e.id
   }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
   if (sent.missing) {
     if (_dmPinOf(dm.presId)?.used) {
@@ -3415,21 +3423,20 @@ async function sbDMSend(myPid, friend, myName, body) {
     })
   };
   _outAsked.set(e.id, null);
-  if (!sbOutboxAdd(e)) _outKept.push(e);
+  if (_outKept.some(x => _outTalk(x) === talk) || !sbOutboxAdd(e)) _outKept.push(e);
   await _outLine(talk);
   var answer = _outAsked.get(e.id),
-    kept = !_outKept.includes(e);
+    late = _outKept.includes(e);
   _outAsked.delete(e.id);
   if (answer) return answer;
   window.plurskyNoteNetQueued?.(true);
-  if (kept) return {
-    error: null,
-    queued: true
-  };
-  sbOutboxRemove(e.id);
-  return {
+  _outKept = _outKept.filter(x => x !== e);
+  return late && !sbOutboxAdd(e) ? {
     error: "no_room",
     queued: false
+  } : {
+    error: null,
+    queued: true
   };
 }
 function sbGenerateShareToken() {

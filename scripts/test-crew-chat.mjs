@@ -45,7 +45,7 @@ stop(); assert.equal(removed, 1);
 // behind it go out. A lost connection keeps them all.
 const store = new Map(), said = [], sent = [];
 let answer = () => ({ error: null });
-const box = vm.createContext({
+const box = vm.createContext({ setTimeout,
   localStorage: { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v) },
   window: { plurskyToast: (t) => said.push(t) },
   _sb: { from: () => ({ insert: async (row) => { const r = answer(row); if (!r.error) sent.push(row.body); return r; } }) },
