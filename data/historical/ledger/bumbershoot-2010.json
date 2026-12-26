@@ -1,22 +1,26 @@
 {
   "id": "bumbershoot-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "sunbreakmagazine.com",
-    "url": "https://sunbreakmagazine.com/2010/06/01/bumbershoot-2010-lineup-announced",
-    "title": "Bumbershoot 2010 Lineup Announced",
-    "publisher": "The SunBreak",
-    "published": "2010-06-01",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "thestranger.com",
+    "url": "https://www.thestranger.com/pullout/2010/09/02/4808627/every-bumbershoot-review-on-one-really-long-page",
+    "title": "Previews of Every Single Thing Happening at Bumbershoot On One Really Long Page!",
+    "publisher": "The Stranger",
+    "published": "2010-09-02",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "6940481a8cbf14eff1f2d917c9a1878d9ae947d5c13e576206752d9d7c142d88",
-    "bytes": 3743
+    "sha256": "9ee6f1a39256c63f22788460231190c4489af10b010e350a25ab30eb36fa0265",
+    "bytes": 117720
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Sat",
+      "2": "Sun",
+      "3": "Mon"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +31,20 @@
     "evidence": "https://consequence.net/2010/09/seattle-im-listening-cos-at-bumbershoot-10/",
     "published": "2010-09-09"
   },
-  "note": "A Seattle arts magazine's list of the music lineup as announced on 1 June 2010, without days (the day-by-day chart was an image); acts added later (Drake among them) are not shown. Jenny and Johnny is listed without the article's unfinished '(featuring Jenny Lewis and Jonathan Rice' note.",
+  "note": "Each act’s preview prints its day, start time and stage, with no end time. Only the music section is listed; the comedy, theater, film, words and visual art sections are left out.",
   "verified": {
-    "billings": 109,
-    "inSourceText": true
+    "billings": 112,
+    "inSourceText": true,
+    "sets": 112
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Fisher Green",
+    "Center Square",
+    "Broad Street",
+    "Mural Amphitheatre",
+    "EMP",
+    "Memorial Stadium",
+    "Northwest Court"
+  ],
   "dropped": []
 }

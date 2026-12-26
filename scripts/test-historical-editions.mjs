@@ -206,17 +206,9 @@ if (base && edc) {
     mustFail("a Time Warp 2016 lineup read off a 2017 capture of the shared address", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2016", "/web/2017"); c.captureTimestamp = c.captureTimestamp.replace(/^2016/, "2017"); }, tw16, () => {}, /is not from 2016/);
     mustFail("a Time Warp 2016 lineup off another site", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("www.time-warp.de", "www.timewarp-tickets.de"); }, tw16);
   }
-  // Lollapalooza Brasil: each lineup is a capture of the festival's own site
-  // from the edition's year; another year or another site may not pass.
-  const lb19 = editions["lollapalooza-brasil-2015"];
-  if (lb19) {
-    const lbCap = m => m.provenance.captures[0];
-    mustFail("a Lollapalooza Brasil 2015 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2015", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2015/, "2014"); }, lb19, () => {}, /is not from 2015/);
-    mustFail("a Lollapalooza Brasil lineup read off Lollapalooza's US site", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("www.lollapaloozabr.com", "www.lollapalooza.com"); }, lb19, () => {}, /not an official lollapalooza-brasil property/);
-    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2015-03-27"; }, lb19);
-    mustFail("a Lollapalooza Brasil act dropped", m => { m.artists.pop(); }, lb19, undefined, /artists, locked/);
-  }
-  // Lollapalooza Chile and Argentina: the same, on their own sites.
+  // Lollapalooza Chile and Argentina: each lineup is a capture of the
+  // festival's own site from the edition's year; another year or another site
+  // may not pass. (Every Lollapalooza Brasil year now has set times.)
   for (const [id, other] of [["lollapalooza-chile-2016", "www.lollapaloozaar.com"], ["lollapalooza-argentina-2015", "www.lollapaloozacl.com"]]) {
     const e = editions[id];
     if (!e) continue;
@@ -244,15 +236,16 @@ if (base && edc) {
     mustFail("an Ultra Europe 2013 lineup read off Ultra Miami's site", m => { const c = ueCap(m); c.archivedUrl = c.archivedUrl.replace("//ultraeurope.com", "//ultramusicfestival.com"); }, ue13, () => {}, /not an official ultra-europe property/);
     mustFail("an Ultra Europe 2013 lineup captured the next summer", m => { const c = ueCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2013", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2013/, "2014"); }, ue13, () => {}, /is not from 2013/);
   }
-  // UNTOLD 2025: its own /artists page, captured in 2025 on the festival's
-  // own domain; no other site or year may pass, and no day may move.
-  const ut25 = editions["untold-2025"];
-  if (ut25) {
-    const utCap = m => m.provenance.captures[0];
-    mustFail("an UNTOLD 2025 lineup read off another site", m => { const c = utCap(m); c.archivedUrl = c.archivedUrl.replace("//untold.com", "//untold-fans.com"); }, ut25, () => {}, /not an official untold property/);
-    mustFail("an UNTOLD 2025 lineup captured the next summer", m => { const c = utCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2025", "/web/2026"); c.captureTimestamp = c.captureTimestamp.replace(/^2025/, "2026"); }, ut25, () => {}, /is not from 2025/);
-    mustFail("an UNTOLD 2025 day moved off its date", m => { m.days[0].date = "2025-08-06"; }, ut25);
-    mustFail("an UNTOLD 2025 act dropped", m => { m.artists.pop(); }, ut25, undefined, /artists, locked/);
+  // Creamfields 2022: its own /lineup/ page, captured in 2022 on the
+  // festival's own domain; no other site or year may pass, and no day may
+  // move. (UNTOLD 2025 held this control until it gained set times.)
+  const cf22 = editions["creamfields-2022"];
+  if (cf22) {
+    const cfCap = m => m.provenance.captures[0];
+    mustFail("a Creamfields 2022 lineup read off another site", m => { const c = cfCap(m); c.archivedUrl = c.archivedUrl.replace("//creamfields.com", "//creamfields-fans.com"); }, cf22, () => {}, /not an official creamfields property/);
+    mustFail("a Creamfields 2022 lineup captured the next summer", m => { const c = cfCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2022", "/web/2023"); c.captureTimestamp = c.captureTimestamp.replace(/^2022/, "2023"); }, cf22, () => {}, /is not from 2022/);
+    mustFail("a Creamfields 2022 day moved off its date", m => { m.days[0].date = "2022-08-24"; }, cf22);
+    mustFail("a Creamfields 2022 act dropped", m => { m.artists.pop(); }, cf22, undefined, /artists, locked/);
   }
   // BottleRock 2017: its own 2017 Artists page, captured in 2017 on the
   // festival's own domain; no other site, year or date may pass.

@@ -401,7 +401,8 @@ export function extract(id) {
   // lineup's name, when the printing is exactly the first letter of each of
   // that name's words. A timetable sorted by name may print a "The" band
   // library-style ("Funk Hunters, The"); that printing is read under the
-  // lineup's "The Funk Hunters" too. The ledger lists them.
+  // lineup's "The Funk Hunters" too, and so is one that only adds "DJ" to the
+  // lineup's name ("DJ Anna" for Anna). The ledger lists them.
   const billingSpellings = ed.billingSpellings || {};
   if (Object.keys(billingSpellings).length) {
     const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
@@ -414,7 +415,8 @@ export function extract(id) {
       if (lineup.has(from) || slug(from) === slug(to)) throw new Error(`${id}: billing spelling "${from}" is not a misspelling of "${to}"`);
       const initials = to.split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(w => w[0]).join("").toLowerCase();
       const inverted = /^The \S/.test(to) && from === `${to.slice(4)}, The`;
-      if (editDistance(slug(from), slug(to)) > 2 && !inverted && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
+      const djPrefix = from === `DJ ${to}`;
+      if (editDistance(slug(from), slug(to)) > 2 && !inverted && !djPrefix && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
     }
     for (const r of rows) if (billingSpellings[r.artist]) r.artist = billingSpellings[r.artist];
   }

@@ -924,6 +924,8 @@ UNTOLD's own Artists page (2024, 2025, format `untold-artists`):
 
     PLURSKY_WAYBACK_RELAY=1 node scripts/historical/extract-untold.mjs untold-2024 untold-2025
     # writes sheets/<id>.lineup.tsv and the ledger; lineup_only, no times
+    # (both years have since moved to unofficial set times: their lineup sheets
+    # stay as the check on what the festival billed)
 
 untold.com/artists on the Next.js site (from late 2023) draws its list from
 data the page embeds in itself (`<script id="__NEXT_DATA__">`): one entry per
@@ -1126,6 +1128,10 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
 - A Clashfinder day heading may print the date alone, month first
   ("9/19/2025") or day first ("28/3/2025", "24/5/25"). It names a day only
   when exactly one of the two readings is one of the edition's dates.
+- A timetable that misspells an act the edition's lineup prints names it in
+  `billingSpellings` (with `billingSpellingsWhy`): at most two letters apart, the
+  act's initials, a "The" band printed library-style, or "DJ" added in front of
+  the lineup's name.
 - A 12-hour view's timestamps are read at the offset the page itself declares
   (`tzOffset`, one value, in seconds), whose wall clock is what it prints;
   the ledger records it as `pageOffset` in place of a time zone (ARC 2025's editor set UTC+1 for a Chicago festival).

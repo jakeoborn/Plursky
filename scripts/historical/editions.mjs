@@ -780,20 +780,12 @@ export const EDITIONS = {
   // each act's stage (its printed times are not kept); 2018 is the
   // interactive lineup's cards, one day title per act. Nothing names a stage
   // in 2014-2016 or 2018.
-  "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
   // Lollapalooza Brasil 2017: its /lineup-horarios/ page is the C3 schedule
   // grid (format "acl-grid"), captured the week before the festival; each
   // start is read off the page's own hour axis.
   "lollapalooza-brasil-2017": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2017", year: 2017,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_sources",
     dates: [["2017-03-25", "Saturday"], ["2017-03-26", "Sunday"]] },
-  "lollapalooza-brasil-2018": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2018", year: 2018,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2018-03-23", "Friday"], ["2018-03-24", "Saturday"], ["2018-03-25", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own page printed it on 1 February 2018, seven weeks before the festival. Changes after that day are not shown.",
-      source: "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/" }] },
   // Lollapalooza Chile 2014-2016 (Parque O'Higgins, Santiago) and
   // Lollapalooza Argentina 2015-2016 (Hipódromo de San Isidro): the
   // festivals' own day-by-day lineup pages on lollapaloozacl.com and
@@ -847,11 +839,6 @@ export const EDITIONS = {
   // embedded data lists every performance with its festival day's date, a
   // numbered day label and its stage. The page's dates must be the census's
   // dated run. Earlier years' pages load their lineup by script.
-  "untold-2025": { festivalId: "untold", name: "Untold 2025", year: 2025,
-    timezone: "Europe/Bucharest", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2025-08-07", "Thursday"], ["2025-08-08", "Friday"], ["2025-08-09", "Saturday"], ["2025-08-10", "Sunday"]],
-    notes: [{ asOf: "2026-11-27", text: "The lineup as the festival's own Artists page printed it on 25 July 2025, thirteen days before the festival. Changes after that day are not shown.",
-      source: "https://web.archive.org/web/20250725172515/https://untold.com/artists" }] },
   // BottleRock Napa Valley 2015, 2017 and 2022 (Napa Valley Expo, Friday to
   // Sunday): the festival's own Artists page (bottlerock-artists.mjs,
   // extract-bottlerock.mjs), which lists every act under the weekday filter

@@ -4101,7 +4101,7 @@
    "top": [
     "Red Hot Chili Peppers",
     "Florence + The Machine",
-    "Michael Franti & Spearhead"
+    "Death Cab For Cutie"
    ]
   },
   {
@@ -4585,10 +4585,10 @@
    "name": "Bumbershoot 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "diffuser.fm",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4609,14 +4609,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 97,
-    "sets": 0
+    "stages": 6,
+    "artists": 118,
+    "sets": 115,
+    "billedOnly": 3
    },
    "top": [
-    "J. Cole",
     "Foster the People",
-    "Mac DeMarco"
+    "Mac DeMarco",
+    "Bomba Estéreo"
    ]
   },
   {
@@ -4626,10 +4627,10 @@
    "name": "Bumbershoot 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4650,13 +4651,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 99,
-    "sets": 0
+    "stages": 6,
+    "artists": 104,
+    "sets": 102,
+    "billedOnly": 2
    },
    "top": [
     "BASSNECTAR",
-    "Kendrick Lamar",
+    "GTA",
     "Dannic"
    ]
   },
@@ -4708,10 +4710,10 @@
    "name": "Bumbershoot 2011",
    "year": 2011,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "seattlemet.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4732,14 +4734,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 117,
-    "sets": 0
+    "stages": 7,
+    "artists": 129,
+    "sets": 128,
+    "billedOnly": 1
    },
    "top": [
-    "Fitz and the Tantrums",
-    "Phantogram",
-    "Warpaint"
+    "Claude VonStroke",
+    "Four Tet",
+    "Fitz and the Tantrums"
    ]
   },
   {
@@ -4749,10 +4752,10 @@
    "name": "Bumbershoot 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "sunbreakmagazine.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4773,9 +4776,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 109,
-    "sets": 0
+    "stages": 7,
+    "artists": 112,
+    "sets": 112
    },
    "top": [
     "Bomba Estereo",
@@ -7285,7 +7288,7 @@
    "top": [
     "Zedd",
     "Rezz",
-    "Diplo"
+    "Claude Vonstroke"
    ]
   },
   {
@@ -17057,7 +17060,7 @@
    "top": [
     "TOKIMONSTA",
     "Big Gigantic",
-    "Jamie XX"
+    "Four Tet"
    ]
   },
   {
@@ -19193,7 +19196,12 @@
    "name": "Lollapalooza Brasil 2018",
    "year": 2018,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19212,14 +19220,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 72,
-    "sets": 0
+    "stages": 4,
+    "artists": 73,
+    "sets": 72,
+    "billedOnly": 1
    },
    "top": [
-    "Red Hot Chili Peppers",
     "The Killers",
-    "DJ Snake"
+    "Red Hot Chili Peppers",
+    "Pearl Jam"
    ]
   },
   {
@@ -19296,7 +19305,12 @@
    "name": "Lollapalooza Brasil 2015",
    "year": 2015,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19310,14 +19324,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 4,
+    "artists": 49,
+    "sets": 48,
+    "billedOnly": 1
    },
    "top": [
-    "Skrillex",
-    "Major Lazer",
-    "Jack White"
+    "Jack White",
+    "Pharrell Williams",
+    "The Smashing Pumpkins"
    ]
   },
   {
@@ -32229,7 +32244,12 @@
    "name": "Untold 2025",
    "year": 2025,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "euronews.ro",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -32253,14 +32273,14 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 213,
-    "sets": 0
+    "stages": 9,
+    "artists": 234,
+    "sets": 250
    },
    "top": [
-    "FISHER",
-    "DOM DOLLA",
-    "POST MALONE"
+    "ARMIN VAN BUUREN",
+    "MARTIN GARRIX",
+    "FISHER"
    ]
   },
   {

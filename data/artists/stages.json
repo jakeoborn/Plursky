@@ -2274,6 +2274,207 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "bumbershoot:fisher-green",
+     "names": [
+      {
+       "printed": "Fisher Green",
+       "editions": [
+        "bumbershoot-2010",
+        "bumbershoot-2011",
+        "bumbershoot-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:center-square",
+     "names": [
+      {
+       "printed": "Center Square",
+       "editions": [
+        "bumbershoot-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:mural-amphitheatre",
+     "names": [
+      {
+       "printed": "Mural Amphitheatre",
+       "editions": [
+        "bumbershoot-2010",
+        "bumbershoot-2011",
+        "bumbershoot-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:emp",
+     "names": [
+      {
+       "printed": "EMP",
+       "editions": [
+        "bumbershoot-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:northwest-court",
+     "names": [
+      {
+       "printed": "Northwest Court",
+       "editions": [
+        "bumbershoot-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:sky-church",
+     "names": [
+      {
+       "printed": "Sky Church",
+       "editions": [
+        "bumbershoot-2011",
+        "bumbershoot-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:emp-level-3",
+     "names": [
+      {
+       "printed": "EMP Level 3",
+       "editions": [
+        "bumbershoot-2011"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:fountain-lawn",
+     "names": [
+      {
+       "printed": "Fountain Lawn",
+       "editions": [
+        "bumbershoot-2011",
+        "bumbershoot-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:next-50-plaza",
+     "names": [
+      {
+       "printed": "Next 50 Plaza",
+       "editions": [
+        "bumbershoot-2013"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:starbucks-stage",
+     "names": [
+      {
+       "printed": "Starbucks Stage",
+       "editions": [
+        "bumbershoot-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:pavilion-stage",
+     "names": [
+      {
+       "printed": "Pavilion Stage",
+       "editions": [
+        "bumbershoot-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:fisher-green-stage",
+     "names": [
+      {
+       "printed": "Fisher Green Stage",
+       "editions": [
+        "bumbershoot-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:end-zone-stage",
+     "names": [
+      {
+       "printed": "End Zone Stage",
+       "editions": [
+        "bumbershoot-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:fountain-lawn-stage",
+     "names": [
+      {
+       "printed": "Fountain Lawn Stage",
+       "editions": [
+        "bumbershoot-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:mainstage",
+     "names": [
+      {
+       "printed": "Mainstage",
+       "editions": [
+        "bumbershoot-2014"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -23754,6 +23955,32 @@
        "printed": "No set time found",
        "editions": [
         "untold-2024"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:main-stage",
+     "names": [
+      {
+       "printed": "Main Stage",
+       "editions": [
+        "untold-2025"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "untold:form",
+     "names": [
+      {
+       "printed": "FORM",
+       "editions": [
+        "untold-2025"
        ]
       }
      ],

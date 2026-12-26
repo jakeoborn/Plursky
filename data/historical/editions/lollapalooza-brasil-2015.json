@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,175 +18,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lollapalooza-brasil-2015:palco-skol",
+   "name": "Palco Skol"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:palco-onix",
+   "name": "Palco Onix"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:palco-axe",
+   "name": "Palco Axe"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:palco-perry",
+   "name": "Palco Perry"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "lollapalooza-brasil-2015:jack-white",
-   "name": "Jack White",
-   "key": "jack-white",
+   "id": "lollapalooza-brasil-2015:baleia",
+   "name": "Baleia",
+   "key": "baleia",
    "performers": [
-    "jack-white"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:robert-plant",
-   "name": "Robert Plant",
-   "key": "robert-plant",
-   "performers": [
-    "robert-plant"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:skrillex",
-   "name": "Skrillex",
-   "key": "skrillex",
-   "performers": [
-    "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:kasabian",
-   "name": "Kasabian",
-   "key": "kasabian",
-   "performers": [
-    "kasabian"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:bastille",
-   "name": "Bastille",
-   "key": "bastille",
-   "performers": [
-    "bastille"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:alt-j",
-   "name": "Alt-J",
-   "key": "alt-j",
-   "performers": [
-    "alt-j"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:major-lazer",
-   "name": "Major Lazer",
-   "key": "major-lazer",
-   "performers": [
-    "major-lazer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:marina-and-the-diamonds",
-   "name": "Marina and The Diamonds",
-   "key": "marina-and-the-diamonds",
-   "performers": [
-    "marina-and-the-diamonds"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:kongos",
-   "name": "Kongos",
-   "key": "kongos",
-   "performers": [
-    "kongos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:fitz-and-the-tantrums",
-   "name": "Fitz and The Tantrums",
-   "key": "fitz-and-the-tantrums",
-   "performers": [
-    "fitz-and-the-tantrums"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:st-vincent",
-   "name": "St. Vincent",
-   "key": "st-vincent",
-   "performers": [
-    "st-vincent"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:marcelo-d2",
-   "name": "Marcelo D2",
-   "key": "marcelo-d2",
-   "performers": [
-    "marcelo-d2"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "baleia"
    ]
   },
   {
@@ -195,50 +55,30 @@
    "key": "banda-do-mar",
    "performers": [
     "banda-do-mar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:ritmo-machine",
-   "name": "Ritmo Machine",
-   "key": "ritmo-machine",
+   "id": "lollapalooza-brasil-2015:alt-j",
+   "name": "Alt-J",
+   "key": "alt-j",
    "performers": [
-    "ritmo-machine"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "alt-j"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
+   "id": "lollapalooza-brasil-2015:robert-plant-and-the-sensational-space-shifters",
+   "name": "Robert Plant and The Sensational Space Shifters",
+   "key": "robert-plant-and-the-sensational-space-shifters",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "robert-plant-and-the-sensational-space-shifters"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:boogarins",
-   "name": "Boogarins",
-   "key": "boogarins",
+   "id": "lollapalooza-brasil-2015:jack-white",
+   "name": "Jack White",
+   "key": "jack-white",
    "performers": [
-    "boogarins"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jack-white"
    ]
   },
   {
@@ -247,37 +87,46 @@
    "key": "bula",
    "performers": [
     "bula"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:vintage-culture",
-   "name": "Vintage Culture",
-   "key": "vintage-culture",
+   "id": "lollapalooza-brasil-2015:fitz-and-the-tantrums",
+   "name": "Fitz and The Tantrums",
+   "key": "fitz-and-the-tantrums",
    "performers": [
-    "vintage-culture"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "fitz-and-the-tantrums"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:baleia",
-   "name": "Baleia",
-   "key": "baleia",
+   "id": "lollapalooza-brasil-2015:kasabian",
+   "name": "Kasabian",
+   "key": "kasabian",
    "performers": [
-    "baleia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "kasabian"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:banda-89-fm",
+   "name": "Banda 89 FM",
+   "key": "banda-89-fm",
+   "performers": [
+    "banda-89-fm"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:boogarins",
+   "name": "Boogarins",
+   "key": "boogarins",
+   "performers": [
+    "boogarins"
    ]
   },
   {
@@ -286,11 +135,46 @@
    "key": "nem-liminha-ouviu",
    "performers": [
     "nem-liminha-ouviu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:kongos",
+   "name": "Kongos",
+   "key": "kongos",
+   "performers": [
+    "kongos"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
+   "performers": [
+    "st-vincent"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:kodaline",
+   "name": "Kodaline",
+   "key": "kodaline",
+   "performers": [
+    "kodaline"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:marina-and-the-diamonds",
+   "name": "Marina And The Diamonds",
+   "key": "marina-and-the-diamonds",
+   "performers": [
+    "marina-and-the-diamonds"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:bastille",
+   "name": "Bastille",
+   "key": "bastille",
+   "performers": [
+    "bastille"
    ]
   },
   {
@@ -299,11 +183,14 @@
    "key": "anna",
    "performers": [
     "anna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:vintage-culture",
+   "name": "Vintage Culture",
+   "key": "vintage-culture",
+   "performers": [
+    "vintage-culture"
    ]
   },
   {
@@ -312,297 +199,38 @@
    "key": "e-cologyk-vs-jakko",
    "performers": [
     "e-cologyk-vs-jakko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:pharrell-williams",
-   "name": "Pharrell Williams",
-   "key": "pharrell-williams",
+   "id": "lollapalooza-brasil-2015:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
    "performers": [
-    "pharrell-williams"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-snake"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:calvin-harris",
-   "name": "Calvin Harris",
-   "key": "calvin-harris",
+   "id": "lollapalooza-brasil-2015:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
    "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dillon-francis"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:the-smashing-pumpkins",
-   "name": "The Smashing Pumpkins",
-   "key": "the-smashing-pumpkins",
+   "id": "lollapalooza-brasil-2015:ritmo-machine",
+   "name": "Ritmo Machine",
+   "key": "ritmo-machine",
    "performers": [
-    "the-smashing-pumpkins"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ritmo-machine"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2015:foster-the-people",
-   "name": "Foster The People",
-   "key": "foster-the-people",
+   "id": "lollapalooza-brasil-2015:major-lazer",
+   "name": "Major Lazer",
+   "key": "major-lazer",
    "performers": [
-    "foster-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:interpol",
-   "name": "Interpol",
-   "key": "interpol",
-   "performers": [
-    "interpol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
-   "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:the-kooks",
-   "name": "The Kooks",
-   "key": "the-kooks",
-   "performers": [
-    "the-kooks"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:the-chainsmokers",
-   "name": "The Chainsmokers",
-   "key": "the-chainsmokers",
-   "performers": [
-    "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:rudimental",
-   "name": "Rudimental",
-   "key": "rudimental",
-   "performers": [
-    "rudimental"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:three-days-grace",
-   "name": "Three Days Grace",
-   "key": "three-days-grace",
-   "performers": [
-    "three-days-grace"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:young-the-giant",
-   "name": "Young The Giant",
-   "key": "young-the-giant",
-   "performers": [
-    "young-the-giant"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:pitty",
-   "name": "Pitty",
-   "key": "pitty",
-   "performers": [
-    "pitty"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:molotov",
-   "name": "Molotov",
-   "key": "molotov",
-   "performers": [
-    "molotov"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:carnage",
-   "name": "Carnage",
-   "key": "carnage",
-   "performers": [
-    "carnage"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:childish-gambino",
-   "name": "Childish Gambino",
-   "key": "childish-gambino",
-   "performers": [
-    "childish-gambino"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:o-terno",
-   "name": "O Terno",
-   "key": "o-terno",
-   "performers": [
-    "o-terno"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:mombojo",
-   "name": "Mombojo",
-   "key": "mombojo",
-   "performers": [
-    "mombojo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:far-from-alaska",
-   "name": "Far From Alaska",
-   "key": "far-from-alaska",
-   "performers": [
-    "far-from-alaska"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:victor-ruiz-av-any-mello",
-   "name": "Victor Ruiz AV Any Mello",
-   "key": "victor-ruiz-av-any-mello",
-   "performers": [
-    "victor-ruiz-av-any-mello"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:big-gigantic",
-   "name": "Big Gigantic",
-   "key": "big-gigantic",
-   "performers": [
-    "big-gigantic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:fatnotronic",
-   "name": "Fatnotronic",
-   "key": "fatnotronic",
-   "performers": [
-    "fatnotronic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2015:chemical-surf",
-   "name": "Chemical Surf",
-   "key": "chemical-surf",
-   "performers": [
-    "chemical-surf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "major-lazer"
    ]
   },
   {
@@ -611,25 +239,633 @@
    "key": "scalene",
    "performers": [
     "scalene"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:molotov",
+   "name": "Molotov",
+   "key": "molotov",
+   "performers": [
+    "molotov"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:interpol",
+   "name": "Interpol",
+   "key": "interpol",
+   "performers": [
+    "interpol"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:foster-the-people",
+   "name": "Foster The People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:pharrell-williams",
+   "name": "Pharrell Williams",
+   "key": "pharrell-williams",
+   "performers": [
+    "pharrell-williams"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:far-from-alaska",
+   "name": "Far From Alaska",
+   "key": "far-from-alaska",
+   "performers": [
+    "far-from-alaska"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:rudimental",
+   "name": "Rudimental",
+   "key": "rudimental",
+   "performers": [
+    "rudimental"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:the-kooks",
+   "name": "The Kooks",
+   "key": "the-kooks",
+   "performers": [
+    "the-kooks"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:dr-pheabes",
+   "name": "Dr. Pheabes",
+   "key": "dr-pheabes",
+   "performers": [
+    "dr-pheabes"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:mombojo",
+   "name": "Mombojó",
+   "key": "mombojo",
+   "performers": [
+    "mombojo"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:o-terno",
+   "name": "O Terno",
+   "key": "o-terno",
+   "performers": [
+    "o-terno"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:three-days-grace",
+   "name": "Three Days Grace",
+   "key": "three-days-grace",
+   "performers": [
+    "three-days-grace"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:pitty",
+   "name": "Pitty",
+   "key": "pitty",
+   "performers": [
+    "pitty"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:young-the-giant",
+   "name": "Young The Giant",
+   "key": "young-the-giant",
+   "performers": [
+    "young-the-giant"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:the-smashing-pumpkins",
+   "name": "The Smashing Pumpkins",
+   "key": "the-smashing-pumpkins",
+   "performers": [
+    "the-smashing-pumpkins"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:chemical-surf",
+   "name": "Chemical Surf",
+   "key": "chemical-surf",
+   "performers": [
+    "chemical-surf"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:fatnotronic",
+   "name": "Fatnotronic",
+   "key": "fatnotronic",
+   "performers": [
+    "fatnotronic"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:victor-ruiz-av-any-mello",
+   "name": "Victor Ruiz AV Any Mello",
+   "key": "victor-ruiz-av-any-mello",
+   "performers": [
+    "victor-ruiz-av-any-mello"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:big-gigantic",
+   "name": "Big Gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:the-chainsmokers",
+   "name": "The Chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:childish-gambino",
+   "name": "Childish Gambino",
+   "key": "childish-gambino",
+   "performers": [
+    "childish-gambino"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2015:marcelo-d2",
+   "name": "Marcelo D2",
+   "key": "marcelo-d2",
+   "performers": [
+    "marcelo-d2"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-skol:1205:baleia",
+   "artistId": "lollapalooza-brasil-2015:baleia",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "12:05",
+   "end": "12:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-skol:1345:banda-do-mar",
+   "artistId": "lollapalooza-brasil-2015:banda-do-mar",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-skol:1555:alt-j",
+   "artistId": "lollapalooza-brasil-2015:alt-j",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-skol:1820:robert-plant-and-the-sensational-space-shifters",
+   "artistId": "lollapalooza-brasil-2015:robert-plant-and-the-sensational-space-shifters",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "18:20",
+   "end": "19:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-skol:2115:jack-white",
+   "artistId": "lollapalooza-brasil-2015:jack-white",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-onix:1255:bula",
+   "artistId": "lollapalooza-brasil-2015:bula",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "12:55",
+   "end": "13:40"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-onix:1450:fitz-and-the-tantrums",
+   "artistId": "lollapalooza-brasil-2015:fitz-and-the-tantrums",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "14:50",
+   "end": "15:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-onix:1700:kasabian",
+   "artistId": "lollapalooza-brasil-2015:kasabian",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-onix:1940:skrillex",
+   "artistId": "lollapalooza-brasil-2015:skrillex",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "19:40",
+   "end": "21:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:1200:banda-89-fm",
+   "artistId": "lollapalooza-brasil-2015:banda-89-fm",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:1300:boogarins",
+   "artistId": "lollapalooza-brasil-2015:boogarins",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:1415:nem-liminha-ouviu",
+   "artistId": "lollapalooza-brasil-2015:nem-liminha-ouviu",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:1530:kongos",
+   "artistId": "lollapalooza-brasil-2015:kongos",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:1700:st-vincent",
+   "artistId": "lollapalooza-brasil-2015:st-vincent",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:1830:kodaline",
+   "artistId": "lollapalooza-brasil-2015:kodaline",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:2015:marina-and-the-diamonds",
+   "artistId": "lollapalooza-brasil-2015:marina-and-the-diamonds",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-axe:2145:bastille",
+   "artistId": "lollapalooza-brasil-2015:bastille",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:1300:anna",
+   "artistId": "lollapalooza-brasil-2015:anna",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:1415:vintage-culture",
+   "artistId": "lollapalooza-brasil-2015:vintage-culture",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:1530:e-cologyk-vs-jakko",
+   "artistId": "lollapalooza-brasil-2015:e-cologyk-vs-jakko",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:1645:dj-snake",
+   "artistId": "lollapalooza-brasil-2015:dj-snake",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:1815:dillon-francis",
+   "artistId": "lollapalooza-brasil-2015:dillon-francis",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:2000:ritmo-machine",
+   "artistId": "lollapalooza-brasil-2015:ritmo-machine",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:palco-perry:2130:major-lazer",
+   "artistId": "lollapalooza-brasil-2015:major-lazer",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-skol:1150:scalene",
+   "artistId": "lollapalooza-brasil-2015:scalene",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "11:50",
+   "end": "12:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-skol:1330:molotov",
+   "artistId": "lollapalooza-brasil-2015:molotov",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-skol:1525:interpol",
+   "artistId": "lollapalooza-brasil-2015:interpol",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "15:25",
+   "end": "16:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-skol:1735:foster-the-people",
+   "artistId": "lollapalooza-brasil-2015:foster-the-people",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "17:35",
+   "end": "18:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-skol:2015:pharrell-williams",
+   "artistId": "lollapalooza-brasil-2015:pharrell-williams",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-skol",
+   "start": "20:15",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-onix:1240:far-from-alaska",
+   "artistId": "lollapalooza-brasil-2015:far-from-alaska",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "12:40",
+   "end": "13:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-onix:1420:rudimental",
+   "artistId": "lollapalooza-brasil-2015:rudimental",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "14:20",
+   "end": "15:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-onix:1630:the-kooks",
+   "artistId": "lollapalooza-brasil-2015:the-kooks",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-onix:1855:calvin-harris",
+   "artistId": "lollapalooza-brasil-2015:calvin-harris",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-onix",
+   "start": "18:55",
+   "end": "20:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:1200:dr-pheabes",
+   "artistId": "lollapalooza-brasil-2015:dr-pheabes",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:1300:mombojo",
+   "artistId": "lollapalooza-brasil-2015:mombojo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:1430:o-terno",
+   "artistId": "lollapalooza-brasil-2015:o-terno",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:1600:three-days-grace",
+   "artistId": "lollapalooza-brasil-2015:three-days-grace",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:1730:pitty",
+   "artistId": "lollapalooza-brasil-2015:pitty",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:1900:young-the-giant",
+   "artistId": "lollapalooza-brasil-2015:young-the-giant",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-axe:2030:the-smashing-pumpkins",
+   "artistId": "lollapalooza-brasil-2015:the-smashing-pumpkins",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-axe",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1215:chemical-surf",
+   "artistId": "lollapalooza-brasil-2015:chemical-surf",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1315:fatnotronic",
+   "artistId": "lollapalooza-brasil-2015:fatnotronic",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1415:victor-ruiz-av-any-mello",
+   "artistId": "lollapalooza-brasil-2015:victor-ruiz-av-any-mello",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1515:big-gigantic",
+   "artistId": "lollapalooza-brasil-2015:big-gigantic",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1630:carnage",
+   "artistId": "lollapalooza-brasil-2015:carnage",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1745:the-chainsmokers",
+   "artistId": "lollapalooza-brasil-2015:the-chainsmokers",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:1915:childish-gambino",
+   "artistId": "lollapalooza-brasil-2015:childish-gambino",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d2:palco-perry:2045:steve-aoki",
+   "artistId": "lollapalooza-brasil-2015:steve-aoki",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2015:palco-perry",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2015:d1:no-set-time-found:billed:marcelo-d2",
+   "artistId": "lollapalooza-brasil-2015:marcelo-d2",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.lollapaloozabr.com/line-up-por-dia-2015",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rollingstone.com.br",
+   "url": "https://rollingstone.com.br/noticia/lollapalooza-2015-veja-os-horarios-dos-shows-do-festival/",
+   "title": "Lollapalooza 2015: festival divulga horários e palcos dos shows",
+   "publisher": "Rolling Stone Brasil",
+   "published": "2015-03-03",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "cacbe395b4a4d0f371798e86fa2cb9385fc3bdbd67a59016c6a162209fee26a4",
+   "bytes": 7563
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20150327161932/http://www.lollapaloozabr.com/line-up-por-dia-2015",
-    "captureTimestamp": "20150327161932",
-    "sha256": "5ecf7b994fbcce0fded91bd07ca09776fe5b164a58f8cdf96666e2c865937753"
+    "page": "schedule",
+    "url": "https://rollingstone.com.br/noticia/lollapalooza-2015-veja-os-horarios-dos-shows-do-festival/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "cacbe395b4a4d0f371798e86fa2cb9385fc3bdbd67a59016c6a162209fee26a4"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "lollapaloozabr.com",
+    "url": "https://web.archive.org/web/20150327161932/http://www.lollapaloozabr.com/line-up-por-dia-2015",
+    "title": "Por dia | Lollapalooza Brasil",
+    "publisher": "lollapaloozabr.com",
+    "archivedAt": "2015-03-27",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "5ecf7b994fbcce0fded91bd07ca09776fe5b164a58f8cdf96666e2c865937753"
+   },
+   "acts": 1
+  }
  }
 }
