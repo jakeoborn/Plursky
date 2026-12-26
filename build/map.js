@@ -10574,7 +10574,8 @@ function StageLineupSheet({
       }
     }, count, " sets"));
   })), day === NOW.night && nowAtStage && React.createElement("div", {
-    onClick: () => onOpenArtist(nowAtStage.id),
+    onClick: () => onOpenArtist(setActs(nowAtStage, state?.saved)[0].id),
+    "data-on-stage-now": true,
     className: "duo-card duo-lift",
     style: {
       display: "flex",
@@ -10585,7 +10586,7 @@ function StageLineupSheet({
       cursor: "pointer"
     }
   }, React.createElement(DuoAvatar, {
-    name: nowAtStage.name,
+    name: setActs(nowAtStage, state?.saved).map(a => a.name).join(" + "),
     size: 42,
     ring: "on"
   }), React.createElement("div", {
@@ -10599,7 +10600,7 @@ function StageLineupSheet({
       fontWeight: 700,
       marginTop: 2
     }
-  }, actDisplayName(nowAtStage.name)), React.createElement("div", {
+  }, setActsLine(setActs(nowAtStage, state?.saved))), React.createElement("div", {
     className: "duo-data-s duo-ink2",
     style: {
       marginTop: 2
