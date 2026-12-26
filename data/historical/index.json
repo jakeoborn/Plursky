@@ -40,8 +40,8 @@
     "sets": 96
    },
    "top": [
-    "MAU P",
     "I HATE MODELS",
+    "MAU P",
     "CHASE & STATUS"
    ]
   },
@@ -23338,8 +23338,8 @@
     "sets": 93
    },
    "top": [
-    "The Weeknd",
     "Florence + the Machine",
+    "The Weeknd",
     "Janet Jackson"
    ]
   },
@@ -27769,10 +27769,10 @@
    "name": "Sunset Music Festival 2016",
    "year": 2016,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "groovecruisechris.com",
+    "name": "festivalsurvivalguide.com",
     "scope": "full"
    },
    "days": [
@@ -27788,14 +27788,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 49,
-    "sets": 0
+    "stages": 3,
+    "artists": 55,
+    "sets": 55
    },
    "top": [
-    "Jack Ü",
-    "The Chainsmokers",
-    "Marshmello"
+    "Hardwell",
+    "Rezz",
+    "Borgore"
    ]
   },
   {
@@ -28103,11 +28103,17 @@
    "name": "Sziget 2023",
    "year": 2023,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "The smaller stages",
+     "when": "the article prints four stages and sends the reader to the official site for the others"
+    }
+   ],
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "press",
+    "name": "f21.hu",
+    "scope": "full"
    },
    "days": [
     {
@@ -28142,14 +28148,14 @@
     }
    ],
    "counts": {
-    "stages": 1,
-    "artists": 40,
-    "sets": 0
+    "stages": 4,
+    "artists": 157,
+    "sets": 157
    },
    "top": [
-    "Jamie xx",
-    "Billie Eilish",
-    "Imagine Dragons"
+    "Adam Beyer",
+    "David Guetta",
+    "Vintage Culture"
    ]
   },
   {
@@ -28804,8 +28810,8 @@
    },
    "top": [
     "Tsubi",
-    "The Wailers",
-    "Hot X"
+    "Hot X",
+    "The Wailers"
    ]
   },
   {

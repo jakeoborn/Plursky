@@ -1309,3 +1309,12 @@ decides:
   page or graphic captured after the event is still a schedule.
 
 Anything else is `scheduled_unverified`, with the reason in `note`.
+
+## Years with no set times yet
+
+`no-set-times.json` gives the reason for every `lineup_only` edition: the
+timetable is only a picture, only part of it was found, its site asks AI
+agents not to read it, another work item has it, or searches found nothing.
+A new lineup-only year needs an entry, and a year that gets its times leaves
+the list; `scripts/test-historical-editions.mjs` checks both. Before searching
+for a year again, read its entry.
