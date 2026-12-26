@@ -54,9 +54,59 @@ const median = xs => {
   return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null;
 };
 
+// The country each festival series is held in, for "Festival countries". Every
+// series in careers.json is listed (test-career-lookback.mjs holds that); null
+// is one with no country to count (a cruise at sea).
+const COUNTRY_BRANDS = {
+  'the United States': ['acl', 'arc', 'bass-canyon', 'beyond-wonderland-gorge', 'beyond-wonderland-midwest', 'beyond-wonderland-socal', 'bottlerock', 'bumbershoot', 'coachella', 'countdown-nye', 'crssd-fall', 'das-energi',
+    'decadence-arizona', 'decadence-colorado', 'dreamstate-socal', 'edc-lv', 'edc-orlando', 'electric-forest', 'escape-halloween', 'forbidden-kingdom', 'governors-ball', 'hard-summer', 'iii-points', 'jackpot', 'lightning-in-a-bottle',
+    'lights-all-night', 'lollapalooza', 'lost-in-dreams', 'lost-lands', 'movement', 'nocturnal-wonderland', 'outside-lands', 'portola', 'project-glow', 'suenos', 'summerfest', 'sunset-on-the-river', 'ubbi-dubbi', 'ultra-miami', 'wasteland', 'wobbleland'],
+  Canada: ['bass-coast', 'feq', 'fvded', 'ilesoniq', 'shambhala', 'veld'], Mexico: ['day-zero-tulum', 'edc-mexico'],
+  Argentina: ['lollapalooza-argentina'], Brazil: ['lollapalooza-brasil', 'tomorrowland-brasil'], Chile: ['lollapalooza-chile'],
+  Belgium: ['tomorrowland'], France: ['tomorrowland-winter'], Germany: ['parookaville', 'time-warp', 'world-club-dome'], 'the Netherlands': ['awakenings', 'defqon1', 'mysteryland'],
+  Austria: ['electric-love'], Croatia: ['ultra-europe'], Hungary: ['ozora', 'sziget'], Italy: ['kappa-futurfestival'], Portugal: ['boom-festival'], Romania: ['untold'], Spain: ['medusa', 'primavera-sound', 'sonar'], 'the United Kingdom': ['creamfields'],
+  India: ['lollapalooza-india'], Indonesia: ['dwp'], 'South Africa': ['ultra-south-africa'], Thailand: ['edc-thailand', 'tomorrowland-thailand'],
+};
+export const BRAND_COUNTRY = { 'groove-cruise': null, ...Object.fromEntries(Object.entries(COUNTRY_BRANDS).flatMap(([c, bs]) => bs.map(b => [b, c]))) };
+
+// What the rest of the records say about each festival series, for "on 9 of
+// the 11 timetables Plursky has since 2015" and "more years than any other act":
+//   held   brand -> the years Plursky holds a timetable for, played by asOf
+//   most   brand -> [most years any act has there, how many acts have that many]
+export function brandContext(careers, asOf) {
+  const held = new Map(), counts = new Map();
+  for (const a of Object.values(careers.artists)) {
+    const mine = new Map();
+    for (const r of a.b) {
+      const f = careers.festivals[r[1]];
+      if (!f?.brand || !f.year || !(r[2] ? r[2] < asOf : String(f.year) < asOf.slice(0, 4))) continue;
+      if (!held.has(f.brand)) held.set(f.brand, new Set());
+      held.get(f.brand).add(f.year);
+      if (!mine.has(f.brand)) mine.set(f.brand, new Set());
+      mine.get(f.brand).add(f.year);
+    }
+    if (a.pending) continue;
+    for (const [b, ys] of mine) { if (!counts.has(b)) counts.set(b, []); counts.get(b).push(ys.size); }
+  }
+  const most = new Map([...counts].map(([b, ns]) => { const m = Math.max(...ns); return [b, [m, ns.filter(n => n === m).length]]; }));
+  return { held, most };
+}
+// One festival's run: on N of the M timetables held since the act's first year
+// there, and whether any act has more. A tie of more than three is not a record.
+export const RECORD_MIN_YEARS = 4;
+export function festivalRun(brand, years, ctx) {
+  const held = [...(ctx?.held.get(brand) || [])].filter(y => y >= years[0]);
+  const [most, acts] = ctx?.most.get(brand) || [];
+  return { on: years.length, of: held.length, since: years[0],
+    record: years.length >= RECORD_MIN_YEARS && years.length === most ? (acts === 1 ? 'alone' : acts <= 3 ? 'level' : null) : null };
+}
+export const runText = r => `on ${r.on === r.of ? (r.of === 2 ? 'both' : `all ${r.of}`) : `${r.on} of the ${r.of}`} timetables Plursky has since ${r.since}${r.record === 'alone' ? ', more years there than any other act' : r.record === 'level' ? ', level with the most of any act' : ''}`;
+const listOf = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+
 // rows: careers rows of one artist. festivals: careers.festivals.
 // asOf: YYYY-MM-DD; rows on or after it are upcoming and never compared.
-export function lookback(rows, festivals, asOf) {
+// ctx: brandContext(careers, asOf), for how an act's run compares.
+export function lookback(rows, festivals, asOf, ctx = null) {
   const R = rows.map(r => {
     const f = festivals[r[1]] || {};
     return { id: r[0], fest: f, brand: f.brand, year: f.year || Number(String(r[2] || '').slice(0, 4)) || null, date: r[2], stage: r[3],
@@ -105,7 +155,7 @@ export function lookback(rows, festivals, asOf) {
       if (!a.sets.some(x => x.main) && mainB.size && !a.sets.some(x => mainB.has(stageFold(x.stage)))) move.toMain = true;
       if (Object.keys(move).length) b.move = move;
     }
-    festivalsOut.push({ brand: br, name: String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), years, steps });
+    festivalsOut.push({ brand: br, name: String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), years, steps, ...(ctx && { run: festivalRun(br, years, ctx) }) });
   }
   festivalsOut.sort((a, b) => b.years.length - a.years.length || a.name.localeCompare(b.name));
 
@@ -131,6 +181,13 @@ export function lookback(rows, festivals, asOf) {
   }
   const top = festivalsOut[0];
   if (top) facts.push({ k: 'regular', ids: top.steps.flatMap(s => s.sets.map(x => x.id)), label: 'Most years at one festival', value: `${top.name}`, sub: `${top.years.length} years: ${yearRange(top.years)}` });
+  const lands = [...new Set(played.map(x => BRAND_COUNTRY[x.brand]).filter(Boolean))];
+  if (lands.length >= 3) {
+    const n = new Map(lands.map(c => [c, new Set(played.filter(x => BRAND_COUNTRY[x.brand] === c).map(x => x.fest.id)).size]));
+    const by = [...lands].sort((a, b) => n.get(b) - n.get(a) || a.localeCompare(b));
+    facts.push({ k: 'countries', ids: played.filter(x => BRAND_COUNTRY[x.brand]).map(x => x.id), label: 'Festival countries', value: `${lands.length}`,
+      sub: lands.length <= 4 ? listOf(by) : `${by.slice(0, 3).join(', ')} and ${lands.length - 3} more` });
+  }
   const closes = played.filter(x => x.closing);
   if (closes.length) {
     const mains = closes.filter(x => x.main).length;
