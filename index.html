@@ -87,6 +87,55 @@
   if(mq){try{mq.addEventListener("change",apply)}catch(e){try{mq.addListener(apply)}catch(_){}}}
   apply();
 })();</script>
+<!-- Text size: the app follows the iPhone's setting (Settings > Display &
+     Brightness > Text Size). The app's type is in px, which iOS never scales,
+     so a hidden probe set in Apple's own body style (17px at the default step)
+     is measured and the page's text is scaled by the same ratio. WebKit scales
+     px line-heights with it.
+       - Never below 100%: the smallest labels are already 11px.
+       - Never above 135%: the top of the standard slider (23px body). The
+         larger accessibility steps read at 135% until the layouts have been
+         checked past it.
+     iPhone only: nowhere else reports a body size worth following. What stays
+     at its own size is listed in the CSS, under html[data-text-size].
+     px(el) is the size an element was GIVEN: WebKit reports the scaled size,
+     so code that reads a size and writes it back would scale it twice. -->
+<script>(function(){
+  var BODY=17, MAX=1.35, root=document.documentElement, now=1, subs=[], scaled=null;
+  var size=function(el){return parseFloat(getComputedStyle(el).fontSize)};
+  var probe=function(css){
+    var p=document.createElement("div"); p.setAttribute("aria-hidden","true");
+    p.style.cssText="position:absolute;top:0;left:0;visibility:hidden;pointer-events:none;"+css;
+    root.appendChild(p); return p;
+  };
+  var apply=function(body){
+    var s=body>0?Math.round(Math.min(MAX,Math.max(1,body/BODY))*100)/100:1;
+    if(s===now)return; now=s;
+    if(s===1){root.style.removeProperty("-webkit-text-size-adjust");root.style.removeProperty("--text-scale");root.removeAttribute("data-text-size")}
+    else{root.style.setProperty("-webkit-text-size-adjust",Math.round(s*100)+"%");root.style.setProperty("--text-scale",String(s));root.setAttribute("data-text-size",String(s))}
+    for(var i=0;i<subs.length;i++){try{subs[i](s)}catch(e){}}
+  };
+  window.PlurskyTextSize={
+    scale:function(){return now},
+    apply:apply,                                   // body size in px; the gate drives it
+    px:function(el){
+      var v=size(el); if(now===1)return v;
+      if(scaled===null){var p=probe("font-size:50px;-webkit-text-size-adjust:200%");scaled=size(p)>75;p.remove()}
+      var a=scaled?parseFloat(getComputedStyle(el).webkitTextSizeAdjust):0;
+      return a>0?Math.round(v*1e4/a)/100:v;
+    },
+    onChange:function(f){subs.push(f);return function(){subs=subs.filter(function(g){return g!==f})}}
+  };
+  try{
+    if(!CSS.supports("-webkit-touch-callout","none")||!CSS.supports("font","-apple-system-body"))return;
+    var p=probe("font:-apple-system-body;width:1em;height:1em;-webkit-text-size-adjust:100%");
+    var read=function(){apply(size(p))};
+    read();
+    // The setting can change while the app is open (Control Center) or behind it.
+    if(window.ResizeObserver)new ResizeObserver(read).observe(p);
+    document.addEventListener("visibilitychange",read); window.addEventListener("pageshow",read);
+  }catch(e){}
+})();</script>
 <link rel="manifest" href="./manifest.json">
 <!-- The app's two faces ship with it (fonts/, SIL OFL) and are preloaded so
      the first frame paints in its own type. -->
@@ -107,6 +156,15 @@
      10–14px inline, so the floor lives here; only !important beats an inline
      style. -webkit-touch-callout exists only on iOS, so desktop is unchanged. */
   @supports (-webkit-touch-callout: none){input,textarea,select{font-size:16px!important}}
+  /* The iPhone's text size (PlurskyTextSize, above) scales every screen's text
+     except what is drawn to a fixed shape: map lettering, the tab bar (as in
+     Apple's own apps), avatar initials, stamps, the career chart's figures and years,
+     the time grid (blocks are as tall as their sets), and poster headlines,
+     which already fill the width of the screen. */
+  html[data-text-size] :is(svg,[data-fixed-type],.ps-tabbar,.duo-av,.np-stamp,.hist-stamp,.cr-axis,.cr-stats,.np-rot,[data-grid-scroll],.np-word,.np-strip-word,.np-claim,.np-jt,.lp-word,.lp-tname,.lp-cells dd,.hist-year,.hist-libyear,.hist-libname,.hist-fname,.hist-pass-n,[data-artist-hero-name]){-webkit-text-size-adjust:100%}
+  /* Fixed-width boxes that hold reading text grow with it. */
+  html[data-text-size] [data-set-time]{width:calc(61px*var(--text-scale))!important}
+  html[data-text-size] [data-career-partners] button{width:calc(88px*var(--text-scale))!important}
   html,body{width:100%;min-height:100%;background:var(--paper);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;color:var(--ink);overflow-x:hidden}
   body{display:flex;align-items:stretch;justify-content:stretch;padding:0;min-height:100vh;min-height:100dvh}
   /* #116: once the app mounts it is one fixed shell that scrolls inside
@@ -1204,9 +1262,7 @@
       <ul>
 <!-- FESTIVAL-LIST:START -->
         <li><a href="/f/edc-lv-2026/">EDC Las Vegas 2026 set times</a> — May 15–17, 2026 · Las Vegas Motor Speedway · Las Vegas, NV</li>
-        <li><a href="/f/electric-forest-2027/">Electric Forest 2027 dates</a> — Jun 24–27, 2027 · Double JJ Ranch · Rothbury, MI</li>
         <li><a href="/f/das-energi-2027/">Das Energi 2027 dates</a> — Aug 6–8, 2027 · The Great Saltair · Magna, UT</li>
-        <li><a href="/f/movement-2027/">Movement 2027 dates</a> — May 29–31, 2027 · Hart Plaza · Detroit, MI</li>
         <li><a href="/f/shambhala-2027/">Shambhala 2027 dates</a> — Jul 23–26, 2027 · Salmo River Ranch · Salmo, BC</li>
         <li><a href="/f/defqon1-2027/">Defqon.1 2027 dates</a> — Jun 24–27, 2027 · Biddinghuizen, Netherlands</li>
         <li><a href="/f/kappa-futurfestival-2027/">Kappa FuturFestival 2027 dates</a> — Jul 2–4, 2027 · Parco Dora · Turin, Italy</li>
@@ -1217,12 +1273,8 @@
         <li><a href="/f/edc-orlando-2027/">EDC Orlando 2027 dates</a> — Nov 5–7, 2027 · Tinker Field · Orlando, FL</li>
         <li><a href="/f/edc-thailand-2027/">EDC Thailand 2027 dates</a> — Dec 17–19, 2027 · Rhythm Park · Phuket, Thailand</li>
         <li><a href="/f/edc-lv-2027/">EDC Las Vegas 2027 dates</a> — May 14–16 &amp; 21–23, 2027 · Las Vegas Motor Speedway · Las Vegas, NV</li>
-        <li><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027 dates</a> — Apr 30 – May 2, 2027 · Itu, Brazil</li>
-        <li><a href="/f/primavera-sound-2027/">Primavera Sound Barcelona 2027 dates</a> — Jun 3–5, 2027 · Parc del Fòrum · Barcelona, Spain</li>
         <li><a href="/f/boom-festival-2027/">Boom Festival 2027 dates</a> — Jul 18–25, 2027 · Idanha-a-Nova, Portugal</li>
-        <li><a href="/f/sziget-2027/">Sziget 2027 dates</a> — Aug 10–14, 2027 · Budapest, Hungary</li>
         <li><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027 dates</a> — Jul 23 – Aug 3, 2027 · Hungary</li>
-        <li><a href="/f/lollapalooza-argentina-2027/">Lollapalooza Argentina 2027 dates</a> — Mar 12–14, 2027 · Hipódromo de San Isidro · San Isidro, Argentina</li>
         <li><a href="/f/ultra-south-africa-2027/">Ultra South Africa 2027 dates</a> — Apr 30 – May 1, 2027 · South Africa</li>
         <li><a href="/f/bottlerock-2027/">BottleRock Napa Valley 2027 dates</a> — May 28–30, 2027 · Napa Valley Expo · Napa, CA</li>
         <li><a href="/f/suenos-2027/">Sueños Music Festival 2027 dates</a> — May 29–30, 2027 · Grant Park · Chicago, IL</li>
@@ -1233,7 +1285,6 @@
         <li><a href="/f/beyond-wonderland-midwest-2027/">Beyond Wonderland Midwest 2027 dates</a> — Jun 10–13, 2027 · Chicagoland Speedway · Chicago, IL</li>
         <li><a href="/f/lost-in-dreams-2027/">Lost In Dreams 2027 dates</a> — Jul 10–11, 2027 · LA State Historic Park · Los Angeles, CA</li>
         <li><a href="/f/wasteland-2027/">Wasteland Southern California 2027 dates</a> — Sep 3–4, 2027 · San Bernardino, CA</li>
-        <li><a href="/f/veld-2027/">VELD Music Festival 2027 dates</a> — Jul 30 – Aug 1, 2027 · Downsview Park · Toronto, ON</li>
         <li><a href="/f/ilesoniq-2027/">îLESONIQ 2027 dates</a> — Aug 7–8, 2027 · Parc Jean-Drapeau · Montreal, QC</li>
         <li><a href="/f/wobbleland-2027/">Wobbleland 2027 dates</a> — Aug 20–21, 2027 · San Jose Convention Center · San Jose, CA</li>
         <li><a href="/f/fvded-2027/">FVDED in the Park 2027 dates</a> — Jul 9–11, 2027 · Holland Park · Surrey, BC</li>
@@ -1286,6 +1337,13 @@
         <li><a href="/f/sonar-2027/">Sónar Barcelona 2027 lineup</a> — Jun 17–19, 2027 · Barcelona, Spain</li>
         <li><a href="/f/creamfields-2027/">Creamfields 2027 lineup</a> — Aug 26–29, 2027 · Daresbury · Cheshire, UK</li>
         <li><a href="/f/lollapalooza-india-2027/">Lollapalooza India 2027 lineup</a> — Jan 23–24, 2027 · Mahalaxmi Race Course · Mumbai, India</li>
+        <li><a href="/f/primavera-sound-2027/">Primavera Sound Barcelona 2027 lineup</a> — Jun 3–5, 2027 · Parc del Fòrum · Barcelona, Spain</li>
+        <li><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027 lineup</a> — Apr 30 – May 2, 2027 · Parque Maeda · Itu, Brazil</li>
+        <li><a href="/f/electric-forest-2027/">Electric Forest 2027 lineup</a> — Jun 24–27, 2027 · Double JJ Ranch · Rothbury, MI</li>
+        <li><a href="/f/sziget-2027/">Sziget 2027 lineup</a> — Aug 10–14, 2027 · Óbuda Island · Budapest, Hungary</li>
+        <li><a href="/f/lollapalooza-argentina-2027/">Lollapalooza Argentina 2027 lineup</a> — Mar 12–14, 2027 · Hipódromo de San Isidro · San Isidro, Argentina</li>
+        <li><a href="/f/movement-2027/">Movement 2027 lineup</a> — May 29–31, 2027 · Hart Plaza · Detroit, MI</li>
+        <li><a href="/f/veld-2027/">VELD Music Festival 2027 lineup</a> — Jul 30 – Aug 1, 2027 · Downsview Park · Toronto, ON</li>
         <!-- FESTIVAL-LIST:END -->
       </ul>
       <p class="boot-foot"><a href="/f/">Festival guides</a> · <a href="/past/">Past festivals</a> · <a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a></p>
@@ -1300,9 +1358,7 @@
       <ul>
 <!-- NOSCRIPT-LIST:START -->
         <li><a href="/f/edc-lv-2026/">EDC Las Vegas 2026 set times</a> — May 15–17, 2026 · Las Vegas Motor Speedway · Las Vegas, NV</li>
-        <li><a href="/f/electric-forest-2027/">Electric Forest 2027 dates</a> — Jun 24–27, 2027 · Double JJ Ranch · Rothbury, MI</li>
         <li><a href="/f/das-energi-2027/">Das Energi 2027 dates</a> — Aug 6–8, 2027 · The Great Saltair · Magna, UT</li>
-        <li><a href="/f/movement-2027/">Movement 2027 dates</a> — May 29–31, 2027 · Hart Plaza · Detroit, MI</li>
         <li><a href="/f/shambhala-2027/">Shambhala 2027 dates</a> — Jul 23–26, 2027 · Salmo River Ranch · Salmo, BC</li>
         <li><a href="/f/defqon1-2027/">Defqon.1 2027 dates</a> — Jun 24–27, 2027 · Biddinghuizen, Netherlands</li>
         <li><a href="/f/kappa-futurfestival-2027/">Kappa FuturFestival 2027 dates</a> — Jul 2–4, 2027 · Parco Dora · Turin, Italy</li>
@@ -1313,12 +1369,8 @@
         <li><a href="/f/edc-orlando-2027/">EDC Orlando 2027 dates</a> — Nov 5–7, 2027 · Tinker Field · Orlando, FL</li>
         <li><a href="/f/edc-thailand-2027/">EDC Thailand 2027 dates</a> — Dec 17–19, 2027 · Rhythm Park · Phuket, Thailand</li>
         <li><a href="/f/edc-lv-2027/">EDC Las Vegas 2027 dates</a> — May 14–16 &amp; 21–23, 2027 · Las Vegas Motor Speedway · Las Vegas, NV</li>
-        <li><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027 dates</a> — Apr 30 – May 2, 2027 · Itu, Brazil</li>
-        <li><a href="/f/primavera-sound-2027/">Primavera Sound Barcelona 2027 dates</a> — Jun 3–5, 2027 · Parc del Fòrum · Barcelona, Spain</li>
         <li><a href="/f/boom-festival-2027/">Boom Festival 2027 dates</a> — Jul 18–25, 2027 · Idanha-a-Nova, Portugal</li>
-        <li><a href="/f/sziget-2027/">Sziget 2027 dates</a> — Aug 10–14, 2027 · Budapest, Hungary</li>
         <li><a href="/f/ozora-2027/">O.Z.O.R.A. Festival 2027 dates</a> — Jul 23 – Aug 3, 2027 · Hungary</li>
-        <li><a href="/f/lollapalooza-argentina-2027/">Lollapalooza Argentina 2027 dates</a> — Mar 12–14, 2027 · Hipódromo de San Isidro · San Isidro, Argentina</li>
         <li><a href="/f/ultra-south-africa-2027/">Ultra South Africa 2027 dates</a> — Apr 30 – May 1, 2027 · South Africa</li>
         <li><a href="/f/bottlerock-2027/">BottleRock Napa Valley 2027 dates</a> — May 28–30, 2027 · Napa Valley Expo · Napa, CA</li>
         <li><a href="/f/suenos-2027/">Sueños Music Festival 2027 dates</a> — May 29–30, 2027 · Grant Park · Chicago, IL</li>
@@ -1329,7 +1381,6 @@
         <li><a href="/f/beyond-wonderland-midwest-2027/">Beyond Wonderland Midwest 2027 dates</a> — Jun 10–13, 2027 · Chicagoland Speedway · Chicago, IL</li>
         <li><a href="/f/lost-in-dreams-2027/">Lost In Dreams 2027 dates</a> — Jul 10–11, 2027 · LA State Historic Park · Los Angeles, CA</li>
         <li><a href="/f/wasteland-2027/">Wasteland Southern California 2027 dates</a> — Sep 3–4, 2027 · San Bernardino, CA</li>
-        <li><a href="/f/veld-2027/">VELD Music Festival 2027 dates</a> — Jul 30 – Aug 1, 2027 · Downsview Park · Toronto, ON</li>
         <li><a href="/f/ilesoniq-2027/">îLESONIQ 2027 dates</a> — Aug 7–8, 2027 · Parc Jean-Drapeau · Montreal, QC</li>
         <li><a href="/f/wobbleland-2027/">Wobbleland 2027 dates</a> — Aug 20–21, 2027 · San Jose Convention Center · San Jose, CA</li>
         <li><a href="/f/fvded-2027/">FVDED in the Park 2027 dates</a> — Jul 9–11, 2027 · Holland Park · Surrey, BC</li>
@@ -1382,6 +1433,13 @@
         <li><a href="/f/sonar-2027/">Sónar Barcelona 2027 lineup</a> — Jun 17–19, 2027 · Barcelona, Spain</li>
         <li><a href="/f/creamfields-2027/">Creamfields 2027 lineup</a> — Aug 26–29, 2027 · Daresbury · Cheshire, UK</li>
         <li><a href="/f/lollapalooza-india-2027/">Lollapalooza India 2027 lineup</a> — Jan 23–24, 2027 · Mahalaxmi Race Course · Mumbai, India</li>
+        <li><a href="/f/primavera-sound-2027/">Primavera Sound Barcelona 2027 lineup</a> — Jun 3–5, 2027 · Parc del Fòrum · Barcelona, Spain</li>
+        <li><a href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027 lineup</a> — Apr 30 – May 2, 2027 · Parque Maeda · Itu, Brazil</li>
+        <li><a href="/f/electric-forest-2027/">Electric Forest 2027 lineup</a> — Jun 24–27, 2027 · Double JJ Ranch · Rothbury, MI</li>
+        <li><a href="/f/sziget-2027/">Sziget 2027 lineup</a> — Aug 10–14, 2027 · Óbuda Island · Budapest, Hungary</li>
+        <li><a href="/f/lollapalooza-argentina-2027/">Lollapalooza Argentina 2027 lineup</a> — Mar 12–14, 2027 · Hipódromo de San Isidro · San Isidro, Argentina</li>
+        <li><a href="/f/movement-2027/">Movement 2027 lineup</a> — May 29–31, 2027 · Hart Plaza · Detroit, MI</li>
+        <li><a href="/f/veld-2027/">VELD Music Festival 2027 lineup</a> — Jul 30 – Aug 1, 2027 · Downsview Park · Toronto, ON</li>
         <!-- NOSCRIPT-LIST:END -->
       </ul>
       <p class="boot-foot"><a href="/f/">Festival guides</a> · <a href="/past/">Past festivals</a> · <a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a></p>
@@ -1551,6 +1609,13 @@
   <script src="data/festivals/sonar-2027.js?v=v0000000000"></script>
   <script src="data/festivals/creamfields-2027.js?v=v0000000000"></script>
   <script src="data/festivals/lollapalooza-india-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/primavera-sound-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/tomorrowland-brasil-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/electric-forest-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/sziget-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/lollapalooza-argentina-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/movement-2027.js?v=v0000000000"></script>
+  <script src="data/festivals/veld-2027.js?v=v0000000000"></script>
   <script src="build/data.js?v=v0000000000"></script>
   <script src="build/supabase.js?v=v0000000000"></script>
 <script src="build/machine.js?v=v0000000000"></script>

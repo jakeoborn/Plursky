@@ -17,7 +17,9 @@
 //   2. A key under review (careers `pending`) gets no page.
 //   3. Thin content: a page is generated only for a performer with a timed
 //      2026 set or billings at two or more festival editions. The rest are
-//      listed in the build report, not generated (no noindex shells).
+//      listed in the build report, not generated. Of the generated pages, one
+//      with fewer than INDEX_MIN_EDITIONS editions is noindex, follow and out of
+//      the sitemap (pageListed, scripts/lib/artist-pages.mjs).
 //   4. Archived billings carry "as published <date>"; untimed ones read
 //      "billed, time TBA". The page never says final, complete, confirmed,
 //      every set or all sets.
@@ -33,7 +35,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
-import { pageEligible } from './lib/artist-pages.mjs';
+import { pageEligible, pageListed, INDEX_MIN_EDITIONS } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { lookback, chartFrame, clockOfNight, yearRange, careerMap } from './lib/career-lookback.mjs';
 import { sourceShort } from './historical/unofficial.mjs';
@@ -259,7 +261,7 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${her
 ${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
-  return { title, desc: intro, url, ld: [ld, crumbs], body };
+  return { title, desc: intro, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
 }
 
 // ── The career look-back (scripts/lib/career-lookback.mjs) ────────────
@@ -410,7 +412,10 @@ function link(k) { return onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(n
 // page carry. It is page chrome, not page content, so the lastmod fingerprint
 // leaves it out: adding it must not restamp every page's <lastmod>.
 const APP_BANNER = appBannerMeta('web-artist') + '\n';
-function shell({ title, desc, url, ld, body }, lastmod) {
+// Like the banner, it is an instruction to crawlers and not page content, so a
+// changed floor must not restamp thousands of <lastmod> dates.
+const NOINDEX = '<meta name="robots" content="noindex, follow">\n';
+function shell({ title, desc, url, ld, body, listed = true }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -419,7 +424,7 @@ function shell({ title, desc, url, ld, body }, lastmod) {
 ${APP_BANNER}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-<meta property="og:type" content="website">
+${listed ? '' : NOINDEX}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -603,7 +608,7 @@ const nextLedger = {};
 const files = new Map();
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emitPage = (rel, model, k) => {
-  const h = hash(shell(model, null).replace(APP_BANNER, ''));
+  const h = hash(shell(model, null).replace(APP_BANNER, '').replace(NOINDEX, ''));
   const prev = ledger[k];
   const lastmod = prev && prev.h === h ? prev.d : TODAY;
   nextLedger[k] = { h, d: lastmod };
@@ -612,7 +617,10 @@ const emitPage = (rel, model, k) => {
 };
 const rows = [];
 rows.push([`${ORIGIN}/artists/`, emitPage('index.html', indexPage(), '_index')]);
-for (const k of pages) rows.push([`${ORIGIN}/artists/${k}/`, emitPage(`${k}/index.html`, artistPage(k), k)]);
+for (const k of pages) {
+  const model = artistPage(k), lastmod = emitPage(`${k}/index.html`, model, k);
+  if (model.listed) rows.push([`${ORIGIN}/artists/${k}/`, lastmod]);
+}
 files.set('artists.css', CSS);
 files.set('lastmod.json', JSON.stringify(nextLedger, null, 0).replace(/},"/g, '},\n"') + '\n');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -645,4 +653,4 @@ const want = new Set([...files.keys()].map(r => r.split('/')[0]));
 for (const d of readdirSync(OUT, { withFileTypes: true })) if (d.isDirectory() && !want.has(d.name)) rmSync(path.join(OUT, d.name), { recursive: true });
 for (const [rel, body] of files) { const p = path.join(OUT, rel); mkdirSync(path.dirname(p), { recursive: true }); if (!existsSync(p) || readFileSync(p, 'utf8') !== body) writeFileSync(p, body); }
 writeFileSync(path.join(ROOT, 'sitemap-artists.xml'), sitemap);
-console.log(`[artists] ${pages.length} artist pages + index · not generated: ${skipped['under review']} under review, ${skipped['one edition, no timed 2026 set']} with one edition and no timed 2026 set`);
+console.log(`[artists] ${pages.length} artist pages + index, ${rows.length - 1} in the sitemap (${INDEX_MIN_EDITIONS} or more editions; the rest are noindex) · not generated: ${skipped['under review']} under review, ${skipped['one edition, no timed 2026 set']} with one edition and no timed 2026 set`);

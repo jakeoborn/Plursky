@@ -42,8 +42,12 @@ async function open(width, height, scheme, { reduced = true } = {}) {
 const scrollTo = (page, f) => page.evaluate(f => {
   const n = document.querySelector('[data-landing-night]'); let sc = n.parentElement;
   while (sc && !/(auto|scroll)/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+  // The page repaints a frame after its scroll event, and on a busy machine that
+  // event can come more than two frames after the move, so wait for it first.
+  const from = sc.scrollTop, moved = new Promise(ok => sc.addEventListener('scroll', ok, { once: true }));
   sc.scrollTop = (n.offsetHeight - sc.clientHeight) * f;
-  return new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok)));
+  return (sc.scrollTop === from ? Promise.resolve() : moved)
+    .then(() => new Promise(ok => requestAnimationFrame(() => requestAnimationFrame(ok))));
 }, f);
 
 async function contrast(width, height, scheme) {

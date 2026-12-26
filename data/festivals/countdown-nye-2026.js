@@ -35,9 +35,9 @@
 // NOS Events Center, 689 S E St., 4 PM–2 AM, 18+ entry and 21+ alcohol. That
 // page's dated block reads "Thursday, December 31, 2025 + Friday, January 1"
 // (re-read 2026-09-24). The weekday fits 2026 but the year says 2025, so the
-// block is not provably this edition's. Lane ruling 2026-09-24: no hours field
-// until the page prints a block dated for Dec 31, 2026 (the edition gate,
-// editionHours() in scripts/lib/festival-page-data.mjs, refuses anything else).
+// block was not provably this edition's (lane ruling 2026-09-24: no hours field
+// until it is). RE-READ 2026-12-26: it now reads "Thursday, December 31, 2026 +
+// Friday, January 1, 2027", Festival Hours 4:00pm – 2:00am, so the hours ship.
 // SOURCE venue geometry: OpenStreetMap way 563078901, legal name "National
 // Orange Show & Event Center". The same surveyed venue data already used by
 // Escape 2026 is reused here; no festival layout is inferred from it.
@@ -47,11 +47,10 @@
 // page: Awsumo, Baauer, Cardo, CHVPMAN, ELLA, JRuiz, Lyøn, NAR, Ronald,
 // Valentina Soto. Added: Baauer (the registry's Baauer, billed at Countdown
 // NYE 2016) and Lyøn (no artist record, no exact-name Spotify artist).
-// HELD, listed here so the gap stays visible: the app looks up a face by
-// name for every act, and nothing ties these names to the profile it would
-// show. Awsumo, Cardo, CHVPMAN, JRuiz, Valentina Soto: an exact-name Spotify
-// artist; ELLA, NAR, Ronald: common names (NAR would also join III Points
-// 2019's "Nar"). Add each once a source ties the act to an identity.
+// The other eight were held because nothing ties these names to the profile
+// the app would show. RE-READ 2026-12-26: the page still bills all eight, so
+// they are listed as printed and marked unlinked: name and night, and no
+// borrowed photo. NAR is a "namesake": III Points 2019 bills another Nar.
 // The page now also lists acts by stage; those rows land separately.
 // RE-READ 2026-12-19 (cache-busted): the same 10 new names and 33 Below
 // still absent; nothing else changed since Dec 17.
@@ -72,13 +71,14 @@
     return { ...rest, stage: s[0], start: s[1], end: s[2], day: s[3] ?? act.day,
       bio: "Playing Countdown NYE 2026." };
   };
-  const mk = (id, name, day) => scheduled({
+  const mk = (id, name, day, unlinked) => scheduled({
     id, name, genre: "—", country: "—",
     stage: null, day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #06b6d4, #07031a)",
     bio: "Playing Countdown NYE 2026. Stage and set time are not " +
          "published yet.",
     provisional: true,
+    ...(unlinked ? { unlinked } : {}),
   });
 
   const ARTISTS = [
@@ -157,15 +157,24 @@
     mk("cdny-walker-and-royce", "Walker & Royce", 1),
     mk("cdny-wax-motif", "Wax Motif", 2),
     mk("cdny-zingara", "Zingara", 1),
+    // Billed on the lineup page; no source ties these names to a profile, so
+    // nothing is looked up by name for them (nameLookupHeld).
+    mk("cdny-awsumo", "Awsumo", 1, true),
+    mk("cdny-cardo", "Cardo", 1, true),
+    mk("cdny-chvpman", "CHVPMAN", 1, true),
+    mk("cdny-ella", "ELLA", 1, true),
+    mk("cdny-nar", "NAR", 1, "namesake"),
+    mk("cdny-valentina-soto", "Valentina Soto", 1, true),
+    mk("cdny-jruiz", "JRuiz", 2, true),
+    mk("cdny-ronald", "Ronald", 2, true),
   ];
 
   const CONFIG = {
     id: "countdown-nye-2026",
-    // No hours field: the official page's dated block says 2025 (see SOURCE
-    // hours above). Add one only with a `dated` block for this edition.
+    hours: { label: "Festival", open: "16:00", close: "02:00", daily: true, url: "https://countdownnye.com/guide/hours-and-info/", dated: "Thursday, December 31, 2026 + Friday, January 1, 2027", observedAt: "2026-12-26" },
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
-    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-19", official: true },
+    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-26", official: true },
     name: "Countdown NYE 2026",
     shortName: "Countdown",
     brand: "Countdown",

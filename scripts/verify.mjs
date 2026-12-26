@@ -3329,6 +3329,21 @@ for (const [script, label] of [
   }
 }
 
+// ── Past breakages no other gate looks at ─────────────────────────────────
+// ops/regressions.json lists every breakage shipped and the check that stops
+// each one; the cases here are the ones only a running screen can show.
+{
+  console.log("▸ Past breakages — calendar times, covered buttons, search by day, the map's style button");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-past-breakages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`past breakages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist screen: an act with no day ─────────────────────────────────────
 // A billed act no official schedule has placed renders ("DAY + SET TIME NOT
 // PUBLISHED") instead of crashing on DAYS.find(...).label. Fixture acts, so
@@ -4082,9 +4097,9 @@ for (const [label, file] of [
 // Target size, accessible names, heading structure, horizontal pan, clipping,
 // text-over-text and reduced motion, at 393 and 320 CSS px and again with
 // every font size doubled. The doubling is a PROXY for iOS Dynamic Type at
-// 200% — Plursky styles in px with no text-size-adjust, so Dynamic Type does
-// not scale it today — and it is what surfaced the px line-heights that made
-// a scaled title print through the eyebrow above it.
+// 200%, past the 135% the app follows the iPhone to today (1z-b5g), and it is
+// what surfaced the px line-heights that made a scaled title print through
+// the eyebrow above it.
 {
   console.log("▸ Memories-a11y gate — 44x44, headings, no pan/clip/overlap, at normal and 200% type");
   try {
@@ -4094,6 +4109,22 @@ for (const [label, file] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`memories a11y failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b5g. Text follows the iPhone's text size ───────────────────────────
+// Eight screens at 393 and 320px, at the default step and the top of the
+// standard slider: reading text grows, the tab bar does not, nothing pans,
+// clips or breaks inside a word, and a fitted name is never scaled twice.
+{
+  console.log("▸ Text-size gate — reading text follows the iPhone's setting on every main screen");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-text-size.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`text size failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

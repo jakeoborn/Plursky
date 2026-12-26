@@ -7576,6 +7576,67 @@
    ],
    "why": "The printing names the project and the artist behind it (\"A presents C\"). Chris Stassy is Chris Stussy's name since August 2026 (https://www.awakenings.com/en/artists/chris-stussy/248/), so the project hangs on that one artist.",
    "source": "https://www.coachella.com/lineup"
+  },
+  {
+   "printed": "Smash The House Take Over: Bassjackers",
+   "performers": [
+    {
+     "name": "Bassjackers",
+     "role": "performer"
+    }
+   ],
+   "why": "\"Smash The House Take Over:\" names the label hosting the stage (Dimitri Vegas & Like Mike's Smash The House), not an act: the set counts on Bassjackers.",
+   "source": "https://brasil.tomorrowland.com/en/line-up/"
+  },
+  {
+   "printed": "Smash The House Take Over: Dimitri Vegas b2b Lilly Palmer",
+   "performers": [
+    {
+     "name": "Dimitri Vegas",
+     "role": "b2b"
+    },
+    {
+     "name": "Lilly Palmer",
+     "role": "b2b"
+    }
+   ],
+   "why": "\"Smash The House Take Over:\" names the label hosting the stage, not an act: a b2b of Dimitri Vegas and Lilly Palmer.",
+   "source": "https://brasil.tomorrowland.com/en/line-up/"
+  },
+  {
+   "printed": "TINI",
+   "performers": [
+    {
+     "name": "Tini Stoessel",
+     "role": "performer"
+    }
+   ],
+   "why": "On Lollapalooza Argentina's poster TINI is Martina \"Tini\" Stoessel, the Argentine pop singer billed among the day's headliners, not the German techno DJ the registry keys as tini (tINI, Tini). Her own key, under the name she was billed by before she shortened it, keeps the two careers apart (a display name of TINI would fold into tINI's).",
+   "source": "https://www.lollapaloozaar.com/lineup"
+  },
+  {
+   "printed": "TINLICKER (DJ)",
+   "performers": [
+    {
+     "name": "Tinlicker",
+     "role": "performer"
+    }
+   ],
+   "setTag": "DJ",
+   "why": "\"(DJ)\" is the set tag: Tinlicker's DJ set rather than the live show.",
+   "source": "https://veldmusicfestival.com/"
+  },
+  {
+   "printed": "deadmau5 (retro5pective)",
+   "performers": [
+    {
+     "name": "deadmau5",
+     "role": "performer"
+    }
+   ],
+   "setTag": "retro5pective",
+   "why": "\"retro5pective\" names the show the act plays, not a person: it is the set tag, and the billing counts on deadmau5 (the Sian (Techno Classics) rule).",
+   "source": "https://veldmusicfestival.com/"
   }
  ],
  "pending": [
@@ -11454,6 +11515,14 @@
   {
    "printed": "RANJ X CLIFR",
    "why": "Lollapalooza India 2027's official poster prints RANJ X CLIFR as one billing: left as printed, one act. Whether it is two acts (Ranj and Clifr) is not sourced."
+  },
+  {
+   "key": "jt",
+   "why": "Short name: Primavera Sound 2027 prints JT, and Portola 2026 bills a JT too. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+  },
+  {
+   "printed": "S.A.S.S (Saoirse, Moxie, Peach, Shanti Celeste)",
+   "why": "Primavera Sound 2027 prints the collective with its four members in brackets: left as printed, one act. Splitting credit to each DJ needs a ruling."
   }
  ],
  "hold": [
@@ -11480,6 +11549,18 @@
    "printed": "Braydon Terzo",
    "why": "The registry's Braydon Terzo is billed once, at Nocturnal Wonderland 2026. No first-party link between the two; kept apart until a source shows it is the same act.",
    "source": "https://decadencearizona.com/schedule"
+  },
+  {
+   "id": "countdown-nye-2026:cdny-nar",
+   "printed": "NAR",
+   "why": "The registry's Nar is billed at III Points 2019 and Nocturnal Wonderland 2025. A common name with no first-party link to the Countdown NYE 2026 act; kept apart until a source shows it is the same act.",
+   "source": "https://countdownnye.com/lineup/"
+  },
+  {
+   "id": "lights-all-night-2026:lan-gamma",
+   "printed": "GAMMA",
+   "why": "The registry's GAMMA is billed once, at Forbidden Kingdom 2027. A common name with no first-party link between the two; kept apart until a source shows it is the same act.",
+   "source": "https://lightsallnight.com/lineup"
   }
  ]
 }
