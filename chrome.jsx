@@ -659,7 +659,7 @@ function nameLookupHeld(name) {
       const billed = _spotifyNameKey(a.name);
       if (!a.unlinked) linked.add(billed);
       // The act sheet's B2B tabs look up each half, so an unlinked pair holds both.
-      else for (const n of new Set([a.name, ...a.name.split(/\s+b2b\s+/i)].map(_spotifyNameKey))) { if (id === fest) here.add(n); if (a.unlinked !== "namesake") only.add(n); }
+      else for (const n of new Set([a.name, ..._b2bParts(a.name)].map(_spotifyNameKey))) { if (id === fest) here.add(n); if (a.unlinked !== "namesake") only.add(n); }
     }
     _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
   }

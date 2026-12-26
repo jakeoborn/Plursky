@@ -753,7 +753,7 @@ function nameLookupHeld(name) {
       linked = new Set();
     for (var [id, d] of Object.entries(sets)) for (var a of d.artists || []) {
       var billed = _spotifyNameKey(a.name);
-      if (!a.unlinked) linked.add(billed);else for (var n of new Set([a.name, ...a.name.split(/\s+b2b\s+/i)].map(_spotifyNameKey))) {
+      if (!a.unlinked) linked.add(billed);else for (var n of new Set([a.name, ..._b2bParts(a.name)].map(_spotifyNameKey))) {
         if (id === fest) here.add(n);
         if (a.unlinked !== "namesake") only.add(n);
       }

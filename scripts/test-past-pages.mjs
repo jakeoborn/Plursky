@@ -154,10 +154,13 @@ if (sample) {
 }
 
 { // A street address is printed only where venue-addresses.json has one, in the text and the event data alike.
+  // An event status is printed only where the same file sets one.
   const ADDR = H('venue-addresses.json').editions;
   const addressProblems = (id, html) => {
     const out = [], want = ADDR[id]?.address;
     const ev = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])).find(x => x['@type'] === 'MusicEvent');
+    const status = ADDR[id]?.eventStatus;
+    if (ev?.eventStatus !== (status && `https://schema.org/${status}`)) out.push(`event status is ${ev?.eventStatus || 'missing'}`);
     const { '@type': type, ...got } = ev?.location?.address || {};
     if (!want) { if (type) out.push('an address with no source'); return out; }
     if (type !== 'PostalAddress' || JSON.stringify(got) !== JSON.stringify(want)) out.push('event address');
@@ -174,8 +177,10 @@ if (sample) {
   for (const id of dirs) { const p = addressProblems(id, page(id)); check(!p.length, `${id}: ${p.join('; ')}`); }
   const [id] = Object.keys(ADDR), bare = [...dirs].find(d => !ADDR[d] && page(d).includes('"@type": "Place"'));
   check(addressProblems(id, page(id).replace(ADDR[id].address.streetAddress, '1 Wrong St')).length > 0, 'mutation not caught: a wrong street');
+  check(addressProblems('dwp-2025', page('dwp-2025').replace(/\s*"eventStatus": "[^"]*",/, '')).length > 0, 'mutation not caught: a missing event status');
+  check(addressProblems(bare, page(bare).replace('"@type": "MusicEvent",', '"@type": "MusicEvent", "eventStatus": "https://schema.org/EventScheduled",')).length > 0, 'mutation not caught: an unsourced event status');
   check(addressProblems(bare, page(bare).replace('"@type": "Place",', '"@type": "Place", "address": {"@type": "PostalAddress"},')).length > 0, 'mutation not caught: an unsourced address');
 }
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 9 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 11 mutations caught)`);
