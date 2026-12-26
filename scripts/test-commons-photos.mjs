@@ -3,7 +3,7 @@
 // (scripts/find-commons-photos.mjs), offline. A wrong face is worse than
 // initials, so each rule has a case that must be refused.
 import assert from 'node:assert/strict';
-import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, ruleDrop, parseArgs } from './find-commons-photos.mjs';
+import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, ruleDrop, parseArgs, wrongEra, firstBilledYear, spotifyIdOf, nameForms } from './find-commons-photos.mjs';
 
 let checks = 0;
 const ok = (v, m) => { checks++; assert.ok(v, m); };
@@ -208,5 +208,23 @@ eq(cleanAuthor('Jane Doe from Denver, Colorado, United States of America'), 'Jan
 eq(cleanAuthor('A Very Long Photographer Name Indeed Beyond'), null, 'too long, no safe cut');
 eq(cleanAuthor('Unknown author'), null, 'unknown author refused');
 eq(cleanAuthor(''), null, 'empty refused');
+
+// The item's era against the act's first billing, and the bulk run's names.
+{
+  const t = (p, y) => ({ [p]: [{ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: { time: `+${y}-00-00T00:00:00Z` } } } }] });
+  const sp = (...v) => ({ claims: { P1902: v.map(x => ({ rank: 'normal', mainsnak: { snaktype: 'value', datavalue: { value: x } } })) } });
+  eq(wrongEra({ claims: t('P570', 1994) }, 2015), 'died 1994', 'a namesake who died before the billing');
+  eq(wrongEra({ claims: t('P570', 2020) }, 2015), null, 'an artist who died after playing');
+  eq(wrongEra({ claims: t('P576', 1980) }, 2015), 'split 1980', 'a band that split before the billing');
+  eq(wrongEra({ claims: t('P571', 2022) }, 2015), 'formed 2022', 'a band formed after the billing');
+  eq(wrongEra({ claims: t('P571', 2016) }, 2015), null, 'a year of slack on formation dates');
+  eq(wrongEra({ claims: t('P569', 2010) }, 2015), 'born 2010', 'a five-year-old');
+  eq(wrongEra({ claims: {} }, 2015), null, 'no dates, no opinion');
+  eq(firstBilledYear(['edc-lv-2026:k7', 'acl-2019:d3:t-mobile:1700:fisher']), 2019, 'earliest edition year, never a clock time');
+  eq(firstBilledYear(['groove:d1:2012']), null, 'no edition year');
+  eq(spotifyIdOf(sp('2qxJFvFYMEDqd7ui6kSAcq')), '2qxJFvFYMEDqd7ui6kSAcq', 'one Spotify id');
+  eq(spotifyIdOf(sp('2qxJFvFYMEDqd7ui6kSAcq', '1VJ0briNOlXRtJUAzoUJdt')), null, 'two Spotify ids are ambiguous');
+  eq(nameForms({ name: 'JHONY CHIEF' }), ['JHONY CHIEF', 'Jhony Chief'], 'printed name and title case');
+}
 
 console.log(`commons-photos: ${checks} checks`);
