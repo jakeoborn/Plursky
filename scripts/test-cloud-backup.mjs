@@ -380,11 +380,18 @@ if (process.argv.includes("--self-test")) {
     "old list dropped": ["  if (unsorted.length) row.meta.unsorted_saved = unsorted;\n", ""],
     "old app's list trusted": ["return !(at && Date.parse(at) === Date.parse(cloud.updated_at));", "return !at;"],
   };
-  for (const [name, pairs] of Object.entries(mutants)) {
+  // Each run is on its own and mostly waits, so they go eight at a time. The code
+  // as it is runs among them, and must still pass, or a break could look caught
+  // only because the others got in its way.
+  const jobs = Object.entries(mutants).map(([name, pairs]) => {
     let m = SRC;
     for (let i = 0; i < pairs.length; i += 2) { assert.equal(m.split(pairs[i]).length, 2, "mutant does not apply once: " + name); m = m.replace(pairs[i], () => pairs[i + 1]); }
-    let failed = false; try { await run(m); } catch { failed = true; }
-    assert.ok(failed, "mutant survived: " + name); console.log(`ok: caught "${name}"`);
-  }
+    return async () => {
+      let failed = false; try { await run(m); } catch { failed = true; }
+      assert.ok(failed, "mutant survived: " + name); console.log(`ok: caught "${name}"`);
+    };
+  });
+  for (let i = 0; i <= jobs.length; i += 13) jobs.splice(i, 0, () => run(SRC));
+  await Promise.all(Array.from({ length: 8 }, async () => { for (let job; (job = jobs.shift());) await job(); }));
 }
 process.exit(0); // the caught "for ever" mutant is still going round
