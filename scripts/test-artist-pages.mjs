@@ -70,6 +70,10 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const pub = (html.match(/class="pub">as published<\/span>/g) || []).length;
   if (pub !== archived) out.push(`${k}: ${pub} "as published" labels for ${archived} archived billings`);
   if (archived && !html.includes(FOOT.replace(/'/g, '&#39;')) && !html.includes(FOOT)) out.push(`${k}: archived billings without the snapshot footnote`);
+  // Release titles and act names under Releases and background sit in <cite>:
+  // "The Final Frontier" or "The Complete Works" is the title, not our claim.
+  // test-artist-facts.mjs holds each one to data/artists/facts.json.
+  html = html.replace(/<cite>[\s\S]*?<\/cite>/g, ' ').replace(/(<h2 id="music-h">[\s\S]*?)<a href="https:\/\/musicbrainz\.org[^>]*>[^<]*<\/a>/, '$1');
   const text = visible(html).replace(FOOT, '');
   // The alias note prints other billing names as the source printed them
   // ("The Final Elixir"), so the wording check skips it.

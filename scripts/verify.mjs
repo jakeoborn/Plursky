@@ -4282,6 +4282,9 @@ for (const [label, file] of [
     // The career look-back: every time, move and count traced to the rows.
     process.stdout.write(execFileSync(process.execPath, ["scripts/test-career-lookback.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+    // Releases and background: every fact traced to data/artists/facts.json.
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-artist-facts.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);

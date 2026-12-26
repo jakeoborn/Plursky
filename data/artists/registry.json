@@ -56,7 +56,8 @@
    "outside-lands-2021:d1:twin-peaks:1410:070-shake",
    "primavera-sound-2019:d2:pitchfork:0035:070-shake",
    "primavera-sound-2024:d3:estrella-damm:1945:070-shake",
-   "primavera-sound-2024:d3:red-sound-studio-x-etnia-barcelona:2245:070-shake"
+   "primavera-sound-2024:d3:red-sound-studio-x-etnia-barcelona:2245:070-shake",
+   "sziget-2023:d6:freedome:2245:070-shake"
   ],
   "firstSeen": "2018-08-04",
   "lastSeen": "2024-06-01",
@@ -2503,6 +2504,7 @@
    "lollapalooza-2017:d2:perry-s:1800:3lau",
    "nocturnal-wonderland-2016:d1:wolves-den:2045:3lau",
    "nocturnal-wonderland-2021:d2:wolves-den:2100:3lau",
+   "sunset-on-the-river-2016:d1:sunset-stage:2020:3lau",
    "ultra-europe-2015:d3:main-stage:1910:3lau",
    "ultra-miami-2014:d1:worldwide-stage:1600:3lau",
    "ultra-miami-2015:d1:main-stage:1645:3lau",
@@ -3833,6 +3835,7 @@
    "movement-2026:d1:movement-stage:2100:999999999",
    "parookaville-2022:d3:desert-valley-stage:2300:999999999",
    "parookaville-2023:d2:cloud-factory:2300:999999999",
+   "sziget-2023:d6:ticketswap-colosseum:1400:999999999",
    "sziget-2025:d1:yettel-colosseum:0030:999999999",
    "time-warp-2024:d1:floor-2:0530:999999999",
    "tomorrowland-2019:d1:cage:1630:999999999",
@@ -7032,16 +7035,19 @@
  },
  {
   "key": "acid-arab-live",
-  "name": "Acid Arab Live",
-  "aliases": [],
+  "name": "Acid Arab live",
+  "aliases": [
+   "Acid Arab Live"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "sonar-2019:d2:sonarpub-by-thunder-bitch:2300:acid-arab-live"
+   "sonar-2019:d2:sonarpub-by-thunder-bitch:2300:acid-arab-live",
+   "sziget-2023:d5:freedome:0200:acid-arab-live"
   ],
   "firstSeen": "2019-07-19",
-  "lastSeen": "2019-07-19",
+  "lastSeen": "2023-08-14",
   "photo": null,
   "links": []
  },
@@ -7902,6 +7908,7 @@
    "movement-2022:d2:movement-stage:2200:adam-beyer",
    "parookaville-2018:d2:cloud-factory:2130:adam-beyer",
    "sziget-2010:d5:party-arena:0130:adam-beyer-s",
+   "sziget-2023:d2:samsung-party-arena:0230:adam-beyer",
    "time-warp-2012:d1:floor-1:0615:adam-beyer",
    "time-warp-2014:d1:floor-1:0600:adam-beyer",
    "time-warp-2018:d1:stage-1:0400:adam-beyer",
@@ -9459,6 +9466,7 @@
    "edc-las-vegas-2025:d3:wasteland:0330:adrenalize",
    "edc-mexico-2016:d1:circuitgrounds:1700:adrenalize",
    "edc-mexico-2022:d3:wasteland:2015:adrenalize",
+   "sziget-2023:d1:samsung-party-arena:2200:adrenalize",
    "tomorrowland-2013:d1:q-dance:1900:adrenalize",
    "tomorrowland-2017:d5:q-dance:1500:adrenalize",
    "tomorrowland-2025:d3:the-rose-garden:1530:adrenalize",
@@ -10583,6 +10591,21 @@
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2010-03-27",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "afriqua",
+  "name": "Afriqua",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:ticketswap-colosseum:1800:afriqua"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -12958,7 +12981,8 @@
    "bottlerock-2026:d2:prudential-stage:1615:ajr",
    "bumbershoot-2018:d2:memorial-stadium:1630:ajr",
    "lollapalooza-2019:d3:tito-s-handmade-vodka:untimed:ajr",
-   "summerfest-2024:d7:american-family-insurance-amphitheater:1900:ajr"
+   "summerfest-2024:d7:american-family-insurance-amphitheater:1900:ajr",
+   "sziget-2023:d4:nagyszinpad:1730:ajr"
   ],
   "firstSeen": "2017-10-08",
   "lastSeen": "2026-05-23",
@@ -13807,6 +13831,21 @@
   ],
   "firstSeen": "2012-08-11",
   "lastSeen": "2016-03-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "aladarus",
+  "name": "Aladarus",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:ticketswap-colosseum:1600:shabaam-b2b-raul-young-b2b-aladarus"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -24269,10 +24308,10 @@
   "name": "Amyl and the Sniffers",
   "aliases": [
    "Amyl & the Sniffers",
+   "Amyl And The Sniffers",
    "AMYL AND THE SNIFFERS",
    "Amyl & The Sniffers",
-   "Amyl and The Sniffers",
-   "Amyl And The Sniffers"
+   "Amyl and The Sniffers"
   ],
   "kind": "performer",
   "parents": [],
@@ -24288,7 +24327,8 @@
    "outside-lands-2024:d2:twin-peaks:1610:amyl-and-the-sniffers",
    "primavera-sound-2019:d3:adidas-originals:0000:amyl-and-the-sniffers",
    "primavera-sound-2022:d4:pull-and-bear:1900:amyl-and-the-sniffers",
-   "primavera-sound-2024:d1:santander:2100:amyl-and-the-sniffers"
+   "primavera-sound-2024:d1:santander:2100:amyl-and-the-sniffers",
+   "sziget-2023:d5:freedome:2045:amyl-and-the-sniffers"
   ],
   "firstSeen": "2019-05-31",
   "lastSeen": "2026-10-02",
@@ -25141,6 +25181,21 @@
   ],
   "firstSeen": "2024-05-23",
   "lastSeen": "2024-05-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "and-or-and-dtnb",
+  "name": "AND/OR & dtnb.",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d1:ticketswap-colosseum:1330:and-or-and-dtnb"
+  ],
+  "firstSeen": "2023-08-10",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -26422,6 +26477,7 @@
    "edc-mexico-2018:d2:circuitgrounds:1820:andrew-bayer-b2b-ilan-bluestone",
    "electric-forest-2022:d1:the-observatory:2215:andrew-bayer",
    "escape-halloween-2016:d2:ghouls-graveyard:2000:andrew-bayer",
+   "sunset-on-the-river-2016:d1:eclipse-stage:1800:andrew-bayer",
    "tomorrowland-2018:d1:garden-of-madness:2000:andrew-bayer",
    "tomorrowland-2019:d1:youphoria:1900:andrew-bayer",
    "tomorrowland-2023:d5:crystal-garden:1900:andrew-bayer",
@@ -27785,6 +27841,7 @@
    "awakenings-2026:d2:area-a:2300:anetha",
    "creamfields-2024:d4:teletech:1700:anetha",
    "edc-mexico-2026:d3:bionicjungle:0030:anetha-b2b-odymel",
+   "sziget-2023:d5:ticketswap-colosseum:0100:anetha",
    "sziget-2026:d5:yettel-colosseum:0230:anetha",
    "time-warp-2024:d1:floor-1:0530:vtss-b2b-anetha",
    "time-warp-2026:d1:floor-3:0300:anetha",
@@ -29580,6 +29637,7 @@
    "hard-summer-2019:d2:hard-stage:1550:anna-lunoe",
    "lollapalooza-2014:d2:perry-s:1200:anna-lunoe",
    "outside-lands-2022:d2:twin-peaks:1555:anna-lunoe",
+   "sunset-on-the-river-2016:d2:sunset-stage:1720:anna-lunoe",
    "tomorrowland-2018:d4:arch:1830:anna-lunoe"
   ],
   "firstSeen": "2014-04-13",
@@ -34235,10 +34293,11 @@
    "acl-2022:d4:miller-lite:1700:arlo-parks",
    "coachella-2022:d2:gobi:1650:arlo-parks",
    "coachella-2022:d5:gobi:1650:arlo-parks",
-   "primavera-sound-2023:d3:santander:1900:arlo-parks"
+   "primavera-sound-2023:d3:santander:1900:arlo-parks",
+   "sziget-2023:d4:nagyszinpad:1915:arlo-parks"
   ],
   "firstSeen": "2022-04-16",
-  "lastSeen": "2023-06-03",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -36047,6 +36106,7 @@
   "projects": [],
   "billings": [
    "edc-las-vegas-2016:d1:stage7:2230:aryay",
+   "sunset-on-the-river-2016:d2:eclipse-stage:1600:aryay",
    "ultra-miami-2015:d3:umf-radio:1200:aryay",
    "ultra-miami-2016:d2:umf-radio:1300:aryay"
   ],
@@ -36499,6 +36559,7 @@
    "edc-mexico-2024:d2:stereobloom:2330:ashibah",
    "lollapalooza-brasil-2022:d2:perry-s:1300:ashibah",
    "lollapalooza-brasil-2025:d3:perry-s:1745:ashibah",
+   "sziget-2023:d6:samsung-party-arena:0000:ashibah",
    "tomorrowland-2024:d4:crystal-garden:1500:ashibah",
    "tomorrowland-2025:d4:planaxis:1600:ashibah"
   ],
@@ -37418,6 +37479,21 @@
   ],
   "firstSeen": "2023-01-28",
   "lastSeen": "2023-01-28",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "asymptote",
+  "name": "Asymptote",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:ticketswap-colosseum:1900:asymptote"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -38920,6 +38996,7 @@
    "nocturnal-wonderland-2018:d2:wolves-den:2100:audien",
    "nocturnal-wonderland-2021:d1:wolves-den:2100:audien",
    "sunset-on-the-river-2015:d2:sunset-stage:1800:audien",
+   "sunset-on-the-river-2016:d1:sunset-stage:1820:audien",
    "tomorrowland-2013:d2:mainstage:1315:audien",
    "tomorrowland-2014:d2:ferry-corsten-pr-full-on:1830:audien",
    "tomorrowland-2014:d5:ferry-corsten-pr-full-on:1645:audien",
@@ -42494,7 +42571,8 @@
    "lights-all-night-2024:d1:disco-rodeo:2100:azzecca",
    "lollapalooza-2025:d1:dollapalooza:1400:azzecca",
    "movement-2024:d3:startgate:1530:azzecca",
-   "portola-2023:d2:crane-stage:1400:azzecca"
+   "portola-2023:d2:crane-stage:1400:azzecca",
+   "sziget-2023:d4:samsung-party-arena:2200:azzecca"
   ],
   "firstSeen": "2021-09-04",
   "lastSeen": "2026-12-30",
@@ -43861,15 +43939,18 @@
  },
  {
   "key": "baby-queen",
-  "name": "BABY QUEEN",
-  "aliases": [],
+  "name": "Baby Queen",
+  "aliases": [
+   "BABY QUEEN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "governors-ball-2024:d3:gopuff:1330:baby-queen"
+   "governors-ball-2024:d3:gopuff:1330:baby-queen",
+   "sziget-2023:d4:freedome:1845:baby-queen"
   ],
-  "firstSeen": "2024-06-09",
+  "firstSeen": "2023-08-13",
   "lastSeen": "2024-06-09",
   "photo": null,
   "links": []
@@ -47290,6 +47371,21 @@
   "links": []
  },
  {
+  "key": "barely-alive-and-kompany-and-herobust",
+  "name": "Barely Alive & Kompany & Herobust",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:samsung-party-arena:0100:barely-alive-and-kompany-and-herobust"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "barely-alive-and-phaseone-and-virtual-riot",
   "name": "Barely Alive & PhaseOne & Virtual Riot",
   "aliases": [],
@@ -47903,6 +47999,7 @@
    "edc-las-vegas-2019:d3:neongarden:2030:layton-giordani-b2b-bart-skils",
    "edc-orlando-2019:d2:neongarden:1700:bart-skils",
    "edc-orlando-2025:d1:neongarden:1630:bart-skils",
+   "sziget-2023:d2:samsung-party-arena:0100:bart-skils",
    "tomorrowland-2024:d4:atmosphere:1730:bart-skils"
   ],
   "firstSeen": "2013-06-29",
@@ -48363,10 +48460,11 @@
   "projects": [],
   "billings": [
    "sunset-on-the-river-2014:d2:sunset-stage:1400:basomatik",
-   "sunset-on-the-river-2015:d2:sunset-stage:1430:basomatik"
+   "sunset-on-the-river-2015:d2:sunset-stage:1430:basomatik",
+   "sunset-on-the-river-2016:d2:eclipse-stage:1530:basomatik"
   ],
   "firstSeen": "2014-05-25",
-  "lastSeen": "2015-05-24",
+  "lastSeen": "2016-05-29",
   "photo": null,
   "links": []
  },
@@ -53237,6 +53335,21 @@
   "links": []
  },
  {
+  "key": "ben-bohmer-live",
+  "name": "Ben Böhmer live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:freedome:2245:ben-bohmer-live"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "ben-bomer-live",
   "name": "Ben Bömer live",
   "aliases": [],
@@ -55507,6 +55620,21 @@
   ],
   "firstSeen": "2017-08-11",
   "lastSeen": "2019-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "bernathy-zsiga-live",
+  "name": "Bernathy Zsiga live",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:ticketswap-colosseum:1500:bernathy-zsiga-live"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -58367,10 +58495,11 @@
    "lollapalooza-brasil-2023:d1:budweiser:2115:billie-eilish",
    "lollapalooza-chile-2023:d1:costanera-center-stage:2130:billie-eilish",
    "outside-lands-2018:d1:lands-end:1535:billie-eilish",
-   "summerfest-2019:d10:american-family-insurance-amphitheater:1930:billie-eilish"
+   "summerfest-2019:d10:american-family-insurance-amphitheater:1930:billie-eilish",
+   "sziget-2023:d6:nagyszinpad:2115:billie-eilish"
   ],
   "firstSeen": "2018-06-03",
-  "lastSeen": "2023-08-03",
+  "lastSeen": "2023-08-15",
   "photo": null,
   "links": []
  },
@@ -64437,9 +64566,10 @@
    "hard-summer-2022:d1:harder:2000:blunts-and-blondes",
    "lights-all-night-2021:d2:supernova:1915:blunts-and-blondes",
    "lost-lands-2018:d2:prehistoric-paradox:1450:blunts-and-blondes",
-   "lost-lands-2019:d3:wompy-woods:1830:blunts-and-blondes-b2b-he-h"
+   "lost-lands-2019:d3:wompy-woods:1830:blunts-and-blondes-b2b-he-h",
+   "sunset-on-the-river-2016:d2:eclipse-stage:1400:blunts-and-blondes"
   ],
-  "firstSeen": "2018-09-15",
+  "firstSeen": "2016-05-29",
   "lastSeen": "2022-11-12",
   "photo": null,
   "links": []
@@ -67143,6 +67273,7 @@
    "sonar-2022:d2:sonarpub-by-thunder-bitch:0215:bonobo",
    "summerfest-2023:d5:american-family-insurance-amphitheater:1930:bonobo",
    "sziget-2018:d2:dan-panaitescu-main-stage:1915:bonobo-live",
+   "sziget-2023:d1:freedome:0030:bonobo",
    "tomorrowland-2024:d2:core:2200:bonobo",
    "tomorrowland-2024:d2:core:0000:bonobo-b2b-dixon",
    "tomorrowland-brasil-2024:d1:core:2300:bonobo-dj-set",
@@ -68147,6 +68278,7 @@
    "edc-las-vegas-2018:d3:circuitgrounds:2015:borgeous",
    "edc-orlando-2016:d1:kineticfield:1800:borgeous",
    "electric-forest-2015:d1:ranch-arena:1845:borgeous",
+   "sunset-on-the-river-2016:d1:sunset-stage:1920:borgeous",
    "tomorrowland-2015:d1:v-sessions:2200:borgeous",
    "tomorrowland-brasil-2015:d3:mainstage:1630:borgeous",
    "ultra-miami-2016:d3:ultra-main-stage:1505:borgeous",
@@ -68213,6 +68345,7 @@
    "parookaville-2018:d2:bill-s-factory:2100:borgore",
    "parookaville-2019:d3:time-lab:2200:borgore",
    "sunset-on-the-river-2014:d1:sunshine-stage:2245:borgore",
+   "sunset-on-the-river-2016:d2:eclipse-stage:2230:borgore",
    "sunset-on-the-river-2022:d1:eclipse-stage:2300:borgore",
    "sziget-2018:d4:mastercard-stage-by-a38:0300:borgore",
    "tomorrowland-2014:d1:dim-mak-fight-club:1715:borgore",
@@ -73560,6 +73693,7 @@
    "lost-lands-2018:d3:wompy-woods:2015:bro-safari",
    "nocturnal-wonderland-2013:d1:queen-s-grounds:2000:bro-safari",
    "nocturnal-wonderland-2016:d2:wolves-den:1945:bro-safari",
+   "sunset-on-the-river-2016:d2:eclipse-stage:1900:bro-safari",
    "ultra-miami-2014:d2:worldwide-stage:1800:bro-safari",
    "ultra-miami-2017:d1:worldwide-stage:1800:bro-safari",
    "ultra-miami-2019:d1:worldwide-stage:1730:bro-safari"
@@ -77922,6 +78056,21 @@
   ],
   "firstSeen": "2026-05-23",
   "lastSeen": "2026-05-23",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "byron-yeates",
+  "name": "Byron Yeates",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d5:ticketswap-colosseum:2000:byron-yeates"
+  ],
+  "firstSeen": "2023-08-14",
+  "lastSeen": "2023-08-14",
   "photo": null,
   "links": []
  },
@@ -83330,6 +83479,8 @@
    "iii-points-2024:d2:isotropic:0100:carlita",
    "lightning-in-a-bottle-2022:d5:woogie:1500:carlita",
    "sonar-2026:d3:sonarvillage-by-estrella-damm:2125:carlita",
+   "sziget-2023:d4:samsung-party-arena:0330:diplo-b2b-carlita",
+   "sziget-2023:d4:samsung-party-arena:0400:carlita",
    "sziget-2025:d3:yettel-colosseum:0000:carlita",
    "tomorrowland-2022:d7:core:1700:carlita",
    "tomorrowland-2023:d3:atmosphere:1900:carlita",
@@ -84367,7 +84518,8 @@
    "outside-lands-2021:d3:twin-peaks:1410:caroline-polachek",
    "portola-2022:d1:crane-tent:1700:caroline-polachek",
    "primavera-sound-2022:d3:plenitude-fka-pitchfork:2235:caroline-polachek",
-   "primavera-sound-2023:d3:estrella-damm:2250:caroline-polachek"
+   "primavera-sound-2023:d3:estrella-damm:2250:caroline-polachek",
+   "sziget-2023:d5:nagyszinpad:1730:caroline-polachek"
   ],
   "firstSeen": "2021-09-26",
   "lastSeen": "2027-06-05",
@@ -84587,9 +84739,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d2:nagyszinpad:1730:carson-coma",
    "sziget-2026:d2:main-stage:1730:carson-coma"
   ],
-  "firstSeen": "2026-08-12",
+  "firstSeen": "2023-08-11",
   "lastSeen": "2026-08-12",
   "photo": null,
   "links": []
@@ -85016,6 +85169,7 @@
    "lollapalooza-2014:d1:bmi:1740:cash-cash",
    "lollapalooza-2021:d1:solana-x-perry-s:1800:cash-cash",
    "sunset-on-the-river-2014:d2:sunset-stage:1830:cash-cash",
+   "sunset-on-the-river-2016:d2:sunset-stage:1920:cash-cash",
    "ultra-miami-2015:d2:ultra-worldwide:1300:cash-cash",
    "ultra-miami-2019:d2:ultra-main-stage:1705:cash-cash"
   ],
@@ -88879,6 +89033,7 @@
    "electric-forest-2024:d1:tripolee:1630:chaos-in-the-cbd",
    "movement-2025:d1:waterfront:1820:chaos-in-the-cbd",
    "portola-2023:d2:warehouse:1400:chaos-in-the-cbd",
+   "sziget-2023:d5:ticketswap-colosseum:1800:chaos-in-the-cbd",
    "untold-2017:d4:summerhouse-stage:2200:chaos-in-the-cbd"
   ],
   "firstSeen": "2017-08-06",
@@ -93308,6 +93463,7 @@
    "creamfields-2024:d3:warehouse:1700:chris-avantgarde",
    "edc-las-vegas-2025:d3:quantum-valley:0215:chris-avantgarde",
    "kappa-futurfestival-2025:d3:nova:1630:chris-avantgarde",
+   "sziget-2023:d5:samsung-party-arena:0000:chris-avantgarde",
    "tomorrowland-2024:d3:freedom-by-bud:1730:chris-avantgarde",
    "tomorrowland-2024:d4:atmosphere:1600:chris-avantgarde",
    "tomorrowland-2025:d2:freedom-by-bud:1530:chris-avantgarde",
@@ -93318,7 +93474,7 @@
    "ultra-miami-2025:d2:the-cove:2200:massano-b2b-chris-avantgarde",
    "world-club-dome-2026:d2:outdoor-mainstage:1945:chris-avantgarde"
   ],
-  "firstSeen": "2024-03-18",
+  "firstSeen": "2023-08-14",
   "lastSeen": "2027-03-26",
   "photo": null,
   "links": []
@@ -94581,6 +94737,7 @@
   "projects": [],
   "billings": [
    "sunset-on-the-river-2015:d2:eclipse-stage:1400:christian-alexander",
+   "sunset-on-the-river-2016:d2:sunset-stage:1400:christian-alexander",
    "sunset-on-the-river-2017:d1:sunset-stage:1500:christian-alexander",
    "sunset-on-the-river-2017:d2:sunset-stage:1612:christian-alexander"
   ],
@@ -96440,10 +96597,11 @@
    "lollapalooza-2021:d3:solana-x-perry-s:1515:cid",
    "nocturnal-wonderland-2022:d2:sunken-garden:2200:cid",
    "outside-lands-2024:d1:soma:1855:shiba-san-b2b-cid",
+   "sunset-on-the-river-2016:d1:eclipse-stage:1430:cid",
    "sunset-on-the-river-2022:d3:horizon-stage:1830:cid",
    "tomorrowland-2019:d4:l-orangerie:1400:cid"
   ],
-  "firstSeen": "2016-11-05",
+  "firstSeen": "2016-05-28",
   "lastSeen": "2027-06-24",
   "photo": null,
   "links": []
@@ -97862,6 +98020,7 @@
    "parookaville-2019:d3:power-plant:2230:claptone",
    "parookaville-2023:d2:desert-valley-stage:2300:claptone",
    "sunset-on-the-river-2015:d2:horizon-stage:1925:claptone",
+   "sunset-on-the-river-2016:d2:horizon-stage:2000:claptone",
    "tomorrowland-2017:d3:claptone:2030:claptone",
    "tomorrowland-2018:d3:core:2030:claptone",
    "tomorrowland-2018:d6:core:2200:claptone",
@@ -98351,6 +98510,7 @@
    "shambhala-2012:d2:pagoda:0130:claude-vonstroke",
    "shambhala-2015:d2:pagoda:0200:claude-vonstroke",
    "sonar-2010:d2:sonar-club:0530:claude-vonstroke",
+   "sunset-on-the-river-2016:d1:horizon-stage:2245:claude-vonstroke",
    "tomorrowland-2017:d3:claptone:2230:claude-vonstroke",
    "tomorrowland-2018:d3:core:1900:claude-vonstroke",
    "tomorrowland-2019:d2:core:2130:claude-vonstroke",
@@ -102187,6 +102347,21 @@
   "links": []
  },
  {
+  "key": "coloray",
+  "name": "Coloray",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d4:freedome:0215:coloray"
+  ],
+  "firstSeen": "2023-08-13",
+  "lastSeen": "2023-08-13",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "colored-craig",
   "name": "Colored Craig",
   "aliases": [],
@@ -103294,7 +103469,8 @@
    "outside-lands-2024:d1:twin-peaks:1415:confidence-man",
    "portola-2025:d1:pier-stage:1540:confidence-man",
    "primavera-sound-2018:d3:ray-ban:0255:confidence-man",
-   "primavera-sound-2025:d3:amazon-music:0150:confidence-man"
+   "primavera-sound-2025:d3:amazon-music:0150:confidence-man",
+   "sziget-2023:d5:freedome:2245:confidence-man"
   ],
   "firstSeen": "2018-06-01",
   "lastSeen": "2026-08-01",
@@ -106040,7 +106216,8 @@
    "movement-2026:d3:stargate-stage:1530:courtesy",
    "primavera-sound-2019:d3:desperados-cube:2200:courtesy",
    "primavera-sound-2022:d6:nts-fka-ray-ban-studios:2200:courtesy-live",
-   "sziget-2019:d7:colosseum:2300:courtesy"
+   "sziget-2019:d7:colosseum:2300:courtesy",
+   "sziget-2023:d5:ticketswap-colosseum:0300:courtesy"
   ],
   "firstSeen": "2019-05-31",
   "lastSeen": "2026-05-25",
@@ -107216,9 +107393,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d2:ticketswap-colosseum:1400:crb",
    "sziget-2026:d4:yettel-colosseum:1930:crb"
   ],
-  "firstSeen": "2026-08-14",
+  "firstSeen": "2023-08-11",
   "lastSeen": "2026-08-14",
   "photo": null,
   "links": []
@@ -108850,6 +109028,21 @@
   ],
   "firstSeen": "2017-08-03",
   "lastSeen": "2017-08-03",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "cry-later",
+  "name": "Cry Later",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:ticketswap-colosseum:1200:cry-later"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -120469,9 +120662,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d3:ticketswap-colosseum:1200:dave-wincent",
    "sziget-2025:d5:yettel-colosseum:1730:dave-wincent"
   ],
-  "firstSeen": "2025-08-10",
+  "firstSeen": "2023-08-12",
   "lastSeen": "2025-08-10",
   "photo": null,
   "links": []
@@ -120929,6 +121123,7 @@
    "edc-mexico-2024:d2:kineticfield:0026:david-guetta",
    "medusa-2023:d3:main:0010:david-guetta",
    "parookaville-2018:d1:mainstage:2300:david-guetta",
+   "sziget-2023:d3:nagyszinpad:2115:david-guetta",
    "tomorrowland-2010:d2:mainstage:2030:david-guetta",
    "tomorrowland-2011:d3:mainstage:2030:david-guetta",
    "tomorrowland-2012:d3:mainstage:2030:david-guetta",
@@ -128145,6 +128340,7 @@
    "sziget-2017:d7:colosseum:1200:denes-toth",
    "sziget-2018:d3:colosseum-sponsored-by-telekom:1400:denes-toth",
    "sziget-2019:d6:colosseum:1200:denes-toth",
+   "sziget-2023:d5:samsung-party-arena:2200:denes-toth",
    "untold-2025:d1:daydreaming:1830:denes-toth"
   ],
   "firstSeen": "2017-08-15",
@@ -130004,7 +130200,8 @@
    "coachella-2023:d2:sonora:1535:destroy-boys",
    "coachella-2023:d5:sonora:1535:destroy-boys",
    "lollapalooza-2024:d3:ihg-hotels-and-resorts:1400:destroy-boys",
-   "outside-lands-2025:d1:lands-end:1335:destroy-boys"
+   "outside-lands-2025:d1:lands-end:1335:destroy-boys",
+   "sziget-2023:d1:freedome:1700:destroy-boys"
   ],
   "firstSeen": "2023-04-15",
   "lastSeen": "2025-08-08",
@@ -130930,6 +131127,7 @@
    "electric-love-2022:d1:hard-dance-factory:1700:devin-wild",
    "parookaville-2018:d2:center-shelter:1700:devin-wild",
    "parookaville-2025:d1:cloud-factory:1600:devin-wild",
+   "sziget-2023:d1:samsung-party-arena:0100:devin-wild",
    "tomorrowland-2022:d2:freedom:1500:devin-wild",
    "tomorrowland-2022:d7:youphoria:1630:devin-wild",
    "tomorrowland-2023:d1:youphoria:1530:devin-wild"
@@ -134823,6 +135021,8 @@
    "sonar-2013:d2:sonarclub:0530:diplo",
    "sonar-2018:d2:sonarclub:0355:diplo",
    "summerfest-2021:d7:generac-power-stage:2200:diplo",
+   "sziget-2023:d4:samsung-party-arena:0200:diplo",
+   "sziget-2023:d4:samsung-party-arena:0330:diplo-b2b-carlita",
    "tomorrowland-2014:d1:mad-decent:2330:diplo",
    "tomorrowland-2014:d4:mainstage:1700:diplo",
    "tomorrowland-2014:d4:mad-decent:2330:diplo",
@@ -137162,6 +137362,7 @@
    "sonar-2010:d2:sonar-pub:0300:dixon",
    "sonar-2019:d3:sonarpub-by-thunder-bitch:0430:dixon",
    "sonar-2025:d3:sonarlab-x-printworks:0125:dixon",
+   "sziget-2023:d4:ticketswap-colosseum:0000:dixon",
    "sziget-2025:d4:no-set-time-found:billed:dixon",
    "sziget-2026:d3:yettel-colosseum:2230:dixon",
    "time-warp-2013:d1:floor-3:1000:dixon",
@@ -137701,6 +137902,21 @@
   ],
   "firstSeen": "2012-06-16",
   "lastSeen": "2012-06-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "dj-amstadamn",
+  "name": "DJ Amstadamn",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sunset-on-the-river-2016:d1:sunset-stage:1400:dj-amstadamn"
+  ],
+  "firstSeen": "2016-05-28",
+  "lastSeen": "2016-05-28",
   "photo": null,
   "links": []
  },
@@ -141138,6 +141354,7 @@
    "portola-2025:d2:ship-tent:1330:dj-gigola",
    "sonar-2024:d2:sonarpark:1940:dj-gigola",
    "sonar-2026:d2:sonarclub:0235:dj-gigola",
+   "sziget-2023:d2:ticketswap-colosseum:2230:dj-gigola",
    "sziget-2025:d2:yettel-colosseum:2315:dj-gigola",
    "time-warp-2024:d2:floor-6:0030:dj-gigola",
    "time-warp-2026:d1:floor-2:0000:mau-p-b2b-dj-gigola",
@@ -141145,7 +141362,7 @@
    "tomorrowland-2025:d5:atmosphere:2345:dj-gigola-b2b-job-jobse",
    "tomorrowland-2026:d3:crystal-garden:1930:dj-gigola"
   ],
-  "firstSeen": "2024-04-06",
+  "firstSeen": "2023-08-11",
   "lastSeen": "2027-04-30",
   "photo": null,
   "links": []
@@ -148446,6 +148663,7 @@
    "primavera-sound-2017:d2:ray-ban:0400:dj-tennis",
    "sonar-2019:d3:sonarpub-by-thunder-bitch:0250:dj-tennis",
    "sonar-2024:d2:sonarpub:0330:dj-tennis",
+   "sziget-2023:d4:ticketswap-colosseum:0200:dj-tennis",
    "tomorrowland-2016:d2:cafe-d-anvers:2000:dj-tennis",
    "tomorrowland-2022:d7:core:2100:dj-tennis",
    "tomorrowland-2023:d6:core:2000:dj-tennis",
@@ -158418,10 +158636,11 @@
   "billings": [
    "sziget-2017:d6:a38:0400:dublic",
    "sziget-2018:d2:bacardi-arena:2315:dublic",
-   "sziget-2019:d6:bacardi-arena:2330:dublic"
+   "sziget-2019:d6:bacardi-arena:2330:dublic",
+   "sziget-2023:d3:samsung-party-arena:2300:dublic"
   ],
   "firstSeen": "2017-08-14",
-  "lastSeen": "2019-08-12",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -161033,6 +161252,21 @@
   "links": []
  },
  {
+  "key": "dzsudlo",
+  "name": "Dzsúdló",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d6:nagyszinpad:1600:dzsudlo"
+  ],
+  "firstSeen": "2023-08-15",
+  "lastSeen": "2023-08-15",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "e-40",
   "name": "E-40",
   "aliases": [],
@@ -161817,10 +162051,11 @@
   "billings": [
    "coachella-2019:d3:sonora:1310:easy-life",
    "coachella-2019:d6:sonora:1310:easy-life",
-   "governors-ball-2019:d2:american-eagle-stage:1245:easy-life"
+   "governors-ball-2019:d2:american-eagle-stage:1245:easy-life",
+   "sziget-2023:d2:nagyszinpad:1600:easy-life"
   ],
   "firstSeen": "2019-04-14",
-  "lastSeen": "2019-06-01",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -173885,6 +174120,7 @@
    "awakenings-2025:d1:area-v:1730:estella-boersma",
    "awakenings-2026:d1:area-n-camping-after:0200:estella-boersma",
    "beyond-wonderland-socal-2025:d1:the-looking-glass:1700:estella-boersma",
+   "sziget-2023:d1:ticketswap-colosseum:1900:estella-boersma",
    "sziget-2025:d5:yettel-colosseum:2330:estella-boersma",
    "tomorrowland-2026:d2:atmosphere:1530:estella-boersma"
   ],
@@ -175779,6 +176015,7 @@
    "edc-las-vegas-2012:d1:q-dancestage:0430:evil-activities",
    "medusa-2024:d3:dragon:2000:evil-activities",
    "nocturnal-wonderland-2016:d2:temple-noctem:0100:evil-activities",
+   "sziget-2023:d1:samsung-party-arena:0400:evil-activities",
    "tomorrowland-2014:d3:pussylounge:2230:evil-activities",
    "tomorrowland-2014:d6:pussylounge:2230:evil-activities",
    "tomorrowland-2015:d2:q-dance:2300:evil-activities",
@@ -182556,6 +182793,7 @@
    "nocturnal-wonderland-2010:d1:labyrinth:0030:ferry-corsten",
    "parookaville-2019:d3:cloud-factory:1800:ferry-corsten",
    "parookaville-2022:d3:cloud-factory:1900:ferry-corsten",
+   "sunset-on-the-river-2016:d1:eclipse-stage:2130:ferry-corsten",
    "tomorrowland-2011:d1:tranceaddict:2200:ferry-corsten",
    "tomorrowland-2012:d2:paul-van-dyk-presents-evolution:1600:ferry-corsten",
    "tomorrowland-2013:d2:ferry-corsten-pr-full-on:2215:ferry-corsten",
@@ -186587,9 +186825,9 @@
  },
  {
   "key": "florence-the-machine",
-  "name": "Florence + The Machine",
+  "name": "Florence + the Machine",
   "aliases": [
-   "Florence + the Machine",
+   "Florence + The Machine",
    "FLORENCE + THE MACHINE"
   ],
   "kind": "performer",
@@ -186609,6 +186847,7 @@
    "outside-lands-2018:d2:lands-end:2025:florence-the-machine",
    "summerfest-2011:d7:marcus-amphitheater:1930:florence-the-machine",
    "sziget-2019:d6:main-stage:2130:florence-the-machine",
+   "sziget-2023:d1:nagyszinpad:2115:florence-the-machine",
    "sziget-2026:d3:main-stage:2115:florence-the-machine"
   ],
   "firstSeen": "2011-07-06",
@@ -187706,10 +187945,11 @@
    "lollapalooza-chile-2019:d3:banco-de-chile-stage:1800:foals",
    "outside-lands-2013:d3:lands-end:1450:foals",
    "outside-lands-2016:d1:sutro:1550:foals",
-   "primavera-sound-2014:d3:heineken:0210:foals"
+   "primavera-sound-2014:d3:heineken:0210:foals",
+   "sziget-2023:d1:nagyszinpad:1730:foals"
   ],
   "firstSeen": "2011-04-16",
-  "lastSeen": "2023-08-04",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -190318,8 +190558,9 @@
  },
  {
   "key": "frank-carter-and-the-rattlesnakes",
-  "name": "Frank Carter & The Rattlesnakes",
+  "name": "Frank Carter & the Rattlesnakes",
   "aliases": [
+   "Frank Carter & The Rattlesnakes",
    "FRANK CARTER & THE RATTLESNAKES"
   ],
   "kind": "performer",
@@ -190327,10 +190568,11 @@
   "projects": [],
   "billings": [
    "primavera-sound-2019:d4:adidas-originals:2010:frank-carter-and-the-rattlesnakes",
-   "sziget-2019:d7:main-stage:1500:frank-carter-and-the-rattlesnakes"
+   "sziget-2019:d7:main-stage:1500:frank-carter-and-the-rattlesnakes",
+   "sziget-2023:d4:freedome:2045:frank-carter-and-the-rattlesnakes"
   ],
   "firstSeen": "2019-06-01",
-  "lastSeen": "2019-08-13",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -191168,9 +191410,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "creamfields-2023:d4:shine:1730:frazi-er"
+   "creamfields-2023:d4:shine:1730:frazi-er",
+   "sziget-2023:d6:ticketswap-colosseum:1700:frazi-er"
   ],
-  "firstSeen": "2023-08-27",
+  "firstSeen": "2023-08-15",
   "lastSeen": "2023-08-27",
   "photo": null,
   "links": []
@@ -194507,6 +194750,7 @@
    "lost-lands-2024:d2:the-crater:2000:funtcase-b2b-versa",
    "lost-lands-2025:d2:wompy-woods:1730:funtcase",
    "sunset-on-the-river-2014:d2:sunrise-stage:2030:cookie-monsta-b2b-funtcase",
+   "sunset-on-the-river-2016:d2:eclipse-stage:1800:funtcase",
    "tomorrowland-2023:d1:the-rose-garden:2200:funtcase"
   ],
   "firstSeen": "2011-10-29",
@@ -197069,6 +197313,7 @@
    "lollapalooza-chile-2018:d1:perry-s:2200:galantis",
    "nocturnal-wonderland-2025:d2:mystic-wild:2050:galantis",
    "parookaville-2018:d3:bill-s-factory:2205:galantis",
+   "sunset-on-the-river-2016:d1:sunset-stage:2125:galantis",
    "sziget-2017:d4:dan-panaitescu-main-stage:1930:galantis",
    "tomorrowland-2016:d1:mainstage:1800:galantis",
    "tomorrowland-2018:d2:freedom-stage-by-budweiser:2115:galantis",
@@ -201220,10 +201465,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d4:ticketswap-colosseum:2100:gheist",
    "ultra-miami-2023:d2:the-cove:1500:gheist"
   ],
   "firstSeen": "2023-03-25",
-  "lastSeen": "2023-03-25",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -201883,16 +202129,19 @@
  },
  {
   "key": "giant-rooks",
-  "name": "GIANT ROOKS",
-  "aliases": [],
+  "name": "Giant Rooks",
+  "aliases": [
+   "GIANT ROOKS"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "lollapalooza-2023:d2:tito-s-handmade-vodka:1415:giant-rooks"
+   "lollapalooza-2023:d2:tito-s-handmade-vodka:1415:giant-rooks",
+   "sziget-2023:d5:freedome:1845:giant-rooks"
   ],
   "firstSeen": "2023-08-04",
-  "lastSeen": "2023-08-04",
+  "lastSeen": "2023-08-14",
   "photo": null,
   "links": []
  },
@@ -202972,7 +203221,8 @@
    "lollapalooza-2022:d2:coinbase:1945:girl-in-red",
    "lollapalooza-argentina-2025:d3:escenario-flow:1745:girl-in-red",
    "lollapalooza-brasil-2025:d1:bud:1655:girl-in-red",
-   "lollapalooza-chile-2025:d1:banco-de-chile:1815:girl-in-red"
+   "lollapalooza-chile-2025:d1:banco-de-chile:1815:girl-in-red",
+   "sziget-2023:d6:nagyszinpad:1930:girl-in-red"
   ],
   "firstSeen": "2021-10-02",
   "lastSeen": "2025-03-28",
@@ -207720,7 +207970,8 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d2:area-x:1300:grace-dahl",
-   "awakenings-2026:d2:area-x:1445:grace-dahl"
+   "awakenings-2026:d2:area-x:1445:grace-dahl",
+   "sziget-2023:d2:samsung-party-arena:2200:grace-dahl"
   ],
   "firstSeen": "2022-07-30",
   "lastSeen": "2026-07-11",
@@ -213897,10 +214148,11 @@
   "projects": [],
   "billings": [
    "awakenings-2022:d2:area-a:1630:hadone",
+   "sziget-2023:d3:ticketswap-colosseum:0000:hadone",
    "tomorrowland-2022:d4:cage:1900:hadone"
   ],
   "firstSeen": "2022-07-22",
-  "lastSeen": "2022-07-30",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -214818,10 +215070,11 @@
   "billings": [
    "sziget-2017:d4:dan-panaitescu-main-stage:1600:halott-penz",
    "sziget-2018:d5:dan-panaitescu-main-stage:1600:halott-penz",
-   "sziget-2019:d4:main-stage:1600:halott-penz"
+   "sziget-2019:d4:main-stage:1600:halott-penz",
+   "sziget-2023:d3:nagyszinpad:1600:halott-penz"
   ],
   "firstSeen": "2017-08-12",
-  "lastSeen": "2019-08-10",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -215438,6 +215691,21 @@
   ],
   "firstSeen": "2026-09-06",
   "lastSeen": "2026-09-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "hannah-grae",
+  "name": "Hannah Grae",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d6:freedome:1700:hannah-grae"
+  ],
+  "firstSeen": "2023-08-15",
+  "lastSeen": "2023-08-15",
   "photo": null,
   "links": []
  },
@@ -216517,6 +216785,7 @@
    "parookaville-2025:d3:mainstage:2330:hardwell",
    "parookaville-2026:d3:mainstage:2335:hardwell",
    "sunset-on-the-river-2014:d2:sunset-stage:2230:hardwell",
+   "sunset-on-the-river-2016:d1:sunset-stage:2230:hardwell",
    "tomorrowland-2010:d2:mainstage:1430:hardwell",
    "tomorrowland-2011:d2:versuz:2100:hardwell",
    "tomorrowland-2012:d2:mainstage:1600:hardwell",
@@ -220804,6 +221073,21 @@
   ],
   "firstSeen": "2024-05-30",
   "lastSeen": "2024-05-30",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "herrensauna-xxl",
+  "name": "Herrensauna XXL",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d1:ticketswap-colosseum:0100:herrensauna-xxl"
+  ],
+  "firstSeen": "2023-08-10",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -225201,6 +225485,7 @@
    "sziget-2017:d3:colosseum:0000:hot-x",
    "sziget-2018:d6:colosseum-sponsored-by-telekom:2230:hot-x",
    "sziget-2019:d6:colosseum:2330:hot-x",
+   "sziget-2023:d3:ticketswap-colosseum:2300:hot-x",
    "sziget-2025:d5:yettel-colosseum:2030:hot-x"
   ],
   "firstSeen": "2010-08-13",
@@ -228558,6 +228843,7 @@
    "parookaville-2022:d3:desert-valley-stage:2130:i-hate-models",
    "parookaville-2023:d2:cloud-factory:2100:i-hate-models",
    "parookaville-2025:d2:cloud-factory:2230:i-hate-models",
+   "sziget-2023:d6:ticketswap-colosseum:0200:i-hate-models",
    "sziget-2025:d1:yettel-colosseum:2300:i-hate-models",
    "time-warp-2023:d1:area-5:0500:i-hate-models",
    "time-warp-2024:d1:floor-2:0400:i-hate-models",
@@ -230545,6 +230831,7 @@
    "edc-mexico-2018:d2:circuitgrounds:1820:andrew-bayer-b2b-ilan-bluestone",
    "edc-orlando-2015:d1:neongarden:1715:ilan-bluestone",
    "parookaville-2019:d3:cloud-factory:1700:ilan-bluestone",
+   "sunset-on-the-river-2016:d1:eclipse-stage:1915:ilan-bluestone",
    "tomorrowland-2018:d1:garden-of-madness:0000:ilan-bluestone",
    "tomorrowland-2019:d1:youphoria:2000:ilan-bluestone",
    "tomorrowland-2022:d8:crystal-garden:2000:ilan-bluestone",
@@ -231429,10 +231716,11 @@
    "lollapalooza-chile-2018:d2:itau:2015:imagine-dragons",
    "lollapalooza-india-2023:d1:budx-stage:2030:imagine-dragons",
    "summerfest-2023:d9:american-family-insurance-amphitheater:1900:imagine-dragons",
+   "sziget-2023:d2:nagyszinpad:2115:imagine-dragons",
    "untold-2023:d2:mainstage:2210:imagine-dragons"
   ],
   "firstSeen": "2013-08-02",
-  "lastSeen": "2023-08-04",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -236121,9 +236409,9 @@
  },
  {
   "key": "ivan-and-the-parazol",
-  "name": "Ivan & the Parazol",
+  "name": "Ivan & The Parazol",
   "aliases": [
-   "Ivan & The Parazol",
+   "Ivan & the Parazol",
    "Ivan and the Parazol"
   ],
   "kind": "performer",
@@ -236133,6 +236421,7 @@
    "sziget-2017:d2:europe-stage:2300:ivan-and-the-parazol",
    "sziget-2018:d5:petofi-radio-telekom-volt-festival-stage:1800:ivan-and-the-parazol",
    "sziget-2019:d2:tekelom-volt-stage:0030:ivan-and-the-parazol",
+   "sziget-2023:d4:freedome:1700:ivan-and-the-parazol",
    "sziget-2025:d2:the-buzz:2010:ivan-and-the-parazol",
    "sziget-2026:d2:budapest-park-stage-by-johnnie-walker:1820:ivan-and-the-parazol"
   ],
@@ -237305,6 +237594,7 @@
    "movement-2019:d3:stargate:1830:j-phlip",
    "shambhala-2014:d2:pagoda:2000:j-phlip",
    "shambhala-2015:d2:pagoda:2200:j-phlip",
+   "sunset-on-the-river-2016:d1:horizon-stage:1915:j-phlip",
    "ultra-miami-2011:d2:umf-ibiza-root-society:2030:j-phlip",
    "ultra-miami-2014:d2:bayfront-stage:1600:j-phlip"
   ],
@@ -238144,10 +238434,11 @@
    "hard-summer-2015:d2:hard-stage:2045:jack-u",
    "lollapalooza-brasil-2016:d2:chevrolet:1910:jack-u",
    "lollapalooza-chile-2016:d1:itau-stage:2030:jack-u",
+   "sunset-on-the-river-2016:d2:sunset-stage:2230:jack-u",
    "ultra-miami-2014:d3:main-stage:1720:jack-u"
   ],
   "firstSeen": "2014-03-30",
-  "lastSeen": "2016-04-22",
+  "lastSeen": "2016-05-29",
   "photo": null,
   "links": []
  },
@@ -239714,6 +240005,7 @@
    "lights-all-night-2018:d1:intergalactic:0045:jai-wolf",
    "lollapalooza-2017:d3:pepsi:1830:jai-wolf",
    "nocturnal-wonderland-2018:d1:wolves-den:2310:jai-wolf",
+   "sunset-on-the-river-2016:d2:horizon-stage:1700:jai-wolf",
    "ultra-miami-2017:d1:umf-radio:2200:jai-wolf",
    "ultra-miami-2019:d1:umf-radio:2315:jai-wolf",
    "ultra-miami-2024:d2:live-stage:2220:jai-wolf"
@@ -240682,6 +240974,21 @@
   ],
   "firstSeen": "2019-08-11",
   "lastSeen": "2019-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "james-cole-and-pat-duff",
+  "name": "James Cole & Pat Duff",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d6:samsung-party-arena:2200:james-cole-and-pat-duff"
+  ],
+  "firstSeen": "2023-08-15",
+  "lastSeen": "2023-08-15",
   "photo": null,
   "links": []
  },
@@ -241879,7 +242186,8 @@
    "primavera-sound-2014:d1:bowers-and-wilkins-boiler-room:2100:jamie-xx-special-set",
    "primavera-sound-2017:d3:heineken:0200:jamie-xx",
    "primavera-sound-2022:d2:estrella-damm-fka-seat:0215:jamie-xx",
-   "primavera-sound-2025:d1:revolut:2330:jamie-xx"
+   "primavera-sound-2025:d1:revolut:2330:jamie-xx",
+   "sziget-2023:d2:freedome:0030:jamie-xx"
   ],
   "firstSeen": "2011-05-27",
   "lastSeen": "2025-08-29",
@@ -243694,6 +244002,7 @@
    "groove-cruise-2026:d3:aqua-theatre:0300:jason-ross",
    "groove-cruise-2026:d4:studio-b:2030:jason-ross",
    "nocturnal-wonderland-2021:d2:sunken-garden:2000:jason-ross",
+   "sunset-on-the-river-2016:d1:eclipse-stage:1530:jason-ross",
    "sunset-on-the-river-2022:d3:eclipse-stage:1935:jason-ross",
    "tomorrowland-2018:d1:garden-of-madness:1800:jason-ross",
    "ubbi-dubbi-2023:d1:dubbi-s-stage:1945:jason-ross"
@@ -243980,6 +244289,7 @@
    "parookaville-2019:d2:bill-s-factory:2200:jauz",
    "parookaville-2022:d1:cloud-factory:0000:nghtmre-b2b-jauz",
    "shambhala-2015:d4:fractal-forest:0100:jauz",
+   "sunset-on-the-river-2016:d2:sunset-stage:2020:jauz",
    "tomorrowland-2016:d3:barong-family:2200:jauz",
    "tomorrowland-2017:d1:mainstage:1800:jauz",
    "tomorrowland-2017:d4:netsky-and-friends:2200:jauz",
@@ -245547,9 +245857,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d3:freedome:1700:jazzbois",
    "sziget-2026:d2:the-buzz-delivered-by-dhl:0040:jazzbois"
   ],
-  "firstSeen": "2026-08-12",
+  "firstSeen": "2023-08-12",
   "lastSeen": "2026-08-12",
   "photo": null,
   "links": []
@@ -246437,6 +246748,7 @@
    "movement-2022:d3:movement-stage:2030:jeff-mills",
    "movement-2025:d1:movement:2230:jeff-mills",
    "primavera-sound-2022:d2:dice-fka-lotus-bits:0330:jeff-mills",
+   "sziget-2023:d3:ticketswap-colosseum:0300:jeff-mills",
    "tomorrowland-2010:d1:kozzmozz:2100:jeff-mills",
    "tomorrowland-2012:d2:kozzmozz:2045:jeff-mills",
    "tomorrowland-2013:d3:dave-clarke-presents:2000:jeff-mills",
@@ -250833,10 +251145,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "awakenings-2022:d3:area-y:1430:jks"
+   "awakenings-2022:d3:area-y:1430:jks",
+   "sziget-2023:d2:ticketswap-colosseum:2100:jks"
   ],
   "firstSeen": "2022-07-31",
-  "lastSeen": "2022-07-31",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -253366,7 +253679,8 @@
   "billings": [
    "sunset-on-the-river-2027:sotr-john-anthony",
    "sunset-on-the-river-2014:d2:sunset-stage:1445:john-anthony",
-   "sunset-on-the-river-2015:d1:sunset-stage:1400:john-anthony"
+   "sunset-on-the-river-2015:d1:sunset-stage:1400:john-anthony",
+   "sunset-on-the-river-2016:d2:sunset-stage:1420:john-anthony"
   ],
   "firstSeen": "2014-05-25",
   "lastSeen": "2027-02-20",
@@ -258925,6 +259239,7 @@
    "creamfields-2019:d2:silo:1800:joyhauser",
    "kappa-futurfestival-2022:d2:futur-stage:1700:joyhauser",
    "parookaville-2022:d1:time-lab:2030:joyhauser",
+   "sziget-2023:d2:samsung-party-arena:2330:joyhauser",
    "tomorrowland-2018:d3:youphoria:1230:joyhauser",
    "tomorrowland-2019:d4:atmosphere:1230:joyhauser",
    "tomorrowland-2022:d3:atmosphere:1530:joyhauser",
@@ -260544,10 +260859,11 @@
   "projects": [],
   "billings": [
    "creamfields-2026:d3:teletech-arena:1730:paige-tomlinson-b2b-juicy-romance",
+   "sziget-2023:d2:ticketswap-colosseum:1930:juicy-romance",
    "sziget-2025:d3:the-club-by-don-julio:0130:juicy-romance",
    "ultra-miami-2025:d1:umf-radio:1600:partiboi69-b2b-juicy-romance"
   ],
-  "firstSeen": "2025-03-28",
+  "firstSeen": "2023-08-11",
   "lastSeen": "2026-08-29",
   "photo": null,
   "links": []
@@ -262077,10 +262393,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "sziget-2019:d7:europe-stage:2030:jungle-by-night"
+   "sziget-2019:d7:europe-stage:2030:jungle-by-night",
+   "sziget-2023:d3:freedome:2045:jungle-by-night"
   ],
   "firstSeen": "2019-08-13",
-  "lastSeen": "2019-08-13",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -263524,6 +263841,7 @@
    "shambhala-2024:d2:the-pagoda:2300:justin-martin",
    "shambhala-2025:d2:the-pagoda:0230:justin-martin",
    "shambhala-2026:d1:pagoda:2130:justin-martin",
+   "sunset-on-the-river-2016:d1:horizon-stage:2130:justin-martin",
    "ultra-miami-2011:d2:umf-ibiza-root-society:2130:justin-martin",
    "ultra-miami-2014:d2:bayfront-stage:1700:justin-martin"
   ],
@@ -270866,6 +271184,21 @@
   "links": []
  },
  {
+  "key": "kelly-lee-owens-dj-set",
+  "name": "Kelly Lee Owens DJ set",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:freedome:0200:kelly-lee-owens-dj-set"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "kelly-moran",
   "name": "Kelly Moran",
   "aliases": [],
@@ -272259,6 +272592,7 @@
    "kappa-futurfestival-2025:d1:futur:1500:kettama",
    "portola-2025:d1:warehouse:1630:prospa-b2b-kettama",
    "sonar-2026:d1:sonarvillage-by-estrella-damm:2310:kettama",
+   "sziget-2023:d2:ticketswap-colosseum:0000:kettama-b2b-miley-serious",
    "tomorrowland-2026:d1:crystal-garden:2100:kettama-b2b-michael-bibi"
   ],
   "firstSeen": "2023-05-20",
@@ -272710,6 +273044,21 @@
   ],
   "firstSeen": "2018-07-21",
   "lastSeen": "2024-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "kevin-luke",
+  "name": "Kevin Luke",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d4:ticketswap-colosseum:1330:kevin-luke"
+  ],
+  "firstSeen": "2023-08-13",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -274852,9 +275201,10 @@
    "hard-summer-2025:d2:pink-stage:1615:kilimanjaro-b2b-mele",
    "lightning-in-a-bottle-2025:d4:woogie:1600:kilimanjaro",
    "lightning-in-a-bottle-2025:d4:crossroads:0000:kilimanjaro",
-   "portola-2025:d1:ship-tent:1440:jazzy-b2b-kilimanjaro"
+   "portola-2025:d1:ship-tent:1440:jazzy-b2b-kilimanjaro",
+   "sziget-2023:d4:samsung-party-arena:0000:kilimanjaro"
   ],
-  "firstSeen": "2025-05-18",
+  "firstSeen": "2023-08-13",
   "lastSeen": "2025-09-20",
   "photo": null,
   "links": []
@@ -277292,10 +277642,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d3:ticketswap-colosseum:1330:kitti-kay",
    "sziget-2025:d4:the-club-by-don-julio:0400:kitti-kay",
    "sziget-2026:d1:bolt-night-stage:2200:kitti-kay-b2b-technokool"
   ],
-  "firstSeen": "2025-08-09",
+  "firstSeen": "2023-08-12",
   "lastSeen": "2026-08-11",
   "photo": null,
   "links": []
@@ -279302,6 +279653,7 @@
    "movement-2022:d3:underground-stage:2030:kobosil",
    "parookaville-2022:d3:desert-valley-stage:2000:kobosil",
    "parookaville-2023:d2:cloud-factory:0230:kobosil",
+   "sziget-2023:d6:ticketswap-colosseum:2300:kobosil",
    "time-warp-2023:d1:main:2200:kobosil",
    "time-warp-2024:d1:floor-2:0700:kobosil",
    "time-warp-2026:d1:floor-1:0900:kobosil",
@@ -282696,9 +283048,10 @@
   "projects": [],
   "billings": [
    "sziget-2027:sz27-krubi",
+   "sziget-2023:d6:freedome:1845:krubi",
    "sziget-2025:d3:revolut-stage:2245:krubi"
   ],
-  "firstSeen": "2025-08-08",
+  "firstSeen": "2023-08-15",
   "lastSeen": "2027-08-13",
   "photo": null,
   "links": []
@@ -288645,6 +288998,7 @@
    "lollapalooza-2019:d4:american-eagle:untimed:lane-8",
    "nocturnal-wonderland-2016:d2:sunken-garden:2330:lane-8",
    "portola-2022:d2:warehouse:2140:lane-8",
+   "sunset-on-the-river-2016:d2:horizon-stage:1900:lane-8",
    "tomorrowland-2018:d4:tulip:2200:lane-8"
   ],
   "firstSeen": "2015-04-10",
@@ -290651,9 +291005,10 @@
   "projects": [],
   "billings": [
    "bass-coast-2026:d1:the-cabin:0030:lauren-flax",
-   "movement-2023:d3:waterfront:1700:lauren-flax"
+   "movement-2023:d3:waterfront:1700:lauren-flax",
+   "sunset-on-the-river-2016:d1:horizon-stage:1500:lauren-flax"
   ],
-  "firstSeen": "2023-05-29",
+  "firstSeen": "2016-05-28",
   "lastSeen": "2026-07-10",
   "photo": null,
   "links": []
@@ -291780,6 +292135,21 @@
   "links": []
  },
  {
+  "key": "lazza",
+  "name": "Lazza",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d5:nagyszinpad:1600:lazza"
+  ],
+  "firstSeen": "2023-08-14",
+  "lastSeen": "2023-08-14",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "lb-aka-labat",
   "name": "LB aka Labat",
   "aliases": [
@@ -292747,10 +293117,11 @@
   "projects": [],
   "billings": [
    "dreamstate-socal-2026:dssc-lee-ann-roberts",
+   "sziget-2023:d6:ticketswap-colosseum:1830:lee-ann-roberts",
    "time-warp-2024:d1:floor-2:2330:lee-ann-roberts",
    "tomorrowland-2025:d2:cage:1830:lee-ann-roberts"
   ],
-  "firstSeen": "2024-04-05",
+  "firstSeen": "2023-08-15",
   "lastSeen": "2026-11-20",
   "photo": null,
   "links": []
@@ -295127,6 +295498,21 @@
   ],
   "firstSeen": "2026-07-17",
   "lastSeen": "2026-07-17",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lerm-and-souveq",
+  "name": "Lerm & SouveQ",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d4:ticketswap-colosseum:1200:lerm-and-souveq"
+  ],
+  "firstSeen": "2023-08-13",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -299805,6 +300191,21 @@
   "links": []
  },
  {
+  "key": "liquid-todd",
+  "name": "Liquid Todd",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sunset-on-the-river-2016:d2:sunset-stage:1520:liquid-todd"
+  ],
+  "firstSeen": "2016-05-29",
+  "lastSeen": "2016-05-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "liquideep",
   "name": "Liquideep",
   "aliases": [],
@@ -302652,7 +303053,8 @@
    "edc-mexico-2020:d2:neon-garden:1400:lokier",
    "edc-mexico-2022:d3:neongarden:1600:lokier",
    "edc-mexico-2024:d2:neongarden:1500:lokier",
-   "edc-mexico-2026:d2:circuitgrounds-hosted-by-dos-equis:1700:lokier"
+   "edc-mexico-2026:d2:circuitgrounds-hosted-by-dos-equis:1700:lokier",
+   "sziget-2023:d6:ticketswap-colosseum:2000:lokier"
   ],
   "firstSeen": "2020-02-29",
   "lastSeen": "2026-02-21",
@@ -303869,7 +304271,8 @@
    "lollapalooza-chile-2026:d2:banco-de-chile-stage:2100:lorde",
    "outside-lands-2017:d3:lands-end:1740:lorde",
    "primavera-sound-2018:d4:seat:2225:lorde",
-   "primavera-sound-2022:d5:pull-and-bear:2130:lorde"
+   "primavera-sound-2022:d5:pull-and-bear:2130:lorde",
+   "sziget-2023:d5:nagyszinpad:1915:lorde"
   ],
   "firstSeen": "2014-03-30",
   "lastSeen": "2026-10-03",
@@ -304437,10 +304840,11 @@
   "projects": [],
   "billings": [
    "coachella-2023:d3:sonora:1355:los-bitchos",
-   "coachella-2023:d6:sonora:1355:los-bitchos"
+   "coachella-2023:d6:sonora:1355:los-bitchos",
+   "sziget-2023:d1:freedome:1845:los-bitchos"
   ],
   "firstSeen": "2023-04-16",
-  "lastSeen": "2023-04-23",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -305717,11 +306121,12 @@
    "edc-orlando-2019:d3:kineticfield:1519:lost-kings",
    "lollapalooza-2021:d3:solana-x-perry-s:1800:lost-kings",
    "summerfest-2023:d1:miller-lite-oasis-stage:2030:lost-kings",
+   "sunset-on-the-river-2016:d1:sunset-stage:1520:lost-kings",
    "ultra-europe-2019:d2:ultra-main-stage:2105:lost-kings",
    "ultra-miami-2018:d2:ultra-worldwide:2000:lost-kings",
    "ultra-miami-2019:d3:ultra-main-stage:1710:lost-kings"
   ],
-  "firstSeen": "2017-08-25",
+  "firstSeen": "2016-05-28",
   "lastSeen": "2027-02-21",
   "photo": null,
   "links": []
@@ -306429,6 +306834,7 @@
    "lollapalooza-chile-2018:d3:perry-s:1645:louis-the-child",
    "outside-lands-2017:d3:twin-peaks:1705:louis-the-child",
    "shambhala-2026:d1:pagoda:2315:louis-the-child",
+   "sunset-on-the-river-2016:d2:horizon-stage:1600:louis-the-child",
    "sunset-on-the-river-2017:d2:sunset-stage:1912:louis-the-child",
    "tomorrowland-2019:d1:lotus:2000:louis-the-child",
    "ultra-miami-2016:d2:umf-radio:1400:louis-the-child",
@@ -307584,6 +307990,7 @@
   "billings": [
    "primavera-sound-2019:d4:pitchfork:2105:loyle-carner",
    "primavera-sound-2023:d1:cupra:0055:loyle-carner",
+   "sziget-2023:d2:freedome:2030:loyle-carner",
    "sziget-2026:d3:main-stage:1730:loyle-carner"
   ],
   "firstSeen": "2019-06-01",
@@ -308907,6 +309314,21 @@
   ],
   "firstSeen": "2010-03-26",
   "lastSeen": "2027-02-20",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "lucie-antunes",
+  "name": "Lucie Antunes",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:freedome:1845:lucie-antunes"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -313166,6 +313588,7 @@
    "lollapalooza-2012:d1:sony:1930:m83",
    "lollapalooza-2016:d2:samsung:1800:m83",
    "primavera-sound-2012:d2:escenario-mini:0115:m83",
+   "sziget-2023:d4:freedome:0030:m83",
    "ultra-miami-2012:d2:live-stage:2000:m83"
   ],
   "firstSeen": "2012-03-24",
@@ -313999,10 +314422,11 @@
    "lollapalooza-argentina-2019:d2:alternative:2215:macklemore",
    "lollapalooza-brasil-2019:d1:adidas:2100:macklemore",
    "lollapalooza-chile-2019:d3:acer-stage:2215:macklemore",
-   "sziget-2019:d4:main-stage:1945:macklemore"
+   "sziget-2019:d4:main-stage:1945:macklemore",
+   "sziget-2023:d5:nagyszinpad:2115:macklemore"
   ],
   "firstSeen": "2019-03-30",
-  "lastSeen": "2019-08-10",
+  "lastSeen": "2023-08-14",
   "photo": null,
   "links": []
  },
@@ -314039,6 +314463,7 @@
    "edc-las-vegas-2022:d1:basspod:2130:macky-gee",
    "escape-halloween-2023:d2:wicked-woods:0045:macky-gee",
    "lost-lands-2023:d3:raptor-alley:0200:macky-gee",
+   "sziget-2023:d3:samsung-party-arena:0200:macky-gee",
    "tomorrowland-2022:d7:rose-garden:2200:macky-gee",
    "tomorrowland-2023:d1:the-rose-garden:2300:macky-gee",
    "tomorrowland-2024:d4:the-rose-garden:2200:macky-gee",
@@ -318438,6 +318863,7 @@
    "primavera-sound-2018:d2:desperados-club:2330:mall-grab",
    "primavera-sound-2022:d4:dice-fka-lotus-bits:0400:mall-grab",
    "sonar-2019:d2:sonarclub:0225:mall-grab",
+   "sziget-2023:d2:ticketswap-colosseum:0400:mall-grab",
    "time-warp-2026:d1:floor-3:0000:mall-grab",
    "tomorrowland-2026:d4:core:2200:mall-grab",
    "untold-2017:d1:summerhouse-stage:0100:mall-grab"
@@ -321789,6 +322215,7 @@
   "billings": [
    "sziget-2017:d3:colosseum:0130:marco-bailey",
    "sziget-2019:d6:colosseum:0100:marco-bailey",
+   "sziget-2023:d3:ticketswap-colosseum:2130:marco-bailey",
    "tomorrowland-2011:d1:carl-cox-and-friends:1700:marco-bailey",
    "tomorrowland-2013:d1:carl-cox-and-friends:1830:marco-bailey",
    "tomorrowland-2014:d1:carl-cox-and-friends:1830:marco-bailey",
@@ -321800,7 +322227,7 @@
    "ultra-miami-2019:d1:arrival:1830:marco-bailey"
   ],
   "firstSeen": "2011-07-22",
-  "lastSeen": "2019-08-12",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -323776,10 +324203,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d4:ticketswap-colosseum:1930:marino-canal",
    "tomorrowland-2022:d4:core:1700:marino-canal"
   ],
   "firstSeen": "2022-07-22",
-  "lastSeen": "2022-07-22",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -325671,7 +326099,8 @@
   "key": "marron",
   "name": "Marron",
   "aliases": [
-   "MARRØN"
+   "MARRØN",
+   "Marrøn"
   ],
   "kind": "performer",
   "parents": [],
@@ -325681,6 +326110,7 @@
    "awakenings-2022:d1:area-x:1600:marr-n",
    "awakenings-2025:d3:area-x:1815:marron",
    "awakenings-2026:d1:area-x:1930:marr-n",
+   "sziget-2023:d1:ticketswap-colosseum:2030:marr-n",
    "time-warp-2026:d1:floor-4:0500:ben-klock-b2b-marr-n"
   ],
   "firstSeen": "2022-07-29",
@@ -325871,6 +326301,7 @@
    "lollapalooza-brasil-2017:d1:perry-s:2000:marshmello",
    "lollapalooza-chile-2017:d1:perry-s-stage-by-vtr:2030:marshmello",
    "shambhala-2016:d4:pagoda:0100:marshmello",
+   "sunset-on-the-river-2016:d2:sunset-stage:1820:marshmello",
    "tomorrowland-2016:d1:hush-hush:2100:marshmello",
    "tomorrowland-2017:d1:mainstage:2000:marshmello",
    "tomorrowland-2022:d3:mainstage:2150:marshmello",
@@ -327973,6 +328404,7 @@
    "edc-mexico-2026:d1:stereobloom-hosted-by-interstellar:2215:massano",
    "kappa-futurfestival-2025:d2:voyager:1600:massano",
    "kappa-futurfestival-2026:d1:nova:1930:massano",
+   "sziget-2023:d4:ticketswap-colosseum:2230:massano",
    "sziget-2025:d2:bolt-party-arena:0145:massano",
    "tomorrowland-2023:d6:crystal-garden:1600:massano",
    "tomorrowland-2024:d5:crystal-garden:1900:massano",
@@ -328720,6 +329152,7 @@
    "sziget-2017:d6:colosseum:1830:mateo-and-spirit",
    "sziget-2018:d4:colosseum-sponsored-by-telekom:1930:mateo-and-spirit",
    "sziget-2019:d1:colosseum:1730:mateo-and-spirit",
+   "sziget-2023:d5:samsung-party-arena:0330:mateo-and-spirit",
    "sziget-2025:d2:bolt-party-arena:2200:mateo-and-spirit"
   ],
   "firstSeen": "2017-08-14",
@@ -329215,6 +329648,7 @@
    "hard-summer-2015:d1:harder-stage:1430:matoma",
    "lollapalooza-2019:d2:perry-s:untimed:matoma",
    "summerfest-2019:d7:harley-davidson-roadhouse:2200:matoma",
+   "sunset-on-the-river-2016:d1:sunset-stage:1620:matoma",
    "tomorrowland-2016:d3:bakermat-and-friends:1930:matoma",
    "tomorrowland-2018:d2:youphoria:1800:matoma",
    "ultra-miami-2015:d2:umf-radio:1200:matoma",
@@ -332298,6 +332732,7 @@
    "lightning-in-a-bottle-2024:d5:woogie:2210:maz",
    "lollapalooza-brasil-2019:d1:perry-s:1200:maz",
    "sonar-2026:d2:sonarvillage-by-estrella-damm:1835:maz",
+   "sziget-2023:d6:samsung-party-arena:2300:maz",
    "tomorrowland-2024:d4:mainstage:1200:daybreak-session-antdot-b2b-maz",
    "tomorrowland-brasil-2023:d2:core:1830:antdot-b2b-maz",
    "tomorrowland-brasil-2024:d3:core:1800:antdot-b2b-maz",
@@ -337586,6 +338021,7 @@
   "billings": [
    "sziget-2017:d6:colosseum:1600:metha",
    "sziget-2018:d6:colosseum-sponsored-by-telekom:1730:metha",
+   "sziget-2023:d5:samsung-party-arena:2300:metha",
    "sziget-2025:d4:bolt-party-arena:2300:metha",
    "sziget-2026:d2:bolt-night-stage:2200:metha"
   ],
@@ -341244,6 +341680,7 @@
    "shambhala-2015:d3:pagoda:0400:mija",
    "shambhala-2016:d4:pagoda:2200:mija",
    "sunset-on-the-river-2015:d1:horizon-stage:1530:mija",
+   "sunset-on-the-river-2016:d1:horizon-stage:2015:mija",
    "ultra-miami-2016:d2:umf-radio:1700:mija",
    "ultra-miami-2022:d2:worldwide-stage:1400:mija-b2b-gg-magree"
   ],
@@ -343188,6 +343625,21 @@
   "links": []
  },
  {
+  "key": "miley-serious",
+  "name": "Miley Serious",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:ticketswap-colosseum:0000:kettama-b2b-miley-serious"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "milian",
   "name": "Milian",
   "aliases": [],
@@ -343966,9 +344418,10 @@
    "acl-2023:d6:miller-lite:1330:mimi-webb",
    "governors-ball-2024:d1:ihg-hotels-and-resorts:1440:mimi-webb",
    "lollapalooza-2024:d4:bud-light:1445:mimi-webb",
-   "outside-lands-2024:d2:panhandle:1525:mimi-webb"
+   "outside-lands-2024:d2:panhandle:1525:mimi-webb",
+   "sziget-2023:d3:nagyszinpad:1745:mimi-webb"
   ],
-  "firstSeen": "2023-10-08",
+  "firstSeen": "2023-08-12",
   "lastSeen": "2024-08-10",
   "photo": null,
   "links": []
@@ -347681,6 +348134,7 @@
    "portola-2024:d2:warehouse:1900:mochakk",
    "sonar-2023:d3:sonarclub:0000:mochakk",
    "sonar-2025:d1:sonarvillage-by-estrella-damm:2200:mochakk",
+   "sziget-2023:d6:samsung-party-arena:0100:mochakk",
    "time-warp-2024:d2:floor-3:0400:mochakk",
    "tomorrowland-brasil-2024:d3:core:2000:mochakk"
   ],
@@ -347905,10 +348359,11 @@
    "primavera-sound-2016:d4:heineken:0140:moderat",
    "sonar-2014:d2:sonarlab:0000:moderat",
    "sonar-2017:d3:sonarclub:0100:moderat",
-   "sonar-2022:d2:sonarclub:0000:moderat"
+   "sonar-2022:d2:sonarclub:0000:moderat",
+   "sziget-2023:d3:freedome:0030:moderat"
   ],
   "firstSeen": "2010-05-27",
-  "lastSeen": "2022-09-24",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -353480,6 +353935,21 @@
   "links": []
  },
  {
+  "key": "moving-castle-dirty-chocolate-robokid-yung-wall-street",
+  "name": "Moving Castle (Dirty Chocolate, Robokid, Yung Wall Street)",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sunset-on-the-river-2016:d2:horizon-stage:1400:moving-castle-dirty-chocolate-robokid-yung-wall-street"
+  ],
+  "firstSeen": "2016-05-29",
+  "lastSeen": "2016-05-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "moving-units",
   "name": "Moving Units",
   "aliases": [],
@@ -356027,6 +356497,21 @@
   "links": []
  },
  {
+  "key": "mulya-and-sobek",
+  "name": "Mulya & Sobek",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d4:ticketswap-colosseum:1630:mulya-and-sobek"
+  ],
+  "firstSeen": "2023-08-13",
+  "lastSeen": "2023-08-13",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "mumbai-science",
   "name": "Mumbai Science",
   "aliases": [],
@@ -356097,7 +356582,8 @@
    "lollapalooza-brasil-2016:d1:chevrolet:1955:mumford-and-sons",
    "lollapalooza-chile-2016:d2:itau-stage:2045:mumford-and-sons",
    "outside-lands-2015:d1:lands-end:1955:mumford-and-sons",
-   "sziget-2018:d4:dan-panaitescu-main-stage:2130:mumford-and-sons"
+   "sziget-2018:d4:dan-panaitescu-main-stage:2130:mumford-and-sons",
+   "sziget-2023:d4:nagyszinpad:2115:mumford-and-sons"
   ],
   "firstSeen": "2010-08-08",
   "lastSeen": "2023-10-15",
@@ -356471,6 +356957,7 @@
    "defqon1-2025:d2:pink:2000:murdock",
    "edc-las-vegas-2019:d2:basspod:2200:matrix-and-futurebound-b2b-cyantific-b2b-murdock",
    "lost-lands-2025:d3:subsidia:0200:murdock",
+   "sziget-2023:d3:samsung-party-arena:0300:murdock",
    "tomorrowland-2013:d2:desperados:1900:murdock",
    "tomorrowland-2014:d3:daily-dubstep:2000:murdock",
    "tomorrowland-2014:d6:desperados:2200:murdock",
@@ -360302,6 +360789,21 @@
   "links": []
  },
  {
+  "key": "nakrasia",
+  "name": "Nakrasia",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d1:ticketswap-colosseum:1500:nakrasia"
+  ],
+  "firstSeen": "2023-08-10",
+  "lastSeen": "2023-08-10",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nala",
   "name": "Nala",
   "aliases": [
@@ -362064,9 +362566,10 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sunset-on-the-river-2016:d1:horizon-stage:1400:nate-verde",
    "sunset-on-the-river-2017:d1:horizon-stage:1500:nate-verde"
   ],
-  "firstSeen": "2017-05-27",
+  "firstSeen": "2016-05-28",
   "lastSeen": "2017-05-27",
   "photo": null,
   "links": []
@@ -366399,6 +366902,7 @@
    "nocturnal-wonderland-2021:d1:wolves-den:2200:nghtmre",
    "parookaville-2018:d2:bill-s-factory:2000:nghtmre",
    "parookaville-2022:d1:cloud-factory:0000:nghtmre-b2b-jauz",
+   "sunset-on-the-river-2016:d1:sunset-stage:1720:nghtmre",
    "tomorrowland-2018:d3:arch:2000:nghtmre",
    "tomorrowland-2022:d3:youphoria:2130:nghtmre",
    "tomorrowland-2022:d5:crystal-garden:2250:jauz-b2b-nghtmre",
@@ -366604,16 +367108,19 @@
  },
  {
   "key": "niall-horan",
-  "name": "NIALL HORAN",
-  "aliases": [],
+  "name": "Niall Horan",
+  "aliases": [
+   "NIALL HORAN"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
    "acl-2023:d3:american-express:1615:niall-horan",
-   "acl-2023:d6:american-express:1615:niall-horan"
+   "acl-2023:d6:american-express:1615:niall-horan",
+   "sziget-2023:d3:nagyszinpad:1930:niall-horan"
   ],
-  "firstSeen": "2023-10-08",
+  "firstSeen": "2023-08-12",
   "lastSeen": "2023-10-15",
   "photo": null,
   "links": []
@@ -374617,6 +375124,21 @@
   "links": []
  },
  {
+  "key": "nosphere-and-b-andre",
+  "name": "Nosphere & B’Andre",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:samsung-party-arena:0400:nosphere-and-b-andre"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "nostalghia",
   "name": "Nostalghia",
   "aliases": [],
@@ -374934,7 +375456,8 @@
    "lollapalooza-chile-2024:d3:alternative:1815:nothing-but-thieves",
    "lollapalooza-india-2025:d2:corona-sunsets-stage:1810:nothing-but-thieves",
    "sziget-2017:d7:a38:1830:nothing-but-thieves",
-   "sziget-2018:d7:mastercard-stage-by-a38:1830:nothing-but-thieves"
+   "sziget-2018:d7:mastercard-stage-by-a38:1830:nothing-but-thieves",
+   "sziget-2023:d4:freedome:2245:nothing-but-thieves"
   ],
   "firstSeen": "2016-07-30",
   "lastSeen": "2027-08-10",
@@ -390312,6 +390835,7 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d1:freedome:0145:parra-for-cuva",
    "tomorrowland-2015:d1:leaf-by-mastercard:1730:parra-for-cuva",
    "tomorrowland-2015:d2:leaf-by-mastercard:1730:parra-for-cuva",
    "tomorrowland-2015:d3:leaf-by-mastercard:1730:parra-for-cuva",
@@ -390423,6 +390947,7 @@
    "movement-2022:d1:waterfront-stage:1900:partiboi69",
    "movement-2024:d1:waterfront:2015:partiboi69-live",
    "sonar-2022:d1:sonarpark-by-dice:2035:partiboi69",
+   "sziget-2023:d2:ticketswap-colosseum:0200:partiboi69",
    "sziget-2025:d2:yettel-colosseum:2030:partiboi69",
    "tomorrowland-2024:d4:core:2330:partiboi69",
    "ultra-miami-2025:d1:umf-radio:1600:partiboi69-b2b-juicy-romance"
@@ -390530,6 +391055,7 @@
    "lollapalooza-2016:d2:perry-s:1330:party-favor",
    "lollapalooza-2019:d2:perry-s:untimed:party-favor",
    "shambhala-2024:d3:the-village:0200:party-favor",
+   "sunset-on-the-river-2016:d2:eclipse-stage:1700:party-favor",
    "ultra-miami-2015:d2:umf-radio:1900:party-favor",
    "ultra-miami-2016:d1:worldwide-stage:1820:party-favor",
    "ultra-miami-2017:d1:umf-radio:2000:party-favor",
@@ -391941,6 +392467,7 @@
    "kappa-futurfestival-2025:d3:solar:2100:patrick-mason",
    "movement-2024:d3:underground:2000:patrick-mason",
    "parookaville-2026:d1:desert-valley-stage-bu-cupra:2300:patrick-mason",
+   "sziget-2023:d1:ticketswap-colosseum:2330:patrick-mason",
    "sziget-2026:d5:yettel-colosseum:0100:patrick-mason",
    "time-warp-2024:d2:floor-6:0400:patrick-mason",
    "tomorrowland-2023:d1:cage:1600:patrick-mason",
@@ -393380,6 +393907,7 @@
    "movement-2015:d1:underground-stage:1700:paula-temple",
    "movement-2022:d2:underground-stage:2100:paula-temple",
    "sziget-2018:d6:colosseum-sponsored-by-telekom:0000:paula-temple-b2b-rebekah",
+   "sziget-2023:d3:ticketswap-colosseum:0430:paula-temple",
    "time-warp-2018:d1:stage-1:2030:paula-temple",
    "time-warp-2023:d1:area-5:0330:paula-temple",
    "time-warp-2024:d1:floor-2:0100:paula-temple",
@@ -400051,6 +400579,7 @@
    "decadence-colorado-2013:d2:global-dance-arena:2200:pierce-fulton",
    "edc-las-vegas-2016:d2:stage7:0230:pierce-fulton",
    "edc-orlando-2012:d1:kineticfield:1530:pierce-fulton",
+   "sunset-on-the-river-2016:d1:eclipse-stage:1645:pierce-fulton",
    "tomorrowland-2014:d2:lotto:1700:pierce-fulton",
    "tomorrowland-2015:d2:mazda-journey-island:1900:pierce-fulton",
    "ultra-miami-2012:d1:umf-radio-stage:1600:pierce-fulton"
@@ -403283,6 +403812,21 @@
   "links": []
  },
  {
+  "key": "pola",
+  "name": "Pola",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d5:ticketswap-colosseum:1500:pola"
+  ],
+  "firstSeen": "2023-08-14",
+  "lastSeen": "2023-08-14",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "pola-and-bryson",
   "name": "Pola & Bryson",
   "aliases": [],
@@ -403430,10 +403974,11 @@
   "billings": [
    "sziget-2017:d4:colosseum:2200:poli",
    "sziget-2018:d5:colosseum-sponsored-by-telekom:2200:poli",
-   "sziget-2019:d3:colosseum:2100:poli"
+   "sziget-2019:d3:colosseum:2100:poli",
+   "sziget-2023:d5:ticketswap-colosseum:1630:poli"
   ],
   "firstSeen": "2017-08-12",
-  "lastSeen": "2019-08-09",
+  "lastSeen": "2023-08-14",
   "photo": null,
   "links": []
  },
@@ -411652,6 +412197,7 @@
    "sziget-2017:d5:colosseum:1200:raasa",
    "sziget-2018:d2:colosseum-sponsored-by-telekom:1200:raasa",
    "sziget-2019:d5:colosseum:1530:raasa",
+   "sziget-2023:d4:ticketswap-colosseum:1500:raasa",
    "sziget-2025:d4:yettel-colosseum:1700:raasa",
    "sziget-2026:d5:arzenal-x-turbina-der-klub:2000:raasa"
   ],
@@ -414395,6 +414941,7 @@
    "parookaville-2022:d2:bill-s-factory:0100:ran-d",
    "parookaville-2025:d2:bill-s-factory:0200:ran-d",
    "parookaville-2026:d1:cloud-factory:1945:ran-d",
+   "sziget-2023:d1:samsung-party-arena:0200:ran-d",
    "tomorrowland-2011:d2:q-dance:2030:ran-d",
    "tomorrowland-2012:d2:q-dance:2230:ran-d",
    "tomorrowland-2014:d5:q-dance:2230:endymion-b2b-ran-d",
@@ -415598,10 +416145,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "sziget-2018:d4:colosseum-sponsored-by-telekom:1200:raul-young"
+   "sziget-2018:d4:colosseum-sponsored-by-telekom:1200:raul-young",
+   "sziget-2023:d3:ticketswap-colosseum:1600:shabaam-b2b-raul-young-b2b-aladarus"
   ],
   "firstSeen": "2018-08-11",
-  "lastSeen": "2018-08-11",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -417536,6 +418084,7 @@
    "escape-halloween-2024:d1:feeding-grounds:1900:rebekah",
    "movement-2017:d3:underground-stage:1830:rebekah-hybrid-set",
    "sziget-2018:d6:colosseum-sponsored-by-telekom:0000:paula-temple-b2b-rebekah",
+   "sziget-2023:d6:ticketswap-colosseum:2130:rebekah",
    "tomorrowland-2012:d3:coincidence:2100:rebekah",
    "tomorrowland-2013:d3:coincidence:2230:rebekah",
    "tomorrowland-2014:d2:kozzmozz:1500:rebekah",
@@ -419661,8 +420210,8 @@
   "key": "reinier-zonneveld-live",
   "name": "Reinier Zonneveld LIVE",
   "aliases": [
-   "Reinier Zonneveld live",
    "Reinier Zonneveld Live",
+   "Reinier Zonneveld live",
    "REINIER ZONNEVELD LIVE"
   ],
   "kind": "performer",
@@ -419672,6 +420221,7 @@
    "edc-las-vegas-2023:d3:neon-garden:0230:reinier-zonneveld-live",
    "sonar-2022:d3:sonarclub:0440:reinier-zonneveld-live",
    "sonar-2024:d3:sonarclub:0405:reinier-zonneveld-live",
+   "sziget-2023:d2:samsung-party-arena:0415:reinier-zonneveld-live",
    "tomorrowland-2022:d1:mainstage:1840:reinier-zonneveld-live",
    "tomorrowland-2022:d6:freedom:2230:reinier-zonneveld-live",
    "tomorrowland-2022:d9:atmosphere:2200:reinier-zonneveld-live",
@@ -422271,6 +422821,7 @@
    "nocturnal-wonderland-2022:d2:wolves-den:2245:rezz",
    "shambhala-2016:d3:pagoda:0230:rezz",
    "shambhala-2025:d4:the-pagoda:2330:rezz",
+   "sunset-on-the-river-2016:d1:horizon-stage:1700:rezz",
    "tomorrowland-2016:d1:mau5trap:1400:rezz",
    "tomorrowland-2018:d1:rose-garden:2100:rezz",
    "ubbi-dubbi-2023:d2:ubbi-s-stage:2245:rezz",
@@ -422280,7 +422831,7 @@
    "ultra-miami-2019:d3:worldwide-stage:2330:rezz",
    "ultra-miami-2023:d1:live-stage:2245:rezz"
   ],
-  "firstSeen": "2016-05-29",
+  "firstSeen": "2016-05-28",
   "lastSeen": "2026-04-11",
   "photo": null,
   "links": []
@@ -429979,6 +430530,21 @@
   ],
   "firstSeen": "2026-09-07",
   "lastSeen": "2026-09-07",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "roocha",
+  "name": "Roocha",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d5:ticketswap-colosseum:1330:roocha"
+  ],
+  "firstSeen": "2023-08-14",
+  "lastSeen": "2023-08-14",
   "photo": null,
   "links": []
  },
@@ -438260,6 +438826,7 @@
    "parookaville-2019:d3:bill-s-factory:2035:sam-feldt",
    "summerfest-2023:d2:miller-lite-oasis-stage:2030:sam-feldt",
    "sunset-on-the-river-2015:d2:horizon-stage:1725:sam-feldt",
+   "sunset-on-the-river-2016:d2:horizon-stage:2230:sam-feldt",
    "sziget-2018:d3:no-set-time-found:billed:sam-feldt",
    "sziget-2018:d3:no-set-time-found:billed:sam-feldt-live",
    "tomorrowland-2016:d3:bakermat-and-friends:1700:sam-feldt",
@@ -438313,7 +438880,8 @@
    "coachella-2025:d5:mojave:1755:sam-fender",
    "lollapalooza-2019:d3:bud-light:untimed:sam-fender",
    "lollapalooza-2022:d1:tito-s-handmade-vodka:1400:sam-fender",
-   "outside-lands-2022:d2:lands-end:1420:sam-fender"
+   "outside-lands-2022:d2:lands-end:1420:sam-fender",
+   "sziget-2023:d1:nagyszinpad:1915:sam-fender"
   ],
   "firstSeen": "2019-08-03",
   "lastSeen": "2025-04-19",
@@ -440638,6 +441206,7 @@
   "billings": [
    "sziget-2017:d3:colosseum:0430:sanfranciscobeat",
    "sziget-2019:d6:colosseum:2030:sanfranciscobeat",
+   "sziget-2023:d3:ticketswap-colosseum:1730:sanfranciscobeat",
    "sziget-2025:d5:yettel-colosseum:1900:sanfranciscobeat"
   ],
   "firstSeen": "2017-08-11",
@@ -441537,6 +442106,7 @@
    "parookaville-2025:d2:cloud-factory:0030:sara-landry",
    "portola-2024:d2:warehouse:2145:sara-landry",
    "sonar-2026:d2:sonarclub:0415:sara-landry",
+   "sziget-2023:d6:ticketswap-colosseum:0330:sara-landry",
    "sziget-2026:d1:bolt-night-stage:0200:sara-landry",
    "time-warp-2024:d2:floor-6:0700:sara-landry",
    "time-warp-2026:d1:floor-1:1030:sara-landry",
@@ -446710,6 +447280,7 @@
    "sziget-2017:d1:colosseum:0330:secret-factory",
    "sziget-2018:d3:colosseum-sponsored-by-telekom:0400:secret-factory",
    "sziget-2019:d4:colosseum:2200:secret-factory",
+   "sziget-2023:d4:ticketswap-colosseum:1800:secret-factory",
    "sziget-2025:d4:yettel-colosseum:1930:secret-factory",
    "sziget-2026:d3:yettel-colosseum:1600:secret-factory",
    "untold-2023:d2:daydreaming:1810:secret-factory"
@@ -449349,6 +449920,7 @@
    "nocturnal-wonderland-2021:d2:wolves-den:2300:seven-lions",
    "nocturnal-wonderland-2025:d2:mystic-wild:2155:seven-lions",
    "shambhala-2026:d2:village:2330:seven-lions",
+   "sunset-on-the-river-2016:d1:eclipse-stage:2245:seven-lions",
    "sziget-2018:d4:bacardi-arena:0300:seven-lions",
    "tomorrowland-2017:d1:monstercat:0000:seven-lions",
    "tomorrowland-2018:d1:rose-garden:0000:seven-lions",
@@ -449618,6 +450190,21 @@
   "links": []
  },
  {
+  "key": "sfb",
+  "name": "SFB",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d6:ticketswap-colosseum:1200:sfb"
+  ],
+  "firstSeen": "2023-08-15",
+  "lastSeen": "2023-08-15",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "sfdk",
   "name": "SFDK",
   "aliases": [],
@@ -449658,6 +450245,7 @@
    "outside-lands-2021:d1:sutro:1840:sg-lewis",
    "portola-2022:d2:pier:1705:sg-lewis",
    "sziget-2018:d2:mastercard-stage-by-a38:0300:sg-lewis",
+   "sziget-2023:d5:freedome:0030:sg-lewis",
    "tomorrowland-2019:d6:kara-savi:1700:sg-lewis"
   ],
   "firstSeen": "2016-04-15",
@@ -449721,6 +450309,7 @@
   "billings": [
    "sziget-2018:d4:colosseum-sponsored-by-telekom:1500:shabaam",
    "sziget-2019:d1:colosseum:1400:shabaam",
+   "sziget-2023:d3:ticketswap-colosseum:1600:shabaam-b2b-raul-young-b2b-aladarus",
    "sziget-2025:d5:yettel-colosseum:1600:shabaam"
   ],
   "firstSeen": "2018-08-11",
@@ -451408,9 +451997,10 @@
   "billings": [
    "edc-las-vegas-2016:d2:stage7:0030:shaun-frank",
    "edc-las-vegas-2017:d2:kineticfield:1900:shaun-frank",
+   "sunset-on-the-river-2016:d1:horizon-stage:1800:shaun-frank",
    "tomorrowland-2016:d1:mazda-the-sound-of-tomorrow-island:1630:shaun-frank"
   ],
-  "firstSeen": "2016-06-18",
+  "firstSeen": "2016-05-28",
   "lastSeen": "2017-06-17",
   "photo": null,
   "links": []
@@ -451877,11 +452467,12 @@
   "billings": [
    "awakenings-2017:d1:area-a-tent:1600:shdw-and-obscure-shape",
    "awakenings-2022:d3:area-x:1830:shdw-and-obscure-shape",
+   "sziget-2023:d3:ticketswap-colosseum:0130:shdw-and-obscure-shape",
    "time-warp-2018:d1:stage-1:1930:shdw-and-obscure-shape",
    "tomorrowland-2018:d5:arch:1530:shdw-and-obscure-shape"
   ],
   "firstSeen": "2017-06-24",
-  "lastSeen": "2022-07-31",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -453413,6 +454004,7 @@
    "kappa-futurfestival-2024:d2:solar:1815:shl-mo",
    "kappa-futurfestival-2025:d2:solar:2230:shl-mo",
    "medusa-2023:d1:techno:0530:trym-b2b-shlomo",
+   "sziget-2023:d6:ticketswap-colosseum:0030:shl-mo",
    "tomorrowland-2023:d5:cage:1530:shl-mo",
    "ultra-miami-2025:d2:umf-radio:2100:shl-mo"
   ],
@@ -460103,10 +460695,11 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "sziget-2019:d6:bacardi-arena:2200:skrude-and-myamo"
+   "sziget-2019:d6:bacardi-arena:2200:skrude-and-myamo",
+   "sziget-2023:d3:samsung-party-arena:2200:skrude-and-myamo"
   ],
   "firstSeen": "2019-08-12",
-  "lastSeen": "2019-08-12",
+  "lastSeen": "2023-08-12",
   "photo": null,
   "links": []
  },
@@ -461129,10 +461722,11 @@
    "coachella-2023:d6:sonora:1600:sleaford-mods",
    "primavera-sound-2015:d4:ray-ban-unplugged:1800:sleaford-mods",
    "primavera-sound-2015:d4:adidas-originals:2110:sleaford-mods",
-   "primavera-sound-2017:d3:ray-ban:0040:sleaford-mods"
+   "primavera-sound-2017:d3:ray-ban:0040:sleaford-mods",
+   "sziget-2023:d6:freedome:2045:sleaford-mods"
   ],
   "firstSeen": "2015-05-30",
-  "lastSeen": "2023-04-23",
+  "lastSeen": "2023-08-15",
   "photo": null,
   "links": []
  },
@@ -462713,6 +463307,21 @@
   "links": []
  },
  {
+  "key": "smgglr",
+  "name": "Smgglr",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sunset-on-the-river-2016:d2:eclipse-stage:1500:smgglr"
+  ],
+  "firstSeen": "2016-05-29",
+  "lastSeen": "2016-05-29",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "smiirk",
   "name": "SMIIRK",
   "aliases": [],
@@ -463311,6 +463920,7 @@
    "lost-lands-2018:d2:wompy-woods:2115:snails",
    "nocturnal-wonderland-2017:d1:wolves-den:2300:snails",
    "shambhala-2016:d4:village:0000:snails",
+   "sunset-on-the-river-2016:d2:eclipse-stage:2000:snails",
    "sunset-on-the-river-2017:d2:eclipse-stage:2300:snails",
    "tomorrowland-2016:d1:hush-hush:2200:snails",
    "tomorrowland-2017:d1:monstercat:2000:snails",
@@ -464745,6 +465355,21 @@
   ],
   "firstSeen": "2017-06-16",
   "lastSeen": "2017-06-16",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "soft-crash",
+  "name": "Soft Crash",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d4:ticketswap-colosseum:0330:soft-crash"
+  ],
+  "firstSeen": "2023-08-13",
+  "lastSeen": "2023-08-13",
   "photo": null,
   "links": []
  },
@@ -466558,6 +467183,21 @@
   "links": []
  },
  {
+  "key": "son-mieux",
+  "name": "Son Mieux",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d1:nagyszinpad:1600:son-mieux"
+  ],
+  "firstSeen": "2023-08-10",
+  "lastSeen": "2023-08-10",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "son-of-8",
   "name": "Son of 8",
   "aliases": [],
@@ -466890,10 +467530,11 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d1:ticketswap-colosseum:1200:sonic-rain",
    "sziget-2025:d1:yettel-colosseum:1600:sonic-rain",
    "sziget-2026:d5:yettel-colosseum:1600:daniel-moritz-b2b-sonic-rain"
   ],
-  "firstSeen": "2025-08-06",
+  "firstSeen": "2023-08-10",
   "lastSeen": "2026-08-15",
   "photo": null,
   "links": []
@@ -468892,6 +469533,7 @@
    "parookaville-2023:d2:bill-s-factory:1800:sound-rush",
    "parookaville-2025:d3:power-plant:2100:sound-rush",
    "parookaville-2026:d3:power-plant:2000:sound-rush",
+   "sziget-2023:d1:samsung-party-arena:2300:sound-rush",
    "sziget-2025:d2:the-club-by-don-julio:0130:sound-rush",
    "tomorrowland-2017:d5:q-dance:1400:sound-rush",
    "tomorrowland-2018:d5:atmosphere:1400:sound-rush",
@@ -475022,6 +475664,21 @@
   "links": []
  },
  {
+  "key": "stephan-krus",
+  "name": "Stephan Krus",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d3:ticketswap-colosseum:2015:stephan-krus"
+  ],
+  "firstSeen": "2023-08-12",
+  "lastSeen": "2023-08-12",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "stephan-mathieu-and-carolina-mikalef-constellations",
   "name": "Stephan Mathieu & Carolina Mikalef: Constellations",
   "aliases": [],
@@ -479322,6 +479979,7 @@
    "parookaville-2022:d2:bill-s-factory:0000:sub-zero-project",
    "parookaville-2023:d2:bill-s-factory:0000:sub-zero-project",
    "parookaville-2025:d2:bill-s-factory:0055:sub-zero-project",
+   "sziget-2023:d1:samsung-party-arena:0000:sub-zero-project",
    "tomorrowland-2016:d1:dirty-workz:2230:sub-zero-project",
    "tomorrowland-2017:d6:coone-and-the-gang:2230:sub-zero-project-live",
    "tomorrowland-2018:d2:atmosphere:2200:sub-zero-project",
@@ -480492,6 +481150,21 @@
   ],
   "firstSeen": "2011-05-26",
   "lastSeen": "2016-08-06",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "sugar",
+  "name": "Sugar",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d1:ticketswap-colosseum:1730:sugar"
+  ],
+  "firstSeen": "2023-08-10",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -483408,6 +484081,7 @@
    "lightning-in-a-bottle-2026:d5:the-stacks:0200:surprise",
    "parookaville-2023:d1:brainwash:0030:surprise-b2b-action",
    "parookaville-2023:d2:brainwash:0130:surprise-b2b-action",
+   "sziget-2023:d5:ticketswap-colosseum:1200:surprise",
    "tomorrowland-2019:d1:moose-bar:1700:surprise",
    "tomorrowland-2019:d3:rave-cave:1930:surprise",
    "tomorrowland-2019:d3:rave-cave:2015:surprise",
@@ -484306,6 +484980,7 @@
    "kappa-futurfestival-2026:d3:futur:2230:sven-vath",
    "parookaville-2018:d2:cloud-factory:2330:sven-vath",
    "parookaville-2019:d2:cloud-factory:0000:sven-vath",
+   "sziget-2023:d5:ticketswap-colosseum:2200:sven-vath",
    "time-warp-2012:d1:floor-2:0230:sven-vath",
    "time-warp-2013:d1:floor-2:0200:sven-vath",
    "time-warp-2014:d1:floor-2:0230:sven-vath",
@@ -484382,15 +485057,18 @@
  },
  {
   "key": "svetec",
-  "name": "SveTec",
-  "aliases": [],
+  "name": "Svetec",
+  "aliases": [
+   "SveTec"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d6:ticketswap-colosseum:1530:svetec",
    "sziget-2026:d2:arzenal-x-turbina-der-klub:0000:svetec"
   ],
-  "firstSeen": "2026-08-12",
+  "firstSeen": "2023-08-15",
   "lastSeen": "2026-08-12",
   "photo": null,
   "links": []
@@ -488141,6 +488819,7 @@
    "movement-2016:d2:beatport:2215:tale-of-us",
    "movement-2019:d3:pyramid:2030:tale-of-us",
    "primavera-sound-2015:d2:bowers-and-wilkins-sound-system:0215:tale-of-us",
+   "sziget-2023:d5:samsung-party-arena:0130:tale-of-us",
    "time-warp-2014:d1:floor-4:0900:tale-of-us",
    "time-warp-2018:d1:stage-3:0600:tale-of-us",
    "tomorrowland-2013:d3:profound-sounds:1730:tale-of-us",
@@ -490777,6 +491456,7 @@
    "hard-summer-2023:d2:hard-stage:1400:team-ezy",
    "lightning-in-a-bottle-2016:d2:pagoda-bar:2000:team-ezy",
    "shambhala-2024:d2:the-pagoda:2015:team-ezy",
+   "sunset-on-the-river-2016:d1:horizon-stage:1600:team-ezy",
    "ultra-miami-2016:d2:umf-radio:1200:team-ezy",
    "ultra-miami-2017:d2:umf-radio:1315:team-ezy"
   ],
@@ -494228,7 +494908,8 @@
    "acl-2017:d1:bmi:1315:the-aces",
    "acl-2019:d4:american-express:1345:the-aces",
    "lollapalooza-2018:d4:bmi:untimed:the-aces",
-   "summerfest-2025:d7:american-family-insurance-house-stage:1400:the-aces"
+   "summerfest-2025:d7:american-family-insurance-house-stage:1400:the-aces",
+   "sziget-2023:d5:freedome:1700:the-aces"
   ],
   "firstSeen": "2017-10-06",
   "lastSeen": "2026-06-26",
@@ -497282,6 +497963,7 @@
    "summerfest-2014:d9:uline-warehouse:2200:the-chainsmokers",
    "sunset-on-the-river-2014:d1:sunset-stage:1630:the-chainsmokers",
    "sunset-on-the-river-2015:d2:sunset-stage:1900:the-chainsmokers",
+   "sunset-on-the-river-2016:d2:sunset-stage:2120:the-chainsmokers",
    "sziget-2017:d5:dan-panaitescu-main-stage:2130:the-chainsmokers",
    "tomorrowland-2014:d1:dim-mak-fight-club:1515:the-chainsmokers",
    "tomorrowland-2014:d4:dim-mak-fight-club:2130:the-chainsmokers",
@@ -497784,10 +498466,11 @@
    "coachella-2023:d4:outdoor:1430:the-comet-is-coming",
    "electric-forest-2018:d6:carousel-club:2200:the-comet-is-coming",
    "primavera-sound-2019:d2:your-heineken-stage:0120:the-comet-is-coming",
-   "primavera-sound-2023:d1:ron-brugal:0405:the-comet-is-coming"
+   "primavera-sound-2023:d1:ron-brugal:0405:the-comet-is-coming",
+   "sziget-2023:d1:freedome:2245:the-comet-is-coming"
   ],
   "firstSeen": "2018-06-29",
-  "lastSeen": "2023-06-01",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -515080,6 +515763,7 @@
    "shambhala-2015:d4:pagoda:2300:thomas-jack",
    "summerfest-2023:d2:miller-lite-oasis-stage:1915:thomas-jack",
    "sunset-on-the-river-2015:d2:horizon-stage:2025:thomas-jack",
+   "sunset-on-the-river-2016:d2:horizon-stage:2115:thomas-jack",
    "sziget-2017:d3:telekom-arena:0100:thomas-jack",
    "tomorrowland-2015:d3:bakermat-and-friends:1630:thomas-jack",
    "tomorrowland-2017:d5:lost-frequencies-and-friends:1600:thomas-jack",
@@ -520948,6 +521632,7 @@
   "projects": [],
   "billings": [
    "sziget-2018:d6:mastercard-stage-by-a38:1830:tom-grennan",
+   "sziget-2023:d4:nagyszinpad:1600:tom-grennan",
    "untold-2024:d1:mainstage:2015:tom-grennan"
   ],
   "firstSeen": "2018-08-13",
@@ -527324,6 +528009,7 @@
    "escape-halloween-2011:d1:mad-hatter-s-hospital:1745:tritonal",
    "lollapalooza-2017:d1:perry-s:1630:tritonal",
    "nocturnal-wonderland-2010:d1:labyrinth:1500:tritonal",
+   "sunset-on-the-river-2016:d1:eclipse-stage:2030:tritonal",
    "sunset-on-the-river-2017:d1:sunset-stage:2020:tritonal",
    "tomorrowland-2012:d3:tranceaddict:1730:tritonal",
    "ultra-miami-2010:d2:umf-radio-stage:1530:tritonal",
@@ -527921,6 +528607,7 @@
    "shambhala-2016:d4:amphitheatre:0000:troyboi",
    "shambhala-2025:d2:amp:0015:troyboi",
    "sonar-2016:d3:sonarvillage-by-estrella-damm:1900:troyboi",
+   "sziget-2023:d3:samsung-party-arena:0000:troyboi",
    "ubbi-dubbi-2024:d1:ubbi-s-stage:1920:troyboi",
    "ubbi-dubbi-2026:d1:ubbi-stage:2040:troyboi"
   ],
@@ -529559,7 +530246,8 @@
    "lollapalooza-brasil-2026:d2:flying-fish:1905:tv-girl",
    "lollapalooza-chile-2026:d3:alternative-stage:1800:tv-girl",
    "outside-lands-2024:d3:sutro:1910:tv-girl",
-   "primavera-sound-2026:d1:occident:0025:tv-girl"
+   "primavera-sound-2026:d1:occident:0025:tv-girl",
+   "sziget-2023:d3:freedome:1845:tv-girl"
   ],
   "firstSeen": "2023-04-14",
   "lastSeen": "2026-06-04",
@@ -530401,7 +531089,8 @@
    "lollapalooza-2018:d2:american-eagle:untimed:two-feet",
    "lollapalooza-argentina-2022:d2:samsung:1515:two-feet",
    "lollapalooza-brasil-2022:d2:budweiser:1655:two-feet",
-   "lollapalooza-chile-2022:d3:axe:1945:two-feet"
+   "lollapalooza-chile-2022:d3:axe:1945:two-feet",
+   "sziget-2023:d3:freedome:2245:two-feet"
   ],
   "firstSeen": "2017-05-27",
   "lastSeen": "2026-06-26",
@@ -530839,9 +531528,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "outside-lands-2025:d3:soma:1420:txc"
+   "outside-lands-2025:d3:soma:1420:txc",
+   "sziget-2023:d6:freedome:0130:txc"
   ],
-  "firstSeen": "2025-08-10",
+  "firstSeen": "2023-08-15",
   "lastSeen": "2025-08-10",
   "photo": null,
   "links": []
@@ -531911,6 +532601,7 @@
   "projects": [],
   "billings": [
    "awakenings-2023:d2:y:1300:u-r-trax",
+   "sziget-2023:d1:ticketswap-colosseum:1630:u-r-trax",
    "sziget-2026:d5:yettel-colosseum:2330:u-r-trax"
   ],
   "firstSeen": "2023-07-08",
@@ -533019,6 +533710,7 @@
    "lightning-in-a-bottle-2023:d3:lightning:1950:uncle-waffles",
    "outside-lands-2024:d3:soma:1725:uncle-waffles",
    "shambhala-2026:d2:living-room:0000:uncle-waffles",
+   "sziget-2023:d6:freedome:0030:uncle-waffles",
    "ultra-south-africa-2023:d1:smirnoff-storm-room:2315:uncle-waffles"
   ],
   "firstSeen": "2023-03-11",
@@ -536940,7 +537632,8 @@
    "coachella-2016:d2:sahara:1400:vanic",
    "coachella-2016:d5:sahara:1400:vanic",
    "das-energi-2018:d2:galactic-flats:0100:vanic",
-   "decadence-arizona-2016:d2:diamond-arena:1915:vanic"
+   "decadence-arizona-2016:d2:diamond-arena:1915:vanic",
+   "sunset-on-the-river-2016:d2:horizon-stage:1800:vanic"
   ],
   "firstSeen": "2016-04-16",
   "lastSeen": "2021-10-02",
@@ -537722,6 +538415,21 @@
   ],
   "firstSeen": "2023-07-28",
   "lastSeen": "2026-07-19",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "vedat-akdag",
+  "name": "Vedat Akdag",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:ticketswap-colosseum:1600:vedat-akdag"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -541533,6 +542241,7 @@
    "parookaville-2023:d1:desert-valley-stage:2230:vintage-culture",
    "shambhala-2025:d2:the-pagoda:2330:vintage-culture",
    "sonar-2025:d3:sonarclub:0520:vintage-culture",
+   "sziget-2023:d6:samsung-party-arena:0300:vintage-culture",
    "time-warp-2026:d1:floor-1:2330:vintage-culture",
    "tomorrowland-2019:d1:lotus:1900:vintage-culture",
    "tomorrowland-2022:d1:crystal-garden:1900:vintage-culture",
@@ -544259,6 +544968,7 @@
    "primavera-sound-2022:d5:dice-fka-lotus-bits:0400:vtss-live",
    "primavera-sound-2023:d2:cupra:0400:vtss-b2b-lsdxoxo",
    "sonar-2024:d2:sonarclub:0530:vtss",
+   "sziget-2023:d1:ticketswap-colosseum:2200:vtss",
    "time-warp-2024:d1:floor-1:0530:vtss-b2b-anetha",
    "tomorrowland-2024:d2:atmosphere:0000:vtss",
    "tomorrowland-2025:d3:atmosphere:2000:vtss-b2b-spfdj",
@@ -546337,6 +547047,21 @@
   ],
   "firstSeen": "2025-06-26",
   "lastSeen": "2025-06-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "warface-and-vertile",
+  "name": "Warface & Vertile",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d1:samsung-party-arena:0300:warface-and-vertile"
+  ],
+  "firstSeen": "2023-08-10",
+  "lastSeen": "2023-08-10",
   "photo": null,
   "links": []
  },
@@ -552606,6 +553331,7 @@
   "billings": [
    "sunset-on-the-river-2014:d2:sunrise-stage:1400:winta",
    "sunset-on-the-river-2015:d1:horizon-stage:1400:winta",
+   "sunset-on-the-river-2016:d1:eclipse-stage:1400:winta",
    "sunset-on-the-river-2017:d2:sunset-stage:1500:winta"
   ],
   "firstSeen": "2014-05-25",
@@ -560307,11 +561033,12 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "sziget-2023:d2:freedome:1700:youngr",
    "tomorrowland-2018:d4:organ-of-harmony:1430:youngr",
    "ultra-miami-2017:d1:live-stage:1830:youngr"
   ],
   "firstSeen": "2017-03-24",
-  "lastSeen": "2018-07-27",
+  "lastSeen": "2023-08-11",
   "photo": null,
   "links": []
  },
@@ -560978,6 +561705,21 @@
   "links": []
  },
  {
+  "key": "yune-pinku-dj-set",
+  "name": "yunè pinku DJ set",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "sziget-2023:d2:freedome:0145:yune-pinku-dj-set"
+  ],
+  "firstSeen": "2023-08-11",
+  "lastSeen": "2023-08-11",
+  "photo": null,
+  "links": []
+ },
+ {
   "key": "yune-pinku-live",
   "name": "Yunè pinku live",
   "aliases": [],
@@ -561128,10 +561870,11 @@
    "coachella-2023:d5:mojave:1615:yung-lean",
    "primavera-sound-2023:d3:plenitude:0255:yung-lean",
    "sonar-2016:d3:sonarhall:1630:yung-lean",
-   "sonar-2018:d2:sonarpub-by-thunder-bitch:2330:yung-lean"
+   "sonar-2018:d2:sonarpub-by-thunder-bitch:2330:yung-lean",
+   "sziget-2023:d6:nagyszinpad:1730:yung-lean"
   ],
   "firstSeen": "2016-06-18",
-  "lastSeen": "2023-06-03",
+  "lastSeen": "2023-08-15",
   "photo": null,
   "links": []
  },
@@ -561204,7 +561947,8 @@
    "lollapalooza-india-2026:d1:keep-walking-stage:1930:yungblud",
    "summerfest-2019:d7:miller-lite-oasis:2000:yungblud",
    "summerfest-2023:d7:generac-power-stage:2130:yungblud",
-   "sziget-2019:d2:a38:2015:yungblud"
+   "sziget-2019:d2:a38:2015:yungblud",
+   "sziget-2023:d2:nagyszinpad:1915:yungblud"
   ],
   "firstSeen": "2018-08-04",
   "lastSeen": "2026-07-31",
@@ -562681,15 +563425,18 @@
  },
  {
   "key": "zaxx",
-  "name": "ZAXX",
-  "aliases": [],
+  "name": "Zaxx",
+  "aliases": [
+   "ZAXX"
+  ],
   "kind": "performer",
   "parents": [],
   "projects": [],
   "billings": [
-   "edc-las-vegas-2019:d2:kineticfield:1900:zaxx"
+   "edc-las-vegas-2019:d2:kineticfield:1900:zaxx",
+   "sunset-on-the-river-2016:d2:sunset-stage:1620:zaxx"
   ],
-  "firstSeen": "2019-05-18",
+  "firstSeen": "2016-05-29",
   "lastSeen": "2019-05-18",
   "photo": null,
   "links": []
@@ -564798,6 +565545,7 @@
    "parookaville-2019:d2:bill-s-factory:0045:zomboy",
    "shambhala-2015:d4:village:0130:zomboy",
    "sunset-on-the-river-2014:d2:sunrise-stage:2245:zomboy",
+   "sunset-on-the-river-2016:d2:eclipse-stage:2115:zomboy",
    "sziget-2026:d5:bolt-night-stage:0300:zomboy",
    "ubbi-dubbi-2023:d1:ubbi-s-stage:2030:zomboy",
    "ultra-miami-2014:d1:worldwide-stage:1700:zomboy"

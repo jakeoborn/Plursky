@@ -51,6 +51,15 @@ dl.facts dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spaci
 dl.facts dd { margin:4px 0 0; font-size:19px; font-weight:600; line-height:1.25; overflow-wrap:anywhere; }
 dl.facts dd.sub { font-size:13px; font-weight:400; color:var(--text-2); }
 dl.facts div[data-fact="shift"] { border-color:var(--signal); }
+cite { font-style:normal; }
+.music dl.facts { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+.note.bg { margin:0 0 4px; }
+.fest .run { margin:-4px 0 10px; color:var(--text-2); font-size:13px; }
+ol.albums { list-style:none; margin:4px 0 0; padding:0; border-top:1px solid var(--line); }
+ol.albums li { display:flex; gap:16px; padding:10px 4px; border-bottom:1px solid var(--line); }
+ol.albums .yr { flex:none; width:44px; color:var(--text-3); font-variant-numeric:tabular-nums; }
+ol.albums cite { font-weight:600; overflow-wrap:anywhere; }
+ol.albums .fy { display:block; color:var(--text-2); font-size:13px; }
 figure.chart { margin:10px 0 0; padding:18px 16px 14px 0; background:var(--paper-2); border:1px solid var(--line); border-radius:8px; }
 .plot { position:relative; height:240px; margin:8px 8px 0 64px; }
 .plot .grid { position:absolute; left:0; right:0; border-top:1px solid var(--line); }
@@ -185,6 +194,8 @@ h3 { font-family:var(--f-title); font-weight:800; font-size:21px; letter-spacing
 .hero:has([data-face],.sp) figure.pic.sp img { width:160px; }
 .hero:has([data-face],.sp) figure.sp a { color:#F5F3ED; }
 .hero:has([data-face],.sp) .head > div { padding-top:22px; }
+/* The words sit lower here, where the sky glows, so the sky is dimmer behind them. */
+@media (max-width:759px) { .hero.act:has([data-face],.sp) { background:linear-gradient(180deg,rgba(11,20,32,.4),rgba(11,20,32,.1) 170px,rgba(11,20,32,.56) 300px,rgba(21,28,29,.7) 78%,var(--paper)), var(--scene,url(/night-booth.webp)) 82% 70% / cover no-repeat #0B1420; } }
 @media (max-width:359px) { .hero.act dl.stats { grid-template-columns:auto auto; justify-content:start; gap:14px 36px; } }
 @media (min-width:760px) {
   .hero.act .head > div { padding-top:150px; max-width:600px; }
@@ -261,3 +272,6 @@ ul.sets li time, ul.sets li .tba { min-width:92px; }
 ul.sets li strong { font:800 17px/1.25 var(--f-title); letter-spacing:-.01em; }
 ul.sets li strong a, h3 a { color:var(--ink); text-decoration-color:rgba(136,215,200,.55); text-decoration-thickness:1px; } ul.sets li strong a:hover, h3 a:hover { text-decoration-color:currentColor; }
 ul.sets .pub, ul.sets .via { color:var(--text-3); font-size:12.5px; font-style:normal; }
+/* Lists of names read as text, not as headlines. */
+.music dl.facts div:is([data-music="labels"],[data-music="projects"],[data-music="aliases"]) dd:not(.sub) { font:500 15px/1.45 var(--f-ui); text-wrap:pretty; }
+@media (min-width:760px) { .music dl.facts div { justify-content:flex-start; } .music dl.facts dt { order:0; margin:0 0 6px; } .music dl.facts dd { min-height:0; } }

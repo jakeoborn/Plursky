@@ -87,7 +87,7 @@
     "year": 2023,
     "timezone": "Europe/Budapest",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-08-10",
@@ -113,7 +113,36 @@
         "2023-08-15",
         "Tuesday"
       ]
-    ]
+    ],
+    "coverage": {
+      "asOf": "2023-08-04",
+      "missing": [
+        {
+          "stage": "The smaller stages",
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "when": "the article prints four stages and sends the reader to the official site for the others"
+        }
+      ]
+    },
+    "exclude": {
+      "billings": [
+        "Dima Malakhov: Make Art Not War – Together for Ukraine",
+        "JJ Bola UNHCR Goodwill Ambassador: Somewhere to Call Home",
+        "Tori Tsui & Vanessa Nakate Climate Activists: Echoes of our Planet",
+        "Superar Children’s Choir: Singing Together",
+        "Body Carnival: Respect is Free!",
+        "Joshua Beamish Dance: Natural Tendencies",
+        "V**gra Boys"
+      ],
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    }
   },
   "sziget-2022": {
     "festivalId": "sziget",

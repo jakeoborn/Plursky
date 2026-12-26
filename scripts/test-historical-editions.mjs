@@ -2502,9 +2502,21 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   // whose fan timetables keep only the eight main stages (art cars missing),
   // and Primavera Sound 2011, whose published timetable leaves out the
   // adidas Originals stage.
-  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "medusa-2026", "primavera-sound-2011", "sziget-2010", "sziget-2011", "world-club-dome-2019"];
+  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "medusa-2026", "primavera-sound-2011", "sziget-2010", "sziget-2011", "sziget-2023", "world-club-dome-2019"];
   const selected = Object.values(editions).filter(e => e.completeness === "selected_stages").map(e => e.id).sort();
   ok(JSON.stringify(selected) === JSON.stringify(SELECTED), `selected_stages editions are ${selected.join(", ") || "none"}, want ${SELECTED.join(", ")}`);
+  // Every lineup-only year says why it has no set times (no-set-times.json),
+  // and a year that gained its times leaves that list.
+  {
+    const why = JSON.parse(readFileSync(join(ROOT, "data/historical/no-set-times.json"), "utf8"));
+    const untimed = Object.values(editions).filter(e => e.completeness === "lineup_only").map(e => e.id).sort();
+    const noReason = untimed.filter(id => !why.reasons[why.editions[id]?.reason]);
+    const timed = Object.keys(why.editions).filter(id => !untimed.includes(id));
+    ok(!noReason.length, `lineup-only years with no reason in data/historical/no-set-times.json: ${noReason.join(", ")}`);
+    ok(!timed.length, `years in data/historical/no-set-times.json that are no longer lineup only: ${timed.join(", ")}`);
+    const bare = Object.entries(why.editions).filter(([, v]) => ["held", "in_progress"].includes(v.reason) && !v.note).map(([id]) => id);
+    ok(!bare.length, `held or in-progress years with no note: ${bare.join(", ")}`);
+  }
   const c14 = editions["coachella-2014"];
   if (c14) {
     ok(c14.coverage.missing.map(m => m.stage).join() === "Heineken House,Do Lab", `coachella-2014 missing ${c14.coverage.missing.map(m => m.stage)}`);
