@@ -168,7 +168,7 @@
   {"id": "pr483", "commit": "5996b03fa3", "what": "pages claimed a full lineup without proof", "guards": ["test:test-festival-claims"]},
   {"id": "pr485", "commit": "494f8edac9", "what": "a label clipped at large text", "guards": ["test:test-memories-a11y"]},
   {"id": "pr535", "commit": "8072223208", "what": "main went red on a festival's first day", "guards": ["verify:Generated-page freshness gate"]},
-  {"id": "pr540", "commit": "7d7f53156a", "what": "Share unreachable on a live night", "guards": ["test:test-coachella-shortlist"]},
+  {"id": "pr540", "commit": "7d7f53156a", "what": "Share unreachable on a live night", "guards": ["test:test-past-breakages"]},
   {"id": "pr542", "commit": "1660bcbd81", "what": "main went red the day after a festival", "guards": ["verify:Generated-page freshness gate"]},
   {"id": "pr544", "commit": "d112f26c19", "what": "a check counted before the work finished", "guards": ["test:test-video-batch-20"]},
   {"id": "pr545", "commit": "4685356910", "what": "an unnamed act blocked the artist list", "guards": ["test:test-artist-registry"]},

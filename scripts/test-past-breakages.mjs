@@ -12,6 +12,7 @@
 //   search     a weekday finds that weekday, on a festival that opens on a Wednesday
 //   covered    nothing floats over a paywall button (#101) or the last row of a tab
 //   return     coming back from an artist keeps the chosen day
+//   live       My plan on a live night keeps Share in reach (#540)
 //   grid       the first hour is not under the stage names (#553)
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
 //   satellite  the map's style button changes the map
@@ -199,6 +200,19 @@ const CASES = {
     await page.goBack();
     await page.waitForTimeout(600);
     check(/^SAT/.test(before || "") && (await tab()) === before, `return: back from an artist the day is "${await tab()}", not "${before}"`);
+    await page.context().close();
+  },
+
+  async live() {
+    // The lineup opens scrolled to now, which folds its header.
+    const saved = await (async () => { const p = await open("edc-lv-2026"); const id = await p.evaluate(() => ARTISTS.find(a => a.day === 1 && a.start).id); await p.context().close(); return id; })();
+    const page = await open("edc-lv-2026", { tab: "lineup", now: "2026-05-16T05:00:00Z", storage: { "edc-lv-2026_saved_v1": JSON.stringify([saved]) } });
+    const folded = await page.waitForSelector('[data-lineup-compact][data-collapsed="1"]', { timeout: 15000 }).catch(() => null);
+    check(folded, "live: the lineup no longer opens at the current hour on a live night");
+    await page.click('[data-mini-show="saved"]', { timeout: 5000 });
+    await page.waitForTimeout(500);
+    const reach = await page.evaluate(() => { const b = document.querySelector("[data-share-lineup]"), r = b?.getBoundingClientRect(); return !!r?.height && b.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); });
+    check(reach, "live: My plan on a live night leaves Share under the list");
     await page.context().close();
   },
 
