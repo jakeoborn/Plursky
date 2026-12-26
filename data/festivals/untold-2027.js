@@ -2,7 +2,8 @@
 // UNTOLD 2027 — Cluj-Napoca, Romania
 // Thu Aug 5 – Sun Aug 8, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
+// LINEUP ONLY, OPEN (available + scheduleTBA, Jake 2026-12-23: "Show all four").
+// Was a gated preview in data.jsx; added gated in #798.
 // The billings are official; days, stages, set times, hours, a 2027 map,
 // sun times and a site GPS point are NOT published here and none are
 // invented below. Switching it on in the app is a flip: its own PR, on
@@ -63,7 +64,7 @@
   const CONFIG = {
     id: "untold-2027",
     lineupSource: { url: "https://untold.com/artists", observedAt: "2026-12-22", official: true },
-    officialEvent: { website: "https://untold.com/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://untold.com/", tickets: "https://tickets.untold.com/", observedAt: "2026-11-11" },
     name: "Untold 2027",
     shortName: "Untold",
     brand: "Untold",
@@ -84,6 +85,10 @@
            midnightUtc: Date.UTC(2027, 7, 5, -OFF, 0, 0) },
     },
     venue: {name: "Cluj-Napoca",address: "Cluj-Napoca, Romania"},
+    // The venue's point, NOT a stage or map position: the row in
+    // data/historical/scan-calendar/venues.tsv (Cluj Arena, Central Park Cluj-Napoca; Wikipedia Cluj Arena infobox).
+    // The app reads gps for on-site checks and the map's centre.
+    gps: { lat: 46.768333, lng: 23.572222, onSiteRadiusMi: 0.6 },
     weatherEndpoint: null,
     mainStageId: null,
     mapMode: "real",
@@ -94,7 +99,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["untold-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#c084fc", emoji: "🏰", region: "Europe" },
+    // Open as lineup-only: available + scheduleTBA, no set times (flip on Jake's word, 2026-12-23).
+    registry: { available: true, scheduleTBA: true, accent: "#c084fc", emoji: "🏰", region: "Europe" },
   };
 })();

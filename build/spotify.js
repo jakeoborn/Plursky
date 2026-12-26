@@ -12600,6 +12600,7 @@ function MeScreen({
     strokeLinejoin: "round"
   }, a.icon)), React.createElement("span", {
     "data-fit-words": true,
+    "data-fixed-type": true,
     style: {
       font: "500 13px/1.25 var(--f-ui)",
       color: "var(--ink-2)",

@@ -8509,7 +8509,7 @@ function MeScreen({ state, setState }) {
               }}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">{a.icon}</svg>
               </span>
-              <span data-fit-words style={{ font: "500 13px/1.25 var(--f-ui)", color: "var(--ink-2)", textAlign: "center", maxWidth: "100%" }}>{a.label}</span>
+              <span data-fit-words data-fixed-type style={{ font: "500 13px/1.25 var(--f-ui)", color: "var(--ink-2)", textAlign: "center", maxWidth: "100%" }}>{a.label}</span>
               {a.count > 0 && <span className="duo-data-s" style={{ marginTop: -6, color: "var(--ink-3)" }}>{a.count}</span>}
             </button>
           ))}
