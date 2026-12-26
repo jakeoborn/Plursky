@@ -2995,7 +2995,8 @@ function DuoPlanCard({
     }, "Browse lineup")));
   }
   var acts = setActs(set, savedIds),
-    names = setActsLine(acts);
+    names = setActsLine(acts),
+    full = acts.map(a => a.name).join(" + ");
   var stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   var {
     w: win,
@@ -3090,7 +3091,7 @@ function DuoPlanCard({
   }), React.createElement("button", {
     className: "duo-press",
     onClick: () => open(set.id),
-    "aria-label": `${names}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
+    "aria-label": `${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
     style: {
       display: "flex",
       alignItems: "flex-start",
@@ -3106,7 +3107,7 @@ function DuoPlanCard({
       minWidth: 0
     }
   }, React.createElement(DuoAvatar, {
-    name: acts.map(a => a.name).join(" + "),
+    name: full,
     size: 52,
     ring: "on"
   }), React.createElement("span", {
@@ -3501,7 +3502,7 @@ function LiveAcrossStrip({
   }) => {
     var acts = setActs(artist || upcoming, state.saved),
       lead = acts[0],
-      names = setActsLine(acts);
+      names = acts.map(a => a.name).join(" + ");
     var isSaved = !!artist && savedSet.has(lead.id);
     var nextSaved = !!upcoming && savedSet.has(lead.id);
     var nameWrap = acts.length > 1 ? {

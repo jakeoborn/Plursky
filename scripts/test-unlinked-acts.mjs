@@ -163,6 +163,13 @@ try {
   check(/Shogun \+ CUTDWN/.test(onNow.plan) && /^Shogun \+ CUTDWN, The Vault, live/.test(onNow.label) && onNow.faces === "Shogun + CUTDWN", "the plan card names both, with both faces");
   check(/Shogun \+ CUTDWN/.test(soon.plan), `and before it starts (got ${soon.plan})`);
   check(/JUNKIE KID/.test(alone.strip) && !/\+/.test(alone.strip + alone.plan) && !alone.faces, `control: a set of one act names one (got ${JSON.stringify(alone)})`);
+  // A long billing is shortened on the card and read out in full.
+  const long = await page.evaluate(id => {
+    const a = ARTISTS.find(x => x.id === id), was = a.name; a.name = "Aa b3b Bb b3b Cc";
+    try { const host = document.createElement("div"), root = ReactDOM.createRoot(host); ReactDOM.flushSync(() => root.render(React.createElement(DuoPlanCard, { state: { saved: [id] }, setState() {}, plan: [], onOpenNight() {} })));
+      const el = host.querySelector("button[aria-label^='Aa']"), out = [el?.getAttribute("aria-label").split(",")[0], el?.querySelector(".duo-name")?.textContent]; root.unmount(); return out; } finally { a.name = was; }
+  }, by("JUNKIE KID"));
+  check(long[0] === "Aa b3b Bb b3b Cc" && long[1] !== long[0], `a long billing is read out in full (got ${long.join(" | ")})`);
   await page.clock.setFixedTime(new Date("2026-12-27T06:15:00Z"));
   const mapCard = await page.evaluate(([c, s]) => {
     try { _nowCache = null; } catch {}

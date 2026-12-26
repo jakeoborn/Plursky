@@ -2134,7 +2134,7 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
       </section>
     );
   }
-  const acts = setActs(set, savedIds), names = setActsLine(acts); // two acts can share one set
+  const acts = setActs(set, savedIds), names = setActsLine(acts), full = acts.map(a => a.name).join(" + "); // two acts can share one set
   const stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   const { w: win, s: startMs, e: endMs } = winMs(set);
   const minsLeft = Math.max(0, Math.round((endMs - now) / 60000));
@@ -2162,10 +2162,10 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
       <div className="duo-card duo-lift" data-duo-plan style={{ padding: "14px 16px" }}>
         <DuoSect title={<button className="duo-press" onClick={onOpenNight} aria-label="Your plan, open my night" style={{ display: "inline-flex", alignItems: "center", gap: 6, width: "auto", minHeight: 32, color: "inherit", font: "inherit", letterSpacing: "inherit", textTransform: "inherit" }}>Your plan<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>}
           right={live ? <DuoLive /> : <span className="duo-label duo-ink3">Next · {until}</span>} />
-        <button className="duo-press" onClick={() => open(set.id)} aria-label={`${names}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`}
+        <button className="duo-press" onClick={() => open(set.id)} aria-label={`${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`}
           style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 14, marginTop: 12 }}>
           <span style={{ display: "flex", alignItems: "flex-start", gap: 12, minWidth: 0 }}>
-            <DuoAvatar name={acts.map(a => a.name).join(" + ")} size={52} ring="on" />
+            <DuoAvatar name={full} size={52} ring="on" />
             <span style={{ minWidth: 0, paddingTop: 3 }}>
               <span className="duo-name" style={{ display: "block", fontWeight: 700, fontSize: 18, lineHeight: 1.222, fontFamily: "var(--f-ui)" }}>{names}</span>
               <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 4 }}><span className="np-pair"><span>{stage.name.toUpperCase()}</span><span>{live ? `TO ${duoClock(win.end)}` : duoClock(win.start)}</span></span></span>
@@ -2309,7 +2309,7 @@ function LiveAcrossStrip({ strip, state, setState }) {
       <div className="no-scrollbar" style={{ display: "flex", gap: 7, overflowX: "auto", scrollbarWidth: "none", marginRight: -16, paddingRight: 16 }}>
         {strip.map(({ stage, artist, upcoming, minsUntil }) => {
           // A set two acts share names both, and opens the one you saved.
-          const acts = setActs(artist || upcoming, state.saved), lead = acts[0], names = setActsLine(acts);
+          const acts = setActs(artist || upcoming, state.saved), lead = acts[0], names = acts.map(a => a.name).join(" + ");
           const isSaved   = !!artist   && savedSet.has(lead.id);
           const nextSaved = !!upcoming && savedSet.has(lead.id);
           const nameWrap = acts.length > 1 ? { overflowWrap: "anywhere" } : { whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" };
