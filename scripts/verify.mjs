@@ -3260,6 +3260,18 @@ for (const [script, label] of [
     fail(`festival gallery failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// Safety & care on the Me tab opens the active festival's own page (board C54).
+{
+  console.log("▸ Safety links — each festival opens its own safety page, and no row without a source");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-safety-links.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`safety links failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // The landing opens on a picture that runs from dusk to sunrise as you scroll.
 // Its text has no CSS background to check, so the gate reads the pixels behind it.
 {

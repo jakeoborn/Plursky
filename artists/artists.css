@@ -68,6 +68,28 @@ figure.chart figcaption span { display:inline-flex; align-items:center; gap:6px;
 .main-k { width:9px; height:9px; border-radius:50%; background:var(--signal); }
 .close-k { width:9px; height:9px; border-radius:50%; border:1.5px solid var(--flare); }
 .line-k { width:16px; height:2px; background:var(--signal); }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+figure.cmap { margin:10px 0 0; }
+figure.cmap table { width:100%; table-layout:fixed; border-collapse:collapse; }
+figure.cmap col.nm { width:38%; }
+@media (min-width:760px) { figure.cmap col.nm { width:240px; } }
+figure.cmap tr.once th { color:var(--text-2); font-weight:400; font-style:italic; }
+figure.cmap thead th { color:var(--text-3); font-size:11px; font-weight:500; font-variant-numeric:tabular-nums; padding:0 0 6px; text-align:center; white-space:nowrap; overflow:visible; }
+figure.cmap thead th abbr { text-decoration:none; }
+figure.cmap tbody th { text-align:left; font-size:13px; font-weight:500; padding:7px 8px 7px 0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+figure.cmap tbody tr { border-top:1px solid var(--line); }
+figure.cmap tbody tr:last-child { border-bottom:1px solid var(--line); }
+figure.cmap td { text-align:center; padding:0; height:32px; }
+figure.cmap td a { display:flex; align-items:center; justify-content:center; height:32px; text-decoration:none; }
+figure.cmap td a:focus-visible { outline:2px solid var(--signal); outline-offset:-2px; border-radius:4px; }
+.m { display:inline-block; width:12px; height:12px; border-radius:50%; flex:none; vertical-align:middle; }
+.m.close { background:var(--ink); box-shadow:0 0 0 2px var(--paper), 0 0 0 3.5px var(--flare); }
+.m.timed { background:var(--text-2); width:9px; height:9px; }
+.m.billed { border:1.5px solid var(--text-3); width:9px; height:9px; }
+figure.cmap figcaption { display:flex; flex-wrap:wrap; gap:6px 16px; margin:10px 0 0; color:var(--text-3); font-size:12px; }
+figure.cmap figcaption span { display:inline-flex; align-items:center; gap:7px; }
+@media (max-width:520px) { figure.cmap.dense .m { width:8px; height:8px; } figure.cmap.dense .m.close { box-shadow:0 0 0 1.5px var(--paper), 0 0 0 2.75px var(--flare); } figure.cmap.dense .m.timed, figure.cmap.dense .m.billed { width:6px; height:6px; } }
+@media (max-width:420px) { figure.cmap tbody th { font-size:12px; } .m { width:10px; height:10px; } .m.timed, .m.billed { width:8px; height:8px; } }
 .fests { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px; margin-top:12px; }
 article.fest { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:14px 16px 6px; min-width:0; }
 article.fest h4 { margin:0 0 10px; font-size:16px; font-weight:600; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
