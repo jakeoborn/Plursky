@@ -520,11 +520,14 @@ function photoLookupName(name) {
   s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "").replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "").replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
   return s || raw;
 }
-function getPermanentArtistImage(name) {
+function permanentArtistKey(name) {
   var K = window.PlurskyArtistKey,
     all = window.PLURSKY_ARTIST_PHOTOS;
   var plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
-  var rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
+  return [name, plain].map(n => K.artistKey(n || "")).find(k => all?.[k]) || "";
+}
+function getPermanentArtistImage(name) {
+  var rec = window.PLURSKY_ARTIST_PHOTOS?.[permanentArtistKey(name)];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
   if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol))) return {
@@ -3317,7 +3320,7 @@ function PhotoCreditLink({
   style = {}
 }) {
   var rec = artist ? getPermanentArtistImage(artist) : null;
-  var hash = rec ? "#a-" + window.PlurskyArtistKey.artistKey(artist) : "";
+  var hash = rec ? "#a-" + permanentArtistKey(artist) : "";
   return React.createElement("div", {
     style: {
       textAlign: "center",

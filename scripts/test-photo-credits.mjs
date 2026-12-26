@@ -32,6 +32,15 @@ function problems(html) {
   return out;
 }
 const html = read('photo-credits.html'), bad = problems(html);
+// A billing's link lands on the row of the photo it shows: "Boys Noize Live" on Boys Noize.
+{
+  const src = read('chrome.jsx'), part = n => new RegExp(`function ${n}\\(name\\) \\{[\\s\\S]*?\\n\\}`).exec(src)[0];
+  await import('../data/artist-key.js');
+  const key = new Function('window', `${part('photoLookupName')}\n${part('permanentArtistKey')}\nreturn permanentArtistKey`)({ PlurskyArtistKey: globalThis.PlurskyArtistKey, PLURSKY_ARTIST_PHOTOS: PHOTOS });
+  for (const [billed, want] of [['Boys Noize Live', 'boys-noize'], ['Tycho DJ Set', 'tycho'], ['Martin Garrix', 'martin-garrix'], ['Nobody We Know', '']])
+    if (key(billed) !== want || (want && !html.includes(`id="a-${want}"`))) bad.push(`"${billed}" links to the credit of "${key(billed)}", not "${want}"`);
+  if (!src.includes('"#a-" + permanentArtistKey(artist)')) bad.push('the Photo credit link is not built from the photo it shows');
+}
 const jsx = ['app', 'artist', 'home', 'landing', 'lineup', 'spotify', 'recap-engine', 'map'].map(n => [n, read(`${n}.jsx`)]);
 for (const [n, s] of jsx) if (/<PhotoCredit\b/.test(s)) bad.push(`${n}.jsx: a credit line on a picture`);
 // Every screen that shows ledger photos carries the text link at its foot.

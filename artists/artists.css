@@ -198,6 +198,7 @@ h3 { font-family:var(--f-title); font-weight:800; font-size:21px; letter-spacing
   .hero:has([data-face],.sp) figure.pic.sp { position:absolute; top:96px; right:max(24px,calc(50vw - 456px)); width:min(32vw,320px); margin:0; }
   .hero:has([data-face],.sp) figure.pic.sp img { width:100%; }
   .hero:has([data-face],.sp) .head > div { padding-top:150px; max-width:min(56vw,600px); }
+  .hero.act:has([data-face],.sp) h1 { font-size:clamp(30px,min(8.4vw,calc(82vw / var(--w)),calc(900px / var(--w))),124px); }
 }
 .hero nav.letters { margin-top:22px; }
 @media (min-width:1040px) { .hero nav.letters { flex-wrap:nowrap; gap:4px; } .hero nav.letters a { flex:1; min-width:0; } }

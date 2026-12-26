@@ -6228,7 +6228,7 @@ function RealMap({
           return (
             <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} style={{
               background: on ? "var(--acc)" : "transparent",
-              color: on ? "var(--on-acc)" : "var(--media-ink)", border: "none",
+              color: on ? "var(--on-acc)" : "var(--ink)", border: "none",
               padding: "0 12px", minHeight: 36, borderRadius: 999,
               fontFamily: "var(--f-ui)", fontSize: 11,
               letterSpacing: ".04em", fontWeight: 700,

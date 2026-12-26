@@ -420,12 +420,15 @@ function photoLookupName(name) {
 // billing all find the one reviewed photo. The build
 // validates source, license, attribution and asset hash; localStorage cannot
 // promote an arbitrary URL to permanent artwork.
-function getPermanentArtistImage(name) {
+function permanentArtistKey(name) {
   const K = window.PlurskyArtistKey, all = window.PLURSKY_ARTIST_PHOTOS;
   // A "(... Classics)" billing keeps its own key: the reviewed photo is for the act's
   // main billing (test-artist-photo-ledger), so that set asks Spotify instead.
   const plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
-  const rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
+  return [name, plain].map(n => K.artistKey(n || "")).find(k => all?.[k]) || "";
+}
+function getPermanentArtistImage(name) {
+  const rec = window.PLURSKY_ARTIST_PHOTOS?.[permanentArtistKey(name)];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.sourceUrl) return null;
@@ -2595,7 +2598,7 @@ function PhotoCredit({ credit, style, ...rest }) {
 // act's own row when it has one (its page shows other acts' faces too).
 function PhotoCreditLink({ artist = null, style = {} }) {
   const rec = artist ? getPermanentArtistImage(artist) : null;
-  const hash = rec ? "#a-" + window.PlurskyArtistKey.artistKey(artist) : "";
+  const hash = rec ? "#a-" + permanentArtistKey(artist) : "";
   return (
     <div style={{ textAlign: "center", padding: "8px 0 4px", ...style }}>
       <a href={"https://plursky.com/photo-credits.html" + hash} target="_blank" rel="noopener noreferrer" data-photo-credits-link

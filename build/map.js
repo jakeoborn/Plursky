@@ -7996,7 +7996,7 @@ function RealMap({
       onClick: () => pickStyle(k),
       style: {
         background: on ? "var(--acc)" : "transparent",
-        color: on ? "var(--on-acc)" : "var(--media-ink)",
+        color: on ? "var(--on-acc)" : "var(--ink)",
         border: "none",
         padding: "0 12px",
         minHeight: 36,
