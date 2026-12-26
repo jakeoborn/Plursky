@@ -1140,7 +1140,7 @@
    "top": [
     "Mochakk",
     "Richie Hawtin",
-    "Nina Kraviz"
+    "Vintage Culture"
    ]
   },
   {
@@ -4205,7 +4205,7 @@
    "name": "BottleRock Napa Valley 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "complete_schedule",
+   "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "press",
     "name": "sfstation.com",
@@ -4234,14 +4234,14 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 62,
-    "sets": 62
+    "stages": 0,
+    "artists": 61,
+    "sets": 0
    },
    "top": [
     "The Black Keys",
-    "Grouplove",
-    "Kacey Musgraves"
+    "Kings Of Leon",
+    "The Avett Brothers"
    ]
   },
   {
@@ -7305,7 +7305,7 @@
    "top": [
     "Zedd",
     "Rezz",
-    "Claude Vonstroke"
+    "Diplo"
    ]
   },
   {
@@ -8608,10 +8608,10 @@
    "name": "Decadence Colorado 2014",
    "year": 2014,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "setlist.fm (fan-made)",
+    "kind": "press",
+    "name": "triaddragons.com",
     "scope": "full"
    },
    "days": [
@@ -8627,14 +8627,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 3,
+    "artists": 27,
+    "sets": 28
    },
    "top": [
+    "Armin Van Buuren",
     "Zedd",
-    "Kaskade",
-    "Disclosure"
+    "W&W"
    ]
   },
   {
@@ -8644,11 +8644,11 @@
    "name": "Decadence Colorado 2013",
    "year": 2013,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
-    "scope": "partial"
+    "name": "triaddragons.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -8663,14 +8663,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 18,
-    "sets": 0
+    "stages": 5,
+    "artists": 31,
+    "sets": 31
    },
    "top": [
-    "Pretty Lights",
     "Tiesto",
-    "Bassnectar"
+    "Above & Beyond",
+    "Nervo"
    ]
   },
   {
@@ -8680,10 +8680,10 @@
    "name": "Decadence Colorado 2012",
    "year": 2012,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
+    "name": "triaddragons.com",
     "scope": "full"
    },
    "days": [
@@ -8696,7 +8696,7 @@
    "counts": {
     "stages": 2,
     "artists": 14,
-    "sets": 0
+    "sets": 14
    },
    "top": [
     "Zeds Dead",
@@ -15670,7 +15670,7 @@
    "name": "HARD Summer 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "laist.com",
@@ -15686,7 +15686,8 @@
    "counts": {
     "stages": 2,
     "artists": 24,
-    "sets": 0
+    "sets": 23,
+    "billedOnly": 1
    },
    "top": [
     "Green Velvet",
@@ -27469,7 +27470,7 @@
    "name": "Summerfest 2010",
    "year": 2010,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "archive.jsonline.com",
@@ -27535,12 +27536,12 @@
    "counts": {
     "stages": 10,
     "artists": 506,
-    "sets": 0
+    "sets": 515
    },
    "top": [
+    "Cage the Elephant",
     "Passion Pit",
-    "Modest Mouse",
-    "Cage the Elephant"
+    "Thievery Corporation"
    ]
   },
   {
@@ -32484,11 +32485,11 @@
    "name": "Untold 2021",
    "year": 2021,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "monitorulcj.ro",
-    "scope": "partial"
+    "name": "radioimpuls.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32513,9 +32514,10 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 102,
-    "sets": 0
+    "stages": 7,
+    "artists": 191,
+    "sets": 199,
+    "billedOnly": 1
    },
    "top": [
     "Steve Aoki",
@@ -32966,11 +32968,17 @@
    "name": "World Club Dome 2019",
    "year": 2019,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Club Music Circle",
+     "when": "the article names some of its acts, with no stage or time"
+    }
+   ],
    "unofficialSource": {
     "kind": "press",
     "name": "djmag.de",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
@@ -32992,12 +33000,12 @@
    "counts": {
     "stages": 10,
     "artists": 93,
-    "sets": 0
+    "sets": 94
    },
    "top": [
-    "Marshmello",
     "Armin van Buuren",
-    "W&W"
+    "W&W",
+    "Da Tweekaz"
    ]
   },
   {

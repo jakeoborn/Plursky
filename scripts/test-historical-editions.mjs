@@ -2502,7 +2502,7 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   // whose fan timetables keep only the eight main stages (art cars missing),
   // and Primavera Sound 2011, whose published timetable leaves out the
   // adidas Originals stage.
-  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "primavera-sound-2011", "sziget-2010", "sziget-2011"];
+  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "primavera-sound-2011", "sziget-2010", "sziget-2011", "world-club-dome-2019"];
   const selected = Object.values(editions).filter(e => e.completeness === "selected_stages").map(e => e.id).sort();
   ok(JSON.stringify(selected) === JSON.stringify(SELECTED), `selected_stages editions are ${selected.join(", ") || "none"}, want ${SELECTED.join(", ")}`);
   const c14 = editions["coachella-2014"];

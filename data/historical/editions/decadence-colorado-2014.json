@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,45 +18,27 @@
    "label": "Wednesday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "decadence-colorado-2014:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
-   "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "decadence-colorado-2014:global-bass-arena",
+   "name": "Global Bass Arena"
   },
+  {
+   "id": "decadence-colorado-2014:global-dance-arena",
+   "name": "Global Dance Arena"
+  },
+  {
+   "id": "decadence-colorado-2014:deep-garden-arena",
+   "name": "Deep Garden Arena"
+  }
+ ],
+ "artists": [
   {
    "id": "decadence-colorado-2014:bassnectar",
    "name": "Bassnectar",
    "key": "bassnectar",
    "performers": [
     "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:claude-vonstroke",
-   "name": "Claude VonStroke",
-   "key": "claude-vonstroke",
-   "performers": [
-    "claude-vonstroke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -65,89 +47,6 @@
    "key": "disclosure",
    "performers": [
     "disclosure"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:dj-sliink",
-   "name": "DJ Sliink",
-   "key": "dj-sliink",
-   "performers": [
-    "dj-sliink"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:ecotek",
-   "name": "Ecotek",
-   "key": "ecotek",
-   "performers": [
-    "ecotek"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:exmag",
-   "name": "Exmag",
-   "key": "exmag",
-   "performers": [
-    "exmag"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:lindsay-lowend",
-   "name": "Lindsay Lowend",
-   "key": "lindsay-lowend",
-   "performers": [
-    "lindsay-lowend"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:manic-focus",
-   "name": "Manic Focus",
-   "key": "manic-focus",
-   "performers": [
-    "manic-focus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:mustard",
-   "name": "Mustard",
-   "key": "mustard",
-   "performers": [
-    "mustard"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -156,24 +55,54 @@
    "key": "paper-diamond",
    "performers": [
     "paper-diamond"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2014:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
+   "id": "decadence-colorado-2014:claude-von-stroke",
+   "name": "Claude Von Stroke",
+   "key": "claude-von-stroke",
    "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "claude-von-stroke"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:dj-sliink",
+   "name": "DJ Sliink",
+   "key": "dj-sliink",
+   "performers": [
+    "dj-sliink"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:exmag",
+   "name": "Exmag",
+   "key": "exmag",
+   "performers": [
+    "exmag"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:manic-focus",
+   "name": "Manic Focus",
+   "key": "manic-focus",
+   "performers": [
+    "manic-focus"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
    ]
   },
   {
@@ -182,76 +111,38 @@
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2014:bass-physics",
-   "name": "Bass Physics",
-   "key": "bass-physics",
+   "id": "decadence-colorado-2014:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
    "performers": [
-    "bass-physics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "w-and-w"
    ]
   },
   {
-   "id": "decadence-colorado-2014:big-gigantic",
-   "name": "Big Gigantic",
-   "key": "big-gigantic",
+   "id": "decadence-colorado-2014:dj-mustard",
+   "name": "DJ Mustard",
+   "key": "dj-mustard",
    "performers": [
-    "big-gigantic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dj-mustard"
    ]
   },
   {
-   "id": "decadence-colorado-2014:deorro",
-   "name": "Deorro",
-   "key": "deorro",
+   "id": "decadence-colorado-2014:lindsay-lowend",
+   "name": "Lindsay Lowend",
+   "key": "lindsay-lowend",
    "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lindsay-lowend"
    ]
   },
   {
-   "id": "decadence-colorado-2014:emma-hewitt",
-   "name": "Emma Hewitt",
-   "key": "emma-hewitt",
+   "id": "decadence-colorado-2014:lost-empire-and-jon-sidberry",
+   "name": "Lost Empire & Jon Sidberry",
+   "key": "lost-empire-and-jon-sidberry",
    "performers": [
-    "emma-hewitt"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:felix-cartal",
-   "name": "Felix Cartal",
-   "key": "felix-cartal",
-   "performers": [
-    "felix-cartal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lost-empire-and-jon-sidberry"
    ]
   },
   {
@@ -260,11 +151,14 @@
    "key": "flux-pavilion",
    "performers": [
     "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:big-gigantic",
+   "name": "Big Gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
    ]
   },
   {
@@ -273,37 +167,6 @@
    "key": "grizmatik",
    "performers": [
     "grizmatik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2014:madeon",
-   "name": "Madeon",
-   "key": "madeon",
-   "performers": [
-    "madeon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -312,62 +175,328 @@
    "key": "michal-menert",
    "performers": [
     "michal-menert"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "decadence-colorado-2014:snails",
-   "name": "SNAILS",
+   "name": "Snails",
    "key": "snails",
    "performers": [
     "snails"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2014:sultan-shepard",
-   "name": "Sultan + Shepard",
-   "key": "sultan-shepard",
+   "id": "decadence-colorado-2014:bass-physics",
+   "name": "Bass Physics",
+   "key": "bass-physics",
    "performers": [
-    "sultan-shepard"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bass-physics"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
+   "performers": [
+    "kaskade"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:madeon",
+   "name": "Madeon",
+   "key": "madeon",
+   "performers": [
+    "madeon"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:emma-hewitt",
+   "name": "Emma Hewitt",
+   "key": "emma-hewitt",
+   "performers": [
+    "emma-hewitt"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:sultan-and-ned-shepard",
+   "name": "Sultan & Ned Shepard",
+   "key": "sultan-and-ned-shepard",
+   "performers": [
+    "sultan-and-ned-shepard"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:felix-cartal",
+   "name": "Felix Cartal",
+   "key": "felix-cartal",
+   "performers": [
+    "felix-cartal"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2014:illenium-and-said-the-sky",
+   "name": "Illenium & Said The Sky",
+   "key": "illenium-and-said-the-sky",
+   "performers": [
+    "illenium-and-said-the-sky"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:0030:bassnectar",
+   "artistId": "decadence-colorado-2014:bassnectar",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:2320:disclosure",
+   "artistId": "decadence-colorado-2014:disclosure",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "23:20",
+   "end": "00:20"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:2220:paper-diamond",
+   "artistId": "decadence-colorado-2014:paper-diamond",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "22:20",
+   "end": "23:20"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:2120:claude-von-stroke",
+   "artistId": "decadence-colorado-2014:claude-von-stroke",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:2030:dj-sliink",
+   "artistId": "decadence-colorado-2014:dj-sliink",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "20:30",
+   "end": "21:20"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:1945:exmag",
+   "artistId": "decadence-colorado-2014:exmag",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-bass-arena:1900:manic-focus",
+   "artistId": "decadence-colorado-2014:manic-focus",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-dance-arena:0100:ecotek",
+   "artistId": "decadence-colorado-2014:ecotek",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-dance-arena:2330:armin-van-buuren",
+   "artistId": "decadence-colorado-2014:armin-van-buuren",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-dance-arena:2200:zedd",
+   "artistId": "decadence-colorado-2014:zedd",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-dance-arena:2100:w-and-w",
+   "artistId": "decadence-colorado-2014:w-and-w",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-dance-arena:2000:dj-mustard",
+   "artistId": "decadence-colorado-2014:dj-mustard",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:global-dance-arena:1900:lindsay-lowend",
+   "artistId": "decadence-colorado-2014:lindsay-lowend",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d1:deep-garden-arena:1900:lost-empire-and-jon-sidberry",
+   "artistId": "decadence-colorado-2014:lost-empire-and-jon-sidberry",
+   "day": 1,
+   "stageId": "decadence-colorado-2014:deep-garden-arena",
+   "start": "19:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-bass-arena:0100:flux-pavilion",
+   "artistId": "decadence-colorado-2014:flux-pavilion",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "01:00",
+   "end": "02:15"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-bass-arena:2330:big-gigantic",
+   "artistId": "decadence-colorado-2014:big-gigantic",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-bass-arena:2145:grizmatik",
+   "artistId": "decadence-colorado-2014:grizmatik",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "21:45",
+   "end": "23:10"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-bass-arena:2045:michal-menert",
+   "artistId": "decadence-colorado-2014:michal-menert",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-bass-arena:2000:snails",
+   "artistId": "decadence-colorado-2014:snails",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-bass-arena:1900:bass-physics",
+   "artistId": "decadence-colorado-2014:bass-physics",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-bass-arena",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:0045:kaskade",
+   "artistId": "decadence-colorado-2014:kaskade",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "00:45",
+   "end": "02:15"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:2330:madeon",
+   "artistId": "decadence-colorado-2014:madeon",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:2300:emma-hewitt",
+   "artistId": "decadence-colorado-2014:emma-hewitt",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "23:00",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:2200:deorro",
+   "artistId": "decadence-colorado-2014:deorro",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:2100:sultan-and-ned-shepard",
+   "artistId": "decadence-colorado-2014:sultan-and-ned-shepard",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:2000:felix-cartal",
+   "artistId": "decadence-colorado-2014:felix-cartal",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:global-dance-arena:1900:illenium-and-said-the-sky",
+   "artistId": "decadence-colorado-2014:illenium-and-said-the-sky",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:global-dance-arena",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2014:d2:deep-garden-arena:1900:lost-empire-and-jon-sidberry",
+   "artistId": "decadence-colorado-2014:lost-empire-and-jon-sidberry",
+   "day": 2,
+   "stageId": "decadence-colorado-2014:deep-garden-arena",
+   "start": "19:00",
+   "end": "23:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "fan_timetable",
-   "site": "setlist.fm",
-   "url": "https://www.setlist.fm/festival/2014/decadence-2014-6bd6621e.html",
-   "title": "Decadence 2014 Setlists",
-   "publisher": "setlist.fm",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "press",
+   "site": "triaddragons.com",
+   "url": "https://www.triaddragons.com/event.php?event=359",
+   "title": "Decadence 2014",
+   "publisher": "Global Dance",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "42fa8c6b2416d33ac3eb9ac3766ddc65c9cf199e357ed469841d9a7d11f8f8cd",
-   "bytes": 1177
+   "sha256": "ec04c554dd71e4912fb2fe482d32e6c162fe358b593370a4b4733979885ad2df",
+   "bytes": 1170
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.setlist.fm/festival/2014/decadence-2014-6bd6621e.html",
-    "fetchedAt": "2026-12-02",
-    "sha256": "42fa8c6b2416d33ac3eb9ac3766ddc65c9cf199e357ed469841d9a7d11f8f8cd"
+    "page": "schedule",
+    "url": "https://www.triaddragons.com/event.php?event=359",
+    "fetchedAt": "2026-12-26",
+    "sha256": "ec04c554dd71e4912fb2fe482d32e6c162fe358b593370a4b4733979885ad2df"
    }
   ]
  }

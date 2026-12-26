@@ -3,7 +3,7 @@
   "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "festival_site",
+    "kind": "press",
     "site": "triaddragons.com",
     "url": "https://www.triaddragons.com/event.php?event=359",
     "title": "Decadence 2014",
@@ -40,5 +40,106 @@
     "Global Dance Arena",
     "Deep Garden Arena",
     "EDM.com Silent Disco"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "EDM.com Silent Disco",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Need & Necessity",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "EDM.com Silent Disco",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "StéLouse",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "EDM.com Silent Disco",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Keepers.",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "EDM.com Silent Disco",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Proper Motion",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "EDM.com Silent Disco",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "J’Adore",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "EDM.com Silent Disco",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Milky.WAV",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "EDM.com Silent Disco",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Shank Aaron",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "EDM.com Silent Disco",
+      "start": "22:00",
+      "end": "23:00",
+      "billing": "Geodesic",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "EDM.com Silent Disco",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Mosis",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "EDM.com Silent Disco",
+      "start": "21:00",
+      "end": "22:00",
+      "billing": "Oddly Even",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "EDM.com Silent Disco",
+      "start": "20:00",
+      "end": "21:00",
+      "billing": "Smokee",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    }
   ]
 }

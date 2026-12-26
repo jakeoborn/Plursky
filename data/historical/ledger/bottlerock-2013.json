@@ -1,19 +1,19 @@
 {
   "id": "bottlerock-2013",
-  "method": "unofficial_schedule",
+  "method": "unofficial_lineup",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "sfstation.com",
-    "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/amp/",
+    "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/",
     "title": "The BottleRock Napa Festival Schedule, Giveaway",
     "publisher": "SF Station",
     "published": "2013-05-08",
-    "fetchedAt": "2026-12-26",
-    "fetchedVia": "http",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
     "scope": "full",
-    "sha256": "2ddb4414cf41084d28613068387ed9f9b287ad047314860453c781f176b613ee",
-    "bytes": 3712
+    "sha256": "83fac8ea3c8e169d560d499730d6b7e058563c9781f1a339ac08f7c88ef60eb6",
+    "bytes": 3523
   },
   "printed": {
     "days": {
@@ -32,29 +32,14 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-04T05:11:56Z rev 1383690942"
   },
-  "note": "Start times only. The comedy tent is left out.",
+  "note": "SF Station's day-by-day schedule for Thursday to Sunday (9 to 12 May 2013), updated after Furthur withdrew; Wednesday's preview show is not in it, so that day is left out. Stages are not kept (the Saturday list omits one stage heading), the comedy and burlesque acts are left out, and the band X is left out because a one-letter name cannot be checked against the text.",
   "emptyDays": [
     "2013-05-08"
   ],
-  "excluded": [
-    {
-      "day": 3,
-      "stage": "Citi Stage",
-      "start": "18:35",
-      "end": null,
-      "billing": "Hells Belles Burlesque",
-      "why": "A burlesque show, not a music set."
-    }
-  ],
   "verified": {
-    "billings": 62,
-    "inSourceText": true,
-    "sets": 62
+    "billings": 61,
+    "inSourceText": true
   },
-  "stageOrder": [
-    "WillPower Stage",
-    "Citi Stage",
-    "Miner Family Winery Stage"
-  ],
+  "stageOrder": [],
   "dropped": []
 }

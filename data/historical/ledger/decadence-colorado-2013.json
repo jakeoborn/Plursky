@@ -3,7 +3,7 @@
   "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "festival_site",
+    "kind": "press",
     "site": "triaddragons.com",
     "url": "https://www.triaddragons.com/event.php?event=247",
     "title": "Decadence 2013",
@@ -41,5 +41,6 @@
     "Submission Arena",
     "Illumination Arena",
     "Deep House Lounge"
-  ]
+  ],
+  "dropped": []
 }

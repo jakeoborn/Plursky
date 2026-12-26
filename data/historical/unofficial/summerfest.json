@@ -5,7 +5,7 @@
     "year": 2010,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-06-24",
@@ -51,7 +51,13 @@
         "2010-07-04",
         "Sunday"
       ]
-    ]
+    ],
+    "sharedBills": {
+      "stages": [
+        "MARCUS AMPHITHEATER"
+      ],
+      "why": "The source prints one start time for a whole amphitheater bill, so it is when the bill starts, not when each act played."
+    }
   },
   "summerfest-2011": {
     "festivalId": "summerfest",

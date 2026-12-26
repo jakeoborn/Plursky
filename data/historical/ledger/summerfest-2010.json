@@ -1,19 +1,19 @@
 {
   "id": "summerfest-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "archive.jsonline.com",
     "url": "https://archive.jsonline.com/entertainment/musicandnightlife/95423524.html",
-    "title": "Summerfest schedule 2010",
+    "title": "Summerfest 2010 schedule",
     "publisher": "Milwaukee Journal Sentinel",
     "published": "2010-06-02",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "60a200a67cf6dc7f6a0d295ae9b24438d48c54710378fc1b653479d4bb3eecf8",
-    "bytes": 26443
+    "sha256": "825ea51a40e5ff09d03b0e644f4badf8b821e3fb9570e30b9c5300083fe4200d",
+    "bytes": 26207
   },
   "printed": {
     "days": {
@@ -39,10 +39,11 @@
     "evidence": "https://web.archive.org/web/20100618/http://www.summerfest.com/alt/lineupdate.cfm?Date=2010-06-24",
     "published": "2010-06-18"
   },
-  "note": "Full stage-by-stage schedule printed 2 June 2010 (subject to change); set times not kept. Left out: the Children's Theater & PlayZone and SportsZone stages; unnamed contest and showcase slots (battle-of-the-bands winner and Launchpad slots, Battle of the Jammers), opening ceremonies and reception, pre-recorded music, TBA slots, Radio Disney, Chick Singer Night, Tribute to Lil Mel, the American Indian Center Dance Troupe, the garbled entry 'Malea McGuinn S-Tilo Bachata ess', and the American Idol LIVE! tour on 2 July. Tribute descriptions trimmed to the band name (Cheap Rick, Abraxas, Light-Up, Shattered, Reelin' in the Years, Think Floyd USA); 'Purgatory Hill (Pat MacDonald)' and 'STS9 (Sound Tribe Sector 9)' shortened; slot labels before Young DeuceZ and VA Jam Band dropped; named battle-of-the-bands winners kept by name. Amphitheater bills split into their acts. Stage names given without sponsor and radio partners.",
+  "note": "The full schedule by day and stage, with start times only, printed three weeks before the festival.",
   "verified": {
     "billings": 506,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 515
   },
   "stageOrder": [
     "MARCUS AMPHITHEATER",
