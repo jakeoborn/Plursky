@@ -7722,14 +7722,14 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
 
       {/* Now playing (only if today): the board's lifted card. */}
       {day === NOW.night && nowAtStage && (
-        <div onClick={() => onOpenArtist(nowAtStage.id)} className="duo-card duo-lift" style={{
+        <div onClick={() => onOpenArtist(setActs(nowAtStage, state?.saved)[0].id)} data-on-stage-now className="duo-card duo-lift" style={{
           display: "flex", alignItems: "center", gap: 12,
           padding: "10px 12px", marginBottom: 8, cursor: "pointer",
         }}>
-          <DuoAvatar name={nowAtStage.name} size={42} ring="on" />
+          <DuoAvatar name={setActs(nowAtStage, state?.saved).map(a => a.name).join(" + ")} size={42} ring="on" />
           <div style={{ flex: 1, minWidth: 0 }}>
             <DuoLive>On stage now</DuoLive>
-            <div className="duo-headline duo-name" style={{ fontWeight: 700, marginTop: 2 }}>{actDisplayName(nowAtStage.name)}</div>
+            <div className="duo-headline duo-name" style={{ fontWeight: 700, marginTop: 2 }}>{setActsLine(setActs(nowAtStage, state?.saved))}</div>
             <div className="duo-data-s duo-ink2" style={{ marginTop: 2 }}>
               {fmt12(nowAtStage.start)}–{fmt12(nowAtStage.end)}
             </div>

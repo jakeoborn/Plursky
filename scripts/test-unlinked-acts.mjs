@@ -147,6 +147,30 @@ try {
   await page.clock.setFixedTime(new Date("2026-12-27T06:15:00Z"));
   const board = await page.evaluate(() => { try { _nowCache = null; } catch {} return duoStageNowNext().find(r => r.stage.name === "The Vault"); });
   check(board?.onAll?.map(a => a.name).sort().join() === "CUTDWN,Shogun" && board.nextAll.map(a => a.name).join() === "JUNKIE KID", `the stage board names both acts of a shared set (got ${JSON.stringify(board?.onAll?.map(a => a.name))})`);
+  // The strip, the plan card and the map card, with only the second act saved: both are named, the saved one first.
+  const shown = async (at, saved) => { await page.clock.setFixedTime(new Date(at)); return page.evaluate(([saved, stage]) => {
+    try { _nowCache = null; } catch {}
+    const draw = (C, props) => { const host = document.createElement("div"); document.body.append(host); const root = ReactDOM.createRoot(host); let to = null;
+      ReactDOM.flushSync(() => root.render(React.createElement(C, { state: { saved }, setState: s => { to = s.artist; }, ...props })));
+      return { host, tap: el => { ReactDOM.flushSync(() => el.click()); return to; }, end: () => { root.unmount(); host.remove(); } }; };
+    const vault = STAGES.find(s => s.name === stage), a = draw(LiveAcrossStrip, { strip: liveAcrossStages() }), b = draw(DuoPlanCard, { plan: [], onOpenNight() {} });
+    const cell = [...a.host.querySelectorAll("button")][STAGES.indexOf(vault)], card = b.host.querySelector("[data-duo-plan]"), main = card.querySelector("button[aria-label*='Vault']");
+    const out = { strip: cell.innerText.replace(/\s+/g, " "), opens: a.tap(cell), plan: main?.innerText.replace(/\s+/g, " "), label: main?.getAttribute("aria-label"), faces: main?.querySelector("[data-pair]")?.dataset.pair };
+    a.end(); b.end(); return out;
+  }, [saved, "The Vault"]); };
+  const onNow = await shown("2026-12-27T06:15:00Z", [by("Shogun")]), soon = await shown("2026-12-27T05:45:00Z", [by("Shogun")]), alone = await shown("2026-12-27T07:15:00Z", [by("JUNKIE KID")]);
+  check(/Shogun \+ CUTDWN/.test(onNow.strip) && onNow.opens === by("Shogun"), `the live strip names both and opens the saved one (got ${JSON.stringify(onNow)})`);
+  check(/Shogun \+ CUTDWN/.test(onNow.plan) && /^Shogun \+ CUTDWN, The Vault, live/.test(onNow.label) && onNow.faces === "Shogun + CUTDWN", "the plan card names both, with both faces");
+  check(/Shogun \+ CUTDWN/.test(soon.plan), `and before it starts (got ${soon.plan})`);
+  check(/JUNKIE KID/.test(alone.strip) && !/\+/.test(alone.strip + alone.plan) && !alone.faces, `control: a set of one act names one (got ${JSON.stringify(alone)})`);
+  await page.clock.setFixedTime(new Date("2026-12-27T06:15:00Z"));
+  const mapCard = await page.evaluate(([c, s]) => {
+    try { _nowCache = null; } catch {}
+    const host = document.createElement("div"); document.body.append(host); const root = ReactDOM.createRoot(host), no = () => {}; let to = null;
+    ReactDOM.flushSync(() => root.render(React.createElement(StageLineupSheet, { stage: STAGES.find(x => x.name === "The Vault"), nowAtStage: ARTISTS.find(a => a.id === c), walk: { lo: 1, hi: 2 }, dist: 1, distM: null, peek: false, setPeek: no, onClose: no, onOpenArtist: id => { to = id; }, onGoHere: no, stageSaved: false, onToggleSave: no, state: { saved: [s] }, setState: no })));
+    const el = host.querySelector("[data-on-stage-now]"), text = el?.innerText.replace(/\s+/g, " "); el?.click(); root.unmount(); host.remove(); return { text, to };
+  }, [by("CUTDWN"), by("Shogun")]);
+  check(/Shogun \+ CUTDWN/.test(mapCard.text) && mapCard.to === by("Shogun"), `the map's card for the stage names both (got ${JSON.stringify(mapCard)})`);
   await page.clock.setFixedTime(new Date("2026-12-24T18:00:00Z"));
 
   // The guide says "Save the acts you want to see": saving works.
