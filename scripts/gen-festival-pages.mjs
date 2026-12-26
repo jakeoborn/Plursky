@@ -1144,9 +1144,16 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const indexable = pageIndexable(entry, ds);
   // The title promises only the sections this page renders.
   const promised = [hasTimes && 'Set Times', names.length && 'Lineup', mapHtml && 'Map'].filter(Boolean);
-  const titleTail = promised.length
-    ? promised.join(', ').replace(/, ([^,]*)$/, ' &amp; $1')
-    : 'Dates &amp; Venue';
+  // Until set times exist, the title answers what people look up next: how
+  // many acts are announced and when it is. The name already carries the year,
+  // so a date range that ends in that same year drops it.
+  const year = (cfg.name.match(/\b(20\d{2})$/) || [])[1];
+  const titleDates = dates ? String(cfg.dates || '').replace(year ? new RegExp(`,? ${year}$`) : /$^/, '') : '';
+  const sections = promised.join(', ').replace(/, ([^,]*)$/, ' &amp; $1');
+  const titleTail = hasTimes ? sections
+    : names.length ? `${sections}: ${billedN(cfg, names.length)}${titleDates ? `, ${esc(titleDates)}` : ''}`
+      : titleDates ? `${mapHtml ? 'Dates &amp; Map' : 'Dates'}: ${esc(titleDates)}`
+        : sections || 'Dates &amp; Venue';
   // Does THIS festival's data back "find stages on a live map"?
   // map.jsx picks the real map on `mapImage && gpsAnchors.length >= 3` and
   // otherwise falls back to the SVG TopDownMap — which, with no placed stages,
@@ -1877,13 +1884,15 @@ for (const entry of REG) {
 const INDEX = path.join(root, 'index.html');
 let idx = readFileSync(INDEX, 'utf8');
 // Descriptive anchor text: "<festival> set times" once a schedule exists,
-// "<festival> lineup" until then. The bare name told a crawler nothing about
+// "<festival> lineup" once acts are announced, "<festival> dates" until then.
+// The bare name told a crawler nothing about
 // what the target page answers, and it is the homepage — the highest-authority
 // internal link surface on the site. The verb tracks `a.start` rather than a
 // hand-kept list, so an anchor cannot promise set times a page does not carry.
 const anchorText = (f) => {
-  const timed = scheduleActs(DS[f.config.id]?.artists).some(a => a.start && a.start !== '');
-  return `${f.config.name} ${timed ? 'set times' : 'lineup'}`;
+  const acts = scheduleActs(DS[f.config.id]?.artists);
+  const timed = acts.some(a => a.start && a.start !== '');
+  return `${f.config.name} ${timed ? 'set times' : acts.length ? 'lineup' : 'dates'}`;
 };
 const listHtml = (indent) => REG.map(f =>
   `${indent}<li><a href="/f/${f.config.id}/">${esc(anchorText(f))}</a> — ${esc(f.config.dates)} · ${esc(f.config.location || '')}</li>`
