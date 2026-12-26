@@ -72,10 +72,15 @@ jobs:
       - name: No stray JSX comments
         run: node scripts/test-no-stray-jsx-comments.mjs
 
+      # Types, lint, festival data and iPhone settings, in about ten seconds.
+      # Written from every bug this app has shipped: ops/regressions.json.
+      - name: Fast checks (npm run check)
+        run: node scripts/check.mjs
+
       # Syntax only — no typecheck. Pinned to the repo's devDependency so
       # CI and local agree on what "parses" means.
       - name: JSX parse gate (syntax only, no typecheck)
-        run: npx --yes --package=typescript@6.0.3 tsc --noEmit --allowJs --checkJs false --jsx preserve --skipLibCheck $(git ls-files '*.jsx' ':!ios/**')
+        run: npx --yes --package=typescript@6.0.3 tsc --ignoreConfig --noEmit --allowJs --checkJs false --jsx preserve --skipLibCheck $(git ls-files '*.jsx' ':!ios/**')
 
   # The account can run 40 jobs at once, shared with the plursky.com deploy. A
   # few pull requests at ten parts each filled all 40, and a deploy then sat in

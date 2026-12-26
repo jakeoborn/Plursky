@@ -133,6 +133,20 @@
   "why": "Lollapalooza India 2027's official poster prints RANJ X CLIFR as one billing: left as printed, one act. Whether it is two acts (Ranj and Clifr) is not sourced."
  },
  {
+  "id": "primavera-sound-2027:pv27-s-a-s-s-saoirse-moxie-peach-shanti-celeste",
+  "printed": "S.A.S.S (Saoirse, Moxie, Peach, Shanti Celeste)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Primavera Sound 2027 prints the collective with its four members in brackets: left as printed, one act. Splitting credit to each DJ needs a ruling."
+ },
+ {
+  "id": "electric-forest-2027:ef27-tinzo-jojo",
+  "printed": "Tinzo + Jojo",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "acl-2012:d1:bud-light:1830:florence-the-machine",
   "printed": "Florence + The Machine",
   "reason": "\"+\" billing",
@@ -7343,6 +7357,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:jt",
+  "printed": "JT",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name: Primavera Sound 2027 prints JT, and Portola 2026 bills a JT too. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+ },
+ {
   "id": "key:b3k",
   "printed": "B3K",
   "reason": "very short name billed at more than one festival brand",
@@ -7464,6 +7485,20 @@
  {
   "id": "key:tdj",
   "printed": "TDJ",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:due",
+  "printed": "Due",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:mk",
+  "printed": "MK",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -7597,13 +7632,6 @@
  {
   "id": "key:ame",
   "printed": "Ame",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:mk",
-  "printed": "MK",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -8374,13 +8402,6 @@
  {
   "id": "key:giu",
   "printed": "Giu",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:due",
-  "printed": "Due",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."

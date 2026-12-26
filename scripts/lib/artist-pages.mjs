@@ -8,13 +8,24 @@
 // careers.json billing row: [id, festIdx, date, stage, start, end, setTag, role,
 //   closing, mainStage, partners, published, openEnd, liveId, date2?, billStart? (0: time disputed)]
 
-// Indexed: a timed 2026 set, or billings in two or more editions. Collisions
+// Generated: a timed 2026 set, or billings in two or more editions. Collisions
 // under review get no page.
 export function pageEligible(a, festivals) {
   if (!a || a.pending) return { ok: false, why: 'under review' };
   const timed26 = a.b.some(r => festivals[r[1]]?.year === 2026 && r[4]);
   const editions = new Set(a.b.map(r => festivals[r[1]]?.id)).size;
   return timed26 || editions >= 2 ? { ok: true } : { ok: false, why: 'one edition, no timed 2026 set' };
+}
+
+// Which of those pages search engines are asked to list. An act billed at only
+// a few editions has little on its page that its festivals' own pages don't
+// already show, so it stays on the site, linked as before, but carries
+// <meta name="robots" content="noindex, follow"> and stays out of
+// sitemap-artists.xml. This one number is the whole rule: 1 lists every page
+// again. It never changes which pages exist or what links to them.
+export const INDEX_MIN_EDITIONS = 2;
+export function pageListed(a, festivals, min = INDEX_MIN_EDITIONS) {
+  return pageEligible(a, festivals).ok && new Set(a.b.map(r => festivals[r[1]]?.id)).size >= min;
 }
 
 export function artistPageKeys(careers) {
