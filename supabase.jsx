@@ -574,6 +574,8 @@ async function sbPush(artistIds, tries = 0) {
     row.meta.saved_by_festival[fid] = _mergeFestival(lists[fid], server, fid, marks);
   }
   row.artist_ids = row.meta.saved_by_festival[open] || (Array.isArray(server.artist_ids) ? server.artist_ids : []);
+  row.meta.dm_secret = _isDmSecret(serverMeta.dm_secret) && serverMeta.dm_secret !== _dmDead() ? serverMeta.dm_secret : _dmSecret();
+  _dmAdopt(row.meta.dm_secret);
   row.meta.removed_at = marks.removed;
   row.meta.saved_at = marks.saved;
   // Saves from before that map existed, or from an older app: one list that does
@@ -785,6 +787,7 @@ function _mergeStored(key, old, now, keepOld) {
     });
     return JSON.stringify(_mergeCloudMoments(b, a).local);
   }
+  if (key === "plursky_dm_pins_v1") return JSON.stringify(keepOld ? { ...b, ...a } : { ...a, ...b }); // an id met signed out never replaces one already known
   if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
   // At every depth: attendance is festival, then night, then the list.
   const join = (x, y) => {
@@ -1034,6 +1037,7 @@ function _mergeNotes(local, cloud, marks) {
 // what was removed elsewhere goes.
 function _applyCloudRow(cloud, setState) {
   const read = (key) => { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch { return {}; } };
+  _dmAdopt(cloud.meta?.dm_secret);
   const marks = _savedMarks(cloud);
   const notes = _mergeNotes(read("artist_notes_v1"), cloud, marks);
   const open = _openFestivalId();
@@ -1227,9 +1231,9 @@ const _STORAGE_KEY_CLASSES = {
   ],
   secret: [
     "spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes",
-    "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state",
+    "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1",
   ],
-  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
+  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   // Set tracking's evidence stores (GPS runs, taps, corrections, kept receipts, stage anchors
   // with lat/lng) never leave the phone; only chrome.jsx reads them. Globs, so
   // this file never names their keys. The verdicts they produce are exported
@@ -1767,7 +1771,7 @@ function _presNotify() {
 // (15-feature program #2): no lat/lng goes out, and none is kept from a
 // crewmate on an older version that still sends it.
 function _crewLocPayload(l) {
-  return { pid: l.pid, name: l.name, fid: l.fid || null, stageId: l.stageId || null, color: l.color, pingCode: l.pingCode, ts: l.ts || Date.now() };
+  return { pid: l.pid, name: l.name, fid: l.fid || null, stageId: l.stageId || null, color: l.color, pingCode: l.pingCode, dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined, ts: l.ts || Date.now() };
 }
 function _broadcastMyLoc() {
   if (!_presCh || !_myLoc || !_presenceGuard()) return;
@@ -1783,7 +1787,8 @@ function sbPresenceJoin({ name, stageId }) {
 
   let pingCode;
   try { pingCode = localStorage.getItem("ping_code") || undefined; } catch {}
-  _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, pingCode, ts: Date.now() };
+  _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, pingCode, dm: _dmShown, ts: Date.now() };
+  sbDMReady();
   _syncStageHeadcount();
   _armShareExpiry();
 
@@ -1792,6 +1797,7 @@ function sbPresenceJoin({ name, stageId }) {
     // Someone shared their location → merge into the snapshot
     .on("broadcast", { event: "loc" }, ({ payload }) => {
       if (!payload?.pid || payload.pid === _presMyId || payload.fid !== _crewFid()) return;
+      _dmSeen(payload.pid, payload.dm);
       _presSnap[payload.pid] = _crewLocPayload(payload);
       _presNotify();
     })
@@ -2373,10 +2379,10 @@ function sbGetCrewCount(artistId) {
 // trust model: anyone with the code can read/write. The thread is read through
 // crew_thread(code), never from the table. See SQL block at top of file.
 
-async function sbCrewFetchMessages(code, limit = 50) {
-  if (!_sb || !code) return [];
+async function sbCrewFetchMessages(code, limit = 50, orNull) { // orNull: tell a failure from an empty room
+  if (!_sb || !code) return orNull ? null : [];
   const { data, error } = await _sb.rpc("crew_thread", { p_code: code, p_limit: limit });
-  if (error) return [];
+  if (error) return orNull ? null : [];
   return (data || []).slice().reverse(); // ascending for render
 }
 
@@ -2392,17 +2398,26 @@ const OUTBOX_KEY = "plursky_outbox_v1";
 function sbOutboxList() {
   try { return JSON.parse(localStorage.getItem(OUTBOX_KEY) || "[]"); } catch { return []; }
 }
+// Answers whether the phone really kept it: a message is only "waiting" if so.
 function sbOutboxAdd(entry) {
-  const list = sbOutboxList();
-  list.push({
-    id: Date.now() + "_" + Math.random().toString(36).slice(2, 8),
-    ts: Date.now(),
-    attempts: 0,
-    ...entry,
-  });
-  try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
+  const e = { id: _outId(), ts: Date.now(), attempts: 0, ...entry };
+  _outKept.push(e);
+  if (_outStore()) return true;
+  _outKept = _outKept.filter(x => x !== e);
+  return false;
 }
+// Sends storage had no room for stay in memory while they are tried, and move
+// into it, in order, as soon as there is room.
+let _outKept = [];
+function _outStore() {
+  const list = [...sbOutboxList(), ..._outKept.map(e => e.key ? { ...e, key: _dmKeyOf(e.key) } : e)];
+  if (!_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) || sbOutboxList().length < list.length) return false;
+  _outKept = [];
+  return true;
+}
+const _outId = () => Date.now() + "_" + Math.random().toString(36).slice(2, 8);
 function sbOutboxRemove(id) {
+  _outKept = _outKept.filter(e => e.id !== id);
   const list = sbOutboxList().filter(e => e.id !== id);
   try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
 }
@@ -2432,26 +2447,62 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
 let _outboxDraining = false;
 async function sbOutboxDrain() {
   if (_outboxDraining) return;
+  if (_dmOld().length) sbDMReady(); // a move that had no signal
   _outboxDraining = true;
   try {
-    const list = sbOutboxList();
-    for (const e of list) {
-      if (e.type !== "crew_msg") continue;
-      const { error, refused } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
-      if (!error) {
-        sbOutboxRemove(e.id);
-      } else if (refused) {
-        sbOutboxRemove(e.id); // or it would hold up every message behind it
-        window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
-      } else {
-        sbOutboxBumpAttempts(e.id);
-        // Stop on first failure — likely still offline. Try again later.
-        break;
-      }
-    }
+    // In turn, but a slow one is left to finish by itself while the next begins.
+    for (const talk of new Set(_outAll().map(_outTalk))) await Promise.race([_outLine(talk), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
   } finally {
     _outboxDraining = false;
   }
+}
+// Each conversation has one line. Its messages go out one at a time in the
+// order written, and one that cannot go yet holds up only its own line.
+const _OUT_PATIENCE_MS = 8000;
+const _outLines = new Map();
+const _outAsked = new Map(); // sends whose screen waits for the answer
+const _outTalk = (e) => e.type === "dm" ? sbDMRoomCode(e.pid, e.presId) : e.code;
+const _outAll = () => [...sbOutboxList(), ..._outKept].filter(e => e.type === "crew_msg" || e.type === "dm");
+function _outLine(talk) {
+  if (!_outLines.has(talk)) _outLines.set(talk, _outRun(talk));
+  return _outLines.get(talk);
+}
+async function _outRun(talk) {
+  await null; // the line is known by now
+  try {
+    const tried = new Set(); // read again each time: one written meanwhile goes too
+    // Once the page is leaving, the list may already be the next person's.
+    for (let e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+      tried.add(e.id);
+      if (!await _outSend(e)) return;
+    }
+  } finally {
+    _outLines.delete(talk);
+  }
+}
+// Sends one, and answers whether the next in its line may go. One sent again
+// because its answer was lost has the same id, and dm_send keeps the first.
+async function _outSend(e) {
+  const dm = e.type === "dm" ? e : _dmWaiting(e), key = dm && (dm.key || _dmSecret());
+  let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: e.name, p_body: e.body, p_send_id: e.id }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  if (sent.missing) {
+    if (_dmPinOf(dm.presId)?.used) { sbOutboxBumpAttempts(e.id); return false; } // stays private; it waits
+    sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
+  }
+  const { error, refused, dead, data } = sent, asked = _outAsked.has(e.id);
+  if (dead && !asked && _dmKeyOf(key) === _dmSecret()) {
+    _dmRefused(_dmSecret()); // this phone starts again; with no room to do that yet, it waits
+    return false;
+  }
+  if (error && !refused) { sbOutboxBumpAttempts(e.id); return false; } // likely still offline
+  sbOutboxRemove(e.id); // a refused one too, or it would hold up every message behind it
+  if (!error) window.plurskyNoteNetQueued?.(false);
+  if (asked) _outAsked.set(e.id, { error: error || null, queued: false, ...(data != null && { id: "d" + data }) });
+  else if (error) {
+    window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+    if (e.chat) window.plurskyNotSent?.(e.chat, e.id); // it waited, so its chat still says so
+  }
+  return !dead;
 }
 
 let _outboxInitialized = false;
@@ -2472,7 +2523,7 @@ async function sbCrewSendMessage(code, pid, name, body) {
   if (!trimmed) return { error: "empty", queued: false };
   // No Supabase yet — queue and let the drainer pick it up later.
   if (!_sb) {
-    sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
+    if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
     return { error: null, queued: true };
   }
   const { error, refused } = await _sbCrewInsertRaw(code, pid, name, trimmed);
@@ -2482,8 +2533,8 @@ async function sbCrewSendMessage(code, pid, name, body) {
     // the caller this was queued (not a true permanent failure) so the
     // optimistic stub shows "⏱ QUEUED" instead of "FAILED · TAP TO RETRY"
     // (which would create a duplicate when the drainer eventually succeeds).
-    sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
     window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
     return { error: null, queued: true };
   }
   window.plurskyNoteNetQueued?.(false);
@@ -2503,27 +2554,275 @@ function sbCrewSubscribeMessages(code, onMessage) {
   return () => { try { _sb.removeChannel(ch); } catch {} };
 }
 
-// ── Persisted 1:1 DMs (v132) ──────────────────────────────────
-// Piggyback on crew_messages with `crew_code = dm-${sortedPidA}-${sortedPidB}`
-// so 1:1 friend threads survive reloads AND offline gaps (vs the previous
-// ephemeral broadcast channel). The sorted-pair key means both sides
-// compute the same room id without coordinating.
-//
-// The crew_messages RLS policy was widened in v132 to allow crew_code
-// length up to 40 — see the SQL doc at top of file. Until that ALTER
-// POLICY has been run on a project, sbDMSend will fail with
-// "violates row-level security policy".
+// ── Direct messages ───────────────────────────────────────────
+// Each person holds a secret and shares only its fingerprint, the DM id their
+// crew sees. Reading or sending takes the secret (dm_open, dm_send), and the
+// server names the thread's live channel.
+// Signed in, the secret is kept in the person's own cloud row (sbPush), so a
+// new phone has the same threads. A friend on an older version has no DM id,
+// and a server without the functions says so: both use the older room.
+const _DM_KEY = "plursky_dm_secret_v1";
+const _DM_OLD_KEY = "plursky_dm_old_v1";
+const _DM_PINS_KEY = "plursky_dm_pins_v1";
+const _DM_DEAD_KEY = "plursky_dm_dead_v1";
+const _isDmSecret = (v) => typeof v === "string" && /^[0-9a-f]{64}$/.test(v);
+const _isDmId = (v) => typeof v === "string" && /^d_[0-9a-f]{32}$/.test(v);
+let _dmMine = { secret: null, id: null };
+let _dmShown = null; // the id the crew may be told (sbDMReady)
+// A new secret storage had no room for. It would be gone after a reload, so its
+// id is not announced and the older room is used until it is stored.
+let _dmFull = null;
+function _dmKeep(secret) {
+  _dmFull = _withRoom(() => localStorage.setItem(_DM_KEY, secret)) ? null : secret;
+}
+function _dmSecret() {
+  let s = _dmFull;
+  if (s) {
+    _dmKeep(s);
+    if (!_dmFull) setTimeout(() => { sbDMReady(); for (const t of _dmThreads) t.again(); }, 0); // stored at last
+    return s;
+  }
+  try { s = localStorage.getItem(_DM_KEY); } catch {}
+  if (_isDmSecret(s)) return s;
+  s = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2, "0")).join("");
+  _dmKeep(s);
+  return s;
+}
+// The account's copy wins, so two phones end up with one. The replaced one's
+// threads are moved over on the server (_dmMoveOld), unless accounts share this
+// phone: then it may be another person's, and this one starts again under a new
+// crew id, since friends keep the old one to the old secret. With no room to remember the replaced
+// one, nothing changes yet; the next sync tries again.
+function _dmAdopt(secret) {
+  if (!_isDmSecret(secret) || secret === _dmDead() || secret === _dmSecret()) return;
+  const shared = _storedKeys().some(k => k.startsWith("plursky_aside_v1")), was = _dmSecret();
+  if (!shared && !(_dmRekey(was, secret) && _dmReplaced(was))) return;
+  if (!_withRoom(() => localStorage.setItem(_DM_KEY, secret))) return;
+  _dmFull = null;
+  if (shared) { try { localStorage.removeItem("plursky_pid"); } catch {} return _restart(); }
+  _dmMine = { secret: null, id: null };
+  sbDMReady();
+}
+// A waiting message keeps its writer's secret, so it is never sent as the next
+// person on this phone. When that same person's secret is replaced, what waits
+// is rewritten before anything else changes, and _dmNext leads one that is on
+// its way at that moment to the new secret, however often it changes.
+const _dmNext = new Map();
+function _dmRekey(from, to) {
+  const list = sbOutboxList();
+  if (list.some(e => e.key === from) && !_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e))))) return false;
+  _dmNext.set(from, to); _dmNext.delete(to); // the last one leads nowhere
+  return true;
+}
+function _dmKeyOf(key) {
+  while (key !== _dmSecret() && _dmNext.has(key)) key = _dmNext.get(key);
+  return key;
+}
+// Sends as the writer of `key`. A secret replaced while the message was on its
+// way is refused by the server, and the same message goes again at once under
+// the new one, so nothing written after it can get there first.
+async function _dmSendAs(key, args) {
+  for (;;) {
+    const k = _dmKeyOf(key), r = await _dmCall("dm_send", args, k);
+    if (!r.dead || _dmKeyOf(key) === k) return r;
+  }
+}
+// One an earlier version left for the older room, when its friend now has a
+// private thread and the same person is still here.
+function _dmWaiting(e) {
+  let pid = null; try { pid = localStorage.getItem("plursky_pid"); } catch {}
+  if (!/^dm-/.test(e.code) || e.pid !== pid || _dmFull) return null;
+  const all = { ..._dmPins(), ..._dmPinsNow }, presId = Object.keys(all).find(k => sbDMRoomCode(e.pid, k) === e.code);
+  return presId ? { to: all[presId].id, presId } : null;
+}
+// The server refuses a secret that was moved to another. If this phone still
+// uses one, it starts again with a new secret and crew id, and never takes the
+// refused one back from the account.
+function _dmDead() { try { return localStorage.getItem(_DM_DEAD_KEY); } catch { return null; } }
+function _dmRefused(secret) {
+  if (secret !== _dmSecret() || !_withRoom(() => localStorage.setItem(_DM_DEAD_KEY, secret))) return false;
+  try { localStorage.removeItem(_DM_KEY); localStorage.removeItem("plursky_pid"); } catch {}
+  _restart();
+  return true;
+}
+function _dmOld() { try { return (JSON.parse(localStorage.getItem(_DM_OLD_KEY)) || []).filter(_isDmSecret); } catch { return []; } }
+function _dmReplaced(secret) {
+  return _withRoom(() => localStorage.setItem(_DM_OLD_KEY, JSON.stringify([...new Set([..._dmOld(), secret])])));
+}
+let _dmMoving = null;
+// Resolves to how many were moved, or null while some still wait.
+function _dmMoveOld() {
+  return _dmMoving || (_dmMoving = (async () => {
+    let moved = 0;
+    for (let old; (old = _dmOld()[0]);) { // read each time: another can be replaced meanwhile
+      if (old !== _dmSecret()) { const r = await _dmCall("dm_move", { p_old: old }); if (r.error) return null; moved++; }
+      const left = _dmOld().filter(s => s !== old);
+      try { left.length ? localStorage.setItem(_DM_OLD_KEY, JSON.stringify(left)) : localStorage.removeItem(_DM_OLD_KEY); } catch {}
+      if (_dmOld()[0] === old) return null; // no room, or the page is leaving
+    }
+    return moved;
+  })().finally(() => { _dmMoving = null; }));
+}
+async function sbDMId() {
+  const secret = _dmSecret();
+  if (_dmMine.secret !== secret) { const h = await _sha256Hex(secret); _dmMine = { secret, id: "d_" + h.slice(0, 32) }; }
+  return _dmMine.id;
+}
+// The crew learns it with the next location ping, once old threads are moved:
+// their phones ask the server whether the change is real.
+async function sbDMReady() {
+  try {
+    const moved = await _dmMoveOld(), id = await sbDMId();
+    if (moved === null || _dmFull) return;
+    _dmShown = id;
+    if (_myLoc && _myLoc.dm !== id) { _myLoc = { ..._myLoc, dm: id }; _broadcastMyLoc(); }
+    if (moved) for (const t of _dmThreads) t.again();
+  } catch {}
+}
+// The first DM id seen for
+// a person is kept ({ id, used, back }), and after that only the server's word that
+// the same person moved changes it. used: a private thread was opened with them,
+// so nothing to them goes to the older room again. back: they wrote in it, so
+// nothing from them comes from the older room again.
+function _dmPins() { try { return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(_DM_PINS_KEY)) || {}).filter(([, p]) => _isDmId(p?.id))); } catch { return {}; } }
+const _dmPinsNow = {}; // the same, when storage has no room
+const _dmAsked = new Map();
+const _dmThreads = new Set();
+function _dmPinOf(presId) { return _dmPinsNow[presId] || _dmPins()[presId] || null; }
+function _dmPin(presId, id, { used, back } = {}) {
+  const pin = { id, ...(used ? { used: 1 } : {}), ...(back ? { back: 1 } : {}) }, all = _dmPins();
+  _dmPinsNow[presId] = pin; delete all[presId]; all[presId] = pin; // newest last
+  // Only people never written with make room, so a long list never pushes a friend out.
+  const spare = Object.keys(all).filter(k => !all[k].used); for (const k of spare.slice(0, Math.max(0, spare.length - 200))) delete all[k];
+  _withRoom(() => localStorage.setItem(_DM_PINS_KEY, JSON.stringify(all)));
+}
+function _dmReopen(presId) { for (const t of _dmThreads) if (t.presId === presId) t.again(); }
+function _dmSeen(presId, id) {
+  const pin = _dmPinOf(presId);
+  if (!_isDmId(id) || id === pin?.id) return;
+  if (!pin) { _dmPin(presId, id); return _dmReopen(presId); }
+  if (Date.now() - (_dmAsked.get(presId) || 0) < 60000) return;
+  _dmAsked.set(presId, Date.now());
+  _dmCall("dm_open", { p_other: pin.id, p_limit: 1 }).then(r => {
+    const now = r.data?.other;
+    if (_isDmId(now) && now !== pin.id) { _dmPin(presId, now, pin); _dmReopen(presId); }
+  }).catch(() => {});
+}
+// What the crew announces counts only for someone with no kept id.
+function _dmTo(friend) {
+  if (_dmFull) return null;
+  const pin = _dmPinOf(friend.presId);
+  return pin ? pin.id : _isDmId(friend.dm) ? friend.dm : null;
+}
+async function _dmCall(fn, args, secret = _dmSecret()) {
+  if (!_sb) return { error: "offline" };
+  try {
+    const { data, error } = await _sb.rpc(fn, { p_secret: secret, ...args });
+    const dead = error?.code === "28000";
+    if (dead) setTimeout(() => _dmRefused(secret), 0); // after the caller has marked its message: nothing is stored once the page restarts
+    const missing = /^(PGRST202|42883)$/.test(error?.code || "");
+    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42)/.test(error?.code || "") };
+  } catch (e) { return { error: e?.message || "network" }; }
+}
+// The older room, named after both crew ids.
 function sbDMRoomCode(idA, idB) {
   return `dm-${[idA, idB].sort().join("-")}`;
 }
-async function sbDMFetchMessages(myPid, otherPid, limit = 100) {
-  return sbCrewFetchMessages(sbDMRoomCode(myPid, otherPid), limit);
+// Opens the thread with one friend ({ presId, dm }). onRows gets server rows to
+// add, and "d" for the private thread or "" for the older room: on opening,
+// again each time the live channel comes up, and after either person's id
+// changes; it answers false when it could not store them. onMessage gets each
+// new one. With no signal it keeps trying. Returns a stop function.
+function sbDMThread(myPid, friend, onRows, onMessage) {
+  let turn = 0, stop = null, stopOlder = null, timer = null, timerOlder = null;
+  const quiet = () => { clearTimeout(timer); clearTimeout(timerOlder); stop?.(); stopOlder?.(); stop = stopOlder = null; };
+  const begin = () => {
+    quiet();
+    const mine = ++turn, on = () => mine === turn;
+    const code = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
+    const later = (f) => { clearTimeout(timer); timer = setTimeout(f, _DM_RETRY_MS); };
+    // The older room is read until the
+    // friend has written in the private thread, which shows their phone uses it,
+    // and once more then, for what they said before. Its live channel, like the
+    // private one, only says to ask the server.
+    const done = () => !!to && !!_dmPinOf(friend.presId)?.back;
+    // One read at a time. Anything that asks during a read gets another after it,
+    // so the last one started after the last thing heard.
+    let wrote = false, reading = false, again = false;
+    const heard = new Set();
+    const older = async (id) => {
+      if (id != null) heard.add(id);
+      if (reading) { again = true; return; }
+      clearTimeout(timerOlder);
+      if (!on() || done()) return;
+      reading = true;
+      for (;;) {
+        again = false;
+        const last = wrote, rows = await sbCrewFetchMessages(code, 100, true).catch(() => null);
+        if (!on()) return;
+        if (!rows) { timerOlder = setTimeout(older, _DM_RETRY_MS); break; }
+        for (const m of rows) if (heard.delete(m.id)) onMessage(m);
+        const stored = onRows(rows, "") !== false;
+        if (again) continue;
+        if (stored && last) { _dmPin(friend.presId, to, { used: 1, back: 1 }); stopOlder?.(); stopOlder = null; }
+        break;
+      }
+      reading = false;
+    };
+    if (!done()) stopOlder = sbCrewSubscribeMessages(code, m => older(m.id)); // before the first read, so nothing falls between
+    if (!to) return older();
+    // Rows come under DM ids; the screen knows people by crew id. "d" keeps
+    // their numbers apart from the older room's.
+    const load = async (id) => {
+      const r = await _dmCall("dm_open", { p_other: to, p_limit: 100 });
+      if (!on() || r.error) return r;
+      const me = r.data.me, rows = (r.data.messages || []).map(m => ({ ...m, id: "d" + m.id, sender_pid: m.sender_pid === me ? myPid : friend.presId }));
+      const row = id && rows.find(m => m.id === id);
+      if (row) onMessage(row);
+      onRows(rows, "d");
+      wrote = rows.some(m => m.sender_pid !== myPid); older();
+      return r;
+    };
+    const reload = async (id) => { const r = await load(id); if (on() && r.error && !r.refused) later(reload); };
+    const open = async () => {
+      const r = await load();
+      if (!on()) return;
+      const pin = _dmPinOf(friend.presId);
+      if (r.missing && !pin?.used) return older();
+      if (r.error) { if (!r.refused) later(open); return; }
+      if (!pin?.used) _dmPin(friend.presId, to, { ...pin, used: 1 });
+      const ch = _sb.channel(r.data.channel)
+        // What arrives here only
+        // says to ask the server, and the server's copy is shown.
+        .on("broadcast", { event: "msg" }, ({ payload }) => { if (on()) reload("d" + payload?.id); })
+        .on("broadcast", { event: "moved" }, () => { if (on()) begin(); })
+        .subscribe(status => { if (status === "SUBSCRIBED" && on()) reload(); });
+      stop = () => { try { _sb.removeChannel(ch); } catch {} };
+    };
+    open();
+  };
+  const t = { presId: friend.presId, again: begin };
+  _dmThreads.add(t); begin();
+  return () => { _dmThreads.delete(t); turn++; quiet(); };
 }
-async function sbDMSend(myPid, otherPid, myName, body) {
-  return sbCrewSendMessage(sbDMRoomCode(myPid, otherPid), myPid, myName, body);
-}
-function sbDMSubscribe(myPid, otherPid, onMessage) {
-  return sbCrewSubscribeMessages(sbDMRoomCode(myPid, otherPid), onMessage);
+const _DM_RETRY_MS = 5000;
+// Kept on the phone first, then sent in its turn. Nothing is lost if the app
+// closes on the way, and it stays its writer's, whoever signs in meanwhile.
+async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
+  const text = (body || "").trim().slice(0, 500), talk = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
+  if (!text) return { error: "empty", queued: false };
+  const e = { id, ts: Date.now(), attempts: 0, pid: myPid, name: myName, body: text, chat: friend.id,
+    ...(to ? { type: "dm", key: _dmSecret(), to, presId: friend.presId } : { type: "crew_msg", code: talk }) };
+  _outAsked.set(e.id, null);
+  if (!sbOutboxAdd(e)) _outKept.push(e);
+  await _outLine(talk);
+  const answer = _outAsked.get(e.id);
+  _outAsked.delete(e.id);
+  if (answer) return answer;
+  window.plurskyNoteNetQueued?.(true);
+  if (!_outKept.includes(e) || _outStore()) return { error: null, queued: true };
+  sbOutboxRemove(e.id);
+  return { error: "no_room", queued: false };
 }
 
 // ─── Live Share links ───────────────────────────────────────────
@@ -4119,7 +4418,7 @@ Object.assign(window, {
   sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, sbGetCrewCount,
   sbCrewFetchMessages, sbCrewSendMessage, sbCrewSubscribeMessages,
   sbCrewReportMessage, sbGetBlockedPids, sbIsBlocked, sbBlockPid, sbUnblockPid,
-  sbDMRoomCode, sbDMFetchMessages, sbDMSend, sbDMSubscribe,
+  sbDMRoomCode, sbDMThread, sbDMSend, sbDMId, sbDMReady,
   sbOutboxList, sbOutboxDrain, sbOutboxInit,
   sbGenerateShareToken, sbLiveShareStart, sbLiveShareUpdate, sbLiveShareStop, sbLiveShareFetch,
   joinStagePresence, leaveStagePresence,

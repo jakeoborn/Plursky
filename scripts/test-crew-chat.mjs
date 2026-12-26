@@ -22,14 +22,12 @@ const _sb = {
   removeChannel: () => { removed++; },
 };
 const ctx = vm.createContext({ _sb });
-vm.runInContext(["async function sbCrewFetchMessages(", "function sbCrewSubscribeMessages(", "function sbDMRoomCode(", "async function sbDMFetchMessages("].map(slice).join("\n"), ctx);
+vm.runInContext(["async function sbCrewFetchMessages(", "function sbCrewSubscribeMessages("].map(slice).join("\n"), ctx);
 const plain = (x) => JSON.parse(JSON.stringify(x));
 
 reply = { data: [{ id: 2, body: "b" }, { id: 1, body: "a" }], error: null };
 assert.deepEqual(plain(await ctx.sbCrewFetchMessages("ROOMAA")), [{ id: 1, body: "a" }, { id: 2, body: "b" }]);
 assert.deepEqual(plain(calls.at(-1)), ["rpc", "crew_thread", { p_code: "ROOMAA", p_limit: 50 }]);
-await ctx.sbDMFetchMessages("p_2", "p_1");
-assert.deepEqual(plain(calls.at(-1)), ["rpc", "crew_thread", { p_code: "dm-p_1-p_2", p_limit: 100 }]);
 reply = { data: null, error: { message: "x" } };
 assert.deepEqual(plain(await ctx.sbCrewFetchMessages("ROOMAA")), []);
 assert.deepEqual(plain(await ctx.sbCrewFetchMessages("")), []);
@@ -47,12 +45,12 @@ stop(); assert.equal(removed, 1);
 // behind it go out. A lost connection keeps them all.
 const store = new Map(), said = [], sent = [];
 let answer = () => ({ error: null });
-const box = vm.createContext({
+const box = vm.createContext({ setTimeout,
   localStorage: { getItem: (k) => store.get(k) ?? null, setItem: (k, v) => store.set(k, v) },
   window: { plurskyToast: (t) => said.push(t) },
   _sb: { from: () => ({ insert: async (row) => { const r = answer(row); if (!r.error) sent.push(row.body); return r; } }) },
 });
-vm.runInContext('const OUTBOX_KEY = "o"; let _outboxDraining = false;\n' + ["function sbOutboxList(", "function sbOutboxAdd(", "function sbOutboxRemove(", "function sbOutboxBumpAttempts(", "async function _sbCrewInsertRaw(", "async function sbOutboxDrain(", "async function sbCrewSendMessage("].map(slice).join("\n"), box);
+vm.runInContext('let _leaving = false; const _dmOld = () => [], _dmWaiting = () => null, _withRoom = w => { try { w(); return true; } catch { return false; } };\n' + src.slice(src.indexOf('const OUTBOX_KEY = "'), src.indexOf("// ── Direct messages ──")), box);
 const queue = (body) => box.sbOutboxAdd({ type: "crew_msg", code: "ROOMAA", pid: "p", name: "Bo", body });
 ["one", "bad", "two"].forEach(queue);
 answer = () => ({ error: { message: "TypeError: Failed to fetch", code: "" } });
@@ -61,4 +59,4 @@ answer = (row) => (row.body === "bad" ? { error: { message: "check", code: "2351
 await box.sbOutboxDrain(); assert.deepEqual(sent, ["one", "two"]); assert.equal(box.sbOutboxList().length, 0);
 assert.deepEqual(said, ['Not sent: "bad"']);
 assert.deepEqual(plain(await box.sbCrewSendMessage("ROOMAA", "p", "Bo", "bad")), { error: "check", queued: false });
-console.log("Crew chat client: 14 checks passed");
+console.log("Crew chat client: 13 checks passed");
