@@ -232,6 +232,7 @@
   {"id": "live-5", "commit": "this change", "what": "set reminders used the phone's time zone", "guards": ["test:test-past-breakages"]},
   {"id": "live-6", "commit": "this change", "what": "searching a weekday found another day", "guards": ["lint:plursky/no-festival-literal", "test:test-past-breakages"]},
   {"id": "live-7", "commit": "this change", "what": "set-starting screen and photo buttons unreadable in Light", "guards": ["lint:plursky/no-fixed-ink"]},
-  {"id": "live-8", "commit": "this change", "what": "the first tap back to the opening map style did nothing", "guards": ["test:test-past-breakages"]}
+  {"id": "live-8", "commit": "this change", "what": "the first tap back to the opening map style did nothing", "guards": ["test:test-past-breakages"]},
+  {"id": "msg-1", "commit": "this change", "what": "a waiting message was dropped when the server answered with a setup error", "guards": ["test:test-private-messages"]}
  ]
 }
