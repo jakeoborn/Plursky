@@ -277,8 +277,8 @@ function WellnessPill() {
   }, [bsActive]);
   var hyd = computeHydration(w.lastDrink);
   var restMin = Math.floor((Date.now() - w.lastRest) / 60000);
-  var hydColor = hyd > 70 ? "#34d399" : hyd > 40 ? "#f59a36" : "#f87171";
-  var restColor = restMin < 75 ? "rgba(247,237,224,0.85)" : restMin < 120 ? "#f59a36" : "#f87171";
+  var hydColor = hyd > 70 ? "var(--success)" : hyd > 40 ? "var(--warn)" : "var(--alert)";
+  var restColor = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   var drank = () => {
     var nw = {
       ...w,
@@ -298,7 +298,6 @@ function WellnessPill() {
     setTick(t => t + 1);
   };
   var restLabel = restMin < 60 ? `${restMin}m` : `${Math.floor(restMin / 60)}h${(restMin % 60).toString().padStart(2, "0")}`;
-  var restColorLight = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   return React.createElement(React.Fragment, null, React.createElement("button", {
     onClick: () => setOpen(o => !o),
     style: {
@@ -340,7 +339,7 @@ function WellnessPill() {
     }
   }), React.createElement("span", {
     style: {
-      color: restColorLight,
+      color: restColor,
       fontWeight: 700
     }
   }, restLabel)), open && React.createElement("div", {
@@ -376,7 +375,7 @@ function WellnessPill() {
       color: "var(--muted)",
       marginBottom: 6
     }
-  }, "WELLNESS · DESERT DEFAULTS"), React.createElement("div", {
+  }, "WELLNESS · FROM WHAT YOU LOG"), React.createElement("div", {
     className: "serif",
     style: {
       fontSize: 22,
@@ -430,7 +429,7 @@ function WellnessPill() {
       marginTop: 5,
       lineHeight: 1.4
     }
-  }, hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. ~−1% per 90 sec in the heat."), React.createElement("button", {
+  }, hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. It drops ~1% every 90 sec after your last logged drink."), React.createElement("button", {
     onClick: drank,
     style: {
       marginTop: 8,

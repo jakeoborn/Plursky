@@ -227,8 +227,10 @@ function WellnessPill() {
 
   const hyd = computeHydration(w.lastDrink);
   const restMin = Math.floor((Date.now() - w.lastRest) / 60000);
-  const hydColor = hyd > 70 ? "#34d399" : hyd > 40 ? "#f59a36" : "#f87171";
-  const restColor = restMin < 75 ? "rgba(247,237,224,0.85)" : restMin < 120 ? "#f59a36" : "#f87171";
+  // The panel sits on var(--paper), so its colours come from the theme tokens:
+  // fixed hexes tuned for a dark panel left "ON FEET" blank on light paper.
+  const hydColor = hyd > 70 ? "var(--success)" : hyd > 40 ? "var(--warn)" : "var(--alert)";
+  const restColor = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
 
   const drank = () => {
     const nw = { ...w, lastDrink: Date.now() };
@@ -240,7 +242,6 @@ function WellnessPill() {
   };
   const restLabel = restMin < 60 ? `${restMin}m` : `${Math.floor(restMin / 60)}h${(restMin % 60).toString().padStart(2, "0")}`;
 
-  const restColorLight = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   return (
     <>
       <button onClick={() => setOpen(o => !o)} style={{
@@ -259,7 +260,7 @@ function WellnessPill() {
         <span style={{ fontSize: 12 }}>💧</span>
         <span style={{ color: hyd > 70 ? "var(--ink)" : hyd > 40 ? "var(--warn)" : "var(--alert)", fontWeight: 700 }}>{hyd}%</span>
         <span style={{ width: 1, height: 10, background: "var(--line-2)" }}/>
-        <span style={{ color: restColorLight, fontWeight: 700 }}>{restLabel}</span>
+        <span style={{ color: restColor, fontWeight: 700 }}>{restLabel}</span>
       </button>
 
       {open && (
@@ -272,7 +273,7 @@ function WellnessPill() {
             boxShadow: "0 14px 40px rgba(var(--shade-rgb),0.4)",
           }}>
             <div className="mono" style={{ fontSize: 10, letterSpacing: 1.6, color: "var(--muted)", marginBottom: 6 }}>
-              WELLNESS · DESERT DEFAULTS
+              WELLNESS · FROM WHAT YOU LOG
             </div>
             <div className="serif" style={{ fontSize: 22, lineHeight: 1.05, marginBottom: 12 }}>
               Take care of you.
@@ -288,7 +289,7 @@ function WellnessPill() {
                 <div style={{ width: `${hyd}%`, height: "100%", background: hydColor, borderRadius: 6, transition: "width .35s" }}/>
               </div>
               <div style={{ fontSize: 10, color: "var(--muted)", marginTop: 5, lineHeight: 1.4 }}>
-                {hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. ~−1% per 90 sec in the heat."}
+                {hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. It drops ~1% every 90 sec after your last logged drink."}
               </div>
               <button onClick={drank} style={{
                 marginTop: 8, width: "100%",
