@@ -299,7 +299,7 @@ assert.deepEqual([asked(await say("q2")), group(), left()], [[null, false], ["q0
 }
 // The thread on screen.
 function screen(src) {
-  const c = vm.createContext({}); vm.runInContext(src.match(/^const _msgNo = .*$/m)[0] + fn(src, "function _joinThread(") + fn(src, "function _isLater("), c); const join = (t, r) => plain(c._joinThread(t, r)), me = (text, o) => ({ from: "me", text, ts: 5, status: "sent", ...o });
+  const c = vm.createContext({}); vm.runInContext(SRC.match(/^function _wholeText.*$/m)[0] + "\n" + src.match(/^const _msgNo = .*$/m)[0] + fn(src, "function _joinThread(") + fn(src, "function _isLater("), c); const join = (t, r) => plain(c._joinThread(t, r)), me = (text, o) => ({ from: "me", text, ts: 5, status: "sent", ...o });
   assert.deepEqual(join([me("here")], []), [me("here")], "a reload built before my message keeps it");
   assert.deepEqual(join([{ id: 1, from: "them", text: "old", ts: 1 }], []).length, 1, "an empty answer clears nothing");
   assert.deepEqual(join([me("here", { status: "queued" })], [me("here", { id: "d4" })]), [me("here", { id: "d4" })], "a waiting message becomes its server copy");
@@ -308,6 +308,7 @@ function screen(src) {
   assert.deepEqual(join([me("mine", { ts: 9 })], [me("from my iPad", { id: "d2", ts: 7 })]).map(m => m.text), ["from my iPad", "mine"], "one from another phone is added, in order");
   assert.equal(join([me("ok", { id: "d1" })], [me("ok", { id: "d2" })]).length, 2, "a later message with the same words is its own");
   assert.equal(join([me("OMW", { ts: 9e8 })], [me("OMW", { id: "d9", ts: 1 })]).length, 2, "last week's quick reply does not replace today's");
+  assert.equal(c._joinThread([me("cut\ud83d")], [me("cut", { id: "d8", ts: 1 })], true).length, 1, "one put right as it was sent is the same message");
   assert.equal(c._joinThread([me("hi", { ts: 9e8 })], [me("hi", { id: "d9", ts: 1 })], true).length, 1, "a live copy counts on a phone with a fast clock");
   vm.runInContext(fn(src, "function _threadAfter("), c); // the numbers decide when known
   assert.deepEqual(plain(c._threadAfter([{ id: 4 }, { id: "d9" }, { id: "d7" }, {}], { "": 0, d: 0 })), { "": 4, d: 9 });
@@ -419,6 +420,7 @@ if (process.argv.includes("--self-test")) {
   for (const [name, [a, b]] of Object.entries({
     "sent twice shown once": ["m.id == null && m.from", "m.from"],
     "waiting message shown twice": ["if (i >= 0) out[i] = r; else out.push(r);", "out.push(r);"],
+    "one put right as it went shown twice": ["_wholeText(m.text) === r.text", "m.text === r.text"],
     "an old message takes a new one's place": [" && (live || _isLater(r, m))", ""],
     "a stored number trusted": ["(!heard || n[0] in out)", "true"],
     "a fast clock shows it twice": ["if (after != null) return n[1] > after;", ""],

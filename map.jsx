@@ -139,7 +139,7 @@ function _joinThread(thread, rows, live) {
     return same || m;
   });
   for (const r of fresh.values()) {
-    const i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && m.text === r.text && (live || _isLater(r, m))) : -1;
+    const i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && _wholeText(m.text) === r.text && (live || _isLater(r, m))) : -1;
     if (i >= 0) out[i] = r; else out.push(r);
   }
   return out.sort((a, b) => a.ts - b.ts);
