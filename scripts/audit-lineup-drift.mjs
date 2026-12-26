@@ -159,10 +159,39 @@ export function compareTimes(shipped, official) {
     const hits = idx.get(a.day + "|" + normAct(a.name)) || [];
     if (hits.length !== 1) { unmatched.push(`${a.name} (day ${a.day}${hits.length ? `, ${hits.length} official rows` : ""})`); continue; }
     const o = hits[0];
-    if (o.start && o.end && (o.start !== a.start || o.end !== a.end))
-      changed.push({ day: a.day, name: a.name, ours: `${a.start}-${a.end}`, official: `${o.start}-${o.end}` });
+    // Stages compare only when the caller resolved ours to a printed name.
+    const moved = a.stageName && o.stage && normAct(a.stageName) !== normAct(o.stage);
+    if (o.start && o.end && (o.start !== a.start || o.end !== a.end || moved))
+      changed.push({ day: a.day, name: a.name, ours: `${a.start}-${a.end}${moved ? ` ${a.stageName}` : ""}`, official: `${o.start}-${o.end}${moved ? ` ${o.stage}` : ""}` });
   }
   return { compared: shipped.filter(a => a.start).length - unmatched.length, changed, unmatched };
+}
+
+// Relentless Beats sites (decadencearizona.com/schedule) carry the whole
+// schedule as data in the page's script stream:
+// "schedule":{"days":[…],"byDay":{"day_1":{"<stage>":[{name,startISO,endISO}]}}}.
+// The ISO stamps are local wall clock + offset, so the clock is read as printed.
+// null = the page is not that family (never "no sets").
+export function parseRelentlessSchedule(html) {
+  let data = "";
+  for (const m of String(html).matchAll(/self\.__next_f\.push\(\[1,("(?:[^"\\]|\\.)*")\]\)/g)) try { data += JSON.parse(m[1]); } catch { return null; }
+  const at = data.indexOf('"byDay":{"day_1"');
+  if (at < 0) return null;
+  let i = at + 8, depth = 0, str = false;
+  const from = i;
+  for (; i < data.length; i++) {
+    const c = data[i];
+    if (str) { if (c === "\\") i++; else if (c === '"') str = false; }
+    else if (c === '"') str = true;
+    else if (c === "{") depth++;
+    else if (c === "}" && --depth === 0) { i++; break; }
+  }
+  let byDay; try { byDay = JSON.parse(data.slice(from, i)); } catch { return null; }
+  const clock = iso => (/T(\d{2}:\d{2})/.exec(iso || "") || [])[1] || "";
+  const out = [];
+  for (const [d, stages] of Object.entries(byDay)) for (const [stage, sets] of Object.entries(stages)) for (const s of sets)
+    out.push({ day: +d.replace("day_", ""), stage, artist: s.name, start: clock(s.startISO), end: clock(s.endISO), date: String(s.startISO || "").slice(0, 10) });
+  return out.length ? out : null;
 }
 
 // Insomniac sites have used both patterns; try each before saying "not out".
@@ -208,7 +237,25 @@ async function main() {
         break;
       }
     }
-    if (timed && site && /^https:/.test(site)) {
+    // A festival whose times came from its own schedule page: re-read that page.
+    if (timed && /^https:/.test(c.scheduleSource?.url || "")) {
+      const r = await get(c.scheduleSource.url), sets = r.status === 200 ? parseRelentlessSchedule(r.html) : null;
+      const near = d => dd.some(t => Math.abs(Date.parse(d + "T00:00:00Z") - t) <= 864e5);
+      if (sets && !sets.every(s => near(s.date))) row.timesCheck = { url: r.url, unread: "the schedule page is another edition's" };
+      else if (sets) {
+        const names = Object.fromEntries(((DS[id] || {}).stages || []).map(s => [s.id, s.name]));
+        const ours = ((DS[id] || {}).artists || []).map(a => ({ ...a, stageName: names[a.stage] }));
+        row.timesCheck = { url: r.url, officialSets: sets.length, ...compareTimes(ours, sets) };
+        // The schedule bills the whole night, locals included; the lineup page may not.
+        const billed = new Set(sets.map(s => normAct(s.artist)));
+        if (row.lineup.dropped) row.lineup.dropped = row.lineup.dropped.filter(n => !billed.has(normAct(n)));
+        const have = new Set(ours.map(a => normAct(a.name)));
+        const added = sets.map(s => s.artist).filter(n => !have.has(normAct(n)));
+        if (row.lineup.unread == null) row.lineup.missing = [...new Set([...(row.lineup.missing || []), ...added])];
+        else row.timesCheck.unmatched.push(...added.map(n => `${n} (official only)`));
+      }
+    }
+    if (timed && !row.timesCheck && site && /^https:/.test(site)) {
       // Page day-k is config day k (as fetch-insomniac-settimes assumes without --first-day).
       const origin = new URL(site).origin, base = new URL(site).pathname.replace(/\/$/, "");
       for (const p of [...new Set(SET_TIME_PATHS.flatMap(x => [base + x, x]))]) {
@@ -229,7 +276,7 @@ async function main() {
     const l = row.lineup;
     console.log(`${id}: ${l.unread ? `lineup UNREAD (${l.unread})` : `missing ${l.missing ? l.missing.length : "n/a"} · dropped ${l.dropped.length}`}${row.setTimes ? ` · SET TIMES OUT (${row.setTimes.day1Sets} on day 1) at ${row.setTimes.url}` : ""}${row.staleSetTimes ? ` · set-times page is ANOTHER EDITION (${row.staleSetTimes.sample}) at ${row.staleSetTimes.url}` : ""}${row.timesCheck ? (row.timesCheck.unread ? ` · imported times UNCHECKED (${row.timesCheck.unread})` : ` · imported times: ${row.timesCheck.changed.length} changed of ${row.timesCheck.compared} compared${row.timesCheck.unmatched.length ? `, ${row.timesCheck.unmatched.length} unmatched` : ""}`) : ""}`);
   }
-  const drift = rows.filter(r => (r.lineup.missing?.length || r.lineup.dropped?.length || r.setTimes || r.timesCheck?.changed?.length));
+  const drift = rows.filter(r => (r.lineup.missing?.length || r.lineup.dropped?.length || r.setTimes || r.timesCheck?.changed?.length || r.timesCheck?.unmatched?.length));
   const out = join(ROOT, "reports"); mkdirSync(out, { recursive: true });
   const md = [`# Lineup drift — ${DATE}`, "", `Festivals starting within ${DAYS} days: ${rows.length}. With drift: ${drift.length}. Read-only; nothing in the app changed.`, ""];
   for (const r of [...drift, ...rows.filter(x => !drift.includes(x))]) {
@@ -304,6 +351,19 @@ function selfTest() {
     ok("a moved imported set is CHANGED (Ana Rova 16:00 → 15:30)", t.changed.length === 1 && t.changed[0].name === "Ana Rova" && t.changed[0].official === "15:30-17:15");
     ok("an unchanged set is not reported; same name on another day is not a match", t.changed.every(x => x.name !== "Dom Dolla") && t.compared === 3);
     ok("an imported act the pages no longer print is UNMATCHED, never 'unchanged'", t.unmatched.length === 1 && /Gone Act/.test(t.unmatched[0]));
+  }
+  {
+    // decadencearizona.com/schedule, as its page streams it.
+    const flight = byDay => { const s = JSON.stringify({ schedule: { days: ["day_1"], byDay } }); const cut = s.indexOf("Palace"); // a chunk can end inside the data
+      return [s.slice(0, cut), s.slice(cut)].map(p => `<script>self.__next_f.push([1,${JSON.stringify(p)}])</script>`).join(""); };
+    const set = (name, a, b, d = "30") => ({ name, startISO: `2026-12-${d}T${a}:00-07:00`, endISO: `2026-12-31T${b}:00-07:00` });
+    const rows = parseRelentlessSchedule(flight({ day_1: { "Grand Palace": [set('A "Quoted" } Act', "22:50", "00:05"), set("Roz", "00:10", "01:40", "31")] } }));
+    ok("schedule data split across chunks reads, quotes and braces in a name included", rows?.length === 2 && rows[0].artist === 'A "Quoted" } Act' && rows[0].start === "22:50" && rows[0].end === "00:05" && rows[1].stage === "Grand Palace");
+    ok("a page with no schedule data is null, never an empty schedule", parseRelentlessSchedule("<html></html>") === null && parseRelentlessSchedule(flight({ day_1: { "Grand Palace": [] } })) === null);
+    const us = (stageName, start) => [{ name: "Roz", day: 1, start, end: "01:40", stageName }];
+    ok("same slot, same stage: nothing changed", compareTimes(us("Grand Palace", "00:10"), rows).changed.length === 0);
+    ok("MUTATION: a set moved to another stage is CHANGED", compareTimes(us("The Bazaar", "00:10"), rows).changed[0]?.official === "00:10-01:40 Grand Palace");
+    ok("MUTATION: a set moved in time is CHANGED", compareTimes(us("Grand Palace", "23:10"), rows).changed.length === 1);
   }
   ok("an empty page with one act drops it and claims nothing missing", (() => { const x = diffLineup(["A1"], "<html></html>"); return x.dropped.length === 1 && x.missing === null; })());
   ok("performers splits b2b/b3b and drops parentheticals", performers("A b3b B b3b C (Sunrise Set)").join("|") === "A|B|C");
