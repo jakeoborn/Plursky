@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,955 +23,51 @@
    "label": "Monday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2014:starbucks-stage",
+   "name": "Starbucks Stage"
+  },
+  {
+   "id": "bumbershoot-2014:pavilion-stage",
+   "name": "Pavilion Stage"
+  },
+  {
+   "id": "bumbershoot-2014:fisher-green-stage",
+   "name": "Fisher Green Stage"
+  },
+  {
+   "id": "bumbershoot-2014:end-zone-stage",
+   "name": "End Zone Stage"
+  },
+  {
+   "id": "bumbershoot-2014:fountain-lawn-stage",
+   "name": "Fountain Lawn Stage"
+  },
+  {
+   "id": "bumbershoot-2014:mainstage",
+   "name": "Mainstage"
+  },
+  {
+   "id": "bumbershoot-2014:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "bumbershoot-2014:wu-tang-clan",
-   "name": "Wu-Tang Clan",
-   "key": "wu-tang-clan",
+   "id": "bumbershoot-2014:the-44-s-with-kid-ramos",
+   "name": "The 44’s with Kid Ramos",
+   "key": "the-44-s-with-kid-ramos",
    "performers": [
-    "wu-tang-clan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "the-44-s-with-kid-ramos"
    ]
   },
   {
-   "id": "bumbershoot-2014:elvis-costello-and-the-imposters",
-   "name": "Elvis Costello and the Imposters",
-   "key": "elvis-costello-and-the-imposters",
+   "id": "bumbershoot-2014:aaron-simpson",
+   "name": "Aaron Simpson",
+   "key": "aaron-simpson",
    "performers": [
-    "elvis-costello-and-the-imposters"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:panic-at-the-disco",
-   "name": "Panic! At the Disco",
-   "key": "panic-at-the-disco",
-   "performers": [
-    "panic-at-the-disco"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-afghan-whigs",
-   "name": "the Afghan Whigs",
-   "key": "the-afghan-whigs",
-   "performers": [
-    "the-afghan-whigs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-both",
-   "name": "the Both",
-   "key": "the-both",
-   "performers": [
-    "the-both"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:walk-the-moon",
-   "name": "Walk the Moon",
-   "key": "walk-the-moon",
-   "performers": [
-    "walk-the-moon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:g-easy",
-   "name": "G-Easy",
-   "key": "g-easy",
-   "performers": [
-    "g-easy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:bobby-womack",
-   "name": "Bobby Womack",
-   "key": "bobby-womack",
-   "performers": [
-    "bobby-womack"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:danny-brown",
-   "name": "Danny Brown",
-   "key": "danny-brown",
-   "performers": [
-    "danny-brown"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:polica",
-   "name": "Polica",
-   "key": "polica",
-   "performers": [
-    "polica"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:mac-demarco",
-   "name": "Mac DeMarco",
-   "key": "mac-demarco",
-   "performers": [
-    "mac-demarco"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:big-freedia",
-   "name": "Big Freedia",
-   "key": "big-freedia",
-   "performers": [
-    "big-freedia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:sza",
-   "name": "SZA",
-   "key": "sza",
-   "performers": [
-    "sza"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:yuna",
-   "name": "Yuna",
-   "key": "yuna",
-   "performers": [
-    "yuna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-lonely-forest",
-   "name": "the Lonely Forest",
-   "key": "the-lonely-forest",
-   "performers": [
-    "the-lonely-forest"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:gregory-porter",
-   "name": "Gregory Porter",
-   "key": "gregory-porter",
-   "performers": [
-    "gregory-porter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:sam-lachow",
-   "name": "Sam Lachow",
-   "key": "sam-lachow",
-   "performers": [
-    "sam-lachow"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:shelby-earl",
-   "name": "Shelby Earl",
-   "key": "shelby-earl",
-   "performers": [
-    "shelby-earl"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:youngblood-hawke",
-   "name": "Youngblood Hawke",
-   "key": "youngblood-hawke",
-   "performers": [
-    "youngblood-hawke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:ra-scion",
-   "name": "RA Scion",
-   "key": "ra-scion",
-   "performers": [
-    "ra-scion"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:donnie-and-joe-emerson",
-   "name": "Donnie & Joe Emerson",
-   "key": "donnie-and-joe-emerson",
-   "performers": [
-    "donnie-and-joe-emerson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:fly-moon-royalty",
-   "name": "Fly Moon Royalty",
-   "key": "fly-moon-royalty",
-   "performers": [
-    "fly-moon-royalty"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:grayskul",
-   "name": "Grayskul",
-   "key": "grayskul",
-   "performers": [
-    "grayskul"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:tomo-nakayama",
-   "name": "Tomo Nakayama",
-   "key": "tomo-nakayama",
-   "performers": [
-    "tomo-nakayama"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:iska-dhaaf",
-   "name": "Iska Dhaaf",
-   "key": "iska-dhaaf",
-   "performers": [
-    "iska-dhaaf"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:mctuff",
-   "name": "McTuff",
-   "key": "mctuff",
-   "performers": [
-    "mctuff"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:naomi-wachira",
-   "name": "Naomi Wachira",
-   "key": "naomi-wachira",
-   "performers": [
-    "naomi-wachira"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:evan-flory-barnes-infinity-upright",
-   "name": "Evan Flory Barnes + Infinity Upright!",
-   "key": "evan-flory-barnes-infinity-upright",
-   "performers": [
-    "evan-flory-barnes-infinity-upright"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:cataldo",
-   "name": "Cataldo",
-   "key": "cataldo",
-   "performers": [
-    "cataldo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:cumulus",
-   "name": "Cumulus",
-   "key": "cumulus",
-   "performers": [
-    "cumulus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:dude-york",
-   "name": "Dude York",
-   "key": "dude-york",
-   "performers": [
-    "dude-york"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:modern-kin",
-   "name": "Modern Kin",
-   "key": "modern-kin",
-   "performers": [
-    "modern-kin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:otieno-terry",
-   "name": "Otieno Terry",
-   "key": "otieno-terry",
-   "performers": [
-    "otieno-terry"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-replacements",
-   "name": "The Replacements",
-   "key": "the-replacements",
-   "performers": [
-    "the-replacements"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-head-and-the-heart",
-   "name": "the Head and the Heart",
-   "key": "the-head-and-the-heart",
-   "performers": [
-    "the-head-and-the-heart"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:schoolboy-q",
-   "name": "Schoolboy Q",
-   "key": "schoolboy-q",
-   "performers": [
-    "schoolboy-q"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:los-lobos",
-   "name": "Los Lobos",
-   "key": "los-lobos",
-   "performers": [
-    "los-lobos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:bootsy-collins",
-   "name": "Bootsy Collins",
-   "key": "bootsy-collins",
-   "performers": [
-    "bootsy-collins"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-dismemberment-plan",
-   "name": "the Dismemberment Plan",
-   "key": "the-dismemberment-plan",
-   "performers": [
-    "the-dismemberment-plan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:luscious-jackson",
-   "name": "Luscious Jackson",
-   "key": "luscious-jackson",
-   "performers": [
-    "luscious-jackson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:pickwick",
-   "name": "Pickwick",
-   "key": "pickwick",
-   "performers": [
-    "pickwick"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:kishi-bashi",
-   "name": "Kishi Bashi",
-   "key": "kishi-bashi",
-   "performers": [
-    "kishi-bashi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:red-fang",
-   "name": "Red Fang",
-   "key": "red-fang",
-   "performers": [
-    "red-fang"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:big-star-s-third",
-   "name": "Big Star’s Third",
-   "key": "big-star-s-third",
-   "performers": [
-    "big-star-s-third"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:iamsu",
-   "name": "Iamsu!",
-   "key": "iamsu",
-   "performers": [
-    "iamsu"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:gregory-alan-isakov",
-   "name": "Gregory Alan Isakov",
-   "key": "gregory-alan-isakov",
-   "performers": [
-    "gregory-alan-isakov"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:charlie-musselwhite",
-   "name": "Charlie Musselwhite",
-   "key": "charlie-musselwhite",
-   "performers": [
-    "charlie-musselwhite"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:mission-of-burma",
-   "name": "Mission of Burma",
-   "key": "mission-of-burma",
-   "performers": [
-    "mission-of-burma"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:architecture-in-helsinki",
-   "name": "Architecture in Helsinki",
-   "key": "architecture-in-helsinki",
-   "performers": [
-    "architecture-in-helsinki"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-dream-syndicate",
-   "name": "the Dream Syndicate",
-   "key": "the-dream-syndicate",
-   "performers": [
-    "the-dream-syndicate"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:schoolyard-heroes",
-   "name": "Schoolyard Heroes",
-   "key": "schoolyard-heroes",
-   "performers": [
-    "schoolyard-heroes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:san-fermin",
-   "name": "San Fermin",
-   "key": "san-fermin",
-   "performers": [
-    "san-fermin"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:negativland",
-   "name": "Negativland",
-   "key": "negativland",
-   "performers": [
-    "negativland"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:kins",
-   "name": "Kins",
-   "key": "kins",
-   "performers": [
-    "kins"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:polyrhythmics",
-   "name": "Polyrhythmics",
-   "key": "polyrhythmics",
-   "performers": [
-    "polyrhythmics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:illfightyou",
-   "name": "ILLFIGHTYOU",
-   "key": "illfightyou",
-   "performers": [
-    "illfightyou"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:jarv-dee",
-   "name": "Jarv Dee",
-   "key": "jarv-dee",
-   "performers": [
-    "jarv-dee"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:sandrider",
-   "name": "Sandrider",
-   "key": "sandrider",
-   "performers": [
-    "sandrider"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-44-s-with-kirk-eli-fletcher",
-   "name": "the 44’s with Kirk “Eli” Fletcher",
-   "key": "the-44-s-with-kirk-eli-fletcher",
-   "performers": [
-    "the-44-s-with-kirk-eli-fletcher"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:hobosexual",
-   "name": "Hobosexual",
-   "key": "hobosexual",
-   "performers": [
-    "hobosexual"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:falls",
-   "name": "Falls",
-   "key": "falls",
-   "performers": [
-    "falls"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:highlands",
-   "name": "Highlands",
-   "key": "highlands",
-   "performers": [
-    "highlands"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:hermigervill",
-   "name": "Hermigervill",
-   "key": "hermigervill",
-   "performers": [
-    "hermigervill"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:manatee-commune",
-   "name": "Manatee Commune",
-   "key": "manatee-commune",
-   "performers": [
-    "manatee-commune"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:golden-gardens",
-   "name": "Golden Gardens",
-   "key": "golden-gardens",
-   "performers": [
-    "golden-gardens"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:hot-wired-rhythm-band",
-   "name": "Hot Wired Rhythm Band",
-   "key": "hot-wired-rhythm-band",
-   "performers": [
-    "hot-wired-rhythm-band"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:foster-the-people",
-   "name": "Foster the People",
-   "key": "foster-the-people",
-   "performers": [
-    "foster-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:j-cole",
-   "name": "J. Cole",
-   "key": "j-cole",
-   "performers": [
-    "j-cole"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:capital-cities",
-   "name": "Capital Cities",
-   "key": "capital-cities",
-   "performers": [
-    "capital-cities"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:neon-trees",
-   "name": "Neon Trees",
-   "key": "neon-trees",
-   "performers": [
-    "neon-trees"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:real-estate",
-   "name": "Real Estate",
-   "key": "real-estate",
-   "performers": [
-    "real-estate"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:nada-surf",
-   "name": "Nada Surf",
-   "key": "nada-surf",
-   "performers": [
-    "nada-surf"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:the-reverend-horton-heat",
-   "name": "the Reverend Horton Heat",
-   "key": "the-reverend-horton-heat",
-   "performers": [
-    "the-reverend-horton-heat"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "aaron-simpson"
    ]
   },
   {
@@ -980,128 +76,22 @@
    "key": "aer",
    "performers": [
     "aer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2014:twin-shadow",
-   "name": "Twin Shadow",
-   "key": "twin-shadow",
+   "id": "bumbershoot-2014:the-afghan-whigs",
+   "name": "The Afghan Whigs",
+   "key": "the-afghan-whigs",
    "performers": [
-    "twin-shadow"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-afghan-whigs"
    ]
   },
   {
-   "id": "bumbershoot-2014:jonathan-richman",
-   "name": "Jonathan Richman",
-   "key": "jonathan-richman",
+   "id": "bumbershoot-2014:audioh",
+   "name": "Audioh",
+   "key": "audioh",
    "performers": [
-    "jonathan-richman"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:valerie-june",
-   "name": "Valerie June",
-   "key": "valerie-june",
-   "performers": [
-    "valerie-june"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:bomba-estereo",
-   "name": "Bomba Estéreo",
-   "key": "bomba-estereo",
-   "performers": [
-    "bomba-estereo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:hurray-for-the-riff-raff",
-   "name": "Hurray for the Riff Raff",
-   "key": "hurray-for-the-riff-raff",
-   "performers": [
-    "hurray-for-the-riff-raff"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:rose-windows",
-   "name": "Rose Windows",
-   "key": "rose-windows",
-   "performers": [
-    "rose-windows"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:mexican-institute-of-sound",
-   "name": "Mexican Institute of Sound",
-   "key": "mexican-institute-of-sound",
-   "performers": [
-    "mexican-institute-of-sound"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:dahkabrakha",
-   "name": "DahkaBrakha",
-   "key": "dahkabrakha",
-   "performers": [
-    "dahkabrakha"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bumbershoot-2014:campfire-ok",
-   "name": "Campfire Ok",
-   "key": "campfire-ok",
-   "performers": [
-    "campfire-ok"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "audioh"
    ]
   },
   {
@@ -1110,63 +100,110 @@
    "key": "bad-things",
    "performers": [
     "bad-things"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2014:julianna-barwick",
-   "name": "Julianna Barwick",
-   "key": "julianna-barwick",
+   "id": "bumbershoot-2014:bgeezy",
+   "name": "BGeezy",
+   "key": "bgeezy",
    "performers": [
-    "julianna-barwick"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bgeezy"
    ]
   },
   {
-   "id": "bumbershoot-2014:jessica-hernandez-and-the-deltas",
-   "name": "Jessica Hernandez & the Deltas",
-   "key": "jessica-hernandez-and-the-deltas",
+   "id": "bumbershoot-2014:big-freedia",
+   "name": "Big Freedia",
+   "key": "big-freedia",
    "performers": [
-    "jessica-hernandez-and-the-deltas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "big-freedia"
    ]
   },
   {
-   "id": "bumbershoot-2014:jacco-gardner",
-   "name": "Jacco Gardner",
-   "key": "jacco-gardner",
+   "id": "bumbershoot-2014:big-star-s-third",
+   "name": "Big Star’s Third",
+   "key": "big-star-s-third",
    "performers": [
-    "jacco-gardner"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "big-star-s-third"
    ]
   },
   {
-   "id": "bumbershoot-2014:la-luz",
-   "name": "La Luz",
-   "key": "la-luz",
+   "id": "bumbershoot-2014:bomba-estereo",
+   "name": "Bomba Estéreo",
+   "key": "bomba-estereo",
    "performers": [
-    "la-luz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bomba-estereo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:bootsy-collins",
+   "name": "Bootsy Collins",
+   "key": "bootsy-collins",
+   "performers": [
+    "bootsy-collins"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-both",
+   "name": "The Both",
+   "key": "the-both",
+   "performers": [
+    "the-both"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:campfire-ok",
+   "name": "Campfire Ok",
+   "key": "campfire-ok",
+   "performers": [
+    "campfire-ok"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:capital-cities",
+   "name": "Capital Cities",
+   "key": "capital-cities",
+   "performers": [
+    "capital-cities"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:cataldo",
+   "name": "Cataldo",
+   "key": "cataldo",
+   "performers": [
+    "cataldo"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:charlie-musselwhite",
+   "name": "Charlie Musselwhite",
+   "key": "charlie-musselwhite",
+   "performers": [
+    "charlie-musselwhite"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:chimurenga-renaissance",
+   "name": "Chimurenga Renaissance",
+   "key": "chimurenga-renaissance",
+   "performers": [
+    "chimurenga-renaissance"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:craft-spells",
+   "name": "Craft Spells",
+   "key": "craft-spells",
+   "performers": [
+    "craft-spells"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:cumulus",
+   "name": "Cumulus",
+   "key": "cumulus",
+   "performers": [
+    "cumulus"
    ]
   },
   {
@@ -1175,24 +212,190 @@
    "key": "current-swell",
    "performers": [
     "current-swell"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2014:tangerine",
-   "name": "Tangerine",
-   "key": "tangerine",
+   "id": "bumbershoot-2014:dakhabrakha",
+   "name": "DakhaBrakha",
+   "key": "dakhabrakha",
    "performers": [
-    "tangerine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dakhabrakha"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:danny-brown",
+   "name": "Danny Brown",
+   "key": "danny-brown",
+   "performers": [
+    "danny-brown"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:dig-dug",
+   "name": "Dig-Dug",
+   "key": "dig-dug",
+   "performers": [
+    "dig-dug"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-dismemberment-plan",
+   "name": "The Dismemberment Plan",
+   "key": "the-dismemberment-plan",
+   "performers": [
+    "the-dismemberment-plan"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:donnie-and-joe-emerson",
+   "name": "Donnie & Joe Emerson",
+   "key": "donnie-and-joe-emerson",
+   "performers": [
+    "donnie-and-joe-emerson"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-dream-syndicate",
+   "name": "The Dream Syndicate",
+   "key": "the-dream-syndicate",
+   "performers": [
+    "the-dream-syndicate"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:dude-york",
+   "name": "Dude York",
+   "key": "dude-york",
+   "performers": [
+    "dude-york"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:elvis-costello-and-the-imposters",
+   "name": "Elvis Costello and the Imposters",
+   "key": "elvis-costello-and-the-imposters",
+   "performers": [
+    "elvis-costello-and-the-imposters"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:evan-flory-barnes-infinity-upright",
+   "name": "Evan Flory Barnes + Infinity Upright!",
+   "key": "evan-flory-barnes-infinity-upright",
+   "performers": [
+    "evan-flory-barnes-infinity-upright"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:falls",
+   "name": "Falls",
+   "key": "falls",
+   "performers": [
+    "falls"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:first-class",
+   "name": "First Class",
+   "key": "first-class",
+   "performers": [
+    "first-class"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:fly-moon-royalty",
+   "name": "Fly Moon Royalty",
+   "key": "fly-moon-royalty",
+   "performers": [
+    "fly-moon-royalty"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:foster-the-people",
+   "name": "Foster the People",
+   "key": "foster-the-people",
+   "performers": [
+    "foster-the-people"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:g-eazy",
+   "name": "G-Eazy",
+   "key": "g-eazy",
+   "performers": [
+    "g-eazy"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:golden-gardens",
+   "name": "Golden Gardens",
+   "key": "golden-gardens",
+   "performers": [
+    "golden-gardens"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:gold-and-youth",
+   "name": "Gold & Youth",
+   "key": "gold-and-youth",
+   "performers": [
+    "gold-and-youth"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:gravity-lift",
+   "name": "Gravity Lift",
+   "key": "gravity-lift",
+   "performers": [
+    "gravity-lift"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:grayskul",
+   "name": "Grayskul",
+   "key": "grayskul",
+   "performers": [
+    "grayskul"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:gregory-alan-isakov",
+   "name": "Gregory Alan Isakov",
+   "key": "gregory-alan-isakov",
+   "performers": [
+    "gregory-alan-isakov"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:gregory-porter",
+   "name": "Gregory Porter",
+   "key": "gregory-porter",
+   "performers": [
+    "gregory-porter"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-head-and-the-heart",
+   "name": "The Head and the Heart",
+   "key": "the-head-and-the-heart",
+   "performers": [
+    "the-head-and-the-heart"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:hermigervill",
+   "name": "Hermigervill",
+   "key": "hermigervill",
+   "performers": [
+    "hermigervill"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-high-drops",
+   "name": "The High Drops",
+   "key": "the-high-drops",
+   "performers": [
+    "the-high-drops"
    ]
   },
   {
@@ -1201,24 +404,94 @@
    "key": "hoba-hoba-spirit",
    "performers": [
     "hoba-hoba-spirit"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2014:kore-ionz",
-   "name": "Kore Ionz",
-   "key": "kore-ionz",
+   "id": "bumbershoot-2014:hobosexual",
+   "name": "Hobosexual",
+   "key": "hobosexual",
    "performers": [
-    "kore-ionz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hobosexual"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:hook-n-sling",
+   "name": "Hook N Sling",
+   "key": "hook-n-sling",
+   "performers": [
+    "hook-n-sling"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:hot-wired-rhythm-band",
+   "name": "Hot Wired Rhythm Band",
+   "key": "hot-wired-rhythm-band",
+   "performers": [
+    "hot-wired-rhythm-band"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:hurray-for-the-riff-raff",
+   "name": "Hurray for the Riff Raff",
+   "key": "hurray-for-the-riff-raff",
+   "performers": [
+    "hurray-for-the-riff-raff"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:iamsu",
+   "name": "Iamsu!",
+   "key": "iamsu",
+   "performers": [
+    "iamsu"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:illfightyou",
+   "name": "ILLFIGHTYOU",
+   "key": "illfightyou",
+   "performers": [
+    "illfightyou"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:iska-dhaaf",
+   "name": "Iska Dhaaf",
+   "key": "iska-dhaaf",
+   "performers": [
+    "iska-dhaaf"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:j-cole",
+   "name": "J. Cole",
+   "key": "j-cole",
+   "performers": [
+    "j-cole"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:jacco-gardner",
+   "name": "Jacco Gardner",
+   "key": "jacco-gardner",
+   "performers": [
+    "jacco-gardner"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:jarv-dee",
+   "name": "Jarv Dee",
+   "key": "jarv-dee",
+   "performers": [
+    "jarv-dee"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:jessica-hernandez-and-the-deltas",
+   "name": "Jessica Hernandez & the Deltas",
+   "key": "jessica-hernandez-and-the-deltas",
+   "performers": [
+    "jessica-hernandez-and-the-deltas"
    ]
   },
   {
@@ -1227,11 +500,110 @@
    "key": "jessica-pratt",
    "performers": [
     "jessica-pratt"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:johnny-monsoon",
+   "name": "Johnny Monsoon",
+   "key": "johnny-monsoon",
+   "performers": [
+    "johnny-monsoon"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:jonathan-richman",
+   "name": "Jonathan Richman",
+   "key": "jonathan-richman",
+   "performers": [
+    "jonathan-richman"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:julianna-barwick",
+   "name": "Julianna Barwick",
+   "key": "julianna-barwick",
+   "performers": [
+    "julianna-barwick"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:kid-hops",
+   "name": "Kid Hops",
+   "key": "kid-hops",
+   "performers": [
+    "kid-hops"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:kins",
+   "name": "Kins",
+   "key": "kins",
+   "performers": [
+    "kins"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:kishi-bashi",
+   "name": "Kishi Bashi",
+   "key": "kishi-bashi",
+   "performers": [
+    "kishi-bashi"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:kore-ionz",
+   "name": "Kore Ionz",
+   "key": "kore-ionz",
+   "performers": [
+    "kore-ionz"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:la-luz",
+   "name": "La Luz",
+   "key": "la-luz",
+   "performers": [
+    "la-luz"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-lonely-forest",
+   "name": "The Lonely Forest",
+   "key": "the-lonely-forest",
+   "performers": [
+    "the-lonely-forest"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:los-lobos",
+   "name": "Los Lobos",
+   "key": "los-lobos",
+   "performers": [
+    "los-lobos"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:luscious-jackson",
+   "name": "Luscious Jackson",
+   "key": "luscious-jackson",
+   "performers": [
+    "luscious-jackson"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:mac-demarco",
+   "name": "Mac DeMarco",
+   "key": "mac-demarco",
+   "performers": [
+    "mac-demarco"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:manatee-commune",
+   "name": "Manatee Commune",
+   "key": "manatee-commune",
+   "performers": [
+    "manatee-commune"
    ]
   },
   {
@@ -1240,11 +612,86 @@
    "key": "massy-ferguson",
    "performers": [
     "massy-ferguson"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:mavis-staples",
+   "name": "Mavis Staples",
+   "key": "mavis-staples",
+   "performers": [
+    "mavis-staples"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:mctuff",
+   "name": "McTuff",
+   "key": "mctuff",
+   "performers": [
+    "mctuff"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:mexican-institute-of-sound",
+   "name": "Mexican Institute of Sound",
+   "key": "mexican-institute-of-sound",
+   "performers": [
+    "mexican-institute-of-sound"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:mission-of-burma",
+   "name": "Mission of Burma",
+   "key": "mission-of-burma",
+   "performers": [
+    "mission-of-burma"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:modern-kin",
+   "name": "Modern Kin",
+   "key": "modern-kin",
+   "performers": [
+    "modern-kin"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:myon-and-shane-54",
+   "name": "Myon & Shane 54",
+   "key": "myon-and-shane-54",
+   "performers": [
+    "myon-and-shane-54"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:nada-surf",
+   "name": "Nada Surf",
+   "key": "nada-surf",
+   "performers": [
+    "nada-surf"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:naomi-wachira",
+   "name": "Naomi Wachira",
+   "key": "naomi-wachira",
+   "performers": [
+    "naomi-wachira"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:negativland",
+   "name": "Negativland",
+   "key": "negativland",
+   "performers": [
+    "negativland"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:neon-trees",
+   "name": "Neon Trees",
+   "key": "neon-trees",
+   "performers": [
+    "neon-trees"
    ]
   },
   {
@@ -1253,24 +700,174 @@
    "key": "old-man-luedecke",
    "performers": [
     "old-man-luedecke"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bumbershoot-2014:western-haunts",
-   "name": "Western Haunts",
-   "key": "western-haunts",
+   "id": "bumbershoot-2014:otieno-terry",
+   "name": "Otieno Terry",
+   "key": "otieno-terry",
    "performers": [
-    "western-haunts"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "otieno-terry"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:panic-at-the-disco",
+   "name": "Panic! At the Disco",
+   "key": "panic-at-the-disco",
+   "performers": [
+    "panic-at-the-disco"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:pickwick",
+   "name": "Pickwick",
+   "key": "pickwick",
+   "performers": [
+    "pickwick"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:polica",
+   "name": "Polica",
+   "key": "polica",
+   "performers": [
+    "polica"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:polyrhythmics",
+   "name": "Polyrhythmics",
+   "key": "polyrhythmics",
+   "performers": [
+    "polyrhythmics"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:power-up",
+   "name": "Power Up",
+   "key": "power-up",
+   "performers": [
+    "power-up"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:ra-scion",
+   "name": "RA Scion",
+   "key": "ra-scion",
+   "performers": [
+    "ra-scion"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:real-estate",
+   "name": "Real Estate",
+   "key": "real-estate",
+   "performers": [
+    "real-estate"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:red-fang",
+   "name": "Red Fang",
+   "key": "red-fang",
+   "performers": [
+    "red-fang"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-replacements",
+   "name": "The Replacements",
+   "key": "the-replacements",
+   "performers": [
+    "the-replacements"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:the-reverend-horton-heat",
+   "name": "The Reverend Horton Heat",
+   "key": "the-reverend-horton-heat",
+   "performers": [
+    "the-reverend-horton-heat"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:rion",
+   "name": "Rion",
+   "key": "rion",
+   "performers": [
+    "rion"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:rose-windows",
+   "name": "Rose Windows",
+   "key": "rose-windows",
+   "performers": [
+    "rose-windows"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:sam-lachow",
+   "name": "Sam Lachow",
+   "key": "sam-lachow",
+   "performers": [
+    "sam-lachow"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:sandrider",
+   "name": "Sandrider",
+   "key": "sandrider",
+   "performers": [
+    "sandrider"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:san-fermin",
+   "name": "San Fermin",
+   "key": "san-fermin",
+   "performers": [
+    "san-fermin"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:savant",
+   "name": "Savant",
+   "key": "savant",
+   "performers": [
+    "savant"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:schoolboy-q",
+   "name": "Schoolboy Q",
+   "key": "schoolboy-q",
+   "performers": [
+    "schoolboy-q"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:schoolyard-heroes",
+   "name": "Schoolyard Heroes",
+   "key": "schoolyard-heroes",
+   "performers": [
+    "schoolyard-heroes"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:shaprece",
+   "name": "Shaprece",
+   "key": "shaprece",
+   "performers": [
+    "shaprece"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:shelby-earl",
+   "name": "Shelby Earl",
+   "key": "shelby-earl",
+   "performers": [
+    "shelby-earl"
    ]
   },
   {
@@ -1279,38 +876,1232 @@
    "key": "smokey-brights",
    "performers": [
     "smokey-brights"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:sza",
+   "name": "SZA",
+   "key": "sza",
+   "performers": [
+    "sza"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:tangerine",
+   "name": "Tangerine",
+   "key": "tangerine",
+   "performers": [
+    "tangerine"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:tomo-nakayama",
+   "name": "Tomo Nakayama",
+   "key": "tomo-nakayama",
+   "performers": [
+    "tomo-nakayama"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:twin-shadow",
+   "name": "Twin Shadow",
+   "key": "twin-shadow",
+   "performers": [
+    "twin-shadow"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:valerie-june",
+   "name": "Valerie June",
+   "key": "valerie-june",
+   "performers": [
+    "valerie-june"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:walk-the-moon",
+   "name": "Walk the Moon",
+   "key": "walk-the-moon",
+   "performers": [
+    "walk-the-moon"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:we-are-scientists",
+   "name": "We Are Scientists",
+   "key": "we-are-scientists",
+   "performers": [
+    "we-are-scientists"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:western-haunts",
+   "name": "Western Haunts",
+   "key": "western-haunts",
+   "performers": [
+    "western-haunts"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:wu-tang-clan",
+   "name": "Wu-Tang Clan",
+   "key": "wu-tang-clan",
+   "performers": [
+    "wu-tang-clan"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:youngblood-hawke",
+   "name": "Youngblood Hawke",
+   "key": "youngblood-hawke",
+   "performers": [
+    "youngblood-hawke"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:young-karin",
+   "name": "Young Karin",
+   "key": "young-karin",
+   "performers": [
+    "young-karin"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:yuna",
+   "name": "Yuna",
+   "key": "yuna",
+   "performers": [
+    "yuna"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:bobby-womack",
+   "name": "Bobby Womack",
+   "key": "bobby-womack",
+   "performers": [
+    "bobby-womack"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:architecture-in-helsinki",
+   "name": "Architecture in Helsinki",
+   "key": "architecture-in-helsinki",
+   "performers": [
+    "architecture-in-helsinki"
+   ]
+  },
+  {
+   "id": "bumbershoot-2014:highlands",
+   "name": "Highlands",
+   "key": "highlands",
+   "performers": [
+    "highlands"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:1300:the-44-s-with-kid-ramos",
+   "artistId": "bumbershoot-2014:the-44-s-with-kid-ramos",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:2000:aaron-simpson",
+   "artistId": "bumbershoot-2014:aaron-simpson",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:2200:aer",
+   "artistId": "bumbershoot-2014:aer",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:2200:the-afghan-whigs",
+   "artistId": "bumbershoot-2014:the-afghan-whigs",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:1900:audioh",
+   "artistId": "bumbershoot-2014:audioh",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:end-zone-stage:1330:bad-things",
+   "artistId": "bumbershoot-2014:bad-things",
+   "day": 3,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1945:bgeezy",
+   "artistId": "bumbershoot-2014:bgeezy",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:1445:big-freedia",
+   "artistId": "bumbershoot-2014:big-freedia",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:2000:big-star-s-third",
+   "artistId": "bumbershoot-2014:big-star-s-third",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:1815:bomba-estereo",
+   "artistId": "bumbershoot-2014:bomba-estereo",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:2200:bootsy-collins",
+   "artistId": "bumbershoot-2014:bootsy-collins",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:2000:the-both",
+   "artistId": "bumbershoot-2014:the-both",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fountain-lawn-stage:1400:campfire-ok",
+   "artistId": "bumbershoot-2014:campfire-ok",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:mainstage:1430:capital-cities",
+   "artistId": "bumbershoot-2014:capital-cities",
+   "day": 3,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:end-zone-stage:1615:cataldo",
+   "artistId": "bumbershoot-2014:cataldo",
+   "day": 1,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:1445:charlie-musselwhite",
+   "artistId": "bumbershoot-2014:charlie-musselwhite",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:end-zone-stage:1645:chimurenga-renaissance",
+   "artistId": "bumbershoot-2014:chimurenga-renaissance",
+   "day": 3,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:end-zone-stage:1600:craft-spells",
+   "artistId": "bumbershoot-2014:craft-spells",
+   "day": 2,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1500:cumulus",
+   "artistId": "bumbershoot-2014:cumulus",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:1300:current-swell",
+   "artistId": "bumbershoot-2014:current-swell",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:1445:dakhabrakha",
+   "artistId": "bumbershoot-2014:dakhabrakha",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:1630:danny-brown",
+   "artistId": "bumbershoot-2014:danny-brown",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:2130:dig-dug",
+   "artistId": "bumbershoot-2014:dig-dug",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fountain-lawn-stage:2100:the-dismemberment-plan",
+   "artistId": "bumbershoot-2014:the-dismemberment-plan",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:1645:donnie-and-joe-emerson",
+   "artistId": "bumbershoot-2014:donnie-and-joe-emerson",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:1630:the-dream-syndicate",
+   "artistId": "bumbershoot-2014:the-dream-syndicate",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1345:dude-york",
+   "artistId": "bumbershoot-2014:dude-york",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:mainstage:1815:elvis-costello-and-the-imposters",
+   "artistId": "bumbershoot-2014:elvis-costello-and-the-imposters",
+   "day": 1,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:1145:evan-flory-barnes-infinity-upright",
+   "artistId": "bumbershoot-2014:evan-flory-barnes-infinity-upright",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:end-zone-stage:1930:falls",
+   "artistId": "bumbershoot-2014:falls",
+   "day": 2,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:2130:first-class",
+   "artistId": "bumbershoot-2014:first-class",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:1145:fly-moon-royalty",
+   "artistId": "bumbershoot-2014:fly-moon-royalty",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:mainstage:2115:foster-the-people",
+   "artistId": "bumbershoot-2014:foster-the-people",
+   "day": 3,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:1815:g-eazy",
+   "artistId": "bumbershoot-2014:g-eazy",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:1330:golden-gardens",
+   "artistId": "bumbershoot-2014:golden-gardens",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:end-zone-stage:1230:gold-and-youth",
+   "artistId": "bumbershoot-2014:gold-and-youth",
+   "day": 3,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:2000:gravity-lift",
+   "artistId": "bumbershoot-2014:gravity-lift",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:end-zone-stage:1945:grayskul",
+   "artistId": "bumbershoot-2014:grayskul",
+   "day": 1,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:1815:gregory-alan-isakov",
+   "artistId": "bumbershoot-2014:gregory-alan-isakov",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:1500:gregory-porter",
+   "artistId": "bumbershoot-2014:gregory-porter",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:mainstage:2130:the-head-and-the-heart",
+   "artistId": "bumbershoot-2014:the-head-and-the-heart",
+   "day": 2,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:1445:hermigervill",
+   "artistId": "bumbershoot-2014:hermigervill",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:1900:the-high-drops",
+   "artistId": "bumbershoot-2014:the-high-drops",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:1315:hoba-hoba-spirit",
+   "artistId": "bumbershoot-2014:hoba-hoba-spirit",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fountain-lawn-stage:1230:hobosexual",
+   "artistId": "bumbershoot-2014:hobosexual",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:2230:hook-n-sling",
+   "artistId": "bumbershoot-2014:hook-n-sling",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:1145:hot-wired-rhythm-band",
+   "artistId": "bumbershoot-2014:hot-wired-rhythm-band",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:1815:hurray-for-the-riff-raff",
+   "artistId": "bumbershoot-2014:hurray-for-the-riff-raff",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:1830:iamsu",
+   "artistId": "bumbershoot-2014:iamsu",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:end-zone-stage:1400:illfightyou",
+   "artistId": "bumbershoot-2014:illfightyou",
+   "day": 2,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1730:iska-dhaaf",
+   "artistId": "bumbershoot-2014:iska-dhaaf",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:mainstage:1745:j-cole",
+   "artistId": "bumbershoot-2014:j-cole",
+   "day": 3,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:end-zone-stage:2015:jacco-gardner",
+   "artistId": "bumbershoot-2014:jacco-gardner",
+   "day": 3,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:end-zone-stage:1300:jarv-dee",
+   "artistId": "bumbershoot-2014:jarv-dee",
+   "day": 2,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:1445:jessica-hernandez-and-the-deltas",
+   "artistId": "bumbershoot-2014:jessica-hernandez-and-the-deltas",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:1615:jessica-pratt",
+   "artistId": "bumbershoot-2014:jessica-pratt",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:2045:johnny-monsoon",
+   "artistId": "bumbershoot-2014:johnny-monsoon",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:2000:jonathan-richman",
+   "artistId": "bumbershoot-2014:jonathan-richman",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:1730:julianna-barwick",
+   "artistId": "bumbershoot-2014:julianna-barwick",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:2045:kid-hops",
+   "artistId": "bumbershoot-2014:kid-hops",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:end-zone-stage:1700:kins",
+   "artistId": "bumbershoot-2014:kins",
+   "day": 2,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:1500:kishi-bashi",
+   "artistId": "bumbershoot-2014:kishi-bashi",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:1145:kore-ionz",
+   "artistId": "bumbershoot-2014:kore-ionz",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fountain-lawn-stage:1230:la-luz",
+   "artistId": "bumbershoot-2014:la-luz",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fountain-lawn-stage:1530:the-lonely-forest",
+   "artistId": "bumbershoot-2014:the-lonely-forest",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:starbucks-stage:2200:los-lobos",
+   "artistId": "bumbershoot-2014:los-lobos",
+   "day": 2,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:1645:luscious-jackson",
+   "artistId": "bumbershoot-2014:luscious-jackson",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fountain-lawn-stage:1715:mac-demarco",
+   "artistId": "bumbershoot-2014:mac-demarco",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:1215:manatee-commune",
+   "artistId": "bumbershoot-2014:manatee-commune",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "12:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:1145:massy-ferguson",
+   "artistId": "bumbershoot-2014:massy-ferguson",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:2200:mavis-staples",
+   "artistId": "bumbershoot-2014:mavis-staples",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:1315:mctuff",
+   "artistId": "bumbershoot-2014:mctuff",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:1630:mexican-institute-of-sound",
+   "artistId": "bumbershoot-2014:mexican-institute-of-sound",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fountain-lawn-stage:1915:mission-of-burma",
+   "artistId": "bumbershoot-2014:mission-of-burma",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1230:modern-kin",
+   "artistId": "bumbershoot-2014:modern-kin",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:2130:myon-and-shane-54",
+   "artistId": "bumbershoot-2014:myon-and-shane-54",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fountain-lawn-stage:1900:nada-surf",
+   "artistId": "bumbershoot-2014:nada-surf",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:1830:naomi-wachira",
+   "artistId": "bumbershoot-2014:naomi-wachira",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:1715:negativland",
+   "artistId": "bumbershoot-2014:negativland",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fisher-green-stage:2000:neon-trees",
+   "artistId": "bumbershoot-2014:neon-trees",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:1500:old-man-luedecke",
+   "artistId": "bumbershoot-2014:old-man-luedecke",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fountain-lawn-stage:1230:otieno-terry",
+   "artistId": "bumbershoot-2014:otieno-terry",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:mainstage:1445:panic-at-the-disco",
+   "artistId": "bumbershoot-2014:panic-at-the-disco",
+   "day": 1,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:2015:pickwick",
+   "artistId": "bumbershoot-2014:pickwick",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fountain-lawn-stage:1900:polica",
+   "artistId": "bumbershoot-2014:polica",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:1145:polyrhythmics",
+   "artistId": "bumbershoot-2014:polyrhythmics",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1900:power-up",
+   "artistId": "bumbershoot-2014:power-up",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:end-zone-stage:2045:ra-scion",
+   "artistId": "bumbershoot-2014:ra-scion",
+   "day": 1,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fountain-lawn-stage:2100:real-estate",
+   "artistId": "bumbershoot-2014:real-estate",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fountain-lawn-stage:1545:red-fang",
+   "artistId": "bumbershoot-2014:red-fang",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:mainstage:1800:the-replacements",
+   "artistId": "bumbershoot-2014:the-replacements",
+   "day": 2,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:2145:the-reverend-horton-heat",
+   "artistId": "bumbershoot-2014:the-reverend-horton-heat",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:2030:rion",
+   "artistId": "bumbershoot-2014:rion",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fountain-lawn-stage:1530:rose-windows",
+   "artistId": "bumbershoot-2014:rose-windows",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fisher-green-stage:1315:sam-lachow",
+   "artistId": "bumbershoot-2014:sam-lachow",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fountain-lawn-stage:1400:sandrider",
+   "artistId": "bumbershoot-2014:sandrider",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:end-zone-stage:2030:san-fermin",
+   "artistId": "bumbershoot-2014:san-fermin",
+   "day": 2,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:2230:savant",
+   "artistId": "bumbershoot-2014:savant",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:mainstage:1445:schoolboy-q",
+   "artistId": "bumbershoot-2014:schoolboy-q",
+   "day": 2,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fountain-lawn-stage:1730:schoolyard-heroes",
+   "artistId": "bumbershoot-2014:schoolyard-heroes",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:end-zone-stage:1545:shaprece",
+   "artistId": "bumbershoot-2014:shaprece",
+   "day": 3,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:end-zone-stage:1715:shelby-earl",
+   "artistId": "bumbershoot-2014:shelby-earl",
+   "day": 1,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:1345:smokey-brights",
+   "artistId": "bumbershoot-2014:smokey-brights",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fountain-lawn-stage:1400:sza",
+   "artistId": "bumbershoot-2014:sza",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:end-zone-stage:1915:tangerine",
+   "artistId": "bumbershoot-2014:tangerine",
+   "day": 3,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:pavilion-stage:1615:tomo-nakayama",
+   "artistId": "bumbershoot-2014:tomo-nakayama",
+   "day": 1,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:fountain-lawn-stage:1715:twin-shadow",
+   "artistId": "bumbershoot-2014:twin-shadow",
+   "day": 3,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:starbucks-stage:1630:valerie-june",
+   "artistId": "bumbershoot-2014:valerie-june",
+   "day": 3,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:fountain-lawn-stage:2100:walk-the-moon",
+   "artistId": "bumbershoot-2014:walk-the-moon",
+   "day": 1,
+   "stageId": "bumbershoot-2014:fountain-lawn-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:fisher-green-stage:1315:we-are-scientists",
+   "artistId": "bumbershoot-2014:we-are-scientists",
+   "day": 2,
+   "stageId": "bumbershoot-2014:fisher-green-stage",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d3:pavilion-stage:1230:western-haunts",
+   "artistId": "bumbershoot-2014:western-haunts",
+   "day": 3,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:mainstage:2145:wu-tang-clan",
+   "artistId": "bumbershoot-2014:wu-tang-clan",
+   "day": 1,
+   "stageId": "bumbershoot-2014:mainstage",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:end-zone-stage:1345:youngblood-hawke",
+   "artistId": "bumbershoot-2014:youngblood-hawke",
+   "day": 1,
+   "stageId": "bumbershoot-2014:end-zone-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:pavilion-stage:1600:young-karin",
+   "artistId": "bumbershoot-2014:young-karin",
+   "day": 2,
+   "stageId": "bumbershoot-2014:pavilion-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:starbucks-stage:2015:yuna",
+   "artistId": "bumbershoot-2014:yuna",
+   "day": 1,
+   "stageId": "bumbershoot-2014:starbucks-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bumbershoot-2014:d1:no-set-time-found:billed:bobby-womack",
+   "artistId": "bumbershoot-2014:bobby-womack",
+   "day": 1,
+   "stageId": "bumbershoot-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:no-set-time-found:billed:architecture-in-helsinki",
+   "artistId": "bumbershoot-2014:architecture-in-helsinki",
+   "day": 2,
+   "stageId": "bumbershoot-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "bumbershoot-2014:d2:no-set-time-found:billed:highlands",
+   "artistId": "bumbershoot-2014:highlands",
+   "day": 2,
+   "stageId": "bumbershoot-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "diffuser.fm",
-   "url": "https://diffuser.fm/bumbershoot-2014/",
-   "title": "Bumbershoot 2014 Lineup Revealed",
-   "publisher": "Diffuser",
-   "published": "2014-05-09",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "thestranger.com",
+   "url": "https://www.thestranger.com/pullout/2014/08/20/20410704/what-we-think-of-every-single-band-playing-bumbershoot-this-year",
+   "title": "The Entire Lineup",
+   "publisher": "The Stranger",
+   "published": "2014-08-20",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "d740fcef4ada6867a2d5a7f064c1f1a6ef1f648de8bda25340381a1d750ddc19",
-   "bytes": 2757
+   "sha256": "9199f75e8daf53e93b093083d634d7f89085896e9c0255d82443bc928e8f65d9",
+   "bytes": 89422
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://diffuser.fm/bumbershoot-2014/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "d740fcef4ada6867a2d5a7f064c1f1a6ef1f648de8bda25340381a1d750ddc19"
+    "page": "schedule",
+    "url": "https://www.thestranger.com/pullout/2014/08/20/20410704/what-we-think-of-every-single-band-playing-bumbershoot-this-year",
+    "fetchedAt": "2026-12-26",
+    "sha256": "9199f75e8daf53e93b093083d634d7f89085896e9c0255d82443bc928e8f65d9"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "diffuser.fm",
+    "url": "https://diffuser.fm/bumbershoot-2014/",
+    "title": "Bumbershoot 2014 Lineup Revealed",
+    "publisher": "Diffuser",
+    "published": "2014-05-09",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "d740fcef4ada6867a2d5a7f064c1f1a6ef1f648de8bda25340381a1d750ddc19",
+    "bytes": 2757
+   },
+   "acts": 3
+  }
  }
 }

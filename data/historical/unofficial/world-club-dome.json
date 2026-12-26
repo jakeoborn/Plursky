@@ -126,7 +126,7 @@
     "year": 2019,
     "timezone": "Europe/Berlin",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-06-07",
@@ -140,7 +140,21 @@
         "2019-06-09",
         "Sunday"
       ]
-    ]
+    ],
+    "coverage": {
+      "asOf": "2026-12-26",
+      "missing": [
+        {
+          "stage": "Club Music Circle",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "the article names some of its acts, with no stage or time"
+        }
+      ]
+    }
   },
   "world-club-dome-2018": {
     "festivalId": "world-club-dome",

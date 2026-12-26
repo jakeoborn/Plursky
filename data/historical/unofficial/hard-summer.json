@@ -142,13 +142,16 @@
     "year": 2010,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-08-07",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The article says Destructo plays between the main stage sets, with no time."
+    }
   },
   "hard-summer-2022": {
     "festivalId": "hard-summer",

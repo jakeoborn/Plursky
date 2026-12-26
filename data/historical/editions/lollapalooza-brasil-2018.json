@@ -5,7 +5,7 @@
  "year": 2018,
  "timezone": "America/Sao_Paulo",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,253 +23,35 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lollapalooza-brasil-2018:palco-budweiser",
+   "name": "Palco Budweiser"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:palco-onix",
+   "name": "Palco Onix"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:palco-axe",
+   "name": "Palco Axe"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:palco-perry",
+   "name": "Palco Perry"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "lollapalooza-brasil-2018:red-hot-chili-peppers",
-   "name": "Red Hot Chili Peppers",
-   "key": "red-hot-chili-peppers",
+   "id": "lollapalooza-brasil-2018:nem-liminha-ouviu",
+   "name": "Nem Liminha Ouviu",
+   "key": "nem-liminha-ouviu",
    "performers": [
-    "red-hot-chili-peppers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:lcd-soundsystem",
-   "name": "LCD SoundSystem",
-   "key": "lcd-soundsystem",
-   "performers": [
-    "lcd-soundsystem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:chance-the-rapper",
-   "name": "Chance The Rapper",
-   "key": "chance-the-rapper",
-   "performers": [
-    "chance-the-rapper"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:alok",
-   "name": "Alok",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:galantis",
-   "name": "Galantis",
-   "key": "galantis",
-   "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:royal-blood",
-   "name": "ROYAL BLOOD",
-   "key": "royal-blood",
-   "performers": [
-    "royal-blood"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:dvbbs",
-   "name": "DVBBS",
-   "key": "dvbbs",
-   "performers": [
-    "dvbbs"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:mallu-magalhaes",
-   "name": "Mallu Magalhães",
-   "key": "mallu-magalhaes",
-   "performers": [
-    "mallu-magalhaes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:vanguart",
-   "name": "Vanguart",
-   "key": "vanguart",
-   "performers": [
-    "vanguart"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:volbeat",
-   "name": "VOLBEAT",
-   "key": "volbeat",
-   "performers": [
-    "volbeat"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:mac-demarco",
-   "name": "Mac DeMarco",
-   "key": "mac-demarco",
-   "performers": [
-    "mac-demarco"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:zara-larsson",
-   "name": "Zara Larsson",
-   "key": "zara-larsson",
-   "performers": [
-    "zara-larsson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:kyle-watson",
-   "name": "Kyle Watson",
-   "key": "kyle-watson",
-   "performers": [
-    "kyle-watson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:ftampa",
-   "name": "FTAMPA",
-   "key": "ftampa",
-   "performers": [
-    "ftampa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
-   "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:plutao-ja-foi-planeta",
-   "name": "Plutão já foi planeta",
-   "key": "plutao-ja-foi-planeta",
-   "performers": [
-    "plutao-ja-foi-planeta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:what-so-not",
-   "name": "What So Not",
-   "key": "what-so-not",
-   "performers": [
-    "what-so-not"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:spoon",
-   "name": "Spoon",
-   "key": "spoon",
-   "performers": [
-    "spoon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:oh-wonder",
-   "name": "Oh Wonder",
-   "key": "oh-wonder",
-   "performers": [
-    "oh-wonder"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nem-liminha-ouviu"
    ]
   },
   {
@@ -278,24 +60,6 @@
    "key": "selvagens-a-procura-de-lei",
    "performers": [
     "selvagens-a-procura-de-lei"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -304,37 +68,30 @@
    "key": "rincon-sapiencia",
    "performers": [
     "rincon-sapiencia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:nem-liminha-ouviu",
-   "name": "Nem Liminha Ouviu",
-   "key": "nem-liminha-ouviu",
+   "id": "lollapalooza-brasil-2018:spoon",
+   "name": "Spoon",
+   "key": "spoon",
    "performers": [
-    "nem-liminha-ouviu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "spoon"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:sevenn",
-   "name": "SEVENN",
-   "key": "sevenn",
+   "id": "lollapalooza-brasil-2018:chance-the-rapper",
+   "name": "Chance The Rapper",
+   "key": "chance-the-rapper",
    "performers": [
-    "sevenn"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chance-the-rapper"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:red-hot-chili-peppers",
+   "name": "Red Hot Chili Peppers",
+   "key": "red-hot-chili-peppers",
+   "performers": [
+    "red-hot-chili-peppers"
    ]
   },
   {
@@ -343,219 +100,150 @@
    "key": "luneta-magica",
    "performers": [
     "luneta-magica"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:pearl-jam",
-   "name": "Pearl Jam",
-   "key": "pearl-jam",
+   "id": "lollapalooza-brasil-2018:vanguart",
+   "name": "Vanguart",
+   "key": "vanguart",
    "performers": [
-    "pearl-jam"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vanguart"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:imagine-dragons",
-   "name": "Imagine Dragons",
-   "key": "imagine-dragons",
+   "id": "lollapalooza-brasil-2018:volbeat",
+   "name": "VOLBEAT",
+   "key": "volbeat",
    "performers": [
-    "imagine-dragons"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "volbeat"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
+   "id": "lollapalooza-brasil-2018:royal-blood",
+   "name": "ROYAL BLOOD",
+   "key": "royal-blood",
    "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "royal-blood"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:kygo",
-   "name": "Kygo",
-   "key": "kygo",
+   "id": "lollapalooza-brasil-2018:lcd-soundsystem",
+   "name": "LCD SoundSystem",
+   "key": "lcd-soundsystem",
    "performers": [
-    "kygo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lcd-soundsystem"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:the-national",
-   "name": "The National",
-   "key": "the-national",
+   "id": "lollapalooza-brasil-2018:plutao-ja-foi-planeta",
+   "name": "Plutão já foi planeta",
+   "key": "plutao-ja-foi-planeta",
    "performers": [
-    "the-national"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "plutao-ja-foi-planeta"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:david-byrne",
-   "name": "David Byrne",
-   "key": "david-byrne",
+   "id": "lollapalooza-brasil-2018:mallu-magalhaes",
+   "name": "Mallu Magalhães",
+   "key": "mallu-magalhaes",
    "performers": [
-    "david-byrne"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mallu-magalhaes"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:mano-brown",
-   "name": "Mano Brown",
-   "key": "mano-brown",
+   "id": "lollapalooza-brasil-2018:oh-wonder",
+   "name": "Oh Wonder",
+   "key": "oh-wonder",
    "performers": [
-    "mano-brown"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "oh-wonder"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:yellow-claw",
-   "name": "Yellow Claw",
-   "key": "yellow-claw",
+   "id": "lollapalooza-brasil-2018:zara-larsson",
+   "name": "Zara Larsson",
+   "key": "zara-larsson",
    "performers": [
-    "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "zara-larsson"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:mac-miller",
-   "name": "Mac Miller",
-   "key": "mac-miller",
+   "id": "lollapalooza-brasil-2018:mac-demarco",
+   "name": "Mac DeMarco",
+   "key": "mac-demarco",
    "performers": [
-    "mac-miller"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mac-demarco"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:anderson-paak",
-   "name": "Anderson .Paak",
-   "key": "anderson-paak",
+   "id": "lollapalooza-brasil-2018:sevenn",
+   "name": "SEVENN",
+   "key": "sevenn",
    "performers": [
-    "anderson-paak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sevenn"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:o-terno",
-   "name": "O Terno",
-   "key": "o-terno",
+   "id": "lollapalooza-brasil-2018:kyle-watson",
+   "name": "Kyle Watson",
+   "key": "kyle-watson",
    "performers": [
-    "o-terno"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kyle-watson"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:deorro",
-   "name": "Deorro",
-   "key": "deorro",
+   "id": "lollapalooza-brasil-2018:ftampa",
+   "name": "FTAMPA",
+   "key": "ftampa",
    "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ftampa"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:ego-kill-talent",
-   "name": "Ego Kill Talent",
-   "key": "ego-kill-talent",
+   "id": "lollapalooza-brasil-2018:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
    "performers": [
-    "ego-kill-talent"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "shiba-san"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:liniker-e-os-caramelows",
-   "name": "Liniker e os Caramelows",
-   "key": "liniker-e-os-caramelows",
+   "id": "lollapalooza-brasil-2018:what-so-not",
+   "name": "What So Not",
+   "key": "what-so-not",
    "performers": [
-    "liniker-e-os-caramelows"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "what-so-not"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:nghtmre",
-   "name": "Nghtmre",
-   "key": "nghtmre",
+   "id": "lollapalooza-brasil-2018:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
    "performers": [
-    "nghtmre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "alison-wonderland"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:kaleo",
-   "name": "Kaleo",
-   "key": "kaleo",
+   "id": "lollapalooza-brasil-2018:dvbbs",
+   "name": "DVBBS",
+   "key": "dvbbs",
    "performers": [
-    "kaleo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "dvbbs"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
    ]
   },
   {
@@ -564,89 +252,38 @@
    "key": "tagore",
    "performers": [
     "tagore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:gustavo-mota",
-   "name": "Gustavo Mota",
-   "key": "gustavo-mota",
+   "id": "lollapalooza-brasil-2018:ego-kill-talent",
+   "name": "Ego Kill Talent",
+   "key": "ego-kill-talent",
    "performers": [
-    "gustavo-mota"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ego-kill-talent"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:devochka",
-   "name": "Devochka",
-   "key": "devochka",
+   "id": "lollapalooza-brasil-2018:anderson-paak",
+   "name": "Anderson .Paak",
+   "key": "anderson-paak",
    "performers": [
-    "devochka"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "anderson-paak"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:tash-sultana",
-   "name": "Tash Sultana",
-   "key": "tash-sultana",
+   "id": "lollapalooza-brasil-2018:the-national",
+   "name": "The National",
+   "key": "the-national",
    "performers": [
-    "tash-sultana"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-national"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:louis-the-child",
-   "name": "Louis the Child",
-   "key": "louis-the-child",
+   "id": "lollapalooza-brasil-2018:pearl-jam",
+   "name": "Pearl Jam",
+   "key": "pearl-jam",
    "performers": [
-    "louis-the-child"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:whethan",
-   "name": "Whethan",
-   "key": "whethan",
-   "performers": [
-    "whethan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:jesuton",
-   "name": "Jesuton",
-   "key": "jesuton",
-   "performers": [
-    "jesuton"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "pearl-jam"
    ]
   },
   {
@@ -655,284 +292,150 @@
    "key": "ventre",
    "performers": [
     "ventre"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:the-killers",
-   "name": "The Killers",
-   "key": "the-killers",
+   "id": "lollapalooza-brasil-2018:liniker-e-os-caramelows",
+   "name": "Liniker e os Caramelows",
+   "key": "liniker-e-os-caramelows",
    "performers": [
-    "the-killers"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "liniker-e-os-caramelows"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:lana-del-rey",
-   "name": "Lana Del Rey",
-   "key": "lana-del-rey",
+   "id": "lollapalooza-brasil-2018:kaleo",
+   "name": "Kaleo",
+   "key": "kaleo",
    "performers": [
-    "lana-del-rey"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kaleo"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:wiz-khalifa",
-   "name": "Wiz Khalifa",
-   "key": "wiz-khalifa",
+   "id": "lollapalooza-brasil-2018:david-byrne",
+   "name": "David Byrne",
+   "key": "david-byrne",
    "performers": [
-    "wiz-khalifa"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "david-byrne"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:liam-gallagher",
-   "name": "Liam Gallagher",
-   "key": "liam-gallagher",
+   "id": "lollapalooza-brasil-2018:imagine-dragons",
+   "name": "Imagine Dragons",
+   "key": "imagine-dragons",
    "performers": [
-    "liam-gallagher"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "imagine-dragons"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:hardwell",
-   "name": "HARDWELL",
-   "key": "hardwell",
+   "id": "lollapalooza-brasil-2018:jesuton",
+   "name": "Jesuton",
+   "key": "jesuton",
    "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jesuton"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:khalid",
-   "name": "Khalid",
-   "key": "khalid",
+   "id": "lollapalooza-brasil-2018:tash-sultana",
+   "name": "Tash Sultana",
+   "key": "tash-sultana",
    "performers": [
-    "khalid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tash-sultana"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:dillon-francis",
-   "name": "DILLON FRANCIS",
-   "key": "dillon-francis",
+   "id": "lollapalooza-brasil-2018:o-terno",
+   "name": "O Terno",
+   "key": "o-terno",
    "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "o-terno"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:milky-chance",
-   "name": "Milky Chance",
-   "key": "milky-chance",
+   "id": "lollapalooza-brasil-2018:mano-brown",
+   "name": "Mano Brown",
+   "key": "mano-brown",
    "performers": [
-    "milky-chance"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mano-brown"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:tropkillaz",
-   "name": "Tropkillaz",
-   "key": "tropkillaz",
+   "id": "lollapalooza-brasil-2018:kygo",
+   "name": "Kygo",
+   "key": "kygo",
    "performers": [
-    "tropkillaz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kygo"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:tyler-the-creator",
-   "name": "Tyler, the Creator",
-   "key": "tyler-the-creator",
+   "id": "lollapalooza-brasil-2018:devochka",
+   "name": "Devochka",
+   "key": "devochka",
    "performers": [
-    "tyler-the-creator"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "devochka"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:the-neighbourhood",
-   "name": "THE NEIGHBOURHOOD",
-   "key": "the-neighbourhood",
+   "id": "lollapalooza-brasil-2018:gustavo-mota",
+   "name": "Gustavo Mota",
+   "key": "gustavo-mota",
    "performers": [
-    "the-neighbourhood"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gustavo-mota"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:metronomy",
-   "name": "METRONOMY",
-   "key": "metronomy",
+   "id": "lollapalooza-brasil-2018:whethan",
+   "name": "Whethan",
+   "key": "whethan",
    "performers": [
-    "metronomy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "whethan"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:tie",
-   "name": "Tiê",
-   "key": "tie",
+   "id": "lollapalooza-brasil-2018:louis-the-child",
+   "name": "Louis the Child",
+   "key": "louis-the-child",
    "performers": [
-    "tie"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "louis-the-child"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:cat-dealers",
-   "name": "Cat Dealers",
-   "key": "cat-dealers",
+   "id": "lollapalooza-brasil-2018:mac-miller",
+   "name": "Mac Miller",
+   "key": "mac-miller",
    "performers": [
-    "cat-dealers"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mac-miller"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
+   "id": "lollapalooza-brasil-2018:nghtmre",
+   "name": "Nghtmre",
+   "key": "nghtmre",
    "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "nghtmre"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:jetlag",
-   "name": "Jetlag",
-   "key": "jetlag",
+   "id": "lollapalooza-brasil-2018:deorro",
+   "name": "Deorro",
+   "key": "deorro",
    "performers": [
-    "jetlag"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "deorro"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:sofi-tukker",
-   "name": "SOFI TUKKER",
-   "key": "sofi-tukker",
+   "id": "lollapalooza-brasil-2018:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
    "performers": [
-    "sofi-tukker"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yellow-claw"
    ]
   },
   {
-   "id": "lollapalooza-brasil-2018:cheat-codes",
-   "name": "Cheat Codes",
-   "key": "cheat-codes",
+   "id": "lollapalooza-brasil-2018:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
    "performers": [
-    "cheat-codes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:mahmundi",
-   "name": "MahMundi",
-   "key": "mahmundi",
-   "performers": [
-    "mahmundi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:thomas-jack",
-   "name": "Thomas Jack",
-   "key": "thomas-jack",
-   "performers": [
-    "thomas-jack"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-brasil-2018:j-rd",
-   "name": "Jørd",
-   "key": "j-rd",
-   "performers": [
-    "j-rd"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-snake"
    ]
   },
   {
@@ -941,11 +444,38 @@
    "key": "braza",
    "performers": [
     "braza"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:milky-chance",
+   "name": "Milky Chance",
+   "key": "milky-chance",
+   "performers": [
+    "milky-chance"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:the-neighbourhood",
+   "name": "THE NEIGHBOURHOOD",
+   "key": "the-neighbourhood",
+   "performers": [
+    "the-neighbourhood"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:liam-gallagher",
+   "name": "Liam Gallagher",
+   "key": "liam-gallagher",
+   "performers": [
+    "liam-gallagher"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:the-killers",
+   "name": "The Killers",
+   "key": "the-killers",
+   "performers": [
+    "the-killers"
    ]
   },
   {
@@ -954,32 +484,777 @@
    "key": "francisco-el-hombre",
    "performers": [
     "francisco-el-hombre"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:sofi-tukker",
+   "name": "SOFI TUKKER",
+   "key": "sofi-tukker",
+   "performers": [
+    "sofi-tukker"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:metronomy",
+   "name": "METRONOMY",
+   "key": "metronomy",
+   "performers": [
+    "metronomy"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:khalid",
+   "name": "Khalid",
+   "key": "khalid",
+   "performers": [
+    "khalid"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:lana-del-rey",
+   "name": "Lana Del Rey",
+   "key": "lana-del-rey",
+   "performers": [
+    "lana-del-rey"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:mahmundi",
+   "name": "MahMundi",
+   "key": "mahmundi",
+   "performers": [
+    "mahmundi"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:tie",
+   "name": "Tiê",
+   "key": "tie",
+   "performers": [
+    "tie"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:tropkillaz",
+   "name": "Tropkillaz",
+   "key": "tropkillaz",
+   "performers": [
+    "tropkillaz"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:aurora",
+   "name": "Aurora",
+   "key": "aurora",
+   "performers": [
+    "aurora"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:wiz-khalifa",
+   "name": "Wiz Khalifa",
+   "key": "wiz-khalifa",
+   "performers": [
+    "wiz-khalifa"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:j-rd",
+   "name": "Jørd",
+   "key": "j-rd",
+   "performers": [
+    "j-rd"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:jetlag",
+   "name": "Jetlag",
+   "key": "jetlag",
+   "performers": [
+    "jetlag"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:cat-dealers",
+   "name": "Cat Dealers",
+   "key": "cat-dealers",
+   "performers": [
+    "cat-dealers"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:thomas-jack",
+   "name": "Thomas Jack",
+   "key": "thomas-jack",
+   "performers": [
+    "thomas-jack"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:cheat-codes",
+   "name": "Cheat Codes",
+   "key": "cheat-codes",
+   "performers": [
+    "cheat-codes"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:dillon-francis",
+   "name": "DILLON FRANCIS",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:hardwell",
+   "name": "HARDWELL",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "lollapalooza-brasil-2018:tyler-the-creator",
+   "name": "Tyler, the Creator",
+   "key": "tyler-the-creator",
+   "performers": [
+    "tyler-the-creator"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-budweiser:1145:nem-liminha-ouviu",
+   "artistId": "lollapalooza-brasil-2018:nem-liminha-ouviu",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "11:45",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-budweiser:1250:selvagens-a-procura-de-lei",
+   "artistId": "lollapalooza-brasil-2018:selvagens-a-procura-de-lei",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "12:50",
+   "end": "13:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-budweiser:1430:rincon-sapiencia",
+   "artistId": "lollapalooza-brasil-2018:rincon-sapiencia",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-budweiser:1620:spoon",
+   "artistId": "lollapalooza-brasil-2018:spoon",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "16:20",
+   "end": "17:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-budweiser:1830:chance-the-rapper",
+   "artistId": "lollapalooza-brasil-2018:chance-the-rapper",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-budweiser:2110:red-hot-chili-peppers",
+   "artistId": "lollapalooza-brasil-2018:red-hot-chili-peppers",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "21:10",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-onix:1200:luneta-magica",
+   "artistId": "lollapalooza-brasil-2018:luneta-magica",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-onix:1340:vanguart",
+   "artistId": "lollapalooza-brasil-2018:vanguart",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "13:40",
+   "end": "14:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-onix:1520:volbeat",
+   "artistId": "lollapalooza-brasil-2018:volbeat",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "15:20",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-onix:1725:royal-blood",
+   "artistId": "lollapalooza-brasil-2018:royal-blood",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "17:25",
+   "end": "18:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-onix:1935:lcd-soundsystem",
+   "artistId": "lollapalooza-brasil-2018:lcd-soundsystem",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "19:35",
+   "end": "21:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-axe:1250:plutao-ja-foi-planeta",
+   "artistId": "lollapalooza-brasil-2018:plutao-ja-foi-planeta",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "12:50",
+   "end": "13:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-axe:1430:mallu-magalhaes",
+   "artistId": "lollapalooza-brasil-2018:mallu-magalhaes",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-axe:1620:oh-wonder",
+   "artistId": "lollapalooza-brasil-2018:oh-wonder",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "16:20",
+   "end": "17:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-axe:1830:zara-larsson",
+   "artistId": "lollapalooza-brasil-2018:zara-larsson",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-axe:2110:mac-demarco",
+   "artistId": "lollapalooza-brasil-2018:mac-demarco",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "21:10",
+   "end": "22:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1242:sevenn",
+   "artistId": "lollapalooza-brasil-2018:sevenn",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "12:42",
+   "end": "13:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1335:kyle-watson",
+   "artistId": "lollapalooza-brasil-2018:kyle-watson",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "13:35",
+   "end": "14:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1445:ftampa",
+   "artistId": "lollapalooza-brasil-2018:ftampa",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1555:shiba-san",
+   "artistId": "lollapalooza-brasil-2018:shiba-san",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1705:what-so-not",
+   "artistId": "lollapalooza-brasil-2018:what-so-not",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "17:05",
+   "end": "18:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1815:alison-wonderland",
+   "artistId": "lollapalooza-brasil-2018:alison-wonderland",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:1925:dvbbs",
+   "artistId": "lollapalooza-brasil-2018:dvbbs",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "19:25",
+   "end": "20:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:2035:galantis",
+   "artistId": "lollapalooza-brasil-2018:galantis",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "20:35",
+   "end": "21:50"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d1:palco-perry:2200:alok",
+   "artistId": "lollapalooza-brasil-2018:alok",
+   "day": 1,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-budweiser:1230:tagore",
+   "artistId": "lollapalooza-brasil-2018:tagore",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "12:30",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-budweiser:1410:ego-kill-talent",
+   "artistId": "lollapalooza-brasil-2018:ego-kill-talent",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "14:10",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-budweiser:1610:anderson-paak",
+   "artistId": "lollapalooza-brasil-2018:anderson-paak",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-budweiser:1820:the-national",
+   "artistId": "lollapalooza-brasil-2018:the-national",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-budweiser:2100:pearl-jam",
+   "artistId": "lollapalooza-brasil-2018:pearl-jam",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "21:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-onix:1150:ventre",
+   "artistId": "lollapalooza-brasil-2018:ventre",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "11:50",
+   "end": "12:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-onix:1315:liniker-e-os-caramelows",
+   "artistId": "lollapalooza-brasil-2018:liniker-e-os-caramelows",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "13:15",
+   "end": "14:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-onix:1505:kaleo",
+   "artistId": "lollapalooza-brasil-2018:kaleo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "15:05",
+   "end": "16:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-onix:1715:david-byrne",
+   "artistId": "lollapalooza-brasil-2018:david-byrne",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-onix:1925:imagine-dragons",
+   "artistId": "lollapalooza-brasil-2018:imagine-dragons",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "19:25",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-axe:1230:jesuton",
+   "artistId": "lollapalooza-brasil-2018:jesuton",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "12:30",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-axe:1410:tash-sultana",
+   "artistId": "lollapalooza-brasil-2018:tash-sultana",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "14:10",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-axe:1610:o-terno",
+   "artistId": "lollapalooza-brasil-2018:o-terno",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-axe:1820:mano-brown",
+   "artistId": "lollapalooza-brasil-2018:mano-brown",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-axe:2100:kygo",
+   "artistId": "lollapalooza-brasil-2018:kygo",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1225:devochka",
+   "artistId": "lollapalooza-brasil-2018:devochka",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "12:25",
+   "end": "13:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1320:gustavo-mota",
+   "artistId": "lollapalooza-brasil-2018:gustavo-mota",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "13:20",
+   "end": "14:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1430:whethan",
+   "artistId": "lollapalooza-brasil-2018:whethan",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1545:louis-the-child",
+   "artistId": "lollapalooza-brasil-2018:louis-the-child",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "15:45",
+   "end": "16:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1715:mac-miller",
+   "artistId": "lollapalooza-brasil-2018:mac-miller",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1825:nghtmre",
+   "artistId": "lollapalooza-brasil-2018:nghtmre",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "18:25",
+   "end": "19:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:1935:deorro",
+   "artistId": "lollapalooza-brasil-2018:deorro",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "19:35",
+   "end": "20:35"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:2045:yellow-claw",
+   "artistId": "lollapalooza-brasil-2018:yellow-claw",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d2:palco-perry:2200:dj-snake",
+   "artistId": "lollapalooza-brasil-2018:dj-snake",
+   "day": 2,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-budweiser:1230:braza",
+   "artistId": "lollapalooza-brasil-2018:braza",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-budweiser:1410:milky-chance",
+   "artistId": "lollapalooza-brasil-2018:milky-chance",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "14:10",
+   "end": "15:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-budweiser:1610:the-neighbourhood",
+   "artistId": "lollapalooza-brasil-2018:the-neighbourhood",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-budweiser:1820:liam-gallagher",
+   "artistId": "lollapalooza-brasil-2018:liam-gallagher",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-budweiser:2100:the-killers",
+   "artistId": "lollapalooza-brasil-2018:the-killers",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-budweiser",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-onix:1145:francisco-el-hombre",
+   "artistId": "lollapalooza-brasil-2018:francisco-el-hombre",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "11:45",
+   "end": "12:25"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-onix:1320:sofi-tukker",
+   "artistId": "lollapalooza-brasil-2018:sofi-tukker",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "13:20",
+   "end": "14:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-onix:1510:metronomy",
+   "artistId": "lollapalooza-brasil-2018:metronomy",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "15:10",
+   "end": "16:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-onix:1715:khalid",
+   "artistId": "lollapalooza-brasil-2018:khalid",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-onix:1925:lana-del-rey",
+   "artistId": "lollapalooza-brasil-2018:lana-del-rey",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-onix",
+   "start": "19:25",
+   "end": "20:55"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-axe:1230:mahmundi",
+   "artistId": "lollapalooza-brasil-2018:mahmundi",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-axe:1410:tie",
+   "artistId": "lollapalooza-brasil-2018:tie",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "14:10",
+   "end": "15:05"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-axe:1610:tropkillaz",
+   "artistId": "lollapalooza-brasil-2018:tropkillaz",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "16:10",
+   "end": "17:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-axe:1820:aurora",
+   "artistId": "lollapalooza-brasil-2018:aurora",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-axe:2100:wiz-khalifa",
+   "artistId": "lollapalooza-brasil-2018:wiz-khalifa",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-axe",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1300:j-rd",
+   "artistId": "lollapalooza-brasil-2018:j-rd",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1400:jetlag",
+   "artistId": "lollapalooza-brasil-2018:jetlag",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1500:cat-dealers",
+   "artistId": "lollapalooza-brasil-2018:cat-dealers",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1600:thomas-jack",
+   "artistId": "lollapalooza-brasil-2018:thomas-jack",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1715:cheat-codes",
+   "artistId": "lollapalooza-brasil-2018:cheat-codes",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1830:alan-walker",
+   "artistId": "lollapalooza-brasil-2018:alan-walker",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:1945:dillon-francis",
+   "artistId": "lollapalooza-brasil-2018:dillon-francis",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:palco-perry:2055:hardwell",
+   "artistId": "lollapalooza-brasil-2018:hardwell",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:palco-perry",
+   "start": "20:55",
+   "end": "22:10"
+  },
+  {
+   "id": "lollapalooza-brasil-2018:d3:no-set-time-found:billed:tyler-the-creator",
+   "artistId": "lollapalooza-brasil-2018:tyler-the-creator",
+   "day": 3,
+   "stageId": "lollapalooza-brasil-2018:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://www.lollapaloozabr.com/lineup/2018-interativo/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "rollingstone.com.br",
+   "url": "https://rollingstone.com.br/noticia/lollapalooza-2018-todas-informacoes-sobre-acesso-horarios-alimentacao-permitido-festival/",
+   "title": "Lollapalooza 2018: todas as informações sobre acesso, palcos, horários e o que não é permitido no festival",
+   "publisher": "Rolling Stone Brasil",
+   "published": "2018-03-22",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "0586ff73a21703678dda0710e1292918cfe33cba03579a3ad3721fd257d8d830",
+   "bytes": 15112
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/",
-    "captureTimestamp": "20180201215248",
-    "sha256": "f276fadb1c12da855458975eac9dce58ed4b4ce2863e4b9fe4e439c6fdfcae2b"
+    "page": "schedule",
+    "url": "https://rollingstone.com.br/noticia/lollapalooza-2018-todas-informacoes-sobre-acesso-horarios-alimentacao-permitido-festival/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "0586ff73a21703678dda0710e1292918cfe33cba03579a3ad3721fd257d8d830"
    }
-  ]
- },
- "notes": [
-  {
-   "asOf": "2026-11-27",
-   "text": "The lineup as the festival's own page printed it on 1 February 2018, seven weeks before the festival. Changes after that day are not shown.",
-   "source": "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/"
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "lollapaloozabr.com",
+    "url": "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/",
+    "title": "LINEUP – Lollapalooza Brasil",
+    "publisher": "lollapaloozabr.com",
+    "archivedAt": "2018-02-01",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "f276fadb1c12da855458975eac9dce58ed4b4ce2863e4b9fe4e439c6fdfcae2b"
+   },
+   "acts": 1
   }
- ]
+ }
 }

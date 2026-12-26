@@ -5,7 +5,7 @@
  "year": 2018,
  "timezone": "Europe/Rome",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -21,118 +21,528 @@
  "stages": [
   {
    "id": "kappa-futurfestival-2018:jager-stage",
-   "name": "JAGER STAGE"
-  },
-  {
-   "id": "kappa-futurfestival-2018:burn-stage",
-   "name": "BURN STAGE"
+   "name": "Jäger Stage"
   },
   {
    "id": "kappa-futurfestival-2018:futur-stage",
-   "name": "FUTUR STAGE"
+   "name": "Futur Stage"
+  },
+  {
+   "id": "kappa-futurfestival-2018:burn-stage",
+   "name": "Burn Stage"
   },
   {
    "id": "kappa-futurfestival-2018:dora-stage",
-   "name": "DORA STAGE"
+   "name": "Dora Stage"
+  },
+  {
+   "id": "kappa-futurfestival-2018:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
   {
-   "id": "kappa-futurfestival-2018:apparat-dj-set",
-   "name": "APPARAT DJ Set",
-   "key": "apparat-dj-set",
-   "performers": [
-    "apparat-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:eric-prydz",
-   "name": "ERIC PRYDZ",
-   "key": "eric-prydz",
-   "performers": [
-    "eric-prydz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:joseph-capriati",
-   "name": "JOSEPH CAPRIATI",
-   "key": "joseph-capriati",
-   "performers": [
-    "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:kolsch",
-   "name": "KÖLSCH",
-   "key": "kolsch",
-   "performers": [
-    "kolsch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
    "id": "kappa-futurfestival-2018:lollino",
-   "name": "LOLLINO",
+   "name": "Lollino",
    "key": "lollino",
    "performers": [
     "lollino"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:solomun",
-   "name": "SOLOMUN",
-   "key": "solomun",
-   "performers": [
-    "solomun"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
    ]
   },
   {
    "id": "kappa-futurfestival-2018:the-martinez-brothers",
-   "name": "THE MARTINEZ BROTHERS",
+   "name": "The Martinez Brothers",
    "key": "the-martinez-brothers",
    "performers": [
     "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:kolsch",
+   "name": "Kölsch",
+   "key": "kolsch",
+   "performers": [
+    "kolsch"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:apparat",
+   "name": "Apparat",
+   "key": "apparat",
+   "performers": [
+    "apparat"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:eric-prydz",
+   "name": "Eric Prydz",
+   "key": "eric-prydz",
+   "performers": [
+    "eric-prydz"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:joseph-capriati",
+   "name": "Joseph Capriati",
+   "key": "joseph-capriati",
+   "performers": [
+    "joseph-capriati"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:marb-x",
+   "name": "Marbøx",
+   "key": "marb-x",
+   "performers": [
+    "marb-x"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:stomp-boxx",
+   "name": "Stomp Boxx",
+   "key": "stomp-boxx",
+   "performers": [
+    "stomp-boxx"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:amelie-lens",
+   "name": "Amelie Lens",
+   "key": "amelie-lens",
+   "performers": [
+    "amelie-lens"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:sam-paganini",
+   "name": "Sam Paganini",
+   "key": "sam-paganini",
+   "performers": [
+    "sam-paganini"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
+   "performers": [
+    "adam-beyer"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:marco-faraone",
+   "name": "Marco Faraone",
+   "key": "marco-faraone",
+   "performers": [
+    "marco-faraone"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:david-di-sabato",
+   "name": "David Di Sabato",
+   "key": "david-di-sabato",
+   "performers": [
+    "david-di-sabato"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:lorenzo-de-blanck",
+   "name": "Lorenzo de Blanck",
+   "key": "lorenzo-de-blanck",
+   "performers": [
+    "lorenzo-de-blanck"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:morttagua",
+   "name": "Morttagua",
+   "key": "morttagua",
+   "performers": [
+    "morttagua"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:tapeout",
+   "name": "TapeOut",
+   "key": "tapeout",
+   "performers": [
+    "tapeout"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:jonny-n-travis",
+   "name": "Jonny N' Travis",
+   "key": "jonny-n-travis",
+   "performers": [
+    "jonny-n-travis"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:giorgia-angiuli",
+   "name": "Giorgia Angiuli",
+   "key": "giorgia-angiuli",
+   "performers": [
+    "giorgia-angiuli"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:richy-ahmed",
+   "name": "Richy Ahmed",
+   "key": "richy-ahmed",
+   "performers": [
+    "richy-ahmed"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:patrick-topping",
+   "name": "Patrick Topping",
+   "key": "patrick-topping",
+   "performers": [
+    "patrick-topping"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:dj-tennis",
+   "name": "DJ Tennis",
+   "key": "dj-tennis",
+   "performers": [
+    "dj-tennis"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:eats-everything",
+   "name": "Eats Everything",
+   "key": "eats-everything",
+   "performers": [
+    "eats-everything"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:dj-mere-du-soleil",
+   "name": "DJ Mere Du Soleil",
+   "key": "dj-mere-du-soleil",
+   "performers": [
+    "dj-mere-du-soleil"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:dj-delicious",
+   "name": "DJ Delicious",
+   "key": "dj-delicious",
+   "performers": [
+    "dj-delicious"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:rude",
+   "name": "Rude",
+   "key": "rude",
+   "performers": [
+    "rude"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:rills",
+   "name": "Rills",
+   "key": "rills",
+   "performers": [
+    "rills"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:francois-k",
+   "name": "François K",
+   "key": "francois-k",
+   "performers": [
+    "francois-k"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:danny-krivit",
+   "name": "Danny Krivit",
+   "key": "danny-krivit",
+   "performers": [
+    "danny-krivit"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:joe-claussell",
+   "name": "Joe Claussell",
+   "key": "joe-claussell",
+   "performers": [
+    "joe-claussell"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:josh-milan",
+   "name": "Josh Milan",
+   "key": "josh-milan",
+   "performers": [
+    "josh-milan"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:claudio-chiavegato",
+   "name": "Claudio Chiavegato",
+   "key": "claudio-chiavegato",
+   "performers": [
+    "claudio-chiavegato"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:stacey-pullen",
+   "name": "Stacey Pullen",
+   "key": "stacey-pullen",
+   "performers": [
+    "stacey-pullen"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:luciano",
+   "name": "Luciano",
+   "key": "luciano",
+   "performers": [
+    "luciano"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:fatboy-slim",
+   "name": "Fatboy Slim",
+   "key": "fatboy-slim",
+   "performers": [
+    "fatboy-slim"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:kink",
+   "name": "Kink",
+   "key": "kink",
+   "performers": [
+    "kink"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:seth-troxler",
+   "name": "Seth Troxler",
+   "key": "seth-troxler",
+   "performers": [
+    "seth-troxler"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:kreature",
+   "name": "Kreature",
+   "key": "kreature",
+   "performers": [
+    "kreature"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:simone-callegari",
+   "name": "Simone Callegari",
+   "key": "simone-callegari",
+   "performers": [
+    "simone-callegari"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:gandalf",
+   "name": "Gandalf",
+   "key": "gandalf",
+   "performers": [
+    "gandalf"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:robert-hood",
+   "name": "Robert Hood",
+   "key": "robert-hood",
+   "performers": [
+    "robert-hood"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:derrick-may",
+   "name": "Derrick May",
+   "key": "derrick-may",
+   "performers": [
+    "derrick-may"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:r-dhad",
+   "name": "Rødhåd",
+   "key": "r-dhad",
+   "performers": [
+    "r-dhad"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:anabel-sigel",
+   "name": "Anabel Sigel",
+   "key": "anabel-sigel",
+   "performers": [
+    "anabel-sigel"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:just-2",
+   "name": "Just 2",
+   "key": "just-2",
+   "performers": [
+    "just-2"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:mauro-bros",
+   "name": "Mauro Bros",
+   "key": "mauro-bros",
+   "performers": [
+    "mauro-bros"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:denaila",
+   "name": "Denaila",
+   "key": "denaila",
+   "performers": [
+    "denaila"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:dj-ralf",
+   "name": "DJ Ralf",
+   "key": "dj-ralf",
+   "performers": [
+    "dj-ralf"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:adriatique",
+   "name": "Adriatique",
+   "key": "adriatique",
+   "performers": [
+    "adriatique"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
+   "performers": [
+    "hot-since-82"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:jackmaster",
+   "name": "Jackmaster",
+   "key": "jackmaster",
+   "performers": [
+    "jackmaster"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:matt-castro",
+   "name": "Matt Castro",
+   "key": "matt-castro",
+   "performers": [
+    "matt-castro"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:nicola-gavino",
+   "name": "Nicola Gavino",
+   "key": "nicola-gavino",
+   "performers": [
+    "nicola-gavino"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:the-taste",
+   "name": "The Taste",
+   "key": "the-taste",
+   "performers": [
+    "the-taste"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:moreno-pezzolato",
+   "name": "Moreno Pezzolato",
+   "key": "moreno-pezzolato",
+   "performers": [
+    "moreno-pezzolato"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:motor-city-drum-ensemble",
+   "name": "Motor City Drum Ensemble",
+   "key": "motor-city-drum-ensemble",
+   "performers": [
+    "motor-city-drum-ensemble"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:peggy-gou",
+   "name": "Peggy Gou",
+   "key": "peggy-gou",
+   "performers": [
+    "peggy-gou"
+   ]
+  },
+  {
+   "id": "kappa-futurfestival-2018:mr-fingers-aka-larry-heard",
+   "name": "Mr Fingers aka Larry Heard",
+   "key": "mr-fingers-aka-larry-heard",
+   "performers": [
+    "mr-fingers-aka-larry-heard"
    ]
   },
   {
@@ -141,12 +551,6 @@
    "key": "timo-maas",
    "performers": [
     "timo-maas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
    ]
   },
   {
@@ -155,138 +559,6 @@
    "key": "andrea-oliva",
    "performers": [
     "andrea-oliva"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:dj-tennis",
-   "name": "DJ TENNIS",
-   "key": "dj-tennis",
-   "performers": [
-    "dj-tennis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:eats-everything",
-   "name": "EATS EVERYTHING",
-   "key": "eats-everything",
-   "performers": [
-    "eats-everything"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:giorgia-angiuli-live",
-   "name": "GIORGIA ANGIULI Live",
-   "key": "giorgia-angiuli-live",
-   "performers": [
-    "giorgia-angiuli-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:patrick-topping",
-   "name": "PATRICK TOPPING",
-   "key": "patrick-topping",
-   "performers": [
-    "patrick-topping"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:richy-ahmed",
-   "name": "RICHY AHMED",
-   "key": "richy-ahmed",
-   "performers": [
-    "richy-ahmed"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:adam-beyer",
-   "name": "ADAM BEYER",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:amelie-lens",
-   "name": "AMELIE LENS",
-   "key": "amelie-lens",
-   "performers": [
-    "amelie-lens"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:marco-faraone",
-   "name": "MARCO FARAONE",
-   "key": "marco-faraone",
-   "performers": [
-    "marco-faraone"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:sam-paganini",
-   "name": "SAM PAGANINI",
-   "key": "sam-paganini",
-   "performers": [
-    "sam-paganini"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
    ]
   },
   {
@@ -295,375 +567,643 @@
    "key": "body-and-soul",
    "performers": [
     "body-and-soul"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:francois-k",
-   "name": "FRANÇOIS K",
-   "key": "francois-k",
-   "performers": [
-    "francois-k"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:joaquin-joe-claussell",
-   "name": "JOAQUIN 'JOE' CLAUSSELL",
-   "key": "joaquin-joe-claussell",
-   "performers": [
-    "joaquin-joe-claussell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:danny-krivit",
-   "name": "DANNY KRIVIT",
-   "key": "danny-krivit",
-   "performers": [
-    "danny-krivit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:josh-milan-from-blaze",
-   "name": "JOSH MILAN (from BLAZE)",
-   "key": "josh-milan-from-blaze",
-   "performers": [
-    "josh-milan-from-blaze"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:fatboy-slim",
-   "name": "FATBOY SLIM",
-   "key": "fatboy-slim",
-   "performers": [
-    "fatboy-slim"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:jamie-jones",
-   "name": "JAMIE JONES",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:kink-live",
-   "name": "KiNK Live",
-   "key": "kink-live",
-   "performers": [
-    "kink-live"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:luciano",
-   "name": "LUCIANO",
-   "key": "luciano",
-   "performers": [
-    "luciano"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:marco-carola",
-   "name": "MARCO CAROLA",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:seth-troxler",
-   "name": "SETH TROXLER",
-   "key": "seth-troxler",
-   "performers": [
-    "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:stacey-pullen",
-   "name": "STACEY PULLEN",
-   "key": "stacey-pullen",
-   "performers": [
-    "stacey-pullen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:jager-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:adriatique",
-   "name": "ADRIATIQUE",
-   "key": "adriatique",
-   "performers": [
-    "adriatique"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:dj-ralf",
-   "name": "DJ RALF",
-   "key": "dj-ralf",
-   "performers": [
-    "dj-ralf"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:hot-since-82",
-   "name": "HOT SINCE 82",
-   "key": "hot-since-82",
-   "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:jackmaster",
-   "name": "JACKMASTER",
-   "key": "jackmaster",
-   "performers": [
-    "jackmaster"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:paco-osuna",
-   "name": "PACO OSUNA",
-   "key": "paco-osuna",
-   "performers": [
-    "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:burn-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:derrick-may",
-   "name": "DERRICK MAY",
-   "key": "derrick-may",
-   "performers": [
-    "derrick-may"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:ilario-alicante",
-   "name": "ILARIO ALICANTE",
-   "key": "ilario-alicante",
-   "performers": [
-    "ilario-alicante"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:pan-pot",
-   "name": "PAN-POT",
-   "key": "pan-pot",
-   "performers": [
-    "pan-pot"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:robert-hood",
-   "name": "ROBERT HOOD",
-   "key": "robert-hood",
-   "performers": [
-    "robert-hood"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:r-dhad",
-   "name": "RØDHÅD",
-   "key": "r-dhad",
-   "performers": [
-    "r-dhad"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:futur-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:mr-fingers-live-aka-larry-heard",
-   "name": "MR FINGERS Live aka LARRY HEARD",
-   "key": "mr-fingers-live-aka-larry-heard",
-   "performers": [
-    "mr-fingers-live-aka-larry-heard"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:motor-city-drum-ensemble",
-   "name": "MOTOR CITY DRUM ENSEMBLE",
-   "key": "motor-city-drum-ensemble",
-   "performers": [
-    "motor-city-drum-ensemble"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
-   ]
-  },
-  {
-   "id": "kappa-futurfestival-2018:peggy-gou",
-   "name": "PEGGY GOU",
-   "key": "peggy-gou",
-   "performers": [
-    "peggy-gou"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "kappa-futurfestival-2018:dora-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:1200:lollino",
+   "artistId": "kappa-futurfestival-2018:lollino",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:1430:the-martinez-brothers",
+   "artistId": "kappa-futurfestival-2018:the-martinez-brothers",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:1630:kolsch",
+   "artistId": "kappa-futurfestival-2018:kolsch",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:1800:apparat",
+   "artistId": "kappa-futurfestival-2018:apparat",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:1930:solomun",
+   "artistId": "kappa-futurfestival-2018:solomun",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:2100:eric-prydz",
+   "artistId": "kappa-futurfestival-2018:eric-prydz",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:jager-stage:2230:joseph-capriati",
+   "artistId": "kappa-futurfestival-2018:joseph-capriati",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:futur-stage:1200:marb-x",
+   "artistId": "kappa-futurfestival-2018:marb-x",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:futur-stage:1330:stomp-boxx",
+   "artistId": "kappa-futurfestival-2018:stomp-boxx",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:futur-stage:1600:amelie-lens",
+   "artistId": "kappa-futurfestival-2018:amelie-lens",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:futur-stage:1800:sam-paganini",
+   "artistId": "kappa-futurfestival-2018:sam-paganini",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:futur-stage:2000:adam-beyer",
+   "artistId": "kappa-futurfestival-2018:adam-beyer",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:futur-stage:2200:marco-faraone",
+   "artistId": "kappa-futurfestival-2018:marco-faraone",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1200:david-di-sabato",
+   "artistId": "kappa-futurfestival-2018:david-di-sabato",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1200:lorenzo-de-blanck",
+   "artistId": "kappa-futurfestival-2018:lorenzo-de-blanck",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1200:morttagua",
+   "artistId": "kappa-futurfestival-2018:morttagua",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1330:tapeout",
+   "artistId": "kappa-futurfestival-2018:tapeout",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1430:jonny-n-travis",
+   "artistId": "kappa-futurfestival-2018:jonny-n-travis",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1600:giorgia-angiuli",
+   "artistId": "kappa-futurfestival-2018:giorgia-angiuli",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1700:richy-ahmed",
+   "artistId": "kappa-futurfestival-2018:richy-ahmed",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:1900:patrick-topping",
+   "artistId": "kappa-futurfestival-2018:patrick-topping",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:2045:dj-tennis",
+   "artistId": "kappa-futurfestival-2018:dj-tennis",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:burn-stage:2230:eats-everything",
+   "artistId": "kappa-futurfestival-2018:eats-everything",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:1200:dj-mere-du-soleil",
+   "artistId": "kappa-futurfestival-2018:dj-mere-du-soleil",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:1300:dj-delicious",
+   "artistId": "kappa-futurfestival-2018:dj-delicious",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:1400:rude",
+   "artistId": "kappa-futurfestival-2018:rude",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:1500:rills",
+   "artistId": "kappa-futurfestival-2018:rills",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:1600:francois-k",
+   "artistId": "kappa-futurfestival-2018:francois-k",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:1800:danny-krivit",
+   "artistId": "kappa-futurfestival-2018:danny-krivit",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:2000:joe-claussell",
+   "artistId": "kappa-futurfestival-2018:joe-claussell",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:dora-stage:2200:josh-milan",
+   "artistId": "kappa-futurfestival-2018:josh-milan",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:1200:claudio-chiavegato",
+   "artistId": "kappa-futurfestival-2018:claudio-chiavegato",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:1300:stacey-pullen",
+   "artistId": "kappa-futurfestival-2018:stacey-pullen",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:1500:luciano",
+   "artistId": "kappa-futurfestival-2018:luciano",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:1800:fatboy-slim",
+   "artistId": "kappa-futurfestival-2018:fatboy-slim",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:1930:kink",
+   "artistId": "kappa-futurfestival-2018:kink",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:2045:jamie-jones",
+   "artistId": "kappa-futurfestival-2018:jamie-jones",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:2045:seth-troxler",
+   "artistId": "kappa-futurfestival-2018:seth-troxler",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:jager-stage:2230:marco-carola",
+   "artistId": "kappa-futurfestival-2018:marco-carola",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:jager-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:1200:kreature",
+   "artistId": "kappa-futurfestival-2018:kreature",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:1300:simone-callegari",
+   "artistId": "kappa-futurfestival-2018:simone-callegari",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:1430:gandalf",
+   "artistId": "kappa-futurfestival-2018:gandalf",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:1600:robert-hood",
+   "artistId": "kappa-futurfestival-2018:robert-hood",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:1800:pan-pot",
+   "artistId": "kappa-futurfestival-2018:pan-pot",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:1930:ilario-alicante",
+   "artistId": "kappa-futurfestival-2018:ilario-alicante",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:2100:derrick-may",
+   "artistId": "kappa-futurfestival-2018:derrick-may",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:futur-stage:2230:r-dhad",
+   "artistId": "kappa-futurfestival-2018:r-dhad",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:futur-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1200:anabel-sigel",
+   "artistId": "kappa-futurfestival-2018:anabel-sigel",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1200:just-2",
+   "artistId": "kappa-futurfestival-2018:just-2",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1330:mauro-bros",
+   "artistId": "kappa-futurfestival-2018:mauro-bros",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1430:denaila",
+   "artistId": "kappa-futurfestival-2018:denaila",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1600:dj-ralf",
+   "artistId": "kappa-futurfestival-2018:dj-ralf",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1800:adriatique",
+   "artistId": "kappa-futurfestival-2018:adriatique",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:1930:hot-since-82",
+   "artistId": "kappa-futurfestival-2018:hot-since-82",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:2100:paco-osuna",
+   "artistId": "kappa-futurfestival-2018:paco-osuna",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:burn-stage:2230:jackmaster",
+   "artistId": "kappa-futurfestival-2018:jackmaster",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:burn-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:1200:matt-castro",
+   "artistId": "kappa-futurfestival-2018:matt-castro",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:1300:nicola-gavino",
+   "artistId": "kappa-futurfestival-2018:nicola-gavino",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:1500:the-taste",
+   "artistId": "kappa-futurfestival-2018:the-taste",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:1630:moreno-pezzolato",
+   "artistId": "kappa-futurfestival-2018:moreno-pezzolato",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:1800:motor-city-drum-ensemble",
+   "artistId": "kappa-futurfestival-2018:motor-city-drum-ensemble",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:2000:peggy-gou",
+   "artistId": "kappa-futurfestival-2018:peggy-gou",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d2:dora-stage:2200:mr-fingers-aka-larry-heard",
+   "artistId": "kappa-futurfestival-2018:mr-fingers-aka-larry-heard",
+   "day": 2,
+   "stageId": "kappa-futurfestival-2018:dora-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:no-set-time-found:billed:timo-maas",
+   "artistId": "kappa-futurfestival-2018:timo-maas",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:no-set-time-found:billed:andrea-oliva",
+   "artistId": "kappa-futurfestival-2018:andrea-oliva",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "kappa-futurfestival-2018:d1:no-set-time-found:billed:body-and-soul",
+   "artistId": "kappa-futurfestival-2018:body-and-soul",
+   "day": 1,
+   "stageId": "kappa-futurfestival-2018:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "lapresse.it",
-   "url": "https://www.lapresse.it/spettacoli/2018/07/06/torino-tutto-pronto-per-il-kappa-futurfestival-2018-attese-50mila-persone/",
-   "title": "Torino, tutto pronto per il Kappa FuturFestival 2018: attese 50mila persone",
-   "publisher": "LaPresse",
-   "published": "2018-07-06",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "tuttomoltofestival.com",
+   "url": "https://www.tuttomoltofestival.com/it_IT/7131/kappa-futur-festival-2018-torino",
+   "title": "Kappa Futur Festival, Torino (TO)",
+   "publisher": "Tuttomoltofestival",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "8c8a6c3be06f65484847c15f15de7171799dd08d7b620735cacf8f4e71c730fb",
-   "bytes": 4342
+   "sha256": "a66df2b26b4ceef9d0cc5e23690064a0a2782568c1d171b0357e309724186b8a",
+   "bytes": 1672
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.lapresse.it/spettacoli/2018/07/06/torino-tutto-pronto-per-il-kappa-futurfestival-2018-attese-50mila-persone/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "8c8a6c3be06f65484847c15f15de7171799dd08d7b620735cacf8f4e71c730fb"
+    "page": "schedule",
+    "url": "https://www.tuttomoltofestival.com/it_IT/7131/kappa-futur-festival-2018-torino",
+    "fetchedAt": "2026-12-26",
+    "sha256": "a66df2b26b4ceef9d0cc5e23690064a0a2782568c1d171b0357e309724186b8a"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "lapresse.it",
+    "url": "https://www.lapresse.it/spettacoli/2018/07/06/torino-tutto-pronto-per-il-kappa-futurfestival-2018-attese-50mila-persone/",
+    "title": "Torino, tutto pronto per il Kappa FuturFestival 2018: attese 50mila persone",
+    "publisher": "LaPresse",
+    "published": "2018-07-06",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "8c8a6c3be06f65484847c15f15de7171799dd08d7b620735cacf8f4e71c730fb",
+    "bytes": 4342
+   },
+   "acts": 3
+  }
  }
 }

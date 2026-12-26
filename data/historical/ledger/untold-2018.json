@@ -1,26 +1,26 @@
 {
   "id": "untold-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "ziarulunirea.ro",
-    "url": "https://ziarulunirea.ro/programul-pe-zile-la-untold-cel-mai-asteptat-festival-de-muzica-din-romania-470898/",
-    "title": "Programul pe zile la Untold, cel mai așteptat festival de muzică din România",
-    "publisher": "Ziarul Unirea",
-    "published": "2018-04-20",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "7c5b8e93bcce7fd50534d735cad60931a7200bc841ca55cec83624e7718600ec",
-    "bytes": 2266
+    "site": "clujulcultural.ro",
+    "url": "https://clujulcultural.ro/incepe-untold-2018-programul-zilei-de-joi/",
+    "title": "Începe UNTOLD 2018! Programul zilei de joi",
+    "publisher": "Clujul Cultural",
+    "published": "2018-08-02",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "f1d09842da65063b4e49f41e3e097bc984d18bf85814a7f180a19f054dce9b61",
+    "bytes": 8274
   },
   "printed": {
     "days": {
-      "1": "JOI, 2 AUGUST",
-      "2": "VINERI, 3 AUGUST",
-      "3": "SAMBATĂ, 4 AUGUST",
-      "4": "DUMINICĂ, 5 AUGUST"
+      "1": "joi, 2 august",
+      "2": "vineri, 3 august",
+      "3": "sâmbătă, 4 august",
+      "4": "duminică, 5 august"
     }
   },
   "datesFrom": {
@@ -32,11 +32,88 @@
     "evidence": "https://www.zcj.ro/cultura/peste-355000-de-persoane-s-au-distrat-la-untold-2018--176593.html",
     "published": "2018-08-06"
   },
-  "note": "The headliners and early names per day as announced in April 2018, each day ending \"and many others\"; acts added later (among them Black Eyed Peas) and stages are not shown.",
+  "note": "One article a day on the same site, August 2 to 5, 2018, read as one timetable: incepe-untold-2018-programul-zilei-de-joi, programul-zilei-a-doua-la-untold-2018, programul-zilei-a-treia-la-untold-prodigy-sunt-capul-de-afis and black-eyed-peas-si-armin-van-buuren-atractiile-ultimei-seri-untold-2018. Start times only.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Main Stage",
+      "start": "22:15",
+      "end": null,
+      "billing": "Opening Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 1,
+      "stage": "Main Stage",
+      "start": "06:10",
+      "end": null,
+      "billing": "Closing Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 2,
+      "stage": "Main Stage",
+      "start": "22:15",
+      "end": null,
+      "billing": "Opening Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 2,
+      "stage": "Main Stage",
+      "start": "06:10",
+      "end": null,
+      "billing": "Closing Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 3,
+      "stage": "Main Stage",
+      "start": "23:45",
+      "end": null,
+      "billing": "Opening Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 3,
+      "stage": "Main Stage",
+      "start": "06:10",
+      "end": null,
+      "billing": "Closing Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 4,
+      "stage": "Main Stage",
+      "start": "21:45",
+      "end": null,
+      "billing": "Opening Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
+    {
+      "day": 4,
+      "stage": "Main Stage",
+      "start": "06:10",
+      "end": null,
+      "billing": "Closing Ceremony",
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    }
+  ],
   "verified": {
-    "billings": 35,
-    "inSourceText": true
+    "billings": 224,
+    "inSourceText": true,
+    "sets": 251
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Stage",
+    "Galaxy by Orange & Samsung",
+    "Alchemy by Absolut",
+    "Time by Ursus",
+    "Forest by BT",
+    "Daydreaming by Kaufland",
+    "Trance Stage by Red Bull",
+    "Earth Spirits",
+    "Tram Stage"
+  ],
   "dropped": []
 }

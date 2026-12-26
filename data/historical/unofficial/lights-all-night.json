@@ -19,7 +19,7 @@
     "year": 2011,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-12-30",
@@ -29,7 +29,13 @@
         "2011-12-31",
         "Saturday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Remix Winner"
+      ],
+      "why": "A remix contest winner the article does not name, so there is no act to list."
+    }
   },
   "lights-all-night-2012": {
     "festivalId": "lights-all-night",
@@ -77,7 +83,7 @@
     "year": 2014,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-12-26",
@@ -87,7 +93,16 @@
         "2014-12-27",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable prints Surain on Saturday with the same start and end time (6:00-6:00), a misprint, so the act is kept with no set time."
+    },
+    "exclude": {
+      "billings": [
+        "DJ Winner"
+      ],
+      "why": "A DJ contest winner the announcement does not name, so there is no act to list."
+    }
   },
   "lights-all-night-2015": {
     "festivalId": "lights-all-night",

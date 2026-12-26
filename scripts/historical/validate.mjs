@@ -487,6 +487,12 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
   if (billedOnly.length) {
     const bw = e.provenance?.billedWithoutTime;
     if (bw && bw.acts !== billedOnly.length) p.push(`${e.id}: ${billedOnly.length} billed-only rows but the source note counts ${bw.acts}`);
+    // A billed-only row sits under "No set time found", or on the stage its
+    // lineup names when the timetable prints that stage too (onStage counts them).
+    const noTime = new Set(e.stages.filter(s => s.name === "No set time found").map(s => s.id));
+    const staged = billedOnly.filter(s => !noTime.has(s.stageId));
+    if (bw && (bw.onStage || 0) !== staged.length) p.push(`${e.id}: ${staged.length} billed-only rows are on a stage but the source note counts ${bw.onStage || 0}`);
+    for (const s of staged) if (!e.sets.some(x => !x.billedOnly && x.stageId === s.stageId)) p.push(`${e.id} ${s.id}: billed-only act on a stage the timetable never prints`);
     const seen = new Set();
     for (const s of billedOnly) {
       if (used.has(s.artistId)) p.push(`${e.id} ${s.id}: billed-only act also has a timed set`);

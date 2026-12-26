@@ -1,48 +1,71 @@
 {
   "id": "lollapalooza-brasil-2018",
-  "method": "official_lineup_html",
-  "format": "lollabr-cards",
-  "official": "https://www.lollapaloozabr.com/lineup/2018-interativo/",
-  "window": [
-    "20180101",
-    "20180325"
-  ],
-  "chosen": "20180201215248",
-  "archivedUrl": "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/",
-  "sha256": "f276fadb1c12da855458975eac9dce58ed4b4ce2863e4b9fe4e439c6fdfcae2b",
-  "title": "LINEUP – Lollapalooza Brasil",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20180116010033",
-      "notFiled": "relay: capture 20180116010033 of https://www.lollapaloozabr.com/lineup/2018-interativo/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20180201215248",
-      "archivedUrl": "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/",
-      "sha256": "f276fadb1c12da855458975eac9dce58ed4b4ce2863e4b9fe4e439c6fdfcae2b",
-      "bytes": 352501,
-      "via": "firecrawl",
-      "title": "LINEUP – Lollapalooza Brasil",
-      "valid": true,
-      "days": [
-        "Friday 23 March 2018",
-        "Saturday 24 March 2018",
-        "Sunday 25 March 2018"
-      ],
-      "printed": {
-        "dates": "O Lollapalooza Brasil 2018 será dias 23, 24 e 25 de março! Confira o lineup e garanta o seu lugar no festival.",
-        "lists": [
-          "23/3/2018",
-          "24/3/2018",
-          "25/3/2018"
-        ]
-      },
-      "billings": 72
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "rollingstone.com.br",
+    "url": "https://rollingstone.com.br/noticia/lollapalooza-2018-todas-informacoes-sobre-acesso-horarios-alimentacao-permitido-festival/",
+    "title": "Lollapalooza 2018: todas as informações sobre acesso, palcos, horários e o que não é permitido no festival",
+    "publisher": "Rolling Stone Brasil",
+    "published": "2018-03-22",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "0586ff73a21703678dda0710e1292918cfe33cba03579a3ad3721fd257d8d830",
+    "bytes": 15112
+  },
+  "printed": {
+    "days": {
+      "1": "23 de março (sexta)",
+      "2": "24 de março (sábado)",
+      "3": "25 de março (domingo)"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-brasil",
+    "year": 2018,
+    "lifecycle": "occurred",
+    "dates": "2018-03-23..2018-03-25",
+    "evidence": "https://g1.globo.com/pop-arte/musica/lollapalooza/2018/noticia/lollapalooza-movimentou-r-152-milhoes-em-sp-na-edicao-de-2018-diz-prefeitura.ghtml",
+    "published": "2018-03-26"
+  },
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "lollapaloozabr.com",
+        "url": "https://web.archive.org/web/20180201215248/https://www.lollapaloozabr.com/lineup/2018-interativo/",
+        "title": "LINEUP – Lollapalooza Brasil",
+        "publisher": "lollapaloozabr.com",
+        "archivedAt": "2018-02-01",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "f276fadb1c12da855458975eac9dce58ed4b4ce2863e4b9fe4e439c6fdfcae2b"
+      },
+      "dates": "2018-03-23..2018-03-25",
+      "sheetSha256": "b72c0a833b87065983ce9ef4b9854b74418854d8d883b49923e83afadb92a1ad"
+    },
+    "acts": [
+      {
+        "billing": "Tyler, the Creator",
+        "day": 3
+      }
+    ]
+  },
+  "verified": {
+    "billings": 72,
+    "inSourceText": true,
+    "sets": 72
+  },
+  "stageOrder": [
+    "Palco Budweiser",
+    "Palco Onix",
+    "Palco Axe",
+    "Palco Perry",
+    "No set time found"
   ],
   "dropped": []
 }

@@ -1,23 +1,22 @@
 {
   "id": "awakenings-2013",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "3voor12.vpro.nl",
-    "url": "https://3voor12.vpro.nl/artikelen/hooikoorts-awakenings-2013-maakt-line-up-per-area-bekend",
-    "title": "Hooikoorts: Awakenings 2013 maakt line-up per area bekend",
-    "publisher": "VPRO 3voor12",
-    "published": "2013-03-25",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "festival_site",
+    "site": "awakenings.com",
+    "url": "https://www.awakenings.com/en/events/2013/06/awakenings-festival-2013/2197/",
+    "title": "Awakenings Festival 2013",
+    "publisher": "awakenings.com",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "ea7c916ab30befb419472b35b583963c8041e345d04e43673017c8becb95b90d",
-    "bytes": 3165
+    "sha256": "59716d397b268ec5df3d9273f3760ca951c6731285e5d0d3394f14ad01d2d914",
+    "bytes": 2013
   },
   "printed": {
     "days": {
-      "1": "Zaterdag 29 juni"
+      "1": "Saturday June 29 2013"
     }
   },
   "datesFrom": {
@@ -29,20 +28,20 @@
     "evidence": "https://www.nu.nl/overig/3513920/awakenings-walhalla-voor-techno-djs.html",
     "published": "2013-06-30"
   },
-  "note": "The full lineup per area as announced on 25 March 2013, printed as a run of names without separators, so the split into acts is by hand; the rows follow the per-area list (the article's alphabetical list repeats the same acts), and later changes are not shown.",
   "verified": {
     "billings": 60,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 60
   },
   "stageOrder": [
-    "AREA V",
-    "AREA W",
-    "AREA X",
-    "AREA Y",
-    "AREA Z",
-    "AREA A",
-    "AREA B",
-    "AREA C"
+    "Area V Open Air",
+    "Area W Open Air",
+    "Area X",
+    "Area Y",
+    "Area Z",
+    "Area A",
+    "Area B Semi Open Air",
+    "Area C Open Air"
   ],
   "dropped": []
 }

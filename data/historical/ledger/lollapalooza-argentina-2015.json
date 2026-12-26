@@ -1,52 +1,160 @@
 {
   "id": "lollapalooza-argentina-2015",
-  "method": "official_lineup_html",
-  "format": "lollaar-por-dia",
-  "official": "http://www.lollapaloozaar.com/por-dia",
-  "window": [
-    "20150101",
-    "20150322"
-  ],
-  "chosen": "20150318052530",
-  "archivedUrl": "https://web.archive.org/web/20150318052530/http://www.lollapaloozaar.com/por-dia",
-  "sha256": "17df9e25124741affad2f5638a12cbf1e40618e6fc298b8dbf8a94a6d7d3cc62",
-  "title": "Por día | Lollapalooza Argentina 2015",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20150225143711",
-      "notFiled": "relay: capture 20150225143711 of http://www.lollapaloozaar.com/por-dia was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20150315090618",
-      "notFiled": "relay: capture 20150315090618 of http://www.lollapaloozaar.com/por-dia was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20150318052530",
-      "archivedUrl": "https://web.archive.org/web/20150318052530/http://www.lollapaloozaar.com/por-dia",
-      "sha256": "17df9e25124741affad2f5638a12cbf1e40618e6fc298b8dbf8a94a6d7d3cc62",
-      "bytes": 90969,
-      "via": "firecrawl",
-      "title": "Por día | Lollapalooza Argentina 2015",
-      "valid": true,
-      "days": [
-        "Saturday 21 March 2015",
-        "Sunday 22 March 2015"
-      ],
-      "printed": {
-        "dates": "21 y 22 de Marzo. Hipódromo de San Isidro. Buenos Aires.",
-        "lists": [
-          "Sábado 21",
-          "Domingo 22"
-        ]
-      },
-      "billings": 50
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "ciudad.com.ar",
+    "url": "https://www.ciudad.com.ar/content/grandes-shows-line-lollapalooza",
+    "title": "¡Grandes shows! El line up del Lollapalooza",
+    "publisher": "Ciudad Magazine",
+    "published": "2015-03-20",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "a9426764fdfa50d2777dec3c9fc3f75884d85007b30b091b861a35f3a153df18",
+    "bytes": 2018
+  },
+  "printed": {
+    "days": {
+      "1": "Sábado 21",
+      "2": "Domingo 22 de marzo"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-03-21..2015-03-22",
+    "evidence": "https://www.lanacion.com.ar/buenos-aires/el-festival-de-lollapalooza-cerro-con-un-show-de-pharrell-williams-que-hizo-vibrar-a-unas-70000-personas-nid1778499/",
+    "published": "2015-03-23"
+  },
+  "note": "The article prints start times only.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "18:00",
+      "end": null,
+      "billing": "Papando moscas",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "17:00",
+      "end": null,
+      "billing": "Paloma del Cerro",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": null,
+      "billing": "Anda Calabaza",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "15:00",
+      "end": null,
+      "billing": "Tutu",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "14:00",
+      "end": null,
+      "billing": "Dj tortuga ninsha",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "13:30",
+      "end": null,
+      "billing": "Los raviolis",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 1,
+      "stage": "Kidzapalooza",
+      "start": "12:30",
+      "end": null,
+      "billing": "Dj tortuga ninsha",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "18:00",
+      "end": null,
+      "billing": "Papando moscas",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "17:00",
+      "end": null,
+      "billing": "Paloma del cerro",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "16:00",
+      "end": null,
+      "billing": "Anda calabaza",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "15:00",
+      "end": null,
+      "billing": "Tutu",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "14:00",
+      "end": null,
+      "billing": "Dj tortuga ninsha",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "13:30",
+      "end": null,
+      "billing": "Los raviolis",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    },
+    {
+      "day": 2,
+      "stage": "Kidzapalooza",
+      "start": "12:30",
+      "end": null,
+      "billing": "Dj tortuga ninsha",
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
+  ],
+  "verified": {
+    "billings": 50,
+    "inSourceText": true,
+    "sets": 50
+  },
+  "stageOrder": [
+    "Main stage 1",
+    "Main stage 2",
+    "Alternative",
+    "Perry's stage"
   ],
   "dropped": []
 }

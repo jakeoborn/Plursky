@@ -1,26 +1,55 @@
 {
   "id": "lollapalooza-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
-    "title": "List of Lollapalooza lineups by year",
-    "publisher": "Wikipedia",
-    "published": "2026-10-23",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "bearsandbullets.blogspot.com",
+    "url": "https://bearsandbullets.blogspot.com/2010/06/tuesday-bears-lollapalooza-2010.html",
+    "title": "Tuesday Bears: Lollapalooza 2010 schedule revealed",
+    "publisher": "Bears and Bullets",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "9db78d6f681e54052f94fa1948804cc4a2c0b5949e95ddc28c8c93f710447923",
-    "bytes": 3294
+    "sha256": "23963bf9d7d55c5d904c396d64d100437aeb3e2e494ff9eb1927fb015d3793eb",
+    "bytes": 5176,
+    "images": [
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY1dm35Iqq4Z6IumqaRTIC95g_mMZtCS6UchIGZdTGpDHoJihH16jdZt1qLrJsFK6PDlPpfnKyBkSIY642BwZ6iXdqmyJzDmx5PNvYttt-nzBV-TBhbTCo4AbZxTWylulUrH4Mtxt0DcQ/s1600/Lollapalooza+2010+Friday.jpg",
+        "width": 608,
+        "height": 879
+      },
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_Zfb0TM-HKtyQst4QvqIdJTcvbIlhy-gl38OMTh29QXxV-tzWlOeyJzgasq14Obd2794_IA3fXtwizV17O93cS3Jgs-wo21iVx04dRCmTqfV6yEfLakXtD1Df9dhWNuRT_QA4UOESoo/s1600/Lollapalooza+2010+Saturday.jpg",
+        "width": 608,
+        "height": 879
+      },
+      {
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVloOU3vqHY3KZ_hE34EDb576XfAZtUB98aCR2Mjcxj3THfa_OUxUDC-Gr5EiB0fDo5rrNKHXdaKdlI_v5GUMmu8__ASyq7oXVA1aQGVcgKtpYFEZ1j3HHQM4pSZUTVbwiWQwiwyKfFeA/s1600/Lollapalooza+2010+Sunday.jpg",
+        "width": 608,
+        "height": 879
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-26T16:59:24Z",
+        "zoom": 2.5
+      },
+      {
+        "at": "2026-12-26T17:50:30Z",
+        "zoom": 3
+      }
+    ],
+    "read2Sha256": "120199bba4e2277fb8db988d216c81ef3609b65efbaf1a90fd697e713ebd8fc5",
+    "heldOut": "The picture cuts off or does not print the times of eight sets (MyNameIsJohnMichael and seven on the Kidzapalooza stage), and one Saturday slot on the adidas stage is printed only as TBA, so those are not listed."
   },
   "printed": {
     "days": {
       "1": "Friday",
       "2": "Saturday",
       "3": "Sunday"
-    }
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,20 +60,108 @@
     "evidence": "https://web.archive.org/web/20100426233957/http://www.lollapalooza.com/",
     "published": "2010-04-26"
   },
-  "note": "Wikipedia's 2010 lineup by stage and day (revision of 23 October 2026), including the Kidzapalooza family stage; the last Perry's Stage entry, printed without a comma, is split into Digitalism (DJ Set) and The Unknown Facez.",
+  "note": "One picture a day, 608 by 879 pixels. Bracketed set labels (Full Live Band, DJ Set) are left off both readings. The FYE autograph tent is not a stage and is not read. The Kidzapalooza column was read after the rest, also twice, at 17:51 UTC.",
+  "billingSpellings": {
+    "F**k Buttons": "Fuck Buttons"
+  },
+  "billingSpellingsWhy": "The picture masks two letters of the act's name; the lineup prints it in full.",
+  "billedWithoutTime": {
+    "why": "The printed schedule cuts off or leaves out these acts' times, or does not list them; each keeps the stage the lineup gave it, with no set time.",
+    "stages": {
+      "BMI Stage": "BMI",
+      "adidas Stage": "adidas",
+      "Perry's Stage": "Perry's",
+      "Kidzapalooza Stage": "Kidzapalooza"
+    },
+    "lineup": {
+      "source": {
+        "kind": "wikipedia",
+        "site": "en.wikipedia.org",
+        "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
+        "title": "List of Lollapalooza lineups by year",
+        "publisher": "Wikipedia",
+        "published": "2026-10-23",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "9db78d6f681e54052f94fa1948804cc4a2c0b5949e95ddc28c8c93f710447923",
+        "bytes": 3294
+      },
+      "dates": "2010-08-06..2010-08-08",
+      "sheetSha256": "be1186e863fb0323a2e5e2e4665699c19849d2814681d4065a3e9cef06a4e557"
+    },
+    "acts": [
+      {
+        "billing": "Ed Kowalczyk",
+        "day": 1,
+        "stage": "Kidzapalooza"
+      },
+      {
+        "billing": "Against Me!",
+        "day": 2,
+        "stage": "adidas"
+      },
+      {
+        "billing": "DJ Snake",
+        "day": 2,
+        "stage": "Perry's"
+      },
+      {
+        "billing": "MyNameIsJohnMichael",
+        "day": 2,
+        "stage": "BMI"
+      },
+      {
+        "billing": "Dan Zanes and the Chicago Youth Symphony Orchestra",
+        "day": 2,
+        "stage": "Kidzapalooza"
+      },
+      {
+        "billing": "JP. Chrissie & the Fairground Boys",
+        "day": 2,
+        "stage": "Kidzapalooza"
+      },
+      {
+        "billing": "The Unknown Facez",
+        "day": 3,
+        "stage": "Perry's"
+      },
+      {
+        "billing": "Dan Zanes and the Chicago Youth Symphony Orchestra",
+        "day": 3,
+        "stage": "Kidzapalooza"
+      },
+      {
+        "billing": "Peter DiStefano & Tor",
+        "day": 3,
+        "stage": "Kidzapalooza"
+      },
+      {
+        "billing": "Thenewno2",
+        "day": 3,
+        "stage": "Kidzapalooza"
+      },
+      {
+        "billing": "Perry Farrell",
+        "day": 3,
+        "stage": "Kidzapalooza"
+      }
+    ]
+  },
   "verified": {
-    "billings": 145,
-    "inSourceText": true
+    "billings": 135,
+    "inSourceText": true,
+    "sets": 142
   },
   "stageOrder": [
-    "Parkways Foundation",
-    "Budweiser Stage",
-    "PlayStation Stage",
-    "adidas Stage",
-    "Sony bloggie",
-    "Perry's Stage",
-    "BMI Stage",
-    "Kidzapalooza Stage"
+    "BMI",
+    "The Grove",
+    "adidas",
+    "PlayStation",
+    "Budweiser",
+    "South",
+    "Perry's",
+    "Kidzapalooza"
   ],
   "dropped": []
 }

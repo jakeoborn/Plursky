@@ -253,7 +253,7 @@
     mkLocal("daz-silent-jay", "Silent Jay", 1, "namesake"),
     mkLocal("daz-c808s", "c808s", 1, true),
     mkLocal("daz-moose", "Moose", 1, true),
-    mkLocal("daz-posh", "Posh", 1, true),
+    mkLocal("daz-posh", "Posh", 1, "namesake"),
     mkLocal("daz-avitas", "Avitas", 1, "namesake"),
     mkLocal("daz-migz", "MIGZ", 1, "namesake"),
     mkLocal("daz-siv", "SIV", 1, true),

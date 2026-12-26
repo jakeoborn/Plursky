@@ -1,24 +1,23 @@
 {
   "id": "decadence-colorado-2013",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "electronicmidwest.com",
-    "url": "https://electronicmidwest.com/news/decadence-reveals-additional-artists-two-day-nye-event/",
-    "title": "Decadence reveals additional artists for two-day Denver NYE event",
-    "publisher": "Electronic Midwest",
-    "published": "2013-10-31",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "4ba55019e7420a90f6a14bfaf3818c693d7208feee2c8a5aaa7edfa59cd09fb1",
-    "bytes": 929
+    "site": "triaddragons.com",
+    "url": "https://www.triaddragons.com/event.php?event=247",
+    "title": "Decadence 2013",
+    "publisher": "Global Dance",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "94334ac4605baff8433f05f89deb6977dbf94acbdb88b83e8a8db337e8f7f395",
+    "bytes": 921
   },
   "printed": {
     "days": {
-      "1": "Dec. 30",
-      "2": "Dec. 31 (NYE)"
+      "1": "December 30th",
+      "2": "December 31st"
     }
   },
   "datesFrom": {
@@ -30,11 +29,18 @@
     "evidence": "https://web.archive.org/web/20140208042425id_/http://decadencenye.com/GFX/set-times.jpg",
     "published": "2014-02-08"
   },
-  "note": "The lineup by day as announced through 31 October 2013; later additions (Datsik, BT, Pierce Fulton and smaller-stage acts) are not shown. Text saved from the search result's extract of the article.",
+  "note": "The event page of Global Dance, the promoter of Decadence.",
   "verified": {
-    "billings": 18,
-    "inSourceText": true
+    "billings": 31,
+    "inSourceText": true,
+    "sets": 31
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Bass Arena",
+    "Global Dance Arena",
+    "Submission Arena",
+    "Illumination Arena",
+    "Deep House Lounge"
+  ],
   "dropped": []
 }

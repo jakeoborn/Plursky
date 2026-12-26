@@ -213,7 +213,9 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
   // Only headline slots within two years count: Mumford & Sons, a small act
   // in 2010 who headlined from 2015, does not lead Lollapalooza 2010.
   has("acl-2010", ["The Strokes", "The Black Keys"]);
-  has("lollapalooza-2010", ["The Strokes", "Arcade Fire"]);
+  // Lollapalooza 2010 has its set times now (2026-12-26): it leads with the
+  // acts that closed its two biggest stages with two-hour sets.
+  has("lollapalooza-2010", ["Green Day", "Lady Gaga", "Soundgarden"]);
   { const t = top("lollapalooza-2010"); if (t) ok(!t.includes("Mumford & Sons"), "Lollapalooza 2010 leads with Mumford & Sons, who headlined years later"); }
   has("sziget-2022", ["Dua Lipa"]);
   ok(hist._histHeadsNear([2023, 2015, 2012], 2010) === 1 && hist._histHeadsNear(null, 2010) === 0, "headline years count outside two years of the year shown");

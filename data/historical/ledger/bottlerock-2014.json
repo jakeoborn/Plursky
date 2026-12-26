@@ -1,19 +1,19 @@
 {
   "id": "bottlerock-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "sfstation.com",
-    "url": "https://www.sfstation.com/2014/03/24/daily-lineup-announced-for-napas-bottlerock-festvial/",
-    "title": "Daily Lineup Announced for Napa’s BottleRock Festvial",
-    "publisher": "SF Station",
-    "published": "2014-03-24",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "musicjunkiepress.com",
+    "url": "https://musicjunkiepress.com/bands/bottle-rock-napa-2014-performance-schedule-announced",
+    "title": "Bottle Rock Napa 2014 performance schedule announced",
+    "publisher": "Music Junkie Press",
+    "published": "2014-05-19",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "9e8cb053033934e351fffb5d221952ff53fedd41fb12a0a2cab4c7aebd761e70",
-    "bytes": 1779
+    "sha256": "94a81b5f609715548792efc1c695bb22bba56d18c4f1f15c4e473091ced75fb4",
+    "bytes": 3536
   },
   "printed": {
     "days": {
@@ -31,11 +31,51 @@
     "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=BottleRock_Napa_Valley&rvprop=ids|timestamp|content&rvslots=main&format=json",
     "published": "2026-11-04T05:11:56Z rev 1383690942"
   },
-  "note": "SF Station's copy of the daily lineup announced on 24 March 2014: the main stages' acts, then the Wine Lounge and VIP Lounge acts (listed here without a stage); later changes are not shown.",
-  "verified": {
-    "billings": 74,
-    "inSourceText": true
+  "note": "A few late slots print TBA for the act and are left out.",
+  "billedWithoutTime": {
+    "why": "The daily lineup bills Roem Baur on Friday, but the timetable prints no slot for the act.",
+    "sameAs": {
+      "Anchor and the Bell": "Anchor & The Bell",
+      "Kristen Van Dyke & The Bunnies": "Kristen Van Dyke",
+      "Amber Snider": "The Amber Snider Trio"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "sfstation.com",
+        "url": "https://www.sfstation.com/2014/03/24/daily-lineup-announced-for-napas-bottlerock-festvial/",
+        "title": "Daily Lineup Announced for Napa’s BottleRock Festvial",
+        "publisher": "SF Station",
+        "published": "2014-03-24",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "9e8cb053033934e351fffb5d221952ff53fedd41fb12a0a2cab4c7aebd761e70",
+        "bytes": 1779
+      },
+      "dates": "2014-05-30..2014-06-01",
+      "sheetSha256": "ae873324721b3fcb0e2a6ab43f7470cce4128289aec6b4dab62996a93a3b24a7"
+    },
+    "acts": [
+      {
+        "billing": "Roem Baur",
+        "day": 1
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 89,
+    "inSourceText": true,
+    "sets": 94
+  },
+  "stageOrder": [
+    "Toshiba Stage",
+    "Sprint Stage",
+    "Miner Family Winery Stage",
+    "VIP Lounge",
+    "City Winery",
+    "Main Gate",
+    "No set time found"
+  ],
   "dropped": []
 }

@@ -1,11 +1,53 @@
 {
+  "awakenings-2010": {
+    "festivalId": "awakenings",
+    "name": "Awakenings Festival 2010",
+    "year": 2010,
+    "timezone": "Europe/Amsterdam",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2010-06-26",
+        "Saturday"
+      ]
+    ]
+  },
+  "awakenings-2011": {
+    "festivalId": "awakenings",
+    "name": "Awakenings Festival 2011",
+    "year": 2011,
+    "timezone": "Europe/Amsterdam",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2011-06-25",
+        "Saturday"
+      ]
+    ]
+  },
+  "awakenings-2012": {
+    "festivalId": "awakenings",
+    "name": "Awakenings Festival 2012",
+    "year": 2012,
+    "timezone": "Europe/Amsterdam",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2012-06-30",
+        "Saturday"
+      ]
+    ]
+  },
   "awakenings-2013": {
     "festivalId": "awakenings",
     "name": "Awakenings Festival 2013",
     "year": 2013,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-06-29",
@@ -19,7 +61,7 @@
     "year": 2014,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-06-28",
@@ -37,7 +79,7 @@
     "year": 2015,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-06-27",
@@ -55,7 +97,7 @@
     "year": 2016,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2016-06-25",
@@ -73,7 +115,7 @@
     "year": 2017,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-06-24",
@@ -83,7 +125,15 @@
         "2017-06-25",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The festival's own page leaves a gap from 14:00 to 17:00 in Area W on Saturday, where it prints neither Agents Of Time nor Hot Since 82; both are kept from the lineup with no set time. Truss and Tessela play as their duo Overmono.",
+      "sameAs": {
+        "Truss": "Overmono",
+        "Tessela": "Overmono",
+        "Wighnomy Brothers": "Wighnomy Bros"
+      }
+    }
   },
   "awakenings-2018": {
     "festivalId": "awakenings",

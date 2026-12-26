@@ -1,6 +1,6 @@
 {
   "id": "movement-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
@@ -9,11 +9,11 @@
     "title": "Movement Music Festival announces stages and set times ahead of 2018 edition",
     "publisher": "Dancing Astronaut",
     "published": "2018-04-19",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "ee4e01b935a873e877ebe0dbcc2133b13b84024f45ff9b2176a9b09894acb153",
-    "bytes": 4056
+    "sha256": "3eb6d9e0964c41fdcf208589cf58005a390ab5f9df8c7fdbaa1326c9b2ec4b11",
+    "bytes": 3978
   },
   "printed": {
     "days": {
@@ -31,10 +31,11 @@
     "evidence": "https://qromag.com/movement-festival-2018-recap/",
     "published": "2018-06-01"
   },
-  "note": "The lineup by day and stage as announced on 19 April 2018; later changes are not shown. The article prints set times, which are not used; the Movement Yoga sessions are left out.",
+  "note": "The yoga sessions on the Pyramid Stage are left out.",
   "verified": {
     "billings": 89,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 89
   },
   "stageOrder": [
     "Movement Stage",

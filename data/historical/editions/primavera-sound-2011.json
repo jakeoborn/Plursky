@@ -5,7 +5,21 @@
  "year": 2011,
  "timezone": "Europe/Madrid",
  "rolloverHour": 10,
- "completeness": "lineup_only",
+ "completeness": "selected_stages",
+ "coverage": {
+  "asOf": "2026-12-26",
+  "missing": [
+   {
+    "stage": "Escenario adidas Originals",
+    "days": [
+     1,
+     2,
+     3
+    ],
+    "when": "billed on the official lineup; the published timetable leaves this stage out"
+   }
+  ]
+ },
  "days": [
   {
    "day": 1,
@@ -25,209 +39,45 @@
  ],
  "stages": [
   {
-   "id": "primavera-sound-2011:escenario-atp",
-   "name": "Escenario ATP"
+   "id": "primavera-sound-2011:san-miguel",
+   "name": "San Miguel"
   },
   {
-   "id": "primavera-sound-2011:escenario-san-miguel",
-   "name": "Escenario San Miguel"
+   "id": "primavera-sound-2011:llevant",
+   "name": "Llevant"
   },
   {
-   "id": "primavera-sound-2011:escenario-llevant",
-   "name": "Escenario Llevant"
+   "id": "primavera-sound-2011:auditori",
+   "name": "Auditori"
   },
   {
-   "id": "primavera-sound-2011:escenario-ray-ban",
-   "name": "Escenario Ray-Ban"
+   "id": "primavera-sound-2011:rayban",
+   "name": "Rayban"
   },
   {
-   "id": "primavera-sound-2011:escenario-rockdelux-auditori",
-   "name": "Escenario Rockdelux (Auditori)"
+   "id": "primavera-sound-2011:atp",
+   "name": "ATP"
   },
   {
-   "id": "primavera-sound-2011:escenario-pitchfork",
-   "name": "Escenario Pitchfork"
+   "id": "primavera-sound-2011:pitchfork",
+   "name": "Pitchfork"
   },
   {
-   "id": "primavera-sound-2011:escenario-jagermeister-vice",
-   "name": "Escenario Jägermeister Vice"
+   "id": "primavera-sound-2011:jaggermeister-vice",
+   "name": "Jaggermeister-Vice"
   },
   {
-   "id": "primavera-sound-2011:escenario-adidas-originals",
-   "name": "Escenario adidas Originals"
+   "id": "primavera-sound-2011:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
   {
-   "id": "primavera-sound-2011:caribou",
-   "name": "Caribou",
-   "key": "caribou",
+   "id": "primavera-sound-2011:triangulo-de-amor-bizarro",
+   "name": "Triángulo de Amor Bizarro",
+   "key": "triangulo-de-amor-bizarro",
    "performers": [
-    "caribou"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-flaming-lips",
-   "name": "The Flaming Lips",
-   "key": "the-flaming-lips",
-   "performers": [
-    "the-flaming-lips"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:grinderman",
-   "name": "Grinderman",
-   "key": "grinderman",
-   "performers": [
-    "grinderman"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:interpol",
-   "name": "Interpol",
-   "key": "interpol",
-   "performers": [
-    "interpol"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:p-i-l-public-image-limited",
-   "name": "P.I.L. (Public Image Limited)",
-   "key": "p-i-l-public-image-limited",
-   "performers": [
-    "p-i-l-public-image-limited"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:suicide-performing-first-lp",
-   "name": "Suicide performing first LP",
-   "key": "suicide-performing-first-lp",
-   "performers": [
-    "suicide-performing-first-lp"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:sufjan-stevens",
-   "name": "Sufjan Stevens",
-   "key": "sufjan-stevens",
-   "performers": [
-    "sufjan-stevens"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    },
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:das-racist",
-   "name": "Das Racist",
-   "key": "das-racist",
-   "performers": [
-    "das-racist"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:emeralds",
-   "name": "Emeralds",
-   "key": "emeralds",
-   "performers": [
-    "emeralds"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:glasser",
-   "name": "Glasser",
-   "key": "glasser",
-   "performers": [
-    "glasser"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:gold-panda",
-   "name": "Gold Panda",
-   "key": "gold-panda",
-   "performers": [
-    "gold-panda"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-walkmen",
-   "name": "The Walkmen",
-   "key": "the-walkmen",
-   "performers": [
-    "the-walkmen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "triangulo-de-amor-bizarro"
    ]
   },
   {
@@ -236,674 +86,22 @@
    "key": "of-montreal",
    "performers": [
     "of-montreal"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2011:triangulo-de-amor-bizarro",
-   "name": "Triángulo De Amor Bizarro",
-   "key": "triangulo-de-amor-bizarro",
+   "id": "primavera-sound-2011:grinderman",
+   "name": "Grinderman",
+   "key": "grinderman",
    "performers": [
-    "triangulo-de-amor-bizarro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
+    "grinderman"
    ]
   },
   {
-   "id": "primavera-sound-2011:baths",
-   "name": "Baths",
-   "key": "baths",
+   "id": "primavera-sound-2011:the-flaming-lips",
+   "name": "The Flaming Lips",
+   "key": "the-flaming-lips",
    "performers": [
-    "baths"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:blank-dogs",
-   "name": "Blank Dogs",
-   "key": "blank-dogs",
-   "performers": [
-    "blank-dogs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:john-talabot",
-   "name": "John Talabot",
-   "key": "john-talabot",
-   "performers": [
-    "john-talabot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:toundra",
-   "name": "Toundra",
-   "key": "toundra",
-   "performers": [
-    "toundra"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:cults",
-   "name": "Cults",
-   "key": "cults",
-   "performers": [
-    "cults"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:factory-floor",
-   "name": "Factory Floor",
-   "key": "factory-floor",
-   "performers": [
-    "factory-floor"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:glenn-branca-ensemble",
-   "name": "Glenn Branca Ensemble",
-   "key": "glenn-branca-ensemble",
-   "performers": [
-    "glenn-branca-ensemble"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:islet",
-   "name": "Islet",
-   "key": "islet",
-   "performers": [
-    "islet"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:seefeel",
-   "name": "Seefeel",
-   "key": "seefeel",
-   "performers": [
-    "seefeel"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:oneohtrix-point-never",
-   "name": "Oneohtrix Point Never",
-   "key": "oneohtrix-point-never",
-   "performers": [
-    "oneohtrix-point-never"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:salem",
-   "name": "Salem",
-   "key": "salem",
-   "performers": [
-    "salem"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:big-boi",
-   "name": "Big Boi",
-   "key": "big-boi",
-   "performers": [
-    "big-boi"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:el-guincho",
-   "name": "El Guincho",
-   "key": "el-guincho",
-   "performers": [
-    "el-guincho"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:girl-talk",
-   "name": "Girl Talk",
-   "key": "girl-talk",
-   "performers": [
-    "girl-talk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:suuns",
-   "name": "Suuns",
-   "key": "suuns",
-   "performers": [
-    "suuns"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:connan-mockasin",
-   "name": "Connan Mockasin",
-   "key": "connan-mockasin",
-   "performers": [
-    "connan-mockasin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:ducktails",
-   "name": "Ducktails",
-   "key": "ducktails",
-   "performers": [
-    "ducktails"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:smoke-fairies",
-   "name": "Smoke Fairies",
-   "key": "smoke-fairies",
-   "performers": [
-    "smoke-fairies"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:dm-stith",
-   "name": "DM Stith",
-   "key": "dm-stith",
-   "performers": [
-    "dm-stith"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    },
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:ty-segall",
-   "name": "Ty Segall",
-   "key": "ty-segall",
-   "performers": [
-    "ty-segall"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:sonny-and-the-sunsets",
-   "name": "Sonny & The Sunsets",
-   "key": "sonny-and-the-sunsets",
-   "performers": [
-    "sonny-and-the-sunsets"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-car-is-on-fire",
-   "name": "The Car Is On Fire",
-   "key": "the-car-is-on-fire",
-   "performers": [
-    "the-car-is-on-fire"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:fernando-milagros",
-   "name": "Fernando Milagros",
-   "key": "fernando-milagros",
-   "performers": [
-    "fernando-milagros"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:kyst",
-   "name": "Kyst",
-   "key": "kyst",
-   "performers": [
-    "kyst"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:woody-alien",
-   "name": "Woody Alien",
-   "key": "woody-alien",
-   "performers": [
-    "woody-alien"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:marina-gallardo",
-   "name": "Marina Gallardo",
-   "key": "marina-gallardo",
-   "performers": [
-    "marina-gallardo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:colectivo-oruga",
-   "name": "Colectivo Oruga",
-   "key": "colectivo-oruga",
-   "performers": [
-    "colectivo-oruga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:duo-cobra",
-   "name": "Dúo Cobra",
-   "key": "duo-cobra",
-   "performers": [
-    "duo-cobra"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:el-mato-a-un-policia-motorizado",
-   "name": "El Mató A Un Policía Motorizado",
-   "key": "el-mato-a-un-policia-motorizado",
-   "performers": [
-    "el-mato-a-un-policia-motorizado"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:luger",
-   "name": "Lüger",
-   "key": "luger",
-   "performers": [
-    "luger"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:moon-duo",
-   "name": "Moon Duo",
-   "key": "moon-duo",
-   "performers": [
-    "moon-duo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:thelematicos",
-   "name": "Thelemáticos",
-   "key": "thelematicos",
-   "performers": [
-    "thelematicos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-record-summer",
-   "name": "The Record Summer",
-   "key": "the-record-summer",
-   "performers": [
-    "the-record-summer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:bearsuit",
-   "name": "Bearsuit",
-   "key": "bearsuit",
-   "performers": [
-    "bearsuit"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-fresh-and-onlys",
-   "name": "The Fresh & Onlys",
-   "key": "the-fresh-and-onlys",
-   "performers": [
-    "the-fresh-and-onlys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:gaf",
-   "name": "GAF",
-   "key": "gaf",
-   "performers": [
-    "gaf"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:eladio-y-los-seres-queridos",
-   "name": "Eladio y Los Seres Queridos",
-   "key": "eladio-y-los-seres-queridos",
-   "performers": [
-    "eladio-y-los-seres-queridos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:belle-and-sebastian",
-   "name": "Belle & Sebastian",
-   "key": "belle-and-sebastian",
-   "performers": [
-    "belle-and-sebastian"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:explosions-in-the-sky",
-   "name": "Explosions In the Sky",
-   "key": "explosions-in-the-sky",
-   "performers": [
-    "explosions-in-the-sky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:low",
-   "name": "Low",
-   "key": "low",
-   "performers": [
-    "low"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-national",
-   "name": "The National",
-   "key": "the-national",
-   "performers": [
-    "the-national"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:pulp",
-   "name": "Pulp",
-   "key": "pulp",
-   "performers": [
-    "pulp"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:ariel-pink-s-haunted-graffiti",
-   "name": "Ariel Pink’s Haunted Graffiti",
-   "key": "ariel-pink-s-haunted-graffiti",
-   "performers": [
-    "ariel-pink-s-haunted-graffiti"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:julian-lynch",
-   "name": "Julian Lynch",
-   "key": "julian-lynch",
-   "performers": [
-    "julian-lynch"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:kode9-burial-set",
-   "name": "Kode9 Burial Set",
-   "key": "kode9-burial-set",
-   "performers": [
-    "kode9-burial-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:twin-shadow",
-   "name": "Twin Shadow",
-   "key": "twin-shadow",
-   "performers": [
-    "twin-shadow"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "the-flaming-lips"
    ]
   },
   {
@@ -912,12 +110,6 @@
    "key": "avi-buffalo",
    "performers": [
     "avi-buffalo"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
    ]
   },
   {
@@ -926,614 +118,30 @@
    "key": "m-ward",
    "performers": [
     "m-ward"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2011:deerhunter",
-   "name": "Deerhunter",
-   "key": "deerhunter",
+   "id": "primavera-sound-2011:belle-and-sebastian",
+   "name": "Belle & Sebastian",
+   "key": "belle-and-sebastian",
    "performers": [
-    "deerhunter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
+    "belle-and-sebastian"
    ]
   },
   {
-   "id": "primavera-sound-2011:ford-and-lopatin-formerly-games",
-   "name": "Ford & Lopatin (formerly Games)",
-   "key": "ford-and-lopatin-formerly-games",
+   "id": "primavera-sound-2011:pulp",
+   "name": "Pulp",
+   "key": "pulp",
    "performers": [
-    "ford-and-lopatin-formerly-games"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "pulp"
    ]
   },
   {
-   "id": "primavera-sound-2011:james-blake",
-   "name": "James Blake",
-   "key": "james-blake",
+   "id": "primavera-sound-2011:the-tallest-man-on-earth",
+   "name": "The Tallest Man on Earth",
+   "key": "the-tallest-man-on-earth",
    "performers": [
-    "james-blake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:lindstrom",
-   "name": "Lindstrom",
-   "key": "lindstrom",
-   "performers": [
-    "lindstrom"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:jamie-xx",
-   "name": "Jamie XX",
-   "key": "jamie-xx",
-   "performers": [
-    "jamie-xx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:half-japanese",
-   "name": "Half Japanese",
-   "key": "half-japanese",
-   "performers": [
-    "half-japanese"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:lichens",
-   "name": "Lichens",
-   "key": "lichens",
-   "performers": [
-    "lichens"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:shellac",
-   "name": "Shellac",
-   "key": "shellac",
-   "performers": [
-    "shellac"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:tennis",
-   "name": "Tennis",
-   "key": "tennis",
-   "performers": [
-    "tennis"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:wolf-people",
-   "name": "Wolf People",
-   "key": "wolf-people",
-   "performers": [
-    "wolf-people"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:battles",
-   "name": "Battles",
-   "key": "battles",
-   "performers": [
-    "battles"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:carte-blanche",
-   "name": "Carte Blanche",
-   "key": "carte-blanche",
-   "performers": [
-    "carte-blanche"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:pere-ubu-plays-the-annotated-modern-dance",
-   "name": "Pere Ubu plays «The Annotated Modern Dance»",
-   "key": "pere-ubu-plays-the-annotated-modern-dance",
-   "performers": [
-    "pere-ubu-plays-the-annotated-modern-dance"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-fiery-furnaces",
-   "name": "The Fiery Furnaces",
-   "key": "the-fiery-furnaces",
-   "performers": [
-    "the-fiery-furnaces"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-monochrome-set",
-   "name": "The Monochrome Set",
-   "key": "the-monochrome-set",
-   "performers": [
-    "the-monochrome-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:simian-mobile-disco",
-   "name": "Simian Mobile Disco",
-   "key": "simian-mobile-disco",
-   "performers": [
-    "simian-mobile-disco"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:arto-lindsay",
-   "name": "Arto Lindsay",
-   "key": "arto-lindsay",
-   "performers": [
-    "arto-lindsay"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:del-rey",
-   "name": "Del Rey",
-   "key": "del-rey",
-   "performers": [
-    "del-rey"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:field-music",
-   "name": "Field Music",
-   "key": "field-music",
-   "performers": [
-    "field-music"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:no-joy",
-   "name": "No Joy",
-   "key": "no-joy",
-   "performers": [
-    "no-joy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:barry-hogan-dj-atp",
-   "name": "Barry Hogan DJ (ATP)",
-   "key": "barry-hogan-dj-atp",
-   "performers": [
-    "barry-hogan-dj-atp"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:zurych",
-   "name": "Zurych",
-   "key": "zurych",
-   "performers": [
-    "zurych"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:nouvelle-cuisine",
-   "name": "Nouvelle Cuisine",
-   "key": "nouvelle-cuisine",
-   "performers": [
-    "nouvelle-cuisine"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:julia-kent",
-   "name": "Julia Kent",
-   "key": "julia-kent",
-   "performers": [
-    "julia-kent"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:jason-collett",
-   "name": "Jason Collett",
-   "key": "jason-collett",
-   "performers": [
-    "jason-collett"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:perrosky",
-   "name": "Perrosky",
-   "key": "perrosky",
-   "performers": [
-    "perrosky"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:aias",
-   "name": "Aias",
-   "key": "aias",
-   "performers": [
-    "aias"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:les-aus",
-   "name": "Les Aus",
-   "key": "les-aus",
-   "performers": [
-    "les-aus"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:ainara-legardon",
-   "name": "Ainara LeGardon",
-   "key": "ainara-legardon",
-   "performers": [
-    "ainara-legardon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:berlinetta",
-   "name": "Berlinetta",
-   "key": "berlinetta",
-   "performers": [
-    "berlinetta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:la-celula-durmiente",
-   "name": "La Célula Durmiente",
-   "key": "la-celula-durmiente",
-   "performers": [
-    "la-celula-durmiente"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:garotas-suecas",
-   "name": "Garotas Suecas",
-   "key": "garotas-suecas",
-   "performers": [
-    "garotas-suecas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:incarnations",
-   "name": "Incarnations",
-   "key": "incarnations",
-   "performers": [
-    "incarnations"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:kokoshca",
-   "name": "Kokoshca",
-   "key": "kokoshca",
-   "performers": [
-    "kokoshca"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:autolux",
-   "name": "Autolux",
-   "key": "autolux",
-   "performers": [
-    "autolux"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:dan-melchior-und-das-menace",
-   "name": "Dan Melchior und Das Menace",
-   "key": "dan-melchior-und-das-menace",
-   "performers": [
-    "dan-melchior-und-das-menace"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:maryland",
-   "name": "Maryland",
-   "key": "maryland",
-   "performers": [
-    "maryland"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:javiera-mena",
-   "name": "Javiera Mena",
-   "key": "javiera-mena",
-   "performers": [
-    "javiera-mena"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:male-bonding",
-   "name": "Male Bonding",
-   "key": "male-bonding",
-   "performers": [
-    "male-bonding"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:mercury-rev-perform-deserter-s-songs",
-   "name": "Mercury Rev perform Deserter’s Songs",
-   "key": "mercury-rev-perform-deserter-s-songs",
-   "performers": [
-    "mercury-rev-perform-deserter-s-songs"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:animal-collective",
-   "name": "Animal Collective",
-   "key": "animal-collective",
-   "performers": [
-    "animal-collective"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:dj-shadow",
-   "name": "DJ Shadow",
-   "key": "dj-shadow",
-   "performers": [
-    "dj-shadow"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:einsturzende-neubauten",
-   "name": "Einstürzende Neubauten",
-   "key": "einsturzende-neubauten",
-   "performers": [
-    "einsturzende-neubauten"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
+    "the-tallest-man-on-earth"
    ]
   },
   {
@@ -1542,26 +150,6 @@
    "key": "fleet-foxes",
    "performers": [
     "fleet-foxes"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:mogwai",
-   "name": "Mogwai",
-   "key": "mogwai",
-   "performers": [
-    "mogwai"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
    ]
   },
   {
@@ -1570,530 +158,94 @@
    "key": "pj-harvey",
    "performers": [
     "pj-harvey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
    ]
   },
   {
-   "id": "primavera-sound-2011:gang-gang-dance",
-   "name": "Gang Gang Dance",
-   "key": "gang-gang-dance",
+   "id": "primavera-sound-2011:animal-collective",
+   "name": "Animal Collective",
+   "key": "animal-collective",
    "performers": [
-    "gang-gang-dance"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "animal-collective"
    ]
   },
   {
-   "id": "primavera-sound-2011:gonjasufi",
-   "name": "Gonjasufi",
-   "key": "gonjasufi",
+   "id": "primavera-sound-2011:sonny-and-the-sunsets",
+   "name": "Sonny & The Sunsets",
+   "key": "sonny-and-the-sunsets",
    "performers": [
-    "gonjasufi"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "sonny-and-the-sunsets"
    ]
   },
   {
-   "id": "primavera-sound-2011:odd-future",
-   "name": "Odd Future",
-   "key": "odd-future",
+   "id": "primavera-sound-2011:pil",
+   "name": "PIL",
+   "key": "pil",
    "performers": [
-    "odd-future"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "pil"
    ]
   },
   {
-   "id": "primavera-sound-2011:kode9-and-the-space-ape",
-   "name": "Kode9 And The Space Ape",
-   "key": "kode9-and-the-space-ape",
+   "id": "primavera-sound-2011:interpol",
+   "name": "Interpol",
+   "key": "interpol",
    "performers": [
-    "kode9-and-the-space-ape"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "interpol"
    ]
   },
   {
-   "id": "primavera-sound-2011:the-tallest-man-on-earth",
-   "name": "The Tallest Man On Earth",
-   "key": "the-tallest-man-on-earth",
+   "id": "primavera-sound-2011:el-guincho",
+   "name": "El Guincho",
+   "key": "el-guincho",
    "performers": [
-    "the-tallest-man-on-earth"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-san-miguel"
-    }
+    "el-guincho"
    ]
   },
   {
-   "id": "primavera-sound-2011:matthew-dear-live-band",
-   "name": "Matthew Dear (Live Band)",
-   "key": "matthew-dear-live-band",
+   "id": "primavera-sound-2011:girl-talk",
+   "name": "Girl Talk",
+   "key": "girl-talk",
    "performers": [
-    "matthew-dear-live-band"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "girl-talk"
    ]
   },
   {
-   "id": "primavera-sound-2011:cuzo-damo-suzuki",
-   "name": "Cuzo + Damo Suzuki",
-   "key": "cuzo-damo-suzuki",
+   "id": "primavera-sound-2011:the-fiery-furnaces",
+   "name": "The Fiery Furnaces",
+   "key": "the-fiery-furnaces",
    "performers": [
-    "cuzo-damo-suzuki"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+    "the-fiery-furnaces"
    ]
   },
   {
-   "id": "primavera-sound-2011:pissed-jeans",
-   "name": "Pissed Jeans",
-   "key": "pissed-jeans",
+   "id": "primavera-sound-2011:the-national",
+   "name": "The National",
+   "key": "the-national",
    "performers": [
-    "pissed-jeans"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
+    "the-national"
    ]
   },
   {
-   "id": "primavera-sound-2011:the-album-leaf",
-   "name": "The Album Leaf",
-   "key": "the-album-leaf",
+   "id": "primavera-sound-2011:deerhunter",
+   "name": "Deerhunter",
+   "key": "deerhunter",
    "performers": [
-    "the-album-leaf"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
+    "deerhunter"
    ]
   },
   {
-   "id": "primavera-sound-2011:dean-wareham-plays-galaxie-500",
-   "name": "Dean Wareham plays Galaxie 500",
-   "key": "dean-wareham-plays-galaxie-500",
+   "id": "primavera-sound-2011:simian-mobile-disco",
+   "name": "Simian Mobile Disco",
+   "key": "simian-mobile-disco",
    "performers": [
-    "dean-wareham-plays-galaxie-500"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
+    "simian-mobile-disco"
    ]
   },
   {
-   "id": "primavera-sound-2011:the-jon-spencer-blues-explosion",
-   "name": "The Jon Spencer Blues Explosion",
-   "key": "the-jon-spencer-blues-explosion",
+   "id": "primavera-sound-2011:carte-blanche",
+   "name": "Carte Blanche",
+   "key": "carte-blanche",
    "performers": [
-    "the-jon-spencer-blues-explosion"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:money-mark",
-   "name": "Money Mark",
-   "key": "money-mark",
-   "performers": [
-    "money-mark"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:phosphorescent",
-   "name": "Phosphorescent",
-   "key": "phosphorescent",
-   "performers": [
-    "phosphorescent"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:yuck",
-   "name": "Yuck",
-   "key": "yuck",
-   "performers": [
-    "yuck"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:caspa",
-   "name": "Caspa",
-   "key": "caspa",
-   "performers": [
-    "caspa"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:holy-ghost",
-   "name": "Holy Ghost!",
-   "key": "holy-ghost",
-   "performers": [
-    "holy-ghost"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:swans",
-   "name": "Swans",
-   "key": "swans",
-   "performers": [
-    "swans"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:warpaint",
-   "name": "Warpaint",
-   "key": "warpaint",
-   "performers": [
-    "warpaint"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:davila-666",
-   "name": "Davila 666",
-   "key": "davila-666",
-   "performers": [
-    "davila-666"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:john-cale-and-band-bcn216-perform-paris-1919",
-   "name": "John Cale & Band + BCN216 perform PARIS 1919",
-   "key": "john-cale-and-band-bcn216-perform-paris-1919",
-   "performers": [
-    "john-cale-and-band-bcn216-perform-paris-1919"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:kurt-vile-and-the-violators",
-   "name": "Kurt Vile & The Violators",
-   "key": "kurt-vile-and-the-violators",
-   "performers": [
-    "kurt-vile-and-the-violators"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:nosotrash-popemas",
-   "name": "Nosoträsh «Popemas»",
-   "key": "nosotrash-popemas",
-   "performers": [
-    "nosotrash-popemas"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:perfume-genius",
-   "name": "Perfume Genius",
-   "key": "perfume-genius",
-   "performers": [
-    "perfume-genius"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-rockdelux-auditori"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:rubik",
-   "name": "Rubik",
-   "key": "rubik",
-   "performers": [
-    "rubik"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:dj-coco",
-   "name": "DJ Coco",
-   "key": "dj-coco",
-   "performers": [
-    "dj-coco"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-atp"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:james-blake-dj",
-   "name": "James Blake DJ",
-   "key": "james-blake-dj",
-   "performers": [
-    "james-blake-dj"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:pajaro-jack",
-   "name": "Pájaro Jack",
-   "key": "pajaro-jack",
-   "performers": [
-    "pajaro-jack"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:deep-sea-arcade",
-   "name": "Deep Sea Arcade",
-   "key": "deep-sea-arcade",
-   "performers": [
-    "deep-sea-arcade"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:francis-international-airport",
-   "name": "Francis International Airport",
-   "key": "francis-international-airport",
-   "performers": [
-    "francis-international-airport"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:tannhauser",
-   "name": "Tannhäuser",
-   "key": "tannhauser",
-   "performers": [
-    "tannhauser"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:ornamento-y-delito",
-   "name": "Ornamento Y Delito",
-   "key": "ornamento-y-delito",
-   "performers": [
-    "ornamento-y-delito"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:prince-rama",
-   "name": "Prince Rama",
-   "key": "prince-rama",
-   "performers": [
-    "prince-rama"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:za",
-   "name": "Za!",
-   "key": "za",
-   "performers": [
-    "za"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:disco-las-palmeras",
-   "name": "Disco Las Palmeras!",
-   "key": "disco-las-palmeras",
-   "performers": [
-    "disco-las-palmeras"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:la-debil",
-   "name": "La Débil",
-   "key": "la-debil",
-   "performers": [
-    "la-debil"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-black-angels",
-   "name": "The Black Angels",
-   "key": "the-black-angels",
-   "performers": [
-    "the-black-angels"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
-   ]
-  },
-  {
-   "id": "primavera-sound-2011:the-suicide-of-western-culture",
-   "name": "The Suicide Of Western Culture",
-   "key": "the-suicide-of-western-culture",
-   "performers": [
-    "the-suicide-of-western-culture"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
+    "carte-blanche"
    ]
   },
   {
@@ -2102,12 +254,182 @@
    "key": "the-soft-moon",
    "performers": [
     "the-soft-moon"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-llevant"
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:warpaint",
+   "name": "Warpaint",
+   "key": "warpaint",
+   "performers": [
+    "warpaint"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:mogwai",
+   "name": "Mogwai",
+   "key": "mogwai",
+   "performers": [
+    "mogwai"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:dj-shadow",
+   "name": "DJ Shadow",
+   "key": "dj-shadow",
+   "performers": [
+    "dj-shadow"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:caspa",
+   "name": "Caspa",
+   "key": "caspa",
+   "performers": [
+    "caspa"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:dm-stith",
+   "name": "DM Stith",
+   "key": "dm-stith",
+   "performers": [
+    "dm-stith"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:sufjan-stevens",
+   "name": "Sufjan Stevens",
+   "key": "sufjan-stevens",
+   "performers": [
+    "sufjan-stevens"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:arto-lindsay",
+   "name": "Arto Lindsay",
+   "key": "arto-lindsay",
+   "performers": [
+    "arto-lindsay"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:perfume-genius",
+   "name": "Perfume Genius",
+   "key": "perfume-genius",
+   "performers": [
+    "perfume-genius"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:john-cale-and-band",
+   "name": "John Cale & Band",
+   "key": "john-cale-and-band",
+   "performers": [
+    "john-cale-and-band"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:nosotrash",
+   "name": "Nosotrash",
+   "key": "nosotrash",
+   "performers": [
+    "nosotrash"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:mercury-rev",
+   "name": "Mercury Rev",
+   "key": "mercury-rev",
+   "performers": [
+    "mercury-rev"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:marina-gallardo",
+   "name": "Marina Gallardo",
+   "key": "marina-gallardo",
+   "performers": [
+    "marina-gallardo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:moon-duo",
+   "name": "Moon Duo",
+   "key": "moon-duo",
+   "performers": [
+    "moon-duo"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:big-boi",
+   "name": "Big Boi",
+   "key": "big-boi",
+   "performers": [
+    "big-boi"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:suicide",
+   "name": "Suicide",
+   "key": "suicide",
+   "performers": [
+    "suicide"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:suuns",
+   "name": "Suuns",
+   "key": "suuns",
+   "performers": [
+    "suuns"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:ainara-legardon",
+   "name": "Ainara LeGardon",
+   "key": "ainara-legardon",
+   "performers": [
+    "ainara-legardon"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-monochrome-set",
+   "name": "The Monochrome Set",
+   "key": "the-monochrome-set",
+   "performers": [
+    "the-monochrome-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:pere-ubu",
+   "name": "Pere Ubu",
+   "key": "pere-ubu",
+   "performers": [
+    "pere-ubu"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:explosions-in-the-sky",
+   "name": "Explosions in the sky",
+   "key": "explosions-in-the-sky",
+   "performers": [
+    "explosions-in-the-sky"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:battles",
+   "name": "Battles",
+   "key": "battles",
+   "performers": [
+    "battles"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:za",
+   "name": "Za!",
+   "key": "za",
+   "performers": [
+    "za"
    ]
   },
   {
@@ -2116,12 +438,390 @@
    "key": "papas-fritas",
    "performers": [
     "papas-fritas"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-ray-ban"
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:einsturzende-neubauten",
+   "name": "Einstürzende Neubauten",
+   "key": "einsturzende-neubauten",
+   "performers": [
+    "einsturzende-neubauten"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:swans",
+   "name": "Swans",
+   "key": "swans",
+   "performers": [
+    "swans"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:holy-ghost",
+   "name": "Holy Ghost",
+   "key": "holy-ghost",
+   "performers": [
+    "holy-ghost"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:islet",
+   "name": "Islet",
+   "key": "islet",
+   "performers": [
+    "islet"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:cults",
+   "name": "Cults",
+   "key": "cults",
+   "performers": [
+    "cults"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:seefeel",
+   "name": "Seefeel",
+   "key": "seefeel",
+   "performers": [
+    "seefeel"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:oneohtrix-point-never",
+   "name": "Oneohtrix Point Never",
+   "key": "oneohtrix-point-never",
+   "performers": [
+    "oneohtrix-point-never"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:glenn-branca-ensemble",
+   "name": "Glenn Branca Ensemble",
+   "key": "glenn-branca-ensemble",
+   "performers": [
+    "glenn-branca-ensemble"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:caribou",
+   "name": "Caribou",
+   "key": "caribou",
+   "performers": [
+    "caribou"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:salem",
+   "name": "Salem",
+   "key": "salem",
+   "performers": [
+    "salem"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:factory-floor",
+   "name": "Factory Floor",
+   "key": "factory-floor",
+   "performers": [
+    "factory-floor"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:lichens",
+   "name": "Lichens",
+   "key": "lichens",
+   "performers": [
+    "lichens"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:tennis",
+   "name": "Tennis",
+   "key": "tennis",
+   "performers": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:wolf-people",
+   "name": "Wolf People",
+   "key": "wolf-people",
+   "performers": [
+    "wolf-people"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:half-japanese",
+   "name": "Half Japanese",
+   "key": "half-japanese",
+   "performers": [
+    "half-japanese"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:low",
+   "name": "Low",
+   "key": "low",
+   "performers": [
+    "low"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:shellac",
+   "name": "Shellac",
+   "key": "shellac",
+   "performers": [
+    "shellac"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:autolux",
+   "name": "Autolux",
+   "key": "autolux",
+   "performers": [
+    "autolux"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:barry-hogan-dj",
+   "name": "Barry Hogan DJ",
+   "key": "barry-hogan-dj",
+   "performers": [
+    "barry-hogan-dj"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:yuck",
+   "name": "Yuck",
+   "key": "yuck",
+   "performers": [
+    "yuck"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:phosphorescent",
+   "name": "Phosphorescent",
+   "key": "phosphorescent",
+   "performers": [
+    "phosphorescent"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-album-leaf",
+   "name": "The Album Leaf",
+   "key": "the-album-leaf",
+   "performers": [
+    "the-album-leaf"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:money-mark",
+   "name": "Money Mark",
+   "key": "money-mark",
+   "performers": [
+    "money-mark"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:dean-wareham",
+   "name": "Dean Wareham",
+   "key": "dean-wareham",
+   "performers": [
+    "dean-wareham"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-jon-spencer-blues-explosion",
+   "name": "The Jon Spencer Blues Explosion",
+   "key": "the-jon-spencer-blues-explosion",
+   "performers": [
+    "the-jon-spencer-blues-explosion"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:pissed-jeans",
+   "name": "Pissed Jeans",
+   "key": "pissed-jeans",
+   "performers": [
+    "pissed-jeans"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:dj-coco",
+   "name": "DJ Coco",
+   "key": "dj-coco",
+   "performers": [
+    "dj-coco"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:toundra",
+   "name": "Toundra",
+   "key": "toundra",
+   "performers": [
+    "toundra"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:emeralds",
+   "name": "Emeralds",
+   "key": "emeralds",
+   "performers": [
+    "emeralds"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:blank-dogs",
+   "name": "Blank Dogs",
+   "key": "blank-dogs",
+   "performers": [
+    "blank-dogs"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-fresh-and-onlys",
+   "name": "The Fresh & Onlys",
+   "key": "the-fresh-and-onlys",
+   "performers": [
+    "the-fresh-and-onlys"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:glasser",
+   "name": "Glasser",
+   "key": "glasser",
+   "performers": [
+    "glasser"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-walkmen",
+   "name": "The Walkmen",
+   "key": "the-walkmen",
+   "performers": [
+    "the-walkmen"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:das-racist",
+   "name": "Das Racist",
+   "key": "das-racist",
+   "performers": [
+    "das-racist"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:gold-panda",
+   "name": "Gold Panda",
+   "key": "gold-panda",
+   "performers": [
+    "gold-panda"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:baths",
+   "name": "Baths",
+   "key": "baths",
+   "performers": [
+    "baths"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:john-talabot",
+   "name": "John Talabot",
+   "key": "john-talabot",
+   "performers": [
+    "john-talabot"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:aias",
+   "name": "Aias",
+   "key": "aias",
+   "performers": [
+    "aias"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:julian-lynch",
+   "name": "Julian Lynch",
+   "key": "julian-lynch",
+   "performers": [
+    "julian-lynch"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:male-bonding",
+   "name": "Male Bonding",
+   "key": "male-bonding",
+   "performers": [
+    "male-bonding"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:james-blake",
+   "name": "James Blake",
+   "key": "james-blake",
+   "performers": [
+    "james-blake"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:ariel-pink",
+   "name": "Ariel Pink",
+   "key": "ariel-pink",
+   "performers": [
+    "ariel-pink"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:twin-shadow",
+   "name": "Twin Shadow",
+   "key": "twin-shadow",
+   "performers": [
+    "twin-shadow"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:ford-and-lopatin",
+   "name": "Ford & Lopatin",
+   "key": "ford-and-lopatin",
+   "performers": [
+    "ford-and-lopatin"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:kode9-burial-set",
+   "name": "Kode9 Burial Set",
+   "key": "kode9-burial-set",
+   "performers": [
+    "kode9-burial-set"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:jamie-xx",
+   "name": "Jamie XX",
+   "key": "jamie-xx",
+   "performers": [
+    "jamie-xx"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:lindstrom",
+   "name": "Lindstrom",
+   "key": "lindstrom",
+   "performers": [
+    "lindstrom"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:cuzo-damo-suzuki",
+   "name": "Cuzo + Damo Suzuki",
+   "key": "cuzo-damo-suzuki",
+   "performers": [
+    "cuzo-damo-suzuki"
    ]
   },
   {
@@ -2130,26 +830,270 @@
    "key": "cloud-nothings",
    "performers": [
     "cloud-nothings"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
    ]
   },
   {
    "id": "primavera-sound-2011:tune-yards",
-   "name": "tUnE-yArDs",
+   "name": "Tune-Yards",
    "key": "tune-yards",
    "performers": [
     "tune-yards"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-pitchfork"
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:gonjasufi",
+   "name": "Gonjasufi",
+   "key": "gonjasufi",
+   "performers": [
+    "gonjasufi"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:gang-gang-dance",
+   "name": "Gang Gang Dance",
+   "key": "gang-gang-dance",
+   "performers": [
+    "gang-gang-dance"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:matthew-dear",
+   "name": "Matthew Dear",
+   "key": "matthew-dear",
+   "performers": [
+    "matthew-dear"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:james-blake-dj",
+   "name": "James Blake DJ",
+   "key": "james-blake-dj",
+   "performers": [
+    "james-blake-dj"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:odd-future",
+   "name": "Odd Future",
+   "key": "odd-future",
+   "performers": [
+    "odd-future"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-black-angels",
+   "name": "The Black Angels",
+   "key": "the-black-angels",
+   "performers": [
+    "the-black-angels"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:kode9",
+   "name": "Kode9",
+   "key": "kode9",
+   "performers": [
+    "kode9"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:colectivo-oruga",
+   "name": "Colectivo Oruga",
+   "key": "colectivo-oruga",
+   "performers": [
+    "colectivo-oruga"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:duo-cobra",
+   "name": "Dúo Cobra",
+   "key": "duo-cobra",
+   "performers": [
+    "duo-cobra"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:thelematicos",
+   "name": "Thelemáticos",
+   "key": "thelematicos",
+   "performers": [
+    "thelematicos"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:ducktails",
+   "name": "Ducktails",
+   "key": "ducktails",
+   "performers": [
+    "ducktails"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:connan-mockasin",
+   "name": "Connan Mockasin",
+   "key": "connan-mockasin",
+   "performers": [
+    "connan-mockasin"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:smoke-fairies",
+   "name": "Smoke Fairies",
+   "key": "smoke-fairies",
+   "performers": [
+    "smoke-fairies"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:el-mato-a-un-policia-motorizado",
+   "name": "El mató a un policía motorizado",
+   "key": "el-mato-a-un-policia-motorizado",
+   "performers": [
+    "el-mato-a-un-policia-motorizado"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:ty-segall",
+   "name": "Ty Segall",
+   "key": "ty-segall",
+   "performers": [
+    "ty-segall"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:luger",
+   "name": "Lüger",
+   "key": "luger",
+   "performers": [
+    "luger"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:berlinetta",
+   "name": "Berlinetta",
+   "key": "berlinetta",
+   "performers": [
+    "berlinetta"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:kokoshca",
+   "name": "Kokoshca",
+   "key": "kokoshca",
+   "performers": [
+    "kokoshca"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:la-celula-durmiente",
+   "name": "La Célula Durmiente",
+   "key": "la-celula-durmiente",
+   "performers": [
+    "la-celula-durmiente"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:dan-melchior-und-das-menace",
+   "name": "Dan Melchior Und Das Menace",
+   "key": "dan-melchior-und-das-menace",
+   "performers": [
+    "dan-melchior-und-das-menace"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:incarnations",
+   "name": "Incarnations",
+   "key": "incarnations",
+   "performers": [
+    "incarnations"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:no-joy",
+   "name": "No Joy",
+   "key": "no-joy",
+   "performers": [
+    "no-joy"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:field-music",
+   "name": "Field Music",
+   "key": "field-music",
+   "performers": [
+    "field-music"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:les-aus",
+   "name": "Les Aus",
+   "key": "les-aus",
+   "performers": [
+    "les-aus"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:del-rey",
+   "name": "Del Rey",
+   "key": "del-rey",
+   "performers": [
+    "del-rey"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:disco-las-palmeras",
+   "name": "Disco Las Palmeras!",
+   "key": "disco-las-palmeras",
+   "performers": [
+    "disco-las-palmeras"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:la-debil",
+   "name": "La Débil",
+   "key": "la-debil",
+   "performers": [
+    "la-debil"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:ornamento-y-delito",
+   "name": "Ornamento y Delito",
+   "key": "ornamento-y-delito",
+   "performers": [
+    "ornamento-y-delito"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:rubik",
+   "name": "Rubik",
+   "key": "rubik",
+   "performers": [
+    "rubik"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:kurt-vile-and-the-violators",
+   "name": "Kurt Vile & The Violators",
+   "key": "kurt-vile-and-the-violators",
+   "performers": [
+    "kurt-vile-and-the-violators"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:davila-666",
+   "name": "Davila 666",
+   "key": "davila-666",
+   "performers": [
+    "davila-666"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:prince-rama",
+   "name": "Prince Rama",
+   "key": "prince-rama",
+   "performers": [
+    "prince-rama"
    ]
   },
   {
@@ -2158,12 +1102,174 @@
    "key": "darkstar",
    "performers": [
     "darkstar"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-jagermeister-vice"
-    }
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-suicide-of-western-culture",
+   "name": "The Suicide of Western Culture",
+   "key": "the-suicide-of-western-culture",
+   "performers": [
+    "the-suicide-of-western-culture"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-car-is-on-fire",
+   "name": "The Car Is On Fire",
+   "key": "the-car-is-on-fire",
+   "performers": [
+    "the-car-is-on-fire"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:fernando-milagros",
+   "name": "Fernando Milagros",
+   "key": "fernando-milagros",
+   "performers": [
+    "fernando-milagros"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:kyst",
+   "name": "Kyst",
+   "key": "kyst",
+   "performers": [
+    "kyst"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:woody-alien",
+   "name": "Woody Alien",
+   "key": "woody-alien",
+   "performers": [
+    "woody-alien"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:the-record-summer",
+   "name": "The Record Summer",
+   "key": "the-record-summer",
+   "performers": [
+    "the-record-summer"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:bearsuit",
+   "name": "Bearsuit",
+   "key": "bearsuit",
+   "performers": [
+    "bearsuit"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:gaf",
+   "name": "GAF",
+   "key": "gaf",
+   "performers": [
+    "gaf"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:eladio-y-los-seres-queridos",
+   "name": "Eladio y Los Seres Queridos",
+   "key": "eladio-y-los-seres-queridos",
+   "performers": [
+    "eladio-y-los-seres-queridos"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:zurych",
+   "name": "Zurych",
+   "key": "zurych",
+   "performers": [
+    "zurych"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:nouvelle-cuisine",
+   "name": "Nouvelle Cuisine",
+   "key": "nouvelle-cuisine",
+   "performers": [
+    "nouvelle-cuisine"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:julia-kent",
+   "name": "Julia Kent",
+   "key": "julia-kent",
+   "performers": [
+    "julia-kent"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:jason-collett",
+   "name": "Jason Collett",
+   "key": "jason-collett",
+   "performers": [
+    "jason-collett"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:perrosky",
+   "name": "Perrosky",
+   "key": "perrosky",
+   "performers": [
+    "perrosky"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:garotas-suecas",
+   "name": "Garotas Suecas",
+   "key": "garotas-suecas",
+   "performers": [
+    "garotas-suecas"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:maryland",
+   "name": "Maryland",
+   "key": "maryland",
+   "performers": [
+    "maryland"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:javiera-mena",
+   "name": "Javiera Mena",
+   "key": "javiera-mena",
+   "performers": [
+    "javiera-mena"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:pajaro-jack",
+   "name": "Pájaro Jack",
+   "key": "pajaro-jack",
+   "performers": [
+    "pajaro-jack"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:deep-sea-arcade",
+   "name": "Deep Sea Arcade",
+   "key": "deep-sea-arcade",
+   "performers": [
+    "deep-sea-arcade"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:francis-international-airport",
+   "name": "Francis International Airport",
+   "key": "francis-international-airport",
+   "performers": [
+    "francis-international-airport"
+   ]
+  },
+  {
+   "id": "primavera-sound-2011:tannhauser",
+   "name": "Tannhäuser",
+   "key": "tannhauser",
+   "performers": [
+    "tannhauser"
    ]
   },
   {
@@ -2172,12 +1278,6 @@
    "key": "igloo",
    "performers": [
     "igloo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
    ]
   },
   {
@@ -2186,12 +1286,6 @@
    "key": "the-birkins",
    "performers": [
     "the-birkins"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
    ]
   },
   {
@@ -2200,39 +1294,1445 @@
    "key": "a-classic-education",
    "performers": [
     "a-classic-education"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "primavera-sound-2011:escenario-adidas-originals"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "primavera-sound-2011:d1:san-miguel:1800:triangulo-de-amor-bizarro",
+   "artistId": "primavera-sound-2011:triangulo-de-amor-bizarro",
+   "day": 1,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:san-miguel:2000:of-montreal",
+   "artistId": "primavera-sound-2011:of-montreal",
+   "day": 1,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:san-miguel:2300:grinderman",
+   "artistId": "primavera-sound-2011:grinderman",
+   "day": 1,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:san-miguel:0215:the-flaming-lips",
+   "artistId": "primavera-sound-2011:the-flaming-lips",
+   "day": 1,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "02:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:san-miguel:1800:avi-buffalo",
+   "artistId": "primavera-sound-2011:avi-buffalo",
+   "day": 2,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:san-miguel:2000:m-ward",
+   "artistId": "primavera-sound-2011:m-ward",
+   "day": 2,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:san-miguel:2245:belle-and-sebastian",
+   "artistId": "primavera-sound-2011:belle-and-sebastian",
+   "day": 2,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:san-miguel:0145:pulp",
+   "artistId": "primavera-sound-2011:pulp",
+   "day": 2,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "01:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:san-miguel:1730:the-tallest-man-on-earth",
+   "artistId": "primavera-sound-2011:the-tallest-man-on-earth",
+   "day": 3,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:san-miguel:1940:fleet-foxes",
+   "artistId": "primavera-sound-2011:fleet-foxes",
+   "day": 3,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "19:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:san-miguel:2230:pj-harvey",
+   "artistId": "primavera-sound-2011:pj-harvey",
+   "day": 3,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:san-miguel:0200:animal-collective",
+   "artistId": "primavera-sound-2011:animal-collective",
+   "day": 3,
+   "stageId": "primavera-sound-2011:san-miguel",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:llevant:1900:sonny-and-the-sunsets",
+   "artistId": "primavera-sound-2011:sonny-and-the-sunsets",
+   "day": 1,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:llevant:2115:pil",
+   "artistId": "primavera-sound-2011:pil",
+   "day": 1,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:llevant:0045:interpol",
+   "artistId": "primavera-sound-2011:interpol",
+   "day": 1,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:llevant:0400:el-guincho",
+   "artistId": "primavera-sound-2011:el-guincho",
+   "day": 1,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:llevant:0500:girl-talk",
+   "artistId": "primavera-sound-2011:girl-talk",
+   "day": 1,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:llevant:1900:the-fiery-furnaces",
+   "artistId": "primavera-sound-2011:the-fiery-furnaces",
+   "day": 2,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:llevant:2115:the-national",
+   "artistId": "primavera-sound-2011:the-national",
+   "day": 2,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:llevant:0030:deerhunter",
+   "artistId": "primavera-sound-2011:deerhunter",
+   "day": 2,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:llevant:0345:simian-mobile-disco",
+   "artistId": "primavera-sound-2011:simian-mobile-disco",
+   "day": 2,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "03:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:llevant:0500:carte-blanche",
+   "artistId": "primavera-sound-2011:carte-blanche",
+   "day": 2,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:llevant:1730:the-soft-moon",
+   "artistId": "primavera-sound-2011:the-soft-moon",
+   "day": 3,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:llevant:1845:warpaint",
+   "artistId": "primavera-sound-2011:warpaint",
+   "day": 3,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:llevant:0015:mogwai",
+   "artistId": "primavera-sound-2011:mogwai",
+   "day": 3,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:llevant:0330:dj-shadow",
+   "artistId": "primavera-sound-2011:dj-shadow",
+   "day": 3,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:llevant:0445:caspa",
+   "artistId": "primavera-sound-2011:caspa",
+   "day": 3,
+   "stageId": "primavera-sound-2011:llevant",
+   "start": "04:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:auditori:1930:dm-stith",
+   "artistId": "primavera-sound-2011:dm-stith",
+   "day": 1,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:auditori:2030:sufjan-stevens",
+   "artistId": "primavera-sound-2011:sufjan-stevens",
+   "day": 1,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:auditori:2200:arto-lindsay",
+   "artistId": "primavera-sound-2011:arto-lindsay",
+   "day": 2,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:auditori:1600:dm-stith",
+   "artistId": "primavera-sound-2011:dm-stith",
+   "day": 2,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:auditori:1700:sufjan-stevens",
+   "artistId": "primavera-sound-2011:sufjan-stevens",
+   "day": 2,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:auditori:1600:perfume-genius",
+   "artistId": "primavera-sound-2011:perfume-genius",
+   "day": 3,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:auditori:1745:john-cale-and-band",
+   "artistId": "primavera-sound-2011:john-cale-and-band",
+   "day": 3,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:auditori:2000:nosotrash",
+   "artistId": "primavera-sound-2011:nosotrash",
+   "day": 3,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:auditori:2130:mercury-rev",
+   "artistId": "primavera-sound-2011:mercury-rev",
+   "day": 3,
+   "stageId": "primavera-sound-2011:auditori",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:rayban:1700:marina-gallardo",
+   "artistId": "primavera-sound-2011:marina-gallardo",
+   "day": 1,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:rayban:1900:moon-duo",
+   "artistId": "primavera-sound-2011:moon-duo",
+   "day": 1,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:rayban:2115:big-boi",
+   "artistId": "primavera-sound-2011:big-boi",
+   "day": 1,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:rayban:0045:suicide",
+   "artistId": "primavera-sound-2011:suicide",
+   "day": 1,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:rayban:0400:suuns",
+   "artistId": "primavera-sound-2011:suuns",
+   "day": 1,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:rayban:1700:ainara-legardon",
+   "artistId": "primavera-sound-2011:ainara-legardon",
+   "day": 2,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:rayban:1900:the-monochrome-set",
+   "artistId": "primavera-sound-2011:the-monochrome-set",
+   "day": 2,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:rayban:2115:pere-ubu",
+   "artistId": "primavera-sound-2011:pere-ubu",
+   "day": 2,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:rayban:0030:explosions-in-the-sky",
+   "artistId": "primavera-sound-2011:explosions-in-the-sky",
+   "day": 2,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:rayban:0345:battles",
+   "artistId": "primavera-sound-2011:battles",
+   "day": 2,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "03:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:rayban:1655:za",
+   "artistId": "primavera-sound-2011:za",
+   "day": 3,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "16:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:rayban:1845:papas-fritas",
+   "artistId": "primavera-sound-2011:papas-fritas",
+   "day": 3,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:rayban:2115:einsturzende-neubauten",
+   "artistId": "primavera-sound-2011:einsturzende-neubauten",
+   "day": 3,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:rayban:0015:swans",
+   "artistId": "primavera-sound-2011:swans",
+   "day": 3,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:rayban:0330:holy-ghost",
+   "artistId": "primavera-sound-2011:holy-ghost",
+   "day": 3,
+   "stageId": "primavera-sound-2011:rayban",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:1800:islet",
+   "artistId": "primavera-sound-2011:islet",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:1915:cults",
+   "artistId": "primavera-sound-2011:cults",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:2030:seefeel",
+   "artistId": "primavera-sound-2011:seefeel",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:2145:oneohtrix-point-never",
+   "artistId": "primavera-sound-2011:oneohtrix-point-never",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:2315:glenn-branca-ensemble",
+   "artistId": "primavera-sound-2011:glenn-branca-ensemble",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:0045:caribou",
+   "artistId": "primavera-sound-2011:caribou",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:0215:salem",
+   "artistId": "primavera-sound-2011:salem",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "02:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:atp:0345:factory-floor",
+   "artistId": "primavera-sound-2011:factory-floor",
+   "day": 1,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "03:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:1800:lichens",
+   "artistId": "primavera-sound-2011:lichens",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:1915:tennis",
+   "artistId": "primavera-sound-2011:tennis",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:2030:wolf-people",
+   "artistId": "primavera-sound-2011:wolf-people",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:2145:half-japanese",
+   "artistId": "primavera-sound-2011:half-japanese",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:2315:low",
+   "artistId": "primavera-sound-2011:low",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:0045:shellac",
+   "artistId": "primavera-sound-2011:shellac",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:0215:autolux",
+   "artistId": "primavera-sound-2011:autolux",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "02:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:atp:0330:barry-hogan-dj",
+   "artistId": "primavera-sound-2011:barry-hogan-dj",
+   "day": 2,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:1800:yuck",
+   "artistId": "primavera-sound-2011:yuck",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:1915:phosphorescent",
+   "artistId": "primavera-sound-2011:phosphorescent",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:2030:the-album-leaf",
+   "artistId": "primavera-sound-2011:the-album-leaf",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:2145:money-mark",
+   "artistId": "primavera-sound-2011:money-mark",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:2315:dean-wareham",
+   "artistId": "primavera-sound-2011:dean-wareham",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:0045:the-jon-spencer-blues-explosion",
+   "artistId": "primavera-sound-2011:the-jon-spencer-blues-explosion",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:0215:pissed-jeans",
+   "artistId": "primavera-sound-2011:pissed-jeans",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "02:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:atp:0330:dj-coco",
+   "artistId": "primavera-sound-2011:dj-coco",
+   "day": 3,
+   "stageId": "primavera-sound-2011:atp",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:1700:toundra",
+   "artistId": "primavera-sound-2011:toundra",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:1800:emeralds",
+   "artistId": "primavera-sound-2011:emeralds",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:1915:blank-dogs",
+   "artistId": "primavera-sound-2011:blank-dogs",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:2030:the-fresh-and-onlys",
+   "artistId": "primavera-sound-2011:the-fresh-and-onlys",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:2145:glasser",
+   "artistId": "primavera-sound-2011:glasser",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:2300:the-walkmen",
+   "artistId": "primavera-sound-2011:the-walkmen",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:0045:das-racist",
+   "artistId": "primavera-sound-2011:das-racist",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:0200:gold-panda",
+   "artistId": "primavera-sound-2011:gold-panda",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:0315:baths",
+   "artistId": "primavera-sound-2011:baths",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "03:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:pitchfork:0415:john-talabot",
+   "artistId": "primavera-sound-2011:john-talabot",
+   "day": 1,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "04:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:1700:aias",
+   "artistId": "primavera-sound-2011:aias",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:1800:julian-lynch",
+   "artistId": "primavera-sound-2011:julian-lynch",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:1915:male-bonding",
+   "artistId": "primavera-sound-2011:male-bonding",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:2030:james-blake",
+   "artistId": "primavera-sound-2011:james-blake",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:2145:ariel-pink",
+   "artistId": "primavera-sound-2011:ariel-pink",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:2315:twin-shadow",
+   "artistId": "primavera-sound-2011:twin-shadow",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:0030:ford-and-lopatin",
+   "artistId": "primavera-sound-2011:ford-and-lopatin",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:0130:kode9-burial-set",
+   "artistId": "primavera-sound-2011:kode9-burial-set",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:0300:jamie-xx",
+   "artistId": "primavera-sound-2011:jamie-xx",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:pitchfork:0430:lindstrom",
+   "artistId": "primavera-sound-2011:lindstrom",
+   "day": 2,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "04:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:1700:cuzo-damo-suzuki",
+   "artistId": "primavera-sound-2011:cuzo-damo-suzuki",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:1800:cloud-nothings",
+   "artistId": "primavera-sound-2011:cloud-nothings",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:1945:tune-yards",
+   "artistId": "primavera-sound-2011:tune-yards",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:2030:gonjasufi",
+   "artistId": "primavera-sound-2011:gonjasufi",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:2145:gang-gang-dance",
+   "artistId": "primavera-sound-2011:gang-gang-dance",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:2300:matthew-dear",
+   "artistId": "primavera-sound-2011:matthew-dear",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:0000:james-blake-dj",
+   "artistId": "primavera-sound-2011:james-blake-dj",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:0145:odd-future",
+   "artistId": "primavera-sound-2011:odd-future",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "01:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:0315:the-black-angels",
+   "artistId": "primavera-sound-2011:the-black-angels",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "03:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:pitchfork:0430:kode9",
+   "artistId": "primavera-sound-2011:kode9",
+   "day": 3,
+   "stageId": "primavera-sound-2011:pitchfork",
+   "start": "04:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:1700:colectivo-oruga",
+   "artistId": "primavera-sound-2011:colectivo-oruga",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:1800:duo-cobra",
+   "artistId": "primavera-sound-2011:duo-cobra",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:1915:thelematicos",
+   "artistId": "primavera-sound-2011:thelematicos",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:2030:ducktails",
+   "artistId": "primavera-sound-2011:ducktails",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:2145:connan-mockasin",
+   "artistId": "primavera-sound-2011:connan-mockasin",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:2300:smoke-fairies",
+   "artistId": "primavera-sound-2011:smoke-fairies",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:0015:el-mato-a-un-policia-motorizado",
+   "artistId": "primavera-sound-2011:el-mato-a-un-policia-motorizado",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:0130:ty-segall",
+   "artistId": "primavera-sound-2011:ty-segall",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:jaggermeister-vice:0245:luger",
+   "artistId": "primavera-sound-2011:luger",
+   "day": 1,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "02:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:1700:berlinetta",
+   "artistId": "primavera-sound-2011:berlinetta",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:1800:kokoshca",
+   "artistId": "primavera-sound-2011:kokoshca",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:1915:la-celula-durmiente",
+   "artistId": "primavera-sound-2011:la-celula-durmiente",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:2030:dan-melchior-und-das-menace",
+   "artistId": "primavera-sound-2011:dan-melchior-und-das-menace",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:2145:incarnations",
+   "artistId": "primavera-sound-2011:incarnations",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:2300:no-joy",
+   "artistId": "primavera-sound-2011:no-joy",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:0015:field-music",
+   "artistId": "primavera-sound-2011:field-music",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:0130:les-aus",
+   "artistId": "primavera-sound-2011:les-aus",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:jaggermeister-vice:0245:del-rey",
+   "artistId": "primavera-sound-2011:del-rey",
+   "day": 2,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "02:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:1700:disco-las-palmeras",
+   "artistId": "primavera-sound-2011:disco-las-palmeras",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:1800:la-debil",
+   "artistId": "primavera-sound-2011:la-debil",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:1915:ornamento-y-delito",
+   "artistId": "primavera-sound-2011:ornamento-y-delito",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:2030:rubik",
+   "artistId": "primavera-sound-2011:rubik",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:2145:kurt-vile-and-the-violators",
+   "artistId": "primavera-sound-2011:kurt-vile-and-the-violators",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:2300:davila-666",
+   "artistId": "primavera-sound-2011:davila-666",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:0015:prince-rama",
+   "artistId": "primavera-sound-2011:prince-rama",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "00:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:0130:darkstar",
+   "artistId": "primavera-sound-2011:darkstar",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:jaggermeister-vice:0300:the-suicide-of-western-culture",
+   "artistId": "primavera-sound-2011:the-suicide-of-western-culture",
+   "day": 3,
+   "stageId": "primavera-sound-2011:jaggermeister-vice",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:the-car-is-on-fire",
+   "artistId": "primavera-sound-2011:the-car-is-on-fire",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:fernando-milagros",
+   "artistId": "primavera-sound-2011:fernando-milagros",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:kyst",
+   "artistId": "primavera-sound-2011:kyst",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:woody-alien",
+   "artistId": "primavera-sound-2011:woody-alien",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:the-record-summer",
+   "artistId": "primavera-sound-2011:the-record-summer",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:bearsuit",
+   "artistId": "primavera-sound-2011:bearsuit",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:gaf",
+   "artistId": "primavera-sound-2011:gaf",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d1:no-set-time-found:billed:eladio-y-los-seres-queridos",
+   "artistId": "primavera-sound-2011:eladio-y-los-seres-queridos",
+   "day": 1,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:zurych",
+   "artistId": "primavera-sound-2011:zurych",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:nouvelle-cuisine",
+   "artistId": "primavera-sound-2011:nouvelle-cuisine",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:julia-kent",
+   "artistId": "primavera-sound-2011:julia-kent",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:jason-collett",
+   "artistId": "primavera-sound-2011:jason-collett",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:perrosky",
+   "artistId": "primavera-sound-2011:perrosky",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:garotas-suecas",
+   "artistId": "primavera-sound-2011:garotas-suecas",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:maryland",
+   "artistId": "primavera-sound-2011:maryland",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d2:no-set-time-found:billed:javiera-mena",
+   "artistId": "primavera-sound-2011:javiera-mena",
+   "day": 2,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:pajaro-jack",
+   "artistId": "primavera-sound-2011:pajaro-jack",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:deep-sea-arcade",
+   "artistId": "primavera-sound-2011:deep-sea-arcade",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:francis-international-airport",
+   "artistId": "primavera-sound-2011:francis-international-airport",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:tannhauser",
+   "artistId": "primavera-sound-2011:tannhauser",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:igloo",
+   "artistId": "primavera-sound-2011:igloo",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:the-birkins",
+   "artistId": "primavera-sound-2011:the-birkins",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "primavera-sound-2011:d3:no-set-time-found:billed:a-classic-education",
+   "artistId": "primavera-sound-2011:a-classic-education",
+   "day": 3,
+   "stageId": "primavera-sound-2011:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "altafidelidad.org",
-   "url": "https://www.altafidelidad.org/san-miguel-primavera-sound-2011-horarios/",
-   "title": "San Miguel Primavera Sound 2011: horarios",
-   "publisher": "AltaFidelidad.org",
+   "site": "myfeetinflames.wordpress.com",
+   "url": "https://myfeetinflames.wordpress.com/2011/05/13/ya-estan-aqui-los-horarios-del-primavera-sound-2011/",
+   "title": "Ya están aquí los horarios del Primavera Sound 2011",
+   "publisher": "My Feet In Flames",
    "published": "2011-05-13",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "092c1dbaec919480d07c31ef23c0bdd3e9d90d4e66042089f0a5cad5bfeea1f1",
-   "bytes": 9465
+   "sha256": "68ec396e0e7d51d063d694c7fdb3650b7ecc75837dcf692d9429ae90fc5d74a8",
+   "bytes": 2696
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.altafidelidad.org/san-miguel-primavera-sound-2011-horarios/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "092c1dbaec919480d07c31ef23c0bdd3e9d90d4e66042089f0a5cad5bfeea1f1"
+    "page": "schedule",
+    "url": "https://myfeetinflames.wordpress.com/2011/05/13/ya-estan-aqui-los-horarios-del-primavera-sound-2011/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "68ec396e0e7d51d063d694c7fdb3650b7ecc75837dcf692d9429ae90fc5d74a8"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "altafidelidad.org",
+    "url": "https://www.altafidelidad.org/san-miguel-primavera-sound-2011-horarios/",
+    "title": "San Miguel Primavera Sound 2011: horarios",
+    "publisher": "AltaFidelidad.org",
+    "published": "2011-05-13",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "092c1dbaec919480d07c31ef23c0bdd3e9d90d4e66042089f0a5cad5bfeea1f1",
+    "bytes": 9465
+   },
+   "acts": 23
+  }
  }
 }

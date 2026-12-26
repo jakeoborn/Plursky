@@ -226,6 +226,9 @@ export function buildEdition(id, rows, ledger, rulings = RULINGS) {
 // An unofficial source (unofficial.mjs): no official page, the source itself
 // named, and the one text the lineup or schedule was read from.
 function unofficialProvenance(ed, ledger) {
+  // A billed act the registry excludes from publication (it never played) is
+  // not listed, so the note does not count it.
+  const billed = (ledger.billedWithoutTime?.acts || []).filter(a => !(ed.publicationExclusions?.sets || []).some(s => s.start === "" && s.day === a.day && s.billing === a.billing));
   return { extractionMethod: ed.method, unofficial: true, source: ledger.source,
     // One capture per page the timetable was read from (a weekend each).
     captures: [ledger.source, ...(ledger.source.parts || [])].map(s => ({ page: ed.method === SCHEDULE_METHOD ? "schedule" : "lineup", url: s.url, fetchedAt: s.fetchedAt, sha256: s.sha256 })),
@@ -233,7 +236,7 @@ function unofficialProvenance(ed, ledger) {
     ...(ledger.cancelledDays && { cancelledDays: ledger.cancelledDays.map(c => ({ date: c.date, weekday: c.weekday, reason: c.reason, quote: c.quote, source: c.source, dropped: c.dropped })) }),
     // Acts the edition's own lineup billed that the timetable printed no time
     // for: kept with no time, the lineup's source named beside the timetable's.
-    ...(ledger.billedWithoutTime && { billedWithoutTime: { lineupSource: ledger.billedWithoutTime.lineup.source, acts: ledger.billedWithoutTime.acts.length } }) };
+    ...(ledger.billedWithoutTime && { billedWithoutTime: { lineupSource: ledger.billedWithoutTime.lineup.source, acts: billed.length, ...(billed.some(a => a.stage) && { onStage: billed.filter(a => a.stage).length }) } }) };
 }
 
 // A lineup sheet (extract-insomniac-lineup.mjs: one row per billing and

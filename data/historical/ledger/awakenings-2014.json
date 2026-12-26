@@ -1,24 +1,23 @@
 {
   "id": "awakenings-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "medellinstyle.com",
-    "url": "https://www.medellinstyle.com/awakenings-anuncia",
-    "title": "Awakenings 2014 anuncia su cartel",
-    "publisher": "Medellinstyle",
-    "published": "2014-01-23",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "festival_site",
+    "site": "awakenings.com",
+    "url": "https://www.awakenings.com/en/events/2014/06/awakenings-festival-2014-day-one/2229/",
+    "title": "Awakenings Festival 2014 Day One",
+    "publisher": "awakenings.com",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "821e4b351ecf51e8f233deb29dbda6c0fee6b8dee190d544c5cbd915ca9e02b5",
-    "bytes": 2429
+    "sha256": "ea00f97bd8c48037d994f1912e2c1da5f58b74a5531749bf24406b8c380ff34b",
+    "bytes": 2966
   },
   "printed": {
     "days": {
-      "1": "DÍA 1",
-      "2": "DÍA 2"
+      "1": "Saturday June 28 2014",
+      "2": "Sunday June 29 2014"
     }
   },
   "datesFrom": {
@@ -30,10 +29,11 @@
     "evidence": "https://news.pollstar.com/2014/09/16/sfx-gets-dutch-awakening/",
     "published": "2014-09-16"
   },
-  "note": "A Colombian music site's Spanish-language article with the full lineup by day and area as announced on 23 January 2014; later changes are not shown.",
+  "note": "Each day has its own page on the same site; the second is https://www.awakenings.com/en/events/2014/06/awakenings-festival-2014-day-two/2231/",
   "verified": {
-    "billings": 88,
-    "inSourceText": true
+    "billings": 87,
+    "inSourceText": true,
+    "sets": 93
   },
   "stageOrder": [
     "Area V",
@@ -41,9 +41,11 @@
     "Area X",
     "Area Y",
     "Area Z",
-    "Area C",
+    "Area A",
     "Area B",
-    "Area A"
+    "Area C",
+    "Area V (Carl Cox & friends)",
+    "Area W (Drumcode)"
   ],
   "dropped": []
 }

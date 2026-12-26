@@ -206,18 +206,10 @@ if (base && edc) {
     mustFail("a Time Warp 2016 lineup read off a 2017 capture of the shared address", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2016", "/web/2017"); c.captureTimestamp = c.captureTimestamp.replace(/^2016/, "2017"); }, tw16, () => {}, /is not from 2016/);
     mustFail("a Time Warp 2016 lineup off another site", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("www.time-warp.de", "www.timewarp-tickets.de"); }, tw16);
   }
-  // Lollapalooza Brasil: each lineup is a capture of the festival's own site
-  // from the edition's year; another year or another site may not pass.
-  const lb19 = editions["lollapalooza-brasil-2015"];
-  if (lb19) {
-    const lbCap = m => m.provenance.captures[0];
-    mustFail("a Lollapalooza Brasil 2015 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2015", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2015/, "2014"); }, lb19, () => {}, /is not from 2015/);
-    mustFail("a Lollapalooza Brasil lineup read off Lollapalooza's US site", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("www.lollapaloozabr.com", "www.lollapalooza.com"); }, lb19, () => {}, /not an official lollapalooza-brasil property/);
-    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2015-03-27"; }, lb19);
-    mustFail("a Lollapalooza Brasil act dropped", m => { m.artists.pop(); }, lb19, undefined, /artists, locked/);
-  }
-  // Lollapalooza Chile and Argentina: the same, on their own sites.
-  for (const [id, other] of [["lollapalooza-chile-2016", "www.lollapaloozaar.com"], ["lollapalooza-argentina-2015", "www.lollapaloozacl.com"]]) {
+  // Lollapalooza Argentina 2016: the lineup is a capture of the
+  // festival's own site from the edition's year; another year or another site
+  // may not pass. (Every Lollapalooza Brasil and Chile year, and Argentina 2015, now has set times.)
+  for (const [id, other] of [["lollapalooza-argentina-2016", "www.lollapaloozacl.com"]]) {
     const e = editions[id];
     if (!e) continue;
     const cap = m => m.provenance.captures[0], y = String(e.year);
@@ -226,15 +218,17 @@ if (base && edc) {
     mustFail(`a ${e.name} day moved off its date`, m => { m.days[1].date = `${y}-04-30`; }, e);
     mustFail(`a ${e.name} act dropped`, m => { m.artists.pop(); }, e, undefined, /artists, locked/);
   }
-  // Awakenings 2012: its lineup is the festival's own party page on
-  // awakenings.nl, captured the day after; its one day is the date it printed.
+  // Awakenings 2012: its set times are the festival's own page on
+  // awakenings.com, read as it is now, and its one day is the date it prints.
+  // (Its lineup used to be the archived party page on awakenings.nl; every
+  // Awakenings year from 2010 to 2017 now has set times.)
   const aw12 = editions["awakenings-2012"];
   if (aw12) {
-    const awCap = m => m.provenance.captures[0];
-    mustFail("an Awakenings 2012 lineup captured a year on", m => { const c = awCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2012", "/web/2013"); c.captureTimestamp = c.captureTimestamp.replace(/^2012/, "2013"); }, aw12, () => {}, /is not from 2012/);
-    mustFail("an Awakenings lineup read off another site", m => { const c = awCap(m); c.archivedUrl = c.archivedUrl.replace("www.awakenings.nl", "www.awakenings-fans.nl"); }, aw12, () => {}, /not an official awakenings property/);
+    const awUrl = (m, f) => { const c = m.provenance.captures[0]; m.provenance.source.url = f(m.provenance.source.url); c.url = f(c.url); };
+    mustFail("Awakenings 2012 set times said to be the festival's own but read off another site", m => awUrl(m, u => u.replace("www.awakenings.com", "www.awakenings-fans.nl")), aw12, () => {}, /not the festival's own site/);
+    mustFail("Awakenings 2012 set times off its own site called an article", m => { m.provenance.source.kind = "press"; }, aw12, () => {}, /is the festival's own site/);
     mustFail("an Awakenings 2012 day moved to another date", m => { m.days[0].date = "2012-07-01"; }, aw12);
-    mustFail("an Awakenings 2012 day with no billed artist", m => { for (const a of m.artists) a.appearances = a.appearances.map(({ stageId }) => ({ stageId })); }, aw12);
+    mustFail("an Awakenings 2012 billed artist with no set", m => { const id = m.artists[0].id; m.sets = m.sets.filter(x => x.artistId !== id); }, aw12);
   }
   // Ultra Europe 2013: its own /artists/ page, captured in 2013 on the
   // festival's own domain; no other site or year may pass.
@@ -244,15 +238,16 @@ if (base && edc) {
     mustFail("an Ultra Europe 2013 lineup read off Ultra Miami's site", m => { const c = ueCap(m); c.archivedUrl = c.archivedUrl.replace("//ultraeurope.com", "//ultramusicfestival.com"); }, ue13, () => {}, /not an official ultra-europe property/);
     mustFail("an Ultra Europe 2013 lineup captured the next summer", m => { const c = ueCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2013", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2013/, "2014"); }, ue13, () => {}, /is not from 2013/);
   }
-  // UNTOLD 2025: its own /artists page, captured in 2025 on the festival's
-  // own domain; no other site or year may pass, and no day may move.
-  const ut25 = editions["untold-2025"];
-  if (ut25) {
-    const utCap = m => m.provenance.captures[0];
-    mustFail("an UNTOLD 2025 lineup read off another site", m => { const c = utCap(m); c.archivedUrl = c.archivedUrl.replace("//untold.com", "//untold-fans.com"); }, ut25, () => {}, /not an official untold property/);
-    mustFail("an UNTOLD 2025 lineup captured the next summer", m => { const c = utCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2025", "/web/2026"); c.captureTimestamp = c.captureTimestamp.replace(/^2025/, "2026"); }, ut25, () => {}, /is not from 2025/);
-    mustFail("an UNTOLD 2025 day moved off its date", m => { m.days[0].date = "2025-08-06"; }, ut25);
-    mustFail("an UNTOLD 2025 act dropped", m => { m.artists.pop(); }, ut25, undefined, /artists, locked/);
+  // Creamfields 2022: its own /lineup/ page, captured in 2022 on the
+  // festival's own domain; no other site or year may pass, and no day may
+  // move. (UNTOLD 2025 held this control until it gained set times.)
+  const cf22 = editions["creamfields-2022"];
+  if (cf22) {
+    const cfCap = m => m.provenance.captures[0];
+    mustFail("a Creamfields 2022 lineup read off another site", m => { const c = cfCap(m); c.archivedUrl = c.archivedUrl.replace("//creamfields.com", "//creamfields-fans.com"); }, cf22, () => {}, /not an official creamfields property/);
+    mustFail("a Creamfields 2022 lineup captured the next summer", m => { const c = cfCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2022", "/web/2023"); c.captureTimestamp = c.captureTimestamp.replace(/^2022/, "2023"); }, cf22, () => {}, /is not from 2022/);
+    mustFail("a Creamfields 2022 day moved off its date", m => { m.days[0].date = "2022-08-24"; }, cf22);
+    mustFail("a Creamfields 2022 act dropped", m => { m.artists.pop(); }, cf22, undefined, /artists, locked/);
   }
   // BottleRock 2017: its own 2017 Artists page, captured in 2017 on the
   // festival's own domain; no other site, year or date may pass.
@@ -2101,7 +2096,11 @@ for (const [id, e] of Object.entries(editions)) {
       // A festival held over several weekends runs over each weekend's days
       // only, and each day's label names its weekend.
       const cen = censusRow(led.datesFrom?.family, e.year), cr = censusRun(cen), full = cr.dates;
-      const off = new Set([...(led.cancelledDays || []).map(c => c.date), ...(led.emptyDays || [])]);
+      // A day the festival never opened on (closedDays) lies strictly inside the
+      // run, and the ledger says why.
+      const closed = led.closedDays || [];
+      ok(closed.every(c => full.indexOf(c.date) > 0 && c.date !== full.at(-1) && c.why), `${id}: a closed day has no reason, or is not strictly inside the run`);
+      const off = new Set([...(led.cancelledDays || []).map(c => c.date), ...(led.emptyDays || []), ...closed.map(c => c.date)]);
       const run = full.filter(x => !off.has(x));
       ok((led.emptyDays || []).every(x => x === full[0] || x === full.at(-1)), `${id}: an empty day other than the run's first or last is left out`);
       ok(led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.dates === led.datesFrom.dates
@@ -2500,8 +2499,10 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   // Defqon.1 2015, whose Sunday closing prints one block over untimed acts,
   // Governors Ball 2024, whose Bud Light Backyard sheet prints weekdays
   // without dates and starts without ends, and EDC Las Vegas 2019 and 2021,
-  // whose fan timetables keep only the eight main stages (art cars missing).
-  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "sziget-2010", "sziget-2011"];
+  // whose fan timetables keep only the eight main stages (art cars missing),
+  // and Primavera Sound 2011, whose published timetable leaves out the
+  // adidas Originals stage.
+  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "primavera-sound-2011", "sziget-2010", "sziget-2011", "world-club-dome-2019"];
   const selected = Object.values(editions).filter(e => e.completeness === "selected_stages").map(e => e.id).sort();
   ok(JSON.stringify(selected) === JSON.stringify(SELECTED), `selected_stages editions are ${selected.join(", ") || "none"}, want ${SELECTED.join(", ")}`);
   const c14 = editions["coachella-2014"];
@@ -2652,6 +2653,18 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     ["a downloaded fetch", x => { x.fetchedVia = "curl"; }, /read in a browser/], ["a one-word heldOut", x => { x.heldOut = "some"; }, /not a sentence/]]) {
     const x = JSON.parse(JSON.stringify(graphic)); mut(x);
     ok(sourceProblems(x, "t").some(m => by.test(m)), `a schedule graphic with ${label} is caught`);
+  }
+  // One picture a day: every picture is named, each checked like a single one.
+  {
+    const day = n => ({ url: `https://edmidentity.com/wp-content/uploads/2016/12/settimes-${n}.jpg`, width: 1024, height: 1024 });
+    const { image: _one, ...daily } = { ...graphic, images: [day(1), day(2), day(3)] };
+    ok(!sourceProblems(daily, "t").length, "a schedule graphic with one picture a day has no problems");
+    for (const [label, mut, by] of [["one picture in a list", x => { x.images = x.images.slice(0, 1); }, /two or more different/], ["the same picture twice", x => { x.images[1] = { ...x.images[0] }; }, /two or more different/],
+      ["both image and images", x => { x.image = { ...x.images[0] }; }, /two or more different/], ["a small second picture", x => { x.images[1].height = 300; }, /under 500 pixels/], ["a third picture with no address", x => { delete x.images[2].url; }, /no https picture/]]) {
+      const x = JSON.parse(JSON.stringify(daily)); mut(x);
+      ok(sourceProblems(x, "t").some(m => by.test(m)), `a daily schedule graphic with ${label} is caught`);
+    }
+    ok(sourceProblems({ ...good, images: [day(1), day(2)] }, "t").some(m => /only a schedule graphic/.test(m)), "only a schedule graphic names pictures");
   }
   ok(sourceProblems({ ...good, heldOut: "The silent disco is not included." }, "t").some(m => /only a schedule graphic/.test(m)), "only a schedule graphic names held-out slots");
   {
@@ -3132,6 +3145,8 @@ for (const [printed, date, year, dates, want] of [
     mustFail("a billed-only row with a time", m => { const s = m.sets.find(x => x.billedOnly); s.start = "20:00"; s.end = "21:00"; }, bw, () => {}, /billed-only row carries a time/);
     mustFail("billed-only rows with no lineup source", m => { delete m.provenance.billedWithoutTime; }, bw, () => {}, /names no lineup source/);
     mustFail("the lineup source counts other acts", m => { m.provenance.billedWithoutTime.acts++; }, bw, () => {}, /source note counts/);
+    mustFail("a billed-only act moved onto a stage its source note does not count", m => { const s = m.sets.find(x => x.billedOnly); s.stageId = m.sets.find(x => !x.billedOnly).stageId; }, bw, () => {}, /on a stage but the source note counts 0/);
+    mustFail("a billed-only act on a stage the timetable never prints", m => { const s = m.sets.find(x => x.billedOnly); m.stages.push({ id: `${m.id}:ghost`, name: "Ghost" }); s.stageId = `${m.id}:ghost`; m.provenance.billedWithoutTime.onStage = 1; }, bw, () => {}, /a stage the timetable never prints/);
     mustFail("a billed-only act that also has a timed set", m => { const s = m.sets.find(x => x.billedOnly); s.artistId = m.sets.find(x => !x.billedOnly).artistId; }, bw, () => {}, /also has a timed set/);
   }
 }

@@ -1,26 +1,26 @@
 {
   "id": "untold-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "monitorulcj.ro",
-    "url": "https://www.monitorulcj.ro/actualitate/92517-programul-pe-zile-la-untold-2021-afla-cand-vor-urca-pe-scena-artistii-tai-preferati",
-    "title": "Programul pe zile la UNTOLD 2021! Află când vor urca pe scenă artiștii tăi preferați",
-    "publisher": "Monitorul de Cluj",
-    "published": "2021-08-19",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "49087bb1a848290b548b39c446c03f30f105509f38f559ed8396983b91f3ef93",
-    "bytes": 3336
+    "site": "radioimpuls.ro",
+    "url": "https://www.radioimpuls.ro/programul-tuturor-scenelor-de-la-untold-2021-cine-canta-pe-scena-principala-si-cine-urca-pe-cele-secundare-20168890",
+    "title": "Programul tuturor scenelor de la Untold 2021. Cine cântă pe scena principală și cine urcă pe cele secundare",
+    "publisher": "Radio Impuls",
+    "published": "2021-09-08",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "731b161c3b0bb19b10374f6f09f3db68be0d122649b321b6f1e8b6ada8ea0f46",
+    "bytes": 4476
   },
   "printed": {
     "days": {
-      "1": "JOI, 9 septembrie",
-      "2": "VINERI, 10 septembrie",
-      "3": "SÂMBĂTĂ, 11 septembrie",
-      "4": "DUMINICĂ, 12 septembrie"
+      "1": "Joi",
+      "2": "Vineri",
+      "3": "Sâmbătă",
+      "4": "Duminică"
     }
   },
   "datesFrom": {
@@ -32,18 +32,69 @@
     "evidence": "https://www.digi24.ro/magazin/timp-liber/divertisment/untold-2021-cate-persoane-au-participat-in-cele-patru-zile-ale-festivalului-1666573",
     "published": "2021-09-13"
   },
-  "note": "The day-by-day programme for six stages as announced on 19 August 2021, three weeks before the festival; the article says the lineup was still to be completed (over 200 acts were promised), so smaller names and later changes are not shown.",
+  "note": "Start times only. Tale of Us is printed at 12:30 between a 22:00 and a 04:00 set, so it is read as half past midnight. The presenters' names printed after The Holy Good Gang, and the stage misprint UNDOLD, are corrected in the saved text.",
+  "spellings": {
+    "Stavroz Live & Dj Set": "Stavroz Live & DJ Set"
+  },
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Main Stage",
+      "start": "19:00",
+      "end": null,
+      "billing": "PRO TV",
+      "why": "A television station's slot on the main stage, not an act."
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The lineup bills Lum on the Daydreaming stage on Friday, but the timetable prints no slot for the act.",
+    "sameAs": {
+      "DOC + Guests: Facem Records": "DOC+ Guest: Facem Records",
+      "Bryan Kearey": "Bryan Kearney",
+      "Claptone (Day time special show)": "Claptone Daytime Show",
+      "Anstascia & Bloem": "Anastacia & Bloem",
+      "Paul Thomas": "Aly & Fila b2b Paul Thomas",
+      "The Gang (RO)": "The Gang",
+      "Craig Connelly": "Craig Connelly & Factor B"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "monitorulcj.ro",
+        "url": "https://www.monitorulcj.ro/actualitate/92517-programul-pe-zile-la-untold-2021-afla-cand-vor-urca-pe-scena-artistii-tai-preferati",
+        "title": "Programul pe zile la UNTOLD 2021! Află când vor urca pe scenă artiștii tăi preferați",
+        "publisher": "Monitorul de Cluj",
+        "published": "2021-08-19",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "partial",
+        "sha256": "49087bb1a848290b548b39c446c03f30f105509f38f559ed8396983b91f3ef93",
+        "bytes": 3336
+      },
+      "dates": "2021-09-09..2021-09-12",
+      "sheetSha256": "8194ed08aca1f905fdeac6f369a8c478f7755a25a5cb6ab10b63333df7e04136"
+    },
+    "acts": [
+      {
+        "billing": "Lum",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 102,
-    "inSourceText": true
+    "billings": 190,
+    "inSourceText": true,
+    "sets": 199
   },
   "stageOrder": [
-    "Mainstage",
-    "Alchemy",
-    "Galaxy",
-    "Daydreaming",
-    "Fortune",
-    "Time"
+    "Main Stage",
+    "Galaxy Stage",
+    "Alchemy Stage",
+    "Daydreaming Stage",
+    "Time Stage",
+    "Fortune Stage",
+    "Tram Stage",
+    "No set time found"
   ],
   "dropped": []
 }

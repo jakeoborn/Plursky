@@ -1,25 +1,25 @@
 {
   "id": "primavera-sound-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "altafidelidad.org",
-    "url": "https://www.altafidelidad.org/san-miguel-primavera-sound-2011-horarios/",
-    "title": "San Miguel Primavera Sound 2011: horarios",
-    "publisher": "AltaFidelidad.org",
+    "site": "myfeetinflames.wordpress.com",
+    "url": "https://myfeetinflames.wordpress.com/2011/05/13/ya-estan-aqui-los-horarios-del-primavera-sound-2011/",
+    "title": "Ya están aquí los horarios del Primavera Sound 2011",
+    "publisher": "My Feet In Flames",
     "published": "2011-05-13",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "092c1dbaec919480d07c31ef23c0bdd3e9d90d4e66042089f0a5cad5bfeea1f1",
-    "bytes": 9465
+    "sha256": "68ec396e0e7d51d063d694c7fdb3650b7ecc75837dcf692d9429ae90fc5d74a8",
+    "bytes": 2696
   },
   "printed": {
     "days": {
-      "1": "jueves 26 de mayo",
-      "2": "viernes 27 de mayo",
-      "3": "sábado 28 de mayo"
+      "1": "JUEVES",
+      "2": "VIERNES",
+      "3": "SÁBADO"
     }
   },
   "datesFrom": {
@@ -31,20 +31,138 @@
     "evidence": "https://en.wikipedia.org/w/index.php?title=Primavera_Sound&oldid=1383682106",
     "published": "2026-11-04T03:51:18Z rev 1383682106"
   },
-  "note": "The Spanish music site's timetable as published on 13 May 2011, two weeks before the festival; later changes are not shown and set times are not used. Only the Parc del Fòrum stages (those printed as Escenario ...) are listed; the city shows, the Minimúsica and Salón Myspace Smint lists, whose venue the page does not say, are left out, and the saved text omits the page's city sections.",
+  "note": "Start times only. The adidas Originals stage is not on the timetable. Five misprinted names (Triángulo de Amr Bizarro, Maurice Ward, Per Ubu, Oneohtrix Point Server, The John Spencer Blues Explossion) are corrected in the saved text.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out the adidas Originals stage.",
+    "sameAs": {
+      "P.I.L. (Public Image Limited)": "PIL"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "altafidelidad.org",
+        "url": "https://www.altafidelidad.org/san-miguel-primavera-sound-2011-horarios/",
+        "title": "San Miguel Primavera Sound 2011: horarios",
+        "publisher": "AltaFidelidad.org",
+        "published": "2011-05-13",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "092c1dbaec919480d07c31ef23c0bdd3e9d90d4e66042089f0a5cad5bfeea1f1",
+        "bytes": 9465
+      },
+      "dates": "2011-05-26..2011-05-28",
+      "sheetSha256": "1815c281560bdd2b627a9a06013da7df7153efb7ef2d25eaa4eee9551070329b"
+    },
+    "acts": [
+      {
+        "billing": "The Car Is On Fire",
+        "day": 1
+      },
+      {
+        "billing": "Fernando Milagros",
+        "day": 1
+      },
+      {
+        "billing": "Kyst",
+        "day": 1
+      },
+      {
+        "billing": "Woody Alien",
+        "day": 1
+      },
+      {
+        "billing": "The Record Summer",
+        "day": 1
+      },
+      {
+        "billing": "Bearsuit",
+        "day": 1
+      },
+      {
+        "billing": "GAF",
+        "day": 1
+      },
+      {
+        "billing": "Eladio y Los Seres Queridos",
+        "day": 1
+      },
+      {
+        "billing": "Zurych",
+        "day": 2
+      },
+      {
+        "billing": "Nouvelle Cuisine",
+        "day": 2
+      },
+      {
+        "billing": "Julia Kent",
+        "day": 2
+      },
+      {
+        "billing": "Jason Collett",
+        "day": 2
+      },
+      {
+        "billing": "Perrosky",
+        "day": 2
+      },
+      {
+        "billing": "Garotas Suecas",
+        "day": 2
+      },
+      {
+        "billing": "Maryland",
+        "day": 2
+      },
+      {
+        "billing": "Javiera Mena",
+        "day": 2
+      },
+      {
+        "billing": "Pájaro Jack",
+        "day": 3
+      },
+      {
+        "billing": "Deep Sea Arcade",
+        "day": 3
+      },
+      {
+        "billing": "Francis International Airport",
+        "day": 3
+      },
+      {
+        "billing": "Tannhäuser",
+        "day": 3
+      },
+      {
+        "billing": "Igloo",
+        "day": 3
+      },
+      {
+        "billing": "The Birkins",
+        "day": 3
+      },
+      {
+        "billing": "A Classic Education",
+        "day": 3
+      }
+    ]
+  },
   "verified": {
-    "billings": 153,
-    "inSourceText": true
+    "billings": 130,
+    "inSourceText": true,
+    "sets": 132
   },
   "stageOrder": [
-    "Escenario ATP",
-    "Escenario San Miguel",
-    "Escenario Llevant",
-    "Escenario Ray-Ban",
-    "Escenario Rockdelux (Auditori)",
-    "Escenario Pitchfork",
-    "Escenario Jägermeister Vice",
-    "Escenario adidas Originals"
+    "San Miguel",
+    "Llevant",
+    "Auditori",
+    "Rayban",
+    "ATP",
+    "Pitchfork",
+    "Jaggermeister-Vice",
+    "No set time found"
   ],
   "dropped": []
 }

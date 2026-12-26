@@ -241,8 +241,8 @@
    },
    "top": [
     "FISHER",
-    "The Martinez Brothers",
-    "Nicole Moudaber"
+    "Nicole Moudaber",
+    "The Martinez Brothers"
    ]
   },
   {
@@ -1140,7 +1140,7 @@
    "top": [
     "Mochakk",
     "Richie Hawtin",
-    "Nina Kraviz"
+    "Vintage Culture"
    ]
   },
   {
@@ -1299,11 +1299,11 @@
    "name": "Awakenings Festival 2017",
    "year": 2017,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Resident Advisor",
-    "scope": "partial"
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
    },
    "days": [
     {
@@ -1318,9 +1318,10 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 97,
-    "sets": 0
+    "stages": 10,
+    "artists": 96,
+    "sets": 102,
+    "billedOnly": 2
    },
    "top": [
     "Adam Beyer",
@@ -1335,10 +1336,10 @@
    "name": "Awakenings Festival 2016",
    "year": 2016,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "3voor12.vpro.nl",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1354,9 +1355,9 @@
     }
    ],
    "counts": {
-    "stages": 8,
+    "stages": 12,
     "artists": 95,
-    "sets": 0
+    "sets": 103
    },
    "top": [
     "Adam Beyer",
@@ -1371,10 +1372,10 @@
    "name": "Awakenings Festival 2015",
    "year": 2015,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "3voor12.vpro.nl",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1390,9 +1391,9 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 93,
-    "sets": 0
+    "stages": 13,
+    "artists": 102,
+    "sets": 110
    },
    "top": [
     "Adam Beyer",
@@ -1407,10 +1408,10 @@
    "name": "Awakenings Festival 2014",
    "year": 2014,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "medellinstyle.com",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1426,9 +1427,9 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 88,
-    "sets": 0
+    "stages": 10,
+    "artists": 87,
+    "sets": 93
    },
    "top": [
     "Adam Beyer",
@@ -1443,10 +1444,10 @@
    "name": "Awakenings Festival 2013",
    "year": 2013,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "3voor12.vpro.nl",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1459,7 +1460,7 @@
    "counts": {
     "stages": 8,
     "artists": 60,
-    "sets": 0
+    "sets": 60
    },
    "top": [
     "Adam Beyer",
@@ -1474,7 +1475,12 @@
    "name": "Awakenings Festival 2012",
    "year": 2012,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -1485,7 +1491,7 @@
    "counts": {
     "stages": 8,
     "artists": 56,
-    "sets": 0
+    "sets": 56
    },
    "top": [
     "Adam Beyer",
@@ -1500,7 +1506,12 @@
    "name": "Awakenings Festival 2011",
    "year": 2011,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -1511,7 +1522,7 @@
    "counts": {
     "stages": 8,
     "artists": 58,
-    "sets": 0
+    "sets": 59
    },
    "top": [
     "Adam Beyer",
@@ -1526,7 +1537,12 @@
    "name": "Awakenings Festival 2010",
    "year": 2010,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -1537,7 +1553,7 @@
    "counts": {
     "stages": 6,
     "artists": 46,
-    "sets": 0
+    "sets": 46
    },
    "top": [
     "Adam Beyer",
@@ -1582,8 +1598,8 @@
    },
    "top": [
     "Excision",
-    "NGHTMRE",
-    "Borgore"
+    "Borgore",
+    "NGHTMRE"
    ]
   },
   {
@@ -4101,7 +4117,7 @@
    "top": [
     "Red Hot Chili Peppers",
     "Florence + The Machine",
-    "Michael Franti & Spearhead"
+    "Death Cab For Cutie"
    ]
   },
   {
@@ -4147,10 +4163,10 @@
    "name": "BottleRock Napa Valley 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "sfstation.com",
+    "name": "musicjunkiepress.com",
     "scope": "full"
    },
    "days": [
@@ -4171,14 +4187,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 74,
-    "sets": 0
+    "stages": 6,
+    "artists": 90,
+    "sets": 94,
+    "billedOnly": 1
    },
    "top": [
-    "Outkast",
+    "OutKast",
     "The Cure",
-    "Matt & Kim"
+    "Eric Church"
    ]
   },
   {
@@ -4585,10 +4602,10 @@
    "name": "Bumbershoot 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "diffuser.fm",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4609,14 +4626,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 97,
-    "sets": 0
+    "stages": 6,
+    "artists": 118,
+    "sets": 115,
+    "billedOnly": 3
    },
    "top": [
-    "J. Cole",
     "Foster the People",
-    "Mac DeMarco"
+    "Mac DeMarco",
+    "Bomba Estéreo"
    ]
   },
   {
@@ -4626,10 +4644,10 @@
    "name": "Bumbershoot 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4650,13 +4668,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 99,
-    "sets": 0
+    "stages": 6,
+    "artists": 104,
+    "sets": 102,
+    "billedOnly": 2
    },
    "top": [
     "BASSNECTAR",
-    "Kendrick Lamar",
+    "GTA",
     "Dannic"
    ]
   },
@@ -4708,10 +4727,10 @@
    "name": "Bumbershoot 2011",
    "year": 2011,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "seattlemet.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4732,14 +4751,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 117,
-    "sets": 0
+    "stages": 7,
+    "artists": 129,
+    "sets": 128,
+    "billedOnly": 1
    },
    "top": [
-    "Fitz and the Tantrums",
-    "Phantogram",
-    "Warpaint"
+    "Claude VonStroke",
+    "Four Tet",
+    "Fitz and the Tantrums"
    ]
   },
   {
@@ -4749,10 +4769,10 @@
    "name": "Bumbershoot 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "sunbreakmagazine.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4773,9 +4793,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 109,
-    "sets": 0
+    "stages": 7,
+    "artists": 112,
+    "sets": 112
    },
    "top": [
     "Bomba Estereo",
@@ -6338,9 +6358,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "Tiësto",
-    "Above & Beyond",
-    "Nicky Romero"
+    "Above & Beyond"
    ]
   },
   {
@@ -8186,8 +8206,8 @@
    },
    "top": [
     "Pretty Lights",
-    "Above & Beyond",
-    "ODESZA"
+    "Jack Ü",
+    "Above & Beyond"
    ]
   },
   {
@@ -8577,8 +8597,8 @@
    },
    "top": [
     "deadmau5",
-    "Bassnectar",
-    "ODESZA"
+    "Jack Ü",
+    "Bassnectar"
    ]
   },
   {
@@ -8588,10 +8608,10 @@
    "name": "Decadence Colorado 2014",
    "year": 2014,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "setlist.fm (fan-made)",
+    "kind": "press",
+    "name": "triaddragons.com",
     "scope": "full"
    },
    "days": [
@@ -8607,14 +8627,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 3,
+    "artists": 27,
+    "sets": 28
    },
    "top": [
+    "Armin Van Buuren",
     "Zedd",
-    "Kaskade",
-    "Disclosure"
+    "W&W"
    ]
   },
   {
@@ -8624,11 +8644,11 @@
    "name": "Decadence Colorado 2013",
    "year": 2013,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
-    "scope": "partial"
+    "name": "triaddragons.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -8643,14 +8663,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 18,
-    "sets": 0
+    "stages": 5,
+    "artists": 31,
+    "sets": 31
    },
    "top": [
-    "Pretty Lights",
     "Tiesto",
-    "Bassnectar"
+    "Above & Beyond",
+    "Nervo"
    ]
   },
   {
@@ -8660,10 +8680,10 @@
    "name": "Decadence Colorado 2012",
    "year": 2012,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
+    "name": "triaddragons.com",
     "scope": "full"
    },
    "days": [
@@ -8676,7 +8696,7 @@
    "counts": {
     "stages": 2,
     "artists": 14,
-    "sets": 0
+    "sets": 14
    },
    "top": [
     "Zeds Dead",
@@ -9216,10 +9236,10 @@
    "name": "Defqon.1 2012",
    "year": 2012,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9240,9 +9260,10 @@
     }
    ],
    "counts": {
-    "stages": 13,
-    "artists": 174,
-    "sets": 0
+    "stages": 14,
+    "artists": 173,
+    "sets": 182,
+    "billedOnly": 3
    },
    "top": [
     "Da Tweekaz",
@@ -9257,10 +9278,10 @@
    "name": "Defqon.1 2011",
    "year": 2011,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9271,9 +9292,10 @@
     }
    ],
    "counts": {
-    "stages": 12,
-    "artists": 115,
-    "sets": 0
+    "stages": 13,
+    "artists": 124,
+    "sets": 124,
+    "billedOnly": 1
    },
    "top": [
     "Coone",
@@ -9288,10 +9310,10 @@
    "name": "Defqon.1 2010",
    "year": 2010,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9304,12 +9326,12 @@
    "counts": {
     "stages": 11,
     "artists": 99,
-    "sets": 0
+    "sets": 100
    },
    "top": [
     "Coone",
     "Brennan Heart",
-    "Wildstylez"
+    "Headhunterz"
    ]
   },
   {
@@ -9442,10 +9464,10 @@
    "name": "Djakarta Warehouse Project 2022",
    "year": 2022,
    "timezone": "Asia/Jakarta",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "cnnindonesia.com",
+    "name": "superapps.kompas.com",
     "scope": "full"
    },
    "days": [
@@ -9466,14 +9488,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 51,
+    "sets": 50,
+    "billedOnly": 1
    },
    "top": [
     "Armin van Buuren",
-    "Zedd",
-    "Illenium"
+    "Martin Garrix",
+    "Hardwell"
    ]
   },
   {
@@ -9663,7 +9686,7 @@
    "top": [
     "Kaskade",
     "Major Lazer",
-    "Tiësto"
+    "Jack Ü"
    ]
   },
   {
@@ -10091,7 +10114,7 @@
    "top": [
     "Cosmic Gate",
     "Vini Vici",
-    "Paul van Dyk"
+    "Markus Schulz"
    ]
   },
   {
@@ -12899,9 +12922,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "Deorro",
-    "Nicky Romero",
-    "The Chainsmokers"
+    "Nicky Romero"
    ]
   },
   {
@@ -13508,7 +13531,7 @@
    "top": [
     "AFROJACK",
     "Dimitri Vegas & Like Mike",
-    "Marco Carola"
+    "Borgore"
    ]
   },
   {
@@ -14155,10 +14178,10 @@
    "name": "Governors Ball 2016",
    "year": 2016,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "murphguide.com",
     "scope": "full"
    },
    "days": [
@@ -14176,12 +14199,12 @@
    "counts": {
     "stages": 4,
     "artists": 44,
-    "sets": 0
+    "sets": 44
    },
    "top": [
-    "The Killers",
-    "The Strokes",
-    "Jamie xx"
+    "Duke Dumont",
+    "Louis the Child",
+    "Jamie XX"
    ]
   },
   {
@@ -15647,7 +15670,7 @@
    "name": "HARD Summer 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "laist.com",
@@ -15663,7 +15686,8 @@
    "counts": {
     "stages": 2,
     "artists": 24,
-    "sets": 0
+    "sets": 23,
+    "billedOnly": 1
    },
    "top": [
     "Green Velvet",
@@ -15884,7 +15908,7 @@
    "top": [
     "Eric Prydz",
     "Maceo Plex",
-    "Patrick Topping"
+    "Black Coffee"
    ]
   },
   {
@@ -16376,10 +16400,10 @@
    "name": "Kappa FuturFestival 2018",
    "year": 2018,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lapresse.it",
+    "name": "tuttomoltofestival.com",
     "scope": "full"
    },
    "days": [
@@ -16396,13 +16420,14 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 43,
-    "sets": 0
+    "artists": 66,
+    "sets": 63,
+    "billedOnly": 3
    },
    "top": [
-    "JAMIE JONES",
-    "ADAM BEYER",
-    "SETH TROXLER"
+    "Jamie Jones",
+    "Adam Beyer",
+    "Seth Troxler"
    ]
   },
   {
@@ -17057,7 +17082,7 @@
    "top": [
     "TOKIMONSTA",
     "Big Gigantic",
-    "Jamie XX"
+    "Four Tet"
    ]
   },
   {
@@ -17348,7 +17373,7 @@
    "top": [
     "Big Gigantic",
     "The Glitch Mob",
-    "El Papachango"
+    "Lee Burridge"
    ]
   },
   {
@@ -17718,7 +17743,7 @@
    "name": "Lights All Night 2014",
    "year": 2014,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "infraredmag.com",
@@ -17737,14 +17762,15 @@
     }
    ],
    "counts": {
-    "stages": 3,
+    "stages": 4,
     "artists": 56,
-    "sets": 0
+    "sets": 55,
+    "billedOnly": 1
    },
    "top": [
+    "Armin van Buuren",
     "Zedd",
-    "Skrillex",
-    "Armin van Buuren"
+    "DJ Snake"
    ]
   },
   {
@@ -17831,7 +17857,7 @@
    "name": "Lights All Night 2011",
    "year": 2011,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dfwhappenings.com",
@@ -17852,12 +17878,12 @@
    "counts": {
     "stages": 3,
     "artists": 35,
-    "sets": 0
+    "sets": 35
    },
    "top": [
     "Tiesto",
-    "Kill the Noise",
-    "Girl Talk"
+    "Excision",
+    "Laidback Luke"
    ]
   },
   {
@@ -18492,10 +18518,10 @@
    "name": "Lollapalooza 2010",
    "year": 2010,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "schedule_graphic",
+    "name": "bearsandbullets.blogspot.com",
     "scope": "full"
    },
    "days": [
@@ -18518,12 +18544,13 @@
    "counts": {
     "stages": 8,
     "artists": 145,
-    "sets": 0
+    "sets": 142,
+    "billedOnly": 11
    },
    "top": [
-    "The Strokes",
-    "Arcade Fire",
-    "The Black Keys"
+    "Green Day",
+    "Lady Gaga",
+    "Soundgarden"
    ]
   },
   {
@@ -18878,7 +18905,12 @@
    "name": "Lollapalooza Argentina 2015",
    "year": 2015,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "ciudad.com.ar",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -18892,14 +18924,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 4,
     "artists": 50,
-    "sets": 0
+    "sets": 50
    },
    "top": [
-    "Skrillex",
-    "Major Lazer",
-    "Jack White"
+    "Dj snake",
+    "Nicky Romero",
+    "Dillon Francis"
    ]
   },
   {
@@ -19193,7 +19225,12 @@
    "name": "Lollapalooza Brasil 2018",
    "year": 2018,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19212,14 +19249,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 72,
-    "sets": 0
+    "stages": 4,
+    "artists": 73,
+    "sets": 72,
+    "billedOnly": 1
    },
    "top": [
-    "Red Hot Chili Peppers",
     "The Killers",
-    "DJ Snake"
+    "Red Hot Chili Peppers",
+    "Pearl Jam"
    ]
   },
   {
@@ -19296,7 +19334,12 @@
    "name": "Lollapalooza Brasil 2015",
    "year": 2015,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19310,14 +19353,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 4,
+    "artists": 49,
+    "sets": 48,
+    "billedOnly": 1
    },
    "top": [
-    "Skrillex",
-    "Major Lazer",
-    "Jack White"
+    "Jack White",
+    "Pharrell Williams",
+    "The Smashing Pumpkins"
    ]
   },
   {
@@ -19753,7 +19797,12 @@
    "name": "Lollapalooza Chile 2016",
    "year": 2016,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "potq.net",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19767,14 +19816,15 @@
     }
    ],
    "counts": {
-    "stages": 1,
+    "stages": 6,
     "artists": 66,
-    "sets": 0
+    "sets": 65,
+    "billedOnly": 2
    },
    "top": [
-    "Zedd",
-    "Florence + The Machine",
-    "Eminem"
+    "Föllakzoid",
+    "Eminem",
+    "Jack Ü"
    ]
   },
   {
@@ -20148,8 +20198,8 @@
     "sets": 206
    },
    "top": [
-    "Nghtmre",
     "Borgore",
+    "Nghtmre",
     "Slander"
    ]
   },
@@ -20396,7 +20446,7 @@
    "top": [
     "Excision",
     "Zeds Dead",
-    "NGHTMRE"
+    "Borgore"
    ]
   },
   {
@@ -20857,11 +20907,11 @@
    "name": "Medusa Festival 2015",
    "year": 2015,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "dodmagazine.es",
-    "scope": "partial"
+    "name": "piquitosfestivaleros.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -20876,14 +20926,15 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 60,
-    "sets": 0
+    "stages": 4,
+    "artists": 90,
+    "sets": 98,
+    "billedOnly": 1
    },
    "top": [
     "Steve Aoki",
     "W&W",
-    "Carl Cox"
+    "Dimitri Vegas & Like Mike"
    ]
   },
   {
@@ -21170,7 +21221,7 @@
    "name": "Movement 2018",
    "year": 2018,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "Dancing Astronaut",
@@ -21196,7 +21247,7 @@
    "counts": {
     "stages": 5,
     "artists": 89,
-    "sets": 0
+    "sets": 89
    },
    "top": [
     "Seth Troxler",
@@ -21498,10 +21549,10 @@
    "name": "Movement 2010",
    "year": 2010,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mlive.com",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -21523,13 +21574,14 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 88,
-    "sets": 0
+    "artists": 97,
+    "sets": 93,
+    "billedOnly": 4
    },
    "top": [
     "Jamie Jones",
     "Excision",
-    "The Martinez Brothers"
+    "Richie Hawtin"
    ]
   },
   {
@@ -24698,10 +24750,16 @@
    "name": "Primavera Sound 2011",
    "year": 2011,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Escenario adidas Originals",
+     "when": "billed on the official lineup; the published timetable leaves this stage out"
+    }
+   ],
    "unofficialSource": {
     "kind": "press",
-    "name": "altafidelidad.org",
+    "name": "myfeetinflames.wordpress.com",
     "scope": "full"
    },
    "days": [
@@ -24722,14 +24780,15 @@
     }
    ],
    "counts": {
-    "stages": 8,
+    "stages": 7,
     "artists": 153,
-    "sets": 0
+    "sets": 132,
+    "billedOnly": 23
    },
    "top": [
-    "Girl Talk",
-    "Animal Collective",
-    "Jamie XX"
+    "Jamie XX",
+    "Caribou",
+    "Interpol"
    ]
   },
   {
@@ -25584,7 +25643,7 @@
    "top": [
     "RICHIE HAWTIN",
     "AMELIE LENS",
-    "SOLOMUN"
+    "BLACK COFFEE"
    ]
   },
   {
@@ -25835,10 +25894,10 @@
    "name": "Sónar Barcelona 2014",
    "year": 2014,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "altafidelidad.org",
+    "name": "dodmagazine.es",
     "scope": "full"
    },
    "days": [
@@ -25859,14 +25918,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 10,
     "artists": 141,
-    "sets": 0
+    "sets": 143,
+    "billedOnly": 3
    },
    "top": [
-    "Pretty Lights",
     "Loco Dice",
-    "Richie Hawtin"
+    "Richie Hawtin",
+    "DJ Snake"
    ]
   },
   {
@@ -25876,7 +25936,7 @@
    "name": "Sónar Barcelona 2013",
    "year": 2013,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dodmagazine.es",
@@ -25901,13 +25961,13 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 123,
-    "sets": 0
+    "artists": 127,
+    "sets": 128
    },
    "top": [
+    "Seth Troxler",
     "Skrillex",
-    "Major Lazer",
-    "Justice"
+    "Maceo Plex"
    ]
   },
   {
@@ -25999,7 +26059,7 @@
    "name": "Sónar Barcelona 2010",
    "year": 2010,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "altafidelidad.org",
@@ -26025,12 +26085,12 @@
    "counts": {
     "stages": 11,
     "artists": 127,
-    "sets": 0
+    "sets": 142
    },
    "top": [
-    "The Chemical Brothers",
     "Claude VonStroke",
-    "Dixon"
+    "Dixon",
+    "TOKiMONSTA"
    ]
   },
   {
@@ -26574,10 +26634,10 @@
    "name": "Summerfest 2021",
    "year": 2021,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "milwaukeerecord.com",
+    "name": "radiomilwaukee.org",
     "scope": "full"
    },
    "days": [
@@ -26629,13 +26689,14 @@
    ],
    "counts": {
     "stages": 10,
-    "artists": 466,
-    "sets": 0
+    "artists": 481,
+    "sets": 257,
+    "billedOnly": 231
    },
    "top": [
-    "Twenty One Pilots",
-    "Miley Cyrus",
-    "Guns N’ Roses"
+    "Diplo",
+    "Big Wild",
+    "Fitz and the Tantrums"
    ]
   },
   {
@@ -26645,11 +26706,11 @@
    "name": "Summerfest 2019",
    "year": 2019,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "milwaukeerecord.com",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "radiomilwaukee.org",
+    "scope": "full"
    },
    "days": [
     {
@@ -26679,49 +26740,44 @@
     },
     {
      "day": 6,
-     "date": "2019-07-01",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2019-07-02",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2019-07-03",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2019-07-04",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2019-07-05",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2019-07-06",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2019-07-07",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 1,
-    "artists": 159,
-    "sets": 0
+    "stages": 10,
+    "artists": 457,
+    "sets": 470
    },
    "top": [
-    "The Killers",
-    "Billie Eilish",
-    "Lord Huron"
+    "Steve Aoki",
+    "Gryffin",
+    "Paul Oakenfold"
    ]
   },
   {
@@ -27065,7 +27121,7 @@
    "top": [
     "Kaskade",
     "Blackberry Smoke",
-    "Gary Clark, Jr."
+    "Sublime with Rome"
    ]
   },
   {
@@ -27075,11 +27131,11 @@
    "name": "Summerfest 2014",
    "year": 2014,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "gazettextra.com",
-    "scope": "partial"
+    "name": "cbs58.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -27109,49 +27165,44 @@
     },
     {
      "day": 6,
-     "date": "2014-06-30",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2014-07-01",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2014-07-02",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2014-07-03",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2014-07-04",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2014-07-05",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2014-07-06",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 89,
-    "sets": 0
+    "stages": 10,
+    "artists": 479,
+    "sets": 493
    },
    "top": [
-    "New Order",
-    "Nas",
-    "Outkast"
+    "The Chainsmokers",
+    "Fitz and the Tantrums",
+    "Phantogram"
    ]
   },
   {
@@ -27419,7 +27470,7 @@
    "name": "Summerfest 2010",
    "year": 2010,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "archive.jsonline.com",
@@ -27485,12 +27536,12 @@
    "counts": {
     "stages": 10,
     "artists": 506,
-    "sets": 0
+    "sets": 515
    },
    "top": [
+    "Cage the Elephant",
     "Passion Pit",
-    "Modest Mouse",
-    "Cage the Elephant"
+    "Thievery Corporation"
    ]
   },
   {
@@ -27740,9 +27791,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "The Chainsmokers",
-    "Marshmello",
-    "Lane 8"
+    "Marshmello"
    ]
   },
   {
@@ -28689,8 +28740,8 @@
    },
    "top": [
     "Subscribe",
-    "Žagar",
-    "Kerekes Band"
+    "Kerekes Band",
+    "Žagar"
    ]
   },
   {
@@ -28856,7 +28907,12 @@
    "name": "Time Warp Germany 2023",
    "year": 2023,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -28865,14 +28921,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 39,
-    "sets": 0
+    "stages": 6,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
-    "Boris Brejcha",
-    "DJ Koze",
-    "Jamie Jones"
+    "Jamie Jones",
+    "Adam Beyer",
+    "Loco Dice"
    ]
   },
   {
@@ -29079,7 +29135,12 @@
    "name": "Time Warp Germany 2014",
    "year": 2014,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "karantanija.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29088,9 +29149,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 6,
+    "artists": 41,
+    "sets": 41
    },
    "top": [
     "Jamie Jones",
@@ -29105,7 +29166,12 @@
    "name": "Time Warp Germany 2013",
    "year": 2013,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29114,9 +29180,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 6,
+    "artists": 43,
+    "sets": 43
    },
    "top": [
     "Jamie Jones",
@@ -29131,7 +29197,12 @@
    "name": "Time Warp Germany 2012",
    "year": 2012,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29140,9 +29211,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 42,
-    "sets": 0
+    "stages": 6,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
     "Jamie Jones",
@@ -29209,7 +29280,7 @@
    "top": [
     "Loco Dice",
     "Marco Carola",
-    "Dubfire"
+    "Sven Väth"
    ]
   },
   {
@@ -32229,7 +32300,12 @@
    "name": "Untold 2025",
    "year": 2025,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "euronews.ro",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -32253,14 +32329,14 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 213,
-    "sets": 0
+    "stages": 9,
+    "artists": 234,
+    "sets": 250
    },
    "top": [
-    "FISHER",
-    "DOM DOLLA",
-    "POST MALONE"
+    "ARMIN VAN BUUREN",
+    "MARTIN GARRIX",
+    "FISHER"
    ]
   },
   {
@@ -32409,11 +32485,11 @@
    "name": "Untold 2021",
    "year": 2021,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "monitorulcj.ro",
-    "scope": "partial"
+    "name": "radioimpuls.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32438,9 +32514,10 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 102,
-    "sets": 0
+    "stages": 7,
+    "artists": 191,
+    "sets": 199,
+    "billedOnly": 1
    },
    "top": [
     "Steve Aoki",
@@ -32501,11 +32578,11 @@
    "name": "Untold 2018",
    "year": 2018,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "ziarulunirea.ro",
-    "scope": "partial"
+    "name": "clujulcultural.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32530,14 +32607,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 35,
-    "sets": 0
+    "stages": 9,
+    "artists": 224,
+    "sets": 251
    },
    "top": [
-    "THE CHAINSMOKERS",
-    "KYGO",
-    "The Glitch Mob"
+    "Armin van Buuren",
+    "Steve Aoki",
+    "Afrojack"
    ]
   },
   {
@@ -32547,11 +32624,11 @@
    "name": "Untold 2017",
    "year": 2017,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "gherlainfo.ro",
-    "scope": "partial"
+    "name": "iconcert.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32576,14 +32653,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 33,
-    "sets": 0
+    "stages": 8,
+    "artists": 235,
+    "sets": 237
    },
    "top": [
-    "Ellie Goulding",
-    "Dillon Francis",
-    "Marshmello"
+    "Armin Van Buuren",
+    "Steve Aoki",
+    "Afrojack"
    ]
   },
   {
@@ -32639,11 +32716,11 @@
    "name": "Untold 2015",
    "year": 2015,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infomusic.ro",
-    "scope": "partial"
+    "name": "gherlainfo.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32668,9 +32745,10 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 64,
-    "sets": 0
+    "stages": 8,
+    "artists": 183,
+    "sets": 185,
+    "billedOnly": 2
    },
    "top": [
     "Armin Van Buuren",
@@ -32890,11 +32968,17 @@
    "name": "World Club Dome 2019",
    "year": 2019,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Club Music Circle",
+     "when": "the article names some of its acts, with no stage or time"
+    }
+   ],
    "unofficialSource": {
     "kind": "press",
     "name": "djmag.de",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
@@ -32916,12 +33000,12 @@
    "counts": {
     "stages": 10,
     "artists": 93,
-    "sets": 0
+    "sets": 94
    },
    "top": [
-    "Marshmello",
     "Armin van Buuren",
-    "W&W"
+    "W&W",
+    "Da Tweekaz"
    ]
   },
   {

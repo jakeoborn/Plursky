@@ -5,7 +5,7 @@
  "year": 2010,
  "timezone": "America/Detroit",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -29,20 +29,24 @@
    "name": "Vitamin Water Stage"
   },
   {
-   "id": "movement-2010:beat-port-stage",
-   "name": "Beat Port Stage"
+   "id": "movement-2010:red-bull-stage",
+   "name": "Red Bull Stage"
+  },
+  {
+   "id": "movement-2010:beatport-stage",
+   "name": "Beatport Stage"
   },
   {
    "id": "movement-2010:made-in-detroit-stage",
-   "name": "Made in Detroit Stage"
+   "name": "Made In Detroit Stage"
   },
   {
-   "id": "movement-2010:red-bull-music-academy-stage",
-   "name": "Red Bull Music Academy Stage"
+   "id": "movement-2010:torino-stage",
+   "name": "Torino Stage"
   },
   {
-   "id": "movement-2010:movement-stage",
-   "name": "Movement Stage"
+   "id": "movement-2010:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
@@ -52,26 +56,14 @@
    "key": "matthew-hawtin",
    "performers": [
     "matthew-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:mark-ernestus-r-and-s-set",
-   "name": "Mark Ernestus (R&S) set",
-   "key": "mark-ernestus-r-and-s-set",
+   "id": "movement-2010:mark-ernestus",
+   "name": "Mark Ernestus",
+   "key": "mark-ernestus",
    "performers": [
-    "mark-ernestus-r-and-s-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
+    "mark-ernestus"
    ]
   },
   {
@@ -80,12 +72,6 @@
    "key": "scion",
    "performers": [
     "scion"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -94,12 +80,6 @@
    "key": "woody-mcbride",
    "performers": [
     "woody-mcbride"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -108,12 +88,6 @@
    "key": "john-acquaviva",
    "performers": [
     "john-acquaviva"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -122,180 +96,14 @@
    "key": "josh-wink",
    "performers": [
     "josh-wink"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:richie-hawtin-presents-plastikman",
-   "name": "Richie Hawtin presents Plastikman",
-   "key": "richie-hawtin-presents-plastikman",
+   "id": "movement-2010:plastikman",
+   "name": "Plastikman",
+   "key": "plastikman",
    "performers": [
-    "richie-hawtin-presents-plastikman"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:dan-bain",
-   "name": "Dan Bain",
-   "key": "dan-bain",
-   "performers": [
-    "dan-bain"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:onur-ozer",
-   "name": "Onur Ozer",
-   "key": "onur-ozer",
-   "performers": [
-    "onur-ozer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:ida-engberg",
-   "name": "Ida Engberg",
-   "key": "ida-engberg",
-   "performers": [
-    "ida-engberg"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
-   "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:paco-osuna",
-   "name": "Paco Osuna",
-   "key": "paco-osuna",
-   "performers": [
-    "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:claude-vonstroke",
-   "name": "Claude VonStroke",
-   "key": "claude-vonstroke",
-   "performers": [
-    "claude-vonstroke"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:patrice-scott",
-   "name": "Patrice Scott",
-   "key": "patrice-scott",
-   "performers": [
-    "patrice-scott"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:niko-marks",
-   "name": "Niko Marks",
-   "key": "niko-marks",
-   "performers": [
-    "niko-marks"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:kyle-hall",
-   "name": "Kyle Hall",
-   "key": "kyle-hall",
-   "performers": [
-    "kyle-hall"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:rick-wilhite",
-   "name": "Rick Wilhite",
-   "key": "rick-wilhite",
-   "performers": [
-    "rick-wilhite"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:theo-parrish",
-   "name": "Theo Parrish",
-   "key": "theo-parrish",
-   "performers": [
-    "theo-parrish"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
+    "plastikman"
    ]
   },
   {
@@ -304,54 +112,30 @@
    "key": "jeff-risk",
    "performers": [
     "jeff-risk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:john-ryan-ian-clark-and-ron-zakrin",
-   "name": "John Ryan, Ian Clark and Ron Zakrin",
-   "key": "john-ryan-ian-clark-and-ron-zakrin",
+   "id": "movement-2010:jimmy-edgar-john-ryan-ian-clark",
+   "name": "Jimmy Edgar, John Ryan, Ian Clark",
+   "key": "jimmy-edgar-john-ryan-ian-clark",
    "performers": [
-    "john-ryan-ian-clark-and-ron-zakrin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+    "jimmy-edgar-john-ryan-ian-clark"
    ]
   },
   {
-   "id": "movement-2010:sinistarr-with-mc-teddy-and-bombscare",
-   "name": "Sinistarr with MC Teddy and Bombscare",
-   "key": "sinistarr-with-mc-teddy-and-bombscare",
+   "id": "movement-2010:sinistarr-w-mc-teddy-and-bombscare",
+   "name": "Sinistarr w/ MC Teddy & Bombscare",
+   "key": "sinistarr-w-mc-teddy-and-bombscare",
    "performers": [
-    "sinistarr-with-mc-teddy-and-bombscare"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+    "sinistarr-w-mc-teddy-and-bombscare"
    ]
   },
   {
-   "id": "movement-2010:dz-featuring-toophaced",
-   "name": "DZ featuring TooPhaced",
-   "key": "dz-featuring-toophaced",
+   "id": "movement-2010:dz-feat-toophaced",
+   "name": "DZ feat. Toophaced",
+   "key": "dz-feat-toophaced",
    "performers": [
-    "dz-featuring-toophaced"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+    "dz-feat-toophaced"
    ]
   },
   {
@@ -360,12 +144,6 @@
    "key": "martyn",
    "performers": [
     "martyn"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -374,12 +152,6 @@
    "key": "excision",
    "performers": [
     "excision"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -388,54 +160,102 @@
    "key": "a-trak",
    "performers": [
     "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:dj-hype-with-mc-daddy-earl",
-   "name": "DJ Hype with MC Daddy Earl",
-   "key": "dj-hype-with-mc-daddy-earl",
+   "id": "movement-2010:dj-hype",
+   "name": "DJ Hype",
+   "key": "dj-hype",
    "performers": [
-    "dj-hype-with-mc-daddy-earl"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+    "dj-hype"
    ]
   },
   {
-   "id": "movement-2010:shawn-michaels",
-   "name": "Shawn Michaels",
-   "key": "shawn-michaels",
+   "id": "movement-2010:dan-bain",
+   "name": "Dan Bain",
+   "key": "dan-bain",
    "performers": [
-    "shawn-michaels"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:movement-stage"
-    }
+    "dan-bain"
    ]
   },
   {
-   "id": "movement-2010:yos",
-   "name": "Yos",
-   "key": "yos",
+   "id": "movement-2010:onur-ozer",
+   "name": "Onur Ozer",
+   "key": "onur-ozer",
    "performers": [
-    "yos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:movement-stage"
-    }
+    "onur-ozer"
+   ]
+  },
+  {
+   "id": "movement-2010:ida-engberg",
+   "name": "Ida Engberg",
+   "key": "ida-engberg",
+   "performers": [
+    "ida-engberg"
+   ]
+  },
+  {
+   "id": "movement-2010:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
+   "performers": [
+    "jamie-jones"
+   ]
+  },
+  {
+   "id": "movement-2010:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ]
+  },
+  {
+   "id": "movement-2010:claude-vonstroke",
+   "name": "Claude VonStroke",
+   "key": "claude-vonstroke",
+   "performers": [
+    "claude-vonstroke"
+   ]
+  },
+  {
+   "id": "movement-2010:patrice-scott",
+   "name": "Patrice Scott",
+   "key": "patrice-scott",
+   "performers": [
+    "patrice-scott"
+   ]
+  },
+  {
+   "id": "movement-2010:niko-marks",
+   "name": "Niko Marks",
+   "key": "niko-marks",
+   "performers": [
+    "niko-marks"
+   ]
+  },
+  {
+   "id": "movement-2010:kyle-hall",
+   "name": "Kyle Hall",
+   "key": "kyle-hall",
+   "performers": [
+    "kyle-hall"
+   ]
+  },
+  {
+   "id": "movement-2010:rick-wilhite",
+   "name": "Rick Wilhite",
+   "key": "rick-wilhite",
+   "performers": [
+    "rick-wilhite"
+   ]
+  },
+  {
+   "id": "movement-2010:theo-parrish",
+   "name": "Theo Parrish",
+   "key": "theo-parrish",
+   "performers": [
+    "theo-parrish"
    ]
   },
   {
@@ -444,40 +264,22 @@
    "key": "kenneth-thomas",
    "performers": [
     "kenneth-thomas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:stefano-fontana",
-   "name": "Stefano Fontana",
-   "key": "stefano-fontana",
+   "id": "movement-2010:stylophonic",
+   "name": "Stylophonic",
+   "key": "stylophonic",
    "performers": [
-    "stefano-fontana"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:movement-stage"
-    }
+    "stylophonic"
    ]
   },
   {
-   "id": "movement-2010:kirk-digiorgio",
-   "name": "Kirk Digiorgio",
-   "key": "kirk-digiorgio",
+   "id": "movement-2010:kirk-degiorgio",
+   "name": "Kirk Degiorgio",
+   "key": "kirk-degiorgio",
    "performers": [
-    "kirk-digiorgio"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:movement-stage"
-    }
+    "kirk-degiorgio"
    ]
   },
   {
@@ -486,12 +288,6 @@
    "key": "marco-carola",
    "performers": [
     "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -500,12 +296,6 @@
    "key": "recloose",
    "performers": [
     "recloose"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -514,12 +304,6 @@
    "key": "dj-pierre",
    "performers": [
     "dj-pierre"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -528,12 +312,6 @@
    "key": "larry-heard",
    "performers": [
     "larry-heard"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -542,12 +320,6 @@
    "key": "dj-sneak",
    "performers": [
     "dj-sneak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -556,12 +328,6 @@
    "key": "derrick-carter",
    "performers": [
     "derrick-carter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -570,222 +336,22 @@
    "key": "inner-city",
    "performers": [
     "inner-city"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:acid-didj",
-   "name": "Acid Didj",
-   "key": "acid-didj",
+   "id": "movement-2010:starski-and-clutch-dj-dick-dj-godfather",
+   "name": "Starski & Clutch, DJ Dick, DJ Godfather",
+   "key": "starski-and-clutch-dj-dick-dj-godfather",
    "performers": [
-    "acid-didj"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:beat-port-stage"
-    }
+    "starski-and-clutch-dj-dick-dj-godfather"
    ]
   },
   {
-   "id": "movement-2010:john-johr",
-   "name": "John Johr",
-   "key": "john-johr",
+   "id": "movement-2010:hudson-mohawke",
+   "name": "Hudson Mohawke",
+   "key": "hudson-mohawke",
    "performers": [
-    "john-johr"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:the-martinez-brothers",
-   "name": "The Martinez Brothers",
-   "key": "the-martinez-brothers",
-   "performers": [
-    "the-martinez-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:martin-buttrich",
-   "name": "Martin Buttrich",
-   "key": "martin-buttrich",
-   "performers": [
-    "martin-buttrich"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:cassy",
-   "name": "Cassy",
-   "key": "cassy",
-   "performers": [
-    "cassy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:ricardo-villalobos",
-   "name": "Ricardo Villalobos",
-   "key": "ricardo-villalobos",
-   "performers": [
-    "ricardo-villalobos"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:beat-port-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:ian-desmond",
-   "name": "Ian Desmond",
-   "key": "ian-desmond",
-   "performers": [
-    "ian-desmond"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:gabe-real",
-   "name": "Gabe Real",
-   "key": "gabe-real",
-   "performers": [
-    "gabe-real"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:ryan-crosson",
-   "name": "Ryan Crosson",
-   "key": "ryan-crosson",
-   "performers": [
-    "ryan-crosson"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:k-hand",
-   "name": "K. Hand",
-   "key": "k-hand",
-   "performers": [
-    "k-hand"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:anthony-shake-shakir",
-   "name": "Anthony \"Shake\" Shakir",
-   "key": "anthony-shake-shakir",
-   "performers": [
-    "anthony-shake-shakir"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:rolando",
-   "name": "Rolando",
-   "key": "rolando",
-   "performers": [
-    "rolando"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:robert-hood",
-   "name": "Robert Hood",
-   "key": "robert-hood",
-   "performers": [
-    "robert-hood"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:dj-dick-dj-godfather-starski-and-clutch",
-   "name": "DJ Dick, DJ Godfather, Starski & Clutch",
-   "key": "dj-dick-dj-godfather-starski-and-clutch",
-   "performers": [
-    "dj-dick-dj-godfather-starski-and-clutch"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:hudson-mohawk",
-   "name": "Hudson Mohawk",
-   "key": "hudson-mohawk",
-   "performers": [
-    "hudson-mohawk"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+    "hudson-mohawke"
    ]
   },
   {
@@ -794,26 +360,14 @@
    "key": "kid-sister",
    "performers": [
     "kid-sister"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:phat-kat-and-guilty-simpson-with-will-sessions",
-   "name": "Phat Kat & Guilty Simpson with Will Sessions",
-   "key": "phat-kat-and-guilty-simpson-with-will-sessions",
+   "id": "movement-2010:phat-kat-and-guilty-simpson",
+   "name": "Phat Kat & Guilty Simpson",
+   "key": "phat-kat-and-guilty-simpson",
    "performers": [
-    "phat-kat-and-guilty-simpson-with-will-sessions"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+    "phat-kat-and-guilty-simpson"
    ]
   },
   {
@@ -822,12 +376,6 @@
    "key": "kraak-and-smaak",
    "performers": [
     "kraak-and-smaak"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -836,12 +384,6 @@
    "key": "mr-scruff",
    "performers": [
     "mr-scruff"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
    ]
   },
   {
@@ -850,12 +392,102 @@
    "key": "ghostland-observatory",
    "performers": [
     "ghostland-observatory"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:red-bull-music-academy-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2010:acid-didj",
+   "name": "Acid Didj",
+   "key": "acid-didj",
+   "performers": [
+    "acid-didj"
+   ]
+  },
+  {
+   "id": "movement-2010:john-johr",
+   "name": "John Johr",
+   "key": "john-johr",
+   "performers": [
+    "john-johr"
+   ]
+  },
+  {
+   "id": "movement-2010:martinez-brothers",
+   "name": "Martinez Brothers",
+   "key": "martinez-brothers",
+   "performers": [
+    "martinez-brothers"
+   ]
+  },
+  {
+   "id": "movement-2010:martin-buttrich",
+   "name": "Martin Buttrich",
+   "key": "martin-buttrich",
+   "performers": [
+    "martin-buttrich"
+   ]
+  },
+  {
+   "id": "movement-2010:cassy",
+   "name": "Cassy",
+   "key": "cassy",
+   "performers": [
+    "cassy"
+   ]
+  },
+  {
+   "id": "movement-2010:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
+   ]
+  },
+  {
+   "id": "movement-2010:gabe-real",
+   "name": "Gabe Real",
+   "key": "gabe-real",
+   "performers": [
+    "gabe-real"
+   ]
+  },
+  {
+   "id": "movement-2010:ryan-crosson",
+   "name": "Ryan Crosson",
+   "key": "ryan-crosson",
+   "performers": [
+    "ryan-crosson"
+   ]
+  },
+  {
+   "id": "movement-2010:k-hand-kelli-hand",
+   "name": "K-Hand (Kelli Hand)",
+   "key": "k-hand-kelli-hand",
+   "performers": [
+    "k-hand-kelli-hand"
+   ]
+  },
+  {
+   "id": "movement-2010:anthony-shake-shakir",
+   "name": "Anthony 'Shake' Shakir",
+   "key": "anthony-shake-shakir",
+   "performers": [
+    "anthony-shake-shakir"
+   ]
+  },
+  {
+   "id": "movement-2010:rolando",
+   "name": "Rolando",
+   "key": "rolando",
+   "performers": [
+    "rolando"
+   ]
+  },
+  {
+   "id": "movement-2010:robert-hood",
+   "name": "Robert Hood",
+   "key": "robert-hood",
+   "performers": [
+    "robert-hood"
    ]
   },
   {
@@ -864,12 +496,6 @@
    "key": "i-robots",
    "performers": [
     "i-robots"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -878,12 +504,6 @@
    "key": "dj-torpez",
    "performers": [
     "dj-torpez"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -892,12 +512,6 @@
    "key": "psycatron",
    "performers": [
     "psycatron"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -906,12 +520,6 @@
    "key": "orlando-voorn",
    "performers": [
     "orlando-voorn"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -920,12 +528,6 @@
    "key": "greg-gow",
    "performers": [
     "greg-gow"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -934,12 +536,6 @@
    "key": "derrick-may",
    "performers": [
     "derrick-may"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -948,12 +544,6 @@
    "key": "luke-hess",
    "performers": [
     "luke-hess"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -962,12 +552,6 @@
    "key": "agoria",
    "performers": [
     "agoria"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -976,12 +560,6 @@
    "key": "rex-sepulveda",
    "performers": [
     "rex-sepulveda"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -990,12 +568,6 @@
    "key": "stacey-pullen",
    "performers": [
     "stacey-pullen"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -1004,12 +576,6 @@
    "key": "kenny-larkin",
    "performers": [
     "kenny-larkin"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
    ]
   },
   {
@@ -1018,12 +584,70 @@
    "key": "model-500",
    "performers": [
     "model-500"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:vitamin-water-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2010:tokimonsta",
+   "name": "Tokimonsta",
+   "key": "tokimonsta",
+   "performers": [
+    "tokimonsta"
+   ]
+  },
+  {
+   "id": "movement-2010:francesco-tristano",
+   "name": "Francesco Tristano",
+   "key": "francesco-tristano",
+   "performers": [
+    "francesco-tristano"
+   ]
+  },
+  {
+   "id": "movement-2010:moritz-von-oswald-trio",
+   "name": "Moritz von Oswald Trio",
+   "key": "moritz-von-oswald-trio",
+   "performers": [
+    "moritz-von-oswald-trio"
+   ]
+  },
+  {
+   "id": "movement-2010:dj-koze",
+   "name": "DJ Koze",
+   "key": "dj-koze",
+   "performers": [
+    "dj-koze"
+   ]
+  },
+  {
+   "id": "movement-2010:michael-mayer",
+   "name": "Michael Mayer",
+   "key": "michael-mayer",
+   "performers": [
+    "michael-mayer"
+   ]
+  },
+  {
+   "id": "movement-2010:simian-mobile-disco",
+   "name": "Simian Mobile Disco",
+   "key": "simian-mobile-disco",
+   "performers": [
+    "simian-mobile-disco"
+   ]
+  },
+  {
+   "id": "movement-2010:pretty-lights",
+   "name": "Pretty Lights",
+   "key": "pretty-lights",
+   "performers": [
+    "pretty-lights"
+   ]
+  },
+  {
+   "id": "movement-2010:booka-shade",
+   "name": "Booka Shade",
+   "key": "booka-shade",
+   "performers": [
+    "booka-shade"
    ]
   },
   {
@@ -1032,12 +656,6 @@
    "key": "shigeto",
    "performers": [
     "shigeto"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
    ]
   },
   {
@@ -1046,40 +664,22 @@
    "key": "secrets",
    "performers": [
     "secrets"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
    ]
   },
   {
    "id": "movement-2010:italoboyz",
-   "name": "ItaloBoyz",
+   "name": "Italoboyz",
    "key": "italoboyz",
    "performers": [
     "italoboyz"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:d0p",
-   "name": "d0p",
-   "key": "d0p",
+   "id": "movement-2010:dop",
+   "name": "dOP",
+   "key": "dop",
    "performers": [
-    "d0p"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
+    "dop"
    ]
   },
   {
@@ -1088,12 +688,6 @@
    "key": "joel-mull",
    "performers": [
     "joel-mull"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
    ]
   },
   {
@@ -1102,12 +696,6 @@
    "key": "radio-slave",
    "performers": [
     "radio-slave"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
    ]
   },
   {
@@ -1116,12 +704,6 @@
    "key": "chris-liebing",
    "performers": [
     "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:beat-port-stage"
-    }
    ]
   },
   {
@@ -1130,12 +712,6 @@
    "key": "jenny-lafemme",
    "performers": [
     "jenny-lafemme"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -1144,26 +720,14 @@
    "key": "punisher",
    "performers": [
     "punisher"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
    ]
   },
   {
-   "id": "movement-2010:jen-xerri",
-   "name": "Jen Xerri",
-   "key": "jen-xerri",
+   "id": "movement-2010:jennifer-xerri",
+   "name": "Jennifer Xerri",
+   "key": "jennifer-xerri",
    "performers": [
-    "jen-xerri"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
+    "jennifer-xerri"
    ]
   },
   {
@@ -1172,12 +736,6 @@
    "key": "minx",
    "performers": [
     "minx"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -1186,12 +744,6 @@
    "key": "magda",
    "performers": [
     "magda"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:made-in-detroit-stage"
-    }
    ]
   },
   {
@@ -1200,12 +752,6 @@
    "key": "inxec",
    "performers": [
     "inxec"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -1214,12 +760,6 @@
    "key": "sean-deason",
    "performers": [
     "sean-deason"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -1228,26 +768,6 @@
    "key": "monty-luke",
    "performers": [
     "monty-luke"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:movement-stage"
-    }
-   ]
-  },
-  {
-   "id": "movement-2010:motel-connection",
-   "name": "Motel Connection",
-   "key": "motel-connection",
-   "performers": [
-    "motel-connection"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:movement-stage"
-    }
    ]
   },
   {
@@ -1256,12 +776,14 @@
    "key": "barem",
    "performers": [
     "barem"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:movement-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2010:motel-connection",
+   "name": "Motel Connection",
+   "key": "motel-connection",
+   "performers": [
+    "motel-connection"
    ]
   },
   {
@@ -1270,39 +792,954 @@
    "key": "mauro-picotto",
    "performers": [
     "mauro-picotto"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "movement-2010:movement-stage"
-    }
+   ]
+  },
+  {
+   "id": "movement-2010:shawn-michaels",
+   "name": "Shawn Michaels",
+   "key": "shawn-michaels",
+   "performers": [
+    "shawn-michaels"
+   ]
+  },
+  {
+   "id": "movement-2010:yos",
+   "name": "Yos",
+   "key": "yos",
+   "performers": [
+    "yos"
+   ]
+  },
+  {
+   "id": "movement-2010:ricardo-villalobos",
+   "name": "Ricardo Villalobos",
+   "key": "ricardo-villalobos",
+   "performers": [
+    "ricardo-villalobos"
+   ]
+  },
+  {
+   "id": "movement-2010:ian-desmond",
+   "name": "Ian Desmond",
+   "key": "ian-desmond",
+   "performers": [
+    "ian-desmond"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:1200:matthew-hawtin",
+   "artistId": "movement-2010:matthew-hawtin",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:1400:mark-ernestus",
+   "artistId": "movement-2010:mark-ernestus",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:1700:scion",
+   "artistId": "movement-2010:scion",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:1830:woody-mcbride",
+   "artistId": "movement-2010:woody-mcbride",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:2000:john-acquaviva",
+   "artistId": "movement-2010:john-acquaviva",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:2130:josh-wink",
+   "artistId": "movement-2010:josh-wink",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:vitamin-water-stage:2300:plastikman",
+   "artistId": "movement-2010:plastikman",
+   "day": 1,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:1300:jeff-risk",
+   "artistId": "movement-2010:jeff-risk",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:1400:jimmy-edgar-john-ryan-ian-clark",
+   "artistId": "movement-2010:jimmy-edgar-john-ryan-ian-clark",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:1500:sinistarr-w-mc-teddy-and-bombscare",
+   "artistId": "movement-2010:sinistarr-w-mc-teddy-and-bombscare",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:1630:dz-feat-toophaced",
+   "artistId": "movement-2010:dz-feat-toophaced",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:1800:martyn",
+   "artistId": "movement-2010:martyn",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:1930:excision",
+   "artistId": "movement-2010:excision",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:2100:a-trak",
+   "artistId": "movement-2010:a-trak",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:red-bull-stage:2230:dj-hype",
+   "artistId": "movement-2010:dj-hype",
+   "day": 1,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:beatport-stage:1400:dan-bain",
+   "artistId": "movement-2010:dan-bain",
+   "day": 1,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:beatport-stage:1530:onur-ozer",
+   "artistId": "movement-2010:onur-ozer",
+   "day": 1,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:beatport-stage:1700:ida-engberg",
+   "artistId": "movement-2010:ida-engberg",
+   "day": 1,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:beatport-stage:1830:jamie-jones",
+   "artistId": "movement-2010:jamie-jones",
+   "day": 1,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:beatport-stage:2000:paco-osuna",
+   "artistId": "movement-2010:paco-osuna",
+   "day": 1,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:beatport-stage:2130:claude-vonstroke",
+   "artistId": "movement-2010:claude-vonstroke",
+   "day": 1,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:made-in-detroit-stage:1400:patrice-scott",
+   "artistId": "movement-2010:patrice-scott",
+   "day": 1,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:made-in-detroit-stage:1630:niko-marks",
+   "artistId": "movement-2010:niko-marks",
+   "day": 1,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:made-in-detroit-stage:1800:kyle-hall",
+   "artistId": "movement-2010:kyle-hall",
+   "day": 1,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:made-in-detroit-stage:1930:rick-wilhite",
+   "artistId": "movement-2010:rick-wilhite",
+   "day": 1,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:made-in-detroit-stage:2100:theo-parrish",
+   "artistId": "movement-2010:theo-parrish",
+   "day": 1,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:torino-stage:1700:kenneth-thomas",
+   "artistId": "movement-2010:kenneth-thomas",
+   "day": 1,
+   "stageId": "movement-2010:torino-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:torino-stage:1830:stylophonic",
+   "artistId": "movement-2010:stylophonic",
+   "day": 1,
+   "stageId": "movement-2010:torino-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:torino-stage:1900:kirk-degiorgio",
+   "artistId": "movement-2010:kirk-degiorgio",
+   "day": 1,
+   "stageId": "movement-2010:torino-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:torino-stage:2100:marco-carola",
+   "artistId": "movement-2010:marco-carola",
+   "day": 1,
+   "stageId": "movement-2010:torino-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:vitamin-water-stage:1400:recloose",
+   "artistId": "movement-2010:recloose",
+   "day": 2,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:vitamin-water-stage:1600:dj-pierre",
+   "artistId": "movement-2010:dj-pierre",
+   "day": 2,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:vitamin-water-stage:1800:larry-heard",
+   "artistId": "movement-2010:larry-heard",
+   "day": 2,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:vitamin-water-stage:1900:dj-sneak",
+   "artistId": "movement-2010:dj-sneak",
+   "day": 2,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:vitamin-water-stage:2100:derrick-carter",
+   "artistId": "movement-2010:derrick-carter",
+   "day": 2,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:vitamin-water-stage:2300:inner-city",
+   "artistId": "movement-2010:inner-city",
+   "day": 2,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:1400:starski-and-clutch-dj-dick-dj-godfather",
+   "artistId": "movement-2010:starski-and-clutch-dj-dick-dj-godfather",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:1700:hudson-mohawke",
+   "artistId": "movement-2010:hudson-mohawke",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:1800:kid-sister",
+   "artistId": "movement-2010:kid-sister",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:1900:phat-kat-and-guilty-simpson",
+   "artistId": "movement-2010:phat-kat-and-guilty-simpson",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:2000:kraak-and-smaak",
+   "artistId": "movement-2010:kraak-and-smaak",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:2130:mr-scruff",
+   "artistId": "movement-2010:mr-scruff",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:red-bull-stage:2300:ghostland-observatory",
+   "artistId": "movement-2010:ghostland-observatory",
+   "day": 2,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:beatport-stage:1200:acid-didj",
+   "artistId": "movement-2010:acid-didj",
+   "day": 2,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:beatport-stage:1400:john-johr",
+   "artistId": "movement-2010:john-johr",
+   "day": 2,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:beatport-stage:1600:martinez-brothers",
+   "artistId": "movement-2010:martinez-brothers",
+   "day": 2,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:beatport-stage:1800:martin-buttrich",
+   "artistId": "movement-2010:martin-buttrich",
+   "day": 2,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:beatport-stage:1900:cassy",
+   "artistId": "movement-2010:cassy",
+   "day": 2,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:beatport-stage:2100:richie-hawtin",
+   "artistId": "movement-2010:richie-hawtin",
+   "day": 2,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:made-in-detroit-stage:1400:gabe-real",
+   "artistId": "movement-2010:gabe-real",
+   "day": 2,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:made-in-detroit-stage:1600:ryan-crosson",
+   "artistId": "movement-2010:ryan-crosson",
+   "day": 2,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:made-in-detroit-stage:1730:k-hand-kelli-hand",
+   "artistId": "movement-2010:k-hand-kelli-hand",
+   "day": 2,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:made-in-detroit-stage:1900:anthony-shake-shakir",
+   "artistId": "movement-2010:anthony-shake-shakir",
+   "day": 2,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:made-in-detroit-stage:2030:rolando",
+   "artistId": "movement-2010:rolando",
+   "day": 2,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:made-in-detroit-stage:2200:robert-hood",
+   "artistId": "movement-2010:robert-hood",
+   "day": 2,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:torino-stage:1400:i-robots",
+   "artistId": "movement-2010:i-robots",
+   "day": 2,
+   "stageId": "movement-2010:torino-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:torino-stage:1530:dj-torpez",
+   "artistId": "movement-2010:dj-torpez",
+   "day": 2,
+   "stageId": "movement-2010:torino-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:torino-stage:1700:psycatron",
+   "artistId": "movement-2010:psycatron",
+   "day": 2,
+   "stageId": "movement-2010:torino-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:torino-stage:1830:orlando-voorn",
+   "artistId": "movement-2010:orlando-voorn",
+   "day": 2,
+   "stageId": "movement-2010:torino-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:torino-stage:1930:greg-gow",
+   "artistId": "movement-2010:greg-gow",
+   "day": 2,
+   "stageId": "movement-2010:torino-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d2:torino-stage:2100:derrick-may",
+   "artistId": "movement-2010:derrick-may",
+   "day": 2,
+   "stageId": "movement-2010:torino-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:vitamin-water-stage:1530:luke-hess",
+   "artistId": "movement-2010:luke-hess",
+   "day": 3,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:vitamin-water-stage:1700:agoria",
+   "artistId": "movement-2010:agoria",
+   "day": 3,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:vitamin-water-stage:1830:rex-sepulveda",
+   "artistId": "movement-2010:rex-sepulveda",
+   "day": 3,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:vitamin-water-stage:2000:stacey-pullen",
+   "artistId": "movement-2010:stacey-pullen",
+   "day": 3,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:vitamin-water-stage:2200:kenny-larkin",
+   "artistId": "movement-2010:kenny-larkin",
+   "day": 3,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:vitamin-water-stage:2300:model-500",
+   "artistId": "movement-2010:model-500",
+   "day": 3,
+   "stageId": "movement-2010:vitamin-water-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:1400:tokimonsta",
+   "artistId": "movement-2010:tokimonsta",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:1500:francesco-tristano",
+   "artistId": "movement-2010:francesco-tristano",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:1600:moritz-von-oswald-trio",
+   "artistId": "movement-2010:moritz-von-oswald-trio",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:1700:dj-koze",
+   "artistId": "movement-2010:dj-koze",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:1830:michael-mayer",
+   "artistId": "movement-2010:michael-mayer",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:2015:simian-mobile-disco",
+   "artistId": "movement-2010:simian-mobile-disco",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:2130:pretty-lights",
+   "artistId": "movement-2010:pretty-lights",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:red-bull-stage:2230:booka-shade",
+   "artistId": "movement-2010:booka-shade",
+   "day": 3,
+   "stageId": "movement-2010:red-bull-stage",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:1200:shigeto",
+   "artistId": "movement-2010:shigeto",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:1400:secrets",
+   "artistId": "movement-2010:secrets",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:1530:italoboyz",
+   "artistId": "movement-2010:italoboyz",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:1700:dop",
+   "artistId": "movement-2010:dop",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:1830:joel-mull",
+   "artistId": "movement-2010:joel-mull",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:2030:radio-slave",
+   "artistId": "movement-2010:radio-slave",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:beatport-stage:2200:chris-liebing",
+   "artistId": "movement-2010:chris-liebing",
+   "day": 3,
+   "stageId": "movement-2010:beatport-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:made-in-detroit-stage:1530:jenny-lafemme",
+   "artistId": "movement-2010:jenny-lafemme",
+   "day": 3,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:made-in-detroit-stage:1700:punisher",
+   "artistId": "movement-2010:punisher",
+   "day": 3,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:made-in-detroit-stage:1830:jennifer-xerri",
+   "artistId": "movement-2010:jennifer-xerri",
+   "day": 3,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:made-in-detroit-stage:2000:minx",
+   "artistId": "movement-2010:minx",
+   "day": 3,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:made-in-detroit-stage:2130:magda",
+   "artistId": "movement-2010:magda",
+   "day": 3,
+   "stageId": "movement-2010:made-in-detroit-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:torino-stage:1400:inxec",
+   "artistId": "movement-2010:inxec",
+   "day": 3,
+   "stageId": "movement-2010:torino-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:torino-stage:1530:sean-deason",
+   "artistId": "movement-2010:sean-deason",
+   "day": 3,
+   "stageId": "movement-2010:torino-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:torino-stage:1700:monty-luke",
+   "artistId": "movement-2010:monty-luke",
+   "day": 3,
+   "stageId": "movement-2010:torino-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:torino-stage:1830:barem",
+   "artistId": "movement-2010:barem",
+   "day": 3,
+   "stageId": "movement-2010:torino-stage",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:torino-stage:1930:motel-connection",
+   "artistId": "movement-2010:motel-connection",
+   "day": 3,
+   "stageId": "movement-2010:torino-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d3:torino-stage:2100:mauro-picotto",
+   "artistId": "movement-2010:mauro-picotto",
+   "day": 3,
+   "stageId": "movement-2010:torino-stage",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "movement-2010:d1:no-set-time-found:billed:shawn-michaels",
+   "artistId": "movement-2010:shawn-michaels",
+   "day": 1,
+   "stageId": "movement-2010:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "movement-2010:d1:no-set-time-found:billed:yos",
+   "artistId": "movement-2010:yos",
+   "day": 1,
+   "stageId": "movement-2010:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "movement-2010:d2:no-set-time-found:billed:ricardo-villalobos",
+   "artistId": "movement-2010:ricardo-villalobos",
+   "day": 2,
+   "stageId": "movement-2010:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "movement-2010:d2:no-set-time-found:billed:ian-desmond",
+   "artistId": "movement-2010:ian-desmond",
+   "day": 2,
+   "stageId": "movement-2010:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "mlive.com",
-   "url": "https://www.mlive.com/entertainment/detroit/2010/05/movement_detroit_electronic_mu.html",
-   "title": "Movement Electronic Music Festival 2010 lineup released",
-   "publisher": "MLive.com",
-   "published": "2010-05-21",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
+   "kind": "fan_timetable",
+   "site": "mixesdb.com",
+   "url": "https://www.mixesdb.com/w/MixesDB:Line-ups/DEMF",
+   "title": "Line-ups/DEMF",
+   "publisher": "MixesDB",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "72cf4828b2bc5846d557d204a0d14ce207391cd2cd6722b1e2b0f8126d3624e7",
-   "bytes": 2931
+   "sha256": "161c4ab413a87fcd4f0db7c535888d9795a1c58d145837af7d2a25ed31556e0f",
+   "bytes": 2428
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.mlive.com/entertainment/detroit/2010/05/movement_detroit_electronic_mu.html",
-    "fetchedAt": "2026-11-27",
-    "sha256": "72cf4828b2bc5846d557d204a0d14ce207391cd2cd6722b1e2b0f8126d3624e7"
+    "page": "schedule",
+    "url": "https://www.mixesdb.com/w/MixesDB:Line-ups/DEMF",
+    "fetchedAt": "2026-12-26",
+    "sha256": "161c4ab413a87fcd4f0db7c535888d9795a1c58d145837af7d2a25ed31556e0f"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "mlive.com",
+    "url": "https://www.mlive.com/entertainment/detroit/2010/05/movement_detroit_electronic_mu.html",
+    "title": "Movement Electronic Music Festival 2010 lineup released",
+    "publisher": "MLive.com",
+    "published": "2010-05-21",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "72cf4828b2bc5846d557d204a0d14ce207391cd2cd6722b1e2b0f8126d3624e7",
+    "bytes": 2931
+   },
+   "acts": 4
+  }
  }
 }

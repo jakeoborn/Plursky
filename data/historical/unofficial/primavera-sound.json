@@ -278,7 +278,7 @@
     "year": 2011,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-05-26",
@@ -292,7 +292,27 @@
         "2011-05-28",
         "Saturday"
       ]
-    ]
+    ],
+    "coverage": {
+      "asOf": "2026-12-26",
+      "missing": [
+        {
+          "stage": "Escenario adidas Originals",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "when": "billed on the official lineup; the published timetable leaves this stage out"
+        }
+      ]
+    },
+    "billedWithoutTime": {
+      "why": "The timetable leaves out the adidas Originals stage.",
+      "sameAs": {
+        "P.I.L. (Public Image Limited)": "PIL"
+      }
+    }
   },
   "primavera-sound-2010": {
     "festivalId": "primavera-sound",
