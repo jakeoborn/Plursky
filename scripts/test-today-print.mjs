@@ -24,7 +24,7 @@
 //     invented image; b2b pairs print two whole faces
 //   · every ledger portrait a reachable lineup can show (each b2b half too):
 //     the hero paints that asset; every label on it reads AA against the
-//     pixels behind it; the name is Chivo 800 at 52px (34 b2b) with no shadow,
+//     pixels behind it; the name is Chivo 800 at 52px (34 b2b, 40 or 30 when long) with no shadow,
 //     white, on a neutral shade (no violet cast); the schedule range is one
 //     line at 28px (390) / 22px (320); the credit is visible with the licence or source
 //   · the print accent ledger covers the whole roster, each row sourced and dated
@@ -533,10 +533,11 @@ try {
           const low = ev.labels.filter(l => l.ratio < l.floor);
           check(!low.length, `${tag}: below AA over the photo: ${low.map(l => `${l.label} "${l.text}" ${l.ratio}:1 on rgb(${l.bg.join(',')}) (floor ${l.floor})`).join('; ')}`);
           const t = ev.type;
-          // The name: Chivo 800 at 52px (34 on a b2b), no text shadow, white, whole.
+          // The name: Chivo 800 at 52px (34 on a b2b, 40 or 30 when long), no text shadow, white, whole.
           // A single word too wide for the box is fitted down (fitWords, to 28px)
           // rather than clipped: "UNDERWORLD" at 320.
-          const wantPx = a.parts > 1 ? 34 : 52;
+          const len = (a.parts > 1 ? a.billing : a.name).length; // long billings step down so they stay clear of the controls
+          const wantPx = len > 40 ? 30 : a.parts > 1 ? 34 : len > 24 ? 40 : 52;
           const sizeOk = n => n.px === wantPx || (n.fitted && n.px >= 28 && n.px < wantPx);
           check(!!t.name && sizeOk(t.name) && t.name.weight === 800 && /^Chivo\b/.test(t.name.family) && t.name.shadow === 'none' && !t.name.clipped,
             `${tag}: the name is ${t.name ? `${t.name.px}px/${t.name.weight} ${t.name.family.split(',')[0]} shadow ${t.name.shadow}${t.name.clipped ? ' clipped' : ''}` : 'missing'} (want Chivo 800 ${wantPx}px, or fitted to no less than 28px, no shadow)`);
