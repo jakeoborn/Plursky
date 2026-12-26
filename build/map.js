@@ -127,6 +127,20 @@ function saveThread(friendId, msgs) {
     return false;
   }
 }
+var _notSent = (thread, sid) => thread.map(m => m.sid === sid && m.id == null ? {
+  ...m,
+  status: "failed"
+} : m);
+function plurskyNotSent(friendId, sid) {
+  saveThread(friendId, _notSent(loadThread(friendId), sid));
+  window.dispatchEvent(new CustomEvent("plursky-not-sent", {
+    detail: {
+      friendId,
+      sid
+    }
+  }));
+}
+window.plurskyNotSent = plurskyNotSent;
 var _msgNo = id => {
   var p = /^(d?)(\d+)$/.exec(id);
   return p && [p[1], +p[2]];
@@ -10808,6 +10822,13 @@ function MessageDrawer({
     };
   }, [friend.id]);
   React.useEffect(() => {
+    var on = e => {
+      if (e.detail.friendId === friend.id) put(t => _notSent(t, e.detail.sid));
+    };
+    window.addEventListener("plursky-not-sent", on);
+    return () => window.removeEventListener("plursky-not-sent", on);
+  }, [friend.id]);
+  React.useEffect(() => {
     if (!isRealDM) return;
     var cancelled = false;
     heardRef.current = {};
@@ -10836,10 +10857,12 @@ function MessageDrawer({
     if (!trimmed) return;
     var stamped = (trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim();
     var optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1));
+    var sid = isRealDM ? _outId() : undefined;
     var optimistic = {
       from: "me",
       text: stamped,
       ts: optimisticTs,
+      sid,
       status: isRealDM || !navigator.onLine ? "queued" : "sent",
       after: _threadAfter(threadRef.current, heardRef.current),
       seen: _threadAfter(threadRef.current)
@@ -10852,7 +10875,7 @@ function MessageDrawer({
         error,
         queued,
         id
-      } = await sbDMSend(myPresId, friend, myName, stamped);
+      } = await sbDMSend(myPresId, friend, myName, stamped, sid);
       sendingRef.current.delete(optimisticTs);
       var sent = m => m.ts === optimisticTs && m.from === "me" && m.id == null;
       if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? {

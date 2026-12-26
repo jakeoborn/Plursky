@@ -244,6 +244,10 @@ async function turns(src) {
   srv.up = false; await ann.send(B, "e1"); srv.up = true; srv.rpc = async (f, a) => f === "dm_send" && a.p_body === "e2" ? { data: null, error: { code: "22023", message: "no" } } : rpc(f, a);
   const e2 = await ann.send(B, "e2"); srv.rpc = rpc; assert.deepEqual([!!e2.error, e2.queued, ann.c.toasts, (await got()).at(-1)], [true, false, undefined, "e1"], "one refused behind a waiting one says so in the chat");
 
+  // One that waited is turned down later: its chat is told which bubble it was.
+  const told = []; ann.c.window.plurskyNotSent = (...a) => told.push(a); srv.up = false; await ann.c.sbDMSend("p_ann", { ...B, id: "f_bo" }, "N", "e3", "bubble-e3"); srv.up = true;
+  srv.rpc = async (f, a) => f === "dm_send" ? { data: null, error: { code: "22023", message: "no" } } : rpc(f, a); await ann.c.sbOutboxDrain(); srv.rpc = rpc; assert.deepEqual([told, left(), ann.c.toasts.length], [[["f_bo", "bubble-e3"]], [], 1], "one turned down after waiting is marked in its chat"); ann.c.toasts = undefined;
+
   ann.disk.full = "o"; assert.deepEqual([asked(await ann.send(B, "f1")), (await got()).at(-1)], [[null, false], "f1"], "a full phone with signal still sends");
   srv.up = false; assert.deepEqual([await ann.send(B, "f2"), await ann.c.sbCrewSendMessage("crew", "p_ann", "N", "f3")].map(asked), [["no_room", false], ["no_room", false]], "with no signal either, it is not called waiting"); srv.up = true; ann.disk.full = false;
   await ann.c.sbOutboxDrain(); assert.equal((await got()).at(-1), "f1", "and one shown as not sent never goes out later");
@@ -296,6 +300,10 @@ function screen(src) {
   assert.equal(join([me("OMW", wait9)], [me("OMW", { id: "d3", ts: 1 })]).length, 2, "one already here is not it");
   assert.equal(join([me("OMW", { ...wait9, seen: plain(c._threadAfter([])) })], [me("OMW", { id: "d4", ts: 1 })]).length, 2, "on a new phone last week's is not it");
   assert.equal(join([me("x", { status: "failed" })], [me("x", { id: "d3" })]).length, 2);
+  const kept = new Map([["msg_f", JSON.stringify([me("a", { sid: "s1", status: "queued" }), me("b", { sid: "s2", status: "queued" })])]]), heard = [];
+  const n = vm.createContext({ window: { dispatchEvent: e => heard.push(e.detail) }, CustomEvent: class { constructor(_, o) { this.detail = o.detail; } }, localStorage: { getItem: k => kept.get(k) ?? null, setItem: (k, v) => kept.set(k, v) } });
+  vm.runInContext("const _SEED_MSGS = {};" + fn(src, "function loadThread(") + fn(src, "function saveThread(") + src.match(/^const _notSent = .*$/m)[0] + fn(src, "function plurskyNotSent("), n); n.plurskyNotSent("f", "s1");
+  assert.deepEqual([JSON.parse(kept.get("msg_f")).map(m => m.status), plain(heard)], [["failed", "queued"], [{ friendId: "f", sid: "s1" }]], "the bubble turned down says so after the chat is opened again, and only that one");
 }
 const MAP = readFileSync(new URL("../map.jsx", import.meta.url), "utf8"), all = async (src, map) => { await run(src); await identity(src); await between(src); await turns(src); screen(map); };
 await all(SRC, MAP); console.log("ok: direct messages stay between two people");
@@ -320,6 +328,7 @@ if (process.argv.includes("--self-test")) {
     "stored under a replaced secret": ["e.key ? { ...e, key: _dmKeyOf(e.key) } : e", "e"],
     "one that hangs holds up the rest": ["await Promise.race([_outLine(talk),", "await Promise.all([_outLine(talk),"],
     "room coming back changes the order": ["..._outKept.map(e => e.key ? { ...e, key: _dmKeyOf(e.key) } : e)]", "...(_outKept = _outKept.slice(-1))]"],
+    "turned down, and the chat not told": ["if (e.chat) window.plurskyNotSent?.(e.chat, e.id);", ""],
     "one line for everyone": ["_outTalk(x) === talk && ", ""],
     "goes on past one that waits": ["if (!await _outSend(e)) return;", "await _outSend(e);"],
     "a second line for the same friend": ["if (!_outLines.has(talk)) ", ""],
@@ -387,6 +396,8 @@ if (process.argv.includes("--self-test")) {
     "a stored number trusted": ["(!heard || n[0] in out)", "true"],
     "a fast clock shows it twice": ["if (after != null) return n[1] > after;", ""],
     "a waiting one shown twice after a wrong clock": [" || (seen != null && n[1] > seen && m.status === \"queued\")", ""],
+    "turned down, still says queued": ["  saveThread(friendId, _notSent(", "  (() => {})(_notSent("],
+    "every waiting one says not sent": ["m.sid === sid && m.id == null", "m.id == null"],
     "a reload clears the thread": ["return same || m;", "return same || { ...m, from: 0 };"],
   })) {
     assert.equal(MAP.split(a).length, 2, "mutant does not apply once: " + name);

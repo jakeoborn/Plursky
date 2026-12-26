@@ -2498,7 +2498,10 @@ async function _outSend(e) {
   sbOutboxRemove(e.id); // a refused one too, or it would hold up every message behind it
   if (!error) window.plurskyNoteNetQueued?.(false);
   if (asked) _outAsked.set(e.id, { error: error || null, queued: false, ...(data != null && { id: "d" + data }) });
-  else if (error) window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+  else if (error) {
+    window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+    if (e.chat) window.plurskyNotSent?.(e.chat, e.id); // it waited, so its chat still says so
+  }
   return !dead;
 }
 
@@ -2805,10 +2808,10 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
 const _DM_RETRY_MS = 5000;
 // Kept on the phone first, then sent in its turn. Nothing is lost if the app
 // closes on the way, and it stays its writer's, whoever signs in meanwhile.
-async function sbDMSend(myPid, friend, myName, body) {
+async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
   const text = (body || "").trim().slice(0, 500), talk = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
   if (!text) return { error: "empty", queued: false };
-  const e = { id: _outId(), ts: Date.now(), attempts: 0, pid: myPid, name: myName, body: text,
+  const e = { id, ts: Date.now(), attempts: 0, pid: myPid, name: myName, body: text, chat: friend.id,
     ...(to ? { type: "dm", key: _dmSecret(), to, presId: friend.presId } : { type: "crew_msg", code: talk }) };
   _outAsked.set(e.id, null);
   if (!sbOutboxAdd(e)) _outKept.push(e);

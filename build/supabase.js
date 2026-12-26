@@ -2910,7 +2910,10 @@ async function _outSend(e) {
     ...(data != null && {
       id: "d" + data
     })
-  });else if (error) window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+  });else if (error) {
+    window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+    if (e.chat) window.plurskyNotSent?.(e.chat, e.id);
+  }
   return !dead;
 }
 var _outboxInitialized = false;
@@ -3401,7 +3404,7 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
   };
 }
 var _DM_RETRY_MS = 5000;
-async function sbDMSend(myPid, friend, myName, body) {
+async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
   var text = (body || "").trim().slice(0, 500),
     talk = sbDMRoomCode(myPid, friend.presId),
     to = _dmTo(friend);
@@ -3410,12 +3413,13 @@ async function sbDMSend(myPid, friend, myName, body) {
     queued: false
   };
   var e = {
-    id: _outId(),
+    id,
     ts: Date.now(),
     attempts: 0,
     pid: myPid,
     name: myName,
     body: text,
+    chat: friend.id,
     ...(to ? {
       type: "dm",
       key: _dmSecret(),

@@ -103,6 +103,14 @@ function loadThread(friendId) {
 function saveThread(friendId, msgs) {
   try { localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs.slice(-300))); return true; } catch { return false; }
 }
+// A message that waited and was then turned down: its bubble says so, in the
+// stored thread and in one that is open.
+const _notSent = (thread, sid) => thread.map(m => m.sid === sid && m.id == null ? { ...m, status: "failed" } : m);
+function plurskyNotSent(friendId, sid) {
+  saveThread(friendId, _notSent(loadThread(friendId), sid));
+  window.dispatchEvent(new CustomEvent("plursky-not-sent", { detail: { friendId, sid } }));
+}
+window.plurskyNotSent = plurskyNotSent;
 // Server rows into the thread on screen. Nothing already there is dropped: a
 // message with an id is there once, and one sent from here that has no id yet
 // becomes its server copy, each copy used once. The same words from long before
@@ -7866,6 +7874,12 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
     return () => { openRef.current = false; if (replyTimer.current) clearTimeout(replyTimer.current); };
   }, [friend.id]);
 
+  React.useEffect(() => {
+    const on = (e) => { if (e.detail.friendId === friend.id) put(t => _notSent(t, e.detail.sid)); };
+    window.addEventListener("plursky-not-sent", on);
+    return () => window.removeEventListener("plursky-not-sent", on);
+  }, [friend.id]);
+
   // Server messages are added to the copy on this phone, which stays on screen
   // with no signal.
   React.useEffect(() => {
@@ -7898,13 +7912,14 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
       (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed)
         ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim(); // what the server keeps
     const optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1)); // last, and its own
-    const optimistic = { from: "me", text: stamped, ts: optimisticTs, status: isRealDM || !navigator.onLine ? "queued" : "sent", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
+    const sid = isRealDM ? _outId() : undefined;
+    const optimistic = { from: "me", text: stamped, ts: optimisticTs, sid, status: isRealDM || !navigator.onLine ? "queued" : "sent", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
     if (isRealDM) sendingRef.current.add(optimisticTs);
     put(t => [...t, optimistic]);
     setDraft("");
 
     if (isRealDM) {
-      const { error, queued, id } = await sbDMSend(myPresId, friend, myName, stamped);
+      const { error, queued, id } = await sbDMSend(myPresId, friend, myName, stamped, sid);
       sendingRef.current.delete(optimisticTs);
       const sent = (m) => m.ts === optimisticTs && m.from === "me" && m.id == null;
       if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? { ...m, id, status: "sent" } : m));
