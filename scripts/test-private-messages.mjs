@@ -253,6 +253,13 @@ async function turns(src) {
   await ann.c.sbOutboxDrain(); assert.equal((await got()).at(-1), "f1", "and one shown as not sent never goes out later");
   ann.disk.leaving = true; assert.deepEqual(asked(await ann.send(B, "f4")), ["no_room", false], "nor is one written as the page leaves, which nothing keeps"); ann.disk.leaving = false;
 
+  // A crew message goes at once, unless earlier ones to that crew still wait: then it goes after them.
+  const say = (t, c = "crew") => ann.c.sbCrewSendMessage(c, "p_ann", "N", t).then(plain), group = () => srv.old.filter(m => /^q\d$/.test(m.body)).map(m => m.body);
+  assert.deepEqual([asked(await say("q0")), group()], [[null, false], ["q0"]], "with nothing waiting it goes at once");
+  srv.up = false; assert.deepEqual(asked(await say("q1")), [null, true]); srv.up = true;
+  assert.deepEqual([asked(await say("q9", "crew2")), group()], [[null, false], ["q0", "q9"]], "another crew's message is not held up");
+  assert.deepEqual(asked(await say("q2")), [null, true]); await settle(); assert.deepEqual([group(), left()], [["q0", "q9", "q1", "q2"], []], "and the later one goes after the one that waits, by itself");
+
   ann.store.set("plursky_pid", "p_ann"); const N = { presId: "p_new" }; let free; const g = new Promise(r => { free = r; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "g1") await g; return from(t).insert(row); } }); const g1 = ann.send(N, "g1"), g2 = ann.send(N, "g2"); await settle();
   const nia = phone(src, srv, "p_new"); await nia.c.sbDMReady(); ann.c._dmSeen("p_new", nia.ping().dm); free(); await g1; await g2; srv.from = from;
   assert.deepEqual([srv.old.filter(m => /^g\d$/.test(m.body)).map(m => m.body), await got(key, { dm: nia.ping().dm })], [["g1"], ["g2"]], "one waiting its turn goes private once the friend is known");
@@ -339,6 +346,9 @@ if (process.argv.includes("--self-test")) {
     "lost and called waiting": [" || sbOutboxList().length < list.length) return false;", ") return false;"],
     "full phone called waiting": ["if (!_outKept.includes(e) || _outStore()) return", "return"],
     "not sent, then sent": ["  sbOutboxRemove(e.id);\n  return { error: \"no_room\"", "  return { error: \"no_room\""],
+    "a crew message goes ahead of one that waits": ["if (!_sb || sbOutboxList().some(e => _outTalk(e) === code)) {", "if (!_sb) {"],
+    "another crew's message waits too": ["sbOutboxList().some(e => _outTalk(e) === code)", "sbOutboxList().length"],
+    "the line is not started": ["if (_sb) _outLine(code);", ""],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
     "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  if (!_outKept", "  if (!_outKept"],
     "last older read misses one": ["if (again) continue;", ""],
