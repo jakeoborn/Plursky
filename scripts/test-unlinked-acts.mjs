@@ -7,7 +7,7 @@
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { serverReady } from "./lib/server-ready.mjs";
@@ -183,6 +183,32 @@ try {
     await page.evaluate(() => window._popNav()); await page.waitForTimeout(300);
     await page.getByText(/^lineup$/i).last().click().catch(() => {}); await shot("lineup");
     await page.getByText(/^map$/i).last().click().catch(() => {}); await page.waitForTimeout(1500); await shot("map");
+  }
+  // An act our records already hold from another edition keeps its lookups
+  // there: only "namesake" limits the hold to one festival.
+  {
+    const reg = JSON.parse(readFileSync(join(ROOT, "data/artists/registry.json"), "utf8")), recs = Array.isArray(reg) ? reg : Object.values(reg.artists || reg);
+    const known = new Map(); for (const r of recs) for (const b of r.billings || []) known.set(b, r.billings.length);
+    const flagged = await page.evaluate(() => Object.entries(window._DATA_SETS).flatMap(([f, d]) => (d.artists || []).filter(a => a.unlinked).map(a => ({ key: `${f}:${a.id}`, name: a.name, wide: a.unlinked !== "namesake" }))));
+    const wrong = flagged.filter(a => a.wide && known.get(a.key) > 1);
+    check(flagged.length > 40 && wrong.length === 0, `acts with other billings are held at one festival only (${wrong.map(a => a.name).join(", ")})`);
+  }
+  // Stages with no position are counted, never drawn in the map's corner.
+  {
+    const p2 = await ctx.newPage(); p2.on("pageerror", e => errors.push(e.message));
+    await p2.addInitScript(() => localStorage.setItem("active_festival_id", "decadence-arizona-2026"));
+    await p2.goto(`http://127.0.0.1:${PORT}/index.html?f=decadence-arizona-2026`, { waitUntil: "domcontentloaded" });
+    await p2.waitForFunction(() => window.FESTIVAL_CONFIG?.id === "decadence-arizona-2026" && typeof MemoriesMapLens === "function", null, { timeout: 60000 });
+    const r = await p2.evaluate(async () => {
+      const draw = async moments => { const el = document.body.appendChild(document.createElement("div")); ReactDOM.createRoot(el).render(React.createElement(MemoriesMapLens, { moments })); await new Promise(ok => setTimeout(ok, 300)); return { pins: el.querySelectorAll("circle").length, text: el.textContent }; };
+      const acts = ARTISTS.filter(a => a.stage), one = acts[0], two = acts.find(a => a.stage !== one.stage);
+      const m = [one, two].map((a, i) => ({ id: "m" + i, photoId: "p" + i, artistId: a.id }));
+      const none = await draw(m); STAGES.find(s => s.id === one.stage).x = 40; STAGES.find(s => s.id === one.stage).y = 60;
+      return { none, some: await draw(m) };
+    });
+    check(r.none.pins === 0 && /NO LOCATED MOMENTS/.test(r.none.text), `no pin is drawn for a stage without a position (${r.none.pins})`);
+    check(r.some.pins === 2 && /\+1 MOMENT NOT ON THE MAP/.test(r.some.text), `a placed stage draws its pin and the other is counted (${JSON.stringify(r.some)})`);
+    await p2.close();
   }
   await browser.close();
 } finally { server.kill(); }

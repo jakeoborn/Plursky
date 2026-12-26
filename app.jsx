@@ -978,7 +978,7 @@ function App() {
     return () => window.removeEventListener("plursky-spotify-connect", onConnect);
   }, []);
   const { perm: notifPerm, showLocal } = useNotifications();
-  const [state, setState] = React.useState(() => {
+  const [state, setStateRaw] = React.useState(() => {
     let saved;
     try {
       const raw = localStorage.getItem(_SAVED_KEY);
@@ -1063,20 +1063,11 @@ function App() {
       ? dlLineup.split(",").map(s => s.trim()).filter(id => ARTISTS.find(a => a.id === id))
       : [];
     const validFrom = (dlFrom || "").slice(0, 24).replace(/[^a-zA-Z0-9 _.-]/g, "") || null;
-    // Crew codes are short alphanumerics — sanitise hard so a malformed link
-    // can't poison the localStorage key that scopes our presence channel.
+    // Crew codes are short alphanumerics — sanitise hard. A link only asks: the
+    // CrewCard shows the invitation, and nothing about this person is shared
+    // with that crew until they press Join.
     const validCrew = (dlCrew || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || null;
-    if (validCrew) {
-      try { localStorage.setItem("plursky_group_code", validCrew); } catch {}
-      // Flag for CrewCard mount to auto-join the broadcast channel — otherwise
-      // a friend who opens the share link sets the code locally but never
-      // subscribes, so neither side sees the other in the crew.
-      try { localStorage.setItem("plursky_crew_autojoin", "1"); } catch {}
-      // Migrate any active presence to the crew-scoped channel. Safe no-op if
-      // the user hasn't joined presence yet — sbPresenceJoin will pick the
-      // crew channel automatically the next time it's called.
-      try { window.sbPresenceRefresh?.(); } catch {}
-    }
+    if (validCrew) try { localStorage.setItem("plursky_crew_invite_v1", validCrew); } catch {}
 
     // Clean the URL without reloading (so back button / sharing still works)
     if (dlArtist || dlTab || dlStage || dlDay || dlLineup || dlFrom || dlCrew) {
@@ -1124,7 +1115,7 @@ function App() {
     const bootTab = (validStage ? "lineup" : validTab) || (validCrew ? "me" : null);
     return {
       // Crew deep-link without an explicit tab routes to Me so CrewCard mounts
-      // and auto-joins (otherwise the friend never subscribes to broadcasts).
+      // and shows the invitation.
       tab:             bootTab || (deepLinked || enteredFromLanding ? "home" : "landing"),
       saved:           saved ?? [],
       spotifyConnected: spotifyTokenValid(),
@@ -1138,7 +1129,22 @@ function App() {
     };
   });
 
+  // Screens spread `state` from the render they were drawn in, and some write it
+  // back after a wait. The saved list they carry along may be older than a cloud
+  // merge, and is never what they meant to change: keep today's.
+  const pastSaved = React.useRef(new WeakSet()).current;
+  const setState = React.useCallback((next) => setStateRaw(cur => {
+    const out = typeof next === "function" ? next(cur) : next;
+    pastSaved.add(cur.saved);
+    return out.saved !== cur.saved && pastSaved.has(out.saved) ? { ...out, saved: cur.saved } : out;
+  }), []);
+
+  // Every screen's save and un-save passes through here, so the cloud merge
+  // knows when each one happened.
+  const savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
+    try { window.sbNoteSavedChange?.(savedBefore.current, state.saved); } catch {}
+    savedBefore.current = state.saved;
     try { localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved)); } catch {}
   }, [state.saved]);
 
@@ -1175,17 +1181,6 @@ function App() {
     } catch {}
     return () => { try { sub?.remove?.(); } catch {}; delete window.plurskyApplyUrlParams; };
   }, []);
-
-  React.useEffect(() => {
-    if (!state.saved.length) return;
-    const id = setTimeout(async () => {
-      try {
-        const user = await window.sbGetUser?.();
-        if (user) await window.sbPush?.(state.saved);
-      } catch {}
-    }, 3000);
-    return () => clearTimeout(id);
-  }, [state.saved.join(",")]);
 
   const _pushNav = React.useCallback((next) => {
     setState(prev => ({
@@ -1309,6 +1304,19 @@ function App() {
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
 
+  // Read this account's cloud row once per open, before anything is pushed, so a
+  // new phone or browser gets the backup instead of overwriting it.
+  React.useEffect(() => {
+    if (!window.sbUseCloudState) return;
+    window.sbUseCloudState(setState);
+    const merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
+    merge();
+    // Back online: merge, and send what was saved while offline.
+    const send = () => window.sbPushMoments?.()?.catch?.(() => {});
+    window.addEventListener("online", send);
+    return () => window.removeEventListener("online", send);
+  }, []);
+
   // Cloud-backup auto-push: when the user is signed in to Supabase, push their
   // saved lineup + notes 1s after the most recent change. Silent — the cloud
   // card already shows sync status. When NOT signed in, fire a one-time toast
@@ -1319,15 +1327,14 @@ function App() {
       if (cancelled) return;
       try {
         const user = window.sbGetUser ? await window.sbGetUser() : null;
+        if (cancelled) return; // the list changed while we waited; its own timer pushes it
         // The `!state.saved.length` early-return that used to sit here blocked
         // the PUSH as well as the nudge. Two things broke: a note-only or
         // moment-only user never synced at all, and un-saving your LAST artist
         // never propagated — the server kept the stale artist_ids forever. The
         // nudge toast still waits for a real save; the push no longer does.
         if (user && window.sbPush) {
-          let notes = {};
-          try { notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-          await window.sbPush(state.saved, notes);
+          await window.sbPush(state.saved);
         } else if (state.saved.length) {
           const seen = (() => { try { return localStorage.getItem("cloud_nudge_seen") === "1"; } catch { return false; } })();
           if (!seen && typeof window.plurskyToast === "function") {

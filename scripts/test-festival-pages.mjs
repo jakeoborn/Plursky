@@ -102,6 +102,14 @@ function checkPage(entry, html, { verified }) {
   const checkDate = CHECK_DATE.exec(text);
   if (checkDate) out.push(`prints a check date: "${checkDate[0]}"`);
 
+  // Each stage's sets run in the order of the night: a set before 08:00 comes
+  // after the evening's, dated the next day.
+  for (const [, list] of html.matchAll(/<ul class="sets">([\s\S]*?)<\/ul>/g)) {
+    const at = [...list.matchAll(/<time datetime="([^"]+)">/g)].map(m => m[1]);
+    const wrong = at.findIndex((t, i) => i && t < at[i - 1]);
+    if (wrong > 0) { out.push(`a stage lists ${at[wrong]} after ${at[wrong - 1]}`); break; }
+  }
+
   // f56: a billing line is an ACT (a B2B line holds 2 artists), so a count of
   // lines may not be printed as "artists", and its number is re-derived here.
   // "full" claims hold only when the data backs them on THIS page.

@@ -4,7 +4,7 @@
 //
 //   W1 the backup uploads the clip (one storage upload, same byte length).
 //   W2 the uploaded bytes carry no planted coordinate and no ISO6709 key.
-//   W3 the moments push (user_data upsert) carries the video moment, its tag
+//   W3 the moments push (user_data update) carries the video moment, its tag
 //      and amenity label, and none of parsedGps, gpsAccM, heading, headingRef.
 //   W4 NO request on the wire (any host, URL or body, fetch, XHR or beacon)
 //      carries a planted coordinate.
@@ -69,16 +69,17 @@ const WIRE_TAP = () => {
 async function newCtx(browser) {
   const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: 393, height: 852 } });
   await wireVendor(ctx);
-  // Supabase, stubbed: storage upload accepts, user_data read is empty, upsert accepts.
+  // Supabase, stubbed: storage upload accepts, user_data holds an empty row, updates land.
   await ctx.route(/supabase\.co/, r => {
     const u = r.request().url(), m = r.request().method();
     if (/\/storage\/v1\/object\//.test(u)) return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ Key: "moment-media/x" }) });
     if (/\/rest\/v1\/user_data/.test(u) && m === "GET") return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ artist_ids: [], notes: {}, meta: {} }) });
+    if (/\/rest\/v1\/user_data/.test(u)) return r.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify([{ user_id: "u1" }]) });
     return r.fulfill({ status: 201, contentType: "application/json", body: "[]" });
   });
   await ctx.addInitScript(fid => {
     localStorage.setItem("onboarded", "v1"); localStorage.setItem("active_festival_id", fid);
-    localStorage.setItem("active_festival_explicit", "1"); localStorage.setItem("cloud_nudge_seen", "1");
+    localStorage.setItem("active_festival_explicit", "1"); localStorage.setItem("cloud_nudge_seen", "1"); localStorage.setItem("plursky_cloud_user_v1", '"u-test"');
   }, FID);
   await ctx.addInitScript(WIRE_TAP);
   return ctx;
@@ -116,7 +117,7 @@ function judge(out, label) {
   const ups = out.wire.filter(w => /\/storage\/v1\/object\/moment-media\//.test(w.url) && w.method !== "GET");
   const upOk = ups.filter(w => /p_v_ok/.test(w.url));
   const upHeld = ups.filter(w => /p_v_held/.test(w.url));
-  const pushes = out.wire.filter(w => /\/rest\/v1\/user_data/.test(w.url) && w.method === "POST");
+  const pushes = out.wire.filter(w => /\/rest\/v1\/user_data/.test(w.url) && w.method === "PATCH");
   const pushBody = pushes.map(p => p.body).join("\n");
   return {
     W1: upOk.length === 1 && upOk[0].body.length >= CLIP.length,

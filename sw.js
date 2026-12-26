@@ -385,7 +385,7 @@ const LOCAL = [
 // Precached so the app boots with zero connectivity at the EDC venue.
 // Each is caught individually so a CDN hiccup doesn't abort SW install.
 const CDN = [
-  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js',
+  'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js',
   'https://unpkg.com/react@18.3.1/umd/react.production.min.js',
   'https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js',
   // The real map's library (map.jsx PACK_LIB, same pinned URLs). It used to
@@ -475,11 +475,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       caches.match(req).then(cached => {
         if (cached) return cached;
-        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => {
-          if (resp && resp.status === 200)
-            caches.open(TILE_CACHE).then(c => c.put(req, resp.clone()));
-          return resp;
-        }).catch(() => cached);
+        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => keep(e, TILE_CACHE, req, resp));
       })
     );
     return;
@@ -490,11 +486,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       caches.match(req).then(cached => {
         if (cached) return cached;
-        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => {
-          if (resp && resp.status === 200)
-            caches.open(CACHE).then(c => c.put(req, resp.clone()));
-          return resp;
-        });
+        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => keep(e, CACHE, req, resp));
       })
     );
     return;
@@ -525,7 +517,22 @@ self.addEventListener('fetch', e => {
 // no-deadline path below.
 const OWN_DEADLINE_MS = 3000;
 
+// Save a copy and hand the response on. The copy is taken now: once the page
+// starts reading the response it can no longer be copied.
+function keep(e, name, req, resp) {
+  if (resp && resp.status === 200) {
+    const copy = resp.clone();
+    e.waitUntil(caches.open(name).then(c => c.put(req, copy)).catch(() => {}));
+  }
+  return resp;
+}
+
 async function ownOrigin(e, req) {
+  // A file asked for by this version never changes: the saved copy is the file.
+  if (new URL(req.url).searchParams.get('v') === APP_VER) {
+    const same = await caches.match(req);
+    if (same) return same;
+  }
   let saved = null;
   const net = fetch(req, { cache: 'no-store' }).then(async resp => {
     if (!resp || resp.status !== 200) return resp;

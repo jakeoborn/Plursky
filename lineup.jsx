@@ -132,6 +132,7 @@ function NightWizard({ state, setState, onClose }) {
   });
 
   const [local, setLocal] = React.useState(() => new Set(state.saved));
+  const opened = React.useRef(state.saved).current;
   // Every read below acts on `local`, the in-progress selection, so the
   // weekend is resolved from `local` too, and so are clashes: a split whose
   // partner is deselected here previews as the whole set Save will leave. The ICS export already did; the
@@ -184,7 +185,8 @@ function NightWizard({ state, setState, onClose }) {
   const add  = id => setLocal(p => new Set([...p, id]));
 
   const handleSave = () => {
-    setState(st => ({ ...st, saved: Array.from(local) }));
+    // Only what was picked or dropped in here: the list may have grown since.
+    setState(st => ({ ...st, saved: [...new Set([...st.saved.filter(id => local.has(id) || !opened.includes(id)), ...[...local].filter(id => !opened.includes(id))])] }));
     onClose();
   };
 
@@ -1363,7 +1365,7 @@ function LineupScreen({ state, setState }) {
       conflicts={conflicts}
       onKeep={(keepId, dropId) => {
         noteClashLoser(dropId);
-        setState({ ...state, saved: state.saved.filter(id => id !== dropId) });
+        setState(s => ({ ...s, saved: s.saved.filter(id => id !== dropId) }));
       }}
       onKeepBoth={(pair) => ackPair(pair[0].id, pair[1].id)}
       onSplit={(pair) => setSplitPair(pair)}
@@ -1985,6 +1987,7 @@ function ScheduleReviewSheet({ saved, onClose }) {
   React.useEffect(() => { check(); }, [check]);
   const apply = () => {
     const next = applyScheduleReview(st.r, saved);
+    try { window.sbNoteSavedChange?.(saved, next); } catch {} // the page reloads before App can note it
     try { localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(next)); } catch {}
     window.location.reload();
   };
@@ -3674,12 +3677,7 @@ function ShareMenuItem({ icon, label, sub, onClick, disabled }) {
 
 function toggleSave(state, setState, id) {
   const has = state.saved.includes(id);
-  const prevSaved = state.saved;
   const next = has ? state.saved.filter(x => x !== id) : [...state.saved, id];
-  // Tombstone tracking for cloud sync conflict resolution — unsaves get a
-  // timestamp so deletion propagates instead of being undone by union merge
-  if (has) { try { window.sbMarkRemoved?.(id); } catch {} }
-  else     { try { window.sbClearRemoved?.(id); } catch {} }
   const a = ARTISTS.find(x => x.id === id);
   const hasConflict = !has && a && next.some(sid => {
     if (sid === id) return false;
@@ -3693,7 +3691,7 @@ function toggleSave(state, setState, id) {
     try { navigator.vibrate([has ? 15 : 30]); } catch {}
     try { window.plurskyHaptic?.(has ? "LIGHT" : "MEDIUM"); } catch {}
   }
-  setState(s => ({ ...s, saved: next }));
+  setState(s => ({ ...s, saved: has ? s.saved.filter(x => x !== id) : [...new Set([...s.saved, id])] }));
   try {
     const label = a?.name ? a.name.toUpperCase() : "SET";
     const liveNext = savedInLineup(next).length;
@@ -3706,13 +3704,10 @@ function toggleSave(state, setState, id) {
       : isMilestone ? `✦ ${liveNext} ${unit}S · ${label} · LINEUP GROWING`
       : hasConflict ? `SAVED · ${label} · ⚠ CLASH`
       : `SAVED · ${liveNext} ${unit}S`;
-    // 3s UNDO toast — restores the exact prior saved set and reverses the
-    // cloud-sync tombstone so an accidental tap (or long-press) is one tap to
-    // revert. Re-saving clears the removal tombstone; un-saving re-adds it.
+    // 3s UNDO toast: takes back this one change, and leaves anything that
+    // arrived meanwhile (a merge from another device) in place.
     const undo = () => {
-      if (has) { try { window.sbClearRemoved?.(id); } catch {} }
-      else     { try { window.sbMarkRemoved?.(id); } catch {} }
-      setState(s => ({ ...s, saved: prevSaved }));
+      setState(s => ({ ...s, saved: has ? [...new Set([...s.saved, id])] : s.saved.filter(x => x !== id) }));
       try { window.plurskyHaptic?.("LIGHT"); } catch {}
       window.plurskyToast?.(has ? `RE-SAVED · ${label}` : `REMOVED · ${label}`);
     };

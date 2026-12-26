@@ -321,7 +321,9 @@ function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
   const regions = _LANDING_REGIONS.filter(r => byRegion[r.id]);
   const months = [];
   const start = new Date(now);
-  for (let i = 0; i < 12; i++) {
+  // Two years ahead: a next edition can be dated more than twelve months out,
+  // and a festival with no month chip could not be found by month at all.
+  for (let i = 0; i < 24; i++) {
     const d = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + i, 1));
     const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
     const n = upcoming.filter(f => _festivalMonthKey(f) === key && (region === "all" || _festivalRegion(f) === region)).length;
