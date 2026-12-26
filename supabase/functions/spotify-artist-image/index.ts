@@ -95,10 +95,13 @@ Deno.serve(async (req) => {
     if (!res.ok) return json({ error: "upstream_" + res.status }, 502);
     const items: any[] = (await res.json())?.artists?.items || [];
     // Spotify ranks by relevance; the first exact-name artist with a photo.
-    const m = items.find(a => a && foldName(a.name) === key && Array.isArray(a.images) && a.images.length);
+    // `only` says no other artist in the answer has this name. The public
+    // artist pages need it: with a namesake about, the first one is a guess.
+    const same = items.filter(a => a && foldName(a.name) === key);
+    const m = same.find(a => Array.isArray(a.images) && a.images.length);
     const img = m ? [...m.images].sort((a, b) => (a.width || 0) - (b.width || 0)).find(i => (i.width || 0) >= 300) || m.images[0] : null;
     const body = m && img
-      ? { url: img.url, spotifyId: m.id, spotifyUrl: m.external_urls?.spotify || `https://open.spotify.com/artist/${m.id}` }
+      ? { url: img.url, spotifyId: m.id, spotifyUrl: m.external_urls?.spotify || `https://open.spotify.com/artist/${m.id}`, only: same.length === 1 }
       : { url: null };
     memo.set(key, { at: Date.now(), body });
     return json(body, 200, { "Cache-Control": "public, max-age=86400" });

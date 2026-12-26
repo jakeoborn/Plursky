@@ -33,11 +33,13 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
+import '../data/artist-key.js';
 import { pageEligible } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { lookback, chartFrame, clockOfNight, yearRange, careerMap } from './lib/career-lookback.mjs';
 import { sourceShort } from './historical/unofficial.mjs';
 
+const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = process.cwd();
 const CHECK = process.argv.includes('--check');
 const ORIGIN = 'https://plursky.com';
@@ -48,11 +50,17 @@ const TODAY = new Date().toISOString().slice(0, 10);
 const careers = JSON.parse(readFileSync(path.join(ROOT, 'data/artists/careers.json'), 'utf8'));
 const registry = JSON.parse(readFileSync(path.join(ROOT, 'data/artists/registry.json'), 'utf8'));
 const regByKey = new Map(registry.map(r => [r.key, r]));
-const { REG } = loadRegistry(ROOT);
+const { REG, DS } = loadRegistry(ROOT);
 const cfgOf = new Map(REG.map(e => [e.config.id, e]));
 const photoCtx = { window: {} };
 vm.runInNewContext(readFileSync(path.join(ROOT, 'data/artist-photos.js'), 'utf8'), photoCtx);
 const PHOTOS = photoCtx.window.PLURSKY_ARTIST_PHOTOS || {};
+// Each act's own Spotify artist id, as Wikidata records it. artist-face.js
+// shows a Spotify photo only when Spotify's answer is this artist, or the only
+// one by that name.
+const SPOTIFY_IDS = JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/spotify-ids.json'), 'utf8'));
+// Acts a festival lists as unlinked (chrome.jsx nameLookupHeld): never looked up by name.
+const HELD = new Set(Object.values(DS).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => artistKey(a.name))));
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));
 // A past edition's own page (/past/<id>/), once that generator has written it.
 const hasPastPage = id => existsSync(path.join(ROOT, 'past', id, 'index.html'));
@@ -228,7 +236,8 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const look = lookbackHtml(name, L);
 
   const photo = photoFor(key);
-  const tile = `<div class="tile" aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
+  const ask = !photo && r.kind === 'performer' && !HELD.has(key);
+  const tile = `<div class="tile"${ask ? ` data-face="${esc(name)}"${SPOTIFY_IDS[key] ? ` data-spotify="${esc(SPOTIFY_IDS[key].id)}"` : ''}` : ''} aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
   const pic = photo
     ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"><figcaption>${photo.source === 'official'
       ? (photo.photographer ? `Photo: ${esc(photo.author)}, via <a href="${esc(photo.sourceUrl)}" rel="noopener">${esc(photo.publisher)}</a>.` : `Source: <a href="${esc(photo.sourceUrl)}" rel="noopener">${esc(photo.publisher)}</a>.`)
@@ -410,6 +419,11 @@ function link(k) { return onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(n
 // page carry. It is page chrome, not page content, so the lastmod fingerprint
 // leaves it out: adding it must not restamp every page's <lastmod>.
 const APP_BANNER = appBannerMeta('web-artist') + '\n';
+// The Spotify photo lookup is page chrome too: it fills the letter tile after
+// the page opens, so wiring it up is not a content change either.
+const FACE_SCRIPT = '<script src="/artist-face.js" defer></script>\n';
+const withoutChrome = html => html.replace(APP_BANNER, '').replace(FACE_SCRIPT, '')
+  .replace(/(<div class="tile")(?: data-face="[^"]*")?(?: data-spotify="[^"]*")?/, '$1');
 function shell({ title, desc, url, ld, body }, lastmod) {
   return `<!doctype html>
 <html lang="en">
@@ -434,7 +448,7 @@ ${ld.map(x => `<script type="application/ld+json">\n${JSON.stringify(x, null, 2)
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="${appStoreHref('web-artist')}">Get the app</a></nav></div></header>
 ${body.replace('<footer><p>', `<footer>${lastmod ? `<p class="note">Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p>`)}
-<script src="/analytics.js" defer></script>
+${body.includes('data-face="') ? FACE_SCRIPT : ''}<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
@@ -495,6 +509,9 @@ nav.crumbs a { color:var(--text-3); }
 .tile { width:120px; height:120px; flex:none; border-radius:8px; background:var(--paper-2); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-size:52px; font-weight:600; color:var(--text-2); }
 figure.pic { margin:0; width:160px; flex:none; }
 figure.pic img { display:block; width:160px; height:160px; object-fit:cover; border-radius:8px; background:var(--paper-2); }
+figure.pic.sp img { height:auto; object-fit:initial; border-radius:4px; }
+figure.sp a { display:inline-block; padding:4px 0; color:var(--ink); }
+figure.sp svg { display:block; fill:currentColor; }
 figure.pic figcaption { color:var(--text-3); font-size:11px; line-height:1.4; margin-top:6px; overflow-wrap:anywhere; }
 h1 { font-size:clamp(30px,6vw,52px); font-weight:600; line-height:1.05; letter-spacing:-.02em; margin:0 0 12px; overflow-wrap:anywhere; }
 .intro { font-size:18px; margin:0 0 8px; max-width:40ch; }
@@ -603,7 +620,7 @@ const nextLedger = {};
 const files = new Map();
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emitPage = (rel, model, k) => {
-  const h = hash(shell(model, null).replace(APP_BANNER, ''));
+  const h = hash(withoutChrome(shell(model, null)));
   const prev = ledger[k];
   const lastmod = prev && prev.h === h ? prev.d : TODAY;
   nextLedger[k] = { h, d: lastmod };

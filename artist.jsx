@@ -1200,13 +1200,13 @@ function ArtistScreen({ state, setState }) {
     // The hero machine must not wait in loading: no token means no lookup
     // could be made (none); a failed request below is offline.
     if (!token) { if (!heroCacheRec) heroPhotoMachine.noLookup(); return; }
-    fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(lookupName)}&type=artist&limit=10`, {
+    fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
       headers: { Authorization: "Bearer " + token }, signal: ctrl.signal,
     }).then(r => r.ok ? r.json() : null).then(async d => {
       const items = d?.artists?.items || [];
       // Exact name only (chrome.jsx): a near name is another act's face.
       const match = (typeof _spotifyExactArtist === "function"
-        ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, activeName)
+        ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName))
         : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
       if (!match) { if (!heroCacheRec) heroPhotoMachine.report(null); return; }
       // Photo

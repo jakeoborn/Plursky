@@ -1,0 +1,112 @@
+#!/usr/bin/env node
+// Spotify photos on the public artist pages (artist-face.js), and the name a
+// billing's photo is looked up by (photoLookupName, chrome.jsx).
+//   1. The page shows Spotify's photo only when Spotify's answer is the artist
+//      Wikidata names, or the only artist by that name. Any other answer, an
+//      error, or an address off Spotify's image server keeps the letter tile.
+//   2. The photo is whole (never cropped), nothing covers it, and Spotify's
+//      logo under it links to that artist. Nothing is saved in the browser.
+//   3. A page with our own licensed photo never asks Spotify.
+//   4. A set note never hides a photo; a note that tells namesakes apart stays.
+// --shots <dir> saves the page with a photo, phone and desktop.
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+import { createServer } from 'node:net';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import vm from 'node:vm';
+import { serverReady } from './lib/server-ready.mjs';
+import '../data/artist-key.js';
+
+let checks = 0; const bad = [];
+const check = (ok, msg) => { checks++; if (!ok) bad.push(msg); };
+
+// ── 4. The lookup name ─────────────────────────────────────────────────────
+{
+  const src = /function photoLookupName\(name\) \{[\s\S]*?\n\}/.exec(readFileSync('chrome.jsx', 'utf8'))[0];
+  const ctx = { window: { PlurskyArtistKey: globalThis.PlurskyArtistKey } };
+  const look = vm.runInNewContext(`${src}; photoLookupName`, ctx);
+  for (const [billed, want] of [
+    ['Wooli (Sunset Set)', 'Wooli'], ['VTSS (In The Round)', 'VTSS'], ['Excision (Detox)', 'Excision'],
+    ['Above & Beyond (Anjunabeats Classics)', 'Above & Beyond'], ['Fcukers (DJs)', 'Fcukers'],
+    ['Boys Noize Live', 'Boys Noize'], ['Goldie live', 'Goldie'], ['Tycho DJ Set', 'Tycho'],
+    ['Paul van Dyk pres Essence Of Acid', 'Paul van Dyk'], ['Ghostface Killah presents Supreme Clientele', 'Ghostface Killah'],
+    ['Live', 'Live'], ['Marian (BR)', 'Marian (BR)'], ['Port Zero presents: INFEKT', 'Port Zero presents: INFEKT'],
+    ['MARLO [TECH ENERGY]', 'MARLO [TECH ENERGY]'], ['Hades x Persephone', 'Hades x Persephone'], ['Fisher', 'Fisher'], ['', ''],
+  ]) check(look(billed) === want, `"${billed}" is looked up as "${look(billed)}", not "${want}"`);
+}
+
+const port = await new Promise((res, rej) => { const s = createServer(); s.once('error', rej); s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => res(p)); }); });
+const server = spawn('python3', ['-m', 'http.server', String(port), '--bind', '127.0.0.1'], { stdio: 'ignore' });
+let browser;
+try {
+  const page0 = k => readFileSync(`artists/${k}/index.html`, 'utf8');
+  const dirs = readdirSync('artists', { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name);
+  const faceK = dirs.find(k => /class="tile" data-face=/.test(page0(k)));
+  const ownK = dirs.find(k => /<figure class="pic">/.test(page0(k)));
+  check(faceK && page0(faceK).includes('<script src="/artist-face.js" defer>'), 'no page asks for a Spotify photo');
+  check(ownK && !/data-face|artist-face\.js/.test(page0(ownK)), `/artists/${ownK}/ has its own photo and still asks Spotify`);
+  await serverReady(`http://127.0.0.1:${port}/artists/${faceK}/`);
+  const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium', '/opt/pw-browsers/chromium'].find(existsSync);
+  browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+
+  const A = 'A'.repeat(22), B = 'B'.repeat(22), IMG = 'https://i.scdn.co/image/abc123';
+  // A 300 x 200 picture: a crop to a square would show in its shape.
+  const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200"><rect width="300" height="200" fill="#c84"/></svg>';
+  const open = async (known, answer, { width = 390, tests = true } = {}) => {
+    const ctx = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
+    if (tests) await ctx.addInitScript(() => { window.__plurskyFaceInTests = true; });
+    let asked = 0;
+    await ctx.route(u => u.hostname !== '127.0.0.1', r => {
+      const u = r.request().url();
+      if (/spotify-artist-image/.test(u)) { asked++; return r.fulfill({ ...(answer.status ? answer : { status: 200, body: JSON.stringify(answer) }), contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' } }); }
+      if (u.startsWith('https://i.scdn.co/')) return r.fulfill({ status: 200, contentType: 'image/svg+xml', body: svg });
+      return r.abort();
+    });
+    await ctx.route(`**/artists/${faceK}/`, r => r.fulfill({ contentType: 'text/html',
+      body: page0(faceK).replace(/(<div class="tile" data-face="[^"]*")(?: data-spotify="[^"]*")?/, known ? `$1 data-spotify="${known}"` : '$1') }));
+    const page = await ctx.newPage();
+    await page.goto(`http://127.0.0.1:${port}/artists/${faceK}/`, { waitUntil: 'load' });
+    await page.waitForTimeout(250);
+    const got = await page.evaluate(() => {
+      const f = document.querySelector('figure.sp'), i = f?.querySelector('img'), l = f?.querySelector('a');
+      const r = i?.getBoundingClientRect(), s = l?.querySelector('svg').getBoundingClientRect();
+      return { tile: !!document.querySelector('.tile'), photo: !!f, src: i?.src, ratio: r ? r.width / r.height : 0,
+        top: r ? document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2) === i : false,
+        href: l?.href, logo: s?.width || 0, below: s && r ? s.top >= r.bottom : false,
+        saved: localStorage.length + sessionStorage.length, pan: document.documentElement.scrollWidth - innerWidth };
+    });
+    return { ...got, asked, page, ctx };
+  };
+  const hit = { url: IMG, spotifyId: A };
+  for (const [what, known, answer, photo] of [
+    ['the artist Wikidata names', A, hit, true],
+    ['the only artist by that name', null, { ...hit, only: true }, true],
+    ['another artist by that name', B, hit, false],
+    ['another artist, though Spotify lists only one', B, { ...hit, only: true }, false],
+    ['a first match that nobody confirms', null, hit, false],
+    ['one of several by that name', null, { ...hit, only: false }, false],
+    ['no photo', A, { url: null }, false],
+    ['a picture from another server', A, { ...hit, url: 'https://example.com/image/abc123' }, false],
+    ['an error', A, { status: 503, body: '{}' }, false],
+  ]) {
+    const r = await open(known, answer);
+    check(r.asked === 1, `[${what}] asked the photo function ${r.asked} times`);
+    check(r.photo === photo && r.tile === !photo, `[${what}] should ${photo ? 'show the photo' : 'keep the letter'}`);
+    check(r.saved === 0, `[${what}] saved something in the browser`);
+    if (photo) {
+      check(Math.abs(r.ratio - 1.5) < 0.03, `[${what}] the photo is cropped or stretched (shape ${r.ratio.toFixed(2)}, not 1.50)`);
+      check(r.top && r.below, `[${what}] something covers the photo, or the logo is not under it`);
+      check(r.href === `https://open.spotify.com/artist/${A}` && r.logo >= 70, `[${what}] the Spotify logo is missing, small or links elsewhere (${r.href}, ${r.logo}px)`);
+      check(r.pan <= 0, `[${what}] the page scrolls sideways`);
+    }
+    await r.ctx.close();
+  }
+  const quiet = await open(A, hit, { tests: false });
+  check(quiet.asked === 0 && quiet.tile, 'an automated browser asked for a photo');
+  await quiet.ctx.close();
+  const at = process.argv.indexOf('--shots');
+  if (at > 0) for (const width of [390, 1280]) { const r = await open(A, hit, { width }); await r.page.screenshot({ path: `${process.argv[at + 1]}/face-${width}.png` }); await r.ctx.close(); }
+} finally { await browser?.close(); server.kill(); }
+
+if (bad.length) { for (const b of bad) console.log(`  ✗  ${b}`); console.log(`artist face: ${bad.length} of ${checks} checks failed`); process.exit(1); }
+console.log(`  ✓ artist face: ${checks} checks`);

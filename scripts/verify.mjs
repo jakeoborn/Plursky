@@ -3941,6 +3941,21 @@ for (const [label, file] of [
   }
 }
 
+// ── Spotify photos on the public artist pages (artist-face.js): a photo only
+// for a confirmed artist, whole, with Spotify's logo and link; and the name a
+// billing's photo is looked up by.
+{
+  console.log("▸ Artist page faces — the right artist's Spotify photo or the letter");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-artist-face.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`artist page faces failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist photo machine (machine.jsx): the swatch hook and the artist hero
 // share one table. Exhaustive (every state × event pair handled or a written-
 // down no-op), every rule stepped, a write during a lookup comes up with no

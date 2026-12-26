@@ -513,8 +513,17 @@ function _artistImageShowable(rec, now = Date.now()) {
   }
   return false;
 }
+function photoLookupName(name) {
+  var raw = String(name || "").trim();
+  var K = window.PlurskyArtistKey;
+  var s = K ? K.splitSetTag(raw).name : raw;
+  s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "").replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "").replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
+  return s || raw;
+}
 function getPermanentArtistImage(name) {
-  var rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
+  var K = window.PlurskyArtistKey,
+    all = window.PLURSKY_ARTIST_PHOTOS;
+  var rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(photoLookupName(name))];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
   if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   return rec;
@@ -767,8 +776,9 @@ function _spotifyExactArtist(items, name) {
   var k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
-function _fetchProxyPhoto(name) {
-  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
+function _fetchProxyPhoto(billed) {
+  var name = photoLookupName(billed);
+  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) {
       _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60);
@@ -781,7 +791,7 @@ function _fetchProxyPhoto(name) {
     return r.ok ? r.json() : null;
   }).then(d => {
     if (!d || !d.url) return null;
-    putArtistImage(name, d.url, "spotify", {
+    putArtistImage(billed, d.url, "spotify", {
       spotifyId: d.spotifyId
     });
     return {
@@ -811,12 +821,13 @@ function _drainPhotoQueue() {
     _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
     return;
   }
-  fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(name)}&type=artist&limit=10`, {
+  var look = photoLookupName(name);
+  fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`, {
     headers: {
       Authorization: "Bearer " + localStorage.getItem("spotify_token")
     }
   }).then(r => r.ok ? r.json() : null).then(d => {
-    var match = _spotifyExactArtist(d?.artists?.items, name);
+    var match = _spotifyExactArtist(d?.artists?.items, look);
     var img = match?.images?.[0]?.url || null;
     if (img) putArtistImage(name, img, "spotify", {
       spotifyId: match.id
@@ -5595,6 +5606,7 @@ Object.assign(window, {
   Pill,
   ArtistSwatch,
   Wordmark,
+  photoLookupName,
   useArtistPhoto,
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
