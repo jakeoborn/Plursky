@@ -422,7 +422,10 @@ function photoLookupName(name) {
 // promote an arbitrary URL to permanent artwork.
 function getPermanentArtistImage(name) {
   const K = window.PlurskyArtistKey, all = window.PLURSKY_ARTIST_PHOTOS;
-  const rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(photoLookupName(name))];
+  // A "(... Classics)" billing keeps its own key: the reviewed photo is for the act's
+  // main billing (test-artist-photo-ledger), so that set asks Spotify instead.
+  const plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  const rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.sourceUrl) return null;

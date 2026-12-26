@@ -523,7 +523,8 @@ function photoLookupName(name) {
 function getPermanentArtistImage(name) {
   var K = window.PlurskyArtistKey,
     all = window.PLURSKY_ARTIST_PHOTOS;
-  var rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(photoLookupName(name))];
+  var plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  var rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
   if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol))) return {
