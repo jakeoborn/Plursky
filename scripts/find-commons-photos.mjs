@@ -89,6 +89,8 @@ export const NOT_ACT_DESC = /\b(fictional|character|album|song|single|ep by|film
 // say (data/artist-photos/hold.json).
 const HOLD_FILE = join(ROOT, 'data/artist-photos/hold.json');
 export const loadHold = () => { try { return new Set(JSON.parse(readFileSync(HOLD_FILE, 'utf8')).wikidata || []); } catch { return new Set(); } };
+// Billings whose name belongs to a better-known act: no face is picked for them.
+export const loadHoldKeys = () => { try { return new Set(JSON.parse(readFileSync(HOLD_FILE, 'utf8')).keys || []); } catch { return new Set(); } };
 const HUMAN = 'Q5';
 
 // Commons LicenseShortName → ledger license id. Anything else is skipped.
@@ -530,6 +532,8 @@ async function main() {
   let artists = all.slice(from, to).filter(a => !have.has(a.key));
   // A billing that names several acts never gets one face.
   artists = artists.filter(a => !/\sb[23]b\s|\s[x×]\s|\spresents\s|\svs\.?\s/i.test(a.name));
+  const heldKeys = loadHoldKeys();
+  artists = artists.filter(a => !heldKeys.has(a.key));
   if (args.gap) GAP = args.gap;
   const skips = {}, added = [], hold = loadHold();
   const skip = (a, reason, extra = {}) => { (skips[reason] ||= []).push({ artist: a.name, ...extra }); };
