@@ -14,6 +14,14 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// A face against the edge of the photo cannot be brought into the avatar, however the
+// app crops: better the plain crop than one aimed at the edge.
+export function centred(u, W, H) {
+  const side = Math.min(1, Math.max(0.5, Math.max(u[2] * W, u[3] * H) * 2.4));
+  const X = Math.min(W - side, Math.max(0, (u[0] + u[2] / 2) * W - side / 2)), Y = Math.min(H - side, Math.max(0, (u[1] + u[3] / 2) * H - side * 0.46));
+  return [((u[0] + u[2] / 2) * W - X) / side, ((u[1] + u[3] / 2) * H - Y) / side].every(v => v > 0.1 && v < 0.9);
+}
+
 // One face, or as many of the group as fit one round avatar. "The group" is every face at least
 // 0.6 the size of the largest; of the crops that hold the most of them, the one nearest
 // the middle of the group wins, so a band is never cropped to one member at its edge.
@@ -63,7 +71,8 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     let n = 0, moved = 0;
     for (const r of ledger) {
       if (!found.has(r.asset)) throw new Error('unreadable photo: ' + r.asset);
-      const face = found.get(r.asset);
+      let face = found.get(r.asset);
+      if (face && !centred(face, Math.max(face[4], 1), Math.max(1 / face[4], 1))) face = null;
       if (JSON.stringify(face ?? undefined) !== JSON.stringify(r.face)) moved++;
       if (face) { r.face = face; n++; } else delete r.face;
     }
