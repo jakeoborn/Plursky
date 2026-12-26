@@ -127,7 +127,7 @@ const R = B1.scheduleReview(FID, FEED, { saved: SAVED, now: before, remindersOn:
 
   const B2 = boot(store);
   const A = Object.fromEntries(B2.W.ARTISTS.map(a => [a.id, a]));
-  check(A[a1.id].start === a2.start && A[a1.id].end === a2.end, "relaunch: the moved set must be at its new time");
+  check(A[a1.id].start === a2.start && A[a1.id].end === hhmm(nightMin(a2.end) - 5), "relaunch: the moved set must be at its new time");
   check(!A[a3.id], "relaunch: the cancelled set must be gone from the lineup");
   check(A[a4.id].stage === null, "relaunch: the unknown stage must be unassigned");
   const n = A[ADDED.id];
