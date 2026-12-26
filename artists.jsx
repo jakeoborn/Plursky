@@ -52,6 +52,22 @@ function _artToday() {
 function _artDay(ymd, weekday) {
   try { return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", ...(weekday ? { weekday: "short" } : {}) }); } catch { return ymd; }
 }
+// The festival's own dates ("Jan 21–25") when it has not said which day this
+// act plays: the lineup is one bucket labelled "TBA" (its date is only the
+// opening day, a placeholder), or the act has no day. Null for any other act.
+// The artist web pages follow the same rule (tbaDates, gen-artist-pages).
+function _artDatesOnly(festId, ymd) {
+  const cfg = typeof _DATA_SETS !== "undefined" ? _DATA_SETS[festId]?.config : null;
+  const days = Object.values(cfg?.dayDates || {});
+  if (!cfg?.dates || (ymd && !(days.length === 1 && days[0]?.short === "TBA"))) return null;
+  return cfg.dates.replace(/, \d{4}$/, "");
+}
+// A billing's day as its row prints it; also is Weekend 2's date.
+function _artWhen(festId, ymd, also) {
+  const dates = _artDatesOnly(festId, ymd);
+  if (dates) return `${dates} (day TBA)`;
+  return ymd ? _artDay(ymd, true) + (also ? ` and ${_artDay(also, true)}` : "") : "Date to be announced";
+}
 // Section letter: A–Z by the folded display name, everything else under #.
 function _artLetter(a) { const c = _artFold(a.n)[0] || "#"; return /[a-z]/.test(c) ? c.toUpperCase() : "#"; }
 
@@ -63,7 +79,7 @@ function _artMeta(a, fests, today) {
   const brands = new Set(a.b.map(b => fests[b[0]].brand));
   const parts = [`${brands.size} festival${brands.size === 1 ? "" : "s"}`];
   const next = a.b.find(b => _artUpcoming(b, today));
-  if (next) parts.push(`next: ${_artFestShort(fests[next[0]].name)}, ${_artDay(_artUpcoming(next, today))}`);
+  if (next) parts.push(`next: ${_artFestShort(fests[next[0]].name)}, ${_artDatesOnly(fests[next[0]].id, next[1]) || _artDay(_artUpcoming(next, today))}`);
   else {
     const last = [...a.b].reverse().find(b => b[1]);
     if (last) parts.push(`last: ${_artFestShort(fests[last[0]].name)} ${last[1].slice(0, 4)}`);
@@ -306,7 +322,7 @@ function _ArtistBillingsSheet({ a, fests, today, onClose, onOpenBilling }) {
             {a.b.filter(b => ((b[1] || "").slice(0, 4) || String(fests[b[0]].year || "")) === y).slice().reverse().map((b, i) => {
               const f = fests[b[0]];
               const can = (b[7] && f.id === activeId) || !b[7];
-              const when = [b[1] ? _artDay(b[1], true) + (b[8] ? ` and ${_artDay(b[8], true)}` : "") : "Date to be announced", b[3] && typeof fmt12 === "function" ? fmt12(b[3]) : b[3]].filter(Boolean).join(" · ");
+              const when = [_artWhen(f.id, b[1], b[8]), b[3] && typeof fmt12 === "function" ? fmt12(b[3]) : b[3]].filter(Boolean).join(" · ");
               const where = [b[2], b[4]].filter(Boolean).join(" · ");
               const body = (
                 <span style={{ flex: 1, minWidth: 0 }}>
@@ -560,7 +576,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
   const row = (x, i) => {
     const f = fests[x[1]], live = x[13];
     const can = (live && f.id === festivalId && live !== artistId) || !live;
-    const when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
+    const when = _artWhen(f.id, x[2], x[14]);
     const line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
     const with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     const body = (

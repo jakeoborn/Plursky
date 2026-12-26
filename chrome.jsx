@@ -658,7 +658,8 @@ function nameLookupHeld(name) {
     for (const [id, d] of Object.entries(sets)) for (const a of d.artists || []) {
       const billed = _spotifyNameKey(a.name);
       if (!a.unlinked) linked.add(billed);
-      else { if (id === fest) here.add(billed); if (a.unlinked !== "namesake") only.add(billed); }
+      // The act sheet's B2B tabs look up each half, so an unlinked pair holds both.
+      else for (const n of new Set([a.name, ..._b2bParts(a.name)].map(_spotifyNameKey))) { if (id === fest) here.add(n); if (a.unlinked !== "namesake") only.add(n); }
     }
     _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
   }
