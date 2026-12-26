@@ -79,6 +79,7 @@ const LOCAL = [
   `./data/festivals/creamfields-2027.js?v=${APP_VER}`,
   `./data/festivals/lollapalooza-india-2027.js?v=${APP_VER}`,
   `./data/festivals/primavera-sound-2027.js?v=${APP_VER}`,
+  `./data/festivals/tomorrowland-brasil-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).
