@@ -472,7 +472,7 @@ function LineupOverview({ sets, savedSet, liveNight, stageFilter, onStage }) {
         })}
         <span />
         <div aria-hidden="true" style={{ position: "relative", height: 16 }}>
-          {ticks.map(m => <span key={m} className="duo-data-s duo-ink3" style={{ position: "absolute", left: pct(m), top: 4, transform: m === t0 ? "none" : m === t1 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 11, lineHeight: "12px", whiteSpace: "nowrap" }}>{tick(m)}</span>)}
+          {ticks.map(m => <span key={m} data-fixed-type className="duo-data-s duo-ink3" style={{ position: "absolute", left: pct(m), top: 4, transform: m === t0 ? "none" : m === t1 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 11, lineHeight: "12px", whiteSpace: "nowrap" }}>{tick(m)}</span>)}
         </div>
       </div>
     </div>
@@ -2337,7 +2337,7 @@ function fitGridBlocks(root) {
     let byLeft = cols.get(b.parentElement); if (!byLeft) cols.set(b.parentElement, byLeft = new Map());
     if (!byLeft.has(b.dataset.left)) byLeft.set(b.dataset.left, []); byLeft.get(b.dataset.left).push(b);
     if (time) time.style.display = "";
-    if (!name.dataset.base) name.dataset.base = String(parseFloat(getComputedStyle(name).fontSize));
+    if (!name.dataset.base) name.dataset.base = String(_givenPx(name));
     const base = parseFloat(name.dataset.base);
     name.style.fontSize = base + "px";
     const over = () => b.scrollHeight > b.clientHeight + 1;
