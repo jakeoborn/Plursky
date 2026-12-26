@@ -2430,15 +2430,19 @@ function sbOutboxBumpAttempts(id) {
 
 // Raw insert that does NOT re-queue on failure. Used by the drainer to
 // avoid an infinite re-queue loop.
+// What the server keeps of a message: 500 long, never half an emoji, which it
+// cannot read.
+function _msgText(t) { return (t || "").trim().slice(0, 500).replace(/[\ud800-\udbff]$/, "").trim(); }
+
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return { error: "no_supabase" };
   try {
     const { error } = await _sb.from("crew_messages").insert({
       crew_code: code, sender_pid: pid, sender_name: name || "Friend", body,
     });
-    // A database rule said no (bad value, no permission). Sending it again
-    // cannot help, unlike a lost connection, which has no such code.
-    return { error: error?.message || null, refused: /^(22|23|42)/.test(error?.code || "") };
+    // The server said no (bad value, no permission, a request it cannot read).
+    // Sending it again cannot help, unlike a lost connection, with no such code.
+    return { error: error?.message || null, refused: /^(22|23|42|PGRST1)/.test(error?.code || "") };
   } catch (e) {
     return { error: e?.message || "network" };
   }
@@ -2519,7 +2523,7 @@ function sbOutboxInit() {
 
 async function sbCrewSendMessage(code, pid, name, body) {
   if (!code) return { error: "no_code", queued: false };
-  const trimmed = (body || "").trim().slice(0, 500);
+  const trimmed = _msgText(body);
   if (!trimmed) return { error: "empty", queued: false };
   // Earlier ones to this crew that wait go first. While they cannot, or with no
   // Supabase yet, this one waits behind them.
@@ -2725,7 +2729,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
     const dead = error?.code === "28000";
     if (dead) setTimeout(() => _dmRefused(secret), 0); // after the caller has marked its message: nothing is stored once the page restarts
     const missing = /^(PGRST202|42883)$/.test(error?.code || "");
-    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42)/.test(error?.code || "") };
+    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "") };
   } catch (e) { return { error: e?.message || "network" }; }
 }
 // The older room, named after both crew ids.
@@ -2813,7 +2817,7 @@ const _DM_RETRY_MS = 5000;
 // Kept on the phone first, then sent in its turn. Nothing is lost if the app
 // closes on the way, and it stays its writer's, whoever signs in meanwhile.
 async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
-  const text = (body || "").trim().slice(0, 500), talk = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
+  const text = _msgText(body), talk = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
   if (!text) return { error: "empty", queued: false };
   const e = { id, ts: Date.now(), attempts: 0, pid: myPid, name: myName, body: text, chat: friend.id,
     ...(to ? { type: "dm", key: _dmSecret(), to, presId: friend.presId } : { type: "crew_msg", code: talk }) };

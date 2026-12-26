@@ -261,6 +261,8 @@ async function turns(src) {
 assert.deepEqual([asked(await say("q2")), group(), left()], [[null, false], ["q0", "q9", "q1", "q2"], []], "the one that waits goes first, then this one, and it is called sent");
   srv.up = false; await say("q3"); assert.deepEqual([asked(await say("q4")), left()], [[null, true], ["q3", "q4"]], "while they cannot go it waits behind them");
   srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q5" ? { error: { code: "23514", message: "no" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("q5")), left()], [["no", false], []], "one turned down is said so, not called waiting"); srv.from = from;
+  assert.equal(ann.c._msgText(" " + "a".repeat(499) + "\u{1F60A}"), "a".repeat(499), "cut to length, an emoji is kept whole or left out"); assert.equal(ann.c._msgText("hi \u{1F60A}"), "hi \u{1F60A}");
+  srv.up = false; await say("q8"); srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q8" ? { error: { code: "PGRST102", message: "Empty or invalid json" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("later")), left()], [[null, false], []], "one the server cannot read does not hold up the rest"); srv.from = from;
   const slow = phone(src.replace("_OUT_PATIENCE_MS = 8000", "_OUT_PATIENCE_MS = 20"), srv, "p_slow"), tell = (t) => slow.c.sbCrewSendMessage("crew", "p_slow", "N", t).then(plain); srv.up = false; await tell("q6"); srv.up = true;
   let free3; const gate3 = new Promise(f => { free3 = f; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "q6") await gate3; return from(t).insert(row); } });
   assert.deepEqual(asked(await Promise.race([tell("q7"), settle().then(() => settle()).then(() => ({ error: "held", queued: false }))])), [null, true], "behind one that hangs it waits, and the screen is told"); free3(); await settle(); srv.from = from; assert.deepEqual([group().slice(-2), slow.c.sbOutboxList().length], [["q6", "q7"], 0], "and it still goes, once");
@@ -353,6 +355,8 @@ if (process.argv.includes("--self-test")) {
     "not sent, then sent": ["  sbOutboxRemove(e.id);\n  return { error: \"no_room\"", "  return { error: \"no_room\""],
     "a crew message goes ahead of one that waits": ["const behind = () => sbOutboxList().some(e => _outTalk(e) === code);", "const behind = () => false;"],
     "another crew's message waits too": ["sbOutboxList().some(e => _outTalk(e) === code)", "sbOutboxList().length"],
+    "half an emoji": ['.replace(/[\\ud800-\\udbff]$/, "")', ""],
+    "an unreadable one is tried for ever": ["/^(22|23|42|PGRST1)/", "/^(22|23|42)/"],
     "the ones that wait are not tried first": ["if (_sb && behind()) await", "if (false) await"],
     "held by one that hangs": ["await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);", "await _outLine(code);"],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
@@ -362,7 +366,7 @@ if (process.argv.includes("--self-test")) {
     "failed read taken as empty": ["if (!rows) { timerOlder", "if (!rows) { onRows([], \"\"); timerOlder"],
     "failed older read not retried": ["timerOlder = setTimeout(older, _DM_RETRY_MS); break;", "break;"],
     "restart before the message is marked": ["if (dead) setTimeout(() => _dmRefused(secret), 0);", "if (dead) _dmRefused(secret);"],
-    "refused message shown as waiting": ["/^(22|23|28|42)/", "/^(22|23|42)/"],
+    "refused message shown as waiting": ["/^(22|23|28|42|PGRST1)/", "/^(22|23|42|PGRST1)/"],
     "sent to the shared room": ["...(to ? {", "...(false ? {"],
     "refused with a restart, still waiting": ["if (dead && !asked && ", "if (dead && "],
     "never the older room": ["if (r.missing && !pin?.used) return older();", "if (r.missing && !pin?.used) return;"],

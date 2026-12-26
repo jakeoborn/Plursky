@@ -2816,6 +2816,9 @@ function sbOutboxBumpAttempts(id) {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
   } catch {}
 }
+function _msgText(t) {
+  return (t || "").trim().slice(0, 500).replace(/[\ud800-\udbff]$/, "").trim();
+}
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return {
     error: "no_supabase"
@@ -2831,7 +2834,7 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     });
     return {
       error: error?.message || null,
-      refused: /^(22|23|42)/.test(error?.code || "")
+      refused: /^(22|23|42|PGRST1)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -2933,7 +2936,7 @@ async function sbCrewSendMessage(code, pid, name, body) {
     error: "no_code",
     queued: false
   };
-  var trimmed = (body || "").trim().slice(0, 500);
+  var trimmed = _msgText(body);
   if (!trimmed) return {
     error: "empty",
     queued: false
@@ -3263,7 +3266,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
       error: error?.message || null,
       missing,
       dead,
-      refused: !missing && /^(22|23|28|42)/.test(error?.code || "")
+      refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -3408,7 +3411,7 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
 }
 var _DM_RETRY_MS = 5000;
 async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
-  var text = (body || "").trim().slice(0, 500),
+  var text = _msgText(body),
     talk = sbDMRoomCode(myPid, friend.presId),
     to = _dmTo(friend);
   if (!text) return {

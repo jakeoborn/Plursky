@@ -10855,7 +10855,7 @@ function MessageDrawer({
   var send = async text => {
     var trimmed = text.trim();
     if (!trimmed) return;
-    var stamped = (trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim();
+    var stamped = _msgText(trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : ""));
     var optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1));
     var sid = isRealDM ? _outId() : undefined;
     var optimistic = {
