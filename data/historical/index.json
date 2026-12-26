@@ -4675,8 +4675,8 @@
    },
    "top": [
     "BASSNECTAR",
-    "GTA",
-    "Dannic"
+    "Dannic",
+    "GTA"
    ]
   },
   {
@@ -7413,11 +7413,11 @@
    "name": "Das Energi 2013",
    "year": 2013,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "theuntz.com",
-    "scope": "partial"
+    "name": "discopresents.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -7427,9 +7427,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 5,
-    "sets": 0
+    "stages": 3,
+    "artists": 30,
+    "sets": 30
    },
    "top": [
     "Hardwell",
@@ -13541,10 +13541,10 @@
    "name": "Forbidden Kingdom 2026",
    "year": 2026,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "orlandoshine.com",
+    "name": "festivaldust.com",
     "scope": "full"
    },
    "days": [
@@ -13560,13 +13560,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 64,
-    "sets": 0
+    "stages": 4,
+    "artists": 65,
+    "sets": 65
    },
    "top": [
-    "Subtronics",
     "Zeds Dead",
+    "Subtronics",
     "SVDDEN DEATH"
    ]
   },
@@ -16437,11 +16437,11 @@
    "name": "Kappa FuturFestival 2017",
    "year": 2017,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lostingroove.com",
-    "scope": "partial"
+    "name": "outsidersweb.it",
+    "scope": "full"
    },
    "days": [
     {
@@ -16457,8 +16457,8 @@
    ],
    "counts": {
     "stages": 3,
-    "artists": 25,
-    "sets": 0
+    "artists": 37,
+    "sets": 37
    },
    "top": [
     "Jamie Jones",
@@ -20538,11 +20538,17 @@
    "name": "Medusa Festival 2026",
    "year": 2026,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Acts with no stage named",
+     "when": "the timetable lists 47 more acts with no stage or time"
+    }
+   ],
    "unofficialSource": {
-    "kind": "press",
-    "name": "abc.es",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "festapp.io (fan-made)",
+    "scope": "full"
    },
    "days": [
     {
@@ -20567,14 +20573,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 6,
+    "artists": 124,
+    "sets": 131,
+    "billedOnly": 2
    },
    "top": [
-    "Carl Cox",
     "Steve Aoki",
-    "Tiësto"
+    "Tiësto",
+    "Adam Beyer"
    ]
   },
   {
@@ -27384,7 +27391,7 @@
    "name": "Summerfest 2011",
    "year": 2011,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "archive.jsonline.com",
@@ -27418,36 +27425,31 @@
     },
     {
      "day": 6,
-     "date": "2011-07-04",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2011-07-05",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2011-07-06",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2011-07-07",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2011-07-08",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2011-07-09",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2011-07-10",
      "label": "Sunday"
     }
@@ -27455,12 +27457,12 @@
    "counts": {
     "stages": 10,
     "artists": 533,
-    "sets": 0
+    "sets": 544
    },
    "top": [
-    "The Black Keys",
-    "Kanye West",
-    "Kid Cudi"
+    "Nervo",
+    "Cage the Elephant",
+    "Fitz & the Tantrums"
    ]
   },
   {
@@ -27731,7 +27733,7 @@
    "name": "Sunset Music Festival 2017",
    "year": 2017,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "groovecruisechris.com",
@@ -27750,14 +27752,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 50,
+    "sets": 51
    },
    "top": [
-    "Major Lazer",
     "Zeds Dead",
-    "Above & Beyond"
+    "Above & Beyond",
+    "Yellow Claw"
    ]
   },
   {

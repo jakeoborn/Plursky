@@ -1,22 +1,24 @@
 {
   "id": "sunset-on-the-river-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "groovecruisechris.com",
-    "url": "https://www.groovecruisechris.com/official-lineup-announced-sunset-music-festival-2017/",
-    "title": "Official Lineup Announced for Sunset Music Festival 2017",
+    "url": "https://www.groovecruisechris.com/smf-2017-set-times-released/",
+    "title": "SMF 2017 Set Times Released",
     "publisher": "Groove Cruise Chris",
-    "published": "2017-03-28",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "8e622fc690b1c8281702a578c2d6481416a43c7c8353d985799be87cbc4c2be7",
-    "bytes": 1580
+    "sha256": "a2fd3b9c2b75aa27a37711449617540ef668122c9674ba01f659e7dbdf27f557",
+    "bytes": 6260
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Saturday, May 27, 2017",
+      "2": "Sunday, May 28, 2017"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +29,16 @@
     "evidence": "https://abcnews.com/US/dozens-people-hospitalized-2017-sunset-music-festival/story?id=47706838",
     "published": "2017-05-29"
   },
-  "note": "A fan blog's copy of the official lineup announced on 28 March 2017, in alphabetical order and without days; later changes are not shown.",
+  "note": "The Horizon Stage is printed as \"Electric For Life (Horizon) Stage\" on Saturday, when Electric For Life hosted it.",
   "verified": {
-    "billings": 44,
-    "inSourceText": true
+    "billings": 50,
+    "inSourceText": true,
+    "sets": 51
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Sunset Stage",
+    "Eclipse Stage",
+    "Horizon Stage"
+  ],
   "dropped": []
 }
