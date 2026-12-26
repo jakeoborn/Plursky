@@ -4,7 +4,7 @@
 // not from the generator's own helpers.
 //
 //   - a page exists exactly for each key that is not under review and has a
-//     timed 2026 set or billings at two or more festival editions;
+//     timed set since 2026 or billings at two or more festival editions;
 //   - every billing of that key is a row on its page, and every archived row
 //     carries "as published <date>";
 //   - the page never says final, complete, confirmed, full schedule, every set
@@ -39,12 +39,14 @@ const NEVER = /\b(final|complete|confirmed|official final)\b|full schedule|every
 const decode = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const visible = h => decode(h.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
 
-const timed26Of = k => careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026 && r[4]);
+const FROM = 2026;   // the first live year, stated here and not read from the generator
+const yearOf = r => careers.festivals[r[1]]?.year;
+const timedIn = (k, y) => careers.artists[k].b.some(r => yearOf(r) === y && r[4]);
+const newestOf = k => Math.max(0, ...careers.artists[k].b.map(yearOf).filter(y => y >= FROM));
 const want = k => {
   const a = careers.artists[k];
   if (!a || a.pending) return false;
-  const timed26 = a.b.some(r => careers.festivals[r[1]]?.year === 2026 && r[4]);
-  return timed26 || new Set(a.b.map(r => r[1])).size >= 2;
+  return a.b.some(r => yearOf(r) >= FROM && r[4]) || new Set(a.b.map(r => r[1])).size >= 2;
 };
 
 // The links in the photo's own caption, as a browser reads them: the generator
@@ -113,11 +115,17 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   // A one-year span reads "in 2022", never "2022 to 2022".
   const span = text.match(/in Plursky's records, (\d{4}) to (\d{4})/);
   if (span && span[1] === span[2]) out.push(`${k}: intro reads "${span[1]} to ${span[2]}", a one-year range`);
-  // "set times" is a promise: only a page with a timed 2026 row may make it.
-  if (!timed26Of(k)) {
-    const head = [...(html.match(/<title>[^<]*<\/title>/) || []), ...(html.match(/<h[12][^>]*>[^<]*<\/h[12]>/g) || [])].join(' ');
-    if (/set times/i.test(head)) out.push(`${k}: says "set times" with no timed 2026 set`);
+  // "set times" is a promise, and it names its year: a title or heading may
+  // make it only for a year with a timed row.
+  const title = (html.match(/<title>([^<]*)<\/title>/) || [])[1] || '';
+  const heads = [title, ...[...html.matchAll(/<h[12][^>]*>([^<]*)<\/h[12]>/g)].map(m => m[1])];
+  for (const h of heads) {
+    const ys = [...h.matchAll(/set times (20\d\d)|(20\d\d) set times/gi)].map(m => +(m[1] || m[2]));
+    if ((h.match(/set times/gi) || []).length !== ys.length || ys.some(y => !timedIn(k, y))) out.push(`${k}: "${h}" says "set times" for a year with no timed set`);
   }
+  // The title leads with the newest live year the artist is billed in.
+  const newest = newestOf(k);
+  if (newest && !title.replace(/ \+ 20\d\d set times/, '').includes(` ${newest}`)) out.push(`${k}: the title does not name ${newest}, the newest year billed`);
   return out;
 }
 
@@ -127,11 +135,11 @@ const expected = Object.keys(careers.artists).filter(want);
 for (const k of expected) { if (!dirs.has(k)) fail(`${k}: qualifies but has no page`); else ok(); }
 for (const k of dirs) { if (!want(k)) fail(`${k}: has a page but ${careers.artists[k]?.pending ? 'is under review' : 'does not meet the thin-content rule'}`); else ok(); }
 
-let pages = 0, withPhoto = 0, withArchive = 0, untimed26 = 0;
+let pages = 0, withPhoto = 0, withArchive = 0, untimedNew = 0;
 for (const k of expected) {
   if (!dirs.has(k)) continue;
   const html = readFileSync(join(DIR, k, 'index.html'), 'utf8');
-  pages++; if (!timed26Of(k) && careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026)) untimed26++; if (/<img /.test(html)) withPhoto++; if (/class="pub"/.test(html)) withArchive++;
+  pages++; if (newestOf(k) && !timedIn(k, newestOf(k))) untimedNew++; if (/<img /.test(html)) withPhoto++; if (/class="pub"/.test(html)) withArchive++;
   const probs = checkPage(k, html);
   if (probs.length) probs.slice(0, 3).forEach(fail); else ok();
 }
@@ -150,7 +158,8 @@ const tileK = pick((k, h) => /class="tile"/.test(h));
 const photoK = pick((k, h) => /<img /.test(h));
 const pastOnlyK = pick((k, h) => /is billed at \d+ past festival edition/.test(h));
 const thinK = pick(k => !listed(k)), listedK = pick(k => listed(k));
-const untimed26K = pick(k => !timed26Of(k) && careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026));
+const untimedK = pick(k => newestOf(k) && !timedIn(k, newestOf(k)));
+const twoYearK = pick(k => newestOf(k) > FROM && timedIn(k, FROM));
 { // A past set whose bill start is known says so, never "time TBA".
   const h = readFileSync(join(DIR, 'halsey', 'index.html'), 'utf8'), li = (h.match(/<li>[^\n]*Summerfest 2022[^\n]*/) || [''])[0];
   if (/on a bill from 7:30 PM/.test(li) && !/time TBA/.test(li)) ok(); else fail(`Halsey's Summerfest 2022 row does not say when the bill started: ${li}`);
@@ -183,7 +192,8 @@ const mutants = [
   ['a known day with no datetime, untimed set', untimedDayK, h => h.replace(/<li><time datetime="[^"]*">([^<]*)<\/time>(?=[^\n]*billed, time TBA)/, '<li><span class="tba">$1</span>')],
   ['a blank date cell', archivedK, h => h.replace(/<li><time datetime="[^"]*">[^<]*<\/time>/, '<li><time datetime=""></time>')],
   ['a datetime that is not the day printed', archivedK, h => h.replace(/<li><time datetime="[^"]*">/, '<li><time datetime="2001-01-01">')],
-  ['"set times" on a page with no timed 2026 set', untimed26K, h => h.replace(/<title>([^<]*?) 2026 lineup:/, '<title>$1 set times 2026:')],
+  ['"set times" for a year with none', untimedK, h => h.replace(/<title>([^<]*?) (20\d\d) lineup:/, '<title>$1 set times $2:')],
+  ['a title that names an older year', twoYearK, h => h.replace(/<title>([^<]*?) 20\d\d lineup:/, `<title>$1 ${FROM} lineup:`)],
   ['a one-year range in the intro', pick((k, h) => /in Plursky's records, all in \d{4}/.test(h)), h => h.replace(/(<p class="intro">[^<]*in Plursky's records, )all in (\d{4})/, '$1$2 to $2')],
   ['an inflated edition count in the intro', pastOnlyK, h => h.replace(/(<p class="intro">[^<]*?is billed at )(\d+)( past festival edition)/, (x, p, n, q) => `${p}${+n + 1}${q}`)],
   ['popularity copy', archivedK, h => h.replace('</h1>', '</h1><p>1,204 people saw this set.</p>')],
@@ -243,4 +253,4 @@ const pendingK = Object.keys(careers.artists).find(k => careers.artists[k].pendi
 if (pendingK && !want(pendingK)) { caught++; ok(); } else fail('mutation "a page for a key under review": the coverage rule would not catch it');
 
 if (failed) { console.log(`  ✗ artist pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ artist pages: ${checks} checks across ${pages} pages (${withPhoto} with a licensed photo, ${withArchive} with archived billings, ${untimed26} with untimed 2026 billings only; ${caught}/${mutants.length + 3} mutations caught)`);
+console.log(`  ✓ artist pages: ${checks} checks across ${pages} pages (${withPhoto} with a licensed photo, ${withArchive} with archived billings, ${untimedNew} whose newest year has no set times yet; ${caught}/${mutants.length + 3} mutations caught)`);
