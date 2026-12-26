@@ -13,6 +13,7 @@
 //   covered    nothing floats over a paywall button (#101) or the last row of a tab
 //   return     coming back from an artist keeps the chosen day
 //   grid       the first hour is not under the stage names (#553)
+//   toast      a nudge waits for the message on screen instead of wiping it (#196)
 //   satellite  the map's style button changes the map
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -47,6 +48,19 @@ async function open(fid, { tab = "", storage = {}, timezoneId = "America/New_Yor
 const text = page => page.evaluate(() => document.body.innerText);
 
 const CASES = {
+  async toast() {
+    const page = await open("edc-lv-2026");
+    const seen = await page.evaluate(async () => {
+      const shows = t => document.body.innerText.includes(t);
+      const until = async t => { for (let i = 0; i < 60 && !shows(t); i++) await new Promise(r => setTimeout(r, 100)); return shows(t); };
+      plurskyToast("Import result"); plurskyToast("Nudge to back up", { defer: true });
+      const result = await until("Import result"), early = shows("Nudge to back up");
+      return { result, early, later: await until("Nudge to back up") };
+    });
+    check(seen.result && !seen.early, "toast: a nudge wiped the import result off the screen");
+    check(seen.later, "toast: the nudge that waited never showed");
+    await page.context().close();
+  },
   async calendar() {
     // Tokyo and New York phones, a festival outside the US, and a second weekend.
     for (const [fid, timezoneId] of [["edc-lv-2026", "Asia/Tokyo"], ["tomorrowland-thailand-2026", "America/New_York"], ["acl-2026", "Europe/London"]]) {

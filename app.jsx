@@ -1630,7 +1630,7 @@ function SetStartingCinematic() {
       }}/>
       <div style={{ position: "relative", textAlign: "center", padding: "0 32px" }}>
         <div className="mono" style={{
-          fontSize: 10, letterSpacing: 3, color: "var(--signal-ink)", fontWeight: 800, marginBottom: 12,
+          fontSize: 10, letterSpacing: 3, color: "var(--media-ink)", fontWeight: 800, marginBottom: 12,
           animation: "vfx-pulse 1.5s ease-in-out infinite",
         }}>SET STARTING</div>
         <div className="serif" style={{

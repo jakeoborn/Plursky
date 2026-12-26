@@ -2213,7 +2213,7 @@ function SetStartingCinematic() {
     style: {
       fontSize: 10,
       letterSpacing: 3,
-      color: "var(--signal-ink)",
+      color: "var(--media-ink)",
       fontWeight: 800,
       marginBottom: 12,
       animation: "vfx-pulse 1.5s ease-in-out infinite"
