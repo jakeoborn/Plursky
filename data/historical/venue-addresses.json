@@ -1,5 +1,5 @@
 {
- "note": "Street addresses for past editions whose venue is on record. venue must equal the venue in scan-calendar.json; editionSource says the edition was there, addressSources give the address. Read 2026-12-24.",
+ "note": "Street addresses for past editions whose venue is on record. venue must equal the venue in scan-calendar.json; editionSource says the edition was there, addressSources give the address. eventStatus is optional and set only where the editionSource reports the edition took place on its dates. Read 2026-12-24.",
  "editions": {
   "dwp-2018": {
    "venue": "GWK Cultural Park",
@@ -40,6 +40,7 @@
     "postalCode": "80364",
     "addressCountry": "ID"
    },
+   "eventStatus": "EventScheduled",
    "editionSource": "https://denpasar.kompas.com/read/2025/12/15/194459378/3-hari-di-gwk-bali-dwp-2025-dan-cerita-yang-tertinggal-di-hati",
    "addressSources": [
     "https://www.gwkbali.com/",
