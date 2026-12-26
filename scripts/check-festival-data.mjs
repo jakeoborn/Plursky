@@ -54,8 +54,8 @@ export function checkFestival({ entry, data, eventDates }) {
     if (!d) { bad.push(`dayDates[${n}] is empty`); continue; }
     const weekday = WEEKDAY[new Date(Date.UTC(d.y, d.m, d.d)).getUTCDay()];
     // Before a festival gives a day split, one entry stands for all of it and is
-    // named by its dates ("Dec 11–13"). A real day always has a weekday.
-    const whole = days.length === 1 && /^[A-Z][a-z]{2} \d+–/.test(d.name || "");
+    // named by its dates ("Dec 11–13", "Jul 30 – Aug 1"). A real day always has a weekday.
+    const whole = days.length === 1 && /^[A-Z][a-z]{2} \d+ ?–/.test(d.name || "");
     if (!whole && !String(d.name).startsWith(weekday)) bad.push(`dayDates[${n}].name is "${d.name}", but ${d.y}-${d.m + 1}-${d.d} is a ${weekday}`);
     if (c.tz && d.midnightUtc !== midnightIn(c.tz, d.y, d.m + 1, d.d)) bad.push(`dayDates[${n}].midnightUtc is not midnight on ${d.y}-${d.m + 1}-${d.d} in ${c.tz}`);
     if (c.startMs != null && (d.midnightUtc + 32 * 3600e3 < c.startMs || d.midnightUtc > c.endMs)) bad.push(`dayDates[${n}] is outside startMs–endMs`);

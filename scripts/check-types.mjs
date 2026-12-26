@@ -116,7 +116,7 @@ export function compare(errors, known) {
   for (const k in stale) moved[anywhere(k)] = (moved[anywhere(k)] || 0) + stale[k];
   for (const e of errors) {
     if (NEVER[e.code] || e.file === "tsconfig.json") { fresh.push(e); continue; }
-    if (e.prop) { if (!known[e.key]) fresh.push(e); continue; }
+    if (e.prop) { if (!known[e.key] && !seen[e.key]) fresh.push(e); seen[e.key] = 1; continue; }
     seen[e.key] = (seen[e.key] || 0) + 1;
     if (seen[e.key] <= (known[e.key] || 0)) continue;
     if (moved[anywhere(e.key)] > 0) { moved[anywhere(e.key)]--; continue; }
