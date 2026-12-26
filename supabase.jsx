@@ -2428,17 +2428,18 @@ function sbOutboxBumpAttempts(id) {
   try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
 }
 
+// Text cut to a length can end in half an emoji, which the server cannot read.
+function _wholeText(t) { return (t || "").replace(/[\ud800-\udbff]$/, "").trim(); }
+// What the server keeps of a message.
+function _msgText(t) { return _wholeText((t || "").trim().slice(0, 500)); }
+
 // Raw insert that does NOT re-queue on failure. Used by the drainer to
 // avoid an infinite re-queue loop.
-// What the server keeps of a message: 500 long, never half an emoji, which it
-// cannot read.
-function _msgText(t) { return (t || "").trim().slice(0, 500).replace(/[\ud800-\udbff]$/, "").trim(); }
-
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return { error: "no_supabase" };
   try {
     const { error } = await _sb.from("crew_messages").insert({
-      crew_code: code, sender_pid: pid, sender_name: name || "Friend", body,
+      crew_code: code, sender_pid: pid, sender_name: _wholeText(name) || "Friend", body: _wholeText(body),
     });
     // The server said no (bad value, no permission, a request it cannot read).
     // Sending it again cannot help, unlike a lost connection, with no such code.
@@ -2488,7 +2489,7 @@ async function _outRun(talk) {
 // because its answer was lost has the same id, and dm_send keeps the first.
 async function _outSend(e) {
   const dm = e.type === "dm" ? e : _dmWaiting(e), key = dm && (dm.key || _dmSecret());
-  let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: e.name, p_body: e.body, p_send_id: e.id }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: _wholeText(e.name), p_body: _wholeText(e.body), p_send_id: e.id }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
   if (sent.missing) {
     if (_dmPinOf(dm.presId)?.used) { sbOutboxBumpAttempts(e.id); return false; } // stays private; it waits
     sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);

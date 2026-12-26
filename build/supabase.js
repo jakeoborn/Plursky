@@ -2816,8 +2816,11 @@ function sbOutboxBumpAttempts(id) {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
   } catch {}
 }
+function _wholeText(t) {
+  return (t || "").replace(/[\ud800-\udbff]$/, "").trim();
+}
 function _msgText(t) {
-  return (t || "").trim().slice(0, 500).replace(/[\ud800-\udbff]$/, "").trim();
+  return _wholeText((t || "").trim().slice(0, 500));
 }
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return {
@@ -2829,8 +2832,8 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     } = await _sb.from("crew_messages").insert({
       crew_code: code,
       sender_pid: pid,
-      sender_name: name || "Friend",
-      body
+      sender_name: _wholeText(name) || "Friend",
+      body: _wholeText(body)
     });
     return {
       error: error?.message || null,
@@ -2879,8 +2882,8 @@ async function _outSend(e) {
     key = dm && (dm.key || _dmSecret());
   var sent = dm ? await _dmSendAs(key, {
     p_other: dm.to,
-    p_name: e.name,
-    p_body: e.body,
+    p_name: _wholeText(e.name),
+    p_body: _wholeText(e.body),
     p_send_id: e.id
   }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
   if (sent.missing) {

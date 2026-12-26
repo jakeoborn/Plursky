@@ -262,6 +262,10 @@ assert.deepEqual([asked(await say("q2")), group(), left()], [[null, false], ["q0
   srv.up = false; await say("q3"); assert.deepEqual([asked(await say("q4")), left()], [[null, true], ["q3", "q4"]], "while they cannot go it waits behind them");
   srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q5" ? { error: { code: "23514", message: "no" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("q5")), left()], [["no", false], []], "one turned down is said so, not called waiting"); srv.from = from;
   assert.equal(ann.c._msgText(" " + "a".repeat(499) + "\u{1F60A}"), "a".repeat(499), "cut to length, an emoji is kept whole or left out"); assert.equal(ann.c._msgText("hi \u{1F60A}"), "hi \u{1F60A}");
+  // Names saved, and messages kept, before that rule: put right as they go.
+  const half = "\ud83d", names = []; srv.from = (t) => ({ insert: async (row) => { names.push(row.sender_name, row.body); return from(t).insert(row); } });
+  ann.c.sbOutboxAdd({ type: "crew_msg", code: "crew", pid: "p_ann", name: "Ann" + half, body: "kept" + half }); await ann.c.sbOutboxDrain(); srv.from = from; assert.deepEqual([names, left()], [["Ann", "kept"], []]);
+  ann.c.sbOutboxAdd({ type: "dm", to: B.dm, pid: "p_ann", presId: "p_bo", name: "Ann" + half, body: "kept too" + half }); await ann.c.sbOutboxDrain(); assert.deepEqual([JSON.stringify(srv).includes("kept too\\ud83d"), left()], [false, []]);
   srv.up = false; await say("q8"); srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q8" ? { error: { code: "PGRST102", message: "Empty or invalid json" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("later")), left()], [[null, false], []], "one the server cannot read does not hold up the rest"); srv.from = from;
   const slow = phone(src.replace("_OUT_PATIENCE_MS = 8000", "_OUT_PATIENCE_MS = 20"), srv, "p_slow"), tell = (t) => slow.c.sbCrewSendMessage("crew", "p_slow", "N", t).then(plain); srv.up = false; await tell("q6"); srv.up = true;
   let free3; const gate3 = new Promise(f => { free3 = f; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "q6") await gate3; return from(t).insert(row); } });
@@ -356,6 +360,9 @@ if (process.argv.includes("--self-test")) {
     "a crew message goes ahead of one that waits": ["const behind = () => sbOutboxList().some(e => _outTalk(e) === code);", "const behind = () => false;"],
     "another crew's message waits too": ["sbOutboxList().some(e => _outTalk(e) === code)", "sbOutboxList().length"],
     "half an emoji": ['.replace(/[\\ud800-\\udbff]$/, "")', ""],
+    "a kept crew message goes as it is": ["body: _wholeText(body),", "body,"],
+    "a name goes as it is": ["_wholeText(name) || ", "name || "],
+    "a kept private message goes as it is": ["p_body: _wholeText(e.body)", "p_body: e.body"],
     "an unreadable one is tried for ever": ["/^(22|23|42|PGRST1)/", "/^(22|23|42)/"],
     "the ones that wait are not tried first": ["if (_sb && behind()) await", "if (false) await"],
     "held by one that hangs": ["await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);", "await _outLine(code);"],
