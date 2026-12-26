@@ -838,29 +838,7 @@ const FESTIVALS_REGISTRY = [
     region:    "Europe",
   },
   // Lollapalooza India 2027 lives in data/festivals/lollapalooza-india-2027.js.
-  {
-    // ── Lollapalooza Argentina 2027 — Hipódromo de San Isidro ──
-    // Added 2026-11-15 as a gated preview. Dates and venue from lollapaloozaar.com, read 2026-11-15: "Hipódromo de
-    // San Isidro 12, 13 y 14 de Marzo 2027". No 2027 lineup in text yet.
-    config: {
-      id:        "lollapalooza-argentina-2027",
-      officialEvent: { website: "https://www.lollapaloozaar.com/", tickets: "https://www.allaccess.com.ar/event/lollapalooza-2027", observedAt: "2026-11-22" },
-      name:      "Lollapalooza Argentina 2027",
-      shortName: "Lolla Argentina",
-      brand:     "Lollapalooza",
-      tagline:   "Three days of Lollapalooza outside Buenos Aires",
-      location:  "Hipódromo de San Isidro · San Isidro, Argentina",
-      locationShort: "Hipódromo de San Isidro",
-      dates:     "Mar 12–14, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.lollapaloozaar.com/", observedAt: "2026-11-15" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#38bdf8",
-    emoji:     "🎪",
-    region:    "Latin America",
-  },
+  // Lollapalooza Argentina 2027 lives in data/festivals/lollapalooza-argentina-2027.js.
   {
     // ── Ultra South Africa 2027 — Cape Town and Johannesburg ──
     // Added 2026-11-15 as a gated preview. Dates from ultrasouthafrica.com, read 2026-11-15: page title "Ultra
@@ -5598,6 +5576,7 @@ const _WAVE1_IDS = [
   "tomorrowland-brasil-2027",
   "electric-forest-2027",
   "sziget-2027",
+  "lollapalooza-argentina-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
