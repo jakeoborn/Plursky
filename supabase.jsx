@@ -2522,21 +2522,8 @@ function sbOutboxInit() {
   setInterval(() => { if (navigator.onLine) sbOutboxDrain(); }, 30000);
 }
 
-// One at a time per crew, so two sends started together keep their order. A
-// send that hangs does not hold the next one past the usual patience.
-const _crewTurns = new Map();
-function sbCrewSendMessage(code, pid, name, body) {
-  if (!code) return Promise.resolve({ error: "no_code", queued: false });
-  const before = _crewTurns.get(code);
-  const mine = (async () => {
-    if (before) await Promise.race([before, new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
-    return _crewSend(code, pid, name, body);
-  })();
-  const turn = mine.catch(() => {}).then(() => { if (_crewTurns.get(code) === turn) _crewTurns.delete(code); });
-  _crewTurns.set(code, turn);
-  return mine;
-}
-async function _crewSend(code, pid, name, body) {
+async function sbCrewSendMessage(code, pid, name, body) {
+  if (!code) return { error: "no_code", queued: false };
   const trimmed = _msgText(body);
   if (!trimmed) return { error: "empty", queued: false };
   // Earlier ones to this crew that wait go first. While they cannot, or with no

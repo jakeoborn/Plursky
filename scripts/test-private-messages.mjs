@@ -269,15 +269,10 @@ assert.deepEqual([asked(await say("q2")), group(), left()], [[null, false], ["q0
   srv.up = false; await say("q8"); srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q8" ? { error: { code: "PGRST102", message: "Empty or invalid json" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("later")), left()], [[null, false], []], "one the server cannot read does not hold up the rest"); srv.from = from;
   // A fault on the server's side is not the message's: it is kept.
   srv.from = () => ({ insert: async () => ({ error: { code: "PGRST106", message: "schema" } }) }); assert.deepEqual([asked(await say("r0")), left()], [[null, true], ["r0"]], "kept while the server is set up wrong");
-  // Two sent at the same moment behind it, the first of them slower.
-  srv.from = (t) => ({ insert: async (row) => { if (row.body === "r1") await wait(); return from(t).insert(row); } }); await Promise.all([say("r1"), say("r2")]); srv.from = from;
-  assert.deepEqual([srv.old.filter(m => /^r\d$/.test(m.body)).map(m => m.body), left()], [["r0", "r1", "r2"], []], "two sent together keep their order");
+  srv.from = from; await ann.c.sbOutboxDrain(); assert.deepEqual([srv.old.filter(m => m.body === "r0").length, left()], [1, []], "and goes once that is put right");
   const slow = phone(src.replace("_OUT_PATIENCE_MS = 8000", "_OUT_PATIENCE_MS = 20"), srv, "p_slow"), tell = (t) => slow.c.sbCrewSendMessage("crew", "p_slow", "N", t).then(plain); srv.up = false; await tell("q6"); srv.up = true;
   let free3; const gate3 = new Promise(f => { free3 = f; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "q6") await gate3; return from(t).insert(row); } });
   assert.deepEqual(asked(await Promise.race([tell("q7"), settle().then(() => settle()).then(() => ({ error: "held", queued: false }))])), [null, true], "behind one that hangs it waits, and the screen is told"); free3(); await settle(); srv.from = from; assert.deepEqual([group().slice(-2), slow.c.sbOutboxList().length], [["q6", "q7"], 0], "and it still goes, once");
-
-  let free4; const gate4 = new Promise(f => { free4 = f; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "s1") await gate4; return from(t).insert(row); } });
-  const s1 = tell("s1"), s2 = await Promise.race([tell("s2"), new Promise(f => setTimeout(() => f({ error: "held", queued: false }), 1000))]); free4(); await s1; srv.from = from; assert.deepEqual(asked(s2), [null, false], "nor does one that hangs hold the next for ever");
 
   ann.store.set("plursky_pid", "p_ann"); const N = { presId: "p_new" }; let free; const g = new Promise(r => { free = r; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "g1") await g; return from(t).insert(row); } }); const g1 = ann.send(N, "g1"), g2 = ann.send(N, "g2"); await settle();
   const nia = phone(src, srv, "p_new"); await nia.c.sbDMReady(); ann.c._dmSeen("p_new", nia.ping().dm); free(); await g1; await g2; srv.from = from;
@@ -375,8 +370,6 @@ if (process.argv.includes("--self-test")) {
     "an unreadable one is tried for ever": ["/^(22|23|42|PGRST102)/", "/^(22|23|42)/"],
     "the ones that wait are not tried first": ["if (_sb && behind()) await", "if (false) await"],
     "a fault on the server's side drops it": ["/^(22|23|42|PGRST102)/", "/^(22|23|42|PGRST1)/"],
-    "two sent together swap": ["if (before) await Promise.race([before,", "if (false) await Promise.race([before,"],
-    "held by a send that hangs": ["if (before) await Promise.race([before, new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);", "await before;"],
     "held by one that hangs": ["await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);", "await _outLine(code);"],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
     "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  if (!_outKept", "  if (!_outKept"],

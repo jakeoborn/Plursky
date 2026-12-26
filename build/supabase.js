@@ -2934,24 +2934,11 @@ function sbOutboxInit() {
     if (navigator.onLine) sbOutboxDrain();
   }, 30000);
 }
-var _crewTurns = new Map();
-function sbCrewSendMessage(code, pid, name, body) {
-  if (!code) return Promise.resolve({
+async function sbCrewSendMessage(code, pid, name, body) {
+  if (!code) return {
     error: "no_code",
     queued: false
-  });
-  var before = _crewTurns.get(code);
-  var mine = (async () => {
-    if (before) await Promise.race([before, new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
-    return _crewSend(code, pid, name, body);
-  })();
-  var turn = mine.catch(() => {}).then(() => {
-    if (_crewTurns.get(code) === turn) _crewTurns.delete(code);
-  });
-  _crewTurns.set(code, turn);
-  return mine;
-}
-async function _crewSend(code, pid, name, body) {
+  };
   var trimmed = _msgText(body);
   if (!trimmed) return {
     error: "empty",
