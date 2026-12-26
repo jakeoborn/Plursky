@@ -125,10 +125,12 @@
     // Night Print accent not measured yet: the site's stylesheet has not been
     // read. accent null means a neutral print until it is sourced.
     print: { accent: null, source: { url: "https://lightsallnight.com/", observedAt: "2026-11-10" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    // Eventim's wl. pages open only with the organizer's own afflky key, as its
+    // site links them; without it the page says the event does not exist.
     officialEvent: {
       website: "https://lightsallnight.com/",
-      tickets: "https://wl.eventim.us/event/Lights-All-Night-2026/696830",
-      observedAt: "2026-11-10",
+      tickets: "https://wl.eventim.us/event/Lights-All-Night-2026/696830?afflky=LightsAllNight",
+      observedAt: "2026-12-24",
     },
     startMs: Date.UTC(2026, 11, 31, 0, 0, 0),  // Dec 30 18:00 CST (gates)
     endMs: Date.UTC(2027, 0, 1, 9, 0, 0),      // Jan 1 03:00 CST (end of night 2)

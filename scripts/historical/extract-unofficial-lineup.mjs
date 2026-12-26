@@ -8,6 +8,10 @@
 // Reads <cache>/unofficial/<id>/source.json and source.txt. source.json:
 //   { kind, url, title, fetchedAt, fetchedVia, scope: "full"|"partial",
 //     format: "clashfinder" | "rows", publisher?, published?, note? }
+// A schedule graphic (kind schedule_graphic) is read twice: source.txt and
+// read2.txt hold the two readings, rows.tsv the rows they agree on
+// (unofficial.mjs, graphicReadsAgree); source.json adds image, reads and,
+// when any slot is missing, heldOut.
 // format "clashfinder" parses the line-up view (clashfinder.com/m/<event>/):
 // each day heading must name one of the edition's dates; each act is billed
 // on its day and stage, never with its time. format "rows" reads rows.tsv
@@ -45,7 +49,7 @@ import { fileURLToPath } from "node:url";
 import { EDITIONS, setDropReason, assertPublicationExclusions } from "./editions.mjs";
 import { sha256 } from "./wayback.mjs";
 import { censusRow, CENSUS } from "./extract-creamfields.mjs";
-import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
+import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, SCHEDULE_ONLY_KINDS, graphicReadRows, graphicReadsAgree, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
 import { slug } from "./lib.mjs";
 import { parseDates, expandDays } from "./build-scan-calendar.mjs";
 
@@ -126,11 +130,20 @@ export function extract(id) {
   const source = { kind: meta.kind, site: hostOf(meta.url), url: meta.url, title: meta.title, ...(meta.publisher && { publisher: meta.publisher }),
     ...(meta.published && { published: meta.published }), ...(timed && meta.editDate && { edited: meta.editDate }), fetchedAt: meta.fetchedAt, fetchedVia: meta.fetchedVia, scope: meta.scope,
     sha256: sha256(Buffer.from(text, "utf8")), bytes: Buffer.byteLength(text, "utf8") };
+  // A schedule graphic (unofficial.mjs) keeps its picture, both readings and
+  // the sentence that names any slot held out.
+  const read2File = join(dir, "read2.txt");
+  const read2 = meta.kind === "schedule_graphic" && existsSync(read2File) ? readFileSync(read2File, "utf8") : null;
+  if (meta.kind === "schedule_graphic") Object.assign(source, { image: meta.image, reads: meta.reads,
+    ...(read2 != null && { read2Sha256: sha256(Buffer.from(read2, "utf8")) }), ...(meta.heldOut && { heldOut: meta.heldOut }) });
   const bad = sourceProblems(source, id);
+  if (meta.kind === "schedule_graphic" && read2 == null) bad.push(`${id}: a schedule graphic needs its second reading, ${read2File}`);
+  if (meta.kind === "schedule_graphic" && meta.format !== "rows") bad.push(`${id}: a schedule graphic is listed as rows`);
   // A timetable that misses stages or days the festival had would claim a
   // complete schedule it does not have.
   if (timed && source.scope !== "full") bad.push(`${id}: a ${source.scope} timetable cannot make a schedule; keep its lineup`);
   if (!timed && source.kind === "festival_site") bad.push(`${id}: the festival's own site is read for a lineup from its archived captures, not as an unofficial source`);
+  if (!timed && source.kind === "schedule_graphic") bad.push(`${id}: a schedule graphic is read for its set times; its lineup comes from a lineup source`);
   if (timed && !SCHEDULE_KINDS.includes(source.kind)) bad.push(`${id}: a ${source.kind} source is not trusted for set times (${SCHEDULE_KINDS.join(", ")} only)`);
   // A festival held over two weekends may keep each weekend on its own
   // Clashfinder page (tml2025w1, tml2025w2). source.json's `parts` names a
@@ -310,6 +323,13 @@ export function extract(id) {
       if (r.stage && !stageOrder.includes(r.stage)) stageOrder.push(r.stage);
     }
     printed = { days: meta.days || null };
+    if (meta.kind === "schedule_graphic") {
+      // Only the rows both readings give are kept (unofficial.mjs).
+      const agree = graphicReadsAgree(graphicReadRows(text), graphicReadRows(read2), readSheet(file));
+      if (agree.problems.length) throw new Error(agree.problems.map(x => `${id}: ${x}`).join("\n"));
+      if (agree.heldOut.length && !meta.heldOut) throw new Error(`${id}: the readings disagree on ${agree.heldOut.length} row(s), so source.json needs heldOut, the sentence that says which slots are missing`);
+      printed.heldOutRows = agree.heldOut;
+    }
     if (!ed.undated) everyDay(id, rows, dates, cancelled, kept);
     if (ed.undated && rows.some(r => r.day !== "")) throw new Error(`${id}: undated, but a row carries a day`);
   } else throw new Error(`${id}: unknown source format "${meta.format}"`);
@@ -446,7 +466,9 @@ export function extract(id) {
       else if (l.method === "official_lineup_html" && /^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(l.archivedUrl || "") && l.official) {
         const site = hostOf(l.official).replace(/^www\./, ""), at = String(l.chosen || "");
         lineup = { source: { kind: "festival_site", site, url: l.archivedUrl, title: l.title || site, publisher: site, archivedAt: `${at.slice(0, 4)}-${at.slice(4, 6)}-${at.slice(6, 8)}`, fetchedVia: "wayback", scope: "full", sha256: l.sha256 },
-          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [] };
+          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [],
+          // A row the lineup's own extraction dropped (an unnamed contest slot) stays dropped.
+          dropped: (l.dropped || []).map(d => ({ billing: d.billing, day: d.day, category: d.category })) };
       } else throw new Error(`${id}: ${snap} is not a lineup ledger`);
     }
     else if (existsSync(prior)) lineup = JSON.parse(readFileSync(prior, "utf8")).billedWithoutTime?.lineup || null;
@@ -496,6 +518,8 @@ export function extract(id) {
     for (const r of lineRows) {
       if (isTimed(r.artist) || seenAct.has(`${fold(r.artist)}|${r.day}`)) continue;
       if (exBillings.has(r.artist)) { notPlaced.push({ billing: r.artist, why: "the registry excludes it" }); continue; }
+      const lineupDropped = (lineup.dropped || []).find(d => d.billing === r.artist && String(d.day ?? "") === String(r.day ?? ""));
+      if (lineupDropped) { notPlaced.push({ billing: r.artist, why: `not an act (${lineupDropped.category}, dropped from the lineup too)` }); continue; }
       // A lineup row the edition's drop rules never keep as an act (an
       // unnamed slot, an opening ceremony) is not a billed act either.
       const notAct = setDropReason(id, { day: +r.day || 0, stage: r.stage || "", start: "", artist: r.artist });

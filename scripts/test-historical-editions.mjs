@@ -48,6 +48,7 @@ import { parseSonarSchedule } from "./historical/sonar-schedule.mjs";
 import { parseSzigetDays, tabDate as szigetDate } from "./historical/sziget-days-schedule.mjs";
 import { parseDefqonAreas, headerDate as defqonDate } from "./historical/defqon-schedule.mjs";
 import { parseDefqonLogos, subtitleDate as defqonLogosDate } from "./historical/defqon-logos-schedule.mjs";
+import { parseDefqon2016, boxDate as defqon2016Date } from "./historical/defqon-2016-schedule.mjs";
 import { parseTomorrowlandLineup } from "./historical/tomorrowland-lineup.mjs";
 import { parseTimeWarpLineup, parseTimeWarpClassic, parseTimeWarpMannheim, headerDates as twHeaderDates, menuDate as twMenuDate } from "./historical/timewarp-lineup.mjs";
 import { parsePorDia as lbPorDia, parseGrid as lbGrid, parseCards as lbCards, printedRun as lbRun, dayHeading as lbHeading, tabPrints as lbTab } from "./historical/lollabr-lineup.mjs";
@@ -55,7 +56,7 @@ import { parseAwakeningsLineup, awakeningsRows, printedDate as awPrintedDate } f
 import { parseCreamfieldsArtists, creamfieldsRows } from "./historical/creamfields-artists.mjs";
 import { parseEfLineup, printedRun as efPrintedRun } from "./historical/ef-lineup.mjs";
 import { censusRow, runDates, CENSUS as CREAMFIELDS_CENSUS } from "./historical/extract-creamfields.mjs";
-import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems } from "./historical/unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems, graphicReadRows, graphicReadsAgree } from "./historical/unofficial.mjs";
 import { parseCreamfieldsLineup, creamfieldsLineupRows, printedDate } from "./historical/creamfields-lineup.mjs";
 import { RESPELLED as CREAMFIELDS_RESPELLED } from "./historical/extract-creamfields-lineup.mjs";
 import { parseUltraEuropeArtists, countdownDate as ueCountdownDate } from "./historical/ultra-europe-artists.mjs";
@@ -207,12 +208,12 @@ if (base && edc) {
   }
   // Lollapalooza Brasil: each lineup is a capture of the festival's own site
   // from the edition's year; another year or another site may not pass.
-  const lb19 = editions["lollapalooza-brasil-2017"];
+  const lb19 = editions["lollapalooza-brasil-2015"];
   if (lb19) {
     const lbCap = m => m.provenance.captures[0];
-    mustFail("a Lollapalooza Brasil 2017 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2017", "/web/2016"); c.captureTimestamp = c.captureTimestamp.replace(/^2017/, "2016"); }, lb19, () => {}, /is not from 2017/);
+    mustFail("a Lollapalooza Brasil 2015 lineup captured the year before", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2015", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2015/, "2014"); }, lb19, () => {}, /is not from 2015/);
     mustFail("a Lollapalooza Brasil lineup read off Lollapalooza's US site", m => { const c = lbCap(m); c.archivedUrl = c.archivedUrl.replace("www.lollapaloozabr.com", "www.lollapalooza.com"); }, lb19, () => {}, /not an official lollapalooza-brasil property/);
-    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2017-03-24"; }, lb19);
+    mustFail("a Lollapalooza Brasil day moved off its date", m => { m.days[0].date = "2015-03-27"; }, lb19);
     mustFail("a Lollapalooza Brasil act dropped", m => { m.artists.pop(); }, lb19, undefined, /artists, locked/);
   }
   // Lollapalooza Chile and Argentina: the same, on their own sites.
@@ -1105,6 +1106,41 @@ if (base && edc) {
     dlMust("a Defqon.1 block that lists one act", dlPage({ sat: [dlBox("black", "Black", "SATURDAY • 28 JUNE", ["Neophyte Records Hostile take over: 16:00 20:00 Neophyte"])] }));
     dlMust("a Defqon.1 host line that prints a time", dlPage({ fri: [dlBox("red", "Red", "FRIDAY • 27 JUNE", ["Coone (BEL) 20:00 21:00", "Hosted by Villain 21:00 22:00"])] }));
     dlMust("a Defqon.1 subtitle that prints no weekday", dlPage({ fri: [dlBox("red", "Red", "27 JUNE", ["Coone (BEL) 20:00 21:00"])] }));
+    // Defqon.1's 2016 timetable: an article per area, a box per day, a host
+    // with no time, show segments marked by their class, The Gathering's
+    // boxes naming their area, and the night-party after a heading.
+    const d6Line = (name, time, cls = "") => `<dd class="${cls}"> <div class="lineup__area__artist__holder"> <span>${name}</span> <span class="lineup__area__artist__holder__time">${time}</span> </div> </dd>`;
+    const d6Box = (day, heading, lines) => `<div class="lineup__area__artist lineup__area__artist--half"> <div class="inner"> <header> <span class="lineup__area__artist__day"> ${day} </span> <h3>${heading}</h3> </header> <dl> ${lines.join(" ")} </dl> </div> </div>`;
+    const d6Area = (key, alt, boxes) => `<article class="lineup__area lineup__area--${key} content__detail__content"> <div class="lineup__area__icon"> <figure> <img src="x.svg" alt="${alt}" title="${alt}"> </figure> </div> ${boxes.join(" ")} </article>`;
+    const d6Gathering = d6Area("the-gathering", "The Gathering", [d6Box("Friday 24 June", "Hardstyle at Blue", [d6Line("Bass Modulators", "20:00-20:30"), d6Line("Hosted by Villain", "")])]);
+    const d6Red = d6Area("red", "Red", [d6Box("Saturday 25 June", "All harder styles", [d6Line("Wildstylez", "15:00-16:00"), d6Line("Power Hour - Flavoured by Desperados", "16:00-17:00", "power-hour"), d6Line("Noize Suppressor", "17.00-17.30"), d6Line("WARRIOR WORKOUT", "17:30 - 18:00")])]);
+    const d6White = d6Area("white", "White", [d6Box("Saturday 25 June", "Freestyle", [d6Line("Ruffian", "20:00-21:00")])]);
+    const d6Night = `<h2><span>Night-Party</span></h2>` + d6Area("white", "white", [d6Box("Saturday 25 June", "Freestyle", [d6Line("Late Act", "00:00-01:00")])]);
+    const d6Page = ({ title = "Timetable | Defqon.1 2016", areas = [d6Gathering, d6Red, d6White], night = d6Night } = {}) => `<title>${title}</title>` + areas.join(" ") + night;
+    const d6 = parseDefqon2016(d6Page(), { year: 2016 });
+    ok(JSON.stringify([d6.stages, d6.days.map(d => [d.date, d.label, d.sets.map(x => [x.stage, x.start, x.end, x.artist])]), d6.hosts.map(h => [h.stage, h.host]), d6.segments.map(x => [x.stage, x.printed, x.mark]), d6.respelled.map(x => x.printed), d6.areas.map(a => [a.stage, a.section])])
+      === JSON.stringify([["Blue", "Red", "White"], [
+        ["2016-06-24", "Friday 24 June", [["Blue", "20:00", "20:30", "Bass Modulators"]]],
+        ["2016-06-25", "Saturday 25 June", [["Red", "15:00", "16:00", "Wildstylez"], ["Red", "17:00", "17:30", "Noize Suppressor"], ["Red", "17:30", "18:00", "WARRIOR WORKOUT"], ["White", "20:00", "21:00", "Ruffian"], ["White", "00:00", "01:00", "Late Act"]]]],
+        [["Blue", "Villain"]], [["Red", "Power Hour - Flavoured by Desperados", "power-hour"]], ["17.00-17.30", "17:30 - 18:00"],
+        [["Blue", "The Gathering"], ["Red", "Weekend"], ["White", "Weekend"], ["White", "Night-Party"]]]),
+      `a Defqon.1 2016 page must come back as its dated days, The Gathering on the area it names, the night-party on its day's area, the host and segment apart and respelled ranges read: ${JSON.stringify(d6)}`);
+    ok(defqon2016Date("Friday 24 June", 2016) === "2016-06-24" && defqon2016Date("Saturday 24 June", 2016) === null, "a Defqon.1 2016 day must be dated by its weekday in the year");
+    const d6Must = (what, html, year = 2016) => { let bad = false; try { parseDefqon2016(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    d6Must("a Defqon.1 2016 page read as another year's", d6Page(), 2017);
+    d6Must("a page that is not Defqon.1's 2016 timetable", d6Page({ title: "Line-up | Defqon.1 2016" }));
+    d6Must("a Defqon.1 2016 day whose weekday is not its date's", d6Page({ areas: [d6Area("red", "Red", [d6Box("Sunday 25 June", "x", [d6Line("Coone", "20:00-21:00")])])] }));
+    d6Must("a Defqon.1 2016 area with no logo name", d6Page({ areas: [d6Red.replace(/ alt="Red"/, "")] }));
+    d6Must("a Gathering box that names no area", d6Page({ areas: [d6Gathering.replace("Hardstyle at Blue", "Hardstyle")] }));
+    d6Must("a night-party area that is no area of the day", d6Page({ night: `<h2><span>Night-Party</span></h2>` + d6Area("pink", "Pink", [d6Box("Saturday 25 June", "x", [d6Line("Late Act", "00:00-01:00")])]) }));
+    d6Must("a Defqon.1 2016 line with no time that is not a host", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "")])])] }));
+    d6Must("a Defqon.1 2016 host that prints a time", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00"), d6Line("Hosted by Villain", "21:00-22:00")])])] }));
+    d6Must("a Defqon.1 2016 range that is not HH:MM-HH:MM", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-25:00")])])] }));
+    d6Must("a Defqon.1 2016 line marked with a class this reader does not know", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00", "headliner")])])] }));
+    d6Must("a Defqon.1 2016 set ending before it starts", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "21:00-20:00")])])] }));
+    d6Must("two Defqon.1 2016 sets overlapping on one area", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00"), d6Line("Isaac", "20:30-21:30")])])] }));
+    d6Must("a night-party set overlapping the day's last set", d6Page({ areas: [d6Area("white", "White", [d6Box("Saturday 25 June", "x", [d6Line("Ruffian", "23:00-00:30")])])] }));
+    d6Must("a Defqon.1 2016 line this reader cannot read", d6Page({ areas: [d6Area("red", "Red", [d6Box("Saturday 25 June", "x", [d6Line("Coone", "20:00-21:00"), "<dd class=\"\"><b>Surprise</b></dd>"])])] }));
     // Tomorrowland's lineup page: a Stages tab (a day per eventday, a stage per
     // block, an optional host) checked against its A-Z Artists tab.
     const tlA = (slug, name) => `<li><a class="noTracking" data-artist="${slug}"> ${name} </a></li>`;
@@ -2307,6 +2343,14 @@ for (const [id, e] of Object.entries(editions)) {
             `${id} day ${d.day}: page ${s.captureTimestamp} prints "${s.printed}" at ${s.archivedUrl}, not ${wd} ${MONTH[m - 1]} ${dd}`);
           continue;
         }
+        // Defqon.1's 2016 timetable heads each area's day with its weekday
+        // and date, no year, on the festival's own site, titled as that year's.
+        if (s.format === "defqon-2016") {
+          ok(defqon2016Date(s.printed, e.year) === d.date && s.named === `Timetable | Defqon.1 ${e.year}`
+            && /^https:\/\/web\.archive\.org\/web\/\d{14}\/https?:\/\/(www\.)?defqon1\.nl(:80)?\//.test(s.archivedUrl || ""),
+            `${id} day ${d.day}: page ${s.captureTimestamp} prints "${s.printed}" at ${s.archivedUrl}, not ${wd} ${MONTH[m - 1]} ${dd}`);
+          continue;
+        }
         // Governors Ball's 2011-2012 schedule prints each day's heading
         // ("SATURDAY 6/23"); 2011's one day is the one its description prints.
         if (s.format === "govball-wp") {
@@ -2594,6 +2638,35 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     const x = { ...good }; mut(x);
     ok(sourceProblems(x, "t").some(m => by.test(m)), `an unofficial source with ${label} is caught`);
   }
+  // A schedule graphic (the festival's printed set times, republished in a
+  // news post) is a set-time source only when read twice, zoomed, and kept to
+  // the rows both readings give; a lineup poster never is.
+  ok(SCHEDULE_KINDS.includes("schedule_graphic") && !SCHEDULE_KINDS.includes("poster"), "a schedule graphic may give set times; a poster may not");
+  const graphic = { kind: "schedule_graphic", site: "edmidentity.com", url: "https://edmidentity.com/2016/12/30/example-essentials/", title: "Example 2016 essentials", fetchedAt: "2026-12-25", fetchedVia: "browser",
+    scope: "full", sha256: "a".repeat(64), read2Sha256: "b".repeat(64), image: { url: "https://edmidentity.com/wp-content/uploads/2016/12/settimes.jpg", width: 1024, height: 1024 },
+    reads: [{ at: "2026-12-25T19:47Z", zoom: 2 }, { at: "2026-12-25T19:48Z", zoom: 3 }] };
+  ok(!sourceProblems(graphic, "t").length, "a complete schedule graphic source has no problems");
+  for (const [label, mut, by] of [["one reading", x => { x.reads = x.reads.slice(0, 1); }, /read exactly twice/], ["an unzoomed reading", x => { x.reads = [x.reads[0], { ...x.reads[1], zoom: 1 }]; }, /zoomed in at least 2x/],
+    ["the same reading twice", x => { x.reads = [x.reads[0], { ...x.reads[0] }]; }, /are one reading/], ["a copied second reading", x => { x.read2Sha256 = x.sha256; }, /copied/],
+    ["no second reading", x => { delete x.read2Sha256; }, /second reading's hash/], ["no picture", x => { delete x.image; }, /no https picture/], ["a small picture", x => { x.image = { ...x.image, width: 300 }; }, /under 500 pixels/],
+    ["a downloaded fetch", x => { x.fetchedVia = "curl"; }, /read in a browser/], ["a one-word heldOut", x => { x.heldOut = "some"; }, /not a sentence/]]) {
+    const x = JSON.parse(JSON.stringify(graphic)); mut(x);
+    ok(sourceProblems(x, "t").some(m => by.test(m)), `a schedule graphic with ${label} is caught`);
+  }
+  ok(sourceProblems({ ...good, heldOut: "The silent disco is not included." }, "t").some(m => /only a schedule graphic/.test(m)), "only a schedule graphic names held-out slots");
+  {
+    const H_ = "artist\tday\tstage\tstart\tend";
+    const r1 = graphicReadRows(`Headings: Friday\n${H_}\nAct One\t1\tMain\t20:00\t21:00\nAct Two\t1\tMain\t21:00\t22:30\nAct Three\t1\tTent\t20:00\t21:00\n`);
+    const r2 = graphicReadRows(`${H_}\nAct One\t1\tMain\t20:00\t21:00\nAct Two\t1\tMain\t21:00\t22:00\nAct Three\t1\tTent\t20:00\t21:00\n`);
+    const both = r1.filter(r => r.artist !== "Act Two");
+    const a = graphicReadsAgree(r1, r2, both);
+    ok(!a.problems.length && a.agreed.length === 2 && a.heldOut.length === 2 && a.heldOut.every(r => r.artist === "Act Two"), "graphic readings: a slot the two readings disagree on is held out, from both readings");
+    ok(graphicReadsAgree(r1, r2, r1).problems.some(m => /do not both give/.test(m)), "graphic readings: a row only one reading gives may not be kept");
+    ok(graphicReadsAgree(r1, r2, both.slice(0, 1)).problems.some(m => /leaves out/.test(m)), "graphic readings: a row both readings give may not be dropped silently");
+    ok(graphicReadsAgree([...r1, r1[0]], r2, both).problems.some(m => /twice/.test(m)), "graphic readings: a reading may not give one row twice");
+    let bad = false; try { graphicReadRows("Act One\t1\tMain\t20:00\t21:00\n"); } catch { bad = true; }
+    ok(bad, "graphic readings: a reading without its column header is refused");
+  }
   for (const id of UNOFFICIAL_IDS) ok(UNOFFICIAL_METHODS.includes(EDITIONS[id]?.method), `${id}: an unofficial entry is also registered as ${EDITIONS[id]?.method}`);
   const INDEX_ROW = id => JSON.parse(readFileSync(H("index.json"), "utf8")).editions.find(x => x.id === id);
   const unofficial = Object.values(editions).filter(e => e.provenance?.unofficial);
@@ -2870,6 +2943,11 @@ for (const [printed, date, year, dates, want] of [
     "axis labels: noon and midnight read right, a label with no meridiem or a skipped hour is no axis");
   ok(datedLabel("Friday Oct 4th", 2013) === "2013-10-04" && datedLabel("Friday Sep 30th", 2016) === "2016-09-30" && datedLabel("Friday Oct 4rd", 2013) === null && datedLabel("Saturday Oct 4th", 2013) === null,
     "ACL day tabs: a 3-letter month and the right ordinal read; a wrong ordinal or weekday does not");
+  ok(readAxis(["10:00pm", "11:00pm", "12:00am", "1:00am"])?.wraps === true && readAxis(["11:00am", "12:00pm"])?.wraps === undefined && readAxis(["11:00pm", "12:00am", "2:00am"]) === null,
+    "an hour axis may run past midnight (and then wraps); a skipped hour after midnight is still no axis");
+  ok(datedLabel("Viernes Mar 29th", 2019) === "2019-03-29" && datedLabel("Sábado Abr 1st", 2017) === "2017-04-01" && datedLabel("sábado mar 25th", 2017) === "2017-03-25"
+    && datedLabel("Sábado Mar 29th", 2019) === null && datedLabel("Viernes Mar 29nd", 2019) === null,
+    "Spanish day tabs: the weekday must fall on the printed month and day, with the right ordinal");
   ok(dropReason("Silent Disco powered by Quiet Events", "Tito’s Handmade Vodka") && !dropReason("Silent Discovery", ""), "a sponsored Silent Disco is dropped; another billing starting with the words is not");
   const untimed = (label, html, test = d => !d.timed && d.sets.every(x => x.start === "" && x.end === "" && x.meridiem === null)) => {
     mutations++; ok(test(day(html)), `mutation not caught: ${label}`);
@@ -2887,6 +2965,9 @@ for (const [printed, date, year, dates, want] of [
   // without it, the misprint is named, and the day ships untimed.
   untimed("a misprinted range is named and makes its day untimed", grid({ honda: [...HONDA, block("Misprint", "5:30-4:15", 78, 9)], kids: KIDS }),
     d => !d.timed && d.sets.some(x => x.artist === "Misprint" && x.rangeMismatch) && d.sets.every(x => x.start === ""));
+  // Lollapalooza Chile 2017 prints one Sunday block as "12:00-12:00".
+  untimed("a range that ends where it starts is a misprint that makes its day untimed", grid({ honda: [...HONDA, block("Zero", "12:00-12:00", 0, 9)], kids: KIDS }),
+    d => !d.timed && d.sets.some(x => x.artist === "Zero" && x.rangeMismatch));
   ok(day(grid({ honda: HONDA.map(b => b.replace('class="o-session__inner"', 'class="o-session__inner "')), kids: KIDS })).timed,
     "a block class with a trailing space (Lollapalooza 2017's markup) must still be read");
   untimed("a block printed twice in the same place is one set", grid({ honda: [...HONDA, HONDA[1]], kids: KIDS }),

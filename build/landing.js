@@ -362,7 +362,7 @@ function LandingFinder({
       n
     });
   };
-  for (var i = 0; i < 12; i++) {
+  for (var i = 0; i < 24; i++) {
     _loop();
   }
   var chip = on => ({
@@ -1186,30 +1186,24 @@ function GeneralLandingScreen({
     }
   }, React.createElement("div", {
     className: "lp-sheet"
-  }, React.createElement("header", {
+  }, React.createElement(LandingNight, null, React.createElement("header", {
     className: "np-head lp-head"
   }, React.createElement("h1", {
     className: "np-mono-m lp-mark"
   }, "Plursky"), React.createElement("span", {
-    className: "np-mono lp-count"
-  }, registry.length, " festivals", upcomingCount ? ` · ${upcomingCount} coming up` : "")), React.createElement(GetTheAppCard, null), React.createElement("div", {
+    className: "lp-count"
+  }, upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`)), React.createElement("div", {
     className: "lp-top"
   }, React.createElement("section", {
     className: "lp-hero",
     "aria-label": "Plursky"
-  }, React.createElement("div", {
-    className: "np-meta"
-  }, React.createElement("span", {
-    className: "np-mono"
-  }, "The festival companion"), React.createElement("span", {
-    className: "np-mono"
-  }, "Plan · Live · Keep")), React.createElement("h2", {
+  }, React.createElement("h2", {
     className: "lp-word",
     "data-fit-words": true,
     "data-fit-min": "40"
   }, "Pick a", React.createElement("br", null), "festival."), React.createElement("p", {
     className: "np-body lp-lede"
-  }, "Plan it, live it, and keep it. Every festival gets the same four steps, from the first artist you pick to the last photo you keep."), showPrimary && React.createElement("button", {
+  }, "Plan the night, live it, and keep it."), showPrimary && React.createElement("button", {
     type: "button",
     className: "np-act",
     onClick: () => enterFestival(primary.config.id)
@@ -1230,7 +1224,7 @@ function GeneralLandingScreen({
     className: "np-mono"
   }, "Starts with ", leadName)), typeof NpJourney === "function" && React.createElement(NpJourney, {
     steps: steps
-  })), !term && React.createElement(LandingSpotlight, {
+  }))), React.createElement(GetTheAppCard, null), !term && React.createElement(LandingSpotlight, {
     ordered: ordered,
     now: now,
     plus: plus,
@@ -1341,6 +1335,102 @@ function GeneralLandingScreen({
       background: npBarcode("plursky-landing")
     } : undefined
   })))));
+}
+var LANDING_NIGHT = ["night-dusk.webp", "night-peak.webp", "night-dawn.webp"];
+function _landingNightMix(t) {
+  var x = Math.max(0, Math.min(1, t));
+  var ease = (a, b) => {
+    var k = Math.max(0, Math.min(1, (x - a) / (b - a)));
+    return k * k * (3 - 2 * k);
+  };
+  return {
+    peak: ease(0.06, 0.32),
+    dawn: ease(0.8, 0.98)
+  };
+}
+function LandingNight({
+  children
+}) {
+  var ref = React.useRef(null);
+  var film = React.useRef(null);
+  var {
+    active: saving
+  } = useBatterySaver();
+  var [allowed] = React.useState(() => {
+    try {
+      return !window.matchMedia("(prefers-reduced-motion: reduce)").matches && !(navigator.connection && navigator.connection.saveData);
+    } catch {
+      return false;
+    }
+  });
+  var moving = allowed && !saving;
+  React.useEffect(() => {
+    var el = ref.current;
+    if (!el) return;
+    var sc = el.parentElement;
+    while (sc && !/(auto|scroll)/.test(getComputedStyle(sc).overflowY)) sc = sc.parentElement;
+    var target = sc || window;
+    var raf = 0;
+    var paint = () => {
+      raf = 0;
+      var r = el.getBoundingClientRect();
+      var top = sc ? sc.getBoundingClientRect().top : 0;
+      var h = sc ? sc.clientHeight : window.innerHeight;
+      var m = _landingNightMix((top - r.top) / Math.max(1, r.height - h));
+      el.style.setProperty("--peak", m.peak.toFixed(3));
+      el.style.setProperty("--dawn", m.dawn.toFixed(3));
+      var v = film.current;
+      if (v) {
+        if (m.peak >= 1) v.pause();else if (v.paused && !v.ended) {
+          var p = v.play();
+          if (p && p.catch) p.catch(() => {});
+        }
+      }
+    };
+    var on = () => {
+      if (!raf) raf = requestAnimationFrame(paint);
+    };
+    paint();
+    target.addEventListener("scroll", on, {
+      passive: true
+    });
+    window.addEventListener("resize", on);
+    return () => {
+      cancelAnimationFrame(raf);
+      target.removeEventListener("scroll", on);
+      window.removeEventListener("resize", on);
+    };
+  }, []);
+  return React.createElement("div", {
+    className: "lp-night",
+    ref: ref,
+    "data-landing-night": true
+  }, React.createElement("div", {
+    className: "lp-frame",
+    "aria-hidden": "true"
+  }, React.createElement("div", {
+    className: "lp-sky"
+  }, moving && React.createElement("video", {
+    ref: film,
+    src: "./night-dusk.mp4",
+    muted: true,
+    playsInline: true,
+    autoPlay: true,
+    preload: "auto",
+    disablePictureInPicture: true,
+    onPlaying: e => {
+      e.currentTarget.style.opacity = 1;
+    }
+  }), LANDING_NIGHT.map((f, i) => React.createElement("img", {
+    key: f,
+    src: `./${f}`,
+    alt: "",
+    decoding: "async",
+    loading: i ? "lazy" : "eager",
+    fetchpriority: i ? "low" : "high"
+  })))), React.createElement("div", {
+    className: "lp-over"
+  }, children));
 }
 function LandingNextUp({
   target,

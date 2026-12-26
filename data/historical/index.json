@@ -3424,9 +3424,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Astrix",
-    "Ace Ventura",
-    "Avalon"
+    "Ace Ventura"
    ]
   },
   {
@@ -7660,9 +7660,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Black Coffee",
-    "Damian Lazarus",
-    "DJ Tennis"
+    "Damian Lazarus"
    ]
   },
   {
@@ -7691,9 +7691,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Dixon",
-    "Damian Lazarus",
-    "Âme"
+    "Damian Lazarus"
    ]
   },
   {
@@ -8125,10 +8125,10 @@
    "name": "Decadence Arizona 2016",
    "year": 2016,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Dancing Astronaut",
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
     "scope": "full"
    },
    "days": [
@@ -8144,14 +8144,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 29,
-    "sets": 0
+    "stages": 3,
+    "artists": 42,
+    "sets": 42
    },
    "top": [
-    "Zedd",
-    "Disclosure",
-    "DJ Snake"
+    "ZEDD",
+    "DJ Snake",
+    "Green Velvet"
    ]
   },
   {
@@ -8480,10 +8480,10 @@
    "name": "Decadence Colorado 2017",
    "year": 2017,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
     "scope": "full"
    },
    "days": [
@@ -8499,14 +8499,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 2,
+    "artists": 30,
+    "sets": 30
    },
    "top": [
+    "Armin van Buuren",
     "Zedd",
-    "Bassnectar",
-    "Porter Robinson"
+    "W&W"
    ]
   },
   {
@@ -9060,12 +9060,7 @@
    "name": "Defqon.1 2016",
    "year": 2016,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -9085,8 +9080,8 @@
    ],
    "counts": {
     "stages": 11,
-    "artists": 211,
-    "sets": 0
+    "artists": 213,
+    "sets": 215
    },
    "top": [
     "Da Tweekaz",
@@ -9558,8 +9553,8 @@
     "sets": 0
    },
    "top": [
-    "Porter Robinson",
     "The Weeknd",
+    "Porter Robinson",
     "Armin van Buuren"
    ]
   },
@@ -11449,8 +11444,8 @@
     "sets": 172
    },
    "top": [
-    "TIËSTO",
     "Afrojack",
+    "TIËSTO",
     "Martin Garrix"
    ]
   },
@@ -11764,8 +11759,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -11799,8 +11794,8 @@
     "sets": 71
    },
    "top": [
-    "Tiësto",
     "AFROJACK",
+    "Tiësto",
     "Chris Lake"
    ]
   },
@@ -11840,8 +11835,8 @@
     "sets": 112
    },
    "top": [
-    "Tiësto",
     "Afrojack",
+    "Tiësto",
     "Da Tweekaz"
    ]
   },
@@ -12026,7 +12021,7 @@
    "top": [
     "Zeds Dead",
     "Above & Beyond",
-    "Rezz"
+    "Cosmic Gate"
    ]
   },
   {
@@ -12783,7 +12778,7 @@
    "top": [
     "DJ Snake",
     "Marshmello",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -13315,8 +13310,8 @@
     "sets": 69
    },
    "top": [
-    "TIËSTO",
     "AFROJACK",
+    "TIËSTO",
     "JAMIE JONES"
    ]
   },
@@ -16012,7 +16007,7 @@
    "top": [
     "Black Coffee",
     "Dixon",
-    "Maya Jane Coles"
+    "DJ Tennis"
    ]
   },
   {
@@ -18743,12 +18738,7 @@
    "name": "Lollapalooza Argentina 2019",
    "year": 2019,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "clarin.com",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -18767,14 +18757,14 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 91,
-    "sets": 0
+    "stages": 5,
+    "artists": 107,
+    "sets": 107
    },
    "top": [
-    "Zhu",
-    "RL Grime",
-    "Odesza"
+    "Arctic Monkeys",
+    "TWENTY ØNE PILØTS",
+    "Steve Aoki"
    ]
   },
   {
@@ -19239,7 +19229,7 @@
    "name": "Lollapalooza Brasil 2017",
    "year": 2017,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19255,11 +19245,11 @@
    "counts": {
     "stages": 4,
     "artists": 47,
-    "sets": 0
+    "sets": 47
    },
    "top": [
-    "Metallica",
     "The Strokes",
+    "Metallica",
     "The Weeknd"
    ]
   },
@@ -19655,12 +19645,7 @@
    "name": "Lollapalooza Chile 2019",
    "year": 2019,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19679,14 +19664,14 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 121,
-    "sets": 0
+    "stages": 8,
+    "artists": 132,
+    "sets": 136
    },
    "top": [
-    "Zhu",
-    "RL Grime",
-    "Odesza"
+    "Satori",
+    "Valesuchi",
+    "Arctic Monkeys"
    ]
   },
   {
@@ -19737,12 +19722,7 @@
    "name": "Lollapalooza Chile 2017",
    "year": 2017,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19756,14 +19736,14 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 61,
-    "sets": 0
+    "stages": 7,
+    "artists": 76,
+    "sets": 78
    },
    "top": [
     "Metallica",
-    "The Strokes",
-    "The Weeknd"
+    "Martin Garrix",
+    "Oliver Heldens"
    ]
   },
   {
@@ -21816,7 +21796,12 @@
    "name": "Nocturnal Wonderland 2016",
    "year": 2016,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -21835,14 +21820,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 140,
-    "sets": 0
+    "stages": 7,
+    "artists": 151,
+    "sets": 163,
+    "billedOnly": 4
    },
    "top": [
+    "Oliver Heldens",
     "Above & Beyond",
-    "Deorro",
-    "Bassnectar"
+    "Coone"
    ]
   },
   {
@@ -23783,7 +23769,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiesto"
+    "Afrojack"
    ]
   },
   {
@@ -26819,9 +26805,9 @@
     "sets": 0
    },
    "top": [
+    "The Weeknd",
     "J. Cole",
-    "Marshmello",
-    "Chromeo"
+    "Marshmello"
    ]
   },
   {
@@ -29391,7 +29377,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29442,7 +29428,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -29508,7 +29494,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29559,7 +29545,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29610,7 +29596,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29661,7 +29647,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29697,7 +29683,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29733,7 +29719,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29784,7 +29770,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29820,7 +29806,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29891,8 +29877,8 @@
    },
    "top": [
     "Steve Aoki",
-    "Tiësto",
-    "Afrojack"
+    "Afrojack",
+    "Tiësto"
    ]
   },
   {
@@ -30039,8 +30025,8 @@
     "sets": 83
    },
    "top": [
-    "Tiësto",
     "Afrojack",
+    "Tiësto",
     "Martin Garrix"
    ]
   },
@@ -30126,6 +30112,46 @@
     "Armin van Buuren",
     "Steve Aoki",
     "AFROJACK"
+   ]
+  },
+  {
+   "id": "tomorrowland-thailand-2026",
+   "festivalId": "tomorrowland-thailand",
+   "festivalName": "Tomorrowland Thailand",
+   "name": "Tomorrowland Thailand 2026",
+   "year": 2026,
+   "timezone": "Asia/Bangkok",
+   "completeness": "complete_schedule",
+   "liveSource": {
+    "official": true,
+    "site": "thailand.tomorrowland.com"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-12-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-12-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-12-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 150,
+    "sets": 158
+   },
+   "top": [
+    "Steve Aoki",
+    "Afrojack",
+    "Martin Garrix"
    ]
   },
   {
@@ -30814,8 +30840,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -30938,7 +30964,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -31137,8 +31163,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -31286,7 +31312,7 @@
    "top": [
     "ARMIN VAN BUUREN",
     "STEVE AOKI",
-    "TIËSTO"
+    "AFROJACK"
    ]
   },
   {
@@ -31357,8 +31383,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "AFROJACK"
+    "AFROJACK",
+    "TIËSTO"
    ]
   },
   {
@@ -31393,8 +31419,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "AFROJACK"
+    "AFROJACK",
+    "TIËSTO"
    ]
   },
   {
@@ -31429,8 +31455,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "AFROJACK"
+    "AFROJACK",
+    "TIËSTO"
    ]
   },
   {
@@ -31471,7 +31497,7 @@
    "top": [
     "Armin Van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -31507,7 +31533,7 @@
    "top": [
     "ARMIN VAN BUUREN",
     "STEVE AOKI",
-    "TIËSTO"
+    "AFROJACK"
    ]
   },
   {
@@ -31584,7 +31610,7 @@
    "top": [
     "Armin Van Buuren",
     "Steve Aoki",
-    "Tiesto"
+    "Afrojack"
    ]
   },
   {
@@ -31625,8 +31651,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -31723,7 +31749,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -31765,7 +31791,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -31801,7 +31827,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {

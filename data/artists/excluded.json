@@ -184,7 +184,7 @@
  {
   "id": "jackpot-2026:jp26-shogun",
   "printed": "Shogun",
-  "stage": null,
+  "stage": "The Vault",
   "category": "identity-hold",
   "reason": "identity unverified: listed as printed, not joined to an artist record",
   "source": "https://jackpotfestlv.com/lineup/"
@@ -192,9 +192,25 @@
  {
   "id": "jackpot-2026:jp26-stellar",
   "printed": "stellar",
-  "stage": null,
+  "stage": "The Vault",
   "category": "identity-hold",
   "reason": "identity unverified: listed as printed, not joined to an artist record",
   "source": "https://jackpotfestlv.com/lineup/"
+ },
+ {
+  "id": "decadence-arizona-2026:daz-brayden-terzo",
+  "printed": "Braydon Terzo",
+  "stage": "The Conservatory",
+  "category": "identity-hold",
+  "reason": "identity unverified: listed as printed, not joined to an artist record",
+  "source": "https://decadencearizona.com/schedule"
+ },
+ {
+  "id": "decadence-arizona-2026:daz-migz",
+  "printed": "MIGZ",
+  "stage": "The Bazaar",
+  "category": "identity-hold",
+  "reason": "identity unverified: listed as printed, not joined to an artist record",
+  "source": "https://decadencearizona.com/schedule"
  }
 ]

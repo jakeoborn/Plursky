@@ -5,7 +5,7 @@
  "year": 2017,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,123 +18,23 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "decadence-colorado-2017:time-vault-stage",
+   "name": "Time Vault Stage"
+  },
+  {
+   "id": "decadence-colorado-2017:the-grid-stage",
+   "name": "The Grid Stage"
+  }
+ ],
  "artists": [
-  {
-   "id": "decadence-colorado-2017:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
-   "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
-   "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
   {
    "id": "decadence-colorado-2017:the-floozies",
    "name": "The Floozies",
    "key": "the-floozies",
    "performers": [
     "the-floozies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:tchami",
-   "name": "Tchami",
-   "key": "tchami",
-   "performers": [
-    "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:space-jesus",
-   "name": "Space Jesus",
-   "key": "space-jesus",
-   "performers": [
-    "space-jesus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:slander",
-   "name": "SLANDER",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:mark-farina",
-   "name": "Mark Farina",
-   "key": "mark-farina",
-   "performers": [
-    "mark-farina"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:louis-the-child",
-   "name": "Louis The Child",
-   "key": "louis-the-child",
-   "performers": [
-    "louis-the-child"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:justice",
-   "name": "Justice",
-   "key": "justice",
-   "performers": [
-    "justice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -143,50 +43,6 @@
    "key": "gramatik",
    "performers": [
     "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:getter",
-   "name": "Getter",
-   "key": "getter",
-   "performers": [
-    "getter"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:get-real",
-   "name": "Get Real",
-   "key": "get-real",
-   "performers": [
-    "get-real"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2017:diplo",
-   "name": "Diplo",
-   "key": "diplo",
-   "performers": [
-    "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -195,102 +51,118 @@
    "key": "bassnectar",
    "performers": [
     "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2017:zedd",
-   "name": "Zedd",
-   "key": "zedd",
+   "id": "decadence-colorado-2017:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
    "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "troyboi"
    ]
   },
   {
-   "id": "decadence-colorado-2017:rufus-du-sol",
-   "name": "RÜFÜS DU SOL",
-   "key": "rufus-du-sol",
+   "id": "decadence-colorado-2017:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
    "performers": [
-    "rufus-du-sol"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "louis-the-child"
    ]
   },
   {
-   "id": "decadence-colorado-2017:porter-robinson",
-   "name": "Porter Robinson",
-   "key": "porter-robinson",
+   "id": "decadence-colorado-2017:tchami",
+   "name": "Tchami",
+   "key": "tchami",
    "performers": [
-    "porter-robinson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tchami"
    ]
   },
   {
-   "id": "decadence-colorado-2017:odesza",
-   "name": "ODESZA",
-   "key": "odesza",
+   "id": "decadence-colorado-2017:space-jesus",
+   "name": "Space Jesus",
+   "key": "space-jesus",
    "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "space-jesus"
    ]
   },
   {
-   "id": "decadence-colorado-2017:morgan-page",
-   "name": "Morgan Page",
-   "key": "morgan-page",
+   "id": "decadence-colorado-2017:getter",
+   "name": "Getter",
+   "key": "getter",
    "performers": [
-    "morgan-page"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "getter"
    ]
   },
   {
-   "id": "decadence-colorado-2017:galantis",
-   "name": "Galantis",
-   "key": "galantis",
+   "id": "decadence-colorado-2017:slander",
+   "name": "Slander",
+   "key": "slander",
    "performers": [
-    "galantis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "slander"
    ]
   },
   {
-   "id": "decadence-colorado-2017:borgore",
-   "name": "Borgore",
-   "key": "borgore",
+   "id": "decadence-colorado-2017:tritonal",
+   "name": "Tritonal",
+   "key": "tritonal",
    "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tritonal"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
+   "performers": [
+    "w-and-w"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:justice",
+   "name": "Justice",
+   "key": "justice",
+   "performers": [
+    "justice"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:diplo",
+   "name": "Diplo",
+   "key": "diplo",
+   "performers": [
+    "diplo"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:get-real",
+   "name": "Get Real",
+   "key": "get-real",
+   "performers": [
+    "get-real"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:mark-farina",
+   "name": "Mark Farina",
+   "key": "mark-farina",
+   "performers": [
+    "mark-farina"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:trajikk",
+   "name": "Trajikk",
+   "key": "trajikk",
+   "performers": [
+    "trajikk"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:bro-safari",
+   "name": "Bro Safari",
+   "key": "bro-safari",
+   "performers": [
+    "bro-safari"
    ]
   },
   {
@@ -299,24 +171,22 @@
    "key": "big-gigantic",
    "performers": [
     "big-gigantic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2017:bass-physics",
-   "name": "Bass Physics",
-   "key": "bass-physics",
+   "id": "decadence-colorado-2017:odesza",
+   "name": "Odesza",
+   "key": "odesza",
    "performers": [
-    "bass-physics"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "odesza"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:rufus-du-sol",
+   "name": "RÜFÜS DU SOL",
+   "key": "rufus-du-sol",
+   "performers": [
+    "rufus-du-sol"
    ]
   },
   {
@@ -325,11 +195,22 @@
    "key": "autograf",
    "performers": [
     "autograf"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:bass-physics",
+   "name": "Bass Physics",
+   "key": "bass-physics",
+   "performers": [
+    "bass-physics"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
    ]
   },
   {
@@ -338,36 +219,338 @@
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:morgan-page",
+   "name": "Morgan Page",
+   "key": "morgan-page",
+   "performers": [
+    "morgan-page"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:elephante",
+   "name": "Elephante",
+   "key": "elephante",
+   "performers": [
+    "elephante"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:galantis",
+   "name": "Galantis",
+   "key": "galantis",
+   "performers": [
+    "galantis"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:porter-robinson",
+   "name": "Porter Robinson",
+   "key": "porter-robinson",
+   "performers": [
+    "porter-robinson"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2017:ecotek",
+   "name": "Ecotek",
+   "key": "ecotek",
+   "performers": [
+    "ecotek"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:0200:the-floozies",
+   "artistId": "decadence-colorado-2017:the-floozies",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:0045:gramatik",
+   "artistId": "decadence-colorado-2017:gramatik",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "00:45",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:2300:bassnectar",
+   "artistId": "decadence-colorado-2017:bassnectar",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:2145:troyboi",
+   "artistId": "decadence-colorado-2017:troyboi",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:2045:louis-the-child",
+   "artistId": "decadence-colorado-2017:louis-the-child",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:1945:tchami",
+   "artistId": "decadence-colorado-2017:tchami",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:time-vault-stage:1845:space-jesus",
+   "artistId": "decadence-colorado-2017:space-jesus",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:0200:getter",
+   "artistId": "decadence-colorado-2017:getter",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:0100:slander",
+   "artistId": "decadence-colorado-2017:slander",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:0000:tritonal",
+   "artistId": "decadence-colorado-2017:tritonal",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:2300:w-and-w",
+   "artistId": "decadence-colorado-2017:w-and-w",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:2200:justice",
+   "artistId": "decadence-colorado-2017:justice",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:2100:diplo",
+   "artistId": "decadence-colorado-2017:diplo",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:2000:get-real",
+   "artistId": "decadence-colorado-2017:get-real",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:1900:mark-farina",
+   "artistId": "decadence-colorado-2017:mark-farina",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d1:the-grid-stage:1830:trajikk",
+   "artistId": "decadence-colorado-2017:trajikk",
+   "day": 1,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:time-vault-stage:0200:bro-safari",
+   "artistId": "decadence-colorado-2017:bro-safari",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:time-vault-stage:0040:big-gigantic",
+   "artistId": "decadence-colorado-2017:big-gigantic",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "00:40",
+   "end": "01:55"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:time-vault-stage:2300:odesza",
+   "artistId": "decadence-colorado-2017:odesza",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "23:00",
+   "end": "00:20"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:time-vault-stage:2130:rufus-du-sol",
+   "artistId": "decadence-colorado-2017:rufus-du-sol",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:time-vault-stage:2000:autograf",
+   "artistId": "decadence-colorado-2017:autograf",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:time-vault-stage:1855:bass-physics",
+   "artistId": "decadence-colorado-2017:bass-physics",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:time-vault-stage",
+   "start": "18:55",
+   "end": "19:55"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:0200:zedd",
+   "artistId": "decadence-colorado-2017:zedd",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:0045:armin-van-buuren",
+   "artistId": "decadence-colorado-2017:armin-van-buuren",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:2345:morgan-page",
+   "artistId": "decadence-colorado-2017:morgan-page",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "23:45",
+   "end": "00:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:2245:elephante",
+   "artistId": "decadence-colorado-2017:elephante",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:2140:galantis",
+   "artistId": "decadence-colorado-2017:galantis",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:2030:porter-robinson",
+   "artistId": "decadence-colorado-2017:porter-robinson",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:1930:borgore",
+   "artistId": "decadence-colorado-2017:borgore",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2017:d2:the-grid-stage:1830:ecotek",
+   "artistId": "decadence-colorado-2017:ecotek",
+   "day": 2,
+   "stageId": "decadence-colorado-2017:the-grid-stage",
+   "start": "18:30",
+   "end": "19:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "jambase.com",
-   "url": "https://www.jambase.com/festival/decadence-colorado-2017",
-   "title": "Decadence Colorado 2017",
-   "publisher": "JamBase",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "kind": "schedule_graphic",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2017/12/28/decadence-colorado-2017-essentials/",
+   "title": "Decadence Colorado 2017 || The Essentials",
+   "publisher": "EDM Identity",
+   "published": "2017-12-28",
+   "fetchedAt": "2026-12-25",
+   "fetchedVia": "browser",
    "scope": "full",
-   "sha256": "a1439b3ae05eab11f4dab01e4d71e1a33c5c650cc324b6791b04ff44f45c84c9",
-   "bytes": 941
+   "sha256": "0b26287327144785becd16d3ab9995738d5800ea85dec65aad54c463f82cb5fb",
+   "bytes": 1316,
+   "image": {
+    "url": "https://edmidentity.com/wp-content/uploads/2017/12/Decadence_Colorado_SetTimes.jpg",
+    "width": 621,
+    "height": 960
+   },
+   "reads": [
+    {
+     "at": "2026-12-25T19:49Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-25T20:31Z",
+     "zoom": 3
+    }
+   ],
+   "read2Sha256": "b530bdfe7631c6060e374be33217fabf7516803ebed906ba3cae329f3ed07945",
+   "heldOut": "The Cyber District silent disco (three channels each night) is not included: its print is too small to read with confidence."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.jambase.com/festival/decadence-colorado-2017",
-    "fetchedAt": "2026-12-03",
-    "sha256": "a1439b3ae05eab11f4dab01e4d71e1a33c5c650cc324b6791b04ff44f45c84c9"
+    "page": "schedule",
+    "url": "https://edmidentity.com/2017/12/28/decadence-colorado-2017-essentials/",
+    "fetchedAt": "2026-12-25",
+    "sha256": "0b26287327144785becd16d3ab9995738d5800ea85dec65aad54c463f82cb5fb"
    }
   ]
  }

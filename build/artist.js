@@ -1304,7 +1304,13 @@ function ArtistScreen({
   var handleNote = text => {
     setNote(text);
     var notes = _getArtistNotes();
-    if (text.trim()) notes[a.id] = text;else delete notes[a.id];
+    if (text.trim()) {
+      notes[a.id] = text;
+      window.sbMarkSaved?.("note:" + a.id);
+    } else {
+      delete notes[a.id];
+      window.sbMarkRemoved?.("note:" + a.id);
+    }
     try {
       localStorage.setItem(ARTIST_NOTES_KEY, JSON.stringify(notes));
     } catch {}
@@ -1992,7 +1998,9 @@ function ArtistScreen({
     var night = pool.filter(x => x.stage === a.stage && x.day === a.day && x.start && sameWk(x)).sort((x, y) => toNightMin(x.start) - toNightMin(y.start));
     var i = night.findIndex(x => x.id === a.id);
     if (i < 0 || night.length < 2) return null;
-    var rows = [night[i - 1] && [night[i - 1], "Before"], [a, "This set"], night[i + 1] && [night[i + 1], "After"]].filter(Boolean);
+    var slot = x => x ? night.filter(y => y.id === x.id || sameSet(y, x)) : [];
+    var mine = slot(a);
+    var rows = [...slot(night.slice(0, i).reverse().find(x => !mine.includes(x))).map(x => [x, "Before"]), [a, "This set"], ...mine.filter(x => x.id !== a.id).map(x => [x, "Same set"]), ...slot(night.slice(i + 1).find(x => !mine.includes(x))).map(x => [x, "After"])];
     var open = id => (window._pushNav || (x => setState({
       ...state,
       ...x

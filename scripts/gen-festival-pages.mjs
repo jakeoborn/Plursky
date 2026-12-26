@@ -224,15 +224,19 @@ function scheduleGrid(entry, dates, blocks) {
     if (!bActs.length) return '';
     const days = [...new Set(bActs.map(a => a.day))].sort((x, y) => x - y);
     const head = multi ? `    <h3 id="weekend-${b.n}">Weekend ${b.n} · ${esc(blockRange(cfg, b))}</h3>\n` : '';
+    // A set before 08:00 belongs to the night before (the app's own rule), so it
+    // is listed last and its date is the next calendar day.
+    const late = t => /^0[0-7]:/.test(String(t)), nightKey = t => (late(t) ? '1' : '0') + String(t);
+    const dateOf = (ymd, t) => late(t) ? new Date(Date.parse(ymd) + 864e5).toISOString().slice(0, 10) : ymd;
     return head + days.map(d => {
       const { label, ymd } = dayLabel(cfg.dayDates, d, dates, b.shift);
       const dayActs = bActs.filter(a => a.day === d);
       const stageIds = [...new Set(dayActs.map(a => a.stage))].sort((x, y) => stageIx(x) - stageIx(y));
       return `    <${hDay}>${esc(label)}</${hDay}>\n` + stageIds.map(st => {
         const sets = dayActs.filter(a => a.stage === st)
-          .sort((a, b2) => String(a.start).localeCompare(String(b2.start)));
+          .sort((a, b2) => nightKey(a.start).localeCompare(nightKey(b2.start)));
         return `    <${hStage}>${esc(stageName(st))}</${hStage}>\n    <ul class="sets">\n` +
-          sets.map(a => `      <li id="${setId(b, a)}"><time${ymd ? ` datetime="${ymd}T${esc(a.start)}"` : ''}>${esc(a.start)}${a.end ? ' – ' + esc(a.end) : ''}</time> <span>${esc(a.name)}</span></li>`).join('\n') +
+          sets.map(a => `      <li id="${setId(b, a)}"><time${ymd ? ` datetime="${dateOf(ymd, a.start)}T${esc(a.start)}"` : ''}>${esc(a.start)}${a.end ? ' – ' + esc(a.end) : ''}</time> <span>${esc(a.name)}</span></li>`).join('\n') +
           `\n    </ul>`;
       }).join('\n') + (() => {
         const un = unconfirmed.filter(a => a.day === d && inBlock(blocks, b)(a))
@@ -803,7 +807,9 @@ function lookBackSection(entry, editions) {
 const nameNoYear = cfg => String(cfg.name).replace(/\s+\d{4}$/, '');
 const yearsN = n => `${n} year${n === 1 ? '' : 's'}`;
 function pastSection(entry, editions, story, { isPast, next }) {
-  if (!editions.length) return '';
+  // A first edition the library already holds (Tomorrowland Thailand 2026)
+  // has no earlier years, but its own tile still links its data.
+  if (!editions.length && !story.own) return '';
   const cfg = entry.config;
   const datesOnly = editions.some(e => e.datesOnly);
   const yr = y => `<span class="yr" aria-hidden="true">${y}</span>`;
@@ -821,11 +827,11 @@ function pastSection(entry, editions, story, { isPast, next }) {
     ...story.gaps.filter(g => !editions.some(e => e.year === g.year)).map(g => ({ year: g.year,
       html: `      <li class="gap">${yr(g.year)}<span class="stamp">${esc(g.label)}</span> <span class="what">${esc(nameNoYear(cfg))} ${g.year}</span>${g.evidence ? ` <a class="src" href="${esc(g.evidence)}" rel="noopener">Source</a>` : ''}</li>` })),
   ].sort((a, b) => b.year - a.year);
-  const first = Math.min(...tiles.map(t => t.year));
+  const first = tiles.length ? Math.min(...tiles.map(t => t.year)) : story.own.year;
   return `
   <section aria-labelledby="past-h">
     <h2 id="past-h">${esc(nameNoYear(cfg))} through the years</h2>
-    <p class="note">${yearsN(editions.length)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
+    <p class="note">${yearsN(editions.length || 1)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
     <ul class="ribbon">
 ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
     </ul>

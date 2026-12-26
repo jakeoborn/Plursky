@@ -696,6 +696,34 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "edc-thailand-2027",
+    officialEvent: {
+      website: "https://thailand.edc.com/en/",
+      observedAt: "2026-12-24"
+    },
+    name: "EDC Thailand 2027",
+    shortName: "EDC Thailand",
+    brand: "EDC",
+    tagline: "Under the Electric Sky in Phuket",
+    location: "Rhythm Park · Phuket, Thailand",
+    locationShort: "Rhythm Park",
+    dates: "Dec 17–19, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://thailand.edc.com/en/",
+        observedAt: "2026-12-24"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#2dd4bf",
+  emoji: "🏝️",
+  region: "Asia"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",
@@ -2692,7 +2720,7 @@ function attendWindow(a, fid, savedIds) {
     if (Array.isArray(saved) && !saved.includes(w.with)) return whole;
     var partner = _attendLineup(fid).find(x => x.id === w.with);
     var back = all[w.with];
-    if (!partner || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
+    if (!partner || sameSet(a, partner) || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
   }
   return {
     start: w.start,
@@ -2753,14 +2781,17 @@ function acceptClash(a, b) {
 function attendOverlaps(a, b, fid, savedIds) {
   return overlaps(attendWindow(a, fid, savedIds), attendWindow(b, fid, savedIds));
 }
+function sameSet(a, b) {
+  return !!a && !!b && a.id !== b.id && !!a.stage && a.stage === b.stage && a.day === b.day && !!a.start && a.start === b.start && !!a.end && a.end === b.end && (a.weekend || null) === (b.weekend || null);
+}
 function setsClash(a, b, fid, savedIds) {
-  return attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b);
+  return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b);
 }
 function setsOverlapAccepted(a, b, fid, savedIds) {
-  return attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b);
+  return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b);
 }
 function splitRange(a, b) {
-  if (!a || !b || !a.start || !a.end || !b.start || !b.end) return {
+  if (!a || !b || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return {
     first: null,
     second: null,
     lo: 0,
@@ -3630,7 +3661,7 @@ function _schedNightMin(t) {
   return (h < 8 ? h + 24 : h) * 60 + m;
 }
 function _schedClash(a, b) {
-  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end) return false;
+  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return false;
   var wa = a.weekend,
     wb = b.weekend;
   if (wa && wb && wa !== "both" && wb !== "both" && wa !== wb) return false;

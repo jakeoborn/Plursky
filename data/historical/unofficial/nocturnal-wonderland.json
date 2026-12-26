@@ -49,5 +49,39 @@
         "Sunday"
       ]
     ]
+  },
+  "nocturnal-wonderland-2016": {
+    "festivalId": "nocturnal-wonderland",
+    "name": "Nocturnal Wonderland 2016",
+    "year": 2016,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2016-09-02",
+        "Friday"
+      ],
+      [
+        "2016-09-03",
+        "Saturday"
+      ],
+      [
+        "2016-09-04",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The set-times graphics leave out a few acts the festival's own lineup page billed (hosted stage brands and one late addition); they are kept from that page with no set time.",
+      "sameAs": {
+        "Clips X Ahoy B2B Hype Turner": "Chips X Ahoy, Hype Turner"
+      }
+    },
+    "billingSpellings": {
+      "Coon": "Coone",
+      "Pulsator": "Pulsatorz",
+      "Zach Hill": "Zack Hill"
+    },
+    "billingSpellingsWhy": "The graphics print \"Coon\", \"Pulsator\" and \"Zach Hill\" for the acts the festival's own lineup page bills as Coone, Pulsatorz and Zack Hill; each is one letter off."
   }
 }

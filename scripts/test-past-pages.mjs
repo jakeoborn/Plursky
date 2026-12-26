@@ -153,5 +153,29 @@ if (sample) {
   check(!!html && problems(row, html).length === 0 && problems(row, html.replace('>Bill from 19:30<', '>19:30<')).length > 0, "mutation not caught: a shared bill's start as an act's own");
 }
 
+{ // A street address is printed only where venue-addresses.json has one, in the text and the event data alike.
+  const ADDR = H('venue-addresses.json').editions;
+  const addressProblems = (id, html) => {
+    const out = [], want = ADDR[id]?.address;
+    const ev = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])).find(x => x['@type'] === 'MusicEvent');
+    const { '@type': type, ...got } = ev?.location?.address || {};
+    if (!want) { if (type) out.push('an address with no source'); return out; }
+    if (type !== 'PostalAddress' || JSON.stringify(got) !== JSON.stringify(want)) out.push('event address');
+    if (ev?.location?.name !== ADDR[id].venue) out.push('venue name');
+    const meta = unesc((/<p class="meta">([^<]*)/.exec(html) || [])[1] || '');
+    for (const v of [want.streetAddress, want.addressLocality, want.addressRegion, want.postalCode]) if (v && !meta.includes(v)) out.push(`"${v}" not shown`);
+    return out;
+  };
+  const page = id => readFileSync(join(ROOT, 'past', id, 'index.html'), 'utf8');
+  for (const [id, a] of Object.entries(ADDR)) {
+    check(dirs.has(id), `${id} has an address but no page`);
+    check([a.editionSource, ...(a.addressSources || [])].every(u => /^https:\/\//.test(u || '')) && a.addressSources?.length > 0, `${id}: address without a source link`);
+  }
+  for (const id of dirs) { const p = addressProblems(id, page(id)); check(!p.length, `${id}: ${p.join('; ')}`); }
+  const [id] = Object.keys(ADDR), bare = [...dirs].find(d => !ADDR[d] && page(d).includes('"@type": "Place"'));
+  check(addressProblems(id, page(id).replace(ADDR[id].address.streetAddress, '1 Wrong St')).length > 0, 'mutation not caught: a wrong street');
+  check(addressProblems(bare, page(bare).replace('"@type": "Place",', '"@type": "Place", "address": {"@type": "PostalAddress"},')).length > 0, 'mutation not caught: an unsourced address');
+}
+
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 7 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 9 mutations caught)`);

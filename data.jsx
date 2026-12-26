@@ -760,6 +760,33 @@ const FESTIVALS_REGISTRY = [
     region:    "North America",
   },
   {
+    // ── EDC Thailand 2027 — Rhythm Park, Phuket ──
+    // Added 2026-12-24 as a gated preview. SOURCE thailand.edc.com/en/, read
+    // 2026-12-24: the page title is "EDC Thailand | December 17+18+19, 2027 |
+    // Rhythm Park" and the page says "EDC Thailand returns in 2027", with an
+    // info sign-up. LINEUP NOT ANNOUNCED: the site's lineup and set-times
+    // pages still answer for 2026, and that lineup is never reused here.
+    // Tickets, stages, map and hours are not loaded either.
+    config: {
+      id:        "edc-thailand-2027",
+      officialEvent: { website: "https://thailand.edc.com/en/", observedAt: "2026-12-24" },
+      name:      "EDC Thailand 2027",
+      shortName: "EDC Thailand",
+      brand:     "EDC",
+      tagline:   "Under the Electric Sky in Phuket",
+      location:  "Rhythm Park · Phuket, Thailand",
+      locationShort: "Rhythm Park",
+      dates:     "Dec 17–19, 2027",
+      year:      2027,
+      // Night Print accent not measured for the 2027 site yet (accent null = neutral print).
+      print: { accent: null, source: { url: "https://thailand.edc.com/en/", observedAt: "2026-12-24" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
+    },
+    available: false,
+    accent:    "#2dd4bf",
+    emoji:     "🏝️",
+    region:    "Asia",
+  },
+  {
     // ── EDC Las Vegas 2027 — Las Vegas Motor Speedway, Las Vegas NV ──
     // Added 2026-11-16 as a gated preview (Jake's field-test target).
     // SOURCE lasvegas.edc.com, read 2026-11-16: two weekends, "Dusk" May
@@ -3161,7 +3188,8 @@ function attendWindow(a, fid, savedIds) {
   // act while its raw saved id stays, see savedInLineup), still on the same
   // festival night (an update can move it to another night or weekend while
   // its clock times still contain the old half: Codex P2 on #335), and still
-  // carry its own valid half pointing back here. Otherwise the user's plan for this set
+  // carry its own valid half pointing back here. Two acts in one shared slot
+  // are one set, so a split between them never holds. Otherwise the user's plan for this set
   // is the whole set again: clash, status and reminders follow it. The stored
   // windows are kept, not deleted, the way an orphan saved id is kept.
   if (w.with) {
@@ -3169,7 +3197,7 @@ function attendWindow(a, fid, savedIds) {
     if (Array.isArray(saved) && !saved.includes(w.with)) return whole;
     const partner = _attendLineup(fid).find(x => x.id === w.with);
     const back = all[w.with];
-    if (!partner || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
+    if (!partner || sameSet(a, partner) || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
   }
   return { start: w.start, end: w.end, partial: true, with: w.with || null };
 }
@@ -3205,20 +3233,26 @@ function acceptClash(a, b) {
 }
 // Overlap of what the user will actually attend.
 function attendOverlaps(a, b, fid, savedIds) { return overlaps(attendWindow(a, fid, savedIds), attendWindow(b, fid, savedIds)); }
+// Two acts billed on their own that share one printed slot (a B2B): one stage,
+// one start, one end. That is one set, so being at one is being at both.
+function sameSet(a, b) {
+  return !!a && !!b && a.id !== b.id && !!a.stage && a.stage === b.stage && a.day === b.day
+    && !!a.start && a.start === b.start && !!a.end && a.end === b.end && (a.weekend || null) === (b.weekend || null);
+}
 // THE clash predicate: the attend windows overlap and the pair is not accepted.
-function setsClash(a, b, fid, savedIds) { return attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b); }
+function setsClash(a, b, fid, savedIds) { return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b); }
 // Kept both: they still overlap, by the user's choice.
-function setsOverlapAccepted(a, b, fid, savedIds) { return attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b); }
+function setsOverlapAccepted(a, b, fid, savedIds) { return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b); }
 // The split of an overlapping pair at `switchMin`: the set that starts first
 // keeps [its start, switch), the other keeps [switch, its end]. Both halves
 // must be non-empty or attendWindow drops the window and the clash survives
 // the confirm (Codex P1 on #335: two sets starting together made a zero-length
 // first half). So the range is [max(later start, first start + step),
 // min(earlier end, second end - step)]; `ok` is false when no such split
-// exists (or either set is missing or untimed) and no split is offered.
+// exists (or either set is missing or untimed, or the two are one shared set) and no split is offered.
 // Default: the low end.
 function splitRange(a, b) {
-  if (!a || !b || !a.start || !a.end || !b.start || !b.end) return { first: null, second: null, lo: 0, hi: -1, def: 0, ok: false };
+  if (!a || !b || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return { first: null, second: null, lo: 0, hi: -1, def: 0, ok: false };
   // Same start and end: the lower id goes first, so argument order never
   // decides which set keeps the early half (a tie-break is a policy).
   const [first, second] = [a, b].sort((x, y) => toNightMin(x.start) - toNightMin(y.start) || toNightMin(x.end) - toNightMin(y.end) || String(x.id).localeCompare(String(y.id)));
@@ -4039,7 +4073,7 @@ function _applyScheduleOverlays(sets) {
 // overlaps() rule, which only ever sees one day of one weekend's lineup.
 function _schedNightMin(t) { const [h, m] = t.split(":").map(Number); return (h < 8 ? h + 24 : h) * 60 + m; }
 function _schedClash(a, b) {
-  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end) return false;
+  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return false;
   const wa = a.weekend, wb = b.weekend;
   if (wa && wb && wa !== "both" && wb !== "both" && wa !== wb) return false;
   return _schedNightMin(a.start) < _schedNightMin(b.end) && _schedNightMin(b.start) < _schedNightMin(a.end);

@@ -97,6 +97,14 @@ function checkPage(entry, html, { verified }) {
   const names = [...new Set((DS[id]?.artists || []).map(a => a.name).filter(Boolean))];
   const text = visibleText(html);
 
+  // Each stage's sets run in the order of the night: a set before 08:00 comes
+  // after the evening's, dated the next day.
+  for (const [, list] of html.matchAll(/<ul class="sets">([\s\S]*?)<\/ul>/g)) {
+    const at = [...list.matchAll(/<time datetime="([^"]+)">/g)].map(m => m[1]);
+    const wrong = at.findIndex((t, i) => i && t < at[i - 1]);
+    if (wrong > 0) { out.push(`a stage lists ${at[wrong]} after ${at[wrong - 1]}`); break; }
+  }
+
   // "Checked on" (SPEC-206 C): derived here from the data, not from the
   // generator's helper. The stamp must be the newest recorded read of a source
   // the page links, so it can never be newer than a real check, and a page
@@ -162,7 +170,10 @@ function checkPage(entry, html, { verified }) {
   // "lineup coming", never a count, and never the look-back.
   const pageYear = +id.slice(-4);
   const calYears = CAL.filter(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year < pageYear && !HIST.some(h => h.festivalId === e.festivalId && h.year === e.year));
-  if (!!(past.length || calYears.length) !== shown) out.push(`past-editions section present=${shown}, library has ${past.length}, calendar ${calYears.length} more`);
+  // A first edition the library already holds (its own year, kept from its
+  // live schedule) still shows the section, for its own tile.
+  const ownYear = HIST.some(e => e.festivalId === id.replace(/-\d{4}$/, '') && e.year === pageYear);
+  if (!!(past.length || calYears.length || ownYear) !== shown) out.push(`past-editions section present=${shown}, library has ${past.length}, calendar ${calYears.length} more, own year ${ownYear}`);
   for (const e of calYears) {
     const line = pastLines.find(l => l.includes(`${e.name} —`));
     if (!line) { out.push(`past editions do not list the dates-only year "${e.name}"`); continue; }

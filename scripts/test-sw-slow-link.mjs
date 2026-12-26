@@ -57,7 +57,7 @@ const ok = (cond, msg) => { if (cond) { passes++; console.log(`  ✓ ${msg}`); }
 const SLOW_MS = 6000;
 function startServer(swBody) {
   const held = [];
-  const state = { marker: 'm0', held: 0, _mode: 'normal',
+  const state = { marker: 'm0', held: 0, builds: 0, _mode: 'normal',
     get mode() { return this._mode; },
     // Leaving 'hold' drops the held sockets: the browser keeps only six
     // HTTP/1.1 connections per host, and six held ones would queue every
@@ -68,6 +68,7 @@ function startServer(swBody) {
     let path = decodeURIComponent(url.pathname);
     if (path === '/' || path === '') path = '/index.html';
     const file = join(ROOT, path);
+    if (path.startsWith('/build/')) state.builds++;
     const send = () => {
       if (path === '/sw.js') {
         res.writeHead(200, { 'content-type': TYPES['.js'], 'cache-control': 'no-store' });
@@ -155,9 +156,12 @@ try {
     ok(up, 'first visit mounts and the worker caches the app');
 
     // 2. fast network wins: a new index.html marker reaches the page.
-    state.marker = 'm1';
+    state.marker = 'm1'; state.builds = 0;
     await p.goto(APP_URL(port), { waitUntil: 'domcontentloaded' });
     ok(await mounted(p, 20000) && await marker(p) === 'm1', 'a network inside the deadline still serves the fresh index.html (deploys propagate)');
+
+    await p.waitForTimeout(1500);
+    ok(state.builds === 0, `the app's own versioned scripts are not downloaded again on a second open (${state.builds})`);
 
     // 1. held network: the saved copy answers.
     state.mode = 'hold'; state.marker = 'm2';
