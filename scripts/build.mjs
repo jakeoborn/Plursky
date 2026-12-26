@@ -33,6 +33,7 @@ const COPY = [
   // Credits ledger only: festival-gallery/ photos are not bundled; the app
   // loads them from plursky.com (home.jsx festivalGallerySrc).
   'data/festival-gallery.js',
+  'data/festival-safety.js',
   'data/world-dots.js',
   'data/plan-share-contract.js',
   // The Artists directory and career slices: shipped, loaded on demand, never precached.
