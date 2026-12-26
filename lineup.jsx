@@ -472,7 +472,7 @@ function LineupOverview({ sets, savedSet, liveNight, stageFilter, onStage }) {
         })}
         <span />
         <div aria-hidden="true" style={{ position: "relative", height: 16 }}>
-          {ticks.map(m => <span key={m} className="duo-data-s duo-ink3" style={{ position: "absolute", left: pct(m), top: 4, transform: m === t0 ? "none" : m === t1 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 11, lineHeight: "12px", whiteSpace: "nowrap" }}>{tick(m)}</span>)}
+          {ticks.map(m => <span key={m} data-fixed-type className="duo-data-s duo-ink3" style={{ position: "absolute", left: pct(m), top: 4, transform: m === t0 ? "none" : m === t1 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 11, lineHeight: "12px", whiteSpace: "nowrap" }}>{tick(m)}</span>)}
         </div>
       </div>
     </div>

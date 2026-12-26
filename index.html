@@ -161,9 +161,10 @@
      Apple's own apps), avatar initials, stamps, the career chart's figures and years,
      the time grid (blocks are as tall as their sets), and poster headlines,
      which already fill the width of the screen. */
-  html[data-text-size] :is(svg,.ps-tabbar,.duo-av,.np-stamp,.hist-stamp,.cr-axis,.cr-stats,.np-rot,[data-grid-scroll],.np-word,.np-strip-word,.np-claim,.np-jt,.lp-word,.lp-tname,.lp-cells dd,.hist-year,.hist-libyear,.hist-libname,.hist-fname,.hist-pass-n,[data-artist-hero-name]){-webkit-text-size-adjust:100%}
-  /* A list row's time column is a fixed width, so it grows with its text. */
+  html[data-text-size] :is(svg,[data-fixed-type],.ps-tabbar,.duo-av,.np-stamp,.hist-stamp,.cr-axis,.cr-stats,.np-rot,[data-grid-scroll],.np-word,.np-strip-word,.np-claim,.np-jt,.lp-word,.lp-tname,.lp-cells dd,.hist-year,.hist-libyear,.hist-libname,.hist-fname,.hist-pass-n,[data-artist-hero-name]){-webkit-text-size-adjust:100%}
+  /* Fixed-width boxes that hold reading text grow with it. */
   html[data-text-size] [data-set-time]{width:calc(61px*var(--text-scale))!important}
+  html[data-text-size] [data-career-partners] button{width:calc(88px*var(--text-scale))!important}
   html,body{width:100%;min-height:100%;background:var(--paper);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;color:var(--ink);overflow-x:hidden}
   body{display:flex;align-items:stretch;justify-content:stretch;padding:0;min-height:100vh;min-height:100dvh}
   /* #116: once the app mounts it is one fixed shell that scrolls inside

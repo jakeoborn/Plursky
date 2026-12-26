@@ -18,7 +18,7 @@ jobs:
         run: |
           python3 - <<'P'
           p='ios/App/App/public/index.html'; s=open(p).read()
-          seed='''<script>(function(){var s=function(a,b){localStorage.setItem(a,b)};s('onboarded','v1');s('user_name','Sam');['cloud_nudge_seen','ft_guide_seen','notif_nudge_dismissed','plursky_recap_seen_v1','plursky_landing_migrated_v1'].forEach(function(x){s(x,'1')});s('active_festival_id','edc-lv-2026');s('active_festival_explicit','1');s('plursky_last_festival_id','edc-lv-2026');s('edc-lv-2026_saved_v1',JSON.stringify(['n4','k1','k6']));
+          seed='''<script>(function(){var tq=(String(window.__PLURSKY_QA_PARAMS__||'').match(/tab=(\\w+)/)||[])[1];if(tq)history.replaceState(null,'','?f=decadence-arizona-2026&tab='+tq);var s=function(a,b){localStorage.setItem(a,b)};s('onboarded','v1');s('user_name','Sam');['cloud_nudge_seen','ft_guide_seen','notif_nudge_dismissed','plursky_recap_seen_v1','plursky_landing_migrated_v1'].forEach(function(x){s(x,'1')});s('active_festival_id','edc-lv-2026');s('active_festival_explicit','1');s('plursky_last_festival_id','edc-lv-2026');s('edc-lv-2026_saved_v1',JSON.stringify(['n4','k1','k6']));
           var q=function(e){return document.querySelector(e)};
           var rep=function(why){var T=window.PlurskyTextSize,f=function(e){var n=q(e);if(!n)return null;var c=getComputedStyle(n);return [c.fontSize,T.px(n),c.lineHeight,n.style.fontSize,n.dataset.fitBase||'',Math.round(n.getBoundingClientRect().height)]};
           var b=0,t=0;document.querySelectorAll('[data-fit-words],.duo-name').forEach(function(n){t++;if(n.style.overflowWrap==='anywhere')b++});
@@ -37,17 +37,17 @@ jobs:
           xcrun simctl boot $U; xcrun simctl bootstatus $U
           APP=$(find /tmp/dd/Build/Products -name App.app -maxdepth 3 | head -1)
           xcrun simctl install $U "$APP"
-          for size in large extra-extra-extra-large accessibility-extra-large; do
+          for size in large extra-extra-extra-large; do
             xcrun simctl ui $U content_size $size
-            for tab in home lineup memories me; do
+            for tab in home lineup me; do
               xcrun simctl terminate $U com.plursky.app 2>/dev/null || true
               (xcrun simctl launch --console-pty $U com.plursky.app -plurskyInitialTab $tab > /tmp/out/$size-$tab.log 2>&1 &)
-              sleep 13
+              sleep 17
               xcrun simctl io $U screenshot --type=jpeg /tmp/out/$size-$tab.jpg
             done
           done
           # The setting changed while the app is open.
-          xcrun simctl ui $U content_size extra-large; sleep 5
+          xcrun simctl ui $U content_size extra-large; sleep 8
           xcrun simctl io $U screenshot --type=jpeg /tmp/out/live-xl-me.jpg
           grep -ho "TSPROBE.*" /tmp/out/*.log || (tail -20 /tmp/out/large-home.log; true)
       - name: Print shots

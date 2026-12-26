@@ -764,6 +764,7 @@ function LineupOverview({
     }
   }, ticks.map(m => React.createElement("span", {
     key: m,
+    "data-fixed-type": true,
     className: "duo-data-s duo-ink3",
     style: {
       position: "absolute",
