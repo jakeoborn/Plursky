@@ -3751,7 +3751,7 @@ function TonightsPlan({
     style: {
       margin: "10px 0 0"
     }
-  }));
+  }), plan.length > 0 && React.createElement(PhotoCreditLink, null));
 }
 function PlanRow({
   entry,

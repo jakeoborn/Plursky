@@ -384,6 +384,7 @@ function NightWizard({ state, setState, onClose }) {
                 </div>
               </div>
             )}
+            <PhotoCreditLink />
           </>
         )}
       </div>
@@ -2772,6 +2773,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
           {unplaced.length > 0 && (
             <GridUnplacedGroup width={boxW} sets={unplaced} state={state} setState={setState} />
           )}
+          <PhotoCreditLink style={{ position: "sticky", left: 0, width: boxW, paddingBottom: 24 }} />
         </div>
       </div>
     </div>

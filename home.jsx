@@ -2469,6 +2469,7 @@ function TonightsPlan({ plan, state, setState }) {
       {NOW.night != null && (
         <KeepAlertsRows acts={activeLineup(state.saved).filter(a => a.day === NOW.night)} saved={state.saved} style={{ margin: "10px 0 0" }} />
       )}
+      {plan.length > 0 && <PhotoCreditLink />}
     </>
   );
 }

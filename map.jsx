@@ -3125,6 +3125,7 @@ function MapScreen({ state, setState }) {
                         <div className="duo-body-s duo-ink2" style={{ fontWeight: 400 }}>Try an artist name, a stage, or a genre.</div>
                       </div>
                     )}
+                    {artistMatches.length > 0 && <PhotoCreditLink />}
                   </div>
                 </div>
               )}
@@ -7831,6 +7832,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           See all {sets.length} sets ↓
         </button>
       )}
+      <PhotoCreditLink />
       </div>
     </div>
   );

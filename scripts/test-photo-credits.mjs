@@ -37,6 +37,22 @@ for (const [n, s] of jsx) if (/<PhotoCredit\b/.test(s)) bad.push(`${n}.jsx: a cr
 // Every screen that shows ledger photos carries the text link at its foot.
 const LINKED = { artist: '<PhotoCreditLink artist={activeName} />', home: '<PhotoCreditLink', lineup: '<PhotoCreditLink', artists: '<PhotoCreditLink', app: '<PhotoCreditLink', landing: 'data-photo-credits-link' };
 for (const [n, link] of Object.entries(LINKED)) if (!read(`${n}.jsx`).includes(link)) bad.push(`${n}.jsx shows ledger photos without the Photo credits link`);
+// And so does every part of the app that draws a face: in itself, or in the
+// screen it sits in.
+const INSIDE = { F1TonightHero: 'HomeScreen', FriendLineupBanner: 'HomeScreen', PostFestivalRecap: 'HomeScreen', DuoPlanCard: 'HomeScreen', DuoStageBoard: 'HomeScreen', NpSaved: 'HomeScreen', FollowedNudge: 'SpotifyScreen', GridSetBlock: 'TimelineGrid', PlanRow: 'TonightsPlan' };
+const LINK = /<PhotoCreditLink\b|data-photo-credits-link/, FACE = /<(?:DuoAvatar|DuoFace|ArtistSwatch)\b|\buseArtistPhoto\(/;
+function faceless(files) {
+  const parts = new Map(), out = []; let faces = 0;
+  for (const s of files) { const at = [...s.matchAll(/^(?:async )?function (\w+)/gm)]; at.forEach((m, i) => parts.set(m[1], s.slice(m.index, at[i + 1]?.index))); }
+  for (const [n, s] of parts) if (/^[A-Z]/.test(n) && FACE.test(s)) { faces++; if (!LINK.test(s) && !LINK.test(parts.get(INSIDE[n]) || '')) out.push(`${n} draws artist photos with no Photo credits link on its screen`); }
+  return [out, faces];
+}
+const APP = ['app', 'artist', 'artists', 'home', 'landing', 'lineup', 'map', 'spotify'].map(n => read(`${n}.jsx`)), [unlinked, faces] = faceless(APP);
+bad.push(...unlinked);
+for (const [n, i] of [['TimelineGrid', 5], ['SpotifyScreen', 7], ['StageLineupSheet', 6], ['OnbSchedulePreview', 0]]) { // each link is needed
+  const from = APP[i].indexOf(`function ${n}(`), at = APP[i].indexOf('<PhotoCreditLink', from), cut = APP.with(i, APP[i].slice(0, at) + '<No' + APP[i].slice(at + 1));
+  if (from < 0 || at < 0 || !faceless(cut)[0].length) bad.push(`a lost link is not noticed: ${n}`);
+} if (faces < 14) bad.push(`only ${faces} parts with faces read (the scan broke?)`);
 for (const f of Object.keys(WORDING)) if (!want.some(([, x]) => x.includes(`Credit: ${WORDING[f]}`))) bad.push(`data/photo-attribution.json: ${f} belongs to no photo`);
 // And every web page that shows one.
 for (const dir of ['artists', 'f', 'genres', 'past', 'welcome']) for (const e of readdirSync(join(ROOT, dir), { recursive: true })) {

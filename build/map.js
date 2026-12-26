@@ -4191,7 +4191,7 @@ function MapScreen({
       style: {
         fontWeight: 400
       }
-    }, "Try an artist name, a stage, or a genre.")))), !search && sheetMode === "half" && React.createElement(React.Fragment, null, React.createElement("div", {
+    }, "Try an artist name, a stage, or a genre.")), artistMatches.length > 0 && React.createElement(PhotoCreditLink, null))), !search && sheetMode === "half" && React.createElement(React.Fragment, null, React.createElement("div", {
       style: {
         padding: "0 10px 8px",
         display: "flex",
@@ -10785,7 +10785,7 @@ function StageLineupSheet({
       marginTop: 2,
       padding: "0 4px"
     }
-  }, "See all ", sets.length, " sets ↓")));
+  }, "See all ", sets.length, " sets ↓"), React.createElement(PhotoCreditLink, null)));
 }
 function _crewRowToThreadItem(row, myPid) {
   return {

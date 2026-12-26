@@ -484,6 +484,7 @@ function SpotifyScreen({ state, setState }) {
             )}
           </div>
         )}
+        <PhotoCreditLink style={{ paddingTop: 20 }} />
       </ScrollBody>
     </Screen>
   );

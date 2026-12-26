@@ -147,7 +147,7 @@ h3 { font-family:var(--f-title); font-weight:800; font-size:21px; letter-spacing
 .hero.act h1 { font-size:clamp(26px,min(15.5vw,calc(138vw / var(--w))),124px); line-height:.94; max-width:none; margin:0 0 14px; text-wrap:balance; }
 .hero.act dl.stats { display:grid; grid-template-columns:repeat(4,auto); justify-content:space-between; gap:14px 12px; margin:22px 0 24px; }
 .hero.act dl.stats div { justify-content:flex-end; }
-.hero.act dl.stats dd { font-size:clamp(23px,6.6vw,44px); }
+.hero.act dl.stats dd { font-size:clamp(23px,6.6vw,44px); white-space:nowrap; }
 .hero.act dl.stats dt { font-size:12.5px; line-height:1.25; margin-top:3px; }
 .hero.pix figure.pic { position:absolute; inset:0 0 auto; width:100%; margin:0; }
 .hero.pix figure.pic img { width:100%; height:auto; aspect-ratio:1/1.04; object-fit:cover; object-position:var(--fp,50% 20%); border-radius:0; background:none; filter:brightness(.86); -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 94%); mask-image:linear-gradient(180deg,#000 50%,transparent 94%); }

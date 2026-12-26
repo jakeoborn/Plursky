@@ -124,6 +124,10 @@ function OnbSchedulePreview() {
     }) : React.createElement("path", {
       d: "M12 5 V19 M5 12 H19"
     })))));
+  }), React.createElement(PhotoCreditLink, {
+    style: {
+      padding: 0
+    }
   }));
 }
 function OnbCardPreview({

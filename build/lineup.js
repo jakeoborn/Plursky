@@ -611,7 +611,7 @@ function NightWizard({
     }
   }), React.createElement("span", {
     className: "duo-label duo-sun"
-  }, "Sunrise"))))));
+  }, "Sunrise"))), React.createElement(PhotoCreditLink, null))));
 }
 function stageLaneHue(stageId) {
   var i = (typeof STAGES !== "undefined" ? STAGES : []).findIndex(s => s.id === stageId);
@@ -3931,6 +3931,13 @@ function TimelineGrid({
       sets: unplaced,
       state: state,
       setState: setState
+    }), React.createElement(PhotoCreditLink, {
+      style: {
+        position: "sticky",
+        left: 0,
+        width: boxW,
+        paddingBottom: 24
+      }
     }))))
   );
 }

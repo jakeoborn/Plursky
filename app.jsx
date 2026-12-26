@@ -92,6 +92,7 @@ function OnbSchedulePreview() {
           </div>
         );
       })}
+      <PhotoCreditLink style={{ padding: 0 }} />
     </div>
   );
 }

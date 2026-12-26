@@ -848,7 +848,11 @@ function SpotifyScreen({
         color: srcColor
       }
     }, srcLabel));
-  })))));
+  }))), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingTop: 20
+    }
+  })));
 }
 var _INSOMNIAC_FEST = /^(edc|beyond-wonderland|nocturnal-wonderland|escape-|countdown-|dreamstate-|wasteland-|project-glow|hard-summer|lost-in-dreams)/;
 function _isInsomniacFest() {
