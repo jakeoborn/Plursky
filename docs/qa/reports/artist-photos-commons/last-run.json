@@ -1,91 +1,7306 @@
 {
- "ranAt": "2026-11-10T23:27:45.377Z",
- "scope": "decadence-colorado-2026",
+ "ranAt": "2026-12-26T19:11:24.819Z",
+ "scope": "catalog",
  "width": 480,
- "considered": 18,
- "added": 1,
+ "total": 13139,
+ "offset": 0,
+ "nextOffset": 3300,
+ "considered": 2980,
+ "added": 379,
  "skipped": {
-  "no-music-item": 8,
-  "ambiguous": 1,
-  "no-image": 7,
-  "license-not-admitted": 1
+  "no-item": 2236,
+  "no-image": 175,
+  "ambiguous": 120,
+  "no-music-item": 23,
+  "wrong-era": 5,
+  "no-usable-credit": 24,
+  "commons-not-a-portrait": 2,
+  "license-not-admitted": 13,
+  "ledger-refused": 1,
+  "commons-licence-unreviewed": 2
  },
  "addedRows": [
   {
-   "artist": "Zeds Dead",
-   "wikidata": "Q3005564",
+   "artist": "2 Chainz",
+   "wikidata": "Q129668",
+   "license": "CC-BY-2.0",
+   "author": "demxx",
+   "description": "American rapper (born 1977)"
+  },
+  {
+   "artist": "2 Minutos",
+   "wikidata": "Q3598718",
+   "license": "CC-BY-2.0",
+   "author": "Carlos Varela",
+   "description": "Argentine musical group"
+  },
+  {
+   "artist": "2000 and One",
+   "wikidata": "Q2364313",
+   "license": "CC-BY-3.0",
+   "author": "SLAM productions",
+   "description": "Dutch record producer and club DJ"
+  },
+  {
+   "artist": "21 Savage",
+   "wikidata": "Q25095399",
+   "license": "CC-BY-2.0",
+   "author": "Ralph Arvesen",
+   "description": "British rapper (born 1992)"
+  },
+  {
+   "artist": "24kGoldn",
+   "wikidata": "Q83751918",
+   "license": "CC-BY-SA-4.0",
+   "author": "Kpapa111111",
+   "description": "American rapper and singer-songwriter (born 2000)"
+  },
+  {
+   "artist": "257ers",
+   "wikidata": "Q218269",
+   "license": "CC-BY-SA-2.0",
+   "author": "Selfmade Records",
+   "description": "German hip-hop band"
+  },
+  {
+   "artist": "3 Are Legend",
+   "wikidata": "Q28406545",
+   "license": "CC-BY-SA-4.0",
+   "author": "Q1q2q3qwertz",
+   "description": "EDM Supergroup"
+  },
+  {
+   "artist": "30Y",
+   "wikidata": "Q956804",
+   "license": "CC-BY-SA-2.0",
+   "author": "macskapocs",
+   "description": "Hungarian alternative rock band"
+  },
+  {
+   "artist": "4444 Of A Kind",
+   "wikidata": "Q1151262",
    "license": "CC-BY-SA-3.0",
-   "author": "NSR257"
+   "author": "Unterstrichmoepunterstrich",
+   "description": "Dutch hardstyle duo"
+  },
+  {
+   "artist": "A Flock Of Seagulls",
+   "wikidata": "Q300409",
+   "license": "CC-BY-SA-2.0",
+   "author": "Andrew Hurley",
+   "description": "English new wave band"
+  },
+  {
+   "artist": "A. G. Cook",
+   "wikidata": "Q18763975",
+   "license": "CC-BY-SA-3.0",
+   "author": "hinnk",
+   "description": "British music producer (born 1990)"
+  },
+  {
+   "artist": "A-lusion",
+   "wikidata": "Q278062",
+   "license": "CC-BY-SA-3.0",
+   "author": "_moep_",
+   "description": "Dutch record producer and club DJ"
+  },
+  {
+   "artist": "A Perfect Circle",
+   "wikidata": "Q300519",
+   "license": "CC-BY-2.0",
+   "author": "Carlos Montes",
+   "description": "American rock supergroup"
+  },
+  {
+   "artist": "A Tribe Called Red",
+   "wikidata": "Q4660300",
+   "license": "CC-BY-2.0",
+   "author": "The Come Up Show",
+   "description": "Indigenous electronic music group"
+  },
+  {
+   "artist": "Ace Aura",
+   "wikidata": "Q108909134",
+   "license": "CC-BY-SA-4.0",
+   "author": "Landon Fleury",
+   "description": "American DJ and music producer"
+  },
+  {
+   "artist": "Act of Rage",
+   "wikidata": "Q117460179",
+   "license": "CC-BY-3.0",
+   "author": "Medusa Festival",
+   "description": "Dutch hardstyle DJ and producer"
+  },
+  {
+   "artist": "Action Bronson",
+   "wikidata": "Q2823641",
+   "license": "CC-BY-2.0",
+   "author": "Jordan Uhl",
+   "description": "American rapper (born 1983)"
+  },
+  {
+   "artist": "Adam Deitch",
+   "wikidata": "Q4678961",
+   "license": "CC-BY-SA-4.0",
+   "author": "Evarmg",
+   "description": "American record producer"
+  },
+  {
+   "artist": "Addison Rae",
+   "wikidata": "Q83739405",
+   "license": "CC-BY-4.0",
+   "author": "Raph_PH",
+   "description": "American singer (born 2000)"
+  },
+  {
+   "artist": "Adéla",
+   "wikidata": "Q131629817",
+   "license": "CC-BY-4.0",
+   "author": "Saturnmondays",
+   "description": "Slovak singer-songwriter and dancer (born 2003)"
+  },
+  {
+   "artist": "Adept",
+   "wikidata": "Q356329",
+   "license": "CC0-1.0",
+   "author": "BiblioteKarin",
+   "description": "Swedish metalcore band"
+  },
+  {
+   "artist": "Adrian Lux",
+   "wikidata": "Q3480156",
+   "license": "CC-BY-3.0",
+   "author": "Adam Rindy",
+   "description": "DJ and music producer"
+  },
+  {
+   "artist": "Afrodeutsche",
+   "wikidata": "Q107349168",
+   "license": "CC-BY-SA-4.0",
+   "author": "Duk3L1xon",
+   "description": "British born Ghanaian-Russian-German composer, producer and DJ"
+  },
+  {
+   "artist": "Against Me!",
+   "wikidata": "Q181684",
+   "license": "Public-Domain",
+   "author": "R1vers",
+   "description": "American punk rock band"
+  },
+  {
+   "artist": "Agnes Nunes",
+   "wikidata": "Q120514233",
+   "license": "CC-BY-SA-2.0",
+   "author": "Festival Sensacional",
+   "description": "Brazilian singer and composer"
+  },
+  {
+   "artist": "Agoria",
+   "wikidata": "Q395464",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sylvain lasco",
+   "description": "French record producer"
+  },
+  {
+   "artist": "AJ Tracey",
+   "wikidata": "Q24572559",
+   "license": "CC-BY-SA-4.0",
+   "author": "Jwslubbock",
+   "description": "British rapper, singer and record producer from London"
+  },
+  {
+   "artist": "ALDOUS HARDING",
+   "wikidata": "Q28943563",
+   "license": "CC-BY-2.0",
+   "author": "Bruce",
+   "description": "New Zealand musician"
+  },
+  {
+   "artist": "Alec Benjamin",
+   "wikidata": "Q19560068",
+   "license": "CC-BY-SA-4.0",
+   "author": "Atlantic Records",
+   "description": "American singer-songwriter"
+  },
+  {
+   "artist": "Alex Cameron",
+   "wikidata": "Q27915331",
+   "license": "CC-BY-2.0",
+   "author": "Julio Enriquez",
+   "description": "Australian singer"
+  },
+  {
+   "artist": "Alex Clare",
+   "wikidata": "Q950204",
+   "license": "CC-BY-SA-3.0",
+   "author": "Krd",
+   "description": "British singer-songwriter"
+  },
+  {
+   "artist": "Alex G",
+   "wikidata": "Q20709155",
+   "license": "CC-BY-SA-4.0",
+   "author": "Conan00",
+   "description": "multi-instrumentalist, singer, and songwriter from Philadelphia"
+  },
+  {
+   "artist": "Alex Gaudino",
+   "wikidata": "Q428406",
+   "license": "CC-BY-SA-2.0",
+   "author": "Tom Godber (masochismtango)",
+   "description": "Italian DJ and record producer"
+  },
+  {
+   "artist": "Alex Lahey",
+   "wikidata": "Q28530092",
+   "license": "CC-BY-2.0",
+   "author": "Andy Witchger",
+   "description": "Australian singer/songwriter"
+  },
+  {
+   "artist": "Alex Metric",
+   "wikidata": "Q3610701",
+   "license": "CC-BY-SA-2.0",
+   "author": "swimfinfan from Chicago",
+   "description": "British musician, DJ and record producer"
+  },
+  {
+   "artist": "Alexander 23",
+   "wikidata": "Q106153919",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "American singer-songwriter and record producer"
+  },
+  {
+   "artist": "Alexander Popov",
+   "wikidata": "Q5666223",
+   "license": "CC-BY-SA-4.0",
+   "author": "Borisovaloves",
+   "description": "Russian DJ and record producer"
+  },
+  {
+   "artist": "Alexandra Capitanescu",
+   "wikidata": "Q138568839",
+   "license": "CC-BY-SA-4.0",
+   "author": "Granada",
+   "description": "Romanian singer-songwriter (born 2003)"
+  },
+  {
+   "artist": "Alexandra Savior",
+   "wikidata": "Q24851869",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "Singer/Songwriter"
+  },
+  {
+   "artist": "Alexisonfire",
+   "wikidata": "Q1298697",
+   "license": "CC-BY-SA-4.0",
+   "author": "Andreas Lawen, Fotandi",
+   "description": "Canadian musical group; post-hardcore band"
+  },
+  {
+   "artist": "Ali B",
+   "wikidata": "Q2439541",
+   "license": "CC-BY-3.0",
+   "author": "DWDD",
+   "description": "Dutch-Moroccan rapper"
+  },
+  {
+   "artist": "Alizade",
+   "wikidata": "Q124770652",
+   "license": "CC0-1.0",
+   "author": "Shadow4dark",
+   "description": "Azerbaijani-born Russian rapper and singer"
+  },
+  {
+   "artist": "Alizzz",
+   "wikidata": "Q16528948",
+   "license": "CC-BY-3.0",
+   "author": "Movilla",
+   "description": "Spanish musician"
+  },
+  {
+   "artist": "Allah-Las",
+   "wikidata": "Q14620218",
+   "license": "CC-BY-SA-4.0",
+   "author": "Tore Sætre",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Alle Farben",
+   "wikidata": "Q15263356",
+   "license": "CC-BY-SA-4.0",
+   "author": "Andreas Lawen, Fotandi",
+   "description": "German DJ and producer"
+  },
+  {
+   "artist": "Allen Stone",
+   "wikidata": "Q4731887",
+   "license": "CC-BY-SA-3.0",
+   "author": "Baronem",
+   "description": "American soul musician"
+  },
+  {
+   "artist": "Almklausi",
+   "wikidata": "Q1249803",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sven Mandel",
+   "description": "German musician"
+  },
+  {
+   "artist": "Almost Monday",
+   "wikidata": "Q104865154",
+   "license": "CC-BY-SA-4.0",
+   "author": "Drew de F Fawkes",
+   "description": "American indie pop trio"
+  },
+  {
+   "artist": "Aloe Blacc",
+   "wikidata": "Q49319",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "American singer and rapper"
+  },
+  {
+   "artist": "ALT BLK ERA",
+   "wikidata": "Q133289456",
+   "license": "CC-BY-SA-4.0",
+   "author": "Løken",
+   "description": "British alternative/rock duo"
+  },
+  {
+   "artist": "Altın Gün",
+   "wikidata": "Q59459512",
+   "license": "CC-BY-SA-4.0",
+   "author": "Thesupermat",
+   "description": "Dutch psychedelic rock band"
+  },
+  {
+   "artist": "Altin Gün",
+   "wikidata": "Q59459512",
+   "license": "CC-BY-SA-4.0",
+   "author": "Thesupermat",
+   "description": "Dutch psychedelic rock band"
+  },
+  {
+   "artist": "Alton Miller",
+   "wikidata": "Q24036262",
+   "license": "CC-BY-SA-4.0",
+   "author": "Alton Miller",
+   "description": "musical artist"
+  },
+  {
+   "artist": "Alvin Risk",
+   "wikidata": "Q5671329",
+   "license": "CC-BY-3.0",
+   "author": "glenjamn3",
+   "description": "record producer"
+  },
+  {
+   "artist": "Amadou & Mariam",
+   "wikidata": "Q452258",
+   "license": "CC-BY-SA-2.0",
+   "author": "Stephen and Helen Jones",
+   "description": "husband-and-wife musical duo from Mali"
+  },
+  {
+   "artist": "Ambar Lucid",
+   "wikidata": "Q91034426",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "musical artist"
+  },
+  {
+   "artist": "American Football",
+   "wikidata": "Q464369",
+   "license": "CC-BY-2.0",
+   "author": "Andy Witchger",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Amtrac",
+   "wikidata": "Q4748891",
+   "license": "CC-BY-SA-4.0",
+   "author": "Nimmyjewtron",
+   "description": "American DJ and electronic music producer"
+  },
+  {
+   "artist": "Ana Frango Elétrico",
+   "wikidata": "Q84061032",
+   "license": "CC-BY-2.0",
+   "author": "Leonardo Martinelli",
+   "description": "Brazilian singer, painter, poet"
+  },
+  {
+   "artist": "Analog Balaton",
+   "wikidata": "Q130317778",
+   "license": "CC-BY-SA-4.0",
+   "author": "Hungarigaming",
+   "description": "Hungarian musical duo"
+  },
+  {
+   "artist": "Anamanaguchi",
+   "wikidata": "Q485416",
+   "license": "CC-BY-SA-4.0",
+   "author": "ianakoz",
+   "description": "American chiptune-based pop and rock band"
+  },
+  {
+   "artist": "Anden",
+   "wikidata": "Q4753869",
+   "license": "CC-BY-SA-4.0",
+   "author": "Christian Ursilva",
+   "description": "Danish comedian and actor"
+  },
+  {
+   "artist": "Anders Osborne",
+   "wikidata": "Q970735",
+   "license": "CC-BY-2.0",
+   "author": "Derek Bridges",
+   "description": "American singer-songwriter"
+  },
+  {
+   "artist": "Andhim",
+   "wikidata": "Q491822",
+   "license": "Public-Domain",
+   "author": "Felix Hild",
+   "description": "musical duo"
+  },
+  {
+   "artist": "André Galluzzi",
+   "wikidata": "Q518716",
+   "license": "CC-BY-SA-2.0",
+   "author": "Tim from Schönebeck, Germany",
+   "description": "German disc jockey"
+  },
+  {
+   "artist": "Andre Rizo",
+   "wikidata": "Q125511561",
+   "license": "CC-BY-SA-4.0",
+   "author": "Andrei Stanca",
+   "description": ""
+  },
+  {
+   "artist": "Andy Frasco & the U.N.",
+   "wikidata": "Q18205018",
+   "license": "CC-BY-SA-3.0-DE",
+   "author": "Yellowcard",
+   "description": "American blues rock band"
+  },
+  {
+   "artist": "Andy Shauf",
+   "wikidata": "Q24851792",
+   "license": "CC-BY-2.0",
+   "author": "Abby Gillardi",
+   "description": "Canadian singer-songwriter"
+  },
+  {
+   "artist": "Andy Stott",
+   "wikidata": "Q4761358",
+   "license": "CC-BY-SA-4.0",
+   "author": "Tkiehne",
+   "description": "musician"
+  },
+  {
+   "artist": "Angèle",
+   "wikidata": "Q45192617",
+   "license": "CC-BY-SA-4.0",
+   "author": "Selbymay",
+   "description": "Belgian singer-songwriter and actress"
+  },
+  {
+   "artist": "Angus & Julia Stone",
+   "wikidata": "Q544322",
+   "license": "CC-BY-2.0",
+   "author": "Levi Manchak",
+   "description": "Australian brother & sister duo-led folk, indie pop group, formed in 2006"
+  },
+  {
+   "artist": "Animal Cannibals",
+   "wikidata": "Q770253",
+   "license": "CC-BY-SA-4.0",
+   "author": "Dreambarker",
+   "description": "Hungarian musical group"
+  },
+  {
+   "artist": "Anitta",
+   "wikidata": "Q13476301",
+   "license": "CC-BY-SA-4.0",
+   "author": "Jorge Jaramillo",
+   "description": "Brazilian singer, songwriter, dancer and actress"
+  },
+  {
+   "artist": "Anna Lunoe",
+   "wikidata": "Q25190552",
+   "license": "CC-BY-SA-4.0",
+   "author": "Baumohl",
+   "description": "Australian DJ"
+  },
+  {
+   "artist": "Annahstasia",
+   "wikidata": "Q134969275",
+   "license": "CC-BY-4.0",
+   "author": "Hay Kranen",
+   "description": "American musician"
+  },
+  {
+   "artist": "Annie Mac",
+   "wikidata": "Q1955223",
+   "license": "CC-BY-2.0",
+   "author": "Amnesia Ibiza from Ibiza, Spain",
+   "description": "Irish DJ, record producer and radio presenter"
+  },
+  {
+   "artist": "Annisokay",
+   "wikidata": "Q14550979",
+   "license": "CC-BY-SA-3.0-DE",
+   "author": "Annisokay",
+   "description": "German post-hardcore band"
+  },
+  {
+   "artist": "Antibalas",
+   "wikidata": "Q2853143",
+   "license": "CC-BY-SA-2.0",
+   "author": "\"Rich Andersson\" on flickr",
+   "description": "American afrobeat band"
+  },
+  {
+   "artist": "Antònia Font",
+   "wikidata": "Q2733436",
+   "license": "CC-BY-SA-4.0",
+   "author": "Joaquimalbalate",
+   "description": "music band from Mallorca"
+  },
+  {
+   "artist": "Antony Szmierek",
+   "wikidata": "Q131424804",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "British indie hip-hop artist"
+  },
+  {
+   "artist": "AP Dhillon",
+   "wikidata": "Q99469239",
+   "license": "CC-BY-SA-4.0",
+   "author": "Deeozzz",
+   "description": "Indo-Canadian singer (born 1993)"
+  },
+  {
+   "artist": "Aphex Twin",
+   "wikidata": "Q223161",
+   "license": "CC-BY-SA-4.0",
+   "author": "Blackphoenix94",
+   "description": "British electronic musician (born 1971)"
+  },
+  {
+   "artist": "Apollonia",
+   "wikidata": "Q619328",
+   "license": "CC-BY-SA-3.0",
+   "author": "photo by Glenn Francis",
+   "description": "American singer and actress (born 1959)"
+  },
+  {
+   "artist": "AraabMuzik",
+   "wikidata": "Q4783115",
+   "license": "CC-BY-SA-2.0",
+   "author": "GabboT",
+   "description": "American DJ and record producer"
+  },
+  {
+   "artist": "Arcade Fire",
+   "wikidata": "Q58608",
+   "license": "CC-BY-SA-3.0",
+   "author": "Andersju (Anders Jensen-Urstad)",
+   "description": "Canadian indie rock band"
+  },
+  {
+   "artist": "Arde Bogotá",
+   "wikidata": "Q117440368",
+   "license": "CC-BY-SA-4.0",
+   "author": "Goldorak",
+   "description": "Spanish musical group"
+  },
+  {
+   "artist": "Ariana Grande",
+   "wikidata": "Q151892",
+   "license": "CC-BY-SA-4.0",
+   "author": "PhilipRomano",
+   "description": "American singer-songwriter and actress (born 1993)"
+  },
+  {
+   "artist": "Ariel Pink",
+   "wikidata": "Q659238",
+   "license": "CC-BY-2.0",
+   "author": "Todd Dominey from Decatur, USA",
+   "description": "American musician, singer, and songwriter (born 1978)"
+  },
+  {
+   "artist": "Arooj Aftab",
+   "wikidata": "Q107465892",
+   "license": "CC-BY-SA-4.0",
+   "author": "PhilipRomanoPhoto",
+   "description": "Pakistani singer, composer and music producer"
+  },
+  {
+   "artist": "Arrested Development",
+   "wikidata": "Q699534",
+   "license": "CC-BY-2.0",
+   "author": "Joris Peeters",
+   "description": "American alternative hip hop group"
+  },
+  {
+   "artist": "Ases Falsos",
+   "wikidata": "Q6389635",
+   "license": "CC-BY-SA-4.0",
+   "author": "Aeveraal",
+   "description": "Chilean musical group"
+  },
+  {
+   "artist": "Ashe",
+   "wikidata": "Q55604295",
+   "license": "CC-BY-SA-4.0",
+   "author": "Elizabeth Marsh",
+   "description": "American singer-songwriter"
+  },
+  {
+   "artist": "Ashley Wallbridge",
+   "wikidata": "Q4805625",
+   "license": "CC-BY-SA-4.0",
+   "author": "Tadeáš Bednarz",
+   "description": "DJ"
+  },
+  {
+   "artist": "Ashnikko",
+   "wikidata": "Q76314844",
+   "license": "CC-BY-SA-4.0",
+   "author": "Ethanjaeda07",
+   "description": "American rapper & singer-songwriter (born 1996)"
+  },
+  {
+   "artist": "ASTR",
+   "wikidata": "Q18349525",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "US musical group"
+  },
+  {
+   "artist": "Ataxia",
+   "wikidata": "Q753827",
+   "license": "CC-BY-SA-3.0",
+   "author": "Afirebenside",
+   "description": "American experimental rock band"
+  },
+  {
+   "artist": "Aterciopelados",
+   "wikidata": "Q754549",
+   "license": "CC-BY-SA-4.0",
+   "author": "Invento2016",
+   "description": "Colombian rmusical group; rock band"
+  },
+  {
+   "artist": "Atlas Sound",
+   "wikidata": "Q2552873",
+   "license": "CC-BY-SA-3.0",
+   "author": "Scott Dudelson [1]",
+   "description": "American musician"
+  },
+  {
+   "artist": "Atmosphere",
+   "wikidata": "Q757508",
+   "license": "CC-BY-SA-4.0",
+   "author": "Constantino14",
+   "description": "American hip hop group"
+  },
+  {
+   "artist": "Attlas",
+   "wikidata": "Q37992886",
+   "license": "CC-BY-SA-4.0",
+   "author": "Superlucer",
+   "description": "Canadian musical artist"
+  },
+  {
+   "artist": "Audio",
+   "wikidata": "Q17579863",
+   "license": "CC-BY-SA-4.0",
+   "author": "Tadeáš Bednarz",
+   "description": "British musician"
+  },
+  {
+   "artist": "Audion",
+   "wikidata": "Q1679603",
+   "license": "CC-BY-SA-2.0",
+   "author": "Will Calcutt",
+   "description": "American musician"
+  },
+  {
+   "artist": "Autolux",
+   "wikidata": "Q787071",
+   "license": "CC-BY-SA-2.0",
+   "author": "Nicholas Babaian from London",
+   "description": "American musical group"
+  },
+  {
+   "artist": "Ava Max",
+   "wikidata": "Q56755505",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "American singer and songwriter (born 1994)"
+  },
+  {
+   "artist": "Avicii",
+   "wikidata": "Q505476",
+   "license": "CC-BY-3.0",
+   "author": "The Perfect World Foundation",
+   "description": "Swedish electronic music producer (1989–2018)"
+  },
+  {
+   "artist": "AWS",
+   "wikidata": "Q16516316",
+   "license": "CC-BY-SA-4.0",
+   "author": "Lauren Outerson, EuroVisionary",
+   "description": "Hungarian post-hardcore band"
+  },
+  {
+   "artist": "Axwell",
+   "wikidata": "Q20713",
+   "license": "CC-BY-SA-2.0",
+   "author": "Jazmin Million",
+   "description": "Swedish DJ and record producer (born 1977)"
+  },
+  {
+   "artist": "Axwell /\\ Ingrosso",
+   "wikidata": "Q18148701",
+   "license": "CC-BY-SA-3.0",
+   "author": "Def Jam Recordings",
+   "description": "Swedish electronic music duo"
+  },
+  {
+   "artist": "Ayla Nereo",
+   "wikidata": "Q110855626",
+   "license": "CC-BY-SA-4.0",
+   "author": "Grn1749",
+   "description": "American musician"
+  },
+  {
+   "artist": "Azealia Banks",
+   "wikidata": "Q271385",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "American rapper, singer, songwriter, actress, and businesswoman (born 1991)"
+  },
+  {
+   "artist": "B-Front",
+   "wikidata": "Q26268341",
+   "license": "CC-BY-3.0",
+   "author": "Q-Dance",
+   "description": "Dutch hardstyle producer and DJ"
+  },
+  {
+   "artist": "B.Traits",
+   "wikidata": "Q4833882",
+   "license": "CC-BY-2.0",
+   "author": "Web Summit",
+   "description": "DJ"
+  },
+  {
+   "artist": "Babasonicos",
+   "wikidata": "Q2877782",
+   "license": "CC-BY-2.0",
+   "author": "fluzo",
+   "description": "Argentine rock band, formed in the early 1990s"
+  },
+  {
+   "artist": "Babes in Toyland",
+   "wikidata": "Q797648",
+   "license": "CC-BY-SA-4.0",
+   "author": "Bene Riobó",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Baby Lasagna",
+   "wikidata": "Q124157590",
+   "license": "CC-BY-4.0",
+   "author": "Robbie Klinkenberg",
+   "description": "Croatian singer"
+  },
+  {
+   "artist": "Backstreet Boys",
+   "wikidata": "Q17140",
+   "license": "CC-BY-SA-4.0",
+   "author": "Toglenn",
+   "description": "American musical group; boy band"
+  },
+  {
+   "artist": "Bad Bunny",
+   "wikidata": "Q44333953",
+   "license": "CC-BY-SA-4.0",
+   "author": "Toglenn",
+   "description": "Puerto Rican rapper, singer, and record producer (born 1994)"
+  },
+  {
+   "artist": "Bad Religion",
+   "wikidata": "Q201669",
+   "license": "CC-BY-SA-4.0",
+   "author": "Stefan Brending ( 2eight )",
+   "description": "American punk rock band"
+  },
+  {
+   "artist": "Bag Raiders",
+   "wikidata": "Q799809",
+   "license": "CC-BY-2.0",
+   "author": "James Dennes",
+   "description": "Australian electronic musical group"
+  },
+  {
+   "artist": "Bagossy Brothers Company",
+   "wikidata": "Q16517540",
+   "license": "CC-BY-SA-4.0",
+   "author": "Elekes Andor",
+   "description": "Hungarian rock band"
+  },
+  {
+   "artist": "BaianaSystem",
+   "wikidata": "Q25431353",
+   "license": "CC-BY-SA-3.0",
+   "author": "Аркадий Зарубин",
+   "description": "Brazilian musical group"
+  },
+  {
+   "artist": "Baio",
+   "wikidata": "Q5105793",
+   "license": "CC-BY-2.0",
+   "author": "Moses",
+   "description": "American musician"
+  },
+  {
+   "artist": "Bakermat",
+   "wikidata": "Q13383449",
+   "license": "CC-BY-SA-4.0",
+   "author": "Robin Krahl",
+   "description": "Dutch DJ and record producer"
+  },
+  {
+   "artist": "Band of Skulls",
+   "wikidata": "Q2413479",
+   "license": "CC-BY-4.0",
+   "author": "Erin Mc",
+   "description": "English rock band"
+  },
+  {
+   "artist": "BANNERS",
+   "wikidata": "Q22276958",
+   "license": "CC-BY-SA-3.0",
+   "author": "Harald Krichel",
+   "description": "English musician"
+  },
+  {
+   "artist": "Bar Italia",
+   "wikidata": "Q119872859",
+   "license": "CC-BY-4.0",
+   "author": "Ceoil",
+   "description": "British band"
+  },
+  {
+   "artist": "Barns Courtney",
+   "wikidata": "Q24266633",
+   "license": "CC-BY-3.0",
+   "author": "Drinkin' Bros Podcast",
+   "description": "English musician"
+  },
+  {
+   "artist": "Baroness",
+   "wikidata": "Q808701",
+   "license": "CC-BY-SA-4.0",
+   "author": "Stefan Brending ( 2eight )",
+   "description": "American heavy metal band"
+  },
+  {
+   "artist": "Bartees Strange",
+   "wikidata": "Q100198686",
+   "license": "CC-BY-2.0",
+   "author": "David Lee",
+   "description": "American musician"
+  },
+  {
+   "artist": "Bashar Murad",
+   "wikidata": "Q65658874",
+   "license": "CC-BY-SA-4.0",
+   "author": "Yasmine Omari",
+   "description": "Palestinian singer and LGBT+ activist"
+  },
+  {
+   "artist": "Bastille",
+   "wikidata": "Q689",
+   "license": "CC-BY-2.0",
+   "author": "Sam Howzit",
+   "description": "English indie pop band"
+  },
+  {
+   "artist": "Battles",
+   "wikidata": "Q811021",
+   "license": "CC-BY-SA-4.0",
+   "author": "Pueril",
+   "description": "American experimental rock group"
+  },
+  {
+   "artist": "Baxter Dury",
+   "wikidata": "Q1982138",
+   "license": "CC-BY-2.0",
+   "author": "Kevin Utting",
+   "description": "British musician"
+  },
+  {
+   "artist": "Bay Ledges",
+   "wikidata": "Q63144081",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "US musical group"
+  },
+  {
+   "artist": "BBS Paranoicos",
+   "wikidata": "Q795649",
+   "license": "CC-BY-2.0",
+   "author": "Fernando Stefanelli",
+   "description": "band"
+  },
+  {
+   "artist": "BDC",
+   "wikidata": "Q74065772",
+   "license": "CC-BY-3.0",
+   "author": "SBS Radio 에라오",
+   "description": "South Korean musical group; boy band"
+  },
+  {
+   "artist": "Beach Bunny",
+   "wikidata": "Q63589829",
+   "license": "CC-BY-2.0",
+   "author": "David Lee",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Beach Fossils",
+   "wikidata": "Q4875710",
+   "license": "CC-BY-2.0",
+   "author": "David Coggins",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Beach House",
+   "wikidata": "Q812842",
+   "license": "CC-BY-SA-2.0",
+   "author": "Tristan Loper",
+   "description": "American dream pop duo"
+  },
+  {
+   "artist": "Beans on Toast",
+   "wikidata": "Q4876307",
+   "license": "CC0-1.0",
+   "author": "K8_fan ( talk ) ( Uploads )",
+   "description": "singer"
+  },
+  {
+   "artist": "Bear Mountain",
+   "wikidata": "Q15052690",
+   "license": "CC-BY-SA-3.0",
+   "author": "Ian Bevis",
+   "description": "Canadian band (2012-2018)"
+  },
+  {
+   "artist": "Bear's Den",
+   "wikidata": "Q18357134",
+   "license": "CC-BY-2.0",
+   "author": "Drew de F Fawkes",
+   "description": "British folk rock band from London"
+  },
+  {
+   "artist": "Beardyman",
+   "wikidata": "Q2573649",
+   "license": "CC-BY-SA-3.0",
+   "author": "Mike Garvey",
+   "description": "British musician and beatboxer"
+  },
+  {
+   "artist": "BEBE",
+   "wikidata": "Q234037",
+   "license": "CC-BY-SA-3.0",
+   "author": "Carlos Delgado",
+   "description": "Spanish singer"
+  },
+  {
+   "artist": "Bebe Rexha",
+   "wikidata": "Q16185856",
+   "license": "CC-BY-4.0",
+   "author": "jus10h",
+   "description": "American singer"
+  },
+  {
+   "artist": "Beirut",
+   "wikidata": "Q692668",
+   "license": "CC-BY-SA-4.0",
+   "author": "Oxfordwhites",
+   "description": "American musical group"
+  },
+  {
+   "artist": "Bejo",
+   "wikidata": "Q110014365",
+   "license": "CC-BY-SA-4.0",
+   "author": "Canarias7",
+   "description": "rapper from Canary Islands"
+  },
+  {
+   "artist": "Belako",
+   "wikidata": "Q17622702",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sno",
+   "description": "Basque music band"
+  },
+  {
+   "artist": "Bëlga",
+   "wikidata": "Q854603",
+   "license": "CC-BY-SA-4.0",
+   "author": "Ildiii",
+   "description": "Hungarian band"
+  },
+  {
+   "artist": "Belle",
+   "wikidata": "Q120960067",
+   "license": "CC-BY-3.0",
+   "author": "Marie Claire Korea",
+   "description": "South Korean-American singer"
+  },
+  {
+   "artist": "Benga",
+   "wikidata": "Q524665",
+   "license": "CC-BY-2.0",
+   "author": "Stuart Sevastos",
+   "description": "Dubstep musician"
+  },
+  {
+   "artist": "Benoit & Sergio",
+   "wikidata": "Q22906711",
+   "license": "CC-BY-SA-2.0",
+   "author": "basic_sounds",
+   "description": "dance pop and house music duo"
+  },
+  {
+   "artist": "Besh o droM",
+   "wikidata": "Q794015",
+   "license": "CC-BY-SA-2.0",
+   "author": "Gergely Csatari",
+   "description": "Hungarian band"
+  },
+  {
+   "artist": "Best Coast",
+   "wikidata": "Q534389",
+   "license": "CC-BY-SA-2.0",
+   "author": "parttimemusic",
+   "description": "American surf pop band from Los Angeles, California, formed in 2009"
+  },
+  {
+   "artist": "Beth Gibbons",
+   "wikidata": "Q233264",
+   "license": "CC-BY-SA-3.0",
+   "author": "Bill Ebbesen",
+   "description": "British singer"
+  },
+  {
+   "artist": "Beton.Hofi",
+   "wikidata": "Q110907305",
+   "license": "CC-BY-3.0",
+   "author": "szorfdeszkahu",
+   "description": "Hungarian rapper and actor"
+  },
+  {
+   "artist": "Better Than Ezra",
+   "wikidata": "Q832446",
+   "license": "CC-BY-SA-4.0",
+   "author": "UglyShirts",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Betty Who",
+   "wikidata": "Q16211287",
+   "license": "CC-BY-SA-4.0",
+   "author": "Toglenn",
+   "description": "Australian musician (born 1991)"
+  },
+  {
+   "artist": "Bhaskar",
+   "wikidata": "Q48877816",
+   "license": "CC-BY-SA-4.0",
+   "author": "Pablodiego15",
+   "description": "Brazilian musician"
+  },
+  {
+   "artist": "Bianka",
+   "wikidata": "Q463826",
+   "license": "CC-BY-SA-4.0",
+   "author": "Okras",
+   "description": "Belarusian-born Russian singer, songwriter and rapper"
+  },
+  {
+   "artist": "Biffy Clyro",
+   "wikidata": "Q858365",
+   "license": "CC-BY-SA-2.0",
+   "author": "Andrew Wilkinson from London",
+   "description": "Scottish rock band"
+  },
+  {
+   "artist": "Big Audio Dynamite",
+   "wikidata": "Q239474",
+   "license": "CC-BY-SA-2.0",
+   "author": "swimfinfan from Chicago",
+   "description": "British musical group formed in 1984"
+  },
+  {
+   "artist": "Big Freedia",
+   "wikidata": "Q4905738",
+   "license": "CC-BY-2.0",
+   "author": "kowarski",
+   "description": "American rapper"
+  },
+  {
+   "artist": "Big John Bates",
+   "wikidata": "Q2175889",
+   "license": "CC0-1.0",
+   "author": "Frank Wesp / Big John Bates",
+   "description": "Canadian singer"
+  },
+  {
+   "artist": "BIGBANG",
+   "wikidata": "Q858375",
+   "license": "CC-BY-SA-2.0",
+   "author": "Torstein Frogner",
+   "description": "Norwegian rock band"
+  },
+  {
+   "artist": "Biianco",
+   "wikidata": "Q5516103",
+   "license": "CC-BY-SA-3.0",
+   "author": "Brighteyes13",
+   "description": "American rock musician"
+  },
+  {
+   "artist": "Billy Talent",
+   "wikidata": "Q154815",
+   "license": "CC-BY-SA-4.0",
+   "author": "Biha",
+   "description": "Canadian rock band"
+  },
+  {
+   "artist": "Birdy",
+   "wikidata": "Q288525",
+   "license": "CC-BY-SA-3.0",
+   "author": "Harald Krichel",
+   "description": "British singer (born 1996)"
+  },
+  {
+   "artist": "Bizarrap",
+   "wikidata": "Q99937928",
+   "license": "CC-BY-SA-2.0",
+   "author": "Junta de Andalucía",
+   "description": "Argentine DJ and producer (born 1998)"
+  },
+  {
+   "artist": "Björk",
+   "wikidata": "Q42455",
+   "license": "CC-BY-SA-3.0",
+   "author": "Georges Biard",
+   "description": "Icelandic singer (born 1965)"
+  },
+  {
+   "artist": "Black Country, New Road",
+   "wikidata": "Q66759333",
+   "license": "CC-BY-2.0",
+   "author": "Paul Hudson from United Kingdom",
+   "description": "English indie rock music group"
+  },
+  {
+   "artist": "Black Flag",
+   "wikidata": "Q464476",
+   "license": "CC-BY-SA-4.0",
+   "author": "Robxwallace",
+   "description": "American hardcore punk band"
+  },
+  {
+   "artist": "Bläck Fööss",
+   "wikidata": "Q151159",
+   "license": "CC-BY-SA-4.0",
+   "author": "Raimond Spekking",
+   "description": "Music group from Cologne, Germany"
+  },
+  {
+   "artist": "Black Midi",
+   "wikidata": "Q65070663",
+   "license": "CC-BY-2.0",
+   "author": "Ninara from Helsinki, Finland",
+   "description": "English musical group"
+  },
+  {
+   "artist": "Blackbear",
+   "wikidata": "Q22974007",
+   "license": "CC-BY-SA-4.0",
+   "author": "Jillianwilsonmbn",
+   "description": "American singer, songwriter, and record producer (born 1990)"
+  },
+  {
+   "artist": "BLACKPINK",
+   "wikidata": "Q25056945",
+   "license": "CC-BY-3.0",
+   "author": "TV10 (티비텐)",
+   "description": "South Korean girl group"
+  },
+  {
+   "artist": "Blonde Redhead",
+   "wikidata": "Q885016",
+   "license": "CC-BY-SA-3.0",
+   "author": "Getonjolly at Dutch Wikipedia",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Blondie",
+   "wikidata": "Q202741",
+   "license": "Public-Domain",
+   "author": "Private Stock Records",
+   "description": "American new wave band (1974–)"
+  },
+  {
+   "artist": "Bloodcage",
+   "wikidata": "Q318760",
+   "license": "Public-Domain",
+   "author": "Hugo1987",
+   "description": "Dutch hardcore techno musician"
+  },
+  {
+   "artist": "Bloodywood",
+   "wikidata": "Q63883353",
+   "license": "CC-BY-SA-4.0",
+   "author": "Nenea hartia",
+   "description": "Indian metal band"
+  },
+  {
+   "artist": "Blossom",
+   "wikidata": "Q61244",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sven Mandel",
+   "description": "German singer and actress"
+  },
+  {
+   "artist": "Blossoms",
+   "wikidata": "Q23057702",
+   "license": "CC-BY-SA-4.0",
+   "author": "Phoebe Devereux",
+   "description": "British band"
+  },
+  {
+   "artist": "Blu Detiger",
+   "wikidata": "Q108855777",
+   "license": "CC-BY-4.0",
+   "author": "Justin Higuchi",
+   "description": "American musician"
+  },
+  {
+   "artist": "Blümchen",
+   "wikidata": "Q61244",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sven Mandel",
+   "description": "German singer and actress"
+  },
+  {
+   "artist": "Blur",
+   "wikidata": "Q485820",
+   "license": "CC-BY-SA-4.0",
+   "author": "Various",
+   "description": "English alternative rock band"
+  },
+  {
+   "artist": "Bo Ningen",
+   "wikidata": "Q4931135",
+   "license": "CC-BY-2.0",
+   "author": "Paul Hudson",
+   "description": "Japanese/British alternative rock band"
+  },
+  {
+   "artist": "Bob Mould",
+   "wikidata": "Q888152",
+   "license": "CC-BY-2.0",
+   "author": "vivahate / angelo",
+   "description": "American musician"
+  },
+  {
+   "artist": "Bob Sinclar",
+   "wikidata": "Q223167",
+   "license": "CC-BY-SA-3.0",
+   "author": "Georges Biard",
+   "description": "French DJ and record producer (born 1969)"
+  },
+  {
+   "artist": "Bombay Bicycle Club",
+   "wikidata": "Q891829",
+   "license": "CC-BY-2.0",
+   "author": "gustaffo89",
+   "description": "British rock band"
+  },
+  {
+   "artist": "Bon-Bon",
+   "wikidata": "Q834389",
+   "license": "CC-BY-SA-4.0",
+   "author": "Thaler Tamas",
+   "description": "Hungarian pop-rock group (1995-2026)"
+  },
+  {
+   "artist": "Bon Iver",
+   "wikidata": "Q357340",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "American indie folk band"
+  },
+  {
+   "artist": "Boogarins",
+   "wikidata": "Q18707803",
+   "license": "CC-BY-SA-2.0",
+   "author": "Circuito Fora do Eixo",
+   "description": "psychedelic rock Brazilian band"
+  },
+  {
+   "artist": "Booka Shade",
+   "wikidata": "Q530994",
+   "license": "CC-BY-2.0",
+   "author": "Dave Walker",
+   "description": "German house music duo"
+  },
+  {
+   "artist": "Borealis",
+   "wikidata": "Q15041043",
+   "license": "CC-BY-SA-3.0",
+   "author": "Matthias Bauer",
+   "description": "Canadian power metal band"
+  },
+  {
+   "artist": "Boy Pablo",
+   "wikidata": "Q96308743",
+   "license": "CC-BY-SA-4.0",
+   "author": "Tore Sætre",
+   "description": "Norwegian band"
+  },
+  {
+   "artist": "BRAM",
+   "wikidata": "Q16171334",
+   "license": "CC-BY-SA-4.0",
+   "author": "AdsMedia.id",
+   "description": "Indonesian singer"
+  },
+  {
+   "artist": "Branko",
+   "wikidata": "Q30611759",
+   "license": "CC-BY-SA-4.0",
+   "author": "KingMak1",
+   "description": "musical artist"
+  },
+  {
+   "artist": "Bray",
+   "wikidata": "Q4958514",
+   "license": "CC-BY-SA-3.0",
+   "author": "Michelle Sibrian",
+   "description": "singer-songwriter"
+  },
+  {
+   "artist": "Breakbot",
+   "wikidata": "Q903674",
+   "license": "CC-BY-SA-3.0",
+   "author": "Irina.dakeva",
+   "description": "French DJ, record producer and composer"
+  },
+  {
+   "artist": "Breathe Carolina",
+   "wikidata": "Q904039",
+   "license": "CC-BY-2.0",
+   "author": "Suzy",
+   "description": "American electronic music duo"
+  },
+  {
+   "artist": "Breland",
+   "wikidata": "Q104178966",
+   "license": "CC-BY-SA-4.0",
+   "author": "Brian mansfield",
+   "description": "US singer-songwriter, and producer"
+  },
+  {
+   "artist": "Bresh",
+   "wikidata": "Q111200133",
+   "license": "CC-BY-SA-4.0",
+   "author": "Iván Trejo",
+   "description": "Italian singer-songwriter and rapper"
+  },
+  {
+   "artist": "Brian",
+   "wikidata": "Q22101239",
+   "license": "CC-BY-SA-4.0",
+   "author": "Shuohyun at Chinese Wikipedia",
+   "description": "South Korean musician (1993-)"
+  },
+  {
+   "artist": "Brìghde Chaimbeul",
+   "wikidata": "Q89760955",
+   "license": "CC-BY-SA-4.0",
+   "author": "Lajmmoore",
+   "description": "Scottish bagpipe player"
+  },
+  {
+   "artist": "Bright Eyes",
+   "wikidata": "Q915714",
+   "license": "CC-BY-2.0",
+   "author": "pic",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Brodinski",
+   "wikidata": "Q8702317",
+   "license": "CC-BY-2.0",
+   "author": "Amnesia Ibiza",
+   "description": "French DJ"
+  },
+  {
+   "artist": "Broken Social Scene",
+   "wikidata": "Q616642",
+   "license": "CC-BY-2.0",
+   "author": "Paul Hudson from United Kingdom",
+   "description": "Canadian art rock band"
+  },
+  {
+   "artist": "Brooklyn Bounce",
+   "wikidata": "Q661810",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sven Mandel",
+   "description": "German dance band"
+  },
+  {
+   "artist": "Brooks",
+   "wikidata": "Q23663075",
+   "license": "CC-BY-SA-4.0",
+   "author": "Ninedes",
+   "description": "Dutch DJ and record producer"
+  },
+  {
+   "artist": "Bruno Martini",
+   "wikidata": "Q30939186",
+   "license": "CC-BY-SA-3.0",
+   "author": "Pablodiego15",
+   "description": "Brazilian musician"
+  },
+  {
+   "artist": "Bryson Tiller",
+   "wikidata": "Q21066641",
+   "license": "CC-BY-3.0",
+   "author": "AtlantaFX",
+   "description": "American singer and rapper (born 1993)"
+  },
+  {
+   "artist": "BTSM",
+   "wikidata": "Q22906792",
+   "license": "Public-Domain",
+   "author": "Bull-Doser",
+   "description": "Canadian industrial music band"
+  },
+  {
+   "artist": "Built to Spill",
+   "wikidata": "Q1003115",
+   "license": "CC-BY-SA-3.0",
+   "author": "Joshrhinehart",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Burak Yeter",
+   "wikidata": "Q19668785",
+   "license": "CC-BY-SA-4.0",
+   "author": "Onur",
+   "description": "Turkish musician (born 1982)"
+  },
+  {
+   "artist": "Buraka Som Sistema",
+   "wikidata": "Q1010243",
+   "license": "CC-BY-SA-2.0",
+   "author": "Libertinus",
+   "description": "Portuguese electronic music band"
+  },
+  {
+   "artist": "Burna Boy",
+   "wikidata": "Q17305712",
+   "license": "CC-BY-SA-2.0",
+   "author": "Nuță Lucian",
+   "description": "Nigerian singer-songwriter and record producer (born 1991)"
+  },
+  {
+   "artist": "Busta Rhymes",
+   "wikidata": "Q59185",
+   "license": "CC-BY-SA-2.0",
+   "author": "All-Pro Reels",
+   "description": "American rapper (born 1972)"
+  },
+  {
+   "artist": "Busy P",
+   "wikidata": "Q1312328",
+   "license": "CC-BY-SA-3.0",
+   "author": "Charles Roussel",
+   "description": "French musician"
+  },
+  {
+   "artist": "Buzzcocks",
+   "wikidata": "Q939329",
+   "license": "CC-BY-2.0",
+   "author": "Luiz Alberto Fiebig Junior",
+   "description": "British musical group"
+  },
+  {
+   "artist": "C. Tangana",
+   "wikidata": "Q24960702",
+   "license": "CC-BY-SA-4.0",
+   "author": "Pedro J Pacheco",
+   "description": "Spanish rapper"
+  },
+  {
+   "artist": "Ca7riel",
+   "wikidata": "Q84043942",
+   "license": "CC-BY-SA-4.0",
+   "author": "Skyscraper2010",
+   "description": "Argentine musician (born 1993)"
+  },
+  {
+   "artist": "Café Tacvba",
+   "wikidata": "Q951620",
+   "license": "CC-BY-2.0",
+   "author": "Karhton",
+   "description": "Latin rock band"
+  },
+  {
+   "artist": "Cake",
+   "wikidata": "Q756704",
+   "license": "CC-BY-SA-4.0",
+   "author": "Elizabeth78",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Calum Scott",
+   "wikidata": "Q20685460",
+   "license": "CC-BY-SA-3.0-DE",
+   "author": "Olaf Kosinsky",
+   "description": "English singer"
+  },
+  {
+   "artist": "Calvin Harris",
+   "wikidata": "Q81637",
+   "license": "CC-BY-3.0",
+   "author": "Sony BMG",
+   "description": "Scottish electronic music producer and DJ (born 1984)"
+  },
+  {
+   "artist": "Cameron Winter",
+   "wikidata": "Q134691738",
+   "license": "CC-BY-SA-4.0",
+   "author": "Lygonstreet",
+   "description": "American rock singer (born 2002)"
+  },
+  {
+   "artist": "Camila Moreno",
+   "wikidata": "Q511646",
+   "license": "CC-BY-SA-3.0",
+   "author": "Tologallego",
+   "description": "Chilean rock and folk singer-songwriter"
+  },
+  {
+   "artist": "Camo & Krooked",
+   "wikidata": "Q701735",
+   "license": "CC-BY-SA-3.0",
+   "author": "Manfred Werner - Tsui",
+   "description": "Austrian drum & bass duo"
+  },
+  {
+   "artist": "Candelabro",
+   "wikidata": "Q137604253",
+   "license": "CC-BY-SA-4.0",
+   "author": "Aramcitooo",
+   "description": "Chilean music band"
+  },
+  {
+   "artist": "Cara Delevingne",
+   "wikidata": "Q1395624",
+   "license": "CC-BY-SA-4.0",
+   "author": "Claire Fridkin",
+   "description": "British model and actor (born 1992)"
+  },
+  {
+   "artist": "Cariño",
+   "wikidata": "Q113133192",
+   "license": "CC-BY-SA-4.0",
+   "author": "Pedro J Pacheco",
+   "description": "Spanish music band"
+  },
+  {
+   "artist": "Carlo",
+   "wikidata": "Q1849942",
+   "license": "CC-BY-SA-3.0",
+   "author": "http://www.topdj.pl",
+   "description": "Dutch DJ"
+  },
+  {
+   "artist": "Carolina Durante",
+   "wikidata": "Q56318379",
+   "license": "CC-BY-SA-4.0",
+   "author": "Gaudiramone",
+   "description": "Spanish band"
+  },
+  {
+   "artist": "Carpenter Brut",
+   "wikidata": "Q24666176",
+   "license": "CC-BY-SA-4.0",
+   "author": "Gr8dude",
+   "description": "French musician"
+  },
+  {
+   "artist": "Carson Coma",
+   "wikidata": "Q97193194",
+   "license": "CC-BY-SA-4.0",
+   "author": "Goty98",
+   "description": "Hungarian musical group"
+  },
+  {
+   "artist": "Cashmere Cat",
+   "wikidata": "Q3930275",
+   "license": "CC-BY-SA-3.0",
+   "author": "Wp-janh",
+   "description": "Norwegian DJ and producer"
+  },
+  {
+   "artist": "Caspa",
+   "wikidata": "Q1047788",
+   "license": "CC-BY-SA-3.0",
+   "author": "Graingerjosh",
+   "description": "British musician"
+  },
+  {
+   "artist": "Cassius",
+   "wikidata": "Q1048429",
+   "license": "CC-BY-2.0",
+   "author": "Xi WEG on Flickr",
+   "description": "French electronic music band"
+  },
+  {
+   "artist": "Cassö",
+   "wikidata": "Q122802186",
+   "license": "CC-BY-SA-4.0",
+   "author": "Adjoka",
+   "description": "English disc jockey and record producer (2002-)"
+  },
+  {
+   "artist": "Cat Ballou",
+   "wikidata": "Q5474066",
+   "license": "CC-BY-SA-4.0",
+   "author": "Raimond Spekking",
+   "description": "German band"
+  },
+  {
+   "artist": "Cat Power",
+   "wikidata": "Q232348",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "American singer-songwriter"
+  },
+  {
+   "artist": "Catalina",
+   "wikidata": "Q5753201",
+   "license": "CC-BY-3.0",
+   "author": "Entrevistas Estereofonica",
+   "description": "Colombian actress and singer"
+  },
+  {
+   "artist": "Cayucas",
+   "wikidata": "Q16826041",
+   "license": "CC-BY-2.0",
+   "author": "Nan Palmero",
+   "description": "US musical group"
+  },
+  {
+   "artist": "Cazzu",
+   "wikidata": "Q65013174",
+   "license": "CC-BY-3.0",
+   "author": "Tony Dandrades",
+   "description": "Argentine rapper and singer (born 1993)"
+  },
+  {
+   "artist": "Cee Lo",
+   "wikidata": "Q4042",
+   "license": "CC-BY-SA-3.0",
+   "author": "Gage Skidmore",
+   "description": "American singer, songwriter, rapper, actor and record producer"
+  },
+  {
+   "artist": "Celestial",
+   "wikidata": "Q740430",
+   "license": "CC-BY-2.0",
+   "author": "Peter Alfred Hess",
+   "description": "American musical group; post-metal band"
+  },
+  {
+   "artist": "Central Cee",
+   "wikidata": "Q106078330",
+   "license": "CC-BY-SA-4.0",
+   "author": "200izo",
+   "description": "British rapper (born 1998)"
+  },
+  {
+   "artist": "Cesqeaux",
+   "wikidata": "Q30106290",
+   "license": "CC-BY-SA-4.0",
+   "author": "Q1q2q3qwertz",
+   "description": "Dutch DJ and record producer"
+  },
+  {
+   "artist": "Chaka Khan",
+   "wikidata": "Q229498",
+   "license": "Public-Domain",
+   "author": "The Heart Truth",
+   "description": "American singer (born 1953)"
+  },
+  {
+   "artist": "Cham",
+   "wikidata": "Q129798",
+   "license": "CC-BY-3.0",
+   "author": "Pelpa Time Production",
+   "description": "Jamaican musician"
+  },
+  {
+   "artist": "Chan",
+   "wikidata": "Q59670293",
+   "license": "CC-BY-4.0",
+   "author": "K-POPIT 케이팝잇",
+   "description": "Australian-South Korean singer, rapper and music producer (born 1997)"
+  },
+  {
+   "artist": "Chappell Roan",
+   "wikidata": "Q110281146",
+   "license": "CC-BY-4.0",
+   "author": "Raph_PH",
+   "description": "American singer and songwriter (born 1998)"
+  },
+  {
+   "artist": "Charles Bradley",
+   "wikidata": "Q1063796",
+   "license": "CC-BY-SA-3.0",
+   "author": "Manfred Werner - Tsui",
+   "description": "American funk/soul/R&B singer (1948–2017)"
+  },
+  {
+   "artist": "Charlie Atom",
+   "wikidata": "Q5084464",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sparmactro",
+   "description": "musician"
+  },
+  {
+   "artist": "Charlie Winston",
+   "wikidata": "Q1067045",
+   "license": "CC-BY-SA-3.0",
+   "author": "Yeti-vert",
+   "description": "English singer-songwriter"
+  },
+  {
+   "artist": "Charlotte Cardin",
+   "wikidata": "Q27581861",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "Canadian singer, songwriter and actor"
+  },
+  {
+   "artist": "Charlotte Devaney",
+   "wikidata": "Q5085911",
+   "license": "CC-BY-SA-4.0",
+   "author": "Charlotte Devaney",
+   "description": "actor"
+  },
+  {
+   "artist": "Charlotte Gainsbourg",
+   "wikidata": "Q276005",
+   "license": "CC-BY-SA-4.0",
+   "author": "Harald Krichel",
+   "description": "French and British actress and singer (born 1971)"
+  },
+  {
+   "artist": "Charlotte Lawrence",
+   "wikidata": "Q55030082",
+   "license": "CC-BY-4.0",
+   "author": "Kevin Paul",
+   "description": "American singer"
+  },
+  {
+   "artist": "Charly Lownoise",
+   "wikidata": "Q778133",
+   "license": "CC-BY-SA-3.0",
+   "author": "JoeJoeJoe93",
+   "description": "Dutch disc jockey"
+  },
+  {
+   "artist": "Charly Lownoise & Mental Theo",
+   "wikidata": "Q2752365",
+   "license": "CC-BY-SA-3.0",
+   "author": "User:JoeJoeJoe93",
+   "description": "Dutch DJ duo"
+  },
+  {
+   "artist": "Cheap Trick",
+   "wikidata": "Q1068713",
+   "license": "CC-BY-2.0",
+   "author": "Rob Kennedy",
+   "description": "American musical group; rock band"
+  },
+  {
+   "artist": "Cheat Codes",
+   "wikidata": "Q23978754",
+   "license": "CC-BY-SA-4.0",
+   "author": "CHEAT CODES",
+   "description": "electronic music DJ trio"
+  },
+  {
+   "artist": "Chevelle",
+   "wikidata": "Q1070944",
+   "license": "CC-BY-SA-3.0",
+   "author": "Daniel Mayer",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Chicano Batman",
+   "wikidata": "Q19284180",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sleepwalkin",
+   "description": "four-piece Chicano band based in Los Angeles"
+  },
+  {
+   "artist": "Chico Trujillo",
+   "wikidata": "Q1072239",
+   "license": "CC-BY-SA-4.0",
+   "author": "Schorle",
+   "description": "Chilean cumbia group"
+  },
+  {
+   "artist": "Chiiild",
+   "wikidata": "Q94669767",
+   "license": "CC-BY-SA-4.0",
+   "author": "Carlo Torres",
+   "description": "Canadian experimental soul band"
+  },
+  {
+   "artist": "Childish Gambino",
+   "wikidata": "Q1239933",
+   "license": "Public-Domain",
+   "author": "Bill Ingalls",
+   "description": "American actor, comedian, musician, and filmmaker (born 1983)"
+  },
+  {
+   "artist": "CHILI",
+   "wikidata": "Q4515545",
+   "license": "CC-BY-2.0",
+   "author": "Aleksandr Plyushchev",
+   "description": "Russian pop band"
+  },
+  {
+   "artist": "Chip E",
+   "wikidata": "Q1074507",
+   "license": "CC-BY-SA-4.0",
+   "author": "Architectofhouse",
+   "description": "American DJ and record producer"
+  },
+  {
+   "artist": "Chocolate Puma",
+   "wikidata": "Q1149152",
+   "license": "CC-BY-SA-3.0",
+   "author": "Karsten Knöfler",
+   "description": "Dutch band"
+  },
+  {
+   "artist": "Chris Shiflett",
+   "wikidata": "Q269624",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "American rock guitarist"
+  },
+  {
+   "artist": "Christian Löffler",
+   "wikidata": "Q16041783",
+   "license": "CC-BY-SA-4.0",
+   "author": "Marvin Contessi",
+   "description": "German musician"
+  },
+  {
+   "artist": "Christina Perri",
+   "wikidata": "Q229341",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "American singer-songwriter"
+  },
+  {
+   "artist": "Christina Rosenvinge",
+   "wikidata": "Q2965875",
+   "license": "CC-BY-SA-4.0",
+   "author": "Pedro J Pacheco",
+   "description": "Spanish singer"
+  },
+  {
+   "artist": "Christine and the Queens",
+   "wikidata": "Q15838567",
+   "license": "CC-BY-4.0",
+   "author": "Selbymay",
+   "description": "French singer and songwriter"
+  },
+  {
+   "artist": "Christopher Owens",
+   "wikidata": "Q5113007",
+   "license": "CC-BY-SA-2.0",
+   "author": "Jason Persse",
+   "description": "American musician and songwriter"
+  },
+  {
+   "artist": "Chromatics",
+   "wikidata": "Q1087574",
+   "license": "CC-BY-2.0",
+   "author": "Flickr user April L. Sanders",
+   "description": "American musical group"
+  },
+  {
+   "artist": "Claude VonStroke",
+   "wikidata": "Q2571173",
+   "license": "CC-BY-SA-4.0",
+   "author": "Blaynebot",
+   "description": "American record producer"
+  },
+  {
+   "artist": "Clean Bandit",
+   "wikidata": "Q11838808",
+   "license": "CC-BY-2.0",
+   "author": "NCVO London",
+   "description": "English electronic music group"
+  },
+  {
+   "artist": "Clinton Kane",
+   "wikidata": "Q108312571",
+   "license": "CC0-1.0",
+   "author": "Aden.nnn",
+   "description": "Filipino-Austalian singer-songwriter"
+  },
+  {
+   "artist": "Clockwork",
+   "wikidata": "Q16234136",
+   "license": "CC-BY-SA-2.0",
+   "author": "swimfinfan from Chicago",
+   "description": "American record producer"
+  },
+  {
+   "artist": "Cloud Nothings",
+   "wikidata": "Q1102645",
+   "license": "CC-BY-2.0",
+   "author": "anna Hanks",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Cloves",
+   "wikidata": "Q27835181",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "singer-songwriter from Australia"
+  },
+  {
+   "artist": "CloZee",
+   "wikidata": "Q48625847",
+   "license": "CC-BY-2.0",
+   "author": "FifthLegend",
+   "description": "French electronic music producer"
+  },
+  {
+   "artist": "Clutch",
+   "wikidata": "Q578376",
+   "license": "CC-BY-SA-4.0",
+   "author": "Frank Schwichtenberg",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Coasts",
+   "wikidata": "Q18712168",
+   "license": "CC-BY-2.0",
+   "author": "Abby Gillardi",
+   "description": "indie-pop quintet from Bristol, England"
+  },
+  {
+   "artist": "Codes",
+   "wikidata": "Q5140164",
+   "license": "CC-BY-SA-3.0",
+   "author": "Red Panda in Japan",
+   "description": "Irish indie electronic band"
+  },
+  {
+   "artist": "Coheed and Cambria",
+   "wikidata": "Q4299",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sven Mandel",
+   "description": "American progressive rock band"
+  },
+  {
+   "artist": "Coin",
+   "wikidata": "Q28452455",
+   "license": "CC-BY-SA-4.0",
+   "author": "Dagoodside",
+   "description": "American indie pop band"
+  },
+  {
+   "artist": "Cola Boyy",
+   "wikidata": "Q107365106",
+   "license": "CC-BY-3.0",
+   "author": "KELAVISION",
+   "description": "American musician and disability activist"
+  },
+  {
+   "artist": "Coldplay",
+   "wikidata": "Q45188",
+   "license": "CC-BY-4.0",
+   "author": "Raph_PH",
+   "description": "British rock band"
+  },
+  {
+   "artist": "Colin Benders",
+   "wikidata": "Q1795197",
+   "license": "Public-Domain",
+   "author": "Lubberink",
+   "description": "Dutch hip hop artist"
+  },
+  {
+   "artist": "Collie Buddz",
+   "wikidata": "Q1109440",
+   "license": "CC-BY-SA-3.0",
+   "author": "Bizzurp",
+   "description": "Bermudian musician"
+  },
+  {
+   "artist": "Conociendo Rusia",
+   "wikidata": "Q107999388",
+   "license": "CC-BY-3.0",
+   "author": "BugWarp",
+   "description": "musical artist"
+  },
+  {
+   "artist": "Cordae",
+   "wikidata": "Q56073470",
+   "license": "CC-BY-SA-4.0",
+   "author": "Frank Schwichtenberg",
+   "description": "American rapper (born 1997)"
+  },
+  {
+   "artist": "Corey James",
+   "wikidata": "Q28777470",
+   "license": "CC-BY-SA-4.0",
+   "author": "Tadeáš Bednarz",
+   "description": "English disc jockey, producer and remixer"
+  },
+  {
+   "artist": "Cory Wong",
+   "wikidata": "Q80868408",
+   "license": "CC-BY-SA-4.0",
+   "author": "Jazzman",
+   "description": "American guitarist"
+  },
+  {
+   "artist": "Courtney Barnett",
+   "wikidata": "Q16390683",
+   "license": "CC-BY-2.0",
+   "author": "Paul Hudson",
+   "description": "Australian singer-songwriter and guitarist (born 1987)"
+  },
+  {
+   "artist": "Criolo",
+   "wikidata": "Q5185792",
+   "license": "CC-BY-2.0",
+   "author": "25º Prêmio da Música Brasileira",
+   "description": "Brazilian rapper, songwriter and singer"
+  },
+  {
+   "artist": "Crookers",
+   "wikidata": "Q1140997",
+   "license": "CC-BY-2.0",
+   "author": "bine bardi",
+   "description": "Italian music project, former DJ-duo"
+  },
+  {
+   "artist": "Crumb",
+   "wikidata": "Q65084636",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "American musical group; indie rock band"
+  },
+  {
+   "artist": "Crystal Castles",
+   "wikidata": "Q766824",
+   "license": "CC-BY-2.0",
+   "author": "Frode Ramone from Oslo, Norway",
+   "description": "Canadian electronic music group"
+  },
+  {
+   "artist": "Crystal Fighters",
+   "wikidata": "Q526130",
+   "license": "CC-BY-SA-3.0-DE",
+   "author": "Arne Müseler",
+   "description": "British-Spanish electronic band"
+  },
+  {
+   "artist": "CupcakKe",
+   "wikidata": "Q28501063",
+   "license": "CC-BY-SA-4.0",
+   "author": "Cupcakke and Pam",
+   "description": "Chicago rapper"
+  },
+  {
+   "artist": "Current Joys",
+   "wikidata": "Q50333674",
+   "license": "CC-BY-SA-4.0",
+   "author": "Pbritti",
+   "description": "American musician"
+  },
+  {
+   "artist": "Cut Chemist",
+   "wikidata": "Q2658111",
+   "license": "CC-BY-SA-2.0",
+   "author": "Danielle Blue",
+   "description": "American DJ and record producer"
+  },
+  {
+   "artist": "Cyantific",
+   "wikidata": "Q3506149",
+   "license": "CC-BY-SA-2.0",
+   "author": "Tom Godber",
+   "description": ""
+  },
+  {
+   "artist": "Cypress Hill",
+   "wikidata": "Q322196",
+   "license": "CC-BY-SA-2.0",
+   "author": "Philgarlic",
+   "description": "American hip hop group"
+  },
+  {
+   "artist": "D'Angello & Francis",
+   "wikidata": "Q104533687",
+   "license": "CC-BY-SA-4.0",
+   "author": "HanneReumers",
+   "description": ""
+  },
+  {
+   "artist": "D-Block & S-te-Fan",
+   "wikidata": "Q1151262",
+   "license": "CC-BY-SA-3.0",
+   "author": "Unterstrichmoepunterstrich",
+   "description": "Dutch hardstyle duo"
+  },
+  {
+   "artist": "D.R.A.M.",
+   "wikidata": "Q25138504",
+   "license": "CC-BY-2.0",
+   "author": "Raffi Asdourian",
+   "description": "American rapper and singer (born 1988)"
+  },
+  {
+   "artist": "D. Ramirez",
+   "wikidata": "Q5203795",
+   "license": "CC-BY-SA-3.0",
+   "author": "Hopemanagement",
+   "description": "British musician"
+  },
+  {
+   "artist": "Dada Life",
+   "wikidata": "Q1156925",
+   "license": "CC-BY-SA-3.0",
+   "author": "Martin Adolfsson",
+   "description": "Swedish electronic music duo"
+  },
+  {
+   "artist": "Daddy's Groove",
+   "wikidata": "Q5207960",
+   "license": "CC-BY-SA-4.0",
+   "author": "LucTrombini",
+   "description": "Italian electro house duo"
+  },
+  {
+   "artist": "Daði Freyr",
+   "wikidata": "Q31749372",
+   "license": "CC-BY-SA-4.0",
+   "author": "Ser!",
+   "description": "Icelandic musician"
+  },
+  {
+   "artist": "Daedelus",
+   "wikidata": "Q2835516",
+   "license": "CC-BY-SA-3.0",
+   "author": "Chtfn",
+   "description": "American musician"
+  },
+  {
+   "artist": "Dale Earnhardt Jr. Jr.",
+   "wikidata": "Q1157840",
+   "license": "CC-BY-SA-4.0",
+   "author": "Alex Goykhman",
+   "description": "American indie-pop band"
+  },
+  {
+   "artist": "DALILA",
+   "wikidata": "Q5797640",
+   "license": "CC-BY-SA-3.0",
+   "author": "Racing 84",
+   "description": "Argentinian singer"
+  },
+  {
+   "artist": "Dalriada",
+   "wikidata": "Q578339",
+   "license": "CC-BY-SA-3.0",
+   "author": "Trollhead ( talk )",
+   "description": "Hungarian musical group; folk metal band from Sopron"
+  },
+  {
+   "artist": "DāM-FunK",
+   "wikidata": "Q5320134",
+   "license": "CC-BY-2.0",
+   "author": "digboston",
+   "description": "American singer and record producer (born 1971)"
+  },
+  {
+   "artist": "Dani Deahl",
+   "wikidata": "Q18648902",
+   "license": "CC-BY-SA-2.0",
+   "author": "swimfinfan from Chicago",
+   "description": "American music producer"
+  },
+  {
+   "artist": "Daniel Caesar",
+   "wikidata": "Q29589083",
+   "license": "CC-BY-2.0",
+   "author": "Raph_PH",
+   "description": "Canadian singer-songwriter (born 1995)"
+  },
+  {
+   "artist": "DANIEL SEAVEY",
+   "wikidata": "Q19593691",
+   "license": "CC-BY-3.0",
+   "author": "Warner Music New Zealand",
+   "description": "American singer"
+  },
+  {
+   "artist": "Danko",
+   "wikidata": "Q4480427",
+   "license": "CC-BY-SA-3.0",
+   "author": "Виктория Тихонова",
+   "description": "Russian artist, singer, ballet dancer"
+  },
+  {
+   "artist": "Dannic",
+   "wikidata": "Q15912617",
+   "license": "CC-BY-SA-4.0",
+   "author": "Frank van der Burg",
+   "description": "Dutch DJ and electro house producer"
+  },
+  {
+   "artist": "Danny L Harle",
+   "wikidata": "Q19873918",
+   "license": "CC-BY-SA-4.0",
+   "author": "Kalai Ramu",
+   "description": "British music producer and composer"
+  },
+  {
+   "artist": "Danny Ocean",
+   "wikidata": "Q30031434",
+   "license": "CC-BY-SA-4.0",
+   "author": "Unmasked Theories",
+   "description": "Venezuelan singer and producer"
+  },
+  {
+   "artist": "Danny Tenaglia",
+   "wikidata": "Q1164771",
+   "license": "CC-BY-2.0",
+   "author": "Kevin3141",
+   "description": "American musician"
+  },
+  {
+   "artist": "DannyLux",
+   "wikidata": "Q120135227",
+   "license": "CC-BY-SA-4.0",
+   "author": "Vato Pato",
+   "description": "American singer"
+  },
+  {
+   "artist": "Darin Epsilon",
+   "wikidata": "Q16209344",
+   "license": "CC-BY-SA-3.0",
+   "author": "Robert Kerian",
+   "description": "American DJ"
+  },
+  {
+   "artist": "Das Racist",
+   "wikidata": "Q4037050",
+   "license": "CC-BY-SA-3.0",
+   "author": "LG Rocket",
+   "description": "American rap group"
+  },
+  {
+   "artist": "David August",
+   "wikidata": "Q1693659",
+   "license": "CC-BY-SA-4.0",
+   "author": "Alia Malin",
+   "description": "German disc jockey and record producer"
+  },
+  {
+   "artist": "David Gravell",
+   "wikidata": "Q19957943",
+   "license": "CC-BY-SA-4.0",
+   "author": "Jos Driessen",
+   "description": "Dutch record producer and DJ"
+  },
+  {
+   "artist": "David Puentez",
+   "wikidata": "Q105221848",
+   "license": "CC-BY-SA-4.0",
+   "author": "Warner Music Group Germany",
+   "description": "German DJ and record producer"
+  },
+  {
+   "artist": "David Starfire",
+   "wikidata": "Q5240032",
+   "license": "CC-BY-SA-2.0",
+   "author": "Jester Jay Goldman",
+   "description": "producer, composer, multi-instrumentalist, DJ"
+  },
+  {
+   "artist": "Davido",
+   "wikidata": "Q16234484",
+   "license": "CC-BY-SA-4.0",
+   "author": "OLAMIPOSI DANIEL",
+   "description": "Nigerian-American singer"
+  },
+  {
+   "artist": "De Jeugd van Tegenwoordig",
+   "wikidata": "Q2177479",
+   "license": "Public-Domain",
+   "author": "Luukopia",
+   "description": "Dutch rap group"
+  },
+  {
+   "artist": "De La Soul",
+   "wikidata": "Q685595",
+   "license": "CC-BY-SA-3.0",
+   "author": "Matti Hillig",
+   "description": "American hip hop group"
+  },
+  {
+   "artist": "De Romeo's",
+   "wikidata": "Q2536073",
+   "license": "CC-BY-SA-4.0",
+   "author": "Paul Van Welden",
+   "description": ""
+  },
+  {
+   "artist": "De Saloon",
+   "wikidata": "Q3817758",
+   "license": "CC-BY-SA-3.0",
+   "author": "Clouded",
+   "description": "Chilean musical group"
+  },
+  {
+   "artist": "Deafheaven",
+   "wikidata": "Q5245804",
+   "license": "CC-BY-SA-4.0",
+   "author": "Grywnn",
+   "description": "American blackgaze band"
+  },
+  {
+   "artist": "Dean Lewis",
+   "wikidata": "Q29905254",
+   "license": "CC-BY-3.0",
+   "author": "Harald Krichel",
+   "description": "Australian singer-songwriter (born 1985)"
+  },
+  {
+   "artist": "Declan McKenna",
+   "wikidata": "Q22006787",
+   "license": "CC-BY-2.0",
+   "author": "Drew de F Fawkes",
+   "description": "British musician"
+  },
+  {
+   "artist": "Deep Sea Diver",
+   "wikidata": "Q105038095",
+   "license": "CC-BY-4.0",
+   "author": "Justin Higuchi",
+   "description": "Pop rock band in Seattle, Washington"
+  },
+  {
+   "artist": "Deepack",
+   "wikidata": "Q955306",
+   "license": "CC-BY-SA-3.0",
+   "author": "User:JoeJoeJoe93",
+   "description": "musical ensemble"
+  },
+  {
+   "artist": "Deerhunter",
+   "wikidata": "Q1182499",
+   "license": "CC-BY-2.0",
+   "author": "Julio Enriquez",
+   "description": "American musical group; rock band"
+  },
+  {
+   "artist": "Deftones",
+   "wikidata": "Q485039",
+   "license": "CC-BY-2.0",
+   "author": "total 13",
+   "description": "American alternative metal band"
+  },
+  {
+   "artist": "Delhi 2 Dublin",
+   "wikidata": "Q5253734",
+   "license": "CC-BY-SA-4.0",
+   "author": "User19218",
+   "description": "musical artist"
+  },
+  {
+   "artist": "Delorean",
+   "wikidata": "Q1184597",
+   "license": "CC-BY-SA-2.0",
+   "author": "Jason Persse from Brooklyn, USA",
+   "description": "Spanish musical group; alternative dance band"
+  },
+  {
+   "artist": "Delta Spirit",
+   "wikidata": "Q4037180",
+   "license": "CC-BY-SA-3.0",
+   "author": "Matt Wignall",
+   "description": "American musical group; indie rock band"
+  },
+  {
+   "artist": "Dennis Lloyd",
+   "wikidata": "Q51033104",
+   "license": "CC-BY-2.0",
+   "author": "Justin Higuchi",
+   "description": "Israeli singer-songwriter"
+  },
+  {
+   "artist": "Dënver",
+   "wikidata": "Q16491875",
+   "license": "CC-BY-2.0",
+   "author": "Puma Lab",
+   "description": "Chilean pop duo"
+  },
+  {
+   "artist": "Depresszió",
+   "wikidata": "Q713523",
+   "license": "CC-BY-SA-2.0",
+   "author": "Gergely Csatari",
+   "description": "Hungarian musical group"
+  },
+  {
+   "artist": "Descendents",
+   "wikidata": "Q301142",
+   "license": "CC-BY-SA-4.0",
+   "author": "AppalachianCentrist",
+   "description": "American punk rock band"
+  },
+  {
+   "artist": "Desert",
+   "wikidata": "Q4037231",
+   "license": "CC-BY-SA-4.0",
+   "author": "Corvus",
+   "description": "Israeli band"
+  },
+  {
+   "artist": "Desiigner",
+   "wikidata": "Q23091498",
+   "license": "Public-Domain",
+   "author": "USAG- Humphreys",
+   "description": "American rapper and singer (born 1997)"
+  },
+  {
+   "artist": "Destroy Boys",
+   "wikidata": "Q60463503",
+   "license": "CC-BY-SA-4.0",
+   "author": "Sol Procter-Tarabanov",
+   "description": "American rock band formed in Sacramento, California in 2015"
+  },
+  {
+   "artist": "Destroy Lonely",
+   "wikidata": "Q113510276",
+   "license": "CC-BY-4.0",
+   "author": "Wojciech Pędzich",
+   "description": "American rapper"
+  },
+  {
+   "artist": "Destructive Tendencies",
+   "wikidata": "Q56309814",
+   "license": "CC0-1.0",
+   "author": "Wvdp",
+   "description": ""
+  },
+  {
+   "artist": "Devendra Banhart",
+   "wikidata": "Q223443",
+   "license": "CC-BY-3.0",
+   "author": "Eggo123",
+   "description": "American folk singer (born 1981)"
+  },
+  {
+   "artist": "DeWolff",
+   "wikidata": "Q2533119",
+   "license": "CC-BY-SA-3.0",
+   "author": "Michiel1972",
+   "description": "Dutch rock band"
+  },
+  {
+   "artist": "Diego Miranda",
+   "wikidata": "Q3027422",
+   "license": "CC-BY-SA-3.0",
+   "author": "DjDiegoMiranda",
+   "description": "Portuguese disc jockey"
+  },
+  {
+   "artist": "Digable Planets",
+   "wikidata": "Q3027728",
+   "license": "CC-BY-SA-2.0",
+   "author": "Jester Jay Goldman",
+   "description": "American musicial group; hip hop trio"
+  },
+  {
+   "artist": "Digitalism",
+   "wikidata": "Q702332",
+   "license": "CC-BY-SA-4.0",
+   "author": "Foto: Andreas Lawen, Fotandi",
+   "description": "German electronic music duo"
+  },
+  {
+   "artist": "DIIV",
+   "wikidata": "Q3560061",
+   "license": "CC-BY-2.0",
+   "author": "Anna Hanks",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Dillom",
+   "wikidata": "Q111082008",
+   "license": "CC-BY-SA-4.0",
+   "author": "Juan Manuel Ramos",
+   "description": "Argentine rapper"
+  },
+  {
+   "artist": "Dimitri Vangelis & Wyman",
+   "wikidata": "Q20824694",
+   "license": "CC-BY-SA-4.0",
+   "author": "Q1q2q3qwertz",
+   "description": "Swedish DJ duo"
+  },
+  {
+   "artist": "Dinosaur Jr.",
+   "wikidata": "Q622944",
+   "license": "CC-BY-3.0",
+   "author": "Johannes Scherman",
+   "description": "American rock band formed in Amherst, Massachusetts, in 1984"
+  },
+  {
+   "artist": "Dion",
+   "wikidata": "Q1226921",
+   "license": "CC-BY-SA-3.0",
+   "author": "Ronzoni",
+   "description": "American singer"
+  },
+  {
+   "artist": "Dirty Dozen Brass Band",
+   "wikidata": "Q488728",
+   "license": "CC-BY-SA-2.0",
+   "author": "Jester Jay Goldman",
+   "description": "American musical group; New Orleans, Louisiana, brass band"
+  },
+  {
+   "artist": "Dirty Projectors",
+   "wikidata": "Q1154614",
+   "license": "CC-BY-2.0",
+   "author": "angela n. from Washington, DC",
+   "description": "American rock group"
+  },
+  {
+   "artist": "Dirty South",
+   "wikidata": "Q968306",
+   "license": "CC-BY-2.0",
+   "author": "John Sexton from Tampa, US",
+   "description": "Serbian-Australian DJ and record producer"
+  },
+  {
+   "artist": "Disappears",
+   "wikidata": "Q5281299",
+   "license": "CC-BY-SA-3.0",
+   "author": "IllaZilla",
+   "description": "American rock band"
+  },
+  {
+   "artist": "Dispatch",
+   "wikidata": "Q853469",
+   "license": "CC0-1.0",
+   "author": "Lara Janssen",
+   "description": "American indie rock band"
+  },
+  {
+   "artist": "Dixon",
+   "wikidata": "Q3032635",
+   "license": "CC-BY-SA-4.0",
+   "author": "Isabelle Winkler",
+   "description": "German musician and disc jockey"
+  },
+  {
+   "artist": "Dizzee Rascal",
+   "wikidata": "Q366506",
+   "license": "CC-BY-SA-4.0",
+   "author": "Achim Raschka ( talk )",
+   "description": "British rapper (born 1984)"
+  },
+  {
+   "artist": "DJ EZ",
+   "wikidata": "Q5205305",
+   "license": "CC-BY-2.0",
+   "author": "Flickr user \"Gareth Morton\"",
+   "description": "British DJ"
+  },
+  {
+   "artist": "DJ Falcon",
+   "wikidata": "Q543981",
+   "license": "CC-BY-2.0",
+   "author": "Oliver Scherillo",
+   "description": "French DJ"
   }
  ],
  "skips": {
-  "no-music-item": [
-   {
-    "artist": "Daniel Allan"
-   },
-   {
-    "artist": "Deathpact"
-   },
-   {
-    "artist": "YØU$UK€ ¥UK1MAT$U"
-   },
-   {
-    "artist": "Zingara"
-   },
-   {
-    "artist": "ALLEYCVT"
-   },
-   {
-    "artist": "GorillaT"
-   },
-   {
-    "artist": "ISOxo"
-   },
-   {
-    "artist": "it’s murph"
-   }
-  ],
-  "ambiguous": [
-   {
-    "artist": "Green Velvet"
-   }
-  ],
   "no-image": [
    {
-    "artist": "Seven Lions",
-    "wikidata": "Q14949098"
+    "artist": "123 Andrés",
+    "wikidata": "Q113133049"
    },
    {
-    "artist": "Sullivan King",
-    "wikidata": "Q107304081"
+    "artist": "12th Planet",
+    "wikidata": "Q23923"
+   },
+   {
+    "artist": "1788-L",
+    "wikidata": "Q51120186"
+   },
+   {
+    "artist": "24hrs",
+    "wikidata": "Q65029103"
+   },
+   {
+    "artist": "Aaron Hibell",
+    "wikidata": "Q131632451"
+   },
+   {
+    "artist": "Aaron Rowe",
+    "wikidata": "Q140364324"
+   },
+   {
+    "artist": "AC Slater",
+    "wikidata": "Q108633063"
+   },
+   {
+    "artist": "Adam Port",
+    "wikidata": "Q131317897"
+   },
+   {
+    "artist": "Adam Ten",
+    "wikidata": "Q134881818"
+   },
+   {
+    "artist": "Adina Butar",
+    "wikidata": "Q112038238"
+   },
+   {
+    "artist": "Adjuzt",
+    "wikidata": "Q140370370"
+   },
+   {
+    "artist": "Afrobeta",
+    "wikidata": "Q140041569"
+   },
+   {
+    "artist": "Afrocubism",
+    "wikidata": "Q138748019"
+   },
+   {
+    "artist": "Afrolicious",
+    "wikidata": "Q16156758"
+   },
+   {
+    "artist": "After",
+    "wikidata": "Q133271047"
+   },
+   {
+    "artist": "Aiko el Grupo",
+    "wikidata": "Q138411361"
+   },
+   {
+    "artist": "Aka Aka",
+    "wikidata": "Q294101"
+   },
+   {
+    "artist": "Ale Mora",
+    "wikidata": "Q124153333"
+   },
+   {
+    "artist": "ALEJO",
+    "wikidata": "Q130278606"
+   },
+   {
+    "artist": "Alex Sampson",
+    "wikidata": "Q133538952"
+   },
+   {
+    "artist": "Alex Wann",
+    "wikidata": "Q134269880"
+   },
+   {
+    "artist": "Alina Baraz",
+    "wikidata": "Q47009933"
+   },
+   {
+    "artist": "Alix Perez",
+    "wikidata": "Q4727516"
+   },
+   {
+    "artist": "Alvaro",
+    "wikidata": "Q20751592"
+   },
+   {
+    "artist": "Ama Lou",
+    "wikidata": "Q111431945"
+   },
+   {
+    "artist": "Amble",
+    "wikidata": "Q133883573"
+   },
+   {
+    "artist": "Amentis",
+    "wikidata": "Q117459840"
+   },
+   {
+    "artist": "Amnesia Scanner",
+    "wikidata": "Q48698507"
+   },
+   {
+    "artist": "Amo Amo",
+    "wikidata": "Q82034217"
+   },
+   {
+    "artist": "An Horse",
+    "wikidata": "Q482443"
+   },
+   {
+    "artist": "Aname",
+    "wikidata": "Q123943463"
+   },
+   {
+    "artist": "Andrea Oliva",
+    "wikidata": "Q127506345"
+   },
+   {
+    "artist": "Andro",
+    "wikidata": "Q112977024"
+   },
+   {
+    "artist": "Animato",
+    "wikidata": "Q136305085"
+   },
+   {
+    "artist": "Anna Tur",
+    "wikidata": "Q111419305"
+   },
+   {
+    "artist": "Anti Up",
+    "wikidata": "Q113199573"
+   },
+   {
+    "artist": "Aquagen",
+    "wikidata": "Q623021"
+   },
+   {
+    "artist": "Arab Strap",
+    "wikidata": "Q2632762"
+   },
+   {
+    "artist": "Arcando",
+    "wikidata": "Q102420847"
+   },
+   {
+    "artist": "Argy",
+    "wikidata": "Q142032395"
+   },
+   {
+    "artist": "ARIZONA ZERVAS",
+    "wikidata": "Q75124792"
+   },
+   {
+    "artist": "Armen Miran",
+    "wikidata": "Q137570496"
+   },
+   {
+    "artist": "Arno Cost",
+    "wikidata": "Q2863324"
+   },
+   {
+    "artist": "Art Department",
+    "wikidata": "Q2864521"
+   },
+   {
+    "artist": "Artbat",
+    "wikidata": "Q114036382"
+   },
+   {
+    "artist": "Artemas",
+    "wikidata": "Q125176874"
+   },
+   {
+    "artist": "ATMO",
+    "wikidata": "Q114399152"
+   },
+   {
+    "artist": "Avaion",
+    "wikidata": "Q111109972"
+   },
+   {
+    "artist": "Avalon Emerson",
+    "wikidata": "Q106920445"
+   },
+   {
+    "artist": "Aversion",
+    "wikidata": "Q140370315"
+   },
+   {
+    "artist": "AVRALIZE",
+    "wikidata": "Q137168132"
+   },
+   {
+    "artist": "Axmo",
+    "wikidata": "Q105799822"
+   },
+   {
+    "artist": "Azyr",
+    "wikidata": "Q135968440"
+   },
+   {
+    "artist": "B Jones",
+    "wikidata": "Q133889553"
+   },
+   {
+    "artist": "Baby J",
+    "wikidata": "Q139575413"
+   },
+   {
+    "artist": "Bad Royale",
+    "wikidata": "Q39052762"
+   },
+   {
+    "artist": "Bambii",
+    "wikidata": "Q121536368"
+   },
+   {
+    "artist": "Barely Alive",
+    "wikidata": "Q104431809"
+   },
+   {
+    "artist": "Bart & Baker",
+    "wikidata": "Q28494614"
+   },
+   {
+    "artist": "Bass Modulators",
+    "wikidata": "Q127387223"
+   },
+   {
+    "artist": "Bastet",
+    "wikidata": "Q140352438"
+   },
+   {
+    "artist": "Bawrut",
+    "wikidata": "Q111971844"
+   },
+   {
+    "artist": "Bb Trickz",
+    "wikidata": "Q118052672"
+   },
+   {
+    "artist": "Bear Grillz",
+    "wikidata": "Q32505597"
+   },
+   {
+    "artist": "Bebe Stockwell",
+    "wikidata": "Q136335519"
+   },
+   {
+    "artist": "Belau",
+    "wikidata": "Q31094605"
+   },
+   {
+    "artist": "Ben Hemsley",
+    "wikidata": "Q123029629"
+   },
+   {
+    "artist": "Ben Klock",
+    "wikidata": "Q816535"
+   },
+   {
+    "artist": "Benji Vaughan",
+    "wikidata": "Q4889524"
+   },
+   {
+    "artist": "Between Friends",
+    "wikidata": "Q116730131"
+   },
+   {
+    "artist": "Bicep",
+    "wikidata": "Q28855240"
+   },
+   {
+    "artist": "Big Data",
+    "wikidata": "Q15931213"
+   },
+   {
+    "artist": "BillX",
+    "wikidata": "Q77727875"
+   },
+   {
+    "artist": "billy woods",
+    "wikidata": "Q16247049"
+   },
+   {
+    "artist": "BkTheRula",
+    "wikidata": "Q114868663"
+   },
+   {
+    "artist": "Black Pistol Fire",
+    "wikidata": "Q30916542"
+   },
+   {
+    "artist": "Blahalouisiana",
+    "wikidata": "Q25456714"
+   },
+   {
+    "artist": "Blanke",
+    "wikidata": "Q92622687"
+   },
+   {
+    "artist": "Bohemian Betyars",
+    "wikidata": "Q56390272"
+   },
+   {
+    "artist": "Borgeous",
+    "wikidata": "Q15303738"
+   },
+   {
+    "artist": "Boston Bun",
+    "wikidata": "Q111901510"
+   },
+   {
+    "artist": "BoyWithUke",
+    "wikidata": "Q109901290"
+   },
+   {
+    "artist": "Bro Safari",
+    "wikidata": "Q19874089"
+   },
+   {
+    "artist": "Brooke Alexx",
+    "wikidata": "Q136524848"
+   },
+   {
+    "artist": "Bruno Barudi",
+    "wikidata": "Q105659193"
+   },
+   {
+    "artist": "Buffalo Nichols",
+    "wikidata": "Q120844724"
+   },
+   {
+    "artist": "Burns",
+    "wikidata": "Q5000047"
+   },
+   {
+    "artist": "ByeAlex és a Slepp",
+    "wikidata": "Q116431410"
+   },
+   {
+    "artist": "Cafune",
+    "wikidata": "Q113541134"
+   },
+   {
+    "artist": "Caitlyn Smith",
+    "wikidata": "Q32985093"
+   },
+   {
+    "artist": "Cam Girl",
+    "wikidata": "Q135221881"
+   },
+   {
+    "artist": "Camden Cox",
+    "wikidata": "Q70212525"
+   },
+   {
+    "artist": "Camelphat",
+    "wikidata": "Q21008079"
+   },
+   {
+    "artist": "Cameron Whitcomb",
+    "wikidata": "Q131620501"
+   },
+   {
+    "artist": "Candyland",
+    "wikidata": "Q27909735"
+   },
+   {
+    "artist": "Carlie Hanson",
+    "wikidata": "Q63184715"
+   },
+   {
+    "artist": "Carmada",
+    "wikidata": "Q28405205"
+   },
+   {
+    "artist": "Cassies",
+    "wikidata": "Q141216578"
+   },
+   {
+    "artist": "Cassio",
+    "wikidata": "Q139446046"
+   },
+   {
+    "artist": "Cat Dealers",
+    "wikidata": "Q108798079"
+   },
+   {
+    "artist": "Cazzette",
+    "wikidata": "Q17444429"
+   },
+   {
+    "artist": "CCL",
+    "wikidata": "Q139907873"
+   },
+   {
+    "artist": "Chantel Jeffries",
+    "wikidata": "Q55584771"
+   },
+   {
+    "artist": "Charming Horses",
+    "wikidata": "Q38667126"
+   },
+   {
+    "artist": "Chastity Belt",
+    "wikidata": "Q19681296"
+   },
+   {
+    "artist": "Chelsea Cutler",
+    "wikidata": "Q72219259"
+   },
+   {
+    "artist": "Chloe Qisha",
+    "wikidata": "Q131693015"
+   },
+   {
+    "artist": "Chon",
+    "wikidata": "Q19864572"
+   },
+   {
+    "artist": "Chris el Greco",
+    "wikidata": "Q115563115"
+   },
+   {
+    "artist": "Chris Lorenzo",
+    "wikidata": "Q5107266"
+   },
+   {
+    "artist": "Chris Malinchak",
+    "wikidata": "Q13080868"
+   },
+   {
+    "artist": "Chris Schweizer",
+    "wikidata": "Q62076692"
+   },
+   {
+    "artist": "CHUWI",
+    "wikidata": "Q131839246"
+   },
+   {
+    "artist": "CJ",
+    "wikidata": "Q103868817"
+   },
+   {
+    "artist": "Clams Casino",
+    "wikidata": "Q23787695"
+   },
+   {
+    "artist": "Cloonee",
+    "wikidata": "Q136484190"
+   },
+   {
+    "artist": "Co Lee",
+    "wikidata": "Q116946099"
+   },
+   {
+    "artist": "Cobi",
+    "wikidata": "Q24453071"
+   },
+   {
+    "artist": "Cobrah",
+    "wikidata": "Q117477511"
+   },
+   {
+    "artist": "Coco & Clair Clair",
+    "wikidata": "Q123561022"
+   },
+   {
+    "artist": "Coleman Jennings",
+    "wikidata": "Q142268924"
+   },
+   {
+    "artist": "Conducta",
+    "wikidata": "Q108530392"
+   },
+   {
+    "artist": "Conro",
+    "wikidata": "Q48700344"
+   },
+   {
+    "artist": "Cookie Monsta",
+    "wikidata": "Q99870620"
+   },
+   {
+    "artist": "Corbu",
+    "wikidata": "Q110010572"
+   },
+   {
+    "artist": "Corey Kent",
+    "wikidata": "Q113452679"
+   },
+   {
+    "artist": "Corsak",
+    "wikidata": "Q67935317"
+   },
+   {
+    "artist": "Coyote",
+    "wikidata": "Q118072671"
    },
    {
     "artist": "Crankdat",
     "wikidata": "Q47948539"
    },
    {
-    "artist": "GRiZ",
-    "wikidata": "Q18763607"
+    "artist": "Creeds",
+    "wikidata": "Q119860828"
    },
    {
-    "artist": "Kasbo",
-    "wikidata": "Q48700636"
+    "artist": "Crissy Criss",
+    "wikidata": "Q5186097"
    },
    {
-    "artist": "Levity",
-    "wikidata": "Q11755352"
+    "artist": "Croatia Squad",
+    "wikidata": "Q24256769"
    },
    {
-    "artist": "The Resistance",
-    "wikidata": "Q3988979"
+    "artist": "Crystal Murray",
+    "wikidata": "Q107463282"
+   },
+   {
+    "artist": "Cuebrick",
+    "wikidata": "Q123056891"
+   },
+   {
+    "artist": "Curbi",
+    "wikidata": "Q20851250"
+   },
+   {
+    "artist": "D-Sturb",
+    "wikidata": "Q104738276"
+   },
+   {
+    "artist": "D. Tiffany",
+    "wikidata": "Q105716646"
+   },
+   {
+    "artist": "Dabeull",
+    "wikidata": "Q126672606"
+   },
+   {
+    "artist": "Dabin",
+    "wikidata": "Q108901145"
+   },
+   {
+    "artist": "Daito Manabe",
+    "wikidata": "Q21008480"
+   },
+   {
+    "artist": "DallasK",
+    "wikidata": "Q20666476"
+   },
+   {
+    "artist": "Daniel Avery",
+    "wikidata": "Q15640990"
+   },
+   {
+    "artist": "Daniele Mondello",
+    "wikidata": "Q1163765"
+   },
+   {
+    "artist": "Danielle",
+    "wikidata": "Q142379728"
+   },
+   {
+    "artist": "Dano",
+    "wikidata": "Q58099722"
+   },
+   {
+    "artist": "Darren Styles",
+    "wikidata": "Q1166670"
+   },
+   {
+    "artist": "Dave B",
+    "wikidata": "Q23017638"
+   },
+   {
+    "artist": "Dave Ralph",
+    "wikidata": "Q5229628"
+   },
+   {
+    "artist": "Davis",
+    "wikidata": "Q125847288"
+   },
+   {
+    "artist": "Day Din",
+    "wikidata": "Q112731460"
+   },
+   {
+    "artist": "DC Breaks",
+    "wikidata": "Q5204582"
+   },
+   {
+    "artist": "De Sluwe Vos",
+    "wikidata": "Q130212026"
+   },
+   {
+    "artist": "Deadcrow",
+    "wikidata": "Q59148288"
+   },
+   {
+    "artist": "Deekline",
+    "wikidata": "Q5250002"
+   },
+   {
+    "artist": "Deep Dish",
+    "wikidata": "Q282486"
+   },
+   {
+    "artist": "Deepend",
+    "wikidata": "Q28812925"
+   },
+   {
+    "artist": "Dehd",
+    "wikidata": "Q97657092"
+   },
+   {
+    "artist": "Deniz Koyu",
+    "wikidata": "Q950077"
+   },
+   {
+    "artist": "Dennis Ferrer",
+    "wikidata": "Q2425913"
+   },
+   {
+    "artist": "Depresión Sonora",
+    "wikidata": "Q115902788"
+   },
+   {
+    "artist": "Detlef",
+    "wikidata": "Q56426493"
+   },
+   {
+    "artist": "Devin Wild",
+    "wikidata": "Q140370380"
+   },
+   {
+    "artist": "Diamond Dallas Tex",
+    "wikidata": "Q123847078"
+   },
+   {
+    "artist": "Didi Han",
+    "wikidata": "Q142406945"
+   },
+   {
+    "artist": "Digital Punk",
+    "wikidata": "Q5109487"
+   },
+   {
+    "artist": "Dijon",
+    "wikidata": "Q109297503"
+   },
+   {
+    "artist": "Dillinja",
+    "wikidata": "Q330020"
+   },
+   {
+    "artist": "Dimitri",
+    "wikidata": "Q108592249"
+   },
+   {
+    "artist": "Dimitri Wouters",
+    "wikidata": "Q22927703"
+   },
+   {
+    "artist": "Dion Timmer",
+    "wikidata": "Q65106403"
+   },
+   {
+    "artist": "Dirtcaps",
+    "wikidata": "Q30594334"
+   },
+   {
+    "artist": "Disciples",
+    "wikidata": "Q24025201"
+   },
+   {
+    "artist": "Disco Lines",
+    "wikidata": "Q130373064"
+   },
+   {
+    "artist": "DISCOVERY",
+    "wikidata": "Q5281853"
+   },
+   {
+    "artist": "DJ Dan",
+    "wikidata": "Q3011286"
+   }
+  ],
+  "ambiguous": [
+   {
+    "artist": "1991"
+   },
+   {
+    "artist": "911"
+   },
+   {
+    "artist": "999999999 - Live"
+   },
+   {
+    "artist": "Abaddon"
+   },
+   {
+    "artist": "Abra"
+   },
+   {
+    "artist": "Abraham"
+   },
+   {
+    "artist": "Actress"
+   },
+   {
+    "artist": "Adaro"
+   },
+   {
+    "artist": "Ado"
+   },
+   {
+    "artist": "Airbag"
+   },
+   {
+    "artist": "Akira"
+   },
+   {
+    "artist": "Alaska"
+   },
+   {
+    "artist": "Algiers"
+   },
+   {
+    "artist": "Alma"
+   },
+   {
+    "artist": "Alter Ego"
+   },
+   {
+    "artist": "Álvaro Díaz"
+   },
+   {
+    "artist": "Amadeus"
+   },
+   {
+    "artist": "amar"
+   },
+   {
+    "artist": "Ami"
+   },
+   {
+    "artist": "Aminé"
+   },
+   {
+    "artist": "Ananda"
+   },
+   {
+    "artist": "Andy Martin"
+   },
+   {
+    "artist": "Andy Moor"
+   },
+   {
+    "artist": "Anime"
+   },
+   {
+    "artist": "Anna"
+   },
+   {
+    "artist": "April"
+   },
+   {
+    "artist": "Arca"
+   },
+   {
+    "artist": "Armando"
+   },
+   {
+    "artist": "Aron"
+   },
+   {
+    "artist": "Arthur Baker"
+   },
+   {
+    "artist": "Astro"
+   },
+   {
+    "artist": "Athena"
+   },
+   {
+    "artist": "ATL"
+   },
+   {
+    "artist": "Atlas"
+   },
+   {
+    "artist": "Aurora"
+   },
+   {
+    "artist": "Austra"
+   },
+   {
+    "artist": "Avalon"
+   },
+   {
+    "artist": "Azteca"
+   },
+   {
+    "artist": "Baba"
+   },
+   {
+    "artist": "Baby Tate"
+   },
+   {
+    "artist": "BADVOID"
+   },
+   {
+    "artist": "Bakar"
+   },
+   {
+    "artist": "Bambi"
+   },
+   {
+    "artist": "Banks"
+   },
+   {
+    "artist": "Baron"
+   },
+   {
+    "artist": "Bazzi"
+   },
+   {
+    "artist": "Belly"
+   },
+   {
+    "artist": "Benja"
+   },
+   {
+    "artist": "berlioz"
+   },
+   {
+    "artist": "Big B"
+   },
+   {
+    "artist": "Bijou"
+   },
+   {
+    "artist": "BILMURI"
+   },
+   {
+    "artist": "BINI"
+   },
+   {
+    "artist": "Blank"
+   },
+   {
+    "artist": "BLiSS"
+   },
+   {
+    "artist": "Bloodlust"
+   },
+   {
+    "artist": "Bob Moses"
+   },
+   {
+    "artist": "Bob Schneider"
+   },
+   {
+    "artist": "Bones"
+   },
+   {
+    "artist": "Boombox"
+   },
+   {
+    "artist": "Brando"
+   },
+   {
+    "artist": "Breach"
+   },
+   {
+    "artist": "Brian Cross"
+   },
+   {
+    "artist": "BRIDGE"
+   },
+   {
+    "artist": "Brutus"
+   },
+   {
+    "artist": "Bully"
+   },
+   {
+    "artist": "Bunny"
+   },
+   {
+    "artist": "Bush"
+   },
+   {
+    "artist": "Caffeine"
+   },
+   {
+    "artist": "Cajmere"
+   },
+   {
+    "artist": "Camera Obscura"
+   },
+   {
+    "artist": "Carmen"
+   },
+   {
+    "artist": "Carnage"
+   },
+   {
+    "artist": "Carola"
+   },
+   {
+    "artist": "Carte Blanche"
+   },
+   {
+    "artist": "Cassia"
+   },
+   {
+    "artist": "Caterina Barbieri"
+   },
+   {
+    "artist": "Caveman"
+   },
+   {
+    "artist": "Celeste"
+   },
+   {
+    "artist": "Ceremony"
+   },
+   {
+    "artist": "Cezar"
+   },
+   {
+    "artist": "Chantal"
+   },
+   {
+    "artist": "Charlie"
+   },
+   {
+    "artist": "Che"
+   },
+   {
+    "artist": "Chime"
+   },
+   {
+    "artist": "Christian Smith"
+   },
+   {
+    "artist": "Cici"
+   },
+   {
+    "artist": "Ciel"
+   },
+   {
+    "artist": "City Girls"
+   },
+   {
+    "artist": "Clark"
+   },
+   {
+    "artist": "Claud"
+   },
+   {
+    "artist": "Cold Cave"
+   },
+   {
+    "artist": "Colette"
+   },
+   {
+    "artist": "Con Brio"
+   },
+   {
+    "artist": "Cornelius"
+   },
+   {
+    "artist": "Cosmo"
+   },
+   {
+    "artist": "Cosmos"
+   },
+   {
+    "artist": "Costa"
+   },
+   {
+    "artist": "Crystal"
+   },
+   {
+    "artist": "Crystal Lake"
+   },
+   {
+    "artist": "Culture Shock"
+   },
+   {
+    "artist": "DA VINCI"
+   },
+   {
+    "artist": "Dana"
+   },
+   {
+    "artist": "Darius"
+   },
+   {
+    "artist": "Darkside"
+   },
+   {
+    "artist": "Dasha"
+   },
+   {
+    "artist": "Datura"
+   },
+   {
+    "artist": "Dave"
+   },
+   {
+    "artist": "Dave Clarke"
+   },
+   {
+    "artist": "Dave Lambert"
+   },
+   {
+    "artist": "Daya"
+   },
+   {
+    "artist": "Deny"
+   },
+   {
+    "artist": "Desperado"
+   },
+   {
+    "artist": "Destroyer"
+   },
+   {
+    "artist": "Devo"
+   },
+   {
+    "artist": "Diablo"
+   },
+   {
+    "artist": "Diesel"
+   },
+   {
+    "artist": "Dilemma"
+   },
+   {
+    "artist": "Dino"
+   },
+   {
+    "artist": "Dizzy"
+   }
+  ],
+  "no-music-item": [
+   {
+    "artist": "A Little Sound"
+   },
+   {
+    "artist": "Adam Scott"
+   },
+   {
+    "artist": "Adiel"
+   },
+   {
+    "artist": "Alirio"
+   },
+   {
+    "artist": "ALLEN"
+   },
+   {
+    "artist": "Aries"
+   },
+   {
+    "artist": "Barber"
+   },
+   {
+    "artist": "Bear"
+   },
+   {
+    "artist": "Benton"
+   },
+   {
+    "artist": "Betty Taylor"
+   },
+   {
+    "artist": "Bingo Players"
+   },
+   {
+    "artist": "Blizzard"
+   },
+   {
+    "artist": "Brüno"
+   },
+   {
+    "artist": "CAIT"
+   },
+   {
+    "artist": "Captain Hook"
+   },
+   {
+    "artist": "Carlyle"
+   },
+   {
+    "artist": "Caspar"
+   },
+   {
+    "artist": "Chany Dakota"
+   },
+   {
+    "artist": "Chris McCann"
+   },
+   {
+    "artist": "Coop"
+   },
+   {
+    "artist": "Cristian Varela"
+   },
+   {
+    "artist": "Dan"
+   },
+   {
+    "artist": "Deep Roy"
+   }
+  ],
+  "wrong-era": [
+   {
+    "artist": "Antique",
+    "wikidata": "Q582882",
+    "era": "split 2003",
+    "firstBilled": 2026
+   },
+   {
+    "artist": "Bikini Kill",
+    "wikidata": "Q860153",
+    "era": "split 1997",
+    "firstBilled": 2024
+   },
+   {
+    "artist": "Christophe",
+    "wikidata": "Q1086279",
+    "era": "died 2020",
+    "firstBilled": 2024
+   },
+   {
+    "artist": "Cormac",
+    "wikidata": "Q134630154",
+    "era": "born 2009",
+    "firstBilled": 2016
+   },
+   {
+    "artist": "DAS KAPITAL",
+    "wikidata": "Q12386951",
+    "era": "split 2015",
+    "firstBilled": 2023
+   }
+  ],
+  "no-usable-credit": [
+   {
+    "artist": "Adam Freeland",
+    "wikidata": "Q349406"
+   },
+   {
+    "artist": "AlunaGeorge",
+    "wikidata": "Q10353"
+   },
+   {
+    "artist": "Amos Lee",
+    "wikidata": "Q474280"
+   },
+   {
+    "artist": "Andrew McMahon in the Wilderness",
+    "wikidata": "Q506288"
+   },
+   {
+    "artist": "Animal Collective",
+    "wikidata": "Q547272"
+   },
+   {
+    "artist": "Asleep at the Wheel",
+    "wikidata": "Q732733"
+   },
+   {
+    "artist": "Autoramas",
+    "wikidata": "Q2856367"
+   },
+   {
+    "artist": "Azari & III",
+    "wikidata": "Q4832263"
+   },
+   {
+    "artist": "Baha Men",
+    "wikidata": "Q788589"
+   },
+   {
+    "artist": "Bandalos Chinos",
+    "wikidata": "Q31281086"
+   },
+   {
+    "artist": "Big Sean",
+    "wikidata": "Q367634"
+   },
+   {
+    "artist": "Bigott",
+    "wikidata": "Q130480289"
+   },
+   {
+    "artist": "Blink-182",
+    "wikidata": "Q482477"
+   },
+   {
+    "artist": "Bloc Party",
+    "wikidata": "Q205838"
+   },
+   {
+    "artist": "Blxst",
+    "wikidata": "Q106427550"
+   },
+   {
+    "artist": "Cabaret Voltaire",
+    "wikidata": "Q1024747"
+   },
+   {
+    "artist": "Carla Morrison",
+    "wikidata": "Q5041091"
+   },
+   {
+    "artist": "Caroline Polachek",
+    "wikidata": "Q17086369"
+   },
+   {
+    "artist": "Cavetown",
+    "wikidata": "Q64577327"
+   },
+   {
+    "artist": "Christina Novelli",
+    "wikidata": "Q17306347"
+   },
+   {
+    "artist": "Dan Deacon",
+    "wikidata": "Q2279286"
+   },
+   {
+    "artist": "Daughter",
+    "wikidata": "Q5227901"
+   },
+   {
+    "artist": "Dave Seaman",
+    "wikidata": "Q1173336"
+   },
+   {
+    "artist": "Derrick May",
+    "wikidata": "Q923104"
+   }
+  ],
+  "commons-not-a-portrait": [
+   {
+    "artist": "Adventure Club",
+    "wikidata": "Q549196",
+    "flag": "Category:Logos of Montreal"
+   },
+   {
+    "artist": "Cherub",
+    "wikidata": "Q16826464",
+    "flag": "Category:Logos associated with music"
    }
   ],
   "license-not-admitted": [
    {
-    "artist": "Black Tiger Sex Machine",
-    "wikidata": "Q22906792",
-    "license": "Public domain"
+    "artist": "Alva Noto",
+    "wikidata": "Q683009",
+    "license": "CC BY 2.5"
+   },
+   {
+    "artist": "Aly & AJ",
+    "wikidata": "Q269646",
+    "license": "CC BY-SA 1.0"
+   },
+   {
+    "artist": "Angela Torres",
+    "wikidata": "Q6173664",
+    "license": "CC BY-SA 2.5"
+   },
+   {
+    "artist": "Belle & Sebastian",
+    "wikidata": "Q691568",
+    "license": "CC BY-SA 2.5"
+   },
+   {
+    "artist": "Ben Kweller",
+    "wikidata": "Q774923",
+    "license": "CC BY-SA 2.5"
+   },
+   {
+    "artist": "Black Lips",
+    "wikidata": "Q2905411",
+    "license": "CC BY 2.5"
+   },
+   {
+    "artist": "Caribou",
+    "wikidata": "Q1036131",
+    "license": "CC BY 2.5"
+   },
+   {
+    "artist": "Cassie",
+    "wikidata": "Q72832",
+    "license": "CC BY-SA 2.5"
+   },
+   {
+    "artist": "Chali 2na",
+    "wikidata": "Q2947831",
+    "license": "CC BY-SA 2.5"
+   },
+   {
+    "artist": "Chez Damier",
+    "wikidata": "Q2963160",
+    "license": "Copyrighted free use"
+   },
+   {
+    "artist": "cmqmartina",
+    "wikidata": "Q101109125",
+    "license": "CC BY 3.0 it"
+   },
+   {
+    "artist": "Daphni",
+    "wikidata": "Q1036131",
+    "license": "CC BY 2.5"
+   },
+   {
+    "artist": "DJ Fresh",
+    "wikidata": "Q941738",
+    "license": "CC BY-SA 2.5"
+   }
+  ],
+  "ledger-refused": [
+   {
+    "artist": "Beak>",
+    "wikidata": "Q4876102",
+    "why": "Artist photo: artist/author required"
+   }
+  ],
+  "commons-licence-unreviewed": [
+   {
+    "artist": "Creepy Nuts",
+    "wikidata": "Q20039817",
+    "flag": "Category:License review needed"
+   },
+   {
+    "artist": "D4VD",
+    "wikidata": "Q114498066",
+    "flag": "Category:License review needed"
    }
   ]
- }
+ },
+ "spotify": [
+  {
+   "key": "123-andres",
+   "artist": "123 Andrés",
+   "spotifyId": "1KrkVZFQx2EadAriogq5T9",
+   "wikidata": "Q113133049",
+   "description": "Colombian children's music duo"
+  },
+  {
+   "key": "12th-planet",
+   "artist": "12th Planet",
+   "spotifyId": "3V1h3kAdiVDBiwlY2i6dJz",
+   "wikidata": "Q23923",
+   "description": "American music producer and DJ"
+  },
+  {
+   "key": "1788-l",
+   "artist": "1788-L",
+   "spotifyId": "7oB4pCSzvvRtZka6DxXUfN",
+   "wikidata": "Q51120186",
+   "description": "Electronic music producer"
+  },
+  {
+   "key": "2-chainz",
+   "artist": "2 Chainz",
+   "spotifyId": "17lzZA2AlOHwCwFALHttmp",
+   "wikidata": "Q129668",
+   "description": "American rapper (born 1977)"
+  },
+  {
+   "key": "2-minutos",
+   "artist": "2 Minutos",
+   "spotifyId": "5sASmkskUJsvYDSYKRkkYd",
+   "wikidata": "Q3598718",
+   "description": "Argentine musical group"
+  },
+  {
+   "key": "2000-and-one",
+   "artist": "2000 and One",
+   "spotifyId": "0SukupP5DxUpHP1yuO0agB",
+   "wikidata": "Q2364313",
+   "description": "Dutch record producer and club DJ"
+  },
+  {
+   "key": "21-savage",
+   "artist": "21 Savage",
+   "spotifyId": "1URnnhqYAYcrqrcwql10ft",
+   "wikidata": "Q25095399",
+   "description": "British rapper (born 1992)"
+  },
+  {
+   "key": "24hrs",
+   "artist": "24hrs",
+   "spotifyId": "4isewEHTP7Az2QheDdBQ6J",
+   "wikidata": "Q65029103",
+   "description": "American singer and rapper (born 1990)"
+  },
+  {
+   "key": "24kgoldn",
+   "artist": "24kGoldn",
+   "spotifyId": "6fWVd57NKTalqvmjRd2t8Z",
+   "wikidata": "Q83751918",
+   "description": "American rapper and singer-songwriter (born 2000)"
+  },
+  {
+   "key": "257ers",
+   "artist": "257ers",
+   "spotifyId": "6ihLfpY3cmdGyWEnItn30w",
+   "wikidata": "Q218269",
+   "description": "German hip-hop band"
+  },
+  {
+   "key": "a-flock-of-seagulls",
+   "artist": "A Flock Of Seagulls",
+   "spotifyId": "0uAjBatvB4ubpd4kCfjmNt",
+   "wikidata": "Q300409",
+   "description": "English new wave band"
+  },
+  {
+   "key": "a-g-cook",
+   "artist": "A. G. Cook",
+   "spotifyId": "335TWGWGFan4vaacJzSiU8",
+   "wikidata": "Q18763975",
+   "description": "British music producer (born 1990)"
+  },
+  {
+   "key": "a-perfect-circle",
+   "artist": "A Perfect Circle",
+   "spotifyId": "4DFhHyjvGYa9wxdHUjtDkc",
+   "wikidata": "Q300519",
+   "description": "American rock supergroup"
+  },
+  {
+   "key": "aaron-hibell",
+   "artist": "Aaron Hibell",
+   "spotifyId": "6KJPsGYJN54GllYOKTleaj",
+   "wikidata": "Q131632451",
+   "description": "electronic music producer and dj"
+  },
+  {
+   "key": "aaron-rowe",
+   "artist": "Aaron Rowe",
+   "spotifyId": "1wskVZXoUsbxB5mBhR9Oke",
+   "wikidata": "Q140364324",
+   "description": "Irish singer-songwriter"
+  },
+  {
+   "key": "ac-slater",
+   "artist": "AC Slater",
+   "spotifyId": "6EqFMCnVGBRNmwPlk2f3Uc",
+   "wikidata": "Q108633063",
+   "description": "American DJ and music producer"
+  },
+  {
+   "key": "ace-aura",
+   "artist": "Ace Aura",
+   "spotifyId": "5o2KBzYUFierWmBhSemAhq",
+   "wikidata": "Q108909134",
+   "description": "American DJ and music producer"
+  },
+  {
+   "key": "action-bronson",
+   "artist": "Action Bronson",
+   "spotifyId": "7BMccF0hQFBpP6417k1OtQ",
+   "wikidata": "Q2823641",
+   "description": "American rapper (born 1983)"
+  },
+  {
+   "key": "adam-freeland",
+   "artist": "Adam Freeland",
+   "spotifyId": "0enmKUTlccj9oxq06LWEIf",
+   "wikidata": "Q349406",
+   "description": "British musician"
+  },
+  {
+   "key": "adam-port",
+   "artist": "Adam Port",
+   "spotifyId": "2loEsOijJ6XiGzWYFXMIRk",
+   "wikidata": "Q131317897",
+   "description": "German DJ and record producer"
+  },
+  {
+   "key": "adam-ten",
+   "artist": "Adam Ten",
+   "spotifyId": "05tmGPn4fFdVpnsMt0YW5S",
+   "wikidata": "Q134881818",
+   "description": "Israeli DJ and music producer"
+  },
+  {
+   "key": "addison-rae",
+   "artist": "Addison Rae",
+   "spotifyId": "4gvjmrtzydbMpyJaXUtwvP",
+   "wikidata": "Q83739405",
+   "description": "American singer (born 2000)"
+  },
+  {
+   "key": "adela",
+   "artist": "Adéla",
+   "spotifyId": "2qanRMyA5bNuTvz1dK45OP",
+   "wikidata": "Q131629817",
+   "description": "Slovak singer-songwriter and dancer (born 2003)"
+  },
+  {
+   "key": "adina-butar",
+   "artist": "Adina Butar",
+   "spotifyId": "6WSsLAaJFBs3KgCDa8cWuL",
+   "wikidata": "Q112038238",
+   "description": "musician"
+  },
+  {
+   "key": "adjuzt",
+   "artist": "Adjuzt",
+   "spotifyId": "0UDN8FPWVrZoMQ7mQB3bS8",
+   "wikidata": "Q140370370",
+   "description": "Dutch Hardstyle DJ"
+  },
+  {
+   "key": "adrian-lux",
+   "artist": "Adrian Lux",
+   "spotifyId": "5kp9Qhzri9LrDkzrtjt5Sh",
+   "wikidata": "Q3480156",
+   "description": "DJ and music producer"
+  },
+  {
+   "key": "adventure-club",
+   "artist": "Adventure Club",
+   "spotifyId": "5CdJjUi9f0cVgo9nFuJrFa",
+   "wikidata": "Q549196",
+   "description": "Canadian electronic music duo"
+  },
+  {
+   "key": "afrobeta",
+   "artist": "Afrobeta",
+   "spotifyId": "4UqLRnUdi1XnIP2vYpDLko",
+   "wikidata": "Q140041569",
+   "description": "American band"
+  },
+  {
+   "key": "afrocubism",
+   "artist": "Afrocubism",
+   "spotifyId": "2Los7jf0DpltIz39dDgNen",
+   "wikidata": "Q138748019",
+   "description": "Malian/Cuban musical supergroup"
+  },
+  {
+   "key": "afrolicious",
+   "artist": "Afrolicious",
+   "spotifyId": "3KqifmMqcKiOWYzte5jZcF",
+   "wikidata": "Q16156758",
+   "description": "American dance-fusion collective"
+  },
+  {
+   "key": "after",
+   "artist": "After",
+   "spotifyId": "7KfMR05zRrWyhQimnYa8li",
+   "wikidata": "Q133271047",
+   "description": "American musical group"
+  },
+  {
+   "key": "against-me",
+   "artist": "Against Me!",
+   "spotifyId": "29lz7gs8edwnnfuXW4FhMl",
+   "wikidata": "Q181684",
+   "description": "American punk rock band"
+  },
+  {
+   "key": "aiko-el-grupo",
+   "artist": "Aiko el Grupo",
+   "spotifyId": "0mk9dVJMJF4fanFzeZo6K1",
+   "wikidata": "Q138411361",
+   "description": "Spanish musical group"
+  },
+  {
+   "key": "aj-tracey",
+   "artist": "AJ Tracey",
+   "spotifyId": "4Xi6LSfFqv26XgP9NKN26U",
+   "wikidata": "Q24572559",
+   "description": "British rapper, singer and record producer from London"
+  },
+  {
+   "key": "aka-aka",
+   "artist": "Aka Aka",
+   "spotifyId": "64fjAjykuM8Oc3Bqup4g72",
+   "wikidata": "Q294101",
+   "description": "musical duo"
+  },
+  {
+   "key": "aldous-harding",
+   "artist": "ALDOUS HARDING",
+   "spotifyId": "3lmR0qMiGuoIF9UC54egcG",
+   "wikidata": "Q28943563",
+   "description": "New Zealand musician"
+  },
+  {
+   "key": "ale-mora",
+   "artist": "Ale Mora",
+   "spotifyId": "6bsbLjG9kdODP0wVaM1WXM",
+   "wikidata": "Q124153333",
+   "description": "musician"
+  },
+  {
+   "key": "alec-benjamin",
+   "artist": "Alec Benjamin",
+   "spotifyId": "5IH6FPUwQTxPSXurCrcIov",
+   "wikidata": "Q19560068",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "alejo",
+   "artist": "ALEJO",
+   "spotifyId": "50sIhX3HytFEwQXZJLUZQE",
+   "wikidata": "Q130278606",
+   "description": "Puerto Rican singer"
+  },
+  {
+   "key": "alex-cameron",
+   "artist": "Alex Cameron",
+   "spotifyId": "6kGMx9MqwnbKR2EYvZvvrG",
+   "wikidata": "Q27915331",
+   "description": "Australian singer"
+  },
+  {
+   "key": "alex-clare",
+   "artist": "Alex Clare",
+   "spotifyId": "5Tf4EH8tDvznnjULcFxkIl",
+   "wikidata": "Q950204",
+   "description": "British singer-songwriter"
+  },
+  {
+   "key": "alex-g",
+   "artist": "Alex G",
+   "spotifyId": "6lcwlkAjBPSKnFBZjjZFJs",
+   "wikidata": "Q20709155",
+   "description": "multi-instrumentalist, singer, and songwriter from Philadelphia"
+  },
+  {
+   "key": "alex-gaudino",
+   "artist": "Alex Gaudino",
+   "spotifyId": "7L574Qy0GMHlDLqxRuU6zz",
+   "wikidata": "Q428406",
+   "description": "Italian DJ and record producer"
+  },
+  {
+   "key": "alex-lahey",
+   "artist": "Alex Lahey",
+   "spotifyId": "5kdYrM3h2sB1Eid5tDf6Hk",
+   "wikidata": "Q28530092",
+   "description": "Australian singer/songwriter"
+  },
+  {
+   "key": "alex-metric",
+   "artist": "Alex Metric",
+   "spotifyId": "6RDNTAgm2s6ae71nXWGnJD",
+   "wikidata": "Q3610701",
+   "description": "British musician, DJ and record producer"
+  },
+  {
+   "key": "alex-sampson",
+   "artist": "Alex Sampson",
+   "spotifyId": "70LuGDrcHRTN0dQJoLN7rf",
+   "wikidata": "Q133538952",
+   "description": "Canadian singer-songwriter"
+  },
+  {
+   "key": "alex-wann",
+   "artist": "Alex Wann",
+   "spotifyId": "6PTNNcLg90Kkl89JcEwKhT",
+   "wikidata": "Q134269880",
+   "description": "French discjockey and music producer"
+  },
+  {
+   "key": "alexander-23",
+   "artist": "Alexander 23",
+   "spotifyId": "6sFHvCyqklnJpXC9Nh1aag",
+   "wikidata": "Q106153919",
+   "description": "American singer-songwriter and record producer"
+  },
+  {
+   "key": "alexandra-capitanescu",
+   "artist": "Alexandra Capitanescu",
+   "spotifyId": "6C2GlsTc6EVC7uKar8F1G0",
+   "wikidata": "Q138568839",
+   "description": "Romanian singer-songwriter (born 2003)"
+  },
+  {
+   "key": "alexandra-savior",
+   "artist": "Alexandra Savior",
+   "spotifyId": "2qqZbV6smvvtohQOUgZqKa",
+   "wikidata": "Q24851869",
+   "description": "Singer/Songwriter"
+  },
+  {
+   "key": "alexisonfire",
+   "artist": "Alexisonfire",
+   "spotifyId": "53RsXctnNmj9oKXvcbvzI2",
+   "wikidata": "Q1298697",
+   "description": "Canadian musical group; post-hardcore band"
+  },
+  {
+   "key": "ali-b",
+   "artist": "Ali B",
+   "spotifyId": "5quv5QEyL2XAloebaau69m",
+   "wikidata": "Q2439541",
+   "description": "Dutch-Moroccan rapper"
+  },
+  {
+   "key": "alina-baraz",
+   "artist": "Alina Baraz",
+   "spotifyId": "6hfwwpXqZPRC9CsKI7qtv1",
+   "wikidata": "Q47009933",
+   "description": "American singer and songwriter"
+  },
+  {
+   "key": "alix-perez",
+   "artist": "Alix Perez",
+   "spotifyId": "4e6pQ61gYReORJoXcrQH1Z",
+   "wikidata": "Q4727516",
+   "description": "Belgian Drum & Bass DJ and producer"
+  },
+  {
+   "key": "alizade",
+   "artist": "Alizade",
+   "spotifyId": "1EPZusBDP8yewhsaKtwktz",
+   "wikidata": "Q124770652",
+   "description": "Azerbaijani-born Russian rapper and singer"
+  },
+  {
+   "key": "alizzz",
+   "artist": "Alizzz",
+   "spotifyId": "23herDudxPBB3S81GB5uG3",
+   "wikidata": "Q16528948",
+   "description": "Spanish musician"
+  },
+  {
+   "key": "allah-las",
+   "artist": "Allah-Las",
+   "spotifyId": "2yDodJUwXfdHzg4crwslUp",
+   "wikidata": "Q14620218",
+   "description": "American rock band"
+  },
+  {
+   "key": "alle-farben",
+   "artist": "Alle Farben",
+   "spotifyId": "61ipISvUVa5LkJlKZnm3Oo",
+   "wikidata": "Q15263356",
+   "description": "German DJ and producer"
+  },
+  {
+   "key": "aloe-blacc",
+   "artist": "Aloe Blacc",
+   "spotifyId": "0id62QV2SZZfvBn9xpmuCl",
+   "wikidata": "Q49319",
+   "description": "American singer and rapper"
+  },
+  {
+   "key": "alt-blk-era",
+   "artist": "ALT BLK ERA",
+   "spotifyId": "4FNR2qdCVKGAep4alfgt25",
+   "wikidata": "Q133289456",
+   "description": "British alternative/rock duo"
+  },
+  {
+   "key": "alt-n-gun",
+   "artist": "Altın Gün",
+   "spotifyId": "37PL04N8kBWWW69jdrMMWT",
+   "wikidata": "Q59459512",
+   "description": "Dutch psychedelic rock band"
+  },
+  {
+   "key": "altin-gun",
+   "artist": "Altin Gün",
+   "spotifyId": "37PL04N8kBWWW69jdrMMWT",
+   "wikidata": "Q59459512",
+   "description": "Dutch psychedelic rock band"
+  },
+  {
+   "key": "alunageorge",
+   "artist": "AlunaGeorge",
+   "spotifyId": "2VAnyOxzJuSAj7XIuEOT38",
+   "wikidata": "Q10353",
+   "description": "British pop band"
+  },
+  {
+   "key": "alvaro",
+   "artist": "Alvaro",
+   "spotifyId": "20mCdWSz6PqFQof9gFFJ1r",
+   "wikidata": "Q20751592",
+   "description": "Dutch record producer"
+  },
+  {
+   "key": "alvin-risk",
+   "artist": "Alvin Risk",
+   "spotifyId": "34PyHmCLNSwQGSH2AahyVN",
+   "wikidata": "Q5671329",
+   "description": "record producer"
+  },
+  {
+   "key": "ama-lou",
+   "artist": "Ama Lou",
+   "spotifyId": "2tAqnHDAgnGtjnlzyoa38L",
+   "wikidata": "Q111431945",
+   "description": "English singer-songwriter"
+  },
+  {
+   "key": "amadou-and-mariam",
+   "artist": "Amadou & Mariam",
+   "spotifyId": "3KH7WsR2JZQ94Ik8SyabU6",
+   "wikidata": "Q452258",
+   "description": "husband-and-wife musical duo from Mali"
+  },
+  {
+   "key": "ambar-lucid",
+   "artist": "Ambar Lucid",
+   "spotifyId": "4nzV0hThyodYzrwksnS86G",
+   "wikidata": "Q91034426",
+   "description": "musical artist"
+  },
+  {
+   "key": "amble",
+   "artist": "Amble",
+   "spotifyId": "5ZC7GPz5h9zkEfjZBUDNzI",
+   "wikidata": "Q133883573",
+   "description": "Irish band"
+  },
+  {
+   "key": "amentis",
+   "artist": "Amentis",
+   "spotifyId": "4Mtu6SsfyJ5yxKeyzpeWSw",
+   "wikidata": "Q117459840",
+   "description": "German hardstyle duo project"
+  },
+  {
+   "key": "american-football",
+   "artist": "American Football",
+   "spotifyId": "5FwydyGVcsQllnM4xM6jw4",
+   "wikidata": "Q464369",
+   "description": "American indie rock band"
+  },
+  {
+   "key": "amnesia-scanner",
+   "artist": "Amnesia Scanner",
+   "spotifyId": "2J3LwjEkmryU6BSAubwbMF",
+   "wikidata": "Q48698507",
+   "description": "Finnish duo"
+  },
+  {
+   "key": "amo-amo",
+   "artist": "Amo Amo",
+   "spotifyId": "6IXFZ8obsCsz6YcPuPwSSm",
+   "wikidata": "Q82034217",
+   "description": ""
+  },
+  {
+   "key": "amos-lee",
+   "artist": "Amos Lee",
+   "spotifyId": "0QrowybipCKUDnq5y10PD2",
+   "wikidata": "Q474280",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "an-horse",
+   "artist": "An Horse",
+   "spotifyId": "1Bvo0E63mdh4QMu7qDbFWP",
+   "wikidata": "Q482443",
+   "description": "Australian rock band"
+  },
+  {
+   "key": "ana-frango-eletrico",
+   "artist": "Ana Frango Elétrico",
+   "spotifyId": "7uvxsk688pwnBNA62cTKS1",
+   "wikidata": "Q84061032",
+   "description": "Brazilian singer, painter, poet"
+  },
+  {
+   "key": "analog-balaton",
+   "artist": "Analog Balaton",
+   "spotifyId": "0IUu1vSCfCZJrLHUOgHNWJ",
+   "wikidata": "Q130317778",
+   "description": "Hungarian musical duo"
+  },
+  {
+   "key": "anamanaguchi",
+   "artist": "Anamanaguchi",
+   "spotifyId": "2UwJRAgSOi1zcLkvUNc8XL",
+   "wikidata": "Q485416",
+   "description": "American chiptune-based pop and rock band"
+  },
+  {
+   "key": "aname",
+   "artist": "Aname",
+   "spotifyId": "3sZvCZHU2V2idOYyUl3fBi",
+   "wikidata": "Q123943463",
+   "description": "musical duo made up of Marcus Schössow and Thomas Sagstad"
+  },
+  {
+   "key": "anden",
+   "artist": "Anden",
+   "spotifyId": "7ywx4levGzk6v90WXQToXe",
+   "wikidata": "Q4753869",
+   "description": "Danish comedian and actor"
+  },
+  {
+   "key": "anders-osborne",
+   "artist": "Anders Osborne",
+   "spotifyId": "3WUUtA45g7X0jbeywZz888",
+   "wikidata": "Q970735",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "andhim",
+   "artist": "Andhim",
+   "spotifyId": "6XJeFzmI6vrWyHcdB7EImP",
+   "wikidata": "Q491822",
+   "description": "musical duo"
+  },
+  {
+   "key": "andrea-oliva",
+   "artist": "Andrea Oliva",
+   "spotifyId": "6oqv4rbOMlOZNOUoDFgBSp",
+   "wikidata": "Q127506345",
+   "description": "musician"
+  },
+  {
+   "key": "andrew-mcmahon-in-the-wilderness",
+   "artist": "Andrew McMahon in the Wilderness",
+   "spotifyId": "716ZwtZBmwROBXcFmCzfdM",
+   "wikidata": "Q506288",
+   "description": "American musician"
+  },
+  {
+   "key": "andro",
+   "artist": "Andro",
+   "spotifyId": "4J6A7DGmVEA4CXhTnCxxEd",
+   "wikidata": "Q112977024",
+   "description": "Ukrainian-born Russian rapper and singer"
+  },
+  {
+   "key": "andy-shauf",
+   "artist": "Andy Shauf",
+   "spotifyId": "5mFKYdmiYwNJTDtSzgFyQx",
+   "wikidata": "Q24851792",
+   "description": "Canadian singer-songwriter"
+  },
+  {
+   "key": "andy-stott",
+   "artist": "Andy Stott",
+   "spotifyId": "6BuDxEE5rfuYeyhxQsl53K",
+   "wikidata": "Q4761358",
+   "description": "musician"
+  },
+  {
+   "key": "angele",
+   "artist": "Angèle",
+   "spotifyId": "3QVolfxko2UyCOtexhVTli",
+   "wikidata": "Q45192617",
+   "description": "Belgian singer-songwriter and actress"
+  },
+  {
+   "key": "angus-and-julia-stone",
+   "artist": "Angus & Julia Stone",
+   "spotifyId": "4tvKz56Tr39bkhcQUTO0Xr",
+   "wikidata": "Q544322",
+   "description": "Australian brother & sister duo-led folk, indie pop group, formed in 2006"
+  },
+  {
+   "key": "animal-collective",
+   "artist": "Animal Collective",
+   "spotifyId": "4kwxTgCKMipBKhSnEstNKj",
+   "wikidata": "Q547272",
+   "description": "American experimental pop band"
+  },
+  {
+   "key": "animato",
+   "artist": "Animato",
+   "spotifyId": "3EbiMr7AC6OqfPcrEHPVtL",
+   "wikidata": "Q136305085",
+   "description": "Israeli DJ"
+  },
+  {
+   "key": "anitta",
+   "artist": "Anitta",
+   "spotifyId": "7FNnA9vBm6EKceENgCGRMb",
+   "wikidata": "Q13476301",
+   "description": "Brazilian singer, songwriter, dancer and actress"
+  },
+  {
+   "key": "anna-lunoe",
+   "artist": "Anna Lunoe",
+   "spotifyId": "7d96RW5Vix23AiCHr3mf3D",
+   "wikidata": "Q25190552",
+   "description": "Australian DJ"
+  },
+  {
+   "key": "anna-tur",
+   "artist": "Anna Tur",
+   "spotifyId": "3AV9wkRe9dDJjE1vk6ZwdH",
+   "wikidata": "Q111419305",
+   "description": "Spanish disc jockey"
+  },
+  {
+   "key": "annahstasia",
+   "artist": "Annahstasia",
+   "spotifyId": "1hElmDU1PFIf4JbkdOcMRE",
+   "wikidata": "Q134969275",
+   "description": "American musician"
+  },
+  {
+   "key": "annisokay",
+   "artist": "Annisokay",
+   "spotifyId": "7lAi1Cv19DsukgGjbZQxFg",
+   "wikidata": "Q14550979",
+   "description": "German post-hardcore band"
+  },
+  {
+   "key": "anti-up",
+   "artist": "Anti Up",
+   "spotifyId": "4UwR1ir6PovnQiwX5jRPvF",
+   "wikidata": "Q113199573",
+   "description": "British electronic music duo"
+  },
+  {
+   "key": "antonia-font",
+   "artist": "Antònia Font",
+   "spotifyId": "503mwh1GWEiWy9bzzpiTFW",
+   "wikidata": "Q2733436",
+   "description": "music band from Mallorca"
+  },
+  {
+   "key": "antony-szmierek",
+   "artist": "Antony Szmierek",
+   "spotifyId": "1odn2oz1bEsGWugQ8W3zhn",
+   "wikidata": "Q131424804",
+   "description": "British indie hip-hop artist"
+  },
+  {
+   "key": "ap-dhillon",
+   "artist": "AP Dhillon",
+   "spotifyId": "6LEG9Ld1aLImEFEVHdWNSB",
+   "wikidata": "Q99469239",
+   "description": "Indo-Canadian singer (born 1993)"
+  },
+  {
+   "key": "apollonia",
+   "artist": "Apollonia",
+   "spotifyId": "3anL0yEu608Dg2YcVFLUZn",
+   "wikidata": "Q619328",
+   "description": "American singer and actress (born 1959)"
+  },
+  {
+   "key": "aquagen",
+   "artist": "Aquagen",
+   "spotifyId": "7ulta4AVH43iWAIh2rhWve",
+   "wikidata": "Q623021",
+   "description": "band"
+  },
+  {
+   "key": "araabmuzik",
+   "artist": "AraabMuzik",
+   "spotifyId": "2iXdwLTWyFhlN1MQWIymvM",
+   "wikidata": "Q4783115",
+   "description": "American DJ and record producer"
+  },
+  {
+   "key": "arab-strap",
+   "artist": "Arab Strap",
+   "spotifyId": "6g8Jqb5JMfv92eB2r0awTN",
+   "wikidata": "Q2632762",
+   "description": "Scottish indie band"
+  },
+  {
+   "key": "arcade-fire",
+   "artist": "Arcade Fire",
+   "spotifyId": "3kjuyTCjPG1WMFCiyc5IuB",
+   "wikidata": "Q58608",
+   "description": "Canadian indie rock band"
+  },
+  {
+   "key": "arcando",
+   "artist": "Arcando",
+   "spotifyId": "0ycvq8upLhNmddPdQXhLOy",
+   "wikidata": "Q102420847",
+   "description": "Dutch producer"
+  },
+  {
+   "key": "arde-bogota",
+   "artist": "Arde Bogotá",
+   "spotifyId": "2Wwiu1wnq1W8AMYbWuRFDH",
+   "wikidata": "Q117440368",
+   "description": "Spanish musical group"
+  },
+  {
+   "key": "argy",
+   "artist": "Argy",
+   "spotifyId": "1NaQOKgddaJipUtmptb7GI",
+   "wikidata": "Q142032395",
+   "description": "Greek musician"
+  },
+  {
+   "key": "ariana-grande",
+   "artist": "Ariana Grande",
+   "spotifyId": "66CXWjxzNUsdJxJ2JdwvnR",
+   "wikidata": "Q151892",
+   "description": "American singer-songwriter and actress (born 1993)"
+  },
+  {
+   "key": "ariel-pink",
+   "artist": "Ariel Pink",
+   "spotifyId": "5H0YoDsPDi9fObFmJtTjfN",
+   "wikidata": "Q659238",
+   "description": "American musician, singer, and songwriter (born 1978)"
+  },
+  {
+   "key": "arizona-zervas",
+   "artist": "ARIZONA ZERVAS",
+   "spotifyId": "0vRvGUQVUjytro0xpb26bs",
+   "wikidata": "Q75124792",
+   "description": "American singer and rapper (born 1995)"
+  },
+  {
+   "key": "armen-miran",
+   "artist": "Armen Miran",
+   "spotifyId": "4qxDuHrnTYQkihZiJYLWdy",
+   "wikidata": "Q137570496",
+   "description": "Armenian-Iranian DJ and producer"
+  },
+  {
+   "key": "arno-cost",
+   "artist": "Arno Cost",
+   "spotifyId": "0BMhfbeiOrNMBzjELzbyNg",
+   "wikidata": "Q2863324",
+   "description": "French DJ and record producer"
+  },
+  {
+   "key": "arooj-aftab",
+   "artist": "Arooj Aftab",
+   "spotifyId": "00JAfwtx5gNiiqyor88Dr5",
+   "wikidata": "Q107465892",
+   "description": "Pakistani singer, composer and music producer"
+  },
+  {
+   "key": "arrested-development",
+   "artist": "Arrested Development",
+   "spotifyId": "5Va9LuEmaZxnbk1gMnjMD7",
+   "wikidata": "Q699534",
+   "description": "American alternative hip hop group"
+  },
+  {
+   "key": "art-department",
+   "artist": "Art Department",
+   "spotifyId": "7Gsu15RkjjdKhMecdRpk9x",
+   "wikidata": "Q2864521",
+   "description": "Canadian electronic music group"
+  },
+  {
+   "key": "artbat",
+   "artist": "Artbat",
+   "spotifyId": "3BkRu2TGd2I1uBxZKddfg1",
+   "wikidata": "Q114036382",
+   "description": "Ukrainian electronic music duo"
+  },
+  {
+   "key": "artemas",
+   "artist": "Artemas",
+   "spotifyId": "0PCCGZ0wGLizHt2KZ7hhA2",
+   "wikidata": "Q125176874",
+   "description": "Cypriot-British singer, songwriter and record producer"
+  },
+  {
+   "key": "ases-falsos",
+   "artist": "Ases Falsos",
+   "spotifyId": "5duXcUlwdTvVHJTLWJa2j1",
+   "wikidata": "Q6389635",
+   "description": "Chilean musical group"
+  },
+  {
+   "key": "ashe",
+   "artist": "Ashe",
+   "spotifyId": "6P5NO5hzJbuOqSdyPB7SJM",
+   "wikidata": "Q55604295",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "ashnikko",
+   "artist": "Ashnikko",
+   "spotifyId": "3PyJHH2wyfQK3WZrk9rpmP",
+   "wikidata": "Q76314844",
+   "description": "American rapper & singer-songwriter (born 1996)"
+  },
+  {
+   "key": "asleep-at-the-wheel",
+   "artist": "Asleep at the Wheel",
+   "spotifyId": "54tWKkrjv4bQgKrQrNlecm",
+   "wikidata": "Q732733",
+   "description": "American musical group"
+  },
+  {
+   "key": "astr",
+   "artist": "ASTR",
+   "spotifyId": "3GJhraAgCA8s8XHENnDsXq",
+   "wikidata": "Q18349525",
+   "description": "US musical group"
+  },
+  {
+   "key": "aterciopelados",
+   "artist": "Aterciopelados",
+   "spotifyId": "3MqjsWDLhq8SyY6N3PE8yW",
+   "wikidata": "Q754549",
+   "description": "Colombian rmusical group; rock band"
+  },
+  {
+   "key": "atmo",
+   "artist": "ATMO",
+   "spotifyId": "5nFt7a5Du2MkdAr1KniXh7",
+   "wikidata": "Q114399152",
+   "description": "Dutch DJ and electronic music producer"
+  },
+  {
+   "key": "atmosphere",
+   "artist": "Atmosphere",
+   "spotifyId": "1GAS0rb4L8VTPvizAx2O9J",
+   "wikidata": "Q757508",
+   "description": "American hip hop group"
+  },
+  {
+   "key": "attlas",
+   "artist": "Attlas",
+   "spotifyId": "0jM4IKp6YlTxq8tNDH9fX3",
+   "wikidata": "Q37992886",
+   "description": "Canadian musical artist"
+  },
+  {
+   "key": "audio",
+   "artist": "Audio",
+   "spotifyId": "1zErXDrChp7heWGAjO00Xl",
+   "wikidata": "Q17579863",
+   "description": "British musician"
+  },
+  {
+   "key": "audion",
+   "artist": "Audion",
+   "spotifyId": "2GLf7iaOOujAem5R87xwto",
+   "wikidata": "Q1679603",
+   "description": "American musician"
+  },
+  {
+   "key": "ava-max",
+   "artist": "Ava Max",
+   "spotifyId": "4npEfmQ6YuiwW1GpUmaq3F",
+   "wikidata": "Q56755505",
+   "description": "American singer and songwriter (born 1994)"
+  },
+  {
+   "key": "avaion",
+   "artist": "Avaion",
+   "spotifyId": "5oJvmyeWzyeahRtjup3Oys",
+   "wikidata": "Q111109972",
+   "description": ""
+  },
+  {
+   "key": "avalon-emerson",
+   "artist": "Avalon Emerson",
+   "spotifyId": "4yrO1N273PlTaixa4BNwBz",
+   "wikidata": "Q106920445",
+   "description": "American electronic music producer and DJ"
+  },
+  {
+   "key": "aversion",
+   "artist": "Aversion",
+   "spotifyId": "2ecqtRdHGMT1SSSaYXoYlC",
+   "wikidata": "Q140370315",
+   "description": "Dutch hardstyle dj"
+  },
+  {
+   "key": "avicii",
+   "artist": "Avicii",
+   "spotifyId": "1vCWHaC5f2uS3yhpwWbIA6",
+   "wikidata": "Q505476",
+   "description": "Swedish electronic music producer (1989–2018)"
+  },
+  {
+   "key": "avralize",
+   "artist": "AVRALIZE",
+   "spotifyId": "6h9Yjv46RWsgt2NQ1F6Jb5",
+   "wikidata": "Q137168132",
+   "description": "German metalcore band"
+  },
+  {
+   "key": "aws",
+   "artist": "AWS",
+   "spotifyId": "2I5ZkGFj7RYeIBjV4dFlWn",
+   "wikidata": "Q16516316",
+   "description": "Hungarian post-hardcore band"
+  },
+  {
+   "key": "axmo",
+   "artist": "Axmo",
+   "spotifyId": "5QWt56OIzFSPRpD7VeRkbc",
+   "wikidata": "Q105799822",
+   "description": "German DJ duo"
+  },
+  {
+   "key": "axwell",
+   "artist": "Axwell",
+   "spotifyId": "1xNmvlEiICkRlRGqlNFZ43",
+   "wikidata": "Q20713",
+   "description": "Swedish DJ and record producer (born 1977)"
+  },
+  {
+   "key": "axwell-ingrosso",
+   "artist": "Axwell /\\ Ingrosso",
+   "spotifyId": "2XnBwblw31dfGnspMIwgWz",
+   "wikidata": "Q18148701",
+   "description": "Swedish electronic music duo"
+  },
+  {
+   "key": "azealia-banks",
+   "artist": "Azealia Banks",
+   "spotifyId": "7gRhy3MIPHQo5CXYfWaw9I",
+   "wikidata": "Q271385",
+   "description": "American rapper, singer, songwriter, actress, and businesswoman (born 1991)"
+  },
+  {
+   "key": "azyr",
+   "artist": "Azyr",
+   "spotifyId": "1Ujj9Jh1Z4tDJ4j6qGRml8",
+   "wikidata": "Q135968440",
+   "description": "dj and electronic music producer"
+  },
+  {
+   "key": "b-front",
+   "artist": "B-Front",
+   "spotifyId": "6Xhhpra0X0hpvC3yZaQ0Du",
+   "wikidata": "Q26268341",
+   "description": "Dutch hardstyle producer and DJ"
+  },
+  {
+   "key": "b-jones",
+   "artist": "B Jones",
+   "spotifyId": "5Z59lu7ApgQvSdntngRDkq",
+   "wikidata": "Q133889553",
+   "description": "Spanish DJ"
+  },
+  {
+   "key": "babasonicos",
+   "artist": "Babasonicos",
+   "spotifyId": "2F9pvj94b52wGKs0OqiNi2",
+   "wikidata": "Q2877782",
+   "description": "Argentine rock band, formed in the early 1990s"
+  },
+  {
+   "key": "babes-in-toyland",
+   "artist": "Babes in Toyland",
+   "spotifyId": "3Xdna5z74yNICNKqdaNX9z",
+   "wikidata": "Q797648",
+   "description": "American rock band"
+  },
+  {
+   "key": "baby-j",
+   "artist": "Baby J",
+   "spotifyId": "5Oq7EwA4wS5J6L4hYtf9Tk",
+   "wikidata": "Q139575413",
+   "description": "Chilean rapper"
+  },
+  {
+   "key": "backstreet-boys",
+   "artist": "Backstreet Boys",
+   "spotifyId": "5rSXSAkZ67PYJSvpUpkOr7",
+   "wikidata": "Q17140",
+   "description": "American musical group; boy band"
+  },
+  {
+   "key": "bad-bunny",
+   "artist": "Bad Bunny",
+   "spotifyId": "4q3ewBCX7sLwd24euuV69X",
+   "wikidata": "Q44333953",
+   "description": "Puerto Rican rapper, singer, and record producer (born 1994)"
+  },
+  {
+   "key": "bad-religion",
+   "artist": "Bad Religion",
+   "spotifyId": "2yJwXpWAQOOl5XFzbCxLs9",
+   "wikidata": "Q201669",
+   "description": "American punk rock band"
+  },
+  {
+   "key": "bad-royale",
+   "artist": "Bad Royale",
+   "spotifyId": "7kHe4uFK1KQFqMRP7td4mS",
+   "wikidata": "Q39052762",
+   "description": "US musical group"
+  },
+  {
+   "key": "bag-raiders",
+   "artist": "Bag Raiders",
+   "spotifyId": "6fXEqmGQEt6ONuqVmwrN46",
+   "wikidata": "Q799809",
+   "description": "Australian electronic musical group"
+  },
+  {
+   "key": "bagossy-brothers-company",
+   "artist": "Bagossy Brothers Company",
+   "spotifyId": "1vpC76RZf9ndFkOEB7agn9",
+   "wikidata": "Q16517540",
+   "description": "Hungarian rock band"
+  },
+  {
+   "key": "baha-men",
+   "artist": "Baha Men",
+   "spotifyId": "67FFKYikvTlvsPNk4NPOYJ",
+   "wikidata": "Q788589",
+   "description": "Bahamian musical group; junkanoo band"
+  },
+  {
+   "key": "baio",
+   "artist": "Baio",
+   "spotifyId": "50lhyY7UVI9NyVHl79rVgk",
+   "wikidata": "Q5105793",
+   "description": "American musician"
+  },
+  {
+   "key": "bakermat",
+   "artist": "Bakermat",
+   "spotifyId": "3MyFDtqB80WZvbtCZRsekM",
+   "wikidata": "Q13383449",
+   "description": "Dutch DJ and record producer"
+  },
+  {
+   "key": "bambii",
+   "artist": "Bambii",
+   "spotifyId": "6kf69CwzgodrETRgzcjX95",
+   "wikidata": "Q121536368",
+   "description": "Canadian DJ and producer"
+  },
+  {
+   "key": "band-of-skulls",
+   "artist": "Band of Skulls",
+   "spotifyId": "4ddt8PPvmWrI9mJQy1VrIG",
+   "wikidata": "Q2413479",
+   "description": "English rock band"
+  },
+  {
+   "key": "banners",
+   "artist": "BANNERS",
+   "spotifyId": "4qWnlmXWuGv2TtuxtIWlJX",
+   "wikidata": "Q22276958",
+   "description": "English musician"
+  },
+  {
+   "key": "barely-alive",
+   "artist": "Barely Alive",
+   "spotifyId": "5c3akKV3CUqAVOnGZqf4S3",
+   "wikidata": "Q104431809",
+   "description": "American dubstep duo"
+  },
+  {
+   "key": "barns-courtney",
+   "artist": "Barns Courtney",
+   "spotifyId": "5tFRohaO5yEsuJxmMnlCO9",
+   "wikidata": "Q24266633",
+   "description": "English musician"
+  },
+  {
+   "key": "baroness",
+   "artist": "Baroness",
+   "spotifyId": "3KdXhEwbqFHfNfSk7L9E87",
+   "wikidata": "Q808701",
+   "description": "American heavy metal band"
+  },
+  {
+   "key": "bart-and-baker",
+   "artist": "Bart & Baker",
+   "spotifyId": "1SqMdUGzBNOFB8rDdtiOxN",
+   "wikidata": "Q28494614",
+   "description": ""
+  },
+  {
+   "key": "bashar-murad",
+   "artist": "Bashar Murad",
+   "spotifyId": "2egtqAaRFGmPkiMpmSHTql",
+   "wikidata": "Q65658874",
+   "description": "Palestinian singer and LGBT+ activist"
+  },
+  {
+   "key": "bass-modulators",
+   "artist": "Bass Modulators",
+   "spotifyId": "1Uk4IDpF1OIuTzANugS5JC",
+   "wikidata": "Q127387223",
+   "description": "Dutch hardstyle producer, former duo"
+  },
+  {
+   "key": "bastet",
+   "artist": "Bastet",
+   "spotifyId": "6cdMPI8YIIOojGcpLdyQ4A",
+   "wikidata": "Q140352438",
+   "description": "American electronic music producer, DJ, and songwriter"
+  },
+  {
+   "key": "bastille",
+   "artist": "Bastille",
+   "spotifyId": "7EQ0qTo7fWT7DPxmxtSYEc",
+   "wikidata": "Q689",
+   "description": "English indie pop band"
+  },
+  {
+   "key": "battles",
+   "artist": "Battles",
+   "spotifyId": "3EMSpwRtkvUTxfB4aS5xnA",
+   "wikidata": "Q811021",
+   "description": "American experimental rock group"
+  },
+  {
+   "key": "bawrut",
+   "artist": "Bawrut",
+   "spotifyId": "15naE0RS2asDfn93USLJqV",
+   "wikidata": "Q111971844",
+   "description": "Italian producer and DJ"
+  },
+  {
+   "key": "bay-ledges",
+   "artist": "Bay Ledges",
+   "spotifyId": "7FhRUp59cBzPaxobsRY1Nc",
+   "wikidata": "Q63144081",
+   "description": "US musical group"
+  },
+  {
+   "key": "bb-trickz",
+   "artist": "Bb Trickz",
+   "spotifyId": "5QS9NAK4AgJPTcRe472pZA",
+   "wikidata": "Q118052672",
+   "description": "Spanish rapper (born 2000)"
+  },
+  {
+   "key": "bbs-paranoicos",
+   "artist": "BBS Paranoicos",
+   "spotifyId": "3m6rsPYI2szH1eab4Gu74U",
+   "wikidata": "Q795649",
+   "description": "band"
+  },
+  {
+   "key": "bdc",
+   "artist": "BDC",
+   "spotifyId": "3FgebbL1Lp8wynkXgtscfd",
+   "wikidata": "Q74065772",
+   "description": "South Korean musical group; boy band"
+  },
+  {
+   "key": "beach-bunny",
+   "artist": "Beach Bunny",
+   "spotifyId": "2vnB6tuQMaQpORiRdvXF9H",
+   "wikidata": "Q63589829",
+   "description": "American rock band"
+  },
+  {
+   "key": "beach-house",
+   "artist": "Beach House",
+   "spotifyId": "56ZTgzPBDge0OvCGgMO3OY",
+   "wikidata": "Q812842",
+   "description": "American dream pop duo"
+  },
+  {
+   "key": "beak",
+   "artist": "Beak>",
+   "spotifyId": "5MGxwE9JG5IA6uqswrgNL6",
+   "wikidata": "Q4876102",
+   "description": "Biritish musical group"
+  },
+  {
+   "key": "beans-on-toast",
+   "artist": "Beans on Toast",
+   "spotifyId": "6fVeXD7D2RpFoR6bzNEDPo",
+   "wikidata": "Q4876307",
+   "description": "singer"
+  },
+  {
+   "key": "bear-grillz",
+   "artist": "Bear Grillz",
+   "spotifyId": "04vdWVjgi45nrMAxeCEVQe",
+   "wikidata": "Q32505597",
+   "description": "American DJ and producer"
+  },
+  {
+   "key": "bear-s-den",
+   "artist": "Bear's Den",
+   "spotifyId": "0nJaMZM8paoA5HEUTUXPqi",
+   "wikidata": "Q18357134",
+   "description": "British folk rock band from London"
+  },
+  {
+   "key": "bebe-rexha",
+   "artist": "Bebe Rexha",
+   "spotifyId": "64M6ah0SkkRsnPGtGiRAbb",
+   "wikidata": "Q16185856",
+   "description": "American singer"
+  },
+  {
+   "key": "bebe-stockwell",
+   "artist": "Bebe Stockwell",
+   "spotifyId": "2KPSR6XA83w8XYrwWekhA9",
+   "wikidata": "Q136335519",
+   "description": "American singer"
+  },
+  {
+   "key": "beirut",
+   "artist": "Beirut",
+   "spotifyId": "6pmxr66tMAePxzOLfjGNcX",
+   "wikidata": "Q692668",
+   "description": "American musical group"
+  },
+  {
+   "key": "bejo",
+   "artist": "Bejo",
+   "spotifyId": "0adJG3bdFTHCkTY28NkY4u",
+   "wikidata": "Q110014365",
+   "description": "rapper from Canary Islands"
+  },
+  {
+   "key": "belako",
+   "artist": "Belako",
+   "spotifyId": "7znL32O79uRRRhojT25gug",
+   "wikidata": "Q17622702",
+   "description": "Basque music band"
+  },
+  {
+   "key": "belau",
+   "artist": "Belau",
+   "spotifyId": "3P6lDrnBON2Q48dZHQO0ya",
+   "wikidata": "Q31094605",
+   "description": "HUngarian electronica, trip-hop band"
+  },
+  {
+   "key": "belle-and-sebastian",
+   "artist": "Belle & Sebastian",
+   "spotifyId": "4I2BJf80C0skQpp1sQmA0h",
+   "wikidata": "Q691568",
+   "description": "Scottish indie pop band"
+  },
+  {
+   "key": "ben-hemsley",
+   "artist": "Ben Hemsley",
+   "spotifyId": "366L4EjZXBPYbHs9XDQILZ",
+   "wikidata": "Q123029629",
+   "description": "British DJ"
+  },
+  {
+   "key": "ben-klock",
+   "artist": "Ben Klock",
+   "spotifyId": "1vJHfCreWAS46V8RZ67ojo",
+   "wikidata": "Q816535",
+   "description": "German disc jockey and record producer"
+  },
+  {
+   "key": "ben-kweller",
+   "artist": "Ben Kweller",
+   "spotifyId": "7bhMBjjQhgPX0q9S4Ajncn",
+   "wikidata": "Q774923",
+   "description": "American indie-pop singer-songwriter"
+  },
+  {
+   "key": "benji-vaughan",
+   "artist": "Benji Vaughan",
+   "spotifyId": "0PRJn9bogpRMXjksu4FBxD",
+   "wikidata": "Q4889524",
+   "description": "British musician"
+  },
+  {
+   "key": "besh-o-drom",
+   "artist": "Besh o droM",
+   "spotifyId": "3TBSC0T9R9wW9oAy7RdHiD",
+   "wikidata": "Q794015",
+   "description": "Hungarian band"
+  },
+  {
+   "key": "best-coast",
+   "artist": "Best Coast",
+   "spotifyId": "5YkBrE0wF8cAlq3GCOw5Eu",
+   "wikidata": "Q534389",
+   "description": "American surf pop band from Los Angeles, California, formed in 2009"
+  },
+  {
+   "key": "beth-gibbons",
+   "artist": "Beth Gibbons",
+   "spotifyId": "6Lt6KFXX3P0v6vfrynQAMo",
+   "wikidata": "Q233264",
+   "description": "British singer"
+  },
+  {
+   "key": "beton-hofi",
+   "artist": "Beton.Hofi",
+   "spotifyId": "5x9gQC3VztdH5mQO5EEi9y",
+   "wikidata": "Q110907305",
+   "description": "Hungarian rapper and actor"
+  },
+  {
+   "key": "better-than-ezra",
+   "artist": "Better Than Ezra",
+   "spotifyId": "4UuoJfJ9UybJft7a8E6UHX",
+   "wikidata": "Q832446",
+   "description": "American rock band"
+  },
+  {
+   "key": "betty-who",
+   "artist": "Betty Who",
+   "spotifyId": "0t3QQl52F463sxGXb1ckhB",
+   "wikidata": "Q16211287",
+   "description": "Australian musician (born 1991)"
+  },
+  {
+   "key": "between-friends",
+   "artist": "Between Friends",
+   "spotifyId": "2HkSsS8O2U2gPhnCGVN5vn",
+   "wikidata": "Q116730131",
+   "description": "American pop duo"
+  },
+  {
+   "key": "bianka",
+   "artist": "Bianka",
+   "spotifyId": "76ZDdIwxzIsdzCAgf8gXaJ",
+   "wikidata": "Q463826",
+   "description": "Belarusian-born Russian singer, songwriter and rapper"
+  },
+  {
+   "key": "bicep",
+   "artist": "Bicep",
+   "spotifyId": "73A3bLnfnz5BoQjb4gNCga",
+   "wikidata": "Q28855240",
+   "description": "British electronic music duo"
+  },
+  {
+   "key": "biffy-clyro",
+   "artist": "Biffy Clyro",
+   "spotifyId": "1km0R7wy712AzLkA1WjKET",
+   "wikidata": "Q858365",
+   "description": "Scottish rock band"
+  },
+  {
+   "key": "big-audio-dynamite",
+   "artist": "Big Audio Dynamite",
+   "spotifyId": "7hqZBHSgDs1odG9aupMzEI",
+   "wikidata": "Q239474",
+   "description": "British musical group formed in 1984"
+  },
+  {
+   "key": "big-data",
+   "artist": "Big Data",
+   "spotifyId": "4S1nvNHWiZLP4rzwmULmUa",
+   "wikidata": "Q15931213",
+   "description": "American electronic music project"
+  },
+  {
+   "key": "big-freedia",
+   "artist": "Big Freedia",
+   "spotifyId": "2gyv1akuIB9fQvXoGSPaJr",
+   "wikidata": "Q4905738",
+   "description": "American rapper"
+  },
+  {
+   "key": "big-sean",
+   "artist": "Big Sean",
+   "spotifyId": "0c173mlxpT3dSFRgMO8XPh",
+   "wikidata": "Q367634",
+   "description": "American rapper (born 1988)"
+  },
+  {
+   "key": "bigbang",
+   "artist": "BIGBANG",
+   "spotifyId": "4O5orcvZe8L5RbquVB6YMK",
+   "wikidata": "Q858375",
+   "description": "Norwegian rock band"
+  },
+  {
+   "key": "billx",
+   "artist": "BillX",
+   "spotifyId": "0Ldjd0Z66CJ0rChWXx0jzB",
+   "wikidata": "Q77727875",
+   "description": "French frenchcore DJ and record producer"
+  },
+  {
+   "key": "billy-talent",
+   "artist": "Billy Talent",
+   "spotifyId": "08yf5A2nS4XEeNvabDXqyg",
+   "wikidata": "Q154815",
+   "description": "Canadian rock band"
+  },
+  {
+   "key": "billy-woods",
+   "artist": "billy woods",
+   "spotifyId": "39vtb2iiz3079nqfL5nfFc",
+   "wikidata": "Q16247049",
+   "description": "American rapper"
+  },
+  {
+   "key": "birdy",
+   "artist": "Birdy",
+   "spotifyId": "2WX2uTcsvV5OnS0inACecP",
+   "wikidata": "Q288525",
+   "description": "British singer (born 1996)"
+  },
+  {
+   "key": "bizarrap",
+   "artist": "Bizarrap",
+   "spotifyId": "716NhGYqD1jl2wI1Qkgq36",
+   "wikidata": "Q99937928",
+   "description": "Argentine DJ and producer (born 1998)"
+  },
+  {
+   "key": "bktherula",
+   "artist": "BkTheRula",
+   "spotifyId": "6OjtkJDlAZzlzAydEn78cK",
+   "wikidata": "Q114868663",
+   "description": "American rapper"
+  },
+  {
+   "key": "black-country-new-road",
+   "artist": "Black Country, New Road",
+   "spotifyId": "3PP6ghmOlDl2jaKaH0avUN",
+   "wikidata": "Q66759333",
+   "description": "English indie rock music group"
+  },
+  {
+   "key": "black-flag",
+   "artist": "Black Flag",
+   "spotifyId": "5Mhs3Eu8lU6sRCtRYsmABV",
+   "wikidata": "Q464476",
+   "description": "American hardcore punk band"
+  },
+  {
+   "key": "black-fooss",
+   "artist": "Bläck Fööss",
+   "spotifyId": "3M7ei5iWVXuxJruRncAxUX",
+   "wikidata": "Q151159",
+   "description": "Music group from Cologne, Germany"
+  },
+  {
+   "key": "black-lips",
+   "artist": "Black Lips",
+   "spotifyId": "35C0NSLogAwImm8HAMqEmG",
+   "wikidata": "Q2905411",
+   "description": "American rock band"
+  },
+  {
+   "key": "black-midi",
+   "artist": "Black Midi",
+   "spotifyId": "7Hvq85OU8T7Hsd63zNBwaL",
+   "wikidata": "Q65070663",
+   "description": "English musical group"
+  },
+  {
+   "key": "black-pistol-fire",
+   "artist": "Black Pistol Fire",
+   "spotifyId": "0Nrwy16xCPXG8AwkMbcVvo",
+   "wikidata": "Q30916542",
+   "description": "Canadian musical group; Austin-based rock duo"
+  },
+  {
+   "key": "blackbear",
+   "artist": "Blackbear",
+   "spotifyId": "2cFrymmkijnjDg9SS92EPM",
+   "wikidata": "Q22974007",
+   "description": "American singer, songwriter, and record producer (born 1990)"
+  },
+  {
+   "key": "blackpink",
+   "artist": "BLACKPINK",
+   "spotifyId": "41MozSoPIsD1dJM0CLPjZF",
+   "wikidata": "Q25056945",
+   "description": "South Korean girl group"
+  },
+  {
+   "key": "blahalouisiana",
+   "artist": "Blahalouisiana",
+   "spotifyId": "0W2LWS5PPbVl0f6prrMcoP",
+   "wikidata": "Q25456714",
+   "description": "Hungarian musical group; indie-pop/beat-rock/pop-rock band"
+  },
+  {
+   "key": "blanke",
+   "artist": "Blanke",
+   "spotifyId": "59Yq0xrABEihHANsfo9QMT",
+   "wikidata": "Q92622687",
+   "description": "Australian electronic music producer and DJ"
+  },
+  {
+   "key": "blink-182",
+   "artist": "Blink-182",
+   "spotifyId": "6FBDaR13swtiWwGhX1WQsP",
+   "wikidata": "Q482477",
+   "description": "American rock band"
+  },
+  {
+   "key": "bloc-party",
+   "artist": "Bloc Party",
+   "spotifyId": "3MM8mtgFzaEJsqbjZBSsHJ",
+   "wikidata": "Q205838",
+   "description": "British indie rock band"
+  },
+  {
+   "key": "blonde-redhead",
+   "artist": "Blonde Redhead",
+   "spotifyId": "5isqImG0rLfAgBJSPMEVXF",
+   "wikidata": "Q885016",
+   "description": "American indie rock band"
+  },
+  {
+   "key": "blondie",
+   "artist": "Blondie",
+   "spotifyId": "4tpUmLEVLCGFr93o8hFFIB",
+   "wikidata": "Q202741",
+   "description": "American new wave band (1974–)"
+  },
+  {
+   "key": "bloodcage",
+   "artist": "Bloodcage",
+   "spotifyId": "4sQNUQjOYj9rV2sdfJ8laS",
+   "wikidata": "Q318760",
+   "description": "Dutch hardcore techno musician"
+  },
+  {
+   "key": "bloodywood",
+   "artist": "Bloodywood",
+   "spotifyId": "4HFpzehKjow2WqU4EJ6Wy9",
+   "wikidata": "Q63883353",
+   "description": "Indian metal band"
+  },
+  {
+   "key": "blossom",
+   "artist": "Blossom",
+   "spotifyId": "1Wch8598BBzU0zVBtcCFJh",
+   "wikidata": "Q61244",
+   "description": "German singer and actress"
+  },
+  {
+   "key": "blossoms",
+   "artist": "Blossoms",
+   "spotifyId": "22RISwgVJyZu9lpqAcv1F5",
+   "wikidata": "Q23057702",
+   "description": "British band"
+  },
+  {
+   "key": "blu-detiger",
+   "artist": "Blu Detiger",
+   "spotifyId": "5NyCIBCeU080ynEj33S4hC",
+   "wikidata": "Q108855777",
+   "description": "American musician"
+  },
+  {
+   "key": "blumchen",
+   "artist": "Blümchen",
+   "spotifyId": "1Wch8598BBzU0zVBtcCFJh",
+   "wikidata": "Q61244",
+   "description": "German singer and actress"
+  },
+  {
+   "key": "blur",
+   "artist": "Blur",
+   "spotifyId": "7MhMgCo0Bl0Kukl93PZbYS",
+   "wikidata": "Q485820",
+   "description": "English alternative rock band"
+  },
+  {
+   "key": "blxst",
+   "artist": "Blxst",
+   "spotifyId": "4qXC0i02bSFstECuXP2ZpL",
+   "wikidata": "Q106427550",
+   "description": "American rapper, singer and record producer (born 1992)"
+  },
+  {
+   "key": "bob-mould",
+   "artist": "Bob Mould",
+   "spotifyId": "0fWvSXbvztkeHEnEuYvU2A",
+   "wikidata": "Q888152",
+   "description": "American musician"
+  },
+  {
+   "key": "bob-sinclar",
+   "artist": "Bob Sinclar",
+   "spotifyId": "5YFS41yoX0YuFY39fq21oN",
+   "wikidata": "Q223167",
+   "description": "French DJ and record producer (born 1969)"
+  },
+  {
+   "key": "bohemian-betyars",
+   "artist": "Bohemian Betyars",
+   "spotifyId": "2ezYPSKWBfnFTobN9puCow",
+   "wikidata": "Q56390272",
+   "description": "Hungarian world music group"
+  },
+  {
+   "key": "bombay-bicycle-club",
+   "artist": "Bombay Bicycle Club",
+   "spotifyId": "3pTE9iaJTkWns3mxpNQlJV",
+   "wikidata": "Q891829",
+   "description": "British rock band"
+  },
+  {
+   "key": "bon-iver",
+   "artist": "Bon Iver",
+   "spotifyId": "4LEiUm1SRbFMgfqnQTwUbQ",
+   "wikidata": "Q357340",
+   "description": "American indie folk band"
+  },
+  {
+   "key": "booka-shade",
+   "artist": "Booka Shade",
+   "spotifyId": "2CKaDZ1Yo8YnWega9IeUzB",
+   "wikidata": "Q530994",
+   "description": "German house music duo"
+  },
+  {
+   "key": "borgeous",
+   "artist": "Borgeous",
+   "spotifyId": "4uiMn2g0pgTrhN096QJhbp",
+   "wikidata": "Q15303738",
+   "description": "American DJ and music producer"
+  },
+  {
+   "key": "boston-bun",
+   "artist": "Boston Bun",
+   "spotifyId": "1Na1sVrGWKwAigaW7a6hi5",
+   "wikidata": "Q111901510",
+   "description": "French producer and DJ"
+  },
+  {
+   "key": "boy-pablo",
+   "artist": "Boy Pablo",
+   "spotifyId": "7wbkl3zgDZEoZer357mVIw",
+   "wikidata": "Q96308743",
+   "description": "Norwegian band"
+  },
+  {
+   "key": "boywithuke",
+   "artist": "BoyWithUke",
+   "spotifyId": "1Cd373x8qzC7SNUg5IToqp",
+   "wikidata": "Q109901290",
+   "description": "Korean singer"
+  },
+  {
+   "key": "breakbot",
+   "artist": "Breakbot",
+   "spotifyId": "0iui2Be5CP8EWxvHYsVspL",
+   "wikidata": "Q903674",
+   "description": "French DJ, record producer and composer"
+  },
+  {
+   "key": "breathe-carolina",
+   "artist": "Breathe Carolina",
+   "spotifyId": "53M4Iv2RkzzxFFvW2B1jhC",
+   "wikidata": "Q904039",
+   "description": "American electronic music duo"
+  },
+  {
+   "key": "bresh",
+   "artist": "Bresh",
+   "spotifyId": "7FeObngbQ0GY3SojNwKdKn",
+   "wikidata": "Q111200133",
+   "description": "Italian singer-songwriter and rapper"
+  },
+  {
+   "key": "brighde-chaimbeul",
+   "artist": "Brìghde Chaimbeul",
+   "spotifyId": "7AzZeX7Q9ziRE6mILhQZ8W",
+   "wikidata": "Q89760955",
+   "description": "Scottish bagpipe player"
+  },
+  {
+   "key": "bright-eyes",
+   "artist": "Bright Eyes",
+   "spotifyId": "5o206eFLx38glA2bb4zqIU",
+   "wikidata": "Q915714",
+   "description": "American indie rock band"
+  },
+  {
+   "key": "bro-safari",
+   "artist": "Bro Safari",
+   "spotifyId": "6d9SnuHI2bRer7c76d8sLq",
+   "wikidata": "Q19874089",
+   "description": "American moombahton, trap, and dubstep producer"
+  },
+  {
+   "key": "brodinski",
+   "artist": "Brodinski",
+   "spotifyId": "0ZurilbRp6KwW6dpaw4pEK",
+   "wikidata": "Q8702317",
+   "description": "French DJ"
+  },
+  {
+   "key": "broken-social-scene",
+   "artist": "Broken Social Scene",
+   "spotifyId": "7lOJ7WXyopaxri0dbOiZkd",
+   "wikidata": "Q616642",
+   "description": "Canadian art rock band"
+  },
+  {
+   "key": "brooke-alexx",
+   "artist": "Brooke Alexx",
+   "spotifyId": "76OGIUhWyFyKOvhRuueDa7",
+   "wikidata": "Q136524848",
+   "description": "Musician"
+  },
+  {
+   "key": "brooks",
+   "artist": "Brooks",
+   "spotifyId": "4mHAu7NX2UNsnGXjviBD9e",
+   "wikidata": "Q23663075",
+   "description": "Dutch DJ and record producer"
+  },
+  {
+   "key": "bruno-barudi",
+   "artist": "Bruno Barudi",
+   "spotifyId": "3MQxnUvfEf0OdldtX9y5xi",
+   "wikidata": "Q105659193",
+   "description": ""
+  },
+  {
+   "key": "bruno-martini",
+   "artist": "Bruno Martini",
+   "spotifyId": "5veVxxPm1vzgi6pO2iVA8L",
+   "wikidata": "Q30939186",
+   "description": "Brazilian musician"
+  },
+  {
+   "key": "bryson-tiller",
+   "artist": "Bryson Tiller",
+   "spotifyId": "2EMAnMvWE2eb56ToJVfCWs",
+   "wikidata": "Q21066641",
+   "description": "American singer and rapper (born 1993)"
+  },
+  {
+   "key": "btsm",
+   "artist": "BTSM",
+   "spotifyId": "0o9qzOHuHkGZ3xMFKpMFkC",
+   "wikidata": "Q22906792",
+   "description": "Canadian industrial music band"
+  },
+  {
+   "key": "buffalo-nichols",
+   "artist": "Buffalo Nichols",
+   "spotifyId": "5dT9JLuBwGNiHJQsY29Qmh",
+   "wikidata": "Q120844724",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "built-to-spill",
+   "artist": "Built to Spill",
+   "spotifyId": "3kbBWco9PZ5eSQsNScwG6U",
+   "wikidata": "Q1003115",
+   "description": "American indie rock band"
+  },
+  {
+   "key": "burak-yeter",
+   "artist": "Burak Yeter",
+   "spotifyId": "4ON1ruy5ijE7ZPQthbrkgI",
+   "wikidata": "Q19668785",
+   "description": "Turkish musician (born 1982)"
+  },
+  {
+   "key": "buraka-som-sistema",
+   "artist": "Buraka Som Sistema",
+   "spotifyId": "6zUiRChNyL3HEezOd1Wjam",
+   "wikidata": "Q1010243",
+   "description": "Portuguese electronic music band"
+  },
+  {
+   "key": "burna-boy",
+   "artist": "Burna Boy",
+   "spotifyId": "3wcj11K77LjEY1PkEazffa",
+   "wikidata": "Q17305712",
+   "description": "Nigerian singer-songwriter and record producer (born 1991)"
+  },
+  {
+   "key": "burns",
+   "artist": "Burns",
+   "spotifyId": "5eKqhPrKad0J9xGAtq3rW7",
+   "wikidata": "Q5000047",
+   "description": "British musician"
+  },
+  {
+   "key": "busta-rhymes",
+   "artist": "Busta Rhymes",
+   "spotifyId": "1YfEcTuGvBQ8xSD1f53UnK",
+   "wikidata": "Q59185",
+   "description": "American rapper (born 1972)"
+  },
+  {
+   "key": "busy-p",
+   "artist": "Busy P",
+   "spotifyId": "3coXUO5EiwR37nzX4xWjIV",
+   "wikidata": "Q1312328",
+   "description": "French musician"
+  },
+  {
+   "key": "buzzcocks",
+   "artist": "Buzzcocks",
+   "spotifyId": "2DxlS3lTLFIq70S7ap5H3y",
+   "wikidata": "Q939329",
+   "description": "British musical group"
+  },
+  {
+   "key": "byealex-es-a-slepp",
+   "artist": "ByeAlex és a Slepp",
+   "spotifyId": "2dmFGufs1lJpgKnb5NyPNS",
+   "wikidata": "Q116431410",
+   "description": ""
+  },
+  {
+   "key": "c-tangana",
+   "artist": "C. Tangana",
+   "spotifyId": "5TYxZTjIPqKM8K8NuP9woO",
+   "wikidata": "Q24960702",
+   "description": "Spanish rapper"
+  },
+  {
+   "key": "ca7riel",
+   "artist": "Ca7riel",
+   "spotifyId": "348pk4o3EhKmsSahzuClSf",
+   "wikidata": "Q84043942",
+   "description": "Argentine musician (born 1993)"
+  },
+  {
+   "key": "cabaret-voltaire",
+   "artist": "Cabaret Voltaire",
+   "spotifyId": "2kS4yz85MaZlxp2VaS3BEe",
+   "wikidata": "Q1024747",
+   "description": "British electronic music group"
+  },
+  {
+   "key": "cafe-tacvba",
+   "artist": "Café Tacvba",
+   "spotifyId": "09xj0S68Y1OU1vHMCZAIvz",
+   "wikidata": "Q951620",
+   "description": "Latin rock band"
+  },
+  {
+   "key": "cafune",
+   "artist": "Cafune",
+   "spotifyId": "581C5Qwl87TskfBEzuoisu",
+   "wikidata": "Q113541134",
+   "description": "American musical duo"
+  },
+  {
+   "key": "caitlyn-smith",
+   "artist": "Caitlyn Smith",
+   "spotifyId": "3uikSah4dwqwuk0EidFI4R",
+   "wikidata": "Q32985093",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "cake",
+   "artist": "Cake",
+   "spotifyId": "6A43Djmhbe9100UwnI7epV",
+   "wikidata": "Q756704",
+   "description": "American rock band"
+  },
+  {
+   "key": "calum-scott",
+   "artist": "Calum Scott",
+   "spotifyId": "6ydoSd3N2mwgwBHtF6K7eX",
+   "wikidata": "Q20685460",
+   "description": "English singer"
+  },
+  {
+   "key": "cam-girl",
+   "artist": "Cam Girl",
+   "spotifyId": "7BuRsqLFjFkMhYF0l11Mnr",
+   "wikidata": "Q135221881",
+   "description": "queer‑trans rock band based in Asheville, North Carolina"
+  },
+  {
+   "key": "camden-cox",
+   "artist": "Camden Cox",
+   "spotifyId": "5mNpMP01Co4vXZ3U0fWP3C",
+   "wikidata": "Q70212525",
+   "description": "British singer-songwriter (born 1990)"
+  },
+  {
+   "key": "camelphat",
+   "artist": "Camelphat",
+   "spotifyId": "240wlM8vDrf6S4zCyzGj2W",
+   "wikidata": "Q21008079",
+   "description": "British DJ and production duo, formed in 2008"
+  },
+  {
+   "key": "cameron-whitcomb",
+   "artist": "Cameron Whitcomb",
+   "spotifyId": "6dhXvR5MsnlwYguRuqoapR",
+   "wikidata": "Q131620501",
+   "description": "Canadian singer and songwriter"
+  },
+  {
+   "key": "cameron-winter",
+   "artist": "Cameron Winter",
+   "spotifyId": "0kGweFvHWUfh6oLnookVeO",
+   "wikidata": "Q134691738",
+   "description": "American rock singer (born 2002)"
+  },
+  {
+   "key": "camila-moreno",
+   "artist": "Camila Moreno",
+   "spotifyId": "0SJy1J0FgP21lbvGBMKT8H",
+   "wikidata": "Q511646",
+   "description": "Chilean rock and folk singer-songwriter"
+  },
+  {
+   "key": "camo-and-krooked",
+   "artist": "Camo & Krooked",
+   "spotifyId": "2N8IPNZTiNo3nj4mreOlHU",
+   "wikidata": "Q701735",
+   "description": "Austrian drum & bass duo"
+  },
+  {
+   "key": "candyland",
+   "artist": "Candyland",
+   "spotifyId": "3wzxasxU7kQxHPr0ky5rJq",
+   "wikidata": "Q27909735",
+   "description": "American electronic music duo"
+  },
+  {
+   "key": "cara-delevingne",
+   "artist": "Cara Delevingne",
+   "spotifyId": "4sv0K6oriSqkSI5O9bQbmd",
+   "wikidata": "Q1395624",
+   "description": "British model and actor (born 1992)"
+  },
+  {
+   "key": "carino",
+   "artist": "Cariño",
+   "spotifyId": "7fWD0BSDlixbj6YNQyHTLh",
+   "wikidata": "Q113133192",
+   "description": "Spanish music band"
+  },
+  {
+   "key": "carla-morrison",
+   "artist": "Carla Morrison",
+   "spotifyId": "0XK6kT7xcZAlcYrNjOgzJe",
+   "wikidata": "Q5041091",
+   "description": "Mexican musician"
+  },
+  {
+   "key": "carlie-hanson",
+   "artist": "Carlie Hanson",
+   "spotifyId": "3mPc8WGusz2XF3Tvs3AKCR",
+   "wikidata": "Q63184715",
+   "description": "American singer"
+  },
+  {
+   "key": "carmada",
+   "artist": "Carmada",
+   "spotifyId": "4R3mzuQZhfwDkjdE1wx31O",
+   "wikidata": "Q28405205",
+   "description": "Australian electronic music project"
+  },
+  {
+   "key": "carolina-durante",
+   "artist": "Carolina Durante",
+   "spotifyId": "2BVE7Pqd8kxv9xEsuvoJoE",
+   "wikidata": "Q56318379",
+   "description": "Spanish band"
+  },
+  {
+   "key": "carpenter-brut",
+   "artist": "Carpenter Brut",
+   "spotifyId": "1l2oLiukA9i5jEtIyNWIEP",
+   "wikidata": "Q24666176",
+   "description": "French musician"
+  },
+  {
+   "key": "carson-coma",
+   "artist": "Carson Coma",
+   "spotifyId": "1q7g5SBAxtjizS3Vcof6Y6",
+   "wikidata": "Q97193194",
+   "description": "Hungarian musical group"
+  },
+  {
+   "key": "cashmere-cat",
+   "artist": "Cashmere Cat",
+   "spotifyId": "2LZDXcxJWgsJfKXZv9a5eG",
+   "wikidata": "Q3930275",
+   "description": "Norwegian DJ and producer"
+  },
+  {
+   "key": "cassie",
+   "artist": "Cassie",
+   "spotifyId": "27FGXRNruFoOdf1vP8dqcH",
+   "wikidata": "Q72832",
+   "description": "American singer, dancer, actress, and model (born 1986)"
+  },
+  {
+   "key": "cassies",
+   "artist": "Cassies",
+   "spotifyId": "5lOJNhTsTuOHqEliTnRj3R",
+   "wikidata": "Q141216578",
+   "description": ""
+  },
+  {
+   "key": "cassio",
+   "artist": "Cassio",
+   "spotifyId": "4BJdSeY1fgf1xjEq3tEBwX",
+   "wikidata": "Q139446046",
+   "description": "American garage house singer and record producer from Newark, New Jersey"
+  },
+  {
+   "key": "cassius",
+   "artist": "Cassius",
+   "spotifyId": "4sf3QZW8a3xZ14IGsOAzoy",
+   "wikidata": "Q1048429",
+   "description": "French electronic music band"
+  },
+  {
+   "key": "casso",
+   "artist": "Cassö",
+   "spotifyId": "5wCmhq5J2hPwL2r0eKurxn",
+   "wikidata": "Q122802186",
+   "description": "English disc jockey and record producer (2002-)"
+  },
+  {
+   "key": "cat-ballou",
+   "artist": "Cat Ballou",
+   "spotifyId": "6d5CGj93XLaqmyt10XgL8O",
+   "wikidata": "Q5474066",
+   "description": "German band"
+  },
+  {
+   "key": "cat-dealers",
+   "artist": "Cat Dealers",
+   "spotifyId": "3q2dSq7VZnj8TmoJUyRm40",
+   "wikidata": "Q108798079",
+   "description": "Brazilian electronic music duo"
+  },
+  {
+   "key": "catalina",
+   "artist": "Catalina",
+   "spotifyId": "29PgYEggDV3cDP9QYTogwv",
+   "wikidata": "Q5753201",
+   "description": "Colombian actress and singer"
+  },
+  {
+   "key": "cavetown",
+   "artist": "Cavetown",
+   "spotifyId": "2hR4h1Cao2ueuI7Cx9c7V8",
+   "wikidata": "Q64577327",
+   "description": "English singer-songwriter (born 1998)"
+  },
+  {
+   "key": "cayucas",
+   "artist": "Cayucas",
+   "spotifyId": "7LLcRttKjV6PeJOlCNCYon",
+   "wikidata": "Q16826041",
+   "description": "US musical group"
+  },
+  {
+   "key": "cazzette",
+   "artist": "Cazzette",
+   "spotifyId": "1IELhvOMg5VQlU7syRm6CS",
+   "wikidata": "Q17444429",
+   "description": "Swedish electronic music duo"
+  },
+  {
+   "key": "cazzu",
+   "artist": "Cazzu",
+   "spotifyId": "6w3SkAHYPsQ1bxV7VDlG5y",
+   "wikidata": "Q65013174",
+   "description": "Argentine rapper and singer (born 1993)"
+  },
+  {
+   "key": "ccl",
+   "artist": "CCL",
+   "spotifyId": "1RG0enTyg19JWAHGz3s48u",
+   "wikidata": "Q139907873",
+   "description": "American indie alt-rock band from San Luis Obispo, California"
+  },
+  {
+   "key": "cee-lo",
+   "artist": "Cee Lo",
+   "spotifyId": "5nLYd9ST4Cnwy6NHaCxbj8",
+   "wikidata": "Q4042",
+   "description": "American singer, songwriter, rapper, actor and record producer"
+  },
+  {
+   "key": "celestial",
+   "artist": "Celestial",
+   "spotifyId": "2vsXeWGC8rILp3rpSN2Fyk",
+   "wikidata": "Q740430",
+   "description": "American musical group; post-metal band"
+  },
+  {
+   "key": "central-cee",
+   "artist": "Central Cee",
+   "spotifyId": "5H4yInM5zmHqpKIoMNAx4r",
+   "wikidata": "Q106078330",
+   "description": "British rapper (born 1998)"
+  },
+  {
+   "key": "chaka-khan",
+   "artist": "Chaka Khan",
+   "spotifyId": "6mQfAAqZGBzIfrmlZCeaYT",
+   "wikidata": "Q229498",
+   "description": "American singer (born 1953)"
+  },
+  {
+   "key": "chali-2na",
+   "artist": "Chali 2na",
+   "spotifyId": "1ZJlXFkFDBsjSuYyjVcMkk",
+   "wikidata": "Q2947831",
+   "description": "American rapper"
+  },
+  {
+   "key": "cham",
+   "artist": "Cham",
+   "spotifyId": "5G8IlDlnPQPN4YmtJ6NDxK",
+   "wikidata": "Q129798",
+   "description": "Jamaican musician"
+  },
+  {
+   "key": "chantel-jeffries",
+   "artist": "Chantel Jeffries",
+   "spotifyId": "2HFuviZiAYhouKgvRX0y45",
+   "wikidata": "Q55584771",
+   "description": "American DJ, model, and YouTube personality"
+  },
+  {
+   "key": "chappell-roan",
+   "artist": "Chappell Roan",
+   "spotifyId": "7GlBOeep6PqTfFi59PTUUN",
+   "wikidata": "Q110281146",
+   "description": "American singer and songwriter (born 1998)"
+  },
+  {
+   "key": "charles-bradley",
+   "artist": "Charles Bradley",
+   "spotifyId": "462T0buQ5ScBUQCRpodDRf",
+   "wikidata": "Q1063796",
+   "description": "American funk/soul/R&B singer (1948–2017)"
+  },
+  {
+   "key": "charlie-winston",
+   "artist": "Charlie Winston",
+   "spotifyId": "7xQTON6uj7akAGzlanUzy3",
+   "wikidata": "Q1067045",
+   "description": "English singer-songwriter"
+  },
+  {
+   "key": "charlotte-devaney",
+   "artist": "Charlotte Devaney",
+   "spotifyId": "58quCP7j2McEeEtRungVle",
+   "wikidata": "Q5085911",
+   "description": "actor"
+  },
+  {
+   "key": "charlotte-gainsbourg",
+   "artist": "Charlotte Gainsbourg",
+   "spotifyId": "2rBcvLKWCZs9w1qIWv560v",
+   "wikidata": "Q276005",
+   "description": "French and British actress and singer (born 1971)"
+  },
+  {
+   "key": "charlotte-lawrence",
+   "artist": "Charlotte Lawrence",
+   "spotifyId": "7LImGq5KnzQobZciDJpeJb",
+   "wikidata": "Q55030082",
+   "description": "American singer"
+  },
+  {
+   "key": "charming-horses",
+   "artist": "Charming Horses",
+   "spotifyId": "5rr0CMtvn1p9Be8ICfkTc3",
+   "wikidata": "Q38667126",
+   "description": ""
+  },
+  {
+   "key": "chastity-belt",
+   "artist": "Chastity Belt",
+   "spotifyId": "1tho5dJnzdYD57EQkM3SmK",
+   "wikidata": "Q19681296",
+   "description": "American rock band"
+  },
+  {
+   "key": "cheap-trick",
+   "artist": "Cheap Trick",
+   "spotifyId": "1LB8qB5BPb3MHQrfkvifXU",
+   "wikidata": "Q1068713",
+   "description": "American musical group; rock band"
+  },
+  {
+   "key": "cheat-codes",
+   "artist": "Cheat Codes",
+   "spotifyId": "7DMveApC7UnC2NPfPvlHSU",
+   "wikidata": "Q23978754",
+   "description": "electronic music DJ trio"
+  },
+  {
+   "key": "chelsea-cutler",
+   "artist": "Chelsea Cutler",
+   "spotifyId": "5JMLG56F1X5mFmWNmS0iAp",
+   "wikidata": "Q72219259",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "chevelle",
+   "artist": "Chevelle",
+   "spotifyId": "56dO9zeHKuU5Gvfc2kxHNw",
+   "wikidata": "Q1070944",
+   "description": "American rock band"
+  },
+  {
+   "key": "chicano-batman",
+   "artist": "Chicano Batman",
+   "spotifyId": "0LklyUMMUhpIjMgYHlV0hN",
+   "wikidata": "Q19284180",
+   "description": "four-piece Chicano band based in Los Angeles"
+  },
+  {
+   "key": "chico-trujillo",
+   "artist": "Chico Trujillo",
+   "spotifyId": "6Hs8U0JO2nacXFG4kp15Co",
+   "wikidata": "Q1072239",
+   "description": "Chilean cumbia group"
+  },
+  {
+   "key": "chiiild",
+   "artist": "Chiiild",
+   "spotifyId": "2YqJwmohaNjg9lg51flSax",
+   "wikidata": "Q94669767",
+   "description": "Canadian experimental soul band"
+  },
+  {
+   "key": "chloe-qisha",
+   "artist": "Chloe Qisha",
+   "spotifyId": "1WNmfSqydnt1FDJKg3l6lw",
+   "wikidata": "Q131693015",
+   "description": "Malaysian-born musician"
+  },
+  {
+   "key": "chon",
+   "artist": "Chon",
+   "spotifyId": "2JFljHPanIjYy2QqfNYvC0",
+   "wikidata": "Q19864572",
+   "description": "American rock band"
+  },
+  {
+   "key": "chris-el-greco",
+   "artist": "Chris el Greco",
+   "spotifyId": "3TvatwVBsckmLkhtoaxp3K",
+   "wikidata": "Q115563115",
+   "description": ""
+  },
+  {
+   "key": "chris-lorenzo",
+   "artist": "Chris Lorenzo",
+   "spotifyId": "7tm9Tuc70geXOOyKhtZHIj",
+   "wikidata": "Q5107266",
+   "description": "British DJ and music producer"
+  },
+  {
+   "key": "chris-malinchak",
+   "artist": "Chris Malinchak",
+   "spotifyId": "5UVzX8pQe6bb5ueNdfViih",
+   "wikidata": "Q13080868",
+   "description": "American DJ"
+  },
+  {
+   "key": "chris-schweizer",
+   "artist": "Chris Schweizer",
+   "spotifyId": "2OEfOu8gvperJc2LcqGsjc",
+   "wikidata": "Q62076692",
+   "description": "Argentinian DJ"
+  },
+  {
+   "key": "christian-loffler",
+   "artist": "Christian Löffler",
+   "spotifyId": "3tSvlEzeDnVbQJBTkIA6nO",
+   "wikidata": "Q16041783",
+   "description": "German musician"
+  },
+  {
+   "key": "christina-novelli",
+   "artist": "Christina Novelli",
+   "spotifyId": "1dbzT291PCwwYJK0l3Tr1n",
+   "wikidata": "Q17306347",
+   "description": "British musician"
+  },
+  {
+   "key": "christina-perri",
+   "artist": "Christina Perri",
+   "spotifyId": "7H55rcKCfwqkyDFH9wpKM6",
+   "wikidata": "Q229341",
+   "description": "American singer-songwriter"
+  },
+  {
+   "key": "chromatics",
+   "artist": "Chromatics",
+   "spotifyId": "4tOVIRjlWWfR1RrAxyRqTE",
+   "wikidata": "Q1087574",
+   "description": "American musical group"
+  },
+  {
+   "key": "chuwi",
+   "artist": "CHUWI",
+   "spotifyId": "6wF1Cz760dpdbX9RJIDpQW",
+   "wikidata": "Q131839246",
+   "description": "musical group from Puerto Rico"
+  },
+  {
+   "key": "cj",
+   "artist": "CJ",
+   "spotifyId": "7arQA31aZVS8yS6zUveWzb",
+   "wikidata": "Q103868817",
+   "description": "American rapper"
+  },
+  {
+   "key": "clams-casino",
+   "artist": "Clams Casino",
+   "spotifyId": "5vSQUyT33qxr1xAX2Tkf3A",
+   "wikidata": "Q23787695",
+   "description": "American record producer and songwriter (born 1987)"
+  },
+  {
+   "key": "claude-vonstroke",
+   "artist": "Claude VonStroke",
+   "spotifyId": "5CYAFhywQTXdZmppCp0ukd",
+   "wikidata": "Q2571173",
+   "description": "American record producer"
+  },
+  {
+   "key": "clean-bandit",
+   "artist": "Clean Bandit",
+   "spotifyId": "6MDME20pz9RveH9rEXvrOM",
+   "wikidata": "Q11838808",
+   "description": "English electronic music group"
+  },
+  {
+   "key": "clockwork",
+   "artist": "Clockwork",
+   "spotifyId": "5eIbEEQnDM8yuDVB0bimSP",
+   "wikidata": "Q16234136",
+   "description": "American record producer"
+  },
+  {
+   "key": "cloonee",
+   "artist": "Cloonee",
+   "spotifyId": "7MdlXmq2HViAJWo9cf30sR",
+   "wikidata": "Q136484190",
+   "description": "musician"
+  },
+  {
+   "key": "cloves",
+   "artist": "Cloves",
+   "spotifyId": "355SqtHY4qKt2wIXrWku0c",
+   "wikidata": "Q27835181",
+   "description": "singer-songwriter from Australia"
+  },
+  {
+   "key": "clozee",
+   "artist": "CloZee",
+   "spotifyId": "1496XxkytEk26FUJLfpVZr",
+   "wikidata": "Q48625847",
+   "description": "French electronic music producer"
+  },
+  {
+   "key": "clutch",
+   "artist": "Clutch",
+   "spotifyId": "161AC1AVRkIGIMxyj5djFQ",
+   "wikidata": "Q578376",
+   "description": "American rock band"
+  },
+  {
+   "key": "cmqmartina",
+   "artist": "cmqmartina",
+   "spotifyId": "3t7NdpIbIprOtDChVJ94DP",
+   "wikidata": "Q101109125",
+   "description": "Italian singer-songwriter"
+  },
+  {
+   "key": "co-lee",
+   "artist": "Co Lee",
+   "spotifyId": "7AFCBet5F4Pocp1il3bxv0",
+   "wikidata": "Q116946099",
+   "description": ""
+  },
+  {
+   "key": "cobi",
+   "artist": "Cobi",
+   "spotifyId": "4fuZypKGg7klMEF10KTuAN",
+   "wikidata": "Q24453071",
+   "description": "American musician from Minnesota"
+  },
+  {
+   "key": "cobrah",
+   "artist": "Cobrah",
+   "spotifyId": "1AHswQqsDNmu1xaE8KpBne",
+   "wikidata": "Q117477511",
+   "description": "Swedish singer, songwriter and record producer"
+  },
+  {
+   "key": "coco-and-clair-clair",
+   "artist": "Coco & Clair Clair",
+   "spotifyId": "5FkMS3KgG0cjiRm250NFTJ",
+   "wikidata": "Q123561022",
+   "description": "American pop rap duo"
+  },
+  {
+   "key": "coheed-and-cambria",
+   "artist": "Coheed and Cambria",
+   "spotifyId": "3utxjLheHaVEd9bPjQRsy8",
+   "wikidata": "Q4299",
+   "description": "American progressive rock band"
+  },
+  {
+   "key": "coldplay",
+   "artist": "Coldplay",
+   "spotifyId": "4gzpq5DPGxSnKTe4SA8HAU",
+   "wikidata": "Q45188",
+   "description": "British rock band"
+  },
+  {
+   "key": "coleman-jennings",
+   "artist": "Coleman Jennings",
+   "spotifyId": "3hxrh6IPuATmIiJuGNSdpp",
+   "wikidata": "Q142268924",
+   "description": "American country singer-songwriter"
+  },
+  {
+   "key": "colin-benders",
+   "artist": "Colin Benders",
+   "spotifyId": "1t0yREjD6veswRoDdXp4cK",
+   "wikidata": "Q1795197",
+   "description": "Dutch hip hop artist"
+  },
+  {
+   "key": "collie-buddz",
+   "artist": "Collie Buddz",
+   "spotifyId": "5Ayl2bJtN5mdCsxZoxs9n1",
+   "wikidata": "Q1109440",
+   "description": "Bermudian musician"
+  },
+  {
+   "key": "conducta",
+   "artist": "Conducta",
+   "spotifyId": "1lMcg4Y7nW5hHgIVsN9Shn",
+   "wikidata": "Q108530392",
+   "description": "British music producer and DJ"
+  },
+  {
+   "key": "conro",
+   "artist": "Conro",
+   "spotifyId": "1BAdSa5cdtCNLbvT7gWmtJ",
+   "wikidata": "Q48700344",
+   "description": "Canadian DJ and music producer"
+  },
+  {
+   "key": "cookie-monsta",
+   "artist": "Cookie Monsta",
+   "spotifyId": "2uGNBmaWvxF6HAcWuhK7OP",
+   "wikidata": "Q99870620",
+   "description": "British producer and DJ"
+  },
+  {
+   "key": "corey-kent",
+   "artist": "Corey Kent",
+   "spotifyId": "3sUpZrkehiGBaMzs2h9Mmc",
+   "wikidata": "Q113452679",
+   "description": "American singer"
+  },
+  {
+   "key": "corsak",
+   "artist": "Corsak",
+   "spotifyId": "1TcbdifqhtxLz77unBYJ7z",
+   "wikidata": "Q67935317",
+   "description": "Chinese musician"
+  },
+  {
+   "key": "cory-wong",
+   "artist": "Cory Wong",
+   "spotifyId": "6xt9sJmmyYwWkJv8A6ssiU",
+   "wikidata": "Q80868408",
+   "description": "American guitarist"
+  },
+  {
+   "key": "courtney-barnett",
+   "artist": "Courtney Barnett",
+   "spotifyId": "4OOlG5eBXSkSAAEeKjJb5Y",
+   "wikidata": "Q16390683",
+   "description": "Australian singer-songwriter and guitarist (born 1987)"
+  },
+  {
+   "key": "coyote",
+   "artist": "Coyote",
+   "spotifyId": "2k3jiPRh7ucbD6OmVTi1BD",
+   "wikidata": "Q118072671",
+   "description": "American musical group"
+  },
+  {
+   "key": "crankdat",
+   "artist": "Crankdat",
+   "spotifyId": "5lCekoJW9jNq01B1wiqdAb",
+   "wikidata": "Q47948539",
+   "description": "American DJ and music producer"
+  },
+  {
+   "key": "creeds",
+   "artist": "Creeds",
+   "spotifyId": "2gW0M5fn2r7Lo4Hn1r8HZ5",
+   "wikidata": "Q119860828",
+   "description": "French techno-DJ"
+  },
+  {
+   "key": "creepy-nuts",
+   "artist": "Creepy Nuts",
+   "spotifyId": "0pWR7TsFhvSCnbmHDjWgrE",
+   "wikidata": "Q20039817",
+   "description": "Japanese musical group; hip-hop duo"
+  },
+  {
+   "key": "crissy-criss",
+   "artist": "Crissy Criss",
+   "spotifyId": "6NnqC2KLeT6C7kgY3MvdGX",
+   "wikidata": "Q5186097",
+   "description": "British DJ"
+  },
+  {
+   "key": "croatia-squad",
+   "artist": "Croatia Squad",
+   "spotifyId": "3FAUGHLioXySQ1QTnCOWQC",
+   "wikidata": "Q24256769",
+   "description": "Swiss disc jockey and record producer"
+  },
+  {
+   "key": "crookers",
+   "artist": "Crookers",
+   "spotifyId": "3o1cwVQfiDWafhYA02k13C",
+   "wikidata": "Q1140997",
+   "description": "Italian music project, former DJ-duo"
+  },
+  {
+   "key": "crystal-castles",
+   "artist": "Crystal Castles",
+   "spotifyId": "7K3zpFXBvPcvzhj7zlGJdO",
+   "wikidata": "Q766824",
+   "description": "Canadian electronic music group"
+  },
+  {
+   "key": "crystal-fighters",
+   "artist": "Crystal Fighters",
+   "spotifyId": "75EZuo5MHV2572NRpMWotC",
+   "wikidata": "Q526130",
+   "description": "British-Spanish electronic band"
+  },
+  {
+   "key": "crystal-murray",
+   "artist": "Crystal Murray",
+   "spotifyId": "2lRXAjsNoYGqyYkgHxk5OH",
+   "wikidata": "Q107463282",
+   "description": "French R&B singer-songwriter"
+  },
+  {
+   "key": "cuebrick",
+   "artist": "Cuebrick",
+   "spotifyId": "2ONoOunWxnWn1DikA6rjBM",
+   "wikidata": "Q123056891",
+   "description": "German DJ and dance music producer"
+  },
+  {
+   "key": "cupcakke",
+   "artist": "CupcakKe",
+   "spotifyId": "76SlrtEaq2oViRXulxjfuM",
+   "wikidata": "Q28501063",
+   "description": "Chicago rapper"
+  },
+  {
+   "key": "curbi",
+   "artist": "Curbi",
+   "spotifyId": "2XiiUuK68XNdHaHOAF5hnT",
+   "wikidata": "Q20851250",
+   "description": "English DJ and record producer"
+  },
+  {
+   "key": "current-joys",
+   "artist": "Current Joys",
+   "spotifyId": "0m5FakHKCQdA7UN0PIzMcL",
+   "wikidata": "Q50333674",
+   "description": "American musician"
+  },
+  {
+   "key": "cut-chemist",
+   "artist": "Cut Chemist",
+   "spotifyId": "4743DlrFCsAlAV4N26Kdgh",
+   "wikidata": "Q2658111",
+   "description": "American DJ and record producer"
+  },
+  {
+   "key": "cyantific",
+   "artist": "Cyantific",
+   "spotifyId": "1fAFVmxFjwB872XsEUomIK",
+   "wikidata": "Q3506149",
+   "description": ""
+  },
+  {
+   "key": "cypress-hill",
+   "artist": "Cypress Hill",
+   "spotifyId": "4P0dddbxPil35MNN9G2MEX",
+   "wikidata": "Q322196",
+   "description": "American hip hop group"
+  },
+  {
+   "key": "d-r-a-m",
+   "artist": "D.R.A.M.",
+   "spotifyId": "5M0lbkGluOPXLeFjApw8r8",
+   "wikidata": "Q25138504",
+   "description": "American rapper and singer (born 1988)"
+  },
+  {
+   "key": "d-sturb",
+   "artist": "D-Sturb",
+   "spotifyId": "7E6DrjKJieOdJKO8mbwCMO",
+   "wikidata": "Q104738276",
+   "description": "Dutch hardstyle musician"
+  },
+  {
+   "key": "d-tiffany",
+   "artist": "D. Tiffany",
+   "spotifyId": "2LMaARRMktW5O2umBFaQUu",
+   "wikidata": "Q105716646",
+   "description": "Canadian electronic music producer"
+  },
+  {
+   "key": "d4vd",
+   "artist": "D4VD",
+   "spotifyId": "5y8tKLUfMvliMe8IKamR32",
+   "wikidata": "Q114498066",
+   "description": "American singer (born 2005)"
+  },
+  {
+   "key": "dabeull",
+   "artist": "Dabeull",
+   "spotifyId": "7sw3xJMTpdcpfssx17hfrb",
+   "wikidata": "Q126672606",
+   "description": "French musician artist"
+  },
+  {
+   "key": "dabin",
+   "artist": "Dabin",
+   "spotifyId": "7lZauDnRoAC3kmaYae2opv",
+   "wikidata": "Q108901145",
+   "description": "Canadian electronic dance music DJ and producer"
+  },
+  {
+   "key": "dada-life",
+   "artist": "Dada Life",
+   "spotifyId": "00sAT5YX8W3xNd1EuqyHw9",
+   "wikidata": "Q1156925",
+   "description": "Swedish electronic music duo"
+  },
+  {
+   "key": "daddy-s-groove",
+   "artist": "Daddy's Groove",
+   "spotifyId": "3kcQ94iDBwumLfddrCrse8",
+   "wikidata": "Q5207960",
+   "description": "Italian electro house duo"
+  },
+  {
+   "key": "dadi-freyr",
+   "artist": "Daði Freyr",
+   "spotifyId": "3Hb64DQZIhDCgyHKrzBXOL",
+   "wikidata": "Q31749372",
+   "description": "Icelandic musician"
+  },
+  {
+   "key": "daedelus",
+   "artist": "Daedelus",
+   "spotifyId": "1YRGQOk4Mk9EpM6nTJhXtK",
+   "wikidata": "Q2835516",
+   "description": "American musician"
+  },
+  {
+   "key": "daito-manabe",
+   "artist": "Daito Manabe",
+   "spotifyId": "5PvcbcfjWTEq5pTQbcUGVl",
+   "wikidata": "Q21008480",
+   "description": "Japanese media artist (1976-)"
+  },
+  {
+   "key": "dale-earnhardt-jr-jr",
+   "artist": "Dale Earnhardt Jr. Jr.",
+   "spotifyId": "3VAxb3UskTNiHAKh4UeOEv",
+   "wikidata": "Q1157840",
+   "description": "American indie-pop band"
+  },
+  {
+   "key": "dalila",
+   "artist": "DALILA",
+   "spotifyId": "3ruk44IzmsPppwo7VOknwZ",
+   "wikidata": "Q5797640",
+   "description": "Argentinian singer"
+  },
+  {
+   "key": "dallask",
+   "artist": "DallasK",
+   "spotifyId": "7uas0F5EhsZg6KDJ7yy7rW",
+   "wikidata": "Q20666476",
+   "description": "American DJ"
+  },
+  {
+   "key": "dalriada",
+   "artist": "Dalriada",
+   "spotifyId": "4mIdyUBqjS36BQHYFBbGjm",
+   "wikidata": "Q578339",
+   "description": "Hungarian musical group; folk metal band from Sopron"
+  },
+  {
+   "key": "dam-funk",
+   "artist": "DāM-FunK",
+   "spotifyId": "1AEcpjnSCmm53IBZQo3g9z",
+   "wikidata": "Q5320134",
+   "description": "American singer and record producer (born 1971)"
+  },
+  {
+   "key": "dani-deahl",
+   "artist": "Dani Deahl",
+   "spotifyId": "2ZSfvlL7saepOXm3vAloZ3",
+   "wikidata": "Q18648902",
+   "description": "American music producer"
+  },
+  {
+   "key": "daniel-avery",
+   "artist": "Daniel Avery",
+   "spotifyId": "1EULJuDFWpZ9xg4YwtUGGt",
+   "wikidata": "Q15640990",
+   "description": "British musician"
+  },
+  {
+   "key": "daniel-caesar",
+   "artist": "Daniel Caesar",
+   "spotifyId": "20wkVLutqVOYrc0kxFs7rA",
+   "wikidata": "Q29589083",
+   "description": "Canadian singer-songwriter (born 1995)"
+  },
+  {
+   "key": "daniel-seavey",
+   "artist": "DANIEL SEAVEY",
+   "spotifyId": "1Mpe1F54BIyYWIVrZKBv6Y",
+   "wikidata": "Q19593691",
+   "description": "American singer"
+  },
+  {
+   "key": "daniele-mondello",
+   "artist": "Daniele Mondello",
+   "spotifyId": "1aGVl7Sl6h7N55wkxaQ1U6",
+   "wikidata": "Q1163765",
+   "description": "Italian club dj"
+  },
+  {
+   "key": "danielle",
+   "artist": "Danielle",
+   "spotifyId": "5O9QNJ5BJ3PvUmh5xv07R2",
+   "wikidata": "Q142379728",
+   "description": "Papua New Guinean singer-songwriter"
+  },
+  {
+   "key": "dannic",
+   "artist": "Dannic",
+   "spotifyId": "1PFc84GHTYPL0G12JHh9Mc",
+   "wikidata": "Q15912617",
+   "description": "Dutch DJ and electro house producer"
+  },
+  {
+   "key": "danny-l-harle",
+   "artist": "Danny L Harle",
+   "spotifyId": "1PNvaesh1mkKZucGhBuqgD",
+   "wikidata": "Q19873918",
+   "description": "British music producer and composer"
+  },
+  {
+   "key": "danny-ocean",
+   "artist": "Danny Ocean",
+   "spotifyId": "5H1nN1SzW0qNeUEZvuXjAj",
+   "wikidata": "Q30031434",
+   "description": "Venezuelan singer and producer"
+  },
+  {
+   "key": "dano",
+   "artist": "Dano",
+   "spotifyId": "3lIsPQW0jN6sMpiWuiShF0",
+   "wikidata": "Q58099722",
+   "description": "Hispanic-Argentinian rapper and producer."
+  },
+  {
+   "key": "darren-styles",
+   "artist": "Darren Styles",
+   "spotifyId": "2gZzTzeACSwFqkMroVxmnm",
+   "wikidata": "Q1166670",
+   "description": "British musician"
+  },
+  {
+   "key": "das-racist",
+   "artist": "Das Racist",
+   "spotifyId": "4iqAeIP1ynbt71G0Oi8VIt",
+   "wikidata": "Q4037050",
+   "description": "American rap group"
+  },
+  {
+   "key": "daughter",
+   "artist": "Daughter",
+   "spotifyId": "46CitWgnWrvF9t70C2p1Me",
+   "wikidata": "Q5227901",
+   "description": "English indie folk band"
+  },
+  {
+   "key": "dave-b",
+   "artist": "Dave B",
+   "spotifyId": "5bfqwcEcRrMhtY9smw3IeJ",
+   "wikidata": "Q23017638",
+   "description": "American singer"
+  },
+  {
+   "key": "dave-ralph",
+   "artist": "Dave Ralph",
+   "spotifyId": "1nL1VdHq63XgqgipSzWgHr",
+   "wikidata": "Q5229628",
+   "description": "British musician"
+  },
+  {
+   "key": "david-puentez",
+   "artist": "David Puentez",
+   "spotifyId": "4gSsv9FQDyXx0GUkZYha7v",
+   "wikidata": "Q105221848",
+   "description": "German DJ and record producer"
+  },
+  {
+   "key": "david-starfire",
+   "artist": "David Starfire",
+   "spotifyId": "6nhEcP9sIqaoQ6hM5R55IB",
+   "wikidata": "Q5240032",
+   "description": "producer, composer, multi-instrumentalist, DJ"
+  },
+  {
+   "key": "davido",
+   "artist": "Davido",
+   "spotifyId": "0Y3agQaa6g2r0YmHPOO9rh",
+   "wikidata": "Q16234484",
+   "description": "Nigerian-American singer"
+  },
+  {
+   "key": "day-din",
+   "artist": "Day Din",
+   "spotifyId": "1YzhPssoLV65PIChO3Uri9",
+   "wikidata": "Q112731460",
+   "description": "German record producer and disc jockey"
+  },
+  {
+   "key": "dc-breaks",
+   "artist": "DC Breaks",
+   "spotifyId": "4D5VLxuFvZ058Z5S8YmE47",
+   "wikidata": "Q5204582",
+   "description": "British Drum & Bass production duo"
+  },
+  {
+   "key": "de-la-soul",
+   "artist": "De La Soul",
+   "spotifyId": "1Z8ODXyhEBi3WynYw0Rya6",
+   "wikidata": "Q685595",
+   "description": "American hip hop group"
+  },
+  {
+   "key": "de-romeo-s",
+   "artist": "De Romeo's",
+   "spotifyId": "1Y1TfIkfdfHnFGo5WrIITh",
+   "wikidata": "Q2536073",
+   "description": ""
+  },
+  {
+   "key": "de-sluwe-vos",
+   "artist": "De Sluwe Vos",
+   "spotifyId": "6NOaZCnZyowwJiTHbh5dLS",
+   "wikidata": "Q130212026",
+   "description": "Dutch disc jockey and music producer"
+  },
+  {
+   "key": "deadcrow",
+   "artist": "Deadcrow",
+   "spotifyId": "4ufkY8hmhmYl4aCnzv3dLE",
+   "wikidata": "Q59148288",
+   "description": "band"
+  },
+  {
+   "key": "dean-lewis",
+   "artist": "Dean Lewis",
+   "spotifyId": "3QSQFmccmX81fWCUSPTS7y",
+   "wikidata": "Q29905254",
+   "description": "Australian singer-songwriter (born 1985)"
+  },
+  {
+   "key": "declan-mckenna",
+   "artist": "Declan McKenna",
+   "spotifyId": "2D4FOOOtWycb3Aw9nY5n3c",
+   "wikidata": "Q22006787",
+   "description": "British musician"
+  },
+  {
+   "key": "deekline",
+   "artist": "Deekline",
+   "spotifyId": "1V9Bmg9gpcQDBfNZBQCWw7",
+   "wikidata": "Q5250002",
+   "description": "British musician"
+  },
+  {
+   "key": "deep-dish",
+   "artist": "Deep Dish",
+   "spotifyId": "720JYpdCgHuTmDeryW0wEA",
+   "wikidata": "Q282486",
+   "description": "Americal musical group; duo of DJs and house-music producers"
+  },
+  {
+   "key": "deepend",
+   "artist": "Deepend",
+   "spotifyId": "0uGApGjjFXKwUOAqYBeX7B",
+   "wikidata": "Q28812925",
+   "description": "Dutch deep house DJs"
+  },
+  {
+   "key": "deerhunter",
+   "artist": "Deerhunter",
+   "spotifyId": "38zTZcuN7nFvVJ6auhc6V3",
+   "wikidata": "Q1182499",
+   "description": "American musical group; rock band"
+  },
+  {
+   "key": "deftones",
+   "artist": "Deftones",
+   "spotifyId": "6Ghvu1VvMGScGpOUJBAHNH",
+   "wikidata": "Q485039",
+   "description": "American alternative metal band"
+  },
+  {
+   "key": "dehd",
+   "artist": "Dehd",
+   "spotifyId": "6yzuBFtT6dK2aQMZJZtcB1",
+   "wikidata": "Q97657092",
+   "description": "American indie rock band from Chicago, IL"
+  },
+  {
+   "key": "delorean",
+   "artist": "Delorean",
+   "spotifyId": "4llqCChMq4zPzCB84OrTck",
+   "wikidata": "Q1184597",
+   "description": "Spanish musical group; alternative dance band"
+  },
+  {
+   "key": "delta-spirit",
+   "artist": "Delta Spirit",
+   "spotifyId": "1xVWSPiw5B0OduIC0DSu3V",
+   "wikidata": "Q4037180",
+   "description": "American musical group; indie rock band"
+  },
+  {
+   "key": "dennis-ferrer",
+   "artist": "Dennis Ferrer",
+   "spotifyId": "0MGTHZpAGf7isSfw8yMIoi",
+   "wikidata": "Q2425913",
+   "description": "American DJ and record producer"
+  },
+  {
+   "key": "dennis-lloyd",
+   "artist": "Dennis Lloyd",
+   "spotifyId": "3EOEK57CV77D4ovYVcmiyt",
+   "wikidata": "Q51033104",
+   "description": "Israeli singer-songwriter"
+  },
+  {
+   "key": "denver",
+   "artist": "Dënver",
+   "spotifyId": "0KPHupxNcc9XMQ0SSn3LKo",
+   "wikidata": "Q16491875",
+   "description": "Chilean pop duo"
+  },
+  {
+   "key": "depresion-sonora",
+   "artist": "Depresión Sonora",
+   "spotifyId": "2oCrGFAUJwBVFaaIM8c0AO",
+   "wikidata": "Q115902788",
+   "description": "Spanish music artist"
+  },
+  {
+   "key": "depresszio",
+   "artist": "Depresszió",
+   "spotifyId": "0piWuq9a2tD7b5UY7a2oQH",
+   "wikidata": "Q713523",
+   "description": "Hungarian musical group"
+  },
+  {
+   "key": "descendents",
+   "artist": "Descendents",
+   "spotifyId": "1FGH4Bh7g9W6V4fUcKZWp5",
+   "wikidata": "Q301142",
+   "description": "American punk rock band"
+  },
+  {
+   "key": "destroy-lonely",
+   "artist": "Destroy Lonely",
+   "spotifyId": "1HPW4jeRjXBFRoUnSvBzoD",
+   "wikidata": "Q113510276",
+   "description": "American rapper"
+  },
+  {
+   "key": "destructive-tendencies",
+   "artist": "Destructive Tendencies",
+   "spotifyId": "1Yc03TvBp08WN2oHVuvewX",
+   "wikidata": "Q56309814",
+   "description": ""
+  },
+  {
+   "key": "detlef",
+   "artist": "Detlef",
+   "spotifyId": "5lZ8HC92jRDlyeq0vSxGeI",
+   "wikidata": "Q56426493",
+   "description": ""
+  },
+  {
+   "key": "devendra-banhart",
+   "artist": "Devendra Banhart",
+   "spotifyId": "1YZEoYFXx4AxVv13OiOPvZ",
+   "wikidata": "Q223443",
+   "description": "American folk singer (born 1981)"
+  },
+  {
+   "key": "devin-wild",
+   "artist": "Devin Wild",
+   "spotifyId": "4ksdbwHbqSmv7sWP3W6L21",
+   "wikidata": "Q140370380",
+   "description": "Dutch hardstyle DJ"
+  },
+  {
+   "key": "dewolff",
+   "artist": "DeWolff",
+   "spotifyId": "1OHnmln4huMiBLyxBHNx0k",
+   "wikidata": "Q2533119",
+   "description": "Dutch rock band"
+  },
+  {
+   "key": "diamond-dallas-tex",
+   "artist": "Diamond Dallas Tex",
+   "spotifyId": "76raIy8boaM9sf9gMGXGJ5",
+   "wikidata": "Q123847078",
+   "description": "American DJ and music producer"
+  },
+  {
+   "key": "didi-han",
+   "artist": "Didi Han",
+   "spotifyId": "2j74J6dIUd8X3x6UKH3pZF",
+   "wikidata": "Q142406945",
+   "description": "South Korean DJ, composer, singer and electronic music producer."
+  },
+  {
+   "key": "diego-miranda",
+   "artist": "Diego Miranda",
+   "spotifyId": "58La32UtamIpPg8Ajm6FE6",
+   "wikidata": "Q3027422",
+   "description": "Portuguese disc jockey"
+  },
+  {
+   "key": "digable-planets",
+   "artist": "Digable Planets",
+   "spotifyId": "0gqIrDRL7CEPBWMmkuZPdQ",
+   "wikidata": "Q3027728",
+   "description": "American musicial group; hip hop trio"
+  },
+  {
+   "key": "digital-punk",
+   "artist": "Digital Punk",
+   "spotifyId": "3GAHYVHU0HppTq2qgzejcv",
+   "wikidata": "Q5109487",
+   "description": "Hardstyle dj"
+  },
+  {
+   "key": "digitalism",
+   "artist": "Digitalism",
+   "spotifyId": "2fBURuq7FrlH6z5F92mpOl",
+   "wikidata": "Q702332",
+   "description": "German electronic music duo"
+  },
+  {
+   "key": "diiv",
+   "artist": "DIIV",
+   "spotifyId": "4OrizGCKhOrW6iDDJHN9xd",
+   "wikidata": "Q3560061",
+   "description": "American indie rock band"
+  },
+  {
+   "key": "dijon",
+   "artist": "Dijon",
+   "spotifyId": "0knGpCTbmG4ctl1wzYRZs4",
+   "wikidata": "Q109297503",
+   "description": "American musician"
+  },
+  {
+   "key": "dillinja",
+   "artist": "Dillinja",
+   "spotifyId": "5CDTMeaU6dnv24n6e4uAtk",
+   "wikidata": "Q330020",
+   "description": "British DJ"
+  },
+  {
+   "key": "dillom",
+   "artist": "Dillom",
+   "spotifyId": "4cJD9t5QBFTUQcd3xfbOb2",
+   "wikidata": "Q111082008",
+   "description": "Argentine rapper"
+  },
+  {
+   "key": "dimitri-wouters",
+   "artist": "Dimitri Wouters",
+   "spotifyId": "4deh9pMBQJXIwHv4Hufvjh",
+   "wikidata": "Q22927703",
+   "description": ""
+  },
+  {
+   "key": "dinosaur-jr",
+   "artist": "Dinosaur Jr.",
+   "spotifyId": "267VY6GX5LyU5c9M85ECZQ",
+   "wikidata": "Q622944",
+   "description": "American rock band formed in Amherst, Massachusetts, in 1984"
+  },
+  {
+   "key": "dion",
+   "artist": "Dion",
+   "spotifyId": "15FyiY3ChN0QRspHIQYq0W",
+   "wikidata": "Q1226921",
+   "description": "American singer"
+  },
+  {
+   "key": "dion-timmer",
+   "artist": "Dion Timmer",
+   "spotifyId": "06VibSJEr3GLxLBBZhRums",
+   "wikidata": "Q65106403",
+   "description": "Dutch electronic music producer"
+  },
+  {
+   "key": "dirtcaps",
+   "artist": "Dirtcaps",
+   "spotifyId": "2PC3QVYzOPekKLIppjFUoi",
+   "wikidata": "Q30594334",
+   "description": "Dutch DJ and rapper"
+  },
+  {
+   "key": "dirty-projectors",
+   "artist": "Dirty Projectors",
+   "spotifyId": "5VF0YkVLeVD4ytyiyVSIiF",
+   "wikidata": "Q1154614",
+   "description": "American rock group"
+  },
+  {
+   "key": "dirty-south",
+   "artist": "Dirty South",
+   "spotifyId": "1bpzpALZwOoKXzwMg2i8WB",
+   "wikidata": "Q968306",
+   "description": "Serbian-Australian DJ and record producer"
+  },
+  {
+   "key": "disciples",
+   "artist": "Disciples",
+   "spotifyId": "5EehXjjMktLuJmbRsM7YfB",
+   "wikidata": "Q24025201",
+   "description": "British music group"
+  },
+  {
+   "key": "disco-lines",
+   "artist": "Disco Lines",
+   "spotifyId": "5Kmr0b3ip8g9P2i0dLTC3Z",
+   "wikidata": "Q130373064",
+   "description": "American DJ and music producer"
+  },
+  {
+   "key": "discovery",
+   "artist": "DISCOVERY",
+   "spotifyId": "1fg65Qx6tRt0aXBfz5I4w5",
+   "wikidata": "Q5281853",
+   "description": "American indie electronic recording project"
+  },
+  {
+   "key": "dispatch",
+   "artist": "Dispatch",
+   "spotifyId": "6v4jPZO3UIDNJIgdxRxtr9",
+   "wikidata": "Q853469",
+   "description": "American indie rock band"
+  },
+  {
+   "key": "dizzee-rascal",
+   "artist": "Dizzee Rascal",
+   "spotifyId": "0gusqTJKxtU1UTmNRMHZcv",
+   "wikidata": "Q366506",
+   "description": "British rapper (born 1984)"
+  },
+  {
+   "key": "dj-dan",
+   "artist": "DJ Dan",
+   "spotifyId": "4w7PNHWFtN2CNkDNhDL7c3",
+   "wikidata": "Q3011286",
+   "description": "American musician"
+  },
+  {
+   "key": "dj-fresh",
+   "artist": "DJ Fresh",
+   "spotifyId": "6r20qOqY7qDWI0PPTxVMlC",
+   "wikidata": "Q941738",
+   "description": "English DJ and record producer"
+  }
+ ]
 }
