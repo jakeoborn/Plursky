@@ -268,7 +268,7 @@
     "year": 2012,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-06-21",
@@ -282,7 +282,45 @@
         "2012-06-23",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The lineup bills the Dutch Acid Family on Magenta and a Friday \"Crazy Hour of Power\" on Grey, but the timetable prints no slot for them.",
+      "sameAs": {
+        "DJ Jean": "Jean",
+        "Zany & Vince": "Vince & Zany",
+        "Scope DJ & A-Lusion": "A-lusion & Scope DJ",
+        "Sasha F & Chris One": "Chris One & Sasha F",
+        "Adaro ft. Danny Scandal": "Adaro & Danny Scandal",
+        "DJ Y.O.Z.": "Y.O.Z.",
+        "Coone vs. Ruthless": "Coone & Ruthless",
+        "Thilo & Evanti": "Evanti & Thilo",
+        "Lucien Foort": "Luciën Foort",
+        "Ruffneck ft. Triax": "Ruffneck & Triax",
+        "Limewax vs. The Panacea": "Limewax & Panacea",
+        "Igneon System vs. AK-Industry": "Ak-Industry & Igneon System",
+        "Digital Punk vs. Waverider": "Digital Punk & Waverider",
+        "Brain Sanhaji": "Brian Sanhaji",
+        "Carita La Nina": "Carita la Niña",
+        "Josh & Wesh vs. E-Force": "E-Force, Josh & Wesz",
+        "Alpha²": "Alpha Twins",
+        "Darkraver vs. Dyna": "Dyna",
+        "Darkraver vs. Billy the Kid": "Billy the Kit",
+        "Darkraver vs. Bass-D": "Bass-D",
+        "Darkraver vs. Vince": "Vince",
+        "Darkraver vs. Day-Már": "DaY-már",
+        "Rusion of Sound with Jack of Sound, Code Black, Rebourne": "Code Black, Jack of Sound, Rebourne",
+        "Psyko Punkz vs. Alpha²": "Alpha Twins & Psyko Punkz",
+        "Mope": "Mode Seven",
+        "Seven": "Mode Seven",
+        "Waxweazle": "Waxweazle DJ Team",
+        "DJ Team": "Waxweazle DJ Team",
+        "Hardstyle Boiz": "HSB",
+        "Friendz & Enemiez": "F&E",
+        "Alex Kixx vs. Kutski": "Alex Kidd & Kutski",
+        "Redmou5": "Redmau5",
+        "TMP vs. Dirtcaps": "Dirtcaps & The Million Plan"
+      }
+    }
   },
   "defqon1-2011": {
     "festivalId": "defqon1",
@@ -290,13 +328,37 @@
     "year": 2011,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-06-25",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The lineup bills High Rankin on Magenta, but the timetable prints no slot for the act.",
+      "sameAs": {
+        "Digital Age Showcase by Wildstylez (live)": "Digital Age Showcase by Wildstylez",
+        "Second Identity (live)": "Second Identity",
+        "Slim Shore (live)": "Slim Shore",
+        "Demoniak (LIVE)": "Demoniak",
+        "Day-Már": "DaY-mar",
+        "Tymon (live)": "Tymon",
+        "Alpha Twins": "Alpha²",
+        "Lucky": "Luke Spellbound",
+        "Spellbound": "Luke Spellbound",
+        "Wragg & Logg:one": "Wragg & Log:one",
+        "Niccon": "Nicon",
+        "Sjoeke": "Sjoekoe",
+        "July": "Julyukie",
+        "Ukie": "Julyukie",
+        "The Playah (live)": "Tha Playah",
+        "Endymion ‘Album Showcase’ (live)": "Endymion",
+        "Ophidian vs. D-Pasion": "Ophidian vs D-Passion",
+        "Luna & Pavo “Early Hardstyle”": "Luna & Pavo",
+        "Het Schoolplein": "Schoolplein"
+      }
+    }
   },
   "defqon1-2010": {
     "festivalId": "defqon1",
@@ -304,7 +366,7 @@
     "year": 2010,
     "timezone": "Europe/Amsterdam",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-06-12",

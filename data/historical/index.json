@@ -241,8 +241,8 @@
    },
    "top": [
     "FISHER",
-    "The Martinez Brothers",
-    "Nicole Moudaber"
+    "Nicole Moudaber",
+    "The Martinez Brothers"
    ]
   },
   {
@@ -6358,9 +6358,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "Tiësto",
-    "Above & Beyond",
-    "Nicky Romero"
+    "Above & Beyond"
    ]
   },
   {
@@ -8206,8 +8206,8 @@
    },
    "top": [
     "Pretty Lights",
-    "Above & Beyond",
-    "ODESZA"
+    "Jack Ü",
+    "Above & Beyond"
    ]
   },
   {
@@ -8597,8 +8597,8 @@
    },
    "top": [
     "deadmau5",
-    "Bassnectar",
-    "ODESZA"
+    "Jack Ü",
+    "Bassnectar"
    ]
   },
   {
@@ -9236,10 +9236,10 @@
    "name": "Defqon.1 2012",
    "year": 2012,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9260,9 +9260,10 @@
     }
    ],
    "counts": {
-    "stages": 13,
-    "artists": 174,
-    "sets": 0
+    "stages": 14,
+    "artists": 173,
+    "sets": 182,
+    "billedOnly": 3
    },
    "top": [
     "Da Tweekaz",
@@ -9277,10 +9278,10 @@
    "name": "Defqon.1 2011",
    "year": 2011,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9291,9 +9292,10 @@
     }
    ],
    "counts": {
-    "stages": 12,
-    "artists": 115,
-    "sets": 0
+    "stages": 13,
+    "artists": 124,
+    "sets": 124,
+    "billedOnly": 1
    },
    "top": [
     "Coone",
@@ -9308,10 +9310,10 @@
    "name": "Defqon.1 2010",
    "year": 2010,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -9324,12 +9326,12 @@
    "counts": {
     "stages": 11,
     "artists": 99,
-    "sets": 0
+    "sets": 100
    },
    "top": [
     "Coone",
     "Brennan Heart",
-    "Wildstylez"
+    "Headhunterz"
    ]
   },
   {
@@ -9684,7 +9686,7 @@
    "top": [
     "Kaskade",
     "Major Lazer",
-    "Tiësto"
+    "Jack Ü"
    ]
   },
   {
@@ -12920,9 +12922,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "Deorro",
-    "Nicky Romero",
-    "The Chainsmokers"
+    "Nicky Romero"
    ]
   },
   {
@@ -16397,10 +16399,10 @@
    "name": "Kappa FuturFestival 2018",
    "year": 2018,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lapresse.it",
+    "name": "tuttomoltofestival.com",
     "scope": "full"
    },
    "days": [
@@ -16417,13 +16419,14 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 43,
-    "sets": 0
+    "artists": 66,
+    "sets": 63,
+    "billedOnly": 3
    },
    "top": [
-    "JAMIE JONES",
-    "ADAM BEYER",
-    "SETH TROXLER"
+    "Jamie Jones",
+    "Adam Beyer",
+    "Seth Troxler"
    ]
   },
   {
@@ -17739,7 +17742,7 @@
    "name": "Lights All Night 2014",
    "year": 2014,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "infraredmag.com",
@@ -17758,14 +17761,15 @@
     }
    ],
    "counts": {
-    "stages": 3,
+    "stages": 4,
     "artists": 56,
-    "sets": 0
+    "sets": 55,
+    "billedOnly": 1
    },
    "top": [
+    "Armin van Buuren",
     "Zedd",
-    "Skrillex",
-    "Armin van Buuren"
+    "DJ Snake"
    ]
   },
   {
@@ -17852,7 +17856,7 @@
    "name": "Lights All Night 2011",
    "year": 2011,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dfwhappenings.com",
@@ -17873,12 +17877,12 @@
    "counts": {
     "stages": 3,
     "artists": 35,
-    "sets": 0
+    "sets": 35
    },
    "top": [
     "Tiesto",
-    "Kill the Noise",
-    "Girl Talk"
+    "Excision",
+    "Laidback Luke"
    ]
   },
   {
@@ -19792,7 +19796,12 @@
    "name": "Lollapalooza Chile 2016",
    "year": 2016,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "potq.net",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19806,14 +19815,15 @@
     }
    ],
    "counts": {
-    "stages": 1,
+    "stages": 6,
     "artists": 66,
-    "sets": 0
+    "sets": 65,
+    "billedOnly": 2
    },
    "top": [
-    "Zedd",
-    "Florence + The Machine",
-    "Eminem"
+    "Föllakzoid",
+    "Eminem",
+    "Jack Ü"
    ]
   },
   {
@@ -20896,11 +20906,11 @@
    "name": "Medusa Festival 2015",
    "year": 2015,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "dodmagazine.es",
-    "scope": "partial"
+    "name": "piquitosfestivaleros.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -20915,14 +20925,15 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 60,
-    "sets": 0
+    "stages": 4,
+    "artists": 90,
+    "sets": 98,
+    "billedOnly": 1
    },
    "top": [
     "Steve Aoki",
     "W&W",
-    "Carl Cox"
+    "Dimitri Vegas & Like Mike"
    ]
   },
   {
@@ -21537,10 +21548,10 @@
    "name": "Movement 2010",
    "year": 2010,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mlive.com",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com (fan-made)",
     "scope": "full"
    },
    "days": [
@@ -21562,13 +21573,14 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 88,
-    "sets": 0
+    "artists": 97,
+    "sets": 93,
+    "billedOnly": 4
    },
    "top": [
     "Jamie Jones",
     "Excision",
-    "The Martinez Brothers"
+    "Richie Hawtin"
    ]
   },
   {
@@ -27778,9 +27790,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "The Chainsmokers",
-    "Marshmello",
-    "Lane 8"
+    "Marshmello"
    ]
   },
   {

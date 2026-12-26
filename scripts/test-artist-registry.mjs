@@ -317,6 +317,7 @@ const out = build();
   // NOT VERIFIED, until a read adds its page to the ruling or rules it
   // per festival. A listed row that becomes cited fails as stale.
   const RULING_SRC_UNVERIFIED = new Set([
+    'defqon1-2012:d3:brown:1800:mark-with-a-k',
     'awakenings-2018:d1:area-a:2015:headstrong-randomer-and-clouds',
     'lights-all-night-2026:lan-skull-machine-black-tiger-sex-machine-x-kai-wachi',
     'edc-las-vegas-2024:d1:quantum-valley:2000:paul-oakenfold-full-on-fluoro',

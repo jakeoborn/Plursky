@@ -5,7 +5,7 @@
     "year": 2010,
     "timezone": "America/Detroit",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-05-29",
@@ -19,7 +19,27 @@
         "2010-05-31",
         "Monday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The lineup bills four acts the timetable prints no slot for (Shawn Michaels, Yos, Ricardo Villalobos and Ian Desmond), so they are kept with no set time.",
+      "sameAs": {
+        "DZ featuring TooPhaced": "DZ feat. Toophaced",
+        "The Martinez Brothers": "Martinez Brothers",
+        "K. Hand": "K-Hand (Kelli Hand)",
+        "DJ Dick, DJ Godfather, Starski & Clutch": "Starski & Clutch, DJ Dick, DJ Godfather",
+        "Mark Ernestus (R&S) set": "Mark Ernestus",
+        "Richie Hawtin presents Plastikman": "Plastikman",
+        "John Ryan, Ian Clark and Ron Zakrin": "Jimmy Edgar, John Ryan, Ian Clark",
+        "Sinistarr with MC Teddy and Bombscare": "Sinistarr w/ MC Teddy & Bombscare",
+        "DJ Hype with MC Daddy Earl": "DJ Hype",
+        "Stefano Fontana": "Stylophonic",
+        "Kirk Digiorgio": "Kirk Degiorgio",
+        "Hudson Mohawk": "Hudson Mohawke",
+        "Phat Kat & Guilty Simpson with Will Sessions": "Phat Kat & Guilty Simpson",
+        "d0p": "dOP",
+        "Jen Xerri": "Jennifer Xerri"
+      }
+    }
   },
   "movement-2011": {
     "festivalId": "movement",

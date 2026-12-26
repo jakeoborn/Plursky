@@ -762,11 +762,7 @@ export const EDITIONS = {
   // lollapaloozaar.com, the same template as Brasil's (lollabr-lineup.mjs,
   // extract-lollabr-lineup.mjs), each read from the last capture taken before
   // or during the festival. The site header (or the title) prints the run with
-  // its year; each list is headed by its day. Only Chile 2016 names a stage:
-  // a Kidzapalooza list under each day.
-  "lollapalooza-chile-2016": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2016", year: 2016,
-    timezone: "America/Santiago", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-03-19", "Saturday"], ["2016-03-20", "Sunday"]] },
+  // its year; each list is headed by its day.
   "lollapalooza-argentina-2016": { festivalId: "lollapalooza-argentina", name: "Lollapalooza Argentina 2016", year: 2016,
     timezone: "America/Argentina/Buenos_Aires", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },

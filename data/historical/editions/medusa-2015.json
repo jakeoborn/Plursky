@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "Europe/Madrid",
  "rolloverHour": 8,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,339 +20,121 @@
  ],
  "stages": [
   {
-   "id": "medusa-2015:zona-indie",
-   "name": "ZONA INDIE"
+   "id": "medusa-2015:ron-barcelo-edm-area",
+   "name": "Ron Barceló EDM área"
   },
   {
-   "id": "medusa-2015:zona-techno",
-   "name": "ZONA TECHNO"
+   "id": "medusa-2015:hawker-techno-area",
+   "name": "Hawker Techno área"
   },
   {
-   "id": "medusa-2015:zona-edm",
-   "name": "ZONA EDM"
+   "id": "medusa-2015:indie-area",
+   "name": "Indie área"
+  },
+  {
+   "id": "medusa-2015:remember-area",
+   "name": "Remember área"
+  },
+  {
+   "id": "medusa-2015:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
   {
-   "id": "medusa-2015:vetusta-morla",
-   "name": "Vetusta Morla",
-   "key": "vetusta-morla",
+   "id": "medusa-2015:dj-pive",
+   "name": "Dj Pive",
+   "key": "dj-pive",
    "performers": [
-    "vetusta-morla"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "dj-pive"
    ]
   },
   {
-   "id": "medusa-2015:ninos-mutantes",
-   "name": "Niños Mutantes",
-   "key": "ninos-mutantes",
+   "id": "medusa-2015:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
    "performers": [
-    "ninos-mutantes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "steve-aoki"
    ]
   },
   {
-   "id": "medusa-2015:napoleon-solo",
-   "name": "Napoleón Solo",
-   "key": "napoleon-solo",
+   "id": "medusa-2015:brian-cross-and-lara-taylor",
+   "name": "Brian Cross & Lara Taylor",
+   "key": "brian-cross-and-lara-taylor",
    "performers": [
-    "napoleon-solo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "brian-cross-and-lara-taylor"
    ]
   },
   {
-   "id": "medusa-2015:zahara",
-   "name": "Zahara",
-   "key": "zahara",
+   "id": "medusa-2015:madds",
+   "name": "Madds",
+   "key": "madds",
    "performers": [
-    "zahara"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "madds"
    ]
   },
   {
-   "id": "medusa-2015:villanueva",
-   "name": "Villanueva",
-   "key": "villanueva",
+   "id": "medusa-2015:dj-nano",
+   "name": "Dj Nano",
+   "key": "dj-nano",
    "performers": [
-    "villanueva"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "dj-nano"
    ]
   },
   {
-   "id": "medusa-2015:nudo-winsor",
-   "name": "Nudo Winsor",
-   "key": "nudo-winsor",
+   "id": "medusa-2015:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
    "performers": [
-    "nudo-winsor"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "dimitri-vegas-and-like-mike"
    ]
   },
   {
-   "id": "medusa-2015:los-planetas-dj-set",
-   "name": "Los Planetas DJ Set",
-   "key": "los-planetas-dj-set",
+   "id": "medusa-2015:julian-jordan",
+   "name": "Julian Jordan",
+   "key": "julian-jordan",
    "performers": [
-    "los-planetas-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "julian-jordan"
    ]
   },
   {
-   "id": "medusa-2015:amable-dj",
-   "name": "Amable DJ",
-   "key": "amable-dj",
+   "id": "medusa-2015:w-and-w",
+   "name": "W&W",
+   "key": "w-and-w",
    "performers": [
-    "amable-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "w-and-w"
    ]
   },
   {
-   "id": "medusa-2015:musiczul-djs",
-   "name": "Musiczul DJs",
-   "key": "musiczul-djs",
+   "id": "medusa-2015:r3hab",
+   "name": "R3hab",
+   "key": "r3hab",
    "performers": [
-    "musiczul-djs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "r3hab"
    ]
   },
   {
-   "id": "medusa-2015:cafe-and-cigarro-djs",
-   "name": "CAfé & Cigarro DJs",
-   "key": "cafe-and-cigarro-djs",
+   "id": "medusa-2015:sandro-silva",
+   "name": "Sandro Silva",
+   "key": "sandro-silva",
    "performers": [
-    "cafe-and-cigarro-djs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "sandro-silva"
    ]
   },
   {
-   "id": "medusa-2015:l-enfant-terrible-and-sideburn-dj",
-   "name": "L’enfant Terrible & Sideburn DJ",
-   "key": "l-enfant-terrible-and-sideburn-dj",
+   "id": "medusa-2015:eric-vesper",
+   "name": "Eric Vesper",
+   "key": "eric-vesper",
    "performers": [
-    "l-enfant-terrible-and-sideburn-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "eric-vesper"
    ]
   },
   {
-   "id": "medusa-2015:man-pop-dj",
-   "name": "Man Pop DJ",
-   "key": "man-pop-dj",
+   "id": "medusa-2015:aaron-gehrig",
+   "name": "Aaron Gehrig",
+   "key": "aaron-gehrig",
    "performers": [
-    "man-pop-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:heels-to-kill",
-   "name": "Heels To Kill",
-   "key": "heels-to-kill",
-   "performers": [
-    "heels-to-kill"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:lori-meyers",
-   "name": "Lori Meyers",
-   "key": "lori-meyers",
-   "performers": [
-    "lori-meyers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:delorean",
-   "name": "Delorean",
-   "key": "delorean",
-   "performers": [
-    "delorean"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:dorian-dj-set",
-   "name": "Dorian DJ Set",
-   "key": "dorian-dj-set",
-   "performers": [
-    "dorian-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:arizona-baby",
-   "name": "Arizona Baby",
-   "key": "arizona-baby",
-   "performers": [
-    "arizona-baby"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:delacruz",
-   "name": "Delacruz",
-   "key": "delacruz",
-   "performers": [
-    "delacruz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:jack-knife",
-   "name": "Jack Knife",
-   "key": "jack-knife",
-   "performers": [
-    "jack-knife"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:sindrome-moscow",
-   "name": "Sindrome Moscow",
-   "key": "sindrome-moscow",
-   "performers": [
-    "sindrome-moscow"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:bilbadino",
-   "name": "Bilbadino",
-   "key": "bilbadino",
-   "performers": [
-    "bilbadino"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:vilanoise",
-   "name": "Vilanoise",
-   "key": "vilanoise",
-   "performers": [
-    "vilanoise"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:ochoymedio-djs",
-   "name": "Ochoymedio DJs",
-   "key": "ochoymedio-djs",
-   "performers": [
-    "ochoymedio-djs"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-indie"
-    }
+    "aaron-gehrig"
    ]
   },
   {
@@ -361,54 +143,6 @@
    "key": "carl-cox",
    "performers": [
     "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:dj-murphy-and-a-professor",
-   "name": "DJ Murphy & A. Professor",
-   "key": "dj-murphy-and-a-professor",
-   "performers": [
-    "dj-murphy-and-a-professor"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:edu-imbernon",
-   "name": "Edu Imbernon",
-   "key": "edu-imbernon",
-   "performers": [
-    "edu-imbernon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:fatima-hajji",
-   "name": "Fatima Hajji",
-   "key": "fatima-hajji",
-   "performers": [
-    "fatima-hajji"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
    ]
   },
   {
@@ -417,26 +151,6 @@
    "key": "john-digweed",
    "performers": [
     "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:karretero",
-   "name": "Karretero",
-   "key": "karretero",
-   "performers": [
-    "karretero"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
    ]
   },
   {
@@ -445,12 +159,38 @@
    "key": "nicole-moudaber",
    "performers": [
     "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
+   ]
+  },
+  {
+   "id": "medusa-2015:edu-imbernon",
+   "name": "Edu Imbernon",
+   "key": "edu-imbernon",
+   "performers": [
+    "edu-imbernon"
+   ]
+  },
+  {
+   "id": "medusa-2015:fatima-hajji",
+   "name": "Fatima Hajji",
+   "key": "fatima-hajji",
+   "performers": [
+    "fatima-hajji"
+   ]
+  },
+  {
+   "id": "medusa-2015:dj-murphy-and-a-professor",
+   "name": "Dj Murphy & A.Professor",
+   "key": "dj-murphy-and-a-professor",
+   "performers": [
+    "dj-murphy-and-a-professor"
+   ]
+  },
+  {
+   "id": "medusa-2015:karretero",
+   "name": "Karretero",
+   "key": "karretero",
+   "performers": [
+    "karretero"
    ]
   },
   {
@@ -460,404 +200,214 @@
    "performers": [
     "technasia",
     "uner"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
    ]
   },
   {
-   "id": "medusa-2015:aaron-gehrig",
-   "name": "Aaron Gehrig",
-   "key": "aaron-gehrig",
+   "id": "medusa-2015:nudo-windsor",
+   "name": "Nudo Windsor",
+   "key": "nudo-windsor",
    "performers": [
-    "aaron-gehrig"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "nudo-windsor"
    ]
   },
   {
-   "id": "medusa-2015:dubfire",
-   "name": "Dubfire",
-   "key": "dubfire",
+   "id": "medusa-2015:l-enfant-terrible",
+   "name": "L’Enfant Terrible",
+   "key": "l-enfant-terrible",
    "performers": [
-    "dubfire"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "l-enfant-terrible"
    ]
   },
   {
-   "id": "medusa-2015:eqbert",
-   "name": "Eqbert",
-   "key": "eqbert",
+   "id": "medusa-2015:napoleon-solo",
+   "name": "Napoleón Solo",
+   "key": "napoleon-solo",
    "performers": [
-    "eqbert"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "napoleon-solo"
    ]
   },
   {
-   "id": "medusa-2015:fabio-florido",
-   "name": "Fabio Florido",
-   "key": "fabio-florido",
+   "id": "medusa-2015:zahara",
+   "name": "Zahara",
+   "key": "zahara",
    "performers": [
-    "fabio-florido"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "zahara"
    ]
   },
   {
-   "id": "medusa-2015:los-suruba",
-   "name": "Los Suruba",
-   "key": "los-suruba",
+   "id": "medusa-2015:man-pop-dj",
+   "name": "Man Pop Dj",
+   "key": "man-pop-dj",
    "performers": [
-    "los-suruba"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "man-pop-dj"
    ]
   },
   {
-   "id": "medusa-2015:matador",
-   "name": "Matador",
-   "key": "matador",
+   "id": "medusa-2015:ninos-mutantes",
+   "name": "Niños Mutantes",
+   "key": "ninos-mutantes",
    "performers": [
-    "matador"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "ninos-mutantes"
    ]
   },
   {
-   "id": "medusa-2015:paco-osuna",
-   "name": "Paco Osuna",
-   "key": "paco-osuna",
+   "id": "medusa-2015:cafe-and-cigarro",
+   "name": "Café&Cigarro",
+   "key": "cafe-and-cigarro",
    "performers": [
-    "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "cafe-and-cigarro"
    ]
   },
   {
-   "id": "medusa-2015:siles",
-   "name": "Siles",
-   "key": "siles",
+   "id": "medusa-2015:vetusta-morla",
+   "name": "Vetusta Morla",
+   "key": "vetusta-morla",
    "performers": [
-    "siles"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "vetusta-morla"
    ]
   },
   {
-   "id": "medusa-2015:2gen",
-   "name": "2Gen",
-   "key": "2gen",
+   "id": "medusa-2015:villanueva",
+   "name": "Villanueva",
+   "key": "villanueva",
    "performers": [
-    "2gen"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "villanueva"
    ]
   },
   {
-   "id": "medusa-2015:ian-davies",
-   "name": "Ian Davies",
-   "key": "ian-davies",
+   "id": "medusa-2015:los-planetas-djs",
+   "name": "Los Planetas Djs",
+   "key": "los-planetas-djs",
    "performers": [
-    "ian-davies"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-techno"
-    }
+    "los-planetas-djs"
    ]
   },
   {
-   "id": "medusa-2015:dimitri-vegas",
-   "name": "Dimitri Vegas",
-   "key": "dimitri-vegas",
+   "id": "medusa-2015:amable-dj",
+   "name": "Amable Dj",
+   "key": "amable-dj",
    "performers": [
-    "dimitri-vegas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "amable-dj"
    ]
   },
   {
-   "id": "medusa-2015:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "medusa-2015:heels-to-kill",
+   "name": "Heels to Kill",
+   "key": "heels-to-kill",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "heels-to-kill"
    ]
   },
   {
-   "id": "medusa-2015:r3hab",
-   "name": "R3hab",
-   "key": "r3hab",
+   "id": "medusa-2015:dj-morky",
+   "name": "Dj Morky",
+   "key": "dj-morky",
    "performers": [
-    "r3hab"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "dj-morky"
    ]
   },
   {
-   "id": "medusa-2015:w-and-w",
-   "name": "W&W",
-   "key": "w-and-w",
+   "id": "medusa-2015:save-the-rave",
+   "name": "Save The Rave",
+   "key": "save-the-rave",
    "performers": [
-    "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "save-the-rave"
    ]
   },
   {
-   "id": "medusa-2015:julian-jordan",
-   "name": "Julian Jordan",
-   "key": "julian-jordan",
+   "id": "medusa-2015:javi-crecente",
+   "name": "Javi Crecente",
+   "key": "javi-crecente",
    "performers": [
-    "julian-jordan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "javi-crecente"
    ]
   },
   {
-   "id": "medusa-2015:madds",
-   "name": "Madds",
-   "key": "madds",
+   "id": "medusa-2015:david-cabeza",
+   "name": "David Cabeza",
+   "key": "david-cabeza",
    "performers": [
-    "madds"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "david-cabeza"
    ]
   },
   {
-   "id": "medusa-2015:brian-cross",
-   "name": "Brian Cross",
-   "key": "brian-cross",
+   "id": "medusa-2015:alex-cervera",
+   "name": "Alex Cervera",
+   "key": "alex-cervera",
    "performers": [
-    "brian-cross"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "alex-cervera"
    ]
   },
   {
-   "id": "medusa-2015:dj-nano",
-   "name": "DJ Nano",
-   "key": "dj-nano",
+   "id": "medusa-2015:david-dtx",
+   "name": "David DTX",
+   "key": "david-dtx",
    "performers": [
-    "dj-nano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "david-dtx"
    ]
   },
   {
-   "id": "medusa-2015:eric-vesper",
-   "name": "Eric Vesper",
-   "key": "eric-vesper",
+   "id": "medusa-2015:skudero",
+   "name": "Skudero",
+   "key": "skudero",
    "performers": [
-    "eric-vesper"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "skudero"
    ]
   },
   {
-   "id": "medusa-2015:head-hunter",
-   "name": "Head Hunter",
-   "key": "head-hunter",
+   "id": "medusa-2015:dj-batiste",
+   "name": "Dj Batiste",
+   "key": "dj-batiste",
    "performers": [
-    "head-hunter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "dj-batiste"
    ]
   },
   {
-   "id": "medusa-2015:sander-van-doorn",
-   "name": "Sander Van Doorn",
-   "key": "sander-van-doorn",
+   "id": "medusa-2015:poogie-bear",
+   "name": "Poogie Bear",
+   "key": "poogie-bear",
    "performers": [
-    "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "poogie-bear"
    ]
   },
   {
-   "id": "medusa-2015:vicetone",
-   "name": "Vicetone",
-   "key": "vicetone",
+   "id": "medusa-2015:ismael-lora-and-alex-cervera",
+   "name": "Ismael Lora & Alex Cervera",
+   "key": "ismael-lora-and-alex-cervera",
    "performers": [
-    "vicetone"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "ismael-lora-and-alex-cervera"
    ]
   },
   {
-   "id": "medusa-2015:danny-avila",
-   "name": "Danny Avila",
-   "key": "danny-avila",
+   "id": "medusa-2015:javi-boss-and-juanma",
+   "name": "Javi Boss & Juanma",
+   "key": "javi-boss-and-juanma",
    "performers": [
-    "danny-avila"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "javi-boss-and-juanma"
    ]
   },
   {
-   "id": "medusa-2015:sandro-silva",
-   "name": "Sandro Silva",
-   "key": "sandro-silva",
+   "id": "medusa-2015:miguel-serna",
+   "name": "Miguel Serna",
+   "key": "miguel-serna",
    "performers": [
-    "sandro-silva"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "miguel-serna"
    ]
   },
   {
-   "id": "medusa-2015:tujanno",
-   "name": "Tujanno",
-   "key": "tujanno",
+   "id": "medusa-2015:da-tekno-warriors",
+   "name": "Da Tekno Warriors",
+   "key": "da-tekno-warriors",
    "performers": [
-    "tujanno"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "da-tekno-warriors"
    ]
   },
   {
-   "id": "medusa-2015:danny-wade",
-   "name": "Danny Wade",
-   "key": "danny-wade",
+   "id": "medusa-2015:jose-conca",
+   "name": "Jose Conca",
+   "key": "jose-conca",
    "performers": [
-    "danny-wade"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:space-elephants",
-   "name": "Space Elephants",
-   "key": "space-elephants",
-   "performers": [
-    "space-elephants"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
-   ]
-  },
-  {
-   "id": "medusa-2015:aitor-galan",
-   "name": "Aitor Galan",
-   "key": "aitor-galan",
-   "performers": [
-    "aitor-galan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+    "jose-conca"
    ]
   },
   {
@@ -866,39 +416,1194 @@
    "key": "psycho-beat",
    "performers": [
     "psycho-beat"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "medusa-2015:zona-edm"
-    }
+   ]
+  },
+  {
+   "id": "medusa-2015:monica-x",
+   "name": "Monica X",
+   "key": "monica-x",
+   "performers": [
+    "monica-x"
+   ]
+  },
+  {
+   "id": "medusa-2015:2maniaks",
+   "name": "2Maniaks",
+   "key": "2maniaks",
+   "performers": [
+    "2maniaks"
+   ]
+  },
+  {
+   "id": "medusa-2015:aitor-galan",
+   "name": "Aitor Galan",
+   "key": "aitor-galan",
+   "performers": [
+    "aitor-galan"
+   ]
+  },
+  {
+   "id": "medusa-2015:danny-wade",
+   "name": "Danny Wade",
+   "key": "danny-wade",
+   "performers": [
+    "danny-wade"
+   ]
+  },
+  {
+   "id": "medusa-2015:tujamo",
+   "name": "Tujamo",
+   "key": "tujamo",
+   "performers": [
+    "tujamo"
+   ]
+  },
+  {
+   "id": "medusa-2015:danny-avila",
+   "name": "Danny Avila",
+   "key": "danny-avila",
+   "performers": [
+    "danny-avila"
+   ]
+  },
+  {
+   "id": "medusa-2015:sander-van-doorn",
+   "name": "Sander Van Doorn",
+   "key": "sander-van-doorn",
+   "performers": [
+    "sander-van-doorn"
+   ]
+  },
+  {
+   "id": "medusa-2015:headhunterz",
+   "name": "HeadHunterz",
+   "key": "headhunterz",
+   "performers": [
+    "headhunterz"
+   ]
+  },
+  {
+   "id": "medusa-2015:vicetone",
+   "name": "Vicetone",
+   "key": "vicetone",
+   "performers": [
+    "vicetone"
+   ]
+  },
+  {
+   "id": "medusa-2015:space-elephants",
+   "name": "Space Elephants",
+   "key": "space-elephants",
+   "performers": [
+    "space-elephants"
+   ]
+  },
+  {
+   "id": "medusa-2015:ian-davies",
+   "name": "Ian Davies",
+   "key": "ian-davies",
+   "performers": [
+    "ian-davies"
+   ]
+  },
+  {
+   "id": "medusa-2015:2gen",
+   "name": "2Gen",
+   "key": "2gen",
+   "performers": [
+    "2gen"
+   ]
+  },
+  {
+   "id": "medusa-2015:los-suruba",
+   "name": "Los Suruba",
+   "key": "los-suruba",
+   "performers": [
+    "los-suruba"
+   ]
+  },
+  {
+   "id": "medusa-2015:siles",
+   "name": "Siles",
+   "key": "siles",
+   "performers": [
+    "siles"
+   ]
+  },
+  {
+   "id": "medusa-2015:egbert-live",
+   "name": "Egbert Live",
+   "key": "egbert-live",
+   "performers": [
+    "egbert-live"
+   ]
+  },
+  {
+   "id": "medusa-2015:fabio-florido",
+   "name": "Fabio Florido",
+   "key": "fabio-florido",
+   "performers": [
+    "fabio-florido"
+   ]
+  },
+  {
+   "id": "medusa-2015:matador-live",
+   "name": "Matador Live",
+   "key": "matador-live",
+   "performers": [
+    "matador-live"
+   ]
+  },
+  {
+   "id": "medusa-2015:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ]
+  },
+  {
+   "id": "medusa-2015:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
+   ]
+  },
+  {
+   "id": "medusa-2015:ochoymedio-djs",
+   "name": "Ochoymedio Djs",
+   "key": "ochoymedio-djs",
+   "performers": [
+    "ochoymedio-djs"
+   ]
+  },
+  {
+   "id": "medusa-2015:moscow",
+   "name": "Moscow",
+   "key": "moscow",
+   "performers": [
+    "moscow"
+   ]
+  },
+  {
+   "id": "medusa-2015:jack-knife",
+   "name": "Jack knife",
+   "key": "jack-knife",
+   "performers": [
+    "jack-knife"
+   ]
+  },
+  {
+   "id": "medusa-2015:delacruz",
+   "name": "Delacruz",
+   "key": "delacruz",
+   "performers": [
+    "delacruz"
+   ]
+  },
+  {
+   "id": "medusa-2015:arizona-baby",
+   "name": "Arizona Baby",
+   "key": "arizona-baby",
+   "performers": [
+    "arizona-baby"
+   ]
+  },
+  {
+   "id": "medusa-2015:lori-meyers",
+   "name": "Lori Meyers",
+   "key": "lori-meyers",
+   "performers": [
+    "lori-meyers"
+   ]
+  },
+  {
+   "id": "medusa-2015:delorean",
+   "name": "Delorean",
+   "key": "delorean",
+   "performers": [
+    "delorean"
+   ]
+  },
+  {
+   "id": "medusa-2015:vilanoise",
+   "name": "Vilanoise",
+   "key": "vilanoise",
+   "performers": [
+    "vilanoise"
+   ]
+  },
+  {
+   "id": "medusa-2015:bilbadino",
+   "name": "Bilbadino",
+   "key": "bilbadino",
+   "performers": [
+    "bilbadino"
+   ]
+  },
+  {
+   "id": "medusa-2015:ochoymedio-dj-set",
+   "name": "Ochoymedio Dj Set",
+   "key": "ochoymedio-dj-set",
+   "performers": [
+    "ochoymedio-dj-set"
+   ]
+  },
+  {
+   "id": "medusa-2015:dorian-dj-set",
+   "name": "Dorian Dj Set",
+   "key": "dorian-dj-set",
+   "performers": [
+    "dorian-dj-set"
+   ]
+  },
+  {
+   "id": "medusa-2015:alex-selfa",
+   "name": "Alex Selfa",
+   "key": "alex-selfa",
+   "performers": [
+    "alex-selfa"
+   ]
+  },
+  {
+   "id": "medusa-2015:sergio-jimenez",
+   "name": "Sergio Jimenez",
+   "key": "sergio-jimenez",
+   "performers": [
+    "sergio-jimenez"
+   ]
+  },
+  {
+   "id": "medusa-2015:raul-platero",
+   "name": "Raul Platero",
+   "key": "raul-platero",
+   "performers": [
+    "raul-platero"
+   ]
+  },
+  {
+   "id": "medusa-2015:head-hornys",
+   "name": "Head Hornys",
+   "key": "head-hornys",
+   "performers": [
+    "head-hornys"
+   ]
+  },
+  {
+   "id": "medusa-2015:t-comissi",
+   "name": "T.Comissi",
+   "key": "t-comissi",
+   "performers": [
+    "t-comissi"
+   ]
+  },
+  {
+   "id": "medusa-2015:vicente-one-more-time",
+   "name": "Vicente One More Time",
+   "key": "vicente-one-more-time",
+   "performers": [
+    "vicente-one-more-time"
+   ]
+  },
+  {
+   "id": "medusa-2015:raul-ortiz-sensity-world",
+   "name": "Raul Ortiz/Sensity World",
+   "key": "raul-ortiz-sensity-world",
+   "performers": [
+    "raul-ortiz-sensity-world"
+   ]
+  },
+  {
+   "id": "medusa-2015:pat-b",
+   "name": "Pat B",
+   "key": "pat-b",
+   "performers": [
+    "pat-b"
+   ]
+  },
+  {
+   "id": "medusa-2015:chumi-dj",
+   "name": "Chumi Dj",
+   "key": "chumi-dj",
+   "performers": [
+    "chumi-dj"
+   ]
+  },
+  {
+   "id": "medusa-2015:la-luna-live",
+   "name": "La Luna Live",
+   "key": "la-luna-live",
+   "performers": [
+    "la-luna-live"
+   ]
+  },
+  {
+   "id": "medusa-2015:javi-boss",
+   "name": "Javi Boss",
+   "key": "javi-boss",
+   "performers": [
+    "javi-boss"
+   ]
+  },
+  {
+   "id": "medusa-2015:dj-marta-dj-juandy-christian-millan",
+   "name": "Dj Marta/Dj Juandy/Christian Millan",
+   "key": "dj-marta-dj-juandy-christian-millan",
+   "performers": [
+    "dj-marta-dj-juandy-christian-millan"
+   ]
+  },
+  {
+   "id": "medusa-2015:musiczul-djs",
+   "name": "Musiczul DJs",
+   "key": "musiczul-djs",
+   "performers": [
+    "musiczul-djs"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:1700:dj-pive",
+   "artistId": "medusa-2015:dj-pive",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:1800:steve-aoki",
+   "artistId": "medusa-2015:steve-aoki",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:1930:brian-cross-and-lara-taylor",
+   "artistId": "medusa-2015:brian-cross-and-lara-taylor",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:2100:madds",
+   "artistId": "medusa-2015:madds",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:2200:dj-nano",
+   "artistId": "medusa-2015:dj-nano",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:2330:dimitri-vegas-and-like-mike",
+   "artistId": "medusa-2015:dimitri-vegas-and-like-mike",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:0030:julian-jordan",
+   "artistId": "medusa-2015:julian-jordan",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "00:30",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:0130:w-and-w",
+   "artistId": "medusa-2015:w-and-w",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "01:30",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:0300:r3hab",
+   "artistId": "medusa-2015:r3hab",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "03:00",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:0430:sandro-silva",
+   "artistId": "medusa-2015:sandro-silva",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "04:30",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2015:d1:ron-barcelo-edm-area:0600:eric-vesper",
+   "artistId": "medusa-2015:eric-vesper",
+   "day": 1,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:1700:aaron-gehrig",
+   "artistId": "medusa-2015:aaron-gehrig",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:1800:carl-cox",
+   "artistId": "medusa-2015:carl-cox",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:2000:john-digweed",
+   "artistId": "medusa-2015:john-digweed",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:2200:nicole-moudaber",
+   "artistId": "medusa-2015:nicole-moudaber",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:0000:edu-imbernon",
+   "artistId": "medusa-2015:edu-imbernon",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:0200:fatima-hajji",
+   "artistId": "medusa-2015:fatima-hajji",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "02:00",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:0330:dj-murphy-and-a-professor",
+   "artistId": "medusa-2015:dj-murphy-and-a-professor",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "03:30",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:0500:karretero",
+   "artistId": "medusa-2015:karretero",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "05:00",
+   "end": "05:45"
+  },
+  {
+   "id": "medusa-2015:d1:hawker-techno-area:0545:technasia-b2b-uner",
+   "artistId": "medusa-2015:technasia-b2b-uner",
+   "day": 1,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "05:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:1800:nudo-windsor",
+   "artistId": "medusa-2015:nudo-windsor",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:1830:l-enfant-terrible",
+   "artistId": "medusa-2015:l-enfant-terrible",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "18:30",
+   "end": "19:00"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:1900:napoleon-solo",
+   "artistId": "medusa-2015:napoleon-solo",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:2000:l-enfant-terrible",
+   "artistId": "medusa-2015:l-enfant-terrible",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "20:00",
+   "end": "20:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:2030:zahara",
+   "artistId": "medusa-2015:zahara",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:2130:man-pop-dj",
+   "artistId": "medusa-2015:man-pop-dj",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "21:30",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:2200:ninos-mutantes",
+   "artistId": "medusa-2015:ninos-mutantes",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:2330:cafe-and-cigarro",
+   "artistId": "medusa-2015:cafe-and-cigarro",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "23:30",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:0000:vetusta-morla",
+   "artistId": "medusa-2015:vetusta-morla",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:0200:cafe-and-cigarro",
+   "artistId": "medusa-2015:cafe-and-cigarro",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "02:00",
+   "end": "02:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:0230:villanueva",
+   "artistId": "medusa-2015:villanueva",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:0330:los-planetas-djs",
+   "artistId": "medusa-2015:los-planetas-djs",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:0430:amable-dj",
+   "artistId": "medusa-2015:amable-dj",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "medusa-2015:d1:indie-area:0530:heels-to-kill",
+   "artistId": "medusa-2015:heels-to-kill",
+   "day": 1,
+   "stageId": "medusa-2015:indie-area",
+   "start": "05:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:1700:dj-morky",
+   "artistId": "medusa-2015:dj-morky",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:1800:save-the-rave",
+   "artistId": "medusa-2015:save-the-rave",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:1900:javi-crecente",
+   "artistId": "medusa-2015:javi-crecente",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:2000:david-cabeza",
+   "artistId": "medusa-2015:david-cabeza",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:2100:alex-cervera",
+   "artistId": "medusa-2015:alex-cervera",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:2200:david-dtx",
+   "artistId": "medusa-2015:david-dtx",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:2300:skudero",
+   "artistId": "medusa-2015:skudero",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0000:dj-batiste",
+   "artistId": "medusa-2015:dj-batiste",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0100:poogie-bear",
+   "artistId": "medusa-2015:poogie-bear",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0200:ismael-lora-and-alex-cervera",
+   "artistId": "medusa-2015:ismael-lora-and-alex-cervera",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0300:javi-boss-and-juanma",
+   "artistId": "medusa-2015:javi-boss-and-juanma",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0400:miguel-serna",
+   "artistId": "medusa-2015:miguel-serna",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "04:00",
+   "end": "05:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0500:da-tekno-warriors",
+   "artistId": "medusa-2015:da-tekno-warriors",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "05:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2015:d1:remember-area:0600:jose-conca",
+   "artistId": "medusa-2015:jose-conca",
+   "day": 1,
+   "stageId": "medusa-2015:remember-area",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:1700:psycho-beat",
+   "artistId": "medusa-2015:psycho-beat",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:1800:monica-x",
+   "artistId": "medusa-2015:monica-x",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:1900:2maniaks",
+   "artistId": "medusa-2015:2maniaks",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:2020:aitor-galan",
+   "artistId": "medusa-2015:aitor-galan",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "20:20",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:2200:danny-wade",
+   "artistId": "medusa-2015:danny-wade",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:2330:tujamo",
+   "artistId": "medusa-2015:tujamo",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:0100:danny-avila",
+   "artistId": "medusa-2015:danny-avila",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:0230:sander-van-doorn",
+   "artistId": "medusa-2015:sander-van-doorn",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "02:30",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:0400:headhunterz",
+   "artistId": "medusa-2015:headhunterz",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "04:00",
+   "end": "05:30"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:0530:vicetone",
+   "artistId": "medusa-2015:vicetone",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "05:30",
+   "end": "07:00"
+  },
+  {
+   "id": "medusa-2015:d2:ron-barcelo-edm-area:0700:space-elephants",
+   "artistId": "medusa-2015:space-elephants",
+   "day": 2,
+   "stageId": "medusa-2015:ron-barcelo-edm-area",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:1700:ian-davies",
+   "artistId": "medusa-2015:ian-davies",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:1830:2gen",
+   "artistId": "medusa-2015:2gen",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:2000:los-suruba",
+   "artistId": "medusa-2015:los-suruba",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:2200:siles",
+   "artistId": "medusa-2015:siles",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:0000:egbert-live",
+   "artistId": "medusa-2015:egbert-live",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:0100:fabio-florido",
+   "artistId": "medusa-2015:fabio-florido",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "01:00",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:0300:matador-live",
+   "artistId": "medusa-2015:matador-live",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "03:00",
+   "end": "04:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:0400:dubfire",
+   "artistId": "medusa-2015:dubfire",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "medusa-2015:d2:hawker-techno-area:0600:paco-osuna",
+   "artistId": "medusa-2015:paco-osuna",
+   "day": 2,
+   "stageId": "medusa-2015:hawker-techno-area",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:1800:ochoymedio-djs",
+   "artistId": "medusa-2015:ochoymedio-djs",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "18:00",
+   "end": "18:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:1830:moscow",
+   "artistId": "medusa-2015:moscow",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:1915:ochoymedio-djs",
+   "artistId": "medusa-2015:ochoymedio-djs",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "19:15",
+   "end": "19:45"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:1945:jack-knife",
+   "artistId": "medusa-2015:jack-knife",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:2030:ochoymedio-djs",
+   "artistId": "medusa-2015:ochoymedio-djs",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "20:30",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:2100:delacruz",
+   "artistId": "medusa-2015:delacruz",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "21:00",
+   "end": "21:45"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:2145:ochoymedio-djs",
+   "artistId": "medusa-2015:ochoymedio-djs",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "21:45",
+   "end": "22:15"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:2215:arizona-baby",
+   "artistId": "medusa-2015:arizona-baby",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:2315:ochoymedio-djs",
+   "artistId": "medusa-2015:ochoymedio-djs",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "23:15",
+   "end": "23:45"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:2345:lori-meyers",
+   "artistId": "medusa-2015:lori-meyers",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "23:45",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:0100:ochoymedio-djs",
+   "artistId": "medusa-2015:ochoymedio-djs",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "01:00",
+   "end": "01:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:0130:delorean",
+   "artistId": "medusa-2015:delorean",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:0230:vilanoise",
+   "artistId": "medusa-2015:vilanoise",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "02:30",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:0330:bilbadino",
+   "artistId": "medusa-2015:bilbadino",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:0430:ochoymedio-dj-set",
+   "artistId": "medusa-2015:ochoymedio-dj-set",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "04:30",
+   "end": "05:30"
+  },
+  {
+   "id": "medusa-2015:d2:indie-area:0530:dorian-dj-set",
+   "artistId": "medusa-2015:dorian-dj-set",
+   "day": 2,
+   "stageId": "medusa-2015:indie-area",
+   "start": "05:30",
+   "end": "06:15"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:1700:alex-selfa",
+   "artistId": "medusa-2015:alex-selfa",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:1800:sergio-jimenez",
+   "artistId": "medusa-2015:sergio-jimenez",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:1900:raul-platero",
+   "artistId": "medusa-2015:raul-platero",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:2000:head-hornys",
+   "artistId": "medusa-2015:head-hornys",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:2100:t-comissi",
+   "artistId": "medusa-2015:t-comissi",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:2200:vicente-one-more-time",
+   "artistId": "medusa-2015:vicente-one-more-time",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:2300:raul-ortiz-sensity-world",
+   "artistId": "medusa-2015:raul-ortiz-sensity-world",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0000:miguel-serna",
+   "artistId": "medusa-2015:miguel-serna",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0100:pat-b",
+   "artistId": "medusa-2015:pat-b",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0200:chumi-dj",
+   "artistId": "medusa-2015:chumi-dj",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "02:00",
+   "end": "03:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0300:la-luna-live",
+   "artistId": "medusa-2015:la-luna-live",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "03:00",
+   "end": "03:30"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0330:javi-boss",
+   "artistId": "medusa-2015:javi-boss",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "03:30",
+   "end": "04:30"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0430:dj-marta-dj-juandy-christian-millan",
+   "artistId": "medusa-2015:dj-marta-dj-juandy-christian-millan",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "04:30",
+   "end": "07:00"
+  },
+  {
+   "id": "medusa-2015:d2:remember-area:0700:ismael-lora-and-alex-cervera",
+   "artistId": "medusa-2015:ismael-lora-and-alex-cervera",
+   "day": 2,
+   "stageId": "medusa-2015:remember-area",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "medusa-2015:d1:no-set-time-found:billed:musiczul-djs",
+   "artistId": "medusa-2015:musiczul-djs",
+   "day": 1,
+   "stageId": "medusa-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "dodmagazine.es",
-   "url": "https://www.dodmagazine.es/medusa-sunbeach-2015-cartel-por-dias/",
-   "title": "Medusa Sunbeach 2015 - Cartel por días",
-   "publisher": "DOD Magazine",
-   "published": "2015-08-05",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "a30a316c29a3c698b9eaf0d4c475a16b3d11dad9576616c4dc73dcdab6793711",
-   "bytes": 1602
+   "site": "piquitosfestivaleros.com",
+   "url": "https://piquitosfestivaleros.com/2015/08/13/arranca-el-medusasunbeach-festival/",
+   "title": "Arranca el MedusaSunBeach Festival",
+   "publisher": "PiquitosFestivaleros",
+   "published": "2015-08-13",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "693178dd0d7ff5d9b2480f107465f5ad96c3e3e911fefa3f9ef18779814a4594",
+   "bytes": 3766
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.dodmagazine.es/medusa-sunbeach-2015-cartel-por-dias/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "a30a316c29a3c698b9eaf0d4c475a16b3d11dad9576616c4dc73dcdab6793711"
+    "page": "schedule",
+    "url": "https://piquitosfestivaleros.com/2015/08/13/arranca-el-medusasunbeach-festival/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "693178dd0d7ff5d9b2480f107465f5ad96c3e3e911fefa3f9ef18779814a4594"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/medusa-sunbeach-2015-cartel-por-dias/",
+    "title": "Medusa Sunbeach 2015 - Cartel por días",
+    "publisher": "DOD Magazine",
+    "published": "2015-08-05",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "a30a316c29a3c698b9eaf0d4c475a16b3d11dad9576616c4dc73dcdab6793711",
+    "bytes": 1602
+   },
+   "acts": 1
+  }
  }
 }

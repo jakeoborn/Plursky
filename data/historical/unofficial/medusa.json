@@ -19,7 +19,7 @@
     "year": 2015,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-08-14",
@@ -29,7 +29,24 @@
         "2015-08-15",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The daily lineup bills Musicazul DJs on the Indie stage on Friday, but the timetable prints no slot for them.",
+      "sameAs": {
+        "Nudo Winsor": "Nudo Windsor",
+        "Los Planetas DJ Set": "Los Planetas Djs",
+        "CAfé & Cigarro DJs": "Café&Cigarro",
+        "L’enfant Terrible & Sideburn DJ": "L’Enfant Terrible",
+        "Sindrome Moscow": "Moscow",
+        "Eqbert": "Egbert Live",
+        "Matador": "Matador Live",
+        "Dimitri Vegas": "Dimitri Vegas & Like Mike",
+        "Brian Cross": "Brian Cross & Lara Taylor",
+        "Head Hunter": "HeadHunterz",
+        "Sandro Silva": "Sandro Silva",
+        "Tujanno": "Tujamo"
+      }
+    }
   },
   "medusa-2016": {
     "festivalId": "medusa",

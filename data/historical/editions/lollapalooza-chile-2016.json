@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "America/Santiago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -20,8 +20,32 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-chile-2016:kidzapalooza",
-   "name": "Kidzapalooza"
+   "id": "lollapalooza-chile-2016:vtr-stage",
+   "name": "VTR Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2016:itau-stage",
+   "name": "Itaú Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "name": "Acer – Windows 10 Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "name": "Perry’s Stage by VTR"
+  },
+  {
+   "id": "lollapalooza-chile-2016:lotus-stage",
+   "name": "Lotus Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "name": "Kidzapalooza Stage"
+  },
+  {
+   "id": "lollapalooza-chile-2016:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
@@ -31,24 +55,6 @@
    "key": "eminem",
    "performers": [
     "eminem"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:jack-u",
-   "name": "Jack Ü",
-   "key": "jack-u",
-   "performers": [
-    "jack-u"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -57,37 +63,6 @@
    "key": "tame-impala",
    "performers": [
     "tame-impala"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:zedd",
-   "name": "Zedd",
-   "key": "zedd",
-   "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:of-monsters-and-men",
-   "name": "Of Monsters And Men",
-   "key": "of-monsters-and-men",
-   "performers": [
-    "of-monsters-and-men"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -96,76 +71,6 @@
    "key": "jungle",
    "performers": [
     "jungle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:halsey",
-   "name": "Halsey",
-   "key": "halsey",
-   "performers": [
-    "halsey"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:albert-hammond-jr",
-   "name": "Albert Hammond Jr.",
-   "key": "albert-hammond-jr",
-   "performers": [
-    "albert-hammond-jr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:walk-the-moon",
-   "name": "Walk The Moon",
-   "key": "walk-the-moon",
-   "performers": [
-    "walk-the-moon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
-   "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:duke-dumont",
-   "name": "Duke Dumont",
-   "key": "duke-dumont",
-   "performers": [
-    "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -174,63 +79,6 @@
    "key": "eagles-of-death-metal",
    "performers": [
     "eagles-of-death-metal"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:candlebox",
-   "name": "Candlebox",
-   "key": "candlebox",
-   "performers": [
-    "candlebox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:gepe",
-   "name": "Gepe",
-   "key": "gepe",
-   "performers": [
-    "gepe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:todos-tus-muertos",
-   "name": "Todos Tus Muertos",
-   "key": "todos-tus-muertos",
-   "performers": [
-    "todos-tus-muertos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:javiera-mena",
-   "name": "Javiera Mena",
-   "key": "javiera-mena",
-   "performers": [
-    "javiera-mena"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -239,37 +87,38 @@
    "key": "movimiento-original",
    "performers": [
     "movimiento-original"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:the-joy-formidable",
-   "name": "The Joy Formidable",
-   "key": "the-joy-formidable",
+   "id": "lollapalooza-chile-2016:jack-u",
+   "name": "Jack Ü",
+   "key": "jack-u",
    "performers": [
-    "the-joy-formidable"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jack-u"
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:bitman-and-roban",
-   "name": "Bitman & Roban",
-   "key": "bitman-and-roban",
+   "id": "lollapalooza-chile-2016:of-monsters-and-men",
+   "name": "Of Monsters and Men",
+   "key": "of-monsters-and-men",
    "performers": [
-    "bitman-and-roban"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "of-monsters-and-men"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:albert-hammond-jr",
+   "name": "Albert Hammond Jr.",
+   "key": "albert-hammond-jr",
+   "performers": [
+    "albert-hammond-jr"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:javiera-mena",
+   "name": "Javiera Mena",
+   "key": "javiera-mena",
+   "performers": [
+    "javiera-mena"
    ]
   },
   {
@@ -278,24 +127,46 @@
    "key": "ases-falsos",
    "performers": [
     "ases-falsos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:follakzoid",
-   "name": "Föllakzoid",
-   "key": "follakzoid",
+   "id": "lollapalooza-chile-2016:gepe",
+   "name": "Gepe",
+   "key": "gepe",
    "performers": [
-    "follakzoid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gepe"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:halsey",
+   "name": "Halsey",
+   "key": "halsey",
+   "performers": [
+    "halsey"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:walk-the-moon",
+   "name": "Walk the Moon",
+   "key": "walk-the-moon",
+   "performers": [
+    "walk-the-moon"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:candlebox",
+   "name": "Candlebox",
+   "key": "candlebox",
+   "performers": [
+    "candlebox"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:the-joy-formidable",
+   "name": "The Joy Formidable",
+   "key": "the-joy-formidable",
+   "performers": [
+    "the-joy-formidable"
    ]
   },
   {
@@ -304,11 +175,46 @@
    "key": "jiminelson",
    "performers": [
     "jiminelson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:todos-tus-muertos",
+   "name": "Todos Tus Muertos",
+   "key": "todos-tus-muertos",
+   "performers": [
+    "todos-tus-muertos"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:duke-dumont",
+   "name": "Duke Dumont",
+   "key": "duke-dumont",
+   "performers": [
+    "duke-dumont"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:bitman-and-roban",
+   "name": "Bitman & Roban",
+   "key": "bitman-and-roban",
+   "performers": [
+    "bitman-and-roban"
    ]
   },
   {
@@ -317,11 +223,30 @@
    "key": "jack-novak",
    "performers": [
     "jack-novak"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:dj-who",
+   "name": "DJ Who",
+   "key": "dj-who",
+   "performers": [
+    "dj-who"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:follakzoid",
+   "name": "Föllakzoid",
+   "key": "follakzoid",
+   "performers": [
+    "follakzoid"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:kuervos-del-sur",
+   "name": "Kuervos del Sur",
+   "key": "kuervos-del-sur",
+   "performers": [
+    "kuervos-del-sur"
    ]
   },
   {
@@ -330,66 +255,6 @@
    "key": "magaly-fields",
    "performers": [
     "magaly-fields"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:dj-who",
-   "name": "Dj Who",
-   "key": "dj-who",
-   "performers": [
-    "dj-who"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:the-suicide-bitches",
-   "name": "The Suicide Bitches",
-   "key": "the-suicide-bitches",
-   "performers": [
-    "the-suicide-bitches"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:kuervos-del-sur",
-   "name": "Kuervos Del Sur",
-   "key": "kuervos-del-sur",
-   "performers": [
-    "kuervos-del-sur"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:rootz-hi-fi-and-m8cky-banton",
-   "name": "Rootz Hi-Fi & M8cky Banton",
-   "key": "rootz-hi-fi-and-m8cky-banton",
-   "performers": [
-    "rootz-hi-fi-and-m8cky-banton"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    },
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -398,11 +263,14 @@
    "key": "telebit",
    "performers": [
     "telebit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:the-suicide-bitches",
+   "name": "The Suicide Bitches",
+   "key": "the-suicide-bitches",
+   "performers": [
+    "the-suicide-bitches"
    ]
   },
   {
@@ -411,67 +279,38 @@
    "key": "julius-popper",
    "performers": [
     "julius-popper"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "lollapalooza-chile-2016:cachureos",
-   "name": "CACHUREOS",
+   "name": "Cachureos",
    "key": "cachureos",
    "performers": [
     "cachureos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
    ]
   },
   {
    "id": "lollapalooza-chile-2016:magia-real",
-   "name": "MAGIA REAL",
+   "name": "Magia Real",
    "key": "magia-real",
    "performers": [
     "magia-real"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:despertando-las-neuronas",
-   "name": "DESPERTANDO LAS NEURONAS",
-   "key": "despertando-las-neuronas",
-   "performers": [
-    "despertando-las-neuronas"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
    ]
   },
   {
    "id": "lollapalooza-chile-2016:school-of-rock",
-   "name": "SCHOOL OF ROCK",
+   "name": "School of Rock",
    "key": "school-of-rock",
    "performers": [
     "school-of-rock"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:despertando-las-neuronas",
+   "name": "Despertando las Neuronas",
+   "key": "despertando-las-neuronas",
+   "performers": [
+    "despertando-las-neuronas"
    ]
   },
   {
@@ -480,76 +319,14 @@
    "key": "florence-the-machine",
    "performers": [
     "florence-the-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:mumford-and-sons",
-   "name": "Mumford & Sons",
-   "key": "mumford-and-sons",
-   "performers": [
-    "mumford-and-sons"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "lollapalooza-chile-2016:noel-gallagher-s-high-flying-birds",
-   "name": "Noel Gallagher's High Flying Birds",
+   "name": "Noel Gallagher’s High Flying Birds",
    "key": "noel-gallagher-s-high-flying-birds",
    "performers": [
     "noel-gallagher-s-high-flying-birds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:brandon-flowers",
-   "name": "Brandon Flowers",
-   "key": "brandon-flowers",
-   "performers": [
-    "brandon-flowers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:die-antwoord",
-   "name": "Die Antwoord",
-   "key": "die-antwoord",
-   "performers": [
-    "die-antwoord"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -558,37 +335,6 @@
    "key": "alabama-shakes",
    "performers": [
     "alabama-shakes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:bad-religion",
-   "name": "Bad Religion",
-   "key": "bad-religion",
-   "performers": [
-    "bad-religion"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:odesza",
-   "name": "Odesza",
-   "key": "odesza",
-   "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -597,115 +343,6 @@
    "key": "twenty-one-pilots",
    "performers": [
     "twenty-one-pilots"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:ghost",
-   "name": "Ghost",
-   "key": "ghost",
-   "performers": [
-    "ghost"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:rl-grime",
-   "name": "RL Grime",
-   "key": "rl-grime",
-   "performers": [
-    "rl-grime"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:zeds-dead",
-   "name": "Zeds Dead",
-   "key": "zeds-dead",
-   "performers": [
-    "zeds-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:marina-and-the-diamonds",
-   "name": "Marina And The Diamonds",
-   "key": "marina-and-the-diamonds",
-   "performers": [
-    "marina-and-the-diamonds"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
-   "performers": [
-    "a-trak"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:babasonicos",
-   "name": "Babasónicos",
-   "key": "babasonicos",
-   "performers": [
-    "babasonicos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:gramatik",
-   "name": "Gramatik",
-   "key": "gramatik",
-   "performers": [
-    "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-chile-2016:seeed",
-   "name": "Seeed",
-   "key": "seeed",
-   "performers": [
-    "seeed"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -714,24 +351,38 @@
    "key": "vintage-trouble",
    "performers": [
     "vintage-trouble"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:matthew-koma",
-   "name": "Matthew Koma",
-   "key": "matthew-koma",
+   "id": "lollapalooza-chile-2016:mumford-and-sons",
+   "name": "Mumford & Sons",
+   "key": "mumford-and-sons",
    "performers": [
-    "matthew-koma"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mumford-and-sons"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:brandon-flowers",
+   "name": "Brandon Flowers",
+   "key": "brandon-flowers",
+   "performers": [
+    "brandon-flowers"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:bad-religion",
+   "name": "Bad Religion",
+   "key": "bad-religion",
+   "performers": [
+    "bad-religion"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:babasonicos",
+   "name": "Babasónicos",
+   "key": "babasonicos",
+   "performers": [
+    "babasonicos"
    ]
   },
   {
@@ -740,24 +391,46 @@
    "key": "tinariwen",
    "performers": [
     "tinariwen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:aguaturbia",
-   "name": "Aguaturbia",
-   "key": "aguaturbia",
+   "id": "lollapalooza-chile-2016:die-antwoord",
+   "name": "Die Antwoord",
+   "key": "die-antwoord",
    "performers": [
-    "aguaturbia"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "die-antwoord"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:ghost",
+   "name": "Ghost",
+   "key": "ghost",
+   "performers": [
+    "ghost"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:marina-and-the-diamonds",
+   "name": "Marina and the Diamonds",
+   "key": "marina-and-the-diamonds",
+   "performers": [
+    "marina-and-the-diamonds"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:odesza",
+   "name": "Odesza",
+   "key": "odesza",
+   "performers": [
+    "odesza"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:seeed",
+   "name": "Seeed",
+   "key": "seeed",
+   "performers": [
+    "seeed"
    ]
   },
   {
@@ -766,37 +439,54 @@
    "key": "tiano-bless",
    "performers": [
     "tiano-bless"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:oddo",
-   "name": "Oddó",
-   "key": "oddo",
+   "id": "lollapalooza-chile-2016:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
    "performers": [
-    "oddo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kaskade"
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:la-guacha",
-   "name": "La Guacha",
-   "key": "la-guacha",
+   "id": "lollapalooza-chile-2016:zeds-dead",
+   "name": "Zeds Dead",
+   "key": "zeds-dead",
    "performers": [
-    "la-guacha"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "zeds-dead"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:rl-grime",
+   "name": "RL Grime",
+   "key": "rl-grime",
+   "performers": [
+    "rl-grime"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
+   "performers": [
+    "gramatik"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:matthew-koma",
+   "name": "Matthew Koma",
+   "key": "matthew-koma",
+   "performers": [
+    "matthew-koma"
    ]
   },
   {
@@ -805,24 +495,30 @@
    "key": "tunacola",
    "performers": [
     "tunacola"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:planeta-no",
-   "name": "Planeta No",
-   "key": "planeta-no",
+   "id": "lollapalooza-chile-2016:aguaturbia",
+   "name": "Aguaturbia",
+   "key": "aguaturbia",
    "performers": [
-    "planeta-no"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "aguaturbia"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:oddo",
+   "name": "Oddó",
+   "key": "oddo",
+   "performers": [
+    "oddo"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:la-guacha",
+   "name": "La Guacha",
+   "key": "la-guacha",
+   "performers": [
+    "la-guacha"
    ]
   },
   {
@@ -831,81 +527,633 @@
    "key": "stone-giant",
    "performers": [
     "stone-giant"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:florcita-motuda",
-   "name": "FLORCITA MOTUDA",
-   "key": "florcita-motuda",
+   "id": "lollapalooza-chile-2016:planeta-no",
+   "name": "Planeta No",
+   "key": "planeta-no",
    "performers": [
-    "florcita-motuda"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
+    "planeta-no"
    ]
   },
   {
    "id": "lollapalooza-chile-2016:mike-tompkins",
-   "name": "MIKE TOMPKINS",
+   "name": "Mike Tompkins",
    "key": "mike-tompkins",
    "performers": [
     "mike-tompkins"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
    ]
   },
   {
-   "id": "lollapalooza-chile-2016:cantando-aprendo-a-hablar",
-   "name": "CANTANDO APRENDO A HABLAR",
-   "key": "cantando-aprendo-a-hablar",
+   "id": "lollapalooza-chile-2016:florcita-motuda",
+   "name": "Florcita Motuda",
+   "key": "florcita-motuda",
    "performers": [
-    "cantando-aprendo-a-hablar"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
+    "florcita-motuda"
    ]
   },
   {
    "id": "lollapalooza-chile-2016:haumoana",
-   "name": "HAUMOANA",
+   "name": "Haumoana",
    "key": "haumoana",
    "performers": [
     "haumoana"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-chile-2016:kidzapalooza"
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:cantando-aprendo-a-hablar",
+   "name": "Cantando Aprendo a Hablar",
+   "key": "cantando-aprendo-a-hablar",
+   "performers": [
+    "cantando-aprendo-a-hablar"
+   ]
+  },
+  {
+   "id": "lollapalooza-chile-2016:rootz-hi-fi-and-m8cky-banton",
+   "name": "Rootz Hi-Fi & M8cky Banton",
+   "key": "rootz-hi-fi-and-m8cky-banton",
+   "performers": [
+    "rootz-hi-fi-and-m8cky-banton"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-chile-2016:d1:vtr-stage:2200:eminem",
+   "artistId": "lollapalooza-chile-2016:eminem",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:vtr-stage:1915:tame-impala",
+   "artistId": "lollapalooza-chile-2016:tame-impala",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:vtr-stage:1700:jungle",
+   "artistId": "lollapalooza-chile-2016:jungle",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:vtr-stage:1500:eagles-of-death-metal",
+   "artistId": "lollapalooza-chile-2016:eagles-of-death-metal",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:vtr-stage:1315:movimiento-original",
+   "artistId": "lollapalooza-chile-2016:movimiento-original",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:itau-stage:2030:jack-u",
+   "artistId": "lollapalooza-chile-2016:jack-u",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:itau-stage:1800:of-monsters-and-men",
+   "artistId": "lollapalooza-chile-2016:of-monsters-and-men",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:itau-stage:1600:albert-hammond-jr",
+   "artistId": "lollapalooza-chile-2016:albert-hammond-jr",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:itau-stage:1400:javiera-mena",
+   "artistId": "lollapalooza-chile-2016:javiera-mena",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:itau-stage:1230:ases-falsos",
+   "artistId": "lollapalooza-chile-2016:ases-falsos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:acer-windows-10-stage:2115:gepe",
+   "artistId": "lollapalooza-chile-2016:gepe",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "21:15",
+   "end": "22:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:acer-windows-10-stage:1930:halsey",
+   "artistId": "lollapalooza-chile-2016:halsey",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:acer-windows-10-stage:1745:walk-the-moon",
+   "artistId": "lollapalooza-chile-2016:walk-the-moon",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:acer-windows-10-stage:1600:candlebox",
+   "artistId": "lollapalooza-chile-2016:candlebox",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:acer-windows-10-stage:1430:the-joy-formidable",
+   "artistId": "lollapalooza-chile-2016:the-joy-formidable",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:acer-windows-10-stage:1300:jiminelson",
+   "artistId": "lollapalooza-chile-2016:jiminelson",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:2200:zedd",
+   "artistId": "lollapalooza-chile-2016:zedd",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:2030:todos-tus-muertos",
+   "artistId": "lollapalooza-chile-2016:todos-tus-muertos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:1900:duke-dumont",
+   "artistId": "lollapalooza-chile-2016:duke-dumont",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:1745:flosstradamus",
+   "artistId": "lollapalooza-chile-2016:flosstradamus",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:1630:bitman-and-roban",
+   "artistId": "lollapalooza-chile-2016:bitman-and-roban",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:1500:jack-novak",
+   "artistId": "lollapalooza-chile-2016:jack-novak",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:perry-s-stage-by-vtr:1345:dj-who",
+   "artistId": "lollapalooza-chile-2016:dj-who",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:lotus-stage:2045:follakzoid",
+   "artistId": "lollapalooza-chile-2016:follakzoid",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "20:45",
+   "end": "22:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:lotus-stage:1915:kuervos-del-sur",
+   "artistId": "lollapalooza-chile-2016:kuervos-del-sur",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "19:15",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:lotus-stage:1745:magaly-fields",
+   "artistId": "lollapalooza-chile-2016:magaly-fields",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:lotus-stage:1615:telebit",
+   "artistId": "lollapalooza-chile-2016:telebit",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:lotus-stage:1445:the-suicide-bitches",
+   "artistId": "lollapalooza-chile-2016:the-suicide-bitches",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:lotus-stage:1315:julius-popper",
+   "artistId": "lollapalooza-chile-2016:julius-popper",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:kidzapalooza-stage:1700:cachureos",
+   "artistId": "lollapalooza-chile-2016:cachureos",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:kidzapalooza-stage:1530:magia-real",
+   "artistId": "lollapalooza-chile-2016:magia-real",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:kidzapalooza-stage:1400:school-of-rock",
+   "artistId": "lollapalooza-chile-2016:school-of-rock",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:kidzapalooza-stage:1230:despertando-las-neuronas",
+   "artistId": "lollapalooza-chile-2016:despertando-las-neuronas",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:vtr-stage:2200:florence-the-machine",
+   "artistId": "lollapalooza-chile-2016:florence-the-machine",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "22:00",
+   "end": "23:20"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:vtr-stage:1930:noel-gallagher-s-high-flying-birds",
+   "artistId": "lollapalooza-chile-2016:noel-gallagher-s-high-flying-birds",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:vtr-stage:1715:alabama-shakes",
+   "artistId": "lollapalooza-chile-2016:alabama-shakes",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:vtr-stage:1515:twenty-one-pilots",
+   "artistId": "lollapalooza-chile-2016:twenty-one-pilots",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:vtr-stage:1330:vintage-trouble",
+   "artistId": "lollapalooza-chile-2016:vintage-trouble",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:vtr-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:itau-stage:2045:mumford-and-sons",
+   "artistId": "lollapalooza-chile-2016:mumford-and-sons",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:itau-stage:1815:brandon-flowers",
+   "artistId": "lollapalooza-chile-2016:brandon-flowers",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:itau-stage:1615:bad-religion",
+   "artistId": "lollapalooza-chile-2016:bad-religion",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:itau-stage:1415:babasonicos",
+   "artistId": "lollapalooza-chile-2016:babasonicos",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:itau-stage:1245:tinariwen",
+   "artistId": "lollapalooza-chile-2016:tinariwen",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:itau-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:acer-windows-10-stage:2200:die-antwoord",
+   "artistId": "lollapalooza-chile-2016:die-antwoord",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:acer-windows-10-stage:2015:ghost",
+   "artistId": "lollapalooza-chile-2016:ghost",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:acer-windows-10-stage:1830:marina-and-the-diamonds",
+   "artistId": "lollapalooza-chile-2016:marina-and-the-diamonds",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:acer-windows-10-stage:1645:odesza",
+   "artistId": "lollapalooza-chile-2016:odesza",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:acer-windows-10-stage:1500:seeed",
+   "artistId": "lollapalooza-chile-2016:seeed",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:acer-windows-10-stage:1330:tiano-bless",
+   "artistId": "lollapalooza-chile-2016:tiano-bless",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:acer-windows-10-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:2200:kaskade",
+   "artistId": "lollapalooza-chile-2016:kaskade",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:2030:zeds-dead",
+   "artistId": "lollapalooza-chile-2016:zeds-dead",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "20:30",
+   "end": "21:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:1900:rl-grime",
+   "artistId": "lollapalooza-chile-2016:rl-grime",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:1745:a-trak",
+   "artistId": "lollapalooza-chile-2016:a-trak",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:1630:gramatik",
+   "artistId": "lollapalooza-chile-2016:gramatik",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:1515:matthew-koma",
+   "artistId": "lollapalooza-chile-2016:matthew-koma",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:perry-s-stage-by-vtr:1400:tunacola",
+   "artistId": "lollapalooza-chile-2016:tunacola",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:perry-s-stage-by-vtr",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:lotus-stage:2115:aguaturbia",
+   "artistId": "lollapalooza-chile-2016:aguaturbia",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:lotus-stage:1930:oddo",
+   "artistId": "lollapalooza-chile-2016:oddo",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:lotus-stage:1745:la-guacha",
+   "artistId": "lollapalooza-chile-2016:la-guacha",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:lotus-stage:1600:stone-giant",
+   "artistId": "lollapalooza-chile-2016:stone-giant",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:lotus-stage:1415:planeta-no",
+   "artistId": "lollapalooza-chile-2016:planeta-no",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:lotus-stage",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:kidzapalooza-stage:1700:mike-tompkins",
+   "artistId": "lollapalooza-chile-2016:mike-tompkins",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:kidzapalooza-stage:1530:florcita-motuda",
+   "artistId": "lollapalooza-chile-2016:florcita-motuda",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:kidzapalooza-stage:1400:haumoana",
+   "artistId": "lollapalooza-chile-2016:haumoana",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:kidzapalooza-stage:1230:cantando-aprendo-a-hablar",
+   "artistId": "lollapalooza-chile-2016:cantando-aprendo-a-hablar",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:kidzapalooza-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-chile-2016:d1:no-set-time-found:billed:rootz-hi-fi-and-m8cky-banton",
+   "artistId": "lollapalooza-chile-2016:rootz-hi-fi-and-m8cky-banton",
+   "day": 1,
+   "stageId": "lollapalooza-chile-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-chile-2016:d2:no-set-time-found:billed:rootz-hi-fi-and-m8cky-banton",
+   "artistId": "lollapalooza-chile-2016:rootz-hi-fi-and-m8cky-banton",
+   "day": 2,
+   "stageId": "lollapalooza-chile-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.lollapaloozacl.com/lineupdiario2016/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "potq.net",
+   "url": "https://www.potq.net/noticias/lollapalooza-chile-anuncia-los-horarios-de-su-edicion-2016/",
+   "title": "Lollapalooza Chile anuncia los horarios de su edición 2016",
+   "publisher": "POTQ Magazine",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "a16f2adfcfce98922402c0424cdcd2976e175531ab3aa94f1b918d071b909dcb",
+   "bytes": 2162
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20160312181051/http://www.lollapaloozacl.com/lineupdiario2016/",
-    "captureTimestamp": "20160312181051",
-    "sha256": "c4726952358baef0da1ce069a8120a4e7948f21a0c7f60ff35d6021317153126"
+    "page": "schedule",
+    "url": "https://www.potq.net/noticias/lollapalooza-chile-anuncia-los-horarios-de-su-edicion-2016/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "a16f2adfcfce98922402c0424cdcd2976e175531ab3aa94f1b918d071b909dcb"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "lollapaloozacl.com",
+    "url": "https://web.archive.org/web/20160312181051/http://www.lollapaloozacl.com/lineupdiario2016/",
+    "title": "Lineup Por día | Lollapalooza Chile",
+    "publisher": "lollapaloozacl.com",
+    "archivedAt": "2016-03-12",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "c4726952358baef0da1ce069a8120a4e7948f21a0c7f60ff35d6021317153126"
+   },
+   "acts": 2
+  }
  }
 }

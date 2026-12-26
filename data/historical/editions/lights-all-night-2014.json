@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -21,15 +21,23 @@
  "stages": [
   {
    "id": "lights-all-night-2014:mothership-2-0",
-   "name": "MOTHERSHIP 2.0"
+   "name": "Mothership 2.0"
+  },
+  {
+   "id": "lights-all-night-2014:the-drop",
+   "name": "The Drop"
   },
   {
    "id": "lights-all-night-2014:the-deep-end",
-   "name": "THE DEEP END"
+   "name": "The Deep End"
   },
   {
    "id": "lights-all-night-2014:the-turn-up",
-   "name": "THE TURN UP"
+   "name": "The Turn Up"
+  },
+  {
+   "id": "lights-all-night-2014:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
@@ -39,12 +47,6 @@
    "key": "nick-van-house",
    "performers": [
     "nick-van-house"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -53,12 +55,6 @@
    "key": "wishfm",
    "performers": [
     "wishfm"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -67,12 +63,6 @@
    "key": "destructo",
    "performers": [
     "destructo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -81,12 +71,6 @@
    "key": "tchami",
    "performers": [
     "tchami"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -95,12 +79,6 @@
    "key": "boys-noize",
    "performers": [
     "boys-noize"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -109,12 +87,6 @@
    "key": "zedd",
    "performers": [
     "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -123,12 +95,6 @@
    "key": "skrillex",
    "performers": [
     "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -137,11 +103,6 @@
    "key": "brazzabelle",
    "performers": [
     "brazzabelle"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -150,11 +111,6 @@
    "key": "andrew-rayel",
    "performers": [
     "andrew-rayel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -163,11 +119,6 @@
    "key": "dj-mustard",
    "performers": [
     "dj-mustard"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -176,11 +127,6 @@
    "key": "sunnery-james-and-ryan-marciano",
    "performers": [
     "sunnery-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -189,11 +135,6 @@
    "key": "crizzly",
    "performers": [
     "crizzly"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -202,11 +143,6 @@
    "key": "oliver-heldens",
    "performers": [
     "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -215,11 +151,6 @@
    "key": "chromeo-dj-set",
    "performers": [
     "chromeo-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -228,12 +159,6 @@
    "key": "zander",
    "performers": [
     "zander"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -242,12 +167,6 @@
    "key": "closed-caption",
    "performers": [
     "closed-caption"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -256,12 +175,6 @@
    "key": "jesse-huton",
    "performers": [
     "jesse-huton"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -270,12 +183,6 @@
    "key": "trill-wave",
    "performers": [
     "trill-wave"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -284,12 +191,6 @@
    "key": "demarkus-lewis",
    "performers": [
     "demarkus-lewis"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -298,12 +199,6 @@
    "key": "justin-jay",
    "performers": [
     "justin-jay"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -312,12 +207,6 @@
    "key": "colton-carlyle",
    "performers": [
     "colton-carlyle"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -326,12 +215,6 @@
    "key": "bboy-morris",
    "performers": [
     "bboy-morris"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -340,12 +223,6 @@
    "key": "billy-the-kid",
    "performers": [
     "billy-the-kid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -354,12 +231,6 @@
    "key": "teezy",
    "performers": [
     "teezy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -368,12 +239,6 @@
    "key": "gamma",
    "performers": [
     "gamma"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -382,12 +247,6 @@
    "key": "zeke-and-zoid",
    "performers": [
     "zeke-and-zoid"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -396,12 +255,6 @@
    "key": "the-hiyahs",
    "performers": [
     "the-hiyahs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -410,12 +263,6 @@
    "key": "paradise",
    "performers": [
     "paradise"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -424,12 +271,6 @@
    "key": "botnek",
    "performers": [
     "botnek"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -438,12 +279,6 @@
    "key": "firebeatz",
    "performers": [
     "firebeatz"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -452,12 +287,6 @@
    "key": "the-chainsmokers",
    "performers": [
     "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -466,12 +295,6 @@
    "key": "odesza",
    "performers": [
     "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -480,12 +303,6 @@
    "key": "disclosure-dj-set",
    "performers": [
     "disclosure-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
    ]
   },
   {
@@ -494,25 +311,6 @@
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:mothership-2-0"
-    }
-   ]
-  },
-  {
-   "id": "lights-all-night-2014:surain",
-   "name": "Surain",
-   "key": "surain",
-   "performers": [
-    "surain"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -521,11 +319,6 @@
    "key": "whyel",
    "performers": [
     "whyel"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -534,24 +327,14 @@
    "key": "audien",
    "performers": [
     "audien"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lights-all-night-2014:12-th-planet",
-   "name": "12 th Planet",
-   "key": "12-th-planet",
+   "id": "lights-all-night-2014:12th-planet",
+   "name": "12th Planet",
+   "key": "12th-planet",
    "performers": [
-    "12-th-planet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "12th-planet"
    ]
   },
   {
@@ -560,11 +343,6 @@
    "key": "paper-diamond",
    "performers": [
     "paper-diamond"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -573,11 +351,6 @@
    "key": "seven-lions",
    "performers": [
     "seven-lions"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -586,11 +359,6 @@
    "key": "zed-s-dead",
    "performers": [
     "zed-s-dead"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -599,11 +367,6 @@
    "key": "dj-snake",
    "performers": [
     "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -612,12 +375,6 @@
    "key": "black-frames",
    "performers": [
     "black-frames"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -626,12 +383,6 @@
    "key": "wall",
    "performers": [
     "wall"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -640,12 +391,6 @@
    "key": "pass-the-40",
    "performers": [
     "pass-the-40"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -654,12 +399,6 @@
    "key": "hunter-vaughan",
    "performers": [
     "hunter-vaughan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -668,12 +407,6 @@
    "key": "mscls",
    "performers": [
     "mscls"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -682,12 +415,6 @@
    "key": "left-right",
    "performers": [
     "left-right"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -696,12 +423,6 @@
    "key": "christian-martin",
    "performers": [
     "christian-martin"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-deep-end"
-    }
    ]
   },
   {
@@ -710,12 +431,6 @@
    "key": "moneta",
    "performers": [
     "moneta"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -724,12 +439,6 @@
    "key": "hicks-with-sticks",
    "performers": [
     "hicks-with-sticks"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -738,12 +447,6 @@
    "key": "crod",
    "performers": [
     "crod"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -752,12 +455,6 @@
    "key": "raging-pandas",
    "performers": [
     "raging-pandas"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -766,12 +463,6 @@
    "key": "lady-parts",
    "performers": [
     "lady-parts"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -780,12 +471,6 @@
    "key": "jack-bass-x-riot-ten",
    "performers": [
     "jack-bass-x-riot-ten"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
    ]
   },
   {
@@ -794,18 +479,470 @@
    "key": "jayceooh",
    "performers": [
     "jayceooh"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lights-all-night-2014:the-turn-up"
-    }
+   ]
+  },
+  {
+   "id": "lights-all-night-2014:surain",
+   "name": "Surain",
+   "key": "surain",
+   "performers": [
+    "surain"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:1700:nick-van-house",
+   "artistId": "lights-all-night-2014:nick-van-house",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:1800:wishfm",
+   "artistId": "lights-all-night-2014:wishfm",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:1900:destructo",
+   "artistId": "lights-all-night-2014:destructo",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:2015:tchami",
+   "artistId": "lights-all-night-2014:tchami",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:2130:boys-noize",
+   "artistId": "lights-all-night-2014:boys-noize",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:2245:zedd",
+   "artistId": "lights-all-night-2014:zedd",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "22:45",
+   "end": "00:15"
+  },
+  {
+   "id": "lights-all-night-2014:d1:mothership-2-0:0030:skrillex",
+   "artistId": "lights-all-night-2014:skrillex",
+   "day": 1,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:1800:brazzabelle",
+   "artistId": "lights-all-night-2014:brazzabelle",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:1900:andrew-rayel",
+   "artistId": "lights-all-night-2014:andrew-rayel",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:2000:dj-mustard",
+   "artistId": "lights-all-night-2014:dj-mustard",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:2100:sunnery-james-and-ryan-marciano",
+   "artistId": "lights-all-night-2014:sunnery-james-and-ryan-marciano",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:2230:crizzly",
+   "artistId": "lights-all-night-2014:crizzly",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:2330:oliver-heldens",
+   "artistId": "lights-all-night-2014:oliver-heldens",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-drop:0045:chromeo-dj-set",
+   "artistId": "lights-all-night-2014:chromeo-dj-set",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-deep-end:1700:zander",
+   "artistId": "lights-all-night-2014:zander",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-deep-end:1830:closed-caption",
+   "artistId": "lights-all-night-2014:closed-caption",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-deep-end:2000:jesse-huton",
+   "artistId": "lights-all-night-2014:jesse-huton",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-deep-end:2130:trill-wave",
+   "artistId": "lights-all-night-2014:trill-wave",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "21:30",
+   "end": "23:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-deep-end:2330:demarkus-lewis",
+   "artistId": "lights-all-night-2014:demarkus-lewis",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-deep-end:0030:justin-jay",
+   "artistId": "lights-all-night-2014:justin-jay",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:1700:colton-carlyle",
+   "artistId": "lights-all-night-2014:colton-carlyle",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:1800:bboy-morris",
+   "artistId": "lights-all-night-2014:bboy-morris",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:1900:billy-the-kid",
+   "artistId": "lights-all-night-2014:billy-the-kid",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:2000:teezy",
+   "artistId": "lights-all-night-2014:teezy",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:2130:gamma",
+   "artistId": "lights-all-night-2014:gamma",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:2300:zeke-and-zoid",
+   "artistId": "lights-all-night-2014:zeke-and-zoid",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2014:d1:the-turn-up:0030:the-hiyahs",
+   "artistId": "lights-all-night-2014:the-hiyahs",
+   "day": 1,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:1700:paradise",
+   "artistId": "lights-all-night-2014:paradise",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:1800:botnek",
+   "artistId": "lights-all-night-2014:botnek",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:1900:firebeatz",
+   "artistId": "lights-all-night-2014:firebeatz",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:2000:the-chainsmokers",
+   "artistId": "lights-all-night-2014:the-chainsmokers",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:2115:odesza",
+   "artistId": "lights-all-night-2014:odesza",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "21:15",
+   "end": "22:15"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:2230:disclosure-dj-set",
+   "artistId": "lights-all-night-2014:disclosure-dj-set",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:mothership-2-0:0015:armin-van-buuren",
+   "artistId": "lights-all-night-2014:armin-van-buuren",
+   "day": 2,
+   "stageId": "lights-all-night-2014:mothership-2-0",
+   "start": "00:15",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:1800:whyel",
+   "artistId": "lights-all-night-2014:whyel",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:1900:audien",
+   "artistId": "lights-all-night-2014:audien",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:2000:12th-planet",
+   "artistId": "lights-all-night-2014:12th-planet",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:2100:paper-diamond",
+   "artistId": "lights-all-night-2014:paper-diamond",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:2215:seven-lions",
+   "artistId": "lights-all-night-2014:seven-lions",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "22:15",
+   "end": "23:15"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:2330:zed-s-dead",
+   "artistId": "lights-all-night-2014:zed-s-dead",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-drop:0100:dj-snake",
+   "artistId": "lights-all-night-2014:dj-snake",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-drop",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:1700:black-frames",
+   "artistId": "lights-all-night-2014:black-frames",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:1800:wall",
+   "artistId": "lights-all-night-2014:wall",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:1900:pass-the-40",
+   "artistId": "lights-all-night-2014:pass-the-40",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:2030:hunter-vaughan",
+   "artistId": "lights-all-night-2014:hunter-vaughan",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:2130:mscls",
+   "artistId": "lights-all-night-2014:mscls",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:2300:left-right",
+   "artistId": "lights-all-night-2014:left-right",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-deep-end:0030:christian-martin",
+   "artistId": "lights-all-night-2014:christian-martin",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-deep-end",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:1700:moneta",
+   "artistId": "lights-all-night-2014:moneta",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:1800:hicks-with-sticks",
+   "artistId": "lights-all-night-2014:hicks-with-sticks",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "18:00",
+   "end": "19:30"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:1930:crod",
+   "artistId": "lights-all-night-2014:crod",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:2030:raging-pandas",
+   "artistId": "lights-all-night-2014:raging-pandas",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:2200:lady-parts",
+   "artistId": "lights-all-night-2014:lady-parts",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:2300:jack-bass-x-riot-ten",
+   "artistId": "lights-all-night-2014:jack-bass-x-riot-ten",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "23:00",
+   "end": "00:20"
+  },
+  {
+   "id": "lights-all-night-2014:d2:the-turn-up:0030:jayceooh",
+   "artistId": "lights-all-night-2014:jayceooh",
+   "day": 2,
+   "stageId": "lights-all-night-2014:the-turn-up",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "lights-all-night-2014:d2:no-set-time-found:billed:surain",
+   "artistId": "lights-all-night-2014:surain",
+   "day": 2,
+   "stageId": "lights-all-night-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
@@ -814,19 +951,35 @@
    "title": "LIGHTS ALL NIGHT Music Festival December 26 & 27 Dallas w. Skrillex, Zedd and More Unveils Set Times and Updated Ticket Info",
    "publisher": "Infrared Magazine",
    "published": "2014-12-18",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "0dab3be800e041ce3b8a98e8bcb62b6a63bf8971cda98318beec5c796fb01ee8",
-   "bytes": 2361
+   "sha256": "c1a1209a79c02fcbf9f1675f77add8986897a920f373bf8813c33b4a2b33b905",
+   "bytes": 1876
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://infraredmag.com/lights-all-night-music-festival-december-26-27-dallas-w-skrillex-zedd-and-more-unveils-set-times-and-updated-ticket-info/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "0dab3be800e041ce3b8a98e8bcb62b6a63bf8971cda98318beec5c796fb01ee8"
+    "fetchedAt": "2026-12-26",
+    "sha256": "c1a1209a79c02fcbf9f1675f77add8986897a920f373bf8813c33b4a2b33b905"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "infraredmag.com",
+    "url": "https://infraredmag.com/lights-all-night-music-festival-december-26-27-dallas-w-skrillex-zedd-and-more-unveils-set-times-and-updated-ticket-info/",
+    "title": "LIGHTS ALL NIGHT Music Festival December 26 & 27 Dallas w. Skrillex, Zedd and More Unveils Set Times and Updated Ticket Info",
+    "publisher": "Infrared Magazine",
+    "published": "2014-12-18",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "0dab3be800e041ce3b8a98e8bcb62b6a63bf8971cda98318beec5c796fb01ee8",
+    "bytes": 2361
+   },
+   "acts": 1
+  }
  }
 }

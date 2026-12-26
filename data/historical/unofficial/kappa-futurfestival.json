@@ -114,7 +114,7 @@
     "year": 2018,
     "timezone": "Europe/Rome",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2018-07-07",
@@ -124,7 +124,18 @@
         "2018-07-08",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable prints no time for the first act on two stages (Timo Maas on Saturday, Marcelo Tag on Sunday) and leaves out Andrea Oliva and the Body & Soul billing, so the acts on the lineup are kept with no set time.",
+      "sameAs": {
+        "APPARAT DJ Set": "Apparat",
+        "GIORGIA ANGIULI Live": "Giorgia Angiuli",
+        "JOAQUIN 'JOE' CLAUSSELL": "Joe Claussell",
+        "JOSH MILAN (from BLAZE)": "Josh Milan",
+        "KiNK Live": "Kink",
+        "MR FINGERS Live aka LARRY HEARD": "Mr Fingers aka Larry Heard"
+      }
+    }
   },
   "kappa-futurfestival-2019": {
     "festivalId": "kappa-futurfestival",

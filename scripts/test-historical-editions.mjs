@@ -206,10 +206,10 @@ if (base && edc) {
     mustFail("a Time Warp 2016 lineup read off a 2017 capture of the shared address", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2016", "/web/2017"); c.captureTimestamp = c.captureTimestamp.replace(/^2016/, "2017"); }, tw16, () => {}, /is not from 2016/);
     mustFail("a Time Warp 2016 lineup off another site", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("www.time-warp.de", "www.timewarp-tickets.de"); }, tw16);
   }
-  // Lollapalooza Chile and Argentina: each lineup is a capture of the
+  // Lollapalooza Argentina 2016: the lineup is a capture of the
   // festival's own site from the edition's year; another year or another site
-  // may not pass. (Every Lollapalooza Brasil year and Argentina 2015 now have set times.)
-  for (const [id, other] of [["lollapalooza-chile-2016", "www.lollapaloozaar.com"], ["lollapalooza-argentina-2016", "www.lollapaloozacl.com"]]) {
+  // may not pass. (Every Lollapalooza Brasil and Chile year, and Argentina 2015, now has set times.)
+  for (const [id, other] of [["lollapalooza-argentina-2016", "www.lollapaloozacl.com"]]) {
     const e = editions[id];
     if (!e) continue;
     const cap = m => m.provenance.captures[0], y = String(e.year);
