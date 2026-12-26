@@ -97,7 +97,12 @@ export function lookback(rows, festivals, asOf) {
       }
       const sa = new Set(a.sets.map(x => stageFold(x.stage)).filter(Boolean)), sb = b.sets.map(x => stageFold(x.stage)).filter(Boolean);
       if (sa.size && sb.length && !sb.some(x => sa.has(x))) move.stageChange = true;
-      if (!a.sets.some(x => x.main) && b.sets.some(x => x.main)) move.toMain = true;
+      // "To the main stage" only when the year before played none of this
+      // year's main-flagged stages: the flag is sparse, so an unflagged
+      // printing of the same stage (ULTRA MAIN STAGE, then ULTRA Main Stage) is
+      // not a step up.
+      const mainB = new Set(b.sets.filter(x => x.main).map(x => stageFold(x.stage)));
+      if (!a.sets.some(x => x.main) && mainB.size && !a.sets.some(x => mainB.has(stageFold(x.stage)))) move.toMain = true;
       if (Object.keys(move).length) b.move = move;
     }
     festivalsOut.push({ brand: br, name: String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), years, steps });
