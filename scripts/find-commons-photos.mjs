@@ -59,6 +59,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import '../data/artist-key.js';
+import { validatePhoto } from './lib/artist-photo-ledger.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -592,13 +593,20 @@ async function main() {
     catch { skip(m.a, 'convert-failed', { wikidata: m.qid }); continue; }
     finally { try { unlinkSync(tmp); } catch {} }
     const bytes = readFileSync(join(ROOT, asset));
-    added.push({
+    const row = {
       artist: m.a.name, author, source: 'commons', ...lic, sourceUrl,
       reviewedBy: 'Commons pipeline: Wikidata match', reviewedAt: new Date().toISOString(),
       allowExport: false, asset, sha256: createHash('sha256').update(bytes).digest('hex'),
       changes: `Wikimedia ${args.width}px thumbnail, converted to WebP. Display may crop and overlay.`,
       wikidata: m.qid,
-    });
+    };
+    // The ledger's own check, one row at a time: a name or credit it refuses
+    // costs that photo, never the whole run's work.
+    try { validatePhoto(row, ROOT); } catch (e) {
+      try { unlinkSync(join(ROOT, asset)); } catch {}
+      skip(m.a, 'ledger-refused', { wikidata: m.qid, why: e.message }); continue;
+    }
+    added.push(row);
     descs.set(m.a.name, m.description);
   }
   if (!args.dry) writeFileSync(LEDGER, JSON.stringify([...ledger, ...added], null, 2) + '\n');
