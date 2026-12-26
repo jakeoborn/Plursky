@@ -1272,6 +1272,14 @@ function SpotifyArtistPlayer({
     }
   }, "SPOTIFY")));
 }
+function announcedDay(a, days = DAYS) {
+  if (a?.day == null) return null;
+  var d = days.find(x => x.n === a.day) || {
+    n: a.day,
+    label: `DAY ${a.day}`
+  };
+  return /^tba$/i.test(String(d.label).trim()) ? null : d;
+}
 function ArtistScreen({
   state,
   setState
@@ -1664,7 +1672,7 @@ function ArtistScreen({
   }, React.createElement("span", {
     "data-artist-day-pill": true,
     "data-artist-hero-label": "day"
-  }, [a.day != null && !a.provisional ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · "))), React.createElement(ShareArtistButton, {
+  }, [announcedDay(a) ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · "))), React.createElement(ShareArtistButton, {
     artist: a,
     backed: backed
   })));
@@ -1880,9 +1888,9 @@ function ArtistScreen({
     setState: setState
   }), (() => {
     var live = typeof isSetLive === "function" && isSetLive(a);
-    var dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || {
-      label: `DAY ${a.day}`
-    }).label;
+    var day = announcedDay(a);
+    var dayLabel = day && day.label;
+    var dayName = day && (FESTIVAL_CONFIG.dayDates?.[a.day]?.name || day.label);
     var minsLeft = null,
       pct = 0;
     if (live && a.start && a.end && typeof festivalNightDate === "function") {
@@ -1899,7 +1907,7 @@ function ArtistScreen({
       ...x
     })))(n);
     var placed = !!stage.id;
-    var noDay = a.day == null || !!a.provisional;
+    var noDay = !day;
     var missing = noDay || !a.start ? noDay ? placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED" : placed ? null : "STAGE NOT PUBLISHED";
     return React.createElement("div", {
       "data-artist-set-card": true,
@@ -1921,7 +1929,7 @@ function ArtistScreen({
       style: {
         whiteSpace: "nowrap"
       }
-    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel ? React.createElement("span", {
+    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel && placed ? React.createElement("span", {
       className: "duo-label duo-ink3"
     }, dayLabel) : null, minsLeft != null && React.createElement("span", {
       className: "duo-data-s duo-ink3",
@@ -1933,9 +1941,9 @@ function ArtistScreen({
       style: {
         marginTop: live || dayLabel ? 8 : 0
       }
-    }, stage.name) : !dayLabel && !live && React.createElement("div", {
+    }, stage.name) : !live && React.createElement("div", {
       className: "duo-headline"
-    }, "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
+    }, dayName || "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
       className: "duo-clock",
       style: {
         fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)",
