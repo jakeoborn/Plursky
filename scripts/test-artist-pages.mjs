@@ -12,13 +12,15 @@
 //   - an image appears only for a ledger photo with a recorded licence, and
 //     its credit line names the author and the licence;
 //   - JSON-LD parses, with no sameAs (no links ledger yet) and no offers;
-//   - sitemap-artists.xml lists exactly the generated pages, and robots.txt
-//     points at it.
+//   - sitemap-artists.xml lists exactly the pages billed at INDEX_MIN_EDITIONS
+//     or more editions, every other page is noindex, follow, and robots.txt
+//     points at the sitemap.
 // Then each check meets a mutation, in memory, that it has to catch.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
+import { INDEX_MIN_EDITIONS } from './lib/artist-pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DIR = join(ROOT, 'artists');
@@ -51,10 +53,14 @@ const want = k => {
 const unescape = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const captionLinks = html => [...((html.match(/<figcaption>[\s\S]*?<\/figcaption>/) || [''])[0]).matchAll(/<a href="([^"]*)"/g)].map(m => unescape(m[1]));
 
+// Counted here from the billings, not through the generator's own rule.
+const listed = k => new Set(careers.artists[k].b.map(r => r[1])).size >= INDEX_MIN_EDITIONS;
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const out = [], a = careers.artists[k];
   if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-artist">')) out.push(`${k}: no Smart App Banner meta`);
+  const robots = (html.match(/<meta name="robots" content="([^"]*)">/g) || []).join('');
+  if (robots !== (listed(k) ? '' : '<meta name="robots" content="noindex, follow">')) out.push(`${k}: ${listed(k) ? 'enough editions to list, yet it carries' : 'below the index floor, yet its robots meta is'} ${robots || 'missing'}`);
   const rows = (html.match(/<ul class="sets">[\s\S]*?<\/ul>/g) || []).join('').match(/<li>/g) || [];
   if (rows.length !== a.b.length) out.push(`${k}: ${rows.length} set rows, the data holds ${a.b.length} billings`);
   const archived = a.b.filter(r => r[11] && careers.festivals[r[1]]?.year < 2026).length;
@@ -132,8 +138,9 @@ for (const k of expected) {
 
 const sm = existsSync(join(ROOT, 'sitemap-artists.xml')) ? readFileSync(join(ROOT, 'sitemap-artists.xml'), 'utf8') : '';
 const locs = new Set([...sm.matchAll(/<loc>https:\/\/plursky\.com\/artists\/([^<]*)<\/loc>/g)].map(m => m[1].replace(/\/$/, '')));
-const smOk = locs.has('') && locs.size === dirs.size + 1 && [...dirs].every(d => locs.has(d));
-if (!smOk) fail(`sitemap-artists.xml lists ${locs.size} URLs for ${dirs.size} pages + the index`); else ok();
+const smWant = [...dirs].filter(d => careers.artists[d] && listed(d));
+const smOk = locs.has('') && locs.size === smWant.length + 1 && smWant.every(d => locs.has(d));
+if (!smOk) fail(`sitemap-artists.xml lists ${locs.size} URLs for ${smWant.length} pages at ${INDEX_MIN_EDITIONS}+ editions + the index`); else ok();
 if (!/^Sitemap: https:\/\/plursky\.com\/sitemap-artists\.xml$/m.test(readFileSync(join(ROOT, 'robots.txt'), 'utf8'))) fail('robots.txt does not point at sitemap-artists.xml'); else ok();
 
 // ── Mutations: each must be caught ──────────────────────────────────
@@ -142,6 +149,7 @@ const archivedK = pick((k, h) => /class="pub"/.test(h) && careers.artists[k].b.l
 const tileK = pick((k, h) => /class="tile"/.test(h));
 const photoK = pick((k, h) => /<img /.test(h));
 const pastOnlyK = pick((k, h) => /is billed at \d+ past festival edition/.test(h));
+const thinK = pick(k => !listed(k)), listedK = pick(k => listed(k));
 const untimed26K = pick(k => !timed26Of(k) && careers.artists[k].b.some(r => careers.festivals[r[1]]?.year === 2026));
 { // A past set whose bill start is known says so, never "time TBA".
   const h = readFileSync(join(DIR, 'halsey', 'index.html'), 'utf8'), li = (h.match(/<li>[^\n]*Summerfest 2022[^\n]*/) || [''])[0];
@@ -161,6 +169,8 @@ const untimed26K = pick(k => !timed26Of(k) && careers.artists[k].b.some(r => car
 const untimedDayK = pick((k, h) => /<li><time datetime="[^"]*">[^\n]*billed, time TBA/.test(h));
 const read = k => readFileSync(join(DIR, k, 'index.html'), 'utf8');
 const mutants = [
+  ['a page below the index floor without its noindex', thinK, h => h.replace(/<meta name="robots"[^>]*>\n/, '')],
+  ['noindex on a page with enough editions', listedK, h => h.replace('<meta property="og:type"', '<meta name="robots" content="noindex, follow">\n<meta property="og:type"')],
   ['the Smart App Banner dropped', archivedK, h => h.replace(/<meta name="apple-itunes-app"[^>]*>\n/, '')],
   ['a dropped billing row', archivedK, h => h.replace(/\n      <li><time[^\n]*<\/li>/, '')],
   ['an archived row without its snapshot date', archivedK, h => h.replace(/ · <span class="pub">as published [^<]*<\/span>/, '')],
