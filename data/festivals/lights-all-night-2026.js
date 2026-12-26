@@ -11,9 +11,9 @@
 // 2026-lightsallnight-com.imgix.net/2026/12/dac358a4-lan-lineup-day-locals-sizes-v4lan-lineup-11x17-1.jpg
 // Headings "WEDNESDAY DECEMBER 30TH" and "THURSDAY DECEMBER 31ST"; "ARTIST IN
 // ABC ORDER", so poster order is not billing rank and tier stays flat. Each
-// main act below carries the night the poster prints it under. Eight of the
-// poster's local-support acts are listed (tier 1, the opener tier); its other 17 local slots
-// are held for identity review. WTCHCRFT (from the earlier EDMTunes
+// main act below carries the night the poster prints it under. The poster's
+// local-support acts are listed too (tier 1, the opener tier), as printed and on
+// the nights it prints (same poster file, re-read 2026-12-26). WTCHCRFT (from the earlier EDMTunes
 // press relay, 2026-07-09) is absent from the organizer's current poster, so
 // it is not listed; absent, not cancelled. /schedule and /set-times return
 // 404 (read 2026-12-15).
@@ -24,8 +24,9 @@
 // both nights; parking + box office open 5 PM; 18+ entry, 21+ alcohol; three
 // stages, all main stages indoors. The guide's dated block reads "Day 2:
 // Wednesday, December 31st", but Dec 31, 2026 is a Thursday, so the block is
-// not provably this edition's. Same ruling as Countdown NYE: no hours field
-// until the page prints a block that matches this edition.
+// not provably this edition's. RE-READ 2026-12-26: the guide now prints "Day 1:
+// Wednesday, December 30th" and "Day 2: Thursday, December 31st", gates 6:00 PM
+// and event ends 2:00 AM (it said 3 AM in November), so the hours ship.
 //
 // SOURCE gps: en.wikipedia.org/wiki/Fair_Park infobox, read 2026-11-10 —
 // 32°46′55″N 96°45′56″W (32.78194, -96.76556), 277 acres.
@@ -48,13 +49,14 @@
     return { ...rest, stage: s[0], start: s[1], end: s[2], day: s[3] ?? act.day,
       bio: "Playing Lights All Night 2026." };
   };
-  const mk = (id, name, day, tier = 2) => scheduled({
+  const mk = (id, name, day, tier = 2, unlinked) => scheduled({
     id, name, genre: "—", country: "—",
     stage: null, day, start: "", end: "", tier,
     img: "linear-gradient(135deg, #f59e0b, #07031a)",
     bio: "Playing Lights All Night 2026. Stage and set time are not " +
          "published yet.",
     provisional: true,
+    ...(unlinked ? { unlinked } : {}),
   });
 
   const ARTISTS = [
@@ -96,9 +98,7 @@
     mk("lan-william-black", "William Black", 1),
     mk("lan-ydg", "YDG", 2),
     mk("lan-yousuke-yuk1matsu", "YØU$UKE YUK1MAT$U", 2),
-    // Local support (poster’s locals rows), tier 1 (the opener tier). Only acts with no existing
-    // artist record, no reviewed photo and no app photo-proxy match are listed;
-    // the poster’s other 17 local slots are held for identity review.
+    // Local support (poster’s locals rows), tier 1 (the opener tier).
     mk("lan-cjfnctn", "CJFNCTN", 1, 1),
     mk("lan-digital-dre", "DIGITAL DRE", 1, 1),
     mk("lan-director", "DIRECTOR.", 1, 1),
@@ -107,13 +107,34 @@
     mk("lan-aminal", "AMINAL", 2, 1),
     mk("lan-kuan", "KUAN.", 2, 1),
     mk("lan-project-0mn1", "PROJECT 0MN1", 2, 1),
+    // The rest of the locals. No source ties these names to a profile, so
+    // nothing is looked up by name for them (nameLookupHeld). "namesake" keeps
+    // that hold to this festival: our records already have an act by that name
+    // (most of them from earlier Lights All Night editions).
+    mk("lan-chambers", "CHAMBERS", 1, 1, true),
+    mk("lan-chris-schambacher-b2b-roy-montez-wed", "CHRIS SCHAMBACHER B2B ROY MONTEZ", 1, 1, "namesake"),
+    mk("lan-jensen-truly", "JENSEN TRULY", 1, 1, true),
+    mk("lan-jessi-kru", "JESSI KRU", 1, 1, true),
+    mk("lan-lazy-k", "LAZY K", 1, 1, "namesake"),
+    mk("lan-nullpvth-b2b-kitty-trigger", "NULLPVTH B2B KITTY TRIGGER", 1, 1, true),
+    mk("lan-prestus", "PRESTUS", 1, 1, true),
+    mk("lan-arkiin", "ARKIIN", 2, 1, "namesake"),
+    mk("lan-chris-schambacher-b2b-roy-montez-thu", "CHRIS SCHAMBACHER B2B ROY MONTEZ", 2, 1, "namesake"),
+    mk("lan-dem1god", "DEM1GOD", 2, 1, "namesake"),
+    mk("lan-destroyah", "DESTROYAH", 2, 1, "namesake"),
+    mk("lan-digital-ghost", "DIGITAL GHOST", 2, 1, true),
+    mk("lan-gamma", "GAMMA", 2, 1, "namesake"),
+    mk("lan-korgi", "KORGI", 2, 1, true),
+    mk("lan-nabe", "NABE", 2, 1, true),
+    mk("lan-skvlez", "SKVLEZ", 2, 1, true),
+    mk("lan-talix", "TALIX", 2, 1, true),
+    mk("lan-totto", "TOTTO", 2, 1, true),
   ];
 
   const CONFIG = {
     id: "lights-all-night-2026",
-    // No hours field: the official guide's dated block does not match this
-    // edition's weekdays (see SOURCE above).
-    lineupSource: { url: "https://lightsallnight.com/lineup", observedAt: "2026-12-15", official: true },
+    hours: { label: "Event", open: "18:00", close: "02:00", daily: true, url: "https://lightsallnight.com/guide", dated: "Lights All Night 2026 is underway! Meet us under the lights and join us December 30th & 31st", observedAt: "2026-12-26" },
+    lineupSource: { url: "https://lightsallnight.com/lineup", observedAt: "2026-12-26", official: true },
     name: "Lights All Night 2026",
     shortName: "LAN",
     brand: "Lights All Night",
@@ -133,7 +154,7 @@
       observedAt: "2026-12-24",
     },
     startMs: Date.UTC(2026, 11, 31, 0, 0, 0),  // Dec 30 18:00 CST (gates)
-    endMs: Date.UTC(2027, 0, 1, 9, 0, 0),      // Jan 1 03:00 CST (end of night 2)
+    endMs: Date.UTC(2027, 0, 1, 8, 0, 0),      // Jan 1 02:00 CST (end of night 2)
     tz: "America/Chicago",
     tzAbbr: "CST",
     utcOffsetHours: -6,
