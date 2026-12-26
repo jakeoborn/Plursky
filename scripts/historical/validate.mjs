@@ -9,6 +9,7 @@ import { tabRun as primaveraRun } from "./primavera-completos-schedule.mjs";
 import { tabDate as szigetDate } from "./sziget-days-schedule.mjs";
 import { headerDate as defqonDate } from "./defqon-schedule.mjs";
 import { subtitleDate as defqonLogosDate } from "./defqon-logos-schedule.mjs";
+import { boxDate as defqon2016Date } from "./defqon-2016-schedule.mjs";
 import { cardDate as lollaCardDate } from "./lolla-lineup.mjs";
 import { printedDate as insomniacDate } from "./insomniac-music-schedule.mjs";
 import { titleDate as tmlTitleDate } from "./tml-drupal-schedule.mjs";
@@ -16,7 +17,7 @@ import { printedDate as tmlCmsDate } from "./tml-cms-schedule.mjs";
 import { readRun as hardRun } from "./hard-wp-schedule.mjs";
 import { datesFromPost as shambhalaRun } from "./shambhala-webflow-schedule.mjs";
 import { embedPageOk, EMBED_PAGES } from "./dostuff-embed-schedule.mjs";
-import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, sourceProblems } from "./unofficial.mjs";
+import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, SCHEDULE_ONLY_KINDS, sourceProblems } from "./unofficial.mjs";
 import { METHOD as LIVE_METHOD, ROLLOVER_HOUR as LIVE_ROLLOVER } from "./live-dataset.mjs";
 import { citeToken, datedLabel, dayMinutes, graphicPrints, receiptGaps, sameGraphic, undatedOwnPost, weekdayOf } from "./lib.mjs";
 
@@ -301,7 +302,7 @@ export function validateEdition(e, { expected, review, dropped = [] } = {}) {
     const src = e.provenance.source, c = e.provenance.captures || [];
     const timed = e.provenance.extractionMethod === SCHEDULE_METHOD;
     if (timed && !SCHEDULE_KINDS.includes(src?.kind)) p.push(`${e.id}: a ${src?.kind} source is not trusted for set times`);
-    if (!timed && src?.kind === "festival_site") p.push(`${e.id}: a festival_site source is set times only`);
+    if (!timed && SCHEDULE_ONLY_KINDS.includes(src?.kind)) p.push(`${e.id}: a ${src?.kind} source is set times only`);
     if (c[0]?.page !== (timed ? "schedule" : "lineup")) p.push(`${e.id}: its capture is not named ${timed ? "schedule" : "lineup"}`);
     p.push(...sourceProblems(src, `${e.id} source`));
     if (e.provenance.unofficial !== true) p.push(`${e.id}: an unofficial source not marked unofficial`);
@@ -712,6 +713,12 @@ function officialSources(e, meta, p) {
         // the edition's festival.
         if (defqonLogosDate(c.printed, e.year) !== date || c.named !== `Timetable | Defqon.1 Festival ${e.year}`)
           p.push(`${tag}: the page's subtitle "${c.printed}" (titled "${c.named}") does not print ${date}`);
+      } else if (c.format === "defqon-2016") {
+        // Defqon.1's 2016 timetable heads each area's day with its weekday
+        // and date, no year ("Saturday 25 June"); the page's own title names
+        // the edition's timetable.
+        if (defqon2016Date(c.printed, e.year) !== date || c.named !== `Timetable | Defqon.1 ${e.year}`)
+          p.push(`${tag}: the page's day "${c.printed}" (titled "${c.named}") does not print ${date}`);
       } else if (c.format === "sonar-calendar") {
         // Sónar's timetable heads each of a day's sessions with the weekday
         // and the day of the month ("Friday 19 | Sónar by Day"), no year; the

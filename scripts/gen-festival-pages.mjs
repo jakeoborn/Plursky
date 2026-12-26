@@ -806,7 +806,9 @@ function lookBackSection(entry, editions) {
 const nameNoYear = cfg => String(cfg.name).replace(/\s+\d{4}$/, '');
 const yearsN = n => `${n} year${n === 1 ? '' : 's'}`;
 function pastSection(entry, editions, story, { isPast, next }) {
-  if (!editions.length) return '';
+  // A first edition the library already holds (Tomorrowland Thailand 2026)
+  // has no earlier years, but its own tile still links its data.
+  if (!editions.length && !story.own) return '';
   const cfg = entry.config;
   const datesOnly = editions.some(e => e.datesOnly);
   const yr = y => `<span class="yr" aria-hidden="true">${y}</span>`;
@@ -824,11 +826,11 @@ function pastSection(entry, editions, story, { isPast, next }) {
     ...story.gaps.filter(g => !editions.some(e => e.year === g.year)).map(g => ({ year: g.year,
       html: `      <li class="gap">${yr(g.year)}<span class="stamp">${esc(g.label)}</span> <span class="what">${esc(nameNoYear(cfg))} ${g.year}</span>${g.evidence ? ` <a class="src" href="${esc(g.evidence)}" rel="noopener">Source</a>` : ''}</li>` })),
   ].sort((a, b) => b.year - a.year);
-  const first = Math.min(...tiles.map(t => t.year));
+  const first = tiles.length ? Math.min(...tiles.map(t => t.year)) : story.own.year;
   return `
   <section aria-labelledby="past-h">
     <h2 id="past-h">${esc(nameNoYear(cfg))} through the years</h2>
-    <p class="note">${yearsN(editions.length)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
+    <p class="note">${yearsN(editions.length || 1)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
     <ul class="ribbon">
 ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
     </ul>

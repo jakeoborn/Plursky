@@ -990,7 +990,8 @@ var _HIST_UNOFFICIAL = {
   wikipedia: () => "Wikipedia",
   social: n => `a post on ${n}`,
   poster: n => `a lineup poster found on ${n}`,
-  festival_site: n => `the festival's own timetable on ${n}`
+  festival_site: n => `the festival's own timetable on ${n}`,
+  schedule_graphic: n => `the festival's printed set times, as posted on ${n}`
 };
 function _HistProvenance({
   edition,
@@ -1064,7 +1065,7 @@ function _HistProvenance({
         margin: 0,
         color: "var(--text-2)"
       }
-    }, _s.kind === "festival_site" ? `From ${from}, read after the festival rather than archived at the time.` : `Set times from ${from}.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
+    }, _s.kind === "festival_site" ? `From ${from}, read after the festival rather than archived at the time.` : _s.kind === "schedule_graphic" ? `Set times from ${from}, read twice and checked against each other.${_s.heldOut ? ` ${_s.heldOut}` : ""}` : `Set times from ${from}.`, " Artist names, stages and times appear as the source printed them, and non-music activities are left out.") : React.createElement("p", {
       "data-unofficial-source": true,
       style: {
         margin: 0,

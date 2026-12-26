@@ -4173,6 +4173,45 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:diamond-arena",
+     "names": [
+      {
+       "printed": "Diamond Arena",
+       "editions": [
+        "decadence-arizona-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:sapphire-hall",
+     "names": [
+      {
+       "printed": "Sapphire Hall",
+       "editions": [
+        "decadence-arizona-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-arizona:emerald-carnival",
+     "names": [
+      {
+       "printed": "Emerald Carnival",
+       "editions": [
+        "decadence-arizona-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -4250,6 +4289,32 @@
        "printed": "Evolutionary Arena",
        "editions": [
         "decadence-colorado-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-colorado:time-vault-stage",
+     "names": [
+      {
+       "printed": "Time Vault Stage",
+       "editions": [
+        "decadence-colorado-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "decadence-colorado:the-grid-stage",
+     "names": [
+      {
+       "printed": "The Grid Stage",
+       "editions": [
+        "decadence-colorado-2017"
        ]
       }
      ],
@@ -5281,6 +5346,19 @@
        "printed": "U.V.",
        "editions": [
         "defqon1-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "defqon1:ultraviolet",
+     "names": [
+      {
+       "printed": "Ultraviolet",
+       "editions": [
+        "defqon1-2016"
        ]
       }
      ],
@@ -11850,6 +11928,19 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "lollapalooza-argentina:perry-s-2",
+     "names": [
+      {
+       "printed": "Perry’s",
+       "editions": [
+        "lollapalooza-argentina-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -12174,6 +12265,45 @@
        "printed": "Perry’s",
        "editions": [
         "lollapalooza-brasil-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:palco-skol",
+     "names": [
+      {
+       "printed": "Palco Skol",
+       "editions": [
+        "lollapalooza-brasil-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:palco-onix",
+     "names": [
+      {
+       "printed": "Palco Onix",
+       "editions": [
+        "lollapalooza-brasil-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-brasil:palco-axe",
+     "names": [
+      {
+       "printed": "Palco AXE",
+       "editions": [
+        "lollapalooza-brasil-2017"
        ]
       }
      ],
@@ -12647,6 +12777,109 @@
        "printed": "d-Box",
        "editions": [
         "lollapalooza-chile-2015"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:vtr-stage",
+     "names": [
+      {
+       "printed": "VTR STAGE",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      },
+      {
+       "printed": "VTR Stage",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:itau-stage",
+     "names": [
+      {
+       "printed": "ITAÚ STAGE",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:acer-windows-10-stage",
+     "names": [
+      {
+       "printed": "ACER WINDOWS 10 STAGE",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:perry-s-stage-by-vtr",
+     "names": [
+      {
+       "printed": "PERRY’S STAGE BY VTR",
+       "editions": [
+        "lollapalooza-chile-2017"
+       ]
+      },
+      {
+       "printed": "Perry’s Stage by VTR",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:acer-stage",
+     "names": [
+      {
+       "printed": "ACER Stage",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:aldea-verde-stage-by-engie",
+     "names": [
+      {
+       "printed": "ALDEA VERDE Stage by ENGIE",
+       "editions": [
+        "lollapalooza-chile-2019"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "lollapalooza-chile:heineken-lounge-stage",
+     "names": [
+      {
+       "printed": "HEINEKEN Lounge Stage",
+       "editions": [
+        "lollapalooza-chile-2019"
        ]
       }
      ],
@@ -14043,6 +14276,45 @@
        "printed": "Upside-Down Room",
        "editions": [
         "nocturnal-wonderland-2010"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:upside-down-house",
+     "names": [
+      {
+       "printed": "Upside Down House",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:smirnoff-house",
+     "names": [
+      {
+       "printed": "Smirnoff House",
+       "editions": [
+        "nocturnal-wonderland-2016"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "nocturnal-wonderland:no-set-time-found",
+     "names": [
+      {
+       "printed": "No set time found",
+       "editions": [
+        "nocturnal-wonderland-2016"
        ]
       }
      ],

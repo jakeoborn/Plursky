@@ -277,6 +277,16 @@ export const EDITIONS = {
     timezone: "Europe/Amsterdam", rolloverHour: 6, method: "official_sources",
     dates: [["2015-06-19", "Friday"], ["2015-06-20", "Saturday"], ["2015-06-21", "Sunday"]],
     coverage: { asOf: "2026-11-19", missing: [{ stage: "Closing", days: [3], when: "Sunday 20:00 till 23:00 at the Red; the page lists its acts without their own times" }] } },
+  // Defqon.1 2016: the festival's own timetable (defqon1.nl/en/timetable/,
+  // format "defqon-2016", defqon-2016-schedule.mjs), one page for the whole
+  // weekend, one area per article with a box per day, captured eight weeks
+  // after it. Friday is The Gathering, whose boxes name the area they play
+  // in (Blue, Black); Saturday night's night-party (Blue, White, after
+  // midnight) is Saturday's. The Power Hour, the Endshow and the Closing
+  // Ceremony print a range but no act, so they are not sets.
+  "defqon1-2016": { festivalId: "defqon1", name: "Defqon.1 2016", year: 2016,
+    timezone: "Europe/Amsterdam", rolloverHour: 6, method: "official_sources",
+    dates: [["2016-06-24", "Friday"], ["2016-06-25", "Saturday"], ["2016-06-26", "Sunday"]] },
   // Governors Ball 2017-2019: the official governorsballmusicfestival.com
   // schedule grid, the same C3 page as ACL's and Lolla's (format "acl-grid"),
   // one archived page per year, each captured after the festival.
@@ -773,8 +783,11 @@ export const EDITIONS = {
   "lollapalooza-brasil-2015": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2015", year: 2015,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-03-28", "Saturday"], ["2015-03-29", "Sunday"]] },
+  // Lollapalooza Brasil 2017: its /lineup-horarios/ page is the C3 schedule
+  // grid (format "acl-grid"), captured the week before the festival; each
+  // start is read off the page's own hour axis.
   "lollapalooza-brasil-2017": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2017", year: 2017,
-    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
+    timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_sources",
     dates: [["2017-03-25", "Saturday"], ["2017-03-26", "Sunday"]] },
   "lollapalooza-brasil-2018": { festivalId: "lollapalooza-brasil", name: "Lollapalooza Brasil 2018", year: 2018,
     timezone: "America/Sao_Paulo", rolloverHour: 6, method: "official_lineup_html",
@@ -798,6 +811,27 @@ export const EDITIONS = {
   "lollapalooza-argentina-2016": { festivalId: "lollapalooza-argentina", name: "Lollapalooza Argentina 2016", year: 2016,
     timezone: "America/Argentina/Buenos_Aires", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },
+  // Lollapalooza Chile 2017 and 2019 and Argentina 2019: the festivals' own
+  // schedule grids (lollapaloozacl.com/horario/, /horarios/,
+  // lollapaloozaar.com/horarios/), the same C3 page as ACL's and Lolla's
+  // (format "acl-grid"), each start read off the page's own hour axis
+  // (Argentina's runs past midnight). Chile 2017 is the capture taken the
+  // day before the festival; its Sunday prints one block as "12:00-12:00"
+  // (Rootz HiFi & Macky Banton), which the axis cannot place, so Sunday's
+  // lineup ships as printed, without times. Argentina 2019 is the capture
+  // taken during the festival, after its second day.
+  "lollapalooza-chile-2017": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2017", year: 2017,
+    timezone: "America/Santiago", rolloverHour: 6, method: "official_sources",
+    dates: [["2017-04-01", "Saturday"], ["2017-04-02", "Sunday"]],
+    untimedDays: [2],
+    notes: [{ asOf: "2026-12-25", days: [2], text: "The official schedule prints one Sunday set as \"12:00-12:00\" (Rootz HiFi & Macky Banton), so Sunday's set times cannot be confirmed from the page. The lineup is as that page printed it.",
+      source: "https://web.archive.org/web/20170331131922/https://www.lollapaloozacl.com/horario/" }] },
+  "lollapalooza-chile-2019": { festivalId: "lollapalooza-chile", name: "Lollapalooza Chile 2019", year: 2019,
+    timezone: "America/Santiago", rolloverHour: 6, method: "official_sources",
+    dates: [["2019-03-29", "Friday"], ["2019-03-30", "Saturday"], ["2019-03-31", "Sunday"]] },
+  "lollapalooza-argentina-2019": { festivalId: "lollapalooza-argentina", name: "Lollapalooza Argentina 2019", year: 2019,
+    timezone: "America/Argentina/Buenos_Aires", rolloverHour: 6, method: "official_sources",
+    dates: [["2019-03-29", "Friday"], ["2019-03-30", "Saturday"], ["2019-03-31", "Sunday"]] },
   // Ultra Europe 2013 (Poljud Stadium, Split): the festival's own /artists/
   // page (ultra-europe-artists.mjs, extract-ultra-europe.mjs) lists each act
   // with its numbered day and stage. The page's countdown opens on the first
@@ -993,9 +1027,6 @@ export const EDITIONS = {
   "nocturnal-wonderland-2015": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2015", year: 2015,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
     dates: [["2015-09-04", "Friday"], ["2015-09-05", "Saturday"], ["2015-09-06", "Sunday"]] },
-  "nocturnal-wonderland-2016": { festivalId: "nocturnal-wonderland", name: "Nocturnal Wonderland 2016", year: 2016,
-    timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_lineup_html",
-    dates: [["2016-09-02", "Friday"], ["2016-09-03", "Saturday"], ["2016-09-04", "Sunday"]] },
   "beyond-wonderland-socal-2016": { festivalId: "beyond-wonderland-socal", name: "Beyond Wonderland SoCal 2016", year: 2016,
     timezone: "America/Los_Angeles", rolloverHour: 6, method: "official_sources",
     dates: [["2016-03-18", "Friday"], ["2016-03-19", "Saturday"]] },
@@ -1082,6 +1113,9 @@ export const EDITIONS = {
   "dreamstate-socal-2026": { festivalId: "dreamstate-socal", name: "Dreamstate SoCal 2026", year: 2026,
     timezone: "America/Los_Angeles", rolloverHour: 8, method: "live_dataset", dataset: "dreamstate-socal-2026",
     dates: [["2026-11-20", "Friday"], ["2026-11-21", "Saturday"]] },
+  "tomorrowland-thailand-2026": { festivalId: "tomorrowland-thailand", name: "Tomorrowland Thailand 2026", year: 2026,
+    timezone: "Asia/Bangkok", rolloverHour: 8, method: "live_dataset", dataset: "tomorrowland-thailand-2026",
+    dates: [["2026-12-11", "Friday"], ["2026-12-12", "Saturday"], ["2026-12-13", "Sunday"]] },
 };
 
 // Rows the official schedule prints that are NOT part of the library (founder
