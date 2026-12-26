@@ -54,6 +54,8 @@ jobs:
         run: |
           mkdir _site
           git archive HEAD | tar -x -C _site
+          # Edge function sources are for Supabase, not for the site.
+          rm -rf _site/supabase
 
       - name: Stamp the app version
         run: |
