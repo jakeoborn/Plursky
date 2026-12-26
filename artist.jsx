@@ -45,6 +45,14 @@ const _SL_TTL = 24 * 3600000; // cache 24 h
 function _slUpstreamNoResult(body) {
   return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
 }
+// setlist.fm's own result body, as the proxy passes it through (read live
+// 2026-12-19): {"type":"setlists","itemsPerPage":20,"page":1,"total":…,
+// "setlist":[…]}. An artist with none is the 404 above, never a 200, so a 200
+// without this shape (a captive-portal page, a proxy error object, {}) is not
+// a result: it must not cache as "no setlists" for 24 h.
+function _slUpstreamSetlists(body) {
+  return !!body && typeof body === "object" && body.type === "setlists" && Array.isArray(body.setlist);
+}
 // v2 cache key — invalidates the empty `[]` arrays stale clients wrote
 // while the direct fetch was CORS-failing.
 async function fetchSetlists(artistName) {
@@ -89,11 +97,15 @@ async function fetchSetlists(artistName) {
       }
     }
     if (!res.ok) { const e = new Error("api"); e._retry = true; throw e; }
-    const json = await res.json();
+    // A 200 counts only with setlist.fm's shape; a non-JSON or foreign body is
+    // a retryable error with no cache write.
+    let json = null;
+    try { json = await res.json(); } catch {}
+    if (!_slUpstreamSetlists(json)) throw Object.assign(new Error("shape"), { _retry: true });
     // Prefer setlists with songs (they're more useful), but accept gig-only
     // entries too. Sort with-songs first so the section leads with the
     // richest data, then top up with venue-only entries to fill the slot.
-    const all = json.setlist || [];
+    const all = json.setlist;
     const withSongs = all.filter(s => (s.sets?.set || []).some(set => (set.song || []).length > 0));
     const venueOnly = all.filter(s => !(s.sets?.set || []).some(set => (set.song || []).length > 0));
     const lists = [...withSongs.slice(0, 3), ...venueOnly.slice(0, Math.max(0, 5 - withSongs.length))].slice(0, 5);
