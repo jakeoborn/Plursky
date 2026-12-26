@@ -400,18 +400,41 @@ function _artistImageShowable(rec, now = Date.now()) {
   return false;
 }
 
+// The person to look up for a billing's photo: the act's name without the note
+// printed after it. "Wooli (Sunset Set)" is Wooli, "Boys Noize Live" is Boys
+// Noize, "Paul van Dyk presents ..." is Paul van Dyk. Kept whole: a country or
+// other tag that tells namesakes apart ("Marian (BR)"), a label's "Presents:"
+// slot, a b2b or an "x" pairing, and an act simply called "Live".
+function photoLookupName(name) {
+  const raw = String(name || "").trim();
+  const K = window.PlurskyArtistKey;
+  let s = K ? K.splitSetTag(raw).name : raw;
+  s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "")
+    .replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "")
+    .replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
+  return s || raw;
+}
+
 // Reviewed self-hosted artwork wins over temporary platform images. It is
 // keyed by artist key (data/artist-key.js), so "Lorde", "LORDE" and a set-tag
 // billing all find the one reviewed photo. The build
 // validates source, license, attribution and asset hash; localStorage cannot
 // promote an arbitrary URL to permanent artwork.
 function getPermanentArtistImage(name) {
-  const rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
+  const K = window.PlurskyArtistKey, all = window.PLURSKY_ARTIST_PHOTOS;
+  // A "(... Classics)" billing keeps its own key: the reviewed photo is for the act's
+  // main billing (test-artist-photo-ledger), so that set asks Spotify instead.
+  const plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  const rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.sourceUrl) return null;
   // An official publication has no licence (the page is not a grant); every other source does.
   if (rec.source === "official" ? !rec.publisher : (!rec.license || !rec.licenseUrl)) return null;
+  // Whole-catalog photos are not bundled into the native app: there they load
+  // from plursky.com (same rule as festivalGallerySrc, home.jsx).
+  if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol)))
+    return { ...rec, url: "https://plursky.com/" + rec.url.slice(2) };
   return rec;
 }
 
@@ -674,15 +697,17 @@ function _spotifyExactArtist(items, name) {
 }
 // The proxy's answer for one name: { url, spotifyId } or null. Stores the URL
 // (24 h) so every face of this act picks it up.
-function _fetchProxyPhoto(name) {
-  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
+function _fetchProxyPhoto(billed) {
+  const name = photoLookupName(billed);
+  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) { _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60); return null; }
     if (r.status === 404 || r.status === 503) { _photoProxyOff = true; return null; }
     return r.ok ? r.json() : null;
   }).then(d => {
     if (!d || !d.url) return null;
-    putArtistImage(name, d.url, "spotify", { spotifyId: d.spotifyId });
+    // Filed under the printed billing, which is what every face reads.
+    putArtistImage(billed, d.url, "spotify", { spotifyId: d.spotifyId });
     return { url: d.url, spotifyId: d.spotifyId || null };
   }).catch(() => null);
 }
@@ -697,11 +722,12 @@ function _drainPhotoQueue() {
     _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
     return;
   }
+  const look = photoLookupName(name);
   fetch(
-    `https://api.spotify.com/v1/search?q=${encodeURIComponent(name)}&type=artist&limit=10`,
+    `https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`,
     { headers: { Authorization: "Bearer " + localStorage.getItem("spotify_token") } }
   ).then(r => r.ok ? r.json() : null).then(d => {
-    const match = _spotifyExactArtist(d?.artists?.items, name);
+    const match = _spotifyExactArtist(d?.artists?.items, look);
     const img = match?.images?.[0]?.url || null;
     if (img) putArtistImage(name, img, "spotify", { spotifyId: match.id });
     resolve(img);
@@ -4121,7 +4147,7 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
