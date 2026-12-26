@@ -1,64 +1,8 @@
 // Las Vegas 2026 — real lineup by stage (public lineup info, Plursky is an independent companion app)
 
 // ─────────────────────────────────────────────────────────────
-// FESTIVAL_CONFIG — Type Definitions
-// ─────────────────────────────────────────────────────────────
-/** @typedef {{ y: number, m: number, d: number, name: string, short: string, midnightUtc: number }} DayDate */
-/** @typedef {{ rise: string, set: string }} SunTime */
-/** @typedef {{ lat: number, lng: number, onSiteRadiusMi: number }} FestivalGps */
-/** @typedef {{ lat: number, lng: number, label: string, note: string }} RideshareGps */
-/** @typedef {{ north: number, south: number, west: number, east: number }} GeoBounds */
-/** @typedef {{ lat: number, lng: number }} GeoPoint */
-/** @typedef {{ name: string, address: string, trackLengthMi: number, trackShape: string, bankingTurnsDeg: number, bankingStraightsDeg: number, ovalBounds: GeoBounds, ovalCenter: GeoPoint, festivalBounds: GeoBounds }} Venue */
-/**
- * `src` is the anchor's PROVENANCE and it is required — see the provenance
- * gate in scripts/verify.mjs for why. Values, strongest first:
- *   "osm"     — real-world geometry (OpenStreetMap). Independent evidence.
- *   "crowd"   — measured from user GPS pings (see crowdAnchors). Evidence.
- *   "poster"  — read off official festival map art. Constrains the affine,
- *               but art is not a survey, so it is not treated as evidence.
- *   "prov"    — provisional placeholder. Not evidence.
- *   "derived" — back-computed from the affine or the x/y grid. NOT EVIDENCE,
- *               and never permitted in the calibration basis: an anchor
- *               computed from the affine cannot disagree with it, so checking
- *               it proves nothing. This is not hypothetical — Tito's carried
- *               an anchor that was exactly mapToGps(80,31), and the gate
- *               reported "worst 0.06" over a 132 m error for months.
- * @typedef {{ stageId: string, lat: number, lng: number,
- *             src: "osm"|"crowd"|"poster"|"prov"|"derived" }} GpsAnchor
- */
-/**
- * @typedef {Object} FestivalConfig
- * @property {string} id - Unique festival identifier (e.g. "edc-lv-2026")
- * @property {string} name - Full display name
- * @property {string} shortName - Compact name for tight spaces
- * @property {string} brand - Festival brand (EDC, ACL, etc.)
- * @property {string} tagline - One-liner descriptor
- * @property {string} location - Full venue + region
- * @property {string} locationShort - Venue name only
- * @property {string} dates - Human-readable date range
- * @property {number} year - Festival year
- * @property {number} startMs - UTC ms timestamp for gates open
- * @property {number} endMs - UTC ms timestamp for festival close
- * @property {number} [lineupAnnouncedMs] - UTC ms for the day this festival's
- *   lineup dropped. Optional, and only ever a SOURCED date — the home
- *   Festival Clock fills its sky from here to gates, and falls back to a
- *   generic window when it is absent rather than assuming one.
- * @property {string} tz - IANA timezone identifier
- * @property {string} tzAbbr - Timezone abbreviation (PDT, CDT, etc.)
- * @property {number} utcOffsetHours - UTC offset in hours
- * @property {Object<number, DayDate>} dayDates - Day number → date metadata
- * @property {Object<number, SunTime>} sunTimes - Day number → sunrise/sunset
- * @property {string} lastShuttleHHMM - Last shuttle clock time (HH:MM)
- * @property {FestivalGps} gps - Festival centroid + radius
- * @property {RideshareGps} rideshareGps - Rideshare pickup zone
- * @property {Venue} venue - Venue physical details
- * @property {GpsAnchor[]} gpsAnchors - Stage GPS calibration points
- * @property {string} weatherEndpoint - Weather API URL
- * @property {string} mainStageId - Default/main stage identifier
- * @property {string} mapImage - Map asset filename
- * @property {string} mapStyle - Map rendering style
- */
+// The shape of this file's data (FestivalConfig, FestivalArtist, FestivalStage)
+// is declared in types/plursky.d.ts and checked by `npm run typecheck`.
 
 // ─────────────────────────────────────────────────────────────
 // FESTIVAL_CONFIG
@@ -456,6 +400,7 @@ const FESTIVAL = FESTIVAL_CONFIG;
 // "preview" entries — visible in the festival switcher as "Coming
 // soon" so users see the platform's roadmap, but not selectable
 // until their data layer is filled in.
+/** @type {FestivalEntry[]} */
 const FESTIVALS_REGISTRY = [
   {
     config: FESTIVAL_CONFIG,
@@ -2325,6 +2270,7 @@ function setActiveFestivalAndReload(id, opts) {
 // site map (north-up orientation, 0-100 SVG grid). Validated May 2026.
 // Constrained to fit inside the tri-oval infield (inner radius ~31
 // around 50,50).
+/** @type {FestivalStage[]} */
 const STAGES = [
   { id: "kinetic", name: "Kinetic Field",   short: "KIN", color: "#e85d2e", x: 46.0, y: 9.2, size: 1.7,  desc: "Mainstage · headliners, sunrise sets",
     vibe: "Sunrise Cathedral",  vibeNote: "Park here for the sunrise set. Mainstage scale, screen on screen, and the only place worth standing still.",  peak: "03:00–05:30" },
@@ -2538,6 +2484,7 @@ function compareSetsByTime(a, b, stages) {
   return String(a.id) < String(b.id) ? -1 : String(a.id) > String(b.id) ? 1 : 0;
 }
 
+/** @type {FestivalArtist[]} */
 const ARTISTS = [
   // ─────────────────────────── KINETIC FIELD ───────────────────────────
   // FRI
@@ -4214,6 +4161,7 @@ function _daysFor(cfg) {
     return { n: +n, label: d.short, date: `${months[mm]} ${dd}` };
   });
 }
+/** @type {FestivalDay[]} */
 const DAYS = _daysFor(FESTIVAL_CONFIG);
 
 // NOW is a live-computed Proxy — every access reflects the real clock.
@@ -4279,7 +4227,8 @@ function _computeNow() {
   _nowCacheAt = utcNow;
   return _nowCache;
 }
-const NOW = new Proxy({}, { get(_, prop) { return _computeNow()[prop]; } });
+/** @type {FestivalNow} */
+const NOW = new Proxy(/** @type {any} */ ({}), { get(_, prop) { return _computeNow()[prop]; } });
 
 // Is this set on stage RIGHT NOW? Answers from liveNow, which compares real
 // dates. The LIVE pills used to compare `a.day === NOW.day` plus the time of
@@ -5744,6 +5693,7 @@ function isScheduleTBA(id) {
 // festival is ours. Don't re-attribute it.
 const WALK_TABLE_FESTIVAL_ID = "edc-lv-2026";
 
+/** @type {Record<string, FestivalDataSet>} */
 const _DATA_SETS = {
   "edc-lv-2026":          { stages: STAGES,     artists: ARTISTS,     amenities: AMENITIES,     config: FESTIVAL_CONFIG },
   "acl-2026":             { stages: ACL_STAGES, artists: ACL_ARTISTS, amenities: ACL_AMENITIES, removedFromLineup: ACL_REMOVED_FROM_LINEUP, config: _regConfig("acl-2026") },

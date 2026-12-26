@@ -1,0 +1,232 @@
+#!/usr/bin/env node
+// Bugs this app has shipped that only a running screen can show, and that no
+// other gate looks at. One browser, a few seconds a case.
+//
+//   node scripts/test-past-breakages.mjs
+//
+//   calendar   exported and reminded times are the festival's, whatever time
+//              zone the phone is on, second weekend and non-US zones included
+//   credit     a song credited to two acts on different nights recovers neither (#44)
+//   card time  a photo card prints when it was taken, not when it was imported
+//   filters    no "Live" filter before set times exist (#693), no "TBA 20" tab (#449)
+//   search     a weekday finds that weekday, on a festival that opens on a Wednesday
+//   covered    nothing floats over a paywall button (#101) or the last row of a tab
+//   return     coming back from an artist keeps the chosen day
+//   grid       the first hour is not under the stage names (#553)
+//   satellite  the map's style button changes the map
+import { chromium } from "playwright";
+import { spawn } from "node:child_process";
+import { createServer } from "node:net";
+import { existsSync } from "node:fs";
+import { join, dirname } from "node:path";
+import { fileURLToPath } from "node:url";
+import { serverReady } from "./lib/server-ready.mjs";
+import { wireVendor } from "./lib/vendor-cdn.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+let checks = 0, failed = 0;
+function check(ok, msg) { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } }
+const reservePort = () => new Promise((resolve, reject) => { const s = createServer(); s.once("error", reject); s.listen(0, "127.0.0.1", () => { const a = s.address(); s.close(e => e ? reject(e) : resolve(a.port)); }); });
+const PORT = await reservePort();
+const server = spawn("python3", ["-m", "http.server", String(PORT), "--bind", "127.0.0.1"], { cwd: ROOT, stdio: "ignore" });
+let browser;
+
+async function open(fid, { tab = "", storage = {}, timezoneId = "America/New_York", now } = {}) {
+  const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: 393, height: 844 }, timezoneId });
+  await wireVendor(ctx);   // React, ReactDOM, supabase-js from scripts/vendor/, never the live CDN
+  await ctx.addInitScript(([f, extra]) => {
+    for (const [k, v] of Object.entries({ onboarded: "v1", active_festival_id: f, active_festival_explicit: "1", cloud_nudge_seen: "1", ...extra })) localStorage.setItem(k, v);
+  }, [fid, storage]);
+  const page = await ctx.newPage();
+  if (now) await page.clock.setFixedTime(new Date(now));
+  page.errors = []; page.on("pageerror", e => page.errors.push(e.message));
+  await page.goto(`http://127.0.0.1:${PORT}/index.html?f=${fid}${tab ? `&tab=${tab}` : ""}`, { waitUntil: "domcontentloaded" });
+  await page.waitForFunction(f => window.FESTIVAL_CONFIG?.id === f && window.ARTISTS?.length && typeof window._pushNav === "function", fid, { timeout: 60000 });
+  return page;
+}
+const text = page => page.evaluate(() => document.body.innerText);
+
+const CASES = {
+  async calendar() {
+    // Tokyo and New York phones, a festival outside the US, and a second weekend.
+    for (const [fid, timezoneId] of [["edc-lv-2026", "Asia/Tokyo"], ["tomorrowland-thailand-2026", "America/New_York"], ["acl-2026", "Europe/London"]]) {
+      const page = await open(fid, { timezoneId });
+      const r = await page.evaluate(async () => {
+        const timed = ARTISTS.filter(a => a.start && a.end && a.day != null && setTimeStatus(a) === "confirmed");
+        const pick = [timed[0], timed.find(a => Number(a.start.slice(0, 2)) < 8), timed.find(a => a.weekend === "W2")].filter(Boolean);
+        const w = FESTIVAL_CONFIG.weekendStartMs;
+        const want = Object.fromEntries(pick.map(a => {
+          const [h, m] = a.start.split(":").map(Number);
+          return [a.id, FESTIVAL_CONFIG.dayDates[a.day].midnightUtc + ((h < 8 ? h + 24 : h) * 60 + m) * 60000 + (a.weekend === "W2" ? w.W2 - w.W1 : 0)];
+        }));
+        let file; navigator.canShare = () => true; navigator.share = async d => { file = d.files[0]; };
+        await exportLineupICS({ saved: pick.map(a => a.id) });
+        const ics = file ? await file.text() : "", got = {};
+        for (const ev of ics.split("BEGIN:VEVENT").slice(1)) {
+          const s = /DTSTART:(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)(\d\d)Z/.exec(ev);
+          got[pick.find(a => ev.includes(`UID:plursky-${a.id}-`))?.id] = s ? Date.UTC(s[1], s[2] - 1, s[3], s[4], s[5], s[6]) : ev.slice(0, 120);
+        }
+        return { want, got, ring: Object.fromEntries(pick.map(a => [a.id, _setStartRealMs(a)])), w2: pick.some(a => a.weekend === "W2") };
+      });
+      check(Object.keys(r.want).length > 0, `${fid}: no confirmed set to export`);
+      for (const id in r.want) {
+        check(r.got[id] === r.want[id], `${fid} on a ${timezoneId} phone: ${id} exports at ${r.got[id]}, not ${r.want[id]}`);
+        check(r.ring[id] === r.want[id], `${fid} on a ${timezoneId} phone: ${id} reminds for ${r.ring[id]}, not ${r.want[id]}`);
+      }
+      await page.context().close();
+    }
+  },
+
+  async credit() {
+    const page = await open("edc-lv-2026");
+    const r = await page.evaluate(() => {
+      const once = ARTISTS.filter(a => a.day != null && !/b2b|&|,|\+/i.test(a.name) && a.name.length > 7 && _slotsForShazamArtist(a.name).length === 1);
+      const a = once[0], b = once.find(x => x.day !== a.day), m = { night: 9, dateUnverified: true };
+      return { one: _songRecoveryFor(m, a, a.name)?.artistId === a.id, two: _songRecoveryFor(m, a, `${a.name}, ${b.name} & Someone Else`) };
+    });
+    check(r.one, "credit: a song by one act no longer recovers its night");
+    check(r.two === null, `credit: a song by two acts on different nights was given to ${r.two?.name}`);
+    const card = await page.evaluate(async () => {
+      const box = document.body.appendChild(document.createElement("div"));
+      const day = FESTIVAL_CONFIG.dayDates[1], a = ARTISTS.find(x => x.day === 1);
+      const taken = new Date(day.y, day.m, day.d, 21, 17), at = `${day.y}-${String(day.m + 1).padStart(2, "0")}-${String(day.d).padStart(2, "0")}T21:17:00`;
+      ReactDOM.createRoot(box).render(React.createElement(MomentCard, { moment: { id: "m1", night: 1, artistId: a.id, takenAt: at, createdAt: taken.getTime() + 40 * 86400e3 + 5 * 3600e3 }, idx: 0, total: 1, savedArtistIds: [], groupMoments: [] }));
+      await new Promise(r => setTimeout(r, 400));
+      return box.innerText;
+    });
+    check(/9:17/.test(card), `card time: a photo taken at 9:17 PM prints "${card.replace(/\s+/g, " ").slice(0, 90)}"`);
+    await page.context().close();
+  },
+
+  async filters() {
+    const page = await open("lost-lands-2026", { tab: "lineup" });
+    const chips = () => page.evaluate(() => [...document.querySelectorAll("button")].map(b => b.innerText.trim()));
+    await page.waitForFunction(() => [...document.querySelectorAll("button")].some(b => b.innerText.trim() === "Live"), null, { timeout: 15000 }).catch(() => {});
+    check((await chips()).includes("Live"), "filters: a festival with set times has no Live filter");
+    // The same festival with its times taken away, so no case waits on a real announcement.
+    await page.evaluate(() => { window.ARTISTS = ARTISTS.map(a => ({ ...a, start: null, end: null })); window._pushNav({ tab: "home" }); });
+    await page.waitForTimeout(300);
+    await page.evaluate(() => window._pushNav({ tab: "lineup" }));
+    await page.waitForTimeout(600);
+    check(!(await chips()).includes("Live"), "filters: a Live filter is offered with no set times");
+    check(await page.evaluate(() => _lineupUnsplit([{ label: "TBA" }]) && !_lineupUnsplit([{ label: "FRI" }, { label: "SAT" }])), "filters: an unsplit lineup is not recognised, so its tab reads \"TBA 20\"");
+    await page.context().close();
+  },
+
+  async search() {
+    const page = await open("lost-lands-2026");
+    const found = await page.evaluate(async () => {
+      const box = document.body.appendChild(document.createElement("div"));
+      ReactDOM.createRoot(box).render(React.createElement(SearchModal, { onClose() {}, onSelectArtist() {}, saved: [] }));
+      await new Promise(r => setTimeout(r, 300));
+      const input = box.querySelector("input"), set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
+      const chips = box.innerText;
+      set.call(input, "wed"); input.dispatchEvent(new Event("input", { bubbles: true }));
+      await new Promise(r => setTimeout(r, 300));
+      const wed = box.innerText, hit = ARTISTS.find(a => a.day === 1).name, miss = ARTISTS.find(a => a.day === 3).name;
+      set.call(input, "fri"); input.dispatchEvent(new Event("input", { bubbles: true }));
+      await new Promise(r => setTimeout(r, 300));
+      const fri = box.innerText;
+      box.remove();
+      return { chips, wed: wed.includes(hit), wedLabel: /\bWED\b/.test(wed) && !/\bFRI\b/.test(wed), fri: fri.includes(miss) && !fri.includes(hit) };
+    });
+    check(found.wed && found.wedLabel, "search: \"wed\" does not find Wednesday's acts at Lost Lands");
+    check(found.fri, "search: \"fri\" finds Wednesday's acts at Lost Lands");
+    check(/Wednesday/.test(found.chips) && !/Kinetic/.test(found.chips), "search: the suggestions are another festival's");
+    await page.context().close();
+  },
+
+  async covered() {
+    const page = await open("edc-lv-2026", { tab: "lineup" });
+    // What is really on top at a button's middle, not what z-index promises.
+    const over = sel => page.evaluate(async s => {
+      const bad = [];
+      for (const b of document.querySelectorAll(s)) {
+        b.scrollIntoView({ block: "center" }); await new Promise(r => requestAnimationFrame(r));
+        const q = b.getBoundingClientRect(); if (!q.width || !q.height) continue;
+        const top = document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2);
+        if (!top || !(b.contains(top) || top.contains(b))) bad.push(`${(b.getAttribute("aria-label") || b.innerText).trim().slice(0, 30)} is under ${top?.getAttribute("aria-label") || top?.className || top?.tagName}`);
+      }
+      return bad;
+    }, sel);
+    await page.evaluate(() => { const box = document.body.appendChild(document.createElement("div")); box.id = "t-pay"; window.__pay = ReactDOM.createRoot(box); window.__pay.render(React.createElement(PlusSheet, { feature: "Set reminders", onClose() {} })); });
+    await page.waitForSelector('[role="dialog"][aria-label^="Plursky+"]', { timeout: 10000 });
+    await page.waitForTimeout(500);
+    const pay = await over('[role="dialog"][aria-label^="Plursky+"] button');
+    check(!pay.length, `covered: paywall: ${pay.join("; ")}`);
+    await page.evaluate(() => window.__pay.unmount());
+    for (const tab of ["home", "lineup", "memories", "me"]) {
+      await page.evaluate(t => window._pushNav({ tab: t }), tab);
+      await page.waitForTimeout(700);
+      const last = await page.evaluate(async () => {
+        const sc = [...document.querySelectorAll("*")].filter(e => /auto|scroll/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 40 && e.clientWidth > 300).sort((a, b) => b.clientHeight - a.clientHeight)[0];
+        if (!sc) return [];
+        for (let i = 0; i < 12; i++) { sc.scrollTop = sc.scrollHeight; await new Promise(r => setTimeout(r, 60)); }
+        const buttons = [...sc.querySelectorAll("button, a[href]")].filter(b => b.getBoundingClientRect().height > 8 && getComputedStyle(b).position !== "fixed" && !b.closest("[inert]"));
+        return buttons.slice(-3).flatMap(b => {
+          const q = b.getBoundingClientRect(), top = document.elementFromPoint(q.left + q.width / 2, q.top + q.height / 2);
+          return top && (b.contains(top) || top.contains(b)) ? [] : [`"${(b.getAttribute("aria-label") || b.innerText).trim().slice(0, 30)}" is under ${top?.getAttribute("aria-label") || top?.innerText?.slice(0, 20) || "the edge"}`];
+        });
+      });
+      check(!last.length, `covered: the end of ${tab}: ${last.join("; ")}`);
+    }
+    check(!page.errors.length, `covered: ${page.errors[0]}`);
+    await page.context().close();
+  },
+
+  async return() {
+    const page = await open("lost-lands-2026", { tab: "lineup" });
+    const tab = () => page.evaluate(() => document.querySelector('[role="tab"][aria-selected="true"]')?.innerText.replace(/\s+/g, " ").trim());
+    await page.click('[role="tab"][aria-label^="SAT"]');
+    await page.waitForTimeout(300);
+    const before = await tab();
+    await page.evaluate(() => window._pushNav({ artist: ARTISTS.find(a => a.day === 4).id }));
+    await page.waitForTimeout(600);
+    await page.goBack();
+    await page.waitForTimeout(600);
+    check(/^SAT/.test(before || "") && (await tab()) === before, `return: back from an artist the day is "${await tab()}", not "${before}"`);
+    await page.context().close();
+  },
+
+  async grid() {
+    const page = await open("lost-lands-2026", { tab: "lineup", storage: { plursky_lineup_view: "grid" } });
+    await page.waitForSelector("[data-grid-scroll] [data-stage-head]", { timeout: 15000 });
+    await page.waitForTimeout(500);
+    const g = await page.evaluate(() => {
+      const box = document.querySelector("[data-grid-scroll]"), y = e => e.getBoundingClientRect();
+      const head = box.querySelector("[data-stage-head]"), at = { hour: y(box.querySelector("[data-grid-hour]")).top, head: y(head).bottom };
+      box.scrollTop = 300;
+      return new Promise(r => setTimeout(() => r({ ...at, stuck: Math.abs(y(head).bottom - at.head) < 3, scrolled: box.scrollTop > 200 }), 200));
+    });
+    check(g.hour >= g.head - 1, `grid: the first hour (${g.hour}) is under the stage names (${g.head})`);
+    check(g.scrolled && g.stuck, "grid: the stage names scroll away");
+    await page.context().close();
+  },
+
+  async satellite() {
+    const page = await open("edc-lv-2026", { storage: { plursky_real_map_style: "stylized" } });
+    // A stand-in map: what matters is that the button reaches it, before it has loaded.
+    const styles = await page.evaluate(async () => {
+      const seen = [], any = new Proxy(function () {}, { get: (t, k) => (k === Symbol.toPrimitive ? () => 0 : k === "then" ? undefined : any), apply: () => any, construct: () => any });
+      window.maplibregl = new Proxy({}, { get: (t, k) => (k === "then" ? undefined : k === "Map" ? function () { return new Proxy({}, { get: (m, f) => (f === "then" ? undefined : f === "setStyle" ? s => { seen.push(1); } : f === "loaded" || f === "isStyleLoaded" ? () => false : f === "on" || f === "once" ? () => {} : any) }); } : any) });
+      const box = document.body.appendChild(document.createElement("div")); box.style.cssText = "position:fixed;inset:0;z-index:9999";
+      ReactDOM.createRoot(box).render(React.createElement(RealMap, { avatar: { x: 50, y: 50 }, stages: STAGES }));
+      await new Promise(r => setTimeout(r, 900));
+      const buttons = [...box.querySelectorAll("[data-realmap-style-switch] button")];
+      for (const b of [...buttons, buttons[0]]) { b?.click(); await new Promise(r => setTimeout(r, 200)); }
+      return { buttons: buttons.length, seen: seen.length };
+    });
+    check(styles.buttons >= 2 && styles.seen >= 2, `satellite: ${styles.buttons} style buttons, ${styles.seen} style changes reached the map`);
+    await page.context().close();
+  },
+};
+
+try {
+  await serverReady(`http://127.0.0.1:${PORT}/index.html`);
+  const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
+  browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  const only = process.argv.slice(2);
+  await Promise.all(Object.entries(CASES).filter(([k]) => !only.length || only.includes(k)).map(([k, run]) => run().catch(e => check(false, `${k}: ${e.message.split("\n")[0]}`))));
+} finally { await browser?.close(); server.kill(); }
+if (failed) { console.error(`✗ past breakages: ${failed} of ${checks} checks failed`); process.exit(1); }
+console.log(`  ✓ past breakages: ${checks} checks`);

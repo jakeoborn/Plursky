@@ -72,6 +72,11 @@ jobs:
       - name: No stray JSX comments
         run: node scripts/test-no-stray-jsx-comments.mjs
 
+      # Types, lint, festival data and iPhone settings, in about ten seconds.
+      # Written from every bug this app has shipped: ops/regressions.json.
+      - name: Fast checks (npm run check)
+        run: node scripts/check.mjs
+
       # Syntax only — no typecheck. Pinned to the repo's devDependency so
       # CI and local agree on what "parses" means.
       - name: JSX parse gate (syntax only, no typecheck)

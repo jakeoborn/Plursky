@@ -1,0 +1,18 @@
+{
+  // Type-checks the app the way the browser loads it: plain scripts sharing one
+  // global scope. No output; scripts/compile.mjs builds. Run: npm run typecheck
+  "compilerOptions": {
+    "allowJs": true,
+    "checkJs": true,
+    "noEmit": true,
+    "jsx": "react",
+    "target": "ES2022",
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "moduleDetection": "legacy",
+    "types": [],
+    "skipLibCheck": true,
+    "strict": false,
+    "strictNullChecks": true
+  },
+  "include": ["*.jsx", "data/festivals/*.js", "data/artist-key.js", "types/*.d.ts"]
+}

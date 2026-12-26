@@ -152,7 +152,8 @@ Full ship flow + the pre-submit checklist live in **`RELEASE.md`**.
 
 ## 4. Definition of done
 
-A change is "done" when: source `.jsx` edited → verify gate passed (Babel +
+A change is "done" when: source `.jsx` edited → `npm run check` passed (types, lint,
+data; CLAUDE.md section 9) → verify gate passed (Babel +
 mount probe + screenshot) → committed to `main` → (for iOS) `build.mjs` + `cap sync ios` run.
 Reporting status = stating what was *measured on the artifact*, not what was
 intended.

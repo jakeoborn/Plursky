@@ -85,7 +85,7 @@ function SpotifyScreen({ state, setState }) {
   };
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {/* TopBar brings its own 20px side padding: a second 20 here set the
           title 20px in from everything under it. */}
       <div style={{ padding: "8px 0" }}>
@@ -485,7 +485,7 @@ function SpotifyScreen({ state, setState }) {
           </div>
         )}
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -732,6 +732,7 @@ function PackListCard() {
 // special badges come from a per-festival pack below — ACL was showing
 // EDC content (Quantum Valley, Sunrise Survivor, 30 Years Crew) because
 // the old list hardcoded EDC stage ids + lore.
+/* eslint-disable plursky/no-festival-literal -- one pack per festival, looked up by its id */
 const _FESTIVAL_BADGE_PACKS = {
   "edc-lv-2026": (ctx) => [
     { id: "sunrise",       icon: "☀", name: "Sunrise Survivor", desc: "Save a set running past 2 AM",
@@ -779,6 +780,7 @@ const _FESTIVAL_BADGE_PACKS = {
     { id: "forest-family",     icon: "✺", name: "Forest Family",      desc: "Part of Forest Family 2027",        earned: true },
   ],
 };
+/* eslint-enable plursky/no-festival-literal */
 
 // Single source of truth for badge defs + earned state. BadgesSection AND
 // the Me-grid earned count both call this — the old separate mirror in
@@ -1196,6 +1198,9 @@ function _videoDuration(blob) {
       v.onloadedmetadata = () => done(v.duration);
       v.onerror = () => done(null);
       v.src = url;
+      // iOS can stay silent on a clip it will not decode; no length badge
+      // beats an import that never finishes.
+      setTimeout(() => done(null), 8000);
     } catch { resolve(null); }
   });
 }
@@ -1916,7 +1921,7 @@ function _TapToPlayVideo({ moment, height = "min(300px, 40vh)", style }) {
           <_ThumbMedia moment={moment} thumb={thumb} showLength={false}/>
           <span aria-hidden="true" style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", pointerEvents: "none" }}>
             <span style={{
-              width: 52, height: 52, borderRadius: 52, background: "rgba(var(--shade-rgb),0.5)", color: "var(--ink)",
+              width: 52, height: 52, borderRadius: 52, background: "rgba(var(--shade-rgb),0.5)", color: "var(--media-ink)",
               display: "flex", alignItems: "center", justifyContent: "center", fontSize: 19, paddingLeft: 3,
             }}>▶</span>
           </span>
@@ -3161,7 +3166,7 @@ function MomentLightbox({ moments, index, onClose, onIndexChange, onArtistClick,
             </div>
             <div style={{ fontSize: 12, lineHeight: 1.4 }}>
               This clip's date was unverified, but its song is {recovery.name}'s and they played once —
-              night {recovery.night}{STAGES.find(s => s.id === recovery.stage)?.name ? ` at ${STAGES.find(s => s.id === recovery.stage).name}` : ""}. File it there?
+              night {recovery.night}{STAGES.find(s => s.id === recovery.stage)?.name ? ` at ${STAGES.find(s => s.id === recovery.stage)?.name}` : ""}. File it there?
             </div>
           </button>
         )}
@@ -3251,7 +3256,7 @@ function _LightboxVideo({ src }) {
           width: 66, height: 66, borderRadius: 66,
           background: "rgba(var(--shade-rgb),0.5)", display: "flex",
           alignItems: "center", justifyContent: "center",
-          color: "var(--ink)", fontSize: 26, paddingLeft: playing ? 0 : 4,
+          color: "var(--media-ink)", fontSize: 26, paddingLeft: playing ? 0 : 4,
           transition: "opacity .2s", opacity: 1,
         }}>{playing ? "❚❚" : "▶"}</div>
       )}
@@ -3259,7 +3264,7 @@ function _LightboxVideo({ src }) {
       <button onClick={(e) => { stop(e); setMuted(mm => { const nx = !mm; try { localStorage.setItem("plursky_lb_muted_v1", nx ? "1" : "0"); } catch {} return nx; }); }}
         aria-label={muted ? "Unmute" : "Mute"} style={{
           position: "absolute", top: 12, right: 12, width: 38, height: 38, borderRadius: 38,
-          background: "rgba(var(--shade-rgb),0.5)", border: "none", color: "var(--ink)", fontSize: 15, cursor: "pointer",
+          background: "rgba(var(--shade-rgb),0.5)", border: "none", color: "var(--media-ink)", fontSize: 15, cursor: "pointer",
           display: "flex", alignItems: "center", justifyContent: "center",
         }}>{muted ? "🔇" : "🔊"}</button>
       {/* Scrubber */}
@@ -4337,7 +4342,7 @@ function AddMomentForm({ night, savedNightArtists, onAdd, onCancel }) {
           <button onClick={clearPhoto} aria-label="Remove media" style={{
             position: "absolute", top: 8, right: 8,
             width: 28, height: 28, borderRadius: 999,
-            background: "rgba(var(--shade-rgb),0.55)", color: "var(--ink)",
+            background: "rgba(var(--shade-rgb),0.55)", color: "var(--media-ink)",
             border: "none", cursor: "pointer", fontSize: 14, fontWeight: 700,
             display: "flex", alignItems: "center", justifyContent: "center",
             backdropFilter: "blur(6px)",
@@ -4427,7 +4432,7 @@ function AddMomentForm({ night, savedNightArtists, onAdd, onCancel }) {
 // nothing leaks.
 // Delete exactly what the surface LISTED, and nothing else.
 //
-// Both purges used to walk the whole moment store while StorageManager, the
+// Both purges used to walk the whole moment store while MomentStorage, the
 // only screen that offers them, renders _activeMoments() — one festival.
 // Measured 2026-09-07 against a seeded library of 42 moments, 3 of them on
 // the active festival: the night row read "1 TOTAL" and CLEAR removed 14;
@@ -4830,7 +4835,7 @@ function ImportReview({ results, moments, onClose, onPatch, onMove }) {
   );
 }
 
-function StorageManager({ all, onChange }) {
+function MomentStorage({ all, onChange }) {
   const [usage, setUsage] = React.useState(null);
   const [busy, setBusy]   = React.useState(false);
   const [confirming, setConfirming] = React.useState(null); // night | 'all' | null
@@ -5192,7 +5197,7 @@ function MemoryReel({ moments, festival, nightLabel, night, onClose, onOpenArtis
 
           {pausedUI && (
             <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", pointerEvents: "none", zIndex: 5 }}>
-              <div style={{ width: 64, height: 64, borderRadius: 64, background: "rgba(var(--shade-rgb),0.45)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--ink)", fontSize: 24 }}>❚❚</div>
+              <div style={{ width: 64, height: 64, borderRadius: 64, background: "rgba(var(--shade-rgb),0.45)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--media-ink)", fontSize: 24 }}>❚❚</div>
             </div>
           )}
         </>
@@ -5294,7 +5299,7 @@ function _MemoryStoryBeat({ moment, isLast, onOpen }) {
                 }}>
                   <span style={{
                     width: 52, height: 52, borderRadius: 52,
-                    background: "rgba(var(--shade-rgb),0.5)", color: "var(--ink)",
+                    background: "rgba(var(--shade-rgb),0.5)", color: "var(--media-ink)",
                     display: "flex", alignItems: "center", justifyContent: "center",
                     fontSize: 19, paddingLeft: 3,
                   }}>▶</span>
@@ -5558,7 +5563,7 @@ function _GridTile({ moment, onClick, stackCount = 1 }) {
         <span className="mono" aria-label={`Burst of ${stackCount}`} style={{
           position: "absolute", top: 5, right: 5,
           display: "inline-flex", alignItems: "center", gap: 3,
-          background: "rgba(var(--shade-rgb),0.6)", color: "var(--ink)",
+          background: "rgba(var(--shade-rgb),0.6)", color: "var(--media-ink)",
           fontSize: 8, letterSpacing: 0.5, fontWeight: 700,
           padding: "2px 6px", borderRadius: 999, pointerEvents: "none",
         }}><span style={{ fontSize: 9 }}>⧉</span>{stackCount}</span>
@@ -5763,7 +5768,7 @@ function _PhotoPin({ cluster, onTap }) {
       {m.kind === "video" && (
         <span className="mono" style={{
           position: "absolute", bottom: 3, left: 3, display: "inline-flex", alignItems: "center",
-          background: "rgba(var(--shade-rgb),0.62)", color: "var(--ink)", fontSize: 7, fontWeight: 800,
+          background: "rgba(var(--shade-rgb),0.62)", color: "var(--media-ink)", fontSize: 7, fontWeight: 800,
           padding: "1px 4px", borderRadius: 999, pointerEvents: "none",
         }}>▶</span>
       )}
@@ -6906,7 +6911,6 @@ function MemoriesScreen({ state, setState }) {
     if (pickerState && pickerState.status === "nopicker") return false;
     const c = _pickerCapability();
     return !c.native || c.plugin;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pickerState]);
   const pickViaNative = async () => {
     const cap = window.Capacitor;
@@ -7489,7 +7493,7 @@ function MemoriesScreen({ state, setState }) {
   }, [everyMoment, autoOn]);
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {review && (
         <ImportReview
           results={review}
@@ -8155,9 +8159,9 @@ function MemoriesScreen({ state, setState }) {
 
         {/* Storage meter + per-night CLEAR + CLEAR-ALL is destructive admin —
             keep it off the browse surface, behind ⚙ MANAGE. */}
-        {manage && <StorageManager all={all} onChange={() => setAll(_readMoments())} />}
+        {manage && <MomentStorage all={all} onChange={() => setAll(_readMoments())} />}
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -8396,7 +8400,7 @@ function MeScreen({ state, setState }) {
     : null;
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {/* TopBar brings its own 20px side padding: a second 20 here set the
           title 20px in from everything under it. */}
       <div style={{ padding: "8px 0" }}>
@@ -8782,7 +8786,7 @@ function MeScreen({ state, setState }) {
           </div>
         </div>
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -11525,6 +11529,195 @@ function HeroCards({ state }) {
   );
 }
 
+// Its own component because it has hooks and only shows from three moments on:
+// inline, the third moment arriving changed RecapScreen's hook count and crashed it.
+function _RecapVideoCard({ recap, CFG }) {
+  const [vidTemplate, setVidTemplate] = React.useState("highlight");
+  const [vidPlusOpen, setVidPlusOpen] = React.useState(false);
+  const [vidFormat, setVidFormat] = React.useState("story");
+  const [vidState, setVidState] = React.useState("idle");
+  const [trackQuery, setTrackQuery] = React.useState("");
+  const [trackResults, setTrackResults] = React.useState([]);
+  const [selectedTrack, setSelectedTrack] = React.useState(null);
+  const [previewAudio, setPreviewAudio] = React.useState(null);
+  const [searching, setSearching] = React.useState(false);
+
+  const searchTracks = async (q) => {
+    if (!q || q.length < 2) { setTrackResults([]); return; }
+    setSearching(true);
+    try {
+      const token = localStorage.getItem("spotify_token");
+      if (token) {
+        const res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, { headers: { Authorization: `Bearer ${token}` } });
+        if (res.ok) {
+          const d = await res.json();
+          setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
+        }
+      } else {
+        // No iTunes fallback: its previews may only promote store
+        // content next to a store badge (see _previewPlayable).
+        setTrackResults([]);
+      }
+    } catch {}
+    setSearching(false);
+  };
+
+  const togglePreview = (url) => {
+    if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
+    if (previewAudio?.src === url) return;
+    const a = new Audio(url);
+    a.play().catch(() => {});
+    setPreviewAudio(a);
+  };
+
+  return (
+    <RecapCard kicker="RECAP VIDEO" paper="#1a120d" accent="#fff">
+      <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, color: "var(--ink)", letterSpacing: -0.3 }}>
+        Turn your memories into a{" "}
+        <span style={{ fontStyle: "italic", color: "var(--signal-ink)" }}>video</span>.
+      </div>
+      <div style={{ display: "flex", gap: 6, marginTop: 12 }}>
+        {["highlight", "diary", "ditl"].map(t => {
+          const locked = t !== "highlight" && !_isPlusSub();
+          return (
+            <button key={t} onClick={() => locked ? setVidPlusOpen(true) : setVidTemplate(t)} className="mono" style={{
+              padding: "5px 10px", borderRadius: 999, cursor: "pointer", border: "none",
+              background: vidTemplate === t ? "var(--signal)" : "rgba(var(--ink-rgb),0.1)",
+              color: vidTemplate === t ? "var(--ink)" : locked ? "rgba(var(--ink-rgb),0.25)" : "rgba(var(--ink-rgb),0.5)",
+              fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
+              opacity: locked ? 0.6 : 1,
+            }}>{t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE"}{locked ? "" : ""}</button>
+          );
+        })}
+      </div>
+      {vidPlusOpen && <PlusSheet feature={typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles"} onClose={() => setVidPlusOpen(false)} />}
+      <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 8, letterSpacing: 1 }}>
+        {vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
+      </div>
+
+      {/* Export format — story-first, modeled on Riveo/Lapse export
+          pickers (ratio chips above the export CTA). 9:16 lands in
+          IG Stories / TikTok; 4:5 is the classic feed cut. */}
+      <div style={{ display: "flex", gap: 6, marginTop: 12, alignItems: "center" }}>
+        {[["story", "📱 STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => (
+          <button key={f} onClick={() => setVidFormat(f)} className="mono" style={{
+            padding: "5px 10px", borderRadius: 999, cursor: "pointer",
+            border: vidFormat === f ? "1px solid var(--signal)" : "1px solid rgba(var(--ink-rgb),0.15)",
+            background: vidFormat === f ? "rgba(var(--signal-rgb),0.35)" : "transparent",
+            color: vidFormat === f ? "var(--ink)" : "rgba(var(--ink-rgb),0.5)",
+            fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
+          }}>{label}</button>
+        ))}
+        <span className="mono" style={{ fontSize: 8, color: "var(--text-3)", letterSpacing: 1 }}>
+          {vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED"}
+        </span>
+      </div>
+
+      {/* Track picker — Plus-only custom music */}
+      <div style={{ marginTop: 14 }}>
+        <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)", marginBottom: 6 }}>
+          🎵 {selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"}
+        </div>
+        {!_isPlusSub() && !selectedTrack ? (
+          // A button, not a note: a locked control must open the offer
+          // at the point of intent (#115), never dead-end.
+          <button data-plus-soundtrack onClick={() => setVidPlusOpen("custom soundtrack")} className="mono" style={{ display: "block", width: "100%", minHeight: 44, padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-2)", fontSize: 10, textAlign: "center", cursor: "pointer", fontFamily: "inherit" }}>
+            Pick your own soundtrack with Plursky+ ›
+          </button>
+        ) : selectedTrack ? (
+          <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 10px", borderRadius: 10, background: "rgba(var(--signal-rgb),0.2)" }}>
+            {selectedTrack.album?.images?.[0]?.url && (
+              <img src={selectedTrack.album.images[0].url} alt="" style={{ width: 32, height: 32, borderRadius: 6 }} />
+            )}
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <div style={{ fontSize: 13, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{selectedTrack.name}</div>
+              <div className="mono" style={{ fontSize: 9, color: "var(--text-3)" }}>{selectedTrack.artists?.[0]?.name}</div>
+            </div>
+            <button onClick={() => { setSelectedTrack(null); if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); } }} aria-label="Remove song" className="mono" style={{
+              background: "none", border: "none", color: "var(--text-3)", cursor: "pointer", fontSize: 14, padding: "4px",
+            }}>×</button>
+          </div>
+        ) : !localStorage.getItem("spotify_token") ? (
+          // Song search runs on Spotify, which is no longer offered
+          // as a connection; say so rather than show a dead box.
+          <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)" }}>SONG SEARCH IS OFF FOR NOW</div>
+        ) : (
+          <>
+            <input
+              type="text" value={trackQuery}
+              onChange={e => { setTrackQuery(e.target.value); searchTracks(e.target.value); }}
+              placeholder="Search for a song…"
+              style={{
+                width: "100%", padding: "8px 12px", borderRadius: 10,
+                background: "rgba(var(--ink-rgb),0.08)", border: "1px solid rgba(var(--ink-rgb),0.1)",
+                color: "var(--ink)", fontFamily: "Geist Mono, monospace", fontSize: 10,
+                outline: "none",
+              }}
+            />
+            {trackResults.length > 0 && (
+              <div style={{ marginTop: 6, display: "flex", flexDirection: "column", gap: 4 }}>
+                {trackResults.map((tr, i) => (
+                  <button key={i} onClick={() => { setSelectedTrack(tr); setTrackResults([]); setTrackQuery(""); togglePreview(tr.preview_url); }} style={{
+                    display: "flex", alignItems: "center", gap: 8, padding: "6px 8px", borderRadius: 8,
+                    background: "rgba(var(--ink-rgb),0.05)", border: "none", cursor: "pointer", textAlign: "left", width: "100%",
+                  }}>
+                    {tr.album?.images?.[0]?.url && <img src={tr.album.images[0].url} alt="" style={{ width: 28, height: 28, borderRadius: 4 }} />}
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div style={{ fontSize: 12, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{tr.name}</div>
+                      <div className="mono" style={{ fontSize: 8, color: "var(--text-3)" }}>{tr.artists?.[0]?.name}</div>
+                    </div>
+                    <div className="mono" style={{ fontSize: 8, color: "var(--signal-ink)" }}>▶</div>
+                  </button>
+                ))}
+              </div>
+            )}
+            {searching && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>Searching…</div>}
+          </>
+        )}
+      </div>
+
+      <button
+        disabled={vidState === "rendering"}
+        onClick={async () => {
+          if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
+          setVidState("rendering");
+          const all = [];
+          try {
+            const raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
+            for (const n of Object.keys(raw)) for (const m of (raw[n] || [])) all.push(m);
+          } catch {}
+          let audioUrl = selectedTrack?.preview_url || null;
+          // #8: prefer a song you ACTUALLY heard (Shazam-confirmed in
+          // your moments) as the recap soundtrack — your real festival
+          // audio over a generic top track.
+          if (!audioUrl) {
+            try {
+              const mine = (window._collectMomentSongs?.() || [])[0];
+              if (mine) { const r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim()); audioUrl = r?.url; }
+            } catch {}
+          }
+          if (!audioUrl && recap.topByPop?.name) {
+            try { const r = await fetchPreviewUrl(recap.topByPop.name); audioUrl = r?.url; } catch {}
+          }
+          await window._shareRecapVideo?.({
+            moments: all, audioUrl, template: vidTemplate, format: vidFormat, recap,
+            title: "My Weekend",
+            subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
+            accent: "#6D28D9",
+          });
+          setVidState("idle");
+        }}
+        className="mono"
+        style={{
+          width: "100%", marginTop: 14, padding: "13px",
+          background: vidState === "rendering" ? "rgba(var(--signal-rgb),0.4)" : "linear-gradient(135deg, var(--signal), var(--signal))",
+          color: "var(--ink)", border: "none", borderRadius: 12, cursor: vidState === "rendering" ? "wait" : "pointer",
+          fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
+        }}>{vidState === "rendering" ? "⏳ RENDERING…" : "🎬 CREATE RECAP VIDEO"}</button>
+    </RecapCard>
+  );
+}
+
 function RecapScreen({ state, setState }) {
   const recap = React.useMemo(() => _computeRecap(state), [state]);
   // v226 (#6): cross-festival annual aggregate — null-safe so a recap
@@ -11590,7 +11783,7 @@ function RecapScreen({ state, setState }) {
     const archive = (typeof _readArchive === "function") ? _readArchive() : {};
     const archived = Object.values(archive).filter(f => f.id !== CFG.id);
     return (
-      <Screen bg="var(--paper)">
+      <ScreenFrame bg="var(--paper)">
         <div style={{ padding: "8px 20px", display: "flex", alignItems: "center", gap: 10 }}>
           <button onClick={back} aria-label="Back" style={{
             background: "transparent", border: "none", padding: 0, cursor: "pointer",
@@ -11613,12 +11806,12 @@ function RecapScreen({ state, setState }) {
           <FestivalYearCard yearData={yearData} />
           {archived.length > 0 && <FestivalArchiveList archive={archived} />}
         </ScrollBody>
-      </Screen>
+      </ScreenFrame>
     );
   }
 
   return (
-    <Screen bg="var(--paper-2)">
+    <ScreenFrame bg="var(--paper-2)">
       <div style={{ padding: "8px 20px", display: "flex", alignItems: "center", gap: 10, background: "var(--paper)" }}>
         <button onClick={back} aria-label="Back" style={{
           background: "transparent", border: "none", padding: 0, cursor: "pointer",
@@ -11954,192 +12147,7 @@ function RecapScreen({ state, setState }) {
         )}
 
         {/* RECAP VIDEO */}
-        {recap.momentsCount >= 3 && (() => {
-          const [vidTemplate, setVidTemplate] = React.useState("highlight");
-          const [vidPlusOpen, setVidPlusOpen] = React.useState(false);
-          const [vidFormat, setVidFormat] = React.useState("story");
-          const [vidState, setVidState] = React.useState("idle");
-          const [trackQuery, setTrackQuery] = React.useState("");
-          const [trackResults, setTrackResults] = React.useState([]);
-          const [selectedTrack, setSelectedTrack] = React.useState(null);
-          const [previewAudio, setPreviewAudio] = React.useState(null);
-          const [searching, setSearching] = React.useState(false);
-
-          const searchTracks = async (q) => {
-            if (!q || q.length < 2) { setTrackResults([]); return; }
-            setSearching(true);
-            try {
-              const token = localStorage.getItem("spotify_token");
-              if (token) {
-                const res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, { headers: { Authorization: `Bearer ${token}` } });
-                if (res.ok) {
-                  const d = await res.json();
-                  setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
-                }
-              } else {
-                // No iTunes fallback: its previews may only promote store
-                // content next to a store badge (see _previewPlayable).
-                setTrackResults([]);
-              }
-            } catch {}
-            setSearching(false);
-          };
-
-          const togglePreview = (url) => {
-            if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
-            if (previewAudio?.src === url) return;
-            const a = new Audio(url);
-            a.play().catch(() => {});
-            setPreviewAudio(a);
-          };
-
-          return (
-            <RecapCard kicker="RECAP VIDEO" paper="#1a120d" accent="#fff">
-              <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, color: "var(--ink)", letterSpacing: -0.3 }}>
-                Turn your memories into a{" "}
-                <span style={{ fontStyle: "italic", color: "var(--signal-ink)" }}>video</span>.
-              </div>
-              <div style={{ display: "flex", gap: 6, marginTop: 12 }}>
-                {["highlight", "diary", "ditl"].map(t => {
-                  const locked = t !== "highlight" && !_isPlusSub();
-                  return (
-                    <button key={t} onClick={() => locked ? setVidPlusOpen(true) : setVidTemplate(t)} className="mono" style={{
-                      padding: "5px 10px", borderRadius: 999, cursor: "pointer", border: "none",
-                      background: vidTemplate === t ? "var(--signal)" : "rgba(var(--ink-rgb),0.1)",
-                      color: vidTemplate === t ? "var(--ink)" : locked ? "rgba(var(--ink-rgb),0.25)" : "rgba(var(--ink-rgb),0.5)",
-                      fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-                      opacity: locked ? 0.6 : 1,
-                    }}>{t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE"}{locked ? "" : ""}</button>
-                  );
-                })}
-              </div>
-              {vidPlusOpen && <PlusSheet feature={typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles"} onClose={() => setVidPlusOpen(false)} />}
-              <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 8, letterSpacing: 1 }}>
-                {vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
-              </div>
-
-              {/* Export format — story-first, modeled on Riveo/Lapse export
-                  pickers (ratio chips above the export CTA). 9:16 lands in
-                  IG Stories / TikTok; 4:5 is the classic feed cut. */}
-              <div style={{ display: "flex", gap: 6, marginTop: 12, alignItems: "center" }}>
-                {[["story", "📱 STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => (
-                  <button key={f} onClick={() => setVidFormat(f)} className="mono" style={{
-                    padding: "5px 10px", borderRadius: 999, cursor: "pointer",
-                    border: vidFormat === f ? "1px solid var(--signal)" : "1px solid rgba(var(--ink-rgb),0.15)",
-                    background: vidFormat === f ? "rgba(var(--signal-rgb),0.35)" : "transparent",
-                    color: vidFormat === f ? "var(--ink)" : "rgba(var(--ink-rgb),0.5)",
-                    fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-                  }}>{label}</button>
-                ))}
-                <span className="mono" style={{ fontSize: 8, color: "var(--text-3)", letterSpacing: 1 }}>
-                  {vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED"}
-                </span>
-              </div>
-
-              {/* Track picker — Plus-only custom music */}
-              <div style={{ marginTop: 14 }}>
-                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)", marginBottom: 6 }}>
-                  🎵 {selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"}
-                </div>
-                {!_isPlusSub() && !selectedTrack ? (
-                  // A button, not a note: a locked control must open the offer
-                  // at the point of intent (#115), never dead-end.
-                  <button data-plus-soundtrack onClick={() => setVidPlusOpen("custom soundtrack")} className="mono" style={{ display: "block", width: "100%", minHeight: 44, padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-2)", fontSize: 10, textAlign: "center", cursor: "pointer", fontFamily: "inherit" }}>
-                    Pick your own soundtrack with Plursky+ ›
-                  </button>
-                ) : selectedTrack ? (
-                  <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 10px", borderRadius: 10, background: "rgba(var(--signal-rgb),0.2)" }}>
-                    {selectedTrack.album?.images?.[0]?.url && (
-                      <img src={selectedTrack.album.images[0].url} alt="" style={{ width: 32, height: 32, borderRadius: 6 }} />
-                    )}
-                    <div style={{ flex: 1, minWidth: 0 }}>
-                      <div style={{ fontSize: 13, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{selectedTrack.name}</div>
-                      <div className="mono" style={{ fontSize: 9, color: "var(--text-3)" }}>{selectedTrack.artists?.[0]?.name}</div>
-                    </div>
-                    <button onClick={() => { setSelectedTrack(null); if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); } }} aria-label="Remove song" className="mono" style={{
-                      background: "none", border: "none", color: "var(--text-3)", cursor: "pointer", fontSize: 14, padding: "4px",
-                    }}>×</button>
-                  </div>
-                ) : !localStorage.getItem("spotify_token") ? (
-                  // Song search runs on Spotify, which is no longer offered
-                  // as a connection; say so rather than show a dead box.
-                  <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)" }}>SONG SEARCH IS OFF FOR NOW</div>
-                ) : (
-                  <>
-                    <input
-                      type="text" value={trackQuery}
-                      onChange={e => { setTrackQuery(e.target.value); searchTracks(e.target.value); }}
-                      placeholder="Search for a song…"
-                      style={{
-                        width: "100%", padding: "8px 12px", borderRadius: 10,
-                        background: "rgba(var(--ink-rgb),0.08)", border: "1px solid rgba(var(--ink-rgb),0.1)",
-                        color: "var(--ink)", fontFamily: "Geist Mono, monospace", fontSize: 10,
-                        outline: "none",
-                      }}
-                    />
-                    {trackResults.length > 0 && (
-                      <div style={{ marginTop: 6, display: "flex", flexDirection: "column", gap: 4 }}>
-                        {trackResults.map((tr, i) => (
-                          <button key={i} onClick={() => { setSelectedTrack(tr); setTrackResults([]); setTrackQuery(""); togglePreview(tr.preview_url); }} style={{
-                            display: "flex", alignItems: "center", gap: 8, padding: "6px 8px", borderRadius: 8,
-                            background: "rgba(var(--ink-rgb),0.05)", border: "none", cursor: "pointer", textAlign: "left", width: "100%",
-                          }}>
-                            {tr.album?.images?.[0]?.url && <img src={tr.album.images[0].url} alt="" style={{ width: 28, height: 28, borderRadius: 4 }} />}
-                            <div style={{ flex: 1, minWidth: 0 }}>
-                              <div style={{ fontSize: 12, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{tr.name}</div>
-                              <div className="mono" style={{ fontSize: 8, color: "var(--text-3)" }}>{tr.artists?.[0]?.name}</div>
-                            </div>
-                            <div className="mono" style={{ fontSize: 8, color: "var(--signal-ink)" }}>▶</div>
-                          </button>
-                        ))}
-                      </div>
-                    )}
-                    {searching && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>Searching…</div>}
-                  </>
-                )}
-              </div>
-
-              <button
-                disabled={vidState === "rendering"}
-                onClick={async () => {
-                  if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
-                  setVidState("rendering");
-                  const all = [];
-                  try {
-                    const raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
-                    for (const n of Object.keys(raw)) for (const m of (raw[n] || [])) all.push(m);
-                  } catch {}
-                  let audioUrl = selectedTrack?.preview_url || null;
-                  // #8: prefer a song you ACTUALLY heard (Shazam-confirmed in
-                  // your moments) as the recap soundtrack — your real festival
-                  // audio over a generic top track.
-                  if (!audioUrl) {
-                    try {
-                      const mine = (window._collectMomentSongs?.() || [])[0];
-                      if (mine) { const r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim()); audioUrl = r?.url; }
-                    } catch {}
-                  }
-                  if (!audioUrl && recap.topByPop?.name) {
-                    try { const r = await fetchPreviewUrl(recap.topByPop.name); audioUrl = r?.url; } catch {}
-                  }
-                  await window._shareRecapVideo?.({
-                    moments: all, audioUrl, template: vidTemplate, format: vidFormat, recap,
-                    title: "My Weekend",
-                    subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
-                    accent: "#6D28D9",
-                  });
-                  setVidState("idle");
-                }}
-                className="mono"
-                style={{
-                  width: "100%", marginTop: 14, padding: "13px",
-                  background: vidState === "rendering" ? "rgba(var(--signal-rgb),0.4)" : "linear-gradient(135deg, var(--signal), var(--signal))",
-                  color: "var(--ink)", border: "none", borderRadius: 12, cursor: vidState === "rendering" ? "wait" : "pointer",
-                  fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-                }}>{vidState === "rendering" ? "⏳ RENDERING…" : "🎬 CREATE RECAP VIDEO"}</button>
-            </RecapCard>
-          );
-        })()}
+        {recap.momentsCount >= 3 && <_RecapVideoCard recap={recap} CFG={CFG} />}
 
         {/* S2: GENRE BREAKDOWN */}
         {recap.genreBreakdown?.length > 0 && (
@@ -12504,7 +12512,7 @@ function RecapScreen({ state, setState }) {
         </RecapCard>
       </ScrollBody>
       {wrappedOpen && <WrappedStory recap={recap} onClose={() => setWrappedOpen(false)} />}
-    </Screen>
+    </ScreenFrame>
   );
 }
 

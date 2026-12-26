@@ -16,8 +16,10 @@ MUST be a numerically higher marketing string (→ `1.8`) with a unique,
 higher build number. Never write `1.0.x`. (This mistake has bitten twice.)
 
 ## 2. `scripts/build.mjs` does NOT validate — it only copies
-A green `[build] dist/ ready` means files were copied, nothing more. There
-is no transpile/lint step. **Validate JSX yourself** before claiming done:
+A green `[build] dist/ ready` means files were copied, nothing more.
+**Validate JSX yourself** before claiming done:
+- `npm run check`: types, lint, festival data and iPhone settings in about ten
+  seconds (section 9), AND
 - Babel-transform changed files with the `react` preset (Babel-standalone
   served + headless Chrome), AND
 - a headless mount probe: load the full `index.html` script chain and assert
@@ -69,6 +71,21 @@ paste the `.p8` or a Spotify *secret* into chat.
   `ops/build-ledger.jsonl`): AGENTS.md §4 "Builder contract".
 - End commit messages with: `Co-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>`
 - Verify visually / on intent before claiming a feature works (web vs device).
+
+## 9. `npm run check`, and a check with every fix
+- Run it before every push. CI runs it on pull requests, and `pages.yml` runs it
+  before publishing, so a direct push that fails it does not deploy.
+- Old findings sit in `eslint-suppressions.json` and
+  `scripts/lint/known-type-errors.json`. Those lists only shrink: fix a new
+  finding, never list it. When you fix an old one, `npm run check:update`.
+- A deliberate exception gets
+  `// eslint-disable-next-line plursky/<rule> -- <why>` on the line.
+- **Every bug fix adds a line to `ops/regressions.json`** naming the check that
+  would have caught it: a type, a lint rule (`scripts/lint/rules.mjs`) or a data
+  rule (`scripts/check-festival-data.mjs`) if one can, a browser gate if not.
+- New storage key: `scripts/lint/storage-keys.json`. New festival config field:
+  `types/plursky.d.ts`. Never declare an app function there to quiet "Cannot
+  find name"; that error is the check.
 
 ## Gotchas
 - Supabase: app uses `pzoijbqsbbwyuyjinjtj`; the MCP may point at a different

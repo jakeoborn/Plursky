@@ -170,7 +170,7 @@ function ArtistsDirectoryScreen({
     i,
     f
   })).sort((x, y) => (y.f.year || 0) - (x.f.year || 0) || x.f.name.localeCompare(y.f.name));
-  return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Artists",
     sub: fest === "" ? "Across every festival" : "At one festival",
     onBack: back

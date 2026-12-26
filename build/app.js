@@ -884,20 +884,14 @@ function SearchModal({
     return () => document.removeEventListener("keydown", onKey);
   }, [onClose]);
   var query = q.trim().toLowerCase();
-  var DAY_MAP = {
-    fri: 1,
-    friday: 1,
-    "day 1": 1,
-    sat: 2,
-    saturday: 2,
-    "day 2": 2,
-    sun: 3,
-    sunday: 3,
-    "day 3": 3
-  };
-  var dayFilter = DAY_MAP[query];
+  var dayName = n => String(FESTIVAL_CONFIG.dayDates?.[n]?.name || "").split(/[ ,]/)[0];
+  var weekdays = DAYS.map(d => ({
+    n: d.n,
+    name: dayName(d.n)
+  })).filter(d => /day$/i.test(d.name));
+  var dayHits = weekdays.filter(d => [d.name.toLowerCase(), d.name.slice(0, 3).toLowerCase(), `day ${d.n}`].includes(query)).map(d => d.n);
   var results = query.length === 0 ? [] : activeLineup().filter(a => {
-    if (dayFilter) return a.day === dayFilter;
+    if (dayHits.length) return dayHits.includes(a.day);
     var stage = STAGES.find(s => s.id === a.stage);
     return a.name.toLowerCase().includes(query) || a.genre.toLowerCase().includes(query) || (stage?.name || "").toLowerCase().includes(query) || (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) || (stage?.vibe || "").toLowerCase().includes(query) || ["legend", "legendary", "sunrise", "b2b"].includes(query) && isLegendary(a);
   }).sort((a, b) => {
@@ -913,10 +907,10 @@ function SearchModal({
   }, {
     label: "Sunrise sets",
     q: "sunrise"
-  }, {
-    label: "Kinetic Field",
-    q: "kinetic"
-  }, {
+  }, ...STAGES.filter(s => s.id === FESTIVAL_CONFIG.mainStageId).map(s => ({
+    label: s.name,
+    q: s.name.toLowerCase()
+  })), {
     label: "Tech House",
     q: "tech house"
   }, {
@@ -925,21 +919,10 @@ function SearchModal({
   }, {
     label: "Trance",
     q: "trance"
-  }, {
-    label: "Friday",
-    q: "fri"
-  }, {
-    label: "Saturday",
-    q: "sat"
-  }, {
-    label: "Sunday",
-    q: "sun"
-  }];
-  var DAY_LABEL = {
-    1: "FRI",
-    2: "SAT",
-    3: "SUN"
-  };
+  }, ...[...new Set(weekdays.map(d => d.name))].map(name => ({
+    label: name,
+    q: name.toLowerCase()
+  }))];
   return React.createElement("div", {
     style: {
       position: "fixed",
@@ -1184,7 +1167,6 @@ function SearchModal({
         display: "flex",
         gap: 10,
         padding: "10px 16px",
-        borderBottom: "1px solid var(--line)",
         width: "100%",
         background: "transparent",
         cursor: "pointer",
@@ -1264,7 +1246,7 @@ function SearchModal({
         letterSpacing: 1,
         color: "var(--muted)"
       }
-    }, DAY_LABEL[a.day], " ", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end))), React.createElement("span", {
+    }, dayName(a.day).slice(0, 3).toUpperCase(), " ", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end))), React.createElement("span", {
       style: {
         color: "var(--muted)"
       }
@@ -2197,12 +2179,13 @@ function SetStartingCinematic() {
   } = show;
   var vfx = _genreToVfx(a.genre);
   return React.createElement("div", {
+    className: "media-scope",
     style: {
       position: "fixed",
       inset: 0,
       zIndex: 9998,
       background: "rgba(var(--shade-rgb),0.92)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
