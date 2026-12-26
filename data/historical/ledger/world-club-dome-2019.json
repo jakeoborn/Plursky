@@ -1,19 +1,19 @@
 {
   "id": "world-club-dome-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
     "site": "djmag.de",
     "url": "https://www.djmag.de/einzelnews/krasser-kontrast-jason-derulo-und-capital-bra-neben-edm-stars-beim-wcd",
-    "title": "Krasser Kontrast: Jason Derulo und Capital Bra neben EDM-Stars beim WCD!",
+    "title": "Krasser Kontrast: Jason Derulo und Capital Bra neben EDM-Stars beim WCD",
     "publisher": "DJ Mag Germany",
     "published": "2019-06-04",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "2f33ee2ba3dae3e714a964abb037f0a5289d18ea8b4b1d85d5859282cd76649f",
-    "bytes": 6964
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "2802ffa123550bf75cc6d13df89614ff4a3867953813e5a366075f3024bbb36a",
+    "bytes": 12654
   },
   "printed": {
     "days": {
@@ -31,10 +31,11 @@
     "evidence": "https://www.technoszene.com/bcb-wcd2019-mit-180000-besuchern/2019/06/10/",
     "published": "2019-06-10"
   },
-  "note": "DJ Mag Germany's preview of the Space Edition, three days before it opened, printing the day-by-day timetable of the two mainstages, the Zombie Stage and the pool and forest stages; the Club Music Circle floors are not listed by day and are left out. Acts are kept as printed, including the article's own slips (Timmy Trumpe t, Boys Novize, Simin Grigoriu).",
+  "note": "The timetable of the two mainstages, the Zombie Stage and the pool and forest stages. The article names some Club Music Circle acts without a stage or time.",
   "verified": {
     "billings": 93,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 94
   },
   "stageOrder": [
     "Mainstage Indoor",

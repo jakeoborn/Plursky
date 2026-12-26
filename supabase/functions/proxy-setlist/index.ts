@@ -55,10 +55,8 @@ Deno.serve(async (req) => {
   if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
   if (req.method !== "GET")     return new Response(JSON.stringify({ error: "method_not_allowed" }), { status: 405, headers: { ...cors, "Content-Type": "application/json" } });
 
-  // Prefer the secret if set; fall back to the inline key that already
-  // shipped publicly in the v1.0 bundle. Move to a secret-only setup once
-  // the key is rotated.
-  const apiKey = Deno.env.get("SETLISTFM_KEY") || "Fjj0gHyGxSTN4TfFc_K76CV-KAoTGE1SksfU";
+  // Secret only. No literal fallback: this repo is public.
+  const apiKey = Deno.env.get("SETLISTFM_KEY");
   if (!apiKey) {
     return new Response(JSON.stringify({ error: "missing_api_key" }), { status: 500, headers: { ...cors, "Content-Type": "application/json" } });
   }

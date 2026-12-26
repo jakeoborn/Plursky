@@ -5,7 +5,7 @@
  "year": 2022,
  "timezone": "Asia/Jakarta",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,123 +23,31 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "dwp-2022:garuda-land-stage",
+   "name": "Garuda Land Stage"
+  },
+  {
+   "id": "dwp-2022:cosmic-station-stage",
+   "name": "Cosmic Station Stage"
+  },
+  {
+   "id": "dwp-2022:the-darker-side-stage",
+   "name": "The Darker Side Stage"
+  },
+  {
+   "id": "dwp-2022:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "dwp-2022:andrew-rayel",
-   "name": "Andrew Rayel",
-   "key": "andrew-rayel",
+   "id": "dwp-2022:six-pratama",
+   "name": "Six Pratama",
+   "key": "six-pratama",
    "performers": [
-    "andrew-rayel"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:anfisa-letyago",
-   "name": "Anfisa Letyago",
-   "key": "anfisa-letyago",
-   "performers": [
-    "anfisa-letyago"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:gareth-emery",
-   "name": "Gareth Emery",
-   "key": "gareth-emery",
-   "performers": [
-    "gareth-emery"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
-   "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:nervo",
-   "name": "Nervo",
-   "key": "nervo",
-   "performers": [
-    "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:shiba-san",
-   "name": "Shiba San",
-   "key": "shiba-san",
-   "performers": [
-    "shiba-san"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:chace",
-   "name": "Chace",
-   "key": "chace",
-   "performers": [
-    "chace"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:devarra",
-   "name": "Devarra",
-   "key": "devarra",
-   "performers": [
-    "devarra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "six-pratama"
    ]
   },
   {
@@ -148,37 +56,38 @@
    "key": "dipha-barus",
    "performers": [
     "dipha-barus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "dwp-2022:mandy",
-   "name": "Mandy",
-   "key": "mandy",
+   "id": "dwp-2022:nervo",
+   "name": "Nervo",
+   "key": "nervo",
    "performers": [
-    "mandy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nervo"
    ]
   },
   {
-   "id": "dwp-2022:winky-wiryawan-ft-osvaldo-nugroho-and-sara-fajira",
-   "name": "Winky Wiryawan ft. Osvaldo Nugroho & Sara Fajira",
-   "key": "winky-wiryawan-ft-osvaldo-nugroho-and-sara-fajira",
+   "id": "dwp-2022:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
    "performers": [
-    "winky-wiryawan-ft-osvaldo-nugroho-and-sara-fajira"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "hardwell"
+   ]
+  },
+  {
+   "id": "dwp-2022:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "dwp-2022:jody-mhr",
+   "name": "Jody MHR",
+   "key": "jody-mhr",
+   "performers": [
+    "jody-mhr"
    ]
   },
   {
@@ -187,193 +96,86 @@
    "key": "alyshia",
    "performers": [
     "alyshia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "dwp-2022:kimm",
-   "name": "Kimm",
-   "key": "kimm",
+   "id": "dwp-2022:winky-wiryawan-feat-osvaldo-nugroho-and-sara-fajira",
+   "name": "Winky Wiryawan feat. Osvaldo Nugroho & Sara Fajira",
+   "key": "winky-wiryawan-feat-osvaldo-nugroho-and-sara-fajira",
    "performers": [
-    "kimm"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "winky-wiryawan-feat-osvaldo-nugroho-and-sara-fajira"
+   ]
+  },
+  {
+   "id": "dwp-2022:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ]
+  },
+  {
+   "id": "dwp-2022:andrew-rayel",
+   "name": "Andrew Rayel",
+   "key": "andrew-rayel",
+   "performers": [
+    "andrew-rayel"
+   ]
+  },
+  {
+   "id": "dwp-2022:mandy",
+   "name": "Mandy",
+   "key": "mandy",
+   "performers": [
+    "mandy"
+   ]
+  },
+  {
+   "id": "dwp-2022:maliki",
+   "name": "Maliki",
+   "key": "maliki",
+   "performers": [
+    "maliki"
    ]
   },
   {
    "id": "dwp-2022:kya",
-   "name": "Kya",
+   "name": "KYA",
    "key": "kya",
    "performers": [
     "kya"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "dwp-2022:six-pratama",
-   "name": "Six Pratama",
-   "key": "six-pratama",
+   "id": "dwp-2022:chace",
+   "name": "Chace",
+   "key": "chace",
    "performers": [
-    "six-pratama"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chace"
    ]
   },
   {
-   "id": "dwp-2022:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
+   "id": "dwp-2022:devarra",
+   "name": "Devarra",
+   "key": "devarra",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "devarra"
    ]
   },
   {
-   "id": "dwp-2022:cedric-gervais",
-   "name": "Cedric Gervais",
-   "key": "cedric-gervais",
+   "id": "dwp-2022:shiba-san",
+   "name": "Shiba San",
+   "key": "shiba-san",
    "performers": [
-    "cedric-gervais"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "shiba-san"
    ]
   },
   {
-   "id": "dwp-2022:illenium",
-   "name": "Illenium",
-   "key": "illenium",
+   "id": "dwp-2022:whisnu-santika-feat-liquid-silva",
+   "name": "Whisnu Santika feat. Liquid Silva",
+   "key": "whisnu-santika-feat-liquid-silva",
    "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:lost-frequencies",
-   "name": "Lost Frequencies",
-   "key": "lost-frequencies",
-   "performers": [
-    "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:slushii",
-   "name": "Slushii",
-   "key": "slushii",
-   "performers": [
-    "slushii"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:whethan",
-   "name": "Whethan",
-   "key": "whethan",
-   "performers": [
-    "whethan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:uro-tra-h",
-   "name": "€uro Tra$h",
-   "key": "uro-tra-h",
-   "performers": [
-    "uro-tra-h"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:moksi",
-   "name": "Moksi",
-   "key": "moksi",
-   "performers": [
-    "moksi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:jengi",
-   "name": "Jengi",
-   "key": "jengi",
-   "performers": [
-    "jengi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:sihk",
-   "name": "Sihk",
-   "key": "sihk",
-   "performers": [
-    "sihk"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "dwp-2022:skysky",
-   "name": "Skysky",
-   "key": "skysky",
-   "performers": [
-    "skysky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "whisnu-santika-feat-liquid-silva"
    ]
   },
   {
@@ -382,37 +184,38 @@
    "key": "weird-genius",
    "performers": [
     "weird-genius"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "dwp-2022:atsy-x-taner",
-   "name": "Atsy X Taner",
-   "key": "atsy-x-taner",
+   "id": "dwp-2022:lost-frequencies",
+   "name": "Lost Frequencies",
+   "key": "lost-frequencies",
    "performers": [
-    "atsy-x-taner"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lost-frequencies"
    ]
   },
   {
-   "id": "dwp-2022:duy-tuan-ft-teddy-doox",
-   "name": "Duy Tuan ft. Teddy Doox",
-   "key": "duy-tuan-ft-teddy-doox",
+   "id": "dwp-2022:illenium",
+   "name": "Illenium",
+   "key": "illenium",
    "performers": [
-    "duy-tuan-ft-teddy-doox"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "illenium"
+   ]
+  },
+  {
+   "id": "dwp-2022:armin-van-buuren",
+   "name": "Armin van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ]
+  },
+  {
+   "id": "dwp-2022:joyo",
+   "name": "JOYO",
+   "key": "joyo",
+   "performers": [
+    "joyo"
    ]
   },
   {
@@ -421,154 +224,94 @@
    "key": "evan-virgan",
    "performers": [
     "evan-virgan"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "dwp-2022:kenji",
-   "name": "Kenji",
-   "key": "kenji",
+   "id": "dwp-2022:atsy-x-taner",
+   "name": "ATSY x Taner",
+   "key": "atsy-x-taner",
    "performers": [
-    "kenji"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "atsy-x-taner"
    ]
   },
   {
-   "id": "dwp-2022:acraze",
-   "name": "Acraze",
-   "key": "acraze",
+   "id": "dwp-2022:whethan",
+   "name": "Whethan",
+   "key": "whethan",
    "performers": [
-    "acraze"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "whethan"
    ]
   },
   {
-   "id": "dwp-2022:madeon",
-   "name": "Madeon",
-   "key": "madeon",
+   "id": "dwp-2022:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
    "performers": [
-    "madeon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cedric-gervais"
    ]
   },
   {
-   "id": "dwp-2022:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
+   "id": "dwp-2022:slushii",
+   "name": "Slushii",
+   "key": "slushii",
    "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "slushii"
    ]
   },
   {
-   "id": "dwp-2022:regard",
-   "name": "Regard",
-   "key": "regard",
+   "id": "dwp-2022:hathoris",
+   "name": "HATHORIS",
+   "key": "hathoris",
    "performers": [
-    "regard"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hathoris"
    ]
   },
   {
-   "id": "dwp-2022:yellow-claw",
-   "name": "Yellow Claw",
-   "key": "yellow-claw",
+   "id": "dwp-2022:teddy-doox",
+   "name": "Teddy Doox",
+   "key": "teddy-doox",
    "performers": [
-    "yellow-claw"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "teddy-doox"
    ]
   },
   {
-   "id": "dwp-2022:zedd",
-   "name": "Zedd",
-   "key": "zedd",
+   "id": "dwp-2022:jengi",
+   "name": "Jengi",
+   "key": "jengi",
    "performers": [
-    "zedd"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jengi"
    ]
   },
   {
-   "id": "dwp-2022:beauz",
-   "name": "Beauz",
-   "key": "beauz",
+   "id": "dwp-2022:uro-tra-h",
+   "name": "€uro Tra$H",
+   "key": "uro-tra-h",
    "performers": [
-    "beauz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "uro-tra-h"
    ]
   },
   {
-   "id": "dwp-2022:bjones",
-   "name": "Bjones",
-   "key": "bjones",
+   "id": "dwp-2022:sky-sky",
+   "name": "Sky Sky",
+   "key": "sky-sky",
    "performers": [
-    "bjones"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sky-sky"
    ]
   },
   {
-   "id": "dwp-2022:w-w",
-   "name": "W.W",
-   "key": "w-w",
+   "id": "dwp-2022:moksi",
+   "name": "Moksi",
+   "key": "moksi",
    "performers": [
-    "w-w"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "moksi"
    ]
   },
   {
-   "id": "dwp-2022:aoy",
-   "name": "Aoy",
-   "key": "aoy",
+   "id": "dwp-2022:sihk",
+   "name": "Sihk",
+   "key": "sihk",
    "performers": [
-    "aoy"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sihk"
    ]
   },
   {
@@ -577,51 +320,637 @@
    "key": "patricia-schuldtz",
    "performers": [
     "patricia-schuldtz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "dwp-2022:whisnu-santika-liquid-silvia",
-   "name": "Whisnu Santika + Liquid Silvia",
-   "key": "whisnu-santika-liquid-silvia",
+   "id": "dwp-2022:w-w",
+   "name": "W.W",
+   "key": "w-w",
    "performers": [
-    "whisnu-santika-liquid-silvia"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "w-w"
+   ]
+  },
+  {
+   "id": "dwp-2022:beauz",
+   "name": "Beauz",
+   "key": "beauz",
+   "performers": [
+    "beauz"
+   ]
+  },
+  {
+   "id": "dwp-2022:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ]
+  },
+  {
+   "id": "dwp-2022:zedd",
+   "name": "Zedd",
+   "key": "zedd",
+   "performers": [
+    "zedd"
+   ]
+  },
+  {
+   "id": "dwp-2022:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "dwp-2022:miss-lee-feat-nathalie",
+   "name": "MISS LEE Feat. Nathalie",
+   "key": "miss-lee-feat-nathalie",
+   "performers": [
+    "miss-lee-feat-nathalie"
+   ]
+  },
+  {
+   "id": "dwp-2022:aoy",
+   "name": "AOY",
+   "key": "aoy",
+   "performers": [
+    "aoy"
+   ]
+  },
+  {
+   "id": "dwp-2022:bjones",
+   "name": "Bjones",
+   "key": "bjones",
+   "performers": [
+    "bjones"
+   ]
+  },
+  {
+   "id": "dwp-2022:acraze",
+   "name": "Acraze",
+   "key": "acraze",
+   "performers": [
+    "acraze"
+   ]
+  },
+  {
+   "id": "dwp-2022:madeon-live",
+   "name": "Madeon (Live)",
+   "key": "madeon-live",
+   "performers": [
+    "madeon-live"
+   ]
+  },
+  {
+   "id": "dwp-2022:autograf",
+   "name": "Autograf",
+   "key": "autograf",
+   "performers": [
+    "autograf"
+   ]
+  },
+  {
+   "id": "dwp-2022:ride",
+   "name": "Ride",
+   "key": "ride",
+   "performers": [
+    "ride"
+   ]
+  },
+  {
+   "id": "dwp-2022:kimm",
+   "name": "KIMM",
+   "key": "kimm",
+   "performers": [
+    "kimm"
+   ]
+  },
+  {
+   "id": "dwp-2022:kenji",
+   "name": "Kenji",
+   "key": "kenji",
+   "performers": [
+    "kenji"
+   ]
+  },
+  {
+   "id": "dwp-2022:back-in-the-days-feat-anton-and-hogi-wirjono",
+   "name": "Back In The Days feat. Anton & Hogi Wirjono",
+   "key": "back-in-the-days-feat-anton-and-hogi-wirjono",
+   "performers": [
+    "back-in-the-days-feat-anton-and-hogi-wirjono"
+   ]
+  },
+  {
+   "id": "dwp-2022:anfisa-letyago",
+   "name": "Anfisa Letyago",
+   "key": "anfisa-letyago",
+   "performers": [
+    "anfisa-letyago"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "dwp-2022:d1:garuda-land-stage:1845:six-pratama",
+   "artistId": "dwp-2022:six-pratama",
+   "day": 1,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:garuda-land-stage:2010:dipha-barus",
+   "artistId": "dwp-2022:dipha-barus",
+   "day": 1,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "20:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:garuda-land-stage:2125:nervo",
+   "artistId": "dwp-2022:nervo",
+   "day": 1,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "21:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:garuda-land-stage:2245:hardwell",
+   "artistId": "dwp-2022:hardwell",
+   "day": 1,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:garuda-land-stage:0035:dj-snake",
+   "artistId": "dwp-2022:dj-snake",
+   "day": 1,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "00:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:cosmic-station-stage:1655:jody-mhr",
+   "artistId": "dwp-2022:jody-mhr",
+   "day": 1,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "16:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:cosmic-station-stage:1850:alyshia",
+   "artistId": "dwp-2022:alyshia",
+   "day": 1,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "18:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:cosmic-station-stage:2010:winky-wiryawan-feat-osvaldo-nugroho-and-sara-fajira",
+   "artistId": "dwp-2022:winky-wiryawan-feat-osvaldo-nugroho-and-sara-fajira",
+   "day": 1,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "20:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:cosmic-station-stage:2135:gareth-emery",
+   "artistId": "dwp-2022:gareth-emery",
+   "day": 1,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "21:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:cosmic-station-stage:2310:andrew-rayel",
+   "artistId": "dwp-2022:andrew-rayel",
+   "day": 1,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "23:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:cosmic-station-stage:0045:mandy",
+   "artistId": "dwp-2022:mandy",
+   "day": 1,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:the-darker-side-stage:1825:maliki",
+   "artistId": "dwp-2022:maliki",
+   "day": 1,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "18:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:the-darker-side-stage:1945:kya",
+   "artistId": "dwp-2022:kya",
+   "day": 1,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:the-darker-side-stage:2105:chace",
+   "artistId": "dwp-2022:chace",
+   "day": 1,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "21:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:the-darker-side-stage:2225:devarra",
+   "artistId": "dwp-2022:devarra",
+   "day": 1,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "22:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:the-darker-side-stage:2345:shiba-san",
+   "artistId": "dwp-2022:shiba-san",
+   "day": 1,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "23:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:garuda-land-stage:1835:whisnu-santika-feat-liquid-silva",
+   "artistId": "dwp-2022:whisnu-santika-feat-liquid-silva",
+   "day": 2,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "18:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:garuda-land-stage:2000:weird-genius",
+   "artistId": "dwp-2022:weird-genius",
+   "day": 2,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:garuda-land-stage:2115:lost-frequencies",
+   "artistId": "dwp-2022:lost-frequencies",
+   "day": 2,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:garuda-land-stage:2245:illenium",
+   "artistId": "dwp-2022:illenium",
+   "day": 2,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:garuda-land-stage:0020:armin-van-buuren",
+   "artistId": "dwp-2022:armin-van-buuren",
+   "day": 2,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "00:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:cosmic-station-stage:1655:joyo",
+   "artistId": "dwp-2022:joyo",
+   "day": 2,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "16:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:cosmic-station-stage:1840:evan-virgan",
+   "artistId": "dwp-2022:evan-virgan",
+   "day": 2,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "18:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:cosmic-station-stage:2005:atsy-x-taner",
+   "artistId": "dwp-2022:atsy-x-taner",
+   "day": 2,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "20:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:cosmic-station-stage:2130:whethan",
+   "artistId": "dwp-2022:whethan",
+   "day": 2,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:cosmic-station-stage:2250:cedric-gervais",
+   "artistId": "dwp-2022:cedric-gervais",
+   "day": 2,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "22:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:cosmic-station-stage:0030:slushii",
+   "artistId": "dwp-2022:slushii",
+   "day": 2,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:1825:hathoris",
+   "artistId": "dwp-2022:hathoris",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "18:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:1935:teddy-doox",
+   "artistId": "dwp-2022:teddy-doox",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "19:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:2045:jengi",
+   "artistId": "dwp-2022:jengi",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:2150:uro-tra-h",
+   "artistId": "dwp-2022:uro-tra-h",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "21:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:2255:sky-sky",
+   "artistId": "dwp-2022:sky-sky",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "22:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:0000:moksi",
+   "artistId": "dwp-2022:moksi",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d2:the-darker-side-stage:0100:sihk",
+   "artistId": "dwp-2022:sihk",
+   "day": 2,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:garuda-land-stage:1825:patricia-schuldtz",
+   "artistId": "dwp-2022:patricia-schuldtz",
+   "day": 3,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "18:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:garuda-land-stage:1920:w-w",
+   "artistId": "dwp-2022:w-w",
+   "day": 3,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "19:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:garuda-land-stage:2020:beauz",
+   "artistId": "dwp-2022:beauz",
+   "day": 3,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "20:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:garuda-land-stage:2130:yellow-claw",
+   "artistId": "dwp-2022:yellow-claw",
+   "day": 3,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:garuda-land-stage:2240:zedd",
+   "artistId": "dwp-2022:zedd",
+   "day": 3,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "22:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:garuda-land-stage:0030:martin-garrix",
+   "artistId": "dwp-2022:martin-garrix",
+   "day": 3,
+   "stageId": "dwp-2022:garuda-land-stage",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:cosmic-station-stage:1655:miss-lee-feat-nathalie",
+   "artistId": "dwp-2022:miss-lee-feat-nathalie",
+   "day": 3,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "16:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:cosmic-station-stage:1850:aoy",
+   "artistId": "dwp-2022:aoy",
+   "day": 3,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "18:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:cosmic-station-stage:2025:bjones",
+   "artistId": "dwp-2022:bjones",
+   "day": 3,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "20:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:cosmic-station-stage:2200:acraze",
+   "artistId": "dwp-2022:acraze",
+   "day": 3,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:cosmic-station-stage:2330:madeon-live",
+   "artistId": "dwp-2022:madeon-live",
+   "day": 3,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:cosmic-station-stage:0100:autograf",
+   "artistId": "dwp-2022:autograf",
+   "day": 3,
+   "stageId": "dwp-2022:cosmic-station-stage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:the-darker-side-stage:1845:ride",
+   "artistId": "dwp-2022:ride",
+   "day": 3,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:the-darker-side-stage:2005:kimm",
+   "artistId": "dwp-2022:kimm",
+   "day": 3,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "20:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:the-darker-side-stage:2125:kenji",
+   "artistId": "dwp-2022:kenji",
+   "day": 3,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "21:25",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d3:the-darker-side-stage:2245:back-in-the-days-feat-anton-and-hogi-wirjono",
+   "artistId": "dwp-2022:back-in-the-days-feat-anton-and-hogi-wirjono",
+   "day": 3,
+   "stageId": "dwp-2022:the-darker-side-stage",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "dwp-2022:d1:no-set-time-found:billed:anfisa-letyago",
+   "artistId": "dwp-2022:anfisa-letyago",
+   "day": 1,
+   "stageId": "dwp-2022:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "cnnindonesia.com",
-   "url": "https://www.cnnindonesia.com/hiburan/20221111151459-227-872572/daftar-line-up-djakarta-warehouse-project-2022-zedd-hingga-dj-snake",
-   "title": "Daftar Line-Up Djakarta Warehouse Project 2022, Zedd hingga DJ Snake",
-   "publisher": "CNN Indonesia",
-   "published": "2022-11-11",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "superapps.kompas.com",
+   "url": "https://superapps.kompas.com/read/4822577/rundown-acara-djakarta-warehouse-project-2022-ada-line-up-baru-di-hari-ketiga",
+   "title": "Rundown Acara Djakarta Warehouse Project 2022, Ada Line Up Baru di Hari Ketiga",
+   "publisher": "TribunTravel",
+   "published": "2022-12-09",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "c703ce80a27614c6636b4e87d1811100b6a418e34f8f821dd46851f7471d8f39",
-   "bytes": 1786
+   "sha256": "586fc21db178ddf450f45f1453ee7e83ec1421808d5779f1ef008d8a2e6d4783",
+   "bytes": 3450
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.cnnindonesia.com/hiburan/20221111151459-227-872572/daftar-line-up-djakarta-warehouse-project-2022-zedd-hingga-dj-snake",
-    "fetchedAt": "2026-12-02",
-    "sha256": "c703ce80a27614c6636b4e87d1811100b6a418e34f8f821dd46851f7471d8f39"
+    "page": "schedule",
+    "url": "https://superapps.kompas.com/read/4822577/rundown-acara-djakarta-warehouse-project-2022-ada-line-up-baru-di-hari-ketiga",
+    "fetchedAt": "2026-12-26",
+    "sha256": "586fc21db178ddf450f45f1453ee7e83ec1421808d5779f1ef008d8a2e6d4783"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "cnnindonesia.com",
+    "url": "https://www.cnnindonesia.com/hiburan/20221111151459-227-872572/daftar-line-up-djakarta-warehouse-project-2022-zedd-hingga-dj-snake",
+    "title": "Daftar Line-Up Djakarta Warehouse Project 2022, Zedd hingga DJ Snake",
+    "publisher": "CNN Indonesia",
+    "published": "2022-11-11",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "c703ce80a27614c6636b4e87d1811100b6a418e34f8f821dd46851f7471d8f39",
+    "bytes": 1786
+   },
+   "acts": 1
+  }
  }
 }

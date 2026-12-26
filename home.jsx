@@ -1724,7 +1724,7 @@ function HomeScreen({ state, setState }) {
   const boardGap = { display: "flex", flexDirection: "column", gap: 24, padding: "24px 0" };
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       <ScrollBody ref={scrollRef} className="np" data-night-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 0", ...npSchemeVars() }} onTouchStart={handlePullStart} onTouchMove={handlePullMove}>
       {pullRefresh && (
         <div style={{ display: "flex", justifyContent: "center", padding: "12px 0" }}>
@@ -1829,7 +1829,7 @@ function HomeScreen({ state, setState }) {
         </FieldSheet>
       )}
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }
 

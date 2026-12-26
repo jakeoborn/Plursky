@@ -360,7 +360,7 @@ if (landed !== 1) {
 // they are hashed from file content — so a template edit cannot reach them.
 // Proven from the generator's source: recomputing the same input twice and
 // finding it unchanged would be vacuous.
-for (const needle of ["fileFp('terms.html')", "fileFp('privacy.html')", 'fp(idx)']) {
+for (const needle of ["fileFp('about.html')", "fileFp('terms.html')", "fileFp('privacy.html')", 'fp(idx)']) {
   if (gen.includes(needle)) pass(`non-festival url hashed from file content — ${needle}`);
   else fail(`the generator no longer hashes a non-festival url via ${needle} — re-prove template isolation`);
 }

@@ -2303,13 +2303,10 @@ function writeNotifyEnabled(v) {
   } catch {}
 }
 function _setStartRealMs(artist) {
-  var meta = FESTIVAL_CONFIG.dayDates?.[artist.day];
+  var meta = _cfgActDayDate(FESTIVAL_CONFIG, artist);
   if (!meta) return null;
   if (setTimeStatus(artist) !== "confirmed") return null;
-  var [h, m] = artist.start.split(":").map(Number);
-  var d = new Date(meta.y, meta.m, meta.d, h, m, 0, 0);
-  if (h < 8) d.setDate(d.getDate() + 1);
-  return d.getTime();
+  return _wallMs(meta, artist.start, FESTIVAL_CONFIG.tz);
 }
 function useSavedSetReminders(savedIds, enabled) {
   var firedRef = React.useRef(new Set());
@@ -3201,7 +3198,7 @@ function MapScreen({
   var gpsLabel = !gpsLive ? "OFF" : gpsStatus === "live" ? fixUnplaced ? "ON SITE" : isLiveOnSite ? "LIVE" : "OFF-SITE" : gpsStatus === "locating" ? "FINDING…" : gpsStatus === "stale" ? "NO FIX" : gpsStatus === "denied" ? "OFF" : gpsStatus === "unavailable" ? "N/A" : "DEMO";
   var gpsActive = gpsLive && (gpsStatus === "live" || gpsStatus === "locating");
   var mapCachedOffline = useMapCachedOffline(FESTIVAL_CONFIG);
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)",
     ink: "var(--ink)"
   }, React.createElement("div", {
@@ -6713,6 +6710,9 @@ function RealMap({
       return "satellite";
     }
   });
+  var styleKeyRef = React.useRef(styleKey),
+    shownStyleRef = React.useRef(null);
+  styleKeyRef.current = styleKey;
   var _applyLandmarkVisibility = React.useCallback(() => {
     var vis = showLabelsRef.current ? "" : "none";
     landmarkElsRef.current.forEach(el => {
@@ -6819,7 +6819,8 @@ function RealMap({
         return;
       }
       var center = FESTIVAL_CONFIG.gps;
-      var initialStyle = REAL_MAP_STYLES[styleKey] || REAL_MAP_STYLES.stylized;
+      var initialStyle = REAL_MAP_STYLES[styleKeyRef.current] || REAL_MAP_STYLES.stylized;
+      shownStyleRef.current = styleKeyRef.current;
       var map = new maplibregl.Map({
         container: containerRef.current,
         style: packStyle || initialStyle.style || initialStyle.url,
@@ -7882,19 +7883,16 @@ function RealMap({
     var id = setInterval(rebuild, 60000);
     return () => clearInterval(id);
   }, [loaded, showHeat, stages]);
-  var _styleKeyInitRef = React.useRef(styleKey);
   React.useEffect(() => {
     if (!mapRef.current) return;
-    if (_styleKeyInitRef.current === styleKey) {
-      _styleKeyInitRef.current = "__seeded__";
-      return;
-    }
+    if (shownStyleRef.current === styleKey) return;
     if (packModeRef.current) return;
     var cfg = REAL_MAP_STYLES[styleKey];
     if (!cfg) return;
     try {
       _mapLog("[plursky-map] setStyle →", styleKey);
       mapRef.current.setStyle(cfg.style || cfg.url);
+      shownStyleRef.current = styleKey;
     } catch (e) {
       console.error("[plursky-map] setStyle failed:", e);
     }
@@ -7992,7 +7990,7 @@ function RealMap({
       onClick: () => pickStyle(k),
       style: {
         background: on ? "var(--ember)" : "transparent",
-        color: "var(--ink)",
+        color: on ? "var(--ink)" : "var(--media-ink)",
         border: "none",
         padding: "5px 11px",
         borderRadius: 999,
@@ -9380,7 +9378,7 @@ function TopDownMap({
         alignItems: "center",
         gap: 4,
         background: "rgba(var(--shade-rgb),0.85)",
-        color: "var(--ink)",
+        color: "var(--media-ink)",
         border: "1px solid rgba(var(--ink-rgb),0.18)",
         padding: "2px 7px",
         borderRadius: 999,
@@ -9819,7 +9817,7 @@ function GroundPeek({
       borderRadius: 20,
       background: "rgba(var(--shade-rgb),0.85)",
       border: "1px solid rgba(var(--ink-rgb),0.3)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       cursor: "pointer",
       display: "flex",
       alignItems: "center",
@@ -10906,7 +10904,7 @@ function MessageDrawer({
     }
   };
   var sendNativeSMS = async () => {
-    var text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : "EDC"} — meet up?`;
+    var text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name} — meet up?`;
     if (navigator.share) {
       try {
         await navigator.share({

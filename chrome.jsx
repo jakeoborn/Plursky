@@ -1,6 +1,6 @@
 ﻿// Screen shell + bottom tab nav + shared atoms
 
-function Screen({ children, bg = "var(--paper)", pad = true, ink = "var(--ink)", scope }) {
+function ScreenFrame({ children, bg = "var(--paper)", pad = true, ink = "var(--ink)", scope }) {
   return (
     <div data-screen={scope} style={{
       position: "absolute", inset: 0,
@@ -400,18 +400,41 @@ function _artistImageShowable(rec, now = Date.now()) {
   return false;
 }
 
+// The person to look up for a billing's photo: the act's name without the note
+// printed after it. "Wooli (Sunset Set)" is Wooli, "Boys Noize Live" is Boys
+// Noize, "Paul van Dyk presents ..." is Paul van Dyk. Kept whole: a country or
+// other tag that tells namesakes apart ("Marian (BR)"), a label's "Presents:"
+// slot, a b2b or an "x" pairing, and an act simply called "Live".
+function photoLookupName(name) {
+  const raw = String(name || "").trim();
+  const K = window.PlurskyArtistKey;
+  let s = K ? K.splitSetTag(raw).name : raw;
+  s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "")
+    .replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "")
+    .replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
+  return s || raw;
+}
+
 // Reviewed self-hosted artwork wins over temporary platform images. It is
 // keyed by artist key (data/artist-key.js), so "Lorde", "LORDE" and a set-tag
 // billing all find the one reviewed photo. The build
 // validates source, license, attribution and asset hash; localStorage cannot
 // promote an arbitrary URL to permanent artwork.
 function getPermanentArtistImage(name) {
-  const rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
+  const K = window.PlurskyArtistKey, all = window.PLURSKY_ARTIST_PHOTOS;
+  // A "(... Classics)" billing keeps its own key: the reviewed photo is for the act's
+  // main billing (test-artist-photo-ledger), so that set asks Spotify instead.
+  const plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  const rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.sourceUrl) return null;
   // An official publication has no licence (the page is not a grant); every other source does.
   if (rec.source === "official" ? !rec.publisher : (!rec.license || !rec.licenseUrl)) return null;
+  // Whole-catalog photos are not bundled into the native app: there they load
+  // from plursky.com (same rule as festivalGallerySrc, home.jsx).
+  if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol)))
+    return { ...rec, url: "https://plursky.com/" + rec.url.slice(2) };
   return rec;
 }
 
@@ -658,7 +681,8 @@ function nameLookupHeld(name) {
     for (const [id, d] of Object.entries(sets)) for (const a of d.artists || []) {
       const billed = _spotifyNameKey(a.name);
       if (!a.unlinked) linked.add(billed);
-      else { if (id === fest) here.add(billed); if (a.unlinked !== "namesake") only.add(billed); }
+      // The act sheet's B2B tabs look up each half, so an unlinked pair holds both.
+      else for (const n of new Set([a.name, ..._b2bParts(a.name)].map(_spotifyNameKey))) { if (id === fest) here.add(n); if (a.unlinked !== "namesake") only.add(n); }
     }
     _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
   }
@@ -673,15 +697,17 @@ function _spotifyExactArtist(items, name) {
 }
 // The proxy's answer for one name: { url, spotifyId } or null. Stores the URL
 // (24 h) so every face of this act picks it up.
-function _fetchProxyPhoto(name) {
-  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
+function _fetchProxyPhoto(billed) {
+  const name = photoLookupName(billed);
+  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) { _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60); return null; }
     if (r.status === 404 || r.status === 503) { _photoProxyOff = true; return null; }
     return r.ok ? r.json() : null;
   }).then(d => {
     if (!d || !d.url) return null;
-    putArtistImage(name, d.url, "spotify", { spotifyId: d.spotifyId });
+    // Filed under the printed billing, which is what every face reads.
+    putArtistImage(billed, d.url, "spotify", { spotifyId: d.spotifyId });
     return { url: d.url, spotifyId: d.spotifyId || null };
   }).catch(() => null);
 }
@@ -696,11 +722,12 @@ function _drainPhotoQueue() {
     _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
     return;
   }
+  const look = photoLookupName(name);
   fetch(
-    `https://api.spotify.com/v1/search?q=${encodeURIComponent(name)}&type=artist&limit=10`,
+    `https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`,
     { headers: { Authorization: "Bearer " + localStorage.getItem("spotify_token") } }
   ).then(r => r.ok ? r.json() : null).then(d => {
-    const match = _spotifyExactArtist(d?.artists?.items, name);
+    const match = _spotifyExactArtist(d?.artists?.items, look);
     const img = match?.images?.[0]?.url || null;
     if (img) putArtistImage(name, img, "spotify", { spotifyId: match.id });
     resolve(img);
@@ -763,7 +790,7 @@ const ARTIST_PHOTO_MACHINE = createMachine({
     none: {
       MOUNT: _apAsk, PARAM_CHANGE: _apAsk, CACHE_HIT: null, CACHE_MISS: null,
       FETCH_RESOLVE: null, FETCH_MISS: null, FETCH_REJECT: null,
-      CACHE_WRITTEN: _apWritten, CACHE_EXPIRED: null, RETRY: (ctx, p) => (ctx.name ? _apReread("retry")(ctx, p) : null), ONLINE: null, UNMOUNT: _apStop,
+      CACHE_WRITTEN: _apWritten, CACHE_EXPIRED: null, RETRY: (ctx, p) => (ctx.name ? _apReread("retry")(ctx) : null), ONLINE: null, UNMOUNT: _apStop,
     },
     loading: {
       MOUNT: null, PARAM_CHANGE: _apAsk,
@@ -3690,10 +3717,17 @@ if (!window._appearanceNativeInited && window.PlurskyAppearance) {
 // A fit is keyed on the name and its width: an ordinary re-render (a colour
 // mode switch, a fold of the header) must not re-measure a name that sits on
 // the borderline, or it can land a pixel the other way and reflow the list.
+// The size an element was given, in px. With the iPhone's text size on, WebKit
+// reports the scaled size; writing that back would scale the name twice.
+function _givenPx(el) {
+  const T = window.PlurskyTextSize;
+  return T ? T.px(el) : parseFloat(getComputedStyle(el).fontSize);
+}
+const _textScale = () => (window.PlurskyTextSize ? window.PlurskyTextSize.scale() : 1);
 function fitName(el, force) {
-  const key = el.textContent + "|" + el.clientWidth;
+  const key = el.textContent + "|" + el.clientWidth + "|" + _textScale();
   if (!force && el.dataset.fitKey === key) return;
-  const base = parseFloat(el.dataset.fitBase || getComputedStyle(el).fontSize);
+  const base = parseFloat(el.dataset.fitBase || _givenPx(el));
   if (!el.dataset.fitBase) el.dataset.fitBase = String(base);
   const min = parseFloat(el.dataset.fitMin || "14");
   el.style.whiteSpace = "nowrap"; el.style.fontSize = base + "px";
@@ -3706,7 +3740,7 @@ function fitName(el, force) {
   let size = base;
   while (over() && size > min) { size -= 1; el.style.fontSize = size + "px"; }
   if (over()) el.style.whiteSpace = "normal";
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + _textScale();
 }
 function fitNames(root, force) {
   if (!root) return;
@@ -3793,12 +3827,12 @@ function fitWords(el) {
   for (const n of nodes) n.style.setProperty("transition", "none", "important");
   const done = () => { nodes.forEach((n, i) => { if (trs[i][0]) n.style.setProperty("transition", trs[i][0], trs[i][1]); else n.style.removeProperty("transition"); }); };
   const cs = getComputedStyle(el);
-  const cur = parseFloat(cs.fontSize);
+  const cur = _givenPx(el);
   if (el.dataset.fitSet == null || Math.abs(cur - parseFloat(el.dataset.fitSet)) > 0.1) el.dataset.fitBase = String(cur);
   const base = parseFloat(el.dataset.fitBase);
   // The face is part of the key: a family swap (a fallback replaced) changes
   // every word's width without moving the box.
-  const key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  const key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   if (el.dataset.fitKey === key) { done(); return; }
   // Words split on space, hyphen, dash, slash and the middot: a break AFTER
   // "Auto-" is a hyphen doing its job, not a word broken inside itself.
@@ -3836,17 +3870,17 @@ function fitWords(el) {
     const w0 = el.getBoundingClientRect().width;
     if (size > min) {
       set(size - 1);
-      const took = Math.abs(parseFloat(getComputedStyle(el).fontSize) - (size - 1)) < 0.1;
+      const took = Math.abs(_givenPx(el) - (size - 1)) < 0.1;
       if (!took || el.getBoundingClientRect().width < w0 - 0.5) {
         _fitSize(el, null); el.style.overflowWrap = "";
-        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily; done(); return;
+        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily; done(); return;
       }
       size -= 1;
     }
     while (broken() && size > min) { size -= 1; set(size); }
     if (broken()) el.style.overflowWrap = "anywhere";
   }
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   done();
 }
 // Siblings sharing a data-fit-group (the tab labels) then all take the
@@ -3855,8 +3889,8 @@ function fitWordGroups(r) {
   const groups = {};
   for (const n of r.querySelectorAll("[data-fit-group]")) (groups[n.dataset.fitGroup] ||= []).push(n);
   for (const g of Object.values(groups)) {
-    const size = Math.min(...g.map(n => parseFloat(getComputedStyle(n).fontSize)));
-    for (const n of g) if (Math.abs(parseFloat(getComputedStyle(n).fontSize) - size) > 0.1) _fitSize(n, size);
+    const size = Math.min(...g.map(n => _givenPx(n)));
+    for (const n of g) if (Math.abs(_givenPx(n) - size) > 0.1) _fitSize(n, size);
   }
 }
 // One observer for the whole app, so no screen can forget to fit: new text is
@@ -3916,6 +3950,8 @@ if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationO
     // A mode switch re-renders without moving a box, so nothing above fires:
     // settle now, so the switched page matches a fresh load in that mode.
     try { window.PlurskyAppearance && window.PlurskyAppearance.onChange(() => { settle(); settleSoon(); }); } catch {}
+    // A new text size changes every word's width without a render.
+    try { window.PlurskyTextSize && window.PlurskyTextSize.onChange(() => { settle(); settleSoon(); }); } catch {}
   };
   if (document.body) start(); else document.addEventListener("DOMContentLoaded", start);
 }
@@ -4110,8 +4146,8 @@ function plurskyHaptic(style = "LIGHT") {
 })();
 
 Object.assign(window, {
-  Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
+  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,

@@ -1781,16 +1781,14 @@ function writeNotifyEnabled(v) {
   try { localStorage.setItem("notify_enabled", v ? "1" : "0"); } catch {}
 }
 function _setStartRealMs(artist) {
-  // Use FESTIVAL_CONFIG.dayDates to map (day, "HH:MM") → real local Date.
-  const meta = FESTIVAL_CONFIG.dayDates?.[artist.day];
+  // (day, "HH:MM") → the instant the set starts.
+  const meta = _cfgActDayDate(FESTIVAL_CONFIG, artist);
   if (!meta) return null;
   // No reminder without a confirmed time (it used to fall out as NaN by luck).
   if (setTimeStatus(artist) !== "confirmed") return null;
-  const [h, m] = artist.start.split(":").map(Number);
-  const d = new Date(meta.y, meta.m, meta.d, h, m, 0, 0);
-  // Sets before 08:00 are early-morning of the *next* calendar day
-  if (h < 8) d.setDate(d.getDate() + 1);
-  return d.getTime();
+  // The festival's clock, not the phone's: a phone still on another time zone
+  // would otherwise ring hours off.
+  return _wallMs(meta, artist.start, FESTIVAL_CONFIG.tz);
 }
 function useSavedSetReminders(savedIds, enabled) {
   const firedRef = React.useRef(new Set());
@@ -2627,7 +2625,7 @@ function MapScreen({ state, setState }) {
   // Unified sheet handles visibility internally based on stage/meetMode/search state.
 
   return (
-    <Screen bg="var(--paper)" ink="var(--ink)">
+    <ScreenFrame bg="var(--paper)" ink="var(--ink)">
       {/* The board's header: the title, where this map comes from (the same
           posture label as before) and, when location is denied, one line
           that says so. On solid ground, never floating on the artwork. */}
@@ -3672,7 +3670,7 @@ function MapScreen({ state, setState }) {
           }}
         />
       )}
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -4867,6 +4865,8 @@ function RealMap({
   const [styleKey, setStyleKey] = React.useState(() => {
     try { return localStorage.getItem("plursky_real_map_style") || "satellite"; } catch { return "satellite"; }
   });
+  const styleKeyRef = React.useRef(styleKey), shownStyleRef = React.useRef(null);
+  styleKeyRef.current = styleKey;
 
   // Read through a ref so the map-init effect (which runs once) always sees
   // the CURRENT toggle state without listing showLabels as a dependency and
@@ -4960,7 +4960,9 @@ function RealMap({
       }
       if (packModeRef.current && !packStyle) { _fatalNow("No network connection"); return; }
       const center = FESTIVAL_CONFIG.gps;
-      const initialStyle = REAL_MAP_STYLES[styleKey] || REAL_MAP_STYLES.stylized;
+      // The style picked by now, which may not be the one it mounted with.
+      const initialStyle = REAL_MAP_STYLES[styleKeyRef.current] || REAL_MAP_STYLES.stylized;
+      shownStyleRef.current = styleKeyRef.current;
       const map = new maplibregl.Map({
         container: containerRef.current,
         style: packStyle || initialStyle.style || initialStyle.url,
@@ -6144,21 +6146,18 @@ function RealMap({
 
   // Swap the basemap style when the user toggles Stylized / Satellite.
   // styledata listener re-adds overlay layers; markers persist across swaps.
-  // Track whether we've handled the initial styleKey so we don't double-set
-  // the basemap on first mount (constructor already booted with it).
-  const _styleKeyInitRef = React.useRef(styleKey);
+  // Only a style the map is not already showing is set. (Skipping "the first
+  // one" instead also swallowed the first tap back to the opening style.)
   React.useEffect(() => {
     if (!mapRef.current) return;
-    if (_styleKeyInitRef.current === styleKey) {
-      _styleKeyInitRef.current = "__seeded__"; // first run, skip
-      return;
-    }
+    if (shownStyleRef.current === styleKey) return;
     if (packModeRef.current) return;          // the saved pack is street-only
     const cfg = REAL_MAP_STYLES[styleKey];
     if (!cfg) return;
     try {
       _mapLog("[plursky-map] setStyle →", styleKey);
       mapRef.current.setStyle(cfg.style || cfg.url);
+      shownStyleRef.current = styleKey;
     } catch (e) { console.error("[plursky-map] setStyle failed:", e); }
   }, [styleKey]);
 
@@ -6225,7 +6224,7 @@ function RealMap({
           return (
             <button key={k} onClick={() => pickStyle(k)} style={{
               background: on ? "var(--ember)" : "transparent",
-              color: "var(--ink)", border: "none",
+              color: on ? "var(--ink)" : "var(--media-ink)", border: "none",
               padding: "5px 11px", borderRadius: 999,
               fontFamily: "'Geist Mono',monospace", fontSize: 9,
               letterSpacing: 1.3, fontWeight: 700,
@@ -7153,7 +7152,7 @@ function TopDownMap({ avatar, heading, friends, stages, saved = [], showLabels =
               {/* Name + last-seen pill */}
               <div style={{
                 display: "flex", alignItems: "center", gap: 4,
-                background: "rgba(var(--shade-rgb),0.85)", color: "var(--ink)",
+                background: "rgba(var(--shade-rgb),0.85)", color: "var(--media-ink)",
                 border: "1px solid rgba(var(--ink-rgb),0.18)",
                 padding: "2px 7px", borderRadius: 999,
                 fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1, fontWeight: 700,
@@ -7373,7 +7372,7 @@ function GroundPeek({ stage, onClose }) {
         position: "absolute", top: 4, right: 4,
         width: 20, height: 20, borderRadius: 20,
         background: "rgba(var(--shade-rgb),0.85)", border: "1px solid rgba(var(--ink-rgb),0.3)",
-        color: "var(--ink)", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
+        color: "var(--media-ink)", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
         fontSize: 10, padding: 0,
       }}>×</button>
       <div style={{
@@ -7940,7 +7939,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   };
 
   const sendNativeSMS = async () => {
-    const text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : "EDC"} — meet up?`;
+    const text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name} — meet up?`;
     if (navigator.share) {
       try { await navigator.share({ text, title: `to ${friend.name}` }); return; } catch {}
     }

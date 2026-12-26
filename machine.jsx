@@ -73,7 +73,7 @@ function useMachine(machine, key, init, runEffect) {
   const [, render] = React.useReducer(x => x + 1, 0);
   const effectRef = React.useRef(runEffect);
   effectRef.current = runEffect;
-  const send = React.useCallback((type, payload) => {
+  const send = React.useCallback((type, payload = undefined) => {
     const prev = ref.current;
     const next = machine.step(prev, type, payload);
     if (next === prev) return;

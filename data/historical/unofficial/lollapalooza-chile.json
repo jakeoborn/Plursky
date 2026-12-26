@@ -248,5 +248,26 @@
         "DAMIAN “JR. GONG” MARLEY": "Damian Marley"
       }
     }
+  },
+  "lollapalooza-chile-2016": {
+    "festivalId": "lollapalooza-chile",
+    "timezone": "America/Santiago",
+    "rolloverHour": 6,
+    "name": "Lollapalooza Chile 2016",
+    "year": 2016,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2016-03-19",
+        "Saturday"
+      ],
+      [
+        "2016-03-20",
+        "Sunday"
+      ]
+    ],
+    "billedWithoutTime": {
+      "why": "The daily lineup bills Rootz Hi-Fi & M8cky Banton on both days, but the timetable prints no slot for the act."
+    }
   }
 }

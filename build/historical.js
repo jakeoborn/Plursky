@@ -768,7 +768,7 @@ function _HistLibrary({
   };
   var barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
   var n = v => v.toLocaleString("en-US");
-  return React.createElement(Screen, null, React.createElement("div", {
+  return React.createElement(ScreenFrame, null, React.createElement("div", {
     className: "np hist-page",
     "data-past-library": true
   }, React.createElement("div", {
@@ -1099,13 +1099,15 @@ function _HistProvenance({
       var b = p.billedWithoutTime,
         ls = b.lineupSource || {},
         lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+      var on = b.onStage || 0,
+        one = b.acts === 1;
       return React.createElement("p", {
         "data-billed-without-time": true,
         style: {
           margin: 0,
           color: "var(--text-2)"
         }
-      }, b.acts === 1 ? "One act" : `${b.acts} acts`, " on the lineup from ", lsite || "another source", " ", b.acts === 1 ? "is" : "are", " not on that timetable, so ", b.acts === 1 ? "it is" : "they are", " listed under “No set time found”.");
+      }, one ? "One act" : `${b.acts} acts`, " on the lineup from ", lsite || "another source", " ", on && on === b.acts ? `${one ? "has" : "have"} no time on that timetable, so ${one ? "it is listed on its stage" : "they are listed on their stages"} with no time.` : `${one ? "is" : "are"} not on that timetable, so ${on ? `${on} ${on === 1 ? "is" : "are"} listed on ${on === 1 ? "its stage" : "their stages"} with no time and the rest are` : one ? "it is" : "they are"} listed under “No set time found”.`);
     })(), (p.cancelledDays || []).map(c => React.createElement("p", {
       key: c.date,
       "data-cancelled-day": c.date,
@@ -1326,7 +1328,7 @@ function HistoricalEditionView({
   var [idx, retryIdx] = useHistorical("index.json");
   var meta = idx.status === "ready" ? _histListedEditions(idx.data).find(e => e.id === state.pastEdition) : null;
   var back = () => _histBack(state, setState);
-  if (idx.status !== "ready") return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  if (idx.status !== "ready") return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Past festivals",
     onBack: back
   }), React.createElement(_HistStatus, {
@@ -1364,7 +1366,7 @@ function _HistCalendarYear({
 }) {
   var [cal, retry] = useHistorical("scan-calendar.json");
   var entry = cal.status === "ready" ? (cal.data && cal.data.editions || []).find(e => e.id === id) : null;
-  if (cal.status !== "ready") return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  if (cal.status !== "ready") return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Past festivals",
     onBack: back
   }), React.createElement(_HistStatus, {
@@ -1372,7 +1374,7 @@ function _HistCalendarYear({
     retry: retry,
     what: "past festivals"
   }));
-  if (!entry) return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  if (!entry) return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Past festivals",
     onBack: back
   }), React.createElement("p", {
@@ -1382,7 +1384,7 @@ function _HistCalendarYear({
     }
   }, "That edition isn't in the library."));
   var hasPhotos = _histMomentEditionIds().has(entry.id);
-  return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: entry.festivalName,
     sub: String(entry.year),
     onBack: back
@@ -2069,7 +2071,7 @@ function _HistEdition({
       top: at.offsetTop
     });
   };
-  return React.createElement(Screen, null, React.createElement("div", {
+  return React.createElement(ScreenFrame, null, React.createElement("div", {
     className: "np hist-page",
     "data-past-edition": meta.id
   }, React.createElement("div", {

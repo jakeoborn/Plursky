@@ -88,7 +88,7 @@ function SpotifyScreen({
     setSaveFlash(true);
     setTimeout(() => setSaveFlash(false), 2200);
   };
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
@@ -850,51 +850,65 @@ function SpotifyScreen({
     }, srcLabel));
   })))));
 }
-var _INSOMNIAC_FEST = /^(edc|beyond-wonderland|nocturnal-wonderland|escape-|countdown-|dreamstate-|wasteland-|project-glow|hard-summer|lost-in-dreams)/;
-function _isInsomniacFest() {
-  var c = window.FESTIVAL_CONFIG || (typeof FESTIVAL_CONFIG !== "undefined" ? FESTIVAL_CONFIG : {}) || {};
-  var ev = c.officialEvent || {};
-  return _INSOMNIAC_FEST.test(c.id || "") || /insomniac\.com/.test(ev.url || "");
+function safetyLinks() {
+  var c = window.FESTIVAL_CONFIG || {};
+  var own = (window.PLURSKY_FESTIVAL_SAFETY || {})[String(c.id || "").replace(/-\d{4}$/, "")] || {
+    kind: "none"
+  };
+  var site = (c.officialEvent || {}).website;
+  var rows = [];
+  if (own.kind === "safety") {
+    rows.push({
+      id: "guide",
+      icon: "shield",
+      title: "Health & safety",
+      sub: "Medical help and staying safe, from the festival itself.",
+      href: own.url
+    });
+  } else if (own.kind === "guide") {
+    rows.push({
+      id: "guide",
+      icon: "shield",
+      title: "Festival guide",
+      sub: "Entry and visitor information, from the festival itself.",
+      href: own.url
+    });
+  } else if (site) {
+    rows.push({
+      id: "guide",
+      icon: "shield",
+      title: "Official site",
+      sub: "Check here for entry and safety details before you go.",
+      href: site
+    });
+  }
+  if (own.ground) {
+    rows.push({
+      id: "ground",
+      icon: "people",
+      title: "Ground Control",
+      sub: "The team in purple shirts. Flag them down if you or a friend needs a hand.",
+      href: "https://www.insomniac.com/ground-control-and-hx/"
+    });
+  }
+  if ((window.AMENITIES || []).some(a => a.type === "med")) {
+    rows.push({
+      id: "medical",
+      icon: "med",
+      title: "Medical",
+      sub: "Find the medical tents on the festival map.",
+      tab: "map"
+    });
+  }
+  rows.push({
+    id: "dancesafe",
+    icon: "info",
+    title: "DanceSafe",
+    sub: "Drug information and harm reduction. Independent nonprofit.",
+    href: "https://dancesafe.org/"
+  });
+  return rows;
 }
-var SAFETY_LINKS = [{
-  id: "ground",
-  insomniac: true,
-  title: "Ground Control",
-  sub: "Free water · cool down · friendly faces. Look for the high-vis vests.",
-  color: "var(--horizon)",
-  icon: "shield",
-  href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/"
-}, {
-  id: "amnesty",
-  insomniac: true,
-  title: "Amnesty Boxes",
-  sub: "Drop unwanted substances at any entrance. No questions, no consequences.",
-  color: "var(--ember-ink)",
-  icon: "amnesty",
-  href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/"
-}, {
-  id: "dancesafe",
-  title: "DanceSafe",
-  sub: "Harm-reduction guides and peer support. Independent nonprofit.",
-  color: "var(--signal-ink)",
-  icon: "info",
-  href: "https://dancesafe.org"
-}, {
-  id: "consent",
-  insomniac: true,
-  title: "Consent Reporting",
-  sub: "Report anonymously. Insomniac Cares + 24/7 confidential line.",
-  color: "var(--ink)",
-  icon: "consent",
-  href: "https://insomniac.com/cares"
-}, {
-  id: "medical",
-  title: "Medical",
-  sub: "Find the medical tents on the festival map.",
-  color: "var(--alert)",
-  icon: "med",
-  tab: "map"
-}];
 function SafetyIcon({
   kind,
   color
@@ -913,26 +927,6 @@ function SafetyIcon({
     d: "M12 3 L20 6 V12 C20 17 16 20.5 12 22 C8 20.5 4 17 4 12 V6 Z"
   }), React.createElement("path", {
     d: "M9 12 L11 14 L15 10"
-  }));
-  if (kind === "amnesty") return React.createElement("svg", {
-    width: "20",
-    height: "20",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: stroke,
-    strokeWidth: "1.6",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
-  }, React.createElement("rect", {
-    x: "4",
-    y: "8",
-    width: "16",
-    height: "12",
-    rx: "1.5"
-  }), React.createElement("path", {
-    d: "M8 8 V6 a4 4 0 0 1 8 0 V8"
-  }), React.createElement("path", {
-    d: "M9 14 H15"
   }));
   if (kind === "info") return React.createElement("svg", {
     width: "20",
@@ -954,7 +948,7 @@ function SafetyIcon({
     r: "0.7",
     fill: stroke
   }));
-  if (kind === "consent") return React.createElement("svg", {
+  if (kind === "people") return React.createElement("svg", {
     width: "20",
     height: "20",
     viewBox: "0 0 24 24",
@@ -963,10 +957,16 @@ function SafetyIcon({
     strokeWidth: "1.6",
     strokeLinecap: "round",
     strokeLinejoin: "round"
-  }, React.createElement("path", {
-    d: "M21 12 a9 9 0 1 1-3-6.7"
+  }, React.createElement("circle", {
+    cx: "9",
+    cy: "8",
+    r: "3.5"
   }), React.createElement("path", {
-    d: "M21 4 V10 H15"
+    d: "M2.5 20 a6.5 6.5 0 0 1 13 0"
+  }), React.createElement("path", {
+    d: "M16 4.8 a3.5 3.5 0 0 1 0 6.4"
+  }), React.createElement("path", {
+    d: "M18 14 a6.5 6.5 0 0 1 3.5 6"
   }));
   if (kind === "med") return React.createElement("svg", {
     width: "20",
@@ -993,8 +993,7 @@ function SafetyCards({
   state,
   setState
 }) {
-  var insomniac = _isInsomniacFest();
-  var links = SAFETY_LINKS.filter(it => (insomniac || !it.insomniac) && (it.id !== "medical" || state && setState));
+  var links = safetyLinks().filter(it => it.id !== "medical" || state && setState);
   return React.createElement("div", {
     style: {
       display: "flex",
@@ -1926,6 +1925,7 @@ function _videoDuration(blob) {
       v.onloadedmetadata = () => done(v.duration);
       v.onerror = () => done(null);
       v.src = url;
+      setTimeout(() => done(null), 8000);
     } catch {
       resolve(null);
     }
@@ -2689,7 +2689,7 @@ function _TapToPlayVideo({
       height: 52,
       borderRadius: 52,
       background: "rgba(var(--shade-rgb),0.5)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -4409,7 +4409,7 @@ function MomentLightbox({
       fontSize: 12,
       lineHeight: 1.4
     }
-  }, "This clip's date was unverified, but its song is ", recovery.name, "'s and they played once — night ", recovery.night, STAGES.find(s => s.id === recovery.stage)?.name ? ` at ${STAGES.find(s => s.id === recovery.stage).name}` : "", ". File it there?")), moments.length > 1 && React.createElement("div", {
+  }, "This clip's date was unverified, but its song is ", recovery.name, "'s and they played once — night ", recovery.night, STAGES.find(s => s.id === recovery.stage)?.name ? ` at ${STAGES.find(s => s.id === recovery.stage)?.name}` : "", ". File it there?")), moments.length > 1 && React.createElement("div", {
     className: "no-scrollbar",
     style: {
       display: "flex",
@@ -4541,7 +4541,7 @@ function _LightboxVideo({
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       fontSize: 26,
       paddingLeft: playing ? 0 : 4,
       transition: "opacity .2s",
@@ -4568,7 +4568,7 @@ function _LightboxVideo({
       borderRadius: 38,
       background: "rgba(var(--shade-rgb),0.5)",
       border: "none",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       fontSize: 15,
       cursor: "pointer",
       display: "flex",
@@ -6063,7 +6063,7 @@ function AddMomentForm({
       height: 28,
       borderRadius: 999,
       background: "rgba(var(--shade-rgb),0.55)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       border: "none",
       cursor: "pointer",
       fontSize: 14,
@@ -6936,7 +6936,7 @@ function ImportReview({
     onApply: apply
   }));
 }
-function StorageManager({
+function MomentStorage({
   all,
   onChange
 }) {
@@ -7644,7 +7644,7 @@ function MemoryReel({
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       fontSize: 24
     }
   }, "❚❚"))) : React.createElement("div", {
@@ -7893,7 +7893,7 @@ function _MemoryStoryBeat({
       height: 52,
       borderRadius: 52,
       background: "rgba(var(--shade-rgb),0.5)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -8326,7 +8326,7 @@ function _GridTile({
       alignItems: "center",
       gap: 3,
       background: "rgba(var(--shade-rgb),0.6)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       fontSize: 8,
       letterSpacing: 0.5,
       fontWeight: 700,
@@ -8682,7 +8682,7 @@ function _PhotoPin({
       display: "inline-flex",
       alignItems: "center",
       background: "rgba(var(--shade-rgb),0.62)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       fontSize: 7,
       fontWeight: 800,
       padding: "1px 4px",
@@ -10809,7 +10809,7 @@ function MemoriesScreen({
       cancelled = true;
     };
   }, [everyMoment, autoOn]);
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, review && React.createElement(ImportReview, {
     results: review,
@@ -12018,7 +12018,7 @@ function MemoriesScreen({
       night: d.n,
       savedNightArtists: savedNightArtists
     })));
-  }), manage && React.createElement(StorageManager, {
+  }), manage && React.createElement(MomentStorage, {
     all: all,
     onChange: () => setAll(_readMoments())
   })));
@@ -12337,7 +12337,7 @@ function MeScreen({
     licenseUrl: _passRec.licenseUrl,
     changes: _passRec.changes
   } : null;
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
@@ -12600,6 +12600,7 @@ function MeScreen({
     strokeLinejoin: "round"
   }, a.icon)), React.createElement("span", {
     "data-fit-words": true,
+    "data-fixed-type": true,
     style: {
       font: "500 13px/1.25 var(--f-ui)",
       color: "var(--ink-2)",
@@ -12968,7 +12969,7 @@ function MeScreen({
       marginTop: 4,
       marginBottom: 12
     }
-  }, _isInsomniacFest() ? "On-site teams. No questions asked." : "Medical help on site, and where to read up first."), React.createElement(SafetyCards, {
+  }, "Where to get help, and what to read before you go."), React.createElement(SafetyCards, {
     state: state,
     setState: setState
   })), (() => {
@@ -16638,6 +16639,369 @@ function HeroCards({
     }
   }, "Export full collection")))));
 }
+function _RecapVideoCard({
+  recap,
+  CFG
+}) {
+  var [vidTemplate, setVidTemplate] = React.useState("highlight");
+  var [vidPlusOpen, setVidPlusOpen] = React.useState(false);
+  var [vidFormat, setVidFormat] = React.useState("story");
+  var [vidState, setVidState] = React.useState("idle");
+  var [trackQuery, setTrackQuery] = React.useState("");
+  var [trackResults, setTrackResults] = React.useState([]);
+  var [selectedTrack, setSelectedTrack] = React.useState(null);
+  var [previewAudio, setPreviewAudio] = React.useState(null);
+  var [searching, setSearching] = React.useState(false);
+  var searchTracks = async q => {
+    if (!q || q.length < 2) {
+      setTrackResults([]);
+      return;
+    }
+    setSearching(true);
+    try {
+      var token = localStorage.getItem("spotify_token");
+      if (token) {
+        var res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, {
+          headers: {
+            Authorization: `Bearer ${token}`
+          }
+        });
+        if (res.ok) {
+          var d = await res.json();
+          setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
+        }
+      } else {
+        setTrackResults([]);
+      }
+    } catch {}
+    setSearching(false);
+  };
+  var togglePreview = url => {
+    if (previewAudio) {
+      previewAudio.pause();
+      setPreviewAudio(null);
+    }
+    if (previewAudio?.src === url) return;
+    var a = new Audio(url);
+    a.play().catch(() => {});
+    setPreviewAudio(a);
+  };
+  return React.createElement(RecapCard, {
+    kicker: "RECAP VIDEO",
+    paper: "#1a120d",
+    accent: "#fff"
+  }, React.createElement("div", {
+    className: "serif",
+    style: {
+      fontSize: 28,
+      lineHeight: 1.05,
+      color: "var(--ink)",
+      letterSpacing: -0.3
+    }
+  }, "Turn your memories into a", " ", React.createElement("span", {
+    style: {
+      fontStyle: "italic",
+      color: "var(--signal-ink)"
+    }
+  }, "video"), "."), React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 6,
+      marginTop: 12
+    }
+  }, ["highlight", "diary", "ditl"].map(t => {
+    var locked = t !== "highlight" && !_isPlusSub();
+    return React.createElement("button", {
+      key: t,
+      onClick: () => locked ? setVidPlusOpen(true) : setVidTemplate(t),
+      className: "mono",
+      style: {
+        padding: "5px 10px",
+        borderRadius: 999,
+        cursor: "pointer",
+        border: "none",
+        background: vidTemplate === t ? "var(--signal)" : "rgba(var(--ink-rgb),0.1)",
+        color: vidTemplate === t ? "var(--ink)" : locked ? "rgba(var(--ink-rgb),0.25)" : "rgba(var(--ink-rgb),0.5)",
+        fontSize: 9,
+        letterSpacing: 1.2,
+        fontWeight: 700,
+        opacity: locked ? 0.6 : 1
+      }
+    }, t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE", locked ? "" : "");
+  })), vidPlusOpen && React.createElement(PlusSheet, {
+    feature: typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles",
+    onClose: () => setVidPlusOpen(false)
+  }), React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 9,
+      color: "var(--text-3)",
+      marginTop: 8,
+      letterSpacing: 1
+    }
+  }, vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."), React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 6,
+      marginTop: 12,
+      alignItems: "center"
+    }
+  }, [["story", "📱 STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => React.createElement("button", {
+    key: f,
+    onClick: () => setVidFormat(f),
+    className: "mono",
+    style: {
+      padding: "5px 10px",
+      borderRadius: 999,
+      cursor: "pointer",
+      border: vidFormat === f ? "1px solid var(--signal)" : "1px solid rgba(var(--ink-rgb),0.15)",
+      background: vidFormat === f ? "rgba(var(--signal-rgb),0.35)" : "transparent",
+      color: vidFormat === f ? "var(--ink)" : "rgba(var(--ink-rgb),0.5)",
+      fontSize: 9,
+      letterSpacing: 1.2,
+      fontWeight: 700
+    }
+  }, label)), React.createElement("span", {
+    className: "mono",
+    style: {
+      fontSize: 8,
+      color: "var(--text-3)",
+      letterSpacing: 1
+    }
+  }, vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED")), React.createElement("div", {
+    style: {
+      marginTop: 14
+    }
+  }, React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 9,
+      letterSpacing: 1.2,
+      color: "var(--text-3)",
+      marginBottom: 6
+    }
+  }, "🎵 ", selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("button", {
+    "data-plus-soundtrack": true,
+    onClick: () => setVidPlusOpen("custom soundtrack"),
+    className: "mono",
+    style: {
+      display: "block",
+      width: "100%",
+      minHeight: 44,
+      padding: "8px 12px",
+      borderRadius: 10,
+      background: "rgba(var(--ink-rgb),0.04)",
+      border: "1px solid rgba(var(--ink-rgb),0.08)",
+      color: "var(--text-2)",
+      fontSize: 10,
+      textAlign: "center",
+      cursor: "pointer",
+      fontFamily: "inherit"
+    }
+  }, "Pick your own soundtrack with Plursky+ ›") : selectedTrack ? React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 10,
+      padding: "8px 10px",
+      borderRadius: 10,
+      background: "rgba(var(--signal-rgb),0.2)"
+    }
+  }, selectedTrack.album?.images?.[0]?.url && React.createElement("img", {
+    src: selectedTrack.album.images[0].url,
+    alt: "",
+    style: {
+      width: 32,
+      height: 32,
+      borderRadius: 6
+    }
+  }), React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, React.createElement("div", {
+    style: {
+      fontSize: 13,
+      color: "var(--ink)",
+      whiteSpace: "nowrap",
+      overflow: "hidden",
+      textOverflow: "ellipsis"
+    }
+  }, selectedTrack.name), React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 9,
+      color: "var(--text-3)"
+    }
+  }, selectedTrack.artists?.[0]?.name)), React.createElement("button", {
+    onClick: () => {
+      setSelectedTrack(null);
+      if (previewAudio) {
+        previewAudio.pause();
+        setPreviewAudio(null);
+      }
+    },
+    "aria-label": "Remove song",
+    className: "mono",
+    style: {
+      background: "none",
+      border: "none",
+      color: "var(--text-3)",
+      cursor: "pointer",
+      fontSize: 14,
+      padding: "4px"
+    }
+  }, "×")) : !localStorage.getItem("spotify_token") ? React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 9,
+      letterSpacing: 1.2,
+      color: "var(--text-3)"
+    }
+  }, "SONG SEARCH IS OFF FOR NOW") : React.createElement(React.Fragment, null, React.createElement("input", {
+    type: "text",
+    value: trackQuery,
+    onChange: e => {
+      setTrackQuery(e.target.value);
+      searchTracks(e.target.value);
+    },
+    placeholder: "Search for a song…",
+    style: {
+      width: "100%",
+      padding: "8px 12px",
+      borderRadius: 10,
+      background: "rgba(var(--ink-rgb),0.08)",
+      border: "1px solid rgba(var(--ink-rgb),0.1)",
+      color: "var(--ink)",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 10,
+      outline: "none"
+    }
+  }), trackResults.length > 0 && React.createElement("div", {
+    style: {
+      marginTop: 6,
+      display: "flex",
+      flexDirection: "column",
+      gap: 4
+    }
+  }, trackResults.map((tr, i) => React.createElement("button", {
+    key: i,
+    onClick: () => {
+      setSelectedTrack(tr);
+      setTrackResults([]);
+      setTrackQuery("");
+      togglePreview(tr.preview_url);
+    },
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 8,
+      padding: "6px 8px",
+      borderRadius: 8,
+      background: "rgba(var(--ink-rgb),0.05)",
+      border: "none",
+      cursor: "pointer",
+      textAlign: "left",
+      width: "100%"
+    }
+  }, tr.album?.images?.[0]?.url && React.createElement("img", {
+    src: tr.album.images[0].url,
+    alt: "",
+    style: {
+      width: 28,
+      height: 28,
+      borderRadius: 4
+    }
+  }), React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, React.createElement("div", {
+    style: {
+      fontSize: 12,
+      color: "var(--ink)",
+      whiteSpace: "nowrap",
+      overflow: "hidden",
+      textOverflow: "ellipsis"
+    }
+  }, tr.name), React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 8,
+      color: "var(--text-3)"
+    }
+  }, tr.artists?.[0]?.name)), React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 8,
+      color: "var(--signal-ink)"
+    }
+  }, "▶")))), searching && React.createElement("div", {
+    className: "mono",
+    style: {
+      fontSize: 9,
+      color: "var(--text-3)",
+      marginTop: 4
+    }
+  }, "Searching…"))), React.createElement("button", {
+    disabled: vidState === "rendering",
+    onClick: async () => {
+      if (previewAudio) {
+        previewAudio.pause();
+        setPreviewAudio(null);
+      }
+      setVidState("rendering");
+      var all = [];
+      try {
+        var raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
+        for (var n of Object.keys(raw)) for (var m of raw[n] || []) all.push(m);
+      } catch {}
+      var audioUrl = selectedTrack?.preview_url || null;
+      if (!audioUrl) {
+        try {
+          var mine = (window._collectMomentSongs?.() || [])[0];
+          if (mine) {
+            var r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim());
+            audioUrl = r?.url;
+          }
+        } catch {}
+      }
+      if (!audioUrl && recap.topByPop?.name) {
+        try {
+          var _r3 = await fetchPreviewUrl(recap.topByPop.name);
+          audioUrl = _r3?.url;
+        } catch {}
+      }
+      await window._shareRecapVideo?.({
+        moments: all,
+        audioUrl,
+        template: vidTemplate,
+        format: vidFormat,
+        recap,
+        title: "My Weekend",
+        subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
+        accent: "#6D28D9"
+      });
+      setVidState("idle");
+    },
+    className: "mono",
+    style: {
+      width: "100%",
+      marginTop: 14,
+      padding: "13px",
+      background: vidState === "rendering" ? "rgba(var(--signal-rgb),0.4)" : "linear-gradient(135deg, var(--signal), var(--signal))",
+      color: "var(--ink)",
+      border: "none",
+      borderRadius: 12,
+      cursor: vidState === "rendering" ? "wait" : "pointer",
+      fontSize: 10,
+      letterSpacing: 1.4,
+      fontWeight: 700
+    }
+  }, vidState === "rendering" ? "⏳ RENDERING…" : "🎬 CREATE RECAP VIDEO"));
+}
 function RecapScreen({
   state,
   setState
@@ -16706,7 +17070,7 @@ function RecapScreen({
   if (recap.setsCount === 0 && recap.momentsCount === 0) {
     var archive = typeof _readArchive === "function" ? _readArchive() : {};
     var archived = Object.values(archive).filter(f => f.id !== CFG.id);
-    return React.createElement(Screen, {
+    return React.createElement(ScreenFrame, {
       bg: "var(--paper)"
     }, React.createElement("div", {
       style: {
@@ -16767,7 +17131,7 @@ function RecapScreen({
       archive: archived
     })));
   }
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper-2)"
   }, React.createElement("div", {
     style: {
@@ -17387,366 +17751,10 @@ function RecapScreen({
       fontWeight: 700,
       cursor: "pointer"
     }
-  }, "🎬 GIF"))), recap.momentsCount >= 3 && (() => {
-    var [vidTemplate, setVidTemplate] = React.useState("highlight");
-    var [vidPlusOpen, setVidPlusOpen] = React.useState(false);
-    var [vidFormat, setVidFormat] = React.useState("story");
-    var [vidState, setVidState] = React.useState("idle");
-    var [trackQuery, setTrackQuery] = React.useState("");
-    var [trackResults, setTrackResults] = React.useState([]);
-    var [selectedTrack, setSelectedTrack] = React.useState(null);
-    var [previewAudio, setPreviewAudio] = React.useState(null);
-    var [searching, setSearching] = React.useState(false);
-    var searchTracks = async q => {
-      if (!q || q.length < 2) {
-        setTrackResults([]);
-        return;
-      }
-      setSearching(true);
-      try {
-        var token = localStorage.getItem("spotify_token");
-        if (token) {
-          var res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, {
-            headers: {
-              Authorization: `Bearer ${token}`
-            }
-          });
-          if (res.ok) {
-            var d = await res.json();
-            setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
-          }
-        } else {
-          setTrackResults([]);
-        }
-      } catch {}
-      setSearching(false);
-    };
-    var togglePreview = url => {
-      if (previewAudio) {
-        previewAudio.pause();
-        setPreviewAudio(null);
-      }
-      if (previewAudio?.src === url) return;
-      var a = new Audio(url);
-      a.play().catch(() => {});
-      setPreviewAudio(a);
-    };
-    return React.createElement(RecapCard, {
-      kicker: "RECAP VIDEO",
-      paper: "#1a120d",
-      accent: "#fff"
-    }, React.createElement("div", {
-      className: "serif",
-      style: {
-        fontSize: 28,
-        lineHeight: 1.05,
-        color: "var(--ink)",
-        letterSpacing: -0.3
-      }
-    }, "Turn your memories into a", " ", React.createElement("span", {
-      style: {
-        fontStyle: "italic",
-        color: "var(--signal-ink)"
-      }
-    }, "video"), "."), React.createElement("div", {
-      style: {
-        display: "flex",
-        gap: 6,
-        marginTop: 12
-      }
-    }, ["highlight", "diary", "ditl"].map(t => {
-      var locked = t !== "highlight" && !_isPlusSub();
-      return React.createElement("button", {
-        key: t,
-        onClick: () => locked ? setVidPlusOpen(true) : setVidTemplate(t),
-        className: "mono",
-        style: {
-          padding: "5px 10px",
-          borderRadius: 999,
-          cursor: "pointer",
-          border: "none",
-          background: vidTemplate === t ? "var(--signal)" : "rgba(var(--ink-rgb),0.1)",
-          color: vidTemplate === t ? "var(--ink)" : locked ? "rgba(var(--ink-rgb),0.25)" : "rgba(var(--ink-rgb),0.5)",
-          fontSize: 9,
-          letterSpacing: 1.2,
-          fontWeight: 700,
-          opacity: locked ? 0.6 : 1
-        }
-      }, t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE", locked ? "" : "");
-    })), vidPlusOpen && React.createElement(PlusSheet, {
-      feature: typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles",
-      onClose: () => setVidPlusOpen(false)
-    }), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        color: "var(--text-3)",
-        marginTop: 8,
-        letterSpacing: 1
-      }
-    }, vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."), React.createElement("div", {
-      style: {
-        display: "flex",
-        gap: 6,
-        marginTop: 12,
-        alignItems: "center"
-      }
-    }, [["story", "📱 STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => React.createElement("button", {
-      key: f,
-      onClick: () => setVidFormat(f),
-      className: "mono",
-      style: {
-        padding: "5px 10px",
-        borderRadius: 999,
-        cursor: "pointer",
-        border: vidFormat === f ? "1px solid var(--signal)" : "1px solid rgba(var(--ink-rgb),0.15)",
-        background: vidFormat === f ? "rgba(var(--signal-rgb),0.35)" : "transparent",
-        color: vidFormat === f ? "var(--ink)" : "rgba(var(--ink-rgb),0.5)",
-        fontSize: 9,
-        letterSpacing: 1.2,
-        fontWeight: 700
-      }
-    }, label)), React.createElement("span", {
-      className: "mono",
-      style: {
-        fontSize: 8,
-        color: "var(--text-3)",
-        letterSpacing: 1
-      }
-    }, vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED")), React.createElement("div", {
-      style: {
-        marginTop: 14
-      }
-    }, React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        letterSpacing: 1.2,
-        color: "var(--text-3)",
-        marginBottom: 6
-      }
-    }, "🎵 ", selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("button", {
-      "data-plus-soundtrack": true,
-      onClick: () => setVidPlusOpen("custom soundtrack"),
-      className: "mono",
-      style: {
-        display: "block",
-        width: "100%",
-        minHeight: 44,
-        padding: "8px 12px",
-        borderRadius: 10,
-        background: "rgba(var(--ink-rgb),0.04)",
-        border: "1px solid rgba(var(--ink-rgb),0.08)",
-        color: "var(--text-2)",
-        fontSize: 10,
-        textAlign: "center",
-        cursor: "pointer",
-        fontFamily: "inherit"
-      }
-    }, "Pick your own soundtrack with Plursky+ ›") : selectedTrack ? React.createElement("div", {
-      style: {
-        display: "flex",
-        alignItems: "center",
-        gap: 10,
-        padding: "8px 10px",
-        borderRadius: 10,
-        background: "rgba(var(--signal-rgb),0.2)"
-      }
-    }, selectedTrack.album?.images?.[0]?.url && React.createElement("img", {
-      src: selectedTrack.album.images[0].url,
-      alt: "",
-      style: {
-        width: 32,
-        height: 32,
-        borderRadius: 6
-      }
-    }), React.createElement("div", {
-      style: {
-        flex: 1,
-        minWidth: 0
-      }
-    }, React.createElement("div", {
-      style: {
-        fontSize: 13,
-        color: "var(--ink)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis"
-      }
-    }, selectedTrack.name), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        color: "var(--text-3)"
-      }
-    }, selectedTrack.artists?.[0]?.name)), React.createElement("button", {
-      onClick: () => {
-        setSelectedTrack(null);
-        if (previewAudio) {
-          previewAudio.pause();
-          setPreviewAudio(null);
-        }
-      },
-      "aria-label": "Remove song",
-      className: "mono",
-      style: {
-        background: "none",
-        border: "none",
-        color: "var(--text-3)",
-        cursor: "pointer",
-        fontSize: 14,
-        padding: "4px"
-      }
-    }, "×")) : !localStorage.getItem("spotify_token") ? React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        letterSpacing: 1.2,
-        color: "var(--text-3)"
-      }
-    }, "SONG SEARCH IS OFF FOR NOW") : React.createElement(React.Fragment, null, React.createElement("input", {
-      type: "text",
-      value: trackQuery,
-      onChange: e => {
-        setTrackQuery(e.target.value);
-        searchTracks(e.target.value);
-      },
-      placeholder: "Search for a song…",
-      style: {
-        width: "100%",
-        padding: "8px 12px",
-        borderRadius: 10,
-        background: "rgba(var(--ink-rgb),0.08)",
-        border: "1px solid rgba(var(--ink-rgb),0.1)",
-        color: "var(--ink)",
-        fontFamily: "Geist Mono, monospace",
-        fontSize: 10,
-        outline: "none"
-      }
-    }), trackResults.length > 0 && React.createElement("div", {
-      style: {
-        marginTop: 6,
-        display: "flex",
-        flexDirection: "column",
-        gap: 4
-      }
-    }, trackResults.map((tr, i) => React.createElement("button", {
-      key: i,
-      onClick: () => {
-        setSelectedTrack(tr);
-        setTrackResults([]);
-        setTrackQuery("");
-        togglePreview(tr.preview_url);
-      },
-      style: {
-        display: "flex",
-        alignItems: "center",
-        gap: 8,
-        padding: "6px 8px",
-        borderRadius: 8,
-        background: "rgba(var(--ink-rgb),0.05)",
-        border: "none",
-        cursor: "pointer",
-        textAlign: "left",
-        width: "100%"
-      }
-    }, tr.album?.images?.[0]?.url && React.createElement("img", {
-      src: tr.album.images[0].url,
-      alt: "",
-      style: {
-        width: 28,
-        height: 28,
-        borderRadius: 4
-      }
-    }), React.createElement("div", {
-      style: {
-        flex: 1,
-        minWidth: 0
-      }
-    }, React.createElement("div", {
-      style: {
-        fontSize: 12,
-        color: "var(--ink)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis"
-      }
-    }, tr.name), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 8,
-        color: "var(--text-3)"
-      }
-    }, tr.artists?.[0]?.name)), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 8,
-        color: "var(--signal-ink)"
-      }
-    }, "▶")))), searching && React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        color: "var(--text-3)",
-        marginTop: 4
-      }
-    }, "Searching…"))), React.createElement("button", {
-      disabled: vidState === "rendering",
-      onClick: async () => {
-        if (previewAudio) {
-          previewAudio.pause();
-          setPreviewAudio(null);
-        }
-        setVidState("rendering");
-        var all = [];
-        try {
-          var raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
-          for (var n of Object.keys(raw)) for (var m of raw[n] || []) all.push(m);
-        } catch {}
-        var audioUrl = selectedTrack?.preview_url || null;
-        if (!audioUrl) {
-          try {
-            var mine = (window._collectMomentSongs?.() || [])[0];
-            if (mine) {
-              var r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim());
-              audioUrl = r?.url;
-            }
-          } catch {}
-        }
-        if (!audioUrl && recap.topByPop?.name) {
-          try {
-            var _r3 = await fetchPreviewUrl(recap.topByPop.name);
-            audioUrl = _r3?.url;
-          } catch {}
-        }
-        await window._shareRecapVideo?.({
-          moments: all,
-          audioUrl,
-          template: vidTemplate,
-          format: vidFormat,
-          recap,
-          title: "My Weekend",
-          subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
-          accent: "#6D28D9"
-        });
-        setVidState("idle");
-      },
-      className: "mono",
-      style: {
-        width: "100%",
-        marginTop: 14,
-        padding: "13px",
-        background: vidState === "rendering" ? "rgba(var(--signal-rgb),0.4)" : "linear-gradient(135deg, var(--signal), var(--signal))",
-        color: "var(--ink)",
-        border: "none",
-        borderRadius: 12,
-        cursor: vidState === "rendering" ? "wait" : "pointer",
-        fontSize: 10,
-        letterSpacing: 1.4,
-        fontWeight: 700
-      }
-    }, vidState === "rendering" ? "⏳ RENDERING…" : "🎬 CREATE RECAP VIDEO"));
-  })(), recap.genreBreakdown?.length > 0 && React.createElement(RecapCard, {
+  }, "🎬 GIF"))), recap.momentsCount >= 3 && React.createElement(_RecapVideoCard, {
+    recap: recap,
+    CFG: CFG
+  }), recap.genreBreakdown?.length > 0 && React.createElement(RecapCard, {
     kicker: "YOUR GENRE MIX",
     paper: "var(--paper)"
   }, React.createElement("div", {

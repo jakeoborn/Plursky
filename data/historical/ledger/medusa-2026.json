@@ -1,26 +1,25 @@
 {
   "id": "medusa-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "abc.es",
-    "url": "https://www.abc.es/espana/comunidad-valenciana/medusa-festival-2026-cartel-artistas-horario-conciertos-20260813115018-nt.html",
-    "title": "Medusa Festival 2026: cartel, artistas, horario de los conciertos y cómo llegar a la playa de Cullera",
-    "publisher": "ABC",
-    "published": "2026-08-13",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "dd8fb98d3fa4d168341c3456ed5356b968b873100e91afc4e450a13b88d6d235",
-    "bytes": 3634
+    "kind": "fan_timetable",
+    "site": "festapp.io",
+    "url": "https://festapp.io/festivals/medusa-festival/2026",
+    "title": "Medusa Sunbeach Festival 2026 - Lineup, Set Times, Dates & Tickets",
+    "publisher": "FEST App",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "e4d7249a5aeb73aa0c7154e4fdc223ed6bdcab4bc7b9ac224b2d50fbb59c95d5",
+    "bytes": 9662
   },
   "printed": {
     "days": {
-      "1": "Jueves 13 de agosto",
-      "2": "Viernes 14 de agosto",
-      "3": "Sábado 15 de agosto",
-      "4": "Domingo 16 de agosto"
+      "1": "13 August",
+      "2": "14 August",
+      "3": "15 August",
+      "4": "16 August"
     }
   },
   "datesFrom": {
@@ -32,11 +31,67 @@
     "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-bate-record-cierra-185000-asistentes-fin-semana-desafio-meteorologico-20260817114508.html",
     "published": "2026-08-17"
   },
-  "note": "ABC's opening-day guide naming the main acts of each of the four days (about 45 of some 150 billed); the census notes Carl Cox's Saturday set was dropped after a flight problem, which this article, written before, still lists.",
-  "verified": {
-    "billings": 43,
-    "inSourceText": true
+  "note": "A festival app's schedule. It also lists 47 acts with no stage or time.",
+  "billingSpellings": {
+    "Olivier Heldens": "Oliver Heldens"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The timetable's misspelling of an act its own lineup bills.",
+  "excluded": [
+    {
+      "day": 4,
+      "stage": "Apsaras by Negrita",
+      "start": "23:10",
+      "end": "00:00",
+      "billing": "TBA",
+      "why": "no performer was billed"
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable gives some acts the lineup billed no set time; they are kept from the lineup with no time.",
+    "sameAs": {
+      "Relajita": "Relajadita"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "abc.es",
+        "url": "https://www.abc.es/espana/comunidad-valenciana/medusa-festival-2026-cartel-artistas-horario-conciertos-20260813115018-nt.html",
+        "title": "Medusa Festival 2026: cartel, artistas, horario de los conciertos y cómo llegar a la playa de Cullera",
+        "publisher": "ABC",
+        "published": "2026-08-13",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "partial",
+        "sha256": "dd8fb98d3fa4d168341c3456ed5356b968b873100e91afc4e450a13b88d6d235",
+        "bytes": 3634
+      },
+      "dates": "2026-08-13..2026-08-16",
+      "sheetSha256": "c214190ee028c980f2f7c7d6ae5f502bbbc2c77e87c9f8e76150c05369fd39a9"
+    },
+    "acts": [
+      {
+        "billing": "Michael Rod",
+        "day": 1
+      },
+      {
+        "billing": "Lola Bozzano",
+        "day": 4
+      }
+    ]
+  },
+  "verified": {
+    "billings": 122,
+    "inSourceText": true,
+    "sets": 131
+  },
+  "stageOrder": [
+    "Beach Club by Idealista",
+    "Beyond by Pepsi",
+    "The Club by Vertigo Plato o Plomo",
+    "Arcade Land by Budweiser",
+    "Resonance by Cutty Sark",
+    "Apsaras by Negrita",
+    "No set time found"
+  ],
   "dropped": []
 }

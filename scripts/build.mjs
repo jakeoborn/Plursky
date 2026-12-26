@@ -5,7 +5,7 @@
 // runs the compile first. Pages serves build/ straight out of the repo and
 // the iOS shell bundles dist/build/ — one output directory, two consumers,
 // and neither can drift because both come from this one step.
-import { cp, mkdir, rm, readdir } from 'node:fs/promises';
+import { cp, mkdir, rm, readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -33,6 +33,7 @@ const COPY = [
   // Credits ledger only: festival-gallery/ photos are not bundled; the app
   // loads them from plursky.com (home.jsx festivalGallerySrc).
   'data/festival-gallery.js',
+  'data/festival-safety.js',
   'data/world-dots.js',
   'data/plan-share-contract.js',
   // The Artists directory and career slices: shipped, loaded on demand, never precached.
@@ -117,8 +118,11 @@ if (!buildFiles.length) {
 const geoPlateFiles = existsSync(path.join(root, 'geo-maps'))
   ? (await readdir(path.join(root, 'geo-maps'))).filter(f => /\.webp$/i.test(f)).map(f => path.join('geo-maps', f)) : [];
 
+// Whole-catalog photos (`online` ledger rows) stay on plursky.com: the native app
+// loads them from there (getPermanentArtistImage), so they don't double its size.
+const onlinePhotos = new Set(JSON.parse(await readFile(path.join(root, 'data/artist-photos/ledger.json'), 'utf8')).filter(r => r.online).map(r => r.asset));
 const artistPhotoFiles = existsSync(path.join(root, 'artist-photos'))
-  ? (await readdir(path.join(root, 'artist-photos'))).filter(f => /\.(webp|png|jpg)$/.test(f)).map(f => path.join('artist-photos', f)) : [];
+  ? (await readdir(path.join(root, 'artist-photos'))).filter(f => /\.(webp|png|jpg)$/.test(f)).map(f => path.join('artist-photos', f)).filter(f => !onlinePhotos.has(f)) : [];
 const allFiles = [...new Set([...COPY, ...buildFiles, ...imgFiles, ...dataFiles, ...festivalArtFiles, ...historicalFiles, ...fontFiles, ...geoPlateFiles, ...artistPhotoFiles])];
 for (const file of allFiles) {
   const src = path.join(root, file);

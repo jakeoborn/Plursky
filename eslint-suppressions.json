@@ -1,0 +1,153 @@
+{
+  "app.jsx": {
+    "plursky/no-stale-spread": {
+      "count": 2
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 14
+    }
+  },
+  "artist.jsx": {
+    "plursky/no-silent-http-failure": {
+      "count": 1
+    },
+    "plursky/no-stale-spread": {
+      "count": 6
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 3
+    }
+  },
+  "artists.jsx": {
+    "plursky/no-device-clock": {
+      "count": 2
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 2
+    }
+  },
+  "chrome.jsx": {
+    "plursky/no-device-clock": {
+      "count": 2
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 11
+    }
+  },
+  "data.jsx": {
+    "plursky/no-device-clock": {
+      "count": 2
+    },
+    "plursky/no-registry-order": {
+      "count": 1
+    },
+    "plursky/no-unchecked-find": {
+      "count": 1
+    }
+  },
+  "historical.jsx": {
+    "plursky/no-device-clock": {
+      "count": 4
+    },
+    "plursky/no-festival-literal": {
+      "count": 1
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 1
+    }
+  },
+  "home.jsx": {
+    "plursky/no-device-clock": {
+      "count": 2
+    },
+    "plursky/no-stale-spread": {
+      "count": 36
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 3
+    }
+  },
+  "landing.jsx": {
+    "react-hooks/exhaustive-deps": {
+      "count": 1
+    }
+  },
+  "lineup.jsx": {
+    "plursky/no-stale-spread": {
+      "count": 6
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 11
+    }
+  },
+  "machine.jsx": {
+    "react-hooks/exhaustive-deps": {
+      "count": 1
+    }
+  },
+  "map.jsx": {
+    "plursky/no-device-clock": {
+      "count": 3
+    },
+    "plursky/no-silent-http-failure": {
+      "count": 1
+    },
+    "plursky/no-stale-spread": {
+      "count": 4
+    },
+    "plursky/no-unbounded-wait": {
+      "count": 1
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 10
+    }
+  },
+  "photo-tag.jsx": {
+    "plursky/no-device-clock": {
+      "count": 1
+    }
+  },
+  "recap-engine.jsx": {
+    "plursky/no-unbounded-wait": {
+      "count": 1
+    }
+  },
+  "spotify-api.jsx": {
+    "plursky/no-silent-http-failure": {
+      "count": 4
+    },
+    "plursky/no-stale-spread": {
+      "count": 1
+    },
+    "plursky/no-unbounded-wait": {
+      "count": 1
+    }
+  },
+  "spotify.jsx": {
+    "plursky/no-device-clock": {
+      "count": 5
+    },
+    "plursky/no-silent-http-failure": {
+      "count": 1
+    },
+    "plursky/no-stale-spread": {
+      "count": 9
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 29
+    }
+  },
+  "supabase.jsx": {
+    "plursky/no-stale-spread": {
+      "count": 1
+    },
+    "react-hooks/exhaustive-deps": {
+      "count": 5
+    }
+  },
+  "survey.jsx": {
+    "react-hooks/exhaustive-deps": {
+      "count": 1
+    }
+  }
+}

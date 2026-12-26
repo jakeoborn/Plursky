@@ -180,7 +180,7 @@ export function hoursMatchEdition(h, dates) {
   const ed = editionStart(dates);
   if (!h || !h.dated || !ed) return false;
   const q = String(h.dated), year = (q.match(/\b(?:19|20)\d{2}\b/) || [])[0];
-  const days = [...q.matchAll(/\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\b/g)].filter(m => MON.includes(m[1].toLowerCase()));
+  const days = [...q.matchAll(/\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b/g)].filter(m => MON.includes(m[1].toLowerCase()));
   return +year === ed.year && days.some(m => m[1].toLowerCase() === ed.mon && +m[2] === ed.day);
 }
 export const editionHours = cfg => (cfg && hoursMatchEdition(cfg.hours, cfg.dates) ? cfg.hours : null);

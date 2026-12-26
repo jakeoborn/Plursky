@@ -18,6 +18,7 @@ import { createServer } from 'node:net';
 import { existsSync, readFileSync } from 'node:fs';
 import { serverReady } from './lib/server-ready.mjs';
 import { wireVendor } from './lib/vendor-cdn.mjs';
+import { loadRegistry } from './lib/load-registry.mjs';
 
 const problems = []; let checks = 0;
 const check = (ok, msg) => { checks++; if (!ok) problems.push(msg); };
@@ -26,6 +27,9 @@ const CAREERS = JSON.parse(readFileSync('data/artists/careers.json', 'utf8'));
 const BILLINGS = new Map(JSON.parse(readFileSync('data/artists/billings.json', 'utf8')).map(b => [b.id, b]));
 const REGISTRY = JSON.parse(readFileSync('data/artists/registry.json', 'utf8'));
 const REVIEW = JSON.parse(readFileSync('data/artists/review.json', 'utf8'));
+// Festivals whose lineup has no day split: one day bucket labelled TBA.
+const UNSPLIT = new Set(Object.entries(loadRegistry(process.cwd()).DS).filter(([, d]) => {
+  const v = Object.values(d.config?.dayDates || {}); return v.length === 1 && v[0].short === 'TBA'; }).map(([id]) => id));
 const AT = '2026-10-06T17:00:00Z';
 const MUTATE = process.argv.includes('--mutate');
 
@@ -91,6 +95,8 @@ const FIX = [
   // added a second billing (2026-12-09); Blind Fish has only the 2026 one.
   { name: 'Blind Fish', fest: 'iii-points-2026', id: 'iiip-blind-fish', key: 'blind-fish', kind: 'single' },
   { name: 'EAR (pending)', fest: 'iii-points-2026', id: 'iiip-ear', key: 'ear', kind: 'pending' },
+  // Groove Cruise 2027 published no day split, so no row may name a day.
+  { name: 'Anthony Attalla', fest: 'groove-cruise-2027', id: 'gc-anthony-attalla', key: 'anthony-attalla', kind: 'arc', unsplit: true },
   { name: 'Cloonee, EDC 2026 untimed', fest: 'iii-points-2026', id: 'iiip-cloonee', key: 'cloonee', kind: 'arc', slice: UNTIMED,
     move: '2025 Circuit Grounds → 2026 Kinetic Field' },
 ];
@@ -102,6 +108,7 @@ const MUTATIONS = [
   { name: 'every timed set reads as a closing slot', from: 'if (_x[8] === true && _x[3])', to: 'if (_x[3])', fixture: 'Cloonee' },
   { name: 'a pending key gets an arc', from: 'var m = c.pending ? null : _careerModel', to: 'var m = _careerModel', also: ['if (c.pending) return', 'if (false) return'], fixture: 'EAR (pending)' },
   { name: 'the page takes the billing\'s first performer, not this name\'s', from: '.find(k => k === want)', to: '[0]', fixture: 'Walker & Royce' },
+  { name: 'a lineup with no day split names its opening day', from: 'if (dates) return', to: 'if (false) return', fixture: 'Anthony Attalla' },
 ];
 
 async function readPage(browser, port, fx, scheme, width, mutation) {
@@ -171,6 +178,7 @@ function judge(fx, v, tag) {
     if (!v.claims.some(c => c.kind === 'first' && c.text === `First on a lineup in our records: ${slice.festivals[[...own.values()][0][1]].name}`)) p.push('a single billing does not read "First on a lineup in our records: <festival>"');
   }
   if (fx.kind === 'arc' && !v.ladder) p.push('no ladder');
+  if (fx.unsplit && !v.rows.some(r => UNSPLIT.has(r.id.split(':')[0]))) p.push('control: no row from a festival with no day split');
   if (fx.move && !v.claims.some(c => c.kind === 'move' && c.text === fx.move)) p.push(`the ladder move is not "${fx.move}" (${v.claims.filter(c => c.kind === 'move').map(c => c.text).join(' | ') || 'none'})`);
   if (fx.partner && !v.claims.some(c => c.kind === 'partner' && c.text.includes(fx.partner))) p.push(`partner ${fx.partner} missing`);
   for (const c of v.claims) {
@@ -197,6 +205,8 @@ function judge(fx, v, tag) {
       const x = rows[0];
       const want = x[15] ? 'on a bill from ' : x[15] === 0 ? 'published times differ' : 'time TBA';
       if (!x[4] && !c.text.includes(want)) p.push(`untimed ${x[0]} does not read "${want}"`);
+      const noDay = UNSPLIT.has(slice.festivals[x[1]].id);
+      if (noDay !== c.text.includes('(day TBA)') && x[2]) p.push(`${x[0]} ${noDay ? 'names a day its festival has not published' : 'hides its published day'}: "${c.text}"`);
       if (x[11] && !c.text.includes('as published')) p.push(`archived ${x[0]} does not say "as published"`);
     }
   }

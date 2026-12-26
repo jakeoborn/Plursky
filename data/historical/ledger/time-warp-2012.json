@@ -1,69 +1,49 @@
 {
   "id": "time-warp-2012",
-  "method": "official_lineup_html",
-  "official": "http://www.time-warp.de/mannheim/line-up/index_eng.html",
-  "format": "timewarp-mannheim",
-  "window": {
-    "from": "20120401",
-    "to": "20120705",
-    "why": "the page's earliest capture, three months after the festival; it later moved on to the next edition"
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "fazemag.de",
+    "url": "https://www.fazemag.de/time-warp-2012-der-timetable",
+    "title": "Time Warp 2012: der Timetable",
+    "publisher": "FAZEmag",
+    "published": "2012-03-29",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "bf4f02a7fff3a72b28a4956b7c7ddd97e783bb99ba65b6148136fff545587133",
+    "bytes": 2505
   },
-  "chosen": "20120705151237",
-  "archivedUrl": "https://web.archive.org/web/20120705151237/http://www.time-warp.de/mannheim/line-up/index_eng.html",
-  "sha256": "be41197d36b8b43353f5a479f14f232744d85c8666f975e26a43a4751b8a12fb",
-  "title": "Line-Up » Time Warp Mannheim » Time Warp",
-  "relayedVia": "firecrawl",
-  "leftOut": [
-    {
-      "section": "vjs",
-      "acts": [
-        "Numan & Aiba",
-        "Harry Klein Visuals feat. Blink And Remove, Sinsynplus, Jandoon & Proximal",
-        "deepRED.tv",
-        "Dub Video Connection"
-      ],
-      "reason": "VJs: visual artists, not music acts"
+  "printed": {
+    "days": {
+      "1": "Samstag"
     }
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2012,
+    "lifecycle": "occurred",
+    "dates": "2012-03-31..2012-04-01",
+    "evidence": "https://djmag.com/content/time-and-time-again",
+    "published": "2012-05-02"
+  },
+  "emptyDays": [
+    "2012-04-01"
   ],
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20120705151237",
-      "archivedUrl": "https://web.archive.org/web/20120705151237/http://www.time-warp.de/mannheim/line-up/index_eng.html",
-      "sha256": "be41197d36b8b43353f5a479f14f232744d85c8666f975e26a43a4751b8a12fb",
-      "bytes": 46709,
-      "via": "firecrawl",
-      "title": "Line-Up » Time Warp Mannheim » Time Warp",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Saturday 31 March 2012"
-      ],
-      "printed": {
-        "edition": "Mannheim",
-        "year": 2012,
-        "date": "2012-03-31",
-        "sections": [
-          "djs",
-          "live",
-          "vjs"
-        ]
-      },
-      "leftOut": [
-        {
-          "section": "vjs",
-          "acts": [
-            "Numan & Aiba",
-            "Harry Klein Visuals feat. Blink And Remove, Sinsynplus, Jandoon & Proximal",
-            "deepRED.tv",
-            "Dub Video Connection"
-          ],
-          "reason": "VJs: visual artists, not music acts"
-        }
-      ],
-      "billings": 42
-    }
+  "verified": {
+    "billings": 40,
+    "inSourceText": true,
+    "sets": 40
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Floor 6"
   ],
   "dropped": []
 }

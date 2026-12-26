@@ -1,25 +1,24 @@
 {
   "id": "movement-2010",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "mlive.com",
-    "url": "https://www.mlive.com/entertainment/detroit/2010/05/movement_detroit_electronic_mu.html",
-    "title": "Movement Electronic Music Festival 2010 lineup released",
-    "publisher": "MLive.com",
-    "published": "2010-05-21",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "mixesdb.com",
+    "url": "https://www.mixesdb.com/w/MixesDB:Line-ups/DEMF",
+    "title": "Line-ups/DEMF",
+    "publisher": "MixesDB",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "72cf4828b2bc5846d557d204a0d14ce207391cd2cd6722b1e2b0f8126d3624e7",
-    "bytes": 2931
+    "sha256": "161c4ab413a87fcd4f0db7c535888d9795a1c58d145837af7d2a25ed31556e0f",
+    "bytes": 2428
   },
   "printed": {
     "days": {
-      "1": "Saturday, May 29",
-      "2": "Sunday, May 30",
-      "3": "Monday, May 31"
+      "1": "2010-05-29",
+      "2": "2010-05-30",
+      "3": "2010-05-31"
     }
   },
   "datesFrom": {
@@ -31,17 +30,74 @@
     "evidence": "https://www.mlive.com/entertainment/detroit/2010/06/movement_festival_2010_sees_hi.html",
     "published": "2010-06-01"
   },
-  "note": "The schedule by day and stage as released on 21 May 2010; the article prints no Red Bull Music Academy Stage block for Monday, so that stage's Monday acts are missing.",
+  "note": "Start times only.",
+  "billedWithoutTime": {
+    "why": "The lineup bills four acts the timetable prints no slot for (Shawn Michaels, Yos, Ricardo Villalobos and Ian Desmond), so they are kept with no set time.",
+    "sameAs": {
+      "DZ featuring TooPhaced": "DZ feat. Toophaced",
+      "The Martinez Brothers": "Martinez Brothers",
+      "K. Hand": "K-Hand (Kelli Hand)",
+      "DJ Dick, DJ Godfather, Starski & Clutch": "Starski & Clutch, DJ Dick, DJ Godfather",
+      "Mark Ernestus (R&S) set": "Mark Ernestus",
+      "Richie Hawtin presents Plastikman": "Plastikman",
+      "John Ryan, Ian Clark and Ron Zakrin": "Jimmy Edgar, John Ryan, Ian Clark",
+      "Sinistarr with MC Teddy and Bombscare": "Sinistarr w/ MC Teddy & Bombscare",
+      "DJ Hype with MC Daddy Earl": "DJ Hype",
+      "Stefano Fontana": "Stylophonic",
+      "Kirk Digiorgio": "Kirk Degiorgio",
+      "Hudson Mohawk": "Hudson Mohawke",
+      "Phat Kat & Guilty Simpson with Will Sessions": "Phat Kat & Guilty Simpson",
+      "d0p": "dOP",
+      "Jen Xerri": "Jennifer Xerri"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "mlive.com",
+        "url": "https://www.mlive.com/entertainment/detroit/2010/05/movement_detroit_electronic_mu.html",
+        "title": "Movement Electronic Music Festival 2010 lineup released",
+        "publisher": "MLive.com",
+        "published": "2010-05-21",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "72cf4828b2bc5846d557d204a0d14ce207391cd2cd6722b1e2b0f8126d3624e7",
+        "bytes": 2931
+      },
+      "dates": "2010-05-29..2010-05-31",
+      "sheetSha256": "223bf67c778a13d46d9d3b816819cdc16404ca2e6d239a7fad3e85ffc286897b"
+    },
+    "acts": [
+      {
+        "billing": "Shawn Michaels",
+        "day": 1
+      },
+      {
+        "billing": "Yos",
+        "day": 1
+      },
+      {
+        "billing": "Ricardo Villalobos",
+        "day": 2
+      },
+      {
+        "billing": "Ian Desmond",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 88,
-    "inSourceText": true
+    "billings": 93,
+    "inSourceText": true,
+    "sets": 93
   },
   "stageOrder": [
     "Vitamin Water Stage",
-    "Beat Port Stage",
-    "Made in Detroit Stage",
-    "Red Bull Music Academy Stage",
-    "Movement Stage"
+    "Red Bull Stage",
+    "Beatport Stage",
+    "Made In Detroit Stage",
+    "Torino Stage",
+    "No set time found"
   ],
   "dropped": []
 }

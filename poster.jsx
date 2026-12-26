@@ -175,7 +175,7 @@ function PosterCountdown({ target, onEnter }) {
   const c = entry && entry.config;
   const [now, setNow] = React.useState(() => Date.now());
   const ref = React.useRef(null);
-  const arcId = React.useId ? React.useId().replace(/:/g, "") : "pc";
+  const arcId = React.useId().replace(/:/g, "");
 
   // One tick a minute, aligned to the minute so MIN changes when the clock does.
   React.useEffect(() => {
