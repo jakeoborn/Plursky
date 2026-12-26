@@ -3329,6 +3329,21 @@ for (const [script, label] of [
   }
 }
 
+// ── Past breakages no other gate looks at ─────────────────────────────────
+// ops/regressions.json lists every breakage shipped and the check that stops
+// each one; the cases here are the ones only a running screen can show.
+{
+  console.log("▸ Past breakages — calendar times, covered buttons, search by day, the map's style button");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-past-breakages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`past breakages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist screen: an act with no day ─────────────────────────────────────
 // A billed act no official schedule has placed renders ("DAY + SET TIME NOT
 // PUBLISHED") instead of crashing on DAYS.find(...).label. Fixture acts, so

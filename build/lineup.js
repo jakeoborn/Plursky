@@ -195,7 +195,7 @@ function NightWizard({
       return merged;
     });
   };
-  var sunrise = FESTIVAL_CONFIG.sunTimes[activeDay]?.rise;
+  var sunrise = FESTIVAL_CONFIG.sunTimes?.[activeDay]?.rise;
   var fmtGap = m => m >= 60 ? `${Math.floor(m / 60)}H ${m % 60}M` : `${m}M`;
   return React.createElement("div", {
     style: {
@@ -1822,7 +1822,7 @@ function LineupScreen({
       }
     }, "Show on map"));
   })() : null;
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
     "data-lineup-filters": true,
@@ -4514,55 +4514,8 @@ function TierStars({
     d: "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
   }))));
 }
-var _TZ_DB = {
-  "America/Los_Angeles": {
-    std: "PST",
-    dst: "PDT",
-    stdOff: "-0800",
-    dstOff: "-0700",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  },
-  "America/Chicago": {
-    std: "CST",
-    dst: "CDT",
-    stdOff: "-0600",
-    dstOff: "-0500",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  },
-  "America/New_York": {
-    std: "EST",
-    dst: "EDT",
-    stdOff: "-0500",
-    dstOff: "-0400",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  },
-  "America/Denver": {
-    std: "MST",
-    dst: "MDT",
-    stdOff: "-0700",
-    dstOff: "-0600",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  }
-};
-function _icsTimezone(tz) {
-  var t = _TZ_DB[tz] || _TZ_DB["America/Los_Angeles"];
-  return ["BEGIN:VTIMEZONE", `TZID:${tz}`, "BEGIN:DAYLIGHT", `TZOFFSETFROM:${t.stdOff}`, `TZOFFSETTO:${t.dstOff}`, `TZNAME:${t.dst}`, "DTSTART:19700308T020000", `RRULE:${t.dstStart}`, "END:DAYLIGHT", "BEGIN:STANDARD", `TZOFFSETFROM:${t.dstOff}`, `TZOFFSETTO:${t.stdOff}`, `TZNAME:${t.std}`, "DTSTART:19701101T020000", `RRULE:${t.stdStart}`, "END:STANDARD", "END:VTIMEZONE"];
-}
-function _setTimeToLocalDate(day, hhmm) {
-  var meta = FESTIVAL_CONFIG.dayDates[day];
-  var d = new Date(meta.y, meta.m, meta.d);
-  var [h, m] = hhmm.split(":").map(Number);
-  if (h < 8) d.setDate(d.getDate() + 1);
-  d.setHours(h, m, 0, 0);
-  return d;
-}
-function _icsLocal(d) {
-  var pad = n => String(n).padStart(2, "0");
-  return `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+function _icsUtc(ms) {
+  return new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g, "");
 }
 function _icsEscape(s) {
   return String(s || "").replace(/[\\,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
@@ -4588,17 +4541,18 @@ async function exportLineupICS(state) {
   var fid = FESTIVAL_CONFIG.id;
   var fname = FESTIVAL_CONFIG.shortName;
   var venue = FESTIVAL_CONFIG.locationShort;
-  var dtstamp = _icsLocal(new Date());
+  var dtstamp = _icsUtc(Date.now());
   var events = timed.map(a => {
     var stage = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-    var start = _icsLocal(_setTimeToLocalDate(a.day, a.start));
-    var end = _icsLocal(_setTimeToLocalDate(a.day, a.end));
+    var night = _cfgActDayDate(FESTIVAL_CONFIG, a);
+    var start = _icsUtc(_wallMs(night, a.start, tz)),
+      end = _icsUtc(_wallMs(night, a.end, tz));
     var summary = _icsEscape(`${a.name} · ${stage.short}`);
     var desc = _icsEscape(`${a.genre} · ${stage.name}\\nbuilt with Plursky · plursky.com`);
     var loc = _icsEscape(`${stage.name} · ${venue}`);
-    return ["BEGIN:VEVENT", `UID:plursky-${a.id}-${fid}@plursky.com`, `DTSTAMP:${dtstamp}`, `DTSTART;TZID=${tz}:${start}`, `DTEND;TZID=${tz}:${end}`, `SUMMARY:${summary}`, `LOCATION:${loc}`, `DESCRIPTION:${desc}`, "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT15M", `DESCRIPTION:${summary} starts in 15 min`, "END:VALARM", "END:VEVENT"].join("\r\n");
+    return ["BEGIN:VEVENT", `UID:plursky-${a.id}-${fid}@plursky.com`, `DTSTAMP:${dtstamp}`, `DTSTART:${start}`, `DTEND:${end}`, `SUMMARY:${summary}`, `LOCATION:${loc}`, `DESCRIPTION:${desc}`, "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT15M", `DESCRIPTION:${summary} starts in 15 min`, "END:VALARM", "END:VEVENT"].join("\r\n");
   }).join("\r\n");
-  var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Plursky//${fname}//EN`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:My ${fname}`, `X-WR-TIMEZONE:${tz}`, ..._icsTimezone(tz), events, "END:VCALENDAR"].join("\r\n");
+  var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Plursky//${fname}//EN`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:My ${fname}`, `X-WR-TIMEZONE:${tz}`, events, "END:VCALENDAR"].join("\r\n");
   var blob = new Blob([ics], {
     type: "text/calendar;charset=utf-8"
   });

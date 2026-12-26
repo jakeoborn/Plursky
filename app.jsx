@@ -559,11 +559,14 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
   }, [onClose]);
 
   const query = q.trim().toLowerCase();
-  const DAY_MAP = { fri: 1, friday: 1, "day 1": 1, sat: 2, saturday: 2, "day 2": 2, sun: 3, sunday: 3, "day 3": 3 };
-  const dayFilter = DAY_MAP[query];
+  // This festival's own days: Lost Lands runs Wednesday to Sunday, so its day 1
+  // is not a Friday. Two weekends share a weekday, so one word can mean both.
+  const dayName = n => String(FESTIVAL_CONFIG.dayDates?.[n]?.name || "").split(/[ ,]/)[0];
+  const weekdays = DAYS.map(d => ({ n: d.n, name: dayName(d.n) })).filter(d => /day$/i.test(d.name));
+  const dayHits = weekdays.filter(d => [d.name.toLowerCase(), d.name.slice(0, 3).toLowerCase(), `day ${d.n}`].includes(query)).map(d => d.n);
 
   const results = query.length === 0 ? [] : activeLineup().filter(a => {
-    if (dayFilter) return a.day === dayFilter;
+    if (dayHits.length) return dayHits.includes(a.day);
     const stage = STAGES.find(s => s.id === a.stage);
     return (
       a.name.toLowerCase().includes(query) ||
@@ -584,16 +587,12 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
   const QUICK = [
     { label: "★ Legendary / B2B", q: "legendary" },
     { label: "Sunrise sets",       q: "sunrise"   },
-    { label: "Kinetic Field",      q: "kinetic"   },
+    ...STAGES.filter(s => s.id === FESTIVAL_CONFIG.mainStageId).map(s => ({ label: s.name, q: s.name.toLowerCase() })),
     { label: "Tech House",         q: "tech house"},
     { label: "Techno",             q: "techno"    },
     { label: "Trance",             q: "trance"    },
-    { label: "Friday",             q: "fri"       },
-    { label: "Saturday",           q: "sat"       },
-    { label: "Sunday",             q: "sun"       },
+    ...[...new Set(weekdays.map(d => d.name))].map(name => ({ label: name, q: name.toLowerCase() })),
   ];
-
-  const DAY_LABEL = { 1: "FRI", 2: "SAT", 3: "SUN" };
 
   return (
     <div style={{
@@ -708,7 +707,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               return (
                 <button key={a.id} onClick={() => { onSelectArtist(a.id); onClose(); }} style={{
                   display: "flex", gap: 10, padding: "10px 16px",
-                  borderBottom: "1px solid var(--line)", width: "100%",
+                  width: "100%",
                   background: "transparent", cursor: "pointer", textAlign: "left",
                   alignItems: "center", border: "none", borderBottom: "1px solid var(--line)",
                   animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined,
@@ -723,7 +722,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                       <span style={{ width: 6, height: 6, borderRadius: 6, background: "var(--text-3)", flexShrink: 0 }}/>
                       <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--text-2)", fontWeight: 600, textTransform: "uppercase" }}>{stage.short}</span>
                       <span style={{ color: "var(--muted)" }}>·</span>
-                      <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)" }}>{DAY_LABEL[a.day]} {setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span>
+                      <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)" }}>{dayName(a.day).slice(0, 3).toUpperCase()} {setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span>
                       <span style={{ color: "var(--muted)" }}>·</span>
                       <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", textTransform: "uppercase" }}>{a.genre}</span>
                     </div>
@@ -1617,9 +1616,9 @@ function SetStartingCinematic() {
   const { artist: a, stage, minsLeft } = show;
   const vfx = _genreToVfx(a.genre);
   return (
-    <div style={{
+    <div className="media-scope" style={{
       position: "fixed", inset: 0, zIndex: 9998,
-      background: "rgba(var(--shade-rgb),0.92)", color: "var(--ink)",
+      background: "rgba(var(--shade-rgb),0.92)", color: "var(--media-ink)",
       display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
       animation: "fadeIn 0.5s ease-out",
       backdropFilter: "blur(12px)",
@@ -1631,7 +1630,7 @@ function SetStartingCinematic() {
       }}/>
       <div style={{ position: "relative", textAlign: "center", padding: "0 32px" }}>
         <div className="mono" style={{
-          fontSize: 10, letterSpacing: 3, color: "var(--signal-ink)", fontWeight: 800, marginBottom: 12,
+          fontSize: 10, letterSpacing: 3, color: "var(--media-ink)", fontWeight: 800, marginBottom: 12,
           animation: "vfx-pulse 1.5s ease-in-out infinite",
         }}>SET STARTING</div>
         <div className="serif" style={{

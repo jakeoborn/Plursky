@@ -59,7 +59,7 @@ function _artDay(ymd, weekday) {
 function _artDatesOnly(festId, ymd) {
   const cfg = typeof _DATA_SETS !== "undefined" ? _DATA_SETS[festId]?.config : null;
   const days = Object.values(cfg?.dayDates || {});
-  if (!cfg?.dates || (ymd && !(days.length === 1 && days[0].short === "TBA"))) return null;
+  if (!cfg?.dates || (ymd && !(days.length === 1 && days[0]?.short === "TBA"))) return null;
   return cfg.dates.replace(/, \d{4}$/, "");
 }
 // A billing's day as its row prints it; also is Weekend 2's date.
@@ -156,7 +156,7 @@ function ArtistsDirectoryScreen({ state, setState }) {
   const festOptions = fests.map((f, i) => ({ i, f })).sort((x, y) => (y.f.year || 0) - (x.f.year || 0) || x.f.name.localeCompare(y.f.name));
 
   return (
-    <Screen>
+    <ScreenFrame>
       <_HistHeader title="Artists" sub={fest === "" ? "Across every festival" : "At one festival"} onBack={back} />
       <div data-artists-controls style={{ padding: "8px 20px 4px", display: "grid", gap: 4 }}>
         <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search artists"
@@ -182,7 +182,7 @@ function ArtistsDirectoryScreen({ state, setState }) {
           ? <_ArtistsWindow items={items} fests={fests} today={today} onOpen={setOpen} />
           : <p role="status" className="duo-body-s duo-ink2" style={{ margin: "24px 20px", fontWeight: 400 }}>No artist matches. Names are as each festival billed them.</p>}
       {open && <_ArtistBillingsSheet a={open} fests={fests} today={today} onClose={() => setOpen(null)} onOpenBilling={openBilling} />}
-    </Screen>
+    </ScreenFrame>
   );
 }
 

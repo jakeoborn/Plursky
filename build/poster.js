@@ -154,7 +154,7 @@ function PosterCountdown({
   var c = entry && entry.config;
   var [now, setNow] = React.useState(() => Date.now());
   var ref = React.useRef(null);
-  var arcId = React.useId ? React.useId().replace(/:/g, "") : "pc";
+  var arcId = React.useId().replace(/:/g, "");
   React.useEffect(() => {
     var iv = null;
     var t = setTimeout(() => {

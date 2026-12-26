@@ -1025,7 +1025,7 @@ function GeneralLandingScreen({
     var u = unattributedMoments(moments);
     return (typeof _dedupeByMedia === "function" ? _dedupeByMedia(u) : u).length;
   }, [moments]);
-  var enterFestival = React.useCallback((id, tab) => {
+  var enterFestival = React.useCallback((id, tab = undefined) => {
     var entry = (typeof FESTIVALS_REGISTRY !== "undefined" ? FESTIVALS_REGISTRY : []).find(f => f && f.config && f.config.id === id);
     if (entry && !landingCanEnter(entry, Date.now(), !!window._isPlusSub?.())) {
       if (entry.previewOnly) setPlusOpen(true);
@@ -1175,7 +1175,7 @@ function GeneralLandingScreen({
     }
     return out;
   };
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement(ScrollBody, {
     className: "np lp",
