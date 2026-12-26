@@ -66,7 +66,7 @@ export const SCHEDULE_ONLY_KINDS = ["festival_site", "schedule_graphic"];
 // in a sentence which slots are missing, and that sentence is shown wherever
 // the year's source is named, so a missing slot never reads as if it never
 // happened. source.json also names the picture (`image`: https address,
-// width, height) and both readings (`reads`: when, and how far zoomed).
+// width, height; or `images`, one a day) and both readings (`reads`: when, and how far zoomed).
 const ISO_AT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$/;
 export const GRAPHIC_COLUMNS = ["artist", "day", "stage", "start", "end"];
 export function graphicReadRows(text) {
@@ -93,10 +93,14 @@ export function graphicReadsAgree(read1, read2, kept) {
   return { agreed, heldOut, problems: p };
 }
 function graphicProblems(src, tag) {
-  const p = [], img = src.image || {};
-  if (!/^https:\/\/[^/\s]+\/\S+$/.test(img.url || "")) p.push(`${tag}: a schedule graphic names no https picture address`);
-  if (/[?&](user|token|session|sid|auth|day)[^=]*=/i.test(img.url || "")) p.push(`${tag}: the picture address carries a user, session or day parameter`);
-  if (!(Number.isInteger(img.width) && Number.isInteger(img.height) && img.width >= 500 && img.height >= 500)) p.push(`${tag}: the picture's size is missing or under 500 pixels a side`);
+  // A post that prints one picture a day names them all, in order (images).
+  const p = [], imgs = Array.isArray(src.images) ? src.images : [src.image || {}];
+  if ("images" in src && ("image" in src || imgs.length < 2 || new Set(imgs.map(i => i?.url)).size !== imgs.length)) p.push(`${tag}: images is two or more different pictures, in place of image`);
+  for (const img of imgs.map(i => i || {})) {
+    if (!/^https:\/\/[^/\s]+\/\S+$/.test(img.url || "")) p.push(`${tag}: a schedule graphic names no https picture address`);
+    if (/[?&](user|token|session|sid|auth|day)[^=]*=/i.test(img.url || "")) p.push(`${tag}: the picture address carries a user, session or day parameter`);
+    if (!(Number.isInteger(img.width) && Number.isInteger(img.height) && img.width >= 500 && img.height >= 500)) p.push(`${tag}: the picture's size is missing or under 500 pixels a side`);
+  }
   const reads = Array.isArray(src.reads) ? src.reads : [];
   if (reads.length !== 2) p.push(`${tag}: a schedule graphic is read exactly twice`);
   if (reads.some(r => !ISO_AT.test(r?.at || ""))) p.push(`${tag}: a reading has no time (UTC, ISO)`);
@@ -140,7 +144,7 @@ export function sourceProblems(src, tag) {
   if (!["full", "partial"].includes(src.scope)) p.push(`${tag}: source scope "${src.scope}" is neither full nor partial`);
   if (!/^[0-9a-f]{64}$/.test(src.sha256 || "")) p.push(`${tag}: source text hash missing`);
   if (src.kind === "schedule_graphic") p.push(...graphicProblems(src, tag));
-  else if (["image", "reads", "read2Sha256", "heldOut"].some(k => k in src)) p.push(`${tag}: only a schedule graphic names a picture, readings or held-out slots`);
+  else if (["image", "images", "reads", "read2Sha256", "heldOut"].some(k => k in src)) p.push(`${tag}: only a schedule graphic names a picture, readings or held-out slots`);
   return p;
 }
 

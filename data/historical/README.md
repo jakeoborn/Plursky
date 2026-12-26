@@ -1065,7 +1065,8 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   words the graphic prints), `read2.txt` the second, and `rows.tsv` exactly
   the rows both give. A row only one reading gives is held out; a row both
   give cannot be dropped. `source.json` names the picture (`image`: https
-  address, width and height, at least 500 pixels a side), both readings
+  address, width and height, at least 500 pixels a side; a post with one
+  picture a day names them all in `images` instead, in order), both readings
   (`reads`: UTC time and zoom) and `fetchedVia: "browser"`. When any slot is
   missing, whether the readings disagreed or a part of the graphic (a silent
   disco's channels) was not read, `heldOut` says so in a sentence, and that
@@ -1090,13 +1091,21 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   in `sameAs` (`{"lineup billing": "timetable billing"}`, both checked). The
   run stops when an act cannot be placed on a kept day, when its only
   timetable set is one the registry left out, or when nothing is missing.
-  A billed-only row is not a set in any count. An official lineup edition
+  A billed-only row is not a set in any count. Where the lineup prints an
+  act's stage and the timetable prints that stage too, `stages`
+  (`{"lineup stage": "timetable stage"}`, both checked) keeps the act on its
+  stage with no time instead (Summerfest 2021). An official lineup edition
   (`official_lineup_html`) moved to a fan timetable (2026-12-22) uses its own
   ledger as `lineup-ledger.json`: the lineup source is then the festival's own
   page as the Wayback Machine archived it (`festival_site`, the capture's
   address and date), over the edition's dates. A lineup row the edition's
   drop rules would never keep as an act (an unnamed slot such as "To Be
   Announced", an opening ceremony) is not kept as a billed act either.
+- A day inside the run on which the festival never opened (Summerfest's
+  Monday) is named in the registry's `closedDays` (`[{ date, why }]`): it is
+  not one of the edition's days, must fall strictly inside the census run,
+  and is kept in the ledger with its reason. Rows still count days over the
+  whole run.
 - A Clashfinder editor may enter every date the same number of days off.
   `dayShift` (`{ by, why }`) reads the headings `by` days earlier, and the run
   checks the shift against the lineup's own days (five acts at least, at most

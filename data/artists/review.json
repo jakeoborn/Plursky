@@ -2002,6 +2002,41 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "dwp-2022:d1:cosmic-station-stage:2010:winky-wiryawan-feat-osvaldo-nugroho-and-sara-fajira",
+  "printed": "Winky Wiryawan feat. Osvaldo Nugroho & Sara Fajira",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "dwp-2022:d2:garuda-land-stage:1835:whisnu-santika-feat-liquid-silva",
+  "printed": "Whisnu Santika feat. Liquid Silva",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "dwp-2022:d2:cosmic-station-stage:2005:atsy-x-taner",
+  "printed": "ATSY x Taner",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "dwp-2022:d3:cosmic-station-stage:1655:miss-lee-feat-nathalie",
+  "printed": "MISS LEE Feat. Nathalie",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "dwp-2022:d3:the-darker-side-stage:2245:back-in-the-days-feat-anton-and-hogi-wirjono",
+  "printed": "Back In The Days feat. Anton & Hogi Wirjono",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "dwp-2023:d1:garuda-land:1845:atsy-x-taner",
   "printed": "ATSY X Taner",
   "reason": "\"x\" billing whose sides are not both known acts",
@@ -4487,6 +4522,13 @@
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
  },
  {
+  "id": "primavera-sound-2011:d3:pitchfork:1700:cuzo-damo-suzuki",
+  "printed": "Cuzo + Damo Suzuki",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "primavera-sound-2013:d3:atp:0205:nurse-with-wound",
   "printed": "Nurse With Wound",
   "reason": "feat / with billing",
@@ -5355,6 +5397,104 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "summerfest-2014:d1:harley-davidson-roadhouse:1600:ahvantsoul-with-jon-pierre-gee-and-kat-webb",
+  "printed": "AhVantSoul with Jon Pierre Gee and Kat Webb",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2014:d1:harley-davidson-roadhouse:1800:leroy-airmaster-with-junior-brantley",
+  "printed": "Leroy Airmaster with Junior Brantley",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2014:d4:uline-warehouse:2000:streetlife-with-warren-wiegratz",
+  "printed": "Streetlife with Warren Wiegratz",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2014:d5:johnson-controls-world-sound-stage:1600:the-incorruptibles-with-big-bob",
+  "printed": "The Incorruptibles with Big Bob",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2014:d7:bmo-harris-pavilion:1700:3rd-coast-blues-with-jim-liban-milwaukee-slim-and-stokes",
+  "printed": "3rd Coast Blues with Jim Liban, Milwaukee Slim and Stokes",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2019:d6:harley-davidson-roadhouse:1600:leroy-airmaster-with-junior-brantley",
+  "printed": "Leroy Airmaster with Junior Brantley",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2019:d7:bmo-harris-pavilion:1600:ahvant-soul-with-jon-pierre-gee-and-kat-webb",
+  "printed": "Ahvant Soul with Jon Pierre Gee & Kat Webb",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2019:d8:harley-davidson-roadhouse:2130:sublime-with-rome",
+  "printed": "Sublime With Rome",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "One band whose name holds \"With\". Left as printed until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2019:d11:klement-s-sausage-and-beer-garden:1600:lil-rev-with-jim-eannelli",
+  "printed": "Lil’ Rev with Jim Eannelli",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2021:d1:briggs-and-stratton-big-backyard:billed:reverend-raven-and-the-chain-smokin-alter-boys-ft-westside-andy",
+  "printed": "Reverend Raven & The Chain Smokin’ Alter Boys ft. Westside Andy",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2021:d4:generac-power-stage:billed:leroy-airmaster-with-junior-brantley",
+  "printed": "Leroy Airmaster With Junior Brantley",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2021:d8:generac-power-stage:billed:ahvantsou-w-katt-webb-rai-hudson-sandra-soul-wikkedness",
+  "printed": "AhVantSou w/ Katt Webb, Rai Hudson, Sandra Soul, Wikkedness",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2021:d9:american-family-insurance-amphitheater:billed:mammothwvh-ft-wolfgang-van-halen",
+  "printed": "MammothWVH ft. Wolfgang Van Halen",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "summerfest-2021:d9:uscellular-connection-stage:billed:turkuaz-ft-jerry-harrison-and-adrian-belew",
+  "printed": "Turkuaz ft. Jerry Harrison & Adrian Belew",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "summerfest-2022:d1:miller-lite-oasis:2110:the-dojo-all-star-b2b2b2b",
   "printed": "THE DOJO (All Star B2B2B2B)",
   "reason": "parenthetical is not a known set tag",
@@ -6148,6 +6288,13 @@
  {
   "id": "sziget-2026:d5:the-cypher-by-friss:1100:break-yoga-with-georgi",
   "printed": "Break YOGA with Georgi",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "time-warp-2012:d1:floor-5:0100:aka-aka-feat-thalstroem-live",
+  "printed": "Aka Aka feat. Thalstroem live",
   "reason": "feat / with billing",
   "pending": true,
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
@@ -7630,6 +7777,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:b-o-b",
+  "printed": "B.o.B",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:off",
   "printed": "OFF!",
   "reason": "very short name billed at more than one festival brand",
@@ -7889,6 +8043,20 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:kya",
+  "printed": "KYA",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:aoy",
+  "printed": "AOY",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:tjo",
   "printed": "TJO",
   "reason": "very short name billed at more than one festival brand",
@@ -8017,6 +8185,13 @@
  {
   "id": "key:ave",
   "printed": "Ave",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:esh",
+  "printed": "ESH",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."

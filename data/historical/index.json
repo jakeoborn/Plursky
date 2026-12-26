@@ -9462,10 +9462,10 @@
    "name": "Djakarta Warehouse Project 2022",
    "year": 2022,
    "timezone": "Asia/Jakarta",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "cnnindonesia.com",
+    "name": "superapps.kompas.com",
     "scope": "full"
    },
    "days": [
@@ -9486,14 +9486,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 51,
+    "sets": 50,
+    "billedOnly": 1
    },
    "top": [
     "Armin van Buuren",
-    "Zedd",
-    "Illenium"
+    "Martin Garrix",
+    "Hardwell"
    ]
   },
   {
@@ -14175,10 +14176,10 @@
    "name": "Governors Ball 2016",
    "year": 2016,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "murphguide.com",
     "scope": "full"
    },
    "days": [
@@ -14196,12 +14197,12 @@
    "counts": {
     "stages": 4,
     "artists": 44,
-    "sets": 0
+    "sets": 44
    },
    "top": [
-    "The Killers",
-    "The Strokes",
-    "Jamie xx"
+    "Duke Dumont",
+    "Louis the Child",
+    "Jamie XX"
    ]
   },
   {
@@ -18512,10 +18513,10 @@
    "name": "Lollapalooza 2010",
    "year": 2010,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "schedule_graphic",
+    "name": "bearsandbullets.blogspot.com",
     "scope": "full"
    },
    "days": [
@@ -18538,12 +18539,13 @@
    "counts": {
     "stages": 8,
     "artists": 145,
-    "sets": 0
+    "sets": 142,
+    "billedOnly": 11
    },
    "top": [
-    "The Strokes",
-    "Arcade Fire",
-    "The Black Keys"
+    "Green Day",
+    "Lady Gaga",
+    "Soundgarden"
    ]
   },
   {
@@ -24735,10 +24737,16 @@
    "name": "Primavera Sound 2011",
    "year": 2011,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Escenario adidas Originals",
+     "when": "billed on the official lineup; the published timetable leaves this stage out"
+    }
+   ],
    "unofficialSource": {
     "kind": "press",
-    "name": "altafidelidad.org",
+    "name": "myfeetinflames.wordpress.com",
     "scope": "full"
    },
    "days": [
@@ -24759,14 +24767,15 @@
     }
    ],
    "counts": {
-    "stages": 8,
+    "stages": 7,
     "artists": 153,
-    "sets": 0
+    "sets": 132,
+    "billedOnly": 23
    },
    "top": [
-    "Girl Talk",
-    "Animal Collective",
-    "Jamie XX"
+    "Jamie XX",
+    "Caribou",
+    "Interpol"
    ]
   },
   {
@@ -26612,10 +26621,10 @@
    "name": "Summerfest 2021",
    "year": 2021,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "milwaukeerecord.com",
+    "name": "radiomilwaukee.org",
     "scope": "full"
    },
    "days": [
@@ -26667,13 +26676,14 @@
    ],
    "counts": {
     "stages": 10,
-    "artists": 466,
-    "sets": 0
+    "artists": 481,
+    "sets": 257,
+    "billedOnly": 231
    },
    "top": [
-    "Twenty One Pilots",
-    "Miley Cyrus",
-    "Guns N’ Roses"
+    "Diplo",
+    "Big Wild",
+    "Fitz and the Tantrums"
    ]
   },
   {
@@ -26683,11 +26693,11 @@
    "name": "Summerfest 2019",
    "year": 2019,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "milwaukeerecord.com",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "radiomilwaukee.org",
+    "scope": "full"
    },
    "days": [
     {
@@ -26717,49 +26727,44 @@
     },
     {
      "day": 6,
-     "date": "2019-07-01",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2019-07-02",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2019-07-03",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2019-07-04",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2019-07-05",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2019-07-06",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2019-07-07",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 1,
-    "artists": 159,
-    "sets": 0
+    "stages": 10,
+    "artists": 457,
+    "sets": 470
    },
    "top": [
-    "The Killers",
-    "Billie Eilish",
-    "Lord Huron"
+    "Steve Aoki",
+    "Gryffin",
+    "Paul Oakenfold"
    ]
   },
   {
@@ -27113,11 +27118,11 @@
    "name": "Summerfest 2014",
    "year": 2014,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "gazettextra.com",
-    "scope": "partial"
+    "name": "cbs58.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -27147,49 +27152,44 @@
     },
     {
      "day": 6,
-     "date": "2014-06-30",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2014-07-01",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2014-07-02",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2014-07-03",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2014-07-04",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2014-07-05",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2014-07-06",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 89,
-    "sets": 0
+    "stages": 10,
+    "artists": 479,
+    "sets": 493
    },
    "top": [
-    "New Order",
-    "Nas",
-    "Outkast"
+    "The Chainsmokers",
+    "Fitz and the Tantrums",
+    "Phantogram"
    ]
   },
   {
@@ -28894,7 +28894,12 @@
    "name": "Time Warp Germany 2023",
    "year": 2023,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -28903,14 +28908,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 39,
-    "sets": 0
+    "stages": 6,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
-    "Boris Brejcha",
-    "DJ Koze",
-    "Jamie Jones"
+    "Jamie Jones",
+    "Adam Beyer",
+    "Loco Dice"
    ]
   },
   {
@@ -29117,7 +29122,12 @@
    "name": "Time Warp Germany 2014",
    "year": 2014,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "karantanija.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29126,9 +29136,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 6,
+    "artists": 41,
+    "sets": 41
    },
    "top": [
     "Jamie Jones",
@@ -29143,7 +29153,12 @@
    "name": "Time Warp Germany 2013",
    "year": 2013,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29152,9 +29167,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 6,
+    "artists": 43,
+    "sets": 43
    },
    "top": [
     "Jamie Jones",
@@ -29169,7 +29184,12 @@
    "name": "Time Warp Germany 2012",
    "year": 2012,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29178,9 +29198,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 42,
-    "sets": 0
+    "stages": 6,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
     "Jamie Jones",

@@ -4,8 +4,8 @@
  "name": "Time Warp Germany 2012",
  "year": 2012,
  "timezone": "Europe/Berlin",
- "rolloverHour": 6,
- "completeness": "lineup_only",
+ "rolloverHour": 16,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,201 +13,55 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "time-warp-2012:floor-1",
+   "name": "Floor 1"
+  },
+  {
+   "id": "time-warp-2012:floor-2",
+   "name": "Floor 2"
+  },
+  {
+   "id": "time-warp-2012:floor-3",
+   "name": "Floor 3"
+  },
+  {
+   "id": "time-warp-2012:floor-4",
+   "name": "Floor 4"
+  },
+  {
+   "id": "time-warp-2012:floor-5",
+   "name": "Floor 5"
+  },
+  {
+   "id": "time-warp-2012:floor-6",
+   "name": "Floor 6"
+  }
+ ],
  "artists": [
   {
-   "id": "time-warp-2012:sven-vath",
-   "name": "Sven Väth",
-   "key": "sven-vath",
+   "id": "time-warp-2012:lautleise",
+   "name": "Lautleise",
+   "key": "lautleise",
    "performers": [
-    "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "lautleise"
    ]
   },
   {
-   "id": "time-warp-2012:richie-hawtin",
-   "name": "Richie Hawtin",
-   "key": "richie-hawtin",
+   "id": "time-warp-2012:hobo-live",
+   "name": "Hobo live",
+   "key": "hobo-live",
    "performers": [
-    "richie-hawtin"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "hobo-live"
    ]
   },
   {
-   "id": "time-warp-2012:carl-cox",
-   "name": "Carl Cox",
-   "key": "carl-cox",
+   "id": "time-warp-2012:paul-ritch-live",
+   "name": "Paul Ritch live",
+   "key": "paul-ritch-live",
    "performers": [
-    "carl-cox"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:ricardo-villalobos",
-   "name": "Ricardo Villalobos",
-   "key": "ricardo-villalobos",
-   "performers": [
-    "ricardo-villalobos"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:marco-carola",
-   "name": "Marco Carola",
-   "key": "marco-carola",
-   "performers": [
-    "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:loco-dice",
-   "name": "Loco Dice",
-   "key": "loco-dice",
-   "performers": [
-    "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:dubfire",
-   "name": "Dubfire",
-   "key": "dubfire",
-   "performers": [
-    "dubfire"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:adam-beyer",
-   "name": "Adam Beyer",
-   "key": "adam-beyer",
-   "performers": [
-    "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:chris-liebing",
-   "name": "Chris Liebing",
-   "key": "chris-liebing",
-   "performers": [
-    "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:dj-rush",
-   "name": "DJ Rush",
-   "key": "dj-rush",
-   "performers": [
-    "dj-rush"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:kevin-saunderson",
-   "name": "Kevin Saunderson",
-   "key": "kevin-saunderson",
-   "performers": [
-    "kevin-saunderson"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
-   "performers": [
-    "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:magda",
-   "name": "Magda",
-   "key": "magda",
-   "performers": [
-    "magda"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:monika-kruse",
-   "name": "Monika Kruse",
-   "key": "monika-kruse",
-   "performers": [
-    "monika-kruse"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:karotte",
-   "name": "Karotte",
-   "key": "karotte",
-   "performers": [
-    "karotte"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "paul-ritch-live"
    ]
   },
   {
@@ -216,11 +70,6 @@
    "key": "marcel-dettmann",
    "performers": [
     "marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -229,167 +78,38 @@
    "key": "ben-klock",
    "performers": [
     "ben-klock"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2012:steve-lawler",
-   "name": "Steve Lawler",
-   "key": "steve-lawler",
+   "id": "time-warp-2012:chris-liebing",
+   "name": "Chris Liebing",
+   "key": "chris-liebing",
    "performers": [
-    "steve-lawler"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chris-liebing"
    ]
   },
   {
-   "id": "time-warp-2012:davide-squillace",
-   "name": "Davide Squillace",
-   "key": "davide-squillace",
+   "id": "time-warp-2012:carl-cox",
+   "name": "Carl Cox",
+   "key": "carl-cox",
    "performers": [
-    "davide-squillace"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "carl-cox"
    ]
   },
   {
-   "id": "time-warp-2012:jamie-jones",
-   "name": "Jamie Jones",
-   "key": "jamie-jones",
+   "id": "time-warp-2012:adam-beyer",
+   "name": "Adam Beyer",
+   "key": "adam-beyer",
    "performers": [
-    "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "adam-beyer"
    ]
   },
   {
-   "id": "time-warp-2012:visionquest",
-   "name": "Visionquest",
-   "key": "visionquest",
+   "id": "time-warp-2012:dj-rush",
+   "name": "DJ Rush",
+   "key": "dj-rush",
    "performers": [
-    "visionquest"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:paco-osuna",
-   "name": "Paco Osuna",
-   "key": "paco-osuna",
-   "performers": [
-    "paco-osuna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:pan-pot",
-   "name": "Pan-Pot",
-   "key": "pan-pot",
-   "performers": [
-    "pan-pot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:mathias-kaden",
-   "name": "Mathias Kaden",
-   "key": "mathias-kaden",
-   "performers": [
-    "mathias-kaden"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:nick-curly",
-   "name": "Nick Curly",
-   "key": "nick-curly",
-   "performers": [
-    "nick-curly"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:tini",
-   "name": "tINI",
-   "key": "tini",
-   "performers": [
-    "tini"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:dorian-paic",
-   "name": "Dorian Paic",
-   "key": "dorian-paic",
-   "performers": [
-    "dorian-paic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:robert-dietz",
-   "name": "Robert Dietz",
-   "key": "robert-dietz",
-   "performers": [
-    "robert-dietz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "time-warp-2012:felix-krocher",
-   "name": "Felix Kröcher",
-   "key": "felix-krocher",
-   "performers": [
-    "felix-krocher"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "dj-rush"
    ]
   },
   {
@@ -398,11 +118,54 @@
    "key": "seebase",
    "performers": [
     "seebase"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "time-warp-2012:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
+   "performers": [
+    "john-digweed"
+   ]
+  },
+  {
+   "id": "time-warp-2012:dubfire",
+   "name": "Dubfire",
+   "key": "dubfire",
+   "performers": [
+    "dubfire"
+   ]
+  },
+  {
+   "id": "time-warp-2012:maetrik-live",
+   "name": "Maetrik live",
+   "key": "maetrik-live",
+   "performers": [
+    "maetrik-live"
+   ]
+  },
+  {
+   "id": "time-warp-2012:sven-vath",
+   "name": "Sven Väth",
+   "key": "sven-vath",
+   "performers": [
+    "sven-vath"
+   ]
+  },
+  {
+   "id": "time-warp-2012:extrawelt-live",
+   "name": "Extrawelt live",
+   "key": "extrawelt-live",
+   "performers": [
+    "extrawelt-live"
+   ]
+  },
+  {
+   "id": "time-warp-2012:richie-hawtin",
+   "name": "Richie Hawtin",
+   "key": "richie-hawtin",
+   "performers": [
+    "richie-hawtin"
    ]
   },
   {
@@ -411,11 +174,62 @@
    "key": "federico-molinari",
    "performers": [
     "federico-molinari"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "time-warp-2012:dorian-paic",
+   "name": "Dorian Paic",
+   "key": "dorian-paic",
+   "performers": [
+    "dorian-paic"
+   ]
+  },
+  {
+   "id": "time-warp-2012:laurent-garnier-pres-l-b-s",
+   "name": "Laurent Garnier pres. L.B.S.",
+   "key": "laurent-garnier-pres-l-b-s",
+   "performers": [
+    "laurent-garnier-pres-l-b-s"
+   ]
+  },
+  {
+   "id": "time-warp-2012:loco-dice",
+   "name": "Loco Dice",
+   "key": "loco-dice",
+   "performers": [
+    "loco-dice"
+   ]
+  },
+  {
+   "id": "time-warp-2012:marco-carola",
+   "name": "Marco Carola",
+   "key": "marco-carola",
+   "performers": [
+    "marco-carola"
+   ]
+  },
+  {
+   "id": "time-warp-2012:kevin-saunderson",
+   "name": "Kevin Saunderson",
+   "key": "kevin-saunderson",
+   "performers": [
+    "kevin-saunderson"
+   ]
+  },
+  {
+   "id": "time-warp-2012:pan-pot",
+   "name": "Pan-Pot",
+   "key": "pan-pot",
+   "performers": [
+    "pan-pot"
+   ]
+  },
+  {
+   "id": "time-warp-2012:paco-osuna",
+   "name": "Paco Osuna",
+   "key": "paco-osuna",
+   "performers": [
+    "paco-osuna"
    ]
   },
   {
@@ -424,24 +238,54 @@
    "key": "steffen-baumann",
    "performers": [
     "steffen-baumann"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2012:sasch-bbc",
-   "name": "Sasch BBC",
-   "key": "sasch-bbc",
+   "id": "time-warp-2012:tini",
+   "name": "tINI",
+   "key": "tini",
    "performers": [
-    "sasch-bbc"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "tini"
+   ]
+  },
+  {
+   "id": "time-warp-2012:davide-squillace",
+   "name": "Davide Squillace",
+   "key": "davide-squillace",
+   "performers": [
+    "davide-squillace"
+   ]
+  },
+  {
+   "id": "time-warp-2012:steve-lawler",
+   "name": "Steve Lawler",
+   "key": "steve-lawler",
+   "performers": [
+    "steve-lawler"
+   ]
+  },
+  {
+   "id": "time-warp-2012:magda",
+   "name": "Magda",
+   "key": "magda",
+   "performers": [
+    "magda"
+   ]
+  },
+  {
+   "id": "time-warp-2012:guti-live",
+   "name": "Guti live!",
+   "key": "guti-live",
+   "performers": [
+    "guti-live"
+   ]
+  },
+  {
+   "id": "time-warp-2012:nick-curly-and-mathias-kaden-b2b",
+   "name": "Nick Curly & Mathias Kaden b2b",
+   "key": "nick-curly-and-mathias-kaden-b2b",
+   "performers": [
+    "nick-curly-and-mathias-kaden-b2b"
    ]
   },
   {
@@ -450,128 +294,417 @@
    "key": "steffen-deux",
    "performers": [
     "steffen-deux"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "time-warp-2012:lautleise",
-   "name": "Lautleise",
-   "key": "lautleise",
+   "id": "time-warp-2012:felix-krocher",
+   "name": "Felix Kröcher",
+   "key": "felix-krocher",
    "performers": [
-    "lautleise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "felix-krocher"
    ]
   },
   {
-   "id": "time-warp-2012:laurent-garnier-presents-l-b-s-live",
-   "name": "Laurent Garnier presents L.B.S. (Live)",
-   "key": "laurent-garnier-presents-l-b-s-live",
+   "id": "time-warp-2012:aka-aka-feat-thalstroem-live",
+   "name": "Aka Aka feat. Thalstroem live",
+   "key": "aka-aka-feat-thalstroem-live",
    "performers": [
-    "laurent-garnier-presents-l-b-s-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "aka-aka-feat-thalstroem-live"
    ]
   },
   {
-   "id": "time-warp-2012:extrawelt-live",
-   "name": "Extrawelt (Live)",
-   "key": "extrawelt-live",
+   "id": "time-warp-2012:monika-kruse",
+   "name": "Monika Kruse",
+   "key": "monika-kruse",
    "performers": [
-    "extrawelt-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "monika-kruse"
    ]
   },
   {
-   "id": "time-warp-2012:aka-aka-live",
-   "name": "Aka Aka (Live)",
-   "key": "aka-aka-live",
+   "id": "time-warp-2012:karotte",
+   "name": "Karotte",
+   "key": "karotte",
    "performers": [
-    "aka-aka-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "karotte"
    ]
   },
   {
-   "id": "time-warp-2012:paul-ritch-live",
-   "name": "Paul Ritch (Live)",
-   "key": "paul-ritch-live",
+   "id": "time-warp-2012:sasch-bbc",
+   "name": "Sasch BBC",
+   "key": "sasch-bbc",
    "performers": [
-    "paul-ritch-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sasch-bbc"
    ]
   },
   {
-   "id": "time-warp-2012:guti-live",
-   "name": "Guti (Live)",
-   "key": "guti-live",
+   "id": "time-warp-2012:robert-dietz",
+   "name": "Robert Dietz",
+   "key": "robert-dietz",
    "performers": [
-    "guti-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "robert-dietz"
    ]
   },
   {
-   "id": "time-warp-2012:maetrik-live",
-   "name": "Maetrik (Live)",
-   "key": "maetrik-live",
+   "id": "time-warp-2012:jamie-jones",
+   "name": "Jamie Jones",
+   "key": "jamie-jones",
    "performers": [
-    "maetrik-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "jamie-jones"
    ]
   },
   {
-   "id": "time-warp-2012:hobo-live",
-   "name": "Hobo (Live)",
-   "key": "hobo-live",
+   "id": "time-warp-2012:visionquest",
+   "name": "Visionquest",
+   "key": "visionquest",
    "performers": [
-    "hobo-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "visionquest"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "time-warp-2012:d1:floor-1:1930:lautleise",
+   "artistId": "time-warp-2012:lautleise",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "19:30",
+   "end": "21:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:2100:hobo-live",
+   "artistId": "time-warp-2012:hobo-live",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:2200:paul-ritch-live",
+   "artistId": "time-warp-2012:paul-ritch-live",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:2315:marcel-dettmann",
+   "artistId": "time-warp-2012:marcel-dettmann",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "23:15",
+   "end": "00:45"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:0045:ben-klock",
+   "artistId": "time-warp-2012:ben-klock",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "00:45",
+   "end": "02:15"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:0215:chris-liebing",
+   "artistId": "time-warp-2012:chris-liebing",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "02:15",
+   "end": "04:15"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:0415:carl-cox",
+   "artistId": "time-warp-2012:carl-cox",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "04:15",
+   "end": "06:15"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:0615:adam-beyer",
+   "artistId": "time-warp-2012:adam-beyer",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "06:15",
+   "end": "08:15"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-1:0815:dj-rush",
+   "artistId": "time-warp-2012:dj-rush",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-1",
+   "start": "08:15",
+   "end": "11:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:2100:seebase",
+   "artistId": "time-warp-2012:seebase",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:2200:john-digweed",
+   "artistId": "time-warp-2012:john-digweed",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:2330:dubfire",
+   "artistId": "time-warp-2012:dubfire",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "23:30",
+   "end": "01:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:0130:maetrik-live",
+   "artistId": "time-warp-2012:maetrik-live",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "01:30",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:0230:sven-vath",
+   "artistId": "time-warp-2012:sven-vath",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "02:30",
+   "end": "06:45"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:0645:extrawelt-live",
+   "artistId": "time-warp-2012:extrawelt-live",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "06:45",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-2:0800:richie-hawtin",
+   "artistId": "time-warp-2012:richie-hawtin",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-2",
+   "start": "08:00",
+   "end": "14:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:2100:federico-molinari",
+   "artistId": "time-warp-2012:federico-molinari",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:2300:dorian-paic",
+   "artistId": "time-warp-2012:dorian-paic",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "23:00",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:0100:laurent-garnier-pres-l-b-s",
+   "artistId": "time-warp-2012:laurent-garnier-pres-l-b-s",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "01:00",
+   "end": "04:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:0400:loco-dice",
+   "artistId": "time-warp-2012:loco-dice",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "04:00",
+   "end": "06:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:0600:marco-carola",
+   "artistId": "time-warp-2012:marco-carola",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "06:00",
+   "end": "08:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:0800:kevin-saunderson",
+   "artistId": "time-warp-2012:kevin-saunderson",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "08:00",
+   "end": "10:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:1000:pan-pot",
+   "artistId": "time-warp-2012:pan-pot",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "10:00",
+   "end": "12:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-3:1200:paco-osuna",
+   "artistId": "time-warp-2012:paco-osuna",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-3",
+   "start": "12:00",
+   "end": "14:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:2200:steffen-baumann",
+   "artistId": "time-warp-2012:steffen-baumann",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:2300:tini",
+   "artistId": "time-warp-2012:tini",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:0030:davide-squillace",
+   "artistId": "time-warp-2012:davide-squillace",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "00:30",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:0230:steve-lawler",
+   "artistId": "time-warp-2012:steve-lawler",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "02:30",
+   "end": "04:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:0430:magda",
+   "artistId": "time-warp-2012:magda",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "04:30",
+   "end": "06:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:0630:guti-live",
+   "artistId": "time-warp-2012:guti-live",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "06:30",
+   "end": "07:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-4:0730:nick-curly-and-mathias-kaden-b2b",
+   "artistId": "time-warp-2012:nick-curly-and-mathias-kaden-b2b",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-4",
+   "start": "07:30",
+   "end": "10:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-5:2200:steffen-deux",
+   "artistId": "time-warp-2012:steffen-deux",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-5",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-5:2330:felix-krocher",
+   "artistId": "time-warp-2012:felix-krocher",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-5",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-5:0100:aka-aka-feat-thalstroem-live",
+   "artistId": "time-warp-2012:aka-aka-feat-thalstroem-live",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-5",
+   "start": "01:00",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-5:0230:monika-kruse",
+   "artistId": "time-warp-2012:monika-kruse",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-5",
+   "start": "02:30",
+   "end": "05:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-5:0500:karotte",
+   "artistId": "time-warp-2012:karotte",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-5",
+   "start": "05:00",
+   "end": "09:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-6:2200:sasch-bbc",
+   "artistId": "time-warp-2012:sasch-bbc",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-6",
+   "start": "22:00",
+   "end": "00:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-6:0030:robert-dietz",
+   "artistId": "time-warp-2012:robert-dietz",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-6",
+   "start": "00:30",
+   "end": "02:30"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-6:0230:jamie-jones",
+   "artistId": "time-warp-2012:jamie-jones",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-6",
+   "start": "02:30",
+   "end": "05:00"
+  },
+  {
+   "id": "time-warp-2012:d1:floor-6:0500:visionquest",
+   "artistId": "time-warp-2012:visionquest",
+   "day": 1,
+   "stageId": "time-warp-2012:floor-6",
+   "start": "05:00",
+   "end": "10:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.time-warp.de/mannheim/line-up/index_eng.html",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "fazemag.de",
+   "url": "https://www.fazemag.de/time-warp-2012-der-timetable",
+   "title": "Time Warp 2012: der Timetable",
+   "publisher": "FAZEmag",
+   "published": "2012-03-29",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "bf4f02a7fff3a72b28a4956b7c7ddd97e783bb99ba65b6148136fff545587133",
+   "bytes": 2505
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20120705151237/http://www.time-warp.de/mannheim/line-up/index_eng.html",
-    "captureTimestamp": "20120705151237",
-    "sha256": "be41197d36b8b43353f5a479f14f232744d85c8666f975e26a43a4751b8a12fb"
+    "page": "schedule",
+    "url": "https://www.fazemag.de/time-warp-2012-der-timetable",
+    "fetchedAt": "2026-12-26",
+    "sha256": "bf4f02a7fff3a72b28a4956b7c7ddd97e783bb99ba65b6148136fff545587133"
    }
   ]
  }

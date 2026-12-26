@@ -5,7 +5,7 @@
  "year": 2010,
  "timezone": "America/Chicago",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -25,569 +25,45 @@
  ],
  "stages": [
   {
-   "id": "lollapalooza-2010:parkways-foundation",
-   "name": "Parkways Foundation"
+   "id": "lollapalooza-2010:bmi",
+   "name": "BMI"
   },
   {
-   "id": "lollapalooza-2010:budweiser-stage",
-   "name": "Budweiser Stage"
+   "id": "lollapalooza-2010:the-grove",
+   "name": "The Grove"
   },
   {
-   "id": "lollapalooza-2010:playstation-stage",
-   "name": "PlayStation Stage"
+   "id": "lollapalooza-2010:adidas",
+   "name": "adidas"
   },
   {
-   "id": "lollapalooza-2010:adidas-stage",
-   "name": "adidas Stage"
+   "id": "lollapalooza-2010:playstation",
+   "name": "PlayStation"
   },
   {
-   "id": "lollapalooza-2010:sony-bloggie",
-   "name": "Sony bloggie"
+   "id": "lollapalooza-2010:budweiser",
+   "name": "Budweiser"
   },
   {
-   "id": "lollapalooza-2010:perry-s-stage",
-   "name": "Perry's Stage"
+   "id": "lollapalooza-2010:south",
+   "name": "South"
   },
   {
-   "id": "lollapalooza-2010:bmi-stage",
-   "name": "BMI Stage"
+   "id": "lollapalooza-2010:perry-s",
+   "name": "Perry's"
   },
   {
-   "id": "lollapalooza-2010:kidzapalooza-stage",
-   "name": "Kidzapalooza Stage"
+   "id": "lollapalooza-2010:kidzapalooza",
+   "name": "Kidzapalooza"
   }
  ],
  "artists": [
-  {
-   "id": "lollapalooza-2010:balkan-beat-box",
-   "name": "Balkan Beat Box",
-   "key": "balkan-beat-box",
-   "performers": [
-    "balkan-beat-box"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:raphael-saadiq",
-   "name": "Raphael Saadiq",
-   "key": "raphael-saadiq",
-   "performers": [
-    "raphael-saadiq"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:devo",
-   "name": "Devo",
-   "key": "devo",
-   "performers": [
-    "devo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:hot-chip",
-   "name": "Hot Chip",
-   "key": "hot-chip",
-   "performers": [
-    "hot-chip"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:lady-gaga",
-   "name": "Lady Gaga",
-   "key": "lady-gaga",
-   "performers": [
-    "lady-gaga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:wavves",
-   "name": "Wavves",
-   "key": "wavves",
-   "performers": [
-    "wavves"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:mavis-staples",
-   "name": "Mavis Staples",
-   "key": "mavis-staples",
-   "performers": [
-    "mavis-staples"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-new-pornographers",
-   "name": "The New Pornographers",
-   "key": "the-new-pornographers",
-   "performers": [
-    "the-new-pornographers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-black-keys",
-   "name": "The Black Keys",
-   "key": "the-black-keys",
-   "performers": [
-    "the-black-keys"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-strokes",
-   "name": "The Strokes",
-   "key": "the-strokes",
-   "performers": [
-    "the-strokes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:b-o-b",
-   "name": "B.o.B",
-   "key": "b-o-b",
-   "performers": [
-    "b-o-b"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:los-amigos-invisibles",
-   "name": "Los Amigos Invisibles",
-   "key": "los-amigos-invisibles",
-   "performers": [
-    "los-amigos-invisibles"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:drive-by-truckers",
-   "name": "Drive-By Truckers",
-   "key": "drive-by-truckers",
-   "performers": [
-    "drive-by-truckers"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:dirty-projectors",
-   "name": "Dirty Projectors",
-   "key": "dirty-projectors",
-   "performers": [
-    "dirty-projectors"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:jimmy-cliff",
-   "name": "Jimmy Cliff",
-   "key": "jimmy-cliff",
-   "performers": [
-    "jimmy-cliff"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:javelin",
-   "name": "Javelin",
-   "key": "javelin",
-   "performers": [
-    "javelin"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-walkmen",
-   "name": "The Walkmen",
-   "key": "the-walkmen",
-   "performers": [
-    "the-walkmen"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-big-pink",
-   "name": "The Big Pink",
-   "key": "the-big-pink",
-   "performers": [
-    "the-big-pink"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:matt-and-kim",
-   "name": "Matt & Kim",
-   "key": "matt-and-kim",
-   "performers": [
-    "matt-and-kim"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:chromeo",
-   "name": "Chromeo",
-   "key": "chromeo",
-   "performers": [
-    "chromeo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:foxy-shazam",
-   "name": "Foxy Shazam",
-   "key": "foxy-shazam",
-   "performers": [
-    "foxy-shazam"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-constellations",
-   "name": "The Constellations",
-   "key": "the-constellations",
-   "performers": [
-    "the-constellations"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:american-bang",
-   "name": "American Bang",
-   "key": "american-bang",
-   "performers": [
-    "american-bang"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:cymbals-eat-guitars",
-   "name": "Cymbals Eat Guitars",
-   "key": "cymbals-eat-guitars",
-   "performers": [
-    "cymbals-eat-guitars"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:fuck-buttons",
-   "name": "Fuck Buttons",
-   "key": "fuck-buttons",
-   "performers": [
-    "fuck-buttons"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:jamie-lidell",
-   "name": "Jamie Lidell",
-   "key": "jamie-lidell",
-   "performers": [
-    "jamie-lidell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:ldjs-remix",
-   "name": "LDJS Remix",
-   "key": "ldjs-remix",
-   "performers": [
-    "ldjs-remix"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:bbu",
-   "name": "BBU",
-   "key": "bbu",
-   "performers": [
-    "bbu"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:ancient-astronauts",
-   "name": "Ancient Astronauts",
-   "key": "ancient-astronauts",
-   "performers": [
-    "ancient-astronauts"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:ana-sia",
-   "name": "Ana Sia",
-   "key": "ana-sia",
-   "performers": [
-    "ana-sia"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:peanut-butter-wolf",
-   "name": "Peanut Butter Wolf",
-   "key": "peanut-butter-wolf",
-   "performers": [
-    "peanut-butter-wolf"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:kidz-in-the-hall",
-   "name": "Kidz in the Hall",
-   "key": "kidz-in-the-hall",
-   "performers": [
-    "kidz-in-the-hall"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:j-cole",
-   "name": "J. Cole",
-   "key": "j-cole",
-   "performers": [
-    "j-cole"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:caspa",
-   "name": "Caspa",
-   "key": "caspa",
-   "performers": [
-    "caspa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:erol-alkan",
-   "name": "Erol Alkan",
-   "key": "erol-alkan",
-   "performers": [
-    "erol-alkan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:tiga",
-   "name": "Tiga",
-   "key": "tiga",
-   "performers": [
-    "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:2manydjs",
-   "name": "2ManyDJs",
-   "key": "2manydjs",
-   "performers": [
-    "2manydjs"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
   {
    "id": "lollapalooza-2010:these-united-states",
    "name": "These United States",
    "key": "these-united-states",
    "performers": [
     "these-united-states"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -596,12 +72,6 @@
    "key": "the-ettes",
    "performers": [
     "the-ettes"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -610,12 +80,6 @@
    "key": "jukebox-the-ghost",
    "performers": [
     "jukebox-the-ghost"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -624,12 +88,6 @@
    "key": "my-dear-disco",
    "performers": [
     "my-dear-disco"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -638,722 +96,310 @@
    "key": "semi-precious-weapons",
    "performers": [
     "semi-precious-weapons"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
    "id": "lollapalooza-2010:neon-trees",
-   "name": "Neon Trees",
+   "name": "NEON TREES",
    "key": "neon-trees",
    "performers": [
     "neon-trees"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-2010:the-happiness-club",
-   "name": "The Happiness Club",
-   "key": "the-happiness-club",
+   "id": "lollapalooza-2010:foxy-shazam",
+   "name": "Foxy Shazam",
+   "key": "foxy-shazam",
    "performers": [
-    "the-happiness-club"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "foxy-shazam"
    ]
   },
   {
-   "id": "lollapalooza-2010:school-of-rock",
-   "name": "School of Rock",
-   "key": "school-of-rock",
+   "id": "lollapalooza-2010:the-constellations",
+   "name": "The Constellations",
+   "key": "the-constellations",
    "performers": [
-    "school-of-rock"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "the-constellations"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-candy-band",
-   "name": "The Candy Band",
-   "key": "the-candy-band",
+   "id": "lollapalooza-2010:american-bang",
+   "name": "American Bang",
+   "key": "american-bang",
    "performers": [
-    "the-candy-band"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "american-bang"
    ]
   },
   {
-   "id": "lollapalooza-2010:tim-and-the-space-cadets",
-   "name": "Tim and the Space Cadets",
-   "key": "tim-and-the-space-cadets",
+   "id": "lollapalooza-2010:cymbals-eat-guitars",
+   "name": "Cymbals Eat Guitars",
+   "key": "cymbals-eat-guitars",
    "performers": [
-    "tim-and-the-space-cadets"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "cymbals-eat-guitars"
    ]
   },
   {
-   "id": "lollapalooza-2010:rocknoceros",
-   "name": "Rocknoceros",
-   "key": "rocknoceros",
+   "id": "lollapalooza-2010:fuck-buttons",
+   "name": "Fuck Buttons",
+   "key": "fuck-buttons",
    "performers": [
-    "rocknoceros"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "fuck-buttons"
    ]
   },
   {
-   "id": "lollapalooza-2010:ed-kowalczyk",
-   "name": "Ed Kowalczyk",
-   "key": "ed-kowalczyk",
+   "id": "lollapalooza-2010:jamie-lidell",
+   "name": "Jamie Lidell",
+   "key": "jamie-lidell",
    "performers": [
-    "ed-kowalczyk"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "jamie-lidell"
    ]
   },
   {
-   "id": "lollapalooza-2010:recess-monkey",
-   "name": "Recess Monkey",
-   "key": "recess-monkey",
+   "id": "lollapalooza-2010:javelin",
+   "name": "Javelin",
+   "key": "javelin",
    "performers": [
-    "recess-monkey"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "javelin"
    ]
   },
   {
-   "id": "lollapalooza-2010:rebelution",
-   "name": "Rebelution",
-   "key": "rebelution",
+   "id": "lollapalooza-2010:the-walkmen",
+   "name": "The Walkmen",
+   "key": "the-walkmen",
    "performers": [
-    "rebelution"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "the-walkmen"
    ]
   },
   {
-   "id": "lollapalooza-2010:blues-traveler",
-   "name": "Blues Traveler",
-   "key": "blues-traveler",
+   "id": "lollapalooza-2010:the-big-pink",
+   "name": "The Big Pink",
+   "key": "the-big-pink",
    "performers": [
-    "blues-traveler"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "the-big-pink"
    ]
   },
   {
-   "id": "lollapalooza-2010:gogol-bordello",
-   "name": "Gogol Bordello",
-   "key": "gogol-bordello",
+   "id": "lollapalooza-2010:matt-and-kim",
+   "name": "Matt & Kim",
+   "key": "matt-and-kim",
    "performers": [
-    "gogol-bordello"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "matt-and-kim"
    ]
   },
   {
-   "id": "lollapalooza-2010:social-distortion",
-   "name": "Social Distortion",
-   "key": "social-distortion",
+   "id": "lollapalooza-2010:chromeo",
+   "name": "Chromeo",
+   "key": "chromeo",
    "performers": [
-    "social-distortion"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "chromeo"
    ]
   },
   {
-   "id": "lollapalooza-2010:green-day",
-   "name": "Green Day",
-   "key": "green-day",
+   "id": "lollapalooza-2010:b-o-b",
+   "name": "B.o.B",
+   "key": "b-o-b",
    "performers": [
-    "green-day"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "b-o-b"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-soft-pack",
-   "name": "The Soft Pack",
-   "key": "the-soft-pack",
+   "id": "lollapalooza-2010:los-amigos-invisibles",
+   "name": "Los Amigos Invisibles",
+   "key": "los-amigos-invisibles",
    "performers": [
-    "the-soft-pack"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "los-amigos-invisibles"
    ]
   },
   {
-   "id": "lollapalooza-2010:stars",
-   "name": "Stars",
-   "key": "stars",
+   "id": "lollapalooza-2010:drive-by-truckers",
+   "name": "Drive-By Truckers",
+   "key": "drive-by-truckers",
    "performers": [
-    "stars"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "drive-by-truckers"
    ]
   },
   {
-   "id": "lollapalooza-2010:grizzly-bear",
-   "name": "Grizzly Bear",
-   "key": "grizzly-bear",
+   "id": "lollapalooza-2010:dirty-projectors",
+   "name": "Dirty Projectors",
+   "key": "dirty-projectors",
    "performers": [
-    "grizzly-bear"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "dirty-projectors"
    ]
   },
   {
-   "id": "lollapalooza-2010:spoon",
-   "name": "Spoon",
-   "key": "spoon",
+   "id": "lollapalooza-2010:jimmy-cliff",
+   "name": "Jimmy Cliff",
+   "key": "jimmy-cliff",
    "performers": [
-    "spoon"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "jimmy-cliff"
    ]
   },
   {
-   "id": "lollapalooza-2010:phoenix",
-   "name": "Phoenix",
-   "key": "phoenix",
+   "id": "lollapalooza-2010:wavves",
+   "name": "Wavves",
+   "key": "wavves",
    "performers": [
-    "phoenix"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "wavves"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-kissaway-trail",
-   "name": "The Kissaway Trail",
-   "key": "the-kissaway-trail",
+   "id": "lollapalooza-2010:mavis-staples",
+   "name": "Mavis Staples",
+   "key": "mavis-staples",
    "performers": [
-    "the-kissaway-trail"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "mavis-staples"
    ]
   },
   {
-   "id": "lollapalooza-2010:wild-beasts",
-   "name": "Wild Beasts",
-   "key": "wild-beasts",
+   "id": "lollapalooza-2010:the-new-pornographers",
+   "name": "The New Pornographers",
+   "key": "the-new-pornographers",
    "performers": [
-    "wild-beasts"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "the-new-pornographers"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-xx",
-   "name": "The xx",
-   "key": "the-xx",
+   "id": "lollapalooza-2010:the-black-keys",
+   "name": "The Black Keys",
+   "key": "the-black-keys",
    "performers": [
-    "the-xx"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "the-black-keys"
    ]
   },
   {
-   "id": "lollapalooza-2010:metric",
-   "name": "Metric",
-   "key": "metric",
+   "id": "lollapalooza-2010:the-strokes",
+   "name": "The Strokes",
+   "key": "the-strokes",
    "performers": [
-    "metric"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "the-strokes"
    ]
   },
   {
-   "id": "lollapalooza-2010:cut-copy",
-   "name": "Cut Copy",
-   "key": "cut-copy",
+   "id": "lollapalooza-2010:balkan-beat-box",
+   "name": "Balkan Beat Box",
+   "key": "balkan-beat-box",
    "performers": [
-    "cut-copy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "balkan-beat-box"
    ]
   },
   {
-   "id": "lollapalooza-2010:mimicking-birds",
-   "name": "Mimicking Birds",
-   "key": "mimicking-birds",
+   "id": "lollapalooza-2010:raphael-saadiq",
+   "name": "Raphael Saadiq",
+   "key": "raphael-saadiq",
    "performers": [
-    "mimicking-birds"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "raphael-saadiq"
    ]
   },
   {
-   "id": "lollapalooza-2010:rogue-wave",
-   "name": "Rogue Wave",
-   "key": "rogue-wave",
+   "id": "lollapalooza-2010:devo",
+   "name": "Devo",
+   "key": "devo",
    "performers": [
-    "rogue-wave"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "devo"
    ]
   },
   {
-   "id": "lollapalooza-2010:against-me",
-   "name": "Against Me!",
-   "key": "against-me",
+   "id": "lollapalooza-2010:hot-chip",
+   "name": "Hot Chip",
+   "key": "hot-chip",
    "performers": [
-    "against-me"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "hot-chip"
    ]
   },
   {
-   "id": "lollapalooza-2010:afi",
-   "name": "AFI",
-   "key": "afi",
+   "id": "lollapalooza-2010:lady-gaga",
+   "name": "Lady Gaga",
+   "key": "lady-gaga",
    "performers": [
-    "afi"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "lady-gaga"
    ]
   },
   {
-   "id": "lollapalooza-2010:slightly-stoopid",
-   "name": "Slightly Stoopid",
-   "key": "slightly-stoopid",
+   "id": "lollapalooza-2010:ldjs-remix",
+   "name": "LDJS Remix",
+   "key": "ldjs-remix",
    "performers": [
-    "slightly-stoopid"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "ldjs-remix"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-morning-benders",
-   "name": "The Morning Benders",
-   "key": "the-morning-benders",
+   "id": "lollapalooza-2010:bbu",
+   "name": "BBU",
+   "key": "bbu",
    "performers": [
-    "the-morning-benders"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "bbu"
    ]
   },
   {
-   "id": "lollapalooza-2010:harlem",
-   "name": "Harlem",
-   "key": "harlem",
+   "id": "lollapalooza-2010:ancient-astronauts",
+   "name": "Ancient Astronauts",
+   "key": "ancient-astronauts",
    "performers": [
-    "harlem"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "ancient-astronauts"
    ]
   },
   {
-   "id": "lollapalooza-2010:warpaint",
-   "name": "Warpaint",
-   "key": "warpaint",
+   "id": "lollapalooza-2010:ana-sia",
+   "name": "Ana Sia",
+   "key": "ana-sia",
    "performers": [
-    "warpaint"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "ana-sia"
    ]
   },
   {
-   "id": "lollapalooza-2010:dawes",
-   "name": "Dawes",
-   "key": "dawes",
+   "id": "lollapalooza-2010:peanut-butter-wolf",
+   "name": "Peanut Butter Wolf",
+   "key": "peanut-butter-wolf",
    "performers": [
-    "dawes"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "peanut-butter-wolf"
    ]
   },
   {
-   "id": "lollapalooza-2010:deer-tick",
-   "name": "Deer Tick",
-   "key": "deer-tick",
+   "id": "lollapalooza-2010:kidz-in-the-hall",
+   "name": "Kidz In The Hall",
+   "key": "kidz-in-the-hall",
    "performers": [
-    "deer-tick"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "kidz-in-the-hall"
    ]
   },
   {
-   "id": "lollapalooza-2010:edward-sharpe-and-the-magnetic-zeros",
-   "name": "Edward Sharpe and the Magnetic Zeros",
-   "key": "edward-sharpe-and-the-magnetic-zeros",
+   "id": "lollapalooza-2010:j-cole",
+   "name": "J. Cole",
+   "key": "j-cole",
    "performers": [
-    "edward-sharpe-and-the-magnetic-zeros"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "j-cole"
    ]
   },
   {
-   "id": "lollapalooza-2010:lance-herbstrong",
-   "name": "Lance Herbstrong",
-   "key": "lance-herbstrong",
+   "id": "lollapalooza-2010:caspa",
+   "name": "Caspa",
+   "key": "caspa",
    "performers": [
-    "lance-herbstrong"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "caspa"
    ]
   },
   {
-   "id": "lollapalooza-2010:only-children",
-   "name": "Only Children",
-   "key": "only-children",
+   "id": "lollapalooza-2010:erol-alkan",
+   "name": "Erol Alkan",
+   "key": "erol-alkan",
    "performers": [
-    "only-children"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "erol-alkan"
    ]
   },
   {
-   "id": "lollapalooza-2010:vonnegutt",
-   "name": "Vonnegutt",
-   "key": "vonnegutt",
+   "id": "lollapalooza-2010:tiga",
+   "name": "Tiga",
+   "key": "tiga",
    "performers": [
-    "vonnegutt"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "tiga"
    ]
   },
   {
-   "id": "lollapalooza-2010:freesol",
-   "name": "FreeSol",
-   "key": "freesol",
+   "id": "lollapalooza-2010:2manydjs",
+   "name": "2ManyDJs",
+   "key": "2manydjs",
    "performers": [
-    "freesol"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:beats-antique",
-   "name": "Beats Antique",
-   "key": "beats-antique",
-   "performers": [
-    "beats-antique"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:wolfgang-gartner",
-   "name": "Wolfgang Gartner",
-   "key": "wolfgang-gartner",
-   "performers": [
-    "wolfgang-gartner"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:steve-porter",
-   "name": "Steve Porter",
-   "key": "steve-porter",
-   "performers": [
-    "steve-porter"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:joachim-garraud",
-   "name": "Joachim Garraud",
-   "key": "joachim-garraud",
-   "performers": [
-    "joachim-garraud"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:perryetty-vs-chris-cox",
-   "name": "PerryEtty vs. Chris Cox",
-   "key": "perryetty-vs-chris-cox",
-   "performers": [
-    "perryetty-vs-chris-cox"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:kaskade",
-   "name": "Kaskade",
-   "key": "kaskade",
-   "performers": [
-    "kaskade"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:rusko",
-   "name": "Rusko",
-   "key": "rusko",
-   "performers": [
-    "rusko"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:dj-mel",
-   "name": "DJ Mel",
-   "key": "dj-mel",
-   "performers": [
-    "dj-mel"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:empire-of-the-sun",
-   "name": "Empire of the Sun",
-   "key": "empire-of-the-sun",
-   "performers": [
-    "empire-of-the-sun"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:mynameisjohnmichael",
-   "name": "MyNameIsJohnMichael",
-   "key": "mynameisjohnmichael",
-   "performers": [
-    "mynameisjohnmichael"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
+    "2manydjs"
    ]
   },
   {
@@ -1362,12 +408,6 @@
    "key": "skybox",
    "performers": [
     "skybox"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -1376,12 +416,6 @@
    "key": "dragonette",
    "performers": [
     "dragonette"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -1390,12 +424,6 @@
    "key": "dan-black",
    "performers": [
     "dan-black"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -1404,594 +432,310 @@
    "key": "royal-bangs",
    "performers": [
     "royal-bangs"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-2010:the-verve-pipe",
-   "name": "The Verve Pipe",
-   "key": "the-verve-pipe",
+   "id": "lollapalooza-2010:the-morning-benders",
+   "name": "The Morning Benders",
+   "key": "the-morning-benders",
    "performers": [
-    "the-verve-pipe"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "the-morning-benders"
    ]
   },
   {
-   "id": "lollapalooza-2010:dan-zanes-and-the-chicago-youth-symphony-orchestra",
-   "name": "Dan Zanes and the Chicago Youth Symphony Orchestra",
-   "key": "dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "id": "lollapalooza-2010:harlem",
+   "name": "Harlem",
+   "key": "harlem",
    "performers": [
-    "dan-zanes-and-the-chicago-youth-symphony-orchestra"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    },
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "harlem"
    ]
   },
   {
-   "id": "lollapalooza-2010:jp-chrissie-and-the-fairground-boys",
-   "name": "JP. Chrissie & the Fairground Boys",
-   "key": "jp-chrissie-and-the-fairground-boys",
+   "id": "lollapalooza-2010:warpaint",
+   "name": "Warpaint",
+   "key": "warpaint",
    "performers": [
-    "jp-chrissie-and-the-fairground-boys"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "warpaint"
    ]
   },
   {
-   "id": "lollapalooza-2010:nneka",
-   "name": "Nneka",
-   "key": "nneka",
+   "id": "lollapalooza-2010:dawes",
+   "name": "Dawes",
+   "key": "dawes",
    "performers": [
-    "nneka"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "dawes"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-cribs",
-   "name": "The Cribs",
-   "key": "the-cribs",
+   "id": "lollapalooza-2010:deer-tick",
+   "name": "Deer Tick",
+   "key": "deer-tick",
    "performers": [
-    "the-cribs"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "deer-tick"
    ]
   },
   {
-   "id": "lollapalooza-2010:x-japan",
-   "name": "X Japan",
-   "key": "x-japan",
+   "id": "lollapalooza-2010:edward-sharpe-and-the-magnetic-zeros",
+   "name": "Edward Sharpe & The Magnetic Zeros",
+   "key": "edward-sharpe-and-the-magnetic-zeros",
    "performers": [
-    "x-japan"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "edward-sharpe-and-the-magnetic-zeros"
    ]
   },
   {
-   "id": "lollapalooza-2010:wolfmother",
-   "name": "Wolfmother",
-   "key": "wolfmother",
+   "id": "lollapalooza-2010:mimicking-birds",
+   "name": "Mimicking Birds",
+   "key": "mimicking-birds",
    "performers": [
-    "wolfmother"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "mimicking-birds"
    ]
   },
   {
-   "id": "lollapalooza-2010:soundgarden",
-   "name": "Soundgarden",
-   "key": "soundgarden",
+   "id": "lollapalooza-2010:rogue-wave",
+   "name": "Rogue Wave",
+   "key": "rogue-wave",
    "performers": [
-    "soundgarden"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:parkways-foundation"
-    }
+    "rogue-wave"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-antlers",
-   "name": "The Antlers",
-   "key": "the-antlers",
+   "id": "lollapalooza-2010:afi",
+   "name": "AFI",
+   "key": "afi",
    "performers": [
-    "the-antlers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "afi"
    ]
   },
   {
-   "id": "lollapalooza-2010:blitzen-trapper",
-   "name": "Blitzen Trapper",
-   "key": "blitzen-trapper",
+   "id": "lollapalooza-2010:slightly-stoopid",
+   "name": "Slightly Stoopid",
+   "key": "slightly-stoopid",
    "performers": [
-    "blitzen-trapper"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "slightly-stoopid"
    ]
   },
   {
-   "id": "lollapalooza-2010:yeasayer",
-   "name": "Yeasayer",
-   "key": "yeasayer",
+   "id": "lollapalooza-2010:the-kissaway-trail",
+   "name": "The Kissaway Trail",
+   "key": "the-kissaway-trail",
    "performers": [
-    "yeasayer"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "the-kissaway-trail"
    ]
   },
   {
-   "id": "lollapalooza-2010:mgmt",
-   "name": "MGMT",
-   "key": "mgmt",
+   "id": "lollapalooza-2010:wild-beasts",
+   "name": "Wild Beasts",
+   "key": "wild-beasts",
    "performers": [
-    "mgmt"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "wild-beasts"
    ]
   },
   {
-   "id": "lollapalooza-2010:arcade-fire",
-   "name": "Arcade Fire",
-   "key": "arcade-fire",
+   "id": "lollapalooza-2010:the-xx",
+   "name": "The xx",
+   "key": "the-xx",
    "performers": [
-    "arcade-fire"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:budweiser-stage"
-    }
+    "the-xx"
    ]
   },
   {
-   "id": "lollapalooza-2010:miniature-tigers",
-   "name": "Miniature Tigers",
-   "key": "miniature-tigers",
+   "id": "lollapalooza-2010:metric",
+   "name": "Metric",
+   "key": "metric",
    "performers": [
-    "miniature-tigers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "metric"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-dodos",
-   "name": "The Dodos",
-   "key": "the-dodos",
+   "id": "lollapalooza-2010:cut-copy",
+   "name": "Cut Copy",
+   "key": "cut-copy",
    "performers": [
-    "the-dodos"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "cut-copy"
    ]
   },
   {
-   "id": "lollapalooza-2010:mumford-and-sons",
-   "name": "Mumford & Sons",
-   "key": "mumford-and-sons",
+   "id": "lollapalooza-2010:the-soft-pack",
+   "name": "The Soft Pack",
+   "key": "the-soft-pack",
    "performers": [
-    "mumford-and-sons"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "the-soft-pack"
    ]
   },
   {
-   "id": "lollapalooza-2010:mutemath",
-   "name": "Mutemath",
-   "key": "mutemath",
+   "id": "lollapalooza-2010:stars",
+   "name": "Stars",
+   "key": "stars",
    "performers": [
-    "mutemath"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "stars"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-national",
-   "name": "The National",
-   "key": "the-national",
+   "id": "lollapalooza-2010:grizzly-bear",
+   "name": "Grizzly Bear",
+   "key": "grizzly-bear",
    "performers": [
-    "the-national"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:playstation-stage"
-    }
+    "grizzly-bear"
    ]
   },
   {
-   "id": "lollapalooza-2010:health",
-   "name": "Health",
-   "key": "health",
+   "id": "lollapalooza-2010:spoon",
+   "name": "Spoon",
+   "key": "spoon",
    "performers": [
-    "health"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "spoon"
    ]
   },
   {
-   "id": "lollapalooza-2010:switchfoot",
-   "name": "Switchfoot",
-   "key": "switchfoot",
+   "id": "lollapalooza-2010:phoenix",
+   "name": "Phoenix",
+   "key": "phoenix",
    "performers": [
-    "switchfoot"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "phoenix"
    ]
   },
   {
-   "id": "lollapalooza-2010:minus-the-bear",
-   "name": "Minus the Bear",
-   "key": "minus-the-bear",
+   "id": "lollapalooza-2010:rebelution",
+   "name": "Rebelution",
+   "key": "rebelution",
    "performers": [
-    "minus-the-bear"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "rebelution"
    ]
   },
   {
-   "id": "lollapalooza-2010:erykah-badu",
-   "name": "Erykah Badu",
-   "key": "erykah-badu",
+   "id": "lollapalooza-2010:blues-traveler",
+   "name": "Blues Traveler",
+   "key": "blues-traveler",
    "performers": [
-    "erykah-badu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "blues-traveler"
    ]
   },
   {
-   "id": "lollapalooza-2010:cypress-hill",
-   "name": "Cypress Hill",
-   "key": "cypress-hill",
+   "id": "lollapalooza-2010:gogol-bordello",
+   "name": "Gogol Bordello",
+   "key": "gogol-bordello",
    "performers": [
-    "cypress-hill"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:adidas-stage"
-    }
+    "gogol-bordello"
    ]
   },
   {
-   "id": "lollapalooza-2010:frank-turner",
-   "name": "Frank Turner",
-   "key": "frank-turner",
+   "id": "lollapalooza-2010:social-distortion",
+   "name": "Social Distortion",
+   "key": "social-distortion",
    "performers": [
-    "frank-turner"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "social-distortion"
    ]
   },
   {
-   "id": "lollapalooza-2010:company-of-thieves",
-   "name": "Company of Thieves",
-   "key": "company-of-thieves",
+   "id": "lollapalooza-2010:green-day",
+   "name": "Green Day",
+   "key": "green-day",
    "performers": [
-    "company-of-thieves"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "green-day"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-ike-reilly-assassination",
-   "name": "The Ike Reilly Assassination",
-   "key": "the-ike-reilly-assassination",
+   "id": "lollapalooza-2010:lance-herbstrong",
+   "name": "Lance Herbstrong",
+   "key": "lance-herbstrong",
    "performers": [
-    "the-ike-reilly-assassination"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "lance-herbstrong"
    ]
   },
   {
-   "id": "lollapalooza-2010:hockey",
-   "name": "Hockey",
-   "key": "hockey",
+   "id": "lollapalooza-2010:only-children",
+   "name": "Only Children",
+   "key": "only-children",
    "performers": [
-    "hockey"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "only-children"
    ]
   },
   {
-   "id": "lollapalooza-2010:frightened-rabbit",
-   "name": "Frightened Rabbit",
-   "key": "frightened-rabbit",
+   "id": "lollapalooza-2010:vonnegutt",
+   "name": "Vonnegutt",
+   "key": "vonnegutt",
    "performers": [
-    "frightened-rabbit"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "vonnegutt"
    ]
   },
   {
-   "id": "lollapalooza-2010:the-temper-trap",
-   "name": "The Temper Trap",
-   "key": "the-temper-trap",
+   "id": "lollapalooza-2010:freesol",
+   "name": "FreeSol",
+   "key": "freesol",
    "performers": [
-    "the-temper-trap"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:sony-bloggie"
-    }
+    "freesol"
    ]
   },
   {
-   "id": "lollapalooza-2010:dani-deahl",
-   "name": "Dani Deahl",
-   "key": "dani-deahl",
+   "id": "lollapalooza-2010:beats-antique",
+   "name": "Beats Antique",
+   "key": "beats-antique",
    "performers": [
-    "dani-deahl"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "beats-antique"
    ]
   },
   {
-   "id": "lollapalooza-2010:team-bayside-high",
-   "name": "Team Bayside High",
-   "key": "team-bayside-high",
+   "id": "lollapalooza-2010:wolfgang-gartner",
+   "name": "Wolfgang Gartner",
+   "key": "wolfgang-gartner",
    "performers": [
-    "team-bayside-high"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "wolfgang-gartner"
    ]
   },
   {
-   "id": "lollapalooza-2010:felix-cartal",
-   "name": "Felix Cartal",
-   "key": "felix-cartal",
+   "id": "lollapalooza-2010:steve-porter",
+   "name": "Steve Porter",
+   "key": "steve-porter",
    "performers": [
-    "felix-cartal"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "steve-porter"
    ]
   },
   {
-   "id": "lollapalooza-2010:didi-gutman-of-brazilian-girls",
-   "name": "Didi Gutman of Brazilian Girls",
-   "key": "didi-gutman-of-brazilian-girls",
+   "id": "lollapalooza-2010:joachim-garraud",
+   "name": "Joachim Garraud",
+   "key": "joachim-garraud",
    "performers": [
-    "didi-gutman-of-brazilian-girls"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "joachim-garraud"
    ]
   },
   {
-   "id": "lollapalooza-2010:nervo",
-   "name": "Nervo",
-   "key": "nervo",
+   "id": "lollapalooza-2010:perryetty-vs-chris-cox",
+   "name": "PerryEtty vs Chris Cox",
+   "key": "perryetty-vs-chris-cox",
    "performers": [
-    "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "perryetty-vs-chris-cox"
    ]
   },
   {
-   "id": "lollapalooza-2010:chiddy-bang",
-   "name": "Chiddy Bang",
-   "key": "chiddy-bang",
+   "id": "lollapalooza-2010:kaskade",
+   "name": "Kaskade",
+   "key": "kaskade",
    "performers": [
-    "chiddy-bang"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "kaskade"
    ]
   },
   {
-   "id": "lollapalooza-2010:mexican-institute-of-sound",
-   "name": "Mexican Institute of Sound",
-   "key": "mexican-institute-of-sound",
+   "id": "lollapalooza-2010:rusko",
+   "name": "Rusko",
+   "key": "rusko",
    "performers": [
-    "mexican-institute-of-sound"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "rusko"
    ]
   },
   {
-   "id": "lollapalooza-2010:dirty-south",
-   "name": "Dirty South",
-   "key": "dirty-south",
+   "id": "lollapalooza-2010:dj-mel",
+   "name": "DJ Mel",
+   "key": "dj-mel",
    "performers": [
-    "dirty-south"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "dj-mel"
    ]
   },
   {
-   "id": "lollapalooza-2010:flosstradamus",
-   "name": "Flosstradamus",
-   "key": "flosstradamus",
+   "id": "lollapalooza-2010:empire-of-the-sun",
+   "name": "Empire of the Sun",
+   "key": "empire-of-the-sun",
    "performers": [
-    "flosstradamus"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:felix-da-housecat",
-   "name": "Felix da Housecat",
-   "key": "felix-da-housecat",
-   "performers": [
-    "felix-da-housecat"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:digitalism-dj-set",
-   "name": "Digitalism (DJ Set)",
-   "key": "digitalism-dj-set",
-   "performers": [
-    "digitalism-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-2010:the-unknown-facez",
-   "name": "The Unknown Facez",
-   "key": "the-unknown-facez",
-   "performers": [
-    "the-unknown-facez"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:perry-s-stage"
-    }
+    "empire-of-the-sun"
    ]
   },
   {
@@ -2000,12 +744,6 @@
    "key": "son-of-a-bad-man",
    "performers": [
     "son-of-a-bad-man"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -2014,12 +752,6 @@
    "key": "neon-hitch",
    "performers": [
     "neon-hitch"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -2028,12 +760,6 @@
    "key": "the-band-of-heathens",
    "performers": [
     "the-band-of-heathens"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -2042,12 +768,6 @@
    "key": "freelance-whales",
    "performers": [
     "freelance-whales"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
@@ -2056,26 +776,422 @@
    "key": "violent-soho",
    "performers": [
     "violent-soho"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:bmi-stage"
-    }
    ]
   },
   {
-   "id": "lollapalooza-2010:q-brothers",
-   "name": "Q Brothers",
-   "key": "q-brothers",
+   "id": "lollapalooza-2010:frank-turner",
+   "name": "Frank Turner",
+   "key": "frank-turner",
    "performers": [
-    "q-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
+    "frank-turner"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:company-of-thieves",
+   "name": "Company of Thieves",
+   "key": "company-of-thieves",
+   "performers": [
+    "company-of-thieves"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-ike-reilly-assassination",
+   "name": "The Ike Reilly Assassination",
+   "key": "the-ike-reilly-assassination",
+   "performers": [
+    "the-ike-reilly-assassination"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:hockey",
+   "name": "Hockey",
+   "key": "hockey",
+   "performers": [
+    "hockey"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:frightened-rabbit",
+   "name": "Frightened Rabbit",
+   "key": "frightened-rabbit",
+   "performers": [
+    "frightened-rabbit"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-temper-trap",
+   "name": "The Temper Trap",
+   "key": "the-temper-trap",
+   "performers": [
+    "the-temper-trap"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:health",
+   "name": "HEALTH",
+   "key": "health",
+   "performers": [
+    "health"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:switchfoot",
+   "name": "Switchfoot",
+   "key": "switchfoot",
+   "performers": [
+    "switchfoot"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:minus-the-bear",
+   "name": "Minus the Bear",
+   "key": "minus-the-bear",
+   "performers": [
+    "minus-the-bear"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:erykah-badu",
+   "name": "Erykah Badu",
+   "key": "erykah-badu",
+   "performers": [
+    "erykah-badu"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:cypress-hill",
+   "name": "Cypress Hill",
+   "key": "cypress-hill",
+   "performers": [
+    "cypress-hill"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:miniature-tigers",
+   "name": "Miniature Tigers",
+   "key": "miniature-tigers",
+   "performers": [
+    "miniature-tigers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-dodos",
+   "name": "The Dodos",
+   "key": "the-dodos",
+   "performers": [
+    "the-dodos"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:mumford-and-sons",
+   "name": "Mumford & Sons",
+   "key": "mumford-and-sons",
+   "performers": [
+    "mumford-and-sons"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:mutemath",
+   "name": "MUTEMATH",
+   "key": "mutemath",
+   "performers": [
+    "mutemath"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-national",
+   "name": "The National",
+   "key": "the-national",
+   "performers": [
+    "the-national"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-antlers",
+   "name": "The Antlers",
+   "key": "the-antlers",
+   "performers": [
+    "the-antlers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:blitzen-trapper",
+   "name": "Blitzen Trapper",
+   "key": "blitzen-trapper",
+   "performers": [
+    "blitzen-trapper"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:yeasayer",
+   "name": "Yeasayer",
+   "key": "yeasayer",
+   "performers": [
+    "yeasayer"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:mgmt",
+   "name": "MGMT",
+   "key": "mgmt",
+   "performers": [
+    "mgmt"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:arcade-fire",
+   "name": "Arcade Fire",
+   "key": "arcade-fire",
+   "performers": [
+    "arcade-fire"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:nneka",
+   "name": "Nneka",
+   "key": "nneka",
+   "performers": [
+    "nneka"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-cribs",
+   "name": "The Cribs",
+   "key": "the-cribs",
+   "performers": [
+    "the-cribs"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:x-japan",
+   "name": "X Japan",
+   "key": "x-japan",
+   "performers": [
+    "x-japan"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:wolfmother",
+   "name": "Wolfmother",
+   "key": "wolfmother",
+   "performers": [
+    "wolfmother"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:soundgarden",
+   "name": "Soundgarden",
+   "key": "soundgarden",
+   "performers": [
+    "soundgarden"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:dani-deahl",
+   "name": "Dani Deahl",
+   "key": "dani-deahl",
+   "performers": [
+    "dani-deahl"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:team-bayside-high",
+   "name": "Team Bayside High",
+   "key": "team-bayside-high",
+   "performers": [
+    "team-bayside-high"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:felix-cartal",
+   "name": "Felix Cartal",
+   "key": "felix-cartal",
+   "performers": [
+    "felix-cartal"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:didi-gutman-of-brazilian-girls",
+   "name": "Didi Gutman of Brazilian Girls",
+   "key": "didi-gutman-of-brazilian-girls",
+   "performers": [
+    "didi-gutman-of-brazilian-girls"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:nervo",
+   "name": "NERVO",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:chiddy-bang",
+   "name": "Chiddy Bang",
+   "key": "chiddy-bang",
+   "performers": [
+    "chiddy-bang"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:mexican-institute-of-sound",
+   "name": "Mexican Institute of Sound",
+   "key": "mexican-institute-of-sound",
+   "performers": [
+    "mexican-institute-of-sound"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:dirty-south",
+   "name": "Dirty South",
+   "key": "dirty-south",
+   "performers": [
+    "dirty-south"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:flosstradamus",
+   "name": "Flosstradamus",
+   "key": "flosstradamus",
+   "performers": [
+    "flosstradamus"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:felix-da-housecat",
+   "name": "Felix da Housecat",
+   "key": "felix-da-housecat",
+   "performers": [
+    "felix-da-housecat"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:digitalism",
+   "name": "Digitalism",
+   "key": "digitalism",
+   "performers": [
+    "digitalism"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-happiness-club",
+   "name": "The Happiness Club",
+   "key": "the-happiness-club",
+   "performers": [
+    "the-happiness-club"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:school-of-rock",
+   "name": "School of Rock",
+   "key": "school-of-rock",
+   "performers": [
+    "school-of-rock"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-candy-band",
+   "name": "The Candy Band",
+   "key": "the-candy-band",
+   "performers": [
+    "the-candy-band"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:tim-and-the-space-cadets",
+   "name": "Tim and the Space Cadets",
+   "key": "tim-and-the-space-cadets",
+   "performers": [
+    "tim-and-the-space-cadets"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:rocknoceros",
+   "name": "Rocknoceros",
+   "key": "rocknoceros",
+   "performers": [
+    "rocknoceros"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:recess-monkey",
+   "name": "Recess Monkey",
+   "key": "recess-monkey",
+   "performers": [
+    "recess-monkey"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-verve-pipe",
+   "name": "The Verve Pipe",
+   "key": "the-verve-pipe",
+   "performers": [
+    "the-verve-pipe"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-q-brothers",
+   "name": "The Q Brothers",
+   "key": "the-q-brothers",
+   "performers": [
+    "the-q-brothers"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:ed-kowalczyk",
+   "name": "Ed Kowalczyk",
+   "key": "ed-kowalczyk",
+   "performers": [
+    "ed-kowalczyk"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:against-me",
+   "name": "Against Me!",
+   "key": "against-me",
+   "performers": [
+    "against-me"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:dj-snake",
+   "name": "DJ Snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:mynameisjohnmichael",
+   "name": "MyNameIsJohnMichael",
+   "key": "mynameisjohnmichael",
+   "performers": [
+    "mynameisjohnmichael"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "name": "Dan Zanes and the Chicago Youth Symphony Orchestra",
+   "key": "dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "performers": [
+    "dan-zanes-and-the-chicago-youth-symphony-orchestra"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:jp-chrissie-and-the-fairground-boys",
+   "name": "JP. Chrissie & the Fairground Boys",
+   "key": "jp-chrissie-and-the-fairground-boys",
+   "performers": [
+    "jp-chrissie-and-the-fairground-boys"
+   ]
+  },
+  {
+   "id": "lollapalooza-2010:the-unknown-facez",
+   "name": "The Unknown Facez",
+   "key": "the-unknown-facez",
+   "performers": [
+    "the-unknown-facez"
    ]
   },
   {
@@ -2084,12 +1200,6 @@
    "key": "peter-distefano-and-tor",
    "performers": [
     "peter-distefano-and-tor"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
    ]
   },
   {
@@ -2098,12 +1208,6 @@
    "key": "thenewno2",
    "performers": [
     "thenewno2"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
    ]
   },
   {
@@ -2112,39 +1216,1314 @@
    "key": "perry-farrell",
    "performers": [
     "perry-farrell"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "lollapalooza-2010:kidzapalooza-stage"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-2010:d1:bmi:1115:these-united-states",
+   "artistId": "lollapalooza-2010:these-united-states",
+   "day": 1,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "11:15",
+   "end": "12:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:bmi:1230:the-ettes",
+   "artistId": "lollapalooza-2010:the-ettes",
+   "day": 1,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:bmi:1345:jukebox-the-ghost",
+   "artistId": "lollapalooza-2010:jukebox-the-ghost",
+   "day": 1,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:bmi:1500:my-dear-disco",
+   "artistId": "lollapalooza-2010:my-dear-disco",
+   "day": 1,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-2010:d1:bmi:1615:semi-precious-weapons",
+   "artistId": "lollapalooza-2010:semi-precious-weapons",
+   "day": 1,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:bmi:1730:neon-trees",
+   "artistId": "lollapalooza-2010:neon-trees",
+   "day": 1,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:the-grove:1200:foxy-shazam",
+   "artistId": "lollapalooza-2010:foxy-shazam",
+   "day": 1,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:the-grove:1300:the-constellations",
+   "artistId": "lollapalooza-2010:the-constellations",
+   "day": 1,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-2010:d1:the-grove:1415:american-bang",
+   "artistId": "lollapalooza-2010:american-bang",
+   "day": 1,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:the-grove:1530:cymbals-eat-guitars",
+   "artistId": "lollapalooza-2010:cymbals-eat-guitars",
+   "day": 1,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:the-grove:1700:fuck-buttons",
+   "artistId": "lollapalooza-2010:fuck-buttons",
+   "day": 1,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:the-grove:1830:jamie-lidell",
+   "artistId": "lollapalooza-2010:jamie-lidell",
+   "day": 1,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:adidas:1130:javelin",
+   "artistId": "lollapalooza-2010:javelin",
+   "day": 1,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:adidas:1300:the-walkmen",
+   "artistId": "lollapalooza-2010:the-walkmen",
+   "day": 1,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:adidas:1500:the-big-pink",
+   "artistId": "lollapalooza-2010:the-big-pink",
+   "day": 1,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:adidas:1700:matt-and-kim",
+   "artistId": "lollapalooza-2010:matt-and-kim",
+   "day": 1,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:adidas:1900:chromeo",
+   "artistId": "lollapalooza-2010:chromeo",
+   "day": 1,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:playstation:1130:b-o-b",
+   "artistId": "lollapalooza-2010:b-o-b",
+   "day": 1,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:playstation:1300:los-amigos-invisibles",
+   "artistId": "lollapalooza-2010:los-amigos-invisibles",
+   "day": 1,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:playstation:1500:drive-by-truckers",
+   "artistId": "lollapalooza-2010:drive-by-truckers",
+   "day": 1,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:playstation:1700:dirty-projectors",
+   "artistId": "lollapalooza-2010:dirty-projectors",
+   "day": 1,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:playstation:1915:jimmy-cliff",
+   "artistId": "lollapalooza-2010:jimmy-cliff",
+   "day": 1,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:budweiser:1215:wavves",
+   "artistId": "lollapalooza-2010:wavves",
+   "day": 1,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:budweiser:1400:mavis-staples",
+   "artistId": "lollapalooza-2010:mavis-staples",
+   "day": 1,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:budweiser:1600:the-new-pornographers",
+   "artistId": "lollapalooza-2010:the-new-pornographers",
+   "day": 1,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:budweiser:1800:the-black-keys",
+   "artistId": "lollapalooza-2010:the-black-keys",
+   "day": 1,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:budweiser:2030:the-strokes",
+   "artistId": "lollapalooza-2010:the-strokes",
+   "day": 1,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:south:1215:balkan-beat-box",
+   "artistId": "lollapalooza-2010:balkan-beat-box",
+   "day": 1,
+   "stageId": "lollapalooza-2010:south",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:south:1400:raphael-saadiq",
+   "artistId": "lollapalooza-2010:raphael-saadiq",
+   "day": 1,
+   "stageId": "lollapalooza-2010:south",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:south:1600:devo",
+   "artistId": "lollapalooza-2010:devo",
+   "day": 1,
+   "stageId": "lollapalooza-2010:south",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:south:1800:hot-chip",
+   "artistId": "lollapalooza-2010:hot-chip",
+   "day": 1,
+   "stageId": "lollapalooza-2010:south",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:south:2000:lady-gaga",
+   "artistId": "lollapalooza-2010:lady-gaga",
+   "day": 1,
+   "stageId": "lollapalooza-2010:south",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1200:ldjs-remix",
+   "artistId": "lollapalooza-2010:ldjs-remix",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1230:bbu",
+   "artistId": "lollapalooza-2010:bbu",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1315:ancient-astronauts",
+   "artistId": "lollapalooza-2010:ancient-astronauts",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1415:ana-sia",
+   "artistId": "lollapalooza-2010:ana-sia",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1515:peanut-butter-wolf",
+   "artistId": "lollapalooza-2010:peanut-butter-wolf",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1615:kidz-in-the-hall",
+   "artistId": "lollapalooza-2010:kidz-in-the-hall",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "16:15",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1645:j-cole",
+   "artistId": "lollapalooza-2010:j-cole",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "16:45",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1730:caspa",
+   "artistId": "lollapalooza-2010:caspa",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1830:erol-alkan",
+   "artistId": "lollapalooza-2010:erol-alkan",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:1930:tiga",
+   "artistId": "lollapalooza-2010:tiga",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2010:d1:perry-s:2030:2manydjs",
+   "artistId": "lollapalooza-2010:2manydjs",
+   "day": 1,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:bmi:1230:skybox",
+   "artistId": "lollapalooza-2010:skybox",
+   "day": 2,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:bmi:1345:dragonette",
+   "artistId": "lollapalooza-2010:dragonette",
+   "day": 2,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:bmi:1500:dan-black",
+   "artistId": "lollapalooza-2010:dan-black",
+   "day": 2,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:bmi:1615:royal-bangs",
+   "artistId": "lollapalooza-2010:royal-bangs",
+   "day": 2,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:the-grove:1200:the-morning-benders",
+   "artistId": "lollapalooza-2010:the-morning-benders",
+   "day": 2,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:the-grove:1300:harlem",
+   "artistId": "lollapalooza-2010:harlem",
+   "day": 2,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:the-grove:1415:warpaint",
+   "artistId": "lollapalooza-2010:warpaint",
+   "day": 2,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:the-grove:1530:dawes",
+   "artistId": "lollapalooza-2010:dawes",
+   "day": 2,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:the-grove:1700:deer-tick",
+   "artistId": "lollapalooza-2010:deer-tick",
+   "day": 2,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:the-grove:1830:edward-sharpe-and-the-magnetic-zeros",
+   "artistId": "lollapalooza-2010:edward-sharpe-and-the-magnetic-zeros",
+   "day": 2,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:adidas:1130:mimicking-birds",
+   "artistId": "lollapalooza-2010:mimicking-birds",
+   "day": 2,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:adidas:1300:rogue-wave",
+   "artistId": "lollapalooza-2010:rogue-wave",
+   "day": 2,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:adidas:1645:afi",
+   "artistId": "lollapalooza-2010:afi",
+   "day": 2,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:adidas:1845:slightly-stoopid",
+   "artistId": "lollapalooza-2010:slightly-stoopid",
+   "day": 2,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:playstation:1145:the-kissaway-trail",
+   "artistId": "lollapalooza-2010:the-kissaway-trail",
+   "day": 2,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "11:45",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:playstation:1315:wild-beasts",
+   "artistId": "lollapalooza-2010:wild-beasts",
+   "day": 2,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:playstation:1515:the-xx",
+   "artistId": "lollapalooza-2010:the-xx",
+   "day": 2,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:playstation:1715:metric",
+   "artistId": "lollapalooza-2010:metric",
+   "day": 2,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "17:15",
+   "end": "18:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:playstation:1930:cut-copy",
+   "artistId": "lollapalooza-2010:cut-copy",
+   "day": 2,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:budweiser:1230:the-soft-pack",
+   "artistId": "lollapalooza-2010:the-soft-pack",
+   "day": 2,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:budweiser:1415:stars",
+   "artistId": "lollapalooza-2010:stars",
+   "day": 2,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "14:15",
+   "end": "15:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:budweiser:1615:grizzly-bear",
+   "artistId": "lollapalooza-2010:grizzly-bear",
+   "day": 2,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:budweiser:1815:spoon",
+   "artistId": "lollapalooza-2010:spoon",
+   "day": 2,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:budweiser:2030:phoenix",
+   "artistId": "lollapalooza-2010:phoenix",
+   "day": 2,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:south:1215:rebelution",
+   "artistId": "lollapalooza-2010:rebelution",
+   "day": 2,
+   "stageId": "lollapalooza-2010:south",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:south:1345:blues-traveler",
+   "artistId": "lollapalooza-2010:blues-traveler",
+   "day": 2,
+   "stageId": "lollapalooza-2010:south",
+   "start": "13:45",
+   "end": "14:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:south:1545:gogol-bordello",
+   "artistId": "lollapalooza-2010:gogol-bordello",
+   "day": 2,
+   "stageId": "lollapalooza-2010:south",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:south:1745:social-distortion",
+   "artistId": "lollapalooza-2010:social-distortion",
+   "day": 2,
+   "stageId": "lollapalooza-2010:south",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:south:1945:green-day",
+   "artistId": "lollapalooza-2010:green-day",
+   "day": 2,
+   "stageId": "lollapalooza-2010:south",
+   "start": "19:45",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1115:lance-herbstrong",
+   "artistId": "lollapalooza-2010:lance-herbstrong",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "11:15",
+   "end": "12:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1200:only-children",
+   "artistId": "lollapalooza-2010:only-children",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1245:vonnegutt",
+   "artistId": "lollapalooza-2010:vonnegutt",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "12:45",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1315:freesol",
+   "artistId": "lollapalooza-2010:freesol",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1345:beats-antique",
+   "artistId": "lollapalooza-2010:beats-antique",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1430:wolfgang-gartner",
+   "artistId": "lollapalooza-2010:wolfgang-gartner",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1530:steve-porter",
+   "artistId": "lollapalooza-2010:steve-porter",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1630:joachim-garraud",
+   "artistId": "lollapalooza-2010:joachim-garraud",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1730:perryetty-vs-chris-cox",
+   "artistId": "lollapalooza-2010:perryetty-vs-chris-cox",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1830:kaskade",
+   "artistId": "lollapalooza-2010:kaskade",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:1930:rusko",
+   "artistId": "lollapalooza-2010:rusko",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:2030:dj-mel",
+   "artistId": "lollapalooza-2010:dj-mel",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "20:30",
+   "end": "21:00"
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:2100:empire-of-the-sun",
+   "artistId": "lollapalooza-2010:empire-of-the-sun",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:bmi:1115:son-of-a-bad-man",
+   "artistId": "lollapalooza-2010:son-of-a-bad-man",
+   "day": 3,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "11:15",
+   "end": "12:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:bmi:1230:neon-hitch",
+   "artistId": "lollapalooza-2010:neon-hitch",
+   "day": 3,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "lollapalooza-2010:d3:bmi:1345:the-band-of-heathens",
+   "artistId": "lollapalooza-2010:the-band-of-heathens",
+   "day": 3,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:bmi:1500:freelance-whales",
+   "artistId": "lollapalooza-2010:freelance-whales",
+   "day": 3,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-2010:d3:bmi:1615:violent-soho",
+   "artistId": "lollapalooza-2010:violent-soho",
+   "day": 3,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:the-grove:1200:frank-turner",
+   "artistId": "lollapalooza-2010:frank-turner",
+   "day": 3,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "12:00",
+   "end": "12:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:the-grove:1300:company-of-thieves",
+   "artistId": "lollapalooza-2010:company-of-thieves",
+   "day": 3,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "lollapalooza-2010:d3:the-grove:1415:the-ike-reilly-assassination",
+   "artistId": "lollapalooza-2010:the-ike-reilly-assassination",
+   "day": 3,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:the-grove:1530:hockey",
+   "artistId": "lollapalooza-2010:hockey",
+   "day": 3,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:the-grove:1700:frightened-rabbit",
+   "artistId": "lollapalooza-2010:frightened-rabbit",
+   "day": 3,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:the-grove:1830:the-temper-trap",
+   "artistId": "lollapalooza-2010:the-temper-trap",
+   "day": 3,
+   "stageId": "lollapalooza-2010:the-grove",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:adidas:1130:health",
+   "artistId": "lollapalooza-2010:health",
+   "day": 3,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "lollapalooza-2010:d3:adidas:1300:switchfoot",
+   "artistId": "lollapalooza-2010:switchfoot",
+   "day": 3,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:adidas:1500:minus-the-bear",
+   "artistId": "lollapalooza-2010:minus-the-bear",
+   "day": 3,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:adidas:1700:erykah-badu",
+   "artistId": "lollapalooza-2010:erykah-badu",
+   "day": 3,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:adidas:1900:cypress-hill",
+   "artistId": "lollapalooza-2010:cypress-hill",
+   "day": 3,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:playstation:1130:miniature-tigers",
+   "artistId": "lollapalooza-2010:miniature-tigers",
+   "day": 3,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "11:30",
+   "end": "12:15"
+  },
+  {
+   "id": "lollapalooza-2010:d3:playstation:1300:the-dodos",
+   "artistId": "lollapalooza-2010:the-dodos",
+   "day": 3,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:playstation:1500:mumford-and-sons",
+   "artistId": "lollapalooza-2010:mumford-and-sons",
+   "day": 3,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:playstation:1700:mutemath",
+   "artistId": "lollapalooza-2010:mutemath",
+   "day": 3,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:playstation:1915:the-national",
+   "artistId": "lollapalooza-2010:the-national",
+   "day": 3,
+   "stageId": "lollapalooza-2010:playstation",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:budweiser:1215:the-antlers",
+   "artistId": "lollapalooza-2010:the-antlers",
+   "day": 3,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:budweiser:1400:blitzen-trapper",
+   "artistId": "lollapalooza-2010:blitzen-trapper",
+   "day": 3,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:budweiser:1600:yeasayer",
+   "artistId": "lollapalooza-2010:yeasayer",
+   "day": 3,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:budweiser:1800:mgmt",
+   "artistId": "lollapalooza-2010:mgmt",
+   "day": 3,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "lollapalooza-2010:d3:budweiser:2030:arcade-fire",
+   "artistId": "lollapalooza-2010:arcade-fire",
+   "day": 3,
+   "stageId": "lollapalooza-2010:budweiser",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:south:1215:nneka",
+   "artistId": "lollapalooza-2010:nneka",
+   "day": 3,
+   "stageId": "lollapalooza-2010:south",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:south:1400:the-cribs",
+   "artistId": "lollapalooza-2010:the-cribs",
+   "day": 3,
+   "stageId": "lollapalooza-2010:south",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:south:1600:x-japan",
+   "artistId": "lollapalooza-2010:x-japan",
+   "day": 3,
+   "stageId": "lollapalooza-2010:south",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:south:1800:wolfmother",
+   "artistId": "lollapalooza-2010:wolfmother",
+   "day": 3,
+   "stageId": "lollapalooza-2010:south",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:south:2000:soundgarden",
+   "artistId": "lollapalooza-2010:soundgarden",
+   "day": 3,
+   "stageId": "lollapalooza-2010:south",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1115:dani-deahl",
+   "artistId": "lollapalooza-2010:dani-deahl",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "11:15",
+   "end": "12:00"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1200:team-bayside-high",
+   "artistId": "lollapalooza-2010:team-bayside-high",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1245:felix-cartal",
+   "artistId": "lollapalooza-2010:felix-cartal",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1330:didi-gutman-of-brazilian-girls",
+   "artistId": "lollapalooza-2010:didi-gutman-of-brazilian-girls",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1430:nervo",
+   "artistId": "lollapalooza-2010:nervo",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1530:chiddy-bang",
+   "artistId": "lollapalooza-2010:chiddy-bang",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1630:mexican-institute-of-sound",
+   "artistId": "lollapalooza-2010:mexican-institute-of-sound",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1730:dirty-south",
+   "artistId": "lollapalooza-2010:dirty-south",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1830:flosstradamus",
+   "artistId": "lollapalooza-2010:flosstradamus",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:1930:felix-da-housecat",
+   "artistId": "lollapalooza-2010:felix-da-housecat",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:2030:digitalism",
+   "artistId": "lollapalooza-2010:digitalism",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:1130:the-happiness-club",
+   "artistId": "lollapalooza-2010:the-happiness-club",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "11:30",
+   "end": "11:55"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:1230:school-of-rock",
+   "artistId": "lollapalooza-2010:school-of-rock",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "12:30",
+   "end": "12:55"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:1330:the-candy-band",
+   "artistId": "lollapalooza-2010:the-candy-band",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "13:30",
+   "end": "13:55"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:1430:tim-and-the-space-cadets",
+   "artistId": "lollapalooza-2010:tim-and-the-space-cadets",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "14:30",
+   "end": "14:55"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:1515:rocknoceros",
+   "artistId": "lollapalooza-2010:rocknoceros",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:1600:recess-monkey",
+   "artistId": "lollapalooza-2010:recess-monkey",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "16:00",
+   "end": "16:30"
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:1130:tim-and-the-space-cadets",
+   "artistId": "lollapalooza-2010:tim-and-the-space-cadets",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "11:30",
+   "end": "11:55"
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:1230:the-candy-band",
+   "artistId": "lollapalooza-2010:the-candy-band",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "12:30",
+   "end": "12:55"
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:1330:rocknoceros",
+   "artistId": "lollapalooza-2010:rocknoceros",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "13:30",
+   "end": "13:55"
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:1430:the-verve-pipe",
+   "artistId": "lollapalooza-2010:the-verve-pipe",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "14:30",
+   "end": "14:55"
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:1500:the-happiness-club",
+   "artistId": "lollapalooza-2010:the-happiness-club",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "15:00",
+   "end": "15:25"
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:1130:school-of-rock",
+   "artistId": "lollapalooza-2010:school-of-rock",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "11:30",
+   "end": "11:55"
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:1230:the-q-brothers",
+   "artistId": "lollapalooza-2010:the-q-brothers",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "12:30",
+   "end": "12:55"
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:1330:recess-monkey",
+   "artistId": "lollapalooza-2010:recess-monkey",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "13:30",
+   "end": "13:55"
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:1630:the-verve-pipe",
+   "artistId": "lollapalooza-2010:the-verve-pipe",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": "16:30",
+   "end": "17:00"
+  },
+  {
+   "id": "lollapalooza-2010:d1:kidzapalooza:billed:ed-kowalczyk",
+   "artistId": "lollapalooza-2010:ed-kowalczyk",
+   "day": 1,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d2:adidas:billed:against-me",
+   "artistId": "lollapalooza-2010:against-me",
+   "day": 2,
+   "stageId": "lollapalooza-2010:adidas",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d2:perry-s:billed:dj-snake",
+   "artistId": "lollapalooza-2010:dj-snake",
+   "day": 2,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d2:bmi:billed:mynameisjohnmichael",
+   "artistId": "lollapalooza-2010:mynameisjohnmichael",
+   "day": 2,
+   "stageId": "lollapalooza-2010:bmi",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:billed:dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "artistId": "lollapalooza-2010:dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d2:kidzapalooza:billed:jp-chrissie-and-the-fairground-boys",
+   "artistId": "lollapalooza-2010:jp-chrissie-and-the-fairground-boys",
+   "day": 2,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d3:perry-s:billed:the-unknown-facez",
+   "artistId": "lollapalooza-2010:the-unknown-facez",
+   "day": 3,
+   "stageId": "lollapalooza-2010:perry-s",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:billed:dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "artistId": "lollapalooza-2010:dan-zanes-and-the-chicago-youth-symphony-orchestra",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:billed:peter-distefano-and-tor",
+   "artistId": "lollapalooza-2010:peter-distefano-and-tor",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:billed:thenewno2",
+   "artistId": "lollapalooza-2010:thenewno2",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "lollapalooza-2010:d3:kidzapalooza:billed:perry-farrell",
+   "artistId": "lollapalooza-2010:perry-farrell",
+   "day": 3,
+   "stageId": "lollapalooza-2010:kidzapalooza",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "wikipedia",
-   "site": "en.wikipedia.org",
-   "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
-   "title": "List of Lollapalooza lineups by year",
-   "publisher": "Wikipedia",
-   "published": "2026-10-23",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "schedule_graphic",
+   "site": "bearsandbullets.blogspot.com",
+   "url": "https://bearsandbullets.blogspot.com/2010/06/tuesday-bears-lollapalooza-2010.html",
+   "title": "Tuesday Bears: Lollapalooza 2010 schedule revealed",
+   "publisher": "Bears and Bullets",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "browser",
    "scope": "full",
-   "sha256": "9db78d6f681e54052f94fa1948804cc4a2c0b5949e95ddc28c8c93f710447923",
-   "bytes": 3294
+   "sha256": "23963bf9d7d55c5d904c396d64d100437aeb3e2e494ff9eb1927fb015d3793eb",
+   "bytes": 5176,
+   "images": [
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY1dm35Iqq4Z6IumqaRTIC95g_mMZtCS6UchIGZdTGpDHoJihH16jdZt1qLrJsFK6PDlPpfnKyBkSIY642BwZ6iXdqmyJzDmx5PNvYttt-nzBV-TBhbTCo4AbZxTWylulUrH4Mtxt0DcQ/s1600/Lollapalooza+2010+Friday.jpg",
+     "width": 608,
+     "height": 879
+    },
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_Zfb0TM-HKtyQst4QvqIdJTcvbIlhy-gl38OMTh29QXxV-tzWlOeyJzgasq14Obd2794_IA3fXtwizV17O93cS3Jgs-wo21iVx04dRCmTqfV6yEfLakXtD1Df9dhWNuRT_QA4UOESoo/s1600/Lollapalooza+2010+Saturday.jpg",
+     "width": 608,
+     "height": 879
+    },
+    {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVloOU3vqHY3KZ_hE34EDb576XfAZtUB98aCR2Mjcxj3THfa_OUxUDC-Gr5EiB0fDo5rrNKHXdaKdlI_v5GUMmu8__ASyq7oXVA1aQGVcgKtpYFEZ1j3HHQM4pSZUTVbwiWQwiwyKfFeA/s1600/Lollapalooza+2010+Sunday.jpg",
+     "width": 608,
+     "height": 879
+    }
+   ],
+   "reads": [
+    {
+     "at": "2026-12-26T16:59:24Z",
+     "zoom": 2.5
+    },
+    {
+     "at": "2026-12-26T17:50:30Z",
+     "zoom": 3
+    }
+   ],
+   "read2Sha256": "120199bba4e2277fb8db988d216c81ef3609b65efbaf1a90fd697e713ebd8fc5",
+   "heldOut": "The picture cuts off or does not print the times of eight sets (MyNameIsJohnMichael and seven on the Kidzapalooza stage), and one Saturday slot on the adidas stage is printed only as TBA, so those are not listed."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
-    "fetchedAt": "2026-12-02",
-    "sha256": "9db78d6f681e54052f94fa1948804cc4a2c0b5949e95ddc28c8c93f710447923"
+    "page": "schedule",
+    "url": "https://bearsandbullets.blogspot.com/2010/06/tuesday-bears-lollapalooza-2010.html",
+    "fetchedAt": "2026-12-26",
+    "sha256": "23963bf9d7d55c5d904c396d64d100437aeb3e2e494ff9eb1927fb015d3793eb"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "wikipedia",
+    "site": "en.wikipedia.org",
+    "url": "https://en.wikipedia.org/wiki/List_of_Lollapalooza_lineups_by_year",
+    "title": "List of Lollapalooza lineups by year",
+    "publisher": "Wikipedia",
+    "published": "2026-10-23",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9db78d6f681e54052f94fa1948804cc4a2c0b5949e95ddc28c8c93f710447923",
+    "bytes": 3294
+   },
+   "acts": 11,
+   "onStage": 11
+  }
  }
 }

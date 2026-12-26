@@ -1,25 +1,23 @@
 {
   "id": "governors-ball-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "en.wikipedia.org",
-    "url": "https://en.wikipedia.org/wiki/Governors_Ball_Music_Festival_line-ups",
-    "title": "Governors Ball Music Festival line-ups",
-    "publisher": "Wikipedia",
-    "published": "2026-06-18",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "press",
+    "site": "murphguide.com",
+    "url": "https://murphguide.com/live-music/governors-ball/",
+    "title": "Governors Ball Music Festival",
+    "publisher": "MurphGuide",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "5467f6821497e5f847200a0786ca700f4785addb02314ab6a76d5f555accca49",
-    "bytes": 2075
+    "sha256": "b2a15005607cc2e30a78c62a5d231545e2da4a08f09e88b9a9105247c1869846",
+    "bytes": 1564
   },
   "printed": {
     "days": {
-      "1": "Friday, June 3",
-      "2": "Saturday, June 4",
-      "3": "Sunday, June 5"
+      "1": "Friday, June 3, 2016",
+      "2": "Saturday, June 4, 2016"
     }
   },
   "datesFrom": {
@@ -31,7 +29,7 @@
     "evidence": "https://www.billboard.com/music/music-news/governors-ball-gov-ball-2016-organizers-cancel-day-3-over-severe-weather-concerns-randalls-island-7393595/",
     "published": "2016-06-05"
   },
-  "note": "Wikipedia's 2016 tables by day and stage (revision of 18 June 2026); each stage's acts are printed run together in one cell, latest set first, and are split here into one row per act. Sunday, June 5 was cancelled for severe weather, so its acts are not counted.",
+  "note": "Start times only. The page also prints times for Sunday, June 5, which was cancelled for weather; they are not listed.",
   "cancelledDays": [
     {
       "date": "2016-06-05",
@@ -45,20 +43,21 @@
         "publisher": "Billboard",
         "published": "2016-06-05",
         "fetchedAt": "2026-12-02",
-        "sha256": "015bb9166fbef84b3734d49326366b79bfb97fcb5f943b712f0bbabadc8859ec"
+        "sha256": "20eb2b1c335470073ba367b020a9a095a9cf88069e439979c3deb494d90a3620"
       },
-      "dropped": 23
+      "dropped": 0
     }
   ],
   "verified": {
     "billings": 44,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 44
   },
   "stageOrder": [
-    "GovballNYC Stage",
-    "Big Apple Stage",
+    "GOVBALLNYC Stage",
+    "Bacardi House Stage",
     "Honda Stage",
-    "Bacardi House Stage"
+    "Big Apple Stage"
   ],
   "dropped": []
 }

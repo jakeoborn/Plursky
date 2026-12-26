@@ -1,31 +1,31 @@
 {
   "id": "summerfest-2021",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "milwaukeerecord.com",
-    "url": "https://milwaukeerecord.com/music/okay-heres-the-full-summerfest-2021-lineup-for-every-day-and-every-stage/",
-    "title": "Here’s the full Summerfest 2021 lineup for every day and every stage",
-    "publisher": "Milwaukee Record",
-    "published": "2021-06-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "radiomilwaukee.org",
+    "url": "https://radiomilwaukee.org/discover-music/summerfest/heres-summerfests-complete-2021-daily-schedule",
+    "title": "Here's Summerfest's complete 2021 daily schedule",
+    "publisher": "Radio Milwaukee",
+    "published": "2021-08-25",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "9e3ebd36489f49f56b8165689394160d567aadc23d653b862804ddfaf1cb885e",
-    "bytes": 15786
+    "sha256": "3bdd835e2c87862f01002a84e7bd0336668a5077de188a8a8b99be74562a9202",
+    "bytes": 14886
   },
   "printed": {
     "days": {
-      "1": "THURSDAY, SEPTEMBER 2",
-      "2": "FRIDAY, SEPTEMBER 3",
-      "3": "SATURDAY, SEPTEMBER 4",
-      "4": "THURSDAY, SEPTEMBER 9",
-      "5": "FRIDAY, SEPTEMBER 10",
-      "6": "SATURDAY, SEPTEMBER 11",
-      "7": "THURSDAY, SEPTEMBER 16",
-      "8": "FRIDAY, SEPTEMBER 17",
-      "9": "SATURDAY, SEPTEMBER 18"
+      "1": "Thursday, Sept. 2",
+      "2": "Friday, Sept. 3",
+      "3": "Saturday, Sept. 4",
+      "4": "Thursday, Sept. 9",
+      "5": "Friday, Sept. 10",
+      "6": "Saturday, Sept. 11",
+      "7": "Thursday, Sept. 16",
+      "8": "Friday, Sept. 17",
+      "9": "Saturday, Sept. 18"
     }
   },
   "datesFrom": {
@@ -37,22 +37,1212 @@
     "evidence": "https://www.summerfest.com/artist/",
     "published": ""
   },
-  "note": "The stage-by-stage schedule printed on 21 June 2021, set times not kept; later changes are not shown. The three amphitheater-only Wednesday kick-off concerts (1, 8 and 15 September) fall outside the festival's dated run and are left out. Also left out: comedy (Dave Chappelle and two comedy bills), a military ceremony, the Golden Idols senior showcase and the unnamed Rockonsin contest slot. \"DJ Set\", \"On Harmonica\", \"(SHAQ!)\" and tribute descriptions are dropped from act names; \"Shonn Hinton @ Shotgun\" is kept as Shonn Hinton; amphitheater bills are split into their acts.",
+  "note": "The article prints start times only. Three Wednesday amphitheater concerts (September 1, 8 and 15) fell outside the festival’s Thursday-to-Saturday dates and are left out.",
+  "billedWithoutTime": {
+    "why": "The timetable prints a time only for each stage's headliners and some openers; the other acts the lineup billed keep the stage it gives them, with no set time.",
+    "stages": {
+      "American Family Insurance Amphitheater": "American Family Insurance Amphitheater",
+      "BMO Harris Pavilion": "BMO Harris Pavilion",
+      "Briggs & Stratton Big Backyard": "Briggs & Stratton Big Backyard",
+      "Generac Power Stage": "Generac Power Stage",
+      "JoJo’s Martini Lounge": "JoJo's Martini Lounge",
+      "Johnson Controls World Soundstage": "Johnson Controls World Sound Stage",
+      "Klement’s Sausage & Beer Garden": "Klement's Sausage & Beer Garden",
+      "Miller Lite Oasis": "Miller Lite Oasis",
+      "UScellular Connection Stage": "UScellular Connection Stage",
+      "Uline Warehouse": "Uline Warehouse"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "milwaukeerecord.com",
+        "url": "https://milwaukeerecord.com/music/okay-heres-the-full-summerfest-2021-lineup-for-every-day-and-every-stage/",
+        "title": "Here’s the full Summerfest 2021 lineup for every day and every stage",
+        "publisher": "Milwaukee Record",
+        "published": "2021-06-21",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "9e3ebd36489f49f56b8165689394160d567aadc23d653b862804ddfaf1cb885e",
+        "bytes": 15786
+      },
+      "dates": "W1 2021-09-02..2021-09-04; W2 2021-09-09..2021-09-11; W3 2021-09-16..2021-09-18",
+      "sheetSha256": "909ec3f6294bd18afa3377d01bf0ec674d315bd827df45b2c19266fc0e5d4b52"
+    },
+    "acts": [
+      {
+        "billing": "Starlifter – USAF Band Of Mid-America",
+        "day": 1,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Alex Wilson Band",
+        "day": 1,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Reverend Raven & The Chain Smokin’ Alter Boys ft. Westside Andy",
+        "day": 1,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Ozomatli",
+        "day": 1,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Almighty Vinyl",
+        "day": 1,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Listening Party",
+        "day": 1,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "SACRED",
+        "day": 1,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Miloe",
+        "day": 1,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Geoff Landon And Friends",
+        "day": 1,
+        "stage": "JoJo's Martini Lounge"
+      },
+      {
+        "billing": "The Imaginaries",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "The Wildwoods",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "PHANGS",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Emily Blue",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "You Win !!!",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ Bizzon",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ Whyte Nite",
+        "day": 1,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Superfly",
+        "day": 1,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Crystal Knives",
+        "day": 1,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Early James",
+        "day": 1,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "V-Funk",
+        "day": 1,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Christopher’s Project",
+        "day": 1,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Third Coast Bluegrass",
+        "day": 1,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Brandis Frater a.k.a. Mr. New York",
+        "day": 1,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Joe Jordan And The Soul Trio",
+        "day": 1,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Teezo Touchdown",
+        "day": 2,
+        "stage": "American Family Insurance Amphitheater"
+      },
+      {
+        "billing": "DJ Oreo",
+        "day": 2,
+        "stage": "American Family Insurance Amphitheater"
+      },
+      {
+        "billing": "Respect! A Tribute To The Queen Of Soul",
+        "day": 2,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Abby Jeanne",
+        "day": 2,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Craig Omick’s Third Coast Grooves",
+        "day": 2,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "The First Wave",
+        "day": 2,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "PriMary",
+        "day": 2,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Heaven & Hell",
+        "day": 2,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Big Bang Theory",
+        "day": 2,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "American Bandit",
+        "day": 2,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Spirit Box",
+        "day": 2,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Running In Rain",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Alley Katz",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Vegan Steakhouse",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "You Got The Message",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "What We Once Had",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Flying Fuzz",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Skylar Love",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Emmett Mulrooney",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "LO/ST",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ E.Rich",
+        "day": 2,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Rocket Cat",
+        "day": 2,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Johnny Fury Band",
+        "day": 2,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "DJ Shawna",
+        "day": 2,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Vo Williams",
+        "day": 2,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "11.One Louder",
+        "day": 2,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "KB & The Dungarees",
+        "day": 2,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Jay Stulo",
+        "day": 2,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "The Velveetatones",
+        "day": 2,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "King Calaway",
+        "day": 2,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Mob Rich",
+        "day": 3,
+        "stage": "American Family Insurance Amphitheater"
+      },
+      {
+        "billing": "Bobby Way And The Fabulous Wayouts",
+        "day": 3,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Bad Medicine",
+        "day": 3,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Eric Look Band",
+        "day": 3,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "The Incorruptibles",
+        "day": 3,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Pat McCurdy",
+        "day": 3,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Harper And Midwest Kind",
+        "day": 3,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Black Star Drum Line",
+        "day": 3,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Avenues",
+        "day": 3,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "City Of The Weak",
+        "day": 3,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Ben Stueve",
+        "day": 3,
+        "stage": "JoJo's Martini Lounge"
+      },
+      {
+        "billing": "GrooveLine",
+        "day": 3,
+        "stage": "JoJo's Martini Lounge"
+      },
+      {
+        "billing": "The Recovery",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "The Public",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "The Main Characters",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Just Jonas",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Venganza",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Sugar High",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Tommy Odetto",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Vella",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Tyler Boone",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Moses",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Peter Pancake",
+        "day": 3,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Left On Sunset",
+        "day": 3,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Gilligan Moss",
+        "day": 3,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "DJ Gemini Gilly",
+        "day": 3,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Zed Kenzo",
+        "day": 3,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Past Curfew",
+        "day": 3,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Bel Airs",
+        "day": 3,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Substitute: Tales From The Who",
+        "day": 3,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Black Belt Theatre",
+        "day": 3,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Jonny T-Bird & The MPs",
+        "day": 3,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Ken Saydak Band",
+        "day": 3,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Boomer Nation",
+        "day": 4,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "The WhiskeyBelles",
+        "day": 4,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Los 3 Amigos",
+        "day": 4,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Abraxas",
+        "day": 4,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Victor Manuel Campos",
+        "day": 4,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "The Blues Disciples",
+        "day": 4,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Leroy Airmaster With Junior Brantley",
+        "day": 4,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Bad Habitz",
+        "day": 4,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "The Zach Pietrini Band",
+        "day": 4,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Lauren Calve",
+        "day": 4,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ Shawna",
+        "day": 4,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Sigmund Snopek",
+        "day": 4,
+        "stage": "Klement's Sausage & Beer Garden"
+      },
+      {
+        "billing": "A Friend Called Fire",
+        "day": 4,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Sunspot",
+        "day": 4,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Look Sharp!",
+        "day": 4,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Them Coulee Boys",
+        "day": 4,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Chicken Wire Empire",
+        "day": 4,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Greatest Hits Band",
+        "day": 4,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Kenneth Brian Band",
+        "day": 4,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Southbound",
+        "day": 4,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Johnny Wad",
+        "day": 4,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Spiders From Milwaukee",
+        "day": 5,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Joe 2.0",
+        "day": 5,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Jim Hudson",
+        "day": 5,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Reilly",
+        "day": 5,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "H2-OH",
+        "day": 5,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Funkee JBeez",
+        "day": 5,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "KIC Reunion",
+        "day": 5,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "DJ Devast8",
+        "day": 5,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "SuperDave",
+        "day": 5,
+        "stage": "JoJo's Martini Lounge"
+      },
+      {
+        "billing": "Throwback Stereo",
+        "day": 5,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Shonn Hinton",
+        "day": 5,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Quinn Sullivan",
+        "day": 5,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Fortune",
+        "day": 5,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Lady D",
+        "day": 5,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Milwaukee Jazz Institute Ensemble",
+        "day": 5,
+        "stage": "Klement's Sausage & Beer Garden"
+      },
+      {
+        "billing": "Water Street Jacks",
+        "day": 5,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Milquetoast & Co.",
+        "day": 5,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Pacific",
+        "day": 5,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Sub-Radio",
+        "day": 5,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Raine Stern",
+        "day": 5,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Dianna Jone",
+        "day": 5,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Liam Ford Band",
+        "day": 5,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "DJay Mando",
+        "day": 5,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Rodney Poe",
+        "day": 5,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "The Cuz",
+        "day": 6,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "School Of Rock – Shorewood",
+        "day": 6,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Brett Newski & The No Tomorrow",
+        "day": 6,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Litmus Vinyl",
+        "day": 6,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Hunter Cross",
+        "day": 6,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Phillip Michael Scales",
+        "day": 6,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Naia Izumi",
+        "day": 6,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ Gemini Gilly",
+        "day": 6,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ DRiPSweat",
+        "day": 6,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "The Screamin’ Cucmbers",
+        "day": 6,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Jay Matthes",
+        "day": 6,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Willow Hill",
+        "day": 6,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Jackson Michaelson",
+        "day": 6,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "The Gingers",
+        "day": 6,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "The Gelheads",
+        "day": 6,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Dirty Deuce",
+        "day": 6,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Altered Five Blues Band",
+        "day": 6,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Koch Marshall Organ Trio",
+        "day": 6,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Polo G",
+        "day": 7,
+        "stage": "American Family Insurance Amphitheater"
+      },
+      {
+        "billing": "St. Oshun",
+        "day": 7,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Derrick Procell & The Redeemers",
+        "day": 7,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Doo-Wop Daddies Gold",
+        "day": 7,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Valerie Lighthart",
+        "day": 7,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "World’s First Cinema",
+        "day": 7,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Geoff Landon Show",
+        "day": 7,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Cathy Grier And The Troublemakers",
+        "day": 7,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "LUXI",
+        "day": 7,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Dot",
+        "day": 7,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Amtrac",
+        "day": 7,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "SuperDave",
+        "day": 7,
+        "stage": "JoJo's Martini Lounge"
+      },
+      {
+        "billing": "Stephen Cooper & The Nobody Famous",
+        "day": 7,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Eyedress",
+        "day": 7,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "KASE",
+        "day": 7,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Treat Yo Self",
+        "day": 7,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Neil Davis Quartet",
+        "day": 7,
+        "stage": "Klement's Sausage & Beer Garden"
+      },
+      {
+        "billing": "The Stephen Hull Experience",
+        "day": 7,
+        "stage": "Klement's Sausage & Beer Garden"
+      },
+      {
+        "billing": "Titan Fun Key",
+        "day": 7,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Twan Mack",
+        "day": 7,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "DJ DRiPSweat",
+        "day": 7,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Vincent Van Great",
+        "day": 7,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "The Noize",
+        "day": 7,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Paper Holland",
+        "day": 7,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Versio Curs",
+        "day": 7,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Artikal Sound System",
+        "day": 7,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Bonn E Maiy",
+        "day": 7,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Fire On High",
+        "day": 7,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Elizabeth Lyons",
+        "day": 7,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Wiz Khalifa",
+        "day": 8,
+        "stage": "American Family Insurance Amphitheater"
+      },
+      {
+        "billing": "Love, Peace And Soul",
+        "day": 8,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "The Terry Sims Band",
+        "day": 8,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Thriftones",
+        "day": 8,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Hell On Heels",
+        "day": 8,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Cerfus Project",
+        "day": 8,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "TLE/Top 10",
+        "day": 8,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "AhVantSou w/ Katt Webb, Rai Hudson, Sandra Soul, Wikkedness",
+        "day": 8,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Blu DeTiger",
+        "day": 8,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "WebsterX",
+        "day": 8,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Kid Cut Up",
+        "day": 8,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "SuperDave",
+        "day": 8,
+        "stage": "JoJo's Martini Lounge"
+      },
+      {
+        "billing": "The Oxleys",
+        "day": 8,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Maxwell James",
+        "day": 8,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Carolyn Miller",
+        "day": 8,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "The Keystones",
+        "day": 8,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "3D – The DeBraal Brothers",
+        "day": 8,
+        "stage": "Klement's Sausage & Beer Garden"
+      },
+      {
+        "billing": "The Orphan The Poet",
+        "day": 8,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Letdown",
+        "day": 8,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Random Maxx",
+        "day": 8,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Kitty Soft Paw",
+        "day": 8,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Haley Grace & The Rebels",
+        "day": 8,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Rebecca And The Grey Notes",
+        "day": 8,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Madison County",
+        "day": 8,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Ray Fulcher",
+        "day": 8,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "MammothWVH ft. Wolfgang Van Halen",
+        "day": 9,
+        "stage": "American Family Insurance Amphitheater"
+      },
+      {
+        "billing": "The Heavy Hours",
+        "day": 9,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Fancy Hagood",
+        "day": 9,
+        "stage": "BMO Harris Pavilion"
+      },
+      {
+        "billing": "Jessie Marie & The Rippers",
+        "day": 9,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "Derek Joseph",
+        "day": 9,
+        "stage": "Briggs & Stratton Big Backyard"
+      },
+      {
+        "billing": "FBI And The Untouchable Horns",
+        "day": 9,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Mascot Theory",
+        "day": 9,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "The Lemonheads",
+        "day": 9,
+        "stage": "Generac Power Stage"
+      },
+      {
+        "billing": "Doozey",
+        "day": 9,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Holy Pinto",
+        "day": 9,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Fuzzysurf",
+        "day": 9,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "SUSU",
+        "day": 9,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "Sheila E.",
+        "day": 9,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "DJ Doc B",
+        "day": 9,
+        "stage": "Johnson Controls World Sound Stage"
+      },
+      {
+        "billing": "In The Know",
+        "day": 9,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "De La Buena",
+        "day": 9,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "De La Luz",
+        "day": 9,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "DJ Kenny Perez",
+        "day": 9,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Browns Crew",
+        "day": 9,
+        "stage": "Miller Lite Oasis"
+      },
+      {
+        "billing": "Hungry Williams",
+        "day": 9,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Day Tvvo",
+        "day": 9,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Kesley Bou",
+        "day": 9,
+        "stage": "Uline Warehouse"
+      },
+      {
+        "billing": "Flying Fuzz",
+        "day": 9,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Negative/Positive",
+        "day": 9,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Something To Do",
+        "day": 9,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Gabe Burdulis",
+        "day": 9,
+        "stage": "UScellular Connection Stage"
+      },
+      {
+        "billing": "Turkuaz ft. Jerry Harrison & Adrian Belew",
+        "day": 9,
+        "stage": "UScellular Connection Stage"
+      }
+    ]
+  },
   "verified": {
-    "billings": 466,
-    "inSourceText": true
+    "billings": 256,
+    "inSourceText": true,
+    "sets": 257
   },
   "stageOrder": [
     "American Family Insurance Amphitheater",
-    "BMO Harris Pavilion",
-    "Briggs & Stratton Big Backyard",
-    "Generac Power Stage",
-    "JoJo’s Martini Lounge",
-    "Johnson Controls World Soundstage",
-    "Klement’s Sausage & Beer Garden",
     "Miller Lite Oasis",
+    "BMO Harris Pavilion",
+    "UScellular Connection Stage",
+    "Generac Power Stage",
+    "Briggs & Stratton Big Backyard",
     "Uline Warehouse",
-    "UScellular Connection Stage"
+    "Johnson Controls World Sound Stage",
+    "JoJo's Martini Lounge",
+    "Klement's Sausage & Beer Garden"
   ],
   "dropped": []
 }

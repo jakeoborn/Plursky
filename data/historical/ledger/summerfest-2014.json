@@ -1,22 +1,34 @@
 {
   "id": "summerfest-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "gazettextra.com",
-    "url": "https://www.gazettextra.com/archives/summerfest-announces-ground-stage-headliners/article_b6c81450-c964-11e7-aef8-10604b9ffe60.html",
-    "title": "Summerfest announces ground stage headliners",
-    "publisher": "The Gazette (Janesville), from the Milwaukee Journal Sentinel",
-    "published": "2014-03-25",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "4bc3bf38c4500b7d640f17b605caa8b510ddbe021ef9594410f290bbb1cddb25",
-    "bytes": 3767
+    "site": "cbs58.com",
+    "url": "https://www.cbs58.com/news/summerfest-schedule-wednesday-june-25",
+    "title": "Summerfest Schedule: Wednesday June 25 (and the ten daily articles that follow it)",
+    "publisher": "CBS 58",
+    "published": "2014-06-05",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "56154662fdd00da64c893cf552042168f1f0558506422a7bd751470e4e2f7943",
+    "bytes": 26283
   },
   "printed": {
-    "days": {}
+    "days": {
+      "1": "Wednesday June 25",
+      "2": "Thursday June 26",
+      "3": "Friday June 27",
+      "4": "Saturday June 28",
+      "5": "Sunday June 29",
+      "7": "Tuesday July 1",
+      "8": "Wednesday July 2",
+      "9": "Thursday July 3",
+      "10": "Friday July 4",
+      "11": "Saturday July 5",
+      "12": "Sunday July 6"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +39,29 @@
     "evidence": "https://www.gazettextra.com/archives/summerfest-announces-ground-stage-headliners/article_b6c81450-c964-11e7-aef8-10604b9ffe60.html",
     "published": "2014-03-25"
   },
-  "note": "Headliners only: the 76 grounds stage headliners announced on 25 March 2014 and the Marcus Amphitheater shows (with their openers) announced by then; three amphitheater shows still to come, later headliners and smaller acts are not listed. Undated: the grounds headliners have no day yet, and the run has a planned off day on 30 June in the middle, which a dated edition cannot carry. \"and the music of Styx\" is dropped from Dennis DeYoung's billing.",
+  "note": "CBS 58 printed one article a day, June 25 to 29 and July 1 to 6, 2014; the festival did not open on June 30. Start times only. The children’s, sports and Kohl’s Captivation stages, student showcases and unnamed contest slots are left out, and a set’s tribute or tour subtitle is not repeated in its name.",
+  "closedDays": [
+    {
+      "date": "2014-06-30",
+      "why": "The festival did not open on Monday, June 30, 2014: CBS 58 prints a schedule for each day from June 25 to 29 and July 1 to 6."
+    }
+  ],
   "verified": {
-    "billings": 89,
-    "inSourceText": true
+    "billings": 479,
+    "inSourceText": true,
+    "sets": 493
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Marcus Amphitheater",
+    "BMO Harris Pavilion",
+    "Briggs & Stratton Big Backyard",
+    "Harley-Davidson Roadhouse",
+    "Jo Jo's Martini Lounge",
+    "Johnson Controls World Sound Stage",
+    "KNE New Music Stage",
+    "Miller Lite Oasis",
+    "U.S. Cellular Connection Stage",
+    "Uline Warehouse"
+  ],
   "dropped": []
 }

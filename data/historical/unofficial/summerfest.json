@@ -236,8 +236,7 @@
     "year": 2014,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-06-25",
@@ -258,10 +257,6 @@
       [
         "2014-06-29",
         "Sunday"
-      ],
-      [
-        "2014-06-30",
-        "Monday"
       ],
       [
         "2014-07-01",
@@ -287,7 +282,21 @@
         "2014-07-06",
         "Sunday"
       ]
-    ]
+    ],
+    "closedDays": [
+      {
+        "date": "2014-06-30",
+        "why": "The festival did not open on Monday, June 30, 2014: CBS 58 prints a schedule for each day from June 25 to 29 and July 1 to 6."
+      }
+    ],
+    "sharedBills": {
+      "stages": [
+        "Marcus Amphitheater",
+        "BMO Harris Pavilion",
+        "U.S. Cellular Connection Stage"
+      ],
+      "why": "The source prints one start time for a whole bill (\"OneRepublic, with Mayer Hawthorne and American Authors\"), so it is when the bill starts, not when each act played."
+    }
   },
   "summerfest-2015": {
     "festivalId": "summerfest",
@@ -531,8 +540,7 @@
     "year": 2019,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-06-26",
@@ -553,10 +561,6 @@
       [
         "2019-06-30",
         "Sunday"
-      ],
-      [
-        "2019-07-01",
-        "Monday"
       ],
       [
         "2019-07-02",
@@ -582,7 +586,19 @@
         "2019-07-07",
         "Sunday"
       ]
-    ]
+    ],
+    "closedDays": [
+      {
+        "date": "2019-07-01",
+        "why": "The festival did not open on Monday, July 1, 2019: the festival’s schedule prints a day from June 26 to 30 and July 2 to 7."
+      }
+    ],
+    "sharedBills": {
+      "stages": [
+        "American Family Insurance Amphitheater"
+      ],
+      "why": "The source prints one start time for the whole amphitheater bill, so it is when the bill starts, not when each act played."
+    }
   },
   "summerfest-2021": {
     "festivalId": "summerfest",
@@ -590,7 +606,7 @@
     "year": 2021,
     "timezone": "America/Chicago",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-09-02",
@@ -639,7 +655,28 @@
       "Weekend 3 · Thursday",
       "Weekend 3 · Friday",
       "Weekend 3 · Saturday"
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable prints a time only for each stage's headliners and some openers; the other acts the lineup billed keep the stage it gives them, with no set time.",
+      "stages": {
+        "American Family Insurance Amphitheater": "American Family Insurance Amphitheater",
+        "BMO Harris Pavilion": "BMO Harris Pavilion",
+        "Briggs & Stratton Big Backyard": "Briggs & Stratton Big Backyard",
+        "Generac Power Stage": "Generac Power Stage",
+        "JoJo’s Martini Lounge": "JoJo's Martini Lounge",
+        "Johnson Controls World Soundstage": "Johnson Controls World Sound Stage",
+        "Klement’s Sausage & Beer Garden": "Klement's Sausage & Beer Garden",
+        "Miller Lite Oasis": "Miller Lite Oasis",
+        "UScellular Connection Stage": "UScellular Connection Stage",
+        "Uline Warehouse": "Uline Warehouse"
+      }
+    },
+    "sharedBills": {
+      "stages": [
+        "American Family Insurance Amphitheater"
+      ],
+      "why": "The source prints one start time for the whole amphitheater bill, so it is when the bill starts, not when each act played."
+    }
   },
   "summerfest-2022": {
     "festivalId": "summerfest",

@@ -2096,7 +2096,11 @@ for (const [id, e] of Object.entries(editions)) {
       // A festival held over several weekends runs over each weekend's days
       // only, and each day's label names its weekend.
       const cen = censusRow(led.datesFrom?.family, e.year), cr = censusRun(cen), full = cr.dates;
-      const off = new Set([...(led.cancelledDays || []).map(c => c.date), ...(led.emptyDays || [])]);
+      // A day the festival never opened on (closedDays) lies strictly inside the
+      // run, and the ledger says why.
+      const closed = led.closedDays || [];
+      ok(closed.every(c => full.indexOf(c.date) > 0 && c.date !== full.at(-1) && c.why), `${id}: a closed day has no reason, or is not strictly inside the run`);
+      const off = new Set([...(led.cancelledDays || []).map(c => c.date), ...(led.emptyDays || []), ...closed.map(c => c.date)]);
       const run = full.filter(x => !off.has(x));
       ok((led.emptyDays || []).every(x => x === full[0] || x === full.at(-1)), `${id}: an empty day other than the run's first or last is left out`);
       ok(led.datesFrom?.census === CREAMFIELDS_CENSUS && led.datesFrom.family === e.festivalId && cen?.dates === led.datesFrom.dates
@@ -2495,8 +2499,10 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
   // Defqon.1 2015, whose Sunday closing prints one block over untimed acts,
   // Governors Ball 2024, whose Bud Light Backyard sheet prints weekdays
   // without dates and starts without ends, and EDC Las Vegas 2019 and 2021,
-  // whose fan timetables keep only the eight main stages (art cars missing).
-  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "sziget-2010", "sziget-2011"];
+  // whose fan timetables keep only the eight main stages (art cars missing),
+  // and Primavera Sound 2011, whose published timetable leaves out the
+  // adidas Originals stage.
+  const SELECTED = ["coachella-2014", "coachella-2015", "coachella-2016", "defqon1-2014", "defqon1-2015", "edc-las-vegas-2019", "edc-las-vegas-2021", "governors-ball-2024", "primavera-sound-2011", "sziget-2010", "sziget-2011"];
   const selected = Object.values(editions).filter(e => e.completeness === "selected_stages").map(e => e.id).sort();
   ok(JSON.stringify(selected) === JSON.stringify(SELECTED), `selected_stages editions are ${selected.join(", ") || "none"}, want ${SELECTED.join(", ")}`);
   const c14 = editions["coachella-2014"];
@@ -2647,6 +2653,18 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     ["a downloaded fetch", x => { x.fetchedVia = "curl"; }, /read in a browser/], ["a one-word heldOut", x => { x.heldOut = "some"; }, /not a sentence/]]) {
     const x = JSON.parse(JSON.stringify(graphic)); mut(x);
     ok(sourceProblems(x, "t").some(m => by.test(m)), `a schedule graphic with ${label} is caught`);
+  }
+  // One picture a day: every picture is named, each checked like a single one.
+  {
+    const day = n => ({ url: `https://edmidentity.com/wp-content/uploads/2016/12/settimes-${n}.jpg`, width: 1024, height: 1024 });
+    const { image: _one, ...daily } = { ...graphic, images: [day(1), day(2), day(3)] };
+    ok(!sourceProblems(daily, "t").length, "a schedule graphic with one picture a day has no problems");
+    for (const [label, mut, by] of [["one picture in a list", x => { x.images = x.images.slice(0, 1); }, /two or more different/], ["the same picture twice", x => { x.images[1] = { ...x.images[0] }; }, /two or more different/],
+      ["both image and images", x => { x.image = { ...x.images[0] }; }, /two or more different/], ["a small second picture", x => { x.images[1].height = 300; }, /under 500 pixels/], ["a third picture with no address", x => { delete x.images[2].url; }, /no https picture/]]) {
+      const x = JSON.parse(JSON.stringify(daily)); mut(x);
+      ok(sourceProblems(x, "t").some(m => by.test(m)), `a daily schedule graphic with ${label} is caught`);
+    }
+    ok(sourceProblems({ ...good, images: [day(1), day(2)] }, "t").some(m => /only a schedule graphic/.test(m)), "only a schedule graphic names pictures");
   }
   ok(sourceProblems({ ...good, heldOut: "The silent disco is not included." }, "t").some(m => /only a schedule graphic/.test(m)), "only a schedule graphic names held-out slots");
   {
@@ -3127,6 +3145,8 @@ for (const [printed, date, year, dates, want] of [
     mustFail("a billed-only row with a time", m => { const s = m.sets.find(x => x.billedOnly); s.start = "20:00"; s.end = "21:00"; }, bw, () => {}, /billed-only row carries a time/);
     mustFail("billed-only rows with no lineup source", m => { delete m.provenance.billedWithoutTime; }, bw, () => {}, /names no lineup source/);
     mustFail("the lineup source counts other acts", m => { m.provenance.billedWithoutTime.acts++; }, bw, () => {}, /source note counts/);
+    mustFail("a billed-only act moved onto a stage its source note does not count", m => { const s = m.sets.find(x => x.billedOnly); s.stageId = m.sets.find(x => !x.billedOnly).stageId; }, bw, () => {}, /on a stage but the source note counts 0/);
+    mustFail("a billed-only act on a stage the timetable never prints", m => { const s = m.sets.find(x => x.billedOnly); m.stages.push({ id: `${m.id}:ghost`, name: "Ghost" }); s.stageId = `${m.id}:ghost`; m.provenance.billedWithoutTime.onStage = 1; }, bw, () => {}, /a stage the timetable never prints/);
     mustFail("a billed-only act that also has a timed set", m => { const s = m.sets.find(x => x.billedOnly); s.artistId = m.sets.find(x => !x.billedOnly).artistId; }, bw, () => {}, /also has a timed set/);
   }
 }

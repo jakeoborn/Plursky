@@ -71,7 +71,7 @@
     "year": 2022,
     "timezone": "Asia/Jakarta",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2022-12-09",
@@ -85,7 +85,27 @@
         "2022-12-11",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable does not print this act, which the lineup billed."
+    },
+    "billingSpellings": {
+      "Nevro": "Nervo",
+      "Cedris Gervais": "Cedric Gervais"
+    },
+    "billingSpellingsWhy": "Two names are misprinted on the timetable; the lineup prints them in full.",
+    "publicationExclusions": {
+      "category": "did-not-play",
+      "why": "Regard could not come: the article that prints the timetable says Autograf took the slot.",
+      "sets": [
+        {
+          "day": 3,
+          "stage": "No set time found",
+          "start": "",
+          "billing": "Regard"
+        }
+      ]
+    }
   },
   "dwp-2019": {
     "festivalId": "dwp",
