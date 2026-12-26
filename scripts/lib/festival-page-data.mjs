@@ -53,9 +53,10 @@ export function sourceDate(edition) {
   const ts = (pv.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, ''))
     .filter(t => /^\d{8}/.test(t || '')).sort().pop();
   if (!ts) {
-    // A 2026 edition kept from the app's live schedule: when that was read.
+    // A 2026 edition kept from the app's live schedule: when that was read. Its
+    // summary already names the source, so it has no label of its own.
     const at = pv.extractionMethod === 'live_dataset' ? pv.sources?.scheduleSource?.observedAt || '' : '';
-    return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: 'Schedule source read' } : null;
+    return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: null } : null;
   }
   const latest = pv.extractionMethod === 'official_sources';
   // An unofficial lineup (a fan-made timetable, an article) was read, not archived.

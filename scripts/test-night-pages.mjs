@@ -63,6 +63,7 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
     if (scene) check([...loaded].some(u => u.includes(scene)), `${at} loads its scene (${scene})`);
     // Words turn clear and keep their soft shadow; boxes and buttons stay.
     await page.addStyleTag({ content: 'html.measure body *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-decoration-color:transparent!important;transition:none!important}' });
+    const read = async () => {
     const texts = await page.evaluate(() => {
       const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       while (w.nextNode()) {
@@ -89,8 +90,19 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
         r.sort((x, y) => x - y); return r[Math.floor(r.length * 0.05)]; // the hardest 5% of the line
       });
     }, { shot, texts });
+    await page.evaluate(() => document.documentElement.classList.remove('measure'));
+    return texts.map((t, i) => ({ ...t, got: got[i], need: t.s >= 24 || (t.s >= 18.66 && t.b >= 700) ? 3 : 4.5 }));
+    };
+    // The words are read first and the picture taken after, so a screen still
+    // drawing can fail a good line. A line that is hard to read stays that way:
+    // it is looked at again, and fails if it does.
+    let texts = await read();
+    for (let i = 0; i < 2 && texts.some(t => t.got < t.need); i++) {
+      const was = texts.filter(t => t.got < t.need); await page.waitForTimeout(1000); texts = await read();
+      for (const t of was) console.log(`  · ${at}: "${t.t}" read ${t.got.toFixed(2)}:1 at y ${Math.round(t.y)}, now ${texts.filter(n => n.t === t.t).map(n => `${n.got.toFixed(2)}:1 at y ${Math.round(n.y)}`).join(', ') || 'gone'}`);
+    }
     check(texts.length > 3, `${at} has words to measure (${texts.length})`);
-    texts.forEach((t, i) => { lines++; const need = t.s >= 24 || (t.s >= 18.66 && t.b >= 700) ? 3 : 4.5; check(got[i] >= need, `${at}: "${t.t}" is ${got[i].toFixed(2)}:1, needs ${need}`); });
+    for (const t of texts) { lines++; check(t.got >= t.need, `${at}: "${t.t}" is ${t.got.toFixed(2)}:1, needs ${t.need}`); }
   }
   await ctx.close();
 }

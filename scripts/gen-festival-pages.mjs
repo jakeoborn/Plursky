@@ -341,7 +341,7 @@ ${placed.map(s => `        <li>${esc(s.name)}</li>`).join('\n')}
     const label = src.mapYear === cfg.year ? `Official ${cfg.name} map` : `Official ${cfg.brand || cfg.name} festival map page`;
     const yearNote = src.mapYear == null
       ? ` Plursky could not confirm which year's map it shows.`
-      : src.mapYear !== cfg.year ? ` It shows the ${src.mapYear} map.` : '';
+      : src.mapYear !== cfg.year ? ` It showed the ${src.mapYear} map when we looked.` : '';
     link = `
     <p><a href="${esc(src.url)}" rel="noopener">${esc(label)}</a>, on the festival's own site.${yearNote}</p>`;
   }
@@ -791,7 +791,7 @@ function lookBackSection(entry, editions) {
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: ${e.year}</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}${listedNote(e)}</p>
-    <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel}.</span>` : ''}</p>
+    <p>${editionSummary(e)}${e.sourceLabel ? ` <span class="note">${e.sourceLabel}.</span>` : ''}</p>
     <p><a href="${editionHref(e)}">Open ${esc(e.name)} in Plursky</a></p>
     <p class="note">This is the ${e.year} edition. Nothing here is ${esc(entry.config.name)}'s lineup or schedule.</p>
   </section>`;
@@ -846,11 +846,12 @@ const FACT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Se
 const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return `${FACT_MONTHS[m - 1]} ${dd}, ${y}`; };
 // The ticket reading the offers markup carries, said on the page in the same
 // terms: the pass, its price and what the price covers, or that it was sold
-// out, with the day and the page it was read on. Nothing when there is none.
+// out, with the page it was read on. Prices and stock move, so both say "when we
+// looked", never as if they were today's. Nothing when there is none.
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
-  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener">Sold out</a></span>`
-  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">ticket page</a></span>`;
+  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener">Sold out</a> when we looked</span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))} when we looked, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">ticket page</a></span>`;
 // A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
@@ -1036,7 +1037,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
       q: `Is there a map for ${cfg.name}?`,
       a: src.mapYear === cfg.year
         ? `Yes. This page links the official ${cfg.name} map on the festival's own site.`
-        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which shows the ${src.mapYear} map`}.`,
+        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which showed the ${src.mapYear} map when we looked`}.`,
     });
   }
 
