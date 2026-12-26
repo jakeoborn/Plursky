@@ -85,6 +85,8 @@ const LOCAL = [
   `./data/festival-art.js?v=${APP_VER}`,
   // Festival photo galleries: Commons credits ledger (the photos load on demand).
   `./data/festival-gallery.js?v=${APP_VER}`,
+  // Each festival's own safety page (Me tab, Safety & care).
+  `./data/festival-safety.js?v=${APP_VER}`,
   // General Home's dotted world (scripts/gen-world-dots.mjs).
   `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
