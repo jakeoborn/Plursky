@@ -2268,7 +2268,10 @@ function HomeScreen({
     },
     onTouchStart: handlePullStart,
     onTouchMove: handlePullMove
-  }, pullRefresh && React.createElement("div", {
+  }, React.createElement("div", {
+    className: "np-clock",
+    "aria-hidden": "true"
+  }), pullRefresh && React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "center",

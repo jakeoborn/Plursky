@@ -1726,6 +1726,7 @@ function HomeScreen({ state, setState }) {
   return (
     <Screen bg="var(--paper)">
       <ScrollBody ref={scrollRef} className="np" data-night-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 0", ...npSchemeVars() }} onTouchStart={handlePullStart} onTouchMove={handlePullMove}>
+      <div className="np-clock" aria-hidden="true" />
       {pullRefresh && (
         <div style={{ display: "flex", justifyContent: "center", padding: "12px 0" }}>
           <div style={{

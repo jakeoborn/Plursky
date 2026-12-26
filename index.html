@@ -880,6 +880,9 @@
   .lp .spot-name.long{font-size:24px;line-height:1.02}
   .lp .spot-when{border-radius:2px;font:500 11px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
   .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
+  /* Behind the iPhone's clock: what scrolls under it is blurred away. Sticky counts from inside the scroller's own padding. */
+  .np-clock{display:flow-root;position:sticky;top:calc(-1 * (var(--top-pad,0px) + 4px));height:0;margin:calc(-1 * (var(--top-pad,0px) + 4px)) 0 calc(var(--top-pad,0px) + 4px);z-index:40;pointer-events:none}
+  .np-clock::before{content:"";position:absolute;inset:0 0 auto;height:calc(var(--top-pad,0px) * 1.25);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
   /* One night: the pinned field and the type that scrolls over it. The
      picture is dark in both modes, so everything on it is chalk. */
   .lp-night{position:relative;--peak:0;--dawn:0;background:#0B1420;--np-ink:#F5F3ED;--np-ink-2:rgba(245,243,237,.86);--np-paper:#10181C;color:#F5F3ED;margin-top:calc(-1 * (var(--top-pad,0px) + 4px))}

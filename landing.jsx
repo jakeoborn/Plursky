@@ -958,6 +958,7 @@ function GeneralLandingScreen({ state, setState }) {
   return (
     <Screen bg="var(--paper)">
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
+        <div className="np-clock" aria-hidden="true" />
         <div className="lp-sheet">
         <LandingNight>
         <header className="np-head lp-head">

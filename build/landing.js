@@ -1170,6 +1170,9 @@ function GeneralLandingScreen({
       ...(typeof npSchemeVars === "function" ? npSchemeVars() : {})
     }
   }, React.createElement("div", {
+    className: "np-clock",
+    "aria-hidden": "true"
+  }), React.createElement("div", {
     className: "lp-sheet"
   }, React.createElement(LandingNight, null, React.createElement("header", {
     className: "np-head lp-head"
