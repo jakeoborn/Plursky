@@ -1698371,6 +1698371,1327 @@
   "mainStage": null
  },
  {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:2230:hardwell",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Hardwell",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hardwell",
+    "role": "performer"
+   }
+  ],
+  "act": "hardwell",
+  "closing": true,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:2125:galantis",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "21:25",
+  "end": "22:25",
+  "printed": "Galantis",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "galantis",
+    "role": "performer"
+   }
+  ],
+  "act": "galantis",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:2020:3lau",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "20:20",
+  "end": "21:20",
+  "printed": "3LAU",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "3lau",
+    "role": "performer"
+   }
+  ],
+  "act": "3lau",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:1920:borgeous",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "19:20",
+  "end": "20:20",
+  "printed": "Borgeous",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "borgeous",
+    "role": "performer"
+   }
+  ],
+  "act": "borgeous",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:1820:audien",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "18:20",
+  "end": "19:20",
+  "printed": "Audien",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "audien",
+    "role": "performer"
+   }
+  ],
+  "act": "audien",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:1720:nghtmre",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "17:20",
+  "end": "18:20",
+  "printed": "NGHTMRE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nghtmre",
+    "role": "performer"
+   }
+  ],
+  "act": "nghtmre",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:1620:matoma",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "16:20",
+  "end": "17:20",
+  "printed": "Matoma",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "matoma",
+    "role": "performer"
+   }
+  ],
+  "act": "matoma",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:1520:lost-kings",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "15:20",
+  "end": "16:20",
+  "printed": "Lost Kings",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lost-kings",
+    "role": "performer"
+   }
+  ],
+  "act": "lost-kings",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:sunset-stage:1400:dj-amstadamn",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Sunset Stage",
+  "start": "14:00",
+  "end": "15:20",
+  "printed": "DJ Amstadamn",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dj-amstadamn",
+    "role": "performer"
+   }
+  ],
+  "act": "dj-amstadamn",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:2245:seven-lions",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "22:45",
+  "end": "00:00",
+  "printed": "Seven Lions",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "seven-lions",
+    "role": "performer"
+   }
+  ],
+  "act": "seven-lions",
+  "closing": true,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:2130:ferry-corsten",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "21:30",
+  "end": "22:45",
+  "printed": "Ferry Corsten",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ferry-corsten",
+    "role": "performer"
+   }
+  ],
+  "act": "ferry-corsten",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:2030:tritonal",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "20:30",
+  "end": "21:30",
+  "printed": "Tritonal",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tritonal",
+    "role": "performer"
+   }
+  ],
+  "act": "tritonal",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:1915:ilan-bluestone",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "19:15",
+  "end": "20:30",
+  "printed": "Ilan Bluestone",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ilan-bluestone",
+    "role": "performer"
+   }
+  ],
+  "act": "ilan-bluestone",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:1800:andrew-bayer",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "18:00",
+  "end": "19:15",
+  "printed": "Andrew Bayer",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "andrew-bayer",
+    "role": "performer"
+   }
+  ],
+  "act": "andrew-bayer",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:1645:pierce-fulton",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "16:45",
+  "end": "18:00",
+  "printed": "Pierce Fulton",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "pierce-fulton",
+    "role": "performer"
+   }
+  ],
+  "act": "pierce-fulton",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:1530:jason-ross",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "15:30",
+  "end": "16:45",
+  "printed": "Jason Ross",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jason-ross",
+    "role": "performer"
+   }
+  ],
+  "act": "jason-ross",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:1430:cid",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "14:30",
+  "end": "15:30",
+  "printed": "CID",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cid",
+    "role": "performer"
+   }
+  ],
+  "act": "cid",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:eclipse-stage:1400:winta",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Eclipse Stage",
+  "start": "14:00",
+  "end": "14:30",
+  "printed": "Winta",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "winta",
+    "role": "performer"
+   }
+  ],
+  "act": "winta",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:2245:claude-vonstroke",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "22:45",
+  "end": "00:00",
+  "printed": "Claude VonStroke",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "claude-vonstroke",
+    "role": "performer"
+   }
+  ],
+  "act": "claude-vonstroke",
+  "closing": true,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:2130:justin-martin",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "21:30",
+  "end": "22:45",
+  "printed": "Justin Martin",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "justin-martin",
+    "role": "performer"
+   }
+  ],
+  "act": "justin-martin",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:2015:mija",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "20:15",
+  "end": "21:30",
+  "printed": "Mija",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mija",
+    "role": "performer"
+   }
+  ],
+  "act": "mija",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:1915:j-phlip",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "19:15",
+  "end": "20:15",
+  "printed": "J.Phlip",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "j-phlip",
+    "role": "performer"
+   }
+  ],
+  "act": "j-phlip",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:1800:shaun-frank",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "18:00",
+  "end": "19:15",
+  "printed": "Shaun Frank",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "shaun-frank",
+    "role": "performer"
+   }
+  ],
+  "act": "shaun-frank",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:1700:rezz",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "17:00",
+  "end": "18:00",
+  "printed": "Rezz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "rezz",
+    "role": "performer"
+   }
+  ],
+  "act": "rezz",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:1600:team-ezy",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "16:00",
+  "end": "17:00",
+  "printed": "Team Ezy",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "team-ezy",
+    "role": "performer"
+   }
+  ],
+  "act": "team-ezy",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:1500:lauren-flax",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "15:00",
+  "end": "16:00",
+  "printed": "Lauren Flax",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lauren-flax",
+    "role": "performer"
+   }
+  ],
+  "act": "lauren-flax",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d1:horizon-stage:1400:nate-verde",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-28",
+  "day": 1,
+  "stage": "Horizon Stage",
+  "start": "14:00",
+  "end": "15:00",
+  "printed": "Nate Verde",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nate-verde",
+    "role": "performer"
+   }
+  ],
+  "act": "nate-verde",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:2230:jack-u",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Jack Ü",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jack-u",
+    "role": "performer"
+   }
+  ],
+  "act": "jack-u",
+  "closing": true,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:2120:the-chainsmokers",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "21:20",
+  "end": "22:20",
+  "printed": "The Chainsmokers",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "the-chainsmokers",
+    "role": "performer"
+   }
+  ],
+  "act": "the-chainsmokers",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:2020:jauz",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "20:20",
+  "end": "21:20",
+  "printed": "Jauz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jauz",
+    "role": "performer"
+   }
+  ],
+  "act": "jauz",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1920:cash-cash",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "19:20",
+  "end": "20:20",
+  "printed": "Cash Cash",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cash-cash",
+    "role": "performer"
+   }
+  ],
+  "act": "cash-cash",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1820:marshmello",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "18:20",
+  "end": "19:20",
+  "printed": "Marshmello",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marshmello",
+    "role": "performer"
+   }
+  ],
+  "act": "marshmello",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1720:anna-lunoe",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "17:20",
+  "end": "18:20",
+  "printed": "Anna Lunoe",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "anna-lunoe",
+    "role": "performer"
+   }
+  ],
+  "act": "anna-lunoe",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1620:zaxx",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "16:20",
+  "end": "17:20",
+  "printed": "Zaxx",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "zaxx",
+    "role": "performer"
+   }
+  ],
+  "act": "zaxx",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1520:liquid-todd",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "15:20",
+  "end": "16:20",
+  "printed": "Liquid Todd",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "liquid-todd",
+    "role": "performer"
+   }
+  ],
+  "act": "liquid-todd",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1420:john-anthony",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "14:20",
+  "end": "15:20",
+  "printed": "John Anthony",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "john-anthony",
+    "role": "performer"
+   }
+  ],
+  "act": "john-anthony",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:sunset-stage:1400:christian-alexander",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Sunset Stage",
+  "start": "14:00",
+  "end": "14:20",
+  "printed": "Christian Alexander",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "christian-alexander",
+    "role": "performer"
+   }
+  ],
+  "act": "christian-alexander",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:sunset-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:2230:borgore",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Borgore",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "borgore",
+    "role": "performer"
+   }
+  ],
+  "act": "borgore",
+  "closing": true,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:2115:zomboy",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "21:15",
+  "end": "22:30",
+  "printed": "Zomboy",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "zomboy",
+    "role": "performer"
+   }
+  ],
+  "act": "zomboy",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:2000:snails",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "20:00",
+  "end": "21:15",
+  "printed": "Snails",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "snails",
+    "role": "performer"
+   }
+  ],
+  "act": "snails",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1900:bro-safari",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "19:00",
+  "end": "20:00",
+  "printed": "Bro Safari",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bro-safari",
+    "role": "performer"
+   }
+  ],
+  "act": "bro-safari",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1800:funtcase",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Funtcase",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "funtcase",
+    "role": "performer"
+   }
+  ],
+  "act": "funtcase",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1700:party-favor",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "17:00",
+  "end": "18:00",
+  "printed": "Party Favor",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "party-favor",
+    "role": "performer"
+   }
+  ],
+  "act": "party-favor",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1600:aryay",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "16:00",
+  "end": "17:00",
+  "printed": "Aryay",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "aryay",
+    "role": "performer"
+   }
+  ],
+  "act": "aryay",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1530:basomatik",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "15:30",
+  "end": "16:00",
+  "printed": "Basomatik",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "basomatik",
+    "role": "performer"
+   }
+  ],
+  "act": "basomatik",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1500:smgglr",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "15:00",
+  "end": "15:30",
+  "printed": "Smgglr",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "smgglr",
+    "role": "performer"
+   }
+  ],
+  "act": "smgglr",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:eclipse-stage:1400:blunts-and-blondes",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Eclipse Stage",
+  "start": "14:00",
+  "end": "15:00",
+  "printed": "Blunts & Blondes",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "blunts-and-blondes",
+    "role": "performer"
+   }
+  ],
+  "act": "blunts-and-blondes",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:eclipse-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:2230:sam-feldt",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "22:30",
+  "end": "00:00",
+  "printed": "Sam Feldt",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sam-feldt",
+    "role": "performer"
+   }
+  ],
+  "act": "sam-feldt",
+  "closing": true,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:2115:thomas-jack",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "21:15",
+  "end": "22:30",
+  "printed": "Thomas Jack",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "thomas-jack",
+    "role": "performer"
+   }
+  ],
+  "act": "thomas-jack",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:2000:claptone",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "20:00",
+  "end": "21:15",
+  "printed": "Claptone",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "claptone",
+    "role": "performer"
+   }
+  ],
+  "act": "claptone",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:1900:lane-8",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "19:00",
+  "end": "20:00",
+  "printed": "Lane 8",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lane-8",
+    "role": "performer"
+   }
+  ],
+  "act": "lane-8",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:1800:vanic",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "18:00",
+  "end": "19:00",
+  "printed": "Vanic",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "vanic",
+    "role": "performer"
+   }
+  ],
+  "act": "vanic",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:1700:jai-wolf",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "17:00",
+  "end": "18:00",
+  "printed": "Jai Wolf",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jai-wolf",
+    "role": "performer"
+   }
+  ],
+  "act": "jai-wolf",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:1600:louis-the-child",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "16:00",
+  "end": "17:00",
+  "printed": "Louis The Child",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "louis-the-child",
+    "role": "performer"
+   }
+  ],
+  "act": "louis-the-child",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null
+ },
+ {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:1400:moving-castle-dirty-chocolate-robokid-yung-wall-street",
+  "source": "edition",
+  "festivalId": "sunset-on-the-river-2016",
+  "festivalBrand": "sunset-on-the-river",
+  "year": 2016,
+  "date": "2016-05-29",
+  "day": 2,
+  "stage": "Horizon Stage",
+  "start": "14:00",
+  "end": "16:00",
+  "printed": "Moving Castle (Dirty Chocolate, Robokid, Yung Wall Street)",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "moving-castle-dirty-chocolate-robokid-yung-wall-street",
+    "role": "act"
+   }
+  ],
+  "act": "moving-castle-dirty-chocolate-robokid-yung-wall-street",
+  "closing": false,
+  "stageLineage": "sunset-on-the-river:horizon-stage",
+  "mainStage": null,
+  "review": "parenthetical names people"
+ },
+ {
   "id": "sunset-on-the-river-2017:d1:sunset-stage:2245:major-lazer",
   "source": "edition",
   "festivalId": "sunset-on-the-river-2017",
@@ -1748020,6 +1749341,3791 @@
   "act": "yellow-days",
   "closing": null,
   "stageLineage": "sziget:no-set-time-found",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:nagyszinpad:1600:son-mieux",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Nagyszínpad",
+  "start": "16:00",
+  "end": null,
+  "printed": "Son Mieux",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "son-mieux",
+    "role": "performer"
+   }
+  ],
+  "act": "son-mieux",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:nagyszinpad:1730:foals",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Nagyszínpad",
+  "start": "17:30",
+  "end": null,
+  "printed": "Foals",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "foals",
+    "role": "performer"
+   }
+  ],
+  "act": "foals",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:nagyszinpad:1915:sam-fender",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Nagyszínpad",
+  "start": "19:15",
+  "end": null,
+  "printed": "Sam Fender",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sam-fender",
+    "role": "performer"
+   }
+  ],
+  "act": "sam-fender",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:nagyszinpad:2115:florence-the-machine",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Nagyszínpad",
+  "start": "21:15",
+  "end": null,
+  "printed": "Florence + the Machine",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "florence-the-machine",
+    "role": "act"
+   }
+  ],
+  "act": "florence-the-machine",
+  "closing": true,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null,
+  "review": "\"+\" billing"
+ },
+ {
+  "id": "sziget-2023:d1:freedome:1700:destroy-boys",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "FreeDome",
+  "start": "17:00",
+  "end": null,
+  "printed": "Destroy Boys",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "destroy-boys",
+    "role": "performer"
+   }
+  ],
+  "act": "destroy-boys",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:freedome:1845:los-bitchos",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "FreeDome",
+  "start": "18:45",
+  "end": null,
+  "printed": "Los Bitchos",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "los-bitchos",
+    "role": "performer"
+   }
+  ],
+  "act": "los-bitchos",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:freedome:2245:the-comet-is-coming",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "FreeDome",
+  "start": "22:45",
+  "end": null,
+  "printed": "The Comet Is Coming",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "the-comet-is-coming",
+    "role": "performer"
+   }
+  ],
+  "act": "the-comet-is-coming",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:freedome:0030:bonobo",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "FreeDome",
+  "start": "00:30",
+  "end": null,
+  "printed": "Bonobo",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bonobo",
+    "role": "performer"
+   }
+  ],
+  "act": "bonobo",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:freedome:0145:parra-for-cuva",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "FreeDome",
+  "start": "01:45",
+  "end": null,
+  "printed": "Parra For Cuva",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "parra-for-cuva",
+    "role": "performer"
+   }
+  ],
+  "act": "parra-for-cuva",
+  "closing": true,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:2200:adrenalize",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "22:00",
+  "end": null,
+  "printed": "Adrenalize",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "adrenalize",
+    "role": "performer"
+   }
+  ],
+  "act": "adrenalize",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:2300:sound-rush",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "23:00",
+  "end": null,
+  "printed": "Sound Rush",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sound-rush",
+    "role": "performer"
+   }
+  ],
+  "act": "sound-rush",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:0000:sub-zero-project",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "00:00",
+  "end": null,
+  "printed": "Sub Zero Project",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sub-zero-project",
+    "role": "performer"
+   }
+  ],
+  "act": "sub-zero-project",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:0100:devin-wild",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "01:00",
+  "end": null,
+  "printed": "Devin Wild",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "devin-wild",
+    "role": "performer"
+   }
+  ],
+  "act": "devin-wild",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:0200:ran-d",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "02:00",
+  "end": null,
+  "printed": "Ran-D",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ran-d",
+    "role": "performer"
+   }
+  ],
+  "act": "ran-d",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:0300:warface-and-vertile",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "03:00",
+  "end": null,
+  "printed": "Warface & Vertile",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "warface-and-vertile",
+    "role": "performer"
+   }
+  ],
+  "act": "warface-and-vertile",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:samsung-party-arena:0400:evil-activities",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "Samsung Party Arena",
+  "start": "04:00",
+  "end": null,
+  "printed": "Evil Activities",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "evil-activities",
+    "role": "performer"
+   }
+  ],
+  "act": "evil-activities",
+  "closing": true,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:1200:sonic-rain",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "12:00",
+  "end": null,
+  "printed": "Sonic Rain",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sonic-rain",
+    "role": "performer"
+   }
+  ],
+  "act": "sonic-rain",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:1330:and-or-and-dtnb",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "13:30",
+  "end": null,
+  "printed": "AND/OR & dtnb.",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "and-or-and-dtnb",
+    "role": "performer"
+   }
+  ],
+  "act": "and-or-and-dtnb",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:1500:nakrasia",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "15:00",
+  "end": null,
+  "printed": "Nakrasia",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nakrasia",
+    "role": "performer"
+   }
+  ],
+  "act": "nakrasia",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:1630:u-r-trax",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "16:30",
+  "end": null,
+  "printed": "u.r.trax",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "u-r-trax",
+    "role": "performer"
+   }
+  ],
+  "act": "u-r-trax",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:1730:sugar",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "17:30",
+  "end": null,
+  "printed": "Sugar",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sugar",
+    "role": "performer"
+   }
+  ],
+  "act": "sugar",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:1900:estella-boersma",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "19:00",
+  "end": null,
+  "printed": "Estella Boersma",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "estella-boersma",
+    "role": "performer"
+   }
+  ],
+  "act": "estella-boersma",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:2030:marr-n",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "20:30",
+  "end": null,
+  "printed": "Marrøn",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marron",
+    "role": "performer"
+   }
+  ],
+  "act": "marron",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:2200:vtss",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "22:00",
+  "end": null,
+  "printed": "VTSS",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "vtss",
+    "role": "performer"
+   }
+  ],
+  "act": "vtss",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:2330:patrick-mason",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "23:30",
+  "end": null,
+  "printed": "Patrick Mason",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "patrick-mason",
+    "role": "performer"
+   }
+  ],
+  "act": "patrick-mason",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d1:ticketswap-colosseum:0100:herrensauna-xxl",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-10",
+  "day": 1,
+  "stage": "TicketSwap Colosseum",
+  "start": "01:00",
+  "end": null,
+  "printed": "Herrensauna XXL",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "herrensauna-xxl",
+    "role": "performer"
+   }
+  ],
+  "act": "herrensauna-xxl",
+  "closing": true,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:nagyszinpad:1600:easy-life",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Nagyszínpad",
+  "start": "16:00",
+  "end": null,
+  "printed": "Easy Life",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "easy-life",
+    "role": "performer"
+   }
+  ],
+  "act": "easy-life",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:nagyszinpad:1730:carson-coma",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Nagyszínpad",
+  "start": "17:30",
+  "end": null,
+  "printed": "Carson Coma",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carson-coma",
+    "role": "performer"
+   }
+  ],
+  "act": "carson-coma",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:nagyszinpad:1915:yungblud",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Nagyszínpad",
+  "start": "19:15",
+  "end": null,
+  "printed": "YUNGBLUD",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "yungblud",
+    "role": "performer"
+   }
+  ],
+  "act": "yungblud",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:nagyszinpad:2115:imagine-dragons",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Nagyszínpad",
+  "start": "21:15",
+  "end": null,
+  "printed": "Imagine Dragons",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "imagine-dragons",
+    "role": "performer"
+   }
+  ],
+  "act": "imagine-dragons",
+  "closing": true,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:freedome:1700:youngr",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "FreeDome",
+  "start": "17:00",
+  "end": null,
+  "printed": "Youngr",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "youngr",
+    "role": "performer"
+   }
+  ],
+  "act": "youngr",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:freedome:1845:lucie-antunes",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "FreeDome",
+  "start": "18:45",
+  "end": null,
+  "printed": "Lucie Antunes",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lucie-antunes",
+    "role": "performer"
+   }
+  ],
+  "act": "lucie-antunes",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:freedome:2030:loyle-carner",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "FreeDome",
+  "start": "20:30",
+  "end": null,
+  "printed": "Loyle Carner",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "loyle-carner",
+    "role": "performer"
+   }
+  ],
+  "act": "loyle-carner",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:freedome:2245:ben-bohmer-live",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "FreeDome",
+  "start": "22:45",
+  "end": null,
+  "printed": "Ben Böhmer live",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ben-bohmer-live",
+    "role": "performer"
+   }
+  ],
+  "act": "ben-bohmer-live",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:freedome:0030:jamie-xx",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "FreeDome",
+  "start": "00:30",
+  "end": null,
+  "printed": "Jamie xx",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jamie-xx",
+    "role": "performer"
+   }
+  ],
+  "act": "jamie-xx",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:freedome:0145:yune-pinku-dj-set",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "FreeDome",
+  "start": "01:45",
+  "end": null,
+  "printed": "yunè pinku DJ set",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "yune-pinku-dj-set",
+    "role": "performer"
+   }
+  ],
+  "act": "yune-pinku-dj-set",
+  "closing": true,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:samsung-party-arena:2200:grace-dahl",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Samsung Party Arena",
+  "start": "22:00",
+  "end": null,
+  "printed": "Grace Dahl",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "grace-dahl",
+    "role": "performer"
+   }
+  ],
+  "act": "grace-dahl",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:samsung-party-arena:2330:joyhauser",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Samsung Party Arena",
+  "start": "23:30",
+  "end": null,
+  "printed": "Joyhauser",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "joyhauser",
+    "role": "performer"
+   }
+  ],
+  "act": "joyhauser",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:samsung-party-arena:0100:bart-skils",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Samsung Party Arena",
+  "start": "01:00",
+  "end": null,
+  "printed": "Bart Skils",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bart-skils",
+    "role": "performer"
+   }
+  ],
+  "act": "bart-skils",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:samsung-party-arena:0230:adam-beyer",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Samsung Party Arena",
+  "start": "02:30",
+  "end": null,
+  "printed": "Adam Beyer",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "adam-beyer",
+    "role": "performer"
+   }
+  ],
+  "act": "adam-beyer",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:samsung-party-arena:0415:reinier-zonneveld-live",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "Samsung Party Arena",
+  "start": "04:15",
+  "end": null,
+  "printed": "Reinier Zonneveld Live",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "reinier-zonneveld-live",
+    "role": "performer"
+   }
+  ],
+  "act": "reinier-zonneveld-live",
+  "closing": true,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:1200:cry-later",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "12:00",
+  "end": null,
+  "printed": "Cry Later",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "cry-later",
+    "role": "performer"
+   }
+  ],
+  "act": "cry-later",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:1400:crb",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "14:00",
+  "end": null,
+  "printed": "CRB",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "crb",
+    "role": "performer"
+   }
+  ],
+  "act": "crb",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:1600:vedat-akdag",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "16:00",
+  "end": null,
+  "printed": "Vedat Akdag",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "vedat-akdag",
+    "role": "performer"
+   }
+  ],
+  "act": "vedat-akdag",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:1800:afriqua",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "18:00",
+  "end": null,
+  "printed": "Afriqua",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "afriqua",
+    "role": "performer"
+   }
+  ],
+  "act": "afriqua",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:1930:juicy-romance",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "19:30",
+  "end": null,
+  "printed": "Juicy Romance",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "juicy-romance",
+    "role": "performer"
+   }
+  ],
+  "act": "juicy-romance",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:2100:jks",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "21:00",
+  "end": null,
+  "printed": "JKS",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jks",
+    "role": "performer"
+   }
+  ],
+  "act": "jks",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:2230:dj-gigola",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "22:30",
+  "end": null,
+  "printed": "DJ Gigola",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dj-gigola",
+    "role": "performer"
+   }
+  ],
+  "act": "dj-gigola",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:0000:kettama-b2b-miley-serious",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "00:00",
+  "end": null,
+  "printed": "Kettama b2b Miley Serious",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kettama",
+    "role": "b2b"
+   },
+   {
+    "key": "miley-serious",
+    "role": "b2b"
+   }
+  ],
+  "act": "kettama-b2b-miley-serious",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:0200:partiboi69",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "02:00",
+  "end": null,
+  "printed": "Partiboi69",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "partiboi69",
+    "role": "performer"
+   }
+  ],
+  "act": "partiboi69",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d2:ticketswap-colosseum:0400:mall-grab",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-11",
+  "day": 2,
+  "stage": "TicketSwap Colosseum",
+  "start": "04:00",
+  "end": null,
+  "printed": "Mall Grab",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mall-grab",
+    "role": "performer"
+   }
+  ],
+  "act": "mall-grab",
+  "closing": true,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:nagyszinpad:1600:halott-penz",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Nagyszínpad",
+  "start": "16:00",
+  "end": null,
+  "printed": "Halott Pénz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "halott-penz",
+    "role": "performer"
+   }
+  ],
+  "act": "halott-penz",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:nagyszinpad:1745:mimi-webb",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Nagyszínpad",
+  "start": "17:45",
+  "end": null,
+  "printed": "Mimi Webb",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mimi-webb",
+    "role": "performer"
+   }
+  ],
+  "act": "mimi-webb",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:nagyszinpad:1930:niall-horan",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Nagyszínpad",
+  "start": "19:30",
+  "end": null,
+  "printed": "Niall Horan",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "niall-horan",
+    "role": "performer"
+   }
+  ],
+  "act": "niall-horan",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:nagyszinpad:2115:david-guetta",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Nagyszínpad",
+  "start": "21:15",
+  "end": null,
+  "printed": "David Guetta",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "david-guetta",
+    "role": "performer"
+   }
+  ],
+  "act": "david-guetta",
+  "closing": true,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:freedome:1700:jazzbois",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "FreeDome",
+  "start": "17:00",
+  "end": null,
+  "printed": "Jazzbois",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jazzbois",
+    "role": "performer"
+   }
+  ],
+  "act": "jazzbois",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:freedome:1845:tv-girl",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "FreeDome",
+  "start": "18:45",
+  "end": null,
+  "printed": "TV Girl",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tv-girl",
+    "role": "performer"
+   }
+  ],
+  "act": "tv-girl",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:freedome:2045:jungle-by-night",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "FreeDome",
+  "start": "20:45",
+  "end": null,
+  "printed": "Jungle By Night",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jungle-by-night",
+    "role": "performer"
+   }
+  ],
+  "act": "jungle-by-night",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:freedome:2245:two-feet",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "FreeDome",
+  "start": "22:45",
+  "end": null,
+  "printed": "Two Feet",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "two-feet",
+    "role": "performer"
+   }
+  ],
+  "act": "two-feet",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:freedome:0030:moderat",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "FreeDome",
+  "start": "00:30",
+  "end": null,
+  "printed": "Moderat",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "moderat",
+    "role": "performer"
+   }
+  ],
+  "act": "moderat",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:freedome:0200:kelly-lee-owens-dj-set",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "FreeDome",
+  "start": "02:00",
+  "end": null,
+  "printed": "Kelly Lee Owens DJ set",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kelly-lee-owens-dj-set",
+    "role": "performer"
+   }
+  ],
+  "act": "kelly-lee-owens-dj-set",
+  "closing": true,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:2200:skrude-and-myamo",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "22:00",
+  "end": null,
+  "printed": "Skrude & Myamo",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "skrude-and-myamo",
+    "role": "performer"
+   }
+  ],
+  "act": "skrude-and-myamo",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:2300:dublic",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "23:00",
+  "end": null,
+  "printed": "Dublic",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dublic",
+    "role": "performer"
+   }
+  ],
+  "act": "dublic",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:0000:troyboi",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "00:00",
+  "end": null,
+  "printed": "TroyBoi",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "troyboi",
+    "role": "performer"
+   }
+  ],
+  "act": "troyboi",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:0100:barely-alive-and-kompany-and-herobust",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "01:00",
+  "end": null,
+  "printed": "Barely Alive & Kompany & Herobust",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "barely-alive-and-kompany-and-herobust",
+    "role": "performer"
+   }
+  ],
+  "act": "barely-alive-and-kompany-and-herobust",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:0200:macky-gee",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "02:00",
+  "end": null,
+  "printed": "Macky Gee",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "macky-gee",
+    "role": "performer"
+   }
+  ],
+  "act": "macky-gee",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:0300:murdock",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "03:00",
+  "end": null,
+  "printed": "Murdock",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "murdock",
+    "role": "performer"
+   }
+  ],
+  "act": "murdock",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:samsung-party-arena:0400:nosphere-and-b-andre",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "Samsung Party Arena",
+  "start": "04:00",
+  "end": null,
+  "printed": "Nosphere & B’Andre",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nosphere-and-b-andre",
+    "role": "performer"
+   }
+  ],
+  "act": "nosphere-and-b-andre",
+  "closing": true,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:1200:dave-wincent",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "12:00",
+  "end": null,
+  "printed": "Dave Wincent",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dave-wincent",
+    "role": "performer"
+   }
+  ],
+  "act": "dave-wincent",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:1330:kitti-kay",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "13:30",
+  "end": null,
+  "printed": "Kitti Kay",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kitti-kay",
+    "role": "performer"
+   }
+  ],
+  "act": "kitti-kay",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:1500:bernathy-zsiga-live",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "15:00",
+  "end": null,
+  "printed": "Bernathy Zsiga live",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bernathy-zsiga-live",
+    "role": "performer"
+   }
+  ],
+  "act": "bernathy-zsiga-live",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:1600:shabaam-b2b-raul-young-b2b-aladarus",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "16:00",
+  "end": null,
+  "printed": "Shabaam b2b Raul Young b2b Aladarus",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "shabaam",
+    "role": "b2b"
+   },
+   {
+    "key": "raul-young",
+    "role": "b2b"
+   },
+   {
+    "key": "aladarus",
+    "role": "b2b"
+   }
+  ],
+  "act": "shabaam-b2b-raul-young-b2b-aladarus",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:1730:sanfranciscobeat",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "17:30",
+  "end": null,
+  "printed": "SanFranciscoBeat",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sanfranciscobeat",
+    "role": "performer"
+   }
+  ],
+  "act": "sanfranciscobeat",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:1900:asymptote",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "19:00",
+  "end": null,
+  "printed": "Asymptote",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "asymptote",
+    "role": "performer"
+   }
+  ],
+  "act": "asymptote",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:2015:stephan-krus",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "20:15",
+  "end": null,
+  "printed": "Stephan Krus",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "stephan-krus",
+    "role": "performer"
+   }
+  ],
+  "act": "stephan-krus",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:2130:marco-bailey",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "21:30",
+  "end": null,
+  "printed": "Marco Bailey",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marco-bailey",
+    "role": "performer"
+   }
+  ],
+  "act": "marco-bailey",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:2300:hot-x",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "23:00",
+  "end": null,
+  "printed": "Hot X",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hot-x",
+    "role": "performer"
+   }
+  ],
+  "act": "hot-x",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:0000:hadone",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "00:00",
+  "end": null,
+  "printed": "Hadone",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hadone",
+    "role": "performer"
+   }
+  ],
+  "act": "hadone",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:0130:shdw-and-obscure-shape",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "01:30",
+  "end": null,
+  "printed": "SHDW & Obscure Shape",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "shdw-and-obscure-shape",
+    "role": "performer"
+   }
+  ],
+  "act": "shdw-and-obscure-shape",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:0300:jeff-mills",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "03:00",
+  "end": null,
+  "printed": "Jeff Mills",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jeff-mills",
+    "role": "performer"
+   }
+  ],
+  "act": "jeff-mills",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d3:ticketswap-colosseum:0430:paula-temple",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-12",
+  "day": 3,
+  "stage": "TicketSwap Colosseum",
+  "start": "04:30",
+  "end": null,
+  "printed": "Paula Temple",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "paula-temple",
+    "role": "performer"
+   }
+  ],
+  "act": "paula-temple",
+  "closing": true,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:nagyszinpad:1600:tom-grennan",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Nagyszínpad",
+  "start": "16:00",
+  "end": null,
+  "printed": "Tom Grennan",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tom-grennan",
+    "role": "performer"
+   }
+  ],
+  "act": "tom-grennan",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:nagyszinpad:1730:ajr",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Nagyszínpad",
+  "start": "17:30",
+  "end": null,
+  "printed": "AJR",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ajr",
+    "role": "performer"
+   }
+  ],
+  "act": "ajr",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:nagyszinpad:1915:arlo-parks",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Nagyszínpad",
+  "start": "19:15",
+  "end": null,
+  "printed": "Arlo Parks",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "arlo-parks",
+    "role": "performer"
+   }
+  ],
+  "act": "arlo-parks",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:nagyszinpad:2115:mumford-and-sons",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Nagyszínpad",
+  "start": "21:15",
+  "end": null,
+  "printed": "Mumford & Sons",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mumford-and-sons",
+    "role": "performer"
+   }
+  ],
+  "act": "mumford-and-sons",
+  "closing": true,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:freedome:1700:ivan-and-the-parazol",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "FreeDome",
+  "start": "17:00",
+  "end": null,
+  "printed": "Ivan & The Parazol",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ivan-and-the-parazol",
+    "role": "performer"
+   }
+  ],
+  "act": "ivan-and-the-parazol",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:freedome:1845:baby-queen",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "FreeDome",
+  "start": "18:45",
+  "end": null,
+  "printed": "Baby Queen",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "baby-queen",
+    "role": "performer"
+   }
+  ],
+  "act": "baby-queen",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:freedome:2045:frank-carter-and-the-rattlesnakes",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "FreeDome",
+  "start": "20:45",
+  "end": null,
+  "printed": "Frank Carter & the Rattlesnakes",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "frank-carter-and-the-rattlesnakes",
+    "role": "performer"
+   }
+  ],
+  "act": "frank-carter-and-the-rattlesnakes",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:freedome:2245:nothing-but-thieves",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "FreeDome",
+  "start": "22:45",
+  "end": null,
+  "printed": "Nothing But Thieves",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nothing-but-thieves",
+    "role": "performer"
+   }
+  ],
+  "act": "nothing-but-thieves",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:freedome:0030:m83",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "FreeDome",
+  "start": "00:30",
+  "end": null,
+  "printed": "M83",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "m83",
+    "role": "performer"
+   }
+  ],
+  "act": "m83",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:freedome:0215:coloray",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "FreeDome",
+  "start": "02:15",
+  "end": null,
+  "printed": "Coloray",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "coloray",
+    "role": "performer"
+   }
+  ],
+  "act": "coloray",
+  "closing": true,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:samsung-party-arena:2200:azzecca",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Samsung Party Arena",
+  "start": "22:00",
+  "end": null,
+  "printed": "Azzecca",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "azzecca",
+    "role": "performer"
+   }
+  ],
+  "act": "azzecca",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:samsung-party-arena:0000:kilimanjaro",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Samsung Party Arena",
+  "start": "00:00",
+  "end": null,
+  "printed": "Kilimanjaro",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kilimanjaro",
+    "role": "performer"
+   }
+  ],
+  "act": "kilimanjaro",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:samsung-party-arena:0200:diplo",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Samsung Party Arena",
+  "start": "02:00",
+  "end": null,
+  "printed": "Diplo",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "diplo",
+    "role": "performer"
+   }
+  ],
+  "act": "diplo",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:samsung-party-arena:0330:diplo-b2b-carlita",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Samsung Party Arena",
+  "start": "03:30",
+  "end": null,
+  "printed": "Diplo b2b Carlita",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "diplo",
+    "role": "b2b"
+   },
+   {
+    "key": "carlita",
+    "role": "b2b"
+   }
+  ],
+  "act": "diplo-b2b-carlita",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:samsung-party-arena:0400:carlita",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "Samsung Party Arena",
+  "start": "04:00",
+  "end": null,
+  "printed": "Carlita",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "carlita",
+    "role": "performer"
+   }
+  ],
+  "act": "carlita",
+  "closing": true,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:1200:lerm-and-souveq",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "12:00",
+  "end": null,
+  "printed": "Lerm & SouveQ",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lerm-and-souveq",
+    "role": "performer"
+   }
+  ],
+  "act": "lerm-and-souveq",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:1330:kevin-luke",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "13:30",
+  "end": null,
+  "printed": "Kevin Luke",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kevin-luke",
+    "role": "performer"
+   }
+  ],
+  "act": "kevin-luke",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:1500:raasa",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "15:00",
+  "end": null,
+  "printed": "Raasa",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "raasa",
+    "role": "performer"
+   }
+  ],
+  "act": "raasa",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:1630:mulya-and-sobek",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "16:30",
+  "end": null,
+  "printed": "Mulya & Sobek",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mulya-and-sobek",
+    "role": "performer"
+   }
+  ],
+  "act": "mulya-and-sobek",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:1800:secret-factory",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "18:00",
+  "end": null,
+  "printed": "Secret Factory",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "secret-factory",
+    "role": "performer"
+   }
+  ],
+  "act": "secret-factory",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:1930:marino-canal",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "19:30",
+  "end": null,
+  "printed": "Marino Canal",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marino-canal",
+    "role": "performer"
+   }
+  ],
+  "act": "marino-canal",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:2100:gheist",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "21:00",
+  "end": null,
+  "printed": "GHEIST",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "gheist",
+    "role": "performer"
+   }
+  ],
+  "act": "gheist",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:2230:massano",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "22:30",
+  "end": null,
+  "printed": "Massano",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "massano",
+    "role": "performer"
+   }
+  ],
+  "act": "massano",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:0000:dixon",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "00:00",
+  "end": null,
+  "printed": "Dixon",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dixon",
+    "role": "performer"
+   }
+  ],
+  "act": "dixon",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:0200:dj-tennis",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "02:00",
+  "end": null,
+  "printed": "DJ Tennis",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dj-tennis",
+    "role": "performer"
+   }
+  ],
+  "act": "dj-tennis",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d4:ticketswap-colosseum:0330:soft-crash",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-13",
+  "day": 4,
+  "stage": "TicketSwap Colosseum",
+  "start": "03:30",
+  "end": null,
+  "printed": "Soft Crash",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "soft-crash",
+    "role": "performer"
+   }
+  ],
+  "act": "soft-crash",
+  "closing": true,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:nagyszinpad:1600:lazza",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Nagyszínpad",
+  "start": "16:00",
+  "end": null,
+  "printed": "Lazza",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lazza",
+    "role": "performer"
+   }
+  ],
+  "act": "lazza",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:nagyszinpad:1730:caroline-polachek",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Nagyszínpad",
+  "start": "17:30",
+  "end": null,
+  "printed": "Caroline Polachek",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "caroline-polachek",
+    "role": "performer"
+   }
+  ],
+  "act": "caroline-polachek",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:nagyszinpad:1915:lorde",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Nagyszínpad",
+  "start": "19:15",
+  "end": null,
+  "printed": "Lorde",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lorde",
+    "role": "performer"
+   }
+  ],
+  "act": "lorde",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:nagyszinpad:2115:macklemore",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Nagyszínpad",
+  "start": "21:15",
+  "end": null,
+  "printed": "Macklemore",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "macklemore",
+    "role": "performer"
+   }
+  ],
+  "act": "macklemore",
+  "closing": true,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:freedome:1700:the-aces",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "FreeDome",
+  "start": "17:00",
+  "end": null,
+  "printed": "The Aces",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "the-aces",
+    "role": "performer"
+   }
+  ],
+  "act": "the-aces",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:freedome:1845:giant-rooks",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "FreeDome",
+  "start": "18:45",
+  "end": null,
+  "printed": "Giant Rooks",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "giant-rooks",
+    "role": "performer"
+   }
+  ],
+  "act": "giant-rooks",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:freedome:2045:amyl-and-the-sniffers",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "FreeDome",
+  "start": "20:45",
+  "end": null,
+  "printed": "Amyl And The Sniffers",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "amyl-and-the-sniffers",
+    "role": "performer"
+   }
+  ],
+  "act": "amyl-and-the-sniffers",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:freedome:2245:confidence-man",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "FreeDome",
+  "start": "22:45",
+  "end": null,
+  "printed": "Confidence Man",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "confidence-man",
+    "role": "performer"
+   }
+  ],
+  "act": "confidence-man",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:freedome:0030:sg-lewis",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "FreeDome",
+  "start": "00:30",
+  "end": null,
+  "printed": "SG Lewis",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sg-lewis",
+    "role": "performer"
+   }
+  ],
+  "act": "sg-lewis",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:freedome:0200:acid-arab-live",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "FreeDome",
+  "start": "02:00",
+  "end": null,
+  "printed": "Acid Arab live",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "acid-arab-live",
+    "role": "performer"
+   }
+  ],
+  "act": "acid-arab-live",
+  "closing": true,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:samsung-party-arena:2200:denes-toth",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Samsung Party Arena",
+  "start": "22:00",
+  "end": null,
+  "printed": "Denes Toth",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "denes-toth",
+    "role": "performer"
+   }
+  ],
+  "act": "denes-toth",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:samsung-party-arena:2300:metha",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Samsung Party Arena",
+  "start": "23:00",
+  "end": null,
+  "printed": "Metha",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "metha",
+    "role": "performer"
+   }
+  ],
+  "act": "metha",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:samsung-party-arena:0000:chris-avantgarde",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Samsung Party Arena",
+  "start": "00:00",
+  "end": null,
+  "printed": "Chris Avantgarde",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "chris-avantgarde",
+    "role": "performer"
+   }
+  ],
+  "act": "chris-avantgarde",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:samsung-party-arena:0130:tale-of-us",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Samsung Party Arena",
+  "start": "01:30",
+  "end": null,
+  "printed": "Tale Of Us",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "tale-of-us",
+    "role": "performer"
+   }
+  ],
+  "act": "tale-of-us",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:samsung-party-arena:0330:mateo-and-spirit",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "Samsung Party Arena",
+  "start": "03:30",
+  "end": null,
+  "printed": "Mateo & Spirit",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mateo-and-spirit",
+    "role": "performer"
+   }
+  ],
+  "act": "mateo-and-spirit",
+  "closing": true,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:1200:surprise",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "12:00",
+  "end": null,
+  "printed": "Surprise",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "surprise",
+    "role": "performer"
+   }
+  ],
+  "act": "surprise",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:1330:roocha",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "13:30",
+  "end": null,
+  "printed": "Roocha",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "roocha",
+    "role": "performer"
+   }
+  ],
+  "act": "roocha",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:1500:pola",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "15:00",
+  "end": null,
+  "printed": "Pola",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "pola",
+    "role": "performer"
+   }
+  ],
+  "act": "pola",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:1630:poli",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "16:30",
+  "end": null,
+  "printed": "Poli",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "poli",
+    "role": "performer"
+   }
+  ],
+  "act": "poli",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:1800:chaos-in-the-cbd",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "18:00",
+  "end": null,
+  "printed": "Chaos In The CBD",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "chaos-in-the-cbd",
+    "role": "performer"
+   }
+  ],
+  "act": "chaos-in-the-cbd",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:2000:byron-yeates",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "20:00",
+  "end": null,
+  "printed": "Byron Yeates",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "byron-yeates",
+    "role": "performer"
+   }
+  ],
+  "act": "byron-yeates",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:2200:sven-vath",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "22:00",
+  "end": null,
+  "printed": "Sven Väth",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sven-vath",
+    "role": "performer"
+   }
+  ],
+  "act": "sven-vath",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:0100:anetha",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "01:00",
+  "end": null,
+  "printed": "Anetha",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "anetha",
+    "role": "performer"
+   }
+  ],
+  "act": "anetha",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d5:ticketswap-colosseum:0300:courtesy",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-14",
+  "day": 5,
+  "stage": "TicketSwap Colosseum",
+  "start": "03:00",
+  "end": null,
+  "printed": "Courtesy",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "courtesy",
+    "role": "performer"
+   }
+  ],
+  "act": "courtesy",
+  "closing": true,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:nagyszinpad:1600:dzsudlo",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Nagyszínpad",
+  "start": "16:00",
+  "end": null,
+  "printed": "Dzsúdló",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dzsudlo",
+    "role": "performer"
+   }
+  ],
+  "act": "dzsudlo",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:nagyszinpad:1730:yung-lean",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Nagyszínpad",
+  "start": "17:30",
+  "end": null,
+  "printed": "Yung Lean",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "yung-lean",
+    "role": "performer"
+   }
+  ],
+  "act": "yung-lean",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:nagyszinpad:1930:girl-in-red",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Nagyszínpad",
+  "start": "19:30",
+  "end": null,
+  "printed": "girl in red",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "girl-in-red",
+    "role": "performer"
+   }
+  ],
+  "act": "girl-in-red",
+  "closing": false,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:nagyszinpad:2115:billie-eilish",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Nagyszínpad",
+  "start": "21:15",
+  "end": null,
+  "printed": "Billie Eilish",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "billie-eilish",
+    "role": "performer"
+   }
+  ],
+  "act": "billie-eilish",
+  "closing": true,
+  "stageLineage": "sziget:nagyszinpad",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:freedome:1700:hannah-grae",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "FreeDome",
+  "start": "17:00",
+  "end": null,
+  "printed": "Hannah Grae",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "hannah-grae",
+    "role": "performer"
+   }
+  ],
+  "act": "hannah-grae",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:freedome:1845:krubi",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "FreeDome",
+  "start": "18:45",
+  "end": null,
+  "printed": "Krúbi",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "krubi",
+    "role": "performer"
+   }
+  ],
+  "act": "krubi",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:freedome:2045:sleaford-mods",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "FreeDome",
+  "start": "20:45",
+  "end": null,
+  "printed": "Sleaford Mods",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sleaford-mods",
+    "role": "performer"
+   }
+  ],
+  "act": "sleaford-mods",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:freedome:2245:070-shake",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "FreeDome",
+  "start": "22:45",
+  "end": null,
+  "printed": "070 Shake",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "070-shake",
+    "role": "performer"
+   }
+  ],
+  "act": "070-shake",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:freedome:0030:uncle-waffles",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "FreeDome",
+  "start": "00:30",
+  "end": null,
+  "printed": "Uncle Waffles",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "uncle-waffles",
+    "role": "performer"
+   }
+  ],
+  "act": "uncle-waffles",
+  "closing": false,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:freedome:0130:txc",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "FreeDome",
+  "start": "01:30",
+  "end": null,
+  "printed": "TxC",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "txc",
+    "role": "performer"
+   }
+  ],
+  "act": "txc",
+  "closing": true,
+  "stageLineage": "sziget:freedome",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:samsung-party-arena:2200:james-cole-and-pat-duff",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Samsung Party Arena",
+  "start": "22:00",
+  "end": null,
+  "printed": "James Cole & Pat Duff",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "james-cole-and-pat-duff",
+    "role": "performer"
+   }
+  ],
+  "act": "james-cole-and-pat-duff",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:samsung-party-arena:2300:maz",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Samsung Party Arena",
+  "start": "23:00",
+  "end": null,
+  "printed": "Maz",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "maz",
+    "role": "performer"
+   }
+  ],
+  "act": "maz",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:samsung-party-arena:0000:ashibah",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Samsung Party Arena",
+  "start": "00:00",
+  "end": null,
+  "printed": "Ashibah",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ashibah",
+    "role": "performer"
+   }
+  ],
+  "act": "ashibah",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:samsung-party-arena:0100:mochakk",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Samsung Party Arena",
+  "start": "01:00",
+  "end": null,
+  "printed": "Mochakk",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mochakk",
+    "role": "performer"
+   }
+  ],
+  "act": "mochakk",
+  "closing": false,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:samsung-party-arena:0300:vintage-culture",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "Samsung Party Arena",
+  "start": "03:00",
+  "end": null,
+  "printed": "Vintage Culture",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "vintage-culture",
+    "role": "performer"
+   }
+  ],
+  "act": "vintage-culture",
+  "closing": true,
+  "stageLineage": "sziget:samsung-party-arena",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:1200:sfb",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "12:00",
+  "end": null,
+  "printed": "SFB",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sfb",
+    "role": "performer"
+   }
+  ],
+  "act": "sfb",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:1400:999999999",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "14:00",
+  "end": null,
+  "printed": "999999999",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "999999999",
+    "role": "performer"
+   }
+  ],
+  "act": "999999999",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:1530:svetec",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "15:30",
+  "end": null,
+  "printed": "Svetec",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "svetec",
+    "role": "performer"
+   }
+  ],
+  "act": "svetec",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:1700:frazi-er",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "17:00",
+  "end": null,
+  "printed": "Frazi.er",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "frazi-er",
+    "role": "performer"
+   }
+  ],
+  "act": "frazi-er",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:1830:lee-ann-roberts",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "18:30",
+  "end": null,
+  "printed": "Lee Ann Roberts",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lee-ann-roberts",
+    "role": "performer"
+   }
+  ],
+  "act": "lee-ann-roberts",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:2000:lokier",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "20:00",
+  "end": null,
+  "printed": "Lokier",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lokier",
+    "role": "performer"
+   }
+  ],
+  "act": "lokier",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:2130:rebekah",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "21:30",
+  "end": null,
+  "printed": "Rebekah",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "rebekah",
+    "role": "performer"
+   }
+  ],
+  "act": "rebekah",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:2300:kobosil",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "23:00",
+  "end": null,
+  "printed": "Kobosil",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kobosil",
+    "role": "performer"
+   }
+  ],
+  "act": "kobosil",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:0030:shl-mo",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "00:30",
+  "end": null,
+  "printed": "Shlømo",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "shlomo",
+    "role": "performer"
+   }
+  ],
+  "act": "shlomo",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:0200:i-hate-models",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "02:00",
+  "end": null,
+  "printed": "I Hate Models",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "i-hate-models",
+    "role": "performer"
+   }
+  ],
+  "act": "i-hate-models",
+  "closing": false,
+  "stageLineage": "sziget:ticketswap-colosseum",
+  "mainStage": null
+ },
+ {
+  "id": "sziget-2023:d6:ticketswap-colosseum:0330:sara-landry",
+  "source": "edition",
+  "festivalId": "sziget-2023",
+  "festivalBrand": "sziget",
+  "year": 2023,
+  "date": "2023-08-15",
+  "day": 6,
+  "stage": "TicketSwap Colosseum",
+  "start": "03:30",
+  "end": null,
+  "printed": "Sara Landry",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sara-landry",
+    "role": "performer"
+   }
+  ],
+  "act": "sara-landry",
+  "closing": true,
+  "stageLineage": "sziget:ticketswap-colosseum",
   "mainStage": null
  },
  {
