@@ -1,14 +1,8 @@
-# Festival watch — 2026-12-26 07:27 UTC
+# Festival watch — 2026-12-26 08:27 UTC
 
-Checked 43 festival editions (58 page reads, 3 failed). Read-only: nothing in the app changed.
+Checked 7 festival editions (8 page reads). Read-only: nothing in the app changed.
 
 ## New since the last check (0)
 
 Nothing new.
-
-## Pages that did not load
-
-- parookaville-2027 https://www.parookaville.com/de/line-up (404)
-- parookaville-2027 https://www.parookaville.com/en/line-up (404)
-- bumbershoot-2027 https://bumbershoot.com/ (The operation was aborted due to timeout)
 
