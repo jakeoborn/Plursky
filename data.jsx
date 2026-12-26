@@ -491,31 +491,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "⚡",
     region:    "North America",
   },
-  {
-    // ── Movement 2027 — Hart Plaza, Detroit MI ──
-    // Added 2026-11-11 as a gated preview. Dates from movementfestival.com/faqs,
-    // read 2026-11-11: "Movement 2027 will take place Memorial Day Weekend,
-    // starting Saturday, May 29 through Monday, May 31, inside Hart Plaza".
-    // No 2027 lineup yet.
-    config: {
-      id:        "movement-2027",
-      officialEvent: { website: "https://movementfestival.com/", observedAt: "2026-11-11" },
-      name:      "Movement 2027",
-      shortName: "Movement",
-      brand:     "Movement",
-      tagline:   "Memorial Day weekend of techno in downtown Detroit",
-      location:  "Hart Plaza · Detroit, MI",
-      locationShort: "Hart Plaza",
-      dates:     "May 29–31, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://movementfestival.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#94a3b8",
-    emoji:     "🏙️",
-    region:    "North America",
-  },
+  // Movement 2027 lives in data/festivals/movement-2027.js.
   {
     // ── Shambhala 2027 — Salmo River Ranch, BC ──
     // Added 2026-11-11 as a gated preview. Dates from the official site's page
@@ -5577,6 +5553,7 @@ const _WAVE1_IDS = [
   "electric-forest-2027",
   "sziget-2027",
   "lollapalooza-argentina-2027",
+  "movement-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
