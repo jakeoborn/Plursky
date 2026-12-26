@@ -1942,7 +1942,9 @@ function SavedByDay({ state, setState }) {
             const walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
             const win = attendWindow(a, undefined, state.saved);
             const tight = !!prev && walk != null && walk > 0 && (toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end)) < walk;
-            const conflict = prev && setsClash(prev, a, undefined, state.saved);
+            // Every earlier row, as buildTonightsPlan does: the row above can be
+            // this set's partner in a shared slot, or a set it does not overlap.
+            const conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
             const stage = STAGES.find(s => s.id === a.stage);
             const prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
             return (
@@ -1974,7 +1976,7 @@ function SavedByDay({ state, setState }) {
                     {stage && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{stage.name}</div>}
                     {win.partial && <div data-attend-window={a.id} style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{attendWindowLabel(a, win)}</div>}
                     {setTimesUnconfirmed(a) && <div data-set-time-status style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{SET_TIMES_UNCONFIRMED}</div>}
-                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(prev.name)} · {fmt12(prev.start)} · {(STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"}</div>}
+                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(conflict.name)} · {fmt12(conflict.start)} · {(STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"}</div>}
                   </div>
                 </button>
               </div>

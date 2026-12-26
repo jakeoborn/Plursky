@@ -77,7 +77,8 @@ const [a1, a2, a3, a4] = pick;
 check(pick.length >= 5, `need 5 non-overlapping sets on one day, found ${pick.length}`);
 const u = pick[4];                                    // timed, not saved
 // A saved set that ALREADY clashes with a2 in the bundle. That pair is not
-// new, so it must not be listed; a1 moving onto a2's slot makes a1|pre new.
+// new, so it must not be listed; a1 moving into a2's slot makes a1|pre new.
+// (Five minutes shorter: the exact same slot on one stage is one shared set.)
 // (Its pairs with a3 and a4, if any, exist before and after: never new.)
 const pre = bundle.find(a => a.day === a2.day && !pick.includes(a) && B1._schedClash(a, a2) && !B1._schedClash(a, a1));
 check(!!pre, "need a bundled set that already clashes with a2 but not with a1");
@@ -85,7 +86,7 @@ const SAVED = [a1.id, a2.id, a3.id, a4.id, pre.id];
 const hhmm = m => `${String(Math.floor(m / 60) % 24).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
 const ADDED = { id: "llnew1", name: "Surprise Guest", day: a1.day, stage: a1.stage, start: "23:10", end: "23:50" };
 const mutate = acts => acts.filter(a => a.id !== a3.id).map(a =>
-  a.id === a1.id ? { ...a, start: a2.start, end: a2.end } :
+  a.id === a1.id ? { ...a, start: a2.start, end: hhmm(nightMin(a2.end) - 5) } :
   a.id === a4.id ? { ...a, stage: "stage-this-build-never-heard-of" } :
   a.id === u.id  ? { ...a, start: hhmm(nightMin(u.start) + 30), end: hhmm(nightMin(u.end) + 30) } : a).concat([ADDED]);
 const FEED = { festivalId: FID, source: { url: "https://example.org/x", observedAt: "2026-09-12", official: false },

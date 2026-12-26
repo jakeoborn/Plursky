@@ -2720,7 +2720,7 @@ function attendWindow(a, fid, savedIds) {
     if (Array.isArray(saved) && !saved.includes(w.with)) return whole;
     var partner = _attendLineup(fid).find(x => x.id === w.with);
     var back = all[w.with];
-    if (!partner || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
+    if (!partner || sameSet(a, partner) || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
   }
   return {
     start: w.start,
@@ -2791,7 +2791,7 @@ function setsOverlapAccepted(a, b, fid, savedIds) {
   return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b);
 }
 function splitRange(a, b) {
-  if (!a || !b || !a.start || !a.end || !b.start || !b.end) return {
+  if (!a || !b || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return {
     first: null,
     second: null,
     lo: 0,

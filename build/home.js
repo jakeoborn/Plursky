@@ -2622,7 +2622,7 @@ function SavedByDay({
     var walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
     var win = attendWindow(a, undefined, state.saved);
     var tight = !!prev && walk != null && walk > 0 && toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end) < walk;
-    var conflict = prev && setsClash(prev, a, undefined, state.saved);
+    var conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
     var stage = STAGES.find(s => s.id === a.stage);
     var prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
     return React.createElement("div", {
@@ -2717,7 +2717,7 @@ function SavedByDay({
         fontWeight: 600,
         color: "var(--warn)"
       }
-    }, "⚠ Clashes with ", actDisplayName(prev.name), " · ", fmt12(prev.start), " · ", (STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"))));
+    }, "⚠ Clashes with ", actDisplayName(conflict.name), " · ", fmt12(conflict.start), " · ", (STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"))));
   }))));
 }
 var _fieldEyebrow = {
