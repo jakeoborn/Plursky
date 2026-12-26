@@ -784,6 +784,20 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "bumbershoot-2012:d2:mural-amphitheater:1545:harmonica-house-party-with-lee-oskar-and-magic-dick",
+  "printed": "Harmonica House Party with Lee Oskar and Magic Dick",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: the billing is a named show with two players, and no first-party page rules how it splits, so it is neither split nor credited to them."
+ },
+ {
+  "id": "bumbershoot-2012:d2:no-set-time-found:billed:the-greenhornes-with-very-special-guest-eric-burdon",
+  "printed": "The Greenhornes with very special guest Eric Burdon",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: the lineup names a guest inside the billing, and no first-party page rules it, so it is neither split nor credited to Eric Burdon."
+ },
+ {
   "id": "bumbershoot-2013:d1:mural-amphitheatre:1310:ernie-watts-with-new-stories",
   "printed": "Ernie Watts with New Stories",
   "reason": "feat / with billing",
@@ -7901,6 +7915,13 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:low",
+  "printed": "Low",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at Bumbershoot 2012 (from a newspaper's guide) and at Primavera Sound. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
   "id": "key:aer",

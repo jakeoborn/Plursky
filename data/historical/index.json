@@ -4686,10 +4686,10 @@
    "name": "Bumbershoot 2012",
    "year": 2012,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "seattlemet.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4710,14 +4710,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 88,
-    "sets": 0
+    "stages": 6,
+    "artists": 109,
+    "sets": 108,
+    "billedOnly": 1
    },
    "top": [
     "Skrillex",
     "Passion Pit",
-    "Jane’s Addiction"
+    "The Wombats"
    ]
   },
   {
@@ -17912,8 +17913,8 @@
     "sets": 0
    },
    "top": [
-    "Ghostland Observatory",
     "Two Fresh",
+    "Ghostland Observatory",
     "Archnemesis"
    ]
   },
