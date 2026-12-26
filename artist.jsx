@@ -556,7 +556,7 @@ function SpiderWeb({ currentArtist, currentStage, similar, onSelectArtist }) {
         {nodes.map((n, i) => {
           const r = n.edcArtist ? 21 : 14;
           const labelY = n.y + r + 13;
-          const dayLabel = n.edcArtist ? ["FRI","SAT","SUN"][n.edcArtist.day - 1] : null;
+          const dayLabel = n.edcArtist ? DAYS.find(d => d.n === n.edcArtist.day)?.label : null;
           return (
             <g key={`n${i}`}
               onClick={() => n.edcArtist && onSelectArtist(n.edcArtist.id)}
@@ -614,7 +614,7 @@ function ShareArtistButton({ artist, backed }) {
     if (navigator.share) {
       navigator.share({ title: artist.name + " @ " + (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name), url }).catch(() => {});
     } else {
-      navigator.clipboard.writeText(url).then(() => {
+      navigator.clipboard?.writeText(url).then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       }).catch(() => {});
@@ -1056,9 +1056,49 @@ function announcedDay(a, days = DAYS) {
   return /^tba$/i.test(String(d.label).trim()) ? null : d;
 }
 
+function _ArtistSectionChips({ sections, artistId }) {
+  const [activeChip, setActiveChip] = React.useState(sections[0].id);
+  React.useEffect(() => {
+    if (!window.IntersectionObserver) return;
+    const obs = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { setActiveChip(e.target.id); break; }
+      }
+    }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
+    sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
+    return () => obs.disconnect();
+  }, [artistId]);
+  return (
+    <div style={{
+      display: "flex", gap: 8, overflowX: "auto", overflowY: "hidden",
+      marginBottom: 8, marginLeft: -20, marginRight: -20,
+      paddingLeft: 20, paddingRight: 20,
+      scrollbarWidth: "none",
+    }}>
+      {sections.map(c => {
+        const on = activeChip === c.id;
+        return (
+          <button
+            key={c.id}
+            className="duo-chip" aria-pressed={on}
+            onClick={() => {
+              document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+          ><span>{c.label}</span></button>
+        );
+      })}
+    </div>
+  );
+}
+
+// The lookup sits in its own component: the screen's hooks may not come after
+// an early return, or an artist dropping out of the lineup while the page is
+// open changes the hook count and React crashes.
 function ArtistScreen({ state, setState }) {
   const a = ARTISTS.find(ar => ar.id === state.artist);
-  if (!a) return null;
+  return a ? <_ArtistScreenBody a={a} state={state} setState={setState} /> : null;
+}
+function _ArtistScreenBody({ a, state, setState }) {
   // stage is null when a lineup is published before stage assignments
   // (Escape Halloween 2026, III Points 2026). See UNPLACED_STAGE in data.jsx.
   const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
@@ -1439,7 +1479,7 @@ function ArtistScreen({ state, setState }) {
   );
 
   return (
-    <Screen bg="var(--paper)" scope="artist">
+    <ScreenFrame bg="var(--paper)" scope="artist">
       <ScrollBody ref={scrollBodyRef} onScroll={(e) => {
         const y = e.currentTarget.scrollTop;
         setHeroParallax(Math.min(60, y * 0.3));
@@ -1713,38 +1753,7 @@ function ArtistScreen({ state, setState }) {
             { id: "artist-section-upcoming",   label: "Upcoming" },
           ].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName))
            .filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
-          const [activeChip, setActiveChip] = React.useState(sections[0].id);
-          React.useEffect(() => {
-            if (!window.IntersectionObserver) return;
-            const obs = new IntersectionObserver((entries) => {
-              for (const e of entries) {
-                if (e.isIntersecting) { setActiveChip(e.target.id); break; }
-              }
-            }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
-            sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
-            return () => obs.disconnect();
-          }, [a.id]);
-          return (
-            <div style={{
-              display: "flex", gap: 8, overflowX: "auto", overflowY: "hidden",
-              marginBottom: 8, marginLeft: -20, marginRight: -20,
-              paddingLeft: 20, paddingRight: 20,
-              scrollbarWidth: "none",
-            }}>
-              {sections.map(c => {
-                const on = activeChip === c.id;
-                return (
-                  <button
-                    key={c.id}
-                    className="duo-chip" aria-pressed={on}
-                    onClick={() => {
-                      document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
-                    }}
-                  ><span>{c.label}</span></button>
-                );
-              })}
-            </div>
-          );
+          return <_ArtistSectionChips sections={sections} artistId={a.id} />;
         })()}
 
         {/* Bio — moved above the stage card so it sits in the initial
@@ -1824,7 +1833,7 @@ function ArtistScreen({ state, setState }) {
                   <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <span style={{ fontSize: 14 }}>♫</span>
                     <span className="mono" style={{ fontSize: 9, letterSpacing: 1.6, fontWeight: 700, color: "var(--signal-ink)" }}>
-                      WHAT THEY PLAYED AT {(FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.brand || "EDC").toUpperCase()}
+                      WHAT THEY PLAYED AT {(FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name).toUpperCase()}
                     </span>
                   </div>
                   <span className="mono" style={{ fontSize: 8, letterSpacing: 1, color: "var(--text-3)" }}>
@@ -2631,7 +2640,7 @@ function ArtistScreen({ state, setState }) {
           </svg>
         </button>
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }
 

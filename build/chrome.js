@@ -1,4 +1,4 @@
-function Screen({
+function ScreenFrame({
   children,
   bg = "var(--paper)",
   pad = true,
@@ -888,7 +888,7 @@ var ARTIST_PHOTO_MACHINE = createMachine({
       FETCH_REJECT: null,
       CACHE_WRITTEN: _apWritten,
       CACHE_EXPIRED: null,
-      RETRY: (ctx, p) => ctx.name ? _apReread("retry")(ctx, p) : null,
+      RETRY: (ctx, p) => ctx.name ? _apReread("retry")(ctx) : null,
       ONLINE: null,
       UNMOUNT: _apStop
     },
@@ -5599,7 +5599,7 @@ function plurskyHaptic(style = "LIGHT") {
   });
 })();
 Object.assign(window, {
-  Screen,
+  ScreenFrame,
   ScrollBody,
   TopBar,
   TabBar,
