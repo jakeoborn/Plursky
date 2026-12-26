@@ -2867,7 +2867,7 @@ function sbGenerateShareToken() {
 
 // No caller since #2 (stage-only crew share): the live_shares table these
 // write to was never created in prod, so every write failed silently, and a
-// public link is out of scope. Kept only so an old share.html link fails soft.
+// public link is out of scope. share.html now only says such a link has ended.
 async function sbLiveShareStart({ token, pid, name, color, expiresAt, gps, stageId }) {
   if (!_sb || !token) return { error: "no_supabase_or_token" };
   const row = {
