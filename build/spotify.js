@@ -850,51 +850,65 @@ function SpotifyScreen({
     }, srcLabel));
   })))));
 }
-var _INSOMNIAC_FEST = /^(edc|beyond-wonderland|nocturnal-wonderland|escape-|countdown-|dreamstate-|wasteland-|project-glow|hard-summer|lost-in-dreams)/;
-function _isInsomniacFest() {
-  var c = window.FESTIVAL_CONFIG || (typeof FESTIVAL_CONFIG !== "undefined" ? FESTIVAL_CONFIG : {}) || {};
-  var ev = c.officialEvent || {};
-  return _INSOMNIAC_FEST.test(c.id || "") || /insomniac\.com/.test(ev.url || "");
+function safetyLinks() {
+  var c = window.FESTIVAL_CONFIG || {};
+  var own = (window.PLURSKY_FESTIVAL_SAFETY || {})[String(c.id || "").replace(/-\d{4}$/, "")] || {
+    kind: "none"
+  };
+  var site = (c.officialEvent || {}).website;
+  var rows = [];
+  if (own.kind === "safety") {
+    rows.push({
+      id: "guide",
+      icon: "shield",
+      title: "Health & safety",
+      sub: "Medical help and staying safe, from the festival itself.",
+      href: own.url
+    });
+  } else if (own.kind === "guide") {
+    rows.push({
+      id: "guide",
+      icon: "shield",
+      title: "Festival guide",
+      sub: "Entry and visitor information, from the festival itself.",
+      href: own.url
+    });
+  } else if (site) {
+    rows.push({
+      id: "guide",
+      icon: "shield",
+      title: "Official site",
+      sub: "Check here for entry and safety details before you go.",
+      href: site
+    });
+  }
+  if (own.ground) {
+    rows.push({
+      id: "ground",
+      icon: "people",
+      title: "Ground Control",
+      sub: "The team in purple shirts. Flag them down if you or a friend needs a hand.",
+      href: "https://www.insomniac.com/ground-control-and-hx/"
+    });
+  }
+  if ((window.AMENITIES || []).some(a => a.type === "med")) {
+    rows.push({
+      id: "medical",
+      icon: "med",
+      title: "Medical",
+      sub: "Find the medical tents on the festival map.",
+      tab: "map"
+    });
+  }
+  rows.push({
+    id: "dancesafe",
+    icon: "info",
+    title: "DanceSafe",
+    sub: "Drug information and harm reduction. Independent nonprofit.",
+    href: "https://dancesafe.org/"
+  });
+  return rows;
 }
-var SAFETY_LINKS = [{
-  id: "ground",
-  insomniac: true,
-  title: "Ground Control",
-  sub: "Free water · cool down · friendly faces. Look for the high-vis vests.",
-  color: "var(--horizon)",
-  icon: "shield",
-  href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/"
-}, {
-  id: "amnesty",
-  insomniac: true,
-  title: "Amnesty Boxes",
-  sub: "Drop unwanted substances at any entrance. No questions, no consequences.",
-  color: "var(--ember-ink)",
-  icon: "amnesty",
-  href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/"
-}, {
-  id: "dancesafe",
-  title: "DanceSafe",
-  sub: "Harm-reduction guides and peer support. Independent nonprofit.",
-  color: "var(--signal-ink)",
-  icon: "info",
-  href: "https://dancesafe.org"
-}, {
-  id: "consent",
-  insomniac: true,
-  title: "Consent Reporting",
-  sub: "Report anonymously. Insomniac Cares + 24/7 confidential line.",
-  color: "var(--ink)",
-  icon: "consent",
-  href: "https://insomniac.com/cares"
-}, {
-  id: "medical",
-  title: "Medical",
-  sub: "Find the medical tents on the festival map.",
-  color: "var(--alert)",
-  icon: "med",
-  tab: "map"
-}];
 function SafetyIcon({
   kind,
   color
@@ -913,26 +927,6 @@ function SafetyIcon({
     d: "M12 3 L20 6 V12 C20 17 16 20.5 12 22 C8 20.5 4 17 4 12 V6 Z"
   }), React.createElement("path", {
     d: "M9 12 L11 14 L15 10"
-  }));
-  if (kind === "amnesty") return React.createElement("svg", {
-    width: "20",
-    height: "20",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: stroke,
-    strokeWidth: "1.6",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
-  }, React.createElement("rect", {
-    x: "4",
-    y: "8",
-    width: "16",
-    height: "12",
-    rx: "1.5"
-  }), React.createElement("path", {
-    d: "M8 8 V6 a4 4 0 0 1 8 0 V8"
-  }), React.createElement("path", {
-    d: "M9 14 H15"
   }));
   if (kind === "info") return React.createElement("svg", {
     width: "20",
@@ -954,7 +948,7 @@ function SafetyIcon({
     r: "0.7",
     fill: stroke
   }));
-  if (kind === "consent") return React.createElement("svg", {
+  if (kind === "people") return React.createElement("svg", {
     width: "20",
     height: "20",
     viewBox: "0 0 24 24",
@@ -963,10 +957,16 @@ function SafetyIcon({
     strokeWidth: "1.6",
     strokeLinecap: "round",
     strokeLinejoin: "round"
-  }, React.createElement("path", {
-    d: "M21 12 a9 9 0 1 1-3-6.7"
+  }, React.createElement("circle", {
+    cx: "9",
+    cy: "8",
+    r: "3.5"
   }), React.createElement("path", {
-    d: "M21 4 V10 H15"
+    d: "M2.5 20 a6.5 6.5 0 0 1 13 0"
+  }), React.createElement("path", {
+    d: "M16 4.8 a3.5 3.5 0 0 1 0 6.4"
+  }), React.createElement("path", {
+    d: "M18 14 a6.5 6.5 0 0 1 3.5 6"
   }));
   if (kind === "med") return React.createElement("svg", {
     width: "20",
@@ -993,8 +993,7 @@ function SafetyCards({
   state,
   setState
 }) {
-  var insomniac = _isInsomniacFest();
-  var links = SAFETY_LINKS.filter(it => (insomniac || !it.insomniac) && (it.id !== "medical" || state && setState));
+  var links = safetyLinks().filter(it => it.id !== "medical" || state && setState);
   return React.createElement("div", {
     style: {
       display: "flex",
@@ -12969,7 +12968,7 @@ function MeScreen({
       marginTop: 4,
       marginBottom: 12
     }
-  }, _isInsomniacFest() ? "On-site teams. No questions asked." : "Medical help on site, and where to read up first."), React.createElement(SafetyCards, {
+  }, "Where to get help, and what to read before you go."), React.createElement(SafetyCards, {
     state: state,
     setState: setState
   })), (() => {

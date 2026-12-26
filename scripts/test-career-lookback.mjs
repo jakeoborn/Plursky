@@ -9,6 +9,8 @@
 //     and "new stage" appears only when the two years share no stage;
 //   - the look-back never says headliner, headlined, biggest, debut, first
 //     ever or best;
+//   - the career map marks each festival-year with the strongest slot the
+//     rows prove and never claims a main stage;
 //   - every page with two or more played billings has the section, and the
 //     chart appears exactly when two or more years have timed sets.
 // Then each check meets a mutation it has to catch.
@@ -70,15 +72,39 @@ function checkPage(k, html) {
   const years = new Set(timed.map(({ f }) => f.year));
   if ((years.size >= 2) !== /<figure class="chart"/.test(sec)) out.push(`${k}: chart shown ${/<figure class="chart"/.test(sec)} with ${years.size} timed years`);
   if (/<ul class="sets">/.test(sec)) out.push(`${k}: the look-back uses the billing-row list markup`);
+  // The career map: one marked cell per festival-year (festivals played once
+  // share a row), the cell's mark the strongest the rows prove: closed its
+  // stage, then a timed set, then billed. Recounted here from the rows.
+  const ys = rows.map(({ f, r }) => f.year || Number(String(r[2] || '').slice(0, 4))).filter(Boolean);
+  const mapEl = (sec.match(/<figure class="cmap[^"]*">[\s\S]*?<\/figure>/) || [''])[0];
+  const span1 = ys.length && Math.min(...ys) !== Math.max(...ys);
+  if (!!span1 !== !!mapEl) out.push(`${k}: career map shown ${!!mapEl} for ${ys.length ? Math.min(...ys) + '–' + Math.max(...ys) : 'no years'}`);
+  if (mapEl) {
+    const yearsOf = new Map();
+    for (const { f } of rows) if (f.brand && f.year) { if (!yearsOf.has(f.brand)) yearsOf.set(f.brand, new Set()); yearsOf.get(f.brand).add(f.year); }
+    const cells = new Map();
+    for (const { f, r } of rows) {
+      if (!f.brand || !f.year) continue;
+      const key = `${yearsOf.get(f.brand).size >= 2 ? f.brand : '(once)'}|${f.year}`;
+      const t = r[8] === true ? 0 : nightMinutes(r[4]) != null ? 1 : 2;
+      cells.set(key, Math.min(cells.get(key) ?? 9, t));
+    }
+    const want = [0, 0, 0];
+    for (const t of cells.values()) want[t]++;
+    const body = (mapEl.match(/<tbody>[\s\S]*<\/tbody>/) || [''])[0];
+    const got = ['close', 'timed', 'billed'].map(t => (body.match(new RegExp(`<span class="m ${t}"`, 'g')) || []).length);
+    if (got.join() !== want.join()) out.push(`${k}: career map marks close/timed/billed ${got.join('/')}, the rows say ${want.join('/')}`);
+    if (/class="m main/.test(mapEl) || /main stage/i.test(((mapEl.match(/<figcaption>[\s\S]*?<\/figcaption>/) || [''])[0]).replace(/<[^>]+>/g, ' '))) out.push(`${k}: the career map claims a main stage`);
+  }
   return out;
 }
 
 const dirs = readdirSync(DIR, { withFileTypes: true }).filter(d => d.isDirectory()).map(d => d.name);
-let pages = 0, withLook = 0, withChart = 0;
+let pages = 0, withLook = 0, withChart = 0, withMap = 0;
 for (const k of dirs) {
   if (!careers.artists[k]) continue;
   const html = readFileSync(join(DIR, k, 'index.html'), 'utf8');
-  pages++; if (/class="look"/.test(html)) withLook++; if (/<figure class="chart"/.test(html)) withChart++;
+  pages++; if (/class="look"/.test(html)) withLook++; if (/<figure class="chart"/.test(html)) withChart++; if (/<figure class="cmap/.test(html)) withMap++;
   const p = checkPage(k, html);
   if (p.length) p.slice(0, 2).forEach(fail); else ok();
 }
@@ -88,11 +114,14 @@ const read = k => readFileSync(join(DIR, k, 'index.html'), 'utf8');
 const pick = f => dirs.find(k => careers.artists[k] && existsSync(join(DIR, k, 'index.html')) && f(read(k)));
 const chartK = pick(h => /<figure class="chart"/.test(h) && /data-fact="closing"/.test(h));
 const lookK = pick(h => /class="look"/.test(h));
+const mapK = pick(h => /<figure class="cmap/.test(h) && /<span class="m timed"/.test(h));
 const mutants = [
   ['a wrong latest start', chartK, h => h.replace(/(data-fact="latest"><dt>[^<]*<\/dt><dd>)[^<]*/, '$111:11 AM')],
   ['an inflated closing count', chartK, h => h.replace(/(data-fact="closing"><dt>[^<]*<\/dt><dd>)(\d+)/, (x, p, n) => `${p}${+n + 1}`)],
   ['the word "headlined"', lookK, h => h.replace('<h2 id="look-h">Career look-back</h2>', '<h2 id="look-h">Career look-back</h2><p>Headlined the main stage.</p>')],
   ['the chart dropped', chartK, h => h.replace(/<figure class="chart"[\s\S]*?<\/figure>/, '')],
+  ['a timed year marked as a closing slot', mapK, h => h.replace(/<span class="m timed"/, '<span class="m close"')],
+  ['the career map dropped', mapK, h => h.replace(/<figure class="cmap[\s\S]*?<\/figure>/, '')],
   ['the look-back dropped', lookK, h => h.replace(/<section aria-labelledby="look-h" class="look">[\s\S]*?<\/section>/, '')],
 ];
 let caught = 0;
@@ -104,4 +133,4 @@ for (const [label, k, mut] of mutants) {
 }
 
 if (failed) { console.log(`  ✗ career look-back: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`  ✓ career look-back: ${checks} checks across ${pages} pages (${withLook} with a look-back, ${withChart} with the start-time chart; ${caught}/${mutants.length} mutations caught)`);
+console.log(`  ✓ career look-back: ${checks} checks across ${pages} pages (${withLook} with a look-back, ${withChart} with the start-time chart, ${withMap} with the career map; ${caught}/${mutants.length} mutations caught)`);

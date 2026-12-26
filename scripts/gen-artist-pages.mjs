@@ -35,7 +35,7 @@ import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { pageEligible } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
-import { lookback, chartFrame, clockOfNight, yearRange } from './lib/career-lookback.mjs';
+import { lookback, chartFrame, clockOfNight, yearRange, careerMap } from './lib/career-lookback.mjs';
 import { sourceShort } from './historical/unofficial.mjs';
 
 const ROOT = process.cwd();
@@ -346,6 +346,40 @@ ${F.steps.map(st => {
 `;
 }
 
+// Every festival and year at a glance: one row per festival, one column per
+// year, the cell the strongest slot that year (careerMap in the lib). A table,
+// so a screen reader reads festival, year and slot together.
+const TIER_TEXT = { close: 'closed the stage', timed: 'a timed set', billed: 'billed, time not published' };
+function mapHtml(name, L) {
+  const M = careerMap(L);
+  if (!M || M.y1 === M.y0) return '';
+  const yrs = [];
+  for (let y = M.y0; y <= M.y1; y++) yrs.push(y);
+  const N = yrs.length, lab = (y, i) => (N > 9 && i % 2 === 1 && y !== M.y1) ? '' : `’${String(y).slice(2)}`;
+  const used = new Set(M.rows.flatMap(r => [...r.cells.values()].map(c => c.tier)));
+  const cell = (r, y) => {
+    const c = r.cells.get(y);
+    if (!c) return '<td></td>';
+    const x = c.sets[0], what = c.sets.map(s => [r.once ? s.fest.name : '', s.stage, s.start ? clock(s.start) : ''].filter(Boolean).join(' ')).filter(Boolean);
+    const t = `${r.once ? y : `${r.name} ${y}`}: ${TIER_TEXT[c.tier]}${what.length ? ` (${[...new Set(what)].slice(0, 3).join(', ')}${new Set(what).size > 3 ? ', …' : ''})` : ''}`;
+    const h = r.once && new Set(c.sets.map(s => s.fest.id)).size > 1 ? null : festHref(x.fest.id);
+    const dot = `<span class="m ${c.tier}" aria-hidden="true"></span><span class="vh">${esc(TIER_TEXT[c.tier])}</span>`;
+    return `<td title="${esc(t)}">${h ? `<a href="${esc(h)}">${dot}</a>` : dot}</td>`;
+  };
+  return `    <figure class="cmap${N > 13 ? ' dense' : ''}">
+      <table>
+        <colgroup><col class="nm">${yrs.map(() => '<col>').join('')}</colgroup>
+        <caption class="vh">${esc(name)}'s festivals by year, ${M.y0} to ${M.y1}</caption>
+        <thead><tr><th scope="col"><span class="vh">Festival</span></th>${yrs.map((y, i) => `<th scope="col"><abbr title="${y}">${lab(y, i)}</abbr></th>`).join('')}</tr></thead>
+        <tbody>
+${M.rows.map(r => `          <tr${r.once ? ' class="once"' : ''}><th scope="row">${esc(r.name)}</th>${yrs.map(y => cell(r, y)).join('')}</tr>`).join('\n')}
+        </tbody>
+      </table>
+      <figcaption>${['close', 'timed', 'billed'].filter(t => used.has(t)).map(t => `<span><i class="m ${t}"></i>${esc(TIER_TEXT[t])}</span>`).join('')}<span>A blank year is one with no billing in Plursky's records.</span></figcaption>
+    </figure>
+`;
+}
+
 function lookbackHtml(name, L) {
   if (L.played.length < 2) return '';
   const facts = L.facts.length ? `    <dl class="facts">
@@ -362,11 +396,11 @@ ${more.length ? `    <details class="more"><summary>${more.length} more festival
 ${more.map(festTimeline).join('')}    </div>
     </details>
 ` : ''}` : '';
-  const chart = chartHtml(name, L);
+  const chart = chartHtml(name, L), cmap = mapHtml(name, L);
   return `  <section aria-labelledby="look-h" class="look">
     <h2 id="look-h">Career look-back</h2>
     <p class="lede">When and where ${esc(name)} has played, from ${new Set(L.played.map(x => x.fest.id)).size} festival editions in Plursky's records.</p>
-${facts}${chart ? `    <h3>Start time by year</h3>\n${chart}` : ''}${fests}  </section>
+${facts}${cmap ? `    <h3>Every festival, every year</h3>\n${cmap}` : ''}${chart ? `    <h3>Start time by year</h3>\n${chart}` : ''}${fests}  </section>
 `;
 }
 
@@ -505,6 +539,28 @@ figure.chart figcaption span { display:inline-flex; align-items:center; gap:6px;
 .main-k { width:9px; height:9px; border-radius:50%; background:var(--signal); }
 .close-k { width:9px; height:9px; border-radius:50%; border:1.5px solid var(--flare); }
 .line-k { width:16px; height:2px; background:var(--signal); }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+figure.cmap { margin:10px 0 0; }
+figure.cmap table { width:100%; table-layout:fixed; border-collapse:collapse; }
+figure.cmap col.nm { width:38%; }
+@media (min-width:760px) { figure.cmap col.nm { width:240px; } }
+figure.cmap tr.once th { color:var(--text-2); font-weight:400; font-style:italic; }
+figure.cmap thead th { color:var(--text-3); font-size:11px; font-weight:500; font-variant-numeric:tabular-nums; padding:0 0 6px; text-align:center; white-space:nowrap; overflow:visible; }
+figure.cmap thead th abbr { text-decoration:none; }
+figure.cmap tbody th { text-align:left; font-size:13px; font-weight:500; padding:7px 8px 7px 0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+figure.cmap tbody tr { border-top:1px solid var(--line); }
+figure.cmap tbody tr:last-child { border-bottom:1px solid var(--line); }
+figure.cmap td { text-align:center; padding:0; height:32px; }
+figure.cmap td a { display:flex; align-items:center; justify-content:center; height:32px; text-decoration:none; }
+figure.cmap td a:focus-visible { outline:2px solid var(--signal); outline-offset:-2px; border-radius:4px; }
+.m { display:inline-block; width:12px; height:12px; border-radius:50%; flex:none; vertical-align:middle; }
+.m.close { background:var(--ink); box-shadow:0 0 0 2px var(--paper), 0 0 0 3.5px var(--flare); }
+.m.timed { background:var(--text-2); width:9px; height:9px; }
+.m.billed { border:1.5px solid var(--text-3); width:9px; height:9px; }
+figure.cmap figcaption { display:flex; flex-wrap:wrap; gap:6px 16px; margin:10px 0 0; color:var(--text-3); font-size:12px; }
+figure.cmap figcaption span { display:inline-flex; align-items:center; gap:7px; }
+@media (max-width:520px) { figure.cmap.dense .m { width:8px; height:8px; } figure.cmap.dense .m.close { box-shadow:0 0 0 1.5px var(--paper), 0 0 0 2.75px var(--flare); } figure.cmap.dense .m.timed, figure.cmap.dense .m.billed { width:6px; height:6px; } }
+@media (max-width:420px) { figure.cmap tbody th { font-size:12px; } .m { width:10px; height:10px; } .m.timed, .m.billed { width:8px; height:8px; } }
 .fests { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr)); gap:12px; margin-top:12px; }
 article.fest { background:var(--paper-2); border:1px solid var(--line); border-radius:8px; padding:14px 16px 6px; min-width:0; }
 article.fest h4 { margin:0 0 10px; font-size:16px; font-weight:600; display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
