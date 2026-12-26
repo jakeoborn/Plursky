@@ -490,78 +490,49 @@ function SpotifyScreen({ state, setState }) {
 }
 
 // ── ME SCREEN ─────────────────────────────────────────────────
-// ── Safety & Wellness — harm-reduction surface ────────────────
-// Ground Control, Amnesty Boxes and Insomniac Cares are Insomniac's own
-// programs, so they show only at an Insomniac festival. Every other festival
-// gets the two that hold anywhere: medical on the map, and DanceSafe's
-// harm-reduction guides (read-up, not a claim of on-site drug checking).
-const _INSOMNIAC_FEST = /^(edc|beyond-wonderland|nocturnal-wonderland|escape-|countdown-|dreamstate-|wasteland-|project-glow|hard-summer|lost-in-dreams)/;
-function _isInsomniacFest() {
-  const c = window.FESTIVAL_CONFIG || (typeof FESTIVAL_CONFIG !== "undefined" ? FESTIVAL_CONFIG : {}) || {};
-  const ev = c.officialEvent || {};
-  return _INSOMNIAC_FEST.test(c.id || "") || /insomniac\.com/.test(ev.url || "");
+// ── Safety & care ─────────────────────────────────────────────
+// The first row opens the ACTIVE festival's own page (data/festival-safety.js),
+// never another festival's. Until 2026-12-26 every Insomniac festival opened one
+// EDC Las Vegas page that had gone 404, and rows for Amnesty Boxes and a consent
+// line had no source. A row shows only when its claim holds here: Ground Control
+// where the festival's page names the team, Medical where the map has a medical
+// pin. DanceSafe is read-up, not a claim of on-site drug checking.
+// Gate: scripts/test-safety-links.mjs.
+function safetyLinks() {
+  const c = window.FESTIVAL_CONFIG || {};
+  const own = (window.PLURSKY_FESTIVAL_SAFETY || {})[String(c.id || "").replace(/-\d{4}$/, "")] || { kind: "none" };
+  const site = (c.officialEvent || {}).website;
+  const rows = [];
+  if (own.kind === "safety") {
+    rows.push({ id: "guide", icon: "shield", title: "Health & safety", sub: "Medical help and staying safe, from the festival itself.", href: own.url });
+  } else if (own.kind === "guide") {
+    rows.push({ id: "guide", icon: "shield", title: "Festival guide", sub: "Entry and visitor information, from the festival itself.", href: own.url });
+  } else if (site) {
+    rows.push({ id: "guide", icon: "shield", title: "Official site", sub: "Check here for entry and safety details before you go.", href: site });
+  }
+  if (own.ground) {
+    rows.push({ id: "ground", icon: "people", title: "Ground Control", sub: "The team in purple shirts. Flag them down if you or a friend needs a hand.", href: "https://www.insomniac.com/ground-control-and-hx/" });
+  }
+  if ((window.AMENITIES || []).some(a => a.type === "med")) {
+    rows.push({ id: "medical", icon: "med", title: "Medical", sub: "Find the medical tents on the festival map.", tab: "map" });
+  }
+  rows.push({ id: "dancesafe", icon: "info", title: "DanceSafe", sub: "Drug information and harm reduction. Independent nonprofit.", href: "https://dancesafe.org/" });
+  return rows;
 }
-const SAFETY_LINKS = [
-  {
-    id: "ground",
-    insomniac: true,
-    title: "Ground Control",
-    sub: "Free water · cool down · friendly faces. Look for the high-vis vests.",
-    color: "var(--horizon)",
-    icon: "shield",
-    href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/",
-  },
-  {
-    id: "amnesty",
-    insomniac: true,
-    title: "Amnesty Boxes",
-    sub: "Drop unwanted substances at any entrance. No questions, no consequences.",
-    color: "var(--ember-ink)",
-    icon: "amnesty",
-    href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/",
-  },
-  {
-    id: "dancesafe",
-    title: "DanceSafe",
-    sub: "Harm-reduction guides and peer support. Independent nonprofit.",
-    color: "var(--signal-ink)",
-    icon: "info",
-    href: "https://dancesafe.org",
-  },
-  {
-    id: "consent",
-    insomniac: true,
-    title: "Consent Reporting",
-    sub: "Report anonymously. Insomniac Cares + 24/7 confidential line.",
-    color: "var(--ink)",
-    icon: "consent",
-    href: "https://insomniac.com/cares",
-  },
-  {
-    id: "medical",
-    title: "Medical",
-    sub: "Find the medical tents on the festival map.",
-    color: "var(--alert)",
-    icon: "med",
-    tab: "map",
-  },
-];
 
 function SafetyIcon({ kind, color }) {
   const stroke = color || "currentColor";
   if (kind === "shield") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3 L20 6 V12 C20 17 16 20.5 12 22 C8 20.5 4 17 4 12 V6 Z"/><path d="M9 12 L11 14 L15 10"/></svg>;
-  if (kind === "amnesty") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="8" width="16" height="12" rx="1.5"/><path d="M8 8 V6 a4 4 0 0 1 8 0 V8"/><path d="M9 14 H15"/></svg>;
   if (kind === "info") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11 V16"/><circle cx="12" cy="8" r="0.7" fill={stroke}/></svg>;
-  if (kind === "consent") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M21 12 a9 9 0 1 1-3-6.7"/><path d="M21 4 V10 H15"/></svg>;
+  if (kind === "people") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20 a6.5 6.5 0 0 1 13 0"/><path d="M16 4.8 a3.5 3.5 0 0 1 0 6.4"/><path d="M18 14 a6.5 6.5 0 0 1 3.5 6"/></svg>;
   if (kind === "med") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M12 10 V16"/><path d="M9 13 H15"/></svg>;
   return null;
 }
 
 function SafetyCards({ state, setState }) {
-  const insomniac = _isInsomniacFest();
   // Medical opens the map tab; after a festival the tab bar swaps Map for
   // Memories, so the row only shows while there is a map to open.
-  const links = SAFETY_LINKS.filter(it => (insomniac || !it.insomniac) && (it.id !== "medical" || (state && setState)));
+  const links = safetyLinks().filter(it => it.id !== "medical" || (state && setState));
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
       {links.map(item => {
@@ -8723,7 +8694,7 @@ function MeScreen({ state, setState }) {
         ) : (<>
           <h2 className="duo-sect" style={{ marginTop: 24 }}>Safety &amp; care</h2>
           <div className="duo-body-s duo-ink2" style={{ marginTop: 4, marginBottom: 12 }}>
-            {_isInsomniacFest() ? "On-site teams. No questions asked." : "Medical help on site, and where to read up first."}
+            Where to get help, and what to read before you go.
           </div>
           <SafetyCards state={state} setState={setState} />
         </>)}
