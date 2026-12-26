@@ -39,7 +39,8 @@
   .mono{font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif;font-weight:700;}
   #wrap{display:flex;flex-direction:column;height:100%;max-width:480px;margin:0 auto;background:var(--paper)}
   header{padding:14px 16px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line-2)}
-  header .logo{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:22px;flex:1}
+  header .logo{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:18px;flex:1}
+  header .logo sup{font-size:8px;letter-spacing:0;margin-left:2px}
   header .status{font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif;font-size:14px;font-weight:700;color:var(--muted);display:flex;align-items:center;gap:6px}
   header .dot{width:8px;height:8px;border-radius:8px;background:var(--muted)}
   header .dot.live{background:var(--success);animation:pulse 1.6s infinite}
@@ -99,7 +100,7 @@
   // Scaffold the live UI (will populate once data arrives)
   wrap.innerHTML = `
     <header>
-      <span class="logo">Plursky</span>
+      <span class="logo">PLURSKY<sup>®</sup></span>
       <span class="status"><span id="dot" class="dot"></span><span id="status-label">LOADING</span></span>
     </header>
     <div id="map"><div id="map-canvas"></div></div>

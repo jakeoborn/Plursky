@@ -616,6 +616,7 @@ ${readFileSync(path.join(ROOT, 'night.css'), 'utf8')}
   .hero.pix figure.pic::after { content:none; }
 }
 .hero nav.letters { margin-top:22px; }
+@media (min-width:1040px) { .hero nav.letters { flex-wrap:nowrap; gap:4px; } .hero nav.letters a { flex:1; min-width:0; } }
 .hero nav.letters a { background:rgba(11,20,32,.72); border-color:rgba(245,243,237,.4); color:#F5F3ED; text-shadow:none; }
 ${readFileSync(path.join(ROOT, 'scripts/templates/artist-look.css'), 'utf8')}`);
 files.set('lastmod.json', JSON.stringify(nextLedger, null, 0).replace(/},"/g, '},\n"') + '\n');
