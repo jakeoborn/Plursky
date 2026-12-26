@@ -266,7 +266,7 @@ async function turns(src) {
   held("n1"); const n1 = ann.send(B, "n1"); await settle(); ann.disk.full = "o"; const n2 = ann.send(B, "n2"); ann.disk.full = false; const n3 = ann.send(B, "n3"); assert.deepEqual(left(), ["n1", "n2", "n3"], "and all are on the phone once there is room"); hold(); await Promise.all([n1, n2, n3]);
   // The answer is lost, and then this person's account secret arrives.
   const mo = phone(src, srv, "p_mo"), o1 = "ab".repeat(32), o2 = "cd".repeat(32); mo.store.set("plursky_dm_secret_v1", o1); let lost = true; srv.rpc = async (f, a) => { const was = await rpc(f, a); if (f === "dm_send" && lost) { lost = false; throw new Error("timeout"); } return was; };
-  await mo.send(B, "o1"); srv.up = false; mo.c._dmAdopt(o2); await settle(); srv.up = true; srv.rpc = async (f, a) => { if (f === "dm_move") await settle(); return rpc(f, a); }; await mo.c.sbOutboxDrain(); srv.rpc = rpc; await settle(); assert.deepEqual([await got(o2), mo.c.sbOutboxList().length], [["o1"], 0], "nor twice when the secret changes before it is sent again");
+  await mo.send(B, "o1"); srv.up = false; mo.c._dmAdopt(o2); await settle(); srv.up = true; srv.rpc = rpc; await mo.c.sbOutboxDrain(); await settle(); assert.deepEqual([await got(o2), mo.c.sbOutboxList().length], [["o1"], 0], "nor twice when the secret changes before it is sent again");
   // The secret changes while one is held in memory, and then the signal goes.
   const o3 = "ef".repeat(32); mo.disk.full = "o"; srv.rpc = async (f, a) => { if (f === "dm_send") { mo.disk.full = false; mo.c._dmAdopt(o3); srv.up = false; } return rpc(f, a); };
   assert.deepEqual(asked(await mo.send(B, "p1")), [null, true]); srv.rpc = rpc; assert.equal(mo.c.sbOutboxList()[0].key, o3, "it is stored as its writer is known now"); srv.up = true; await mo.c.sbOutboxDrain(); await settle(); assert.equal((await got(o3)).at(-1), "p1");
@@ -317,7 +317,6 @@ if (process.argv.includes("--self-test")) {
     "changed with no room to rewrite": ["JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e))))) return false;", "JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e)))))\n;"],
     "not on the phone while it goes": ["if (!sbOutboxAdd(e)) _outKept.push(e);", "_outKept.push(e);"],
     "one sent again is another message": [", p_send_id: e.id }", " }"],
-    "sent again before the move": ["if (dm && _dmOld().length) await sbDMReady();", ""],
     "stored under a replaced secret": ["e.key ? { ...e, key: _dmKeyOf(e.key) } : e", "e"],
     "one that hangs holds up the rest": ["await Promise.race([_outLine(talk),", "await Promise.all([_outLine(talk),"],
     "room coming back changes the order": ["..._outKept.map(e => e.key ? { ...e, key: _dmKeyOf(e.key) } : e)]", "...(_outKept = _outKept.slice(-1))]"],

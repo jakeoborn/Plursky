@@ -2874,7 +2874,6 @@ async function _outRun(talk) {
 async function _outSend(e) {
   var dm = e.type === "dm" ? e : _dmWaiting(e),
     key = dm && (dm.key || _dmSecret());
-  if (dm && _dmOld().length) await sbDMReady();
   var sent = dm ? await _dmSendAs(key, {
     p_other: dm.to,
     p_name: e.name,

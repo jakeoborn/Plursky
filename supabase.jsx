@@ -2481,11 +2481,9 @@ async function _outRun(talk) {
   }
 }
 // Sends one, and answers whether the next in its line may go. One sent again
-// because its answer was lost, or by a second open copy of the app, has the same
-// id, and the server keeps the first.
+// because its answer was lost has the same id, and dm_send keeps the first.
 async function _outSend(e) {
   const dm = e.type === "dm" ? e : _dmWaiting(e), key = dm && (dm.key || _dmSecret());
-  if (dm && _dmOld().length) await sbDMReady(); // what this person sent before is theirs first, or a repeat looks new
   let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: e.name, p_body: e.body, p_send_id: e.id }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
   if (sent.missing) {
     if (_dmPinOf(dm.presId)?.used) { sbOutboxBumpAttempts(e.id); return false; } // stays private; it waits
