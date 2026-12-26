@@ -2938,7 +2938,10 @@ async function sbCrewSendMessage(code, pid, name, body) {
     error: "empty",
     queued: false
   };
-  if (!_sb || sbOutboxList().some(e => _outTalk(e) === code)) {
+  var behind = () => sbOutboxList().some(e => _outTalk(e) === code);
+  if (_sb && behind()) await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+  if (!_sb || behind()) {
+    if (_sb) window.plurskyNoteNetQueued?.(true);
     if (!sbOutboxAdd({
       type: "crew_msg",
       code,
@@ -2949,7 +2952,6 @@ async function sbCrewSendMessage(code, pid, name, body) {
       error: "no_room",
       queued: false
     };
-    if (_sb) _outLine(code);
     return {
       error: null,
       queued: true

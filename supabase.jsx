@@ -2521,10 +2521,13 @@ async function sbCrewSendMessage(code, pid, name, body) {
   if (!code) return { error: "no_code", queued: false };
   const trimmed = (body || "").trim().slice(0, 500);
   if (!trimmed) return { error: "empty", queued: false };
-  // No Supabase yet, or earlier ones to this crew still wait: it goes after them.
-  if (!_sb || sbOutboxList().some(e => _outTalk(e) === code)) {
+  // Earlier ones to this crew that wait go first. While they cannot, or with no
+  // Supabase yet, this one waits behind them.
+  const behind = () => sbOutboxList().some(e => _outTalk(e) === code);
+  if (_sb && behind()) await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+  if (!_sb || behind()) {
+    if (_sb) window.plurskyNoteNetQueued?.(true);
     if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
-    if (_sb) _outLine(code);
     return { error: null, queued: true };
   }
   const { error, refused } = await _sbCrewInsertRaw(code, pid, name, trimmed);
