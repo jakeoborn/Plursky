@@ -170,7 +170,7 @@ function _joinThread(thread, rows, live) {
       return same || m;
     });
   var _loop = function (r) {
-    var i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && m.text === r.text && (live || _isLater(r, m))) : -1;
+    var i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && _wholeText(m.text) === r.text && (live || _isLater(r, m))) : -1;
     if (i >= 0) out[i] = r;else out.push(r);
   };
   for (var r of fresh.values()) {
@@ -10855,7 +10855,7 @@ function MessageDrawer({
   var send = async text => {
     var trimmed = text.trim();
     if (!trimmed) return;
-    var stamped = (trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim();
+    var stamped = _msgText(trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : ""));
     var optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1));
     var sid = isRealDM ? _outId() : undefined;
     var optimistic = {

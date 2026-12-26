@@ -139,7 +139,7 @@ function _joinThread(thread, rows, live) {
     return same || m;
   });
   for (const r of fresh.values()) {
-    const i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && m.text === r.text && (live || _isLater(r, m))) : -1;
+    const i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && _wholeText(m.text) === r.text && (live || _isLater(r, m))) : -1;
     if (i >= 0) out[i] = r; else out.push(r);
   }
   return out.sort((a, b) => a.ts - b.ts);
@@ -7908,9 +7908,9 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   const send = async (text) => {
     const trimmed = text.trim();
     if (!trimmed) return;
-    const stamped = (trimmed +
+    const stamped = _msgText(trimmed +
       (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed)
-        ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim(); // what the server keeps
+        ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : ""));
     const optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1)); // last, and its own
     const sid = isRealDM ? _outId() : undefined;
     const optimistic = { from: "me", text: stamped, ts: optimisticTs, sid, status: isRealDM || !navigator.onLine ? "queued" : "sent", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
