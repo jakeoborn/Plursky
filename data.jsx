@@ -464,45 +464,7 @@ const FESTIVALS_REGISTRY = [
     emoji: "🌵",
     region: "North America",
   },
-  {
-    // ── Electric Forest 2027 — Double JJ Ranch, Rothbury MI ──
-    // ROLLED 2026-08-27 from electric-forest-2026. The 2026 edition ran
-    // Jun 25–28 and this entry never flipped to available:true, so its whole
-    // data layer (EF_STAGES / EF_ARTISTS / EF_AMENITIES, ~123 acts with
-    // PROVISIONAL stage assignments and placeholder set times, plus
-    // centroid-guessed gpsAnchors) described a festival that is now in the
-    // past. Per AGENTS.md §4 a gated entry whose date has passed never flips,
-    // so shipping it forward would only ever mis-tag photos and mis-date
-    // JSON-LD. It is deleted here rather than carried: recover the full block
-    // with `git show 615fa40:data.jsx` (EF_STAGES ≈ L1271, EF_ARTISTS ≈ L1296,
-    // EF_AMENITIES ≈ L1426) when the 2027 flip session rebuilds it against the
-    // official 2027 map + lineup.
-    //
-    // Official 2027 dates (read 2026-12-04 on electricforest.com, the festival's
-    // site): "Electric Forest Returns June 24 - 27, 2027" in Rothbury,
-    // Michigan; passes on sale Dec 11, 2026. No 2027 lineup yet.
-    config: {
-      id:        "electric-forest-2027",
-      // Official site, checked reachable 2026-09-24. No 2027 lineup yet.
-      officialEvent: { website: "https://www.electricforest.com/", observedAt: "2026-12-04" },
-      // The festival's OWN map page (2026 map; no 2027 map yet), linked never embedded.
-      mapSource: { url: "https://www.electricforestfestival.com/maps", observedAt: "2026-09-24", mapYear: 2026 },
-      name:      "Electric Forest 2027",
-      shortName: "Forest 2027",
-      brand:     "Electric Forest",
-      tagline:   "Four days under the electric canopy",
-      location:  "Double JJ Ranch · Rothbury, MI",
-      locationShort: "Double JJ Ranch",
-      dates:     "Jun 24–27, 2027",
-      year:      2027,
-      // Night Print accent: the festival's own first-party colour (ledger: scripts/test-night-print.mjs)
-      print: { accent: "#6244BB", source: { url: "https://www.electricforestfestival.com/", observedAt: "2026-10-09", seenAs: "Inline <style> in the homepage HTML: `.c-button.primary { background-color:#6244BB; border:3px solid #6244BB }`, `a:hover { color:#6244BB }`, `.c-primaryButton:hover` text/border (21 uses); the AEG template sheet style.v3.css carries no site colour.", confidence: "high" }, note: "No <meta theme-color> and no custom properties; the site-specific inline CSS makes purple #6244BB the primary button and link-hover colour (dark green #2d4031 is used for borders/pass headers, teal #02A1A9 for info bars)." },
-    },
-    available: false,
-    accent:    "#34d399",
-    emoji:     "🌲",
-    region:    "North America",
-  },
+  // Electric Forest 2027 lives in data/festivals/electric-forest-2027.js.
   {
     // ── Das Energi 2027 — The Great Saltair, Magna UT ──
     // Added 2026-11-10 as a gated preview. V2 Presents + MASV; the 2026
@@ -5657,6 +5619,7 @@ const _WAVE1_IDS = [
   "lollapalooza-india-2027",
   "primavera-sound-2027",
   "tomorrowland-brasil-2027",
+  "electric-forest-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
