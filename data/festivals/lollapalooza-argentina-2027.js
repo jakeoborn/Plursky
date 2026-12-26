@@ -21,7 +21,8 @@
 //     as printed (the poster prints all caps). "TINI" is the Argentine
 //     singer, not the techno DJ the registry knows as tINI: a billing ruling
 //     gives her her own key (tini-stoessel). id: "lar27-" + key.
-//   - tier: 1 for each day's top line (the poster's big type), else 2.
+//   - tier: 3 (headliner in the app) for each day's top line (the poster's
+//     big type), else 2.
 // Counts: Fri 25, Sat 25, Sun 25 = 75.
 //
 // ── DATES ── America/Argentina/Buenos_Aires is UTC-3 all year. Day
@@ -42,10 +43,10 @@
     provisional: true,
   });
   const ARTISTS = [
-    mk("lar27-the-killers", "The Killers", 1, 1),  // printed "THE KILLERS"
-    mk("lar27-the-neighbourhood", "The Neighbourhood", 1, 1),  // printed "THE NEIGHBOURHOOD"
-    mk("lar27-fontaines-d-c", "Fontaines D.C.", 1, 1),  // printed "FONTAINES D.C."
-    mk("lar27-the-prodigy", "The Prodigy", 1, 1),  // printed "THE PRODIGY"
+    mk("lar27-the-killers", "The Killers", 1, 3),  // printed "THE KILLERS"
+    mk("lar27-the-neighbourhood", "The Neighbourhood", 1, 3),  // printed "THE NEIGHBOURHOOD"
+    mk("lar27-fontaines-d-c", "Fontaines D.C.", 1, 3),  // printed "FONTAINES D.C."
+    mk("lar27-the-prodigy", "The Prodigy", 1, 3),  // printed "THE PRODIGY"
     mk("lar27-dillom", "Dillom", 1, 2),  // printed "DILLOM"
     mk("lar27-malcolm-todd", "Malcolm Todd", 1, 2),  // printed "MALCOLM TODD"
     mk("lar27-raye", "RAYE", 1, 2),
@@ -67,10 +68,10 @@
     mk("lar27-sol-porro", "SOL PORRO", 1, 2),
     mk("lar27-pato-mallet", "PATO MALLET", 1, 2),
     mk("lar27-las-sombras", "LAS SOMBRAS", 1, 2),
-    mk("lar27-travis-scott", "Travis Scott", 2, 1),  // printed "TRAVIS SCOTT"
-    mk("lar27-tini-stoessel", "TINI", 2, 1),  // the Argentine singer, not the DJ tINI: see the ruling in overrides.json
-    mk("lar27-queens-of-the-stone-age", "Queens of the Stone Age", 2, 1),  // printed "QUEENS OF THE STONE AGE"
-    mk("lar27-rawayana", "Rawayana", 2, 1),  // printed "RAWAYANA"
+    mk("lar27-travis-scott", "Travis Scott", 2, 3),  // printed "TRAVIS SCOTT"
+    mk("lar27-tini-stoessel", "TINI", 2, 3),  // the Argentine singer, not the DJ tINI: see the ruling in overrides.json
+    mk("lar27-queens-of-the-stone-age", "Queens of the Stone Age", 2, 3),  // printed "QUEENS OF THE STONE AGE"
+    mk("lar27-rawayana", "Rawayana", 2, 3),  // printed "RAWAYANA"
     mk("lar27-geese", "Geese", 2, 2),  // printed "GEESE"
     mk("lar27-slayyyter", "Slayyyter", 2, 2),  // printed "SLAYYYTER"
     mk("lar27-un-poco-de-ruido", "UN POCO DE RUIDO", 2, 2),
@@ -92,9 +93,9 @@
     mk("lar27-palo", "PALO", 2, 2),
     mk("lar27-fabrizio", "FABRIZIO", 2, 2),
     mk("lar27-hellolola", "HELLOLOLA", 2, 2),
-    mk("lar27-charli-xcx", "Charli XCX", 3, 1),  // printed "CHARLI XCX"
-    mk("lar27-david-guetta", "David Guetta", 3, 1),  // printed "DAVID GUETTA"
-    mk("lar27-sombr", "Sombr", 3, 1),  // printed "SOMBR"
+    mk("lar27-charli-xcx", "Charli XCX", 3, 3),  // printed "CHARLI XCX"
+    mk("lar27-david-guetta", "David Guetta", 3, 3),  // printed "DAVID GUETTA"
+    mk("lar27-sombr", "Sombr", 3, 3),  // printed "SOMBR"
     mk("lar27-dominic-fike", "Dominic Fike", 3, 2),  // printed "DOMINIC FIKE"
     mk("lar27-cage-the-elephant", "Cage The Elephant", 3, 2),  // printed "CAGE THE ELEPHANT"
     mk("lar27-lola-young", "Lola Young", 3, 2),  // printed "LOLA YOUNG"

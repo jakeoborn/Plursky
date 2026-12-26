@@ -20,7 +20,7 @@
 //     knows the act the row uses the registry's spelling; otherwise exactly
 //     as printed. "(Club Set)", "(retro5pective)" and "(DJ)" stay on the
 //     billing, as printed. id: "veld27-" + key.
-//   - tier: 2 for the large type, 3 for the small line.
+//   - tier: 2 for the large type, 1 (opener in the app) for the small line.
 // Counts: 52 billings (44 + 8), one TBA bucket (no day split).
 //
 // ── DATES ── America/Toronto is UTC-4 (EDT) on these dates. startMs is the
@@ -86,14 +86,14 @@
     mk("veld27-youna", "Youna", 2),
     mk("veld27-zachh", "ZACHH", 2),
     mk("veld27-zedd", "Zedd", 2),
-    mk("veld27-cpark", "CPARK", 3),
-    mk("veld27-deecee-b2b-quim", "Deecee B2B Quim", 3),
-    mk("veld27-dirtyhappy", "Dirtyhappy", 3),
-    mk("veld27-lukav", "Lukav", 3),
-    mk("veld27-manzone-and-strong", "Manzone & Strong", 3),
-    mk("veld27-nader", "Nader", 3),
-    mk("veld27-nunchux", "Nunchux", 3),
-    mk("veld27-pedro", "Pedro", 3),
+    mk("veld27-cpark", "CPARK", 1),
+    mk("veld27-deecee-b2b-quim", "Deecee B2B Quim", 1),
+    mk("veld27-dirtyhappy", "Dirtyhappy", 1),
+    mk("veld27-lukav", "Lukav", 1),
+    mk("veld27-manzone-and-strong", "Manzone & Strong", 1),
+    mk("veld27-nader", "Nader", 1),
+    mk("veld27-nunchux", "Nunchux", 1),
+    mk("veld27-pedro", "Pedro", 1),
   ];
 
   const CONFIG = {

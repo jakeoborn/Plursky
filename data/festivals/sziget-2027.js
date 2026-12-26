@@ -20,7 +20,8 @@
 //   - name: one row per printed billing, in the registry's spelling where it
 //     already knows the act, otherwise as printed. id: "sz27-" + key.
 //   - tier: the "All" view lists the acts in three runs, each A–Z (five
-//     headliners, then 16, then 21); tier 1/2/3 follows those runs.
+//     headliners, then 16, then 21); tier 3/2/1 follows those runs (3 is a headliner
+//     in the app, 1 an opener).
 // Counts: Tue 8, Wed 7, Thu 15, Fri 7, Sat 5 = 42.
 //
 // ── DATES ── Europe/Budapest is UTC+2 (CEST) in August. Day boundaries are
@@ -46,10 +47,10 @@
     mk("sz27-nothing-but-thieves", "Nothing But Thieves", 1, 2),
     mk("sz27-palaye-royale", "Palaye Royale", 1, 2),
     mk("sz27-royal-blood", "Royal Blood", 1, 2),
-    mk("sz27-arielle-free", "Arielle Free", 1, 3),
-    mk("sz27-meek", "MEEK", 1, 3),
-    mk("sz27-unpeople", "unpeople", 1, 3),
-    mk("sz27-katseye", "Katseye", 2, 1),  // printed "KATSEYE"
+    mk("sz27-arielle-free", "Arielle Free", 1, 1),
+    mk("sz27-meek", "MEEK", 1, 1),
+    mk("sz27-unpeople", "unpeople", 1, 1),
+    mk("sz27-katseye", "Katseye", 2, 3),  // printed "KATSEYE"
     mk("sz27-bicep-live", "Bicep live", 2, 2),
     mk("sz27-chris-stassy", "CHRIS STASSY", 2, 2),
     mk("sz27-idles", "Idles", 2, 2),  // printed "IDLES"
@@ -58,31 +59,31 @@
     mk("sz27-tove-lo", "Tove Lo", 2, 2),
     mk("sz27-artbat", "Artbat", 3, 2),  // printed "ARTBAT"
     mk("sz27-royel-otis", "Royel Otis", 3, 2),
-    mk("sz27-adiel", "Adiel", 3, 3),
-    mk("sz27-ben-ufo", "Ben UFO", 3, 3),
-    mk("sz27-brina-knauss", "Brina Knauss", 3, 3),
-    mk("sz27-elli-acula", "Elli Acula", 3, 3),
-    mk("sz27-florence-road", "Florence Road", 3, 3),
-    mk("sz27-kasablanca", "Kasablanca", 3, 3),
-    mk("sz27-kevin-de-vries", "Kevin de Vries", 3, 3),
-    mk("sz27-ogazon", "Ogazón", 3, 3),
-    mk("sz27-perc", "Perc", 3, 3),
-    mk("sz27-quest", "Quest", 3, 3),
-    mk("sz27-randomer", "Randomer", 3, 3),
-    mk("sz27-rikas", "Rikas", 3, 3),
-    mk("sz27-villanelle", "Villanelle", 3, 3),
-    mk("sz27-joji", "Joji", 4, 1),
-    mk("sz27-pitbull", "Pitbull", 4, 1),
+    mk("sz27-adiel", "Adiel", 3, 1),
+    mk("sz27-ben-ufo", "Ben UFO", 3, 1),
+    mk("sz27-brina-knauss", "Brina Knauss", 3, 1),
+    mk("sz27-elli-acula", "Elli Acula", 3, 1),
+    mk("sz27-florence-road", "Florence Road", 3, 1),
+    mk("sz27-kasablanca", "Kasablanca", 3, 1),
+    mk("sz27-kevin-de-vries", "Kevin de Vries", 3, 1),
+    mk("sz27-ogazon", "Ogazón", 3, 1),
+    mk("sz27-perc", "Perc", 3, 1),
+    mk("sz27-quest", "Quest", 3, 1),
+    mk("sz27-randomer", "Randomer", 3, 1),
+    mk("sz27-rikas", "Rikas", 3, 1),
+    mk("sz27-villanelle", "Villanelle", 3, 1),
+    mk("sz27-joji", "Joji", 4, 3),
+    mk("sz27-pitbull", "Pitbull", 4, 3),
     mk("sz27-kelis", "Kelis", 4, 2),
     mk("sz27-mahmut-orhan", "Mahmut Orhan", 4, 2),
     mk("sz27-sofi-tukker", "Sofi Tukker", 4, 2),
-    mk("sz27-krubi", "Krúbi", 4, 3),
-    mk("sz27-peces-raros", "Peces Raros", 4, 3),
-    mk("sz27-fontaines-d-c", "Fontaines D.C.", 5, 1),
-    mk("sz27-lola-young", "Lola Young", 5, 1),
-    mk("sz27-cruz-beckham-and-the-breakers", "Cruz Beckham and The Breakers", 5, 3),  // printed "Cruz Beckham & The Breakers"
-    mk("sz27-genesis-owusu", "Genesis Owusu", 5, 3),
-    mk("sz27-radio-free-alice", "Radio Free Alice", 5, 3),
+    mk("sz27-krubi", "Krúbi", 4, 1),
+    mk("sz27-peces-raros", "Peces Raros", 4, 1),
+    mk("sz27-fontaines-d-c", "Fontaines D.C.", 5, 3),
+    mk("sz27-lola-young", "Lola Young", 5, 3),
+    mk("sz27-cruz-beckham-and-the-breakers", "Cruz Beckham and The Breakers", 5, 1),  // printed "Cruz Beckham & The Breakers"
+    mk("sz27-genesis-owusu", "Genesis Owusu", 5, 1),
+    mk("sz27-radio-free-alice", "Radio Free Alice", 5, 1),
   ];
   const day = (d, name, short) => ({ y: 2027, m: 7, d, name, short, midnightUtc: Date.UTC(2027, 7, d, -OFF, 0, 0) });
   const CONFIG = {
