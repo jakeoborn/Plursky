@@ -82,8 +82,8 @@
     "name": "Untold 2021",
     "year": 2021,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-09-09",
@@ -101,7 +101,25 @@
         "2021-09-12",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "PRO TV"
+      ],
+      "why": "A television station's slot on the main stage, not an act."
+    },
+    "billedWithoutTime": {
+      "why": "The lineup bills Lum on the Daydreaming stage on Friday, but the timetable prints no slot for the act.",
+      "sameAs": {
+        "DOC + Guests: Facem Records": "DOC+ Guest: Facem Records",
+        "Bryan Kearey": "Bryan Kearney",
+        "Claptone (Day time special show)": "Claptone Daytime Show",
+        "Anstascia & Bloem": "Anastacia & Bloem",
+        "Paul Thomas": "Aly & Fila b2b Paul Thomas",
+        "The Gang (RO)": "The Gang",
+        "Craig Connelly": "Craig Connelly & Factor B"
+      }
+    }
   },
   "untold-2019": {
     "festivalId": "untold",
