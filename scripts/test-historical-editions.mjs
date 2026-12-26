@@ -208,8 +208,8 @@ if (base && edc) {
   }
   // Lollapalooza Chile and Argentina: each lineup is a capture of the
   // festival's own site from the edition's year; another year or another site
-  // may not pass. (Every Lollapalooza Brasil year now has set times.)
-  for (const [id, other] of [["lollapalooza-chile-2016", "www.lollapaloozaar.com"], ["lollapalooza-argentina-2015", "www.lollapaloozacl.com"]]) {
+  // may not pass. (Every Lollapalooza Brasil year and Argentina 2015 now have set times.)
+  for (const [id, other] of [["lollapalooza-chile-2016", "www.lollapaloozaar.com"], ["lollapalooza-argentina-2016", "www.lollapaloozacl.com"]]) {
     const e = editions[id];
     if (!e) continue;
     const cap = m => m.provenance.captures[0], y = String(e.year);
@@ -218,15 +218,17 @@ if (base && edc) {
     mustFail(`a ${e.name} day moved off its date`, m => { m.days[1].date = `${y}-04-30`; }, e);
     mustFail(`a ${e.name} act dropped`, m => { m.artists.pop(); }, e, undefined, /artists, locked/);
   }
-  // Awakenings 2012: its lineup is the festival's own party page on
-  // awakenings.nl, captured the day after; its one day is the date it printed.
+  // Awakenings 2012: its set times are the festival's own page on
+  // awakenings.com, read as it is now, and its one day is the date it prints.
+  // (Its lineup used to be the archived party page on awakenings.nl; every
+  // Awakenings year from 2010 to 2017 now has set times.)
   const aw12 = editions["awakenings-2012"];
   if (aw12) {
-    const awCap = m => m.provenance.captures[0];
-    mustFail("an Awakenings 2012 lineup captured a year on", m => { const c = awCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2012", "/web/2013"); c.captureTimestamp = c.captureTimestamp.replace(/^2012/, "2013"); }, aw12, () => {}, /is not from 2012/);
-    mustFail("an Awakenings lineup read off another site", m => { const c = awCap(m); c.archivedUrl = c.archivedUrl.replace("www.awakenings.nl", "www.awakenings-fans.nl"); }, aw12, () => {}, /not an official awakenings property/);
+    const awUrl = (m, f) => { const c = m.provenance.captures[0]; m.provenance.source.url = f(m.provenance.source.url); c.url = f(c.url); };
+    mustFail("Awakenings 2012 set times said to be the festival's own but read off another site", m => awUrl(m, u => u.replace("www.awakenings.com", "www.awakenings-fans.nl")), aw12, () => {}, /not the festival's own site/);
+    mustFail("Awakenings 2012 set times off its own site called an article", m => { m.provenance.source.kind = "press"; }, aw12, () => {}, /is the festival's own site/);
     mustFail("an Awakenings 2012 day moved to another date", m => { m.days[0].date = "2012-07-01"; }, aw12);
-    mustFail("an Awakenings 2012 day with no billed artist", m => { for (const a of m.artists) a.appearances = a.appearances.map(({ stageId }) => ({ stageId })); }, aw12);
+    mustFail("an Awakenings 2012 billed artist with no set", m => { const id = m.artists[0].id; m.sets = m.sets.filter(x => x.artistId !== id); }, aw12);
   }
   // Ultra Europe 2013: its own /artists/ page, captured in 2013 on the
   // festival's own domain; no other site or year may pass.

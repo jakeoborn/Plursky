@@ -138,8 +138,15 @@
     "name": "Untold 2018",
     "year": 2018,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
+    "exclude": {
+      "billings": [
+        "Opening Ceremony",
+        "Closing Ceremony"
+      ],
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
     "dates": [
       [
         "2018-08-02",
@@ -164,8 +171,8 @@
     "name": "Untold 2017",
     "year": 2017,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-03",
@@ -216,8 +223,15 @@
     "name": "Untold 2015",
     "year": 2015,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
+    "billedWithoutTime": {
+      "why": "Michael Calfan is printed beside Lost Frequencies with no time of its own, and local papers print Radio Killer at both 23:45 and 04:15, so neither act is given a set time.",
+      "sameAs": {
+        "Lee Buridge": "Lee Burridge",
+        "Sunner James & Ryan Marciano": "Sunnery James & Ryan Marciano"
+      }
+    },
     "dates": [
       [
         "2015-07-30",

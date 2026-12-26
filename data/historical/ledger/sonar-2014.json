@@ -1,25 +1,25 @@
 {
   "id": "sonar-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "altafidelidad.org",
-    "url": "https://www.altafidelidad.org/sonar-2014-ultimas-incorporaciones-y-distribucion-por-dias/",
-    "title": "Sónar 2014: últimas incorporaciones y distribución por días",
-    "publisher": "AltaFidelidad.org",
-    "published": "2014-04-14",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/sonar-2014-horarios/",
+    "title": "Sónar 2014 - Horarios",
+    "publisher": "Dod Magazine",
+    "published": "2014-05-06",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "b00629535841942e222edd4c33df291885d0f4ca4df0f9b64aead52bda56d2d9",
-    "bytes": 3820
+    "sha256": "9b0f8db969e191932343034c7fc0172df632a246329926367f8fd9bb91fb2d4e",
+    "bytes": 4668
   },
   "printed": {
     "days": {
-      "1": "Jueves 12",
-      "2": "Viernes 13",
-      "3": "Sábado 14"
+      "1": "JUEVES 12",
+      "2": "VIERNES 13",
+      "3": "SÁBADO 14"
     }
   },
   "datesFrom": {
@@ -31,11 +31,68 @@
     "evidence": "https://www.catalannews.com/culture/item/109000-attend-barcelona-sonar-music-festival-featuring-massive-attack-nile-rodgers-chic-and-rudimental",
     "published": "2014-06-16"
   },
-  "note": "The completed music programme with what the article calls a provisional day-by-day split, published on 14 April 2014; later changes are not shown. Acts billed on several days (DESPACIO, Machine Variation) are listed on each.",
-  "verified": {
-    "billings": 141,
-    "inSourceText": true
+  "note": "The page prints start times only. It broke every \"DJ\" inside a name apart with its set label (\"DJ - Der\", \"2many - DJ - s\"); those six names are rejoined here.",
+  "billingSpellings": {
+    "Balagoc": "Balago",
+    "3QUIN0X": "3QUINOX"
   },
-  "stageOrder": [],
+  "billingSpellingsWhy": "The page misspells Balago (as \"Balagoc\") and 3QUINOX (with a zero); each is written as the lineup bills it.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out the installation Machine Variation, which the lineup billed; it is kept from the lineup with no set time.",
+    "sameAs": {
+      "Simian Mobile Disco «Whorl»": "Simian Mobile Disco present Whorl",
+      "Unsound presents Robert Piotrowicz": "Robert Piotrowicz Unsound",
+      "Kid Koala’s Vinyl Vaudeville 2.0": "Kid Koala presents Vinyl Vaudeville 2.0"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "altafidelidad.org",
+        "url": "https://www.altafidelidad.org/sonar-2014-ultimas-incorporaciones-y-distribucion-por-dias/",
+        "title": "Sónar 2014: últimas incorporaciones y distribución por días",
+        "publisher": "AltaFidelidad.org",
+        "published": "2014-04-14",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "b00629535841942e222edd4c33df291885d0f4ca4df0f9b64aead52bda56d2d9",
+        "bytes": 3820
+      },
+      "dates": "2014-06-12..2014-06-14",
+      "sheetSha256": "bd17f582353c8a2d2a849cdebcd3c75d18ea494f4f4f0373028ddbc4ee8de80f"
+    },
+    "acts": [
+      {
+        "billing": "Machine Variation: Bernier + Messier",
+        "day": 1
+      },
+      {
+        "billing": "Machine Variation: Bernier + Messier",
+        "day": 2
+      },
+      {
+        "billing": "Machine Variation: Bernier + Messier",
+        "day": 3
+      }
+    ]
+  },
+  "verified": {
+    "billings": 140,
+    "inSourceText": true,
+    "sets": 143
+  },
+  "stageOrder": [
+    "SonarHall",
+    "SonarVillage by Estrella Damm",
+    "SonarDôme",
+    "SonarComplex",
+    "Despacio",
+    "Mercat de les Flors",
+    "SonarClub",
+    "SonarPub",
+    "SonarLab",
+    "SonarCar",
+    "No set time found"
+  ],
   "dropped": []
 }

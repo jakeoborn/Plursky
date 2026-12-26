@@ -1,24 +1,23 @@
 {
   "id": "awakenings-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "3voor12.vpro.nl",
-    "url": "https://3voor12.vpro.nl/artikelen/hooikoorts-awakenings-2015-maakt-hele-programma-bekend",
-    "title": "Hooikoorts: Awakenings 2015 maakt hele programma bekend",
-    "publisher": "VPRO 3voor12",
-    "published": "2015-01-23",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "festival_site",
+    "site": "awakenings.com",
+    "url": "https://www.awakenings.com/en/events/2015/06/awakenings-festival-2015-day-one/2272/",
+    "title": "Awakenings Festival 2015 Day One",
+    "publisher": "awakenings.com",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "0ff59b4fd59035cc40b29ac8822dd7b0ffdb0d7de5912e287d99114ca35d63ed",
-    "bytes": 2499
+    "sha256": "617d09be2acfc58b8ae742f68d61e36829fb87b3f747db09449296d60a66001b",
+    "bytes": 3536
   },
   "printed": {
     "days": {
-      "1": "LINE-UP ZATERDAG",
-      "2": "LINE-UP ZONDAG"
+      "1": "Saturday June 27 2015",
+      "2": "Sunday June 28 2015"
     }
   },
   "datesFrom": {
@@ -30,20 +29,26 @@
     "evidence": "https://www.partyscene.nl/interviews/161607/rocco-veenboer-awakenings-gewoon-effe-lekker-doorpakken",
     "published": "2015-07-03"
   },
-  "note": "The full lineup by day and area as announced on 23 January 2015; later changes (such as the Sunday hard-techno area added afterwards) are not shown.",
+  "note": "Each day has its own page on the same site; the second is https://www.awakenings.com/en/events/2015/06/awakenings-festival-2015-day-two/2276/",
   "verified": {
-    "billings": 93,
-    "inSourceText": true
+    "billings": 102,
+    "inSourceText": true,
+    "sets": 110
   },
   "stageOrder": [
-    "Area A",
-    "Area B",
-    "Area C",
     "Area V",
     "Area W",
     "Area X",
     "Area Y",
-    "Area Z"
+    "Area Z (15 Years of Awakenings Festival)",
+    "Area A",
+    "Area B",
+    "Area C",
+    "Area V (Drumcode)",
+    "Area Y (Minus)",
+    "Area Z (Electric Deluxe)",
+    "Area C (Joris Voorn & Friends)",
+    "Area B (Hard techno)"
   ],
   "dropped": []
 }

@@ -4,8 +4,8 @@
  "name": "Untold 2017",
  "year": 2017,
  "timezone": "Europe/Bucharest",
- "rolloverHour": 6,
- "completeness": "lineup_only",
+ "rolloverHour": 9,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -28,45 +28,47 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "untold-2017:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "untold-2017:galaxy-by-telekom",
+   "name": "Galaxy by Telekom"
+  },
+  {
+   "id": "untold-2017:daydreaming-by-kaufland",
+   "name": "DayDreaming by Kaufland"
+  },
+  {
+   "id": "untold-2017:forest-by-bt-live",
+   "name": "Forest by BT Live"
+  },
+  {
+   "id": "untold-2017:alchemy-by-absolut",
+   "name": "Alchemy by Absolut"
+  },
+  {
+   "id": "untold-2017:summerhouse-stage",
+   "name": "Summerhouse Stage"
+  },
+  {
+   "id": "untold-2017:elements-by-ursus",
+   "name": "Elements by Ursus"
+  },
+  {
+   "id": "untold-2017:origin-stage",
+   "name": "Origin Stage"
+  }
+ ],
  "artists": [
   {
-   "id": "untold-2017:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
+   "id": "untold-2017:alma",
+   "name": "ALMA",
+   "key": "alma",
    "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "untold-2017:axwell-and-ingrosso",
-   "name": "Axwell&Ingrosso",
-   "key": "axwell-and-ingrosso",
-   "performers": [
-    "axwell-and-ingrosso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "untold-2017:m",
-   "name": "MØ",
-   "key": "m",
-   "performers": [
-    "m"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "alma"
    ]
   },
   {
@@ -75,11 +77,22 @@
    "key": "charli-xcx",
    "performers": [
     "charli-xcx"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:m",
+   "name": "MØ",
+   "key": "m",
+   "performers": [
+    "m"
+   ]
+  },
+  {
+   "id": "untold-2017:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
    ]
   },
   {
@@ -88,24 +101,62 @@
    "key": "dillon-francis",
    "performers": [
     "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:axwell-ingrosso",
+   "name": "Axwell /\\ Ingrosso",
+   "key": "axwell-ingrosso",
+   "performers": [
+    "axwell-ingrosso"
+   ]
+  },
+  {
+   "id": "untold-2017:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "untold-2017:gta",
+   "name": "GTA",
+   "key": "gta",
+   "performers": [
+    "gta"
+   ]
+  },
+  {
+   "id": "untold-2017:the-model",
+   "name": "The Model",
+   "key": "the-model",
+   "performers": [
+    "the-model"
+   ]
+  },
+  {
+   "id": "untold-2017:dana-ruh",
+   "name": "Dana Ruh",
+   "key": "dana-ruh",
+   "performers": [
+    "dana-ruh"
    ]
   },
   {
    "id": "untold-2017:sven-vath",
-   "name": "Sven Vath",
+   "name": "Sven Väth",
    "key": "sven-vath",
    "performers": [
     "sven-vath"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:ilario-alicante",
+   "name": "Ilario Alicante",
+   "key": "ilario-alicante",
+   "performers": [
+    "ilario-alicante"
    ]
   },
   {
@@ -114,50 +165,382 @@
    "key": "dubfire",
    "performers": [
     "dubfire"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "untold-2017:ellie-goulding",
-   "name": "Ellie Goulding",
-   "key": "ellie-goulding",
+   "id": "untold-2017:vlad-bretan",
+   "name": "Vlad Bretan",
+   "key": "vlad-bretan",
    "performers": [
-    "ellie-goulding"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vlad-bretan"
    ]
   },
   {
-   "id": "untold-2017:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas&Like Mike",
-   "key": "dimitri-vegas-and-like-mike",
+   "id": "untold-2017:cristu",
+   "name": "Cristu",
+   "key": "cristu",
    "performers": [
-    "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cristu"
    ]
   },
   {
-   "id": "untold-2017:tujamo",
-   "name": "Tujamo",
-   "key": "tujamo",
+   "id": "untold-2017:mazde",
+   "name": "Mazde",
+   "key": "mazde",
    "performers": [
-    "tujamo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "mazde"
+   ]
+  },
+  {
+   "id": "untold-2017:nightmares-on-wax",
+   "name": "Nightmares on Wax",
+   "key": "nightmares-on-wax",
+   "performers": [
+    "nightmares-on-wax"
+   ]
+  },
+  {
+   "id": "untold-2017:black-coffee",
+   "name": "Black Coffee",
+   "key": "black-coffee",
+   "performers": [
+    "black-coffee"
+   ]
+  },
+  {
+   "id": "untold-2017:culoe-de-song",
+   "name": "Culoe de Song",
+   "key": "culoe-de-song",
+   "performers": [
+    "culoe-de-song"
+   ]
+  },
+  {
+   "id": "untold-2017:danaga",
+   "name": "Danaga",
+   "key": "danaga",
+   "performers": [
+    "danaga"
+   ]
+  },
+  {
+   "id": "untold-2017:digital-selekta",
+   "name": "Digital Selekta",
+   "key": "digital-selekta",
+   "performers": [
+    "digital-selekta"
+   ]
+  },
+  {
+   "id": "untold-2017:dancehall-tradition",
+   "name": "Dancehall Tradition",
+   "key": "dancehall-tradition",
+   "performers": [
+    "dancehall-tradition"
+   ]
+  },
+  {
+   "id": "untold-2017:sentinel-sound",
+   "name": "Sentinel Sound",
+   "key": "sentinel-sound",
+   "performers": [
+    "sentinel-sound"
+   ]
+  },
+  {
+   "id": "untold-2017:baba-dochia",
+   "name": "Baba Dochia",
+   "key": "baba-dochia",
+   "performers": [
+    "baba-dochia"
+   ]
+  },
+  {
+   "id": "untold-2017:funcubello",
+   "name": "FunCuBello",
+   "key": "funcubello",
+   "performers": [
+    "funcubello"
+   ]
+  },
+  {
+   "id": "untold-2017:jazzybit",
+   "name": "JazzyBIT",
+   "key": "jazzybit",
+   "performers": [
+    "jazzybit"
+   ]
+  },
+  {
+   "id": "untold-2017:otherside",
+   "name": "Otherside",
+   "key": "otherside",
+   "performers": [
+    "otherside"
+   ]
+  },
+  {
+   "id": "untold-2017:asian-dub-foundation",
+   "name": "Asian Dub Foundation",
+   "key": "asian-dub-foundation",
+   "performers": [
+    "asian-dub-foundation"
+   ]
+  },
+  {
+   "id": "untold-2017:made-from-scratch-and-cumicu-ais-the-chef",
+   "name": "Made from Scratch & Cumicu + AIS the Chef",
+   "key": "made-from-scratch-and-cumicu-ais-the-chef",
+   "performers": [
+    "made-from-scratch-and-cumicu-ais-the-chef"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-vasile",
+   "name": "DJ Vasile",
+   "key": "dj-vasile",
+   "performers": [
+    "dj-vasile"
+   ]
+  },
+  {
+   "id": "untold-2017:jeru-the-damaja",
+   "name": "Jeru the Damaja",
+   "key": "jeru-the-damaja",
+   "performers": [
+    "jeru-the-damaja"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-krush",
+   "name": "DJ Krush",
+   "key": "dj-krush",
+   "performers": [
+    "dj-krush"
+   ]
+  },
+  {
+   "id": "untold-2017:ctc",
+   "name": "CTC",
+   "key": "ctc",
+   "performers": [
+    "ctc"
+   ]
+  },
+  {
+   "id": "untold-2017:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "untold-2017:black-sun-empire",
+   "name": "Black Sun Empire",
+   "key": "black-sun-empire",
+   "performers": [
+    "black-sun-empire"
+   ]
+  },
+  {
+   "id": "untold-2017:artrax",
+   "name": "Artrax",
+   "key": "artrax",
+   "performers": [
+    "artrax"
+   ]
+  },
+  {
+   "id": "untold-2017:gemini-bros",
+   "name": "Gemini Bros",
+   "key": "gemini-bros",
+   "performers": [
+    "gemini-bros"
+   ]
+  },
+  {
+   "id": "untold-2017:mall-grab",
+   "name": "Mall Grab",
+   "key": "mall-grab",
+   "performers": [
+    "mall-grab"
+   ]
+  },
+  {
+   "id": "untold-2017:mike-servito",
+   "name": "Mike Servito",
+   "key": "mike-servito",
+   "performers": [
+    "mike-servito"
+   ]
+  },
+  {
+   "id": "untold-2017:mc-aurica-and-pelin",
+   "name": "MC Aurica & Pelin",
+   "key": "mc-aurica-and-pelin",
+   "performers": [
+    "mc-aurica-and-pelin"
+   ]
+  },
+  {
+   "id": "untold-2017:cristian-daniel",
+   "name": "Cristian Daniel",
+   "key": "cristian-daniel",
+   "performers": [
+    "cristian-daniel"
+   ]
+  },
+  {
+   "id": "untold-2017:u-gin",
+   "name": "U-gin",
+   "key": "u-gin",
+   "performers": [
+    "u-gin"
+   ]
+  },
+  {
+   "id": "untold-2017:gabriel-ixea",
+   "name": "Gabriel IXEA",
+   "key": "gabriel-ixea",
+   "performers": [
+    "gabriel-ixea"
+   ]
+  },
+  {
+   "id": "untold-2017:jay-ko",
+   "name": "Jay Ko",
+   "key": "jay-ko",
+   "performers": [
+    "jay-ko"
+   ]
+  },
+  {
+   "id": "untold-2017:andrei-rizo",
+   "name": "Andrei Rizo",
+   "key": "andrei-rizo",
+   "performers": [
+    "andrei-rizo"
+   ]
+  },
+  {
+   "id": "untold-2017:mistor",
+   "name": "Mistor",
+   "key": "mistor",
+   "performers": [
+    "mistor"
+   ]
+  },
+  {
+   "id": "untold-2017:yamina",
+   "name": "Yamina",
+   "key": "yamina",
+   "performers": [
+    "yamina"
+   ]
+  },
+  {
+   "id": "untold-2017:jack-perry",
+   "name": "Jack Perry",
+   "key": "jack-perry",
+   "performers": [
+    "jack-perry"
+   ]
+  },
+  {
+   "id": "untold-2017:jose-maria-ramon",
+   "name": "Jose Maria Ramon",
+   "key": "jose-maria-ramon",
+   "performers": [
+    "jose-maria-ramon"
+   ]
+  },
+  {
+   "id": "untold-2017:paul-damixie",
+   "name": "Paul Damixie",
+   "key": "paul-damixie",
+   "performers": [
+    "paul-damixie"
+   ]
+  },
+  {
+   "id": "untold-2017:nusha",
+   "name": "Nusha",
+   "key": "nusha",
+   "performers": [
+    "nusha"
+   ]
+  },
+  {
+   "id": "untold-2017:impera",
+   "name": "Impera",
+   "key": "impera",
+   "performers": [
+    "impera"
+   ]
+  },
+  {
+   "id": "untold-2017:whodo",
+   "name": "Whodo",
+   "key": "whodo",
+   "performers": [
+    "whodo"
+   ]
+  },
+  {
+   "id": "untold-2017:nick-havsen",
+   "name": "Nick Havsen",
+   "key": "nick-havsen",
+   "performers": [
+    "nick-havsen"
+   ]
+  },
+  {
+   "id": "untold-2017:maestros-del-ritmo",
+   "name": "Maestros del Ritmo",
+   "key": "maestros-del-ritmo",
+   "performers": [
+    "maestros-del-ritmo"
+   ]
+  },
+  {
+   "id": "untold-2017:sublee",
+   "name": "Sublee",
+   "key": "sublee",
+   "performers": [
+    "sublee"
+   ]
+  },
+  {
+   "id": "untold-2017:cristi-cons",
+   "name": "Cristi Cons",
+   "key": "cristi-cons",
+   "performers": [
+    "cristi-cons"
+   ]
+  },
+  {
+   "id": "untold-2017:vlad-caia",
+   "name": "Vlad Caia",
+   "key": "vlad-caia",
+   "performers": [
+    "vlad-caia"
+   ]
+  },
+  {
+   "id": "untold-2017:vincentiulian",
+   "name": "VincentIulian",
+   "key": "vincentiulian",
+   "performers": [
+    "vincentiulian"
+   ]
+  },
+  {
+   "id": "untold-2017:elle-exxe",
+   "name": "Elle Exxe",
+   "key": "elle-exxe",
+   "performers": [
+    "elle-exxe"
    ]
   },
   {
@@ -166,24 +549,22 @@
    "key": "jasmine-thompson",
    "performers": [
     "jasmine-thompson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "untold-2017:don-diablo",
-   "name": "Don Diablo",
-   "key": "don-diablo",
+   "id": "untold-2017:vama",
+   "name": "Vama",
+   "key": "vama",
    "performers": [
-    "don-diablo"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "vama"
+   ]
+  },
+  {
+   "id": "untold-2017:ellie-goulding",
+   "name": "Ellie Goulding",
+   "key": "ellie-goulding",
+   "performers": [
+    "ellie-goulding"
    ]
   },
   {
@@ -192,50 +573,422 @@
    "key": "lost-frequencies",
    "performers": [
     "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "untold-2017:solomon",
-   "name": "Solomon",
-   "key": "solomon",
+   "id": "untold-2017:don-diablo",
+   "name": "Don Diablo",
+   "key": "don-diablo",
    "performers": [
-    "solomon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "don-diablo"
    ]
   },
   {
-   "id": "untold-2017:armin-van-buuren",
-   "name": "Armin van Buuren",
-   "key": "armin-van-buuren",
+   "id": "untold-2017:dimitri-vegas-and-like-mike",
+   "name": "Dimitri Vegas & Like Mike",
+   "key": "dimitri-vegas-and-like-mike",
    "performers": [
-    "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dimitri-vegas-and-like-mike"
    ]
   },
   {
-   "id": "untold-2017:marshmello",
-   "name": "Marshmello",
-   "key": "marshmello",
+   "id": "untold-2017:tujamo",
+   "name": "Tujamo",
+   "key": "tujamo",
    "performers": [
-    "marshmello"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "tujamo"
+   ]
+  },
+  {
+   "id": "untold-2017:flooder",
+   "name": "Flooder",
+   "key": "flooder",
+   "performers": [
+    "flooder"
+   ]
+  },
+  {
+   "id": "untold-2017:johannes-brecht",
+   "name": "Johannes Brecht",
+   "key": "johannes-brecht",
+   "performers": [
+    "johannes-brecht"
+   ]
+  },
+  {
+   "id": "untold-2017:solomun",
+   "name": "Solomun",
+   "key": "solomun",
+   "performers": [
+    "solomun"
+   ]
+  },
+  {
+   "id": "untold-2017:kollektiv-turmstrasse",
+   "name": "Kollektiv Turmstrasse",
+   "key": "kollektiv-turmstrasse",
+   "performers": [
+    "kollektiv-turmstrasse"
+   ]
+  },
+  {
+   "id": "untold-2017:ntfo",
+   "name": "NTFO",
+   "key": "ntfo",
+   "performers": [
+    "ntfo"
+   ]
+  },
+  {
+   "id": "untold-2017:digital-love",
+   "name": "Digital Love",
+   "key": "digital-love",
+   "performers": [
+    "digital-love"
+   ]
+  },
+  {
+   "id": "untold-2017:soundopamine",
+   "name": "Soundopamine",
+   "key": "soundopamine",
+   "performers": [
+    "soundopamine"
+   ]
+  },
+  {
+   "id": "untold-2017:begun",
+   "name": "Begun",
+   "key": "begun",
+   "performers": [
+    "begun"
+   ]
+  },
+  {
+   "id": "untold-2017:stavorz-live",
+   "name": "Stavorz LIVE",
+   "key": "stavorz-live",
+   "performers": [
+    "stavorz-live"
+   ]
+  },
+  {
+   "id": "untold-2017:nu",
+   "name": "NU",
+   "key": "nu",
+   "performers": [
+    "nu"
+   ]
+  },
+  {
+   "id": "untold-2017:rampue",
+   "name": "Rampue",
+   "key": "rampue",
+   "performers": [
+    "rampue"
+   ]
+  },
+  {
+   "id": "untold-2017:stavorz-dj-set",
+   "name": "Stavorz DJ SET",
+   "key": "stavorz-dj-set",
+   "performers": [
+    "stavorz-dj-set"
+   ]
+  },
+  {
+   "id": "untold-2017:vru-dubz",
+   "name": "VRU DUBZ",
+   "key": "vru-dubz",
+   "performers": [
+    "vru-dubz"
+   ]
+  },
+  {
+   "id": "untold-2017:genmaica",
+   "name": "Genmaica",
+   "key": "genmaica",
+   "performers": [
+    "genmaica"
+   ]
+  },
+  {
+   "id": "untold-2017:lampa-dread",
+   "name": "Lampa Dread",
+   "key": "lampa-dread",
+   "performers": [
+    "lampa-dread"
+   ]
+  },
+  {
+   "id": "untold-2017:mariana-preda",
+   "name": "Mariana Preda",
+   "key": "mariana-preda",
+   "performers": [
+    "mariana-preda"
+   ]
+  },
+  {
+   "id": "untold-2017:lee-scratch-perry-and-mad-professor",
+   "name": "Lee Scratch Perry & Mad Professor",
+   "key": "lee-scratch-perry-and-mad-professor",
+   "performers": [
+    "lee-scratch-perry-and-mad-professor"
+   ]
+  },
+  {
+   "id": "untold-2017:lucia-and-muse-quartet",
+   "name": "Lucia & Muse Quartet",
+   "key": "lucia-and-muse-quartet",
+   "performers": [
+    "lucia-and-muse-quartet"
+   ]
+  },
+  {
+   "id": "untold-2017:moonlight-breakfast",
+   "name": "Moonlight Breakfast",
+   "key": "moonlight-breakfast",
+   "performers": [
+    "moonlight-breakfast"
+   ]
+  },
+  {
+   "id": "untold-2017:waldeck",
+   "name": "Waldeck",
+   "key": "waldeck",
+   "performers": [
+    "waldeck"
+   ]
+  },
+  {
+   "id": "untold-2017:zo",
+   "name": "ZO",
+   "key": "zo",
+   "performers": [
+    "zo"
+   ]
+  },
+  {
+   "id": "untold-2017:nimeni-altu",
+   "name": "Nimeni Altu",
+   "key": "nimeni-altu",
+   "performers": [
+    "nimeni-altu"
+   ]
+  },
+  {
+   "id": "untold-2017:roots-manuva",
+   "name": "Roots Manuva",
+   "key": "roots-manuva",
+   "performers": [
+    "roots-manuva"
+   ]
+  },
+  {
+   "id": "untold-2017:talib-kweli",
+   "name": "Talib Kweli",
+   "key": "talib-kweli",
+   "performers": [
+    "talib-kweli"
+   ]
+  },
+  {
+   "id": "untold-2017:deliric-and-silent-strike",
+   "name": "Deliric & Silent Strike",
+   "key": "deliric-and-silent-strike",
+   "performers": [
+    "deliric-and-silent-strike"
+   ]
+  },
+  {
+   "id": "untold-2017:camo-and-krooked",
+   "name": "Camo & Krooked",
+   "key": "camo-and-krooked",
+   "performers": [
+    "camo-and-krooked"
+   ]
+  },
+  {
+   "id": "untold-2017:chase-and-status-dj-set",
+   "name": "Chase and Status DJ SET",
+   "key": "chase-and-status-dj-set",
+   "performers": [
+    "chase-and-status-dj-set"
+   ]
+  },
+  {
+   "id": "untold-2017:paul-popa",
+   "name": "Paul Popa",
+   "key": "paul-popa",
+   "performers": [
+    "paul-popa"
+   ]
+  },
+  {
+   "id": "untold-2017:shanti-celeste",
+   "name": "Shanti Celeste",
+   "key": "shanti-celeste",
+   "performers": [
+    "shanti-celeste"
+   ]
+  },
+  {
+   "id": "untold-2017:bambounou",
+   "name": "Bambounou",
+   "key": "bambounou",
+   "performers": [
+    "bambounou"
+   ]
+  },
+  {
+   "id": "untold-2017:mandar",
+   "name": "Mandar",
+   "key": "mandar",
+   "performers": [
+    "mandar"
+   ]
+  },
+  {
+   "id": "untold-2017:bross",
+   "name": "Bross",
+   "key": "bross",
+   "performers": [
+    "bross"
+   ]
+  },
+  {
+   "id": "untold-2017:dobrikan",
+   "name": "Dobrikan",
+   "key": "dobrikan",
+   "performers": [
+    "dobrikan"
+   ]
+  },
+  {
+   "id": "untold-2017:moonsound",
+   "name": "MoonSound",
+   "key": "moonsound",
+   "performers": [
+    "moonsound"
+   ]
+  },
+  {
+   "id": "untold-2017:midi-culture",
+   "name": "Midi Culture",
+   "key": "midi-culture",
+   "performers": [
+    "midi-culture"
+   ]
+  },
+  {
+   "id": "untold-2017:pascal-junior",
+   "name": "Pascal Junior",
+   "key": "pascal-junior",
+   "performers": [
+    "pascal-junior"
+   ]
+  },
+  {
+   "id": "untold-2017:gully",
+   "name": "Gully",
+   "key": "gully",
+   "performers": [
+    "gully"
+   ]
+  },
+  {
+   "id": "untold-2017:toygun",
+   "name": "Toygun",
+   "key": "toygun",
+   "performers": [
+    "toygun"
+   ]
+  },
+  {
+   "id": "untold-2017:mano-and-azteca",
+   "name": "Mano & Azteca",
+   "key": "mano-and-azteca",
+   "performers": [
+    "mano-and-azteca"
+   ]
+  },
+  {
+   "id": "untold-2017:adrian-eftimie",
+   "name": "Adrian Eftimie",
+   "key": "adrian-eftimie",
+   "performers": [
+    "adrian-eftimie"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-optick",
+   "name": "DJ Optick",
+   "key": "dj-optick",
+   "performers": [
+    "dj-optick"
+   ]
+  },
+  {
+   "id": "untold-2017:rosario-internullo",
+   "name": "Rosario Internullo",
+   "key": "rosario-internullo",
+   "performers": [
+    "rosario-internullo"
+   ]
+  },
+  {
+   "id": "untold-2017:sllash-and-dope",
+   "name": "Sllash & Dope",
+   "key": "sllash-and-dope",
+   "performers": [
+    "sllash-and-dope"
+   ]
+  },
+  {
+   "id": "untold-2017:emi",
+   "name": "Emi",
+   "key": "emi",
+   "performers": [
+    "emi"
+   ]
+  },
+  {
+   "id": "untold-2017:kozo",
+   "name": "Kozo",
+   "key": "kozo",
+   "performers": [
+    "kozo"
+   ]
+  },
+  {
+   "id": "untold-2017:dan-andrei",
+   "name": "Dan Andrei",
+   "key": "dan-andrei",
+   "performers": [
+    "dan-andrei"
+   ]
+  },
+  {
+   "id": "untold-2017:melodie",
+   "name": "Melodie",
+   "key": "melodie",
+   "performers": [
+    "melodie"
+   ]
+  },
+  {
+   "id": "untold-2017:subcarpati",
+   "name": "Subcarpati",
+   "key": "subcarpati",
+   "performers": [
+    "subcarpati"
+   ]
+  },
+  {
+   "id": "untold-2017:era-istrefi",
+   "name": "Era Istrefi",
+   "key": "era-istrefi",
+   "performers": [
+    "era-istrefi"
    ]
   },
   {
@@ -244,11 +997,6 @@
    "key": "tinie-tempah",
    "performers": [
     "tinie-tempah"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -257,24 +1005,14 @@
    "key": "hurts",
    "performers": [
     "hurts"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
    "id": "untold-2017:sunnery-james-and-ryan-marciano",
-   "name": "Sunnery James&Ryan Marciano",
+   "name": "Sunnery James & Ryan Marciano",
    "key": "sunnery-james-and-ryan-marciano",
    "performers": [
     "sunnery-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -283,11 +1021,46 @@
    "key": "sander-van-doorn",
    "performers": [
     "sander-van-doorn"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:marshmello",
+   "name": "Marshmello",
+   "key": "marshmello",
+   "performers": [
+    "marshmello"
+   ]
+  },
+  {
+   "id": "untold-2017:armin-van-buuren",
+   "name": "Armin Van Buuren",
+   "key": "armin-van-buuren",
+   "performers": [
+    "armin-van-buuren"
+   ]
+  },
+  {
+   "id": "untold-2017:primarie",
+   "name": "Primarie",
+   "key": "primarie",
+   "performers": [
+    "primarie"
+   ]
+  },
+  {
+   "id": "untold-2017:premiesku",
+   "name": "Premiesku",
+   "key": "premiesku",
+   "performers": [
+    "premiesku"
+   ]
+  },
+  {
+   "id": "untold-2017:steve-bug",
+   "name": "Steve Bug",
+   "key": "steve-bug",
+   "performers": [
+    "steve-bug"
    ]
   },
   {
@@ -296,11 +1069,6 @@
    "key": "loco-dice",
    "performers": [
     "loco-dice"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -309,11 +1077,142 @@
    "key": "chris-liebing",
    "performers": [
     "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:dodo",
+   "name": "Dodo",
+   "key": "dodo",
+   "performers": [
+    "dodo"
+   ]
+  },
+  {
+   "id": "untold-2017:akos",
+   "name": "Akos",
+   "key": "akos",
+   "performers": [
+    "akos"
+   ]
+  },
+  {
+   "id": "untold-2017:lum",
+   "name": "LUM",
+   "key": "lum",
+   "performers": [
+    "lum"
+   ]
+  },
+  {
+   "id": "untold-2017:parra-for-cuva",
+   "name": "Parra for Cuva",
+   "key": "parra-for-cuva",
+   "performers": [
+    "parra-for-cuva"
+   ]
+  },
+  {
+   "id": "untold-2017:blond-ish",
+   "name": "Blond:ish",
+   "key": "blond-ish",
+   "performers": [
+    "blond-ish"
+   ]
+  },
+  {
+   "id": "untold-2017:satori-live",
+   "name": "Satori LIVE",
+   "key": "satori-live",
+   "performers": [
+    "satori-live"
+   ]
+  },
+  {
+   "id": "untold-2017:viken-arman",
+   "name": "Viken Arman",
+   "key": "viken-arman",
+   "performers": [
+    "viken-arman"
+   ]
+  },
+  {
+   "id": "untold-2017:marwan",
+   "name": "Marwan",
+   "key": "marwan",
+   "performers": [
+    "marwan"
+   ]
+  },
+  {
+   "id": "untold-2017:monsoon",
+   "name": "Monsoon",
+   "key": "monsoon",
+   "performers": [
+    "monsoon"
+   ]
+  },
+  {
+   "id": "untold-2017:vibronics-and-madu-messenger",
+   "name": "Vibronics & Madu Messenger",
+   "key": "vibronics-and-madu-messenger",
+   "performers": [
+    "vibronics-and-madu-messenger"
+   ]
+  },
+  {
+   "id": "untold-2017:essential-notes",
+   "name": "Essential Notes",
+   "key": "essential-notes",
+   "performers": [
+    "essential-notes"
+   ]
+  },
+  {
+   "id": "untold-2017:nopame",
+   "name": "Nopame",
+   "key": "nopame",
+   "performers": [
+    "nopame"
+   ]
+  },
+  {
+   "id": "untold-2017:cuantune",
+   "name": "Cuantune",
+   "key": "cuantune",
+   "performers": [
+    "cuantune"
+   ]
+  },
+  {
+   "id": "untold-2017:alexandrina",
+   "name": "Alexandrina",
+   "key": "alexandrina",
+   "performers": [
+    "alexandrina"
+   ]
+  },
+  {
+   "id": "untold-2017:village",
+   "name": "Village",
+   "key": "village",
+   "performers": [
+    "village"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-vadim",
+   "name": "DJ Vadim",
+   "key": "dj-vadim",
+   "performers": [
+    "dj-vadim"
+   ]
+  },
+  {
+   "id": "untold-2017:satra-benz",
+   "name": "Satra Benz",
+   "key": "satra-benz",
+   "performers": [
+    "satra-benz"
    ]
   },
   {
@@ -322,76 +1221,254 @@
    "key": "grasu-xxl",
    "performers": [
     "grasu-xxl"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "untold-2017:martin-garrix",
-   "name": "Martin Garrix",
-   "key": "martin-garrix",
+   "id": "untold-2017:onyx",
+   "name": "ONYX",
+   "key": "onyx",
    "performers": [
-    "martin-garrix"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "onyx"
    ]
   },
   {
-   "id": "untold-2017:afrojack",
-   "name": "Afrojack",
-   "key": "afrojack",
+   "id": "untold-2017:dub-fx-and-mr-woodnote",
+   "name": "Dub FX & MR Woodnote",
+   "key": "dub-fx-and-mr-woodnote",
    "performers": [
-    "afrojack"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "dub-fx-and-mr-woodnote"
    ]
   },
   {
-   "id": "untold-2017:steve-aoki",
-   "name": "Steve Aoki",
-   "key": "steve-aoki",
+   "id": "untold-2017:sigma-dj-set",
+   "name": "Sigma DJ SET",
+   "key": "sigma-dj-set",
    "performers": [
-    "steve-aoki"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "sigma-dj-set"
    ]
   },
   {
-   "id": "untold-2017:alan-walker",
-   "name": "Alan Walker",
-   "key": "alan-walker",
+   "id": "untold-2017:angel",
+   "name": "Angel",
+   "key": "angel",
    "performers": [
-    "alan-walker"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "angel"
    ]
   },
   {
-   "id": "untold-2017:example-and-dj-wire",
-   "name": "Example&DJ Wire",
-   "key": "example-and-dj-wire",
+   "id": "untold-2017:eliphino",
+   "name": "Eliphino",
+   "key": "eliphino",
    "performers": [
-    "example-and-dj-wire"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "eliphino"
+   ]
+  },
+  {
+   "id": "untold-2017:roger-sanchez",
+   "name": "Roger Sanchez",
+   "key": "roger-sanchez",
+   "performers": [
+    "roger-sanchez"
+   ]
+  },
+  {
+   "id": "untold-2017:captain-midnight",
+   "name": "Captain Midnight",
+   "key": "captain-midnight",
+   "performers": [
+    "captain-midnight"
+   ]
+  },
+  {
+   "id": "untold-2017:bogdan-popoviciu",
+   "name": "Bogdan Popoviciu",
+   "key": "bogdan-popoviciu",
+   "performers": [
+    "bogdan-popoviciu"
+   ]
+  },
+  {
+   "id": "untold-2017:chris-robert",
+   "name": "Chris Robert",
+   "key": "chris-robert",
+   "performers": [
+    "chris-robert"
+   ]
+  },
+  {
+   "id": "untold-2017:alyo-and-krystyano",
+   "name": "Alyo & Krystyano",
+   "key": "alyo-and-krystyano",
+   "performers": [
+    "alyo-and-krystyano"
+   ]
+  },
+  {
+   "id": "untold-2017:liviu-hodor",
+   "name": "Liviu Hodor",
+   "key": "liviu-hodor",
+   "performers": [
+    "liviu-hodor"
+   ]
+  },
+  {
+   "id": "untold-2017:marius-onuc",
+   "name": "Marius Onuc",
+   "key": "marius-onuc",
+   "performers": [
+    "marius-onuc"
+   ]
+  },
+  {
+   "id": "untold-2017:arias",
+   "name": "Arias",
+   "key": "arias",
+   "performers": [
+    "arias"
+   ]
+  },
+  {
+   "id": "untold-2017:moses-and-nuno",
+   "name": "Moses & Nuno",
+   "key": "moses-and-nuno",
+   "performers": [
+    "moses-and-nuno"
+   ]
+  },
+  {
+   "id": "untold-2017:steff-da-campo",
+   "name": "Steff da Campo",
+   "key": "steff-da-campo",
+   "performers": [
+    "steff-da-campo"
+   ]
+  },
+  {
+   "id": "untold-2017:dr-kucho",
+   "name": "Dr. Kucho!",
+   "key": "dr-kucho",
+   "performers": [
+    "dr-kucho"
+   ]
+  },
+  {
+   "id": "untold-2017:kristian-nairn",
+   "name": "Kristian Nairn",
+   "key": "kristian-nairn",
+   "performers": [
+    "kristian-nairn"
+   ]
+  },
+  {
+   "id": "untold-2017:tom-novy",
+   "name": "Tom Novy",
+   "key": "tom-novy",
+   "performers": [
+    "tom-novy"
+   ]
+  },
+  {
+   "id": "untold-2017:manuel-riva",
+   "name": "Manuel Riva",
+   "key": "manuel-riva",
+   "performers": [
+    "manuel-riva"
+   ]
+  },
+  {
+   "id": "untold-2017:daniele-tignino",
+   "name": "Daniele Tignino",
+   "key": "daniele-tignino",
+   "performers": [
+    "daniele-tignino"
+   ]
+  },
+  {
+   "id": "untold-2017:sean-jay-dee",
+   "name": "Sean Jay Dee",
+   "key": "sean-jay-dee",
+   "performers": [
+    "sean-jay-dee"
+   ]
+  },
+  {
+   "id": "untold-2017:chipah",
+   "name": "Chipah",
+   "key": "chipah",
+   "performers": [
+    "chipah"
+   ]
+  },
+  {
+   "id": "untold-2017:hyptonix",
+   "name": "Hyptonix",
+   "key": "hyptonix",
+   "performers": [
+    "hyptonix"
+   ]
+  },
+  {
+   "id": "untold-2017:diferit",
+   "name": "Diferit",
+   "key": "diferit",
+   "performers": [
+    "diferit"
+   ]
+  },
+  {
+   "id": "untold-2017:funk-e",
+   "name": "Funk-E",
+   "key": "funk-e",
+   "performers": [
+    "funk-e"
+   ]
+  },
+  {
+   "id": "untold-2017:xandru",
+   "name": "Xandru",
+   "key": "xandru",
+   "performers": [
+    "xandru"
+   ]
+  },
+  {
+   "id": "untold-2017:andrei-ciubuc",
+   "name": "Andrei Ciubuc",
+   "key": "andrei-ciubuc",
+   "performers": [
+    "andrei-ciubuc"
+   ]
+  },
+  {
+   "id": "untold-2017:costin-rp",
+   "name": "Costin RP",
+   "key": "costin-rp",
+   "performers": [
+    "costin-rp"
+   ]
+  },
+  {
+   "id": "untold-2017:marius-iorga",
+   "name": "Marius Iorga",
+   "key": "marius-iorga",
+   "performers": [
+    "marius-iorga"
+   ]
+  },
+  {
+   "id": "untold-2017:bianca-mandoiu",
+   "name": "Bianca Mandoiu",
+   "key": "bianca-mandoiu",
+   "performers": [
+    "bianca-mandoiu"
+   ]
+  },
+  {
+   "id": "untold-2017:golan",
+   "name": "Golan",
+   "key": "golan",
+   "performers": [
+    "golan"
    ]
   },
   {
@@ -400,11 +1477,62 @@
    "key": "redfoo",
    "performers": [
     "redfoo"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:example-dj-wire",
+   "name": "Example + DJ Wire",
+   "key": "example-dj-wire",
+   "performers": [
+    "example-dj-wire"
+   ]
+  },
+  {
+   "id": "untold-2017:john-newman",
+   "name": "John Newman",
+   "key": "john-newman",
+   "performers": [
+    "john-newman"
+   ]
+  },
+  {
+   "id": "untold-2017:alan-walker",
+   "name": "Alan Walker",
+   "key": "alan-walker",
+   "performers": [
+    "alan-walker"
+   ]
+  },
+  {
+   "id": "untold-2017:afrojack",
+   "name": "Afrojack",
+   "key": "afrojack",
+   "performers": [
+    "afrojack"
+   ]
+  },
+  {
+   "id": "untold-2017:martin-garrix",
+   "name": "Martin Garrix",
+   "key": "martin-garrix",
+   "performers": [
+    "martin-garrix"
+   ]
+  },
+  {
+   "id": "untold-2017:steve-aoki",
+   "name": "Steve Aoki",
+   "key": "steve-aoki",
+   "performers": [
+    "steve-aoki"
+   ]
+  },
+  {
+   "id": "untold-2017:art-department",
+   "name": "Art Department",
+   "key": "art-department",
+   "performers": [
+    "art-department"
    ]
   },
   {
@@ -413,11 +1541,6 @@
    "key": "jamie-jones",
    "performers": [
     "jamie-jones"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -426,11 +1549,190 @@
    "key": "steve-lawler",
    "performers": [
     "steve-lawler"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+   ]
+  },
+  {
+   "id": "untold-2017:mihai-popoviciu",
+   "name": "Mihai Popoviciu",
+   "key": "mihai-popoviciu",
+   "performers": [
+    "mihai-popoviciu"
+   ]
+  },
+  {
+   "id": "untold-2017:missle",
+   "name": "Missle",
+   "key": "missle",
+   "performers": [
+    "missle"
+   ]
+  },
+  {
+   "id": "untold-2017:morden",
+   "name": "Morden",
+   "key": "morden",
+   "performers": [
+    "morden"
+   ]
+  },
+  {
+   "id": "untold-2017:dannilov",
+   "name": "Dannilov",
+   "key": "dannilov",
+   "performers": [
+    "dannilov"
+   ]
+  },
+  {
+   "id": "untold-2017:eduard-castilo",
+   "name": "Eduard Castilo",
+   "key": "eduard-castilo",
+   "performers": [
+    "eduard-castilo"
+   ]
+  },
+  {
+   "id": "untold-2017:maribou-state-dj-set",
+   "name": "Maribou State DJ SET",
+   "key": "maribou-state-dj-set",
+   "performers": [
+    "maribou-state-dj-set"
+   ]
+  },
+  {
+   "id": "untold-2017:hvob",
+   "name": "HVOB",
+   "key": "hvob",
+   "performers": [
+    "hvob"
+   ]
+  },
+  {
+   "id": "untold-2017:thugfucker-greg",
+   "name": "Thugfucker (Greg)",
+   "key": "thugfucker-greg",
+   "performers": [
+    "thugfucker-greg"
+   ]
+  },
+  {
+   "id": "untold-2017:caines",
+   "name": "Caines",
+   "key": "caines",
+   "performers": [
+    "caines"
+   ]
+  },
+  {
+   "id": "untold-2017:golan-dj-set",
+   "name": "Golan DJ SET",
+   "key": "golan-dj-set",
+   "performers": [
+    "golan-dj-set"
+   ]
+  },
+  {
+   "id": "untold-2017:sunrise-special-set",
+   "name": "Sunrise Special set",
+   "key": "sunrise-special-set",
+   "performers": [
+    "sunrise-special-set"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-locks",
+   "name": "DJ Locks",
+   "key": "dj-locks",
+   "performers": [
+    "dj-locks"
+   ]
+  },
+  {
+   "id": "untold-2017:jaheyo",
+   "name": "Jaheyo",
+   "key": "jaheyo",
+   "performers": [
+    "jaheyo"
+   ]
+  },
+  {
+   "id": "untold-2017:mighty-boogie",
+   "name": "Mighty Boogie",
+   "key": "mighty-boogie",
+   "performers": [
+    "mighty-boogie"
+   ]
+  },
+  {
+   "id": "untold-2017:richie-stephens-and-the-ska-nation",
+   "name": "Richie Stephens & The Ska Nation",
+   "key": "richie-stephens-and-the-ska-nation",
+   "performers": [
+    "richie-stephens-and-the-ska-nation"
+   ]
+  },
+  {
+   "id": "untold-2017:charlie-p",
+   "name": "Charlie P",
+   "key": "charlie-p",
+   "performers": [
+    "charlie-p"
+   ]
+  },
+  {
+   "id": "untold-2017:tomma-alistar",
+   "name": "Tomma Alistar",
+   "key": "tomma-alistar",
+   "performers": [
+    "tomma-alistar"
+   ]
+  },
+  {
+   "id": "untold-2017:the-motans",
+   "name": "The Motans",
+   "key": "the-motans",
+   "performers": [
+    "the-motans"
+   ]
+  },
+  {
+   "id": "untold-2017:mihail",
+   "name": "Mihail",
+   "key": "mihail",
+   "performers": [
+    "mihail"
+   ]
+  },
+  {
+   "id": "untold-2017:yellow",
+   "name": "Yellow",
+   "key": "yellow",
+   "performers": [
+    "yellow"
+   ]
+  },
+  {
+   "id": "untold-2017:kadebostani",
+   "name": "Kadebostani",
+   "key": "kadebostani",
+   "performers": [
+    "kadebostani"
+   ]
+  },
+  {
+   "id": "untold-2017:arme",
+   "name": "ARME",
+   "key": "arme",
+   "performers": [
+    "arme"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-flip",
+   "name": "DJ Flip",
+   "key": "dj-flip",
+   "performers": [
+    "dj-flip"
    ]
   },
   {
@@ -439,50 +1741,2365 @@
    "key": "la-familia",
    "performers": [
     "la-familia"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
-   "id": "untold-2017:macanache",
-   "name": "Macanache",
-   "key": "macanache",
+   "id": "untold-2017:macanache-and-the-putreds",
+   "name": "Macanache & The Putreds",
+   "key": "macanache-and-the-putreds",
    "performers": [
-    "macanache"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
+    "macanache-and-the-putreds"
+   ]
+  },
+  {
+   "id": "untold-2017:argatu",
+   "name": "Argatu",
+   "key": "argatu",
+   "performers": [
+    "argatu"
+   ]
+  },
+  {
+   "id": "untold-2017:andy-c",
+   "name": "Andy C",
+   "key": "andy-c",
+   "performers": [
+    "andy-c"
+   ]
+  },
+  {
+   "id": "untold-2017:pendulum-dj-set",
+   "name": "Pendulum DJ SET",
+   "key": "pendulum-dj-set",
+   "performers": [
+    "pendulum-dj-set"
+   ]
+  },
+  {
+   "id": "untold-2017:alexandra",
+   "name": "Alexandra",
+   "key": "alexandra",
+   "performers": [
+    "alexandra"
+   ]
+  },
+  {
+   "id": "untold-2017:chaos-in-the-cbd",
+   "name": "Chaos in the CBD",
+   "key": "chaos-in-the-cbd",
+   "performers": [
+    "chaos-in-the-cbd"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-tonka",
+   "name": "DJ Tonka",
+   "key": "dj-tonka",
+   "performers": [
+    "dj-tonka"
+   ]
+  },
+  {
+   "id": "untold-2017:central-and-sports",
+   "name": "Central & Sports",
+   "key": "central-and-sports",
+   "performers": [
+    "central-and-sports"
+   ]
+  },
+  {
+   "id": "untold-2017:detour",
+   "name": "Detour",
+   "key": "detour",
+   "performers": [
+    "detour"
+   ]
+  },
+  {
+   "id": "untold-2017:alex-chronic",
+   "name": "Alex Chronic",
+   "key": "alex-chronic",
+   "performers": [
+    "alex-chronic"
+   ]
+  },
+  {
+   "id": "untold-2017:ahe",
+   "name": "AHE",
+   "key": "ahe",
+   "performers": [
+    "ahe"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-sauce",
+   "name": "DJ Sauce",
+   "key": "dj-sauce",
+   "performers": [
+    "dj-sauce"
+   ]
+  },
+  {
+   "id": "untold-2017:k-lu",
+   "name": "K-LU",
+   "key": "k-lu",
+   "performers": [
+    "k-lu"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-atenna",
+   "name": "DJ Atenna",
+   "key": "dj-atenna",
+   "performers": [
+    "dj-atenna"
+   ]
+  },
+  {
+   "id": "untold-2017:andreea-veder",
+   "name": "Andreea Veder",
+   "key": "andreea-veder",
+   "performers": [
+    "andreea-veder"
+   ]
+  },
+  {
+   "id": "untold-2017:dj-shiver",
+   "name": "DJ Shiver",
+   "key": "dj-shiver",
+   "performers": [
+    "dj-shiver"
+   ]
+  },
+  {
+   "id": "untold-2017:just-d-light",
+   "name": "Just D’Light",
+   "key": "just-d-light",
+   "performers": [
+    "just-d-light"
+   ]
+  },
+  {
+   "id": "untold-2017:poliglot",
+   "name": "Poliglot",
+   "key": "poliglot",
+   "performers": [
+    "poliglot"
+   ]
+  },
+  {
+   "id": "untold-2017:lee-view",
+   "name": "Lee View",
+   "key": "lee-view",
+   "performers": [
+    "lee-view"
+   ]
+  },
+  {
+   "id": "untold-2017:m-a-t",
+   "name": "M.A.T.",
+   "key": "m-a-t",
+   "performers": [
+    "m-a-t"
+   ]
+  },
+  {
+   "id": "untold-2017:alsi",
+   "name": "Alsi",
+   "key": "alsi",
+   "performers": [
+    "alsi"
+   ]
+  },
+  {
+   "id": "untold-2017:janeret",
+   "name": "Janeret",
+   "key": "janeret",
+   "performers": [
+    "janeret"
+   ]
+  },
+  {
+   "id": "untold-2017:zendid",
+   "name": "Zendid",
+   "key": "zendid",
+   "performers": [
+    "zendid"
+   ]
+  },
+  {
+   "id": "untold-2017:derek",
+   "name": "Derek",
+   "key": "derek",
+   "performers": [
+    "derek"
+   ]
+  },
+  {
+   "id": "untold-2017:posh",
+   "name": "Posh",
+   "key": "posh",
+   "performers": [
+    "posh"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "untold-2017:d1:main-stage:1900:alma",
+   "artistId": "untold-2017:alma",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:2015:charli-xcx",
+   "artistId": "untold-2017:charli-xcx",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:2130:m",
+   "artistId": "untold-2017:m",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:2245:dannic",
+   "artistId": "untold-2017:dannic",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:0010:dillon-francis",
+   "artistId": "untold-2017:dillon-francis",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "00:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:0140:axwell-ingrosso",
+   "artistId": "untold-2017:axwell-ingrosso",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "01:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:0400:hardwell",
+   "artistId": "untold-2017:hardwell",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:main-stage:0530:gta",
+   "artistId": "untold-2017:gta",
+   "day": 1,
+   "stageId": "untold-2017:main-stage",
+   "start": "05:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:galaxy-by-telekom:2200:the-model",
+   "artistId": "untold-2017:the-model",
+   "day": 1,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:galaxy-by-telekom:2330:dana-ruh",
+   "artistId": "untold-2017:dana-ruh",
+   "day": 1,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:galaxy-by-telekom:0130:sven-vath",
+   "artistId": "untold-2017:sven-vath",
+   "day": 1,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:galaxy-by-telekom:0330:ilario-alicante",
+   "artistId": "untold-2017:ilario-alicante",
+   "day": 1,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:galaxy-by-telekom:0530:dubfire",
+   "artistId": "untold-2017:dubfire",
+   "day": 1,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "05:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:1200:vlad-bretan",
+   "artistId": "untold-2017:vlad-bretan",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:1400:cristu",
+   "artistId": "untold-2017:cristu",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:1645:mazde",
+   "artistId": "untold-2017:mazde",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:1800:nightmares-on-wax",
+   "artistId": "untold-2017:nightmares-on-wax",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:2100:black-coffee",
+   "artistId": "untold-2017:black-coffee",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:2330:culoe-de-song",
+   "artistId": "untold-2017:culoe-de-song",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:daydreaming-by-kaufland:0200:danaga",
+   "artistId": "untold-2017:danaga",
+   "day": 1,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:1200:digital-selekta",
+   "artistId": "untold-2017:digital-selekta",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:1400:dancehall-tradition",
+   "artistId": "untold-2017:dancehall-tradition",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:1600:sentinel-sound",
+   "artistId": "untold-2017:sentinel-sound",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:1830:baba-dochia",
+   "artistId": "untold-2017:baba-dochia",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:2000:funcubello",
+   "artistId": "untold-2017:funcubello",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:2130:jazzybit",
+   "artistId": "untold-2017:jazzybit",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:2300:otherside",
+   "artistId": "untold-2017:otherside",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:forest-by-bt-live:0030:asian-dub-foundation",
+   "artistId": "untold-2017:asian-dub-foundation",
+   "day": 1,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:1700:made-from-scratch-and-cumicu-ais-the-chef",
+   "artistId": "untold-2017:made-from-scratch-and-cumicu-ais-the-chef",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:1830:dj-vasile",
+   "artistId": "untold-2017:dj-vasile",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:2030:jeru-the-damaja",
+   "artistId": "untold-2017:jeru-the-damaja",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:2130:dj-krush",
+   "artistId": "untold-2017:dj-krush",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:2300:ctc",
+   "artistId": "untold-2017:ctc",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:0000:borgore",
+   "artistId": "untold-2017:borgore",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:alchemy-by-absolut:0130:black-sun-empire",
+   "artistId": "untold-2017:black-sun-empire",
+   "day": 1,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:summerhouse-stage:2000:artrax",
+   "artistId": "untold-2017:artrax",
+   "day": 1,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:summerhouse-stage:2200:gemini-bros",
+   "artistId": "untold-2017:gemini-bros",
+   "day": 1,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:summerhouse-stage:0100:mall-grab",
+   "artistId": "untold-2017:mall-grab",
+   "day": 1,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:summerhouse-stage:0300:mike-servito",
+   "artistId": "untold-2017:mike-servito",
+   "day": 1,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1200:mc-aurica-and-pelin",
+   "artistId": "untold-2017:mc-aurica-and-pelin",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1300:cristian-daniel",
+   "artistId": "untold-2017:cristian-daniel",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1400:u-gin",
+   "artistId": "untold-2017:u-gin",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1500:gabriel-ixea",
+   "artistId": "untold-2017:gabriel-ixea",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1600:jay-ko",
+   "artistId": "untold-2017:jay-ko",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1700:andrei-rizo",
+   "artistId": "untold-2017:andrei-rizo",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1800:mistor",
+   "artistId": "untold-2017:mistor",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:1930:yamina",
+   "artistId": "untold-2017:yamina",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:2030:jack-perry",
+   "artistId": "untold-2017:jack-perry",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:2130:jose-maria-ramon",
+   "artistId": "untold-2017:jose-maria-ramon",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:2300:paul-damixie",
+   "artistId": "untold-2017:paul-damixie",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:0030:nusha",
+   "artistId": "untold-2017:nusha",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:0200:impera",
+   "artistId": "untold-2017:impera",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:0300:whodo",
+   "artistId": "untold-2017:whodo",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:0400:nick-havsen",
+   "artistId": "untold-2017:nick-havsen",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:elements-by-ursus:0500:maestros-del-ritmo",
+   "artistId": "untold-2017:maestros-del-ritmo",
+   "day": 1,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:origin-stage:2200:sublee",
+   "artistId": "untold-2017:sublee",
+   "day": 1,
+   "stageId": "untold-2017:origin-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:origin-stage:0100:cristi-cons",
+   "artistId": "untold-2017:cristi-cons",
+   "day": 1,
+   "stageId": "untold-2017:origin-stage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:origin-stage:0300:vlad-caia",
+   "artistId": "untold-2017:vlad-caia",
+   "day": 1,
+   "stageId": "untold-2017:origin-stage",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d1:origin-stage:0500:vincentiulian",
+   "artistId": "untold-2017:vincentiulian",
+   "day": 1,
+   "stageId": "untold-2017:origin-stage",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:1800:elle-exxe",
+   "artistId": "untold-2017:elle-exxe",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:1900:jasmine-thompson",
+   "artistId": "untold-2017:jasmine-thompson",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:2030:vama",
+   "artistId": "untold-2017:vama",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:2200:ellie-goulding",
+   "artistId": "untold-2017:ellie-goulding",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:2300:lost-frequencies",
+   "artistId": "untold-2017:lost-frequencies",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:0030:don-diablo",
+   "artistId": "untold-2017:don-diablo",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:0200:dimitri-vegas-and-like-mike",
+   "artistId": "untold-2017:dimitri-vegas-and-like-mike",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:main-stage:0330:tujamo",
+   "artistId": "untold-2017:tujamo",
+   "day": 2,
+   "stageId": "untold-2017:main-stage",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:galaxy-by-telekom:2200:flooder",
+   "artistId": "untold-2017:flooder",
+   "day": 2,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:galaxy-by-telekom:2330:johannes-brecht",
+   "artistId": "untold-2017:johannes-brecht",
+   "day": 2,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:galaxy-by-telekom:0100:solomun",
+   "artistId": "untold-2017:solomun",
+   "day": 2,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:galaxy-by-telekom:0400:kollektiv-turmstrasse",
+   "artistId": "untold-2017:kollektiv-turmstrasse",
+   "day": 2,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:galaxy-by-telekom:0630:ntfo",
+   "artistId": "untold-2017:ntfo",
+   "day": 2,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "06:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:1200:digital-love",
+   "artistId": "untold-2017:digital-love",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:1500:soundopamine",
+   "artistId": "untold-2017:soundopamine",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:1630:begun",
+   "artistId": "untold-2017:begun",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:1845:stavorz-live",
+   "artistId": "untold-2017:stavorz-live",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:2030:nu",
+   "artistId": "untold-2017:nu",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:2330:rampue",
+   "artistId": "untold-2017:rampue",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:daydreaming-by-kaufland:0130:stavorz-dj-set",
+   "artistId": "untold-2017:stavorz-dj-set",
+   "day": 2,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:1200:vru-dubz",
+   "artistId": "untold-2017:vru-dubz",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:1330:genmaica",
+   "artistId": "untold-2017:genmaica",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:1530:lampa-dread",
+   "artistId": "untold-2017:lampa-dread",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:1800:mariana-preda",
+   "artistId": "untold-2017:mariana-preda",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:1930:lee-scratch-perry-and-mad-professor",
+   "artistId": "untold-2017:lee-scratch-perry-and-mad-professor",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:2130:lucia-and-muse-quartet",
+   "artistId": "untold-2017:lucia-and-muse-quartet",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:2300:moonlight-breakfast",
+   "artistId": "untold-2017:moonlight-breakfast",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:forest-by-bt-live:0030:waldeck",
+   "artistId": "untold-2017:waldeck",
+   "day": 2,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:1700:zo",
+   "artistId": "untold-2017:zo",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:1930:nimeni-altu",
+   "artistId": "untold-2017:nimeni-altu",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:2030:roots-manuva",
+   "artistId": "untold-2017:roots-manuva",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:2130:talib-kweli",
+   "artistId": "untold-2017:talib-kweli",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:2245:deliric-and-silent-strike",
+   "artistId": "untold-2017:deliric-and-silent-strike",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:0000:camo-and-krooked",
+   "artistId": "untold-2017:camo-and-krooked",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:alchemy-by-absolut:0145:chase-and-status-dj-set",
+   "artistId": "untold-2017:chase-and-status-dj-set",
+   "day": 2,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "01:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:summerhouse-stage:2000:paul-popa",
+   "artistId": "untold-2017:paul-popa",
+   "day": 2,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:summerhouse-stage:2200:shanti-celeste",
+   "artistId": "untold-2017:shanti-celeste",
+   "day": 2,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:summerhouse-stage:0000:bambounou",
+   "artistId": "untold-2017:bambounou",
+   "day": 2,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:summerhouse-stage:0200:mandar",
+   "artistId": "untold-2017:mandar",
+   "day": 2,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:1200:bross",
+   "artistId": "untold-2017:bross",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:1400:dobrikan",
+   "artistId": "untold-2017:dobrikan",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:1600:moonsound",
+   "artistId": "untold-2017:moonsound",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:1800:midi-culture",
+   "artistId": "untold-2017:midi-culture",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:2000:pascal-junior",
+   "artistId": "untold-2017:pascal-junior",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:2200:gully",
+   "artistId": "untold-2017:gully",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:2200:toygun",
+   "artistId": "untold-2017:toygun",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:0000:mano-and-azteca",
+   "artistId": "untold-2017:mano-and-azteca",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:0200:adrian-eftimie",
+   "artistId": "untold-2017:adrian-eftimie",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:0200:dj-optick",
+   "artistId": "untold-2017:dj-optick",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:0530:rosario-internullo",
+   "artistId": "untold-2017:rosario-internullo",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "05:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:elements-by-ursus:0700:sllash-and-dope",
+   "artistId": "untold-2017:sllash-and-dope",
+   "day": 2,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:origin-stage:2200:emi",
+   "artistId": "untold-2017:emi",
+   "day": 2,
+   "stageId": "untold-2017:origin-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:origin-stage:0100:kozo",
+   "artistId": "untold-2017:kozo",
+   "day": 2,
+   "stageId": "untold-2017:origin-stage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:origin-stage:0300:dan-andrei",
+   "artistId": "untold-2017:dan-andrei",
+   "day": 2,
+   "stageId": "untold-2017:origin-stage",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d2:origin-stage:0500:melodie",
+   "artistId": "untold-2017:melodie",
+   "day": 2,
+   "stageId": "untold-2017:origin-stage",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:1800:subcarpati",
+   "artistId": "untold-2017:subcarpati",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:1930:era-istrefi",
+   "artistId": "untold-2017:era-istrefi",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:2030:tinie-tempah",
+   "artistId": "untold-2017:tinie-tempah",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:2200:hurts",
+   "artistId": "untold-2017:hurts",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:2300:sunnery-james-and-ryan-marciano",
+   "artistId": "untold-2017:sunnery-james-and-ryan-marciano",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:0030:sander-van-doorn",
+   "artistId": "untold-2017:sander-van-doorn",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:0200:marshmello",
+   "artistId": "untold-2017:marshmello",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:main-stage:0330:armin-van-buuren",
+   "artistId": "untold-2017:armin-van-buuren",
+   "day": 3,
+   "stageId": "untold-2017:main-stage",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:galaxy-by-telekom:2200:primarie",
+   "artistId": "untold-2017:primarie",
+   "day": 3,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:galaxy-by-telekom:2330:premiesku",
+   "artistId": "untold-2017:premiesku",
+   "day": 3,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:galaxy-by-telekom:0100:steve-bug",
+   "artistId": "untold-2017:steve-bug",
+   "day": 3,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:galaxy-by-telekom:0300:loco-dice",
+   "artistId": "untold-2017:loco-dice",
+   "day": 3,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:galaxy-by-telekom:0530:chris-liebing",
+   "artistId": "untold-2017:chris-liebing",
+   "day": 3,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "05:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:1200:dodo",
+   "artistId": "untold-2017:dodo",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:1330:akos",
+   "artistId": "untold-2017:akos",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:1500:lum",
+   "artistId": "untold-2017:lum",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:1700:parra-for-cuva",
+   "artistId": "untold-2017:parra-for-cuva",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:2000:blond-ish",
+   "artistId": "untold-2017:blond-ish",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:2200:satori-live",
+   "artistId": "untold-2017:satori-live",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:0100:viken-arman",
+   "artistId": "untold-2017:viken-arman",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:daydreaming-by-kaufland:0400:marwan",
+   "artistId": "untold-2017:marwan",
+   "day": 3,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:1200:monsoon",
+   "artistId": "untold-2017:monsoon",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:1500:zo",
+   "artistId": "untold-2017:zo",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:1700:vibronics-and-madu-messenger",
+   "artistId": "untold-2017:vibronics-and-madu-messenger",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:1930:essential-notes",
+   "artistId": "untold-2017:essential-notes",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:2100:nopame",
+   "artistId": "untold-2017:nopame",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:2300:cuantune",
+   "artistId": "untold-2017:cuantune",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:forest-by-bt-live:0030:alexandrina",
+   "artistId": "untold-2017:alexandrina",
+   "day": 3,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:1700:village",
+   "artistId": "untold-2017:village",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:1800:dj-vadim",
+   "artistId": "untold-2017:dj-vadim",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:2015:satra-benz",
+   "artistId": "untold-2017:satra-benz",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:2145:grasu-xxl",
+   "artistId": "untold-2017:grasu-xxl",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:2230:onyx",
+   "artistId": "untold-2017:onyx",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:2330:dub-fx-and-mr-woodnote",
+   "artistId": "untold-2017:dub-fx-and-mr-woodnote",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:alchemy-by-absolut:0115:sigma-dj-set",
+   "artistId": "untold-2017:sigma-dj-set",
+   "day": 3,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "01:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:summerhouse-stage:2000:angel",
+   "artistId": "untold-2017:angel",
+   "day": 3,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:summerhouse-stage:2200:eliphino",
+   "artistId": "untold-2017:eliphino",
+   "day": 3,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:summerhouse-stage:0000:roger-sanchez",
+   "artistId": "untold-2017:roger-sanchez",
+   "day": 3,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:summerhouse-stage:0200:captain-midnight",
+   "artistId": "untold-2017:captain-midnight",
+   "day": 3,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1200:bogdan-popoviciu",
+   "artistId": "untold-2017:bogdan-popoviciu",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1300:chris-robert",
+   "artistId": "untold-2017:chris-robert",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1400:alyo-and-krystyano",
+   "artistId": "untold-2017:alyo-and-krystyano",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1500:liviu-hodor",
+   "artistId": "untold-2017:liviu-hodor",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1600:marius-onuc",
+   "artistId": "untold-2017:marius-onuc",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1700:arias",
+   "artistId": "untold-2017:arias",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1800:moses-and-nuno",
+   "artistId": "untold-2017:moses-and-nuno",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:1900:steff-da-campo",
+   "artistId": "untold-2017:steff-da-campo",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:2030:dr-kucho",
+   "artistId": "untold-2017:dr-kucho",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:2230:kristian-nairn",
+   "artistId": "untold-2017:kristian-nairn",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:2330:tom-novy",
+   "artistId": "untold-2017:tom-novy",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:0130:manuel-riva",
+   "artistId": "untold-2017:manuel-riva",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:0330:daniele-tignino",
+   "artistId": "untold-2017:daniele-tignino",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:0500:sean-jay-dee",
+   "artistId": "untold-2017:sean-jay-dee",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:0600:chipah",
+   "artistId": "untold-2017:chipah",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:elements-by-ursus:0700:hyptonix",
+   "artistId": "untold-2017:hyptonix",
+   "day": 3,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:2200:diferit",
+   "artistId": "untold-2017:diferit",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:0000:funk-e",
+   "artistId": "untold-2017:funk-e",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:0000:xandru",
+   "artistId": "untold-2017:xandru",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:0200:andrei-ciubuc",
+   "artistId": "untold-2017:andrei-ciubuc",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:0400:costin-rp",
+   "artistId": "untold-2017:costin-rp",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:0400:marius-iorga",
+   "artistId": "untold-2017:marius-iorga",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d3:origin-stage:0600:bianca-mandoiu",
+   "artistId": "untold-2017:bianca-mandoiu",
+   "day": 3,
+   "stageId": "untold-2017:origin-stage",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:1745:golan",
+   "artistId": "untold-2017:golan",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:1900:redfoo",
+   "artistId": "untold-2017:redfoo",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:2030:example-dj-wire",
+   "artistId": "untold-2017:example-dj-wire",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:2200:john-newman",
+   "artistId": "untold-2017:john-newman",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:2300:alan-walker",
+   "artistId": "untold-2017:alan-walker",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:0030:afrojack",
+   "artistId": "untold-2017:afrojack",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:0200:martin-garrix",
+   "artistId": "untold-2017:martin-garrix",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:main-stage:0330:steve-aoki",
+   "artistId": "untold-2017:steve-aoki",
+   "day": 4,
+   "stageId": "untold-2017:main-stage",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:galaxy-by-telekom:2200:marwan",
+   "artistId": "untold-2017:marwan",
+   "day": 4,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:galaxy-by-telekom:2330:art-department",
+   "artistId": "untold-2017:art-department",
+   "day": 4,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:galaxy-by-telekom:0130:jamie-jones",
+   "artistId": "untold-2017:jamie-jones",
+   "day": 4,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:galaxy-by-telekom:0330:steve-lawler",
+   "artistId": "untold-2017:steve-lawler",
+   "day": 4,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "03:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:galaxy-by-telekom:0530:mihai-popoviciu",
+   "artistId": "untold-2017:mihai-popoviciu",
+   "day": 4,
+   "stageId": "untold-2017:galaxy-by-telekom",
+   "start": "05:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:1200:missle",
+   "artistId": "untold-2017:missle",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:1330:morden",
+   "artistId": "untold-2017:morden",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:1500:dannilov",
+   "artistId": "untold-2017:dannilov",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:1630:eduard-castilo",
+   "artistId": "untold-2017:eduard-castilo",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:1830:maribou-state-dj-set",
+   "artistId": "untold-2017:maribou-state-dj-set",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:2115:hvob",
+   "artistId": "untold-2017:hvob",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:2245:thugfucker-greg",
+   "artistId": "untold-2017:thugfucker-greg",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:0115:caines",
+   "artistId": "untold-2017:caines",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "01:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:0315:golan-dj-set",
+   "artistId": "untold-2017:golan-dj-set",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "03:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:daydreaming-by-kaufland:0445:sunrise-special-set",
+   "artistId": "untold-2017:sunrise-special-set",
+   "day": 4,
+   "stageId": "untold-2017:daydreaming-by-kaufland",
+   "start": "04:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:1200:dj-locks",
+   "artistId": "untold-2017:dj-locks",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:1200:jaheyo",
+   "artistId": "untold-2017:jaheyo",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:1500:mighty-boogie",
+   "artistId": "untold-2017:mighty-boogie",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:1630:richie-stephens-and-the-ska-nation",
+   "artistId": "untold-2017:richie-stephens-and-the-ska-nation",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:1800:charlie-p",
+   "artistId": "untold-2017:charlie-p",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:2000:tomma-alistar",
+   "artistId": "untold-2017:tomma-alistar",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:2100:the-motans",
+   "artistId": "untold-2017:the-motans",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:2200:mihail",
+   "artistId": "untold-2017:mihail",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:2310:yellow",
+   "artistId": "untold-2017:yellow",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "23:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:forest-by-bt-live:0040:kadebostani",
+   "artistId": "untold-2017:kadebostani",
+   "day": 4,
+   "stageId": "untold-2017:forest-by-bt-live",
+   "start": "00:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:1700:arme",
+   "artistId": "untold-2017:arme",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:1830:dj-flip",
+   "artistId": "untold-2017:dj-flip",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:2030:la-familia",
+   "artistId": "untold-2017:la-familia",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:2145:macanache-and-the-putreds",
+   "artistId": "untold-2017:macanache-and-the-putreds",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:2300:argatu",
+   "artistId": "untold-2017:argatu",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:0030:andy-c",
+   "artistId": "untold-2017:andy-c",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:alchemy-by-absolut:0200:pendulum-dj-set",
+   "artistId": "untold-2017:pendulum-dj-set",
+   "day": 4,
+   "stageId": "untold-2017:alchemy-by-absolut",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:summerhouse-stage:2000:alexandra",
+   "artistId": "untold-2017:alexandra",
+   "day": 4,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:summerhouse-stage:2200:chaos-in-the-cbd",
+   "artistId": "untold-2017:chaos-in-the-cbd",
+   "day": 4,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:summerhouse-stage:0100:dj-tonka",
+   "artistId": "untold-2017:dj-tonka",
+   "day": 4,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:summerhouse-stage:0300:central-and-sports",
+   "artistId": "untold-2017:central-and-sports",
+   "day": 4,
+   "stageId": "untold-2017:summerhouse-stage",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:1200:detour",
+   "artistId": "untold-2017:detour",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:1400:alex-chronic",
+   "artistId": "untold-2017:alex-chronic",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:1530:ahe",
+   "artistId": "untold-2017:ahe",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:1700:dj-sauce",
+   "artistId": "untold-2017:dj-sauce",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:1800:k-lu",
+   "artistId": "untold-2017:k-lu",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:1900:dj-atenna",
+   "artistId": "untold-2017:dj-atenna",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:2030:andreea-veder",
+   "artistId": "untold-2017:andreea-veder",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:2200:dj-shiver",
+   "artistId": "untold-2017:dj-shiver",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:0030:just-d-light",
+   "artistId": "untold-2017:just-d-light",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "00:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:0200:poliglot",
+   "artistId": "untold-2017:poliglot",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:0400:lee-view",
+   "artistId": "untold-2017:lee-view",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:elements-by-ursus:0600:m-a-t",
+   "artistId": "untold-2017:m-a-t",
+   "day": 4,
+   "stageId": "untold-2017:elements-by-ursus",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:origin-stage:2200:alsi",
+   "artistId": "untold-2017:alsi",
+   "day": 4,
+   "stageId": "untold-2017:origin-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:origin-stage:0000:janeret",
+   "artistId": "untold-2017:janeret",
+   "day": 4,
+   "stageId": "untold-2017:origin-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:origin-stage:0300:zendid",
+   "artistId": "untold-2017:zendid",
+   "day": 4,
+   "stageId": "untold-2017:origin-stage",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:origin-stage:0600:derek",
+   "artistId": "untold-2017:derek",
+   "day": 4,
+   "stageId": "untold-2017:origin-stage",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2017:d4:origin-stage:0600:posh",
+   "artistId": "untold-2017:posh",
+   "day": 4,
+   "stageId": "untold-2017:origin-stage",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "gherlainfo.ro",
-   "url": "https://gherlainfo.ro/a-aparut-programul-untold-2017-pe-zile/",
-   "title": "A apărut programul Untold 2017 PE ZILE. La Familia şi Grasu XXL pe afiş",
-   "publisher": "Gherla INFO",
-   "published": "2017-06-21",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "84c2f9d8e599eb88a6bcf1cea8d77f472f159a4b4aa2333f79280b877a3c54f4",
-   "bytes": 2356
+   "site": "iconcert.ro",
+   "url": "https://www.iconcert.ro/event/untold-festival-2017",
+   "title": "Program concerte UNTOLD Festival 2017",
+   "publisher": "iConcert.ro",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "062c85741fb5aee7815a8c30401ad4defbe2ff1a2fa87ec1061fb52c9f770c4a",
+   "bytes": 5784
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://gherlainfo.ro/a-aparut-programul-untold-2017-pe-zile/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "84c2f9d8e599eb88a6bcf1cea8d77f472f159a4b4aa2333f79280b877a3c54f4"
+    "page": "schedule",
+    "url": "https://www.iconcert.ro/event/untold-festival-2017",
+    "fetchedAt": "2026-12-26",
+    "sha256": "062c85741fb5aee7815a8c30401ad4defbe2ff1a2fa87ec1061fb52c9f770c4a"
    }
   ]
  }

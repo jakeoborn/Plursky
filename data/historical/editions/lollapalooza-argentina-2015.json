@@ -5,7 +5,7 @@
  "year": 2015,
  "timezone": "America/Argentina/Buenos_Aires",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,7 +18,24 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "lollapalooza-argentina-2015:main-stage-1",
+   "name": "Main stage 1"
+  },
+  {
+   "id": "lollapalooza-argentina-2015:main-stage-2",
+   "name": "Main stage 2"
+  },
+  {
+   "id": "lollapalooza-argentina-2015:alternative",
+   "name": "Alternative"
+  },
+  {
+   "id": "lollapalooza-argentina-2015:perry-s-stage",
+   "name": "Perry's stage"
+  }
+ ],
  "artists": [
   {
    "id": "lollapalooza-argentina-2015:jack-white",
@@ -26,63 +43,14 @@
    "key": "jack-white",
    "performers": [
     "jack-white"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:calvin-harris",
-   "name": "Calvin Harris",
-   "key": "calvin-harris",
-   "performers": [
-    "calvin-harris"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:robert-plant-and-the-sensational-space-shifters",
-   "name": "Robert Plant and the Sensational Space Shifters",
-   "key": "robert-plant-and-the-sensational-space-shifters",
-   "performers": [
-    "robert-plant-and-the-sensational-space-shifters"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "lollapalooza-argentina-2015:foster-the-people",
-   "name": "Foster The People",
+   "name": "Foster the people",
    "key": "foster-the-people",
    "performers": [
     "foster-the-people"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:the-kooks",
-   "name": "The Kooks",
-   "key": "the-kooks",
-   "performers": [
-    "the-kooks"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -91,141 +59,6 @@
    "key": "interpol",
    "performers": [
     "interpol"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:nicky-romero",
-   "name": "Nicky Romero",
-   "key": "nicky-romero",
-   "performers": [
-    "nicky-romero"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:cypress-hill",
-   "name": "Cypress Hill",
-   "key": "cypress-hill",
-   "performers": [
-    "cypress-hill"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:st-vincent",
-   "name": "St. Vincent",
-   "key": "st-vincent",
-   "performers": [
-    "st-vincent"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:robin-schulz",
-   "name": "Robin Schulz",
-   "key": "robin-schulz",
-   "performers": [
-    "robin-schulz"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:chet-faker",
-   "name": "Chet Faker",
-   "key": "chet-faker",
-   "performers": [
-    "chet-faker"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:the-chainsmokers",
-   "name": "The Chainsmokers",
-   "key": "the-chainsmokers",
-   "performers": [
-    "the-chainsmokers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:carnage",
-   "name": "Carnage",
-   "key": "carnage",
-   "performers": [
-    "carnage"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:kill-the-noise",
-   "name": "Kill The Noise",
-   "key": "kill-the-noise",
-   "performers": [
-    "kill-the-noise"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:molotov",
-   "name": "Molotov",
-   "key": "molotov",
-   "performers": [
-    "molotov"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:three-days-grace",
-   "name": "Three Days Grace",
-   "key": "three-days-grace",
-   "performers": [
-    "three-days-grace"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -234,11 +67,46 @@
    "key": "ed-motta",
    "performers": [
     "ed-motta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:fernandez-fierro",
+   "name": "Fernández Fierro",
+   "key": "fernandez-fierro",
+   "performers": [
+    "fernandez-fierro"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:calvin-harris",
+   "name": "Calvin Harris",
+   "key": "calvin-harris",
+   "performers": [
+    "calvin-harris"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:robert-plant-and-the-sensational-space-shifters",
+   "name": "Robert Plant and The sensational space shifters",
+   "key": "robert-plant-and-the-sensational-space-shifters",
+   "performers": [
+    "robert-plant-and-the-sensational-space-shifters"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:the-kooks",
+   "name": "The Kooks",
+   "key": "the-kooks",
+   "performers": [
+    "the-kooks"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:st-vincent",
+   "name": "St. Vincent",
+   "key": "st-vincent",
+   "performers": [
+    "st-vincent"
    ]
   },
   {
@@ -247,50 +115,6 @@
    "key": "leiva",
    "performers": [
     "leiva"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:maxi-trusso",
-   "name": "Maxi Trusso",
-   "key": "maxi-trusso",
-   "performers": [
-    "maxi-trusso"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:fernandez-fierro",
-   "name": "Fernandez Fierro",
-   "key": "fernandez-fierro",
-   "performers": [
-    "fernandez-fierro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:tommy-druetta",
-   "name": "Tommy Druetta",
-   "key": "tommy-druetta",
-   "performers": [
-    "tommy-druetta"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -299,50 +123,118 @@
    "key": "miss-bolivia",
    "performers": [
     "miss-bolivia"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2015:hipnotica",
-   "name": "Hipnótica",
-   "key": "hipnotica",
+   "id": "lollapalooza-argentina-2015:cypress-hill",
+   "name": "Cypress Hill",
+   "key": "cypress-hill",
    "performers": [
-    "hipnotica"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "cypress-hill"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:chet-faker",
+   "name": "Chet Faker",
+   "key": "chet-faker",
+   "performers": [
+    "chet-faker"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:molotov",
+   "name": "Molotov",
+   "key": "molotov",
+   "performers": [
+    "molotov"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:three-days-grace",
+   "name": "Three Days Grace",
+   "key": "three-days-grace",
+   "performers": [
+    "three-days-grace"
    ]
   },
   {
    "id": "lollapalooza-argentina-2015:francisca-y-los-exploradores",
-   "name": "Francisca y Los Exploradores",
+   "name": "Francisca y los exploradores",
    "key": "francisca-y-los-exploradores",
    "performers": [
     "francisca-y-los-exploradores"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
    "id": "lollapalooza-argentina-2015:despertar-antoles",
-   "name": "Despertar Antoles",
+   "name": "Despertar antoles",
    "key": "despertar-antoles",
    "performers": [
     "despertar-antoles"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:nicky-romero",
+   "name": "Nicky Romero",
+   "key": "nicky-romero",
+   "performers": [
+    "nicky-romero"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:robin-schulz",
+   "name": "Robin Schulz",
+   "key": "robin-schulz",
+   "performers": [
+    "robin-schulz"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:the-chainsmokers",
+   "name": "The chainsmokers",
+   "key": "the-chainsmokers",
+   "performers": [
+    "the-chainsmokers"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:carnage",
+   "name": "Carnage",
+   "key": "carnage",
+   "performers": [
+    "carnage"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:kill-the-noise",
+   "name": "Kill the noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:maxi-trusso",
+   "name": "Maxi Trusso",
+   "key": "maxi-trusso",
+   "performers": [
+    "maxi-trusso"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:tommy-druetta",
+   "name": "Tommy Druetta",
+   "key": "tommy-druetta",
+   "performers": [
+    "tommy-druetta"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:hipnotica",
+   "name": "Hipnotica",
+   "key": "hipnotica",
+   "performers": [
+    "hipnotica"
    ]
   },
   {
@@ -351,37 +243,6 @@
    "key": "pharrell-williams",
    "performers": [
     "pharrell-williams"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:skrillex",
-   "name": "Skrillex",
-   "key": "skrillex",
-   "performers": [
-    "skrillex"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:the-smashing-pumpkins",
-   "name": "The Smashing Pumpkins",
-   "key": "the-smashing-pumpkins",
-   "performers": [
-    "the-smashing-pumpkins"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -390,115 +251,14 @@
    "key": "kasabian",
    "performers": [
     "kasabian"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:major-lazer",
-   "name": "Major Lazer",
-   "key": "major-lazer",
-   "performers": [
-    "major-lazer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:bastille",
-   "name": "Bastille",
-   "key": "bastille",
-   "performers": [
-    "bastille"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
    "id": "lollapalooza-argentina-2015:alt-j",
-   "name": "Alt - J",
+   "name": "Alt-j",
    "key": "alt-j",
    "performers": [
     "alt-j"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:pedro-aznar",
-   "name": "Pedro Aznar",
-   "key": "pedro-aznar",
-   "performers": [
-    "pedro-aznar"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:damian-jr-gong-marley",
-   "name": "Damian “JR. GONG” Marley",
-   "key": "damian-jr-gong-marley",
-   "performers": [
-    "damian-jr-gong-marley"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:dillon-francis",
-   "name": "Dillon Francis",
-   "key": "dillon-francis",
-   "performers": [
-    "dillon-francis"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:the-last-internationale",
-   "name": "The Last Internationale",
-   "key": "the-last-internationale",
-   "performers": [
-    "the-last-internationale"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:dj-snake",
-   "name": "DJ Snake",
-   "key": "dj-snake",
-   "performers": [
-    "dj-snake"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -507,63 +267,54 @@
    "key": "rudimental",
    "performers": [
     "rudimental"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2015:kongos",
-   "name": "KONGOS",
-   "key": "kongos",
+   "id": "lollapalooza-argentina-2015:boom-pam",
+   "name": "Boom pam",
+   "key": "boom-pam",
    "performers": [
-    "kongos"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "boom-pam"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:skrillex",
+   "name": "Skrillex",
+   "key": "skrillex",
+   "performers": [
+    "skrillex"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:the-smashing-pumpkins",
+   "name": "The smashing pumpkins",
+   "key": "the-smashing-pumpkins",
+   "performers": [
+    "the-smashing-pumpkins"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:bastille",
+   "name": "Bastille",
+   "key": "bastille",
+   "performers": [
+    "bastille"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:pedro-aznar",
+   "name": "Pedro Aznar",
+   "key": "pedro-aznar",
+   "performers": [
+    "pedro-aznar"
    ]
   },
   {
    "id": "lollapalooza-argentina-2015:fitz-and-the-tantrums",
-   "name": "Fitz & The Tantrums",
+   "name": "Fitz & the tantrums",
    "key": "fitz-and-the-tantrums",
    "performers": [
     "fitz-and-the-tantrums"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:big-gigantic",
-   "name": "Big Gigantic",
-   "key": "big-gigantic",
-   "performers": [
-    "big-gigantic"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:ritmo-machine",
-   "name": "Ritmo Machine",
-   "key": "ritmo-machine",
-   "performers": [
-    "ritmo-machine"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -572,76 +323,38 @@
    "key": "quique-neira",
    "performers": [
     "quique-neira"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "lollapalooza-argentina-2015:boom-pam",
-   "name": "Boom Pam",
-   "key": "boom-pam",
+   "id": "lollapalooza-argentina-2015:damian-marley",
+   "name": "Damian Marley",
+   "key": "damian-marley",
    "performers": [
-    "boom-pam"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "damian-marley"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:the-last-internationale",
+   "name": "The last internationale",
+   "key": "the-last-internationale",
+   "performers": [
+    "the-last-internationale"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:kongos",
+   "name": "Kongos",
+   "key": "kongos",
+   "performers": [
+    "kongos"
    ]
   },
   {
    "id": "lollapalooza-argentina-2015:dancing-mood",
-   "name": "Dancing Mood",
+   "name": "Dancing mood",
    "key": "dancing-mood",
    "performers": [
     "dancing-mood"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:poncho",
-   "name": "Poncho",
-   "key": "poncho",
-   "performers": [
-    "poncho"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:chancha-via-circuito",
-   "name": "Chancha Via Circuito",
-   "key": "chancha-via-circuito",
-   "performers": [
-    "chancha-via-circuito"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "lollapalooza-argentina-2015:zero-kill",
-   "name": "Zero Kill",
-   "key": "zero-kill",
-   "performers": [
-    "zero-kill"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -650,11 +363,70 @@
    "key": "sambara",
    "performers": [
     "sambara"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:major-lazer",
+   "name": "Major lazer",
+   "key": "major-lazer",
+   "performers": [
+    "major-lazer"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:dj-snake",
+   "name": "Dj snake",
+   "key": "dj-snake",
+   "performers": [
+    "dj-snake"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:dillon-francis",
+   "name": "Dillon Francis",
+   "key": "dillon-francis",
+   "performers": [
+    "dillon-francis"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:ritmo-machine",
+   "name": "Ritmo machine",
+   "key": "ritmo-machine",
+   "performers": [
+    "ritmo-machine"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:big-gigantic",
+   "name": "Big gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:poncho",
+   "name": "Poncho",
+   "key": "poncho",
+   "performers": [
+    "poncho"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:chancha-via-circuito",
+   "name": "Chancha via circuito",
+   "key": "chancha-via-circuito",
+   "performers": [
+    "chancha-via-circuito"
+   ]
+  },
+  {
+   "id": "lollapalooza-argentina-2015:zero-kill",
+   "name": "Zero kill",
+   "key": "zero-kill",
+   "performers": [
+    "zero-kill"
    ]
   },
   {
@@ -663,24 +435,483 @@
    "key": "jvlian",
    "performers": [
     "jvlian"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-1:2145:jack-white",
+   "artistId": "lollapalooza-argentina-2015:jack-white",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-1:1900:foster-the-people",
+   "artistId": "lollapalooza-argentina-2015:foster-the-people",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-1:1645:interpol",
+   "artistId": "lollapalooza-argentina-2015:interpol",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-1:1445:ed-motta",
+   "artistId": "lollapalooza-argentina-2015:ed-motta",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-1:1315:fernandez-fierro",
+   "artistId": "lollapalooza-argentina-2015:fernandez-fierro",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-2:2330:calvin-harris",
+   "artistId": "lollapalooza-argentina-2015:calvin-harris",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-2:2015:robert-plant-and-the-sensational-space-shifters",
+   "artistId": "lollapalooza-argentina-2015:robert-plant-and-the-sensational-space-shifters",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-2:1745:the-kooks",
+   "artistId": "lollapalooza-argentina-2015:the-kooks",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-2:1545:st-vincent",
+   "artistId": "lollapalooza-argentina-2015:st-vincent",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-2:1400:leiva",
+   "artistId": "lollapalooza-argentina-2015:leiva",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:main-stage-2:1230:miss-bolivia",
+   "artistId": "lollapalooza-argentina-2015:miss-bolivia",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:alternative:2015:cypress-hill",
+   "artistId": "lollapalooza-argentina-2015:cypress-hill",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:alternative:1800:chet-faker",
+   "artistId": "lollapalooza-argentina-2015:chet-faker",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:alternative:1545:molotov",
+   "artistId": "lollapalooza-argentina-2015:molotov",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:alternative:1400:three-days-grace",
+   "artistId": "lollapalooza-argentina-2015:three-days-grace",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:alternative:1245:francisca-y-los-exploradores",
+   "artistId": "lollapalooza-argentina-2015:francisca-y-los-exploradores",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:alternative:1200:despertar-antoles",
+   "artistId": "lollapalooza-argentina-2015:despertar-antoles",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:2215:nicky-romero",
+   "artistId": "lollapalooza-argentina-2015:nicky-romero",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:2030:robin-schulz",
+   "artistId": "lollapalooza-argentina-2015:robin-schulz",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:1845:the-chainsmokers",
+   "artistId": "lollapalooza-argentina-2015:the-chainsmokers",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:1715:carnage",
+   "artistId": "lollapalooza-argentina-2015:carnage",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:1545:kill-the-noise",
+   "artistId": "lollapalooza-argentina-2015:kill-the-noise",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:1430:maxi-trusso",
+   "artistId": "lollapalooza-argentina-2015:maxi-trusso",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:1330:tommy-druetta",
+   "artistId": "lollapalooza-argentina-2015:tommy-druetta",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d1:perry-s-stage:1245:hipnotica",
+   "artistId": "lollapalooza-argentina-2015:hipnotica",
+   "day": 1,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-1:2200:pharrell-williams",
+   "artistId": "lollapalooza-argentina-2015:pharrell-williams",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-1:1915:kasabian",
+   "artistId": "lollapalooza-argentina-2015:kasabian",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-1:1715:alt-j",
+   "artistId": "lollapalooza-argentina-2015:alt-j",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "17:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-1:1515:rudimental",
+   "artistId": "lollapalooza-argentina-2015:rudimental",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-1:1315:boom-pam",
+   "artistId": "lollapalooza-argentina-2015:boom-pam",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-1",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-2:2330:skrillex",
+   "artistId": "lollapalooza-argentina-2015:skrillex",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-2:2030:the-smashing-pumpkins",
+   "artistId": "lollapalooza-argentina-2015:the-smashing-pumpkins",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-2:1815:bastille",
+   "artistId": "lollapalooza-argentina-2015:bastille",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-2:1615:pedro-aznar",
+   "artistId": "lollapalooza-argentina-2015:pedro-aznar",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-2:1415:fitz-and-the-tantrums",
+   "artistId": "lollapalooza-argentina-2015:fitz-and-the-tantrums",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:main-stage-2:1230:quique-neira",
+   "artistId": "lollapalooza-argentina-2015:quique-neira",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:main-stage-2",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:alternative:2030:damian-marley",
+   "artistId": "lollapalooza-argentina-2015:damian-marley",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:alternative:1815:the-last-internationale",
+   "artistId": "lollapalooza-argentina-2015:the-last-internationale",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:alternative:1615:kongos",
+   "artistId": "lollapalooza-argentina-2015:kongos",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:alternative:1415:dancing-mood",
+   "artistId": "lollapalooza-argentina-2015:dancing-mood",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:alternative:1245:sambara",
+   "artistId": "lollapalooza-argentina-2015:sambara",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:alternative",
+   "start": "12:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:2200:major-lazer",
+   "artistId": "lollapalooza-argentina-2015:major-lazer",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:2015:dj-snake",
+   "artistId": "lollapalooza-argentina-2015:dj-snake",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1845:dillon-francis",
+   "artistId": "lollapalooza-argentina-2015:dillon-francis",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "18:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1730:ritmo-machine",
+   "artistId": "lollapalooza-argentina-2015:ritmo-machine",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1615:big-gigantic",
+   "artistId": "lollapalooza-argentina-2015:big-gigantic",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "16:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1500:poncho",
+   "artistId": "lollapalooza-argentina-2015:poncho",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1400:chancha-via-circuito",
+   "artistId": "lollapalooza-argentina-2015:chancha-via-circuito",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1300:zero-kill",
+   "artistId": "lollapalooza-argentina-2015:zero-kill",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "lollapalooza-argentina-2015:d2:perry-s-stage:1200:jvlian",
+   "artistId": "lollapalooza-argentina-2015:jvlian",
+   "day": 2,
+   "stageId": "lollapalooza-argentina-2015:perry-s-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.lollapaloozaar.com/por-dia",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "press",
+   "site": "ciudad.com.ar",
+   "url": "https://www.ciudad.com.ar/content/grandes-shows-line-lollapalooza",
+   "title": "¡Grandes shows! El line up del Lollapalooza",
+   "publisher": "Ciudad Magazine",
+   "published": "2015-03-20",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "a9426764fdfa50d2777dec3c9fc3f75884d85007b30b091b861a35f3a153df18",
+   "bytes": 2018
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20150318052530/http://www.lollapaloozaar.com/por-dia",
-    "captureTimestamp": "20150318052530",
-    "sha256": "17df9e25124741affad2f5638a12cbf1e40618e6fc298b8dbf8a94a6d7d3cc62"
+    "page": "schedule",
+    "url": "https://www.ciudad.com.ar/content/grandes-shows-line-lollapalooza",
+    "fetchedAt": "2026-12-26",
+    "sha256": "a9426764fdfa50d2777dec3c9fc3f75884d85007b30b091b861a35f3a153df18"
    }
   ]
  }

@@ -5,7 +5,7 @@
  "year": 2011,
  "timezone": "Europe/Amsterdam",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -54,26 +54,14 @@
    "key": "gabriel-chamorro",
    "performers": [
     "gabriel-chamorro"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:kid-culture-live",
-   "name": "Kid Culture (live)",
-   "key": "kid-culture-live",
+   "id": "awakenings-2011:kid-culture",
+   "name": "Kid Culture",
+   "key": "kid-culture",
    "performers": [
-    "kid-culture-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
+    "kid-culture"
    ]
   },
   {
@@ -82,12 +70,6 @@
    "key": "de-man-zonder-schaduw",
    "performers": [
     "de-man-zonder-schaduw"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
    ]
   },
   {
@@ -96,12 +78,6 @@
    "key": "specker",
    "performers": [
     "specker"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
    ]
   },
   {
@@ -110,12 +86,6 @@
    "key": "ida-engberg",
    "performers": [
     "ida-engberg"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
    ]
   },
   {
@@ -124,26 +94,14 @@
    "key": "robert-dietz",
    "performers": [
     "robert-dietz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:egbert-live",
-   "name": "Egbert (live)",
-   "key": "egbert-live",
+   "id": "awakenings-2011:egbert",
+   "name": "Egbert",
+   "key": "egbert",
    "performers": [
-    "egbert-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    }
+    "egbert"
    ]
   },
   {
@@ -152,30 +110,14 @@
    "key": "dekmantel-soundsystem",
    "performers": [
     "dekmantel-soundsystem"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:c"
-    },
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:y"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:frank-haag-live",
-   "name": "Frank Haag (live)",
-   "key": "frank-haag-live",
+   "id": "awakenings-2011:frank-haag",
+   "name": "Frank Haag",
+   "key": "frank-haag",
    "performers": [
-    "frank-haag-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
+    "frank-haag"
    ]
   },
   {
@@ -184,26 +126,14 @@
    "key": "boris-werner",
    "performers": [
     "boris-werner"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:paul-ritch-live",
-   "name": "Paul Ritch (live)",
-   "key": "paul-ritch-live",
+   "id": "awakenings-2011:paul-ritch",
+   "name": "Paul Ritch",
+   "key": "paul-ritch",
    "performers": [
-    "paul-ritch-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
+    "paul-ritch"
    ]
   },
   {
@@ -212,26 +142,14 @@
    "key": "2000-and-one",
    "performers": [
     "2000-and-one"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:reboot-live",
-   "name": "Reboot (live)",
-   "key": "reboot-live",
+   "id": "awakenings-2011:reboot",
+   "name": "Reboot",
+   "key": "reboot",
    "performers": [
-    "reboot-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
+    "reboot"
    ]
   },
   {
@@ -240,40 +158,22 @@
    "key": "karotte",
    "performers": [
     "karotte"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:luke-abbott-live",
-   "name": "Luke Abbott (live)",
-   "key": "luke-abbott-live",
+   "id": "awakenings-2011:luke-abbott",
+   "name": "Luke Abbott",
+   "key": "luke-abbott",
    "performers": [
-    "luke-abbott-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
+    "luke-abbott"
    ]
   },
   {
-   "id": "awakenings-2011:margot-live",
-   "name": "Margot (live)",
-   "key": "margot-live",
+   "id": "awakenings-2011:margot",
+   "name": "Margot",
+   "key": "margot",
    "performers": [
-    "margot-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
+    "margot"
    ]
   },
   {
@@ -282,12 +182,6 @@
    "key": "james-holden",
    "performers": [
     "james-holden"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:b"
-    }
    ]
   },
   {
@@ -296,26 +190,14 @@
    "key": "riso",
    "performers": [
     "riso"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:makam-live",
-   "name": "Makam (live)",
-   "key": "makam-live",
+   "id": "awakenings-2011:makam",
+   "name": "Makam",
+   "key": "makam",
    "performers": [
-    "makam-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
+    "makam"
    ]
   },
   {
@@ -324,26 +206,14 @@
    "key": "melon",
    "performers": [
     "melon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:pantha-du-prince-live",
-   "name": "Pantha du Prince (live)",
-   "key": "pantha-du-prince-live",
+   "id": "awakenings-2011:pantha-du-prince",
+   "name": "Pantha du Prince",
+   "key": "pantha-du-prince",
    "performers": [
-    "pantha-du-prince-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
+    "pantha-du-prince"
    ]
   },
   {
@@ -352,26 +222,14 @@
    "key": "mathias-kaden",
    "performers": [
     "mathias-kaden"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:ame-live-dj",
-   "name": "Âme (live + dj)",
-   "key": "ame-live-dj",
+   "id": "awakenings-2011:ame",
+   "name": "Âme",
+   "key": "ame",
    "performers": [
-    "ame-live-dj"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
+    "ame"
    ]
   },
   {
@@ -380,40 +238,22 @@
    "key": "dixon",
    "performers": [
     "dixon"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:henrik-schwarz-live",
-   "name": "Henrik Schwarz (live)",
-   "key": "henrik-schwarz-live",
+   "id": "awakenings-2011:henrik-schwarz",
+   "name": "Henrik Schwarz",
+   "key": "henrik-schwarz",
    "performers": [
-    "henrik-schwarz-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
+    "henrik-schwarz"
    ]
   },
   {
-   "id": "awakenings-2011:innervisions-dj-team-b2b",
-   "name": "Innervisions DJ team b2b",
-   "key": "innervisions-dj-team-b2b",
+   "id": "awakenings-2011:innervissions-back2back2back",
+   "name": "Innervissions back2back2back",
+   "key": "innervissions-back2back2back",
    "performers": [
-    "innervisions-dj-team-b2b"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:a"
-    }
+    "innervissions-back2back2back"
    ]
   },
   {
@@ -422,40 +262,22 @@
    "key": "surgeles",
    "performers": [
     "surgeles"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:tim-wolff-live",
-   "name": "Tim Wolff (live)",
-   "key": "tim-wolff-live",
+   "id": "awakenings-2011:tim-wolff",
+   "name": "Tim Wolff",
+   "key": "tim-wolff",
    "performers": [
-    "tim-wolff-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
+    "tim-wolff"
    ]
   },
   {
-   "id": "awakenings-2011:counterpart-live",
-   "name": "Counterpart (live)",
-   "key": "counterpart-live",
+   "id": "awakenings-2011:counterpart",
+   "name": "Counterpart",
+   "key": "counterpart",
    "performers": [
-    "counterpart-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
+    "counterpart"
    ]
   },
   {
@@ -464,12 +286,6 @@
    "key": "gayle-san-and-sven-wittekind",
    "performers": [
     "gayle-san-and-sven-wittekind"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
    ]
   },
   {
@@ -478,12 +294,6 @@
    "key": "oscar-mulero-and-reeko",
    "performers": [
     "oscar-mulero-and-reeko"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
    ]
   },
   {
@@ -492,40 +302,22 @@
    "key": "fatima-hajji",
    "performers": [
     "fatima-hajji"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:god-s-army-frank-kvitta-and-boris-s-live",
-   "name": "God's Army (Frank Kvitta & Boris S) (live)",
-   "key": "god-s-army-frank-kvitta-and-boris-s-live",
+   "id": "awakenings-2011:god-s-army-frank-kvitta-and-boris-s",
+   "name": "God's Army (Frank Kvitta & Boris S)",
+   "key": "god-s-army-frank-kvitta-and-boris-s",
    "performers": [
-    "god-s-army-frank-kvitta-and-boris-s-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
+    "god-s-army-frank-kvitta-and-boris-s"
    ]
   },
   {
-   "id": "awakenings-2011:miss-djax-and-pet-duo-live",
-   "name": "Miss Djax & PET Duo (live)",
-   "key": "miss-djax-and-pet-duo-live",
+   "id": "awakenings-2011:pet-trio-pet-duo-and-miss-djax",
+   "name": "PET Trio (PET DUO & Miss Djax)",
+   "key": "pet-trio-pet-duo-and-miss-djax",
    "performers": [
-    "miss-djax-and-pet-duo-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
+    "pet-trio-pet-duo-and-miss-djax"
    ]
   },
   {
@@ -534,12 +326,6 @@
    "key": "dj-rush",
    "performers": [
     "dj-rush"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:z"
-    }
    ]
   },
   {
@@ -548,12 +334,6 @@
    "key": "kyle-hall",
    "performers": [
     "kyle-hall"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:y"
-    }
    ]
   },
   {
@@ -562,12 +342,6 @@
    "key": "jeff-mills",
    "performers": [
     "jeff-mills"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:y"
-    }
    ]
   },
   {
@@ -576,12 +350,6 @@
    "key": "joris-voorn",
    "performers": [
     "joris-voorn"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:y"
-    }
    ]
   },
   {
@@ -590,12 +358,6 @@
    "key": "chris-liebing",
    "performers": [
     "chris-liebing"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:y"
-    }
    ]
   },
   {
@@ -604,12 +366,6 @@
    "key": "speedy-j",
    "performers": [
     "speedy-j"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:y"
-    }
    ]
   },
   {
@@ -618,26 +374,14 @@
    "key": "gary-beck",
    "performers": [
     "gary-beck"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:x"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:sandwell-district-regis-and-function",
-   "name": "Sandwell District (Regis & Function)",
-   "key": "sandwell-district-regis-and-function",
+   "id": "awakenings-2011:sandwell-district",
+   "name": "Sandwell District",
+   "key": "sandwell-district",
    "performers": [
-    "sandwell-district-regis-and-function"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:x"
-    }
+    "sandwell-district"
    ]
   },
   {
@@ -646,12 +390,6 @@
    "key": "luke-slater",
    "performers": [
     "luke-slater"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:x"
-    }
    ]
   },
   {
@@ -660,12 +398,6 @@
    "key": "ben-klock-and-marcel-dettmann",
    "performers": [
     "ben-klock-and-marcel-dettmann"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:x"
-    }
    ]
   },
   {
@@ -674,12 +406,6 @@
    "key": "laurent-garnier-presents-l-b-s",
    "performers": [
     "laurent-garnier-presents-l-b-s"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:x"
-    }
    ]
   },
   {
@@ -688,12 +414,6 @@
    "key": "rik-woldring-and-malbetrieb",
    "performers": [
     "rik-woldring-and-malbetrieb"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:w"
-    }
    ]
   },
   {
@@ -702,12 +422,6 @@
    "key": "seth-troxler",
    "performers": [
     "seth-troxler"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:w"
-    }
    ]
   },
   {
@@ -716,12 +430,6 @@
    "key": "luciano",
    "performers": [
     "luciano"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:w"
-    }
    ]
   },
   {
@@ -730,12 +438,6 @@
    "key": "ricardo-villalobos",
    "performers": [
     "ricardo-villalobos"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:w"
-    }
    ]
   },
   {
@@ -744,12 +446,6 @@
    "key": "marco-carola",
    "performers": [
     "marco-carola"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:w"
-    }
    ]
   },
   {
@@ -758,12 +454,6 @@
    "key": "adam-beyer",
    "performers": [
     "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:w"
-    }
    ]
   },
   {
@@ -772,12 +462,6 @@
    "key": "tom-ruijg",
    "performers": [
     "tom-ruijg"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
    ]
   },
   {
@@ -786,12 +470,6 @@
    "key": "joseph-capriati",
    "performers": [
     "joseph-capriati"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
    ]
   },
   {
@@ -800,40 +478,22 @@
    "key": "len-faki",
    "performers": [
     "len-faki"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
    ]
   },
   {
-   "id": "awakenings-2011:vitalic-live",
-   "name": "Vitalic (live)",
-   "key": "vitalic-live",
+   "id": "awakenings-2011:vitalic",
+   "name": "Vitalic",
+   "key": "vitalic",
    "performers": [
-    "vitalic-live"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
+    "vitalic"
    ]
   },
   {
-   "id": "awakenings-2011:hi-tek-soul-starring-kevin-saunderson-and-derrick-may",
-   "name": "Hi Tek Soul: Starring Kevin Saunderson & Derrick May",
-   "key": "hi-tek-soul-starring-kevin-saunderson-and-derrick-may",
+   "id": "awakenings-2011:hi-tek-soul",
+   "name": "Hi Tek Soul",
+   "key": "hi-tek-soul",
    "performers": [
-    "hi-tek-soul-starring-kevin-saunderson-and-derrick-may"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
+    "hi-tek-soul"
    ]
   },
   {
@@ -842,12 +502,6 @@
    "key": "dave-clarke",
    "performers": [
     "dave-clarke"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
    ]
   },
   {
@@ -856,25 +510,504 @@
    "key": "ben-sims",
    "performers": [
     "ben-sims"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "awakenings-2011:v"
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "awakenings-2011:d1:c:1100:gabriel-chamorro",
+   "artistId": "awakenings-2011:gabriel-chamorro",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "11:00",
+   "end": "13:30"
+  },
+  {
+   "id": "awakenings-2011:d1:c:1330:kid-culture",
+   "artistId": "awakenings-2011:kid-culture",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "awakenings-2011:d1:c:1430:de-man-zonder-schaduw",
+   "artistId": "awakenings-2011:de-man-zonder-schaduw",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "awakenings-2011:d1:c:1600:specker",
+   "artistId": "awakenings-2011:specker",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2011:d1:c:1700:ida-engberg",
+   "artistId": "awakenings-2011:ida-engberg",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "awakenings-2011:d1:c:1830:robert-dietz",
+   "artistId": "awakenings-2011:robert-dietz",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "awakenings-2011:d1:c:2000:egbert",
+   "artistId": "awakenings-2011:egbert",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2011:d1:c:2100:dekmantel-soundsystem",
+   "artistId": "awakenings-2011:dekmantel-soundsystem",
+   "day": 1,
+   "stageId": "awakenings-2011:c",
+   "start": "21:00",
+   "end": "22:30"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1100:frank-haag",
+   "artistId": "awakenings-2011:frank-haag",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "11:00",
+   "end": "12:45"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1245:boris-werner",
+   "artistId": "awakenings-2011:boris-werner",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "12:45",
+   "end": "14:30"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1430:paul-ritch",
+   "artistId": "awakenings-2011:paul-ritch",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1530:2000-and-one",
+   "artistId": "awakenings-2011:2000-and-one",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "15:30",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1700:reboot",
+   "artistId": "awakenings-2011:reboot",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1800:karotte",
+   "artistId": "awakenings-2011:karotte",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "18:00",
+   "end": "19:45"
+  },
+  {
+   "id": "awakenings-2011:d1:b:1945:luke-abbott",
+   "artistId": "awakenings-2011:luke-abbott",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "awakenings-2011:d1:b:2030:margot",
+   "artistId": "awakenings-2011:margot",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "20:30",
+   "end": "21:15"
+  },
+  {
+   "id": "awakenings-2011:d1:b:2115:james-holden",
+   "artistId": "awakenings-2011:james-holden",
+   "day": 1,
+   "stageId": "awakenings-2011:b",
+   "start": "21:15",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1100:riso",
+   "artistId": "awakenings-2011:riso",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "11:00",
+   "end": "12:45"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1245:makam",
+   "artistId": "awakenings-2011:makam",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "12:45",
+   "end": "13:45"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1345:melon",
+   "artistId": "awakenings-2011:melon",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "13:45",
+   "end": "15:15"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1515:pantha-du-prince",
+   "artistId": "awakenings-2011:pantha-du-prince",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1615:mathias-kaden",
+   "artistId": "awakenings-2011:mathias-kaden",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "16:15",
+   "end": "17:45"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1745:ame",
+   "artistId": "awakenings-2011:ame",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "17:45",
+   "end": "19:15"
+  },
+  {
+   "id": "awakenings-2011:d1:a:1915:dixon",
+   "artistId": "awakenings-2011:dixon",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "19:15",
+   "end": "20:30"
+  },
+  {
+   "id": "awakenings-2011:d1:a:2030:henrik-schwarz",
+   "artistId": "awakenings-2011:henrik-schwarz",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "awakenings-2011:d1:a:2200:innervissions-back2back2back",
+   "artistId": "awakenings-2011:innervissions-back2back2back",
+   "day": 1,
+   "stageId": "awakenings-2011:a",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1100:surgeles",
+   "artistId": "awakenings-2011:surgeles",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "11:00",
+   "end": "12:45"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1245:tim-wolff",
+   "artistId": "awakenings-2011:tim-wolff",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1330:counterpart",
+   "artistId": "awakenings-2011:counterpart",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1430:gayle-san-and-sven-wittekind",
+   "artistId": "awakenings-2011:gayle-san-and-sven-wittekind",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "14:30",
+   "end": "16:00"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1600:oscar-mulero-and-reeko",
+   "artistId": "awakenings-2011:oscar-mulero-and-reeko",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1800:fatima-hajji",
+   "artistId": "awakenings-2011:fatima-hajji",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2011:d1:z:1900:god-s-army-frank-kvitta-and-boris-s",
+   "artistId": "awakenings-2011:god-s-army-frank-kvitta-and-boris-s",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "awakenings-2011:d1:z:2000:pet-trio-pet-duo-and-miss-djax",
+   "artistId": "awakenings-2011:pet-trio-pet-duo-and-miss-djax",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "awakenings-2011:d1:z:2130:dj-rush",
+   "artistId": "awakenings-2011:dj-rush",
+   "day": 1,
+   "stageId": "awakenings-2011:z",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2011:d1:y:1100:dekmantel-soundsystem",
+   "artistId": "awakenings-2011:dekmantel-soundsystem",
+   "day": 1,
+   "stageId": "awakenings-2011:y",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "awakenings-2011:d1:y:1300:kyle-hall",
+   "artistId": "awakenings-2011:kyle-hall",
+   "day": 1,
+   "stageId": "awakenings-2011:y",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2011:d1:y:1500:jeff-mills",
+   "artistId": "awakenings-2011:jeff-mills",
+   "day": 1,
+   "stageId": "awakenings-2011:y",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2011:d1:y:1700:joris-voorn",
+   "artistId": "awakenings-2011:joris-voorn",
+   "day": 1,
+   "stageId": "awakenings-2011:y",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2011:d1:y:1900:chris-liebing",
+   "artistId": "awakenings-2011:chris-liebing",
+   "day": 1,
+   "stageId": "awakenings-2011:y",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2011:d1:y:2100:speedy-j",
+   "artistId": "awakenings-2011:speedy-j",
+   "day": 1,
+   "stageId": "awakenings-2011:y",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2011:d1:x:1100:gary-beck",
+   "artistId": "awakenings-2011:gary-beck",
+   "day": 1,
+   "stageId": "awakenings-2011:x",
+   "start": "11:00",
+   "end": "13:30"
+  },
+  {
+   "id": "awakenings-2011:d1:x:1330:sandwell-district",
+   "artistId": "awakenings-2011:sandwell-district",
+   "day": 1,
+   "stageId": "awakenings-2011:x",
+   "start": "13:30",
+   "end": "15:15"
+  },
+  {
+   "id": "awakenings-2011:d1:x:1515:luke-slater",
+   "artistId": "awakenings-2011:luke-slater",
+   "day": 1,
+   "stageId": "awakenings-2011:x",
+   "start": "15:15",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2011:d1:x:1700:ben-klock-and-marcel-dettmann",
+   "artistId": "awakenings-2011:ben-klock-and-marcel-dettmann",
+   "day": 1,
+   "stageId": "awakenings-2011:x",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2011:d1:x:1900:laurent-garnier-presents-l-b-s",
+   "artistId": "awakenings-2011:laurent-garnier-presents-l-b-s",
+   "day": 1,
+   "stageId": "awakenings-2011:x",
+   "start": "19:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2011:d1:w:1100:rik-woldring-and-malbetrieb",
+   "artistId": "awakenings-2011:rik-woldring-and-malbetrieb",
+   "day": 1,
+   "stageId": "awakenings-2011:w",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "awakenings-2011:d1:w:1300:seth-troxler",
+   "artistId": "awakenings-2011:seth-troxler",
+   "day": 1,
+   "stageId": "awakenings-2011:w",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2011:d1:w:1500:luciano",
+   "artistId": "awakenings-2011:luciano",
+   "day": 1,
+   "stageId": "awakenings-2011:w",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2011:d1:w:1700:ricardo-villalobos",
+   "artistId": "awakenings-2011:ricardo-villalobos",
+   "day": 1,
+   "stageId": "awakenings-2011:w",
+   "start": "17:00",
+   "end": "19:00"
+  },
+  {
+   "id": "awakenings-2011:d1:w:1900:marco-carola",
+   "artistId": "awakenings-2011:marco-carola",
+   "day": 1,
+   "stageId": "awakenings-2011:w",
+   "start": "19:00",
+   "end": "21:00"
+  },
+  {
+   "id": "awakenings-2011:d1:w:2100:adam-beyer",
+   "artistId": "awakenings-2011:adam-beyer",
+   "day": 1,
+   "stageId": "awakenings-2011:w",
+   "start": "21:00",
+   "end": "23:00"
+  },
+  {
+   "id": "awakenings-2011:d1:v:1100:tom-ruijg",
+   "artistId": "awakenings-2011:tom-ruijg",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "11:00",
+   "end": "13:00"
+  },
+  {
+   "id": "awakenings-2011:d1:v:1300:joseph-capriati",
+   "artistId": "awakenings-2011:joseph-capriati",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "13:00",
+   "end": "15:00"
+  },
+  {
+   "id": "awakenings-2011:d1:v:1500:len-faki",
+   "artistId": "awakenings-2011:len-faki",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "15:00",
+   "end": "17:00"
+  },
+  {
+   "id": "awakenings-2011:d1:v:1700:vitalic",
+   "artistId": "awakenings-2011:vitalic",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "awakenings-2011:d1:v:1800:hi-tek-soul",
+   "artistId": "awakenings-2011:hi-tek-soul",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "18:00",
+   "end": "20:00"
+  },
+  {
+   "id": "awakenings-2011:d1:v:2000:dave-clarke",
+   "artistId": "awakenings-2011:dave-clarke",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "awakenings-2011:d1:v:2130:ben-sims",
+   "artistId": "awakenings-2011:ben-sims",
+   "day": 1,
+   "stageId": "awakenings-2011:v",
+   "start": "21:30",
+   "end": "23:00"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "http://www.awakenings.nl/en/parties/147/awakenings-festival/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "festival_site",
+   "site": "awakenings.com",
+   "url": "https://www.awakenings.com/en/events/2011/06/awakenings-festival/2149/",
+   "title": "Awakenings Festival 2011",
+   "publisher": "awakenings.com",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "71bdd98d32a81322c8432e71bc14078de3bafa6b3bd24b2e2c985e2d958d44d1",
+   "bytes": 1904
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20110704041942/http://www.awakenings.nl/en/parties/147/awakenings-festival/",
-    "captureTimestamp": "20110704041942",
-    "sha256": "d61bcddae13dfaa92b5fe33bb1a3891b9af1be9da44cfa63f1670bfbf85f43c6"
+    "page": "schedule",
+    "url": "https://www.awakenings.com/en/events/2011/06/awakenings-festival/2149/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "71bdd98d32a81322c8432e71bc14078de3bafa6b3bd24b2e2c985e2d958d44d1"
    }
   ]
  }

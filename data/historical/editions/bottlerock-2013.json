@@ -5,7 +5,7 @@
  "year": 2013,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -28,7 +28,20 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bottlerock-2013:willpower-stage",
+   "name": "WillPower Stage"
+  },
+  {
+   "id": "bottlerock-2013:citi-stage",
+   "name": "Citi Stage"
+  },
+  {
+   "id": "bottlerock-2013:miner-family-winery-stage",
+   "name": "Miner Family Winery Stage"
+  }
+ ],
  "artists": [
   {
    "id": "bottlerock-2013:the-avett-brothers",
@@ -36,11 +49,6 @@
    "key": "the-avett-brothers",
    "performers": [
     "the-avett-brothers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -49,11 +57,6 @@
    "key": "the-black-crowes",
    "performers": [
     "the-black-crowes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -62,11 +65,6 @@
    "key": "alo",
    "performers": [
     "alo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -75,11 +73,6 @@
    "key": "moonalice",
    "performers": [
     "moonalice"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -88,11 +81,6 @@
    "key": "ray-bertolino-and-the-forget-me-nots",
    "performers": [
     "ray-bertolino-and-the-forget-me-nots"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -101,11 +89,6 @@
    "key": "primus",
    "performers": [
     "primus"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -114,11 +97,6 @@
    "key": "cafe-tacuba",
    "performers": [
     "cafe-tacuba"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -127,11 +105,14 @@
    "key": "joan-jett-and-the-blackhearts",
    "performers": [
     "joan-jett-and-the-blackhearts"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "bottlerock-2013:x",
+   "name": "X",
+   "key": "x",
+   "performers": [
+    "x"
    ]
   },
   {
@@ -140,11 +121,6 @@
    "key": "the-refusers",
    "performers": [
     "the-refusers"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -153,11 +129,6 @@
    "key": "cosmos-percussion-orchestra",
    "performers": [
     "cosmos-percussion-orchestra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -166,11 +137,6 @@
    "key": "violent-femmes",
    "performers": [
     "violent-femmes"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -179,11 +145,6 @@
    "key": "richard-thompson-electric-trio",
    "performers": [
     "richard-thompson-electric-trio"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -192,11 +153,6 @@
    "key": "delta-spirit",
    "performers": [
     "delta-spirit"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -205,11 +161,6 @@
    "key": "the-iron-heart",
    "performers": [
     "the-iron-heart"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -218,11 +169,6 @@
    "key": "the-silverado-pickups",
    "performers": [
     "the-silverado-pickups"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -231,11 +177,6 @@
    "key": "the-black-keys",
    "performers": [
     "the-black-keys"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -244,11 +185,6 @@
    "key": "the-shins",
    "performers": [
     "the-shins"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -257,11 +193,6 @@
    "key": "alabama-shakes",
    "performers": [
     "alabama-shakes"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -270,11 +201,6 @@
    "key": "vintage-trouble",
    "performers": [
     "vintage-trouble"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -283,11 +209,6 @@
    "key": "flagship",
    "performers": [
     "flagship"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -296,11 +217,6 @@
    "key": "the-flaming-lips",
    "performers": [
     "the-flaming-lips"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -309,11 +225,6 @@
    "key": "andrew-bird",
    "performers": [
     "andrew-bird"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -322,11 +233,6 @@
    "key": "dirty-projectors",
    "performers": [
     "dirty-projectors"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -335,11 +241,6 @@
    "key": "allah-las",
    "performers": [
     "allah-las"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -348,11 +249,6 @@
    "key": "they-went-ghost",
    "performers": [
     "they-went-ghost"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -361,11 +257,6 @@
    "key": "matt-nathanson",
    "performers": [
     "matt-nathanson"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -374,11 +265,6 @@
    "key": "blues-traveler",
    "performers": [
     "blues-traveler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -387,11 +273,6 @@
    "key": "justin-townes-earle",
    "performers": [
     "justin-townes-earle"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -400,11 +281,6 @@
    "key": "tristan-prettyman",
    "performers": [
     "tristan-prettyman"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -413,11 +289,6 @@
    "key": "the-whiskey-sisters",
    "performers": [
     "the-whiskey-sisters"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
@@ -426,11 +297,6 @@
    "key": "kings-of-leon",
    "performers": [
     "kings-of-leon"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -439,11 +305,6 @@
    "key": "jane-s-addiction",
    "performers": [
     "jane-s-addiction"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -452,11 +313,6 @@
    "key": "bad-religion",
    "performers": [
     "bad-religion"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -465,11 +321,6 @@
    "key": "rndm",
    "performers": [
     "rndm"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -478,11 +329,6 @@
    "key": "best-coast",
    "performers": [
     "best-coast"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -491,11 +337,6 @@
    "key": "ben-harper-and-charlie-musselwhite",
    "performers": [
     "ben-harper-and-charlie-musselwhite"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -504,11 +345,6 @@
    "key": "edward-sharpe-and-the-magnetic-zeros",
    "performers": [
     "edward-sharpe-and-the-magnetic-zeros"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -517,11 +353,6 @@
    "key": "dwight-yoakam",
    "performers": [
     "dwight-yoakam"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -530,11 +361,6 @@
    "key": "allen-stone",
    "performers": [
     "allen-stone"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -543,11 +369,6 @@
    "key": "sharon-van-etten",
    "performers": [
     "sharon-van-etten"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -556,11 +377,6 @@
    "key": "iron-and-wine",
    "performers": [
     "iron-and-wine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -569,11 +385,6 @@
    "key": "jackson-browne",
    "performers": [
     "jackson-browne"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -582,11 +393,6 @@
    "key": "donavon-frankenreiter",
    "performers": [
     "donavon-frankenreiter"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -595,11 +401,6 @@
    "key": "carolina-chocolate-drops",
    "performers": [
     "carolina-chocolate-drops"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -608,11 +409,6 @@
    "key": "tift-merritt",
    "performers": [
     "tift-merritt"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -621,11 +417,6 @@
    "key": "martin-harley",
    "performers": [
     "martin-harley"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
@@ -634,11 +425,6 @@
    "key": "zac-brown-band",
    "performers": [
     "zac-brown-band"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -647,11 +433,6 @@
    "key": "train",
    "performers": [
     "train"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -660,11 +441,6 @@
    "key": "michael-franti-and-spearhead",
    "performers": [
     "michael-franti-and-spearhead"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -673,11 +449,6 @@
    "key": "kacey-musgraves",
    "performers": [
     "kacey-musgraves"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -686,11 +457,6 @@
    "key": "the-secret-sisters",
    "performers": [
     "the-secret-sisters"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -699,11 +465,6 @@
    "key": "cake",
    "performers": [
     "cake"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -712,11 +473,6 @@
    "key": "the-wallflowers",
    "performers": [
     "the-wallflowers"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -725,11 +481,6 @@
    "key": "grouplove",
    "performers": [
     "grouplove"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -738,11 +489,6 @@
    "key": "rogue-wave",
    "performers": [
     "rogue-wave"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -751,11 +497,6 @@
    "key": "girls-and-boys",
    "performers": [
     "girls-and-boys"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -764,11 +505,6 @@
    "key": "rodrigo-y-gabriela",
    "performers": [
     "rodrigo-y-gabriela"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -777,11 +513,6 @@
    "key": "brandi-carlile",
    "performers": [
     "brandi-carlile"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -790,11 +521,6 @@
    "key": "mavis-staples",
    "performers": [
     "mavis-staples"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -803,11 +529,6 @@
    "key": "charlie-musselwhite",
    "performers": [
     "charlie-musselwhite"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   },
   {
@@ -816,37 +537,591 @@
    "key": "erin-o-hara",
    "performers": [
     "erin-o-hara"
-   ],
-   "appearances": [
-    {
-     "day": 4
-    }
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bottlerock-2013:d1:willpower-stage:1930:the-avett-brothers",
+   "artistId": "bottlerock-2013:the-avett-brothers",
+   "day": 1,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:willpower-stage:1700:the-black-crowes",
+   "artistId": "bottlerock-2013:the-black-crowes",
+   "day": 1,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:willpower-stage:1515:alo",
+   "artistId": "bottlerock-2013:alo",
+   "day": 1,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "15:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:willpower-stage:1330:moonalice",
+   "artistId": "bottlerock-2013:moonalice",
+   "day": 1,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:willpower-stage:1215:ray-bertolino-and-the-forget-me-nots",
+   "artistId": "bottlerock-2013:ray-bertolino-and-the-forget-me-nots",
+   "day": 1,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "12:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:citi-stage:2000:primus",
+   "artistId": "bottlerock-2013:primus",
+   "day": 1,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:citi-stage:1815:cafe-tacuba",
+   "artistId": "bottlerock-2013:cafe-tacuba",
+   "day": 1,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:citi-stage:1630:joan-jett-and-the-blackhearts",
+   "artistId": "bottlerock-2013:joan-jett-and-the-blackhearts",
+   "day": 1,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:citi-stage:1445:x",
+   "artistId": "bottlerock-2013:x",
+   "day": 1,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:citi-stage:1315:the-refusers",
+   "artistId": "bottlerock-2013:the-refusers",
+   "day": 1,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "13:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:citi-stage:1200:cosmos-percussion-orchestra",
+   "artistId": "bottlerock-2013:cosmos-percussion-orchestra",
+   "day": 1,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:miner-family-winery-stage:2000:violent-femmes",
+   "artistId": "bottlerock-2013:violent-femmes",
+   "day": 1,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:miner-family-winery-stage:1745:richard-thompson-electric-trio",
+   "artistId": "bottlerock-2013:richard-thompson-electric-trio",
+   "day": 1,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:miner-family-winery-stage:1600:delta-spirit",
+   "artistId": "bottlerock-2013:delta-spirit",
+   "day": 1,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:miner-family-winery-stage:1415:the-iron-heart",
+   "artistId": "bottlerock-2013:the-iron-heart",
+   "day": 1,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d1:miner-family-winery-stage:1215:the-silverado-pickups",
+   "artistId": "bottlerock-2013:the-silverado-pickups",
+   "day": 1,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "12:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:willpower-stage:2030:the-black-keys",
+   "artistId": "bottlerock-2013:the-black-keys",
+   "day": 2,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:willpower-stage:1800:the-shins",
+   "artistId": "bottlerock-2013:the-shins",
+   "day": 2,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:willpower-stage:1600:alabama-shakes",
+   "artistId": "bottlerock-2013:alabama-shakes",
+   "day": 2,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:willpower-stage:1400:vintage-trouble",
+   "artistId": "bottlerock-2013:vintage-trouble",
+   "day": 2,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:willpower-stage:1230:flagship",
+   "artistId": "bottlerock-2013:flagship",
+   "day": 2,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:citi-stage:1930:the-flaming-lips",
+   "artistId": "bottlerock-2013:the-flaming-lips",
+   "day": 2,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:citi-stage:1730:andrew-bird",
+   "artistId": "bottlerock-2013:andrew-bird",
+   "day": 2,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:citi-stage:1530:dirty-projectors",
+   "artistId": "bottlerock-2013:dirty-projectors",
+   "day": 2,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "15:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:citi-stage:1400:allah-las",
+   "artistId": "bottlerock-2013:allah-las",
+   "day": 2,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:citi-stage:1230:they-went-ghost",
+   "artistId": "bottlerock-2013:they-went-ghost",
+   "day": 2,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:miner-family-winery-stage:2015:matt-nathanson",
+   "artistId": "bottlerock-2013:matt-nathanson",
+   "day": 2,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:miner-family-winery-stage:1745:blues-traveler",
+   "artistId": "bottlerock-2013:blues-traveler",
+   "day": 2,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:miner-family-winery-stage:1545:justin-townes-earle",
+   "artistId": "bottlerock-2013:justin-townes-earle",
+   "day": 2,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "15:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:miner-family-winery-stage:1345:tristan-prettyman",
+   "artistId": "bottlerock-2013:tristan-prettyman",
+   "day": 2,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "13:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d2:miner-family-winery-stage:1200:the-whiskey-sisters",
+   "artistId": "bottlerock-2013:the-whiskey-sisters",
+   "day": 2,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:willpower-stage:2030:kings-of-leon",
+   "artistId": "bottlerock-2013:kings-of-leon",
+   "day": 3,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:willpower-stage:1800:jane-s-addiction",
+   "artistId": "bottlerock-2013:jane-s-addiction",
+   "day": 3,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:willpower-stage:1600:bad-religion",
+   "artistId": "bottlerock-2013:bad-religion",
+   "day": 3,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:willpower-stage:1400:rndm",
+   "artistId": "bottlerock-2013:rndm",
+   "day": 3,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:willpower-stage:1230:best-coast",
+   "artistId": "bottlerock-2013:best-coast",
+   "day": 3,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:citi-stage:2015:ben-harper-and-charlie-musselwhite",
+   "artistId": "bottlerock-2013:ben-harper-and-charlie-musselwhite",
+   "day": 3,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:citi-stage:1815:edward-sharpe-and-the-magnetic-zeros",
+   "artistId": "bottlerock-2013:edward-sharpe-and-the-magnetic-zeros",
+   "day": 3,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:citi-stage:1630:dwight-yoakam",
+   "artistId": "bottlerock-2013:dwight-yoakam",
+   "day": 3,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:citi-stage:1445:allen-stone",
+   "artistId": "bottlerock-2013:allen-stone",
+   "day": 3,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:citi-stage:1300:sharon-van-etten",
+   "artistId": "bottlerock-2013:sharon-van-etten",
+   "day": 3,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:miner-family-winery-stage:1945:iron-and-wine",
+   "artistId": "bottlerock-2013:iron-and-wine",
+   "day": 3,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:miner-family-winery-stage:1745:jackson-browne",
+   "artistId": "bottlerock-2013:jackson-browne",
+   "day": 3,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:miner-family-winery-stage:1600:donavon-frankenreiter",
+   "artistId": "bottlerock-2013:donavon-frankenreiter",
+   "day": 3,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:miner-family-winery-stage:1430:carolina-chocolate-drops",
+   "artistId": "bottlerock-2013:carolina-chocolate-drops",
+   "day": 3,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "14:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:miner-family-winery-stage:1300:tift-merritt",
+   "artistId": "bottlerock-2013:tift-merritt",
+   "day": 3,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d3:miner-family-winery-stage:1145:martin-harley",
+   "artistId": "bottlerock-2013:martin-harley",
+   "day": 3,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "11:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:willpower-stage:2030:zac-brown-band",
+   "artistId": "bottlerock-2013:zac-brown-band",
+   "day": 4,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "20:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:willpower-stage:1800:train",
+   "artistId": "bottlerock-2013:train",
+   "day": 4,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:willpower-stage:1600:michael-franti-and-spearhead",
+   "artistId": "bottlerock-2013:michael-franti-and-spearhead",
+   "day": 4,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:willpower-stage:1400:kacey-musgraves",
+   "artistId": "bottlerock-2013:kacey-musgraves",
+   "day": 4,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:willpower-stage:1200:the-secret-sisters",
+   "artistId": "bottlerock-2013:the-secret-sisters",
+   "day": 4,
+   "stageId": "bottlerock-2013:willpower-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:citi-stage:2000:cake",
+   "artistId": "bottlerock-2013:cake",
+   "day": 4,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:citi-stage:1815:the-wallflowers",
+   "artistId": "bottlerock-2013:the-wallflowers",
+   "day": 4,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:citi-stage:1630:grouplove",
+   "artistId": "bottlerock-2013:grouplove",
+   "day": 4,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "16:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:citi-stage:1445:rogue-wave",
+   "artistId": "bottlerock-2013:rogue-wave",
+   "day": 4,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "14:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:citi-stage:1300:girls-and-boys",
+   "artistId": "bottlerock-2013:girls-and-boys",
+   "day": 4,
+   "stageId": "bottlerock-2013:citi-stage",
+   "start": "13:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:miner-family-winery-stage:2015:rodrigo-y-gabriela",
+   "artistId": "bottlerock-2013:rodrigo-y-gabriela",
+   "day": 4,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:miner-family-winery-stage:1745:brandi-carlile",
+   "artistId": "bottlerock-2013:brandi-carlile",
+   "day": 4,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "17:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:miner-family-winery-stage:1600:mavis-staples",
+   "artistId": "bottlerock-2013:mavis-staples",
+   "day": 4,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:miner-family-winery-stage:1415:charlie-musselwhite",
+   "artistId": "bottlerock-2013:charlie-musselwhite",
+   "day": 4,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "14:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2013:d4:miner-family-winery-stage:1230:erin-o-hara",
+   "artistId": "bottlerock-2013:erin-o-hara",
+   "day": 4,
+   "stageId": "bottlerock-2013:miner-family-winery-stage",
+   "start": "12:30",
+   "end": null,
+   "openEnd": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
    "site": "sfstation.com",
-   "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/",
+   "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/amp/",
    "title": "The BottleRock Napa Festival Schedule, Giveaway",
    "publisher": "SF Station",
    "published": "2013-05-08",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "83fac8ea3c8e169d560d499730d6b7e058563c9781f1a339ac08f7c88ef60eb6",
-   "bytes": 3523
+   "sha256": "2ddb4414cf41084d28613068387ed9f9b287ad047314860453c781f176b613ee",
+   "bytes": 3712
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "83fac8ea3c8e169d560d499730d6b7e058563c9781f1a339ac08f7c88ef60eb6"
+    "page": "schedule",
+    "url": "https://www.sfstation.com/2013/05/08/bottle-rock-napa-festival-schedule/amp/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "2ddb4414cf41084d28613068387ed9f9b287ad047314860453c781f176b613ee"
    }
   ]
  }

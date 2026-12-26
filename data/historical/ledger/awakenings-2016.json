@@ -1,24 +1,23 @@
 {
   "id": "awakenings-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "3voor12.vpro.nl",
-    "url": "https://3voor12.vpro.nl/artikelen/overzicht/2016/hooikoorts-2016/Awakenings-2016.html",
-    "title": "Hooikoorts: Hele line-up Awakenings 2016 bekend",
-    "publisher": "VPRO 3voor12",
-    "published": "2016-01-22",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "festival_site",
+    "site": "awakenings.com",
+    "url": "https://www.awakenings.com/en/events/2016/06/awakenings-festival-2016-day-one/2316/",
+    "title": "Awakenings Festival 2016 Day One",
+    "publisher": "awakenings.com",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "24dd199c5b34702a91c123ecd29df57a8abd90188a3c778345a3ff49a3cf9bae",
-    "bytes": 2257
+    "sha256": "19c2f3a969abaedd4c40ccae2032a1d08ff326dee30c84bf7678122de582d53a",
+    "bytes": 3658
   },
   "printed": {
     "days": {
-      "1": "Zaterdag 25 juni",
-      "2": "Zondag 26 juni"
+      "1": "Saturday June 25 2016",
+      "2": "Sunday June 26 2016"
     }
   },
   "datesFrom": {
@@ -30,13 +29,11 @@
     "evidence": "https://haarlemmermeer.nieuws.nl/nieuws/awakenings-techno-maakt-omwonenden-tureluurs-akelige-bass-dreunt-door-in-je-lijf",
     "published": "2016-06-27"
   },
-  "note": "The full lineup by day and area as announced on 22 January 2016, printed as a run of names without separators, so the split into acts is by hand; spellings are the article's own and later changes are not shown.",
-  "spellings": {
-    "Sven Vath": "Sven Väth"
-  },
+  "note": "Each day has its own page on the same site; the second is https://www.awakenings.com/en/events/2016/06/awakenings-festival-2016-day-two/2320/",
   "verified": {
     "billings": 95,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 103
   },
   "stageOrder": [
     "Area V",
@@ -46,7 +43,11 @@
     "Area Z",
     "Area A",
     "Area B",
-    "Area C"
+    "Area C",
+    "Area V Drumcode",
+    "Area Y Richie Hawtin",
+    "Area Z Electric Deluxe",
+    "Area C Joris Voorn & Friends"
   ],
   "dropped": []
 }

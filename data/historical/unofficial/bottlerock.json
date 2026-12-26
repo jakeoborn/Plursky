@@ -5,7 +5,13 @@
     "year": 2013,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
+    "exclude": {
+      "billings": [
+        "Hells Belles Burlesque"
+      ],
+      "why": "A burlesque show, not a music set."
+    },
     "dates": [
       [
         "2013-05-09",
@@ -31,7 +37,15 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
+    "billedWithoutTime": {
+      "why": "The daily lineup bills Roem Baur on Friday, but the timetable prints no slot for the act.",
+      "sameAs": {
+        "Anchor and the Bell": "Anchor & The Bell",
+        "Kristen Van Dyke & The Bunnies": "Kristen Van Dyke",
+        "Amber Snider": "The Amber Snider Trio"
+      }
+    },
     "dates": [
       [
         "2014-05-30",

@@ -345,6 +345,19 @@ const out = build();
     'edc-las-vegas-2019:d1:quantumvalley:0300:gentech-mark-sherry-and-scot-project',
     'edc-las-vegas-2019:d3:cosmicmeadow:0000:tchami-x-malaa-no-redemption',
     'edc-las-vegas-2021:d3:basspod:1900:fury-mc-dino',
+    // Awakenings 2010-2017: the festival's own pages, read as they are now, print the pair
+    // and link both artists, but such a row carries no page for the ruling to cite.
+    'awakenings-2010:d1:y:1515:ben-klock-and-marcel-dettmann',
+    'awakenings-2011:d1:x:1700:ben-klock-and-marcel-dettmann',
+    'awakenings-2013:d1:area-y:2100:ben-klock-and-marcel-dettmann',
+    'awakenings-2014:d2:area-z:2100:ben-klock-and-marcel-dettmann',
+    'awakenings-2015:d2:area-x:2100:ben-klock-and-marcel-dettmann',
+    'awakenings-2016:d2:area-x:2115:ben-klock-and-marcel-dettmann',
+    'awakenings-2017:d2:area-x-tent:2100:ben-klock-and-marcel-dettmann',
+    // Press timetable rows (Sónar 2014): no first-party page of their own.
+    'sonar-2014:d1:despacio:1530:despacio-james-murphy-2manydjs',
+    'sonar-2014:d2:despacio:1530:despacio-james-murphy-2manydjs',
+    'sonar-2014:d3:despacio:1530:despacio-james-murphy-2manydjs',
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));

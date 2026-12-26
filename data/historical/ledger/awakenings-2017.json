@@ -1,24 +1,23 @@
 {
   "id": "awakenings-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "ra.co",
-    "url": "https://ra.co/news/37954",
-    "title": "Sven Väth, Ben Klock, Ricardo Villalobos play Awakenings Festival 2017",
-    "publisher": "Resident Advisor",
-    "published": "2017-01-24",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "0cdd0786b423319468c354ea2f0f90a11ff30eeb70fb1f88ae2a4e861b548ae5",
-    "bytes": 2771
+    "kind": "festival_site",
+    "site": "awakenings.com",
+    "url": "https://www.awakenings.com/en/events/2017/06/awakenings-festival-2017-saturday/2350/",
+    "title": "Awakenings Festival 2017 Saturday",
+    "publisher": "awakenings.com",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "61c4f77d12dc773ea86e657b534150990fd0ea515bd0c83758e87f8dfa3ca4c5",
+    "bytes": 3668
   },
   "printed": {
     "days": {
-      "1": "Sat, Jun 24, 2017",
-      "2": "Sun, Jun 25, 2017"
+      "1": "Saturday June 24 2017",
+      "2": "Sunday June 25 2017"
     }
   },
   "datesFrom": {
@@ -30,11 +29,59 @@
     "evidence": "https://www.deephouseamsterdam.com/party-report-awakenings-2017/",
     "published": "2017-07-04"
   },
-  "note": "The two day listings attached to Resident Advisor's lineup announcement of 24 January 2017; they name only the artists tagged in each listing, split back-to-back pairs into single names, and leave out some billed acts (Sven Väth and The Black Madonna among them), so this is not the complete lineup.",
-  "verified": {
-    "billings": 97,
-    "inSourceText": true
+  "note": "Each day has its own page on the same site; the second is https://www.awakenings.com/en/events/2017/06/awakenings-festival-2017-sunday/2354/",
+  "billedWithoutTime": {
+    "why": "The festival's own page leaves a gap from 14:00 to 17:00 in Area W on Saturday, where it prints neither Agents Of Time nor Hot Since 82; both are kept from the lineup with no set time. Truss and Tessela play as their duo Overmono.",
+    "sameAs": {
+      "Truss": "Overmono",
+      "Tessela": "Overmono",
+      "Wighnomy Brothers": "Wighnomy Bros"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "ra.co",
+        "url": "https://ra.co/news/37954",
+        "title": "Sven Väth, Ben Klock, Ricardo Villalobos play Awakenings Festival 2017",
+        "publisher": "Resident Advisor",
+        "published": "2017-01-24",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "partial",
+        "sha256": "0cdd0786b423319468c354ea2f0f90a11ff30eeb70fb1f88ae2a4e861b548ae5",
+        "bytes": 2771
+      },
+      "dates": "2017-06-24..2017-06-25",
+      "sheetSha256": "ba1043e05d17790e6ca973099867f79c97f72c5094ac77947c6739e4aa79c310"
+    },
+    "acts": [
+      {
+        "billing": "Agents Of Time",
+        "day": 1
+      },
+      {
+        "billing": "Hot Since 82",
+        "day": 1
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 94,
+    "inSourceText": true,
+    "sets": 102
+  },
+  "stageOrder": [
+    "Area V - Open Air",
+    "Area W - Open Air",
+    "Area X - Tent",
+    "Area Y - Tent",
+    "Area Z - Tent",
+    "Area A - Tent",
+    "Area B - Open Air",
+    "Area C - Desperados",
+    "Area W - Drumcode",
+    "Area C - Spectrum",
+    "No set time found"
+  ],
   "dropped": []
 }
