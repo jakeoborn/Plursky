@@ -464,45 +464,7 @@ const FESTIVALS_REGISTRY = [
     emoji: "🌵",
     region: "North America",
   },
-  {
-    // ── Electric Forest 2027 — Double JJ Ranch, Rothbury MI ──
-    // ROLLED 2026-08-27 from electric-forest-2026. The 2026 edition ran
-    // Jun 25–28 and this entry never flipped to available:true, so its whole
-    // data layer (EF_STAGES / EF_ARTISTS / EF_AMENITIES, ~123 acts with
-    // PROVISIONAL stage assignments and placeholder set times, plus
-    // centroid-guessed gpsAnchors) described a festival that is now in the
-    // past. Per AGENTS.md §4 a gated entry whose date has passed never flips,
-    // so shipping it forward would only ever mis-tag photos and mis-date
-    // JSON-LD. It is deleted here rather than carried: recover the full block
-    // with `git show 615fa40:data.jsx` (EF_STAGES ≈ L1271, EF_ARTISTS ≈ L1296,
-    // EF_AMENITIES ≈ L1426) when the 2027 flip session rebuilds it against the
-    // official 2027 map + lineup.
-    //
-    // Official 2027 dates (read 2026-12-04 on electricforest.com, the festival's
-    // site): "Electric Forest Returns June 24 - 27, 2027" in Rothbury,
-    // Michigan; passes on sale Dec 11, 2026. No 2027 lineup yet.
-    config: {
-      id:        "electric-forest-2027",
-      // Official site, checked reachable 2026-09-24. No 2027 lineup yet.
-      officialEvent: { website: "https://www.electricforest.com/", observedAt: "2026-12-04" },
-      // The festival's OWN map page (2026 map; no 2027 map yet), linked never embedded.
-      mapSource: { url: "https://www.electricforestfestival.com/maps", observedAt: "2026-09-24", mapYear: 2026 },
-      name:      "Electric Forest 2027",
-      shortName: "Forest 2027",
-      brand:     "Electric Forest",
-      tagline:   "Four days under the electric canopy",
-      location:  "Double JJ Ranch · Rothbury, MI",
-      locationShort: "Double JJ Ranch",
-      dates:     "Jun 24–27, 2027",
-      year:      2027,
-      // Night Print accent: the festival's own first-party colour (ledger: scripts/test-night-print.mjs)
-      print: { accent: "#6244BB", source: { url: "https://www.electricforestfestival.com/", observedAt: "2026-10-09", seenAs: "Inline <style> in the homepage HTML: `.c-button.primary { background-color:#6244BB; border:3px solid #6244BB }`, `a:hover { color:#6244BB }`, `.c-primaryButton:hover` text/border (21 uses); the AEG template sheet style.v3.css carries no site colour.", confidence: "high" }, note: "No <meta theme-color> and no custom properties; the site-specific inline CSS makes purple #6244BB the primary button and link-hover colour (dark green #2d4031 is used for borders/pass headers, teal #02A1A9 for info bars)." },
-    },
-    available: false,
-    accent:    "#34d399",
-    emoji:     "🌲",
-    region:    "North America",
-  },
+  // Electric Forest 2027 lives in data/festivals/electric-forest-2027.js.
   {
     // ── Das Energi 2027 — The Great Saltair, Magna UT ──
     // Added 2026-11-10 as a gated preview. V2 Presents + MASV; the 2026
@@ -529,31 +491,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "⚡",
     region:    "North America",
   },
-  {
-    // ── Movement 2027 — Hart Plaza, Detroit MI ──
-    // Added 2026-11-11 as a gated preview. Dates from movementfestival.com/faqs,
-    // read 2026-11-11: "Movement 2027 will take place Memorial Day Weekend,
-    // starting Saturday, May 29 through Monday, May 31, inside Hart Plaza".
-    // No 2027 lineup yet.
-    config: {
-      id:        "movement-2027",
-      officialEvent: { website: "https://movementfestival.com/", observedAt: "2026-11-11" },
-      name:      "Movement 2027",
-      shortName: "Movement",
-      brand:     "Movement",
-      tagline:   "Memorial Day weekend of techno in downtown Detroit",
-      location:  "Hart Plaza · Detroit, MI",
-      locationShort: "Hart Plaza",
-      dates:     "May 29–31, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://movementfestival.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#94a3b8",
-    emoji:     "🏙️",
-    region:    "North America",
-  },
+  // Movement 2027 lives in data/festivals/movement-2027.js.
   {
     // ── Shambhala 2027 — Salmo River Ranch, BC ──
     // Added 2026-11-11 as a gated preview. Dates from the official site's page
@@ -815,56 +753,8 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🌼",
     region:    "North America",
   },
-  {
-    // ── Tomorrowland Brasil 2027 — Itu, São Paulo, Brazil ──
-    // Added 2026-11-11 as a gated preview. Dates from brasil.tomorrowland.com,
-    // read 2026-11-11: "April 30 - May 2, 2027 | Itu - São Paulo, Brazil".
-    // The site's text names no venue, so none is loaded here.
-    config: {
-      id:        "tomorrowland-brasil-2027",
-      officialEvent: { website: "https://brasil.tomorrowland.com/", observedAt: "2026-11-11" },
-      name:      "Tomorrowland Brasil 2027",
-      shortName: "Tomorrowland Brasil",
-      brand:     "Tomorrowland",
-      tagline:   "Three days of Tomorrowland in São Paulo state",
-      location:  "Itu, Brazil",
-      locationShort: "Itu",
-      dates:     "Apr 30 – May 2, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://brasil.tomorrowland.com/", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#22c55e",
-    emoji:     "🦜",
-    region:    "Latin America",
-  },
-  {
-    // ── Primavera Sound Barcelona 2027 — Parc del Fòrum, Barcelona ──
-    // Added 2026-11-11 as a gated preview. Dates from primaverasound.com's
-    // early-bird page, read 2026-11-11: "Primavera Sound Barcelona will
-    // celebrate the main days of its 25th edition from 3rd to 5th June at
-    // Parc del Fòrum." Loaded as the three main days; the city shows around
-    // them are not. No full 2027 lineup read yet.
-    config: {
-      id:        "primavera-sound-2027",
-      officialEvent: { website: "https://www.primaverasound.com/en/barcelona", observedAt: "2026-11-11" },
-      name:      "Primavera Sound Barcelona 2027",
-      shortName: "Primavera Sound",
-      brand:     "Primavera Sound",
-      tagline:   "The 25th edition by the sea",
-      location:  "Parc del Fòrum · Barcelona, Spain",
-      locationShort: "Parc del Fòrum",
-      dates:     "Jun 3–5, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.primaverasound.com/en/barcelona", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#f472b6",
-    emoji:     "🌊",
-    region:    "Europe",
-  },
+  // Tomorrowland Brasil 2027 lives in data/festivals/tomorrowland-brasil-2027.js.
+  // Primavera Sound Barcelona 2027 lives in data/festivals/primavera-sound-2027.js.
   {
     // ── Boom Festival 2027 — Idanha-a-Nova, Portugal ──
     // Added 2026-11-11 as a gated preview. Dates from boomfestival.org's own
@@ -891,30 +781,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🌕",
     region:    "Europe",
   },
-  {
-    // ── Sziget 2027 — Budapest, Hungary ──
-    // Added 2026-11-11 as a gated preview. Dates from szigetfestival.com's
-    // festival-info page, read 2026-11-11: "Sziget Festival 2027 is ON from
-    // 10–14 August – Tuesday to Saturday". No 2027 lineup yet.
-    config: {
-      id:        "sziget-2027",
-      officialEvent: { website: "https://szigetfestival.com/en/festival-info", observedAt: "2026-11-11" },
-      name:      "Sziget 2027",
-      shortName: "Sziget",
-      brand:     "Sziget Festival",
-      tagline:   "Five days on the Island of Freedom",
-      location:  "Budapest, Hungary",
-      locationShort: "Budapest",
-      dates:     "Aug 10–14, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://szigetfestival.com/en/festival-info", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#ef4444",
-    emoji:     "🏝️",
-    region:    "Europe",
-  },
+  // Sziget 2027 lives in data/festivals/sziget-2027.js.
   // time-warp-2027 is a festival module now: data/festivals/time-warp-2027.js
   // sonar-2027 is a festival module now: data/festivals/sonar-2027.js
   // (lineup read 2026-12-23 from its official page, gated until a flip PR).
@@ -947,29 +814,7 @@ const FESTIVALS_REGISTRY = [
     region:    "Europe",
   },
   // Lollapalooza India 2027 lives in data/festivals/lollapalooza-india-2027.js.
-  {
-    // ── Lollapalooza Argentina 2027 — Hipódromo de San Isidro ──
-    // Added 2026-11-15 as a gated preview. Dates and venue from lollapaloozaar.com, read 2026-11-15: "Hipódromo de
-    // San Isidro 12, 13 y 14 de Marzo 2027". No 2027 lineup in text yet.
-    config: {
-      id:        "lollapalooza-argentina-2027",
-      officialEvent: { website: "https://www.lollapaloozaar.com/", tickets: "https://www.allaccess.com.ar/event/lollapalooza-2027", observedAt: "2026-11-22" },
-      name:      "Lollapalooza Argentina 2027",
-      shortName: "Lolla Argentina",
-      brand:     "Lollapalooza",
-      tagline:   "Three days of Lollapalooza outside Buenos Aires",
-      location:  "Hipódromo de San Isidro · San Isidro, Argentina",
-      locationShort: "Hipódromo de San Isidro",
-      dates:     "Mar 12–14, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://www.lollapaloozaar.com/", observedAt: "2026-11-15" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#38bdf8",
-    emoji:     "🎪",
-    region:    "Latin America",
-  },
+  // Lollapalooza Argentina 2027 lives in data/festivals/lollapalooza-argentina-2027.js.
   {
     // ── Ultra South Africa 2027 — Cape Town and Johannesburg ──
     // Added 2026-11-15 as a gated preview. Dates from ultrasouthafrica.com, read 2026-11-15: page title "Ultra
@@ -1220,33 +1065,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "☢️",
     region:    "North America",
   },
-  {
-    // ── VELD Music Festival 2027 — Downsview Park, Toronto ──
-    // Added 2026-11-27 as a gated preview. Dates and venue from VELD's official
-    // ticket site (veld.frontgatetickets.com, read 2026-11-25): "July 30 – August
-    // 1, we return to Downsview Park"; page title "VELD MUSIC FESTIVAL | July 30 -
-    // Aug 1, 2027 | DOWNSVIEW PARK". First lineup names posted there (Alesso,
-    // Chris Lake, deadmau5 RETRO5PECTIVE, Loud Luxury, Martin Garrix, Zedd, "many
-    // more to come"); not entered until the full lineup is out.
-    config: {
-      id:        "veld-2027",
-      officialEvent: { website: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" },
-      name:      "VELD Music Festival 2027",
-      shortName: "VELD",
-      brand:     "VELD",
-      tagline:   "Three days of electronic music at Downsview Park",
-      location:  "Downsview Park · Toronto, ON",
-      locationShort: "Downsview Park",
-      dates:     "Jul 30 – Aug 1, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://veld.frontgatetickets.com/", observedAt: "2026-11-25" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#22d3ee",
-    emoji:     "🍁",
-    region:    "North America",
-  },
+  // VELD Music Festival 2027 lives in data/festivals/veld-2027.js.
   {
     // ── îLESONIQ 2027 — Parc Jean-Drapeau, Montreal ──
     // Added 2026-11-27 as a gated preview. Dates and venue from ilesoniq.com/en
@@ -5703,6 +5522,13 @@ const _WAVE1_IDS = [
   "sonar-2027",
   "creamfields-2027",
   "lollapalooza-india-2027",
+  "primavera-sound-2027",
+  "tomorrowland-brasil-2027",
+  "electric-forest-2027",
+  "sziget-2027",
+  "lollapalooza-argentina-2027",
+  "movement-2027",
+  "veld-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {

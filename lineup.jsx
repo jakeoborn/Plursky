@@ -1263,7 +1263,7 @@ function LineupScreen({ state, setState }) {
   const showMini = !_schedTBA;
   const compactSummary = (() => {
     const d = dayStats.find(x => x.n === day);
-    const dayText = !d ? "" : _lineupUnsplit(dayStats) ? "Full lineup"
+    const dayText = !d ? "" : _lineupUnsplit(dayStats) ? "All days"
       : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
     const stageName = stageFilter !== "all" ? (STAGES.find(x => x.id === stageFilter) || {}).name : null;
     const show = [stageName, filter === "saved" ? "My plan" : filter === "now" ? "Live" : null].filter(Boolean).join(" · ") || "All stages";
@@ -1449,7 +1449,7 @@ function LineupScreen({ state, setState }) {
         {dayStats.map(d => {
           const on = d.n === day;
           const unsplit = _lineupUnsplit(dayStats);
-          const label = d.n == null ? "TBA" : unsplit ? "Full lineup" : d.label;
+          const label = d.n == null ? "TBA" : unsplit ? "All days" : d.label;
           const dateText = unsplit ? _lineupUnsplitRange(d.n) : String(d.date || "").split(" ")[1];
           return (
             <button key={d.n ?? "tba"} role="tab" aria-selected={on} className="duo-tab"
@@ -1584,7 +1584,7 @@ function LineupScreen({ state, setState }) {
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
             <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
+              Browse the lineup announced so far. Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
             </div>
           </div>
         )}
