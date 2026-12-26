@@ -40,7 +40,8 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
   Object.assign(c._sb, { auth: { getUser: async () => ({ error: net.gone ? { code: net.gone } : null }), getSession: async () => ({ data: { session: user ? { user: { id: user }, access_token: "t" } : null } }),
     signOut: async () => { if (net.out === false) return { error: { message: "offline" } }; page.out++; return { error: null }; },
     updateUser: async ({ data }) => { if (net.out === false) return { error: {} }; page.named.push(data.full_name); return { error: null }; } } });
-  Object.assign(c, { plurskyClaimProviderName: (n) => page.named.push("first:" + n),
+  Object.assign(c, { _dmDead: () => null, _dmAdopt: (s) => { if (s && s !== store.get("plursky_dm_secret_v1")) store.set("plursky_dm_secret_v1", s); }, _isDmSecret: (v) => /^[0-9a-f]{64}$/.test(v || ""),
+    _dmSecret: () => { if (!store.get("plursky_dm_secret_v1")) store.set("plursky_dm_secret_v1", String(++secrets).padStart(64, "0")); return store.get("plursky_dm_secret_v1"); }, plurskyClaimProviderName: (n) => page.named.push("first:" + n),
     setTrackDrainNative: async () => { if (page.tracking) store.set("plursky_set_intervals_v1", page.tracking); page.tracking = null; },
     _setTrackNative: () => ({ disarm: async () => { page.disarmed++; page.tracking = null; } }) });
   Object.assign(c, { SUPABASE_URL: "https://x.test", SUPABASE_ANON: "k", fetch: async () => { const was = user in table || !net.gone; delete table[user]; return was && !net.gone ? { ok: true, json: async () => ({}) } : { ok: false, status: 401, json: async () => ({ error: "invalid_token" }) }; } });
@@ -64,6 +65,7 @@ function device(src, table, { fid = "fest-a", user = "u1", ls = {}, net = {}, li
     reopen: (o = {}) => device(src, table, { fid, user, net, lineup, photos, ls: Object.fromEntries(store), ...o }),
     push: async () => { await wait(); const r = await c.sbPush(app.state.saved); await wait(); return r; } };
 }
+let secrets = 0;
 const wait = () => new Promise(f => setTimeout(f, 5));
 // The app before this: writes its own copy whole, no stamps.
 const oldApp = (t, saved, notes = {}, removed = {}) => { const m = plain(t.u1.meta); t.u1 = { ...plain(t.u1), artist_ids: saved, notes, meta: { ...m, removed_at: removed }, updated_at: new Date().toISOString() }; };
@@ -232,6 +234,10 @@ async function run(src) {
   d.c.localStorage.setItem = (k, v) => { if (d.store.has("weather_cache")) throw new Error("quota"); fits(k, v); };
   assert.deepEqual(plain(await d.push()), { error: null }, "what can be fetched again makes room");
 
+  t = {}; const p1 = device(src, t), p2 = device(src, t); await p1.push(); await p2.push(); // one account, two phones
+  const mine = t.u1.meta.dm_secret; assert.match(mine, /^[0-9]{64}$/); assert.deepEqual([p1, p2].map(x => x.store.get("plursky_dm_secret_v1")), [mine, mine], "both phones end up with the account's message secret");
+  await p1.c.sbSignOut(); assert.equal(p1.store.get("plursky_dm_secret_v1"), undefined, "and it goes away with the account");
+
   // Two people, one phone, second review.
   const A = { "fest-a_saved_v1": '["a1"]', plursky_attended_v2: '{"edc":{"1":["x","y"],"2":["z"]}}', plursky_scan_seen_v1: '["ph1"]', plursky_cloud_user_v1: '"u1"' };
   t = {}; d = device(src, t, { ls: A }); d.page.tracking = '{"edc":{"runs":[1]}}'; await d.c.sbSignOut();
@@ -331,6 +337,7 @@ if (process.argv.includes("--self-test")) {
     "another account's data kept": ["    if (!_setAside(owner)) { _noRoom(); return false; }\n", ""],
     "set aside, never given back": ["_storedKeys().filter(k => k.startsWith(prefix))", "[]"],
     "come back only on a switch": ["if (_bringBack(userId) || ", "if ((owner && owner !== userId && _bringBack(userId)) || "],
+    "each phone keeps its own message secret": ["_isDmSecret(serverMeta.dm_secret) && serverMeta.dm_secret !== _dmDead() ? serverMeta.dm_secret : _dmSecret()", "_dmSecret()", "  _dmAdopt(cloud.meta?.dm_secret);\n", ""],
     "attendance joined one level deep": ["out[k] = join(x[k], y[k]);", "if (Array.isArray(x[k])) out[k] = join(x[k], y[k]);"],
     "old screens still write": ["  if (_leaving) return true;\n", ""],
     "a stale tab writes": ["  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;\n  _restart();\n  return true;", "  return false;"],
