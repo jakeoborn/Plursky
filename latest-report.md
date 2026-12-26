@@ -1,8 +1,14 @@
-# Festival watch — 2026-12-26 18:28 UTC
+# Festival watch — 2026-12-26 19:27 UTC
 
-Checked 7 festival editions (8 page reads). Read-only: nothing in the app changed.
+Checked 42 festival editions (58 page reads, 2 failed). Read-only: nothing in the app changed.
 
-## New since the last check (0)
+## New since the last check (1)
 
-Nothing new.
+- **Day Zero Tulum 2027** (`day-zero-tulum-2027`) — New names on the lineup: 15: Carmen · Chlöe · Echoes · JOURNEY · Jungle · Milagres · Movement · Raresh · Rhadoo · SACRED · Share · THE CHANGE · Third Party · Title · Upgrade
+  https://dayzerofestival.com/tulum/
+
+## Pages that did not load
+
+- parookaville-2027 https://www.parookaville.com/de/line-up (404)
+- parookaville-2027 https://www.parookaville.com/en/line-up (404)
 
