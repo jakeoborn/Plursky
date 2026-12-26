@@ -2778,16 +2778,18 @@ function sbOutboxList() {
 }
 function sbOutboxAdd(entry) {
   var list = sbOutboxList(),
-    id = Date.now() + "_" + Math.random().toString(36).slice(2, 8);
-  list.push({
-    id,
-    ts: Date.now(),
-    attempts: 0,
-    ...entry
-  });
-  return _withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) && sbOutboxList().some(e => e.id === id);
+    e = {
+      id: _outId(),
+      ts: Date.now(),
+      attempts: 0,
+      ...entry
+    };
+  list.push(e);
+  return _withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) && sbOutboxList().some(x => x.id === e.id);
 }
+var _outId = () => Date.now() + "_" + Math.random().toString(36).slice(2, 8);
 function sbOutboxRemove(id) {
+  _outKept = _outKept.filter(e => e.id !== id);
   var list = sbOutboxList().filter(e => e.id !== id);
   try {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
@@ -2832,47 +2834,72 @@ async function sbOutboxDrain() {
   if (_dmOld().length) sbDMReady();
   _outboxDraining = true;
   try {
-    var tried = new Set();
-    for (var e; e = sbOutboxList().find(x => !tried.has(x.id));) {
-      tried.add(e.id);
-      if (e.type !== "crew_msg" && e.type !== "dm") continue;
-      var dm = e.type === "dm" ? e : _dmWaiting(e),
-        key = dm && (dm.key || _dmSecret());
-      var sent = dm ? await _dmSendAs(key, {
-        p_other: dm.to,
-        p_name: e.name,
-        p_body: e.body
-      }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
-      if (sent.missing) {
-        if (_dmPinOf(dm.presId)?.used) {
-          sbOutboxBumpAttempts(e.id);
-          continue;
-        }
-        sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
-      }
-      var {
-        error,
-        refused,
-        dead
-      } = sent;
-      if (dead && _dmKeyOf(key) === _dmSecret()) {
-        if (_dmRefused(_dmSecret())) break;
-        continue;
-      }
-      if (!error) {
-        sbOutboxRemove(e.id);
-        window.plurskyNoteNetQueued?.(false);
-      } else if (refused) {
-        sbOutboxRemove(e.id);
-        window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
-      } else {
-        sbOutboxBumpAttempts(e.id);
-        break;
-      }
-    }
+    for (var talk of new Set(_outAll().map(_outTalk))) await _outLine(talk);
   } finally {
     _outboxDraining = false;
   }
+}
+var _outLines = new Map();
+var _outAsked = new Map();
+var _outKept = [];
+var _outTalk = e => e.type === "dm" ? sbDMRoomCode(e.pid, e.presId) : e.code;
+var _outAll = () => [...sbOutboxList(), ..._outKept].filter(e => e.type === "crew_msg" || e.type === "dm");
+function _outLine(talk) {
+  if (!_outLines.has(talk)) _outLines.set(talk, _outRun(talk));
+  return _outLines.get(talk);
+}
+async function _outRun(talk) {
+  await null;
+  try {
+    var tried = new Set();
+    for (var e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+      tried.add(e.id);
+      if (!(await _outSend(e))) return;
+    }
+  } finally {
+    _outLines.delete(talk);
+  }
+}
+async function _outSend(e) {
+  var dm = e.type === "dm" ? e : _dmWaiting(e),
+    key = dm && (dm.key || _dmSecret());
+  var sent = dm ? await _dmSendAs(key, {
+    p_other: dm.to,
+    p_name: e.name,
+    p_body: e.body
+  }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  if (sent.missing) {
+    if (_dmPinOf(dm.presId)?.used) {
+      sbOutboxBumpAttempts(e.id);
+      return false;
+    }
+    sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
+  }
+  var {
+      error,
+      refused,
+      dead,
+      data
+    } = sent,
+    asked = _outAsked.has(e.id);
+  if (dead && !asked && _dmKeyOf(key) === _dmSecret()) {
+    _dmRefused(_dmSecret());
+    return false;
+  }
+  if (error && !refused) {
+    sbOutboxBumpAttempts(e.id);
+    return false;
+  }
+  sbOutboxRemove(e.id);
+  if (!error) window.plurskyNoteNetQueued?.(false);
+  if (asked) _outAsked.set(e.id, {
+    error: error || null,
+    queued: false,
+    ...(data != null && {
+      id: "d" + data
+    })
+  });else if (error) window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+  return !dead;
 }
 var _outboxInitialized = false;
 function sbOutboxInit() {
@@ -3362,71 +3389,48 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
   };
 }
 var _DM_RETRY_MS = 5000;
-var _dmLines = new Map();
-function sbDMSend(myPid, friend, myName, body) {
-  var key = _dmSecret(),
-    to = _dmTo(friend);
-  var line = (_dmLines.get(friend.presId) || Promise.resolve()).then(() => _dmSendNext(key, to, myPid, friend, myName, body));
-  _dmLines.set(friend.presId, line.catch(() => {}));
-  return line;
-}
-async function _dmSendNext(key, to, myPid, friend, myName, body) {
+async function sbDMSend(myPid, friend, myName, body) {
   var text = (body || "").trim().slice(0, 500),
-    code = sbDMRoomCode(myPid, friend.presId);
+    talk = sbDMRoomCode(myPid, friend.presId),
+    to = _dmTo(friend);
   if (!text) return {
     error: "empty",
     queued: false
   };
-  var wait = () => sbOutboxAdd(to ? {
-    type: "dm",
-    key: _dmKeyOf(key),
-    to,
-    pid: myPid,
-    presId: friend.presId,
-    name: myName,
-    body: text
-  } : {
-    type: "crew_msg",
-    code,
+  var e = {
+    id: _outId(),
+    ts: Date.now(),
+    attempts: 0,
     pid: myPid,
     name: myName,
-    body: text
-  }) ? {
+    body: text,
+    ...(to ? {
+      type: "dm",
+      key: _dmSecret(),
+      to,
+      presId: friend.presId
+    } : {
+      type: "crew_msg",
+      code: talk
+    })
+  };
+  _outAsked.set(e.id, null);
+  if (!sbOutboxAdd(e)) _outKept.push(e);
+  await _outLine(talk);
+  var answer = _outAsked.get(e.id),
+    kept = !_outKept.includes(e);
+  _outAsked.delete(e.id);
+  if (answer) return answer;
+  window.plurskyNoteNetQueued?.(true);
+  if (kept) return {
     error: null,
     queued: true
-  } : {
+  };
+  sbOutboxRemove(e.id);
+  return {
     error: "no_room",
     queued: false
   };
-  if (sbOutboxList().some(e => e.type === "dm" ? e.presId === friend.presId && _dmKeyOf(e.key) === _dmKeyOf(key) : e.code === code)) {
-    var r = wait();
-    sbOutboxDrain();
-    return r;
-  }
-  if (to) {
-    var _r = await _dmSendAs(key, {
-      p_other: to,
-      p_name: myName,
-      p_body: text
-    });
-    if (!_r.error) {
-      window.plurskyNoteNetQueued?.(false);
-      return {
-        error: null,
-        queued: false,
-        id: "d" + _r.data
-      };
-    }
-    if (_r.refused) return {
-      error: _r.error,
-      queued: false
-    };
-    if (!_r.missing || _dmPinOf(friend.presId)?.used) {
-      window.plurskyNoteNetQueued?.(true);
-      return wait();
-    }
-  }
-  return sbCrewSendMessage(code, myPid, myName, text);
 }
 function sbGenerateShareToken() {
   try {
