@@ -5093,10 +5093,15 @@ if (!window._appearanceNativeInited && window.PlurskyAppearance) {
   _syncNativeAppearance(window.PlurskyAppearance.mode(), window.PlurskyAppearance.choice());
   window.PlurskyAppearance.onChange((m, c) => _syncNativeAppearance(m, c));
 }
+function _givenPx(el) {
+  var T = window.PlurskyTextSize;
+  return T ? T.px(el) : parseFloat(getComputedStyle(el).fontSize);
+}
+var _textScale = () => window.PlurskyTextSize ? window.PlurskyTextSize.scale() : 1;
 function fitName(el, force) {
-  var key = el.textContent + "|" + el.clientWidth;
+  var key = el.textContent + "|" + el.clientWidth + "|" + _textScale();
   if (!force && el.dataset.fitKey === key) return;
-  var base = parseFloat(el.dataset.fitBase || getComputedStyle(el).fontSize);
+  var base = parseFloat(el.dataset.fitBase || _givenPx(el));
   if (!el.dataset.fitBase) el.dataset.fitBase = String(base);
   var min = parseFloat(el.dataset.fitMin || "14");
   el.style.whiteSpace = "nowrap";
@@ -5110,7 +5115,7 @@ function fitName(el, force) {
     el.style.fontSize = size + "px";
   }
   if (over()) el.style.whiteSpace = "normal";
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + _textScale();
 }
 function fitNames(root, force) {
   if (!root) return;
@@ -5171,10 +5176,10 @@ function fitWords(el) {
     });
   };
   var cs = getComputedStyle(el);
-  var cur = parseFloat(cs.fontSize);
+  var cur = _givenPx(el);
   if (el.dataset.fitSet == null || Math.abs(cur - parseFloat(el.dataset.fitSet)) > 0.1) el.dataset.fitBase = String(cur);
   var base = parseFloat(el.dataset.fitBase);
-  var key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  var key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   if (el.dataset.fitKey === key) {
     done();
     return;
@@ -5210,11 +5215,11 @@ function fitWords(el) {
     var w0 = el.getBoundingClientRect().width;
     if (size > min) {
       set(size - 1);
-      var took = Math.abs(parseFloat(getComputedStyle(el).fontSize) - (size - 1)) < 0.1;
+      var took = Math.abs(_givenPx(el) - (size - 1)) < 0.1;
       if (!took || el.getBoundingClientRect().width < w0 - 0.5) {
         _fitSize(el, null);
         el.style.overflowWrap = "";
-        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
         done();
         return;
       }
@@ -5226,15 +5231,15 @@ function fitWords(el) {
     }
     if (broken()) el.style.overflowWrap = "anywhere";
   }
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   done();
 }
 function fitWordGroups(r) {
   var groups = {};
   for (var n of r.querySelectorAll("[data-fit-group]")) (groups[n.dataset.fitGroup] ||= []).push(n);
   for (var g of Object.values(groups)) {
-    var size = Math.min(...g.map(n => parseFloat(getComputedStyle(n).fontSize)));
-    for (var _n2 of g) if (Math.abs(parseFloat(getComputedStyle(_n2).fontSize) - size) > 0.1) _fitSize(_n2, size);
+    var size = Math.min(...g.map(n => _givenPx(n)));
+    for (var _n2 of g) if (Math.abs(_givenPx(_n2) - size) > 0.1) _fitSize(_n2, size);
   }
 }
 if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationObserver !== "undefined") {
@@ -5302,6 +5307,12 @@ if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationO
     } catch {}
     try {
       window.PlurskyAppearance && window.PlurskyAppearance.onChange(() => {
+        settle();
+        settleSoon();
+      });
+    } catch {}
+    try {
+      window.PlurskyTextSize && window.PlurskyTextSize.onChange(() => {
         settle();
         settleSoon();
       });

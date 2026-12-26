@@ -3403,7 +3403,7 @@ function fitGridBlocks(root) {
       if (!byLeft.has(b.dataset.left)) byLeft.set(b.dataset.left, []);
       byLeft.get(b.dataset.left).push(b);
       if (time) time.style.display = "";
-      if (!name.dataset.base) name.dataset.base = String(parseFloat(getComputedStyle(name).fontSize));
+      if (!name.dataset.base) name.dataset.base = String(_givenPx(name));
       var base = parseFloat(name.dataset.base);
       name.style.fontSize = base + "px";
       var over = () => b.scrollHeight > b.clientHeight + 1;
