@@ -1615,7 +1615,15 @@ function ArtistScreen({ state, setState }) {
             .sort((x, y) => toNightMin(x.start) - toNightMin(y.start));
           const i = night.findIndex(x => x.id === a.id);
           if (i < 0 || night.length < 2) return null;
-          const rows = [night[i - 1] && [night[i - 1], "Before"], [a, "This set"], night[i + 1] && [night[i + 1], "After"]].filter(Boolean);
+          // A shared slot has a row per act: its partners are this set, and a
+          // neighbouring slot names everyone in it.
+          const slot = (x) => x ? night.filter(y => y.id === x.id || sameSet(y, x)) : [];
+          const mine = slot(a);
+          const rows = [
+            ...slot(night.slice(0, i).reverse().find(x => !mine.includes(x))).map(x => [x, "Before"]),
+            [a, "This set"], ...mine.filter(x => x.id !== a.id).map(x => [x, "Same set"]),
+            ...slot(night.slice(i + 1).find(x => !mine.includes(x))).map(x => [x, "After"]),
+          ];
           const open = (id) => (window._pushNav || ((x) => setState({ ...state, ...x })))({ artist: id });
           return (
             <section data-artist-stage-night style={{ marginBottom: 20 }}>

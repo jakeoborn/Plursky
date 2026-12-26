@@ -1944,7 +1944,9 @@ function SavedByDay({ state, setState }) {
             const walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
             const win = attendWindow(a, undefined, state.saved);
             const tight = !!prev && walk != null && walk > 0 && (toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end)) < walk;
-            const conflict = prev && setsClash(prev, a, undefined, state.saved);
+            // Every earlier row, as buildTonightsPlan does: the row above can be
+            // this set's partner in a shared slot, or a set it does not overlap.
+            const conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
             const stage = STAGES.find(s => s.id === a.stage);
             const prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
             return (
@@ -1976,7 +1978,7 @@ function SavedByDay({ state, setState }) {
                     {stage && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{stage.name}</div>}
                     {win.partial && <div data-attend-window={a.id} style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{attendWindowLabel(a, win)}</div>}
                     {setTimesUnconfirmed(a) && <div data-set-time-status style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{SET_TIMES_UNCONFIRMED}</div>}
-                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(prev.name)} · {fmt12(prev.start)} · {(STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"}</div>}
+                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(conflict.name)} · {fmt12(conflict.start)} · {(STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"}</div>}
                   </div>
                 </button>
               </div>
@@ -2134,6 +2136,7 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
       </section>
     );
   }
+  const acts = setActs(set, savedIds), names = setActsLine(acts), full = acts.map(a => a.name).join(" + "); // two acts can share one set
   const stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   const { w: win, s: startMs, e: endMs } = winMs(set);
   const minsLeft = Math.max(0, Math.round((endMs - now) / 60000));
@@ -2161,12 +2164,12 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
       <div className="duo-card duo-lift" data-duo-plan style={{ padding: "14px 16px" }}>
         <DuoSect title={<button className="duo-press" onClick={onOpenNight} aria-label="Your plan, open my night" style={{ display: "inline-flex", alignItems: "center", gap: 6, width: "auto", minHeight: 32, color: "inherit", font: "inherit", letterSpacing: "inherit", textTransform: "inherit" }}>Your plan<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>}
           right={live ? <DuoLive /> : <span className="duo-label duo-ink3">Next · {until}</span>} />
-        <button className="duo-press" onClick={() => open(set.id)} aria-label={`${set.name}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`}
+        <button className="duo-press" onClick={() => open(set.id)} aria-label={`${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`}
           style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 14, marginTop: 12 }}>
           <span style={{ display: "flex", alignItems: "flex-start", gap: 12, minWidth: 0 }}>
-            <DuoAvatar name={set.name} size={52} ring="on" />
+            <DuoAvatar name={full} size={52} ring="on" />
             <span style={{ minWidth: 0, paddingTop: 3 }}>
-              <span className="duo-name" style={{ display: "block", fontWeight: 700, fontSize: 18, lineHeight: 1.222, fontFamily: "var(--f-ui)" }}>{actDisplayName(set.name)}</span>
+              <span className="duo-name" style={{ display: "block", fontWeight: 700, fontSize: 18, lineHeight: 1.222, fontFamily: "var(--f-ui)" }}>{names}</span>
               <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 4 }}><span className="np-pair"><span>{stage.name.toUpperCase()}</span><span>{live ? `TO ${duoClock(win.end)}` : duoClock(win.start)}</span></span></span>
             </span>
           </span>
@@ -2204,7 +2207,9 @@ function duoStageNowNext() {
     const next = night == null ? null : lineup
       .filter(a => a.stage === stage.id && a.day === night && a.start && toNightMin(a.start) > nowMin && a !== on)
       .sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0] || null;
-    return { stage, on, next };
+    // A shared slot has a row per act; the board names everyone playing it.
+    const all = x => x ? [x, ...lineup.filter(a => sameSet(a, x))] : [];
+    return { stage, on, next, onAll: all(on), nextAll: all(next) };
   }).filter(r => r.on || r.next);
 }
 
@@ -2215,7 +2220,7 @@ function DuoStageBoard({ state, setState }) {
   // festival night. The board opens on the stages that carry one of your sets (filled
   // to three with stages that are live), and one row shows every stage in place.
   const [allStages, setAllStages] = React.useState(false);
-  const lead = new Set(rows.filter(r => (r.on && savedSet.has(r.on.id)) || (r.next && savedSet.has(r.next.id))).map(r => r.stage.id));
+  const lead = new Set(rows.filter(r => [...r.onAll, ...r.nextAll].some(a => savedSet.has(a.id))).map(r => r.stage.id));
   for (const r of rows) { if (lead.size >= 3) break; if (r.on) lead.add(r.stage.id); }
   for (const r of rows) { if (lead.size >= 3) break; lead.add(r.stage.id); }
   if (!rows.length) return null;
@@ -2223,7 +2228,7 @@ function DuoStageBoard({ state, setState }) {
   const shown = folded ? rows.filter(r => lead.has(r.stage.id)) : rows;
   const liveCount = rows.filter(r => r.on).length;
   const cell = (a, detail, spoken, tag) => a ? (
-    <button className="duo-press" onClick={() => setState({ ...state, artist: a.id })} aria-label={`${a.name}, ${spoken}`}
+    <button key={a.id} className="duo-press" onClick={() => setState({ ...state, artist: a.id })} aria-label={`${a.name}, ${spoken}`}
       style={{ display: "flex", alignItems: "flex-start", gap: 10, minWidth: 0, minHeight: 44 }}>
       <DuoAvatar name={a.name} size={36} ring={savedSet.has(a.id) ? "on" : ""} />
       <span style={{ minWidth: 0, paddingTop: 1 }}>
@@ -2232,6 +2237,9 @@ function DuoStageBoard({ state, setState }) {
       </span>
     </button>
   ) : <span className="duo-body-s duo-ink3" style={{ fontWeight: 400, paddingTop: 8 }}><span className="duo-sb-tag">{tag} · </span>Stage closed</span>;
+  const cells = (acts, detail, spoken, tag) => acts.length > 1
+    ? <div style={{ display: "grid", gap: 8, minWidth: 0, alignContent: "start" }}>{acts.map(a => cell(a, detail, spoken, tag))}</div>
+    : cell(acts[0], detail, spoken, tag);
   return (
     <section style={{ padding: "0 20px" }} data-duo-stages>
       <DuoSect title={folded ? `${shown.length} of ${rows.length} stages` : "Every stage"} right={<span className="duo-data-s duo-ink3">{liveCount} LIVE</span>} />
@@ -2239,12 +2247,12 @@ function DuoStageBoard({ state, setState }) {
         <div className="duo-sb-grid duo-sb-head" style={{ padding: "10px 16px 8px" }}>
           <DuoLive>Now</DuoLive><span className="duo-label duo-ink3">Next</span>
         </div>
-        {shown.map(({ stage, on, next }) => (
+        {shown.map(({ stage, on, next, onAll, nextAll }) => (
           <div key={stage.id} className="duo-hair" style={{ padding: "12px 16px 14px" }}>
             <div className="duo-ink2" style={{ font: "600 13px/1.23 var(--f-ui)" }}>{stage.name}</div>
             <div className="duo-sb-grid" style={{ marginTop: 10 }}>
-              {cell(on, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now")}
-              {cell(next, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")}
+              {cells(onAll, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now")}
+              {cells(nextAll, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")}
             </div>
           </div>
         ))}
@@ -2302,14 +2310,16 @@ function LiveAcrossStrip({ strip, state, setState }) {
       </div>
       <div className="no-scrollbar" style={{ display: "flex", gap: 7, overflowX: "auto", scrollbarWidth: "none", marginRight: -16, paddingRight: 16 }}>
         {strip.map(({ stage, artist, upcoming, minsUntil }) => {
-          const isSaved   = artist   && savedSet.has(artist.id);
-          const nextSaved = upcoming && savedSet.has(upcoming.id);
+          // A set two acts share names both, and opens the one you saved.
+          const acts = setActs(artist || upcoming, state.saved), lead = acts[0], names = acts.map(a => a.name).join(" + ");
+          const isSaved   = !!artist   && savedSet.has(lead.id);
+          const nextSaved = !!upcoming && savedSet.has(lead.id);
+          const nameWrap = acts.length > 1 ? { overflowWrap: "anywhere" } : { whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" };
           return (
             <button
               key={stage.id}
               onClick={() => {
-                if (artist)   return setState({ ...state, tab: "home", artist: artist.id });
-                if (upcoming) return setState({ ...state, tab: "home", artist: upcoming.id });
+                if (lead) return setState({ ...state, tab: "home", artist: lead.id });
                 setState({ ...state, tab: "map", focusStage: stage.id });
               }}
               style={{
@@ -2351,10 +2361,9 @@ function LiveAcrossStrip({ strip, state, setState }) {
                 <>
                   <div className="serif" style={{
                     fontSize: 14, lineHeight: 1.1, marginTop: 4,
-                    color: "var(--ink)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis",
+                    color: "var(--ink)", ...nameWrap,
                   }}>
-                    {artist.name}
+                    {names}
                   </div>
                   <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 2 }}>
                     {fmt12(artist.start)}–{fmt12(artist.end)}
@@ -2365,10 +2374,9 @@ function LiveAcrossStrip({ strip, state, setState }) {
                   <div style={{
                     fontSize: 10, lineHeight: 1.15, marginTop: 4,
                     color: nextSaved ? "var(--signal-ink)" : "var(--muted)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis",
-                    fontStyle: "italic",
+                    fontStyle: "italic", ...nameWrap,
                   }}>
-                    {upcoming.name}
+                    {names}
                   </div>
                   <div className="mono" style={{ fontSize: 8, letterSpacing: 1, color: "var(--muted)", marginTop: 2 }}>
                     IN {minsUntil}m · {fmt12(upcoming.start)}

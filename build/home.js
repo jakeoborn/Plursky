@@ -2629,7 +2629,7 @@ function SavedByDay({
     var walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
     var win = attendWindow(a, undefined, state.saved);
     var tight = !!prev && walk != null && walk > 0 && toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end) < walk;
-    var conflict = prev && setsClash(prev, a, undefined, state.saved);
+    var conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
     var stage = STAGES.find(s => s.id === a.stage);
     var prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
     return React.createElement("div", {
@@ -2724,7 +2724,7 @@ function SavedByDay({
         fontWeight: 600,
         color: "var(--warn)"
       }
-    }, "⚠ Clashes with ", actDisplayName(prev.name), " · ", fmt12(prev.start), " · ", (STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"))));
+    }, "⚠ Clashes with ", actDisplayName(conflict.name), " · ", fmt12(conflict.start), " · ", (STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"))));
   }))));
 }
 var _fieldEyebrow = {
@@ -3001,6 +3001,9 @@ function DuoPlanCard({
       })
     }, "Browse lineup")));
   }
+  var acts = setActs(set, savedIds),
+    names = setActsLine(acts),
+    full = acts.map(a => a.name).join(" + ");
   var stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   var {
     w: win,
@@ -3095,7 +3098,7 @@ function DuoPlanCard({
   }), React.createElement("button", {
     className: "duo-press",
     onClick: () => open(set.id),
-    "aria-label": `${set.name}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
+    "aria-label": `${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
     style: {
       display: "flex",
       alignItems: "flex-start",
@@ -3111,7 +3114,7 @@ function DuoPlanCard({
       minWidth: 0
     }
   }, React.createElement(DuoAvatar, {
-    name: set.name,
+    name: full,
     size: 52,
     ring: "on"
   }), React.createElement("span", {
@@ -3128,7 +3131,7 @@ function DuoPlanCard({
       lineHeight: 1.222,
       fontFamily: "var(--f-ui)"
     }
-  }, actDisplayName(set.name)), React.createElement("span", {
+  }, names), React.createElement("span", {
     className: "duo-data-s duo-ink3",
     style: {
       display: "block",
@@ -3211,10 +3214,13 @@ function duoStageNowNext() {
   return STAGES.map(stage => {
     var on = lineup.find(a => a.stage === stage.id && isSetLive(a)) || null;
     var next = night == null ? null : lineup.filter(a => a.stage === stage.id && a.day === night && a.start && toNightMin(a.start) > nowMin && a !== on).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0] || null;
+    var all = x => x ? [x, ...lineup.filter(a => sameSet(a, x))] : [];
     return {
       stage,
       on,
-      next
+      next,
+      onAll: all(on),
+      nextAll: all(next)
     };
   }).filter(r => r.on || r.next);
 }
@@ -3225,7 +3231,7 @@ function DuoStageBoard({
   var rows = duoStageNowNext();
   var savedSet = new Set(state.saved || []);
   var [allStages, setAllStages] = React.useState(false);
-  var lead = new Set(rows.filter(r => r.on && savedSet.has(r.on.id) || r.next && savedSet.has(r.next.id)).map(r => r.stage.id));
+  var lead = new Set(rows.filter(r => [...r.onAll, ...r.nextAll].some(a => savedSet.has(a.id))).map(r => r.stage.id));
   for (var r of rows) {
     if (lead.size >= 3) break;
     if (r.on) lead.add(r.stage.id);
@@ -3239,6 +3245,7 @@ function DuoStageBoard({
   var shown = folded ? rows.filter(r => lead.has(r.stage.id)) : rows;
   var liveCount = rows.filter(r => r.on).length;
   var cell = (a, detail, spoken, tag) => a ? React.createElement("button", {
+    key: a.id,
     className: "duo-press",
     onClick: () => setState({
       ...state,
@@ -3287,6 +3294,14 @@ function DuoStageBoard({
   }, React.createElement("span", {
     className: "duo-sb-tag"
   }, tag, " · "), "Stage closed");
+  var cells = (acts, detail, spoken, tag) => acts.length > 1 ? React.createElement("div", {
+    style: {
+      display: "grid",
+      gap: 8,
+      minWidth: 0,
+      alignContent: "start"
+    }
+  }, acts.map(a => cell(a, detail, spoken, tag))) : cell(acts[0], detail, spoken, tag);
   return React.createElement("section", {
     style: {
       padding: "0 20px"
@@ -3313,7 +3328,9 @@ function DuoStageBoard({
   }, "Next")), shown.map(({
     stage,
     on,
-    next
+    next,
+    onAll,
+    nextAll
   }) => React.createElement("div", {
     key: stage.id,
     className: "duo-hair",
@@ -3330,7 +3347,7 @@ function DuoStageBoard({
     style: {
       marginTop: 10
     }
-  }, cell(on, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now"), cell(next, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")))), rows.length > 4 && React.createElement("button", {
+  }, cells(onAll, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now"), cells(nextAll, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")))), rows.length > 4 && React.createElement("button", {
     className: "duo-link duo-hair",
     "data-duo-stages-toggle": true,
     "aria-expanded": !folded,
@@ -3490,20 +3507,25 @@ function LiveAcrossStrip({
     upcoming,
     minsUntil
   }) => {
-    var isSaved = artist && savedSet.has(artist.id);
-    var nextSaved = upcoming && savedSet.has(upcoming.id);
+    var acts = setActs(artist || upcoming, state.saved),
+      lead = acts[0],
+      names = acts.map(a => a.name).join(" + ");
+    var isSaved = !!artist && savedSet.has(lead.id);
+    var nextSaved = !!upcoming && savedSet.has(lead.id);
+    var nameWrap = acts.length > 1 ? {
+      overflowWrap: "anywhere"
+    } : {
+      whiteSpace: "nowrap",
+      overflow: "hidden",
+      textOverflow: "ellipsis"
+    };
     return React.createElement("button", {
       key: stage.id,
       onClick: () => {
-        if (artist) return setState({
+        if (lead) return setState({
           ...state,
           tab: "home",
-          artist: artist.id
-        });
-        if (upcoming) return setState({
-          ...state,
-          tab: "home",
-          artist: upcoming.id
+          artist: lead.id
         });
         setState({
           ...state,
@@ -3569,11 +3591,9 @@ function LiveAcrossStrip({
         lineHeight: 1.1,
         marginTop: 4,
         color: "var(--ink)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis"
+        ...nameWrap
       }
-    }, artist.name), React.createElement("div", {
+    }, names), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 9,
@@ -3587,12 +3607,10 @@ function LiveAcrossStrip({
         lineHeight: 1.15,
         marginTop: 4,
         color: nextSaved ? "var(--signal-ink)" : "var(--muted)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis",
-        fontStyle: "italic"
+        fontStyle: "italic",
+        ...nameWrap
       }
-    }, upcoming.name), React.createElement("div", {
+    }, names), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 8,

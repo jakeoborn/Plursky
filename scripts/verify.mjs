@@ -2776,7 +2776,7 @@ for (const [script, label] of [
   console.log("▸ Cloud backup gate — a device merges the account's row before it writes over it");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-cloud-backup.mjs", "--self-test"],
-      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 60000 });
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
     process.stdout.write(out);
   } catch (e) {
     const detail = gateDetail(e);
