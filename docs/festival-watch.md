@@ -26,11 +26,64 @@ word against the ~27,000 names in `data/artists/registry.json`), how many
 registry instead of each site's markup means one reader works on every site;
 the three site-specific parsers in `audit-lineup-drift.mjs` stay for exact diffs.
 
+A full name ("Chris Lake") counts wherever a block of the page prints it,
+whatever separates it from the next one. Two exceptions. Prose names nobody: a
+biography or a news item mentions acts that are not on the bill. And many artists
+are named after ordinary words ("Movement"), so a one-word name counts only as an
+entry of its own, in a block that is mostly names. Where it is the whole block, the
+page must bill it: another act under the same tag, or a link to its own page
+(`/artists/movement/`). A heading over a wellness paragraph is not an act, and a
+heading right over a list of acts may be a stage.
+
+A few acts are named after labels a page prints ("HEALTH", "Wednesday", "April",
+"Merchandise"). They count only linked to an artist page, in a B2B, or as one more
+name of a bill: a line of acts with the same mark on both sides, or a list that holds
+a full name and is mostly acts. A day header, a date or a shop link does not.
+
+A one-word name the page prints without clearly billing it is kept as `unclear`: a
+label anywhere else, a heading over several acts, a menu link that shares an act's
+name. No rule can always tell the stage Nebula from the act Nebula, so the reader's
+guess never decides alone:
+
+- `lineup-added` (three new names) and `lineup-announced` (twelve) need at least one
+  name of several words, or an act linked to its own artist page. Stages, cities and
+  footer words are not enough, nor is an everyday phrase an act is named
+  after ("New York", "Doors Open"; the list is `PHRASES`).
+- `lineup-dropped` needs the same: an act that only an unlinked one-word name stood for
+  is listed to check instead. So are one-word names with only spaces between them
+  ("Diplo Kaskade Subtronics").
+- Any other change to a one-word name is listed in full in the report as
+  names-to-check, for a person to look at, and is never an alert: a new one, one that
+  counts now, and one of Plursky's acts that is no longer clearly billed or is gone.
+  A page that lost most of its names broke, and lists none of Plursky's acts as gone.
+
+When these rules change, raise
+`READER` in `scripts/lib/festival-watch.mjs`: names added and set times moved
+between the two reads are still reported, but names the new rules no longer read
+are not reported as dropped.
+
+A one-word link in the site's own menu (inside `<nav>`, or a WordPress menu item)
+is not an act, nor is a copy of it in the footer (same words, same address): Day
+Zero's menu links its Brazil edition, "Milagres", and an act has that name. Only
+the link is dropped, so the same name on the bill still counts. A menu link to an act's
+own page stays, however few there are. A `<nav>` that is
+itself a list of acts is read as the bill.
+
+A page's music player is skipped: Insomniac's sites list a playlist's artists on the
+lineup page, and most of them are not on the bill.
+
+A short introduction ("The first DJs to join us are:") is read apart from the list after it.
+Acts named for an act's taste or past ("For fans of Kaskade") are not billed.
+
+A page that lists everyone who ever played (an artist archive) is not a source
+for one edition's lineup. Leave it out of the sources file and pin the entry.
+
 | Event | Rule |
 | --- | --- |
 | lineup-announced | An edition Plursky has no lineup for newly prints 12+ known artists, and the page is not last edition's bill (mentions the edition's year; on first sight, under half the names match the last edition in `data/historical`) |
 | lineup-added | 3+ known artists new since the last read that Plursky does not list |
 | lineup-dropped | Acts Plursky lists that the page printed last time and no longer does (ignored if the page lost 40%+ of its names: that is a broken page, not a change) |
+| names-to-check | Information only: a one-word name new on the page that may be an act or only a word |
 | set-times-published | An edition with no set times: a page with the lineup now prints 20+ clock times (it printed under 10) |
 | set-times-changed | Imported set times: the page's printed times changed |
 | insomniac-set-times | An Insomniac-platform set-times page went live with this edition's dates |
@@ -71,7 +124,7 @@ can never overwrite good data.
 
 ## Alerts
 
-On since 2026-12-22 (Jake's word). A run that finds something new opens one
+Off at the moment. When on, a run that finds something new opens one
 issue labelled `festival-watch` that mentions the repository owner; GitHub
 delivers it by email and as a push in the GitHub app. Set the repository
 variable `FESTIVAL_WATCH_ALERTS` to `off` to stop them. Everything is also in each run's summary and on the `watch-state`
