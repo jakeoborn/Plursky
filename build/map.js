@@ -121,8 +121,62 @@ function loadThread(friendId) {
 }
 function saveThread(friendId, msgs) {
   try {
-    localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs));
-  } catch {}
+    localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs.slice(-300)));
+    return true;
+  } catch {
+    return false;
+  }
+}
+var _notSent = (thread, sid) => thread.map(m => m.sid === sid && m.id == null ? {
+  ...m,
+  status: "failed"
+} : m);
+function plurskyNotSent(friendId, sid) {
+  saveThread(friendId, _notSent(loadThread(friendId), sid));
+  window.dispatchEvent(new CustomEvent("plursky-not-sent", {
+    detail: {
+      friendId,
+      sid
+    }
+  }));
+}
+window.plurskyNotSent = plurskyNotSent;
+var _msgNo = id => {
+  var p = /^(d?)(\d+)$/.exec(id);
+  return p && [p[1], +p[2]];
+};
+function _threadAfter(thread, heard) {
+  var out = {
+    ...heard
+  };
+  for (var m of thread) {
+    var n = _msgNo(m.id);
+    if (n && (!heard || n[0] in out)) out[n[0]] = Math.max(out[n[0]] || 0, n[1]);
+  }
+  return out;
+}
+function _isLater(r, m) {
+  var n = _msgNo(r.id),
+    after = n && m.after?.[n[0]],
+    seen = n && m.seen?.[n[0]];
+  if (after != null) return n[1] > after;
+  return r.ts > m.ts - 600000 || seen != null && n[1] > seen && m.status === "queued";
+}
+function _joinThread(thread, rows, live) {
+  var fresh = new Map(rows.map(r => [r.id, r])),
+    out = thread.map(m => {
+      var same = m.id != null && fresh.get(m.id);
+      if (same) fresh.delete(m.id);
+      return same || m;
+    });
+  var _loop = function (r) {
+    var i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && m.text === r.text && (live || _isLater(r, m))) : -1;
+    if (i >= 0) out[i] = r;else out.push(r);
+  };
+  for (var r of fresh.values()) {
+    _loop(r);
+  }
+  return out.sort((a, b) => a.ts - b.ts);
 }
 function clearAllThreads() {
   Object.keys(localStorage).filter(k => k.startsWith("msg_")).forEach(k => localStorage.removeItem(k));
@@ -1779,7 +1833,7 @@ function _migrateShareState(s) {
 }
 function crewRadarRows(crewFriends, now = Date.now()) {
   var by = {};
-  var _loop = function (f) {
+  var _loop2 = function (f) {
       if (!f || !f.stageId) return 0;
       var st = STAGES.find(s => s.id === f.stageId);
       if (!st) return 0;
@@ -1790,7 +1844,7 @@ function crewRadarRows(crewFriends, now = Date.now()) {
     },
     _ret;
   for (var f of crewFriends || []) {
-    _ret = _loop(f);
+    _ret = _loop2(f);
     if (_ret === 0) continue;
   }
   return Object.values(by).map(r => {
@@ -3015,6 +3069,7 @@ function MapScreen({
       if (!st) return null;
       return {
         id,
+        dm: e.dm,
         name: e.name || "?",
         color: e.color || "var(--text-2)",
         x: st.x,
@@ -3034,7 +3089,7 @@ function MapScreen({
       (byStage[sid] = byStage[sid] || []).push(f);
     }
     var best = null;
-    var _loop2 = function (_sid) {
+    var _loop3 = function (_sid) {
       if (arr.length >= 2 && (!best || arr.length > best.members.length)) {
         var st = STAGES.find(s => s.id === _sid);
         if (st) best = {
@@ -3044,7 +3099,7 @@ function MapScreen({
       }
     };
     for (var [_sid, arr] of Object.entries(byStage)) {
-      _loop2(_sid);
+      _loop3(_sid);
     }
     return best;
   }, [crewFriends]);
@@ -3956,6 +4011,7 @@ function MapScreen({
       onClick: () => setChatFriend({
         id: f.id,
         presId: f.id,
+        dm: f.dm,
         name: f.name,
         avatarTone: f.color,
         x: f.x,
@@ -4425,6 +4481,7 @@ function MapScreen({
         onClick: () => setChatFriend({
           id: f.id,
           presId: f.id,
+          dm: f.dm,
           name: f.name,
           avatarTone: f.color,
           x: f.x,
@@ -5818,7 +5875,7 @@ async function downloadFestivalPack(fid) {
       feedBuf = null;
     var all = files.map(([p, u]) => [packId + "|" + p, u]).concat(shared);
     var worker = async () => {
-      var _loop3 = async function () {
+      var _loop4 = async function () {
         var [key, url] = all[i++];
         try {
           var buf = await _packFetch(url);
@@ -5834,7 +5891,7 @@ async function downloadFestivalPack(fid) {
         }
       };
       while (!failed && i < all.length) {
-        await _loop3();
+        await _loop4();
       }
     };
     await Promise.all(Array.from({
@@ -10104,13 +10161,13 @@ function YourStagePhotosStrip({
   var mine = React.useMemo(() => {
     var out = [];
     for (var n of Object.keys(moments)) {
-      var _loop4 = function (m) {
+      var _loop5 = function (m) {
         if (!m.artistId) return 1;
         var a = ARTISTS.find(x => x.id === m.artistId);
         if (a?.stage === stageId) out.push(m);
       };
       for (var m of moments[n] || []) {
-        if (_loop4(m)) continue;
+        if (_loop5(m)) continue;
       }
     }
     return out.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
@@ -10748,32 +10805,41 @@ function MessageDrawer({
   var scrollerRef = React.useRef(null);
   var replyTimer = React.useRef(null);
   var threadRef = React.useRef(thread);
-  threadRef.current = thread;
+  var openRef = React.useRef(true),
+    heardRef = React.useRef({});
+  var sendingRef = React.useRef(new Set());
+  var put = change => {
+    threadRef.current = change(openRef.current ? threadRef.current : loadThread(friend.id));
+    setThread(threadRef.current);
+    return saveThread(friend.id, threadRef.current);
+  };
   React.useEffect(() => {
     markRead(friend.id);
+    openRef.current = true;
     return () => {
+      openRef.current = false;
       if (replyTimer.current) clearTimeout(replyTimer.current);
     };
   }, [friend.id]);
   React.useEffect(() => {
+    var on = e => {
+      if (e.detail.friendId === friend.id) put(t => _notSent(t, e.detail.sid));
+    };
+    window.addEventListener("plursky-not-sent", on);
+    return () => window.removeEventListener("plursky-not-sent", on);
+  }, [friend.id]);
+  React.useEffect(() => {
     if (!isRealDM) return;
     var cancelled = false;
-    sbDMFetchMessages(myPresId, friend.presId).then(rows => {
-      if (cancelled) return;
-      var server = rows.map(r => _crewRowToThreadItem(r, myPresId));
-      var localPending = threadRef.current.filter(m => m.status === "queued");
-      var next = [...server, ...localPending];
-      setThread(next);
-      saveThread(friend.id, next);
-    }).catch(() => {});
-    var unsub = sbDMSubscribe(myPresId, friend.presId, row => {
-      if (row.sender_pid === myPresId) return;
-      var incoming = _crewRowToThreadItem(row, myPresId);
-      if (threadRef.current.some(m => m.id === incoming.id)) return;
-      var updated = [...threadRef.current, incoming];
-      setThread(updated);
-      saveThread(friend.id, updated);
-      setTyping(false);
+    heardRef.current = {};
+    var add = (rows, live) => {
+      if (cancelled) return false;
+      if (typeof live === "string") heardRef.current[live] = 0;
+      return put(t => _joinThread(t, rows.map(r => _crewRowToThreadItem(r, myPresId)), live === true));
+    };
+    var unsub = sbDMThread(myPresId, friend, add, row => {
+      add([row], true);
+      if (row.sender_pid !== myPresId) setTyping(false);
     });
     return () => {
       cancelled = true;
@@ -10789,24 +10855,39 @@ function MessageDrawer({
   var send = async text => {
     var trimmed = text.trim();
     if (!trimmed) return;
-    var stamped = trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "");
-    var optimisticTs = Date.now();
+    var stamped = (trimmed + (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed) ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim();
+    var optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1));
+    var sid = isRealDM ? _outId() : undefined;
     var optimistic = {
       from: "me",
       text: stamped,
       ts: optimisticTs,
-      status: navigator.onLine ? "sent" : "queued"
+      sid,
+      status: isRealDM || !navigator.onLine ? "queued" : "sent",
+      after: _threadAfter(threadRef.current, heardRef.current),
+      seen: _threadAfter(threadRef.current)
     };
-    var newThread = [...thread, optimistic];
-    setThread(newThread);
-    saveThread(friend.id, newThread);
+    if (isRealDM) sendingRef.current.add(optimisticTs);
+    put(t => [...t, optimistic]);
     setDraft("");
     if (isRealDM) {
       var {
-        error
-      } = await sbDMSend(myPresId, friend.presId, myName, stamped);
+        error,
+        queued,
+        id
+      } = await sbDMSend(myPresId, friend, myName, stamped, sid);
+      sendingRef.current.delete(optimisticTs);
+      var sent = m => m.ts === optimisticTs && m.from === "me" && m.id == null;
+      if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? {
+        ...m,
+        id,
+        status: "sent"
+      } : m));else if (!error) put(t => t.map(m => sent(m) ? {
+        ...m,
+        status: queued ? "queued" : "sent"
+      } : m));
       if (error && error !== "queued") {
-        setThread(prev => prev.map(m => m.ts === optimisticTs && m.from === "me" ? {
+        put(t => t.map(m => sent(m) ? {
           ...m,
           status: "failed"
         } : m));
@@ -10816,13 +10897,11 @@ function MessageDrawer({
       setTyping(true);
       replyTimer.current = setTimeout(() => {
         setTyping(false);
-        var next = [...newThread, {
+        put(t => [...t, {
           from: "them",
           text: reply,
           ts: Date.now()
-        }];
-        setThread(next);
-        saveThread(friend.id, next);
+        }]);
       }, delay);
     }
   };
@@ -11055,7 +11134,16 @@ function MessageDrawer({
         borderBottomRightRadius: mine ? 6 : 18,
         borderBottomLeftRadius: mine ? 18 : 6
       }
-    }, m.text)), mine && m.status === "queued" && i === thread.length - 1 && React.createElement("div", {
+    }, m.text)), mine && m.status === "failed" && React.createElement("div", {
+      "data-dm-failed": true,
+      style: {
+        textAlign: "right",
+        fontSize: 12,
+        color: "var(--alert)",
+        marginRight: 4,
+        marginBottom: 4
+      }
+    }, "Not sent"), mine && m.status === "queued" && thread[i + 1]?.status !== "queued" && React.createElement("div", {
       className: "mono",
       style: {
         textAlign: "right",
@@ -11065,7 +11153,7 @@ function MessageDrawer({
         marginRight: 4,
         marginBottom: 4
       }
-    }, "QUEUED"));
+    }, sendingRef.current.has(m.ts) ? "SENDING" : "QUEUED"));
   }), typing && React.createElement("div", {
     style: {
       display: "flex",

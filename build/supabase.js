@@ -415,6 +415,8 @@ async function sbPush(artistIds, tries = 0) {
     row.meta.saved_by_festival[fid] = _mergeFestival(lists[fid], server, fid, marks);
   }
   row.artist_ids = row.meta.saved_by_festival[open] || (Array.isArray(server.artist_ids) ? server.artist_ids : []);
+  row.meta.dm_secret = _isDmSecret(serverMeta.dm_secret) && serverMeta.dm_secret !== _dmDead() ? serverMeta.dm_secret : _dmSecret();
+  _dmAdopt(row.meta.dm_secret);
   row.meta.removed_at = marks.removed;
   row.meta.saved_at = marks.saved;
   var unsorted = [...new Set([...(serverMeta.unsorted_saved || []), ..._freshList(server)])];
@@ -683,6 +685,13 @@ function _mergeStored(key, old, now, keepOld) {
     });
     return JSON.stringify(_mergeCloudMoments(b, a).local);
   }
+  if (key === "plursky_dm_pins_v1") return JSON.stringify(keepOld ? {
+    ...b,
+    ...a
+  } : {
+    ...a,
+    ...b
+  });
   if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
   var join = (x, y) => {
     if (Array.isArray(x) && Array.isArray(y)) return list(x, y);
@@ -1011,6 +1020,7 @@ function _applyCloudRow(cloud, setState) {
       return {};
     }
   };
+  _dmAdopt(cloud.meta?.dm_secret);
   var marks = _savedMarks(cloud);
   var notes = _mergeNotes(read("artist_notes_v1"), cloud, marks);
   var open = _openFestivalId();
@@ -1179,8 +1189,8 @@ async function sbGetArtistSaveCounts(artistIds) {
 var _STORAGE_KEY_CLASSES = {
   mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
   setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
-  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state"],
-  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
+  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
+  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
   internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1"]
@@ -1913,6 +1923,7 @@ function _crewLocPayload(l) {
     stageId: l.stageId || null,
     color: l.color,
     pingCode: l.pingCode,
+    dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined,
     ts: l.ts || Date.now()
   };
 }
@@ -1952,8 +1963,10 @@ function sbPresenceJoin({
     stageId,
     color,
     pingCode,
+    dm: _dmShown,
     ts: Date.now()
   };
+  sbDMReady();
   _syncStageHeadcount();
   _armShareExpiry();
   _presCh = _sb.channel(chName, {
@@ -1969,6 +1982,7 @@ function sbPresenceJoin({
     payload
   }) => {
     if (!payload?.pid || payload.pid === _presMyId || payload.fid !== _crewFid()) return;
+    _dmSeen(payload.pid, payload.dm);
     _presSnap[payload.pid] = _crewLocPayload(payload);
     _presNotify();
   }).on("broadcast", {
@@ -2742,8 +2756,8 @@ function sbGetCrewCount(artistId) {
   }
   return 0;
 }
-async function sbCrewFetchMessages(code, limit = 50) {
-  if (!_sb || !code) return [];
+async function sbCrewFetchMessages(code, limit = 50, orNull) {
+  if (!_sb || !code) return orNull ? null : [];
   var {
     data,
     error
@@ -2751,7 +2765,7 @@ async function sbCrewFetchMessages(code, limit = 50) {
     p_code: code,
     p_limit: limit
   });
-  if (error) return [];
+  if (error) return orNull ? null : [];
   return (data || []).slice().reverse();
 }
 var OUTBOX_KEY = "plursky_outbox_v1";
@@ -2763,18 +2777,30 @@ function sbOutboxList() {
   }
 }
 function sbOutboxAdd(entry) {
-  var list = sbOutboxList();
-  list.push({
-    id: Date.now() + "_" + Math.random().toString(36).slice(2, 8),
+  var e = {
+    id: _outId(),
     ts: Date.now(),
     attempts: 0,
     ...entry
-  });
-  try {
-    localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
-  } catch {}
+  };
+  _outKept.push(e);
+  if (_outStore()) return true;
+  _outKept = _outKept.filter(x => x !== e);
+  return false;
 }
+var _outKept = [];
+function _outStore() {
+  var list = [...sbOutboxList(), ..._outKept.map(e => e.key ? {
+    ...e,
+    key: _dmKeyOf(e.key)
+  } : e)];
+  if (!_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) || sbOutboxList().length < list.length) return false;
+  _outKept = [];
+  return true;
+}
+var _outId = () => Date.now() + "_" + Math.random().toString(36).slice(2, 8);
 function sbOutboxRemove(id) {
+  _outKept = _outKept.filter(e => e.id !== id);
   var list = sbOutboxList().filter(e => e.id !== id);
   try {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
@@ -2816,28 +2842,79 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
 var _outboxDraining = false;
 async function sbOutboxDrain() {
   if (_outboxDraining) return;
+  if (_dmOld().length) sbDMReady();
   _outboxDraining = true;
   try {
-    var list = sbOutboxList();
-    for (var e of list) {
-      if (e.type !== "crew_msg") continue;
-      var {
-        error,
-        refused
-      } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
-      if (!error) {
-        sbOutboxRemove(e.id);
-      } else if (refused) {
-        sbOutboxRemove(e.id);
-        window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
-      } else {
-        sbOutboxBumpAttempts(e.id);
-        break;
-      }
-    }
+    for (var talk of new Set(_outAll().map(_outTalk))) await Promise.race([_outLine(talk), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
   } finally {
     _outboxDraining = false;
   }
+}
+var _OUT_PATIENCE_MS = 8000;
+var _outLines = new Map();
+var _outAsked = new Map();
+var _outTalk = e => e.type === "dm" ? sbDMRoomCode(e.pid, e.presId) : e.code;
+var _outAll = () => [...sbOutboxList(), ..._outKept].filter(e => e.type === "crew_msg" || e.type === "dm");
+function _outLine(talk) {
+  if (!_outLines.has(talk)) _outLines.set(talk, _outRun(talk));
+  return _outLines.get(talk);
+}
+async function _outRun(talk) {
+  await null;
+  try {
+    var tried = new Set();
+    for (var e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+      tried.add(e.id);
+      if (!(await _outSend(e))) return;
+    }
+  } finally {
+    _outLines.delete(talk);
+  }
+}
+async function _outSend(e) {
+  var dm = e.type === "dm" ? e : _dmWaiting(e),
+    key = dm && (dm.key || _dmSecret());
+  var sent = dm ? await _dmSendAs(key, {
+    p_other: dm.to,
+    p_name: e.name,
+    p_body: e.body,
+    p_send_id: e.id
+  }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  if (sent.missing) {
+    if (_dmPinOf(dm.presId)?.used) {
+      sbOutboxBumpAttempts(e.id);
+      return false;
+    }
+    sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
+  }
+  var {
+      error,
+      refused,
+      dead,
+      data
+    } = sent,
+    asked = _outAsked.has(e.id);
+  if (dead && !asked && _dmKeyOf(key) === _dmSecret()) {
+    _dmRefused(_dmSecret());
+    return false;
+  }
+  if (error && !refused) {
+    sbOutboxBumpAttempts(e.id);
+    return false;
+  }
+  sbOutboxRemove(e.id);
+  if (!error) window.plurskyNoteNetQueued?.(false);
+  if (asked) _outAsked.set(e.id, {
+    error: error || null,
+    queued: false,
+    ...(data != null && {
+      id: "d" + data
+    })
+  });else if (error) {
+    window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+    if (e.chat) window.plurskyNotSent?.(e.chat, e.id);
+  }
+  return !dead;
 }
 var _outboxInitialized = false;
 function sbOutboxInit() {
@@ -2862,13 +2939,16 @@ async function sbCrewSendMessage(code, pid, name, body) {
     queued: false
   };
   if (!_sb) {
-    sbOutboxAdd({
+    if (!sbOutboxAdd({
       type: "crew_msg",
       code,
       pid,
       name,
       body: trimmed
-    });
+    })) return {
+      error: "no_room",
+      queued: false
+    };
     return {
       error: null,
       queued: true
@@ -2883,14 +2963,17 @@ async function sbCrewSendMessage(code, pid, name, body) {
     queued: false
   };
   if (error) {
-    sbOutboxAdd({
+    window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({
       type: "crew_msg",
       code,
       pid,
       name,
       body: trimmed
-    });
-    window.plurskyNoteNetQueued?.(true);
+    })) return {
+      error: "no_room",
+      queued: false
+    };
     return {
       error: null,
       queued: true
@@ -2920,17 +3003,449 @@ function sbCrewSubscribeMessages(code, onMessage) {
     } catch {}
   };
 }
+var _DM_KEY = "plursky_dm_secret_v1";
+var _DM_OLD_KEY = "plursky_dm_old_v1";
+var _DM_PINS_KEY = "plursky_dm_pins_v1";
+var _DM_DEAD_KEY = "plursky_dm_dead_v1";
+var _isDmSecret = v => typeof v === "string" && /^[0-9a-f]{64}$/.test(v);
+var _isDmId = v => typeof v === "string" && /^d_[0-9a-f]{32}$/.test(v);
+var _dmMine = {
+  secret: null,
+  id: null
+};
+var _dmShown = null;
+var _dmFull = null;
+function _dmKeep(secret) {
+  _dmFull = _withRoom(() => localStorage.setItem(_DM_KEY, secret)) ? null : secret;
+}
+function _dmSecret() {
+  var s = _dmFull;
+  if (s) {
+    _dmKeep(s);
+    if (!_dmFull) setTimeout(() => {
+      sbDMReady();
+      for (var t of _dmThreads) t.again();
+    }, 0);
+    return s;
+  }
+  try {
+    s = localStorage.getItem(_DM_KEY);
+  } catch {}
+  if (_isDmSecret(s)) return s;
+  s = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2, "0")).join("");
+  _dmKeep(s);
+  return s;
+}
+function _dmAdopt(secret) {
+  if (!_isDmSecret(secret) || secret === _dmDead() || secret === _dmSecret()) return;
+  var shared = _storedKeys().some(k => k.startsWith("plursky_aside_v1")),
+    was = _dmSecret();
+  if (!shared && !(_dmRekey(was, secret) && _dmReplaced(was))) return;
+  if (!_withRoom(() => localStorage.setItem(_DM_KEY, secret))) return;
+  _dmFull = null;
+  if (shared) {
+    try {
+      localStorage.removeItem("plursky_pid");
+    } catch {}
+    return _restart();
+  }
+  _dmMine = {
+    secret: null,
+    id: null
+  };
+  sbDMReady();
+}
+var _dmNext = new Map();
+function _dmRekey(from, to) {
+  var list = sbOutboxList();
+  if (list.some(e => e.key === from) && !_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list.map(e => e.key === from ? {
+    ...e,
+    key: to
+  } : e))))) return false;
+  _dmNext.set(from, to);
+  _dmNext.delete(to);
+  return true;
+}
+function _dmKeyOf(key) {
+  while (key !== _dmSecret() && _dmNext.has(key)) key = _dmNext.get(key);
+  return key;
+}
+async function _dmSendAs(key, args) {
+  for (;;) {
+    var k = _dmKeyOf(key),
+      r = await _dmCall("dm_send", args, k);
+    if (!r.dead || _dmKeyOf(key) === k) return r;
+  }
+}
+function _dmWaiting(e) {
+  var pid = null;
+  try {
+    pid = localStorage.getItem("plursky_pid");
+  } catch {}
+  if (!/^dm-/.test(e.code) || e.pid !== pid || _dmFull) return null;
+  var all = {
+      ..._dmPins(),
+      ..._dmPinsNow
+    },
+    presId = Object.keys(all).find(k => sbDMRoomCode(e.pid, k) === e.code);
+  return presId ? {
+    to: all[presId].id,
+    presId
+  } : null;
+}
+function _dmDead() {
+  try {
+    return localStorage.getItem(_DM_DEAD_KEY);
+  } catch {
+    return null;
+  }
+}
+function _dmRefused(secret) {
+  if (secret !== _dmSecret() || !_withRoom(() => localStorage.setItem(_DM_DEAD_KEY, secret))) return false;
+  try {
+    localStorage.removeItem(_DM_KEY);
+    localStorage.removeItem("plursky_pid");
+  } catch {}
+  _restart();
+  return true;
+}
+function _dmOld() {
+  try {
+    return (JSON.parse(localStorage.getItem(_DM_OLD_KEY)) || []).filter(_isDmSecret);
+  } catch {
+    return [];
+  }
+}
+function _dmReplaced(secret) {
+  return _withRoom(() => localStorage.setItem(_DM_OLD_KEY, JSON.stringify([...new Set([..._dmOld(), secret])])));
+}
+var _dmMoving = null;
+function _dmMoveOld() {
+  return _dmMoving || (_dmMoving = (async () => {
+    var moved = 0;
+    var _loop2 = async function (old) {
+        if (old !== _dmSecret()) {
+          var r = await _dmCall("dm_move", {
+            p_old: old
+          });
+          if (r.error) return {
+            v: null
+          };
+          moved++;
+        }
+        var left = _dmOld().filter(s => s !== old);
+        try {
+          left.length ? localStorage.setItem(_DM_OLD_KEY, JSON.stringify(left)) : localStorage.removeItem(_DM_OLD_KEY);
+        } catch {}
+        if (_dmOld()[0] === old) return {
+          v: null
+        };
+      },
+      _ret;
+    for (var old; old = _dmOld()[0];) {
+      _ret = await _loop2(old);
+      if (_ret) return _ret.v;
+    }
+    return moved;
+  })().finally(() => {
+    _dmMoving = null;
+  }));
+}
+async function sbDMId() {
+  var secret = _dmSecret();
+  if (_dmMine.secret !== secret) {
+    var h = await _sha256Hex(secret);
+    _dmMine = {
+      secret,
+      id: "d_" + h.slice(0, 32)
+    };
+  }
+  return _dmMine.id;
+}
+async function sbDMReady() {
+  try {
+    var moved = await _dmMoveOld(),
+      id = await sbDMId();
+    if (moved === null || _dmFull) return;
+    _dmShown = id;
+    if (_myLoc && _myLoc.dm !== id) {
+      _myLoc = {
+        ..._myLoc,
+        dm: id
+      };
+      _broadcastMyLoc();
+    }
+    if (moved) for (var t of _dmThreads) t.again();
+  } catch {}
+}
+function _dmPins() {
+  try {
+    return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(_DM_PINS_KEY)) || {}).filter(([, p]) => _isDmId(p?.id)));
+  } catch {
+    return {};
+  }
+}
+var _dmPinsNow = {};
+var _dmAsked = new Map();
+var _dmThreads = new Set();
+function _dmPinOf(presId) {
+  return _dmPinsNow[presId] || _dmPins()[presId] || null;
+}
+function _dmPin(presId, id, {
+  used,
+  back
+} = {}) {
+  var pin = {
+      id,
+      ...(used ? {
+        used: 1
+      } : {}),
+      ...(back ? {
+        back: 1
+      } : {})
+    },
+    all = _dmPins();
+  _dmPinsNow[presId] = pin;
+  delete all[presId];
+  all[presId] = pin;
+  var spare = Object.keys(all).filter(k => !all[k].used);
+  for (var k of spare.slice(0, Math.max(0, spare.length - 200))) delete all[k];
+  _withRoom(() => localStorage.setItem(_DM_PINS_KEY, JSON.stringify(all)));
+}
+function _dmReopen(presId) {
+  for (var t of _dmThreads) if (t.presId === presId) t.again();
+}
+function _dmSeen(presId, id) {
+  var pin = _dmPinOf(presId);
+  if (!_isDmId(id) || id === pin?.id) return;
+  if (!pin) {
+    _dmPin(presId, id);
+    return _dmReopen(presId);
+  }
+  if (Date.now() - (_dmAsked.get(presId) || 0) < 60000) return;
+  _dmAsked.set(presId, Date.now());
+  _dmCall("dm_open", {
+    p_other: pin.id,
+    p_limit: 1
+  }).then(r => {
+    var now = r.data?.other;
+    if (_isDmId(now) && now !== pin.id) {
+      _dmPin(presId, now, pin);
+      _dmReopen(presId);
+    }
+  }).catch(() => {});
+}
+function _dmTo(friend) {
+  if (_dmFull) return null;
+  var pin = _dmPinOf(friend.presId);
+  return pin ? pin.id : _isDmId(friend.dm) ? friend.dm : null;
+}
+async function _dmCall(fn, args, secret = _dmSecret()) {
+  if (!_sb) return {
+    error: "offline"
+  };
+  try {
+    var {
+      data,
+      error
+    } = await _sb.rpc(fn, {
+      p_secret: secret,
+      ...args
+    });
+    var dead = error?.code === "28000";
+    if (dead) setTimeout(() => _dmRefused(secret), 0);
+    var missing = /^(PGRST202|42883)$/.test(error?.code || "");
+    return {
+      data,
+      error: error?.message || null,
+      missing,
+      dead,
+      refused: !missing && /^(22|23|28|42)/.test(error?.code || "")
+    };
+  } catch (e) {
+    return {
+      error: e?.message || "network"
+    };
+  }
+}
 function sbDMRoomCode(idA, idB) {
   return `dm-${[idA, idB].sort().join("-")}`;
 }
-async function sbDMFetchMessages(myPid, otherPid, limit = 100) {
-  return sbCrewFetchMessages(sbDMRoomCode(myPid, otherPid), limit);
+function sbDMThread(myPid, friend, onRows, onMessage) {
+  var turn = 0,
+    stop = null,
+    stopOlder = null,
+    timer = null,
+    timerOlder = null;
+  var quiet = () => {
+    clearTimeout(timer);
+    clearTimeout(timerOlder);
+    stop?.();
+    stopOlder?.();
+    stop = stopOlder = null;
+  };
+  var begin = () => {
+    quiet();
+    var mine = ++turn,
+      on = () => mine === turn;
+    var code = sbDMRoomCode(myPid, friend.presId),
+      to = _dmTo(friend);
+    var later = f => {
+      clearTimeout(timer);
+      timer = setTimeout(f, _DM_RETRY_MS);
+    };
+    var done = () => !!to && !!_dmPinOf(friend.presId)?.back;
+    var wrote = false,
+      reading = false,
+      again = false;
+    var heard = new Set();
+    var older = async id => {
+      if (id != null) heard.add(id);
+      if (reading) {
+        again = true;
+        return;
+      }
+      clearTimeout(timerOlder);
+      if (!on() || done()) return;
+      reading = true;
+      for (;;) {
+        again = false;
+        var last = wrote,
+          rows = await sbCrewFetchMessages(code, 100, true).catch(() => null);
+        if (!on()) return;
+        if (!rows) {
+          timerOlder = setTimeout(older, _DM_RETRY_MS);
+          break;
+        }
+        for (var m of rows) if (heard.delete(m.id)) onMessage(m);
+        var stored = onRows(rows, "") !== false;
+        if (again) continue;
+        if (stored && last) {
+          _dmPin(friend.presId, to, {
+            used: 1,
+            back: 1
+          });
+          stopOlder?.();
+          stopOlder = null;
+        }
+        break;
+      }
+      reading = false;
+    };
+    if (!done()) stopOlder = sbCrewSubscribeMessages(code, m => older(m.id));
+    if (!to) return older();
+    var load = async id => {
+      var r = await _dmCall("dm_open", {
+        p_other: to,
+        p_limit: 100
+      });
+      if (!on() || r.error) return r;
+      var me = r.data.me,
+        rows = (r.data.messages || []).map(m => ({
+          ...m,
+          id: "d" + m.id,
+          sender_pid: m.sender_pid === me ? myPid : friend.presId
+        }));
+      var row = id && rows.find(m => m.id === id);
+      if (row) onMessage(row);
+      onRows(rows, "d");
+      wrote = rows.some(m => m.sender_pid !== myPid);
+      older();
+      return r;
+    };
+    var reload = async id => {
+      var r = await load(id);
+      if (on() && r.error && !r.refused) later(reload);
+    };
+    var open = async () => {
+      var r = await load();
+      if (!on()) return;
+      var pin = _dmPinOf(friend.presId);
+      if (r.missing && !pin?.used) return older();
+      if (r.error) {
+        if (!r.refused) later(open);
+        return;
+      }
+      if (!pin?.used) _dmPin(friend.presId, to, {
+        ...pin,
+        used: 1
+      });
+      var ch = _sb.channel(r.data.channel).on("broadcast", {
+        event: "msg"
+      }, ({
+        payload
+      }) => {
+        if (on()) reload("d" + payload?.id);
+      }).on("broadcast", {
+        event: "moved"
+      }, () => {
+        if (on()) begin();
+      }).subscribe(status => {
+        if (status === "SUBSCRIBED" && on()) reload();
+      });
+      stop = () => {
+        try {
+          _sb.removeChannel(ch);
+        } catch {}
+      };
+    };
+    open();
+  };
+  var t = {
+    presId: friend.presId,
+    again: begin
+  };
+  _dmThreads.add(t);
+  begin();
+  return () => {
+    _dmThreads.delete(t);
+    turn++;
+    quiet();
+  };
 }
-async function sbDMSend(myPid, otherPid, myName, body) {
-  return sbCrewSendMessage(sbDMRoomCode(myPid, otherPid), myPid, myName, body);
-}
-function sbDMSubscribe(myPid, otherPid, onMessage) {
-  return sbCrewSubscribeMessages(sbDMRoomCode(myPid, otherPid), onMessage);
+var _DM_RETRY_MS = 5000;
+async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
+  var text = (body || "").trim().slice(0, 500),
+    talk = sbDMRoomCode(myPid, friend.presId),
+    to = _dmTo(friend);
+  if (!text) return {
+    error: "empty",
+    queued: false
+  };
+  var e = {
+    id,
+    ts: Date.now(),
+    attempts: 0,
+    pid: myPid,
+    name: myName,
+    body: text,
+    chat: friend.id,
+    ...(to ? {
+      type: "dm",
+      key: _dmSecret(),
+      to,
+      presId: friend.presId
+    } : {
+      type: "crew_msg",
+      code: talk
+    })
+  };
+  _outAsked.set(e.id, null);
+  if (!sbOutboxAdd(e)) _outKept.push(e);
+  await _outLine(talk);
+  var answer = _outAsked.get(e.id);
+  _outAsked.delete(e.id);
+  if (answer) return answer;
+  window.plurskyNoteNetQueued?.(true);
+  if (!_outKept.includes(e) || _outStore()) return {
+    error: null,
+    queued: true
+  };
+  sbOutboxRemove(e.id);
+  return {
+    error: "no_room",
+    queued: false
+  };
 }
 function sbGenerateShareToken() {
   try {
@@ -5306,9 +5821,10 @@ Object.assign(window, {
   sbBlockPid,
   sbUnblockPid,
   sbDMRoomCode,
-  sbDMFetchMessages,
+  sbDMThread,
   sbDMSend,
-  sbDMSubscribe,
+  sbDMId,
+  sbDMReady,
   sbOutboxList,
   sbOutboxDrain,
   sbOutboxInit,

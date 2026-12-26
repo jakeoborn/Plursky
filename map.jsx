@@ -101,7 +101,48 @@ function loadThread(friendId) {
   return _SEED_MSGS[friendId] || [];
 }
 function saveThread(friendId, msgs) {
-  try { localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs)); } catch {}
+  try { localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs.slice(-300))); return true; } catch { return false; }
+}
+// A message that waited and was then turned down: its bubble says so, in the
+// stored thread and in one that is open.
+const _notSent = (thread, sid) => thread.map(m => m.sid === sid && m.id == null ? { ...m, status: "failed" } : m);
+function plurskyNotSent(friendId, sid) {
+  saveThread(friendId, _notSent(loadThread(friendId), sid));
+  window.dispatchEvent(new CustomEvent("plursky-not-sent", { detail: { friendId, sid } }));
+}
+window.plurskyNotSent = plurskyNotSent;
+// Server rows into the thread on screen. Nothing already there is dropped: a
+// message with an id is there once, and one sent from here that has no id yet
+// becomes its server copy, each copy used once. The same words from long before
+// (a quick reply sent last week) are another message: the server's numbers tell,
+// or with none known yet, the times. A live one is new whatever the clock says.
+const _msgNo = (id) => { const p = /^(d?)(\d+)$/.exec(id); return p && [p[1], +p[2]]; };
+// The newest number a thread holds, of each kind read since the chat was opened
+// (a stored thread alone may be behind what another phone has sent), or with no
+// `heard`, of each kind stored at all.
+function _threadAfter(thread, heard) {
+  const out = { ...heard };
+  for (const m of thread) { const n = _msgNo(m.id); if (n && (!heard || n[0] in out)) out[n[0]] = Math.max(out[n[0]] || 0, n[1]); }
+  return out;
+}
+function _isLater(r, m) {
+  const n = _msgNo(r.id), after = n && m.after?.[n[0]], seen = n && m.seen?.[n[0]];
+  if (after != null) return n[1] > after;
+  // Written before the chat could be read. This phone's clock may be wrong, but
+  // one that waited gets a number above everything stored here at the time.
+  return r.ts > m.ts - 600000 || (seen != null && n[1] > seen && m.status === "queued");
+}
+function _joinThread(thread, rows, live) {
+  const fresh = new Map(rows.map(r => [r.id, r])), out = thread.map(m => {
+    const same = m.id != null && fresh.get(m.id);
+    if (same) fresh.delete(m.id);
+    return same || m;
+  });
+  for (const r of fresh.values()) {
+    const i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && m.text === r.text && (live || _isLater(r, m))) : -1;
+    if (i >= 0) out[i] = r; else out.push(r);
+  }
+  return out.sort((a, b) => a.ts - b.ts);
 }
 function clearAllThreads() {
   Object.keys(localStorage).filter(k => k.startsWith("msg_")).forEach(k => localStorage.removeItem(k));
@@ -2429,7 +2470,7 @@ function MapScreen({ state, setState }) {
         const st = e.stageId ? STAGES.find(s => s.id === e.stageId) : null;
         if (!st) return null;
         return {
-          id, name: e.name || "?",
+          id, dm: e.dm, name: e.name || "?",
           color: e.color || "var(--text-2)",
           x: st.x, y: st.y, gps: null,
           stageId: e.stageId, ts: e.ts,
@@ -3016,7 +3057,7 @@ function MapScreen({ state, setState }) {
                       );
                     })}
                     {crewFriends.map(f => (
-                      <button key={f.id} onClick={() => setChatFriend({ id: f.id, presId: f.id, name: f.name, avatarTone: f.color, x: f.x, y: f.y })} aria-label={`Chat with ${f.name}`} style={{
+                      <button key={f.id} onClick={() => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y })} aria-label={`Chat with ${f.name}`} style={{
                         flexShrink: 0, width: 22, height: 22, borderRadius: 22,
                         background: `${f.color}44`, border: `1.5px solid ${f.color}`,
                         padding: 0, cursor: "pointer", position: "relative",
@@ -3219,7 +3260,7 @@ function MapScreen({ state, setState }) {
                         const age = minsAgo == null ? "" : minsAgo < 1 ? " · now" : ` · ${minsAgo}m`;
                         return (
                           <button key={f.id}
-                            onClick={() => setChatFriend({ id: f.id, presId: f.id, name: f.name, avatarTone: f.color, x: f.x, y: f.y })}
+                            onClick={() => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y })}
                             style={{
                               flexShrink: 0, display: "flex", alignItems: "center", gap: 5,
                               padding: "3px 8px 3px 5px", borderRadius: 999,
@@ -7819,39 +7860,39 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   const scrollerRef = React.useRef(null);
   const replyTimer = React.useRef(null);
   const threadRef = React.useRef(thread);
-  threadRef.current = thread;
+  // Every change goes through here, from the latest thread and not the last draw.
+  // A send can finish after closing, when the stored copy may be ahead of this one.
+  const openRef = React.useRef(true), heardRef = React.useRef({});
+  const sendingRef = React.useRef(new Set()); // on their way now; every other queued one waits for signal
+  const put = (change) => {
+    threadRef.current = change(openRef.current ? threadRef.current : loadThread(friend.id));
+    setThread(threadRef.current); return saveThread(friend.id, threadRef.current);
+  };
 
   React.useEffect(() => {
-    markRead(friend.id);
-    return () => { if (replyTimer.current) clearTimeout(replyTimer.current); };
+    markRead(friend.id); openRef.current = true;
+    return () => { openRef.current = false; if (replyTimer.current) clearTimeout(replyTimer.current); };
   }, [friend.id]);
 
-  // Persisted DM path: fetch the full thread from crew_messages on open
-  // (server is source of truth) and subscribe to new INSERTs. Failures
-  // fall through to the localStorage-only thread so offline-on-open
-  // still shows something.
+  React.useEffect(() => {
+    const on = (e) => { if (e.detail.friendId === friend.id) put(t => _notSent(t, e.detail.sid)); };
+    window.addEventListener("plursky-not-sent", on);
+    return () => window.removeEventListener("plursky-not-sent", on);
+  }, [friend.id]);
+
+  // Server messages are added to the copy on this phone, which stays on screen
+  // with no signal.
   React.useEffect(() => {
     if (!isRealDM) return;
-    let cancelled = false;
-    sbDMFetchMessages(myPresId, friend.presId).then(rows => {
-      if (cancelled) return;
-      const server = rows.map(r => _crewRowToThreadItem(r, myPresId));
-      // Preserve any local "queued" items not yet on server (offline sends).
-      const localPending = threadRef.current.filter(m => m.status === "queued");
-      const next = [...server, ...localPending];
-      setThread(next);
-      saveThread(friend.id, next);
-    }).catch(() => {});
-    const unsub = sbDMSubscribe(myPresId, friend.presId, (row) => {
-      // Skip our own echoes — the optimistic stub from `send` covers it.
-      if (row.sender_pid === myPresId) return;
-      const incoming = _crewRowToThreadItem(row, myPresId);
-      // De-dup on row id in case the same INSERT fires more than once.
-      if (threadRef.current.some(m => m.id === incoming.id)) return;
-      const updated = [...threadRef.current, incoming];
-      setThread(updated);
-      saveThread(friend.id, updated);
-      setTyping(false);
+    let cancelled = false; heardRef.current = {};
+    const add = (rows, live) => {
+      if (cancelled) return false;
+      if (typeof live === "string") heardRef.current[live] = 0; // this kind has been read
+      return put(t => _joinThread(t, rows.map(r => _crewRowToThreadItem(r, myPresId)), live === true));
+    };
+    const unsub = sbDMThread(myPresId, friend, add, (row) => {
+      add([row], true);
+      if (row.sender_pid !== myPresId) setTyping(false);
     });
     return () => { cancelled = true; unsub?.(); };
   }, [isRealDM, myPresId, friend.presId]);
@@ -7867,28 +7908,25 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   const send = async (text) => {
     const trimmed = text.trim();
     if (!trimmed) return;
-    const stamped = trimmed +
+    const stamped = (trimmed +
       (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed)
-        ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "");
-    const optimisticTs = Date.now();
-    const optimistic = { from: "me", text: stamped, ts: optimisticTs, status: navigator.onLine ? "sent" : "queued" };
-    const newThread = [...thread, optimistic];
-    setThread(newThread);
-    saveThread(friend.id, newThread);
+        ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "")).slice(0, 500).trim(); // what the server keeps
+    const optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1)); // last, and its own
+    const sid = isRealDM ? _outId() : undefined;
+    const optimistic = { from: "me", text: stamped, ts: optimisticTs, sid, status: isRealDM || !navigator.onLine ? "queued" : "sent", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
+    if (isRealDM) sendingRef.current.add(optimisticTs);
+    put(t => [...t, optimistic]);
     setDraft("");
 
     if (isRealDM) {
-      // Persisted DM via crew_messages with `dm-${sortedPids}` room id.
-      // sbCrewSendMessage queues to the offline outbox if the network is
-      // down, so the message isn't lost. The realtime INSERT echo will
-      // arrive shortly and de-dup against the row id we get back on
-      // refetch — for now the optimistic stub stays as-is.
-      const { error } = await sbDMSend(myPresId, friend.presId, myName, stamped);
+      const { error, queued, id } = await sbDMSend(myPresId, friend, myName, stamped, sid);
+      sendingRef.current.delete(optimisticTs);
+      const sent = (m) => m.ts === optimisticTs && m.from === "me" && m.id == null;
+      if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? { ...m, id, status: "sent" } : m));
+      else if (!error) put(t => t.map(m => sent(m) ? { ...m, status: queued ? "queued" : "sent" } : m));
       if (error && error !== "queued") {
         // Mark the optimistic stub as failed so the user can see it.
-        setThread(prev => prev.map(m =>
-          m.ts === optimisticTs && m.from === "me" ? { ...m, status: "failed" } : m
-        ));
+        put(t => t.map(m => sent(m) ? { ...m, status: "failed" } : m));
       }
     } else {
       // Demo bot (LIME/FROG/NEON/PLUM — no presId, no server room).
@@ -7896,9 +7934,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
       setTyping(true);
       replyTimer.current = setTimeout(() => {
         setTyping(false);
-        const next = [...newThread, { from: "them", text: reply, ts: Date.now() }];
-        setThread(next);
-        saveThread(friend.id, next);
+        put(t => [...t, { from: "them", text: reply, ts: Date.now() }]);
       }, delay);
     }
   };
@@ -8023,9 +8059,14 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
                     {m.text}
                   </div>
                 </div>
-                {mine && m.status === "queued" && i === thread.length - 1 && (
+                {mine && m.status === "failed" && (
+                  <div data-dm-failed style={{ textAlign: "right", fontSize: 12, color: "var(--alert)", marginRight: 4, marginBottom: 4 }}>
+                    Not sent
+                  </div>
+                )}
+                {mine && m.status === "queued" && thread[i + 1]?.status !== "queued" && (
                   <div className="mono" style={{ textAlign: "right", fontSize: 8, letterSpacing: 1.2, color: "var(--ember-ink)", marginRight: 4, marginBottom: 4 }}>
-                    QUEUED
+                    {sendingRef.current.has(m.ts) ? "SENDING" : "QUEUED"}
                   </div>
                 )}
               </React.Fragment>

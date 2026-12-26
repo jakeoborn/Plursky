@@ -5008,6 +5008,18 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
 }
 
 {
+  console.log("▸ Direct message gate — only the two people in a thread can open it or hear it");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-private-messages.mjs", "--self-test"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`direct messages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
   console.log("▸ Outside input gate — an invitation link asks first, a crewmate name stays text, sign-in uses pkce");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-outside-input.mjs"],
