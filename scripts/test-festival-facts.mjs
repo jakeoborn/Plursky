@@ -78,7 +78,7 @@ for (const id of pages) {
     check(camp && camp[1].startsWith(`<a href="${esc(f.camping.url)}" rel="noopener">${f.camping.onsite ? 'On site' : 'No camping on site'}</a>`), `${id}: Camping cell does not match its source`);
     if (camp && f.camping.edition !== year) check(camp[1].includes(f.camping.edition === 'undated' ? 'Page has no year' : `${f.camping.edition} rules`), `${id}: Camping cell does not say its source is from ${f.camping.edition}`);
   } else check(!camp, `${id}: shows camping with none on file`);
-  if (f.age || f.camping) check(html.includes(`official site, checked `), `${id}: no note saying where ages and camping came from`);
+  if (f.age || f.camping) check(/Ages and camping are from [^<]*'s official site\. Each links/.test(html) && !/official site, checked/.test(html), `${id}: no note saying where ages and camping came from, or it shows a date`);
   if (f.tickets) check(/<div><dt>Tickets<\/dt><dd><a href="https:\/\//.test(html), `${id}: has a tickets link on file but no Tickets cell`);
 }
 

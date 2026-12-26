@@ -1,0 +1,58 @@
+/* Career facts: one ruled list, the answer large, no boxes. */
+dl.facts { display:block; margin:0 0 10px; border-top:1px solid var(--line); }
+dl.facts div { display:grid; grid-template-columns:1fr auto; gap:0 16px; align-items:center; background:none; border:0; border-bottom:1px solid var(--line); border-radius:0; padding:13px 0; }
+dl.facts dt { grid-area:1/1; font-size:15px; letter-spacing:0; text-transform:none; color:var(--ink); }
+dl.facts dd { grid-area:1/2/3/3; margin:0; font:800 21px/1.1 var(--f-title); text-align:right; max-width:52vw; text-wrap:balance; }
+dl.facts dd.sub { grid-area:2/1; font:400 13px/1.4 var(--f-ui); text-align:left; }
+@media (min-width:760px) {
+  dl.facts { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:0 28px; border-bottom:1px solid var(--line); }
+  dl.facts div { display:flex; flex-direction:column; align-items:flex-start; border:0; padding:18px 0; }
+  dl.facts dt { order:2; margin-top:8px; font-size:14px; } dl.facts dd { order:1; font-size:26px; text-align:left; min-height:2.2em; display:flex; align-items:flex-end; } dl.facts dd.sub { order:3; min-height:0; display:block; }
+}
+/* The chart sits on the sky of each hour; sets are lights in it. */
+figure.chart { background:none; border:0; padding:0; }
+.plot { height:300px; margin:8px 0 0 48px; background:var(--sky,#0B1226); border-radius:6px; }
+.plot .grid { border-color:rgba(245,243,237,.09); }
+.plot .yl { left:-48px; width:40px; }
+.plot .dot { background:#F5F3ED; opacity:.95; width:7px; height:7px; margin:-3.5px 0 0 -3.5px; box-shadow:0 0 8px 2px rgba(245,243,237,.35); }
+.plot .dot.close { background:var(--flare); box-shadow:0 0 12px 4px rgba(255,197,69,.5); width:9px; height:9px; margin:-4.5px 0 0 -4.5px; }
+.plot .dot.main { background:var(--signal); box-shadow:0 0 12px 4px rgba(136,215,200,.55); }
+.plot polyline { opacity:.75; }
+.xl { margin:6px 0 0 48px; }
+figure.chart figcaption { margin-left:0; }
+.dot-k { background:#F5F3ED; } .close-k { background:var(--flare); border:0; }
+@media (max-width:640px) { .plot { height:260px; } }
+/* Closing slots repeat down the page, so they speak quietly. */
+.set .tag, .set .tag.close { background:none; border:0; padding:0; font-size:13px; font-weight:500; letter-spacing:0; text-transform:none; color:var(--signal); }
+.set .tag.close { color:var(--flare); }
+ol.steps .mv b.dn { color:var(--text-2); } ol.steps .mv b.up { color:var(--text-2); }
+/* Festival histories: a big name over a ruled column instead of a box. */
+.fests { gap:34px 48px; margin-top:18px; }
+article.fest { background:none; border:0; border-top:1px solid var(--line-2); border-radius:0; padding:14px 0 0; }
+article.fest h4 { font:800 24px/1.1 var(--f-title); letter-spacing:-.02em; margin:0 0 16px; display:block; }
+article.fest h4 span { display:block; margin-top:5px; font:400 13px/1.4 var(--f-ui); letter-spacing:0; }
+ol.steps .yr { background:none; border:0; width:40px; justify-content:flex-start; font-size:14px; color:var(--ink); }
+ol.steps li::before { display:none; }
+ol.steps li { padding:0 0 13px; }
+ol.steps .body { padding-top:0; }
+/* A set that closed the main stage keeps both colours. */
+.plot .dot.main.close { background:var(--signal); box-shadow:0 0 0 2.5px var(--flare), 0 0 12px 4px rgba(255,197,69,.5); }
+dl.facts div[data-fact="shift"] { border-color:var(--line); }
+/* The artist index opens on faces. */
+ul.wall { list-style:none; margin:20px 0 0; padding:0; display:grid; grid-template-columns:repeat(3,1fr); gap:20px 10px; }
+ul.wall a { display:block; color:var(--ink); text-decoration:none; }
+ul.wall img { display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:4px; background:var(--paper-2); margin-bottom:9px; }
+ul.wall strong { display:block; font:800 15px/1.15 var(--f-title); letter-spacing:-.01em; overflow-wrap:break-word; }
+ul.wall span { display:block; margin-top:3px; font-size:13px; color:var(--text-2); }
+ul.wall a:hover strong { text-decoration:underline; text-underline-offset:3px; }
+@media (min-width:760px) { ul.wall { grid-template-columns:repeat(6,1fr); gap:30px 16px; } ul.wall strong { font-size:18px; } }
+/* Thirteen thousand names, read across so the alphabet never jumps back up. */
+ul.az { columns:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 18px; }
+ul.az li { padding:7px 0; line-height:1.3; overflow-wrap:anywhere; }
+@media (min-width:760px) { ul.az { grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 24px; } }
+/* History rows: the festival leads, where the record came from sits back. */
+ul.sets li { padding:12px 0; gap:16px; }
+ul.sets li time, ul.sets li .tba { min-width:92px; }
+ul.sets li strong { font:800 17px/1.25 var(--f-title); letter-spacing:-.01em; }
+ul.sets li strong a, h3 a { color:var(--ink); text-decoration-color:rgba(136,215,200,.55); text-decoration-thickness:1px; } ul.sets li strong a:hover, h3 a:hover { text-decoration-color:currentColor; }
+ul.sets .pub, ul.sets .via { color:var(--text-3); font-size:12.5px; font-style:normal; }

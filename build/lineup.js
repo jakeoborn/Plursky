@@ -611,7 +611,7 @@ function NightWizard({
     }
   }), React.createElement("span", {
     className: "duo-label duo-sun"
-  }, "Sunrise"))))));
+  }, "Sunrise"))), React.createElement(PhotoCreditLink, null))));
 }
 function stageLaneHue(stageId) {
   var i = (typeof STAGES !== "undefined" ? STAGES : []).findIndex(s => s.id === stageId);
@@ -1029,13 +1029,6 @@ function LineupHeadliners({
   var rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   var [failed, setFailed] = React.useState(false);
   var photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
-  var credit = photo && rec.author && rec.licenseId && rec.licenseUrl ? {
-    author: rec.author,
-    sourceUrl: rec.sourcePage,
-    license: rec.licenseId,
-    licenseUrl: rec.licenseUrl,
-    changes: rec.changes
-  } : null;
   var word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
   return React.createElement("section", {
     "data-lineup-headliners": true,
@@ -1074,15 +1067,7 @@ function LineupHeadliners({
     }, actDisplayName(a.name)), React.createElement("span", {
       className: "lh-meta"
     }, [when, stage].filter(Boolean).join(" · "))));
-  }))), credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    className: "spot-credit",
-    credit: credit,
-    style: {
-      padding: "0 2px",
-      lineHeight: 1.35,
-      overflowWrap: "anywhere"
-    }
-  }));
+  }))));
 }
 function LineupScreen({
   state,
@@ -1556,7 +1541,7 @@ function LineupScreen({
     id: "now",
     label: "Live",
     n: NOW.night === day ? (NOW.liveIds || []).length : 0
-  }].filter(o => !(o.id === "now" && _untimed)).map(o => {
+  }].filter(o => !(o.id === "now" && (_untimed || Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)))).map(o => {
     var on = filter === o.id;
     return React.createElement("button", {
       key: o.id,
@@ -1980,11 +1965,7 @@ function LineupScreen({
       }
     }, dateText), d.count > 0 && React.createElement("span", {
       "aria-hidden": "true",
-      className: "duo-data-s",
-      style: {
-        color: d.clashes ? "var(--clash)" : "var(--acc-ink)",
-        whiteSpace: "nowrap"
-      }
+      className: `day-n${d.clashes ? " clash" : ""}`
     }, d.count));
   })), hasWeekends && _wkChoice && weekendFilter === "all" && React.createElement("div", {
     "data-weekend-ask": true,
@@ -2528,7 +2509,7 @@ function LineupScreen({
       }));
     }
     return rows;
-  })()), NOW.night === day && NOW.time && (viewMode === "grid" || nowOff && filter !== "now" && sortBy === "time") && React.createElement("button", {
+  })(), viewMode === "list" && React.createElement(PhotoCreditLink, null)), NOW.night === day && NOW.time && (viewMode === "grid" || nowOff && filter !== "now" && sortBy === "time") && React.createElement("button", {
     onClick: () => {
       if (viewMode === "grid") {
         var el = document.querySelector("[data-grid-scroll]");
@@ -2818,12 +2799,6 @@ function _schedSlotText(slot, cfg) {
   var wk = slot.weekend && slot.weekend !== "both" ? `${slot.weekend} · ` : "";
   return `${wk}${d ? d.short : `DAY ${slot.day}`} · ${slot.start ? fmt12(slot.start) : "time TBA"} · ${st ? st.name : "stage TBA"}`;
 }
-function _schedObserved(src) {
-  var m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(src && src.observedAt || "");
-  if (!m) return "";
-  var mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1];
-  return m[3] ? `${mon} ${+m[3]}` : `${mon} ${m[1]}`;
-}
 function ScheduleReviewSheet({
   saved,
   onClose
@@ -2982,13 +2957,12 @@ function ScheduleReviewSheet({
     if (rem) out.push(rem.to == null ? "Its reminder is cancelled." : rem.from == null ? `New reminder at ${clock(rem.to)}.` : `Reminder moves to ${clock(rem.to)}.`);
     return out;
   };
-  var src = r && r.source,
-    observed = _schedObserved(src);
+  var src = r && r.source;
   var host = "";
   try {
     host = src && src.url ? new URL(src.url).hostname.replace(/^www\./, "") : "";
   } catch {}
-  var basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`, observed && `observed ${observed}`].filter(Boolean).join(" · ") : "";
+  var basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`][0] : "";
   var others = r && !r.upToDate ? r.shown.changes.filter(c => !saved.includes(c.id)) : [];
   var counts = r && r.shown.counts;
   var moved = r ? r.shown.changes.filter(c => c.before && c.after).length : 0;
@@ -3957,6 +3931,13 @@ function TimelineGrid({
       sets: unplaced,
       state: state,
       setState: setState
+    }), React.createElement(PhotoCreditLink, {
+      style: {
+        position: "sticky",
+        left: 0,
+        width: boxW,
+        paddingBottom: 24
+      }
     }))))
   );
 }

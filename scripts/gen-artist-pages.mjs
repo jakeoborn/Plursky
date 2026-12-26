@@ -53,6 +53,13 @@ const cfgOf = new Map(REG.map(e => [e.config.id, e]));
 const photoCtx = { window: {} };
 vm.runInNewContext(readFileSync(path.join(ROOT, 'data/artist-photos.js'), 'utf8'), photoCtx);
 const PHOTOS = photoCtx.window.PLURSKY_ARTIST_PHOTOS || {};
+// Links go only to pages that exist, so a half-written f/ (the festival generator empties it first)
+// would quietly drop thousands of them. Stop instead.
+{
+  const made = REG.filter(e => existsSync(path.join(ROOT, 'f', e.config.id, 'index.html'))).length;
+  const listed = (readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').match(/\/f\/[a-z0-9-]+\/<\/loc>/g) || []).length;
+  if (made < listed) { console.error(`[artists] f/ holds ${made} festival pages and the sitemap lists ${listed}: run gen-festival-pages.mjs first, not at the same time`); process.exit(1); }
+}
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));
 // A past edition's own page (/past/<id>/), once that generator has written it.
 const hasPastPage = id => existsSync(path.join(ROOT, 'past', id, 'index.html'));
@@ -182,7 +189,7 @@ function artistPage(key) {
     const rows = now.filter(b => b.fest.id === f.id);
     const src = cfg.scheduleSource || cfg.lineupSource;
     const srcLine = src?.url
-      ? `${cfg.scheduleSource?.url && rows.some(b => b.start) ? 'Set times' : 'Lineup'} from <a href="${esc(src.url)}" rel="noopener">${src.official === true ? 'the official site' : 'a community source'}</a>${src.observedAt ? `, checked ${esc(src.observedAt)}` : ''}.`
+      ? `${cfg.scheduleSource?.url && rows.some(b => b.start) ? 'Set times' : 'Lineup'} from <a href="${esc(src.url)}" rel="noopener">${src.official === true ? 'the official site' : 'a community source'}</a>.`
       : '';
     const head = hasFestPage(f.id) ? `<a href="/f/${esc(f.id)}/">${esc(f.name)}</a>` : esc(f.name);
     return `    <h3>${head}</h3>
@@ -204,7 +211,7 @@ ${later.map(b => `      <li>${whenCell(b)}<span><strong>${hasFestPage(b.fest.id)
   const archived = past.some(b => b.published);
   const history = [...byYear.keys()].sort((x, y) => y - x).map(y => `    <h3>${y}</h3>
     <ul class="sets">
-${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published ${esc(dayLabel(b.published))}</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 `).join('');
 
@@ -230,10 +237,13 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const photo = photoFor(key);
   const tile = `<div class="tile" aria-hidden="true">${esc((name.match(/[\p{L}\p{N}]/u) || ['?'])[0].toUpperCase())}</div>`;
   const pic = photo
-    ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"><figcaption>${photo.source === 'official'
-      ? (photo.photographer ? `Photo: ${esc(photo.author)}, via <a href="${esc(photo.sourceUrl)}" rel="noopener">${esc(photo.publisher)}</a>.` : `Source: <a href="${esc(photo.sourceUrl)}" rel="noopener">${esc(photo.publisher)}</a>.`)
-      : `Photo: ${esc(photo.author)}, <a href="${esc(photo.sourceUrl)}" rel="noopener">source</a>, <a href="${esc(photo.licenseUrl)}" rel="noopener">${esc(photo.license.replace(/-/g, ' '))}</a>.`} ${esc(photo.changes || '')}</figcaption></figure>`
+    ? `<figure class="pic"><img src="/${esc(photo.asset)}" alt="${esc(name)}" width="160" height="160" loading="eager"></figure>`
     : tile;
+  // The name is as large as its longest word allows, and the photo is held on the
+  // face the ledger measured.
+  const longest = Math.max(...name.split(/\s+/).map(w => [...w].length));
+  const [fx, fy, fw] = photo?.face || [];
+  const heroVars = `--w:${longest}` + (photo?.face ? `;--fp:${Math.round((fx + fw / 2) * 100)}% ${Math.round(Math.max(0, fy - .05) * 100)}%` : '');
   const open = now.find(b => b.liveId && cfgOf.get(b.fest.id)?.available);
   const openHref = open ? `/?f=${esc(open.fest.id)}&amp;artist=${esc(open.liveId)}` : '/';
 
@@ -247,7 +257,7 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
     { '@type': 'ListItem', position: 3, name, item: url }] };
 
   const body = `<main>
-<div class="hero"><div class="wrap">
+<div class="hero act${photo ? ' pix' : ''}" style="${heroVars}"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/artists/">Artists</a> › <span aria-current="page">${esc(name)}</span></nav>
   <div class="head">${pic}<div>
   <h1>${esc(name)}</h1>
@@ -256,7 +266,7 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${her
   </div></div>
 </div></div>
 <div class="wrap">
-${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
 </div>
 </main>`;
   return { title, desc: intro, url, ld: [ld, crumbs], body };
@@ -274,6 +284,10 @@ function heroStats(L, bs) {
   if (L.timed.length) cells.push([L.timed.length, L.timed.length === 1 ? 'timed set played' : 'timed sets played']);
   return `  <dl class="stats">${cells.map(([v, k]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>\n`;
 }
+
+// Behind the chart, the sky at each hour: afternoon at the foot, night, then sunrise.
+const SKY = [[12, '#35566E'], [16, '#3A4F70'], [18.5, '#6E3F63'], [20, '#46284F'], [22, '#18193A'], [24, '#0B1226'], [28, '#0E1A33'], [30, '#55405C'], [32, '#8A5B50']];
+const sky = fr => `linear-gradient(0deg,${SKY.map(([h, c]) => `${c} ${((h * 60 - fr.lo) / (fr.hi - fr.lo) * 100).toFixed(0)}%`).join(',')})`;
 
 function chartHtml(name, L) {
   if (L.byYear.length < 2) return '';
@@ -297,7 +311,7 @@ function chartHtml(name, L) {
   const a = L.byYear[0], z = L.byYear[L.byYear.length - 1];
   const aria = `${name}'s set start times by year, ${y0} to ${y1}. Median start ${clockOfNight(a.median)} in ${a.year}, ${clockOfNight(z.median)} in ${z.year}.`;
   return `    <figure class="chart" aria-label="${esc(aria)}">
-      <div class="plot">
+      <div class="plot" style="--sky:${sky(fr)}">
 ${hours.map((h, i) => `        <span class="grid" style="top:${top(h)}%"></span>${i % step === 0 ? `<span class="yl" style="top:${top(h)}%">${esc(clockOfNight(h).replace(':00', ''))}</span>` : ''}`).join('\n')}
         <svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts}" fill="none" vector-effect="non-scaling-stroke"/></svg>
         ${dots.join('')}
@@ -399,7 +413,7 @@ ${ld.map(x => `<script type="application/ld+json">\n${JSON.stringify(x, null, 2)
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="lnk" href="/artists/">Artists</a><a class="btn primary" href="${appStoreHref('web-artist')}">Get the app</a></nav></div></header>
-${body.replace('<footer><p>', `<footer>${lastmod ? `<p class="note">Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p>`)}
+${body}
 <script src="/analytics.js" defer></script>
 </body>
 </html>
@@ -414,32 +428,40 @@ function indexPage() {
     if (!groups.has(g)) groups.set(g, []); groups.get(g).push(k);
   }
   const order = [...groups.keys()].sort((x, y) => (x === '#') - (y === '#') || x.localeCompare(y));
+  // The faces billed at the most editions, from the openly licensed photos.
+  const wall = pages.map(k => [k, photoFor(k)]).filter(([, p]) => p?.face && p.source === 'commons')
+    .sort((x, y) => edCount.get(y[0]) - edCount.get(x[0]) || x[0].localeCompare(y[0])).slice(0, 12);
+  const wallHtml = `  <section aria-labelledby="wall-h">
+    <h2 id="wall-h">On the most lineups</h2>
+    <ul class="wall">
+${wall.map(([k, p]) => `      <li><a href="/artists/${esc(k)}/"><img src="/${esc(p.asset)}" alt="" width="240" height="240" loading="lazy" style="object-position:${Math.round((p.face[0] + p.face[2] / 2) * 100)}% ${Math.round((p.face[1] + p.face[3] / 2) * 100)}%"><strong>${esc(nameOf(k))}</strong><span>${edCount.get(k)} editions</span></a></li>`).join('\n')}
+    </ul>
+  </section>
+`;
   const body = `<main>
 <div class="hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Artists</span></nav>
   <h1>Artists</h1>
-  <p class="intro">${pages.length} artists with a 2026 set time or billings at two or more festival editions in Plursky's records.</p>
+  <p class="intro">${pages.length.toLocaleString('en-US')} artists with a 2026 set time or billings at two or more festival editions in Plursky's records.</p>
   <nav class="letters" aria-label="Jump to letter">${order.map(g => `<a href="#l-${g === '#' ? 'num' : g}">${g}</a>`).join('')}</nav>
 </div></div>
 <div class="wrap">
-${order.map(g => `  <section aria-labelledby="l-${g === '#' ? 'num' : g}">
+${wallHtml}${order.map(g => `  <section aria-labelledby="l-${g === '#' ? 'num' : g}">
     <h2 id="l-${g === '#' ? 'num' : g}">${g}</h2>
     <ul class="az">
 ${groups.get(g).sort((x, y) => nameOf(x).localeCompare(nameOf(y), 'en', { sensitivity: 'base' }) || x.localeCompare(y)).map(k => `      <li><a href="/artists/${esc(k)}/">${esc(nameOf(k))}</a></li>`).join('\n')}
     </ul>
   </section>`).join('\n')}
-  <footer><p><a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+  <footer><p><a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a> · <a href="/photo-credits.html#a-${esc(wall[0][0])}">Photo credits</a></p></footer>
 </div>
 </main>`;
   return { title: 'Festival artists · Plursky', desc: `${pages.length} festival artists with their billings, set times where published, and festival history in Plursky's records.`,
     url: `${ORIGIN}/artists/`, ld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Artists', url: `${ORIGIN}/artists/` }], body };
 }
 
-const CSS = `/* Generated by scripts/gen-artist-pages.mjs. The /f/ pages' print: Sora, charcoal paper, signal teal. */
-@font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-@font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+const CSS = `/* Generated by scripts/gen-artist-pages.mjs. Charcoal paper, signal teal; night.css is appended below. */
 :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25);
-        --signal:#88D7C8; --on-signal:#152624; --flare:#FFC545; --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
+        --signal:#88D7C8; --on-signal:#152624; --flare:#FFC545; --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
 * { box-sizing:border-box; }
 html { background:var(--paper); -webkit-text-size-adjust:100%; }
 body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
@@ -557,7 +579,46 @@ const emitPage = (rel, model, k) => {
 const rows = [];
 rows.push([`${ORIGIN}/artists/`, emitPage('index.html', indexPage(), '_index')]);
 for (const k of pages) rows.push([`${ORIGIN}/artists/${k}/`, emitPage(`${k}/index.html`, artistPage(k), k)]);
-files.set('artists.css', CSS);
+// The shared night look goes last so it wins, then what only artist pages have.
+// An artist without a photo gets the empty booth, not a tile with their initials.
+files.set('artists.css', `${CSS}
+${readFileSync(path.join(ROOT, 'night.css'), 'utf8')}
+.hero .tile { display:none; }
+.hero .head { display:block; }
+.hero figure.pic figcaption, .hero dl.stats dt { color:#F5F3ED; }
+.hero dl.stats dt { font:500 14px/1.4 var(--f-ui); letter-spacing:0; text-transform:none; }
+.hero dl.stats dd { font:800 40px/1 var(--f-title); }
+/* An artist's page. The photo opens it and fades into the same night field; with
+   no photo, the name stands over the empty booth. */
+.hero.act { min-height:0; padding:0 0 34px; overflow:hidden; background:linear-gradient(180deg,rgba(11,20,32,.45),rgba(11,20,32,.12) 40%,rgba(21,28,29,.66) 78%,var(--paper)), var(--scene,url(/night-booth.webp)) 82% 70% / cover no-repeat #0B1420; }
+/* Behind a photo, only the empty side of the field: no decks under someone who never played them. */
+.hero.pix { background-position:0 0,0 82%; background-size:auto,auto 92%; }
+.hero.act .wrap { position:static; }
+.hero.act nav.crumbs { position:relative; z-index:2; padding-top:18px; }
+.hero.act .head > div { position:relative; z-index:1; padding-top:46px; }
+.hero.act h1 { font-size:clamp(26px,min(15.5vw,calc(138vw / var(--w))),124px); line-height:.94; max-width:none; margin:0 0 14px; text-wrap:balance; }
+.hero.act dl.stats { display:grid; grid-template-columns:repeat(4,auto); justify-content:space-between; gap:14px 12px; margin:22px 0 24px; }
+.hero.act dl.stats div { justify-content:flex-end; }
+.hero.act dl.stats dd { font-size:clamp(23px,6.6vw,44px); white-space:nowrap; }
+.hero.act dl.stats dt { font-size:12.5px; line-height:1.25; margin-top:3px; }
+.hero.pix figure.pic { position:absolute; inset:0 0 auto; width:100%; margin:0; }
+.hero.pix figure.pic img { width:100%; height:auto; aspect-ratio:1/1.04; object-fit:cover; object-position:var(--fp,50% 20%); border-radius:0; background:none; filter:brightness(.86); -webkit-mask-image:linear-gradient(180deg,#000 50%,transparent 94%); mask-image:linear-gradient(180deg,#000 50%,transparent 94%); }
+.hero.pix figure.pic::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(11,20,32,.78),rgba(11,20,32,.5) 13%,transparent 30%,transparent 44%,rgba(14,22,26,.74) 78%,transparent); }
+.hero.pix .head > div { padding-top:calc(100vw - 118px); }
+@media (max-width:359px) { .hero.act dl.stats { grid-template-columns:auto auto; justify-content:start; gap:14px 36px; } }
+@media (min-width:760px) {
+  .hero.act .head > div { padding-top:150px; max-width:600px; }
+  .hero.pix { min-height:640px; background-size:auto,170% auto; background-position:0 0,0 72%; }
+  .hero.act h1 { font-size:clamp(56px,min(8.4vw,calc(900px / var(--w))),124px); }
+  .hero.act dl.stats { justify-content:start; gap:0 40px; }
+  .hero.pix figure.pic { left:auto; right:0; width:min(50vw,640px); }
+  .hero.pix figure.pic img { aspect-ratio:1; -webkit-mask-image:linear-gradient(90deg,transparent,#000 42%),linear-gradient(180deg,#000 60%,transparent 98%); -webkit-mask-composite:source-in; mask-composite:intersect; }
+  .hero.pix figure.pic::after { content:none; }
+}
+.hero nav.letters { margin-top:22px; }
+@media (min-width:1040px) { .hero nav.letters { flex-wrap:nowrap; gap:4px; } .hero nav.letters a { flex:1; min-width:0; } }
+.hero nav.letters a { background:rgba(11,20,32,.72); border-color:rgba(245,243,237,.4); color:#F5F3ED; text-shadow:none; }
+${readFileSync(path.join(ROOT, 'scripts/templates/artist-look.css'), 'utf8')}`);
 files.set('lastmod.json', JSON.stringify(nextLedger, null, 0).replace(/},"/g, '},\n"') + '\n');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

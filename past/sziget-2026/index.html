@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -272,7 +278,7 @@
     </ul>
     <h4>Budapest Park Stage by Johnnie Walker</h4>
     <ul class="sets">
-      <li><time datetime="2026-08-11T18:20">18:20 – 19:20</time><span><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2012, 2014, 2015, 2016, 2017, 2018</span></span></li>
+      <li><time datetime="2026-08-11T18:20">18:20 – 19:20</time><span><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2012, 2014–2018</span></span></li>
       <li><time datetime="2026-08-11T19:50">19:50 – 20:50</time><span><a href="/artists/mehringer/">Mehringer</a></span></li>
       <li><time datetime="2026-08-11T21:20">21:20 – 22:20</time><span><a href="/artists/mirror-glimpse/">Mirror Glimpse</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-11T23:00">23:00 – 00:30</time><span><a href="/artists/manuel/">Manuel</a></span></li>
@@ -329,7 +335,7 @@
     <ul class="sets">
       <li><time datetime="2026-08-11T17:00">17:00 – 22:30</time><span><a href="/artists/kristof-koszegi/">KRISTOF KOSZEGI</a></span></li>
       <li><time datetime="2026-08-11T22:45">22:45 – 00:15</time><span><a href="/artists/breda-bia/">Bréda Bia</a></span></li>
-      <li><time datetime="2026-08-11T02:00">02:00 – 05:00</time><span><a href="/artists/roberto-rios/">Roberto Rios</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2026-08-11T02:00">02:00 – 05:00</time><span><a href="/artists/roberto-rios/">Roberto Rios</a><span class="also">Also here 2017–2019</span></span></li>
     </ul>
     <h4>Piros Pezsgő</h4>
     <ul class="sets">
@@ -412,12 +418,12 @@
     </ul>
     <h4>Budapest Park Stage by Johnnie Walker</h4>
     <ul class="sets">
-      <li><time datetime="2026-08-12T17:00">17:00 – 17:50</time><span><a href="/artists/peterfy-bori-and-love-band/">Péterfy Bori &amp; Love Band</a><span class="also">Also here 2012, 2015, 2016, 2017, 2018</span></span></li>
-      <li><time datetime="2026-08-12T18:20">18:20 – 19:20</time><span><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2016, 2017, 2018, 2019, 2025</span></span></li>
+      <li><time datetime="2026-08-12T17:00">17:00 – 17:50</time><span><a href="/artists/peterfy-bori-and-love-band/">Péterfy Bori &amp; Love Band</a><span class="also">Also here 2012, 2015–2018</span></span></li>
+      <li><time datetime="2026-08-12T18:20">18:20 – 19:20</time><span><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2016–2019, 2025</span></span></li>
       <li><time datetime="2026-08-12T19:50">19:50 – 20:50</time><span><a href="/artists/bohemian-betyars-x-parno-graszt/">Bohemian Betyars X Parno Graszt</a></span></li>
       <li><time datetime="2026-08-12T21:20">21:20 – 22:20</time><span><a href="/artists/tankcsapda-a-legjobb-mereg/">Tankcsapda - A legjobb méreg</a></span></li>
       <li><time datetime="2026-08-12T23:00">23:00 – 00:30</time><span><a href="/artists/kispal-es-a-borz/">Kispál és a Borz</a><span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2026-08-12T00:45">00:45 – 05:00</time><span><a href="/artists/tesco-disco/">Tesco Disco</a><span class="also">Also here 2016, 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2026-08-12T00:45">00:45 – 05:00</time><span><a href="/artists/tesco-disco/">Tesco Disco</a><span class="also">Also here 2016–2019</span></span></li>
     </ul>
     <h4>Light Stage</h4>
     <ul class="sets">
@@ -512,7 +518,7 @@
     </ul>
     <h4>Yettel Colosseum</h4>
     <ul class="sets">
-      <li><time datetime="2026-08-13T16:00">16:00 – 17:00</time><span><a href="/artists/secret-factory/">Secret Factory</a><span class="also">Also here 2012, 2017, 2018, 2019, 2025</span></span></li>
+      <li><time datetime="2026-08-13T16:00">16:00 – 17:00</time><span><a href="/artists/secret-factory/">Secret Factory</a><span class="also">Also here 2012, 2017–2019, 2025</span></span></li>
       <li><time datetime="2026-08-13T17:00">17:00 – 18:00</time><span><a href="/artists/julya-karma/">Julya Karma</a></span></li>
       <li><time datetime="2026-08-13T18:00">18:00 – 19:30</time><span><a href="/artists/natascha-polke/">Natascha Polké</a></span></li>
       <li><time datetime="2026-08-13T19:30">19:30 – 21:00</time><span><a href="/artists/olympe/">Olympe</a></span></li>
@@ -560,7 +566,7 @@
       <li><time datetime="2026-08-13T19:50">19:50 – 20:50</time><span><a href="/artists/co-lee/">Co Lee</a><span class="also">Also here 2024, 2025</span></span></li>
       <li><time datetime="2026-08-13T21:20">21:20 – 22:20</time><span><a href="/artists/byealex-es-a-slepp/">ByeAlex és a Slepp</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2026-08-13T23:00">23:00 – 00:30</time><span><a href="/artists/majka/">Majka</a></span></li>
-      <li><time datetime="2026-08-13T00:45">00:45 – 04:45</time><span><a href="/artists/necc-party/">NECC PARTY</a><span class="also">Also here 2017, 2018, 2019, 2025</span></span></li>
+      <li><time datetime="2026-08-13T00:45">00:45 – 04:45</time><span><a href="/artists/necc-party/">NECC PARTY</a><span class="also">Also here 2017–2019, 2025</span></span></li>
     </ul>
     <h4>Light Stage</h4>
     <ul class="sets">
@@ -695,7 +701,7 @@
     <ul class="sets">
       <li><time datetime="2026-08-14T17:00">17:00 – 17:50</time><span><a href="/artists/lazarvs/">LAZARVS</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-14T18:20">18:20 – 19:20</time><span><a href="/artists/aws/">AWS</a><span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2026-08-14T19:50">19:50 – 20:50</time><span><a href="/artists/belga/">Bëlga</a><span class="also">Also here 2016, 2017, 2018</span></span></li>
+      <li><time datetime="2026-08-14T19:50">19:50 – 20:50</time><span><a href="/artists/belga/">Bëlga</a><span class="also">Also here 2016–2018</span></span></li>
       <li><time datetime="2026-08-14T21:20">21:20 – 22:20</time><span><a href="/artists/pogany-indulo/">Pogány Induló</a><span class="also">Also here 2024, 2025</span></span></li>
       <li><time datetime="2026-08-14T23:00">23:00 – 00:30</time><span><a href="/artists/beton-hofi/">Beton.Hofi</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-14T00:45">00:45 – 06:00</time><span><a href="/artists/lithium-night/">Lithium Night</a></span></li>
@@ -805,7 +811,7 @@
     </ul>
     <h4>Arzenál x Turbina: Der Klub</h4>
     <ul class="sets">
-      <li><time datetime="2026-08-15T20:00">20:00 – 21:30</time><span><a href="/artists/raasa/">Raasa</a><span class="also">Also here 2017, 2018, 2019, 2025</span></span></li>
+      <li><time datetime="2026-08-15T20:00">20:00 – 21:30</time><span><a href="/artists/raasa/">Raasa</a><span class="also">Also here 2017–2019, 2025</span></span></li>
       <li><time datetime="2026-08-15T21:30">21:30 – 23:00</time><span><a href="/artists/adis-is-ok/">Adis Is OK</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-15T23:00">23:00 – 01:30</time><span><a href="/artists/fka-m4a-jay-jackson/">fka.m4a (Jay Jackson)</a></span></li>
       <li><time datetime="2026-08-15T01:30">01:30 – 04:00</time><span><a href="/artists/shonky/">Shonky</a></span></li>
@@ -826,10 +832,10 @@
     </ul>
     <h4>Budapest Park Stage by Johnnie Walker</h4>
     <ul class="sets">
-      <li><time datetime="2026-08-15T17:00">17:00 – 17:50</time><span><a href="/artists/esti-kornel/">Esti Kornél</a><span class="also">Also here 2010, 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2026-08-15T17:00">17:00 – 17:50</time><span><a href="/artists/esti-kornel/">Esti Kornél</a><span class="also">Also here 2010, 2017–2019</span></span></li>
       <li><time datetime="2026-08-15T18:20">18:20 – 19:20</time><span><a href="/artists/pal-utcai-fiuk/">Pál Utcai Fiúk</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2026-08-15T19:50">19:50 – 20:50</time><span><a href="/artists/blahalouisiana/">Blahalouisiana</a><span class="also">Also here 2018, 2024</span></span></li>
-      <li><time datetime="2026-08-15T21:20">21:20 – 22:20</time><span><a href="/artists/quimby/">Quimby</a><span class="also">Also here 2012, 2015, 2016, 2017, 2019</span></span></li>
+      <li><time datetime="2026-08-15T21:20">21:20 – 22:20</time><span><a href="/artists/quimby/">Quimby</a><span class="also">Also here 2012, 2015–2017, 2019</span></span></li>
       <li><time datetime="2026-08-15T23:00">23:00 – 00:30</time><span><a href="/artists/analog-balaton/">Analog Balaton</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-15T01:00">01:00 – 03:00</time><span><a href="/artists/sziget-zarobuli-a-sziget-alapito-zenekara-sziami-es-a-vendegek-and-agi-es-a-fiuk/">Sziget Záróbuli! A Sziget alapító zenekara: SZIÁMI és a Vendégek &amp; Ági és a fiúk</a></span></li>
       <li><time datetime="2026-08-15T03:00">03:00 – 05:00</time><span><a href="/artists/tupturup-w-rusty/">Tüptürüp w/Rusty</a></span></li>
@@ -945,7 +951,7 @@
       <li><a href="/artists/bbno/">bbno$</a></li>
       <li>beatboxeurope.com presents: Uniteam, MoM, meOne, Matej, Kristof7s</li>
       <li><a href="/artists/belano/">Belano</a></li>
-      <li><a href="/artists/belga/">Bëlga</a><span class="also">Also here 2016, 2017, 2018</span></li>
+      <li><a href="/artists/belga/">Bëlga</a><span class="also">Also here 2016–2018</span></li>
       <li><a href="/artists/benkane/">BenKane</a></li>
       <li><a href="/artists/bernathy-live/">Bernathy Live</a></li>
       <li><a href="/artists/beton-hofi/">Beton.Hofi</a><span class="also">Also here 2025</span></li>
@@ -1029,7 +1035,7 @@
       <li><a href="/artists/emma-nolde/">Emma Nolde</a></li>
       <li>Ential b2b Sephx</li>
       <li><a href="/artists/eosine/">Eosine</a></li>
-      <li><a href="/artists/esti-kornel/">Esti Kornél</a><span class="also">Also here 2010, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/esti-kornel/">Esti Kornél</a><span class="also">Also here 2010, 2017–2019</span></li>
       <li><a href="/artists/evening-elephants/">Evening Elephants</a></li>
       <li><a href="/artists/ez-kane/">EZ Kane</a></li>
       <li><a href="/artists/fab-mayday/">Fab Mayday</a><span class="also">Also here 2025</span></li>
@@ -1078,10 +1084,10 @@
       <li><a href="/artists/immi-v/">IMMI V</a></li>
       <li><a href="/artists/indira-paganotto/">Indira Paganotto</a></li>
       <li><a href="/artists/indirect-movement/">Indirect Movement</a></li>
-      <li><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2012, 2014, 2015, 2016, 2017, 2018</span></li>
+      <li><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2012, 2014–2018</span></li>
       <li><a href="/artists/isu/">Isu</a></li>
       <li><a href="/artists/isukink/">IsuKiNK</a></li>
-      <li><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2016, 2017, 2018, 2019, 2025</span></li>
+      <li><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2016–2019, 2025</span></li>
       <li><a href="/artists/ivo-dimchev-and-band/">Ivo Dimchev &amp; Band</a></li>
       <li><a href="/artists/jahson-the-scientist/">Jahson The Scientist</a></li>
       <li>Jáky Chan b2b Eliézer</li>
@@ -1170,7 +1176,7 @@
       <li><a href="/artists/nct-and-friends-blooom/">NCT and Friends: Blooom</a></li>
       <li><a href="/artists/nct-and-friends-elipsa/">NCT and Friends: Elipsa</a></li>
       <li><a href="/artists/nct-and-friends-nct/">NCT and Friends: NCT</a></li>
-      <li><a href="/artists/necc-party/">NECC PARTY</a><span class="also">Also here 2017, 2018, 2019, 2025</span></li>
+      <li><a href="/artists/necc-party/">NECC PARTY</a><span class="also">Also here 2017–2019, 2025</span></li>
       <li><a href="/artists/next-level-dublic/">Next Level: Dublic</a></li>
       <li><a href="/artists/next-level-grandover/">Next Level: Grandover</a></li>
       <li><a href="/artists/nia-archives/">Nia Archives</a><span class="also">Also here 2024</span></li>
@@ -1193,20 +1199,20 @@
       <li><a href="/artists/patrick-mason/">Patrick Mason</a></li>
       <li><a href="/artists/peggy-gou/">Peggy Gou</a></li>
       <li><a href="/artists/perturbator/">Perturbator</a><span class="also">Also here 2016, 2018</span></li>
-      <li><a href="/artists/peterfy-bori-and-love-band/">Péterfy Bori &amp; Love Band</a><span class="also">Also here 2012, 2015, 2016, 2017, 2018</span></li>
+      <li><a href="/artists/peterfy-bori-and-love-band/">Péterfy Bori &amp; Love Band</a><span class="also">Also here 2012, 2015–2018</span></li>
       <li><a href="/artists/pizza-amore-and-switch-nollie/">Pizza Amore &amp; Switch Nollie</a></li>
       <li><a href="/artists/platon-karataev/">Platon Karataev</a><span class="also">Also here 2019, 2025</span></li>
       <li><a href="/artists/playwork-group-playwork/">PLAYWORK-GROUP: PLAYWORK</a></li>
       <li><a href="/artists/pogany-indulo/">Pogány Induló</a><span class="also">Also here 2024, 2025</span></li>
       <li><a href="/artists/popper-peter/">Popper Péter</a></li>
       <li><a href="/artists/pure-lust/">Pure Lust</a></li>
-      <li><a href="/artists/quimby/">Quimby</a><span class="also">Also here 2012, 2015, 2016, 2017, 2019</span></li>
-      <li><a href="/artists/raasa/">Raasa</a><span class="also">Also here 2017, 2018, 2019, 2025</span></li>
+      <li><a href="/artists/quimby/">Quimby</a><span class="also">Also here 2012, 2015–2017, 2019</span></li>
+      <li><a href="/artists/raasa/">Raasa</a><span class="also">Also here 2017–2019, 2025</span></li>
       <li><a href="/artists/rachel-erdos-karaoke/">Rachel Erdos: KARAOKE</a></li>
       <li><a href="/artists/raise-spirit/">Raise Spirit</a></li>
       <li><a href="/artists/rakonczai-imre/">Rakonczai Imre</a></li>
       <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2019, 2024</span></li>
-      <li><a href="/artists/roberto-rios/">Roberto Rios</a><span class="also">Also here 2017, 2018, 2019</span></li>
+      <li><a href="/artists/roberto-rios/">Roberto Rios</a><span class="also">Also here 2017–2019</span></li>
       <li><a href="/artists/roi-soleil/">Roi Soleil</a></li>
       <li><a href="/artists/rose-gray/">Rose Gray</a></li>
       <li><a href="/artists/rose-may/">Rose May</a><span class="also">Also here 2025</span></li>
@@ -1214,7 +1220,7 @@
       <li><a href="/artists/rusty/">Rusty</a></li>
       <li><a href="/artists/sara-landry/">Sara Landry</a></li>
       <li><a href="/artists/saya-noe/">Saya Noé</a><span class="also">Also here 2025</span></li>
-      <li><a href="/artists/secret-factory/">Secret Factory</a><span class="also">Also here 2012, 2017, 2018, 2019, 2025</span></li>
+      <li><a href="/artists/secret-factory/">Secret Factory</a><span class="also">Also here 2012, 2017–2019, 2025</span></li>
       <li><a href="/artists/sef/">Sef</a></li>
       <li><a href="/artists/shonky/">Shonky</a></li>
       <li><a href="/artists/sierra-delta/">sierra delta</a></li>
@@ -1255,7 +1261,7 @@
       <li><a href="/artists/tankcsapda-a-legjobb-mereg/">Tankcsapda - A legjobb méreg</a></li>
       <li>TDJ</li>
       <li><a href="/artists/teen-mortgage/">TEEN MORTGAGE</a></li>
-      <li><a href="/artists/tesco-disco/">Tesco Disco</a><span class="also">Also here 2016, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/tesco-disco/">Tesco Disco</a><span class="also">Also here 2016–2019</span></li>
       <li><a href="/artists/the-zawose-queens/">The Zawose Queens</a></li>
       <li><a href="/artists/third-2hift/">THIRD 2HIFT</a></li>
       <li><a href="/artists/tici-and-szlimmy-challenge-zone/">Tici &amp; Szlimmy Challenge Zone</a></li>
@@ -1340,7 +1346,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-04.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/szigetfestival2026/" rel="nofollow noopener">SZIGET 2026 Line-Up</a></li>
     </ul>
@@ -1348,7 +1354,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

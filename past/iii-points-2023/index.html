@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -209,7 +215,7 @@
     <h3 id="day-1">Friday, October 20</h3>
     <h4>Mind Melt</h4>
     <ul class="sets">
-      <li><time datetime="2023-10-20T17:00">17:00 – 17:55</time><span><a href="/artists/ackdaddy/">Ackdaddy</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-20T17:00">17:00 – 17:55</time><span><a href="/artists/ackdaddy/">Ackdaddy</a><span class="also">Also here 2019, 2021, 2022, 2024–2026</span></span></li>
       <li><time datetime="2023-10-20T18:00">18:00 – 18:45</time><span>Richie Hell (Live A/V)</span></li>
       <li><time datetime="2023-10-20T19:15">19:15 – 20:15</time><span><a href="/artists/explosions-in-the-sky/">Explosions In The Sky</a></span></li>
       <li><time datetime="2023-10-20T20:45">20:45 – 21:45</time><span><a href="/artists/caribou/">Caribou</a></span></li>
@@ -245,7 +251,7 @@
     <h4>RC Cola</h4>
     <ul class="sets">
       <li><time datetime="2023-10-20T15:00">15:00 – 16:15</time><span>Bryan Softwell B2B Slugg</span></li>
-      <li><time datetime="2023-10-20T16:15">16:15 – 17:30</time><span><a href="/artists/miguelle-and-tons/">Miguelle &amp; Tons</a><span class="also">Also here 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-20T16:15">16:15 – 17:30</time><span><a href="/artists/miguelle-and-tons/">Miguelle &amp; Tons</a><span class="also">Also here 2022, 2024–2026</span></span></li>
       <li><time datetime="2023-10-20T17:30">17:30 – 19:00</time><span>Andres Line B2B Bakke</span></li>
       <li><time datetime="2023-10-20T19:00">19:00 – 20:30</time><span>Ms. Mada B2B Monoky</span></li>
       <li><time datetime="2023-10-20T20:30">20:30 – 22:00</time><span>Natalia Roth B2B Danyelino</span></li>
@@ -296,7 +302,7 @@
     <ul class="sets">
       <li><time datetime="2023-10-20T17:00">17:00 – 18:00</time><span>Pomegranate</span></li>
       <li><time datetime="2023-10-20T18:00">18:00 – 20:00</time><span>Emma B2B Frny</span></li>
-      <li><time datetime="2023-10-20T20:00">20:00 – 21:30</time><span><a href="/artists/phiphi/">phiphi</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-20T20:00">20:00 – 21:30</time><span><a href="/artists/phiphi/">phiphi</a><span class="also">Also here 2024–2026</span></span></li>
       <li><time datetime="2023-10-20T21:30">21:30 – 23:30</time><span>Marie Qrie B2B Mauricio, The Invisible</span></li>
       <li><time datetime="2023-10-20T23:30">23:30 – 02:30</time><span><a href="/artists/jonny-from-space/">Jonny From Space</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025</span></span></li>
       <li><time datetime="2023-10-20T02:30">02:30 – 04:00</time><span><a href="/artists/daizy/">Daizy</a><span class="also">Also here 2021, 2022, 2025, 2026</span></span></li>
@@ -309,7 +315,7 @@
       <li><time datetime="2023-10-20T20:00">20:00 – 21:30</time><span>Krishna Villar B2B Lagrimas de Oro</span></li>
       <li><time datetime="2023-10-20T21:30">21:30 – 23:00</time><span>Ennio Skoto B2B CHAOS!</span></li>
       <li><time datetime="2023-10-20T23:00">23:00 – 00:30</time><span>Jovigibs B2B Troy Kurtz</span></li>
-      <li><time datetime="2023-10-20T00:30">00:30 – 02:00</time><span><a href="/artists/lazaro-casanova/">Lazaro Casanova</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2021, 2024</span></span></li>
+      <li><time datetime="2023-10-20T00:30">00:30 – 02:00</time><span><a href="/artists/lazaro-casanova/">Lazaro Casanova</a><span class="also">Also here 2013–2017, 2021, 2024</span></span></li>
       <li><time datetime="2023-10-20T02:00">02:00 – 04:00</time><span>Mary Jane B2B Dude Skywalker</span></li>
     </ul>
     <h4>Miami Community Radio</h4>
@@ -318,7 +324,7 @@
       <li><time datetime="2023-10-20T16:50">16:50 – 17:20</time><span><a href="/artists/chris-hurst/">Chris Hurst</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2023-10-20T17:40">17:40 – 18:10</time><span>Mystix</span></li>
       <li><time datetime="2023-10-20T18:30">18:30 – 19:00</time><span>Rollin Royce</span></li>
-      <li><time datetime="2023-10-20T19:20">19:20 – 19:50</time><span><a href="/artists/marte/">MARTE</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-20T19:20">19:20 – 19:50</time><span><a href="/artists/marte/">MARTE</a><span class="also">Also here 2024–2026</span></span></li>
       <li><time datetime="2023-10-20T20:10">20:10 – 20:40</time><span>Bryan Andrew Medina</span></li>
       <li><time datetime="2023-10-20T21:00">21:00 – 21:30</time><span><a href="/artists/diego-melgar/">Diego Melgar</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2023-10-20T21:50">21:50 – 22:20</time><span>Guacho</span></li>
@@ -360,13 +366,13 @@
     </ul>
     <h4>Isotropic</h4>
     <ul class="sets">
-      <li><time datetime="2023-10-21T15:00">15:00 – 16:15</time><span><a href="/artists/viva-vidal/">Viva Vidal</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2023-10-21T16:15">16:15 – 17:15</time><span><a href="/artists/v1fro/">v1fro</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-21T15:00">15:00 – 16:15</time><span><a href="/artists/viva-vidal/">Viva Vidal</a><span class="also">Also here 2024–2026</span></span></li>
+      <li><time datetime="2023-10-21T16:15">16:15 – 17:15</time><span><a href="/artists/v1fro/">v1fro</a><span class="also">Also here 2024–2026</span></span></li>
       <li><time datetime="2023-10-21T17:15">17:15 – 18:30</time><span>Berrakka B2B SATURNSARii</span></li>
       <li><time datetime="2023-10-21T18:30">18:30 – 19:30</time><span>Cuco (Sunset Cumbia DJ Set)</span></li>
       <li><time datetime="2023-10-21T19:30">19:30 – 20:30</time><span><a href="/artists/aluna/">Aluna</a></span></li>
       <li><time datetime="2023-10-21T20:30">20:30 – 21:45</time><span><a href="/artists/invt/">INVT</a><span class="also">Also here 2019, 2022, 2025, 2026</span></span></li>
-      <li><time datetime="2023-10-21T21:45">21:45 – 23:00</time><span><a href="/artists/nick-leon/">Nick León</a><span class="also">Also here 2015, 2016, 2017, 2019, 2021, 2022, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-21T21:45">21:45 – 23:00</time><span><a href="/artists/nick-leon/">Nick León</a><span class="also">Also here 2015–2017, 2019, 2021, 2022, 2025, 2026</span></span></li>
       <li><time datetime="2023-10-21T23:00">23:00 – 00:30</time><span><a href="/artists/eliza-rose/">Eliza Rose</a></span></li>
       <li><time datetime="2023-10-21T00:30">00:30 – 02:00</time><span><a href="/artists/tsha/">TSHA</a></span></li>
       <li><time datetime="2023-10-21T02:00">02:00 – 04:00</time><span><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2015</span></span></li>
@@ -387,8 +393,8 @@
     <ul class="sets">
       <li><time datetime="2023-10-21T15:00">15:00 – 17:30</time><span>Near Dark B2B Opal B2B specs</span></li>
       <li><time datetime="2023-10-21T17:30">17:30 – 19:00</time><span><a href="/artists/dj-fitness/">DJ Fitness</a><span class="also">Also here 2024, 2025</span></span></li>
-      <li><time datetime="2023-10-21T19:00">19:00 – 20:30</time><span><a href="/artists/jubilee/">Jubilee</a><span class="also">Also here 2022, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2023-10-21T20:30">20:30 – 22:00</time><span><a href="/artists/jacques-greene/">Jacques Greene</a><span class="also">Also here 2013, 2015, 2016, 2017, 2019, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-21T19:00">19:00 – 20:30</time><span><a href="/artists/jubilee/">Jubilee</a><span class="also">Also here 2022, 2024–2026</span></span></li>
+      <li><time datetime="2023-10-21T20:30">20:30 – 22:00</time><span><a href="/artists/jacques-greene/">Jacques Greene</a><span class="also">Also here 2013, 2015–2017, 2019, 2022, 2024–2026</span></span></li>
       <li><time datetime="2023-10-21T22:00">22:00 – 23:30</time><span><a href="/artists/daphni/">Daphni</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2023-10-21T23:30">23:30 – 01:00</time><span><a href="/artists/joy-orbison/">Joy Orbison</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2023-10-21T01:00">01:00 – 02:30</time><span>Daniel Avery B2B Danny Daze</span></li>
@@ -404,16 +410,16 @@
       <li><time datetime="2023-10-21T21:00">21:00 – 21:30</time><span>Lucy From The Internet</span></li>
       <li><time datetime="2023-10-21T22:00">22:00 – 22:30</time><span><a href="/artists/hunters-of-the-alps/">Hunters of the Alps</a><span class="also">Also here 2014, 2015</span></span></li>
       <li><time datetime="2023-10-21T23:00">23:00 – 23:30</time><span><a href="/artists/jaialai/">Jaialai</a><span class="also">Also here 2017, 2019, 2021, 2022, 2024</span></span></li>
-      <li><time datetime="2023-10-21T00:00">00:00 – 00:30</time><span><a href="/artists/deaf-poets/">Deaf Poets</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017</span></span></li>
+      <li><time datetime="2023-10-21T00:00">00:00 – 00:30</time><span><a href="/artists/deaf-poets/">Deaf Poets</a><span class="also">Also here 2013–2017</span></span></li>
       <li><time datetime="2023-10-21T01:00">01:00 – 01:30</time><span><a href="/artists/mold/">Mold!</a><span class="also">Also here 2022, 2025</span></span></li>
       <li><time datetime="2023-10-21T02:00">02:00 – 02:30</time><span>Glass Body</span></li>
-      <li><time datetime="2023-10-21T03:00">03:00 – 03:30</time><span><a href="/artists/ladyboy/">Ladyboy</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-21T03:00">03:00 – 03:30</time><span><a href="/artists/ladyboy/">Ladyboy</a><span class="also">Also here 2024–2026</span></span></li>
     </ul>
     <h4>Door IV</h4>
     <ul class="sets">
       <li><time datetime="2023-10-21T15:00">15:00 – 16:15</time><span>Topher The Alien</span></li>
       <li><time datetime="2023-10-21T16:15">16:15 – 17:45</time><span>ALEJO B2B Robyn Sin Love</span></li>
-      <li><time datetime="2023-10-21T17:45">17:45 – 19:00</time><span><a href="/artists/shinobi/">Shinobi</a><span class="also">Also here 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-21T17:45">17:45 – 19:00</time><span><a href="/artists/shinobi/">Shinobi</a><span class="also">Also here 2022, 2024–2026</span></span></li>
       <li><time datetime="2023-10-21T19:00">19:00 – 20:30</time><span>Romulo Del Castillo B2B Jinks</span></li>
       <li><time datetime="2023-10-21T20:30">20:30 – 22:00</time><span>Sad MC's</span></li>
       <li><time datetime="2023-10-21T22:00">22:00 – 23:30</time><span>Radar B2B Shyda</span></li>
@@ -424,8 +430,8 @@
     <h4>Objects Don't Dance</h4>
     <ul class="sets">
       <li><time datetime="2023-10-21T17:00">17:00 – 19:00</time><span>duun B2B Sleepy C</span></li>
-      <li><time datetime="2023-10-21T19:00">19:00 – 21:00</time><span><a href="/artists/dj-ray/">DJ Ray</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2023-10-21T21:00">21:00 – 23:00</time><span><a href="/artists/terence-tabeau/">Terence Tabeau</a><span class="also">Also here 2016, 2017, 2019, 2021, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-10-21T19:00">19:00 – 21:00</time><span><a href="/artists/dj-ray/">DJ Ray</a><span class="also">Also here 2019, 2021, 2022, 2024–2026</span></span></li>
+      <li><time datetime="2023-10-21T21:00">21:00 – 23:00</time><span><a href="/artists/terence-tabeau/">Terence Tabeau</a><span class="also">Also here 2016, 2017, 2019, 2021, 2022, 2024–2026</span></span></li>
       <li><time datetime="2023-10-21T23:00">23:00 – 01:00</time><span>TVSS (True Vine + Sister System)</span></li>
       <li><time datetime="2023-10-21T01:00">01:00 – 03:00</time><span>Bort B2B Souls Departed</span></li>
     </ul>
@@ -469,7 +475,7 @@
     <ul class="acts">
       <li>¿Téo?</li>
       <li><a href="/artists/74-97/">74.97</a><span class="also">Also here 2025</span></li>
-      <li><a href="/artists/ackdaddy/">Ackdaddy</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/ackdaddy/">Ackdaddy</a><span class="also">Also here 2019, 2021, 2022, 2024–2026</span></li>
       <li>Adam Ten B2B Mita Gami</li>
       <li>ALEJO B2B Robyn Sin Love</li>
       <li>Alice Glass</li>
@@ -502,7 +508,7 @@
       <li>Dany F</li>
       <li><a href="/artists/daphni/">Daphni</a><span class="also">Also here 2026</span></li>
       <li>DB Cooper</li>
-      <li><a href="/artists/deaf-poets/">Deaf Poets</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017</span></li>
+      <li><a href="/artists/deaf-poets/">Deaf Poets</a><span class="also">Also here 2013–2017</span></li>
       <li>Deroboter B2B Fabiola</li>
       <li><a href="/artists/despacio/">Despacio</a><span class="also">Also here 2025</span></li>
       <li>Deux Visages</li>
@@ -510,7 +516,7 @@
       <li><a href="/artists/diego-melgar/">Diego Melgar</a><span class="also">Also here 2024</span></li>
       <li>Differ B2B Nicole Gallamini</li>
       <li><a href="/artists/dj-fitness/">DJ Fitness</a><span class="also">Also here 2024, 2025</span></li>
-      <li><a href="/artists/dj-ray/">DJ Ray</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dj-ray/">DJ Ray</a><span class="also">Also here 2019, 2021, 2022, 2024–2026</span></li>
       <li><a href="/artists/dj-tamsom/">DJ Tamsom</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/dom-dolla/">Dom Dolla</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/donzii/">Donzii</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025</span></li>
@@ -541,7 +547,7 @@
       <li>Illangelo B2B Angelfire</li>
       <li><a href="/artists/invt/">INVT</a><span class="also">Also here 2019, 2022, 2025, 2026</span></li>
       <li>Ivy Lab B2B Lake Hills</li>
-      <li><a href="/artists/jacques-greene/">Jacques Greene</a><span class="also">Also here 2013, 2015, 2016, 2017, 2019, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/jacques-greene/">Jacques Greene</a><span class="also">Also here 2013, 2015–2017, 2019, 2022, 2024–2026</span></li>
       <li><a href="/artists/jaialai/">Jaialai</a><span class="also">Also here 2017, 2019, 2021, 2022, 2024</span></li>
       <li>JBZ B2B Eli Carter</li>
       <li><a href="/artists/jeff-mills/">Jeff Mills</a></li>
@@ -550,17 +556,17 @@
       <li><a href="/artists/jonny-from-space/">Jonny From Space</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025</span></li>
       <li>Jovigibs B2B Troy Kurtz</li>
       <li><a href="/artists/joy-orbison/">Joy Orbison</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/jubilee/">Jubilee</a><span class="also">Also here 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/jubilee/">Jubilee</a><span class="also">Also here 2022, 2024–2026</span></li>
       <li>Justice A. Gonzalez</li>
       <li><a href="/artists/jyoty/">Jyoty</a></li>
       <li>KCM B2B Adam At The Door</li>
       <li>Keinemusik (&amp;ME, Rampa, Adam Port)</li>
       <li>Krishna Villar B2B Lagrimas de Oro</li>
-      <li><a href="/artists/ladyboy/">Ladyboy</a><span class="also">Also here 2024, 2025, 2026</span></li>
+      <li><a href="/artists/ladyboy/">Ladyboy</a><span class="also">Also here 2024–2026</span></li>
       <li><a href="/artists/lane-8/">Lane 8</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/las-nubes/">Las Nubes</a><span class="also">Also here 2021, 2022, 2025</span></li>
       <li>Laura (of Miami) B2B Phaxas</li>
-      <li><a href="/artists/lazaro-casanova/">Lazaro Casanova</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2021, 2024</span></li>
+      <li><a href="/artists/lazaro-casanova/">Lazaro Casanova</a><span class="also">Also here 2013–2017, 2021, 2024</span></li>
       <li><a href="/artists/le-poodle/">Le Poodle</a><span class="also">Also here 2021, 2022, 2024</span></li>
       <li>LEGRANDVOYAGE</li>
       <li>Lengua</li>
@@ -573,10 +579,10 @@
       <li>Mad Kelly</li>
       <li>Manolo Arango B2B Obando</li>
       <li>Marie Qrie B2B Mauricio, The Invisible</li>
-      <li><a href="/artists/marte/">MARTE</a><span class="also">Also here 2024, 2025, 2026</span></li>
+      <li><a href="/artists/marte/">MARTE</a><span class="also">Also here 2024–2026</span></li>
       <li>Mary Jane B2B Dude Skywalker</li>
       <li><a href="/artists/mau-p/">Mau P</a><span class="also">Also here 2025</span></li>
-      <li><a href="/artists/miguelle-and-tons/">Miguelle &amp; Tons</a><span class="also">Also here 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/miguelle-and-tons/">Miguelle &amp; Tons</a><span class="also">Also here 2022, 2024–2026</span></li>
       <li><a href="/artists/miles-amillion/">Miles Amillion</a><span class="also">Also here 2025</span></li>
       <li>Miluhska (Hybrid)</li>
       <li><a href="/artists/mj-nebreda/">MJ Nebreda</a><span class="also">Also here 2022, 2025</span></li>
@@ -595,13 +601,13 @@
       <li>nezerat</li>
       <li><a href="/artists/nia-archives/">Nia Archives</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/nicholas-g-padilla/">Nicholas G. Padilla</a><span class="also">Also here 2019, 2021, 2022, 2024, 2026</span></li>
-      <li><a href="/artists/nick-leon/">Nick León</a><span class="also">Also here 2015, 2016, 2017, 2019, 2021, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/nick-leon/">Nick León</a><span class="also">Also here 2015–2017, 2019, 2021, 2022, 2025, 2026</span></li>
       <li>Nii Tei B2B Generous B</li>
       <li>Otherworld</li>
       <li><a href="/artists/palomino-blond/">Palomino Blond</a><span class="also">Also here 2021, 2022, 2024</span></li>
       <li><a href="/artists/paperwater/">Paperwater</a><span class="also">Also here 2017, 2019</span></li>
       <li><a href="/artists/perel/">Perel</a><span class="also">Also here 2021</span></li>
-      <li><a href="/artists/phiphi/">phiphi</a><span class="also">Also here 2024, 2025, 2026</span></li>
+      <li><a href="/artists/phiphi/">phiphi</a><span class="also">Also here 2024–2026</span></li>
       <li>Plastic City Robot A</li>
       <li>Pomegranate</li>
       <li><a href="/artists/psychic-mirrors/">Psychic Mirrors</a><span class="also">Also here 2015</span></li>
@@ -622,7 +628,7 @@
       <li><a href="/artists/sbtrkt/">SBTRKT</a></li>
       <li>SDRV B2B Rude Boy</li>
       <li><a href="/artists/seafoam-walls/">Seafoam Walls</a><span class="also">Also here 2017, 2019, 2022</span></li>
-      <li><a href="/artists/shinobi/">Shinobi</a><span class="also">Also here 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/shinobi/">Shinobi</a><span class="also">Also here 2022, 2024–2026</span></li>
       <li><a href="/artists/skrillex/">Skrillex</a></li>
       <li>Soft Cricket</li>
       <li><a href="/artists/sohn-jamal/">Sohn Jamal</a><span class="also">Also here 2021, 2022</span></li>
@@ -631,7 +637,7 @@
       <li><a href="/artists/suz/">SUZ</a><span class="also">Also here 2022, 2025, 2026</span></li>
       <li>Talkless</li>
       <li>Telluxe</li>
-      <li><a href="/artists/terence-tabeau/">Terence Tabeau</a><span class="also">Also here 2016, 2017, 2019, 2021, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/terence-tabeau/">Terence Tabeau</a><span class="also">Also here 2016, 2017, 2019, 2021, 2022, 2024–2026</span></li>
       <li>TERRAS</li>
       <li><a href="/artists/the-dare/">The Dare</a></li>
       <li><a href="/artists/the-farm-boys/">The Farm Boys</a><span class="also">Also here 2024, 2025</span></li>
@@ -647,8 +653,8 @@
       <li><a href="/artists/two-shell/">Two Shell</a></li>
       <li>Ultrathem B2B Winter Wrong</li>
       <li><a href="/artists/unknown-mortal-orchestra/">Unknown Mortal Orchestra</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/v1fro/">v1fro</a><span class="also">Also here 2024, 2025, 2026</span></li>
-      <li><a href="/artists/viva-vidal/">Viva Vidal</a><span class="also">Also here 2024, 2025, 2026</span></li>
+      <li><a href="/artists/v1fro/">v1fro</a><span class="also">Also here 2024–2026</span></li>
+      <li><a href="/artists/viva-vidal/">Viva Vidal</a><span class="also">Also here 2024–2026</span></li>
       <li><a href="/artists/vtss/">VTSS</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/winded/">Winded</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/x-club/">X CLUB.</a></li>
@@ -691,7 +697,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from festivaldust.com. Source read 2026-12-09.</p>
+    <p class="note">The day, stage and time of each set are from festivaldust.com.</p>
     <ul class="src">
       <li><a href="https://www.festivaldust.com/festivals/iii-points-2023-miamifl/set-times" rel="nofollow noopener">III POINTS 2023 Set Times | Festival Dust</a></li>
     </ul>
@@ -699,7 +705,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

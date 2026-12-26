@@ -191,8 +191,10 @@ try {
 
   // The sheet stays mounted between artists: a slow answer for a linked act
   // must not fill the unlinked act opened after it.
-  await ctx.route("https://api.mixcloud.com/**", async r => { await new Promise(ok => setTimeout(ok, 1200)); await r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ data: [{ key: "/x/late/", name: "LATE MIX", user: { name: "x" }, play_count: 5, audio_length: 60, created_time: "2026-01-01T00:00:00Z", pictures: {} }] }) }).catch(() => {}); });
+  await ctx.route("https://api.mixcloud.com/**", async r => { await new Promise(ok => setTimeout(ok, 1200)); await r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ data: [{ key: "/x/late/", name: "LATE MIX", user: { name: lateAct }, play_count: 5, audio_length: 60, created_time: "2026-01-01T00:00:00Z", pictures: {} }] }) }).catch(() => {}); });
+  let lateAct = ""; // the mix is by the act it was looked up for
   const late = async (first, then) => {
+    lateAct = first.name;
     await page.evaluate(id => window._pushNav({ artist: id }), first.id);
     await page.waitForTimeout(250);
     if (then) await page.evaluate(id => window._pushNav({ artist: id }), then.id);
@@ -202,6 +204,16 @@ try {
     return seen;
   };
   const fresh = free.filter(a => a !== free[0] && !/whethan/i.test(a.name));
+  // A mix is an act's own only when its title or its uploader carries the whole
+  // name: "Dj Kofland" is not Kofla, and accents and "&" do not hide a match.
+  const own = await page.evaluate(() => [
+    [{ name: "Summer set", user: { name: "Dj Kofland" } }, "Kofla", false], [{ name: "Kofla at EDC", user: { name: "x" } }, "Kofla", true],
+    [{ name: "x", user: { name: "TIËSTO" } }, "Tiesto", true], [{ name: "Above and Beyond, Group Therapy", user: null }, "Above & Beyond", true],
+    [{ name: "Chris at Lake Como", user: { name: "x" } }, "Chris Lake", false],
+    [{ name: "Radio 12", user: { name: "ChrisLake" } }, "Chris Lake", true], [{ name: "Radio 12", user: { name: "BBR", username: "chrislake" } }, "Chris Lake", true],
+    [{ name: "ASAP Rocky live", user: { name: "x" } }, "A$AP Rocky", true], [{ name: "MO at Roskilde", user: { name: "x" } }, "MØ", true], [{ name: "x", user: { name: "ChrisLakeFans" } }, "Chris Lake", false], [{ name: "anything", user: { name: "x" } }, "", false],
+  ].filter(([it, act, want]) => _mixNames(it, act) !== want).map(([it, act]) => `${act}: ${it.name} / ${it.user?.name}`));
+  check(own.length === 0, `a mix belongs to the act it names (${own.join("; ")})`);
   check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");
   check(!(await late(fresh[1], held[1])), "an unlinked act never shows the previous act's late answer");
 
@@ -219,6 +231,7 @@ try {
   await go(fresh[2]); await play.click(); await page.waitForTimeout(1000);
   check(await sounding() === 1, "control: the preview plays on a linked act");
   await go(held[1]); await page.waitForTimeout(700);
+  await page.waitForFunction(() => !window.__sounds.some(s => s.on) && !document.querySelector('[aria-label="Pause preview"]'), null, { timeout: 8000 }).catch(() => {});
   check(await sounding() === 0 && await page.getByRole("button", { name: "Pause preview" }).count() === 0, "moving to an unlinked act stops the preview and its Pause button");
   await go(fresh[3]); await play.click(); await go(held[1]); await page.waitForTimeout(100); await go(fresh[3]); await page.waitForTimeout(1100);
   check(await sounding() === 0, "an abandoned request does not start playing on the next visit");

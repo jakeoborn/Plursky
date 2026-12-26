@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -366,8 +372,8 @@
     </ul>
     <h4>Johnsonville Summerville</h4>
     <ul class="sets">
-      <li><time datetime="2025-06-21T13:45">13:45</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021, 2022, 2023, 2026</span></span></li>
-      <li><time datetime="2025-06-21T15:30">15:30</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021, 2022, 2023, 2026</span></span></li>
+      <li><time datetime="2025-06-21T13:45">13:45</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021–2023, 2026</span></span></li>
+      <li><time datetime="2025-06-21T15:30">15:30</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021–2023, 2026</span></span></li>
       <li><time datetime="2025-06-21T17:30">17:30</time><span>Something to Do<span class="also">Also here 2010, 2011, 2021</span></span></li>
       <li><time datetime="2025-06-21T19:30">19:30</time><span>Something to Do<span class="also">Also here 2010, 2011, 2021</span></span></li>
     </ul>
@@ -542,7 +548,7 @@
     <ul class="sets">
       <li><time datetime="2025-06-27T14:00">14:00</time><span><a href="/artists/adam-warner/">Adam Warner</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-27T16:00">16:00</time><span><a href="/artists/hotel-california-a-salute-to-the-eagles/">Hotel California/A Salute to The Eagles</a><span class="also">Also here 2023</span></span></li>
-      <li><time datetime="2025-06-27T19:30">19:30</time><span><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-27T19:30">19:30</time><span><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010–2013, 2015–2018, 2021, 2022</span></span></li>
       <li><time datetime="2025-06-27T21:30">21:30</time><span>Jo Dee Messina</span></li>
     </ul>
     <h4>Miller Lite Oasis Stage</h4>
@@ -682,7 +688,7 @@
     <h4>Generac Power Stage</h4>
     <ul class="sets">
       <li><time datetime="2025-07-03T15:30">15:30</time><span><a href="/artists/love-monkeys/">Love Monkeys</a><span class="also">Also here 2013, 2023</span></span></li>
-      <li><time datetime="2025-07-03T17:00">17:00</time><span><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-07-03T17:00">17:00</time><span><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-07-03T19:45">19:45</time><span><a href="/artists/twinsick/">TWINSICK</a></span></li>
       <li><time datetime="2025-07-03T21:30">21:30</time><span><a href="/artists/loud-luxury/">Loud Luxury</a></span></li>
     </ul>
@@ -722,7 +728,7 @@
     <ul class="sets">
       <li><time datetime="2025-07-03T14:00">14:00</time><span><a href="/artists/doozey/">Doozey</a><span class="also">Also here 2021, 2022, 2024</span></span></li>
       <li><time datetime="2025-07-03T16:00">16:00</time><span>BUG MOMENT</span></li>
-      <li><time datetime="2025-07-03T17:45">17:45</time><span><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-07-03T17:45">17:45</time><span><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2025-07-03T19:30">19:30</time><span>Badflower</span></li>
       <li><time datetime="2025-07-03T21:30">21:30</time><span>311<span class="also">Also here 2010, 2011, 2013, 2016, 2021</span></span></li>
     </ul>
@@ -759,7 +765,7 @@
     </ul>
     <h4>Uline Warehouse Stage</h4>
     <ul class="sets">
-      <li><time datetime="2025-07-04T12:00">12:00</time><span><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-07-04T12:00">12:00</time><span><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2025-07-04T13:30">13:30</time><span><a href="/artists/rico/">Rico!</a></span></li>
       <li><time datetime="2025-07-04T15:00">15:00</time><span>Headley Garage- A Led Zeppelin Tribute</span></li>
       <li><time datetime="2025-07-04T16:30">16:30</time><span>Hannah Mrozak</span></li>
@@ -928,7 +934,7 @@
       <li>Billy Currington<span class="also">Also here 2015, 2018</span></li>
       <li><a href="/artists/bishop-briggs/">Bishop Briggs</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/bloodywood/">Bloodywood</a></li>
-      <li><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2021–2024, 2026</span></li>
       <li><a href="/artists/bombargo/">Bombargo</a></li>
       <li><a href="/artists/bossman-dlow/">BossMan Dlow</a></li>
       <li>Bound for Branson</li>
@@ -1094,7 +1100,7 @@
       <li>Molly Tuttle</li>
       <li>Mood Medication</li>
       <li>Motion City Soundtrack<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021–2023, 2026</span></li>
       <li>Muscadine Bloodline</li>
       <li><a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a></li>
       <li><a href="/artists/nate-smith/">Nate Smith</a><span class="also">Also here 2023, 2026</span></li>
@@ -1116,7 +1122,7 @@
       <li><a href="/artists/people-r-ugly/">People R Ugly</a></li>
       <li>Petti Hendrix</li>
       <li>Phantom Planet</li>
-      <li><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2021, 2022</span></li>
+      <li><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010–2013, 2015–2018, 2021, 2022</span></li>
       <li>Phoneboy</li>
       <li>Pink Halo</li>
       <li>Plain White T’s<span class="also">Also here 2018</span></li>
@@ -1177,7 +1183,7 @@
       <li><a href="/artists/the-hungry-williams/">The Hungry Williams</a><span class="also">Also here 2022, 2026</span></li>
       <li>The Ike Reilly Assassination<span class="also">Also here 2011</span></li>
       <li>The Isley Brothers<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/the-killers/">The Killers</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/the-lumineers/">The Lumineers</a></li>
       <li>The Maine</li>
@@ -1200,7 +1206,7 @@
       <li>Timmy Skelly</li>
       <li><a href="/artists/tiny-habits/">Tiny Habits</a></li>
       <li>Todd Cameron</li>
-      <li><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/torres/">Torres</a><span class="also">Also here 2021</span></li>
       <li>Tripping Daisy</li>
       <li><a href="/artists/troy-tyler/">Troy Tyler</a><span class="also">Also here 2026</span></li>
@@ -1271,7 +1277,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from milwaukeemag.com. “Bill from” is the start of a bill several acts shared; the source gives no time for each act. June 21: published schedules disagree on when the amphitheater show started, so it has no time here. July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here. Source read 2026-12-08.</p>
+    <p class="note">The day, stage and time of each set are from milwaukeemag.com. “Bill from” is the start of a bill several acts shared; the source gives no time for each act. June 21: published schedules disagree on when the amphitheater show started, so it has no time here. July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here.</p>
     <ul class="src">
       <li><a href="https://www.milwaukeemag.com/2025-summerfest-lineup/" rel="nofollow noopener">Here’s the 2025 Summerfest Lineup</a></li>
       <li><a href="https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/" rel="nofollow noopener">Report on milwaukeerecord.com</a></li>
@@ -1280,7 +1286,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

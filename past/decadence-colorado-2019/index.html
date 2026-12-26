@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -213,7 +219,7 @@
       <li><time datetime="2019-12-30T19:30">19:30 – 20:30</time><span><a href="/artists/clozee/">Clozee</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2019-12-30T20:30">20:30 – 21:30</time><span><a href="/artists/whethan/">Whethan</a></span></li>
       <li><time datetime="2019-12-30T21:30">21:30 – 22:35</time><span><a href="/artists/jai-wolf/">Jai Wolf</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2019-12-30T22:55">22:55 – 00:25</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018</span></span></li>
+      <li><time datetime="2019-12-30T22:55">22:55 – 00:25</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2013–2018</span></span></li>
       <li><time datetime="2019-12-30T00:45">00:45 – 02:00</time><span><a href="/artists/gigantic-nghtmre/">Gigantic NGHTMRE</a></span></li>
       <li><time datetime="2019-12-30T02:00">02:00 – 03:00</time><span><a href="/artists/ganja-white-night/">Ganja White Night</a><span class="also">Also here 2022, 2024</span></span></li>
     </ul>
@@ -238,11 +244,11 @@
       <li><time datetime="2019-12-31T22:10">22:10 – 23:10</time><span><a href="/artists/slander/">Slander</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2019-12-31T23:35">23:35 – 00:50</time><span><a href="/artists/louis-the-child/">Louis The Child</a><span class="also">Also here 2017, 2021, 2025</span></span></li>
       <li><time datetime="2019-12-31T01:00">01:00 – 02:00</time><span><a href="/artists/san-holo/">San Holo</a><span class="also">Also here 2022</span></span></li>
-      <li><time datetime="2019-12-31T02:00">02:00 – 03:00</time><span><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2016, 2018, 2021, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2019-12-31T02:00">02:00 – 03:00</time><span><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2016, 2018, 2021, 2023–2025</span></span></li>
     </ul>
     <h4>Evolutionary Arena</h4>
     <ul class="sets">
-      <li><time datetime="2019-12-31T18:30">18:30 – 19:30</time><span><a href="/artists/ecotek/">Ecotek</a><span class="also">Also here 2012, 2013, 2014, 2017, 2021, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2019-12-31T18:30">18:30 – 19:30</time><span><a href="/artists/ecotek/">Ecotek</a><span class="also">Also here 2012–2014, 2017, 2021–2025</span></span></li>
       <li><time datetime="2019-12-31T19:30">19:30 – 20:30</time><span><a href="/artists/fisher/">Fisher</a><span class="also">Also here 2023, 2025</span></span></li>
       <li><time datetime="2019-12-31T20:30">20:30 – 21:30</time><span><a href="/artists/arty/">Arty</a></span></li>
       <li><time datetime="2019-12-31T21:30">21:30 – 22:30</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2021, 2023, 2025</span></span></li>
@@ -257,7 +263,7 @@
     <p class="note">31 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
       <li><a href="/artists/arty/">Arty</a></li>
-      <li><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018</span></li>
+      <li><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2013–2018</span></li>
       <li><a href="/artists/boys-noize/">Boys Noize</a></li>
       <li><a href="/artists/cash-cash/">Cash Cash</a></li>
       <li><a href="/artists/clozee/">Clozee</a><span class="also">Also here 2022</span></li>
@@ -265,7 +271,7 @@
       <li>Covex</li>
       <li><a href="/artists/diesel/">Diesel</a></li>
       <li><a href="/artists/don-diablo/">Don Diablo</a></li>
-      <li><a href="/artists/ecotek/">Ecotek</a><span class="also">Also here 2012, 2013, 2014, 2017, 2021, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/ecotek/">Ecotek</a><span class="also">Also here 2012–2014, 2017, 2021–2025</span></li>
       <li>EKG</li>
       <li><a href="/artists/feed-me/">Feed Me</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/fisher/">Fisher</a><span class="also">Also here 2023, 2025</span></li>
@@ -286,7 +292,7 @@
       <li><a href="/artists/tiesto/">Tiesto</a><span class="also">Also here 2013, 2016, 2022, 2024</span></li>
       <li><a href="/artists/trajikk/">Trajikk</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/whethan/">Whethan</a></li>
-      <li><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2016, 2018, 2021, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2016, 2018, 2021, 2023–2025</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">
@@ -327,7 +333,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-11.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/decadank19/" rel="nofollow noopener">Decadence CO NYE 2019 Line-Up</a></li>
     </ul>
@@ -335,7 +341,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-25">2026-12-25</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

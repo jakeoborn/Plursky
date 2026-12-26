@@ -20,7 +20,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -28,7 +28,7 @@ import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTE
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 import { pastPageIds } from './lib/past-pages.mjs';
 import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
-import { loadGallery, galleryFor, licenseLabel } from './lib/festival-gallery.mjs';
+import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -249,7 +249,7 @@ function scheduleGrid(entry, dates, blocks) {
   }).filter(Boolean).join('\n');
   const src = cfg.scheduleSource;
   const srcNote = src && src.official === true
-    ? `Official set times${src.observedAt ? `, confirmed ${esc(src.observedAt)}` : ''}.`
+    ? 'Official set times.'
     // Bounded to OUR provenance and OUR behaviour. "the moment it drops" said the
     // official grid had not dropped — a publisher-state claim we cannot source.
     : 'Set times gathered from community sources. Plursky shows the official schedule once it has one.';
@@ -292,7 +292,7 @@ function stageProgrammingSection(entry) {
     <h2 id="stage-programming-h">Friday &amp; Saturday stage schedules</h2>
     <p class="note">Set times from III Points' official "Updated set times for the weekend" grids, published October 16 on the festival's Instagram. Both days, 13 stages and 231 intervals. The Saturday RC95 close reflects that update: Charlotte de Witte 1:30 – 2:45 AM, then 999999999 2:45 – 4:00 AM.</p>
     <p class="note">Times are local to Miami (EDT). Midnight belongs to the preceding festival night: Friday 12:00 AM is early Saturday; Saturday 12:00 AM is early Sunday. The venue map is still pending.</p>
-    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid · checked ${esc(data.source.observedAt)}</p>
+    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid</p>
 ${[1,2].map(day => `    <h3>${day === 1 ? 'Friday, October 16' : 'Saturday, October 17'}</h3>
 ` + data.stages.map(stage => {
     const block = stage.days.find(d => d.day === day);
@@ -340,8 +340,8 @@ ${placed.map(s => `        <li>${esc(s.name)}</li>`).join('\n')}
   if (src && src.url) {
     const label = src.mapYear === cfg.year ? `Official ${cfg.name} map` : `Official ${cfg.brand || cfg.name} festival map page`;
     const yearNote = src.mapYear == null
-      ? ` Plursky could not confirm which year's map it shows (checked ${esc(src.observedAt)}).`
-      : src.mapYear !== cfg.year ? ` When checked on ${esc(src.observedAt)} it showed the ${src.mapYear} map.` : '';
+      ? ` Plursky could not confirm which year's map it shows.`
+      : src.mapYear !== cfg.year ? ` It shows the ${src.mapYear} map.` : '';
     link = `
     <p><a href="${esc(src.url)}" rel="noopener">${esc(label)}</a>, on the festival's own site.${yearNote}</p>`;
   }
@@ -587,7 +587,7 @@ function planSection(entry, amenities) {
   return `
   <section aria-labelledby="plan-h">
     <h2 id="plan-h">Plan your day at ${esc(cfg.name)}</h2>
-${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>, checked ${esc(eh.observedAt)}.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
+${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
 }
 
 // ── Eat nearby (Dim Hour) ─────────────────────────────────────────────
@@ -780,9 +780,8 @@ function photosSection(entry) {
   <section class="photos" aria-labelledby="photos-h">
     <h2 id="photos-h">Photos from ${esc(name)}</h2>
     <ul class="strip">
-${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"><figcaption><a href="${esc(p.sourcePage)}" rel="noopener">${esc(p.author)}</a> · <a href="${esc(p.licenseUrl)}" rel="license noopener">${esc(licenseLabel(p.license))}</a>${p.changes ? ` · ${esc(p.changes)}` : ''}</figcaption></figure></li>`).join('\n')}
+${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"></figure></li>`).join('\n')}
     </ul>
-    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>`;
 }
 function lookBackSection(entry, editions) {
@@ -792,7 +791,7 @@ function lookBackSection(entry, editions) {
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: ${e.year}</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}${listedNote(e)}</p>
-    <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel} ${ymdLabel(e.archived)}.</span>` : ''}</p>
+    <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel}.</span>` : ''}</p>
     <p><a href="${editionHref(e)}">Open ${esc(e.name)} in Plursky</a></p>
     <p class="note">This is the ${e.year} edition. Nothing here is ${esc(entry.config.name)}'s lineup or schedule.</p>
   </section>`;
@@ -850,8 +849,8 @@ const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); retu
 // out, with the day and the page it was read on. Nothing when there is none.
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
-  ? ` <span class="sub">Sold out when <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`
-  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`;
+  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener">Sold out</a></span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">ticket page</a></span>`;
 // A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
@@ -880,7 +879,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
     <dl class="facts">
 ${cells.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
     </dl>${facts && (facts.age || facts.camping) ? `
-    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site, checked ${factDay(facts.checked)}. Each links the page that says so.</p>` : ''}
+    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site. Each links the page that says so.</p>` : ''}
   </section>`;
 }
 
@@ -984,7 +983,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
     items.push({
       q: `Have the ${cfg.name} set times been announced?`,
       a: src && src.official === true
-        ? `Yes. ${schedLead} on this page, day by day and stage by stage${src.observedAt ? `, from the official times confirmed ${src.observedAt}` : ''}.`
+        ? `Yes. ${schedLead} on this page, day by day and stage by stage, from the official times.`
         // Stops at where OUR times came from. "until the official grid is
         // published" asserted the publisher had not published one — the same
         // defect class as reporting our data absence as their silence.
@@ -1037,7 +1036,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
       q: `Is there a map for ${cfg.name}?`,
       a: src.mapYear === cfg.year
         ? `Yes. This page links the official ${cfg.name} map on the festival's own site.`
-        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which showed the ${src.mapYear} map when Plursky checked it on ${src.observedAt}`}.`,
+        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which shows the ${src.mapYear} map`}.`,
     });
   }
 
@@ -1252,21 +1251,20 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
 
   const src = cfg.scheduleSource;
   const site = cfg.officialEvent && cfg.officialEvent.website;
-  const checked = checkedOn(cfg);
   const officialTimes = officialScheduleLink(cfg.id);
   const sources = [
     // The site's read date is shown like every other row's, so the stamp's
     // date (the newest read) is always one a reader can find in this list.
-    site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a>${/^\d{4}-\d{2}-\d{2}$/.test(String(cfg.officialEvent.observedAt || '')) ? ` (read ${esc(cfg.officialEvent.observedAt)})` : ''}</li>`,
+    site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a></li>`,
     ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener">${esc(ticketsUrl)}</a> (official)</li>`,
     // The lineup's own source. Lineup-only festivals had NO source line at all
     // (III Points listed 218 acts citing nothing); a festival whose set times
     // came from the same page is already cited by the Set times row.
-    cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'}${cfg.lineupSource.observedAt ? `, read ${esc(cfg.lineupSource.observedAt)}` : ''})</li>`,
-    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'}${src.observedAt ? `, checked ${esc(src.observedAt)}` : ''})</li>`,
-    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official, checked ${esc(officialTimes.observedAt)})</li>`,
-    cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official, checked ${esc(cfg.mapSource.observedAt)})</li>`,
-    editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official, checked ${esc(cfg.hours.observedAt)})</li>`,
+    cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'})</li>`,
+    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'})</li>`,
+    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official)</li>`,
+    cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official)</li>`,
+    editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official)</li>`,
   ].filter(Boolean);
 
   // The festival's own accent tints the header rule and the hero glow. Only a
@@ -1310,16 +1308,16 @@ ${appBannerMeta(festivalCt(id))}
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">
-<link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  /* The app's Today print, as on /welcome/: Sora, charcoal paper, signal teal,
+  /* The app's Today print, as on /welcome/: Chivo and Geologica, charcoal paper, signal teal,
      flare labels, the festival's own accent on the rule and the hero glow.
      The older role names (--ember, --panel, --muted, --acc …) are kept as
      aliases so the shared blocks (day-after, stage programming) need no edit. */
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
@@ -1327,7 +1325,7 @@ ${appBannerMeta(festivalCt(id))}
           --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; }
   html { background:var(--paper); -webkit-text-size-adjust:100%; scroll-padding-top:128px; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
@@ -1337,7 +1335,7 @@ ${appBannerMeta(festivalCt(id))}
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font-weight:600; font-size:14px; letter-spacing:.14em; text-decoration:none; }
+  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
   .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
@@ -1345,8 +1343,8 @@ ${appBannerMeta(festivalCt(id))}
   .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
-  .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
-  .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
+  .btn.primary { background:#F5F3ED; border-color:#F5F3ED; color:#151C1D; }
+  .btn.primary:hover { background:#fff; border-color:#fff; }
   /* hero */
   .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
   /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
@@ -1379,7 +1377,7 @@ ${appBannerMeta(festivalCt(id))}
 ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
-  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row { font-family:Chivo,sans-serif; margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
   .bill-row a { color:var(--ink); text-decoration:none; }
   .bill-row a:hover { color:var(--fest); }
   .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
@@ -1398,7 +1396,8 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
-  .poster-copy { padding:20px 18px 22px; }
+  .poster-copy { padding:20px 18px 22px; min-width:0; }
+  .poster-copy h1 { font-size:clamp(34px,10.4vw,56px); overflow-wrap:anywhere; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
   .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
@@ -1418,11 +1417,12 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
     .poster-art .hills { bottom:96px; height:90px; }
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
-    .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; min-width:0; }
+    .poster-copy h1 { font-size:clamp(38px,4.6vw,56px); overflow-wrap:anywhere; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
-  h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
+  h1 { font-family:Chivo,sans-serif; font-size:clamp(38px,7.4vw,68px); font-weight:800; line-height:1; letter-spacing:-.035em; margin:0 0 14px; text-wrap:balance; }
   .meta { color:var(--text-2); margin:0 0 14px; font-size:15px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; }
   .chip { display:inline-flex; align-items:center; padding:3px 10px; border-radius:999px; border:1px solid var(--line-2);
           color:var(--ink); font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; line-height:1.5; }
@@ -1442,11 +1442,10 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   nav.jumps a:hover { color:var(--ink); border-color:var(--line-2); }
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
-  h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
+  h2 { font-family:Chivo,sans-serif; font-size:clamp(28px,5.4vw,44px); font-weight:800; letter-spacing:-.03em; line-height:1.05; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
   main > .wrap { counter-reset:sec; }
-  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
-               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
-  h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
+  h2::before { content:none; }
+  h3 { font-family:Chivo,sans-serif; font-size:21px; font-weight:800; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
@@ -1514,11 +1513,13 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
   @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
   /* What we know: a grid of facts, each a label over its value. */
-  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
-  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
-  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
-  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
-  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  dl.facts { margin:18px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+  @media (min-width:760px) { dl.facts { grid-template-columns:repeat(3,1fr); gap:0 40px; } }
+  dl.facts > div { border-top:1px solid var(--line); padding:14px 0 18px; }
+  dl.facts dt { font-size:14px; color:var(--text-2); margin:0 0 3px; }
+  dl.facts dd { margin:0; font:800 19px/1.25 var(--f-title,Chivo),sans-serif; letter-spacing:-.01em; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd a { color:var(--ink); text-decoration-color:var(--signal); text-decoration-thickness:1px; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font:400 13px/1.45 var(--f-ui,Geologica),sans-serif; letter-spacing:0; }
   /* The regulars: a numbered bill, each with a dot per year on record. */
   ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
   ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
@@ -1535,7 +1536,7 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
   .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
   .stats span { color:var(--text-2); font-size:13px; }
-  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars { position:relative; list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
   ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
   ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
   ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
@@ -1581,10 +1582,11 @@ ${stageProgrammingFor(entry.config.id) ? STAGE_PROGRAMMING_CSS : ''}  section.so
      date, one button and the notice; nothing from Instagram or X is requested.
      The blockquote stays empty and hidden until the tap fills it. */
   section.watch blockquote.tap-embed { display:none; }
-  section.watch .embed-tap { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; max-width:540px; box-sizing:border-box; }
-  section.watch .embed-what { color:var(--ink); font-size:15px; font-weight:600; margin:0 0 10px; }
-  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; cursor:pointer; }
-  section.watch .embed-tap-note { color:var(--text-2); font-size:13px; margin:8px 0 0; }
+  section.watch .embed-tap { display:grid; gap:10px 16px; align-items:center; justify-items:start; border-top:1px solid var(--line-2,var(--line)); padding:16px 0 0; max-width:540px; box-sizing:border-box; }
+  section.watch .embed-what { color:var(--ink); font-size:16px; line-height:1.35; font-weight:600; margin:0; text-wrap:balance; }
+  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; white-space:nowrap; cursor:pointer; }
+  @media (min-width:560px) { section.watch .embed-tap { grid-template-columns:minmax(0,1fr) auto; } }
+  section.watch .embed-tap-note { grid-column:1/-1; color:var(--text-2); font-size:13px; margin:0; }
   section.watch figure.tapped .embed-tap { display:none; }
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }${dayAfterHtml ? DAY_AFTER_CSS : ''}
@@ -1618,7 +1620,7 @@ ${stayScript(isPast)}</head>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
-${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}${checked ? `  <p class="checked">Sources last checked on <time datetime="${checked}">${checked}</time>.</p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
+${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
    </div>
   </div>
  </div>
@@ -1652,10 +1654,10 @@ ${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class
 
   <section class="sources" aria-labelledby="sources-h">
     <h2 id="sources-h">Sources</h2>
-${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}${lastmod ? `    <p class="note">Last updated <time class="updated" datetime="${lastmod}">${lastmod}</time>.</p>\n` : ''}  </section>
+${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}  </section>
 
   <footer>
-    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
+    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>${galleryFor(GALLERY, id).length ? ` · <a href="/photo-credits.html#g-${seriesOf(id)}">Photo credits</a>` : ''}
   </footer>
 </div>
 </main>

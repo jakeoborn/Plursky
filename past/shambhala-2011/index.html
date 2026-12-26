@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -213,34 +219,34 @@
       <li><time datetime="2011-08-04T13:00">13:00</time><span><a href="/artists/s-2/">S-2</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-04T14:00">14:00</time><span><a href="/artists/rhapsody/">Rhapsody</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-04T15:00">15:00</time><span><a href="/artists/cedar/">Cedar</a><span class="also">Also here 2012, 2013</span></span></li>
-      <li><time datetime="2011-08-04T16:00">16:00</time><span><a href="/artists/just-b/">Just B</a><span class="also">Also here 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2011-08-04T16:00">16:00</time><span><a href="/artists/just-b/">Just B</a><span class="also">Also here 2022–2024</span></span></li>
       <li><time datetime="2011-08-04T17:00">17:00</time><span>Shawn Brawley</span></li>
-      <li><time datetime="2011-08-04T18:00">18:00</time><span><a href="/artists/breakfluid/">Breakfluid</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2025, 2026</span></span></li>
-      <li><time datetime="2011-08-04T19:00">19:00</time><span><a href="/artists/lion-s/">Lion-S</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-04T18:00">18:00</time><span><a href="/artists/breakfluid/">Breakfluid</a><span class="also">Also here 2012–2016, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-04T19:00">19:00</time><span><a href="/artists/lion-s/">Lion-S</a><span class="also">Also here 2010, 2012–2016, 2022–2026</span></span></li>
       <li><time datetime="2011-08-04T20:00">20:00</time><span><a href="/artists/adept/">Adept</a><span class="also">Also here 2012, 2013, 2016</span></span></li>
-      <li><time datetime="2011-08-04T21:00">21:00</time><span><a href="/artists/shasta/">Shasta</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016</span></span></li>
-      <li><time datetime="2011-08-04T22:00">22:00</time><span><a href="/artists/leif/">Leif</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016</span></span></li>
+      <li><time datetime="2011-08-04T21:00">21:00</time><span><a href="/artists/shasta/">Shasta</a><span class="also">Also here 2010, 2012–2016</span></span></li>
+      <li><time datetime="2011-08-04T22:00">22:00</time><span><a href="/artists/leif/">Leif</a><span class="also">Also here 2012–2016</span></span></li>
       <li><time datetime="2011-08-04T23:00">23:00</time><span><a href="/artists/bogl/">Bogl</a><span class="also">Also here 2014, 2018, 2025</span></span></li>
       <li><time datetime="2011-08-04T00:00">00:00</time><span><a href="/artists/mimosa/">Mimosa</a></span></li>
-      <li><time datetime="2011-08-04T01:30">01:30</time><span><a href="/artists/dubconscious/">Dubconscious</a><span class="also">Also here 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-04T01:30">01:30</time><span><a href="/artists/dubconscious/">Dubconscious</a><span class="also">Also here 2014–2016, 2022–2026</span></span></li>
       <li><time datetime="2011-08-04T03:00">03:00</time><span>the Organic Mechanic</span></li>
       <li><time datetime="2011-08-04T04:00">04:00</time><span>Mr.Smith</span></li>
       <li><time datetime="2011-08-04T05:00">05:00</time><span><a href="/artists/rippel/">Rippel</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-04T06:00">06:00</time><span>Jitterbug</span></li>
-      <li><time datetime="2011-08-04T07:00">07:00</time><span><a href="/artists/marty-carter/">Marty Carter</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-04T07:00">07:00</time><span><a href="/artists/marty-carter/">Marty Carter</a><span class="also">Also here 2012–2015, 2022–2026</span></span></li>
     </ul>
     <h4>Rock Pit</h4>
     <ul class="sets">
       <li><time datetime="2011-08-04T12:00">12:00</time><span><a href="/artists/sweet-soul-burlesque/">Sweet Soul Burlesque</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-04T13:00">13:00</time><span><a href="/artists/timothy-wisdom/">Timothy Wisdom</a><span class="also">Also here 2012, 2013, 2015</span></span></li>
-      <li><time datetime="2011-08-04T14:00">14:00</time><span><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-08-04T15:00">15:00</time><span><a href="/artists/skratch-bastid/">Skratch Bastid</a><span class="also">Also here 2012, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2011-08-04T14:00">14:00</time><span><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2014–2016, 2018, 2019, 2022–2026</span></span></li>
+      <li><time datetime="2011-08-04T15:00">15:00</time><span><a href="/artists/skratch-bastid/">Skratch Bastid</a><span class="also">Also here 2012, 2014–2019, 2022, 2023</span></span></li>
       <li><time datetime="2011-08-04T16:30">16:30</time><span>Dexter &amp; Mr Smith</span></li>
       <li><time datetime="2011-08-04T18:30">18:30</time><span>Kutapira</span></li>
       <li><time datetime="2011-08-04T20:00">20:00</time><span>Kytami &amp; Phonograff</span></li>
       <li><time datetime="2011-08-04T21:30">21:30</time><span><a href="/artists/science-of-defiance/">Science of Defiance</a><span class="also">Also here 2012, 2013</span></span></li>
       <li><time datetime="2011-08-04T22:30">22:30</time><span><a href="/artists/bryx/">Bryx</a><span class="also">Also here 2012, 2014, 2015</span></span></li>
-      <li><time datetime="2011-08-04T23:30">23:30</time><span><a href="/artists/wax-romeo/">Wax Romeo</a><span class="also">Also here 2012, 2013, 2014, 2015</span></span></li>
+      <li><time datetime="2011-08-04T23:30">23:30</time><span><a href="/artists/wax-romeo/">Wax Romeo</a><span class="also">Also here 2012–2015</span></span></li>
       <li><time datetime="2011-08-04T01:00">01:00</time><span>Long Walk Short Dock</span></li>
       <li><time datetime="2011-08-04T02:00">02:00</time><span>Udachi</span></li>
       <li><time datetime="2011-08-04T03:30">03:30</time><span><a href="/artists/ali-b/">Ali B</a><span class="also">Also here 2013</span></span></li>
@@ -250,16 +256,16 @@
     <h4>Living Room</h4>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:00">12:00</time><span><a href="/artists/sham-paine/">Sham Paine</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2011-08-05T13:00">13:00</time><span><a href="/artists/foxy-moron/">Foxy Moron</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2011-08-05T14:00">14:00</time><span><a href="/artists/the-gaff/">the Gaff</a><span class="also">Also here 2012, 2013, 2014, 2015, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-08-05T15:30">15:30</time><span><a href="/artists/vinyl-ritchie/">Vinyl Ritchie</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023</span></span></li>
+      <li><time datetime="2011-08-05T13:00">13:00</time><span><a href="/artists/foxy-moron/">Foxy Moron</a><span class="also">Also here 2012–2016, 2022–2025</span></span></li>
+      <li><time datetime="2011-08-05T14:00">14:00</time><span><a href="/artists/the-gaff/">the Gaff</a><span class="also">Also here 2012–2015, 2018, 2022–2026</span></span></li>
+      <li><time datetime="2011-08-05T15:30">15:30</time><span><a href="/artists/vinyl-ritchie/">Vinyl Ritchie</a><span class="also">Also here 2012–2015, 2022, 2023</span></span></li>
       <li><time datetime="2011-08-05T17:00">17:00</time><span><a href="/artists/fort-knox-five/">Fort Knox Five</a><span class="also">Also here 2015, 2018, 2019, 2024</span></span></li>
       <li><time datetime="2011-08-05T18:30">18:30</time><span><a href="/artists/trotter/">Trotter</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2011-08-05T19:30">19:30</time><span><a href="/artists/dj-dig/">DJ Dig$</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/cyphanex/">CyphaNex</a><span class="also">Also here 2012, 2013</span></span></li>
-      <li><time datetime="2011-08-05T21:30">21:30</time><span><a href="/artists/yan-zombie/">Yan Zombie</a><span class="also">Also here 2012, 2013, 2014, 2016</span></span></li>
+      <li><time datetime="2011-08-05T21:30">21:30</time><span><a href="/artists/yan-zombie/">Yan Zombie</a><span class="also">Also here 2012–2014, 2016</span></span></li>
       <li><time datetime="2011-08-05T22:30">22:30</time><span>Jamie Sho</span></li>
-      <li><time datetime="2011-08-05T00:00">00:00</time><span><a href="/artists/ill-gates/">Ill Gates</a><span class="also">Also here 2012, 2013, 2014, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-05T00:00">00:00</time><span><a href="/artists/ill-gates/">Ill Gates</a><span class="also">Also here 2012–2014, 2016, 2018, 2019, 2022–2026</span></span></li>
       <li><time datetime="2011-08-05T01:30">01:30</time><span><a href="/artists/ill-esha/">Ill-Esha</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2011-08-05T03:00">03:00</time><span>DJ Laura</span></li>
       <li><time datetime="2011-08-05T04:30">04:30</time><span><a href="/artists/shawna/">Shawna</a><span class="also">Also here 2013</span></span></li>
@@ -282,37 +288,37 @@
     </ul>
     <h4>Pagoda</h4>
     <ul class="sets">
-      <li><time datetime="2011-08-05T16:00">16:00</time><span><a href="/artists/marty-carter/">Marty Carter</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-05T16:00">16:00</time><span><a href="/artists/marty-carter/">Marty Carter</a><span class="also">Also here 2012–2015, 2022–2026</span></span></li>
       <li><time datetime="2011-08-05T18:00">18:00</time><span><a href="/artists/dj-futa/">DJ Futa</a><span class="also">Also here 2012, 2013</span></span></li>
       <li><time datetime="2011-08-05T19:00">19:00</time><span>Trevor and Jon D</span></li>
       <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/cal-bass/">Cal Bass</a><span class="also">Also here 2012, 2014, 2015</span></span></li>
       <li><time datetime="2011-08-05T22:00">22:00</time><span><a href="/artists/siriusmo/">Siriusmo</a></span></li>
-      <li><time datetime="2011-08-05T23:00">23:00</time><span><a href="/artists/neighbour/">Neighbour</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-05T23:00">23:00</time><span><a href="/artists/neighbour/">Neighbour</a><span class="also">Also here 2012–2016, 2018, 2022–2026</span></span></li>
       <li><time datetime="2011-08-05T01:00">01:00</time><span>DJ Soup / Discofari</span></li>
-      <li><time datetime="2011-08-05T02:30">02:30</time><span><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-05T02:30">02:30</time><span><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2013–2016, 2018, 2019, 2022–2026</span></span></li>
       <li><time datetime="2011-08-05T04:00">04:00</time><span><a href="/artists/spilt-milk/">Spilt Milk</a><span class="also">Also here 2013</span></span></li>
     </ul>
     <h4>Fractal Forest</h4>
     <ul class="sets">
       <li><time datetime="2011-08-05T16:00">16:00</time><span>Paulie Wood</span></li>
-      <li><time datetime="2011-08-05T17:00">17:00</time><span><a href="/artists/disco-dave/">Disco Dave</a><span class="also">Also here 2012, 2013, 2014</span></span></li>
-      <li><time datetime="2011-08-05T18:00">18:00</time><span><a href="/artists/justin-hale/">Justin Hale</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-05T17:00">17:00</time><span><a href="/artists/disco-dave/">Disco Dave</a><span class="also">Also here 2012–2014</span></span></li>
+      <li><time datetime="2011-08-05T18:00">18:00</time><span><a href="/artists/justin-hale/">Justin Hale</a><span class="also">Also here 2012–2015, 2022–2026</span></span></li>
       <li><time datetime="2011-08-05T19:00">19:00</time><span><a href="/artists/dj-lefy/">Dj Lefy</a><span class="also">Also here 2023, 2024</span></span></li>
-      <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/bitchin/">Bitchin</a><span class="also">Also here 2012, 2013, 2014</span></span></li>
-      <li><time datetime="2011-08-05T22:00">22:00</time><span><a href="/artists/mat-the-alien/">Mat the Alien</a><span class="also">Also here 2012, 2013, 2014, 2016, 2018, 2019, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/bitchin/">Bitchin</a><span class="also">Also here 2012–2014</span></span></li>
+      <li><time datetime="2011-08-05T22:00">22:00</time><span><a href="/artists/mat-the-alien/">Mat the Alien</a><span class="also">Also here 2012–2014, 2016, 2018, 2019, 2023–2025</span></span></li>
       <li><time datetime="2011-08-05T23:30">23:30</time><span><a href="/artists/nick-thayer/">Nick Thayer</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-08-05T01:30">01:30</time><span><a href="/artists/bird-peterson/">Bird Peterson</a></span></li>
       <li><time datetime="2011-08-05T03:00">03:00</time><span>Small Town Dj's</span></li>
       <li><time datetime="2011-08-05T04:30">04:30</time><span><a href="/artists/girl-unit/">Girl Unit</a></span></li>
-      <li><time datetime="2011-08-05T06:00">06:00</time><span><a href="/artists/freddy-j/">Freddy J</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-08-05T08:00">08:00</time><span><a href="/artists/joseph-martin/">Joseph Martin</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-05T06:00">06:00</time><span><a href="/artists/freddy-j/">Freddy J</a><span class="also">Also here 2012–2016, 2022–2026</span></span></li>
+      <li><time datetime="2011-08-05T08:00">08:00</time><span><a href="/artists/joseph-martin/">Joseph Martin</a><span class="also">Also here 2012–2016, 2022–2026</span></span></li>
     </ul>
     <h4>Labyrinth</h4>
     <ul class="sets">
       <li><time datetime="2011-08-05T14:30">14:30</time><span>Oka</span></li>
       <li><time datetime="2011-08-05T16:30">16:30</time><span><a href="/artists/kaminanda/">Kaminanda</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2011-08-05T18:30">18:30</time><span>Irina Mikhailova</span></li>
-      <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/jorma/">Jorma</a><span class="also">Also here 2012, 2013, 2014, 2016</span></span></li>
+      <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/jorma/">Jorma</a><span class="also">Also here 2012–2014, 2016</span></span></li>
       <li><time datetime="2011-08-05T22:30">22:30</time><span><a href="/artists/lo-progression/">Lo Progression</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-05T00:30">00:30</time><span>Arturo</span></li>
       <li><time datetime="2011-08-05T02:30">02:30</time><span><a href="/artists/dj-domino/">DJ Domino</a><span class="also">Also here 2012</span></span></li>
@@ -325,10 +331,10 @@
       <li><time datetime="2011-08-05T19:00">19:00</time><span><a href="/artists/wakcutt/">Wakcutt</a><span class="also">Also here 2012, 2015</span></span></li>
       <li><time datetime="2011-08-05T20:30">20:30</time><span><a href="/artists/fat-pat/">Fat Pat</a><span class="also">Also here 2012, 2013</span></span></li>
       <li><time datetime="2011-08-05T21:30">21:30</time><span><a href="/artists/knight-riderz/">Knight Riderz</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2011-08-05T22:45">22:45</time><span><a href="/artists/erica-dee/">Erica Dee</a><span class="also">Also here 2012, 2013, 2014</span></span></li>
+      <li><time datetime="2011-08-05T22:45">22:45</time><span><a href="/artists/erica-dee/">Erica Dee</a><span class="also">Also here 2012–2014</span></span></li>
       <li><time datetime="2011-08-05T23:00">23:00</time><span>Nu-Mark</span></li>
       <li><time datetime="2011-08-05T00:30">00:30</time><span><a href="/artists/mimosa/">Mimosa</a></span></li>
-      <li><time datetime="2011-08-05T02:00">02:00</time><span><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012, 2013, 2014, 2015, 2017</span></span></li>
+      <li><time datetime="2011-08-05T02:00">02:00</time><span><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012–2015, 2017</span></span></li>
       <li><time datetime="2011-08-05T03:30">03:30</time><span><a href="/artists/smash-gordon/">Smash Gordon</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-05T05:00">05:00</time><span><a href="/artists/chris-b/">Chris B</a><span class="also">Also here 2012</span></span></li>
     </ul>
@@ -340,12 +346,12 @@
       <li><time datetime="2011-08-06T15:30">15:30</time><span>Adam Shaikh</span></li>
       <li><time datetime="2011-08-06T17:00">17:00</time><span><a href="/artists/hombre/">Hombre</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-08-06T18:00">18:00</time><span><a href="/artists/mandai/">Mandai</a><span class="also">Also here 2013, 2016, 2022</span></span></li>
-      <li><time datetime="2011-08-06T20:00">20:00</time><span><a href="/artists/westerley/">Westerley</a><span class="also">Also here 2012, 2013, 2014, 2015</span></span></li>
+      <li><time datetime="2011-08-06T20:00">20:00</time><span><a href="/artists/westerley/">Westerley</a><span class="also">Also here 2012–2015</span></span></li>
       <li><time datetime="2011-08-06T21:00">21:00</time><span><a href="/artists/taal-mala/">Taal Mala</a><span class="also">Also here 2014, 2016</span></span></li>
-      <li><time datetime="2011-08-06T22:30">22:30</time><span><a href="/artists/max-ulis/">Max Ulis</a><span class="also">Also here 2012, 2013, 2014, 2015</span></span></li>
+      <li><time datetime="2011-08-06T22:30">22:30</time><span><a href="/artists/max-ulis/">Max Ulis</a><span class="also">Also here 2012–2015</span></span></li>
       <li><time datetime="2011-08-06T00:00">00:00</time><span><a href="/artists/self-evident/">Self Evident</a><span class="also">Also here 2012, 2014, 2015</span></span></li>
       <li><time datetime="2011-08-06T01:30">01:30</time><span><a href="/artists/daega-sound/">Daega Sound</a><span class="also">Also here 2014, 2015, 2018</span></span></li>
-      <li><time datetime="2011-08-06T03:00">03:00</time><span><a href="/artists/lorne-b/">Lorne B</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2023</span></span></li>
+      <li><time datetime="2011-08-06T03:00">03:00</time><span><a href="/artists/lorne-b/">Lorne B</a><span class="also">Also here 2012–2016, 2023</span></span></li>
       <li><time datetime="2011-08-06T04:30">04:30</time><span><a href="/artists/david-starfire/">David Starfire</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2011-08-06T06:00">06:00</time><span><a href="/artists/nick-degree/">Nick Degree</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2011-08-06T07:00">07:00</time><span><a href="/artists/sijay/">Sijay</a><span class="also">Also here 2012, 2022</span></span></li>
@@ -372,24 +378,24 @@
       <li><time datetime="2011-08-06T19:00">19:00</time><span>Audit</span></li>
       <li><time datetime="2011-08-06T20:30">20:30</time><span><a href="/artists/funk-the-system/">Funk the System</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-08-06T22:00">22:00</time><span><a href="/artists/all-good-funk-alliance/">All Good Funk Alliance</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2011-08-06T23:30">23:30</time><span><a href="/artists/fort-knox-5-vs-thunderball/">Fort Knox 5 VS Thunderball</a><span class="also">Also here 2012, 2013, 2014</span></span></li>
+      <li><time datetime="2011-08-06T23:30">23:30</time><span><a href="/artists/fort-knox-5-vs-thunderball/">Fort Knox 5 VS Thunderball</a><span class="also">Also here 2012–2014</span></span></li>
       <li><time datetime="2011-08-06T01:00">01:00</time><span><a href="/artists/ursula-1000/">Ursula 1000</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2011-08-06T02:30">02:30</time><span><a href="/artists/deekline/">Deekline</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2011-08-06T04:00">04:00</time><span><a href="/artists/cut-la-whut/">Cut La Whut</a><span class="also">Also here 2013, 2014, 2016, 2023</span></span></li>
     </ul>
     <h4>Fractal Forest</h4>
     <ul class="sets">
-      <li><time datetime="2011-08-06T16:00">16:00</time><span><a href="/artists/dan-solo/">Dan Solo</a><span class="also">Also here 2012, 2013, 2014, 2015</span></span></li>
-      <li><time datetime="2011-08-06T17:30">17:30</time><span><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-06T16:00">16:00</time><span><a href="/artists/dan-solo/">Dan Solo</a><span class="also">Also here 2012–2015</span></span></li>
+      <li><time datetime="2011-08-06T17:30">17:30</time><span><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2014–2016, 2018, 2019, 2022–2026</span></span></li>
       <li><time datetime="2011-08-06T19:00">19:00</time><span>Goodgroove</span></li>
-      <li><time datetime="2011-08-06T20:30">20:30</time><span><a href="/artists/vinyl-ritchie/">Vinyl Ritchie</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023</span></span></li>
-      <li><time datetime="2011-08-06T22:00">22:00</time><span><a href="/artists/slynk/">Slynk</a><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-08-06T23:30">23:30</time><span><a href="/artists/a-skillz/">A.Skillz</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-06T20:30">20:30</time><span><a href="/artists/vinyl-ritchie/">Vinyl Ritchie</a><span class="also">Also here 2012–2015, 2022, 2023</span></span></li>
+      <li><time datetime="2011-08-06T22:00">22:00</time><span><a href="/artists/slynk/">Slynk</a><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022–2026</span></span></li>
+      <li><time datetime="2011-08-06T23:30">23:30</time><span><a href="/artists/a-skillz/">A.Skillz</a><span class="also">Also here 2012–2016, 2018, 2019, 2022–2026</span></span></li>
       <li><time datetime="2011-08-06T01:30">01:30</time><span>Basement Freaks</span></li>
       <li><time datetime="2011-08-06T03:00">03:00</time><span>Pimpsoul</span></li>
       <li><time datetime="2011-08-06T04:30">04:30</time><span>Kingdom</span></li>
       <li><time datetime="2011-08-06T06:00">06:00</time><span>J.Girl &amp; Manousos</span></li>
-      <li><time datetime="2011-08-06T08:00">08:00</time><span><a href="/artists/neighbour/">Neighbour</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-06T08:00">08:00</time><span><a href="/artists/neighbour/">Neighbour</a><span class="also">Also here 2012–2016, 2018, 2022–2026</span></span></li>
     </ul>
     <h4>Labyrinth</h4>
     <ul class="sets">
@@ -409,11 +415,11 @@
     <ul class="sets">
       <li><time datetime="2011-08-06T18:00">18:00</time><span><a href="/artists/zion-i/">Zion I</a></span></li>
       <li><time datetime="2011-08-06T19:00">19:00</time><span>Hush &amp; Zajko</span></li>
-      <li><time datetime="2011-08-06T20:00">20:00</time><span><a href="/artists/spiral-architects/">Spiral Architects</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022</span></span></li>
+      <li><time datetime="2011-08-06T20:00">20:00</time><span><a href="/artists/spiral-architects/">Spiral Architects</a><span class="also">Also here 2012–2015, 2022</span></span></li>
       <li><time datetime="2011-08-06T21:00">21:00</time><span><a href="/artists/mark-instinct/">Mark Instinct</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-08-06T22:00">22:00</time><span><a href="/artists/downlink/">Downlink</a><span class="also">Also here 2013, 2015, 2019, 2022</span></span></li>
       <li><time datetime="2011-08-06T23:00">23:00</time><span>Samples</span></li>
-      <li><time datetime="2011-08-06T00:00">00:00</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2019, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-06T00:00">00:00</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2010, 2012–2016, 2019, 2023–2026</span></span></li>
       <li><time datetime="2011-08-06T01:30">01:30</time><span><a href="/artists/ed-rush-and-optical/">Ed Rush &amp; Optical</a></span></li>
       <li><time datetime="2011-08-06T03:00">03:00</time><span><a href="/artists/fresh/">Fresh</a></span></li>
       <li><time datetime="2011-08-06T04:30">04:30</time><span>DJ Cubed &amp; Rasta</span></li>
@@ -433,13 +439,13 @@
       <li><time datetime="2011-08-07T00:30">00:30</time><span>R/D</span></li>
       <li><time datetime="2011-08-07T02:00">02:00</time><span><a href="/artists/lowriderz/">Lowriderz</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-07T03:30">03:30</time><span><a href="/artists/craig-mullin/">Craig Mullin</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2011-08-07T05:00">05:00</time><span><a href="/artists/naasko/">Naasko</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016</span></span></li>
+      <li><time datetime="2011-08-07T05:00">05:00</time><span><a href="/artists/naasko/">Naasko</a><span class="also">Also here 2012–2016</span></span></li>
       <li><time datetime="2011-08-07T06:30">06:30</time><span><a href="/artists/the-pride/">The Pride</a><span class="also">Also here 2012, 2016</span></span></li>
     </ul>
     <h4>Rock Pit</h4>
     <ul class="sets">
       <li><time datetime="2011-08-07T13:00">13:00</time><span>Hyaenas</span></li>
-      <li><time datetime="2011-08-07T15:00">15:00</time><span><a href="/artists/erica-dee/">Erica Dee</a><span class="also">Also here 2012, 2013, 2014</span></span></li>
+      <li><time datetime="2011-08-07T15:00">15:00</time><span><a href="/artists/erica-dee/">Erica Dee</a><span class="also">Also here 2012–2014</span></span></li>
       <li><time datetime="2011-08-07T17:00">17:00</time><span>Kutapira</span></li>
       <li><time datetime="2011-08-07T18:30">18:30</time><span>Run With The Heard</span></li>
       <li><time datetime="2011-08-07T20:00">20:00</time><span>Kyprios</span></li>
@@ -451,10 +457,10 @@
     <h4>Pagoda</h4>
     <ul class="sets">
       <li><time datetime="2011-08-07T15:00">15:00</time><span>Savage Blade</span></li>
-      <li><time datetime="2011-08-07T17:00">17:00</time><span><a href="/artists/application/">Application</a><span class="also">Also here 2012, 2013, 2014, 2016</span></span></li>
+      <li><time datetime="2011-08-07T17:00">17:00</time><span><a href="/artists/application/">Application</a><span class="also">Also here 2012–2014, 2016</span></span></li>
       <li><time datetime="2011-08-07T18:00">18:00</time><span><a href="/artists/deeps/">Deeps</a><span class="also">Also here 2012, 2014</span></span></li>
       <li><time datetime="2011-08-07T19:30">19:30</time><span><a href="/artists/glitchy-and-scratchy/">Glitchy &amp; Scratchy</a><span class="also">Also here 2010, 2012</span></span></li>
-      <li><time datetime="2011-08-07T21:00">21:00</time><span><a href="/artists/mat-the-alien/">Mat the Alien</a><span class="also">Also here 2012, 2013, 2014, 2016, 2018, 2019, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2011-08-07T21:00">21:00</time><span><a href="/artists/mat-the-alien/">Mat the Alien</a><span class="also">Also here 2012–2014, 2016, 2018, 2019, 2023–2025</span></span></li>
       <li><time datetime="2011-08-07T22:55">22:55</time><span>RobGoblin</span></li>
       <li><time datetime="2011-08-07T23:00">23:00</time><span><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2019, 2023</span></span></li>
       <li><time datetime="2011-08-07T01:00">01:00</time><span><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2015</span></span></li>
@@ -465,12 +471,12 @@
     <ul class="sets">
       <li><time datetime="2011-08-07T19:00">19:00</time><span><a href="/artists/jpod-the-beat-chef/">JPod the Beat Chef</a><span class="also">Also here 2012, 2013, 2015, 2016</span></span></li>
       <li><time datetime="2011-08-07T20:30">20:30</time><span><a href="/artists/bryx/">Bryx</a><span class="also">Also here 2012, 2014, 2015</span></span></li>
-      <li><time datetime="2011-08-07T22:00">22:00</time><span><a href="/artists/stickybuds/">Stickybuds</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-07T22:00">22:00</time><span><a href="/artists/stickybuds/">Stickybuds</a><span class="also">Also here 2012–2016, 2018, 2019, 2023–2026</span></span></li>
       <li><time datetime="2011-08-07T23:30">23:30</time><span><a href="/artists/krafty-kuts/">Krafty Kuts</a><span class="also">Also here 2013, 2018, 2019, 2022, 2025</span></span></li>
       <li><time datetime="2011-08-07T01:30">01:30</time><span><a href="/artists/stanton-warriors/">Stanton Warriors</a><span class="also">Also here 2013, 2017, 2018, 2024</span></span></li>
       <li><time datetime="2011-08-07T03:00">03:00</time><span><a href="/artists/far-too-loud/">Far Too Loud</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-08-07T04:30">04:30</time><span>Mooqee</span></li>
-      <li><time datetime="2011-08-07T06:00">06:00</time><span><a href="/artists/rich-e-rich/">Rich-E-Rich</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-07T06:00">06:00</time><span><a href="/artists/rich-e-rich/">Rich-E-Rich</a><span class="also">Also here 2012–2016, 2022–2026</span></span></li>
     </ul>
     <h4>Labyrinth</h4>
     <ul class="sets">
@@ -478,41 +484,41 @@
       <li><time datetime="2011-08-07T17:00">17:00</time><span>Treblesum</span></li>
       <li><time datetime="2011-08-07T19:00">19:00</time><span>Janover</span></li>
       <li><time datetime="2011-08-07T20:30">20:30</time><span><a href="/artists/andrew-interchill/">Andrew Interchill</a><span class="also">Also here 2012, 2015</span></span></li>
-      <li><time datetime="2011-08-07T22:30">22:30</time><span><a href="/artists/adham-shaikh/">Adham Shaikh</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2018, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-08-07T01:00">01:00</time><span><a href="/artists/naasko/">Naasko</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016</span></span></li>
+      <li><time datetime="2011-08-07T22:30">22:30</time><span><a href="/artists/adham-shaikh/">Adham Shaikh</a><span class="also">Also here 2010, 2012–2016, 2018, 2024–2026</span></span></li>
+      <li><time datetime="2011-08-07T01:00">01:00</time><span><a href="/artists/naasko/">Naasko</a><span class="also">Also here 2012–2016</span></span></li>
       <li><time datetime="2011-08-07T03:00">03:00</time><span><a href="/artists/david-starfire/">David Starfire</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2011-08-07T05:00">05:00</time><span><a href="/artists/blue-lunar-monkey/">Blue Lunar Monkey</a><span class="also">Also here 2012, 2013</span></span></li>
     </ul>
     <h4>Village</h4>
     <ul class="sets">
       <li><time datetime="2011-08-07T13:30">13:30</time><span>Stevie James &amp; Miss KosmiK</span></li>
-      <li><time datetime="2011-08-07T14:30">14:30</time><span><a href="/artists/mr-b/">Mr. B</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2025</span></span></li>
+      <li><time datetime="2011-08-07T14:30">14:30</time><span><a href="/artists/mr-b/">Mr. B</a><span class="also">Also here 2012–2015, 2022, 2025</span></span></li>
       <li><time datetime="2011-08-07T15:30">15:30</time><span>Paul Who</span></li>
       <li><time datetime="2011-08-07T16:30">16:30</time><span><a href="/artists/ruairi-lazers/">Ruairi Lazers</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-07T17:30">17:30</time><span><a href="/artists/dj-infernal/">Dj Infernal</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-08-07T18:30">18:30</time><span>Breo</span></li>
       <li><time datetime="2011-08-07T19:30">19:30</time><span><a href="/artists/jay-wikid/">Jay Wikid</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-07T20:30">20:30</time><span><a href="/artists/el-papa-chango/">El Papa Chango</a><span class="also">Also here 2012, 2014</span></span></li>
-      <li><time datetime="2011-08-07T22:00">22:00</time><span><a href="/artists/subvert/">Subvert</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2026</span></span></li>
+      <li><time datetime="2011-08-07T22:00">22:00</time><span><a href="/artists/subvert/">Subvert</a><span class="also">Also here 2010, 2012–2016, 2022, 2023, 2026</span></span></li>
       <li><time datetime="2011-08-07T23:15">23:15</time><span><a href="/artists/dub-fx/">Dub FX</a></span></li>
       <li><time datetime="2011-08-07T00:30">00:30</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2010, 2014</span></span></li>
       <li><time datetime="2011-08-07T02:00">02:00</time><span><a href="/artists/flux-pavilion/">Flux Pavilion</a></span></li>
       <li><time datetime="2011-08-07T03:30">03:30</time><span><a href="/artists/doctor-p/">Doctor P</a></span></li>
-      <li><time datetime="2011-08-07T05:00">05:00</time><span><a href="/artists/tha-funk-junkie/">Tha Funk Junkie</a><span class="also">Also here 2012, 2013, 2014, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-07T05:00">05:00</time><span><a href="/artists/tha-funk-junkie/">Tha Funk Junkie</a><span class="also">Also here 2012–2014, 2022–2026</span></span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Shambhala 2011 lineup</h2>
     <p class="note">214 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
-      <li><a href="/artists/a-skillz/">A.Skillz</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/a-skillz/">A.Skillz</a><span class="also">Also here 2012–2016, 2018, 2019, 2022–2026</span></li>
       <li>Adam Shaikh</li>
       <li><a href="/artists/adept/">Adept</a><span class="also">Also here 2012, 2013, 2016</span></li>
-      <li><a href="/artists/adham-shaikh/">Adham Shaikh</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2018, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/adham-shaikh/">Adham Shaikh</a><span class="also">Also here 2010, 2012–2016, 2018, 2024–2026</span></li>
       <li><a href="/artists/ali-b/">Ali B</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/all-good-funk-alliance/">All Good Funk Alliance</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/andrew-interchill/">Andrew Interchill</a><span class="also">Also here 2012, 2015</span></li>
-      <li><a href="/artists/application/">Application</a><span class="also">Also here 2012, 2013, 2014, 2016</span></li>
+      <li><a href="/artists/application/">Application</a><span class="also">Also here 2012–2014, 2016</span></li>
       <li><a href="/artists/arlen/">Arlen</a><span class="also">Also here 2012, 2013, 2016</span></li>
       <li>Arturo</li>
       <li>Audit</li>
@@ -525,11 +531,11 @@
       <li>Billy Bangers</li>
       <li>Bird of Prey featuring KiT~</li>
       <li><a href="/artists/bird-peterson/">Bird Peterson</a></li>
-      <li><a href="/artists/bitchin/">Bitchin</a><span class="also">Also here 2012, 2013, 2014</span></li>
+      <li><a href="/artists/bitchin/">Bitchin</a><span class="also">Also here 2012–2014</span></li>
       <li><a href="/artists/blue-lunar-monkey/">Blue Lunar Monkey</a><span class="also">Also here 2012, 2013</span></li>
       <li><a href="/artists/bogl/">Bogl</a><span class="also">Also here 2014, 2018, 2025</span></li>
       <li>Bonobo (DJ Set)<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/breakfluid/">Breakfluid</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2025, 2026</span></li>
+      <li><a href="/artists/breakfluid/">Breakfluid</a><span class="also">Also here 2012–2016, 2025, 2026</span></li>
       <li>Breo</li>
       <li><a href="/artists/bryx/">Bryx</a><span class="also">Also here 2012, 2014, 2015</span></li>
       <li>Busta</li>
@@ -544,15 +550,15 @@
       <li><a href="/artists/cut-la-whut/">Cut La Whut</a><span class="also">Also here 2013, 2014, 2016, 2023</span></li>
       <li><a href="/artists/cyphanex/">CyphaNex</a><span class="also">Also here 2012, 2013</span></li>
       <li><a href="/artists/daega-sound/">Daega Sound</a><span class="also">Also here 2014, 2015, 2018</span></li>
-      <li><a href="/artists/dan-solo/">Dan Solo</a><span class="also">Also here 2012, 2013, 2014, 2015</span></li>
+      <li><a href="/artists/dan-solo/">Dan Solo</a><span class="also">Also here 2012–2015</span></li>
       <li>Dano Hammer &amp; Dan Snakehead</li>
-      <li><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012, 2013, 2014, 2015, 2017</span></li>
+      <li><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012–2015, 2017</span></li>
       <li><a href="/artists/david-starfire/">David Starfire</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/deekline/">Deekline</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/deeps/">Deeps</a><span class="also">Also here 2012, 2014</span></li>
       <li>DewDrop</li>
       <li>Dexter &amp; Mr Smith</li>
-      <li><a href="/artists/disco-dave/">Disco Dave</a><span class="also">Also here 2012, 2013, 2014</span></li>
+      <li><a href="/artists/disco-dave/">Disco Dave</a><span class="also">Also here 2012–2014</span></li>
       <li>DJ Cubed &amp; Rasta</li>
       <li><a href="/artists/dj-dig/">DJ Dig$</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/dj-domino/">DJ Domino</a><span class="also">Also here 2012</span></li>
@@ -568,20 +574,20 @@
       <li><a href="/artists/doctor-p/">Doctor P</a></li>
       <li><a href="/artists/downlink/">Downlink</a><span class="also">Also here 2013, 2015, 2019, 2022</span></li>
       <li><a href="/artists/dub-fx/">Dub FX</a></li>
-      <li><a href="/artists/dubconscious/">Dubconscious</a><span class="also">Also here 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dubconscious/">Dubconscious</a><span class="also">Also here 2014–2016, 2022–2026</span></li>
       <li>Earthling</li>
       <li><a href="/artists/ed-rush-and-optical/">Ed Rush &amp; Optical</a></li>
       <li><a href="/artists/el-papa-chango/">El Papa Chango</a><span class="also">Also here 2012, 2014</span></li>
-      <li><a href="/artists/erica-dee/">Erica Dee</a><span class="also">Also here 2012, 2013, 2014</span></li>
-      <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2019, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/erica-dee/">Erica Dee</a><span class="also">Also here 2012–2014</span></li>
+      <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2010, 2012–2016, 2019, 2023–2026</span></li>
       <li><a href="/artists/far-too-loud/">Far Too Loud</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/fat-pat/">Fat Pat</a><span class="also">Also here 2012, 2013</span></li>
       <li><a href="/artists/five-alarm-funk/">Five Alarm Funk</a><span class="also">Also here 2010, 2013, 2016, 2024</span></li>
       <li><a href="/artists/flux-pavilion/">Flux Pavilion</a></li>
-      <li><a href="/artists/fort-knox-5-vs-thunderball/">Fort Knox 5 VS Thunderball</a><span class="also">Also here 2012, 2013, 2014</span></li>
+      <li><a href="/artists/fort-knox-5-vs-thunderball/">Fort Knox 5 VS Thunderball</a><span class="also">Also here 2012–2014</span></li>
       <li><a href="/artists/fort-knox-five/">Fort Knox Five</a><span class="also">Also here 2015, 2018, 2019, 2024</span></li>
-      <li><a href="/artists/foxy-moron/">Foxy Moron</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/freddy-j/">Freddy J</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/foxy-moron/">Foxy Moron</a><span class="also">Also here 2012–2016, 2022–2025</span></li>
+      <li><a href="/artists/freddy-j/">Freddy J</a><span class="also">Also here 2012–2016, 2022–2026</span></li>
       <li><a href="/artists/fresh/">Fresh</a></li>
       <li><a href="/artists/funk-the-system/">Funk the System</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/gemma-luna/">Gemma Luna</a><span class="also">Also here 2012, 2013, 2015, 2016</span></li>
@@ -597,7 +603,7 @@
       <li><a href="/artists/hombre/">Hombre</a><span class="also">Also here 2013</span></li>
       <li>Hush &amp; Zajko</li>
       <li>Hyaenas</li>
-      <li><a href="/artists/ill-gates/">Ill Gates</a><span class="also">Also here 2012, 2013, 2014, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/ill-gates/">Ill Gates</a><span class="also">Also here 2012–2014, 2016, 2018, 2019, 2022–2026</span></li>
       <li><a href="/artists/ill-esha/">Ill-Esha</a><span class="also">Also here 2015</span></li>
       <li>Irina Mikhailova</li>
       <li>J.Girl &amp; Manousos</li>
@@ -606,14 +612,14 @@
       <li>Jay Micheal</li>
       <li><a href="/artists/jay-wikid/">Jay Wikid</a><span class="also">Also here 2012</span></li>
       <li>Jitterbug</li>
-      <li><a href="/artists/jorma/">Jorma</a><span class="also">Also here 2012, 2013, 2014, 2016</span></li>
-      <li><a href="/artists/joseph-martin/">Joseph Martin</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/jorma/">Jorma</a><span class="also">Also here 2012–2014, 2016</span></li>
+      <li><a href="/artists/joseph-martin/">Joseph Martin</a><span class="also">Also here 2012–2016, 2022–2026</span></li>
       <li><a href="/artists/joshua-james/">Joshua James</a><span class="also">Also here 2016</span></li>
       <li>Joti Sidhu</li>
       <li><a href="/artists/jpod-the-beat-chef/">JPod the Beat Chef</a><span class="also">Also here 2012, 2013, 2015, 2016</span></li>
-      <li><a href="/artists/just-b/">Just B</a><span class="also">Also here 2022, 2023, 2024</span></li>
-      <li><a href="/artists/justin-hale/">Justin Hale</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/just-b/">Just B</a><span class="also">Also here 2022–2024</span></li>
+      <li><a href="/artists/justin-hale/">Justin Hale</a><span class="also">Also here 2012–2015, 2022–2026</span></li>
+      <li><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2013–2016, 2018, 2019, 2022–2026</span></li>
       <li><a href="/artists/kaminanda/">Kaminanda</a><span class="also">Also here 2014</span></li>
       <li>Kingdom</li>
       <li><a href="/artists/knight-riderz/">Knight Riderz</a><span class="also">Also here 2013</span></li>
@@ -621,30 +627,30 @@
       <li>Kutapira</li>
       <li>Kyprios</li>
       <li>Kytami &amp; Phonograff</li>
-      <li><a href="/artists/leif/">Leif</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016</span></li>
+      <li><a href="/artists/leif/">Leif</a><span class="also">Also here 2012–2016</span></li>
       <li>Librarian</li>
-      <li><a href="/artists/lion-s/">Lion-S</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/lion-s/">Lion-S</a><span class="also">Also here 2010, 2012–2016, 2022–2026</span></li>
       <li><a href="/artists/lo-progression/">Lo Progression</a><span class="also">Also here 2012</span></li>
       <li>Long Walk Short Dock</li>
-      <li><a href="/artists/lorne-b/">Lorne B</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2023</span></li>
+      <li><a href="/artists/lorne-b/">Lorne B</a><span class="also">Also here 2012–2016, 2023</span></li>
       <li><a href="/artists/lowriderz/">Lowriderz</a><span class="also">Also here 2012</span></li>
       <li>Luciterra Belly Dancers</li>
       <li>Malente</li>
       <li><a href="/artists/mandai/">Mandai</a><span class="also">Also here 2013, 2016, 2022</span></li>
       <li><a href="/artists/mark-instinct/">Mark Instinct</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/marty-carter/">Marty Carter</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/mat-the-alien/">Mat the Alien</a><span class="also">Also here 2012, 2013, 2014, 2016, 2018, 2019, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/max-ulis/">Max Ulis</a><span class="also">Also here 2012, 2013, 2014, 2015</span></li>
+      <li><a href="/artists/marty-carter/">Marty Carter</a><span class="also">Also here 2012–2015, 2022–2026</span></li>
+      <li><a href="/artists/mat-the-alien/">Mat the Alien</a><span class="also">Also here 2012–2014, 2016, 2018, 2019, 2023–2025</span></li>
+      <li><a href="/artists/max-ulis/">Max Ulis</a><span class="also">Also here 2012–2015</span></li>
       <li><a href="/artists/michael-fraser/">Michael Fraser</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/michael-red/">Michael Red</a><span class="also">Also here 2012, 2014, 2016, 2022, 2026</span></li>
       <li><a href="/artists/mimosa/">Mimosa</a></li>
       <li>Mooqee</li>
-      <li><a href="/artists/mr-b/">Mr. B</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2025</span></li>
+      <li><a href="/artists/mr-b/">Mr. B</a><span class="also">Also here 2012–2015, 2022, 2025</span></li>
       <li>Mr.Smith</li>
       <li>Mykall</li>
-      <li><a href="/artists/naasko/">Naasko</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016</span></li>
+      <li><a href="/artists/naasko/">Naasko</a><span class="also">Also here 2012–2016</span></li>
       <li>Namgar</li>
-      <li><a href="/artists/neighbour/">Neighbour</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/neighbour/">Neighbour</a><span class="also">Also here 2012–2016, 2018, 2022–2026</span></li>
       <li><a href="/artists/nick-degree/">Nick Degree</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/nick-thayer/">Nick Thayer</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/nixie/">Nixie</a><span class="also">Also here 2012</span></li>
@@ -655,7 +661,7 @@
       <li>Pimpsoul</li>
       <li>R/D</li>
       <li><a href="/artists/rhapsody/">Rhapsody</a><span class="also">Also here 2012</span></li>
-      <li><a href="/artists/rich-e-rich/">Rich-E-Rich</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/rich-e-rich/">Rich-E-Rich</a><span class="also">Also here 2012–2016, 2022–2026</span></li>
       <li><a href="/artists/rippel/">Rippel</a><span class="also">Also here 2012</span></li>
       <li>Rob P</li>
       <li>RobGoblin</li>
@@ -671,32 +677,32 @@
       <li><a href="/artists/self-evident/">Self Evident</a><span class="also">Also here 2012, 2014, 2015</span></li>
       <li>Shahriar Khan</li>
       <li><a href="/artists/sham-paine/">Sham Paine</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/shasta/">Shasta</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016</span></li>
+      <li><a href="/artists/shasta/">Shasta</a><span class="also">Also here 2010, 2012–2016</span></li>
       <li>Shawn Brawley</li>
       <li><a href="/artists/shawna/">Shawna</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/sijay/">Sijay</a><span class="also">Also here 2012, 2022</span></li>
       <li><a href="/artists/siriusmo/">Siriusmo</a></li>
-      <li><a href="/artists/skratch-bastid/">Skratch Bastid</a><span class="also">Also here 2012, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/skratch-bastid/">Skratch Bastid</a><span class="also">Also here 2012, 2014–2019, 2022, 2023</span></li>
       <li><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/slynk/">Slynk</a><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/slynk/">Slynk</a><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022–2026</span></li>
       <li>Small Town Dj's</li>
       <li><a href="/artists/smash-gordon/">Smash Gordon</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/spilt-milk/">Spilt Milk</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/spiral-architects/">Spiral Architects</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022</span></li>
+      <li><a href="/artists/spiral-architects/">Spiral Architects</a><span class="also">Also here 2012–2015, 2022</span></li>
       <li>SpoonBill</li>
       <li><a href="/artists/stanton-warriors/">Stanton Warriors</a><span class="also">Also here 2013, 2017, 2018, 2024</span></li>
       <li>Stevie James &amp; Miss KosmiK</li>
-      <li><a href="/artists/stickybuds/">Stickybuds</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/stickybuds/">Stickybuds</a><span class="also">Also here 2012–2016, 2018, 2019, 2023–2026</span></li>
       <li><a href="/artists/stylust-and-emotionz/">Stylust &amp; Emotionz</a><span class="also">Also here 2012</span></li>
-      <li><a href="/artists/subvert/">Subvert</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/subvert/">Subvert</a><span class="also">Also here 2010, 2012–2016, 2022, 2023, 2026</span></li>
       <li>Sweatshop Union<span class="also">Also here 2010</span></li>
       <li><a href="/artists/sweet-anomaly/">Sweet Anomaly</a><span class="also">Also here 2012, 2013, 2015, 2016, 2022</span></li>
       <li><a href="/artists/sweet-soul-burlesque/">Sweet Soul Burlesque</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/taal-mala/">Taal Mala</a><span class="also">Also here 2014, 2016</span></li>
       <li>Tarren the Tailor</li>
-      <li><a href="/artists/tha-funk-junkie/">Tha Funk Junkie</a><span class="also">Also here 2012, 2013, 2014, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/the-gaff/">the Gaff</a><span class="also">Also here 2012, 2013, 2014, 2015, 2018, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/tha-funk-junkie/">Tha Funk Junkie</a><span class="also">Also here 2012–2014, 2022–2026</span></li>
+      <li><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2014–2016, 2018, 2019, 2022–2026</span></li>
+      <li><a href="/artists/the-gaff/">the Gaff</a><span class="also">Also here 2012–2015, 2018, 2022–2026</span></li>
       <li>The Hank &amp; Lily Show</li>
       <li><a href="/artists/the-lytics/">The Lytics</a></li>
       <li>the Organic Mechanic</li>
@@ -710,13 +716,13 @@
       <li><a href="/artists/trotter/">Trotter</a><span class="also">Also here 2016</span></li>
       <li>Udachi</li>
       <li><a href="/artists/ursula-1000/">Ursula 1000</a><span class="also">Also here 2014</span></li>
-      <li><a href="/artists/vinyl-ritchie/">Vinyl Ritchie</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022, 2023</span></li>
+      <li><a href="/artists/vinyl-ritchie/">Vinyl Ritchie</a><span class="also">Also here 2012–2015, 2022, 2023</span></li>
       <li>Virtual Light</li>
       <li><a href="/artists/wakcutt/">Wakcutt</a><span class="also">Also here 2012, 2015</span></li>
       <li>Wassabi Collective</li>
-      <li><a href="/artists/wax-romeo/">Wax Romeo</a><span class="also">Also here 2012, 2013, 2014, 2015</span></li>
-      <li><a href="/artists/westerley/">Westerley</a><span class="also">Also here 2012, 2013, 2014, 2015</span></li>
-      <li><a href="/artists/yan-zombie/">Yan Zombie</a><span class="also">Also here 2012, 2013, 2014, 2016</span></li>
+      <li><a href="/artists/wax-romeo/">Wax Romeo</a><span class="also">Also here 2012–2015</span></li>
+      <li><a href="/artists/westerley/">Westerley</a><span class="also">Also here 2012–2015</span></li>
+      <li><a href="/artists/yan-zombie/">Yan Zombie</a><span class="also">Also here 2012–2014, 2016</span></li>
       <li><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2019, 2023</span></li>
       <li><a href="/artists/zion-i/">Zion I</a></li>
     </ul>
@@ -760,7 +766,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2011-09-28.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20110928015725/http://www.shambhalamusicfestival.com/2011-schedule/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://www.shambhalamusicfestival.com/" rel="nofollow noopener">Official site</a></li>
@@ -769,7 +775,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

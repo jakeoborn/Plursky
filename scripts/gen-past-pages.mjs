@@ -29,7 +29,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { artistPageKeys } from './lib/artist-pages.mjs';
-import { sourceDate } from './lib/festival-page-data.mjs';
+import { yearRange } from './lib/career-lookback.mjs';
 import { pastPageIds, MIN_ACTS } from './lib/past-pages.mjs';
 import { loadRegistry } from './lib/load-registry.mjs';
 
@@ -141,8 +141,7 @@ function sourceLinks(ed) {
 
 const CSS = `<style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -164,6 +163,11 @@ const CSS = `<style>
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
@@ -193,6 +197,8 @@ ${APP_BANNER}<title>${esc(title)}</title>
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 ${CSS}
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 </script>
@@ -200,7 +206,7 @@ ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref(CT)}">Get the app</a></nav></div></header>
 ${body}
-<footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
@@ -239,7 +245,7 @@ function editionPage(row) {
     if (a.performers?.length !== 1) return [];
     return (hist[a.performers[0]]?.y || []).filter(y => y !== year).sort((x, y) => x - y);
   };
-  const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${ys.join(', ')}</span>` : ''; };
+  const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${yearRange(ys)}</span>` : ''; };
 
   // Schedule: day, then stage in the edition's stage order, then start time
   // (a set after midnight belongs to the night before, by rolloverHour).
@@ -305,12 +311,11 @@ ${festPage && festPageYear > year && !fam.some(e => e.id === festPage) ? `      
     </ul>
   </section>`;
 
-  const src = sourceDate(ed);
   const links = sourceLinks(ed);
   const sources = `
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">${sourceSentence(row, ed)}${src ? ` ${esc(src.label)} ${esc(src.date)}.` : ''}</p>
+    <p class="note">${sourceSentence(row, ed)}</p>
 ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a href="${esc(u)}" rel="nofollow noopener">${esc(l || u)}</a></li>`).join('\n')}\n    </ul>` : ''}
   </section>`;
 

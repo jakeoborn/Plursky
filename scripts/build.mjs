@@ -19,6 +19,7 @@ const COPY = [
   'index.html',
   'callback.html',
   'privacy.html',
+  'photo-credits.html',
   'manifest.json',
   'sw.js',
   // Loaded by index.html; in the app it only defines a no-op plurskyTrack.

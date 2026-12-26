@@ -158,7 +158,10 @@ function ArtistsDirectoryScreen({ state, setState }) {
             </select>
           </label>
         </div>
-        {data && <div className="duo-data-s duo-ink3" data-artists-count aria-live="polite">{list.length.toLocaleString("en-US")} {list.length === 1 ? "artist" : "artists"}</div>}
+        {data && <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44 }}>
+          <div className="duo-data-s duo-ink3" data-artists-count aria-live="polite">{list.length.toLocaleString("en-US")} {list.length === 1 ? "artist" : "artists"}</div>
+          <PhotoCreditLink style={{ padding: 0 }} />
+        </div>}
       </div>
       {res.status !== "ready"
         ? <_HistStatus res={res} retry={retry} what="artists" />
@@ -345,9 +348,6 @@ const _crYear = (x, fests) => (x[2] || "").slice(0, 4) || String(fests[x[1]].yea
 const _crTime = t => (t && typeof fmt12 === "function" ? fmt12(t) : t);
 // x[15]: the start of a bill several acts shared, or 0 where published schedules disagree on the time.
 const _crWhen = x => x[4] ? _crTime(x[4]) : x[15] ? `on a bill from ${_crTime(x[15])}` : x[15] === 0 ? "published times differ" : "time TBA";
-function _crPublished(ymd) {
-  try { return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" }); } catch { return ymd; }
-}
 const _crIsPartnerRole = x => x[7] === "b2b" || x[7] === "cobilled";
 
 // The page's act → its registry key: the billing this page shows, and the
@@ -387,7 +387,6 @@ function _careerModel(c, fests, today) {
   });
   const facts = [];
   facts.push({ ids: [bs[0][0]], text: `First on a lineup in our records: ${fests[bs[0][1]].name}` });
-  if (years.length > 1) facts.push({ ids: bs.map(x => x[0]), text: years.map(y => { const n = new Set(bs.filter(x => year(x) === y).map(x => x[1])).size; return `${y}: ${n} festival${n === 1 ? "" : "s"}`; }).join(" → ") });
   const closed = new Map();
   for (const x of bs) if (x[8] === true && x[3]) { const t = `Closed ${x[3]}, ${fests[x[1]].name}`; closed.set(t, [...(closed.get(t) || []), x[0]]); }
   for (const [text, ids] of closed) facts.push({ ids, text });
@@ -435,6 +434,10 @@ function _CareerLadder({ m, fests }) {
   const axis = _crSpan(m.years), n = axis.length, cols = `repeat(${n}, minmax(0, 1fr))`;
   const side = n <= 8;
   const [showMoves, setShowMoves] = React.useState(false);
+  // A long career opens on the festivals they have played most.
+  const [showAll, setShowAll] = React.useState(false);
+  const long = m.ladder.length > 8;
+  const lead = new Set(long ? m.ladder.map((r, i) => [r, i, r.cells.flat().length]).sort((p, q) => q[2] - p[2] || p[1] - q[1]).slice(0, 6).map(p => p[0]) : m.ladder);
   const moveCount = m.ladder.reduce((t, r) => t + r.moves.length, 0);
   const cellsOf = row => axis.map(y => { const i = m.years.indexOf(y); return i >= 0 ? row.cells[i] : []; });
   const all = m.ladder.flatMap(r => r.cells.flat());
@@ -470,7 +473,7 @@ function _CareerLadder({ m, fests }) {
           </div>
         </div>
         {m.ladder.map(row => (
-          <div key={row.br} data-ladder-row={row.br} className="cr-row">
+          <div key={row.br} data-ladder-row={row.br} className="cr-row" style={{ display: showAll || lead.has(row) ? undefined : "none" }}>
             <div className="cr-name">{row.label}</div>
             {track(row)}
             {row.moves.map(mv => (
@@ -478,6 +481,11 @@ function _CareerLadder({ m, fests }) {
             ))}
           </div>
         ))}
+        {long && (
+          <button data-career-all aria-expanded={showAll} onClick={() => setShowAll(v => !v)} className="cr-toggle">
+            {showAll ? "Show fewer festivals" : `Show all ${m.ladder.length} festivals`}
+          </button>
+        )}
         {n > 1 && (
           <div aria-hidden="true" className="cr-row cr-bars-row">
             <div className="cr-name cr-bars-k">Sets a year</div>
@@ -522,6 +530,24 @@ function _CareerYear({ y, rows, row, startOpen }) {
   );
 }
 
+// Firsts lead; a long run of closing slots waits behind a button.
+function _CareerFacts({ facts }) {
+  const [all, setAll] = React.useState(false);
+  const closing = f => f.text.startsWith("Closed ");
+  const list = [...facts.filter(f => !closing(f)), ...facts.filter(closing).reverse()];
+  const shown = all || list.length <= 5 ? list : list.slice(0, 4);
+  return (
+    <div className="cr-facts">
+      {shown.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
+      {list.length > 5 && (
+        <button data-career-facts-toggle aria-expanded={all} onClick={() => setAll(v => !v)} className="cr-toggle">
+          {all ? "Show fewer" : `Show all ${list.length} highlights`}
+        </button>
+      )}
+    </div>
+  );
+}
+
 function ArtistCareer({ part, festivalId, artistId, name, setState }) {
   const career = useArtistCareer(festivalId, artistId, name);
   const [sheet, setSheet] = React.useState(null);
@@ -549,9 +575,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
             </div>
           : <>
               <_CareerLadder m={m} fests={fests} />
-              <div className="cr-facts">
-                {m.facts.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
-              </div>
+              <_CareerFacts facts={m.facts} />
             </>}
       </section>
     );
@@ -561,7 +585,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
     const f = fests[x[1]], live = x[13];
     const can = (live && f.id === festivalId && live !== artistId) || !live;
     const when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
-    const line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
+    const line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
     const with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     const body = (
       <span style={{ flex: 1, minWidth: 0 }}>

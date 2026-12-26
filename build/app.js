@@ -124,6 +124,10 @@ function OnbSchedulePreview() {
     }) : React.createElement("path", {
       d: "M12 5 V19 M5 12 H19"
     })))));
+  }), React.createElement(PhotoCreditLink, {
+    style: {
+      padding: 0
+    }
   }));
 }
 function OnbCardPreview({
@@ -148,8 +152,7 @@ function OnbCardPreview({
           setCards(prev => ({
             ...prev,
             [i]: {
-              url: u,
-              credit: c._photoCredit || null
+              url: u
             }
           }));
         },
@@ -168,7 +171,7 @@ function OnbCardPreview({
       });
     };
   }, []);
-  return React.createElement("div", {
+  return React.createElement("div", null, React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "center",
@@ -195,14 +198,7 @@ function OnbCardPreview({
       height: "100%",
       display: "block"
     }
-  })), cards[i]?.credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    "data-onb-photo-credit": "1",
-    credit: cards[i].credit,
-    style: {
-      marginTop: 4,
-      overflowWrap: "anywhere"
-    }
-  }))));
+  }))))), React.createElement(PhotoCreditLink, null));
 }
 function OnbEditorialPlan({
   heads

@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -211,24 +217,24 @@
     <ul class="sets">
       <li><time datetime="2025-09-19T14:00">14:00 – 14:55</time><span><a href="/artists/hamro/">Hamro</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-09-19T15:00">15:00 – 15:55</time><span><a href="/artists/badklaat/">Badklaat</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-09-19T16:00">16:00 – 16:55</time><span><a href="/artists/cyclops/">Cyclops</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T17:00">17:00 – 17:55</time><span><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T19:00">19:00 – 19:55</time><span><a href="/artists/kompany/">Kompany</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2026</span></span></li>
-      <li><time datetime="2025-09-19T20:00">20:00 – 20:55</time><span><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T21:00">21:00 – 22:00</time><span><a href="/artists/tape-b/">Tape B</a><span class="also">Also here 2022, 2023, 2024</span></span></li>
-      <li><time datetime="2025-09-19T22:10">22:10 – 00:00</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T16:00">16:00 – 16:55</time><span><a href="/artists/cyclops/">Cyclops</a><span class="also">Also here 2022–2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T17:00">17:00 – 17:55</time><span><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021–2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T19:00">19:00 – 19:55</time><span><a href="/artists/kompany/">Kompany</a><span class="also">Also here 2017–2019, 2021–2023, 2026</span></span></li>
+      <li><time datetime="2025-09-19T20:00">20:00 – 20:55</time><span><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021–2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T21:00">21:00 – 22:00</time><span><a href="/artists/tape-b/">Tape B</a><span class="also">Also here 2022–2024</span></span></li>
+      <li><time datetime="2025-09-19T22:10">22:10 – 00:00</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></span></li>
     </ul>
     <h4>Wompy Woods</h4>
     <ul class="sets">
       <li><time datetime="2025-09-19T14:30">14:30 – 15:25</time><span><a href="/artists/wonkywilla/">WonkyWilla</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-09-19T15:30">15:30 – 16:25</time><span><a href="/artists/nikita-the-wicked/">Nikita, The Wicked</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-09-19T16:30">16:30 – 17:25</time><span><a href="/artists/sippy/">Sippy</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T16:30">16:30 – 17:25</time><span><a href="/artists/sippy/">Sippy</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T17:30">17:30 – 18:25</time><span><a href="/artists/ravenscoon/">Ravenscoon</a><span class="also">Also here 2023, 2026</span></span></li>
-      <li><time datetime="2025-09-19T18:30">18:30 – 19:25</time><span><a href="/artists/zingara/">Zingara</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T18:30">18:30 – 19:25</time><span><a href="/artists/zingara/">Zingara</a><span class="also">Also here 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T19:30">19:30 – 20:25</time><span>Slander (Sunset Set)</span></li>
-      <li><time datetime="2025-09-19T20:30">20:30 – 21:25</time><span><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T20:30">20:30 – 21:25</time><span><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T21:30">21:30 – 22:40</time><span><a href="/artists/armnhmr/">ARMNHMR</a><span class="also">Also here 2021, 2023, 2026</span></span></li>
-      <li><time datetime="2025-09-19T22:45">22:45 – 00:00</time><span><a href="/artists/boogie-t/">Boogie T</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T22:45">22:45 – 00:00</time><span><a href="/artists/boogie-t/">Boogie T</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T00:15">00:15 – 01:05</time><span><a href="/artists/vktm/">VKTM</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T01:10">01:10 – 02:00</time><span><a href="/artists/subfiltronik/">Subfiltronik</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-09-19T02:05">02:05 – 02:55</time><span><a href="/artists/decimate/">Decimate</a><span class="also">Also here 2022, 2024</span></span></li>
@@ -236,13 +242,13 @@
     </ul>
     <h4>The Crater</h4>
     <ul class="sets">
-      <li><time datetime="2025-09-19T14:15">14:15 – 15:15</time><span><a href="/artists/hydraulix/">Hydraulix</a><span class="also">Also here 2019, 2021, 2022, 2023, 2026</span></span></li>
+      <li><time datetime="2025-09-19T14:15">14:15 – 15:15</time><span><a href="/artists/hydraulix/">Hydraulix</a><span class="also">Also here 2019, 2021–2023, 2026</span></span></li>
       <li><time datetime="2025-09-19T15:20">15:20 – 16:20</time><span><a href="/artists/ivory/">Ivory</a><span class="also">Also here 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T16:25">16:25 – 17:25</time><span>He$h<span class="also">Also here 2018, 2019, 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-09-19T16:25">16:25 – 17:25</time><span>He$h<span class="also">Also here 2018, 2019, 2021–2023</span></span></li>
       <li><time datetime="2025-09-19T17:30">17:30 – 18:30</time><span><a href="/artists/g-rex/">G-Rex</a><span class="also">Also here 2018, 2019, 2021, 2023, 2024</span></span></li>
-      <li><time datetime="2025-09-19T18:35">18:35 – 19:35</time><span><a href="/artists/emorfik/">Emorfik</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T19:40">19:40 – 20:40</time><span><a href="/artists/drinkurwater/">Drinkurwater</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T20:45">20:45 – 21:45</time><span><a href="/artists/barely-alive/">Barely Alive</a><span class="also">Also here 2017, 2021, 2022, 2023, 2026</span></span></li>
+      <li><time datetime="2025-09-19T18:35">18:35 – 19:35</time><span><a href="/artists/emorfik/">Emorfik</a><span class="also">Also here 2022–2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T19:40">19:40 – 20:40</time><span><a href="/artists/drinkurwater/">Drinkurwater</a><span class="also">Also here 2022–2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T20:45">20:45 – 21:45</time><span><a href="/artists/barely-alive/">Barely Alive</a><span class="also">Also here 2017, 2021–2023, 2026</span></span></li>
       <li><time datetime="2025-09-19T21:50">21:50 – 22:50</time><span><a href="/artists/chmura/">Chmura</a></span></li>
       <li><time datetime="2025-09-19T22:55">22:55 – 23:55</time><span>Daggz</span></li>
       <li><time datetime="2025-09-19T00:00">00:00 – 04:00</time><span><a href="/artists/surprise-takeovers/">Surprise Takeovers</a><span class="also">Also here 2024</span></span></li>
@@ -253,7 +259,7 @@
       <li><time datetime="2025-09-19T17:00">17:00 – 17:55</time><span><a href="/artists/josh-teed/">Josh Teed</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T18:00">18:00 – 18:55</time><span><a href="/artists/tisoki/">Tisoki</a><span class="also">Also here 2019, 2022, 2026</span></span></li>
       <li><time datetime="2025-09-19T19:00">19:00 – 19:55</time><span><a href="/artists/effin/">Effin</a><span class="also">Also here 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-19T20:05">20:05 – 20:55</time><span><a href="/artists/sodown/">SoDown</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T20:05">20:05 – 20:55</time><span><a href="/artists/sodown/">SoDown</a><span class="also">Also here 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T21:00">21:00 – 21:55</time><span><a href="/artists/wreckno/">Wreckno</a></span></li>
       <li><time datetime="2025-09-19T22:00">22:00 – 22:55</time><span><a href="/artists/leotrix/">Leotrix</a><span class="also">Also here 2022, 2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T23:00">23:00 – 23:55</time><span><a href="/artists/superave/">SuperAve.</a><span class="also">Also here 2023</span></span></li>
@@ -265,7 +271,7 @@
     <h4>Subsidia</h4>
     <ul class="sets">
       <li><time datetime="2025-09-19T15:00">15:00 – 15:55</time><span>Dreamtakers</span></li>
-      <li><time datetime="2025-09-19T16:00">16:00 – 16:55</time><span><a href="/artists/the-arcturians/">The Arcturians</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-09-19T16:00">16:00 – 16:55</time><span><a href="/artists/the-arcturians/">The Arcturians</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2025-09-19T17:00">17:00 – 17:55</time><span><a href="/artists/neotek/">Neotek</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T18:00">18:00 – 18:55</time><span><a href="/artists/nxsty/">Nxsty</a></span></li>
       <li><time datetime="2025-09-19T19:00">19:00 – 19:55</time><span><a href="/artists/m-stic/">M?stic</a></span></li>
@@ -281,7 +287,7 @@
     <h4>Raptor Alley</h4>
     <ul class="sets">
       <li><time datetime="2025-09-19T00:00">00:00 – 00:55</time><span><a href="/artists/bella-renee/">Bella Renee</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-09-19T01:00">01:00 – 01:55</time><span><a href="/artists/dieselboy/">Dieselboy</a><span class="also">Also here 2017, 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-19T01:00">01:00 – 01:55</time><span><a href="/artists/dieselboy/">Dieselboy</a><span class="also">Also here 2017, 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-19T02:00">02:00 – 02:55</time><span><a href="/artists/badvoid/">BADVOID</a></span></li>
     </ul>
     <h3 id="day-2">Saturday, September 20</h3>
@@ -291,11 +297,11 @@
       <li><time datetime="2025-09-20T15:00">15:00 – 15:55</time><span><a href="/artists/canabliss/">Canabliss</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T16:00">16:00 – 16:55</time><span><a href="/artists/distinct-motive/">Distinct Motive</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T17:00">17:00 – 17:45</time><span><a href="/artists/eazybaked/">EAZYBAKED</a><span class="also">Also here 2024</span></span></li>
-      <li><time datetime="2025-09-20T17:50">17:50 – 18:45</time><span><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-20T17:50">17:50 – 18:45</time><span><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T18:50">18:50 – 19:45</time><span><a href="/artists/eptic/">Eptic</a><span class="also">Also here 2018, 2019, 2022, 2026</span></span></li>
       <li><time datetime="2025-09-20T19:50">19:50 – 20:45</time><span>Mersiv B2B Smoakland</span></li>
       <li><time datetime="2025-09-20T20:50">20:50 – 21:45</time><span><a href="/artists/crankdat/">Crankdat</a><span class="also">Also here 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-20T21:50">21:50 – 22:55</time><span><a href="/artists/wooli/">Wooli</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2025-09-20T21:50">21:50 – 22:55</time><span><a href="/artists/wooli/">Wooli</a><span class="also">Also here 2017–2019, 2021–2024</span></span></li>
       <li><time datetime="2025-09-20T23:00">23:00 – 00:00</time><span>LSZEE (LSDREAM x Clozee)</span></li>
     </ul>
     <h4>Wompy Woods</h4>
@@ -303,8 +309,8 @@
       <li><time datetime="2025-09-20T14:30">14:30 – 15:25</time><span><a href="/artists/prosecute/">Prosecute</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T15:30">15:30 – 16:25</time><span><a href="/artists/codd-dubz/">Codd Dubz</a><span class="also">Also here 2019, 2021, 2022, 2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T16:30">16:30 – 17:25</time><span>Vastive B2B RZRKT</span></li>
-      <li><time datetime="2025-09-20T17:30">17:30 – 18:25</time><span><a href="/artists/funtcase/">Funtcase</a><span class="also">Also here 2017, 2018, 2019, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-20T18:30">18:30 – 19:25</time><span><a href="/artists/layz/">Layz</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-20T17:30">17:30 – 18:25</time><span><a href="/artists/funtcase/">Funtcase</a><span class="also">Also here 2017–2019, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-20T18:30">18:30 – 19:25</time><span><a href="/artists/layz/">Layz</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T19:30">19:30 – 20:25</time><span>Illenium (Sunset Set)</span></li>
       <li><time datetime="2025-09-20T20:30">20:30 – 21:25</time><span><a href="/artists/space-laces/">Space Laces</a><span class="also">Also here 2017, 2018, 2021, 2022, 2026</span></span></li>
       <li><time datetime="2025-09-20T21:30">21:30 – 22:40</time><span><a href="/artists/peekaboo/">Peekaboo</a><span class="also">Also here 2018, 2019, 2021, 2023</span></span></li>
@@ -317,11 +323,11 @@
     <ul class="sets">
       <li><time datetime="2025-09-20T14:15">14:15 – 15:15</time><span><a href="/artists/gunpoint/">Gunpoint</a></span></li>
       <li><time datetime="2025-09-20T15:20">15:20 – 16:15</time><span><a href="/artists/hvdes/">Hvdes</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-09-20T16:20">16:20 – 17:25</time><span><a href="/artists/midnight-tyrannosaurus/">Midnight Tyrannosaurus</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2025-09-20T16:20">16:20 – 17:25</time><span><a href="/artists/midnight-tyrannosaurus/">Midnight Tyrannosaurus</a><span class="also">Also here 2017–2019</span></span></li>
       <li><time datetime="2025-09-20T17:30">17:30 – 18:30</time><span><a href="/artists/alienpark/">Alienpark</a><span class="also">Also here 2023, 2024</span></span></li>
-      <li><time datetime="2025-09-20T18:35">18:35 – 19:35</time><span><a href="/artists/hairitage/">Hairitage</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-20T18:35">18:35 – 19:35</time><span><a href="/artists/hairitage/">Hairitage</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T19:40">19:40 – 20:40</time><span><a href="/artists/samplifire/">Samplifire</a><span class="also">Also here 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-20T20:45">20:45 – 21:45</time><span><a href="/artists/infekt/">Infekt</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-20T20:45">20:45 – 21:45</time><span><a href="/artists/infekt/">Infekt</a><span class="also">Also here 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T21:50">21:50 – 22:50</time><span><a href="/artists/must-die/">Must Die!</a><span class="also">Also here 2018, 2021, 2024</span></span></li>
       <li><time datetime="2025-09-20T22:55">22:55 – 23:55</time><span><a href="/artists/riot-ten/">Riot Ten</a><span class="also">Also here 2018, 2022, 2023, 2026</span></span></li>
       <li><time datetime="2025-09-20T00:00">00:00 – 04:05</time><span><a href="/artists/surprise-takeovers/">Surprise Takeovers</a><span class="also">Also here 2024</span></span></li>
@@ -333,7 +339,7 @@
       <li><time datetime="2025-09-20T18:00">18:00 – 18:55</time><span>Blossom (DnB Set)</span></li>
       <li><time datetime="2025-09-20T19:00">19:00 – 19:55</time><span><a href="/artists/simula/">Simula</a></span></li>
       <li><time datetime="2025-09-20T20:00">20:00 – 20:55</time><span><a href="/artists/modestep/">Modestep</a><span class="also">Also here 2018, 2021</span></span></li>
-      <li><time datetime="2025-09-20T21:00">21:00 – 21:55</time><span><a href="/artists/reaper/">Reaper</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-20T21:00">21:00 – 21:55</time><span><a href="/artists/reaper/">Reaper</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T22:00">22:00 – 22:55</time><span><a href="/artists/koan-sound/">Koan Sound</a></span></li>
       <li><time datetime="2025-09-20T23:00">23:00 – 23:55</time><span><a href="/artists/andy-c/">Andy C</a></span></li>
       <li><time datetime="2025-09-20T00:00">00:00 – 00:55</time><span>Ivy Lab (DnB Set)<span class="also">Also here 2023</span></span></li>
@@ -359,7 +365,7 @@
     </ul>
     <h4>Raptor Alley</h4>
     <ul class="sets">
-      <li><time datetime="2025-09-20T00:00">00:00 – 00:55</time><span><a href="/artists/crystal-skies/">Crystal Skies</a><span class="also">Also here 2021, 2022, 2023, 2026</span></span></li>
+      <li><time datetime="2025-09-20T00:00">00:00 – 00:55</time><span><a href="/artists/crystal-skies/">Crystal Skies</a><span class="also">Also here 2021–2023, 2026</span></span></li>
       <li><time datetime="2025-09-20T01:00">01:00 – 01:55</time><span><a href="/artists/yetep/">yetep</a><span class="also">Also here 2021, 2022, 2024, 2026</span></span></li>
       <li><time datetime="2025-09-20T02:00">02:00 – 02:55</time><span><a href="/artists/fairlane/">Fairlane</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-09-20T03:00">03:00 – 04:00</time><span><a href="/artists/pushing-daizies/">Pushing Daizies</a></span></li>
@@ -367,7 +373,7 @@
     <h3 id="day-3">Sunday, September 21</h3>
     <h4>Prehistoric</h4>
     <ul class="sets">
-      <li><time datetime="2025-09-21T14:05">14:05 – 14:50</time><span><a href="/artists/kliptic/">Kliptic</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-21T14:05">14:05 – 14:50</time><span><a href="/artists/kliptic/">Kliptic</a><span class="also">Also here 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-09-21T14:55">14:55 – 15:45</time><span>Witching Hour (Vampa x Jeanie)</span></li>
       <li><time datetime="2025-09-21T15:50">15:50 – 16:15</time><span><a href="/artists/jkyl-and-hyde/">Jkyl &amp; Hyde</a><span class="also">Also here 2019, 2021, 2023, 2024, 2026</span></span></li>
       <li><time datetime="2025-09-21T18:45">18:45 – 19:40</time><span><a href="/artists/alleycvt/">Alleycvt</a><span class="also">Also here 2023, 2026</span></span></li>
@@ -377,13 +383,13 @@
     </ul>
     <h4>Wompy Woods</h4>
     <ul class="sets">
-      <li><time datetime="2025-09-21T15:00">15:00 – 15:55</time><span><a href="/artists/brainrack/">Brainrack</a><span class="also">Also here 2021, 2022, 2023, 2026</span></span></li>
+      <li><time datetime="2025-09-21T15:00">15:00 – 15:55</time><span><a href="/artists/brainrack/">Brainrack</a><span class="also">Also here 2021–2023, 2026</span></span></li>
       <li><time datetime="2025-09-21T16:00">16:00 – 16:15</time><span><a href="/artists/eater/">Eater</a><span class="also">Also here 2024</span></span></li>
-      <li><time datetime="2025-09-21T18:50">18:50 – 19:20</time><span><a href="/artists/phaseone/">PhaseOne</a><span class="also">Also here 2017, 2018, 2019, 2021, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-21T19:20">19:20 – 19:55</time><span><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-21T18:50">18:50 – 19:20</time><span><a href="/artists/phaseone/">PhaseOne</a><span class="also">Also here 2017–2019, 2021, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-21T19:20">19:20 – 19:55</time><span><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-21T19:55">19:55 – 20:30</time><span><a href="/artists/excision-detox-set/">Excision (Detox Set)</a><span class="also">Also here 2017, 2018, 2021, 2022, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-21T20:30">20:30 – 21:15</time><span><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2025-09-21T21:15">21:15 – 22:00</time><span><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2025-09-21T20:30">20:30 – 21:15</time><span><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></span></li>
+      <li><time datetime="2025-09-21T21:15">21:15 – 22:00</time><span><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2019, 2021–2024</span></span></li>
       <li><time datetime="2025-09-21T22:00">22:00 – 23:00</time><span>Dab The Sky (Dabin x Said The Sky)</span></li>
       <li><time datetime="2025-09-21T23:15">23:15 – 00:10</time><span><a href="/artists/rated-r/">Rated R</a><span class="also">Also here 2021, 2023, 2024</span></span></li>
       <li><time datetime="2025-09-21T00:10">00:10 – 01:05</time><span><a href="/artists/hurtbox/">Hurtbox</a><span class="also">Also here 2026</span></span></li>
@@ -396,12 +402,12 @@
       <li><time datetime="2025-09-21T15:30">15:30 – 16:15</time><span><a href="/artists/wraz/">Wraz.</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-09-21T18:45">18:45 – 19:40</time><span><a href="/artists/eater/">Eater</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-09-21T19:40">19:40 – 20:20</time><span><a href="/artists/mythm/">Mythm</a><span class="also">Also here 2022, 2026</span></span></li>
-      <li><time datetime="2025-09-21T20:20">20:20 – 21:00</time><span><a href="/artists/louiejayxx/">Louiejayxx</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
-      <li><time datetime="2025-09-21T21:00">21:00 – 21:40</time><span><a href="/artists/space-wizard/">Space Wizard</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-21T20:20">20:20 – 21:00</time><span><a href="/artists/louiejayxx/">Louiejayxx</a><span class="also">Also here 2021–2023</span></span></li>
+      <li><time datetime="2025-09-21T21:00">21:00 – 21:40</time><span><a href="/artists/space-wizard/">Space Wizard</a><span class="also">Also here 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-09-21T21:40">21:40 – 22:20</time><span><a href="/artists/ghengar/">Ghengar</a><span class="also">Also here 2023, 2026</span></span></li>
       <li><time datetime="2025-09-21T22:20">22:20 – 23:00</time><span><a href="/artists/saturna/">Saturna</a></span></li>
       <li><time datetime="2025-09-21T23:00">23:00 – 00:00</time><span><a href="/artists/gorillat/">GorillaT</a><span class="also">Also here 2024</span></span></li>
-      <li><time datetime="2025-09-21T00:00">00:00 – 00:45</time><span><a href="/artists/eliminate/">Eliminate</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-09-21T00:00">00:00 – 00:45</time><span><a href="/artists/eliminate/">Eliminate</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2025-09-21T00:45">00:45 – 02:55</time><span><a href="/artists/surprise-takeovers/">Surprise Takeovers</a><span class="also">Also here 2024</span></span></li>
     </ul>
     <h4>Forest</h4>
@@ -414,7 +420,7 @@
       <li><time datetime="2025-09-21T21:40">21:40 – 22:20</time><span><a href="/artists/badger/">Badger</a></span></li>
       <li><time datetime="2025-09-21T22:20">22:20 – 23:00</time><span><a href="/artists/nostalgix/">Nostalgix</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-09-21T23:00">23:00 – 00:00</time><span><a href="/artists/acraze/">Acraze</a><span class="also">Also here 2023</span></span></li>
-      <li><time datetime="2025-09-21T00:00">00:00 – 01:00</time><span><a href="/artists/stumpi/">Stumpi</a><span class="also">Also here 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-09-21T00:00">00:00 – 01:00</time><span><a href="/artists/stumpi/">Stumpi</a><span class="also">Also here 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-09-21T01:00">01:00 – 02:00</time><span><a href="/artists/deadroom/">Deadroom</a></span></li>
       <li><time datetime="2025-09-21T02:00">02:00 – 03:00</time><span><a href="/artists/jstjr/">Jstjr</a></span></li>
     </ul>
@@ -453,90 +459,90 @@
       <li><a href="/artists/alleycvt/">Alleycvt</a><span class="also">Also here 2023, 2026</span></li>
       <li><a href="/artists/andy-c/">Andy C</a></li>
       <li><a href="/artists/armnhmr/">ARMNHMR</a><span class="also">Also here 2021, 2023, 2026</span></li>
-      <li><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2019, 2021–2024</span></li>
       <li><a href="/artists/audiofreq/">Audiofreq</a><span class="also">Also here 2023, 2026</span></li>
       <li><a href="/artists/badger/">Badger</a></li>
       <li><a href="/artists/badklaat/">Badklaat</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/badvoid/">BADVOID</a></li>
-      <li><a href="/artists/barely-alive/">Barely Alive</a><span class="also">Also here 2017, 2021, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/barely-alive/">Barely Alive</a><span class="also">Also here 2017, 2021–2023, 2026</span></li>
       <li><a href="/artists/bella-renee/">Bella Renee</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/benda/">Benda</a><span class="also">Also here 2023, 2024, 2026</span></li>
       <li><a href="/artists/bijou/">Bijou</a><span class="also">Also here 2021, 2023</span></li>
       <li>Blossom (DnB Set)</li>
       <li><a href="/artists/bommer/">Bommer</a><span class="also">Also here 2019, 2021, 2023</span></li>
-      <li><a href="/artists/boogie-t/">Boogie T</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/brainrack/">Brainrack</a><span class="also">Also here 2021, 2022, 2023, 2026</span></li>
-      <li><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/boogie-t/">Boogie T</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></li>
+      <li><a href="/artists/brainrack/">Brainrack</a><span class="also">Also here 2021–2023, 2026</span></li>
+      <li><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021–2024, 2026</span></li>
       <li><a href="/artists/canabliss/">Canabliss</a><span class="also">Also here 2024, 2026</span></li>
       <li><a href="/artists/chmura/">Chmura</a></li>
       <li><a href="/artists/codd-dubz/">Codd Dubz</a><span class="also">Also here 2019, 2021, 2022, 2024, 2026</span></li>
       <li><a href="/artists/control-freak/">Control Freak</a><span class="also">Also here 2021, 2024</span></li>
       <li><a href="/artists/crankdat/">Crankdat</a><span class="also">Also here 2024, 2026</span></li>
-      <li><a href="/artists/crystal-skies/">Crystal Skies</a><span class="also">Also here 2021, 2022, 2023, 2026</span></li>
-      <li><a href="/artists/cyclops/">Cyclops</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/crystal-skies/">Crystal Skies</a><span class="also">Also here 2021–2023, 2026</span></li>
+      <li><a href="/artists/cyclops/">Cyclops</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li>Dab The Sky (Dabin x Said The Sky)</li>
       <li>Daggz</li>
       <li><a href="/artists/deadroom/">Deadroom</a></li>
       <li><a href="/artists/decimate/">Decimate</a><span class="also">Also here 2022, 2024</span></li>
       <li><a href="/artists/deucez/">Deucez</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/dieselboy/">Dieselboy</a><span class="also">Also here 2017, 2021, 2022, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/dieselboy/">Dieselboy</a><span class="also">Also here 2017, 2021–2024, 2026</span></li>
+      <li><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></li>
       <li><a href="/artists/distinct-motive/">Distinct Motive</a><span class="also">Also here 2024, 2026</span></li>
       <li><a href="/artists/domina/">Domina</a></li>
       <li><a href="/artists/dr-ushuu/">Dr. Ushuu</a><span class="also">Also here 2026</span></li>
       <li>Dreamtakers</li>
-      <li><a href="/artists/drinkurwater/">Drinkurwater</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/drinkurwater/">Drinkurwater</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/eater/">Eater</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/eazybaked/">EAZYBAKED</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/eddie/">Eddie</a></li>
       <li><a href="/artists/effin/">Effin</a><span class="also">Also here 2023, 2024, 2026</span></li>
-      <li><a href="/artists/eliminate/">Eliminate</a><span class="also">Also here 2021, 2022, 2023</span></li>
-      <li><a href="/artists/emorfik/">Emorfik</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/eliminate/">Eliminate</a><span class="also">Also here 2021–2023</span></li>
+      <li><a href="/artists/emorfik/">Emorfik</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/eptic/">Eptic</a><span class="also">Also here 2018, 2019, 2022, 2026</span></li>
-      <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></li>
       <li><a href="/artists/excision-detox-set/">Excision (Detox Set)</a><span class="also">Also here 2017, 2018, 2021, 2022, 2024, 2026</span></li>
       <li>Excision B2B Subtronics</li>
       <li>Excision presents Production Team Takeover</li>
       <li><a href="/artists/fairlane/">Fairlane</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/focuss/">Focuss</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/freaky/">Freaky</a><span class="also">Also here 2021, 2022</span></li>
-      <li><a href="/artists/funtcase/">Funtcase</a><span class="also">Also here 2017, 2018, 2019, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/funtcase/">Funtcase</a><span class="also">Also here 2017–2019, 2023, 2024, 2026</span></li>
       <li><a href="/artists/g-rex/">G-Rex</a><span class="also">Also here 2018, 2019, 2021, 2023, 2024</span></li>
       <li><a href="/artists/ghengar/">Ghengar</a><span class="also">Also here 2023, 2026</span></li>
       <li><a href="/artists/ghost-in-real-life/">Ghost In Real Life</a><span class="also">Also here 2022, 2024</span></li>
       <li>Good Times Ahead (Trap Set)</li>
       <li><a href="/artists/gorillat/">GorillaT</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/gunpoint/">Gunpoint</a></li>
-      <li><a href="/artists/hairitage/">Hairitage</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/hairitage/">Hairitage</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li><a href="/artists/hamro/">Hamro</a><span class="also">Also here 2024</span></li>
-      <li>He$h<span class="also">Also here 2018, 2019, 2021, 2022, 2023</span></li>
+      <li>He$h<span class="also">Also here 2018, 2019, 2021–2023</span></li>
       <li><a href="/artists/hedex/">Hedex</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/hekler/">Hekler</a><span class="also">Also here 2019, 2022, 2024</span></li>
       <li><a href="/artists/hexxa/">Hexxa</a></li>
       <li>Humansion</li>
       <li><a href="/artists/hurtbox/">Hurtbox</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/hvdes/">Hvdes</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/hydraulix/">Hydraulix</a><span class="also">Also here 2019, 2021, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/hydraulix/">Hydraulix</a><span class="also">Also here 2019, 2021–2023, 2026</span></li>
       <li>Illenium (Sunset Set)</li>
-      <li><a href="/artists/infekt/">Infekt</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/infekt/">Infekt</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/inzo/">Inzo</a><span class="also">Also here 2021, 2024</span></li>
       <li><a href="/artists/ivory/">Ivory</a><span class="also">Also here 2024, 2026</span></li>
       <li>Ivy Lab (DnB Set)<span class="also">Also here 2023</span></li>
-      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li><a href="/artists/jkyl-and-hyde/">Jkyl &amp; Hyde</a><span class="also">Also here 2019, 2021, 2023, 2024, 2026</span></li>
       <li><a href="/artists/jon-casey/">Jon Casey</a><span class="also">Also here 2023, 2024</span></li>
       <li><a href="/artists/josh-teed/">Josh Teed</a><span class="also">Also here 2024, 2026</span></li>
       <li><a href="/artists/jstjr/">Jstjr</a></li>
       <li><a href="/artists/justin-hawkes/">Justin Hawkes</a><span class="also">Also here 2022, 2024</span></li>
-      <li><a href="/artists/kliptic/">Kliptic</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/kliptic/">Kliptic</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/koan-sound/">Koan Sound</a></li>
-      <li><a href="/artists/kompany/">Kompany</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2026</span></li>
-      <li><a href="/artists/layz/">Layz</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/kompany/">Kompany</a><span class="also">Also here 2017–2019, 2021–2023, 2026</span></li>
+      <li><a href="/artists/layz/">Layz</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li><a href="/artists/lazrus/">Lazrus</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/leotrix/">Leotrix</a><span class="also">Also here 2022, 2024, 2026</span></li>
-      <li><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li><a href="/artists/liquid-smoak/">Liquid Smoak</a></li>
-      <li><a href="/artists/louiejayxx/">Louiejayxx</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/louiejayxx/">Louiejayxx</a><span class="also">Also here 2021–2023</span></li>
       <li>LSZEE (LSDREAM x Clozee)</li>
       <li><a href="/artists/lyny/">Lyny</a><span class="also">Also here 2022, 2023, 2026</span></li>
       <li><a href="/artists/m-stic/">M?stic</a></li>
@@ -545,7 +551,7 @@
       <li><a href="/artists/mashbit/">Mashbit</a></li>
       <li>Medicine Place</li>
       <li>Mersiv B2B Smoakland</li>
-      <li><a href="/artists/midnight-tyrannosaurus/">Midnight Tyrannosaurus</a><span class="also">Also here 2017, 2018, 2019</span></li>
+      <li><a href="/artists/midnight-tyrannosaurus/">Midnight Tyrannosaurus</a><span class="also">Also here 2017–2019</span></li>
       <li><a href="/artists/modestep/">Modestep</a><span class="also">Also here 2018, 2021</span></li>
       <li><a href="/artists/moody-good/">Moody Good</a></li>
       <li><a href="/artists/murdock/">Murdock</a></li>
@@ -561,15 +567,15 @@
       <li><a href="/artists/one-true-god/">One True God</a><span class="also">Also here 2022, 2023</span></li>
       <li><a href="/artists/peekaboo/">Peekaboo</a><span class="also">Also here 2018, 2019, 2021, 2023</span></li>
       <li><a href="/artists/perry-wayne/">Perry Wayne</a><span class="also">Also here 2021, 2023</span></li>
-      <li><a href="/artists/phaseone/">PhaseOne</a><span class="also">Also here 2017, 2018, 2019, 2021, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/phaseone/">PhaseOne</a><span class="also">Also here 2017–2019, 2021, 2023, 2024, 2026</span></li>
       <li>Phocust</li>
       <li><a href="/artists/prosecute/">Prosecute</a><span class="also">Also here 2024, 2026</span></li>
       <li><a href="/artists/pushing-daizies/">Pushing Daizies</a></li>
       <li><a href="/artists/pyke/">Pyke</a></li>
       <li><a href="/artists/rated-r/">Rated R</a><span class="also">Also here 2021, 2023, 2024</span></li>
       <li><a href="/artists/ravenscoon/">Ravenscoon</a><span class="also">Also here 2023, 2026</span></li>
-      <li><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/reaper/">Reaper</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021–2024, 2026</span></li>
+      <li><a href="/artists/reaper/">Reaper</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li><a href="/artists/rezz/">Rezz</a><span class="also">Also here 2017, 2018, 2022</span></li>
       <li><a href="/artists/riot/">Riot</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/riot-ten/">Riot Ten</a><span class="also">Also here 2018, 2022, 2023, 2026</span></li>
@@ -581,24 +587,24 @@
       <li><a href="/artists/shanghai-doom/">Shanghai Doom</a><span class="also">Also here 2022, 2023</span></li>
       <li><a href="/artists/shiverz/">Shiverz</a></li>
       <li><a href="/artists/simula/">Simula</a></li>
-      <li><a href="/artists/sippy/">Sippy</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/sippy/">Sippy</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li>Slander (Sunset Set)</li>
       <li><a href="/artists/smith/">Smith.</a><span class="also">Also here 2022, 2023</span></li>
-      <li><a href="/artists/sodown/">SoDown</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/sodown/">SoDown</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/sota/">Sota</a></li>
       <li><a href="/artists/space-laces/">Space Laces</a><span class="also">Also here 2017, 2018, 2021, 2022, 2026</span></li>
-      <li><a href="/artists/space-wizard/">Space Wizard</a><span class="also">Also here 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/space-wizard/">Space Wizard</a><span class="also">Also here 2021–2024, 2026</span></li>
       <li>Stoned to Death (Stoned Level x Muerte)</li>
       <li><a href="/artists/stooki-sound/">Stööki Sound</a><span class="also">Also here 2022, 2023</span></li>
-      <li><a href="/artists/stumpi/">Stumpi</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/stumpi/">Stumpi</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/subfiltronik/">Subfiltronik</a><span class="also">Also here 2024</span></li>
-      <li><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2017–2019, 2021–2024, 2026</span></li>
       <li><a href="/artists/sully/">Sully</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/superave/">SuperAve.</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/surprise-takeovers/">Surprise Takeovers</a><span class="also">Also here 2024</span></li>
       <li>SVDDEN DEATH Presents: VOYD</li>
-      <li><a href="/artists/tape-b/">Tape B</a><span class="also">Also here 2022, 2023, 2024</span></li>
-      <li><a href="/artists/the-arcturians/">The Arcturians</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/tape-b/">Tape B</a><span class="also">Also here 2022–2024</span></li>
+      <li><a href="/artists/the-arcturians/">The Arcturians</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/tisoki/">Tisoki</a><span class="also">Also here 2019, 2022, 2026</span></li>
       <li><a href="/artists/twopercent/">Twopercent</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/tynan/">Tynan</a><span class="also">Also here 2019, 2026</span></li>
@@ -612,12 +618,12 @@
       <li><a href="/artists/wiley/">Wiley</a><span class="also">Also here 2023, 2026</span></li>
       <li>Witching Hour (Vampa x Jeanie)</li>
       <li><a href="/artists/wonkywilla/">WonkyWilla</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/wooli/">Wooli</a><span class="also">Also here 2017, 2018, 2019, 2021, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/wooli/">Wooli</a><span class="also">Also here 2017–2019, 2021–2024</span></li>
       <li><a href="/artists/wraz/">Wraz.</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/wreckno/">Wreckno</a></li>
       <li><a href="/artists/yetep/">yetep</a><span class="also">Also here 2021, 2022, 2024, 2026</span></li>
       <li><a href="/artists/yosuf/">Yosuf</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/zingara/">Zingara</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/zingara/">Zingara</a><span class="also">Also here 2022–2024, 2026</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">
@@ -652,7 +658,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-08.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/lostlands25/" rel="nofollow noopener">Lost Lands 2025 Line-Up</a></li>
     </ul>
@@ -660,7 +666,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-17">2026-12-17</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

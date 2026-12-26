@@ -633,8 +633,8 @@ function LandingPosterWall({ ordered, now, plus, onEnter }) {
 // can actually walk into, each as its ledger photo (data/festival-art.js
 // `card`), swipeable, with how soon it starts. Only enterable festivals with a
 // card are shown: a locked or art-less festival stays in Browse below, which
-// still lists every festival exactly once. A licensed photo carries the shared
-// PhotoCredit under its card (a link cannot live inside the card's button).
+// still lists every festival exactly once. Its photographer is named on
+// photo-credits.html.
 function _spotlightWhen(entry, now) {
   const phase = typeof _festivalPhase === "function" ? _festivalPhase(entry, now) : "upcoming";
   if (phase === "live") return { live: true, label: "Happening now" };
@@ -683,9 +683,6 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
           // Full name without the trailing year: "DWP" or "LAN" means nothing
           // to someone who has not been yet. Long names step down a size.
           const spotTitle = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
-          const credit = rec.author && rec.licenseId && rec.licenseUrl
-            ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-            : null;
           return (
             <div key={c.id} className="spot-item" style={{ animationDelay: `${Math.min(i, 5) * 70}ms` }}>
               <button
@@ -704,9 +701,6 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
                   <span className="spot-meta">{c.location}{c.dates ? " · " + c.dates : ""}</span>
                 </span>
               </button>
-              {credit && typeof PhotoCredit === "function" && (
-                <PhotoCredit className="spot-credit" credit={credit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-              )}
             </div>
           );
         })}
@@ -964,6 +958,7 @@ function GeneralLandingScreen({ state, setState }) {
   return (
     <Screen bg="var(--paper)">
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
+        <div className="np-clock" aria-hidden="true" />
         <div className="lp-sheet">
         <LandingNight>
         <header className="np-head lp-head">
@@ -1066,6 +1061,7 @@ function GeneralLandingScreen({ state, setState }) {
             )}
             <a href="https://plursky.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
             <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer">Terms</a>
+            <a href="https://plursky.com/photo-credits.html" target="_blank" rel="noopener noreferrer" data-photo-credits-link>Photo credits</a>
             <a href="mailto:hello@plursky.com">Contact</a>
           </nav>
           <span className="np-mono">Plursky · every festival, one look</span>

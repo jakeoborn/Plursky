@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -210,8 +216,8 @@
     <h4>Carl Cox &amp; Friends</h4>
     <ul class="sets">
       <li><time datetime="2011-03-25T16:00">16:00 – 20:30</time><span>Laurent Garnier (Live)</span></li>
-      <li><time datetime="2011-03-25T20:30">20:30 – 22:00</time><span><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2012, 2014, 2015, 2016, 2019</span></span></li>
-      <li><time datetime="2011-03-25T22:00">22:00 – 00:00</time><span><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-25T20:30">20:30 – 22:00</time><span><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2012, 2014–2016, 2019</span></span></li>
+      <li><time datetime="2011-03-25T22:00">22:00 – 00:00</time><span><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2010, 2012–2019, 2022, 2023, 2025, 2026</span></span></li>
     </ul>
     <h4>Heineken Dome</h4>
     <ul class="sets">
@@ -220,7 +226,7 @@
       <li><time datetime="2011-03-25T18:00">18:00 – 19:00</time><span><a href="/artists/sultan-and-ned-shepard/">Sultan &amp; Ned Shepard</a></span></li>
       <li><time datetime="2011-03-25T19:00">19:00 – 20:00</time><span><a href="/artists/porter-robinson/">Porter Robinson</a><span class="also">Also here 2012, 2013, 2015</span></span></li>
       <li><time datetime="2011-03-25T20:00">20:00 – 21:00</time><span><a href="/artists/sander-kleinenberg/">Sander Kleinenberg</a><span class="also">Also here 2010, 2013, 2017</span></span></li>
-      <li><time datetime="2011-03-25T21:00">21:00 – 22:00</time><span><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2019, 2023, 2025</span></span></li>
+      <li><time datetime="2011-03-25T21:00">21:00 – 22:00</time><span><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2012–2014, 2016, 2017, 2019, 2023, 2025</span></span></li>
       <li><time datetime="2011-03-25T22:00">22:00 – 23:00</time><span><a href="/artists/renato-ratier/">Renato Ratier</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-03-25T23:00">23:00 – 00:00</time><span><a href="/artists/ferris/">Ferris</a><span class="also">Also here 2010</span></span></li>
     </ul>
@@ -238,13 +244,13 @@
     <ul class="sets">
       <li><time datetime="2011-03-25T16:00">16:00 – 16:45</time><span><a href="/artists/cato-k/">Cato K</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-03-25T16:45">16:45 – 17:20</time><span>Dimitri Kneppers</span></li>
-      <li><time datetime="2011-03-25T17:20">17:20 – 18:20</time><span><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023</span></span></li>
+      <li><time datetime="2011-03-25T17:20">17:20 – 18:20</time><span><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2010, 2012–2019, 2023</span></span></li>
       <li><time datetime="2011-03-25T18:20">18:20 – 19:30</time><span><a href="/artists/benny-benassi/">Benny Benassi</a><span class="also">Also here 2010, 2012, 2013, 2018</span></span></li>
       <li><time datetime="2011-03-25T19:30">19:30 – 20:15</time><span>Erasure</span></li>
       <li><time datetime="2011-03-25T20:15">20:15 – 21:10</time><span><a href="/artists/duran-duran/">Duran Duran</a></span></li>
       <li><time datetime="2011-03-25T21:10">21:10 – 21:30</time><span><a href="/artists/tinie-tempah/">Tinie Tempah</a></span></li>
       <li><time datetime="2011-03-25T21:30">21:30 – 22:30</time><span>Pendulum (Live)<span class="also">Also here 2025</span></span></li>
-      <li><time datetime="2011-03-25T22:30">22:30 – 00:00</time><span><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2011-03-25T22:30">22:30 – 00:00</time><span><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2010, 2012–2015, 2017–2019, 2022, 2023, 2025</span></span></li>
     </ul>
     <h4>Root Society</h4>
     <ul class="sets">
@@ -261,7 +267,7 @@
     <ul class="sets">
       <li><time datetime="2011-03-25T16:00">16:00 – 17:00</time><span>Twelvetones</span></li>
       <li><time datetime="2011-03-25T17:00">17:00 – 18:00</time><span>DJ KOO (KR)</span></li>
-      <li><time datetime="2011-03-25T18:00">18:00 – 19:00</time><span><a href="/artists/cedric-gervais/">Cedric Gervais</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2011-03-25T18:00">18:00 – 19:00</time><span><a href="/artists/cedric-gervais/">Cedric Gervais</a><span class="also">Also here 2012–2019, 2022, 2023</span></span></li>
       <li><time datetime="2011-03-25T19:00">19:00 – 20:00</time><span><a href="/artists/sidney-samson/">Sidney Samson</a><span class="also">Also here 2010, 2012, 2013</span></span></li>
       <li><time datetime="2011-03-25T20:00">20:00 – 21:00</time><span><a href="/artists/martin-solveig/">Martin Solveig</a><span class="also">Also here 2012, 2013, 2017</span></span></li>
       <li><time datetime="2011-03-25T21:00">21:00 – 22:00</time><span><a href="/artists/avicii/">Avicii</a><span class="also">Also here 2012, 2013, 2015, 2016</span></span></li>
@@ -277,17 +283,17 @@
     <h4>Carl Cox &amp; Friends</h4>
     <ul class="sets">
       <li><time datetime="2011-03-26T12:00">12:00 – 14:00</time><span><a href="/artists/yousef/">Yousef</a><span class="also">Also here 2010, 2012, 2013, 2015, 2019</span></span></li>
-      <li><time datetime="2011-03-26T14:00">14:00 – 15:00</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2010, 2012, 2013, 2015, 2017, 2018, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-03-26T15:00">15:00 – 17:00</time><span><a href="/artists/afrojack/">AFROJACK</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-03-26T17:00">17:00 – 19:00</time><span><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023</span></span></li>
+      <li><time datetime="2011-03-26T14:00">14:00 – 15:00</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2010, 2012, 2013, 2015, 2017, 2018, 2024–2026</span></span></li>
+      <li><time datetime="2011-03-26T15:00">15:00 – 17:00</time><span><a href="/artists/afrojack/">AFROJACK</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></span></li>
+      <li><time datetime="2011-03-26T17:00">17:00 – 19:00</time><span><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2010, 2012–2019, 2023</span></span></li>
       <li><time datetime="2011-03-26T19:00">19:00 – 21:00</time><span><a href="/artists/moby/">Moby</a></span></li>
-      <li><time datetime="2011-03-26T21:00">21:00 – 00:00</time><span><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-26T21:00">21:00 – 00:00</time><span><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2010, 2012–2019, 2022, 2023, 2025, 2026</span></span></li>
     </ul>
     <h4>Heineken Dome</h4>
     <ul class="sets">
       <li><time datetime="2011-03-26T12:00">12:00 – 13:00</time><span><a href="/artists/dj-m3/">DJ M3</a></span></li>
       <li><time datetime="2011-03-26T13:00">13:00 – 14:00</time><span><a href="/artists/shit-robot/">Shit Robot</a></span></li>
-      <li><time datetime="2011-03-26T14:00">14:00 – 15:00</time><span><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2011-03-26T14:00">14:00 – 15:00</time><span><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2012–2015, 2017–2019, 2022–2024, 2026</span></span></li>
       <li><time datetime="2011-03-26T15:00">15:00 – 16:00</time><span><a href="/artists/adrian-lux/">Adrian Lux</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2011-03-26T16:00">16:00 – 17:00</time><span>Dirty Vegas (DJ Set)</span></li>
       <li><time datetime="2011-03-26T17:00">17:00 – 18:00</time><span><a href="/artists/classixx/">Classixx</a><span class="also">Also here 2013</span></span></li>
@@ -312,15 +318,15 @@
     </ul>
     <h4>Main Stage</h4>
     <ul class="sets">
-      <li><time datetime="2011-03-26T12:00">12:00 – 12:30</time><span><a href="/artists/riotgear/">RioTgeaR</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2011-03-26T12:00">12:00 – 12:30</time><span><a href="/artists/riotgear/">RioTgeaR</a><span class="also">Also here 2012–2019</span></span></li>
       <li><time datetime="2011-03-26T12:30">12:30 – 13:15</time><span><a href="/artists/jerome-isma-ae/">Jerome Isma-Ae</a><span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2011-03-26T13:15">13:15 – 14:15</time><span><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2018, 2019</span></span></li>
+      <li><time datetime="2011-03-26T13:15">13:15 – 14:15</time><span><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2010, 2012–2015, 2018, 2019</span></span></li>
       <li><time datetime="2011-03-26T14:15">14:15 – 15:15</time><span><a href="/artists/hernan-cattaneo/">Hernan Cattaneo</a></span></li>
       <li><time datetime="2011-03-26T15:15">15:15 – 16:15</time><span>Sander Kleinenberg (Live)</span></li>
       <li><time datetime="2011-03-26T16:15">16:15 – 17:15</time><span><a href="/artists/avicii/">Avicii</a><span class="also">Also here 2012, 2013, 2015, 2016</span></span></li>
-      <li><time datetime="2011-03-26T17:15">17:15 – 18:15</time><span><a href="/artists/afrojack/">AFROJACK</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2011-03-26T18:15">18:15 – 19:15</time><span><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2010, 2012, 2013, 2014, 2016, 2018</span></span></li>
-      <li><time datetime="2011-03-26T19:15">19:15 – 20:45</time><span><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-26T17:15">17:15 – 18:15</time><span><a href="/artists/afrojack/">AFROJACK</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></span></li>
+      <li><time datetime="2011-03-26T18:15">18:15 – 19:15</time><span><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2010, 2012–2014, 2016, 2018</span></span></li>
+      <li><time datetime="2011-03-26T19:15">19:15 – 20:45</time><span><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></span></li>
       <li><time datetime="2011-03-26T20:45">20:45 – 22:30</time><span><a href="/artists/underworld/">Underworld</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2011-03-26T22:30">22:30 – 00:00</time><span><a href="/artists/deadmau5/">deadmau5</a><span class="also">Also here 2010, 2013, 2014, 2016, 2025</span></span></li>
     </ul>
@@ -338,14 +344,14 @@
       <li><time datetime="2011-03-26T20:30">20:30 – 21:30</time><span><a href="/artists/rusko/">Rusko</a><span class="also">Also here 2010, 2013</span></span></li>
       <li><time datetime="2011-03-26T21:30">21:30 – 22:30</time><span><a href="/artists/andy-c-and-mc-gq/">Andy C &amp; MC GQ</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-03-26T22:30">22:30 – 23:15</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2015, 2024, 2026</span></span></li>
-      <li><time datetime="2011-03-26T23:15">23:15 – 00:00</time><span><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012, 2013, 2014, 2017</span></span></li>
+      <li><time datetime="2011-03-26T23:15">23:15 – 00:00</time><span><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012–2014, 2017</span></span></li>
     </ul>
     <h4>UMF Ibiza Root Society</h4>
     <ul class="sets">
       <li><time datetime="2011-03-26T12:00">12:00 – 13:00</time><span><a href="/artists/donald-glaude/">Donald Glaude</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-03-26T13:00">13:00 – 14:00</time><span>Filthy Rich</span></li>
       <li><time datetime="2011-03-26T14:00">14:00 – 14:55</time><span><a href="/artists/camilo-franco/">Camilo Franco</a><span class="also">Also here 2013, 2015, 2016</span></span></li>
-      <li><time datetime="2011-03-26T14:55">14:55 – 15:45</time><span><a href="/artists/elio-riso/">Elio Riso</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2011-03-26T14:55">14:55 – 15:45</time><span><a href="/artists/elio-riso/">Elio Riso</a><span class="also">Also here 2010, 2012–2019, 2022, 2023</span></span></li>
       <li><time datetime="2011-03-26T15:45">15:45 – 16:45</time><span>Detroit Grand Pubahs</span></li>
       <li><time datetime="2011-03-26T16:45">16:45 – 17:30</time><span><a href="/artists/tim-green/">Tim Green</a></span></li>
       <li><time datetime="2011-03-26T17:30">17:30 – 18:30</time><span><a href="/artists/mowgli/">Mowgli</a></span></li>
@@ -375,7 +381,7 @@
       <li><time datetime="2011-03-27T19:00">19:00 – 20:00</time><span><a href="/artists/harvard-bass/">Harvard Bass</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2011-03-27T20:00">20:00 – 21:00</time><span><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2013, 2015, 2019, 2022</span></span></li>
       <li><time datetime="2011-03-27T21:00">21:00 – 22:00</time><span><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2012, 2013, 2015, 2016, 2019, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2011-03-27T22:00">22:00 – 23:00</time><span><a href="/artists/umek/">UMEK</a><span class="also">Also here 2010, 2013, 2014, 2015</span></span></li>
+      <li><time datetime="2011-03-27T22:00">22:00 – 23:00</time><span><a href="/artists/umek/">UMEK</a><span class="also">Also here 2010, 2013–2015</span></span></li>
       <li><time datetime="2011-03-27T23:00">23:00 – 00:00</time><span>EDX<span class="also">Also here 2015</span></span></li>
     </ul>
     <h4>Live Stage</h4>
@@ -384,23 +390,23 @@
       <li><time datetime="2011-03-27T14:30">14:30 – 15:30</time><span>Hybrid (Live)</span></li>
       <li><time datetime="2011-03-27T16:00">16:00 – 17:00</time><span><a href="/artists/the-disco-biscuits/">The Disco Biscuits</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-03-27T17:30">17:30 – 18:30</time><span><a href="/artists/fake-blood/">Fake Blood</a><span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2011-03-27T18:30">18:30 – 19:30</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2010, 2012, 2013, 2015, 2017, 2018, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-27T18:30">18:30 – 19:30</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2010, 2012, 2013, 2015, 2017, 2018, 2024–2026</span></span></li>
       <li><time datetime="2011-03-27T20:00">20:00 – 21:00</time><span><a href="/artists/crystal-castles/">Crystal Castles</a><span class="also">Also here 2013, 2016</span></span></li>
       <li><time datetime="2011-03-27T21:30">21:30 – 22:30</time><span><a href="/artists/mstrkrft/">MSTRKRFT</a></span></li>
       <li><time datetime="2011-03-27T22:45">22:45 – 23:30</time><span>Sub Focus (Live)<span class="also">Also here 2014</span></span></li>
-      <li><time datetime="2011-03-27T23:35">23:35 – 00:00</time><span><a href="/artists/afrobeta/">Afrobeta</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-27T23:35">23:35 – 00:00</time><span><a href="/artists/afrobeta/">Afrobeta</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></span></li>
     </ul>
     <h4>Main Stage</h4>
     <ul class="sets">
-      <li><time datetime="2011-03-27T12:00">12:00 – 12:30</time><span><a href="/artists/nate-campbell/">Nate Campbell</a><span class="also">Also here 2010, 2012, 2013, 2014, 2017, 2018</span></span></li>
+      <li><time datetime="2011-03-27T12:00">12:00 – 12:30</time><span><a href="/artists/nate-campbell/">Nate Campbell</a><span class="also">Also here 2010, 2012–2014, 2017, 2018</span></span></li>
       <li><time datetime="2011-03-27T12:30">12:30 – 13:15</time><span>Dirty Vegas (Live)</span></li>
       <li><time datetime="2011-03-27T13:30">13:30 – 14:45</time><span>BT<span class="also">Also here 2017</span></span></li>
       <li><time datetime="2011-03-27T14:45">14:45 – 15:45</time><span><a href="/artists/robbie-rivera/">Robbie Rivera</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-03-27T15:45">15:45 – 17:00</time><span><a href="/artists/wolfgang-gartner/">Wolfgang Gartner</a><span class="also">Also here 2010, 2012, 2013</span></span></li>
-      <li><time datetime="2011-03-27T17:00">17:00 – 18:15</time><span><a href="/artists/laidback-luke/">Laidback Luke</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2026</span></span></li>
+      <li><time datetime="2011-03-27T17:00">17:00 – 18:15</time><span><a href="/artists/laidback-luke/">Laidback Luke</a><span class="also">Also here 2010, 2012–2018, 2026</span></span></li>
       <li><time datetime="2011-03-27T18:15">18:15 – 19:15</time><span><a href="/artists/will-i-am/">will.i.am</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-03-27T19:15">19:15 – 20:45</time><span>Erick Morillo (Live)</span></li>
-      <li><time datetime="2011-03-27T20:45">20:45 – 22:30</time><span><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2011-03-27T20:45">20:45 – 22:30</time><span><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2010, 2012–2019, 2022–2024</span></span></li>
       <li><time datetime="2011-03-27T22:30">22:30 – 00:00</time><span>The Chemical Brothers (Live)</span></li>
     </ul>
     <h4>Tower of Ultra</h4>
@@ -411,7 +417,7 @@
       <li><time datetime="2011-03-27T14:30">14:30 – 15:30</time><span><a href="/artists/daedelus/">Daedelus</a></span></li>
       <li><time datetime="2011-03-27T15:30">15:30 – 16:30</time><span><a href="/artists/ed-rush-and-optical/">Ed Rush &amp; Optical</a></span></li>
       <li><time datetime="2011-03-27T16:30">16:30 – 17:30</time><span><a href="/artists/dieselboy/">Dieselboy</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2011-03-27T17:30">17:30 – 18:30</time><span><a href="/artists/12th-planet/">12th Planet</a><span class="also">Also here 2012, 2013, 2014, 2015</span></span></li>
+      <li><time datetime="2011-03-27T17:30">17:30 – 18:30</time><span><a href="/artists/12th-planet/">12th Planet</a><span class="also">Also here 2012–2015</span></span></li>
       <li><time datetime="2011-03-27T18:30">18:30 – 19:30</time><span><a href="/artists/super-mash-bros/">Super Mash Bros.</a></span></li>
       <li><time datetime="2011-03-27T19:30">19:30 – 20:30</time><span><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2012, 2015, 2025</span></span></li>
       <li><time datetime="2011-03-27T20:45">20:45 – 22:00</time><span><a href="/artists/the-glitch-mob/">The Glitch Mob</a><span class="also">Also here 2010, 2014</span></span></li>
@@ -422,19 +428,19 @@
     <ul class="sets">
       <li><time datetime="2011-03-27T12:00">12:00 – 13:00</time><span><a href="/artists/marcus-schossow/">Marcus Schössow</a><span class="also">Also here 2012, 2015</span></span></li>
       <li><time datetime="2011-03-27T13:00">13:00 – 14:30</time><span><a href="/artists/alex-m-o-r-p-h/">Alex M.O.R.P.H.</a></span></li>
-      <li><time datetime="2011-03-27T14:30">14:30 – 16:00</time><span><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="also">Also here 2012, 2013, 2014, 2019</span></span></li>
+      <li><time datetime="2011-03-27T14:30">14:30 – 16:00</time><span><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="also">Also here 2012–2014, 2019</span></span></li>
       <li><time datetime="2011-03-27T16:00">16:00 – 17:30</time><span><a href="/artists/gareth-emery/">Gareth Emery</a><span class="also">Also here 2010, 2012, 2014, 2022, 2023</span></span></li>
       <li><time datetime="2011-03-27T17:30">17:30 – 19:00</time><span><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="also">Also here 2012, 2013, 2023</span></span></li>
-      <li><time datetime="2011-03-27T19:00">19:00 – 21:00</time><span><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-27T19:00">19:00 – 21:00</time><span><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></span></li>
       <li><time datetime="2011-03-27T21:00">21:00 – 22:30</time><span>ATB<span class="also">Also here 2010, 2012, 2013</span></span></li>
-      <li><time datetime="2011-03-27T22:30">22:30 – 00:00</time><span><a href="/artists/sander-van-doorn/">Sander van Doorn</a><span class="also">Also here 2010, 2012, 2013, 2014, 2022</span></span></li>
+      <li><time datetime="2011-03-27T22:30">22:30 – 00:00</time><span><a href="/artists/sander-van-doorn/">Sander van Doorn</a><span class="also">Also here 2010, 2012–2014, 2022</span></span></li>
     </ul>
     <h4>UMF Brasil Root Society</h4>
     <ul class="sets">
       <li><time datetime="2011-03-27T12:00">12:00 – 13:00</time><span><a href="/artists/lazy-rich/">Lazy Rich</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-03-27T13:00">13:00 – 14:00</time><span><a href="/artists/la-riots/">LA Riots</a></span></li>
       <li><time datetime="2011-03-27T14:00">14:00 – 15:00</time><span><a href="/artists/will-bailey/">Will Bailey</a></span></li>
-      <li><time datetime="2011-03-27T15:00">15:00 – 16:00</time><span><a href="/artists/rodrigo-vieira/">Rodrigo Vieira</a><span class="also">Also here 2010, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-03-27T15:00">15:00 – 16:00</time><span><a href="/artists/rodrigo-vieira/">Rodrigo Vieira</a><span class="also">Also here 2010, 2013, 2014, 2016–2019, 2022–2026</span></span></li>
       <li><time datetime="2011-03-27T16:00">16:00 – 17:00</time><span><a href="/artists/pleasurekraft/">Pleasurekraft</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2011-03-27T17:00">17:00 – 18:00</time><span><a href="/artists/john-dahlback/">John Dahlbäck</a></span></li>
       <li><time datetime="2011-03-27T18:00">18:00 – 19:00</time><span>Steve Porter</span></li>
@@ -454,15 +460,15 @@
     <h2 id="lineup-h">Ultra Miami 2011 lineup</h2>
     <p class="note">168 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
-      <li><a href="/artists/12th-planet/">12th Planet</a><span class="also">Also here 2012, 2013, 2014, 2015</span></li>
+      <li><a href="/artists/12th-planet/">12th Planet</a><span class="also">Also here 2012–2015</span></li>
       <li><a href="/artists/ac-slater/">AC Slater</a><span class="also">Also here 2015, 2016, 2019</span></li>
       <li><a href="/artists/adrian-lux/">Adrian Lux</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/afrobeta/">Afrobeta</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/afrojack/">AFROJACK</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/afrobeta/">Afrobeta</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></li>
+      <li><a href="/artists/afrojack/">AFROJACK</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></li>
       <li><a href="/artists/alex-gaudino/">Alex Gaudino</a><span class="also">Also here 2010, 2013</span></li>
       <li><a href="/artists/alex-m-o-r-p-h/">Alex M.O.R.P.H.</a></li>
       <li><a href="/artists/andy-c-and-mc-gq/">Andy C &amp; MC GQ</a><span class="also">Also here 2010</span></li>
-      <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2010, 2012–2019, 2022–2026</span></li>
       <li>ATB<span class="also">Also here 2010, 2012, 2013</span></li>
       <li><a href="/artists/autoerotique/">Autoerotique</a><span class="also">Also here 2016</span></li>
       <li><a href="/artists/avicii/">Avicii</a><span class="also">Also here 2012, 2013, 2015, 2016</span></li>
@@ -475,10 +481,10 @@
       <li>BT<span class="also">Also here 2017</span></li>
       <li>Bunny (Live)</li>
       <li><a href="/artists/camilo-franco/">Camilo Franco</a><span class="also">Also here 2013, 2015, 2016</span></li>
-      <li><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2010, 2012–2019, 2022, 2023, 2025, 2026</span></li>
       <li><a href="/artists/carte-blanche/">Carte Blanche</a></li>
       <li><a href="/artists/cato-k/">Cato K</a><span class="also">Also here 2012</span></li>
-      <li><a href="/artists/cedric-gervais/">Cedric Gervais</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/cedric-gervais/">Cedric Gervais</a><span class="also">Also here 2012–2019, 2022, 2023</span></li>
       <li><a href="/artists/chris-lake/">Chris Lake</a><span class="also">Also here 2012, 2017</span></li>
       <li><a href="/artists/christian-martin/">Christian Martin</a></li>
       <li><a href="/artists/chromeo/">Chromeo</a><span class="also">Also here 2015</span></li>
@@ -486,7 +492,7 @@
       <li><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="also">Also here 2013, 2014, 2023</span></li>
       <li><a href="/artists/congorock/">Congorock</a></li>
       <li><a href="/artists/conspirator/">Conspirator</a></li>
-      <li><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="also">Also here 2012, 2013, 2014, 2019</span></li>
+      <li><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="also">Also here 2012–2014, 2019</span></li>
       <li><a href="/artists/crystal-castles/">Crystal Castles</a><span class="also">Also here 2013, 2016</span></li>
       <li>CSS</li>
       <li><a href="/artists/cut-copy/">Cut Copy</a><span class="also">Also here 2014</span></li>
@@ -494,8 +500,8 @@
       <li><a href="/artists/dada-life/">Dada Life</a><span class="also">Also here 2012, 2023</span></li>
       <li><a href="/artists/daedelus/">Daedelus</a></li>
       <li>Darren Emerson</li>
-      <li><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012, 2013, 2014, 2017</span></li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/datsik/">Datsik</a><span class="also">Also here 2012–2014, 2017</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2010, 2012–2019, 2022–2024</span></li>
       <li><a href="/artists/deadmau5/">deadmau5</a><span class="also">Also here 2010, 2013, 2014, 2016, 2025</span></li>
       <li>Designer Drugs</li>
       <li>Detroit Grand Pubahs</li>
@@ -513,14 +519,14 @@
       <li><a href="/artists/eddie-thoneick/">Eddie Thoneick</a></li>
       <li>EDX<span class="also">Also here 2015</span></li>
       <li><a href="/artists/electric-soulside/">Electric Soulside</a><span class="also">Also here 2012</span></li>
-      <li><a href="/artists/elio-riso/">Elio Riso</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/elio-riso/">Elio Riso</a><span class="also">Also here 2010, 2012–2019, 2022, 2023</span></li>
       <li><a href="/artists/elite-force/">Elite Force</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/empire-of-the-sun/">Empire of the Sun</a><span class="also">Also here 2014, 2018</span></li>
       <li>Erasure</li>
       <li>Erick Morillo (Live)</li>
       <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2015, 2024, 2026</span></li>
       <li><a href="/artists/fake-blood/">Fake Blood</a><span class="also">Also here 2010</span></li>
-      <li><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2023</span></li>
+      <li><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2010, 2012–2019, 2023</span></li>
       <li><a href="/artists/feed-me/">Feed Me</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/ferris/">Ferris</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="also">Also here 2012, 2013, 2023</span></li>
@@ -544,14 +550,14 @@
       <li><a href="/artists/john-dahlback/">John Dahlbäck</a></li>
       <li><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2012, 2013, 2015, 2016, 2019, 2023, 2024, 2026</span></li>
       <li><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2013, 2014</span></li>
-      <li><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2010, 2012, 2013, 2014, 2016, 2018</span></li>
+      <li><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2010, 2012–2014, 2016, 2018</span></li>
       <li><a href="/artists/kill-the-noise/">KILL THE NOISE</a><span class="also">Also here 2013, 2014, 2022, 2023</span></li>
       <li><a href="/artists/la-riots/">LA Riots</a></li>
-      <li><a href="/artists/laidback-luke/">Laidback Luke</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2026</span></li>
+      <li><a href="/artists/laidback-luke/">Laidback Luke</a><span class="also">Also here 2010, 2012–2018, 2026</span></li>
       <li>Laurent Garnier (Live)</li>
       <li><a href="/artists/lazy-rich/">Lazy Rich</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/leo-janeiro/">Leo Janeiro</a></li>
-      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2012, 2014, 2015, 2016, 2019</span></li>
+      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2012, 2014–2016, 2019</span></li>
       <li>M80 Sub:Station</li>
       <li><a href="/artists/marcus-schossow/">Marcus Schössow</a><span class="also">Also here 2012, 2015</span></li>
       <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="also">Also here 2012, 2013, 2017</span></li>
@@ -561,10 +567,10 @@
       <li><a href="/artists/mr-oizo/">Mr. Oizo</a></li>
       <li><a href="/artists/mstrkrft/">MSTRKRFT</a></li>
       <li><a href="/artists/mustard-pimp/">Mustard Pimp</a></li>
-      <li><a href="/artists/nate-campbell/">Nate Campbell</a><span class="also">Also here 2010, 2012, 2013, 2014, 2017, 2018</span></li>
+      <li><a href="/artists/nate-campbell/">Nate Campbell</a><span class="also">Also here 2010, 2012–2014, 2017, 2018</span></li>
       <li><a href="/artists/nero/">NERO</a><span class="also">Also here 2010, 2025</span></li>
       <li><a href="/artists/netsky/">Netsky</a><span class="also">Also here 2012, 2015, 2017</span></li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2012–2015, 2017–2019, 2022–2024, 2026</span></li>
       <li><a href="/artists/norman-doray/">Norman Doray</a></li>
       <li>Pendulum (Live)<span class="also">Also here 2025</span></li>
       <li><a href="/artists/plastician/">Plastician</a></li>
@@ -574,17 +580,17 @@
       <li>Remady</li>
       <li><a href="/artists/remo/">Remo</a><span class="also">Also here 2012, 2013</span></li>
       <li><a href="/artists/renato-ratier/">Renato Ratier</a><span class="also">Also here 2012</span></li>
-      <li><a href="/artists/riotgear/">RioTgeaR</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/riotgear/">RioTgeaR</a><span class="also">Also here 2012–2019</span></li>
       <li>Rob G</li>
       <li>Robb G</li>
       <li><a href="/artists/robbie-rivera/">Robbie Rivera</a><span class="also">Also here 2010</span></li>
-      <li><a href="/artists/rodrigo-vieira/">Rodrigo Vieira</a><span class="also">Also here 2010, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/rodrigo-vieira/">Rodrigo Vieira</a><span class="also">Also here 2010, 2013, 2014, 2016–2019, 2022–2026</span></li>
       <li><a href="/artists/roger-sanchez/">Roger Sanchez</a></li>
       <li><a href="/artists/royksopp/">Röyksopp</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/rusko/">Rusko</a><span class="also">Also here 2010, 2013</span></li>
       <li><a href="/artists/sander-kleinenberg/">Sander Kleinenberg</a><span class="also">Also here 2010, 2013, 2017</span></li>
       <li>Sander Kleinenberg (Live)</li>
-      <li><a href="/artists/sander-van-doorn/">Sander van Doorn</a><span class="also">Also here 2010, 2012, 2013, 2014, 2022</span></li>
+      <li><a href="/artists/sander-van-doorn/">Sander van Doorn</a><span class="also">Also here 2010, 2012–2014, 2022</span></li>
       <li>Sasha (Vortek Live)</li>
       <li><a href="/artists/savoy/">Savoy</a></li>
       <li><a href="/artists/shit-robot/">Shit Robot</a></li>
@@ -592,14 +598,14 @@
       <li>Simian Mobile Disco (Live)</li>
       <li><a href="/artists/skream-and-benga/">Skream &amp; Benga</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2012, 2015, 2025</span></li>
-      <li><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2010, 2012, 2013, 2015, 2017, 2018, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2010, 2012, 2013, 2015, 2017, 2018, 2024–2026</span></li>
       <li>Steve Duda</li>
       <li>Steve Porter</li>
       <li><a href="/artists/stripe/">Stripe</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/sts9/">STS9</a></li>
       <li>Sub Focus (Live)<span class="also">Also here 2014</span></li>
       <li><a href="/artists/sultan-and-ned-shepard/">Sultan &amp; Ned Shepard</a></li>
-      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2018, 2019</span></li>
+      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2010, 2012–2015, 2018, 2019</span></li>
       <li><a href="/artists/super-mash-bros/">Super Mash Bros.</a></li>
       <li><a href="/artists/sydney-blu/">Sydney Blu</a><span class="also">Also here 2012, 2014</span></li>
       <li>The Chemical Brothers (Live)</li>
@@ -607,20 +613,20 @@
       <li><a href="/artists/the-gaslamp-killer/">The Gaslamp Killer</a></li>
       <li><a href="/artists/the-glitch-mob/">The Glitch Mob</a><span class="also">Also here 2010, 2014</span></li>
       <li>The Klaxons</li>
-      <li><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2010, 2012–2015, 2017–2019, 2022, 2023, 2025</span></li>
       <li><a href="/artists/tim-green/">Tim Green</a></li>
       <li><a href="/artists/tinie-tempah/">Tinie Tempah</a></li>
       <li><a href="/artists/toddla-t/">TODDLA T</a><span class="also">Also here 2010</span></li>
       <li>Trentemøller<span class="also">Also here 2014</span></li>
       <li>Twelvetones</li>
-      <li><a href="/artists/umek/">UMEK</a><span class="also">Also here 2010, 2013, 2014, 2015</span></li>
+      <li><a href="/artists/umek/">UMEK</a><span class="also">Also here 2010, 2013–2015</span></li>
       <li><a href="/artists/underworld/">Underworld</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/will-bailey/">Will Bailey</a></li>
       <li><a href="/artists/will-i-am/">will.i.am</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/wolfgang-gartner/">Wolfgang Gartner</a><span class="also">Also here 2010, 2012, 2013</span></li>
       <li><a href="/artists/worthy/">Worthy</a></li>
       <li><a href="/artists/yousef/">Yousef</a><span class="also">Also here 2010, 2012, 2013, 2015, 2019</span></li>
-      <li><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2019, 2023, 2025</span></li>
+      <li><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2012–2014, 2016, 2017, 2019, 2023, 2025</span></li>
       <li><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2012, 2013, 2015, 2019, 2022</span></li>
     </ul>
   </section>
@@ -663,7 +669,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. 8 acts on the lineup from mxdwn Music are not on that timetable, so they are listed under “No set time found”. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com. 8 acts on the lineup from mxdwn Music are not on that timetable, so they are listed under “No set time found”.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/ultra-miami-2011" rel="nofollow noopener">Ultra Miami 2011 Set Times &amp; Lineup — March 25 - 27, 2011 • Humble</a></li>
       <li><a href="https://music.mxdwn.com/2011/02/01/news/ultra-music-festival-announces-second-phase-line-up/" rel="nofollow noopener">Ultra Music Festival Announces Full Line-Up</a></li>
@@ -672,7 +678,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-25">2026-12-25</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

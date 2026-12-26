@@ -283,32 +283,3 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   const pc = ledger.filter(r => !pipeline(r)).length;
   console.log(`Artist photo precache: ${ledger.length} ledger portraits on disk, ${pc} hand-reviewed precached, ${ledger.length - pc} runtime-cached, no orphans`);
 }
-// The credit every artist-photo door shows (artist hero, onboarding/recap card),
-// rendered from the COMPILED app code with a stub createElement: an official
-// row credits its photographer "via" the publisher, or the publisher as the
-// source; it never shows a licence, and Commons rows keep theirs.
-{
-  const built = readFileSync(new URL('../build/chrome.js', import.meta.url), 'utf8');
-  const from = built.indexOf('function photoLicenseLabel('), to = built.indexOf('function festivalPhotoCredits(');
-  assert.ok(from > 0 && to > from, 'credit functions found in build/chrome.js');
-  const h = (type, props, ...kids) => ({ type, props: props || {}, kids: kids.flat() });
-  const text = n => n == null || n === false ? '' : typeof n === 'string' || typeof n === 'number' ? String(n) : typeof n.type === 'function' ? text(n.type({ ...n.props, children: n.kids })) : n.kids.map(text).join('');
-  const links = n => !n || typeof n !== 'object' ? [] : [...(n.type === 'a' ? [n.props.href] : []), ...n.kids.flatMap(links)];
-  const ctx = { React: { createElement: h, Fragment: 'frag' } };
-  runInNewContext(built.slice(from, to) + ';this.credit = artistPhotoCredit; this.PC = PhotoCredit;', ctx);
-  const { license, licenseUrl, ...noLic } = row;
-  const src = { ...noLic, source: 'official', publisher: 'Fixture Records', author: 'Fixture Records', sourceUrl: 'https://label.example/artists/test/' };
-  const asSource = ctx.PC({ credit: ctx.credit(src) });
-  assert.equal(text(asSource), 'Source: Fixture Records · Cropped', 'no photographer: the publisher is the source');
-  assert.deepEqual(links(asSource), [src.sourceUrl], 'one link, to the publishing page, no licence deed');
-  assert.match(asSource.props['aria-label'], /^Photo source: Fixture Records/);
-  const byPhotographer = ctx.PC({ credit: ctx.credit({ ...src, photographer: 'Jane Doe', author: 'Jane Doe' }) });
-  assert.equal(text(byPhotographer), 'Jane Doe · via Fixture Records · Cropped', 'a named photographer is credited via the publisher');
-  assert.equal(ctx.credit({ ...src, publisher: undefined }), null, 'official with no publisher: no credit');
-  const commons = ctx.PC({ credit: ctx.credit(row) });
-  assert.equal(text(commons), 'Fixture Photographer · CC BY 4.0 · Cropped', 'Commons keeps author and licence');
-  assert.deepEqual(links(commons), [row.sourceUrl, row.licenseUrl]);
-  assert.equal(ctx.credit({ ...row, license: undefined }), null, 'Commons without a licence: no credit');
-  assert.equal(ctx.credit({ ...row, source: 'spotify' }), null, 'unreviewed source: no credit');
-  console.log('Artist photo credit: 10 checks passed');
-}

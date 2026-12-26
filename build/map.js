@@ -2819,7 +2819,7 @@ function MapScreen({
   var canRouteToStage = !useRealMap || REAL_MAP_PLACES_CHECKED;
   var artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   var artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
-  var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · STAGES PENDING" : "OFFICIAL MAP · STAGES PENDING" : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · STAGES PENDING" : "VENUE MAP · STAGES PENDING" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
+  var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS" : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
   var mapAmenities = useRealMap ? REAL_MAP_AMENITIES : typeof AMENITIES !== "undefined" ? AMENITIES : [];
   var [realMapNote, setRealMapNote] = React.useState(null);
   var _disableRealMap = why => {
@@ -3764,7 +3764,7 @@ function MapScreen({
     "aria-label": "Stop sharing your stage with your crew",
     style: {
       position: "absolute",
-      top: 98,
+      top: 108,
       left: 10,
       whiteSpace: "nowrap",
       zIndex: 6,
@@ -4191,7 +4191,7 @@ function MapScreen({
       style: {
         fontWeight: 400
       }
-    }, "Try an artist name, a stage, or a genre.")))), !search && sheetMode === "half" && React.createElement(React.Fragment, null, React.createElement("div", {
+    }, "Try an artist name, a stage, or a genre.")), artistMatches.length > 0 && React.createElement(PhotoCreditLink, null))), !search && sheetMode === "half" && React.createElement(React.Fragment, null, React.createElement("div", {
       style: {
         padding: "0 10px 8px",
         display: "flex",
@@ -7506,11 +7506,16 @@ function RealMap({
             b.extend([lng, lat]);
           });else grounds.forEach(ll => b.extend(ll));
           var box = containerRef.current?.getBoundingClientRect();
-          var pad = {
+          var pad = stages.length >= 2 || photoPinsRef.current.length ? {
             top: 150,
             bottom: 150,
             left: 95,
             right: 105
+          } : {
+            top: 120,
+            bottom: 140,
+            left: 60,
+            right: 56
           };
           var cam = box && box.width > pad.left + pad.right + 40 && box.height > pad.top + pad.bottom + 40 ? map.cameraForBounds(b, {
             padding: pad,
@@ -7961,7 +7966,7 @@ function RealMap({
       top: 58,
       left: 10,
       zIndex: 4,
-      background: "var(--offline-badge-bg, rgba(var(--shade-rgb),0.78))",
+      background: "var(--offline-badge-bg, var(--paper))",
       color: "var(--ink)",
       borderColor: "rgba(var(--ink-rgb),0.18)",
       padding: "8px 10px 7px",
@@ -7977,7 +7982,7 @@ function RealMap({
       left: 10,
       zIndex: 4,
       display: "flex",
-      background: "rgba(var(--shade-rgb),0.78)",
+      background: "var(--paper)",
       border: "1px solid rgba(var(--ink-rgb),0.18)",
       borderRadius: 999,
       padding: 3,
@@ -7989,16 +7994,18 @@ function RealMap({
     var on = styleKey === k;
     return React.createElement("button", {
       key: k,
+      "aria-pressed": on,
       onClick: () => pickStyle(k),
       style: {
-        background: on ? "var(--ember)" : "transparent",
-        color: "var(--ink)",
+        background: on ? "var(--acc)" : "transparent",
+        color: on ? "var(--on-acc)" : "var(--ink)",
         border: "none",
-        padding: "5px 11px",
+        padding: "0 12px",
+        minHeight: 36,
         borderRadius: 999,
-        fontFamily: "'Geist Mono',monospace",
-        fontSize: 9,
-        letterSpacing: 1.3,
+        fontFamily: "var(--f-ui)",
+        fontSize: 11,
+        letterSpacing: ".04em",
         fontWeight: 700,
         cursor: "pointer",
         transition: "background 0.15s"
@@ -10778,7 +10785,7 @@ function StageLineupSheet({
       marginTop: 2,
       padding: "0 4px"
     }
-  }, "See all ", sets.length, " sets ↓")));
+  }, "See all ", sets.length, " sets ↓"), React.createElement(PhotoCreditLink, null)));
 }
 function _crewRowToThreadItem(row, myPid) {
   return {

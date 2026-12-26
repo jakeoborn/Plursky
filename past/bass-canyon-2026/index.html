@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -225,14 +231,14 @@
       <li><time datetime="2026-08-14T15:00">15:00</time><span>Brainrack B2B Wiley</span></li>
       <li><time datetime="2026-08-14T15:50">15:50</time><span><a href="/artists/capochino/">Capochino</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-14T16:35">16:35</time><span><a href="/artists/heyz/">Heyz</a><span class="also">Also here 2024</span></span></li>
-      <li><time datetime="2026-08-14T17:20">17:20</time><span><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2026-08-14T17:20">17:20</time><span><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021–2023, 2025</span></span></li>
       <li><time datetime="2026-08-14T18:10">18:10</time><span><a href="/artists/trivecta/">Trivecta</a><span class="also">Also here 2023</span></span></li>
-      <li><time datetime="2026-08-14T19:00">19:00</time><span><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2018, 2019, 2021, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2026-08-14T19:00">19:00</time><span><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2018, 2019, 2021–2023, 2025</span></span></li>
       <li><time datetime="2026-08-14T19:50">19:50</time><span>Mersiv (Sunset Set)</span></li>
-      <li><time datetime="2026-08-14T20:40">20:40</time><span><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2026-08-14T20:40">20:40</time><span><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2026-08-14T21:30">21:30</time><span><a href="/artists/nghtmre/">NGHTMRE</a><span class="also">Also here 2018</span></span></li>
-      <li><time datetime="2026-08-14T22:30">22:30</time><span><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2019, 2021, 2022, 2023, 2025</span></span></li>
-      <li><time datetime="2026-08-14T23:40">23:40</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2018, 2019, 2021, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2026-08-14T22:30">22:30</time><span><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2019, 2021–2023, 2025</span></span></li>
+      <li><time datetime="2026-08-14T23:40">23:40</time><span><a href="/artists/excision/">Excision</a><span class="also">Also here 2018, 2019, 2021–2025</span></span></li>
     </ul>
     <h4>Starlight</h4>
     <ul class="sets">
@@ -270,7 +276,7 @@
       <li><time datetime="2026-08-15T19:10">19:10</time><span><a href="/artists/william-black/">William Black</a></span></li>
       <li><time datetime="2026-08-15T20:00">20:00</time><span>Ganja White Night (Sunset Set)</span></li>
       <li><time datetime="2026-08-15T21:00">21:00</time><span><a href="/artists/alleycvt/">Alleycvt</a><span class="also">Also here 2023, 2025</span></span></li>
-      <li><time datetime="2026-08-15T21:55">21:55</time><span><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2026-08-15T21:55">21:55</time><span><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021–2024</span></span></li>
       <li><time datetime="2026-08-15T22:50">22:50</time><span>Wankdat (Crankdat B2B Wooli)</span></li>
       <li><time datetime="2026-08-15T23:50">23:50</time><span>Illenium B2B Dabin</span></li>
     </ul>
@@ -307,9 +313,9 @@
       <li><time datetime="2026-08-16T16:35">16:35</time><span><a href="/artists/richard-finger/">Richard Finger</a></span></li>
       <li><time datetime="2026-08-16T17:25">17:25</time><span><a href="/artists/eazybaked/">Eazybaked</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2026-08-16T18:15">18:15</time><span><a href="/artists/ghengar/">Ghengar</a><span class="also">Also here 2022</span></span></li>
-      <li><time datetime="2026-08-16T19:05">19:05</time><span><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2021, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2026-08-16T19:05">19:05</time><span><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2021, 2023–2025</span></span></li>
       <li><time datetime="2026-08-16T19:55">19:55</time><span><a href="/artists/excision-detox-set/">Excision (Detox Set)</a></span></li>
-      <li><time datetime="2026-08-16T20:45">20:45</time><span><a href="/artists/inzo/">Inzo</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2026-08-16T20:45">20:45</time><span><a href="/artists/inzo/">Inzo</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2026-08-16T21:40">21:40</time><span>Svdden Death presents: VOYD</span></li>
       <li><time datetime="2026-08-16T22:50">22:50</time><span>Excision B2B Slander</span></li>
     </ul>
@@ -332,7 +338,7 @@
       <li>$J</li>
       <li><a href="/artists/all-the-reason/">All The Reason</a></li>
       <li><a href="/artists/alleycvt/">Alleycvt</a><span class="also">Also here 2023, 2025</span></li>
-      <li><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2021, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2021, 2023–2025</span></li>
       <li><a href="/artists/austeria/">Austeria</a></li>
       <li><a href="/artists/avello/">Avello</a></li>
       <li><a href="/artists/badklaat/">BadKlaat</a><span class="also">Also here 2019</span></li>
@@ -341,20 +347,20 @@
       <li><a href="/artists/big-gigantic/">Big Gigantic</a></li>
       <li><a href="/artists/borgore/">Borgore</a></li>
       <li>Brainrack B2B Wiley</li>
-      <li><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/calcium/">Calcium</a><span class="also">Also here 2019, 2021–2023, 2025</span></li>
       <li><a href="/artists/canabliss/">Canabliss</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/capochino/">Capochino</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/crumb-pit/">Crumb Pit</a></li>
       <li><a href="/artists/culture-shock-dnb/">Culture Shock (DnB)</a></li>
       <li><a href="/artists/dennett/">Dennett</a></li>
-      <li><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2018, 2019, 2021, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/dion-timmer/">Dion Timmer</a><span class="also">Also here 2018, 2019, 2021–2023, 2025</span></li>
       <li><a href="/artists/dirtyphonics/">Dirtyphonics</a></li>
       <li><a href="/artists/dodge-and-fuski/">Dodge &amp; Fuski</a></li>
       <li>DØMINA</li>
       <li><a href="/artists/dream-takers/">Dream Takers</a></li>
       <li><a href="/artists/eazybaked/">Eazybaked</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/emorfik/">Emorfik</a><span class="also">Also here 2023, 2024</span></li>
-      <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2018, 2019, 2021, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/excision/">Excision</a><span class="also">Also here 2018, 2019, 2021–2025</span></li>
       <li><a href="/artists/excision-detox-set/">Excision (Detox Set)</a></li>
       <li>Excision B2B Slander</li>
       <li><a href="/artists/flozone/">Flozone</a></li>
@@ -367,7 +373,7 @@
       <li><a href="/artists/heyz/">Heyz</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/hostage-situation/">Hostage Situation</a></li>
       <li>Illenium B2B Dabin</li>
-      <li><a href="/artists/inzo/">Inzo</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/inzo/">Inzo</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/ivory/">Ivory</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/izadi/">Izadi</a></li>
       <li><a href="/artists/jkyl-and-hyde/">Jkyl &amp; Hyde</a><span class="also">Also here 2022</span></li>
@@ -375,7 +381,7 @@
       <li><a href="/artists/kanine/">Kanine</a></li>
       <li><a href="/artists/kill-safari/">Kill Safari</a></li>
       <li>KLO</li>
-      <li><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/level-up/">Level Up</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/liquid-smoak/">Liquid Smoak</a></li>
       <li><a href="/artists/luci/">Luci</a></li>
       <li><a href="/artists/machaki/">Machaki</a><span class="also">Also here 2025</span></li>
@@ -390,7 +396,7 @@
       <li><a href="/artists/phrva/">Phrva</a></li>
       <li><a href="/artists/pretty-sweet/">Pretty Sweet</a></li>
       <li>Ravenscoon B2B Jantsen</li>
-      <li><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/ray-volpe/">Ray Volpe</a><span class="also">Also here 2021–2024</span></li>
       <li><a href="/artists/richard-finger/">Richard Finger</a></li>
       <li><a href="/artists/rossy/">Rossy</a></li>
       <li><a href="/artists/seth-david/">Seth David</a></li>
@@ -399,7 +405,7 @@
       <li><a href="/artists/smith/">Smith.</a><span class="also">Also here 2023, 2024</span></li>
       <li><a href="/artists/smoakland/">Smoakland</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/stoog3s/">Stoog3s</a></li>
-      <li><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2019, 2021, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2019, 2021–2023, 2025</span></li>
       <li><a href="/artists/sumthin-sumthin/">Sumthin Sumthin</a></li>
       <li><a href="/artists/super-future/">Super Future</a></li>
       <li>Svdden Death presents: VOYD</li>
@@ -451,7 +457,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from lineupscout.com. Source read 2026-12-04.</p>
+    <p class="note">The day, stage and time of each set are from lineupscout.com.</p>
     <ul class="src">
       <li><a href="https://lineupscout.com/bass-canyon/2026" rel="nofollow noopener">Bass Canyon 2026 Lineup: who played, all 88 acts</a></li>
     </ul>
@@ -459,7 +465,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-17">2026-12-17</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

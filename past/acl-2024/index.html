@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -209,7 +215,7 @@
     <h3 id="day-1">Weekend 1 · Friday, October 4</h3>
     <h4>HONDA</h4>
     <ul class="sets">
-      <li><time datetime="2024-10-04T12:55">12:55 – 13:40</time><span><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></span></li>
+      <li><time datetime="2024-10-04T12:55">12:55 – 13:40</time><span><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a><span class="also">Also here 2010–2019, 2022, 2023, 2025, 2026</span></span></li>
       <li><time datetime="2024-10-04T14:25">14:25 – 15:10</time><span>HUDSON WESTBROOK</span></li>
       <li><time datetime="2024-10-04T16:10">16:10 – 17:10</time><span><a href="/artists/norah-jones/">NORAH JONES</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2024-10-04T18:10">18:10 – 19:10</time><span><a href="/artists/foster-the-people/">FOSTER THE PEOPLE</a><span class="also">Also here 2011, 2014, 2017</span></span></li>
@@ -260,8 +266,8 @@
     <h4>AUSTIN KIDDIE LIMITS</h4>
     <ul class="sets">
       <li><time datetime="2024-10-04T12:45">12:45 – 13:15</time><span>ANDREW &amp; POLLY</span></li>
-      <li><time datetime="2024-10-04T14:30">14:30 – 15:00</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025</span></span></li>
-      <li><time datetime="2024-10-04T16:15">16:15 – 16:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2023, 2025</span></span></li>
+      <li><time datetime="2024-10-04T14:30">14:30 – 15:00</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2024-10-04T16:15">16:15 – 16:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015–2019, 2023, 2025</span></span></li>
     </ul>
     <h3 id="day-2">Weekend 1 · Saturday, October 5</h3>
     <h4>HONDA</h4>
@@ -321,7 +327,7 @@
     </ul>
     <h4>AUSTIN KIDDIE LIMITS</h4>
     <ul class="sets">
-      <li><time datetime="2024-10-05T11:30">11:30 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2024-10-05T11:30">11:30 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017–2019, 2022, 2023</span></span></li>
       <li><time datetime="2024-10-05T12:45">12:45 – 13:15</time><span>ANDREW &amp; POLLY</span></li>
       <li><time datetime="2024-10-05T14:30">14:30 – 15:00</time><span><a href="/artists/uncle-jumbo/">UNCLE JUMBO</a></span></li>
       <li><time datetime="2024-10-05T16:30">16:30 – 17:00</time><span><a href="/artists/miss-tutti-and-the-fruity-band/">MISS TUTTI &amp; THE FRUITY BAND</a></span></li>
@@ -384,7 +390,7 @@
     </ul>
     <h4>AUSTIN KIDDIE LIMITS</h4>
     <ul class="sets">
-      <li><time datetime="2024-10-06T12:45">12:45 – 13:15</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2024-10-06T12:45">12:45 – 13:15</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-06T14:15">14:15 – 14:45</time><span><a href="/artists/miss-tutti-and-the-fruity-band/">MISS TUTTI &amp; THE FRUITY BAND</a></span></li>
       <li><time datetime="2024-10-06T15:30">15:30 – 15:45</time><span><a href="/artists/saulpaul/">SAULPAUL</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2024-10-06T16:15">16:15 – 16:45</time><span><a href="/artists/uncle-jumbo/">UNCLE JUMBO</a></span></li>
@@ -441,9 +447,9 @@
     </ul>
     <h4>AUSTIN KIDDIE LIMITS</h4>
     <ul class="sets">
-      <li><time datetime="2024-10-11T12:45">12:45 – 13:15</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2024-10-11T12:45">12:45 – 13:15</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-11T14:30">14:30 – 15:00</time><span><a href="/artists/mister-g/">MISTER G</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2024-10-11T16:15">16:15 – 16:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2023, 2025</span></span></li>
+      <li><time datetime="2024-10-11T16:15">16:15 – 16:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015–2019, 2023, 2025</span></span></li>
     </ul>
     <h3 id="day-5">Weekend 2 · Saturday, October 12</h3>
     <h4>HONDA</h4>
@@ -503,7 +509,7 @@
     </ul>
     <h4>AUSTIN KIDDIE LIMITS</h4>
     <ul class="sets">
-      <li><time datetime="2024-10-12T11:30">11:30 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2024-10-12T11:30">11:30 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017–2019, 2022, 2023</span></span></li>
       <li><time datetime="2024-10-12T12:45">12:45 – 13:15</time><span><a href="/artists/mister-g/">MISTER G</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2024-10-12T14:30">14:30 – 15:00</time><span><a href="/artists/homescool/">HOMESCOOL</a></span></li>
       <li><time datetime="2024-10-12T16:30">16:30 – 17:00</time><span><a href="/artists/lucy-kalantari-and-the-jazz-cats/">LUCY KALANTARI &amp; THE JAZZ CATS</a><span class="also">Also here 2022</span></span></li>
@@ -567,7 +573,7 @@
     <h4>AUSTIN KIDDIE LIMITS</h4>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:45">12:45 – 13:15</time><span><a href="/artists/homescool/">HOMESCOOL</a></span></li>
-      <li><time datetime="2024-10-13T14:15">14:15 – 14:45</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2024-10-13T14:15">14:15 – 14:45</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-13T15:30">15:30 – 15:45</time><span><a href="/artists/saulpaul/">SAULPAUL</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2024-10-13T16:15">16:15 – 16:45</time><span><a href="/artists/lucy-kalantari-and-the-jazz-cats/">LUCY KALANTARI &amp; THE JAZZ CATS</a><span class="also">Also here 2022</span></span></li>
     </ul>
@@ -578,7 +584,7 @@
     <ul class="acts">
       <li>AMIRA ELFEKY</li>
       <li>ANDREW &amp; POLLY</li>
-      <li><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a><span class="also">Also here 2010–2019, 2022, 2023, 2025, 2026</span></li>
       <li><a href="/artists/bakar/">BAKAR</a></li>
       <li><a href="/artists/balthvs/">BALTHVS</a></li>
       <li><a href="/artists/barry-can-t-swim/">BARRY CAN'T SWIM</a></li>
@@ -674,7 +680,7 @@
       <li><a href="/artists/porter-robinson/">PORTER ROBINSON</a></li>
       <li><a href="/artists/pretty-lights/">PRETTY LIGHTS</a><span class="also">Also here 2011</span></li>
       <li>PROMQUEEN</li>
-      <li><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2023, 2025</span></li>
+      <li><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015–2019, 2023, 2025</span></li>
       <li><a href="/artists/qveen-herby/">QVEEN HERBY</a></li>
       <li><a href="/artists/remi-wolf/">REMI WOLF</a><span class="also">Also here 2021</span></li>
       <li><a href="/artists/renee-rapp/">RENEÉ RAPP</a></li>
@@ -687,7 +693,7 @@
       <li><a href="/artists/saulpaul/">SAULPAUL</a><span class="also">Also here 2018, 2022</span></li>
       <li><a href="/artists/sawyer-hill/">SAWYER HILL</a></li>
       <li><a href="/artists/say-she-she/">SAY SHE SHE</a></li>
-      <li><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></li>
       <li>SHXWNFRESH</li>
       <li><a href="/artists/sir-chloe/">SIR CHLOE</a></li>
       <li>SOMETHING CORPORATE</li>
@@ -700,7 +706,7 @@
       <li><a href="/artists/teddy-swims/">TEDDY SWIMS</a></li>
       <li><a href="/artists/telescreens/">TELESCREENS</a></li>
       <li>THAT MEXICAN OT</li>
-      <li><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017–2019, 2022, 2023</span></li>
       <li><a href="/artists/the-beaches/">THE BEACHES</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/the-criticals/">THE CRITICALS</a></li>
       <li><a href="/artists/the-droptines/">THE DROPTINES</a></li>
@@ -766,7 +772,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Official source archived 2024-11-28.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://www.aclfestival.com/schedule" rel="nofollow noopener">Official site</a></li>
     </ul>
@@ -774,7 +780,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

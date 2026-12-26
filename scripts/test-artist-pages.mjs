@@ -6,11 +6,11 @@
 //   - a page exists exactly for each key that is not under review and has a
 //     timed 2026 set or billings at two or more festival editions;
 //   - every billing of that key is a row on its page, and every archived row
-//     carries "as published <date>";
+//     carries "as published", without a date;
 //   - the page never says final, complete, confirmed, full schedule, every set
 //     or all sets (the spec's one footnote is the exception);
 //   - an image appears only for a ledger photo with a recorded licence, and
-//     its credit line names the author and the licence;
+//     it links its row on photo-credits.html and has no line of its own;
 //   - JSON-LD parses, with no sameAs (no links ledger yet) and no offers;
 //   - sitemap-artists.xml lists exactly the generated pages, and robots.txt
 //     points at it.
@@ -32,7 +32,7 @@ const fail = m => { checks++; failed++; console.log(`  ✗  ${m}`); };
 const ok = () => { checks++; };
 if (!existsSync(DIR) || Object.keys(careers.artists).length < 1000) { console.log('  ✗  HARNESS DEAD: artists/ missing or careers.json is short'); process.exit(1); }
 
-const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.";
+const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.";
 const NEVER = /\b(final|complete|confirmed|official final)\b|full schedule|every set|all sets/i;
 const decode = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const visible = h => decode(h.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
@@ -49,16 +49,17 @@ const want = k => {
 // HTML-escapes each href ("&" becomes "&amp;"), so the check decodes before it
 // compares (Codex, #785: a two-parameter source URL failed against the raw text).
 const unescape = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-const captionLinks = html => [...((html.match(/<figcaption>[\s\S]*?<\/figcaption>/) || [''])[0]).matchAll(/<a href="([^"]*)"/g)].map(m => unescape(m[1]));
 
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// No page says when we last looked at a source.
+const CHECK_DATE = /(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|as of)(?: on)? (?:\d{4}-\d{2}|[A-Z][a-z]{2,8} \d))/i;
 function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const out = [], a = careers.artists[k];
   if (!html.includes('<meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-artist">')) out.push(`${k}: no Smart App Banner meta`);
   const rows = (html.match(/<ul class="sets">[\s\S]*?<\/ul>/g) || []).join('').match(/<li>/g) || [];
   if (rows.length !== a.b.length) out.push(`${k}: ${rows.length} set rows, the data holds ${a.b.length} billings`);
   const archived = a.b.filter(r => r[11] && careers.festivals[r[1]]?.year < 2026).length;
-  const pub = (html.match(/class="pub">as published /g) || []).length;
+  const pub = (html.match(/class="pub">as published<\/span>/g) || []).length;
   if (pub !== archived) out.push(`${k}: ${pub} "as published" labels for ${archived} archived billings`);
   if (archived && !html.includes(FOOT.replace(/'/g, '&#39;')) && !html.includes(FOOT)) out.push(`${k}: archived billings without the snapshot footnote`);
   const text = visible(html).replace(FOOT, '');
@@ -67,13 +68,14 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const bad = visible(html.replace(/<p class="note">Also billed as [\s\S]*?<\/p>/, ' ')).replace(FOOT, '').match(NEVER);
   if (bad) out.push(`${k}: says "${bad[0]}"`);
   for (const r of a.b) { const f = careers.festivals[r[1]]; if (f && !text.includes(f.name)) { out.push(`${k}: ${f.name} billing not on the page`); break; } }
+  const checkDate = CHECK_DATE.exec(visible(html));
+  if (checkDate) out.push(`${k}: says when we checked ("${checkDate[0]}")`);
   const imgs = html.match(/<img [^>]*>/g) || [];
-  const p = PHOTOS[k], links = captionLinks(html);
+  const p = PHOTOS[k];
   if (imgs.length) {
     if (!(p && p.author && (p.source === 'official' ? p.publisher : p.license && p.licenseUrl))) out.push(`${k}: an image with no reviewed ledger row`);
-    else if (p.source === 'official'
-      ? !html.includes(`/${p.asset}`) || !links.includes(p.sourceUrl) || !text.includes(p.photographer ? `Photo: ${p.author}, via ${p.publisher}` : `Source: ${p.publisher}`)
-      : !html.includes(`/${p.asset}`) || !text.includes(`Photo: ${p.author}`) || !links.includes(p.licenseUrl)) out.push(`${k}: image without its credit line`);
+    else if (!html.includes(`/${p.asset}`) || !html.includes(`href="/photo-credits.html#a-${k}"`)) out.push(`${k}: image without its photo credits link`);
+    else if (html.includes(p.sourceUrl) || /<figure class="pic">(?:(?!<\/figure>)[\s\S])*<figcaption/.test(html)) out.push(`${k}: a credit line on the photo`);
   } else if (!/class="tile"/.test(html)) out.push(`${k}: neither a photo nor the letter tile`);
   const ldTypes = [];
   for (const m of html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)) {
@@ -163,10 +165,12 @@ const read = k => readFileSync(join(DIR, k, 'index.html'), 'utf8');
 const mutants = [
   ['the Smart App Banner dropped', archivedK, h => h.replace(/<meta name="apple-itunes-app"[^>]*>\n/, '')],
   ['a dropped billing row', archivedK, h => h.replace(/\n      <li><time[^\n]*<\/li>/, '')],
-  ['an archived row without its snapshot date', archivedK, h => h.replace(/ · <span class="pub">as published [^<]*<\/span>/, '')],
+  ['an archived row without its "as published" label', archivedK, h => h.replace(/ · <span class="pub">as published<\/span>/, '')],
   ['the word "confirmed"', archivedK, h => h.replace('</h1>', '</h1><p>Set times confirmed.</p>')],
   ['an image on a letter-tile artist', tileK, h => h.replace('<div class="tile"', '<img src="/x.webp" alt=""><div class="tile"')],
-  ['a photo without its credit line', photoK, h => h.replace(/<figcaption>[\s\S]*?<\/figcaption>/, '')],
+  ['a check date', photoK, h => h.replace('</h1>', '</h1><p>Set times from the official site, checked 2026-08-28.</p>')],
+  ['a photo without its credits link', photoK, h => h.replace(/ · <a href="\/photo-credits[^\n]*?<\/a>/, '')],
+  ['a credit line back on the photo', photoK, h => h.replace(/(<figure class="pic">.*?)<\/figure>/, '$1<figcaption>Photo: x</figcaption></figure>')],
   ['sameAs in JSON-LD', archivedK, h => h.replace('"@type": "MusicGroup",', '"@type": "MusicGroup", "sameAs": ["https://example.com"],')],
   ['event markup on a profile', archivedK, h => h.replace('"@type": "MusicGroup",', '"@type": "MusicGroup", "event": [{ "@type": "MusicEvent", "name": "x" }],')],
   ['the MusicGroup markup dropped', archivedK, h => h.replace(/<script type="application\/ld\+json">\s*\{[^}]*"MusicGroup"[\s\S]*?<\/script>/, '')],
@@ -184,20 +188,6 @@ for (const [label, k, mut] of mutants) {
   const base = read(k), m = mut(base);
   if (m === base) { fail(`mutation "${label}" did not land on ${k}`); continue; }
   if (checkPage(k, m).length) { caught++; ok(); } else fail(`mutation "${label}" on ${k}: NOT caught`);
-}
-// An official row whose source URL carries two query parameters (Codex, #785): the
-// caption the generator writes (href escaped) passes; a caption linking another URL
-// fails, even with the right URL elsewhere on the page.
-{
-  const esc = s => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-  const base = read(photoK), asset = (base.match(/<img src="\/([^"]+)"/) || [])[1];
-  const row = { artist: careers.artists[photoK].n, author: 'Fixture Records', publisher: 'Fixture Records', source: 'official', asset,
-    sourceUrl: 'https://label.example/press?id=1&artist=2' };
-  const withCaption = href => base.replace(/<figcaption>[\s\S]*?<\/figcaption>/, `<figcaption>Source: <a href="${esc(href)}" rel="noopener">${esc(row.publisher)}</a>. Cropped.</figcaption>`);
-  const rows = { ...PHOTO_ROWS, [photoK]: row };
-  if (checkPage(photoK, withCaption(row.sourceUrl), rows).length) fail(`a two-parameter official source URL in its caption fails: ${checkPage(photoK, withCaption(row.sourceUrl), rows)[0]}`); else ok();
-  if (checkPage(photoK, withCaption('https://label.example/press?id=1&artist=3'), rows).length) ok(); else fail('a caption linking the wrong URL passes');
-  if (checkPage(photoK, withCaption('https://label.example/other').replace('</h1>', `</h1><a href="${esc(row.sourceUrl)}">x</a>`), rows).length) ok(); else fail('the right URL outside the caption passes');
 }
 // A festival that published its lineup with no day split (one dayDates
 // bucket, short "TBA") is never shown as an opening-day appearance (Codex,

@@ -1726,6 +1726,7 @@ function HomeScreen({ state, setState }) {
   return (
     <Screen bg="var(--paper)">
       <ScrollBody ref={scrollRef} className="np" data-night-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 0", ...npSchemeVars() }} onTouchStart={handlePullStart} onTouchMove={handlePullMove}>
+      <div className="np-clock" aria-hidden="true" />
       {pullRefresh && (
         <div style={{ display: "flex", justifyContent: "center", padding: "12px 0" }}>
           <div style={{
@@ -1797,6 +1798,7 @@ function HomeScreen({ state, setState }) {
       {/* This festival's past editions (historical.jsx), newest first.
           Read-only look-backs; nothing renders when there are none. */}
       {typeof PastEditionsSection === "function" && <div style={{ padding: "8px 0 32px" }} data-np-after><PastEditionsSection festivalId={FESTIVAL_CONFIG.id} /></div>}
+      <PhotoCreditLink style={{ paddingBottom: 24 }} />
       </div>
       </ScrollBody>
 
@@ -2467,6 +2469,7 @@ function TonightsPlan({ plan, state, setState }) {
       {NOW.night != null && (
         <KeepAlertsRows acts={activeLineup(state.saved).filter(a => a.day === NOW.night)} saved={state.saved} style={{ margin: "10px 0 0" }} />
       )}
+      {plan.length > 0 && <PhotoCreditLink />}
     </>
   );
 }
@@ -3118,21 +3121,14 @@ function NpPoster({ countdown, stampText, fold, foldRight, status }) {
 // The festival's own photo across the poster, above the fold (Jake, Nov 13:
 // "design looks weak need photos"). Same ledger frame as the switcher card
 // (data/festival-art.js); a festival with no card keeps the type-only poster.
-// A licensed photo carries the shared PhotoCredit (author, licence deed,
-// changes) on the frame, the same line as everywhere else in the app.
+// Its photographer is named on photo-credits.html, not on the frame.
 function NpPhoto() {
   const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   const [failed, setFailed] = React.useState(false);
   if (!rec || !rec.card || !/^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) || failed) return null;
-  const credit = rec.author && rec.licenseId && rec.licenseUrl
-    ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-    : null;
   return (
     <figure className="np-photo" data-np-photo>
       <img src={`./${rec.card}`} alt="" decoding="async" onError={() => setFailed(true)} />
-      {credit && typeof PhotoCredit === "function" && (
-        <figcaption className="np-photo-credit"><PhotoCredit credit={credit} style={{ color: "#fff" }} /></figcaption>
-      )}
     </figure>
   );
 }
@@ -3246,8 +3242,8 @@ function NpJourney({ steps }) {
   );
 }
 // Photos from this festival: the series' openly licensed gallery
-// (data/festival-gallery.js, Wikimedia Commons), each frame with the shared
-// PhotoCredit. Galleries are keyed by series, so every edition of a festival
+// (data/festival-gallery.js, Wikimedia Commons), each photographer named on
+// photo-credits.html. Galleries are keyed by series, so every edition of a festival
 // shares one. The files are not bundled into the app: on the web they come
 // from this origin, in the native app from plursky.com, and a frame that
 // cannot load (offline) drops out; with none left the section goes too.
@@ -3276,9 +3272,6 @@ function NpGallery() {
               <img src={festivalGallerySrc(p.file)} width={p.width} height={p.height} loading="lazy" decoding="async"
                 alt={p.alt || `${name} photo ${i + 1} of ${pics.length}`}
                 onError={() => setFailed(f => new Set(f).add(i))} />
-              {typeof PhotoCredit === "function" && (
-                <figcaption><PhotoCredit credit={{ author: p.author, sourceUrl: p.sourcePage, license: p.license, licenseUrl: p.licenseUrl, changes: p.changes }} style={{ overflowWrap: "anywhere", color: "inherit" }} /></figcaption>
-              )}
             </figure>
           </li>
         ))}

@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -274,7 +280,7 @@
       <li><time datetime="2022-07-30T16:00">16:00 – 17:30</time><span><a href="/artists/hotfire/">Hotfire</a></span></li>
       <li><time datetime="2022-07-30T17:30">17:30 – 18:30</time><span>Dot</span></li>
       <li><time datetime="2022-07-30T18:30">18:30 – 20:00</time><span><a href="/artists/matroda/">Matroda</a><span class="also">Also here 2024</span></span></li>
-      <li><time datetime="2022-07-30T20:30">20:30 – 21:30</time><span><a href="/artists/jai-wolf/">Jai Wolf</a><span class="also">Also here 2015, 2016, 2017</span></span></li>
+      <li><time datetime="2022-07-30T20:30">20:30 – 21:30</time><span><a href="/artists/jai-wolf/">Jai Wolf</a><span class="also">Also here 2015–2017</span></span></li>
       <li><time datetime="2022-07-30T22:00">22:00 – 23:15</time><span><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2022-07-30T00:00">00:00 – 01:00</time><span><a href="/artists/lil-uzi-vert/">Lil Uzi Vert</a><span class="also">Also here 2016</span></span></li>
     </ul>
@@ -327,7 +333,7 @@
       <li><time datetime="2022-07-30T19:15">19:15 – 20:00</time><span>Frosttop (DnB)</span></li>
       <li><time datetime="2022-07-30T20:00">20:00 – 21:00</time><span><a href="/artists/revel/">Revel</a></span></li>
       <li><time datetime="2022-07-30T21:00">21:00 – 21:45</time><span><a href="/artists/jawns/">Jawns</a></span></li>
-      <li><time datetime="2022-07-30T21:45">21:45 – 22:45</time><span><a href="/artists/mr-carmack/">Mr. Carmack</a><span class="also">Also here 2014, 2015, 2016, 2021</span></span></li>
+      <li><time datetime="2022-07-30T21:45">21:45 – 22:45</time><span><a href="/artists/mr-carmack/">Mr. Carmack</a><span class="also">Also here 2014–2016, 2021</span></span></li>
       <li><time datetime="2022-07-30T22:45">22:45 – 23:45</time><span><a href="/artists/flosstradamus/">Flosstradamus</a><span class="also">Also here 2013, 2014, 2016, 2018, 2019, 2023</span></span></li>
       <li><time datetime="2022-07-30T23:45">23:45 – 01:00</time><span>Isoknock (Isoxo b2b Knock2)</span></li>
     </ul>
@@ -337,7 +343,7 @@
       <li><time datetime="2022-07-31T15:00">15:00 – 16:00</time><span><a href="/artists/luke-andy/">Luke Andy</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2022-07-31T16:00">16:00 – 17:00</time><span>Arnold &amp; Lane</span></li>
       <li><time datetime="2022-07-31T17:20">17:20 – 18:20</time><span><a href="/artists/drama/">Drama</a></span></li>
-      <li><time datetime="2022-07-31T18:35">18:35 – 19:35</time><span><a href="/artists/wax-motif/">Wax Motif</a><span class="also">Also here 2014, 2015, 2016, 2017, 2021, 2024</span></span></li>
+      <li><time datetime="2022-07-31T18:35">18:35 – 19:35</time><span><a href="/artists/wax-motif/">Wax Motif</a><span class="also">Also here 2014–2017, 2021, 2024</span></span></li>
       <li><time datetime="2022-07-31T19:50">19:50 – 20:20</time><span><a href="/artists/amine/">Amine</a></span></li>
       <li><time datetime="2022-07-31T20:35">20:35 – 22:05</time><span><a href="/artists/chris-lake/">Chris Lake</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2022-07-31T22:35">22:35 – 00:00</time><span><a href="/artists/porter-robinson/">Porter Robinson</a><span class="also">Also here 2016</span></span></li>
@@ -349,7 +355,7 @@
       <li><time datetime="2022-07-31T17:00">17:00 – 18:00</time><span><a href="/artists/rossy/">Rossy</a></span></li>
       <li><time datetime="2022-07-31T18:15">18:15 – 19:15</time><span><a href="/artists/evan-giia/">Evan Giia</a></span></li>
       <li><time datetime="2022-07-31T19:30">19:30 – 21:00</time><span><a href="/artists/sidepiece/">Sidepiece</a><span class="also">Also here 2024</span></span></li>
-      <li><time datetime="2022-07-31T21:00">21:00 – 22:30</time><span><a href="/artists/tchami/">Tchami</a><span class="also">Also here 2014, 2015, 2016, 2017, 2019</span></span></li>
+      <li><time datetime="2022-07-31T21:00">21:00 – 22:30</time><span><a href="/artists/tchami/">Tchami</a><span class="also">Also here 2014–2017, 2019</span></span></li>
       <li><time datetime="2022-07-31T23:00">23:00 – 00:00</time><span><a href="/artists/21-savage/">21 Savage</a><span class="also">Also here 2023</span></span></li>
     </ul>
     <h4>Green</h4>
@@ -380,7 +386,7 @@
       <li><time datetime="2022-07-31T16:15">16:15 – 17:30</time><span><a href="/artists/miane/">Miane</a></span></li>
       <li><time datetime="2022-07-31T17:30">17:30 – 19:00</time><span><a href="/artists/chloe-caillet/">Chloe Caillet</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2022-07-31T19:00">19:00 – 20:30</time><span><a href="/artists/dj-minx/">DJ Minx</a></span></li>
-      <li><time datetime="2022-07-31T20:30">20:30 – 22:00</time><span><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2019</span></span></li>
+      <li><time datetime="2022-07-31T20:30">20:30 – 22:00</time><span><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2012–2014, 2016, 2017, 2019</span></span></li>
       <li><time datetime="2022-07-31T22:00">22:00 – 00:00</time><span><a href="/artists/dj-tennis/">DJ Tennis</a><span class="also">Also here 2024</span></span></li>
     </ul>
     <h4>Corona Electric Beach</h4>
@@ -391,7 +397,7 @@
       <li><time datetime="2022-07-31T19:15">19:15 – 20:15</time><span><a href="/artists/qlank/">Qlank</a></span></li>
       <li><time datetime="2022-07-31T20:15">20:15 – 21:30</time><span><a href="/artists/longstoryshort/">Longstoryshort</a></span></li>
       <li><time datetime="2022-07-31T21:30">21:30 – 22:45</time><span>Shdws</span></li>
-      <li><time datetime="2022-07-31T22:45">22:45 – 00:00</time><span><a href="/artists/wax-motif/">Wax Motif</a><span class="also">Also here 2014, 2015, 2016, 2017, 2021, 2024</span></span></li>
+      <li><time datetime="2022-07-31T22:45">22:45 – 00:00</time><span><a href="/artists/wax-motif/">Wax Motif</a><span class="also">Also here 2014–2017, 2021, 2024</span></span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -448,13 +454,13 @@
       <li>Isoknock (Isoxo b2b Knock2)</li>
       <li><a href="/artists/isoxo/">Isoxo</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/ivy-lab/">Ivy Lab</a></li>
-      <li><a href="/artists/jai-wolf/">Jai Wolf</a><span class="also">Also here 2015, 2016, 2017</span></li>
+      <li><a href="/artists/jai-wolf/">Jai Wolf</a><span class="also">Also here 2015–2017</span></li>
       <li><a href="/artists/james-hype/">James Hype</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/jawns/">Jawns</a></li>
       <li><a href="/artists/joji/">Joji</a></li>
       <li><a href="/artists/josh-butler/">Josh Butler</a></li>
       <li><a href="/artists/joyryde/">Joyryde</a><span class="also">Also here 2018, 2021</span></li>
-      <li><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2019</span></li>
+      <li><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2012–2014, 2016, 2017, 2019</span></li>
       <li>K?D<span class="also">Also here 2018, 2021</span></li>
       <li><a href="/artists/kai-wachi/">Kai Wachi</a><span class="also">Also here 2018, 2023</span></li>
       <li><a href="/artists/koffee/">Koffee</a></li>
@@ -479,7 +485,7 @@
       <li><a href="/artists/miss-dre/">Miss Dre</a></li>
       <li><a href="/artists/montell2099/">Montell2099</a></li>
       <li><a href="/artists/moore-kismet/">Moore Kismet</a></li>
-      <li><a href="/artists/mr-carmack/">Mr. Carmack</a><span class="also">Also here 2014, 2015, 2016, 2021</span></li>
+      <li><a href="/artists/mr-carmack/">Mr. Carmack</a><span class="also">Also here 2014–2016, 2021</span></li>
       <li><a href="/artists/nghtmre/">Nghtmre</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/nia-archives/">Nia Archives</a></li>
       <li><a href="/artists/nicole-moudaber/">Nicole Moudaber</a></li>
@@ -507,7 +513,7 @@
       <li>Sub Focus b2b Zeds Dead</li>
       <li><a href="/artists/sullivan-king/">Sullivan King</a><span class="also">Also here 2018, 2023</span></li>
       <li>Svdden Death b2b Marauda</li>
-      <li><a href="/artists/tchami/">Tchami</a><span class="also">Also here 2014, 2015, 2016, 2017, 2019</span></li>
+      <li><a href="/artists/tchami/">Tchami</a><span class="also">Also here 2014–2017, 2019</span></li>
       <li><a href="/artists/thee-mike-b/">Thee Mike B</a><span class="also">Also here 2013, 2021, 2023</span></li>
       <li><a href="/artists/three-6-mafia/">Three 6 Mafia</a></li>
       <li><a href="/artists/tiga/">Tiga</a><span class="also">Also here 2010, 2015, 2026</span></li>
@@ -519,7 +525,7 @@
       <li><a href="/artists/valentino-khan/">Valentino Khan</a><span class="also">Also here 2014, 2015, 2018</span></li>
       <li>Villa</li>
       <li><a href="/artists/vintage-culture/">Vintage Culture</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/wax-motif/">Wax Motif</a><span class="also">Also here 2014, 2015, 2016, 2017, 2021, 2024</span></li>
+      <li><a href="/artists/wax-motif/">Wax Motif</a><span class="also">Also here 2014–2017, 2021, 2024</span></li>
       <li><a href="/artists/wenzday/">Wenzday</a></li>
       <li>Westley</li>
       <li><a href="/artists/will-clarke/">Will Clarke</a><span class="also">Also here 2016, 2018</span></li>
@@ -566,7 +572,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-15.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/hardsummer2022/" rel="nofollow noopener">Hard Summer 2022 Line-Up</a></li>
     </ul>
@@ -574,7 +580,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

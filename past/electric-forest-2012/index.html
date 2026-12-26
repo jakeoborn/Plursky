@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -217,7 +223,7 @@
     <h4>Sherwood Court</h4>
     <ul class="sets">
       <li><time datetime="2012-06-28T21:00">21:00 – 22:15</time><span><a href="/artists/conspirator/">Conspirator</a><span class="also">Also here 2011, 2014, 2017</span></span></li>
-      <li><time datetime="2012-06-28T22:45">22:45 – 00:00</time><span><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2026</span></span></li>
+      <li><time datetime="2012-06-28T22:45">22:45 – 00:00</time><span><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011, 2013–2019, 2026</span></span></li>
       <li><time datetime="2012-06-28T00:30">00:30 – 01:45</time><span><a href="/artists/beats-antique/">Beats Antique</a><span class="also">Also here 2011, 2013, 2016</span></span></li>
     </ul>
     <h4>Tripolee</h4>
@@ -233,7 +239,7 @@
     </ul>
     <h4>Forest Stage</h4>
     <ul class="sets">
-      <li><time datetime="2012-06-28T19:00">19:00 – 19:45</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2012-06-28T19:00">19:00 – 19:45</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2013–2019, 2022–2026</span></span></li>
       <li><time datetime="2012-06-28T20:00">20:00 – 21:00</time><span>Dumptruck Butterlips</span></li>
       <li><time datetime="2012-06-28T21:15">21:15 – 22:00</time><span>Nathaniel Rateliff</span></li>
       <li><time datetime="2012-06-28T22:15">22:15 – 22:30</time><span>Collaboraction</span></li>
@@ -252,7 +258,7 @@
     <ul class="sets">
       <li><time datetime="2012-06-29T15:15">15:15 – 16:45</time><span><a href="/artists/gary-clark-jr/">Gary Clark Jr.</a></span></li>
       <li><time datetime="2012-06-29T17:30">17:30 – 19:00</time><span>Midnite</span></li>
-      <li><time datetime="2012-06-29T20:00">20:00 – 23:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2012-06-29T20:00">20:00 – 23:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013–2015, 2017, 2018, 2022–2025</span></span></li>
       <li><time datetime="2012-06-29T00:30">00:30 – 02:15</time><span><a href="/artists/thievery-corporation/">Thievery Corporation</a><span class="also">Also here 2017</span></span></li>
     </ul>
     <h4>Sherwood Court</h4>
@@ -301,7 +307,7 @@
     <ul class="sets">
       <li><time datetime="2012-06-30T15:15">15:15 – 16:45</time><span>The Infamous Stringdusters with Special Guests</span></li>
       <li><time datetime="2012-06-30T17:30">17:30 – 19:00</time><span><a href="/artists/santigold/">Santigold</a></span></li>
-      <li><time datetime="2012-06-30T20:00">20:00 – 00:00</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2012-06-30T20:00">20:00 – 00:00</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013–2015, 2017, 2018, 2022–2025</span></span></li>
       <li><time datetime="2012-06-30T00:45">00:45 – 02:00</time><span><a href="/artists/girl-talk/">Girl Talk</a></span></li>
     </ul>
     <h4>Sherwood Court</h4>
@@ -329,7 +335,7 @@
     <ul class="sets">
       <li><time datetime="2012-06-30T15:30">15:30 – 16:30</time><span>Dumptruck Butterlips</span></li>
       <li><time datetime="2012-06-30T16:45">16:45 – 17:15</time><span>Mixcloud Mix Match Winner Prymativ</span></li>
-      <li><time datetime="2012-06-30T17:30">17:30 – 18:15</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2012-06-30T17:30">17:30 – 18:15</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2013–2019, 2022–2026</span></span></li>
       <li><time datetime="2012-06-30T18:30">18:30 – 19:30</time><span>Nadis Warriors</span></li>
       <li><time datetime="2012-06-30T20:00">20:00 – 21:00</time><span>Love in the Circus</span></li>
       <li><time datetime="2012-06-30T21:30">21:30 – 22:30</time><span>Nobody Beats the Drum (DJ)</span></li>
@@ -340,8 +346,8 @@
     <ul class="sets">
       <li><time datetime="2012-07-01T15:00">15:00 – 16:15</time><span><a href="/artists/karl-denson-s-tiny-universe/">Karl Denson's Tiny Universe</a><span class="also">Also here 2011, 2016, 2018</span></span></li>
       <li><time datetime="2012-07-01T17:00">17:00 – 18:15</time><span>The Travelin' McCourys featuring Keller Williams</span></li>
-      <li><time datetime="2012-07-01T18:45">18:45 – 22:15</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2012-07-01T23:00">23:00 – 00:30</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2011, 2015, 2016, 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2012-07-01T18:45">18:45 – 22:15</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013–2015, 2017, 2018, 2022–2025</span></span></li>
+      <li><time datetime="2012-07-01T23:00">23:00 – 00:30</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2011, 2015–2019</span></span></li>
     </ul>
     <h4>Sherwood Court</h4>
     <ul class="sets">
@@ -377,7 +383,7 @@
       <li><a href="/artists/alvin-risk/">Alvin Risk</a></li>
       <li><a href="/artists/autoerotique/">AutoErotique</a></li>
       <li>Balkan Beat Box<span class="also">Also here 2016</span></li>
-      <li><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2011, 2015, 2016, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2011, 2015–2019</span></li>
       <li><a href="/artists/beats-antique/">Beats Antique</a><span class="also">Also here 2011, 2013, 2016</span></li>
       <li><a href="/artists/big-freedia/">Big Freedia</a></li>
       <li><a href="/artists/big-gigantic/">Big Gigantic</a><span class="also">Also here 2011, 2017, 2022</span></li>
@@ -394,12 +400,12 @@
       <li><a href="/artists/dada-life/">Dada Life</a></li>
       <li><a href="/artists/das-racist/">Das Racist</a></li>
       <li><a href="/artists/datsik/">Datsik</a></li>
-      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2013–2019, 2022–2026</span></li>
       <li>DJ SOLO</li>
       <li>DrFameus</li>
       <li>Dumptruck Butterlips</li>
       <li><a href="/artists/elephant-revival/">Elephant Revival</a></li>
-      <li><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2026</span></li>
+      <li><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011, 2013–2019, 2026</span></li>
       <li><a href="/artists/felix-cartal/">Felix Cartal</a></li>
       <li><a href="/artists/franki-chan/">Franki Chan</a></li>
       <li>Fruit Bats</li>
@@ -450,7 +456,7 @@
       <li><a href="/artists/the-knocks/">The Knocks</a><span class="also">Also here 2019, 2022, 2025</span></li>
       <li><a href="/artists/the-m-machine/">The M Machine</a></li>
       <li><a href="/artists/the-soul-rebels/">The Soul Rebels</a></li>
-      <li><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2013–2015, 2017, 2018, 2022–2025</span></li>
       <li>The Travelin' McCourys featuring Keller Williams</li>
       <li>The Untz Challenge III / SPEKTR</li>
       <li><a href="/artists/thievery-corporation/">Thievery Corporation</a><span class="also">Also here 2017</span></li>
@@ -502,7 +508,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2012-07-05.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20120705170750/http://electricforestfestival.com/set-times.php" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://electricforestfestival.com/" rel="nofollow noopener">Official site</a></li>
@@ -511,7 +517,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

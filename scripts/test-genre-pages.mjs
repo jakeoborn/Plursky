@@ -5,7 +5,7 @@
 //   - only allowlisted festivals appear on a genre page (EDC Las Vegas 2026);
 //   - a genre page lists exactly the acts whose own genre string names it;
 //   - a page exists exactly for each genre with 3+ acts;
-//   - the stamp is the newest recorded read of a listed source (as on /f/);
+//   - no page prints the day a source was checked;
 //   - the intro's count and named lineup match the data;
 //   - sitemap-genres.xml lists exactly the pages, and robots.txt points at it.
 // Each check then meets a mutation it has to catch.
@@ -45,8 +45,8 @@ function checkPage(k, html) {
   for (const a of listed) if (!exp.has(a)) { out.push(`${k}: ${a} is listed but its genre does not name ${k}`); break; }
   const rank = (html.match(/<ol class="rank">([\s\S]*?)<\/ol>/) || [])[1] || '';
   for (const n of others) if (rank.includes(`>${n}<`)) { out.push(`${k}: ${n} ranked, but only ${ALLOW.join(', ')} is ruled in`); break; }
-  const s = html.match(/<p class="checked">Festival sources last checked on <time datetime="([^"]+)">/);
-  if (!s) out.push(`${k}: no "Festival sources last checked on" stamp`); else if (s[1] !== stamp) out.push(`${k}: "checked on ${s[1]}", the newest recorded read is ${stamp}`);
+  const d = html.replace(/<[^>]*>/g, ' ').match(/(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|published) (?:on )?(?:\d{4}-\d{2}|[A-Z][a-z]{2} \d))/i);
+  if (d) out.push(`${k}: prints a check date: "${d[0]}"`);
   // The intro is a count and a scope claim: the count is this genre's acts and
   // the scope names exactly the ruled-in lineups (never a vaguer plural).
   const intro = decode((html.match(/<p class="intro">([^<]*)<\/p>/) || [])[1] || '');
@@ -65,7 +65,7 @@ for (const [k, s] of want) { if ((s.size >= 3) !== dirs.has(k)) fail(`${k}: ${s.
 for (const k of dirs) if (!want.has(k)) fail(`${k}: a page for a genre no allowlisted act carries`);
 for (const k of dirs) { const p = checkPage(k, readFileSync(join(DIR, k, 'index.html'), 'utf8')); if (p.length) p.forEach(fail); else ok(); }
 const idx = readFileSync(join(DIR, 'index.html'), 'utf8');
-if (!idx.includes(`datetime="${stamp}"`)) fail('genres/ index: stamp is not the newest recorded read'); else ok();
+if (/(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|published) (?:on )?(?:\d{4}-\d{2}|[A-Z][a-z]{2} \d))/i.test(idx.replace(/<[^>]*>/g, ' '))) fail('genres/ index prints a check date'); else ok();
 if (!decode(idx).includes(`${want.size} genres on the ${ALLOW.map(id => cfg(id).name).join(' and ')} lineup, by Plursky's own genre tags.`)) fail('genres/ index: intro count or named lineup does not match the data'); else ok();
 if (/not tagged/i.test(idx) || !idx.includes('have not been source-verified for these pages')) fail('genres/ index: the other-festivals note is missing or says "not tagged"'); else ok();
 const sm = existsSync(join(ROOT, 'sitemap-genres.xml')) ? readFileSync(join(ROOT, 'sitemap-genres.xml'), 'utf8') : '';
@@ -79,11 +79,10 @@ const mutants = [
   ['an untagged act listed', h => h.replace('<ul class="acts">', '<ul class="acts">\n      <li>Some Guessed Act</li>')],
   ['a tagged act dropped', h => h.replace(/\n      <li>Darude<\/li>/, '')],
   ['a festival outside the ruling ranked', h => h.replace('<ol class="rank">', `<ol class="rank">\n      <li><a href="/f/x/">${others[0]}</a> 3 acts</li>`)],
-  ['the stamp moved past the last read', h => h.replace(/(<p class="checked">Festival sources last checked on <time datetime=")[^"]+/, '$12099-01-01')],
+  ['a check date back', h => h.replace('<h1>', '<p>Festival sources last checked on 2026-09-24.</p><h1>')],
   ['the old vague "festival lineups Plursky has tagged" intro back', h => h.replace(/(<p class="intro">\d+ [^<]*? acts?) on [^<]*<\/p>/, '$1 on festival lineups Plursky has tagged.</p>')],
   ['an inflated act count in the intro', h => h.replace(/<p class="intro">(\d+)/, (m, d) => `<p class="intro">${+d + 5}`)],
   ['the old "not tagged yet" sentence back', h => h.replace(/Only [^<]*? is included; genre tags for other festivals have not been source-verified for these pages\./g, 'Other festivals are not tagged yet, so they are not counted.')],
-  ['the stamp dropped', h => h.replace(/  <p class="checked">[^\n]*\n/, '')],
 ];
 let caught = 0;
 for (const [label, mut] of mutants) { const m = mut(base); if (m === base) fail(`mutation "${label}" did not land`); else if (checkPage('trance', m).length) { caught++; ok(); } else fail(`mutation "${label}": NOT caught`); }

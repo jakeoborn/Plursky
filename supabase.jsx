@@ -1241,7 +1241,7 @@ const _STORAGE_KEY_CLASSES = {
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: [
     "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
-    "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
+    "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [
     "onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed",
@@ -2876,7 +2876,7 @@ function sbGenerateShareToken() {
 
 // No caller since #2 (stage-only crew share): the live_shares table these
 // write to was never created in prod, so every write failed silently, and a
-// public link is out of scope. Kept only so an old share.html link fails soft.
+// public link is out of scope. share.html now only says such a link has ended.
 async function sbLiveShareStart({ token, pid, name, color, expiresAt, gps, stageId }) {
   if (!_sb || !token) return { error: "no_supabase_or_token" };
   const row = {

@@ -152,9 +152,9 @@ export const ledgerActs = (page) => page.evaluate(() => {
 // stage, name) are measured against what is really behind each one: the text
 // is hidden, the viewport is shot, and the mean colour under the label's box
 // is the ground, backings included. Alongside: the name's type (Chivo 800,
-// 40px solo / 32px b2b, no text shadow), the backing colour (the neutral
+// 52px solo / 34px b2b, no text shadow), the backing colour (the neutral
 // shade, never a violet cast), the schedule range on one line at its size,
-// and the visible photo credit. `cmp` is any page that can draw the shot on
+// and any photo credit line (there should be none). `cmp` is any page that can draw the shot on
 // a canvas.
 export async function heroEvidence(page, cmp) {
   const meta = await page.evaluate(() => {

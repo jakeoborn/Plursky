@@ -423,13 +423,12 @@
   .spot-name.long{font-size:28px;line-height:1.04}
   .spot-meta{font:500 13px/1.35 var(--f-ui);color:var(--media-ink-2)}
   /* Each credit link is a full 44px target, at any type size. */
-  .spot-credit a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
   /* Lineup headliners billboard (lineup.jsx LineupHeadliners): the festival photo behind the day's biggest names. Text is in flow, so the card grows with large type; only .lh-media clips. */
   .lh-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:260px;box-sizing:border-box;padding:14px 16px 10px;border-radius:20px;background:#1C1B19;color:var(--media-ink);box-shadow:0 10px 30px -12px rgba(0,0,0,.45)}
   .lh-card.plain{min-height:0;background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 34%,transparent),transparent 62%),#1C1B19}
   .lh-media{position:absolute;inset:0;overflow:hidden;border-radius:inherit}
-  .lh-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .lh-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.15) 30%,rgba(0,0,0,.6) 58%,rgba(0,0,0,.9) 100%)}
+  .lh-media>img{position:absolute;inset:0;width:100%;height:72%;object-fit:cover}
+  .lh-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,16,20,.25) 0%,rgba(12,16,20,.08) 20%,rgba(12,16,20,.72) 42%,rgba(12,16,20,.94) 60%,#0C1014 72%)}
   .lh-eyebrow{position:relative;align-self:flex-start;margin-bottom:auto;padding:5px 10px;border-radius:999px;background:rgba(10,10,10,.72);font:600 12px/1.2 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;color:var(--media-ink)}
   .lh-card.plain .lh-eyebrow{margin-bottom:14px}
   .lh-list{position:relative;list-style:none;margin:28px 0 0;padding:0}
@@ -729,7 +728,6 @@
   /* The festival photo, full bleed between the poster's foot and the fold. */
   .np-photo{position:relative;margin:0 -18px;aspect-ratio:16/9;overflow:hidden;background:#1C1B19}
   .np-photo>img{display:block;width:100%;height:100%;object-fit:cover;animation:fadeIn .4s}
-  .np-photo-credit{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 6px;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0));color:#fff;font:500 11px/1.3 var(--f-data);letter-spacing:.03em;text-align:right}
   /* The claim block and the saved list under the fold. */
   .np-block{padding:25px 18px;border-bottom:1px solid var(--np-ink)}
   .np-block .np-body{margin-top:20px;max-width:288px}
@@ -769,7 +767,6 @@
   .np-gallery figure{margin:0}
   .np-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:var(--rad-sm,8px);background:var(--s3)}
   .np-gallery>ul>li:first-child img{aspect-ratio:3/2}
-  .np-gallery figcaption{margin-top:6px}
   .np-util{margin-top:8px;padding:23px 18px;background:var(--np-ink);color:var(--np-paper)}
   .np-links{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:4px 16px;margin-top:12px}
   .np-link{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;padding:0;background:none;border:0;text-decoration:none;border-bottom:1px solid rgba(242,243,235,.25);color:inherit;text-align:left;cursor:pointer;font:500 12px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
@@ -883,6 +880,9 @@
   .lp .spot-name.long{font-size:24px;line-height:1.02}
   .lp .spot-when{border-radius:2px;font:500 11px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
   .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
+  /* Behind the iPhone's clock: what scrolls under it is blurred away. Sticky counts from inside the scroller's own padding. */
+  .np-clock{display:flow-root;position:sticky;top:calc(-1 * (var(--top-pad,0px) + 4px));height:0;margin:calc(-1 * (var(--top-pad,0px) + 4px)) 0 calc(var(--top-pad,0px) + 4px);z-index:40;pointer-events:none}
+  .np-clock::before{content:"";position:absolute;inset:0 0 auto;height:calc(var(--top-pad,0px) * 1.25);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
   /* One night: the pinned field and the type that scrolls over it. The
      picture is dark in both modes, so everything on it is chalk. */
   .lp-night{position:relative;--peak:0;--dawn:0;background:#0B1420;--np-ink:#F5F3ED;--np-ink-2:rgba(245,243,237,.86);--np-paper:#10181C;color:#F5F3ED;margin-top:calc(-1 * (var(--top-pad,0px) + 4px))}
@@ -932,6 +932,16 @@
   .lp-night .np-jt{font-size:clamp(46px,14.6vw,84px);line-height:1;letter-spacing:-.035em}
   .lp-night .np-j p{font-size:17px;line-height:1.45;margin-top:14px;color:#F5F3ED}
   .lp-night+.lp-app{margin-top:24px}
+  /* Memories before the first photo: prints pegged to the ribbons at sunrise, the same field as Home. */
+  .day-n{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;box-sizing:border-box;border-radius:10px;background:var(--acc);color:var(--on-acc);font:700 12px/1 var(--f-ui);font-variant-numeric:tabular-nums}
+  .day-n.clash{background:none;box-shadow:inset 0 0 0 1.5px var(--clash);color:var(--clash)}
+  .me-group{margin-bottom:12px;border-radius:20px;overflow:hidden;background:var(--s2);box-shadow:var(--e1)}
+  .me-group .duo-card{margin:0!important;border:0!important;border-radius:0;background:transparent;box-shadow:none}
+  .me-group>.duo-card+.duo-card{border-top:1px solid var(--line)!important}
+  .mem-first{margin:20px -20px 0;min-height:min(620px,calc(100dvh - 230px));padding:20px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;color:#F5F3ED;text-shadow:0 0 14px rgba(8,14,22,.6),0 1px 3px rgba(8,14,22,.45);background:linear-gradient(0deg,rgba(8,14,22,.84),rgba(8,14,22,.66) 230px,rgba(8,14,22,.5) 300px,rgba(8,14,22,0) 430px),url(./night-prints.webp) 50% 12%/cover no-repeat #0B1420}
+  .mem-first h2{margin:0;font:800 clamp(34px,10.4vw,46px)/1 var(--f-display,Chivo),Chivo,sans-serif;letter-spacing:-.035em}
+  .mem-first p{margin:12px 0 18px;font-size:16px;line-height:1.45;color:#F5F3ED}
+  .mem-first button{background:#F5F3ED!important;color:#151C1D!important;text-shadow:none;box-shadow:none!important}
   @media (min-width:900px){.lp-night .lp-top{padding:0}.lp-night .lp-top>.lp-hero{padding:16px 18px 28px}.lp-night .lp-top>.lp-ticket{margin:0;max-width:420px}.lp-night .lp-four .np-journey{display:block}}
   .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
   .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}

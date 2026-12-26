@@ -92,15 +92,15 @@ function OnbSchedulePreview() {
           </div>
         );
       })}
+      <PhotoCreditLink style={{ padding: 0 }} />
     </div>
   );
 }
 
 // The real hero-card renderer, so onboarding shows the card a user keeps. With
 // none of their own photos yet, the act's ledger portrait stands in, on screen
-// only (_renderHeroPreview), so the story never shows an empty black card. A
-// ledger portrait is a licensed photo, so its credit shows under the card, as
-// under the artist page's hero (PhotoCredit).
+// only (_renderHeroPreview), so the story never shows an empty black card. Its
+// photographer is named on photo-credits.html.
 function OnbCardPreview({ artists, count = 1 }) {
   const [cards, setCards] = React.useState({});
   React.useEffect(() => {
@@ -114,23 +114,23 @@ function OnbCardPreview({ artists, count = 1 }) {
         if (!live || !blob) continue;
         const u = URL.createObjectURL(blob);
         made.push(u);
-        setCards(prev => ({ ...prev, [i]: { url: u, credit: c._photoCredit || null } }));
+        setCards(prev => ({ ...prev, [i]: { url: u } }));
       }
     })();
     return () => { live = false; made.forEach(u => { try { URL.revokeObjectURL(u); } catch {} }); };
   }, []);
   return (
-    <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
+    <div>
+      <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
       {artists.slice(0, count).map((a, i) => (
         <div key={a.id} style={{ width: count === 1 ? "72%" : "31%", minWidth: 0 }}>
           <div style={{ aspectRatio: "4 / 5", borderRadius: 14, overflow: "hidden", background: "var(--paper-2)" }}>
             {cards[i] && <img src={cards[i].url} alt={`${a.name} set card`} style={{ width: "100%", height: "100%", display: "block" }} />}
           </div>
-          {cards[i]?.credit && typeof PhotoCredit === "function" && (
-            <PhotoCredit data-onb-photo-credit="1" credit={cards[i].credit} style={{ marginTop: 4, overflowWrap: "anywhere" }} />
-          )}
         </div>
       ))}
+      </div>
+      <PhotoCreditLink />
     </div>
   );
 }

@@ -543,7 +543,7 @@ function readoutHonest(avatar) {
 // draw, fitted by scripts/build-geo-plate.py into a north-up plate
 // (cfg.mapGeoref). That places the art, never a stage: stages keep following
 // gpsAnchors and the gates above, so a fitted festival still pins nothing and
-// reads STAGES PENDING until its stages are checked. Only a fit whose ties
+// reads NO STAGE PINS until its stages are checked. Only a fit whose ties
 // agree within ARTFIT_MAX_RMS_M counts; a looser one is ignored, not faded.
 // The one exception is a fit its ties file marks `approximate` (Jake,
 // 2026-11-12: "I think we can make it work with event map over the location
@@ -2210,8 +2210,8 @@ function MapScreen({ state, setState }) {
   const artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   const artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
   const mapPostureLabel = artYear + (REAL_MAP_ONLY || (useRealMap && !REAL_MAP_PLACES_CHECKED)
-    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · STAGES PENDING" : "OFFICIAL MAP · STAGES PENDING")
-      : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · STAGES PENDING" : "VENUE MAP · STAGES PENDING")
+    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS")
+      : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS")
     : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3
         ? "OFFICIAL MAP"
         : "LAYOUT ONLY");
@@ -2638,7 +2638,7 @@ function MapScreen({ state, setState }) {
           </button>
         )}
         {/* The title never shrinks under the posture label: a long label
-            ("NOT TO SCALE · STAGES PENDING") wraps to its own line instead
+            ("NOT TO SCALE · NO STAGE PINS") wraps to its own line instead
             of printing over "Map" (#313 review, 320–393 pt), and a label
             longer than the header ("2025 MAP · NOT TO SCALE · STAGES
             PENDING" at 280) wraps inside it instead of running off screen. */}
@@ -2927,7 +2927,7 @@ function MapScreen({ state, setState }) {
             One line, and it names what is shared: the stage, never a position. */}
         {isSharing && (
           <button data-sharing-pill onClick={() => setShareState(null)} aria-label="Stop sharing your stage with your crew" style={{
-            position: "absolute", top: 98, left: 10, whiteSpace: "nowrap",
+            position: "absolute", top: 108, left: 10, whiteSpace: "nowrap",
             zIndex: 6, display: "flex", alignItems: "center", gap: 7,
             padding: "5px 12px", borderRadius: 999, cursor: "pointer", border: "none",
             background: "rgba(var(--signal-rgb),0.96)", color: "var(--ink)",
@@ -3125,6 +3125,7 @@ function MapScreen({ state, setState }) {
                         <div className="duo-body-s duo-ink2" style={{ fontWeight: 400 }}>Try an artist name, a stage, or a genre.</div>
                       </div>
                     )}
+                    {artistMatches.length > 0 && <PhotoCreditLink />}
                   </div>
                 </div>
               )}
@@ -5764,7 +5765,10 @@ function RealMap({
           else grounds.forEach((ll) => b.extend(ll));
           const box = containerRef.current?.getBoundingClientRect();
           // Sides leave half a pill's width (~90 px) so an edge stage's name fits.
-          const pad = { top: 150, bottom: 150, left: 95, right: 105 };
+          // With nothing pinned there are no names to fit: fill the width with the
+          // grounds. Someone's own photo pins keep the wider view, or the closer
+          // one opens with a pin past the edge.
+          const pad = stages.length >= 2 || photoPinsRef.current.length ? { top: 150, bottom: 150, left: 95, right: 105 } : { top: 120, bottom: 140, left: 60, right: 56 };
           const cam = box && box.width > pad.left + pad.right + 40 && box.height > pad.top + pad.bottom + 40
             ? map.cameraForBounds(b, { padding: pad, bearing: 0 }) : null;
           if (cam) { home.center = cam.center; home.zoom = Math.min(cam.zoom, 17.5); home.pitch = OPENING_PITCH_PINNED; }
@@ -6207,14 +6211,14 @@ function RealMap({
       {packMode ? (
         <div role="status" className="duo-code" style={{
           position: "absolute", top: 58, left: 10, zIndex: 4,
-          background: "var(--offline-badge-bg, rgba(var(--shade-rgb),0.78))", color: "var(--ink)",
+          background: "var(--offline-badge-bg, var(--paper))", color: "var(--ink)",
           borderColor: "rgba(var(--ink-rgb),0.18)", padding: "8px 10px 7px",
           backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)",
         }}>OFFLINE — SHOWING CACHED MAP</div>
       ) : (
       <div ref={styleSwitchRef} data-realmap-style-switch style={{
         position: "absolute", top: 58, left: 10, zIndex: 4,
-        display: "flex", background: "rgba(var(--shade-rgb),0.78)",
+        display: "flex", background: "var(--paper)",
         border: "1px solid rgba(var(--ink-rgb),0.18)",
         borderRadius: 999, padding: 3, gap: 2,
         backdropFilter: "blur(8px)",
@@ -6223,12 +6227,12 @@ function RealMap({
         {Object.entries(REAL_MAP_STYLES).map(([k, cfg]) => {
           const on = styleKey === k;
           return (
-            <button key={k} onClick={() => pickStyle(k)} style={{
-              background: on ? "var(--ember)" : "transparent",
-              color: "var(--ink)", border: "none",
-              padding: "5px 11px", borderRadius: 999,
-              fontFamily: "'Geist Mono',monospace", fontSize: 9,
-              letterSpacing: 1.3, fontWeight: 700,
+            <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} style={{
+              background: on ? "var(--acc)" : "transparent",
+              color: on ? "var(--on-acc)" : "var(--ink)", border: "none",
+              padding: "0 12px", minHeight: 36, borderRadius: 999,
+              fontFamily: "var(--f-ui)", fontSize: 11,
+              letterSpacing: ".04em", fontWeight: 700,
               cursor: "pointer", transition: "background 0.15s",
             }}>{cfg.label}</button>
           );
@@ -7828,6 +7832,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           See all {sets.length} sets ↓
         </button>
       )}
+      <PhotoCreditLink />
       </div>
     </div>
   );

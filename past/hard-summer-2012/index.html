@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -230,7 +236,7 @@
     </ul>
     <h4>RBMA Discotheque</h4>
     <ul class="sets">
-      <li><time datetime="2012-08-03T17:10">17:10 – 17:55</time><span><a href="/artists/lunice/">LUNICE</a><span class="also">Also here 2014, 2015, 2016</span></span></li>
+      <li><time datetime="2012-08-03T17:10">17:10 – 17:55</time><span><a href="/artists/lunice/">LUNICE</a><span class="also">Also here 2014–2016</span></span></li>
       <li><time datetime="2012-08-03T17:55">17:55 – 18:40</time><span><a href="/artists/baio/">BAIO</a></span></li>
       <li><time datetime="2012-08-03T18:40">18:40 – 19:35</time><span><a href="/artists/john-talabot/">JOHN TALABOT</a></span></li>
       <li><time datetime="2012-08-03T19:35">19:35 – 20:30</time><span><a href="/artists/light-year/">LIGHT YEAR</a></span></li>
@@ -248,14 +254,14 @@
       <li><time datetime="2012-08-03T21:00">21:00 – 22:00</time><span><a href="/artists/craze/">CRAZE</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2012-08-03T22:00">22:00 – 22:40</time><span><a href="/artists/danny-brown/">DANNY BROWN</a></span></li>
       <li><time datetime="2012-08-03T22:40">22:40 – 23:50</time><span><a href="/artists/araabmuzik/">ARAABMUZIK</a></span></li>
-      <li><time datetime="2012-08-03T23:50">23:50 – 00:50</time><span><a href="/artists/a-trak/">A-TRAK</a><span class="also">Also here 2014, 2017, 2018, 2019, 2021</span></span></li>
+      <li><time datetime="2012-08-03T23:50">23:50 – 00:50</time><span><a href="/artists/a-trak/">A-TRAK</a><span class="also">Also here 2014, 2017–2019, 2021</span></span></li>
     </ul>
     <h3 id="day-2">Saturday, August 4</h3>
     <h4>Hard Stage</h4>
     <ul class="sets">
       <li><time datetime="2012-08-04T17:20">17:20 – 18:00</time><span><a href="/artists/jason-bentley/">JASON BENTLEY</a></span></li>
       <li><time datetime="2012-08-04T18:00">18:00 – 18:45</time><span>SMIMS &amp; BELLE</span></li>
-      <li><time datetime="2012-08-04T18:45">18:45 – 19:45</time><span><a href="/artists/a-trak/">A-TRAK</a><span class="also">Also here 2014, 2017, 2018, 2019, 2021</span></span></li>
+      <li><time datetime="2012-08-04T18:45">18:45 – 19:45</time><span><a href="/artists/a-trak/">A-TRAK</a><span class="also">Also here 2014, 2017–2019, 2021</span></span></li>
       <li><time datetime="2012-08-04T20:00">20:00 – 21:00</time><span><a href="/artists/squarepusher/">SQUAREPUSHER</a></span></li>
       <li><time datetime="2012-08-04T21:25">21:25 – 22:25</time><span><a href="/artists/bloody-beetroots/">BLOODY BEETROOTS</a></span></li>
       <li><time datetime="2012-08-04T22:55">22:55 – 00:10</time><span><a href="/artists/nero/">NERO</a><span class="also">Also here 2011, 2014</span></span></li>
@@ -276,7 +282,7 @@
       <li><time datetime="2012-08-04T18:00">18:00 – 18:50</time><span>THE STARSHIP CONNECTION</span></li>
       <li><time datetime="2012-08-04T18:50">18:50 – 19:40</time><span><a href="/artists/brenmar/">BRENMAR</a></span></li>
       <li><time datetime="2012-08-04T21:20">21:20 – 22:20</time><span><a href="/artists/justin-martin/">JUSTIN MARTIN</a><span class="also">Also here 2013, 2014, 2016, 2017, 2019, 2022</span></span></li>
-      <li><time datetime="2012-08-04T22:20">22:20 – 23:20</time><span><a href="/artists/brodinski/">BRODINSKI</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017</span></span></li>
+      <li><time datetime="2012-08-04T22:20">22:20 – 23:20</time><span><a href="/artists/brodinski/">BRODINSKI</a><span class="also">Also here 2013–2017</span></span></li>
       <li><time datetime="2012-08-04T23:20">23:20 – 00:20</time><span><a href="/artists/claude-vonstroke/">CLAUDE VONSTROKE</a><span class="also">Also here 2013, 2016, 2017, 2019</span></span></li>
       <li><time datetime="2012-08-04T00:20">00:20 – 01:50</time><span><a href="/artists/james-murphy/">JAMES MURPHY</a></span></li>
     </ul>
@@ -286,7 +292,7 @@
       <li><time datetime="2012-08-04T18:30">18:30 – 19:30</time><span>HUORATRON</span></li>
       <li><time datetime="2012-08-04T19:45">19:45 – 20:45</time><span>BIRDY NAM NAM</span></li>
       <li><time datetime="2012-08-04T21:10">21:10 – 22:10</time><span><a href="/artists/alvin-risk/">ALVIN RISK</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2012-08-04T22:10">22:10 – 23:25</time><span><a href="/artists/dillon-francis/">DILLON FRANCIS</a><span class="also">Also here 2011, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2023</span></span></li>
+      <li><time datetime="2012-08-04T22:10">22:10 – 23:25</time><span><a href="/artists/dillon-francis/">DILLON FRANCIS</a><span class="also">Also here 2011, 2013–2016, 2018, 2019, 2021, 2023</span></span></li>
       <li><time datetime="2012-08-04T23:25">23:25 – 00:40</time><span><a href="/artists/zedd/">ZEDD</a><span class="also">Also here 2013, 2026</span></span></li>
     </ul>
   </section>
@@ -295,7 +301,7 @@
     <p class="note">56 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
       <li><a href="/artists/12th-planet/">12TH PLANET</a><span class="also">Also here 2017, 2019</span></li>
-      <li><a href="/artists/a-trak/">A-TRAK</a><span class="also">Also here 2014, 2017, 2018, 2019, 2021</span></li>
+      <li><a href="/artists/a-trak/">A-TRAK</a><span class="also">Also here 2014, 2017–2019, 2021</span></li>
       <li><a href="/artists/action-bronson/">ACTION BRONSON</a></li>
       <li><a href="/artists/alex-metric/">ALEX METRIC</a><span class="also">Also here 2013, 2014</span></li>
       <li><a href="/artists/alvin-risk/">ALVIN RISK</a><span class="also">Also here 2013</span></li>
@@ -309,7 +315,7 @@
       <li><a href="/artists/boys-noize/">BOYS NOIZE</a><span class="also">Also here 2011, 2015, 2016, 2023, 2024, 2026</span></li>
       <li><a href="/artists/breakbot/">BREAKBOT</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/brenmar/">BRENMAR</a></li>
-      <li><a href="/artists/brodinski/">BRODINSKI</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017</span></li>
+      <li><a href="/artists/brodinski/">BRODINSKI</a><span class="also">Also here 2013–2017</span></li>
       <li><a href="/artists/buraka-som-sistema/">BURAKA SOM SISTEMA</a></li>
       <li><a href="/artists/chromeo/">CHROMEO</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/claude-vonstroke/">CLAUDE VONSTROKE</a><span class="also">Also here 2013, 2016, 2017, 2019</span></li>
@@ -317,7 +323,7 @@
       <li><a href="/artists/craze/">CRAZE</a><span class="also">Also here 2021</span></li>
       <li><a href="/artists/danny-brown/">DANNY BROWN</a></li>
       <li><a href="/artists/datsik/">DATSIK</a></li>
-      <li><a href="/artists/dillon-francis/">DILLON FRANCIS</a><span class="also">Also here 2011, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2023</span></li>
+      <li><a href="/artists/dillon-francis/">DILLON FRANCIS</a><span class="also">Also here 2011, 2013–2016, 2018, 2019, 2021, 2023</span></li>
       <li>DJ ANTENTION</li>
       <li><a href="/artists/erol-alkan/">EROL ALKAN</a><span class="also">Also here 2010, 2015</span></li>
       <li><a href="/artists/fake-blood/">FAKE BLOOD</a></li>
@@ -333,7 +339,7 @@
       <li><a href="/artists/justin-martin/">JUSTIN MARTIN</a><span class="also">Also here 2013, 2014, 2016, 2017, 2019, 2022</span></li>
       <li><a href="/artists/light-year/">LIGHT YEAR</a></li>
       <li><a href="/artists/little-dragon/">LITTLE DRAGON</a></li>
-      <li><a href="/artists/lunice/">LUNICE</a><span class="also">Also here 2014, 2015, 2016</span></li>
+      <li><a href="/artists/lunice/">LUNICE</a><span class="also">Also here 2014–2016</span></li>
       <li><a href="/artists/magnetic-man/">MAGNETIC MAN</a></li>
       <li><a href="/artists/miike-snow/">MIIKE SNOW</a></li>
       <li>Mr. Muthfuckin’ eXquire</li>
@@ -391,7 +397,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2012-08-20.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20120820035607/http://www.hardfest.com:80/hardsummer/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://www.hardsummer.com/" rel="nofollow noopener">Official site</a></li>
@@ -400,7 +406,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

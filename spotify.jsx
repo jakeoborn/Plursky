@@ -484,6 +484,7 @@ function SpotifyScreen({ state, setState }) {
             )}
           </div>
         )}
+        <PhotoCreditLink style={{ paddingTop: 20 }} />
       </ScrollBody>
     </Screen>
   );
@@ -7825,15 +7826,15 @@ function MemoriesScreen({ state, setState }) {
                                             available it points at Scan
                                             instead (_memoriesImportCopy) */}
         {totalCount === 0 && attendedTotal === 0 && (
-          <div style={{ marginTop: 24 }}>
-            <div style={{ fontSize: 20, lineHeight: 1.25, fontWeight: 600 }}>Your weekend, remembered</div>
-            <p style={{ margin: "6px 0 16px", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
+          <div className="mem-first">
+            <h2>Your weekend, remembered</h2>
+            <p>
               {_memoriesImportCopy(pickerAvailable, scanAvailable).invite}
             </p>
             {pickerAvailable
               ? <FieldButton onClick={handlePickClick}>Import from camera roll</FieldButton>
               : (
-                <p style={{ margin: 0, fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>
+                <p>
                   Sets you mark as attended on the Lineup still build your library and your recap.
                 </p>
               )}
@@ -8391,9 +8392,6 @@ function MeScreen({ state, setState }) {
   const _passRec = typeof festivalArtFor === "function" ? festivalArtFor(_cfg.id) : null;
   const [passFailed, setPassFailed] = React.useState(false);
   const passPhoto = _passRec && /^festival-art\/[a-z0-9-]+\.webp$/.test(_passRec.card || "") && !passFailed ? _passRec.card : null;
-  const passCredit = passPhoto && _passRec.author && _passRec.licenseId && _passRec.licenseUrl
-    ? { author: _passRec.author, sourceUrl: _passRec.sourcePage, license: _passRec.licenseId, licenseUrl: _passRec.licenseUrl, changes: _passRec.changes }
-    : null;
 
   return (
     <Screen bg="var(--paper)">
@@ -8438,14 +8436,11 @@ function MeScreen({ state, setState }) {
                 )}
                 <span className="me-pass-code">
                   <span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 999, background: pingColor, display: "inline-block", flexShrink: 0 }}/>
-                  <span>PING · {pingCode}{setsCaught > 0 ? ` · ${setsCaught} SET${setsCaught === 1 ? "" : "S"} CAUGHT` : ""}</span>
+                  <span>Friend code: {pingCode}{setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : ""}</span>
                 </span>
               </div>
             </div>
           </div>
-          {passCredit && typeof PhotoCredit === "function" && (
-            <PhotoCredit className="spot-credit" credit={passCredit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-          )}
         </section>
 
         {/* ── Plursky+ entry (v249) ─────────────────────────────
@@ -8559,7 +8554,7 @@ function MeScreen({ state, setState }) {
                 Your <span style={{ color: "var(--acc-ink)" }}>{_cfg.brand || "festival"}</span> weekend
               </div>
               <div className="duo-data-s duo-ink2" style={{ marginTop: 4 }}>
-                THE RECAP · {getAttendedCount?.() || 0} SETS CAUGHT · TAP TO SEE
+                {(n => n > 0 ? `See your recap · ${n} set${n === 1 ? "" : "s"} caught` : "See your recap")(getAttendedCount?.() || 0)}
               </div>
             </div>
             <span style={{ fontSize: 18, opacity: 0.75 }}>→</span>
@@ -8588,6 +8583,7 @@ function MeScreen({ state, setState }) {
               {/* The festival page owns Save/Unsave (v341). Saving is separate
                   from entering: browsing a festival never saves it, and saving
                   never navigates. */}
+              <div className="me-group">
               {typeof FestivalSaveRow === "function" && (
                 <FestivalSaveRow festivalId={FESTIVAL_CONFIG?.id} name={FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name} />
               )}
@@ -8596,6 +8592,7 @@ function MeScreen({ state, setState }) {
               <MeRow onClick={() => setState(s => ({ ...s, tab: "landing", artist: null }))}
                 icon="grid" title="All festivals" sub="Your plan is kept" />
               {typeof ArtistsDirectoryRow === "function" && <ArtistsDirectoryRow />}
+              </div>
               <HistoryRecordsSection state={state} setState={setState} />
               <div style={{ marginTop: 14 }}/>
               <div id="plursky-badges-anchor"/>
@@ -8774,6 +8771,10 @@ function MeScreen({ state, setState }) {
             <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer"
               className="duo-body-s duo-ink2" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 8px", textDecoration: "none" }}>
               Terms
+            </a>
+            <a href="https://plursky.com/photo-credits.html" target="_blank" rel="noopener noreferrer" data-photo-credits-link
+              className="duo-body-s duo-ink2" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 8px", textDecoration: "none" }}>
+              Photo credits
             </a>
             <button onClick={() => window.open("mailto:hello@plursky.com")}
               className="duo-body-s duo-ink2" style={{ minHeight: 44, padding: "0 8px", background: "none", border: "none", cursor: "pointer" }}>

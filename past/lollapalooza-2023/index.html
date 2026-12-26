@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -425,7 +431,7 @@
       <li><time datetime="2023-08-05T12:00">12:00 – 12:30</time><span><a href="/artists/alphabet-rockers/">ALPHABET ROCKERS</a></span></li>
       <li><time datetime="2023-08-05T13:30">13:30 – 14:00</time><span>SAM MORAN</span></li>
       <li><time datetime="2023-08-05T15:00">15:00 – 15:30</time><span><a href="/artists/imagination-movers/">IMAGINATION MOVERS</a></span></li>
-      <li><time datetime="2023-08-05T17:15">17:15 – 17:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2010, 2011, 2015, 2016, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-05T17:15">17:15 – 17:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2010, 2011, 2015–2019, 2022, 2024–2026</span></span></li>
     </ul>
     <h4>PERRY'S</h4>
     <ul class="sets">
@@ -490,7 +496,7 @@
     </ul>
     <h4>BACARDÍ</h4>
     <ul class="sets">
-      <li><time datetime="2023-08-06T11:45">11:45 – 12:30</time><span><a href="/artists/chicago-made/">CHICAGO MADE</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-06T11:45">11:45 – 12:30</time><span><a href="/artists/chicago-made/">CHICAGO MADE</a><span class="also">Also here 2024–2026</span></span></li>
       <li><time datetime="2023-08-06T12:50">12:50 – 13:30</time><span><a href="/artists/little-stranger/">LITTLE STRANGER</a></span></li>
       <li><time datetime="2023-08-06T13:50">13:50 – 14:30</time><span><a href="/artists/ella-jane/">ELLA JANE</a></span></li>
       <li><time datetime="2023-08-06T14:50">14:50 – 15:30</time><span><a href="/artists/michelle/">MICHELLE</a></span></li>
@@ -513,7 +519,7 @@
     <ul class="sets">
       <li><time datetime="2023-08-06T12:00">12:00 – 12:30</time><span>SAM MORAN</span></li>
       <li><time datetime="2023-08-06T13:30">13:30 – 14:00</time><span><a href="/artists/imagination-movers/">IMAGINATION MOVERS</a></span></li>
-      <li><time datetime="2023-08-06T15:00">15:00 – 15:30</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2010, 2011, 2015, 2016, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-06T15:00">15:00 – 15:30</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2010, 2011, 2015–2019, 2022, 2024–2026</span></span></li>
       <li><time datetime="2023-08-06T17:15">17:15 – 17:45</time><span><a href="/artists/alphabet-rockers/">ALPHABET ROCKERS</a></span></li>
     </ul>
     <h4>PERRY'S</h4>
@@ -597,7 +603,7 @@
       <li><a href="/artists/carly-rae-jepsen/">CARLY RAE JEPSEN</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/carola/">CAROLA</a></li>
       <li><a href="/artists/charlotte-sands/">CHARLOTTE SANDS</a></li>
-      <li><a href="/artists/chicago-made/">CHICAGO MADE</a><span class="also">Also here 2024, 2025, 2026</span></li>
+      <li><a href="/artists/chicago-made/">CHICAGO MADE</a><span class="also">Also here 2024–2026</span></li>
       <li>CHRI$TIAN GATE$</li>
       <li><a href="/artists/clinton-kane/">CLINTON KANE</a></li>
       <li>CYDEWAYS</li>
@@ -696,7 +702,7 @@
       <li><a href="/artists/poolside/">POOLSIDE</a></li>
       <li><a href="/artists/portugal-the-man/">PORTUGAL. THE MAN</a><span class="also">Also here 2011, 2014, 2018</span></li>
       <li><a href="/artists/pusha-t/">PUSHA T</a></li>
-      <li><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2010, 2011, 2015, 2016, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2010, 2011, 2015–2019, 2022, 2024–2026</span></li>
       <li><a href="/artists/ray-volpe/">RAY VOLPE</a></li>
       <li><a href="/artists/red-hot-chili-peppers/">RED HOT CHILI PEPPERS</a><span class="also">Also here 2012, 2016</span></li>
       <li><a href="/artists/rema/">REMA</a></li>
@@ -790,7 +796,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Official source archived 2023-12-11.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://www.lollapalooza.com/schedule" rel="nofollow noopener">Official site</a></li>
     </ul>
@@ -798,7 +804,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

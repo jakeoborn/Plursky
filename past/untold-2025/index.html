@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -228,9 +234,9 @@
       <li><a href="/artists/alok/">ALOK</a><span class="also">Also here 2022, 2024</span></li>
       <li>ALTAR</li>
       <li>AMOUSE</li>
-      <li><a href="/artists/andi-moisescu/">ANDI MOISESCU</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/andi-moisescu/">ANDI MOISESCU</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li>ANDOR GABRIEL B2B ARIAS</li>
-      <li><a href="/artists/andre-rizo/">ANDRE RIZO</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/andre-rizo/">ANDRE RIZO</a><span class="also">Also here 2019, 2021–2024, 2026</span></li>
       <li>ANDRE SOUEID</li>
       <li><a href="/artists/andreea-esca-and-otrava/">ANDREEA ESCA &amp; OTRAVA</a><span class="also">Also here 2022, 2023, 2026</span></li>
       <li><a href="/artists/andrei-m-and-lucas/">ANDREI M &amp; LUCAS</a><span class="also">Also here 2026</span></li>
@@ -242,11 +248,11 @@
       <li>AQQUANOX</li>
       <li>ARAPU B2B PRIKU</li>
       <li><a href="/artists/armen-miran/">ARMEN MIRAN</a><span class="also">Also here 2021, 2026</span></li>
-      <li><a href="/artists/armin-van-buuren/">ARMIN VAN BUUREN</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2023</span></li>
+      <li><a href="/artists/armin-van-buuren/">ARMIN VAN BUUREN</a><span class="also">Also here 2015–2019, 2023</span></li>
       <li><a href="/artists/artbat/">ARTBAT</a><span class="also">Also here 2019</span></li>
       <li>AURA ȘOVA</li>
       <li><a href="/artists/aurik-and-pelin/">AURIK &amp; PELIN</a><span class="also">Also here 2024, 2026</span></li>
-      <li><a href="/artists/azteca/">AZTECA</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/azteca/">AZTECA</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/b-mike/">B.MIKE</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/bad-and-boujee/">BAD &amp; BOUJEE</a><span class="also">Also here 2023, 2024</span></li>
       <li><a href="/artists/beard2beard/">BEARD2BEARD</a><span class="also">Also here 2026</span></li>
@@ -291,7 +297,7 @@
       <li>DJ ANTENNA<span class="also">Also here 2023</span></li>
       <li><a href="/artists/dj-bliss/">DJ BLISS</a><span class="also">Also here 2023, 2024, 2026</span></li>
       <li><a href="/artists/dj-cosmin-nadasan/">DJ COSMIN NADASAN</a><span class="also">Also here 2023, 2024</span></li>
-      <li><a href="/artists/dj-dark-and-mentol/">DJ DARK &amp; MENTOL</a><span class="also">Also here 2021, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/dj-dark-and-mentol/">DJ DARK &amp; MENTOL</a><span class="also">Also here 2021–2024</span></li>
       <li>DJ GRAZIANO</li>
       <li>DJ LEXI</li>
       <li>DJ MĂ-TA<span class="also">Also here 2024</span></li>
@@ -315,7 +321,7 @@
       <li><a href="/artists/hugel/">HUGEL</a></li>
       <li><a href="/artists/hvmza/">HVMZA</a><span class="also">Also here 2023, 2024, 2026</span></li>
       <li>HVNDS<span class="also">Also here 2024</span></li>
-      <li>IAN<span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li>IAN<span class="also">Also here 2022–2024, 2026</span></li>
       <li>IDK<span class="also">Also here 2023, 2024, 2026</span></li>
       <li>INNA</li>
       <li>IONUT BUCUR &amp; DAVID AQUILLA</li>
@@ -329,12 +335,12 @@
       <li>JUNIOR B2B ȘTEFANIA</li>
       <li><a href="/artists/kamil-x-mc-shuthy/">KAMIL X MC SHUTHY</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/karol-diac/">KAROL DIAC</a><span class="also">Also here 2023, 2024, 2026</span></li>
-      <li><a href="/artists/killa-fonic/">KILLA FONIC</a><span class="also">Also here 2022, 2023, 2024</span></li>
+      <li><a href="/artists/killa-fonic/">KILLA FONIC</a><span class="also">Also here 2022–2024</span></li>
       <li>KUKY</li>
       <li><a href="/artists/m-g-l/">M.G.L.</a><span class="also">Also here 2023, 2024, 2026</span></li>
-      <li><a href="/artists/macanache/">MACANACHE</a><span class="also">Also here 2017, 2019, 2021, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/macanache/">MACANACHE</a><span class="also">Also here 2017, 2019, 2021–2024</span></li>
       <li>MADEMOISELLE SABAH<span class="also">Also here 2024</span></li>
-      <li><a href="/artists/mahony/">MAHONY</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/mahony/">MAHONY</a><span class="also">Also here 2019, 2021–2024, 2026</span></li>
       <li>MAMACITA PARTY TAKEOVER</li>
       <li><a href="/artists/mano-le-tough/">MANO LE TOUGH</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/manuel-riva/">MANUEL RIVA</a><span class="also">Also here 2019, 2022, 2024, 2026</span></li>
@@ -355,16 +361,16 @@
       <li>MURI</li>
       <li>NRB B2B BRN</li>
       <li>NU ZAU b2b SEPP</li>
-      <li><a href="/artists/nusha/">NUSHA</a><span class="also">Also here 2019, 2021, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/nusha/">NUSHA</a><span class="also">Also here 2019, 2021–2024</span></li>
       <li><a href="/artists/oscar/">OSCAR</a><span class="also">Also here 2023, 2024</span></li>
       <li><a href="/artists/paax/">PAAX</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/pachanga-boys/">PACHANGA BOYS</a></li>
       <li>PAPPA M &amp; MC DYLMA<span class="also">Also here 2024</span></li>
-      <li><a href="/artists/parazitii/">PARAZIȚII</a><span class="also">Also here 2019, 2021, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/parazitii/">PARAZIȚII</a><span class="also">Also here 2019, 2021–2023, 2026</span></li>
       <li><a href="/artists/parra-for-cuva/">PARRA FOR CUVA</a><span class="also">Also here 2021</span></li>
-      <li><a href="/artists/partydul-kiss-fm/">PARTYDUL KISS FM</a><span class="also">Also here 2022, 2023, 2024</span></li>
+      <li><a href="/artists/partydul-kiss-fm/">PARTYDUL KISS FM</a><span class="also">Also here 2022–2024</span></li>
       <li>PASO DOBLE</li>
-      <li><a href="/artists/persic/">PERSIC</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/persic/">PERSIC</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li><a href="/artists/petre-stefan/">PETRE ȘTEFAN</a><span class="also">Also here 2023, 2024, 2026</span></li>
       <li><a href="/artists/pici/">PICI</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/poltom/">POLTOM</a><span class="also">Also here 2023, 2024, 2026</span></li>
@@ -376,7 +382,7 @@
       <li>RAFFA GUIDO</li>
       <li><a href="/artists/rag-n-bone-man/">RAG'N'BONE MAN</a></li>
       <li><a href="/artists/rampue-live/">RAMPUE (LIVE)</a><span class="also">Also here 2023, 2024, 2026</span></li>
-      <li><a href="/artists/rava/">RAVA</a><span class="also">Also here 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/rava/">RAVA</a><span class="also">Also here 2022–2024, 2026</span></li>
       <li>RBØR<span class="also">Also here 2026</span></li>
       <li>REMAN B2B DJ ANDI</li>
       <li>RÖYKSOPP (DJ SET)</li>
@@ -402,7 +408,7 @@
       <li>TOESUP</li>
       <li><a href="/artists/topic/">TOPIC</a><span class="also">Also here 2023</span></li>
       <li>TOTO CHIAVETTA B2B ZAMNA SOUNDSYSTEM</li>
-      <li><a href="/artists/tujamo/">TUJAMO</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/tujamo/">TUJAMO</a><span class="also">Also here 2015–2019, 2021–2024, 2026</span></li>
       <li>TUSSIN<span class="also">Also here 2024</span></li>
       <li><a href="/artists/tzu/">TZU</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/underr/">UNDERR</a><span class="also">Also here 2024, 2026</span></li>
@@ -418,7 +424,7 @@
       <li>WIZTHEMC</li>
       <li><a href="/artists/wolo/">WOLO</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/yoyo/">YOYO</a><span class="also">Also here 2023, 2024, 2026</span></li>
-      <li><a href="/artists/zo/">ZO</a><span class="also">Also here 2019, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/zo/">ZO</a><span class="also">Also here 2019, 2022–2024, 2026</span></li>
       <li>ZO B2B SHIMI</li>
     </ul>
   </section>
@@ -457,7 +463,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from the festival's official lineup. Set times were not verified for this edition. Official source archived 2025-07-25.</p>
+    <p class="note">The lineup is from the festival's official lineup. Set times were not verified for this edition.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20250725172515/https://untold.com/artists" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://untold.com/artists" rel="nofollow noopener">Official site</a></li>
@@ -466,7 +472,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

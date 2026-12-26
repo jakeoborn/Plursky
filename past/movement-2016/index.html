@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,19 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot, its years a quiet row of figures. */
+  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
+  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
+  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
   ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -212,7 +218,7 @@
       <li><time datetime="2016-05-28T14:00">14:00 – 15:30</time><span>Rickers</span></li>
       <li><time datetime="2016-05-28T15:30">15:30 – 17:00</time><span><a href="/artists/sonja-moonear/">Sonja Moonear</a></span></li>
       <li><time datetime="2016-05-28T17:00">17:00 – 18:00</time><span>Dewalta &amp; Shannon - Live</span></li>
-      <li><time datetime="2016-05-28T18:00">18:00 – 19:30</time><span><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2014, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-05-28T18:00">18:00 – 19:30</time><span><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2014, 2017–2019, 2022–2025</span></span></li>
       <li><time datetime="2016-05-28T19:40">19:40 – 20:40</time><span>Juan Atkins and Moritz Von Oswald Present: Borderland</span></li>
       <li><time datetime="2016-05-28T20:40">20:40 – 22:10</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2012, 2014, 2015, 2018, 2022, 2023, 2026</span></span></li>
       <li><time datetime="2016-05-28T22:30">22:30 – 00:00</time><span>Kraftwerk 3-D</span></li>
@@ -229,7 +235,7 @@
     </ul>
     <h4>Beatport</h4>
     <ul class="sets">
-      <li><time datetime="2016-05-28T14:00">14:00 – 16:00</time><span><a href="/artists/mister-joshooa/">Mister Joshooa</a><span class="also">Also here 2019, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-28T14:00">14:00 – 16:00</time><span><a href="/artists/mister-joshooa/">Mister Joshooa</a><span class="also">Also here 2019, 2023–2026</span></span></li>
       <li><time datetime="2016-05-28T16:00">16:00 – 17:30</time><span>GUTI - Live<span class="also">Also here 2011</span></span></li>
       <li><time datetime="2016-05-28T17:30">17:30 – 19:00</time><span><a href="/artists/zip/">ZIP</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2016-05-28T19:00">19:00 – 20:30</time><span><a href="/artists/davide-squillace/">Davide Squillace</a><span class="also">Also here 2012</span></span></li>
@@ -243,8 +249,8 @@
       <li><time datetime="2016-05-28T15:00">15:00 – 16:00</time><span><a href="/artists/la-fleur/">La Fleur</a></span></li>
       <li><time datetime="2016-05-28T16:00">16:00 – 17:30</time><span><a href="/artists/paul-woolford/">Paul Woolford</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-05-28T17:30">17:30 – 19:00</time><span><a href="/artists/matthew-dear/">Matthew Dear</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2016-05-28T19:00">19:00 – 21:00</time><span><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2016-05-28T21:00">21:00 – 23:00</time><span><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012, 2013, 2014, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-28T19:00">19:00 – 21:00</time><span><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012–2015, 2017–2019, 2022–2026</span></span></li>
+      <li><time datetime="2016-05-28T21:00">21:00 – 23:00</time><span><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012–2014, 2017–2019, 2022, 2024–2026</span></span></li>
     </ul>
     <h4>Underground</h4>
     <ul class="sets">
@@ -288,7 +294,7 @@
     <h4>Beatport</h4>
     <ul class="sets">
       <li><time datetime="2016-05-29T14:00">14:00 – 16:00</time><span><a href="/artists/job-jobse/">Job Jobse</a></span></li>
-      <li><time datetime="2016-05-29T16:00">16:00 – 17:45</time><span><a href="/artists/dj-tennis/">Dj Tennis</a><span class="also">Also here 2019, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-29T16:00">16:00 – 17:45</time><span><a href="/artists/dj-tennis/">Dj Tennis</a><span class="also">Also here 2019, 2022, 2024–2026</span></span></li>
       <li><time datetime="2016-05-29T17:45">17:45 – 19:15</time><span><a href="/artists/heidi/">Heidi</a><span class="also">Also here 2012, 2014, 2017, 2019, 2023</span></span></li>
       <li><time datetime="2016-05-29T19:15">19:15 – 20:45</time><span><a href="/artists/magda/">Magda</a><span class="also">Also here 2010, 2013, 2023</span></span></li>
       <li><time datetime="2016-05-29T20:45">20:45 – 22:15</time><span>Ame - Dj Set</span></li>
@@ -340,7 +346,7 @@
     <ul class="sets">
       <li><time datetime="2016-05-30T14:00">14:00 – 15:30</time><span>Wheez-ie</span></li>
       <li><time datetime="2016-05-30T15:30">15:30 – 16:30</time><span>Dj Funk</span></li>
-      <li><time datetime="2016-05-30T16:30">16:30 – 17:30</time><span><a href="/artists/dj-godfather/">Dj Godfather</a><span class="also">Also here 2012, 2014, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-30T16:30">16:30 – 17:30</time><span><a href="/artists/dj-godfather/">Dj Godfather</a><span class="also">Also here 2012, 2014, 2018, 2019, 2022–2026</span></span></li>
       <li><time datetime="2016-05-30T17:30">17:30 – 18:30</time><span><a href="/artists/big-freedia/">Big Freedia</a></span></li>
       <li><time datetime="2016-05-30T18:30">18:30 – 19:00</time><span>Zelooperz</span></li>
       <li><time datetime="2016-05-30T19:00">19:00 – 20:30</time><span><a href="/artists/j-phlip/">J. Phlip</a><span class="also">Also here 2013, 2018, 2019</span></span></li>
@@ -352,18 +358,18 @@
       <li><time datetime="2016-05-30T14:00">14:00 – 16:00</time><span><a href="/artists/hito/">Hito</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2016-05-30T16:00">16:00 – 18:00</time><span><a href="/artists/tini/">tINI</a><span class="also">Also here 2011, 2014</span></span></li>
       <li><time datetime="2016-05-30T18:00">18:00 – 20:30</time><span><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2015, 2017, 2018, 2024, 2025</span></span></li>
-      <li><time datetime="2016-05-30T20:30">20:30 – 00:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2011, 2013, 2014, 2015, 2017, 2019, 2022, 2026</span></span></li>
+      <li><time datetime="2016-05-30T20:30">20:30 – 00:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2011, 2013–2015, 2017, 2019, 2022, 2026</span></span></li>
     </ul>
     <h4>Thump</h4>
     <ul class="sets">
       <li><time datetime="2016-05-30T12:00">12:00 – 13:30</time><span>Art Payne &amp; Keith Martin</span></li>
-      <li><time datetime="2016-05-30T13:30">13:30 – 14:45</time><span><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2014, 2018, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-30T13:30">13:30 – 14:45</time><span><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2014, 2018, 2022, 2024–2026</span></span></li>
       <li><time datetime="2016-05-30T14:45">14:45 – 16:00</time><span><a href="/artists/bruce-bailey/">Bruce Bailey</a><span class="also">Also here 2011, 2013, 2015, 2024</span></span></li>
-      <li><time datetime="2016-05-30T16:00">16:00 – 18:00</time><span><a href="/artists/the-saunderson-brothers/">The Saunderson Brothers</a><span class="also">Also here 2015, 2017, 2018, 2019, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-30T16:00">16:00 – 18:00</time><span><a href="/artists/the-saunderson-brothers/">The Saunderson Brothers</a><span class="also">Also here 2015, 2017–2019, 2024–2026</span></span></li>
       <li><time datetime="2016-05-30T18:00">18:00 – 19:30</time><span><a href="/artists/delano-smith/">Delano Smith</a><span class="also">Also here 2011, 2014, 2018, 2022, 2024, 2026</span></span></li>
       <li><time datetime="2016-05-30T19:30">19:30 – 21:00</time><span><a href="/artists/mk-marc-kinchen/">MK (Marc Kinchen)</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-05-30T21:00">21:00 – 22:30</time><span><a href="/artists/guy-gerber/">Guy Gerber</a><span class="also">Also here 2012</span></span></li>
-      <li><time datetime="2016-05-30T22:30">22:30 – 00:00</time><span><a href="/artists/kevin-saunderson/">Kevin Saunderson</a><span class="also">Also here 2012, 2014, 2018, 2019, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-30T22:30">22:30 – 00:00</time><span><a href="/artists/kevin-saunderson/">Kevin Saunderson</a><span class="also">Also here 2012, 2014, 2018, 2019, 2023–2026</span></span></li>
     </ul>
     <h4>Underground</h4>
     <ul class="sets">
@@ -372,13 +378,13 @@
       <li><time datetime="2016-05-30T16:30">16:30 – 18:00</time><span>2AMFM-Live</span></li>
       <li><time datetime="2016-05-30T18:00">18:00 – 19:00</time><span><a href="/artists/tin-man/">Tin Man</a></span></li>
       <li><time datetime="2016-05-30T19:00">19:00 – 20:30</time><span><a href="/artists/dj-pierre/">DJ Pierre</a><span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2016-05-30T20:30">20:30 – 22:00</time><span><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2014, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-30T20:30">20:30 – 22:00</time><span><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2014, 2024–2026</span></span></li>
       <li><time datetime="2016-05-30T22:00">22:00 – 00:00</time><span><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2012, 2013, 2015, 2018, 2025</span></span></li>
     </ul>
     <h4>Opportunity Detroit</h4>
     <ul class="sets">
       <li><time datetime="2016-05-30T14:00">14:00 – 15:00</time><span>Murder House Party</span></li>
-      <li><time datetime="2016-05-30T15:00">15:00 – 16:00</time><span><a href="/artists/dj-holographic/">DJ Holographic</a><span class="also">Also here 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2016-05-30T15:00">15:00 – 16:00</time><span><a href="/artists/dj-holographic/">DJ Holographic</a><span class="also">Also here 2018, 2019, 2022–2026</span></span></li>
       <li><time datetime="2016-05-30T16:00">16:00 – 17:00</time><span>The Friend</span></li>
       <li><time datetime="2016-05-30T17:00">17:00 – 18:00</time><span>Brian Gillespie<span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-05-30T18:00">18:00 – 19:00</time><span><a href="/artists/marshall-applewhite/">Marshall Applewhite</a><span class="also">Also here 2015, 2018</span></span></li>
@@ -407,12 +413,12 @@
       <li><a href="/artists/big-freedia/">Big Freedia</a></li>
       <li><a href="/artists/bixel-boys/">Bixel Boys</a></li>
       <li>Bjarki - Live</li>
-      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2014, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2014, 2024–2026</span></li>
       <li>Brian Gillespie<span class="also">Also here 2012</span></li>
       <li><a href="/artists/bruce-bailey/">Bruce Bailey</a><span class="also">Also here 2011, 2013, 2015, 2024</span></li>
       <li><a href="/artists/calico/">Calico</a><span class="also">Also here 2012, 2013, 2015</span></li>
       <li><a href="/artists/caribou/">Caribou</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012, 2013, 2014, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012–2014, 2017–2019, 2022, 2024–2026</span></li>
       <li><a href="/artists/carlos-souffront/">Carlos Souffront</a><span class="also">Also here 2013, 2018</span></li>
       <li><a href="/artists/chris-liebing/">Chris Liebing</a><span class="also">Also here 2010, 2014, 2017, 2019, 2023, 2025</span></li>
       <li><a href="/artists/chuck-daniels/">Chuck Daniels</a><span class="also">Also here 2011, 2013, 2018, 2022, 2025</span></li>
@@ -423,11 +429,11 @@
       <li>Dewalta &amp; Shannon - Live</li>
       <li><a href="/artists/dilemma/">Dilemma</a><span class="also">Also here 2015</span></li>
       <li>Dj Funk</li>
-      <li><a href="/artists/dj-godfather/">Dj Godfather</a><span class="also">Also here 2012, 2014, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/dj-holographic/">DJ Holographic</a><span class="also">Also here 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dj-godfather/">Dj Godfather</a><span class="also">Also here 2012, 2014, 2018, 2019, 2022–2026</span></li>
+      <li><a href="/artists/dj-holographic/">DJ Holographic</a><span class="also">Also here 2018, 2019, 2022–2026</span></li>
       <li><a href="/artists/dj-pierre/">DJ Pierre</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/dj-seoul/">Dj Seoul</a><span class="also">Also here 2017, 2024, 2025</span></li>
-      <li><a href="/artists/dj-tennis/">Dj Tennis</a><span class="also">Also here 2019, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dj-tennis/">Dj Tennis</a><span class="also">Also here 2019, 2022, 2024–2026</span></li>
       <li>Dub Phizix &amp; MC Strategy</li>
       <li>Dubfire: Live Hybrid</li>
       <li>Ectomorph - Live<span class="also">Also here 2018</span></li>
@@ -455,7 +461,7 @@
       <li>Juan Atkins and Moritz Von Oswald Present: Borderland</li>
       <li><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2011, 2014, 2018, 2022</span></li>
       <li><a href="/artists/kenny-dope/">Kenny Dope</a></li>
-      <li><a href="/artists/kevin-saunderson/">Kevin Saunderson</a><span class="also">Also here 2012, 2014, 2018, 2019, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/kevin-saunderson/">Kevin Saunderson</a><span class="also">Also here 2012, 2014, 2018, 2019, 2023–2026</span></li>
       <li><a href="/artists/kill-the-noise/">Kill The Noise</a></li>
       <li>Kraftwerk 3-D</li>
       <li>Kyle Geiger</li>
@@ -476,7 +482,7 @@
       <li><a href="/artists/mija/">Mija</a><span class="also">Also here 2018, 2026</span></li>
       <li><a href="/artists/mike-huckaby/">Mike Huckaby</a><span class="also">Also here 2012, 2014, 2018</span></li>
       <li>Mike Servito B2B Derek Plaslaiko</li>
-      <li><a href="/artists/mister-joshooa/">Mister Joshooa</a><span class="also">Also here 2019, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/mister-joshooa/">Mister Joshooa</a><span class="also">Also here 2019, 2023–2026</span></li>
       <li><a href="/artists/mk-marc-kinchen/">MK (Marc Kinchen)</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/modeselektor-live/">Modeselektor - Live</a></li>
       <li>Murder House Party</li>
@@ -490,25 +496,25 @@
       <li>Project 313 - Live<span class="also">Also here 2012, 2014, 2017</span></li>
       <li><a href="/artists/rebecca-goldberg/">Rebecca Goldberg</a></li>
       <li><a href="/artists/rezz/">Rezz</a><span class="also">Also here 2018</span></li>
-      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2011, 2013, 2014, 2015, 2017, 2019, 2022, 2026</span></li>
+      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2011, 2013–2015, 2017, 2019, 2022, 2026</span></li>
       <li>Rickers</li>
       <li><a href="/artists/ryan-crosson/">Ryan Crosson</a><span class="also">Also here 2010, 2019, 2023</span></li>
       <li>Ryan McCray</li>
       <li>RZA feat. Stone Mecca</li>
       <li>Scott Zacharias</li>
       <li><a href="/artists/scuba/">Scuba</a><span class="also">Also here 2011</span></li>
-      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2014, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2014, 2017–2019, 2022–2025</span></li>
       <li>Shady P<span class="also">Also here 2018</span></li>
       <li><a href="/artists/shaun-reeves/">Shaun Reeves</a><span class="also">Also here 2014, 2019, 2023</span></li>
       <li><a href="/artists/sliink/">Sliink</a></li>
       <li><a href="/artists/sonja-moonear/">Sonja Moonear</a></li>
-      <li><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2014, 2018, 2022, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2014, 2018, 2022, 2024–2026</span></li>
+      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012–2015, 2017–2019, 2022–2026</span></li>
       <li>Stone Owl - Live<span class="also">Also here 2018</span></li>
       <li><a href="/artists/tale-of-us/">Tale of Us</a><span class="also">Also here 2012, 2014, 2019</span></li>
       <li><a href="/artists/the-black-madonna/">The Black Madonna</a></li>
       <li>The Friend</li>
-      <li><a href="/artists/the-saunderson-brothers/">The Saunderson Brothers</a><span class="also">Also here 2015, 2017, 2018, 2019, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/the-saunderson-brothers/">The Saunderson Brothers</a><span class="also">Also here 2015, 2017–2019, 2024–2026</span></li>
       <li><a href="/artists/tiga/">Tiga</a><span class="also">Also here 2014, 2018, 2024, 2026</span></li>
       <li><a href="/artists/tin-man/">Tin Man</a></li>
       <li><a href="/artists/tini/">tINI</a><span class="also">Also here 2011, 2014</span></li>
@@ -559,7 +565,7 @@
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-15.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/movement2016/" rel="nofollow noopener">Movement 2016 Line-Up</a></li>
     </ul>
@@ -567,7 +573,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-17">2026-12-17</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
