@@ -15,6 +15,9 @@
 // and the two agree. The page prints 37 billings with a tag line above each
 // ("Exclusive", "Exclusive U.S. Debut", "Sunset", "DJ Set Exclusive"...),
 // then 50 more A–Z. The tag lines are not part of a billing and are dropped.
+// Rechecked 2026-12-25 in a browser: the A–Z list ends at "Seth David"
+// until the page's "Load more" button is pressed, which shows 8 more
+// (Sick Individuals to Z3LLA). Those 8 were missing here and are now added.
 // No day split: every act sits in one TBA bucket.
 //
 // ── HOW THE ROSTER WAS ACCEPTED ──
@@ -22,7 +25,7 @@
 //     billing. "b2b" billings stay one act; "Presents" and "AKA" stay in.
 //     Zero-width spaces the page puts before "b2b"/"Presents" are removed.
 //   - id: "ultra27-" + slug.
-// Counts: 87 billings, 87 distinct.
+// Counts: 95 billings, 95 distinct.
 //
 // ── DATES ──
 // Miami is on EDT (UTC-4) from Mar 14, 2027. startMs is Fri Mar 26 00:00
@@ -128,6 +131,14 @@
     mk("ultra27-ranyo", "RANYO"),
     mk("ultra27-roz", "RØZ"),
     mk("ultra27-seth-david", "Seth David"),
+    mk("ultra27-sick-individuals", "Sick Individuals"),
+    mk("ultra27-solance", "SOLANCE"),
+    mk("ultra27-syzy", "SYZY"),
+    mk("ultra27-telykast", "TELYKAST"),
+    mk("ultra27-vermont", "VERMONT"),
+    mk("ultra27-vini-vici", "Vini Vici"),
+    mk("ultra27-volkoder", "Volkoder"),
+    mk("ultra27-z3lla", "Z3LLA"),
   ];
 
   const CONFIG = {
