@@ -10369,6 +10369,36 @@
     }
    ]
   },
+  "jackpot": {
+   "lineages": [
+    {
+     "id": "jackpot:high-limit-mainstage",
+     "names": [
+      {
+       "printed": "High Limit Mainstage",
+       "editions": [
+        "jackpot-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "jackpot:the-vault",
+     "names": [
+      {
+       "printed": "The Vault",
+       "editions": [
+        "jackpot-2026"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    }
+   ]
+  },
   "kappa-futurfestival": {
    "lineages": [
     {

@@ -63047,9 +63047,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "00:00",
+  "end": "01:00",
   "printed": "Crankdat",
   "setTag": null,
   "performers": [
@@ -63059,8 +63059,8 @@
    }
   ],
   "act": "crankdat",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63071,9 +63071,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "22:55",
+  "end": "23:55",
   "printed": "Ganja White Night",
   "setTag": null,
   "performers": [
@@ -63083,8 +63083,8 @@
    }
   ],
   "act": "ganja-white-night",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63095,9 +63095,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "21:50",
+  "end": "22:50",
   "printed": "ALLEYCVT",
   "setTag": null,
   "performers": [
@@ -63107,8 +63107,8 @@
    }
   ],
   "act": "alleycvt",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63119,9 +63119,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "22:00",
+  "end": "23:00",
   "printed": "CUTDWN",
   "setTag": null,
   "performers": [
@@ -63131,8 +63131,8 @@
    }
   ],
   "act": "cutdwn",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63143,9 +63143,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "gothparade",
   "setTag": null,
   "performers": [
@@ -63155,8 +63155,8 @@
    }
   ],
   "act": "gothparade",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63167,9 +63167,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "18:43",
+  "end": "19:43",
   "printed": "HURTBOX",
   "setTag": null,
   "performers": [
@@ -63179,8 +63179,8 @@
    }
   ],
   "act": "hurtbox",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63191,9 +63191,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "20:45",
+  "end": "21:45",
   "printed": "JKYL & HYDE",
   "setTag": null,
   "performers": [
@@ -63203,8 +63203,8 @@
    }
   ],
   "act": "jkyl-and-hyde",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63215,9 +63215,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "23:00",
+  "end": "00:00",
   "printed": "JUNKIE KID",
   "setTag": null,
   "performers": [
@@ -63227,8 +63227,8 @@
    }
   ],
   "act": "junkie-kid",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63239,9 +63239,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "19:44",
+  "end": "20:44",
   "printed": "TYNAN",
   "setTag": null,
   "performers": [
@@ -63251,8 +63251,8 @@
    }
   ],
   "act": "tynan",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63263,9 +63263,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "17:42",
+  "end": "18:42",
   "printed": "XAEBOR",
   "setTag": null,
   "performers": [
@@ -63275,8 +63275,8 @@
    }
   ],
   "act": "xaebor",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63287,9 +63287,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "20:00",
+  "end": "21:00",
   "printed": "CRUNCHi",
   "setTag": null,
   "performers": [
@@ -63299,8 +63299,8 @@
    }
   ],
   "act": "crunchi",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63311,9 +63311,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Christian Huerta",
   "setTag": null,
   "performers": [
@@ -63323,8 +63323,8 @@
    }
   ],
   "act": "christian-huerta",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63335,9 +63335,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "17:00",
+  "end": "17:41",
   "printed": "Dubstep Degenerates",
   "setTag": null,
   "performers": [
@@ -63347,8 +63347,8 @@
    }
   ],
   "act": "dubstep-degenerates",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63359,9 +63359,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "19:00",
+  "end": "20:00",
   "printed": "hollow",
   "setTag": null,
   "performers": [
@@ -63371,8 +63371,8 @@
    }
   ],
   "act": "hollow",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63383,9 +63383,9 @@
   "year": 2026,
   "date": "2026-12-26",
   "day": 1,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "00:00",
+  "end": "01:00",
   "printed": "PHARMA",
   "setTag": null,
   "performers": [
@@ -63395,8 +63395,8 @@
    }
   ],
   "act": "pharma",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63407,9 +63407,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "23:45",
+  "end": "01:00",
   "printed": "GRiZ",
   "setTag": null,
   "performers": [
@@ -63419,8 +63419,8 @@
    }
   ],
   "act": "griz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63431,9 +63431,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "22:35",
+  "end": "23:35",
   "printed": "Levity",
   "setTag": null,
   "performers": [
@@ -63443,8 +63443,8 @@
    }
   ],
   "act": "levity",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63455,9 +63455,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "21:30",
+  "end": "22:30",
   "printed": "Whethan",
   "setTag": null,
   "performers": [
@@ -63467,8 +63467,8 @@
    }
   ],
   "act": "whethan",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63479,9 +63479,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "21:00",
+  "end": "22:00",
   "printed": "7L",
   "setTag": null,
   "performers": [
@@ -63491,8 +63491,8 @@
    }
   ],
   "act": "7l",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63503,9 +63503,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "22:00",
+  "end": "23:00",
   "printed": "AUTOMHATE",
   "setTag": null,
   "performers": [
@@ -63515,8 +63515,8 @@
    }
   ],
   "act": "automhate",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63527,9 +63527,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "18:23",
+  "end": "19:23",
   "printed": "HerShe",
   "setTag": null,
   "performers": [
@@ -63539,8 +63539,8 @@
    }
   ],
   "act": "hershe",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63551,9 +63551,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "23:00",
+  "end": "00:00",
   "printed": "IZZY VADIM",
   "setTag": null,
   "performers": [
@@ -63563,8 +63563,8 @@
    }
   ],
   "act": "izzy-vadim",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63575,9 +63575,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "19:24",
+  "end": "20:24",
   "printed": "MARY DROPPINZ",
   "setTag": null,
   "performers": [
@@ -63587,8 +63587,8 @@
    }
   ],
   "act": "mary-droppinz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63599,9 +63599,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "19:00",
+  "end": "20:00",
   "printed": "mongrel",
   "setTag": null,
   "performers": [
@@ -63611,8 +63611,8 @@
    }
   ],
   "act": "mongrel",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63623,9 +63623,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "20:00",
+  "end": "21:00",
   "printed": "otsukare",
   "setTag": null,
   "performers": [
@@ -63635,8 +63635,8 @@
    }
   ],
   "act": "otsukare",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63647,9 +63647,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "20:25",
+  "end": "21:25",
   "printed": "RICHARD FINGER",
   "setTag": null,
   "performers": [
@@ -63659,8 +63659,8 @@
    }
   ],
   "act": "richard-finger",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63671,9 +63671,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "17:22",
+  "end": "18:22",
   "printed": "URBOIN8",
   "setTag": null,
   "performers": [
@@ -63683,8 +63683,8 @@
    }
   ],
   "act": "urboin8",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63695,9 +63695,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "AIN'T THAT MILLER",
   "setTag": null,
   "performers": [
@@ -63707,8 +63707,8 @@
    }
   ],
   "act": "ain-t-that-miller",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63719,9 +63719,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "High Limit Mainstage",
+  "start": "17:00",
+  "end": "17:22",
   "printed": "ECHOES LAB",
   "setTag": null,
   "performers": [
@@ -63731,8 +63731,8 @@
    }
   ],
   "act": "echoes-lab",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:high-limit-mainstage",
   "mainStage": null
  },
  {
@@ -63743,9 +63743,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "18:00",
+  "end": "19:00",
   "printed": "KREDOSE",
   "setTag": null,
   "performers": [
@@ -63755,8 +63755,8 @@
    }
   ],
   "act": "kredose",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63767,9 +63767,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "17:00",
+  "end": "18:00",
   "printed": "MONSTR",
   "setTag": null,
   "performers": [
@@ -63779,8 +63779,8 @@
    }
   ],
   "act": "monstr",
-  "closing": null,
-  "stageLineage": null,
+  "closing": false,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
@@ -63791,9 +63791,9 @@
   "year": 2026,
   "date": "2026-12-27",
   "day": 2,
-  "stage": null,
-  "start": null,
-  "end": null,
+  "stage": "The Vault",
+  "start": "00:00",
+  "end": "01:00",
   "printed": "ZODLZ",
   "setTag": null,
   "performers": [
@@ -63803,8 +63803,8 @@
    }
   ],
   "act": "zodlz",
-  "closing": null,
-  "stageLineage": null,
+  "closing": true,
+  "stageLineage": "jackpot:the-vault",
   "mainStage": null
  },
  {
