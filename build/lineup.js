@@ -1581,7 +1581,7 @@ function LineupScreen({
   var showMini = !_schedTBA;
   var compactSummary = (() => {
     var d = dayStats.find(x => x.n === day);
-    var dayText = !d ? "" : _lineupUnsplit(dayStats) ? "Full lineup" : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
+    var dayText = !d ? "" : _lineupUnsplit(dayStats) ? "All days" : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
     var stageName = stageFilter !== "all" ? (STAGES.find(x => x.id === stageFilter) || {}).name : null;
     var show = [stageName, filter === "saved" ? "My plan" : filter === "now" ? "Live" : null].filter(Boolean).join(" · ") || "All stages";
     var extra = otherFilterCount - (stageFilter !== "all" ? 1 : 0);
@@ -1953,7 +1953,7 @@ function LineupScreen({
   }, dayStats.map(d => {
     var on = d.n === day;
     var unsplit = _lineupUnsplit(dayStats);
-    var label = d.n == null ? "TBA" : unsplit ? "Full lineup" : d.label;
+    var label = d.n == null ? "TBA" : unsplit ? "All days" : d.label;
     var dateText = unsplit ? _lineupUnsplitRange(d.n) : String(d.date || "").split(" ")[1];
     return React.createElement("button", {
       key: d.n ?? "tba",
@@ -2200,7 +2200,7 @@ function LineupScreen({
       marginTop: 2,
       fontWeight: 400
     }
-  }, FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here.", " Save the acts you want now. We add set times here after ", FESTIVAL_CONFIG.shortName || "the festival", " publishes them.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
+  }, "Browse the lineup announced so far. Save the acts you want now. We add set times here after ", FESTIVAL_CONFIG.shortName || "the festival", " publishes them.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
     var {
       acts,
       billed
