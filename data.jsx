@@ -805,30 +805,7 @@ const FESTIVALS_REGISTRY = [
     emoji:     "🌕",
     region:    "Europe",
   },
-  {
-    // ── Sziget 2027 — Budapest, Hungary ──
-    // Added 2026-11-11 as a gated preview. Dates from szigetfestival.com's
-    // festival-info page, read 2026-11-11: "Sziget Festival 2027 is ON from
-    // 10–14 August – Tuesday to Saturday". No 2027 lineup yet.
-    config: {
-      id:        "sziget-2027",
-      officialEvent: { website: "https://szigetfestival.com/en/festival-info", observedAt: "2026-11-11" },
-      name:      "Sziget 2027",
-      shortName: "Sziget",
-      brand:     "Sziget Festival",
-      tagline:   "Five days on the Island of Freedom",
-      location:  "Budapest, Hungary",
-      locationShort: "Budapest",
-      dates:     "Aug 10–14, 2027",
-      year:      2027,
-      // Night Print accent not measured yet (accent null = neutral print).
-      print: { accent: null, source: { url: "https://szigetfestival.com/en/festival-info", observedAt: "2026-11-11" }, note: "Not measured yet; read the site's own CSS before setting a first-party colour." },
-    },
-    available: false,
-    accent:    "#ef4444",
-    emoji:     "🏝️",
-    region:    "Europe",
-  },
+  // Sziget 2027 lives in data/festivals/sziget-2027.js.
   // time-warp-2027 is a festival module now: data/festivals/time-warp-2027.js
   // sonar-2027 is a festival module now: data/festivals/sonar-2027.js
   // (lineup read 2026-12-23 from its official page, gated until a flip PR).
@@ -5620,6 +5597,7 @@ const _WAVE1_IDS = [
   "primavera-sound-2027",
   "tomorrowland-brasil-2027",
   "electric-forest-2027",
+  "sziget-2027",
 ];
 const _WAVE1 = (typeof window !== "undefined" && window.PLURSKY_FESTIVALS) || {};
 for (const _id of _WAVE1_IDS) {
