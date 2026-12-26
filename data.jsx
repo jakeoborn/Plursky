@@ -3232,10 +3232,16 @@ function acceptClash(a, b) {
 }
 // Overlap of what the user will actually attend.
 function attendOverlaps(a, b, fid, savedIds) { return overlaps(attendWindow(a, fid, savedIds), attendWindow(b, fid, savedIds)); }
+// Two acts billed on their own that share one printed slot (a B2B): one stage,
+// one start, one end. That is one set, so being at one is being at both.
+function sameSet(a, b) {
+  return !!a && !!b && a.id !== b.id && !!a.stage && a.stage === b.stage && a.day === b.day
+    && !!a.start && a.start === b.start && !!a.end && a.end === b.end && (a.weekend || null) === (b.weekend || null);
+}
 // THE clash predicate: the attend windows overlap and the pair is not accepted.
-function setsClash(a, b, fid, savedIds) { return attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b); }
+function setsClash(a, b, fid, savedIds) { return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b); }
 // Kept both: they still overlap, by the user's choice.
-function setsOverlapAccepted(a, b, fid, savedIds) { return attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b); }
+function setsOverlapAccepted(a, b, fid, savedIds) { return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b); }
 // The split of an overlapping pair at `switchMin`: the set that starts first
 // keeps [its start, switch), the other keeps [switch, its end]. Both halves
 // must be non-empty or attendWindow drops the window and the clash survives
@@ -4066,7 +4072,7 @@ function _applyScheduleOverlays(sets) {
 // overlaps() rule, which only ever sees one day of one weekend's lineup.
 function _schedNightMin(t) { const [h, m] = t.split(":").map(Number); return (h < 8 ? h + 24 : h) * 60 + m; }
 function _schedClash(a, b) {
-  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end) return false;
+  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return false;
   const wa = a.weekend, wb = b.weekend;
   if (wa && wb && wa !== "both" && wb !== "both" && wa !== wb) return false;
   return _schedNightMin(a.start) < _schedNightMin(b.end) && _schedNightMin(b.start) < _schedNightMin(a.end);

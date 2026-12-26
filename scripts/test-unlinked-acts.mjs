@@ -97,11 +97,39 @@ try {
   check(h.mixes, "unlinked act: the Mixcloud section offers its search, not a bare heading");
   check(!/day tba|day, stage/i.test(h.text), "the act sheet shows the published day, not Day TBA");
   check(h.hits.length === 0, `unlinked act: its sheet looks nothing up by name (${h.hits.slice(0, 3).join(" ")})`);
-  // The guide says "Save the acts you want to see": saving works with no set times.
+  // Two acts billed on their own share one printed slot (CUTDWN B2B Shogun):
+  // one set, so no clash, both on the board, and neither plays "before" the other.
+  const by = n => acts.find(a => a.name === n).id;
+  const near = async n => {
+    await page.evaluate(id => window._pushNav({ artist: id }), by(n));
+    await page.locator("[data-artist-stage-night]").waitFor({ timeout: 15000 });
+    await page.waitForFunction(n => [...document.querySelectorAll("[data-artist-stage-night] button")].some(b => b.getAttribute("aria-label").startsWith(`This set: ${n},`)), n, { timeout: 5000 });
+    const out = await page.locator("[data-artist-stage-night] button").evaluateAll(bs => bs.map(b => b.getAttribute("aria-label").split(",")[0]));
+    await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
+    return out.join(" / ");
+  };
+  for (const [n, want] of Object.entries({
+    CUTDWN: "Before: gothparade / This set: CUTDWN / Same set: Shogun / After: JUNKIE KID",
+    Shogun: "Before: gothparade / This set: Shogun / Same set: CUTDWN / After: JUNKIE KID",
+    gothparade: "Before: CRUNCHi / This set: gothparade / After: CUTDWN / After: Shogun",
+  })) { const got = await near(n); check(got === want, `${n}: who plays around it (got ${got})`); }
+  const clash = await page.evaluate(([c, s, l]) => {
+    const f = id => window.ARTISTS.find(a => a.id === id);
+    return [setsClash(f(c), f(s)), _schedClash(f(c), f(s)), setsClash(f(l), f(s)), _schedClash(f(l), f(s)), sameSet({ ...f(c), stage: null }, { ...f(s), stage: null })];
+  }, [by("CUTDWN"), by("Shogun"), by("ALLEYCVT")]);
+  check(!clash[0] && !clash[1], "two acts in one shared set do not clash");
+  check(clash[2] && clash[3], "control: two overlapping sets on different stages still clash");
+  check(!clash[4], "acts with no stage are never taken for one set");
+  await page.clock.setFixedTime(new Date("2026-12-27T06:15:00Z"));
+  const board = await page.evaluate(() => { try { _nowCache = null; } catch {} return duoStageNowNext().find(r => r.stage.name === "The Vault"); });
+  check(board?.onAll?.map(a => a.name).sort().join() === "CUTDWN,Shogun" && board.nextAll.map(a => a.name).join() === "JUNKIE KID", `the stage board names both acts of a shared set (got ${JSON.stringify(board?.onAll?.map(a => a.name))})`);
+  await page.clock.setFixedTime(new Date("2026-12-24T18:00:00Z"));
+
+  // The guide says "Save the acts you want to see": saving works.
   await page.evaluate(id => window._pushNav({ artist: id }), free[0].id);
   await page.getByRole("button", { name: /add to lineup/i }).first().click();
   await page.waitForFunction(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id], { timeout: 5000 }).catch(() => {});
-  check(await page.evaluate(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id]), "an act with no set time can be saved");
+  check(await page.evaluate(([k, id]) => (localStorage.getItem(k) || "").includes(id), [`${FID}_saved_v1`, free[0].id]), "an act can be saved");
   await page.evaluate(() => window._popNav && window._popNav()); await page.waitForTimeout(300);
   const f = await sheet(free.find(a => /whethan/i.test(a.name)) || free[0]);
   check(f.phase === "playing" && f.hits.length > 0, `control: a linked act's sheet still looks up and plays (got ${f.phase}, ${f.hits.length} lookups)`);
