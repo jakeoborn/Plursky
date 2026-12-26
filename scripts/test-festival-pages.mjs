@@ -28,6 +28,10 @@ import { loadBrowser } from './lib/load-browser.mjs';
 import { APP_QR_SRC, appQrIsPinned } from './lib/app-qr.mjs';
 import { loadGallery, galleryFor } from './lib/festival-gallery.mjs';
 import { plateFor, isPlaceholderStage, MAX_PAGE_IMAGE_BYTES, editionHours, pageIndexable, festivalFacts, offerPriceText } from './lib/festival-page-data.mjs';
+// Acts whose own name reads like a collaboration ("A vs B"). Each is billed as
+// one act by its festival: "aLex vs aLex" on Primavera Sound's 2026 timetable
+// and 2027 lineup page, one row each time.
+const ONE_ACT = new Set(["aLex vs aLex"]);
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -248,7 +252,8 @@ function checkPage(entry, html, { verified }) {
   // ("A.M.C w/ Phantom") linking as one artist sends a reader to the wrong page.
   // A parenthetical is an alias's gloss, not a billing: "Leveltronics
   // (Subtronics B2B Level Up)" is one act.
-  const collab = [...lineup.matchAll(/<a class="act"[^>]*>(.*?)<\/a>/g)].map(x => decode(x[1])).filter(n => /\s(b2b|b3b|w\/|with|vs\.?)\s/i.test(n.replace(/\([^)]*\)/g, '')));
+  // ONE_ACT: names that read like a collaboration but are one act's own name.
+  const collab = [...lineup.matchAll(/<a class="act"[^>]*>(.*?)<\/a>/g)].map(x => decode(x[1])).filter(n => !ONE_ACT.has(n) && /\s(b2b|b3b|w\/|with|vs\.?)\s/i.test(n.replace(/\([^)]*\)/g, '')));
   if (collab.length) out.push(`collaboration linked as one artist: ${collab[0]}`);
   if (acts.length !== new Set(acts).size) out.push('lineup repeats a name');
   if (/Schedule TBA/.test(visibleText(lineup))) out.push('lineup shows the placeholder stage');

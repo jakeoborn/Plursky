@@ -768,7 +768,7 @@ function _HistLibrary({
   };
   var barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
   var n = v => v.toLocaleString("en-US");
-  return React.createElement(Screen, null, React.createElement("div", {
+  return React.createElement(ScreenFrame, null, React.createElement("div", {
     className: "np hist-page",
     "data-past-library": true
   }, React.createElement("div", {
@@ -1326,7 +1326,7 @@ function HistoricalEditionView({
   var [idx, retryIdx] = useHistorical("index.json");
   var meta = idx.status === "ready" ? _histListedEditions(idx.data).find(e => e.id === state.pastEdition) : null;
   var back = () => _histBack(state, setState);
-  if (idx.status !== "ready") return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  if (idx.status !== "ready") return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Past festivals",
     onBack: back
   }), React.createElement(_HistStatus, {
@@ -1364,7 +1364,7 @@ function _HistCalendarYear({
 }) {
   var [cal, retry] = useHistorical("scan-calendar.json");
   var entry = cal.status === "ready" ? (cal.data && cal.data.editions || []).find(e => e.id === id) : null;
-  if (cal.status !== "ready") return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  if (cal.status !== "ready") return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Past festivals",
     onBack: back
   }), React.createElement(_HistStatus, {
@@ -1372,7 +1372,7 @@ function _HistCalendarYear({
     retry: retry,
     what: "past festivals"
   }));
-  if (!entry) return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  if (!entry) return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Past festivals",
     onBack: back
   }), React.createElement("p", {
@@ -1382,7 +1382,7 @@ function _HistCalendarYear({
     }
   }, "That edition isn't in the library."));
   var hasPhotos = _histMomentEditionIds().has(entry.id);
-  return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: entry.festivalName,
     sub: String(entry.year),
     onBack: back
@@ -2069,7 +2069,7 @@ function _HistEdition({
       top: at.offsetTop
     });
   };
-  return React.createElement(Screen, null, React.createElement("div", {
+  return React.createElement(ScreenFrame, null, React.createElement("div", {
     className: "np hist-page",
     "data-past-edition": meta.id
   }, React.createElement("div", {

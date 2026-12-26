@@ -64,7 +64,7 @@ function _artDay(ymd, weekday) {
 function _artDatesOnly(festId, ymd) {
   var cfg = typeof _DATA_SETS !== "undefined" ? _DATA_SETS[festId]?.config : null;
   var days = Object.values(cfg?.dayDates || {});
-  if (!cfg?.dates || ymd && !(days.length === 1 && days[0].short === "TBA")) return null;
+  if (!cfg?.dates || ymd && !(days.length === 1 && days[0]?.short === "TBA")) return null;
   return cfg.dates.replace(/, \d{4}$/, "");
 }
 function _artWhen(festId, ymd, also) {
@@ -181,7 +181,7 @@ function ArtistsDirectoryScreen({
     i,
     f
   })).sort((x, y) => (y.f.year || 0) - (x.f.year || 0) || x.f.name.localeCompare(y.f.name));
-  return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Artists",
     sub: fest === "" ? "Across every festival" : "At one festival",
     onBack: back

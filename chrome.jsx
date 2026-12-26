@@ -1,6 +1,6 @@
 ﻿// Screen shell + bottom tab nav + shared atoms
 
-function Screen({ children, bg = "var(--paper)", pad = true, ink = "var(--ink)", scope }) {
+function ScreenFrame({ children, bg = "var(--paper)", pad = true, ink = "var(--ink)", scope }) {
   return (
     <div data-screen={scope} style={{
       position: "absolute", inset: 0,
@@ -764,7 +764,7 @@ const ARTIST_PHOTO_MACHINE = createMachine({
     none: {
       MOUNT: _apAsk, PARAM_CHANGE: _apAsk, CACHE_HIT: null, CACHE_MISS: null,
       FETCH_RESOLVE: null, FETCH_MISS: null, FETCH_REJECT: null,
-      CACHE_WRITTEN: _apWritten, CACHE_EXPIRED: null, RETRY: (ctx, p) => (ctx.name ? _apReread("retry")(ctx, p) : null), ONLINE: null, UNMOUNT: _apStop,
+      CACHE_WRITTEN: _apWritten, CACHE_EXPIRED: null, RETRY: (ctx, p) => (ctx.name ? _apReread("retry")(ctx) : null), ONLINE: null, UNMOUNT: _apStop,
     },
     loading: {
       MOUNT: null, PARAM_CHANGE: _apAsk,
@@ -4120,7 +4120,7 @@ function plurskyHaptic(style = "LIGHT") {
 })();
 
 Object.assign(window, {
-  Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
+  ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
   useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,

@@ -209,7 +209,7 @@ function NightWizard({ state, setState, onClose }) {
     });
   };
 
-  const sunrise = FESTIVAL_CONFIG.sunTimes[activeDay]?.rise;
+  const sunrise = FESTIVAL_CONFIG.sunTimes?.[activeDay]?.rise;
   const fmtGap = m => m >= 60 ? `${Math.floor(m / 60)}H ${m % 60}M` : `${m}M`;
 
   return (
@@ -1263,7 +1263,7 @@ function LineupScreen({ state, setState }) {
   const showMini = !_schedTBA;
   const compactSummary = (() => {
     const d = dayStats.find(x => x.n === day);
-    const dayText = !d ? "" : _lineupUnsplit(dayStats) ? "Full lineup"
+    const dayText = !d ? "" : _lineupUnsplit(dayStats) ? "All days"
       : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
     const stageName = stageFilter !== "all" ? (STAGES.find(x => x.id === stageFilter) || {}).name : null;
     const show = [stageName, filter === "saved" ? "My plan" : filter === "now" ? "Live" : null].filter(Boolean).join(" · ") || "All stages";
@@ -1399,7 +1399,7 @@ function LineupScreen({ state, setState }) {
   })() : null;
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {/* The whole filter header (title, days, weekend, show row, search,
           count) folds on a downward scroll into one compact bar, and returns
           on an upward scroll or a tap on that bar. Height + opacity to the
@@ -1449,7 +1449,7 @@ function LineupScreen({ state, setState }) {
         {dayStats.map(d => {
           const on = d.n === day;
           const unsplit = _lineupUnsplit(dayStats);
-          const label = d.n == null ? "TBA" : unsplit ? "Full lineup" : d.label;
+          const label = d.n == null ? "TBA" : unsplit ? "All days" : d.label;
           const dateText = unsplit ? _lineupUnsplitRange(d.n) : String(d.date || "").split(" ")[1];
           return (
             <button key={d.n ?? "tba"} role="tab" aria-selected={on} className="duo-tab"
@@ -1584,7 +1584,7 @@ function LineupScreen({ state, setState }) {
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
             <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
+              Browse the lineup announced so far. Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
             </div>
           </div>
         )}
@@ -1847,7 +1847,7 @@ function LineupScreen({ state, setState }) {
         />
       )}
       {syncOpen && <ScheduleReviewSheet saved={state.saved || []} onClose={() => setSyncOpen(false)} />}
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -3024,38 +3024,12 @@ function TierStars({ tier }) {
 }
 
 // ── .ics calendar export ──
-// Festival timezone + day → date map come from FESTIVAL_CONFIG so this
-// works for any festival once the config is loaded. Emit DTSTART/DTEND
-// with TZID so any calendar app picks the right local time.
-const _TZ_DB = {
-  "America/Los_Angeles": { std: "PST", dst: "PDT", stdOff: "-0800", dstOff: "-0700", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-  "America/Chicago":     { std: "CST", dst: "CDT", stdOff: "-0600", dstOff: "-0500", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-  "America/New_York":    { std: "EST", dst: "EDT", stdOff: "-0500", dstOff: "-0400", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-  "America/Denver":      { std: "MST", dst: "MDT", stdOff: "-0700", dstOff: "-0600", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-};
-function _icsTimezone(tz) {
-  const t = _TZ_DB[tz] || _TZ_DB["America/Los_Angeles"];
-  return [
-    "BEGIN:VTIMEZONE", `TZID:${tz}`,
-    "BEGIN:DAYLIGHT", `TZOFFSETFROM:${t.stdOff}`, `TZOFFSETTO:${t.dstOff}`,
-    `TZNAME:${t.dst}`, "DTSTART:19700308T020000", `RRULE:${t.dstStart}`, "END:DAYLIGHT",
-    "BEGIN:STANDARD", `TZOFFSETFROM:${t.dstOff}`, `TZOFFSETTO:${t.stdOff}`,
-    `TZNAME:${t.std}`, "DTSTART:19701101T020000", `RRULE:${t.stdStart}`, "END:STANDARD",
-    "END:VTIMEZONE",
-  ];
-}
-function _setTimeToLocalDate(day, hhmm) {
-  const meta = FESTIVAL_CONFIG.dayDates[day];
-  const d = new Date(meta.y, meta.m, meta.d);
-  const [h, m] = hhmm.split(":").map(Number);
-  // Times before 08:00 are early-morning of the next calendar day
-  if (h < 8) d.setDate(d.getDate() + 1);
-  d.setHours(h, m, 0, 0);
-  return d;
-}
-function _icsLocal(d) {
-  const pad = (n) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+// Every time is written as the exact instant (…Z), worked out on the festival's
+// own clock, so any calendar shows it right wherever the phone is. Naming a time
+// zone instead means shipping its daylight-saving rules, and a zone without a
+// rule here (Bangkok, Jakarta) was exported with Los Angeles's.
+function _icsUtc(ms) {
+  return new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g, "");
 }
 function _icsEscape(s) {
   return String(s || "").replace(/[\\,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
@@ -3078,11 +3052,12 @@ async function exportLineupICS(state) {
   const fid = FESTIVAL_CONFIG.id;
   const fname = FESTIVAL_CONFIG.shortName;
   const venue = FESTIVAL_CONFIG.locationShort;
-  const dtstamp = _icsLocal(new Date());
+  const dtstamp = _icsUtc(Date.now());
   const events = timed.map(a => {
     const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-    const start = _icsLocal(_setTimeToLocalDate(a.day, a.start));
-    const end   = _icsLocal(_setTimeToLocalDate(a.day, a.end));
+    // The act's own weekend: a second-weekend set used to export a week early.
+    const night = _cfgActDayDate(FESTIVAL_CONFIG, a);
+    const start = _icsUtc(_wallMs(night, a.start, tz)), end = _icsUtc(_wallMs(night, a.end, tz));
     const summary = _icsEscape(`${a.name} · ${stage.short}`);
     const desc = _icsEscape(`${a.genre} · ${stage.name}\\nbuilt with Plursky · plursky.com`);
     const loc = _icsEscape(`${stage.name} · ${venue}`);
@@ -3090,8 +3065,8 @@ async function exportLineupICS(state) {
       "BEGIN:VEVENT",
       `UID:plursky-${a.id}-${fid}@plursky.com`,
       `DTSTAMP:${dtstamp}`,
-      `DTSTART;TZID=${tz}:${start}`,
-      `DTEND;TZID=${tz}:${end}`,
+      `DTSTART:${start}`,
+      `DTEND:${end}`,
       `SUMMARY:${summary}`,
       `LOCATION:${loc}`,
       `DESCRIPTION:${desc}`,
@@ -3112,7 +3087,6 @@ async function exportLineupICS(state) {
     "METHOD:PUBLISH",
     `X-WR-CALNAME:My ${fname}`,
     `X-WR-TIMEZONE:${tz}`,
-    ..._icsTimezone(tz),
     events,
     "END:VCALENDAR",
   ].join("\r\n");

@@ -16,8 +16,10 @@
 //      performers, so the dedupe is the registry's, not redone here.
 //   2. A key under review (careers `pending`) gets no page.
 //   3. Thin content: a page is generated only for a performer with a timed
-//      2026 set or billings at two or more festival editions. The rest are
-//      listed in the build report, not generated (no noindex shells).
+//      set since 2026 or billings at two or more festival editions. The rest are
+//      listed in the build report, not generated. Of the generated pages, one
+//      with fewer than INDEX_MIN_EDITIONS editions is noindex, follow and out of
+//      the sitemap (pageListed, scripts/lib/artist-pages.mjs).
 //   4. Archived billings carry "as published <date>"; untimed ones read
 //      "billed, time TBA". The page never says final, complete, confirmed,
 //      every set or all sets.
@@ -33,7 +35,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import vm from 'node:vm';
 import { loadRegistry } from './lib/load-registry.mjs';
-import { pageEligible } from './lib/artist-pages.mjs';
+import { pageEligible, pageListed, INDEX_MIN_EDITIONS, LIVE_FROM } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { lookback, chartFrame, clockOfNight, yearRange, careerMap } from './lib/career-lookback.mjs';
 import { sourceShort } from './historical/unofficial.mjs';
@@ -87,7 +89,7 @@ const nameOf = k => careers.artists[k]?.n || careers.names[k] || k;
 
 // Rule 2 and rule 3, shared with gen-festival-pages.mjs (scripts/lib/artist-pages.mjs).
 const keys = Object.keys(careers.artists).sort();
-const pages = [], skipped = { 'under review': 0, 'one edition, no timed 2026 set': 0 };
+const pages = [], skipped = { 'under review': 0, 'one edition, no timed set since 2026': 0 };
 for (const k of keys) {
   const e = pageEligible(careers.artists[k], careers.festivals);
   if (e.ok) pages.push(k); else skipped[e.why]++;
@@ -119,9 +121,10 @@ function matesOf(key, fests, skip) {
 }
 // A title names at most three festivals, so Google shows it whole.
 const TITLE_FESTS = 3;
-const festList = fs => {
-  const names = fs.map(f => f.name.replace(/ 2026$/, ''));
-  return names.length > TITLE_FESTS ? `${names.slice(0, TITLE_FESTS).join(', ')} & ${names.length - TITLE_FESTS} more` : names.join(', ');
+const bareName = f => f.name.replace(/ 20\d{2}$/, '');
+const festList = (fs, max = TITLE_FESTS) => {
+  const names = fs.map(bareName);
+  return names.length > max ? `${names.slice(0, max).join(', ')} & ${names.length - max} more` : names.join(', ');
 };
 
 function photoFor(key) {
@@ -155,29 +158,29 @@ function setLine(b) {
 function artistPage(key) {
   const a = careers.artists[key], r = regByKey.get(key) || {};
   const name = a.n, bs = a.b.map(B);
-  const now = bs.filter(b => b.fest?.year === 2026);
-  const past = bs.filter(b => b.fest?.year < 2026);
-  const later = bs.filter(b => b.fest?.year > 2026);
-  const fest26 = [...new Map(now.map(b => [b.fest.id, b.fest])).values()];
-  // "set times" only where a 2026 row is actually timed; untimed billings
-  // are a lineup, not a schedule (Instinct #480 review: 65 pages overclaimed).
-  const timed26 = now.some(b => b.start);
-  const label26 = timed26 ? '2026 set times' : '2026 lineup';
-  const title = fest26.length
-    ? `${name} ${timed26 ? 'set times 2026' : '2026 lineup'}: ${festList(fest26)} · Plursky`
+  // Years the app carries live (LIVE_FROM on) get a section each, newest
+  // first, and the newest one names the page. The year comes from the
+  // billings, never the clock, so no page goes stale on New Year's Day.
+  const now = bs.filter(b => b.fest?.year >= LIVE_FROM);
+  const past = bs.filter(b => b.fest?.year < LIVE_FROM);
+  const seasons = [...new Set(now.map(b => b.fest.year))].sort((x, y) => y - x).map(year => {
+    const rows = now.filter(b => b.fest.year === year);
+    // "set times" only where a row of that year is actually timed; untimed
+    // billings are a lineup, not a schedule (Instinct #480 review: 65 pages overclaimed).
+    return { year, rows, timed: rows.some(b => b.start), fests: [...new Map(rows.map(b => [b.fest.id, b.fest])).values()] };
+  });
+  const [top] = seasons, olderTimed = top && !top.timed && seasons.find(s => s.timed);
+  const title = top
+    ? `${name} ${top.timed ? `set times ${top.year}` : `${top.year} lineup`}: ${festList(top.fests, olderTimed ? 2 : TITLE_FESTS)}${olderTimed ? ` + ${olderTimed.year} set times` : ''} · Plursky`
     : `${name} festival history · Plursky`;
-  const eds = new Set(bs.map(b => b.fest.id)).size;
-  const pastEds = new Set(past.map(b => b.fest.id)).size, laterEds = new Set(later.map(b => b.fest.id)).size;
+  const pastEds = new Set(past.map(b => b.fest.id)).size;
   const years = past.map(b => b.fest.year).filter(Boolean);
-  const intro = fest26.length
-    ? `${name} is billed at ${fest26.map(f => f.name.replace(/ 2026$/, '')).join(', ').replace(/, ([^,]*)$/, ' and $1')} in 2026.`
-    : years.length
-      // Count only the past editions inside the past year range; upcoming ones are named apart.
-      ? `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years) === Math.max(...years) ? `${pastEds === 1 ? '' : 'all '}in ${years[0]}` : `${Math.min(...years)} to ${Math.max(...years)}`}${laterEds ? `, and ${laterEds} upcoming` : ''}.`
-      : `${name} is billed at ${eds} upcoming festival editions in Plursky's records.`;
+  const intro = top
+    ? `${name} is billed at ${seasons.map(s => `${s.fests.map(bareName).join(', ').replace(/, ([^,]*)$/, ' and $1')} in ${s.year}`).join(', and at ')}.`
+    : `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years) === Math.max(...years) ? `${pastEds === 1 ? '' : 'all '}in ${years[0]}` : `${Math.min(...years)} to ${Math.max(...years)}`}.`;
 
-  // 1. 2026 sets, one block per festival, with its zone and source line.
-  const block26 = fest26.map(f => {
+  // 1. One section per live year, one block per festival, with its zone and source line.
+  const festBlock = f => {
     const e = cfgOf.get(f.id), cfg = e?.config || {};
     const rows = now.filter(b => b.fest.id === f.id);
     const src = cfg.scheduleSource || cfg.lineupSource;
@@ -190,13 +193,8 @@ function artistPage(key) {
 ${rows.map(b => `      <li>${whenCell(b)}<span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 ${srcLine ? `    <p class="note">${srcLine}</p>\n` : ''}`;
-  }).join('');
-
-  // Editions after 2026: lineups announced, listed as billed.
-  const upcoming = later.length ? `    <ul class="sets">
-${later.map(b => `      <li>${whenCell(b)}<span><strong>${hasFestPage(b.fest.id) ? `<a href="/f/${esc(b.fest.id)}/">${esc(b.fest.name)}</a>` : esc(b.fest.name)}</strong> · ${esc(setLine(b))}</span></li>`).join('\n')}
-    </ul>
-` : '';
+  };
+  const seasonHtml = seasons.map(s => `  <section aria-labelledby="y${s.year}-h">\n    <h2 id="y${s.year}-h">${s.timed ? `${s.year} set times` : `${s.year} lineup`}</h2>\n${s.fests.map(festBlock).join('')}  </section>\n`).join('');
 
   // 2. History by year, newest first. Archived rows carry their snapshot date.
   const byYear = new Map();
@@ -214,8 +212,8 @@ ${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fes
   const partners = [...pc].sort((x, y) => y[1] - x[1] || nameOf(x[0]).localeCompare(nameOf(y[0])));
   const also = [...(r.parents || []), ...(r.projects || [])].filter(k => k !== key);
 
-  // Lineup mates: 2026 editions first, then upcoming, then the past, newest first.
-  const edOrder = [...new Map([...now, ...later, ...[...past].sort((x, y) => y.fest.year - x.fest.year || (y.date > x.date ? 1 : -1))]
+  // Lineup mates: live years first, then the past, newest first.
+  const edOrder = [...new Map([...seasons.flatMap(s => s.rows), ...[...past].sort((x, y) => y.fest.year - x.fest.year || (y.date > x.date ? 1 : -1))]
     .map(b => [b.fest.id, b.fest])).values()];
   const mates = matesOf(key, edOrder, [...partners.map(([k]) => k), ...also]);
   const matesHtml = mates.length ? `  <section aria-labelledby="mates-h">
@@ -256,10 +254,10 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${her
   </div></div>
 </div></div>
 <div class="wrap">
-${look}${block26 ? `  <section aria-labelledby="now-h">\n    <h2 id="now-h">${label26}</h2>\n${block26}  </section>\n` : ''}${upcoming ? `  <section aria-labelledby="next-h">\n    <h2 id="next-h">Upcoming</h2>\n${upcoming}  </section>\n` : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+${look}${seasonHtml}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
-  return { title, desc: intro, url, ld: [ld, crumbs], body };
+  return { title, desc: intro, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
 }
 
 // ── The career look-back (scripts/lib/career-lookback.mjs) ────────────
@@ -410,7 +408,10 @@ function link(k) { return onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(n
 // page carry. It is page chrome, not page content, so the lastmod fingerprint
 // leaves it out: adding it must not restamp every page's <lastmod>.
 const APP_BANNER = appBannerMeta('web-artist') + '\n';
-function shell({ title, desc, url, ld, body }, lastmod) {
+// Like the banner, it is an instruction to crawlers and not page content, so a
+// changed floor must not restamp thousands of <lastmod> dates.
+const NOINDEX = '<meta name="robots" content="noindex, follow">\n';
+function shell({ title, desc, url, ld, body, listed = true }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -419,7 +420,7 @@ function shell({ title, desc, url, ld, body }, lastmod) {
 ${APP_BANNER}<title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-<meta property="og:type" content="website">
+${listed ? '' : NOINDEX}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -452,7 +453,7 @@ function indexPage() {
 <div class="hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Artists</span></nav>
   <h1>Artists</h1>
-  <p class="intro">${pages.length} artists with a 2026 set time or billings at two or more festival editions in Plursky's records.</p>
+  <p class="intro">${pages.length} artists with a set time since ${LIVE_FROM} or billings at two or more festival editions in Plursky's records.</p>
   <nav class="letters" aria-label="Jump to letter">${order.map(g => `<a href="#l-${g === '#' ? 'num' : g}">${g}</a>`).join('')}</nav>
 </div></div>
 <div class="wrap">
@@ -603,7 +604,7 @@ const nextLedger = {};
 const files = new Map();
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emitPage = (rel, model, k) => {
-  const h = hash(shell(model, null).replace(APP_BANNER, ''));
+  const h = hash(shell(model, null).replace(APP_BANNER, '').replace(NOINDEX, ''));
   const prev = ledger[k];
   const lastmod = prev && prev.h === h ? prev.d : TODAY;
   nextLedger[k] = { h, d: lastmod };
@@ -612,7 +613,10 @@ const emitPage = (rel, model, k) => {
 };
 const rows = [];
 rows.push([`${ORIGIN}/artists/`, emitPage('index.html', indexPage(), '_index')]);
-for (const k of pages) rows.push([`${ORIGIN}/artists/${k}/`, emitPage(`${k}/index.html`, artistPage(k), k)]);
+for (const k of pages) {
+  const model = artistPage(k), lastmod = emitPage(`${k}/index.html`, model, k);
+  if (model.listed) rows.push([`${ORIGIN}/artists/${k}/`, lastmod]);
+}
 files.set('artists.css', CSS);
 files.set('lastmod.json', JSON.stringify(nextLedger, null, 0).replace(/},"/g, '},\n"') + '\n');
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -645,4 +649,4 @@ const want = new Set([...files.keys()].map(r => r.split('/')[0]));
 for (const d of readdirSync(OUT, { withFileTypes: true })) if (d.isDirectory() && !want.has(d.name)) rmSync(path.join(OUT, d.name), { recursive: true });
 for (const [rel, body] of files) { const p = path.join(OUT, rel); mkdirSync(path.dirname(p), { recursive: true }); if (!existsSync(p) || readFileSync(p, 'utf8') !== body) writeFileSync(p, body); }
 writeFileSync(path.join(ROOT, 'sitemap-artists.xml'), sitemap);
-console.log(`[artists] ${pages.length} artist pages + index · not generated: ${skipped['under review']} under review, ${skipped['one edition, no timed 2026 set']} with one edition and no timed 2026 set`);
+console.log(`[artists] ${pages.length} artist pages + index, ${rows.length - 1} in the sitemap (${INDEX_MIN_EDITIONS} or more editions; the rest are noindex) · not generated: ${skipped['under review']} under review, ${skipped['one edition, no timed set since 2026']} with one edition and no timed set since ${LIVE_FROM}`);
