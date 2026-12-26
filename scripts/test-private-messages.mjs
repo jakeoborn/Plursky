@@ -257,13 +257,19 @@ async function turns(src) {
   let sends = 0; srv.rpc = async (f, a) => { const was = await rpc(f, a); if (f === "dm_send" && ++sends === 1) throw new Error("timeout"); return was; };
   assert.deepEqual(asked(await ann.send(B, "j1")), [null, true]); await ann.c.sbOutboxDrain(); srv.rpc = rpc; assert.deepEqual([sends, (await got()).filter(t => t === "j1").length, left()], [2, 1, []], "one sent again after a lost answer arrives once");
   // The app is open twice, and both copies share what waits.
-  const busy = new Set(), locks = { request: async (n, o, f) => { if (busy.has(n)) return f(null); busy.add(n); try { return await f({}); } finally { busy.delete(n); } } }, two = phone(src, srv, "p_ann", ann.store); ann.c.navigator = two.c.navigator = { locks };
-  held("k1"); const k1 = ann.send(B, "k1"); await settle(); sends = 0; const slow = srv.rpc; srv.rpc = async (f, a) => { if (f === "dm_send") sends++; return slow(f, a); };
-  await two.c.sbOutboxDrain(); const k2 = await two.send(B, "k2"); assert.deepEqual([sends, asked(k2)], [0, [null, true]], "a second open copy leaves it to the first"); hold(); await k1; assert.deepEqual([(await got()).slice(-2), left()], [["k1", "k2"], []], "which sends both, in order"); delete ann.c.navigator;
+  const two = phone(src, srv, "p_ann", ann.store); held("k1"); const k1 = ann.send(B, "k1"); await settle(); srv.rpc = rpc;
+  assert.deepEqual(asked(await two.send(B, "k2")), [null, false]); hold(); await k1; assert.deepEqual([(await got()).slice(-2), left()], [["k1", "k2"], []], "sent from both, each arrives once and in order");
   // One friend's line hangs with others waiting behind it.
   srv.rpc = rpc; srv.up = false; await ann.send(B, "l1"); await ann.send(F, "l2"); srv.up = true; held("l1"); const hung = ann.c.sbOutboxDrain(); await new Promise(f => setTimeout(f, process.env.DM_PG ? 1500 : 150)); assert.equal((await got(key, F)).at(-1), "l2", "a line that hangs does not hold up the next"); hold(); await hung; await settle();
   // Room comes back between two messages written on a full phone.
   held("m1"); const m1 = ann.send(B, "m1"); await settle(); ann.disk.full = "o"; const m2 = ann.send(B, "m2"); ann.disk.full = false; const m3 = ann.send(B, "m3"); hold(); await Promise.all([m1, m2, m3]); assert.deepEqual((await got()).slice(-3), ["m1", "m2", "m3"], "nor does room coming back change the order");
+  held("n1"); const n1 = ann.send(B, "n1"); await settle(); ann.disk.full = "o"; const n2 = ann.send(B, "n2"); ann.disk.full = false; const n3 = ann.send(B, "n3"); assert.deepEqual(left(), ["n1", "n2", "n3"], "and all are on the phone once there is room"); hold(); await Promise.all([n1, n2, n3]);
+  // The answer is lost, and then this person's account secret arrives.
+  const mo = phone(src, srv, "p_mo"), o1 = "ab".repeat(32), o2 = "cd".repeat(32); mo.store.set("plursky_dm_secret_v1", o1); let lost = true; srv.rpc = async (f, a) => { const was = await rpc(f, a); if (f === "dm_send" && lost) { lost = false; throw new Error("timeout"); } return was; };
+  await mo.send(B, "o1"); srv.up = false; mo.c._dmAdopt(o2); await settle(); srv.up = true; srv.rpc = async (f, a) => { if (f === "dm_move") await settle(); return rpc(f, a); }; await mo.c.sbOutboxDrain(); srv.rpc = rpc; await settle(); assert.deepEqual([await got(o2), mo.c.sbOutboxList().length], [["o1"], 0], "nor twice when the secret changes before it is sent again");
+  // The secret changes while one is held in memory, and then the signal goes.
+  const o3 = "ef".repeat(32); mo.disk.full = "o"; srv.rpc = async (f, a) => { if (f === "dm_send") { mo.disk.full = false; mo.c._dmAdopt(o3); srv.up = false; } return rpc(f, a); };
+  assert.deepEqual(asked(await mo.send(B, "p1")), [null, true]); srv.rpc = rpc; assert.equal(mo.c.sbOutboxList()[0].key, o3, "it is stored as its writer is known now"); srv.up = true; await mo.c.sbOutboxDrain(); await settle(); assert.equal((await got(o3)).at(-1), "p1");
 
   const w1 = ann.c._dmSecret(); held("h1"); const h = [ann.send(B, "h1"), ann.send(B, "h2")]; await settle(); ann.store.set("plursky_dm_secret_v1", "89".repeat(32)); hold(); await Promise.all(h); assert.deepEqual([(await got(w1)).slice(-2), await got("89".repeat(32))], [["h1", "h2"], []], "and stays its writer's");
   ann.store.set("plursky_dm_secret_v1", w1); srv.up = false; await ann.send(B, "i1"); srv.up = true; held("i1"); const last = ann.c.sbOutboxDrain(); await settle();
@@ -309,23 +315,24 @@ if (process.argv.includes("--self-test")) {
     "a change on the way is not followed": ["if (!r.dead || _dmKeyOf(key) === k) return r;", "return r;"],
     "followed one step only": ["while (key !== _dmSecret()", "if (key !== _dmSecret()"],
     "changed with no room to rewrite": ["JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e))))) return false;", "JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e)))))\n;"],
-    "not on the phone while it goes": ["|| !sbOutboxAdd(e)) _outKept.push(e);", "|| true) _outKept.push(e);"],
+    "not on the phone while it goes": ["if (!sbOutboxAdd(e)) _outKept.push(e);", "_outKept.push(e);"],
     "one sent again is another message": [", p_send_id: e.id }", " }"],
-    "two open copies both send": ["locks ? locks.request(", "false ? locks.request("],
+    "sent again before the move": ["if (dm && _dmOld().length) await sbDMReady();", ""],
+    "stored under a replaced secret": ["e.key ? { ...e, key: _dmKeyOf(e.key) } : e", "e"],
     "one that hangs holds up the rest": ["await Promise.race([_outLine(talk),", "await Promise.all([_outLine(talk),"],
-    "room coming back changes the order": ["_outKept.some(x => _outTalk(x) === talk) || ", ""],
+    "room coming back changes the order": ["..._outKept.map(e => e.key ? { ...e, key: _dmKeyOf(e.key) } : e)]", "...(_outKept = _outKept.slice(-1))]"],
     "one line for everyone": ["_outTalk(x) === talk && ", ""],
     "goes on past one that waits": ["if (!await _outSend(e)) return;", "await _outSend(e);"],
     "a second line for the same friend": ["if (!_outLines.has(talk)) ", ""],
     "written while going out is left": ["(e = _outAll().find(", "(e = (tried.all ||= _outAll()).find("],
     "goes on while leaving": ["!_leaving && (e =", "(e ="],
     "answer never told": ["if (asked) _outAsked.set(", "if (false) _outAsked.set("],
-    "full phone never sends": ["|| !sbOutboxAdd(e)) _outKept.push(e);", "|| !sbOutboxAdd(e));"],
-    "lost and called waiting": [" && sbOutboxList().some(x => x.id === e.id);", ";"],
-    "full phone called waiting": ["late && !sbOutboxAdd(e) ?", "false ?"],
-    "not sent, then sent": ["  _outKept = _outKept.filter(x => x !== e);\n", ""],
+    "full phone never sends": ["if (!sbOutboxAdd(e)) _outKept.push(e);", "sbOutboxAdd(e);"],
+    "lost and called waiting": [" || sbOutboxList().length < list.length) return false;", ") return false;"],
+    "full phone called waiting": ["if (!_outKept.includes(e) || _outStore()) return", "return"],
+    "not sent, then sent": ["  sbOutboxRemove(e.id);\n  return { error: \"no_room\"", "  return { error: \"no_room\""],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
-    "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  _outKept", "  _outKept"],
+    "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  if (!_outKept", "  if (!_outKept"],
     "last older read misses one": ["if (again) continue;", ""],
     "older live message trusted": ["for (const m of rows) if (heard.delete(m.id)) onMessage(m);", "for (const h of heard) onMessage(rows.find(m => m.id === h) || { id: h, body: \"elsewhere\" }); heard.clear();"],
     "failed read taken as empty": ["if (!rows) { timerOlder", "if (!rows) { onRows([], \"\"); timerOlder"],
