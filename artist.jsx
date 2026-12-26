@@ -1045,6 +1045,17 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
   );
 }
 
+// The day the festival announced for an act, as its DAYS entry, or null. A
+// lineup published without a day split sits in one bucket labelled "TBA", and
+// an act nobody has placed has no day; neither is an announced day. The
+// `provisional` flag is not the test: it also marks lineups whose days are
+// official and whose stages and times are still to come.
+function announcedDay(a, days = DAYS) {
+  if (a?.day == null) return null;
+  const d = days.find(x => x.n === a.day) || { n: a.day, label: `DAY ${a.day}` };
+  return /^tba$/i.test(String(d.label).trim()) ? null : d;
+}
+
 function ArtistScreen({ state, setState }) {
   const a = ARTISTS.find(ar => ar.id === state.artist);
   if (!a) return null;
@@ -1373,10 +1384,9 @@ function ArtistScreen({ state, setState }) {
           {/* The time joins only when there is one: fmt12("") is an em dash, and
               "DAY TBA · —" reads as a time that exists. One text node, so the
               gate can assert the exact string. */}
-          {/* A provisional act (lineup out, schedule not) carries day: 1 as a
-              placeholder, so it reads DAY TBA, not DAY 1. */}
+          {/* The day the festival announced, or DAY TBA (announcedDay). */}
           <span data-artist-day-pill data-artist-hero-label="day">
-            {[a.day != null && !a.provisional ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · ")}
+            {[announcedDay(a) ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · ")}
           </span>
         </Pill>
         <ShareArtistButton artist={a} backed={backed} />
@@ -1566,7 +1576,10 @@ function ArtistScreen({ state, setState }) {
             rather than look up a day that does not exist and crash. */}
         {(() => {
           const live = typeof isSetLive === "function" && isSetLive(a);
-          const dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || { label: `DAY ${a.day}` }).label;
+          const day = announcedDay(a);
+          const dayLabel = day && day.label;
+          // With no stage to name, the day is the card's headline ("Sunday").
+          const dayName = day && (FESTIVAL_CONFIG.dayDates?.[a.day]?.name || day.label);
           let minsLeft = null, pct = 0;
           if (live && a.start && a.end && typeof festivalNightDate === "function") {
             try {
@@ -1582,7 +1595,7 @@ function ArtistScreen({ state, setState }) {
           // time read "Day TBA", "Stage TBA" and "DAY + SET TIME NOT PUBLISHED"
           // on one card, and offered "On map" with no stage to show.
           const placed = !!stage.id;
-          const noDay = a.day == null || !!a.provisional;   // a provisional day is a lineup bucket, not a published day
+          const noDay = !day;
           const missing = noDay || !a.start
             ? (noDay ? (placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED")
               : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : (placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED"))
@@ -1591,12 +1604,12 @@ function ArtistScreen({ state, setState }) {
             <div data-artist-set-card className={`duo-card${live ? " duo-lift" : ""}`} style={{ padding: "14px 16px", marginBottom: 16 }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", columnGap: 12, rowGap: 4, flexWrap: "wrap" }}>
                 {live ? <span style={{ whiteSpace: "nowrap" }}><DuoLive>{`Live now${dayLabel ? ` · ${dayLabel}` : ""}`}</DuoLive></span>
-                  : dayLabel ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
+                  : dayLabel && placed ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
                 {minsLeft != null && <span className="duo-data-s duo-ink3" style={{ whiteSpace: "nowrap" }}>{minsLeft} MIN LEFT</span>}
               </div>
               {placed
                 ? <div className="duo-headline" style={{ marginTop: live || dayLabel ? 8 : 0 }}>{stage.name}</div>
-                : !dayLabel && !live && <div className="duo-headline">Not on the schedule yet</div>}
+                : !live && <div className="duo-headline">{dayName || "Not on the schedule yet"}</div>}
               {a.day != null && a.start && <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
               {missing && <div data-artist-set-missing className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{missing}</div>}
               {live && <div className="duo-track" style={{ marginTop: 12 }}><b style={{ width: `${pct}%` }} /></div>}
