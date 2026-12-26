@@ -50,7 +50,7 @@ const box = vm.createContext({
   window: { plurskyToast: (t) => said.push(t) },
   _sb: { from: () => ({ insert: async (row) => { const r = answer(row); if (!r.error) sent.push(row.body); return r; } }) },
 });
-vm.runInContext('const OUTBOX_KEY = "o"; let _outboxDraining = false; const _dmOld = () => [], _dmWaiting = () => null;\n' + ["function sbOutboxList(", "function sbOutboxAdd(", "function sbOutboxRemove(", "function sbOutboxBumpAttempts(", "async function _sbCrewInsertRaw(", "async function sbOutboxDrain(", "async function sbCrewSendMessage("].map(slice).join("\n"), box);
+vm.runInContext('const OUTBOX_KEY = "o"; let _outboxDraining = false; const _dmOld = () => [], _dmWaiting = () => null, _withRoom = w => { try { w(); return true; } catch { return false; } };\n' + ["function sbOutboxList(", "function sbOutboxAdd(", "function sbOutboxRemove(", "function sbOutboxBumpAttempts(", "async function _sbCrewInsertRaw(", "async function sbOutboxDrain(", "async function sbCrewSendMessage("].map(slice).join("\n"), box);
 const queue = (body) => box.sbOutboxAdd({ type: "crew_msg", code: "ROOMAA", pid: "p", name: "Bo", body });
 ["one", "bad", "two"].forEach(queue);
 answer = () => ({ error: { message: "TypeError: Failed to fetch", code: "" } });

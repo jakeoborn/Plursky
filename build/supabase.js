@@ -2777,16 +2777,15 @@ function sbOutboxList() {
   }
 }
 function sbOutboxAdd(entry) {
-  var list = sbOutboxList();
+  var list = sbOutboxList(),
+    id = Date.now() + "_" + Math.random().toString(36).slice(2, 8);
   list.push({
-    id: Date.now() + "_" + Math.random().toString(36).slice(2, 8),
+    id,
     ts: Date.now(),
     attempts: 0,
     ...entry
   });
-  try {
-    localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
-  } catch {}
+  return _withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) && sbOutboxList().some(e => e.id === id);
 }
 function sbOutboxRemove(id) {
   var list = sbOutboxList().filter(e => e.id !== id);
@@ -2833,7 +2832,9 @@ async function sbOutboxDrain() {
   if (_dmOld().length) sbDMReady();
   _outboxDraining = true;
   try {
-    for (var e of sbOutboxList()) {
+    var tried = new Set();
+    for (var e; e = sbOutboxList().find(x => !tried.has(x.id));) {
+      tried.add(e.id);
       if (e.type !== "crew_msg" && e.type !== "dm") continue;
       var dm = e.type === "dm" ? e : _dmWaiting(e),
         key = dm && (dm.key || _dmSecret());
@@ -2860,6 +2861,7 @@ async function sbOutboxDrain() {
       }
       if (!error) {
         sbOutboxRemove(e.id);
+        window.plurskyNoteNetQueued?.(false);
       } else if (refused) {
         sbOutboxRemove(e.id);
         window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
@@ -2895,13 +2897,16 @@ async function sbCrewSendMessage(code, pid, name, body) {
     queued: false
   };
   if (!_sb) {
-    sbOutboxAdd({
+    if (!sbOutboxAdd({
       type: "crew_msg",
       code,
       pid,
       name,
       body: trimmed
-    });
+    })) return {
+      error: "no_room",
+      queued: false
+    };
     return {
       error: null,
       queued: true
@@ -2916,14 +2921,17 @@ async function sbCrewSendMessage(code, pid, name, body) {
     queued: false
   };
   if (error) {
-    sbOutboxAdd({
+    window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({
       type: "crew_msg",
       code,
       pid,
       name,
       body: trimmed
-    });
-    window.plurskyNoteNetQueued?.(true);
+    })) return {
+      error: "no_room",
+      queued: false
+    };
     return {
       error: null,
       queued: true
@@ -3354,50 +3362,71 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
   };
 }
 var _DM_RETRY_MS = 5000;
-async function sbDMSend(myPid, friend, myName, body) {
-  var text = (body || "").trim().slice(0, 500),
+var _dmLines = new Map();
+function sbDMSend(myPid, friend, myName, body) {
+  var key = _dmSecret(),
     to = _dmTo(friend);
+  var line = (_dmLines.get(friend.presId) || Promise.resolve()).then(() => _dmSendNext(key, to, myPid, friend, myName, body));
+  _dmLines.set(friend.presId, line.catch(() => {}));
+  return line;
+}
+async function _dmSendNext(key, to, myPid, friend, myName, body) {
+  var text = (body || "").trim().slice(0, 500),
+    code = sbDMRoomCode(myPid, friend.presId);
   if (!text) return {
     error: "empty",
     queued: false
   };
+  var wait = () => sbOutboxAdd(to ? {
+    type: "dm",
+    key: _dmKeyOf(key),
+    to,
+    pid: myPid,
+    presId: friend.presId,
+    name: myName,
+    body: text
+  } : {
+    type: "crew_msg",
+    code,
+    pid: myPid,
+    name: myName,
+    body: text
+  }) ? {
+    error: null,
+    queued: true
+  } : {
+    error: "no_room",
+    queued: false
+  };
+  if (sbOutboxList().some(e => e.type === "dm" ? e.presId === friend.presId && _dmKeyOf(e.key) === _dmKeyOf(key) : e.code === code)) {
+    var r = wait();
+    sbOutboxDrain();
+    return r;
+  }
   if (to) {
-    var key = _dmSecret(),
-      r = await _dmSendAs(key, {
-        p_other: to,
-        p_name: myName,
-        p_body: text
-      });
-    if (!r.error) {
+    var _r = await _dmSendAs(key, {
+      p_other: to,
+      p_name: myName,
+      p_body: text
+    });
+    if (!_r.error) {
       window.plurskyNoteNetQueued?.(false);
       return {
         error: null,
         queued: false,
-        id: "d" + r.data
+        id: "d" + _r.data
       };
     }
-    if (r.refused) return {
-      error: r.error,
+    if (_r.refused) return {
+      error: _r.error,
       queued: false
     };
-    if (!r.missing || _dmPinOf(friend.presId)?.used) {
-      sbOutboxAdd({
-        type: "dm",
-        key: _dmKeyOf(key),
-        to,
-        pid: myPid,
-        presId: friend.presId,
-        name: myName,
-        body: text
-      });
+    if (!_r.missing || _dmPinOf(friend.presId)?.used) {
       window.plurskyNoteNetQueued?.(true);
-      return {
-        error: null,
-        queued: true
-      };
+      return wait();
     }
   }
-  return sbCrewSendMessage(sbDMRoomCode(myPid, friend.presId), myPid, myName, text);
+  return sbCrewSendMessage(code, myPid, myName, text);
 }
 function sbGenerateShareToken() {
   try {

@@ -2398,15 +2398,11 @@ const OUTBOX_KEY = "plursky_outbox_v1";
 function sbOutboxList() {
   try { return JSON.parse(localStorage.getItem(OUTBOX_KEY) || "[]"); } catch { return []; }
 }
+// Answers whether the phone really kept it: a message is only "waiting" if so.
 function sbOutboxAdd(entry) {
-  const list = sbOutboxList();
-  list.push({
-    id: Date.now() + "_" + Math.random().toString(36).slice(2, 8),
-    ts: Date.now(),
-    attempts: 0,
-    ...entry,
-  });
-  try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
+  const list = sbOutboxList(), id = Date.now() + "_" + Math.random().toString(36).slice(2, 8);
+  list.push({ id, ts: Date.now(), attempts: 0, ...entry });
+  return _withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) && sbOutboxList().some(e => e.id === id);
 }
 function sbOutboxRemove(id) {
   const list = sbOutboxList().filter(e => e.id !== id);
@@ -2441,7 +2437,9 @@ async function sbOutboxDrain() {
   if (_dmOld().length) sbDMReady(); // a move that had no signal
   _outboxDraining = true;
   try {
-    for (const e of sbOutboxList()) {
+    const tried = new Set(); // read again each time: one written meanwhile goes too
+    for (let e; (e = sbOutboxList().find(x => !tried.has(x.id)));) {
+      tried.add(e.id);
       if (e.type !== "crew_msg" && e.type !== "dm") continue;
       const dm = e.type === "dm" ? e : _dmWaiting(e), key = dm && (dm.key || _dmSecret());
       let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: e.name, p_body: e.body }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
@@ -2456,6 +2454,7 @@ async function sbOutboxDrain() {
       }
       if (!error) {
         sbOutboxRemove(e.id);
+        window.plurskyNoteNetQueued?.(false);
       } else if (refused) {
         sbOutboxRemove(e.id); // or it would hold up every message behind it
         window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
@@ -2488,7 +2487,7 @@ async function sbCrewSendMessage(code, pid, name, body) {
   if (!trimmed) return { error: "empty", queued: false };
   // No Supabase yet — queue and let the drainer pick it up later.
   if (!_sb) {
-    sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
+    if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
     return { error: null, queued: true };
   }
   const { error, refused } = await _sbCrewInsertRaw(code, pid, name, trimmed);
@@ -2498,8 +2497,8 @@ async function sbCrewSendMessage(code, pid, name, body) {
     // the caller this was queued (not a true permanent failure) so the
     // optimistic stub shows "⏱ QUEUED" instead of "FAILED · TAP TO RETRY"
     // (which would create a duplicate when the drainer eventually succeeds).
-    sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
     window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
     return { error: null, queued: true };
   }
   window.plurskyNoteNetQueued?.(false);
@@ -2771,20 +2770,33 @@ function sbDMThread(myPid, friend, onRows, onMessage) {
   return () => { _dmThreads.delete(t); turn++; quiet(); };
 }
 const _DM_RETRY_MS = 5000;
-async function sbDMSend(myPid, friend, myName, body) {
-  const text = (body || "").trim().slice(0, 500), to = _dmTo(friend);
+// To one friend, one at a time and in the order written: behind the one on its
+// way, and behind any that wait. It stays its writer's, whoever signs in meanwhile.
+const _dmLines = new Map();
+function sbDMSend(myPid, friend, myName, body) {
+  const key = _dmSecret(), to = _dmTo(friend);
+  const line = (_dmLines.get(friend.presId) || Promise.resolve()).then(() => _dmSendNext(key, to, myPid, friend, myName, body));
+  _dmLines.set(friend.presId, line.catch(() => {}));
+  return line;
+}
+async function _dmSendNext(key, to, myPid, friend, myName, body) {
+  const text = (body || "").trim().slice(0, 500), code = sbDMRoomCode(myPid, friend.presId);
   if (!text) return { error: "empty", queued: false };
+  const wait = () => sbOutboxAdd(to ? { type: "dm", key: _dmKeyOf(key), to, pid: myPid, presId: friend.presId, name: myName, body: text } : { type: "crew_msg", code, pid: myPid, name: myName, body: text })
+    ? { error: null, queued: true } : { error: "no_room", queued: false };
+  if (sbOutboxList().some(e => e.type === "dm" ? e.presId === friend.presId && _dmKeyOf(e.key) === _dmKeyOf(key) : e.code === code)) {
+    const r = wait(); sbOutboxDrain(); return r;
+  }
   if (to) {
-    const key = _dmSecret(), r = await _dmSendAs(key, { p_other: to, p_name: myName, p_body: text });
+    const r = await _dmSendAs(key, { p_other: to, p_name: myName, p_body: text });
     if (!r.error) { window.plurskyNoteNetQueued?.(false); return { error: null, queued: false, id: "d" + r.data }; }
     if (r.refused) return { error: r.error, queued: false };
     if (!r.missing || _dmPinOf(friend.presId)?.used) {
-      sbOutboxAdd({ type: "dm", key: _dmKeyOf(key), to, pid: myPid, presId: friend.presId, name: myName, body: text });
       window.plurskyNoteNetQueued?.(true);
-      return { error: null, queued: true };
+      return wait();
     }
   }
-  return sbCrewSendMessage(sbDMRoomCode(myPid, friend.presId), myPid, myName, text);
+  return sbCrewSendMessage(code, myPid, myName, text);
 }
 
 // ─── Live Share links ───────────────────────────────────────────

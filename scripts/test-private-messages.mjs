@@ -118,7 +118,20 @@ async function between(src) {
   // The live event arrives and the read after it does not.
   srv.rpc = (real => async (fn, a) => { if (fn === "dm_open" && srv.miss > 0 && a.p_secret === bo.store.get("plursky_dm_secret_v1")) { srv.miss--; throw new Error("timeout"); } return real(fn, a); })(srv.rpc);
   bo.open(A); await settle(); bo.seen.rows = []; srv.miss = 2; await ann.send(B, "weak signal"); await settle(); await settle(); assert.ok(texts(bo).includes("weak signal"), "a read that failed is tried again");
-  srv.up = false; await ann.send(B, "one"); assert.equal(ann.c.weak, true); srv.up = true; await ann.send(B, "two"); assert.equal(ann.c.weak, false, "a sent message ends weak-signal mode");
+  srv.up = false; await ann.send(B, "one"); assert.equal(ann.c.weak, true); srv.up = true; assert.deepEqual(await ann.send(B, "two"), { error: null, queued: true }); await settle(); assert.equal(ann.c.weak, false, "a sent message ends weak-signal mode"); ann.c.weak = true; await ann.send(B, "straight out"); assert.equal(ann.c.weak, false);
+  const order = p => srv.rows.map(m => m.body).filter(b => p.test(b)); assert.deepEqual(order(/^(one|two)$/), ["one", "two"], "one written after a waiting one goes after it, and at once"); assert.equal(ann.c.sbOutboxList().length, 0);
+  // The first is still on its way when the signal goes, and the next is written.
+  const rpc = srv.rpc; let slow = true; srv.rpc = async (f, a) => { if (f === "dm_send" && slow) { slow = false; await settle(); return { data: null, error: { message: "timeout" } }; } return rpc(f, a); };
+  const both = await Promise.all([ann.send(B, "o1"), ann.send(B, "o2")]); srv.rpc = rpc; await settle(); await ann.c.sbOutboxDrain(); await settle(); assert.deepEqual([both.map(r => r.queued), order(/^o\d$/)], [[true, true], ["o1", "o2"]], "nor does it pass one on its way");
+  srv.up = false; await ann.send(B, "g1"); await settle(); srv.up = true; slow = true; srv.rpc = async (f, a) => { if (f === "dm_send" && slow) { slow = false; await settle(); } return rpc(f, a); };
+  const out = ann.c.sbOutboxDrain(); await wait(); await ann.send(B, "g2"); await out; srv.rpc = rpc; assert.deepEqual(order(/^g\d$/), ["g1", "g2"], "one written while the waiting ones go out goes with them");
+  // A phone with no room to keep a message says so, for a friend and for the crew.
+  srv.up = false; ann.disk.full = "o"; assert.deepEqual([await ann.send(B, "no room"), await ann.c.sbCrewSendMessage("crew", "p_ann", "N", "no room")].map(r => [!!r.error, r.queued]), [[true, false], [true, false]], "a message it could not keep is not called waiting");
+  ann.disk.full = false; await ann.send(B, "kept"); ann.disk.full = "o"; assert.equal((await ann.send(B, "no room")).queued, false, "nor behind one that waits"); ann.disk.full = false; ann.disk.leaving = true; assert.equal((await ann.send(B, "no room")).queued, false, "nor while the page is leaving"); ann.disk.leaving = false; await settle();
+  srv.up = true; await ann.c.sbOutboxDrain(); await settle(); assert.deepEqual([order(/^(kept|no room)$/), ann.c.sbOutboxList().length], [["kept"], 0]);
+  // Written while another person's message is on its way, then someone else signs in.
+  const turn = phone(src, srv, "p_turn"), w1 = turn.c._dmSecret(); srv.rpc = async (f, a) => { if (f === "dm_send" && a.p_body === "t1") { turn.store.set("plursky_dm_secret_v1", "9".repeat(64)); } return rpc(f, a); };
+  await Promise.all([turn.send(B, "t1"), turn.send(B, "t2")]); srv.rpc = rpc; await settle(); assert.deepEqual(srv.rows.filter(m => /^t\d$/.test(m.body)).map(m => m.sender_pid), [idOf(w1), idOf(w1)], "one waiting its turn stays its writer's");
 
   // A friend writes on Ann's phone while she is signed out, then she signs in.
   const s1 = "b".repeat(64), s2 = "c".repeat(64), lent = phone(src, srv, "p_l"); lent.store.set("plursky_dm_secret_v1", s1); srv.up = false; await lent.send(B, "from the friend"); srv.up = true;
@@ -259,6 +272,15 @@ if (process.argv.includes("--self-test")) {
     "followed one step only": ["while (key !== _dmSecret()", "if (key !== _dmSecret()"],
     "waits under a replaced secret": ["key: _dmKeyOf(key), to", "key, to"],
     "changed with no room to rewrite": ["JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e))))) return false;", "JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e)))))\n;"],
+    "later message overtakes a waiting one": ["const r = wait(); sbOutboxDrain(); return r;", ""],
+    "later message overtakes one on its way": ["(_dmLines.get(friend.presId) || Promise.resolve())", "Promise.resolve()"],
+    "waiting for the next round": ["const r = wait(); sbOutboxDrain(); return r;", "return wait();"],
+    "written while going out is left": ["sbOutboxList().find(x => !tried.has(x.id))", "(tried.all ||= sbOutboxList()).find(x => !tried.has(x.id))"],
+    "lost and called waiting": [" && sbOutboxList().some(e => e.id === id);", ";"],
+    "full phone called waiting": ["return _withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) &&", "_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))); return true ||"],
+    "full phone, crew message called waiting": ["body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "body: trimmed })) return { error: null, queued: true };\n    return { error: null, queued: true };\n  }\n  window"],
+    "a turn taken by the next person": ["const r = await _dmSendAs(key,", "const r = await _dmSendAs(_dmSecret(),"],
+    "weak signal never ends": ["sbOutboxRemove(e.id);\n        window.plurskyNoteNetQueued?.(false);", "sbOutboxRemove(e.id);"],
     "crew held up by a full phone": ["continue; // no room to do that yet", "break; // no room to do that yet"],
     "last older read misses one": ["if (again) continue;", ""],
     "sent again after the restart": ["if (_dmRefused(_dmSecret())) break;", "if (_dmRefused(_dmSecret())) continue;"],
