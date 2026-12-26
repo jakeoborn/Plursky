@@ -3239,6 +3239,13 @@ function sameSet(a, b) {
   return !!a && !!b && a.id !== b.id && !!a.stage && a.stage === b.stage && a.day === b.day
     && !!a.start && a.start === b.start && !!a.end && a.end === b.end && (a.weekend || null) === (b.weekend || null);
 }
+// Everyone in a's set, and the names as one line. A saved act leads.
+function setActs(a, savedIds) {
+  const acts = a ? [a, ...activeLineup().filter(b => sameSet(a, b))] : [];
+  const mine = new Set(savedIds || []);
+  return acts.sort((x, y) => mine.has(y.id) - mine.has(x.id));
+}
+const setActsLine = (acts) => acts.map(x => actDisplayName(x.name)).join(" + ");
 // THE clash predicate: the attend windows overlap and the pair is not accepted.
 function setsClash(a, b, fid, savedIds) { return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b); }
 // Kept both: they still overlap, by the user's choice.

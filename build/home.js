@@ -2994,6 +2994,9 @@ function DuoPlanCard({
       })
     }, "Browse lineup")));
   }
+  var acts = setActs(set, savedIds),
+    names = setActsLine(acts),
+    full = acts.map(a => a.name).join(" + ");
   var stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   var {
     w: win,
@@ -3088,7 +3091,7 @@ function DuoPlanCard({
   }), React.createElement("button", {
     className: "duo-press",
     onClick: () => open(set.id),
-    "aria-label": `${set.name}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
+    "aria-label": `${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
     style: {
       display: "flex",
       alignItems: "flex-start",
@@ -3104,7 +3107,7 @@ function DuoPlanCard({
       minWidth: 0
     }
   }, React.createElement(DuoAvatar, {
-    name: set.name,
+    name: full,
     size: 52,
     ring: "on"
   }), React.createElement("span", {
@@ -3121,7 +3124,7 @@ function DuoPlanCard({
       lineHeight: 1.222,
       fontFamily: "var(--f-ui)"
     }
-  }, actDisplayName(set.name)), React.createElement("span", {
+  }, names), React.createElement("span", {
     className: "duo-data-s duo-ink3",
     style: {
       display: "block",
@@ -3497,20 +3500,25 @@ function LiveAcrossStrip({
     upcoming,
     minsUntil
   }) => {
-    var isSaved = artist && savedSet.has(artist.id);
-    var nextSaved = upcoming && savedSet.has(upcoming.id);
+    var acts = setActs(artist || upcoming, state.saved),
+      lead = acts[0],
+      names = acts.map(a => a.name).join(" + ");
+    var isSaved = !!artist && savedSet.has(lead.id);
+    var nextSaved = !!upcoming && savedSet.has(lead.id);
+    var nameWrap = acts.length > 1 ? {
+      overflowWrap: "anywhere"
+    } : {
+      whiteSpace: "nowrap",
+      overflow: "hidden",
+      textOverflow: "ellipsis"
+    };
     return React.createElement("button", {
       key: stage.id,
       onClick: () => {
-        if (artist) return setState({
+        if (lead) return setState({
           ...state,
           tab: "home",
-          artist: artist.id
-        });
-        if (upcoming) return setState({
-          ...state,
-          tab: "home",
-          artist: upcoming.id
+          artist: lead.id
         });
         setState({
           ...state,
@@ -3576,11 +3584,9 @@ function LiveAcrossStrip({
         lineHeight: 1.1,
         marginTop: 4,
         color: "var(--ink)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis"
+        ...nameWrap
       }
-    }, artist.name), React.createElement("div", {
+    }, names), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 9,
@@ -3594,12 +3600,10 @@ function LiveAcrossStrip({
         lineHeight: 1.15,
         marginTop: 4,
         color: nextSaved ? "var(--signal-ink)" : "var(--muted)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis",
-        fontStyle: "italic"
+        fontStyle: "italic",
+        ...nameWrap
       }
-    }, upcoming.name), React.createElement("div", {
+    }, names), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 8,

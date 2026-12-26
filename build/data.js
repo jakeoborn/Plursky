@@ -2784,6 +2784,12 @@ function attendOverlaps(a, b, fid, savedIds) {
 function sameSet(a, b) {
   return !!a && !!b && a.id !== b.id && !!a.stage && a.stage === b.stage && a.day === b.day && !!a.start && a.start === b.start && !!a.end && a.end === b.end && (a.weekend || null) === (b.weekend || null);
 }
+function setActs(a, savedIds) {
+  var acts = a ? [a, ...activeLineup().filter(b => sameSet(a, b))] : [];
+  var mine = new Set(savedIds || []);
+  return acts.sort((x, y) => mine.has(y.id) - mine.has(x.id));
+}
+var setActsLine = acts => acts.map(x => actDisplayName(x.name)).join(" + ");
 function setsClash(a, b, fid, savedIds) {
   return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b);
 }
