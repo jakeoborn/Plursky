@@ -5,7 +5,9 @@
 // themselves showed whole). Mac only (Apple's Vision face detector); the app and
 // CI only read the result. Rows with no findable face carry no box and keep the
 // fixed crop.
-//   node scripts/focus-artist-photos.mjs [--check]
+//   node scripts/focus-artist-photos.mjs [--check] [--new]
+// --new measures only the photos without a box, so another macOS version's detector
+// never nudges boxes already looked at (commons-photos.yml, args `--faces`).
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -52,7 +54,8 @@ export function pickFace(boxes, width, height) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const root = fileURLToPath(new URL('../', import.meta.url)), path = join(root, 'data/artist-photos/ledger.json');
-  const ledger = JSON.parse(readFileSync(path, 'utf8')), dir = mkdtempSync(join(tmpdir(), 'faces-'));
+  const all = JSON.parse(readFileSync(path, 'utf8')), dir = mkdtempSync(join(tmpdir(), 'faces-'));
+  const ledger = process.argv.includes('--new') ? all.filter(r => !r.face) : all;
   try {
     execFileSync('swiftc', ['-O', join(root, 'scripts/focus-artist-photos.swift'), '-o', join(dir, 'faces')]);
     const out = execFileSync(join(dir, 'faces'), ledger.map(r => r.asset), { cwd: root, encoding: 'utf8', maxBuffer: 1 << 26 });
@@ -66,6 +69,6 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
     }
     console.log(`faces: ${n} of ${ledger.length} photos, ${moved} rows changed`);
     if (process.argv.includes('--check')) process.exitCode = moved ? 1 : 0;
-    else writeFileSync(path, JSON.stringify(ledger, null, 2) + '\n');
+    else writeFileSync(path, JSON.stringify(all, null, 2) + '\n');
   } finally { rmSync(dir, { recursive: true, force: true }); }
 }

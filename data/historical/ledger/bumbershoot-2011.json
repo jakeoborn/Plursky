@@ -1,25 +1,25 @@
 {
   "id": "bumbershoot-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "seattlemet.com",
-    "url": "https://www.seattlemet.com/arts-and-culture/the-full-lineup-of-bumbershoot-2011-june-2011/",
-    "title": "The Full Lineup of Bumbershoot 2011",
-    "publisher": "Seattle Met",
-    "published": "2011-06-01",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "thestranger.com",
+    "url": "https://www.thestranger.com/pullout/2011/08/31/9744076/the-strangers-2011-bumbershoot-guide",
+    "title": "The Stranger’s 2011 Bumbershoot Guide!",
+    "publisher": "The Stranger",
+    "published": "2011-08-31",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "7b7af8311d01d46634e83d04f063a32427786c2b7da2822a00006aa6367dd187",
-    "bytes": 3131
+    "sha256": "7c934c1198754219c1d51e0231caabc596eaad90558d7b3d1f67df90dcad57fa",
+    "bytes": 111383
   },
   "printed": {
     "days": {
-      "1": "Saturday, September 3",
-      "2": "Sunday, September 4",
-      "3": "Monday, September 5"
+      "1": "Sat",
+      "2": "Sun",
+      "3": "Mon"
     }
   },
   "datesFrom": {
@@ -31,11 +31,47 @@
     "evidence": "https://www.seattleweekly.com/2011/09/06/is-bumbershoot-still-a-historic-festival/",
     "published": "2011-09-06"
   },
-  "note": "The music lineup by day as announced on 1 June 2011; acts added or moved later (Big Boi and Kendrick Lamar among the additions) are not shown.",
-  "verified": {
-    "billings": 117,
-    "inSourceText": true
+  "note": "Each act’s preview prints its day, start time and stage, with no end time. Only the music section is listed; the comedy, theater, film, words and visual art sections are left out.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "seattlemet.com",
+        "url": "https://www.seattlemet.com/arts-and-culture/the-full-lineup-of-bumbershoot-2011-june-2011/",
+        "title": "The Full Lineup of Bumbershoot 2011",
+        "publisher": "Seattle Met",
+        "published": "2011-06-01",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "7b7af8311d01d46634e83d04f063a32427786c2b7da2822a00006aa6367dd187",
+        "bytes": 3131
+      },
+      "dates": "2011-09-03..2011-09-05",
+      "sheetSha256": "8c32449b00e3d516262da257974c067f32fe31d9fe78e4be216c5809a76fffbc"
+    },
+    "acts": [
+      {
+        "billing": "Eyehategod",
+        "day": 1
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 128,
+    "inSourceText": true,
+    "sets": 128
+  },
+  "stageOrder": [
+    "Sky Church",
+    "EMP Level 3",
+    "Exhibition Hall",
+    "Fountain Lawn",
+    "KeyArena",
+    "Fisher Green",
+    "Mural Amphitheatre",
+    "No set time found"
+  ],
   "dropped": []
 }

@@ -5,7 +5,7 @@
  "year": 2014,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,201 +23,43 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bottlerock-2014:toshiba-stage",
+   "name": "Toshiba Stage"
+  },
+  {
+   "id": "bottlerock-2014:sprint-stage",
+   "name": "Sprint Stage"
+  },
+  {
+   "id": "bottlerock-2014:miner-family-winery-stage",
+   "name": "Miner Family Winery Stage"
+  },
+  {
+   "id": "bottlerock-2014:vip-lounge",
+   "name": "VIP Lounge"
+  },
+  {
+   "id": "bottlerock-2014:city-winery",
+   "name": "City Winery"
+  },
+  {
+   "id": "bottlerock-2014:main-gate",
+   "name": "Main Gate"
+  },
+  {
+   "id": "bottlerock-2014:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "bottlerock-2014:the-cure",
-   "name": "The Cure",
-   "key": "the-cure",
+   "id": "bottlerock-2014:grass-child",
+   "name": "Grass Child",
+   "key": "grass-child",
    "performers": [
-    "the-cure"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:tv-on-the-radio",
-   "name": "TV on the Radio",
-   "key": "tv-on-the-radio",
-   "performers": [
-    "tv-on-the-radio"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:sublime-with-rome",
-   "name": "Sublime with Rome",
-   "key": "sublime-with-rome",
-   "performers": [
-    "sublime-with-rome"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:matisyahu",
-   "name": "Matisyahu",
-   "key": "matisyahu",
-   "performers": [
-    "matisyahu"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:railroad-earth",
-   "name": "Railroad Earth",
-   "key": "railroad-earth",
-   "performers": [
-    "railroad-earth"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:mayer-hawthorne",
-   "name": "Mayer Hawthorne",
-   "key": "mayer-hawthorne",
-   "performers": [
-    "mayer-hawthorne"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:robert-delong",
-   "name": "Robert Delong",
-   "key": "robert-delong",
-   "performers": [
-    "robert-delong"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:third-eye-blind",
-   "name": "Third Eye Blind",
-   "key": "third-eye-blind",
-   "performers": [
-    "third-eye-blind"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:moon-taxi",
-   "name": "Moon Taxi",
-   "key": "moon-taxi",
-   "performers": [
-    "moon-taxi"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:gin-blossoms",
-   "name": "Gin Blossoms",
-   "key": "gin-blossoms",
-   "performers": [
-    "gin-blossoms"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:empires",
-   "name": "Empires",
-   "key": "empires",
-   "performers": [
-    "empires"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:hurray-for-the-riff-raff",
-   "name": "Hurray for the Riff Raff",
-   "key": "hurray-for-the-riff-raff",
-   "performers": [
-    "hurray-for-the-riff-raff"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:spin-doctors",
-   "name": "Spin Doctors",
-   "key": "spin-doctors",
-   "performers": [
-    "spin-doctors"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:karl-denson-s-tiny-universe",
-   "name": "Karl Denson’s Tiny Universe",
-   "key": "karl-denson-s-tiny-universe",
-   "performers": [
-    "karl-denson-s-tiny-universe"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:miner",
-   "name": "Miner",
-   "key": "miner",
-   "performers": [
-    "miner"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "grass-child"
    ]
   },
   {
@@ -226,336 +68,54 @@
    "key": "ben-sollee",
    "performers": [
     "ben-sollee"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bottlerock-2014:outkast",
-   "name": "Outkast",
-   "key": "outkast",
+   "id": "bottlerock-2014:moon-taxi",
+   "name": "Moon Taxi",
+   "key": "moon-taxi",
    "performers": [
-    "outkast"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "moon-taxi"
    ]
   },
   {
-   "id": "bottlerock-2014:weezer",
-   "name": "Weezer",
-   "key": "weezer",
+   "id": "bottlerock-2014:matisyahu",
+   "name": "Matisyahu",
+   "key": "matisyahu",
    "performers": [
-    "weezer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "matisyahu"
    ]
   },
   {
-   "id": "bottlerock-2014:matt-and-kim",
-   "name": "Matt & Kim",
-   "key": "matt-and-kim",
+   "id": "bottlerock-2014:tv-on-the-radio",
+   "name": "TV On the Radio",
+   "key": "tv-on-the-radio",
    "performers": [
-    "matt-and-kim"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tv-on-the-radio"
    ]
   },
   {
-   "id": "bottlerock-2014:heart",
-   "name": "Heart",
-   "key": "heart",
+   "id": "bottlerock-2014:the-cure",
+   "name": "The Cure",
+   "key": "the-cure",
    "performers": [
-    "heart"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "the-cure"
    ]
   },
   {
-   "id": "bottlerock-2014:de-la-soul",
-   "name": "De La Soul",
-   "key": "de-la-soul",
+   "id": "bottlerock-2014:empires",
+   "name": "Empires",
+   "key": "empires",
    "performers": [
-    "de-la-soul"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "empires"
    ]
   },
   {
-   "id": "bottlerock-2014:no-age",
-   "name": "No Age",
-   "key": "no-age",
+   "id": "bottlerock-2014:karl-denson-s-tiny-universe",
+   "name": "Karl Denson’s Tiny Universe",
+   "key": "karl-denson-s-tiny-universe",
    "performers": [
-    "no-age"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:blues-traveler",
-   "name": "Blues Traveler",
-   "key": "blues-traveler",
-   "performers": [
-    "blues-traveler"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:robert-earl-keen",
-   "name": "Robert Earl Keen",
-   "key": "robert-earl-keen",
-   "performers": [
-    "robert-earl-keen"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:howie-day",
-   "name": "Howie Day",
-   "key": "howie-day",
-   "performers": [
-    "howie-day"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:smash-mouth",
-   "name": "Smash Mouth",
-   "key": "smash-mouth",
-   "performers": [
-    "smash-mouth"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:tea-leaf-green",
-   "name": "Tea Leaf Green",
-   "key": "tea-leaf-green",
-   "performers": [
-    "tea-leaf-green"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:cracker",
-   "name": "Cracker",
-   "key": "cracker",
-   "performers": [
-    "cracker"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:moonalice",
-   "name": "Moonalice",
-   "key": "moonalice",
-   "performers": [
-    "moonalice"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:eric-church",
-   "name": "Eric Church",
-   "key": "eric-church",
-   "performers": [
-    "eric-church"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:the-fray",
-   "name": "The Fray",
-   "key": "the-fray",
-   "performers": [
-    "the-fray"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:ll-cool-j-with-dj-z-trip",
-   "name": "LL Cool J with DJ Z Trip",
-   "key": "ll-cool-j-with-dj-z-trip",
-   "performers": [
-    "ll-cool-j-with-dj-z-trip"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:black-angels",
-   "name": "Black Angels",
-   "key": "black-angels",
-   "performers": [
-    "black-angels"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:keep-shelly-in-athens",
-   "name": "Keep Shelly in Athens",
-   "key": "keep-shelly-in-athens",
-   "performers": [
-    "keep-shelly-in-athens"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:barenaked-ladies",
-   "name": "Barenaked Ladies",
-   "key": "barenaked-ladies",
-   "performers": [
-    "barenaked-ladies"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:deerhunter",
-   "name": "Deerhunter",
-   "key": "deerhunter",
-   "performers": [
-    "deerhunter"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:thee-oh-sees",
-   "name": "Thee Oh Sees",
-   "key": "thee-oh-sees",
-   "performers": [
-    "thee-oh-sees"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:camper-van-beethoven",
-   "name": "Camper Van Beethoven",
-   "key": "camper-van-beethoven",
-   "performers": [
-    "camper-van-beethoven"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:jon-batiste-and-stay-human",
-   "name": "Jon Batiste and Stay Human",
-   "key": "jon-batiste-and-stay-human",
-   "performers": [
-    "jon-batiste-and-stay-human"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:noah-gundersen",
-   "name": "Noah Gundersen",
-   "key": "noah-gundersen",
-   "performers": [
-    "noah-gundersen"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:james-otto",
-   "name": "James Otto",
-   "key": "james-otto",
-   "performers": [
-    "james-otto"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "karl-denson-s-tiny-universe"
    ]
   },
   {
@@ -564,154 +124,78 @@
    "key": "delta-rae",
    "performers": [
     "delta-rae"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bottlerock-2014:ed-kowalczyk",
-   "name": "Ed Kowalczyk",
-   "key": "ed-kowalczyk",
+   "id": "bottlerock-2014:robert-delong",
+   "name": "Robert DeLong",
+   "key": "robert-delong",
    "performers": [
-    "ed-kowalczyk"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "robert-delong"
    ]
   },
   {
-   "id": "bottlerock-2014:the-stone-foxes",
-   "name": "The Stone Foxes",
-   "key": "the-stone-foxes",
+   "id": "bottlerock-2014:mayer-hawthorne",
+   "name": "Mayer Hawthorne",
+   "key": "mayer-hawthorne",
    "performers": [
-    "the-stone-foxes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mayer-hawthorne"
    ]
   },
   {
-   "id": "bottlerock-2014:victory",
-   "name": "Victory",
-   "key": "victory",
+   "id": "bottlerock-2014:sublime-with-rome",
+   "name": "Sublime with Rome",
+   "key": "sublime-with-rome",
    "performers": [
-    "victory"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sublime-with-rome"
    ]
   },
   {
-   "id": "bottlerock-2014:the-incubators",
-   "name": "The Incubators",
-   "key": "the-incubators",
+   "id": "bottlerock-2014:sielle",
+   "name": "Sielle",
+   "key": "sielle",
    "performers": [
-    "the-incubators"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "sielle"
    ]
   },
   {
-   "id": "bottlerock-2014:major-powers-and-the-lo-fi-symphony",
-   "name": "Major Powers and the Lo Fi Symphony",
-   "key": "major-powers-and-the-lo-fi-symphony",
+   "id": "bottlerock-2014:moonalice",
+   "name": "Moonalice",
+   "key": "moonalice",
    "performers": [
-    "major-powers-and-the-lo-fi-symphony"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "moonalice"
    ]
   },
   {
-   "id": "bottlerock-2014:crazy-famous",
-   "name": "Crazy Famous",
-   "key": "crazy-famous",
+   "id": "bottlerock-2014:miner",
+   "name": "Miner",
+   "key": "miner",
    "performers": [
-    "crazy-famous"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "miner"
    ]
   },
   {
-   "id": "bottlerock-2014:irontom",
-   "name": "Irontom",
-   "key": "irontom",
+   "id": "bottlerock-2014:hurray-for-the-riff-raff",
+   "name": "Hurray For The Riff Raff",
+   "key": "hurray-for-the-riff-raff",
    "performers": [
-    "irontom"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "hurray-for-the-riff-raff"
    ]
   },
   {
-   "id": "bottlerock-2014:breakaway-patriot",
-   "name": "Breakaway Patriot",
-   "key": "breakaway-patriot",
+   "id": "bottlerock-2014:gin-blossoms",
+   "name": "Gin Blossoms",
+   "key": "gin-blossoms",
    "performers": [
-    "breakaway-patriot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gin-blossoms"
    ]
   },
   {
-   "id": "bottlerock-2014:cosmos-percussion-orchestra",
-   "name": "Cosmos Percussion Orchestra",
-   "key": "cosmos-percussion-orchestra",
+   "id": "bottlerock-2014:railroad-earth",
+   "name": "Railroad Earth",
+   "key": "railroad-earth",
    "performers": [
-    "cosmos-percussion-orchestra"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:thom-chacon",
-   "name": "Thom Chacon",
-   "key": "thom-chacon",
-   "performers": [
-    "thom-chacon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "bottlerock-2014:anchor-and-the-bell",
-   "name": "Anchor and the Bell",
-   "key": "anchor-and-the-bell",
-   "performers": [
-    "anchor-and-the-bell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "railroad-earth"
    ]
   },
   {
@@ -720,141 +204,134 @@
    "key": "trevor-lyon",
    "performers": [
     "trevor-lyon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "bottlerock-2014:kristen-van-dyke-and-the-bunnies",
-   "name": "Kristen Van Dyke & The Bunnies",
-   "key": "kristen-van-dyke-and-the-bunnies",
+   "id": "bottlerock-2014:thom-chacon",
+   "name": "Thom Chacon",
+   "key": "thom-chacon",
    "performers": [
-    "kristen-van-dyke-and-the-bunnies"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "thom-chacon"
    ]
   },
   {
-   "id": "bottlerock-2014:roem-baur",
-   "name": "Roem Baur",
-   "key": "roem-baur",
+   "id": "bottlerock-2014:anchor-and-the-bell",
+   "name": "Anchor & The Bell",
+   "key": "anchor-and-the-bell",
    "performers": [
-    "roem-baur"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "anchor-and-the-bell"
    ]
   },
   {
-   "id": "bottlerock-2014:trebuchet",
-   "name": "Trebuchet",
-   "key": "trebuchet",
+   "id": "bottlerock-2014:kristen-van-dyke",
+   "name": "Kristen Van Dyke",
+   "key": "kristen-van-dyke",
    "performers": [
-    "trebuchet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "kristen-van-dyke"
    ]
   },
   {
-   "id": "bottlerock-2014:kingsborough",
-   "name": "Kingsborough",
-   "key": "kingsborough",
+   "id": "bottlerock-2014:full-chizel-trio",
+   "name": "Full Chizel Trio",
+   "key": "full-chizel-trio",
    "performers": [
-    "kingsborough"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "full-chizel-trio"
    ]
   },
   {
-   "id": "bottlerock-2014:graveyard-boots",
-   "name": "Graveyard Boots",
-   "key": "graveyard-boots",
+   "id": "bottlerock-2014:breakaway-patriot",
+   "name": "Breakaway Patriot",
+   "key": "breakaway-patriot",
    "performers": [
-    "graveyard-boots"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "breakaway-patriot"
    ]
   },
   {
-   "id": "bottlerock-2014:the-deadlies",
-   "name": "The Deadlies",
-   "key": "the-deadlies",
+   "id": "bottlerock-2014:crazy-famous",
+   "name": "Crazy Famous",
+   "key": "crazy-famous",
    "performers": [
-    "the-deadlies"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "crazy-famous"
    ]
   },
   {
-   "id": "bottlerock-2014:soft-white-sixties",
-   "name": "Soft White Sixties",
-   "key": "soft-white-sixties",
+   "id": "bottlerock-2014:incubators",
+   "name": "Incubators",
+   "key": "incubators",
    "performers": [
-    "soft-white-sixties"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "incubators"
    ]
   },
   {
-   "id": "bottlerock-2014:thicker-than-thieves",
-   "name": "Thicker Than Thieves",
-   "key": "thicker-than-thieves",
+   "id": "bottlerock-2014:major-powers-and-the-lo-fi-symphony",
+   "name": "Major Powers and the Lo Fi Symphony",
+   "key": "major-powers-and-the-lo-fi-symphony",
    "performers": [
-    "thicker-than-thieves"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "major-powers-and-the-lo-fi-symphony"
    ]
   },
   {
-   "id": "bottlerock-2014:nancyjoy-evans-and-the-wholehearted",
-   "name": "Nancyjoy Evans & The Wholehearted",
-   "key": "nancyjoy-evans-and-the-wholehearted",
+   "id": "bottlerock-2014:cosmos-percussion-orchestra",
+   "name": "Cosmos Percussion Orchestra",
+   "key": "cosmos-percussion-orchestra",
    "performers": [
-    "nancyjoy-evans-and-the-wholehearted"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cosmos-percussion-orchestra"
    ]
   },
   {
-   "id": "bottlerock-2014:fred-torphy",
-   "name": "Fred Torphy",
-   "key": "fred-torphy",
+   "id": "bottlerock-2014:irontom",
+   "name": "Irontom",
+   "key": "irontom",
    "performers": [
-    "fred-torphy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "irontom"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:hair-club-for-men",
+   "name": "Hair Club For Men",
+   "key": "hair-club-for-men",
+   "performers": [
+    "hair-club-for-men"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:cracker",
+   "name": "Cracker",
+   "key": "cracker",
+   "performers": [
+    "cracker"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:matt-and-kim",
+   "name": "Matt & Kim",
+   "key": "matt-and-kim",
+   "performers": [
+    "matt-and-kim"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:third-eye-blind",
+   "name": "Third Eye Blind",
+   "key": "third-eye-blind",
+   "performers": [
+    "third-eye-blind"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:weezer",
+   "name": "Weezer",
+   "key": "weezer",
+   "performers": [
+    "weezer"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:outkast",
+   "name": "OutKast",
+   "key": "outkast",
+   "performers": [
+    "outkast"
    ]
   },
   {
@@ -863,11 +340,158 @@
    "key": "autumn-sky",
    "performers": [
     "autumn-sky"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "bottlerock-2014:dog-day-king",
+   "name": "Dog Day King",
+   "key": "dog-day-king",
+   "performers": [
+    "dog-day-king"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:tea-leaf-green",
+   "name": "Tea Leaf Green",
+   "key": "tea-leaf-green",
+   "performers": [
+    "tea-leaf-green"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:robert-earl-keen",
+   "name": "Robert Earl Keen",
+   "key": "robert-earl-keen",
+   "performers": [
+    "robert-earl-keen"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:blues-traveler",
+   "name": "Blues Traveler",
+   "key": "blues-traveler",
+   "performers": [
+    "blues-traveler"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:heart",
+   "name": "Heart",
+   "key": "heart",
+   "performers": [
+    "heart"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:victory",
+   "name": "Victory",
+   "key": "victory",
+   "performers": [
+    "victory"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:howie-day",
+   "name": "Howie Day",
+   "key": "howie-day",
+   "performers": [
+    "howie-day"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:no-age",
+   "name": "No Age",
+   "key": "no-age",
+   "performers": [
+    "no-age"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:smash-mouth",
+   "name": "Smash Mouth",
+   "key": "smash-mouth",
+   "performers": [
+    "smash-mouth"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:de-la-soul",
+   "name": "De La Soul",
+   "key": "de-la-soul",
+   "performers": [
+    "de-la-soul"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:jon-batiste-and-stay-human",
+   "name": "Jon Batiste and Stay Human",
+   "key": "jon-batiste-and-stay-human",
+   "performers": [
+    "jon-batiste-and-stay-human"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:off-the-cuff",
+   "name": "Off The Cuff",
+   "key": "off-the-cuff",
+   "performers": [
+    "off-the-cuff"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:nancyjoy-evans-and-the-wholehearted",
+   "name": "Nancyjoy Evans and the Wholehearted",
+   "key": "nancyjoy-evans-and-the-wholehearted",
+   "performers": [
+    "nancyjoy-evans-and-the-wholehearted"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:fred-torphy",
+   "name": "Fred Torphy",
+   "key": "fred-torphy",
+   "performers": [
+    "fred-torphy"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:sweet-burgundy-trio",
+   "name": "Sweet Burgundy Trio",
+   "key": "sweet-burgundy-trio",
+   "performers": [
+    "sweet-burgundy-trio"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:noema",
+   "name": "Noema",
+   "key": "noema",
+   "performers": [
+    "noema"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:trebuchet",
+   "name": "Trebuchet",
+   "key": "trebuchet",
+   "performers": [
+    "trebuchet"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:graveyard-boots",
+   "name": "Graveyard Boots",
+   "key": "graveyard-boots",
+   "performers": [
+    "graveyard-boots"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-soft-white-sixties",
+   "name": "The Soft White Sixties",
+   "key": "the-soft-white-sixties",
+   "performers": [
+    "the-soft-white-sixties"
    ]
   },
   {
@@ -876,76 +500,190 @@
    "key": "jealous-zelig",
    "performers": [
     "jealous-zelig"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "bottlerock-2014:ramblerz",
-   "name": "Ramblerz",
-   "key": "ramblerz",
+   "id": "bottlerock-2014:the-deadlies",
+   "name": "The Deadlies",
+   "key": "the-deadlies",
    "performers": [
-    "ramblerz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "the-deadlies"
    ]
   },
   {
-   "id": "bottlerock-2014:grass-child",
-   "name": "Grass Child",
-   "key": "grass-child",
+   "id": "bottlerock-2014:kingsborough",
+   "name": "Kingsborough",
+   "key": "kingsborough",
    "performers": [
-    "grass-child"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "kingsborough"
    ]
   },
   {
-   "id": "bottlerock-2014:michael-thomason-band",
-   "name": "Michael Thomason Band",
-   "key": "michael-thomason-band",
+   "id": "bottlerock-2014:thicker-than-thieves",
+   "name": "Thicker Than Thieves",
+   "key": "thicker-than-thieves",
    "performers": [
-    "michael-thomason-band"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "thicker-than-thieves"
    ]
   },
   {
-   "id": "bottlerock-2014:the-bell-boys",
-   "name": "The Bell Boys",
-   "key": "the-bell-boys",
+   "id": "bottlerock-2014:letters-from-the-fire",
+   "name": "Letters From The Fire",
+   "key": "letters-from-the-fire",
    "performers": [
-    "the-bell-boys"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "letters-from-the-fire"
    ]
   },
   {
-   "id": "bottlerock-2014:the-sorry-lot",
-   "name": "The Sorry Lot",
-   "key": "the-sorry-lot",
+   "id": "bottlerock-2014:pion-to-zion",
+   "name": "Pion To Zion",
+   "key": "pion-to-zion",
    "performers": [
-    "the-sorry-lot"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "pion-to-zion"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-stone-foxes",
+   "name": "The Stone Foxes",
+   "key": "the-stone-foxes",
+   "performers": [
+    "the-stone-foxes"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:thee-oh-sees",
+   "name": "Thee Oh Sees",
+   "key": "thee-oh-sees",
+   "performers": [
+    "thee-oh-sees"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:spin-doctors",
+   "name": "Spin Doctors",
+   "key": "spin-doctors",
+   "performers": [
+    "spin-doctors"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:barenaked-ladies",
+   "name": "Barenaked Ladies",
+   "key": "barenaked-ladies",
+   "performers": [
+    "barenaked-ladies"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:ll-cool-j-with-dj-z-trip",
+   "name": "LL Cool J with DJ Z-Trip",
+   "key": "ll-cool-j-with-dj-z-trip",
+   "performers": [
+    "ll-cool-j-with-dj-z-trip"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:eric-church",
+   "name": "Eric Church",
+   "key": "eric-church",
+   "performers": [
+    "eric-church"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:noah-gundersen",
+   "name": "Noah Gundersen",
+   "key": "noah-gundersen",
+   "performers": [
+    "noah-gundersen"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:napa-valley-youth-symphony",
+   "name": "Napa Valley Youth Symphony",
+   "key": "napa-valley-youth-symphony",
+   "performers": [
+    "napa-valley-youth-symphony"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:keep-shelly-in-athens",
+   "name": "Keep Shelly in Athens",
+   "key": "keep-shelly-in-athens",
+   "performers": [
+    "keep-shelly-in-athens"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:camper-van-beethoven",
+   "name": "Camper Van Beethoven",
+   "key": "camper-van-beethoven",
+   "performers": [
+    "camper-van-beethoven"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-black-angels",
+   "name": "The Black Angels",
+   "key": "the-black-angels",
+   "performers": [
+    "the-black-angels"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-fray",
+   "name": "The Fray",
+   "key": "the-fray",
+   "performers": [
+    "the-fray"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:ray-bertolino-and-the-forget-me-nots",
+   "name": "Ray Bertolino and The Forget Me Nots",
+   "key": "ray-bertolino-and-the-forget-me-nots",
+   "performers": [
+    "ray-bertolino-and-the-forget-me-nots"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-silverado-pickups",
+   "name": "The Silverado Pickups",
+   "key": "the-silverado-pickups",
+   "performers": [
+    "the-silverado-pickups"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:james-otto",
+   "name": "James Otto",
+   "key": "james-otto",
+   "performers": [
+    "james-otto"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:mexican-institute-of-sound",
+   "name": "Mexican Institute of Sound",
+   "key": "mexican-institute-of-sound",
+   "performers": [
+    "mexican-institute-of-sound"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:ed-kowalczyk",
+   "name": "Ed Kowalczyk",
+   "key": "ed-kowalczyk",
+   "performers": [
+    "ed-kowalczyk"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:deerhunter",
+   "name": "Deerhunter",
+   "key": "deerhunter",
+   "performers": [
+    "deerhunter"
    ]
   },
   {
@@ -954,11 +692,30 @@
    "key": "mike-annuzzi",
    "performers": [
     "mike-annuzzi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "bottlerock-2014:shelby-lanterman",
+   "name": "Shelby Lanterman",
+   "key": "shelby-lanterman",
+   "performers": [
+    "shelby-lanterman"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-amber-snider-trio",
+   "name": "The Amber Snider Trio",
+   "key": "the-amber-snider-trio",
+   "performers": [
+    "the-amber-snider-trio"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:sara-rodenburg",
+   "name": "Sara Rodenburg",
+   "key": "sara-rodenburg",
+   "performers": [
+    "sara-rodenburg"
    ]
   },
   {
@@ -967,51 +724,860 @@
    "key": "pat-jordan-duo",
    "performers": [
     "pat-jordan-duo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "bottlerock-2014:amber-snider",
-   "name": "Amber Snider",
-   "key": "amber-snider",
+   "id": "bottlerock-2014:crsb",
+   "name": "CRSB",
+   "key": "crsb",
    "performers": [
-    "amber-snider"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "crsb"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:ramblerz",
+   "name": "Ramblerz",
+   "key": "ramblerz",
+   "performers": [
+    "ramblerz"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-sorry-lot",
+   "name": "The Sorry Lot",
+   "key": "the-sorry-lot",
+   "performers": [
+    "the-sorry-lot"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:michael-thomason-band",
+   "name": "Michael Thomason Band",
+   "key": "michael-thomason-band",
+   "performers": [
+    "michael-thomason-band"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:the-bell-boys",
+   "name": "The Bell Boys",
+   "key": "the-bell-boys",
+   "performers": [
+    "the-bell-boys"
+   ]
+  },
+  {
+   "id": "bottlerock-2014:roem-baur",
+   "name": "Roem Baur",
+   "key": "roem-baur",
+   "performers": [
+    "roem-baur"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bottlerock-2014:d1:toshiba-stage:1200:grass-child",
+   "artistId": "bottlerock-2014:grass-child",
+   "day": 1,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:toshiba-stage:1315:ben-sollee",
+   "artistId": "bottlerock-2014:ben-sollee",
+   "day": 1,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "bottlerock-2014:d1:toshiba-stage:1430:moon-taxi",
+   "artistId": "bottlerock-2014:moon-taxi",
+   "day": 1,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "bottlerock-2014:d1:toshiba-stage:1545:matisyahu",
+   "artistId": "bottlerock-2014:matisyahu",
+   "day": 1,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:toshiba-stage:1715:tv-on-the-radio",
+   "artistId": "bottlerock-2014:tv-on-the-radio",
+   "day": 1,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "17:15",
+   "end": "18:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:toshiba-stage:1930:the-cure",
+   "artistId": "bottlerock-2014:the-cure",
+   "day": 1,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "19:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:sprint-stage:1300:empires",
+   "artistId": "bottlerock-2014:empires",
+   "day": 1,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "13:00",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:sprint-stage:1430:karl-denson-s-tiny-universe",
+   "artistId": "bottlerock-2014:karl-denson-s-tiny-universe",
+   "day": 1,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "14:30",
+   "end": "15:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:sprint-stage:1600:delta-rae",
+   "artistId": "bottlerock-2014:delta-rae",
+   "day": 1,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:sprint-stage:1730:robert-delong",
+   "artistId": "bottlerock-2014:robert-delong",
+   "day": 1,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:sprint-stage:1900:mayer-hawthorne",
+   "artistId": "bottlerock-2014:mayer-hawthorne",
+   "day": 1,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:sprint-stage:2030:sublime-with-rome",
+   "artistId": "bottlerock-2014:sublime-with-rome",
+   "day": 1,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:miner-family-winery-stage:1215:sielle",
+   "artistId": "bottlerock-2014:sielle",
+   "day": 1,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:miner-family-winery-stage:1330:moonalice",
+   "artistId": "bottlerock-2014:moonalice",
+   "day": 1,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "13:30",
+   "end": "14:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:miner-family-winery-stage:1515:miner",
+   "artistId": "bottlerock-2014:miner",
+   "day": 1,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "bottlerock-2014:d1:miner-family-winery-stage:1645:hurray-for-the-riff-raff",
+   "artistId": "bottlerock-2014:hurray-for-the-riff-raff",
+   "day": 1,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:miner-family-winery-stage:1830:gin-blossoms",
+   "artistId": "bottlerock-2014:gin-blossoms",
+   "day": 1,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:miner-family-winery-stage:2015:railroad-earth",
+   "artistId": "bottlerock-2014:railroad-earth",
+   "day": 1,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:vip-lounge:1245:trevor-lyon",
+   "artistId": "bottlerock-2014:trevor-lyon",
+   "day": 1,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:vip-lounge:1415:thom-chacon",
+   "artistId": "bottlerock-2014:thom-chacon",
+   "day": 1,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "14:15",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:vip-lounge:1515:sielle",
+   "artistId": "bottlerock-2014:sielle",
+   "day": 1,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:vip-lounge:1600:anchor-and-the-bell",
+   "artistId": "bottlerock-2014:anchor-and-the-bell",
+   "day": 1,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:vip-lounge:1745:kristen-van-dyke",
+   "artistId": "bottlerock-2014:kristen-van-dyke",
+   "day": 1,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "17:45",
+   "end": "18:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:vip-lounge:2015:full-chizel-trio",
+   "artistId": "bottlerock-2014:full-chizel-trio",
+   "day": 1,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "20:15",
+   "end": "21:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:city-winery:1215:breakaway-patriot",
+   "artistId": "bottlerock-2014:breakaway-patriot",
+   "day": 1,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "bottlerock-2014:d1:city-winery:1330:crazy-famous",
+   "artistId": "bottlerock-2014:crazy-famous",
+   "day": 1,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "bottlerock-2014:d1:city-winery:1445:incubators",
+   "artistId": "bottlerock-2014:incubators",
+   "day": 1,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:city-winery:1600:major-powers-and-the-lo-fi-symphony",
+   "artistId": "bottlerock-2014:major-powers-and-the-lo-fi-symphony",
+   "day": 1,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "bottlerock-2014:d1:city-winery:1730:cosmos-percussion-orchestra",
+   "artistId": "bottlerock-2014:cosmos-percussion-orchestra",
+   "day": 1,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "bottlerock-2014:d1:city-winery:1845:irontom",
+   "artistId": "bottlerock-2014:irontom",
+   "day": 1,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:main-gate:1100:hair-club-for-men",
+   "artistId": "bottlerock-2014:hair-club-for-men",
+   "day": 1,
+   "stageId": "bottlerock-2014:main-gate",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:toshiba-stage:1200:moonalice",
+   "artistId": "bottlerock-2014:moonalice",
+   "day": 2,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:toshiba-stage:1315:cracker",
+   "artistId": "bottlerock-2014:cracker",
+   "day": 2,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "13:15",
+   "end": "14:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:toshiba-stage:1445:matt-and-kim",
+   "artistId": "bottlerock-2014:matt-and-kim",
+   "day": 2,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:toshiba-stage:1615:third-eye-blind",
+   "artistId": "bottlerock-2014:third-eye-blind",
+   "day": 2,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "16:15",
+   "end": "17:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:toshiba-stage:1800:weezer",
+   "artistId": "bottlerock-2014:weezer",
+   "day": 2,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:toshiba-stage:2000:outkast",
+   "artistId": "bottlerock-2014:outkast",
+   "day": 2,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "20:00",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:sprint-stage:1215:autumn-sky",
+   "artistId": "bottlerock-2014:autumn-sky",
+   "day": 2,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:sprint-stage:1330:dog-day-king",
+   "artistId": "bottlerock-2014:dog-day-king",
+   "day": 2,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "13:30",
+   "end": "14:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:sprint-stage:1445:tea-leaf-green",
+   "artistId": "bottlerock-2014:tea-leaf-green",
+   "day": 2,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:sprint-stage:1630:robert-earl-keen",
+   "artistId": "bottlerock-2014:robert-earl-keen",
+   "day": 2,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:sprint-stage:1830:blues-traveler",
+   "artistId": "bottlerock-2014:blues-traveler",
+   "day": 2,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:sprint-stage:2045:heart",
+   "artistId": "bottlerock-2014:heart",
+   "day": 2,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:miner-family-winery-stage:1200:victory",
+   "artistId": "bottlerock-2014:victory",
+   "day": 2,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:miner-family-winery-stage:1315:howie-day",
+   "artistId": "bottlerock-2014:howie-day",
+   "day": 2,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:miner-family-winery-stage:1500:no-age",
+   "artistId": "bottlerock-2014:no-age",
+   "day": 2,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "15:00",
+   "end": "15:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:miner-family-winery-stage:1630:smash-mouth",
+   "artistId": "bottlerock-2014:smash-mouth",
+   "day": 2,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:miner-family-winery-stage:1815:de-la-soul",
+   "artistId": "bottlerock-2014:de-la-soul",
+   "day": 2,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "18:15",
+   "end": "19:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:miner-family-winery-stage:1945:jon-batiste-and-stay-human",
+   "artistId": "bottlerock-2014:jon-batiste-and-stay-human",
+   "day": 2,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "19:45",
+   "end": "20:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:vip-lounge:1245:off-the-cuff",
+   "artistId": "bottlerock-2014:off-the-cuff",
+   "day": 2,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:vip-lounge:1400:nancyjoy-evans-and-the-wholehearted",
+   "artistId": "bottlerock-2014:nancyjoy-evans-and-the-wholehearted",
+   "day": 2,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:vip-lounge:1530:autumn-sky",
+   "artistId": "bottlerock-2014:autumn-sky",
+   "day": 2,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "15:30",
+   "end": "16:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:vip-lounge:1715:fred-torphy",
+   "artistId": "bottlerock-2014:fred-torphy",
+   "day": 2,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:vip-lounge:1830:sweet-burgundy-trio",
+   "artistId": "bottlerock-2014:sweet-burgundy-trio",
+   "day": 2,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "18:30",
+   "end": "19:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:vip-lounge:2000:noema",
+   "artistId": "bottlerock-2014:noema",
+   "day": 2,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "20:00",
+   "end": "20:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1200:trebuchet",
+   "artistId": "bottlerock-2014:trebuchet",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1315:graveyard-boots",
+   "artistId": "bottlerock-2014:graveyard-boots",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1430:the-soft-white-sixties",
+   "artistId": "bottlerock-2014:the-soft-white-sixties",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1545:jealous-zelig",
+   "artistId": "bottlerock-2014:jealous-zelig",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1700:the-deadlies",
+   "artistId": "bottlerock-2014:the-deadlies",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1815:kingsborough",
+   "artistId": "bottlerock-2014:kingsborough",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "18:15",
+   "end": "19:00"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:1930:thicker-than-thieves",
+   "artistId": "bottlerock-2014:thicker-than-thieves",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "19:30",
+   "end": "20:15"
+  },
+  {
+   "id": "bottlerock-2014:d2:city-winery:2045:letters-from-the-fire",
+   "artistId": "bottlerock-2014:letters-from-the-fire",
+   "day": 2,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "20:45",
+   "end": "21:30"
+  },
+  {
+   "id": "bottlerock-2014:d2:main-gate:1100:pion-to-zion",
+   "artistId": "bottlerock-2014:pion-to-zion",
+   "day": 2,
+   "stageId": "bottlerock-2014:main-gate",
+   "start": "11:00",
+   "end": "12:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:toshiba-stage:1200:the-stone-foxes",
+   "artistId": "bottlerock-2014:the-stone-foxes",
+   "day": 3,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "12:00",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:toshiba-stage:1315:thee-oh-sees",
+   "artistId": "bottlerock-2014:thee-oh-sees",
+   "day": 3,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:toshiba-stage:1445:spin-doctors",
+   "artistId": "bottlerock-2014:spin-doctors",
+   "day": 3,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "14:45",
+   "end": "15:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:toshiba-stage:1630:barenaked-ladies",
+   "artistId": "bottlerock-2014:barenaked-ladies",
+   "day": 3,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "16:30",
+   "end": "17:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:toshiba-stage:1830:ll-cool-j-with-dj-z-trip",
+   "artistId": "bottlerock-2014:ll-cool-j-with-dj-z-trip",
+   "day": 3,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:toshiba-stage:2030:eric-church",
+   "artistId": "bottlerock-2014:eric-church",
+   "day": 3,
+   "stageId": "bottlerock-2014:toshiba-stage",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:sprint-stage:1215:noah-gundersen",
+   "artistId": "bottlerock-2014:noah-gundersen",
+   "day": 3,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "12:15",
+   "end": "13:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:sprint-stage:1315:napa-valley-youth-symphony",
+   "artistId": "bottlerock-2014:napa-valley-youth-symphony",
+   "day": 3,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "13:15",
+   "end": "13:35"
+  },
+  {
+   "id": "bottlerock-2014:d3:sprint-stage:1420:keep-shelly-in-athens",
+   "artistId": "bottlerock-2014:keep-shelly-in-athens",
+   "day": 3,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "14:20",
+   "end": "15:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:sprint-stage:1700:camper-van-beethoven",
+   "artistId": "bottlerock-2014:camper-van-beethoven",
+   "day": 3,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:sprint-stage:1845:the-black-angels",
+   "artistId": "bottlerock-2014:the-black-angels",
+   "day": 3,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:sprint-stage:2015:the-fray",
+   "artistId": "bottlerock-2014:the-fray",
+   "day": 3,
+   "stageId": "bottlerock-2014:sprint-stage",
+   "start": "20:15",
+   "end": "21:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:miner-family-winery-stage:1245:ray-bertolino-and-the-forget-me-nots",
+   "artistId": "bottlerock-2014:ray-bertolino-and-the-forget-me-nots",
+   "day": 3,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "12:45",
+   "end": "13:30"
+  },
+  {
+   "id": "bottlerock-2014:d3:miner-family-winery-stage:1400:the-silverado-pickups",
+   "artistId": "bottlerock-2014:the-silverado-pickups",
+   "day": 3,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "14:00",
+   "end": "14:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:miner-family-winery-stage:1515:james-otto",
+   "artistId": "bottlerock-2014:james-otto",
+   "day": 3,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:miner-family-winery-stage:1645:mexican-institute-of-sound",
+   "artistId": "bottlerock-2014:mexican-institute-of-sound",
+   "day": 3,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:miner-family-winery-stage:1830:ed-kowalczyk",
+   "artistId": "bottlerock-2014:ed-kowalczyk",
+   "day": 3,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "bottlerock-2014:d3:miner-family-winery-stage:2015:deerhunter",
+   "artistId": "bottlerock-2014:deerhunter",
+   "day": 3,
+   "stageId": "bottlerock-2014:miner-family-winery-stage",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "bottlerock-2014:d3:vip-lounge:1215:letters-from-the-fire",
+   "artistId": "bottlerock-2014:letters-from-the-fire",
+   "day": 3,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "12:15",
+   "end": "12:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:vip-lounge:1315:mike-annuzzi",
+   "artistId": "bottlerock-2014:mike-annuzzi",
+   "day": 3,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "13:15",
+   "end": "13:45"
+  },
+  {
+   "id": "bottlerock-2014:d3:vip-lounge:1445:shelby-lanterman",
+   "artistId": "bottlerock-2014:shelby-lanterman",
+   "day": 3,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "14:45",
+   "end": "15:30"
+  },
+  {
+   "id": "bottlerock-2014:d3:vip-lounge:1615:the-amber-snider-trio",
+   "artistId": "bottlerock-2014:the-amber-snider-trio",
+   "day": 3,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "16:15",
+   "end": "17:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:vip-lounge:1730:sara-rodenburg",
+   "artistId": "bottlerock-2014:sara-rodenburg",
+   "day": 3,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "17:30",
+   "end": "18:15"
+  },
+  {
+   "id": "bottlerock-2014:d3:vip-lounge:1930:pat-jordan-duo",
+   "artistId": "bottlerock-2014:pat-jordan-duo",
+   "day": 3,
+   "stageId": "bottlerock-2014:vip-lounge",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "bottlerock-2014:d3:city-winery:1200:crsb",
+   "artistId": "bottlerock-2014:crsb",
+   "day": 3,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "12:00",
+   "end": "12:15"
+  },
+  {
+   "id": "bottlerock-2014:d3:city-winery:1315:ramblerz",
+   "artistId": "bottlerock-2014:ramblerz",
+   "day": 3,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:city-winery:1430:the-sorry-lot",
+   "artistId": "bottlerock-2014:the-sorry-lot",
+   "day": 3,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "bottlerock-2014:d3:city-winery:1545:michael-thomason-band",
+   "artistId": "bottlerock-2014:michael-thomason-band",
+   "day": 3,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "15:45",
+   "end": "16:30"
+  },
+  {
+   "id": "bottlerock-2014:d3:city-winery:1715:grass-child",
+   "artistId": "bottlerock-2014:grass-child",
+   "day": 3,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "17:15",
+   "end": "18:00"
+  },
+  {
+   "id": "bottlerock-2014:d3:city-winery:1845:the-bell-boys",
+   "artistId": "bottlerock-2014:the-bell-boys",
+   "day": 3,
+   "stageId": "bottlerock-2014:city-winery",
+   "start": "18:45",
+   "end": "19:30"
+  },
+  {
+   "id": "bottlerock-2014:d1:no-set-time-found:billed:roem-baur",
+   "artistId": "bottlerock-2014:roem-baur",
+   "day": 1,
+   "stageId": "bottlerock-2014:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "sfstation.com",
-   "url": "https://www.sfstation.com/2014/03/24/daily-lineup-announced-for-napas-bottlerock-festvial/",
-   "title": "Daily Lineup Announced for Napa’s BottleRock Festvial",
-   "publisher": "SF Station",
-   "published": "2014-03-24",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "site": "musicjunkiepress.com",
+   "url": "https://musicjunkiepress.com/bands/bottle-rock-napa-2014-performance-schedule-announced",
+   "title": "Bottle Rock Napa 2014 performance schedule announced",
+   "publisher": "Music Junkie Press",
+   "published": "2014-05-19",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "9e8cb053033934e351fffb5d221952ff53fedd41fb12a0a2cab4c7aebd761e70",
-   "bytes": 1779
+   "sha256": "94a81b5f609715548792efc1c695bb22bba56d18c4f1f15c4e473091ced75fb4",
+   "bytes": 3536
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.sfstation.com/2014/03/24/daily-lineup-announced-for-napas-bottlerock-festvial/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "9e8cb053033934e351fffb5d221952ff53fedd41fb12a0a2cab4c7aebd761e70"
+    "page": "schedule",
+    "url": "https://musicjunkiepress.com/bands/bottle-rock-napa-2014-performance-schedule-announced",
+    "fetchedAt": "2026-12-26",
+    "sha256": "94a81b5f609715548792efc1c695bb22bba56d18c4f1f15c4e473091ced75fb4"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "sfstation.com",
+    "url": "https://www.sfstation.com/2014/03/24/daily-lineup-announced-for-napas-bottlerock-festvial/",
+    "title": "Daily Lineup Announced for Napa’s BottleRock Festvial",
+    "publisher": "SF Station",
+    "published": "2014-03-24",
+    "fetchedAt": "2026-12-02",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9e8cb053033934e351fffb5d221952ff53fedd41fb12a0a2cab4c7aebd761e70",
+    "bytes": 1779
+   },
+   "acts": 1
+  }
  }
 }

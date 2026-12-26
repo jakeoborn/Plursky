@@ -5,7 +5,7 @@
  "year": 2013,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -18,58 +18,35 @@
    "label": "Tuesday"
   }
  ],
- "stages": [],
- "artists": [
+ "stages": [
   {
-   "id": "decadence-colorado-2013:tiesto",
-   "name": "Tiesto",
-   "key": "tiesto",
-   "performers": [
-    "tiesto"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
+   "id": "decadence-colorado-2013:bass-arena",
+   "name": "Bass Arena"
   },
+  {
+   "id": "decadence-colorado-2013:global-dance-arena",
+   "name": "Global Dance Arena"
+  },
+  {
+   "id": "decadence-colorado-2013:submission-arena",
+   "name": "Submission Arena"
+  },
+  {
+   "id": "decadence-colorado-2013:illumination-arena",
+   "name": "Illumination Arena"
+  },
+  {
+   "id": "decadence-colorado-2013:deep-house-lounge",
+   "name": "Deep House Lounge"
+  }
+ ],
+ "artists": [
   {
    "id": "decadence-colorado-2013:bassnectar",
    "name": "Bassnectar",
    "key": "bassnectar",
    "performers": [
     "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2013:dada-life",
-   "name": "Dada Life",
-   "key": "dada-life",
-   "performers": [
-    "dada-life"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2013:nervo",
-   "name": "NERVO",
-   "key": "nervo",
-   "performers": [
-    "nervo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -78,11 +55,6 @@
    "key": "beats-antique",
    "performers": [
     "beats-antique"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -91,11 +63,6 @@
    "key": "break-science",
    "performers": [
     "break-science"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -104,11 +71,6 @@
    "key": "keys-n-krates",
    "performers": [
     "keys-n-krates"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -117,50 +79,6 @@
    "key": "late-night-radio",
    "performers": [
     "late-night-radio"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2013:triad-dragons",
-   "name": "Triad Dragons",
-   "key": "triad-dragons",
-   "performers": [
-    "triad-dragons"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2013:the-tsa",
-   "name": "The TSA",
-   "key": "the-tsa",
-   "performers": [
-    "the-tsa"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "decadence-colorado-2013:tjr",
-   "name": "TJR",
-   "key": "tjr",
-   "performers": [
-    "tjr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
@@ -169,11 +87,94 @@
    "key": "bass-physics",
    "performers": [
     "bass-physics"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:the-tsa",
+   "name": "The TSA",
+   "key": "the-tsa",
+   "performers": [
+    "the-tsa"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:triad-dragons",
+   "name": "Triad Dragons",
+   "key": "triad-dragons",
+   "performers": [
+    "triad-dragons"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:tiesto",
+   "name": "Tiesto",
+   "key": "tiesto",
+   "performers": [
+    "tiesto"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:dada-life",
+   "name": "Dada Life",
+   "key": "dada-life",
+   "performers": [
+    "dada-life"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:nervo",
+   "name": "Nervo",
+   "key": "nervo",
+   "performers": [
+    "nervo"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:tjr",
+   "name": "TJR",
+   "key": "tjr",
+   "performers": [
+    "tjr"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:coult45",
+   "name": "Coult45",
+   "key": "coult45",
+   "performers": [
+    "coult45"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:subliminal",
+   "name": "Subliminal",
+   "key": "subliminal",
+   "performers": [
+    "subliminal"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:lotus-drops",
+   "name": "Lotus Drops",
+   "key": "lotus-drops",
+   "performers": [
+    "lotus-drops"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:curlyone",
+   "name": "Curlyone",
+   "key": "curlyone",
+   "performers": [
+    "curlyone"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:caustik",
+   "name": "Caustik",
+   "key": "caustik",
+   "performers": [
+    "caustik"
    ]
   },
   {
@@ -182,24 +183,14 @@
    "key": "pretty-lights",
    "performers": [
     "pretty-lights"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2013:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
+   "id": "decadence-colorado-2013:datsik",
+   "name": "Datsik",
+   "key": "datsik",
    "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "datsik"
    ]
   },
   {
@@ -208,24 +199,22 @@
    "key": "12th-planet",
    "performers": [
     "12th-planet"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "decadence-colorado-2013:dragon-and-jontron",
-   "name": "Dragon & Jontron",
-   "key": "dragon-and-jontron",
+   "id": "decadence-colorado-2013:supervision",
+   "name": "Supervision",
+   "key": "supervision",
    "performers": [
-    "dragon-and-jontron"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "supervision"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:paul-basic",
+   "name": "Paul Basic",
+   "key": "paul-basic",
+   "performers": [
+    "paul-basic"
    ]
   },
   {
@@ -234,11 +223,14 @@
    "key": "odesza",
    "performers": [
     "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:jqa",
+   "name": "JQA",
+   "key": "jqa",
+   "performers": [
+    "jqa"
    ]
   },
   {
@@ -247,37 +239,328 @@
    "key": "ecotek",
    "performers": [
     "ecotek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:bt",
+   "name": "BT",
+   "key": "bt",
+   "performers": [
+    "bt"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:pierce-fulton",
+   "name": "Pierce Fulton",
+   "key": "pierce-fulton",
+   "performers": [
+    "pierce-fulton"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
+   "performers": [
+    "above-and-beyond"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:dragon-and-jontron",
+   "name": "Dragon & Jontron",
+   "key": "dragon-and-jontron",
+   "performers": [
+    "dragon-and-jontron"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:alan-endorfun",
+   "name": "Alan Endorfun",
+   "key": "alan-endorfun",
+   "performers": [
+    "alan-endorfun"
+   ]
+  },
+  {
+   "id": "decadence-colorado-2013:jaceo-and-vedic",
+   "name": "Jaceo & Vedic",
+   "key": "jaceo-and-vedic",
+   "performers": [
+    "jaceo-and-vedic"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "decadence-colorado-2013:d1:bass-arena:0015:bassnectar",
+   "artistId": "decadence-colorado-2013:bassnectar",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:bass-arena",
+   "start": "00:15",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:bass-arena:2255:beats-antique",
+   "artistId": "decadence-colorado-2013:beats-antique",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:bass-arena",
+   "start": "22:55",
+   "end": "23:45"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:bass-arena:2145:break-science",
+   "artistId": "decadence-colorado-2013:break-science",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:bass-arena",
+   "start": "21:45",
+   "end": "22:35"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:bass-arena:2040:keys-n-krates",
+   "artistId": "decadence-colorado-2013:keys-n-krates",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:bass-arena",
+   "start": "20:40",
+   "end": "21:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:bass-arena:1940:late-night-radio",
+   "artistId": "decadence-colorado-2013:late-night-radio",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:bass-arena",
+   "start": "19:40",
+   "end": "20:35"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:bass-arena:1900:bass-physics",
+   "artistId": "decadence-colorado-2013:bass-physics",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:bass-arena",
+   "start": "19:00",
+   "end": "19:40"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:global-dance-arena:0030:the-tsa",
+   "artistId": "decadence-colorado-2013:the-tsa",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:global-dance-arena:2330:triad-dragons",
+   "artistId": "decadence-colorado-2013:triad-dragons",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "23:30",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:global-dance-arena:2200:tiesto",
+   "artistId": "decadence-colorado-2013:tiesto",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:global-dance-arena:2100:dada-life",
+   "artistId": "decadence-colorado-2013:dada-life",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:global-dance-arena:2000:nervo",
+   "artistId": "decadence-colorado-2013:nervo",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:global-dance-arena:1900:tjr",
+   "artistId": "decadence-colorado-2013:tjr",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:submission-arena:2245:coult45",
+   "artistId": "decadence-colorado-2013:coult45",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:submission-arena",
+   "start": "22:45",
+   "end": "23:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:submission-arena:2135:subliminal",
+   "artistId": "decadence-colorado-2013:subliminal",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:submission-arena",
+   "start": "21:35",
+   "end": "22:45"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:submission-arena:2045:lotus-drops",
+   "artistId": "decadence-colorado-2013:lotus-drops",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:submission-arena",
+   "start": "20:45",
+   "end": "21:35"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:submission-arena:1955:curlyone",
+   "artistId": "decadence-colorado-2013:curlyone",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:submission-arena",
+   "start": "19:55",
+   "end": "20:45"
+  },
+  {
+   "id": "decadence-colorado-2013:d1:submission-arena:1900:caustik",
+   "artistId": "decadence-colorado-2013:caustik",
+   "day": 1,
+   "stageId": "decadence-colorado-2013:submission-arena",
+   "start": "19:00",
+   "end": "19:55"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:illumination-arena:2330:pretty-lights",
+   "artistId": "decadence-colorado-2013:pretty-lights",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:illumination-arena",
+   "start": "23:30",
+   "end": "02:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:illumination-arena:2200:datsik",
+   "artistId": "decadence-colorado-2013:datsik",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:illumination-arena",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:illumination-arena:2100:12th-planet",
+   "artistId": "decadence-colorado-2013:12th-planet",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:illumination-arena",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:illumination-arena:2020:supervision",
+   "artistId": "decadence-colorado-2013:supervision",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:illumination-arena",
+   "start": "20:20",
+   "end": "21:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:illumination-arena:1945:paul-basic",
+   "artistId": "decadence-colorado-2013:paul-basic",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:illumination-arena",
+   "start": "19:45",
+   "end": "20:20"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:illumination-arena:1900:odesza",
+   "artistId": "decadence-colorado-2013:odesza",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:illumination-arena",
+   "start": "19:00",
+   "end": "19:45"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:global-dance-arena:0145:jqa",
+   "artistId": "decadence-colorado-2013:jqa",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "01:45",
+   "end": "02:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:global-dance-arena:0030:ecotek",
+   "artistId": "decadence-colorado-2013:ecotek",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "00:30",
+   "end": "01:45"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:global-dance-arena:2315:bt",
+   "artistId": "decadence-colorado-2013:bt",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:global-dance-arena:2200:pierce-fulton",
+   "artistId": "decadence-colorado-2013:pierce-fulton",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:global-dance-arena:2030:above-and-beyond",
+   "artistId": "decadence-colorado-2013:above-and-beyond",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:global-dance-arena:1900:dragon-and-jontron",
+   "artistId": "decadence-colorado-2013:dragon-and-jontron",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:global-dance-arena",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:deep-house-lounge:0030:alan-endorfun",
+   "artistId": "decadence-colorado-2013:alan-endorfun",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:deep-house-lounge",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "decadence-colorado-2013:d2:deep-house-lounge:1900:jaceo-and-vedic",
+   "artistId": "decadence-colorado-2013:jaceo-and-vedic",
+   "day": 2,
+   "stageId": "decadence-colorado-2013:deep-house-lounge",
+   "start": "19:00",
+   "end": "00:30"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "electronicmidwest.com",
-   "url": "https://electronicmidwest.com/news/decadence-reveals-additional-artists-two-day-nye-event/",
-   "title": "Decadence reveals additional artists for two-day Denver NYE event",
-   "publisher": "Electronic Midwest",
-   "published": "2013-10-31",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "4ba55019e7420a90f6a14bfaf3818c693d7208feee2c8a5aaa7edfa59cd09fb1",
-   "bytes": 929
+   "site": "triaddragons.com",
+   "url": "https://www.triaddragons.com/event.php?event=247",
+   "title": "Decadence 2013",
+   "publisher": "Global Dance",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "94334ac4605baff8433f05f89deb6977dbf94acbdb88b83e8a8db337e8f7f395",
+   "bytes": 921
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://electronicmidwest.com/news/decadence-reveals-additional-artists-two-day-nye-event/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "4ba55019e7420a90f6a14bfaf3818c693d7208feee2c8a5aaa7edfa59cd09fb1"
+    "page": "schedule",
+    "url": "https://www.triaddragons.com/event.php?event=247",
+    "fetchedAt": "2026-12-26",
+    "sha256": "94334ac4605baff8433f05f89deb6977dbf94acbdb88b83e8a8db337e8f7f395"
    }
   ]
  }

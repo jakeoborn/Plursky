@@ -556,7 +556,7 @@ function SpiderWeb({ currentArtist, currentStage, similar, onSelectArtist }) {
         {nodes.map((n, i) => {
           const r = n.edcArtist ? 21 : 14;
           const labelY = n.y + r + 13;
-          const dayLabel = n.edcArtist ? ["FRI","SAT","SUN"][n.edcArtist.day - 1] : null;
+          const dayLabel = n.edcArtist ? DAYS.find(d => d.n === n.edcArtist.day)?.label : null;
           return (
             <g key={`n${i}`}
               onClick={() => n.edcArtist && onSelectArtist(n.edcArtist.id)}
@@ -614,7 +614,7 @@ function ShareArtistButton({ artist, backed }) {
     if (navigator.share) {
       navigator.share({ title: artist.name + " @ " + (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name), url }).catch(() => {});
     } else {
-      navigator.clipboard.writeText(url).then(() => {
+      navigator.clipboard?.writeText(url).then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       }).catch(() => {});
@@ -1045,9 +1045,60 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
   );
 }
 
+// The day the festival announced for an act, as its DAYS entry, or null. A
+// lineup published without a day split sits in one bucket labelled "TBA", and
+// an act nobody has placed has no day; neither is an announced day. The
+// `provisional` flag is not the test: it also marks lineups whose days are
+// official and whose stages and times are still to come.
+function announcedDay(a, days = DAYS) {
+  if (a?.day == null) return null;
+  const d = days.find(x => x.n === a.day) || { n: a.day, label: `DAY ${a.day}` };
+  return /^tba$/i.test(String(d.label).trim()) ? null : d;
+}
+
+function _ArtistSectionChips({ sections, artistId }) {
+  const [activeChip, setActiveChip] = React.useState(sections[0].id);
+  React.useEffect(() => {
+    if (!window.IntersectionObserver) return;
+    const obs = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { setActiveChip(e.target.id); break; }
+      }
+    }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
+    sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
+    return () => obs.disconnect();
+  }, [artistId]);
+  return (
+    <div style={{
+      display: "flex", gap: 8, overflowX: "auto", overflowY: "hidden",
+      marginBottom: 8, marginLeft: -20, marginRight: -20,
+      paddingLeft: 20, paddingRight: 20,
+      scrollbarWidth: "none",
+    }}>
+      {sections.map(c => {
+        const on = activeChip === c.id;
+        return (
+          <button
+            key={c.id}
+            className="duo-chip" aria-pressed={on}
+            onClick={() => {
+              document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+          ><span>{c.label}</span></button>
+        );
+      })}
+    </div>
+  );
+}
+
+// The lookup sits in its own component: the screen's hooks may not come after
+// an early return, or an artist dropping out of the lineup while the page is
+// open changes the hook count and React crashes.
 function ArtistScreen({ state, setState }) {
   const a = ARTISTS.find(ar => ar.id === state.artist);
-  if (!a) return null;
+  return a ? <_ArtistScreenBody a={a} state={state} setState={setState} /> : null;
+}
+function _ArtistScreenBody({ a, state, setState }) {
   // stage is null when a lineup is published before stage assignments
   // (Escape Halloween 2026, III Points 2026). See UNPLACED_STAGE in data.jsx.
   const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
@@ -1373,10 +1424,9 @@ function ArtistScreen({ state, setState }) {
           {/* The time joins only when there is one: fmt12("") is an em dash, and
               "DAY TBA · —" reads as a time that exists. One text node, so the
               gate can assert the exact string. */}
-          {/* A provisional act (lineup out, schedule not) carries day: 1 as a
-              placeholder, so it reads DAY TBA, not DAY 1. */}
+          {/* The day the festival announced, or DAY TBA (announcedDay). */}
           <span data-artist-day-pill data-artist-hero-label="day">
-            {[a.day != null && !a.provisional ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · ")}
+            {[announcedDay(a) ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · ")}
           </span>
         </Pill>
         <ShareArtistButton artist={a} backed={backed} />
@@ -1429,7 +1479,7 @@ function ArtistScreen({ state, setState }) {
   );
 
   return (
-    <Screen bg="var(--paper)" scope="artist">
+    <ScreenFrame bg="var(--paper)" scope="artist">
       <ScrollBody ref={scrollBodyRef} onScroll={(e) => {
         const y = e.currentTarget.scrollTop;
         setHeroParallax(Math.min(60, y * 0.3));
@@ -1566,7 +1616,10 @@ function ArtistScreen({ state, setState }) {
             rather than look up a day that does not exist and crash. */}
         {(() => {
           const live = typeof isSetLive === "function" && isSetLive(a);
-          const dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || { label: `DAY ${a.day}` }).label;
+          const day = announcedDay(a);
+          const dayLabel = day && day.label;
+          // With no stage to name, the day is the card's headline ("Sunday").
+          const dayName = day && (FESTIVAL_CONFIG.dayDates?.[a.day]?.name || day.label);
           let minsLeft = null, pct = 0;
           if (live && a.start && a.end && typeof festivalNightDate === "function") {
             try {
@@ -1582,7 +1635,7 @@ function ArtistScreen({ state, setState }) {
           // time read "Day TBA", "Stage TBA" and "DAY + SET TIME NOT PUBLISHED"
           // on one card, and offered "On map" with no stage to show.
           const placed = !!stage.id;
-          const noDay = a.day == null || !!a.provisional;   // a provisional day is a lineup bucket, not a published day
+          const noDay = !day;
           const missing = noDay || !a.start
             ? (noDay ? (placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED")
               : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : (placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED"))
@@ -1591,12 +1644,12 @@ function ArtistScreen({ state, setState }) {
             <div data-artist-set-card className={`duo-card${live ? " duo-lift" : ""}`} style={{ padding: "14px 16px", marginBottom: 16 }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", columnGap: 12, rowGap: 4, flexWrap: "wrap" }}>
                 {live ? <span style={{ whiteSpace: "nowrap" }}><DuoLive>{`Live now${dayLabel ? ` · ${dayLabel}` : ""}`}</DuoLive></span>
-                  : dayLabel ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
+                  : dayLabel && placed ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
                 {minsLeft != null && <span className="duo-data-s duo-ink3" style={{ whiteSpace: "nowrap" }}>{minsLeft} MIN LEFT</span>}
               </div>
               {placed
                 ? <div className="duo-headline" style={{ marginTop: live || dayLabel ? 8 : 0 }}>{stage.name}</div>
-                : !dayLabel && !live && <div className="duo-headline">Not on the schedule yet</div>}
+                : !live && <div className="duo-headline">{dayName || "Not on the schedule yet"}</div>}
               {a.day != null && a.start && <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
               {missing && <div data-artist-set-missing className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{missing}</div>}
               {live && <div className="duo-track" style={{ marginTop: 12 }}><b style={{ width: `${pct}%` }} /></div>}
@@ -1700,38 +1753,7 @@ function ArtistScreen({ state, setState }) {
             { id: "artist-section-upcoming",   label: "Upcoming" },
           ].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName))
            .filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
-          const [activeChip, setActiveChip] = React.useState(sections[0].id);
-          React.useEffect(() => {
-            if (!window.IntersectionObserver) return;
-            const obs = new IntersectionObserver((entries) => {
-              for (const e of entries) {
-                if (e.isIntersecting) { setActiveChip(e.target.id); break; }
-              }
-            }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
-            sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
-            return () => obs.disconnect();
-          }, [a.id]);
-          return (
-            <div style={{
-              display: "flex", gap: 8, overflowX: "auto", overflowY: "hidden",
-              marginBottom: 8, marginLeft: -20, marginRight: -20,
-              paddingLeft: 20, paddingRight: 20,
-              scrollbarWidth: "none",
-            }}>
-              {sections.map(c => {
-                const on = activeChip === c.id;
-                return (
-                  <button
-                    key={c.id}
-                    className="duo-chip" aria-pressed={on}
-                    onClick={() => {
-                      document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
-                    }}
-                  ><span>{c.label}</span></button>
-                );
-              })}
-            </div>
-          );
+          return <_ArtistSectionChips sections={sections} artistId={a.id} />;
         })()}
 
         {/* Bio — moved above the stage card so it sits in the initial
@@ -1811,7 +1833,7 @@ function ArtistScreen({ state, setState }) {
                   <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <span style={{ fontSize: 14 }}>♫</span>
                     <span className="mono" style={{ fontSize: 9, letterSpacing: 1.6, fontWeight: 700, color: "var(--signal-ink)" }}>
-                      WHAT THEY PLAYED AT {(FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.brand || "EDC").toUpperCase()}
+                      WHAT THEY PLAYED AT {(FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name).toUpperCase()}
                     </span>
                   </div>
                   <span className="mono" style={{ fontSize: 8, letterSpacing: 1, color: "var(--text-3)" }}>
@@ -2618,7 +2640,7 @@ function ArtistScreen({ state, setState }) {
           </svg>
         </button>
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }
 

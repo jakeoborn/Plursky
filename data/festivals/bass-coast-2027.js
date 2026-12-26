@@ -2,7 +2,8 @@
 // BASS COAST 2027 — Merritt, BC
 // Fri Jul 9 – Mon Jul 12, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
+// LINEUP ONLY, OPEN (available + scheduleTBA, Jake 2026-12-23: "Show all four").
+// Was a gated preview in data.jsx; added gated in #798.
 // The billings are official; days, stages, set times, hours, a 2027 map,
 // sun times and a site GPS point are NOT published here and none are
 // invented below. Switching it on in the app is a flip: its own PR, on
@@ -73,7 +74,7 @@
   const CONFIG = {
     id: "bass-coast-2027",
     lineupSource: { url: "https://basscoast.ca/", observedAt: "2026-12-22", official: true },
-    officialEvent: { website: "https://basscoast.ca/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://basscoast.ca/", tickets: "https://basscoast.ca/pages/buy-tickets-2027", observedAt: "2026-11-11" },
     name: "Bass Coast 2027",
     shortName: "Bass Coast",
     brand: "Bass Coast",
@@ -94,6 +95,10 @@
            midnightUtc: Date.UTC(2027, 6, 9, -OFF, 0, 0) },
     },
     venue: {name: "Merritt",address: "Merritt, BC, Canada"},
+    // The venue's point, NOT a stage or map position: the row in
+    // data/historical/scan-calendar/venues.tsv (Bass Coast Festival Grounds, Merritt BC; basscoast.ca gates-directions-map page).
+    // The app reads gps for on-site checks and the map's centre.
+    gps: { lat: 50.0870721, lng: -120.8014773, onSiteRadiusMi: 1 },
     weatherEndpoint: null,
     mainStageId: null,
     mapMode: "real",
@@ -104,7 +109,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["bass-coast-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#14b8a6", emoji: "🏔️", region: "North America" },
+    // Open as lineup-only: available + scheduleTBA, no set times (flip on Jake's word, 2026-12-23).
+    registry: { available: true, scheduleTBA: true, accent: "#14b8a6", emoji: "🏔️", region: "North America" },
   };
 })();

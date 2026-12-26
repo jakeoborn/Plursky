@@ -117,7 +117,10 @@ function sourceSentence(row, ed) {
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
   if (un) {
     const b = pv.billedWithoutTime, ls = b?.lineupSource || {};
-    const more = b ? ` ${b.acts === 1 ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${b.acts === 1 ? 'is' : 'are'} not on that timetable, so ${b.acts === 1 ? 'it is' : 'they are'} listed under “No set time found”.` : '';
+    // An act whose lineup names its stage stays on that stage with no time
+    // (onStage); any other is under "No set time found".
+    const on = b?.onStage || 0, one = b?.acts === 1;
+    const more = b ? ` ${one ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${on && on === b.acts ? `${one ? 'has' : 'have'} no time on that timetable, so ${one ? 'it is listed on its stage' : 'they are listed on their stages'} with no time.` : `${one ? 'is' : 'are'} not on that timetable, so ${on ? `${on} ${on === 1 ? 'is' : 'are'} listed on ${on === 1 ? 'its stage' : 'their stages'} with no time and the rest are` : one ? 'it is' : 'they are'} listed under “No set time found”.`}` : '';
     const bill = (ed.sets || []).some(s => s.billStart) ? ' “Bill from” is the start of a bill several acts shared; the source gives no time for each act.' : '';
     return `The day, stage and time of each set are from ${esc(un.name)}.${bill}${ed.partial ? ` ${esc(ed.partial.text)}` : ''}${(ed.notes || []).filter(n => n.report).map(n => ` ${esc(n.text)}`).join('')}${more}`;
   }
@@ -343,7 +346,8 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
       { '@type': 'ListItem', position: 2, name: 'Past festivals', item: `${ORIGIN}/past/` },
       { '@type': 'ListItem', position: 3, name: `${fest} ${year}`, item: url },
     ] },
-    { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url,
+    // Google asks every Event for a description: the page's own summary line.
+    { '@context': 'https://schema.org', '@type': 'MusicEvent', name: `${fest} ${year}`, url, description: desc,
       startDate: first, endDate: last, eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
       ...(eventStatus && { eventStatus: `https://schema.org/${eventStatus}` }),
       ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),

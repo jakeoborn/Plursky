@@ -94,7 +94,7 @@
     "year": 2014,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-06-12",
@@ -108,7 +108,20 @@
         "2014-06-14",
         "Saturday"
       ]
-    ]
+    ],
+    "billingSpellings": {
+      "Balagoc": "Balago",
+      "3QUIN0X": "3QUINOX"
+    },
+    "billingSpellingsWhy": "The page misspells Balago (as \"Balagoc\") and 3QUINOX (with a zero); each is written as the lineup bills it.",
+    "billedWithoutTime": {
+      "why": "The timetable leaves out the installation Machine Variation, which the lineup billed; it is kept from the lineup with no set time.",
+      "sameAs": {
+        "Simian Mobile Disco «Whorl»": "Simian Mobile Disco present Whorl",
+        "Unsound presents Robert Piotrowicz": "Robert Piotrowicz Unsound",
+        "Kid Koala’s Vinyl Vaudeville 2.0": "Kid Koala presents Vinyl Vaudeville 2.0"
+      }
+    }
   },
   "sonar-2013": {
     "festivalId": "sonar",
@@ -116,7 +129,7 @@
     "year": 2013,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-06-13",
@@ -182,7 +195,7 @@
     "year": 2010,
     "timezone": "Europe/Madrid",
     "rolloverHour": 10,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-06-17",

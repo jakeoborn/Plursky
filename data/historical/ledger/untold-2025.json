@@ -1,18 +1,29 @@
 {
   "id": "untold-2025",
-  "method": "official_lineup_html",
-  "official": "https://untold.com/artists",
-  "format": "untold-artists",
-  "window": {
-    "until": "2025-08-17",
-    "why": "captures more than 7 days after the last day show the next edition"
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "euronews.ro",
+    "url": "https://www.euronews.ro/articole/untold-2025-program-pe-zile-scene",
+    "title": "UNTOLD 2025, programul complet pe zile. Când urcă pe scenă Post Malone, Armin van Buuren, Martin Garrix, Tiesto",
+    "publisher": "Euronews România",
+    "published": "2025-08-05",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "5ee68daaebac5c7bc788d2f3b52c9608af63d1162644416f1a6702e7f8052ae9",
+    "bytes": 15680
   },
-  "chosen": "20250725172515",
-  "archivedUrl": "https://web.archive.org/web/20250725172515/https://untold.com/artists",
-  "sha256": "4273e4f51738cd3b34943d3f1985f3fddd81bdcab105a187460ad67ad9351f5c",
-  "title": "Artists - Untold Festival",
-  "relayedVia": "firecrawl",
-  "census": {
+  "printed": {
+    "days": {
+      "1": "Ziua 1 (7 august)",
+      "2": "Ziua 2 (8 august)",
+      "3": "Ziua 3 (9 august)",
+      "4": "Ziua 4 (10 august)"
+    }
+  },
+  "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
     "family": "untold",
     "year": 2025,
@@ -21,148 +32,88 @@
     "evidence": "https://www.romania-insider.com/untold-attendance-cluj-august-2025",
     "published": "2025-08-11"
   },
+  "note": "The article prints start times only. Three set labels are not repeated in the names: Martin Garrix’s “Untold Special”, Șatra B.E.N.Z.’s anniversary set, and the act Audiofly printed after Anthony Middleton. Two names the page cuts short are kept to the part it prints in full.",
+  "spellings": {
+    "B.MIKE": "B MIKE"
+  },
+  "billingSpellings": {
+    "MARKO GLASS x BVCOBVIA": "MARKO GLASS X BVCOVIA",
+    "DACIANT": "DACIAN T."
+  },
+  "billingSpellingsWhy": "The timetable prints \"BVCOBVIA\" and \"DACIANT\" for the acts the festival's own lineup bills as BVCOVIA and DACIAN T.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "FORM",
+      "start": "02:00",
+      "end": null,
+      "billing": "SURPRISE GUEST",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    {
+      "day": 1,
+      "stage": "Soul Circle",
+      "start": "19:30",
+      "end": null,
+      "billing": "SOUND JOURNEY WITH ANGELA",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    {
+      "day": 2,
+      "stage": "Main Stage",
+      "start": "23:15",
+      "end": null,
+      "billing": "SURPRISE ACT",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    {
+      "day": 3,
+      "stage": "FORM",
+      "start": "23:15",
+      "end": null,
+      "billing": "SURPRISE GUEST",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    {
+      "day": 3,
+      "stage": "Soul Circle",
+      "start": "23:00",
+      "end": null,
+      "billing": "SOUL SESSION BY MULTIPLE ARTISTS",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    {
+      "day": 4,
+      "stage": "Main Stage",
+      "start": "18:25",
+      "end": null,
+      "billing": "TRADITIONAL ROMANIAN MOMENT",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    {
+      "day": 4,
+      "stage": "Soul Circle",
+      "start": "23:00",
+      "end": null,
+      "billing": "IMPROVISED JAM WITH ANGELA, KARMASAN,EMMÁRIRI & GABRIËL AUGUST",
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    }
+  ],
+  "verified": {
+    "billings": 234,
+    "inSourceText": true,
+    "sets": 250
+  },
   "stageOrder": [
-    "Main",
-    "FORM",
+    "Main Stage",
     "Galaxy",
     "Daydreaming",
     "Alchemy",
     "Time",
     "Tram",
-    "Retro"
+    "Retro",
+    "FORM",
+    "Soul Circle"
   ],
-  "printedTwice": [],
-  "trimmed": [
-    {
-      "printed": "COLLÉ ",
-      "billedAs": "COLLÉ"
-    },
-    {
-      "printed": " CALEESI & KREIS",
-      "billedAs": "CALEESI & KREIS"
-    }
-  ],
-  "sameActs": [
-    {
-      "printed": "B MIKE",
-      "billedAs": "B.MIKE"
-    }
-  ],
-  "considered": [
-    {
-      "captureTimestamp": "20250210092213",
-      "notFiled": "relay: capture 20250210092213 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250216042109",
-      "notFiled": "relay: capture 20250216042109 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250315104230",
-      "notFiled": "relay: capture 20250315104230 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250319104321",
-      "notFiled": "relay: capture 20250319104321 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250327074714",
-      "notFiled": "relay: capture 20250327074714 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250524064520",
-      "notFiled": "relay: capture 20250524064520 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250614213246",
-      "notFiled": "relay: capture 20250614213246 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250617063728",
-      "notFiled": "relay: capture 20250617063728 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250717222532",
-      "notFiled": "relay: capture 20250717222532 of https://untold.com/artists was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20250725172515",
-      "archivedUrl": "https://web.archive.org/web/20250725172515/https://untold.com/artists",
-      "sha256": "4273e4f51738cd3b34943d3f1985f3fddd81bdcab105a187460ad67ad9351f5c",
-      "bytes": 1812155,
-      "via": "firecrawl",
-      "title": "Artists - Untold Festival",
-      "labels": [
-        "Day 1",
-        "Day 2",
-        "Day 3",
-        "Day 4"
-      ],
-      "printedDates": [
-        "2025-08-07",
-        "2025-08-08",
-        "2025-08-09",
-        "2025-08-10"
-      ],
-      "entries": 232,
-      "timedEntries": 0,
-      "valid": true,
-      "billings": 217
-    }
-  ],
-  "dropped": [
-    {
-      "day": 4,
-      "stage": "Main",
-      "billing": "DIGI FM 10 YEARS",
-      "category": "show-segment",
-      "reason": "a Main stage show moment that names no performer (a broadcaster's anniversary, a traditional interlude), not a billed performance"
-    },
-    {
-      "day": 3,
-      "stage": "Main",
-      "billing": "PRO TV 30 YEARS ANNIVERSARY",
-      "category": "show-segment",
-      "reason": "a Main stage show moment that names no performer (a broadcaster's anniversary, a traditional interlude), not a billed performance"
-    },
-    {
-      "day": 4,
-      "stage": "Main",
-      "billing": "TRADITIONAL ROMANIAN MOMENT",
-      "category": "show-segment",
-      "reason": "a Main stage show moment that names no performer (a broadcaster's anniversary, a traditional interlude), not a billed performance"
-    },
-    {
-      "day": 3,
-      "stage": "FORM",
-      "billing": "SURPRISE GUEST",
-      "category": "unnamed-slot",
-      "reason": "unnamed slot: no performer was billed"
-    },
-    {
-      "day": 1,
-      "stage": "FORM",
-      "billing": "SURPRISE GUEST",
-      "category": "unnamed-slot",
-      "reason": "unnamed slot: no performer was billed"
-    }
-  ]
+  "dropped": []
 }

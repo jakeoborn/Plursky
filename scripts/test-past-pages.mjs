@@ -70,6 +70,11 @@ function problems(row, html) {
   const acts = [...lineup.matchAll(/<li>(?:<a [^>]+>)?([^<]*)/g)].map(m => unesc(m[1])).sort();
   const expActs = ed.artists.map(a => a.name).sort();
   if (acts.length !== expActs.length || acts.some((x, i) => x !== expActs[i])) out.push(`lineup has ${acts.length} acts, edition has ${expActs.length}`);
+  // Google asks every Event for a description: the page's own summary line.
+  const meta = unesc((/<meta name="description" content="([^"]*)"/.exec(html) || [])[1] || '');
+  const evs = [...html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)].map(m => { try { return JSON.parse(m[1]); } catch { return null; } }).flat().filter(d => d?.['@type'] === 'MusicEvent');
+  if (!evs.length) out.push('no MusicEvent in JSON-LD');
+  for (const ev of evs) if (!ev.description || ev.description !== meta) out.push('MusicEvent description is missing or not the page summary');
   // Internal links land on files.
   for (const [, h] of html.matchAll(/href="(\/[^"#?]*)(?:#[^"]*)?"/g)) {
     if (h === '/' || h.startsWith('/?')) continue;
@@ -135,6 +140,7 @@ if (sample) {
     ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
     ['the word unofficial', h => h.replace('<p class="intro">', '<p class="intro">Unofficial. ')],
     ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],
+    ['an event with no description', h => h.replace(/\n\s*"description": "[^"]*",/, '')],
     ['no app link', h => h.replaceAll(`href="/?tab=past&amp;edition=${row.id}"`, 'href="/"')],
   ];
   for (const [what, mut] of MUTANTS) check(problems(row, mut(html)).length > 0, `mutation not caught: ${what}`);

@@ -8,7 +8,7 @@
 //
 // Cross-file contract (unchanged): these are top-level declarations, so
 // they're global like the rest of the SPA. Runtime calls into spotify.jsx
-// helpers (_canShare, _getPhoto, _imgFromBlob, _frameFromVideoBlob,
+// helpers (_canShare, _getPhoto, _imgFromBlob, _shareMomentSource,
 // _drawCover, _isPlusSub, _exportW/_exportH, _showShareLimitToast,
 // _incShareCount, FESTIVAL_CONFIG, ARTISTS, STAGES) resolve at call time
 // regardless of load order. Loaded BEFORE spotify.jsx in index.html.
@@ -83,7 +83,7 @@ async function _renderRecapShareCard(recap) {
   ctx.fillStyle = "rgba(247,237,224,0.65)";
   ctx.font = "700 26px 'Geist Mono', monospace";
   ctx.textAlign = "left";
-  ctx.fillText(`PLURSKY · ${(CFG.shortName || "EDC LV").toUpperCase()} · ${CFG.year || ""}`, 72, 130);
+  ctx.fillText(`PLURSKY · ${(CFG.shortName || CFG.name || "").toUpperCase()} · ${CFG.year || ""}`, 72, 130);
 
   // Title
   ctx.fillStyle = "#f7ede0";
@@ -272,8 +272,8 @@ async function _heroCardSource(artist) {
       const blob = await _getPhoto(m.photoId).catch(() => null);
       if (!blob) continue;
       if (m.kind === "video") {
-        const frame = await _frameFromVideoBlob(blob);
-        if (frame) return { src: frame, revoke: null };
+        const r = await _shareMomentSource(m);
+        if (r.source) return { src: r.source, revoke: r.revoke || null };
         continue;
       }
       try { const { img, revoke } = await _imgFromBlob(blob); return { src: img, revoke }; } catch {}
@@ -691,8 +691,10 @@ async function _recapSources(moments, cap, opts = {}) {
         const v = await new Promise(r => {
           const el = document.createElement("video");
           el.muted = true; el.playsInline = true; el.preload = "auto";
-          el.onloadeddata = () => r(el);
-          el.onerror = () => r(null);
+          // iOS can fire neither event for a clip it will not decode.
+          const late = setTimeout(() => r(null), _POSTER_TIMEOUT_MS);
+          el.onloadeddata = () => { clearTimeout(late); r(el); };
+          el.onerror = () => { clearTimeout(late); r(null); };
           el.src = URL.createObjectURL(blob);
         });
         if (!v || !v.videoWidth) { opts.onUnplayable?.(m); continue; }
@@ -704,9 +706,9 @@ async function _recapSources(moments, cap, opts = {}) {
         img = v;
       } else if (isVideo) {
         // Static surface: a frame stands in for the clip.
-        const c = (typeof _frameFromVideoBlob === "function") ? await _frameFromVideoBlob(blob) : null;
-        if (!c) continue;
-        img = c;
+        const r = await _shareMomentSource(m);
+        if (!r.source) continue;
+        img = r.source;
       } else {
         img = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = URL.createObjectURL(blob); });
         if (!img) continue;
@@ -1002,7 +1004,7 @@ async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle,
       audioEl = new Audio();
       audioEl.crossOrigin = "anonymous";
       audioEl.src = audioUrl;
-      await new Promise((r, j) => { audioEl.oncanplaythrough = r; audioEl.onerror = () => { audioEl = null; r(); }; });
+      await new Promise((r, j) => { audioEl.oncanplaythrough = r; audioEl.onerror = () => { audioEl = null; r(); }; setTimeout(r, 8000); });
       if (audioEl) {
         const actx = new (window.AudioContext || window.webkitAudioContext)();
         const src = actx.createMediaElementSource(audioEl);

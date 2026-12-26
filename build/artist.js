@@ -521,7 +521,7 @@ function SpiderWeb({
   })(), nodes.map((n, i) => {
     var r = n.edcArtist ? 21 : 14;
     var labelY = n.y + r + 13;
-    var dayLabel = n.edcArtist ? ["FRI", "SAT", "SUN"][n.edcArtist.day - 1] : null;
+    var dayLabel = n.edcArtist ? DAYS.find(d => d.n === n.edcArtist.day)?.label : null;
     return React.createElement("g", {
       key: `n${i}`,
       onClick: () => n.edcArtist && onSelectArtist(n.edcArtist.id),
@@ -585,7 +585,7 @@ function ShareArtistButton({
         url
       }).catch(() => {});
     } else {
-      navigator.clipboard.writeText(url).then(() => {
+      navigator.clipboard?.writeText(url).then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       }).catch(() => {});
@@ -1272,12 +1272,82 @@ function SpotifyArtistPlayer({
     }
   }, "SPOTIFY")));
 }
+function announcedDay(a, days = DAYS) {
+  if (a?.day == null) return null;
+  var d = days.find(x => x.n === a.day) || {
+    n: a.day,
+    label: `DAY ${a.day}`
+  };
+  return /^tba$/i.test(String(d.label).trim()) ? null : d;
+}
+function _ArtistSectionChips({
+  sections,
+  artistId
+}) {
+  var [activeChip, setActiveChip] = React.useState(sections[0].id);
+  React.useEffect(() => {
+    if (!window.IntersectionObserver) return;
+    var obs = new IntersectionObserver(entries => {
+      for (var e of entries) {
+        if (e.isIntersecting) {
+          setActiveChip(e.target.id);
+          break;
+        }
+      }
+    }, {
+      rootMargin: "-40% 0px -50% 0px",
+      threshold: 0
+    });
+    sections.forEach(s => {
+      var el = document.getElementById(s.id);
+      if (el) obs.observe(el);
+    });
+    return () => obs.disconnect();
+  }, [artistId]);
+  return React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 8,
+      overflowX: "auto",
+      overflowY: "hidden",
+      marginBottom: 8,
+      marginLeft: -20,
+      marginRight: -20,
+      paddingLeft: 20,
+      paddingRight: 20,
+      scrollbarWidth: "none"
+    }
+  }, sections.map(c => {
+    var on = activeChip === c.id;
+    return React.createElement("button", {
+      key: c.id,
+      className: "duo-chip",
+      "aria-pressed": on,
+      onClick: () => {
+        document.getElementById(c.id)?.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      }
+    }, React.createElement("span", null, c.label));
+  }));
+}
 function ArtistScreen({
   state,
   setState
 }) {
   var a = ARTISTS.find(ar => ar.id === state.artist);
-  if (!a) return null;
+  return a ? React.createElement(_ArtistScreenBody, {
+    a: a,
+    state: state,
+    setState: setState
+  }) : null;
+}
+function _ArtistScreenBody({
+  a,
+  state,
+  setState
+}) {
   var stage = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
   var b2bParts = _b2bParts(a.name);
   var isB2B = b2bParts.length > 1;
@@ -1664,7 +1734,7 @@ function ArtistScreen({
   }, React.createElement("span", {
     "data-artist-day-pill": true,
     "data-artist-hero-label": "day"
-  }, [a.day != null && !a.provisional ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · "))), React.createElement(ShareArtistButton, {
+  }, [announcedDay(a) ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · "))), React.createElement(ShareArtistButton, {
     artist: a,
     backed: backed
   })));
@@ -1722,7 +1792,7 @@ function ArtistScreen({
       letterSpacing: "-0.05em"
     }
   }, a.name));
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)",
     scope: "artist"
   }, React.createElement(ScrollBody, {
@@ -1880,9 +1950,9 @@ function ArtistScreen({
     setState: setState
   }), (() => {
     var live = typeof isSetLive === "function" && isSetLive(a);
-    var dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || {
-      label: `DAY ${a.day}`
-    }).label;
+    var day = announcedDay(a);
+    var dayLabel = day && day.label;
+    var dayName = day && (FESTIVAL_CONFIG.dayDates?.[a.day]?.name || day.label);
     var minsLeft = null,
       pct = 0;
     if (live && a.start && a.end && typeof festivalNightDate === "function") {
@@ -1899,7 +1969,7 @@ function ArtistScreen({
       ...x
     })))(n);
     var placed = !!stage.id;
-    var noDay = a.day == null || !!a.provisional;
+    var noDay = !day;
     var missing = noDay || !a.start ? noDay ? placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED" : placed ? null : "STAGE NOT PUBLISHED";
     return React.createElement("div", {
       "data-artist-set-card": true,
@@ -1921,7 +1991,7 @@ function ArtistScreen({
       style: {
         whiteSpace: "nowrap"
       }
-    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel ? React.createElement("span", {
+    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel && placed ? React.createElement("span", {
       className: "duo-label duo-ink3"
     }, dayLabel) : null, minsLeft != null && React.createElement("span", {
       className: "duo-data-s duo-ink3",
@@ -1933,9 +2003,9 @@ function ArtistScreen({
       style: {
         marginTop: live || dayLabel ? 8 : 0
       }
-    }, stage.name) : !dayLabel && !live && React.createElement("div", {
+    }, stage.name) : !live && React.createElement("div", {
       className: "duo-headline"
-    }, "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
+    }, dayName || "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
       className: "duo-clock",
       style: {
         fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)",
@@ -2139,53 +2209,10 @@ function ArtistScreen({
       id: "artist-section-upcoming",
       label: "Upcoming"
     }].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName)).filter(s => s.id !== "artist-section-upcoming" || TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0));
-    var [activeChip, setActiveChip] = React.useState(sections[0].id);
-    React.useEffect(() => {
-      if (!window.IntersectionObserver) return;
-      var obs = new IntersectionObserver(entries => {
-        for (var e of entries) {
-          if (e.isIntersecting) {
-            setActiveChip(e.target.id);
-            break;
-          }
-        }
-      }, {
-        rootMargin: "-40% 0px -50% 0px",
-        threshold: 0
-      });
-      sections.forEach(s => {
-        var el = document.getElementById(s.id);
-        if (el) obs.observe(el);
-      });
-      return () => obs.disconnect();
-    }, [a.id]);
-    return React.createElement("div", {
-      style: {
-        display: "flex",
-        gap: 8,
-        overflowX: "auto",
-        overflowY: "hidden",
-        marginBottom: 8,
-        marginLeft: -20,
-        marginRight: -20,
-        paddingLeft: 20,
-        paddingRight: 20,
-        scrollbarWidth: "none"
-      }
-    }, sections.map(c => {
-      var on = activeChip === c.id;
-      return React.createElement("button", {
-        key: c.id,
-        className: "duo-chip",
-        "aria-pressed": on,
-        onClick: () => {
-          document.getElementById(c.id)?.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-          });
-        }
-      }, React.createElement("span", null, c.label));
-    }));
+    return React.createElement(_ArtistSectionChips, {
+      sections: sections,
+      artistId: a.id
+    });
   })(), React.createElement("div", {
     id: "artist-section-bio",
     className: "serif",
@@ -2332,7 +2359,7 @@ function ArtistScreen({
         fontWeight: 700,
         color: "var(--signal-ink)"
       }
-    }, "WHAT THEY PLAYED AT ", (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.brand || "EDC").toUpperCase())), React.createElement("span", {
+    }, "WHAT THEY PLAYED AT ", (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name).toUpperCase())), React.createElement("span", {
       className: "mono",
       style: {
         fontSize: 8,

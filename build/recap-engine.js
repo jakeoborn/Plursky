@@ -56,7 +56,7 @@ async function _renderRecapShareCard(recap) {
   ctx.fillStyle = "rgba(247,237,224,0.65)";
   ctx.font = "700 26px 'Geist Mono', monospace";
   ctx.textAlign = "left";
-  ctx.fillText(`PLURSKY · ${(CFG.shortName || "EDC LV").toUpperCase()} · ${CFG.year || ""}`, 72, 130);
+  ctx.fillText(`PLURSKY · ${(CFG.shortName || CFG.name || "").toUpperCase()} · ${CFG.year || ""}`, 72, 130);
   ctx.fillStyle = "#f7ede0";
   ctx.textAlign = "left";
   ctx.font = "400 130px 'Instrument Serif', serif";
@@ -271,10 +271,10 @@ async function _heroCardSource(artist) {
       var blob = await _getPhoto(m.photoId).catch(() => null);
       if (!blob) continue;
       if (m.kind === "video") {
-        var frame = await _frameFromVideoBlob(blob);
-        if (frame) return {
-          src: frame,
-          revoke: null
+        var r = await _shareMomentSource(m);
+        if (r.source) return {
+          src: r.source,
+          revoke: r.revoke || null
         };
         continue;
       }
@@ -719,8 +719,15 @@ async function _recapSources(moments, cap, opts = {}) {
             el.muted = true;
             el.playsInline = true;
             el.preload = "auto";
-            el.onloadeddata = () => r(el);
-            el.onerror = () => r(null);
+            var late = setTimeout(() => r(null), _POSTER_TIMEOUT_MS);
+            el.onloadeddata = () => {
+              clearTimeout(late);
+              r(el);
+            };
+            el.onerror = () => {
+              clearTimeout(late);
+              r(null);
+            };
             el.src = URL.createObjectURL(blob);
           });
           if (!v || !v.videoWidth) {
@@ -735,9 +742,9 @@ async function _recapSources(moments, cap, opts = {}) {
           } catch {}
           img = v;
         } else if (isVideo) {
-          var c = typeof _frameFromVideoBlob === "function" ? await _frameFromVideoBlob(blob) : null;
-          if (!c) return 0;
-          img = c;
+          var r = await _shareMomentSource(m);
+          if (!r.source) return 0;
+          img = r.source;
         } else {
           img = await new Promise(r => {
             var i = new Image();
@@ -1084,6 +1091,7 @@ async function _renderRecapVideo({
           audioEl = null;
           r();
         };
+        setTimeout(r, 8000);
       });
       if (audioEl) {
         var actx = new (window.AudioContext || window.webkitAudioContext)();

@@ -838,7 +838,7 @@ function GeneralLandingScreen({ state, setState }) {
   // screens show, and lands on that festival's Today screen — and it refuses
   // a festival the screen would not let you into, because a handler that
   // trusts its callers is a lock every future caller can forget to check.
-  const enterFestival = React.useCallback((id, tab) => {
+  const enterFestival = React.useCallback((id, tab = undefined) => {
     const entry = (typeof FESTIVALS_REGISTRY !== "undefined" ? FESTIVALS_REGISTRY : [])
       .find(f => f && f.config && f.config.id === id);
     // Entitlement is re-read at ACTION time, not taken from the paint.
@@ -962,7 +962,7 @@ function GeneralLandingScreen({ state, setState }) {
   };
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
         <div className="lp-sheet">
         <LandingNight>
@@ -1073,7 +1073,7 @@ function GeneralLandingScreen({ state, setState }) {
         </footer>
         </div>
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 

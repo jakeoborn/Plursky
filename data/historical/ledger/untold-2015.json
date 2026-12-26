@@ -1,25 +1,26 @@
 {
   "id": "untold-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "infomusic.ro",
-    "url": "https://www.infomusic.ro/agenda/untold-festival-2015/",
-    "title": "UNTOLD FESTIVAL 2015",
-    "publisher": "InfoMusic",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "87f357be19ec409946d66011110c8119f77fea2d809882d94816bd5b75fca74e",
-    "bytes": 4114
+    "site": "gherlainfo.ro",
+    "url": "https://gherlainfo.ro/incepe-untold-la-cluj-prima-zi-cu-suie-paparude-dimitri-vegas-si-atb-vezi-atractiile-zilei/",
+    "title": "Incepe UNTOLD la Cluj. Prima zi, cu Suie Paparude, Dimitri Vegas si ATB. Vezi atractiile zilei",
+    "publisher": "Gherla Info",
+    "published": "2015-07-30",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "ca9efe92509c35ebf2120306e2d115ddc7699de2efe1d8b51105c397427d7f7c",
+    "bytes": 11073
   },
   "printed": {
     "days": {
-      "1": "DAY 1 - Joi, 30 iulie",
-      "2": "DAY 2 - Vineri, 31 iulie",
-      "3": "DAY 3 - Sâmbătă, 1 august",
-      "4": "DAY 4 - Duminică, 2 august"
+      "1": "JOI, 30 IULIE",
+      "2": "vineri, 31 iulie 2015",
+      "3": "sâmbătă 1 august 2015",
+      "4": "duminică 2 august 2015"
     }
   },
   "datesFrom": {
@@ -31,15 +32,55 @@
     "evidence": "https://www.monitorulcj.ro/actualitate/47642-untold-in-cifre-peste-240000-de-participanti-170-de-artisti-88-de-ore-de-atmosfera-din-ce-tari-au-venit-cei-mai-multi-vizitatori",
     "published": "2015-08-05"
   },
-  "note": "InfoMusic's event page (no publication date; last updated 15 January 2016) with the day-by-day running order of the three main stages only; other stages, the undated Retro Party (Boney M, Mr. President, Culture Beat) and later changes are not shown.",
+  "note": "One article a day on the same site, July 30 to August 2, 2015, read as one timetable: incepe-untold-la-cluj-prima-zi-cu-suie-paparude-dimitri-vegas-si-atb-vezi-atractiile-zilei, untold-festival-mii-de-maini-in-aer-la-dimitri-vegas-fedde-le-grand-si-atb-video-program-ziua-2, 60-000-de-festivalieri-la-untold-in-ziua-a-doua-concert-avicii-video-program-ziua-3 and armin-van-buuren-la-cluj-fotovideo-program-ultima-zi-untold-festival. Start times only.",
+  "billedWithoutTime": {
+    "why": "Michael Calfan is printed beside Lost Frequencies with no time of its own, and local papers print Radio Killer at both 23:45 and 04:15, so neither act is given a set time.",
+    "sameAs": {
+      "Lee Buridge": "Lee Burridge",
+      "Sunner James & Ryan Marciano": "Sunnery James & Ryan Marciano"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "infomusic.ro",
+        "url": "https://www.infomusic.ro/agenda/untold-festival-2015/",
+        "title": "UNTOLD FESTIVAL 2015",
+        "publisher": "InfoMusic",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "partial",
+        "sha256": "87f357be19ec409946d66011110c8119f77fea2d809882d94816bd5b75fca74e",
+        "bytes": 4114
+      },
+      "dates": "2015-07-30..2015-08-02",
+      "sheetSha256": "46b8a94e77966972faed76e9d8e455fe6b464e4d69f54c0cea487a857b28a51e"
+    },
+    "acts": [
+      {
+        "billing": "Michael Calfan",
+        "day": 1
+      },
+      {
+        "billing": "Radio Killer",
+        "day": 3
+      }
+    ]
+  },
   "verified": {
-    "billings": 64,
-    "inSourceText": true
+    "billings": 181,
+    "inSourceText": true,
+    "sets": 185
   },
   "stageOrder": [
     "Ursus Untold Arena",
     "The Labyrinth",
-    "River Side"
+    "River Side",
+    "The Forest",
+    "The Sound of Town",
+    "The Citadel",
+    "The Sunny Stage",
+    "Retro Stage",
+    "No set time found"
   ],
   "dropped": []
 }

@@ -1,23 +1,22 @@
 {
   "id": "defqon1-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "de.wikipedia.org",
-    "url": "https://de.wikipedia.org/wiki/Defqon.1",
-    "title": "Defqon.1",
-    "publisher": "Wikipedia (German)",
-    "published": "2026-08-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "mixesdb.com",
+    "url": "https://www.mixesdb.com/w/MixesDB:Line-ups/Defqon_1",
+    "title": "Line-ups/Defqon 1",
+    "publisher": "MixesDB",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "f2e85b7d379d275e6e9d84dfc06671dffee051ea1bea69d5ff890ad7236025a7",
-    "bytes": 1901
+    "sha256": "c515c95f428343ebcb195eb306d76b4b5ac02105d0e62b25a67e26831c923051",
+    "bytes": 3996
   },
   "printed": {
     "days": {
-      "1": "25. Juni 2011"
+      "1": "2011-06-25"
     }
   },
   "datesFrom": {
@@ -29,24 +28,74 @@
     "evidence": "https://betafp.fok.nl/review/450934/1/1/50/danceparty-defqon-1-festival-2011.html",
     "published": "2011-06-30"
   },
-  "note": "The German Wikipedia article's lineup for the one-day festival on 25 June 2011, per stage, printed with acts run together and split here at each act; hosts are left out, and the date is the page date Exa gave.",
+  "note": "Host lines are not acts. The Defqon.1 Extended camping programme that follows on the page has no date and is left out.",
+  "billedWithoutTime": {
+    "why": "The lineup bills High Rankin on Magenta, but the timetable prints no slot for the act.",
+    "sameAs": {
+      "Digital Age Showcase by Wildstylez (live)": "Digital Age Showcase by Wildstylez",
+      "Second Identity (live)": "Second Identity",
+      "Slim Shore (live)": "Slim Shore",
+      "Demoniak (LIVE)": "Demoniak",
+      "Day-Már": "DaY-mar",
+      "Tymon (live)": "Tymon",
+      "Alpha Twins": "Alpha²",
+      "Lucky": "Luke Spellbound",
+      "Spellbound": "Luke Spellbound",
+      "Wragg & Logg:one": "Wragg & Log:one",
+      "Niccon": "Nicon",
+      "Sjoeke": "Sjoekoe",
+      "July": "Julyukie",
+      "Ukie": "Julyukie",
+      "The Playah (live)": "Tha Playah",
+      "Endymion ‘Album Showcase’ (live)": "Endymion",
+      "Ophidian vs. D-Pasion": "Ophidian vs D-Passion",
+      "Luna & Pavo “Early Hardstyle”": "Luna & Pavo",
+      "Het Schoolplein": "Schoolplein"
+    },
+    "lineup": {
+      "source": {
+        "kind": "wikipedia",
+        "site": "de.wikipedia.org",
+        "url": "https://de.wikipedia.org/wiki/Defqon.1",
+        "title": "Defqon.1",
+        "publisher": "Wikipedia (German)",
+        "published": "2026-08-28",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "f2e85b7d379d275e6e9d84dfc06671dffee051ea1bea69d5ff890ad7236025a7",
+        "bytes": 1901
+      },
+      "dates": "2011-06-25..2011-06-25",
+      "sheetSha256": "170142f7521954bd0920b32b51fca09515c8151dc57ff7723282a54814276e20"
+    },
+    "acts": [
+      {
+        "billing": "High Rankin",
+        "day": 1
+      }
+    ]
+  },
   "verified": {
-    "billings": 115,
-    "inSourceText": true
+    "billings": 123,
+    "inSourceText": true,
+    "sets": 124
   },
   "stageOrder": [
     "Red",
-    "Blue",
-    "Purple",
-    "Ultra Violet",
-    "Orange",
-    "Magenta",
-    "Brown",
-    "Green",
     "Black",
-    "Silver",
+    "Blue",
+    "Ultra Violet",
     "Grey",
-    "White"
+    "Purple",
+    "Magenta",
+    "Orange",
+    "Brown",
+    "Silver",
+    "Green",
+    "White",
+    "Chill Out",
+    "No set time found"
   ],
   "dropped": []
 }

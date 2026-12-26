@@ -603,6 +603,8 @@ async function main() {
       allowExport: false, asset, sha256: createHash('sha256').update(bytes).digest('hex'),
       changes: `Wikimedia ${args.width}px thumbnail, converted to WebP. Display may crop and overlay.`,
       wikidata: m.qid,
+      // A whole-catalog photo is not bundled into the iOS app (scripts/build.mjs).
+      ...(args.catalog ? { online: true } : {}),
     };
     // The ledger's own check, one row at a time: a name or credit it refuses
     // costs that photo, never the whole run's work.

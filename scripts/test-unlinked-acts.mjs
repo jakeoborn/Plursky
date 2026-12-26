@@ -264,6 +264,13 @@ try {
     const wrong = flagged.filter(a => a.wide && known.get(a.key) > 1);
     check(flagged.length > 40 && wrong.length === 0, `acts with other billings are held at one festival only (${wrong.map(a => a.name).join(", ")})`);
   }
+  // The act sheet's B2B tabs look up one half at a time: an unlinked pair holds both.
+  const pair = await page.evaluate(() => {
+    const was = window.FESTIVAL_CONFIG; window.FESTIVAL_CONFIG = window._DATA_SETS["lights-all-night-2026"].config;
+    const out = ["NULLPVTH B2B KITTY TRIGGER", "NULLPVTH", "KITTY TRIGGER", "Tiësto"].map(n => window.nameLookupHeld(n));
+    window.FESTIVAL_CONFIG = was; return out.join();
+  });
+  check(pair === "true,true,true,false", `an unlinked B2B holds each half too, and nobody else (${pair})`);
   // Stages with no position are counted, never drawn in the map's corner.
   {
     const p2 = await ctx.newPage(); p2.on("pageerror", e => errors.push(e.message));

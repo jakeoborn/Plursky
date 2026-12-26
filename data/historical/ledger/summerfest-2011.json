@@ -1,6 +1,6 @@
 {
   "id": "summerfest-2011",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
@@ -9,14 +9,26 @@
     "title": "2011 Summerfest schedule",
     "publisher": "Milwaukee Journal Sentinel",
     "published": "2011-06-24",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "863d97a39a73d836f7351de116ef64c93d8af9d72d3a184a412f3da9c86fe0c5",
-    "bytes": 24891
+    "sha256": "3b71836aa5708a5e0e0666984a895296320d9ded566417d5cbbc22dc163669f8",
+    "bytes": 25081
   },
   "printed": {
-    "days": {}
+    "days": {
+      "1": "WEDNESDAY, JUNE 29",
+      "2": "THURSDAY, JUNE 30",
+      "3": "FRIDAY, JULY 1",
+      "4": "SATURDAY, JULY 2",
+      "5": "SUNDAY, JULY 3",
+      "7": "TUESDAY, JULY 5",
+      "8": "WEDNESDAY, JULY 6",
+      "9": "THURSDAY, JULY 7",
+      "10": "FRIDAY, JULY 8",
+      "11": "SATURDAY, JULY 9",
+      "12": "SUNDAY, JULY 10"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,10 +39,17 @@
     "evidence": "https://web.archive.org/web/20110730/http://www.summerfest.com/alt/lineupdate.cfm?Date=2011-06-30",
     "published": "2011-07-30"
   },
-  "note": "The music stages of the stage-by-stage schedule printed on 24 June 2011, set times not kept; later changes are not shown. Kept undated: the run has a planned off day on 4 July in the middle, which a dated edition cannot carry, so the schedule's day headings are not used. Left out: the SportsZone and the children's theater stage (sports demos, jugglers, magicians, dance troupes), opening ceremonies, a TV segment, an employee party, pre-recorded music, unnamed battle-of-the-bands and showcase slots, a youth showcase and a dance troupe. Contest, country pre-show and tribute descriptions around an act's name are dropped; amphitheater bills are split into their acts.",
+  "note": "The full schedule by day and stage, with start times only, printed the week before the festival.",
+  "closedDays": [
+    {
+      "date": "2011-07-04",
+      "why": "The festival did not open on Monday, July 4, 2011: the Milwaukee Journal Sentinel prints a schedule for each day from June 29 to July 3 and July 5 to 10."
+    }
+  ],
   "verified": {
     "billings": 533,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 544
   },
   "stageOrder": [
     "Marcus Amphitheater",
