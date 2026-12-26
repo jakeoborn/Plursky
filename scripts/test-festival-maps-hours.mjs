@@ -89,7 +89,8 @@ for (const e of REG) {
   const row = html.includes('<li>Hours: <a ');
   if (HOURS[id]) {
     check(!!line && line.startsWith(HOURS[id][1].replace(/&/g, '&amp;')), `${id}: the page does not print its hours line (${line})`);
-    check(!!line && line.includes(`href="${HOURS[id][0]}"`) && line.includes(`checked ${HOURS[id][2] || '2026-09-24'}`), `${id}: the hours line does not cite its source and date`);
+    check(!!line && line.includes(`href="${HOURS[id][0]}"`), `${id}: the hours line does not cite its source`);
+    check(!!line && !/checked|20\d\d-\d\d-\d\d/i.test(line), `${id}: the hours line shows the day it was checked`);
     check(row && html.includes(`<li>Hours: <a href="${HOURS[id][0]}"`), `${id}: Sources has no Hours row`);
   } else {
     check(!line && !row, `${id}: a page with no ruled hours prints an hours line or row`);

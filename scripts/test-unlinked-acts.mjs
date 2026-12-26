@@ -231,6 +231,7 @@ try {
   await go(fresh[2]); await play.click(); await page.waitForTimeout(1000);
   check(await sounding() === 1, "control: the preview plays on a linked act");
   await go(held[1]); await page.waitForTimeout(700);
+  await page.waitForFunction(() => !window.__sounds.some(s => s.on) && !document.querySelector('[aria-label="Pause preview"]'), null, { timeout: 8000 }).catch(() => {});
   check(await sounding() === 0 && await page.getByRole("button", { name: "Pause preview" }).count() === 0, "moving to an unlinked act stops the preview and its Pause button");
   await go(fresh[3]); await play.click(); await go(held[1]); await page.waitForTimeout(100); await go(fresh[3]); await page.waitForTimeout(1100);
   check(await sounding() === 0, "an abandoned request does not start playing on the next visit");
