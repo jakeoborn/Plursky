@@ -77,6 +77,7 @@ const LOCAL = [
   `./data/festivals/awakenings-2027.js?v=${APP_VER}`,
   `./data/festivals/sonar-2027.js?v=${APP_VER}`,
   `./data/festivals/creamfields-2027.js?v=${APP_VER}`,
+  `./data/festivals/lollapalooza-india-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).
@@ -85,6 +86,8 @@ const LOCAL = [
   `./data/festival-art.js?v=${APP_VER}`,
   // Festival photo galleries: Commons credits ledger (the photos load on demand).
   `./data/festival-gallery.js?v=${APP_VER}`,
+  // Each festival's own safety page (Me tab, Safety & care).
+  `./data/festival-safety.js?v=${APP_VER}`,
   // General Home's dotted world (scripts/gen-world-dots.mjs).
   `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
