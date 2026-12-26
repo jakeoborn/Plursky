@@ -4,7 +4,8 @@
 // ═══════════════════════════════════════════════════════════════════════
 // LINEUP ONLY. The billing names and their days are official; stages, set
 // times, a 2027 map and sun times are NOT published and none are invented
-// below. Was a gated preview in data.jsx (added 2026-11-15).
+// below. Was a gated preview in data.jsx (added 2026-11-15). Open lineup-only
+// (available + scheduleTBA) since 2026-12-26.
 //
 // ── SOURCE (observed 2026-12-24) ──
 // The official per-day poster on the lollaindia.com homepage (the hero image
@@ -130,7 +131,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["lollapalooza-india-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#f97316", emoji: "🎪", region: "Asia" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#f97316", emoji: "🎪", region: "Asia" },
   };
 })();
