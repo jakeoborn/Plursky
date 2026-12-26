@@ -2837,7 +2837,7 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     });
     return {
       error: error?.message || null,
-      refused: /^(22|23|42|PGRST1)/.test(error?.code || "")
+      refused: /^(22|23|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -2934,11 +2934,24 @@ function sbOutboxInit() {
     if (navigator.onLine) sbOutboxDrain();
   }, 30000);
 }
-async function sbCrewSendMessage(code, pid, name, body) {
-  if (!code) return {
+var _crewTurns = new Map();
+function sbCrewSendMessage(code, pid, name, body) {
+  if (!code) return Promise.resolve({
     error: "no_code",
     queued: false
-  };
+  });
+  var before = _crewTurns.get(code);
+  var mine = (async () => {
+    if (before) await Promise.race([before, new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+    return _crewSend(code, pid, name, body);
+  })();
+  var turn = mine.catch(() => {}).then(() => {
+    if (_crewTurns.get(code) === turn) _crewTurns.delete(code);
+  });
+  _crewTurns.set(code, turn);
+  return mine;
+}
+async function _crewSend(code, pid, name, body) {
   var trimmed = _msgText(body);
   if (!trimmed) return {
     error: "empty",
@@ -3269,7 +3282,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
       error: error?.message || null,
       missing,
       dead,
-      refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "")
+      refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {

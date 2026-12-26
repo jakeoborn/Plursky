@@ -2443,7 +2443,7 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     });
     // The server said no (bad value, no permission, a request it cannot read).
     // Sending it again cannot help, unlike a lost connection, with no such code.
-    return { error: error?.message || null, refused: /^(22|23|42|PGRST1)/.test(error?.code || "") };
+    return { error: error?.message || null, refused: /^(22|23|42|PGRST102)/.test(error?.code || "") };
   } catch (e) {
     return { error: e?.message || "network" };
   }
@@ -2522,8 +2522,21 @@ function sbOutboxInit() {
   setInterval(() => { if (navigator.onLine) sbOutboxDrain(); }, 30000);
 }
 
-async function sbCrewSendMessage(code, pid, name, body) {
-  if (!code) return { error: "no_code", queued: false };
+// One at a time per crew, so two sends started together keep their order. A
+// send that hangs does not hold the next one past the usual patience.
+const _crewTurns = new Map();
+function sbCrewSendMessage(code, pid, name, body) {
+  if (!code) return Promise.resolve({ error: "no_code", queued: false });
+  const before = _crewTurns.get(code);
+  const mine = (async () => {
+    if (before) await Promise.race([before, new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+    return _crewSend(code, pid, name, body);
+  })();
+  const turn = mine.catch(() => {}).then(() => { if (_crewTurns.get(code) === turn) _crewTurns.delete(code); });
+  _crewTurns.set(code, turn);
+  return mine;
+}
+async function _crewSend(code, pid, name, body) {
   const trimmed = _msgText(body);
   if (!trimmed) return { error: "empty", queued: false };
   // Earlier ones to this crew that wait go first. While they cannot, or with no
@@ -2730,7 +2743,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
     const dead = error?.code === "28000";
     if (dead) setTimeout(() => _dmRefused(secret), 0); // after the caller has marked its message: nothing is stored once the page restarts
     const missing = /^(PGRST202|42883)$/.test(error?.code || "");
-    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "") };
+    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "") };
   } catch (e) { return { error: e?.message || "network" }; }
 }
 // The older room, named after both crew ids.
