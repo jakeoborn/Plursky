@@ -53,6 +53,15 @@ dl.facts dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spaci
 dl.facts dd { margin:4px 0 0; font-size:19px; font-weight:600; line-height:1.25; overflow-wrap:anywhere; }
 dl.facts dd.sub { font-size:13px; font-weight:400; color:var(--text-2); }
 dl.facts div[data-fact="shift"] { border-color:var(--signal); }
+cite { font-style:normal; }
+.music dl.facts { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+.note.bg { margin:0 0 4px; }
+.fest .run { margin:-4px 0 10px; color:var(--text-2); font-size:13px; }
+ol.albums { list-style:none; margin:4px 0 0; padding:0; border-top:1px solid var(--line); }
+ol.albums li { display:flex; gap:16px; padding:10px 4px; border-bottom:1px solid var(--line); }
+ol.albums .yr { flex:none; width:44px; color:var(--text-3); font-variant-numeric:tabular-nums; }
+ol.albums cite { font-weight:600; overflow-wrap:anywhere; }
+ol.albums .fy { display:block; color:var(--text-2); font-size:13px; }
 figure.chart { margin:10px 0 0; padding:18px 16px 14px 0; background:var(--paper-2); border:1px solid var(--line); border-radius:8px; }
 .plot { position:relative; height:240px; margin:8px 8px 0 64px; }
 .plot .grid { position:absolute; left:0; right:0; border-top:1px solid var(--line); }

@@ -9,6 +9,8 @@
 //   data/artists/registry.json  kind, parents and projects ("also plays as")
 //   data.jsx registry            festival names, venues, zones, set-time sources
 //   data/artist-photos.js        the photo ledger (documented-reuse rows only)
+//   data/artists/facts.json      where an act is from, first release, albums, labels and
+//                                side projects (MusicBrainz and Wikidata, public domain)
 //
 // Rules (each one is asserted by scripts/test-artist-pages.mjs):
 //   1. One page per registry key. Keys already fold case, accents and style
@@ -38,7 +40,7 @@ import { loadRegistry } from './lib/load-registry.mjs';
 import '../data/artist-key.js';
 import { pageEligible, pageListed, INDEX_MIN_EDITIONS, LIVE_FROM } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
-import { lookback, chartFrame, clockOfNight, yearRange, careerMap } from './lib/career-lookback.mjs';
+import { lookback, chartFrame, clockOfNight, yearRange, careerMap, brandContext, runText } from './lib/career-lookback.mjs';
 import { sourceShort } from './historical/unofficial.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
@@ -67,6 +69,7 @@ const HELD = new Set([
   ...Object.values(DS).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => artistKey(a.name))),
   ...JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/hold.json'), 'utf8')).keys,
 ]);
+const FACTS = JSON.parse(readFileSync(path.join(ROOT, 'data/artists/facts.json'), 'utf8')).artists;
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));
 // A past edition's own page (/past/<id>/), once that generator has written it.
 const hasPastPage = id => existsSync(path.join(ROOT, 'past', id, 'index.html'));
@@ -87,6 +90,8 @@ for (const fn of readdirSync(HIST).filter(f => f.endsWith('.json'))) {
 // day the library holds. Read from the data, never from today, so --check
 // gives the same answer on any day.
 const AS_OF = (() => { const d = new Date(`${LIB_LAST}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); })();
+
+const BRANDS = brandContext(careers, AS_OF);
 
 // careers billing row: [id, festIdx, date, stage, start, end, setTag, role, closing,
 //   mainStage, partners, published, openEnd, liveId, date2?]
@@ -234,7 +239,7 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   </section>
 ` : '';
 
-  const L = lookback(a.b, careers.festivals, AS_OF);
+  const L = lookback(a.b, careers.festivals, AS_OF, BRANDS), facts = FACTS[key];
   const look = lookbackHtml(name, L);
 
   const photo = photoFor(key);
@@ -263,11 +268,11 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   <div class="head">${pic}<div>
   <h1>${esc(name)}</h1>
   <p class="intro">${esc(intro)}</p>
-${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${heroStats(L, bs)}${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.</p>\n` : ''}  <p class="go"><a class="btn primary" href="${openHref}">Open in Plursky</a></p>
+${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${facts ? backgroundLine(facts) : ''}${heroStats(L, bs)}${also.length ? `  <p class="note">Also billed as ${also.map(link).join(', ')}.</p>\n` : ''}  <p class="go"><a class="btn primary" href="${openHref}">Open in Plursky</a></p>
   </div></div>
 </div></div>
 <div class="wrap">
-${look}${seasonHtml}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
+${look}${seasonHtml}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from, as of the dates shown, not final schedules.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a></p></footer>
 </div>
 </main>`;
   return { title, desc: intro, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
@@ -343,6 +348,7 @@ function festTimeline(F) {
   const head = F.steps[F.steps.length - 1].sets[0].fest;
   return `      <article class="fest">
         <h4>${esc(F.name)} <span>${F.years.length} years · ${esc(yearRange(F.years))}</span></h4>
+        <p class="run">${esc(runText(F.run).replace(/^on/, 'On'))}.</p>
         <ol class="steps">
 ${F.steps.map(st => {
     const mv = st.move, bits = [];
@@ -412,6 +418,42 @@ ${more.map(festTimeline).join('')}    </div>
     <h2 id="look-h">Career look-back</h2>
     <p class="lede">When and where ${esc(name)} has played, from ${new Set(L.played.map(x => x.fest.id)).size} festival editions in Plursky's records.</p>
 ${facts}${cmap ? `    <h3>Every festival, every year</h3>\n${cmap}` : ''}${chart ? `    <h3>Start time by year</h3>\n${chart}` : ''}${fests}  </section>
+`;
+}
+
+// ── Releases and background (data/artists/facts.json) ─────────────────
+// Who the act is off the festival grounds: where they are from, the first
+// release, labels, side projects, and each album beside that year's lineups.
+// Titles sit in <cite>, so the wording gates read our words and not theirs.
+const factName = p => (p[1] ? link2(p[1], p[0]) : esc(p[0]));
+const link2 = (k, label) => (onSite.has(k) ? `<a href="/artists/${esc(k)}/">${esc(label)}</a>` : esc(label));
+const andList = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+function backgroundLine(f) {
+  const bits = [];
+  if (f.from && f.from[0] !== 'Home base') bits.push(`${f.from[0]} ${esc(f.from[1])}${f.since && f.from[0] === 'Formed in' ? ` in ${f.since}` : ''}.`);
+  if (f.first) bits.push(`Releases back to ${f.first[2]}.`);
+  return bits.length ? `  <p class="note bg">${bits.join(' ')}</p>\n` : '';
+}
+const ALBUMS_OPEN = 8, NAMES_MAX = 6;
+function musicHtml(name, f, L) {
+  const cards = [];
+  const add = (k, label, value, sub) => cards.push(`      <div data-music="${k}"><dt>${label}</dt><dd>${value}</dd>${sub ? `<dd class="sub">${sub}</dd>` : ''}</div>`);
+  if (f.from) add('from', f.from[0], esc(f.from[1].replace(/\bthe /, '')), f.since ? `together since ${f.since}` : '');
+  if (f.first) add('first', 'Earliest release listed', `<cite>${esc(f.first[0])}</cite>`, `${f.first[1]}, ${f.first[2]}`);
+  if (f.labels) add('labels', f.labels.length === 1 ? 'Founded the label' : 'Founded the labels', `<cite>${andList(f.labels.slice(0, NAMES_MAX).map(esc))}</cite>`);
+  if (f.projects) add('projects', 'Bands and side projects', `<cite>${andList(f.projects.slice(0, NAMES_MAX).map(factName))}</cite>`);
+  if (f.aliases) add('aliases', 'Also records as', `<cite>${andList(f.aliases.slice(0, NAMES_MAX).map(factName))}</cite>`);
+  const eds = y => new Set(L.played.filter(x => x.year === y).map(x => x.fest.id)).size;
+  const row = ([t, y]) => { const n = eds(y); return `        <li><span class="yr">${y}</span><span><cite>${esc(t)}</cite>${n ? ` <span class="fy">on ${n} festival lineup${n === 1 ? '' : 's'} that year</span>` : ''}</span></li>`; };
+  const albums = [...(f.albums || [])].reverse(), rest = albums.slice(ALBUMS_OPEN);
+  const list = xs => `      <ol class="albums">\n${xs.map(row).join('\n')}\n      </ol>\n`;
+  return `  <section aria-labelledby="music-h" class="music">
+    <h2 id="music-h">Releases and background</h2>
+    <dl class="facts">
+${cards.join('\n')}
+    </dl>
+${albums.length ? `    <h3>Albums and that year's festivals</h3>\n${list(albums.slice(0, ALBUMS_OPEN))}${rest.length ? `    <details class="more"><summary>${rest.length} earlier album${rest.length === 1 ? '' : 's'}</summary>\n${list(rest)}    </details>\n` : ''}` : ''}    <p class="note">Release and background facts from <a href="https://musicbrainz.org/artist/${esc(f.mb)}" rel="noopener">${esc(name)} on MusicBrainz</a>, which may leave some out. Festival counts from Plursky's records.</p>
+  </section>
 `;
 }
 
@@ -543,6 +585,15 @@ dl.facts dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spaci
 dl.facts dd { margin:4px 0 0; font-size:19px; font-weight:600; line-height:1.25; overflow-wrap:anywhere; }
 dl.facts dd.sub { font-size:13px; font-weight:400; color:var(--text-2); }
 dl.facts div[data-fact="shift"] { border-color:var(--signal); }
+cite { font-style:normal; }
+.music dl.facts { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); }
+.note.bg { margin:0 0 4px; }
+.fest .run { margin:-4px 0 10px; color:var(--text-2); font-size:13px; }
+ol.albums { list-style:none; margin:4px 0 0; padding:0; border-top:1px solid var(--line); }
+ol.albums li { display:flex; gap:16px; padding:10px 4px; border-bottom:1px solid var(--line); }
+ol.albums .yr { flex:none; width:44px; color:var(--text-3); font-variant-numeric:tabular-nums; }
+ol.albums cite { font-weight:600; overflow-wrap:anywhere; }
+ol.albums .fy { display:block; color:var(--text-2); font-size:13px; }
 figure.chart { margin:10px 0 0; padding:18px 16px 14px 0; background:var(--paper-2); border:1px solid var(--line); border-radius:8px; }
 .plot { position:relative; height:240px; margin:8px 8px 0 64px; }
 .plot .grid { position:absolute; left:0; right:0; border-top:1px solid var(--line); }
