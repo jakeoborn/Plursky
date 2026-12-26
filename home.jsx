@@ -1942,7 +1942,9 @@ function SavedByDay({ state, setState }) {
             const walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
             const win = attendWindow(a, undefined, state.saved);
             const tight = !!prev && walk != null && walk > 0 && (toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end)) < walk;
-            const conflict = prev && setsClash(prev, a, undefined, state.saved);
+            // Every earlier row, as buildTonightsPlan does: the row above can be
+            // this set's partner in a shared slot, or a set it does not overlap.
+            const conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
             const stage = STAGES.find(s => s.id === a.stage);
             const prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
             return (
@@ -1974,7 +1976,7 @@ function SavedByDay({ state, setState }) {
                     {stage && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{stage.name}</div>}
                     {win.partial && <div data-attend-window={a.id} style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{attendWindowLabel(a, win)}</div>}
                     {setTimesUnconfirmed(a) && <div data-set-time-status style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{SET_TIMES_UNCONFIRMED}</div>}
-                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(prev.name)} · {fmt12(prev.start)} · {(STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"}</div>}
+                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(conflict.name)} · {fmt12(conflict.start)} · {(STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"}</div>}
                   </div>
                 </button>
               </div>
@@ -2202,7 +2204,9 @@ function duoStageNowNext() {
     const next = night == null ? null : lineup
       .filter(a => a.stage === stage.id && a.day === night && a.start && toNightMin(a.start) > nowMin && a !== on)
       .sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0] || null;
-    return { stage, on, next };
+    // A shared slot has a row per act; the board names everyone playing it.
+    const all = x => x ? [x, ...lineup.filter(a => sameSet(a, x))] : [];
+    return { stage, on, next, onAll: all(on), nextAll: all(next) };
   }).filter(r => r.on || r.next);
 }
 
@@ -2213,7 +2217,7 @@ function DuoStageBoard({ state, setState }) {
   // festival night. The board opens on the stages that carry one of your sets (filled
   // to three with stages that are live), and one row shows every stage in place.
   const [allStages, setAllStages] = React.useState(false);
-  const lead = new Set(rows.filter(r => (r.on && savedSet.has(r.on.id)) || (r.next && savedSet.has(r.next.id))).map(r => r.stage.id));
+  const lead = new Set(rows.filter(r => [...r.onAll, ...r.nextAll].some(a => savedSet.has(a.id))).map(r => r.stage.id));
   for (const r of rows) { if (lead.size >= 3) break; if (r.on) lead.add(r.stage.id); }
   for (const r of rows) { if (lead.size >= 3) break; lead.add(r.stage.id); }
   if (!rows.length) return null;
@@ -2221,7 +2225,7 @@ function DuoStageBoard({ state, setState }) {
   const shown = folded ? rows.filter(r => lead.has(r.stage.id)) : rows;
   const liveCount = rows.filter(r => r.on).length;
   const cell = (a, detail, spoken, tag) => a ? (
-    <button className="duo-press" onClick={() => setState({ ...state, artist: a.id })} aria-label={`${a.name}, ${spoken}`}
+    <button key={a.id} className="duo-press" onClick={() => setState({ ...state, artist: a.id })} aria-label={`${a.name}, ${spoken}`}
       style={{ display: "flex", alignItems: "flex-start", gap: 10, minWidth: 0, minHeight: 44 }}>
       <DuoAvatar name={a.name} size={36} ring={savedSet.has(a.id) ? "on" : ""} />
       <span style={{ minWidth: 0, paddingTop: 1 }}>
@@ -2230,6 +2234,9 @@ function DuoStageBoard({ state, setState }) {
       </span>
     </button>
   ) : <span className="duo-body-s duo-ink3" style={{ fontWeight: 400, paddingTop: 8 }}><span className="duo-sb-tag">{tag} · </span>Stage closed</span>;
+  const cells = (acts, detail, spoken, tag) => acts.length > 1
+    ? <div style={{ display: "grid", gap: 8, minWidth: 0, alignContent: "start" }}>{acts.map(a => cell(a, detail, spoken, tag))}</div>
+    : cell(acts[0], detail, spoken, tag);
   return (
     <section style={{ padding: "0 20px" }} data-duo-stages>
       <DuoSect title={folded ? `${shown.length} of ${rows.length} stages` : "Every stage"} right={<span className="duo-data-s duo-ink3">{liveCount} LIVE</span>} />
@@ -2237,12 +2244,12 @@ function DuoStageBoard({ state, setState }) {
         <div className="duo-sb-grid duo-sb-head" style={{ padding: "10px 16px 8px" }}>
           <DuoLive>Now</DuoLive><span className="duo-label duo-ink3">Next</span>
         </div>
-        {shown.map(({ stage, on, next }) => (
+        {shown.map(({ stage, on, next, onAll, nextAll }) => (
           <div key={stage.id} className="duo-hair" style={{ padding: "12px 16px 14px" }}>
             <div className="duo-ink2" style={{ font: "600 13px/1.23 var(--f-ui)" }}>{stage.name}</div>
             <div className="duo-sb-grid" style={{ marginTop: 10 }}>
-              {cell(on, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now")}
-              {cell(next, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")}
+              {cells(onAll, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now")}
+              {cells(nextAll, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")}
             </div>
           </div>
         ))}

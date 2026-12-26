@@ -121,9 +121,10 @@ function run(F) {
     const M1 = act("m1", "Mike", 1, "00:30", "02:00"), M2 = act("m2", "Nova", 1, "01:00", "03:00");
     const rm = S(M1, M2); // range 01:00..02:00 → 01:30, 60 and 90
     check(rm && rm.kind === "split" && rm.switchMin === (25 * 60 + 30), `after midnight splits on night minutes (got ${JSON.stringify(rm)})`);
-    const P = act("p1", "Papa", 1, "22:00", "23:00"), Q = act("q1", "Quebec", 1, "22:00", "23:00");
+    const P = act("p1", "Papa", 1, "22:00", "23:00"), Q = act("q1", "Quebec", 1, "22:00", "23:00", { stage: "second" });
     const rq = S(P, Q);
     check(rq && rq.kind === "split" && rq.firstId === "p1", `same start and end: a split exists and the first is the lower id (got ${JSON.stringify(rq)})`);
+    check(S(P, act("q1", "Quebec", 1, "22:00", "23:00")) === null, "one stage, one start, one end is one shared set: nothing to split");
     check((S(C, D, { matchedIds: ["d1"] }) || {}).rule === "your-music", "your-music outranks split");
   }
 
