@@ -72,7 +72,8 @@
     { id: "nebula", name: "Nebula", short: "NEBULA", color: "#F472B6", size: 1 },
     { id: "area51", name: "Area 51", short: "AREA 51", color: "#4ADE80", size: 1 },
     { id: "twilight", name: "Twilight Zone", short: "TWILIGHT", color: "#60A5FA", size: 1 },
-    { id: "beatbox", name: "Beatbox Stage", short: "BEATBOX", color: "#FBBF24", size: 1 },
+    { id: "beatbox", name: "Beatbox Stage", short: "BEATBOX", color: "#FBBF24", size: 1,
+      desc: "Also lists ECCHI.MP4, ESSE, Jev, Kelland and SINCERA" },
   ];
   const AMENITIES = [];
   // Stage per act from countdownnye.com/lineup/ "By Stage", read 2026-12-27:
@@ -160,7 +161,7 @@
     "cdny-wax-motif": ["mothership"],
     "cdny-zingara": ["area51"],
   };
-  const stageNames = ids => ids.map(i => STAGES.find(s => s.id === i).name).join(" and ");
+  const stageNames = ids => STAGES.filter(s => ids.includes(s.id)).map(s => s.name).join(" and ");
   const SCHEDULE = {};
   const scheduled = act => {
     const s = SCHEDULE[act.id];
