@@ -202,6 +202,7 @@
   {"id": "pr731", "commit": "01889d7375", "what": "unlicensed festival picture shipped", "guards": ["test:test-festival-art"]},
   {"id": "pr732", "commit": "fda9cae0e1", "what": "weather asked a US service about other countries", "guards": ["test:test-weather-endpoint"]},
   {"id": "pr736", "commit": "8593d1a99e", "what": "a check failed at UTC midnight", "guards": ["test:test-sitemap-commit-rows"]},
+  {"id": "calendar-refresh", "commit": "this change", "what": "festival pages kept saying Upcoming after the festival started, until a person merged the refresh", "guards": ["test:test-refresh-calendar-pages"]},
   {"id": "pr741", "commit": "6b445aa4a1", "what": "two people merged into one artist", "guards": ["test:test-artist-registry"]},
   {"id": "pr754", "commit": "9a7dd2b0b9", "what": "a check depended on the battery", "guards": ["test:test-map-overlay-registration"]},
   {"id": "pr769", "commit": "dc928530f8", "what": "the clock showed the phone's time zone", "guards": ["lint:plursky/no-device-clock", "test:test-screen-layout"]},
