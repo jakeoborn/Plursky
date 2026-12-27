@@ -1378,7 +1378,8 @@ async function _deliverRecapVideo(blob, format) {
       });
       return true;
     } catch (e) {
-      if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-share]", e.message);
+      if (/cancel|abort/i.test(e?.message || "")) return false;
+      console.warn("[plursky-share]", e?.message);
     }
   }
   if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({
@@ -1827,7 +1828,12 @@ async function _shareCollage({
       console.error("[plursky-collage] gif render failed:", e);
     }
     _gifProgress(false);
-    if (!blob) return false;
+    if (!blob) {
+      window.plurskyToast?.("Couldn't make the GIF. Check your connection and try again.", {
+        error: true
+      });
+      return false;
+    }
   } else {
     var canvas;
     try {
@@ -1842,6 +1848,9 @@ async function _shareCollage({
       });
     } catch (e) {
       console.error("[plursky-collage] render failed:", e);
+      window.plurskyToast?.("Couldn't make the picture. Try again.", {
+        error: true
+      });
       return false;
     }
     blob = await new Promise(r => canvas.toBlob(r, "image/png"));
@@ -1873,7 +1882,8 @@ async function _shareCollage({
       });
       return true;
     } catch (e) {
-      if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-share]", e.message);
+      if (/cancel|abort/i.test(e?.message || "")) return false;
+      console.warn("[plursky-share]", e?.message);
     }
   }
   if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({
