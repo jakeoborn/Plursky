@@ -89,7 +89,7 @@ const festivalArtFiles = existsSync(path.join(root, 'festival-art'))
 // ledgers, review manifests and the calendar's TSV sources are build inputs
 // and provenance, not runtime data.
 const historicalFiles = existsSync(path.join(root, 'data', 'historical', 'editions'))
-  ? ['data/historical/index.json', 'data/historical/scan-calendar.json', ...(await readdir(path.join(root, 'data', 'historical', 'editions')))
+  ? ['data/historical/index.json', 'data/historical/scan-calendar.json', 'data/historical/climbs.json', ...(await readdir(path.join(root, 'data', 'historical', 'editions')))
       .filter(f => f.endsWith('.json')).map(f => path.join('data', 'historical', 'editions', f)),
     // each festival's artist history (the poster bill and "Also here" years)
     ...(existsSync(path.join(root, 'data', 'historical', 'history'))

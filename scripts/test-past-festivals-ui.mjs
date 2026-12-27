@@ -238,6 +238,24 @@ try {
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
     await noSideScroll(`${other.id} cover`);
     await shot(`3b-${other.id}-cover`);
+    // Before they blew up: three acts, then the rest, and a mark on each set.
+    {
+      const id = "edc-las-vegas-2011", want = H("climbs.json")[id];
+      if (other.id !== id) await page.getByRole("button", { name: "2011, set times" }).click();
+      await page.locator(`[data-edition-cover="${id}"]`).waitFor({ timeout: 10000 });
+      const rows = page.locator("[data-blew-up] li"); await rows.first().waitFor({ timeout: 10000 });
+      ok(await rows.count() === 3, `${id} opens on ${await rows.count()} acts before they blew up, not 3`);
+      await page.locator("[data-blew-up]").getByRole("button", { name: `Show all ${want.length}` }).click();
+      ok(await rows.count() === want.length, `${id} lists ${await rows.count()} of ${want.length} acts before they blew up`);
+      const text = (await rows.first().textContent()) || "";
+      ok(text.includes("Alesso") && text.includes("8:00 PM") && text.includes(want[0][5]), `the first act before it blew up reads "${text}"`);
+      const day1 = ED[id].sets.filter(x => x.day === ED[id].days[0].day), marked = await page.locator("[data-blew-tag]").count();
+      const due = want.filter(w => day1.some(x => x.start === w[2] && ED[id].artists.find(y => y.id === x.artistId)?.performers?.join() === w[0])).length;
+      ok(marked === due, `${id}, first day: ${marked} sets are marked, the data has ${due}`);
+      await noSideScroll(`${id} climbs`);
+      await page.locator("[data-blew-up]").scrollIntoViewIfNeeded();
+      await shot("3b2-before-they-blew-up");
+    }
     if (lineup) {
       await page.getByRole("button", { name: `${lineup.year}, lineup` }).click();
       await page.locator(`[data-edition-cover="${lineup.id}"]`).waitFor({ timeout: 10000 });

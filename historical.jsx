@@ -1134,6 +1134,38 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
   );
 }
 
+// "Before they blew up": acts with one of a stage's first sets here that later
+// closed a bigger stage elsewhere (data/historical/climbs.json, written by
+// scripts/gen-saw-first.mjs; the rules are printed on plursky.com/first/).
+const _HIST_UPS = 3;
+function _histUps(edition, rows) {
+  if (!edition || !rows) return [];
+  return rows.map(([key, stage, start, pos, of, fest2, stage2, start2]) => ({ key, stage, start, pos, of, fest2, stage2, start2, act: edition.artists.find(a => { const k = _histKeys(a); return k.length === 1 && k[0] === key; }) }))
+    .filter(u => u.act);
+}
+function _HistUps({ ups }) {
+  const [all, setAll] = React.useState(false);
+  const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  if (!ups.length) return null;
+  const shown = all || ups.length <= _HIST_UPS + 1 ? ups : ups.slice(0, _HIST_UPS);
+  return (
+    <section className="hist-ups" data-blew-up aria-labelledby="hist-ups-h">
+      <h2 id="hist-ups-h">Before they blew up</h2>
+      <p>Small slots this year, then the last set on a big stage.</p>
+      <ul>
+        {shown.map(u => (
+          <li key={u.key}>
+            <b>{u.act.name}</b>
+            <span><i>{fmt12(u.start)}</i>{u.pos === 1 ? "First set" : `${nth(u.pos)} of ${u.of} sets`} on {u.stage}</span>
+            <span className="is-later"><i>{fmt12(u.start2)}</i>Last set on {u.stage2}, {u.fest2}</span>
+          </li>
+        ))}
+      </ul>
+      {shown.length < ups.length && <button type="button" onClick={() => setAll(true)}>Show all {ups.length}</button>}
+    </section>
+  );
+}
+
 function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, cap = null }) {
   const [res, retry] = useHistorical(`editions/${meta.id}.json`);
   // Only an id the index lists is fetched (meta came from it), so the path
@@ -1154,6 +1186,10 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const [about, setAbout] = React.useState(false);
   const scroller = React.useRef(null);
   const e = res.status === "ready" ? res.data : null;
+  // Left off a look-back (cap), which stops before the later sets. A failed
+  // fetch just leaves the list off, like the history.
+  const [climbRes] = useHistorical(cap ? null : "climbs.json");
+  const ups = React.useMemo(() => _histUps(e, climbRes.status === "ready" && climbRes.data ? climbRes.data[meta.id] : null), [e, climbRes, meta.id]);
   const lineupOnly = meta.completeness === "lineup_only";
   const lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
   const frozen = meta.unofficialSource
@@ -1212,6 +1248,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
       <div style={{ flex: 1, minWidth: 0 }}>
         <div style={{ fontSize: 16, lineHeight: "21px", fontWeight: 600, overflowWrap: "anywhere" }}>{s.billing || view.artist[s.artistId]?.name}</div>
         {sub && <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{sub}</div>}
+        {ups.some(u => u.act.id === s.artistId && u.start === s.start && u.stage === view?.stage[s.stageId]?.name) && <div data-blew-tag className="hist-up">Before they blew up</div>}
         {also(view.artist[s.artistId])}
       </div>
     </li>
@@ -1350,6 +1387,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
               </p>
               <_HistYourPhotos editionId={meta.id} artistName={id => view?.artist[id]?.name || null} />
             </div>
+            <_HistUps key={meta.id} ups={ups} />
             <div ref={pin} aria-hidden="true" />
             <div ref={toolbar} className="hist-tools">
               {(!lineupOnly || lineupDays) && !query && groups.map(g => (

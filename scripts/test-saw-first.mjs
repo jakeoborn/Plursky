@@ -62,6 +62,32 @@ for (const [k, a] of Object.entries(data.acts)) if (a.p) check(fs.existsSync(pat
   mut('a later set that never was', f, { ...act, late: act.late.map(l => [l[0], 'No Such Stage', ...l.slice(2)]) });
 }
 
+// "Before they blew up": every climb is one of the early sets above, in the
+// first third of its night, with a last set 3 hours further into a later night.
+const climbs = J('data/historical/climbs.json'), listed = new Map(data.series.flatMap(s => s.eds).map(e => [e[0], e[2]]));
+function climbProblems(id, [key, stage, start, pos, of, fest2, stage2, start2, pos2, of2]) {
+  const out = [], a = careers.artists[key], f = listed.get(id)?.find(x => x[0] === key);
+  if (!a || !f) return ['not one of the early sets'];
+  if (String([stage, start, pos, of]) !== String(f.slice(2, 6))) out.push('not the early set /first/ shows');
+  if (pos / of > 1 / 3 + 1e-9) out.push('not in the first third');
+  if (pos2 !== of2 || mins(start2) - mins(start) < 180) out.push('not a last set three hours further into the night');
+  const later = a.b.filter(r => careers.festivals[r[1]].name === fest2 && r[3] === stage2 && r[4] === start2 && r[2] > f[1] && r[2] < data.asOf);
+  if (!later.some(r => { const o = stageNights.get([fest2, r[2], fold(stage2)].join('|')); return o?.size === of2 && Math.max(...o) === mins(start2); })) out.push('the later set is not a last set in the records');
+  const rel = facts[key]?.first?.[2]; if (rel && +id.slice(-4) - rel > 4) out.push('first release is too old for "blew up"');
+  return out;
+}
+const ups = Object.entries(climbs).flatMap(([id, l]) => l.map(r => [id, r]));
+for (const [id, r] of ups) { const p = climbProblems(id, r); check(!p.length, `climb ${id} ${r[0]}: ${p.join('; ')}`); }
+check(ups.length > 200, `only ${ups.length} climbs`);
+for (const [m, i, v] of [['a later slot', 3, 9], ['a later set that was not last', 8, 1], ['a stage it never closed', 6, 'No Such Stage']]) check(climbProblems(ups[0][0], ups[0][1].map((x, j) => j === i ? v : x)).length > 0, `control: ${m} should fail`);
+check(data.top.length === 24 && new Set(data.top.map(t => t[1])).size === 24, 'the opening list has 24 different acts');
+for (const [id, key, li] of data.top) {
+  const r = climbs[id]?.find(x => x[0] === key); check(r && String(data.acts[key].late[li]) === String(r.slice(5)), `top ${id} ${key} is not in climbs.json with the same later set`);
+  // The same act on the past page: marked in the schedule and in the list.
+  const f = path.join(ROOT, 'past', id, 'index.html'), h = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '';
+  check(!h || (h.includes('id="blew-h"') && h.includes('class="up"') && h.includes(`<b class="hot">${r?.[7]}</b>`)), `/past/${id}/ does not show ${key}`);
+}
+
 if (process.argv[2] !== 'data') {
   const { chromium } = await import('playwright');
   const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png' };
@@ -80,7 +106,11 @@ if (process.argv[2] !== 'data') {
     page.on('pageerror', e => check(false, `page error: ${e.message}`));
     const names = () => page.$$eval('#list h3', hs => hs.map(h => h.textContent));
     await page.goto(BASE); await page.waitForSelector('#fests li');
-    check(await page.isVisible('#example .find') && !await page.isVisible('#results'), 'opens on an example, with no results yet');
+    check(await page.locator('#blew .find').count() === 3 && !await page.isVisible('#results'), 'opens on three artists before they blew up, with no results yet');
+    await page.click('#ups-all'); check(await page.locator('#blew .find').count() === 24, 'shows all 24 on request');
+    const [upId, upKey] = data.top[0], was = page.locator(`#ups [data-key="${upKey}"]`);
+    await was.click(); check(await was.textContent() === 'Added' && (await page.evaluate(() => JSON.parse(localStorage.getItem('plursky_saw_first_v1')).p.join())) === upId && (await names()).includes(data.acts[upKey].n), '"I was there" adds that festival to yours');
+    await was.click(); check(await was.textContent() === 'I was there' && !await page.isVisible('#results'), 'a second tap takes it back');
     check(await page.locator('#fests li').count() === 8, 'opens on eight festivals');
     await page.fill('#q', 'edc 2'); check(/No festival/.test(await page.textContent('#none')), 'says when no festival matches');
     await page.fill('#q', 'dwp'); check((await page.textContent('#fests')).includes('Djakarta'), 'finds a festival by its short name');
@@ -105,7 +135,7 @@ if (process.argv[2] !== 'data') {
     await page.reload(); await page.waitForSelector('#list h3'); check(!(await names()).includes(all[0]), 'picks and removals survive a reload');
     // A friend's link: their list, read only, and yours untouched.
     await page.goto('about:blank'); await page.goto(`${BASE}#p=coachella-2012`); await page.waitForSelector('#list h3');
-    check(/^They caught/.test(await page.textContent('#res-h')) && !await page.isVisible('#pick') && !await page.isVisible('.drop'), 'a shared link opens their list, read only');
+    check(/^They caught/.test(await page.textContent('#res-h')) && !await page.isVisible('#pick') && !await page.isVisible('#blew') && !await page.isVisible('.drop'), 'a shared link opens their list, read only');
     await page.click('#mine'); check(/^You caught/.test(await page.textContent('#res-h')) && (await page.textContent('#res-n')).includes('EDC Las Vegas 2011') && !(await page.textContent('#res-n')).includes('Coachella'), 'your own picks are still yours');
     await page.goBack(); await page.waitForFunction(() => /^They/.test(document.getElementById('res-h').textContent)); await page.goForward();
     check(await page.waitForFunction(() => /^You caught/.test(document.getElementById('res-h').textContent), null, { timeout: 5000 }).then(() => true, () => false), 'Back then Forward returns to your own list');

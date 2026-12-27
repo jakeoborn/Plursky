@@ -1713,6 +1713,46 @@ function _HistCover({
     className: "np-mono"
   }, meta.id.toUpperCase())));
 }
+var _HIST_UPS = 3;
+function _histUps(edition, rows) {
+  if (!edition || !rows) return [];
+  return rows.map(([key, stage, start, pos, of, fest2, stage2, start2]) => ({
+    key,
+    stage,
+    start,
+    pos,
+    of,
+    fest2,
+    stage2,
+    start2,
+    act: edition.artists.find(a => {
+      var k = _histKeys(a);
+      return k.length === 1 && k[0] === key;
+    })
+  })).filter(u => u.act);
+}
+function _HistUps({
+  ups
+}) {
+  var [all, setAll] = React.useState(false);
+  var nth = n => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  if (!ups.length) return null;
+  var shown = all || ups.length <= _HIST_UPS + 1 ? ups : ups.slice(0, _HIST_UPS);
+  return React.createElement("section", {
+    className: "hist-ups",
+    "data-blew-up": true,
+    "aria-labelledby": "hist-ups-h"
+  }, React.createElement("h2", {
+    id: "hist-ups-h"
+  }, "Before they blew up"), React.createElement("p", null, "Small slots this year, then the last set on a big stage."), React.createElement("ul", null, shown.map(u => React.createElement("li", {
+    key: u.key
+  }, React.createElement("b", null, u.act.name), React.createElement("span", null, React.createElement("i", null, fmt12(u.start)), u.pos === 1 ? "First set" : `${nth(u.pos)} of ${u.of} sets`, " on ", u.stage), React.createElement("span", {
+    className: "is-later"
+  }, React.createElement("i", null, fmt12(u.start2)), "Last set on ", u.stage2, ", ", u.fest2)))), shown.length < ups.length && React.createElement("button", {
+    type: "button",
+    onClick: () => setAll(true)
+  }, "Show all ", ups.length));
+}
 function _HistEdition({
   meta,
   back,
@@ -1743,6 +1783,8 @@ function _HistEdition({
   var [about, setAbout] = React.useState(false);
   var scroller = React.useRef(null);
   var e = res.status === "ready" ? res.data : null;
+  var [climbRes] = useHistorical(cap ? null : "climbs.json");
+  var ups = React.useMemo(() => _histUps(e, climbRes.status === "ready" && climbRes.data ? climbRes.data[meta.id] : null), [e, climbRes, meta.id]);
   var lineupOnly = meta.completeness === "lineup_only";
   var lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
   var frozen = meta.unofficialSource ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
@@ -1860,7 +1902,10 @@ function _HistEdition({
       lineHeight: "18px",
       color: "var(--text-2)"
     }
-  }, sub), also(view.artist[s.artistId])));
+  }, sub), ups.some(u => u.act.id === s.artistId && u.start === s.start && u.stage === view?.stage[s.stageId]?.name) && React.createElement("div", {
+    "data-blew-tag": true,
+    className: "hist-up"
+  }, "Before they blew up"), also(view.artist[s.artistId])));
   var body = null;
   var place = a => (a.appearances || []).map(x => [x.day && _histDayParts(meta.days.find(d => d.day === x.day) || {}).name, view.stage[x.stageId]?.name].filter(Boolean).join(" · ")).filter(Boolean).join("; ");
   var nameRow = (a, sub) => React.createElement("li", {
@@ -2116,7 +2161,10 @@ function _HistEdition({
   }, "Past edition"), " · ", _histDateRange(meta.days)), React.createElement(_HistYourPhotos, {
     editionId: meta.id,
     artistName: id => view?.artist[id]?.name || null
-  })), React.createElement("div", {
+  })), React.createElement(_HistUps, {
+    key: meta.id,
+    ups: ups
+  }), React.createElement("div", {
     ref: pin,
     "aria-hidden": "true"
   }), React.createElement("div", {

@@ -181,7 +181,7 @@ ${FOLD_CSS}  footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid
 // iOS Safari's Smart App Banner. Page chrome, not content: the lastmod hash
 // leaves it out, the same as the genre and artist pages.
 const APP_BANNER = appBannerMeta(CT) + '\n';
-function shell({ title, desc, url, ld, body }, lastmod) {
+function shell({ title, desc, url, ld, body, css = '' }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -201,7 +201,7 @@ ${APP_BANNER}<title>${esc(title)}</title>
 <meta name="theme-color" content="#151C1D">
 ${CSS}
 <link rel="stylesheet" href="/night.css">
-<style>.hero { --scene:url(/night-morning.webp); }</style>
+${css}<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 </script>
@@ -261,6 +261,26 @@ function editionPage(row) {
   };
   const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${yearRange(ys)}</span>` : ''; };
 
+  // The acts this year had before they blew up (climbs.json): a mark on the
+  // set in the schedule, and a short list under it.
+  const ups = (timed && CLIMBS[row.id] || []).map(([key, stage, start, pos, of, fest2, stage2, start2]) => ({ key, stage, start, pos, of, fest2, stage2, start2, act: ed.artists.find(a => a.performers?.length === 1 && a.performers[0] === key) })).filter(u => u.act);
+  const blewTag = (a, s, stage) => ups.some(u => u.act === a && u.start === s.start && u.stage === stage) ? '<a class="up" href="#blew-h">Before they blew up</a>' : '';
+  const upRow = u => `      <li>${actLink(u.act)}<span class="note"><b>${esc(u.start)}</b> ${u.pos === 1 ? 'First set' : `${ordinal(u.pos)} of ${u.of} sets`} on ${esc(u.stage)}</span><span class="note"><b class="hot">${esc(u.start2)}</b> Last set on ${esc(u.stage2)}, ${esc(u.fest2)}</span></li>`;
+  const blew = ups.length ? `
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at ${esc(fest)} ${year}, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+${ups.slice(0, ups.length > UPS_SHOWN + 1 ? UPS_SHOWN : ups.length).map(upRow).join('\n')}
+    </ul>
+${ups.length > UPS_SHOWN + 1 ? `    <details class="more">
+    <summary>Show the other ${ups.length - UPS_SHOWN} acts</summary>
+    <ul class="ups">
+${ups.slice(UPS_SHOWN).map(upRow).join('\n')}
+    </ul>
+    </details>
+` : ''}  </section>` : '';
+
   // Schedule: day, then stage in the edition's stage order, then start time
   // (a set after midnight belongs to the night before, by rolloverHour).
   const roll = (ed.rolloverHour ?? 6) * 60;
@@ -290,7 +310,7 @@ ${folded ? findBox('Find a set') + '\n' : ''}${ed.days.map(d => {
 ${rows.sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1e9) - (b.start || b.billStart ? mins(b.start || b.billStart) : 1e9) || (a.billStart && b.billStart ? 0 : String(a.id).localeCompare(String(b.id)))).map(s => {
         const a = actById.get(s.artistId) || { name: s.artistId };
         const t = s.start ? `<time datetime="${d.date}T${esc(s.start)}">${esc(s.start)}${s.end ? ` – ${esc(s.end)}` : ''}</time>` : s.billStart ? `<time datetime="${d.date}T${esc(s.billStart)}">Bill from ${esc(s.billStart)}</time>` : '<time class="untimed">No time</time>';
-        return `      <li>${t}<span>${actLink(a)}${alsoHtml(a)}</span></li>`;
+        return `      <li>${t}<span>${actLink(a)}${blewTag(a, s, stageName.get(s.stageId))}${alsoHtml(a)}</span></li>`;
       }).join('\n')}
     </ul>`;
         return folded && sts.length > 1 ? fold({ kind: 'stage', head, count: rows.length, body: list }) : `    ${head}\n${list}`;
@@ -381,7 +401,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
   <p class="intro">${anyTime ? `${esc(full)} ${year} set times and lineup: ` : timed ? `${esc(full)} ${year} lineup by day and stage: ` : `${esc(full)} ${year} lineup: `}${lead} ${sourceSentence(row, ed)}</p>
   <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}${sawFirstLink(row.id)}</div>
 </div></div>
-<div class="wrap">${schedule}${lineup}${regulars}${years}${sources}
+<div class="wrap">${schedule}${blew}${lineup}${regulars}${years}${sources}
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>`;
@@ -403,12 +423,16 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
       ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },
   ];
-  return { title, desc, url, ld, body };
+  return { title, desc, url, ld, body, css: ups.length ? UPS_CSS : '' };
 }
 
 // Years that had enough acts early link to /first/ with that year picked. Left
 // out of the page's fingerprint, like the app banner, so <lastmod> holds still.
-const SAW_FIRST_MIN = 3;
+const SAW_FIRST_MIN = 3, UPS_SHOWN = 4;
+const CLIMBS = readJson(path.join(ROOT, 'data/historical/climbs.json'));
+// Only on the pages that have the list, so the others keep their <lastmod>.
+const UPS_CSS = '<style>\n  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }\n</style>\n';
+const ordinal = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
 const EARLY = new Map(readJson(path.join(ROOT, 'first/data.json')).series.flatMap(s => s.eds.map(e => [e[0], e[2].length])));
 function sawFirstLink(id) { return EARLY.get(id) >= SAW_FIRST_MIN ? `<a class="btn ghost" href="/first/#add=${id}">Were you there? See who you saw first</a>` : ''; }
 const SAW_FIRST_LINKS = /<a class="btn ghost" href="\/first\/[^>]*>[^<]*<\/a>/g;
