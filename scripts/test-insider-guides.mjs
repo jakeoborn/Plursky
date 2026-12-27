@@ -36,8 +36,10 @@ const server = http.createServer((q, r) => {
 });
 await new Promise(r => server.listen(0, '127.0.0.1', r));
 const base = `http://127.0.0.1:${server.address().port}`;
-const exe = '/opt/pw-browsers/chromium';
-const browser = await chromium.launch({ ...(existsSync(exe) ? { executablePath: exe } : {}), args: ['--autoplay-policy=no-user-gesture-required'] });
+// CI has no Playwright browser download; use the runner's Chrome, as every
+// other browser gate does.
+const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium', '/opt/pw-browsers/chromium'].find(existsSync);
+const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
 const shown = Object.keys(guides).filter(id => existsSync(path.join(root, 'f', id, 'index.html'))
   && readFileSync(path.join(root, 'f', id, 'index.html'), 'utf8').includes('id="guide-h"'));
 try {
