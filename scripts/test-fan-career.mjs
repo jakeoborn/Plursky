@@ -138,7 +138,7 @@ ok(_histTileLine({ ...EDITIONS[2], unofficialSource: { name: "jambase.com" } }) 
 ok(_histTileLine(EDITIONS[0]) === "2 days · 240 sets", `tile line: ${_histTileLine(EDITIONS[0])}`);
 // Jake, 2026-12-11: "Don't say unofficial". No tile carries the word.
 ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: false, site: "fan.example" } }) === "2 days · 240 sets", "a year scheduled from a fan site says unofficial");
-ok(_histTileLine({ ...EDITIONS[0], unofficialSource: { kind: "fan_timetable", name: "Clashfinder (fan-made)" } }) === "2 days · 240 sets", "a year from a fan timetable says unofficial");
+ok(_histTileLine({ ...EDITIONS[0], unofficialSource: { kind: "fan_timetable", name: "Clashfinder" } }) === "2 days · 240 sets", "a year from a fan timetable says unofficial");
 ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival.example" } }) === "2 days · 240 sets", "a year from the festival's own schedule gains a label");
 
 // ── a tile's big names are the top of its year poster's bill ──

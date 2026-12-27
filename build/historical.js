@@ -216,14 +216,83 @@ function _histMissingList(missing) {
   var parts = missing.map(m => `${m.stage} (${m.when})`);
   return parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
-function _histUnofficialTag(u) {
-  return `from ${u.name}`;
-}
 function pastEditionLine(e) {
-  var what = e.completeness === "lineup_only" ? `${e.counts.artists} artists · ${e.unofficialSource ? _histUnofficialTag(e.unofficialSource) : "set times not verified"}` : `${e.counts.sets} sets · ${e.counts.stages} stages${e.completeness === "selected_stages" ? " · selected stages" : ""}${e.unofficialSource ? ` · ${_histUnofficialTag(e.unofficialSource)}` : ""}`;
-  return `${_histDateRange(e.days)} · ${what}`;
+  var n = (v, one) => `${v} ${one}${v === 1 ? "" : "s"}`;
+  return e.completeness === "lineup_only" ? `${n(e.counts.artists, "act")} · lineup only` : `${n(e.counts.sets, "set")} · ${n(e.counts.stages, "stage")}${e.completeness === "selected_stages" ? " · some stages" : ""}`;
 }
-var PAST_EDITIONS_FOLD = 3;
+function pastEditionCards(editions) {
+  var shown = new Map();
+  var named = (a, rec) => rec && rec.artist && rec.artist.toLowerCase() === a.toLowerCase() ? rec.artist : a;
+  return editions.map((e, i) => {
+    var acts = (e.top || []).map(a => {
+      var rec = getPermanentArtistImage(a);
+      return {
+        name: named(a, rec),
+        rec
+      };
+    });
+    var own = typeof festivalPhotoFor === "function" ? festivalPhotoFor(e.festivalId, e.year) : null;
+    if (own && own.year === e.year) return {
+      e,
+      src: own.src,
+      style: null,
+      names: acts.map(a => a.name)
+    };
+    var last = a => shown.has(a.rec.url) ? shown.get(a.rec.url) : -1;
+    var face = acts.filter(a => a.rec).sort((a, b) => last(a) - last(b))[0];
+    if (!face) return {
+      e,
+      src: "./night-fog.webp",
+      style: null,
+      names: acts.map(a => a.name)
+    };
+    shown.set(face.rec.url, i);
+    return {
+      e,
+      src: face.rec.url,
+      style: artistFaceStyle(face.rec),
+      face: face.name,
+      names: [face, ...acts.filter(a => a !== face)].map(a => a.name)
+    };
+  });
+}
+function _PastEditionCard({
+  card,
+  lead = false,
+  before
+}) {
+  var {
+    e,
+    src,
+    style,
+    face,
+    names
+  } = card;
+  var [failed, setFailed] = React.useState(false);
+  return React.createElement("button", {
+    type: "button",
+    className: `vx-tile pe-card${lead ? " pe-lead" : ""}`,
+    "data-past-year": e.year,
+    "data-card-face": face || undefined,
+    "aria-label": `Look back: ${e.year}, ${_histDateRange(e.days)}, ${pastEditionLine(e)}${names.length ? `, with ${names.join(", ")}` : ""}`,
+    onClick: () => openPastEdition(e.id, before)
+  }, !failed && React.createElement("span", {
+    className: "vx-media",
+    "aria-hidden": "true"
+  }, React.createElement("img", {
+    src: src,
+    alt: "",
+    loading: "lazy",
+    decoding: "async",
+    style: style || undefined,
+    onError: () => setFailed(true)
+  })), React.createElement("span", {
+    className: "vx-text"
+  }, React.createElement("span", {
+    className: "pe-y"
+  }, e.year), names.length > 0 && React.createElement("b", null, lead ? names.join(" · ") : names[0]), React.createElement("span", null, lead ? `${_histShortRange(e.days)} · ${pastEditionLine(e)}` : e.completeness === "lineup_only" ? "Lineup only" : pastEditionLine(e).split(" · ")[0])));
+}
+var PAST_EDITIONS_GRID = 6;
 function PastEditionsSection({
   festivalId
 }) {
@@ -235,117 +304,40 @@ function PastEditionsSection({
     setAll(false);
   }, [festivalId]);
   var before = +(/-(\d{4})$/.exec(festivalId || "") || [])[1] || null;
-  if (!editions.length) return null;
-  var folded = !all && editions.length > PAST_EDITIONS_FOLD + 1;
-  var shown = folded ? editions.slice(0, PAST_EDITIONS_FOLD) : editions;
-  var rest = editions.slice(PAST_EDITIONS_FOLD);
-  var restSpan = rest.length ? rest[rest.length - 1].year === rest[0].year ? `${rest[0].year}` : `${rest[rest.length - 1].year}–${rest[0].year}` : "";
+  var cards = pastEditionCards(editions);
+  if (!cards.length) return null;
+  var [first, ...rest] = cards;
+  var folded = !all && rest.length > PAST_EDITIONS_GRID;
+  var shown = folded ? rest.slice(0, PAST_EDITIONS_GRID - 1) : rest;
   return React.createElement("section", {
-    "aria-labelledby": "past-editions-h",
-    style: {
-      padding: "0 20px"
-    }
+    className: "pe",
+    "aria-labelledby": "past-editions-h"
+  }, React.createElement("div", {
+    className: "pe-h"
   }, React.createElement("h2", {
     id: "past-editions-h",
-    className: "duo-sect",
-    style: {
-      marginBottom: 4
-    }
-  }, "Past editions"), shown.map(e => React.createElement("button", {
-    key: e.id,
-    onClick: () => openPastEdition(e.id, before),
-    style: {
-      width: "100%",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      minHeight: 64,
-      padding: "10px 0",
-      background: "transparent",
-      border: "none",
-      borderBottom: "1px solid var(--line)",
-      color: "var(--ink)",
-      textAlign: "left",
-      fontFamily: "inherit",
-      cursor: "pointer"
-    }
-  }, React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    style: {
-      fontSize: 17,
-      lineHeight: "22px",
-      fontWeight: 600
-    }
-  }, "Look back: ", e.year), React.createElement("div", {
-    style: {
-      fontSize: 13,
-      lineHeight: "18px",
-      color: "var(--text-2)",
-      fontVariantNumeric: "tabular-nums"
-    }
-  }, pastEditionLine(e))), React.createElement("svg", {
-    "aria-hidden": "true",
-    width: "16",
-    height: "16",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "var(--text-3)",
-    strokeWidth: "2",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
-  }, React.createElement("path", {
-    d: "M9 6 L15 12 L9 18"
-  })))), folded && React.createElement("button", {
+    className: "duo-sect"
+  }, "Past editions"), rest.length > 0 && React.createElement("span", null, cards.length, " years, back to ", rest[rest.length - 1].e.year)), React.createElement(_PastEditionCard, {
+    key: first.e.id,
+    card: first,
+    lead: true,
+    before: before
+  }), rest.length > 0 && React.createElement("div", {
+    className: "vx-grid3 pe-grid",
+    role: "group",
+    "aria-label": "Earlier years"
+  }, shown.map(c => React.createElement(_PastEditionCard, {
+    key: c.e.id,
+    card: c,
+    before: before
+  })), folded && React.createElement("button", {
     type: "button",
+    className: "pe-more",
     "data-past-more": true,
-    onClick: () => setAll(true),
     "aria-expanded": "false",
-    style: {
-      width: "100%",
-      display: "flex",
-      alignItems: "center",
-      gap: 12,
-      minHeight: 52,
-      padding: "10px 0",
-      background: "transparent",
-      border: "none",
-      borderBottom: "1px solid var(--line)",
-      color: "var(--ink)",
-      textAlign: "left",
-      fontFamily: "inherit",
-      cursor: "pointer"
-    }
-  }, React.createElement("span", {
-    style: {
-      flex: 1,
-      minWidth: 0,
-      fontSize: 15,
-      lineHeight: "20px",
-      fontWeight: 600
-    }
-  }, "Show all ", editions.length, " years ", React.createElement("span", {
-    style: {
-      fontWeight: 400,
-      color: "var(--text-2)",
-      fontVariantNumeric: "tabular-nums"
-    }
-  }, "· ", rest.length, " more, ", restSpan)), React.createElement("svg", {
-    "aria-hidden": "true",
-    width: "16",
-    height: "16",
-    viewBox: "0 0 24 24",
-    fill: "none",
-    stroke: "var(--text-3)",
-    strokeWidth: "2",
-    strokeLinecap: "round",
-    strokeLinejoin: "round"
-  }, React.createElement("path", {
-    d: "M6 9 L12 15 L18 9"
-  }))));
+    "aria-label": `Show all ${cards.length} years`,
+    onClick: () => setAll(true)
+  }, React.createElement("b", null, "+", rest.length - shown.length), React.createElement("span", null, rest[rest.length - 1].e.year, "–", rest[shown.length].e.year))));
 }
 function PastFestivalsScreen({
   state,
@@ -828,7 +820,7 @@ function _HistLibrary({
     d: "M15 6 L9 12 L15 18"
   }))), React.createElement("div", {
     className: "np-mono hist-bar-sub"
-  }, "Past schedules · every source named")), React.createElement(ScrollBody, {
+  }, "Past schedules")), React.createElement(ScrollBody, {
     style: {
       position: "relative",
       padding: "0 0 94px"
@@ -847,16 +839,16 @@ function _HistLibrary({
     style: {
       marginTop: 2
     }
-  }, first, "–", allYears[0])), React.createElement("div", {
+  }, first, "–", allYears[0])), first && React.createElement("div", {
     className: "np-stamp",
     "aria-hidden": "true"
-  }, "Every", React.createElement("br", null), "source", React.createElement("br", null), "named")), React.createElement("div", {
+  }, "Since", React.createElement("br", null), first)), React.createElement("div", {
     className: "hist-titlebox"
   }, React.createElement("h1", {
     className: "hist-fname hist-libname"
   }, "Past festivals"), React.createElement("p", {
     className: "hist-libintro"
-  }, "Every lineup and set time we could find. Each year names its source.")), res.status === "ready" && React.createElement("dl", {
+  }, "Every lineup and set time we could find.")), res.status === "ready" && React.createElement("dl", {
     className: "hist-stats",
     "data-library-stats": true
   }, React.createElement("div", null, React.createElement("dt", {
@@ -1043,7 +1035,7 @@ var _HIST_METHOD = {
   official_sources: "From the festival's official set-times pages and schedule graphics, checked row by row"
 };
 var _HIST_UNOFFICIAL = {
-  fan_timetable: n => `a fan-made timetable on ${n}`,
+  fan_timetable: n => n,
   press: n => `an article on ${n}`,
   wikipedia: () => "Wikipedia",
   social: n => `a post on ${n}`,
@@ -1848,7 +1840,7 @@ function _HistEdition({
   var ups = React.useMemo(() => _histUps(e, climbRes.status === "ready" && climbRes.data ? climbRes.data[meta.id] : null), [e, climbRes, meta.id]);
   var lineupOnly = meta.completeness === "lineup_only";
   var lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
-  var frozen = meta.unofficialSource ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}` : meta.liveSource ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}`}` : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
+  var frozen = `${meta.unofficialSource || meta.liveSource ? "" : "Official "}${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? " · some stages" : ""}`;
   var view = React.useMemo(() => {
     if (!e) return null;
     var artist = Object.fromEntries(e.artists.map(a => [a.id, a]));
@@ -1992,7 +1984,7 @@ function _HistEdition({
   var byName = (a, b) => a.name.localeCompare(b.name);
   if (e && lineupOnly) {
     var printedDays = e.artists.some(a => (a.appearances || []).some(x => x.day));
-    var note = e.provenance?.unofficial ? `Lineup from ${meta.unofficialSource?.name || "a published source"}.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.` : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
+    var note = e.provenance?.unofficial ? `${e.provenance.source?.scope === "partial" ? "This is only part of the lineup." : "This year has a lineup only."} Set times are not shown.` : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     var list;
     if (query || day === "all" || !printedDays) {
       var hits = e.artists.filter(a => !query || billedNameMatches(a.name, query)).sort(byName);

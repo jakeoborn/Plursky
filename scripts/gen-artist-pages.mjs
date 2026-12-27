@@ -41,7 +41,6 @@ import '../data/artist-key.js';
 import { pageEligible, pageListed, INDEX_MIN_EDITIONS, LIVE_FROM } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { lookback, chartFrame, clockOfNight, nightMinutes, stageFold, yearRange, careerMap, brandContext, runText } from './lib/career-lookback.mjs';
-import { sourceShort } from './historical/unofficial.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = process.cwd();
@@ -83,15 +82,13 @@ const hasPastPage = id => existsSync(path.join(ROOT, 'past', id, 'index.html'));
 const festHref = id => hasFestPage(id) ? `/f/${id}/` : hasPastPage(id) ? `/past/${id}/` : null;
 const festLink = f => { const h = festHref(f.id); return h ? `<a href="${esc(h)}">${esc(f.name)}</a>` : esc(f.name); };
 
-// The library's edition files say where a past year's times came from. A
-// year read from a fan timetable or an article names that source on its row.
+// The library's edition files. Where a past year's times came from is on that
+// year's own page, not on the artist's row (Jake, 2026-12-27).
 const HIST = path.join(ROOT, 'data/historical/editions');
-const viaOf = new Map();
 let LIB_LAST = '';
 for (const fn of readdirSync(HIST).filter(f => f.endsWith('.json'))) {
   const ed = JSON.parse(readFileSync(path.join(HIST, fn), 'utf8'));
   for (const d of ed.days || []) if (d.date > LIB_LAST) LIB_LAST = d.date;
-  if (ed.provenance?.unofficial && ed.provenance.source && ed.sets?.length) viaOf.set(ed.id, sourceShort(ed.provenance.source));
 }
 // The look-back compares only what has been played: rows dated up to the last
 // day the library holds. Read from the data, never from today, so --check
@@ -281,7 +278,7 @@ ${srcLine ? `    <p class="note">${srcLine}</p>\n` : ''}`;
   const yearHead = y => { const n = new Set(byYear.get(y).map(b => b.fest.id)).size; return `<h3>${y}</h3> <span>${n} festival${n === 1 ? '' : 's'}</span>`; };
   const history = [...byYear.keys()].sort((x, y) => y - x).map(y => `${fold ? `    <details class="more yr"><summary>${yearHead(y)}</summary>` : `    <h3>${y}</h3>`}
     <ul class="sets">
-${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
 ${fold ? '    </details>\n' : ''}`).join('');
 
@@ -342,7 +339,7 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${fac
   </div></div>
 </div></div>
 <div class="wrap">
-${seasonHtml}${look}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
+${seasonHtml}${look}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as they were printed at the time. Each year's page lists where its times come from under Sources. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
 </div>
 </main>`;
   return { title, desc, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
@@ -655,7 +652,6 @@ ul.sets li time, ul.sets li .tba { color:var(--text-3); font-size:13px; font-wei
 ul.sets + .note { margin:8px 0 0; font-size:13px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
 .near { display:block; color:var(--text-2); font-size:13px; margin-top:2px; }
-.via { color:var(--text-3); font-size:12px; font-style:italic; }
 dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
 dl.stats div { display:flex; flex-direction:column-reverse; }
 dl.stats dt { color:var(--text-3); font-size:11px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }

@@ -59,9 +59,10 @@ export function sourceDate(edition) {
     return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: null } : null;
   }
   const latest = pv.extractionMethod === 'official_sources';
-  // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
+  // A lineup or timetable read elsewhere claims nothing here: the edition's own
+  // page lists where it was read, under Sources (Jake, 2026-12-27).
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
-    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'From the festival\'s own timetable' : 'From an unofficial source') : latest ? 'From official sources' : 'Official source archived' };
+    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'From the festival\'s own timetable' : null) : latest ? 'From official sources' : 'Official source archived' };
 }
 
 function emptyDaysOf(id, root) {
