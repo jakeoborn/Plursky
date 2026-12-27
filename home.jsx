@@ -727,6 +727,24 @@ function liveAcrossStages() {
 // Only on a REAL festival night (NOW.night): with NOW.day, a clock later
 // than a set's end marked it DONE a week before it played. Inside the night,
 // clock-of-day math is exact (toNightMin folds the small hours in).
+// Saved acts for tonight whose set times the festival has not published. The
+// plan and the plan card sort by clock, so without this they were dropped, and
+// a festival with no set times read "all done" the minute its doors opened.
+function savedUntimedTonight(savedIds) {
+  return NOW.night == null ? [] : activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !a.start && a.day === NOW.night);
+}
+// "6:00 PM" while tonight's music is still hours away, else null. The night's
+// window opens at 8 AM, so at noon the page would otherwise say it is on. Reads
+// tonight's first set, or, without set times, the hour the festival opens.
+function tonightStartsAt() {
+  const n = NOW.night;
+  if (n == null) return null;
+  const first = activeLineup().filter(a => a.day === n && a.start).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
+  const gates = new Date((FESTIVAL_CONFIG.startMs || 0) + (FESTIVAL_CONFIG.utcOffsetHours || 0) * 3600000).toISOString().slice(11, 16);
+  const t = first ? first.start : FESTIVAL_CONFIG.hours?.open || gates;
+  return t && festivalNightDate(n, t).getTime() > Date.now() ? fmt12(t) : null;
+}
+
 function buildTonightsPlan(state) {
   const night = NOW.night;
   if (night == null) return [];
@@ -864,12 +882,12 @@ function PostFestivalRecap({ state, setState }) {
                 return (
                   <button key={a.id} className={`duo-press${i ? " duo-hair" : ""}`}
                     onClick={() => setState({ ...state, tab: "home", artist: a.id })}
-                    aria-label={setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`}
+                    aria-label={setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : !a.start ? `${a.name}, set time not published` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`}
                     style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0", minHeight: 44 }}>
                     <DuoAvatar name={a.name} size={40} />
                     <span style={{ flex: 1, minWidth: 0 }}>
                       <span className="duo-headline duo-name" style={{ display: "block" }}>{actDisplayName(a.name)}</span>
-                      <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 3 }}><span className="np-pair"><span>{stage.name.toUpperCase()}</span><span>{setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span></span></span>
+                      <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 3 }}><span className="np-pair">{(a.start || a.stage) && <span>{stage.name.toUpperCase()}</span>}<span>{setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : !a.start ? "SET TIME NOT PUBLISHED" : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span></span></span>
                     </span>
                   </button>
                 );
@@ -1669,7 +1687,7 @@ function HomeScreen({ state, setState }) {
       onClick: () => setSheet("headliners") },
     isLive && NOW.day > 1 && { id: "lastnight", label: "Last night", icon: icon("M3 12 A9 9 0 1 0 6 5.3 M3 4 V9 H8 M12 7 V12 L15 14"),
       onClick: () => setSheet("lastnight") },
-    isLive && NOW.day < 3 && { id: "upcoming", label: "Coming up", icon: icon("M4 6 H20 V20 H4 Z M4 10 H20 M8 3 V7 M16 3 V7"),
+    isLive && festivalDayNums().includes(NOW.day + 1) && { id: "upcoming", label: "Coming up", icon: icon("M4 6 H20 V20 H4 Z M4 10 H20 M8 3 V7 M16 3 V7"),
       onClick: () => setSheet("upcoming") },
     { id: "basics", label: "Basics", icon: icon("M12 3 A9 9 0 1 0 12 21 A9 9 0 1 0 12 3 M12 11 V16 M12 8 V8.5"),
       onClick: () => setFirstTimerOpen(true) },
@@ -1708,7 +1726,7 @@ function HomeScreen({ state, setState }) {
       sub: isPostFestival ? (savedIds.length ? `${savedIds.length} picked. See who you caught.` : "The artists you came for.") : savedIds.length ? `${savedIds.length} picked. Find more.` : "Find the artists you came for.",
       onClick: () => setState({ ...state, tab: "lineup" }) },
     { id: "night", title: ["Follow", "your night."], aria: isPostFestival ? "Follow your night: open your recap" : "Follow your night: open my night",
-      sub: isPostFestival ? "How your weekend went." : isLive ? "Now, next, and every stage." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
+      sub: isPostFestival ? "How your weekend went." : isLive && !tba ? "Now, next, and every stage." : isLive && savedIds.length ? "Who you saved for tonight." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
       onClick: () => isPostFestival ? setState({ ...state, tab: "recap" }) : setSheet("night") },
     { id: "playlist", title: ["Build your", "playlist."], aria: "Build your playlist: open Music",
       sub: "Take the music with you.", onClick: () => setState({ ...state, tab: "spotify" }) },
@@ -1716,8 +1734,11 @@ function HomeScreen({ state, setState }) {
       sub: "Keep your festival photos together.", onClick: () => setState({ ...state, tab: "memories" }) },
   ];
   const utilityLinks = essentials.map(({ id, label, sub, onClick, href }) => ({ id, label: label.toUpperCase(), sub: sub ? sub.toUpperCase() : null, onClick, href }));
+  const startsAt = isLive ? tonightStartsAt() : null;
   const claim = isLive
-    ? <NpClaim eyebrow={`${liveCount} LIVE NOW / NO SETS SAVED`} title="ONE SET. YOUR WHOLE NIGHT." body="Nothing saved yet. Pick an act that's on now, or the next one up." action="FIND A SET NOW" onAction={() => setState({ ...state, tab: "lineup" })} />
+    ? <NpClaim eyebrow={tba ? "SET TIMES NOT OUT YET / NO SETS SAVED" : startsAt ? `FIRST SET ${startsAt} / NO SETS SAVED` : `${liveCount} LIVE NOW / NO SETS SAVED`} title="ONE SET. YOUR WHOLE NIGHT."
+        body={tba ? "Nothing saved yet. Start with who's playing tonight. Set times land here if the festival publishes them." : startsAt ? "Nothing saved yet. Pick who you want to see tonight." : "Nothing saved yet. Pick an act that's on now, or the next one up."}
+        action={tba || startsAt ? "SEE TONIGHT'S LINEUP" : "FIND A SET NOW"} onAction={() => setState({ ...state, tab: "lineup" })} />
     : <NpClaim eyebrow={`NO SETS SAVED / ${bill} ON THE BILL`} title="ONE SET. YOUR WHOLE NIGHT."
         body={tba ? "No sets saved yet. Start with one artist. Set times land here when they're published." : "No sets saved yet. Start with one artist. Then make the festival yours."}
         action="FIND YOUR FIRST SET" onAction={() => setState({ ...state, tab: "lineup" })} />;
@@ -1747,7 +1768,7 @@ function HomeScreen({ state, setState }) {
       {isPostFestival
         ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
         : isLive
-          ? <NpStrip status={duoNightLabel().toUpperCase()} fold="YOUR NIGHT IS ON" foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
+          ? <NpStrip status={duoNightLabel().toUpperCase()} fold={startsAt ? `STARTS ${startsAt}` : "YOUR NIGHT IS ON"} foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
           : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
 
       {isPostFestival && (
@@ -2123,6 +2144,25 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
     .sort((x, y) => x.t - y.t)[0] || {}).a || null;
   const set = live || next;
   const open = (id) => setState({ ...state, artist: id });
+  const untimed = live ? [] : savedUntimedTonight(savedIds);
+  if (untimed.length && (!set || set.day !== NOW.night)) {
+    return (
+      <section style={{ padding: "0 20px" }}>
+        <div className="duo-card" data-duo-plan-untimed style={{ padding: 16 }}>
+          <DuoSect title="Your plan" right={<span className="duo-label duo-ink3">Tonight</span>} />
+          <p className="duo-body duo-ink2" style={{ margin: "10px 0 6px" }}>The festival hasn't published set times yet. You saved:</p>
+          {untimed.slice(0, 4).map((a, i) => (
+            <button key={a.id} className={`duo-press${i ? " duo-hair" : ""}`} onClick={() => open(a.id)}
+              style={{ display: "flex", alignItems: "center", gap: 12, padding: "8px 0", minHeight: 44 }}>
+              <DuoAvatar name={a.name} size={36} />
+              <span className="duo-headline duo-name" style={{ flex: 1, minWidth: 0 }}>{actDisplayName(a.name)}</span>
+            </button>
+          ))}
+          <button className="duo-btn pri" style={{ width: "100%", marginTop: 10 }} onClick={() => setState(s => ({ ...s, tab: "lineup" }))}>{untimed.length > 4 ? `See all ${untimed.length} in the lineup` : "Browse lineup"}</button>
+        </div>
+      </section>
+    );
+  }
   if (!set) {
     return (
       <section style={{ padding: "0 20px" }}>
@@ -2411,6 +2451,7 @@ function TonightsPlan({ plan, state, setState }) {
     : `${tightN} tight transition${tightN > 1 ? "s" : ""} · check leave-by times`;
   const [resolverOpen, setResolverOpen] = React.useState(false);
   const [splitPair, setSplitPair] = React.useState(null);
+  const untimed = savedUntimedTonight(savedInLineup(state.saved));
   return (
     <>
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: 10 }}>
@@ -2420,9 +2461,9 @@ function TonightsPlan({ plan, state, setState }) {
 
       {plan.length === 0 ? (
         <div className="duo-well" style={{ padding: "20px 16px", textAlign: "center" }}>
-          <div className="duo-headline">No sets saved for tonight</div>
+          <div className="duo-headline">{untimed.length ? "Set times aren't out yet" : "No sets saved for tonight"}</div>
           <div className="duo-body-s duo-ink2" style={{ marginTop: 4, fontWeight: 400 }}>
-            Tap + on any set in the Lineup to add it.
+            {untimed.length ? `Saved for tonight: ${untimed.map(a => actDisplayName(a.name)).join(", ")}.` : "Tap + on any set in the Lineup to add it."}
           </div>
         </div>
       ) : (

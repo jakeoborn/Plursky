@@ -4050,7 +4050,6 @@ function _computeNow() {
     .sort((a, b) => absMs(a.day, a.start) - absMs(b.day, b.start))[0]
     || null;
 
-  const day = currentArtist?.day || nextArtist?.day || 1;
   const elapsedMin = currentArtist
     ? Math.max(0, Math.floor((utcNow - absMs(currentArtist.day, currentArtist.start)) / 60000))
     : 0;
@@ -4063,6 +4062,10 @@ function _computeNow() {
   const cfgNow = (typeof window !== "undefined" && window.FESTIVAL_CONFIG) || FESTIVAL_CONFIG;
   const nightNum = Object.keys(cfgNow.dayDates || {}).map(Number)
     .find(n => _nightWindowFlags(n, utcNow).isLive);
+  // No set on and none ahead: set times unpublished, or the last night's music
+  // is over. The night running now still names the day. Falling straight to 1
+  // opened night 2 of a festival without set times on night 1.
+  const day = currentArtist?.day || nextArtist?.day || nightNum || 1;
   _nowCache = { day, night: nightNum == null ? null : nightNum, time: timeStr,
     currentArtistId: currentArtist?.id || null, nextArtistId: nextArtist?.id || null, elapsedMin,
     liveIds: liveNow.map(a => a.id) };
