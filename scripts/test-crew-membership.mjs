@@ -135,7 +135,10 @@ try {
   await page.getByRole("button", { name: /START CREW/ }).click();
   assert.equal(await page.evaluate(() => sbCrewSendCode()), "CREW12", "coming back turns sending on again");
   assert.equal(await page.evaluate(() => _crewShareActive()), false, "but not the stage share");
+  const ending = `[BEACON edc-lv-2026 kinetic ${now - 15 * 60e3 - 7}]`;
+  await page.evaluate(body => { window.__posted = []; window._sbCrewInsertRaw = async () => ({ error: { message: "Failed to fetch" } }); sbOutboxAdd({ type: "crew_msg", code: "CREW12", pid: "p_me", name: "Bo", body }); }, ending);
   await page.getByRole("button", { name: "LEAVE", exact: true }).click();
+  assert.ok(await page.evaluate(b => sbOutboxList().some(e => e.body === b), ending), "an ending still waiting is kept on the next Leave");
   await go("me");
   assert.equal(await inCrew(), false, "a reload does not rejoin a crew you left");
   assert.deepEqual(errors, [], "no page errors");

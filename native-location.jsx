@@ -4,7 +4,7 @@
 // (LocationPlugin.swift), so every caller stays as it is and iOS asks once, for
 // Plursky. The web, and an app build without the plugin, keep the browser's own.
 function plurskyNativeGeolocation(plugin) {
-  const watches = new Map();   // id → { ok, no, precise, timeout, wait, heard }
+  const watches = new Map();   // id → { ok, no, precise, timeout, maxAge, wait, heard }
   let nextId = 1, last = null, heard = false, started = false;
   let on = "";   // "", "coarse" or "precise": what the plugin was last asked for
   const err = (code, message) => ({ code, message, PERMISSION_DENIED: 1, POSITION_UNAVAILABLE: 2, TIMEOUT: 3 });
@@ -21,7 +21,10 @@ function plurskyNativeGeolocation(plugin) {
     plugin.addListener("position", p => {
       const { timestamp, ...c } = p;
       last = { coords: { altitude: null, altitudeAccuracy: null, heading: null, speed: null, ...c }, timestamp };
-      for (const w of [...watches.values()]) { heardFix(w); tell(w.ok, last); }
+      // iOS may start with where the phone was a while ago; a caller waits for a
+      // fix as new as it asked for, give or take ten seconds.
+      const age = Date.now() - timestamp;
+      for (const w of [...watches.values()]) if (age <= Math.max(w.maxAge, 10000)) { heardFix(w); tell(w.ok, last); }
     });
     plugin.addListener("error", e => { for (const w of [...watches.values()]) { heardFix(w); tell(w.no, err(e.code, e.message)); } });
   };
@@ -37,7 +40,7 @@ function plurskyNativeGeolocation(plugin) {
   const recent = o => last && o?.maximumAge > 0 && Date.now() - last.timestamp <= o.maximumAge ? last : null;
   const watchPosition = (ok, no, o) => {
     listen();
-    const id = nextId++, w = { ok, no, precise: !!o?.enableHighAccuracy, timeout: o?.timeout, wait: null, heard: false };
+    const id = nextId++, w = { ok, no, precise: !!o?.enableHighAccuracy, timeout: o?.timeout, maxAge: o?.maximumAge || 0, wait: null, heard: false };
     watches.set(id, w);
     if (started) arm(w);
     const seen = recent(o);

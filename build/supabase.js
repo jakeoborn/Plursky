@@ -3813,7 +3813,10 @@ function _beaconEndBody(b) {
 }
 function _withdrawBeacons(code) {
   var mine = _myBeacons().filter(b => b.code === code);
-  var waiting = _outAll().filter(e => e.type === "crew_msg" && e.code === code && _parseBeacon(e.body));
+  var waiting = _outAll().filter(e => {
+    var p = e.type === "crew_msg" && e.code === code && _parseBeacon(e.body);
+    return p && Date.now() < p.ts + BEACON_TTL_MS;
+  });
   var going = _outLines.has(code);
   for (var e of waiting) sbOutboxRemove(e.id);
   var _loop3 = function (b) {

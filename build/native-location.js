@@ -59,7 +59,8 @@ function plurskyNativeGeolocation(plugin) {
         },
         timestamp
       };
-      for (var w of [...watches.values()]) {
+      var age = Date.now() - timestamp;
+      for (var w of [...watches.values()]) if (age <= Math.max(w.maxAge, 10000)) {
         heardFix(w);
         tell(w.ok, last);
       }
@@ -91,6 +92,7 @@ function plurskyNativeGeolocation(plugin) {
         no,
         precise: !!o?.enableHighAccuracy,
         timeout: o?.timeout,
+        maxAge: o?.maximumAge || 0,
         wait: null,
         heard: false
       };

@@ -51,6 +51,10 @@ b.g.getCurrentPosition(() => one++, null, { maximumAge: 0 }); b.say("started"); 
 assert.equal(one, 2, "one answer"); assert.equal(b.calls.at(-1), "stop");
 let late; b.g.getCurrentPosition(() => {}, e => { late = e.code; }, { timeout: 30 }); b.say("started"); await wait(60);
 assert.equal(late, 3, "no fix in time is a timeout"); assert.equal(b.calls.at(-1), "stop");
+const old = []; const h = b.g.watchPosition(p => old.push(p.timestamp), null, { maximumAge: 3600e3 }); let fresh = 0;
+b.g.getCurrentPosition(() => fresh++, null, {}); b.fix({ timestamp: Date.now() - 1800e3 });
+assert.deepEqual([old.length, fresh], [1, 0], "an old first fix goes only to a caller that takes one that old");
+b.fix(); assert.equal(fresh, 1); b.g.clearWatch(h);
 let no; b.g.getCurrentPosition(() => {}, e => { no = e.code; }, {}); b.say("error", { code: 1, message: "denied" });
 assert.equal(no, 1, "a denial is code 1");
 

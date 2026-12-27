@@ -3155,7 +3155,8 @@ function sbBeaconNote(code, body, sent = true) {
 function _beaconEndBody(b) { return _formatBeaconBody(b.stageId, b.festivalId, b.ts - BEACON_TTL_MS); }
 function _withdrawBeacons(code) {
   const mine = _myBeacons().filter(b => b.code === code);
-  const waiting = _outAll().filter(e => e.type === "crew_msg" && e.code === code && _parseBeacon(e.body));
+  // Only live ones: an ending still waiting for signal has to go out.
+  const waiting = _outAll().filter(e => { const p = e.type === "crew_msg" && e.code === code && _parseBeacon(e.body); return p && Date.now() < p.ts + BEACON_TTL_MS; });
   const going = _outLines.has(code); // one of them may be on its way right now
   for (const e of waiting) sbOutboxRemove(e.id);
   for (const b of mine) {
