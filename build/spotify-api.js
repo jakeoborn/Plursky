@@ -621,18 +621,7 @@ function _spotifyRedirectUri() {
   return _isNativeApp() ? SPOTIFY_REDIRECT_NATIVE : SPOTIFY_REDIRECT_WEB;
 }
 var SPOTIFY_REDIRECT = SPOTIFY_REDIRECT_WEB;
-var SPOTIFY_SCOPES = "user-top-read user-read-recently-played user-library-read user-read-private user-read-email user-follow-read playlist-read-private";
-var STAGE_GENRES = {
-  kinetic: ["big room", "progressive house", "electro house", "edm", "dutch", "future house", "pop dance"],
-  cosmic: ["melodic bass", "future bass", "breakbeat", "big beat", "melodic", "indie electronic"],
-  circuit: ["techno", "melodic techno", "minimal techno", "industrial techno", "dark techno", "detroit techno"],
-  neon: ["house", "deep house", "afro house", "acid house", "organic house", "microhouse"],
-  quantum: ["trance", "psytrance", "uplifting trance", "vocal trance", "progressive trance", "goa"],
-  stereo: ["tech house", "bass house", "slap house", "uk house", "underground"],
-  bionic: ["indie dance", "nu disco", "french house", "electro", "uk garage", "disco"],
-  basspod: ["dubstep", "riddim", "uk bass", "brostep", "drum and bass", "dnb", "liquid dnb", "bass music"],
-  waste: ["hardstyle", "hardcore", "uptempo", "hard dance", "gabber", "rawstyle"]
-};
+var SPOTIFY_SCOPES = "user-top-read user-follow-read user-library-read";
 function _randString(n) {
   var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
   var out = "";
@@ -795,10 +784,7 @@ async function _spotifyExchangeCode(code, redirectUri) {
         localStorage.setItem("spotify_profile", JSON.stringify({
           id: p.id,
           name: p.display_name || null,
-          email: p.email || null,
-          image: p.images?.[0]?.url || null,
-          country: p.country || null,
-          product: p.product || null
+          image: p.images?.[0]?.url || null
         }));
       }
     } catch {}
@@ -948,14 +934,33 @@ function startSpotifyAuth() {
     _spotifyDebugToast("Spotify connect failed: " + (err && err.message ? err.message : "unknown"), "#9b1c1c");
   });
 }
-function disconnectSpotify(setState, state) {
-  ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_profile", "spotify_auth_scopes"].forEach(k => localStorage.removeItem(k));
-  setState({
-    ...state,
+var _SPOTIFY_DATA_KEYS = ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_profile", "spotify_auth_scopes", "spotify_matched_ids_v1", "spotify_matched_v1", "spotify_top_artists_v1", "spotify_artist_data_v1", "preview_urls_v1"];
+function disconnectSpotify(setState) {
+  for (var k of _SPOTIFY_DATA_KEYS) {
+    try {
+      localStorage.removeItem(k);
+    } catch {}
+  }
+  setState(s => ({
+    ...s,
     spotifyConnected: false,
     spotifyProfile: null
-  });
+  }));
 }
+function _dropOldSpotifyData() {
+  try {
+    for (var k of ["spotify_matched_v1", "spotify_top_artists_v1", "spotify_artist_data_v1", "preview_urls_v1"]) localStorage.removeItem(k);
+    var p = JSON.parse(localStorage.getItem("spotify_profile") || "null");
+    if (p && ("email" in p || "country" in p || "product" in p)) {
+      localStorage.setItem("spotify_profile", JSON.stringify({
+        id: p.id,
+        name: p.name || null,
+        image: p.image || null
+      }));
+    }
+  } catch {}
+}
+if (typeof window !== "undefined") _dropOldSpotifyData();
 async function getValidToken() {
   var token = localStorage.getItem("spotify_token");
   var expires = localStorage.getItem("spotify_expires");
@@ -1011,40 +1016,13 @@ async function ensureSpotifyProfile() {
     var prof = {
       id: p.id,
       name: p.display_name || null,
-      email: p.email || null,
-      image: p.images?.[0]?.url || null,
-      country: p.country || null,
-      product: p.product || null
+      image: p.images?.[0]?.url || null
     };
     localStorage.setItem("spotify_profile", JSON.stringify(prof));
     return prof;
   } catch {
     return null;
   }
-}
-var _ELECTRONIC_HINTS = ["electronic", "dance", "edm", "house", "techno", "trance", "dubstep", "bass", "garage", "hardstyle", "breakbeat", "trap", "electro", "club", "rave", "tech", "ambient", "downtempo", "progressive", "jungle", "phonk", "riddim", "dnb", "drum and bass", "drum & bass", "psytrance", "synthwave", "moombahton", "nu-disco", "disco", "hardcore", "dance-pop"];
-function _isElectronicArtist(a) {
-  var gs = a?.genres || [];
-  if (gs.length === 0) return false;
-  return gs.some(g => {
-    var lower = String(g).toLowerCase();
-    return _ELECTRONIC_HINTS.some(k => lower.includes(k));
-  });
-}
-function _pickArtistMatch(items, ln) {
-  if (!items || items.length === 0) return null;
-  var byPop = arr => [...arr].sort((a, b) => (b.popularity || 0) - (a.popularity || 0));
-  var exact = items.filter(a => a.name.toLowerCase() === ln);
-  if (exact.length) {
-    var elec = exact.filter(_isElectronicArtist);
-    return (elec.length ? byPop(elec) : byPop(exact))[0];
-  }
-  var partial = items.filter(a => a.name.toLowerCase().includes(ln) || ln.includes(a.name.toLowerCase()));
-  if (partial.length) {
-    var _elec = partial.filter(_isElectronicArtist);
-    return (_elec.length ? byPop(_elec) : byPop(partial))[0];
-  }
-  return null;
 }
 async function fetchFollowedEdcArtists(savedIds) {
   var token = await getValidToken();
@@ -1196,156 +1174,12 @@ async function fetchSpotifyTopArtists(onProgress) {
         }
       }
     };
-    await Promise.all([pull("https://api.spotify.com/v1/me/player/recently-played?limit=50", "recent", 60), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=0", "saved", 40), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=50", "saved", 35), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=100", "saved", 30), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=150", "saved", 25), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=200", "saved", 20), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=250", "saved", 15), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=300", "saved", 12), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=350", "saved", 10), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=400", "saved", 8), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=450", "saved", 6), pullFollowing()]);
-    _progress("SCANNING PLAYLISTS");
-    var _storedScopes = (() => {
-      try {
-        return localStorage.getItem("spotify_auth_scopes") || "";
-      } catch {
-        return "";
-      }
-    })();
-    var _missingScopeRecord = _storedScopes !== "" && !_storedScopes.includes("playlist-read-private");
-    var _playlistCount = 0;
-    var _playlistScanOk = _missingScopeRecord ? false : false;
-    var fetchPlaylistsWithRetry = async url => {
-      var _loop2 = async function () {
-          var r = await fetch(url, {
-            headers: {
-              Authorization: "Bearer " + token
-            }
-          });
-          if (r.status !== 429) return {
-            v: r
-          };
-          var retryAfter = parseInt(r.headers.get("Retry-After") || "2");
-          var wait = Math.min(retryAfter * 1000, 4000) + attempt * 500;
-          if (attempt < 2) await new Promise(res => setTimeout(res, wait));
-        },
-        _ret2;
-      for (var attempt = 0; attempt < 3; attempt++) {
-        _ret2 = await _loop2();
-        if (_ret2) return _ret2.v;
-      }
-      return null;
-    };
-    try {
-      var allPlaylists = [];
-      var plOffset = 0;
-      while (true) {
-        var plRes = await fetchPlaylistsWithRetry(`https://api.spotify.com/v1/me/playlists?limit=50&offset=${plOffset}`);
-        if (!plRes || !plRes.ok) break;
-        _playlistScanOk = true;
-        var plData = await plRes.json();
-        var items = (plData.items || []).filter(p => p?.id);
-        allPlaylists.push(...items);
-        if (items.length < 50 || !plData.next) break;
-        plOffset += 50;
-      }
-      _playlistCount = allPlaylists.length;
-      var fetchPl = async pl => {
-        try {
-          var offset = 0;
-          while (true) {
-            var tr = await fetchPlaylistsWithRetry(`https://api.spotify.com/v1/playlists/${pl.id}/tracks?limit=100&offset=${offset}`);
-            if (!tr || !tr.ok) break;
-            var td = await tr.json();
-            var _items = td.items || [];
-            _items.forEach(item => {
-              (item.track?.artists || []).forEach(a => {
-                if (!a?.id || seen.has(a.id)) return;
-                seen.add(a.id);
-                extras.push({
-                  id: a.id,
-                  name: a.name,
-                  genres: [],
-                  _score: 25,
-                  _source: "playlist"
-                });
-              });
-              var title = item.track?.name || "";
-              var rxMatch = title.match(/\(\s*([^)]+?)\s+(?:Remix|Edit|Mix|Rework|Bootleg|Flip|VIP)\s*\)/i) || title.match(/\[\s*([^\]]+?)\s+(?:Remix|Edit|Mix|Rework|Bootleg|Flip|VIP)\s*\]/i) || title.match(/\s[-–—]\s+([^-–—]+?)\s+(?:Remix|Edit|Mix|Rework|Bootleg|Flip|VIP)\s*$/i);
-              if (rxMatch) {
-                var remixerRaw = rxMatch[1].trim();
-                remixerRaw.split(/\s*[&,]\s*|\s+(?:x|vs\.?)\s+/i).forEach(rName => {
-                  var n = rName.trim();
-                  if (!n || seen.has("remix_" + n.toLowerCase())) return;
-                  seen.add("remix_" + n.toLowerCase());
-                  extras.push({
-                    id: "remix_" + n.toLowerCase(),
-                    name: n,
-                    genres: [],
-                    _score: 20,
-                    _source: "playlist"
-                  });
-                });
-              }
-            });
-            if (_items.length < 100 || !td.next) break;
-            offset += 100;
-          }
-        } catch {}
-      };
-      for (var i = 0; i < allPlaylists.length; i += 6) {
-        _progress(`PLAYLIST ${Math.min(i + 6, allPlaylists.length)}/${allPlaylists.length}`);
-        await Promise.all(allPlaylists.slice(i, i + 6).map(fetchPl));
-      }
-    } catch {}
+    await Promise.all([pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=0", "saved", 40), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=50", "saved", 35), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=100", "saved", 30), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=150", "saved", 25), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=200", "saved", 20), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=250", "saved", 15), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=300", "saved", 12), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=350", "saved", 10), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=400", "saved", 8), pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=450", "saved", 6), pullFollowing()]);
     var result = [...top, ...extras];
-    result._playlistCount = _playlistCount;
-    result._playlistScanOk = _playlistScanOk;
-    var cache = {};
-    result.forEach(a => {
-      if (a.name) cache[a.name.toLowerCase()] = {
-        score: a._score || 0,
-        playCount: Math.round((a._score || 0) / 3),
-        source: a._source || "top"
-      };
-    });
-    window._spotifyArtistCache = cache;
     return result;
   } catch {
     return [];
   }
-}
-async function fetchPreviewUrl(artistName) {
-  if (nameLookupHeld(artistName)) return null;
-  artistName = typeof _lookupName === "function" ? _lookupName(artistName) : artistName;
-  var cacheKey = "preview_urls_v1";
-  var cached = _prunePreviewCache()[artistName.toLowerCase()];
-  if (cached) return cached;
-  var _cachePreview = result => {
-    if (!_previewPlayable(result)) return null;
-    try {
-      var _cached = _prunePreviewCache();
-      _cached[artistName.toLowerCase()] = result;
-      localStorage.setItem(cacheKey, JSON.stringify(_cached));
-    } catch {}
-    return result;
-  };
-  var token = localStorage.getItem("spotify_token");
-  var firstWord = artistName.toLowerCase().split(" ")[0];
-  if (token) {
-    try {
-      var q = encodeURIComponent(artistName);
-      var res = await fetch(`https://api.spotify.com/v1/search?q=${q}&type=track&limit=10`, {
-        headers: {
-          Authorization: `Bearer ${token}`
-        }
-      });
-      if (res.ok) {
-        var data = await res.json();
-        var tracks = data.tracks?.items || [];
-        var first = tracks.find(t => t.preview_url && t.artists.some(a => a.name.toLowerCase().includes(firstWord))) || tracks.find(t => t.preview_url);
-        if (first) return _cachePreview({
-          url: first.preview_url,
-          name: first.name,
-          source: "spotify"
-        });
-      }
-    } catch {}
-  }
-  return null;
 }
 function matchLineupArtists(spotifyArtists) {
   if (!spotifyArtists?.length) return [];
@@ -1362,79 +1196,10 @@ function matchLineupArtists(spotifyArtists) {
   });
   return result;
 }
-function analyzeGenres(spotifyArtists) {
-  var counts = {};
-  spotifyArtists.forEach(artist => {
-    (artist.genres || []).forEach(g => {
-      counts[g] = (counts[g] || 0) + 1;
-    });
-  });
-  var stageScores = {};
-  STAGES.forEach(s => {
-    stageScores[s.id] = 0;
-  });
-  Object.entries(counts).forEach(([genre, count]) => {
-    Object.entries(STAGE_GENRES).forEach(([sid, keywords]) => {
-      if (keywords.some(k => genre.includes(k))) {
-        stageScores[sid] = (stageScores[sid] || 0) + count;
-      }
-    });
-  });
-  var maxScore = Math.max(...Object.values(stageScores), 1);
-  var topGenres = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([genre, count]) => ({
-    genre,
-    count
-  }));
-  var stageRecs = Object.entries(stageScores).filter(([, score]) => score > 0).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([id, score]) => ({
-    stage: STAGES.find(s => s.id === id),
-    pct: Math.round(score / maxScore * 100)
-  }));
-  return {
-    topGenres,
-    stageRecs
-  };
-}
-function getDiscoveries(spotifyArtists, matched, savedIds, max = 8) {
-  if (!spotifyArtists?.length) return [];
-  var matchedIds = new Set((matched || []).map(a => a._realId || a.id));
-  var savedSet = new Set(savedIds || []);
-  var stageProfile = {};
-  STAGES.forEach(s => {
-    stageProfile[s.id] = 0;
-  });
-  spotifyArtists.forEach(a => {
-    (a.genres || []).forEach(g => {
-      Object.entries(STAGE_GENRES).forEach(([sid, kws]) => {
-        if (kws.some(k => g.includes(k))) stageProfile[sid] += 1;
-      });
-    });
-  });
-  var total = Math.max(1, Object.values(stageProfile).reduce((a, b) => a + b, 0));
-  var ranked = Object.entries(stageProfile).sort((a, b) => b[1] - a[1]);
-  var topStageId = ranked[0]?.[1] > 0 ? ranked[0][0] : null;
-  var scored = ARTISTS.filter(a => !matchedIds.has(a.id) && !savedSet.has(a.id) && a.tier >= 2).map(a => {
-    var stageWeight = (stageProfile[a.stage] || 0) / total;
-    var tierBonus = a.tier * 0.5;
-    var stage = STAGES.find(s => s.id === a.stage);
-    var stageShort = stage?.short || stage?.name || a.stage;
-    var reason;
-    if (a.stage === topStageId && stageWeight > 0) reason = `Your top stage · ${stageShort}`;else if (stageWeight > 0) reason = `Matches your ${stageShort} taste`;else reason = null;
-    return {
-      artist: {
-        ...a,
-        _reason: reason
-      },
-      score: stageWeight * 100 + tierBonus
-    };
-  });
-  var meaningful = scored.filter(s => s.artist._reason);
-  return meaningful.sort((a, b) => b.score - a.score).slice(0, max).map(s => s.artist);
-}
 Object.assign(window, {
   startSpotifyAuth,
   ensureSpotifyProfile,
   getSpotifyProfileSync,
-  fetchPreviewUrl,
   connectAppleMusic,
   disconnectAppleMusic,
   createAppleMusicPlaylist,

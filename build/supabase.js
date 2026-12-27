@@ -41,23 +41,6 @@ async function logPaywallEvent(event, fields, waitMs = 0) {
   }
   return Promise.race([send, new Promise(res => setTimeout(() => res(false), waitMs))]);
 }
-async function sbSignInWithSpotify() {
-  if (!_sb) return {
-    error: "Supabase not configured"
-  };
-  var {
-    error
-  } = await _sb.auth.signInWithOAuth({
-    provider: "spotify",
-    options: {
-      scopes: "user-top-read user-read-recently-played user-library-read user-read-private user-read-email user-follow-read playlist-read-private",
-      redirectTo: window.location.origin
-    }
-  });
-  return {
-    error: error?.message || null
-  };
-}
 async function _sha256Hex(s) {
   var enc = new TextEncoder().encode(s);
   var buf = await (window.crypto.subtle || window.crypto.webkitSubtle).digest("SHA-256", enc);
@@ -321,28 +304,6 @@ function sbOnAuthChange(cb) {
     cb(event, user || null, session);
     if (!theirs) return;
     if (user) _finishAppleName(user);
-    if (event === "SIGNED_IN" && session?.provider_token) {
-      try {
-        localStorage.setItem("spotify_token", session.provider_token);
-        localStorage.setItem("spotify_expires", String(Date.now() + 3600000));
-        if (session.provider_refresh_token) localStorage.setItem("spotify_refresh_token", session.provider_refresh_token);
-        fetch("https://api.spotify.com/v1/me", {
-          headers: {
-            Authorization: "Bearer " + session.provider_token
-          }
-        }).then(r => r.ok ? r.json() : null).then(p => {
-          if (!p) return;
-          localStorage.setItem("spotify_profile", JSON.stringify({
-            id: p.id,
-            name: p.display_name || null,
-            email: p.email || null,
-            image: p.images?.[0]?.url || null,
-            country: p.country || null,
-            product: p.product || null
-          }));
-        }).catch(() => {});
-      } catch {}
-    }
     if (event === "SIGNED_IN") {
       try {
         var meta = session?.user?.user_metadata;
@@ -422,10 +383,7 @@ async function sbPush(artistIds, tries = 0) {
   var unsorted = [...new Set([...(serverMeta.unsorted_saved || []), ..._freshList(server)])];
   if (unsorted.length) row.meta.unsorted_saved = unsorted;
   row.meta.sorted_at = row.updated_at;
-  try {
-    var raw = localStorage.getItem("spotify_profile");
-    if (raw) row.meta.spotify = JSON.parse(raw);
-  } catch {}
+  delete row.meta.spotify;
   var momentRemoved = {};
   try {
     momentRemoved = _mergeMomentTombstones(serverMeta.moment_removed, _readMomentTombstones());
@@ -476,7 +434,7 @@ var _pageUser = (() => {
 })();
 function _isPersonal(key) {
   if (key.startsWith("plursky_plus_")) return false;
-  return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key)) || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_scan_seen_v1", "am_native_connected_v1"].includes(key);
+  return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key)) || ["plursky_outbox_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_scan_seen_v1", "am_native_connected_v1"].includes(key);
 }
 function _storedKeys() {
   var out = [];
@@ -1187,12 +1145,12 @@ async function sbGetArtistSaveCounts(artistIds) {
   return result;
 }
 var _STORAGE_KEY_CLASSES = {
-  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
+  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
   setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
   secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_left_v1", "plursky_find_me_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
-  cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
+  cache: ["artist_images_v*", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
   internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1"]
 };
 var _EXPORTED_CLASSES = ["mine", "setting"];
@@ -1338,12 +1296,6 @@ function AccountCard({
     sbGetUser().then(setSbUser);
     return sbOnAuthChange((event, user, session) => {
       setSbUser(user);
-      if (event === "SIGNED_IN" && session?.provider_token) {
-        setState(st => ({
-          ...st,
-          spotifyConnected: true
-        }));
-      }
       if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user).catch(() => {}), 0);
     });
   }, [configured]);
@@ -6026,7 +5978,6 @@ Object.assign(window, {
   sbUploadMomentMedia,
   sbDownloadMomentMedia,
   AccountCard,
-  sbSignInWithSpotify,
   sbSignInWithApple,
   sbDeleteAccount,
   sbSignOut,

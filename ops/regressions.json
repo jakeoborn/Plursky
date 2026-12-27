@@ -273,6 +273,11 @@
   {"id": "escape-top", "commit": "this change", "what": "Escape did nothing on the Plursky+, offline map, schedule update, import review and check-in sheets", "guards": ["test:test-past-breakages"]},
   {"id": "share-twice", "commit": "this change", "what": "closing the iPhone share sheet on a crew picture, recap video, calendar or data export opened a second one", "guards": ["test:test-past-breakages"]},
   {"id": "crew-ink", "commit": "this change", "what": "Leave and the totem note on the crew card were nearly invisible, and its buttons were small", "guards": ["test:test-crew-membership"]},
-  {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]}
+  {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]},
+  {"id": "spotify-wrapped", "commit": "this change", "what": "the recap story used Spotify's trademark, Wrapped, as its own name", "guards": ["test:test-spotify-policy"]},
+  {"id": "spotify-stats-kept", "commit": "this change", "what": "Spotify's popularity, follower and genre numbers were kept with no end date and turned into scores", "guards": ["test:test-spotify-policy"]},
+  {"id": "spotify-disconnect", "commit": "this change", "what": "Disconnect Spotify left the matched artists and artist data on the phone, and the profile with its email in the account", "guards": ["test:test-spotify-policy"]},
+  {"id": "spotify-played-count", "commit": "this change", "what": "a recap video could state a Spotify play count that nobody had measured", "guards": ["test:test-spotify-policy"]},
+  {"id": "spotify-face-crop", "commit": "this change", "what": "Spotify artist pictures were cropped to circles in lists", "guards": ["test:test-spotify-image-compliance"]}
  ]
 }

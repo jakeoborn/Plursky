@@ -208,20 +208,6 @@ async function logPaywallEvent(event, fields, waitMs = 0) {
 }
 
 // ── Auth ──────────────────────────────────────────────────────
-// Sign in with Spotify via Supabase OAuth — requires Spotify enabled in
-// Supabase Dashboard → Auth → Providers. See SQL comment above for setup.
-async function sbSignInWithSpotify() {
-  if (!_sb) return { error: "Supabase not configured" };
-  const { error } = await _sb.auth.signInWithOAuth({
-    provider: "spotify",
-    options: {
-      scopes: "user-top-read user-read-recently-played user-library-read user-read-private user-read-email user-follow-read playlist-read-private",
-      redirectTo: window.location.origin,
-    },
-  });
-  return { error: error?.message || null };
-}
-
 // Sign in with Apple.
 //
 // On iOS (Capacitor native build) we use @capacitor-community/apple-sign-in to
@@ -453,8 +439,6 @@ async function sbPlanShareRevoke(token) {
 }
 
 // Subscribe to auth changes — cb receives (event, user, session).
-// On Spotify OAuth sign-in: provider_token is automatically stored as the
-// Spotify access token so the Music tab works without a separate connect.
 function sbOnAuthChange(cb) {
   if (!_sb) return () => {};
   const { data } = _sb.auth.onAuthStateChange((event, session) => {
@@ -464,27 +448,6 @@ function sbOnAuthChange(cb) {
     cb(event, user || null, session);
     if (!theirs) return; // signed in, but no room to record whose data this is
     if (user) _finishAppleName(user);
-    if (event === "SIGNED_IN" && session?.provider_token) {
-      try {
-        localStorage.setItem("spotify_token",   session.provider_token);
-        localStorage.setItem("spotify_expires", String(Date.now() + 3600000));
-        if (session.provider_refresh_token)
-          localStorage.setItem("spotify_refresh_token", session.provider_refresh_token);
-        // Fetch + cache Spotify profile
-        fetch("https://api.spotify.com/v1/me", {
-          headers: { Authorization: "Bearer " + session.provider_token },
-        }).then(r => r.ok ? r.json() : null).then(p => {
-          if (!p) return;
-          localStorage.setItem("spotify_profile", JSON.stringify({
-            // No display name → no name. The raw Spotify id is not a name and
-            // must never reach the Me tab or a crew card.
-            id: p.id, name: p.display_name || null,
-            email: p.email || null, image: p.images?.[0]?.url || null,
-            country: p.country || null, product: p.product || null,
-          }));
-        }).catch(() => {});
-      } catch {}
-    }
     // Apple only sends full_name on the very first sign-in — cache it immediately
     if (event === "SIGNED_IN") {
       try {
@@ -583,10 +546,9 @@ async function sbPush(artistIds, tries = 0) {
   const unsorted = [...new Set([...(serverMeta.unsorted_saved || []), ..._freshList(server)])];
   if (unsorted.length) row.meta.unsorted_saved = unsorted;
   row.meta.sorted_at = row.updated_at;
-  try {
-    const raw = localStorage.getItem("spotify_profile");
-    if (raw) row.meta.spotify = JSON.parse(raw);
-  } catch {}
+  // The Spotify profile stays on the phone. Older versions copied it into the
+  // account; this push takes that copy out.
+  delete row.meta.spotify;
   // Back up Memories METADATA (tags, confirmed songs, times, stages — the
   // irreplaceable hand-tagged data) so a wiped/switched phone can restore it.
   // Photo/video blobs live in IndexedDB and are NOT backed up here (too
@@ -638,7 +600,7 @@ let _pageUser = (() => { try { return JSON.parse(localStorage.getItem(_OWNER_KEY
 function _isPersonal(key) {
   if (key.startsWith("plursky_plus_")) return false;
   return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key))
-    || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1",
+    || ["plursky_outbox_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1",
       "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_scan_seen_v1", "am_native_connected_v1"].includes(key);
 }
 function _storedKeys() { const out = []; for (let i = 0; i < localStorage.length; i++) out.push(localStorage.key(i)); return out; }
@@ -1217,7 +1179,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
     "plursky_survey_v1", "wellness", "status_me",
-    "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1",
+    "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile",
     "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1",
     "plursky_share_count", "plursky_recap_visits_v1",
   ],
@@ -1240,7 +1202,7 @@ const _STORAGE_KEY_CLASSES = {
   // through plursky_attended_v2.
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: [
-    "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
+    "artist_images_v*", "spotify_matched_ids_v1",
     "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [
@@ -1381,10 +1343,6 @@ function AccountCard({ state, setState }) {
     sbGetUser().then(setSbUser);
     return sbOnAuthChange((event, user, session) => {
       setSbUser(user);
-      // If this was a Spotify OAuth sign-in, mark Spotify as connected in app state
-      if (event === "SIGNED_IN" && session?.provider_token) {
-        setState(st => ({ ...st, spotifyConnected: true }));
-      }
       // Signing in here (Apple in the app) never reloads, so App's boot merge
       // has already passed. Not awaited inside the auth callback.
       if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user).catch(() => {}), 0);
@@ -4530,7 +4488,7 @@ async function sbDownloadMomentMedia(photoId) {
 
 Object.assign(window, {
   sbUploadMomentMedia, sbDownloadMomentMedia,
-  AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbUseCloudState, sbMergeCloud, sbOnAuthChange,
+  AccountCard, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbUseCloudState, sbMergeCloud, sbOnAuthChange,
   sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs, sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,

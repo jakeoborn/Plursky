@@ -1245,9 +1245,6 @@ function _ArtistScreenBody({ a, state, setState }) {
     return () => { live = false; };
   }, [a.id, activeB2B]);
 
-  // Spotify stats: popularity, followers, genres — loaded from cache or fetched alongside photo
-  const [spotifyStats, setSpotifyStats] = React.useState(null);
-
   // Social proof: how many Plursky users saved this set
   const [saveCount, setSaveCount] = React.useState(null);
   React.useEffect(() => {
@@ -1258,22 +1255,13 @@ function _ArtistScreenBody({ a, state, setState }) {
   }, [a.id]);
 
   React.useEffect(() => {
-    if (nameLookupHeld(lookupName)) { setSpotifyStats(null); heroPhotoMachine.report(null); return; }
-    // Load stats from cache immediately (no network needed)
-    let hasCachedStats = false;
-    try {
-      const cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
-      const cached = cache[activeName.toLowerCase()];
-      if (cached) { setSpotifyStats(cached); hasCachedStats = true; }
-      else setSpotifyStats(null);
-    } catch { setSpotifyStats(null); }
-    const ln = activeName.toLowerCase();
-    // Skip Spotify network call if we already have both photo and stats cached
-    if (heroCacheRec && hasCachedStats) return;
+    // Spotify is asked for the photo only. Its follower, popularity and genre
+    // numbers are not shown or kept (Developer Terms IV.3 and Policy III.13).
+    if (nameLookupHeld(lookupName)) { heroPhotoMachine.report(null); return; }
+    if (heroCacheRec) return;
     // A disconnected listener gets the photo from Plursky's photo function
-    // (Spotify, exact name, 24 h); stats need their own token, so none.
+    // (Spotify, exact name, 24 h).
     if (!localStorage.getItem("spotify_token") && !localStorage.getItem("spotify_refresh_token")) {
-      if (heroCacheRec) return;
       let live = true;
       const viaProxy = typeof _fetchProxyPhoto === "function" ? _fetchProxyPhoto(lookupName) : Promise.resolve(null);
       viaProxy.then(hit => {
@@ -1287,132 +1275,27 @@ function _ArtistScreenBody({ a, state, setState }) {
     getValidToken().then(token => {
     // The hero machine must not wait in loading: no token means no lookup
     // could be made (none); a failed request below is offline.
-    if (!token) { if (!heroCacheRec) heroPhotoMachine.noLookup(); return; }
+    if (!token) { heroPhotoMachine.noLookup(); return; }
     fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
       headers: { Authorization: "Bearer " + token }, signal: ctrl.signal,
-    }).then(r => r.ok ? r.json() : null).then(async d => {
+    }).then(r => r.ok ? r.json() : null).then(d => {
       const items = d?.artists?.items || [];
       // Exact name only (chrome.jsx): a near name is another act's face.
       const match = (typeof _spotifyExactArtist === "function"
         ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName))
         : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
-      if (!match) { if (!heroCacheRec) heroPhotoMachine.report(null); return; }
-      // Photo
-      if (!heroCacheRec) {
-        const img = match?.images?.[0]?.url || null;
-        heroPhotoMachine.report(img);
-        if (img) putArtistImage(activeName, img, "spotify", { spotifyId: match.id });
-      }
-      // Stats + top track names (for setlist highlighting)
-      let topTrackNames = [];
-      try {
-        const tr = await fetch(
-          `https://api.spotify.com/v1/artists/${match.id}/top-tracks?market=US`,
-          { headers: { Authorization: "Bearer " + token }, signal: ctrl.signal }
-        );
-        if (tr.ok) {
-          const tj = await tr.json();
-          topTrackNames = (tj.tracks || []).map(t => t.name.toLowerCase());
-        }
-      } catch {}
-      const stats = {
-        popularity:    match.popularity || 0,
-        followers:     match.followers?.total || 0,
-        genres:        match.genres || [],
-        topTrackNames,
-        // v141: cache the Spotify artist ID so the SPOTIFY social link
-        // can open the artist page directly instead of dumping the user
-        // into search results.
-        spotifyId:     match.id || null,
-      };
-      setSpotifyStats(stats);
-      try {
-        const cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
-        cache[ln] = stats;
-        localStorage.setItem("spotify_artist_data_v1", JSON.stringify(cache));
-      } catch {}
+      const img = match?.images?.[0]?.url || null;
+      heroPhotoMachine.report(img);
+      if (img) putArtistImage(activeName, img, "spotify", { spotifyId: match.id });
     }).catch(e => { if (e?.name !== "AbortError") heroPhotoMachine.fail(); });
     }); // getValidToken
     return () => ctrl.abort();
   }, [a.id, activeB2B]);
 
-  // ── Preview player state ──────────────────────────────────
-  const audioRef = React.useRef(null);
-  const [preview,     setPreview]     = React.useState(null); // null | "loading" | "none" | {url,name}
-  const [playing,     setPlaying]     = React.useState(false);
-  const [waveHeights, setWaveHeights] = React.useState([5,9,14,10,18,13,8,15,18,11,6]);
-
-  const isSpotifyConnected = () => {
-    const token   = localStorage.getItem("spotify_token");
-    const expires = localStorage.getItem("spotify_expires");
-    return !!(token && expires && Date.now() < parseInt(expires));
-  };
-
-  // Stop audio and reset when navigating away, or to another artist: the sheet
-  // stays mounted between them.
-  const previewVisit = React.useRef(null);   // a new object per visit: the same name can come back
-  React.useEffect(() => {
-    previewVisit.current = {};
-    setPreview(null); setPlaying(false);
-    return () => {
-      previewVisit.current = null;
-      const audio = audioRef.current;
-      if (audio) {
-        let vol = audio.volume;
-        const fade = setInterval(() => {
-          vol -= 0.15;
-          if (vol <= 0) { clearInterval(fade); audio.pause(); audio.volume = 1; }
-          else audio.volume = vol;
-        }, 30);
-        audioRef.current = null;
-      }
-    };
-  }, [a.id, activeB2B]);
-
-  // Animate waveform while playing
-  React.useEffect(() => {
-    if (!playing) { setWaveHeights([5,9,14,10,18,13,8,15,18,11,6]); return; }
-    const id = setInterval(() => {
-      setWaveHeights(prev => prev.map(h => Math.max(3, Math.min(20, h + (Math.random() - 0.5) * 7))));
-    }, 120);
-    return () => clearInterval(id);
-  }, [playing]);
-
-  const handlePreview = async () => {
-    if (!isSpotifyConnected()) return;
-    if (preview === "loading" || preview === "none") return;
-
-    if (nameLookupHeld(lookupName)) { setPreview("none"); return; }
-    // First tap — fetch the preview URL
-    if (!preview) {
-      setPreview("loading");
-      const visit = previewVisit.current;
-      const result = await fetchPreviewUrl(lookupName);
-      if (!visit || previewVisit.current !== visit) return;   // moved on while it loaded
-      if (!result) { setPreview("none"); return; }
-      setPreview(result);
-      audioRef.current = new Audio(result.url);
-      audioRef.current.onended = () => setPlaying(false);
-      audioRef.current.play();
-      setPlaying(true);
-      return;
-    }
-
-    // Already loaded — toggle play/pause
-    if (playing) {
-      audioRef.current.pause();
-      setPlaying(false);
-    } else {
-      audioRef.current.play();
-      setPlaying(true);
-    }
-  };
-
-  const connected = isSpotifyConnected();
   const [heroParallax, setHeroParallax] = React.useState(0);
   const scrollBodyRef = React.useRef(null);
   const spotifyHero = !!heroPhoto && heroSource === "spotify";
-  const spotifyArtistId = heroCacheRec?.spotifyId || spotifyStats?.spotifyId || null;
+  const spotifyArtistId = heroCacheRec?.spotifyId || null;
   const spotifyArtistUrl = spotifyArtistId
     ? "https://open.spotify.com/artist/" + spotifyArtistId
     : "https://open.spotify.com/search/" + encodeURIComponent(lookupName) + "/artists";
@@ -1436,27 +1319,6 @@ function _ArtistScreenBody({ a, state, setState }) {
       {/* left: 60 keeps the group clear of the back button; a long pill
           ("DAY 4 · SET TIMES UNCONFIRMED") wraps instead of sliding under it. */}
       <div style={{ position: "absolute", top: 14, right: 14, left: 60, zIndex: 10, display: "flex", gap: 6, alignItems: "center", justifyContent: "flex-end" }}>
-        {connected && preview !== "none" && (
-          <button onClick={handlePreview} style={{
-            display: "inline-flex", alignItems: "center", gap: 5,
-            background: playing ? "var(--ember)" : backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.18)",
-            backdropFilter: "blur(8px)",
-            border: "1px solid rgba(var(--ink-rgb),0.3)",
-            color: "var(--ink)", cursor: "pointer",
-            borderRadius: 999, padding: "5px 10px",
-            fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-            whiteSpace: "nowrap",
-          }}>
-            {preview === "loading" ? (
-              <span style={{ width: 8, height: 8, borderRadius: "50%", border: "1.5px solid rgba(var(--ink-rgb),0.4)", borderTopColor: "var(--ink)", animation: "spin 0.75s linear infinite", display: "inline-block" }} />
-            ) : playing ? (
-              <svg width="9" height="9" viewBox="0 0 24 24" fill="var(--ink)"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
-            ) : (
-              <svg width="9" height="9" viewBox="0 0 24 24" fill="var(--ink)"><path d="M8 5 L19 12 L8 19 Z"/></svg>
-            )}
-            PREVIEW
-          </button>
-        )}
         <Pill tone="outline" style={{ background: backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.15)", color: "var(--ink)", backdropFilter: "blur(8px)", borderColor: "rgba(var(--ink-rgb),0.3)", whiteSpace: "normal", minWidth: 0, textAlign: "right" }}>
           {/* The time joins only when there is one: fmt12("") is an em dash, and
               "DAY TBA · —" reads as a time that exists. One text node, so the
@@ -1735,8 +1597,6 @@ function _ArtistScreenBody({ a, state, setState }) {
         {(() => {
           const cells = [];
           if (saveCount != null && saveCount > 0) cells.push({ label: "GOING", value: _fmtCount(saveCount) });
-          if (spotifyStats?.followers > 0)        cells.push({ label: "FOLLOWERS", value: _fmtCount(spotifyStats.followers) });
-          if (spotifyStats?.popularity > 0)       cells.push({ label: "POPULARITY", value: spotifyStats.popularity });
           if (cells.length === 0) return null;
           return (
             <div className="duo-card" style={{
@@ -1795,13 +1655,10 @@ function _ArtistScreenBody({ a, state, setState }) {
         />
 
         {/* Social search links — SPOTIFY goes to the artist's PAGE directly
-            when we've cached the Spotify artist ID (set during the stats
-            fetch); falls back to the search-by-artist URL otherwise. */}
+            when the photo lookup gave the Spotify artist ID; falls back to the search-by-artist URL otherwise. */}
         <div style={{ display: "flex", gap: 6, marginBottom: 18, flexWrap: "wrap" }}>
           {[
-            { label: "Spotify", dot: "var(--spotify)", url: spotifyStats?.spotifyId
-                ? `https://open.spotify.com/artist/${spotifyStats.spotifyId}`
-                : `https://open.spotify.com/search/${encodeURIComponent(lookupName)}/artists` },
+            { label: "Spotify", dot: "var(--spotify)", url: spotifyArtistUrl },
             { label: "SoundCloud", dot: "var(--brand-soundcloud)", url: `https://soundcloud.com/search?q=${encodeURIComponent(lookupName)}` },
             { label: "RA", dot: "var(--brand-ra)", url: `https://ra.co/search?query=${encodeURIComponent(lookupName)}` },
             { label: "Instagram", dot: "var(--brand-instagram)", url: `https://www.instagram.com/explore/tags/${encodeURIComponent(lookupName.replace(/\s+/g,"").toLowerCase())}` },
@@ -1902,47 +1759,6 @@ function _ArtistScreenBody({ a, state, setState }) {
             </div>
           );
         })()}
-
-        {/* ── Spotify stats ─────────────────────────────────── */}
-        {connected && spotifyStats && (spotifyStats.popularity > 0 || spotifyStats.followers > 0) && (
-          <div style={{ marginBottom: 18 }}>
-            <div style={{
-              background: "var(--paper-2)", border: "1px solid var(--line)",
-              borderRadius: 14, padding: "14px 16px", marginBottom: 8,
-            }}>
-              {spotifyStats.popularity > 0 && (
-                <div style={{ marginBottom: spotifyStats.followers > 0 ? 12 : 0 }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 5 }}>
-                    <span className="mono" style={{ fontSize: 8, letterSpacing: 1.4, color: "var(--muted)" }}>POPULARITY</span>
-                    <span className="mono" style={{ fontSize: 9, fontWeight: 700 }}>{spotifyStats.popularity} / 100</span>
-                  </div>
-                  <div style={{ height: 5, background: "var(--line-2)", borderRadius: 5, overflow: "hidden" }}>
-                    <div style={{
-                      height: "100%", width: `${spotifyStats.popularity}%`,
-                      background: `linear-gradient(90deg, rgba(var(--signal-rgb),0.53), var(--signal))`,
-                      borderRadius: 5, transition: "width 0.8s ease",
-                    }} />
-                  </div>
-                </div>
-              )}
-              {spotifyStats.followers > 0 && (
-                <div style={{ display: "flex", alignItems: "baseline", gap: 6 }}>
-                  <span data-artist-stat className="duo-headline" style={{ letterSpacing: -0.5, color: "var(--acc-ink)" }}>
-                    {_fmtCount(spotifyStats.followers)}
-                  </span>
-                  <span className="mono" style={{ fontSize: 8, letterSpacing: 1.3, color: "var(--ink-2)" }}>SPOTIFY FOLLOWERS</span>
-                </div>
-              )}
-            </div>
-            {spotifyStats.genres?.length > 0 && (
-              <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
-                {spotifyStats.genres.slice(0, 5).map(g => (
-                  <span key={g} data-artist-chip className="mono" style={{ ..._ACCENT_CHIP, letterSpacing: 1 }}>{g.toUpperCase()}</span>
-                ))}
-              </div>
-            )}
-          </div>
-        )}
 
         {/* ── Last.fm stats ─────────────────────────────────── */}
         {LASTFM_KEY && lfm === undefined && (
@@ -2502,8 +2318,7 @@ function _ArtistScreenBody({ a, state, setState }) {
                     <div style={{ borderTop: "1px solid var(--line)", paddingTop: 6 }}>
                       {displaySongs.map((song, si) => {
                         const sn = song.name?.toLowerCase();
-                        const isBanger = spotifyStats?.topTrackNames?.includes(sn)
-                                      || lfm?.topTrackNames?.includes(sn);
+                        const isBanger = lfm?.topTrackNames?.includes(sn);
                         return (
                           <div key={si} style={{ display: "flex", alignItems: "center", gap: 10, padding: "3px 0" }}>
                             <span className="mono" style={{ fontSize: 9, color: "var(--ink-2)", width: 18, textAlign: "right", flexShrink: 0 }}>{si + 1}</span>
@@ -2551,75 +2366,6 @@ function _ArtistScreenBody({ a, state, setState }) {
             }}
           />
         </div>
-
-        {/* ── Preview player ────────────────────────────────── */}
-        {/* Previews come from Spotify only (iTunes previews may only sit
-            next to a store badge), and Spotify is no longer offered as a
-            connection, so the row shows only for a listener who linked it
-            before. Nobody else is asked to connect. */}
-        {connected && <div style={{
-          background: "var(--ink)", color: "var(--paper)",
-          borderRadius: 16, padding: 14, marginBottom: 16,
-          display: "flex", alignItems: "center", gap: 12,
-        }}>
-          {/* Play/Pause button */}
-          <button onClick={handlePreview} aria-label={playing ? "Pause preview" : "Play preview"} aria-pressed={playing} style={{
-            width: 44, height: 44, borderRadius: 44, border: "none",
-            background: !connected ? "rgba(var(--ink-rgb),0.1)"
-              : playing ? "var(--ember)"
-              : "#1DB954",
-            cursor: connected && preview !== "none" ? "pointer" : "default",
-            display: "flex", alignItems: "center", justifyContent: "center",
-            flexShrink: 0, transition: "background 0.2s",
-          }}>
-            {preview === "loading" ? (
-              <div style={{
-                width: 16, height: 16, borderRadius: "50%",
-                border: "2px solid rgba(var(--ink-rgb),0.35)",
-                borderTopColor: "var(--ink)",
-                animation: "spin 0.75s linear infinite",
-              }} />
-            ) : playing ? (
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--ink)">
-                <rect x="5" y="4" width="4" height="16" rx="1"/>
-                <rect x="15" y="4" width="4" height="16" rx="1"/>
-              </svg>
-            ) : (
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="var(--ink)">
-                <path d="M8 5 L19 12 L8 19 Z"/>
-              </svg>
-            )}
-          </button>
-
-          {/* Track info */}
-          <div style={{ flex: 1, minWidth: 0 }}>
-            <div className="serif" style={{ fontSize: 16, lineHeight: 1.1 }}>
-              {preview && typeof preview === "object" ? preview.name : "30-sec Preview"}
-            </div>
-            {/* The card is inverted (ink ground), so the status line takes the
-                card's own text colour; --ink here drew it invisible. */}
-            <div className="mono" data-preview-status style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--paper)", opacity: 0.72, marginTop: 3 }}>
-              {preview === "none"    ? "NO PREVIEW AVAILABLE"
-               : preview === "loading" ? "LOADING…"
-               : playing               ? "PLAYING · VIA SPOTIFY"
-               :                         "TAP TO PLAY · 30 SEC"}
-            </div>
-          </div>
-
-          {/* Animated waveform */}
-          <div style={{ display: "flex", alignItems: "center", gap: 2, height: 22, flexShrink: 0 }}>
-            {waveHeights.map((h, i) => (
-              <div key={i} style={{
-                width: 2.5, height: h,
-                background: playing
-                  ? (i % 2 === 0 ? "var(--ember)" : "#f59a36")
-                  : connected ? "#1DB954" : "rgba(var(--ink-rgb),0.2)",
-                borderRadius: 2,
-                transition: "height 0.12s ease, background 0.3s",
-              }} />
-            ))}
-          </div>
-        </div>}
 
         <PhotoCreditLink artist={activeName} />
       </div>

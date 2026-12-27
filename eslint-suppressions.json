@@ -116,9 +116,6 @@
     "plursky/no-silent-http-failure": {
       "count": 4
     },
-    "plursky/no-stale-spread": {
-      "count": 1
-    },
     "plursky/no-unbounded-wait": {
       "count": 1
     }
@@ -131,7 +128,7 @@
       "count": 1
     },
     "plursky/no-stale-spread": {
-      "count": 9
+      "count": 8
     },
     "react-hooks/exhaustive-deps": {
       "count": 29
@@ -142,7 +139,7 @@
       "count": 1
     },
     "react-hooks/exhaustive-deps": {
-      "count": 4
+      "count": 3
     }
   },
   "survey.jsx": {

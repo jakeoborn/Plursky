@@ -6,7 +6,7 @@
 //   - sends a non-GET request to the Spotify Web API (api.spotify.com), or
 //   - brings back a removed Spotify playlist builder by name.
 // Positive controls keep it honest: the read scopes the import needs are still
-// requested in both auth paths, and the Apple Music playlist POST is still
+// requested, and the Apple Music playlist POST is still
 // found by the same write detector (so a detector that matches nothing fails).
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -158,11 +158,8 @@ for (const [name, code] of Object.entries(FIXTURES)) {
 // Positive controls.
 const scopesOf = (f, re) => (src[f]?.match(re) || [])[1] || "";
 const apiScopes = scopesOf("spotify-api.jsx", /const SPOTIFY_SCOPES\s*=\s*"([^"]*)"/);
-const sbScopes = scopesOf("supabase.jsx", /provider: "spotify",[\s\S]*?scopes: "([^"]*)"/);
-for (const [where, s] of [["spotify-api.jsx SPOTIFY_SCOPES", apiScopes], ["supabase.jsx Spotify OAuth", sbScopes]]) {
-  for (const need of ["user-top-read", "user-follow-read", "playlist-read-private"])
-    if (!s.split(/\s+/).includes(need)) bad.push(`${where} lost the read scope ${need} (control)`);
-}
+for (const need of ["user-top-read", "user-follow-read"])
+  if (!apiScopes.split(/\s+/).includes(need)) bad.push(`spotify-api.jsx SPOTIFY_SCOPES lost the read scope ${need} (control)`);
 if (!writes.some(w => w.host === "apple" && w.method === "POST"))
   bad.push("the Apple Music playlist POST was not found, so the write detector is matching nothing (control)");
 if (!/function createAppleMusicPlaylist\(/.test(src["spotify-api.jsx"] || "")) bad.push("createAppleMusicPlaylist is gone (Apple Music keeps its playlist builder)");
@@ -172,4 +169,4 @@ if (bad.length) {
   for (const b of bad) console.log(`  ✗ ${b}`);
   process.exit(1);
 }
-console.log(`✓ spotify read-only: ${files.length} files, no playlist-modify scope, 0 Spotify write calls (URLs traced through bindings and helper params; ${Object.keys(FIXTURES).length} indirect forms caught); read scopes kept in both auth paths; Apple Music POST still detected (${writes.filter(w => w.host === "apple").length} Apple write call(s))`);
+console.log(`✓ spotify read-only: ${files.length} files, no playlist-modify scope, 0 Spotify write calls (URLs traced through bindings and helper params; ${Object.keys(FIXTURES).length} indirect forms caught); read scopes kept; Apple Music POST still detected (${writes.filter(w => w.host === "apple").length} Apple write call(s))`);

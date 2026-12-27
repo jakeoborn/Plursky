@@ -579,29 +579,6 @@ try {
     if (k && /^tadb_.+_v\d+$/.test(k)) localStorage.removeItem(k);
   }
 } catch {}
-// Song previews play from Spotify only. The iTunes Search API's 30-sec
-// previews are licensed only to promote store content next to a store badge,
-// which no Plursky screen has, so an old "itunes" entry in preview_urls_v1
-// is dropped at boot and never played (fetchPreviewUrl uses this too).
-function _previewPlayable(e) {
-  return !!e && e.source === "spotify" && typeof e.url === "string" && /^https:\/\//.test(e.url);
-}
-function _prunePreviewCache() {
-  try {
-    const raw = localStorage.getItem("preview_urls_v1");
-    if (!raw) return {};
-    const all = JSON.parse(raw) || {};
-    const kept = {};
-    for (const k of Object.keys(all)) if (_previewPlayable(all[k])) kept[k] = all[k];
-    if (Object.keys(kept).length !== Object.keys(all).length) localStorage.setItem("preview_urls_v1", JSON.stringify(kept));
-    return kept;
-  } catch {
-    try { localStorage.removeItem("preview_urls_v1"); } catch {}
-    return {};
-  }
-}
-_prunePreviewCache();
-
 // Spotify's full logo (icon + wordmark), the 2024 RGB artwork from
 // developer.spotify.com/documentation/design, paths unmodified. Monochrome via
 // currentColor: the guidelines allow the green logo only on pure black or
@@ -928,11 +905,13 @@ function useArtistPhoto(name) {
 function ArtistSwatch({ artist, size = 44 }) {
   const photo = useArtistPhoto(artist.name);
   const rec = getArtistImage(artist.name);
+  // Spotify's artwork is shown whole, corners 4px at most, never in a circle.
+  const whole = !!photo && rec?.source === "spotify";
   // Letters and digits only: "Wooli (Sunset Set)" is "WS", not "W(".
   const initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return (
-    <div style={{
-      width: size, height: size, borderRadius: size,
+    <div data-photo-source={photo ? (rec?.source || "") : "initials"} style={{
+      width: size, height: size, borderRadius: whole ? 4 : size,
       // Field Mode: a real photo, or a plain surface with initials. Never the
       // generated gradient in artist.img.
       background: "var(--paper-3)",
@@ -946,8 +925,8 @@ function ArtistSwatch({ artist, size = 44 }) {
       {photo
         ? <img src={photo} alt={artist.name} style={{
             position: "absolute", inset: 0, width: "100%", height: "100%",
-            objectFit: "cover", objectPosition: "center 15%",
-            ...(rec && rec.url === photo ? artistFaceStyle(rec) : null),
+            objectFit: whole ? "contain" : "cover", objectPosition: whole ? "center" : "center 15%",
+            ...(!whole && rec && rec.url === photo ? artistFaceStyle(rec) : null),
           }}/>
         : initials}
     </div>
@@ -1129,7 +1108,7 @@ function DuoFace({ name, size, ring = "", style, className = "", tone = /** @typ
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
       data-photo-source={photo ? (rec?.source || "") : "initials"} data-tone={!photo && tone ? "" : undefined}
       style={{ ...(!photo && (tone || _duoFaceAccent()) ? { "--face-acc": tone || _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
-      {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
+      {photo ? <img src={photo} alt="" style={rec && rec.url === photo && rec.source !== "spotify" ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
 }

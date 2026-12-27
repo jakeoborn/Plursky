@@ -96,7 +96,7 @@
           localStorage.setItem("spotify_refresh_token", data.refresh_token || "");
           localStorage.setItem("spotify_expires",       Date.now() + data.expires_in * 1000);
           // Record what Spotify actually granted (not just what we asked for):
-          // the read-scope checks (playlist scan, followed artists) trust it.
+          // the read-scope checks trust it.
           if (data.scope) {
             try { localStorage.setItem("spotify_auth_scopes", data.scope); } catch {}
           }
@@ -113,10 +113,7 @@
               localStorage.setItem("spotify_profile", JSON.stringify({
                 id: p.id,
                 name: p.display_name || null,
-                email: p.email || null,
                 image: p.images?.[0]?.url || null,
-                country: p.country || null,
-                product: p.product || null,
               }));
             }
           } catch {}
