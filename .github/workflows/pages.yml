@@ -13,6 +13,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      run_checks:
+        description: Run the fast checks first (the daily page refresh does)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -44,7 +49,7 @@ jobs:
       # known problems only warns. To publish anyway, run this workflow by hand:
       # that skips the check.
       - name: Fast checks
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' || inputs.run_checks
         run: |
           npm ci --no-audit --no-fund || { sleep 15; npm ci --no-audit --no-fund; }
           node scripts/check.mjs --deploy
