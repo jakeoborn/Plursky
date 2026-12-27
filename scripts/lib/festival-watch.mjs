@@ -517,7 +517,7 @@ export const READER = 2;
 // news. `every` takes all pictures, for a site that names them nothing ("FEED.avif").
 const POSTER = /line[-_ ]?up|poster|cartaz|cartel|set[-_ ]?times?|schedule|timetable|horarios?/i;
 export function posterImages(html, every = false) {
-  const files = String(html).replace(/\\\//g, "/").match(/[^\s"'()<>\\,&?]+\.(?:png|jpe?g|webp|avif)/gi) || [];
+  const files = String(html).replace(/\\\//g, "/").match(/[^\s"'()<>\\,&?=]+\.(?:png|jpe?g|webp|avif)/gi) || [];
   const out = new Set();
   for (const f of files) {
     let name = f.split("/").pop();
