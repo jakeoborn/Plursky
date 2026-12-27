@@ -278,6 +278,8 @@
   {"id": "spotify-stats-kept", "commit": "this change", "what": "Spotify's popularity, follower and genre numbers were kept with no end date and turned into scores", "guards": ["test:test-spotify-policy"]},
   {"id": "spotify-disconnect", "commit": "this change", "what": "Disconnect Spotify left the matched artists and artist data on the phone, and the profile with its email in the account", "guards": ["test:test-spotify-policy"]},
   {"id": "spotify-played-count", "commit": "this change", "what": "a recap video could state a Spotify play count that nobody had measured", "guards": ["test:test-spotify-policy"]},
-  {"id": "spotify-face-crop", "commit": "this change", "what": "Spotify artist pictures were cropped to circles in lists", "guards": ["test:test-spotify-image-compliance"]}
+  {"id": "spotify-face-crop", "commit": "this change", "what": "Spotify artist pictures were cropped to circles in lists", "guards": ["test:test-spotify-image-compliance"]},
+  {"id": "watch-js-pages", "commit": "this change", "what": "the festival watch read 0 acts on lineup pages built in JavaScript, so it missed lineups already announced", "guards": ["verify:Festival watch gate"]},
+  {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]}
  ]
 }

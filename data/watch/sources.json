@@ -556,14 +556,15 @@
   },
   "time-warp-2027": {
    "lineup": [
-    "https://www.time-warp.de/artists",
     "https://www.time-warp.de/germany/mannheim/"
    ],
    "setTimes": [],
    "seen": {
     "https://www.time-warp.de/artists": "509 known artists, 0 clock times, years 2026×1",
     "https://www.time-warp.de/germany/mannheim/": "55 known artists, 2 clock times, years 2026×3 2027×4"
-   }
+   },
+   "pinned": true,
+   "note": "www.time-warp.de/artists lists everyone who has played since 1994, not this edition's lineup."
   },
   "tomorrowland-winter-2027": {
    "lineup": [
