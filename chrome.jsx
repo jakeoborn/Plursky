@@ -1096,7 +1096,9 @@ function _duoFaceAccent() {
     return e && /^#[0-9a-f]{6}$/i.test(e.accent || "") ? e.accent : null;
   } catch { return null; }
 }
-function DuoFace({ name, size, ring = "", style, className = "" }) {
+// `tone` tints the initials with another colour than the festival's own (the
+// Lineup passes the stage's hue, so an act with no photo still says where).
+function DuoFace({ name, size, ring = "", style, className = "", tone = /** @type {string|null} */ (null) }) {
   const resolved = useArtistPhoto(name);
   const rec = getArtistImage(name);
   // A URL is not bytes: offline, a ledger portrait the SW never cached (or a
@@ -1106,8 +1108,8 @@ function DuoFace({ name, size, ring = "", style, className = "" }) {
   const photo = resolved && resolved !== failed ? resolved : null;
   return (
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
-      data-photo-source={photo ? (rec?.source || "") : "initials"}
-      style={{ ...(!photo && _duoFaceAccent() ? { "--face-acc": _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
+      data-photo-source={photo ? (rec?.source || "") : "initials"} data-tone={!photo && tone ? "" : undefined}
+      style={{ ...(!photo && (tone || _duoFaceAccent()) ? { "--face-acc": tone || _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
       {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
@@ -1127,13 +1129,13 @@ function VxFaceTile({ name, sub = "", onClick, big = false, ...rest }) {
 }
 // A pair's layout lives in CSS (.duo-avp / .duo-avp-a / .duo-avp-b with --av as the slot):
 // the board overlaps the two faces in one slot; the print sets them side by side, whole.
-function DuoAvatar({ name, size = 40, ring = "" }) {
+function DuoAvatar({ name, size = 40, ring = "", tone = /** @type {string|null} */ (null) }) {
   const ms = _duoMembers(name);
-  if (ms.length < 2) return <DuoFace name={name} size={size} ring={ring} />;
+  if (ms.length < 2) return <DuoFace name={name} size={size} ring={ring} tone={tone} />;
   return (
     <span className="duo-avp" aria-hidden="true" data-pair={name} style={{ "--av": size + "px" }}>
-      <DuoFace name={ms[0]} ring={ring} className="duo-avp-a" />
-      <DuoFace name={ms[1]} ring={ring} className="duo-avp-b" />
+      <DuoFace name={ms[0]} ring={ring} tone={tone} className="duo-avp-a" />
+      <DuoFace name={ms[1]} ring={ring} tone={tone} className="duo-avp-b" />
     </span>
   );
 }
