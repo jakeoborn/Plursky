@@ -702,6 +702,7 @@ function LineupScreen({ state, setState }) {
   // Wholly untimed (no act has a set time): what the user saves is a
   // SHORTLIST, and search and the shortlist span every day.
   const _untimed = shortlistMode();
+  const crew = useCrewMembers();
   const [filter, setFilter] = React.useState("all"); // all | saved
   const [stageFilter, setStageFilter] = React.useState("all"); // all | stage id
   const [tierFilter, setTierFilter] = React.useState("all"); // all | head | prime | open | legend
@@ -1700,7 +1701,7 @@ function LineupScreen({ state, setState }) {
                   <span data-set-name data-fit-name data-fit-min="14" className="duo-headline"
                     style={{ fontWeight: 700, color: "var(--ink)", whiteSpace: "nowrap", overflowWrap: "break-word" }}>{actDisplayName(a.name)}</span>
                   <span data-set-meta style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    overflowWrap: "break-word" }}>
                     <span aria-hidden="true" style={{ display: "inline-block", width: 7, height: 7, borderRadius: 4,
                       background: isLive && filter === "all" ? "var(--live)" : dotColor, marginRight: 6, verticalAlign: "1px" }} />
                     {isLive && filter !== "now" && <span style={{ color: "var(--live)", fontWeight: 600 }}>Live · </span>}
@@ -1715,6 +1716,7 @@ function LineupScreen({ state, setState }) {
                     <span data-set-time-status style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{SET_TIMES_UNCONFIRMED}</span>
                   )}
                   {win && win.partial && <span data-attend-window={a.id} style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{attendWindowLabel(a, win)}</span>}
+                  {crewSavedLine(crew, a.id) && <span data-crew-saved={a.id} style={{ font: "600 13px/1.385 var(--f-ui)", color: "var(--acc-ink)", overflowWrap: "anywhere" }}>{crewSavedLine(crew, a.id)}</span>}
                   {/* A clash names the other side (lane ruling 2026-09-26), so
                       choosing between them means something. It wraps: a name
                       is never truncated. */}

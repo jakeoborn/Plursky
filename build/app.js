@@ -1636,6 +1636,7 @@ function App() {
       localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved));
     } catch {}
   }, [state.saved]);
+  useCrewMembership(state.saved);
   React.useEffect(() => {
     var applyUrlParams = rawUrl => {
       try {

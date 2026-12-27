@@ -1013,293 +1013,6 @@ function findNextSavedSet(savedIds) {
     minsLeft: Math.max(0, pick.eM - nowMin)
   };
 }
-var PING_WORDS = ["LIME", "KIWI", "PLUM", "SAGE", "ROSE", "DUSK", "DAWN", "NEON", "LOFT", "FROG", "STAR", "MOTH", "MINT", "JADE", "RUBY", "PINE", "FERN", "SOLO", "HOWL", "WAVE", "MOON", "ECHO", "HAZE", "SAGA"];
-function getMyPingCode() {
-  try {
-    var c = localStorage.getItem("ping_code");
-    if (c && /^[A-Z]{4}$/.test(c)) return c;
-    c = PING_WORDS[Math.floor(Math.random() * PING_WORDS.length)];
-    localStorage.setItem("ping_code", c);
-    return c;
-  } catch {
-    return "PLUR";
-  }
-}
-var DEMO_FRIEND_CODES = {
-  LIME: "f1",
-  FROG: "f2",
-  NEON: "f3",
-  PLUM: "f4"
-};
-function PingSheet({
-  onClose,
-  onDropPin,
-  friends
-}) {
-  var myCode = getMyPingCode();
-  var [input, setInput] = React.useState("");
-  var [feedback, setFeedback] = React.useState(null);
-  var [copied, setCopied] = React.useState(false);
-  var submit = () => {
-    var c = input.trim().toUpperCase();
-    if (!/^[A-Z]{4}$/.test(c)) {
-      setFeedback({
-        kind: "err",
-        text: "Enter a 4-letter code."
-      });
-      return;
-    }
-    if (typeof sbFindByPingCode === "function") {
-      var live = sbFindByPingCode(c);
-      if (live) {
-        var st = STAGES.find(s => s.id === live.stageId);
-        if (st) {
-          onDropPin({
-            x: st.x,
-            y: st.y,
-            label: `${live.name} (${c})`
-          });
-          setFeedback({
-            kind: "ok",
-            text: `Live pin dropped on ${live.name} at ${st.name}.`
-          });
-          setTimeout(onClose, 900);
-          return;
-        }
-      }
-    }
-    var friendId = DEMO_FRIEND_CODES[c];
-    if (friendId) {
-      var f = friends.find(fr => fr.id === friendId);
-      if (f) {
-        onDropPin({
-          x: f.x,
-          y: f.y,
-          label: `${f.name} (${c})`
-        });
-        setFeedback({
-          kind: "ok",
-          text: `Pin dropped on ${f.name}.`
-        });
-        setTimeout(onClose, 700);
-        return;
-      }
-    }
-    setFeedback({
-      kind: "warn",
-      text: `"${c}" isn't in CREW right now. Ask them to join CREW so their code goes live.`
-    });
-  };
-  var copyCode = async () => {
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(`Find me on Plursky — code ${myCode}`);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1500);
-      }
-    } catch {}
-  };
-  var shareCode = async () => {
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: "Plursky",
-          text: `Find me on Plursky — code ${myCode}`
-        });
-      } else {
-        copyCode();
-      }
-    } catch {}
-  };
-  return React.createElement("div", {
-    onClick: onClose,
-    style: {
-      position: "fixed",
-      inset: 0,
-      background: "rgba(var(--shade-rgb),0.55)",
-      zIndex: 60,
-      display: "flex",
-      alignItems: "flex-end",
-      justifyContent: "center"
-    }
-  }, React.createElement("div", {
-    onClick: e => e.stopPropagation(),
-    style: {
-      width: "100%",
-      maxWidth: 460,
-      background: "var(--paper)",
-      color: "var(--ink)",
-      borderRadius: "16px 16px 0 0",
-      padding: "16px 18px 22px",
-      boxShadow: "0 -8px 32px rgba(var(--shade-rgb),0.35)"
-    }
-  }, React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      marginBottom: 12
-    }
-  }, React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      letterSpacing: 1.5,
-      fontWeight: 800
-    }
-  }, "PING CODES"), React.createElement("button", {
-    onClick: onClose,
-    "aria-label": "Close",
-    style: {
-      background: "transparent",
-      border: "none",
-      color: "var(--muted)",
-      fontSize: 18,
-      cursor: "pointer",
-      lineHeight: 1
-    }
-  }, "×")), React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 14,
-      color: "var(--muted)",
-      marginBottom: 10
-    }
-  }, "Share your code so a friend can drop a pin on you."), React.createElement("div", {
-    style: {
-      background: "var(--ink)",
-      color: "var(--paper)",
-      borderRadius: 14,
-      padding: "16px 18px",
-      marginBottom: 14,
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      gap: 12
-    }
-  }, React.createElement("div", null, React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.5,
-      opacity: 0.6,
-      marginBottom: 2
-    }
-  }, "YOUR CODE"), React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 34,
-      letterSpacing: 4,
-      fontWeight: 400
-    }
-  }, myCode)), React.createElement("div", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 6
-    }
-  }, React.createElement("button", {
-    onClick: shareCode,
-    style: {
-      background: "var(--ember)",
-      color: "var(--on-ember)",
-      border: "none",
-      borderRadius: 8,
-      padding: "7px 14px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 700,
-      cursor: "pointer"
-    }
-  }, "SHARE"), React.createElement("button", {
-    onClick: copyCode,
-    style: {
-      background: "transparent",
-      color: "var(--ink)",
-      border: "1px solid rgba(var(--ink-rgb),0.35)",
-      borderRadius: 8,
-      padding: "7px 14px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 700,
-      cursor: "pointer"
-    }
-  }, copied ? "COPIED" : "COPY"))), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      letterSpacing: 1.4,
-      fontWeight: 700,
-      color: "var(--muted)",
-      marginBottom: 6
-    }
-  }, "DROP A PIN FROM A FRIEND'S CODE"), React.createElement("div", {
-    style: {
-      display: "flex",
-      gap: 8
-    }
-  }, React.createElement("input", {
-    type: "text",
-    placeholder: "LIME",
-    maxLength: 4,
-    value: input,
-    onChange: e => setInput(e.target.value.toUpperCase()),
-    onKeyDown: e => e.key === "Enter" && submit(),
-    style: {
-      flex: 1,
-      background: "var(--paper-2)",
-      color: "var(--ink)",
-      border: "1px solid var(--line-2)",
-      borderRadius: 10,
-      padding: "10px 14px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 18,
-      letterSpacing: 4,
-      fontWeight: 700,
-      textTransform: "uppercase",
-      outline: "none"
-    }
-  }), React.createElement("button", {
-    onClick: submit,
-    style: {
-      background: "var(--ink)",
-      color: "var(--paper)",
-      border: "none",
-      borderRadius: 10,
-      padding: "10px 18px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.4,
-      fontWeight: 700,
-      cursor: "pointer"
-    }
-  }, "DROP PIN")), feedback && React.createElement("div", {
-    className: "mono",
-    style: {
-      marginTop: 10,
-      fontSize: 10,
-      letterSpacing: 1.1,
-      fontWeight: 700,
-      color: feedback.kind === "ok" ? "var(--success)" : feedback.kind === "err" ? "var(--ember)" : "var(--horizon)"
-    }
-  }, feedback.text), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      marginTop: 14,
-      lineHeight: 1.5
-    }
-  }, "TIP: use the ", React.createElement("span", {
-    style: {
-      color: "var(--success)",
-      fontWeight: 700
-    }
-  }, "CREW"), " button above for live real-time tracking with friends.")));
-}
 function IAmAtSheet({
   onClose,
   initialStage,
@@ -2857,7 +2570,6 @@ function MapScreen({
   var zoomInOff = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   var zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   var zoomMoved = useRealMap ? !realView.atHome : mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0;
-  var [pingOpen, setPingOpen] = React.useState(false);
   var [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   var [shareOpen, setShareOpen] = React.useState(false);
   var [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -4907,9 +4619,10 @@ function MapScreen({
       boxShadow: "0 10px 28px rgba(var(--shade-rgb),0.20)"
     }
   }, React.createElement("button", {
+    "data-map-invite": true,
     onClick: () => {
-      setPingOpen(true);
       setMoreOpen(false);
+      openCrewCard(setState);
     },
     style: {
       width: "100%",
@@ -4925,6 +4638,7 @@ function MapScreen({
       textAlign: "left"
     }
   }, React.createElement("span", {
+    "aria-hidden": "true",
     style: {
       fontSize: 14,
       width: 18
@@ -4936,15 +4650,7 @@ function MapScreen({
       fontWeight: 500,
       flex: 1
     }
-  }, "Ping code"), React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      fontWeight: 700
-    }
-  }, "SHARE / DROP")), React.createElement("button", {
+  }, "Invite friends to your crew")), React.createElement("button", {
     onClick: () => {
       setShareOpen(true);
       setMoreOpen(false);
@@ -5163,13 +4869,6 @@ function MapScreen({
   }), surveyOpen && React.createElement(SurveyPanel, {
     onClose: () => setSurveyOpen(false),
     nearestStageId: selectedStage
-  }), pingOpen && React.createElement(PingSheet, {
-    friends: friends,
-    onClose: () => setPingOpen(false),
-    onDropPin: target => {
-      setMeetMode(true);
-      setMeet(target);
-    }
   }), iAmAtOpen && React.createElement(IAmAtSheet, {
     initialStage: myStatusStage,
     onClose: () => setIAmAtOpen(false),
@@ -11283,7 +10982,6 @@ function MessageDrawer({
 }
 Object.assign(window, {
   MapScreen,
-  getMyPingCode,
   WALK_PAIRS,
   _pairKey,
   geometryVerifiedFor,
