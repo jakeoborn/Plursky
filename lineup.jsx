@@ -816,6 +816,9 @@ function LineupScreen({ state, setState }) {
   // comes first. Until then nothing the page does moves the list off it, and
   // no scroll event folds or unfolds the header, because none is the user.
   const openHoldRef = React.useRef(false);
+  // Puts the hour back at the top while the list has not been touched; says
+  // whether it did. Set by the hold effect below.
+  const reanchorRef = React.useRef(/** @type {null | (() => boolean)} */ (null));
   // A tap that unfolds may be followed by a small scroll the page makes; for
   // a moment that is not a drag.
   const tapLockRef = React.useRef(0);
@@ -842,7 +845,7 @@ function LineupScreen({ state, setState }) {
       topHRef.current = topH;
       const first = t !== top;
       if (first) { if (ro && top) ro.unobserve(top); top = t; if (ro && t) ro.observe(t); }
-      if (sc && sc.scrollTop > 0) {
+      if (sc && sc.scrollTop > 0 && !reanchorRef.current?.()) {
         // GRID scrolls to the hour before this first runs, while the header's
         // room is still 0: the room it did not know about is added here.
         const at = sc.scrollTop, shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
@@ -978,26 +981,37 @@ function LineupScreen({ state, setState }) {
     if (!openHoldRef.current) return undefined;
     const sc = document.querySelector("[data-lineup-scroll]");
     if (!sc) return undefined;
+    let held = sc.scrollTop;
     const reanchor = () => {
-      if (!openHoldRef.current) return;
       const a = sc.querySelector("[data-open-anchor]");
-      if (!a) return;
+      if (!a) return false;
+      // Past the hold it goes on only while the list is where it was left: a
+      // scroll with no input event (a screen reader's) ends it too.
+      if (!openHoldRef.current && Math.abs(sc.scrollTop - held) > 1) { stop(); return false; }
       fitOpenTail(sc);
-      const top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-      if (Math.abs(sc.scrollTop - top) > 1) sc.scrollTop = top;
+      const at = sc.scrollTop, top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + at;
+      if (Math.abs(at - top) > 1) { sc.scrollTop = top; ownScrollRef.current += sc.scrollTop - at; }
+      held = sc.scrollTop;
+      return true;
     };
-    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(reanchor) : null;
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => { reanchor(); }) : null;
     if (ro) {
       ro.observe(sc);
-      for (const c of sc.children) { if (c.hasAttribute("data-open-anchor")) break; ro.observe(c); }
+      for (const c of sc.children) { if (c.hasAttribute("data-open-anchor")) break; ro.observe(c, { box: "border-box" }); }
     }
     const INPUT = ["wheel", "touchstart", "pointerdown", "keydown"];
-    const settle = setTimeout(() => release(), 1500);
-    const stop = () => { clearTimeout(settle); if (ro) ro.disconnect(); INPUT.forEach(e => window.removeEventListener(e, release, true)); };
+    // After 1.5 s scrolls count as the user's again, but late fonts and names
+    // that refit above the hour still must not move it off the top.
+    const settle = setTimeout(() => { reanchor(); openHoldRef.current = false; }, 1500);
+    function stop() {
+      clearTimeout(settle); if (ro) ro.disconnect(); reanchorRef.current = null;
+      INPUT.forEach(e => window.removeEventListener(e, release, true));
+    }
     // The fold may still be settling when the hold lets go: size the tail to
     // the final box once more, so it never adds more room than the hour needs.
     function release() { openHoldRef.current = false; stop(); fitOpenTail(sc); }
     INPUT.forEach(e => window.addEventListener(e, release, { capture: true, passive: true }));
+    reanchorRef.current = reanchor;
     reanchor();
     return stop;
   }, [day, viewMode, weekendFilter]);
@@ -1241,6 +1255,8 @@ function LineupScreen({ state, setState }) {
   // in the compact bar), never over the sets: floating at the bottom it sat
   // on an artist's name.
   const jumpToNow = () => {
+    // A header pinned open over the sets would cover the hour it jumps to.
+    if (pinnedRef.current) setHeader((_lineupScroller()?.scrollTop || 0) >= overRef.current, false);
     if (viewMode === "grid") {
       const el = document.querySelector("[data-grid-scroll]");
       const nowMin = toNightMin(NOW.time);

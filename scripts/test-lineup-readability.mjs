@@ -215,6 +215,11 @@ try {
     await page.waitForTimeout(500);
     const y = await page.evaluate(() => { const g = document.querySelector('[data-grid-scroll]'); return Math.round(g.querySelector('[data-grid-lead]').offsetHeight + (toNightMin(NOW.time) - GRID_START_MIN) * GRID_PX_PER_MIN - g.scrollTop); });
     check(y >= 30 && y <= 120, `grid opens with the current hour ${y}px down, expected just under the stage names`);
+    // Open the header over the grid, wait, tap Now: the hour is not left under it.
+    await page.click('[data-lineup-expand]'); await page.clock.runFor(2500); await page.waitForTimeout(350);
+    await page.click('[data-lineup-filters] [data-lineup-now]'); await page.clock.runFor(1500); await page.waitForTimeout(900);
+    const gap = await page.evaluate(() => { const g = document.querySelector('[data-grid-scroll]'), f = document.querySelector('[data-lineup-filters]'); const hour = g.getBoundingClientRect().top + g.querySelector('[data-grid-lead]').offsetHeight + (toNightMin(NOW.time) - GRID_START_MIN) * GRID_PX_PER_MIN - g.scrollTop; return Math.round(hour - (f.dataset.collapsed === '1' ? 0 : f.getBoundingClientRect().bottom)); });
+    check(gap > 0 && (await state(page)).collapsed, `grid: Now leaves the hour under the open header (${gap}px below it)`);
     await ctx.close();
   } catch (err) { check(false, `GRID opening hour threw: ${err.message}`); }
 
@@ -537,6 +542,11 @@ try {
     await page.clock.runFor(1500); await page.waitForTimeout(600);
     const e = await page.evaluate(() => { const sc = document.querySelector('[data-lineup-scroll]'), a = sc.querySelector('[data-open-anchor]'); return a ? Math.round(a.getBoundingClientRect().top - sc.getBoundingClientRect().top) : null; });
     check(e !== null && Math.abs(e) <= 2, `empty plan: the hour is ${e}px from the top of the list after the page settles`);
+    // A name above the hour that refits late (fonts on a slow phone) keeps it there.
+    await page.evaluate(() => { const a = document.querySelector('[data-open-anchor]'); let r = a.previousElementSibling; while (r && r.offsetHeight < 20) r = r.previousElementSibling; r.style.paddingBottom = '36px'; });
+    await page.waitForTimeout(400);
+    const late = await page.evaluate(() => Math.round(document.querySelector('[data-open-anchor]').getBoundingClientRect().top - document.querySelector('[data-lineup-scroll]').getBoundingClientRect().top));
+    check(Math.abs(late) <= 2, `empty plan: a row above the hour that grew late moved it ${late}px`);
     await ctx.close();
   } catch (err) { check(false, `empty-plan block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 

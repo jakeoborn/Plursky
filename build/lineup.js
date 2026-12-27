@@ -1163,6 +1163,7 @@ function LineupScreen({
     placeHeader(animate);
   }, [placeHeader]);
   var openHoldRef = React.useRef(false);
+  var reanchorRef = React.useRef(null);
   var tapLockRef = React.useRef(0);
   var unfoldByTap = () => {
     tapLockRef.current = performance.now() + 400;
@@ -1197,7 +1198,7 @@ function LineupScreen({
         top = t;
         if (ro && t) ro.observe(t);
       }
-      if (sc && sc.scrollTop > 0) {
+      if (sc && sc.scrollTop > 0 && !reanchorRef.current?.()) {
         var at = sc.scrollTop,
           shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
         if (shift) {
@@ -1342,29 +1343,47 @@ function LineupScreen({
     if (!openHoldRef.current) return undefined;
     var sc = document.querySelector("[data-lineup-scroll]");
     if (!sc) return undefined;
+    var held = sc.scrollTop;
     var reanchor = () => {
-      if (!openHoldRef.current) return;
       var a = sc.querySelector("[data-open-anchor]");
-      if (!a) return;
+      if (!a) return false;
+      if (!openHoldRef.current && Math.abs(sc.scrollTop - held) > 1) {
+        stop();
+        return false;
+      }
       fitOpenTail(sc);
-      var top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-      if (Math.abs(sc.scrollTop - top) > 1) sc.scrollTop = top;
+      var at = sc.scrollTop,
+        top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + at;
+      if (Math.abs(at - top) > 1) {
+        sc.scrollTop = top;
+        ownScrollRef.current += sc.scrollTop - at;
+      }
+      held = sc.scrollTop;
+      return true;
     };
-    var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(reanchor) : null;
+    var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => {
+      reanchor();
+    }) : null;
     if (ro) {
       ro.observe(sc);
       for (var c of sc.children) {
         if (c.hasAttribute("data-open-anchor")) break;
-        ro.observe(c);
+        ro.observe(c, {
+          box: "border-box"
+        });
       }
     }
     var INPUT = ["wheel", "touchstart", "pointerdown", "keydown"];
-    var settle = setTimeout(() => release(), 1500);
-    var stop = () => {
+    var settle = setTimeout(() => {
+      reanchor();
+      openHoldRef.current = false;
+    }, 1500);
+    function stop() {
       clearTimeout(settle);
       if (ro) ro.disconnect();
+      reanchorRef.current = null;
       INPUT.forEach(e => window.removeEventListener(e, release, true));
-    };
+    }
     function release() {
       openHoldRef.current = false;
       stop();
@@ -1374,6 +1393,7 @@ function LineupScreen({
       capture: true,
       passive: true
     }));
+    reanchorRef.current = reanchor;
     reanchor();
     return stop;
   }, [day, viewMode, weekendFilter]);
@@ -1542,6 +1562,7 @@ function LineupScreen({
     return () => io.disconnect();
   }, [viewMode, day, dayArtists, filter, sortBy]);
   var jumpToNow = () => {
+    if (pinnedRef.current) setHeader((_lineupScroller()?.scrollTop || 0) >= overRef.current, false);
     if (viewMode === "grid") {
       var el = document.querySelector("[data-grid-scroll]");
       var nowMin = toNightMin(NOW.time);
