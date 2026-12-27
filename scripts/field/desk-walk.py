@@ -68,11 +68,23 @@ class Simulator:
     def __init__(self, udid):
         self.udid = udid
 
+    async def _location(self, *args):
+        # No stdin: the prompts own it. Not subprocess.run: a stuck simctl would stop the whole script.
+        p = await asyncio.create_subprocess_exec(
+            "xcrun", "simctl", "location", self.udid, *args, stdin=asyncio.subprocess.DEVNULL)
+        try:
+            code = await asyncio.wait_for(p.wait(), 30)
+        except asyncio.TimeoutError:
+            p.kill()
+            raise
+        if code:
+            raise RuntimeError(f"simctl location ended with {code}")
+
     async def set(self, lat, lng):
-        subprocess.run(["xcrun", "simctl", "location", self.udid, "set", f"{lat:.6f},{lng:.6f}"], check=True)
+        await self._location("set", f"{lat:.6f},{lng:.6f}")
 
     async def clear(self):
-        subprocess.run(["xcrun", "simctl", "location", self.udid, "clear"], check=False)
+        await self._location("clear")
 
 
 @contextlib.asynccontextmanager
