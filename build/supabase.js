@@ -2837,7 +2837,7 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     });
     return {
       error: error?.message || null,
-      refused: /^(22|23|42|PGRST1)/.test(error?.code || "")
+      refused: /^(22|23|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -3269,7 +3269,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
       error: error?.message || null,
       missing,
       dead,
-      refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "")
+      refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {

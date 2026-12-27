@@ -2443,7 +2443,7 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     });
     // The server said no (bad value, no permission, a request it cannot read).
     // Sending it again cannot help, unlike a lost connection, with no such code.
-    return { error: error?.message || null, refused: /^(22|23|42|PGRST1)/.test(error?.code || "") };
+    return { error: error?.message || null, refused: /^(22|23|42|PGRST102)/.test(error?.code || "") };
   } catch (e) {
     return { error: e?.message || "network" };
   }
@@ -2730,7 +2730,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
     const dead = error?.code === "28000";
     if (dead) setTimeout(() => _dmRefused(secret), 0); // after the caller has marked its message: nothing is stored once the page restarts
     const missing = /^(PGRST202|42883)$/.test(error?.code || "");
-    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "") };
+    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "") };
   } catch (e) { return { error: e?.message || "network" }; }
 }
 // The older room, named after both crew ids.

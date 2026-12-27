@@ -267,6 +267,9 @@ assert.deepEqual([asked(await say("q2")), group(), left()], [[null, false], ["q0
   ann.c.sbOutboxAdd({ type: "crew_msg", code: "crew", pid: "p_ann", name: "Ann" + half, body: "kept" + half }); await ann.c.sbOutboxDrain(); srv.from = from; assert.deepEqual([names, left()], [["Ann", "kept"], []]);
   ann.c.sbOutboxAdd({ type: "dm", to: B.dm, pid: "p_ann", presId: "p_bo", name: "Ann" + half, body: "kept too" + half }); await ann.c.sbOutboxDrain(); assert.deepEqual([JSON.stringify(srv).includes("kept too\\ud83d"), left()], [false, []]);
   srv.up = false; await say("q8"); srv.up = true; srv.from = (t) => ({ insert: async (row) => (row.body === "q8" ? { error: { code: "PGRST102", message: "Empty or invalid json" } } : from(t).insert(row)) }); assert.deepEqual([asked(await say("later")), left()], [[null, false], []], "one the server cannot read does not hold up the rest"); srv.from = from;
+  // A fault on the server's side is not the message's: it is kept.
+  srv.from = () => ({ insert: async () => ({ error: { code: "PGRST106", message: "schema" } }) }); assert.deepEqual([asked(await say("r0")), left()], [[null, true], ["r0"]], "kept while the server is set up wrong");
+  srv.from = from; await ann.c.sbOutboxDrain(); assert.deepEqual([srv.old.filter(m => m.body === "r0").length, left()], [1, []], "and goes once that is put right");
   const slow = phone(src.replace("_OUT_PATIENCE_MS = 8000", "_OUT_PATIENCE_MS = 20"), srv, "p_slow"), tell = (t) => slow.c.sbCrewSendMessage("crew", "p_slow", "N", t).then(plain); srv.up = false; await tell("q6"); srv.up = true;
   let free3; const gate3 = new Promise(f => { free3 = f; }); srv.from = (t) => ({ insert: async (row) => { if (row.body === "q6") await gate3; return from(t).insert(row); } });
   assert.deepEqual(asked(await Promise.race([tell("q7"), settle().then(() => settle()).then(() => ({ error: "held", queued: false }))])), [null, true], "behind one that hangs it waits, and the screen is told"); free3(); await settle(); srv.from = from; assert.deepEqual([group().slice(-2), slow.c.sbOutboxList().length], [["q6", "q7"], 0], "and it still goes, once");
@@ -364,8 +367,9 @@ if (process.argv.includes("--self-test")) {
     "a kept crew message goes as it is": ["body: _wholeText(body),", "body,"],
     "a name goes as it is": ["_wholeText(name) || ", "name || "],
     "a kept private message goes as it is": ["p_body: _wholeText(e.body)", "p_body: e.body"],
-    "an unreadable one is tried for ever": ["/^(22|23|42|PGRST1)/", "/^(22|23|42)/"],
+    "an unreadable one is tried for ever": ["/^(22|23|42|PGRST102)/", "/^(22|23|42)/"],
     "the ones that wait are not tried first": ["if (_sb && behind()) await", "if (false) await"],
+    "a fault on the server's side drops it": ["/^(22|23|42|PGRST102)/", "/^(22|23|42|PGRST1)/"],
     "held by one that hangs": ["await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);", "await _outLine(code);"],
     "full phone, crew message called waiting": ["    if (!sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed })) return { error: \"no_room\", queued: false };\n    return { error: null, queued: true };\n  }\n  window", "    sbOutboxAdd({ type: \"crew_msg\", code, pid, name, body: trimmed });\n    return { error: null, queued: true };\n  }\n  window"],
     "weak signal not counted": ["  window.plurskyNoteNetQueued?.(true);\n  if (!_outKept", "  if (!_outKept"],
@@ -374,7 +378,7 @@ if (process.argv.includes("--self-test")) {
     "failed read taken as empty": ["if (!rows) { timerOlder", "if (!rows) { onRows([], \"\"); timerOlder"],
     "failed older read not retried": ["timerOlder = setTimeout(older, _DM_RETRY_MS); break;", "break;"],
     "restart before the message is marked": ["if (dead) setTimeout(() => _dmRefused(secret), 0);", "if (dead) _dmRefused(secret);"],
-    "refused message shown as waiting": ["/^(22|23|28|42|PGRST1)/", "/^(22|23|42|PGRST1)/"],
+    "refused message shown as waiting": ["/^(22|23|28|42|PGRST102)/", "/^(22|23|42|PGRST102)/"],
     "sent to the shared room": ["...(to ? {", "...(false ? {"],
     "refused with a restart, still waiting": ["if (dead && !asked && ", "if (dead && "],
     "never the older room": ["if (r.missing && !pin?.used) return older();", "if (r.missing && !pin?.used) return;"],
