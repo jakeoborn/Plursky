@@ -172,17 +172,9 @@ function OnbCardPreview({
     };
   }, []);
   return React.createElement("div", null, React.createElement("div", {
-    style: {
-      display: "flex",
-      justifyContent: "center",
-      gap: 8
-    }
+    className: count === 1 ? "onb-card" : "onb-fan"
   }, artists.slice(0, count).map((a, i) => React.createElement("div", {
-    key: a.id,
-    style: {
-      width: count === 1 ? "72%" : "31%",
-      minWidth: 0
-    }
+    key: a.id
   }, React.createElement("div", {
     style: {
       aspectRatio: "4 / 5",
@@ -535,7 +527,7 @@ function OnboardingModal({
       paddingBottom: "env(safe-area-inset-bottom, 0px)",
       animation: "fadeIn .25s"
     },
-    className: page === 0 ? "onb-editorial-modal media-scope" : ""
+    className: page === 0 ? "onb-editorial-modal media-scope" : story ? `onb-story onb-story-${page} media-scope` : ""
   }, React.createElement("div", {
     className: page === 0 ? "onb-editorial-top" : "",
     style: {

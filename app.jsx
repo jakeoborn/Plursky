@@ -121,9 +121,9 @@ function OnbCardPreview({ artists, count = 1 }) {
   }, []);
   return (
     <div>
-      <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
+      <div className={count === 1 ? "onb-card" : "onb-fan"}>
       {artists.slice(0, count).map((a, i) => (
-        <div key={a.id} style={{ width: count === 1 ? "72%" : "31%", minWidth: 0 }}>
+        <div key={a.id}>
           <div style={{ aspectRatio: "4 / 5", borderRadius: 14, overflow: "hidden", background: "var(--paper-2)" }}>
             {cards[i] && <img src={cards[i].url} alt={`${a.name} set card`} style={{ width: "100%", height: "100%", display: "block" }} />}
           </div>
@@ -376,7 +376,7 @@ function OnboardingModal({ onDone, setState, state }) {
       display: "flex", flexDirection: "column",
       paddingTop: "var(--top-pad, 0px)", paddingBottom: "env(safe-area-inset-bottom, 0px)",
       animation: "fadeIn .25s",
-    }} className={page === 0 ? "onb-editorial-modal media-scope" : ""}>
+    }} className={page === 0 ? "onb-editorial-modal media-scope" : story ? `onb-story onb-story-${page} media-scope` : ""}>
       <div className={page === 0 ? "onb-editorial-top" : ""} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 52, padding: "0 8px 0 20px" }}>
         <span className={story ? "duo-data-s duo-ink2" : "duo-label duo-ink3"}>{scanFirst ? "Welcome" : story ? (page === 0 ? "PLURSKY / FIELD MODE" : `${page + 1} / 3`) : "Almost there"}</span>
         {story && <button onClick={() => setPage(3)} style={{ ...fieldIconBtn, width: "auto", padding: "0 12px", color: "var(--text-2)", fontSize: 15, fontWeight: 500 }}>Skip</button>}

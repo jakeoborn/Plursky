@@ -1359,6 +1359,30 @@
   .hist-ysec:has(>.hist-grid[hidden]) .hist-yh h2{font-size:40px;line-height:1.1}
   /* The landing's list on a phone: the state is a line under the dates. */
   @media (max-width:520px){.lp-row{row-gap:3px!important}}
+  /* What's next on an artist's page: the festivals' pictures, one swipe row. */
+  .vx-next{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;margin:4px -16px 0;padding:0 16px 6px;scroll-padding:0 16px;scrollbar-width:none}
+  .vx-next::-webkit-scrollbar{display:none}
+  .vx-next>.vx-tile{flex:0 0 158px;width:158px;box-sizing:border-box;aspect-ratio:auto;min-height:212px;scroll-snap-align:start;padding:12px}
+  .vx-next>div.vx-tile{cursor:default}
+  .vx-next .vx-text>b{font-size:16px}
+  .vx-tile>.hist-pic{position:absolute;inset:0;z-index:-1;background:none}
+  .vx-tile>.hist-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.05) 18%,rgba(10,10,10,.72) 55%,rgba(10,10,10,.93) 100%)}
+  /* Memories: a set you shot opens on your own photo. */
+  .vx-memory{overflow:hidden}
+  .vx-memory>.vx-memory-head{flex-wrap:wrap}
+  /* A photo this phone no longer holds stays the small tile it was. */
+  .vx-memory .vx-memory-cover:not([data-cover="none"]){order:-1;flex:none!important;width:calc(100% + 28px)!important;height:auto!important;aspect-ratio:16/10;margin:-10px -12px 0 -16px;border-radius:0!important}
+  /* First run, pages 2 and 3: the cards at full size over the site's own night. */
+  .onb-story{background:#0C0B0A!important;color:var(--media-ink)!important;--ink-2:var(--media-ink-2);--acc-ink:var(--media-ink);isolation:isolate}
+  .onb-story::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,11,10,.5),rgba(12,11,10,.2) 34%,rgba(12,11,10,.9) 70%,#0C0B0A),url(./night-peak.webp) center/cover}
+  .onb-story-2::before{background-image:linear-gradient(180deg,rgba(12,11,10,.82),rgba(12,11,10,.4) 14%,rgba(12,11,10,.2) 34%,rgba(12,11,10,.9) 70%,#0C0B0A),url(./night-prints.webp)}
+  .onb-card>div{width:min(86%,46vh);margin:0 auto;border-radius:18px;box-shadow:0 26px 60px rgba(0,0,0,.6)}
+  .onb-fan{display:grid;justify-items:center;padding:14px 0 10px}
+  .onb-fan>div{grid-area:1/1;width:min(56%,34vh);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+  .onb-fan>div:nth-child(1){z-index:2}
+  .onb-fan>div:nth-child(2){transform:translateX(-36%) rotate(-8deg) scale(.88)}
+  .onb-fan>div:nth-child(3){transform:translateX(36%) rotate(8deg) scale(.88)}
+  .onb-story [data-photo-credits-link]{color:var(--media-ink)!important;background:rgba(12,11,10,.55);border-radius:22px}
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" integrity="sha384-GFr3yTh5lJznCbZfpTtXnwboFsxqtTQoeTZCRHhE0579KrRmlCzen5AA8ohaB5ug" crossorigin="anonymous"></script>
 <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" integrity="sha384-DGyLxAyjq0f9SPpVevD6IgztCFlnMF6oW/XQGmfe+IsZ8TqEiDrcHkMLKI6fiB/Z" crossorigin="anonymous"></script>
