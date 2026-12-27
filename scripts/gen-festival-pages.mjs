@@ -21,7 +21,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, lastYearsMap, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -1148,9 +1148,8 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
     });
   } else if (names.length) {
     // No map here yet, but last year's page has one: say so and link it.
-    const base = cfg.id.replace(/-\d{4}$/, '');
-    const was = REG.find(f => f.config.id === `${base}-${cfg.year - 1}`)?.config;
-    if (was && plateFor(was)) items.push({
+    const was = lastYearsMap(cfg, DS);
+    if (was) items.push({
       q: `Is there a map for ${cfg.name}?`,
       a: `Plursky does not have a map for ${cfg.name} yet. Our ${was.name} stage layout is on that year's page.`,
       link: { href: `/f/${was.id}/#map-h`, text: `See the ${was.name} map` },

@@ -387,6 +387,20 @@ for (const needle of ["fileFp('first/index.html')", "fileFp('birthday/index.html
   }
 }
 
+// ── Last year's map ───────────────────────────────────────────────────
+// A page with no map of its own links last year's layout: take that layout away
+// and this year's page, and only it, must move.
+{
+  const e = REG.find(x => fingerprintInput(x, deps(DS)).lastYearsMap);
+  if (!e) fail('no festival page links last year\'s map: that input never ran');
+  else {
+    const was = `${e.config.id.replace(/-\d{4}$/, '')}-${e.config.year - 1}`;
+    const got = moved(null, dsPatch(was, { config: { ...DS[was].config, mapImage: '' } }));
+    if (got.length === 1 && got[0] === e.config.id) pass(`${was} losing its map moves ${e.config.id} only`);
+    else fail(`${was} losing its map should move ${e.config.id} only, moved: ${got.join(', ') || 'nothing'}`);
+  }
+}
+
 // ── Verdict ───────────────────────────────────────────────────────────
 if (failures) {
   console.error(`[fingerprint] FAILED — ${failures} check(s)`);
