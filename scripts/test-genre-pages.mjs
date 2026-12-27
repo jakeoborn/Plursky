@@ -68,6 +68,16 @@ const idx = readFileSync(join(DIR, 'index.html'), 'utf8');
 if (/(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|published) (?:on )?(?:\d{4}-\d{2}|[A-Z][a-z]{2} \d))/i.test(idx.replace(/<[^>]*>/g, ' '))) fail('genres/ index prints a check date'); else ok();
 if (!decode(idx).includes(`${want.size} genres on the ${ALLOW.map(id => cfg(id).name).join(' and ')} lineup, by Plursky's own genre tags.`)) fail('genres/ index: intro count or named lineup does not match the data'); else ok();
 if (/not tagged/i.test(idx) || !idx.includes('have not been source-verified for these pages')) fail('genres/ index: the other-festivals note is missing or says "not tagged"'); else ok();
+// A tile's face is an act the genre was given to, and every page with a face links its credit.
+for (const k of dirs) {
+  const li = idx.split(`<a href="/genres/${k}/">`)[1]?.split('</a>')[0] || '', who = decode((li.match(/, with ([^<]*)</) || [])[1] || '');
+  if (li.includes('<img') ? !want.get(k)?.has(who) : who) fail(`genres/ index: ${k} shows ${who || 'an unnamed face'}, not one of its acts`); else ok();
+  const html = readFileSync(join(DIR, k, 'index.html'), 'utf8');
+  const out = [...((html.match(/<ul class="faces">([\s\S]*?)<\/ul>/) || [])[1] || '').matchAll(/<strong>([^<]*)<\/strong>/g)].map(m => decode(m[1])).find(n => !want.get(k)?.has(n));
+  if (out) fail(`${k}: a face of ${out}, who is not tagged ${k}`); else ok();
+  if (html.includes('<img') && !html.includes('/photo-credits.html#')) fail(`${k}: faces without a Photo credits link`); else ok();
+}
+if (idx.includes('<img') && !idx.includes('/photo-credits.html#')) fail('genres/ index: faces without a Photo credits link'); else ok();
 const sm = existsSync(join(ROOT, 'sitemap-genres.xml')) ? readFileSync(join(ROOT, 'sitemap-genres.xml'), 'utf8') : '';
 const locs = new Set([...sm.matchAll(/<loc>https:\/\/plursky\.com\/genres\/([^<]*)<\/loc>/g)].map(m => m[1].replace(/\/$/, '')));
 if (!(locs.has('') && locs.size === dirs.size + 1 && [...dirs].every(d => locs.has(d)))) fail(`sitemap-genres.xml lists ${locs.size} URLs for ${dirs.size} pages + the index`); else ok();

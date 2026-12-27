@@ -449,6 +449,24 @@ const EARLY = new Map(readJson(path.join(ROOT, 'first/data.json')).series.flatMa
 function sawFirstLink(id) { return EARLY.get(id) >= SAW_FIRST_MIN ? `<a class="btn ghost" href="/first/#add=${id}">Were you there? See who you saw first</a>` : ''; }
 const SAW_FIRST_LINKS = /<a class="btn ghost" href="\/first\/[^>]*>[^<]*<\/a>/g;
 
+// Only on the index, so the edition pages keep their <lastmod>. Each festival is
+// a photo tile, two across on a phone; the open one takes the full row and its
+// years unfold under the photo.
+const TILE_CSS = `<style>
+  ul.fests { display:grid; grid-template-columns:repeat(auto-fill,minmax(136px,1fr)); grid-auto-flow:dense; gap:8px; }
+  ul.fests > li:has(details[open]) { grid-column:1/-1; }
+  ul.fests summary { position:relative; isolation:isolate; display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; gap:3px; height:128px; min-height:0; padding:12px; border:0; border-radius:14px; overflow:hidden; background:#1E2829; color:#F5F3ED; }
+  ul.fests summary > img { position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; }
+  ul.fests summary::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(10,10,10,.06) 20%,rgba(10,10,10,.66) 62%,rgba(10,10,10,.92)); }
+  ul.fests strong { font-size:18px; line-height:1.08; max-width:100%; overflow-wrap:break-word; }
+  ul.fests summary .n { margin:0; color:#E3DFD5; font-size:13px; }
+  ul.fests details.fold > summary::after { position:absolute; right:10px; top:8px; width:26px; height:26px; border-radius:50%; background:rgba(10,10,10,.62); color:#F5F3ED; font-size:19px; line-height:25px; }
+  ul.fests summary:focus-visible { outline:3px solid var(--signal); outline-offset:2px; }
+  ul.fests details[open] > summary { height:180px; } ul.fests details[open] strong { font-size:26px; }
+</style>
+`;
+const photoOf = fid => existsSync(path.join(ROOT, 'past-photos', `${fid}.webp`)) ? `<img src="/past-photos/${fid}.webp" alt="" width="480" height="320" loading="lazy" decoding="async">` : '';
+
 function indexPage() {
   const fams = [...new Set(INDEX.map(e => e.festivalId))]
     .map(fid => ({ fid, name: INDEX.find(e => e.festivalId === fid).festivalName, eds: familyOf(fid) }))
@@ -465,14 +483,14 @@ function indexPage() {
   <section aria-labelledby="all-h">
     <h2 id="all-h">Every festival, every year</h2>
     <ul class="fests">
-${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summary><strong>${esc(f.name)}</strong> <span class="n">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}</span></summary>
+${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summary>${photoOf(f.fid)}<strong>${esc(f.name)}</strong> <span class="n">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}</span></summary>
         <div class="yrs">${f.eds.map(e => `<a href="${pageHref(e.id)}">${e.year}</a>`).join(' ')}</div>${festPageFor(f.fid) ? `<p class="note"><a href="/f/${festPageFor(f.fid)}/">${esc(f.name)} ${festPageFor(f.fid).slice(-4)} festival page</a></p>` : ''}</details></li>`).join('\n')}
     </ul>
-    <p class="note">A year with fewer than ${MIN_ACTS} acts on record opens in the Plursky app.</p>
+    <p class="note">A year with fewer than ${MIN_ACTS} acts on record opens in the Plursky app. <a href="/photo-credits.html#g-acl">Photo credits</a></p>
   </section>
 </div>
 </main>`;
-  return { title: 'Past festival lineups & set times · Plursky', desc: `${total} past editions of ${fams.length} festivals: lineups and set times by day and stage.`, url: `${ORIGIN}/past/`,
+  return { title: 'Past festival lineups & set times · Plursky', desc: `${total} past editions of ${fams.length} festivals: lineups and set times by day and stage.`, url: `${ORIGIN}/past/`, css: TILE_CSS,
     ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Past festivals', url: `${ORIGIN}/past/` }, body };
 }
 
