@@ -428,7 +428,8 @@ if (fdata.length) {
 //                  on, and failing an unrelated PR for it teaches everyone to
 //                  ignore a red tick. Owned by .github/workflows/page-freshness.yml,
 //                  which runs the same script daily with --check-strict and,
-//                  when it fails, opens a regen PR from a bot/ branch.
+//                  when only the date moved, refreshes main itself
+//                  (refresh-calendar-pages.mjs); otherwise it opens a PR.
 //
 // So this gate deliberately runs the CALENDAR-TOLERANT --check: it renders each
 // stub on both sides of its end date and accepts either, which means a registry
@@ -3123,6 +3124,19 @@ for (const [script, label] of [
   }
 }
 
+// The daily refresh that pushes date-only page changes to main by itself.
+{
+  console.log("▸ Calendar refresh gate — only date-driven page changes reach main without a person");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-refresh-calendar-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`calendar refresh failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // Issue #740: the Pages deploy names its artifact per run attempt, waits
 // (bounded) for it to be listed, and deploys that same name.
 {
@@ -3292,6 +3306,17 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`photo pages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
+  console.log("▸ Climbing now in the app: right acts on the right day, both sets shown, worded as a pattern");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-climbing-app.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`climbing in the app failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 // Safety & care on the Me tab opens the active festival's own page (board C54).
@@ -5142,6 +5167,19 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`crew membership failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// The iPhone app's location goes through its own plugin, so iOS asks once and by name.
+{
+  console.log("▸ Native location gate — one request, the browser's callbacks, nothing left running");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-native-location.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`native location failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

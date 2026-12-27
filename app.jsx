@@ -628,13 +628,13 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
           }}
         />
         {q && (
-          <button onClick={() => setQ("")} style={{
+          <button onClick={() => setQ("")} className="hit" style={{
             background: "var(--paper-2)", border: "none", borderRadius: 99,
             width: 20, height: 20, color: "var(--muted)", fontSize: 13,
             cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
           }} aria-label="Clear">×</button>
         )}
-        <button onClick={onClose} style={{
+        <button onClick={onClose} className="hit" style={{
           background: "transparent", border: "none", color: "var(--ember-ink)",
           fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
           cursor: "pointer", whiteSpace: "nowrap",
@@ -650,7 +650,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               {QUICK.map((t, qi) => (
                 <button key={t.label} onClick={() => setQ(t.q)} style={{
                   background: "var(--paper-2)", border: "1px solid var(--line-2)",
-                  borderRadius: 999, padding: "6px 14px", cursor: "pointer",
+                  borderRadius: 999, minHeight: 36, padding: "6px 14px", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1, color: "var(--ink)",
                   fontWeight: 600, transition: "background 0.12s, border-color 0.12s",
                   animation: `springIn 0.3s ease-out ${qi * 25}ms both`,
@@ -827,6 +827,51 @@ function ToastHost() {
   );
 }
 
+// ── "Starts in 5 min" (board M35) ────────────────────────────────────────
+// While Plursky is open on the night, a saved set about to start says so on
+// whatever screen you are on. No permission needed, unlike the push reminder.
+const SET_SOON_MIN = 5;
+const _setSoonSaid = new Set();
+// The saved sets starting within SET_SOON_MIN, not said yet. Same rules as
+// scheduleReminders: the weekend you are on, and your arrival time on a split.
+function savedSetsStartingSoon(savedIds, now = Date.now()) {
+  // A 5-minute push reminder already says exactly this.
+  let pushed = [];
+  try { pushed = JSON.parse(localStorage.getItem(_REMINDERS_KEY) || "[]").filter(p => p?.leadMin === SET_SOON_MIN).map(p => p.id); } catch {}
+  return activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !_setSoonSaid.has(a.id) && !pushed.includes(a.id)).map(a => {
+    if (setTimeStatus(a) !== "confirmed") return null;
+    const w = attendWindow(a, undefined, savedIds), late = !!w?.partial;
+    const at = _artistStartMs(late ? { ...a, start: w.start } : a), min = at ? Math.ceil((at - now) / 60000) : 0;
+    return min > 0 && min <= SET_SOON_MIN ? { a, min, late } : null;
+  }).filter(Boolean);
+}
+function useSetSoonNotice(state, setState) {
+  const saved = state.saved.join(",");
+  React.useEffect(() => {
+    // Today's own card is already counting down to it.
+    if ((state.tab === "home" || state.tab === "landing") && !state.artist) return;
+    const tick = () => {
+      if (document.visibilityState === "hidden" || typeof window.plurskyToast !== "function") return;
+      const soon = savedSetsStartingSoon(saved ? saved.split(",") : []);
+      if (!soon.length) return;
+      soon.forEach(x => _setSoonSaid.add(x.a.id));
+      const { a, min, late } = soon[0], stage = STAGES.find(s => s.id === a.stage)?.name;
+      window.plurskyToast(soon.length > 1
+        ? `${soon.map(x => x.a.name).join(" and ")} start within ${Math.max(...soon.map(x => x.min))} min`
+        : `${a.name} ${late ? "is your next stop" : "starts"} in ${min} min${stage ? ` · ${stage}` : ""}`, {
+        duration: 12000, defer: true, actionLabel: soon.length > 1 ? "My plan" : "View",
+        onAction: () => soon.length > 1
+          ? setState(s => ({ ...s, tab: "home", artist: null }))
+          : setState(s => ({ ...s, artist: a.id })),
+      });
+    };
+    tick();
+    const t = setInterval(tick, 20000);
+    document.addEventListener("visibilitychange", tick);
+    return () => { clearInterval(t); document.removeEventListener("visibilitychange", tick); };
+  }, [saved, state.tab, state.artist, setState]);
+}
+
 // ── Screen links (v687) ──────────────────────────────────────────────────
 // Every screen has its own address, so Back, refresh and a copied link all
 // land where you were. The URL is written FROM state (App's effect below),
@@ -847,7 +892,7 @@ const _PLK_NAV_KEY = "plursky_nav_v1";
 // tags) is carried through untouched.
 const _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
 // Tabs that may be named in an address: the boot parser's list.
-const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists"];
+const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists","recap"];
 function _plkNavRead() {
   try { const a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; }
 }
@@ -869,9 +914,9 @@ function plurskyScreenUrl(s, keep) {
   if (s && s.tab && s.tab !== "landing") {
     const fid = (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id) || "";
     if (fid) q.set("f", fid);
-    // A tab the boot cannot reopen (recap, survey screens) is written as the
-    // festival's Today, so a refresh lands somewhere real instead of General
-    // Home.
+    // A tab the boot cannot reopen is written as the festival's Today, so a
+    // refresh lands somewhere real. Every tab is on the list today: one left off
+    // shares Today's address, so opening it can read as a step back to Today.
     const tab = _PLK_LINK_TABS.includes(s.tab) ? s.tab : "home";
     if (tab !== "home") q.set("tab", tab);
     if (tab === "past" && s.pastEdition) q.set("edition", s.pastEdition);
@@ -924,6 +969,13 @@ function plurskyNavTo(url, replace) {
     try { window.history.back(); return; } catch {}
   }
   if (replace) _plkNavReplace(url); else _plkNavPush(url);
+}
+
+// The in-app Back list after the browser moved to a screen: a step back uses up
+// its last entry, any other jump starts it over.
+function _navStackAfter(stack, tab, artist) {
+  const last = stack[stack.length - 1];
+  return last && last.tab === tab && (last.artist || null) === artist ? stack.slice(0, -1) : [];
 }
 
 function App() {
@@ -1063,7 +1115,7 @@ function App() {
     const dlFrom   = params.get("from"); // optional friend name
     const dlCrew   = params.get("crew"); // crew code from a shared invite link
     const validArtist = dlArtist && ARTISTS.find(a => a.id === dlArtist) ? dlArtist : null;
-    const validTab    = ["home","map","lineup","spotify","me","memories","past","artists"].includes(dlTab) ? dlTab : null;
+    const validTab    = _PLK_LINK_TABS.includes(dlTab) ? dlTab : null;
     // ?tab=past&edition=<id>: a festival page's "Look back" link. Only the
     // shape is checked here; HistoricalEditionView opens an id only if the
     // library index lists it, so a bad id reads "not in the library".
@@ -1170,7 +1222,7 @@ function App() {
         const raw = u.search || (u.hash?.startsWith("#?") ? u.hash.slice(1) : "");
         const params = new URLSearchParams(raw);
         const tab = params.get("tab");
-        if (["home","map","lineup","spotify","me","memories","past","artists"].includes(tab)) {
+        if (_PLK_LINK_TABS.includes(tab)) {
           const edition = params.get("edition");
           const pastEdition = tab === "past" && /^[a-z0-9-]+-\d{4}$/.test(edition || "") ? edition : null;
           setState(prev => ({ ...prev, tab, ...(tab === "past" ? { pastEdition } : {}) }));
@@ -1205,11 +1257,15 @@ function App() {
     }));
   }, []);
 
+  // With nothing behind it (the screen was opened from a link or a refresh),
+  // Back closes the artist, or goes up to the tab the screen lives under. It
+  // used to change nothing on Artists, Past festivals and Recap.
   const _popNav = React.useCallback(() => {
     setState(prev => {
       const stack = [...(prev._navStack || [])];
       const entry = stack.pop();
-      if (!entry) return { ...prev, artist: null };
+      if (!entry) return prev.artist ? { ...prev, artist: null }
+        : { ...prev, tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me", pastEdition: null };
       return { ...prev, ...entry, _navStack: stack };
     });
   }, []);
@@ -1270,6 +1326,7 @@ function App() {
       _navFollowRef.current = true;
       setState(p => ({
         ...p, tab: nextTab, artist: nextArtist,
+        _navStack: _navStackAfter(p._navStack || [], nextTab, nextArtist),
         // A look-back's cap holds while Back/Forward stays on that festival.
         ...(nextTab === "past" ? { pastEdition: nextEdition, pastBefore: nextEdition && p.pastEdition
           && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null } : {}),
@@ -1318,6 +1375,8 @@ function App() {
     pruneAlertsKept(state.saved);
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
+
+  useSetSoonNotice(state, setState);
 
   // Read this account's cloud row once per open, before anything is pushed, so a
   // new phone or browser gets the backup instead of overwriting it.
@@ -1447,7 +1506,7 @@ function App() {
               active={meFold.includes(state.tab) ? "me" : state.tab}
               current={state.artist ? null : state.tab}
               railOnly={!!state.artist}
-              onChange={t => setState({ ...state, tab: t, artist: null })}
+              onChange={t => setState({ ...state, tab: t, artist: null, _navStack: [] })}
             />
           );
         })()}
@@ -1501,6 +1560,11 @@ styleTag.textContent = `
   @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
   button:active { opacity: 0.75; }
+  /* A small button with a full 44px finger target: looks the same, taps easier. */
+  /* The map's credits button sits above the search sheet, not under it. */
+  [data-wide="full"] .maplibregl-ctrl-bottom-right { bottom: 128px; }
+  .hit { position: relative; }
+  .hit::after { content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
   @keyframes confetti-fall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
 `;
 document.head.appendChild(styleTag);

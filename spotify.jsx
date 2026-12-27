@@ -375,14 +375,15 @@ function SpotifyScreen({ state, setState }) {
               padding: "10px 0", borderBottom: "1px solid var(--line)",
             }}>
               <ArtistSwatch artist={a} size={48} />
-              <div style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                   onClick={() => setState({ ...state, tab: "home", artist: realId })}>
+              <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
+                   onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                   onClick={() => setState({ ...state, artist: realId })}>
                 <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
                 <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
                   {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
                 </div>
               </div>
-              <button onClick={() => toggleSave(state, setState, realId)} style={{
+              <button onClick={() => toggleSave(state, setState, realId)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
                 width: 34, height: 34, borderRadius: 34,
                 background: isSaved ? "var(--ember)" : "transparent",
                 color: isSaved ? "var(--ink)" : "var(--ink)",
@@ -412,8 +413,9 @@ function SpotifyScreen({ state, setState }) {
                   padding: "10px 0", borderBottom: "1px solid var(--line)",
                 }}>
                   <ArtistSwatch artist={a} size={48} />
-                  <div style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                       onClick={() => setState({ ...state, tab: "home", artist: a.id })}>
+                  <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
+                       onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                       onClick={() => setState({ ...state, artist: a.id })}>
                     <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
                     <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
                       {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
@@ -424,7 +426,7 @@ function SpotifyScreen({ state, setState }) {
                       </div>
                     )}
                   </div>
-                  <button onClick={() => toggleSave(state, setState, a.id)} style={{
+                  <button onClick={() => toggleSave(state, setState, a.id)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
                     width: 34, height: 34, borderRadius: 34,
                     background: isSaved ? "var(--ember)" : "transparent",
                     color: isSaved ? "var(--ink)" : "var(--ink)",
@@ -5964,15 +5966,20 @@ function _NightMap({ moments, onPinTap }) {
   if (!moments || !moments.length) return null;
   return (
     <div style={{ marginTop: 8 }}>
-      {/* 38px tall before v341, under the 44 floor. */}
+      {/* 38px tall before v341, under the 44 floor. A pin leads and the action is
+          in words: as a bare row with a small arrow, people missed it. */}
       <button onClick={() => setOpen(o => !o)} aria-expanded={open} className="duo-card" style={{
-        display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
-        width: "100%", minHeight: 48, padding: "0 16px",
+        display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "2px 10px",
+        width: "100%", minHeight: 48, padding: "6px 16px",
         border: "none", color: "var(--ink)", cursor: "pointer",
       }}>
-        <span className="duo-body-s" style={{ minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15 }}>Where this night happened</span>
-        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
-          style={{ flexShrink: 0, transform: open ? "rotate(90deg)" : "none", transition: "transform .2s" }}><path d="M9 18 L15 12 L9 6"/></svg>
+        {/* The width is in em so large text sends "Show map" to its own line
+            instead of squeezing these words until they break. */}
+        <span className="duo-body-s" style={{ flex: "1 1 9em", minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15, fontWeight: 600 }}>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--acc-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ verticalAlign: "-4px", marginRight: 10 }}><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+          Where this night happened
+        </span>
+        <span className="duo-body-s" style={{ flexShrink: 0, color: "var(--acc-ink)", fontWeight: 650 }}>{open ? "Hide" : "Show map"}</span>
       </button>
       {open && <div style={{ marginTop: 8 }}><MemoriesMapTab moments={moments} onPinTap={onPinTap} /></div>}
     </div>
@@ -7826,9 +7833,16 @@ function MemoriesScreen({ state, setState }) {
               ? <FieldButton onClick={handlePickClick}>Import from camera roll</FieldButton>
               : (
                 <p>
-                  Sets you mark as attended on the Lineup still build your library and your recap.
+                  The sets you mark as seen still build your library and your recap.
                 </p>
               )}
+            {/* The ticks in this screen sit behind Manage, which only shows once
+                there is something to manage. Recap asks which sets you saw, so
+                a person with no photos can mark them too. */}
+            {caughtSetsAsk(state.saved).length > 0 && (
+              <FieldButton data-mem-mark-sets kind="secondary" style={{ marginTop: 10 }}
+                onClick={() => setState(s => ({ ...s, tab: "recap", artist: null }))}>Mark the sets you saw</FieldButton>
+            )}
           </div>
         )}
         {totalCount === 0 && attendedTotal > 0 && (
@@ -8154,6 +8168,27 @@ function MemoriesScreen({ state, setState }) {
   );
 }
 
+// The nights with saved sets that have already played, for asking "which did you
+// see?" when there are no photos to answer it. A set without a published time
+// counts once its night has opened. Dates are each act's own weekend; between two
+// weekends the clock already points at the second, so the first one's nights are
+// read from the base dates or its crowd would be told nothing had played.
+function caughtSetsAsk(savedIds) {
+  const now = Date.now(), H = 3600000;
+  const w2 = FESTIVAL_CONFIG.weekendStartMs?.W2;
+  const past = d => !!d && typeof d.midnightUtc === "number" && now >= d.midnightUtc + 32 * H;
+  const played = a => {
+    const d = artistDayDate(a);
+    if (past(d)) return true;
+    if (w2 && now < w2 && a.weekend !== "W2" && past(FESTIVAL_CONFIG.dayDates?.[a.day])) return true;
+    if (!d || now < d.midnightUtc + 8 * H) return false;
+    const t = setTimingMin(a);
+    return t && t.start != null ? toNightMin(NOW.time) >= t.start : !tonightStartsAt();
+  };
+  const mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(a => a && played(a));
+  return festivalDayNums().map(n => ({ n, sets: mine.filter(a => a.day === n) })).filter(d => d.sets.length > 0);
+}
+
 // v137: manual attendance review — checkbox list of every saved set for a
 // given night. Toggling persists via markAttended/unmarkAttended which both
 // emit the "plursky-attended-change" event so other UI (Me-tab SETS CAUGHT)
@@ -8212,7 +8247,7 @@ function AttendanceReview({ night, savedNightArtists }) {
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div className="serif" style={{ fontSize: 14, lineHeight: 1.1 }}>{a.name}</div>
                   <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 2, fontWeight: 600 }}>
-                    {(stage?.short || "").toUpperCase()} · {setTimeLabel(a)}
+                    {[(stage?.short || "").toUpperCase(), a.start ? setTimeLabel(a) : "SET TIME NOT PUBLISHED"].filter(Boolean).join(" · ")}
                   </div>
                   {tracked && tracked.label && (
                     <span data-set-track-badge className="mono" style={{
@@ -9450,13 +9485,15 @@ function _computeRecap(state) {
     const em = window.toNightMin?.(a.end)   || 0;
     stageMinutes[a.stage] = (stageMinutes[a.stage] || 0) + Math.max(0, em - sm);
   });
-  const topStageId = Object.keys(stageMinutes).sort((x, y) => stageMinutes[y] - stageMinutes[x])[0];
+  const topStageId = Object.keys(stageMinutes).filter(k => stageMinutes[k] > 0).sort((x, y) => stageMinutes[y] - stageMinutes[x])[0];
   const topStage   = topStageId ? STAGES.find(s => s.id === topStageId) : null;
   const topStageMin = topStageId ? stageMinutes[topStageId] : 0;
 
   // Genre tally
   const byGenre = {};
-  caughtArtists.forEach(a => { byGenre[a.genre] = (byGenre[a.genre] || 0) + 1; });
+  // An act with no known genre is stored as "—": that is not a genre to report.
+  const genreOf = a => /[a-z0-9]/i.test(a.genre || "") ? a.genre : "";
+  caughtArtists.filter(genreOf).forEach(a => { byGenre[a.genre] = (byGenre[a.genre] || 0) + 1; });
   const topGenre = Object.keys(byGenre).sort((x, y) => byGenre[y] - byGenre[x])[0] || null;
 
   // First and last set (chronologically across all 3 nights)
@@ -9479,7 +9516,7 @@ function _computeRecap(state) {
 
   // Sunrise sets caught (started at or after 04:00 next-day, i.e. early-AM)
   const sunriseSets = caughtArtists.filter(a => {
-    const [h] = a.start.split(":").map(Number);
+    const h = a.start ? Number(a.start.split(":")[0]) : -1;
     return h >= 4 && h <= 8;
   });
 
@@ -9515,7 +9552,8 @@ function _computeRecap(state) {
     .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0))[0] || null;
 
   // v147: stages visited (unique stages with ≥1 attended set)
-  const stagesVisited = Array.from(new Set(caughtArtists.map(a => a.stage)));
+  const stagesVisited = Array.from(new Set(caughtArtists.map(a => a.stage)))
+    .filter(id => STAGES.some(s => s.id === id));   // no stage published yet is not a stage
   const stagesVisitedNames = stagesVisited
     .map(id => STAGES.find(s => s.id === id))
     .filter(Boolean)
@@ -9526,7 +9564,7 @@ function _computeRecap(state) {
   // approximate metres at festival pace (~75 m/min).
   const _artistEpochM = (a) => {
     const dm = CFG?.dayDates?.[a._night];
-    if (!dm) return 0;
+    if (!dm || !a.start) return 0;
     const [h, m] = a.start.split(":").map(Number);
     return dm.midnightUtc + (h < 6 ? h + 24 : h) * 3600000 + m * 60000;
   };
@@ -9594,7 +9632,7 @@ function _computeRecap(state) {
     genreBreakdown: (() => {
       const counts = {};
       caughtArtists.forEach(a => {
-        const g = (a.genre || "").toLowerCase();
+        const g = genreOf(a).toLowerCase();
         if (g) counts[g] = (counts[g] || 0) + 1;
       });
       return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([genre, count]) => ({ genre, count }));
@@ -9606,7 +9644,7 @@ function _computeRecap(state) {
       const chill = ["ambient","downtempo","lofi","acoustic","folk","singer-songwriter","jazz","blues"];
       let energy = 0, total = 0;
       caughtArtists.forEach(a => {
-        const g = (a.genre || "").toLowerCase();
+        const g = genreOf(a).toLowerCase();
         if (!g) return;
         total++;
         if (highEnergy.some(k => g.includes(k))) energy++;
@@ -9662,17 +9700,20 @@ function WrappedStory({ recap, onClose }) {
 
   const cards = React.useMemo(() => {
     const c = [];
+    // Stages are left out when none was published: "0 stages" is not a fact.
+    const n = (v, word) => `${v} ${word}${v === 1 ? "" : "s"}`;
+    const stages = recap.stagesVisitedCount > 0 ? n(recap.stagesVisitedCount, "stage") : "";
     c.push({
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: _festivalYearKicker(CFG),
       headline: <>Your <em>Wrapped</em></>,
-      sub: `${recap.setsCount} sets · ${recap.nights} nights · ${recap.stagesVisitedCount} stages`,
+      sub: [n(recap.setsCount, "set"), n(recap.nights, "night"), stages].filter(Boolean).join(" · "),
     });
     if (recap.setsCount > 0) c.push({
       bg: "linear-gradient(155deg, #1a120d 0%, #e85d2e 100%)",
       kicker: "SETS CAUGHT",
       headline: <>{recap.setsCount}</>,
-      sub: `across ${recap.nights} night${recap.nights !== 1 ? "s" : ""} and ${recap.stagesVisitedCount} stages`,
+      sub: `across ${[n(recap.nights, "night"), stages].filter(Boolean).join(" and ")}`,
     });
     if (recap.topStage) c.push({
       bg: `linear-gradient(155deg, #0a0618 0%, ${recap.topStage.color} 100%)`,
@@ -9684,7 +9725,7 @@ function WrappedStory({ recap, onClose }) {
       bg: "linear-gradient(155deg, #0a0618 0%, #ec4899 100%)",
       kicker: "TOP GENRE",
       headline: <>{recap.topGenre}</>,
-      sub: recap.genreBreakdown ? Object.entries(recap.genreBreakdown).sort((a,b) => b[1]-a[1]).slice(0,3).map(([g,n]) => `${g}: ${n}`).join(" · ") : "",
+      sub: (recap.genreBreakdown || []).slice(0, 3).map(({ genre, count }) => `${genre}: ${count}`).join(" · "),
     });
     if (recap.totalMin > 0) {
       const mi = recap.walkingMetersHi ? (recap.walkingMetersHi / 1609.34).toFixed(1) : null;
@@ -9692,7 +9733,7 @@ function WrappedStory({ recap, onClose }) {
         bg: "linear-gradient(155deg, #1a120d 0%, #22c55e 100%)",
         kicker: "TIME UNDER THE SKY",
         headline: <>{Math.round(recap.totalMin / 60 * 10) / 10}<span style={{ fontSize: "0.5em" }}> hours</span></>,
-        sub: mi ? `~${mi} miles walked between stages` : `${recap.setsCount} sets across ${recap.nights} nights`,
+        sub: mi ? `~${mi} miles walked between stages` : `${n(recap.setsCount, "set")} across ${n(recap.nights, "night")}`,
       });
     }
     if (recap.sunriseSetsCount > 0) c.push({
@@ -9741,7 +9782,7 @@ function WrappedStory({ recap, onClose }) {
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: "THAT'S A WRAP",
       headline: <>See you next year</>,
-      sub: `${recap.setsCount} sets · ${recap.stagesVisitedCount} stages · ${recap.momentsCount} memories`,
+      sub: [n(recap.setsCount, "set"), stages, recap.momentsCount > 0 ? (recap.momentsCount === 1 ? "1 memory" : `${recap.momentsCount} memories`) : ""].filter(Boolean).join(" · "),
       final: true,
     });
     return c;
@@ -11704,6 +11745,48 @@ function _RecapVideoCard({ recap, CFG }) {
   );
 }
 
+// Recap before anything is in it. Once saved sets have played it asks which of
+// them you saw, right here, so a recap needs no photos at all.
+function RecapStart({ state, setState, onDone }) {
+  const nights = caughtSetsAsk(state.saved);
+  const [count, setCount] = React.useState(() => getAttendedCount());
+  React.useEffect(() => {
+    const refresh = () => setCount(getAttendedCount());
+    window.addEventListener("plursky-attended-change", refresh);
+    return () => window.removeEventListener("plursky-attended-change", refresh);
+  }, []);
+  if (!nights.length) {
+    return (
+      <div style={{ padding: "40px 0 24px", textAlign: "center" }}>
+        <h2 className="duo-headline" style={{ margin: "0 0 8px" }}>Nothing to recap yet</h2>
+        <p className="duo-body-s duo-ink2" style={{ margin: 0 }}>
+          Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in.
+        </p>
+        <div style={{ maxWidth: 320, margin: "20px auto 0" }}>
+          <FieldButton data-recap-lineup onClick={() => setState(s => ({ ...s, tab: "lineup", artist: null, _navStack: [] }))}>Open the lineup</FieldButton>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div data-recap-start style={{ padding: "12px 0 24px" }}>
+      <h2 className="duo-headline" style={{ margin: "0 0 4px" }}>Which sets did you see?</h2>
+      <p className="duo-body-s duo-ink2" style={{ margin: 0 }}>Tap each one. No photos needed.</p>
+      {nights.map(d => (
+        <section key={d.n} style={{ marginTop: 16 }}>
+          <h3 className="duo-body-s" style={{ margin: 0, fontWeight: 650 }}>{FESTIVAL_CONFIG.dayDates?.[d.n]?.name || `Day ${d.n}`}</h3>
+          <AttendanceReview night={d.n} savedNightArtists={d.sets} />
+        </section>
+      ))}
+      {count > 0 && (
+        <div style={{ marginTop: 16 }}>
+          <FieldButton data-recap-see onClick={onDone}>See my recap</FieldButton>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function RecapScreen({ state, setState }) {
   const recap = React.useMemo(() => _computeRecap(state), [state]);
   // v226 (#6): cross-festival annual aggregate — null-safe so a recap
@@ -11785,14 +11868,9 @@ function RecapScreen({ state, setState }) {
           <TopBar title="Recap" sub={CFG.shortName?.toUpperCase()} tight />
         </div>
         <ScrollBody style={{ padding: "10px 20px 94px" }}>
-          <div style={{ padding: "40px 0 24px", textAlign: "center" }}>
-            <div className="serif" style={{ fontSize: 24, color: "var(--muted)", fontStyle: "italic", marginBottom: 8 }}>
-              Nothing to recap yet
-            </div>
-            <div className="mono" style={{ fontSize: 10, letterSpacing: 1.2, color: "var(--muted)" }}>
-              MARK SETS YOU CAUGHT IN MEMORIES — TODAY'S WEEKEND RECAP WILL FILL IN
-            </div>
-          </div>
+          {/* A fresh state object recomputes the recap. Only the button does it:
+              ticking one set must not swap the list away mid-way. */}
+          <RecapStart state={state} setState={setState} onDone={() => { _archiveRecap(CFG.id, _computeRecap(state)); setState(s => ({ ...s })); }} />
           {/* #6 (v226): a past-festival user with an empty current festival
               still gets their year recap above the archive list */}
           <FestivalYearCard yearData={yearData} />
@@ -11852,10 +11930,13 @@ function RecapScreen({ state, setState }) {
               <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{recap.setsCount}</div>
               <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>SETS CAUGHT</div>
             </div>
-            <div>
-              <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{_fmtHrsMin(recap.totalMin)}</div>
-              <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>ON DANCEFLOORS</div>
-            </div>
+            {/* No published set times, no hours to add up. */}
+            {recap.totalMin > 0 && (
+              <div>
+                <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{_fmtHrsMin(recap.totalMin)}</div>
+                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>ON DANCEFLOORS</div>
+              </div>
+            )}
             <div>
               <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{recap.nights}</div>
               <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>NIGHTS</div>

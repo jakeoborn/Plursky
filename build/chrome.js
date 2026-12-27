@@ -558,6 +558,15 @@ function artistFaceStyle(rec) {
   }
   return out;
 }
+function artistHeroPosition(rec, boxAspect) {
+  var f = rec && rec.face;
+  if (!f || !(boxAspect > 0)) return null;
+  var [x, y, w, h, ar] = f,
+    W = ar / boxAspect,
+    H = boxAspect / ar;
+  if (W > 1.001) return `${_pct(((x + w / 2) * W - 0.5) / (W - 1))} 50%`;
+  return H > 1.001 ? `50% ${_pct(((y + h / 2) * H - Math.min(0.5, Math.max(0.4, h * H / 2 + 0.2))) / (H - 1))}` : "50% 50%";
+}
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   var permanent = getPermanentArtistImage(name);
@@ -1410,7 +1419,8 @@ function DuoFace({
   size,
   ring = "",
   style,
-  className = ""
+  className = "",
+  tone = (null)
 }) {
   var resolved = useArtistPhoto(name);
   var rec = getArtistImage(name);
@@ -1421,9 +1431,10 @@ function DuoFace({
     "aria-hidden": "true",
     "data-face": name,
     "data-photo-source": photo ? rec?.source || "" : "initials",
+    "data-tone": !photo && tone ? "" : undefined,
     style: {
-      ...(!photo && _duoFaceAccent() ? {
-        "--face-acc": _duoFaceAccent()
+      ...(!photo && (tone || _duoFaceAccent()) ? {
+        "--face-acc": tone || _duoFaceAccent()
       } : {}),
       ...(size ? {
         width: size,
@@ -1472,13 +1483,15 @@ function VxFaceTile({
 function DuoAvatar({
   name,
   size = 40,
-  ring = ""
+  ring = "",
+  tone = (null)
 }) {
   var ms = _duoMembers(name);
   if (ms.length < 2) return React.createElement(DuoFace, {
     name: name,
     size: size,
-    ring: ring
+    ring: ring,
+    tone: tone
   });
   return React.createElement("span", {
     className: "duo-avp",
@@ -1490,10 +1503,12 @@ function DuoAvatar({
   }, React.createElement(DuoFace, {
     name: ms[0],
     ring: ring,
+    tone: tone,
     className: "duo-avp-a"
   }), React.createElement(DuoFace, {
     name: ms[1],
     ring: ring,
+    tone: tone,
     className: "duo-avp-b"
   }));
 }
@@ -2898,7 +2913,9 @@ function NotificationsCard({
     return React.createElement("button", {
       key: m,
       onClick: () => onPickLead(m),
-      className: "mono",
+      "aria-label": `${m} minutes before`,
+      "aria-pressed": on,
+      className: "mono hit",
       style: {
         padding: "4px 9px",
         borderRadius: 999,
@@ -3582,7 +3599,7 @@ function FestivalSwitcher({
     }, "Ended"));else if (!f.available) {
       parts.push(React.createElement("span", {
         key: "l"
-      }, f.previewOnly ? "Early access" : "Soon"));
+      }, f.previewOnly ? "Early access" : "Lineup soon"));
       if (lookBack) parts.push(React.createElement("span", {
         key: "lb",
         style: {
@@ -3592,13 +3609,15 @@ function FestivalSwitcher({
       }, "Look back: ", lookBack.year));
     } else if (f.scheduleTBA) parts.push(React.createElement("span", {
       key: "tba"
-    }, "Set times TBA"));else if (st.saved && !st.conflicts) parts.push(React.createElement("span", {
+    }, "Lineup out"));else if (st.saved && !st.conflicts) parts.push(React.createElement("span", {
       key: "r",
       style: {
         color: "var(--acc-ink)",
         fontWeight: 650
       }
-    }, "Ready"));
+    }, "Ready"));else if (!st.saved) parts.push(React.createElement("span", {
+      key: "out"
+    }, "Set times out"));
     return React.createElement("button", {
       key: f.config.id,
       onClick: () => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f),
@@ -3812,6 +3831,7 @@ function FestivalSwitcher({
       }
     }, "Switching reloads the app with that festival's lineup and map.", festivalPhotoCredits().length > 0 && React.createElement(React.Fragment, null, " ", React.createElement("button", {
       "data-photo-credits-open": "1",
+      className: "hit",
       onClick: () => setCreditsOpen(true),
       style: {
         background: "none",
@@ -5652,6 +5672,7 @@ Object.assign(window, {
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
   artistFaceStyle,
+  artistHeroPosition,
   getArtistImage,
   getShareableArtistImage,
   putArtistImage,

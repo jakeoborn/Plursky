@@ -13,12 +13,17 @@
 //   spelling   "tiesto" finds Tiësto and "above and beyond" finds Above & Beyond
 //   covered    nothing floats over a paywall button (#101) or the last row of a tab
 //   return     coming back from an artist keeps the chosen day
+//   back       Back always goes somewhere: from a link, after a tab tap, and to the screen an artist was opened from
+//   taps       a control that cannot do its job says why; small buttons take a whole fingertip
 //   live       My plan on a live night keeps Share in reach (#540)
 //   grid       the first hour is not under the stage names (#553)
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
 //   wellness   the map's wellness panel reads on paper, in Light and Dark, at every level
 //   satellite  the map's style button changes the map
 //   untimed    a festival night with no published set times is not "all done"
+//   soon       a saved set about to start says so on every screen, once (M35)
+//   words      the festival switcher and the home list say the same status words (W03)
+//   recap      Recap opens from Me, and with no photos it asks which sets you saw
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -67,7 +72,7 @@ const CASES = {
         await new Promise(r => setTimeout(r, 150));
         box.querySelector("button").click();
         await new Promise(r => setTimeout(r, 150));
-        const labels = [...box.querySelectorAll("span")].filter(e => /^(HYDRATION|ON FEET)$/.test(e.textContent));
+        const labels = [...document.querySelectorAll("span")] /* the panel opens in the sheet host, not in the box */.filter(e => /^(HYDRATION|ON FEET)$/.test(e.textContent));
         if (labels.length !== 2) out.push(`${theme}: the panel did not open`);
         for (const l of labels) for (const e of [l, l.nextElementSibling]) {
           let p = e; while (p && !rgb(getComputedStyle(p).backgroundColor)[3]) p = p.parentElement;
@@ -82,6 +87,23 @@ const CASES = {
       return out;
     });
     check(!bad.length, `wellness: too faint on the panel: ${bad.join("; ")}`);
+    // Nothing logged: the chip leaves with the map's closed sheet and comes back
+    // to the same clocks, not to 100% and 0 minutes.
+    const back = await page.evaluate(async () => {
+      localStorage.removeItem("wellness");
+      const now = Date.now, read = async () => {
+        const box = document.body.appendChild(document.createElement("div")), root = ReactDOM.createRoot(box);
+        root.render(React.createElement(WellnessPill));
+        await new Promise(r => setTimeout(r, 150));
+        const label = box.querySelector("button").getAttribute("aria-label");
+        root.unmount(); box.remove(); return label;
+      };
+      const first = await read();
+      Date.now = () => now() + 90 * 60000;
+      const later = await read(); Date.now = now;
+      return { first, later };
+    });
+    check(/Water 100%/.test(back.first) && !/Water 100%/.test(back.later) && /1h30/.test(back.later), `wellness: opening the sheet reset the clocks (${back.first} → ${back.later} after 90 min)`);
     await page.context().close();
   },
   async toast() {
@@ -192,7 +214,113 @@ const CASES = {
     check(/hasn.t published set times/i.test(on.text) && on.text.toLowerCase().includes(on.name.toLowerCase()), "untimed: Today does not list tonight's saved artist");
     check(!/live now|on now/i.test(off.text) && /set times not out yet/i.test(off.text), "untimed: with nothing saved, Today points at an act that is on now");
     check(/STARTS \d/i.test(noon.text) && !/your night is on/i.test(noon.text), "untimed: the night reads as on hours before it opens");
+    // Over, and the times never came: the lineup no longer promises them.
+    const over = await open("lost-lands-2026", { now: "2026-09-25T16:00:00Z" });
+    await over.evaluate(() => { window.ARTISTS = ARTISTS.map(a => ({ ...a, start: "", end: "" })); FESTIVALS_REGISTRY.find(f => f.config.id === "lost-lands-2026").scheduleTBA = true; window._pushNav({ tab: "lineup" }); });
+    await over.waitForTimeout(500);
+    const after = await over.evaluate(() => document.querySelector("[data-sched-tba]")?.innerText || "");
+    check(/no set times/i.test(after) && !/pending|we add set times/i.test(after), `untimed: a week after the festival the lineup says "${after.slice(0, 80)}"`);
+    await over.context().close();
+    // A day festival: Governors Ball's Sunday opens before noon, so at 4 PM it is on.
+    const day = await open("governors-ball-2026", { now: "2026-06-07T16:00:00-04:00" });
+    const early = await day.evaluate(() => ({ night: NOW.night, first: ARTISTS.filter(a => a.day === NOW.night && a.start).map(a => a.start).sort().find(t => t >= "08:00"), starts: tonightStartsAt() }));
+    check(early.first < "12:00" && early.starts === null, `untimed: at 4 PM a festival that opened at ${early.first} still reads "starts ${early.starts}"`);
+    await day.context().close();
     check(![...on.errors, ...off.errors, ...noon.errors].length, `untimed: ${[...on.errors, ...off.errors, ...noon.errors][0]}`);
+  },
+
+  async soon() {
+    const fid = "decadence-arizona-2026", probe = await open(fid);
+    const set = await probe.evaluate(() => { const a = ARTISTS.filter(x => x.day === 2 && x.start).sort((x, y) => toNightMin(x.start) - toNightMin(y.start))[8]; return { id: a.id, name: a.name, at: _artistStartMs(a) }; });
+    await probe.context().close();
+    const at = async (minBefore, saved = [set.id], extra = {}) => {
+      const page = await open(fid, { tab: "lineup", now: set.at - minBefore * 60000 + 5000, storage: { [`${fid}_saved_v1`]: JSON.stringify(saved), ...extra } });
+      await page.waitForTimeout(700);
+      return page;
+    };
+    const say = page => page.evaluate(() => [...document.querySelectorAll('[role="status"]')].map(e => e.innerText).find(t => /in \d+ min/i.test(t)) || "");
+    const near = await at(4);
+    const words = await say(near);
+    check(words.includes(set.name) && /starts in 4 min/.test(words), `soon: 4 minutes before a saved set the lineup says "${words}"`);
+    await near.getByRole("button", { name: "View" }).click(); await near.waitForTimeout(500);
+    check(await near.evaluate(() => new URLSearchParams(location.search).get("artist")) === set.id, "soon: View does not open the act");
+    await near.evaluate(() => window._pushNav({ tab: "me", artist: null })); await near.waitForTimeout(500);
+    check(!await say(near), "soon: the same set is announced twice");
+    check(!near.errors.length, `soon: ${near.errors[0]}`);
+    await near.context().close();
+    for (const [why, page] of [["12 minutes out", await at(12)], ["nothing saved", await at(4, [])], ["a 5-minute push reminder is set", await at(4, [set.id], { reminders_v1: JSON.stringify([{ id: set.id, leadMin: 5, fireMs: 0 }]) })]]) {
+      check(!await say(page), `soon: a notice with ${why}`);
+      await page.context().close();
+    }
+  },
+
+  async words() {
+    const page = await open("decadence-arizona-2026");
+    await page.getByRole("button", { name: /switch festival/i }).first().click();
+    await page.waitForTimeout(600);
+    const seen = await page.evaluate(() => {
+      const sheet = [...document.querySelectorAll("button")].map(b => b.innerText || "");
+      return Object.values(FESTIVALS_REGISTRY).filter(f => f.config.id !== FESTIVAL_CONFIG.id && f.available && !["live", "ended", "tba"].includes(_festivalPhase(f, Date.now()))).map(f => {
+        const row = sheet.find(t => t.includes(f.config.name) && t.includes(f.config.dates));
+        return { name: f.config.name, home: _landingFestivalState(f, Date.now(), false).label, row };
+      }).filter(x => x.row);
+    });
+    const off = seen.filter(x => !x.row.includes(x.home));
+    check(seen.length > 5, `words: only ${seen.length} upcoming festivals read from the switcher`);
+    check(!off.length, `words: ${off[0]?.name} is "${off[0]?.home}" at home and "${off[0]?.row.replace(/\s+/g, " ")}" in the switcher (${off.length} differ)`);
+    await page.context().close();
+  },
+
+  async recap() {
+    // The morning after, three saved sets, no photos. One act has no known genre.
+    const fid = "lost-lands-2026", now = "2026-09-21T16:00:00Z";
+    const probe = await open(fid);
+    const ids = await probe.evaluate(() => ARTISTS.filter(a => a.day === 1 && a.start).slice(0, 3).map(a => a.id));
+    await probe.context().close();
+    const page = await open(fid, { now, storage: { [`${fid}_saved_v1`]: JSON.stringify(ids) } });
+    await page.evaluate(ids => ids.forEach(id => { ARTISTS.find(a => a.id === id).genre = "—"; }), ids);
+    const go = async tab => { await page.evaluate(t => window._pushNav({ tab: t }), tab); await page.waitForTimeout(500); };
+    await go("me"); await go("recap");
+    check(/which sets did you see/i.test(await text(page)), "recap: Recap opened from Me went somewhere else, or did not ask which sets you saw");
+    await page.goBack(); await page.waitForTimeout(500);
+    check(await page.evaluate(() => /tab=me/.test(location.search)), "recap: browser Back from Recap did not return to Me");
+    await go("memories");
+    const ask = page.locator("[data-mem-mark-sets]");
+    check(await ask.count() === 1, "recap: Memories with no photos has no way to mark the sets you saw");
+    if (await ask.count()) await ask.click();
+    const rows = page.locator("[data-recap-start] section button");
+    await rows.first().waitFor({ timeout: 5000 }).catch(() => {});
+    check(await rows.count() === 3, `recap: ${await rows.count()} of 3 saved sets offered`);
+    for (let i = 0; i < await rows.count(); i++) await rows.nth(i).click();
+    check(await rows.count() === 3, "recap: the list left the screen before you were done ticking");
+    if (await rows.count()) await page.locator("[data-recap-see]").click();
+    await page.waitForTimeout(500);
+    const filled = await text(page);
+    check(/that was your weekend/i.test(filled) && /sets caught/i.test(filled), "recap: marked sets did not fill the recap");
+    check(!/went deep on —|festival was —/i.test(filled), "recap: an unknown genre is reported as \"—\"");
+    // Genres that are known read as words, never as an object.
+    await page.evaluate(ids => ids.forEach(id => { ARTISTS.find(a => a.id === id).genre = "Dubstep"; }), ids);
+    await go("me"); await go("recap");
+    await page.getByText("Your Wrapped").first().click().catch(() => {});
+    const seen = [];
+    for (let i = 0; i < 6; i++) { await page.waitForTimeout(150); seen.push(await text(page)); await page.mouse.click(330, 500); }
+    check(seen.some(t => /top genre/i.test(t)) && !seen.some(t => /\[object/i.test(t)), "recap: Wrapped's genre card prints [object Object]");
+    check(!page.errors.length, `recap: ${page.errors[0]}`);
+    // A festival that never published times: no crash, no "0m on dancefloors".
+    await page.evaluate(ids => ids.forEach(id => { const a = ARTISTS.find(x => x.id === id); a.start = ""; a.end = ""; }), ids);
+    await go("me"); await go("recap");
+    const bare = await text(page);
+    check(/sets caught/i.test(bare) && !/\b0m\b/i.test(bare), "recap: sets without times add up to 0m on dancefloors");
+    await page.context().close();
+    // Between ACL's two weekends: the first weekend's sets have played, the second's have not.
+    const acl = await open("acl-2026", { now: "2026-10-05T17:00:00Z" });
+    const between = await acl.evaluate(() => {
+      const pick = w => ARTISTS.find(a => a.day === 1 && (a.weekend || "") === w);
+      const both = ARTISTS.find(a => a.day === 1 && a.weekend !== "W1" && a.weekend !== "W2");
+      return { w1: caughtSetsAsk([pick("W1").id]).length, w2: caughtSetsAsk([pick("W2").id]).length, both: caughtSetsAsk([both.id]).length };
+    });
+    check(between.w1 === 1 && between.both === 1 && between.w2 === 0, `recap: between two weekends the played sets read ${JSON.stringify(between)}`);
+    await acl.context().close();
   },
 
   async search() {
@@ -299,6 +427,84 @@ const CASES = {
     await page.waitForTimeout(600);
     check(/^SAT/.test(before || "") && (await tab()) === before, `return: back from an artist the day is "${await tab()}", not "${before}"`);
     await page.context().close();
+  },
+
+  async back() {
+    const fid = "edc-lv-2026", settle = p => p.waitForTimeout(500);
+    const shown = p => p.evaluate(() => new URLSearchParams(location.search).get("tab") || "home");
+    for (const tab of ["artists", "past", "recap"]) {
+      const page = await open(fid, { tab });
+      await page.locator('button[aria-label="Back"]').first().click(); await settle(page);
+      check(await shown(page) === "me", `back: Back on ${tab}, opened from a link, went to "${await shown(page)}"`);
+      await page.context().close();
+    }
+    const page = await open(fid, { tab: "me" });
+    const stray = () => page.locator('button[aria-label="Go back"], button[aria-label="Back"]').count();
+    const tap = async name => { await page.evaluate(n => [...document.querySelectorAll("button")].find(b => b.innerText.trim() === n).click(), name); await settle(page); };
+    await page.evaluate(() => window._pushNav({ tab: "artists" })); await settle(page);
+    await tap("Lineup");
+    check(await stray() === 0, "back: a tab tap left a back arrow on Lineup");
+    await tap("Me");
+    await page.evaluate(() => window._pushNav({ tab: "artists" })); await settle(page);
+    await page.goBack(); await settle(page); await tap("Lineup");
+    check(await stray() === 0, "back: the browser's Back left a back arrow on Lineup");
+    await page.context().close();
+    const music = await open(fid, { tab: "spotify" });
+    await music.locator('[role="button"][aria-label]').first().click(); await settle(music);
+    check(/artist=/.test(music.url()), "back: a pick on Music did not open its artist");
+    await music.locator('button[aria-label="Back"]').first().click(); await settle(music);
+    check(await shown(music) === "spotify", `back: an artist opened from Music went back to "${await shown(music)}"`);
+    await music.context().close();
+  },
+
+  async taps() {
+    const fid = "edc-lv-2026", said = p => p.evaluate(() => [...document.querySelectorAll('[role="status"]')].map(e => e.innerText).join(" "));
+    const page = await open(fid, { tab: "map", storage: { plursky_use_realmap: "0" } });
+    const more = page.getByRole("button", { name: "More options" });
+    await more.waitFor();
+    const reach = await more.evaluate(b => { const r = b.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; return [-20, 20].every(d => b === document.elementFromPoint(x, y + d) && b === document.elementFromPoint(x + d, y)); });
+    check(reach, "taps: the map's More button takes less than a 40px fingertip");
+    await more.click();
+    check(await page.getByText("Rideshare").count() === 1, "taps: More options did not open");
+    await page.keyboard.press("Escape"); await page.waitForTimeout(200);
+    check(await page.getByText("Rideshare").count() === 0, "taps: Escape left the map menu open");
+    await page.evaluate(() => { Object.defineProperty(window, "Notification", { value: undefined, configurable: true }); });
+    await page.getByRole("button", { name: "Map layers" }).click();
+    await page.getByRole("button", { name: "Reminders" }).click(); await page.waitForTimeout(200);
+    check(/reminders are in Me/i.test(await said(page)), "taps: the map's Reminders switch did nothing and did not say why");
+    await page.context().close();
+    // A closed share sheet is a no, not a download; a download says so.
+    const art = await open(fid);
+    const r = await art.evaluate(async () => {
+      const c = document.createElement("canvas"); c.width = c.height = 4;
+      const blob = await new Promise(res => c.toBlob(res));
+      let saved = 0; HTMLAnchorElement.prototype.click = function () { if (this.download) saved++; };
+      navigator.canShare = () => true;
+      navigator.share = async () => { throw new DOMException("closed", "AbortError"); };
+      window._renderFestivalPassport = async () => c;
+      const shared = await window._shareFestivalPassport({ saved: [] });
+      const afterClose = saved;
+      navigator.canShare = () => false;
+      await _shareBlobAsImage(blob, { filename: "x.png", title: "x" });
+      return { shared, afterClose, saved };
+    });
+    await art.waitForTimeout(200);
+    check(r.shared === false && r.afterClose === 0, `taps: closing the share sheet still saved a file ${JSON.stringify(r)}`);
+    check(r.saved === 1 && /saved to your downloads/i.test(await said(art)), "taps: a download gave no sign of itself");
+    // The live card is inverted: its words must read on it, in both modes.
+    await art.context().close();
+    for (const mode of ["dark", "light"]) {
+      const me = await open(fid, { tab: "me", storage: { "plursky.appearance": mode, plursky_display_name: "Sam" } });
+      await me.getByRole("button", { name: "Go live" }).click(); await me.waitForTimeout(500);
+      const low = await me.evaluate(() => {
+        const lum = c => { const [r, g, b] = c.match(/[\d.]+/g).slice(0, 3).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+        const label = [...document.querySelectorAll(".duo-label")].find(e => /current stage/i.test(e.textContent));
+        const card = label.parentElement.parentElement, bg = lum(getComputedStyle(card).backgroundColor);
+        return [label, ...card.querySelectorAll(".duo-headline, .duo-body-s")].map(e => { const f = lum(getComputedStyle(e).color); return (Math.max(f, bg) + .05) / (Math.min(f, bg) + .05); }).filter(x => x < 4.5).length;
+      });
+      check(low === 0, `taps: ${low} lines on the live card are hard to read in ${mode}`);
+      await me.context().close();
+    }
   },
 
   async live() {

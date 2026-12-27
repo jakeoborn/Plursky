@@ -153,63 +153,85 @@ function _histMissingList(missing) {
   return parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts[parts.length - 1]}`;
 }
 
-// Where an edition not read from the festival's archived pages came from:
-// "from Clashfinder (fan-made)". The word "unofficial" is never shown (Jake,
-// 2026-12-11: "Don't say unofficial").
-function _histUnofficialTag(u) {
-  return `from ${u.name}`;
+// Where the record was read is never on a card or in a header (Jake,
+// 2026-12-27): it is one tap away, behind the edition's (i) button.
+function pastEditionLine(e) {
+  const n = (v, one) => `${v} ${one}${v === 1 ? "" : "s"}`;
+  return e.completeness === "lineup_only"
+    ? `${n(e.counts.artists, "act")} · lineup only`
+    : `${n(e.counts.sets, "set")} · ${n(e.counts.stages, "stage")}${e.completeness === "selected_stages" ? " · some stages" : ""}`;
 }
 
-function pastEditionLine(e) {
-  const what = e.completeness === "lineup_only"
-    ? `${e.counts.artists} artists · ${e.unofficialSource ? _histUnofficialTag(e.unofficialSource) : "set times not verified"}`
-    : `${e.counts.sets} sets · ${e.counts.stages} stages${e.completeness === "selected_stages" ? " · selected stages" : ""}${e.unofficialSource ? ` · ${_histUnofficialTag(e.unofficialSource)}` : ""}`;
-  return `${_histDateRange(e.days)} · ${what}`;
+// What each year's card shows. A photo taken at the festival that year comes
+// first; then one of the year's big names, from the reviewed photo ledger, the
+// one longest unseen. A year with neither gets the app's
+// own night scene, never another year's photo passed off as this one.
+function pastEditionCards(editions) {
+  const shown = new Map();   // photo -> the last card it was on
+  // A source may print a name in capitals; the photo ledger has its own spelling.
+  const named = (a, rec) => rec && rec.artist && rec.artist.toLowerCase() === a.toLowerCase() ? rec.artist : a;
+  return editions.map((e, i) => {
+    const acts = (e.top || []).map(a => { const rec = getPermanentArtistImage(a); return { name: named(a, rec), rec }; });
+    const own = typeof festivalPhotoFor === "function" ? festivalPhotoFor(e.festivalId, e.year) : null;
+    if (own && own.year === e.year) return { e, src: own.src, style: null, names: acts.map(a => a.name) };
+    const last = a => shown.has(a.rec.url) ? shown.get(a.rec.url) : -1;
+    const face = acts.filter(a => a.rec).sort((a, b) => last(a) - last(b))[0];
+    if (!face) return { e, src: "./night-fog.webp", style: null, names: acts.map(a => a.name) };
+    shown.set(face.rec.url, i);
+    return { e, src: face.rec.url, style: artistFaceStyle(face.rec), face: face.name, names: [face, ...acts.filter(a => a !== face)].map(a => a.name) };
+  });
+}
+
+function _PastEditionCard({ card, lead = false, before }) {
+  const { e, src, style, face, names } = card;
+  const [failed, setFailed] = React.useState(false);
+  return (
+    <button type="button" className={`vx-tile pe-card${lead ? " pe-lead" : ""}`} data-past-year={e.year} data-card-face={face || undefined}
+      aria-label={`Look back: ${e.year}, ${_histDateRange(e.days)}, ${pastEditionLine(e)}${names.length ? `, with ${names.join(", ")}` : ""}`}
+      onClick={() => openPastEdition(e.id, before)}>
+      {!failed && <span className="vx-media" aria-hidden="true"><img src={src} alt="" loading="lazy" decoding="async" style={style || undefined} onError={() => setFailed(true)} /></span>}
+      <span className="vx-text">
+        <span className="pe-y">{e.year}</span>
+        {names.length > 0 && <b>{lead ? names.join(" · ") : names[0]}</b>}
+        <span>{lead ? `${_histShortRange(e.days)} · ${pastEditionLine(e)}` : e.completeness === "lineup_only" ? "Lineup only" : pastEditionLine(e).split(" · ")[0]}</span>
+      </span>
+    </button>
+  );
 }
 
 // Home's "Past editions" section for the active festival. Renders nothing
 // until the library answers, and nothing when this festival has no edition:
 // no empty year card pretends an edition exists.
-// Shows the newest three; a festival with a long archive (DWP has 14 years)
-// folds the rest behind one "Show all" row instead of a 900px list (W17).
-const PAST_EDITIONS_FOLD = 3;
+// The newest year leads, then the others three across (nothing on Today scrolls
+// sideways). A long archive folds after two rows, behind a "+7" tile (W17).
+const PAST_EDITIONS_GRID = 6;
 function PastEditionsSection({ festivalId }) {
   const { editions } = usePastEditions(festivalId);
   const [all, setAll] = React.useState(false);
   React.useEffect(() => { setAll(false); }, [festivalId]);
   const before = +((/-(\d{4})$/.exec(festivalId || "") || [])[1]) || null;
-  if (!editions.length) return null;
-  const folded = !all && editions.length > PAST_EDITIONS_FOLD + 1;
-  const shown = folded ? editions.slice(0, PAST_EDITIONS_FOLD) : editions;
-  const rest = editions.slice(PAST_EDITIONS_FOLD);
-  const restSpan = rest.length ? (rest[rest.length - 1].year === rest[0].year ? `${rest[0].year}` : `${rest[rest.length - 1].year}–${rest[0].year}`) : "";
+  const cards = pastEditionCards(editions);
+  if (!cards.length) return null;
+  const [first, ...rest] = cards;
+  const folded = !all && rest.length > PAST_EDITIONS_GRID;
+  const shown = folded ? rest.slice(0, PAST_EDITIONS_GRID - 1) : rest;
   return (
-    <section aria-labelledby="past-editions-h" style={{ padding: "0 20px" }}>
-      <h2 id="past-editions-h" className="duo-sect" style={{ marginBottom: 4 }}>Past editions</h2>
-      {shown.map(e => (
-        <button key={e.id} onClick={() => openPastEdition(e.id, before)} style={{
-          width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 64, padding: "10px 0",
-          background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
-          color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
-        }}>
-          <div style={{ flex: 1, minWidth: 0 }}>
-            <div style={{ fontSize: 17, lineHeight: "22px", fontWeight: 600 }}>Look back: {e.year}</div>
-            <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)", fontVariantNumeric: "tabular-nums" }}>{pastEditionLine(e)}</div>
-          </div>
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 6 L15 12 L9 18"/></svg>
-        </button>
-      ))}
-      {folded && (
-        <button type="button" data-past-more onClick={() => setAll(true)} aria-expanded="false" style={{
-          width: "100%", display: "flex", alignItems: "center", gap: 12, minHeight: 52, padding: "10px 0",
-          background: "transparent", border: "none", borderBottom: "1px solid var(--line)",
-          color: "var(--ink)", textAlign: "left", fontFamily: "inherit", cursor: "pointer",
-        }}>
-          <span style={{ flex: 1, minWidth: 0, fontSize: 15, lineHeight: "20px", fontWeight: 600 }}>
-            Show all {editions.length} years <span style={{ fontWeight: 400, color: "var(--text-2)", fontVariantNumeric: "tabular-nums" }}>· {rest.length} more, {restSpan}</span>
-          </span>
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M6 9 L12 15 L18 9"/></svg>
-        </button>
+    <section className="pe" aria-labelledby="past-editions-h">
+      <div className="pe-h">
+        <h2 id="past-editions-h" className="duo-sect">Past editions</h2>
+        {rest.length > 0 && <span>{cards.length} years, back to {rest[rest.length - 1].e.year}</span>}
+      </div>
+      <_PastEditionCard key={first.e.id} card={first} lead before={before} />
+      {rest.length > 0 && (
+        <div className="vx-grid3 pe-grid" role="group" aria-label="Earlier years">
+          {shown.map(c => <_PastEditionCard key={c.e.id} card={c} before={before} />)}
+          {folded && (
+            <button type="button" className="pe-more" data-past-more aria-expanded="false" aria-label={`Show all ${cards.length} years`} onClick={() => setAll(true)}>
+              <b>+{rest.length - shown.length}</b>
+              <span>{rest[rest.length - 1].e.year}–{rest[shown.length].e.year}</span>
+            </button>
+          )}
+        </div>
       )}
     </section>
   );
@@ -565,7 +587,7 @@ function _HistLibrary({ state, setState }) {
           <button onClick={() => _histBack(state, setState)} aria-label="Back" style={fieldIconBtn}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>
           </button>
-          <div className="np-mono hist-bar-sub">Past schedules · every source named</div>
+          <div className="np-mono hist-bar-sub">Past schedules</div>
         </div>
         <ScrollBody style={{ position: "relative", padding: "0 0 94px" }}>
           <div className="hist-sheet">
@@ -575,11 +597,11 @@ function _HistLibrary({ state, setState }) {
                   <div className="np-mono">Plursky archive</div>
                   {first && <div className="np-mono" style={{ marginTop: 2 }}>{first}–{allYears[0]}</div>}
                 </div>
-                <div className="np-stamp" aria-hidden="true">Every<br />source<br />named</div>
+                {first && <div className="np-stamp" aria-hidden="true">Since<br />{first}</div>}
               </div>
               <div className="hist-titlebox">
                 <h1 className="hist-fname hist-libname">Past festivals</h1>
-                <p className="hist-libintro">Every lineup and set time we could find. Each year names its source.</p>
+                <p className="hist-libintro">Every lineup and set time we could find.</p>
               </div>
               {res.status === "ready" && (
                 <dl className="hist-stats" data-library-stats>
@@ -703,7 +725,7 @@ const _HIST_METHOD = {
 };
 // An unofficial source's kind, in the words the About sheet uses ("From …").
 const _HIST_UNOFFICIAL = {
-  fan_timetable: n => `a fan-made timetable on ${n}`, press: n => `an article on ${n}`, wikipedia: () => "Wikipedia",
+  fan_timetable: n => n, press: n => `an article on ${n}`, wikipedia: () => "Wikipedia",
   social: n => `a post on ${n}`, poster: n => `a lineup poster found on ${n}`,
   festival_site: n => `the festival's own timetable on ${n}`,
   schedule_graphic: n => `the festival's printed set times, as posted on ${n}`,
@@ -1048,7 +1070,7 @@ function _histClosers(edition) {
 // Lineup rows that are not acts: placeholders and festival attractions
 // ("Donavan's Yard", a bingo tent). Mirrors NOT_ACTS in
 // scripts/historical/night-closers.mjs; keep the two in step.
-const _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
+const _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|school of rock(?: .*)?|(?:the performer )?plug in (?:performer )?showcase)$/i;
 const _histNotAct = name => _HIST_NOT_ACTS.test(String(name || "").trim());
 // A lineup-only year has no set times to say who closed the night, so acts
 // lead by how many years within two of it gave them a headline slot at any
@@ -1222,11 +1244,9 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const ups = React.useMemo(() => _histUps(e, climbRes.status === "ready" && climbRes.data ? climbRes.data[meta.id] : null), [e, climbRes, meta.id]);
   const lineupOnly = meta.completeness === "lineup_only";
   const lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
-  const frozen = meta.unofficialSource
-    ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}`
-    : meta.liveSource
-    ? `${meta.year} schedule · ${meta.liveSource.official ? "from the festival's own schedule" : `from ${meta.liveSource.site}`}`
-    : `Official ${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? ", selected stages" : ""} · archived`;
+  // Only a schedule read from the festival itself says "Official"; where any
+  // record was read is in the (i) sheet.
+  const frozen = `${meta.unofficialSource || meta.liveSource ? "" : "Official "}${meta.year} ${lineupOnly ? "lineup" : "schedule"}${meta.completeness === "selected_stages" ? " · some stages" : ""}`;
 
   const view = React.useMemo(() => {
     if (!e) return null;
@@ -1300,7 +1320,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   if (e && lineupOnly) {
     const printedDays = e.artists.some(a => (a.appearances || []).some(x => x.day));
     const note = e.provenance?.unofficial
-      ? `Lineup from ${meta.unofficialSource?.name || "a published source"}.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.`
+      ? `${e.provenance.source?.scope === "partial" ? "This is only part of the lineup." : "This year has a lineup only."} Set times are not shown.`
       : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     let list;
     if (query || day === "all" || !printedDays) {

@@ -467,6 +467,17 @@ function artistFaceStyle(rec) {
   return out;
 }
 
+// The wide header on an artist page: `boxAspect` is its width over height. The
+// face sits across the middle and 40% down, above the name and clear of the
+// buttons; a close-up sits a little lower, to keep the hair. Null keeps the fixed crop.
+function artistHeroPosition(rec, boxAspect) {
+  const f = rec && rec.face;
+  if (!f || !(boxAspect > 0)) return null;
+  const [x, y, w, h, ar] = f, W = ar / boxAspect, H = boxAspect / ar; // the photo, in boxes
+  if (W > 1.001) return `${_pct(((x + w / 2) * W - 0.5) / (W - 1))} 50%`;
+  return H > 1.001 ? `50% ${_pct(((y + h / 2) * H - Math.min(0.5, Math.max(0.4, h * H / 2 + 0.2))) / (H - 1))}` : "50% 50%";
+}
+
 // The entry to SHOW for an artist, or null (missing, expired, or unknown).
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
@@ -1096,7 +1107,9 @@ function _duoFaceAccent() {
     return e && /^#[0-9a-f]{6}$/i.test(e.accent || "") ? e.accent : null;
   } catch { return null; }
 }
-function DuoFace({ name, size, ring = "", style, className = "" }) {
+// `tone` tints the initials with another colour than the festival's own (the
+// Lineup passes the stage's hue, so an act with no photo still says where).
+function DuoFace({ name, size, ring = "", style, className = "", tone = /** @type {string|null} */ (null) }) {
   const resolved = useArtistPhoto(name);
   const rec = getArtistImage(name);
   // A URL is not bytes: offline, a ledger portrait the SW never cached (or a
@@ -1106,8 +1119,8 @@ function DuoFace({ name, size, ring = "", style, className = "" }) {
   const photo = resolved && resolved !== failed ? resolved : null;
   return (
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
-      data-photo-source={photo ? (rec?.source || "") : "initials"}
-      style={{ ...(!photo && _duoFaceAccent() ? { "--face-acc": _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
+      data-photo-source={photo ? (rec?.source || "") : "initials"} data-tone={!photo && tone ? "" : undefined}
+      style={{ ...(!photo && (tone || _duoFaceAccent()) ? { "--face-acc": tone || _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
       {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
@@ -1127,13 +1140,13 @@ function VxFaceTile({ name, sub = "", onClick, big = false, ...rest }) {
 }
 // A pair's layout lives in CSS (.duo-avp / .duo-avp-a / .duo-avp-b with --av as the slot):
 // the board overlaps the two faces in one slot; the print sets them side by side, whole.
-function DuoAvatar({ name, size = 40, ring = "" }) {
+function DuoAvatar({ name, size = 40, ring = "", tone = /** @type {string|null} */ (null) }) {
   const ms = _duoMembers(name);
-  if (ms.length < 2) return <DuoFace name={name} size={size} ring={ring} />;
+  if (ms.length < 2) return <DuoFace name={name} size={size} ring={ring} tone={tone} />;
   return (
     <span className="duo-avp" aria-hidden="true" data-pair={name} style={{ "--av": size + "px" }}>
-      <DuoFace name={ms[0]} ring={ring} className="duo-avp-a" />
-      <DuoFace name={ms[1]} ring={ring} className="duo-avp-b" />
+      <DuoFace name={ms[0]} ring={ring} tone={tone} className="duo-avp-a" />
+      <DuoFace name={ms[1]} ring={ring} tone={tone} className="duo-avp-b" />
     </span>
   );
 }
@@ -2363,7 +2376,7 @@ function NotificationsCard({ state }) {
           {_REMINDER_LEAD_OPTIONS.map(m => {
             const on = m === leadMin;
             return (
-              <button key={m} onClick={() => onPickLead(m)} className="mono" style={{
+              <button key={m} onClick={() => onPickLead(m)} aria-label={`${m} minutes before`} aria-pressed={on} className="mono hit" style={{
                 padding: "4px 9px", borderRadius: 999, cursor: "pointer",
                 background: on ? "var(--s1)" : "transparent", boxShadow: on ? "var(--e1)" : "none",
                 color: on ? "var(--ink)" : "var(--ink-2)",
@@ -2742,13 +2755,15 @@ function FestivalSwitcher({ onClose }) {
     if (isActive) parts.push(<span key="a" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Active</span>);
     else if (phase(f) === "ended") parts.push(<span key="e">Ended</span>);
     else if (!f.available) {
-      parts.push(<span key="l">{f.previewOnly ? "Early access" : "Soon"}</span>);
+      parts.push(<span key="l">{f.previewOnly ? "Early access" : "Lineup soon"}</span>);
       if (lookBack) parts.push(<span key="lb" style={{ color: "var(--signal-ink)", fontWeight: 600 }}>Look back: {lookBack.year}</span>);
     }
     // Open, lineup in, schedule still to come — say so BEFORE the switch, so
-    // nobody taps in expecting a timetable and finds a list of dashes.
-    else if (f.scheduleTBA) parts.push(<span key="tba">Set times TBA</span>);
+    // nobody taps in expecting a timetable and finds a list of dashes. The
+    // words are the home list's (_landingFestivalState), so both agree.
+    else if (f.scheduleTBA) parts.push(<span key="tba">Lineup out</span>);
     else if (st.saved && !st.conflicts) parts.push(<span key="r" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Ready</span>);
+    else if (!st.saved) parts.push(<span key="out">Set times out</span>);
     return (
       <button key={f.config.id} onClick={() => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f)} disabled={locked}
         aria-current={isActive ? "true" : undefined}
@@ -2819,7 +2834,7 @@ function FestivalSwitcher({ onClose }) {
       </button>
       <p style={{ margin: "16px 0", fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
         Switching reloads the app with that festival's lineup and map.
-        {festivalPhotoCredits().length > 0 && <> <button data-photo-credits-open="1" onClick={() => setCreditsOpen(true)} style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", textDecoration: "underline", textUnderlineOffset: 2, cursor: "pointer" }}>Photo credits</button></>}
+        {festivalPhotoCredits().length > 0 && <> <button data-photo-credits-open="1" className="hit" onClick={() => setCreditsOpen(true)} style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", textDecoration: "underline", textUnderlineOffset: 2, cursor: "pointer" }}>Photo credits</button></>}
       </p>
       {creditsOpen && <PhotoCreditsSheet onClose={() => setCreditsOpen(false)} />}
       <FieldButton onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "lineup", artist: null }); }}>Build plan</FieldButton>
@@ -4153,7 +4168,7 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistHeroPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   PhotoCreditLink, SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,

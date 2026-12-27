@@ -11,24 +11,30 @@
 # That path needs a clock, not a diff — so this job carries it, with the
 # strict check that does include the calendar.
 #
-# When the strict check fails it regenerates, pushes the result to a dated
-# bot/page-freshness-YYYY-MM-DD branch and opens a pull request from it. It
-# never merges and never touches main: the PR still goes through sanity and a
-# person's merge, so nothing rewrites plursky.com on its own. The run stays red
-# until that PR lands, so the stale state remains impossible to miss.
+# When the strict check fails, there are two cases:
 #
-# Before 2026-11-20 it only reported, and nobody regenerated: on Dreamstate
-# SoCal's first day main kept "This weekend" and the run went red (run
-# 44687789755). A festival's first and last days are predictable rot, so the
-# fix is now one merge instead of a local command.
+#   Only the date moved. The calendar-tolerant --check still passes, so the page
+#   content is exactly what was reviewed and only labels, expired ticket prices
+#   and sitemap dates change. scripts/refresh-calendar-pages.mjs regenerates,
+#   runs the page checks, refuses any file outside f/ and the sitemap, commits
+#   to main and starts the pages deploy (with its fast checks on). Before
+#   2026-12-27 this waited for a person's merge, so a festival could start with
+#   its page still saying "Upcoming".
 #
-# Two GitHub limits a person has to know about:
+#   Anything else. Something was committed without regenerating, or the refresh
+#   refused. The regenerated files go to a dated bot/page-freshness-YYYY-MM-DD
+#   branch and a pull request for a person to read, and the run stays red until
+#   it lands.
+#
+# Two GitHub limits a person has to know about, for that pull request:
 #   - Opening the PR needs the repository setting "Allow GitHub Actions to
 #     create and approve pull requests". Without it the push still lands and
 #     the log prints the compare link to open the PR by hand.
 #   - A PR opened with GITHUB_TOKEN does not start other workflows, so sanity
 #     does not run on it by itself. Close and reopen the PR (or push to it)
 #     to start sanity before merging.
+# A push to main with GITHUB_TOKEN starts no workflows either, which is why the
+# refresh starts the deploy itself.
 name: page freshness
 
 on:
@@ -42,8 +48,9 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write        # push the dated bot/ branch (never main)
-  pull-requests: write   # open the PR from it
+  contents: write        # push date-only refreshes to main, else a bot/ branch
+  pull-requests: write   # open the PR from that branch
+  actions: write         # start the pages deploy after a refresh
 
 # One run at a time, so two runs on the same day cannot race on the branch.
 concurrency:
@@ -66,12 +73,31 @@ jobs:
       # contract; this job exists precisely to fail on what that one forgives.
       - name: Generated pages current, calendar included
         id: strict
+        continue-on-error: true
         run: node scripts/gen-festival-pages.mjs --check-strict
 
-      # Only on the scheduled or manual run on main, and only when the strict
-      # check failed. Never pushes to main; never merges.
+      # Exits 0 only when the refreshed pages are on main. Any refusal leaves
+      # main alone and falls through to the pull request below.
+      - name: Only the date moved, refresh the pages on main
+        id: refresh
+        if: steps.strict.outcome == 'failure' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: node scripts/refresh-calendar-pages.mjs --push
+
+      # A failed start is loud on purpose: main is right but the site is not.
+      - name: Publish the refreshed pages
+        if: steps.refresh.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --ref main -f run_checks=true
+
+      - name: Stale pages off main fail the run
+        if: steps.strict.outcome == 'failure' && github.ref != 'refs/heads/main'
+        run: exit 1
+
+      # Only on main, and only when the refresh did not land. Never merges.
       - name: Regenerate and open a PR
-        if: failure() && steps.strict.outcome == 'failure' && github.ref == 'refs/heads/main'
+        if: steps.refresh.outcome == 'failure'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -83,6 +109,7 @@ jobs:
             gh pr list --state open --json number,headRefName,url --jq '.[] | select(.headRefName | startswith("bot/page-freshness-")) | "  #\(.number) \(.url)"'
             exit 1
           fi
+          git fetch -q origin main && git reset -q --hard origin/main
           node scripts/gen-festival-pages.mjs
           node scripts/gen-festival-pages.mjs --check-strict
           if [ -z "$(git status --porcelain)" ]; then

@@ -969,6 +969,7 @@ function SearchModal({
     }
   }), q && React.createElement("button", {
     onClick: () => setQ(""),
+    className: "hit",
     style: {
       background: "var(--paper-2)",
       border: "none",
@@ -985,6 +986,7 @@ function SearchModal({
     "aria-label": "Clear"
   }, "×"), React.createElement("button", {
     onClick: onClose,
+    className: "hit",
     style: {
       background: "transparent",
       border: "none",
@@ -1028,6 +1030,7 @@ function SearchModal({
       background: "var(--paper-2)",
       border: "1px solid var(--line-2)",
       borderRadius: 999,
+      minHeight: 36,
       padding: "6px 14px",
       cursor: "pointer",
       fontFamily: "Geist Mono, monospace",
@@ -1375,9 +1378,70 @@ function ToastHost() {
     }
   }, msg.actionLabel)));
 }
+var SET_SOON_MIN = 5;
+var _setSoonSaid = new Set();
+function savedSetsStartingSoon(savedIds, now = Date.now()) {
+  var pushed = [];
+  try {
+    pushed = JSON.parse(localStorage.getItem(_REMINDERS_KEY) || "[]").filter(p => p?.leadMin === SET_SOON_MIN).map(p => p.id);
+  } catch {}
+  return activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !_setSoonSaid.has(a.id) && !pushed.includes(a.id)).map(a => {
+    if (setTimeStatus(a) !== "confirmed") return null;
+    var w = attendWindow(a, undefined, savedIds),
+      late = !!w?.partial;
+    var at = _artistStartMs(late ? {
+        ...a,
+        start: w.start
+      } : a),
+      min = at ? Math.ceil((at - now) / 60000) : 0;
+    return min > 0 && min <= SET_SOON_MIN ? {
+      a,
+      min,
+      late
+    } : null;
+  }).filter(Boolean);
+}
+function useSetSoonNotice(state, setState) {
+  var saved = state.saved.join(",");
+  React.useEffect(() => {
+    if ((state.tab === "home" || state.tab === "landing") && !state.artist) return;
+    var tick = () => {
+      if (document.visibilityState === "hidden" || typeof window.plurskyToast !== "function") return;
+      var soon = savedSetsStartingSoon(saved ? saved.split(",") : []);
+      if (!soon.length) return;
+      soon.forEach(x => _setSoonSaid.add(x.a.id));
+      var {
+          a,
+          min,
+          late
+        } = soon[0],
+        stage = STAGES.find(s => s.id === a.stage)?.name;
+      window.plurskyToast(soon.length > 1 ? `${soon.map(x => x.a.name).join(" and ")} start within ${Math.max(...soon.map(x => x.min))} min` : `${a.name} ${late ? "is your next stop" : "starts"} in ${min} min${stage ? ` · ${stage}` : ""}`, {
+        duration: 12000,
+        defer: true,
+        actionLabel: soon.length > 1 ? "My plan" : "View",
+        onAction: () => soon.length > 1 ? setState(s => ({
+          ...s,
+          tab: "home",
+          artist: null
+        })) : setState(s => ({
+          ...s,
+          artist: a.id
+        }))
+      });
+    };
+    tick();
+    var t = setInterval(tick, 20000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      clearInterval(t);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, [saved, state.tab, state.artist, setState]);
+}
 var _PLK_NAV_KEY = "plursky_nav_v1";
 var _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
-var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"];
+var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists", "recap"];
 function _plkNavRead() {
   try {
     var a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]");
@@ -1467,6 +1531,10 @@ function plurskyNavTo(url, replace) {
     } catch {}
   }
   if (replace) _plkNavReplace(url);else _plkNavPush(url);
+}
+function _navStackAfter(stack, tab, artist) {
+  var last = stack[stack.length - 1];
+  return last && last.tab === tab && (last.artist || null) === artist ? stack.slice(0, -1) : [];
 }
 function App() {
   var [showOnboarding, setShowOnboarding] = React.useState(() => {
@@ -1582,7 +1650,7 @@ function App() {
     var dlFrom = params.get("from");
     var dlCrew = params.get("crew");
     var validArtist = dlArtist && ARTISTS.find(a => a.id === dlArtist) ? dlArtist : null;
-    var validTab = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"].includes(dlTab) ? dlTab : null;
+    var validTab = _PLK_LINK_TABS.includes(dlTab) ? dlTab : null;
     var dlEdition = params.get("edition");
     var validEdition = validTab === "past" && /^[a-z0-9-]+-\d{4}$/.test(dlEdition || "") ? dlEdition : null;
     var validStage = dlStage && STAGES.find(s => s.id === dlStage || (s.code || s.short || "").toLowerCase() === dlStage.toLowerCase()) ? dlStage : null;
@@ -1656,7 +1724,7 @@ function App() {
         var raw = u.search || (u.hash?.startsWith("#?") ? u.hash.slice(1) : "");
         var params = new URLSearchParams(raw);
         var tab = params.get("tab");
-        if (["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"].includes(tab)) {
+        if (_PLK_LINK_TABS.includes(tab)) {
           var edition = params.get("edition");
           var pastEdition = tab === "past" && /^[a-z0-9-]+-\d{4}$/.test(edition || "") ? edition : null;
           setState(prev => ({
@@ -1713,9 +1781,13 @@ function App() {
     setState(prev => {
       var stack = [...(prev._navStack || [])];
       var entry = stack.pop();
-      if (!entry) return {
+      if (!entry) return prev.artist ? {
         ...prev,
         artist: null
+      } : {
+        ...prev,
+        tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me",
+        pastEdition: null
       };
       return {
         ...prev,
@@ -1775,6 +1847,7 @@ function App() {
         ...p,
         tab: nextTab,
         artist: nextArtist,
+        _navStack: _navStackAfter(p._navStack || [], nextTab, nextArtist),
         ...(nextTab === "past" ? {
           pastEdition: nextEdition,
           pastBefore: nextEdition && p.pastEdition && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null
@@ -1828,6 +1901,7 @@ function App() {
     pruneAlertsKept(state.saved);
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
+  useSetSoonNotice(state, setState);
   React.useEffect(() => {
     if (!window.sbUseCloudState) return;
     window.sbUseCloudState(setState);
@@ -1969,7 +2043,8 @@ function App() {
       onChange: t => setState({
         ...state,
         tab: t,
-        artist: null
+        artist: null,
+        _navStack: []
       })
     });
   })()), typeof ScheduleWatch === "function" && React.createElement(ScheduleWatch, {
@@ -2013,6 +2088,11 @@ styleTag.textContent = `
   @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
   button:active { opacity: 0.75; }
+  /* A small button with a full 44px finger target: looks the same, taps easier. */
+  /* The map's credits button sits above the search sheet, not under it. */
+  [data-wide="full"] .maplibregl-ctrl-bottom-right { bottom: 128px; }
+  .hit { position: relative; }
+  .hit::after { content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
   @keyframes confetti-fall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
 `;
 document.head.appendChild(styleTag);

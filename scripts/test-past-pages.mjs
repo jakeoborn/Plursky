@@ -52,7 +52,15 @@ function problems(row, html) {
   }
   if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
   const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
-  if (row.unofficialSource && !intro.includes(esc(row.unofficialSource.name))) out.push(`intro does not name the source ${row.unofficialSource.name}`);
+  // Jake, 2026-12-27: the source is credited in the Sources section and nowhere above it.
+  const srcAt = html.indexOf('<section aria-labelledby="src-h">');
+  if (row.unofficialSource) {
+    const name = esc(row.unofficialSource.name), above = html.slice(html.indexOf('<main>'), srcAt).replace(/<[^>]+>/g, ' ');
+    if (srcAt < 0 || !html.slice(srcAt).includes(name)) out.push(`Sources does not name ${row.unofficialSource.name}`);
+    if (above.includes(name)) out.push(`names ${row.unofficialSource.name} above Sources`);
+    if (row.unofficialSource.kind !== 'festival_site' && row.unofficialSource.kind !== 'schedule_graphic' && /official schedule printed|official lineup/i.test(intro)) out.push('intro calls a schedule read elsewhere official');
+  }
+  if (/fan-made/i.test(html)) out.push('page says "fan-made"');
   // Jake, 2026-12-11: "Don't say unofficial". The source is named, the word never shown.
   if (/unofficial/i.test(html)) out.push('page says "unofficial"');
   if (!timed && !intro.includes('Set times were not verified')) out.push('lineup-only intro does not say set times were not verified');
@@ -148,7 +156,8 @@ if (sample) {
   const [row, html] = sample;
   const MUTANTS = [
     ['a dropped set', h => h.replace(/\n      <li><time [^\n]*/, '')],
-    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)are from [^.]*\./, '$1are from a source.')],
+    ['the source unnamed', h => { const at = h.indexOf('id="src-h"'); return h.slice(0, at) + h.slice(at).replaceAll(row.unofficialSource.name, 'a source'); }],
+    ['the source named in the intro', h => h.replace('<p class="intro">', `<p class="intro">From ${row.unofficialSource.name}. `)],
     ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
     ['the word unofficial', h => h.replace('<p class="intro">', '<p class="intro">Unofficial. ')],
     ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],

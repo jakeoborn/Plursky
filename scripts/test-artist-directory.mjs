@@ -54,6 +54,9 @@ try {
       await page.goto(`http://127.0.0.1:${PORT}/index.html?f=acl-2026&tab=artists`, { waitUntil: 'domcontentloaded', timeout: 60000 });
       await page.waitForFunction(() => document.querySelector('[data-artist-row]'), null, { timeout: 30000 });
       await page.clock.runFor(400); await page.waitForTimeout(200);
+      // Past the photos and Climbing now, which open the page, to the A–Z rows.
+      await page.evaluate(() => { const h = document.querySelector('[data-dir-letter]'); document.querySelector('[data-artists-scroll]').scrollTop = h ? h.offsetTop : 1200; });
+      await page.clock.runFor(400); await page.waitForTimeout(200);
       const r = await page.evaluate(() => {
         const rows = [...document.querySelectorAll('[data-artist-row]')];
         const cut = rows.filter(b => { const n = b.querySelector('.duo-name'); return n.scrollWidth > n.clientWidth + 1 || n.getBoundingClientRect().right > b.getBoundingClientRect().right - 32; }).map(b => b.dataset.artistRow);
@@ -61,6 +64,8 @@ try {
           title: document.querySelector('h1')?.textContent.trim(), letters: [...document.querySelectorAll('[data-artists-scrubber] button')].map(b => b.textContent),
           overflowX: document.documentElement.scrollWidth > innerWidth + 1 };
       });
+      await page.evaluate(() => { document.querySelector('[data-artists-scroll]').scrollTop = 0; });
+      await page.clock.runFor(400);
       check(r.title === 'Artists', `${tag}: directory title is "${r.title}"`);
       check(r.count === `${DIR.artists.filter(a => a.b.length || a.p).length.toLocaleString('en-US')} artists`, `${tag}: count reads "${r.count}"`);
       check(r.rows > 5 && r.rows < 80, `${tag}: ${r.rows} rows in the DOM (want a window, not the whole list)`);

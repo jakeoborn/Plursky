@@ -612,6 +612,7 @@ function ShareArtistButton({
   return React.createElement("button", {
     onClick: handleShare,
     "aria-label": copied ? "Link copied" : "Share artist",
+    className: "hit",
     style: {
       width: 32,
       height: 32,
@@ -1421,6 +1422,20 @@ function _ArtistScreenBody({
   var [mcTracks, setMcTracks] = React.useState(undefined);
   var [mcPlaying, setMcPlaying] = React.useState(null);
   var heroPhoto = heroPhotoMachine.url;
+  var heroBgRef = React.useRef(null);
+  var [heroAspect, setHeroAspect] = React.useState(0);
+  React.useLayoutEffect(() => {
+    var el = heroBgRef.current;
+    if (!el || !heroCacheRec?.face) return;
+    var read = () => {
+      if (el.offsetHeight) setHeroAspect(Math.round(el.offsetWidth / el.offsetHeight * 100) / 100);
+    };
+    read();
+    if (typeof ResizeObserver === "undefined") return;
+    var ro = new ResizeObserver(read);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [heroCacheRec, heroPhoto]);
   var heroSource = heroPhoto ? heroPhotoMachine.source : null;
   var [slError, setSlError] = React.useState(false);
   var [ytError, setYtError] = React.useState(false);
@@ -1879,6 +1894,7 @@ function _ArtistScreenBody({
       color: "var(--ink)"
     }
   }, React.createElement("div", {
+    ref: heroBgRef,
     style: {
       position: "absolute",
       inset: 0,
@@ -1886,7 +1902,7 @@ function _ArtistScreenBody({
       backgroundColor: "var(--media-ground)",
       backgroundImage: heroPhoto ? `url(${heroPhoto})` : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
       backgroundSize: "cover",
-      backgroundPosition: heroPhoto ? "center 20%" : "82% 60%",
+      backgroundPosition: heroPhoto ? artistHeroPosition(heroCacheRec, heroAspect) || "center 20%" : "82% 60%",
       transform: `translateY(${heroParallax}px)`,
       willChange: "transform"
     }
@@ -3441,6 +3457,7 @@ function _ArtistScreenBody({
         setSlError(true);
       });
     },
+    className: "hit",
     style: {
       minHeight: 32,
       padding: "0 12px",
