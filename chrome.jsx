@@ -3486,7 +3486,11 @@ function yourWeekendEnabled() {
 // the web, ?yourWeekend=1; =0 turns it off. It writes this phone's flag and
 // nothing else: no account, no server, and location is still asked for
 // separately. Nobody else sees any of this.
-let _yourWeekendAsk = false;   // the link was just opened: show what it did
+// What the link has on screen: "on" (what it did), "walk" (the practice walk
+// opened from there) or false. Kept here, not in a component: General Home
+// mounts the sheet only while this says so.
+/** @type {false | "on" | "walk"} */
+let _yourWeekendAsk = false;
 function yourWeekendApplyUrl(rawUrl) {
   let v = null;
   try {
@@ -3495,7 +3499,7 @@ function yourWeekendApplyUrl(rawUrl) {
   } catch {}
   if (v !== "1" && v !== "0") return null;
   try { if (v === "1") localStorage.setItem(YOUR_WEEKEND_FLAG_KEY, "on"); else localStorage.removeItem(YOUR_WEEKEND_FLAG_KEY); } catch {}
-  _yourWeekendAsk = v === "1";
+  _yourWeekendAsk = v === "1" ? "on" : false;
   try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
   return v === "1";
 }
@@ -3734,15 +3738,14 @@ function PracticeWalkRow({ btn, body }) {
 }
 // What the tester's link did, once, on whatever screen it opened.
 function YourWeekendLinkSheet() {
-  const [, bump] = React.useReducer(x => x + 1, 0);
-  const [walk, setWalk] = React.useState(false);
-  if (walk) return <PracticeWalkSheet onClose={() => setWalk(false)} />;
+  const show = what => { _yourWeekendAsk = what; try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {} };
+  const close = () => show(false);
   if (!_yourWeekendAsk || !yourWeekendEnabled()) return null;
-  const close = () => { _yourWeekendAsk = false; bump(); };
+  if (_yourWeekendAsk === "walk") return <PracticeWalkSheet onClose={close} />;
   return (
     <FieldSheet title="Your weekend is on" eyebrow="FOR TESTERS" onClose={close}
       footer={<div style={{ display: "flex", gap: 8 }}>
-        <button data-tester-walk className="duo-btn" onClick={() => { close(); setWalk(true); }} style={{ flex: 1, minHeight: 48, background: "var(--acc)", color: "var(--on-acc)" }}>Practice walk</button>
+        <button data-tester-walk className="duo-btn" onClick={() => show("walk")} style={{ flex: 1, minHeight: 48, background: "var(--acc)", color: "var(--on-acc)" }}>Practice walk</button>
         <button data-tester-done className="duo-btn" onClick={close} style={{ flex: 1, minHeight: 48, background: "var(--s3)", color: "var(--ink)" }}>Done</button>
       </div>}>
       <div data-tester-on style={{ fontSize: 15, color: "var(--ink-2)", lineHeight: 1.5 }}>
@@ -3754,7 +3757,18 @@ function YourWeekendLinkSheet() {
 // General Home comes before a festival is picked, so the watcher stays off it,
 // unless this phone already said yes: a cold launch opens there, and someone
 // who opens Plursky once and locks the phone must be counted.
-function setTrackNeedsWatcher() { return getSetTracking() === "on" || practiceWalkRunning() || _yourWeekendAsk; }
+function SetTrackingMount({ landing }) {
+  const [, bump] = React.useReducer(x => x + 1, 0);
+  // Its own ear for the change: the tester's link can arrive while General
+  // Home is up, and nothing else would draw this again.
+  React.useEffect(() => {
+    window.addEventListener(SET_TRACK_EVENT, bump);
+    bump();
+    return () => window.removeEventListener(SET_TRACK_EVENT, bump);
+  }, []);
+  return !landing || setTrackNeedsWatcher() ? <SetTrackingWatcher /> : null;
+}
+function setTrackNeedsWatcher() { return getSetTracking() === "on" || practiceWalkRunning() || !!_yourWeekendAsk; }
 
 // The timeline's model, pure over setReviewRows' rows: one entry per night,
 // each set you caught (the engine says caught, or you answered Full / Part)

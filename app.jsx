@@ -1531,7 +1531,7 @@ function App() {
       <BatterySaverToast />
       {/* Opt-in set tracking (off until accepted in Me). General Home mounts it
           only for a phone that already said yes for the active festival. */}
-      {(state.tab !== "landing" || setTrackNeedsWatcher()) && <SetTrackingWatcher />}
+      <SetTrackingMount landing={state.tab === "landing"} />
     </IOSDevice>
   );
 }

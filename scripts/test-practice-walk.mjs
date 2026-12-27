@@ -82,6 +82,16 @@ try {
     await ctx.close();
   }
 
+  // ── 2b. The link opened while Plursky already sits on General Home ──
+  {
+    const { ctx, page } = await open({ at: "2026-07-04T18:00:00Z" });
+    await page.waitForTimeout(1500);                 // let every start-up redraw finish
+    check(await count(page, "[data-tester-on]") === 0, "[open app] nothing before the link");
+    await page.evaluate(() => { for (const f of window.__open) f({ url: "plursky://?yourWeekend=1" }); }); await page.waitForTimeout(250);
+    check(await count(page, "[data-tester-on]") === 1, "[open app] the link shows its sheet at once");
+    await ctx.close();
+  }
+
   // ── 2 to 6. The link, then a walk: an afternoon one and one past midnight ──
   for (const [name, at] of [["afternoon", "2026-07-04T18:00:10Z"], ["past midnight", "2026-07-05T03:40:10Z"]]) {
     const { ctx, page, load } = await open({ link: "plursky://?yourWeekend=1", at });

@@ -4733,7 +4733,7 @@ function yourWeekendApplyUrl(rawUrl) {
   try {
     if (v === "1") localStorage.setItem(YOUR_WEEKEND_FLAG_KEY, "on");else localStorage.removeItem(YOUR_WEEKEND_FLAG_KEY);
   } catch {}
-  _yourWeekendAsk = v === "1";
+  _yourWeekendAsk = v === "1" ? "on" : false;
   try {
     window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
   } catch {}
@@ -5201,16 +5201,17 @@ function PracticeWalkRow({
   }));
 }
 function YourWeekendLinkSheet() {
-  var [, bump] = React.useReducer(x => x + 1, 0);
-  var [walk, setWalk] = React.useState(false);
-  if (walk) return React.createElement(PracticeWalkSheet, {
-    onClose: () => setWalk(false)
-  });
-  if (!_yourWeekendAsk || !yourWeekendEnabled()) return null;
-  var close = () => {
-    _yourWeekendAsk = false;
-    bump();
+  var show = what => {
+    _yourWeekendAsk = what;
+    try {
+      window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
+    } catch {}
   };
+  var close = () => show(false);
+  if (!_yourWeekendAsk || !yourWeekendEnabled()) return null;
+  if (_yourWeekendAsk === "walk") return React.createElement(PracticeWalkSheet, {
+    onClose: close
+  });
   return React.createElement(FieldSheet, {
     title: "Your weekend is on",
     eyebrow: "FOR TESTERS",
@@ -5223,10 +5224,7 @@ function YourWeekendLinkSheet() {
     }, React.createElement("button", {
       "data-tester-walk": true,
       className: "duo-btn",
-      onClick: () => {
-        close();
-        setWalk(true);
-      },
+      onClick: () => show("walk"),
       style: {
         flex: 1,
         minHeight: 48,
@@ -5253,8 +5251,19 @@ function YourWeekendLinkSheet() {
     }
   }, "It's on for this phone only, and nothing is counting yet. At a festival, open Me, then Settings, and turn on set tracking. Afterwards, tap Your weekend there. To try it before then, take a practice walk."));
 }
+function SetTrackingMount({
+  landing
+}) {
+  var [, bump] = React.useReducer(x => x + 1, 0);
+  React.useEffect(() => {
+    window.addEventListener(SET_TRACK_EVENT, bump);
+    bump();
+    return () => window.removeEventListener(SET_TRACK_EVENT, bump);
+  }, []);
+  return !landing || setTrackNeedsWatcher() ? React.createElement(SetTrackingWatcher, null) : null;
+}
 function setTrackNeedsWatcher() {
-  return getSetTracking() === "on" || practiceWalkRunning() || _yourWeekendAsk;
+  return getSetTracking() === "on" || practiceWalkRunning() || !!_yourWeekendAsk;
 }
 function yourWeekendNights(rows, cfg) {
   var nights = new Map();
