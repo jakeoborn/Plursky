@@ -30,6 +30,7 @@ import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mj
 import { pastPageIds, SHORT_NAMES } from './lib/past-pages.mjs';
 import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
 import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
+import { loadGuides, guideFor, missingActs, withGuide } from './lib/insider-guide.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -57,6 +58,8 @@ const OUT_DIR = path.join(root, 'f');
 const EMBEDS = loadEmbedData(root);
 // Openly licensed festival photos (Wikimedia Commons), one gallery per series.
 const GALLERY = loadGallery(root);
+// Narrated insider guides, added to the finished page in the emit step below.
+const GUIDES = loadGuides(root);
 const NOW_MS = Date.now();
 // Day-after cards (row 9): every record is checked, whatever its status, so a
 // bad draft stops the build instead of waiting to be published.
@@ -1848,7 +1851,21 @@ const fileFp = (rel) => fp(existsSync(path.join(root, rel)) ? readFileSync(path.
 // live in scripts/lib/sitemap-fingerprint.mjs — shared with
 // scripts/test-sitemap-fingerprint.mjs so the generator and its regression
 // mutants hash through one function rather than two copies of a rule.
-const festivalFp = (entry) => festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY, NOW_MS });
+// An insider guide is part of its own page's content, so it moves that page's
+// date and no other's.
+const actNames = (id) => (DS[id]?.artists || []).map(a => a.name);
+const pageGuide = (entry, status) => guideFor(GUIDES, entry.config.id, actNames(entry.config.id), status);
+const pageWithGuide = (entry, status, lastmod, offer) =>
+  withGuide(stub(entry, status, lastmod, offer), entry.config.id, entry.config.name, pageGuide(entry, status));
+const festivalFp = (entry) => {
+  const base = festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY, NOW_MS });
+  const g = pageGuide(entry, statusOf(entry.config, TODAY));
+  return g ? fp([base, g]) : base;
+};
+for (const [id, g] of Object.entries(GUIDES)) {
+  const gone = missingActs(g, actNames(id));
+  if (gone.length) console.warn(`[gen] insider guide for ${id} left off its page: ${gone.join(', ')} not on the lineup. Re-record it.`);
+}
 
 // First run has no ledger. Seeding from the sitemap already committed keeps
 // every published date that is still true, rather than announcing that all 28
@@ -1894,8 +1911,8 @@ for (const entry of REG) {
   // A ticket price also leaves the page with the calendar (OFFER_DAYS after it
   // was read), so the PR check accepts the page with or without it too.
   const offerStates = festivalFacts(id)?.offer ? [true, false] : [undefined];
-  emit(path.join(dir, 'index.html'), stub(entry, status, lastmod),
-       CHECK && !CHECK_STRICT && status ? STATUSES.flatMap(x => offerStates.map(o => [x, o])).filter(([x, o]) => x !== status || o !== undefined).map(([x, o]) => stub(entry, x, lastmod, o)) : null);
+  emit(path.join(dir, 'index.html'), pageWithGuide(entry, status, lastmod),
+       CHECK && !CHECK_STRICT && status ? STATUSES.flatMap(x => offerStates.map(o => [x, o])).filter(([x, o]) => x !== status || o !== undefined).map(([x, o]) => pageWithGuide(entry, x, lastmod, o)) : null);
   // Every open festival ships a feed, INCLUDING one whose set times are still
   // pending. A blank feed is not a fabricated one: `source` is null and each
   // act carries start "" / end "", which is a first-class state throughout —
