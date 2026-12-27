@@ -7,7 +7,7 @@
   var POPULAR = ["edc-lv", "coachella", "ultra-miami", "lollapalooza", "electric-forest", "tomorrowland", "edc-orlando", "lost-lands"];
   var $ = function (id) { return document.getElementById(id); };
   var plain = function (s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim(); };
-  var DATA, ED = {}, picks = [], dropped = [], shared = false, showAll = false, moreRows = false, allUps = false, cardBlob = null, cardRun = 0;
+  var DATA, ED = {}, picks = [], dropped = [], shared = false, showAll = false, moreRows = false, allUps = false, climbers = false, cardBlob = null, cardRun = 0;
 
   function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
   function clock(t) { var p = t.split(":"), h = +p[0]; return ((h + 11) % 12 + 1) + ":" + p[1] + " " + (h < 12 ? "AM" : "PM"); }
@@ -71,14 +71,38 @@
       w.dataset.key = f.key; box.append(w);
     } else box.append(el("span"));
     dl.append(side("then", f.fest, clock(f.start), slot(f.pos, f.of) + " on " + f.stage), side("now", l[0], clock(l[2]), slot(l[3], l[4]) + " on " + l[1]));
-    box.append(dl, el("p", "since", kind === "add" ? f.since + " more festivals since." : "Their " + ["first", "second", "third", "fourth"][f.before] + " festival on Plursky's records" + ", with " + f.since + " more since."));
+    box.append(dl, el("p", "since", kind === "next" ? "On Plursky's records: " + plural(f.n, "festival") + " in the last year, " + (f.was ? "up from " + f.was + "." : "none the year before.") : kind === "add" ? f.since + " more festivals since." : "Their " + ["first", "second", "third", "fourth"][f.before] + " festival on Plursky's records" + ", with " + f.since + " more since."));
     return box;
+  }
+
+  // Festivals still ahead of today, each to its page.
+  function ahead(list) {
+    var d = new Date(), today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    return list.filter(function (x) { return x[2] ? x[2] >= today : +x[1].slice(-4) >= d.getFullYear(); });
+  }
+  // Catch them next: the acts whose slots are getting later now (data.next).
+  function drawNext() {
+    var box = $("ups"), all = DATA.next.map(function (t) { return { t: t, next: ahead(t[7]) }; }).filter(function (x) { return x.next.length; });
+    (allUps ? all : all.slice(0, UP_ROWS)).forEach(function (x) {
+      var t = x.t, a = t[5], r = row({ key: t[0], name: t[1], page: t[2], was: t[3], n: t[4], fest: a[0], stage: a[1], start: a[2], pos: a[3], of: a[4], late: t[6] }, "next");
+      var p = el("p", "since see", "See them at "), few = x.next.slice(0, 3);
+      few.forEach(function (f, i) {
+        if (i) p.append(i === few.length - 1 && x.next.length <= 3 ? " and " : ", ");
+        if (f[3]) { var l = el("a", "", f[1]); l.href = "/f/" + f[0] + "/"; p.append(l); } else p.append(f[1]);
+      });
+      p.append(x.next.length > 3 ? " and " + (x.next.length - 3) + " more." : "."); r.append(p); box.append(r);
+    });
+    $("ups-all").hidden = allUps || all.length <= UP_ROWS; $("ups-all").textContent = "Show all " + all.length;
   }
 
   // Before they blew up: the biggest climbs in the records (data.top), each
   // with a way to add the festival it happened at.
   function drawUps() {
     var box = $("ups"); box.textContent = "";
+    $("tab-ups").setAttribute("aria-pressed", String(!climbers)); $("tab-next").setAttribute("aria-pressed", String(climbers));
+    $("blew-h").textContent = climbers ? "Catch them next" : "Before they blew up";
+    $("blew-n").textContent = climbers ? "New artists whose slots are getting later. See them while it's early." : "Small slots, then the last set on a big stage. Were you there?";
+    if (climbers) return drawNext();
     (allUps ? DATA.top : DATA.top.slice(0, UP_ROWS)).forEach(function (t) {
       var f = ED[t[0]].finds.filter(function (x) { return x[0] === t[1]; })[0], a = DATA.acts[t[1]];
       box.append(row({ id: t[0], key: t[1], name: a.n, page: a.p, start: f[3], stage: f[2], pos: f[4], of: f[5], before: f[6], since: f[7], fest: ED[t[0]].name, late: a.late[t[2]] }, "add"));
@@ -190,7 +214,7 @@
 
   var resultsSeen = false;
   function start() {
-    readHash(); showAll = moreRows = allUps = false;
+    readHash(); showAll = moreRows = allUps = false; climbers = location.hash === "#next";
     $("title").textContent = shared ? "They saw them first." : "Who did you see first?";
     $("intro").textContent = shared ? "A friend sent you the artists they caught early, before they closed the stage." : "Pick the festivals you went to. We'll show you the artists you caught early, before they closed the stage.";
     $("pick").hidden = shared; $("theirs").hidden = !shared;
@@ -202,14 +226,21 @@
   fetch("/first/data.json").then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(function (d) {
     DATA = d;
     d.series.forEach(function (s) { s.find = plain(s.name + " " + (s.s || "")) + " " + plain(s.name).split(" ").map(function (w) { return w[0]; }).join(""); s.eds.forEach(function (e) { ED[e[0]] = { name: s.name + " " + e[1], finds: e[2] }; }); });
-    start();
+    $("odds").textContent = "\"Climbing now\" lists artists who joined these timetables in the last five years, played at least four festivals in the last year and more than the year before, and moved later on their stages, but haven't closed one of the stronger stages. It's a pattern, not a promise: of the " + d.odds[1] + " artists it would have picked in seven earlier years, " + d.odds[0] + " closed one within three years.";
+    $("odds").hidden = false;
+    start(); openHow();
     new IntersectionObserver(function (es) { resultsSeen = es[es.length - 1].isIntersecting; $("bar").hidden = shared || !picks.length || resultsSeen; document.body.classList.toggle("picking", !$("bar").hidden); }, { rootMargin: "0px 0px -35% 0px" }).observe($("results"));
-    addEventListener("hashchange", function () { if (shared || /^#(p|add)=/.test(location.hash)) { start(); scrollTo(0, 0); } });
+    addEventListener("hashchange", function () { if (shared || /^#(p=|add=|next$)/.test(location.hash)) { start(); scrollTo(0, 0); } });
   }).catch(function () { $("pick").hidden = false; $("fests").hidden = $("q").hidden = $("all").hidden = true; $("none").textContent = "The set times didn't load. Check your connection and reload the page."; });
 
   $("q").addEventListener("input", drawPicker);
   $("all").addEventListener("click", function () { showAll = true; drawPicker(); });
-  $("ups-all").addEventListener("click", function () { allUps = true; drawUps(); var n = $("ups").querySelectorAll(".drop")[UP_ROWS]; if (n) n.focus({ preventScroll: true }); });
+  // Past festival pages link straight to the rules.
+  function openHow() { if (location.hash === "#how") { $("how-d").open = true; $("how").scrollIntoView(); } }
+  addEventListener("hashchange", openHow); openHow();
+  $("tab-ups").addEventListener("click", function () { climbers = allUps = false; drawUps(); });
+  $("tab-next").addEventListener("click", function () { climbers = true; allUps = false; drawUps(); });
+  $("ups-all").addEventListener("click", function () { allUps = true; drawUps(); var n = $("ups").querySelectorAll(climbers ? "h3 a" : ".drop")[UP_ROWS]; if (n) n.focus({ preventScroll: true }); });
   $("more").addEventListener("click", function () { moreRows = true; drawResults(); });
   $("undo").addEventListener("click", function () { dropped = []; save(); draw(); });
   $("send").addEventListener("click", send); $("copy").addEventListener("click", copy);

@@ -88,6 +88,44 @@ for (const [id, key, li] of data.top) {
   check(!h || (h.includes('id="blew-h"') && h.includes('class="up"') && h.includes(`<b class="hot">${r?.[7]}</b>`)), `/past/${id}/ does not show ${key}`);
 }
 
+// "Catch them next": each act's counts, both sets and every festival ahead,
+// read again from careers.json.
+const back = (d, y) => `${+d.slice(0, 4) - y}${d.slice(4)}`;
+function nextProblems([key, name, page, before, count, then, latest, ahead]) {
+  const out = [], a = careers.artists[key]; if (!a || a.pending) return ['no such act, or under review'];
+  if (a.n !== name || (page && !fs.existsSync(path.join(ROOT, 'artists', key, 'index.html')))) out.push('name or page');
+  if (a.b.some(r => r[2] && r[2] < back(data.asOf, 5))) out.push('on the records for more than five years');
+  const solo = a.b.filter(r => r[2] && r[2] < data.asOf && r[3] && r[4] && r[7] === 'performer' && !r[6]).map(r => { const o = [...stageNights.get([careers.festivals[r[1]].name, r[2], fold(r[3])].join('|'))].sort((x, y) => x - y); return { f: careers.festivals[r[1]].name, r, at: o.indexOf(mins(r[4])) + 1, of: o.length }; }).filter(s => s.of >= 4);
+  const span = (from, to) => solo.filter(s => s.r[2] >= from && s.r[2] < to), fests = l => new Set(l.map(s => s.f)).size, avg = l => l.reduce((t, s) => t + s.at / s.of, 0) / l.length;
+  const now = span(back(data.asOf, 1), data.asOf), was = span(back(data.asOf, 3), back(data.asOf, 1));
+  if (fests(now) !== count || fests(span(back(data.asOf, 2), back(data.asOf, 1))) !== before || count < 4 || count <= before) out.push('festival counts');
+  if (!(avg(now) - avg(was) >= .05)) out.push('its slots are not getting later');
+  const has = (l, s) => l.some(x => String([x.f, x.r[3], x.r[4], x.at, x.of]) === String(s));
+  if (!has(was, then) || !has(now, latest) || mins(latest[2]) <= mins(then[2])) out.push('the two sets');
+  if (!ahead.length) out.push('nowhere to see it');
+  for (const [id, fest, date, linked] of ahead) {
+    const rows = a.b.filter(r => careers.festivals[r[1]].id === id && careers.festivals[r[1]].name === fest);
+    if (!rows.some(r => (r[2] || '') === date) || (date && date < data.asOf)) out.push(`${id} is not ahead`);
+    if (linked && !fs.existsSync(path.join(ROOT, 'f', id, 'index.html'))) out.push(`${id} has no page`);
+  }
+  return out;
+}
+for (const p of data.next) { const e = nextProblems(p); check(!e.length, `next ${p[0]}: ${e.join('; ')}`); }
+// An earlier year's picks must be the same when nothing after that day exists.
+{
+  const { picksOn, ODDS_YEARS } = await import('./lib/saw-first.mjs');
+  let picked = 0;
+  for (const y of ODDS_YEARS) {
+    const day = `${y}-01-01`, then = { ...careers, artists: Object.fromEntries(Object.entries(careers.artists).map(([k, a]) => [k, { ...a, b: a.b.filter(r => r[2] && r[2] < day) }])) };
+    const keys = c => picksOn(c, day).map(p => p.key).join(), all = keys(careers); picked += all.split(',').length;
+    check(all === keys(then), `the ${y} picks lean on what happened later`);
+  }
+  check(picked === data.odds[1], `the page says ${data.odds[1]} past picks, the rule makes ${picked}`);
+}
+check(data.next.length >= 5, `only ${data.next.length} acts to catch next`);
+for (const [m, i, v] of [['a wrong festival count', 4, 99], ['a set it never played', 5, ['Nowhere 2024', 'Main', '12:00', 1, 5]], ['a festival it is not billed at', 7, [['no-fest-2027', 'No Fest 2027', '2027-01-01']]]]) check(nextProblems(data.next[0].map((x, j) => j === i ? v : x)).length > 0, `control: ${m} should fail`);
+check(data.odds[0] > 0 && data.odds[0] < data.odds[1] && data.odds[1] >= 50, `the page's track record (${data.odds}) rests on too few acts`);
+
 if (process.argv[2] !== 'data') {
   const { chromium } = await import('playwright');
   const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png' };
@@ -105,6 +143,7 @@ if (process.argv[2] !== 'data') {
     const page = await ctx.newPage();
     page.on('pageerror', e => check(false, `page error: ${e.message}`));
     const names = () => page.$$eval('#list h3', hs => hs.map(h => h.textContent));
+    const NOW = '2027-03-01'; await page.clock.setFixedTime(new Date(`${NOW}T12:00:00`));
     await page.goto(BASE); await page.waitForSelector('#fests li');
     check(await page.locator('#blew .find').count() === 3 && !await page.isVisible('#results'), 'opens on three artists before they blew up, with no results yet');
     await page.click('#ups-all'); check(await page.locator('#blew .find').count() === 24, 'shows all 24 on request');
@@ -112,6 +151,13 @@ if (process.argv[2] !== 'data') {
     await was.click(); check(await was.textContent() === 'Added' && (await page.evaluate(() => JSON.parse(localStorage.getItem('plursky_saw_first_v1')).p.join())) === upId && (await names()).includes(data.acts[upKey].n), '"I was there" adds that festival to yours');
     await was.click(); check(await was.textContent() === 'I was there' && !await page.isVisible('#results'), 'a second tap takes it back');
     check(await page.locator('#fests li').count() === 8, 'opens on eight festivals');
+    // Catch them next, on a day when some of its festivals have passed.
+    await page.click('#tab-next'); const more = page.locator('#ups-all'); if (await more.isVisible()) await more.click();
+    check((await page.textContent('#blew-h')) === 'Catch them next' && await page.locator('#ups .find').count() === data.next.filter(p => p[7].some(f => !f[2] || f[2] >= NOW)).length, 'the Next tab lists every act with a festival ahead');
+    check(!(await page.locator('#ups .see').allTextContents()).some(t => data.next.some(p => p[7].some(f => f[2] && f[2] < NOW && t.includes(f[1])))), 'a festival that has passed is not offered');
+    check(await page.locator('#ups .see a[href^="/f/"]').count() > 3 && (await page.textContent('#odds')).includes(`of the ${data.odds[1]} artists`), 'festivals link to their pages, and the track record is printed');
+    check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'the Next tab fits a 320 px phone');
+    await page.click('#tab-ups'); check((await page.textContent('#blew-h')) === 'Before they blew up', 'and back');
     await page.fill('#q', 'edc 2'); check(/No festival/.test(await page.textContent('#none')), 'says when no festival matches');
     await page.fill('#q', 'dwp'); check((await page.textContent('#fests')).includes('Djakarta'), 'finds a festival by its short name');
     await page.fill('#q', 'edclv'); await page.fill('#q', 'edc las');
@@ -141,6 +187,9 @@ if (process.argv[2] !== 'data') {
     check(await page.waitForFunction(() => /^You caught/.test(document.getElementById('res-h').textContent), null, { timeout: 5000 }).then(() => true, () => false), 'Back then Forward returns to your own list');
     await page.goto('about:blank'); await page.goto(`${BASE}#add=coachella-2012`); await page.waitForSelector('#list h3');
     check(/EDC Las Vegas 2011, Coachella 2012/.test(await page.textContent('#res-n')) && !page.url().includes('#'), 'a past festival page adds its year to yours');
+    await page.goto('about:blank'); await page.goto(`${BASE}#how`); await page.waitForSelector('#fests li');
+    check(await page.isVisible('#odds') && await page.evaluate(() => { const r = document.getElementById('how').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; }), 'a link to the rules opens them');
+    await page.goto('about:blank'); await page.goto(`${BASE}#next`); await page.waitForSelector('#fests li'); check((await page.textContent('#blew-h')) === 'Catch them next', '#next opens the climbing list');
     await page.goto('about:blank'); await page.goto(`${BASE}#p=no-such-festival,<img>`); await page.waitForSelector('#fests li');
     check(await page.isVisible('#pick'), 'a broken link opens the normal page');
     await page.route('**/first/data.json', r => r.abort()); await page.goto('about:blank'); await page.goto(BASE);

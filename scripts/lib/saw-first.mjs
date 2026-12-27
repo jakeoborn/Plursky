@@ -24,7 +24,9 @@ export const LATE_STAGE_SETS = 5, SINCE_MIN = 8, LATER_DAYS = 300, VETERAN_YEARS
 const CLOSED_WEIGHT = 1.8;
 const DAY = 864e5, days = (a, b) => (Date.parse(b) - Date.parse(a)) / DAY;
 
-export function sawFirst(careers, facts, asOf) {
+// Every act's festivals, and a reader for its solo sets with their place on
+// the stage that night. Shared by the early finds and the climbing acts.
+function stageSets(careers, asOf) {
   const F = careers.festivals, acts = Object.entries(careers.artists);
   // Every act's festivals, each at the first day it played there.
   const eds = new Map();
@@ -48,16 +50,21 @@ export function sawFirst(careers, facts, asOf) {
     s.weight = [...s.keys].reduce((t, k) => t + eds.get(k).size, 0) / s.keys.size;
   }
   for (const ids of byDay.values()) ids.sort((a, b) => nights.get(b).weight - nights.get(a).weight || a.localeCompare(b)).forEach((id, i) => { nights.get(id).big = i < Math.max(1, Math.ceil(ids.length / 2)); });
+  const setsOf = a => a.b.filter(r => r[2] && r[2] < asOf && r[3] && nightMinutes(r[4]) != null && r[7] === 'performer' && !r[6]).map(r => {
+    const s = nights.get(`${F[r[1]].id}|${r[2]}|${stageFold(r[3])}`);
+    return { row: r, fest: F[r[1]], date: r[2], pos: s.order.indexOf(nightMinutes(r[4])) + 1, of: s.order.length, big: s.big, weight: s.weight };
+  });
+  return { eds, setsOf };
+}
 
+export function sawFirst(careers, facts, asOf) {
+  const { eds, setsOf } = stageSets(careers, asOf);
   const finds = new Map(); // edition id -> finds
-  for (const [k, a] of acts) {
+  for (const [k, a] of Object.entries(careers.artists)) {
     if (a.pending) continue;
     const mine = eds.get(k), first = facts?.artists?.[k]?.first?.[2];
     if (mine.size <= SINCE_MIN) continue;
-    const sets = a.b.filter(r => r[2] && r[2] < asOf && r[3] && nightMinutes(r[4]) != null && r[7] === 'performer' && !r[6]).map(r => {
-      const s = nights.get(`${F[r[1]].id}|${r[2]}|${stageFold(r[3])}`);
-      return { row: r, fest: F[r[1]], date: r[2], pos: s.order.indexOf(nightMinutes(r[4])) + 1, of: s.order.length, big: s.big, weight: s.weight };
-    });
+    const sets = setsOf(a);
     for (const x of sets) {
       if (x.of < EARLY_STAGE_SETS || x.pos / x.of > EARLY_SLOT) continue;
       if (first && x.fest.year - first > VETERAN_YEARS) continue;
@@ -109,6 +116,59 @@ export function climbs(finds, facts) {
   return { byEdition, top };
 }
 
+// "Catch them next": acts whose slots are getting later now. As of a day, all of:
+//   - on the records for at most UP_YEARS, and no last set yet on a bigger stage
+//   - UP_FESTS or more timed festivals in the last year, more than the year before
+//   - on average at least UP_SLOT further down the stage's night than in the
+//     two years before that
+// It is a pattern, not a forecast: `odds` counts how earlier years' picks went.
+export const UP_YEARS = 5, UP_FESTS = 4, UP_SLOT = 0.05, ODDS_WITHIN = 3;
+// Years with a full three years after them that festivals were not shut.
+export const ODDS_YEARS = [2014, 2015, 2016, 2017, 2018, 2022, 2023];
+const yearsOn = (d, n) => `${+d.slice(0, 4) + n}${d.slice(4)}`;
+const mean = list => list.reduce((t, s) => t + s.pos / s.of, 0) / list.length;
+const festCount = list => new Set(list.map(s => s.fest.id)).size;
+const closedBig = s => s.big && s.of >= LATE_STAGE_SETS && s.pos === s.of;
+function climbingAt(day, acts) {
+  const out = [];
+  for (const { key, first, sets } of acts) {
+    const past = sets.filter(s => s.date < day);
+    if (!first || first < yearsOn(day, -UP_YEARS) || past.some(closedBig)) continue;
+    const timed = past.filter(s => s.of >= EARLY_STAGE_SETS), y1 = yearsOn(day, -1), y2 = yearsOn(day, -2), y3 = yearsOn(day, -3);
+    const now = timed.filter(s => s.date >= y1), was = timed.filter(s => s.date < y1 && s.date >= y3);
+    const n = festCount(now), before = festCount(was.filter(s => s.date >= y2));
+    if (!was.length || n < UP_FESTS || n <= before || mean(now) - mean(was) < UP_SLOT) continue;
+    out.push({ key, now, was, n, before, score: Math.sqrt(n * (n - before)) * (mean(now) - mean(was) + .3) });
+  }
+  return out.sort((a, b) => b.score - a.score || (a.key < b.key ? -1 : 1));
+}
+// Stages are ranked by what was known on that day, so an earlier year's picks
+// never lean on how its acts did later.
+function actsAt(careers, day) {
+  const { setsOf } = stageSets(careers, day);
+  return Object.entries(careers.artists).filter(([, a]) => !a.pending).map(([key, a]) => ({ key, sets: setsOf(a), first: a.b.map(r => r[2]).filter(Boolean).sort()[0] }));
+}
+export const picksOn = (careers, day) => climbingAt(day, actsAt(careers, day));
+export function climbing(careers, asOf) {
+  const F = careers.festivals;
+  const acts = actsAt(careers, asOf), by = new Map(acts.map(a => [a.key, a])), odds = [0, 0];
+  for (const y of ODDS_YEARS) for (const p of picksOn(careers, `${y}-01-01`)) {
+    odds[1]++;
+    if (by.get(p.key).sets.some(s => s.date >= `${y}-01-01` && s.date < `${y + ODDS_WITHIN}-01-01` && closedBig(s))) odds[0]++;
+  }
+  const list = [];
+  for (const p of climbingAt(asOf, acts)) {
+    // The two sets shown: the widest step from an earlier slot to a later one.
+    let pair = null;
+    for (const a of p.was) for (const b of p.now) if (nightMinutes(b.row[4]) > nightMinutes(a.row[4]) && (!pair || b.pos / b.of - a.pos / a.of > pair.step + 1e-9)) pair = { a, b, step: b.pos / b.of - a.pos / a.of };
+    // Where to see them: every festival still ahead, soonest first.
+    const next = new Map();
+    for (const r of careers.artists[p.key].b) if (r[2] ? r[2] >= asOf : F[r[1]].year > +asOf.slice(0, 4)) { const f = F[r[1]], d = r[2] || ''; if (!next.has(f.id) || d < next.get(f.id)[2]) next.set(f.id, [f.id, f.name, d]); }
+    if (pair && next.size) list.push({ ...p, then: pair.a, latest: pair.b, next: [...next.values()].sort((x, y) => (x[2] || '9').localeCompare(y[2] || '9') || x[0].localeCompare(y[0])) });
+  }
+  return { list, odds };
+}
+
 // data/historical/climbs.json, read by the past pages and the app's Past
 // Festivals: edition id -> [key, stage, start, place, sets, then the later
 // festival, stage, start, place, sets].
@@ -124,7 +184,7 @@ export function climbData(careers, facts, index, asOf) {
 // first/data.json (first.js puts the finds in order). Editions with set times only; an edition with no finds is
 // listed too, so the page can say so. Later sets are shared through `late`.
 export function pageData(careers, facts, index, asOf) {
-  const finds = sawFirst(careers, facts, asOf), acts = {}, series = new Map();
+  const F = careers.festivals, finds = sawFirst(careers, facts, asOf), acts = {}, series = new Map();
   const set = s => [s.fest.name, s.row[3], s.row[4], s.pos, s.of];
   for (const e of index.editions) {
     const last = e.days?.[e.days.length - 1]?.date;
@@ -149,5 +209,7 @@ export function pageData(careers, facts, index, asOf) {
     const { late } = acts[f.key], l = JSON.stringify(set(f.late)), i = late.findIndex(x => JSON.stringify(x) === l);
     return [f.then.fest.id, f.key, i < 0 ? late.push(set(f.late)) - 1 : i];
   });
-  return { asOf, top, series: out, acts: Object.fromEntries(Object.entries(acts).sort(([a], [b]) => a < b ? -1 : 1)) };
+  const up = climbing(careers, asOf);
+  const next = up.list.map(p => [p.key, careers.artists[p.key].n, pageEligible(careers.artists[p.key], F) ? 1 : 0, p.before, p.n, set(p.then), set(p.latest), p.next]);
+  return { asOf, odds: up.odds, next, top, series: out, acts: Object.fromEntries(Object.entries(acts).sort(([a], [b]) => a < b ? -1 : 1)) };
 }
