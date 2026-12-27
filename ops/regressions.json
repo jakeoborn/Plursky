@@ -242,6 +242,7 @@
   {"id": "crew-leave", "commit": "this change", "what": "after Leave the crew kept getting your name and saved sets", "guards": ["test:test-crew-membership"]},
   {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]},
   {"id": "first-forward", "commit": "this change", "what": "Back then Forward on /first/ left a friend's list on screen instead of yours", "guards": ["test:test-saw-first"]},
+  {"id": "lineup-fast-scroll", "commit": "this change", "what": "the lineup list ran ahead of your finger: the folding header added its own height to the swipe", "guards": ["test:test-lineup-readability"]},
   {"id": "search-boxes", "commit": "this change", "what": "saved rows in search drew the browser's heavy default button borders", "guards": ["test:test-photo-pages"]}
  ]
 }

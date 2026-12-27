@@ -686,6 +686,11 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
   );
 }
 
+// The one element that scrolls: the grid's own box in GRID, else the list.
+function _lineupScroller() {
+  return document.querySelector("[data-grid-scroll]") || document.querySelector("[data-lineup-scroll]");
+}
+
 function LineupScreen({ state, setState }) {
   // Names are never truncated: fit each list name to its row after every
   // render and on resize.
@@ -778,89 +783,128 @@ function LineupScreen({ state, setState }) {
   const viewMode = _schedTBA ? "list" : viewModePref;
 
   // ── Collapsing header ────────────────────────────────────────────────────
-  // The title block + dates + day cards + weekend toggle + toolbar + search
-  // stacked ~250-300px above the set list and none of it yielded on scroll.
-  // Scrolling down folds the title away; the day chips and weekend toggle
-  // stay — they are the primary navigation and must always be reachable.
-  // Scrolling up brings it back. Height + opacity, never display:none, so
-  // the list underneath does not jump.
+  // The header lies OVER the list, never beside it. The list's own box starts
+  // under the compact bar and never changes size; a spacer at the top of its
+  // content (--lh-over: how much taller the full header is than the bar) holds
+  // the room the open header covers. So the list moves exactly as far as the
+  // finger, whatever the header does. (It used to share the column: folding
+  // mid-drag slid the whole list up by the header's height on top of the
+  // swipe, 340px of travel for a 216px drag. Jacob, 2026-12-27: "it scrolls
+  // down way too fast".)
+  //   flow       near the top the header scrolls away with the list, 1:1
+  //   collapsed  past it, the compact bar
+  //   pinned     brought back over the list by an upward scroll or a tap
   const [collapsed, setCollapsed] = React.useState(false);
   const collapsedRef = React.useRef(false);
-  collapsedRef.current = collapsed;
+  const pinnedRef = React.useRef(false);
+  const overRef = React.useRef(0);
+  const frameRef = React.useRef(null);
+  const compactRef = React.useRef(null);
+  const filtersRef = React.useRef(null);
+  const reduceMotion = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  // Draws the header where its state says. Written straight to the DOM, so it
+  // keeps up with the scroll without a render.
+  const placeHeader = React.useCallback((animate) => {
+    const el = filtersRef.current, frame = frameRef.current;
+    if (!el || !frame) return;
+    const sc = _lineupScroller(), over = overRef.current;
+    const y = collapsedRef.current ? over : pinnedRef.current ? 0 : Math.max(0, Math.min(over, sc ? sc.scrollTop : 0));
+    el.style.transition = animate && !reduceMotion ? "transform 240ms ease" : "none";
+    el.style.transform = y ? `translateY(${-y}px)` : "none";
+    // GRID's stage names stick below a header that is pinned over the grid.
+    frame.style.setProperty("--lh-pin", (pinnedRef.current && !collapsedRef.current ? over : 0) + "px");
+  }, [reduceMotion]);
+  const setHeader = React.useCallback((fold, pin, animate = true) => {
+    collapsedRef.current = fold; pinnedRef.current = !fold && pin;
+    setCollapsed(fold); placeHeader(animate);
+  }, [placeHeader]);
   // Opening at the current hour HOLDS the hour while the page settles: until
   // the user's first input (touch, wheel, pointer, key) or 1.5 s, whichever
-  // comes first. Until then nothing the page does moves the
-  // list off it, the fold, a late font, a row that resizes, and no scroll
-  // event folds or unfolds the header, because none of them is the user.
+  // comes first. Until then nothing the page does moves the list off it, and
+  // no scroll event folds or unfolds the header, because none is the user.
   const openHoldRef = React.useRef(false);
-  // A fold or unfold the user asked for by a tap (the bar, search) resizes the
-  // list and nudges its scroll; for a moment that is not a drag either.
+  // Puts the hour back at the top while the list has not been touched; says
+  // whether it did. Set by the hold effect below.
+  const reanchorRef = React.useRef(/** @type {null | (() => boolean)} */ (null));
+  // A tap that unfolds may be followed by a small scroll the page makes; for
+  // a moment that is not a drag.
   const tapLockRef = React.useRef(0);
-  const unfoldByTap = () => { tapLockRef.current = performance.now() + 400; setCollapsed(false); };
-  // The whole filter header folds, so its height is measured, not guessed:
-  // max-height animates to the real number and the list never jumps.
-  const filtersRef = React.useRef(null);
-  const [filtersH, setFiltersH] = React.useState(0);
-  const filtersHRef = React.useRef(0);
-  filtersHRef.current = filtersH;
+  const unfoldByTap = () => { tapLockRef.current = performance.now() + 400; setHeader(false, true); };
+  // Everything above the first row (the header's room, then the plan's cards)
+  // is one block, and its height is remembered: a card that arrives late, or a
+  // header that grows, must not push the rows the reader is on. The scroll
+  // that makes up for it is the app's own, never a swipe that folds the header.
+  const topHRef = React.useRef(0);
+  const ownScrollRef = React.useRef(0);
+  const topEl = () => _lineupScroller()?.querySelector("[data-lineup-top], [data-grid-lead]") || null;
+  // Both heights are measured, not guessed (text size, weekend row, search).
   React.useLayoutEffect(() => {
-    const el = filtersRef.current;
-    if (!el) return;
-    const measure = () => setFiltersH(el.offsetHeight);
-    measure();
+    const el = filtersRef.current, bar = compactRef.current, frame = frameRef.current;
+    if (!el || !bar || !frame) return undefined;
+    let top = null;
+    const measure = () => {
+      const h = el.offsetHeight, c = bar.offsetHeight, over = Math.max(0, h - c), was = overRef.current;
+      frame.style.setProperty("--lh-full", h + "px");
+      frame.style.setProperty("--lh-bar", c + "px");
+      frame.style.setProperty("--lh-over", over + "px");
+      overRef.current = over;
+      const sc = _lineupScroller(), t = topEl(), topWas = topHRef.current, topH = t ? t.offsetHeight : 0;
+      topHRef.current = topH;
+      const first = t !== top;
+      if (first) { if (ro && top) ro.unobserve(top); top = t; if (ro && t) ro.observe(t); }
+      if (sc && sc.scrollTop > 0 && !reanchorRef.current?.()) {
+        // GRID scrolls to the hour before this first runs, while the header's
+        // room is still 0: the room it did not know about is added here.
+        const at = sc.scrollTop, shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+        if (shift) { sc.scrollTop = at + shift; ownScrollRef.current += sc.scrollTop - at; }
+      }
+      placeHeader(false);
+    };
     const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
-    if (ro) ro.observe(el);
+    measure();
+    if (ro) { ro.observe(el); ro.observe(bar); }
     return () => { if (ro) ro.disconnect(); };
-  }, [viewMode]);
-  const reduceMotion = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  }, [viewMode, placeHeader]);
   React.useEffect(() => {
     // The scrolling element differs by mode: LIST scrolls the page body,
     // GRID scrolls the grid itself (it owns the only scroll region there).
-    let el = null, lastY = 0, lockUntil = 0, lastH = 0, lastInput = -1e9;
-    // Only scrolling the user drives folds or unfolds the header. The page
-    // moves the list too (opening at the hour, scroll anchoring after a
-    // resize, Jump to now), and none of that may toggle it.
+    let el = null, lastY = 0, lastInput = -1e9, up = 0, down = 0;
     const onInput = () => { lastInput = performance.now(); };
     const onKey = (e) => { if (/^(Arrow(Up|Down)|Page(Up|Down)|Home|End| )$/.test(e.key)) onInput(); };
     const attach = () => {
-      const next = document.querySelector(viewMode === "grid" ? "[data-grid-scroll]" : "[data-lineup-scroll]");
+      const next = _lineupScroller();
       if (next === el) return;
       if (el) { el.removeEventListener("scroll", onScroll); el.removeEventListener("wheel", onInput); el.removeEventListener("touchmove", onInput); }
       el = next;
       lastY = el ? el.scrollTop : 0;
-      lastH = el ? el.clientHeight : 0;
       if (el) {
         el.addEventListener("scroll", onScroll, { passive: true });
         el.addEventListener("wheel", onInput, { passive: true });
         el.addEventListener("touchmove", onInput, { passive: true });
       }
     };
-    // Read straight through — no rAF. The handler only reads scrollTop and
-    // may set one boolean, and coalescing it behind a frame made the collapse
-    // silently never fire under a throttled rAF.
+    // Read straight through — no rAF: coalescing it behind a frame made the
+    // collapse silently never fire under a throttled rAF.
     function onScroll() {
       if (!el) return;
-      const y = el.scrollTop;
-      const t = performance.now();
-      // While the header animates, the list's own box is resizing; those
-      // scroll events are not the user's and must not flip it back. Folding
-      // makes the scroller taller, which CLAMPS scrollTop upward near the
-      // end of the list: read as "the user scrolled up", that reopened the
-      // header, the list re-clamped, and GRID oscillated every ~500ms.
-      if (t < lockUntil || t < tapLockRef.current || openHoldRef.current || t - lastInput > 1500 || el.clientHeight !== lastH) { lastY = y; lastH = el.clientHeight; return; }
-      // Hysteresis: collapse only after a real downward drag, expand on any
-      // meaningful upward move. Without the gap the header flickers on the
-      // momentum bounce.
-      if (y > 56 && y > lastY + 4) {
-        // Only when the list still scrolls with the header gone. Otherwise
-        // folding it clamps scrollTop under 24 and bounces it open again.
-        if (!collapsedRef.current && el.scrollHeight - el.clientHeight - filtersHRef.current > 80) {
-          lockUntil = t + 280; setCollapsed(true);
-        }
-      } else if ((y < lastY - 8 || y < 24) && collapsedRef.current) {
-        lockUntil = t + 280; setCollapsed(false);
+      const y = el.scrollTop, over = overRef.current, d = y - lastY - ownScrollRef.current, t = performance.now();
+      lastY = y; ownScrollRef.current = 0;
+      if (d > 0) { down += d; up = 0; } else if (d < 0) { up -= d; down = 0; } else { up = 0; down = 0; }
+      if (openHoldRef.current) return;
+      if (collapsedRef.current) {
+        // Back inside the header's own room: it scrolls in with the list.
+        if (y < over) { setHeader(false, false, false); return; }
+        // Only an upward scroll the user makes brings it back over the list.
+        if (up > 24 && t - lastInput < 1500 && t > tapLockRef.current) setHeader(false, true);
+        return;
       }
-      lastY = y;
+      if (pinnedRef.current) {
+        if (y <= 0) pinnedRef.current = false;
+        else if (down > 8 && t - lastInput < 1500 && t > tapLockRef.current) setHeader(y >= over, false);
+        return;
+      }
+      if (over > 0 && y >= over) setHeader(true, false, false);
+      else placeHeader(false);
     }
     attach();
     window.addEventListener("keydown", onKey, true);
@@ -871,7 +915,7 @@ function LineupScreen({ state, setState }) {
       window.removeEventListener("keydown", onKey, true);
       if (el) { el.removeEventListener("scroll", onScroll); el.removeEventListener("wheel", onInput); el.removeEventListener("touchmove", onInput); }
     };
-  }, [viewMode, day]);
+  }, [viewMode, day, placeHeader, setHeader]);
   // GRID opens collapsed: the grid IS the content there, and an expanded
   // header left it ~390px of an 812px screen. LIST opens expanded, the title
   // first, EXCEPT on the night that is running: there it opens at the current
@@ -890,6 +934,10 @@ function LineupScreen({ state, setState }) {
     const need = Math.max(0, Math.ceil(top + sc.clientHeight - base));
     if (Math.abs(need - tail.offsetHeight) > 1) tail.style.height = need + "px";
   };
+  // A new list is placed from its top by the effects below, so the height
+  // above its rows starts again from here, with nothing to make up for.
+  React.useLayoutEffect(() => { topHRef.current = topEl()?.offsetHeight || 0; },
+    [day, viewMode, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
   // The tail is the open's alone: a filter, search or sort on the running
   // night is a new list that does not scroll to the hour, so the tail goes
   // back to 0 rather than end it in blank space. Declared before the open
@@ -899,11 +947,15 @@ function LineupScreen({ state, setState }) {
     if (tail) tail.style.height = "0px";
     // That new list clamps the scroller back to the top, and no scroll the
     // user drove reaches onScroll, so a header the open folded stayed folded:
-    // My plan on a live night hid Share and Calendar under the list. At the
-    // top the header is open, the same rule onScroll applies (y < 24).
+    // My plan on a live night hid Share and Calendar under the list. Inside
+    // the header's own room it is open, the same rule onScroll applies.
     const sc = viewMode === "list" && document.querySelector("[data-lineup-scroll]");
-    if (sc && sc.scrollTop < 24 && collapsedRef.current) setCollapsed(false);
-  }, [filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
+    // A narrower list is read from its first row, not from wherever the last
+    // one was: the clash card at its top opened half scrolled away.
+    if (sc && !pinnedRef.current && sc.scrollTop > overRef.current) sc.scrollTop = overRef.current;
+    else if (sc && pinnedRef.current) sc.scrollTop = 0;
+    if (sc && sc.scrollTop < overRef.current && collapsedRef.current) setHeader(false, false, false);
+  }, [filter, stageFilter, genreFilter, tierFilter, sortBy, q, setHeader]);
   React.useLayoutEffect(() => {
     if (viewMode === "list") {
       const sc = document.querySelector("[data-lineup-scroll]");
@@ -911,19 +963,24 @@ function LineupScreen({ state, setState }) {
       if (anchor) {
         fitOpenTail(sc);
         const top = anchor.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-        // Near the top already (the night's first hour), or a list too short
-        // to scroll once folded: open as any other day.
-        if (top > 56 && sc.scrollHeight - sc.clientHeight - filtersHRef.current > 80) {
+        // Near the top already (the night's first hour): open as any other day.
+        if (top > overRef.current + 56) {
           openHoldRef.current = true;
-          setCollapsed(true);
           sc.scrollTop = top;
+          setHeader(true, false, false);
           return;
         }
       }
     }
     openHoldRef.current = false;
-    setCollapsed(viewMode === "grid");
-  }, [day, viewMode, weekendFilter]);
+    // Another day in LIST is another list: it starts at its top, header open.
+    const l = viewMode === "list" ? document.querySelector("[data-lineup-scroll]") : null;
+    if (l) l.scrollTop = 0;
+    // GRID opens scrolled past the header's room, so it opens on the bar.
+    const g = viewMode === "grid" ? document.querySelector("[data-grid-scroll]") : null;
+    if (g && g.scrollTop < overRef.current) g.scrollTop = overRef.current;
+    setHeader(!!g && overRef.current > 0 && g.scrollTop >= overRef.current - 1, false, false);
+  }, [day, viewMode, weekendFilter, setHeader]);
   // The hold: re-anchor whenever the list box or anything above the hour
   // resizes (the fold shrinks the plan actions; Chrome's scroll anchoring
   // compensates, WebKit's does not), and let go on the first input.
@@ -931,26 +988,37 @@ function LineupScreen({ state, setState }) {
     if (!openHoldRef.current) return undefined;
     const sc = document.querySelector("[data-lineup-scroll]");
     if (!sc) return undefined;
+    let held = sc.scrollTop;
     const reanchor = () => {
-      if (!openHoldRef.current) return;
       const a = sc.querySelector("[data-open-anchor]");
-      if (!a) return;
+      if (!a) return false;
+      // Past the hold it goes on only while the list is where it was left: a
+      // scroll with no input event (a screen reader's) ends it too.
+      if (!openHoldRef.current && Math.abs(sc.scrollTop - held) > 1) { stop(); return false; }
       fitOpenTail(sc);
-      const top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-      if (Math.abs(sc.scrollTop - top) > 1) sc.scrollTop = top;
+      const at = sc.scrollTop, top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + at;
+      if (Math.abs(at - top) > 1) { sc.scrollTop = top; ownScrollRef.current += sc.scrollTop - at; }
+      held = sc.scrollTop;
+      return true;
     };
-    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(reanchor) : null;
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => { reanchor(); }) : null;
     if (ro) {
       ro.observe(sc);
-      for (const c of sc.children) { if (c.hasAttribute("data-open-anchor")) break; ro.observe(c); }
+      for (const c of sc.children) { if (c.hasAttribute("data-open-anchor")) break; ro.observe(c, { box: "border-box" }); }
     }
     const INPUT = ["wheel", "touchstart", "pointerdown", "keydown"];
-    const settle = setTimeout(() => release(), 1500);
-    const stop = () => { clearTimeout(settle); if (ro) ro.disconnect(); INPUT.forEach(e => window.removeEventListener(e, release, true)); };
+    // After 1.5 s scrolls count as the user's again, but late fonts and names
+    // that refit above the hour still must not move it off the top.
+    const settle = setTimeout(() => { reanchor(); openHoldRef.current = false; }, 1500);
+    function stop() {
+      clearTimeout(settle); if (ro) ro.disconnect(); reanchorRef.current = null;
+      INPUT.forEach(e => window.removeEventListener(e, release, true));
+    }
     // The fold may still be settling when the hold lets go: size the tail to
     // the final box once more, so it never adds more room than the hour needs.
     function release() { openHoldRef.current = false; stop(); fitOpenTail(sc); }
     INPUT.forEach(e => window.addEventListener(e, release, { capture: true, passive: true }));
+    reanchorRef.current = reanchor;
     reanchor();
     return stop;
   }, [day, viewMode, weekendFilter]);
@@ -1189,6 +1257,33 @@ function LineupScreen({ state, setState }) {
     return () => io.disconnect();
   }, [viewMode, day, dayArtists, filter, sortBy]);
 
+  // Jump to now: only on the running night. LIST offers it while the NOW rule
+  // is out of view, GRID always. It rides in the header (beside the title, and
+  // in the compact bar), never over the sets: floating at the bottom it sat
+  // on an artist's name.
+  const jumpToNow = () => {
+    // A header pinned open over the sets would cover the hour it jumps to.
+    if (pinnedRef.current) setHeader((_lineupScroller()?.scrollTop || 0) >= overRef.current, false);
+    if (viewMode === "grid") {
+      const el = document.querySelector("[data-grid-scroll]");
+      const nowMin = toNightMin(NOW.time);
+      if (el && nowMin >= GRID_START_MIN && nowMin <= GRID_END_MIN) {
+        // The utility stack rides above the timetable in the same scroller.
+        const lead = el.querySelector("[data-grid-lead]");
+        const top = (lead ? lead.offsetHeight : 0) + (nowMin - GRID_START_MIN) * GRID_PX_PER_MIN - 120;
+        el.scrollTo({ top: Math.max(overRef.current, top), behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    } else {
+      const r = document.querySelector("[data-now-rule]");
+      if (r) try { r.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" }); } catch {}
+    }
+  };
+  const nowButton = NOW.night === day && NOW.time && (viewMode === "grid" || (nowOff && filter !== "now" && sortBy === "time")) ? (
+    <button data-lineup-now onClick={jumpToNow} aria-label="Jump to now" className="duo-chip" style={{ flex: "none" }}>
+      <span><span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 4, background: "var(--acc)" }} />Now</span>
+    </button>
+  ) : null;
+
   const searchInputRef = React.useRef(null);
   // The compact bar's search button: unfold, then focus the one search input
   // (in GRID it rides the grid's own scroller, so bring that to the top).
@@ -1395,22 +1490,29 @@ function LineupScreen({ state, setState }) {
 
   return (
     <ScreenFrame bg="var(--paper)">
-      {/* The whole filter header (title, days, weekend, show row, search,
-          count) folds on a downward scroll into one compact bar, and returns
-          on an upward scroll or a tap on that bar. Height + opacity to the
-          MEASURED height, never display:none, so the list never jumps; inert
-          while folded so focus cannot land on a control nobody can see.
-          minHeight:0 because a column flex item's default min-height:auto
-          would floor it at its content height. */}
+      {!online && (
+        <div role="status" className="duo-card duo-body-s" style={{ flexShrink: 0, margin: "8px 16px 0", padding: "10px 14px", display: "flex", alignItems: "center", gap: 10, color: "var(--ink-2)", fontWeight: 400 }}>
+          <i aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--ink-3)", flexShrink: 0 }} />
+          Offline · showing the schedule saved on this phone
+        </div>
+      )}
+      <div ref={frameRef} data-lineup-frame style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>
+      {/* The room the compact bar takes. The list starts right under it. */}
+      <div aria-hidden="true" style={{ flexShrink: 0, height: "var(--lh-bar, 101px)" }} />
+      {/* The whole filter header (title, days, weekend, show row, search)
+          scrolls away with the list into one compact bar, and returns on an
+          upward scroll or a tap on that bar. Inert while folded so focus
+          cannot land on a control nobody can see. The box itself takes no
+          touches: only the header inside it does. */}
       <div data-lineup-filters data-collapsed={collapsed ? "1" : "0"}
         inert={collapsed ? "" : undefined} aria-hidden={collapsed || undefined}
         style={{
-          flexShrink: 0, minHeight: 0, overflow: "hidden",
-          maxHeight: collapsed ? 0 : (filtersH ? filtersH : "none"),
+          position: "absolute", top: 0, left: 0, right: 0, zIndex: 9, overflow: "hidden", pointerEvents: "none",
+          maxHeight: collapsed ? 0 : "var(--lh-full, none)",
           opacity: collapsed ? 0 : 1,
-          transition: reduceMotion ? "none" : "max-height 240ms ease, opacity 180ms ease",
+          transition: reduceMotion ? "none" : collapsed ? "opacity 160ms ease, max-height 0s linear 160ms" : "opacity 160ms ease",
         }}>
-      <div ref={filtersRef}>
+      <div ref={filtersRef} style={{ background: "var(--paper)", pointerEvents: "auto" }}>
       <div data-lineup-header style={{
         padding: "8px 8px 4px 20px",
         display: "flex", alignItems: "center", gap: 4,
@@ -1423,6 +1525,7 @@ function LineupScreen({ state, setState }) {
         <div style={{ flex: 1, minWidth: 0 }}>
           <h1 className="duo-title" style={{ margin: 0 }}>Lineup</h1>
         </div>
+        {nowButton}
         {/* The board's two header actions: search and Filters. */}
         <button data-lineup-search-toggle onClick={() => (searchOpen || q) ? (setQ(""), setSearchOpen(false)) : openSearch()}
           aria-label="Search" aria-expanded={!!(searchOpen || q)} style={{ ...fieldIconBtn, color: "var(--ink-2)" }}>
@@ -1514,11 +1617,11 @@ function LineupScreen({ state, setState }) {
       <div data-lineup-compact data-collapsed={collapsed ? "1" : "0"}
         inert={collapsed ? undefined : ""} aria-hidden={collapsed ? undefined : true}
         style={{
-          flexShrink: 0, minHeight: 0, overflow: "hidden",
-          maxHeight: collapsed ? (showMini ? 104 : 56) : 0, opacity: collapsed ? 1 : 0,
-          borderBottom: collapsed ? "1px solid var(--line)" : "none",
-          transition: reduceMotion ? "none" : "max-height 240ms ease, opacity 180ms ease",
+          position: "absolute", top: 0, left: 0, right: 0, zIndex: 8, overflow: "hidden",
+          maxHeight: collapsed ? "var(--lh-bar, none)" : 0, opacity: collapsed ? 1 : 0,
+          transition: reduceMotion ? "none" : collapsed ? "opacity 120ms ease" : "opacity 160ms ease, max-height 0s linear 240ms",
         }}>
+        <div ref={compactRef} style={{ background: "var(--paper)", boxShadow: "inset 0 -1px 0 var(--line)" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 4, padding: "2px 8px 2px 20px", minHeight: 48 }}>
           <button data-lineup-expand onClick={unfoldByTap}
             aria-label={`Show days and filters. Showing ${compactSummary}`}
@@ -1531,6 +1634,7 @@ function LineupScreen({ state, setState }) {
             <span style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums" }}>{compactSummary}</span>
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><path d="M6 9 L12 15 L18 9"/></svg>
           </button>
+          {nowButton}
           <button data-lineup-search-open aria-label="Search" onClick={openSearch} style={{ ...fieldIconBtn, color: "var(--ink)" }}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21 L16.65 16.65"/></svg>
           </button>
@@ -1541,23 +1645,12 @@ function LineupScreen({ state, setState }) {
             {modeChips(true)}
           </LineupMiniStrip>
         )}
-      </div>
-      {!online && (
-        <div role="status" className="duo-card duo-body-s" style={{ margin: "8px 16px 0", padding: "10px 14px", display: "flex", alignItems: "center", gap: 10, color: "var(--ink-2)", fontWeight: 400 }}>
-          <i aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--ink-3)", flexShrink: 0 }} />
-          Offline · showing the schedule saved on this phone
         </div>
-      )}
-
-
+      </div>
 
       {wizardOpen && (
         <NightWizard state={state} setState={setState} onClose={() => setWizardOpen(false)} />
       )}
-
-      {!gridLead && conflictCard}
-      {!gridLead && keepAlertsCard}
-      {!gridLead && vibeCard}
 
       {/* In GRID mode this stops being a scroll container: the grid owns the
           only scrolling element on the screen. Two nested scroll regions was
@@ -1566,8 +1659,14 @@ function LineupScreen({ state, setState }) {
       <ScrollBody data-lineup-scroll ref={useStaggerFade(`${day}-${viewMode}-${filter}-${stageFilter}-${tierFilter}-${genreFilter}-${sortBy}-${weekendFilter}`, viewMode === "list" && NOW.night === day && !!NOW.time && sortBy === "time")} style={
         viewMode === "grid"
           ? { overflowY: "hidden", display: "flex", flexDirection: "column", padding: 0 }
-          : { padding: "0 20px 96px" }
+          : { padding: "0 20px 96px", overflowAnchor: "none" }
       }>
+        {/* The room the open header covers, then the plan's own cards: they
+            scroll with the list instead of holding the top of the screen. */}
+        {!gridLead && <div data-lineup-top>
+          <div data-lineup-room aria-hidden="true" style={{ height: "var(--lh-over, 0px)" }} />
+          {(conflictCard || keepAlertsCard || vibeCard) && <div style={{ margin: "0 -20px" }}>{conflictCard}{keepAlertsCard}{vibeCard}</div>}
+        </div>}
         {/* Open, lineup in, schedule still to come. Without this the screen is a
             list of acts with no times, which looks like the app failed to load
             them rather than like the festival hasn't said yet. It rides INSIDE
@@ -1686,9 +1785,14 @@ function LineupScreen({ state, setState }) {
             const isHighlighted = highlightId === a.id;
             const isLive = isSetLive(a);
             const ring = saved || isLive ? (clashWith ? "cl" : "on") : "";
-            // Dot: neutral in the main list; the stage colour in Saved/Now,
-            // which interleave stages. One dot, never coloured text.
-            const dotColor = filter === "all" ? "var(--ink-3)" : (stage.color || "var(--ink-3)");
+            // Dot: the stage's hue, the one the timeline above draws it in
+            // (stageLaneHue). One dot, never coloured text. An act with no
+            // photo carries the same hue in its initials.
+            const hue = stageLaneHue(a.stage)?.stroke || null;
+            const dotColor = hue || "var(--ink-3)";
+            // Already played tonight: it steps back, so what is left stands out.
+            const over = nowMin != null && !isLive && toNightMin(a.end) <= nowMin;
+            const partners = a.start && !setTimesUnconfirmed(a) ? dayArtists.filter(b => sameSet(a, b)) : [];
             // The board's list row: time, face, name over stage, circled add.
             // On your plan = a faint accent wash; playing now = the lifted card.
             return (
@@ -1696,6 +1800,7 @@ function LineupScreen({ state, setState }) {
                 data-animate
                 data-now-on-plan={pinned ? a.id : undefined}
                 data-lineup-highlight={isHighlighted && !pinned ? "true" : undefined}
+                data-set-over={over ? "" : undefined}
                 className={`duo-lrow${isLive ? " live" : saved ? " plan" : ""}`}
                 style={{ animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined }}>
                 {timeCol && (
@@ -1704,23 +1809,24 @@ function LineupScreen({ state, setState }) {
                     {setTimesUnconfirmed(a) ? null : fmt12(a.start)}
                   </div>
                 )}
-                <DuoAvatar name={a.name} size={42} ring={ring} />
+                <DuoAvatar name={a.name} size={42} ring={ring} tone={hue} />
                 <button onClick={() => setState({ ...state, artist: a.id })} style={{
                   flex: 1, minWidth: 0, minHeight: 44, padding: 0, background: "transparent", border: "none",
                   color: "var(--ink)", textAlign: "left", cursor: "pointer",
                   display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "stretch",
                 }}>
                   <span data-set-name data-fit-name data-fit-min="14" className="duo-headline"
-                    style={{ fontWeight: 700, color: "var(--ink)", whiteSpace: "nowrap", overflowWrap: "break-word" }}>{actDisplayName(a.name)}</span>
+                    style={{ fontWeight: 700, color: over ? "var(--ink-2)" : "var(--ink)", whiteSpace: "nowrap", overflowWrap: "break-word" }}>{actDisplayName(a.name)}</span>
                   <span data-set-meta style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)",
                     overflowWrap: "break-word" }}>
                     <span aria-hidden="true" style={{ display: "inline-block", width: 7, height: 7, borderRadius: 4,
-                      background: isLive && filter === "all" ? "var(--live)" : dotColor, marginRight: 6, verticalAlign: "1px" }} />
+                      background: dotColor, marginRight: 6, verticalAlign: "1px" }} />
                     {isLive && filter !== "now" && <span style={{ color: "var(--live)", fontWeight: 600 }}>Live · </span>}
                     {clashWith && <span style={{ color: "var(--clash)", fontWeight: 600 }}>Clash · </span>}
                     {isTopBilled(a) && <span data-top-billed style={{ color: "var(--ink)", fontWeight: 600 }}>{TOP_BILLED} · </span>}
                     {acceptedWith && <span data-overlap-accepted style={{ color: "var(--ink-2)", fontWeight: 600 }}>Overlap accepted · </span>}
                     {_lineupMetaValue(stage.name)}
+                    {partners.length > 0 && <span data-set-b2b> · B2B with {partners.map(b => actDisplayName(b.name)).join(" + ")}</span>}
                   </span>
                   {/* The time column is 61px (a full "12:32 AM" is 60) and cannot hold the words, so the
                       status is its own line under the name: text, not a dash. */}
@@ -1787,40 +1893,7 @@ function LineupScreen({ state, setState }) {
         })()}
         {viewMode === "list" && <PhotoCreditLink />}
       </ScrollBody>
-
-      {/* Jump to now: only on the running night. LIST shows it only while
-          the NOW rule is out of view; GRID keeps it (its now-line is drawn
-          inside the timetable). */}
-      {NOW.night === day && NOW.time && (viewMode === "grid" || (nowOff && filter !== "now" && sortBy === "time")) && (
-        <button onClick={() => {
-          if (viewMode === "grid") {
-            const el = document.querySelector("[data-grid-scroll]");
-            const nowMin = toNightMin(NOW.time);
-            if (el && nowMin >= GRID_START_MIN && nowMin <= GRID_END_MIN) {
-              // The utility stack rides above the timetable in the same scroller.
-              const lead = el.querySelector("[data-grid-lead]");
-              const top = (lead ? lead.offsetHeight : 0) + (nowMin - GRID_START_MIN) * GRID_PX_PER_MIN - 120;
-              el.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
-            }
-          } else {
-            const r = document.querySelector("[data-now-rule]");
-            if (r) try { r.scrollIntoView({ behavior: "smooth", block: "center" }); } catch {}
-          }
-        }} aria-label="Jump to now" style={{
-          // Bottom-centre: the right edge is the bookmark column, and a pill
-          // there sat on a live row's Save. It shows only while the NOW rule
-          // is scrolled away, so it never parks over a row for long.
-          position: "absolute", left: "50%", transform: "translateX(-50%)", bottom: 16, zIndex: 8,
-          minHeight: 44, padding: "0 16px 0 14px", borderRadius: 22,
-          background: "var(--chrome)", border: "1px solid var(--line-2)", color: "var(--ink)",
-          backdropFilter: "blur(20px) saturate(160%)", WebkitBackdropFilter: "blur(20px) saturate(160%)",
-          fontSize: 15, lineHeight: "20px", fontWeight: 600,
-          cursor: "pointer", display: "flex", alignItems: "center", gap: 8,
-        }}>
-          <span aria-hidden="true" style={{ width: 8, height: 8, borderRadius: 4, background: "var(--signal)" }}/>
-          Now
-        </button>
-      )}
+      </div>
 
       {filterSheetOpen && (
         <LineupFilterSheet
@@ -2358,10 +2431,16 @@ function fitGridBlocks(root) {
 function GridSetBlock({
   a, stage, state, setState, top, height, left, width,
   active, saved, clash, matched, isHighlighted, refStore,
-  showEndTime, dueMins, narrow = false,
+  showEndTime, dueMins, narrow = false, over = false, join = /** @type {string|null} */ (null),
 }) {
   const isHeadliner = a.tier === 3;
-  // One accent: the rail marks what you saved; the stage is its column header.
+  // The block wears its stage's hue as a quiet wash and a lit left edge, the
+  // same hue as the timeline above. Your plan keeps the accent for itself.
+  const hue = stageLaneHue(a.stage)?.stroke || null;
+  const wash = (pct) => hue ? `color-mix(in oklab, ${hue} ${pct}%, var(--s2))` : "var(--s2)";
+  // Two or three stages leave wide blocks: a bigger face and name, and the
+  // whole time, instead of a corner of small type in an empty box.
+  const roomy = width >= 140 && height >= 84;
   const _saved = (state.saved || []).includes(a.id);
   const _live = typeof isSetLive === "function" && isSetLive(a);
   const _store = refStore;
@@ -2393,12 +2472,12 @@ function GridSetBlock({
       onPointerCancel={_resetHold}
       style={{
         position: "absolute", top, left, width, height,
-        // The board's timetable block: your plan is an accent wash with an
-        // accent edge (the clash colour when it clashes); everything else is
-        // a plain card. No side rail and no star: one accent, one meaning.
-        background: _saved ? "var(--acc-wash)" : "var(--s2)",
-        borderRadius: narrow ? 8 : 10,
-        padding: narrow ? "3px 4px" : "5px 6px 5px 7px",
+        // Your plan is an accent wash with an accent edge (the clash colour
+        // when it clashes).
+        // An act you did not save wears its stage's hue.
+        background: _saved ? "var(--acc-wash)" : wash(_live ? 24 : over ? 0 : 9), // played: the wash goes, the words stay readable
+        borderRadius: join === "first" ? "10px 0 0 10px" : join === "last" ? "0 10px 10px 0" : join === "mid" ? 0 : narrow ? 8 : 10,
+        padding: roomy ? "10px 10px 8px 13px" : narrow ? "3px 4px 3px 6px" : "5px 6px 5px 9px",
         cursor: "pointer", overflow: "hidden",
         opacity: active || isHighlighted ? 1 : 0.32,
         transition: "opacity 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease",
@@ -2406,8 +2485,8 @@ function GridSetBlock({
           ? "var(--glow)"
           : _saved
             ? `inset 0 0 0 1.5px ${clash && active ? "var(--clash)" : "var(--acc)"}`
-            : "inset 0 0 0 1px var(--line)",
-        "--ring-bg": _saved ? "var(--acc-wash)" : "var(--s2)",
+            : `inset ${join === "mid" || join === "last" ? 0 : 3}px 0 0 ${!hue ? "transparent" : over ? `color-mix(in srgb, ${hue} 45%, transparent)` : hue}, inset 0 0 0 1px ${hue ? `color-mix(in srgb, ${hue} ${_live ? 60 : over ? 10 : 26}%, transparent)` : "var(--line)"}`,
+        "--ring-bg": _saved ? "var(--acc-wash)" : wash(9),
         zIndex: isHighlighted ? 6 : dueMins != null ? 5 : undefined,
         animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined,
         display: "flex", flexDirection: "column",
@@ -2417,19 +2496,20 @@ function GridSetBlock({
           room for either and the hour gutter carries the time. */}
       {!narrow && (
         <div data-grid-time className="duo-gb-head">
-          {height > 40 && <DuoAvatar name={a.name} size={22} ring={_saved ? (clash && active ? "cl" : "on") : ""} />}
-          <span className="duo-data-s" style={{ fontSize: 11, whiteSpace: "nowrap", marginLeft: "auto",
-            color: clash && active ? "var(--clash)" : _live ? "var(--live)" : "var(--ink-3)" }}>
-            {clash && active ? "CLASH" : _live ? "LIVE" : fmt12(a.start)}
+          {height > 40 && <DuoAvatar name={a.name} size={roomy ? 40 : 22} ring={_saved ? (clash && active ? "cl" : "on") : ""} tone={hue} />}
+          <span className="duo-data-s" style={{ fontSize: roomy ? 12 : 11, whiteSpace: "nowrap", marginLeft: "auto", alignSelf: roomy ? "flex-start" : undefined, fontWeight: _live ? 700 : undefined,
+            color: clash && active ? "var(--clash)" : _live ? "var(--live)" : "var(--ink-2)" }}>
+            {clash && active ? "CLASH" : _live ? "LIVE" : roomy && showEndTime ? `${fmt12(a.start).replace(/ [AP]M$/, "")} – ${fmt12(a.end)}` : fmt12(a.start)}
           </span>
         </div>
       )}
       <div data-grid-name style={{
-        fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
+        fontSize: roomy ? 16 : narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
         // Geologica runs wider than the old face: 500/600 at -0.02em keeps
         // "Baugruppe90" whole in a 100px column.
-        fontWeight: _saved ? 700 : isHeadliner ? 600 : 500, letterSpacing: "-0.02em",
-        lineHeight: narrow ? 1.05 : 1.15, color: _saved ? "var(--ink)" : "var(--ink-2)",
+        fontWeight: _saved || roomy ? 700 : isHeadliner ? 600 : 500, letterSpacing: "-0.02em",
+        marginTop: roomy ? 4 : 0,
+        lineHeight: narrow ? 1.05 : 1.15, color: over && !_saved ? "var(--ink-2)" : "var(--ink)",
         // The whole name, always: no clamp, no ellipsis (a name is never
         // truncated). Hyphenation splits a long word at a syllable instead of
         // "Interplanetar / y".
@@ -2635,7 +2715,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
         ref={scrollRef}
         data-grid-scroll
         style={{
-          flex: 1, minHeight: 0, overflow: "auto",
+          flex: 1, minHeight: 0, overflow: "auto", overflowAnchor: "none",
           WebkitOverflowScrolling: "touch",
           overscrollBehavior: "contain",
         }}>
@@ -2648,6 +2728,8 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
               every column. */}
           {lead && (
             <div ref={leadRef} data-grid-lead style={{ position: "sticky", left: 0, width: boxW, background: "var(--paper)" }}>
+              {/* The room the open header covers (LineupScreen's --lh-over). */}
+              <div aria-hidden="true" style={{ height: "var(--lh-over, 0px)" }} />
               {lead}
             </div>
           )}
@@ -2658,7 +2740,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
               "SNAPCHAT STAGE · 2/7 · SWIPE FOR STAGES" bar was standing in
               for: you never have to be told which stage you are looking at,
               because the label is attached to the column. */}
-          <div style={{ display: "flex", position: "sticky", top: 0, zIndex: 8, height: HEAD_H }}>
+          <div style={{ display: "flex", position: "sticky", top: "var(--lh-pin, 0px)", zIndex: 7, height: HEAD_H }}>
             {/* Corner. Opaque, and pinned in both axes, so the hour labels
                 cannot slide out from under the headers. */}
             <div style={{
@@ -2684,6 +2766,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
                     display: "flex", alignItems: "center", justifyContent: "center", gap: 5,
                     font: "600 12px/1.15 var(--f-ui)",
                   }}>
+                  {stageLaneHue(s.id) && <span aria-hidden="true" style={{ flex: "none", width: 8, height: 8, borderRadius: 2, background: stageLaneHue(s.id)?.stroke }} />}
                   <span style={{ textAlign: "center" }}>{s.short}</span>
                   {n > 0 && (
                     <span aria-label={`${n} on your plan`} className="duo-data-s" style={{ flexShrink: 0, fontSize: 11, color: "var(--acc-ink)" }}>{n}</span>
@@ -2731,6 +2814,15 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
             )}
             {cols.map(({ stage, artists: stageArtists }, si) => {
               const lanes = layoutLanes(stageArtists);
+              // One shared set billed as separate acts (sameSet): its halves sit
+              // side by side as one joined block with a B2B mark on the seam.
+              // Each half still opens and saves its own act.
+              const joinOf = (a) => {
+                const set = [a, ...stageArtists.filter(b => sameSet(a, b))];
+                if (set.length < 2 || !set.every(x => lanes[x.id]?.lanes === set.length)) return null;
+                const l = lanes[a.id].lane;
+                return l === 0 ? "first" : l === set.length - 1 ? "last" : "mid";
+              };
               return (
                 <div key={stage.id} style={{
                   width: COL_W, flexShrink: 0,
@@ -2745,12 +2837,13 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
                     const top = minToTop(start);
                     const height = Math.max(24, minToTop(end) - top);
                     const lay = lanes[a.id] || { lane: 0, lanes: 1 };
-                    const laneGap = lay.lanes > 1 ? 1.5 : 0;
+                    const join = lay.lanes > 1 ? joinOf(a) : null;
+                    const laneGap = lay.lanes > 1 && !join ? 1.5 : 0;
                     const laneW = (COL_W - 4 - laneGap * (lay.lanes - 1)) / lay.lanes;
                     const laneLeft = 2 + lay.lane * (laneW + laneGap);
                     return (
+                      <React.Fragment key={a.id}>
                       <GridSetBlock
-                        key={a.id}
                         a={a} stage={stage} state={state} setState={setState}
                         top={top} height={height} left={laneLeft} width={laneW}
                         active={matchesActive(a)}
@@ -2762,7 +2855,17 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
                         showEndTime={showEndTime && lay.lanes === 1}
                         narrow={narrow || laneW < 72}
                         dueMins={due && due.id === a.id ? due.mins : null}
+                        over={nowMin != null && end <= nowMin}
+                        join={join}
                       />
+                      {join && join !== "first" && height >= 48 && (
+                        <span data-grid-b2b aria-hidden="true" className="duo-data-s" style={{
+                          position: "absolute", left: laneLeft, top: top + height - 15, transform: "translate(-50%, -50%)", zIndex: 5, pointerEvents: "none",
+                          padding: "2px 6px", borderRadius: 999, background: "var(--paper)", color: "var(--ink)", fontSize: 11, fontWeight: 700,
+                          boxShadow: `inset 0 0 0 1px ${stageLaneHue(stage.id)?.stroke || "var(--line-2)"}`,
+                        }}>B2B</span>
+                      )}
+                      </React.Fragment>
                     );
                   })}
                 </div>
