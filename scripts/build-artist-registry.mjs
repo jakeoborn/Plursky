@@ -82,7 +82,7 @@ export function parseBilling(printed, known = null) {
   }
   const x = name.match(/^(.*?)\s+[x×]\s+(.*)$/i);
   if (x) {
-    const a = keyOf(x[1]), b = keyOf(x[2]);
+    const a = keyOf(splitSetTag(x[1]).name), b = keyOf(splitSetTag(x[2]).name);
     if (known && known.has(a) && known.has(b)) return { act, setTag, kind: 'collab', performers: [{ key: act, role: 'collab', parents: [a, b], parentNames: [x[1].trim(), x[2].trim()] }], review: null };
     return { act, setTag, kind: 'performer', performers: [{ key: act, role: 'act' }], review: '"x" billing whose sides are not both known acts' };
   }
@@ -392,6 +392,7 @@ export function build(root = ROOT, overrides = null) {
       mainStage: r.stage == null || !stagesIx.mainByEdition.has(r.festivalId) ? null : stagesIx.mainByEdition.get(r.festivalId) === stagesIx.lineageOf(r.festivalBrand, r.stage),
       ...(p.review ? { review: p.review } : {}),
       ...(r.posterTier ? { posterTier: r.posterTier, posterSource: r.posterSource } : {}) });
+    const bare = splitSetTag(r.printed), untagged = bare.setTag ? bare.name : r.printed.replace(/\s*\([^()]*\)\s*$/, '');
     for (const perf of p.performers) {
       const rec = touch(perf.key, perf.role === 'project' || (!p.ruled && p.kind === 'project') ? 'project' : p.kind === 'collab' ? 'collab' : 'performer');
       for (const par of perf.parents || []) rec.parents.add(par);
@@ -401,9 +402,9 @@ export function build(root = ROOT, overrides = null) {
       // parent billed alone.
       (perf.parentNames || []).forEach((n, i) => { const pr = touch(perf.parents[i], 'performer'); if (!pr.printings.size) pr.printings.set(n, 0); });
       // A review row is keyed by its whole printing, so it is named by it too.
-      const shown = perf.name ? perf.name : p.review ? r.printed : p.performers.length > 1 ? null : r.printed.replace(/\s*\([^()]*\)\s*$/, '').replace(/^.*?\s+(?:presents?|pres\.?)\s*:?\s+/i, '');
+      const shown = perf.name ? perf.name : p.review ? r.printed : p.performers.length > 1 ? null : untagged.replace(/^.*?\s+(?:presents?|pres\.?)\s*:?\s+/i, '');
       // b2b members are named by their own segment of the printing.
-      const seg = shown ?? (r.printed.replace(/\s*\([^()]*\)\s*$/, '').split(/\s+b[23]b\s+/i).find(s => keyOf(s) === perf.key) || perf.key);
+      const seg = shown ?? (untagged.split(/\s+b[23]b\s+/i).find(s => keyOf(s) === perf.key) || perf.key);
       rec.printings.set(seg, (rec.printings.get(seg) || 0) + 1);
       rec.billings.push(r.id); if (r.date) rec.dates.push(r.date);
       // A label on a b2b row is one label for several acts, so only solo rows count.
