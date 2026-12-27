@@ -481,6 +481,16 @@
   .spot-name.long{font-size:28px;line-height:1.04}
   .spot-meta{font:500 13px/1.35 var(--f-ui);color:var(--media-ink-2)}
   /* Each credit link is a full 44px target, at any type size. */
+  /* "Climbing now" (artists.jsx): an earlier slot, then a later one. */
+  .climb-row{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:10px 0;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);text-align:left;font:inherit;cursor:pointer}
+  .climb-row:focus-visible,.climb-more:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:8px}
+  .climb-line{display:block;margin-top:2px;font:400 14px/1.35 var(--f-ui);color:var(--ink-2);overflow-wrap:anywhere}
+  .climb-line>b{font-weight:600}
+  .climb-line.later>b{color:var(--acc-ink)}
+  .climb-note{margin:2px 0 4px;font:400 14px/1.4 var(--f-ui);color:var(--ink-2)}
+  .climb-card{margin:0 0 12px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:var(--s2)}
+  .climb-card>.climb-note{margin:6px 0 0}
+  .climb-more{min-height:44px;padding:0;background:transparent;border:0;color:var(--acc-ink);font:600 15px/1.3 var(--f-ui);cursor:pointer}
   /* Lineup headliners billboard (lineup.jsx LineupHeadliners): the festival photo behind the day's biggest names. Text is in flow, so the card grows with large type; only .lh-media clips. */
   .lh-card{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:260px;box-sizing:border-box;padding:14px 16px 10px;border-radius:20px;background:#1C1B19;color:var(--media-ink);box-shadow:0 10px 30px -12px rgba(0,0,0,.45)}
   .lh-card.plain{min-height:0;background:radial-gradient(120% 90% at 85% 0%,color-mix(in srgb,var(--acc) 34%,transparent),transparent 62%),#1C1B19}
