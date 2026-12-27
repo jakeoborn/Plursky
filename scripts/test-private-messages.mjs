@@ -211,7 +211,7 @@ async function identity(src) {
   await ann.send(B, "signal is back"); await settle(); assert.equal(late.seen.live.at(-1)?.body, "signal is back", "a thread opened with no signal opens later");
 
   const tight = phone(src, srv, "p_t"); tight.disk.full = true; const s1 = tight.c._dmSecret(); assert.equal(tight.c._dmSecret(), s1, "one secret while storage is full");
-  await tight.c.sbDMReady(); assert.deepEqual([tight.ping(), vm.runInContext("_dmShown", tight.c)], [null, null], "not announced while a reload would lose it, nor by the next join"); assert.match(SRC, /pingCode, dm: _dmShown, ts/); const nOld = srv.old.length; await tight.send(B, "tight"); assert.equal(srv.old.length, nOld + 1);
+  await tight.c.sbDMReady(); assert.deepEqual([tight.ping(), vm.runInContext("_dmShown", tight.c)], [null, null], "not announced while a reload would lose it, nor by the next join"); assert.match(SRC, /color, dm: _dmShown, ts/); const nOld = srv.old.length; await tight.send(B, "tight"); assert.equal(srv.old.length, nOld + 1);
   tight.c._dmAdopt(acct); assert.equal(tight.c._dmSecret(), s1, "nor given up while the old one cannot be remembered");
   tight.disk.full = false; tight.c._dmSecret(); assert.equal(tight.store.get("plursky_dm_secret_v1"), s1, "stored once there is room"); await settle(); assert.equal(tight.ping().dm, idOf(s1), "and announced then"); tight.c._dmAdopt(acct); assert.equal(tight.c._dmSecret(), acct);
   vm.runInContext(fn(src, "function _mergeStored("), tight.c); const both = (keepOld) => JSON.parse(tight.c._mergeStored("plursky_dm_pins_v1", '{"p":{"id":"known"}}', '{"p":{"id":"met signed out"},"q":{"id":"new"}}', keepOld));

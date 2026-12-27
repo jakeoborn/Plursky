@@ -125,7 +125,7 @@ try {
       localStorage.setItem('plursky_display_name', '');   // quick-name ask already skipped: Me opens unobstructed
       // A real plan: John Summit live, Subtronics and Mathame clashing next, a b2b.
       localStorage.setItem(`${FID}_saved_v1`, JSON.stringify(['k15', 'k16', 'q17', 'bp8']));
-      localStorage.setItem('ping_code', 'ECHO'); localStorage.setItem('plursky_pid', 'appearance-test');   // per-install randoms, pinned
+      localStorage.setItem('plursky_pid', 'appearance-test');   // per-install randoms, pinned
       if (pick) localStorage.setItem('plursky.appearance', pick);
       for (const [k, v] of Object.entries(extra)) localStorage.setItem(k, v);
     }, { FID: fid, pick, extra });

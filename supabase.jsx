@@ -1231,7 +1231,7 @@ const _STORAGE_KEY_CLASSES = {
   ],
   secret: [
     "spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes",
-    "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1",
+    "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1",
   ],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   // Set tracking's evidence stores (GPS runs, taps, corrections, kept receipts, stage anchors
@@ -1689,7 +1689,7 @@ function AccountCard({ state, setState }) {
 // my stage to every Plursky user at the festival.
 
 // Crew identity hues, the one place a friend's colour comes from: their map
-// pin, chat avatar and (for you) the PING chip on Me. Six hues far apart on
+// pin, chat avatar and (for you) the colour dot on Me. Six hues far apart on
 // the wheel and bright on the dark canvas. The dark theme folded every accent
 // token into purple, so this stays a literal set, not tokens. No red: that
 // reads as the alert colour.
@@ -1745,7 +1745,7 @@ let _rallyCbs   = new Set();
 // self) on this project, while broadcast delivered reliably (5/5). So
 // crew location now rides the same broadcast mechanism the group-lineup
 // share already uses successfully. Public API is unchanged — callers
-// (map pins, FindByPingCode, etc.) still read _presSnap via sbGetPresSnap
+// (map pins, crew radar, etc.) still read _presSnap via sbGetPresSnap
 // / sbOnPresenceChange. Each member periodically re-broadcasts (fire-and-
 // forget has no history), late joiners send a "request" that prompts
 // everyone to re-announce, and stale entries (>90s) are pruned.
@@ -1771,7 +1771,7 @@ function _presNotify() {
 // (15-feature program #2): no lat/lng goes out, and none is kept from a
 // crewmate on an older version that still sends it.
 function _crewLocPayload(l) {
-  return { pid: l.pid, name: l.name, fid: l.fid || null, stageId: l.stageId || null, color: l.color, pingCode: l.pingCode, dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined, ts: l.ts || Date.now() };
+  return { pid: l.pid, name: l.name, fid: l.fid || null, stageId: l.stageId || null, color: l.color, dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined, ts: l.ts || Date.now() };
 }
 function _broadcastMyLoc() {
   if (!_presCh || !_myLoc || !_presenceGuard()) return;
@@ -1785,9 +1785,7 @@ function sbPresenceJoin({ name, stageId }) {
   const color = _presColor(_presMyId);
   if (_presCh) { _sb.removeChannel(_presCh); _presCh = null; }
 
-  let pingCode;
-  try { pingCode = localStorage.getItem("ping_code") || undefined; } catch {}
-  _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, pingCode, dm: _dmShown, ts: Date.now() };
+  _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, dm: _dmShown, ts: Date.now() };
   sbDMReady();
   _syncStageHeadcount();
   _armShareExpiry();
@@ -1972,17 +1970,6 @@ function sbOnRally(cb) { _rallyCbs.add(cb); return () => _rallyCbs.delete(cb); }
 // CrewCard / CrewChat that depend on this id never see null on a fresh tab.
 function sbGetMyPresId() { return _presMyId || _myPresId(); }
 function sbGetPresSnap()  { return { ..._presSnap }; }
-
-function sbFindByPingCode(code) {
-  const upper = (code || "").trim().toUpperCase();
-  if (!upper) return null;
-  for (const [id, entry] of Object.entries(_presSnap)) {
-    if ((entry.pingCode || "").toUpperCase() === upper) {
-      return { presId: id, name: entry.name, stageId: entry.stageId, color: entry.color, ts: entry.ts };
-    }
-  }
-  return null;
-}
 
 // ── Local name: what Plursky calls you, signed in or not ─────
 // One answer for every door: crew presence, the picks a crew sees, crew
@@ -2304,7 +2291,11 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
   const entry = { ch: null, members, myState: { pid, name, artistIds }, hb: null };
   const ch = _sb.channel(`group-${code}`);
   entry.ch = ch;
+  // Nothing is sent once this crew is left. supabase-js posts a broadcast over
+  // plain HTTP when its channel is closed, so a timer that outlived LEAVE kept
+  // telling the crew this person's name and picks.
   const sendState = () => {
+    if (_groupChannels.get(code) !== entry) return;
     try { ch.send({ type: "broadcast", event: "lineup", payload: entry.myState }); } catch {}
   };
   ch.on("broadcast", { event: "lineup" }, ({ payload }) => {
@@ -2324,8 +2315,10 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
       sendState();
       setTimeout(sendState, 1500);
     }
+  }).on("broadcast", { event: "left" }, ({ payload }) => {
+    if (payload?.pid && members.delete(payload.pid)) onChange?.(new Map(members));
   }).subscribe(status => {
-    if (status !== "SUBSCRIBED") return;
+    if (status !== "SUBSCRIBED" || _groupChannels.get(code) !== entry) return;
     // Initial broadcast salvo: send immediately, then again at 800ms and 2.5s.
     // Handles the case where we're the LATE joiner — the host's echo is in
     // flight and might arrive before our subscribe is fully wired, but ours
@@ -2339,6 +2332,7 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
     // and any member who drops + rejoins quickly gets picked up by everyone
     // else. 25s is shorter than Supabase's default WS ping (30s) so we
     // refresh strictly inside the connection's keep-alive window.
+    if (entry.hb) clearInterval(entry.hb);   // a dropped line subscribes again
     entry.hb = setInterval(sendState, 25000);
   });
   _groupChannels.set(code, entry);
@@ -2348,8 +2342,46 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
 function sbGroupLeave(code) {
   const entry = _groupChannels.get(code);
   if (!entry) return;
-  try { _sb.removeChannel(entry.ch); } catch {}
+  if (entry.hb) clearInterval(entry.hb);
   _groupChannels.delete(code);
+  try { entry.ch.send({ type: "broadcast", event: "left", payload: { pid: entry.myState.pid } }); } catch {}
+  try { _sb.removeChannel(entry.ch); } catch {}
+}
+
+// The crew this phone is in, from Join until Leave: across tabs, reloads and
+// the app being closed. The crew card used to own it, so opening the Lineup
+// left the crew without a word.
+const _CREW_JOINED_KEY = "plursky_crew_joined_v1";
+const _crewSubs = new Set();
+let _crewMembers = new Map();
+function sbCrewJoined() { try { return (_sb && localStorage.getItem(_CREW_JOINED_KEY)) || null; } catch { return null; } }
+function sbCrewMembers() { return _crewMembers; }
+function sbOnCrewChange(cb) { _crewSubs.add(cb); return () => { _crewSubs.delete(cb); }; }
+function _setCrewMembers(m) { _crewMembers = m; for (const cb of _crewSubs) { try { cb(m); } catch {} } }
+function sbCrewJoin(code, me) {
+  const was = sbCrewJoined();
+  if (was && was !== code) sbGroupLeave(was);
+  try { localStorage.setItem(_CREW_JOINED_KEY, code); } catch {}
+  _setCrewMembers(new Map());
+  sbGroupJoin(code, me, _setCrewMembers);
+}
+function sbCrewLeave() {
+  const code = sbCrewJoined();
+  try { localStorage.removeItem(_CREW_JOINED_KEY); } catch {}
+  if (code) sbGroupLeave(code);
+  _setCrewMembers(new Map());
+}
+// Mounted once, by App: picks the crew up again after a reload and sends the
+// crew each change to what is saved, whichever tab is open.
+function useCrewMembership(saved) {
+  const picks = savedInLineup(saved), key = picks.join(",");
+  React.useEffect(() => {
+    const code = sbCrewJoined();
+    if (!code) return;
+    const me = { pid: sbGetMyPresId(), name: plurskyLocalName() || "Me", artistIds: picks };
+    if (_groupChannels.has(code)) sbGroupUpdate(code, me);
+    else sbGroupJoin(code, me, _setCrewMembers);
+  }, [key]);
 }
 
 function sbGroupUpdate(code, payload) {
@@ -2361,16 +2393,20 @@ function sbGroupUpdate(code, payload) {
   try { entry.ch.send({ type: "broadcast", event: "lineup", payload }); } catch {}
 }
 
-function sbGetCrewCount(artistId) {
-  const myPid = sbGetMyPresId();
-  for (const [, entry] of _groupChannels) {
-    let n = 0;
-    for (const [pid, m] of entry.members) {
-      if (pid !== myPid && (m.artistIds || []).includes(artistId)) n++;
-    }
-    return n;
-  }
-  return 0;
+// The crew as it stands, for a screen that shows it.
+function useCrewMembers() {
+  const [members, setMembers] = React.useState(sbCrewMembers);
+  React.useEffect(() => { setMembers(sbCrewMembers()); return sbOnCrewChange(setMembers); }, []);
+  return members;
+}
+// "Ana saved this", "Ana and Max saved this", "Ana, Max and 2 more saved this":
+// who in the crew holds this set, or "" for nobody.
+function crewSavedLine(members, artistId) {
+  const mine = sbGetMyPresId(), who = [];
+  for (const [pid, m] of members || []) if (pid !== mine && Array.isArray(m.artistIds) && m.artistIds.includes(artistId)) who.push(String(m.name || "Friend").trim().slice(0, 20) || "Friend");
+  if (!who.length) return "";
+  const names = who.length > 2 ? `${who[0]}, ${who[1]} and ${who.length - 2} more` : who.join(" and ");
+  return `${names} saved this`;
 }
 
 // ── Crew chat (v98) ──────────────────────────────────────────────
@@ -3945,22 +3981,28 @@ function CrewChat({ code, myPid, myName }) {
   );
 }
 
+// The map's "Invite friends to your crew": opens Me on this card.
+let _crewCardAsked = false;
+function openCrewCard(setState) {
+  _crewCardAsked = true;
+  setState(s => ({ ...s, tab: "me", artist: null }));
+}
+
 function CrewCard({ state }) {
   const configured = !!(SUPABASE_URL && SUPABASE_ANON);
   const [code,      setCode]      = React.useState(() => sbGetOrCreateGroupCode());
-  const [joined,    setJoined]    = React.useState(false);
-  const [members,   setMembers]   = React.useState(new Map());
+  const [joined,    setJoined]    = React.useState(() => !!sbCrewJoined());
+  const members = useCrewMembers();
   const [codeInput, setCodeInput] = React.useState("");
   const [joining,   setJoining]   = React.useState(false);
   const [copied,    setCopied]    = React.useState(false);
   // Collapsed by default until the user opts in — Crew Mode is one of three
   // social sections on the Me tab and most users don't use it. Auto-expand
   // when joined so members stay visible without an extra tap.
-  const [expanded, setExpanded] = React.useState(false);
+  const [expanded, setExpanded] = React.useState(() => !!sbCrewJoined() || _crewCardAsked);
   const [expandedPid, setExpandedPid] = React.useState(null); // crew member whose lineup is open
   const [totemUrl, setTotemUrl] = React.useState(null);
   const totemInputRef = React.useRef(null);
-  const leaveRef = React.useRef(null);
 
   const myPid  = sbGetMyPresId();
   const myName = plurskyLocalName() || "Me";
@@ -3974,8 +4016,7 @@ function CrewCard({ state }) {
     const joinName = plurskyLocalName() || "Me";
     setCode(newCode);
     try { localStorage.setItem("plursky_group_code", newCode); } catch {}
-    if (leaveRef.current) leaveRef.current();
-    leaveRef.current = sbGroupJoin(newCode, { pid: myPid, name: joinName, artistIds: savedInLineup(state.saved) }, setMembers);
+    sbCrewJoin(newCode, { pid: myPid, name: joinName, artistIds: savedInLineup(state.saved) });
     setJoined(true);
     setJoining(false);
     setCodeInput("");
@@ -3985,9 +4026,12 @@ function CrewCard({ state }) {
     sbPresenceRefresh();
   };
 
+  const cardRef = React.useRef(null);
   React.useEffect(() => {
-    if (joined) sbGroupUpdate(code, { pid: myPid, name: myName, artistIds: savedInLineup(state.saved) });
-  }, [state.saved.join(","), joined]);
+    if (!_crewCardAsked) return;
+    _crewCardAsked = false;
+    cardRef.current?.scrollIntoView?.({ block: "center" });
+  }, []);
 
   // A `?crew=CODE` link leaves its code here (app.jsx). Joining shows this
   // person's name and picks to that crew, so the link asks and they decide.
@@ -4001,8 +4045,6 @@ function CrewCard({ state }) {
     setInvite(null);
     if (yes) joinCrew(invite);
   };
-
-  React.useEffect(() => () => { if (leaveRef.current) leaveRef.current(); }, []);
 
   React.useEffect(() => {
     (async () => {
@@ -4036,7 +4078,7 @@ function CrewCard({ state }) {
   if (!configured) return null;
 
   return (
-    <div style={{ marginTop: 28 }}>
+    <div ref={cardRef} style={{ marginTop: 28 }}>
       <button onClick={() => setExpanded(e => !e)} style={{
         display: "flex", alignItems: "baseline", justifyContent: "space-between",
         width: "100%", marginBottom: expanded ? 10 : 0,
@@ -4077,7 +4119,7 @@ function CrewCard({ state }) {
       {!expanded ? null : !joined ? (
         <div style={{ padding: "15px 14px", borderRadius: "var(--rad-md)", background: "var(--paper)", border: "1px solid var(--line)" }}>
           <div style={{ fontSize: 14, color: "var(--ink-2)", lineHeight: 1.43, marginBottom: 14 }}>
-            Share a crew code with friends. When they join, you'll see which sets overlap — and the lineup shows crew badges.
+            Share a crew code with friends. When they join, you'll see which sets overlap, and the lineup shows who saved each one.
           </div>
           <button onClick={() => joinCrew(code)} style={{
             width: "100%", padding: "11px", background: "var(--ink)", color: "var(--paper)",
@@ -4155,7 +4197,7 @@ function CrewCard({ state }) {
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
               transition: "all .15s",
             }}>{copied ? "✓" : "↗ SHARE"}</button>
-            <button onClick={() => { if (leaveRef.current) leaveRef.current(); setJoined(false); setMembers(new Map()); }} style={{
+            <button onClick={() => { sbCrewLeave(); setJoined(false); }} style={{
               background: "rgba(var(--ink-rgb),0.08)", border: "none", borderRadius: 8,
               padding: "7px 11px", cursor: "pointer", color: "var(--text-3)",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
@@ -4421,10 +4463,10 @@ Object.assign(window, {
   sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs, sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,
-  sbGetMyPresId, sbGetPresSnap, sbFindByPingCode,
+  sbGetMyPresId, sbGetPresSnap,
   sbBroadcastRally, sbClearRally, sbOnRally,
   FriendsCard, CrewCard,
-  sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, sbGetCrewCount,
+  sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, crewSavedLine, useCrewMembers, sbCrewJoined, sbCrewJoin, sbCrewLeave, useCrewMembership,
   sbCrewFetchMessages, sbCrewSendMessage, sbCrewSubscribeMessages,
   sbCrewReportMessage, sbGetBlockedPids, sbIsBlocked, sbBlockPid, sbUnblockPid,
   sbDMRoomCode, sbDMThread, sbDMSend, sbDMId, sbDMReady,

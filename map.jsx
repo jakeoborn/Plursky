@@ -1000,188 +1000,6 @@ function findNextSavedSet(savedIds) {
   };
 }
 
-// ── Friend ping codes ─────────────────────────────────────────
-// Each user gets a friendly 4-letter code (LIME, FROG, etc.) generated
-// once + persisted. Share your code with a friend; they enter it in
-// their app to drop a "find me" pin on your live position. Without a
-// backend, lookup is demo-only: codes that match one of the seeded
-// friends drop the pin on that friend; unknown codes drop near the
-// avatar with a "code not found, demo pin" notice.
-const PING_WORDS = [
-  "LIME","KIWI","PLUM","SAGE","ROSE","DUSK","DAWN","NEON",
-  "LOFT","FROG","STAR","MOTH","MINT","JADE","RUBY","PINE",
-  "FERN","SOLO","HOWL","WAVE","MOON","ECHO","HAZE","SAGA",
-];
-function getMyPingCode() {
-  try {
-    let c = localStorage.getItem("ping_code");
-    if (c && /^[A-Z]{4}$/.test(c)) return c;
-    c = PING_WORDS[Math.floor(Math.random() * PING_WORDS.length)];
-    localStorage.setItem("ping_code", c);
-    return c;
-  } catch {
-    return "PLUR";
-  }
-}
-// Demo-only: 4-letter "address book" mapping codes to seeded friends.
-// In production this would be a server lookup against the user's actual
-// friend list / contacts.
-const DEMO_FRIEND_CODES = { LIME: "f1", FROG: "f2", NEON: "f3", PLUM: "f4" };
-
-function PingSheet({ onClose, onDropPin, friends }) {
-  const myCode = getMyPingCode();
-  const [input, setInput] = React.useState("");
-  const [feedback, setFeedback] = React.useState(null);
-  const [copied, setCopied] = React.useState(false);
-
-  const submit = () => {
-    const c = input.trim().toUpperCase();
-    if (!/^[A-Z]{4}$/.test(c)) {
-      setFeedback({ kind: "err", text: "Enter a 4-letter code." });
-      return;
-    }
-    // Check live CREW presence first — real lookup, no server needed
-    if (typeof sbFindByPingCode === "function") {
-      const live = sbFindByPingCode(c);
-      if (live) {
-        const st = STAGES.find(s => s.id === live.stageId);
-        if (st) {
-          onDropPin({ x: st.x, y: st.y, label: `${live.name} (${c})` });
-          setFeedback({ kind: "ok", text: `Live pin dropped on ${live.name} at ${st.name}.` });
-          setTimeout(onClose, 900);
-          return;
-        }
-      }
-    }
-    // Fall back to demo address book
-    const friendId = DEMO_FRIEND_CODES[c];
-    if (friendId) {
-      const f = friends.find(fr => fr.id === friendId);
-      if (f) {
-        onDropPin({ x: f.x, y: f.y, label: `${f.name} (${c})` });
-        setFeedback({ kind: "ok", text: `Pin dropped on ${f.name}.` });
-        setTimeout(onClose, 700);
-        return;
-      }
-    }
-    setFeedback({ kind: "warn", text: `"${c}" isn't in CREW right now. Ask them to join CREW so their code goes live.` });
-  };
-
-  const copyCode = async () => {
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(`Find me on Plursky — code ${myCode}`);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1500);
-      }
-    } catch {}
-  };
-  const shareCode = async () => {
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: "Plursky",
-          text: `Find me on Plursky — code ${myCode}`,
-        });
-      } else {
-        copyCode();
-      }
-    } catch {}
-  };
-
-  return (
-    <div onClick={onClose} style={{
-      position: "fixed", inset: 0, background: "rgba(var(--shade-rgb),0.55)",
-      zIndex: 60, display: "flex", alignItems: "flex-end", justifyContent: "center",
-    }}>
-      <div onClick={e => e.stopPropagation()} style={{
-        width: "100%", maxWidth: 460,
-        background: "var(--paper)", color: "var(--ink)",
-        borderRadius: "16px 16px 0 0",
-        padding: "16px 18px 22px",
-        boxShadow: "0 -8px 32px rgba(var(--shade-rgb),0.35)",
-      }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
-          <span className="mono" style={{ fontSize: 10, letterSpacing: 1.5, fontWeight: 800 }}>PING CODES</span>
-          <button onClick={onClose} aria-label="Close" style={{
-            background: "transparent", border: "none", color: "var(--muted)",
-            fontSize: 18, cursor: "pointer", lineHeight: 1,
-          }}>×</button>
-        </div>
-
-        <div className="serif" style={{ fontSize: 14, color: "var(--muted)", marginBottom: 10 }}>
-          Share your code so a friend can drop a pin on you.
-        </div>
-
-        <div style={{
-          background: "var(--ink)", color: "var(--paper)",
-          borderRadius: 14, padding: "16px 18px", marginBottom: 14,
-          display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12,
-        }}>
-          <div>
-            <div className="mono" style={{ fontSize: 9, letterSpacing: 1.5, opacity: 0.6, marginBottom: 2 }}>YOUR CODE</div>
-            <div className="serif" style={{ fontSize: 34, letterSpacing: 4, fontWeight: 400 }}>{myCode}</div>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-            <button onClick={shareCode} style={{
-              background: "var(--ember)", color: "var(--on-ember)", border: "none",
-              borderRadius: 8, padding: "7px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-              cursor: "pointer",
-            }}>SHARE</button>
-            <button onClick={copyCode} style={{
-              background: "transparent", color: "var(--ink)",
-              border: "1px solid rgba(var(--ink-rgb),0.35)",
-              borderRadius: 8, padding: "7px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-              cursor: "pointer",
-            }}>{copied ? "COPIED" : "COPY"}</button>
-          </div>
-        </div>
-
-        <div className="mono" style={{ fontSize: 10, letterSpacing: 1.4, fontWeight: 700, color: "var(--muted)", marginBottom: 6 }}>
-          DROP A PIN FROM A FRIEND'S CODE
-        </div>
-        <div style={{ display: "flex", gap: 8 }}>
-          <input
-            type="text"
-            placeholder="LIME"
-            maxLength={4}
-            value={input}
-            onChange={e => setInput(e.target.value.toUpperCase())}
-            onKeyDown={e => e.key === "Enter" && submit()}
-            style={{
-              flex: 1, background: "var(--paper-2)", color: "var(--ink)",
-              border: "1px solid var(--line-2)",
-              borderRadius: 10, padding: "10px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 18,
-              letterSpacing: 4, fontWeight: 700, textTransform: "uppercase",
-              outline: "none",
-            }}
-          />
-          <button onClick={submit} style={{
-            background: "var(--ink)", color: "var(--paper)", border: "none",
-            borderRadius: 10, padding: "10px 18px",
-            fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-            cursor: "pointer",
-          }}>DROP PIN</button>
-        </div>
-        {feedback && (
-          <div className="mono" style={{
-            marginTop: 10, fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
-            color: feedback.kind === "ok" ? "var(--success)"
-                 : feedback.kind === "err" ? "var(--ember)"
-                 : "var(--horizon)",
-          }}>{feedback.text}</div>
-        )}
-        <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 14, lineHeight: 1.5 }}>
-          TIP: use the <span style={{ color: "var(--success)", fontWeight: 700 }}>CREW</span> button above for live real-time tracking with friends.
-        </div>
-      </div>
-    </div>
-  );
-}
-
 function IAmAtSheet({ onClose, initialStage, onStatusSet }) {
   const [selected, setSelected] = React.useState(initialStage || null);
   // "sending" | "sent" | "queued" | "failed" for the find-me beacon.
@@ -2252,7 +2070,6 @@ function MapScreen({ state, setState }) {
   const zoomInOff  = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   const zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   const zoomMoved  = useRealMap ? !realView.atHome : (mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0);
-  const [pingOpen, setPingOpen] = React.useState(false);
   const [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   const [shareOpen, setShareOpen] = React.useState(false);
   const [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -3482,7 +3299,7 @@ function MapScreen({ state, setState }) {
           </div>
         )}
 
-        {/* More-actions popover (PING / CREW / I'M AT) */}
+        {/* More-actions popover (INVITE / CREW / I'M AT) */}
         {moreOpen && (
           <>
             <div onClick={() => setMoreOpen(false)} style={{
@@ -3495,14 +3312,13 @@ function MapScreen({ state, setState }) {
               borderRadius: 14, padding: 5,
               boxShadow: "0 10px 28px rgba(var(--shade-rgb),0.20)",
             }}>
-              <button onClick={() => { setPingOpen(true); setMoreOpen(false); }} style={{
+              <button data-map-invite onClick={() => { setMoreOpen(false); openCrewCard(setState); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
                 padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
-                <span style={{ fontSize: 14, width: 18 }}>◉</span>
-                <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Ping code</span>
-                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>SHARE / DROP</span>
+                <span aria-hidden="true" style={{ fontSize: 14, width: 18 }}>◉</span>
+                <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Invite friends to your crew</span>
               </button>
               <button onClick={() => { setShareOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
@@ -3602,17 +3418,6 @@ function MapScreen({ state, setState }) {
           stage off a position we just declared unregistered would be the
           same circularity this whole change exists to stop. */}
       {surveyOpen && <SurveyPanel onClose={() => setSurveyOpen(false)} nearestStageId={selectedStage} />}
-
-      {pingOpen && (
-        <PingSheet
-          friends={friends}
-          onClose={() => setPingOpen(false)}
-          onDropPin={(target) => {
-            setMeetMode(true);
-            setMeet(target);
-          }}
-        />
-      )}
 
       {iAmAtOpen && (
         <IAmAtSheet
@@ -8157,7 +7962,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
 // exported because the verify control flips one entry to prove minutes return
 // when geometry clears; nothing in the app may write to it.
 Object.assign(window, {
-  MapScreen, getMyPingCode, WALK_PAIRS, _pairKey,
+  MapScreen, WALK_PAIRS, _pairKey,
   geometryVerifiedFor, _geomVerifiedMemo, MAP_REGISTRATION_SOURCED, readoutHonest,
   posterTierFor, POSTER_TIER, POSTER_OPACITY_UNCHECKED, POSTER_OPACITY_FITTED, artGeorefFor, ART_GEOREF, OFFICIAL_MAP_SRC, _geoPlateCorners, REAL_MAP_PLACES_CHECKED, REAL_MAP_AMENITIES, _realMapTarget, _meetTargetFor, _groundsLngLats,
 });

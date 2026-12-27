@@ -214,6 +214,11 @@ const CASES = {
     await page.getByPlaceholder("Search artists, stages, genres…").fill("tiesto");
     await page.waitForTimeout(400);
     check(/Tiësto|other day/i.test(await text(page)), "spelling: the Lineup tab does not find Tiësto for \"tiesto\"");
+    // A live, clashing, top billed row has three words before its stage: it wraps, the stage is never cut off.
+    await page.getByPlaceholder("Search artists, stages, genres…").fill("");
+    await page.waitForTimeout(400);
+    const cut = await page.evaluate(() => { const m = document.querySelector("[data-set-meta]"); if (!m) return "no row"; m.style.width = "90px"; m.append(" Live · Clash · Top billed · A long stage name"); return m.scrollWidth > m.clientWidth ? "cut off" : ""; });
+    check(!cut, `spelling: a lineup row's stage name is ${cut}`);
     await page.context().close();
   },
 

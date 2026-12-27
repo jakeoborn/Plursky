@@ -5082,6 +5082,20 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// A crew lasts from Join until Leave, across tabs and reloads, and Leave stops
+// this phone sending its name and picks.
+{
+  console.log("▸ Crew membership gate — Join to Leave, across tabs and reloads; nothing sent after Leave");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-crew-membership.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`crew membership failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── What other people can send ───────────────────────────────────────────
 {
   console.log("▸ Crew chat gate — a room loads by its code and hears only its own channel");
