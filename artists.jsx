@@ -468,7 +468,7 @@ function _CareerNode({ x, fests }) {
 // a longer one gives the track the full width and the name sits above it, so
 // a long career never squeezes its dots into each other. Axis labels: past 6
 // columns '10 '11, past 10 every other year plus the last.
-const _crAxisLabel = (y, i, n) => (n > 10 && i % 2 === 1 && i !== n - 1) ? "" : (n > 6 ? `’${y.slice(2)}` : y);
+const _crAxisLabel = (y, i, n) => (n > 10 && i % 2 === 1 && i !== n - 1) ? "" : (n > 4 ? `’${y.slice(2)}` : y);
 function _crSpan(years) {
   const a = +years[0], z = +years[years.length - 1];
   if (!(a > 0) || !(z >= a) || z - a > 40) return years.slice();
@@ -649,18 +649,38 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
         </button>
       : <div key={i} data-career-billing={x[0]} style={st}>{body}</div>;
   };
+  // What's next, as the festival's own picture: a row to swipe, so ten
+  // bookings take one card's height. Same words as a row in the years below.
+  const card = (x, i) => {
+    const f = fests[x[1]], live = x[13];
+    const can = (live && f.id === festivalId && live !== artistId) || !live;
+    const line = [_artWhen(f.id, x[2], x[14]), x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
+    const with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
+    const body = <>
+      <_HistPhoto series={f.id.replace(/-\d{4}$/, "")} year={f.year} />
+      <span className="vx-text">
+        <b>{f.name}</b>
+        <span data-claim="billing" data-billings={x[0]}>{line}</span>
+        {with_ && <span data-claim="partners" data-billings={x[0]}>{with_}</span>}
+      </span>
+    </>;
+    return can
+      ? <button type="button" key={i} className="vx-tile" data-career-billing={x[0]} onClick={() => _artOpenBilling(f, live, setState)}>{body}</button>
+      : <div key={i} className="vx-tile" data-career-billing={x[0]}>{body}</div>;
+  };
+  const upcoming = m && c.b.length > 1 ? m.upcoming : [];
   const yearsDesc = [...new Set(c.b.map(x => _crYear(x, fests)))].sort().reverse();
   return (
     <div data-artist-career-detail>
-      {m && m.upcoming.length > 0 && c.b.length > 1 && (
+      {upcoming.length > 0 && (
         <section data-career-upcoming style={{ marginBottom: 18 }}>
           <h2 className="duo-sect" style={{ padding: "4px 0 2px" }}>Coming up</h2>
-          {m.upcoming.map(row)}
+          <div className="vx-next" role="group" aria-label="Coming up" tabIndex={0}>{upcoming.map(card)}</div>
         </section>
       )}
       <section data-career-years style={{ marginBottom: 18 }}>
         <h2 className="duo-sect" style={{ padding: "4px 0 2px" }}>{c.pending ? "Billings under this name" : "Year by year"}</h2>
-        {yearsDesc.map((y, i) => <_CareerYear key={y} y={y} rows={c.b.filter(x => _crYear(x, fests) === y)} row={row} startOpen={i === 0} />)}
+        {yearsDesc.map((y, i) => <_CareerYear key={y} y={y} rows={c.b.filter(x => _crYear(x, fests) === y)} row={row} startOpen={i === 0 && !upcoming.length} />)}
       </section>
       {m && m.partners.length > 0 && (
         <section data-career-partners style={{ marginBottom: 18 }}>

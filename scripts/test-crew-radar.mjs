@@ -817,9 +817,9 @@ try {
     tCheck(/STAGE/.test(P.text || ""), `${w}px: the pill says it shares the stage (got "${P.text}")`);
   }
   tabMutTotal++;
-  const MAPJS = readFileSync(join(ROOT, "build", "map.js"), "utf8"), pt = 'top: 108,\n      left: 10,\n      whiteSpace: "nowrap",';
+  const MAPJS = readFileSync(join(ROOT, "build", "map.js"), "utf8"), pt = 'top: 66,\n      left: 10,\n      whiteSpace: "nowrap",';
   if (MAPJS.split(pt).length === 2) {
-    const M = await pillRun(320, MAPJS.replace(pt, 'top: 46,\n      left: "50%",\n      transform: "translateX(-50%)",'));
+    const M = await pillRun(320, MAPJS.replace(pt, 'top: 20,\n      left: "50%",\n      transform: "translateX(-50%)",'));
     if (M.overlapSwitch || M.overlapRight || !M.oneLine) tabMutCaught++;
     else console.log(`  ✗  rendered mutation survived: centred pill (${JSON.stringify(M)})`);
   } else console.log("  ✗  rendered mutation target not found (pill)");

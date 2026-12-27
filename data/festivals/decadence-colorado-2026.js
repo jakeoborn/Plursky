@@ -90,6 +90,15 @@
 //      every act is stage: null. Do NOT borrow names from a previous
 //      Decadence; this is the same trap Nocturnal carries.
 //
+// ── RE-READ 2026-12-27 ──
+// The 2026 map is out at /location/map/. It names the Mainframe Stage, the
+// Motherboard Stage and the Hyperdrive Silent Disco. It is a tilted drawing of
+// the halls with no scale, so nothing on it gets a position. No page says who
+// plays which stage, so STAGES stays empty until the set times do: a stage
+// with no acts is an empty filter. The page is linked as mapSource. The FAQ
+// still says set times "will come closer to event". Lineup: same 30 acts and
+// night split.
+//
 // ── WHAT IS NOT PUBLISHED (verified 2026-09-10, do not fabricate) ──
 //
 // STAGE NAMES + COUNT-BEYOND-TWO. Only "two massive arenas".
@@ -208,9 +217,14 @@
   const CONFIG = {
     id:        "decadence-colorado-2026",
     officialEvent: { website: "https://decadencenye.com/", tickets: "https://decadencenye.com/tickets/ga-tickets/", observedAt: "2026-11-22" },
+    // /about/, read 2026-12-27: this edition's date over "Hours: Event Runs
+    // 6:00pm-2:00am Daily"; building doors 5 PM, event doors 6 PM.
+    hours: { label: "Event", open: "18:00", close: "02:00", daily: true, url: "https://decadencenye.com/about/", dated: "Wednesday, December 30th & Thursday, December 31st 2026", observedAt: "2026-12-27" },
+    // The 2026 map, a drawing with no scale (file DecadenceCO_2026_Map).
+    mapSource: { url: "https://decadencenye.com/location/map/", observedAt: "2026-12-27", mapYear: 2026 },
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
-    lineupSource: { url: "https://decadencenye.com/lineup/", observedAt: "2026-12-24", official: true },
+    lineupSource: { url: "https://decadencenye.com/lineup/", observedAt: "2026-12-27", official: true },
     // Where the venue was read. The home and ticket pages say only "Denver,
     // CO"; /venue-info/ names the building and address (re-read 2026-11-17,
     // SPEC-212 W2, matching `venue` below). The truth audit reads this page
@@ -227,8 +241,8 @@
     // Night Print accent: the festival's own first-party colour (ledger: scripts/test-night-print.mjs)
     print: { accent: "#F99D5E", accent2: "#F4675E", source: { url: "https://decadencenye.com/wp-content/themes/decadence-nye-2026/css/main.min.css?v=1.21", observedAt: "2026-10-09", seenAs: ".announcement-text a{color}, .nav-item span{color}, .nav-item:hover{background-color}, .ticket-tier-title{background-color}, hamburger (12 uses)", confidence: "medium" }, note: "The 2026 theme's own stylesheet uses this orange for links, nav text and ticket-tier headers; the sibling coral #f4675e is the fixed nav bar fill and the theme-color meta is plain #ffffff, so this is the chromatic accent rather than a declared brand token. Official site taken from the data file's lineupSource domain." },
     // Denver is MST (UTC-7) on these dates. Hours ARE published, so these
-    // are the real ones: doors 5 PM Dec 30, last night ends 2 AM Jan 1.
-    startMs: Date.UTC(2026, 11, 31, 0, 0, 0),   // Dec 30 17:00 MST, doors
+    // are the real ones: event doors 6 PM Dec 30 (the building opens at 5), last night ends 2 AM Jan 1.
+    startMs: Date.UTC(2026, 11, 31, 1, 0, 0),   // Dec 30 18:00 MST, event doors
     endMs:   Date.UTC(2027,  0,  1, 9, 0, 0),   // Jan 1 02:00 MST, close
     tz:      "America/Denver",
     tzAbbr:  "MST",

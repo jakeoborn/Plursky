@@ -48,7 +48,7 @@ const LINKED = { artist: '<PhotoCreditLink artist={activeName} />', home: '<Phot
 for (const [n, link] of Object.entries(LINKED)) if (!read(`${n}.jsx`).includes(link)) bad.push(`${n}.jsx shows ledger photos without the Photo credits link`);
 // And so does every part of the app that draws a face: in itself, or in the
 // screen it sits in.
-const INSIDE = { F1TonightHero: 'HomeScreen', FriendLineupBanner: 'HomeScreen', PostFestivalRecap: 'HomeScreen', DuoPlanCard: 'HomeScreen', DuoStageBoard: 'HomeScreen', NpSaved: 'HomeScreen', FollowedNudge: 'SpotifyScreen', GridSetBlock: 'TimelineGrid', PlanRow: 'TonightsPlan' };
+const INSIDE = { LibraryGroupCard: 'MemoriesScreen', F1TonightHero: 'HomeScreen', FriendLineupBanner: 'HomeScreen', PostFestivalRecap: 'HomeScreen', DuoPlanCard: 'HomeScreen', DuoStageBoard: 'HomeScreen', NpSaved: 'HomeScreen', FollowedNudge: 'SpotifyScreen', GridSetBlock: 'TimelineGrid', PlanRow: 'TonightsPlan' };
 const LINK = /<PhotoCreditLink\b|data-photo-credits-link/, FACE = /<(?:DuoAvatar|DuoFace|ArtistSwatch)\b|\buseArtistPhoto\(/;
 function faceless(files) {
   const parts = new Map(), out = []; let faces = 0;

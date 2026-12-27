@@ -3308,6 +3308,7 @@ function festivalPhotoFor(series, year) {
     const y = m ? +m[1] : 0;
     return y >= 1990 && y <= new Date().getFullYear() ? y : null;
   };
+  if (series === "edc-las-vegas") series = "edc-lv";   // the archive's name for it
   const pics = festivalGalleryFor(series);
   const pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
   if (pick) return { src: festivalGallerySrc(pick.file), year: yearOf(pick) };

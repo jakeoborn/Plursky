@@ -886,7 +886,7 @@ function _CareerNode({
     strokeWidth: "2"
   }));
 }
-var _crAxisLabel = (y, i, n) => n > 10 && i % 2 === 1 && i !== n - 1 ? "" : n > 6 ? `’${y.slice(2)}` : y;
+var _crAxisLabel = (y, i, n) => n > 10 && i % 2 === 1 && i !== n - 1 ? "" : n > 4 ? `’${y.slice(2)}` : y;
 function _crSpan(years) {
   var a = +years[0],
     z = +years[years.length - 1];
@@ -1281,10 +1281,41 @@ function ArtistCareer({
       style: st
     }, body);
   };
+  var card = (x, i) => {
+    var f = fests[x[1]],
+      live = x[13];
+    var can = live && f.id === festivalId && live !== artistId || !live;
+    var line = [_artWhen(f.id, x[2], x[14]), x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
+    var with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
+    var body = React.createElement(React.Fragment, null, React.createElement(_HistPhoto, {
+      series: f.id.replace(/-\d{4}$/, ""),
+      year: f.year
+    }), React.createElement("span", {
+      className: "vx-text"
+    }, React.createElement("b", null, f.name), React.createElement("span", {
+      "data-claim": "billing",
+      "data-billings": x[0]
+    }, line), with_ && React.createElement("span", {
+      "data-claim": "partners",
+      "data-billings": x[0]
+    }, with_)));
+    return can ? React.createElement("button", {
+      type: "button",
+      key: i,
+      className: "vx-tile",
+      "data-career-billing": x[0],
+      onClick: () => _artOpenBilling(f, live, setState)
+    }, body) : React.createElement("div", {
+      key: i,
+      className: "vx-tile",
+      "data-career-billing": x[0]
+    }, body);
+  };
+  var upcoming = m && c.b.length > 1 ? m.upcoming : [];
   var yearsDesc = [...new Set(c.b.map(x => _crYear(x, fests)))].sort().reverse();
   return React.createElement("div", {
     "data-artist-career-detail": true
-  }, m && m.upcoming.length > 0 && c.b.length > 1 && React.createElement("section", {
+  }, upcoming.length > 0 && React.createElement("section", {
     "data-career-upcoming": true,
     style: {
       marginBottom: 18
@@ -1294,7 +1325,12 @@ function ArtistCareer({
     style: {
       padding: "4px 0 2px"
     }
-  }, "Coming up"), m.upcoming.map(row)), React.createElement("section", {
+  }, "Coming up"), React.createElement("div", {
+    className: "vx-next",
+    role: "group",
+    "aria-label": "Coming up",
+    tabIndex: 0
+  }, upcoming.map(card))), React.createElement("section", {
     "data-career-years": true,
     style: {
       marginBottom: 18
@@ -1309,7 +1345,7 @@ function ArtistCareer({
     y: y,
     rows: c.b.filter(x => _crYear(x, fests) === y),
     row: row,
-    startOpen: i === 0
+    startOpen: i === 0 && !upcoming.length
   }))), m && m.partners.length > 0 && React.createElement("section", {
     "data-career-partners": true,
     style: {
