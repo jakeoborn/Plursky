@@ -2,11 +2,10 @@
 // CREAMFIELDS 2027 — Daresbury, Cheshire, UK
 // Thu Aug 26 – Sun Aug 29, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
-// The billings are official; stages, set times, hours, a 2027 map, sun times
-// and a site GPS point are NOT published here and none are invented below.
-// Switching it on in the app is a flip: its own PR, on Jake's word (AGENTS.md
-// "Festival flips").
+// LINEUP ONLY, OPEN (available + scheduleTBA; Jake 2026-12-26 said yes to
+// showing the 2027 festivals in the app, lineup only).
+// The billings are official; stages, set times, hours, a 2027 map and sun
+// times are NOT published here and none are invented below.
 //
 // ── SOURCE ──
 // The organizer's artists page, read 2026-12-23, linked from its lineup page as
@@ -26,7 +25,8 @@
 // the first day 00:00 local, endMs the morning after the last day 06:00 local:
 // calendar bounds, NOT published hours. Dates as the gated preview had them
 // (read 2026-11-11) and as the page above prints them.
-// NO GPS: no published site point yet; add one with its source before a flip.
+// VENUE: creamfields.com, read 2026-12-27, prints Daresbury.
+// GPS is that venue's row in data/historical/scan-calendar/venues.tsv.
 // NO WEATHER: api.weather.gov covers the US only.
 (function () {
   "use strict";
@@ -114,7 +114,7 @@
   const CONFIG = {
     id: "creamfields-2027",
     lineupSource: { url: "https://creamfields.com/artists/", observedAt: "2026-12-23", official: true },
-    officialEvent: { website: "https://www.creamfields.com/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://www.creamfields.com/", tickets: "https://creamfields.com/tickets/", observedAt: "2026-11-11" },
     name: "Creamfields 2027",
     shortName: "Creamfields",
     brand: "Creamfields",
@@ -136,6 +136,9 @@
       3: { y: 2027, m: 7, d: 28, name: "Saturday", short: "SAT", midnightUtc: Date.UTC(2027, 7, 28, -OFF, 0, 0) },
       4: { y: 2027, m: 7, d: 29, name: "Sunday", short: "SUN", midnightUtc: Date.UTC(2027, 7, 29, -OFF, 0, 0) },
     },
+    // The venue's point, NOT a stage or map position. The app reads it for
+    // on-site checks and the map's centre.
+    gps: { lat: 53.3402, lng: -2.6332, onSiteRadiusMi: 1.5 },
     venue: { name: "Daresbury", address: "Daresbury, Cheshire, UK" },
     weatherEndpoint: null,
     mainStageId: null,
@@ -147,7 +150,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["creamfields-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#a855f7", emoji: "🍦", region: "Europe" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#a855f7", emoji: "🍦", region: "Europe" },
   };
 })();

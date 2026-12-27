@@ -708,7 +708,12 @@ function LineupScreen({ state, setState }) {
       const a = ARTISTS.find(x => x.id === highlightId);
       if (a) return a.day;
     }
-    return state.lineupDay || NOW.day;
+    // Before a festival says who plays which day, some or all of its days hold
+    // nobody: open on the first that does, or on Day TBA.
+    const want = state.lineupDay || NOW.day, has = n => activeLineup().some(x => x.day == n);
+    if (has(want)) return want;
+    const first = DAYS.find(d => has(d.n));
+    return first ? first.n : has(null) ? null : want;
   });
   // This festival is open with its lineup published and its schedule still to
   // come (founder call 2026-09-15: show the lineup, don't hold the festival
