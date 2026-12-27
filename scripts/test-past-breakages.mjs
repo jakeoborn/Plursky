@@ -193,6 +193,11 @@ const CASES = {
     check(/hasn.t published set times/i.test(on.text) && on.text.toLowerCase().includes(on.name.toLowerCase()), "untimed: Today does not list tonight's saved artist");
     check(!/live now|on now/i.test(off.text) && /set times not out yet/i.test(off.text), "untimed: with nothing saved, Today points at an act that is on now");
     check(/STARTS \d/i.test(noon.text) && !/your night is on/i.test(noon.text), "untimed: the night reads as on hours before it opens");
+    // A day festival: Governors Ball's Sunday opens before noon, so at 4 PM it is on.
+    const day = await open("governors-ball-2026", { now: "2026-06-07T16:00:00-04:00" });
+    const early = await day.evaluate(() => ({ night: NOW.night, first: ARTISTS.filter(a => a.day === NOW.night && a.start).map(a => a.start).sort().find(t => t >= "08:00"), starts: tonightStartsAt() }));
+    check(early.first < "12:00" && early.starts === null, `untimed: at 4 PM a festival that opened at ${early.first} still reads "starts ${early.starts}"`);
+    await day.context().close();
     check(![...on.errors, ...off.errors, ...noon.errors].length, `untimed: ${[...on.errors, ...off.errors, ...noon.errors][0]}`);
   },
 

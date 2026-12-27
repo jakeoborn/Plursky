@@ -742,7 +742,9 @@ function tonightStartsAt() {
   const first = activeLineup().filter(a => a.day === n && a.start).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
   const gates = new Date((FESTIVAL_CONFIG.startMs || 0) + (FESTIVAL_CONFIG.utcOffsetHours || 0) * 3600000).toISOString().slice(11, 16);
   const t = first ? first.start : FESTIVAL_CONFIG.hours?.open || gates;
-  return t && festivalNightDate(n, t).getTime() > Date.now() ? fmt12(t) : null;
+  // Clock against clock: inside the running night both roll over at 8 AM, so an
+  // 11:25 AM first set is this morning, not tomorrow's (festivalNightDate).
+  return t && toNightMin(t) > toNightMin(NOW.time) ? fmt12(t) : null;
 }
 
 function buildTonightsPlan(state) {
