@@ -98,6 +98,90 @@ function _artSecond(a) {
   if (a.p) return `Also plays as ${a.p.join(", ")}`;
   return null;
 }
+function useClimbing() {
+  var [res] = _useArtSlice("data/artists/climbing.json");
+  return res.status === "ready" ? res.data : null;
+}
+function _climbSlot(pos, of) {
+  if (pos === of) return "Last set";
+  if (pos === 1) return "First set";
+  if (pos === of - 1) return "Next to last set";
+  var t = pos % 100;
+  return `${pos}${t > 10 && t < 14 ? "th" : ["th", "st", "nd", "rd"][pos % 10] || "th"} of ${of} sets`;
+}
+function _ClimbLines({
+  act
+}) {
+  return [act.then, act.latest].map(([fest, stage,, pos, of], i) => React.createElement("span", {
+    key: i,
+    className: `climb-line${i ? " later" : ""}`
+  }, React.createElement("b", null, _climbSlot(pos, of)), " on ", stage, ", ", fest));
+}
+function ClimbingRow({
+  act,
+  onOpen
+}) {
+  return React.createElement("button", {
+    className: "climb-row",
+    "data-climbing-row": true,
+    onClick: onOpen
+  }, React.createElement(_ArtFace, {
+    name: act.n,
+    size: 44
+  }), React.createElement("span", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, React.createElement("span", {
+    className: "duo-body",
+    style: {
+      display: "block",
+      fontWeight: 600,
+      overflowWrap: "anywhere"
+    }
+  }, act.n), React.createElement(_ClimbLines, {
+    act: act
+  })));
+}
+function LineupClimbing({
+  dayActs,
+  onOpen
+}) {
+  var data = useClimbing(),
+    at = data && data.at[FESTIVAL_CONFIG.id];
+  if (!at) return null;
+  var rows = [],
+    seen = new Set();
+  for (var a of dayActs) for (var k of at[a.id] || []) if (!seen.has(k)) {
+    seen.add(k);
+    rows.push({
+      k,
+      id: a.id
+    });
+  }
+  if (!rows.length) return null;
+  return React.createElement("section", {
+    "data-lineup-climbing": true,
+    "aria-labelledby": "lineup-climb-h",
+    style: {
+      margin: "16px 0 24px"
+    }
+  }, React.createElement("h2", {
+    id: "lineup-climb-h",
+    className: "duo-sect",
+    style: {
+      margin: 0,
+      padding: "4px 0 0"
+    }
+  }, "Climbing now"), React.createElement("p", {
+    className: "climb-note"
+  }, "Newer artists getting later sets. A pattern, not a prediction."), rows.map(r => React.createElement(ClimbingRow, {
+    key: r.k,
+    act: data.acts[r.k],
+    onOpen: () => onOpen(r.id)
+  })));
+}
 function _ArtFace({
   name,
   size = 40
@@ -179,6 +263,15 @@ function ArtistsDirectoryScreen({
     return null;
   }, [data, year]);
   var browsing = !q.trim() && !playing && fest === "";
+  var climbData = useClimbing();
+  var climbers = React.useMemo(() => {
+    if (!data || !climbData) return [];
+    var by = new Map(data.artists.map(a => [a.k, a]));
+    return Object.entries(climbData.acts).filter(([k]) => by.has(k)).map(([k, act]) => ({
+      a: by.get(k),
+      act
+    }));
+  }, [data, climbData]);
   var items = React.useMemo(() => {
     var out = [];
     var cur = null;
@@ -186,6 +279,11 @@ function ArtistsDirectoryScreen({
       t: "f",
       key: "f:lead",
       lead
+    });
+    if (browsing && climbers.length) out.push({
+      t: "c",
+      key: "c:climb",
+      climbers
     });
     for (var a of list) {
       var L = _artLetter(a);
@@ -204,7 +302,7 @@ function ArtistsDirectoryScreen({
       });
     }
     return out;
-  }, [list, browsing, lead]);
+  }, [list, browsing, lead, climbers]);
   var back = () => {
     if (window._popNav) window._popNav();else setState(s => ({
       ...s,
@@ -328,8 +426,10 @@ function ArtistsDirectoryScreen({
 var _ART_EST = {
   h: 40,
   r: 72,
-  f: 400
+  f: 400,
+  c: 400
 };
+var _CLIMB_SHOWN = 3;
 function _ArtistsWindow({
   items,
   fests,
@@ -343,6 +443,7 @@ function _ArtistsWindow({
     top: 0,
     h: 800
   });
+  var [allClimb, setAllClimb] = React.useState(false);
   var offsets = React.useMemo(() => {
     var o = new Float64Array(items.length + 1);
     for (var i = 0; i < items.length; i++) o[i + 1] = o[i] + (heights.current.get(items[i].key) ?? _ART_EST[items[i].t]);
@@ -490,6 +591,39 @@ function _ArtistsWindow({
       sub: `${n} lineups`,
       onClick: () => onOpen(a)
     }))));
+    if (it.t === "c") return React.createElement("section", {
+      key: it.key,
+      "data-dir-item": it.key,
+      "data-dir-index": i,
+      "data-artists-climbing": true,
+      "aria-labelledby": "art-climb-h",
+      style: {
+        ...pos,
+        padding: "8px 36px 8px 20px",
+        boxSizing: "border-box"
+      }
+    }, React.createElement("h2", {
+      id: "art-climb-h",
+      className: "duo-title",
+      style: {
+        margin: 0,
+        fontSize: 22
+      }
+    }, "Climbing now"), React.createElement("p", {
+      className: "climb-note"
+    }, "Newer artists getting later sets. A pattern, not a prediction."), (allClimb ? it.climbers : it.climbers.slice(0, _CLIMB_SHOWN)).map(({
+      a,
+      act
+    }) => React.createElement(ClimbingRow, {
+      key: a.k,
+      act: act,
+      onOpen: () => onOpen(a)
+    })), it.climbers.length > _CLIMB_SHOWN && React.createElement("button", {
+      className: "climb-more",
+      "data-climbing-more": true,
+      "aria-expanded": allClimb,
+      onClick: () => setAllClimb(v => !v)
+    }, allClimb ? "Show fewer" : `Show all ${it.climbers.length}`));
     if (it.t === "h") return React.createElement("h2", {
       key: it.key,
       "data-dir-item": it.key,
@@ -1136,6 +1270,7 @@ function ArtistCareer({
 }) {
   var career = useArtistCareer(festivalId, artistId, name);
   var [sheet, setSheet] = React.useState(null);
+  var climbs = useClimbing();
   if (!career) return null;
   var {
     c,
@@ -1180,7 +1315,20 @@ function ArtistCareer({
       style: {
         padding: "4px 0 6px"
       }
-    }, "Career in our records"), c.b.length === 1 ? React.createElement("div", {
+    }, "Career in our records"), climbs && climbs.acts[career.key] && React.createElement("div", {
+      "data-artist-climbing": true,
+      className: "climb-card"
+    }, React.createElement("span", {
+      className: "duo-body",
+      style: {
+        display: "block",
+        fontWeight: 600
+      }
+    }, "Climbing now"), React.createElement(_ClimbLines, {
+      act: climbs.acts[career.key]
+    }), React.createElement("p", {
+      className: "climb-note"
+    }, "Their sets have been getting later. A pattern, not a prediction.")), c.b.length === 1 ? React.createElement("div", {
       "data-career-single": true,
       style: {
         display: "flex",

@@ -40,6 +40,7 @@ const COPY = [
   // The Artists directory and career slices: shipped, loaded on demand, never precached.
   'data/artists/directory.json',
   'data/artists/careers.json',
+  'data/artists/climbing.json',
 ];
 
 execFileSync(process.execPath, [path.join(root, 'scripts', 'build-artist-photo-ledger.mjs')],

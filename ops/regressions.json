@@ -202,6 +202,7 @@
   {"id": "pr731", "commit": "01889d7375", "what": "unlicensed festival picture shipped", "guards": ["test:test-festival-art"]},
   {"id": "pr732", "commit": "fda9cae0e1", "what": "weather asked a US service about other countries", "guards": ["test:test-weather-endpoint"]},
   {"id": "pr736", "commit": "8593d1a99e", "what": "a check failed at UTC midnight", "guards": ["test:test-sitemap-commit-rows"]},
+  {"id": "calendar-refresh", "commit": "this change", "what": "festival pages kept saying Upcoming after the festival started, until a person merged the refresh", "guards": ["test:test-refresh-calendar-pages"]},
   {"id": "pr741", "commit": "6b445aa4a1", "what": "two people merged into one artist", "guards": ["test:test-artist-registry"]},
   {"id": "pr754", "commit": "9a7dd2b0b9", "what": "a check depended on the battery", "guards": ["test:test-map-overlay-registration"]},
   {"id": "pr769", "commit": "dc928530f8", "what": "the clock showed the phone's time zone", "guards": ["lint:plursky/no-device-clock", "test:test-screen-layout"]},
@@ -249,6 +250,7 @@
   {"id": "first-forward", "commit": "this change", "what": "Back then Forward on /first/ left a friend's list on screen instead of yours", "guards": ["test:test-saw-first"]},
   {"id": "lineup-fast-scroll", "commit": "this change", "what": "the lineup list ran ahead of your finger: the folding header added its own height to the swipe", "guards": ["test:test-lineup-readability"]},
   {"id": "search-boxes", "commit": "this change", "what": "saved rows in search drew the browser's heavy default button borders", "guards": ["test:test-photo-pages"]},
-  {"id": "calendar-refresh", "commit": "this change", "what": "festival pages kept saying Upcoming after the festival started, until a person merged the refresh", "guards": ["test:test-refresh-calendar-pages"]}
+  {"id": "switcher-words", "commit": "this change", "what": "the festival switcher called a festival \"Set times TBA\" or \"Soon\" while the home list called it \"Lineup out\" or \"Lineup soon\"", "guards": ["test:test-past-breakages"]},
+  {"id": "artist-header-crop", "commit": "this change", "what": "about 200 artist pages in the app cut the face off the header photo or put the name over it", "guards": ["test:test-artist-photo-ledger"]}
  ]
 }

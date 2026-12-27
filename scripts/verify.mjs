@@ -3308,6 +3308,17 @@ for (const [script, label] of [
     fail(`photo pages failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+{
+  console.log("▸ Climbing now in the app: right acts on the right day, both sets shown, worded as a pattern");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-climbing-app.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`climbing in the app failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Safety & care on the Me tab opens the active festival's own page (board C54).
 {
   console.log("▸ Safety links — each festival opens its own safety page, and no row without a source");
