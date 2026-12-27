@@ -15,6 +15,7 @@
 //   live       My plan on a live night keeps Share in reach (#540)
 //   grid       the first hour is not under the stage names (#553)
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
+//   wellness   the map's wellness panel reads on paper, in Light and Dark, at every level
 //   satellite  the map's style button changes the map
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -49,6 +50,38 @@ async function open(fid, { tab = "", storage = {}, timezoneId = "America/New_Yor
 const text = page => page.evaluate(() => document.body.innerText);
 
 const CASES = {
+  async wellness() {
+    const page = await open("lost-lands-2026");
+    const bad = await page.evaluate(async () => {
+      const out = [], px = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+      const rgb = c => { px.clearRect(0, 0, 1, 1); px.fillStyle = c; px.fillRect(0, 0, 1, 1); return [...px.getImageData(0, 0, 1, 1).data]; };
+      const lum = c => { const [r, g, b] = c.map(v => (v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+      const was = document.documentElement.getAttribute("data-mode");
+      for (const theme of ["light", "dark"]) for (const mins of [0, 80, 150]) {
+        document.documentElement.setAttribute("data-mode", theme);
+        localStorage.setItem("wellness", JSON.stringify({ lastDrink: Date.now() - mins * 60000, lastRest: Date.now() - mins * 60000 }));
+        const box = document.body.appendChild(document.createElement("div")), root = ReactDOM.createRoot(box);
+        root.render(React.createElement(WellnessPill));
+        await new Promise(r => setTimeout(r, 150));
+        box.querySelector("button").click();
+        await new Promise(r => setTimeout(r, 150));
+        const labels = [...box.querySelectorAll("span")].filter(e => /^(HYDRATION|ON FEET)$/.test(e.textContent));
+        if (labels.length !== 2) out.push(`${theme}: the panel did not open`);
+        for (const l of labels) for (const e of [l, l.nextElementSibling]) {
+          let p = e; while (p && !rgb(getComputedStyle(p).backgroundColor)[3]) p = p.parentElement;
+          const bg = rgb(getComputedStyle(p).backgroundColor).slice(0, 3), [r, g, b, a] = rgb(getComputedStyle(e).color);
+          const [x, y] = [lum([r, g, b].map((v, i) => v * a / 255 + bg[i] * (1 - a / 255))), lum(bg)].sort((m, n) => n - m);
+          const ratio = (x + 0.05) / (y + 0.05);
+          if (ratio < 4.5) out.push(`${theme}, ${mins} min: "${e.textContent}" ${ratio.toFixed(2)}:1`);
+        }
+        root.unmount(); box.remove();
+      }
+      if (was === null) document.documentElement.removeAttribute("data-mode"); else document.documentElement.setAttribute("data-mode", was);
+      return out;
+    });
+    check(!bad.length, `wellness: too faint on the panel: ${bad.join("; ")}`);
+    await page.context().close();
+  },
   async toast() {
     const page = await open("edc-lv-2026");
     const seen = await page.evaluate(async () => {

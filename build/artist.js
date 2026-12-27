@@ -12,6 +12,9 @@ var _SL_TTL = 24 * 3600000;
 function _slUpstreamNoResult(body) {
   return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
 }
+function _slUpstreamSetlists(body) {
+  return !!body && typeof body === "object" && body.type === "setlists" && Array.isArray(body.setlist);
+}
 async function fetchSetlists(artistName) {
   artistName = _lookupName(artistName);
   var cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v4`;
@@ -51,8 +54,14 @@ async function fetchSetlists(artistName) {
       _e._retry = true;
       throw _e;
     }
-    var json = await res.json();
-    var all = json.setlist || [];
+    var json = null;
+    try {
+      json = await res.json();
+    } catch {}
+    if (!_slUpstreamSetlists(json)) throw Object.assign(new Error("shape"), {
+      _retry: true
+    });
+    var all = json.setlist;
     var withSongs = all.filter(s => (s.sets?.set || []).some(set => (set.song || []).length > 0));
     var venueOnly = all.filter(s => !(s.sets?.set || []).some(set => (set.song || []).length > 0));
     var lists = [...withSongs.slice(0, 3), ...venueOnly.slice(0, Math.max(0, 5 - withSongs.length))].slice(0, 5);
