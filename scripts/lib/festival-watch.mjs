@@ -304,12 +304,36 @@ export function linkedActs(html, index) {
   return linked;
 }
 
+// A form's country or phone-code picker prints every country, and "Afghanistan", "Jordan" and
+// "Indian Ocean" are all acts. No bill holds forty countries, so the run that does is the picker:
+// everything from its first country to its last goes, with the spellings the list below lacks.
+const COUNTRIES = (() => {
+  const names = new Intl.DisplayNames(["en"], { type: "region", fallback: "none" }), out = new Set(), AZ = [..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"];
+  for (const a of AZ) for (const b of AZ) { const n = names.of(a + b); if (n) out.add(normWords(n)); }
+  return out;
+})();
+export function withoutCountries(tagged) {
+  const land = i => normWords(tagged[i].text.replace(/\([^()]*\)|\+?\d[\d\s-]*/g, " ")).replace(/^saint /, "st ");
+  const at = tagged.flatMap((_, i) => COUNTRIES.has(land(i)) ? [i] : []);
+  const gone = new Set();
+  for (let from = 0, to = 0; from < at.length; from = to) {
+    for (to = from + 1; to < at.length && at[to] - at[to - 1] <= 6;) to++;
+    if (new Set(at.slice(from, to).map(land)).size < 40) continue;
+    // Pickers run A to Z: "Jordan" right before "Afghanistan" is the end of the bill above it.
+    let first = from, last = to - 1;
+    while (land(at[first]) > land(at[first + 1])) first++;
+    while (land(at[last]) < land(at[last - 1])) last--;
+    for (let i = at[first]; i <= at[last]; i++) gone.add(i);
+  }
+  return gone.size ? tagged.filter((_, i) => !gone.has(i)) : tagged;
+}
+
 // Every known name the page bills, by registry name, sorted; and `unclear`, the
 // one-word names it prints where they may be an act or only a word.
 export const knownHits = (html, index) => readNames(html, index).hits;
 export function readNames(html, index, linked = linkedActs(html, index)) {
   const out = new Set(), page = { linked, unclear: new Set(), full: new Set() };
-  const tagged = taggedBlocks(html).filter(b => normWords(b.text)), blocks = tagged.map(b => b.text);
+  const tagged = withoutCountries(taggedBlocks(html).filter(b => normWords(b.text))), blocks = tagged.map(b => b.text);
   const label = w => !!index.labels?.has(w);
   const untimed = b => normWords(b.replace(CLOCK, " "));
   // A block that is one word and nothing else is judged by the blocks around it.

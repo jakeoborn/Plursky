@@ -72,6 +72,9 @@ itself a list of acts is read as the bill.
 A page's music player is skipped: Insomniac's sites list a playlist's artists on the
 lineup page, and most of them are not on the bill.
 
+A form's country or phone-code picker is skipped too: "Afghanistan", "Jordan" and "Indian Ocean"
+are all acts. A run of forty or more countries is a picker, never a bill.
+
 A short introduction ("The first DJs to join us are:") is read apart from the list after it.
 Acts named for an act's taste or past ("For fans of Kaskade") are not billed.
 

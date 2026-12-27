@@ -567,6 +567,15 @@ async function selfTest() {
         for (const card of ["<li>Overmono (Live)</li>", "<h3>Overmono</h3><p>Live</p>"]) { const got = tell(page(bill), page(bill + card), ed); ok(`a set label is not a second word: ${card}`, got === "names-to-check: Overmono", got); }
         const alias = tell(page(bill), page(bill + `<ul><li><a href="/artists/2manydjs/">2MANYDJS</a></li>${items(["Movement", "Diplo"])}</ul>`), ed);
         ok("an artist page linked under another spelling of the name", alias.startsWith("lineup-added"), alias);
+        // Ultra Europe and Insomniac's sites carry a country picker once rendered, and many countries are acts too.
+        const world = buildNameIndex(["Chris Lake", "Dom Dolla", "Jordan", "Afghanistan", "Djibouti", "Indian Ocean", "Czech"].map(name => ({ name, kind: "performer" })));
+        const names = new Intl.DisplayNames(["en"], { type: "region" }), lands = [..."AF AL DZ AD AO AR AM AU AT AZ BS BH BD BB BY BE BZ BJ BT BO BR BN BG BI KH CM CA CL CN CO CR HR CU CY DK DJ DM EC EG SV".split(" ").map(c => names.of(c)), "Czech Republic", "British Indian Ocean Territory", "Jordan"].sort();
+        for (const [what, picker] of [["a country picker", `<select>${lands.map(n => `<option>${n}</option>`).join("")}</select>`], ["a phone-code picker", `<ul>${lands.map(n => `<li><span>${n}</span><span>+253</span></li>`).join("")}</ul>`]]) {
+          const got = pageSignal(`${items(["Chris Lake", "Dom Dolla", "Jordan"]).replace(/^/, "<ul>")}</ul><form>${picker}</form>`, world, [2027]);
+          ok(`${what} is no bill, and the bill beside it is read`, got.hits.join() === "Chris Lake,Dom Dolla,Jordan" && !(got.unclear || []).length, `${got.hits} / ${got.unclear}`);
+        }
+        const few = pageSignal(`<ul>${items(["Chris Lake", "Dom Dolla", "Jordan", "Djibouti", "Afghanistan"])}</ul>`, world, [2027]).hits.join();
+        ok("acts named for countries still count on a bill", few === "Afghanistan,Chris Lake,Djibouti,Dom Dolla,Jordan", few);
         // Sixth review: real bills that were lost whole.
         const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Disco Lines", "ACRAZE", "Alok", "Above & Beyond", "OceanLab", "Chase & Status", "Kaskade", "The Change", "The Wedding Present", "Icona Pop & Zqa"].map(name => ({ name, kind: "performer" })));
         const read = html => pageSignal(html, wide, [2027]).hits.join();
