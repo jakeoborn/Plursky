@@ -1423,6 +1423,13 @@ const ATTENDED_UNATTRIBUTED = "_unattributed";
 function _attendedDataSets() {
   try { return (typeof _DATA_SETS !== "undefined" ? _DATA_SETS : window._DATA_SETS) || {}; } catch { return {}; }
 }
+// The data sets set tracking reads: the festivals, plus this phone's practice
+// walk while there is one. Only set tracking asks this, so a practice walk
+// never reaches the lineup, search, the switcher, sync or a recap.
+function _setSets() {
+  const p = practiceWalkSet();
+  return p ? { ..._attendedDataSets(), [PRACTICE_WALK_ID]: p } : _attendedDataSets();
+}
 let _attendedOwnerIndex = null;
 function _attendedOwnerOf(artistId) {
   const sets = _attendedDataSets();
@@ -1715,7 +1722,7 @@ function _setTrackNativeSet(r) {
 }
 // Raw fixes from a drain → runs. Pure apart from the store write.
 function setTrackIngest(festivalId, fixes, cfg) {
-  const c = cfg || (window._DATA_SETS && window._DATA_SETS[festivalId] && window._DATA_SETS[festivalId].config);
+  const c = cfg || (_setSets()[festivalId] || {}).config;
   if (!festivalId || !c || !Array.isArray(fixes) || !fixes.length) return 0;
   const samples = fixes.filter(f => f && typeof f.timestamp === "number" && (!f.festivalId || f.festivalId === festivalId))
     .slice().sort((x, y) => x.timestamp - y.timestamp);
@@ -1851,7 +1858,7 @@ function _setMomentPoints(cfg) {
   if (_setMomentMemo.raw === raw && _setMomentMemo.fid === cfg.id) return _setMomentMemo.out;
   let moments = {};
   try { moments = JSON.parse(raw || "{}") || {}; } catch {}
-  const ds = (_attendedDataSets()[cfg.id]) || {};
+  const ds = (_setSets()[cfg.id]) || {};
   const out = attendMomentPoints(moments, cfg, ds.artists || window.ARTISTS || []);
   _setMomentMemo = { raw, fid: cfg.id, out };
   return out;
@@ -1893,7 +1900,7 @@ function _stageIsMobile(stageId, stages) {
 // lineup has no stage yet), minus art cars. These are the ones a calibration
 // must cover.
 function _calibStages(cfg) {
-  const ds = (_attendedDataSets()[cfg.id]) || {};
+  const ds = (_setSets()[cfg.id]) || {};
   const active = window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id;
   const stages = ds.stages || (active ? window.STAGES : null) || [];
   const artists = ds.artists || (active ? window.ARTISTS : null) || [];
@@ -1996,7 +2003,7 @@ function _setPersonWeekend(cfg, evidence) {
   const chosen = typeof chosenWeekend === "function" ? chosenWeekend(cfg) : null;
   if (chosen) return chosen;
   const saved = new Set(_savedSetIds(cfg.id));
-  const ds = _attendedDataSets()[cfg.id] || {};
+  const ds = _setSets()[cfg.id] || {};
   for (const a of ds.artists || []) if (saved.has(a.id)) { if (a.weekend === "W2") w2++; else if (a.weekend === "W1") w1++; }
   return w1 === w2 ? null : w2 > w1 ? "W2" : "W1";
 }
@@ -2089,14 +2096,16 @@ function SetTrackingWatcher() {
     const t = setInterval(on, 60000);   // a festival day opening or closing
     return () => { window.removeEventListener(SET_TRACK_EVENT, on); document.removeEventListener("visibilitychange", on); clearInterval(t); };
   }, []);
-  const cfg = window.FESTIVAL_CONFIG;
+  // A practice walk under way is what counts until its last set ends.
+  const practice = practiceWalkRunning() ? practiceWalkSet() : null;
+  const cfg = practice ? practice.config : window.FESTIVAL_CONFIG;
   const fid = cfg && cfg.id;
   const pref = !!fid && getSetTracking(fid) === "on";
   const locked = !!fid && setTrackLockedConsent(fid);
   const visible = document.visibilityState !== "hidden";
   const elig = setTrackEligibility(cfg, Date.now());
   // Before the gates on the first day too: up to 6 h before the first set.
-  const leadIn = native && pref && setTrackLeadIn(cfg, ((window._DATA_SETS && window._DATA_SETS[fid]) || {}).artists || window.ARTISTS || [], Date.now());
+  const leadIn = native && pref && setTrackLeadIn(cfg, (_setSets()[fid] || {}).artists || window.ARTISTS || [], Date.now());
   // iPhone app: arm the plugin with this festival's set hours while the page
   // is visible (a When In Use session can only start in front), drain what it
   // holds whenever the page is visible, and disarm when off or not a live
@@ -2106,7 +2115,7 @@ function SetTrackingWatcher() {
     const P = _setTrackNative();
     if (!P || !visible) return;
     let alive = true;
-    const ds = window._DATA_SETS && window._DATA_SETS[fid];
+    const ds = _setSets()[fid];
     const want = pref && fid && (elig === "live" || leadIn) && locked;
     const arm = () => {
       P.arm({ festivalId: fid, windows: setTrackWindows(cfg, (ds && ds.artists) || window.ARTISTS || [], Date.now()), saver: !!bsActive })
@@ -2148,7 +2157,7 @@ function SetTrackingWatcher() {
     }, () => {}, opts);
     return () => { alive = false; try { navigator.geolocation.clearWatch(id); } catch {} };
   }, [run, fid, bsActive]);
-  return null;
+  return <YourWeekendLinkSheet />;
 }
 
 // Convert an artist's set start to a real UTC timestamp.
@@ -3320,6 +3329,7 @@ function SetTrackingCard() {
       {reviewing && <SetReviewSheet cfg={cfg} onClose={() => setReviewing(false)} />}
       {weekend && <YourWeekendSheet cfg={cfg} onClose={() => setWeekend(false)} />}
       {calibrating && <StageCalibrateSheet cfg={cfg} onClose={() => setCalibrating(false)} />}
+      {yourWeekendEnabled() && <PracticeWalkRow btn={btn} body={body} />}
     </div>
   );
 }
@@ -3435,7 +3445,7 @@ const _SET_EVIDENCE_WORD = { gps: "Set tracking", checkin: "Check-in", photo: "P
 // a correction, or a set you marked as caught. Time order.
 function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
   if (!cfg || !cfg.id) return [];
-  const ds = (_attendedDataSets()[cfg.id]) || {};
+  const ds = (_setSets()[cfg.id]) || {};
   const artists = ds.artists || (window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id ? window.ARTISTS : []) || [];
   const iv = setTrackEvidence(cfg);
   const kept = getSetSummary(cfg.id) || {};
@@ -3471,6 +3481,281 @@ const YOUR_WEEKEND_FLAG_KEY = "plursky_flag_your_weekend";
 function yourWeekendEnabled() {
   try { return localStorage.getItem(YOUR_WEEKEND_FLAG_KEY) === "on"; } catch { return false; }
 }
+// ── Testers only: the link that turns Your weekend on for one phone ──
+// plursky://?yourWeekend=1 (the page at plursky.com/tester/ opens it) or, on
+// the web, ?yourWeekend=1; =0 turns it off. It writes this phone's flag and
+// nothing else: no account, no server, and location is still asked for
+// separately. Nobody else sees any of this.
+let _yourWeekendAsk = false;   // the link was just opened: show what it did
+function yourWeekendApplyUrl(rawUrl) {
+  let v = null;
+  try {
+    const u = new URL(rawUrl || "", "capacitor://localhost");
+    v = new URLSearchParams(u.search || (u.hash.startsWith("#?") ? u.hash.slice(1) : "")).get("yourWeekend");
+  } catch {}
+  if (v !== "1" && v !== "0") return null;
+  try { if (v === "1") localStorage.setItem(YOUR_WEEKEND_FLAG_KEY, "on"); else localStorage.removeItem(YOUR_WEEKEND_FLAG_KEY); } catch {}
+  _yourWeekendAsk = v === "1";
+  try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
+  return v === "1";
+}
+try {
+  yourWeekendApplyUrl(window.location.href);
+  if (window.Capacitor?.isNativePlatform?.()) {
+    const capApp = window.Capacitor.Plugins?.App;
+    // A reload hands the launch link over again: read it once per launch.
+    if (!sessionStorage.getItem("plursky_tester_link_read")) {
+      sessionStorage.setItem("plursky_tester_link_read", "1");
+      Promise.resolve(capApp?.getLaunchUrl?.()).then(r => r?.url && yourWeekendApplyUrl(r.url)).catch(() => {});
+    }
+    Promise.resolve(capApp?.addListener?.("appUrlOpen", ({ url }) => { yourWeekendApplyUrl(url); })).catch(() => {});
+  }
+} catch {}
+
+// ── Testers only: the practice walk ──
+// A pretend festival for the park: the tester puts three stages where they
+// stand, Plursky lays four short sets over them starting in five minutes, and
+// the real set tracking (consent, GPS gate, the iPhone's screen-locked
+// session, verdicts, Your weekend) times the walk. The three spots stay in
+// this phone's storage: never sent, synced, exported or in the lineup, and
+// deleted with the walk or 30 days after it.
+const PRACTICE_WALK_ID = "practice-walk";
+const PRACTICE_WALK_KEY = "plursky_set_practice_v1";   // { spots: { a: { lat, lng } }, startMs }
+const PRACTICE_STAGES = [["a", "Stage A"], ["b", "Stage B"], ["c", "Stage C"]];
+const PRACTICE_MIN_APART_M = 90;   // the 35 m margin rule needs room for GPS error on both sides
+const PRACTICE_LEAD_MIN = 5;
+// off = minutes after the first set starts. "want" is what a phone that worked
+// should say: [shortest, longest] minutes, or null for a set it must leave out.
+const PRACTICE_SETS = [
+  { id: "practice-1", name: "Practice set 1", stage: "a", off: 0, len: 30, want: [26, 30], todo: "Be at Stage A for all of it." },
+  { id: "practice-2", name: "Practice set 2", stage: "b", off: 35, len: 30, want: [10, 20], todo: "Walk to Stage B. Leave after 15 minutes." },
+  { id: "practice-3", name: "Practice set 3", stage: "c", off: 70, len: 20, want: null, todo: "Walk past Stage C. Stop for 1 minute, then go." },
+  { id: "practice-4", name: "Practice set 4", stage: "a", off: 95, len: 30, want: [15, 25], todo: "Get to Stage A 10 minutes late. Stay to the end." },
+];
+function _practiceRead() {
+  const p = _readJsonStore(PRACTICE_WALK_KEY);
+  const last = PRACTICE_SETS[PRACTICE_SETS.length - 1];
+  if (typeof p.startMs === "number" && Date.now() > p.startMs + (last.off + last.len) * 60000 + SET_RETAIN_MS) { practiceWalkClear(); return { spots: {} }; }
+  return { ...p, spots: p.spots && typeof p.spots === "object" ? p.spots : {} };
+}
+function _practiceWrite(p) {
+  try { localStorage.setItem(PRACTICE_WALK_KEY, JSON.stringify(p)); } catch { return false; }
+  try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
+  return true;
+}
+function practiceWalkClear() {
+  try { localStorage.removeItem(PRACTICE_WALK_KEY); } catch {}
+  clearSetTrack(PRACTICE_WALK_ID);
+  setSetTracking(false, PRACTICE_WALK_ID);
+  // Its answers and its yes go too: nothing of the walk is worth keeping.
+  for (const key of [SET_MANUAL_STORE_KEY, SET_TRACK_PREF_KEY]) {
+    const all = _readJsonStore(key);
+    delete all[PRACTICE_WALK_ID];
+    try { localStorage.setItem(key, JSON.stringify(all)); } catch {}
+  }
+  try { window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT)); } catch {}
+}
+// Minutes past midnight where the tester is: the park is the festival, so its
+// zone is this phone's.
+function _practiceClockMin(ms, tz) {
+  const [h, m] = new Intl.DateTimeFormat("en-GB", { timeZone: tz, hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).format(new Date(ms)).split(":").map(Number);
+  return h * 60 + m;
+}
+// The walk as a data set ({ config, stages, artists }), or null before Start.
+function practiceWalkSet() {
+  let p = null;
+  try { p = localStorage.getItem(PRACTICE_WALK_KEY) ? _practiceRead() : null; } catch {}
+  if (!p || typeof p.startMs !== "number" || PRACTICE_STAGES.some(([id]) => !p.spots[id])) return null;
+  const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  const hhmm = ms => nightMinToHHMM(_practiceClockMin(ms, tz));
+  // Before 08:00 is still the night before, like every festival night.
+  const min = _practiceClockMin(p.startMs, tz);
+  const mid = p.startMs - (min < 480 ? min + 1440 : min) * 60000;
+  const md = new Intl.DateTimeFormat("en-US", { timeZone: tz, month: "numeric", day: "numeric" }).format(new Date(mid)).split("/").map(Number);
+  const at = off => p.startMs + off * 60000;
+  const last = PRACTICE_SETS[PRACTICE_SETS.length - 1];
+  return {
+    config: {
+      id: PRACTICE_WALK_ID, name: "Practice walk", shortName: "Practice walk", tz,
+      startMs: at(-PRACTICE_LEAD_MIN - 1), endMs: at(last.off + last.len + 10),
+      dayDates: { 1: { midnightUtc: mid, m: md[0] - 1, d: md[1], short: "TODAY" } },
+      // "osm" is the engine's word for a measured position: the tester stood here.
+      gpsAnchors: PRACTICE_STAGES.map(([id]) => ({ stageId: id, lat: p.spots[id].lat, lng: p.spots[id].lng, src: "osm" })),
+    },
+    stages: PRACTICE_STAGES.map(([id, name]) => ({ id, name, short: name })),
+    artists: PRACTICE_SETS.map(s => ({ id: s.id, name: s.name, day: 1, stage: s.stage, start: hhmm(at(s.off)), end: hhmm(at(s.off + s.len)) })),
+  };
+}
+function practiceWalkRunning(nowMs = Date.now()) {
+  const p = practiceWalkSet();
+  return !!p && getSetTracking(PRACTICE_WALK_ID) === "on" && nowMs <= p.config.endMs;
+}
+// Puts one stage where the tester stands. Same rules as calibrating a stage:
+// one fix, in front, 30 m or better; and far enough from the other two.
+async function practiceWalkPlace(stageId) {
+  const fix = await _foregroundFix();
+  if (!fix || fix.hidden) return { status: "none" };
+  if (fix.denied) return { status: "denied" };
+  if (!(fix.accuracy <= STAGE_CALIB.maxAccM)) return { status: "coarse" };
+  const p = _practiceRead();
+  for (const [id, name] of PRACTICE_STAGES) {
+    const s = id !== stageId && p.spots[id];
+    const m = s ? Math.round(_haversineMeters(fix.lat, fix.lng, s.lat, s.lng)) : Infinity;
+    if (m < PRACTICE_MIN_APART_M) return { status: "close", name, more: PRACTICE_MIN_APART_M - m };
+  }
+  return { status: _practiceWrite({ spots: { ...p.spots, [stageId]: { lat: fix.lat, lng: fix.lng } } }) ? "placed" : "none" };
+}
+function practiceWalkStart(nowMs = Date.now()) {
+  const p = _practiceRead();
+  if (PRACTICE_STAGES.some(([id]) => !p.spots[id])) return false;
+  const M = 60000, last = PRACTICE_SETS[PRACTICE_SETS.length - 1];
+  let startMs = Math.ceil(nowMs / M) * M + PRACTICE_LEAD_MIN * M;
+  // A set can't run through 08:00, where the festival night turns over.
+  const min = _practiceClockMin(startMs, Intl.DateTimeFormat().resolvedOptions().timeZone);
+  if (min < 480 && min + last.off + last.len > 480) startMs += (480 - min) * M;
+  clearSetTrack(PRACTICE_WALK_ID);
+  if (!_practiceWrite({ spots: p.spots, startMs })) return false;
+  setSetTracking(true, PRACTICE_WALK_ID);
+  return true;
+}
+// Each set: what the phone should have said, what it said, and whether they agree.
+function practiceWalkResults(nowMs = Date.now()) {
+  const p = practiceWalkSet();
+  if (!p) return [];
+  return PRACTICE_SETS.map((s, i) => {
+    const a = p.artists[i], v = setTrackVerdict(a, p.config), w = attendSetWindowMs(a, p.config, []);
+    const caught = !!(v && v.caught), min = v && v.minutes != null ? v.minutes : 0;
+    const over = !!w && nowMs > w.endMs;
+    const ok = s.want ? caught && min >= s.want[0] && min <= s.want[1] : !caught;
+    return { ...s, start: a.start, end: a.end, over, ok, min, said: caught ? v.label : min ? `Walk-by, ${min} min` : "Nothing", receipt: caught ? v.receipt : "" };
+  });
+}
+// The tester's report: times and minutes, never a place.
+function practiceWalkReport() {
+  const rs = practiceWalkResults();
+  return ["Plursky practice walk", _setTrackNative() ? "iPhone app" : "Website",
+    ...rs.map(r => `${r.ok ? "OK" : r.over ? "WRONG" : "NOT OVER"} · ${r.name} (${fmt12(r.start)} to ${fmt12(r.end)}, Stage ${r.stage.toUpperCase()}) · asked: ${r.todo} · phone said: ${[r.said, r.receipt].filter(Boolean).join(", ")}`),
+    "Battery at the start: __%  at the end: __%", "Did the phone stay locked the whole time? __"].join("\n");
+}
+const _PRACTICE_NOTE = {
+  placed: "Placed.", denied: "Location is off for Plursky. Turn it on in Settings, then try again.",
+  coarse: "The location isn't sharp enough yet. Step into the open, wait a moment and try again.",
+  none: "No location came in. Keep Plursky open and try again.",
+};
+function PracticeWalkSheet({ onClose }) {
+  const [, bump] = React.useReducer(x => x + 1, 0);
+  const [busy, setBusy] = React.useState(null);
+  const [note, setNote] = React.useState(null);
+  const [weekend, setWeekend] = React.useState(false);
+  const [copied, setCopied] = React.useState(false);
+  React.useEffect(() => {
+    window.addEventListener(SET_TRACK_EVENT, bump);
+    const t = setInterval(bump, 30000);
+    return () => { window.removeEventListener(SET_TRACK_EVENT, bump); clearInterval(t); };
+  }, []);
+  const set = practiceWalkSet();
+  const spots = _practiceRead().spots;
+  const ready = PRACTICE_STAGES.every(([id]) => spots[id]);
+  const native = !!_setTrackNative();
+  const body = { fontSize: 14, color: "var(--ink-2)", lineHeight: 1.43, marginBottom: 12 };
+  const place = async id => { setBusy(id); setNote(null); const r = await practiceWalkPlace(id); setBusy(null); setNote({ id, ...r }); };
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(practiceWalkReport()); setCopied(true); } catch { setCopied("no"); }
+  };
+  if (weekend && set) return <YourWeekendSheet cfg={set.config} onClose={() => setWeekend(false)} />;
+  if (!set) return (
+    <FieldSheet title="Practice walk" eyebrow="FOR TESTERS" onClose={onClose}
+      footer={<button data-practice-start className="duo-btn" disabled={!ready} onClick={() => practiceWalkStart()}
+        style={{ width: "100%", minHeight: 48, background: ready ? "var(--acc)" : "var(--s3)", color: ready ? "var(--on-acc)" : "var(--ink-2)" }}>{ready ? "Start in 5 minutes" : "Place all three stages first"}</button>}>
+      <div style={body}>
+        Go to an open park. Put three pretend stages at least 130 steps apart, then walk a festival that takes about two hours.
+      </div>
+      {PRACTICE_STAGES.map(([id, name]) => (
+        <div key={id} style={{ display: "flex", alignItems: "center", gap: 12, minHeight: 56, borderBottom: "1px solid var(--line)" }}>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ fontSize: 15, fontWeight: 650 }}>{name}</div>
+            <div data-practice-state={id} className="duo-data-s duo-ink3">{spots[id] ? "Placed" : "Stand where you want it"}</div>
+            {note && note.id === id && note.status !== "placed" && (
+              <div data-practice-note role="status" style={{ fontSize: 13, color: "var(--ink-2)", margin: "4px 0 8px" }}>
+                {note.status === "close" ? `Too close to ${note.name}. Walk about ${note.more} meters further.` : _PRACTICE_NOTE[note.status]}
+              </div>
+            )}
+          </div>
+          <button className="duo-chip" data-practice-place={id} disabled={!!busy} onClick={() => place(id)}>
+            <span>{busy === id ? "Checking…" : spots[id] ? "Move here" : "I'm here"}</span>
+          </button>
+        </div>
+      ))}
+      <div data-practice-consent style={{ ...body, marginTop: 14 }}>
+        <b style={{ color: "var(--ink)" }}>What starting does:</b> it notes which pretend stage you're at and when, during these four sets{native ? ", with the screen locked too. Your exact location is kept on this phone until Plursky turns it into stage times, then deleted" : ", while Plursky is open"}.
+        The three spots stay on this phone and are never sent. Delete the walk to remove everything; it goes by itself after 30 days.
+      </div>
+    </FieldSheet>
+  );
+  const rs = practiceWalkResults();
+  const over = rs.every(r => r.over);
+  const good = rs.filter(r => r.over && r.ok).length;
+  return (
+    <FieldSheet title="Practice walk" eyebrow="FOR TESTERS" onClose={onClose}>
+      <div data-practice-status style={body}>
+        {over ? `Done. ${good} of ${rs.length} sets came out right.`
+          : native ? "Do each step at its time. Lock the phone and keep it in your pocket. Open Plursky again after the last set."
+          : "Do each step at its time, with Plursky open on the screen. The website stops counting when the phone locks."}
+      </div>
+      {rs.map(r => (
+        <div key={r.id} data-practice-set={r.id} data-practice-ok={r.over ? String(r.ok) : "waiting"} style={{ padding: "10px 0", borderBottom: "1px solid var(--line)" }}>
+          <div style={{ display: "flex", gap: 12, alignItems: "baseline" }}>
+            <div style={{ flex: 1, minWidth: 0, fontSize: 15, fontWeight: 650 }}>{fmt12(r.start)} to {fmt12(r.end)}</div>
+            {r.over && <span className="duo-data-s" style={{ color: r.ok ? "var(--acc-ink)" : "var(--ink)", fontWeight: 650 }}>{r.ok ? "Right" : "Not right"}</span>}
+          </div>
+          <div style={{ fontSize: 14, color: "var(--ink-2)", lineHeight: 1.43 }}>{r.todo}</div>
+          {r.over && <div data-practice-said className="duo-data-s" style={{ color: "var(--ink)", marginTop: 2 }}>Phone said: {[r.said, r.receipt].filter(Boolean).join(" · ")}</div>}
+        </div>
+      ))}
+      <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 16 }}>
+        {over && <button className="duo-chip" data-practice-copy onClick={copy}><span>{copied === "no" ? "Couldn't copy" : copied ? "Copied" : "Copy results"}</span></button>}
+        <button className="duo-chip" data-practice-weekend onClick={() => setWeekend(true)}><span>See it in Your weekend</span></button>
+        <button className="duo-chip" data-practice-clear onClick={() => { practiceWalkClear(); setNote(null); setCopied(false); }}><span>Delete this walk</span></button>
+      </div>
+    </FieldSheet>
+  );
+}
+function PracticeWalkRow({ btn, body }) {
+  const [open, setOpen] = React.useState(false);
+  const running = practiceWalkRunning();
+  return (
+    <div data-practice-row style={{ marginTop: 16, paddingTop: 14, borderTop: "1px solid var(--line)" }}>
+      <div className="duo-label" style={{ color: "var(--ink-3)", marginBottom: 6 }}>FOR TESTERS</div>
+      <div style={body}>{running ? "A practice walk is under way." : "Try set tracking without a festival: a two-hour walk around a park."}</div>
+      <button data-practice-open onClick={() => setOpen(true)} style={btn(false)}>{running ? "Open the walk" : "Practice walk"}</button>
+      {open && <PracticeWalkSheet onClose={() => setOpen(false)} />}
+    </div>
+  );
+}
+// What the tester's link did, once, on whatever screen it opened.
+function YourWeekendLinkSheet() {
+  const [, bump] = React.useReducer(x => x + 1, 0);
+  const [walk, setWalk] = React.useState(false);
+  if (walk) return <PracticeWalkSheet onClose={() => setWalk(false)} />;
+  if (!_yourWeekendAsk || !yourWeekendEnabled()) return null;
+  const close = () => { _yourWeekendAsk = false; bump(); };
+  return (
+    <FieldSheet title="Your weekend is on" eyebrow="FOR TESTERS" onClose={close}
+      footer={<div style={{ display: "flex", gap: 8 }}>
+        <button data-tester-walk className="duo-btn" onClick={() => { close(); setWalk(true); }} style={{ flex: 1, minHeight: 48, background: "var(--acc)", color: "var(--on-acc)" }}>Practice walk</button>
+        <button data-tester-done className="duo-btn" onClick={close} style={{ flex: 1, minHeight: 48, background: "var(--s3)", color: "var(--ink)" }}>Done</button>
+      </div>}>
+      <div data-tester-on style={{ fontSize: 15, color: "var(--ink-2)", lineHeight: 1.5 }}>
+        It's on for this phone only, and nothing is counting yet. At a festival, open Me, then Settings, and turn on set tracking. Afterwards, tap Your weekend there. To try it before then, take a practice walk.
+      </div>
+    </FieldSheet>
+  );
+}
+// General Home comes before a festival is picked, so the watcher stays off it,
+// unless this phone already said yes: a cold launch opens there, and someone
+// who opens Plursky once and locks the phone must be counted.
+function setTrackNeedsWatcher() { return getSetTracking() === "on" || practiceWalkRunning() || _yourWeekendAsk; }
+
 // The timeline's model, pure over setReviewRows' rows: one entry per night,
 // each set you caught (the engine says caught, or you answered Full / Part)
 // with its evidence laid over the set's published window as shares of it,
@@ -3552,7 +3837,7 @@ function YourWeekendSheet({ cfg = window.FESTIVAL_CONFIG, onClose }) {
   }, []);
   const rows = setReviewRows(cfg);
   const nights = yourWeekendNights(rows, cfg);
-  const stages = ((_attendedDataSets()[cfg.id] || {}).stages) || window.STAGES || [];
+  const stages = ((_setSets()[cfg.id] || {}).stages) || window.STAGES || [];
   if (open) {
     const a = rows.find(r => r.a.id === open)?.a;
     if (a) return <SetCorrectionSheet a={a} cfg={cfg} onClose={() => setOpen(null)} />;
@@ -3679,7 +3964,7 @@ function SetReviewSheet({ cfg = window.FESTIVAL_CONFIG, onClose }) {
     return () => window.removeEventListener(SET_TRACK_EVENT, bump);
   }, []);
   const rows = setReviewRows(cfg);
-  const stages = ((_attendedDataSets()[cfg.id] || {}).stages) || window.STAGES || [];
+  const stages = ((_setSets()[cfg.id] || {}).stages) || window.STAGES || [];
   if (open) {
     const a = rows.find(r => r.a.id === open)?.a;
     if (a) return <SetCorrectionSheet a={a} cfg={cfg} onClose={() => setOpen(null)} />;
@@ -3726,7 +4011,7 @@ function SetAttendanceRow({ a }) {
   }, []);
   const cfg = window.FESTIVAL_CONFIG;
   if (!a || !cfg || !cfg.id || !a.stage) return null;
-  const stages = ((_attendedDataSets()[cfg.id] || {}).stages) || window.STAGES || [];
+  const stages = ((_setSets()[cfg.id] || {}).stages) || window.STAGES || [];
   const mobile = _stageIsMobile(a.stage, stages);
   const phase = typeof _festivalPhase === "function" ? _festivalPhase({ config: cfg }, Date.now()) : "upcoming";
   // No measured stage: a location can't answer, but you still can.

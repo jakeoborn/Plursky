@@ -2060,7 +2060,7 @@ function App() {
   }), quickNameOpen && !showOnboarding && React.createElement(QuickNameSheet, {
     edit: quickNameEdit,
     onDone: quickNameDone
-  }), state.tab !== "landing" && window.NowPlayingBar && React.createElement(window.NowPlayingBar), React.createElement(BatterySaverToast, null), state.tab !== "landing" && React.createElement(SetTrackingWatcher, null));
+  }), state.tab !== "landing" && window.NowPlayingBar && React.createElement(window.NowPlayingBar), React.createElement(BatterySaverToast, null), (state.tab !== "landing" || setTrackNeedsWatcher()) && React.createElement(SetTrackingWatcher, null));
 }
 var styleTag = document.createElement("style");
 styleTag.textContent = `

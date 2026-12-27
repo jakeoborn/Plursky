@@ -1797,6 +1797,13 @@ function _attendedDataSets() {
     return {};
   }
 }
+function _setSets() {
+  var p = practiceWalkSet();
+  return p ? {
+    ..._attendedDataSets(),
+    [PRACTICE_WALK_ID]: p
+  } : _attendedDataSets();
+}
 var _attendedOwnerIndex = null;
 function _attendedOwnerOf(artistId) {
   var sets = _attendedDataSets();
@@ -2106,7 +2113,7 @@ function _setTrackNativeSet(r) {
   } catch {}
 }
 function setTrackIngest(festivalId, fixes, cfg) {
-  var c = cfg || window._DATA_SETS && window._DATA_SETS[festivalId] && window._DATA_SETS[festivalId].config;
+  var c = cfg || (_setSets()[festivalId] || {}).config;
   if (!festivalId || !c || !Array.isArray(fixes) || !fixes.length) return 0;
   var samples = fixes.filter(f => f && typeof f.timestamp === "number" && (!f.festivalId || f.festivalId === festivalId)).slice().sort((x, y) => x.timestamp - y.timestamp);
   var q = attendQualifyFixes(samples, attendEvidenceAnchors(c), STAGE_FIX_ATTEND);
@@ -2299,7 +2306,7 @@ function _setMomentPoints(cfg) {
   try {
     moments = JSON.parse(raw || "{}") || {};
   } catch {}
-  var ds = _attendedDataSets()[cfg.id] || {};
+  var ds = _setSets()[cfg.id] || {};
   var out = attendMomentPoints(moments, cfg, ds.artists || window.ARTISTS || []);
   _setMomentMemo = {
     raw,
@@ -2344,7 +2351,7 @@ function _stageIsMobile(stageId, stages) {
   return /art[- ]car/i.test(String(stageId || "")) || !!(st && /art[- ]car/i.test(st.name || ""));
 }
 function _calibStages(cfg) {
-  var ds = _attendedDataSets()[cfg.id] || {};
+  var ds = _setSets()[cfg.id] || {};
   var active = window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id;
   var stages = ds.stages || (active ? window.STAGES : null) || [];
   var artists = ds.artists || (active ? window.ARTISTS : null) || [];
@@ -2475,7 +2482,7 @@ function _setPersonWeekend(cfg, evidence) {
   var chosen = typeof chosenWeekend === "function" ? chosenWeekend(cfg) : null;
   if (chosen) return chosen;
   var saved = new Set(_savedSetIds(cfg.id));
-  var ds = _attendedDataSets()[cfg.id] || {};
+  var ds = _setSets()[cfg.id] || {};
   for (var a of ds.artists || []) if (saved.has(a.id)) {
     if (a.weekend === "W2") w2++;else if (a.weekend === "W1") w1++;
   }
@@ -2605,18 +2612,19 @@ function SetTrackingWatcher() {
       clearInterval(t);
     };
   }, []);
-  var cfg = window.FESTIVAL_CONFIG;
+  var practice = practiceWalkRunning() ? practiceWalkSet() : null;
+  var cfg = practice ? practice.config : window.FESTIVAL_CONFIG;
   var fid = cfg && cfg.id;
   var pref = !!fid && getSetTracking(fid) === "on";
   var locked = !!fid && setTrackLockedConsent(fid);
   var visible = document.visibilityState !== "hidden";
   var elig = setTrackEligibility(cfg, Date.now());
-  var leadIn = native && pref && setTrackLeadIn(cfg, (window._DATA_SETS && window._DATA_SETS[fid] || {}).artists || window.ARTISTS || [], Date.now());
+  var leadIn = native && pref && setTrackLeadIn(cfg, (_setSets()[fid] || {}).artists || window.ARTISTS || [], Date.now());
   React.useEffect(() => {
     var P = _setTrackNative();
     if (!P || !visible) return;
     var alive = true;
-    var ds = window._DATA_SETS && window._DATA_SETS[fid];
+    var ds = _setSets()[fid];
     var want = pref && fid && (elig === "live" || leadIn) && locked;
     var arm = () => {
       P.arm({
@@ -2680,7 +2688,7 @@ function SetTrackingWatcher() {
       } catch {}
     };
   }, [run, fid, bsActive]);
-  return null;
+  return React.createElement(YourWeekendLinkSheet, null);
 }
 function _artistStartMs(artist) {
   return _wallMs(artistDayDate(artist), artist && artist.start, FESTIVAL_CONFIG && FESTIVAL_CONFIG.tz);
@@ -4483,6 +4491,9 @@ function SetTrackingCard() {
   }), calibrating && React.createElement(StageCalibrateSheet, {
     cfg: cfg,
     onClose: () => setCalibrating(false)
+  }), yourWeekendEnabled() && React.createElement(PracticeWalkRow, {
+    btn: btn,
+    body: body
   }));
 }
 function SetTrackBatteryTest({
@@ -4671,7 +4682,7 @@ var _SET_EVIDENCE_WORD = {
 };
 function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
   if (!cfg || !cfg.id) return [];
-  var ds = _attendedDataSets()[cfg.id] || {};
+  var ds = _setSets()[cfg.id] || {};
   var artists = ds.artists || (window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id === cfg.id ? window.ARTISTS : []) || [];
   var iv = setTrackEvidence(cfg);
   var kept = getSetSummary(cfg.id) || {};
@@ -4710,6 +4721,540 @@ function yourWeekendEnabled() {
   } catch {
     return false;
   }
+}
+var _yourWeekendAsk = false;
+function yourWeekendApplyUrl(rawUrl) {
+  var v = null;
+  try {
+    var u = new URL(rawUrl || "", "capacitor://localhost");
+    v = new URLSearchParams(u.search || (u.hash.startsWith("#?") ? u.hash.slice(1) : "")).get("yourWeekend");
+  } catch {}
+  if (v !== "1" && v !== "0") return null;
+  try {
+    if (v === "1") localStorage.setItem(YOUR_WEEKEND_FLAG_KEY, "on");else localStorage.removeItem(YOUR_WEEKEND_FLAG_KEY);
+  } catch {}
+  _yourWeekendAsk = v === "1";
+  try {
+    window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
+  } catch {}
+  return v === "1";
+}
+try {
+  yourWeekendApplyUrl(window.location.href);
+  if (window.Capacitor?.isNativePlatform?.()) {
+    var capApp = window.Capacitor.Plugins?.App;
+    if (!sessionStorage.getItem("plursky_tester_link_read")) {
+      sessionStorage.setItem("plursky_tester_link_read", "1");
+      Promise.resolve(capApp?.getLaunchUrl?.()).then(r => r?.url && yourWeekendApplyUrl(r.url)).catch(() => {});
+    }
+    Promise.resolve(capApp?.addListener?.("appUrlOpen", ({
+      url
+    }) => {
+      yourWeekendApplyUrl(url);
+    })).catch(() => {});
+  }
+} catch {}
+var PRACTICE_WALK_ID = "practice-walk";
+var PRACTICE_WALK_KEY = "plursky_set_practice_v1";
+var PRACTICE_STAGES = [["a", "Stage A"], ["b", "Stage B"], ["c", "Stage C"]];
+var PRACTICE_MIN_APART_M = 90;
+var PRACTICE_LEAD_MIN = 5;
+var PRACTICE_SETS = [{
+  id: "practice-1",
+  name: "Practice set 1",
+  stage: "a",
+  off: 0,
+  len: 30,
+  want: [26, 30],
+  todo: "Be at Stage A for all of it."
+}, {
+  id: "practice-2",
+  name: "Practice set 2",
+  stage: "b",
+  off: 35,
+  len: 30,
+  want: [10, 20],
+  todo: "Walk to Stage B. Leave after 15 minutes."
+}, {
+  id: "practice-3",
+  name: "Practice set 3",
+  stage: "c",
+  off: 70,
+  len: 20,
+  want: null,
+  todo: "Walk past Stage C. Stop for 1 minute, then go."
+}, {
+  id: "practice-4",
+  name: "Practice set 4",
+  stage: "a",
+  off: 95,
+  len: 30,
+  want: [15, 25],
+  todo: "Get to Stage A 10 minutes late. Stay to the end."
+}];
+function _practiceRead() {
+  var p = _readJsonStore(PRACTICE_WALK_KEY);
+  var last = PRACTICE_SETS[PRACTICE_SETS.length - 1];
+  if (typeof p.startMs === "number" && Date.now() > p.startMs + (last.off + last.len) * 60000 + SET_RETAIN_MS) {
+    practiceWalkClear();
+    return {
+      spots: {}
+    };
+  }
+  return {
+    ...p,
+    spots: p.spots && typeof p.spots === "object" ? p.spots : {}
+  };
+}
+function _practiceWrite(p) {
+  try {
+    localStorage.setItem(PRACTICE_WALK_KEY, JSON.stringify(p));
+  } catch {
+    return false;
+  }
+  try {
+    window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
+  } catch {}
+  return true;
+}
+function practiceWalkClear() {
+  try {
+    localStorage.removeItem(PRACTICE_WALK_KEY);
+  } catch {}
+  clearSetTrack(PRACTICE_WALK_ID);
+  setSetTracking(false, PRACTICE_WALK_ID);
+  for (var key of [SET_MANUAL_STORE_KEY, SET_TRACK_PREF_KEY]) {
+    var all = _readJsonStore(key);
+    delete all[PRACTICE_WALK_ID];
+    try {
+      localStorage.setItem(key, JSON.stringify(all));
+    } catch {}
+  }
+  try {
+    window.dispatchEvent(new CustomEvent(SET_TRACK_EVENT));
+  } catch {}
+}
+function _practiceClockMin(ms, tz) {
+  var [h, m] = new Intl.DateTimeFormat("en-GB", {
+    timeZone: tz,
+    hour: "2-digit",
+    minute: "2-digit",
+    hourCycle: "h23"
+  }).format(new Date(ms)).split(":").map(Number);
+  return h * 60 + m;
+}
+function practiceWalkSet() {
+  var p = null;
+  try {
+    p = localStorage.getItem(PRACTICE_WALK_KEY) ? _practiceRead() : null;
+  } catch {}
+  if (!p || typeof p.startMs !== "number" || PRACTICE_STAGES.some(([id]) => !p.spots[id])) return null;
+  var tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
+  var hhmm = ms => nightMinToHHMM(_practiceClockMin(ms, tz));
+  var min = _practiceClockMin(p.startMs, tz);
+  var mid = p.startMs - (min < 480 ? min + 1440 : min) * 60000;
+  var md = new Intl.DateTimeFormat("en-US", {
+    timeZone: tz,
+    month: "numeric",
+    day: "numeric"
+  }).format(new Date(mid)).split("/").map(Number);
+  var at = off => p.startMs + off * 60000;
+  var last = PRACTICE_SETS[PRACTICE_SETS.length - 1];
+  return {
+    config: {
+      id: PRACTICE_WALK_ID,
+      name: "Practice walk",
+      shortName: "Practice walk",
+      tz,
+      startMs: at(-PRACTICE_LEAD_MIN - 1),
+      endMs: at(last.off + last.len + 10),
+      dayDates: {
+        1: {
+          midnightUtc: mid,
+          m: md[0] - 1,
+          d: md[1],
+          short: "TODAY"
+        }
+      },
+      gpsAnchors: PRACTICE_STAGES.map(([id]) => ({
+        stageId: id,
+        lat: p.spots[id].lat,
+        lng: p.spots[id].lng,
+        src: "osm"
+      }))
+    },
+    stages: PRACTICE_STAGES.map(([id, name]) => ({
+      id,
+      name,
+      short: name
+    })),
+    artists: PRACTICE_SETS.map(s => ({
+      id: s.id,
+      name: s.name,
+      day: 1,
+      stage: s.stage,
+      start: hhmm(at(s.off)),
+      end: hhmm(at(s.off + s.len))
+    }))
+  };
+}
+function practiceWalkRunning(nowMs = Date.now()) {
+  var p = practiceWalkSet();
+  return !!p && getSetTracking(PRACTICE_WALK_ID) === "on" && nowMs <= p.config.endMs;
+}
+async function practiceWalkPlace(stageId) {
+  var fix = await _foregroundFix();
+  if (!fix || fix.hidden) return {
+    status: "none"
+  };
+  if (fix.denied) return {
+    status: "denied"
+  };
+  if (!(fix.accuracy <= STAGE_CALIB.maxAccM)) return {
+    status: "coarse"
+  };
+  var p = _practiceRead();
+  for (var [id, name] of PRACTICE_STAGES) {
+    var s = id !== stageId && p.spots[id];
+    var m = s ? Math.round(_haversineMeters(fix.lat, fix.lng, s.lat, s.lng)) : Infinity;
+    if (m < PRACTICE_MIN_APART_M) return {
+      status: "close",
+      name,
+      more: PRACTICE_MIN_APART_M - m
+    };
+  }
+  return {
+    status: _practiceWrite({
+      spots: {
+        ...p.spots,
+        [stageId]: {
+          lat: fix.lat,
+          lng: fix.lng
+        }
+      }
+    }) ? "placed" : "none"
+  };
+}
+function practiceWalkStart(nowMs = Date.now()) {
+  var p = _practiceRead();
+  if (PRACTICE_STAGES.some(([id]) => !p.spots[id])) return false;
+  var M = 60000,
+    last = PRACTICE_SETS[PRACTICE_SETS.length - 1];
+  var startMs = Math.ceil(nowMs / M) * M + PRACTICE_LEAD_MIN * M;
+  var min = _practiceClockMin(startMs, Intl.DateTimeFormat().resolvedOptions().timeZone);
+  if (min < 480 && min + last.off + last.len > 480) startMs += (480 - min) * M;
+  clearSetTrack(PRACTICE_WALK_ID);
+  if (!_practiceWrite({
+    spots: p.spots,
+    startMs
+  })) return false;
+  setSetTracking(true, PRACTICE_WALK_ID);
+  return true;
+}
+function practiceWalkResults(nowMs = Date.now()) {
+  var p = practiceWalkSet();
+  if (!p) return [];
+  return PRACTICE_SETS.map((s, i) => {
+    var a = p.artists[i],
+      v = setTrackVerdict(a, p.config),
+      w = attendSetWindowMs(a, p.config, []);
+    var caught = !!(v && v.caught),
+      min = v && v.minutes != null ? v.minutes : 0;
+    var over = !!w && nowMs > w.endMs;
+    var ok = s.want ? caught && min >= s.want[0] && min <= s.want[1] : !caught;
+    return {
+      ...s,
+      start: a.start,
+      end: a.end,
+      over,
+      ok,
+      min,
+      said: caught ? v.label : min ? `Walk-by, ${min} min` : "Nothing",
+      receipt: caught ? v.receipt : ""
+    };
+  });
+}
+function practiceWalkReport() {
+  var rs = practiceWalkResults();
+  return ["Plursky practice walk", _setTrackNative() ? "iPhone app" : "Website", ...rs.map(r => `${r.ok ? "OK" : r.over ? "WRONG" : "NOT OVER"} · ${r.name} (${fmt12(r.start)} to ${fmt12(r.end)}, Stage ${r.stage.toUpperCase()}) · asked: ${r.todo} · phone said: ${[r.said, r.receipt].filter(Boolean).join(", ")}`), "Battery at the start: __%  at the end: __%", "Did the phone stay locked the whole time? __"].join("\n");
+}
+var _PRACTICE_NOTE = {
+  placed: "Placed.",
+  denied: "Location is off for Plursky. Turn it on in Settings, then try again.",
+  coarse: "The location isn't sharp enough yet. Step into the open, wait a moment and try again.",
+  none: "No location came in. Keep Plursky open and try again."
+};
+function PracticeWalkSheet({
+  onClose
+}) {
+  var [, bump] = React.useReducer(x => x + 1, 0);
+  var [busy, setBusy] = React.useState(null);
+  var [note, setNote] = React.useState(null);
+  var [weekend, setWeekend] = React.useState(false);
+  var [copied, setCopied] = React.useState(false);
+  React.useEffect(() => {
+    window.addEventListener(SET_TRACK_EVENT, bump);
+    var t = setInterval(bump, 30000);
+    return () => {
+      window.removeEventListener(SET_TRACK_EVENT, bump);
+      clearInterval(t);
+    };
+  }, []);
+  var set = practiceWalkSet();
+  var spots = _practiceRead().spots;
+  var ready = PRACTICE_STAGES.every(([id]) => spots[id]);
+  var native = !!_setTrackNative();
+  var body = {
+    fontSize: 14,
+    color: "var(--ink-2)",
+    lineHeight: 1.43,
+    marginBottom: 12
+  };
+  var place = async id => {
+    setBusy(id);
+    setNote(null);
+    var r = await practiceWalkPlace(id);
+    setBusy(null);
+    setNote({
+      id,
+      ...r
+    });
+  };
+  var copy = async () => {
+    try {
+      await navigator.clipboard.writeText(practiceWalkReport());
+      setCopied(true);
+    } catch {
+      setCopied("no");
+    }
+  };
+  if (weekend && set) return React.createElement(YourWeekendSheet, {
+    cfg: set.config,
+    onClose: () => setWeekend(false)
+  });
+  if (!set) return React.createElement(FieldSheet, {
+    title: "Practice walk",
+    eyebrow: "FOR TESTERS",
+    onClose: onClose,
+    footer: React.createElement("button", {
+      "data-practice-start": true,
+      className: "duo-btn",
+      disabled: !ready,
+      onClick: () => practiceWalkStart(),
+      style: {
+        width: "100%",
+        minHeight: 48,
+        background: ready ? "var(--acc)" : "var(--s3)",
+        color: ready ? "var(--on-acc)" : "var(--ink-2)"
+      }
+    }, ready ? "Start in 5 minutes" : "Place all three stages first")
+  }, React.createElement("div", {
+    style: body
+  }, "Go to an open park. Put three pretend stages at least 130 steps apart, then walk a festival that takes about two hours."), PRACTICE_STAGES.map(([id, name]) => React.createElement("div", {
+    key: id,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 12,
+      minHeight: 56,
+      borderBottom: "1px solid var(--line)"
+    }
+  }, React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, React.createElement("div", {
+    style: {
+      fontSize: 15,
+      fontWeight: 650
+    }
+  }, name), React.createElement("div", {
+    "data-practice-state": id,
+    className: "duo-data-s duo-ink3"
+  }, spots[id] ? "Placed" : "Stand where you want it"), note && note.id === id && note.status !== "placed" && React.createElement("div", {
+    "data-practice-note": true,
+    role: "status",
+    style: {
+      fontSize: 13,
+      color: "var(--ink-2)",
+      margin: "4px 0 8px"
+    }
+  }, note.status === "close" ? `Too close to ${note.name}. Walk about ${note.more} meters further.` : _PRACTICE_NOTE[note.status])), React.createElement("button", {
+    className: "duo-chip",
+    "data-practice-place": id,
+    disabled: !!busy,
+    onClick: () => place(id)
+  }, React.createElement("span", null, busy === id ? "Checking…" : spots[id] ? "Move here" : "I'm here")))), React.createElement("div", {
+    "data-practice-consent": true,
+    style: {
+      ...body,
+      marginTop: 14
+    }
+  }, React.createElement("b", {
+    style: {
+      color: "var(--ink)"
+    }
+  }, "What starting does:"), " it notes which pretend stage you're at and when, during these four sets", native ? ", with the screen locked too. Your exact location is kept on this phone until Plursky turns it into stage times, then deleted" : ", while Plursky is open", ". The three spots stay on this phone and are never sent. Delete the walk to remove everything; it goes by itself after 30 days."));
+  var rs = practiceWalkResults();
+  var over = rs.every(r => r.over);
+  var good = rs.filter(r => r.over && r.ok).length;
+  return React.createElement(FieldSheet, {
+    title: "Practice walk",
+    eyebrow: "FOR TESTERS",
+    onClose: onClose
+  }, React.createElement("div", {
+    "data-practice-status": true,
+    style: body
+  }, over ? `Done. ${good} of ${rs.length} sets came out right.` : native ? "Do each step at its time. Lock the phone and keep it in your pocket. Open Plursky again after the last set." : "Do each step at its time, with Plursky open on the screen. The website stops counting when the phone locks."), rs.map(r => React.createElement("div", {
+    key: r.id,
+    "data-practice-set": r.id,
+    "data-practice-ok": r.over ? String(r.ok) : "waiting",
+    style: {
+      padding: "10px 0",
+      borderBottom: "1px solid var(--line)"
+    }
+  }, React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 12,
+      alignItems: "baseline"
+    }
+  }, React.createElement("div", {
+    style: {
+      flex: 1,
+      minWidth: 0,
+      fontSize: 15,
+      fontWeight: 650
+    }
+  }, fmt12(r.start), " to ", fmt12(r.end)), r.over && React.createElement("span", {
+    className: "duo-data-s",
+    style: {
+      color: r.ok ? "var(--acc-ink)" : "var(--ink)",
+      fontWeight: 650
+    }
+  }, r.ok ? "Right" : "Not right")), React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--ink-2)",
+      lineHeight: 1.43
+    }
+  }, r.todo), r.over && React.createElement("div", {
+    "data-practice-said": true,
+    className: "duo-data-s",
+    style: {
+      color: "var(--ink)",
+      marginTop: 2
+    }
+  }, "Phone said: ", [r.said, r.receipt].filter(Boolean).join(" · ")))), React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 8,
+      flexWrap: "wrap",
+      marginTop: 16
+    }
+  }, over && React.createElement("button", {
+    className: "duo-chip",
+    "data-practice-copy": true,
+    onClick: copy
+  }, React.createElement("span", null, copied === "no" ? "Couldn't copy" : copied ? "Copied" : "Copy results")), React.createElement("button", {
+    className: "duo-chip",
+    "data-practice-weekend": true,
+    onClick: () => setWeekend(true)
+  }, React.createElement("span", null, "See it in Your weekend")), React.createElement("button", {
+    className: "duo-chip",
+    "data-practice-clear": true,
+    onClick: () => {
+      practiceWalkClear();
+      setNote(null);
+      setCopied(false);
+    }
+  }, React.createElement("span", null, "Delete this walk"))));
+}
+function PracticeWalkRow({
+  btn,
+  body
+}) {
+  var [open, setOpen] = React.useState(false);
+  var running = practiceWalkRunning();
+  return React.createElement("div", {
+    "data-practice-row": true,
+    style: {
+      marginTop: 16,
+      paddingTop: 14,
+      borderTop: "1px solid var(--line)"
+    }
+  }, React.createElement("div", {
+    className: "duo-label",
+    style: {
+      color: "var(--ink-3)",
+      marginBottom: 6
+    }
+  }, "FOR TESTERS"), React.createElement("div", {
+    style: body
+  }, running ? "A practice walk is under way." : "Try set tracking without a festival: a two-hour walk around a park."), React.createElement("button", {
+    "data-practice-open": true,
+    onClick: () => setOpen(true),
+    style: btn(false)
+  }, running ? "Open the walk" : "Practice walk"), open && React.createElement(PracticeWalkSheet, {
+    onClose: () => setOpen(false)
+  }));
+}
+function YourWeekendLinkSheet() {
+  var [, bump] = React.useReducer(x => x + 1, 0);
+  var [walk, setWalk] = React.useState(false);
+  if (walk) return React.createElement(PracticeWalkSheet, {
+    onClose: () => setWalk(false)
+  });
+  if (!_yourWeekendAsk || !yourWeekendEnabled()) return null;
+  var close = () => {
+    _yourWeekendAsk = false;
+    bump();
+  };
+  return React.createElement(FieldSheet, {
+    title: "Your weekend is on",
+    eyebrow: "FOR TESTERS",
+    onClose: close,
+    footer: React.createElement("div", {
+      style: {
+        display: "flex",
+        gap: 8
+      }
+    }, React.createElement("button", {
+      "data-tester-walk": true,
+      className: "duo-btn",
+      onClick: () => {
+        close();
+        setWalk(true);
+      },
+      style: {
+        flex: 1,
+        minHeight: 48,
+        background: "var(--acc)",
+        color: "var(--on-acc)"
+      }
+    }, "Practice walk"), React.createElement("button", {
+      "data-tester-done": true,
+      className: "duo-btn",
+      onClick: close,
+      style: {
+        flex: 1,
+        minHeight: 48,
+        background: "var(--s3)",
+        color: "var(--ink)"
+      }
+    }, "Done"))
+  }, React.createElement("div", {
+    "data-tester-on": true,
+    style: {
+      fontSize: 15,
+      color: "var(--ink-2)",
+      lineHeight: 1.5
+    }
+  }, "It's on for this phone only, and nothing is counting yet. At a festival, open Me, then Settings, and turn on set tracking. Afterwards, tap Your weekend there. To try it before then, take a practice walk."));
+}
+function setTrackNeedsWatcher() {
+  return getSetTracking() === "on" || practiceWalkRunning() || _yourWeekendAsk;
 }
 function yourWeekendNights(rows, cfg) {
   var nights = new Map();
@@ -4819,7 +5364,7 @@ function YourWeekendSheet({
   }, []);
   var rows = setReviewRows(cfg);
   var nights = yourWeekendNights(rows, cfg);
-  var stages = (_attendedDataSets()[cfg.id] || {}).stages || window.STAGES || [];
+  var stages = (_setSets()[cfg.id] || {}).stages || window.STAGES || [];
   if (open) {
     var a = rows.find(r => r.a.id === open)?.a;
     if (a) return React.createElement(SetCorrectionSheet, {
@@ -5052,7 +5597,7 @@ function SetReviewSheet({
     return () => window.removeEventListener(SET_TRACK_EVENT, bump);
   }, []);
   var rows = setReviewRows(cfg);
-  var stages = (_attendedDataSets()[cfg.id] || {}).stages || window.STAGES || [];
+  var stages = (_setSets()[cfg.id] || {}).stages || window.STAGES || [];
   if (open) {
     var a = rows.find(r => r.a.id === open)?.a;
     if (a) return React.createElement(SetCorrectionSheet, {
@@ -5135,7 +5680,7 @@ function SetAttendanceRow({
   }, []);
   var cfg = window.FESTIVAL_CONFIG;
   if (!a || !cfg || !cfg.id || !a.stage) return null;
-  var stages = (_attendedDataSets()[cfg.id] || {}).stages || window.STAGES || [];
+  var stages = (_setSets()[cfg.id] || {}).stages || window.STAGES || [];
   var mobile = _stageIsMobile(a.stage, stages);
   var phase = typeof _festivalPhase === "function" ? _festivalPhase({
     config: cfg

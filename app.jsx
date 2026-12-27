@@ -1529,8 +1529,9 @@ function App() {
           before any festival is chosen, never mounts it. */}
       {state.tab !== "landing" && window.NowPlayingBar && React.createElement(window.NowPlayingBar)}
       <BatterySaverToast />
-      {/* Opt-in set tracking (off until accepted in Me); renders nothing. */}
-      {state.tab !== "landing" && <SetTrackingWatcher />}
+      {/* Opt-in set tracking (off until accepted in Me). General Home mounts it
+          only for a phone that already said yes for the active festival. */}
+      {(state.tab !== "landing" || setTrackNeedsWatcher()) && <SetTrackingWatcher />}
     </IOSDevice>
   );
 }

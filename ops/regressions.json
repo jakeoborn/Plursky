@@ -259,6 +259,7 @@
   {"id": "minutes-vs-times", "commit": "this change", "what": "a set showed about 25 of 65 min beside times covering all 65, when the phone had just lost sight of you", "guards": ["test:test-your-weekend"]},
   {"id": "receipt-nothing", "commit": "this change", "what": "a month later a full set said nothing on this phone placed you there", "guards": ["test:test-your-weekend"]},
   {"id": "were-you-here-unmeasured", "commit": "this change", "what": "at a festival with no measured stages, a set never asked \"Were you here?\", so it could not be marked", "guards": ["test:test-your-weekend"]},
+  {"id": "track-cold-launch", "commit": "this change", "what": "opening the iPhone app from cold lands on General Home, where set tracking neither started nor picked up what the locked phone had saved", "guards": ["test:test-practice-walk"]},
   {"id": "plan-link-preview", "commit": "this change", "what": "a shared plan link previewed as \"A festival plan\" with no festival name or picture", "guards": ["test:test-plan-share-stage1"]},
   {"id": "past-namesake-link", "commit": "this change", "what": "a past festival page linked \"Ø [Phase]\" to another act called Phase", "guards": ["test:test-past-pages"]},
   {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]},

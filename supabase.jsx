@@ -1238,7 +1238,7 @@ const _STORAGE_KEY_CLASSES = {
   // with lat/lng) never leave the phone; only chrome.jsx reads them. Globs, so
   // this file never names their keys. The verdicts they produce are exported
   // through plursky_attended_v2.
-  device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
+  device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_set_practice_*", "plursky_stage_calib_*"],
   cache: [
     "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
     "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",

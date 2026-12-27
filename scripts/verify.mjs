@@ -3477,6 +3477,21 @@ for (const [script, label] of [
   }
 }
 
+// ── Practice walk ─────────────────────────────────────────────────────────
+// Testers' link and pretend festival: nobody else sees it, a locked phone
+// times all four sets, and the spots never leave the phone.
+{
+  console.log("▸ Practice walk — testers only, times a locked phone, leaves no place behind");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-practice-walk.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`practice walk failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Lineup's first day ────────────────────────────────────────────────────
 // Before a day split is out, Lineup opens on a day that has acts, or on TBA.
 {
