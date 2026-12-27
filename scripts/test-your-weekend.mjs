@@ -13,6 +13,10 @@
 //   3b. Your own times: the first and last evidence at the stage inside the set,
 //       in festival time; your answer alone invents none.
 //   5. Nothing says "Missed", and nothing carries a place.
+//   5b. The faults a full-weekend rehearsal found (scripts/field/weekend-rehearsal.mjs):
+//       minutes with an unseen stretch say "At least"; a Weekend 2 set keeps
+//       its dates once the runs are deleted; a set only your answer places
+//       takes the weekend you went to, or no date at all.
 //   6. Mutations: each rule nudged in the compiled source must fail a check.
 import vm from "node:vm";
 import { readFileSync, readdirSync } from "node:fs";
@@ -162,6 +166,31 @@ function run(S) {
   const json = JSON.stringify(nights);
   check(!/Missed/i.test(json), "nothing says Missed");
   check(!/"(lat|lng|latitude|longitude|accuracy)":/.test(json), "nothing carries a place");
+
+  // ── 5b. An unseen stretch: a floor, not an estimate ──
+  const lab = (iv2, a) => S.attendanceVerdictLabel(S.attendanceVerdict(a, iv2, cfg));
+  const holed = merge(runsAt("main", at(MID1, 20, 0), at(MID1, 20, 12)), runsAt("main", at(MID1, 20, 44), at(MID1, 21, 0)));
+  check(lab(holed, ACTS.full) === "At least 25 of 60 min", `28 minutes seen at both ends says At least (${lab(holed, ACTS.full)})`);
+  const away = merge(holed, runsAt("side", at(MID1, 20, 20), at(MID1, 20, 35)));
+  check(lab(away, ACTS.full) === "≈ 30 of 60 min", `the same minutes with the middle at another stage stay an estimate (${lab(away, ACTS.full)})`);
+
+  // ── 5b. Two weekends, then a month later ──
+  const W = 7 * 24 * H, WK2 = MID1 + W;
+  const two2 = { ...cfg, id: "two-week-fixture", weekendStartMs: { W1: MID1, W2: WK2 }, startMs: MID1 + 12 * H, endMs: WK2 + 50 * H,
+    gpsAnchors: [{ stageId: "main", lat: 30.267, lng: -97.773, src: "osm" }] };
+  const A2 = [{ ...ACTS.full }, { ...ACTS.hand }];
+  S._DATA_SETS[two2.id] = { config: two2, artists: A2, stages: [] };
+  const labels = () => S.yourWeekendNights(S.setReviewRows(two2), two2).map(n => `${n.label}:${n.sets.map(s => s.id).join("+")}`).join(" | ");
+  S.setSetManual(two2.id, "hand", "full");
+  check(labels() === "SAT:hand", `an answer alone, weekend unknown: the day with no date (${labels()})`);
+  S.localStorage.setItem("plursky_set_intervals_v1", JSON.stringify({ [two2.id]: { last: null, runs: { main: [{ from: at(WK2, 20, 0), to: at(WK2, 21, 0), src: "gps" }] } } }));
+  check(labels() === "Fri, Oct 9:full | Sat, Oct 10:hand", `seen on Weekend 2, so the answer is Weekend 2's too (${labels()})`);
+  S.setTrackRetain(two2.endMs + 31 * 24 * H, { [two2.id]: S._DATA_SETS[two2.id] });
+  check(S.localStorage.getItem("plursky_set_intervals_v1") === "{}", "positive control: the runs are gone after 30 days");
+  check(/^Fri, Oct 9:full/.test(labels()), `a month later the set is still on Weekend 2 (${labels()})`);
+  const old = S.yourWeekendNights(S.setReviewRows(two2), two2)[0].sets[0];
+  check(old.youText === "Start to finish", `a month later the receipt speaks, not "nothing on this phone" (${old.youText})`);
+  delete S._DATA_SETS[two2.id];
   return { checks, failed, fails };
 }
 
@@ -171,6 +200,12 @@ const src = readFileSync(join(ROOT, "chrome.jsx"), "utf8");
 const sheet = src.slice(src.indexOf("function YourWeekendSheet"), src.indexOf("// One set: what the evidence says"));
 const noMissed = !/Missed/.test(sheet.replace(/\/\/.*$/gm, ""));
 if (!noMissed) console.log("  ✗  the Your weekend sheet says Missed");
+// Most festivals have no measured stage. There a location can't answer, so your
+// own answer is the only way into this sheet, and the row must still offer it.
+const row = src.slice(src.indexOf("function SetAttendanceRow"), src.indexOf("function _syncNativeAppearance"));
+const byHand = /const byHand = !mobile && setTrackEligibility\(cfg, Date\.now\(\)\) === "no-stages";/.test(row)
+  && /const elig = mobile \|\| byHand \?/.test(row) && /const live = !byHand && /.test(row);
+if (!byHand) console.log("  ✗  \"Were you here?\" is not offered where no stage is measured");
 
 // ── 6. Mutations ──
 const MUT = [
@@ -185,6 +220,10 @@ const MUT = [
   ["fromMs: Math.min(...youTimes.map(t => t[0]))", "fromMs: youTimes[0][0]"],
   ["var inSet = e => !w || (", "var inSet = e => true || ("],
   [': "Your times: nothing on this phone";', ': (w ? `You: ${_setClock(w.startMs, cfg)} to ${_setClock(w.endMs, cfg)}` : "Your times: nothing on this phone");'],
+  // Rehearsal faults: the weekend dropped from the receipt, a guessed date, the old month-later line.
+  ["if (wk) row.weekend = wk;", ""],
+  ["if (w1 !== w2) return w2 > w1 ? \"W2\" : \"W1\";\n", "if (true) return \"W1\";\n"],
+  ["verdict && verdict.kept ? verdict.receipt", "false ? verdict.receipt"],
 ];
 let caught = 0, mutFail = 0;
 for (const [from, to] of MUT) {
@@ -194,6 +233,6 @@ for (const [from, to] of MUT) {
   try { r = run(load(CHROME.replace(from, to))).failed; } catch { r = 1; }
   if (r > 0) caught++; else { mutFail++; console.log(`  ✗  mutation survived: ${from} → ${to}`); }
 }
-const failed = base.failed + mutFail + (noMissed ? 0 : 1);
+const failed = base.failed + mutFail + (noMissed ? 0 : 1) + (byHand ? 0 : 1);
 console.log(`${failed ? "✗" : "✓"} your weekend: ${base.checks - base.failed}/${base.checks} checks, ${caught}/${MUT.length} mutations caught`);
 process.exit(failed ? 1 : 0);

@@ -164,7 +164,7 @@ const MUT = [
   ["chrome", "delete runs[fid];", ""],
   ["chrome", "delete calib[fid];", ""],
   ["chrome", "|| !Array.isArray(ds.artists)", ""],
-  ["chrome", "for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];", "Object.assign(row, v);"],
+  ["chrome", "for (var _k3 of _SET_SUMMARY_FIELDS) if (v[_k3] !== undefined) row[_k3] = v[_k3];", "Object.assign(row, v);"],
   ["chrome", "if (kept && kept[a.id]) {", "if (false) {"],
   ["chrome", "delete kept[festivalId];", ""],
   ["chrome", "!kept[a.id] && !attended.has(a.id)", "!attended.has(a.id)"],

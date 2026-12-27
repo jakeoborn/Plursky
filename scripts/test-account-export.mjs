@@ -48,7 +48,7 @@ check(unresolved.length === 0, `every localStorage read/write in the source reso
 
 // Never exported, whatever a rule says: credentials, other people, and set
 // tracking's location evidence (test-set-tracking.mjs: only chrome.jsx reads it).
-const NEVER = /token|refresh|pkce|verifier|salt|(^|_)code$|^msg_|^status_(?!me$)|blocked|^plursky_set_(intervals|taps|manual)_|^plursky_stage_calib_/;
+const NEVER = /token|refresh|pkce|verifier|salt|(^|_)code$|^msg_|^status_(?!me$)|blocked|^plursky_set_(intervals|taps|manual|practice)_|^plursky_stage_calib_/;
 
 function load(src) {
   const store = new Map();

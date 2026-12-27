@@ -79,7 +79,7 @@ const lineup = [
 function windowsOn(src) {
   const ctx = ctxFor();
   vm.runInContext(src, ctx, { filename: "build/data.js" });
-  return vm.runInContext("({ setTrackWindows, attendTimeClass, ATTEND_GRACE_MS })", ctx);
+  return vm.runInContext("({ setTrackWindows, setTrackLeadIn, SET_TRACK_LEAD_MS, attendTimeClass, ATTEND_GRACE_MS })", ctx);
 }
 {
   const S = windowsOn(DATA);
@@ -93,6 +93,13 @@ function windowsOn(src) {
   check(w[1] && w[1].from === d2s && w[1].to === d2e, "day 2 window = its one timed set ± grace; the TBA act adds nothing");
   check(S.setTrackWindows(cfg, lineup, MID + 30 * H).length === 1, "windows that ended before now are dropped");
   check(S.setTrackWindows(cfg, [lineup[4]]).length === 0, "no timed sets → no windows (the session never holds a fix)");
+  // Opened on the way in, before the gates (12:00 here), then locked: the
+  // first set is 18:00, so from 6 h before it the session may start.
+  const late = { ...cfg, startMs: MID + 17 * H };
+  check(S.setTrackLeadIn(late, lineup, MID + 13 * H) === true, "5 h before the first set, gates still shut: the session may start");
+  check(S.setTrackLeadIn(late, lineup, MID + 10 * H) === false, "8 h before the first set: not yet");
+  check(S.setTrackLeadIn({ ...late, gpsAnchors: [] }, lineup, MID + 13 * H) === false, "no measured stage: never");
+  check(S.SET_TRACK_LEAD_MS === 6 * H && /leadMs: Double = 6 \* 3600 \* 1000/.test(readFileSync(join(ROOT, "ios/App/App/SetTrackPlugin.swift"), "utf8")), "the page's lead is the plugin's lead");
   const mut = DATA.replace("from: s - ATTEND_GRACE_MS", "from: s - 4 * ATTEND_GRACE_MS");
   const caught = mut !== DATA && (() => { const W2 = windowsOn(mut).setTrackWindows(cfg, lineup); return !(W2[0] && W2[0].from === d1s); })();
   check(caught, "mutation: widening the grace moves the window and is caught");
@@ -212,10 +219,10 @@ const CSRC = code(readFileSync(join(ROOT, "chrome.jsx"), "utf8"));
 const watcher = (CSRC.match(/function SetTrackingWatcher\(\)[\s\S]*?\n}\n/) || [""])[0];
 check(/if \(!P \|\| !visible\) return;/.test(watcher), "the plugin is armed only while the page is visible");
 check(!/visibilitychange[^\n]*disarm|hidden[^\n]*disarm/.test(watcher), "a hide never disarms");
-check(/pref && fid && elig === "live"/.test(watcher) && /P\.disarm\(\)/.test(watcher), "armed only when on and live; disarmed otherwise");
+check(/pref && fid && \(elig === "live" \|\| leadIn\)/.test(watcher) && /P\.disarm\(\)/.test(watcher), "armed only when on and live; disarmed otherwise");
 check(/!\(native && _setTrackNativeOn\)/.test(watcher), "no second GPS watch while the native session runs");
 // Re-consent: only a yes given under the screen-locked consent arms the session.
-check(/const want = pref && fid && elig === "live" && locked;/.test(watcher) && /const locked = !!fid && setTrackLockedConsent\(fid\)/.test(watcher), "the session arms only on a yes stamped under the screen-locked consent");
+check(/const want = pref && fid && \(elig === "live" \|\| leadIn\) && locked;/.test(watcher) && /const locked = !!fid && setTrackLockedConsent\(fid\)/.test(watcher), "the session arms only on a yes stamped under the screen-locked consent");
 check(/setInterval\(\(\) => \{\s*setTrackDrainNative\(\)\.then\(\(\) => \{ if \(alive && want && !_setTrackNativeOn\) arm\(\); \}\);/.test(watcher), "while visible and not yet running, the minute poll arms again (a first arm before the 6 h lead or before location was allowed)");
 const setFn = (CSRC.match(/function setSetTracking\([\s\S]*?\n}\n/) || [""])[0];
 check(/if \(on && typeof _setTrackNative === "function" && _setTrackNative\(\)\) locked\[festivalId\] = true;\s*else if \(!on\) delete locked\[festivalId\];/.test(setFn), "a yes in the iPhone app stamps the screen-locked consent; turning off removes it");
