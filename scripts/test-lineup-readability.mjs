@@ -207,6 +207,17 @@ try {
     await ctx.close();
   } catch (err) { check(false, `GRID block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 
+  // Opened cold in GRID on a running night, the current hour is just under the
+  // stage names, not a header's height further down.
+  try {
+    const { ctx, page } = await open({ fid: 'edc-lv-2026', at: '2026-05-17T07:50:00Z', view: 'grid' });
+    await page.waitForFunction(() => !!document.querySelector('[data-grid-scroll]'), null, { timeout: 20000 });
+    await page.waitForTimeout(500);
+    const y = await page.evaluate(() => { const g = document.querySelector('[data-grid-scroll]'); return Math.round(g.querySelector('[data-grid-lead]').offsetHeight + (toNightMin(NOW.time) - GRID_START_MIN) * GRID_PX_PER_MIN - g.scrollTop); });
+    check(y >= 30 && y <= 120, `grid opens with the current hour ${y}px down, expected just under the stage names`);
+    await ctx.close();
+  } catch (err) { check(false, `GRID opening hour threw: ${err.message}`); }
+
   // ── L1: the folded bar keeps the way around ─────────────────────────────
   // Folded (GRID opens folded), the bar still carries List/Grid, My plan and
   // Live and a mini strip with one pill per stage; a pill brings that stage's

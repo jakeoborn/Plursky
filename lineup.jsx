@@ -840,9 +840,12 @@ function LineupScreen({ state, setState }) {
       overRef.current = over;
       const sc = _lineupScroller(), t = topEl(), topWas = topHRef.current, topH = t ? t.offsetHeight : 0;
       topHRef.current = topH;
-      if (t !== top) { if (ro && top) ro.unobserve(top); top = t; if (ro && t) ro.observe(t); }
-      else if (sc && sc.scrollTop > 0) {
-        const at = sc.scrollTop, shift = at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+      const first = t !== top;
+      if (first) { if (ro && top) ro.unobserve(top); top = t; if (ro && t) ro.observe(t); }
+      if (sc && sc.scrollTop > 0) {
+        // GRID scrolls to the hour before this first runs, while the header's
+        // room is still 0: the room it did not know about is added here.
+        const at = sc.scrollTop, shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
         if (shift) { sc.scrollTop = at + shift; ownScrollRef.current += sc.scrollTop - at; }
       }
       placeHeader(false);

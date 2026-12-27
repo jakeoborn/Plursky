@@ -1191,13 +1191,15 @@ function LineupScreen({
         topWas = topHRef.current,
         topH = t ? t.offsetHeight : 0;
       topHRef.current = topH;
-      if (t !== top) {
+      var first = t !== top;
+      if (first) {
         if (ro && top) ro.unobserve(top);
         top = t;
         if (ro && t) ro.observe(t);
-      } else if (sc && sc.scrollTop > 0) {
+      }
+      if (sc && sc.scrollTop > 0) {
         var at = sc.scrollTop,
-          shift = at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+          shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
         if (shift) {
           sc.scrollTop = at + shift;
           ownScrollRef.current += sc.scrollTop - at;
