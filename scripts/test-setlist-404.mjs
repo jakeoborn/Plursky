@@ -23,6 +23,11 @@ const STUBS={
   'case down':{status:503,body:'{"error":"unavailable"}'},
   'case ok':{status:200,body:OK},
   'case stale':{status:200,body:OK},
+  // 200s that are not setlist.fm's result: a proxy/error object, a
+  // captive-portal HTML page, and an empty object. None may cache.
+  'case foreign':{status:200,body:'{"ok":true,"note":"maintenance"}'},
+  'case portal':{status:200,body:'<html><body>Sign in to Wi-Fi</body></html>',contentType:'text/html'},
+  'case blank':{status:200,body:'{}'},
 };
 const PORT=await reservePort();
 const server=spawn('python3',['-m','http.server',String(PORT),'--bind','127.0.0.1'],{cwd:process.cwd(),stdio:'ignore'});
@@ -54,7 +59,7 @@ try {
       out[n]={len:Array.isArray(res)?res.length:null,err,cached:localStorage.getItem(key)!==null};
     }
     // Second call: a confirmed empty is served from cache; a retryable error is not.
-    for(const n of ['Case Empty','Case Route']){
+    for(const n of ['Case Empty','Case Route','Case Foreign']){
       try{await fetchSetlists(n);}catch{}
     }
     // Redirects. Playwright cannot serve a followed redirect from route.fulfill,
@@ -80,7 +85,7 @@ try {
     }
     window.fetch=realFetch;
     return out;
-  },['Case Empty','Case Route','Case Html','Case Down','Case Ok','Case Stale']);
+  },['Case Empty','Case Route','Case Html','Case Down','Case Ok','Case Stale','Case Foreign','Case Portal','Case Blank']);
   await browser.close();
   const p=[];
   const e=r['Case Empty'],rt=r['Case Route'],h=r['Case Html'],d=r['Case Down'],ok=r['Case Ok'],st=r['Case Stale'],ra=r['Case Redirect A'],rb=r['Case Redirect B'];
@@ -93,8 +98,10 @@ try {
   if(!(r.redirectOpt.length===1&&r.redirectOpt[0]==='error'))p.push(`the setlist request does not ask the browser to reject redirects (redirect: ${JSON.stringify(r.redirectOpt)})`);
   if(!(ra.err&&ra.len===null&&!ra.cached))p.push(`a redirected request was not rejected (or wrote a v4 entry): ${JSON.stringify(ra)}`);
   if(!(rb.err&&rb.len===null&&!rb.cached))p.push(`a response marked redirected with setlist.fm's empty body was cached as a genuine empty: ${JSON.stringify(rb)}`);
+  for(const k of ['Case Foreign','Case Portal','Case Blank']){const x=r[k];if(!(x.err==='retry'&&!x.cached&&x.len===null))p.push(`a 200 without setlist.fm's shape (${k}) was not a retryable, uncached error: ${JSON.stringify(x)}`);}
+  if(hits['case foreign']!==2)p.push(`a foreign 200 was cached instead of retried (${hits['case foreign']} requests)`);
   if(hits['case empty']!==1)p.push(`a confirmed empty was refetched instead of read from cache (${hits['case empty']} requests)`);
   if(hits['case route']!==2)p.push(`a route-missing 404 was cached instead of retried (${hits['case route']} requests)`);
   if(p.length){console.error('✗ setlist 404 handling:\n  '+p.join('\n  '));process.exit(1);}
-  console.log('✓ setlist 404s: only setlist.fm\'s own no-result body caches as empty; a missing route, a non-JSON 404 and a 503 stay retryable and uncached; a redirect is rejected uncached; old v3 empties are not read');
+  console.log('✓ setlist 404s: only setlist.fm\'s own no-result body caches as empty; a missing route, a non-JSON 404 and a 503 stay retryable and uncached; a redirect is rejected uncached; a 200 counts only with setlist.fm\'s shape; old v3 empties are not read');
 } finally {server.kill('SIGTERM');}

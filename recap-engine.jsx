@@ -389,8 +389,6 @@ async function _renderHeroPreview(artist) {
       });
       const c = _drawHeroCard(artist, img, rec.face);
       c.getContext("2d").getImageData(0, 0, 1, 1);
-      // A licensed ledger photo carries its credit to whoever shows the canvas.
-      c._photoCredit = artistPhotoCredit(rec);
       return c;
     } catch {}
   }

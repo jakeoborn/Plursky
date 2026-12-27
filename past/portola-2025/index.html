@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>Portola 2025</h1>
   <p class="meta">Sep 20–21, 2025 · Pier 80</p>
-  <p class="intro">Portola 2025 set times and lineup: 64 sets on 5 stages at Pier 80, Sep 20–21, 2025. The day, stage and time of each set are from Clashfinder (fan-made).</p>
+  <p class="intro">Portola 2025 set times and lineup: 64 sets on 5 stages at Pier 80, Sep 20–21, 2025, with <a href="/artists/lcd-soundsystem/">LCD Soundsystem</a>, <a href="/artists/duke-dumont/">Duke Dumont</a> and <a href="/artists/dom-dolla/">Dom Dolla</a>. The day, stage and time of each set are from Clashfinder (fan-made).</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=portola-2025">Open Portola 2025 in Plursky</a><a class="btn ghost" href="/f/portola-2026/">Portola 2026</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Portola 2025 set times</h2>
     <p class="note">64 sets on 5 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, September 20</h3>
+    <span class="n">32 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Pier Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-20T13:40">13:40 – 14:30</time><span><a href="/artists/loukeman/">Loukeman</a></span></li>
       <li><time datetime="2025-09-20T14:40">14:40 – 15:30</time><span><a href="/artists/arc-de-soleil/">Arc De Soleil</a></span></li>
@@ -218,7 +252,12 @@
       <li><time datetime="2025-09-20T19:10">19:10 – 19:50</time><span>Christina Aguilera</span></li>
       <li><time datetime="2025-09-20T20:30">20:30 – 22:00</time><span><a href="/artists/lcd-soundsystem/">LCD Soundsystem</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crane Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-20T13:30">13:30 – 14:25</time><span><a href="/artists/1tbsp/">1tbsp</a></span></li>
       <li><time datetime="2025-09-20T14:40">14:40 – 15:00</time><span><a href="/artists/ski-aggu/">Ski Aggu</a></span></li>
@@ -230,7 +269,12 @@
       <li><time datetime="2025-09-20T20:55">20:55 – 21:45</time><span><a href="/artists/maddy-maia/">Maddy Maia</a><span class="also">Also here 2023, 2024</span></span></li>
       <li><time datetime="2025-09-20T21:55">21:55 – 22:55</time><span><a href="/artists/mau-p/">Mau P</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Warehouse</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-20T13:30">13:30 – 14:30</time><span><a href="/artists/marie-davidson/">Marie Davidson</a></span></li>
       <li><time datetime="2025-09-20T14:30">14:30 – 15:30</time><span><a href="/artists/x-club/">X Club.</a></span></li>
@@ -241,7 +285,12 @@
       <li><time datetime="2025-09-20T20:15">20:15 – 21:30</time><span><a href="/artists/anti-up/">Anti Up</a></span></li>
       <li><time datetime="2025-09-20T21:30">21:30 – 23:00</time><span>The Chemical Brothers (DJ Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ship Tent</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-20T13:30">13:30 – 14:40</time><span><a href="/artists/bad-juuju/">Bad Juuju</a></span></li>
       <li><time datetime="2025-09-20T14:40">14:40 – 16:10</time><span>Jazzy b2b Kilimanjaro</span></li>
@@ -251,12 +300,27 @@
       <li><time datetime="2025-09-20T20:20">20:20 – 21:20</time><span>Salute presents True Vision</span></li>
       <li><time datetime="2025-09-20T21:45">21:45 – 22:35</time><span><a href="/artists/kelly-lee-owens/">Kelly Lee Owens</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Despacio</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-20T15:15">15:15 – 22:15</time><span><a href="/artists/despacio/">Despacio</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, September 21</h3>
+    <span class="n">32 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Pier Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-21T13:30">13:30 – 14:15</time><span>SKIIS</span></li>
       <li><time datetime="2025-09-21T14:25">14:25 – 14:55</time><span><a href="/artists/haute-and-freddy/">Haute &amp; Freddy</a></span></li>
@@ -267,7 +331,12 @@
       <li><time datetime="2025-09-21T19:05">19:05 – 20:05</time><span><a href="/artists/underworld/">Underworld</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-09-21T20:45">20:45 – 22:00</time><span><a href="/artists/dom-dolla/">Dom Dolla</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crane Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-21T13:30">13:30 – 14:25</time><span><a href="/artists/shee/">shee</a></span></li>
       <li><time datetime="2025-09-21T14:25">14:25 – 15:20</time><span>Bolis Pupul</span></li>
@@ -278,7 +347,12 @@
       <li><time datetime="2025-09-21T20:15">20:15 – 21:15</time><span><a href="/artists/moby/">Moby</a></span></li>
       <li><time datetime="2025-09-21T21:45">21:45 – 22:45</time><span><a href="/artists/the-prodigy/">The Prodigy</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Warehouse</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-21T13:30">13:30 – 14:30</time><span><a href="/artists/nick-leon/">Nick León</a></span></li>
       <li><time datetime="2025-09-21T14:30">14:30 – 15:45</time><span><a href="/artists/horse-meat-disco/">Horse Meat Disco</a></span></li>
@@ -288,7 +362,12 @@
       <li><time datetime="2025-09-21T20:00">20:00 – 21:30</time><span><a href="/artists/chris-stussy/">Chris Stussy</a></span></li>
       <li><time datetime="2025-09-21T21:30">21:30 – 23:00</time><span><a href="/artists/peggy-gou/">Peggy Gou</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ship Tent</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-21T13:30">13:30 – 14:30</time><span><a href="/artists/dj-gigola/">DJ Gigola</a></span></li>
       <li><time datetime="2025-09-21T14:30">14:30 – 15:30</time><span><a href="/artists/malugi/">Malugi</a></span></li>
@@ -299,10 +378,17 @@
       <li><time datetime="2025-09-21T20:10">20:10 – 21:10</time><span><a href="/artists/brutalismus-3000/">Brutalismus 3000</a></span></li>
       <li><time datetime="2025-09-21T21:35">21:35 – 22:35</time><span><a href="/artists/arca/">Arca</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Despacio</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-09-21T15:15">15:15 – 22:15</time><span><a href="/artists/despacio/">Despacio</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Portola 2025 lineup</h2>
@@ -320,6 +406,10 @@
       <li><a href="/artists/bob-moses/">Bob Moses</a><span class="also">Also here 2022</span></li>
       <li>Bolis Pupul</li>
       <li><a href="/artists/boy-harsher/">Boy Harsher</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 51 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/brutalismus-3000/">Brutalismus 3000</a></li>
       <li><a href="/artists/caribou/">Caribou</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/chris-stussy/">Chris Stussy</a></li>
@@ -372,12 +462,13 @@
       <li><a href="/artists/x-club/">X Club.</a></li>
       <li><a href="/artists/zack-fox/">Zack Fox</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2025 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Portola in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/maddy-maia/">Maddy Maia</a> <span class="note">3 years: 2023, 2024, 2025</span></li>
+      <li><a href="/artists/maddy-maia/">Maddy Maia</a> <span class="note">3 years: 2023–2025</span></li>
       <li><a href="/artists/arca/">Arca</a> <span class="note">2 years: 2022, 2025</span></li>
       <li><a href="/artists/bob-moses/">Bob Moses</a> <span class="note">2 years: 2022, 2025</span></li>
       <li><a href="/artists/caribou/">Caribou</a> <span class="note">2 years: 2022, 2025</span></li>
@@ -398,10 +489,12 @@
       <li><a href="/past/portola-2023/">2023</a></li>
       <li><a href="/past/portola-2022/">2022</a></li>
     </ul>
+    <p class="shared"><strong>1 of the 63 acts</strong> is on the <a href="/past/portola-2024/">2024 bill</a> too: <a href="/artists/maddy-maia/">Maddy Maia</a>.</p>
+    <p class="shared"><strong>2 of the 63 acts</strong> are on the <a href="/f/portola-2026/">2026 bill</a> too: <a href="/artists/despacio/">Despacio</a> and Prospa b2b Kettama.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-08.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/portolafest2025/" rel="nofollow noopener">Portola Festival 2025 Line-Up</a></li>
     </ul>
@@ -409,7 +502,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

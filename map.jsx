@@ -227,8 +227,10 @@ function WellnessPill() {
 
   const hyd = computeHydration(w.lastDrink);
   const restMin = Math.floor((Date.now() - w.lastRest) / 60000);
-  const hydColor = hyd > 70 ? "#34d399" : hyd > 40 ? "#f59a36" : "#f87171";
-  const restColor = restMin < 75 ? "rgba(247,237,224,0.85)" : restMin < 120 ? "#f59a36" : "#f87171";
+  // The panel sits on var(--paper), so its colours come from the theme tokens:
+  // fixed hexes tuned for a dark panel left "ON FEET" blank on light paper.
+  const hydColor = hyd > 70 ? "var(--success)" : hyd > 40 ? "var(--warn)" : "var(--alert)";
+  const restColor = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
 
   const drank = () => {
     const nw = { ...w, lastDrink: Date.now() };
@@ -240,7 +242,6 @@ function WellnessPill() {
   };
   const restLabel = restMin < 60 ? `${restMin}m` : `${Math.floor(restMin / 60)}h${(restMin % 60).toString().padStart(2, "0")}`;
 
-  const restColorLight = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   return (
     <>
       <button onClick={() => setOpen(o => !o)} style={{
@@ -259,7 +260,7 @@ function WellnessPill() {
         <span style={{ fontSize: 12 }}>💧</span>
         <span style={{ color: hyd > 70 ? "var(--ink)" : hyd > 40 ? "var(--warn)" : "var(--alert)", fontWeight: 700 }}>{hyd}%</span>
         <span style={{ width: 1, height: 10, background: "var(--line-2)" }}/>
-        <span style={{ color: restColorLight, fontWeight: 700 }}>{restLabel}</span>
+        <span style={{ color: restColor, fontWeight: 700 }}>{restLabel}</span>
       </button>
 
       {open && (
@@ -272,7 +273,7 @@ function WellnessPill() {
             boxShadow: "0 14px 40px rgba(var(--shade-rgb),0.4)",
           }}>
             <div className="mono" style={{ fontSize: 10, letterSpacing: 1.6, color: "var(--muted)", marginBottom: 6 }}>
-              WELLNESS · DESERT DEFAULTS
+              WELLNESS · FROM WHAT YOU LOG
             </div>
             <div className="serif" style={{ fontSize: 22, lineHeight: 1.05, marginBottom: 12 }}>
               Take care of you.
@@ -288,7 +289,7 @@ function WellnessPill() {
                 <div style={{ width: `${hyd}%`, height: "100%", background: hydColor, borderRadius: 6, transition: "width .35s" }}/>
               </div>
               <div style={{ fontSize: 10, color: "var(--muted)", marginTop: 5, lineHeight: 1.4 }}>
-                {hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. ~−1% per 90 sec in the heat."}
+                {hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. It drops ~1% every 90 sec after your last logged drink."}
               </div>
               <button onClick={drank} style={{
                 marginTop: 8, width: "100%",
@@ -543,7 +544,7 @@ function readoutHonest(avatar) {
 // draw, fitted by scripts/build-geo-plate.py into a north-up plate
 // (cfg.mapGeoref). That places the art, never a stage: stages keep following
 // gpsAnchors and the gates above, so a fitted festival still pins nothing and
-// reads STAGES PENDING until its stages are checked. Only a fit whose ties
+// reads NO STAGE PINS until its stages are checked. Only a fit whose ties
 // agree within ARTFIT_MAX_RMS_M counts; a looser one is ignored, not faded.
 // The one exception is a fit its ties file marks `approximate` (Jake,
 // 2026-11-12: "I think we can make it work with event map over the location
@@ -997,188 +998,6 @@ function findNextSavedSet(savedIds) {
     minsUntil: Math.max(0, pick.sM - nowMin),
     minsLeft:  Math.max(0, pick.eM - nowMin),
   };
-}
-
-// ── Friend ping codes ─────────────────────────────────────────
-// Each user gets a friendly 4-letter code (LIME, FROG, etc.) generated
-// once + persisted. Share your code with a friend; they enter it in
-// their app to drop a "find me" pin on your live position. Without a
-// backend, lookup is demo-only: codes that match one of the seeded
-// friends drop the pin on that friend; unknown codes drop near the
-// avatar with a "code not found, demo pin" notice.
-const PING_WORDS = [
-  "LIME","KIWI","PLUM","SAGE","ROSE","DUSK","DAWN","NEON",
-  "LOFT","FROG","STAR","MOTH","MINT","JADE","RUBY","PINE",
-  "FERN","SOLO","HOWL","WAVE","MOON","ECHO","HAZE","SAGA",
-];
-function getMyPingCode() {
-  try {
-    let c = localStorage.getItem("ping_code");
-    if (c && /^[A-Z]{4}$/.test(c)) return c;
-    c = PING_WORDS[Math.floor(Math.random() * PING_WORDS.length)];
-    localStorage.setItem("ping_code", c);
-    return c;
-  } catch {
-    return "PLUR";
-  }
-}
-// Demo-only: 4-letter "address book" mapping codes to seeded friends.
-// In production this would be a server lookup against the user's actual
-// friend list / contacts.
-const DEMO_FRIEND_CODES = { LIME: "f1", FROG: "f2", NEON: "f3", PLUM: "f4" };
-
-function PingSheet({ onClose, onDropPin, friends }) {
-  const myCode = getMyPingCode();
-  const [input, setInput] = React.useState("");
-  const [feedback, setFeedback] = React.useState(null);
-  const [copied, setCopied] = React.useState(false);
-
-  const submit = () => {
-    const c = input.trim().toUpperCase();
-    if (!/^[A-Z]{4}$/.test(c)) {
-      setFeedback({ kind: "err", text: "Enter a 4-letter code." });
-      return;
-    }
-    // Check live CREW presence first — real lookup, no server needed
-    if (typeof sbFindByPingCode === "function") {
-      const live = sbFindByPingCode(c);
-      if (live) {
-        const st = STAGES.find(s => s.id === live.stageId);
-        if (st) {
-          onDropPin({ x: st.x, y: st.y, label: `${live.name} (${c})` });
-          setFeedback({ kind: "ok", text: `Live pin dropped on ${live.name} at ${st.name}.` });
-          setTimeout(onClose, 900);
-          return;
-        }
-      }
-    }
-    // Fall back to demo address book
-    const friendId = DEMO_FRIEND_CODES[c];
-    if (friendId) {
-      const f = friends.find(fr => fr.id === friendId);
-      if (f) {
-        onDropPin({ x: f.x, y: f.y, label: `${f.name} (${c})` });
-        setFeedback({ kind: "ok", text: `Pin dropped on ${f.name}.` });
-        setTimeout(onClose, 700);
-        return;
-      }
-    }
-    setFeedback({ kind: "warn", text: `"${c}" isn't in CREW right now. Ask them to join CREW so their code goes live.` });
-  };
-
-  const copyCode = async () => {
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(`Find me on Plursky — code ${myCode}`);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1500);
-      }
-    } catch {}
-  };
-  const shareCode = async () => {
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: "Plursky",
-          text: `Find me on Plursky — code ${myCode}`,
-        });
-      } else {
-        copyCode();
-      }
-    } catch {}
-  };
-
-  return (
-    <div onClick={onClose} style={{
-      position: "fixed", inset: 0, background: "rgba(var(--shade-rgb),0.55)",
-      zIndex: 60, display: "flex", alignItems: "flex-end", justifyContent: "center",
-    }}>
-      <div onClick={e => e.stopPropagation()} style={{
-        width: "100%", maxWidth: 460,
-        background: "var(--paper)", color: "var(--ink)",
-        borderRadius: "16px 16px 0 0",
-        padding: "16px 18px 22px",
-        boxShadow: "0 -8px 32px rgba(var(--shade-rgb),0.35)",
-      }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
-          <span className="mono" style={{ fontSize: 10, letterSpacing: 1.5, fontWeight: 800 }}>PING CODES</span>
-          <button onClick={onClose} aria-label="Close" style={{
-            background: "transparent", border: "none", color: "var(--muted)",
-            fontSize: 18, cursor: "pointer", lineHeight: 1,
-          }}>×</button>
-        </div>
-
-        <div className="serif" style={{ fontSize: 14, color: "var(--muted)", marginBottom: 10 }}>
-          Share your code so a friend can drop a pin on you.
-        </div>
-
-        <div style={{
-          background: "var(--ink)", color: "var(--paper)",
-          borderRadius: 14, padding: "16px 18px", marginBottom: 14,
-          display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12,
-        }}>
-          <div>
-            <div className="mono" style={{ fontSize: 9, letterSpacing: 1.5, opacity: 0.6, marginBottom: 2 }}>YOUR CODE</div>
-            <div className="serif" style={{ fontSize: 34, letterSpacing: 4, fontWeight: 400 }}>{myCode}</div>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-            <button onClick={shareCode} style={{
-              background: "var(--ember)", color: "var(--on-ember)", border: "none",
-              borderRadius: 8, padding: "7px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-              cursor: "pointer",
-            }}>SHARE</button>
-            <button onClick={copyCode} style={{
-              background: "transparent", color: "var(--ink)",
-              border: "1px solid rgba(var(--ink-rgb),0.35)",
-              borderRadius: 8, padding: "7px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-              cursor: "pointer",
-            }}>{copied ? "COPIED" : "COPY"}</button>
-          </div>
-        </div>
-
-        <div className="mono" style={{ fontSize: 10, letterSpacing: 1.4, fontWeight: 700, color: "var(--muted)", marginBottom: 6 }}>
-          DROP A PIN FROM A FRIEND'S CODE
-        </div>
-        <div style={{ display: "flex", gap: 8 }}>
-          <input
-            type="text"
-            placeholder="LIME"
-            maxLength={4}
-            value={input}
-            onChange={e => setInput(e.target.value.toUpperCase())}
-            onKeyDown={e => e.key === "Enter" && submit()}
-            style={{
-              flex: 1, background: "var(--paper-2)", color: "var(--ink)",
-              border: "1px solid var(--line-2)",
-              borderRadius: 10, padding: "10px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 18,
-              letterSpacing: 4, fontWeight: 700, textTransform: "uppercase",
-              outline: "none",
-            }}
-          />
-          <button onClick={submit} style={{
-            background: "var(--ink)", color: "var(--paper)", border: "none",
-            borderRadius: 10, padding: "10px 18px",
-            fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-            cursor: "pointer",
-          }}>DROP PIN</button>
-        </div>
-        {feedback && (
-          <div className="mono" style={{
-            marginTop: 10, fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
-            color: feedback.kind === "ok" ? "var(--success)"
-                 : feedback.kind === "err" ? "var(--ember)"
-                 : "var(--horizon)",
-          }}>{feedback.text}</div>
-        )}
-        <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 14, lineHeight: 1.5 }}>
-          TIP: use the <span style={{ color: "var(--success)", fontWeight: 700 }}>CREW</span> button above for live real-time tracking with friends.
-        </div>
-      </div>
-    </div>
-  );
 }
 
 function IAmAtSheet({ onClose, initialStage, onStatusSet }) {
@@ -2208,8 +2027,8 @@ function MapScreen({ state, setState }) {
   const artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   const artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
   const mapPostureLabel = artYear + (REAL_MAP_ONLY || (useRealMap && !REAL_MAP_PLACES_CHECKED)
-    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · STAGES PENDING" : "OFFICIAL MAP · STAGES PENDING")
-      : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · STAGES PENDING" : "VENUE MAP · STAGES PENDING")
+    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS")
+      : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS")
     : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3
         ? "OFFICIAL MAP"
         : "LAYOUT ONLY");
@@ -2251,7 +2070,6 @@ function MapScreen({ state, setState }) {
   const zoomInOff  = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   const zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   const zoomMoved  = useRealMap ? !realView.atHome : (mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0);
-  const [pingOpen, setPingOpen] = React.useState(false);
   const [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   const [shareOpen, setShareOpen] = React.useState(false);
   const [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -2555,21 +2373,12 @@ function MapScreen({ state, setState }) {
   // Search matches stages AND artists. Artist rows surface as
   // "Artist → stage", and tapping focuses that performer's stage on the map.
   const searchQuery = search.trim().toLowerCase();
-  // Relevance score so "mar" surfaces "Marshmello" above "Armin van…" etc.
-  // exact > prefix > word-start > substring, with a small tier tiebreak so
-  // headliners win ties. (report-card #7)
-  const _relevance = (name, term) => {
-    const n = name.toLowerCase();
-    if (n === term) return 100;
-    if (n.startsWith(term)) return 80;
-    if (n.split(/\s+/).some(w => w.startsWith(term))) return 60;
-    if (n.includes(term)) return 40;
-    return 0;
-  };
+  // billedNameRank puts "Marshmello" above "Armin van…" for "mar", with a small
+  // tier tiebreak so headliners win ties. (report-card #7)
   const stageMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return STAGES
-      .map(s => ({ s, score: _relevance(s.name, searchQuery) }))
+      .map(s => ({ s, score: billedNameRank(s.name, searchQuery) }))
       .filter(x => x.score > 0)
       .sort((a, b) => b.score - a.score)
       .map(x => x.s);
@@ -2577,7 +2386,7 @@ function MapScreen({ state, setState }) {
   const artistMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return ARTISTS
-      .map(a => ({ a, score: _relevance(a.name, searchQuery) }))
+      .map(a => ({ a, score: billedNameRank(a.name, searchQuery) }))
       .filter(x => x.score > 0)
       .sort((x, y) => (y.score - x.score) || ((y.a.tier || 0) - (x.a.tier || 0)))
       .slice(0, 16)
@@ -2636,7 +2445,7 @@ function MapScreen({ state, setState }) {
           </button>
         )}
         {/* The title never shrinks under the posture label: a long label
-            ("NOT TO SCALE · STAGES PENDING") wraps to its own line instead
+            ("NOT TO SCALE · NO STAGE PINS") wraps to its own line instead
             of printing over "Map" (#313 review, 320–393 pt), and a label
             longer than the header ("2025 MAP · NOT TO SCALE · STAGES
             PENDING" at 280) wraps inside it instead of running off screen. */}
@@ -2925,7 +2734,7 @@ function MapScreen({ state, setState }) {
             One line, and it names what is shared: the stage, never a position. */}
         {isSharing && (
           <button data-sharing-pill onClick={() => setShareState(null)} aria-label="Stop sharing your stage with your crew" style={{
-            position: "absolute", top: 98, left: 10, whiteSpace: "nowrap",
+            position: "absolute", top: 108, left: 10, whiteSpace: "nowrap",
             zIndex: 6, display: "flex", alignItems: "center", gap: 7,
             padding: "5px 12px", borderRadius: 999, cursor: "pointer", border: "none",
             background: "rgba(var(--signal-rgb),0.96)", color: "var(--ink)",
@@ -3123,6 +2932,7 @@ function MapScreen({ state, setState }) {
                         <div className="duo-body-s duo-ink2" style={{ fontWeight: 400 }}>Try an artist name, a stage, or a genre.</div>
                       </div>
                     )}
+                    {artistMatches.length > 0 && <PhotoCreditLink />}
                   </div>
                 </div>
               )}
@@ -3489,7 +3299,7 @@ function MapScreen({ state, setState }) {
           </div>
         )}
 
-        {/* More-actions popover (PING / CREW / I'M AT) */}
+        {/* More-actions popover (INVITE / CREW / I'M AT) */}
         {moreOpen && (
           <>
             <div onClick={() => setMoreOpen(false)} style={{
@@ -3502,14 +3312,13 @@ function MapScreen({ state, setState }) {
               borderRadius: 14, padding: 5,
               boxShadow: "0 10px 28px rgba(var(--shade-rgb),0.20)",
             }}>
-              <button onClick={() => { setPingOpen(true); setMoreOpen(false); }} style={{
+              <button data-map-invite onClick={() => { setMoreOpen(false); openCrewCard(setState); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
                 padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
-                <span style={{ fontSize: 14, width: 18 }}>◉</span>
-                <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Ping code</span>
-                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>SHARE / DROP</span>
+                <span aria-hidden="true" style={{ fontSize: 14, width: 18 }}>◉</span>
+                <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Invite friends to your crew</span>
               </button>
               <button onClick={() => { setShareOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
@@ -3609,17 +3418,6 @@ function MapScreen({ state, setState }) {
           stage off a position we just declared unregistered would be the
           same circularity this whole change exists to stop. */}
       {surveyOpen && <SurveyPanel onClose={() => setSurveyOpen(false)} nearestStageId={selectedStage} />}
-
-      {pingOpen && (
-        <PingSheet
-          friends={friends}
-          onClose={() => setPingOpen(false)}
-          onDropPin={(target) => {
-            setMeetMode(true);
-            setMeet(target);
-          }}
-        />
-      )}
 
       {iAmAtOpen && (
         <IAmAtSheet
@@ -5766,7 +5564,10 @@ function RealMap({
           else grounds.forEach((ll) => b.extend(ll));
           const box = containerRef.current?.getBoundingClientRect();
           // Sides leave half a pill's width (~90 px) so an edge stage's name fits.
-          const pad = { top: 150, bottom: 150, left: 95, right: 105 };
+          // With nothing pinned there are no names to fit: fill the width with the
+          // grounds. Someone's own photo pins keep the wider view, or the closer
+          // one opens with a pin past the edge.
+          const pad = stages.length >= 2 || photoPinsRef.current.length ? { top: 150, bottom: 150, left: 95, right: 105 } : { top: 120, bottom: 140, left: 60, right: 56 };
           const cam = box && box.width > pad.left + pad.right + 40 && box.height > pad.top + pad.bottom + 40
             ? map.cameraForBounds(b, { padding: pad, bearing: 0 }) : null;
           if (cam) { home.center = cam.center; home.zoom = Math.min(cam.zoom, 17.5); home.pitch = OPENING_PITCH_PINNED; }
@@ -6206,14 +6007,14 @@ function RealMap({
       {packMode ? (
         <div role="status" className="duo-code" style={{
           position: "absolute", top: 58, left: 10, zIndex: 4,
-          background: "var(--offline-badge-bg, rgba(var(--shade-rgb),0.78))", color: "var(--ink)",
+          background: "var(--offline-badge-bg, var(--paper))", color: "var(--ink)",
           borderColor: "rgba(var(--ink-rgb),0.18)", padding: "8px 10px 7px",
           backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)",
         }}>OFFLINE — SHOWING CACHED MAP</div>
       ) : (
       <div ref={styleSwitchRef} data-realmap-style-switch style={{
         position: "absolute", top: 58, left: 10, zIndex: 4,
-        display: "flex", background: "rgba(var(--shade-rgb),0.78)",
+        display: "flex", background: "var(--paper)",
         border: "1px solid rgba(var(--ink-rgb),0.18)",
         borderRadius: 999, padding: 3, gap: 2,
         backdropFilter: "blur(8px)",
@@ -6222,12 +6023,12 @@ function RealMap({
         {Object.entries(REAL_MAP_STYLES).map(([k, cfg]) => {
           const on = styleKey === k;
           return (
-            <button key={k} onClick={() => pickStyle(k)} style={{
-              background: on ? "var(--ember)" : "transparent",
-              color: on ? "var(--ink)" : "var(--media-ink)", border: "none",
-              padding: "5px 11px", borderRadius: 999,
-              fontFamily: "'Geist Mono',monospace", fontSize: 9,
-              letterSpacing: 1.3, fontWeight: 700,
+            <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} style={{
+              background: on ? "var(--acc)" : "transparent",
+              color: on ? "var(--on-acc)" : "var(--ink)", border: "none",
+              padding: "0 12px", minHeight: 36, borderRadius: 999,
+              fontFamily: "var(--f-ui)", fontSize: 11,
+              letterSpacing: ".04em", fontWeight: 700,
               cursor: "pointer", transition: "background 0.15s",
             }}>{cfg.label}</button>
           );
@@ -7827,6 +7628,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           See all {sets.length} sets ↓
         </button>
       )}
+      <PhotoCreditLink />
       </div>
     </div>
   );
@@ -8160,7 +7962,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
 // exported because the verify control flips one entry to prove minutes return
 // when geometry clears; nothing in the app may write to it.
 Object.assign(window, {
-  MapScreen, getMyPingCode, WALK_PAIRS, _pairKey,
+  MapScreen, WALK_PAIRS, _pairKey,
   geometryVerifiedFor, _geomVerifiedMemo, MAP_REGISTRATION_SOURCED, readoutHonest,
   posterTierFor, POSTER_TIER, POSTER_OPACITY_UNCHECKED, POSTER_OPACITY_FITTED, artGeorefFor, ART_GEOREF, OFFICIAL_MAP_SRC, _geoPlateCorners, REAL_MAP_PLACES_CHECKED, REAL_MAP_AMENITIES, _realMapTarget, _meetTargetFor, _groundsLngLats,
 });

@@ -17,7 +17,7 @@
 //      review, Instinct's lane: "Stage pins OFF on unchecked festivals ... pins
 //      off, full stop." An unchecked affine still turns poster art into
 //      coordinates (Ultra's landed up to 387 m off before its 2026-12-09
-//      redraw), so ACL, Gov Ball, EDC LV and EDC Orlando read STAGES PENDING
+//      redraw), so ACL, Gov Ball, EDC LV and EDC Orlando read NO STAGE PINS
 //      exactly like III Points. With
 //      no affine at all mapToGps() returns the venue centre.
 //   3. MapScreen hands RealMap the tier's stages and poster; the poster's
@@ -180,7 +180,7 @@ const SRC = [
   ["a failed real map holds for the session", /sessionStorage\.getItem\("plursky_realmap_failed"\) === "1"\) return false/],
   ["a failure does not erase the user's choice", s => !/removeItem\("plursky_use_realmap"\)/.test(s)],
   ["the toggle records both choices", /setItem\("plursky_use_realmap", v \? "1" : "0"\)/],
-  ["posture: unplaced pins on the real map read STAGES PENDING", /REAL_MAP_ONLY \|\| useRealMap && !REAL_MAP_PLACES_CHECKED \? useRealMap && POSTER_TIER === "fitted" \? ART_GEOREF && ART_GEOREF\.approximate \? "APPROX MAP · STAGES PENDING" : "OFFICIAL MAP · STAGES PENDING" : useRealMap && POSTER_TIER === "unchecked" \? "NOT TO SCALE · STAGES PENDING" : "VENUE MAP · STAGES PENDING"/],
+  ["posture: unplaced pins on the real map read NO STAGE PINS", /REAL_MAP_ONLY \|\| useRealMap && !REAL_MAP_PLACES_CHECKED \? useRealMap && POSTER_TIER === "fitted" \? ART_GEOREF && ART_GEOREF\.approximate \? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS" : useRealMap && POSTER_TIER === "unchecked" \? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS"/],
   ["landmarks need checked placement", /SUB_LANDMARKS = REAL_MAP_PLACES_CHECKED \?/],
   ["RealMap gets the checked amenities", /amenities:\s*REAL_MAP_AMENITIES/],
   ["Water/Medical chips follow the map on screen", /has = t => mapAmenities\.some/],

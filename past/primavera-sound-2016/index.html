@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,14 +225,19 @@
   <span class="stamp">Past edition</span>
   <h1>Primavera Sound 2016</h1>
   <p class="meta">Jun 1–4, 2016 · Parc del Fòrum</p>
-  <p class="intro">Primavera Sound 2016 set times and lineup: 221 sets on 14 stages at Parc del Fòrum, Jun 1–4, 2016. The day, stage and time of each set are as the festival's official schedule printed them.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=primavera-sound-2016">Open Primavera Sound 2016 in Plursky</a><a class="btn ghost" href="/f/primavera-sound-2027/">Primavera Sound 2027</a></div>
+  <p class="intro">Primavera Sound 2016 set times and lineup: 221 sets on 14 stages at Parc del Fòrum, Jun 1–4, 2016, with <a href="/artists/helena-hauff/">HELENA HAUFF</a>, <a href="/artists/tame-impala/">TAME IMPALA</a> and <a href="/artists/maceo-plex/">MACEO PLEX</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=primavera-sound-2016">Open Primavera Sound 2016 in Plursky</a><a class="btn ghost" href="/f/primavera-sound-2027/">Primavera Sound 2027</a><a class="btn ghost" href="/first/#add=primavera-sound-2016">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Primavera Sound 2016 set times</h2>
     <p class="note">221 sets on 14 stages. All times local (Madrid time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Wednesday, June 1</h3>
+    <span class="n">5 sets</span>
+    </summary>
     <h4>Primavera (concierto gratuito)</h4>
     <ul class="sets">
       <li><time datetime="2016-06-01T17:00">17:00 – 17:35</time><span><a href="/artists/doble-pletina/">DOBLE PLETINA</a><span class="also">Also here 2012</span></span></li>
@@ -216,8 +246,17 @@
       <li><time datetime="2016-06-01T20:30">20:30 – 21:30</time><span><a href="/artists/goat/">GOAT</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2016-06-01T22:00">22:00 – 23:30</time><span><a href="/artists/suede/">SUEDE</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Thursday, June 2</h3>
+    <span class="n">72 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bowers &amp; Wilkins Sound System</h4>
+    <span class="n">14 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T12:00">12:00 – 13:00</time><span><a href="/artists/rory-phillips/">RORY PHILLIPS</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-06-02T13:00">13:00 – 14:00</time><span><a href="/artists/floating-points/">FLOATING POINTS</a></span></li>
@@ -234,18 +273,33 @@
       <li><time datetime="2016-06-02T02:30">02:30 – 03:30</time><span>POWELL (LIVE)</span></li>
       <li><time datetime="2016-06-02T03:30">03:30 – 05:30</time><span><a href="/artists/helena-hauff/">HELENA HAUFF</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Auditori Rockdelux</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T16:00">16:00 – 17:00</time><span>ALESSANDRO CORTINI</span></li>
       <li><time datetime="2016-06-02T17:30">17:30 – 18:30</time><span><a href="/artists/andy-shauf/">ANDY SHAUF</a></span></li>
       <li><time datetime="2016-06-02T19:30">19:30 – 20:30</time><span>SUEDE “NIGHT THOUGHTS”</span></li>
       <li><time datetime="2016-06-02T21:00">21:00 – 22:00</time><span><a href="/artists/kamasi-washington/">KAMASI WASHINGTON</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Firestone Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T16:25">16:25 – 16:55</time><span>BEACH SLANG</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ray-Ban</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T17:00">17:00 – 17:35</time><span><a href="/artists/autumn-comets/">AUTUMN COMETS</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-06-02T18:30">18:30 – 19:20</time><span>CASS MCCOMBS</span></li>
@@ -255,12 +309,17 @@
       <li><time datetime="2016-06-02T02:50">02:50 – 03:50</time><span><a href="/artists/battles/">BATTLES</a><span class="also">Also here 2011, 2015</span></span></li>
       <li><time datetime="2016-06-02T04:00">04:00 – 06:00</time><span><a href="/artists/optimo-espacio/">OPTIMO (ESPACIO)</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>NightPro</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T17:00">17:00 – 17:40</time><span><a href="/artists/noga-erez/">NOGA EREZ</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2016-06-02T18:00">18:00 – 18:40</time><span>CUT OUT CLUB</span></li>
       <li><time datetime="2016-06-02T19:00">19:00 – 19:40</time><span>TINY FINGERS</span></li>
-      <li><time datetime="2016-06-02T20:00">20:00 – 20:40</time><span>O TERNO</span></li>
+      <li><time datetime="2016-06-02T20:00">20:00 – 20:40</time><span><a href="/artists/o-terno/">O TERNO</a></span></li>
       <li><time datetime="2016-06-02T21:00">21:00 – 21:40</time><span>WEDANCE</span></li>
       <li><time datetime="2016-06-02T22:00">22:00 – 22:40</time><span>DEAD BUTTONS</span></li>
       <li><time datetime="2016-06-02T23:00">23:00 – 23:40</time><span><a href="/artists/dtsq/">DTSQ</a><span class="also">Also here 2019</span></span></li>
@@ -270,15 +329,25 @@
       <li><time datetime="2016-06-02T03:00">03:00 – 03:40</time><span><a href="/artists/moonchild-sanelly/">MOONCHILD SANELLY</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2016-06-02T04:00">04:00 – 04:40</time><span>JAY CUBED</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Primavera</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T17:40">17:40 – 18:25</time><span>MUERAN HUMANOS</span></li>
       <li><time datetime="2016-06-02T19:30">19:30 – 20:20</time><span><a href="/artists/beak-and-gt/">BEAK&amp;gt;</a><span class="also">Also here 2019</span></span></li>
-      <li><time datetime="2016-06-02T21:35">21:35 – 22:30</time><span>SUUNS<span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2016-06-02T21:35">21:35 – 22:30</time><span><a href="/artists/suuns/">SUUNS</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2016-06-02T23:50">23:50 – 00:50</time><span>JOHN CARPENTER</span></li>
       <li><time datetime="2016-06-02T01:50">01:50 – 02:45</time><span><a href="/artists/thee-oh-sees/">THEE OH SEES</a><span class="also">Also here 2010, 2012, 2013, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pitchfork</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T17:30">17:30 – 18:25</time><span>NOTHING PLACES</span></li>
       <li><time datetime="2016-06-02T19:00">19:00 – 20:00</time><span><a href="/artists/car-seat-headrest/">CAR SEAT HEADREST</a><span class="also">Also here 2018</span></span></li>
@@ -289,7 +358,12 @@
       <li><time datetime="2016-06-02T02:45">02:45 – 04:00</time><span><a href="/artists/neon-indian/">NEON INDIAN</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-06-02T04:10">04:10 – 05:45</time><span>HUDSON MOHAWKE (DJ SET)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>adidas Originals</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T17:30">17:30 – 18:10</time><span>ALBERTO MONTERO</span></li>
       <li><time datetime="2016-06-02T18:40">18:40 – 19:30</time><span><a href="/artists/julien-baker/">JULIEN BAKER</a><span class="also">Also here 2019</span></span></li>
@@ -300,33 +374,63 @@
       <li><time datetime="2016-06-02T02:20">02:20 – 03:20</time><span><a href="/artists/fasenuova/">FASENUOVA</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-06-02T04:05">04:05 – 05:00</time><span><a href="/artists/white-reaper/">WHITE REAPER</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ray-Ban Unplugged</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T18:00">18:00 – 18:35</time><span><a href="/artists/white-reaper/">WHITE REAPER</a></span></li>
       <li><time datetime="2016-06-02T19:30">19:30 – 20:05</time><span><a href="/artists/gang-of-youths/">GANG OF YOUTHS</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2016-06-02T21:00">21:00 – 21:35</time><span><a href="/artists/el-ultimo-vecino/">EL ÚLTIMO VECINO</a><span class="also">Also here 2014, 2018</span></span></li>
       <li><time datetime="2016-06-02T22:30">22:30 – 23:05</time><span><a href="/artists/jessy-lanza/">JESSY LANZA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T18:00">18:00 – 18:45</time><span><a href="/artists/algiers/">ALGIERS</a></span></li>
       <li><time datetime="2016-06-02T20:00">20:00 – 21:00</time><span><a href="/artists/daughter/">DAUGHTER</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2016-06-02T22:20">22:20 – 23:20</time><span><a href="/artists/explosions-in-the-sky/">EXPLOSIONS IN THE SKY</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2016-06-02T01:10">01:10 – 02:45</time><span><a href="/artists/lcd-soundsystem/">LCD SOUNDSYSTEM</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken Hidden Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T18:00">18:00 – 18:45</time><span>LEE RANALDO &amp; EL RAYO</span></li>
       <li><time datetime="2016-06-02T20:30">20:30 – 21:30</time><span><a href="/artists/peaches/">PEACHES</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>H&amp;M</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-02T18:55">18:55 – 19:50</time><span><a href="/artists/the-james-hunter-six/">THE JAMES HUNTER SIX</a></span></li>
       <li><time datetime="2016-06-02T21:10">21:10 – 22:10</time><span>AIR</span></li>
       <li><time datetime="2016-06-02T23:30">23:30 – 01:00</time><span><a href="/artists/tame-impala/">TAME IMPALA</a><span class="also">Also here 2013, 2019, 2022</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Friday, June 3</h3>
+    <span class="n">71 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bowers &amp; Wilkins Sound System</h4>
+    <span class="n">14 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T12:00">12:00 – 13:30</time><span>SCHARRE</span></li>
       <li><time datetime="2016-06-03T13:30">13:30 – 15:00</time><span><a href="/artists/mano-le-tough/">MANO LE TOUGH</a><span class="also">Also here 2018</span></span></li>
@@ -336,25 +440,40 @@
       <li><time datetime="2016-06-03T18:00">18:00 – 19:00</time><span>BRADFORD COX</span></li>
       <li><time datetime="2016-06-03T19:00">19:00 – 20:00</time><span>BLACK LIPS DJS</span></li>
       <li><time datetime="2016-06-03T20:00">20:00 – 21:30</time><span><a href="/artists/dj-koze/">DJ KOZE</a><span class="also">Also here 2013, 2018, 2025</span></span></li>
-      <li><time datetime="2016-06-03T21:30">21:30 – 22:30</time><span>BEGUN</span></li>
+      <li><time datetime="2016-06-03T21:30">21:30 – 22:30</time><span><a href="/artists/begun/">BEGUN</a></span></li>
       <li><time datetime="2016-06-03T22:30">22:30 – 23:30</time><span><a href="/artists/sophie/">SOPHIE</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2016-06-03T23:30">23:30 – 01:00</time><span>DANIEL KYO</span></li>
       <li><time datetime="2016-06-03T01:00">01:00 – 02:00</time><span>BLACK DEVIL DISCO CLUB (LIVE)</span></li>
       <li><time datetime="2016-06-03T02:00">02:00 – 03:45</time><span>THE MAGHREBAN</span></li>
       <li><time datetime="2016-06-03T03:45">03:45 – 05:30</time><span><a href="/artists/tiger-and-woods/">TIGER &amp; WOODS</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Auditori Rockdelux</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T16:00">16:00 – 17:00</time><span>LUBOMYR MELNYK</span></li>
       <li><time datetime="2016-06-03T17:30">17:30 – 18:30</time><span>RICHARD DAWSON</span></li>
       <li><time datetime="2016-06-03T19:15">19:15 – 20:15</time><span><a href="/artists/cabaret-voltaire/">CABARET VOLTAIRE</a></span></li>
       <li><time datetime="2016-06-03T20:45">20:45 – 21:45</time><span>ROBERT FORSTER</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Firestone Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T16:25">16:25 – 16:55</time><span><a href="/artists/shura/">SHURA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ray-Ban</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T17:00">17:00 – 17:35</time><span>INSPIRA</span></li>
       <li><time datetime="2016-06-03T18:30">18:30 – 19:15</time><span>BEN WATT BAND FEAT. BERNARD BUTLER</span></li>
@@ -364,14 +483,19 @@
       <li><time datetime="2016-06-03T02:50">02:50 – 03:50</time><span><a href="/artists/the-avalanches/">THE AVALANCHES</a></span></li>
       <li><time datetime="2016-06-03T04:00">04:00 – 06:00</time><span><a href="/artists/maceo-plex/">MACEO PLEX</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>NightPro</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T17:00">17:00 – 17:40</time><span>OH PEP!</span></li>
       <li><time datetime="2016-06-03T18:00">18:00 – 18:40</time><span><a href="/artists/chicago-toys/">CHICAGO TOYS</a></span></li>
       <li><time datetime="2016-06-03T19:00">19:00 – 19:40</time><span>MAHMED</span></li>
       <li><time datetime="2016-06-03T20:00">20:00 – 20:40</time><span>QUARTO NEGRO</span></li>
       <li><time datetime="2016-06-03T21:00">21:00 – 21:40</time><span>NUVEN</span></li>
-      <li><time datetime="2016-06-03T22:00">22:00 – 22:40</time><span>TUNACOLA</span></li>
+      <li><time datetime="2016-06-03T22:00">22:00 – 22:40</time><span><a href="/artists/tunacola/">TUNACOLA</a></span></li>
       <li><time datetime="2016-06-03T23:00">23:00 – 23:40</time><span>ANAM</span></li>
       <li><time datetime="2016-06-03T00:00">00:00 – 00:40</time><span>MATILDE DAVOLI</span></li>
       <li><time datetime="2016-06-03T01:00">01:00 – 01:40</time><span>MERKABAH</span></li>
@@ -379,14 +503,24 @@
       <li><time datetime="2016-06-03T03:00">03:00 – 03:40</time><span>ALTRE DI B</span></li>
       <li><time datetime="2016-06-03T04:00">04:00 – 04:40</time><span>BÖIRA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Primavera</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T17:40">17:40 – 18:25</time><span><a href="/artists/white-fence/">WHITE FENCE</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2016-06-03T19:20">19:20 – 20:10</time><span>NEIL MICHAEL HAGERTY &amp; THE HOWLING HEX</span></li>
       <li><time datetime="2016-06-03T23:25">23:25 – 00:25</time><span><a href="/artists/tortoise/">TORTOISE</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2016-06-03T01:45">01:45 – 02:40</time><span><a href="/artists/kiasmos/">KIASMOS</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pitchfork</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T17:30">17:30 – 18:25</time><span><a href="/artists/aliment/">ALIMENT</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-06-03T19:00">19:00 – 20:00</time><span><a href="/artists/moses-sumney/">MOSES SUMNEY</a></span></li>
@@ -397,47 +531,82 @@
       <li><time datetime="2016-06-03T02:30">02:30 – 03:50</time><span><a href="/artists/evian-christ/">EVIAN CHRIST</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2016-06-03T04:00">04:00 – 06:00</time><span><a href="/artists/dj-koze/">DJ KOZE</a><span class="also">Also here 2013, 2018, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>adidas Originals</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T17:45">17:45 – 18:30</time><span><a href="/artists/viva-belgrado/">VIVA BELGRADO</a></span></li>
       <li><time datetime="2016-06-03T18:55">18:55 – 19:40</time><span><a href="/artists/alex-g/">ALEX G</a><span class="also">Also here 2023, 2026</span></span></li>
       <li><time datetime="2016-06-03T20:05">20:05 – 21:05</time><span>STEVE GUNN</span></li>
       <li><time datetime="2016-06-03T21:35">21:35 – 22:35</time><span>CAVERN OF ANTI-MATTER</span></li>
-      <li><time datetime="2016-06-03T23:15">23:15 – 00:15</time><span><a href="/artists/shellac/">SHELLAC</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2016-06-03T23:15">23:15 – 00:15</time><span><a href="/artists/shellac/">SHELLAC</a><span class="also">Also here 2010–2015, 2017–2019, 2022, 2023</span></span></li>
       <li><time datetime="2016-06-03T00:40">00:40 – 01:35</time><span><a href="/artists/c-tangana/">C. TANGANA</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2016-06-03T02:05">02:05 – 03:05</time><span><a href="/artists/shura/">SHURA</a></span></li>
       <li><time datetime="2016-06-03T03:50">03:50 – 04:50</time><span><a href="/artists/sheer-mag/">SHEER MAG</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ray-Ban Unplugged</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T18:00">18:00 – 18:35</time><span>BEAROID</span></li>
       <li><time datetime="2016-06-03T19:30">19:30 – 20:05</time><span>JACK CARTY</span></li>
       <li><time datetime="2016-06-03T21:00">21:00 – 21:35</time><span><a href="/artists/aliment/">ALIMENT</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-06-03T22:30">22:30 – 23:05</time><span><a href="/artists/chicago-toys/">CHICAGO TOYS</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T20:00">20:00 – 20:50</time><span><a href="/artists/savages/">SAVAGES</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2016-06-03T22:15">22:15 – 00:15</time><span><a href="/artists/radiohead/">RADIOHEAD</a></span></li>
       <li><time datetime="2016-06-03T02:00">02:00 – 03:00</time><span><a href="/artists/beach-house/">BEACH HOUSE</a><span class="also">Also here 2010, 2012, 2018, 2022, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken Hidden Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T17:00">17:00 – 17:45</time><span>LOS HERMANOS CUBERO</span></li>
       <li><time datetime="2016-06-03T19:30">19:30 – 20:30</time><span><a href="/artists/lush/">LUSH</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>H&amp;M</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-03T18:00">18:00 – 18:40</time><span>DUNGEN</span></li>
       <li><time datetime="2016-06-03T19:05">19:05 – 19:50</time><span><a href="/artists/titus-andronicus/">TITUS ANDRONICUS</a><span class="also">Also here 2010, 2013</span></span></li>
       <li><time datetime="2016-06-03T21:00">21:00 – 22:00</time><span><a href="/artists/beirut/">BEIRUT</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2016-06-03T00:25">00:25 – 01:55</time><span><a href="/artists/the-last-shadow-puppets/">THE LAST SHADOW PUPPETS</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Saturday, June 4</h3>
+    <span class="n">73 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bowers &amp; Wilkins Sound System</h4>
+    <span class="n">14 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T12:00">12:00 – 13:00</time><span><a href="/artists/bob-mould/">BOB MOULD</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2016-06-04T13:00">13:00 – 14:30</time><span><a href="/artists/matthew-dear/">MATTHEW DEAR</a></span></li>
+      <li><time datetime="2016-06-04T13:00">13:00 – 14:30</time><span><a href="/artists/matthew-dear/">MATTHEW DEAR</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2016-06-04T14:30">14:30 – 16:00</time><span><a href="/artists/leon-vynehall/">LEON VYNEHALL</a></span></li>
       <li><time datetime="2016-06-04T16:00">16:00 – 17:00</time><span><a href="/artists/trevor-jackson/">TREVOR JACKSON</a></span></li>
       <li><time datetime="2016-06-04T17:00">17:00 – 18:00</time><span>FARIS BADWAN (THE HORRORS)</span></li>
@@ -451,18 +620,33 @@
       <li><time datetime="2016-06-04T02:30">02:30 – 04:00</time><span>I-F</span></li>
       <li><time datetime="2016-06-04T04:00">04:00 – 05:30</time><span>DISCO FINALE</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Auditori Rockdelux</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T16:00">16:00 – 16:45</time><span>BABY DEE</span></li>
       <li><time datetime="2016-06-04T17:15">17:15 – 18:00</time><span>SIX ORGANS OF ADMITTANCE</span></li>
       <li><time datetime="2016-06-04T18:45">18:45 – 19:45</time><span>ANGEL WITCH</span></li>
       <li><time datetime="2016-06-04T20:15">20:15 – 21:45</time><span>CURRENT 93</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Firestone Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T16:25">16:25 – 16:55</time><span>CASS MCCOMBS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ray-Ban</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T17:00">17:00 – 17:35</time><span><a href="/artists/joana-serrat/">JOANA SERRAT</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2016-06-04T18:40">18:40 – 19:25</time><span>THE CHILLS</span></li>
@@ -470,11 +654,16 @@
       <li><time datetime="2016-06-04T22:45">22:45 – 23:40</time><span>ORCHESTRA BAOBAB</span></li>
       <li><time datetime="2016-06-04T00:50">00:50 – 01:45</time><span><a href="/artists/julia-holter/">JULIA HOLTER</a><span class="also">Also here 2014, 2019, 2023</span></span></li>
       <li><time datetime="2016-06-04T02:50">02:50 – 03:50</time><span><a href="/artists/pantha-du-prince/">PANTHA DU PRINCE</a></span></li>
-      <li><time datetime="2016-06-04T04:00">04:00 – 06:00</time><span><a href="/artists/dj-coco/">DJ COCO</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2016-06-04T04:00">04:00 – 06:00</time><span><a href="/artists/dj-coco/">DJ COCO</a><span class="also">Also here 2010–2015, 2017, 2018, 2022, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>NightPro</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2016-06-04T17:00">17:00 – 17:40</time><span>PLANETA NO</span></li>
+      <li><time datetime="2016-06-04T17:00">17:00 – 17:40</time><span><a href="/artists/planeta-no/">PLANETA NO</a></span></li>
       <li><time datetime="2016-06-04T18:00">18:00 – 18:40</time><span>ALDO THE BAND</span></li>
       <li><time datetime="2016-06-04T19:00">19:00 – 19:40</time><span>GALA BRIÊ</span></li>
       <li><time datetime="2016-06-04T20:00">20:00 – 20:40</time><span>KANAKU Y EL TIGRE</span></li>
@@ -487,7 +676,12 @@
       <li><time datetime="2016-06-04T03:00">03:00 – 03:40</time><span>THE MEANIES</span></li>
       <li><time datetime="2016-06-04T04:00">04:00 – 04:40</time><span>WATER RATS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Primavera</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T17:40">17:40 – 18:35</time><span>BOREDOMS</span></li>
       <li><time datetime="2016-06-04T19:30">19:30 – 20:20</time><span><a href="/artists/autolux/">AUTOLUX</a><span class="also">Also here 2011</span></span></li>
@@ -495,7 +689,12 @@
       <li><time datetime="2016-06-04T23:45">23:45 – 00:45</time><span><a href="/artists/action-bronson/">ACTION BRONSON</a></span></li>
       <li><time datetime="2016-06-04T01:50">01:50 – 02:45</time><span>TY SEGALL AND THE MUGGERS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pitchfork</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T17:30">17:30 – 18:25</time><span><a href="/artists/the-saurs/">THE SAURS</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2016-06-04T19:00">19:00 – 20:00</time><span><a href="/artists/dam-funk/">DÂM-FUNK</a><span class="also">Also here 2019</span></span></li>
@@ -506,9 +705,14 @@
       <li><time datetime="2016-06-04T02:35">02:35 – 03:45</time><span><a href="/artists/roosevelt/">ROOSEVELT</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2016-06-04T04:00">04:00 – 06:00</time><span>DJ RICHARD</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>adidas Originals</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2016-06-04T17:45">17:45 – 18:30</time><span>PÁJARO JACK<span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2016-06-04T17:45">17:45 – 18:30</time><span><a href="/artists/pajaro-jack/">PÁJARO JACK</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2016-06-04T18:55">18:55 – 19:40</time><span><a href="/artists/u-s-girls/">U.S. GIRLS</a></span></li>
       <li><time datetime="2016-06-04T20:05">20:05 – 21:05</time><span>PXXR GVNG</span></li>
       <li><time datetime="2016-06-04T21:35">21:35 – 22:35</time><span>LOS CHICHOS</span></li>
@@ -517,35 +721,62 @@
       <li><time datetime="2016-06-04T02:15">02:15 – 03:15</time><span>HO99O9</span></li>
       <li><time datetime="2016-06-04T03:50">03:50 – 05:00</time><span>ISLAM CHIPSY &amp; EEK</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ray-Ban Unplugged</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T18:00">18:00 – 18:35</time><span><a href="/artists/die-katapult/">DIE KATAPULT</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2016-06-04T19:30">19:30 – 20:05</time><span>MUERAN HUMANOS</span></li>
       <li><time datetime="2016-06-04T21:00">21:00 – 21:35</time><span>MONEY FOR ROPE</span></li>
       <li><time datetime="2016-06-04T22:30">22:30 – 23:05</time><span>THE MEANIES</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T18:00">18:00 – 18:45</time><span><a href="/artists/wild-nothing/">WILD NOTHING</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2016-06-04T20:00">20:00 – 21:15</time><span>BRIAN WILSON PERFORMING PET SOUNDS</span></li>
       <li><time datetime="2016-06-04T22:35">22:35 – 23:50</time><span><a href="/artists/pj-harvey/">PJ HARVEY</a><span class="also">Also here 2011, 2024</span></span></li>
       <li><time datetime="2016-06-04T01:40">01:40 – 03:00</time><span><a href="/artists/moderat/">MODERAT</a><span class="also">Also here 2010, 2014</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken Hidden Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T17:00">17:00 – 17:45</time><span>BOB MOULD (SOLO ELECTRIC)</span></li>
       <li><time datetime="2016-06-04T19:30">19:30 – 20:30</time><span>CAT'S EYES</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>H&amp;M</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T18:55">18:55 – 19:50</time><span><a href="/artists/manel/">MANEL</a><span class="also">Also here 2013, 2022</span></span></li>
       <li><time datetime="2016-06-04T21:25">21:25 – 22:25</time><span><a href="/artists/deerhunter/">DEERHUNTER</a><span class="also">Also here 2011, 2013, 2018</span></span></li>
       <li><time datetime="2016-06-04T00:00">00:00 – 01:30</time><span><a href="/artists/sigur-ros/">SIGUR RÓS</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>minimúsica</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-06-04T18:00">18:00</time><span>MINIMÚSICA</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Primavera Sound 2016 lineup</h2>
@@ -563,6 +794,10 @@
       <li>ALTRE DI B</li>
       <li>ANAM</li>
       <li><a href="/artists/andy-shauf/">ANDY SHAUF</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 195 acts</summary>
+    <ul class="acts">
       <li>ANGEL WITCH</li>
       <li><a href="/artists/animal-collective/">ANIMAL COLLECTIVE</a><span class="also">Also here 2011, 2013</span></li>
       <li>ARCHITECTURAL</li>
@@ -574,7 +809,7 @@
       <li>BEACH SLANG</li>
       <li><a href="/artists/beak-and-gt/">BEAK&amp;gt;</a><span class="also">Also here 2019</span></li>
       <li>BEAROID</li>
-      <li>BEGUN</li>
+      <li><a href="/artists/begun/">BEGUN</a></li>
       <li><a href="/artists/beirut/">BEIRUT</a><span class="also">Also here 2012</span></li>
       <li>BEN WATT BAND FEAT. BERNARD BUTLER</li>
       <li>BLACK DEVIL DISCO CLUB (LIVE)</li>
@@ -609,7 +844,7 @@
       <li><a href="/artists/die-katapult/">DIE KATAPULT</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/dinosaur-jr/">DINOSAUR JR.</a><span class="also">Also here 2013, 2022</span></li>
       <li>DISCO FINALE</li>
-      <li><a href="/artists/dj-coco/">DJ COCO</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/dj-coco/">DJ COCO</a><span class="also">Also here 2010–2015, 2017, 2018, 2022, 2023</span></li>
       <li><a href="/artists/dj-koze/">DJ KOZE</a><span class="also">Also here 2013, 2018, 2025</span></li>
       <li>DJ RICHARD</li>
       <li><a href="/artists/dj-supermarkt/">DJ SUPERMARKT</a><span class="also">Also here 2019</span></li>
@@ -671,7 +906,7 @@
       <li><a href="/artists/manel/">MANEL</a><span class="also">Also here 2013, 2022</span></li>
       <li><a href="/artists/mano-le-tough/">MANO LE TOUGH</a><span class="also">Also here 2018</span></li>
       <li>MATILDE DAVOLI</li>
-      <li><a href="/artists/matthew-dear/">MATTHEW DEAR</a></li>
+      <li><a href="/artists/matthew-dear/">MATTHEW DEAR</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/mbongwana-star/">MBONGWANA STAR</a></li>
       <li>MERKABAH</li>
       <li><a href="/artists/methyl-ethel/">METHYL ETHEL</a></li>
@@ -687,17 +922,17 @@
       <li><a href="/artists/noga-erez/">NOGA EREZ</a><span class="also">Also here 2017</span></li>
       <li>NOTHING PLACES</li>
       <li>NUVEN</li>
-      <li>O TERNO</li>
+      <li><a href="/artists/o-terno/">O TERNO</a></li>
       <li>OH PEP!</li>
       <li><a href="/artists/optimo-espacio/">OPTIMO (ESPACIO)</a></li>
       <li>ORCHESTRA BAOBAB</li>
-      <li>PÁJARO JACK<span class="also">Also here 2011</span></li>
+      <li><a href="/artists/pajaro-jack/">PÁJARO JACK</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/pantha-du-prince/">PANTHA DU PRINCE</a></li>
       <li><a href="/artists/parquet-courts/">PARQUET COURTS</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/peaches/">PEACHES</a></li>
       <li>PINA (LIVE)</li>
       <li><a href="/artists/pj-harvey/">PJ HARVEY</a><span class="also">Also here 2011, 2024</span></li>
-      <li>PLANETA NO</li>
+      <li><a href="/artists/planeta-no/">PLANETA NO</a></li>
       <li>POWELL (LIVE)</li>
       <li>PROTOMARTYR</li>
       <li><a href="/artists/pusha-t/">PUSHA T</a><span class="also">Also here 2019, 2023</span></li>
@@ -716,7 +951,7 @@
       <li>SCHARRE</li>
       <li>SELDA BAĞCAN &amp; BOOM PAM</li>
       <li><a href="/artists/sheer-mag/">SHEER MAG</a></li>
-      <li><a href="/artists/shellac/">SHELLAC</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/shellac/">SHELLAC</a><span class="also">Also here 2010–2015, 2017–2019, 2022, 2023</span></li>
       <li><a href="/artists/shura/">SHURA</a></li>
       <li><a href="/artists/sigur-ros/">SIGUR RÓS</a></li>
       <li>SIMIAN MOBILE DISCO DJ</li>
@@ -727,7 +962,7 @@
       <li><a href="/artists/suede/">SUEDE</a><span class="also">Also here 2019</span></li>
       <li>SUEDE “NIGHT THOUGHTS”</li>
       <li>SUN GLITTERS</li>
-      <li>SUUNS<span class="also">Also here 2011</span></li>
+      <li><a href="/artists/suuns/">SUUNS</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/suzanne-kraft/">SUZANNE KRAFT</a></li>
       <li>SYCAMORE AGE</li>
       <li><a href="/artists/tame-impala/">TAME IMPALA</a><span class="also">Also here 2013, 2019, 2022</span></li>
@@ -745,7 +980,7 @@
       <li><a href="/artists/todd-terje/">TODD TERJE</a></li>
       <li><a href="/artists/tortoise/">TORTOISE</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/trevor-jackson/">TREVOR JACKSON</a></li>
-      <li>TUNACOLA</li>
+      <li><a href="/artists/tunacola/">TUNACOLA</a></li>
       <li>TY SEGALL AND THE MUGGERS</li>
       <li><a href="/artists/u-s-girls/">U.S. GIRLS</a></li>
       <li>UNSANE</li>
@@ -759,13 +994,14 @@
       <li><a href="/artists/wild-nothing/">WILD NOTHING</a><span class="also">Also here 2013</span></li>
       <li>WOLVES AS FRIENDS</li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2016 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Primavera Sound in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/shellac/">SHELLAC</a> <span class="note">12 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023</span></li>
-      <li><a href="/artists/dj-coco/">DJ COCO</a> <span class="note">11 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/shellac/">SHELLAC</a> <span class="note">12 years: 2010–2019, 2022, 2023</span></li>
+      <li><a href="/artists/dj-coco/">DJ COCO</a> <span class="note">11 years: 2010–2018, 2022, 2023</span></li>
       <li><a href="/artists/beach-house/">BEACH HOUSE</a> <span class="note">6 years: 2010, 2012, 2016, 2018, 2022, 2025</span></li>
       <li><a href="/artists/thee-oh-sees/">THEE OH SEES</a> <span class="note">5 years: 2010, 2012, 2013, 2015, 2016</span></li>
       <li><a href="/artists/dave-p/">DAVE P</a> <span class="note">4 years: 2016, 2017, 2022, 2026</span></li>
@@ -796,10 +1032,12 @@
       <li><a href="/past/primavera-sound-2011/">2011</a></li>
       <li><a href="/past/primavera-sound-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>8 of the 207 acts</strong> are on the <a href="/past/primavera-sound-2015/">2015 bill</a> too: <a href="/artists/battles/">BATTLES</a>, <a href="/artists/dj-coco/">DJ COCO</a>, <a href="/artists/maceo-plex/">MACEO PLEX</a>, MACEO PLEX B2B MAARS, <a href="/artists/rory-phillips/">RORY PHILLIPS</a>, <a href="/artists/shellac/">SHELLAC</a>, <a href="/artists/sr-chinarro/">SR. CHINARRO</a> and <a href="/artists/thee-oh-sees/">THEE OH SEES</a>.</p>
+    <p class="shared"><strong>4 of the 207 acts</strong> are on the <a href="/past/primavera-sound-2017/">2017 bill</a> too: <a href="/artists/dave-p/">DAVE P</a>, <a href="/artists/dj-coco/">DJ COCO</a>, <a href="/artists/noga-erez/">NOGA EREZ</a> and <a href="/artists/shellac/">SHELLAC</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2016-06-19.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20160619040947/http://www.primaverasound.es:80/horarios?d=3&amp;l=forum" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://web.archive.org/web/20160619050343/http://www.primaverasound.es:80/horarios?d=4&amp;l=forum" rel="nofollow noopener">Archived official page</a></li>
@@ -811,7 +1049,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Plursky share card</title>
+<!-- Drawn to /og-card.png by scripts/gen-og-card.mjs. -->
+<style>
+@font-face { font-family: Chivo; font-weight: 600 900; src: url(../../fonts/chivo-latin.woff2) format("woff2"); }
+@font-face { font-family: Geologica; font-weight: 300 700; src: url(../../fonts/geologica-latin.woff2) format("woff2"); }
+* { box-sizing: border-box; margin: 0; }
+body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #0B1420; color: #F5F3ED; }
+.sky { position: absolute; inset: 0; background: url(../../night-dusk.webp) 0 -712px / 1200px auto no-repeat; }
+.sky::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11, 20, 32, .5), rgba(11, 20, 32, .16) 55%, rgba(11, 20, 32, 0) 75%); }
+.words { position: absolute; inset: 0; padding: 50px 64px; text-shadow: 0 0 18px rgba(8, 14, 22, .5), 0 2px 4px rgba(8, 14, 22, .4); }
+.wm { font: 800 38px/1 Chivo; letter-spacing: -.02em; }
+.wm sup { font-size: .5em; vertical-align: .7em; line-height: 0; }
+h1 { position: absolute; left: 60px; bottom: 50px; font: 800 136px/.98 Chivo; letter-spacing: -.035em; }
+h1 span { display: block; }
+</style>
+</head>
+<body>
+<div class="sky"></div>
+<div class="words"><div class="wm">PLURSKY<sup>®</sup></div><h1><span>Plan it.</span><span>Live it.</span><span>Keep it.</span></h1></div>
+</body>
+</html>

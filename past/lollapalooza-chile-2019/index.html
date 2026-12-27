@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>Lollapalooza Chile 2019</h1>
   <p class="meta">Mar 29–31, 2019 · Parque O'Higgins</p>
-  <p class="intro">Lollapalooza Chile 2019 set times and lineup: 136 sets on 8 stages at Parque O'Higgins, Mar 29–31, 2019. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <p class="intro">Lollapalooza Chile 2019 set times and lineup: 136 sets on 8 stages at Parque O'Higgins, Mar 29–31, 2019, with <a href="/artists/satori/">Satori</a>, Valesuchi and <a href="/artists/arctic-monkeys/">Arctic Monkeys</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=lollapalooza-chile-2019">Open Lollapalooza Chile 2019 in Plursky</a><a class="btn ghost" href="/f/lollapalooza-chile-2027/">Lollapalooza Chile 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Lollapalooza Chile 2019 set times</h2>
     <p class="note">136 sets on 8 stages. All times local (Santiago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, March 29</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>VTR Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T13:15">13:15 – 14:00</time><span><a href="/artists/the-inspector-cluzo/">The Inspector Cluzo</a></span></li>
       <li><time datetime="2019-03-29T15:00">15:00 – 16:00</time><span><a href="/artists/francisca-valenzuela/">Francisca Valenzuela</a><span class="also">Also here 2011, 2014, 2024</span></span></li>
@@ -216,7 +250,12 @@
       <li><time datetime="2019-03-29T19:00">19:00 – 20:00</time><span><a href="/artists/greta-van-fleet/">Greta Van Fleet</a></span></li>
       <li><time datetime="2019-03-29T21:30">21:30 – 22:45</time><span><a href="/artists/kendrick-lamar/">Kendrick Lamar</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BANCO DE CHILE Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T12:30">12:30 – 13:15</time><span>Frank’S White Canvas</span></li>
       <li><time datetime="2019-03-29T14:00">14:00 – 15:00</time><span><a href="/artists/lany/">Lany</a><span class="also">Also here 2026</span></span></li>
@@ -224,7 +263,12 @@
       <li><time datetime="2019-03-29T18:00">18:00 – 19:00</time><span><a href="/artists/vicentico/">Vicentico</a></span></li>
       <li><time datetime="2019-03-29T20:00">20:00 – 21:30</time><span><a href="/artists/lenny-kravitz/">Lenny Kravitz</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ACER Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T13:15">13:15 – 14:00</time><span>Playa Gótica</span></li>
       <li><time datetime="2019-03-29T14:45">14:45 – 15:30</time><span><a href="/artists/bronko-yotte/">Bronko Yotte</a></span></li>
@@ -232,7 +276,12 @@
       <li><time datetime="2019-03-29T18:30">18:30 – 19:30</time><span><a href="/artists/jorja-smith/">Jorja Smith</a></span></li>
       <li><time datetime="2019-03-29T20:30">20:30 – 21:30</time><span><a href="/artists/paulo-londra/">Paulo Londra</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry’s Stage by VTR</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T13:00">13:00 – 13:45</time><span><a href="/artists/sistek/">Sistek</a></span></li>
       <li><time datetime="2019-03-29T14:00">14:00 – 15:00</time><span><a href="/artists/kidd-keo/">Kidd Keo</a></span></li>
@@ -243,7 +292,12 @@
       <li><time datetime="2019-03-29T20:15">20:15 – 21:15</time><span><a href="/artists/kshmr/">KSHMR</a></span></li>
       <li><time datetime="2019-03-29T21:30">21:30 – 22:45</time><span><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>LOTUS Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T13:45">13:45 – 14:30</time><span><a href="/artists/drefquila/">DREFQUILA</a><span class="also">Also here 2022, 2025</span></span></li>
       <li><time datetime="2019-03-29T15:15">15:15 – 16:00</time><span>Amanitas</span></li>
@@ -251,7 +305,12 @@
       <li><time datetime="2019-03-29T19:00">19:00 – 20:00</time><span><a href="/artists/caetano-moreno-zeca-and-tom-veloso/">Caetano, Moreno, Zeca &amp; Tom Veloso</a></span></li>
       <li><time datetime="2019-03-29T20:45">20:45 – 21:45</time><span>Tokyo Ska Paradise Orchestra</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ALDEA VERDE Stage by ENGIE</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T14:15">14:15 – 15:00</time><span>Kaleema</span></li>
       <li><time datetime="2019-03-29T15:30">15:30 – 16:15</time><span>Elkin Robinson</span></li>
@@ -260,14 +319,24 @@
       <li><time datetime="2019-03-29T19:15">19:15 – 20:30</time><span><a href="/artists/nicola-cruz/">Nicola Cruz</a></span></li>
       <li><time datetime="2019-03-29T20:45">20:45 – 22:45</time><span><a href="/artists/satori/">Satori</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KIDZAPALOOZA Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T14:00">14:00 – 14:45</time><span>Foji</span></li>
       <li><time datetime="2019-03-29T15:15">15:15 – 16:00</time><span><a href="/artists/subhira/">Subhira</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2019-03-29T16:45">16:45 – 17:30</time><span>Angel Parra y Los Retornados</span></li>
       <li><time datetime="2019-03-29T18:00">18:00 – 19:00</time><span><a href="/artists/los-pulentos/">Los Pulentos</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HEINEKEN Lounge Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-29T14:00">14:00 – 15:00</time><span>Drunvaloop</span></li>
       <li><time datetime="2019-03-29T15:15">15:15 – 16:15</time><span>Compadre</span></li>
@@ -276,16 +345,31 @@
       <li><time datetime="2019-03-29T19:00">19:00 – 20:15</time><span><a href="/artists/melanie-ribbe/">Melanie Ribbe</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2019-03-29T20:30">20:30 – 21:45</time><span>Fernanda Arrau</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, March 30</h3>
+    <span class="n">48 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>VTR Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T13:30">13:30 – 14:30</time><span><a href="/artists/monsieur-perine/">Monsieur Periné</a><span class="also">Also here 2014, 2024</span></span></li>
-      <li><time datetime="2019-03-30T15:30">15:30 – 16:30</time><span>Ziggy Marley</span></li>
+      <li><time datetime="2019-03-30T15:30">15:30 – 16:30</time><span><a href="/artists/ziggy-marley/">Ziggy Marley</a></span></li>
       <li><time datetime="2019-03-30T17:30">17:30 – 18:30</time><span><a href="/artists/bring-me-the-horizon/">Bring Me The Horizon</a></span></li>
       <li><time datetime="2019-03-30T19:30">19:30 – 20:30</time><span><a href="/artists/interpol/">Interpol</a><span class="also">Also here 2015, 2026</span></span></li>
       <li><time datetime="2019-03-30T22:00">22:00 – 23:30</time><span>TWENTY ØNE PILØTS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BANCO DE CHILE Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T12:45">12:45 – 13:30</time><span>Zaturno &amp; Sole</span></li>
       <li><time datetime="2019-03-30T14:30">14:30 – 15:30</time><span><a href="/artists/kamasi-washington/">Kamasi Washington</a></span></li>
@@ -293,7 +377,12 @@
       <li><time datetime="2019-03-30T18:30">18:30 – 19:30</time><span><a href="/artists/years-and-years/">Years &amp; Years</a></span></li>
       <li><time datetime="2019-03-30T20:30">20:30 – 22:00</time><span><a href="/artists/post-malone/">Post Malone</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ACER Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T13:30">13:30 – 14:15</time><span>Humboldt</span></li>
       <li><time datetime="2019-03-30T15:00">15:00 – 15:45</time><span><a href="/artists/ases-falsos/">Ases Falsos</a><span class="also">Also here 2016, 2023</span></span></li>
@@ -302,7 +391,12 @@
       <li><time datetime="2019-03-30T19:45">19:45 – 20:45</time><span><a href="/artists/rufus-du-sol/">Rüfüs Du Sol</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2019-03-30T22:00">22:00 – 23:15</time><span><a href="/artists/odesza/">Odesza</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry’s Stage by VTR</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T13:30">13:30 – 14:30</time><span>Flak</span></li>
       <li><time datetime="2019-03-30T14:45">14:45 – 15:45</time><span><a href="/artists/bad-gyal/">Bad Gyal</a></span></li>
@@ -313,7 +407,12 @@
       <li><time datetime="2019-03-30T21:00">21:00 – 22:00</time><span><a href="/artists/rl-grime/">RL Grime</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2019-03-30T22:15">22:15 – 23:15</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>LOTUS Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T13:45">13:45 – 14:30</time><span>Gianluca</span></li>
       <li><time datetime="2019-03-30T15:15">15:15 – 16:00</time><span><a href="/artists/tomasa-del-real/">Tomasa Del Real</a></span></li>
@@ -322,7 +421,12 @@
       <li><time datetime="2019-03-30T19:15">19:15 – 20:00</time><span>Pillanes</span></li>
       <li><time datetime="2019-03-30T20:45">20:45 – 21:45</time><span>Américo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ALDEA VERDE Stage by ENGIE</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T12:30">12:30 – 12:45</time><span>Tribu Huni Kuin</span></li>
       <li><time datetime="2019-03-30T13:15">13:15 – 14:00</time><span>Kingo Roots &amp; Ras Kadhu</span></li>
@@ -333,14 +437,24 @@
       <li><time datetime="2019-03-30T19:15">19:15 – 20:45</time><span><a href="/artists/booka-shade/">Booka Shade</a></span></li>
       <li><time datetime="2019-03-30T21:00">21:00 – 23:00</time><span>Valesuchi</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KIDZAPALOOZA Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T13:30">13:30 – 14:15</time><span>Danzantes</span></li>
       <li><time datetime="2019-03-30T15:00">15:00 – 15:45</time><span><a href="/artists/los-frutantes/">Los Frutantes</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2019-03-30T16:30">16:30 – 17:15</time><span>Show Secreto</span></li>
       <li><time datetime="2019-03-30T18:00">18:00 – 19:00</time><span><a href="/artists/los-pulentos/">Los Pulentos</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HEINEKEN Lounge Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-30T13:45">13:45 – 14:45</time><span>Golden Rat</span></li>
       <li><time datetime="2019-03-30T15:00">15:00 – 16:00</time><span>Isa Rojas</span></li>
@@ -349,8 +463,18 @@
       <li><time datetime="2019-03-30T19:00">19:00 – 21:00</time><span><a href="/artists/satori/">Satori</a></span></li>
       <li><time datetime="2019-03-30T21:15">21:15 – 22:30</time><span><a href="/artists/dj-raff/">Dj Raff</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Sunday, March 31</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>VTR Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T13:15">13:15 – 14:00</time><span>Fiskales Ad-Hok</span></li>
       <li><time datetime="2019-03-31T15:00">15:00 – 16:00</time><span><a href="/artists/gepe/">Gepe</a><span class="also">Also here 2013, 2016, 2026</span></span></li>
@@ -358,7 +482,12 @@
       <li><time datetime="2019-03-31T19:15">19:15 – 20:15</time><span><a href="/artists/the-1975/">The 1975</a><span class="also">Also here 2017, 2023</span></span></li>
       <li><time datetime="2019-03-31T21:45">21:45 – 23:30</time><span><a href="/artists/arctic-monkeys/">Arctic Monkeys</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BANCO DE CHILE Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T12:30">12:30 – 13:15</time><span><a href="/artists/adelaida/">Adelaida</a></span></li>
       <li><time datetime="2019-03-31T14:00">14:00 – 15:00</time><span>La Vela Puerca</span></li>
@@ -366,7 +495,12 @@
       <li><time datetime="2019-03-31T18:00">18:00 – 19:15</time><span><a href="/artists/foals/">Foals</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2019-03-31T20:15">20:15 – 21:45</time><span><a href="/artists/sam-smith/">Sam Smith</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ACER Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T13:00">13:00 – 13:30</time><span><a href="/artists/cigarbox-man/">Cigarbox Man</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2019-03-31T14:00">14:00 – 14:45</time><span>Caramelos de Cianuro</span></li>
@@ -376,7 +510,12 @@
       <li><time datetime="2019-03-31T20:30">20:30 – 21:30</time><span><a href="/artists/st-vincent/">St. Vincent</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2019-03-31T22:15">22:15 – 23:15</time><span><a href="/artists/macklemore/">Macklemore</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry’s Stage by VTR</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T14:00">14:00 – 14:45</time><span><a href="/artists/polima-westcoast/">Polimá Westcoast</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2019-03-31T15:00">15:00 – 16:00</time><span><a href="/artists/omar-varela/">Omar Varela</a></span></li>
@@ -387,7 +526,12 @@
       <li><time datetime="2019-03-31T21:00">21:00 – 22:00</time><span>ZHU<span class="also">Also here 2024</span></span></li>
       <li><time datetime="2019-03-31T22:15">22:15 – 23:15</time><span><a href="/artists/tiesto/">Tiësto</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>LOTUS Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T15:00">15:00 – 15:45</time><span>iLe</span></li>
       <li><time datetime="2019-03-31T16:15">16:15 – 17:00</time><span>Alika</span></li>
@@ -395,7 +539,12 @@
       <li><time datetime="2019-03-31T19:15">19:15 – 20:15</time><span><a href="/artists/joe-vasconcellos/">Joe Vasconcellos</a><span class="also">Also here 2014, 2025</span></span></li>
       <li><time datetime="2019-03-31T21:00">21:00 – 22:00</time><span>La Floripondio</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ALDEA VERDE Stage by ENGIE</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T14:30">14:30 – 15:15</time><span><a href="/artists/natalia-contesse/">Natalia Contesse</a><span class="also">Also here 2014, 2017</span></span></li>
       <li><time datetime="2019-03-31T15:45">15:45 – 16:30</time><span><a href="/artists/keko-yoma/">Keko Yoma</a><span class="also">Also here 2013</span></span></li>
@@ -404,13 +553,23 @@
       <li><time datetime="2019-03-31T19:45">19:45 – 20:15</time><span><a href="/artists/batalla-de-los-gallos/">Batalla de los Gallos</a></span></li>
       <li><time datetime="2019-03-31T20:45">20:45 – 21:45</time><span><a href="/artists/ana-tijoux/">Ana Tijoux</a><span class="also">Also here 2011, 2014, 2015, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KIDZAPALOOZA Stage</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T14:00">14:00 – 14:45</time><span><a href="/artists/sophi-lira/">Sophi Lira</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2019-03-31T15:45">15:45 – 16:30</time><span><a href="/artists/secret-show/">Secret Show</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2019-03-31T17:30">17:30 – 18:45</time><span>Sinergia Kids Game</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HEINEKEN Lounge Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-03-31T14:30">14:30 – 15:30</time><span>Jefe Indio</span></li>
       <li><time datetime="2019-03-31T16:00">16:00 – 17:00</time><span>Marcela Thais</span></li>
@@ -418,6 +577,8 @@
       <li><time datetime="2019-03-31T19:00">19:00 – 20:00</time><span>Fantasna</span></li>
       <li><time datetime="2019-03-31T20:15">20:15 – 21:45</time><span>Valesuchi</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Lollapalooza Chile 2019 lineup</h2>
@@ -435,6 +596,10 @@
       <li><a href="/artists/ases-falsos/">Ases Falsos</a><span class="also">Also here 2016, 2023</span></li>
       <li><a href="/artists/bad-gyal/">Bad Gyal</a></li>
       <li><a href="/artists/batalla-de-los-gallos/">Batalla de los Gallos</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 120 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/booka-shade/">Booka Shade</a></li>
       <li><a href="/artists/bring-me-the-horizon/">Bring Me The Horizon</a></li>
       <li><a href="/artists/bronko-yotte/">Bronko Yotte</a></li>
@@ -554,8 +719,9 @@
       <li><a href="/artists/years-and-years/">Years &amp; Years</a></li>
       <li>Zaturno &amp; Sole</li>
       <li>ZHU<span class="also">Also here 2024</span></li>
-      <li>Ziggy Marley</li>
+      <li><a href="/artists/ziggy-marley/">Ziggy Marley</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2019 bill</h2>
@@ -592,10 +758,12 @@
       <li><a href="/past/lollapalooza-chile-2012/">2012</a></li>
       <li><a href="/past/lollapalooza-chile-2011/">2011</a></li>
     </ul>
+    <p class="shared"><strong>2 of the 132 acts</strong> are on the <a href="/past/lollapalooza-chile-2018/">2018 bill</a> too: <a href="/artists/los-frutantes/">Los Frutantes</a> and <a href="/artists/rubio/">Rubio</a>.</p>
+    <p class="shared"><strong>2 of the 132 acts</strong> are on the <a href="/past/lollapalooza-chile-2022/">2022 bill</a> too: <a href="/artists/drefquila/">DREFQUILA</a> and <a href="/artists/rubio/">Rubio</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2019-04-01.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20190401110835/https://www.lollapaloozacl.com/horarios/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://www.lollapaloozacl.com/" rel="nofollow noopener">Official site</a></li>
@@ -604,7 +772,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

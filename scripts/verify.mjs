@@ -3260,6 +3260,29 @@ for (const [script, label] of [
     fail(`festival gallery failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// Climbing now: the right acts on the right upcoming /f/ pages, none on ended ones.
+{
+  console.log("▸ Climbing now — each act on every upcoming festival it is billed at");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-climbing-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`climbing now failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+// Insider guides: the Listen button on /f/ pages plays, and a stale guide hides.
+{
+  console.log("▸ Insider guides — Listen plays the recording, words on the page, stale guides hide");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-insider-guides.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`insider guides failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Safety & care on the Me tab opens the active festival's own page (board C54).
 {
   console.log("▸ Safety links — each festival opens its own safety page, and no row without a source");
@@ -3283,6 +3306,18 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`landing night failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+// The web pages open on the same field. Same method: the pixels behind each line.
+{
+  console.log("▸ Night pages — text on the scenes, titles, posters and fonts on 16 pages");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-night-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`night pages failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 // Item 6: festival list rows carry official art from the festival-art ledger
@@ -3956,6 +3991,21 @@ for (const [label, file] of [
   }
 }
 
+// ── Spotify photos on the public artist pages (artist-face.js): a photo only
+// for a confirmed artist, whole, with Spotify's logo and link; and the name a
+// billing's photo is looked up by.
+{
+  console.log("▸ Artist page faces — the right artist's Spotify photo or the letter");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-artist-face.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`artist page faces failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist photo machine (machine.jsx): the swatch hook and the artist hero
 // share one table. Exhaustive (every state × event pair handled or a written-
 // down no-op), every rule stepped, a write during a lookup comes up with no
@@ -4255,6 +4305,9 @@ for (const [label, file] of [
     // The career look-back: every time, move and count traced to the rows.
     process.stdout.write(execFileSync(process.execPath, ["scripts/test-career-lookback.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+    // Releases and background: every fact traced to data/artists/facts.json.
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-artist-facts.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
@@ -4381,6 +4434,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8e2. Photo credits page ──────────────────────────────────────────
+// Pictures carry no credit line, so photo-credits.html must name every
+// photographer, source and licence the three photo ledgers hold.
+{
+  console.log("▸ Photo credits gate — every shown photo has its row, no line on a picture");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-photo-credits.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    const out = execFileSync(process.execPath, ["scripts/test-photo-credits.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`photo credits failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b8f. Past festival year pages ──────────────────────────────────────
 // past/ is generated from the Past Festivals library: --check fails on a stale
 // page, an orphan or a stale sitemap-past.xml, and the test holds every set and
@@ -4395,6 +4463,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`past pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8g. Who did you see first (/first/) ───────────────────────────────
+// first/data.json is generated from data/artists/careers.json: --check fails
+// when it is stale, and the test reads every line again from the records, then
+// picks, removes, shares and opens a shared list in a browser.
+{
+  console.log("▸ Saw-first gate — every early and later set is in the records, picks stay yours");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-saw-first.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-saw-first.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`saw first failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
   }
 }
 
@@ -5034,6 +5117,20 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`crew radar failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// A crew lasts from Join until Leave, across tabs and reloads, and Leave stops
+// this phone sending its name and picks.
+{
+  console.log("▸ Crew membership gate — Join to Leave, across tabs and reloads; nothing sent after Leave");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-crew-membership.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`crew membership failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

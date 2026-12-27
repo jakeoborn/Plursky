@@ -20,16 +20,16 @@
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">
-<link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  /* The app's Today print, as on /welcome/: Sora, charcoal paper, signal teal,
+  /* The app's Today print, as on /welcome/: Chivo and Geologica, charcoal paper, signal teal,
      flare labels, the festival's own accent on the rule and the hero glow.
      The older role names (--ember, --panel, --muted, --acc …) are kept as
      aliases so the shared blocks (day-after, stage programming) need no edit. */
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
@@ -37,7 +37,7 @@
           --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; }
   html { background:var(--paper); -webkit-text-size-adjust:100%; scroll-padding-top:128px; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
@@ -47,7 +47,7 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font-weight:600; font-size:14px; letter-spacing:.14em; text-decoration:none; }
+  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
   .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
@@ -55,8 +55,8 @@
   .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
-  .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
-  .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
+  .btn.primary { background:#F5F3ED; border-color:#F5F3ED; color:#151C1D; }
+  .btn.primary:hover { background:#fff; border-color:#fff; }
   /* hero */
   .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
   /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
@@ -104,7 +104,7 @@
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
-  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row { font-family:Chivo,sans-serif; margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
   .bill-row a { color:var(--ink); text-decoration:none; }
   .bill-row a:hover { color:var(--fest); }
   .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
@@ -123,7 +123,8 @@
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
-  .poster-copy { padding:20px 18px 22px; }
+  .poster-copy { padding:20px 18px 22px; min-width:0; }
+  .poster-copy h1 { font-size:clamp(34px,10.4vw,56px); overflow-wrap:anywhere; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
   .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
@@ -143,11 +144,12 @@
     .poster-art .hills { bottom:96px; height:90px; }
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
-    .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; min-width:0; }
+    .poster-copy h1 { font-size:clamp(38px,4.6vw,56px); overflow-wrap:anywhere; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
-  h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
+  h1 { font-family:Chivo,sans-serif; font-size:clamp(38px,7.4vw,68px); font-weight:800; line-height:1; letter-spacing:-.035em; margin:0 0 14px; text-wrap:balance; }
   .meta { color:var(--text-2); margin:0 0 14px; font-size:15px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; }
   .chip { display:inline-flex; align-items:center; padding:3px 10px; border-radius:999px; border:1px solid var(--line-2);
           color:var(--ink); font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; line-height:1.5; }
@@ -167,11 +169,10 @@
   nav.jumps a:hover { color:var(--ink); border-color:var(--line-2); }
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
-  h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
+  h2 { font-family:Chivo,sans-serif; font-size:clamp(28px,5.4vw,44px); font-weight:800; letter-spacing:-.03em; line-height:1.05; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
   main > .wrap { counter-reset:sec; }
-  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
-               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
-  h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
+  h2::before { content:none; }
+  h3 { font-family:Chivo,sans-serif; font-size:21px; font-weight:800; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
@@ -239,11 +240,13 @@
   ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
   @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
   /* What we know: a grid of facts, each a label over its value. */
-  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
-  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
-  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
-  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
-  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  dl.facts { margin:18px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+  @media (min-width:760px) { dl.facts { grid-template-columns:repeat(3,1fr); gap:0 40px; } }
+  dl.facts > div { border-top:1px solid var(--line); padding:14px 0 18px; }
+  dl.facts dt { font-size:14px; color:var(--text-2); margin:0 0 3px; }
+  dl.facts dd { margin:0; font:800 19px/1.25 var(--f-title,Chivo),sans-serif; letter-spacing:-.01em; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd a { color:var(--ink); text-decoration-color:var(--signal); text-decoration-thickness:1px; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font:400 13px/1.45 var(--f-ui,Geologica),sans-serif; letter-spacing:0; }
   /* The regulars: a numbered bill, each with a dot per year on record. */
   ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
   ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
@@ -260,7 +263,7 @@
   .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
   .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
   .stats span { color:var(--text-2); font-size:13px; }
-  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars { position:relative; list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
   ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
   ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
   ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
@@ -285,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -306,10 +327,11 @@
      date, one button and the notice; nothing from Instagram or X is requested.
      The blockquote stays empty and hidden until the tap fills it. */
   section.watch blockquote.tap-embed { display:none; }
-  section.watch .embed-tap { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; max-width:540px; box-sizing:border-box; }
-  section.watch .embed-what { color:var(--ink); font-size:15px; font-weight:600; margin:0 0 10px; }
-  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; cursor:pointer; }
-  section.watch .embed-tap-note { color:var(--text-2); font-size:13px; margin:8px 0 0; }
+  section.watch .embed-tap { display:grid; gap:10px 16px; align-items:center; justify-items:start; border-top:1px solid var(--line-2,var(--line)); padding:16px 0 0; max-width:540px; box-sizing:border-box; }
+  section.watch .embed-what { color:var(--ink); font-size:16px; line-height:1.35; font-weight:600; margin:0; text-wrap:balance; }
+  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; white-space:nowrap; cursor:pointer; }
+  @media (min-width:560px) { section.watch .embed-tap { grid-template-columns:minmax(0,1fr) auto; } }
+  section.watch .embed-tap-note { grid-column:1/-1; color:var(--text-2); font-size:13px; margin:0; }
   section.watch figure.tapped .embed-tap { display:none; }
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
@@ -421,8 +443,7 @@ two.parentNode.insertBefore(twenty, two);
   <p class="meta"><span class="chip chip-upcoming">Upcoming</span>May 28–30, 2027 · Napa Valley Expo · Napa, CA</p>
   <p class="tag">Music, food and wine in Napa</p>
   <p class="countdown" data-start="2027-05-28" hidden></p>
-  <p class="checked">Sources last checked on <time datetime="2026-11-15">2026-11-15</time>.</p>
-  <p class="go"><a class="btn primary" href="/?f=bottlerock-2027">Open Plursky</a><a class="btn" href="#past-h">Explore every year</a><a class="btn" href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener" data-hero-tickets>Official tickets</a></p>
+  <p class="go"><a class="btn primary" href="/?f=bottlerock-2027">Open Plursky</a><a class="btn" href="#past-h">Explore every year</a><a class="btn" href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets</a></p>
    </div>
   </div>
  </div>
@@ -436,18 +457,17 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="bill-h">Who played BottleRock Napa Valley 2026</h2>
     <p class="note">BottleRock Napa Valley 2027's lineup is not on Plursky yet. These acts played the 2026 edition.</p>
     <p class="bill-row bill-xl"><a href="/artists/lorde/">Lorde</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/foo-fighters/">Foo Fighters</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/backstreet-boys/">Backstreet Boys</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/dj-pauly-d-x-america-rose/">DJ Pauly D x America Rose</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jess-king-x-trackstar-the-dj/">Jess King x Trackstar The DJ</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/meredith-marks-x-dj-umami/">Meredith Marks x DJ Umami</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/zedd/">Zedd</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cut-copy/">Cut Copy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lcd-soundsystem/">LCD Soundsystem</a></p>
-    <p class="bill-row bill-md"><a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mt-joy/">Mt. Joy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/flipturn/">Flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/del-water-gap/">Del Water Gap</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-alive/">The Alive</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lil-wayne/">Lil Wayne</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bigxthaplug/">BigXThaPlug</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ludacris/">Ludacris</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sombr/">Sombr</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/teddy-swims/">Teddy Swims</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-beths/">The Beths</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/dj-pauly-d-x-america-rose/">DJ Pauly D x America Rose</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jess-king-x-trackstar-the-dj/">Jess King x Trackstar The DJ</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/meredith-marks-x-dj-umami/">Meredith Marks x DJ Umami</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/zedd/">Zedd</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lcd-soundsystem/">LCD Soundsystem</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/cut-copy/">Cut Copy</a></p>
+    <p class="bill-row bill-md"><a href="/artists/midnight-generation/">Midnight Generation</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mt-joy/">Mt. Joy</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/tash-sultana/">Tash Sultana</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/flipturn/">Flipturn</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/del-water-gap/">Del Water Gap</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lil-wayne/">Lil Wayne</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ludacris/">Ludacris</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-alive/">The Alive</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/bigxthaplug/">BigXThaPlug</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sombr/">Sombr</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/teddy-swims/">Teddy Swims</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/the-beths/">The Beths</a></p>
     <p class="bill-more"><a href="/?tab=past&amp;edition=bottlerock-2026">Open BottleRock Napa Valley 2026 in Plursky</a></p>
     <p class="note">The acts that closed each night on the biggest stages lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
   <section class="photos" aria-labelledby="photos-h">
     <h2 id="photos-h">Photos from BottleRock Napa Valley</h2>
     <ul class="strip">
-      <li><figure><img src="/festival-gallery/bottlerock/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="BottleRock Napa Valley photo 1 of 2"><figcaption><a href="https://commons.wikimedia.org/wiki/File:BottleRock_2016.jpg" rel="noopener">JasaNic</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener">CC BY-SA 4.0</a> · Resized</figcaption></figure></li>
-      <li><figure><img src="/festival-gallery/bottlerock/2.webp" width="960" height="695" loading="lazy" decoding="async" alt="Avett Brothers Bottlerock"><figcaption><a href="https://commons.wikimedia.org/wiki/File:Avett_Brothers_Bottlerock_2013.jpg" rel="noopener">Trevor Bolliger</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license noopener">CC BY-SA 3.0</a> · Resized</figcaption></figure></li>
+      <li><figure><img src="/festival-gallery/bottlerock/1.webp" width="960" height="640" loading="lazy" decoding="async" alt="BottleRock Napa Valley photo 1 of 2"></figure></li>
+      <li><figure><img src="/festival-gallery/bottlerock/2.webp" width="960" height="695" loading="lazy" decoding="async" alt="Avett Brothers Bottlerock"></figure></li>
     </ul>
-    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
@@ -456,18 +476,18 @@ two.parentNode.insertBefore(twenty, two);
       <div><dt>Where</dt><dd>Napa Valley Expo · Napa, CA</dd></div>
       <div><dt>Lineup</dt><dd>Not on Plursky yet</dd></div>
       <div><dt>Set times</dt><dd>Not on Plursky yet</dd></div>
-      <div><dt>Tickets</dt><dd><a href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener">Official tickets</a></dd></div>
+      <div><dt>Tickets</dt><dd><a href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener" data-plk-ticket="official">Official tickets</a></dd></div>
       <div><dt>Ages</dt><dd><a href="https://www.bottlerocknapavalley.com/info/" rel="noopener">All ages</a> <span class="sub">21+ to drink</span><span class="sub">Page has no year</span></dd></div>
       <div><dt>Past years</dt><dd><a href="#past-h">13 years on Plursky</a></dd></div>
       <div><dt>Official site</dt><dd><a href="https://www.bottlerocknapavalley.com/" rel="noopener">www.bottlerocknapavalley.com</a></dd></div>
     </dl>
-    <p class="note">Ages and camping are from BottleRock Napa Valley's official site, checked Dec 5, 2026. Each links the page that says so.</p>
+    <p class="note">Ages and camping are from BottleRock Napa Valley's official site. Each links the page that says so.</p>
   </section>
 
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: 2026</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>BottleRock Napa Valley 2026 · May 22–24, 2026</p>
-    <p>109 sets on 7 stages, with the day, stage and time from Clashfinder (fan-made). <span class="note">Source read Dec 4, 2026.</span></p>
+    <p>109 sets on 7 stages, with the day, stage and time from Clashfinder (fan-made). <span class="note">From an unofficial source.</span></p>
     <p><a href="/?tab=past&amp;edition=bottlerock-2026">Open BottleRock Napa Valley 2026 in Plursky</a></p>
     <p class="note">This is the 2026 edition. Nothing here is BottleRock Napa Valley 2027's lineup or schedule.</p>
   </section>
@@ -490,10 +510,14 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at BottleRock Napa Valley in the most years Plursky has, 2013 to 2026. These are past performers, not BottleRock Napa Valley 2027's lineup.</p>
     <ol class="regulars">
-      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/moonalice/">Moonalice</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
-      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/napa-valley-youth-symphony/">Napa Valley Youth Symphony</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/the-alive/">The Alive</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
-      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/the-silverado-pickups/">The Silverado Pickups</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2018, 2019, 2022, 2023, 2024, 2025, 2026"><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">01</span><span class="who"><a href="/artists/napa-valley-youth-symphony/">Napa Valley Youth Symphony</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/moonalice/">Moonalice</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+      <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/the-silverado-pickups/">The Silverado Pickups</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2018, 2019, 2022, 2023, 2024, 2025, 2026"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+      <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/the-alive/">The Alive</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2016, 2017, 2018, 2019, 2022"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/con-brio/">Con Brio</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2019, 2024"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who">Silverado Pickups<span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2021"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></span></li>
@@ -501,6 +525,7 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/foo-fighters/">Foo Fighters</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2021, 2026"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/allen-stone/">Allen Stone</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2018, 2025"><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
 
@@ -521,7 +546,7 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="yr" aria-hidden="true">2017</span><a href="/past/bottlerock-2017/">BottleRock Napa Valley 2017</a><span class="sep"> — </span>May 26–28, 2017, 85 acts, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2016</span><a href="/past/bottlerock-2016/">BottleRock Napa Valley 2016</a><span class="sep"> — </span>May 27–29, 2016, 78 acts, lineup from Billboard, set times not verified</li>
       <li><span class="yr" aria-hidden="true">2015</span><a href="/past/bottlerock-2015/">BottleRock Napa Valley 2015</a><span class="sep"> — </span>May 29–31, 2015, 72 acts, set times not verified</li>
-      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/bottlerock-2014/">BottleRock Napa Valley 2014</a><span class="sep"> — </span>May 30 – Jun 1, 2014, 74 acts, lineup from sfstation.com, set times not verified</li>
+      <li><span class="yr" aria-hidden="true">2014</span><a href="/past/bottlerock-2014/">BottleRock Napa Valley 2014</a><span class="sep"> — </span>May 30 – Jun 1, 2014, 90 acts, 94 sets, set times from musicjunkiepress.com</li>
       <li><span class="yr" aria-hidden="true">2013</span><a href="/past/bottlerock-2013/">BottleRock Napa Valley 2013</a><span class="sep"> — </span>May 9–12, 2013 (the source listed 4 of the 5 days), 61 acts, lineup from sfstation.com, set times not verified</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky. A stamped year is one the festival did not hold, with the source that says so.</p>
@@ -530,26 +555,26 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="numbers-h">BottleRock Napa Valley in numbers</h2>
     <div class="stats">
       <p><b>13</b><span>years on Plursky, 2013 to 2026</span></p>
-      <p><b>882</b><span>different artists billed</span></p>
-      <p><b>86</b><span>acts in 2018, the biggest lineup</span></p>
-      <p><b>10</b><span>years for Moonalice, the most of any act</span></p>
+      <p><b>895</b><span>different artists billed</span></p>
+      <p><b>90</b><span>acts in 2014, the biggest lineup</span></p>
+      <p><b>10</b><span>years for Napa Valley Youth Symphony, the most of any act</span></p>
     </div>
     <h3>Acts on the lineup, year by year</h3>
     <ol class="bars">
-      <li style="--p:0.709"><a href="/past/bottlerock-2013/" aria-label="BottleRock Napa Valley 2013: 61 acts"><span class="v">61</span><span class="b"></span><span class="y">’13</span></a></li>
-      <li style="--p:0.860"><a href="/past/bottlerock-2014/" aria-label="BottleRock Napa Valley 2014: 74 acts"><span class="v">74</span><span class="b"></span><span class="y">’14</span></a></li>
-      <li style="--p:0.837"><a href="/past/bottlerock-2015/" aria-label="BottleRock Napa Valley 2015: 72 acts"><span class="v">72</span><span class="b"></span><span class="y">’15</span></a></li>
-      <li style="--p:0.907"><a href="/past/bottlerock-2016/" aria-label="BottleRock Napa Valley 2016: 78 acts"><span class="v">78</span><span class="b"></span><span class="y">’16</span></a></li>
-      <li style="--p:0.988"><a href="/past/bottlerock-2017/" aria-label="BottleRock Napa Valley 2017: 85 acts"><span class="v">85</span><span class="b"></span><span class="y">’17</span></a></li>
-      <li style="--p:1.000"><a href="/past/bottlerock-2018/" aria-label="BottleRock Napa Valley 2018: 86 acts"><span class="v">86</span><span class="b"></span><span class="y">’18</span></a></li>
-      <li style="--p:0.965"><a href="/past/bottlerock-2019/" aria-label="BottleRock Napa Valley 2019: 83 acts"><span class="v">83</span><span class="b"></span><span class="y">’19</span></a></li>
+      <li style="--p:0.678"><a href="/past/bottlerock-2013/" aria-label="BottleRock Napa Valley 2013: 61 acts"><span class="v">61</span><span class="b"></span><span class="y">’13</span></a></li>
+      <li style="--p:1.000"><a href="/past/bottlerock-2014/" aria-label="BottleRock Napa Valley 2014: 90 acts"><span class="v">90</span><span class="b"></span><span class="y">’14</span></a></li>
+      <li style="--p:0.800"><a href="/past/bottlerock-2015/" aria-label="BottleRock Napa Valley 2015: 72 acts"><span class="v">72</span><span class="b"></span><span class="y">’15</span></a></li>
+      <li style="--p:0.867"><a href="/past/bottlerock-2016/" aria-label="BottleRock Napa Valley 2016: 78 acts"><span class="v">78</span><span class="b"></span><span class="y">’16</span></a></li>
+      <li style="--p:0.944"><a href="/past/bottlerock-2017/" aria-label="BottleRock Napa Valley 2017: 85 acts"><span class="v">85</span><span class="b"></span><span class="y">’17</span></a></li>
+      <li style="--p:0.956"><a href="/past/bottlerock-2018/" aria-label="BottleRock Napa Valley 2018: 86 acts"><span class="v">86</span><span class="b"></span><span class="y">’18</span></a></li>
+      <li style="--p:0.922"><a href="/past/bottlerock-2019/" aria-label="BottleRock Napa Valley 2019: 83 acts"><span class="v">83</span><span class="b"></span><span class="y">’19</span></a></li>
       <li class="gap"><span class="v">×</span><span class="b"></span><span class="y">’20</span><span class="sr"> 2020: Canceled</span></li>
-      <li style="--p:0.942"><a href="/past/bottlerock-2021/" aria-label="BottleRock Napa Valley 2021: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’21</span></a></li>
-      <li style="--p:0.930"><a href="/past/bottlerock-2022/" aria-label="BottleRock Napa Valley 2022: 80 acts"><span class="v">80</span><span class="b"></span><span class="y">’22</span></a></li>
-      <li style="--p:0.884"><a href="/past/bottlerock-2023/" aria-label="BottleRock Napa Valley 2023: 76 acts"><span class="v">76</span><span class="b"></span><span class="y">’23</span></a></li>
-      <li style="--p:0.860"><a href="/past/bottlerock-2024/" aria-label="BottleRock Napa Valley 2024: 74 acts"><span class="v">74</span><span class="b"></span><span class="y">’24</span></a></li>
-      <li style="--p:0.919"><a href="/past/bottlerock-2025/" aria-label="BottleRock Napa Valley 2025: 79 acts"><span class="v">79</span><span class="b"></span><span class="y">’25</span></a></li>
-      <li style="--p:0.942"><a href="/past/bottlerock-2026/" aria-label="BottleRock Napa Valley 2026: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’26</span></a></li>
+      <li style="--p:0.900"><a href="/past/bottlerock-2021/" aria-label="BottleRock Napa Valley 2021: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’21</span></a></li>
+      <li style="--p:0.889"><a href="/past/bottlerock-2022/" aria-label="BottleRock Napa Valley 2022: 80 acts"><span class="v">80</span><span class="b"></span><span class="y">’22</span></a></li>
+      <li style="--p:0.844"><a href="/past/bottlerock-2023/" aria-label="BottleRock Napa Valley 2023: 76 acts"><span class="v">76</span><span class="b"></span><span class="y">’23</span></a></li>
+      <li style="--p:0.822"><a href="/past/bottlerock-2024/" aria-label="BottleRock Napa Valley 2024: 74 acts"><span class="v">74</span><span class="b"></span><span class="y">’24</span></a></li>
+      <li style="--p:0.878"><a href="/past/bottlerock-2025/" aria-label="BottleRock Napa Valley 2025: 79 acts"><span class="v">79</span><span class="b"></span><span class="y">’25</span></a></li>
+      <li style="--p:0.900"><a href="/past/bottlerock-2026/" aria-label="BottleRock Napa Valley 2026: 81 acts"><span class="v">81</span><span class="b"></span><span class="y">’26</span></a></li>
     </ol>
   </section>
 
@@ -577,6 +602,10 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#ec4899"><a href="/f/suenos-2027/">Sueños Music Festival 2027</a><span>May 29–30, 2027</span><span>Grant Park</span></li>
       <li style="--c:#f59e0b"><a href="/f/lightning-in-a-bottle-2027/">Lightning in a Bottle 2027</a><span>May 26–30, 2027</span><span>Buena Vista Lake</span></li>
       <li style="--c:#f472b6"><a href="/f/primavera-sound-2027/">Primavera Sound Barcelona 2027</a><span>Jun 3–5, 2027</span><span>Parc del Fòrum</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#6366f1"><a href="/f/world-club-dome-2027/">World Club Dome 2027</a><span>Jun 4–6, 2027</span><span>Deutsche Bank Park</span></li>
       <li style="--c:#a855f7"><a href="/f/project-glow-2027/">Project GLOW 2027</a><span>Jun 5–6, 2027</span><span>RFK Festival Grounds</span></li>
       <li style="--c:#ec4899"><a href="/f/beyond-wonderland-midwest-2027/">Beyond Wonderland Midwest 2027</a><span>Jun 10–13, 2027</span><span>Chicagoland Speedway</span></li>
@@ -591,23 +620,43 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#60a5fa"><a href="/f/feq-2027/">Festival d&#39;été de Québec 2027</a><span>Jul 8–18, 2027</span><span>Plains of Abraham</span></li>
       <li style="--c:#14b8a6"><a href="/f/bass-coast-2027/">Bass Coast 2027</a><span>Jul 9–12, 2027</span><span>Merritt</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
     <h2 id="sources-h">Sources</h2>
     <ul>
-      <li>Official site: <a href="https://www.bottlerocknapavalley.com/" rel="noopener">https://www.bottlerocknapavalley.com/</a> (read 2026-11-15)</li>
-      <li>Tickets: <a href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener">https://www.bottlerocknapavalley.com/tickets/</a> (official)</li>
+      <li>Official site: <a href="https://www.bottlerocknapavalley.com/" rel="noopener">https://www.bottlerocknapavalley.com/</a></li>
+      <li>Tickets: <a href="https://www.bottlerocknapavalley.com/tickets/" rel="noopener" data-plk-ticket="official">https://www.bottlerocknapavalley.com/tickets/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-26">2026-12-26</time>.</p>
   </section>
 
   <footer>
-    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
+    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a> · <a href="/photo-credits.html#g-bottlerock">Photo credits</a>
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

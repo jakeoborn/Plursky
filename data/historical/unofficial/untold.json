@@ -82,8 +82,8 @@
     "name": "Untold 2021",
     "year": 2021,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2021-09-09",
@@ -101,7 +101,25 @@
         "2021-09-12",
         "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "PRO TV"
+      ],
+      "why": "A television station's slot on the main stage, not an act."
+    },
+    "billedWithoutTime": {
+      "why": "The lineup bills Lum on the Daydreaming stage on Friday, but the timetable prints no slot for the act.",
+      "sameAs": {
+        "DOC + Guests: Facem Records": "DOC+ Guest: Facem Records",
+        "Bryan Kearey": "Bryan Kearney",
+        "Claptone (Day time special show)": "Claptone Daytime Show",
+        "Anstascia & Bloem": "Anastacia & Bloem",
+        "Paul Thomas": "Aly & Fila b2b Paul Thomas",
+        "The Gang (RO)": "The Gang",
+        "Craig Connelly": "Craig Connelly & Factor B"
+      }
+    }
   },
   "untold-2019": {
     "festivalId": "untold",
@@ -138,8 +156,15 @@
     "name": "Untold 2018",
     "year": 2018,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
+    "exclude": {
+      "billings": [
+        "Opening Ceremony",
+        "Closing Ceremony"
+      ],
+      "why": "The nightly opening and closing ceremonies are shows between sets, not billed acts."
+    },
     "dates": [
       [
         "2018-08-02",
@@ -164,8 +189,8 @@
     "name": "Untold 2017",
     "year": 2017,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2017-08-03",
@@ -216,8 +241,15 @@
     "name": "Untold 2015",
     "year": 2015,
     "timezone": "Europe/Bucharest",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "rolloverHour": 9,
+    "method": "unofficial_schedule",
+    "billedWithoutTime": {
+      "why": "Michael Calfan is printed beside Lost Frequencies with no time of its own, and local papers print Radio Killer at both 23:45 and 04:15, so neither act is given a set time.",
+      "sameAs": {
+        "Lee Buridge": "Lee Burridge",
+        "Sunner James & Ryan Marciano": "Sunnery James & Ryan Marciano"
+      }
+    },
     "dates": [
       [
         "2015-07-30",
@@ -265,5 +297,47 @@
     "billedWithoutTime": {
       "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
     }
+  },
+  "untold-2025": {
+    "festivalId": "untold",
+    "name": "Untold 2025",
+    "year": 2025,
+    "timezone": "Europe/Bucharest",
+    "rolloverHour": 8,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2025-08-07",
+        "Thursday"
+      ],
+      [
+        "2025-08-08",
+        "Friday"
+      ],
+      [
+        "2025-08-09",
+        "Saturday"
+      ],
+      [
+        "2025-08-10",
+        "Sunday"
+      ]
+    ],
+    "exclude": {
+      "billings": [
+        "TRADITIONAL ROMANIAN MOMENT",
+        "SURPRISE ACT",
+        "SURPRISE GUEST",
+        "SOUND JOURNEY WITH ANGELA",
+        "SOUL SESSION BY MULTIPLE ARTISTS",
+        "IMPROVISED JAM WITH ANGELA, KARMASAN,EMMÁRIRI & GABRIËL AUGUST"
+      ],
+      "why": "the timetable also lists slots that name no performer, a folk ceremony and sound-bath or open-jam sessions that are not sets by a billed act"
+    },
+    "billingSpellings": {
+      "MARKO GLASS x BVCOBVIA": "MARKO GLASS X BVCOVIA",
+      "DACIANT": "DACIAN T."
+    },
+    "billingSpellingsWhy": "The timetable prints \"BVCOBVIA\" and \"DACIANT\" for the acts the festival's own lineup bills as BVCOVIA and DACIAN T."
   }
 }

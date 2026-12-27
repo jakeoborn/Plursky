@@ -1,22 +1,104 @@
 {
   "id": "summerfest-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "milwaukeerecord.com",
-    "url": "https://milwaukeerecord.com/music/hey-here-are-the-8000-headliners-for-summerfest-2019/",
-    "title": "Hey! Here are the 8,000 headliners for Summerfest 2019",
-    "publisher": "Milwaukee Record",
-    "published": "2019-04-09",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "c868a348481fbcf984b273035b99f2f23abe451876ef3f2b2c2e0df9e2959f3d",
-    "bytes": 3340
+    "kind": "schedule_graphic",
+    "site": "radiomilwaukee.org",
+    "url": "https://radiomilwaukee.org/discover-music/summerfest/2019-06-11/heres-summerfests-complete-2019-daily-schedule",
+    "title": "Here's Summerfest's complete 2019 daily schedule",
+    "publisher": "Radio Milwaukee",
+    "published": "2019-06-11",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "9e19480a8e9c8e3c7ecdafab77071a105b80d6785e127c0e88d602b735f86f0d",
+    "bytes": 24213,
+    "images": [
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/9569a72/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111057%2F06-26.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/0012eb0/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111112%2F06-27.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/1cd6f16/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111123%2F06-28.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/446fb1b/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111131%2F06-29.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/330109b/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111141%2F06-30.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/cfea436/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111146%2F07-02.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/9098ad1/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111151%2F07-03.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/c8f2575/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111159%2F07-04.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/9f6215f/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111211%2F07-05.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/8f85767/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111222%2F07-06.png",
+        "width": 880,
+        "height": 983
+      },
+      {
+        "url": "https://npr.brightspotcdn.com/dims4/default/96c5df6/2147483647/strip/true/crop/1050x1173+0+0/resize/880x983!/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Flegacy%2Fwp-content%2Fuploads%2F2019%2F06%2F11111230%2F07-07.png",
+        "width": 880,
+        "height": 983
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-26T17:54:35Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-26T17:56:01Z",
+        "zoom": 2.5
+      }
+    ],
+    "read2Sha256": "7402ae5605df4db4c9780a39ed9f2a0cf67b298119e5132fd81e1a4a39b3ebd1",
+    "heldOut": "Slots the festival’s schedule printed as TBA are not listed, including the whole July 4 amphitheater show. Ludacris and Juice, whom the lineup billed, are not on it."
   },
   "printed": {
-    "days": {}
+    "days": {
+      "1": "Wednesday, June 26",
+      "2": "Thursday, June 27",
+      "3": "Friday, June 28",
+      "4": "Saturday, June 29",
+      "5": "Sunday, June 30",
+      "7": "Tuesday, July 2",
+      "8": "Wednesday, July 3",
+      "9": "Thursday, July 4",
+      "10": "Friday, July 5",
+      "11": "Saturday, July 6",
+      "12": "Sunday, July 7"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,13 +109,29 @@
     "evidence": "https://radiomilwaukee.org/discover-music/summerfest/2019-06-11/heres-summerfests-complete-2019-daily-schedule",
     "published": ""
   },
-  "note": "Headliners only: the amphitheater shows and the ground stage headliners announced on 9 April 2019; the many smaller side-stage acts are not listed, and later changes are not shown. Kept undated: the run has a planned off day on 1 July in the middle, which a dated edition cannot carry, so the article's dates are not used. Left out: the unannounced 4 July amphitheater slot (\"TBA, formerly Ozzy Osbourne\"), the festival-within-a-festival name \"Outlaw Music Festival\" (its acts are kept) and the one-letter band X.",
+  "note": "One picture a day; start times only. An amphitheater show prints one time for the whole bill. Student showcases, contest winners, ceremonies and drawings, the family and sports stages and the sponsor-house sets are left out of both readings, and a set’s tribute subtitle is not repeated in its name.",
+  "closedDays": [
+    {
+      "date": "2019-07-01",
+      "why": "The festival did not open on Monday, July 1, 2019: the festival’s schedule prints a day from June 26 to 30 and July 2 to 7."
+    }
+  ],
   "verified": {
-    "billings": 159,
-    "inSourceText": true
+    "billings": 457,
+    "inSourceText": true,
+    "sets": 470
   },
   "stageOrder": [
-    "AMERICAN FAMILY INSURANCE AMPHITHEATER"
+    "American Family Insurance Amphitheater",
+    "Miller Lite Oasis",
+    "BMO Harris Pavilion",
+    "Harley-Davidson Roadhouse",
+    "Briggs & Stratton Big Backyard",
+    "U.S. Cellular Connection Stage",
+    "Uline Warehouse",
+    "Johnson Controls World Sound Stage",
+    "Klement’s Sausage & Beer Garden",
+    "JoJo’s Martini Lounge"
   ],
   "dropped": []
 }

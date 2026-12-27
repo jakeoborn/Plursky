@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>Tomorrowland Brasil 2016</h1>
   <p class="meta">Apr 21–23, 2016 · Parque Maeda</p>
-  <p class="intro">Tomorrowland Brasil 2016 set times and lineup: 148 sets on 14 stages at Parque Maeda, Apr 21–23, 2016. The day, stage and time of each set are from tryhumble.com. 4 acts on the lineup from Itu.com.br are not on that timetable, so they are listed under “No set time found”.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=tomorrowland-brasil-2016">Open Tomorrowland Brasil 2016 in Plursky</a><a class="btn ghost" href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a></div>
+  <p class="intro">Tomorrowland Brasil 2016 set times and lineup: 148 sets on 14 stages at Parque Maeda, Apr 21–23, 2016, with <a href="/artists/afrojack/">AFROJACK</a>, <a href="/artists/armin-van-buuren/">Armin van Buuren</a> and <a href="/artists/alesso/">Alesso</a>. The day, stage and time of each set are from tryhumble.com. 4 acts on the lineup from Itu.com.br are not on that timetable, so they are listed under “No set time found”.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=tomorrowland-brasil-2016">Open Tomorrowland Brasil 2016 in Plursky</a><a class="btn ghost" href="/f/tomorrowland-brasil-2027/">Tomorrowland Brasil 2027</a><a class="btn ghost" href="/first/#add=tomorrowland-brasil-2016">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Tomorrowland Brasil 2016 set times</h2>
     <p class="note">148 sets on 14 stages. All times local (Sao Paulo time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Thursday, April 21</h3>
+    <span class="n">49 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Ferry Corsten pr. Full On</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-21T13:00">13:00 – 14:30</time><span>Naza Brothers</span></li>
       <li><time datetime="2016-04-21T14:30">14:30 – 16:00</time><span><a href="/artists/danilo-ercole/">Danilo Ercole</a><span class="also">Also here 2015</span></span></li>
@@ -219,7 +253,12 @@
       <li><time datetime="2016-04-21T22:00">22:00 – 23:30</time><span><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-21T23:30">23:30 – 01:00</time><span><a href="/artists/aly-and-fila/">Aly &amp; Fila</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Fusion Pool Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-21T13:00">13:00 – 14:30</time><span>Dash Groove</span></li>
       <li><time datetime="2016-04-21T14:30">14:30 – 16:00</time><span><a href="/artists/dubdogz/">Dubdogz</a><span class="also">Also here 2023, 2024</span></span></li>
@@ -229,20 +268,30 @@
       <li><time datetime="2016-04-21T20:30">20:30 – 22:00</time><span>Fractall</span></li>
       <li><time datetime="2016-04-21T22:00">22:00 – 23:30</time><span><a href="/artists/illusionize/">illusionize</a><span class="also">Also here 2015, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mainstage</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-21T13:00">13:00 – 14:30</time><span>Shapeless</span></li>
       <li><time datetime="2016-04-21T14:30">14:30 – 16:00</time><span><a href="/artists/illusionize/">illusionize</a><span class="also">Also here 2015, 2024</span></span></li>
       <li><time datetime="2016-04-21T16:00">16:00 – 17:00</time><span><a href="/artists/volkoder/">Volkoder</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2016-04-21T17:00">17:00 – 18:00</time><span><a href="/artists/lost-frequencies/">Lost Frequencies</a><span class="also">Also here 2015, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-21T17:00">17:00 – 18:00</time><span><a href="/artists/lost-frequencies/">Lost Frequencies</a><span class="also">Also here 2015, 2023–2025</span></span></li>
       <li><time datetime="2016-04-21T18:00">18:00 – 19:00</time><span><a href="/artists/robin-schulz/">Robin Schulz</a></span></li>
-      <li><time datetime="2016-04-21T19:00">19:00 – 20:00</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-21T19:00">19:00 – 20:00</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023–2025</span></span></li>
       <li><time datetime="2016-04-21T20:00">20:00 – 21:00</time><span><a href="/artists/ummet-ozcan/">Ummet Ozcan</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2016-04-21T21:00">21:00 – 22:00</time><span><a href="/artists/yves-v/">Yves V</a><span class="also">Also here 2015, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-21T21:00">21:00 – 22:00</time><span><a href="/artists/yves-v/">Yves V</a><span class="also">Also here 2015, 2023–2025</span></span></li>
       <li><time datetime="2016-04-21T22:00">22:00 – 23:30</time><span><a href="/artists/axwell-ingrosso/">Axwell Ʌ Ingrosso</a></span></li>
       <li><time datetime="2016-04-21T23:30">23:30 – 01:00</time><span><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2015, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Q-Dance</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-21T13:00">13:00 – 15:00</time><span>Wav3motion</span></li>
       <li><time datetime="2016-04-21T15:00">15:00 – 17:00</time><span><a href="/artists/sickddellz/">SICKDDELLZ</a></span></li>
@@ -252,7 +301,12 @@
       <li><time datetime="2016-04-21T21:30">21:30 – 23:00</time><span><a href="/artists/code-black/">Code Black</a></span></li>
       <li><time datetime="2016-04-21T23:00">23:00 – 00:00</time><span><a href="/artists/ran-d/">Ran-D</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Super You &amp; Me</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-21T13:00">13:00 – 14:30</time><span><a href="/artists/bruno-martini/">Bruno Martini</a><span class="also">Also here 2023, 2025</span></span></li>
       <li><time datetime="2016-04-21T14:30">14:30 – 16:00</time><span><a href="/artists/adriano-pagani/">Adriano Pagani</a><span class="also">Also here 2015</span></span></li>
@@ -262,7 +316,12 @@
       <li><time datetime="2016-04-21T21:00">21:00 – 22:30</time><span><a href="/artists/laidback-luke/">Laidback Luke</a><span class="also">Also here 2015, 2025</span></span></li>
       <li><time datetime="2016-04-21T22:30">22:30 – 00:00</time><span><a href="/artists/inpetto/">Inpetto</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Warung</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-21T13:00">13:00 – 14:30</time><span>Albuquerque B2B Fran Bortolossi</span></li>
       <li><time datetime="2016-04-21T14:30">14:30 – 16:00</time><span>Leozinho B2B Leo Janeiro</span></li>
@@ -273,17 +332,32 @@
       <li><time datetime="2016-04-21T21:00">21:00 – 23:00</time><span><a href="/artists/loco-dice/">Loco Dice</a></span></li>
       <li><time datetime="2016-04-21T23:00">23:00 – 01:00</time><span><a href="/artists/chris-liebing/">Chris Liebing</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>No set time found</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/mc-stretch/">Mc Stretch</a><span class="also">Also here 2015</span></span></li>
       <li><time class="untimed">No time</time><span>Mc Villain</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Friday, April 22</h3>
+    <span class="n">55 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Fusion Pool Stage</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-22T13:00">13:00 – 14:00</time><span><a href="/artists/mathy/">Mathy</a></span></li>
-      <li><time datetime="2016-04-22T14:00">14:00 – 15:00</time><span><a href="/artists/bhaskar/">Bhaskar</a><span class="also">Also here 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2016-04-22T15:00">15:00 – 16:00</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-22T14:00">14:00 – 15:00</time><span><a href="/artists/bhaskar/">Bhaskar</a><span class="also">Also here 2023–2025</span></span></li>
+      <li><time datetime="2016-04-22T15:00">15:00 – 16:00</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023–2025</span></span></li>
       <li><time datetime="2016-04-22T16:00">16:00 – 17:00</time><span><a href="/artists/bollen-and-fichtner/">Bollen &amp; Fichtner</a></span></li>
       <li><time datetime="2016-04-22T17:00">17:00 – 18:00</time><span>The Juns</span></li>
       <li><time datetime="2016-04-22T18:00">18:00 – 19:00</time><span><a href="/artists/dirtyloud/">Dirtyloud</a><span class="also">Also here 2015</span></span></li>
@@ -292,7 +366,12 @@
       <li><time datetime="2016-04-22T21:00">21:00 – 22:00</time><span><a href="/artists/romeo-blanco/">Romeo Blanco</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-22T22:00">22:00 – 23:30</time><span><a href="/artists/diego-miranda/">Diego Miranda</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mainstage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-22T13:00">13:00 – 14:30</time><span><a href="/artists/samhara/">Samhara</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-22T14:30">14:30 – 16:00</time><span><a href="/artists/bruno-barudi/">Bruno Barudi</a><span class="also">Also here 2015</span></span></li>
@@ -304,20 +383,30 @@
       <li><time datetime="2016-04-22T22:00">22:00 – 23:30</time><span><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2015, 2024, 2025</span></span></li>
       <li><time datetime="2016-04-22T23:30">23:30 – 01:00</time><span><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2024, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ALOK presents Brazilian Bass</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-22T13:00">13:00 – 14:00</time><span>Felten</span></li>
       <li><time datetime="2016-04-22T14:00">14:00 – 15:30</time><span>Liu<span class="also">Also here 2024, 2025</span></span></li>
       <li><time datetime="2016-04-22T15:30">15:30 – 16:30</time><span><a href="/artists/loulou-players/">Loulou Players</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-22T16:30">16:30 – 18:00</time><span><a href="/artists/dazzo/">Dazzo</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-22T18:00">18:00 – 19:00</time><span><a href="/artists/illusionize/">illusionize</a><span class="also">Also here 2015, 2024</span></span></li>
-      <li><time datetime="2016-04-22T19:00">19:00 – 20:00</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-22T19:00">19:00 – 20:00</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023–2025</span></span></li>
       <li><time datetime="2016-04-22T20:00">20:00 – 21:00</time><span><a href="/artists/doozie/">Doozie</a><span class="also">Also here 2015, 2024</span></span></li>
       <li><time datetime="2016-04-22T21:00">21:00 – 22:00</time><span><a href="/artists/sevenn/">Sevenn</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2016-04-22T22:00">22:00 – 23:30</time><span>AKA AKA &amp; Thalstroem</span></li>
       <li><time datetime="2016-04-22T23:30">23:30 – 01:00</time><span><a href="/artists/chris-lake/">Chris Lake</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Protocol Records hosted by Green Valley</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-22T13:00">13:00 – 14:30</time><span><a href="/artists/raul-mendes/">Raul Mendes</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-22T14:30">14:30 – 16:00</time><span>Jakko</span></li>
@@ -328,7 +417,12 @@
       <li><time datetime="2016-04-22T22:00">22:00 – 23:30</time><span><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2015, 2025</span></span></li>
       <li><time datetime="2016-04-22T23:30">23:30 – 01:00</time><span><a href="/artists/wildstylez/">Wildstylez</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Psytrance</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-22T13:00">13:00 – 15:00</time><span><a href="/artists/ruback/">RUBACK</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2016-04-22T15:00">15:00 – 16:00</time><span>Skipper</span></li>
@@ -340,7 +434,12 @@
       <li><time datetime="2016-04-22T22:30">22:30 – 23:30</time><span>Paranormal Attack</span></li>
       <li><time datetime="2016-04-22T23:30">23:30 – 01:00</time><span><a href="/artists/infected-mushroom/">Infected Mushroom</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Smash The House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-22T13:00">13:00 – 14:00</time><span>ASSADii</span></li>
       <li><time datetime="2016-04-22T14:00">14:00 – 15:30</time><span><a href="/artists/futuristic-polar-bears/">Futuristic Polar Bears</a></span></li>
@@ -351,12 +450,27 @@
       <li><time datetime="2016-04-22T22:00">22:00 – 23:30</time><span><a href="/artists/chuckie/">Chuckie</a></span></li>
       <li><time datetime="2016-04-22T23:30">23:30 – 01:00</time><span><a href="/artists/wolfpack/">Wolfpack</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/smash-the-house-family/">Smash The House Family</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Saturday, April 23</h3>
+    <span class="n">48 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Fusion Pool Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-23T13:00">13:00 – 14:30</time><span><a href="/artists/mashpop/">Mashpop</a></span></li>
       <li><time datetime="2016-04-23T14:30">14:30 – 16:00</time><span><a href="/artists/mary-olivetti/">Mary Olivetti</a></span></li>
@@ -366,7 +480,12 @@
       <li><time datetime="2016-04-23T20:30">20:30 – 22:00</time><span>AKA AKA &amp; Thalstroem</span></li>
       <li><time datetime="2016-04-23T22:00">22:00 – 23:30</time><span><a href="/artists/double-pleasure/">Double Pleasure</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mainstage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-23T13:00">13:00 – 14:30</time><span>Viktor Mora B2B Naccarati</span></li>
       <li><time datetime="2016-04-23T14:30">14:30 – 16:00</time><span><a href="/artists/mystique/">Mystique</a><span class="also">Also here 2015</span></span></li>
@@ -378,7 +497,12 @@
       <li><time datetime="2016-04-23T22:30">22:30 – 00:00</time><span><a href="/artists/steve-angello/">Steve Angello</a><span class="also">Also here 2015, 2023</span></span></li>
       <li><time datetime="2016-04-23T00:00">00:00 – 01:00</time><span><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a><span class="also">Also here 2015, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>DJ Marky and Friends</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-23T13:00">13:00 – 15:00</time><span>Andrezz B2B L-Side</span></li>
       <li><time datetime="2016-04-23T15:00">15:00 – 17:00</time><span><a href="/artists/dj-patife/">DJ Patife</a><span class="also">Also here 2015</span></span></li>
@@ -387,10 +511,15 @@
       <li><time datetime="2016-04-23T21:00">21:00 – 23:00</time><span><a href="/artists/dj-marky/">DJ Marky</a><span class="also">Also here 2015, 2023, 2024</span></span></li>
       <li><time datetime="2016-04-23T23:00">23:00 – 01:00</time><span><a href="/artists/dj-hype/">DJ Hype</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Diynamic</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-23T13:00">13:00 – 14:00</time><span><a href="/artists/davis/">Davis</a><span class="also">Also here 2023</span></span></li>
-      <li><time datetime="2016-04-23T14:00">14:00 – 15:30</time><span><a href="/artists/anna/">ANNA</a><span class="also">Also here 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-23T14:00">14:00 – 15:30</time><span><a href="/artists/anna/">ANNA</a><span class="also">Also here 2023–2025</span></span></li>
       <li><time datetime="2016-04-23T15:30">15:30 – 17:00</time><span><a href="/artists/karmon/">Karmon</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T17:00">17:00 – 18:00</time><span><a href="/artists/stimming/">Stimming</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T18:00">18:00 – 20:00</time><span><a href="/artists/hosh/">HOSH</a><span class="also">Also here 2015</span></span></li>
@@ -398,7 +527,12 @@
       <li><time datetime="2016-04-23T22:00">22:00 – 23:00</time><span><a href="/artists/kollektiv-turmstrasse/">Kollektiv Turmstrasse</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T23:00">23:00 – 01:00</time><span><a href="/artists/solomun/">Solomun</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Luv n' Beats</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-23T13:00">13:00 – 14:30</time><span><a href="/artists/edu-poppo/">Edu Poppo</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T14:30">14:30 – 15:30</time><span><a href="/artists/junior-c/">Junior C</a><span class="also">Also here 2015</span></span></li>
@@ -410,21 +544,33 @@
       <li><time datetime="2016-04-23T22:00">22:00 – 23:30</time><span><a href="/artists/volkoder/">Volkoder</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T23:30">23:30 – 01:00</time><span><a href="/artists/kolombo/">Kolombo</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>V Sessions hosted by Anzu</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2016-04-23T13:00">13:00 – 14:00</time><span><a href="/artists/mathy/">Mathy</a></span></li>
       <li><time datetime="2016-04-23T14:00">14:00 – 15:30</time><span><a href="/artists/flow-and-zeo/">Flow &amp; Zeo</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T15:30">15:30 – 17:00</time><span><a href="/artists/soldera/">Soldera</a><span class="also">Also here 2015, 2024</span></span></li>
       <li><time datetime="2016-04-23T17:00">17:00 – 19:00</time><span><a href="/artists/viktor-mora/">Viktor Mora</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2016-04-23T19:00">19:00 – 20:30</time><span><a href="/artists/brian-cross/">Brian Cross</a></span></li>
-      <li><time datetime="2016-04-23T20:30">20:30 – 22:00</time><span><a href="/artists/yves-v/">Yves V</a><span class="also">Also here 2015, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2016-04-23T20:30">20:30 – 22:00</time><span><a href="/artists/yves-v/">Yves V</a><span class="also">Also here 2015, 2023–2025</span></span></li>
       <li><time datetime="2016-04-23T22:00">22:00 – 23:30</time><span><a href="/artists/dimitri-vangelis-and-wyman/">Dimitri Vangelis &amp; Wyman</a></span></li>
       <li><time datetime="2016-04-23T23:30">23:30 – 01:00</time><span><a href="/artists/glowinthedark/">GLOWINTHEDARK</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/stamina-mc/">Stamina Mc</a></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Tomorrowland Brasil 2016 lineup</h2>
@@ -436,16 +582,20 @@
       <li>AKA AKA &amp; Thalstroem</li>
       <li>Albuquerque B2B Fran Bortolossi</li>
       <li><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2024, 2025</span></li>
-      <li><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/alok/">Alok</a><span class="also">Also here 2015, 2023–2025</span></li>
       <li><a href="/artists/aly-and-fila/">Aly &amp; Fila</a><span class="also">Also here 2015</span></li>
       <li>Andrezz B2B L-Side</li>
-      <li><a href="/artists/anna/">ANNA</a><span class="also">Also here 2023, 2024, 2025</span></li>
+      <li><a href="/artists/anna/">ANNA</a><span class="also">Also here 2023–2025</span></li>
       <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2015, 2024, 2025</span></li>
       <li><a href="/artists/arno-cost/">Arno Cost</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 126 acts</summary>
+    <ul class="acts">
       <li>ASSADii</li>
       <li><a href="/artists/audiotricz/">Audiotricz</a></li>
       <li><a href="/artists/axwell-ingrosso/">Axwell Ʌ Ingrosso</a></li>
-      <li><a href="/artists/bhaskar/">Bhaskar</a><span class="also">Also here 2023, 2024, 2025</span></li>
+      <li><a href="/artists/bhaskar/">Bhaskar</a><span class="also">Also here 2023–2025</span></li>
       <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/bollen-and-fichtner/">Bollen &amp; Fichtner</a></li>
       <li><a href="/artists/brian-cross/">Brian Cross</a></li>
@@ -512,7 +662,7 @@
       <li><a href="/artists/liquid-soul/">Liquid Soul</a><span class="also">Also here 2024</span></li>
       <li>Liu<span class="also">Also here 2024, 2025</span></li>
       <li><a href="/artists/loco-dice/">Loco Dice</a></li>
-      <li><a href="/artists/lost-frequencies/">Lost Frequencies</a><span class="also">Also here 2015, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/lost-frequencies/">Lost Frequencies</a><span class="also">Also here 2015, 2023–2025</span></li>
       <li><a href="/artists/loulou-players/">Loulou Players</a><span class="also">Also here 2015</span></li>
       <li>Lúcio</li>
       <li><a href="/artists/mark-sherry/">Mark Sherry</a></li>
@@ -567,20 +717,21 @@
       <li><a href="/artists/wolfpack/">Wolfpack</a><span class="also">Also here 2015</span></li>
       <li>Wrechiski</li>
       <li><a href="/artists/wrecked-machines/">Wrecked Machines</a><span class="also">Also here 2024, 2025</span></li>
-      <li><a href="/artists/yves-v/">Yves V</a><span class="also">Also here 2015, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/yves-v/">Yves V</a><span class="also">Also here 2015, 2023–2025</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2016 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Tomorrowland Brasil in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/alok/">Alok</a> <span class="note">5 years: 2015, 2016, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/lost-frequencies/">Lost Frequencies</a> <span class="note">5 years: 2015, 2016, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/yves-v/">Yves V</a> <span class="note">5 years: 2015, 2016, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/alok/">Alok</a> <span class="note">5 years: 2015, 2016, 2023–2025</span></li>
+      <li><a href="/artists/lost-frequencies/">Lost Frequencies</a> <span class="note">5 years: 2015, 2016, 2023–2025</span></li>
+      <li><a href="/artists/yves-v/">Yves V</a> <span class="note">5 years: 2015, 2016, 2023–2025</span></li>
       <li><a href="/artists/afrojack/">AFROJACK</a> <span class="note">4 years: 2015, 2016, 2023, 2024</span></li>
-      <li><a href="/artists/anna/">ANNA</a> <span class="note">4 years: 2016, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/anna/">ANNA</a> <span class="note">4 years: 2016, 2023–2025</span></li>
       <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a> <span class="note">4 years: 2015, 2016, 2024, 2025</span></li>
-      <li><a href="/artists/bhaskar/">Bhaskar</a> <span class="note">4 years: 2016, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/bhaskar/">Bhaskar</a> <span class="note">4 years: 2016, 2023–2025</span></li>
       <li><a href="/artists/dj-marky/">DJ Marky</a> <span class="note">4 years: 2015, 2016, 2023, 2024</span></li>
       <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a> <span class="note">4 years: 2015, 2016, 2023, 2024</span></li>
       <li><a href="/artists/adriatique/">Adriatique</a> <span class="note">3 years: 2015, 2016, 2024</span></li>
@@ -596,10 +747,12 @@
       <li><strong aria-current="page">2016</strong></li>
       <li><a href="/past/tomorrowland-brasil-2015/">2015</a></li>
     </ul>
+    <p class="shared"><strong>61 of the 138 acts</strong> are on the <a href="/past/tomorrowland-brasil-2015/">2015 bill</a> too: <a href="/artists/adriano-pagani/">Adriano Pagani</a>, <a href="/artists/adriatique/">Adriatique</a>, <a href="/artists/afrojack/">AFROJACK</a>, Albuquerque B2B Fran Bortolossi, <a href="/artists/alok/">Alok</a>, <a href="/artists/aly-and-fila/">Aly &amp; Fila</a>, <a href="/artists/armin-van-buuren/">Armin van Buuren</a>, <a href="/artists/blasterjaxx/">Blasterjaxx</a> and 53 more.</p>
+    <p class="shared"><strong>17 of the 138 acts</strong> are on the <a href="/past/tomorrowland-brasil-2023/">2023 bill</a> too: <a href="/artists/afrojack/">AFROJACK</a>, <a href="/artists/alok/">Alok</a>, <a href="/artists/anna/">ANNA</a>, <a href="/artists/bhaskar/">Bhaskar</a>, <a href="/artists/bruno-martini/">Bruno Martini</a>, <a href="/artists/davis/">Davis</a>, <a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a>, <a href="/artists/dj-marky/">DJ Marky</a> and 9 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. 4 acts on the lineup from Itu.com.br are not on that timetable, so they are listed under “No set time found”. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com. 4 acts on the lineup from Itu.com.br are not on that timetable, so they are listed under “No set time found”.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/tomorrowland-brasil-2016" rel="nofollow noopener">Tomorrowland Brasil 2016 Set Times &amp; Lineup — April 21 - 23, 2016 • Humble</a></li>
       <li><a href="https://www.itu.com.br/entretenimento/noticia/tomorrowland-brasil-divulga-line-up-completo-para-a-edicao-2016-20160301" rel="nofollow noopener">Tomorrowland Brasil divulga line up completo para a edição 2016</a></li>
@@ -608,7 +761,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

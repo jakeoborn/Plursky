@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>Coachella 2010</h1>
   <p class="meta">Apr 16–18, 2010 · Empire Polo Club</p>
-  <p class="intro">Coachella 2010 set times and lineup: 135 sets on 5 stages at Empire Polo Club, Apr 16–18, 2010. The day, stage and time of each set are as the festival's official schedule printed them.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=coachella-2010">Open Coachella 2010 in Plursky</a><a class="btn ghost" href="/f/coachella-2027/">Coachella 2027</a></div>
+  <p class="intro">Coachella 2010 set times and lineup: 135 sets on 5 stages at Empire Polo Club, Apr 16–18, 2010, with <a href="/artists/jay-z/">Jay Z</a>, <a href="/artists/tiesto/">Tiësto</a> and <a href="/artists/gorillaz/">Gorillaz</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=coachella-2010">Open Coachella 2010 in Plursky</a><a class="btn ghost" href="/f/coachella-2027/">Coachella 2027</a><a class="btn ghost" href="/first/#add=coachella-2010">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Coachella 2010 set times</h2>
     <p class="note">135 sets on 5 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, April 16</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-16T14:35">14:35 – 15:25</time><span><a href="/artists/wale/">Wale</a></span></li>
       <li><time datetime="2010-04-16T15:50">15:50 – 16:40</time><span>Calle 13</span></li>
@@ -218,7 +252,12 @@
       <li><time datetime="2010-04-16T21:05">21:05 – 22:00</time><span><a href="/artists/lcd-soundsystem/">LCD Soundsystem</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2010-04-16T22:50">22:50</time><span><a href="/artists/jay-z/">Jay Z</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-16T13:00">13:00 – 13:45</time><span>Alana Grace</span></li>
       <li><time datetime="2010-04-16T14:10">14:10 – 14:55</time><span><a href="/artists/deer-tick/">Deer Tick</a></span></li>
@@ -230,13 +269,18 @@
       <li><time datetime="2010-04-16T21:55">21:55 – 22:45</time><span><a href="/artists/vampire-weekend/">Vampire Weekend</a><span class="also">Also here 2013, 2024</span></span></li>
       <li><time datetime="2010-04-16T23:20">23:20 – 00:10</time><span>Public Image Limited</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-16T12:30">12:30 – 13:05</time><span>Kate Miller-Heidke</span></li>
       <li><time datetime="2010-04-16T13:25">13:25 – 14:05</time><span>P.O.S.</span></li>
       <li><time datetime="2010-04-16T14:25">14:25 – 15:05</time><span>Iglu &amp; Hartly</span></li>
       <li><time datetime="2010-04-16T15:30">15:30 – 16:10</time><span><a href="/artists/sleigh-bells/">Sleigh Bells</a><span class="also">Also here 2011, 2014</span></span></li>
-      <li><time datetime="2010-04-16T16:35">16:35 – 17:20</time><span>Hockey</span></li>
+      <li><time datetime="2010-04-16T16:35">16:35 – 17:20</time><span><a href="/artists/hockey/">Hockey</a></span></li>
       <li><time datetime="2010-04-16T17:45">17:45 – 18:30</time><span>The Dillinger Escape Plan</span></li>
       <li><time datetime="2010-04-16T18:55">18:55 – 19:55</time><span>Gil Scott-Heron</span></li>
       <li><time datetime="2010-04-16T20:20">20:20 – 21:10</time><span><a href="/artists/la-roux/">La Roux</a><span class="also">Also here 2013</span></span></li>
@@ -244,7 +288,12 @@
       <li><time datetime="2010-04-16T22:45">22:45 – 23:30</time><span>Ceu</span></li>
       <li><time datetime="2010-04-16T23:55">23:55 – 00:45</time><span>The Whitest Boy Alive</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-16T13:00">13:00 – 13:40</time><span>Jets Overhead</span></li>
       <li><time datetime="2010-04-16T14:00">14:00 – 14:45</time><span><a href="/artists/baroness/">Baroness</a></span></li>
@@ -256,7 +305,12 @@
       <li><time datetime="2010-04-16T21:20">21:20 – 22:10</time><span>Imogen Heap</span></li>
       <li><time datetime="2010-04-16T23:10">23:10 – 00:20</time><span><a href="/artists/fever-ray/">Fever Ray</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-16T13:00">13:00 – 14:15</time><span>Pablo Hassan</span></li>
       <li><time datetime="2010-04-16T14:15">14:15 – 15:00</time><span>DJ Lance Rock</span></li>
@@ -269,10 +323,20 @@
       <li><time datetime="2010-04-16T22:15">22:15 – 23:30</time><span><a href="/artists/benny-benassi/">Benny Benassi</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2010-04-16T23:35">23:35 – 00:50</time><span><a href="/artists/deadmau5/">deadmau5</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, April 17</h3>
+    <span class="n">48 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2010-04-17T12:45">12:45 – 13:25</time><span>Steel Train</span></li>
+      <li><time datetime="2010-04-17T12:45">12:45 – 13:25</time><span><a href="/artists/steel-train/">Steel Train</a></span></li>
       <li><time datetime="2010-04-17T13:45">13:45 – 14:35</time><span>Zoe<span class="also">Also here 2014</span></span></li>
       <li><time datetime="2010-04-17T15:00">15:00 – 15:50</time><span>Old Crow Medicine Show</span></li>
       <li><time datetime="2010-04-17T16:15">16:15 – 17:00</time><span><a href="/artists/white-rabbits/">White Rabbits</a></span></li>
@@ -282,7 +346,12 @@
       <li><time datetime="2010-04-17T21:35">21:35 – 23:05</time><span><a href="/artists/muse/">Muse</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2010-04-17T23:40">23:40</time><span><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-17T12:25">12:25 – 13:15</time><span>Rx Bandits</span></li>
       <li><time datetime="2010-04-17T13:35">13:35 – 14:25</time><span>Porcupine Tree</span></li>
@@ -294,20 +363,30 @@
       <li><time datetime="2010-04-17T20:50">20:50 – 21:40</time><span><a href="/artists/mgmt/">MGMT</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2010-04-17T23:05">23:05 – 00:00</time><span>The Dead Weather</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-17T12:05">12:05 – 12:45</time><span><a href="/artists/frank-turner/">Frank Turner</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2010-04-17T13:05">13:05 – 13:50</time><span><a href="/artists/the-almighty-defenders/">The Almighty Defenders</a></span></li>
       <li><time datetime="2010-04-17T14:15">14:15 – 15:00</time><span><a href="/artists/portugal-the-man/">Portugal. the Man</a><span class="also">Also here 2013, 2018</span></span></li>
       <li><time datetime="2010-04-17T15:25">15:25 – 16:10</time><span><a href="/artists/girls/">Girls</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2010-04-17T16:35">16:35 – 17:20</time><span><a href="/artists/band-of-skulls/">Band of Skulls</a><span class="also">Also here 2012</span></span></li>
-      <li><time datetime="2010-04-17T17:45">17:45 – 18:35</time><span>The Raveonettes</span></li>
+      <li><time datetime="2010-04-17T17:45">17:45 – 18:35</time><span><a href="/artists/the-raveonettes/">The Raveonettes</a></span></li>
       <li><time datetime="2010-04-17T19:00">19:00 – 19:50</time><span><a href="/artists/corinne-bailey-rae/">Corinne Bailey Rae</a></span></li>
       <li><time datetime="2010-04-17T20:15">20:15 – 21:05</time><span>Bad Lieutenant</span></li>
       <li><time datetime="2010-04-17T22:45">22:45 – 23:35</time><span><a href="/artists/flying-lotus/">Flying Lotus</a><span class="also">Also here 2012, 2015</span></span></li>
       <li><time datetime="2010-04-17T00:00">00:00 – 00:50</time><span>Sia<span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-17T13:00">13:00 – 13:50</time><span>John Waters</span></li>
       <li><time datetime="2010-04-17T14:00">14:00 – 14:45</time><span>Shooter Jennings &amp; Hierophant</span></li>
@@ -320,7 +399,12 @@
       <li><time datetime="2010-04-17T22:35">22:35 – 23:25</time><span>Les Claypool</span></li>
       <li><time datetime="2010-04-17T23:50">23:50 – 00:45</time><span><a href="/artists/devo/">Devo</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-17T13:00">13:00 – 14:35</time><span><a href="/artists/sam-xl/">Sam XL</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-04-17T14:35">14:35 – 16:05</time><span><a href="/artists/jason-bentley/">Jason Bentley</a><span class="also">Also here 2013, 2015, 2018</span></span></li>
@@ -333,8 +417,18 @@
       <li><time datetime="2010-04-17T23:35">23:35 – 23:55</time><span><a href="/artists/die-antwoord/">Die Antwoord</a></span></li>
       <li><time datetime="2010-04-17T00:05">00:05 – 00:55</time><span><a href="/artists/2manydj-s/">2ManyDJ's</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Sunday, April 18</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-18T13:30">13:30 – 14:15</time><span><a href="/artists/babasonicos/">Babasonicos</a></span></li>
       <li><time datetime="2010-04-18T14:40">14:40 – 15:25</time><span>B.o.B</span></li>
@@ -344,7 +438,12 @@
       <li><time datetime="2010-04-18T19:45">19:45 – 20:55</time><span><a href="/artists/pavement/">Pavement</a></span></li>
       <li><time datetime="2010-04-18T22:30">22:30</time><span><a href="/artists/gorillaz/">Gorillaz</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-18T12:15">12:15 – 12:55</time><span>The Middle East</span></li>
       <li><time datetime="2010-04-18T13:20">13:20 – 14:00</time><span>Delphic</span></li>
@@ -355,7 +454,12 @@
       <li><time datetime="2010-04-18T19:10">19:10 – 20:00</time><span><a href="/artists/phoenix/">Phoenix</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2010-04-18T21:00">21:00</time><span><a href="/artists/thom-yorke/">Thom Yorke</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-18T12:10">12:10 – 12:50</time><span><a href="/artists/kevin-devine/">Kevin Devine</a></span></li>
       <li><time datetime="2010-04-18T13:05">13:05 – 13:50</time><span>Hypnotic Brass Ensemble</span></li>
@@ -366,11 +470,16 @@
       <li><time datetime="2010-04-18T19:00">19:00 – 19:45</time><span>Sly Stone</span></li>
       <li><time datetime="2010-04-18T20:10">20:10 – 20:55</time><span><a href="/artists/little-boots/">Little Boots</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-18T12:00">12:00 – 12:40</time><span>One EskimO</span></li>
       <li><time datetime="2010-04-18T12:55">12:55 – 13:40</time><span><a href="/artists/the-soft-pack/">The Soft Pack</a></span></li>
-      <li><time datetime="2010-04-18T14:05">14:05 – 14:50</time><span>King Khan and the Shrines</span></li>
+      <li><time datetime="2010-04-18T14:05">14:05 – 14:50</time><span><a href="/artists/king-khan-and-the-shrines/">King Khan and the Shrines</a></span></li>
       <li><time datetime="2010-04-18T15:15">15:15 – 16:00</time><span><a href="/artists/mutemath/">MUTEMATH</a></span></li>
       <li><time datetime="2010-04-18T16:25">16:25 – 17:10</time><span><a href="/artists/matt-and-kim/">Matt &amp; Kim</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2010-04-18T17:35">17:35 – 18:20</time><span><a href="/artists/julian-casablancas/">Julian Casablancas</a><span class="also">Also here 2014</span></span></li>
@@ -379,7 +488,12 @@
       <li><time datetime="2010-04-18T21:25">21:25 – 22:15</time><span><a href="/artists/the-big-pink/">The Big Pink</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2010-04-18T22:40">22:40 – 23:30</time><span>Yann Tiersen</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-04-18T12:00">12:00 – 13:30</time><span>Paparazzi</span></li>
       <li><time datetime="2010-04-18T13:30">13:30 – 14:30</time><span>Talvin Singh</span></li>
@@ -390,6 +504,8 @@
       <li><time datetime="2010-04-18T20:05">20:05 – 21:00</time><span><a href="/artists/orbital/">Orbital</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2010-04-18T21:30">21:30 – 22:30</time><span><a href="/artists/plastikman/">Plastikman</a></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Coachella 2010 lineup</h2>
@@ -407,6 +523,10 @@
       <li><a href="/artists/baroness/">Baroness</a></li>
       <li><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2013, 2019</span></li>
       <li><a href="/artists/beach-house/">Beach House</a><span class="also">Also here 2013, 2016</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 123 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/benny-benassi/">Benny Benassi</a><span class="also">Also here 2013</span></li>
       <li>Calle 13</li>
       <li><a href="/artists/camera-obscura/">Camera Obscura</a></li>
@@ -442,7 +562,7 @@
       <li><a href="/artists/gorillaz/">Gorillaz</a><span class="also">Also here 2023</span></li>
       <li>Gossip</li>
       <li><a href="/artists/grizzly-bear/">Grizzly Bear</a><span class="also">Also here 2013</span></li>
-      <li>Hockey</li>
+      <li><a href="/artists/hockey/">Hockey</a></li>
       <li><a href="/artists/hot-chip/">Hot Chip</a><span class="also">Also here 2013, 2022</span></li>
       <li>Hypnotic Brass Ensemble</li>
       <li>Iglu &amp; Hartly</li>
@@ -457,7 +577,7 @@
       <li><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2012, 2015, 2026</span></li>
       <li>Kate Miller-Heidke</li>
       <li><a href="/artists/kevin-devine/">Kevin Devine</a></li>
-      <li>King Khan and the Shrines</li>
+      <li><a href="/artists/king-khan-and-the-shrines/">King Khan and the Shrines</a></li>
       <li><a href="/artists/la-roux/">La Roux</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/lcd-soundsystem/">LCD Soundsystem</a><span class="also">Also here 2016</span></li>
       <li>Les Claypool</li>
@@ -499,7 +619,7 @@
       <li><a href="/artists/sleigh-bells/">Sleigh Bells</a><span class="also">Also here 2011, 2014</span></li>
       <li>Sly Stone</li>
       <li><a href="/artists/spoon/">Spoon</a></li>
-      <li>Steel Train</li>
+      <li><a href="/artists/steel-train/">Steel Train</a></li>
       <li>Street Sweeper Social Club</li>
       <li><a href="/artists/sunny-day-real-estate/">Sunny Day Real Estate</a></li>
       <li>Talvin Singh</li>
@@ -511,7 +631,7 @@
       <li>The Dillinger Escape Plan</li>
       <li><a href="/artists/the-glitch-mob/">The Glitch Mob</a><span class="also">Also here 2014</span></li>
       <li>The Middle East</li>
-      <li>The Raveonettes</li>
+      <li><a href="/artists/the-raveonettes/">The Raveonettes</a></li>
       <li><a href="/artists/the-soft-pack/">The Soft Pack</a></li>
       <li><a href="/artists/the-specials/">The Specials</a></li>
       <li><a href="/artists/the-temper-trap/">The Temper Trap</a></li>
@@ -531,6 +651,7 @@
       <li><a href="/artists/z-trip/">Z-Trip</a></li>
       <li>Zoe<span class="also">Also here 2014</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2010 bill</h2>
@@ -568,10 +689,11 @@
       <li><a href="/past/coachella-2011/">2011</a></li>
       <li><strong aria-current="page">2010</strong></li>
     </ul>
+    <p class="shared"><strong>2 of the 135 acts</strong> are on the <a href="/past/coachella-2011/">2011 bill</a> too: <a href="/artists/sam-xl/">Sam XL</a> and <a href="/artists/sleigh-bells/">Sleigh Bells</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Official source archived 2010-05-10.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="http://www.coachella.com/event/set-times" rel="nofollow noopener">Official site</a></li>
     </ul>
@@ -579,7 +701,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -23,14 +23,15 @@
 //   4. An edition with fewer than MIN_ACTS acts gets no page (too thin to
 //      answer the search); it stays in the app.
 //   5. <lastmod> moves only when a page's content changes (past/lastmod.json).
+import { fold, findBox, FOLD_CSS, FOLD_JS, FOLD_OVER_SETS } from './lib/page-folds.mjs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 import { artistPageKeys } from './lib/artist-pages.mjs';
-import { sourceDate } from './lib/festival-page-data.mjs';
-import { pastPageIds, MIN_ACTS } from './lib/past-pages.mjs';
+import { yearRange } from './lib/career-lookback.mjs';
+import { pastPageIds, MIN_ACTS, SHORT_NAMES } from './lib/past-pages.mjs';
 import { loadRegistry } from './lib/load-registry.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -117,7 +118,10 @@ function sourceSentence(row, ed) {
   if (un && un.kind === 'festival_site') return `The day, stage and time of each set are from the festival's own timetable on ${esc(un.name)}.`;
   if (un) {
     const b = pv.billedWithoutTime, ls = b?.lineupSource || {};
-    const more = b ? ` ${b.acts === 1 ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${b.acts === 1 ? 'is' : 'are'} not on that timetable, so ${b.acts === 1 ? 'it is' : 'they are'} listed under “No set time found”.` : '';
+    // An act whose lineup names its stage stays on that stage with no time
+    // (onStage); any other is under "No set time found".
+    const on = b?.onStage || 0, one = b?.acts === 1;
+    const more = b ? ` ${one ? 'One act' : `${b.acts} acts`} on the lineup from ${esc((ls.publisher || ls.site || 'another source').replace(/^www\./, ''))} ${on && on === b.acts ? `${one ? 'has' : 'have'} no time on that timetable, so ${one ? 'it is listed on its stage' : 'they are listed on their stages'} with no time.` : `${one ? 'is' : 'are'} not on that timetable, so ${on ? `${on} ${on === 1 ? 'is' : 'are'} listed on ${on === 1 ? 'its stage' : 'their stages'} with no time and the rest are` : one ? 'it is' : 'they are'} listed under “No set time found”.`}` : '';
     const bill = (ed.sets || []).some(s => s.billStart) ? ' “Bill from” is the start of a bill several acts shared; the source gives no time for each act.' : '';
     return `The day, stage and time of each set are from ${esc(un.name)}.${bill}${ed.partial ? ` ${esc(ed.partial.text)}` : ''}${(ed.notes || []).filter(n => n.report).map(n => ` ${esc(n.text)}`).join('')}${more}`;
   }
@@ -142,8 +146,7 @@ function sourceLinks(ed) {
 
 const CSS = `<style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -165,17 +168,20 @@ const CSS = `<style>
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
-  footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
+${FOLD_CSS}  footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>`;
 
 // iOS Safari's Smart App Banner. Page chrome, not content: the lastmod hash
 // leaves it out, the same as the genre and artist pages.
 const APP_BANNER = appBannerMeta(CT) + '\n';
-function shell({ title, desc, url, ld, body }, lastmod) {
+function shell({ title, desc, url, ld, body, css = '' }, lastmod) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -194,6 +200,8 @@ ${APP_BANNER}<title>${esc(title)}</title>
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 ${CSS}
+<link rel="stylesheet" href="/night.css">
+${css}<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 </script>
@@ -201,12 +209,23 @@ ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref(CT)}">Get the app</a></nav></div></header>
 ${body}
-<footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
-<script src="/analytics.js" defer></script>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+${body.includes('<details') ? FOLD_JS : ''}<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
 }
+
+// Which performers an edition bills, for "also on the 2014 bill". A key the
+// link rule above does not trust on that edition is left out.
+const _bill = new Map();
+const billOf = id => {
+  // An index row with no edition file (a year without a page) has no bill to compare.
+  const file = path.join(HIST, 'editions', `${id}.json`);
+  if (!_bill.has(id)) _bill.set(id, new Set((existsSync(file) ? readJson(file).artists : []).flatMap(a => a.performers || []).filter(k => UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(id) !== k)));
+  return _bill.get(id);
+};
+const SHARED_SHOWN = 8;
 
 function editionPage(row) {
   const ed = readJson(path.join(HIST, 'editions', `${row.id}.json`));
@@ -240,7 +259,27 @@ function editionPage(row) {
     if (a.performers?.length !== 1) return [];
     return (hist[a.performers[0]]?.y || []).filter(y => y !== year).sort((x, y) => x - y);
   };
-  const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${ys.join(', ')}</span>` : ''; };
+  const alsoHtml = a => { const ys = otherYears(a); return ys.length ? `<span class="also">Also here ${yearRange(ys)}</span>` : ''; };
+
+  // The acts this year had before they blew up (climbs.json): a mark on the
+  // set in the schedule, and a short list under it.
+  const ups = (timed && CLIMBS[row.id] || []).map(([key, stage, start, pos, of, fest2, stage2, start2]) => ({ key, stage, start, pos, of, fest2, stage2, start2, act: ed.artists.find(a => a.performers?.length === 1 && a.performers[0] === key) })).filter(u => u.act);
+  const blewTag = (a, s, stage) => ups.some(u => u.act === a && u.start === s.start && u.stage === stage) ? '<a class="up" href="#blew-h">Before they blew up</a>' : '';
+  const upRow = u => `      <li>${actLink(u.act)}<span class="note"><b>${esc(u.start)}</b> ${u.pos === 1 ? 'First set' : `${ordinal(u.pos)} of ${u.of} sets`} on ${esc(u.stage)}</span><span class="note"><b class="hot">${esc(u.start2)}</b> Last set on ${esc(u.stage2)}, ${esc(u.fest2)}</span></li>`;
+  const blew = ups.length ? `
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at ${esc(fest)} ${year}, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+${ups.slice(0, ups.length > UPS_SHOWN + 1 ? UPS_SHOWN : ups.length).map(upRow).join('\n')}
+    </ul>
+${ups.length > UPS_SHOWN + 1 ? `    <details class="more">
+    <summary>Show the other ${ups.length - UPS_SHOWN} acts</summary>
+    <ul class="ups">
+${ups.slice(UPS_SHOWN).map(upRow).join('\n')}
+    </ul>
+    </details>
+` : ''}  </section>` : '';
 
   // Schedule: day, then stage in the edition's stage order, then start time
   // (a set after midnight belongs to the night before, by rolloverHour).
@@ -249,11 +288,13 @@ function editionPage(row) {
   const stageIx = new Map(ed.stages.map((s, i) => [s.id, i]));
   let schedule = '';
   if (timed) {
+    const dayCount = new Set(ed.sets.map(s => s.day)).size, folded = ed.sets.length > FOLD_OVER_SETS;
+    let firstDay = true;
     schedule = `
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">${esc(fest)} ${year} ${anyTime ? 'set times' : 'by day and stage'}</h2>
     <p class="note">${nSets} sets on ${nStages} stage${nStages === 1 ? '' : 's'}. All times local${ed.timezone ? ` (${esc(ed.timezone.split('/').pop().replace(/_/g, ' '))} time)` : ''}.</p>
-${ed.days.map(d => {
+${folded ? findBox('Find a set') + '\n' : ''}${ed.days.map(d => {
       const sets = ed.sets.filter(s => s.day === d.day);
       if (!sets.length) return '';
       const sts = [...new Set(sets.map(s => s.stageId))].sort((a, b) => (stageIx.get(a) ?? 99) - (stageIx.get(b) ?? 99));
@@ -261,27 +302,45 @@ ${ed.days.map(d => {
       // untimed, or one misprinted range) is listed on its stage, untimed,
       // after the timed sets: never dropped and never given a time.
       const untimedDay = sets.every(s => !s.start && !s.billStart);
-      return `    <h3 id="day-${d.day}">${esc(dayHeading(d))}</h3>\n${untimedDay ? '    <p class="note">The source lists this day by stage, without set times.</p>\n' : ''}` + sts.map(st => `    <h4>${esc(stageName.get(st) || 'Stage')}</h4>
-    <ul class="sets">
-${sets.filter(s => s.stageId === st).sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1e9) - (b.start || b.billStart ? mins(b.start || b.billStart) : 1e9) || (a.billStart && b.billStart ? 0 : String(a.id).localeCompare(String(b.id)))).map(s => {
+      const untimedNote = untimedDay ? '    <p class="note">The source lists this day by stage, without set times.</p>\n' : '';
+      const body = sts.map(st => {
+        const rows = sets.filter(s => s.stageId === st);
+        const head = `<h4>${esc(stageName.get(st) || 'Stage')}</h4>`;
+        const list = `    <ul class="sets">
+${rows.sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1e9) - (b.start || b.billStart ? mins(b.start || b.billStart) : 1e9) || (a.billStart && b.billStart ? 0 : String(a.id).localeCompare(String(b.id)))).map(s => {
         const a = actById.get(s.artistId) || { name: s.artistId };
         const t = s.start ? `<time datetime="${d.date}T${esc(s.start)}">${esc(s.start)}${s.end ? ` – ${esc(s.end)}` : ''}</time>` : s.billStart ? `<time datetime="${d.date}T${esc(s.billStart)}">Bill from ${esc(s.billStart)}</time>` : '<time class="untimed">No time</time>';
-        return `      <li>${t}<span>${actLink(a)}${alsoHtml(a)}</span></li>`;
+        return `      <li>${t}<span>${actLink(a)}${blewTag(a, s, stageName.get(s.stageId))}${alsoHtml(a)}</span></li>`;
       }).join('\n')}
-    </ul>`).join('\n');
+    </ul>`;
+        return folded && sts.length > 1 ? fold({ kind: 'stage', head, count: rows.length, body: list }) : `    ${head}\n${list}`;
+      }).join('\n');
+      const head = `<h3 id="day-${d.day}">${esc(dayHeading(d))}</h3>`;
+      if (!folded || dayCount < 2) return `    ${head}\n${untimedNote}${body}`;
+      const open = firstDay; firstDay = false;
+      return fold({ kind: 'day', head, count: sets.length, body: untimedNote + body, open });
     }).filter(Boolean).join('\n')}
   </section>`;
   }
 
   const sortedActs = [...ed.artists].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+  // Where the schedule above already lists every act, the A to Z is a glance.
+  const actRows = sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`);
+  const open = timed ? 12 : 30, shown = actRows.length > open + 6 ? open : actRows.length;
   const lineup = `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(fest)} ${year} lineup</h2>
     <p class="note">${actsN(ed.artists.length)}, A to Z.${timed ? ' Each act\'s set is in the schedule above.' : ''}</p>
     <ul class="acts">
-${sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`).join('\n')}
+${actRows.slice(0, shown).join('\n')}
     </ul>
-  </section>`;
+${shown < actRows.length ? `    <details class="more">
+    <summary>Show the other ${actRows.length - shown} acts</summary>
+    <ul class="acts">
+${actRows.slice(shown).join('\n')}
+    </ul>
+    </details>
+` : ''}  </section>`;
 
   // The acts on this bill with the most years at this festival (2 or more in all).
   const regs = ed.artists.map(a => ({ a, ys: otherYears(a) })).filter(r => r.ys.length >= 1)
@@ -291,11 +350,24 @@ ${sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`).join('\n')}
     <h2 id="regs-h">Regulars on the ${year} bill</h2>
     <p class="note">Acts from this lineup with the most other years at ${esc(fest)} in Plursky's archive.</p>
     <ul class="regs">
-${regs.map(r => `      <li>${actLink(r.a)} <span class="note">${r.ys.length + 1} years: ${[...r.ys, year].sort((x, y) => x - y).join(', ')}</span></li>`).join('\n')}
+${regs.map(r => `      <li>${actLink(r.a)} <span class="note">${r.ys.length + 1} years: ${yearRange([...r.ys, year].sort((x, y) => x - y))}</span></li>`).join('\n')}
     </ul>
   </section>` : '';
 
   const fam = familyOf(fid);
+  // The editions on either side: who was on both bills, in one line each.
+  const mine = billOf(row.id), at = fam.findIndex(e => e.id === row.id);
+  const sharedWith = e => {
+    if (!e) return '';
+    const theirs = billOf(e.id);
+    const both = sortedActs.filter(a => (a.performers || []).some(k => mine.has(k) && theirs.has(k)));
+    if (!both.length) return '';
+    // Two names over the limit are shown rather than counted.
+    const shown = both.length > SHARED_SHOWN + 2 ? both.slice(0, SHARED_SHOWN) : both;
+    const names = shown.map(actLink);
+    return `    <p class="shared"><strong>${both.length} of the ${actsN(ed.artists.length)}</strong> ${both.length === 1 ? 'is' : 'are'} on the <a href="${pageHref(e.id)}">${e.year} bill</a> too: ${shown.length < both.length ? `${names.join(', ')} and ${both.length - shown.length} more` : listJoin(names)}.</p>\n`;
+  };
+  const shared = sharedWith(fam[at + 1]) + sharedWith(fam[at - 1]);
   const festPage = festPageFor(fid);
   const festPageYear = festPage ? +festPage.slice(-4) : null;
   const years = `
@@ -304,39 +376,40 @@ ${regs.map(r => `      <li>${actLink(r.a)} <span class="note">${r.ys.length + 1}
     <ul class="years">
 ${festPage && festPageYear > year && !fam.some(e => e.id === festPage) ? `      <li><a class="next" href="/f/${festPage}/">${festPageYear}</a></li>\n` : ''}${fam.map(e => e.id === row.id ? `      <li><strong aria-current="page">${e.year}</strong></li>` : `      <li><a href="${pageHref(e.id)}">${e.year}</a></li>`).join('\n')}
     </ul>
-  </section>`;
+${shared}  </section>`;
 
-  const src = sourceDate(ed);
   const links = sourceLinks(ed);
   const sources = `
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">${sourceSentence(row, ed)}${src ? ` ${esc(src.label)} ${esc(src.date)}.` : ''}</p>
+    <p class="note">${sourceSentence(row, ed)}</p>
 ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a href="${esc(u)}" rel="nofollow noopener">${esc(l || u)}</a></li>`).join('\n')}\n    </ul>` : ''}
   </section>`;
 
-  const top = ed.artists.filter(a => (row.top || []).includes(a.name)).map(a => a.name);
+  const topActs = ed.artists.filter(a => (row.top || []).includes(a.name)), top = topActs.map(a => a.name);
+  const short = SHORT_NAMES[fid], full = short ? `${fest} (${short})` : fest;
+  const withTop = topActs.length ? `, with ${listJoin(topActs.map(actLink))}` : '';
   const lead = timed
-    ? `${nSets} sets on ${nStages} stage${nStages === 1 ? '' : 's'}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}.`
-    : `${actsN(ed.artists.length)}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}.`;
+    ? `${nSets} sets on ${nStages} stage${nStages === 1 ? '' : 's'}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}${withTop}.`
+    : `${actsN(ed.artists.length)}${venue ? ` at ${esc(venue)}` : ''}, ${esc(when)}${withTop}.`;
   const body = `<main>
 <div class="hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/past/">Past festivals</a> › <a href="/past/#${esc(fid)}">${esc(fest)}</a> › <span aria-current="page">${year}</span></nav>
   <span class="stamp">Past edition</span>
   <h1>${esc(fest)} ${year}</h1>
   <p class="meta">${esc(when)}${venue ? ` · ${esc(venue)}` : ''}${street ? ` · ${esc(street)}` : ''}</p>
-  <p class="intro">${anyTime ? `${esc(fest)} ${year} set times and lineup: ` : timed ? `${esc(fest)} ${year} lineup by day and stage: ` : `${esc(fest)} ${year} lineup: `}${lead} ${sourceSentence(row, ed)}</p>
-  <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}</div>
+  <p class="intro">${anyTime ? `${esc(full)} ${year} set times and lineup: ` : timed ? `${esc(full)} ${year} lineup by day and stage: ` : `${esc(full)} ${year} lineup: `}${lead} ${sourceSentence(row, ed)}</p>
+  <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}${sawFirstLink(row.id)}</div>
 </div></div>
-<div class="wrap">${schedule}${lineup}${regulars}${years}${sources}
+<div class="wrap">${schedule}${blew}${lineup}${regulars}${years}${sources}
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>`;
 
-  const title = anyTime ? `${fest} ${year} Set Times & Lineup · Plursky` : `${fest} ${year} Lineup · Plursky`;
+  const title = anyTime ? `${full} ${year} Set Times & Lineup · Plursky` : `${full} ${year} Lineup · Plursky`;
   const desc = timed
-    ? `${fest} ${year} ${anyTime ? 'set times' : 'lineup by day and stage'}: ${nSets} sets on ${nStages} stages${venue ? ` at ${venue}` : ''}, ${when}. ${ed.partial ? 'The main stages by day' : 'Every day and stage'}${top.length ? `, with ${listJoin(top)}` : ''}.`
-    : `${fest} ${year} lineup: ${actsN(ed.artists.length)}${venue ? ` at ${venue}` : ''}, ${when}${top.length ? `, with ${listJoin(top)}` : ''}.`;
+    ? `${full} ${year} ${anyTime ? 'set times' : 'lineup by day and stage'}: ${nSets} sets on ${nStages} stages${venue ? ` at ${venue}` : ''}, ${when}. ${ed.partial ? 'The main stages by day' : 'Every day and stage'}${top.length ? `, with ${listJoin(top)}` : ''}.`
+    : `${full} ${year} lineup: ${actsN(ed.artists.length)}${venue ? ` at ${venue}` : ''}, ${when}${top.length ? `, with ${listJoin(top)}` : ''}.`;
   const ld = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Plursky', item: `${ORIGIN}/` },
@@ -350,8 +423,19 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
       ...(venue && { location: { '@type': 'Place', name: venue, ...(address && { address: { '@type': 'PostalAddress', ...address } }) } }),
       performer: sortedActs.filter(a => top.includes(a.name)).concat(sortedActs.filter(a => !top.includes(a.name))).slice(0, 25).map(a => ({ '@type': 'PerformingGroup', name: a.name })) },
   ];
-  return { title, desc, url, ld, body };
+  return { title, desc, url, ld, body, css: ups.length ? UPS_CSS : '' };
 }
+
+// Years that had enough acts early link to /first/ with that year picked. Left
+// out of the page's fingerprint, like the app banner, so <lastmod> holds still.
+const SAW_FIRST_MIN = 3, UPS_SHOWN = 4;
+const CLIMBS = readJson(path.join(ROOT, 'data/historical/climbs.json'));
+// Only on the pages that have the list, so the others keep their <lastmod>.
+const UPS_CSS = '<style>\n  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }\n</style>\n';
+const ordinal = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+const EARLY = new Map(readJson(path.join(ROOT, 'first/data.json')).series.flatMap(s => s.eds.map(e => [e[0], e[2].length])));
+function sawFirstLink(id) { return EARLY.get(id) >= SAW_FIRST_MIN ? `<a class="btn ghost" href="/first/#add=${id}">Were you there? See who you saw first</a>` : ''; }
+const SAW_FIRST_LINKS = /<a class="btn ghost" href="\/first\/[^>]*>[^<]*<\/a>/g;
 
 function indexPage() {
   const fams = [...new Set(INDEX.map(e => e.festivalId))]
@@ -363,13 +447,14 @@ function indexPage() {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Past festivals</span></nav>
   <h1>Past festivals</h1>
   <p class="intro">${total} past editions of ${fams.length} festivals: lineups, and set times by day and stage where a schedule was published. Each page names its source.</p>
+  <div class="ctas"><a class="btn ghost" href="/first/">Who did you see first?</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="all-h">
     <h2 id="all-h">Every festival, every year</h2>
     <ul class="fests">
-${fams.map(f => `      <li id="${esc(f.fid)}"><strong>${esc(f.name)}</strong> <span class="note">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}${festPageFor(f.fid) ? ` · <a href="/f/${festPageFor(f.fid)}/">${festPageFor(f.fid).slice(-4)} festival page</a>` : ''}</span>
-        <div class="yrs">${f.eds.map(e => `<a href="${pageHref(e.id)}">${e.year}</a>`).join(' ')}</div></li>`).join('\n')}
+${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summary><strong>${esc(f.name)}</strong> <span class="n">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}</span></summary>
+        <div class="yrs">${f.eds.map(e => `<a href="${pageHref(e.id)}">${e.year}</a>`).join(' ')}</div>${festPageFor(f.fid) ? `<p class="note"><a href="/f/${festPageFor(f.fid)}/">${esc(f.name)} ${festPageFor(f.fid).slice(-4)} festival page</a></p>` : ''}</details></li>`).join('\n')}
     </ul>
     <p class="note">A year with fewer than ${MIN_ACTS} acts on record opens in the Plursky app.</p>
   </section>
@@ -384,7 +469,7 @@ const ledger = existsSync(LEDGER) ? readJson(LEDGER) : {};
 const next = {}, files = new Map(), rows = [];
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emit = (rel, model, k) => {
-  const h = hash(shell(model, null).replace(APP_BANNER, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
+  const h = hash(shell(model, null).replace(APP_BANNER, '').replace(SAW_FIRST_LINKS, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
   next[k] = { h, d }; files.set(rel, shell(model, d)); rows.push([model.url, d]);
 };
 emit('index.html', indexPage(), '_index');

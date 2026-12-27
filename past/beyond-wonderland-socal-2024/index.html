@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>Beyond Wonderland SoCal 2024</h1>
   <p class="meta">Mar 22–23, 2024 · NOS Events Center</p>
-  <p class="intro">Beyond Wonderland SoCal 2024 set times and lineup: 108 sets on 6 stages at NOS Events Center, Mar 22–23, 2024. The day, stage and time of each set are from tryhumble.com. 12 acts on the lineup from socal.beyondwonderland.com are not on that timetable, so they are listed under “No set time found”.</p>
+  <p class="intro">Beyond Wonderland SoCal 2024 set times and lineup: 108 sets on 6 stages at NOS Events Center, Mar 22–23, 2024, with <a href="/artists/coone/">Coone</a>, <a href="/artists/zeds-dead/">Zeds Dead</a> and <a href="/artists/alesso/">Alesso</a>. The day, stage and time of each set are from tryhumble.com. 12 acts on the lineup from socal.beyondwonderland.com are not on that timetable, so they are listed under “No set time found”.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=beyond-wonderland-socal-2024">Open Beyond Wonderland SoCal 2024 in Plursky</a><a class="btn ghost" href="/f/beyond-wonderland-socal-2027/">Beyond Wonderland SoCal 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Beyond Wonderland SoCal 2024 set times</h2>
     <p class="note">108 sets on 6 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, March 22</h3>
+    <span class="n">58 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Caterpillar's Garden</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-22T16:00">16:00 – 16:50</time><span><a href="/artists/dzma/">DZMA</a></span></li>
       <li><time datetime="2024-03-22T16:50">16:50 – 17:50</time><span><a href="/artists/highlnd/">Highlnd</a><span class="also">Also here 2022</span></span></li>
@@ -221,7 +255,12 @@
       <li><time datetime="2024-03-22T23:50">23:50 – 00:50</time><span><a href="/artists/jason-ross/">Jason Ross</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2024-03-22T01:00">01:00 – 02:00</time><span>Madeon (DJ Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cheshire Woods</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-22T16:00">16:00 – 17:30</time><span>Hartshorn</span></li>
       <li><time datetime="2024-03-22T17:30">17:30 – 19:00</time><span><a href="/artists/clawz/">CLAWZ</a></span></li>
@@ -233,7 +272,12 @@
       <li><time datetime="2024-03-22T00:00">00:00 – 01:00</time><span>TNT</span></li>
       <li><time datetime="2024-03-22T01:00">01:00 – 02:00</time><span><a href="/artists/angerfist/">Angerfist</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mad Hatter's Castle</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-22T16:00">16:00 – 17:00</time><span><a href="/artists/andrew-lux/">Andrew Lux</a></span></li>
       <li><time datetime="2024-03-22T17:00">17:00 – 18:00</time><span><a href="/artists/oddkidout/">OddKidOut</a></span></li>
@@ -246,7 +290,12 @@
       <li><time datetime="2024-03-22T00:00">00:00 – 01:00</time><span>Tchami × Malaa</span></li>
       <li><time datetime="2024-03-22T01:00">01:00 – 02:00</time><span><a href="/artists/rezz/">Rezz</a><span class="also">Also here 2017, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Queen's Domain</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-22T16:00">16:00 – 17:00</time><span><a href="/artists/grlskout/">GRLSKOUT</a><span class="also">Also here 2019, 2022, 2023</span></span></li>
       <li><time datetime="2024-03-22T17:00">17:00 – 18:00</time><span><a href="/artists/ravell/">Ravell</a><span class="also">Also here 2019</span></span></li>
@@ -259,7 +308,12 @@
       <li><time datetime="2024-03-22T00:00">00:00 – 01:00</time><span><a href="/artists/subtronics/">Subtronics</a></span></li>
       <li><time datetime="2024-03-22T01:00">01:00 – 02:00</time><span><a href="/artists/the-chainsmokers/">The Chainsmokers</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Looking Glass</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-22T16:00">16:00 – 17:00</time><span><a href="/artists/shay-de-castro/">Shay De Castro</a></span></li>
       <li><time datetime="2024-03-22T17:00">17:00 – 18:30</time><span><a href="/artists/julian-jeweil/">Julian Jeweil</a></span></li>
@@ -269,7 +323,12 @@
       <li><time datetime="2024-03-22T23:00">23:00 – 00:30</time><span><a href="/artists/sara-landry/">Sara Landry</a></span></li>
       <li><time datetime="2024-03-22T00:30">00:30 – 02:00</time><span>Eli Brown B2B Lilly Palmer</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Sea of Wonder</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-22T16:00">16:00 – 17:30</time><span><a href="/artists/raecola/">RaeCola</a></span></li>
       <li><time datetime="2024-03-22T17:30">17:30 – 19:00</time><span><a href="/artists/nightfunk/">NightFunk</a></span></li>
@@ -279,7 +338,12 @@
       <li><time datetime="2024-03-22T22:45">22:45 – 00:30</time><span>Kyle Walker B2B SOSA</span></li>
       <li><time datetime="2024-03-22T00:30">00:30 – 02:00</time><span><a href="/artists/j-worra/">J. Worra</a><span class="also">Also here 2018, 2019, 2022, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>No set time found</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/bolo/">Bolo</a><span class="also">Also here 2025, 2026</span></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/carola/">Carola</a></span></li>
@@ -287,8 +351,18 @@
       <li><time class="untimed">No time</time><span><a href="/artists/no-redemption/">No Redemption</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/tong/">TONG</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, March 23</h3>
+    <span class="n">62 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Caterpillar's Garden</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-23T16:00">16:00 – 17:00</time><span><a href="/artists/haylee-wood/">Haylee Wood</a></span></li>
       <li><time datetime="2024-03-23T17:00">17:00 – 18:00</time><span><a href="/artists/miss-dre/">MISS DRE</a></span></li>
@@ -301,7 +375,12 @@
       <li><time datetime="2024-03-23T00:00">00:00 – 01:00</time><span>Walker &amp; Royce B2B VNSSA</span></li>
       <li><time datetime="2024-03-23T01:00">01:00 – 02:00</time><span><a href="/artists/sidepiece/">SIDEPIECE</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cheshire Woods</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-23T16:00">16:00 – 17:00</time><span><a href="/artists/dustin-husain/">Dustin Husain</a></span></li>
       <li><time datetime="2024-03-23T17:00">17:00 – 18:00</time><span><a href="/artists/jorza/">Jorza</a></span></li>
@@ -314,7 +393,12 @@
       <li><time datetime="2024-03-23T00:00">00:00 – 01:00</time><span><a href="/artists/infected-mushroom/">Infected Mushroom</a><span class="also">Also here 2011, 2026</span></span></li>
       <li><time datetime="2024-03-23T01:00">01:00 – 02:00</time><span><a href="/artists/bryan-kearney/">Bryan Kearney</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mad Hatter's Castle</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-23T16:00">16:00 – 16:45</time><span>ION</span></li>
       <li><time datetime="2024-03-23T16:45">16:45 – 17:45</time><span><a href="/artists/muerte/">MUERTE</a></span></li>
@@ -327,7 +411,12 @@
       <li><time datetime="2024-03-23T23:55">23:55 – 00:55</time><span><a href="/artists/black-tiger-sex-machine/">Black Tiger Sex Machine</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2024-03-23T01:00">01:00 – 02:00</time><span><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2022, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Queen's Domain</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-23T16:50">16:50 – 17:50</time><span><a href="/artists/frosttop/">FrostTop</a></span></li>
       <li><time datetime="2024-03-23T17:50">17:50 – 18:50</time><span><a href="/artists/blossom/">Blossom</a><span class="also">Also here 2022</span></span></li>
@@ -339,7 +428,12 @@
       <li><time datetime="2024-03-23T00:00">00:00 – 01:00</time><span><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2016, 2018</span></span></li>
       <li><time datetime="2024-03-23T01:00">01:00 – 02:00</time><span><a href="/artists/slander/">Slander</a><span class="also">Also here 2015, 2016, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Looking Glass</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-23T16:00">16:00 – 17:00</time><span>Jia<span class="also">Also here 2022, 2025</span></span></li>
       <li><time datetime="2024-03-23T17:00">17:00 – 18:30</time><span>KYRUH</span></li>
@@ -349,7 +443,12 @@
       <li><time datetime="2024-03-23T23:00">23:00 – 00:30</time><span><a href="/artists/i-hate-models/">I Hate Models</a></span></li>
       <li><time datetime="2024-03-23T00:30">00:30 – 02:00</time><span><a href="/artists/999999999/">999999999</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Sea of Wonder</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-03-23T16:00">16:00 – 17:00</time><span><a href="/artists/techno-tupac/">Techno Tupac</a></span></li>
       <li><time datetime="2024-03-23T17:00">17:00 – 19:00</time><span>Justin Credible</span></li>
@@ -361,7 +460,12 @@
       <li><time datetime="2024-03-23T00:00">00:00 – 01:00</time><span><a href="/artists/hamdi/">Hamdi</a></span></li>
       <li><time datetime="2024-03-23T01:00">01:00 – 02:00</time><span>A.M.C</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>No set time found</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/d-ced/">D!CED</a></span></li>
       <li><time class="untimed">No time</time><span>Dark Heart</span></li>
@@ -371,6 +475,8 @@
       <li><time class="untimed">No time</time><span><a href="/artists/sportmode/">SPORTMODE</a></span></li>
       <li><time class="untimed">No time</time><span>Super Dark</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Beyond Wonderland SoCal 2024 lineup</h2>
@@ -388,6 +494,10 @@
       <li><a href="/artists/andy-c/">Andy C</a><span class="also">Also here 2015, 2018, 2023, 2026</span></li>
       <li><a href="/artists/anfisa-letyago/">Anfisa Letyago</a></li>
       <li><a href="/artists/angerfist/">Angerfist</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 108 acts</summary>
+    <ul class="acts">
       <li>Atmozfears B2B Sound Rush</li>
       <li>Bart Skils B2B Joyhauser</li>
       <li><a href="/artists/benny-benassi/">Benny Benassi</a><span class="also">Also here 2015, 2022, 2026</span></li>
@@ -497,19 +607,20 @@
       <li><a href="/artists/will-sparks/">Will Sparks</a></li>
       <li><a href="/artists/zeds-dead/">Zeds Dead</a><span class="also">Also here 2022, 2025</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2024 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Beyond Wonderland SoCal in Plursky's archive.</p>
     <ul class="regs">
       <li><a href="/artists/andy-c/">Andy C</a> <span class="note">5 years: 2015, 2018, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/j-worra/">J. Worra</a> <span class="note">5 years: 2018, 2019, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/j-worra/">J. Worra</a> <span class="note">5 years: 2018, 2019, 2022–2024</span></li>
       <li><a href="/artists/andrew-rayel/">Andrew Rayel</a> <span class="note">4 years: 2015, 2016, 2019, 2024</span></li>
       <li><a href="/artists/benny-benassi/">Benny Benassi</a> <span class="note">4 years: 2015, 2022, 2024, 2026</span></li>
-      <li><a href="/artists/grlskout/">GRLSKOUT</a> <span class="note">4 years: 2019, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/grlskout/">GRLSKOUT</a> <span class="note">4 years: 2019, 2022–2024</span></li>
       <li><a href="/artists/slander/">Slander</a> <span class="note">4 years: 2015, 2016, 2024, 2026</span></li>
       <li><a href="/artists/vini-vici/">Vini Vici</a> <span class="note">4 years: 2016, 2017, 2024, 2026</span></li>
-      <li><a href="/artists/wax-motif/">Wax Motif</a> <span class="note">4 years: 2019, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/wax-motif/">Wax Motif</a> <span class="note">4 years: 2019, 2023–2025</span></li>
       <li><a href="/artists/alesso/">Alesso</a> <span class="note">3 years: 2016, 2018, 2024</span></li>
       <li><a href="/artists/biscits/">Biscits</a> <span class="note">3 years: 2022, 2024, 2026</span></li>
     </ul>
@@ -533,10 +644,12 @@
       <li><a href="/past/beyond-wonderland-socal-2011/">2011</a></li>
       <li><a href="/past/beyond-wonderland-socal-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>8 of the 120 acts</strong> are on the <a href="/past/beyond-wonderland-socal-2023/">2023 bill</a> too: <a href="/artists/andy-c/">Andy C</a>, Atmozfears B2B Sound Rush, Dillon Francis B2B Valentino Khan, <a href="/artists/grlskout/">GRLSKOUT</a>, <a href="/artists/j-worra/">J. Worra</a>, KILL THE NOISE B2B Trivecta, <a href="/artists/max-styler/">Max Styler</a> and <a href="/artists/wax-motif/">Wax Motif</a>.</p>
+    <p class="shared"><strong>8 of the 120 acts</strong> are on the <a href="/past/beyond-wonderland-socal-2025/">2025 bill</a> too: <a href="/artists/999999999/">999999999</a>, <a href="/artists/bolo/">Bolo</a>, Dillon Francis B2B Valentino Khan, Jia, <a href="/artists/odd-mob/">Odd Mob</a>, Walker &amp; Royce B2B VNSSA, <a href="/artists/wax-motif/">Wax Motif</a> and <a href="/artists/zeds-dead/">Zeds Dead</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. 12 acts on the lineup from socal.beyondwonderland.com are not on that timetable, so they are listed under “No set time found”. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com. 12 acts on the lineup from socal.beyondwonderland.com are not on that timetable, so they are listed under “No set time found”.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/beyond-wonderland-socal-2024" rel="nofollow noopener">Beyond Wonderland SoCal 2024 Set Times &amp; Lineup — March 22 - 23, 2024 • Humble</a></li>
       <li><a href="https://web.archive.org/web/20240325035054/https://socal.beyondwonderland.com/lineup/" rel="nofollow noopener">Lineup – Beyond Wonderland SoCal 2024</a></li>
@@ -545,7 +658,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

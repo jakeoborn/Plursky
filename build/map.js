@@ -277,8 +277,8 @@ function WellnessPill() {
   }, [bsActive]);
   var hyd = computeHydration(w.lastDrink);
   var restMin = Math.floor((Date.now() - w.lastRest) / 60000);
-  var hydColor = hyd > 70 ? "#34d399" : hyd > 40 ? "#f59a36" : "#f87171";
-  var restColor = restMin < 75 ? "rgba(247,237,224,0.85)" : restMin < 120 ? "#f59a36" : "#f87171";
+  var hydColor = hyd > 70 ? "var(--success)" : hyd > 40 ? "var(--warn)" : "var(--alert)";
+  var restColor = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   var drank = () => {
     var nw = {
       ...w,
@@ -298,7 +298,6 @@ function WellnessPill() {
     setTick(t => t + 1);
   };
   var restLabel = restMin < 60 ? `${restMin}m` : `${Math.floor(restMin / 60)}h${(restMin % 60).toString().padStart(2, "0")}`;
-  var restColorLight = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   return React.createElement(React.Fragment, null, React.createElement("button", {
     onClick: () => setOpen(o => !o),
     style: {
@@ -340,7 +339,7 @@ function WellnessPill() {
     }
   }), React.createElement("span", {
     style: {
-      color: restColorLight,
+      color: restColor,
       fontWeight: 700
     }
   }, restLabel)), open && React.createElement("div", {
@@ -376,7 +375,7 @@ function WellnessPill() {
       color: "var(--muted)",
       marginBottom: 6
     }
-  }, "WELLNESS · DESERT DEFAULTS"), React.createElement("div", {
+  }, "WELLNESS · FROM WHAT YOU LOG"), React.createElement("div", {
     className: "serif",
     style: {
       fontSize: 22,
@@ -430,7 +429,7 @@ function WellnessPill() {
       marginTop: 5,
       lineHeight: 1.4
     }
-  }, hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. ~−1% per 90 sec in the heat."), React.createElement("button", {
+  }, hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. It drops ~1% every 90 sec after your last logged drink."), React.createElement("button", {
     onClick: drank,
     style: {
       marginTop: 8,
@@ -1013,293 +1012,6 @@ function findNextSavedSet(savedIds) {
     minsUntil: Math.max(0, pick.sM - nowMin),
     minsLeft: Math.max(0, pick.eM - nowMin)
   };
-}
-var PING_WORDS = ["LIME", "KIWI", "PLUM", "SAGE", "ROSE", "DUSK", "DAWN", "NEON", "LOFT", "FROG", "STAR", "MOTH", "MINT", "JADE", "RUBY", "PINE", "FERN", "SOLO", "HOWL", "WAVE", "MOON", "ECHO", "HAZE", "SAGA"];
-function getMyPingCode() {
-  try {
-    var c = localStorage.getItem("ping_code");
-    if (c && /^[A-Z]{4}$/.test(c)) return c;
-    c = PING_WORDS[Math.floor(Math.random() * PING_WORDS.length)];
-    localStorage.setItem("ping_code", c);
-    return c;
-  } catch {
-    return "PLUR";
-  }
-}
-var DEMO_FRIEND_CODES = {
-  LIME: "f1",
-  FROG: "f2",
-  NEON: "f3",
-  PLUM: "f4"
-};
-function PingSheet({
-  onClose,
-  onDropPin,
-  friends
-}) {
-  var myCode = getMyPingCode();
-  var [input, setInput] = React.useState("");
-  var [feedback, setFeedback] = React.useState(null);
-  var [copied, setCopied] = React.useState(false);
-  var submit = () => {
-    var c = input.trim().toUpperCase();
-    if (!/^[A-Z]{4}$/.test(c)) {
-      setFeedback({
-        kind: "err",
-        text: "Enter a 4-letter code."
-      });
-      return;
-    }
-    if (typeof sbFindByPingCode === "function") {
-      var live = sbFindByPingCode(c);
-      if (live) {
-        var st = STAGES.find(s => s.id === live.stageId);
-        if (st) {
-          onDropPin({
-            x: st.x,
-            y: st.y,
-            label: `${live.name} (${c})`
-          });
-          setFeedback({
-            kind: "ok",
-            text: `Live pin dropped on ${live.name} at ${st.name}.`
-          });
-          setTimeout(onClose, 900);
-          return;
-        }
-      }
-    }
-    var friendId = DEMO_FRIEND_CODES[c];
-    if (friendId) {
-      var f = friends.find(fr => fr.id === friendId);
-      if (f) {
-        onDropPin({
-          x: f.x,
-          y: f.y,
-          label: `${f.name} (${c})`
-        });
-        setFeedback({
-          kind: "ok",
-          text: `Pin dropped on ${f.name}.`
-        });
-        setTimeout(onClose, 700);
-        return;
-      }
-    }
-    setFeedback({
-      kind: "warn",
-      text: `"${c}" isn't in CREW right now. Ask them to join CREW so their code goes live.`
-    });
-  };
-  var copyCode = async () => {
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(`Find me on Plursky — code ${myCode}`);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1500);
-      }
-    } catch {}
-  };
-  var shareCode = async () => {
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: "Plursky",
-          text: `Find me on Plursky — code ${myCode}`
-        });
-      } else {
-        copyCode();
-      }
-    } catch {}
-  };
-  return React.createElement("div", {
-    onClick: onClose,
-    style: {
-      position: "fixed",
-      inset: 0,
-      background: "rgba(var(--shade-rgb),0.55)",
-      zIndex: 60,
-      display: "flex",
-      alignItems: "flex-end",
-      justifyContent: "center"
-    }
-  }, React.createElement("div", {
-    onClick: e => e.stopPropagation(),
-    style: {
-      width: "100%",
-      maxWidth: 460,
-      background: "var(--paper)",
-      color: "var(--ink)",
-      borderRadius: "16px 16px 0 0",
-      padding: "16px 18px 22px",
-      boxShadow: "0 -8px 32px rgba(var(--shade-rgb),0.35)"
-    }
-  }, React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      marginBottom: 12
-    }
-  }, React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      letterSpacing: 1.5,
-      fontWeight: 800
-    }
-  }, "PING CODES"), React.createElement("button", {
-    onClick: onClose,
-    "aria-label": "Close",
-    style: {
-      background: "transparent",
-      border: "none",
-      color: "var(--muted)",
-      fontSize: 18,
-      cursor: "pointer",
-      lineHeight: 1
-    }
-  }, "×")), React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 14,
-      color: "var(--muted)",
-      marginBottom: 10
-    }
-  }, "Share your code so a friend can drop a pin on you."), React.createElement("div", {
-    style: {
-      background: "var(--ink)",
-      color: "var(--paper)",
-      borderRadius: 14,
-      padding: "16px 18px",
-      marginBottom: 14,
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between",
-      gap: 12
-    }
-  }, React.createElement("div", null, React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.5,
-      opacity: 0.6,
-      marginBottom: 2
-    }
-  }, "YOUR CODE"), React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 34,
-      letterSpacing: 4,
-      fontWeight: 400
-    }
-  }, myCode)), React.createElement("div", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 6
-    }
-  }, React.createElement("button", {
-    onClick: shareCode,
-    style: {
-      background: "var(--ember)",
-      color: "var(--on-ember)",
-      border: "none",
-      borderRadius: 8,
-      padding: "7px 14px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 700,
-      cursor: "pointer"
-    }
-  }, "SHARE"), React.createElement("button", {
-    onClick: copyCode,
-    style: {
-      background: "transparent",
-      color: "var(--ink)",
-      border: "1px solid rgba(var(--ink-rgb),0.35)",
-      borderRadius: 8,
-      padding: "7px 14px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 700,
-      cursor: "pointer"
-    }
-  }, copied ? "COPIED" : "COPY"))), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      letterSpacing: 1.4,
-      fontWeight: 700,
-      color: "var(--muted)",
-      marginBottom: 6
-    }
-  }, "DROP A PIN FROM A FRIEND'S CODE"), React.createElement("div", {
-    style: {
-      display: "flex",
-      gap: 8
-    }
-  }, React.createElement("input", {
-    type: "text",
-    placeholder: "LIME",
-    maxLength: 4,
-    value: input,
-    onChange: e => setInput(e.target.value.toUpperCase()),
-    onKeyDown: e => e.key === "Enter" && submit(),
-    style: {
-      flex: 1,
-      background: "var(--paper-2)",
-      color: "var(--ink)",
-      border: "1px solid var(--line-2)",
-      borderRadius: 10,
-      padding: "10px 14px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 18,
-      letterSpacing: 4,
-      fontWeight: 700,
-      textTransform: "uppercase",
-      outline: "none"
-    }
-  }), React.createElement("button", {
-    onClick: submit,
-    style: {
-      background: "var(--ink)",
-      color: "var(--paper)",
-      border: "none",
-      borderRadius: 10,
-      padding: "10px 18px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.4,
-      fontWeight: 700,
-      cursor: "pointer"
-    }
-  }, "DROP PIN")), feedback && React.createElement("div", {
-    className: "mono",
-    style: {
-      marginTop: 10,
-      fontSize: 10,
-      letterSpacing: 1.1,
-      fontWeight: 700,
-      color: feedback.kind === "ok" ? "var(--success)" : feedback.kind === "err" ? "var(--ember)" : "var(--horizon)"
-    }
-  }, feedback.text), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      marginTop: 14,
-      lineHeight: 1.5
-    }
-  }, "TIP: use the ", React.createElement("span", {
-    style: {
-      color: "var(--success)",
-      fontWeight: 700
-    }
-  }, "CREW"), " button above for live real-time tracking with friends.")));
 }
 function IAmAtSheet({
   onClose,
@@ -2816,7 +2528,7 @@ function MapScreen({
   var canRouteToStage = !useRealMap || REAL_MAP_PLACES_CHECKED;
   var artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   var artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
-  var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · STAGES PENDING" : "OFFICIAL MAP · STAGES PENDING" : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · STAGES PENDING" : "VENUE MAP · STAGES PENDING" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
+  var mapPostureLabel = artYear + (REAL_MAP_ONLY || useRealMap && !REAL_MAP_PLACES_CHECKED ? useRealMap && POSTER_TIER === "fitted" ? ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS" : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS" : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3 ? "OFFICIAL MAP" : "LAYOUT ONLY");
   var mapAmenities = useRealMap ? REAL_MAP_AMENITIES : typeof AMENITIES !== "undefined" ? AMENITIES : [];
   var [realMapNote, setRealMapNote] = React.useState(null);
   var _disableRealMap = why => {
@@ -2858,7 +2570,6 @@ function MapScreen({
   var zoomInOff = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   var zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   var zoomMoved = useRealMap ? !realView.atHome : mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0;
-  var [pingOpen, setPingOpen] = React.useState(false);
   var [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   var [shareOpen, setShareOpen] = React.useState(false);
   var [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -3142,26 +2853,18 @@ function MapScreen({
   var dist = Math.sqrt(dx * dx + dy * dy);
   var walk = computeWalkRange(avatar, stage, dist, NOW.time);
   var searchQuery = search.trim().toLowerCase();
-  var _relevance = (name, term) => {
-    var n = name.toLowerCase();
-    if (n === term) return 100;
-    if (n.startsWith(term)) return 80;
-    if (n.split(/\s+/).some(w => w.startsWith(term))) return 60;
-    if (n.includes(term)) return 40;
-    return 0;
-  };
   var stageMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return STAGES.map(s => ({
       s,
-      score: _relevance(s.name, searchQuery)
+      score: billedNameRank(s.name, searchQuery)
     })).filter(x => x.score > 0).sort((a, b) => b.score - a.score).map(x => x.s);
   }, [searchQuery]);
   var artistMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return ARTISTS.map(a => ({
       a,
-      score: _relevance(a.name, searchQuery)
+      score: billedNameRank(a.name, searchQuery)
     })).filter(x => x.score > 0).sort((x, y) => y.score - x.score || (y.a.tier || 0) - (x.a.tier || 0)).slice(0, 16).map(x => x.a);
   }, [searchQuery]);
   var handleMapClick = e => {
@@ -3761,7 +3464,7 @@ function MapScreen({
     "aria-label": "Stop sharing your stage with your crew",
     style: {
       position: "absolute",
-      top: 98,
+      top: 108,
       left: 10,
       whiteSpace: "nowrap",
       zIndex: 6,
@@ -4188,7 +3891,7 @@ function MapScreen({
       style: {
         fontWeight: 400
       }
-    }, "Try an artist name, a stage, or a genre.")))), !search && sheetMode === "half" && React.createElement(React.Fragment, null, React.createElement("div", {
+    }, "Try an artist name, a stage, or a genre.")), artistMatches.length > 0 && React.createElement(PhotoCreditLink, null))), !search && sheetMode === "half" && React.createElement(React.Fragment, null, React.createElement("div", {
       style: {
         padding: "0 10px 8px",
         display: "flex",
@@ -4916,9 +4619,10 @@ function MapScreen({
       boxShadow: "0 10px 28px rgba(var(--shade-rgb),0.20)"
     }
   }, React.createElement("button", {
+    "data-map-invite": true,
     onClick: () => {
-      setPingOpen(true);
       setMoreOpen(false);
+      openCrewCard(setState);
     },
     style: {
       width: "100%",
@@ -4934,6 +4638,7 @@ function MapScreen({
       textAlign: "left"
     }
   }, React.createElement("span", {
+    "aria-hidden": "true",
     style: {
       fontSize: 14,
       width: 18
@@ -4945,15 +4650,7 @@ function MapScreen({
       fontWeight: 500,
       flex: 1
     }
-  }, "Ping code"), React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      fontWeight: 700
-    }
-  }, "SHARE / DROP")), React.createElement("button", {
+  }, "Invite friends to your crew")), React.createElement("button", {
     onClick: () => {
       setShareOpen(true);
       setMoreOpen(false);
@@ -5172,13 +4869,6 @@ function MapScreen({
   }), surveyOpen && React.createElement(SurveyPanel, {
     onClose: () => setSurveyOpen(false),
     nearestStageId: selectedStage
-  }), pingOpen && React.createElement(PingSheet, {
-    friends: friends,
-    onClose: () => setPingOpen(false),
-    onDropPin: target => {
-      setMeetMode(true);
-      setMeet(target);
-    }
   }), iAmAtOpen && React.createElement(IAmAtSheet, {
     initialStage: myStatusStage,
     onClose: () => setIAmAtOpen(false),
@@ -7507,11 +7197,16 @@ function RealMap({
             b.extend([lng, lat]);
           });else grounds.forEach(ll => b.extend(ll));
           var box = containerRef.current?.getBoundingClientRect();
-          var pad = {
+          var pad = stages.length >= 2 || photoPinsRef.current.length ? {
             top: 150,
             bottom: 150,
             left: 95,
             right: 105
+          } : {
+            top: 120,
+            bottom: 140,
+            left: 60,
+            right: 56
           };
           var cam = box && box.width > pad.left + pad.right + 40 && box.height > pad.top + pad.bottom + 40 ? map.cameraForBounds(b, {
             padding: pad,
@@ -7959,7 +7654,7 @@ function RealMap({
       top: 58,
       left: 10,
       zIndex: 4,
-      background: "var(--offline-badge-bg, rgba(var(--shade-rgb),0.78))",
+      background: "var(--offline-badge-bg, var(--paper))",
       color: "var(--ink)",
       borderColor: "rgba(var(--ink-rgb),0.18)",
       padding: "8px 10px 7px",
@@ -7975,7 +7670,7 @@ function RealMap({
       left: 10,
       zIndex: 4,
       display: "flex",
-      background: "rgba(var(--shade-rgb),0.78)",
+      background: "var(--paper)",
       border: "1px solid rgba(var(--ink-rgb),0.18)",
       borderRadius: 999,
       padding: 3,
@@ -7987,16 +7682,18 @@ function RealMap({
     var on = styleKey === k;
     return React.createElement("button", {
       key: k,
+      "aria-pressed": on,
       onClick: () => pickStyle(k),
       style: {
-        background: on ? "var(--ember)" : "transparent",
-        color: on ? "var(--ink)" : "var(--media-ink)",
+        background: on ? "var(--acc)" : "transparent",
+        color: on ? "var(--on-acc)" : "var(--ink)",
         border: "none",
-        padding: "5px 11px",
+        padding: "0 12px",
+        minHeight: 36,
         borderRadius: 999,
-        fontFamily: "'Geist Mono',monospace",
-        fontSize: 9,
-        letterSpacing: 1.3,
+        fontFamily: "var(--f-ui)",
+        fontSize: 11,
+        letterSpacing: ".04em",
         fontWeight: 700,
         cursor: "pointer",
         transition: "background 0.15s"
@@ -10776,7 +10473,7 @@ function StageLineupSheet({
       marginTop: 2,
       padding: "0 4px"
     }
-  }, "See all ", sets.length, " sets ↓")));
+  }, "See all ", sets.length, " sets ↓"), React.createElement(PhotoCreditLink, null)));
 }
 function _crewRowToThreadItem(row, myPid) {
   return {
@@ -11285,7 +10982,6 @@ function MessageDrawer({
 }
 Object.assign(window, {
   MapScreen,
-  getMyPingCode,
   WALK_PAIRS,
   _pairKey,
   geometryVerifiedFor,

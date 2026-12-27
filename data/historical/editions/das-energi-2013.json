@@ -5,7 +5,7 @@
  "year": 2013,
  "timezone": "America/Denver",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -13,58 +13,115 @@
    "label": "Saturday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "das-energi-2013:temple-of-boom",
+   "name": "Temple of Boom"
+  },
+  {
+   "id": "das-energi-2013:the-bass-connection",
+   "name": "The Bass Connection"
+  },
+  {
+   "id": "das-energi-2013:mechanized-vip-lounge",
+   "name": "Mechanized VIP Lounge"
+  }
+ ],
  "artists": [
-  {
-   "id": "das-energi-2013:hardwell",
-   "name": "Hardwell",
-   "key": "hardwell",
-   "performers": [
-    "hardwell"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "das-energi-2013:borgore",
-   "name": "Borgore",
-   "key": "borgore",
-   "performers": [
-    "borgore"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "das-energi-2013:savoy",
-   "name": "Savoy",
-   "key": "savoy",
-   "performers": [
-    "savoy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
   {
    "id": "das-energi-2013:w-and-w",
    "name": "W&W",
    "key": "w-and-w",
    "performers": [
     "w-and-w"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "das-energi-2013:hardwell",
+   "name": "Hardwell",
+   "key": "hardwell",
+   "performers": [
+    "hardwell"
+   ]
+  },
+  {
+   "id": "das-energi-2013:dannic",
+   "name": "Dannic",
+   "key": "dannic",
+   "performers": [
+    "dannic"
+   ]
+  },
+  {
+   "id": "das-energi-2013:triad-dragons",
+   "name": "Triad Dragons",
+   "key": "triad-dragons",
+   "performers": [
+    "triad-dragons"
+   ]
+  },
+  {
+   "id": "das-energi-2013:tek-freaks",
+   "name": "Tek Freaks",
+   "key": "tek-freaks",
+   "performers": [
+    "tek-freaks"
+   ]
+  },
+  {
+   "id": "das-energi-2013:life",
+   "name": "Life +",
+   "key": "life",
+   "performers": [
+    "life"
+   ]
+  },
+  {
+   "id": "das-energi-2013:v2-allstars",
+   "name": "V2 Allstars",
+   "key": "v2-allstars",
+   "performers": [
+    "v2-allstars"
+   ]
+  },
+  {
+   "id": "das-energi-2013:timone",
+   "name": "Timone",
+   "key": "timone",
+   "performers": [
+    "timone"
+   ]
+  },
+  {
+   "id": "das-energi-2013:mark-radwin",
+   "name": "Mark Radwin",
+   "key": "mark-radwin",
+   "performers": [
+    "mark-radwin"
+   ]
+  },
+  {
+   "id": "das-energi-2013:amanda-darling",
+   "name": "Amanda Darling",
+   "key": "amanda-darling",
+   "performers": [
+    "amanda-darling"
+   ]
+  },
+  {
+   "id": "das-energi-2013:crossbyte",
+   "name": "Crossbyte",
+   "key": "crossbyte",
+   "performers": [
+    "crossbyte"
+   ]
+  },
+  {
+   "id": "das-energi-2013:patrick-reza",
+   "name": "Patrick Reza",
+   "key": "patrick-reza",
+   "performers": [
+    "patrick-reza"
    ]
   },
   {
@@ -73,37 +130,411 @@
    "key": "adventure-club",
    "performers": [
     "adventure-club"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+   ]
+  },
+  {
+   "id": "das-energi-2013:borgore",
+   "name": "Borgore",
+   "key": "borgore",
+   "performers": [
+    "borgore"
+   ]
+  },
+  {
+   "id": "das-energi-2013:savoy",
+   "name": "Savoy",
+   "key": "savoy",
+   "performers": [
+    "savoy"
+   ]
+  },
+  {
+   "id": "das-energi-2013:iloom-and-decay",
+   "name": "Iloom & DeCay",
+   "key": "iloom-and-decay",
+   "performers": [
+    "iloom-and-decay"
+   ]
+  },
+  {
+   "id": "das-energi-2013:diggabeatz",
+   "name": "Diggabeatz",
+   "key": "diggabeatz",
+   "performers": [
+    "diggabeatz"
+   ]
+  },
+  {
+   "id": "das-energi-2013:izm",
+   "name": "Izm",
+   "key": "izm",
+   "performers": [
+    "izm"
+   ]
+  },
+  {
+   "id": "das-energi-2013:archetek",
+   "name": "Archetek",
+   "key": "archetek",
+   "performers": [
+    "archetek"
+   ]
+  },
+  {
+   "id": "das-energi-2013:fuju",
+   "name": "FuJu",
+   "key": "fuju",
+   "performers": [
+    "fuju"
+   ]
+  },
+  {
+   "id": "das-energi-2013:ethics",
+   "name": "Ethics",
+   "key": "ethics",
+   "performers": [
+    "ethics"
+   ]
+  },
+  {
+   "id": "das-energi-2013:valenia",
+   "name": "Valenia",
+   "key": "valenia",
+   "performers": [
+    "valenia"
+   ]
+  },
+  {
+   "id": "das-energi-2013:merryl-and-roma",
+   "name": "Merryl & Roma",
+   "key": "merryl-and-roma",
+   "performers": [
+    "merryl-and-roma"
+   ]
+  },
+  {
+   "id": "das-energi-2013:cymatic",
+   "name": "Cymatic",
+   "key": "cymatic",
+   "performers": [
+    "cymatic"
+   ]
+  },
+  {
+   "id": "das-energi-2013:nico-caliente",
+   "name": "Nico Caliente",
+   "key": "nico-caliente",
+   "performers": [
+    "nico-caliente"
+   ]
+  },
+  {
+   "id": "das-energi-2013:dc-hayes",
+   "name": "DC Hayes",
+   "key": "dc-hayes",
+   "performers": [
+    "dc-hayes"
+   ]
+  },
+  {
+   "id": "das-energi-2013:hijack-d",
+   "name": "Hijack’d",
+   "key": "hijack-d",
+   "performers": [
+    "hijack-d"
+   ]
+  },
+  {
+   "id": "das-energi-2013:timothy-eliason",
+   "name": "Timothy Eliason",
+   "key": "timothy-eliason",
+   "performers": [
+    "timothy-eliason"
+   ]
+  },
+  {
+   "id": "das-energi-2013:mso",
+   "name": "MSO",
+   "key": "mso",
+   "performers": [
+    "mso"
+   ]
+  },
+  {
+   "id": "das-energi-2013:teaze",
+   "name": "Teaze",
+   "key": "teaze",
+   "performers": [
+    "teaze"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:0100:w-and-w",
+   "artistId": "das-energi-2013:w-and-w",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:2330:hardwell",
+   "artistId": "das-energi-2013:hardwell",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:2200:dannic",
+   "artistId": "das-energi-2013:dannic",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "22:00",
+   "end": "23:30"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:2100:triad-dragons",
+   "artistId": "das-energi-2013:triad-dragons",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:2000:tek-freaks",
+   "artistId": "das-energi-2013:tek-freaks",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:1900:life",
+   "artistId": "das-energi-2013:life",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:1800:v2-allstars",
+   "artistId": "das-energi-2013:v2-allstars",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:1710:timone",
+   "artistId": "das-energi-2013:timone",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "17:10",
+   "end": "18:00"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:1620:mark-radwin",
+   "artistId": "das-energi-2013:mark-radwin",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "16:20",
+   "end": "17:10"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:1530:amanda-darling",
+   "artistId": "das-energi-2013:amanda-darling",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "15:30",
+   "end": "16:20"
+  },
+  {
+   "id": "das-energi-2013:d1:temple-of-boom:1500:crossbyte",
+   "artistId": "das-energi-2013:crossbyte",
+   "day": 1,
+   "stageId": "das-energi-2013:temple-of-boom",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:0200:patrick-reza",
+   "artistId": "das-energi-2013:patrick-reza",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:0030:adventure-club",
+   "artistId": "das-energi-2013:adventure-club",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:2300:borgore",
+   "artistId": "das-energi-2013:borgore",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:2130:savoy",
+   "artistId": "das-energi-2013:savoy",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:2030:iloom-and-decay",
+   "artistId": "das-energi-2013:iloom-and-decay",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:1930:diggabeatz",
+   "artistId": "das-energi-2013:diggabeatz",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:1830:izm",
+   "artistId": "das-energi-2013:izm",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:1730:archetek",
+   "artistId": "das-energi-2013:archetek",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:1630:fuju",
+   "artistId": "das-energi-2013:fuju",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "16:30",
+   "end": "17:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:1530:ethics",
+   "artistId": "das-energi-2013:ethics",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "15:30",
+   "end": "16:30"
+  },
+  {
+   "id": "das-energi-2013:d1:the-bass-connection:1500:valenia",
+   "artistId": "das-energi-2013:valenia",
+   "day": 1,
+   "stageId": "das-energi-2013:the-bass-connection",
+   "start": "15:00",
+   "end": "15:30"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:0000:merryl-and-roma",
+   "artistId": "das-energi-2013:merryl-and-roma",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:2300:cymatic",
+   "artistId": "das-energi-2013:cymatic",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:2210:nico-caliente",
+   "artistId": "das-energi-2013:nico-caliente",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "22:10",
+   "end": "23:00"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:2120:dc-hayes",
+   "artistId": "das-energi-2013:dc-hayes",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "21:20",
+   "end": "22:10"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:2030:hijack-d",
+   "artistId": "das-energi-2013:hijack-d",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "20:30",
+   "end": "21:20"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:1940:timothy-eliason",
+   "artistId": "das-energi-2013:timothy-eliason",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "19:40",
+   "end": "20:30"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:1850:mso",
+   "artistId": "das-energi-2013:mso",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "18:50",
+   "end": "19:40"
+  },
+  {
+   "id": "das-energi-2013:d1:mechanized-vip-lounge:1800:teaze",
+   "artistId": "das-energi-2013:teaze",
+   "day": 1,
+   "stageId": "das-energi-2013:mechanized-vip-lounge",
+   "start": "18:00",
+   "end": "18:50"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "theuntz.com",
-   "url": "https://www.theuntz.com/news/the-untz-teams-up-with-das-energi-for-digital-prefestival-on-mixify-today/",
-   "title": "The Untz teams up with Das Energi for Digital Pre-festival on Mixify TODAY",
-   "publisher": "The Untz",
-   "published": "2013-08-01",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "fae9b6289ac4aa1f3c07702fd9ba75998c82787c01b153055a7c56dfa5d62545",
-   "bytes": 978
+   "site": "discopresents.com",
+   "url": "https://discopresents.com/topic/das-energi-2013",
+   "title": "Das Energi 2013: Presenting the Das Energi Artist Schedule!",
+   "publisher": "Disco Donnie Presents",
+   "published": "2013-08-15",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "4cc87e7cd85e6058dac1a64c64f4aed62cef6ab60140dbe642f693747bc7e1a8",
+   "bytes": 8295
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.theuntz.com/news/the-untz-teams-up-with-das-energi-for-digital-prefestival-on-mixify-today/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "fae9b6289ac4aa1f3c07702fd9ba75998c82787c01b153055a7c56dfa5d62545"
+    "page": "schedule",
+    "url": "https://discopresents.com/topic/das-energi-2013",
+    "fetchedAt": "2026-12-26",
+    "sha256": "4cc87e7cd85e6058dac1a64c64f4aed62cef6ab60140dbe642f693747bc7e1a8"
    }
   ]
  }

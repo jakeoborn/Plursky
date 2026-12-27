@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Defqon.1 2011 Lineup · Plursky</title>
-<meta name="description" content="Defqon.1 2011 lineup: 115 acts at Evenemententerrein Biddinghuizen, Jun 25, 2011, with Coone, Brennan Heart and Headhunterz.">
+<title>Defqon.1 2011 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Defqon.1 2011 set times: 124 sets on 13 stages at Evenemententerrein Biddinghuizen, Jun 25, 2011. Every day and stage, with Brennan Heart, Coone and Headhunterz.">
 <link rel="canonical" href="https://plursky.com/past/defqon1-2011/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Defqon.1 2011 Lineup · Plursky">
-<meta property="og:description" content="Defqon.1 2011 lineup: 115 acts at Evenemententerrein Biddinghuizen, Jun 25, 2011, with Coone, Brennan Heart and Headhunterz.">
+<meta property="og:title" content="Defqon.1 2011 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Defqon.1 2011 set times: 124 sets on 13 stages at Evenemententerrein Biddinghuizen, Jun 25, 2011. Every day and stage, with Brennan Heart, Coone and Headhunterz.">
 <meta property="og:url" content="https://plursky.com/past/defqon1-2011/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,7 +106,7 @@
     "@type": "MusicEvent",
     "name": "Defqon.1 2011",
     "url": "https://plursky.com/past/defqon1-2011/",
-    "description": "Defqon.1 2011 lineup: 115 acts at Evenemententerrein Biddinghuizen, Jun 25, 2011, with Coone, Brennan Heart and Headhunterz.",
+    "description": "Defqon.1 2011 set times: 124 sets on 13 stages at Evenemententerrein Biddinghuizen, Jun 25, 2011. Every day and stage, with Brennan Heart, Coone and Headhunterz.",
     "startDate": "2011-06-25",
     "endDate": "2011-06-25",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -101,11 +129,11 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "16BIT"
+        "name": "16Bit"
       },
       {
         "@type": "PerformingGroup",
-        "name": "A-Lusion"
+        "name": "A-lusion"
       },
       {
         "@type": "PerformingGroup",
@@ -117,7 +145,7 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Alpha Twins"
+        "name": "Alpha²"
       },
       {
         "@type": "PerformingGroup",
@@ -126,6 +154,10 @@
       {
         "@type": "PerformingGroup",
         "name": "Amnesys"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Arjen Zimmerman"
       },
       {
         "@type": "PerformingGroup",
@@ -149,11 +181,19 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Bioweapon vs. Toneshifterz"
+        "name": "Bioweapon vs Toneshifterz"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Bootsman & Bootsman vs Basterd & Suiker"
       },
       {
         "@type": "PerformingGroup",
         "name": "BRK3"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Carita La Niña"
       },
       {
         "@type": "PerformingGroup",
@@ -165,27 +205,15 @@
       },
       {
         "@type": "PerformingGroup",
+        "name": "Clock Kid"
+      },
+      {
+        "@type": "PerformingGroup",
         "name": "D-Liciouz"
       },
       {
         "@type": "PerformingGroup",
         "name": "Dandi & Ugo"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "David Christoph"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Day-Már"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Dean Rodell"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Deepack"
       }
     ]
   }
@@ -200,145 +228,410 @@
   <span class="stamp">Past edition</span>
   <h1>Defqon.1 2011</h1>
   <p class="meta">Jun 25, 2011 · Evenemententerrein Biddinghuizen</p>
-  <p class="intro">Defqon.1 2011 lineup: 115 acts at Evenemententerrein Biddinghuizen, Jun 25, 2011. The lineup is from Wikipedia. Set times were not verified for this edition.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=defqon1-2011">Open Defqon.1 2011 in Plursky</a><a class="btn ghost" href="/f/defqon1-2027/">Defqon.1 2027</a></div>
+  <p class="intro">Defqon.1 2011 set times and lineup: 124 sets on 13 stages at Evenemententerrein Biddinghuizen, Jun 25, 2011, with <a href="/artists/brennan-heart/">Brennan Heart</a>, <a href="/artists/coone/">Coone</a> and <a href="/artists/headhunterz/">Headhunterz</a>. The day, stage and time of each set are from mixesdb.com (fan-made). One act on the lineup from Wikipedia (German) is not on that timetable, so it is listed under “No set time found”.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=defqon1-2011">Open Defqon.1 2011 in Plursky</a><a class="btn ghost" href="/f/defqon1-2027/">Defqon.1 2027</a><a class="btn ghost" href="/first/#add=defqon1-2011">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
+  <section aria-labelledby="sched-h">
+    <h2 id="sched-h">Defqon.1 2011 set times</h2>
+    <p class="note">124 sets on 13 stages. All times local (Amsterdam time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <h3 id="day-1">Saturday, June 25</h3>
+    <details class="fold stage">
+    <summary>
+    <h4>Red</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:15</time><span><a href="/artists/stana/">Stana</a><span class="also">Also here 2010, 2012, 2013</span></span></li>
+      <li><time datetime="2011-06-25T12:15">12:15 – 13:30</time><span><a href="/artists/kutski/">Kutski</a><span class="also">Also here 2010, 2013–2016, 2018</span></span></li>
+      <li><time datetime="2011-06-25T13:30">13:30 – 14:00</time><span>Digital Age Showcase by Wildstylez</span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:00</time><span>Headhunterz &amp; Wildstylez</span></li>
+      <li><time datetime="2011-06-25T15:00">15:00 – 16:30</time><span>Bioweapon vs Toneshifterz</span></li>
+      <li><time datetime="2011-06-25T16:30">16:30 – 18:00</time><span><a href="/artists/the-prophet/">The Prophet</a><span class="also">Also here 2010, 2012–2014, 2017</span></span></li>
+      <li><time datetime="2011-06-25T18:00">18:00 – 19:30</time><span><a href="/artists/technoboy/">Technoboy</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2011-06-25T19:30">19:30 – 20:30</time><span><a href="/artists/b-front/">B-Front</a><span class="also">Also here 2010, 2012–2017, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2011-06-25T20:30">20:30 – 21:30</time><span><a href="/artists/zatox/">Zatox</a><span class="also">Also here 2012–2016, 2019, 2022, 2024, 2025</span></span></li>
+      <li><time datetime="2011-06-25T21:30">21:30 – 23:00</time><span><a href="/artists/noisecontrollers/">Noisecontrollers</a><span class="also">Also here 2010, 2012, 2013, 2015–2019, 2022, 2024</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Black</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:15</time><span>Distorted Revelation</span></li>
+      <li><time datetime="2011-06-25T12:15">12:15 – 13:30</time><span>State of Emergency</span></li>
+      <li><time datetime="2011-06-25T13:30">13:30 – 14:45</time><span><a href="/artists/amnesys/">Amnesys</a><span class="also">Also here 2013, 2014, 2017, 2022</span></span></li>
+      <li><time datetime="2011-06-25T14:45">14:45 – 15:15</time><span><a href="/artists/tha-playah/">Tha Playah</a><span class="also">Also here 2010, 2012, 2014–2016, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2011-06-25T15:15">15:15 – 16:45</time><span>Promo vs Evil Activities</span></li>
+      <li><time datetime="2011-06-25T16:45">16:45 – 17:30</time><span><a href="/artists/endymion/">Endymion</a><span class="also">Also here 2010, 2012, 2015–2017, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2011-06-25T17:30">17:30 – 19:00</time><span>Outblast vs Angerfist</span></li>
+      <li><time datetime="2011-06-25T19:00">19:00 – 20:15</time><span><a href="/artists/kasparov/">Kasparov</a><span class="also">Also here 2012, 2014, 2015</span></span></li>
+      <li><time datetime="2011-06-25T20:15">20:15 – 21:30</time><span><a href="/artists/the-viper/">The Viper</a><span class="also">Also here 2012–2017, 2019, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2011-06-25T21:30">21:30 – 23:00</time><span><a href="/artists/negative-a/">Negative A</a><span class="also">Also here 2010, 2012, 2018</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Blue</h4>
+    <span class="n">11 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:00</time><span><a href="/artists/waverider/">Waverider</a><span class="also">Also here 2010, 2013–2015, 2023</span></span></li>
+      <li><time datetime="2011-06-25T12:00">12:00 – 13:00</time><span><a href="/artists/the-pitcher/">The Pitcher</a><span class="also">Also here 2012, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2011-06-25T13:00">13:00 – 14:00</time><span><a href="/artists/josh-and-wesz/">Josh &amp; Wesz</a><span class="also">Also here 2013, 2015–2017, 2022</span></span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:00</time><span>Clock Kid</span></li>
+      <li><time datetime="2011-06-25T15:00">15:00 – 16:15</time><span><a href="/artists/deepack/">Deepack</a><span class="also">Also here 2010, 2012–2014, 2016–2019, 2022, 2024, 2026</span></span></li>
+      <li><time datetime="2011-06-25T16:15">16:15 – 17:15</time><span><a href="/artists/alphaverb/">Alphaverb</a><span class="also">Also here 2012</span></span></li>
+      <li><time datetime="2011-06-25T17:15">17:15 – 18:30</time><span><a href="/artists/psyko-punkz/">Psyko Punkz</a><span class="also">Also here 2010, 2012–2019, 2022–2025</span></span></li>
+      <li><time datetime="2011-06-25T18:30">18:30 – 19:30</time><span><a href="/artists/alpha2/">Alpha²</a><span class="also">Also here 2012–2015, 2017</span></span></li>
+      <li><time datetime="2011-06-25T19:30">19:30 – 20:45</time><span><a href="/artists/luna-and-crypsis/">Luna &amp; Crypsis</a></span></li>
+      <li><time datetime="2011-06-25T20:45">20:45 – 22:00</time><span><a href="/artists/ran-d-and-adaro/">Ran-D &amp; Adaro</a><span class="also">Also here 2022, 2026</span></span></li>
+      <li><time datetime="2011-06-25T22:00">22:00 – 23:00</time><span><a href="/artists/titan/">Titan</a><span class="also">Also here 2010, 2012, 2015, 2017, 2019, 2025</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Ultra Violet</h4>
+    <span class="n">11 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:15</time><span>Dutch Master</span></li>
+      <li><time datetime="2011-06-25T12:15">12:15 – 13:30</time><span><a href="/artists/isaac/">Isaac</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2010, 2012–2015, 2017</span></span></li>
+      <li><time datetime="2011-06-25T13:30">13:30 – 14:45</time><span><a href="/artists/bass-modulators/">Bass Modulators</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2012–2019, 2022–2025</span></span></li>
+      <li><time datetime="2011-06-25T14:45">14:45 – 16:00</time><span><a href="/artists/brennan-heart/">Brennan Heart</a><span class="also">Also here 2010, 2012–2019, 2024, 2025</span></span></li>
+      <li><time datetime="2011-06-25T16:00">16:00 – 16:30</time><span><a href="/artists/scope-dj/">Scope DJ</a><span class="also">Also here 2014, 2015</span></span></li>
+      <li><time datetime="2011-06-25T16:30">16:30 – 17:00</time><span><a href="/artists/second-identity/">Second Identity</a><span class="also">Also here 2010, 2018</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 17:30</time><span><a href="/artists/a-lusion/">A-lusion</a><span class="also">Also here 2014, 2019, 2022</span></span></li>
+      <li><time datetime="2011-06-25T17:30">17:30 – 19:00</time><span>Flarup &amp; Activator</span></li>
+      <li><time datetime="2011-06-25T19:00">19:00 – 19:30</time><span><a href="/artists/slim-shore/">Slim Shore</a><span class="also">Also here 2010, 2015</span></span></li>
+      <li><time datetime="2011-06-25T19:30">19:30 – 21:00</time><span><a href="/artists/coone/">Coone</a><span class="also">Also here 2010, 2012–2019, 2022, 2025, 2026</span></span></li>
+      <li><time datetime="2011-06-25T21:00">21:00 – 22:00</time><span><a href="/artists/headhunterz/">Headhunterz</a><span class="also">Also here 2010, 2012, 2013, 2018, 2019, 2022, 2023</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Grey</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:00</time><span><a href="/artists/yves-deruyter/">Yves Deruyter</a></span></li>
+      <li><time datetime="2011-06-25T12:00">12:00 – 13:15</time><span><a href="/artists/luna-and-pavo/">Luna &amp; Pavo</a><span class="also">Also here 2012</span></span></li>
+      <li><time datetime="2011-06-25T13:15">13:15 – 14:30</time><span><a href="/artists/sequence-and-ominous/">Sequence &amp; Ominous</a><span class="also">Also here 2014, 2019</span></span></li>
+      <li><time datetime="2011-06-25T14:30">14:30 – 15:30</time><span><a href="/artists/bass-d/">Bass D</a><span class="also">Also here 2012–2017, 2022–2025</span></span></li>
+      <li><time datetime="2011-06-25T15:30">15:30 – 16:30</time><span><a href="/artists/dune/">Dune</a><span class="also">Also here 2015, 2016, 2018, 2022, 2024</span></span></li>
+      <li><time datetime="2011-06-25T16:30">16:30 – 18:00</time><span><a href="/artists/the-darkraver/">The Darkraver</a><span class="also">Also here 2015, 2016, 2022–2024</span></span></li>
+      <li><time datetime="2011-06-25T18:00">18:00 – 19:15</time><span><a href="/artists/marc-acardipane/">Marc Acardipane</a><span class="also">Also here 2015, 2023, 2024</span></span></li>
+      <li><time datetime="2011-06-25T19:15">19:15 – 20:30</time><span><a href="/artists/vince/">Vince</a><span class="also">Also here 2010, 2012–2016, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2011-06-25T20:30">20:30 – 21:45</time><span>Neophyte vs Partyraiser</span></li>
+      <li><time datetime="2011-06-25T21:45">21:45 – 22:45</time><span>Claudio Lancinhouse</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Purple</h4>
+    <span class="n">12 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:00</time><span><a href="/artists/sound-freakerz/">Sound Freakerz</a><span class="also">Also here 2012, 2013</span></span></li>
+      <li><time datetime="2011-06-25T12:00">12:00 – 13:00</time><span>Stuback</span></li>
+      <li><time datetime="2011-06-25T13:00">13:00 – 14:00</time><span>Luke Spellbound</span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:00</time><span><a href="/artists/jack-of-sound/">Jack of Sound</a><span class="also">Also here 2012–2015, 2022</span></span></li>
+      <li><time datetime="2011-06-25T15:00">15:00 – 16:00</time><span>Kodex</span></li>
+      <li><time datetime="2011-06-25T16:00">16:00 – 17:00</time><span><a href="/artists/e-force/">E-force</a><span class="also">Also here 2014–2016, 2018, 2022, 2023, 2025</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 18:00</time><span><a href="/artists/d-liciouz/">D-Liciouz</a></span></li>
+      <li><time datetime="2011-06-25T18:00">18:00 – 19:00</time><span>Arkaine</span></li>
+      <li><time datetime="2011-06-25T19:00">19:00 – 20:00</time><span><a href="/artists/wasted-penguinz/">Wasted Penguinz</a><span class="also">Also here 2012, 2013, 2015–2017, 2019, 2022–2024</span></span></li>
+      <li><time datetime="2011-06-25T20:00">20:00 – 21:00</time><span><a href="/artists/chris-one/">Chris One</a><span class="also">Also here 2015, 2018, 2019, 2022, 2023</span></span></li>
+      <li><time datetime="2011-06-25T21:00">21:00 – 22:00</time><span><a href="/artists/kevin-kaos/">Kevin Kaos</a><span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2011-06-25T22:00">22:00 – 23:00</time><span><a href="/artists/the-machine/">The Machine</a><span class="also">Also here 2016</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Magenta</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:00</time><span>Mellebeats</span></li>
+      <li><time datetime="2011-06-25T12:00">12:00 – 13:00</time><span>Juss B</span></li>
+      <li><time datetime="2011-06-25T13:00">13:00 – 14:00</time><span>Akkachar</span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:00</time><span>The Bobby 6 Killers</span></li>
+      <li><time datetime="2011-06-25T15:00">15:00 – 16:00</time><span>Gomes<span class="also">Also here 2013</span></span></li>
+      <li><time datetime="2011-06-25T16:00">16:00 – 17:00</time><span><a href="/artists/henzel-and-disco-nova/">Henzel &amp; Disco Nova</a><span class="also">Also here 2012, 2013</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 18:15</time><span><a href="/artists/nicon/">Nicon</a></span></li>
+      <li><time datetime="2011-06-25T18:15">18:15 – 19:15</time><span>16Bit</span></li>
+      <li><time datetime="2011-06-25T19:15">19:15 – 20:30</time><span><a href="/artists/thrasher/">Thrasher</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2011-06-25T20:30">20:30 – 22:00</time><span>Eye D &amp; Hidden</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Orange</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:30</time><span>Ronald van Gelderen</span></li>
+      <li><time datetime="2011-06-25T12:30">12:30 – 14:00</time><span>Wragg &amp; Log:one</span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:30</time><span><a href="/artists/marcel-woods/">Marcel Woods</a></span></li>
+      <li><time datetime="2011-06-25T15:30">15:30 – 17:00</time><span><a href="/artists/kamui/">Kamui</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 18:30</time><span><a href="/artists/organ-donors/">Organ Donors</a><span class="also">Also here 2012, 2013</span></span></li>
+      <li><time datetime="2011-06-25T18:30">18:30 – 20:00</time><span>BRK3</span></li>
+      <li><time datetime="2011-06-25T20:00">20:00 – 21:15</time><span>Louk</span></li>
+      <li><time datetime="2011-06-25T21:15">21:15 – 22:30</time><span><a href="/artists/alex-kidd/">Alex Kidd</a><span class="also">Also here 2014–2016, 2025</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Brown</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:30</time><span>Sjoekoe</span></li>
+      <li><time datetime="2011-06-25T12:30">12:30 – 14:00</time><span>Royal S</span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:30</time><span><a href="/artists/fenix/">Fenix</a><span class="also">Also here 2010, 2012</span></span></li>
+      <li><time datetime="2011-06-25T15:30">15:30 – 17:00</time><span><a href="/artists/playboyz/">Playboyz</a><span class="also">Also here 2010, 2013, 2016</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 18:00</time><span>Binum</span></li>
+      <li><time datetime="2011-06-25T18:00">18:00 – 19:00</time><span><a href="/artists/ronald-v/">Ronald V</a></span></li>
+      <li><time datetime="2011-06-25T19:00">19:00 – 20:00</time><span>Q-IC</span></li>
+      <li><time datetime="2011-06-25T20:00">20:00 – 20:30</time><span><a href="/artists/demoniak/">Demoniak</a><span class="also">Also here 2010, 2012, 2015</span></span></li>
+      <li><time datetime="2011-06-25T20:30">20:30 – 22:00</time><span><a href="/artists/dr-rude/">Dr. Rude</a><span class="also">Also here 2012, 2013, 2015–2018, 2023</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Silver</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:15</time><span>Lady Kate</span></li>
+      <li><time datetime="2011-06-25T12:15">12:15 – 13:30</time><span>Dean Rodell</span></li>
+      <li><time datetime="2011-06-25T13:30">13:30 – 14:45</time><span><a href="/artists/richie-gee/">Richie Gee</a></span></li>
+      <li><time datetime="2011-06-25T14:45">14:45 – 15:45</time><span><a href="/artists/tymon/">Tymon</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2011-06-25T15:45">15:45 – 17:00</time><span><a href="/artists/synapse-and-sei2ure/">Synapse &amp; Sei2ure</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 18:30</time><span><a href="/artists/the-outside-agency/">The Outside Agency</a><span class="also">Also here 2015–2019, 2024</span></span></li>
+      <li><time datetime="2011-06-25T18:30">18:30 – 20:00</time><span><a href="/artists/the-dj-producer/">The DJ Producer</a><span class="also">Also here 2015, 2017, 2019, 2023</span></span></li>
+      <li><time datetime="2011-06-25T20:00">20:00 – 22:00</time><span>Ophidian vs D-Passion</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Green</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:15</time><span>Kammy</span></li>
+      <li><time datetime="2011-06-25T12:15">12:15 – 13:30</time><span>DavidChristoph</span></li>
+      <li><time datetime="2011-06-25T13:30">13:30 – 14:45</time><span>Submerge</span></li>
+      <li><time datetime="2011-06-25T14:45">14:45 – 16:00</time><span><a href="/artists/tommy-four-seven/">Tommy Four Seven</a></span></li>
+      <li><time datetime="2011-06-25T16:00">16:00 – 17:15</time><span><a href="/artists/sandy-warez/">Sandy Warez</a><span class="also">Also here 2014</span></span></li>
+      <li><time datetime="2011-06-25T17:15">17:15 – 18:45</time><span><a href="/artists/julyukie/">Julyukie</a></span></li>
+      <li><time datetime="2011-06-25T18:45">18:45 – 20:00</time><span><a href="/artists/marco-remus/">Marco Remus</a></span></li>
+      <li><time datetime="2011-06-25T20:00">20:00 – 21:30</time><span>Robert Natus</span></li>
+      <li><time datetime="2011-06-25T21:30">21:30 – 22:30</time><span><a href="/artists/day-mar/">DaY-mar</a><span class="also">Also here 2012, 2013</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>White</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T11:00">11:00 – 12:30</time><span>Schoolplein</span></li>
+      <li><time datetime="2011-06-25T12:30">12:30 – 14:00</time><span><a href="/artists/dock-45/">Dock 45</a><span class="also">Also here 2010, 2012</span></span></li>
+      <li><time datetime="2011-06-25T14:00">14:00 – 15:30</time><span>Dandi &amp; Ugo</span></li>
+      <li><time datetime="2011-06-25T15:30">15:30 – 16:30</time><span>Masterflow</span></li>
+      <li><time datetime="2011-06-25T16:30">16:30 – 17:00</time><span><a href="/artists/pavelow/">Pavelow</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2011-06-25T17:00">17:00 – 18:30</time><span>Jim Justice</span></li>
+      <li><time datetime="2011-06-25T18:30">18:30 – 20:00</time><span><a href="/artists/henzel-and-disco-nova/">Henzel &amp; Disco Nova</a><span class="also">Also here 2012, 2013</span></span></li>
+      <li><time datetime="2011-06-25T20:00">20:00 – 21:00</time><span>Space Pirates</span></li>
+      <li><time datetime="2011-06-25T21:00">21:00 – 22:30</time><span><a href="/artists/gtronic/">Gtronic</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Chill Out</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2011-06-25T12:00">12:00 – 13:30</time><span>Lilith &amp; Mirella Kroes</span></li>
+      <li><time datetime="2011-06-25T13:30">13:30 – 15:00</time><span>Streaver B &amp; The Welder</span></li>
+      <li><time datetime="2011-06-25T15:00">15:00 – 16:30</time><span><a href="/artists/carita-la-nina/">Carita La Niña</a><span class="also">Also here 2010, 2012</span></span></li>
+      <li><time datetime="2011-06-25T16:30">16:30 – 18:00</time><span>Bootsman &amp; Bootsman vs Basterd &amp; Suiker</span></li>
+      <li><time datetime="2011-06-25T18:00">18:00 – 19:30</time><span>Phunkadelic dj &amp; Ben Bastion</span></li>
+      <li><time datetime="2011-06-25T19:30">19:30 – 21:00</time><span>Arjen Zimmerman</span></li>
+      <li><time datetime="2011-06-25T21:00">21:00 – 22:30</time><span>Verdine Bel</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time class="untimed">No time</time><span>High Rankin</span></li>
+    </ul>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Defqon.1 2011, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/bass-modulators/">Bass Modulators</a><span class="note"><b>13:30</b> 3rd of 11 sets on Ultra Violet</span><span class="note"><b class="hot">21:00</b> Last set on UV, Defqon.1 2022</span></li>
+      <li><a href="/artists/isaac/">Isaac</a><span class="note"><b>12:15</b> 2nd of 11 sets on Ultra Violet</span><span class="note"><b class="hot">18:45</b> Last set on UV, Defqon.1 2015</span></li>
+    </ul>
+  </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Defqon.1 2011 lineup</h2>
-    <p class="note">115 acts, A to Z.</p>
+    <p class="note">124 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
-      <li>16BIT</li>
-      <li><a href="/artists/a-lusion/">A-Lusion</a><span class="also">Also here 2014, 2019, 2022</span></li>
+      <li>16Bit</li>
+      <li><a href="/artists/a-lusion/">A-lusion</a><span class="also">Also here 2014, 2019, 2022</span></li>
       <li>Akkachar</li>
-      <li><a href="/artists/alex-kidd/">Alex Kidd</a><span class="also">Also here 2014, 2015, 2016, 2025</span></li>
-      <li><a href="/artists/alpha-twins/">Alpha Twins</a><span class="also">Also here 2016, 2017, 2018, 2022, 2023, 2024, 2025</span></li>
-      <li>Alphaverb<span class="also">Also here 2012</span></li>
+      <li><a href="/artists/alex-kidd/">Alex Kidd</a><span class="also">Also here 2014–2016, 2025</span></li>
+      <li><a href="/artists/alpha2/">Alpha²</a><span class="also">Also here 2012–2015, 2017</span></li>
+      <li><a href="/artists/alphaverb/">Alphaverb</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/amnesys/">Amnesys</a><span class="also">Also here 2013, 2014, 2017, 2022</span></li>
+      <li>Arjen Zimmerman</li>
       <li>Arkaine</li>
-      <li><a href="/artists/b-front/">B-Front</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022, 2023, 2025</span></li>
-      <li><a href="/artists/bass-d/">Bass D</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/bass-modulators/">Bass Modulators</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/b-front/">B-Front</a><span class="also">Also here 2010, 2012–2017, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/bass-d/">Bass D</a><span class="also">Also here 2012–2017, 2022–2025</span></li>
+      <li><a href="/artists/bass-modulators/">Bass Modulators</a><span class="also">Also here 2012–2019, 2022–2025</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 112 acts</summary>
+    <ul class="acts">
       <li>Binum</li>
-      <li>Bioweapon vs. Toneshifterz</li>
-      <li><a href="/artists/brennan-heart/">Brennan Heart</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2024, 2025</span></li>
+      <li>Bioweapon vs Toneshifterz</li>
+      <li>Bootsman &amp; Bootsman vs Basterd &amp; Suiker</li>
+      <li><a href="/artists/brennan-heart/">Brennan Heart</a><span class="also">Also here 2010, 2012–2019, 2024, 2025</span></li>
       <li>BRK3</li>
+      <li><a href="/artists/carita-la-nina/">Carita La Niña</a><span class="also">Also here 2010, 2012</span></li>
       <li><a href="/artists/chris-one/">Chris One</a><span class="also">Also here 2015, 2018, 2019, 2022, 2023</span></li>
       <li>Claudio Lancinhouse</li>
-      <li><a href="/artists/coone/">Coone</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2025, 2026</span></li>
-      <li>D-Liciouz</li>
+      <li>Clock Kid</li>
+      <li><a href="/artists/coone/">Coone</a><span class="also">Also here 2010, 2012–2019, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/d-liciouz/">D-Liciouz</a></li>
       <li>Dandi &amp; Ugo</li>
-      <li>David Christoph</li>
-      <li>Day-Már<span class="also">Also here 2012, 2013</span></li>
+      <li>DavidChristoph</li>
+      <li><a href="/artists/day-mar/">DaY-mar</a><span class="also">Also here 2012, 2013</span></li>
       <li>Dean Rodell</li>
-      <li><a href="/artists/deepack/">Deepack</a><span class="also">Also here 2010, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2024, 2026</span></li>
-      <li>Demoniak (LIVE)</li>
-      <li>Digital Age Showcase by Wildstylez (live)</li>
+      <li><a href="/artists/deepack/">Deepack</a><span class="also">Also here 2010, 2012–2014, 2016–2019, 2022, 2024, 2026</span></li>
+      <li><a href="/artists/demoniak/">Demoniak</a><span class="also">Also here 2010, 2012, 2015</span></li>
+      <li>Digital Age Showcase by Wildstylez</li>
       <li>Distorted Revelation</li>
-      <li>Dock 45<span class="also">Also here 2010, 2012</span></li>
-      <li><a href="/artists/dr-rude/">Dr. Rude</a><span class="also">Also here 2012, 2013, 2015, 2016, 2017, 2018, 2023</span></li>
+      <li><a href="/artists/dock-45/">Dock 45</a><span class="also">Also here 2010, 2012</span></li>
+      <li><a href="/artists/dr-rude/">Dr. Rude</a><span class="also">Also here 2012, 2013, 2015–2018, 2023</span></li>
       <li><a href="/artists/dune/">Dune</a><span class="also">Also here 2015, 2016, 2018, 2022, 2024</span></li>
       <li>Dutch Master</li>
-      <li><a href="/artists/e-force/">E-Force</a><span class="also">Also here 2014, 2015, 2016, 2018, 2022, 2023, 2025</span></li>
-      <li>Endymion ‘Album Showcase’ (live)</li>
+      <li><a href="/artists/e-force/">E-force</a><span class="also">Also here 2014–2016, 2018, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/endymion/">Endymion</a><span class="also">Also here 2010, 2012, 2015–2017, 2019, 2022, 2023, 2025</span></li>
       <li>Eye D &amp; Hidden</li>
       <li><a href="/artists/fenix/">Fenix</a><span class="also">Also here 2010, 2012</span></li>
       <li>Flarup &amp; Activator</li>
       <li>Gomes<span class="also">Also here 2013</span></li>
-      <li>Gtronic</li>
-      <li><a href="/artists/headhunterz/">Headhunterz</a><span class="also">Also here 2012, 2013, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/gtronic/">Gtronic</a></li>
+      <li><a href="/artists/headhunterz/">Headhunterz</a><span class="also">Also here 2010, 2012, 2013, 2018, 2019, 2022, 2023</span></li>
       <li>Headhunterz &amp; Wildstylez</li>
-      <li>Henzel &amp; Disco Nova<span class="also">Also here 2012, 2013</span></li>
-      <li>Het Schoolplein</li>
+      <li><a href="/artists/henzel-and-disco-nova/">Henzel &amp; Disco Nova</a><span class="also">Also here 2012, 2013</span></li>
       <li>High Rankin</li>
-      <li><a href="/artists/isaac/">Isaac</a><span class="also">Also here 2010, 2012, 2013, 2014, 2015, 2017</span></li>
-      <li><a href="/artists/jack-of-sound/">Jack of Sound</a><span class="also">Also here 2012, 2013, 2014, 2015, 2022</span></li>
+      <li><a href="/artists/isaac/">Isaac</a><span class="also">Also here 2010, 2012–2015, 2017</span></li>
+      <li><a href="/artists/jack-of-sound/">Jack of Sound</a><span class="also">Also here 2012–2015, 2022</span></li>
       <li>Jim Justice</li>
-      <li><a href="/artists/josh-and-wesz/">Josh &amp; Wesz</a><span class="also">Also here 2013, 2015, 2016, 2017, 2022</span></li>
-      <li>July</li>
+      <li><a href="/artists/josh-and-wesz/">Josh &amp; Wesz</a><span class="also">Also here 2013, 2015–2017, 2022</span></li>
+      <li><a href="/artists/julyukie/">Julyukie</a></li>
+      <li>Juss B</li>
       <li>Kammy</li>
-      <li>Kamui<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/kamui/">Kamui</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/kasparov/">Kasparov</a><span class="also">Also here 2012, 2014, 2015</span></li>
-      <li>Kevin Kaos<span class="also">Also here 2015</span></li>
+      <li><a href="/artists/kevin-kaos/">Kevin Kaos</a><span class="also">Also here 2015</span></li>
       <li>Kodex</li>
-      <li><a href="/artists/kutski/">Kutski</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018</span></li>
+      <li><a href="/artists/kutski/">Kutski</a><span class="also">Also here 2010, 2013–2016, 2018</span></li>
       <li>Lady Kate</li>
+      <li>Lilith &amp; Mirella Kroes</li>
       <li>Louk</li>
-      <li><a href="/artists/lucky/">Lucky</a></li>
-      <li>Luna &amp; Crypsis</li>
-      <li>Luna &amp; Pavo “Early Hardstyle”</li>
+      <li>Luke Spellbound</li>
+      <li><a href="/artists/luna-and-crypsis/">Luna &amp; Crypsis</a></li>
+      <li><a href="/artists/luna-and-pavo/">Luna &amp; Pavo</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/marc-acardipane/">Marc Acardipane</a><span class="also">Also here 2015, 2023, 2024</span></li>
-      <li>Marcel Woods</li>
+      <li><a href="/artists/marcel-woods/">Marcel Woods</a></li>
       <li><a href="/artists/marco-remus/">Marco Remus</a></li>
-      <li>Negative A<span class="also">Also here 2010, 2012, 2018</span></li>
-      <li>Neophyte vs. Partyraiser</li>
-      <li>Niccon</li>
-      <li><a href="/artists/noisecontrollers/">Noisecontrollers</a><span class="also">Also here 2010, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2022, 2024</span></li>
-      <li>Ophidian vs. D-Pasion</li>
-      <li>Organ Donors<span class="also">Also here 2012, 2013</span></li>
-      <li>Outblast vs. Angerfist</li>
-      <li>Pavelow<span class="also">Also here 2010</span></li>
-      <li>Playboyz<span class="also">Also here 2010, 2013, 2016</span></li>
-      <li>Promo vs. Evil Activities</li>
-      <li><a href="/artists/psyko-punkz/">Psyko Punkz</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
+      <li>Masterflow</li>
+      <li>Mellebeats</li>
+      <li><a href="/artists/negative-a/">Negative A</a><span class="also">Also here 2010, 2012, 2018</span></li>
+      <li>Neophyte vs Partyraiser</li>
+      <li><a href="/artists/nicon/">Nicon</a></li>
+      <li><a href="/artists/noisecontrollers/">Noisecontrollers</a><span class="also">Also here 2010, 2012, 2013, 2015–2019, 2022, 2024</span></li>
+      <li>Ophidian vs D-Passion</li>
+      <li><a href="/artists/organ-donors/">Organ Donors</a><span class="also">Also here 2012, 2013</span></li>
+      <li>Outblast vs Angerfist</li>
+      <li><a href="/artists/pavelow/">Pavelow</a><span class="also">Also here 2010</span></li>
+      <li>Phunkadelic dj &amp; Ben Bastion</li>
+      <li><a href="/artists/playboyz/">Playboyz</a><span class="also">Also here 2010, 2013, 2016</span></li>
+      <li>Promo vs Evil Activities</li>
+      <li><a href="/artists/psyko-punkz/">Psyko Punkz</a><span class="also">Also here 2010, 2012–2019, 2022–2025</span></li>
       <li>Q-IC</li>
       <li><a href="/artists/ran-d-and-adaro/">Ran-D &amp; Adaro</a><span class="also">Also here 2022, 2026</span></li>
-      <li>Richie Gee</li>
+      <li><a href="/artists/richie-gee/">Richie Gee</a></li>
       <li>Robert Natus</li>
-      <li>Ronald V</li>
+      <li><a href="/artists/ronald-v/">Ronald V</a></li>
       <li>Ronald van Gelderen</li>
       <li>Royal S</li>
       <li><a href="/artists/sandy-warez/">Sandy Warez</a><span class="also">Also here 2014</span></li>
+      <li>Schoolplein</li>
       <li><a href="/artists/scope-dj/">Scope DJ</a><span class="also">Also here 2014, 2015</span></li>
-      <li>Second Identity (live)</li>
+      <li><a href="/artists/second-identity/">Second Identity</a><span class="also">Also here 2010, 2018</span></li>
       <li><a href="/artists/sequence-and-ominous/">Sequence &amp; Ominous</a><span class="also">Also here 2014, 2019</span></li>
-      <li>Sjoeke</li>
-      <li>Slim Shore (live)</li>
-      <li>Sound Freakerz<span class="also">Also here 2012, 2013</span></li>
+      <li>Sjoekoe</li>
+      <li><a href="/artists/slim-shore/">Slim Shore</a><span class="also">Also here 2010, 2015</span></li>
+      <li><a href="/artists/sound-freakerz/">Sound Freakerz</a><span class="also">Also here 2012, 2013</span></li>
       <li>Space Pirates</li>
-      <li>Spellbound</li>
       <li><a href="/artists/stana/">Stana</a><span class="also">Also here 2010, 2012, 2013</span></li>
       <li>State of Emergency</li>
+      <li>Streaver B &amp; The Welder</li>
       <li>Stuback</li>
       <li>Submerge</li>
-      <li>Synapse &amp; Sei2ure<span class="also">Also here 2019</span></li>
+      <li><a href="/artists/synapse-and-sei2ure/">Synapse &amp; Sei2ure</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/technoboy/">Technoboy</a><span class="also">Also here 2016</span></li>
-      <li>The Bobby 6 killers</li>
-      <li><a href="/artists/the-darkraver/">The Darkraver</a><span class="also">Also here 2015, 2016, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/tha-playah/">Tha Playah</a><span class="also">Also here 2010, 2012, 2014–2016, 2018, 2022, 2023</span></li>
+      <li>The Bobby 6 Killers</li>
+      <li><a href="/artists/the-darkraver/">The Darkraver</a><span class="also">Also here 2015, 2016, 2022–2024</span></li>
       <li><a href="/artists/the-dj-producer/">The DJ Producer</a><span class="also">Also here 2015, 2017, 2019, 2023</span></li>
-      <li>The Machine<span class="also">Also here 2016</span></li>
-      <li><a href="/artists/the-outside-agency/">The Outside Agency</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2024</span></li>
+      <li><a href="/artists/the-machine/">The Machine</a><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/the-outside-agency/">The Outside Agency</a><span class="also">Also here 2015–2019, 2024</span></li>
       <li><a href="/artists/the-pitcher/">The Pitcher</a><span class="also">Also here 2012, 2018, 2019, 2022, 2023</span></li>
-      <li>The Playah (live)</li>
-      <li><a href="/artists/the-prophet/">The Prophet</a><span class="also">Also here 2010, 2012, 2013, 2014, 2017</span></li>
-      <li><a href="/artists/the-viper/">The Viper</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022, 2023, 2025</span></li>
-      <li>Thrasher<span class="also">Also here 2018</span></li>
+      <li><a href="/artists/the-prophet/">The Prophet</a><span class="also">Also here 2010, 2012–2014, 2017</span></li>
+      <li><a href="/artists/the-viper/">The Viper</a><span class="also">Also here 2012–2017, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/thrasher/">Thrasher</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/titan/">Titan</a><span class="also">Also here 2010, 2012, 2015, 2017, 2019, 2025</span></li>
       <li><a href="/artists/tommy-four-seven/">Tommy Four Seven</a></li>
-      <li>Tymon (live)</li>
-      <li>Ukie</li>
-      <li><a href="/artists/vince/">Vince</a><span class="also">Also here 2010, 2013, 2014, 2015, 2016, 2018, 2022, 2023</span></li>
-      <li><a href="/artists/wasted-penguinz/">Wasted Penguinz</a><span class="also">Also here 2012, 2013, 2015, 2016, 2017, 2019, 2022, 2023, 2024</span></li>
-      <li><a href="/artists/waverider/">Waverider</a><span class="also">Also here 2010, 2013, 2014, 2015, 2023</span></li>
-      <li>Wragg &amp; Logg:one</li>
-      <li><a href="/artists/yves-deruyter/">Yves DeRuyter</a></li>
-      <li><a href="/artists/zatox/">Zatox</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2019, 2022, 2024, 2025</span></li>
+      <li><a href="/artists/tymon/">Tymon</a><span class="also">Also here 2010</span></li>
+      <li>Verdine Bel</li>
+      <li><a href="/artists/vince/">Vince</a><span class="also">Also here 2010, 2012–2016, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/wasted-penguinz/">Wasted Penguinz</a><span class="also">Also here 2012, 2013, 2015–2017, 2019, 2022–2024</span></li>
+      <li><a href="/artists/waverider/">Waverider</a><span class="also">Also here 2010, 2013–2015, 2023</span></li>
+      <li>Wragg &amp; Log:one</li>
+      <li><a href="/artists/yves-deruyter/">Yves Deruyter</a></li>
+      <li><a href="/artists/zatox/">Zatox</a><span class="also">Also here 2012–2016, 2019, 2022, 2024, 2025</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2011 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Defqon.1 in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/bass-modulators/">Bass Modulators</a> <span class="note">13 years: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/coone/">Coone</a> <span class="note">13 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2025, 2026</span></li>
-      <li><a href="/artists/psyko-punkz/">Psyko Punkz</a> <span class="note">13 years: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/b-front/">B-Front</a> <span class="note">12 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022, 2023, 2025</span></li>
-      <li><a href="/artists/brennan-heart/">Brennan Heart</a> <span class="note">12 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2024, 2025</span></li>
-      <li><a href="/artists/deepack/">Deepack</a> <span class="note">12 years: 2010, 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2024, 2026</span></li>
-      <li><a href="/artists/noisecontrollers/">Noisecontrollers</a> <span class="note">11 years: 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2022, 2024</span></li>
-      <li><a href="/artists/the-viper/">The Viper</a> <span class="note">11 years: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022, 2023, 2025</span></li>
-      <li><a href="/artists/bass-d/">Bass D</a> <span class="note">10 years: 2011, 2013, 2014, 2015, 2016, 2017, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/wasted-penguinz/">Wasted Penguinz</a> <span class="note">10 years: 2011, 2012, 2013, 2015, 2016, 2017, 2019, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/psyko-punkz/">Psyko Punkz</a> <span class="note">14 years: 2010–2019, 2022–2025</span></li>
+      <li><a href="/artists/bass-modulators/">Bass Modulators</a> <span class="note">13 years: 2011–2019, 2022–2025</span></li>
+      <li><a href="/artists/coone/">Coone</a> <span class="note">13 years: 2010–2019, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/b-front/">B-Front</a> <span class="note">12 years: 2010–2017, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/brennan-heart/">Brennan Heart</a> <span class="note">12 years: 2010–2019, 2024, 2025</span></li>
+      <li><a href="/artists/deepack/">Deepack</a> <span class="note">12 years: 2010–2014, 2016–2019, 2022, 2024, 2026</span></li>
+      <li><a href="/artists/bass-d/">Bass D</a> <span class="note">11 years: 2011–2017, 2022–2025</span></li>
+      <li><a href="/artists/noisecontrollers/">Noisecontrollers</a> <span class="note">11 years: 2010–2013, 2015–2019, 2022, 2024</span></li>
+      <li><a href="/artists/the-viper/">The Viper</a> <span class="note">11 years: 2011–2017, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/endymion/">Endymion</a> <span class="note">10 years: 2010–2012, 2015–2017, 2019, 2022, 2023, 2025</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -361,18 +654,41 @@
       <li><strong aria-current="page">2011</strong></li>
       <li><a href="/past/defqon1-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>27 of the 124 acts</strong> are on the <a href="/past/defqon1-2010/">2010 bill</a> too: <a href="/artists/b-front/">B-Front</a>, <a href="/artists/brennan-heart/">Brennan Heart</a>, <a href="/artists/carita-la-nina/">Carita La Niña</a>, <a href="/artists/coone/">Coone</a>, <a href="/artists/deepack/">Deepack</a>, <a href="/artists/demoniak/">Demoniak</a>, <a href="/artists/dock-45/">Dock 45</a>, <a href="/artists/endymion/">Endymion</a> and 19 more.</p>
+    <p class="shared"><strong>35 of the 124 acts</strong> are on the <a href="/past/defqon1-2012/">2012 bill</a> too: <a href="/artists/alpha2/">Alpha²</a>, <a href="/artists/alphaverb/">Alphaverb</a>, <a href="/artists/b-front/">B-Front</a>, <a href="/artists/bass-d/">Bass D</a>, <a href="/artists/bass-modulators/">Bass Modulators</a>, <a href="/artists/brennan-heart/">Brennan Heart</a>, <a href="/artists/carita-la-nina/">Carita La Niña</a>, <a href="/artists/coone/">Coone</a> and 27 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from Wikipedia. Set times were not verified for this edition. Source read 2026-11-27.</p>
+    <p class="note">The day, stage and time of each set are from mixesdb.com (fan-made). One act on the lineup from Wikipedia (German) is not on that timetable, so it is listed under “No set time found”.</p>
     <ul class="src">
+      <li><a href="https://www.mixesdb.com/w/MixesDB:Line-ups/Defqon_1" rel="nofollow noopener">Line-ups/Defqon 1</a></li>
       <li><a href="https://de.wikipedia.org/wiki/Defqon.1" rel="nofollow noopener">Defqon.1</a></li>
     </ul>
   </section>
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

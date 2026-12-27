@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,55 +228,84 @@
   <span class="stamp">Past edition</span>
   <h1>Awakenings Festival 2019</h1>
   <p class="meta">Jun 29–30, 2019 · Spaarnwoude Houtrak</p>
-  <p class="intro">Awakenings Festival 2019 set times and lineup: 105 sets on 8 stages at Spaarnwoude Houtrak, Jun 29–30, 2019. The day, stage and time of each set are from Clashfinder (fan-made).</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=awakenings-2019">Open Awakenings Festival 2019 in Plursky</a><a class="btn ghost" href="/f/awakenings-2027/">Awakenings Festival 2027</a></div>
+  <p class="intro">Awakenings Festival 2019 set times and lineup: 105 sets on 8 stages at Spaarnwoude Houtrak, Jun 29–30, 2019, with <a href="/artists/richie-hawtin/">Richie Hawtin</a>, <a href="/artists/adam-beyer/">Adam Beyer</a> and <a href="/artists/loco-dice/">Loco Dice</a>. The day, stage and time of each set are from Clashfinder (fan-made).</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=awakenings-2019">Open Awakenings Festival 2019 in Plursky</a><a class="btn ghost" href="/f/awakenings-2027/">Awakenings Festival 2027</a><a class="btn ghost" href="/first/#add=awakenings-2019">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Awakenings Festival 2019 set times</h2>
     <p class="note">105 sets on 8 stages. All times local (Amsterdam time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, June 29</h3>
+    <span class="n">52 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>V Area (Open Air)</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span>William Djoko</span></li>
+      <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span><a href="/artists/william-djoko/">William Djoko</a><span class="also">Also here 2010, 2016</span></span></li>
       <li><time datetime="2019-06-29T13:30">13:30 – 15:00</time><span><a href="/artists/patrice-baumel/">Patrice Bäumel</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2019-06-29T15:00">15:00 – 17:00</time><span>Bart Skils X Victor Ruiz</span></li>
-      <li><time datetime="2019-06-29T17:00">17:00 – 19:00</time><span><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018, 2022</span></span></li>
-      <li><time datetime="2019-06-29T19:00">19:00 – 21:00</time><span><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2015, 2016, 2018, 2022, 2023</span></span></li>
-      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-29T17:00">17:00 – 19:00</time><span><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2013–2018, 2022</span></span></li>
+      <li><time datetime="2019-06-29T19:00">19:00 – 21:00</time><span><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2015–2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2011–2018, 2022–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>W Area (Open Air)</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span>Claire Morgan</span></li>
       <li><time datetime="2019-06-29T13:30">13:30 – 15:00</time><span><a href="/artists/konstantin-sibold/">Konstantin Sibold</a><span class="also">Also here 2022</span></span></li>
-      <li><time datetime="2019-06-29T15:00">15:00 – 17:15</time><span><a href="/artists/adriatique/">Adriatique</a><span class="also">Also here 2016, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-29T17:15">17:15 – 19:00</time><span>Rødhåd<span class="also">Also here 2015, 2018, 2022, 2024, 2026</span></span></li>
-      <li><time datetime="2019-06-29T19:00">19:00 – 21:00</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></span></li>
-      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-29T15:00">15:00 – 17:15</time><span><a href="/artists/adriatique/">Adriatique</a><span class="also">Also here 2016, 2024–2026</span></span></li>
+      <li><time datetime="2019-06-29T17:15">17:15 – 19:00</time><span>Rødhåd<span class="also">Also here 2015, 2016, 2018, 2022, 2024, 2026</span></span></li>
+      <li><time datetime="2019-06-29T19:00">19:00 – 21:00</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014–2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2012–2018, 2022–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>X Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span>Lewski</span></li>
-      <li><time datetime="2019-06-29T13:30">13:30 – 15:00</time><span><a href="/artists/joran-van-pol/">Joran van Pol</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018</span></span></li>
-      <li><time datetime="2019-06-29T15:00">15:00 – 16:30</time><span><a href="/artists/monika-kruse/">Monika Kruse</a><span class="also">Also here 2017</span></span></li>
-      <li><time datetime="2019-06-29T17:00">17:00 – 18:00</time><span><a href="/artists/enrico-sangiuliano/">Enrico Sangiuliano</a><span class="also">Also here 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2019-06-29T13:30">13:30 – 15:00</time><span><a href="/artists/joran-van-pol/">Joran van Pol</a><span class="also">Also here 2013–2016, 2018</span></span></li>
+      <li><time datetime="2019-06-29T15:00">15:00 – 16:30</time><span><a href="/artists/monika-kruse/">Monika Kruse</a></span></li>
+      <li><time datetime="2019-06-29T17:00">17:00 – 18:00</time><span><a href="/artists/enrico-sangiuliano/">Enrico Sangiuliano</a><span class="also">Also here 2017, 2018, 2022–2025</span></span></li>
       <li><time datetime="2019-06-29T18:00">18:00 – 19:00</time><span><a href="/artists/amelie-lens/">Amelie Lens</a><span class="also">Also here 2017, 2018, 2022, 2024, 2026</span></span></li>
-      <li><time datetime="2019-06-29T19:30">19:30 – 21:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-29T19:30">19:30 – 21:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2015, 2016, 2022–2026</span></span></li>
+      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2010–2018, 2022, 2023, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Y Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span>Juan Sanchez<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span><a href="/artists/juan-sanchez/">Juan Sanchez</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2019-06-29T13:30">13:30 – 15:00</time><span><a href="/artists/anastasia-kristensen/">Anastasia Kristensen</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2019-06-29T15:00">15:00 – 16:30</time><span><a href="/artists/sandrien/">Sandrien</a><span class="also">Also here 2012, 2015, 2023</span></span></li>
       <li><time datetime="2019-06-29T16:30">16:30 – 18:30</time><span>Ø [Phase] X Matrixxman</span></li>
       <li><time datetime="2019-06-29T18:30">18:30 – 19:30</time><span>Fjaak (live)<span class="also">Also here 2022</span></span></li>
-      <li><time datetime="2019-06-29T19:30">19:30 – 21:00</time><span><a href="/artists/dax-j/">Dax J</a><span class="also">Also here 2016, 2017, 2018, 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-29T19:30">19:30 – 21:00</time><span><a href="/artists/dax-j/">Dax J</a><span class="also">Also here 2016–2018, 2022–2024, 2026</span></span></li>
+      <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013–2018, 2022–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Z Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2019-06-29T12:00">12:00 – 13:45</time><span><a href="/artists/joyhauser/">Joyhauser</a><span class="also">Also here 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-29T12:00">12:00 – 13:45</time><span><a href="/artists/joyhauser/">Joyhauser</a><span class="also">Also here 2022–2026</span></span></li>
       <li><time datetime="2019-06-29T13:45">13:45 – 15:15</time><span>Shlømo</span></li>
       <li><time datetime="2019-06-29T15:15">15:15 – 16:30</time><span><a href="/artists/reinier-zonneveld-live/">Reinier Zonneveld (live)</a></span></li>
       <li><time datetime="2019-06-29T16:30">16:30 – 17:30</time><span>Rebekah (live)</span></li>
@@ -256,111 +313,180 @@
       <li><time datetime="2019-06-29T19:15">19:15 – 21:00</time><span><a href="/artists/perc/">Perc</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2019-06-29T21:00">21:00 – 23:00</time><span><a href="/artists/charlotte-de-witte/">Charlotte de Witte</a><span class="also">Also here 2017, 2018, 2022, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-29T12:00">12:00 – 13:45</time><span>Browncoat</span></li>
       <li><time datetime="2019-06-29T13:45">13:45 – 15:45</time><span><a href="/artists/lewis-fautzi/">Lewis Fautzi</a></span></li>
       <li><time datetime="2019-06-29T15:45">15:45 – 16:45</time><span>999999999 (live)</span></li>
       <li><time datetime="2019-06-29T16:45">16:45 – 18:15</time><span><a href="/artists/paula-temple/">Paula Temple</a><span class="also">Also here 2017, 2018, 2024</span></span></li>
       <li><time datetime="2019-06-29T18:15">18:15 – 19:45</time><span><a href="/artists/attention-deficit-disorder-and-and-dasha-rush-live/">Attention Deficit Disorder (AnD &amp; Dasha Rush live)</a><span class="also">Also here 2018</span></span></li>
-      <li><time datetime="2019-06-29T19:45">19:45 – 21:15</time><span><a href="/artists/i-hate-models/">I Hate Models</a><span class="also">Also here 2018, 2022, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-29T21:15">21:15 – 22:40</time><span><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-29T19:45">19:45 – 21:15</time><span><a href="/artists/i-hate-models/">I Hate Models</a><span class="also">Also here 2018, 2022, 2024–2026</span></span></li>
+      <li><time datetime="2019-06-29T21:15">21:15 – 22:40</time><span><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2014–2018, 2022, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>B Area (Open Air)</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span>Ingi Visions</span></li>
       <li><time datetime="2019-06-29T13:30">13:30 – 15:30</time><span><a href="/artists/enzo-siragusa/">Enzo Siragusa</a><span class="also">Also here 2022, 2023, 2026</span></span></li>
-      <li><time datetime="2019-06-29T15:30">15:30 – 17:00</time><span>Guti (live)<span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2019-06-29T15:30">15:30 – 17:00</time><span>Guti (live)</span></li>
       <li><time datetime="2019-06-29T17:00">17:00 – 19:00</time><span><a href="/artists/apollonia/">Apollonia</a><span class="also">Also here 2015, 2016, 2022</span></span></li>
-      <li><time datetime="2019-06-29T19:00">19:00 – 20:30</time><span><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2010, 2013, 2015, 2016, 2017, 2018, 2022</span></span></li>
-      <li><time datetime="2019-06-29T20:30">20:30 – 22:30</time><span><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2026</span></span></li>
+      <li><time datetime="2019-06-29T19:00">19:00 – 20:30</time><span><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2010, 2013, 2015–2018, 2022</span></span></li>
+      <li><time datetime="2019-06-29T20:30">20:30 – 22:30</time><span><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2011–2018, 2022, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>C Area (Open Air)</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-29T12:00">12:00 – 13:30</time><span><a href="/artists/spokenn-ferro-and-reiss/">Spokenn (Ferro &amp; Reiss)</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2019-06-29T13:30">13:30 – 15:00</time><span>Ion Ludwig</span></li>
       <li><time datetime="2019-06-29T15:00">15:00 – 16:45</time><span><a href="/artists/raresh/">Raresh</a><span class="also">Also here 2010, 2018, 2022</span></span></li>
       <li><time datetime="2019-06-29T16:45">16:45 – 18:30</time><span><a href="/artists/sonja-moonear/">Sonja Moonear</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2019-06-29T18:30">18:30 – 20:30</time><span><a href="/artists/margaret-dygas/">Margaret Dygas</a></span></li>
-      <li><time datetime="2019-06-29T20:30">20:30 – 22:30</time><span><a href="/artists/ricardo-villalobos/">Ricardo Villalobos</a><span class="also">Also here 2011, 2012, 2015, 2016, 2017, 2018, 2022</span></span></li>
+      <li><time datetime="2019-06-29T20:30">20:30 – 22:30</time><span><a href="/artists/ricardo-villalobos/">Ricardo Villalobos</a><span class="also">Also here 2011, 2012, 2015–2018, 2022</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, June 30</h3>
+    <span class="n">53 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>V Area (Open Air)</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 14:00</time><span><a href="/artists/mirella-kroes/">Mirella Kroes</a><span class="also">Also here 2013, 2018</span></span></li>
-      <li><time datetime="2019-06-30T14:00">14:00 – 16:00</time><span><a href="/artists/ida-engberg/">Ida Engberg</a><span class="also">Also here 2011, 2012, 2013, 2014, 2016, 2018, 2022</span></span></li>
+      <li><time datetime="2019-06-30T14:00">14:00 – 16:00</time><span><a href="/artists/ida-engberg/">Ida Engberg</a><span class="also">Also here 2011–2014, 2016, 2018, 2022</span></span></li>
       <li><time datetime="2019-06-30T16:00">16:00 – 17:30</time><span><a href="/artists/boris-brejcha/">Boris Brejcha</a><span class="also">Also here 2018, 2026</span></span></li>
       <li><time datetime="2019-06-30T17:30">17:30 – 19:00</time><span><a href="/artists/charlotte-de-witte/">Charlotte de Witte</a><span class="also">Also here 2017, 2018, 2022, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-30T19:00">19:00 – 21:00</time><span><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-30T21:00">21:00 – 23:00</time><span><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-30T19:00">19:00 – 21:00</time><span><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2012–2018, 2022–2026</span></span></li>
+      <li><time datetime="2019-06-30T21:00">21:00 – 23:00</time><span><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2010–2018, 2022, 2023, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>W Area (Open Air)</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 13:30</time><span><a href="/artists/luuk-van-dijk/">Luuk van Dijk</a><span class="also">Also here 2017, 2018, 2025</span></span></li>
-      <li><time datetime="2019-06-30T13:45">13:45 – 15:00</time><span><a href="/artists/anna/">ANNA</a><span class="also">Also here 2017, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2019-06-30T13:45">13:45 – 15:00</time><span><a href="/artists/anna/">ANNA</a><span class="also">Also here 2022–2024</span></span></li>
       <li><time datetime="2019-06-30T15:00">15:00 – 16:30</time><span><a href="/artists/luigi-madonna/">Luigi Madonna</a><span class="also">Also here 2014, 2018, 2023</span></span></li>
-      <li><time datetime="2019-06-30T16:30">16:30 – 18:00</time><span><a href="/artists/ilario-alicante/">Ilario Alicante</a><span class="also">Also here 2017, 2018, 2022, 2023</span></span></li>
-      <li><time datetime="2019-06-30T18:00">18:00 – 19:30</time><span><a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2022, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-30T19:30">19:30 – 21:15</time><span><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2026</span></span></li>
-      <li><time datetime="2019-06-30T21:15">21:15 – 23:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-30T16:30">16:30 – 18:00</time><span><a href="/artists/ilario-alicante/">Ilario Alicante</a><span class="also">Also here 2015, 2017, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-30T18:00">18:00 – 19:30</time><span><a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a><span class="also">Also here 2013–2017, 2022, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-30T19:30">19:30 – 21:15</time><span><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2011–2018, 2022, 2026</span></span></li>
+      <li><time datetime="2019-06-30T21:15">21:15 – 23:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2015, 2016, 2022–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>X Area</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2019-06-30T12:00">12:00 – 13:45</time><span><a href="/artists/artbat/">ARTBAT</a></span></li>
-      <li><time datetime="2019-06-30T13:45">13:45 – 15:30</time><span><a href="/artists/andhim/">andhim</a><span class="also">Also here 2015, 2016, 2017, 2018</span></span></li>
-      <li><time datetime="2019-06-30T15:30">15:30 – 17:15</time><span><a href="/artists/mind-against/">Mind Against</a><span class="also">Also here 2016, 2018, 2022, 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2019-06-30T17:15">17:15 – 19:00</time><span><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2019-06-30T12:00">12:00 – 13:45</time><span><a href="/artists/artbat/">ARTBAT</a><a class="up" href="#blew-h">Before they blew up</a></span></li>
+      <li><time datetime="2019-06-30T13:45">13:45 – 15:30</time><span><a href="/artists/andhim/">andhim</a><span class="also">Also here 2015–2018</span></span></li>
+      <li><time datetime="2019-06-30T15:30">15:30 – 17:15</time><span><a href="/artists/mind-against/">Mind Against</a><span class="also">Also here 2016, 2018, 2022–2025</span></span></li>
+      <li><time datetime="2019-06-30T17:15">17:15 – 19:00</time><span><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2011, 2016</span></span></li>
       <li><time datetime="2019-06-30T19:00">19:00 – 21:00</time><span><a href="/artists/tale-of-us/">Tale Of Us</a><span class="also">Also here 2014, 2015, 2017, 2018, 2022, 2024</span></span></li>
-      <li><time datetime="2019-06-30T21:00">21:00 – 23:00</time><span><a href="/artists/ben-klock/">Ben Klock</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-30T21:00">21:00 – 23:00</time><span><a href="/artists/ben-klock/">Ben Klock</a><span class="also">Also here 2014–2018, 2022, 2023, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Y Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 14:00</time><span>Dimi Angélis</span></li>
       <li><time datetime="2019-06-30T14:00">14:00 – 15:30</time><span>SHDW X Obscure Shape</span></li>
-      <li><time datetime="2019-06-30T15:30">15:30 – 17:00</time><span><a href="/artists/dave-clarke/">Dave Clarke</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017</span></span></li>
-      <li><time datetime="2019-06-30T17:00">17:00 – 18:30</time><span><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></span></li>
-      <li><time datetime="2019-06-30T18:30">18:30 – 20:00</time><span><a href="/artists/dax-j/">Dax J</a><span class="also">Also here 2016, 2017, 2018, 2022, 2023, 2024, 2026</span></span></li>
-      <li><time datetime="2019-06-30T20:00">20:00 – 21:30</time><span>Rødhåd<span class="also">Also here 2015, 2018, 2022, 2024, 2026</span></span></li>
+      <li><time datetime="2019-06-30T15:30">15:30 – 17:00</time><span><a href="/artists/dave-clarke/">Dave Clarke</a><span class="also">Also here 2010–2017</span></span></li>
+      <li><time datetime="2019-06-30T17:00">17:00 – 18:30</time><span><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2014–2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-30T18:30">18:30 – 20:00</time><span><a href="/artists/dax-j/">Dax J</a><span class="also">Also here 2016–2018, 2022–2024, 2026</span></span></li>
+      <li><time datetime="2019-06-30T20:00">20:00 – 21:30</time><span>Rødhåd<span class="also">Also here 2015, 2016, 2018, 2022, 2024, 2026</span></span></li>
       <li><time datetime="2019-06-30T21:30">21:30 – 23:00</time><span><a href="/artists/amelie-lens/">Amelie Lens</a><span class="also">Also here 2017, 2018, 2022, 2024, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Z Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 13:30</time><span><a href="/artists/deniro/">Deniro</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2019-06-30T13:30">13:30 – 15:00</time><span><a href="/artists/stranger/">Stranger</a><span class="also">Also here 2016, 2018, 2024</span></span></li>
       <li><time datetime="2019-06-30T15:00">15:00 – 16:30</time><span><a href="/artists/colin-benders/">Colin Benders</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2019-06-30T16:30">16:30 – 18:00</time><span>Vrilski</span></li>
-      <li><time datetime="2019-06-30T18:00">18:00 – 19:30</time><span><a href="/artists/ben-sims/">Ben Sims</a><span class="also">Also here 2010, 2011, 2012, 2014, 2017</span></span></li>
-      <li><time datetime="2019-06-30T19:30">19:30 – 21:00</time><span><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-30T21:00">21:00 – 23:00</time><span><a href="/artists/jeff-mills/">Jeff Mills</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2022</span></span></li>
+      <li><time datetime="2019-06-30T18:00">18:00 – 19:30</time><span><a href="/artists/ben-sims/">Ben Sims</a><span class="also">Also here 2010–2014</span></span></li>
+      <li><time datetime="2019-06-30T19:30">19:30 – 21:00</time><span><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013–2018, 2022–2026</span></span></li>
+      <li><time datetime="2019-06-30T21:00">21:00 – 23:00</time><span><a href="/artists/jeff-mills/">Jeff Mills</a><span class="also">Also here 2010–2016, 2018, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A Area</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 13:30</time><span>BLOT</span></li>
       <li><time datetime="2019-06-30T13:30">13:30 – 15:00</time><span><a href="/artists/antigone/">Antigone</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2019-06-30T15:00">15:00 – 16:00</time><span>Perc (live) X Ansome Hybrid (live)</span></li>
-      <li><time datetime="2019-06-30T16:00">16:00 – 17:30</time><span><a href="/artists/kobosil/">Kobosil</a><span class="also">Also here 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2019-06-30T16:00">16:00 – 17:30</time><span><a href="/artists/kobosil/">Kobosil</a><span class="also">Also here 2017, 2018, 2022–2025</span></span></li>
       <li><time datetime="2019-06-30T17:30">17:30 – 19:30</time><span>Selección Natural (Oscar Mulero, Reeko &amp; Exium)</span></li>
       <li><time datetime="2019-06-30T19:30">19:30 – 21:00</time><span>AnD<span class="also">Also here 2015, 2016, 2018, 2022, 2025</span></span></li>
-      <li><time datetime="2019-06-30T21:00">21:00 – 22:45</time><span><a href="/artists/dj-rush/">DJ Rush</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2019-06-30T21:00">21:00 – 22:45</time><span><a href="/artists/dj-rush/">DJ Rush</a><span class="also">Also here 2010–2014, 2017, 2018, 2022–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>B Area (Open Air)</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 14:00</time><span>Darling X Tracey</span></li>
       <li><time datetime="2019-06-30T14:00">14:00 – 15:30</time><span><a href="/artists/dimitri/">Dimitri</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2019-06-30T15:30">15:30 – 17:00</time><span>Oracy</span></li>
       <li><time datetime="2019-06-30T17:00">17:00 – 18:30</time><span><a href="/artists/gerd-janson/">Gerd Janson</a></span></li>
-      <li><time datetime="2019-06-30T18:30">18:30 – 19:30</time><span>KiNK (live)<span class="also">Also here 2016, 2018, 2022</span></span></li>
-      <li><time datetime="2019-06-30T19:30">19:30 – 21:00</time><span><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></span></li>
-      <li><time datetime="2019-06-30T21:00">21:00 – 22:30</time><span><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2015, 2016, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-30T18:30">18:30 – 19:30</time><span>KiNK (live)<span class="also">Also here 2018, 2022</span></span></li>
+      <li><time datetime="2019-06-30T19:30">19:30 – 21:00</time><span><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2011–2018, 2022–2026</span></span></li>
+      <li><time datetime="2019-06-30T21:00">21:00 – 22:30</time><span><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2015–2018, 2022, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>C Area (Open Air)</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2019-06-30T12:00">12:00 – 14:00</time><span>Interstellar Funk</span></li>
       <li><time datetime="2019-06-30T14:00">14:00 – 15:30</time><span>Mars Levi</span></li>
       <li><time datetime="2019-06-30T15:30">15:30 – 17:00</time><span>I-F</span></li>
-      <li><time datetime="2019-06-30T17:00">17:00 – 18:30</time><span>Recondite (live)<span class="also">Also here 2014, 2015, 2016, 2023</span></span></li>
-      <li><time datetime="2019-06-30T18:30">18:30 – 20:45</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></span></li>
+      <li><time datetime="2019-06-30T17:00">17:00 – 18:30</time><span>Recondite (live)<span class="also">Also here 2023</span></span></li>
+      <li><time datetime="2019-06-30T18:30">18:30 – 20:45</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014–2018, 2022, 2023</span></span></li>
       <li><time datetime="2019-06-30T20:45">20:45 – 22:45</time><span><a href="/artists/helena-hauff/">Helena Hauff</a><span class="also">Also here 2024</span></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Awakenings Festival 2019, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/artbat/">ARTBAT</a><span class="note"><b>12:00</b> First set on X Area</span><span class="note"><b class="hot">23:15</b> Last set on Yuma, Coachella 2022</span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -368,21 +494,25 @@
     <p class="note">92 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
       <li>999999999 (live)</li>
-      <li><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/adriatique/">Adriatique</a><span class="also">Also here 2016, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2010–2018, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/adriatique/">Adriatique</a><span class="also">Also here 2016, 2024–2026</span></li>
+      <li><a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a><span class="also">Also here 2013–2017, 2022, 2025, 2026</span></li>
       <li><a href="/artists/amelie-lens/">Amelie Lens</a><span class="also">Also here 2017, 2018, 2022, 2024, 2026</span></li>
       <li><a href="/artists/anastasia-kristensen/">Anastasia Kristensen</a><span class="also">Also here 2022</span></li>
       <li>AnD<span class="also">Also here 2015, 2016, 2018, 2022, 2025</span></li>
-      <li><a href="/artists/andhim/">andhim</a><span class="also">Also here 2015, 2016, 2017, 2018</span></li>
-      <li><a href="/artists/anna/">ANNA</a><span class="also">Also here 2017, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/andhim/">andhim</a><span class="also">Also here 2015–2018</span></li>
+      <li><a href="/artists/anna/">ANNA</a><span class="also">Also here 2022–2024</span></li>
       <li><a href="/artists/antigone/">Antigone</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/apollonia/">Apollonia</a><span class="also">Also here 2015, 2016, 2022</span></li>
       <li><a href="/artists/artbat/">ARTBAT</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 80 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/attention-deficit-disorder-and-and-dasha-rush-live/">Attention Deficit Disorder (AnD &amp; Dasha Rush live)</a><span class="also">Also here 2018</span></li>
       <li>Bart Skils X Victor Ruiz</li>
-      <li><a href="/artists/ben-klock/">Ben Klock</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/ben-sims/">Ben Sims</a><span class="also">Also here 2010, 2011, 2012, 2014, 2017</span></li>
+      <li><a href="/artists/ben-klock/">Ben Klock</a><span class="also">Also here 2014–2018, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/ben-sims/">Ben Sims</a><span class="also">Also here 2010–2014</span></li>
       <li>BLOT</li>
       <li><a href="/artists/boris-brejcha/">Boris Brejcha</a><span class="also">Also here 2018, 2026</span></li>
       <li>Browncoat</li>
@@ -390,64 +520,64 @@
       <li>Claire Morgan</li>
       <li><a href="/artists/colin-benders/">Colin Benders</a><span class="also">Also here 2017</span></li>
       <li>Darling X Tracey</li>
-      <li><a href="/artists/dave-clarke/">Dave Clarke</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017</span></li>
-      <li><a href="/artists/dax-j/">Dax J</a><span class="also">Also here 2016, 2017, 2018, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/dave-clarke/">Dave Clarke</a><span class="also">Also here 2010–2017</span></li>
+      <li><a href="/artists/dax-j/">Dax J</a><span class="also">Also here 2016–2018, 2022–2024, 2026</span></li>
       <li><a href="/artists/deniro/">Deniro</a><span class="also">Also here 2022</span></li>
       <li>Dimi Angélis</li>
       <li><a href="/artists/dimitri/">Dimitri</a><span class="also">Also here 2018</span></li>
-      <li><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2011</span></li>
-      <li><a href="/artists/dj-rush/">DJ Rush</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2011, 2016</span></li>
+      <li><a href="/artists/dj-rush/">DJ Rush</a><span class="also">Also here 2010–2014, 2017, 2018, 2022–2026</span></li>
       <li>DJ Rush X J. Fernandes</li>
-      <li><a href="/artists/enrico-sangiuliano/">Enrico Sangiuliano</a><span class="also">Also here 2017, 2018, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/enrico-sangiuliano/">Enrico Sangiuliano</a><span class="also">Also here 2017, 2018, 2022–2025</span></li>
       <li><a href="/artists/enzo-siragusa/">Enzo Siragusa</a><span class="also">Also here 2022, 2023, 2026</span></li>
       <li>Fjaak (live)<span class="also">Also here 2022</span></li>
       <li><a href="/artists/gerd-janson/">Gerd Janson</a></li>
-      <li>Guti (live)<span class="also">Also here 2015</span></li>
+      <li>Guti (live)</li>
       <li><a href="/artists/helena-hauff/">Helena Hauff</a><span class="also">Also here 2024</span></li>
-      <li><a href="/artists/i-hate-models/">I Hate Models</a><span class="also">Also here 2018, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/i-hate-models/">I Hate Models</a><span class="also">Also here 2018, 2022, 2024–2026</span></li>
       <li>I-F</li>
-      <li><a href="/artists/ida-engberg/">Ida Engberg</a><span class="also">Also here 2011, 2012, 2013, 2014, 2016, 2018, 2022</span></li>
-      <li><a href="/artists/ilario-alicante/">Ilario Alicante</a><span class="also">Also here 2017, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/ida-engberg/">Ida Engberg</a><span class="also">Also here 2011–2014, 2016, 2018, 2022</span></li>
+      <li><a href="/artists/ilario-alicante/">Ilario Alicante</a><span class="also">Also here 2015, 2017, 2018, 2022, 2023</span></li>
       <li>Ingi Visions</li>
       <li>Interstellar Funk</li>
       <li>Ion Ludwig</li>
-      <li><a href="/artists/jeff-mills/">Jeff Mills</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2022</span></li>
-      <li><a href="/artists/joran-van-pol/">Joran van Pol</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018</span></li>
-      <li><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2026</span></li>
-      <li><a href="/artists/joyhauser/">Joyhauser</a><span class="also">Also here 2022, 2023, 2024, 2025, 2026</span></li>
-      <li>Juan Sanchez<span class="also">Also here 2010</span></li>
-      <li>KiNK (live)<span class="also">Also here 2016, 2018, 2022</span></li>
-      <li><a href="/artists/kobosil/">Kobosil</a><span class="also">Also here 2017, 2018, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2015, 2016, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/jeff-mills/">Jeff Mills</a><span class="also">Also here 2010–2016, 2018, 2022</span></li>
+      <li><a href="/artists/joran-van-pol/">Joran van Pol</a><span class="also">Also here 2013–2016, 2018</span></li>
+      <li><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2011–2018, 2022–2026</span></li>
+      <li><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2011–2018, 2022, 2026</span></li>
+      <li><a href="/artists/joyhauser/">Joyhauser</a><span class="also">Also here 2022–2026</span></li>
+      <li><a href="/artists/juan-sanchez/">Juan Sanchez</a><span class="also">Also here 2010</span></li>
+      <li>KiNK (live)<span class="also">Also here 2018, 2022</span></li>
+      <li><a href="/artists/kobosil/">Kobosil</a><span class="also">Also here 2017, 2018, 2022–2025</span></li>
+      <li><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2015–2018, 2022, 2023</span></li>
       <li><a href="/artists/konstantin-sibold/">Konstantin Sibold</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/lewis-fautzi/">Lewis Fautzi</a></li>
       <li>Lewski</li>
-      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2010, 2013, 2015, 2016, 2017, 2018, 2022</span></li>
+      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2010, 2013, 2015–2018, 2022</span></li>
       <li><a href="/artists/luigi-madonna/">Luigi Madonna</a><span class="also">Also here 2014, 2018, 2023</span></li>
       <li><a href="/artists/luuk-van-dijk/">Luuk van Dijk</a><span class="also">Also here 2017, 2018, 2025</span></li>
-      <li><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014–2018, 2022, 2023</span></li>
       <li><a href="/artists/margaret-dygas/">Margaret Dygas</a></li>
       <li>Mars Levi</li>
-      <li><a href="/artists/mind-against/">Mind Against</a><span class="also">Also here 2016, 2018, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/mind-against/">Mind Against</a><span class="also">Also here 2016, 2018, 2022–2025</span></li>
       <li><a href="/artists/mirella-kroes/">Mirella Kroes</a><span class="also">Also here 2013, 2018</span></li>
-      <li><a href="/artists/monika-kruse/">Monika Kruse</a><span class="also">Also here 2017</span></li>
-      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/monika-kruse/">Monika Kruse</a></li>
+      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013–2018, 2022–2026</span></li>
       <li>Ø [Phase] X Matrixxman</li>
       <li>Oracy</li>
-      <li><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2012–2018, 2022–2026</span></li>
       <li><a href="/artists/patrice-baumel/">Patrice Bäumel</a><span class="also">Also here 2018, 2022</span></li>
       <li><a href="/artists/paula-temple/">Paula Temple</a><span class="also">Also here 2017, 2018, 2024</span></li>
       <li><a href="/artists/perc/">Perc</a><span class="also">Also here 2022</span></li>
       <li>Perc (live) X Ansome Hybrid (live)</li>
       <li><a href="/artists/raresh/">Raresh</a><span class="also">Also here 2010, 2018, 2022</span></li>
       <li>Rebekah (live)</li>
-      <li>Recondite (live)<span class="also">Also here 2014, 2015, 2016, 2023</span></li>
+      <li>Recondite (live)<span class="also">Also here 2023</span></li>
       <li><a href="/artists/reinier-zonneveld-live/">Reinier Zonneveld (live)</a></li>
-      <li><a href="/artists/ricardo-villalobos/">Ricardo Villalobos</a><span class="also">Also here 2011, 2012, 2015, 2016, 2017, 2018, 2022</span></li>
-      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2015, 2016, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li>Rødhåd<span class="also">Also here 2015, 2018, 2022, 2024, 2026</span></li>
-      <li><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2014, 2015, 2016, 2017, 2018, 2022, 2023</span></li>
+      <li><a href="/artists/ricardo-villalobos/">Ricardo Villalobos</a><span class="also">Also here 2011, 2012, 2015–2018, 2022</span></li>
+      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2015, 2016, 2022–2026</span></li>
+      <li>Rødhåd<span class="also">Also here 2015, 2016, 2018, 2022, 2024, 2026</span></li>
+      <li><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2014–2018, 2022, 2023</span></li>
       <li><a href="/artists/sandrien/">Sandrien</a><span class="also">Also here 2012, 2015, 2023</span></li>
       <li>Selección Natural (Oscar Mulero, Reeko &amp; Exium)</li>
       <li>SHDW X Obscure Shape</li>
@@ -455,26 +585,27 @@
       <li><a href="/artists/sonja-moonear/">Sonja Moonear</a><span class="also">Also here 2016</span></li>
       <li><a href="/artists/spokenn-ferro-and-reiss/">Spokenn (Ferro &amp; Reiss)</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/stranger/">Stranger</a><span class="also">Also here 2016, 2018, 2024</span></li>
-      <li><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2013, 2014, 2015, 2016, 2018, 2022</span></li>
+      <li><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2013–2018, 2022</span></li>
       <li><a href="/artists/tale-of-us/">Tale Of Us</a><span class="also">Also here 2014, 2015, 2017, 2018, 2022, 2024</span></li>
       <li>Vrilski</li>
-      <li>William Djoko</li>
+      <li><a href="/artists/william-djoko/">William Djoko</a><span class="also">Also here 2010, 2016</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2019 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Awakenings Festival in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/adam-beyer/">Adam Beyer</a> <span class="note">14 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/joris-voorn/">Joris Voorn</a> <span class="note">14 years: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/dj-rush/">DJ Rush</a> <span class="note">13 years: 2010, 2011, 2012, 2013, 2014, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/pan-pot/">Pan-Pot</a> <span class="note">13 years: 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a> <span class="note">12 years: 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/joseph-capriati/">Joseph Capriati</a> <span class="note">11 years: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2026</span></li>
-      <li><a href="/artists/ben-klock/">Ben Klock</a> <span class="note">10 years: 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/jeff-mills/">Jeff Mills</a> <span class="note">10 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2022</span></li>
-      <li><a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a> <span class="note">9 years: 2013, 2014, 2015, 2016, 2017, 2019, 2022, 2025, 2026</span></li>
-      <li><a href="/artists/dave-clarke/">Dave Clarke</a> <span class="note">9 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019</span></li>
+      <li><a href="/artists/adam-beyer/">Adam Beyer</a> <span class="note">14 years: 2010–2019, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/joris-voorn/">Joris Voorn</a> <span class="note">14 years: 2011–2019, 2022–2026</span></li>
+      <li><a href="/artists/dj-rush/">DJ Rush</a> <span class="note">13 years: 2010–2014, 2017–2019, 2022–2026</span></li>
+      <li><a href="/artists/pan-pot/">Pan-Pot</a> <span class="note">13 years: 2012–2019, 2022–2026</span></li>
+      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a> <span class="note">12 years: 2013–2019, 2022–2026</span></li>
+      <li><a href="/artists/joseph-capriati/">Joseph Capriati</a> <span class="note">11 years: 2011–2019, 2022, 2026</span></li>
+      <li><a href="/artists/ben-klock/">Ben Klock</a> <span class="note">10 years: 2014–2019, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/jeff-mills/">Jeff Mills</a> <span class="note">10 years: 2010–2016, 2018, 2019, 2022</span></li>
+      <li><a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a> <span class="note">9 years: 2013–2017, 2019, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/dave-clarke/">Dave Clarke</a> <span class="note">9 years: 2010–2017, 2019</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -497,10 +628,12 @@
       <li><a href="/past/awakenings-2011/">2011</a></li>
       <li><a href="/past/awakenings-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>39 of the 92 acts</strong> are on the <a href="/past/awakenings-2018/">2018 bill</a> too: <a href="/artists/adam-beyer/">Adam Beyer</a>, <a href="/artists/amelie-lens/">Amelie Lens</a>, AnD, <a href="/artists/andhim/">andhim</a>, <a href="/artists/attention-deficit-disorder-and-and-dasha-rush-live/">Attention Deficit Disorder (AnD &amp; Dasha Rush live)</a>, <a href="/artists/ben-klock/">Ben Klock</a>, <a href="/artists/boris-brejcha/">Boris Brejcha</a>, <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a> and 31 more.</p>
+    <p class="shared"><strong>42 of the 92 acts</strong> are on the <a href="/past/awakenings-2022/">2022 bill</a> too: <a href="/artists/adam-beyer/">Adam Beyer</a>, <a href="/artists/alan-fitzpatrick/">Alan Fitzpatrick</a>, <a href="/artists/amelie-lens/">Amelie Lens</a>, <a href="/artists/anastasia-kristensen/">Anastasia Kristensen</a>, AnD, <a href="/artists/anna/">ANNA</a>, <a href="/artists/antigone/">Antigone</a>, <a href="/artists/apollonia/">Apollonia</a> and 34 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-10.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/awakenings2019/" rel="nofollow noopener">Awakenings Festival 2019 Line-Up</a></li>
     </ul>
@@ -508,7 +641,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

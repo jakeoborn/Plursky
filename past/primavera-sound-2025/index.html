@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,28 +225,47 @@
   <span class="stamp">Past edition</span>
   <h1>Primavera Sound 2025</h1>
   <p class="meta">Jun 5–7, 2025 · Parc del Fòrum</p>
-  <p class="intro">Primavera Sound 2025 set times and lineup: 233 sets on 17 stages at Parc del Fòrum, Jun 5–7, 2025. The day, stage and time of each set are from Clashfinder (fan-made).</p>
+  <p class="intro">Primavera Sound 2025 set times and lineup: 233 sets on 17 stages at Parc del Fòrum, Jun 5–7, 2025, with <a href="/artists/jamie-xx/">Jamie xx</a>, <a href="/artists/dj-koze/">DJ Koze</a> and <a href="/artists/amelie-lens/">Amelie Lens</a>. The day, stage and time of each set are from Clashfinder (fan-made).</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=primavera-sound-2025">Open Primavera Sound 2025 in Plursky</a><a class="btn ghost" href="/f/primavera-sound-2027/">Primavera Sound 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Primavera Sound 2025 set times</h2>
     <p class="note">233 sets on 17 stages. All times local (Madrid time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Thursday, June 5</h3>
+    <span class="n">79 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Estrella Damm</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T17:15">17:15 – 18:00</time><span><a href="/artists/amore/">AMORE</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-05T19:15">19:15 – 20:15</time><span><a href="/artists/beabadoobee/">beabadoobee</a></span></li>
       <li><time datetime="2025-06-05T22:00">22:00 – 23:15</time><span><a href="/artists/fka-twigs/">FKA twigs</a><span class="also">Also here 2014, 2019</span></span></li>
       <li><time datetime="2025-06-05T01:15">01:15 – 03:05</time><span>Charli xcx &amp; Troye Sivan present Sweat</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Revolut</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:05">18:05 – 19:05</time><span><a href="/artists/kate-bollinger/">Kate Bollinger</a></span></li>
       <li><time datetime="2025-06-05T20:30">20:30 – 21:45</time><span><a href="/artists/idles/">IDLES</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2025-06-05T23:30">23:30 – 01:00</time><span><a href="/artists/jamie-xx/">Jamie xx</a><span class="also">Also here 2011, 2012, 2014, 2017, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Plenitude by Nitsa</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:00">18:00 – 19:30</time><span><a href="/artists/lumiere/">Lumiere</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-05T19:30">19:30 – 21:00</time><span>Sugar Free</span></li>
@@ -231,7 +275,12 @@
       <li><time datetime="2025-06-05T01:45">01:45 – 03:45</time><span>John Talabot b2b DJ Dustin</span></li>
       <li><time datetime="2025-06-05T03:45">03:45 – 05:45</time><span><a href="/artists/jane-fitz/">Jane Fitz</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Amazon Music</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:00">18:00 – 18:45</time><span>Yawners</span></li>
       <li><time datetime="2025-06-05T19:45">19:45 – 20:45</time><span><a href="/artists/cassandra-jenkins/">Cassandra Jenkins</a></span></li>
@@ -239,7 +288,12 @@
       <li><time datetime="2025-06-05T00:30">00:30 – 01:30</time><span><a href="/artists/parcels/">Parcels</a></span></li>
       <li><time datetime="2025-06-05T03:10">03:10 – 04:20</time><span><a href="/artists/brutalismus-3000/">Brutalismus 3000</a><span class="also">Also here 2023, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cupra</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:50">18:50 – 19:40</time><span><a href="/artists/ciutat/">Ciutat</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-05T20:50">20:50 – 21:50</time><span><a href="/artists/cmat/">CMAT</a><span class="also">Also here 2022</span></span></li>
@@ -247,7 +301,12 @@
       <li><time datetime="2025-06-05T01:35">01:35 – 02:35</time><span><a href="/artists/denzel-curry/">Denzel Curry</a></span></li>
       <li><time datetime="2025-06-05T04:30">04:30 – 06:00</time><span><a href="/artists/armand-van-helden/">Armand Van Helden</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pulse by Cupra</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:00">18:00 – 18:45</time><span>Carolina</span></li>
       <li><time datetime="2025-06-05T18:45">18:45 – 19:45</time><span><a href="/artists/eera/">Eera</a></span></li>
@@ -259,10 +318,15 @@
       <li><time datetime="2025-06-05T00:45">00:45 – 01:45</time><span>Piezo</span></li>
       <li><time datetime="2025-06-05T01:45">01:45 – 02:45</time><span><a href="/artists/ehua/">Ehua</a></span></li>
       <li><time datetime="2025-06-05T02:45">02:45 – 03:45</time><span><a href="/artists/mia-koden/">Mia Koden</a></span></li>
-      <li><time datetime="2025-06-05T03:45">03:45 – 04:45</time><span><a href="/artists/dj-playero/">DJ Playero</a><span class="also">Also here 2019, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-06-05T03:45">03:45 – 04:45</time><span><a href="/artists/dj-playero/">DJ Playero</a><span class="also">Also here 2019, 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-06-05T04:45">04:45 – 05:45</time><span>Big Ang</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Schwarzkopf</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T16:30">16:30 – 17:10</time><span>Ultralágrima</span></li>
       <li><time datetime="2025-06-05T18:10">18:10 – 18:50</time><span>Frente Abierto feat Israel Fernández &amp; Lela Soto</span></li>
@@ -272,7 +336,12 @@
       <li><time datetime="2025-06-05T02:35">02:35 – 03:30</time><span>The Sabres of Paradise</span></li>
       <li><time datetime="2025-06-05T04:30">04:30 – 05:25</time><span><a href="/artists/the-dare/">The Dare</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Trainline</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T17:15">17:15 – 18:00</time><span>Sistema de Entretenimiento</span></li>
       <li><time datetime="2025-06-05T18:55">18:55 – 19:45</time><span><a href="/artists/julie/">julie</a></span></li>
@@ -281,13 +350,23 @@
       <li><time datetime="2025-06-05T01:30">01:30 – 02:30</time><span><a href="/artists/been-stellar/">Been Stellar</a></span></li>
       <li><time datetime="2025-06-05T03:35">03:35 – 04:25</time><span><a href="/artists/dame-area/">Dame Area</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Revolut Club</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T17:10">17:10 – 17:55</time><span><a href="/artists/tedesco/">Tedesco</a></span></li>
       <li><time datetime="2025-06-05T18:50">18:50 – 19:40</time><span>Aboslute.</span></li>
       <li><time datetime="2025-06-05T20:50">20:50 – 21:50</time><span>MAKADSI</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's Warehouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T22:00">22:00 – 23:00</time><span>Heinali &amp; Andriana-Yaroslava Saienko present Гільдеґарда</span></li>
       <li><time datetime="2025-06-05T23:05">23:05 – 00:05</time><span>Barker</span></li>
@@ -296,37 +375,67 @@
       <li><time datetime="2025-06-05T02:20">02:20 – 03:20</time><span>Aunty Rayzor &amp; DJ Tobzy</span></li>
       <li><time datetime="2025-06-05T03:25">03:25 – 05:25</time><span><a href="/artists/djrum/">Djrum</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's 501 Plaza</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T17:20">17:20 – 17:50</time><span><a href="/artists/rigoberta-bandini/">Rigoberta Bandini</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-05T18:50">18:50 – 19:20</time><span><a href="/artists/john-glacier/">John Glacier</a></span></li>
       <li><time datetime="2025-06-05T20:50">20:50 – 21:20</time><span><a href="/artists/snow-strippers/">Snow Strippers</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's 501 Club</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T20:00">20:00 – 20:30</time><span><a href="/artists/dame-area/">Dame Area</a></span></li>
       <li><time datetime="2025-06-05T22:15">22:15 – 22:45</time><span><a href="/artists/lambrini-girls/">Lambrini Girls</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-05T23:45">23:45 – 00:15</time><span><a href="/artists/this-is-lorelei/">This is Lorelei</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aperol Island of Joy</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:00">18:00 – 18:40</time><span>Todos Verdes</span></li>
       <li><time datetime="2025-06-05T19:20">19:20 – 20:00</time><span><a href="/artists/aiko-el-grupo/">Aiko el grupo</a><span class="also">Also here 2022, 2024, 2026</span></span></li>
       <li><time datetime="2025-06-05T20:40">20:40 – 21:20</time><span>Ona Mafalda</span></li>
       <li><time datetime="2025-06-05T22:00">22:00 – 22:40</time><span>Frytz</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Barcelona Sona</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T18:00">18:00 – 18:45</time><span>Klara Missyle</span></li>
       <li><time datetime="2025-06-05T19:45">19:45 – 20:45</time><span>CobraBubble</span></li>
       <li><time datetime="2025-06-05T21:55">21:55 – 22:50</time><span><a href="/artists/memory-palace/">Memory Palace</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Paral·lel 62</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T13:00">13:00 – 14:00</time><span>Kali Malone</span></li>
       <li><time datetime="2025-06-05T16:00">16:00 – 17:00</time><span>Moritz Von Oswald: Silencio</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CCCB</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-05T13:30">13:30 – 14:00</time><span>Sofi Paez</span></li>
       <li><time datetime="2025-06-05T14:20">14:20 – 14:50</time><span>han gaiden</span></li>
@@ -335,23 +444,43 @@
       <li><time datetime="2025-06-05T16:50">16:50 – 17:20</time><span><a href="/artists/naaz/">Naaz</a></span></li>
       <li><time datetime="2025-06-05T17:40">17:40 – 18:10</time><span>Bucket</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Friday, June 6</h3>
+    <span class="n">80 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Estrella Damm</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T17:40">17:40 – 18:25</time><span><a href="/artists/feeble-little-horse/">feeble little horse</a></span></li>
       <li><time datetime="2025-06-06T19:35">19:35 – 20:30</time><span><a href="/artists/wolf-alice/">Wolf Alice</a></span></li>
       <li><time datetime="2025-06-06T22:15">22:15 – 23:45</time><span><a href="/artists/beach-house/">Beach House</a><span class="also">Also here 2010, 2012, 2016, 2018, 2022</span></span></li>
       <li><time datetime="2025-06-06T01:30">01:30 – 03:00</time><span><a href="/artists/anotr/">ANOTR</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Revolut</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T18:35">18:35 – 19:25</time><span><a href="/artists/yoasobi/">YOASOBI</a></span></li>
       <li><time datetime="2025-06-06T20:45">20:45 – 22:00</time><span><a href="/artists/haim/">HAIM</a><span class="also">Also here 2014, 2018</span></span></li>
       <li><time datetime="2025-06-06T00:00">00:00 – 01:15</time><span><a href="/artists/sabrina-carpenter/">Sabrina Carpenter</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Plenitude by Nitsa</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-06T18:00">18:00 – 19:30</time><span>Kinetic</span></li>
+      <li><time datetime="2025-06-06T18:00">18:00 – 19:30</time><span><a href="/artists/kinetic/">Kinetic</a></span></li>
       <li><time datetime="2025-06-06T19:30">19:30 – 20:30</time><span>Shed (live)</span></li>
       <li><time datetime="2025-06-06T20:30">20:30 – 22:30</time><span><a href="/artists/ogazon/">Ogazon</a></span></li>
       <li><time datetime="2025-06-06T22:30">22:30 – 00:30</time><span>Mor Elian b2b Alarico</span></li>
@@ -359,7 +488,12 @@
       <li><time datetime="2025-06-06T02:30">02:30 – 03:30</time><span>Miss Bashful x DBBD</span></li>
       <li><time datetime="2025-06-06T03:30">03:30 – 05:45</time><span>Mala Junta: D. Dan / DJ Tool / Hyperaktivist / Yazzus</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Amazon Music</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T18:00">18:00 – 18:45</time><span>Soluna</span></li>
       <li><time datetime="2025-06-06T19:50">19:50 – 20:50</time><span>The Hard Quartet</span></li>
@@ -367,7 +501,12 @@
       <li><time datetime="2025-06-06T00:25">00:25 – 01:40</time><span><a href="/artists/carolina-durante/">Carolina Durante</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-06T02:55">02:55 – 04:05</time><span>Floating Points (live)<span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cupra</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T17:15">17:15 – 17:55</time><span>Amor Líquido</span></li>
       <li><time datetime="2025-06-06T18:50">18:50 – 19:45</time><span><a href="/artists/waxahatchee/">Waxahatchee</a><span class="also">Also here 2018</span></span></li>
@@ -376,10 +515,15 @@
       <li><time datetime="2025-06-06T01:45">01:45 – 02:45</time><span><a href="/artists/wet-leg/">Wet Leg</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-06T04:10">04:10 – 06:00</time><span><a href="/artists/amelie-lens/">Amelie Lens</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pulse by Cupra</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T18:00">18:00 – 19:30</time><span>Bushbby</span></li>
-      <li><time datetime="2025-06-06T19:30">19:30 – 20:30</time><span><a href="/artists/dj-playero/">DJ Playero</a><span class="also">Also here 2019, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-06-06T19:30">19:30 – 20:30</time><span><a href="/artists/dj-playero/">DJ Playero</a><span class="also">Also here 2019, 2022–2024, 2026</span></span></li>
       <li><time datetime="2025-06-06T21:30">21:30 – 22:00</time><span>La Chat Live</span></li>
       <li><time datetime="2025-06-06T22:00">22:00 – 22:45</time><span>Tommy Wright III</span></li>
       <li><time datetime="2025-06-06T22:45">22:45 – 23:45</time><span>DJ Chaotic Ugly (Machine Girl)</span></li>
@@ -389,17 +533,27 @@
       <li><time datetime="2025-06-06T02:45">02:45 – 04:45</time><span>Making Time XXV: Dave P b2b Elena Colombi Electroclash Set</span></li>
       <li><time datetime="2025-06-06T04:45">04:45 – 05:45</time><span>Making Time XXV: Aya DJ Set</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Schwarzkopf</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T16:35">16:35 – 17:15</time><span><a href="/artists/heal/">Heal</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-06T18:05">18:05 – 18:55</time><span><a href="/artists/tramhaus/">Tramhaus</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-06-06T19:50">19:50 – 20:45</time><span>Florence Sinclair</span></li>
       <li><time datetime="2025-06-06T21:55">21:55 – 22:55</time><span><a href="/artists/chanel-beads/">Chanel Beads</a></span></li>
       <li><time datetime="2025-06-06T00:20">00:20 – 01:20</time><span>The Jesus Lizard</span></li>
-      <li><time datetime="2025-06-06T02:45">02:45 – 03:35</time><span>SALEM<span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2025-06-06T02:45">02:45 – 03:35</time><span><a href="/artists/salem/">SALEM</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2025-06-06T04:50">04:50 – 05:50</time><span>Danny L Harle (live)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Trainline</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T17:20">17:20 – 18:00</time><span>Tetas Frías</span></li>
       <li><time datetime="2025-06-06T19:00">19:00 – 19:45</time><span>Still House Plants</span></li>
@@ -408,13 +562,23 @@
       <li><time datetime="2025-06-06T01:25">01:25 – 02:15</time><span><a href="/artists/high-vis/">High Vis</a></span></li>
       <li><time datetime="2025-06-06T03:50">03:50 – 04:50</time><span><a href="/artists/4am-kru/">4am Kru</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Revolut Club</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T17:10">17:10 – 17:55</time><span>Anaco</span></li>
       <li><time datetime="2025-06-06T18:50">18:50 – 19:40</time><span><a href="/artists/chico-blanco/">Chico Blanco</a></span></li>
       <li><time datetime="2025-06-06T20:50">20:50 – 21:50</time><span>MSNSE</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's Warehouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T22:00">22:00 – 22:45</time><span>Jules Reidy</span></li>
       <li><time datetime="2025-06-06T22:55">22:55 – 23:40</time><span>Cinna Peyghamy</span></li>
@@ -423,37 +587,67 @@
       <li><time datetime="2025-06-06T02:10">02:10 – 03:10</time><span>Sideproject</span></li>
       <li><time datetime="2025-06-06T03:20">03:20 – 05:20</time><span><a href="/artists/jehia/">Jehia</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's 501 Plaza</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T17:20">17:20 – 17:50</time><span>Azuleja</span></li>
       <li><time datetime="2025-06-06T19:10">19:10 – 19:55</time><span><a href="/artists/amore/">AMORE</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-06T21:00">21:00 – 21:30</time><span><a href="/artists/chloe-qisha/">Chloe Qisha</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's 501 Club</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T19:30">19:30 – 20:00</time><span>Sailor Honeymoon</span></li>
       <li><time datetime="2025-06-06T20:45">20:45 – 21:15</time><span><a href="/artists/been-stellar/">Been Stellar</a></span></li>
       <li><time datetime="2025-06-06T23:30">23:30 – 00:00</time><span>Gouge Away</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aperol Island of Joy</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T18:00">18:00 – 18:40</time><span>Fades</span></li>
       <li><time datetime="2025-06-06T19:20">19:20 – 20:00</time><span>Maria Blaya</span></li>
       <li><time datetime="2025-06-06T20:40">20:40 – 21:20</time><span>Anaïs</span></li>
       <li><time datetime="2025-06-06T22:00">22:00 – 22:40</time><span><a href="/artists/dora/">Dora</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Barcelona Sona</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T18:00">18:00 – 18:45</time><span>loveang3lmusicbaby</span></li>
       <li><time datetime="2025-06-06T19:55">19:55 – 20:40</time><span><a href="/artists/la-nina-jacaranda/">La Niña Jacarandá</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-06T22:10">22:10 – 23:05</time><span>Isa Enes</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Paral·lel 62</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T13:00">13:00 – 14:00</time><span>Red Stamp</span></li>
       <li><time datetime="2025-06-06T16:00">16:00 – 17:30</time><span>Cat Power sings Dylan</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CCCB</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T13:30">13:30 – 14:00</time><span>Niamh Bury</span></li>
       <li><time datetime="2025-06-06T14:20">14:20 – 14:50</time><span>aleksiah</span></li>
@@ -462,26 +656,51 @@
       <li><time datetime="2025-06-06T16:50">16:50 – 17:20</time><span>Hayes &amp; Y</span></li>
       <li><time datetime="2025-06-06T17:40">17:40 – 18:10</time><span>Milledenials</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sala Apolo</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-06T12:00">12:00 – 13:00</time><span><a href="/artists/milan-w/">Milan W</a></span></li>
       <li><time datetime="2025-06-06T14:00">14:00 – 15:00</time><span>Julie Byrne</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Saturday, June 7</h3>
+    <span class="n">74 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Estrella Damm</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T17:30">17:30 – 18:20</time><span><a href="/artists/judeline/">Judeline</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-07T19:30">19:30 – 20:30</time><span><a href="/artists/glass-beams/">Glass Beams</a></span></li>
       <li><time datetime="2025-06-07T22:05">22:05 – 23:20</time><span><a href="/artists/chappell-roan/">Chappell Roan</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Revolut</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T18:25">18:25 – 19:25</time><span>Kim Deal</span></li>
       <li><time datetime="2025-06-07T20:35">20:35 – 21:50</time><span><a href="/artists/fontaines-d-c/">Fontaines D.C.</a></span></li>
       <li><time datetime="2025-06-07T23:35">23:35 – 00:35</time><span><a href="/artists/central-cee/">Central Cee</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-07T01:20">01:20 – 02:50</time><span><a href="/artists/lcd-soundsystem/">LCD Soundsystem</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Plenitude by Nitsa</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T18:00">18:00 – 19:30</time><span><a href="/artists/lanav/">LANAV</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-07T19:30">19:30 – 20:20</time><span><a href="/artists/isabella-lovestory/">Isabella Lovestory</a><span class="also">Also here 2023, 2026</span></span></li>
@@ -492,7 +711,12 @@
       <li><time datetime="2025-06-07T02:15">02:15 – 03:45</time><span><a href="/artists/joy-orbison/">Joy Orbison</a><span class="also">Also here 2017, 2019</span></span></li>
       <li><time datetime="2025-06-07T03:45">03:45 – 05:30</time><span><a href="/artists/sherelle/">SHERELLE</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Amazon Music</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T18:00">18:00 – 18:45</time><span><a href="/artists/kokoshca/">Kokoshca</a><span class="also">Also here 2011, 2013, 2014, 2017</span></span></li>
       <li><time datetime="2025-06-07T19:40">19:40 – 20:40</time><span><a href="/artists/black-country-new-road/">Black Country, New Road</a><span class="also">Also here 2022, 2023</span></span></li>
@@ -500,7 +724,12 @@
       <li><time datetime="2025-06-07T01:50">01:50 – 02:40</time><span><a href="/artists/confidence-man/">Confidence Man</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2025-06-07T03:05">03:05 – 04:25</time><span><a href="/artists/turnstile/">Turnstile</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cupra</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T17:15">17:15 – 17:55</time><span>Xenia</span></li>
       <li><time datetime="2025-06-07T18:50">18:50 – 19:40</time><span>Christian Lee Hutson</span></li>
@@ -509,7 +738,12 @@
       <li><time datetime="2025-06-07T00:50">00:50 – 01:50</time><span><a href="/artists/amine/">Aminé</a></span></li>
       <li><time datetime="2025-06-07T04:30">04:30 – 06:00</time><span>Danny L Harle (DJ Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pulse by Cupra</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T18:00">18:00 – 19:00</time><span>Miramizu</span></li>
       <li><time datetime="2025-06-07T19:00">19:00 – 20:00</time><span>Rozaly</span></li>
@@ -521,7 +755,12 @@
       <li><time datetime="2025-06-07T01:00">01:00 – 02:00</time><span><a href="/artists/lsdxoxo-live/">LSDXOXO Live</a></span></li>
       <li><time datetime="2025-06-07T02:00">02:00 – 05:45</time><span>Francesco Del Garda B2B James Zabiela</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Schwarzkopf</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T16:35">16:35 – 17:15</time><span>Euskoprincess</span></li>
       <li><time datetime="2025-06-07T18:00">18:00 – 18:45</time><span><a href="/artists/dehd/">Dehd</a></span></li>
@@ -529,9 +768,14 @@
       <li><time datetime="2025-06-07T22:00">22:00 – 22:55</time><span><a href="/artists/squid/">Squid</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-07T00:00">00:00 – 01:00</time><span><a href="/artists/machine-girl/">Machine Girl</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-07T02:10">02:10 – 03:10</time><span><a href="/artists/yung-beef/">Yung Beef</a><span class="also">Also here 2018</span></span></li>
-      <li><time datetime="2025-06-07T04:10">04:10 – 05:50</time><span>Sandwell District</span></li>
+      <li><time datetime="2025-06-07T04:10">04:10 – 05:50</time><span><a href="/artists/sandwell-district/">Sandwell District</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Trainline</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T17:15">17:15 – 18:00</time><span>Restinga</span></li>
       <li><time datetime="2025-06-07T18:50">18:50 – 19:35</time><span><a href="/artists/horsegirl/">Horsegirl</a></span></li>
@@ -540,13 +784,23 @@
       <li><time datetime="2025-06-07T01:05">01:05 – 02:05</time><span>Chat Pile</span></li>
       <li><time datetime="2025-06-07T03:15">03:15 – 04:05</time><span><a href="/artists/frost-children/">Frost Children</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Revolut Club</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T17:10">17:10 – 17:55</time><span><a href="/artists/verushka/">Verushka</a></span></li>
       <li><time datetime="2025-06-07T18:50">18:50 – 19:40</time><span>Seretide</span></li>
       <li><time datetime="2025-06-07T20:50">20:50 – 21:50</time><span><a href="/artists/i-jordan/">I.JORDAN</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's Warehouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T22:00">22:00 – 22:45</time><span>Beatrice Dillon Live</span></li>
       <li><time datetime="2025-06-07T22:55">22:55 – 23:40</time><span>Jonathan Fitoussi Live</span></li>
@@ -555,41 +809,73 @@
       <li><time datetime="2025-06-07T03:10">03:10 – 04:10</time><span>D'Arcangelo Live</span></li>
       <li><time datetime="2025-06-07T04:15">04:15 – 05:45</time><span>DJ Masda</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's 501 Plaza</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T17:20">17:20 – 17:50</time><span>Yullola</span></li>
       <li><time datetime="2025-06-07T19:10">19:10 – 19:40</time><span><a href="/artists/crystal-murray/">Crystal Murray</a></span></li>
       <li><time datetime="2025-06-07T21:10">21:10 – 21:40</time><span><a href="/artists/simona/">Simona</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Levi's 501 Club</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T19:00">19:00 – 19:30</time><span>Alan Sparhawk</span></li>
       <li><time datetime="2025-06-07T20:45">20:45 – 21:15</time><span><a href="/artists/momma/">Momma</a></span></li>
       <li><time datetime="2025-06-07T00:00">00:00 – 00:30</time><span><a href="/artists/jersey/">Jersey</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aperol Island of Joy</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T18:00">18:00 – 18:45</time><span>Pavlenha</span></li>
       <li><time datetime="2025-06-07T19:20">19:20 – 20:00</time><span><a href="/artists/raya-diplomatica/">Raya Diplomática</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-07T20:40">20:40 – 21:20</time><span>Maig</span></li>
       <li><time datetime="2025-06-07T22:00">22:00 – 22:40</time><span>The Crab Apples</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Barcelona Sona</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T18:00">18:00 – 18:45</time><span>Gigi Morralla</span></li>
       <li><time datetime="2025-06-07T19:50">19:50 – 20:30</time><span>KINÉTICA</span></li>
       <li><time datetime="2025-06-07T21:45">21:45 – 22:20</time><span>Ga.dea</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Paral·lel 62</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T13:00">13:00 – 14:00</time><span>Música Esporádica</span></li>
       <li><time datetime="2025-06-07T16:00">16:00 – 17:00</time><span><a href="/artists/destroyer/">Destroyer</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sala Apolo</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-07T12:00">12:00 – 13:00</time><span>Maria Somerville</span></li>
       <li><time datetime="2025-06-07T14:00">14:00 – 15:00</time><span>Salif Keita</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Primavera Sound 2025 lineup</h2>
@@ -607,6 +893,10 @@
       <li><a href="/artists/amore/">AMORE</a><span class="also">Also here 2023</span></li>
       <li>Anaco</li>
       <li>Anaïs</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 213 acts</summary>
+    <ul class="acts">
       <li>ANOHNI and the Johnsons</li>
       <li><a href="/artists/anotr/">ANOTR</a></li>
       <li><a href="/artists/armand-van-helden/">Armand Van Helden</a></li>
@@ -657,7 +947,7 @@
       <li>DJ Chaotic Ugly (Machine Girl)</li>
       <li><a href="/artists/dj-koze/">DJ Koze</a><span class="also">Also here 2013, 2016, 2018</span></li>
       <li>DJ Masda</li>
-      <li><a href="/artists/dj-playero/">DJ Playero</a><span class="also">Also here 2019, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/dj-playero/">DJ Playero</a><span class="also">Also here 2019, 2022–2024, 2026</span></li>
       <li><a href="/artists/dj-python/">DJ Python</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/djrum/">Djrum</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/dora/">Dora</a></li>
@@ -712,7 +1002,7 @@
       <li><a href="/artists/kelly-lee-owens/">Kelly Lee Owens</a><span class="also">Also here 2017</span></li>
       <li>Kia</li>
       <li>Kim Deal</li>
-      <li>Kinetic</li>
+      <li><a href="/artists/kinetic/">Kinetic</a></li>
       <li>KINÉTICA</li>
       <li><a href="/artists/kittin/">Kittin</a></li>
       <li>Klara Missyle</li>
@@ -771,9 +1061,9 @@
       <li>Rozaly</li>
       <li><a href="/artists/sabrina-carpenter/">Sabrina Carpenter</a></li>
       <li>Sailor Honeymoon</li>
-      <li>SALEM<span class="also">Also here 2011</span></li>
+      <li><a href="/artists/salem/">SALEM</a><span class="also">Also here 2011</span></li>
       <li>Salif Keita</li>
-      <li>Sandwell District</li>
+      <li><a href="/artists/sandwell-district/">Sandwell District</a></li>
       <li>Seretide</li>
       <li>Shabjdeed &amp; Al Nather</li>
       <li>Shaun D</li>
@@ -821,16 +1111,17 @@
       <li><a href="/artists/yung-beef/">Yung Beef</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/zaho-de-sagazan/">Zaho de Sagazan</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2025 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Primavera Sound in Plursky's archive.</p>
     <ul class="regs">
       <li><a href="/artists/beach-house/">Beach House</a> <span class="note">6 years: 2010, 2012, 2016, 2018, 2022, 2025</span></li>
-      <li><a href="/artists/dj-playero/">DJ Playero</a> <span class="note">6 years: 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dj-playero/">DJ Playero</a> <span class="note">6 years: 2019, 2022–2026</span></li>
       <li><a href="/artists/jamie-xx/">Jamie xx</a> <span class="note">6 years: 2011, 2012, 2014, 2017, 2022, 2025</span></li>
       <li><a href="/artists/kokoshca/">Kokoshca</a> <span class="note">5 years: 2011, 2013, 2014, 2017, 2025</span></li>
-      <li><a href="/artists/aiko-el-grupo/">Aiko el grupo</a> <span class="note">4 years: 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/aiko-el-grupo/">Aiko el grupo</a> <span class="note">4 years: 2022, 2024–2026</span></li>
       <li><a href="/artists/dj-koze/">DJ Koze</a> <span class="note">4 years: 2013, 2016, 2018, 2025</span></li>
       <li><a href="/artists/amaia/">Amaia</a> <span class="note">3 years: 2018, 2022, 2025</span></li>
       <li><a href="/artists/black-country-new-road/">Black Country, New Road</a> <span class="note">3 years: 2022, 2023, 2025</span></li>
@@ -858,10 +1149,12 @@
       <li><a href="/past/primavera-sound-2011/">2011</a></li>
       <li><a href="/past/primavera-sound-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>5 of the 225 acts</strong> are on the <a href="/past/primavera-sound-2024/">2024 bill</a> too: <a href="/artists/aiko-el-grupo/">Aiko el grupo</a>, <a href="/artists/dj-playero/">DJ Playero</a>, <a href="/artists/nick-leon/">Nick León</a>, <a href="/artists/snow-strippers/">Snow Strippers</a> and <a href="/artists/tramhaus/">Tramhaus</a>.</p>
+    <p class="shared"><strong>9 of the 225 acts</strong> are on the <a href="/past/primavera-sound-2026/">2026 bill</a> too: <a href="/artists/aiko-el-grupo/">Aiko el grupo</a>, <a href="/artists/brutalismus-3000/">Brutalismus 3000</a>, <a href="/artists/dj-playero/">DJ Playero</a>, <a href="/artists/fcukers/">Fcukers</a>, <a href="/artists/isabella-lovestory/">Isabella Lovestory</a>, <a href="/artists/lambrini-girls/">Lambrini Girls</a>, <a href="/artists/raya-diplomatica/">Raya Diplomática</a>, RHR and <a href="/artists/toumba-live/">Toumba live</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-08.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/psb2025/" rel="nofollow noopener">Primavera Sound Barcelona 2025 Line-Up</a></li>
     </ul>
@@ -869,7 +1162,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

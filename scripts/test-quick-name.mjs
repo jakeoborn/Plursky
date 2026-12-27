@@ -170,6 +170,9 @@ try {
     await page.waitForTimeout(800);
     check(!(await sheetShown(page)), 'reopening Me after a skip does not ask again');
     await page.evaluate(() => { window.sbGroupUpdate = () => {}; window.sbPresenceRefresh = () => {}; window.__g = null; window.sbGroupJoin = (c, p) => { window.__g = p; return () => {}; }; });
+    // The crew outlives the reload: leave it, fold the card, then join afresh.
+    await page.getByRole('button', { name: 'LEAVE', exact: true }).click();
+    await page.getByRole('button', { name: /Crew Mode/ }).click();
     await startCrew(page);
     await page.waitForTimeout(300);
     check(!(await sheetShown(page)) && (await page.evaluate(() => window.__g?.name)) === 'Me', 'a crew join after a skip does not ask, and joins as "Me"');

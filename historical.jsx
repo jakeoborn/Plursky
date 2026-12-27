@@ -485,6 +485,25 @@ function _HistCareer({ career, scanNative, open }) {
   );
 }
 
+// The way into plursky.com/first/ ("Who did you see first?"), with the years in
+// the career already picked. The years ride after the #, which a browser never
+// sends to a server. In the app it opens in the browser, like a festival page.
+function _HistSawFirst({ editions, mine }) {
+  const ids = editions.filter(e => mine.has(e.id) && e.completeness !== "lineup_only").map(e => e.id);
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  const href = `${native ? "https://plursky.com" : ""}/first/${ids.length ? `#add=${ids.join(",")}` : ""}`;
+  return (
+    <section className="hist-photoonly">
+      <a data-saw-first className="hist-orow" href={href} {...(native ? { target: "_blank", rel: "noopener" } : {})} style={{ textDecoration: "none" }}>
+        <span><b>Who did you see first?</b><span className="np-mono">{ids.length
+          ? `Artists you caught early · ${ids.length === 1 ? "your year is" : `your ${ids.length} years are`} picked`
+          : "Pick your festivals, see who you caught early"}</span></span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  );
+}
+
 function _HistLibrary({ state, setState }) {
   const [res, retry] = useHistorical("index.json");
   const editions = React.useMemo(() => (res.status === "ready" ? _histListedEditions(res.data) : []), [res]);
@@ -508,9 +527,9 @@ function _HistLibrary({ state, setState }) {
 
   const [q, setQ] = React.useState("");
   const [kind, setKind] = React.useState("all");
-  const query = _histFold(q.trim());
+  const query = q.trim();
   const shown = editions.filter(e => (kind === "all" || (kind === "times") === (e.completeness !== "lineup_only"))
-    && (!query || _histFold(`${e.festivalName} ${e.name} ${e.year}`).includes(query)));
+    && (!query || billedNameMatches(`${e.festivalName} ${e.name} ${e.year}`, query)));
   const years = [...new Set(shown.map(e => e.year))].sort((a, b) => b - a);
   const allYears = [...new Set(editions.map(e => e.year))].sort((a, b) => b - a);
   const festivals = new Set(editions.map(e => e.festivalId)).size;
@@ -569,6 +588,7 @@ function _HistLibrary({ state, setState }) {
             {res.status !== "ready" && <div style={{ padding: "0 20px" }}><_HistStatus res={res} retry={retry} what="past festivals" /></div>}
 
             {res.status === "ready" && <_HistCareer career={career} scanNative={scanNative} open={open} />}
+            {res.status === "ready" && <_HistSawFirst editions={editions} mine={mine} />}
 
             {photoOnly.length > 0 && (
               <section data-photo-only-years className="hist-photoonly" aria-labelledby="hist-photoonly-h">
@@ -676,18 +696,8 @@ const _HIST_UNOFFICIAL = {
   schedule_graphic: n => `the festival's printed set times, as posted on ${n}`,
 };
 
-// When a live_dataset edition's schedule was read ("Aug 28, 2026", or
-// "May 2026" where the app's data records only the month).
-function _histLiveRead(p) {
-  const at = p?.extractionMethod === "live_dataset" ? p.sources?.scheduleSource?.observedAt || "" : "";
-  if (/^\d{4}-\d{2}-\d{2}$/.test(at)) return _histDate(at, { month: "short", day: "numeric", year: "numeric" });
-  if (/^\d{4}-\d{2}$/.test(at)) return _histDate(`${at}-15`, { month: "short", year: "numeric" });
-  return "";
-}
-
 function _HistProvenance({ edition, onClose }) {
   const p = edition.provenance || {};
-  const stamp = ts => ts && /^\d{8}/.test(ts) ? _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" }) : "";
   const dayLabel = n => edition.days.find(d => d.day === n)?.label || `Day ${n}`;
   const link = { color: "var(--signal-ink)", overflowWrap: "anywhere" };
   if (p.extractionMethod === "live_dataset") {
@@ -697,7 +707,6 @@ function _HistProvenance({ edition, onClose }) {
     const s = p.sources?.scheduleSource || {};
     let site = "";
     try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
-    const read = _histLiveRead(p);
     const n = (p.unconfirmed || []).length;
     return (
       <FieldSheet title="About this schedule" onClose={onClose}>
@@ -708,7 +717,6 @@ function _HistProvenance({ edition, onClose }) {
           <div>
             <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
             {s.official && s.url ? <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{site}</a> : <div>{site}</div>}
-            {read && <div style={{ fontSize: 13, color: "var(--text-2)" }}>read {read}</div>}
           </div>
         </div>
       </FieldSheet>
@@ -727,7 +735,7 @@ function _HistProvenance({ edition, onClose }) {
           {timed ? (
             <p data-unofficial-source style={{ margin: 0, color: "var(--text-2)" }}>
               {s.kind === "festival_site"
-                ? `From ${from}, read in ${(s.fetchedAt || "").slice(0, 4) || "a later year"} rather than archived at the time.`
+                ? `From ${from}, read after the festival rather than archived at the time.`
                 : s.kind === "schedule_graphic"
                   ? `Set times from ${from}, read twice and checked against each other.${s.heldOut ? ` ${s.heldOut}` : ""}`
                   : `Set times from ${from}.`} Artist names, stages and times appear as the source printed them, and non-music activities are left out.
@@ -739,9 +747,14 @@ function _HistProvenance({ edition, onClose }) {
           )}
           {timed && p.billedWithoutTime && (() => {
             const b = p.billedWithoutTime, ls = b.lineupSource || {}, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
+            // An act whose lineup names its stage stays on that stage with no
+            // time (onStage); any other is under "No set time found".
+            const on = b.onStage || 0, one = b.acts === 1;
             return (
               <p data-billed-without-time style={{ margin: 0, color: "var(--text-2)" }}>
-                {b.acts === 1 ? "One act" : `${b.acts} acts`} on the lineup from {lsite || "another source"} {b.acts === 1 ? "is" : "are"} not on that timetable, so {b.acts === 1 ? "it is" : "they are"} listed under “No set time found”.
+                {one ? "One act" : `${b.acts} acts`} on the lineup from {lsite || "another source"} {on && on === b.acts
+                  ? `${one ? "has" : "have"} no time on that timetable, so ${one ? "it is listed on its stage" : "they are listed on their stages"} with no time.`
+                  : `${one ? "is" : "are"} not on that timetable, so ${on ? `${on} ${on === 1 ? "is" : "are"} listed on ${on === 1 ? "its stage" : "their stages"} with no time and the rest are` : one ? "it is" : "they are"} listed under “No set time found”.`}
               </p>
             );
           })()}
@@ -753,7 +766,7 @@ function _HistProvenance({ edition, onClose }) {
           <div>
             <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Source</div>
             <a href={s.url} target="_blank" rel="noopener noreferrer" style={link}>{s.title || site}</a>
-            <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`, s.fetchedAt && `read ${day(s.fetchedAt)}`].filter(Boolean).join(" · ")}</div>
+            <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[site, s.published && `published ${day(s.published)}`].filter(Boolean).join(" · ")}</div>
           </div>
           {timed && p.billedWithoutTime?.lineupSource?.url && (() => {
             const ls = p.billedWithoutTime.lineupSource, lsite = (ls.publisher || ls.site || "").replace(/^www\./, "");
@@ -761,7 +774,7 @@ function _HistProvenance({ edition, onClose }) {
               <div data-lineup-source>
                 <div style={{ fontSize: 13, color: "var(--text-2)", marginBottom: 4 }}>Lineup source</div>
                 <a href={ls.url} target="_blank" rel="noopener noreferrer" style={link}>{ls.title || lsite}</a>
-                <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[lsite, ls.published && `published ${day(ls.published)}`, ls.fetchedAt && `read ${day(ls.fetchedAt)}`].filter(Boolean).join(" · ")}</div>
+                <div style={{ fontSize: 13, color: "var(--text-2)" }}>{[lsite, ls.published && `published ${day(ls.published)}`].filter(Boolean).join(" · ")}</div>
               </div>
             );
           })()}
@@ -790,10 +803,10 @@ function _HistProvenance({ edition, onClose }) {
               return (
               <div key={i} style={{ padding: "8px 0", borderBottom: "1px solid var(--line)" }}>
                 <div style={{ fontWeight: 600 }}>{c.day ? dayLabel(c.day) : "All days"}</div>
-                {c.archivedUrl && <a href={c.archivedUrl} target="_blank" rel="noopener noreferrer" style={link}>{c.page === "lineup" ? "Lineup page" : "Set-times page"} · {stamp(c.captureTimestamp)}</a>}
-                {c.imageArchivedUrl && <div><a href={c.imageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule graphic · {stamp(c.imageCapture)}</a></div>}
-                {c.pageArchivedUrl && <div><a href={c.pageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule page · {stamp(c.pageCapture)}</a></div>}
-                {c.kind === "graphic" && <div><a href={c.foundAt} target="_blank" rel="noopener noreferrer" style={link}>Official graphic{nth} · {c.rehostedBy} · {c.published ? stamp(c.published.replace(/-/g, "")) : "no printed date"}</a></div>}
+                {c.archivedUrl && <a href={c.archivedUrl} target="_blank" rel="noopener noreferrer" style={link}>{c.page === "lineup" ? "Lineup page" : "Set-times page"}</a>}
+                {c.imageArchivedUrl && <div><a href={c.imageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule graphic</a></div>}
+                {c.pageArchivedUrl && <div><a href={c.pageArchivedUrl} target="_blank" rel="noopener noreferrer" style={link}>Schedule page</a></div>}
+                {c.kind === "graphic" && <div><a href={c.foundAt} target="_blank" rel="noopener noreferrer" style={link}>Official graphic{nth} · {c.rehostedBy}</a></div>}
                 {c.stagesAs && <div style={{ fontSize: 13, color: "var(--text-2)", marginTop: 2 }}>This graphic styles its stage names {Object.keys(c.stagesAs).join(", ")}; they are shown as the festival's other days print them.</div>}
               </div>
               );
@@ -1121,6 +1134,38 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
   );
 }
 
+// "Before they blew up": acts with one of a stage's first sets here that later
+// closed a bigger stage elsewhere (data/historical/climbs.json, written by
+// scripts/gen-saw-first.mjs; the rules are printed on plursky.com/first/).
+const _HIST_UPS = 3;
+function _histUps(edition, rows) {
+  if (!edition || !rows) return [];
+  return rows.map(([key, stage, start, pos, of, fest2, stage2, start2]) => ({ key, stage, start, pos, of, fest2, stage2, start2, act: edition.artists.find(a => { const k = _histKeys(a); return k.length === 1 && k[0] === key; }) }))
+    .filter(u => u.act);
+}
+function _HistUps({ ups }) {
+  const [all, setAll] = React.useState(false);
+  const nth = n => n + (n % 100 > 10 && n % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][n % 10] || "th");
+  if (!ups.length) return null;
+  const shown = all || ups.length <= _HIST_UPS + 1 ? ups : ups.slice(0, _HIST_UPS);
+  return (
+    <section className="hist-ups" data-blew-up aria-labelledby="hist-ups-h">
+      <h2 id="hist-ups-h">Before they blew up</h2>
+      <p>Small slots this year, then the last set on a big stage.</p>
+      <ul>
+        {shown.map(u => (
+          <li key={u.key}>
+            <b>{u.act.name}</b>
+            <span><i>{fmt12(u.start)}</i>{u.pos === 1 ? "First set" : `${nth(u.pos)} of ${u.of} sets`} on {u.stage}</span>
+            <span className="is-later"><i>{fmt12(u.start2)}</i>Last set on {u.stage2}, {u.fest2}</span>
+          </li>
+        ))}
+      </ul>
+      {shown.length < ups.length && <button type="button" onClick={() => setAll(true)}>Show all {ups.length}</button>}
+    </section>
+  );
+}
+
 function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, cap = null }) {
   const [res, retry] = useHistorical(`editions/${meta.id}.json`);
   // Only an id the index lists is fetched (meta came from it), so the path
@@ -1141,13 +1186,12 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   const [about, setAbout] = React.useState(false);
   const scroller = React.useRef(null);
   const e = res.status === "ready" ? res.data : null;
+  // Left off a look-back (cap), which stops before the later sets. A failed
+  // fetch just leaves the list off, like the history.
+  const [climbRes] = useHistorical(cap ? null : "climbs.json");
+  const ups = React.useMemo(() => _histUps(e, climbRes.status === "ready" && climbRes.data ? climbRes.data[meta.id] : null), [e, climbRes, meta.id]);
   const lineupOnly = meta.completeness === "lineup_only";
   const lineupDays = lineupOnly && !!e && e.artists.some(a => (a.appearances || []).some(x => x.day));
-  const checked = React.useMemo(() => {
-    const ts = (e?.provenance?.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, "")).filter(t => /^\d{8}/.test(t || "")).sort().pop();
-    if (ts) return _histDate(`${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`, { month: "short", day: "numeric", year: "numeric" });
-    return _histLiveRead(e?.provenance);
-  }, [e]);
   const frozen = meta.unofficialSource
     ? `${meta.year} ${lineupOnly ? "lineup" : "schedule"} · ${_histUnofficialTag(meta.unofficialSource)}`
     : meta.liveSource
@@ -1171,7 +1215,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
     </button>
   );
 
-  const query = _histFold(q.trim());
+  const query = q.trim();
   const time = s => s.billStart ? `Bill from ${fmt12(s.billStart)}` : s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
   // The edition's dated notes that bear on what is on screen: edition-wide
   // ones always, a day's own only on that day (all of them while searching).
@@ -1179,14 +1223,14 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   // selected_stages: name what the official schedule had that is not here,
   // on every day, so a missing stage never reads as "nothing played there".
   const missing = e?.coverage?.missing || [];
-  if (missing.length) notes.unshift({ asOf: e.coverage.asOf, text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.` });
+  if (missing.length) notes.unshift({ text: `Not every stage is here yet. The official schedule also listed ${_histMissingList(missing)}, whose set times are not in this edition.` });
   if (e?.partial) notes.unshift(e.partial);
-  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ asOf: e.provenance?.source?.fetchedAt, text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act." });
+  if (e?.sets?.some(s => s.billStart && (query || s.day === day))) notes.push({ text: "\u201CBill from\u201D is the start of a bill several acts shared. The source gives no time for each act." });
   const noteBlock = notes.length > 0 && (
     <div data-edition-notes style={{ margin: "8px 0 4px", display: "grid", gap: 6 }}>
       {notes.map((n, i) => (
         <p key={i} style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
-          {n.text}{n.report && <> <a href={n.report} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)" }}>{n.report.split("/")[2].replace(/^www\./, "")}</a></>} <span style={{ color: "var(--text-3)" }}>(noted {_histDate(n.asOf, { month: "short", day: "numeric", year: "numeric" })})</span>
+          {n.text}{n.report && <> <a href={n.report} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ink)" }}>{n.report.split("/")[2].replace(/^www\./, "")}</a></>}
         </p>
       ))}
     </div>
@@ -1204,6 +1248,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
       <div style={{ flex: 1, minWidth: 0 }}>
         <div style={{ fontSize: 16, lineHeight: "21px", fontWeight: 600, overflowWrap: "anywhere" }}>{s.billing || view.artist[s.artistId]?.name}</div>
         {sub && <div style={{ fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{sub}</div>}
+        {ups.some(u => u.act.id === s.artistId && u.start === s.start && u.stage === view?.stage[s.stageId]?.name) && <div data-blew-tag className="hist-up">Before they blew up</div>}
         {also(view.artist[s.artistId])}
       </div>
     </li>
@@ -1229,7 +1274,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
       : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     let list;
     if (query || day === "all" || !printedDays) {
-      const hits = e.artists.filter(a => !query || _histFold(a.name).includes(query)).sort(byName);
+      const hits = e.artists.filter(a => !query || billedNameMatches(a.name, query)).sort(byName);
       list = (
         <>
           <ul aria-label="Lineup" style={{ listStyle: "none", margin: 0, padding: 0 }}>{hits.map(a => nameRow(a, place(a)))}</ul>
@@ -1256,7 +1301,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
       </>
     );
   } else if (e && query) {
-    const hits = e.sets.filter(s => _histFold(s.billing || view.artist[s.artistId]?.name).includes(query));
+    const hits = e.sets.filter(s => billedNameMatches(s.billing || view.artist[s.artistId]?.name, query));
     body = (
       <>
         {meta.days.map(d => {
@@ -1339,10 +1384,10 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
                   re-hosted graphic, published). */}
               <p data-edition-status style={{ margin: 0, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
                 <span style={{ fontWeight: 600, color: "var(--ink)" }}>Past edition</span> · {_histDateRange(meta.days)}
-                {checked && <> · {e?.provenance?.unofficial || e?.provenance?.extractionMethod === "live_dataset" ? "source read" : e?.provenance?.extractionMethod === "official_sources" ? "latest source" : "source archived"} {checked}</>}
               </p>
               <_HistYourPhotos editionId={meta.id} artistName={id => view?.artist[id]?.name || null} />
             </div>
+            <_HistUps key={meta.id} ups={ups} />
             <div ref={pin} aria-hidden="true" />
             <div ref={toolbar} className="hist-tools">
               {(!lineupOnly || lineupDays) && !query && groups.map(g => (

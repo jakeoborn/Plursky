@@ -5,7 +5,7 @@
 // runs the compile first. Pages serves build/ straight out of the repo and
 // the iOS shell bundles dist/build/ — one output directory, two consumers,
 // and neither can drift because both come from this one step.
-import { cp, mkdir, rm, readdir } from 'node:fs/promises';
+import { cp, mkdir, rm, readdir, readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import path from 'node:path';
@@ -19,6 +19,7 @@ const COPY = [
   'index.html',
   'callback.html',
   'privacy.html',
+  'photo-credits.html',
   'manifest.json',
   'sw.js',
   // Loaded by index.html; in the app it only defines a no-op plurskyTrack.
@@ -88,7 +89,7 @@ const festivalArtFiles = existsSync(path.join(root, 'festival-art'))
 // ledgers, review manifests and the calendar's TSV sources are build inputs
 // and provenance, not runtime data.
 const historicalFiles = existsSync(path.join(root, 'data', 'historical', 'editions'))
-  ? ['data/historical/index.json', 'data/historical/scan-calendar.json', ...(await readdir(path.join(root, 'data', 'historical', 'editions')))
+  ? ['data/historical/index.json', 'data/historical/scan-calendar.json', 'data/historical/climbs.json', ...(await readdir(path.join(root, 'data', 'historical', 'editions')))
       .filter(f => f.endsWith('.json')).map(f => path.join('data', 'historical', 'editions', f)),
     // each festival's artist history (the poster bill and "Also here" years)
     ...(existsSync(path.join(root, 'data', 'historical', 'history'))
@@ -118,8 +119,11 @@ if (!buildFiles.length) {
 const geoPlateFiles = existsSync(path.join(root, 'geo-maps'))
   ? (await readdir(path.join(root, 'geo-maps'))).filter(f => /\.webp$/i.test(f)).map(f => path.join('geo-maps', f)) : [];
 
+// Whole-catalog photos (`online` ledger rows) stay on plursky.com: the native app
+// loads them from there (getPermanentArtistImage), so they don't double its size.
+const onlinePhotos = new Set(JSON.parse(await readFile(path.join(root, 'data/artist-photos/ledger.json'), 'utf8')).filter(r => r.online).map(r => r.asset));
 const artistPhotoFiles = existsSync(path.join(root, 'artist-photos'))
-  ? (await readdir(path.join(root, 'artist-photos'))).filter(f => /\.(webp|png|jpg)$/.test(f)).map(f => path.join('artist-photos', f)) : [];
+  ? (await readdir(path.join(root, 'artist-photos'))).filter(f => /\.(webp|png|jpg)$/.test(f)).map(f => path.join('artist-photos', f)).filter(f => !onlinePhotos.has(f)) : [];
 const allFiles = [...new Set([...COPY, ...buildFiles, ...imgFiles, ...dataFiles, ...festivalArtFiles, ...historicalFiles, ...fontFiles, ...geoPlateFiles, ...artistPhotoFiles])];
 for (const file of allFiles) {
   const src = path.join(root, file);

@@ -1,23 +1,22 @@
 {
   "id": "decadence-colorado-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "electronicmidwest.com",
-    "url": "https://electronicmidwest.com/news/denvers-decadence-nye-releases-show-schedule/",
-    "title": "Denver’s Decadence NYE releases show schedule",
-    "publisher": "Electronic Midwest",
-    "published": "2012-12-27",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "triaddragons.com",
+    "url": "https://www.triaddragons.com/event.php?event=128",
+    "title": "Decadence NYE",
+    "publisher": "Global Dance",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "5922b9b69d83b5808b542b8175407e63daca634c8bd36d039254d3da66c8c83f",
-    "bytes": 1195
+    "sha256": "ac21d36b6c8bdeeb56cf7fd965c2ea62176bcf539df38d5aca7bf99fe0a69ec7",
+    "bytes": 420
   },
   "printed": {
     "days": {
-      "1": "Dec. 31"
+      "1": "12.31.2012"
     }
   },
   "datesFrom": {
@@ -29,14 +28,15 @@
     "evidence": "https://web.archive.org/web/20131221171830id_/http://decadencenye.com/GFX/SetTimes.png",
     "published": "2013-12-21"
   },
-  "note": "The night's full two-stage schedule as published on 27 December 2012 (set times not used). MiMOSA is printed 'MiM0SA' (with a zero) and is kept as printed. Text saved from the search result's extract of the article.",
+  "note": "The event page of Global Dance, the promoter of Decadence.",
   "verified": {
     "billings": 14,
-    "inSourceText": true
+    "inSourceText": true,
+    "sets": 14
   },
   "stageOrder": [
-    "GLOBAL DANCE ARENA",
-    "GLOBAL DUB ARENA"
+    "Global Dance Arena",
+    "Global Dub Arena"
   ],
   "dropped": []
 }

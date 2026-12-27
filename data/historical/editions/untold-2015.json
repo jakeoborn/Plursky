@@ -4,8 +4,8 @@
  "name": "Untold 2015",
  "year": 2015,
  "timezone": "Europe/Bucharest",
- "rolloverHour": 6,
- "completeness": "lineup_only",
+ "rolloverHour": 9,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -40,6 +40,30 @@
   {
    "id": "untold-2015:river-side",
    "name": "River Side"
+  },
+  {
+   "id": "untold-2015:the-forest",
+   "name": "The Forest"
+  },
+  {
+   "id": "untold-2015:the-sound-of-town",
+   "name": "The Sound of Town"
+  },
+  {
+   "id": "untold-2015:the-citadel",
+   "name": "The Citadel"
+  },
+  {
+   "id": "untold-2015:the-sunny-stage",
+   "name": "The Sunny Stage"
+  },
+  {
+   "id": "untold-2015:retro-stage",
+   "name": "Retro Stage"
+  },
+  {
+   "id": "untold-2015:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
@@ -49,12 +73,6 @@
    "key": "suie-paparude",
    "performers": [
     "suie-paparude"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -63,12 +81,6 @@
    "key": "tom-odell",
    "performers": [
     "tom-odell"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -77,12 +89,6 @@
    "key": "duke-dumont",
    "performers": [
     "duke-dumont"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -91,26 +97,14 @@
    "key": "fedde-le-grand",
    "performers": [
     "fedde-le-grand"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
    "id": "untold-2015:dimitri-vegas-and-like-mike",
-   "name": "Dimitri Vegas and Like Mike",
+   "name": "Dimitri Vegas & Like Mike",
    "key": "dimitri-vegas-and-like-mike",
    "performers": [
     "dimitri-vegas-and-like-mike"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -119,12 +113,6 @@
    "key": "atb",
    "performers": [
     "atb"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -133,26 +121,6 @@
    "key": "lost-frequencies",
    "performers": [
     "lost-frequencies"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
-   ]
-  },
-  {
-   "id": "untold-2015:michael-calfan",
-   "name": "Michael Calfan",
-   "key": "michael-calfan",
-   "performers": [
-    "michael-calfan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -161,12 +129,6 @@
    "key": "nu-zau",
    "performers": [
     "nu-zau"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -175,12 +137,6 @@
    "key": "dense-and-pika",
    "performers": [
     "dense-and-pika"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -189,12 +145,6 @@
    "key": "adam-beyer",
    "performers": [
     "adam-beyer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -203,26 +153,14 @@
    "key": "alexandru-jijian",
    "performers": [
     "alexandru-jijian"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
    "id": "untold-2015:dj-oz",
-   "name": "DJ OZ",
+   "name": "DJ Oz",
    "key": "dj-oz",
    "performers": [
     "dj-oz"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -231,12 +169,6 @@
    "key": "dj-snow-and-mc-agent",
    "performers": [
     "dj-snow-and-mc-agent"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -245,26 +177,14 @@
    "key": "p-money",
    "performers": [
     "p-money"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
    "id": "untold-2015:the-bug-and-flow-dan",
-   "name": "The BUG & Flow Dan",
+   "name": "The Bug & Flow Dan",
    "key": "the-bug-and-flow-dan",
    "performers": [
     "the-bug-and-flow-dan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -273,12 +193,6 @@
    "key": "gramatik",
    "performers": [
     "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -287,12 +201,214 @@
    "key": "wilkinson",
    "performers": [
     "wilkinson"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "untold-2015:river-side"
-    }
+   ]
+  },
+  {
+   "id": "untold-2015:suhov",
+   "name": "Suhov",
+   "key": "suhov",
+   "performers": [
+    "suhov"
+   ]
+  },
+  {
+   "id": "untold-2015:dubase",
+   "name": "Dubase",
+   "key": "dubase",
+   "performers": [
+    "dubase"
+   ]
+  },
+  {
+   "id": "untold-2015:kosta",
+   "name": "Kosta",
+   "key": "kosta",
+   "performers": [
+    "kosta"
+   ]
+  },
+  {
+   "id": "untold-2015:akua-naru",
+   "name": "Akua Naru",
+   "key": "akua-naru",
+   "performers": [
+    "akua-naru"
+   ]
+  },
+  {
+   "id": "untold-2015:danaga",
+   "name": "Danaga",
+   "key": "danaga",
+   "performers": [
+    "danaga"
+   ]
+  },
+  {
+   "id": "untold-2015:moonson-chvl",
+   "name": "Moonson/CHVL",
+   "key": "moonson-chvl",
+   "performers": [
+    "moonson-chvl"
+   ]
+  },
+  {
+   "id": "untold-2015:chuck-boris",
+   "name": "Chuck Boris",
+   "key": "chuck-boris",
+   "performers": [
+    "chuck-boris"
+   ]
+  },
+  {
+   "id": "untold-2015:logical-elements",
+   "name": "Logical Elements",
+   "key": "logical-elements",
+   "performers": [
+    "logical-elements"
+   ]
+  },
+  {
+   "id": "untold-2015:mike-husher",
+   "name": "Mike Husher",
+   "key": "mike-husher",
+   "performers": [
+    "mike-husher"
+   ]
+  },
+  {
+   "id": "untold-2015:andrew-case",
+   "name": "Andrew Case",
+   "key": "andrew-case",
+   "performers": [
+    "andrew-case"
+   ]
+  },
+  {
+   "id": "untold-2015:mendez",
+   "name": "Mendez",
+   "key": "mendez",
+   "performers": [
+    "mendez"
+   ]
+  },
+  {
+   "id": "untold-2015:mentaal",
+   "name": "Mentaal",
+   "key": "mentaal",
+   "performers": [
+    "mentaal"
+   ]
+  },
+  {
+   "id": "untold-2015:paul-damixie",
+   "name": "Paul Damixie",
+   "key": "paul-damixie",
+   "performers": [
+    "paul-damixie"
+   ]
+  },
+  {
+   "id": "untold-2015:manuel-riva",
+   "name": "Manuel Riva",
+   "key": "manuel-riva",
+   "performers": [
+    "manuel-riva"
+   ]
+  },
+  {
+   "id": "untold-2015:carlos",
+   "name": "Carlos",
+   "key": "carlos",
+   "performers": [
+    "carlos"
+   ]
+  },
+  {
+   "id": "untold-2015:liquid",
+   "name": "Liquid",
+   "key": "liquid",
+   "performers": [
+    "liquid"
+   ]
+  },
+  {
+   "id": "untold-2015:mathei",
+   "name": "Mathei",
+   "key": "mathei",
+   "performers": [
+    "mathei"
+   ]
+  },
+  {
+   "id": "untold-2015:new-proscenium",
+   "name": "New Proscenium",
+   "key": "new-proscenium",
+   "performers": [
+    "new-proscenium"
+   ]
+  },
+  {
+   "id": "untold-2015:konthrast",
+   "name": "Konthrast",
+   "key": "konthrast",
+   "performers": [
+    "konthrast"
+   ]
+  },
+  {
+   "id": "untold-2015:ares",
+   "name": "Ares",
+   "key": "ares",
+   "performers": [
+    "ares"
+   ]
+  },
+  {
+   "id": "untold-2015:altfive",
+   "name": "Altfive",
+   "key": "altfive",
+   "performers": [
+    "altfive"
+   ]
+  },
+  {
+   "id": "untold-2015:rattlejack",
+   "name": "Rattlejack",
+   "key": "rattlejack",
+   "performers": [
+    "rattlejack"
+   ]
+  },
+  {
+   "id": "untold-2015:elyon",
+   "name": "Elyon",
+   "key": "elyon",
+   "performers": [
+    "elyon"
+   ]
+  },
+  {
+   "id": "untold-2015:costi-camarasan-band",
+   "name": "Costi Camarasan Band",
+   "key": "costi-camarasan-band",
+   "performers": [
+    "costi-camarasan-band"
+   ]
+  },
+  {
+   "id": "untold-2015:crowd-control",
+   "name": "Crowd Control",
+   "key": "crowd-control",
+   "performers": [
+    "crowd-control"
+   ]
+  },
+  {
+   "id": "untold-2015:changing-skins",
+   "name": "Changing Skins",
+   "key": "changing-skins",
+   "performers": [
+    "changing-skins"
    ]
   },
   {
@@ -301,16 +417,6 @@
    "key": "marwan",
    "performers": [
     "marwan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    },
-    {
-     "day": 3,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -319,12 +425,6 @@
    "key": "raku",
    "performers": [
     "raku"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -333,12 +433,6 @@
    "key": "gentleman",
    "performers": [
     "gentleman"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -347,12 +441,6 @@
    "key": "subcarpati",
    "performers": [
     "subcarpati"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -361,12 +449,6 @@
    "key": "cazzette",
    "performers": [
     "cazzette"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -375,12 +457,6 @@
    "key": "avicii",
    "performers": [
     "avicii"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -389,12 +465,6 @@
    "key": "aronchupa",
    "performers": [
     "aronchupa"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -403,12 +473,6 @@
    "key": "parra-for-cuva-and-marwan",
    "performers": [
     "parra-for-cuva-and-marwan"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -417,26 +481,14 @@
    "key": "sasha",
    "performers": [
     "sasha"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
-   "id": "untold-2015:lee-buridge",
-   "name": "Lee Buridge",
-   "key": "lee-buridge",
+   "id": "untold-2015:lee-burridge",
+   "name": "Lee Burridge",
+   "key": "lee-burridge",
    "performers": [
-    "lee-buridge"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:the-labyrinth"
-    }
+    "lee-burridge"
    ]
   },
   {
@@ -445,12 +497,6 @@
    "key": "pedestrian",
    "performers": [
     "pedestrian"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -459,12 +505,6 @@
    "key": "star-slinger",
    "performers": [
     "star-slinger"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -473,12 +513,6 @@
    "key": "moods",
    "performers": [
     "moods"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -487,12 +521,6 @@
    "key": "onra",
    "performers": [
     "onra"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -501,26 +529,263 @@
    "key": "foreign-beggars",
    "performers": [
     "foreign-beggars"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
    "id": "untold-2015:andy-c-and-mc-2shy",
-   "name": "Andy C & MC 2SHY",
+   "name": "Andy C & MC 2Shy",
    "key": "andy-c-and-mc-2shy",
    "performers": [
     "andy-c-and-mc-2shy"
-   ],
-   "appearances": [
-    {
-     "day": 2,
-     "stageId": "untold-2015:river-side"
-    }
+   ]
+  },
+  {
+   "id": "untold-2015:digital-selekta",
+   "name": "Digital Selekta",
+   "key": "digital-selekta",
+   "performers": [
+    "digital-selekta"
+   ]
+  },
+  {
+   "id": "untold-2015:mighty-boogie",
+   "name": "Mighty Boogie",
+   "key": "mighty-boogie",
+   "performers": [
+    "mighty-boogie"
+   ]
+  },
+  {
+   "id": "untold-2015:zen-baboon",
+   "name": "Zen Baboon",
+   "key": "zen-baboon",
+   "performers": [
+    "zen-baboon"
+   ]
+  },
+  {
+   "id": "untold-2015:nopame",
+   "name": "Nopame",
+   "key": "nopame",
+   "performers": [
+    "nopame"
+   ]
+  },
+  {
+   "id": "untold-2015:club-des-belugas",
+   "name": "Club Des Belugas",
+   "key": "club-des-belugas",
+   "performers": [
+    "club-des-belugas"
+   ]
+  },
+  {
+   "id": "untold-2015:shivanam-band",
+   "name": "Shivanam Band",
+   "key": "shivanam-band",
+   "performers": [
+    "shivanam-band"
+   ]
+  },
+  {
+   "id": "untold-2015:i-one",
+   "name": "i-One",
+   "key": "i-one",
+   "performers": [
+    "i-one"
+   ]
+  },
+  {
+   "id": "untold-2015:raman",
+   "name": "Raman",
+   "key": "raman",
+   "performers": [
+    "raman"
+   ]
+  },
+  {
+   "id": "untold-2015:mano",
+   "name": "Mano",
+   "key": "mano",
+   "performers": [
+    "mano"
+   ]
+  },
+  {
+   "id": "untold-2015:lazarica",
+   "name": "Lazarica",
+   "key": "lazarica",
+   "performers": [
+    "lazarica"
+   ]
+  },
+  {
+   "id": "untold-2015:dodo",
+   "name": "Dodo",
+   "key": "dodo",
+   "performers": [
+    "dodo"
+   ]
+  },
+  {
+   "id": "untold-2015:ndj",
+   "name": "NDJ",
+   "key": "ndj",
+   "performers": [
+    "ndj"
+   ]
+  },
+  {
+   "id": "untold-2015:dj-snow",
+   "name": "DJ Snow",
+   "key": "dj-snow",
+   "performers": [
+    "dj-snow"
+   ]
+  },
+  {
+   "id": "untold-2015:mike-iova-b2b-phil",
+   "name": "Mike Iova B2B Phil",
+   "key": "mike-iova-b2b-phil",
+   "performers": [
+    "mike-iova",
+    "phil"
+   ]
+  },
+  {
+   "id": "untold-2015:iulian-florea",
+   "name": "Iulian Florea",
+   "key": "iulian-florea",
+   "performers": [
+    "iulian-florea"
+   ]
+  },
+  {
+   "id": "untold-2015:adrian-pelin-and-aurik",
+   "name": "Adrian Pelin & Aurik",
+   "key": "adrian-pelin-and-aurik",
+   "performers": [
+    "adrian-pelin-and-aurik"
+   ]
+  },
+  {
+   "id": "untold-2015:bite-your-lips",
+   "name": "Bite Your Lips",
+   "key": "bite-your-lips",
+   "performers": [
+    "bite-your-lips"
+   ]
+  },
+  {
+   "id": "untold-2015:yan-russ",
+   "name": "Yan Russ",
+   "key": "yan-russ",
+   "performers": [
+    "yan-russ"
+   ]
+  },
+  {
+   "id": "untold-2015:mihai-v",
+   "name": "Mihai V",
+   "key": "mihai-v",
+   "performers": [
+    "mihai-v"
+   ]
+  },
+  {
+   "id": "untold-2015:boddo",
+   "name": "Boddo",
+   "key": "boddo",
+   "performers": [
+    "boddo"
+   ]
+  },
+  {
+   "id": "untold-2015:kristall",
+   "name": "Kristall",
+   "key": "kristall",
+   "performers": [
+    "kristall"
+   ]
+  },
+  {
+   "id": "untold-2015:face-today",
+   "name": "Face Today",
+   "key": "face-today",
+   "performers": [
+    "face-today"
+   ]
+  },
+  {
+   "id": "untold-2015:the-glass-fish",
+   "name": "The Glass Fish",
+   "key": "the-glass-fish",
+   "performers": [
+    "the-glass-fish"
+   ]
+  },
+  {
+   "id": "untold-2015:black-diamond",
+   "name": "Black Diamond",
+   "key": "black-diamond",
+   "performers": [
+    "black-diamond"
+   ]
+  },
+  {
+   "id": "untold-2015:n-o-r",
+   "name": "N.O.R",
+   "key": "n-o-r",
+   "performers": [
+    "n-o-r"
+   ]
+  },
+  {
+   "id": "untold-2015:autumn-hotel",
+   "name": "Autumn Hotel",
+   "key": "autumn-hotel",
+   "performers": [
+    "autumn-hotel"
+   ]
+  },
+  {
+   "id": "untold-2015:satellites",
+   "name": "Satellites",
+   "key": "satellites",
+   "performers": [
+    "satellites"
+   ]
+  },
+  {
+   "id": "untold-2015:luna-amara",
+   "name": "Luna Amara",
+   "key": "luna-amara",
+   "performers": [
+    "luna-amara"
+   ]
+  },
+  {
+   "id": "untold-2015:the-mono-jacks",
+   "name": "The Mono Jacks",
+   "key": "the-mono-jacks",
+   "performers": [
+    "the-mono-jacks"
+   ]
+  },
+  {
+   "id": "untold-2015:trooper",
+   "name": "Trooper",
+   "key": "trooper",
+   "performers": [
+    "trooper"
+   ]
+  },
+  {
+   "id": "untold-2015:boney-m",
+   "name": "Boney M",
+   "key": "boney-m",
+   "performers": [
+    "boney-m"
    ]
   },
   {
@@ -529,12 +794,6 @@
    "key": "moonlight-breakfast",
    "performers": [
     "moonlight-breakfast"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -543,12 +802,6 @@
    "key": "patrice",
    "performers": [
     "patrice"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -557,12 +810,6 @@
    "key": "john-newman",
    "performers": [
     "john-newman"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -571,40 +818,14 @@
    "key": "tinie-tempah",
    "performers": [
     "tinie-tempah"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
-   "id": "untold-2015:radio-killer",
-   "name": "Radio Killer",
-   "key": "radio-killer",
+   "id": "untold-2015:sunnery-james-and-ryan-marciano",
+   "name": "Sunnery James & Ryan Marciano",
+   "key": "sunnery-james-and-ryan-marciano",
    "performers": [
-    "radio-killer"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
-   ]
-  },
-  {
-   "id": "untold-2015:sunner-james-and-ryan-marciano",
-   "name": "Sunner James & Ryan Marciano",
-   "key": "sunner-james-and-ryan-marciano",
-   "performers": [
-    "sunner-james-and-ryan-marciano"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
+    "sunnery-james-and-ryan-marciano"
    ]
   },
   {
@@ -613,12 +834,6 @@
    "key": "armin-van-buuren",
    "performers": [
     "armin-van-buuren"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -627,12 +842,6 @@
    "key": "virgil",
    "performers": [
     "virgil"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -641,12 +850,6 @@
    "key": "sharam",
    "performers": [
     "sharam"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -655,12 +858,6 @@
    "key": "satoshi-tomiie",
    "performers": [
     "satoshi-tomiie"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -669,26 +866,14 @@
    "key": "livio-and-roby",
    "performers": [
     "livio-and-roby"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
    "id": "untold-2015:mr-goju",
-   "name": "MR Goju",
+   "name": "Mr Goju",
    "key": "mr-goju",
    "performers": [
     "mr-goju"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -697,12 +882,6 @@
    "key": "crazy-p",
    "performers": [
     "crazy-p"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -711,12 +890,6 @@
    "key": "argatu",
    "performers": [
     "argatu"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -725,26 +898,270 @@
    "key": "mala",
    "performers": [
     "mala"
-   ],
-   "appearances": [
-    {
-     "day": 3,
-     "stageId": "untold-2015:river-side"
-    }
+   ]
+  },
+  {
+   "id": "untold-2015:candcum",
+   "name": "Cândcum",
+   "key": "candcum",
+   "performers": [
+    "candcum"
+   ]
+  },
+  {
+   "id": "untold-2015:jaheyo",
+   "name": "Jaheyo",
+   "key": "jaheyo",
+   "performers": [
+    "jaheyo"
+   ]
+  },
+  {
+   "id": "untold-2015:injektah",
+   "name": "Injektah",
+   "key": "injektah",
+   "performers": [
+    "injektah"
+   ]
+  },
+  {
+   "id": "untold-2015:silent-strike",
+   "name": "Silent Strike",
+   "key": "silent-strike",
+   "performers": [
+    "silent-strike"
+   ]
+  },
+  {
+   "id": "untold-2015:marian-preda",
+   "name": "Marian Preda",
+   "key": "marian-preda",
+   "performers": [
+    "marian-preda"
+   ]
+  },
+  {
+   "id": "untold-2015:alexandrina",
+   "name": "Alexandrina",
+   "key": "alexandrina",
+   "performers": [
+    "alexandrina"
+   ]
+  },
+  {
+   "id": "untold-2015:man-of-no-ego",
+   "name": "Man of No Ego",
+   "key": "man-of-no-ego",
+   "performers": [
+    "man-of-no-ego"
+   ]
+  },
+  {
+   "id": "untold-2015:7th-sphere",
+   "name": "7th Sphere",
+   "key": "7th-sphere",
+   "performers": [
+    "7th-sphere"
+   ]
+  },
+  {
+   "id": "untold-2015:metamorphosis",
+   "name": "Metamorphosis",
+   "key": "metamorphosis",
+   "performers": [
+    "metamorphosis"
+   ]
+  },
+  {
+   "id": "untold-2015:saranankara-project",
+   "name": "Saranankara Project",
+   "key": "saranankara-project",
+   "performers": [
+    "saranankara-project"
+   ]
+  },
+  {
+   "id": "untold-2015:digital-love",
+   "name": "Digital Love",
+   "key": "digital-love",
+   "performers": [
+    "digital-love"
+   ]
+  },
+  {
+   "id": "untold-2015:seme",
+   "name": "Seme",
+   "key": "seme",
+   "performers": [
+    "seme"
+   ]
+  },
+  {
+   "id": "untold-2015:highroller",
+   "name": "Highroller",
+   "key": "highroller",
+   "performers": [
+    "highroller"
+   ]
+  },
+  {
+   "id": "untold-2015:dj-angel",
+   "name": "DJ Angel",
+   "key": "dj-angel",
+   "performers": [
+    "dj-angel"
+   ]
+  },
+  {
+   "id": "untold-2015:xael",
+   "name": "Xael",
+   "key": "xael",
+   "performers": [
+    "xael"
+   ]
+  },
+  {
+   "id": "untold-2015:dj-vice",
+   "name": "DJ Vice",
+   "key": "dj-vice",
+   "performers": [
+    "dj-vice"
+   ]
+  },
+  {
+   "id": "untold-2015:dj-bigda",
+   "name": "DJ Bigda",
+   "key": "dj-bigda",
+   "performers": [
+    "dj-bigda"
+   ]
+  },
+  {
+   "id": "untold-2015:gruuv-elements",
+   "name": "Gruuv Elements",
+   "key": "gruuv-elements",
+   "performers": [
+    "gruuv-elements"
+   ]
+  },
+  {
+   "id": "untold-2015:sunset-eye",
+   "name": "Sunset Eye",
+   "key": "sunset-eye",
+   "performers": [
+    "sunset-eye"
+   ]
+  },
+  {
+   "id": "untold-2015:alex-tripon",
+   "name": "Alex Tripon",
+   "key": "alex-tripon",
+   "performers": [
+    "alex-tripon"
+   ]
+  },
+  {
+   "id": "untold-2015:george",
+   "name": "George",
+   "key": "george",
+   "performers": [
+    "george"
+   ]
+  },
+  {
+   "id": "untold-2015:moshu",
+   "name": "Moshu",
+   "key": "moshu",
+   "performers": [
+    "moshu"
+   ]
+  },
+  {
+   "id": "untold-2015:mere",
+   "name": "Mere",
+   "key": "mere",
+   "performers": [
+    "mere"
+   ]
+  },
+  {
+   "id": "untold-2015:red-magnetic",
+   "name": "Red Magnetic",
+   "key": "red-magnetic",
+   "performers": [
+    "red-magnetic"
+   ]
+  },
+  {
+   "id": "untold-2015:temple-invisible",
+   "name": "Temple Invisible",
+   "key": "temple-invisible",
+   "performers": [
+    "temple-invisible"
+   ]
+  },
+  {
+   "id": "untold-2015:masterpiece",
+   "name": "Masterpiece",
+   "key": "masterpiece",
+   "performers": [
+    "masterpiece"
+   ]
+  },
+  {
+   "id": "untold-2015:toulouse-lautrec",
+   "name": "Toulouse Lautrec",
+   "key": "toulouse-lautrec",
+   "performers": [
+    "toulouse-lautrec"
+   ]
+  },
+  {
+   "id": "untold-2015:les-elephants-bizarres",
+   "name": "Les Elephants Bizarres",
+   "key": "les-elephants-bizarres",
+   "performers": [
+    "les-elephants-bizarres"
+   ]
+  },
+  {
+   "id": "untold-2015:grimus",
+   "name": "Grimus",
+   "key": "grimus",
+   "performers": [
+    "grimus"
+   ]
+  },
+  {
+   "id": "untold-2015:travka",
+   "name": "Travka",
+   "key": "travka",
+   "performers": [
+    "travka"
+   ]
+  },
+  {
+   "id": "untold-2015:loren",
+   "name": "Loren",
+   "key": "loren",
+   "performers": [
+    "loren"
+   ]
+  },
+  {
+   "id": "untold-2015:east-17",
+   "name": "East 17",
+   "key": "east-17",
+   "performers": [
+    "east-17"
    ]
   },
   {
    "id": "untold-2015:golan",
-   "name": "GOLAN",
+   "name": "Golan",
    "key": "golan",
    "performers": [
     "golan"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -753,12 +1170,6 @@
    "key": "irie-maffia",
    "performers": [
     "irie-maffia"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -767,12 +1178,6 @@
    "key": "fatman-scoop",
    "performers": [
     "fatman-scoop"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -781,12 +1186,6 @@
    "key": "third-party",
    "performers": [
     "third-party"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -795,12 +1194,6 @@
    "key": "tujamo",
    "performers": [
     "tujamo"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -809,12 +1202,6 @@
    "key": "david-guetta",
    "performers": [
     "david-guetta"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:ursus-untold-arena"
-    }
    ]
   },
   {
@@ -823,12 +1210,6 @@
    "key": "paul-k",
    "performers": [
     "paul-k"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -837,12 +1218,6 @@
    "key": "nic-fanciulli",
    "performers": [
     "nic-fanciulli"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -851,12 +1226,6 @@
    "key": "john-digweed",
    "performers": [
     "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -865,12 +1234,6 @@
    "key": "maribou-state",
    "performers": [
     "maribou-state"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:the-labyrinth"
-    }
    ]
   },
   {
@@ -879,12 +1242,6 @@
    "key": "nightmares-on-wax",
    "performers": [
     "nightmares-on-wax"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -893,12 +1250,6 @@
    "key": "bondax",
    "performers": [
     "bondax"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -907,12 +1258,6 @@
    "key": "jeru-the-damaja",
    "performers": [
     "jeru-the-damaja"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -921,12 +1266,6 @@
    "key": "dj-premier",
    "performers": [
     "dj-premier"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:river-side"
-    }
    ]
   },
   {
@@ -935,38 +1274,1988 @@
    "key": "pendulum-dj-set-and-mc-verse",
    "performers": [
     "pendulum-dj-set-and-mc-verse"
-   ],
-   "appearances": [
-    {
-     "day": 4,
-     "stageId": "untold-2015:river-side"
-    }
+   ]
+  },
+  {
+   "id": "untold-2015:tamaka",
+   "name": "Tamaka",
+   "key": "tamaka",
+   "performers": [
+    "tamaka"
+   ]
+  },
+  {
+   "id": "untold-2015:ufe",
+   "name": "UFE",
+   "key": "ufe",
+   "performers": [
+    "ufe"
+   ]
+  },
+  {
+   "id": "untold-2015:nickodemus",
+   "name": "Nickodemus",
+   "key": "nickodemus",
+   "performers": [
+    "nickodemus"
+   ]
+  },
+  {
+   "id": "untold-2015:mr-woodnote-lil-rhys-and-eva-lazarus",
+   "name": "Mr. Woodnote, Lil Rhys & Eva Lazarus",
+   "key": "mr-woodnote-lil-rhys-and-eva-lazarus",
+   "performers": [
+    "mr-woodnote-lil-rhys-and-eva-lazarus"
+   ]
+  },
+  {
+   "id": "untold-2015:dj-silent-disciple",
+   "name": "DJ Silent Disciple",
+   "key": "dj-silent-disciple",
+   "performers": [
+    "dj-silent-disciple"
+   ]
+  },
+  {
+   "id": "untold-2015:overder",
+   "name": "Overder",
+   "key": "overder",
+   "performers": [
+    "overder"
+   ]
+  },
+  {
+   "id": "untold-2015:reasonandu",
+   "name": "Reasonandu",
+   "key": "reasonandu",
+   "performers": [
+    "reasonandu"
+   ]
+  },
+  {
+   "id": "untold-2015:a-walk-in-town",
+   "name": "A Walk in Town",
+   "key": "a-walk-in-town",
+   "performers": [
+    "a-walk-in-town"
+   ]
+  },
+  {
+   "id": "untold-2015:latam",
+   "name": "Latam",
+   "key": "latam",
+   "performers": [
+    "latam"
+   ]
+  },
+  {
+   "id": "untold-2015:akos",
+   "name": "Akos",
+   "key": "akos",
+   "performers": [
+    "akos"
+   ]
+  },
+  {
+   "id": "untold-2015:hijack",
+   "name": "Hijack",
+   "key": "hijack",
+   "performers": [
+    "hijack"
+   ]
+  },
+  {
+   "id": "untold-2015:borac",
+   "name": "Borac",
+   "key": "borac",
+   "performers": [
+    "borac"
+   ]
+  },
+  {
+   "id": "untold-2015:flvn",
+   "name": "FLVN",
+   "key": "flvn",
+   "performers": [
+    "flvn"
+   ]
+  },
+  {
+   "id": "untold-2015:mircea",
+   "name": "Mircea",
+   "key": "mircea",
+   "performers": [
+    "mircea"
+   ]
+  },
+  {
+   "id": "untold-2015:michael-t",
+   "name": "Michael T",
+   "key": "michael-t",
+   "performers": [
+    "michael-t"
+   ]
+  },
+  {
+   "id": "untold-2015:cdj",
+   "name": "CDJ",
+   "key": "cdj",
+   "performers": [
+    "cdj"
+   ]
+  },
+  {
+   "id": "untold-2015:claudio-lacosta",
+   "name": "Claudio Lacosta",
+   "key": "claudio-lacosta",
+   "performers": [
+    "claudio-lacosta"
+   ]
+  },
+  {
+   "id": "untold-2015:hunay",
+   "name": "Hunay",
+   "key": "hunay",
+   "performers": [
+    "hunay"
+   ]
+  },
+  {
+   "id": "untold-2015:blackie",
+   "name": "Blackie",
+   "key": "blackie",
+   "performers": [
+    "blackie"
+   ]
+  },
+  {
+   "id": "untold-2015:bery",
+   "name": "Bery",
+   "key": "bery",
+   "performers": [
+    "bery"
+   ]
+  },
+  {
+   "id": "untold-2015:mini",
+   "name": "Mini",
+   "key": "mini",
+   "performers": [
+    "mini"
+   ]
+  },
+  {
+   "id": "untold-2015:the-purple-dandies",
+   "name": "The Purple Dandies",
+   "key": "the-purple-dandies",
+   "performers": [
+    "the-purple-dandies"
+   ]
+  },
+  {
+   "id": "untold-2015:baby-elvis",
+   "name": "Baby Elvis",
+   "key": "baby-elvis",
+   "performers": [
+    "baby-elvis"
+   ]
+  },
+  {
+   "id": "untold-2015:times-of-need",
+   "name": "Times of Need",
+   "key": "times-of-need",
+   "performers": [
+    "times-of-need"
+   ]
+  },
+  {
+   "id": "untold-2015:mercedes-band",
+   "name": "Mercedes Band",
+   "key": "mercedes-band",
+   "performers": [
+    "mercedes-band"
+   ]
+  },
+  {
+   "id": "untold-2015:the-dream-diggers",
+   "name": "The Dream Diggers",
+   "key": "the-dream-diggers",
+   "performers": [
+    "the-dream-diggers"
+   ]
+  },
+  {
+   "id": "untold-2015:robin-and-the-backstabbers",
+   "name": "Robin and the Backstabbers",
+   "key": "robin-and-the-backstabbers",
+   "performers": [
+    "robin-and-the-backstabbers"
+   ]
+  },
+  {
+   "id": "untold-2015:altar",
+   "name": "Altar",
+   "key": "altar",
+   "performers": [
+    "altar"
+   ]
+  },
+  {
+   "id": "untold-2015:alternosfera",
+   "name": "Alternosfera",
+   "key": "alternosfera",
+   "performers": [
+    "alternosfera"
+   ]
+  },
+  {
+   "id": "untold-2015:culture-beat",
+   "name": "Culture Beat",
+   "key": "culture-beat",
+   "performers": [
+    "culture-beat"
+   ]
+  },
+  {
+   "id": "untold-2015:michael-calfan",
+   "name": "Michael Calfan",
+   "key": "michael-calfan",
+   "performers": [
+    "michael-calfan"
+   ]
+  },
+  {
+   "id": "untold-2015:radio-killer",
+   "name": "Radio Killer",
+   "key": "radio-killer",
+   "performers": [
+    "radio-killer"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:1800:suie-paparude",
+   "artistId": "untold-2015:suie-paparude",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:1915:tom-odell",
+   "artistId": "untold-2015:tom-odell",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "19:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:2045:duke-dumont",
+   "artistId": "untold-2015:duke-dumont",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:2215:fedde-le-grand",
+   "artistId": "untold-2015:fedde-le-grand",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "22:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:2345:dimitri-vegas-and-like-mike",
+   "artistId": "untold-2015:dimitri-vegas-and-like-mike",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "23:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:0115:atb",
+   "artistId": "untold-2015:atb",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "01:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:ursus-untold-arena:0240:lost-frequencies",
+   "artistId": "untold-2015:lost-frequencies",
+   "day": 1,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "02:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-labyrinth:0000:nu-zau",
+   "artistId": "untold-2015:nu-zau",
+   "day": 1,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-labyrinth:0200:dense-and-pika",
+   "artistId": "untold-2015:dense-and-pika",
+   "day": 1,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-labyrinth:0400:adam-beyer",
+   "artistId": "untold-2015:adam-beyer",
+   "day": 1,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-labyrinth:0600:alexandru-jijian",
+   "artistId": "untold-2015:alexandru-jijian",
+   "day": 1,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:river-side:1600:dj-oz",
+   "artistId": "untold-2015:dj-oz",
+   "day": 1,
+   "stageId": "untold-2015:river-side",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:river-side:1730:dj-snow-and-mc-agent",
+   "artistId": "untold-2015:dj-snow-and-mc-agent",
+   "day": 1,
+   "stageId": "untold-2015:river-side",
+   "start": "17:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:river-side:1830:p-money",
+   "artistId": "untold-2015:p-money",
+   "day": 1,
+   "stageId": "untold-2015:river-side",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:river-side:1945:the-bug-and-flow-dan",
+   "artistId": "untold-2015:the-bug-and-flow-dan",
+   "day": 1,
+   "stageId": "untold-2015:river-side",
+   "start": "19:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:river-side:2115:gramatik",
+   "artistId": "untold-2015:gramatik",
+   "day": 1,
+   "stageId": "untold-2015:river-side",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:river-side:2300:wilkinson",
+   "artistId": "untold-2015:wilkinson",
+   "day": 1,
+   "stageId": "untold-2015:river-side",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:1200:suhov",
+   "artistId": "untold-2015:suhov",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:1400:dubase",
+   "artistId": "untold-2015:dubase",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:1600:kosta",
+   "artistId": "untold-2015:kosta",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:1900:akua-naru",
+   "artistId": "untold-2015:akua-naru",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:2100:danaga",
+   "artistId": "untold-2015:danaga",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:2230:moonson-chvl",
+   "artistId": "untold-2015:moonson-chvl",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:0100:chuck-boris",
+   "artistId": "untold-2015:chuck-boris",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-forest:0300:logical-elements",
+   "artistId": "untold-2015:logical-elements",
+   "day": 1,
+   "stageId": "untold-2015:the-forest",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:1200:mike-husher",
+   "artistId": "untold-2015:mike-husher",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:1400:andrew-case",
+   "artistId": "untold-2015:andrew-case",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:1600:mendez",
+   "artistId": "untold-2015:mendez",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:1800:mentaal",
+   "artistId": "untold-2015:mentaal",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:2100:paul-damixie",
+   "artistId": "untold-2015:paul-damixie",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:0000:manuel-riva",
+   "artistId": "untold-2015:manuel-riva",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:0200:carlos",
+   "artistId": "untold-2015:carlos",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:0400:liquid",
+   "artistId": "untold-2015:liquid",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-sound-of-town:0700:mathei",
+   "artistId": "untold-2015:mathei",
+   "day": 1,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:1600:new-proscenium",
+   "artistId": "untold-2015:new-proscenium",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:1640:konthrast",
+   "artistId": "untold-2015:konthrast",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:1720:ares",
+   "artistId": "untold-2015:ares",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "17:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:1800:altfive",
+   "artistId": "untold-2015:altfive",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:1910:rattlejack",
+   "artistId": "untold-2015:rattlejack",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:1950:elyon",
+   "artistId": "untold-2015:elyon",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:2045:costi-camarasan-band",
+   "artistId": "untold-2015:costi-camarasan-band",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:2130:crowd-control",
+   "artistId": "untold-2015:crowd-control",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:the-citadel:2230:changing-skins",
+   "artistId": "untold-2015:changing-skins",
+   "day": 1,
+   "stageId": "untold-2015:the-citadel",
+   "start": "22:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:1800:marwan",
+   "artistId": "untold-2015:marwan",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:1900:raku",
+   "artistId": "untold-2015:raku",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:2010:gentleman",
+   "artistId": "untold-2015:gentleman",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "20:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:2210:subcarpati",
+   "artistId": "untold-2015:subcarpati",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "22:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:2350:cazzette",
+   "artistId": "untold-2015:cazzette",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "23:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:0130:avicii",
+   "artistId": "untold-2015:avicii",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "01:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:ursus-untold-arena:0305:aronchupa",
+   "artistId": "untold-2015:aronchupa",
+   "day": 2,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "03:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-labyrinth:0000:parra-for-cuva-and-marwan",
+   "artistId": "untold-2015:parra-for-cuva-and-marwan",
+   "day": 2,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-labyrinth:0300:sasha",
+   "artistId": "untold-2015:sasha",
+   "day": 2,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-labyrinth:0500:lee-burridge",
+   "artistId": "untold-2015:lee-burridge",
+   "day": 2,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "05:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-labyrinth:0700:pedestrian",
+   "artistId": "untold-2015:pedestrian",
+   "day": 2,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:river-side:1600:star-slinger",
+   "artistId": "untold-2015:star-slinger",
+   "day": 2,
+   "stageId": "untold-2015:river-side",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:river-side:1800:moods",
+   "artistId": "untold-2015:moods",
+   "day": 2,
+   "stageId": "untold-2015:river-side",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:river-side:2000:onra",
+   "artistId": "untold-2015:onra",
+   "day": 2,
+   "stageId": "untold-2015:river-side",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:river-side:2130:foreign-beggars",
+   "artistId": "untold-2015:foreign-beggars",
+   "day": 2,
+   "stageId": "untold-2015:river-side",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:river-side:2245:andy-c-and-mc-2shy",
+   "artistId": "untold-2015:andy-c-and-mc-2shy",
+   "day": 2,
+   "stageId": "untold-2015:river-side",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:1200:digital-selekta",
+   "artistId": "untold-2015:digital-selekta",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:1400:mighty-boogie",
+   "artistId": "untold-2015:mighty-boogie",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:1600:zen-baboon",
+   "artistId": "untold-2015:zen-baboon",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:1800:nopame",
+   "artistId": "untold-2015:nopame",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:1930:club-des-belugas",
+   "artistId": "untold-2015:club-des-belugas",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:2115:shivanam-band",
+   "artistId": "untold-2015:shivanam-band",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "21:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:2315:i-one",
+   "artistId": "untold-2015:i-one",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:0115:raman",
+   "artistId": "untold-2015:raman",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "01:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-forest:0300:mano",
+   "artistId": "untold-2015:mano",
+   "day": 2,
+   "stageId": "untold-2015:the-forest",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sunny-stage:1000:lazarica",
+   "artistId": "untold-2015:lazarica",
+   "day": 2,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "10:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sunny-stage:1200:dodo",
+   "artistId": "untold-2015:dodo",
+   "day": 2,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sunny-stage:1400:ndj",
+   "artistId": "untold-2015:ndj",
+   "day": 2,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sunny-stage:1600:dj-snow",
+   "artistId": "untold-2015:dj-snow",
+   "day": 2,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:1200:mike-iova-b2b-phil",
+   "artistId": "untold-2015:mike-iova-b2b-phil",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:1400:iulian-florea",
+   "artistId": "untold-2015:iulian-florea",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:1600:adrian-pelin-and-aurik",
+   "artistId": "untold-2015:adrian-pelin-and-aurik",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:1800:bite-your-lips",
+   "artistId": "untold-2015:bite-your-lips",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:2000:yan-russ",
+   "artistId": "untold-2015:yan-russ",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:2200:mihai-v",
+   "artistId": "untold-2015:mihai-v",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:0200:boddo",
+   "artistId": "untold-2015:boddo",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-sound-of-town:0600:kristall",
+   "artistId": "untold-2015:kristall",
+   "day": 2,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:1540:face-today",
+   "artistId": "untold-2015:face-today",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "15:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:1620:the-glass-fish",
+   "artistId": "untold-2015:the-glass-fish",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:1710:black-diamond",
+   "artistId": "untold-2015:black-diamond",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "17:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:1750:n-o-r",
+   "artistId": "untold-2015:n-o-r",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "17:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:1910:autumn-hotel",
+   "artistId": "untold-2015:autumn-hotel",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:1955:satellites",
+   "artistId": "untold-2015:satellites",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:2040:luna-amara",
+   "artistId": "untold-2015:luna-amara",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "20:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:2140:the-mono-jacks",
+   "artistId": "untold-2015:the-mono-jacks",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "21:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:the-citadel:2235:trooper",
+   "artistId": "untold-2015:trooper",
+   "day": 2,
+   "stageId": "untold-2015:the-citadel",
+   "start": "22:35",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d2:retro-stage:0000:boney-m",
+   "artistId": "untold-2015:boney-m",
+   "day": 2,
+   "stageId": "untold-2015:retro-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:ursus-untold-arena:1800:moonlight-breakfast",
+   "artistId": "untold-2015:moonlight-breakfast",
+   "day": 3,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:ursus-untold-arena:1910:patrice",
+   "artistId": "untold-2015:patrice",
+   "day": 3,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "19:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:ursus-untold-arena:2110:john-newman",
+   "artistId": "untold-2015:john-newman",
+   "day": 3,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "21:10",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:ursus-untold-arena:2255:tinie-tempah",
+   "artistId": "untold-2015:tinie-tempah",
+   "day": 3,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "22:55",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:ursus-untold-arena:0005:sunnery-james-and-ryan-marciano",
+   "artistId": "untold-2015:sunnery-james-and-ryan-marciano",
+   "day": 3,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "00:05",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:ursus-untold-arena:0145:armin-van-buuren",
+   "artistId": "untold-2015:armin-van-buuren",
+   "day": 3,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "01:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-labyrinth:0000:virgil",
+   "artistId": "untold-2015:virgil",
+   "day": 3,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-labyrinth:0200:sharam",
+   "artistId": "untold-2015:sharam",
+   "day": 3,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-labyrinth:0400:satoshi-tomiie",
+   "artistId": "untold-2015:satoshi-tomiie",
+   "day": 3,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-labyrinth:0600:livio-and-roby",
+   "artistId": "untold-2015:livio-and-roby",
+   "day": 3,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:river-side:1600:mr-goju",
+   "artistId": "untold-2015:mr-goju",
+   "day": 3,
+   "stageId": "untold-2015:river-side",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:river-side:1800:crazy-p",
+   "artistId": "untold-2015:crazy-p",
+   "day": 3,
+   "stageId": "untold-2015:river-side",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:river-side:2000:marwan",
+   "artistId": "untold-2015:marwan",
+   "day": 3,
+   "stageId": "untold-2015:river-side",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:river-side:2130:argatu",
+   "artistId": "untold-2015:argatu",
+   "day": 3,
+   "stageId": "untold-2015:river-side",
+   "start": "21:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:river-side:2300:mala",
+   "artistId": "untold-2015:mala",
+   "day": 3,
+   "stageId": "untold-2015:river-side",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:1200:candcum",
+   "artistId": "untold-2015:candcum",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:1330:jaheyo",
+   "artistId": "untold-2015:jaheyo",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "13:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:1500:injektah",
+   "artistId": "untold-2015:injektah",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "15:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:1700:silent-strike",
+   "artistId": "untold-2015:silent-strike",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "17:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:1815:marian-preda",
+   "artistId": "untold-2015:marian-preda",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "18:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:1930:alexandrina",
+   "artistId": "untold-2015:alexandrina",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:2045:man-of-no-ego",
+   "artistId": "untold-2015:man-of-no-ego",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:2245:7th-sphere",
+   "artistId": "untold-2015:7th-sphere",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:0115:metamorphosis",
+   "artistId": "untold-2015:metamorphosis",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "01:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-forest:0315:saranankara-project",
+   "artistId": "untold-2015:saranankara-project",
+   "day": 3,
+   "stageId": "untold-2015:the-forest",
+   "start": "03:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sunny-stage:1000:digital-love",
+   "artistId": "untold-2015:digital-love",
+   "day": 3,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "10:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sunny-stage:1200:seme",
+   "artistId": "untold-2015:seme",
+   "day": 3,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sunny-stage:1400:highroller",
+   "artistId": "untold-2015:highroller",
+   "day": 3,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sunny-stage:1600:dj-angel",
+   "artistId": "untold-2015:dj-angel",
+   "day": 3,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:1200:xael",
+   "artistId": "untold-2015:xael",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:1400:dj-vice",
+   "artistId": "untold-2015:dj-vice",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:1600:dj-bigda",
+   "artistId": "untold-2015:dj-bigda",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:1800:gruuv-elements",
+   "artistId": "untold-2015:gruuv-elements",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:2000:sunset-eye",
+   "artistId": "untold-2015:sunset-eye",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:2330:alex-tripon",
+   "artistId": "untold-2015:alex-tripon",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "23:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:0300:george",
+   "artistId": "untold-2015:george",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-sound-of-town:0700:moshu",
+   "artistId": "untold-2015:moshu",
+   "day": 3,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:1600:mere",
+   "artistId": "untold-2015:mere",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:1645:red-magnetic",
+   "artistId": "untold-2015:red-magnetic",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:1750:temple-invisible",
+   "artistId": "untold-2015:temple-invisible",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "17:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:1900:masterpiece",
+   "artistId": "untold-2015:masterpiece",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:1950:toulouse-lautrec",
+   "artistId": "untold-2015:toulouse-lautrec",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:2040:les-elephants-bizarres",
+   "artistId": "untold-2015:les-elephants-bizarres",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "20:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:2140:grimus",
+   "artistId": "untold-2015:grimus",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "21:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:the-citadel:2240:travka",
+   "artistId": "untold-2015:travka",
+   "day": 3,
+   "stageId": "untold-2015:the-citadel",
+   "start": "22:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:retro-stage:2200:loren",
+   "artistId": "untold-2015:loren",
+   "day": 3,
+   "stageId": "untold-2015:retro-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:retro-stage:0000:east-17",
+   "artistId": "untold-2015:east-17",
+   "day": 3,
+   "stageId": "untold-2015:retro-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d3:retro-stage:0200:loren",
+   "artistId": "untold-2015:loren",
+   "day": 3,
+   "stageId": "untold-2015:retro-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:ursus-untold-arena:1800:golan",
+   "artistId": "untold-2015:golan",
+   "day": 4,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:ursus-untold-arena:1930:irie-maffia",
+   "artistId": "untold-2015:irie-maffia",
+   "day": 4,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "19:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:ursus-untold-arena:2045:fatman-scoop",
+   "artistId": "untold-2015:fatman-scoop",
+   "day": 4,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "20:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:ursus-untold-arena:2120:third-party",
+   "artistId": "untold-2015:third-party",
+   "day": 4,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "21:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:ursus-untold-arena:2315:tujamo",
+   "artistId": "untold-2015:tujamo",
+   "day": 4,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:ursus-untold-arena:0100:david-guetta",
+   "artistId": "untold-2015:david-guetta",
+   "day": 4,
+   "stageId": "untold-2015:ursus-untold-arena",
+   "start": "01:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-labyrinth:0000:paul-k",
+   "artistId": "untold-2015:paul-k",
+   "day": 4,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-labyrinth:0200:nic-fanciulli",
+   "artistId": "untold-2015:nic-fanciulli",
+   "day": 4,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-labyrinth:0400:john-digweed",
+   "artistId": "untold-2015:john-digweed",
+   "day": 4,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "04:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-labyrinth:0600:maribou-state",
+   "artistId": "untold-2015:maribou-state",
+   "day": 4,
+   "stageId": "untold-2015:the-labyrinth",
+   "start": "06:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:river-side:1600:nightmares-on-wax",
+   "artistId": "untold-2015:nightmares-on-wax",
+   "day": 4,
+   "stageId": "untold-2015:river-side",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:river-side:1830:bondax",
+   "artistId": "untold-2015:bondax",
+   "day": 4,
+   "stageId": "untold-2015:river-side",
+   "start": "18:30",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:river-side:2000:jeru-the-damaja",
+   "artistId": "untold-2015:jeru-the-damaja",
+   "day": 4,
+   "stageId": "untold-2015:river-side",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:river-side:2100:dj-premier",
+   "artistId": "untold-2015:dj-premier",
+   "day": 4,
+   "stageId": "untold-2015:river-side",
+   "start": "21:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:river-side:2245:pendulum-dj-set-and-mc-verse",
+   "artistId": "untold-2015:pendulum-dj-set-and-mc-verse",
+   "day": 4,
+   "stageId": "untold-2015:river-side",
+   "start": "22:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:1200:tamaka",
+   "artistId": "untold-2015:tamaka",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:1400:ufe",
+   "artistId": "untold-2015:ufe",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:1600:nickodemus",
+   "artistId": "untold-2015:nickodemus",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:1900:mr-woodnote-lil-rhys-and-eva-lazarus",
+   "artistId": "untold-2015:mr-woodnote-lil-rhys-and-eva-lazarus",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:2015:dj-silent-disciple",
+   "artistId": "untold-2015:dj-silent-disciple",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "20:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:2145:overder",
+   "artistId": "untold-2015:overder",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "21:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:2315:reasonandu",
+   "artistId": "untold-2015:reasonandu",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "23:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:0045:a-walk-in-town",
+   "artistId": "untold-2015:a-walk-in-town",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "00:45",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-forest:0315:latam",
+   "artistId": "untold-2015:latam",
+   "day": 4,
+   "stageId": "untold-2015:the-forest",
+   "start": "03:15",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sunny-stage:1000:akos",
+   "artistId": "untold-2015:akos",
+   "day": 4,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "10:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sunny-stage:1200:hijack",
+   "artistId": "untold-2015:hijack",
+   "day": 4,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sunny-stage:1400:borac",
+   "artistId": "untold-2015:borac",
+   "day": 4,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sunny-stage:1600:flvn",
+   "artistId": "untold-2015:flvn",
+   "day": 4,
+   "stageId": "untold-2015:the-sunny-stage",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:1200:mircea",
+   "artistId": "untold-2015:mircea",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "12:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:1400:michael-t",
+   "artistId": "untold-2015:michael-t",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "14:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:1600:cdj",
+   "artistId": "untold-2015:cdj",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:1800:claudio-lacosta",
+   "artistId": "untold-2015:claudio-lacosta",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "18:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:2000:hunay",
+   "artistId": "untold-2015:hunay",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "20:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:2300:blackie",
+   "artistId": "untold-2015:blackie",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "23:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:0300:bery",
+   "artistId": "untold-2015:bery",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "03:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-sound-of-town:0700:mini",
+   "artistId": "untold-2015:mini",
+   "day": 4,
+   "stageId": "untold-2015:the-sound-of-town",
+   "start": "07:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:1600:the-purple-dandies",
+   "artistId": "untold-2015:the-purple-dandies",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:1640:baby-elvis",
+   "artistId": "untold-2015:baby-elvis",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "16:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:1720:times-of-need",
+   "artistId": "untold-2015:times-of-need",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "17:20",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:1900:mercedes-band",
+   "artistId": "untold-2015:mercedes-band",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:1950:the-dream-diggers",
+   "artistId": "untold-2015:the-dream-diggers",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "19:50",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:2040:robin-and-the-backstabbers",
+   "artistId": "untold-2015:robin-and-the-backstabbers",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "20:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:2140:altar",
+   "artistId": "untold-2015:altar",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "21:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:the-citadel:2240:alternosfera",
+   "artistId": "untold-2015:alternosfera",
+   "day": 4,
+   "stageId": "untold-2015:the-citadel",
+   "start": "22:40",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:retro-stage:2200:loren",
+   "artistId": "untold-2015:loren",
+   "day": 4,
+   "stageId": "untold-2015:retro-stage",
+   "start": "22:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:retro-stage:0000:culture-beat",
+   "artistId": "untold-2015:culture-beat",
+   "day": 4,
+   "stageId": "untold-2015:retro-stage",
+   "start": "00:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d4:retro-stage:0200:loren",
+   "artistId": "untold-2015:loren",
+   "day": 4,
+   "stageId": "untold-2015:retro-stage",
+   "start": "02:00",
+   "end": null,
+   "openEnd": true
+  },
+  {
+   "id": "untold-2015:d1:no-set-time-found:billed:michael-calfan",
+   "artistId": "untold-2015:michael-calfan",
+   "day": 1,
+   "stageId": "untold-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "untold-2015:d3:no-set-time-found:billed:radio-killer",
+   "artistId": "untold-2015:radio-killer",
+   "day": 3,
+   "stageId": "untold-2015:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
-   "site": "infomusic.ro",
-   "url": "https://www.infomusic.ro/agenda/untold-festival-2015/",
-   "title": "UNTOLD FESTIVAL 2015",
-   "publisher": "InfoMusic",
-   "fetchedAt": "2026-11-27",
-   "fetchedVia": "exa",
-   "scope": "partial",
-   "sha256": "87f357be19ec409946d66011110c8119f77fea2d809882d94816bd5b75fca74e",
-   "bytes": 4114
+   "site": "gherlainfo.ro",
+   "url": "https://gherlainfo.ro/incepe-untold-la-cluj-prima-zi-cu-suie-paparude-dimitri-vegas-si-atb-vezi-atractiile-zilei/",
+   "title": "Incepe UNTOLD la Cluj. Prima zi, cu Suie Paparude, Dimitri Vegas si ATB. Vezi atractiile zilei",
+   "publisher": "Gherla Info",
+   "published": "2015-07-30",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
+   "scope": "full",
+   "sha256": "ca9efe92509c35ebf2120306e2d115ddc7699de2efe1d8b51105c397427d7f7c",
+   "bytes": 11073
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.infomusic.ro/agenda/untold-festival-2015/",
-    "fetchedAt": "2026-11-27",
-    "sha256": "87f357be19ec409946d66011110c8119f77fea2d809882d94816bd5b75fca74e"
+    "page": "schedule",
+    "url": "https://gherlainfo.ro/incepe-untold-la-cluj-prima-zi-cu-suie-paparude-dimitri-vegas-si-atb-vezi-atractiile-zilei/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "ca9efe92509c35ebf2120306e2d115ddc7699de2efe1d8b51105c397427d7f7c"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "infomusic.ro",
+    "url": "https://www.infomusic.ro/agenda/untold-festival-2015/",
+    "title": "UNTOLD FESTIVAL 2015",
+    "publisher": "InfoMusic",
+    "fetchedAt": "2026-11-27",
+    "fetchedVia": "exa",
+    "scope": "partial",
+    "sha256": "87f357be19ec409946d66011110c8119f77fea2d809882d94816bd5b75fca74e",
+    "bytes": 4114
+   },
+   "acts": 2
+  }
  }
 }

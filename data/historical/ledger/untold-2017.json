@@ -1,26 +1,25 @@
 {
   "id": "untold-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "gherlainfo.ro",
-    "url": "https://gherlainfo.ro/a-aparut-programul-untold-2017-pe-zile/",
-    "title": "A apărut programul Untold 2017 PE ZILE. La Familia şi Grasu XXL pe afiş",
-    "publisher": "Gherla INFO",
-    "published": "2017-06-21",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "84c2f9d8e599eb88a6bcf1cea8d77f472f159a4b4aa2333f79280b877a3c54f4",
-    "bytes": 2356
+    "site": "iconcert.ro",
+    "url": "https://www.iconcert.ro/event/untold-festival-2017",
+    "title": "Program concerte UNTOLD Festival 2017",
+    "publisher": "iConcert.ro",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "062c85741fb5aee7815a8c30401ad4defbe2ff1a2fa87ec1061fb52c9f770c4a",
+    "bytes": 5784
   },
   "printed": {
     "days": {
-      "1": "JOI",
-      "2": "VINERI",
-      "3": "SÂMBĂTĂ",
-      "4": "DUMINICĂ"
+      "1": "Joi, 3 august",
+      "2": "Vineri, 4 august",
+      "3": "Sâmbătă, 5 august",
+      "4": "Duminică, 6 august"
     }
   },
   "datesFrom": {
@@ -32,11 +31,21 @@
     "evidence": "https://adevarul.ro/stiri-locale/cluj-napoca/untold-2017-in-cifrele-oficiale-peste-330000-de-1802630.html",
     "published": "2017-08-07"
   },
-  "note": "The headline names per day from the organisers' day-by-day announcement of 21 June 2017, each day ending \"plus many others\"; stages, smaller acts and later changes are not shown. Text saved from the search result's excerpt of the article.",
+  "note": "The page prints start times only.",
   "verified": {
-    "billings": 33,
-    "inSourceText": true
+    "billings": 235,
+    "inSourceText": true,
+    "sets": 237
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Stage",
+    "Galaxy by Telekom",
+    "DayDreaming by Kaufland",
+    "Forest by BT Live",
+    "Alchemy by Absolut",
+    "Summerhouse Stage",
+    "Elements by Ursus",
+    "Origin Stage"
+  ],
   "dropped": []
 }

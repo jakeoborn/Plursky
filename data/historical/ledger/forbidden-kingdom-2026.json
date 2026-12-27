@@ -1,22 +1,24 @@
 {
   "id": "forbidden-kingdom-2026",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "orlandoshine.com",
-    "url": "https://orlandoshine.com/forbidden-kingdom-dropped-the-full-lineup-for-its-april-25-26-fest-at-central-florida-fairgrounds/",
-    "title": "Forbidden Kingdom dropped the full lineup for its April 25-26 fest at Central Florida Fairgrounds",
-    "publisher": "Orlando Shine",
-    "published": "2026-04-16",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "site": "festivaldust.com",
+    "url": "https://www.festivaldust.com/festivals/forbidden-kingdom-2026-orlandofl/lineup",
+    "title": "Forbidden Kingdom 2026 Lineup, Set Times & Schedule | Festival Dust",
+    "publisher": "Festival Dust",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "da1e46f35dba7cdcf3ab72c3412694fa33c1e585fc84b93e5f4793b3e2449015",
-    "bytes": 1990
+    "sha256": "9fc8496fcc47c76f013c8105114f0bbbf5465f426fd34c71b48744c6315cf20a",
+    "bytes": 3654
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Apr 25th",
+      "2": "Apr 26th"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +29,27 @@
     "evidence": "https://edmmaniac.com/festival-report-card-forbidden-kingdom-2026/",
     "published": "2026-04-30"
   },
-  "note": "Orlando Shine's report of the complete A-Z lineup on 16 April 2026, with the phase-two additions it names in the same article; it prints no days, and later changes are not shown. The Discovery Project slot is left out under a standing ruling.",
+  "note": "The page lists each act with its stage, day and time. The Masquerade, on the April lineup, is not on it.",
   "verified": {
-    "billings": 64,
-    "inSourceText": true
+    "billings": 66,
+    "inSourceText": true,
+    "sets": 66
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "The Crystal Spire",
+    "The Dragon's Lair",
+    "The Forbidden Realm",
+    "The Mystic Garden"
+  ],
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "The Forbidden Realm",
+      "start": "14:00",
+      "end": "14:40",
+      "billing": "Discovery Project",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }

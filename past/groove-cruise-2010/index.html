@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -152,7 +177,7 @@
   <span class="stamp">Past edition</span>
   <h1>Groove Cruise Miami 2010</h1>
   <p class="meta">Jan 29 – Feb 1, 2010 · PortMiami</p>
-  <p class="intro">Groove Cruise Miami 2010 lineup: 13 acts at PortMiami, Jan 29 – Feb 1, 2010. The lineup is from mvremix.com. Set times were not verified for this edition.</p>
+  <p class="intro">Groove Cruise Miami 2010 lineup: 13 acts at PortMiami, Jan 29 – Feb 1, 2010, with <a href="/artists/benny-benassi/">Benny Benassi</a>, Boris and <a href="/artists/manufactured-superstars/">Manufactured Superstars</a>. The lineup is from mvremix.com. Set times were not verified for this edition.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=groove-cruise-2010">Open Groove Cruise Miami 2010 in Plursky</a><a class="btn ghost" href="/f/groove-cruise-2027/">Groove Cruise Miami 2027</a></div>
 </div></div>
 <div class="wrap">
@@ -162,7 +187,7 @@
     <ul class="acts">
       <li>Anthony Attala</li>
       <li><a href="/artists/benny-benassi/">Benny Benassi</a></li>
-      <li>Boris<span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2024</span></li>
+      <li>Boris<span class="also">Also here 2011–2016, 2024</span></li>
       <li><a href="/artists/cato-k/">Cato K</a><span class="also">Also here 2015</span></li>
       <li>Greg Bauer<span class="also">Also here 2012</span></li>
       <li>Kalendr<span class="also">Also here 2012, 2015</span></li>
@@ -179,7 +204,7 @@
     <h2 id="regs-h">Regulars on the 2010 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Groove Cruise Miami in Plursky's archive.</p>
     <ul class="regs">
-      <li>Boris <span class="note">8 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2024</span></li>
+      <li>Boris <span class="note">8 years: 2010–2016, 2024</span></li>
       <li>Shannon Williams <span class="note">6 years: 2010, 2012, 2019, 2022, 2024, 2025</span></li>
       <li><a href="/artists/sydney-blu/">Sydney Blu</a> <span class="note">5 years: 2010, 2012, 2013, 2015, 2016</span></li>
       <li>Louis Dee <span class="note">4 years: 2010, 2012, 2016, 2022</span></li>
@@ -210,10 +235,11 @@
       <li><a href="/?tab=past&amp;edition=groove-cruise-2011">2011</a></li>
       <li><strong aria-current="page">2010</strong></li>
     </ul>
+    <p class="shared"><strong>1 of the 13 acts</strong> is on the <a href="/?tab=past&amp;edition=groove-cruise-2011">2011 bill</a> too: Boris.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from mvremix.com. Set times were not verified for this edition. Source read 2026-12-02.</p>
+    <p class="note">The lineup is from mvremix.com. Set times were not verified for this edition.</p>
     <ul class="src">
       <li><a href="https://mvremix.com/urban_blogs/2009/10/19/grammy-award-winner-benny-benassi-confirmed-to-join-15-djs-for-january-2010-miami-groove-cruise-to-the-bahamas-on-norwegian-sky/" rel="nofollow noopener">GRAMMY AWARD WINNER, BENNY BENASSI, CONFIRMED TO JOIN 15 DJs FOR JANUARY 2010 MIAMI GROOVE CRUISE TO THE BAHAMAS ON NORWEGIAN SKY</a></li>
     </ul>
@@ -221,7 +247,7 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

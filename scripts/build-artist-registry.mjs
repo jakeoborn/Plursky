@@ -42,6 +42,7 @@
 //   display / notAnAct as in the spec. merge / split / project are not built:
 //            an entry there throws instead of being silently ignored.
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { dropReason } from './historical/editions.mjs';
 import { listedEdition, filingSource, fanFilable } from './historical/build-editions.mjs';
@@ -504,5 +505,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     for (const [f, v] of Object.entries(files)) writeFileSync(`${OUT}/${f}`, text(v));
     for (const [f, t] of Object.entries(compact)) writeFileSync(`${OUT}/${f}`, t);
     console.log(`[artists] ${out.counts.rows} rows → ${out.counts.billings} billings (${out.counts.ruled} by ruling), ${out.counts.artists} artists, ${out.counts.review} in review (${out.counts.pending} pending, ${out.counts.unruled} unruled), ${out.counts.excluded} excluded`);
+    // /first/ reads the same careers, so it is rebuilt with them.
+    execFileSync(process.execPath, [`${ROOT}/scripts/gen-saw-first.mjs`], { stdio: 'inherit' });
   }
 }

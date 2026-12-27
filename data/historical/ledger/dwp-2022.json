@@ -1,25 +1,25 @@
 {
   "id": "dwp-2022",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "cnnindonesia.com",
-    "url": "https://www.cnnindonesia.com/hiburan/20221111151459-227-872572/daftar-line-up-djakarta-warehouse-project-2022-zedd-hingga-dj-snake",
-    "title": "Daftar Line-Up Djakarta Warehouse Project 2022, Zedd hingga DJ Snake",
-    "publisher": "CNN Indonesia",
-    "published": "2022-11-11",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "superapps.kompas.com",
+    "url": "https://superapps.kompas.com/read/4822577/rundown-acara-djakarta-warehouse-project-2022-ada-line-up-baru-di-hari-ketiga",
+    "title": "Rundown Acara Djakarta Warehouse Project 2022, Ada Line Up Baru di Hari Ketiga",
+    "publisher": "TribunTravel",
+    "published": "2022-12-09",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "c703ce80a27614c6636b4e87d1811100b6a418e34f8f821dd46851f7471d8f39",
-    "bytes": 1786
+    "sha256": "586fc21db178ddf450f45f1453ee7e83ec1421808d5779f1ef008d8a2e6d4783",
+    "bytes": 3450
   },
   "printed": {
     "days": {
-      "1": "Day 1 (9 Desember)",
-      "2": "Day 2 (10 Desember)",
-      "3": "Day 3 (11 Desember)"
+      "1": "Hari ke-1",
+      "2": "Hari ke-2",
+      "3": "Hari ke-3"
     }
   },
   "datesFrom": {
@@ -31,11 +31,62 @@
     "evidence": "https://indonesiaexpat.id/lifestyle/arts-entertainment/fondly-party-with-djakarta-warehouse-projects-return/",
     "published": "2023-01-10"
   },
-  "note": "The full daily lineup (in Indonesian) as announced a month before; a few names run together in the article and are read apart (Shiba San / Chace, Whethan / the Barong Family showcase acts, W.W / Aoy), and later changes are not shown.",
-  "verified": {
-    "billings": 44,
-    "inSourceText": true
+  "note": "Start times only.",
+  "billingSpellings": {
+    "Nevro": "Nervo",
+    "Cedris Gervais": "Cedric Gervais"
   },
-  "stageOrder": [],
-  "dropped": []
+  "billingSpellingsWhy": "Two names are misprinted on the timetable; the lineup prints them in full.",
+  "billedWithoutTime": {
+    "why": "The timetable does not print this act, which the lineup billed.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "cnnindonesia.com",
+        "url": "https://www.cnnindonesia.com/hiburan/20221111151459-227-872572/daftar-line-up-djakarta-warehouse-project-2022-zedd-hingga-dj-snake",
+        "title": "Daftar Line-Up Djakarta Warehouse Project 2022, Zedd hingga DJ Snake",
+        "publisher": "CNN Indonesia",
+        "published": "2022-11-11",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "c703ce80a27614c6636b4e87d1811100b6a418e34f8f821dd46851f7471d8f39",
+        "bytes": 1786
+      },
+      "dates": "2022-12-09..2022-12-11",
+      "sheetSha256": "fe05aee825c2d9d2d5b4114c2e603b112af17f13e64b985467567a321db0566a"
+    },
+    "acts": [
+      {
+        "billing": "Anfisa Letyago",
+        "day": 1
+      },
+      {
+        "billing": "Regard",
+        "day": 3
+      }
+    ]
+  },
+  "verified": {
+    "billings": 50,
+    "inSourceText": true,
+    "sets": 50
+  },
+  "stageOrder": [
+    "Garuda Land Stage",
+    "Cosmic Station Stage",
+    "The Darker Side Stage",
+    "No set time found"
+  ],
+  "dropped": [
+    {
+      "day": 3,
+      "stage": "No set time found",
+      "start": "",
+      "end": null,
+      "billing": "Regard",
+      "category": "did-not-play",
+      "reason": "Regard could not come: the article that prints the timetable says Autograf took the slot."
+    }
+  ]
 }

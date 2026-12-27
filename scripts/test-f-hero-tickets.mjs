@@ -21,9 +21,9 @@ for (const id of readdirSync(join(ROOT, "f"))) {
   if (!existsSync(p)) continue;
   pages++;
   const html = readFileSync(p, "utf8");
-  const facts = [...html.matchAll(/<a href="([^"]+)" rel="noopener">Official tickets<\/a>/g)].map(m => m[1]);
+  const facts = [...html.matchAll(/<a href="([^"]+)" rel="noopener" data-plk-ticket="official">Official tickets<\/a>/g)].map(m => m[1]);
   const go = html.match(/<p class="go">([\s\S]*?)<\/p>/)?.[1] || "";
-  const hero = [...go.matchAll(/<a class="btn" href="([^"]+)" rel="noopener" data-hero-tickets>Official tickets<\/a>/g)].map(m => m[1]);
+  const hero = [...go.matchAll(/<a class="btn" href="([^"]+)" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets<\/a>/g)].map(m => m[1]);
   const past = /^<span class="chip chip-past">/.test(html.match(/<p class="meta">(.*)/)?.[1] || ""); // the page's own status: the FIRST meta line (later ones are past-edition cards)
   if (facts.length) withTix++;
   if (past && (facts.length || hero.length)) bad(`${id}: a past page links tickets`);

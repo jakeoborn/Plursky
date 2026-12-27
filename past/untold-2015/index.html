@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Untold 2015 Lineup · Plursky</title>
-<meta name="description" content="Untold 2015 lineup: 64 acts at Cluj Arena, Jul 30 – Aug 2, 2015, with Adam Beyer, Armin Van Buuren and David Guetta.">
+<title>Untold 2015 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Untold 2015 set times: 185 sets on 8 stages at Cluj Arena, Jul 30 – Aug 2, 2015. Every day and stage, with Adam Beyer, Armin Van Buuren and David Guetta.">
 <link rel="canonical" href="https://plursky.com/past/untold-2015/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Untold 2015 Lineup · Plursky">
-<meta property="og:description" content="Untold 2015 lineup: 64 acts at Cluj Arena, Jul 30 – Aug 2, 2015, with Adam Beyer, Armin Van Buuren and David Guetta.">
+<meta property="og:title" content="Untold 2015 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Untold 2015 set times: 185 sets on 8 stages at Cluj Arena, Jul 30 – Aug 2, 2015. Every day and stage, with Adam Beyer, Armin Van Buuren and David Guetta.">
 <meta property="og:url" content="https://plursky.com/past/untold-2015/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,7 +103,7 @@
     "@type": "MusicEvent",
     "name": "Untold 2015",
     "url": "https://plursky.com/past/untold-2015/",
-    "description": "Untold 2015 lineup: 64 acts at Cluj Arena, Jul 30 – Aug 2, 2015, with Adam Beyer, Armin Van Buuren and David Guetta.",
+    "description": "Untold 2015 set times: 185 sets on 8 stages at Cluj Arena, Jul 30 – Aug 2, 2015. Every day and stage, with Adam Beyer, Armin Van Buuren and David Guetta.",
     "startDate": "2015-07-30",
     "endDate": "2015-08-02",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -101,11 +126,59 @@
       },
       {
         "@type": "PerformingGroup",
+        "name": "7th Sphere"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "A Walk in Town"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Adrian Pelin & Aurik"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Akos"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Akua Naru"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Alex Tripon"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Alexandrina"
+      },
+      {
+        "@type": "PerformingGroup",
         "name": "Alexandru Jijian"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Andy C & MC 2SHY"
+        "name": "Altar"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Alternosfera"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Altfive"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Andrew Case"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Andy C & MC 2Shy"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Ares"
       },
       {
         "@type": "PerformingGroup",
@@ -121,71 +194,23 @@
       },
       {
         "@type": "PerformingGroup",
+        "name": "Autumn Hotel"
+      },
+      {
+        "@type": "PerformingGroup",
         "name": "Avicii"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Bondax"
+        "name": "Baby Elvis"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Cazzette"
+        "name": "Bery"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Crazy P"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Dense & Pika"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Dimitri Vegas and Like Mike"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "DJ OZ"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "DJ Premier"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "DJ Snow & MC Agent"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Duke Dumont"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Fatman Scoop"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Fedde Le Grand"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Foreign Beggars"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Gentleman"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "GOLAN"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Gramatik"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Irie Maffia"
+        "name": "Bite Your Lips"
       }
     ]
   }
@@ -200,94 +225,690 @@
   <span class="stamp">Past edition</span>
   <h1>Untold 2015</h1>
   <p class="meta">Jul 30 – Aug 2, 2015 · Cluj Arena</p>
-  <p class="intro">Untold 2015 lineup: 64 acts at Cluj Arena, Jul 30 – Aug 2, 2015. The lineup is from infomusic.ro. Set times were not verified for this edition.</p>
+  <p class="intro">Untold 2015 set times and lineup: 185 sets on 8 stages at Cluj Arena, Jul 30 – Aug 2, 2015, with <a href="/artists/adam-beyer/">Adam Beyer</a>, <a href="/artists/armin-van-buuren/">Armin Van Buuren</a> and <a href="/artists/david-guetta/">David Guetta</a>. The day, stage and time of each set are from gherlainfo.ro. 2 acts on the lineup from InfoMusic are not on that timetable, so they are listed under “No set time found”.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=untold-2015">Open Untold 2015 in Plursky</a><a class="btn ghost" href="/f/untold-2027/">Untold 2027</a></div>
 </div></div>
 <div class="wrap">
+  <section aria-labelledby="sched-h">
+    <h2 id="sched-h">Untold 2015 set times</h2>
+    <p class="note">185 sets on 8 stages. All times local (Bucharest time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
+    <h3 id="day-1">Thursday, July 30</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Ursus Untold Arena</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-30T18:00">18:00</time><span>Șuie Paparude<span class="also">Also here 2022</span></span></li>
+      <li><time datetime="2015-07-30T19:15">19:15</time><span><a href="/artists/tom-odell/">Tom Odell</a></span></li>
+      <li><time datetime="2015-07-30T20:45">20:45</time><span><a href="/artists/duke-dumont/">Duke Dumont</a></span></li>
+      <li><time datetime="2015-07-30T22:15">22:15</time><span><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2018, 2019, 2021, 2023</span></span></li>
+      <li><time datetime="2015-07-30T23:45">23:45</time><span><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a><span class="also">Also here 2016–2019, 2021, 2022, 2024</span></span></li>
+      <li><time datetime="2015-07-30T01:15">01:15</time><span>ATB<span class="also">Also here 2018, 2019, 2022</span></span></li>
+      <li><time datetime="2015-07-30T02:40">02:40</time><span><a href="/artists/lost-frequencies/">Lost Frequencies</a><span class="also">Also here 2017, 2021, 2022, 2024, 2026</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Labyrinth</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-30T00:00">00:00</time><span><a href="/artists/nu-zau/">Nu Zau</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2015-07-30T02:00">02:00</time><span><a href="/artists/dense-and-pika/">Dense &amp; Pika</a></span></li>
+      <li><time datetime="2015-07-30T04:00">04:00</time><span><a href="/artists/adam-beyer/">Adam Beyer</a></span></li>
+      <li><time datetime="2015-07-30T06:00">06:00</time><span>Alexandru Jijian</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>River Side</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-30T16:00">16:00</time><span>DJ Oz</span></li>
+      <li><time datetime="2015-07-30T17:30">17:30</time><span><a href="/artists/dj-snow-and-mc-agent/">DJ Snow &amp; MC Agent</a><span class="also">Also here 2018, 2019, 2021, 2022</span></span></li>
+      <li><time datetime="2015-07-30T18:30">18:30</time><span><a href="/artists/p-money/">P Money</a></span></li>
+      <li><time datetime="2015-07-30T19:45">19:45</time><span>The Bug &amp; Flow Dan</span></li>
+      <li><time datetime="2015-07-30T21:15">21:15</time><span><a href="/artists/gramatik/">Gramatik</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2015-07-30T23:00">23:00</time><span><a href="/artists/wilkinson/">Wilkinson</a><span class="also">Also here 2019, 2025</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Forest</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-30T12:00">12:00</time><span>Suhov</span></li>
+      <li><time datetime="2015-07-30T14:00">14:00</time><span>Dubase</span></li>
+      <li><time datetime="2015-07-30T16:00">16:00</time><span>Kosta</span></li>
+      <li><time datetime="2015-07-30T19:00">19:00</time><span><a href="/artists/akua-naru/">Akua Naru</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2015-07-30T21:00">21:00</time><span><a href="/artists/danaga/">Danaga</a><span class="also">Also here 2017–2019, 2026</span></span></li>
+      <li><time datetime="2015-07-30T22:30">22:30</time><span>Moonson/CHVL</span></li>
+      <li><time datetime="2015-07-30T01:00">01:00</time><span>Chuck Boris</span></li>
+      <li><time datetime="2015-07-30T03:00">03:00</time><span>Logical Elements</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sound of Town</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-30T12:00">12:00</time><span>Mike Husher</span></li>
+      <li><time datetime="2015-07-30T14:00">14:00</time><span>Andrew Case</span></li>
+      <li><time datetime="2015-07-30T16:00">16:00</time><span>Mendez</span></li>
+      <li><time datetime="2015-07-30T18:00">18:00</time><span>Mentaal</span></li>
+      <li><time datetime="2015-07-30T21:00">21:00</time><span><a href="/artists/paul-damixie/">Paul Damixie</a><span class="also">Also here 2017–2019, 2021–2023</span></span></li>
+      <li><time datetime="2015-07-30T00:00">00:00</time><span><a href="/artists/manuel-riva/">Manuel Riva</a><span class="also">Also here 2017–2019, 2022, 2024–2026</span></span></li>
+      <li><time datetime="2015-07-30T02:00">02:00</time><span><a href="/artists/carlos/">Carlos</a><span class="also">Also here 2021, 2023</span></span></li>
+      <li><time datetime="2015-07-30T04:00">04:00</time><span><a href="/artists/liquid/">Liquid</a><span class="also">Also here 2021, 2023</span></span></li>
+      <li><time datetime="2015-07-30T07:00">07:00</time><span>Mathei</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Citadel</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-30T16:00">16:00</time><span>New Proscenium</span></li>
+      <li><time datetime="2015-07-30T16:40">16:40</time><span>Konthrast</span></li>
+      <li><time datetime="2015-07-30T17:20">17:20</time><span>Ares</span></li>
+      <li><time datetime="2015-07-30T18:00">18:00</time><span>Altfive</span></li>
+      <li><time datetime="2015-07-30T19:10">19:10</time><span>Rattlejack</span></li>
+      <li><time datetime="2015-07-30T19:50">19:50</time><span>Elyon</span></li>
+      <li><time datetime="2015-07-30T20:45">20:45</time><span>Costi Camarasan Band</span></li>
+      <li><time datetime="2015-07-30T21:30">21:30</time><span>Crowd Control</span></li>
+      <li><time datetime="2015-07-30T22:30">22:30</time><span>Changing Skins</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time class="untimed">No time</time><span><a href="/artists/michael-calfan/">Michael Calfan</a></span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-2">Friday, July 31</h3>
+    <span class="n">47 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Ursus Untold Arena</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T18:00">18:00</time><span><a href="/artists/marwan/">Marwan</a><span class="also">Also here 2017–2019, 2022</span></span></li>
+      <li><time datetime="2015-07-31T19:00">19:00</time><span>Raku</span></li>
+      <li><time datetime="2015-07-31T20:10">20:10</time><span><a href="/artists/gentleman/">Gentleman</a></span></li>
+      <li><time datetime="2015-07-31T22:10">22:10</time><span><a href="/artists/subcarpati/">Subcarpați</a><span class="also">Also here 2017, 2018, 2021</span></span></li>
+      <li><time datetime="2015-07-31T23:50">23:50</time><span><a href="/artists/cazzette/">Cazzette</a></span></li>
+      <li><time datetime="2015-07-31T01:30">01:30</time><span><a href="/artists/avicii/">Avicii</a></span></li>
+      <li><time datetime="2015-07-31T03:05">03:05</time><span><a href="/artists/aronchupa/">Aronchupa</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Labyrinth</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T00:00">00:00</time><span>Parra for Cuva &amp; Marwan</span></li>
+      <li><time datetime="2015-07-31T03:00">03:00</time><span><a href="/artists/sasha/">Sasha</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2015-07-31T05:00">05:00</time><span><a href="/artists/lee-burridge/">Lee Burridge</a><span class="also">Also here 2019, 2021, 2026</span></span></li>
+      <li><time datetime="2015-07-31T07:00">07:00</time><span>Pedestrian</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>River Side</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T16:00">16:00</time><span><a href="/artists/star-slinger/">Star Slinger</a></span></li>
+      <li><time datetime="2015-07-31T18:00">18:00</time><span>Moods</span></li>
+      <li><time datetime="2015-07-31T20:00">20:00</time><span><a href="/artists/onra/">ONRA</a></span></li>
+      <li><time datetime="2015-07-31T21:30">21:30</time><span><a href="/artists/foreign-beggars/">Foreign Beggars</a><span class="also">Also here 2016, 2018</span></span></li>
+      <li><time datetime="2015-07-31T22:45">22:45</time><span>Andy C &amp; MC 2Shy</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Forest</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T12:00">12:00</time><span><a href="/artists/digital-selekta/">Digital Selekta</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-07-31T14:00">14:00</time><span><a href="/artists/mighty-boogie/">Mighty Boogie</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-07-31T16:00">16:00</time><span>Zen Baboon</span></li>
+      <li><time datetime="2015-07-31T18:00">18:00</time><span><a href="/artists/nopame/">Nopame</a><span class="also">Also here 2017–2019</span></span></li>
+      <li><time datetime="2015-07-31T19:30">19:30</time><span><a href="/artists/club-des-belugas/">Club Des Belugas</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2015-07-31T21:15">21:15</time><span>Shivanam Band</span></li>
+      <li><time datetime="2015-07-31T23:15">23:15</time><span>i-One</span></li>
+      <li><time datetime="2015-07-31T01:15">01:15</time><span>Raman</span></li>
+      <li><time datetime="2015-07-31T03:00">03:00</time><span><a href="/artists/mano/">Mano</a><span class="also">Also here 2019</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sound of Town</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T12:00">12:00</time><span>Mike Iova B2B Phil</span></li>
+      <li><time datetime="2015-07-31T14:00">14:00</time><span>Iulian Florea</span></li>
+      <li><time datetime="2015-07-31T16:00">16:00</time><span>Adrian Pelin &amp; Aurik</span></li>
+      <li><time datetime="2015-07-31T18:00">18:00</time><span>Bite Your Lips</span></li>
+      <li><time datetime="2015-07-31T20:00">20:00</time><span>Yan Russ</span></li>
+      <li><time datetime="2015-07-31T22:00">22:00</time><span><a href="/artists/mihai-v/">Mihai V</a><span class="also">Also here 2021, 2022</span></span></li>
+      <li><time datetime="2015-07-31T02:00">02:00</time><span>Boddo</span></li>
+      <li><time datetime="2015-07-31T06:00">06:00</time><span>Kristall</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Citadel</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T15:40">15:40</time><span>Face Today</span></li>
+      <li><time datetime="2015-07-31T16:20">16:20</time><span>The Glass Fish</span></li>
+      <li><time datetime="2015-07-31T17:10">17:10</time><span>Black Diamond</span></li>
+      <li><time datetime="2015-07-31T17:50">17:50</time><span>N.O.R</span></li>
+      <li><time datetime="2015-07-31T19:10">19:10</time><span>Autumn Hotel</span></li>
+      <li><time datetime="2015-07-31T19:55">19:55</time><span><a href="/artists/satellites/">Satellites</a></span></li>
+      <li><time datetime="2015-07-31T20:40">20:40</time><span>Luna Amara</span></li>
+      <li><time datetime="2015-07-31T21:40">21:40</time><span>The Mono Jacks</span></li>
+      <li><time datetime="2015-07-31T22:35">22:35</time><span>Trooper</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sunny Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T10:00">10:00</time><span>Lazarica</span></li>
+      <li><time datetime="2015-07-31T12:00">12:00</time><span><a href="/artists/dodo/">Dodo</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-07-31T14:00">14:00</time><span>NDJ</span></li>
+      <li><time datetime="2015-07-31T16:00">16:00</time><span>DJ Snow</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Retro Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-07-31T00:00">00:00</time><span>Boney M</span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-3">Saturday, August 1</h3>
+    <span class="n">49 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Ursus Untold Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T18:00">18:00</time><span><a href="/artists/moonlight-breakfast/">Moonlight Breakfast</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-08-01T19:10">19:10</time><span>Patrice</span></li>
+      <li><time datetime="2015-08-01T21:10">21:10</time><span><a href="/artists/john-newman/">John Newman</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-08-01T22:55">22:55</time><span><a href="/artists/tinie-tempah/">Tinie Tempah</a><span class="also">Also here 2017, 2019</span></span></li>
+      <li><time datetime="2015-08-01T00:05">00:05</time><span><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2017, 2026</span></span></li>
+      <li><time datetime="2015-08-01T01:45">01:45</time><span><a href="/artists/armin-van-buuren/">Armin Van Buuren</a><span class="also">Also here 2016–2019, 2023, 2025</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Labyrinth</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T00:00">00:00</time><span>Virgil</span></li>
+      <li><time datetime="2015-08-01T02:00">02:00</time><span><a href="/artists/sharam/">Sharam</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2015-08-01T04:00">04:00</time><span><a href="/artists/satoshi-tomiie/">Satoshi Tomiie</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2015-08-01T06:00">06:00</time><span><a href="/artists/livio-and-roby/">Livio &amp; Roby</a><span class="also">Also here 2018</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>River Side</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T16:00">16:00</time><span>Mr Goju</span></li>
+      <li><time datetime="2015-08-01T18:00">18:00</time><span>Crazy P</span></li>
+      <li><time datetime="2015-08-01T20:00">20:00</time><span><a href="/artists/marwan/">Marwan</a><span class="also">Also here 2017–2019, 2022</span></span></li>
+      <li><time datetime="2015-08-01T21:30">21:30</time><span><a href="/artists/argatu/">Argatu</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-08-01T23:00">23:00</time><span><a href="/artists/mala/">Mala</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Forest</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T12:00">12:00</time><span>Cândcum</span></li>
+      <li><time datetime="2015-08-01T13:30">13:30</time><span><a href="/artists/jaheyo/">Jaheyo</a><span class="also">Also here 2017, 2019, 2025</span></span></li>
+      <li><time datetime="2015-08-01T15:00">15:00</time><span>Injektah</span></li>
+      <li><time datetime="2015-08-01T17:00">17:00</time><span>Silent Strike</span></li>
+      <li><time datetime="2015-08-01T18:15">18:15</time><span>Marian Preda</span></li>
+      <li><time datetime="2015-08-01T19:30">19:30</time><span><a href="/artists/alexandrina/">Alexandrina</a><span class="also">Also here 2017–2019</span></span></li>
+      <li><time datetime="2015-08-01T20:45">20:45</time><span>Man of No Ego</span></li>
+      <li><time datetime="2015-08-01T22:45">22:45</time><span>7th Sphere</span></li>
+      <li><time datetime="2015-08-01T01:15">01:15</time><span>Metamorphosis</span></li>
+      <li><time datetime="2015-08-01T03:15">03:15</time><span>Saranankara Project</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sound of Town</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T12:00">12:00</time><span>Xael</span></li>
+      <li><time datetime="2015-08-01T14:00">14:00</time><span><a href="/artists/dj-vice/">DJ Vice</a></span></li>
+      <li><time datetime="2015-08-01T16:00">16:00</time><span>DJ Bigda</span></li>
+      <li><time datetime="2015-08-01T18:00">18:00</time><span>Gruuv Elements</span></li>
+      <li><time datetime="2015-08-01T20:00">20:00</time><span>Sunset Eye</span></li>
+      <li><time datetime="2015-08-01T23:30">23:30</time><span><a href="/artists/alex-tripon/">Alex Tripon</a><span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2015-08-01T03:00">03:00</time><span>George</span></li>
+      <li><time datetime="2015-08-01T07:00">07:00</time><span><a href="/artists/moshu/">Moshu</a><span class="also">Also here 2021, 2023</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Citadel</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T16:00">16:00</time><span>Mere</span></li>
+      <li><time datetime="2015-08-01T16:45">16:45</time><span>Red Magnetic</span></li>
+      <li><time datetime="2015-08-01T17:50">17:50</time><span>Temple Invisible</span></li>
+      <li><time datetime="2015-08-01T19:00">19:00</time><span>Masterpiece</span></li>
+      <li><time datetime="2015-08-01T19:50">19:50</time><span>Toulouse Lautrec</span></li>
+      <li><time datetime="2015-08-01T20:40">20:40</time><span>Les Elephants Bizarres</span></li>
+      <li><time datetime="2015-08-01T21:40">21:40</time><span>Grimus</span></li>
+      <li><time datetime="2015-08-01T22:40">22:40</time><span>Travka</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sunny Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T10:00">10:00</time><span><a href="/artists/digital-love/">Digital Love</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-08-01T12:00">12:00</time><span>Seme</span></li>
+      <li><time datetime="2015-08-01T14:00">14:00</time><span>Highroller</span></li>
+      <li><time datetime="2015-08-01T16:00">16:00</time><span>DJ Angel</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Retro Stage</h4>
+    <span class="n">3 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-01T22:00">22:00</time><span><a href="/artists/loren/">Loren</a></span></li>
+      <li><time datetime="2015-08-01T00:00">00:00</time><span>East 17</span></li>
+      <li><time datetime="2015-08-01T02:00">02:00</time><span><a href="/artists/loren/">Loren</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time class="untimed">No time</time><span>Radio Killer</span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-4">Sunday, August 2</h3>
+    <span class="n">47 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Ursus Untold Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T18:00">18:00</time><span><a href="/artists/golan/">Golan</a><span class="also">Also here 2017, 2018</span></span></li>
+      <li><time datetime="2015-08-02T19:30">19:30</time><span><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2015-08-02T20:45">20:45</time><span>Fatman Scoop</span></li>
+      <li><time datetime="2015-08-02T21:20">21:20</time><span><a href="/artists/third-party/">Third Party</a></span></li>
+      <li><time datetime="2015-08-02T23:15">23:15</time><span><a href="/artists/tujamo/">Tujamo</a><span class="also">Also here 2016–2019, 2021–2026</span></span></li>
+      <li><time datetime="2015-08-02T01:00">01:00</time><span><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2019, 2021–2023</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Labyrinth</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T00:00">00:00</time><span>Paul K</span></li>
+      <li><time datetime="2015-08-02T02:00">02:00</time><span><a href="/artists/nic-fanciulli/">Nic Fanciulli</a></span></li>
+      <li><time datetime="2015-08-02T04:00">04:00</time><span><a href="/artists/john-digweed/">John Digweed</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2015-08-02T06:00">06:00</time><span><a href="/artists/maribou-state/">Maribou State</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>River Side</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T16:00">16:00</time><span><a href="/artists/nightmares-on-wax/">Nightmares On Wax</a><span class="also">Also here 2017, 2018</span></span></li>
+      <li><time datetime="2015-08-02T18:30">18:30</time><span>Bondax</span></li>
+      <li><time datetime="2015-08-02T20:00">20:00</time><span><a href="/artists/jeru-the-damaja/">Jeru the Damaja</a><span class="also">Also here 2017, 2024</span></span></li>
+      <li><time datetime="2015-08-02T21:00">21:00</time><span><a href="/artists/dj-premier/">DJ Premier</a></span></li>
+      <li><time datetime="2015-08-02T22:45">22:45</time><span>Pendulum (DJ Set) &amp; MC Verse</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Forest</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T12:00">12:00</time><span>Tamaka</span></li>
+      <li><time datetime="2015-08-02T14:00">14:00</time><span>UFE</span></li>
+      <li><time datetime="2015-08-02T16:00">16:00</time><span><a href="/artists/nickodemus/">Nickodemus</a></span></li>
+      <li><time datetime="2015-08-02T19:00">19:00</time><span>Mr. Woodnote, Lil Rhys &amp; Eva Lazarus</span></li>
+      <li><time datetime="2015-08-02T20:15">20:15</time><span><a href="/artists/dj-silent-disciple/">DJ Silent Disciple</a><span class="also">Also here 2018, 2026</span></span></li>
+      <li><time datetime="2015-08-02T21:45">21:45</time><span>Overder</span></li>
+      <li><time datetime="2015-08-02T23:15">23:15</time><span>Reasonandu</span></li>
+      <li><time datetime="2015-08-02T00:45">00:45</time><span>A Walk in Town</span></li>
+      <li><time datetime="2015-08-02T03:15">03:15</time><span><a href="/artists/latam/">Latam</a><span class="also">Also here 2018</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sound of Town</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T12:00">12:00</time><span>Mircea</span></li>
+      <li><time datetime="2015-08-02T14:00">14:00</time><span>Michael T</span></li>
+      <li><time datetime="2015-08-02T16:00">16:00</time><span><a href="/artists/cdj/">CDJ</a><span class="also">Also here 2018, 2021</span></span></li>
+      <li><time datetime="2015-08-02T18:00">18:00</time><span>Claudio Lacosta</span></li>
+      <li><time datetime="2015-08-02T20:00">20:00</time><span>Hunay</span></li>
+      <li><time datetime="2015-08-02T23:00">23:00</time><span><a href="/artists/blackie/">Blackie</a><span class="also">Also here 2023</span></span></li>
+      <li><time datetime="2015-08-02T03:00">03:00</time><span>Bery</span></li>
+      <li><time datetime="2015-08-02T07:00">07:00</time><span>Mini</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Citadel</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T16:00">16:00</time><span>The Purple Dandies</span></li>
+      <li><time datetime="2015-08-02T16:40">16:40</time><span>Baby Elvis</span></li>
+      <li><time datetime="2015-08-02T17:20">17:20</time><span>Times of Need</span></li>
+      <li><time datetime="2015-08-02T19:00">19:00</time><span>Mercedes Band</span></li>
+      <li><time datetime="2015-08-02T19:50">19:50</time><span>The Dream Diggers</span></li>
+      <li><time datetime="2015-08-02T20:40">20:40</time><span>Robin and the Backstabbers</span></li>
+      <li><time datetime="2015-08-02T21:40">21:40</time><span><a href="/artists/altar/">Altar</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2015-08-02T22:40">22:40</time><span>Alternosfera</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>The Sunny Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T10:00">10:00</time><span><a href="/artists/akos/">Akos</a><span class="also">Also here 2017–2019, 2021, 2022, 2024–2026</span></span></li>
+      <li><time datetime="2015-08-02T12:00">12:00</time><span>Hijack</span></li>
+      <li><time datetime="2015-08-02T14:00">14:00</time><span>Borac</span></li>
+      <li><time datetime="2015-08-02T16:00">16:00</time><span>FLVN</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Retro Stage</h4>
+    <span class="n">3 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-08-02T22:00">22:00</time><span><a href="/artists/loren/">Loren</a></span></li>
+      <li><time datetime="2015-08-02T00:00">00:00</time><span>Culture Beat</span></li>
+      <li><time datetime="2015-08-02T02:00">02:00</time><span><a href="/artists/loren/">Loren</a></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Untold 2015 lineup</h2>
-    <p class="note">64 acts, A to Z.</p>
+    <p class="note">183 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
+      <li>7th Sphere</li>
+      <li>A Walk in Town</li>
       <li><a href="/artists/adam-beyer/">Adam Beyer</a></li>
+      <li>Adrian Pelin &amp; Aurik</li>
+      <li><a href="/artists/akos/">Akos</a><span class="also">Also here 2017–2019, 2021, 2022, 2024–2026</span></li>
+      <li><a href="/artists/akua-naru/">Akua Naru</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/alex-tripon/">Alex Tripon</a><span class="also">Also here 2021</span></li>
+      <li><a href="/artists/alexandrina/">Alexandrina</a><span class="also">Also here 2017–2019</span></li>
       <li>Alexandru Jijian</li>
-      <li>Andy C &amp; MC 2SHY</li>
-      <li>Argatu</li>
-      <li><a href="/artists/armin-van-buuren/">Armin Van Buuren</a><span class="also">Also here 2016, 2017, 2018, 2019, 2023, 2025</span></li>
-      <li>Aronchupa</li>
-      <li>ATB<span class="also">Also here 2019, 2022</span></li>
+      <li><a href="/artists/altar/">Altar</a><span class="also">Also here 2025</span></li>
+      <li>Alternosfera</li>
+      <li>Altfive</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 171 acts</summary>
+    <ul class="acts">
+      <li>Andrew Case</li>
+      <li>Andy C &amp; MC 2Shy</li>
+      <li>Ares</li>
+      <li><a href="/artists/argatu/">Argatu</a><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/armin-van-buuren/">Armin Van Buuren</a><span class="also">Also here 2016–2019, 2023, 2025</span></li>
+      <li><a href="/artists/aronchupa/">Aronchupa</a></li>
+      <li>ATB<span class="also">Also here 2018, 2019, 2022</span></li>
+      <li>Autumn Hotel</li>
       <li><a href="/artists/avicii/">Avicii</a></li>
+      <li>Baby Elvis</li>
+      <li>Bery</li>
+      <li>Bite Your Lips</li>
+      <li>Black Diamond</li>
+      <li><a href="/artists/blackie/">Blackie</a><span class="also">Also here 2023</span></li>
+      <li>Boddo</li>
       <li>Bondax</li>
+      <li>Boney M</li>
+      <li>Borac</li>
+      <li>Cândcum</li>
+      <li><a href="/artists/carlos/">Carlos</a><span class="also">Also here 2021, 2023</span></li>
       <li><a href="/artists/cazzette/">Cazzette</a></li>
+      <li><a href="/artists/cdj/">CDJ</a><span class="also">Also here 2018, 2021</span></li>
+      <li>Changing Skins</li>
+      <li>Chuck Boris</li>
+      <li>Claudio Lacosta</li>
+      <li><a href="/artists/club-des-belugas/">Club Des Belugas</a><span class="also">Also here 2018</span></li>
+      <li>Costi Camarasan Band</li>
       <li>Crazy P</li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2019, 2021, 2022, 2023</span></li>
+      <li>Crowd Control</li>
+      <li>Culture Beat</li>
+      <li><a href="/artists/danaga/">Danaga</a><span class="also">Also here 2017–2019, 2026</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2019, 2021–2023</span></li>
       <li><a href="/artists/dense-and-pika/">Dense &amp; Pika</a></li>
-      <li><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas and Like Mike</a><span class="also">Also here 2016, 2017, 2018, 2019, 2021, 2022, 2024</span></li>
-      <li>DJ OZ</li>
-      <li>DJ Premier</li>
-      <li>DJ Snow &amp; MC Agent<span class="also">Also here 2019, 2022</span></li>
+      <li><a href="/artists/digital-love/">Digital Love</a><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/digital-selekta/">Digital Selekta</a><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a><span class="also">Also here 2016–2019, 2021, 2022, 2024</span></li>
+      <li>DJ Angel</li>
+      <li>DJ Bigda</li>
+      <li>DJ Oz</li>
+      <li><a href="/artists/dj-premier/">DJ Premier</a></li>
+      <li><a href="/artists/dj-silent-disciple/">DJ Silent Disciple</a><span class="also">Also here 2018, 2026</span></li>
+      <li>DJ Snow</li>
+      <li><a href="/artists/dj-snow-and-mc-agent/">DJ Snow &amp; MC Agent</a><span class="also">Also here 2018, 2019, 2021, 2022</span></li>
+      <li><a href="/artists/dj-vice/">DJ Vice</a></li>
+      <li><a href="/artists/dodo/">Dodo</a><span class="also">Also here 2017</span></li>
+      <li>Dubase</li>
       <li><a href="/artists/duke-dumont/">Duke Dumont</a></li>
+      <li>East 17</li>
+      <li>Elyon</li>
+      <li>Face Today</li>
       <li>Fatman Scoop</li>
       <li><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2018, 2019, 2021, 2023</span></li>
-      <li><a href="/artists/foreign-beggars/">Foreign Beggars</a><span class="also">Also here 2016</span></li>
-      <li>Gentleman</li>
-      <li>GOLAN</li>
+      <li>FLVN</li>
+      <li><a href="/artists/foreign-beggars/">Foreign Beggars</a><span class="also">Also here 2016, 2018</span></li>
+      <li><a href="/artists/gentleman/">Gentleman</a></li>
+      <li>George</li>
+      <li><a href="/artists/golan/">Golan</a><span class="also">Also here 2017, 2018</span></li>
       <li><a href="/artists/gramatik/">Gramatik</a><span class="also">Also here 2026</span></li>
+      <li>Grimus</li>
+      <li>Gruuv Elements</li>
+      <li>Highroller</li>
+      <li>Hijack</li>
+      <li>Hunay</li>
+      <li>i-One</li>
+      <li>Injektah</li>
       <li><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2019</span></li>
-      <li>Jeru the Damaja<span class="also">Also here 2024</span></li>
+      <li>Iulian Florea</li>
+      <li><a href="/artists/jaheyo/">Jaheyo</a><span class="also">Also here 2017, 2019, 2025</span></li>
+      <li><a href="/artists/jeru-the-damaja/">Jeru the Damaja</a><span class="also">Also here 2017, 2024</span></li>
       <li><a href="/artists/john-digweed/">John Digweed</a><span class="also">Also here 2016</span></li>
-      <li><a href="/artists/john-newman/">John Newman</a></li>
-      <li>Lee Buridge</li>
-      <li>Livio &amp; Roby</li>
+      <li><a href="/artists/john-newman/">John Newman</a><span class="also">Also here 2017</span></li>
+      <li>Konthrast</li>
+      <li>Kosta</li>
+      <li>Kristall</li>
+      <li><a href="/artists/latam/">Latam</a><span class="also">Also here 2018</span></li>
+      <li>Lazarica</li>
+      <li><a href="/artists/lee-burridge/">Lee Burridge</a><span class="also">Also here 2019, 2021, 2026</span></li>
+      <li>Les Elephants Bizarres</li>
+      <li><a href="/artists/liquid/">Liquid</a><span class="also">Also here 2021, 2023</span></li>
+      <li><a href="/artists/livio-and-roby/">Livio &amp; Roby</a><span class="also">Also here 2018</span></li>
+      <li>Logical Elements</li>
+      <li><a href="/artists/loren/">Loren</a></li>
       <li><a href="/artists/lost-frequencies/">Lost Frequencies</a><span class="also">Also here 2017, 2021, 2022, 2024, 2026</span></li>
+      <li>Luna Amara</li>
       <li><a href="/artists/mala/">Mala</a></li>
+      <li>Man of No Ego</li>
+      <li><a href="/artists/mano/">Mano</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/manuel-riva/">Manuel Riva</a><span class="also">Also here 2017–2019, 2022, 2024–2026</span></li>
+      <li>Marian Preda</li>
       <li><a href="/artists/maribou-state/">Maribou State</a></li>
-      <li>Marwan<span class="also">Also here 2019, 2022</span></li>
+      <li><a href="/artists/marwan/">Marwan</a><span class="also">Also here 2017–2019, 2022</span></li>
+      <li>Masterpiece</li>
+      <li>Mathei</li>
+      <li>Mendez</li>
+      <li>Mentaal</li>
+      <li>Mercedes Band</li>
+      <li>Mere</li>
+      <li>Metamorphosis</li>
       <li><a href="/artists/michael-calfan/">Michael Calfan</a></li>
+      <li>Michael T</li>
+      <li><a href="/artists/mighty-boogie/">Mighty Boogie</a><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/mihai-v/">Mihai V</a><span class="also">Also here 2021, 2022</span></li>
+      <li>Mike Husher</li>
+      <li>Mike Iova B2B Phil</li>
+      <li>Mini</li>
+      <li>Mircea</li>
       <li>Moods</li>
-      <li>Moonlight Breakfast</li>
-      <li>MR Goju</li>
+      <li><a href="/artists/moonlight-breakfast/">Moonlight Breakfast</a><span class="also">Also here 2017</span></li>
+      <li>Moonson/CHVL</li>
+      <li><a href="/artists/moshu/">Moshu</a><span class="also">Also here 2021, 2023</span></li>
+      <li>Mr Goju</li>
+      <li>Mr. Woodnote, Lil Rhys &amp; Eva Lazarus</li>
+      <li>N.O.R</li>
+      <li>NDJ</li>
+      <li>New Proscenium</li>
       <li><a href="/artists/nic-fanciulli/">Nic Fanciulli</a></li>
-      <li>Nightmares On Wax</li>
-      <li>Nu Zau<span class="also">Also here 2025</span></li>
-      <li>ONRA</li>
-      <li>P Money</li>
+      <li><a href="/artists/nickodemus/">Nickodemus</a></li>
+      <li><a href="/artists/nightmares-on-wax/">Nightmares On Wax</a><span class="also">Also here 2017, 2018</span></li>
+      <li><a href="/artists/nopame/">Nopame</a><span class="also">Also here 2017–2019</span></li>
+      <li><a href="/artists/nu-zau/">Nu Zau</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/onra/">ONRA</a></li>
+      <li>Overder</li>
+      <li><a href="/artists/p-money/">P Money</a></li>
       <li>Parra for Cuva &amp; Marwan</li>
       <li>Patrice</li>
+      <li><a href="/artists/paul-damixie/">Paul Damixie</a><span class="also">Also here 2017–2019, 2021–2023</span></li>
       <li>Paul K</li>
       <li>Pedestrian</li>
       <li>Pendulum (DJ Set) &amp; MC Verse</li>
       <li>Radio Killer</li>
       <li>Raku</li>
+      <li>Raman</li>
+      <li>Rattlejack</li>
+      <li>Reasonandu</li>
+      <li>Red Magnetic</li>
+      <li>Robin and the Backstabbers</li>
+      <li>Saranankara Project</li>
       <li><a href="/artists/sasha/">Sasha</a><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/satellites/">Satellites</a></li>
       <li><a href="/artists/satoshi-tomiie/">Satoshi Tomiie</a><span class="also">Also here 2016</span></li>
-      <li>Sharam<span class="also">Also here 2016</span></li>
+      <li>Seme</li>
+      <li><a href="/artists/sharam/">Sharam</a><span class="also">Also here 2016</span></li>
+      <li>Shivanam Band</li>
+      <li>Silent Strike</li>
       <li><a href="/artists/star-slinger/">Star Slinger</a></li>
-      <li>Subcarpați<span class="also">Also here 2021</span></li>
+      <li><a href="/artists/subcarpati/">Subcarpați</a><span class="also">Also here 2017, 2018, 2021</span></li>
+      <li>Suhov</li>
       <li>Șuie Paparude<span class="also">Also here 2022</span></li>
-      <li>Sunner James &amp; Ryan Marciano</li>
-      <li>The BUG &amp; Flow Dan</li>
+      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2017, 2026</span></li>
+      <li>Sunset Eye</li>
+      <li>Tamaka</li>
+      <li>Temple Invisible</li>
+      <li>The Bug &amp; Flow Dan</li>
+      <li>The Dream Diggers</li>
+      <li>The Glass Fish</li>
+      <li>The Mono Jacks</li>
+      <li>The Purple Dandies</li>
       <li><a href="/artists/third-party/">Third Party</a></li>
+      <li>Times of Need</li>
       <li><a href="/artists/tinie-tempah/">Tinie Tempah</a><span class="also">Also here 2017, 2019</span></li>
       <li><a href="/artists/tom-odell/">Tom Odell</a></li>
-      <li><a href="/artists/tujamo/">Tujamo</a><span class="also">Also here 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li>Toulouse Lautrec</li>
+      <li>Travka</li>
+      <li>Trooper</li>
+      <li><a href="/artists/tujamo/">Tujamo</a><span class="also">Also here 2016–2019, 2021–2026</span></li>
+      <li>UFE</li>
       <li>Virgil</li>
       <li><a href="/artists/wilkinson/">Wilkinson</a><span class="also">Also here 2019, 2025</span></li>
+      <li>Xael</li>
+      <li>Yan Russ</li>
+      <li>Zen Baboon</li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2015 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Untold in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/tujamo/">Tujamo</a> <span class="note">11 years: 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas and Like Mike</a> <span class="note">8 years: 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2024</span></li>
-      <li><a href="/artists/armin-van-buuren/">Armin Van Buuren</a> <span class="note">7 years: 2015, 2016, 2017, 2018, 2019, 2023, 2025</span></li>
+      <li><a href="/artists/tujamo/">Tujamo</a> <span class="note">11 years: 2015–2019, 2021–2026</span></li>
+      <li><a href="/artists/akos/">Akos</a> <span class="note">9 years: 2015, 2017–2019, 2021, 2022, 2024–2026</span></li>
+      <li><a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a> <span class="note">8 years: 2015–2019, 2021, 2022, 2024</span></li>
+      <li><a href="/artists/manuel-riva/">Manuel Riva</a> <span class="note">8 years: 2015, 2017–2019, 2022, 2024–2026</span></li>
+      <li><a href="/artists/armin-van-buuren/">Armin Van Buuren</a> <span class="note">7 years: 2015–2019, 2023, 2025</span></li>
+      <li><a href="/artists/paul-damixie/">Paul Damixie</a> <span class="note">7 years: 2015, 2017–2019, 2021–2023</span></li>
       <li><a href="/artists/lost-frequencies/">Lost Frequencies</a> <span class="note">6 years: 2015, 2017, 2021, 2022, 2024, 2026</span></li>
-      <li><a href="/artists/david-guetta/">David Guetta</a> <span class="note">5 years: 2015, 2019, 2021, 2022, 2023</span></li>
-      <li><a href="/artists/fedde-le-grand/">Fedde Le Grand</a> <span class="note">5 years: 2015, 2018, 2019, 2021, 2023</span></li>
-      <li>ATB <span class="note">3 years: 2015, 2019, 2022</span></li>
-      <li>DJ Snow &amp; MC Agent <span class="note">3 years: 2015, 2019, 2022</span></li>
-      <li>Marwan <span class="note">3 years: 2015, 2019, 2022</span></li>
-      <li><a href="/artists/tinie-tempah/">Tinie Tempah</a> <span class="note">3 years: 2015, 2017, 2019</span></li>
+      <li><a href="/artists/danaga/">Danaga</a> <span class="note">5 years: 2015, 2017–2019, 2026</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a> <span class="note">5 years: 2015, 2019, 2021–2023</span></li>
+      <li><a href="/artists/dj-snow-and-mc-agent/">DJ Snow &amp; MC Agent</a> <span class="note">5 years: 2015, 2018, 2019, 2021, 2022</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -306,18 +927,40 @@
       <li><a href="/past/untold-2016/">2016</a></li>
       <li><strong aria-current="page">2015</strong></li>
     </ul>
+    <p class="shared"><strong>8 of the 183 acts</strong> are on the <a href="/past/untold-2016/">2016 bill</a> too: <a href="/artists/armin-van-buuren/">Armin Van Buuren</a>, <a href="/artists/dimitri-vegas-and-like-mike/">Dimitri Vegas &amp; Like Mike</a>, <a href="/artists/foreign-beggars/">Foreign Beggars</a>, <a href="/artists/john-digweed/">John Digweed</a>, <a href="/artists/sasha/">Sasha</a>, <a href="/artists/satoshi-tomiie/">Satoshi Tomiie</a>, <a href="/artists/sharam/">Sharam</a> and <a href="/artists/tujamo/">Tujamo</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from infomusic.ro. Set times were not verified for this edition. Source read 2026-11-27.</p>
+    <p class="note">The day, stage and time of each set are from gherlainfo.ro. 2 acts on the lineup from InfoMusic are not on that timetable, so they are listed under “No set time found”.</p>
     <ul class="src">
+      <li><a href="https://gherlainfo.ro/incepe-untold-la-cluj-prima-zi-cu-suie-paparude-dimitri-vegas-si-atb-vezi-atractiile-zilei/" rel="nofollow noopener">Incepe UNTOLD la Cluj. Prima zi, cu Suie Paparude, Dimitri Vegas si ATB. Vezi atractiile zilei</a></li>
       <li><a href="https://www.infomusic.ro/agenda/untold-festival-2015/" rel="nofollow noopener">UNTOLD FESTIVAL 2015</a></li>
     </ul>
   </section>
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -46,14 +46,20 @@
 //   node scripts/find-commons-photos.mjs --festival <id>  one festival module
 //   --limit N       first N artists only      --dry-run   report, write nothing
 //   --recheck       re-hold every pipeline row to the current match rules
+//   --catalog       every artist with a page and no photo, matched in bulk: one
+//                   Wikidata Query Service pass finds the candidate items, then
+//                   the same rules apply. Also records each matched act's own
+//                   Spotify artist id (Wikidata P1902, CC0) in
+//                   data/artist-photos/spotify-ids.json for the web pages.
 //   --names <file>  find again the artists listed in a run report's rows
 //   --width N       thumbnail width (480)     --report <path.json>
-import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import '../data/artist-key.js';
+import { validatePhoto } from './lib/artist-photo-ledger.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
@@ -83,6 +89,8 @@ export const NOT_ACT_DESC = /\b(fictional|character|album|song|single|ep by|film
 // say (data/artist-photos/hold.json).
 const HOLD_FILE = join(ROOT, 'data/artist-photos/hold.json');
 export const loadHold = () => { try { return new Set(JSON.parse(readFileSync(HOLD_FILE, 'utf8')).wikidata || []); } catch { return new Set(); } };
+// Billings whose name belongs to a better-known act: no face is picked for them.
+export const loadHoldKeys = () => { try { return new Set(JSON.parse(readFileSync(HOLD_FILE, 'utf8')).keys || []); } catch { return new Set(); } };
 const HUMAN = 'Q5';
 
 // Commons LicenseShortName → ledger license id. Anything else is skipped.
@@ -325,6 +333,35 @@ export function pickEntity(billing, entities, hold = new Set()) {
   return image ? { entity: ok[0], image } : { entity: null, reason: 'no-image', qid: ok[0].id };
 }
 
+// Rule 2b. The item must have been around when the act was billed. A namesake
+// who died, a band that split or one that formed after the billing is someone
+// else. firstYear is the act's earliest billing on Plursky; no date, no opinion.
+const yearOf = (ent, p) => { const m = /^\+?(\d{4})-/.exec(claimIds(ent, p)[0]?.time || ''); return m ? +m[1] : null; };
+export function wrongEra(ent, firstYear) {
+  if (!firstYear) return null;
+  const died = yearOf(ent, 'P570'), split = yearOf(ent, 'P576'), born = yearOf(ent, 'P569'), formed = yearOf(ent, 'P571');
+  if (died && died < firstYear) return 'died ' + died;
+  if (split && split < firstYear) return 'split ' + split;
+  if (born && born > firstYear - 10) return 'born ' + born;
+  if (formed && formed > firstYear + 1) return 'formed ' + formed;
+  return null;
+}
+export function firstBilledYear(billings) {
+  const ys = (billings || []).map(b => +(/-((?:19|20)\d\d)(?![0-9])/.exec(String(b).replace(/^([^:]+).*$/, '$1')) || [])[1]).filter(Boolean);
+  return ys.length ? Math.min(...ys) : null;
+}
+// The act's one Spotify artist id on its item, or null when it lists several.
+export function spotifyIdOf(ent) {
+  const ids = [...new Set(claimIds(ent, 'P1902'))].filter(v => /^[A-Za-z0-9]{22}$/.test(v));
+  return ids.length === 1 ? ids[0] : null;
+}
+// Labels are matched as printed, so ask for the printed name, its aliases and
+// its title case ("JHONY CHIEF" is filed as "Jhony Chief").
+export function nameForms(a) {
+  const title = s => s.toLowerCase().replace(/(^|[\s\-(.])(\p{L})/gu, (m, x, y) => x + y.toUpperCase());
+  return [...new Set([a.name, ...(a.aliases || [])].flatMap(n => [n, title(n)]))];
+}
+
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 // Wikimedia rate limits (2026): a client without contact details in its
 // User-Agent gets 10 requests a minute. Every Wikimedia request goes through
@@ -368,6 +405,36 @@ async function api(base, params) {
 const WD = 'https://www.wikidata.org/w/api.php';
 const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 
+const WDQS = 'https://query.wikidata.org/sparql';
+// Candidate items for many names at once: anything with a music database id
+// whose English (or every-language) label or alias is the name. Only names
+// with a candidate that has an image or a Spotify id go on to be fetched.
+async function catalogCandidates(artists) {
+  const forms = new Map();
+  for (const a of artists) for (const n of nameForms(a)) if (!/["\\\n]/.test(n)) forms.set(n, [...(forms.get(n) || []), a.key]);
+  const names = [...forms.keys()], found = new Map(), useful = new Set();
+  for (let i = 0; i < names.length; i += 200) {
+    const values = names.slice(i, i + 200).flatMap(n => [JSON.stringify(n) + '@en', JSON.stringify(n) + '@mul']).join(' ');
+    const query = `SELECT DISTINCT ?n ?i ?img ?sp WHERE { VALUES ?n { ${values} } ?i rdfs:label|skos:altLabel ?n . `
+      + 'FILTER(EXISTS{?i wdt:P434 []} || EXISTS{?i wdt:P1902 []} || EXISTS{?i wdt:P1953 []} || EXISTS{?i wdt:P2850 []}) '
+      + 'OPTIONAL{?i wdt:P18 ?img} OPTIONAL{?i wdt:P1902 ?sp} }';
+    let j = null;
+    for (let t = 0; t < 5 && !j; t++) {
+      const res = await fetch(WDQS, { method: 'POST', body: new URLSearchParams({ query }), headers: { 'User-Agent': UA, Accept: 'application/sparql-results+json' } }).catch(() => null);
+      if (res?.ok) j = await res.json().catch(() => null);
+      if (!j) await sleep(1000 * Math.max(10 * (t + 1), +(res?.headers.get('retry-after')) || 0));
+    }
+    if (!j) throw new Error('Wikidata Query Service did not answer');
+    for (const b of j.results.bindings) for (const key of forms.get(b.n.value) || []) {
+      const id = b.i.value.split('/').pop();
+      found.set(key, new Set([...(found.get(key) || []), id]));
+      if (b.img || b.sp) useful.add(key);
+    }
+    await sleep(500);
+  }
+  return new Map([...found].filter(([k]) => useful.has(k)).map(([k, v]) => [k, [...v]]));
+}
+
 function loadArtists(args) {
   if (args.names) {
     // A run report's rows (e.g. recheck.json): find these artists again.
@@ -384,7 +451,9 @@ function loadArtists(args) {
     return [...new Set(f.artists.map(a => a.name))].map(name => ({ key: artistKey(name), name }));
   }
   const reg = JSON.parse(readFileSync(join(ROOT, 'data/artists/registry.json'), 'utf8'));
-  return reg.filter(r => r.kind === 'performer').map(r => ({ key: r.key, name: r.name, aliases: r.aliases || [] }));
+  const paged = args.catalog ? new Set(readdirSync(join(ROOT, 'artists'))) : null;
+  return reg.filter(r => r.kind === 'performer' && (!paged || paged.has(r.key)))
+    .map(r => ({ key: r.key, name: r.name, aliases: r.aliases || [], firstYear: firstBilledYear(r.billings) }));
 }
 
 export function parseArgs(argv) {
@@ -392,6 +461,7 @@ export function parseArgs(argv) {
   for (let i = 0; i < argv.length; i++) {
     const v = argv[i];
     if (v === '--all') a.all = true;
+    else if (v === '--catalog') a.catalog = a.all = true;
     else if (v === '--dry-run') a.dry = true;
     else if (v === '--festival') a.festival = argv[++i];
     else if (v === '--limit') a.limit = +argv[++i];
@@ -405,7 +475,7 @@ export function parseArgs(argv) {
     // started a recheck that would have WRITTEN the ledger (Dec 2026).
     else throw new Error('unknown option ' + v + ' (see the usage at the top of this file)');
   }
-  if (!a.all && !a.festival && !a.recheck && !a.names) throw new Error('pass --all, --festival <id>, --names <report.json> or --recheck');
+  if (!a.all && !a.festival && !a.recheck && !a.names) throw new Error('pass --all, --catalog, --festival <id>, --names <report.json> or --recheck');
   return a;
 }
 
@@ -462,13 +532,15 @@ async function main() {
   let artists = all.slice(from, to).filter(a => !have.has(a.key));
   // A billing that names several acts never gets one face.
   artists = artists.filter(a => !/\sb[23]b\s|\s[x×]\s|\spresents\s|\svs\.?\s/i.test(a.name));
+  const heldKeys = loadHoldKeys();
+  artists = artists.filter(a => !heldKeys.has(a.key));
   if (args.gap) GAP = args.gap;
   const skips = {}, added = [], hold = loadHold();
   const skip = (a, reason, extra = {}) => { (skips[reason] ||= []).push({ artist: a.name, ...extra }); };
 
   // 1. Search each billing (the API has no batch search). ~5 requests/s.
-  const cands = new Map();
-  for (const a of artists) {
+  const cands = args.catalog ? await catalogCandidates(artists) : new Map();
+  for (const a of args.catalog ? [] : artists) {
     const j = await api(WD, { action: 'wbsearchentities', search: a.name, language: 'en', uselang: 'en', type: 'item', limit: '7' });
     cands.set(a.key, (j.search || []).map(s => s.id));
   }
@@ -479,9 +551,13 @@ async function main() {
     for (const [id, e] of Object.entries(j.entities || {})) ents.set(id, e);
   }
   // 3. Apply the match rule.
-  const matched = [];
+  const matched = [], spotify = [];
   for (const a of artists) {
     const r = pickEntity(a.name, (cands.get(a.key) || []).map(id => ents.get(id)), hold);
+    const ent = r.entity || (r.qid && ents.get(r.qid)), era = ent && wrongEra(ent, a.firstYear);
+    if (era) { skip(a, 'wrong-era', { wikidata: ent.id, era, firstBilled: a.firstYear }); continue; }
+    const sid = args.catalog && ent && spotifyIdOf(ent);
+    if (sid) spotify.push({ key: a.key, artist: a.name, spotifyId: sid, wikidata: ent.id, description: describe(ent) });
     if (!r.entity) { skip(a, r.reason, r.qid ? { wikidata: r.qid } : {}); continue; }
     matched.push({ a, qid: r.entity.id, file: r.image, description: describe(r.entity) });
   }
@@ -521,23 +597,40 @@ async function main() {
     catch { skip(m.a, 'convert-failed', { wikidata: m.qid }); continue; }
     finally { try { unlinkSync(tmp); } catch {} }
     const bytes = readFileSync(join(ROOT, asset));
-    added.push({
+    const row = {
       artist: m.a.name, author, source: 'commons', ...lic, sourceUrl,
       reviewedBy: 'Commons pipeline: Wikidata match', reviewedAt: new Date().toISOString(),
       allowExport: false, asset, sha256: createHash('sha256').update(bytes).digest('hex'),
       changes: `Wikimedia ${args.width}px thumbnail, converted to WebP. Display may crop and overlay.`,
       wikidata: m.qid,
-    });
+      // A whole-catalog photo is not bundled into the iOS app (scripts/build.mjs).
+      ...(args.catalog ? { online: true } : {}),
+    };
+    // The ledger's own check, one row at a time: a name or credit it refuses
+    // costs that photo, never the whole run's work.
+    try { validatePhoto(row, ROOT); } catch (e) {
+      try { unlinkSync(join(ROOT, asset)); } catch {}
+      skip(m.a, 'ledger-refused', { wikidata: m.qid, why: e.message }); continue;
+    }
+    added.push(row);
     descs.set(m.a.name, m.description);
   }
   if (!args.dry) writeFileSync(LEDGER, JSON.stringify([...ledger, ...added], null, 2) + '\n');
+  if (args.catalog && !args.dry) {
+    const file = join(ROOT, 'data/artist-photos/spotify-ids.json');
+    const ids = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+    for (const s of spotify) ids[s.key] = { id: s.spotifyId, wikidata: s.wikidata };
+    writeFileSync(file, JSON.stringify(Object.fromEntries(Object.entries(ids).sort(([x], [y]) => (x < y ? -1 : 1))), null, 1) + '\n');
+  }
   const report = {
-    ranAt: new Date().toISOString(), scope: args.festival || 'registry', width: args.width,
+    ranAt: new Date().toISOString(), scope: args.festival || (args.catalog ? 'catalog' : 'registry'), width: args.width,
     total: all.length, offset: from, nextOffset: to < all.length ? to : null,
     considered: artists.length, added: added.length,
     skipped: Object.fromEntries(Object.entries(skips).map(([k, v]) => [k, v.length])),
     addedRows: added.map(r => ({ artist: r.artist, wikidata: r.wikidata, license: r.license, author: r.author, description: r.description || descs.get(r.artist) || '' })),
-    skips,
+    // A catalog run skips thousands for want of any item: the count is enough.
+    skips: args.catalog ? Object.fromEntries(Object.entries(skips).filter(([k]) => k !== 'no-item')) : skips,
+    ...(args.catalog ? { spotify } : {}),
   };
   if (args.report) { mkdirSync(dirname(join(ROOT, args.report)), { recursive: true }); writeFileSync(join(ROOT, args.report), JSON.stringify(report, null, 1) + '\n'); }
   console.log(`[commons] considered ${report.considered}, added ${report.added}, skipped ${JSON.stringify(report.skipped)}`);

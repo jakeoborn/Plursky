@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Lollapalooza 2011 Set Times &amp; Lineup · Plursky</title>
-<meta name="description" content="Lollapalooza 2011 set times: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. Every day and stage, with Muse, Deadmau5 and Foo Fighters.">
+<title>Lollapalooza (Lolla) 2011 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Lollapalooza (Lolla) 2011 set times: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. Every day and stage, with Muse, Deadmau5 and Foo Fighters.">
 <link rel="canonical" href="https://plursky.com/past/lollapalooza-2011/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Lollapalooza 2011 Set Times &amp; Lineup · Plursky">
-<meta property="og:description" content="Lollapalooza 2011 set times: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. Every day and stage, with Muse, Deadmau5 and Foo Fighters.">
+<meta property="og:title" content="Lollapalooza (Lolla) 2011 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Lollapalooza (Lolla) 2011 set times: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. Every day and stage, with Muse, Deadmau5 and Foo Fighters.">
 <meta property="og:url" content="https://plursky.com/past/lollapalooza-2011/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,7 +106,7 @@
     "@type": "MusicEvent",
     "name": "Lollapalooza 2011",
     "url": "https://plursky.com/past/lollapalooza-2011/",
-    "description": "Lollapalooza 2011 set times: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. Every day and stage, with Muse, Deadmau5 and Foo Fighters.",
+    "description": "Lollapalooza (Lolla) 2011 set times: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. Every day and stage, with Muse, Deadmau5 and Foo Fighters.",
     "startDate": "2011-08-05",
     "endDate": "2011-08-07",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -200,23 +228,37 @@
   <span class="stamp">Past edition</span>
   <h1>Lollapalooza 2011</h1>
   <p class="meta">Aug 5–7, 2011 · Grant Park</p>
-  <p class="intro">Lollapalooza 2011 set times and lineup: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011. The day, stage and time of each set are as the festival's official schedule printed them.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=lollapalooza-2011">Open Lollapalooza 2011 in Plursky</a><a class="btn ghost" href="/f/lollapalooza-2026/">Lollapalooza 2026</a></div>
+  <p class="intro">Lollapalooza (Lolla) 2011 set times and lineup: 152 sets on 8 stages at Grant Park, Aug 5–7, 2011, with <a href="/artists/muse/">Muse</a>, <a href="/artists/deadmau5/">Deadmau5</a> and <a href="/artists/foo-fighters/">Foo Fighters</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=lollapalooza-2011">Open Lollapalooza 2011 in Plursky</a><a class="btn ghost" href="/f/lollapalooza-2026/">Lollapalooza 2026</a><a class="btn ghost" href="/first/#add=lollapalooza-2011">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Lollapalooza 2011 set times</h2>
     <p class="note">152 sets on 8 stages. All times local (Chicago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, August 5</h3>
+    <span class="n">51 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bud Light</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2011-08-05T13:00">13:00 – 13:45</time><span><a href="/artists/young-the-giant/">Young The Giant</a><span class="also">Also here 2014, 2021</span></span></li>
+      <li><time datetime="2011-08-05T13:00">13:00 – 13:45</time><span><a href="/artists/young-the-giant/">Young The Giant</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2014, 2021</span></span></li>
       <li><time datetime="2011-08-05T14:30">14:30 – 15:30</time><span><a href="/artists/grace-potter-and-the-nocturnals/">Grace Potter &amp; the Nocturnals</a></span></li>
       <li><time datetime="2011-08-05T16:30">16:30 – 17:30</time><span><a href="/artists/the-kills/">The Kills</a></span></li>
       <li><time datetime="2011-08-05T18:30">18:30 – 19:30</time><span><a href="/artists/bright-eyes/">Bright Eyes</a></span></li>
       <li><time datetime="2011-08-05T20:15">20:15 – 22:00</time><span><a href="/artists/coldplay/">Coldplay</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>PlayStation</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:15">12:15 – 13:00</time><span>TAB the Band</span></li>
       <li><time datetime="2011-08-05T13:45">13:45 – 14:30</time><span><a href="/artists/los-bunkers/">Los Bunkers</a></span></li>
@@ -224,7 +266,12 @@
       <li><time datetime="2011-08-05T17:30">17:30 – 18:30</time><span><a href="/artists/the-mountain-goats/">The Mountain Goats</a></span></li>
       <li><time datetime="2011-08-05T19:30">19:30 – 20:15</time><span><a href="/artists/dani-deahl/">Dani Deahl</a><span class="also">Also here 2010, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Google+</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:00">12:00 – 12:30</time><span><a href="/artists/ryan-leslie/">Ryan Leslie</a></span></li>
       <li><time datetime="2011-08-05T13:00">13:00 – 13:45</time><span><a href="/artists/tennis/">Tennis</a></span></li>
@@ -235,17 +282,27 @@
       <li><time datetime="2011-08-05T19:15">19:15 – 20:15</time><span><a href="/artists/ok-go/">Ok Go</a></span></li>
       <li><time datetime="2011-08-05T20:45">20:45 – 21:45</time><span><a href="/artists/ratatat/">Ratatat</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:00">12:00 – 12:30</time><span><a href="/artists/ruby-jane/">Ruby Jane</a></span></li>
       <li><time datetime="2011-08-05T13:00">13:00 – 13:30</time><span>Ceci Bastida</span></li>
       <li><time datetime="2011-08-05T14:00">14:00 – 14:30</time><span><a href="/artists/electric-touch/">Electric Touch</a></span></li>
       <li><time datetime="2011-08-05T15:00">15:00 – 15:45</time><span>Kerli</span></li>
-      <li><time datetime="2011-08-05T16:15">16:15 – 17:00</time><span>Kids These Days</span></li>
+      <li><time datetime="2011-08-05T16:15">16:15 – 17:00</time><span><a href="/artists/kids-these-days/">Kids These Days</a></span></li>
       <li><time datetime="2011-08-05T17:30">17:30 – 18:15</time><span>Black Cards</span></li>
       <li><time datetime="2011-08-05T18:45">18:45 – 19:30</time><span><a href="/artists/christina-perri/">Christina Perri</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T11:30">11:30 – 11:55</time><span>Big Bang Boom</span></li>
       <li><time datetime="2011-08-05T12:30">12:30 – 12:55</time><span><a href="/artists/happiness-club/">Happiness Club</a><span class="also">Also here 2012</span></span></li>
@@ -255,11 +312,16 @@
       <li><time datetime="2011-08-05T15:50">15:50 – 16:15</time><span><a href="/artists/elizaveta/">ELIZAVETA</a></span></li>
       <li><time datetime="2011-08-05T16:20">16:20 – 16:50</time><span>Haley Bonar</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:00">12:00 – 12:45</time><span>Narcisse</span></li>
-      <li><time datetime="2011-08-05T12:45">12:45 – 13:45</time><span>LADY D</span></li>
-      <li><time datetime="2011-08-05T13:45">13:45 – 14:30</time><span><a href="/artists/ana-tijoux/">Ana Tijoux</a></span></li>
+      <li><time datetime="2011-08-05T12:45">12:45 – 13:45</time><span><a href="/artists/lady-d/">LADY D</a></span></li>
+      <li><time datetime="2011-08-05T13:45">13:45 – 14:30</time><span><a href="/artists/ana-tijoux/">Ana Tijoux</a><a class="up" href="#blew-h">Before they blew up</a></span></li>
       <li><time datetime="2011-08-05T14:45">14:45 – 15:45</time><span><a href="/artists/collie-buddz/">Collie Buddz</a></span></li>
       <li><time datetime="2011-08-05T15:45">15:45 – 16:45</time><span><a href="/artists/feed-me/">Feed Me</a></span></li>
       <li><time datetime="2011-08-05T17:00">17:00 – 18:00</time><span><a href="/artists/the-bloody-beetroots-death-crew-77/">The Bloody Beetroots Death Crew 77</a></span></li>
@@ -267,7 +329,12 @@
       <li><time datetime="2011-08-05T19:15">19:15 – 20:15</time><span><a href="/artists/afrojack/">Afrojack</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2011-08-05T20:45">20:45 – 22:00</time><span><a href="/artists/girl-talk/">Girl Talk</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sony</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:00">12:00 – 12:45</time><span><a href="/artists/wye-oak/">Wye Oak</a></span></li>
       <li><time datetime="2011-08-05T13:30">13:30 – 14:15</time><span><a href="/artists/the-naked-and-famous/">The Naked and Famous</a></span></li>
@@ -275,7 +342,12 @@
       <li><time datetime="2011-08-05T17:00">17:00 – 18:00</time><span><a href="/artists/two-door-cinema-club/">Two Door Cinema Club</a><span class="also">Also here 2016, 2024</span></span></li>
       <li><time datetime="2011-08-05T19:15">19:15 – 20:15</time><span><a href="/artists/crystal-castles/">Crystal Castles</a><span class="also">Also here 2013, 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Music Unlimited</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-05T12:45">12:45 – 13:30</time><span><a href="/artists/the-vaccines/">The Vaccines</a><span class="also">Also here 2013, 2018</span></span></li>
       <li><time datetime="2011-08-05T14:15">14:15 – 15:00</time><span><a href="/artists/delta-spirit/">Delta Spirit</a><span class="also">Also here 2012, 2015</span></span></li>
@@ -283,8 +355,18 @@
       <li><time datetime="2011-08-05T18:00">18:00 – 19:15</time><span><a href="/artists/a-perfect-circle/">A Perfect Circle</a></span></li>
       <li><time datetime="2011-08-05T20:15">20:15 – 22:00</time><span><a href="/artists/muse/">Muse</a><span class="also">Also here 2017</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, August 6</h3>
+    <span class="n">50 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bud Light</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T12:45">12:45 – 13:30</time><span><a href="/artists/disappears/">Disappears</a></span></li>
       <li><time datetime="2011-08-06T14:15">14:15 – 15:00</time><span><a href="/artists/friendly-fires/">Friendly Fires</a></span></li>
@@ -292,7 +374,12 @@
       <li><time datetime="2011-08-06T18:00">18:00 – 19:00</time><span>Ween</span></li>
       <li><time datetime="2011-08-06T20:00">20:00 – 22:00</time><span><a href="/artists/my-morning-jacket/">My Morning Jacket</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>PlayStation</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T12:00">12:00 – 12:45</time><span><a href="/artists/j-roddy-walston-and-the-business/">J Roddy Walston and The Business</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2011-08-06T13:30">13:30 – 14:15</time><span><a href="/artists/chico-trujillo/">Chico Trujillo</a></span></li>
@@ -300,7 +387,12 @@
       <li><time datetime="2011-08-06T17:00">17:00 – 18:00</time><span><a href="/artists/deftones/">Deftones</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2011-08-06T19:00">19:00 – 20:00</time><span><a href="/artists/beats-antique/">Beats Antique</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Google+</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T12:00">12:00 – 12:30</time><span>Julia Easterlin</span></li>
       <li><time datetime="2011-08-06T13:00">13:00 – 13:45</time><span><a href="/artists/an-horse/">An Horse</a></span></li>
@@ -311,7 +403,12 @@
       <li><time datetime="2011-08-06T19:15">19:15 – 20:15</time><span><a href="/artists/lykke-li/">Lykke Li</a><span class="also">Also here 2014, 2018</span></span></li>
       <li><time datetime="2011-08-06T20:45">20:45 – 21:45</time><span><a href="/artists/beirut/">Beirut</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T12:00">12:00 – 12:45</time><span><a href="/artists/ximena-sarinana/">Ximena Sarinana</a></span></li>
       <li><time datetime="2011-08-06T13:15">13:15 – 14:00</time><span><a href="/artists/typhoon/">Typhoon</a><span class="also">Also here 2014</span></span></li>
@@ -320,7 +417,12 @@
       <li><time datetime="2011-08-06T17:00">17:00 – 17:45</time><span>Patrick Stump</span></li>
       <li><time datetime="2011-08-06T18:15">18:15 – 19:00</time><span><a href="/artists/the-pretty-reckless/">The Pretty Reckless</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T11:30">11:30 – 11:55</time><span>Northbrook Garage</span></li>
       <li><time datetime="2011-08-06T12:30">12:30 – 12:55</time><span><a href="/artists/happiness-club/">Happiness Club</a><span class="also">Also here 2012</span></span></li>
@@ -330,19 +432,29 @@
       <li><time datetime="2011-08-06T15:45">15:45 – 16:00</time><span><a href="/artists/little-hurricane/">little hurricane</a></span></li>
       <li><time datetime="2011-08-06T16:05">16:05 – 16:30</time><span><a href="/artists/brady-rymer/">Brady Rymer</a><span class="also">Also here 2014</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T12:00">12:00 – 12:40</time><span>L1ght</span></li>
       <li><time datetime="2011-08-06T12:45">12:45 – 13:35</time><span>DJ Neil Armstrong</span></li>
       <li><time datetime="2011-08-06T13:45">13:45 – 14:40</time><span><a href="/artists/savoy/">Savoy</a></span></li>
       <li><time datetime="2011-08-06T14:45">14:45 – 15:35</time><span><a href="/artists/super-mash-bros/">Super Mash Bros.</a></span></li>
-      <li><time datetime="2011-08-06T15:45">15:45 – 16:45</time><span>PerryEtty vs. Chris Cox<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2011-08-06T15:45">15:45 – 16:45</time><span><a href="/artists/perryetty-vs-chris-cox/">PerryEtty vs. Chris Cox</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-08-06T16:50">16:50 – 17:45</time><span><a href="/artists/joachim-garraud/">Joachim Garraud</a><span class="also">Also here 2010, 2014</span></span></li>
       <li><time datetime="2011-08-06T17:50">17:50 – 18:45</time><span><a href="/artists/chuckie/">Chuckie</a></span></li>
       <li><time datetime="2011-08-06T19:00">19:00 – 20:00</time><span><a href="/artists/the-glitch-mob/">The Glitch Mob</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2011-08-06T20:30">20:30 – 22:00</time><span><a href="/artists/pretty-lights/">Pretty Lights</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sony</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-06T12:00">12:00 – 12:45</time><span><a href="/artists/grouplove/">Grouplove</a><span class="also">Also here 2014, 2017</span></span></li>
       <li><time datetime="2011-08-06T13:30">13:30 – 14:30</time><span><a href="/artists/phantogram/">Phantogram</a><span class="also">Also here 2014, 2017</span></span></li>
@@ -350,16 +462,31 @@
       <li><time datetime="2011-08-06T17:30">17:30 – 18:30</time><span><a href="/artists/local-natives/">Local Natives</a><span class="also">Also here 2013, 2016, 2022</span></span></li>
       <li><time datetime="2011-08-06T19:30">19:30 – 20:30</time><span><a href="/artists/atmosphere/">Atmosphere</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Music Unlimited</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2011-08-06T12:45">12:45 – 13:30</time><span><a href="/artists/walk-the-moon/">Walk The Moon</a><span class="also">Also here 2015, 2018</span></span></li>
+      <li><time datetime="2011-08-06T12:45">12:45 – 13:30</time><span><a href="/artists/walk-the-moon/">Walk The Moon</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2015, 2018</span></span></li>
       <li><time datetime="2011-08-06T14:30">14:30 – 15:30</time><span><a href="/artists/fitz-and-the-tantrums/">Fitz &amp; The Tantrums</a><span class="also">Also here 2014, 2019</span></span></li>
       <li><time datetime="2011-08-06T16:30">16:30 – 17:30</time><span><a href="/artists/big-audio-dynamite/">Big Audio Dynamite</a></span></li>
       <li><time datetime="2011-08-06T18:30">18:30 – 19:30</time><span><a href="/artists/cee-lo/">Cee Lo</a></span></li>
       <li><time datetime="2011-08-06T20:30">20:30 – 22:00</time><span><a href="/artists/eminem/">Eminem</a><span class="also">Also here 2014</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Sunday, August 7</h3>
+    <span class="n">51 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bud Light</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T13:00">13:00 – 13:45</time><span><a href="/artists/the-joy-formidable/">The Joy Formidable</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2011-08-07T14:30">14:30 – 15:15</time><span><a href="/artists/noah-and-the-whale/">Noah &amp; The Whale</a></span></li>
@@ -367,7 +494,12 @@
       <li><time datetime="2011-08-07T18:15">18:15 – 19:30</time><span>Damian &quot;Jr. Gong&quot; Marley &amp; Nas</span></li>
       <li><time datetime="2011-08-07T20:30">20:30 – 22:00</time><span><a href="/artists/deadmau5/">Deadmau5</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>PlayStation</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T12:15">12:15 – 13:00</time><span>Gold Motel</span></li>
       <li><time datetime="2011-08-07T13:45">13:45 – 14:30</time><span>Rival Schools</span></li>
@@ -375,10 +507,15 @@
       <li><time datetime="2011-08-07T17:15">17:15 – 18:15</time><span><a href="/artists/cage-the-elephant/">Cage the Elephant</a><span class="also">Also here 2014, 2017, 2025</span></span></li>
       <li><time datetime="2011-08-07T19:30">19:30 – 20:30</time><span><a href="/artists/dj-mel/">DJ Mel</a><span class="also">Also here 2010, 2016, 2021, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Google+</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T12:00">12:00 – 12:30</time><span><a href="/artists/iration/">Iration</a></span></li>
-      <li><time datetime="2011-08-07T13:00">13:00 – 13:45</time><span>Fences</span></li>
+      <li><time datetime="2011-08-07T13:00">13:00 – 13:45</time><span><a href="/artists/fences/">Fences</a></span></li>
       <li><time datetime="2011-08-07T14:05">14:05 – 14:45</time><span><a href="/artists/little-hurricane/">little hurricane</a></span></li>
       <li><time datetime="2011-08-07T15:15">15:15 – 16:00</time><span><a href="/artists/dale-earnhardt-jr-jr/">Dale Earnhardt Jr. Jr.</a></span></li>
       <li><time datetime="2011-08-07T16:30">16:30 – 17:15</time><span><a href="/artists/lissie/">Lissie</a></span></li>
@@ -386,7 +523,12 @@
       <li><time datetime="2011-08-07T19:00">19:00 – 20:00</time><span><a href="/artists/manchester-orchestra/">Manchester Orchestra</a><span class="also">Also here 2014, 2018, 2022</span></span></li>
       <li><time datetime="2011-08-07T20:30">20:30 – 21:30</time><span><a href="/artists/cold-war-kids/">Cold War Kids</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T12:00">12:00 – 12:45</time><span><a href="/artists/the-kingston-springs/">The Kingston Springs</a></span></li>
       <li><time datetime="2011-08-07T13:15">13:15 – 14:00</time><span>Deluka</span></li>
@@ -395,18 +537,28 @@
       <li><time datetime="2011-08-07T17:00">17:00 – 17:45</time><span>Boy &amp; Bear</span></li>
       <li><time datetime="2011-08-07T18:15">18:15 – 19:00</time><span>Sam Adams</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T11:30">11:30 – 11:55</time><span>Kate Diaz</span></li>
-      <li><time datetime="2011-08-07T12:30">12:30 – 12:55</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2010, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2011-08-07T12:30">12:30 – 12:55</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2015–2019, 2022–2026</span></span></li>
       <li><time datetime="2011-08-07T13:30">13:30 – 13:55</time><span><a href="/artists/happiness-club/">Happiness Club</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2011-08-07T14:30">14:30 – 14:55</time><span><a href="/artists/keller-williams/">Keller Williams</a></span></li>
-      <li><time datetime="2011-08-07T15:05">15:05 – 15:25</time><span><a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a><span class="also">Also here 2010, 2012, 2013, 2014</span></span></li>
+      <li><time datetime="2011-08-07T15:05">15:05 – 15:25</time><span><a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a><span class="also">Also here 2010, 2012–2014</span></span></li>
       <li><time datetime="2011-08-07T15:25">15:25 – 15:45</time><span><a href="/artists/lance-herbstrong/">Lance Herbstrong</a><span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2011-08-07T15:45">15:45 – 16:00</time><span>Perry Farrell<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2011-08-07T15:45">15:45 – 16:00</time><span><a href="/artists/perry-farrell/">Perry Farrell</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2011-08-07T16:15">16:15 – 16:40</time><span><a href="/artists/ralph-s-world/">Ralph's World</a><span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T12:00">12:00 – 12:55</time><span>Midnight Conspiracy</span></li>
       <li><time datetime="2011-08-07T13:00">13:00 – 13:45</time><span>Kyle Lucas &amp; Captain Midnite</span></li>
@@ -418,7 +570,12 @@
       <li><time datetime="2011-08-07T19:15">19:15 – 20:30</time><span><a href="/artists/modeselektor/">Modeselektor</a></span></li>
       <li><time datetime="2011-08-07T21:00">21:00 – 22:00</time><span><a href="/artists/kid-cudi/">KiD CuDi</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sony</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T12:00">12:00 – 12:45</time><span><a href="/artists/lord-huron/">Lord Huron</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2011-08-07T13:30">13:30 – 14:15</time><span><a href="/artists/imelda-may/">Imelda May</a></span></li>
@@ -426,13 +583,29 @@
       <li><time datetime="2011-08-07T17:00">17:00 – 18:00</time><span><a href="/artists/portugal-the-man/">Portugal. The Man</a><span class="also">Also here 2014, 2018, 2023</span></span></li>
       <li><time datetime="2011-08-07T19:00">19:00 – 20:00</time><span><a href="/artists/explosions-in-the-sky/">Explosions in the Sky</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Music Unlimited</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-08-07T12:45">12:45 – 13:30</time><span><a href="/artists/titus-andronicus/">Titus Andronicus</a></span></li>
       <li><time datetime="2011-08-07T14:15">14:15 – 15:00</time><span><a href="/artists/ryan-bingham-and-the-dead-horses/">Ryan Bingham &amp; The Dead Horses</a></span></li>
       <li><time datetime="2011-08-07T16:00">16:00 – 17:00</time><span>The Cars</span></li>
       <li><time datetime="2011-08-07T18:00">18:00 – 19:00</time><span><a href="/artists/arctic-monkeys/">Arctic Monkeys</a><span class="also">Also here 2014, 2018</span></span></li>
       <li><time datetime="2011-08-07T20:00">20:00 – 22:00</time><span><a href="/artists/foo-fighters/">Foo Fighters</a><span class="also">Also here 2021</span></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Lollapalooza 2011, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/young-the-giant/">Young The Giant</a><span class="note"><b>13:00</b> First set on Bud Light</span><span class="note"><b class="hot">22:00</b> Last set on Uline Warehouse, Summerfest 2019</span></li>
+      <li><a href="/artists/walk-the-moon/">Walk The Moon</a><span class="note"><b>12:45</b> First set on Music Unlimited</span><span class="note"><b class="hot">21:00</b> Last set on Fountain Lawn Stage, Bumbershoot 2014</span></li>
+      <li><a href="/artists/ana-tijoux/">Ana Tijoux</a><span class="note"><b>13:45</b> 3rd of 9 sets on Perry's</span><span class="note"><b class="hot">21:45</b> Last set on Acer, Lollapalooza Chile 2015</span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -451,6 +624,10 @@
       <li><a href="/artists/best-coast/">Best Coast</a></li>
       <li><a href="/artists/big-audio-dynamite/">Big Audio Dynamite</a></li>
       <li>Big Bang Boom</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 131 acts</summary>
+    <ul class="acts">
       <li>Black Cards</li>
       <li><a href="/artists/black-lips/">Black Lips</a></li>
       <li>Boy &amp; Bear</li>
@@ -488,7 +665,7 @@
       <li><a href="/artists/eminem/">Eminem</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/explosions-in-the-sky/">Explosions in the Sky</a></li>
       <li><a href="/artists/feed-me/">Feed Me</a></li>
-      <li>Fences</li>
+      <li><a href="/artists/fences/">Fences</a></li>
       <li><a href="/artists/fitz-and-the-tantrums/">Fitz &amp; The Tantrums</a><span class="also">Also here 2014, 2019</span></li>
       <li><a href="/artists/flogging-molly/">Flogging Molly</a></li>
       <li><a href="/artists/foo-fighters/">Foo Fighters</a><span class="also">Also here 2021</span></li>
@@ -509,10 +686,10 @@
       <li><a href="/artists/keller-williams/">Keller Williams</a></li>
       <li>Kerli</li>
       <li><a href="/artists/kid-cudi/">KiD CuDi</a><span class="also">Also here 2015</span></li>
-      <li>Kids These Days</li>
+      <li><a href="/artists/kids-these-days/">Kids These Days</a></li>
       <li>Kyle Lucas &amp; Captain Midnite</li>
       <li>L1ght</li>
-      <li>LADY D</li>
+      <li><a href="/artists/lady-d/">LADY D</a></li>
       <li><a href="/artists/lance-herbstrong/">Lance Herbstrong</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/le-butcherettes/">Le Butcherettes</a></li>
       <li>Lia Ices</li>
@@ -534,13 +711,13 @@
       <li>Northbrook Garage</li>
       <li><a href="/artists/ok-go/">Ok Go</a></li>
       <li>Patrick Stump</li>
-      <li>Perry Farrell<span class="also">Also here 2010</span></li>
-      <li>PerryEtty vs. Chris Cox<span class="also">Also here 2010</span></li>
-      <li><a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a><span class="also">Also here 2010, 2012, 2013, 2014</span></li>
+      <li><a href="/artists/perry-farrell/">Perry Farrell</a><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/perryetty-vs-chris-cox/">PerryEtty vs. Chris Cox</a><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a><span class="also">Also here 2010, 2012–2014</span></li>
       <li><a href="/artists/phantogram/">Phantogram</a><span class="also">Also here 2014, 2017</span></li>
       <li><a href="/artists/portugal-the-man/">Portugal. The Man</a><span class="also">Also here 2014, 2018, 2023</span></li>
       <li><a href="/artists/pretty-lights/">Pretty Lights</a></li>
-      <li><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2010, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2015–2019, 2022–2026</span></li>
       <li><a href="/artists/ralph-s-world/">Ralph's World</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/ratatat/">Ratatat</a></li>
       <li><a href="/artists/reptar/">Reptar</a></li>
@@ -583,14 +760,15 @@
       <li>Young Man</li>
       <li><a href="/artists/young-the-giant/">Young The Giant</a><span class="also">Also here 2014, 2021</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2011 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Lollapalooza in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/q-brothers/">Q Brothers</a> <span class="note">12 years: 2010, 2011, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/q-brothers/">Q Brothers</a> <span class="note">11 years: 2011, 2015–2019, 2022–2026</span></li>
       <li><a href="/artists/dj-mel/">DJ Mel</a> <span class="note">5 years: 2010, 2011, 2016, 2021, 2023</span></li>
-      <li><a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a> <span class="note">5 years: 2010, 2011, 2012, 2013, 2014</span></li>
+      <li><a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a> <span class="note">5 years: 2010–2014</span></li>
       <li><a href="/artists/cage-the-elephant/">Cage the Elephant</a> <span class="note">4 years: 2011, 2014, 2017, 2025</span></li>
       <li><a href="/artists/foster-the-people/">Foster The People</a> <span class="note">4 years: 2011, 2014, 2017, 2025</span></li>
       <li><a href="/artists/local-natives/">Local Natives</a> <span class="note">4 years: 2011, 2013, 2016, 2022</span></li>
@@ -620,10 +798,12 @@
       <li><strong aria-current="page">2011</strong></li>
       <li><a href="/past/lollapalooza-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>8 of the 143 acts</strong> are on the <a href="/past/lollapalooza-2010/">2010 bill</a> too: <a href="/artists/beats-antique/">Beats Antique</a>, <a href="/artists/dani-deahl/">Dani Deahl</a>, <a href="/artists/dj-mel/">DJ Mel</a>, <a href="/artists/joachim-garraud/">Joachim Garraud</a>, <a href="/artists/lance-herbstrong/">Lance Herbstrong</a>, <a href="/artists/perry-farrell/">Perry Farrell</a>, <a href="/artists/perryetty-vs-chris-cox/">PerryEtty vs. Chris Cox</a> and <a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a>.</p>
+    <p class="shared"><strong>3 of the 143 acts</strong> are on the <a href="/past/lollapalooza-2012/">2012 bill</a> too: <a href="/artists/delta-spirit/">Delta Spirit</a>, <a href="/artists/happiness-club/">Happiness Club</a> and <a href="/artists/peter-distefano-and-tor/">Peter DiStefano &amp; Tor</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2011-08-20.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20110820024548/http://lineup.lollapalooza.com/events/2011/08/05/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://web.archive.org/web/20110820024609/http://lineup.lollapalooza.com/events/2011/08/06" rel="nofollow noopener">Archived official page</a></li>
@@ -634,7 +814,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

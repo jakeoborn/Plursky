@@ -2255,17 +2255,56 @@ var _STYLIZED_LETTERS = {
   "ø": "o",
   "$": "s",
   "€": "e",
-  "1": "i"
+  "1": "i",
+  "¢": "c",
+  "ƶ": "z",
+  "ł": "l",
+  "æ": "ae",
+  "œ": "oe",
+  "ß": "ss",
+  "ð": "d",
+  "đ": "d",
+  "ı": "i",
+  "λ": "a",
+  "ξ": "e",
+  "я": "r",
+  "ʊ": "u"
 };
-function foldBilledName(s) {
-  return String(s || "").toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[¥ø$€1]/g, c => _STYLIZED_LETTERS[c]).replace(/[^\p{L}\p{N}]+/gu, "");
+function foldBilledWords(s) {
+  return String(s || "").toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[¥ø$€1¢ƶłæœßðđıλξяʊ]/g, c => _STYLIZED_LETTERS[c]).replace(/['’‘`]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+var _foldedBillings = new Map();
+function _foldedBilling(name) {
+  var f = _foldedBillings.get(name);
+  if (!f) {
+    var words = foldBilledWords(name),
+      bare = words.replace(/\band\b/g, " ").replace(/ +/g, " ").trim();
+    f = {
+      words,
+      bare,
+      joined: words.replace(/ /g, ""),
+      bareJoined: bare.replace(/ /g, "")
+    };
+    _foldedBillings.set(name, f);
+  }
+  return f;
+}
+function billedNameRank(name, query) {
+  var q = String(query || "").trim().toLowerCase(),
+    n = String(name || "").toLowerCase();
+  if (!q || !n) return 0;
+  var rank = (text, term) => !term ? 0 : text === term ? 100 : text.startsWith(term) ? 80 : text.includes(" " + term) ? 60 : text.includes(term) ? 40 : 0;
+  var typed = rank(n, q),
+    fq = foldBilledWords(q);
+  if (typed === 100 || fq.length < 2) return typed;
+  var f = _foldedBilling(name),
+    bare = fq.replace(/\band\b/g, " ").replace(/ +/g, " ").trim();
+  var joined = fq.replace(/ /g, ""),
+    bareJoined = bare.replace(/ /g, "");
+  return Math.max(typed, rank(f.words, fq), rank(f.bare, bare), joined.length >= 4 && f.joined.includes(joined) ? 40 : 0, bareJoined.length >= 4 && f.bareJoined.includes(bareJoined) ? 40 : 0);
 }
 function billedNameMatches(name, query) {
-  var q = String(query || "").trim().toLowerCase();
-  if (!q) return false;
-  if (String(name || "").toLowerCase().includes(q)) return true;
-  var fq = foldBilledName(q);
-  return !!fq && foldBilledName(name).includes(fq);
+  return billedNameRank(name, query) > 0;
 }
 function resolvedStageAnchors(cfg) {
   var byId = new Map();

@@ -124,6 +124,10 @@ function OnbSchedulePreview() {
     }) : React.createElement("path", {
       d: "M12 5 V19 M5 12 H19"
     })))));
+  }), React.createElement(PhotoCreditLink, {
+    style: {
+      padding: 0
+    }
   }));
 }
 function OnbCardPreview({
@@ -148,8 +152,7 @@ function OnbCardPreview({
           setCards(prev => ({
             ...prev,
             [i]: {
-              url: u,
-              credit: c._photoCredit || null
+              url: u
             }
           }));
         },
@@ -168,7 +171,7 @@ function OnbCardPreview({
       });
     };
   }, []);
-  return React.createElement("div", {
+  return React.createElement("div", null, React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "center",
@@ -195,14 +198,7 @@ function OnbCardPreview({
       height: "100%",
       display: "block"
     }
-  })), cards[i]?.credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    "data-onb-photo-credit": "1",
-    credit: cards[i].credit,
-    style: {
-      marginTop: 4,
-      overflowWrap: "anywhere"
-    }
-  }))));
+  }))))), React.createElement(PhotoCreditLink, null));
 }
 function OnbEditorialPlan({
   heads
@@ -517,10 +513,10 @@ function OnboardingModal({
   var scanFirst = page === "scan";
   var story = typeof page === "number" && page < 3;
   var cur = PAGES[story ? page : 2];
-  var term = q.trim().toLowerCase();
+  var term = q.trim();
   var now = Date.now();
   var upcoming = FESTIVALS_REGISTRY.filter(f => (f.config.endMs || 0) >= now).sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  var list = upcoming.filter(f => !term || `${f.config.name} ${f.config.location}`.toLowerCase().includes(term));
+  var list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
   var openNow = !FESTIVAL_CONFIG.endMs || FESTIVAL_CONFIG.endMs >= now;
   var fallback = openNow ? null : upcoming.find(f => typeof landingCanEnter === "function" ? landingCanEnter(f, now, !!window._isPlusSub?.()) : f.available) || null;
   return React.createElement("div", {
@@ -893,10 +889,10 @@ function SearchModal({
   var results = query.length === 0 ? [] : activeLineup().filter(a => {
     if (dayHits.length) return dayHits.includes(a.day);
     var stage = STAGES.find(s => s.id === a.stage);
-    return a.name.toLowerCase().includes(query) || a.genre.toLowerCase().includes(query) || (stage?.name || "").toLowerCase().includes(query) || (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) || (stage?.vibe || "").toLowerCase().includes(query) || ["legend", "legendary", "sunrise", "b2b"].includes(query) && isLegendary(a);
+    return billedNameMatches(a.name, query) || billedNameMatches(a.genre, query) || billedNameMatches(stage?.name, query) || (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) || (stage?.vibe || "").toLowerCase().includes(query) || ["legend", "legendary", "sunrise", "b2b"].includes(query) && isLegendary(a);
   }).sort((a, b) => {
-    var aStart = a.name.toLowerCase().startsWith(query);
-    var bStart = b.name.toLowerCase().startsWith(query);
+    var aStart = billedNameRank(a.name, query) >= 80;
+    var bStart = billedNameRank(b.name, query) >= 80;
     if (aStart !== bStart) return aStart ? -1 : 1;
     if (a.day !== b.day) return a.day - b.day;
     return toNightMin(a.start) - toNightMin(b.start);
@@ -1640,6 +1636,7 @@ function App() {
       localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved));
     } catch {}
   }, [state.saved]);
+  useCrewMembership(state.saved);
   React.useEffect(() => {
     var applyUrlParams = rawUrl => {
       try {

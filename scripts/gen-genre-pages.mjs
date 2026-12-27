@@ -17,15 +17,13 @@
 //   2. A genre gets a page only with MIN_ACTS distinct acts or more; smaller
 //      genres are listed on the index without a page.
 //   3. Festivals on a genre page rank by that genre's act count.
-//   4. Every page carries "Festival sources last checked on <date>" from
-//      checkedOn(), the same predicate the /f/ pages use.
-//   6. The intro names exactly the lineups the page counts.
+//   4. No page prints the day a source was checked: that is ours to know.
 //   5. <lastmod> moves only when a page's content changes (genres/lastmod.json).
+//   6. The intro names exactly the lineups the page counts.
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadRegistry } from './lib/load-registry.mjs';
-import { checkedOn } from './lib/festival-page-data.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const GENRE_FESTIVALS = ['edc-lv-2026'];
@@ -55,11 +53,6 @@ const acts = k => new Set([...tally.get(k).values()].flatMap(s => [...s])).size;
 const genres = [...tally.keys()].sort((x, y) => acts(y) - acts(x) || label.get(x).localeCompare(label.get(y)));
 const paged = genres.filter(k => acts(k) >= MIN_ACTS);
 const cfgOf = id => REG.find(e => e.config.id === id)?.config || {};
-const stampOf = ids => ids.map(id => checkedOn(cfgOf(id))).filter(Boolean).sort().pop() || null;
-// The date is the NEWEST read of a festival source (site, lineup, schedule,
-// map), not of the genre tags (Plursky's own), and older sources were read
-// earlier, so it says "last checked", never "checked against the sources".
-const stampHtml = d => d ? `  <p class="checked">Festival sources last checked on <time datetime="${d}">${d}</time>; each festival's page lists its sources.</p>\n` : '';
 // Name exactly the lineups a page counts, never a vaguer "festival lineups".
 const namesOf = ids => { const n = ids.map(id => cfgOf(id).name); return n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`; };
 const lineupOf = ids => `the ${namesOf(ids)} lineup${ids.length === 1 ? '' : 's'}`;
@@ -69,8 +62,7 @@ const lineupOf = ids => `the ${namesOf(ids)} lineup${ids.length === 1 ? '' : 's'
 const NOTE = `Genres here are Plursky's own tags on the ${GENRE_FESTIVALS.map(id => esc(cfgOf(id).name)).join(', ')} lineup. Only ${GENRE_FESTIVALS.map(id => esc(cfgOf(id).name)).join(', ')} is included; genre tags for other festivals have not been source-verified for these pages.`;
 const CSS = `<style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -84,7 +76,7 @@ const CSS = `<style>
   .intro { font-size:18px; margin:0 0 8px; max-width:44ch; } .checked, .note { color:var(--text-2); font-size:14px; }
   h2 { font-size:clamp(21px,3vw,26px); font-weight:600; margin:40px 0 10px; padding-top:22px; border-top:1px solid var(--line); }
   h2::before { content:""; display:block; width:28px; height:3px; background:var(--flare); margin:0 0 14px; }
-  ol.rank, ul.acts, ul.genres { padding-left:22px; } ul.acts { columns:2 200px; column-gap:24px; } ul.genres { columns:2 220px; }
+  ol.rank, ul.acts, ul.genres { padding-left:22px; } ul.acts { list-style:none; padding:0; margin:20px 0 28px; text-align:center; text-wrap:balance; font:800 clamp(21px,5.9vw,36px)/1.32 var(--f-title); letter-spacing:-.025em; } ul.acts li { display:inline; } ul.acts li:not(:last-child)::after { content:" ·"; color:var(--signal,#88D7C8); } ul.genres { columns:2 220px; }
   li { padding:4px 0; break-inside:avoid; } .n { color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>`;
@@ -112,6 +104,8 @@ ${APP_BANNER}<title>${esc(title)}</title>
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 ${CSS}
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-speakers.webp); }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
@@ -119,7 +113,7 @@ ${JSON.stringify(ld, null, 2)}
 <body>
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref('web-genre')}">Get the app</a></nav></div></header>
 ${body}
-<footer class="wrap">${lastmod ? `<p>Last updated <time datetime="${lastmod}">${lastmod}</time>.</p>` : ''}<p><a href="/genres/">All genres</a> · <a href="/welcome/#festivals">All festivals</a></p></footer>
+<footer class="wrap"><p><a href="/genres/">All genres</a> · <a href="/welcome/#festivals">All festivals</a></p></footer>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
@@ -136,7 +130,7 @@ function genrePage(k) {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <a href="/genres/">Genres</a> › <span aria-current="page">${esc(g)}</span></nav>
   <h1>${esc(g)}</h1>
   <p class="intro">${n} ${esc(g)} act${n === 1 ? '' : 's'} on ${esc(lineupOf(ranked.map(r => r[0])))}, by Plursky's own genre tags.</p>
-${stampHtml(stampOf(ranked.map(r => r[0])))}</div></div>
+</div></div>
 <div class="wrap">
   <section aria-labelledby="fest-h">
     <h2 id="fest-h">Where ${esc(g)} acts are billed</h2>
@@ -163,7 +157,7 @@ function indexPage() {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Genres</span></nav>
   <h1>Genres</h1>
   <p class="intro">${genres.length} genres on ${esc(lineupOf(GENRE_FESTIVALS))}, by Plursky's own genre tags.</p>
-${stampHtml(stampOf(GENRE_FESTIVALS))}</div></div>
+</div></div>
 <div class="wrap">
   <section aria-labelledby="g-h">
     <h2 id="g-h">All genres</h2>

@@ -10,11 +10,13 @@
 //   card time  a photo card prints when it was taken, not when it was imported
 //   filters    no "Live" filter before set times exist (#693), no "TBA 20" tab (#449)
 //   search     a weekday finds that weekday, on a festival that opens on a Wednesday
+//   spelling   "tiesto" finds Tiësto and "above and beyond" finds Above & Beyond
 //   covered    nothing floats over a paywall button (#101) or the last row of a tab
 //   return     coming back from an artist keeps the chosen day
 //   live       My plan on a live night keeps Share in reach (#540)
 //   grid       the first hour is not under the stage names (#553)
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
+//   wellness   the map's wellness panel reads on paper, in Light and Dark, at every level
 //   satellite  the map's style button changes the map
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -49,6 +51,38 @@ async function open(fid, { tab = "", storage = {}, timezoneId = "America/New_Yor
 const text = page => page.evaluate(() => document.body.innerText);
 
 const CASES = {
+  async wellness() {
+    const page = await open("lost-lands-2026");
+    const bad = await page.evaluate(async () => {
+      const out = [], px = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+      const rgb = c => { px.clearRect(0, 0, 1, 1); px.fillStyle = c; px.fillRect(0, 0, 1, 1); return [...px.getImageData(0, 0, 1, 1).data]; };
+      const lum = c => { const [r, g, b] = c.map(v => (v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4); return 0.2126 * r + 0.7152 * g + 0.0722 * b; };
+      const was = document.documentElement.getAttribute("data-mode");
+      for (const theme of ["light", "dark"]) for (const mins of [0, 80, 150]) {
+        document.documentElement.setAttribute("data-mode", theme);
+        localStorage.setItem("wellness", JSON.stringify({ lastDrink: Date.now() - mins * 60000, lastRest: Date.now() - mins * 60000 }));
+        const box = document.body.appendChild(document.createElement("div")), root = ReactDOM.createRoot(box);
+        root.render(React.createElement(WellnessPill));
+        await new Promise(r => setTimeout(r, 150));
+        box.querySelector("button").click();
+        await new Promise(r => setTimeout(r, 150));
+        const labels = [...box.querySelectorAll("span")].filter(e => /^(HYDRATION|ON FEET)$/.test(e.textContent));
+        if (labels.length !== 2) out.push(`${theme}: the panel did not open`);
+        for (const l of labels) for (const e of [l, l.nextElementSibling]) {
+          let p = e; while (p && !rgb(getComputedStyle(p).backgroundColor)[3]) p = p.parentElement;
+          const bg = rgb(getComputedStyle(p).backgroundColor).slice(0, 3), [r, g, b, a] = rgb(getComputedStyle(e).color);
+          const [x, y] = [lum([r, g, b].map((v, i) => v * a / 255 + bg[i] * (1 - a / 255))), lum(bg)].sort((m, n) => n - m);
+          const ratio = (x + 0.05) / (y + 0.05);
+          if (ratio < 4.5) out.push(`${theme}, ${mins} min: "${e.textContent}" ${ratio.toFixed(2)}:1`);
+        }
+        root.unmount(); box.remove();
+      }
+      if (was === null) document.documentElement.removeAttribute("data-mode"); else document.documentElement.setAttribute("data-mode", was);
+      return out;
+    });
+    check(!bad.length, `wellness: too faint on the panel: ${bad.join("; ")}`);
+    await page.context().close();
+  },
   async toast() {
     const page = await open("edc-lv-2026");
     const seen = await page.evaluate(async () => {
@@ -116,6 +150,12 @@ const CASES = {
   async filters() {
     const page = await open("lost-lands-2026", { tab: "lineup" });
     const chips = () => page.evaluate(() => [...document.querySelectorAll("button")].map(b => b.innerText.trim()));
+    // Once a festival has ended nothing can be live either; before that the filter is there.
+    await page.waitForFunction(() => [...document.querySelectorAll("button")].some(b => b.innerText.trim() === "My plan"), null, { timeout: 15000 }).catch(() => {});
+    check(!(await chips()).includes("Live"), "filters: a Live filter is offered after the festival has ended");
+    await page.evaluate(() => { FESTIVAL_CONFIG.endMs = Date.now() + 864e5; window._pushNav({ tab: "home" }); });
+    await page.waitForTimeout(300);
+    await page.evaluate(() => window._pushNav({ tab: "lineup" }));
     await page.waitForFunction(() => [...document.querySelectorAll("button")].some(b => b.innerText.trim() === "Live"), null, { timeout: 15000 }).catch(() => {});
     check((await chips()).includes("Live"), "filters: a festival with set times has no Live filter");
     // The same festival with its times taken away, so no case waits on a real announcement.
@@ -148,6 +188,37 @@ const CASES = {
     check(found.wed && found.wedLabel, "search: \"wed\" does not find Wednesday's acts at Lost Lands");
     check(found.fri, "search: \"fri\" finds Wednesday's acts at Lost Lands");
     check(/Wednesday/.test(found.chips) && !/Kinetic/.test(found.chips), "search: the suggestions are another festival's");
+    await page.context().close();
+  },
+
+  async spelling() {
+    // Search and the Lineup tab, on a festival with set times: EDC bills Tiësto and Above & Beyond.
+    const page = await open("edc-lv-2026", { tab: "lineup" });
+    const found = await page.evaluate(async () => {
+      const wait = ms => new Promise(r => setTimeout(r, ms)), set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
+      const box = document.body.appendChild(document.createElement("div"));
+      ReactDOM.createRoot(box).render(React.createElement(SearchModal, { onClose() {}, onSelectArtist() {}, saved: [] }));
+      await wait(300);
+      const input = box.querySelector("input"), out = {};
+      for (const q of ["tiesto", "above and beyond"]) {
+        set.call(input, q); input.dispatchEvent(new Event("input", { bubbles: true }));
+        await wait(300);
+        out[q] = box.innerText;
+      }
+      box.remove();
+      return out;
+    });
+    check(/Tiësto/i.test(found.tiesto), "spelling: Search does not find Tiësto for \"tiesto\"");
+    check(/Above & Beyond/i.test(found["above and beyond"]), "spelling: Search does not find Above & Beyond for \"above and beyond\"");
+    await page.locator('button[aria-label*="earch"]').first().click();
+    await page.getByPlaceholder("Search artists, stages, genres…").fill("tiesto");
+    await page.waitForTimeout(400);
+    check(/Tiësto|other day/i.test(await text(page)), "spelling: the Lineup tab does not find Tiësto for \"tiesto\"");
+    // A live, clashing, top billed row has three words before its stage: it wraps, the stage is never cut off.
+    await page.getByPlaceholder("Search artists, stages, genres…").fill("");
+    await page.waitForTimeout(400);
+    const cut = await page.evaluate(() => { const m = document.querySelector("[data-set-meta]"); if (!m) return "no row"; m.style.width = "90px"; m.append(" Live · Clash · Top billed · A long stage name"); return m.scrollWidth > m.clientWidth ? "cut off" : ""; });
+    check(!cut, `spelling: a lineup row's stage name is ${cut}`);
     await page.context().close();
   },
 

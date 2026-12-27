@@ -14,12 +14,6 @@ function isLegendary(a) {
   return false;
 }
 
-// Search folds case AND accents ("chloe" finds "Chloé Caillet"); the row
-// still shows the official spelling.
-function _searchFold(s) {
-  return String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-}
-
 // ── ICS calendar export ──────────────────────────────────────
 function _msToIcsDate(ms) {
   const d = new Date(ms);
@@ -384,6 +378,7 @@ function NightWizard({ state, setState, onClose }) {
                 </div>
               </div>
             )}
+            <PhotoCreditLink />
           </>
         )}
       </div>
@@ -651,9 +646,6 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
   const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   const [failed, setFailed] = React.useState(false);
   const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
-  const credit = photo && rec.author && rec.licenseId && rec.licenseUrl
-    ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-    : null;
   // Top of the poster when it bills one; else these are just the last sets
   // on each stage, so the card says so rather than calling them headliners.
   const word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
@@ -683,9 +675,6 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
           })}
         </ol>
       </div>
-      {credit && typeof PhotoCredit === "function" && (
-        <PhotoCredit className="spot-credit" credit={credit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-      )}
     </section>
   );
 }
@@ -713,9 +702,7 @@ function LineupScreen({ state, setState }) {
   // Wholly untimed (no act has a set time): what the user saves is a
   // SHORTLIST, and search and the shortlist span every day.
   const _untimed = shortlistMode();
-  // Accent folding is part of the opt-in shortlist; other lineups keep
-  // today's case-only match.
-  const _fold = _untimed ? _searchFold : (s => String(s || "").toLowerCase());
+  const crew = useCrewMembers();
   const [filter, setFilter] = React.useState("all"); // all | saved
   const [stageFilter, setStageFilter] = React.useState("all"); // all | stage id
   const [tierFilter, setTierFilter] = React.useState("all"); // all | head | prime | open | legend
@@ -1038,7 +1025,7 @@ function LineupScreen({ state, setState }) {
   // act is found wherever it plays (Day TBA included) without tapping days.
   const _acrossDays = _untimed && (!!q.trim() || filter === "saved");
   const dayArtists = React.useMemo(() => {
-    const term = _fold(q.trim());
+    const term = q.trim();
     return lineupFor(weekendFilter)
       .filter(a => _acrossDays || a.day === day)
       .filter(a => weekendFilter === "all" || actPlaysWeekend(a, weekendFilter))
@@ -1056,9 +1043,9 @@ function LineupScreen({ state, setState }) {
       .filter(a => {
         if (!term) return true;
         const st = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-        return _fold(a.name).includes(term)
-          || _fold(a.genre).includes(term)
-          || _fold(st?.name).includes(term);
+        return billedNameMatches(a.name, term)
+          || billedNameMatches(a.genre, term)
+          || billedNameMatches(st?.name, term);
       })
       .sort((a, b) => {
         // Across days (untimed search or shortlist): in day order, pending last.
@@ -1090,14 +1077,14 @@ function LineupScreen({ state, setState }) {
   // user to tap all three chips to find out. Same name/genre/stage test as the
   // filter above, day deliberately ignored.
   const _otherDayHits = React.useMemo(() => {
-    const term = _fold(q.trim());
+    const term = q.trim();
     if (!term) return 0;
     return lineupFor(weekendFilter).filter(a => {
       if (a.day === day) return false;
       const st = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-      return _fold(a.name).includes(term)
-        || _fold(a.genre).includes(term)
-        || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term)
+        || billedNameMatches(a.genre, term)
+        || billedNameMatches(st?.name, term);
     }).length;
   }, [q, day, weekendFilter]);
 
@@ -1240,7 +1227,8 @@ function LineupScreen({ state, setState }) {
       {[{ id: "saved", label: _untimed ? "Shortlist" : "My plan", n: _untimed ? totalSaved : dayStats.find(x => x.n === day)?.count }, { id: "now", label: "Live", n: NOW.night === day ? (NOW.liveIds || []).length : 0 }]
         // No set times yet means nothing can be live: a "Live" chip there is a
         // dead filter (walkthrough W13, DWP before its times were published).
-        .filter(o => !(o.id === "now" && _untimed)).map(o => {
+        // The same once the festival has ended.
+        .filter(o => !(o.id === "now" && (_untimed || Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)))).map(o => {
         const on = filter === o.id;
         return (
           <button key={o.id} aria-pressed={on} className="duo-chip" style={{ flex: "none" }}
@@ -1458,7 +1446,7 @@ function LineupScreen({ state, setState }) {
               <span className="duo-label" style={{ fontSize: 12 }}>{label}</span>
               {d.n != null && <span className="duo-data-s" style={{ color: on ? "var(--ink-2)" : "var(--ink-3)" }}>{dateText}</span>}
               {d.count > 0 && (
-                <span aria-hidden="true" className="duo-data-s" style={{ color: d.clashes ? "var(--clash)" : "var(--acc-ink)", whiteSpace: "nowrap" }}>
+                <span aria-hidden="true" className={`day-n${d.clashes ? " clash" : ""}`}>
                   {d.count}
                 </span>
               )}
@@ -1713,7 +1701,7 @@ function LineupScreen({ state, setState }) {
                   <span data-set-name data-fit-name data-fit-min="14" className="duo-headline"
                     style={{ fontWeight: 700, color: "var(--ink)", whiteSpace: "nowrap", overflowWrap: "break-word" }}>{actDisplayName(a.name)}</span>
                   <span data-set-meta style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    overflowWrap: "break-word" }}>
                     <span aria-hidden="true" style={{ display: "inline-block", width: 7, height: 7, borderRadius: 4,
                       background: isLive && filter === "all" ? "var(--live)" : dotColor, marginRight: 6, verticalAlign: "1px" }} />
                     {isLive && filter !== "now" && <span style={{ color: "var(--live)", fontWeight: 600 }}>Live · </span>}
@@ -1728,6 +1716,7 @@ function LineupScreen({ state, setState }) {
                     <span data-set-time-status style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{SET_TIMES_UNCONFIRMED}</span>
                   )}
                   {win && win.partial && <span data-attend-window={a.id} style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{attendWindowLabel(a, win)}</span>}
+                  {crewSavedLine(crew, a.id) && <span data-crew-saved={a.id} style={{ font: "600 13px/1.385 var(--f-ui)", color: "var(--acc-ink)", overflowWrap: "anywhere" }}>{crewSavedLine(crew, a.id)}</span>}
                   {/* A clash names the other side (lane ruling 2026-09-26), so
                       choosing between them means something. It wraps: a name
                       is never truncated. */}
@@ -1784,6 +1773,7 @@ function LineupScreen({ state, setState }) {
           }
           return rows;
         })()}
+        {viewMode === "list" && <PhotoCreditLink />}
       </ScrollBody>
 
       {/* Jump to now: only on the running night. LIST shows it only while
@@ -1972,12 +1962,6 @@ function _schedSlotText(slot, cfg) {
   const wk = slot.weekend && slot.weekend !== "both" ? `${slot.weekend} · ` : "";
   return `${wk}${d ? d.short : `DAY ${slot.day}`} · ${slot.start ? fmt12(slot.start) : "time TBA"} · ${st ? st.name : "stage TBA"}`;
 }
-function _schedObserved(src) {
-  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec((src && src.observedAt) || "");
-  if (!m) return "";
-  const mon = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2] - 1];
-  return m[3] ? `${mon} ${+m[3]}` : `${mon} ${m[1]}`;
-}
 function ScheduleReviewSheet({ saved, onClose }) {
   const cfg = FESTIVAL_CONFIG, fid = cfg.id;
   const { perm } = useNotifications();
@@ -2036,10 +2020,10 @@ function ScheduleReviewSheet({ saved, onClose }) {
     if (rem) out.push(rem.to == null ? "Its reminder is cancelled." : rem.from == null ? `New reminder at ${clock(rem.to)}.` : `Reminder moves to ${clock(rem.to)}.`);
     return out;
   };
-  const src = r && r.source, observed = _schedObserved(src);
+  const src = r && r.source;
   let host = "";
   try { host = src && src.url ? new URL(src.url).hostname.replace(/^www\./, "") : ""; } catch {}
-  const basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`, observed && `observed ${observed}`].filter(Boolean).join(" · ") : "";
+  const basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`][0] : "";
   const others = r && !r.upToDate ? r.shown.changes.filter(c => !saved.includes(c.id)) : [];
   const counts = r && r.shown.counts;
   const moved = r ? r.shown.changes.filter(c => c.before && c.after).length : 0;
@@ -2782,6 +2766,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
           {unplaced.length > 0 && (
             <GridUnplacedGroup width={boxW} sets={unplaced} state={state} setState={setState} />
           )}
+          <PhotoCreditLink style={{ position: "sticky", left: 0, width: boxW, paddingBottom: 24 }} />
         </div>
       </div>
     </div>

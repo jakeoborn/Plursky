@@ -17,6 +17,30 @@
       ]
     ]
   },
+  "lollapalooza-argentina-2015": {
+    "festivalId": "lollapalooza-argentina",
+    "name": "Lollapalooza Argentina 2015",
+    "year": 2015,
+    "timezone": "America/Argentina/Buenos_Aires",
+    "rolloverHour": 6,
+    "method": "unofficial_schedule",
+    "dates": [
+      [
+        "2015-03-21",
+        "Saturday"
+      ],
+      [
+        "2015-03-22",
+        "Sunday"
+      ]
+    ],
+    "exclude": {
+      "stages": [
+        "Kidzapalooza"
+      ],
+      "why": "Kidzapalooza is the children's area: storytelling, circus and family shows, not the festival's music sets."
+    }
+  },
   "lollapalooza-argentina-2017": {
     "festivalId": "lollapalooza-argentina",
     "name": "Lollapalooza Argentina 2017",

@@ -1,4 +1,4 @@
-// Plursky web analytics: anonymous page views plus four product events,
+// Plursky web analytics: anonymous page views plus seven named events (EVENTS),
 // sent to PostHog (US cloud). Plain JS, loaded by index.html and by the
 // generated /f/, /artists/, /genres/ and /welcome/ pages.
 //
@@ -8,6 +8,10 @@
 //  - No cookies and no localStorage. PostHog keeps its random visitor id in
 //    sessionStorage, so it lives for one browser tab and is gone when the tab
 //    closes: a visit can be counted, a person cannot be followed across visits.
+//  - Two kinds of link tap are counted, and no other click: a ticket link
+//    (marked data-plk-ticket) and a link to Plursky on the App Store. Only the
+//    kind of link and the kind of page go with the count, never the link's
+//    text or address.
 //  - No person profiles, no session recording, no autocapture of clicks or
 //    text, no heatmaps, no surveys, no feature flags, and no extra scripts
 //    fetched from PostHog's servers (the no-external bundle, pinned with SRI).
@@ -34,7 +38,7 @@
   // app.jsx). lineup= and crew= carry friends' share ids, so they go.
   var KEEP_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "utm_source", "utm_medium", "utm_campaign"];
   var EVENT_PROPS = ["festival_id", "source", "surface", "files", "mode", "product_id", "trigger", "page_type"];
-  var EVENTS = ["festival_opened", "lineup_viewed", "photo_scan_started", "plus_paywall_viewed", "plus_checkout_started"];
+  var EVENTS = ["festival_opened", "lineup_viewed", "photo_scan_started", "plus_paywall_viewed", "plus_checkout_started", "ticket_link_tapped", "app_store_link_tapped"];
 
   var queue = [];
   var ph = null; // the PostHog instance, once loaded
@@ -125,6 +129,31 @@
       else if (d.name === "plus_purchase_start") track("plus_checkout_started", { product_id: d.product_id, trigger: d.trigger || d.rescue_trigger });
     });
   } catch (e) {}
+
+  // "/f/edc-lv-2027/" is a festival page, "/" is the app itself.
+  function pageType() {
+    var first = String(w.location.pathname || "/").split("/")[1];
+    return { f: "festival", past: "past", artists: "artist", genres: "genre", welcome: "welcome", first: "first" }[first] || "app";
+  }
+  function festivalId() {
+    var m = /^\/f\/([a-z0-9-]+)\//.exec(w.location.pathname || "");
+    if (m) return m[1];
+    return pageType() === "app" && w.FESTIVAL_CONFIG && w.FESTIVAL_CONFIG.id || null;
+  }
+  // Listens on the way down, so a handler that stops the event cannot hide a
+  // tap. Never prevents or delays the link.
+  function onLinkTap(e) {
+    try {
+      if (e.type === "auxclick" && e.button !== 1) return; // middle click opens a tab, right click does not
+      var a = e.target && e.target.closest && e.target.closest("a[href]");
+      if (!a) return;
+      var kind = a.getAttribute("data-plk-ticket");
+      if (kind) track("ticket_link_tapped", { source: kind, page_type: pageType(), festival_id: festivalId() });
+      else if (a.hostname === "apps.apple.com" && /\/id6768888507$/.test(a.pathname)) track("app_store_link_tapped", { page_type: pageType(), festival_id: festivalId() });
+    } catch (err) {}
+  }
+  w.document.addEventListener("click", onLinkTap, true);
+  w.document.addEventListener("auxclick", onLinkTap, true);
 
   var started = false;
   function start() {

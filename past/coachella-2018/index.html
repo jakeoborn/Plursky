@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -200,15 +228,24 @@
   <span class="stamp">Past edition</span>
   <h1>Coachella 2018</h1>
   <p class="meta">Apr 13–15 &amp; 20–22, 2018 · Empire Polo Club</p>
-  <p class="intro">Coachella 2018 set times and lineup: 473 sets on 9 stages at Empire Polo Club, Apr 13–15 &amp; 20–22, 2018. The day, stage and time of each set are from Clashfinder (fan-made).</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=coachella-2018">Open Coachella 2018 in Plursky</a><a class="btn ghost" href="/f/coachella-2027/">Coachella 2027</a></div>
+  <p class="intro">Coachella 2018 set times and lineup: 473 sets on 9 stages at Empire Polo Club, Apr 13–15 &amp; 20–22, 2018, with <a href="/artists/the-weeknd/">The Weeknd</a>, Beyoncé and <a href="/artists/eminem/">Eminem</a>. The day, stage and time of each set are from Clashfinder (fan-made).</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=coachella-2018">Open Coachella 2018 in Plursky</a><a class="btn ghost" href="/f/coachella-2027/">Coachella 2027</a><a class="btn ghost" href="/first/#add=coachella-2018">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Coachella 2018 set times</h2>
     <p class="note">473 sets on 9 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Weekend 1 · Friday, April 13</h3>
+    <span class="n">81 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T15:20">15:20 – 16:10</time><span><a href="/artists/los-angeles-azules/">Los Ángeles Azules</a></span></li>
       <li><time datetime="2018-04-13T16:35">16:35 – 17:20</time><span><a href="/artists/superduperkyle/">SuperDuperKyle</a></span></li>
@@ -218,7 +255,12 @@
       <li><time datetime="2018-04-13T21:55">21:55 – 22:45</time><span>SZA<span class="also">Also here 2016</span></span></li>
       <li><time datetime="2018-04-13T23:25">23:25 – 01:00</time><span><a href="/artists/the-weeknd/">The Weeknd</a><span class="also">Also here 2012, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor Theatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T13:30">13:30 – 14:20</time><span>JustPudge</span></li>
       <li><time datetime="2018-04-13T14:40">14:40 – 15:25</time><span><a href="/artists/knox-fortune/">Knox Fortune</a></span></li>
@@ -229,7 +271,12 @@
       <li><time datetime="2018-04-13T20:55">20:55 – 21:50</time><span><a href="/artists/st-vincent/">St. Vincent</a><span class="also">Also here 2012, 2015</span></span></li>
       <li><time datetime="2018-04-13T22:30">22:30 – 00:00</time><span><a href="/artists/jean-michel-jarre/">Jean-Michel Jarre</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T12:30">12:30 – 13:10</time><span>DMM</span></li>
       <li><time datetime="2018-04-13T13:30">13:30 – 14:10</time><span>Benjamin Clementine</span></li>
@@ -243,9 +290,14 @@
       <li><time datetime="2018-04-13T22:45">22:45 – 23:45</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014, 2016, 2023</span></span></li>
       <li><time datetime="2018-04-13T00:00">00:00 – 01:00</time><span><a href="/artists/carpenter-brut/">Carpenter Brut</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sonora</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-13T12:00">12:00 – 13:00</time><span><a href="/artists/jim-smith/">Jim Smith</a><span class="also">Also here 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2018-04-13T12:00">12:00 – 13:00</time><span><a href="/artists/jim-smith/">Jim Smith</a><span class="also">Also here 2017, 2019, 2022–2026</span></span></li>
       <li><time datetime="2018-04-13T13:00">13:00 – 13:30</time><span>Señor Kino</span></li>
       <li><time datetime="2018-04-13T13:50">13:50 – 14:30</time><span><a href="/artists/boogarins/">Boogarins</a></span></li>
       <li><time datetime="2018-04-13T14:55">14:55 – 15:30</time><span>Fazerdaze</span></li>
@@ -254,7 +306,12 @@
       <li><time datetime="2018-04-13T18:10">18:10 – 18:55</time><span><a href="/artists/the-regrettes/">The Regrettes</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2018-04-13T19:20">19:20 – 20:10</time><span>The Buttertones</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T11:45">11:45 – 12:25</time><span>Francesca Harding</span></li>
       <li><time datetime="2018-04-13T12:25">12:25 – 13:15</time><span>Smiles Davis</span></li>
@@ -268,7 +325,12 @@
       <li><time datetime="2018-04-13T22:00">22:00 – 23:00</time><span><a href="/artists/soulwax/">Soulwax</a></span></li>
       <li><time datetime="2018-04-13T23:35">23:35 – 01:00</time><span>Jamiroquai</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T11:00">11:00 – 12:00</time><span>Late Night Laggers</span></li>
       <li><time datetime="2018-04-13T12:00">12:00 – 13:35</time><span><a href="/artists/gingee/">Gingee</a><span class="also">Also here 2022, 2023, 2025, 2026</span></span></li>
@@ -282,7 +344,12 @@
       <li><time datetime="2018-04-13T22:25">22:25 – 23:25</time><span><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2018-04-13T23:50">23:50 – 01:00</time><span><a href="/artists/rezz/">REZZ</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Yuma</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T12:00">12:00 – 13:45</time><span><a href="/artists/anakim/">Anakim</a></span></li>
       <li><time datetime="2018-04-13T13:45">13:45 – 15:15</time><span><a href="/artists/jesse-calosso/">Jesse Calosso</a></span></li>
@@ -292,7 +359,12 @@
       <li><time datetime="2018-04-13T19:45">19:45 – 21:15</time><span><a href="/artists/moon-boots/">Moon Boots</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2018-04-13T21:15">21:15 – 00:00</time><span>Detroit Love: Carl Craig, Kyle Hall &amp; Moodymann</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Do LaB</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T12:30">12:30 – 13:45</time><span><a href="/artists/henry-pope/">Henry Pope</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2018-04-13T13:45">13:45 – 15:00</time><span><a href="/artists/yahtzel/">Yahtzel</a></span></li>
@@ -305,7 +377,12 @@
       <li><time datetime="2018-04-13T22:30">22:30 – 23:45</time><span><a href="/artists/eprom/">EPROM</a></span></li>
       <li><time datetime="2018-04-13T23:45">23:45 – 01:00</time><span><a href="/artists/ekali/">Ekali</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-13T12:00">12:00 – 13:15</time><span>Cozy Boys</span></li>
       <li><time datetime="2018-04-13T13:15">13:15 – 15:00</time><span><a href="/artists/sinden/">Sinden</a></span></li>
@@ -316,8 +393,18 @@
       <li><time datetime="2018-04-13T19:45">19:45 – 21:00</time><span><a href="/artists/12th-planet/">12th Planet</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2018-04-13T21:00">21:00 – 22:00</time><span><a href="/artists/londonbridge/">LondonBridge</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Weekend 1 · Saturday, April 14</h3>
+    <span class="n">78 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T15:55">15:55 – 16:55</time><span>Nile Rodgers &amp; CHIC</span></li>
       <li><time datetime="2018-04-14T17:20">17:20 – 18:10</time><span><a href="/artists/chromeo/">Chromeo</a><span class="also">Also here 2011, 2014, 2023</span></span></li>
@@ -326,7 +413,12 @@
       <li><time datetime="2018-04-14T21:15">21:15 – 22:05</time><span><a href="/artists/haim/">HAIM</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2018-04-14T23:05">23:05 – 01:00</time><span>Beyoncé</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor Theatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T13:00">13:00 – 13:50</time><span><a href="/artists/alf-alpha/">Alf Alpha</a><span class="also">Also here 2011, 2012, 2014, 2015, 2019</span></span></li>
       <li><time datetime="2018-04-14T14:20">14:20 – 15:00</time><span><a href="/artists/sir-sly/">Sir Sly</a></span></li>
@@ -337,7 +429,12 @@
       <li><time datetime="2018-04-14T20:40">20:40 – 21:30</time><span><a href="/artists/fleet-foxes/">Fleet Foxes</a></span></li>
       <li><time datetime="2018-04-14T22:10">22:10 – 23:10</time><span><a href="/artists/alt-j/">alt-J</a><span class="also">Also here 2013, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T12:00">12:00 – 12:50</time><span>Birdtastique</span></li>
       <li><time datetime="2018-04-14T13:00">13:00 – 13:40</time><span><a href="/artists/ron-gallo/">Ron Gallo</a></span></li>
@@ -351,9 +448,14 @@
       <li><time datetime="2018-04-14T22:10">22:10 – 22:55</time><span><a href="/artists/tom-misch/">Tom Misch</a></span></li>
       <li><time datetime="2018-04-14T23:20">23:20 – 00:20</time><span><a href="/artists/highly-suspect/">Highly Suspect</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sonora</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-14T12:00">12:00 – 13:00</time><span><a href="/artists/jim-smith/">Jim Smith</a><span class="also">Also here 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2018-04-14T12:00">12:00 – 13:00</time><span><a href="/artists/jim-smith/">Jim Smith</a><span class="also">Also here 2017, 2019, 2022–2026</span></span></li>
       <li><time datetime="2018-04-14T13:00">13:00 – 13:40</time><span>Bane's World</span></li>
       <li><time datetime="2018-04-14T14:05">14:05 – 14:45</time><span><a href="/artists/otoboke-beaver/">Otoboke Beaver</a></span></li>
       <li><time datetime="2018-04-14T15:10">15:10 – 15:50</time><span><a href="/artists/mild-high-club/">Mild High Club</a></span></li>
@@ -364,7 +466,12 @@
       <li><time datetime="2018-04-14T20:50">20:50 – 21:40</time><span>Oh Sees</span></li>
       <li><time datetime="2018-04-14T22:05">22:05 – 23:05</time><span><a href="/artists/hundred-waters/">Hundred Waters</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T12:30">12:30 – 13:30</time><span>Salami Rose Joe Lewis</span></li>
       <li><time datetime="2018-04-14T13:50">13:50 – 14:20</time><span>Chloe x Halle</span></li>
@@ -375,11 +482,16 @@
       <li><time datetime="2018-04-14T19:20">19:20 – 20:10</time><span><a href="/artists/tash-sultana/">Tash Sultana</a></span></li>
       <li><time datetime="2018-04-14T20:35">20:35 – 21:20</time><span><a href="/artists/alvvays/">Alvvays</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2018-04-14T21:50">21:50 – 22:40</time><span><a href="/artists/jungle/">Jungle</a><span class="also">Also here 2015, 2024</span></span></li>
-      <li><time datetime="2018-04-14T23:10">23:10 – 00:10</time><span>X Japan</span></li>
+      <li><time datetime="2018-04-14T23:10">23:10 – 00:10</time><span><a href="/artists/x-japan/">X Japan</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-14T12:00">12:00 – 13:20</time><span><a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a><span class="also">Also here 2012, 2015, 2016, 2017, 2019</span></span></li>
+      <li><time datetime="2018-04-14T12:00">12:00 – 13:20</time><span><a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a><span class="also">Also here 2012, 2015–2017, 2019</span></span></li>
       <li><time datetime="2018-04-14T13:30">13:30 – 14:20</time><span><a href="/artists/kittens/">KITTENS</a></span></li>
       <li><time datetime="2018-04-14T14:30">14:30 – 15:20</time><span><a href="/artists/ac-slater/">AC Slater</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2018-04-14T15:30">15:30 – 16:20</time><span><a href="/artists/ekali/">Ekali</a><span class="also">Also here 2016</span></span></li>
@@ -389,7 +501,12 @@
       <li><time datetime="2018-04-14T20:50">20:50 – 21:35</time><span><a href="/artists/blackbear/">blackbear</a></span></li>
       <li><time datetime="2018-04-14T22:05">22:05 – 23:05</time><span><a href="/artists/post-malone/">Post Malone</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Yuma</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T13:00">13:00 – 15:00</time><span><a href="/artists/sahar-z/">Sahar Z</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2018-04-14T15:00">15:00 – 16:00</time><span><a href="/artists/jason-bentley/">Jason Bentley</a><span class="also">Also here 2010, 2013, 2015</span></span></li>
@@ -400,7 +517,12 @@
       <li><time datetime="2018-04-14T20:20">20:20 – 21:30</time><span><a href="/artists/pachanga-boys/">Pachanga Boys</a></span></li>
       <li><time datetime="2018-04-14T21:30">21:30 – 23:00</time><span><a href="/artists/the-black-madonna/">The Black Madonna</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Do LaB</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T12:00">12:00 – 13:15</time><span><a href="/artists/willaris-k/">Willaris. K</a></span></li>
       <li><time datetime="2018-04-14T13:15">13:15 – 14:30</time><span><a href="/artists/goldfish/">Goldfish</a></span></li>
@@ -411,10 +533,15 @@
       <li><time datetime="2018-04-14T20:00">20:00 – 21:30</time><span><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2014, 2017, 2022</span></span></li>
       <li><time datetime="2018-04-14T21:30">21:30 – 23:00</time><span>ZHU<span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-14T12:00">12:00 – 13:15</time><span><a href="/artists/young-bombs/">YOUNG BOMBS</a></span></li>
-      <li><time datetime="2018-04-14T13:15">13:15 – 14:30</time><span><a href="/artists/devault/">DEVAULT</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2018-04-14T13:15">13:15 – 14:30</time><span><a href="/artists/devault/">DEVAULT</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2018-04-14T14:30">14:30 – 15:45</time><span><a href="/artists/brownies-and-lemonade-all-stars/">Brownies &amp; Lemonade All-Stars</a></span></li>
       <li><time datetime="2018-04-14T15:45">15:45 – 17:00</time><span><a href="/artists/krane/">KRANE</a></span></li>
       <li><time datetime="2018-04-14T17:00">17:00 – 18:15</time><span><a href="/artists/wuki/">Wuki</a></span></li>
@@ -422,10 +549,20 @@
       <li><time datetime="2018-04-14T19:30">19:30 – 21:00</time><span><a href="/artists/busta-rhymes/">Busta Rhymes</a></span></li>
       <li><time datetime="2018-04-14T21:00">21:00 – 22:00</time><span><a href="/artists/dj-qbert/">DJ QBert</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Weekend 1 · Sunday, April 15</h3>
+    <span class="n">79 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-15T13:30">13:30 – 14:10</time><span><a href="/artists/gabe-real/">Gabe Real</a><span class="also">Also here 2011, 2012, 2015, 2016, 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2018-04-15T13:30">13:30 – 14:10</time><span><a href="/artists/gabe-real/">Gabe Real</a><span class="also">Also here 2011, 2012, 2015–2017, 2019, 2022–2026</span></span></li>
       <li><time datetime="2018-04-15T14:20">14:20 – 15:10</time><span><a href="/artists/lion-babe/">LION BABE</a></span></li>
       <li><time datetime="2018-04-15T15:35">15:35 – 16:25</time><span><a href="/artists/lany/">LANY</a></span></li>
       <li><time datetime="2018-04-15T16:45">16:45 – 17:30</time><span><a href="/artists/vance-joy/">Vance Joy</a><span class="also">Also here 2015</span></span></li>
@@ -434,7 +571,12 @@
       <li><time datetime="2018-04-15T20:40">20:40 – 21:40</time><span><a href="/artists/odesza/">ODESZA</a><span class="also">Also here 2014, 2015</span></span></li>
       <li><time datetime="2018-04-15T22:20">22:20 – 00:00</time><span><a href="/artists/eminem/">Eminem</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor Theatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T13:30">13:30 – 14:00</time><span>Juice won</span></li>
       <li><time datetime="2018-04-15T14:15">14:15 – 15:00</time><span>MAGIC GIANT</span></li>
@@ -445,7 +587,12 @@
       <li><time datetime="2018-04-15T20:30">20:30 – 21:20</time><span><a href="/artists/miguel/">Miguel</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2018-04-15T21:50">21:50 – 22:50</time><span><a href="/artists/a-perfect-circle/">A Perfect Circle</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T12:00">12:00 – 12:50</time><span>Phantom Thrett</span></li>
       <li><time datetime="2018-04-15T13:10">13:10 – 13:50</time><span>Westside Gunn + Conway</span></li>
@@ -458,7 +605,12 @@
       <li><time datetime="2018-04-15T21:20">21:20 – 22:00</time><span><a href="/artists/kamaiyah/">Kamaiyah</a></span></li>
       <li><time datetime="2018-04-15T22:25">22:25 – 23:25</time><span><a href="/artists/barclay-crenshaw/">Barclay Crenshaw</a><span class="also">Also here 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sonora</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T12:00">12:00 – 13:00</time><span>Mu$ty Boyz</span></li>
       <li><time datetime="2018-04-15T13:00">13:00 – 13:40</time><span><a href="/artists/the-delirians/">The Delirians</a></span></li>
@@ -469,7 +621,12 @@
       <li><time datetime="2018-04-15T18:35">18:35 – 19:25</time><span><a href="/artists/john-maus/">John Maus</a></span></li>
       <li><time datetime="2018-04-15T19:50">19:50 – 20:40</time><span><a href="/artists/princess-nokia/">Princess Nokia</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T11:30">11:30 – 12:20</time><span>Pax</span></li>
       <li><time datetime="2018-04-15T12:30">12:30 – 13:10</time><span><a href="/artists/rolling-blackouts-coastal-fever/">Rolling Blackouts Coastal Fever</a></span></li>
@@ -482,7 +639,12 @@
       <li><time datetime="2018-04-15T20:30">20:30 – 21:20</time><span><a href="/artists/king-krule/">King Krule</a></span></li>
       <li><time datetime="2018-04-15T21:45">21:45 – 22:45</time><span><a href="/artists/the-drums/">The Drums</a><span class="also">Also here 2011, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T11:40">11:40 – 12:40</time><span>CVSS</span></li>
       <li><time datetime="2018-04-15T12:50">12:50 – 13:40</time><span><a href="/artists/hannah-wants/">Hannah Wants</a></span></li>
@@ -494,7 +656,12 @@
       <li><time datetime="2018-04-15T19:50">19:50 – 20:50</time><span><a href="/artists/illenium/">Illenium</a></span></li>
       <li><time datetime="2018-04-15T21:30">21:30 – 23:00</time><span><a href="/artists/migos/">Migos</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Yuma</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T12:00">12:00 – 13:00</time><span><a href="/artists/lee-wells/">Lee Wells</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2018-04-15T13:00">13:00 – 14:00</time><span>Omar-S</span></li>
@@ -507,7 +674,12 @@
       <li><time datetime="2018-04-15T21:05">21:05 – 22:35</time><span><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2013, 2023</span></span></li>
       <li><time datetime="2018-04-15T22:35">22:35 – 00:00</time><span><a href="/artists/michael-mayer/">Michael Mayer</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Do LaB</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-15T12:30">12:30 – 13:30</time><span>Tor</span></li>
       <li><time datetime="2018-04-15T13:30">13:30 – 14:45</time><span>Xie</span></li>
@@ -518,9 +690,14 @@
       <li><time datetime="2018-04-15T21:00">21:00 – 22:30</time><span>Black Madonna b2b Jackmaster</span></li>
       <li><time datetime="2018-04-15T22:30">22:30 – 00:00</time><span>Doc Martin b2b Marques Wyatt</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-15T12:00">12:00 – 13:15</time><span><a href="/artists/hekler/">HEKLER</a></span></li>
+      <li><time datetime="2018-04-15T12:00">12:00 – 13:15</time><span><a href="/artists/hekler/">HEKLER</a><a class="up" href="#blew-h">Before they blew up</a></span></li>
       <li><time datetime="2018-04-15T13:15">13:15 – 14:30</time><span><a href="/artists/ducky/">Ducky</a></span></li>
       <li><time datetime="2018-04-15T14:30">14:30 – 15:45</time><span>AFK b2b Svdden Death</span></li>
       <li><time datetime="2018-04-15T15:45">15:45 – 17:00</time><span><a href="/artists/boogie-t/">Boogie T</a></span></li>
@@ -529,8 +706,18 @@
       <li><time datetime="2018-04-15T19:30">19:30 – 21:00</time><span>Funtcase b2b Cookie Monsta</span></li>
       <li><time datetime="2018-04-15T21:00">21:00 – 22:00</time><span>Delta Heavy b2b Dirtyphonics</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Weekend 2 · Friday, April 20</h3>
+    <span class="n">78 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T14:15">14:15 – 14:55</time><span>Benjamin Clementine</span></li>
       <li><time datetime="2018-04-20T15:20">15:20 – 16:10</time><span><a href="/artists/los-angeles-azules/">Los Ángeles Azules</a></span></li>
@@ -541,7 +728,12 @@
       <li><time datetime="2018-04-20T21:55">21:55 – 22:45</time><span>SZA<span class="also">Also here 2016</span></span></li>
       <li><time datetime="2018-04-20T23:25">23:25 – 00:55</time><span><a href="/artists/the-weeknd/">The Weeknd</a><span class="also">Also here 2012, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor Theatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T13:30">13:30 – 14:20</time><span>JustPudge</span></li>
       <li><time datetime="2018-04-20T14:40">14:40 – 15:25</time><span><a href="/artists/knox-fortune/">Knox Fortune</a></span></li>
@@ -552,7 +744,12 @@
       <li><time datetime="2018-04-20T20:55">20:55 – 21:50</time><span><a href="/artists/st-vincent/">St. Vincent</a><span class="also">Also here 2012, 2015</span></span></li>
       <li><time datetime="2018-04-20T22:30">22:30 – 00:00</time><span><a href="/artists/jean-michel-jarre/">Jean-Michel Jarre</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T13:30">13:30 – 14:10</time><span><a href="/artists/rick-g/">Rick G.</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2018-04-20T14:35">14:35 – 15:20</time><span><a href="/artists/moses-sumney/">Moses Sumney</a></span></li>
@@ -565,7 +762,12 @@
       <li><time datetime="2018-04-20T22:45">22:45 – 23:45</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014, 2016, 2023</span></span></li>
       <li><time datetime="2018-04-20T00:00">00:00 – 01:00</time><span><a href="/artists/carpenter-brut/">Carpenter Brut</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sonora</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T12:00">12:00 – 13:00</time><span><a href="/artists/chulita-vinyl-club/">Chulita Vinyl Club</a></span></li>
       <li><time datetime="2018-04-20T13:00">13:00 – 13:30</time><span>Señor Kino</span></li>
@@ -576,7 +778,12 @@
       <li><time datetime="2018-04-20T18:10">18:10 – 18:55</time><span><a href="/artists/the-regrettes/">The Regrettes</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2018-04-20T19:20">19:20 – 20:10</time><span>The Buttertones</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T12:25">12:25 – 13:15</time><span>Francesca Harding</span></li>
       <li><time datetime="2018-04-20T13:25">13:25 – 14:10</time><span>MHD</span></li>
@@ -589,7 +796,12 @@
       <li><time datetime="2018-04-20T22:00">22:00 – 23:00</time><span><a href="/artists/soulwax/">Soulwax</a></span></li>
       <li><time datetime="2018-04-20T23:35">23:35 – 01:00</time><span>Jamiroquai</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T12:00">12:00 – 13:35</time><span><a href="/artists/gingee/">Gingee</a><span class="also">Also here 2022, 2023, 2025, 2026</span></span></li>
       <li><time datetime="2018-04-20T13:45">13:45 – 14:35</time><span><a href="/artists/elohim/">Elohim</a><span class="also">Also here 2017</span></span></li>
@@ -602,7 +814,12 @@
       <li><time datetime="2018-04-20T22:25">22:25 – 23:25</time><span><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2018-04-20T23:50">23:50 – 01:00</time><span><a href="/artists/rezz/">REZZ</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Yuma</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T12:00">12:00 – 13:45</time><span><a href="/artists/anakim/">Anakim</a></span></li>
       <li><time datetime="2018-04-20T13:45">13:45 – 15:15</time><span><a href="/artists/jesse-calosso/">Jesse Calosso</a></span></li>
@@ -612,7 +829,12 @@
       <li><time datetime="2018-04-20T19:45">19:45 – 21:15</time><span><a href="/artists/moon-boots/">Moon Boots</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2018-04-20T21:15">21:15 – 00:00</time><span>Detroit Love: Carl Craig, Kyle Hall &amp; Moodymann</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Do LaB</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T13:00">13:00 – 14:30</time><span><a href="/artists/mansion/">Mansion</a></span></li>
       <li><time datetime="2018-04-20T14:30">14:30 – 16:30</time><span>Christian Martin b2b Worthy</span></li>
@@ -624,7 +846,12 @@
       <li><time datetime="2018-04-20T22:15">22:15 – 23:30</time><span><a href="/artists/luca-lush/">Luca Lush</a></span></li>
       <li><time datetime="2018-04-20T23:30">23:30 – 01:00</time><span><a href="/artists/tokimonsta/">TOKiMONSTA</a><span class="also">Also here 2011, 2016, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-20T12:00">12:00 – 13:15</time><span>Cozy Boys</span></li>
       <li><time datetime="2018-04-20T13:15">13:15 – 15:00</time><span><a href="/artists/sinden/">Sinden</a></span></li>
@@ -635,8 +862,18 @@
       <li><time datetime="2018-04-20T19:45">19:45 – 21:00</time><span><a href="/artists/12th-planet/">12th Planet</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2018-04-20T21:00">21:00 – 22:00</time><span><a href="/artists/londonbridge/">LondonBridge</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Weekend 2 · Saturday, April 21</h3>
+    <span class="n">78 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T13:25">13:25 – 14:05</time><span>Gabe Real + Juicewon</span></li>
       <li><time datetime="2018-04-21T14:50">14:50 – 15:30</time><span>Wizkid</span></li>
@@ -647,7 +884,12 @@
       <li><time datetime="2018-04-21T21:15">21:15 – 22:05</time><span><a href="/artists/haim/">HAIM</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2018-04-21T23:05">23:05 – 01:00</time><span>Beyoncé</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor Theatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T13:00">13:00 – 13:50</time><span>Feel Good Green</span></li>
       <li><time datetime="2018-04-21T14:20">14:20 – 15:00</time><span><a href="/artists/sir-sly/">Sir Sly</a></span></li>
@@ -658,9 +900,14 @@
       <li><time datetime="2018-04-21T20:40">20:40 – 21:30</time><span><a href="/artists/fleet-foxes/">Fleet Foxes</a></span></li>
       <li><time datetime="2018-04-21T22:10">22:10 – 23:10</time><span><a href="/artists/alt-j/">alt-J</a><span class="also">Also here 2013, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-21T13:00">13:00 – 13:40</time><span><a href="/artists/loboman/">Loboman</a><span class="also">Also here 2019, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2018-04-21T13:00">13:00 – 13:40</time><span><a href="/artists/loboman/">Loboman</a><span class="also">Also here 2019, 2023–2026</span></span></li>
       <li><time datetime="2018-04-21T14:00">14:00 – 14:40</time><span><a href="/artists/sudan-archives/">Sudan Archives</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2018-04-21T15:05">15:05 – 15:50</time><span><a href="/artists/big-thief/">Big Thief</a></span></li>
       <li><time datetime="2018-04-21T16:15">16:15 – 17:05</time><span><a href="/artists/sigrid/">Sigrid</a></span></li>
@@ -671,7 +918,12 @@
       <li><time datetime="2018-04-21T22:10">22:10 – 22:55</time><span><a href="/artists/tom-misch/">Tom Misch</a></span></li>
       <li><time datetime="2018-04-21T23:20">23:20 – 00:20</time><span><a href="/artists/highly-suspect/">Highly Suspect</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sonora</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T12:00">12:00 – 13:00</time><span><a href="/artists/chulita-vinyl-club/">Chulita Vinyl Club</a></span></li>
       <li><time datetime="2018-04-21T13:00">13:00 – 13:40</time><span><a href="/artists/ron-gallo/">Ron Gallo</a></span></li>
@@ -684,7 +936,12 @@
       <li><time datetime="2018-04-21T20:50">20:50 – 21:40</time><span>Oh Sees</span></li>
       <li><time datetime="2018-04-21T22:05">22:05 – 23:05</time><span><a href="/artists/hundred-waters/">Hundred Waters</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T12:30">12:30 – 13:30</time><span>Ahwlee</span></li>
       <li><time datetime="2018-04-21T13:50">13:50 – 14:20</time><span>Chloe x Halle</span></li>
@@ -695,9 +952,14 @@
       <li><time datetime="2018-04-21T19:20">19:20 – 20:10</time><span><a href="/artists/tash-sultana/">Tash Sultana</a></span></li>
       <li><time datetime="2018-04-21T20:35">20:35 – 21:20</time><span><a href="/artists/alvvays/">Alvvays</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2018-04-21T21:50">21:50 – 22:40</time><span><a href="/artists/jungle/">Jungle</a><span class="also">Also here 2015, 2024</span></span></li>
-      <li><time datetime="2018-04-21T23:10">23:10 – 00:10</time><span>X Japan</span></li>
+      <li><time datetime="2018-04-21T23:10">23:10 – 00:10</time><span><a href="/artists/x-japan/">X Japan</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T12:00">12:00 – 13:20</time><span>N.A.A.F.I.</span></li>
       <li><time datetime="2018-04-21T13:30">13:30 – 14:20</time><span><a href="/artists/kittens/">KITTENS</a></span></li>
@@ -709,7 +971,12 @@
       <li><time datetime="2018-04-21T20:50">20:50 – 21:35</time><span><a href="/artists/blackbear/">blackbear</a></span></li>
       <li><time datetime="2018-04-21T22:05">22:05 – 23:05</time><span><a href="/artists/post-malone/">Post Malone</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Yuma</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T12:30">12:30 – 15:00</time><span><a href="/artists/sahar-z/">Sahar Z</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2018-04-21T15:00">15:00 – 16:00</time><span><a href="/artists/jason-bentley/">Jason Bentley</a><span class="also">Also here 2010, 2013, 2015</span></span></li>
@@ -720,7 +987,12 @@
       <li><time datetime="2018-04-21T20:20">20:20 – 21:30</time><span><a href="/artists/pachanga-boys/">Pachanga Boys</a></span></li>
       <li><time datetime="2018-04-21T21:30">21:30 – 23:00</time><span><a href="/artists/the-black-madonna/">The Black Madonna</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Do LaB</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T12:30">12:30 – 14:00</time><span><a href="/artists/frameworks/">Frameworks</a></span></li>
       <li><time datetime="2018-04-21T14:00">14:00 – 15:30</time><span><a href="/artists/patricio/">Patricio</a><span class="also">Also here 2014, 2016, 2017, 2019</span></span></li>
@@ -730,10 +1002,15 @@
       <li><time datetime="2018-04-21T20:00">20:00 – 21:30</time><span>MK b2b Will Clarke</span></li>
       <li><time datetime="2018-04-21T21:30">21:30 – 23:00</time><span><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-21T12:00">12:00 – 13:15</time><span><a href="/artists/young-bombs/">YOUNG BOMBS</a></span></li>
-      <li><time datetime="2018-04-21T13:15">13:15 – 14:30</time><span><a href="/artists/devault/">DEVAULT</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2018-04-21T13:15">13:15 – 14:30</time><span><a href="/artists/devault/">DEVAULT</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2018-04-21T14:30">14:30 – 15:45</time><span><a href="/artists/brownies-and-lemonade-all-stars/">Brownies &amp; Lemonade All-Stars</a></span></li>
       <li><time datetime="2018-04-21T15:45">15:45 – 17:00</time><span><a href="/artists/krane/">KRANE</a></span></li>
       <li><time datetime="2018-04-21T17:00">17:00 – 18:15</time><span><a href="/artists/wuki/">Wuki</a></span></li>
@@ -741,8 +1018,18 @@
       <li><time datetime="2018-04-21T20:00">20:00 – 21:00</time><span><a href="/artists/ghostface-killah/">Ghostface Killah</a></span></li>
       <li><time datetime="2018-04-21T21:00">21:00 – 22:00</time><span><a href="/artists/dj-qbert/">DJ QBert</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-6">Weekend 2 · Sunday, April 22</h3>
+    <span class="n">79 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Coachella Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T14:10">14:10 – 15:00</time><span><a href="/artists/lion-babe/">LION BABE</a></span></li>
       <li><time datetime="2018-04-22T15:25">15:25 – 16:15</time><span><a href="/artists/lany/">LANY</a></span></li>
@@ -752,7 +1039,12 @@
       <li><time datetime="2018-04-22T20:25">20:25 – 21:25</time><span><a href="/artists/odesza/">ODESZA</a><span class="also">Also here 2014, 2015</span></span></li>
       <li><time datetime="2018-04-22T22:15">22:15 – 00:00</time><span><a href="/artists/eminem/">Eminem</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Outdoor Theatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T13:10">13:10 – 14:00</time><span><a href="/artists/nostradahm/">nostradahm</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2018-04-22T14:25">14:25 – 15:10</time><span>MAGIC GIANT</span></li>
@@ -763,7 +1055,12 @@
       <li><time datetime="2018-04-22T20:30">20:30 – 21:20</time><span><a href="/artists/miguel/">Miguel</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2018-04-22T21:50">21:50 – 22:50</time><span><a href="/artists/a-perfect-circle/">A Perfect Circle</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Gobi</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T12:00">12:00 – 12:50</time><span>mr. rotu</span></li>
       <li><time datetime="2018-04-22T13:10">13:10 – 13:50</time><span>Westside Gunn + Conway</span></li>
@@ -776,7 +1073,12 @@
       <li><time datetime="2018-04-22T21:20">21:20 – 22:00</time><span><a href="/artists/kamaiyah/">Kamaiyah</a></span></li>
       <li><time datetime="2018-04-22T22:25">22:25 – 23:25</time><span><a href="/artists/barclay-crenshaw/">Barclay Crenshaw</a><span class="also">Also here 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sonora</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T12:00">12:00 – 13:00</time><span>Mu$ty Boyz</span></li>
       <li><time datetime="2018-04-22T13:00">13:00 – 13:40</time><span><a href="/artists/the-delirians/">The Delirians</a></span></li>
@@ -787,7 +1089,12 @@
       <li><time datetime="2018-04-22T18:35">18:35 – 19:25</time><span><a href="/artists/john-maus/">John Maus</a></span></li>
       <li><time datetime="2018-04-22T19:50">19:50 – 20:40</time><span><a href="/artists/princess-nokia/">Princess Nokia</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Mojave</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T11:30">11:30 – 12:20</time><span><a href="/artists/vnssa/">VNSSA</a><span class="also">Also here 2019, 2022</span></span></li>
       <li><time datetime="2018-04-22T12:30">12:30 – 13:10</time><span><a href="/artists/rolling-blackouts-coastal-fever/">Rolling Blackouts Coastal Fever</a></span></li>
@@ -800,7 +1107,12 @@
       <li><time datetime="2018-04-22T20:30">20:30 – 21:20</time><span><a href="/artists/king-krule/">King Krule</a></span></li>
       <li><time datetime="2018-04-22T21:45">21:45 – 22:45</time><span><a href="/artists/the-drums/">The Drums</a><span class="also">Also here 2011, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sahara</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T11:40">11:40 – 12:40</time><span>EMME</span></li>
       <li><time datetime="2018-04-22T12:50">12:50 – 13:40</time><span><a href="/artists/hannah-wants/">Hannah Wants</a></span></li>
@@ -812,7 +1124,12 @@
       <li><time datetime="2018-04-22T20:05">20:05 – 20:50</time><span><a href="/artists/french-montana/">French Montana</a></span></li>
       <li><time datetime="2018-04-22T21:30">21:30 – 22:30</time><span><a href="/artists/migos/">Migos</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Yuma</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T12:00">12:00 – 13:00</time><span><a href="/artists/lee-wells/">Lee Wells</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2018-04-22T13:00">13:00 – 14:00</time><span>Omar-S</span></li>
@@ -825,7 +1142,12 @@
       <li><time datetime="2018-04-22T21:05">21:05 – 22:35</time><span><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2013, 2023</span></span></li>
       <li><time datetime="2018-04-22T22:35">22:35 – 00:00</time><span><a href="/artists/michael-mayer/">Michael Mayer</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Do LaB</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-04-22T12:00">12:00 – 13:00</time><span><a href="/artists/father-bear/">Father Bear</a></span></li>
       <li><time datetime="2018-04-22T13:00">13:00 – 14:15</time><span><a href="/artists/pigeon-hole/">Pigeon Hole</a></span></li>
@@ -837,9 +1159,14 @@
       <li><time datetime="2018-04-22T21:00">21:00 – 22:30</time><span><a href="/artists/monolink/">Monolink</a><span class="also">Also here 2017, 2023</span></span></li>
       <li><time datetime="2018-04-22T22:30">22:30 – 00:00</time><span>Bonobo (DJ Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Heineken House</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-04-22T12:00">12:00 – 13:15</time><span><a href="/artists/hekler/">HEKLER</a></span></li>
+      <li><time datetime="2018-04-22T12:00">12:00 – 13:15</time><span><a href="/artists/hekler/">HEKLER</a><a class="up" href="#blew-h">Before they blew up</a></span></li>
       <li><time datetime="2018-04-22T13:15">13:15 – 14:30</time><span><a href="/artists/ducky/">Ducky</a></span></li>
       <li><time datetime="2018-04-22T14:30">14:30 – 15:45</time><span>AFK b2b Svdden Death</span></li>
       <li><time datetime="2018-04-22T15:45">15:45 – 17:00</time><span><a href="/artists/boogie-t/">Boogie T</a></span></li>
@@ -847,6 +1174,16 @@
       <li><time datetime="2018-04-22T18:15">18:15 – 19:30</time><span><a href="/artists/laxx/">LAXX</a></span></li>
       <li><time datetime="2018-04-22T19:30">19:30 – 21:00</time><span><a href="/artists/zomboy/">Zomboy</a></span></li>
       <li><time datetime="2018-04-22T21:00">21:00 – 22:00</time><span>Delta Heavy b2b Dirtyphonics</span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Coachella 2018, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/hekler/">HEKLER</a><span class="note"><b>12:00</b> First set on Heineken House</span><span class="note"><b class="hot">03:00</b> Last set on Wompy Woods, Lost Lands 2024</span></li>
+      <li><a href="/artists/devault/">DEVAULT</a><span class="note"><b>13:15</b> 2nd of 8 sets on Heineken House</span><span class="note"><b class="hot">19:30</b> Last set on Tito's Stage, Lollapalooza 2026</span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -865,6 +1202,10 @@
       <li><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/alt-j/">alt-J</a><span class="also">Also here 2013, 2015</span></li>
       <li><a href="/artists/alvvays/">Alvvays</a><span class="also">Also here 2016</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 261 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/amine/">Aminé</a></li>
       <li><a href="/artists/anabel-englund/">Anabel Englund</a></li>
       <li><a href="/artists/anakim/">Anakim</a></li>
@@ -948,7 +1289,7 @@
       <li>Francesca Harding</li>
       <li><a href="/artists/french-montana/">French Montana</a></li>
       <li>Funtcase b2b Cookie Monsta</li>
-      <li><a href="/artists/gabe-real/">Gabe Real</a><span class="also">Also here 2011, 2012, 2015, 2016, 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/gabe-real/">Gabe Real</a><span class="also">Also here 2011, 2012, 2015–2017, 2019, 2022–2026</span></li>
       <li>Gabe Real + Juicewon</li>
       <li><a href="/artists/ghostface-killah/">Ghostface Killah</a></li>
       <li><a href="/artists/gingee/">Gingee</a><span class="also">Also here 2022, 2023, 2025, 2026</span></li>
@@ -976,8 +1317,8 @@
       <li><a href="/artists/jesse-calosso/">Jesse Calosso</a></li>
       <li><a href="/artists/jessie-ware/">Jessie Ware</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/jidenna/">Jidenna</a></li>
-      <li><a href="/artists/jim-smith/">Jim Smith</a><span class="also">Also here 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a><span class="also">Also here 2012, 2015, 2016, 2017, 2019</span></li>
+      <li><a href="/artists/jim-smith/">Jim Smith</a><span class="also">Also here 2017, 2019, 2022–2026</span></li>
+      <li><a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a><span class="also">Also here 2012, 2015–2017, 2019</span></li>
       <li><a href="/artists/john-maus/">John Maus</a></li>
       <li>John Monkman</li>
       <li><a href="/artists/jorja-smith/">Jorja Smith</a></li>
@@ -1004,7 +1345,7 @@
       <li><a href="/artists/lee-wells/">Lee Wells</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/leon/">LÉON</a></li>
       <li><a href="/artists/lion-babe/">LION BABE</a></li>
-      <li><a href="/artists/loboman/">Loboman</a><span class="also">Also here 2019, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/loboman/">Loboman</a><span class="also">Also here 2019, 2023–2026</span></li>
       <li><a href="/artists/londonbridge/">LondonBridge</a></li>
       <li><a href="/artists/los-angeles-azules/">Los Ángeles Azules</a></li>
       <li><a href="/artists/louis-the-child/">Louis the Child</a><span class="also">Also here 2016, 2022</span></li>
@@ -1119,7 +1460,7 @@
       <li><a href="/artists/willaris-k/">Willaris. K</a></li>
       <li>Wizkid</li>
       <li><a href="/artists/wuki/">Wuki</a></li>
-      <li>X Japan</li>
+      <li><a href="/artists/x-japan/">X Japan</a></li>
       <li>Xie</li>
       <li><a href="/artists/yaeji/">Yaeji</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/yahtzel/">Yahtzel</a></li>
@@ -1127,18 +1468,19 @@
       <li>ZHU<span class="also">Also here 2016</span></li>
       <li><a href="/artists/zomboy/">Zomboy</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2018 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Coachella in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/gabe-real/">Gabe Real</a> <span class="note">12 years: 2011, 2012, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/jim-smith/">Jim Smith</a> <span class="note">8 years: 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/gabe-real/">Gabe Real</a> <span class="note">12 years: 2011, 2012, 2015–2019, 2022–2026</span></li>
+      <li><a href="/artists/jim-smith/">Jim Smith</a> <span class="note">8 years: 2017–2019, 2022–2026</span></li>
       <li><a href="/artists/alf-alpha/">Alf Alpha</a> <span class="note">6 years: 2011, 2012, 2014, 2015, 2018, 2019</span></li>
-      <li><a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a> <span class="note">6 years: 2012, 2015, 2016, 2017, 2018, 2019</span></li>
-      <li><a href="/artists/loboman/">Loboman</a> <span class="note">6 years: 2018, 2019, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a> <span class="note">6 years: 2012, 2015–2019</span></li>
+      <li><a href="/artists/loboman/">Loboman</a> <span class="note">6 years: 2018, 2019, 2023–2026</span></li>
       <li><a href="/artists/gingee/">Gingee</a> <span class="note">5 years: 2018, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/patricio/">Patricio</a> <span class="note">5 years: 2014, 2016, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/patricio/">Patricio</a> <span class="note">5 years: 2014, 2016–2019</span></li>
       <li><a href="/artists/bedouin/">Bedouin</a> <span class="note">4 years: 2016, 2018, 2022, 2026</span></li>
       <li><a href="/artists/chromeo/">Chromeo</a> <span class="note">4 years: 2011, 2014, 2018, 2023</span></li>
       <li><a href="/artists/jason-bentley/">Jason Bentley</a> <span class="note">4 years: 2010, 2013, 2015, 2018</span></li>
@@ -1164,10 +1506,12 @@
       <li><a href="/past/coachella-2011/">2011</a></li>
       <li><a href="/past/coachella-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>11 of the 273 acts</strong> are on the <a href="/past/coachella-2017/">2017 bill</a> too: <a href="/artists/barclay-crenshaw/">Barclay Crenshaw</a>, <a href="/artists/elohim/">Elohim</a>, <a href="/artists/gabe-real/">Gabe Real</a>, <a href="/artists/jim-smith/">Jim Smith</a>, <a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a>, <a href="/artists/justin-martin/">Justin Martin</a>, MK b2b Will Clarke, <a href="/artists/monolink/">Monolink</a> and 3 more.</p>
+    <p class="shared"><strong>12 of the 273 acts</strong> are on the <a href="/past/coachella-2019/">2019 bill</a> too: <a href="/artists/alf-alpha/">Alf Alpha</a>, <a href="/artists/chris-lake/">Chris Lake</a>, <a href="/artists/fisher/">FISHER</a>, <a href="/artists/gabe-real/">Gabe Real</a>, <a href="/artists/henry-pope/">Henry Pope</a>, <a href="/artists/jim-smith/">Jim Smith</a>, <a href="/artists/jimbo-jenkins/">Jimbo Jenkins</a>, <a href="/artists/kolsch/">Kölsch</a> and 4 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-09.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made).</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/coachella2018w1/" rel="nofollow noopener">Coachella Valley Music and Arts Festival Weekend 1 2018 Line-Up</a></li>
       <li><a href="https://clashfinder.com/m/coachella2018w2/" rel="nofollow noopener">Source page</a></li>
@@ -1176,7 +1520,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

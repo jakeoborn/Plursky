@@ -1189,10 +1189,10 @@ async function sbGetArtistSaveCounts(artistIds) {
 var _STORAGE_KEY_CLASSES = {
   mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
   setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
-  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_invite_v1", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
+  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
-  cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
+  cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
   internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1"]
 };
 var _EXPORTED_CLASSES = ["mine", "setting"];
@@ -1922,7 +1922,6 @@ function _crewLocPayload(l) {
     fid: l.fid || null,
     stageId: l.stageId || null,
     color: l.color,
-    pingCode: l.pingCode,
     dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined,
     ts: l.ts || Date.now()
   };
@@ -1952,17 +1951,12 @@ function sbPresenceJoin({
     _sb.removeChannel(_presCh);
     _presCh = null;
   }
-  var pingCode;
-  try {
-    pingCode = localStorage.getItem("ping_code") || undefined;
-  } catch {}
   _myLoc = {
     pid: _presMyId,
     name,
     fid: _crewFid(),
     stageId,
     color,
-    pingCode,
     dm: _dmShown,
     ts: Date.now()
   };
@@ -2230,22 +2224,6 @@ function sbGetPresSnap() {
   return {
     ..._presSnap
   };
-}
-function sbFindByPingCode(code) {
-  var upper = (code || "").trim().toUpperCase();
-  if (!upper) return null;
-  for (var [id, entry] of Object.entries(_presSnap)) {
-    if ((entry.pingCode || "").toUpperCase() === upper) {
-      return {
-        presId: id,
-        name: entry.name,
-        stageId: entry.stageId,
-        color: entry.color,
-        ts: entry.ts
-      };
-    }
-  }
-  return null;
 }
 function plurskyLocalName() {
   try {
@@ -2690,6 +2668,7 @@ function sbGroupJoin(code, {
   var ch = _sb.channel(`group-${code}`);
   entry.ch = ch;
   var sendState = () => {
+    if (_groupChannels.get(code) !== entry) return;
     try {
       ch.send({
         type: "broadcast",
@@ -2715,11 +2694,18 @@ function sbGroupJoin(code, {
       sendState();
       setTimeout(sendState, 1500);
     }
+  }).on("broadcast", {
+    event: "left"
+  }, ({
+    payload
+  }) => {
+    if (payload?.pid && members.delete(payload.pid)) onChange?.(new Map(members));
   }).subscribe(status => {
-    if (status !== "SUBSCRIBED") return;
+    if (status !== "SUBSCRIBED" || _groupChannels.get(code) !== entry) return;
     sendState();
     setTimeout(sendState, 800);
     setTimeout(sendState, 2500);
+    if (entry.hb) clearInterval(entry.hb);
     entry.hb = setInterval(sendState, 25000);
   });
   _groupChannels.set(code, entry);
@@ -2728,10 +2714,78 @@ function sbGroupJoin(code, {
 function sbGroupLeave(code) {
   var entry = _groupChannels.get(code);
   if (!entry) return;
+  if (entry.hb) clearInterval(entry.hb);
+  _groupChannels.delete(code);
+  try {
+    entry.ch.send({
+      type: "broadcast",
+      event: "left",
+      payload: {
+        pid: entry.myState.pid
+      }
+    });
+  } catch {}
   try {
     _sb.removeChannel(entry.ch);
   } catch {}
-  _groupChannels.delete(code);
+}
+var _CREW_JOINED_KEY = "plursky_crew_joined_v1";
+var _crewSubs = new Set();
+var _crewMembers = new Map();
+function sbCrewJoined() {
+  try {
+    return _sb && localStorage.getItem(_CREW_JOINED_KEY) || null;
+  } catch {
+    return null;
+  }
+}
+function sbCrewMembers() {
+  return _crewMembers;
+}
+function sbOnCrewChange(cb) {
+  _crewSubs.add(cb);
+  return () => {
+    _crewSubs.delete(cb);
+  };
+}
+function _setCrewMembers(m) {
+  _crewMembers = m;
+  for (var cb of _crewSubs) {
+    try {
+      cb(m);
+    } catch {}
+  }
+}
+function sbCrewJoin(code, me) {
+  var was = sbCrewJoined();
+  if (was && was !== code) sbGroupLeave(was);
+  try {
+    localStorage.setItem(_CREW_JOINED_KEY, code);
+  } catch {}
+  _setCrewMembers(new Map());
+  sbGroupJoin(code, me, _setCrewMembers);
+}
+function sbCrewLeave() {
+  var code = sbCrewJoined();
+  try {
+    localStorage.removeItem(_CREW_JOINED_KEY);
+  } catch {}
+  if (code) sbGroupLeave(code);
+  _setCrewMembers(new Map());
+}
+function useCrewMembership(saved) {
+  var picks = savedInLineup(saved),
+    key = picks.join(",");
+  React.useEffect(() => {
+    var code = sbCrewJoined();
+    if (!code) return;
+    var me = {
+      pid: sbGetMyPresId(),
+      name: plurskyLocalName() || "Me",
+      artistIds: picks
+    };
+    if (_groupChannels.has(code)) sbGroupUpdate(code, me);else sbGroupJoin(code, me, _setCrewMembers);
+  }, [key]);
 }
 function sbGroupUpdate(code, payload) {
   var entry = _groupChannels.get(code);
@@ -2745,16 +2799,21 @@ function sbGroupUpdate(code, payload) {
     });
   } catch {}
 }
-function sbGetCrewCount(artistId) {
-  var myPid = sbGetMyPresId();
-  for (var [, entry] of _groupChannels) {
-    var n = 0;
-    for (var [pid, m] of entry.members) {
-      if (pid !== myPid && (m.artistIds || []).includes(artistId)) n++;
-    }
-    return n;
-  }
-  return 0;
+function useCrewMembers() {
+  var [members, setMembers] = React.useState(sbCrewMembers);
+  React.useEffect(() => {
+    setMembers(sbCrewMembers());
+    return sbOnCrewChange(setMembers);
+  }, []);
+  return members;
+}
+function crewSavedLine(members, artistId) {
+  var mine = sbGetMyPresId(),
+    who = [];
+  for (var [pid, m] of members || []) if (pid !== mine && Array.isArray(m.artistIds) && m.artistIds.includes(artistId)) who.push(String(m.name || "Friend").trim().slice(0, 20) || "Friend");
+  if (!who.length) return "";
+  var names = who.length > 2 ? `${who[0]}, ${who[1]} and ${who.length - 2} more` : who.join(" and ");
+  return `${names} saved this`;
 }
 async function sbCrewFetchMessages(code, limit = 50, orNull) {
   if (!_sb || !code) return orNull ? null : [];
@@ -2837,7 +2896,7 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     });
     return {
       error: error?.message || null,
-      refused: /^(22|23|42|PGRST1)/.test(error?.code || "")
+      refused: /^(22|23|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -3269,7 +3328,7 @@ async function _dmCall(fn, args, secret = _dmSecret()) {
       error: error?.message || null,
       missing,
       dead,
-      refused: !missing && /^(22|23|28|42|PGRST1)/.test(error?.code || "")
+      refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -4963,21 +5022,29 @@ function CrewChat({
     onClose: () => setPlusOpen(false)
   }));
 }
+var _crewCardAsked = false;
+function openCrewCard(setState) {
+  _crewCardAsked = true;
+  setState(s => ({
+    ...s,
+    tab: "me",
+    artist: null
+  }));
+}
 function CrewCard({
   state
 }) {
   var configured = !!(SUPABASE_URL && SUPABASE_ANON);
   var [code, setCode] = React.useState(() => sbGetOrCreateGroupCode());
-  var [joined, setJoined] = React.useState(false);
-  var [members, setMembers] = React.useState(new Map());
+  var [joined, setJoined] = React.useState(() => !!sbCrewJoined());
+  var members = useCrewMembers();
   var [codeInput, setCodeInput] = React.useState("");
   var [joining, setJoining] = React.useState(false);
   var [copied, setCopied] = React.useState(false);
-  var [expanded, setExpanded] = React.useState(false);
+  var [expanded, setExpanded] = React.useState(() => !!sbCrewJoined() || _crewCardAsked);
   var [expandedPid, setExpandedPid] = React.useState(null);
   var [totemUrl, setTotemUrl] = React.useState(null);
   var totemInputRef = React.useRef(null);
-  var leaveRef = React.useRef(null);
   var myPid = sbGetMyPresId();
   var myName = plurskyLocalName() || "Me";
   var joinCrew = async c => {
@@ -4989,25 +5056,25 @@ function CrewCard({
     try {
       localStorage.setItem("plursky_group_code", newCode);
     } catch {}
-    if (leaveRef.current) leaveRef.current();
-    leaveRef.current = sbGroupJoin(newCode, {
+    sbCrewJoin(newCode, {
       pid: myPid,
       name: joinName,
       artistIds: savedInLineup(state.saved)
-    }, setMembers);
+    });
     setJoined(true);
     setJoining(false);
     setCodeInput("");
     setExpanded(true);
     sbPresenceRefresh();
   };
+  var cardRef = React.useRef(null);
   React.useEffect(() => {
-    if (joined) sbGroupUpdate(code, {
-      pid: myPid,
-      name: myName,
-      artistIds: savedInLineup(state.saved)
+    if (!_crewCardAsked) return;
+    _crewCardAsked = false;
+    cardRef.current?.scrollIntoView?.({
+      block: "center"
     });
-  }, [state.saved.join(","), joined]);
+  }, []);
   var [invite, setInvite] = React.useState(() => {
     try {
       return configured && localStorage.getItem("plursky_crew_invite_v1") || null;
@@ -5028,9 +5095,6 @@ function CrewCard({
     setInvite(null);
     if (yes) joinCrew(invite);
   };
-  React.useEffect(() => () => {
-    if (leaveRef.current) leaveRef.current();
-  }, []);
   React.useEffect(() => {
     (async () => {
       try {
@@ -5070,6 +5134,7 @@ function CrewCard({
   var others = [...members.entries()].filter(([pid]) => pid !== myPid);
   if (!configured) return null;
   return React.createElement("div", {
+    ref: cardRef,
     style: {
       marginTop: 28
     }
@@ -5204,7 +5269,7 @@ function CrewCard({
       lineHeight: 1.43,
       marginBottom: 14
     }
-  }, "Share a crew code with friends. When they join, you'll see which sets overlap — and the lineup shows crew badges."), React.createElement("button", {
+  }, "Share a crew code with friends. When they join, you'll see which sets overlap, and the lineup shows who saved each one."), React.createElement("button", {
     onClick: () => joinCrew(code),
     style: {
       width: "100%",
@@ -5377,9 +5442,8 @@ function CrewCard({
     }
   }, copied ? "✓" : "↗ SHARE"), React.createElement("button", {
     onClick: () => {
-      if (leaveRef.current) leaveRef.current();
+      sbCrewLeave();
       setJoined(false);
-      setMembers(new Map());
     },
     style: {
       background: "rgba(var(--ink-rgb),0.08)",
@@ -5810,7 +5874,6 @@ Object.assign(window, {
   sbOnPresenceChange,
   sbGetMyPresId,
   sbGetPresSnap,
-  sbFindByPingCode,
   sbBroadcastRally,
   sbClearRally,
   sbOnRally,
@@ -5820,7 +5883,12 @@ Object.assign(window, {
   sbGroupJoin,
   sbGroupLeave,
   sbGroupUpdate,
-  sbGetCrewCount,
+  crewSavedLine,
+  useCrewMembers,
+  sbCrewJoined,
+  sbCrewJoin,
+  sbCrewLeave,
+  useCrewMembership,
   sbCrewFetchMessages,
   sbCrewSendMessage,
   sbCrewSubscribeMessages,

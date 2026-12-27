@@ -1,25 +1,24 @@
 {
   "id": "defqon1-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "de.wikipedia.org",
-    "url": "https://de.wikipedia.org/wiki/Defqon.1",
-    "title": "Defqon.1",
-    "publisher": "Wikipedia (German)",
-    "published": "2026-08-28",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "mixesdb.com",
+    "url": "https://www.mixesdb.com/w/MixesDB:Line-ups/Defqon_1",
+    "title": "Line-ups/Defqon 1",
+    "publisher": "MixesDB",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "25509d1b4f71ac90fc8b0d2b2ef7966c1c4cf32308d12d8aec403dff773ab9fe",
-    "bytes": 3068
+    "sha256": "933bb1b5222b5f029a2ddabe6a517698f4860885efbc60bdb396e51ea3ea0f55",
+    "bytes": 5496
   },
   "printed": {
     "days": {
-      "1": "Preparty",
-      "2": "Friday",
-      "3": "Saturday"
+      "1": "2012-06-21",
+      "2": "2012-06-22",
+      "3": "2012-06-23"
     }
   },
   "datesFrom": {
@@ -31,25 +30,100 @@
     "evidence": "https://www.bhznet.nl/Nieuws.asp?Id=15940",
     "published": "2012-06-24"
   },
-  "note": "The German Wikipedia article's lineup for 21 to 23 June 2012, printed as a preparty, Friday and Saturday with acts run together and split here at each act; the preparty is counted on the first day, the Darkraver invites, The Gathering and afterparty acts listed under Friday carry no stage, hosts are left out, and the date is the page date Exa gave.",
+  "note": "Country names the page prints after some acts, and MC lines, are not part of the names.",
+  "spellings": {
+    "DaY-Már": "DaY-már"
+  },
+  "billedWithoutTime": {
+    "why": "The lineup bills the Dutch Acid Family on Magenta and a Friday \"Crazy Hour of Power\" on Grey, but the timetable prints no slot for them.",
+    "sameAs": {
+      "DJ Jean": "Jean",
+      "Zany & Vince": "Vince & Zany",
+      "Scope DJ & A-Lusion": "A-lusion & Scope DJ",
+      "Sasha F & Chris One": "Chris One & Sasha F",
+      "Adaro ft. Danny Scandal": "Adaro & Danny Scandal",
+      "DJ Y.O.Z.": "Y.O.Z.",
+      "Coone vs. Ruthless": "Coone & Ruthless",
+      "Thilo & Evanti": "Evanti & Thilo",
+      "Lucien Foort": "Luciën Foort",
+      "Ruffneck ft. Triax": "Ruffneck & Triax",
+      "Limewax vs. The Panacea": "Limewax & Panacea",
+      "Igneon System vs. AK-Industry": "Ak-Industry & Igneon System",
+      "Digital Punk vs. Waverider": "Digital Punk & Waverider",
+      "Brain Sanhaji": "Brian Sanhaji",
+      "Carita La Nina": "Carita la Niña",
+      "Josh & Wesh vs. E-Force": "E-Force, Josh & Wesz",
+      "Alpha²": "Alpha Twins",
+      "Darkraver vs. Dyna": "Dyna",
+      "Darkraver vs. Billy the Kid": "Billy the Kit",
+      "Darkraver vs. Bass-D": "Bass-D",
+      "Darkraver vs. Vince": "Vince",
+      "Darkraver vs. Day-Már": "DaY-már",
+      "Rusion of Sound with Jack of Sound, Code Black, Rebourne": "Code Black, Jack of Sound, Rebourne",
+      "Psyko Punkz vs. Alpha²": "Alpha Twins & Psyko Punkz",
+      "Mope": "Mode Seven",
+      "Seven": "Mode Seven",
+      "Waxweazle": "Waxweazle DJ Team",
+      "DJ Team": "Waxweazle DJ Team",
+      "Hardstyle Boiz": "HSB",
+      "Friendz & Enemiez": "F&E",
+      "Alex Kixx vs. Kutski": "Alex Kidd & Kutski",
+      "Redmou5": "Redmau5",
+      "TMP vs. Dirtcaps": "Dirtcaps & The Million Plan"
+    },
+    "lineup": {
+      "source": {
+        "kind": "wikipedia",
+        "site": "de.wikipedia.org",
+        "url": "https://de.wikipedia.org/wiki/Defqon.1",
+        "title": "Defqon.1",
+        "publisher": "Wikipedia (German)",
+        "published": "2026-08-28",
+        "fetchedAt": "2026-11-27",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "25509d1b4f71ac90fc8b0d2b2ef7966c1c4cf32308d12d8aec403dff773ab9fe",
+        "bytes": 3068
+      },
+      "dates": "2012-06-21..2012-06-23",
+      "sheetSha256": "4691fdc414ded6268c7c595809b099d882803f1b229fff36d32013f2ae3fcbce"
+    },
+    "acts": [
+      {
+        "billing": "Dutch Acid Family",
+        "day": 2
+      },
+      {
+        "billing": "Twan & Willem’s \"Crazy Hour of Power\"",
+        "day": 2
+      },
+      {
+        "billing": "Dutch Acid Family",
+        "day": 3
+      }
+    ]
+  },
   "verified": {
-    "billings": 174,
-    "inSourceText": true
+    "billings": 171,
+    "inSourceText": true,
+    "sets": 182
   },
   "stageOrder": [
-    "White",
-    "Magenta",
-    "Grey",
+    "Pre-Party",
+    "Red",
     "Blue",
+    "Grey",
     "Black",
     "Purple",
-    "Red",
+    "Gold",
+    "White",
+    "Afterparty",
     "Brown",
-    "Orange",
     "Silver",
-    "Ultra Violett",
+    "Ultraviolet",
+    "Orange",
     "Green",
-    "Gold"
+    "No set time found"
   ],
   "dropped": []
 }

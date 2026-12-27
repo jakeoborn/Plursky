@@ -293,9 +293,9 @@ function unit(F, rows, migrate) {
   let checks = 0, failed = 0; const fails = [];
   const check = (ok, msg) => { checks++; if (!ok) { failed++; fails.push(msg); } };
   const T = Date.UTC(2026, 10, 7, 2, 40);
-  const p = F._crewLocPayload({ pid: "p1", name: "Sam", stageId: "kinetic", color: "#fff", pingCode: "AB12", ts: T,
+  const p = F._crewLocPayload({ pid: "p1", name: "Sam", stageId: "kinetic", color: "#fff", ts: T,
     gps: { lat: 28.5, lng: -81.4 }, lat: 28.5, lng: -81.4, accuracy: 5 });
-  check(p.pid === "p1" && p.name === "Sam" && p.stageId === "kinetic" && p.ts === T && p.pingCode === "AB12", `keeps who, stage and when (got ${JSON.stringify(p)})`);
+  check(p.pid === "p1" && p.name === "Sam" && p.stageId === "kinetic" && p.ts === T, `keeps who, stage and when (got ${JSON.stringify(p)})`);
   check(!("gps" in p) && !("lat" in p) && !("lng" in p) && !("accuracy" in p), `drops every coordinate (got ${JSON.stringify(Object.keys(p))})`);
   check(!/28\.5|81\.4/.test(JSON.stringify(p)), "no coordinate value survives anywhere in the payload");
   check(F._crewLocPayload({ pid: "p2", name: "Bo" }).stageId === null, "no stage → stageId null, not undefined");
@@ -817,7 +817,7 @@ try {
     tCheck(/STAGE/.test(P.text || ""), `${w}px: the pill says it shares the stage (got "${P.text}")`);
   }
   tabMutTotal++;
-  const MAPJS = readFileSync(join(ROOT, "build", "map.js"), "utf8"), pt = 'top: 98,\n      left: 10,\n      whiteSpace: "nowrap",';
+  const MAPJS = readFileSync(join(ROOT, "build", "map.js"), "utf8"), pt = 'top: 108,\n      left: 10,\n      whiteSpace: "nowrap",';
   if (MAPJS.split(pt).length === 2) {
     const M = await pillRun(320, MAPJS.replace(pt, 'top: 46,\n      left: "50%",\n      transform: "translateX(-50%)",'));
     if (M.overlapSwitch || M.overlapRight || !M.oneLine) tabMutCaught++;

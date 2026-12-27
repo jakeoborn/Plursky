@@ -128,6 +128,15 @@ function checks(C) {
   t(!C.billedNameMatches(horse.name, "Yukimatsu"), "\"Yukimatsu\" does not find horsegiirL");
   t(C.billedNameMatches("Kölsch", "kolsch"), "accents fold");
   t(!C.billedNameMatches(yuki.name, ""), "an empty query matches nothing");
+  // Every search box asks billedNameMatches, so the plain spelling a phone types finds the billing.
+  for (const [name, q] of [["Tiësto", "tiesto"], ["Above & Beyond", "above and beyond"], ["Above & Beyond", "above beyond"], ["Above and Beyond", "above & beyond"],
+    ["Zeds Dead", "ƵEDS"], ["ƵAK DAVIS", "zak"], ["Æon:Mode (Sunrise Set)", "aeon mode"], ["Charlotte de Witte", "dewitte"], ["Anfisa Letyago", "anfisa l"],
+    ["Rob Gasd'rop", "gasd’rop"], ["Sónar Barcelona 2027 Barcelona, Spain", "sonar"], ["A$AP Rocky", "asap"], ["Tchami b2b Malaa", "malaa"]])
+    t(C.billedNameMatches(name, q), `"${q}" finds ${name}`);
+  for (const [name, q] of [["Chris Lake", "sla"], ["Kaskade", "$"], ["Justice", "1"], ["Above & Beyond", "and you"], ["Deorro", "&"]])
+    t(!C.billedNameMatches(name, q), `"${q}" does not find ${name}`);
+  t(C.billedNameRank("Mau P", "mau p") > C.billedNameRank("Mau P & Friends", "mau p") && C.billedNameRank("Marshmello", "mar") > C.billedNameRank("Armin van Mar", "mar")
+    && C.billedNameRank("Armin van Mar", "mar") > C.billedNameRank("Lamar", "mar"), "whole name, then start, then a word's start, then anywhere");
   const clip = { id: "c1", festivalId: "iii-points-2026", night: 2, takenAt: C._momentDatePartsToTakenAt(C._wallClockFromUtc(ms, cfg)),
                  tagAlternatives: [YUKI, HORSE] };
   t(/ 23:31$/.test(clip.takenAt || ""), `fixture: clip takenAt is 23:31 local (got ${clip.takenAt})`);
@@ -148,7 +157,7 @@ const MUTANTS = [
     (src) => src.replace(/artistId: null,(\s*)night,(\s*)festivalId,(\s*)resolvedBy,(\s*)reason: "several_playing",(\s*)ambiguous: true,(\s*)anchorSource: null,(\s*)alternatives: several/, 'artistId: several[0].a.id,$1night,$2festivalId,$3resolvedBy,$4reason: "several_playing",$5ambiguous: true,$6anchorSource: null,$7alternatives: several')],
   ["the old ±200 m accuracy", "data", [/var STAGE_FIX_PHOTO = \{\s*maxAgeMs: Infinity,\s*maxAccM: 100,/, "var STAGE_FIX_PHOTO = { maxAgeMs: Infinity, maxAccM: 200,"]],
   ["no margin rule", "data", [/maxDistM: 140,\s*minMarginM: 35\s*\};\s*\n(\s*\/\/[^\n]*\n)*\s*function stageFixGate/, (x) => x.replace(/minMarginM: 35/, "minMarginM: 0")]],
-  ["stylized letters not folded", "data", [/\.replace\(\/\[¥ø\$€1\]\/g, c => _STYLIZED_LETTERS\[c\]\)/, ""]],
+  ["stylized letters not folded", "data", [/\.replace\(\/\[¥ø[^\]]*\]\/g, c => _STYLIZED_LETTERS\[c\]\)/, ""]],
   ["Fix-it searches the active festival", "spotify", [/if \(q\) return lineup\.filter\(a => billedNameMatches\(a\.name, q\)\)/, "if (q) return ARTISTS.filter(a => billedNameMatches(a.name, q))"]],
   ["alternatives not first", "spotify", [/var r = a => rank\.has\(a\.id\) \? rank\.get\(a\.id\) : 1e6;/, "var r = a => 0;"]],
 ];

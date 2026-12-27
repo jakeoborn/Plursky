@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Lollapalooza Brasil 2015 Lineup · Plursky</title>
-<meta name="description" content="Lollapalooza Brasil 2015 lineup: 46 acts at Autódromo de Interlagos, Mar 28–29, 2015, with Jack White, Skrillex and Major Lazer.">
+<title>Lollapalooza Brasil 2015 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Lollapalooza Brasil 2015 set times: 48 sets on 4 stages at Autódromo de Interlagos, Mar 28–29, 2015. Every day and stage, with Jack White, Pharrell Williams and The Smashing Pumpkins.">
 <link rel="canonical" href="https://plursky.com/past/lollapalooza-brasil-2015/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Lollapalooza Brasil 2015 Lineup · Plursky">
-<meta property="og:description" content="Lollapalooza Brasil 2015 lineup: 46 acts at Autódromo de Interlagos, Mar 28–29, 2015, with Jack White, Skrillex and Major Lazer.">
+<meta property="og:title" content="Lollapalooza Brasil 2015 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Lollapalooza Brasil 2015 set times: 48 sets on 4 stages at Autódromo de Interlagos, Mar 28–29, 2015. Every day and stage, with Jack White, Pharrell Williams and The Smashing Pumpkins.">
 <meta property="og:url" content="https://plursky.com/past/lollapalooza-brasil-2015/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,7 +106,7 @@
     "@type": "MusicEvent",
     "name": "Lollapalooza Brasil 2015",
     "url": "https://plursky.com/past/lollapalooza-brasil-2015/",
-    "description": "Lollapalooza Brasil 2015 lineup: 46 acts at Autódromo de Interlagos, Mar 28–29, 2015, with Jack White, Skrillex and Major Lazer.",
+    "description": "Lollapalooza Brasil 2015 set times: 48 sets on 4 stages at Autódromo de Interlagos, Mar 28–29, 2015. Every day and stage, with Jack White, Pharrell Williams and The Smashing Pumpkins.",
     "startDate": "2015-03-28",
     "endDate": "2015-03-29",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -93,11 +121,11 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Major Lazer"
+        "name": "Pharrell Williams"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Skrillex"
+        "name": "The Smashing Pumpkins"
       },
       {
         "@type": "PerformingGroup",
@@ -110,6 +138,10 @@
       {
         "@type": "PerformingGroup",
         "name": "Baleia"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Banda 89 FM"
       },
       {
         "@type": "PerformingGroup",
@@ -157,6 +189,10 @@
       },
       {
         "@type": "PerformingGroup",
+        "name": "Dr. Pheabes"
+      },
+      {
+        "@type": "PerformingGroup",
         "name": "E-cologyk vs jakko"
       },
       {
@@ -178,14 +214,6 @@
       {
         "@type": "PerformingGroup",
         "name": "Interpol"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Kasabian"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Kongos"
       }
     ]
   }
@@ -200,17 +228,164 @@
   <span class="stamp">Past edition</span>
   <h1>Lollapalooza Brasil 2015</h1>
   <p class="meta">Mar 28–29, 2015 · Autódromo de Interlagos</p>
-  <p class="intro">Lollapalooza Brasil 2015 lineup: 46 acts at Autódromo de Interlagos, Mar 28–29, 2015. The lineup is from the festival's official lineup. Set times were not verified for this edition.</p>
+  <p class="intro">Lollapalooza Brasil 2015 set times and lineup: 48 sets on 4 stages at Autódromo de Interlagos, Mar 28–29, 2015, with <a href="/artists/jack-white/">Jack White</a>, <a href="/artists/pharrell-williams/">Pharrell Williams</a> and <a href="/artists/the-smashing-pumpkins/">The Smashing Pumpkins</a>. The day, stage and time of each set are from rollingstone.com.br. One act on the lineup from lollapaloozabr.com is not on that timetable, so it is listed under “No set time found”.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=lollapalooza-brasil-2015">Open Lollapalooza Brasil 2015 in Plursky</a><a class="btn ghost" href="/f/lollapalooza-brasil-2027/">Lollapalooza Brasil 2027</a></div>
 </div></div>
 <div class="wrap">
+  <section aria-labelledby="sched-h">
+    <h2 id="sched-h">Lollapalooza Brasil 2015 set times</h2>
+    <p class="note">48 sets on 4 stages. All times local (Sao Paulo time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
+    <h3 id="day-1">Saturday, March 28</h3>
+    <span class="n">25 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Skol</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-28T12:05">12:05 – 12:50</time><span>Baleia</span></li>
+      <li><time datetime="2015-03-28T13:45">13:45 – 14:45</time><span>Banda do Mar</span></li>
+      <li><time datetime="2015-03-28T15:55">15:55 – 16:55</time><span><a href="/artists/alt-j/">Alt-J</a></span></li>
+      <li><time datetime="2015-03-28T18:20">18:20 – 19:35</time><span><a href="/artists/robert-plant-and-the-sensational-space-shifters/">Robert Plant and The Sensational Space Shifters</a></span></li>
+      <li><time datetime="2015-03-28T21:15">21:15 – 23:00</time><span><a href="/artists/jack-white/">Jack White</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Onix</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-28T12:55">12:55 – 13:40</time><span>Bula</span></li>
+      <li><time datetime="2015-03-28T14:50">14:50 – 15:50</time><span><a href="/artists/fitz-and-the-tantrums/">Fitz and The Tantrums</a></span></li>
+      <li><time datetime="2015-03-28T17:00">17:00 – 18:15</time><span><a href="/artists/kasabian/">Kasabian</a></span></li>
+      <li><time datetime="2015-03-28T19:40">19:40 – 21:10</time><span><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2012, 2026</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Axe</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-28T12:00">12:00 – 12:30</time><span>Banda 89 FM</span></li>
+      <li><time datetime="2015-03-28T13:00">13:00 – 13:45</time><span><a href="/artists/boogarins/">Boogarins</a></span></li>
+      <li><time datetime="2015-03-28T14:15">14:15 – 15:00</time><span><a href="/artists/nem-liminha-ouviu/">Nem Liminha Ouviu</a><span class="also">Also here 2013, 2018</span></span></li>
+      <li><time datetime="2015-03-28T15:30">15:30 – 16:30</time><span><a href="/artists/kongos/">Kongos</a></span></li>
+      <li><time datetime="2015-03-28T17:00">17:00 – 18:00</time><span><a href="/artists/st-vincent/">St. Vincent</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2015-03-28T18:30">18:30 – 19:30</time><span><a href="/artists/kodaline/">Kodaline</a></span></li>
+      <li><time datetime="2015-03-28T20:15">20:15 – 21:15</time><span><a href="/artists/marina-and-the-diamonds/">Marina And The Diamonds</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2015-03-28T21:45">21:45 – 23:00</time><span><a href="/artists/bastille/">Bastille</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Perry</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-28T13:00">13:00 – 14:00</time><span><a href="/artists/anna/">Anna</a><a class="up" href="#blew-h">Before they blew up</a></span></li>
+      <li><time datetime="2015-03-28T14:15">14:15 – 15:15</time><span><a href="/artists/vintage-culture/">Vintage Culture</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2017, 2019</span></span></li>
+      <li><time datetime="2015-03-28T15:30">15:30 – 16:30</time><span>E-cologyk vs jakko</span></li>
+      <li><time datetime="2015-03-28T16:45">16:45 – 17:45</time><span><a href="/artists/dj-snake/">DJ Snake</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2015-03-28T18:15">18:15 – 19:30</time><span><a href="/artists/dillon-francis/">Dillon Francis</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2015-03-28T20:00">20:00 – 21:00</time><span><a href="/artists/ritmo-machine/">Ritmo Machine</a><span class="also">Also here 2012</span></span></li>
+      <li><time datetime="2015-03-28T21:30">21:30 – 22:45</time><span><a href="/artists/major-lazer/">Major Lazer</a><span class="also">Also here 2013</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time class="untimed">No time</time><span><a href="/artists/marcelo-d2/">Marcelo D2</a><span class="also">Also here 2024</span></span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-2">Sunday, March 29</h3>
+    <span class="n">24 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Skol</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-29T11:50">11:50 – 12:35</time><span><a href="/artists/scalene/">Scalene</a><span class="also">Also here 2019, 2026</span></span></li>
+      <li><time datetime="2015-03-29T13:30">13:30 – 14:15</time><span><a href="/artists/molotov/">Molotov</a></span></li>
+      <li><time datetime="2015-03-29T15:25">15:25 – 16:25</time><span><a href="/artists/interpol/">Interpol</a><span class="also">Also here 2019, 2026</span></span></li>
+      <li><time datetime="2015-03-29T17:35">17:35 – 18:50</time><span><a href="/artists/foster-the-people/">Foster The People</a><span class="also">Also here 2012, 2025</span></span></li>
+      <li><time datetime="2015-03-29T20:15">20:15 – 22:00</time><span><a href="/artists/pharrell-williams/">Pharrell Williams</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Onix</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-29T12:40">12:40 – 13:25</time><span>Far From Alaska</span></li>
+      <li><time datetime="2015-03-29T14:20">14:20 – 15:20</time><span><a href="/artists/rudimental/">Rudimental</a></span></li>
+      <li><time datetime="2015-03-29T16:30">16:30 – 17:30</time><span><a href="/artists/the-kooks/">The Kooks</a></span></li>
+      <li><time datetime="2015-03-29T18:55">18:55 – 20:10</time><span><a href="/artists/calvin-harris/">Calvin Harris</a><span class="also">Also here 2012</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Axe</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-29T12:00">12:00 – 12:30</time><span>Dr. Pheabes</span></li>
+      <li><time datetime="2015-03-29T13:00">13:00 – 14:00</time><span>Mombojó</span></li>
+      <li><time datetime="2015-03-29T14:30">14:30 – 15:30</time><span><a href="/artists/o-terno/">O Terno</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2015-03-29T16:00">16:00 – 17:00</time><span><a href="/artists/three-days-grace/">Three Days Grace</a></span></li>
+      <li><time datetime="2015-03-29T17:30">17:30 – 18:30</time><span><a href="/artists/pitty/">Pitty</a><span class="also">Also here 2023</span></span></li>
+      <li><time datetime="2015-03-29T19:00">19:00 – 20:00</time><span><a href="/artists/young-the-giant/">Young The Giant</a></span></li>
+      <li><time datetime="2015-03-29T20:30">20:30 – 22:00</time><span><a href="/artists/the-smashing-pumpkins/">The Smashing Pumpkins</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Palco Perry</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2015-03-29T12:15">12:15 – 13:00</time><span><a href="/artists/chemical-surf/">Chemical Surf</a><span class="also">Also here 2017, 2019, 2022</span></span></li>
+      <li><time datetime="2015-03-29T13:15">13:15 – 14:00</time><span><a href="/artists/fatnotronic/">Fatnotronic</a><span class="also">Also here 2022</span></span></li>
+      <li><time datetime="2015-03-29T14:15">14:15 – 15:00</time><span>Victor Ruiz AV Any Mello</span></li>
+      <li><time datetime="2015-03-29T15:15">15:15 – 16:15</time><span><a href="/artists/big-gigantic/">Big Gigantic</a></span></li>
+      <li><time datetime="2015-03-29T16:30">16:30 – 17:30</time><span><a href="/artists/carnage/">Carnage</a></span></li>
+      <li><time datetime="2015-03-29T17:45">17:45 – 18:45</time><span><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2015-03-29T19:15">19:15 – 20:15</time><span><a href="/artists/childish-gambino/">Childish Gambino</a></span></li>
+      <li><time datetime="2015-03-29T20:45">20:45 – 22:00</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2013, 2019</span></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Lollapalooza Brasil 2015, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/vintage-culture/">Vintage Culture</a><span class="note"><b>14:15</b> 2nd of 7 sets on Palco Perry</span><span class="note"><b class="hot">04:18</b> Last set on kineticField, EDC Las Vegas 2021</span></li>
+      <li><a href="/artists/anna/">Anna</a><span class="note"><b>13:00</b> First set on Palco Perry</span><span class="note"><b class="hot">04:00</b> Last set on neonGARDEN, EDC Las Vegas 2019</span></li>
+    </ul>
+  </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Lollapalooza Brasil 2015 lineup</h2>
-    <p class="note">46 acts, A to Z.</p>
+    <p class="note">49 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
       <li><a href="/artists/alt-j/">Alt-J</a></li>
       <li><a href="/artists/anna/">Anna</a></li>
       <li>Baleia</li>
+      <li>Banda 89 FM</li>
       <li>Banda do Mar</li>
       <li><a href="/artists/bastille/">Bastille</a></li>
       <li><a href="/artists/big-gigantic/">Big Gigantic</a></li>
@@ -219,29 +394,35 @@
       <li><a href="/artists/calvin-harris/">Calvin Harris</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/carnage/">Carnage</a></li>
       <li><a href="/artists/chemical-surf/">Chemical Surf</a><span class="also">Also here 2017, 2019, 2022</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 37 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/childish-gambino/">Childish Gambino</a></li>
       <li><a href="/artists/dillon-francis/">Dillon Francis</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/dj-snake/">DJ Snake</a><span class="also">Also here 2018</span></li>
+      <li>Dr. Pheabes</li>
       <li>E-cologyk vs jakko</li>
       <li>Far From Alaska</li>
-      <li>Fatnotronic<span class="also">Also here 2022</span></li>
+      <li><a href="/artists/fatnotronic/">Fatnotronic</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/fitz-and-the-tantrums/">Fitz and The Tantrums</a></li>
       <li><a href="/artists/foster-the-people/">Foster The People</a><span class="also">Also here 2012, 2025</span></li>
       <li><a href="/artists/interpol/">Interpol</a><span class="also">Also here 2019, 2026</span></li>
       <li><a href="/artists/jack-white/">Jack White</a></li>
       <li><a href="/artists/kasabian/">Kasabian</a></li>
+      <li><a href="/artists/kodaline/">Kodaline</a></li>
       <li><a href="/artists/kongos/">Kongos</a></li>
       <li><a href="/artists/major-lazer/">Major Lazer</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/marcelo-d2/">Marcelo D2</a><span class="also">Also here 2024</span></li>
-      <li><a href="/artists/marina-and-the-diamonds/">Marina and The Diamonds</a><span class="also">Also here 2016</span></li>
-      <li>Molotov</li>
-      <li>Mombojo</li>
-      <li>Nem Liminha Ouviu<span class="also">Also here 2013, 2018</span></li>
-      <li>O Terno<span class="also">Also here 2018</span></li>
+      <li><a href="/artists/marina-and-the-diamonds/">Marina And The Diamonds</a><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/molotov/">Molotov</a></li>
+      <li>Mombojó</li>
+      <li><a href="/artists/nem-liminha-ouviu/">Nem Liminha Ouviu</a><span class="also">Also here 2013, 2018</span></li>
+      <li><a href="/artists/o-terno/">O Terno</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/pharrell-williams/">Pharrell Williams</a></li>
-      <li>Pitty<span class="also">Also here 2023</span></li>
+      <li><a href="/artists/pitty/">Pitty</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/ritmo-machine/">Ritmo Machine</a><span class="also">Also here 2012</span></li>
-      <li>Robert Plant</li>
+      <li><a href="/artists/robert-plant-and-the-sensational-space-shifters/">Robert Plant and The Sensational Space Shifters</a></li>
       <li><a href="/artists/rudimental/">Rudimental</a></li>
       <li><a href="/artists/scalene/">Scalene</a><span class="also">Also here 2019, 2026</span></li>
       <li><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2012, 2026</span></li>
@@ -250,11 +431,12 @@
       <li><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/the-kooks/">The Kooks</a></li>
       <li><a href="/artists/the-smashing-pumpkins/">The Smashing Pumpkins</a></li>
-      <li>Three Days Grace</li>
+      <li><a href="/artists/three-days-grace/">Three Days Grace</a></li>
       <li>Victor Ruiz AV Any Mello</li>
       <li><a href="/artists/vintage-culture/">Vintage Culture</a><span class="also">Also here 2017, 2019</span></li>
       <li><a href="/artists/young-the-giant/">Young The Giant</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2015 bill</h2>
@@ -263,7 +445,7 @@
       <li><a href="/artists/chemical-surf/">Chemical Surf</a> <span class="note">4 years: 2015, 2017, 2019, 2022</span></li>
       <li><a href="/artists/foster-the-people/">Foster The People</a> <span class="note">3 years: 2012, 2015, 2025</span></li>
       <li><a href="/artists/interpol/">Interpol</a> <span class="note">3 years: 2015, 2019, 2026</span></li>
-      <li>Nem Liminha Ouviu <span class="note">3 years: 2013, 2015, 2018</span></li>
+      <li><a href="/artists/nem-liminha-ouviu/">Nem Liminha Ouviu</a> <span class="note">3 years: 2013, 2015, 2018</span></li>
       <li><a href="/artists/scalene/">Scalene</a> <span class="note">3 years: 2015, 2019, 2026</span></li>
       <li><a href="/artists/skrillex/">Skrillex</a> <span class="note">3 years: 2012, 2015, 2026</span></li>
       <li><a href="/artists/steve-aoki/">Steve Aoki</a> <span class="note">3 years: 2013, 2015, 2019</span></li>
@@ -290,19 +472,40 @@
       <li><a href="/past/lollapalooza-brasil-2013/">2013</a></li>
       <li><a href="/past/lollapalooza-brasil-2012/">2012</a></li>
     </ul>
+    <p class="shared"><strong>1 of the 49 acts</strong> is on the <a href="/past/lollapalooza-brasil-2016/">2016 bill</a> too: <a href="/artists/marina-and-the-diamonds/">Marina And The Diamonds</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from the festival's official lineup. Set times were not verified for this edition. Official source archived 2015-03-27.</p>
+    <p class="note">The day, stage and time of each set are from rollingstone.com.br. One act on the lineup from lollapaloozabr.com is not on that timetable, so it is listed under “No set time found”.</p>
     <ul class="src">
-      <li><a href="https://web.archive.org/web/20150327161932/http://www.lollapaloozabr.com/line-up-por-dia-2015" rel="nofollow noopener">Archived official page</a></li>
-      <li><a href="http://www.lollapaloozabr.com/line-up-por-dia-2015" rel="nofollow noopener">Official site</a></li>
+      <li><a href="https://rollingstone.com.br/noticia/lollapalooza-2015-veja-os-horarios-dos-shows-do-festival/" rel="nofollow noopener">Lollapalooza 2015: festival divulga horários e palcos dos shows</a></li>
+      <li><a href="https://web.archive.org/web/20150327161932/http://www.lollapaloozabr.com/line-up-por-dia-2015" rel="nofollow noopener">Por dia | Lollapalooza Brasil</a></li>
     </ul>
   </section>
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-26">2026-12-26</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

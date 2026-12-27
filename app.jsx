@@ -92,15 +92,15 @@ function OnbSchedulePreview() {
           </div>
         );
       })}
+      <PhotoCreditLink style={{ padding: 0 }} />
     </div>
   );
 }
 
 // The real hero-card renderer, so onboarding shows the card a user keeps. With
 // none of their own photos yet, the act's ledger portrait stands in, on screen
-// only (_renderHeroPreview), so the story never shows an empty black card. A
-// ledger portrait is a licensed photo, so its credit shows under the card, as
-// under the artist page's hero (PhotoCredit).
+// only (_renderHeroPreview), so the story never shows an empty black card. Its
+// photographer is named on photo-credits.html.
 function OnbCardPreview({ artists, count = 1 }) {
   const [cards, setCards] = React.useState({});
   React.useEffect(() => {
@@ -114,23 +114,23 @@ function OnbCardPreview({ artists, count = 1 }) {
         if (!live || !blob) continue;
         const u = URL.createObjectURL(blob);
         made.push(u);
-        setCards(prev => ({ ...prev, [i]: { url: u, credit: c._photoCredit || null } }));
+        setCards(prev => ({ ...prev, [i]: { url: u } }));
       }
     })();
     return () => { live = false; made.forEach(u => { try { URL.revokeObjectURL(u); } catch {} }); };
   }, []);
   return (
-    <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
+    <div>
+      <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
       {artists.slice(0, count).map((a, i) => (
         <div key={a.id} style={{ width: count === 1 ? "72%" : "31%", minWidth: 0 }}>
           <div style={{ aspectRatio: "4 / 5", borderRadius: 14, overflow: "hidden", background: "var(--paper-2)" }}>
             {cards[i] && <img src={cards[i].url} alt={`${a.name} set card`} style={{ width: "100%", height: "100%", display: "block" }} />}
           </div>
-          {cards[i]?.credit && typeof PhotoCredit === "function" && (
-            <PhotoCredit data-onb-photo-credit="1" credit={cards[i].credit} style={{ marginTop: 4, overflowWrap: "anywhere" }} />
-          )}
         </div>
       ))}
+      </div>
+      <PhotoCreditLink />
     </div>
   );
 }
@@ -358,12 +358,12 @@ function OnboardingModal({ onDone, setState, state }) {
   const scanFirst = page === "scan";
   const story = typeof page === "number" && page < 3;
   const cur = PAGES[story ? page : 2];
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const now = Date.now();
   const upcoming = FESTIVALS_REGISTRY
     .filter(f => (f.config.endMs || 0) >= now)
     .sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  const list = upcoming.filter(f => !term || `${f.config.name} ${f.config.location}`.toLowerCase().includes(term));
+  const list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
   // The bottom button never offers a festival that has already ended (a
   // fresh install opens on the bundled default, which can be past): it
   // offers the soonest festival the list itself would let you enter.
@@ -569,16 +569,16 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
     if (dayHits.length) return dayHits.includes(a.day);
     const stage = STAGES.find(s => s.id === a.stage);
     return (
-      a.name.toLowerCase().includes(query) ||
-      a.genre.toLowerCase().includes(query) ||
-      (stage?.name || "").toLowerCase().includes(query) ||
+      billedNameMatches(a.name, query) ||
+      billedNameMatches(a.genre, query) ||
+      billedNameMatches(stage?.name, query) ||
       (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) ||
       (stage?.vibe || "").toLowerCase().includes(query) ||
       (["legend","legendary","sunrise","b2b"].includes(query) && isLegendary(a))
     );
   }).sort((a, b) => {
-    const aStart = a.name.toLowerCase().startsWith(query);
-    const bStart = b.name.toLowerCase().startsWith(query);
+    const aStart = billedNameRank(a.name, query) >= 80;
+    const bStart = billedNameRank(b.name, query) >= 80;
     if (aStart !== bStart) return aStart ? -1 : 1;
     if (a.day !== b.day) return a.day - b.day;
     return toNightMin(a.start) - toNightMin(b.start);
@@ -1147,6 +1147,7 @@ function App() {
     savedBefore.current = state.saved;
     try { localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved)); } catch {}
   }, [state.saved]);
+  useCrewMembership(state.saved);
 
   React.useEffect(() => {
     const applyUrlParams = (rawUrl) => {
