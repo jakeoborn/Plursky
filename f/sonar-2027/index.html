@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -692,6 +710,10 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2016, 2022, 2023, 2025"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/helena-hauff/">Helena Hauff</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2018, 2022, 2025"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/undo/">Undo</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2016, 2018, 2023, 2025"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/laurent-garnier/">Laurent Garnier</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2016, 2018, 2024"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/boys-noize/">Boys Noize</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2016, 2026"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/daito-manabe/">Daito Manabe</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2025, 2026"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i></span></li>
@@ -699,6 +721,7 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/paul-kalkbrenner/">Paul Kalkbrenner</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2019, 2024"><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/alizzz/">Alizzz</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2016, 2018"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
 
@@ -781,6 +804,10 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#ef4444"><a href="/f/defqon1-2027/">Defqon.1 2027</a><span>Jun 24–27, 2027</span><span>Biddinghuizen</span></li>
       <li style="--c:#34d399"><a href="/f/electric-forest-2027/">Electric Forest 2027</a><span>Jun 24–27, 2027</span><span>Double JJ Ranch</span></li>
       <li style="--c:#2dd4bf"><a href="/f/beyond-wonderland-gorge-2027/">Beyond Wonderland at The Gorge 2027</a><span>Jun 26–27, 2027</span><span>Gorge Amphitheatre</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#a855f7"><a href="/f/project-glow-2027/">Project GLOW 2027</a><span>Jun 5–6, 2027</span><span>RFK Festival Grounds</span></li>
       <li style="--c:#6366f1"><a href="/f/world-club-dome-2027/">World Club Dome 2027</a><span>Jun 4–6, 2027</span><span>Deutsche Bank Park</span></li>
       <li style="--c:#f472b6"><a href="/f/primavera-sound-2027/">Primavera Sound Barcelona 2027</a><span>Jun 3–5, 2027</span><span>Parc del Fòrum</span></li>
@@ -795,6 +822,7 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#fbbf24"><a href="/f/tomorrowland-2027/">Tomorrowland 2027</a><span>Jul 16–18 &amp; 23–25, 2027</span></li>
       <li style="--c:#f59e0b"><a href="/f/boom-festival-2027/">Boom Festival 2027</a><span>Jul 18–25, 2027</span><span>Idanha-a-Nova</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -812,6 +840,26 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

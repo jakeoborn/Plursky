@@ -273,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1211,8 +1229,17 @@
     <h2 id="schedule-h">Tomorrowland Thailand 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (ICT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/tomorrowland-thailand-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/tomorrowland-thailand-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-12-11" open>
+    <summary>
     <h3>Friday, December 11</h3>
+    <span class="n">53 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Mainstage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-goldfish"><time datetime="2026-12-11T13:00">13:00 – 14:25</time> <span>Goldfish</span></li>
       <li id="set-tmlth-rave-republic"><time datetime="2026-12-11T14:25">14:25 – 15:25</time> <span>Rave Republic</span></li>
@@ -1226,7 +1253,12 @@
       <li id="set-tmlth-alan-walker"><time datetime="2026-12-11T22:50">22:50 – 23:50</time> <span>Alan Walker</span></li>
       <li id="set-tmlth-martin-garrix"><time datetime="2026-12-11T23:50">23:50 – 00:50</time> <span>Martin Garrix</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Freedom by Budweiser</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-mike-bond"><time datetime="2026-12-11T13:00">13:00 – 14:30</time> <span>Mike Bond</span></li>
       <li id="set-tmlth-sm1le"><time datetime="2026-12-11T14:30">14:30 – 16:00</time> <span>Sm1le</span></li>
@@ -1239,7 +1271,12 @@
       <li id="set-tmlth-da-tweekaz"><time datetime="2026-12-11T23:00">23:00 – 00:00</time> <span>Da Tweekaz</span></li>
       <li id="set-tmlth-flosstradamus-b2b-yellow-claw"><time datetime="2026-12-12T00:00">00:00 – 01:00</time> <span>Flosstradamus b2b Yellow Claw</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crystal Garden by Anker</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-jonnie-b"><time datetime="2026-12-11T13:00">13:00 – 15:00</time> <span>Jonnie B</span></li>
       <li id="set-tmlth-lonskii"><time datetime="2026-12-11T15:00">15:00 – 16:30</time> <span>Lonskii</span></li>
@@ -1251,7 +1288,12 @@
       <li id="set-tmlth-ferry-corsten-b2b-marsh"><time datetime="2026-12-11T23:30">23:30 – 00:00</time> <span>Ferry Corsten b2b Marsh</span></li>
       <li id="set-tmlth-ferry-corsten"><time datetime="2026-12-12T00:00">00:00 – 01:00</time> <span>Ferry Corsten</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Codex</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-dadoo"><time datetime="2026-12-11T13:00">13:00 – 15:00</time> <span>DaDoo</span></li>
       <li id="set-tmlth-dj-licious-d1"><time datetime="2026-12-11T15:00">15:00 – 16:30</time> <span>DJ Licious</span></li>
@@ -1261,7 +1303,12 @@
       <li id="set-tmlth-solardo"><time datetime="2026-12-11T21:00">21:00 – 22:30</time> <span>Solardo</span></li>
       <li id="set-tmlth-camelphat"><time datetime="2026-12-11T22:30">22:30 – 00:00</time> <span>Camelphat</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CORE</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-claudine"><time datetime="2026-12-11T13:00">13:00 – 14:30</time> <span>CLAUDINE</span></li>
       <li id="set-tmlth-hyalyte"><time datetime="2026-12-11T14:30">14:30 – 16:00</time> <span>Hyalyte</span></li>
@@ -1271,7 +1318,12 @@
       <li id="set-tmlth-x-club"><time datetime="2026-12-11T21:00">21:00 – 23:00</time> <span>X CLUB.</span></li>
       <li id="set-tmlth-funk-tribu"><time datetime="2026-12-11T23:00">23:00 – 01:00</time> <span>Funk Tribu</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Papillon</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-jijie"><time datetime="2026-12-11T13:00">13:00 – 15:00</time> <span>Jijie</span></li>
       <li id="set-tmlth-vicky-kroon"><time datetime="2026-12-11T15:00">15:00 – 17:00</time> <span>Vicky Kroon</span></li>
@@ -1280,14 +1332,29 @@
       <li id="set-tmlth-lennert-wolfs"><time datetime="2026-12-11T20:30">20:30 – 22:00</time> <span>Lennert Wolfs</span></li>
       <li id="set-tmlth-ta-rek"><time datetime="2026-12-11T22:00">22:00 – 00:00</time> <span>TA:REK</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Moose Bar</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-jelle-dk-d1"><time datetime="2026-12-11T13:00">13:00 – 17:00</time> <span>Jelle DK</span></li>
       <li id="set-tmlth-jan-v-d1"><time datetime="2026-12-11T17:00">17:00 – 21:00</time> <span>Jan V</span></li>
       <li id="set-tmlth-jerrooo-d1"><time datetime="2026-12-11T21:00">21:00 – 01:00</time> <span>Jerrooo</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-12-12">
+    <summary>
     <h3>Saturday, December 12</h3>
+    <span class="n">54 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Mainstage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-riviere"><time datetime="2026-12-12T13:00">13:00 – 14:25</time> <span>Riviere</span></li>
       <li id="set-tmlth-karty"><time datetime="2026-12-12T14:25">14:25 – 15:25</time> <span>KARTY</span></li>
@@ -1301,7 +1368,12 @@
       <li id="set-tmlth-dimitri-vegas-and-like-mike"><time datetime="2026-12-12T22:50">22:50 – 23:50</time> <span>Dimitri Vegas &amp; Like Mike</span></li>
       <li id="set-tmlth-steve-aoki"><time datetime="2026-12-12T23:50">23:50 – 00:50</time> <span>Steve Aoki</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Freedom by Budweiser</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-row1"><time datetime="2026-12-12T13:00">13:00 – 14:30</time> <span>Row1</span></li>
       <li id="set-tmlth-xy"><time datetime="2026-12-12T14:30">14:30 – 16:00</time> <span>XY</span></li>
@@ -1311,7 +1383,12 @@
       <li id="set-tmlth-hannah-laing"><time datetime="2026-12-12T21:00">21:00 – 22:30</time> <span>Hannah Laing</span></li>
       <li id="set-tmlth-nico-moreno"><time datetime="2026-12-12T22:30">22:30 – 00:00</time> <span>Nico Moreno</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crystal Garden by Anker</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-puffer-p"><time datetime="2026-12-12T13:00">13:00 – 14:30</time> <span>Puffer P</span></li>
       <li id="set-tmlth-tripical-note"><time datetime="2026-12-12T14:30">14:30 – 16:00</time> <span>Tripical Note</span></li>
@@ -1324,7 +1401,12 @@
       <li id="set-tmlth-mad-maxx-b2b-stryker"><time datetime="2026-12-12T23:00">23:00 – 00:00</time> <span>Mad Maxx b2b Stryker</span></li>
       <li id="set-tmlth-infected-mushroom"><time datetime="2026-12-13T00:00">00:00 – 01:00</time> <span>Infected Mushroom</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Codex</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-petra"><time datetime="2026-12-12T13:00">13:00 – 14:30</time> <span>PETRA</span></li>
       <li id="set-tmlth-romeo-blanco"><time datetime="2026-12-12T14:30">14:30 – 16:00</time> <span>Romeo Blanco</span></li>
@@ -1337,7 +1419,12 @@
       <li id="set-tmlth-third-party"><time datetime="2026-12-12T23:00">23:00 – 00:00</time> <span>Third Party</span></li>
       <li id="set-tmlth-dvbbs"><time datetime="2026-12-13T00:00">00:00 – 01:00</time> <span>DVBBS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CORE</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-anika"><time datetime="2026-12-12T13:00">13:00 – 15:00</time> <span>An!ka</span></li>
       <li id="set-tmlth-meltmode"><time datetime="2026-12-12T15:00">15:00 – 17:00</time> <span>Meltmode</span></li>
@@ -1347,7 +1434,12 @@
       <li id="set-tmlth-dj-boring"><time datetime="2026-12-12T21:30">21:30 – 23:00</time> <span>DJ Boring</span></li>
       <li id="set-tmlth-mind-against"><time datetime="2026-12-12T23:00">23:00 – 01:00</time> <span>Mind Against</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Papillon</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-arten"><time datetime="2026-12-12T13:00">13:00 – 15:00</time> <span>Arten</span></li>
       <li id="set-tmlth-semsei"><time datetime="2026-12-12T15:00">15:00 – 17:00</time> <span>Semsei</span></li>
@@ -1356,14 +1448,29 @@
       <li id="set-tmlth-carly-wilford"><time datetime="2026-12-12T21:00">21:00 – 22:30</time> <span>Carly Wilford</span></li>
       <li id="set-tmlth-coco-bevan"><time datetime="2026-12-12T22:30">22:30 – 00:00</time> <span>Coco Bevan</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Moose Bar</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-jan-v-d2"><time datetime="2026-12-12T13:00">13:00 – 17:00</time> <span>Jan V</span></li>
       <li id="set-tmlth-jerrooo-d2"><time datetime="2026-12-12T17:00">17:00 – 21:00</time> <span>Jerrooo</span></li>
       <li id="set-tmlth-jelle-dk-d2"><time datetime="2026-12-12T21:00">21:00 – 01:00</time> <span>Jelle DK</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-12-13">
+    <summary>
     <h3>Sunday, December 13</h3>
+    <span class="n">51 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Mainstage</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-nuttrix"><time datetime="2026-12-13T13:00">13:00 – 14:25</time> <span>Nuttrix</span></li>
       <li id="set-tmlth-halo-d3"><time datetime="2026-12-13T14:25">14:25 – 15:25</time> <span>Halo</span></li>
@@ -1376,7 +1483,12 @@
       <li id="set-tmlth-lost-frequencies"><time datetime="2026-12-13T21:45">21:45 – 22:45</time> <span>Lost Frequencies</span></li>
       <li id="set-tmlth-swedish-house-mafia"><time datetime="2026-12-13T22:50">22:50 – 23:50</time> <span>Swedish House Mafia</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Freedom by Budweiser</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-yukio"><time datetime="2026-12-13T13:00">13:00 – 15:00</time> <span>Yukio</span></li>
       <li id="set-tmlth-xenia-dia"><time datetime="2026-12-13T15:00">15:00 – 16:30</time> <span>Xenia Dia</span></li>
@@ -1386,7 +1498,12 @@
       <li id="set-tmlth-kevin-de-vries-b2b-morten"><time datetime="2026-12-13T21:00">21:00 – 22:30</time> <span>Kevin de Vries b2b MORTEN</span></li>
       <li id="set-tmlth-artbat-b2b-r3hab"><time datetime="2026-12-13T22:30">22:30 – 00:00</time> <span>Artbat b2b R3hab</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crystal Garden by Anker</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-lora-matia"><time datetime="2026-12-13T13:00">13:00 – 14:30</time> <span>Lora Matia</span></li>
       <li id="set-tmlth-angemi"><time datetime="2026-12-13T14:30">14:30 – 16:00</time> <span>Angemi</span></li>
@@ -1398,7 +1515,12 @@
       <li id="set-tmlth-quintino"><time datetime="2026-12-13T22:00">22:00 – 23:00</time> <span>Quintino</span></li>
       <li id="set-tmlth-brennan-heart"><time datetime="2026-12-13T23:00">23:00 – 00:00</time> <span>Brennan Heart</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Codex</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-j-nana"><time datetime="2026-12-13T13:00">13:00 – 14:30</time> <span>J-Nana</span></li>
       <li id="set-tmlth-maysaa"><time datetime="2026-12-13T14:30">14:30 – 16:00</time> <span>Maysaa</span></li>
@@ -1411,7 +1533,12 @@
       <li id="set-tmlth-netsky"><time datetime="2026-12-13T22:00">22:00 – 23:00</time> <span>Netsky</span></li>
       <li id="set-tmlth-yellow-claw"><time datetime="2026-12-13T23:00">23:00 – 00:00</time> <span>Yellow Claw</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CORE</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-dennis-gold"><time datetime="2026-12-13T13:00">13:00 – 15:00</time> <span>Dennis Gold</span></li>
       <li id="set-tmlth-capoon"><time datetime="2026-12-13T15:00">15:00 – 16:30</time> <span>Capoon</span></li>
@@ -1421,7 +1548,12 @@
       <li id="set-tmlth-dj-tennis"><time datetime="2026-12-13T21:00">21:00 – 22:30</time> <span>DJ Tennis</span></li>
       <li id="set-tmlth-joris-voorn-b2b-krystal-klear"><time datetime="2026-12-13T22:30">22:30 – 00:00</time> <span>Joris Voorn b2b Krystal Klear</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Papillon</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-joulie"><time datetime="2026-12-13T13:00">13:00 – 15:00</time> <span>JOULIE</span></li>
       <li id="set-tmlth-neon"><time datetime="2026-12-13T15:00">15:00 – 17:00</time> <span>Neon</span></li>
@@ -1429,12 +1561,19 @@
       <li id="set-tmlth-adamk"><time datetime="2026-12-13T20:00">20:00 – 21:30</time> <span>AdamK</span></li>
       <li id="set-tmlth-jowaves"><time datetime="2026-12-13T21:30">21:30 – 23:00</time> <span>JoWaves</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Moose Bar</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-tmlth-jerrooo-d3"><time datetime="2026-12-13T13:00">13:00 – 17:00</time> <span>Jerrooo</span></li>
       <li id="set-tmlth-jelle-dk-d3"><time datetime="2026-12-13T17:00">17:00 – 21:00</time> <span>Jelle DK</span></li>
       <li id="set-tmlth-jan-v-d3"><time datetime="2026-12-13T21:00">21:00 – 00:00</time> <span>Jan V</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1451,20 +1590,20 @@
       <li><span class="act">Amber Broos b2b Space 92</span> <span class="slots"><a href="/artists/amber-broos/">Amber Broos</a>, <a href="/artists/space-92/">Space 92</a></span> <span class="slots">Sat, Dec 12 · Freedom by Budweiser · <a href="#set-tmlth-amber-broos-b2b-space-92">19:30</a></span></li>
       <li><span class="act">AMÉMÉ b2b Honeyluv</span> <span class="slots"><a href="/artists/ameme/">Amémé</a>, <a href="/artists/honeyluv/">HoneyLuv</a></span> <span class="slots">Sun, Dec 13 · CORE · <a href="#set-tmlth-ameme-b2b-honeyluv">19:30</a></span></li>
       <li><a class="act" href="/artists/amy-wiles/">Amy Wiles</a> <span class="slots">Fri, Dec 11 · Crystal Garden by Anker · <a href="#set-tmlth-amy-wiles">16:30</a></span></li>
-      <li><a class="act" href="/artists/an-ka/">An!ka</a> <span class="slots">Sat, Dec 12 · CORE · <a href="#set-tmlth-anika">13:00</a></span></li>
-      <li><a class="act" href="/artists/andromedik/">Andromedik</a> <span class="slots">Sun, Dec 13 · Codex · <a href="#set-tmlth-andromedik">20:00</a></span></li>
-      <li><a class="act" href="/artists/angemi/">Angemi</a> <span class="slots">Sun, Dec 13 · Crystal Garden by Anker · <a href="#set-tmlth-angemi">14:30</a></span></li>
-      <li><a class="act" href="/artists/apashe/">APASHE</a> <span class="slots">Sun, Dec 13 · Codex · <a href="#set-tmlth-apashe">21:00</a></span></li>
-      <li><a class="act" href="/artists/artbat/">Artbat</a> <span class="slots">Sat, Dec 12 · Mainstage · <a href="#set-tmlth-artbat">20:40</a></span></li>
-      <li><span class="act">Artbat b2b R3hab</span> <span class="slots"><a href="/artists/artbat/">Artbat</a>, <a href="/artists/r3hab/">R3hab</a></span> <span class="slots">Sun, Dec 13 · Freedom by Budweiser · <a href="#set-tmlth-artbat-b2b-r3hab">22:30</a></span></li>
-      <li><a class="act" href="/artists/arten/">Arten</a> <span class="slots">Sat, Dec 12 · Papillon · <a href="#set-tmlth-arten">13:00</a></span></li>
-      <li><a class="act" href="/artists/bassjackers/">Bassjackers</a> <span class="slots">Fri, Dec 11 · Freedom by Budweiser · <a href="#set-tmlth-bassjackers">21:00</a></span></li>
-      <li><a class="act" href="/artists/bibi-seck/">Bibi Seck</a> <span class="slots">Sat, Dec 12 · CORE · <a href="#set-tmlth-bibi-seck">17:00</a></span></li>
-      <li><span class="act">Blastoyz b2b WHITENO1SE</span> <span class="slots"><a href="/artists/blastoyz/">Blastoyz</a>, <a href="/artists/whiteno1se/">WHITENO1SE</a></span> <span class="slots">Sat, Dec 12 · Crystal Garden by Anker · <a href="#set-tmlth-blastoyz-b2b-whiteno1se">21:00</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 151 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/an-ka/">An!ka</a> <span class="slots">Sat, Dec 12 · CORE · <a href="#set-tmlth-anika">13:00</a></span></li>
+        <li><a class="act" href="/artists/andromedik/">Andromedik</a> <span class="slots">Sun, Dec 13 · Codex · <a href="#set-tmlth-andromedik">20:00</a></span></li>
+        <li><a class="act" href="/artists/angemi/">Angemi</a> <span class="slots">Sun, Dec 13 · Crystal Garden by Anker · <a href="#set-tmlth-angemi">14:30</a></span></li>
+        <li><a class="act" href="/artists/apashe/">APASHE</a> <span class="slots">Sun, Dec 13 · Codex · <a href="#set-tmlth-apashe">21:00</a></span></li>
+        <li><a class="act" href="/artists/artbat/">Artbat</a> <span class="slots">Sat, Dec 12 · Mainstage · <a href="#set-tmlth-artbat">20:40</a></span></li>
+        <li><span class="act">Artbat b2b R3hab</span> <span class="slots"><a href="/artists/artbat/">Artbat</a>, <a href="/artists/r3hab/">R3hab</a></span> <span class="slots">Sun, Dec 13 · Freedom by Budweiser · <a href="#set-tmlth-artbat-b2b-r3hab">22:30</a></span></li>
+        <li><a class="act" href="/artists/arten/">Arten</a> <span class="slots">Sat, Dec 12 · Papillon · <a href="#set-tmlth-arten">13:00</a></span></li>
+        <li><a class="act" href="/artists/bassjackers/">Bassjackers</a> <span class="slots">Fri, Dec 11 · Freedom by Budweiser · <a href="#set-tmlth-bassjackers">21:00</a></span></li>
+        <li><a class="act" href="/artists/bibi-seck/">Bibi Seck</a> <span class="slots">Sat, Dec 12 · CORE · <a href="#set-tmlth-bibi-seck">17:00</a></span></li>
+        <li><span class="act">Blastoyz b2b WHITENO1SE</span> <span class="slots"><a href="/artists/blastoyz/">Blastoyz</a>, <a href="/artists/whiteno1se/">WHITENO1SE</a></span> <span class="slots">Sat, Dec 12 · Crystal Garden by Anker · <a href="#set-tmlth-blastoyz-b2b-whiteno1se">21:00</a></span></li>
         <li><a class="act" href="/artists/blazy/">Blazy</a> <span class="slots">Sat, Dec 12 · Crystal Garden by Anker · <a href="#set-tmlth-blazy">20:00</a></span></li>
         <li><a class="act" href="/artists/botcash/">Botcash</a> <span class="slots">Sun, Dec 13 · Mainstage · <a href="#set-tmlth-botcash">15:25</a></span></li>
         <li><a class="act" href="/artists/brennan-heart/">Brennan Heart</a> <span class="slots">Sun, Dec 13 · Crystal Garden by Anker · <a href="#set-tmlth-brennan-heart">23:00</a></span></li>
@@ -1608,10 +1747,15 @@
       <li><strong>Freedom by Budweiser</strong> · Second stage<br><span class="counts">Fri, Dec 11: 10 · Sat, Dec 12: 7 · Sun, Dec 13: 7</span></li>
       <li><strong>Crystal Garden by Anker</strong> · Garden stage<br><span class="counts">Fri, Dec 11: 9 · Sat, Dec 12: 10 · Sun, Dec 13: 9</span></li>
       <li><strong>Codex</strong> · Stage<br><span class="counts">Fri, Dec 11: 7 · Sat, Dec 12: 10 · Sun, Dec 13: 10</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 3 stages</summary>
+    <ul class="stagelist">
       <li><strong>CORE</strong> · Stage<br><span class="counts">Fri, Dec 11: 7 · Sat, Dec 12: 7 · Sun, Dec 13: 7</span></li>
       <li><strong>Papillon</strong> · Stage<br><span class="counts">Fri, Dec 11: 6 · Sat, Dec 12: 6 · Sun, Dec 13: 5</span></li>
       <li><strong>Moose Bar</strong> · Bar stage<br><span class="counts">Fri, Dec 11: 3 · Sat, Dec 12: 3 · Sun, Dec 13: 3</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -1643,6 +1787,10 @@
       <li style="--c:#2dd4bf"><a href="/f/edc-thailand-2026/">EDC Thailand 2026</a><span>Dec 18–20, 2026</span><span>Rhythm Park</span></li>
       <li style="--c:#ff2d95"><a href="/f/jackpot-2026/">Jackpot Festival 2026</a><span>Dec 26–27, 2026</span><span>The Llama Lot</span></li>
       <li style="--c:#e879f9"><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026</a><span>Dec 30–31, 2026</span><span>Phoenix Raceway</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 6 more</summary>
+    <ul class="cards">
       <li style="--c:#d946ef"><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a><span>Dec 30–31, 2026</span><span>Colorado Convention Center</span></li>
       <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
       <li style="--c:#60a5fa"><a href="/f/countdown-nye-2026/">Countdown NYE 2026</a><span>Dec 31, 2026 – Jan 1, 2027</span><span>NOS Events Center</span></li>
@@ -1653,6 +1801,7 @@
       <li style="--c:#f97316"><a href="/f/lollapalooza-india-2027/">Lollapalooza India 2027</a><span>Jan 23–24, 2027</span><span>Mahalaxmi Race Course</span></li>
       <li style="--c:#2dd4bf"><a href="/f/edc-thailand-2027/">EDC Thailand 2027</a><span>Dec 17–19, 2027</span><span>Rhythm Park</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1670,6 +1819,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

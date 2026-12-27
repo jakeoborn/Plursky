@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -781,11 +799,16 @@
       <dd>Yes. The full Governors Ball 2026 schedule is on this page, day by day and stage by stage, from the official times.</dd>
       <dt>Who is playing Governors Ball 2026?</dt>
       <dd>58 acts are announced for Governors Ball 2026, and every one of them is listed on this page.</dd>
+    </dl>
+    <details class="more">
+    <summary>2 more answers</summary>
+    <dl class="answers">
       <dt>How many stages does Governors Ball 2026 have?</dt>
       <dd>Governors Ball 2026 has 3 stages at Flushing Meadows, each one listed on this page.</dd>
       <dt>Is there a map for Governors Ball 2026?</dt>
       <dd>This page shows Plursky&#39;s Governors Ball 2026 site plate. Abstract site plate generated from this festival&#39;s own stage and amenity coordinates. Not the official patron map; no festival artwork is reproduced.</dd>
     </dl>
+    </details>
   </section>
   <section id="watch" class="watch" aria-labelledby="watch-h">
     <h2 id="watch-h">Watch &amp; listen</h2>
@@ -872,8 +895,17 @@
     <h2 id="schedule-h">Governors Ball 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (EDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/governors-ball-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/governors-ball-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-06-05" open>
+    <summary>
     <h3>Friday, June 5</h3>
+    <span class="n">20 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>GovBallNYC</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go1"><time datetime="2026-06-05T12:00">12:00 – 12:30</time> <span>School of Rock Queens</span></li>
       <li id="set-go2"><time datetime="2026-06-05T13:00">13:00 – 13:30</time> <span>Whatmore</span></li>
@@ -883,7 +915,12 @@
       <li id="set-go6"><time datetime="2026-06-05T18:35">18:35 – 19:30</time> <span>KATSEYE</span></li>
       <li id="set-go7"><time datetime="2026-06-05T20:30">20:30 – 22:00</time> <span>Lorde</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Snapchat Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go8"><time datetime="2026-06-05T12:30">12:30 – 13:00</time> <span>The Backfires</span></li>
       <li id="set-go9"><time datetime="2026-06-05T13:30">13:30 – 14:00</time> <span>Absolutely</span></li>
@@ -892,7 +929,12 @@
       <li id="set-go12"><time datetime="2026-06-05T17:30">17:30 – 18:30</time> <span>Pierce the Veil</span></li>
       <li id="set-go13"><time datetime="2026-06-05T19:30">19:30 – 20:30</time> <span>Baby Keem</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go14"><time datetime="2026-06-05T12:15">12:15 – 12:45</time> <span>Kids Rock for Kids</span></li>
       <li id="set-go15"><time datetime="2026-06-05T13:15">13:15 – 13:45</time> <span>Old Mervs</span></li>
@@ -902,8 +944,18 @@
       <li id="set-go19"><time datetime="2026-06-05T18:00">18:00 – 19:00</time> <span>The Beths</span></li>
       <li id="set-go20"><time datetime="2026-06-05T19:30">19:30 – 20:30</time> <span>Flipturn</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-06-06">
+    <summary>
     <h3>Saturday, June 6</h3>
+    <span class="n">17 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>GovBallNYC</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go21"><time datetime="2026-06-06T12:00">12:00 – 12:30</time> <span>Jimmyboy</span></li>
       <li id="set-go22"><time datetime="2026-06-06T13:00">13:00 – 13:30</time> <span>Radio Free Alice</span></li>
@@ -912,7 +964,12 @@
       <li id="set-go25"><time datetime="2026-06-06T16:45">16:45 – 17:30</time> <span>Wet Leg</span></li>
       <li id="set-go26"><time datetime="2026-06-06T18:15">18:15 – 19:30</time> <span>Stray Kids</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Snapchat Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go27"><time datetime="2026-06-06T12:30">12:30 – 13:00</time> <span>Chanpan</span></li>
       <li id="set-go28"><time datetime="2026-06-06T13:30">13:30 – 14:00</time> <span>Flowerovlove</span></li>
@@ -920,7 +977,12 @@
       <li id="set-go30"><time datetime="2026-06-06T16:00">16:00 – 16:45</time> <span>Ravyn Lenae</span></li>
       <li id="set-go31"><time datetime="2026-06-06T17:30">17:30 – 18:15</time> <span>Major Lazer</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go32"><time datetime="2026-06-06T12:15">12:15 – 12:45</time> <span>Jade LeMac</span></li>
       <li id="set-go33"><time datetime="2026-06-06T13:15">13:15 – 13:45</time> <span>Villanelle</span></li>
@@ -929,8 +991,18 @@
       <li id="set-go36"><time datetime="2026-06-06T16:50">16:50 – 17:35</time> <span>Snow Strippers</span></li>
       <li id="set-go37"><time datetime="2026-06-06T18:00">18:00 – 19:00</time> <span>Thee Sacred Souls</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-06-07">
+    <summary>
     <h3>Sunday, June 7</h3>
+    <span class="n">21 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>GovBallNYC</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go38"><time datetime="2026-06-07T11:25">11:25 – 11:55</time> <span>Evening Elephants</span></li>
       <li id="set-go39"><time datetime="2026-06-07T12:30">12:30 – 13:00</time> <span>Lexa Gates</span></li>
@@ -940,7 +1012,12 @@
       <li id="set-go43"><time datetime="2026-06-07T18:45">18:45 – 19:45</time> <span>Dominic Fike</span></li>
       <li id="set-go44"><time datetime="2026-06-07T20:45">20:45 – 22:00</time> <span>A$AP Rocky</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Snapchat Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go45"><time datetime="2026-06-07T11:55">11:55 – 12:30</time> <span>Hemlocke Springs</span></li>
       <li id="set-go46"><time datetime="2026-06-07T13:00">13:00 – 13:45</time> <span>Rachel Chinouriri</span></li>
@@ -949,7 +1026,12 @@
       <li id="set-go49"><time datetime="2026-06-07T17:45">17:45 – 18:45</time> <span>Clipse</span></li>
       <li id="set-go50"><time datetime="2026-06-07T19:45">19:45 – 20:45</time> <span>Jennie</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-go51"><time datetime="2026-06-07T11:30">11:30 – 12:00</time> <span>School of Rock New York</span></li>
       <li id="set-go52"><time datetime="2026-06-07T12:30">12:30 – 13:00</time> <span>Hannah Jadagu</span></li>
@@ -960,6 +1042,8 @@
       <li id="set-go57"><time datetime="2026-06-07T18:15">18:15 – 19:15</time> <span>Hot Mulligan</span></li>
       <li id="set-go58"><time datetime="2026-06-07T19:45">19:45 – 20:45</time> <span>Freddie Gibbs &amp; The Alchemist</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -976,20 +1060,20 @@
       <li><a class="act" href="/artists/between-friends/">Between Friends</a> <span class="slots">Sun, Jun 7 · The Grove · <a href="#set-go54">14:30</a></span></li>
       <li><a class="act" href="/artists/blood-orange/">Blood Orange</a> <span class="slots">Sun, Jun 7 · Snapchat Stage · <a href="#set-go48">16:00</a></span></li>
       <li><a class="act" href="/artists/chanpan/">Chanpan</a> <span class="slots">Sat, Jun 6 · Snapchat Stage · <a href="#set-go27">12:30</a></span></li>
-      <li><a class="act" href="/artists/clipse/">Clipse</a> <span class="slots">Sun, Jun 7 · Snapchat Stage · <a href="#set-go49">17:45</a></span></li>
-      <li><a class="act" href="/artists/confidence-man/">Confidence Man</a> <span class="slots">Fri, Jun 5 · The Grove · <a href="#set-go16">14:15</a></span></li>
-      <li><a class="act" href="/artists/del-water-gap/">Del Water Gap</a> <span class="slots">Fri, Jun 5 · GovBallNYC · <a href="#set-go4">15:15</a></span></li>
-      <li><a class="act" href="/artists/dominic-fike/">Dominic Fike</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go43">18:45</a></span></li>
-      <li><a class="act" href="/artists/evening-elephants/">Evening Elephants</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go38">11:25</a></span></li>
-      <li><a class="act" href="/artists/fcukers/">Fcukers</a> <span class="slots">Sun, Jun 7 · The Grove · <a href="#set-go55">15:45</a></span></li>
-      <li><a class="act" href="/artists/flipturn/">Flipturn</a> <span class="slots">Fri, Jun 5 · The Grove · <a href="#set-go20">19:30</a></span></li>
-      <li><a class="act" href="/artists/flowerovlove/">Flowerovlove</a> <span class="slots">Sat, Jun 6 · Snapchat Stage · <a href="#set-go28">13:30</a></span></li>
-      <li><a class="act" href="/artists/freddie-gibbs-and-the-alchemist/">Freddie Gibbs &amp; The Alchemist</a> <span class="slots">Sun, Jun 7 · The Grove · <a href="#set-go58">19:45</a></span></li>
-      <li><a class="act" href="/artists/geese/">Geese</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go42">16:45</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 58 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/clipse/">Clipse</a> <span class="slots">Sun, Jun 7 · Snapchat Stage · <a href="#set-go49">17:45</a></span></li>
+        <li><a class="act" href="/artists/confidence-man/">Confidence Man</a> <span class="slots">Fri, Jun 5 · The Grove · <a href="#set-go16">14:15</a></span></li>
+        <li><a class="act" href="/artists/del-water-gap/">Del Water Gap</a> <span class="slots">Fri, Jun 5 · GovBallNYC · <a href="#set-go4">15:15</a></span></li>
+        <li><a class="act" href="/artists/dominic-fike/">Dominic Fike</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go43">18:45</a></span></li>
+        <li><a class="act" href="/artists/evening-elephants/">Evening Elephants</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go38">11:25</a></span></li>
+        <li><a class="act" href="/artists/fcukers/">Fcukers</a> <span class="slots">Sun, Jun 7 · The Grove · <a href="#set-go55">15:45</a></span></li>
+        <li><a class="act" href="/artists/flipturn/">Flipturn</a> <span class="slots">Fri, Jun 5 · The Grove · <a href="#set-go20">19:30</a></span></li>
+        <li><a class="act" href="/artists/flowerovlove/">Flowerovlove</a> <span class="slots">Sat, Jun 6 · Snapchat Stage · <a href="#set-go28">13:30</a></span></li>
+        <li><a class="act" href="/artists/freddie-gibbs-and-the-alchemist/">Freddie Gibbs &amp; The Alchemist</a> <span class="slots">Sun, Jun 7 · The Grove · <a href="#set-go58">19:45</a></span></li>
+        <li><a class="act" href="/artists/geese/">Geese</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go42">16:45</a></span></li>
         <li><a class="act" href="/artists/hannah-jadagu/">Hannah Jadagu</a> <span class="slots">Sun, Jun 7 · The Grove · <a href="#set-go52">12:30</a></span></li>
         <li><a class="act" href="/artists/hemlocke-springs/">Hemlocke Springs</a> <span class="slots">Sun, Jun 7 · Snapchat Stage · <a href="#set-go45">11:55</a></span></li>
         <li><a class="act" href="/artists/holly-humberstone/">Holly Humberstone</a> <span class="slots">Sun, Jun 7 · GovBallNYC · <a href="#set-go41">15:15</a></span></li>
@@ -1039,6 +1123,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/school-of-rock-queens/">School of Rock Queens</a><span class="yrs">3 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2023, 2024, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/tyler-the-creator/">Tyler, The Creator</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2019, 2025"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/post-malone/">Post Malone</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2018, 2021, 2024"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/haim/">Haim</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2016, 2023"><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/flume/">Flume</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2022"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/louis-the-child/">Louis The Child</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2019, 2022"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></li>
@@ -1046,6 +1134,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/bleachers/">Bleachers</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2017, 2021"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/the-strokes/">The Strokes</a><span class="yrs">3 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2016, 2019"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1137,6 +1226,10 @@
       <li style="--c:#e85d2e"><a href="/f/edc-lv-2026/">EDC Las Vegas 2026</a><span>May 15–17, 2026</span><span>Las Vegas Motor Speedway</span></li>
       <li style="--c:#f472b6"><a href="/f/lollapalooza-2026/">Lollapalooza 2026</a><span>Jul 30 – Aug 2, 2026</span><span>Grant Park</span></li>
       <li style="--c:#E51D1D"><a href="/f/hard-summer-2026/">HARD Summer 2026</a><span>Aug 1–2, 2026</span><span>Hollywood Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#22c55e"><a href="/f/outside-lands-2026/">Outside Lands 2026</a><span>Aug 7–9, 2026</span><span>Golden Gate Park</span></li>
       <li style="--c:#38bdf8"><a href="/f/ultra-miami-2026/">Ultra Miami 2026</a><span>Mar 27–29, 2026</span><span>Bayfront Park</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
@@ -1151,6 +1244,7 @@
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1168,6 +1262,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

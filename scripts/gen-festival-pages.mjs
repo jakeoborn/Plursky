@@ -14,6 +14,7 @@
 // data.jsx is a browser script (top-level consts + a window export), so it is
 // evaluated in a VM with a window shim rather than imported.
 
+import { fold, findBox, FOLD_CSS, FOLD_JS, FOLD_OVER_SETS } from './lib/page-folds.mjs';
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
@@ -219,6 +220,8 @@ function scheduleGrid(entry, dates, blocks) {
     || String(sid || 'Other').replace(/[-_]/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
   const multi = blocks.length > 1;
   const [hDay, hStage] = multi ? ['h4', 'h5'] : ['h3', 'h4'];
+  const folded = acts.length > FOLD_OVER_SETS, dayCount = blocks.reduce((n, b) => n + new Set(acts.filter(inBlock(blocks, b)).map(a => a.day)).size, 0);
+  let firstDay = true;
   const body = blocks.map(b => {
     const bActs = acts.filter(inBlock(blocks, b));
     if (!bActs.length) return '';
@@ -232,12 +235,14 @@ function scheduleGrid(entry, dates, blocks) {
       const { label, ymd } = dayLabel(cfg.dayDates, d, dates, b.shift);
       const dayActs = bActs.filter(a => a.day === d);
       const stageIds = [...new Set(dayActs.map(a => a.stage))].sort((x, y) => stageIx(x) - stageIx(y));
-      return `    <${hDay}>${esc(label)}</${hDay}>\n` + stageIds.map(st => {
+      const dayBody = stageIds.map(st => {
         const sets = dayActs.filter(a => a.stage === st)
           .sort((a, b2) => nightKey(a.start).localeCompare(nightKey(b2.start)));
-        return `    <${hStage}>${esc(stageName(st))}</${hStage}>\n    <ul class="sets">\n` +
+        const stHead = `<${hStage}>${esc(stageName(st))}</${hStage}>`;
+        const list = `    <ul class="sets">\n` +
           sets.map(a => `      <li id="${setId(b, a)}"><time${ymd ? ` datetime="${dateOf(ymd, a.start)}T${esc(a.start)}"` : ''}>${esc(a.start)}${a.end ? ' – ' + esc(a.end) : ''}</time> <span>${esc(a.name)}</span></li>`).join('\n') +
           `\n    </ul>`;
+        return folded && stageIds.length > 1 ? fold({ kind: 'stage', head: stHead, count: sets.length, body: list }) : `    ${stHead}\n${list}`;
       }).join('\n') + (() => {
         const un = unconfirmed.filter(a => a.day === d && inBlock(blocks, b)(a))
           .sort((x, y) => stageIx(x.stage) - stageIx(y.stage) || String(x.id).localeCompare(String(y.id)));
@@ -245,6 +250,10 @@ function scheduleGrid(entry, dates, blocks) {
           ? `\n    <p class="sets-unconfirmed">Times unconfirmed: ${un.map(a => `${esc(a.name)} (${esc(stageName(a.stage))})`).join('; ')}</p>`
           : '';
       })();
+      const head = `<${hDay}>${esc(label)}</${hDay}>`;
+      if (!folded || dayCount < 2) return `    ${head}\n${dayBody}`;
+      const open = firstDay; firstDay = false;
+      return fold({ kind: 'day', head, count: dayActs.length, body: dayBody, open, ymd });
     }).join('\n');
   }).filter(Boolean).join('\n');
   const src = cfg.scheduleSource;
@@ -257,7 +266,7 @@ function scheduleGrid(entry, dates, blocks) {
   <section aria-labelledby="schedule-h">
     <h2 id="schedule-h">${esc(cfg.name)} schedule &amp; set times</h2>
     <p class="note">${srcNote}${cfg.tzAbbr ? ` All times local (${esc(cfg.tzAbbr)}).` : ''}</p>${calendarLinks(entry)}
-${body}
+${folded ? findBox('Find a set') + '\n' : ''}${body}
   </section>`;
 }
 
@@ -503,17 +512,19 @@ function lineupSection(entry, blocks, dates, names, hasTimes) {
     const s = artists.filter(a => a.name === n).flatMap(slots);
     return `      <li>${actHtml(n, keysByName.get(n))}${s.length ? ` <span class="slots">${s.join('; ')}</span>` : ''}</li>`;
   });
+  // With set times above, the A to Z is the second list of the same acts.
+  const shown = hasTimes ? LINEUP_SHOWN / 2 : LINEUP_SHOWN;
   return `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(cfg.name)} lineup</h2>
     <p>${billedN(cfg, names.length)} announced.</p>
 ${hasTimes ? '' : `    <p class="note">Plursky does not have stage assignments or set times for every act at ${esc(cfg.name)} yet; each row shows what it has.</p>\n`}    <ul class="lineup">
-${rows.slice(0, LINEUP_SHOWN).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </ul>
-${rows.length > LINEUP_SHOWN ? `    <details class="more">
+${rows.length > shown ? `    <details class="more">
       <summary>Show all ${billedN(cfg, rows.length)}</summary>
       <ul class="lineup">
-${rows.slice(LINEUP_SHOWN).map(r => '  ' + r).join('\n')}
+${rows.slice(shown).map(r => '  ' + r).join('\n')}
       </ul>
     </details>
 ` : ''}  </section>`;
@@ -558,15 +569,22 @@ function stagesSection(entry, blocks, dates) {
     const n = acts.filter(a => a.stage === st).length;
     return n ? `${n} act${n === 1 ? '' : 's'}` : '';
   };
-  const n = stages.length;
+  const n = stages.length, shown = n > 6 ? 4 : n;
+  const rows = stages.map(st => { const c = count(st.id); return `      <li><strong>${esc(st.name)}</strong>${st.desc ? ` · ${esc(st.desc)}` : ''}${c ? `<br><span class="counts">${esc(c)}</span>` : ''}</li>`; });
   return `
   <section aria-labelledby="stages-h">
     <h2 id="stages-h">${esc(cfg.name)} stages</h2>
     <p>Plursky has ${n} stage${n === 1 ? '' : 's'} for ${esc(cfg.name)}${cfg.locationShort ? ` at ${esc(cfg.locationShort)}` : ''}, each one listed below${timed.length ? ' with its sets per day' : ''}.</p>
     <ul class="stagelist">
-${stages.map(st => { const c = count(st.id); return `      <li><strong>${esc(st.name)}</strong>${st.desc ? ` · ${esc(st.desc)}` : ''}${c ? `<br><span class="counts">${esc(c)}</span>` : ''}</li>`; }).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </ul>
-  </section>`;
+${shown < n ? `    <details class="more">
+    <summary>Show the other ${n - shown} stages</summary>
+    <ul class="stagelist">
+${rows.slice(shown).join('\n')}
+    </ul>
+    </details>
+` : ''}  </section>`;
 }
 
 // ── Plan your day ─────────────────────────────────────────────────────
@@ -897,14 +915,21 @@ function regularsSection(entry, story, names) {
   const span = Array.from({ length: last - first + 1 }, (_, i) => first + i);
   const playing = new Set(names);
   const back = regs.some(r => playing.has(r.name));
+  const rows = regs.map((r, i) => `      <li><span class="rank" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span class="who">${ARTIST_PAGES.has(r.key) ? `<a href="${artistHref(r.key)}">${esc(r.name)}</a>` : esc(r.name)}<span class="yrs">${yearsN(r.years.length)}</span>${playing.has(r.name) ? '<span class="chip chip-upcoming">On this lineup</span>' : ''}</span><span class="dots" role="img" aria-label="Billed in ${r.years.join(', ')}">${span.map(y => `<i${r.years.includes(y) ? ' class="on"' : ''}></i>`).join('')}</span></li>`), shown = regs.length > 6 ? 4 : regs.length;
   return `
   <section class="regulars" aria-labelledby="regulars-h">
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at ${esc(nameNoYear(cfg))} in the most years Plursky has, ${first} to ${last}. These are past performers${names.length ? '' : `, not ${esc(cfg.name)}'s lineup`}.${back ? ` A tag marks the ones on this year's lineup.` : ''}</p>
     <ol class="regulars">
-${regs.map((r, i) => `      <li><span class="rank" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span class="who">${ARTIST_PAGES.has(r.key) ? `<a href="${artistHref(r.key)}">${esc(r.name)}</a>` : esc(r.name)}<span class="yrs">${yearsN(r.years.length)}</span>${playing.has(r.name) ? '<span class="chip chip-upcoming">On this lineup</span>' : ''}</span><span class="dots" role="img" aria-label="Billed in ${r.years.join(', ')}">${span.map(y => `<i${r.years.includes(y) ? ' class="on"' : ''}></i>`).join('')}</span></li>`).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </ol>
-  </section>`;
+${shown < rows.length ? `    <details class="more">
+    <summary>Show the other ${rows.length - shown}</summary>
+    <ol class="regulars" start="${shown + 1}">
+${rows.slice(shown).join('\n')}
+    </ol>
+    </details>
+` : ''}  </section>`;
 }
 
 // The festival in numbers: the library's years, how many different acts they
@@ -1046,13 +1071,20 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
 
 function answersSection(entry, items) {
   if (!items.length) return '';
+  const rows = items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`), shown = items.length > 4 ? 3 : items.length;
   return `
   <section aria-labelledby="answers-h">
     <h2 id="answers-h">${esc(entry.config.name)} — quick answers</h2>
     <dl class="answers">
-${items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </dl>
-  </section>`;
+${shown < rows.length ? `    <details class="more">
+    <summary>${rows.length - shown} more answers</summary>
+    <dl class="answers">
+${rows.slice(shown).join('\n')}
+    </dl>
+    </details>
+` : ''}  </section>`;
 }
 
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -1569,10 +1601,7 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
 ${stageProgrammingFor(entry.config.id) ? STAGE_PROGRAMMING_CSS : ''}  section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
-  section.watch .embed { margin:16px 0 20px; }
+${FOLD_CSS}  section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   /* Instagram's embed.js stamps an inline 326px min-width on its iframe. On a
@@ -1655,9 +1684,12 @@ ${entry.available
     <h2 id="other-h">Explore more festivals</h2>
     <h3>Around the same time</h3>
     <ul class="cards">
-${shownNear.map(cardOf).join('\n')}
+${shownNear.slice(0, 4).map(cardOf).join('\n')}
     </ul>
-${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class="cards">\n${shownRegion.map(cardOf).join('\n')}\n    </ul>\n` : ''}    <p class="note"><a href="/f/">See every festival on Plursky</a></p>
+${shownNear.length > 4 || shownRegion.length ? `    <details class="more">
+    <summary>Show ${shownNear.slice(4).length + shownRegion.length} more</summary>
+${shownNear.length > 4 ? `    <ul class="cards">\n${shownNear.slice(4).map(cardOf).join('\n')}\n    </ul>\n` : ''}${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class="cards">\n${shownRegion.map(cardOf).join('\n')}\n    </ul>\n` : ''}    </details>
+` : ''}    <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
@@ -1669,7 +1701,7 @@ ${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}  </secti
   </footer>
 </div>
 </main>
-<script src="/analytics.js" defer></script>
+${bodyHtml.includes('<details') || shownNear.length > 4 ? FOLD_JS : ''}<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
@@ -1980,7 +2012,7 @@ ${appBannerMeta(ct)}
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <link rel="stylesheet" href="/artists/artists.css">
-<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-direction:column; gap:2px; } ul.sets li time { min-width:0; } }</style>
+<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } details.more li.past { opacity:1; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-flow:row wrap; gap:0 8px; align-items:baseline; } ul.sets li > span { display:contents; } ul.sets li a { order:-1; flex:1 0 100%; } ul.sets li time { min-width:0; } }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
@@ -2002,7 +2034,7 @@ ${sections}
   <footer><p><a href="/past/">Past festival years</a> · <a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a> · <a href="${appStoreHref(ct)}">Get the app</a></p></footer>
 </div>
 </main>
-<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');ul.appendChild(li);}});});})();</script>
+<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){var done=[];[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');done.push(li);}});if(done.length<4){done.forEach(function(li){ul.appendChild(li);});return;}var d=document.createElement('details'),s=d.appendChild(document.createElement('summary')),u=d.appendChild(document.createElement('ul'));d.className='more';u.className='sets';s.textContent='Show '+done.length+' that already happened';done.forEach(function(li){u.appendChild(li);});ul.parentNode.insertBefore(d,ul.nextSibling);});})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

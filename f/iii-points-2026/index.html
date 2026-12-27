@@ -293,9 +293,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1569,11 +1587,16 @@
       <dd>Yes. Both days of the stage timetable are on this page: 231 sets on 13 stages, from III Points&#39; official updated set-time grids published October 16.</dd>
       <dt>Who is playing III Points 2026?</dt>
       <dd>231 acts are announced for III Points 2026, and every one of them is listed on this page.</dd>
+    </dl>
+    <details class="more">
+    <summary>2 more answers</summary>
+    <dl class="answers">
       <dt>How many stages does III Points 2026 have?</dt>
       <dd>III Points 2026 has 13 stages at Mana Wynwood, each one listed on this page.</dd>
       <dt>Is there a map for III Points 2026?</dt>
       <dd>Yes. This page links the official III Points 2026 map on the festival&#39;s own site.</dd>
     </dl>
+    </details>
   </section>
   <section id="watch" class="watch" aria-labelledby="watch-h">
     <h2 id="watch-h">Watch &amp; listen</h2>
@@ -1632,8 +1655,17 @@
     <h2 id="schedule-h">III Points 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (EDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/iii-points-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/iii-points-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-10-16" open>
+    <summary>
     <h3>Friday, October 16</h3>
+    <span class="n">112 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>MIND MELT</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-ackdaddy"><time datetime="2026-10-16T16:00">16:00 – 17:00</time> <span>Ackdaddy</span></li>
       <li id="set-iiip-vania-junco"><time datetime="2026-10-16T17:05">17:05 – 17:35</time> <span>Vania Junco</span></li>
@@ -1645,7 +1677,12 @@
       <li id="set-iiip-beltran-b2b-ben-sterling"><time datetime="2026-10-17T01:00">01:00 – 02:30</time> <span>Beltran B2B Ben Sterling</span></li>
       <li id="set-iiip-pawsa"><time datetime="2026-10-17T02:30">02:30 – 04:00</time> <span>PAWSA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SECTOR 3</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-kumi"><time datetime="2026-10-16T16:00">16:00 – 17:00</time> <span>Kumi</span></li>
       <li id="set-iiip-cumbiamba"><time datetime="2026-10-16T17:05">17:05 – 17:45</time> <span>Cumbiamba</span></li>
@@ -1659,7 +1696,12 @@
       <li id="set-iiip-jane-remover"><time datetime="2026-10-17T01:50">01:50 – 02:35</time> <span>Jane Remover</span></li>
       <li id="set-iiip-flying-lotus"><time datetime="2026-10-17T03:00">03:00 – 04:00</time> <span>Flying Lotus</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>RC95</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-mason-norris-b2b-mia-vende"><time datetime="2026-10-16T16:00">16:00 – 17:15</time> <span>Mason Norris B2B Mia Vendetta</span></li>
       <li id="set-iiip-proletar-b2b-zamurai"><time datetime="2026-10-16T17:15">17:15 – 18:15</time> <span>Proletar B2B Zamurai</span></li>
@@ -1673,7 +1715,12 @@
       <li id="set-iiip-odd-mob"><time datetime="2026-10-17T01:30">01:30 – 02:45</time> <span>Odd Mob</span></li>
       <li id="set-iiip-disco-lines"><time datetime="2026-10-17T02:45">02:45 – 04:00</time> <span>Disco Lines</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>S3QUENC3</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-duun-b2b-sleepy-c"><time datetime="2026-10-16T16:00">16:00 – 18:00</time> <span>duun B2B Sleepy C</span></li>
       <li id="set-iiip-r-v-calypso"><time datetime="2026-10-16T18:00">18:00 – 19:15</time> <span>R/V Calypso</span></li>
@@ -1684,7 +1731,12 @@
       <li id="set-iiip-peach-b2b-shanti-celeste"><time datetime="2026-10-17T01:00">01:00 – 02:30</time> <span>Shanti Celeste B2B Peach</span></li>
       <li id="set-iiip-honey-dijon"><time datetime="2026-10-17T02:30">02:30 – 04:00</time> <span>Honey Dijon</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>VERTEX</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-megusta-b2b-migs"><time datetime="2026-10-16T16:00">16:00 – 17:30</time> <span>Megusta B2B MIGS</span></li>
       <li id="set-iiip-grace-arribas-b2b-marte"><time datetime="2026-10-16T17:30">17:30 – 19:00</time> <span>Grace Arribas B2B MARTE</span></li>
@@ -1696,7 +1748,12 @@
       <li id="set-iiip-ragie-ban"><time datetime="2026-10-17T01:30">01:30 – 02:45</time> <span>Ragie Ban</span></li>
       <li id="set-iiip-invt"><time datetime="2026-10-17T02:45">02:45 – 04:00</time> <span>INVT</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>PLAYERS CLUB</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-scotty-sobek"><time datetime="2026-10-16T16:00">16:00 – 17:30</time> <span>Scotty Sobek</span></li>
       <li id="set-iiip-lauren-palma"><time datetime="2026-10-16T17:30">17:30 – 18:45</time> <span>Lauren Palma</span></li>
@@ -1708,7 +1765,12 @@
       <li id="set-iiip-dude-skywalker"><time datetime="2026-10-17T01:15">01:15 – 02:45</time> <span>Dude Skywalker</span></li>
       <li id="set-iiip-differ"><time datetime="2026-10-17T02:45">02:45 – 04:00</time> <span>Differ</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HALO 88</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-aphex-twink-b2b-foreseer"><time datetime="2026-10-16T16:00">16:00 – 17:30</time> <span>Aphex Twink B2B FORESEER</span></li>
       <li id="set-iiip-dj-sabi-b2b-grue5ome"><time datetime="2026-10-16T17:30">17:30 – 19:00</time> <span>DJ Sabi B2B GRUE5OME</span></li>
@@ -1720,7 +1782,12 @@
       <li id="set-iiip-joanna-kuchta-b2b-robyn-si"><time datetime="2026-10-17T01:30">01:30 – 03:00</time> <span>Joanna Kuchta B2B Robyn Sin Love</span></li>
       <li id="set-iiip-tech-g1rls"><time datetime="2026-10-17T03:00">03:00 – 04:00</time> <span>Tech G1rls</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>GRAND CENTRAL</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-lylac"><time datetime="2026-10-16T16:30">16:30 – 17:00</time> <span>Lylac</span></li>
       <li id="set-iiip-iiry"><time datetime="2026-10-16T17:25">17:25 – 17:55</time> <span>iiry?</span></li>
@@ -1734,7 +1801,12 @@
       <li id="set-iiip-mgna-crrrta"><time datetime="2026-10-17T01:10">01:10 – 01:55</time> <span>MGNA Crrrta</span></li>
       <li id="set-iiip-zep"><time datetime="2026-10-17T02:15">02:15 – 03:00</time> <span>ZEP</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>DOOR IV</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-feph-b2b-mr-tron"><time datetime="2026-10-16T16:00">16:00 – 18:00</time> <span>Feph B2B Mr. Tron</span></li>
       <li id="set-iiip-adam-at-the-door"><time datetime="2026-10-16T18:00">18:00 – 19:15</time> <span>Adam At The Door</span></li>
@@ -1745,7 +1817,12 @@
       <li id="set-iiip-oma-totem-b2b-true-vine"><time datetime="2026-10-17T01:00">01:00 – 02:45</time> <span>oma totem B2B True Vine</span></li>
       <li id="set-iiip-eco-sistema"><time datetime="2026-10-17T02:45">02:45 – 04:00</time> <span>eco-sistema</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>III POINTS RADIO</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-sportswax"><time datetime="2026-10-16T16:00">16:00 – 18:00</time> <span>Sportswax</span></li>
       <li id="set-iiip-extra-andrew-b2b-mutant-pe"><time datetime="2026-10-16T18:00">18:00 – 19:30</time> <span>Extra Andrew B2B Mutant Pete</span></li>
@@ -1756,7 +1833,12 @@
       <li id="set-iiip-godisound"><time datetime="2026-10-17T01:15">01:15 – 02:30</time> <span>Godisound</span></li>
       <li id="set-iiip-alexx-in-chainss-b2b-solte"><time datetime="2026-10-17T02:30">02:30 – 04:00</time> <span>Alexx in Chainss B2B Soltek</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ISOTROPIC</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-fiin"><time datetime="2026-10-16T16:00">16:00 – 17:15</time> <span>Fiin</span></li>
       <li id="set-iiip-daizy"><time datetime="2026-10-16T17:15">17:15 – 18:30</time> <span>Daizy</span></li>
@@ -1767,7 +1849,12 @@
       <li id="set-iiip-ahmed-spins-b2b-omri"><time datetime="2026-10-17T00:30">00:30 – 02:00</time> <span>Ahmed Spins B2B OMRI.</span></li>
       <li id="set-iiip-max-styler-b2b-vintage-cul"><time datetime="2026-10-17T02:00">02:00 – 04:00</time> <span>Vintage Culture B2B Max Styler</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UNFORESEEN</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-katie-ox-b2b-nat-siriani"><time datetime="2026-10-16T16:00">16:00 – 18:00</time> <span>Katie Ox B2B Nat Siriani</span></li>
       <li id="set-iiip-tiffy-vera-b2b-thunderpony"><time datetime="2026-10-16T18:00">18:00 – 19:30</time> <span>Thunderpony B2B Tiffy Vera</span></li>
@@ -1778,14 +1865,29 @@
       <li id="set-iiip-bakke"><time datetime="2026-10-17T01:15">01:15 – 02:30</time> <span>Bakke</span></li>
       <li id="set-iiip-lousy-lover-b2b-lucaz"><time datetime="2026-10-17T02:30">02:30 – 04:00</time> <span>Lousy Lover B2B Lucaz</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>444</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-heidi-lawden"><time datetime="2026-10-16T16:00">16:00 – 20:00</time> <span>Heidi Lawden</span></li>
       <li id="set-iiip-dj-harvey"><time datetime="2026-10-16T20:00">20:00 – 00:00</time> <span>DJ Harvey</span></li>
       <li id="set-iiip-floating-points"><time datetime="2026-10-17T00:00">00:00 – 04:00</time> <span>Floating Points</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-10-17">
+    <summary>
     <h3>Saturday, October 17</h3>
+    <span class="n">119 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>MIND MELT</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-carter-jackson-brown"><time datetime="2026-10-17T16:00">16:00 – 17:00</time> <span>Carter Jackson-Brown</span></li>
       <li id="set-iiip-loukeman"><time datetime="2026-10-17T17:15">17:15 – 18:05</time> <span>Loukeman</span></li>
@@ -1797,7 +1899,12 @@
       <li id="set-iiip-four-tet"><time datetime="2026-10-18T01:30">01:30 – 02:45</time> <span>Four Tet</span></li>
       <li id="set-iiip-kettama"><time datetime="2026-10-18T02:45">02:45 – 04:00</time> <span>KETTAMA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SECTOR 3</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-nikole"><time datetime="2026-10-17T16:15">16:15 – 16:45</time> <span>Nikole</span></li>
       <li id="set-iiip-doris-dana"><time datetime="2026-10-17T17:00">17:00 – 17:30</time> <span>doris dana (Live)</span></li>
@@ -1811,7 +1918,12 @@
       <li id="set-iiip-machine-girl"><time datetime="2026-10-18T01:45">01:45 – 02:35</time> <span>Machine Girl</span></li>
       <li id="set-iiip-sunn-o"><time datetime="2026-10-18T03:00">03:00 – 04:00</time> <span>Sunn O)))</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>RC95</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-domnrob"><time datetime="2026-10-17T16:00">16:00 – 17:00</time> <span>DomnRob</span></li>
       <li id="set-iiip-generous-b-b2b-hakuna"><time datetime="2026-10-17T17:00">17:00 – 18:15</time> <span>Generous B B2B Hakuna</span></li>
@@ -1824,7 +1936,12 @@
       <li id="set-iiip-charlotte-de-witte"><time datetime="2026-10-18T01:30">01:30 – 02:45</time> <span>Charlotte de Witte</span></li>
       <li id="set-iiip-999999999"><time datetime="2026-10-18T02:45">02:45 – 04:00</time> <span>999999999</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>S3QUENC3</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-grant-sabadash-b2b-shir-mi"><time datetime="2026-10-17T16:00">16:00 – 17:45</time> <span>Grant Sabadash B2B Shir Miya</span></li>
       <li id="set-iiip-natalia-roth-b2b-max-stern"><time datetime="2026-10-17T17:45">17:45 – 19:15</time> <span>Natalia Roth B2B Max Stern</span></li>
@@ -1836,7 +1953,12 @@
       <li id="set-iiip-haai"><time datetime="2026-10-18T01:30">01:30 – 02:45</time> <span>HAAi</span></li>
       <li id="set-iiip-tiga"><time datetime="2026-10-18T02:45">02:45 – 04:00</time> <span>Tiga</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>VERTEX</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-allnightkev-b2b-lo-g"><time datetime="2026-10-17T16:00">16:00 – 17:30</time> <span>Allnightkev B2B Lo-G</span></li>
       <li id="set-iiip-alezsandro-b2b-dalva"><time datetime="2026-10-17T17:30">17:30 – 19:00</time> <span>Alezsandro B2B Dalva</span></li>
@@ -1848,7 +1970,12 @@
       <li id="set-iiip-mph"><time datetime="2026-10-18T01:30">01:30 – 02:45</time> <span>MPH</span></li>
       <li id="set-iiip-2up"><time datetime="2026-10-18T02:45">02:45 – 04:00</time> <span>2UP!</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>PLAYERS CLUB</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-dj-ahamed"><time datetime="2026-10-17T16:00">16:00 – 17:30</time> <span>DJ Ahamed</span></li>
       <li id="set-iiip-jbz"><time datetime="2026-10-17T17:30">17:30 – 18:30</time> <span>JBZ</span></li>
@@ -1861,7 +1988,12 @@
       <li id="set-iiip-nii-tei"><time datetime="2026-10-18T01:30">01:30 – 02:45</time> <span>Nii Tei</span></li>
       <li id="set-iiip-monoky"><time datetime="2026-10-18T02:45">02:45 – 04:00</time> <span>Monoky</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HALO 88</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-khami"><time datetime="2026-10-17T16:00">16:00 – 17:00</time> <span>Khami</span></li>
       <li id="set-iiip-d-luxe-b2b-dennis-baker"><time datetime="2026-10-17T17:00">17:00 – 18:00</time> <span>Dennis Baker B2B D.Luxe</span></li>
@@ -1875,7 +2007,12 @@
       <li id="set-iiip-lady-narcisse-b2b-racci"><time datetime="2026-10-18T01:45">01:45 – 03:00</time> <span>Lady Narcisse B2B Racci</span></li>
       <li id="set-iiip-duality-b2b-gumthewrapper"><time datetime="2026-10-18T03:00">03:00 – 04:00</time> <span>Duality B2B GumtheWrapper</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>GRAND CENTRAL</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-huracan"><time datetime="2026-10-17T16:15">16:15 – 16:45</time> <span>Huracán</span></li>
       <li id="set-iiip-vvilhelm"><time datetime="2026-10-17T17:10">17:10 – 17:40</time> <span>VVilhelm</span></li>
@@ -1889,7 +2026,12 @@
       <li id="set-iiip-yhwh-nailgun"><time datetime="2026-10-18T01:00">01:00 – 01:45</time> <span>YHWH Nailgun</span></li>
       <li id="set-iiip-crespi-drum-syndicate-live"><time datetime="2026-10-18T02:00">02:00 – 03:00</time> <span>Crespi Drum Syndicate (Live)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>DOOR IV</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-vsyana"><time datetime="2026-10-17T16:00">16:00 – 17:15</time> <span>vsyana</span></li>
       <li id="set-iiip-serafitz-b2b-sol-discos"><time datetime="2026-10-17T17:15">17:15 – 18:45</time> <span>serafitz B2B SOL Discos</span></li>
@@ -1900,7 +2042,12 @@
       <li id="set-iiip-dj-three-b2b-sister-system"><time datetime="2026-10-18T01:00">01:00 – 02:30</time> <span>DJ Three B2B Sister System</span></li>
       <li id="set-iiip-ashley-venom-b2b-souls-dep"><time datetime="2026-10-18T02:30">02:30 – 04:00</time> <span>Ashley Venom B2B Souls Departed</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>III POINTS RADIO</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-nxtel"><time datetime="2026-10-17T16:00">16:00 – 17:00</time> <span>nxtel</span></li>
       <li id="set-iiip-shinobi"><time datetime="2026-10-17T17:00">17:00 – 18:00</time> <span>Shinobi</span></li>
@@ -1912,7 +2059,12 @@
       <li id="set-iiip-lizzie-mcguire"><time datetime="2026-10-18T01:30">01:30 – 02:30</time> <span>Lizzie_mcguire</span></li>
       <li id="set-iiip-mango-b2b-mister-lo"><time datetime="2026-10-18T02:30">02:30 – 04:00</time> <span>Mango B2B Mister Lo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>ISOTROPIC</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-la-bb"><time datetime="2026-10-17T16:00">16:00 – 17:15</time> <span>La BB</span></li>
       <li id="set-iiip-godblessjai"><time datetime="2026-10-17T17:15">17:15 – 18:30</time> <span>GodBlessJai</span></li>
@@ -1924,7 +2076,12 @@
       <li id="set-iiip-max-dean-b2b-luke-dean"><time datetime="2026-10-18T01:00">01:00 – 02:30</time> <span>Max Dean B2B Luke Dean</span></li>
       <li id="set-iiip-marco-carola-b2b-franky-ri"><time datetime="2026-10-18T02:30">02:30 – 04:00</time> <span>Marco Carola B2B Franky Rizardo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UNFORESEEN</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-p1no-b2b-trippie-hippie"><time datetime="2026-10-17T16:00">16:00 – 17:30</time> <span>P1no B2B Trippie Hippie</span></li>
       <li id="set-iiip-bozito-b2b-gabo-escalona"><time datetime="2026-10-17T17:30">17:30 – 18:45</time> <span>Bozito B2B Gabo Escalona</span></li>
@@ -1937,12 +2094,19 @@
       <li id="set-iiip-liquid-dinosaurs"><time datetime="2026-10-18T02:15">02:15 – 02:45</time> <span>Liquid Dinosaurs</span></li>
       <li id="set-iiip-kujo-b2b-rara"><time datetime="2026-10-18T02:45">02:45 – 04:00</time> <span>Kujo B2B RARA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>444</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-iiip-willikens-ivkovic"><time datetime="2026-10-17T16:00">16:00 – 20:00</time> <span>Willikens &amp; Ivkovic</span></li>
       <li id="set-iiip-red-axes"><time datetime="2026-10-17T20:00">20:00 – 00:00</time> <span>Red Axes</span></li>
       <li id="set-iiip-seth-troxler"><time datetime="2026-10-18T00:00">00:00 – 04:00</time> <span>Seth Troxler</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="stage-programming-h" class="stage-programming">
     <h2 id="stage-programming-h">Friday &amp; Saturday stage schedules</h2>
@@ -2328,20 +2492,20 @@
       <li><a class="act" href="/artists/ackdaddy/">Ackdaddy</a> <span class="slots">Fri, Oct 16 · MIND MELT · <a href="#set-iiip-ackdaddy">16:00</a></span></li>
       <li><a class="act" href="/artists/adam-at-the-door/">Adam At The Door</a> <span class="slots">Fri, Oct 16 · DOOR IV · <a href="#set-iiip-adam-at-the-door">18:00</a></span></li>
       <li><a class="act" href="/artists/adam-port/">Adam Port</a> <span class="slots">Sat, Oct 17 · MIND MELT · <a href="#set-iiip-adam-port">22:15</a></span></li>
-      <li><span class="act">Ahmed Spins B2B OMRI.</span> <span class="slots"><a href="/artists/ahmed-spins/">Ahmed Spins</a>, <a href="/artists/omri/">Omri.</a></span> <span class="slots">Fri, Oct 16 · ISOTROPIC · <a href="#set-iiip-ahmed-spins-b2b-omri">00:30</a></span></li>
-      <li><span class="act">Ale Acosta B2B Hazón</span> <span class="slots"><a href="/artists/ale-acosta/">Ale Acosta</a>, <a href="/artists/hazon/">Hazón</a></span> <span class="slots">Sat, Oct 17 · UNFORESEEN · <a href="#set-iiip-ale-acosta-b2b-hazon">20:00</a></span></li>
-      <li><a class="act" href="/artists/alejo/">ALEJO</a> <span class="slots">Fri, Oct 16 · HALO 88 · <a href="#set-iiip-alejo">19:00</a></span></li>
-      <li><span class="act">Alexx in Chainss B2B Soltek</span> <span class="slots"><a href="/artists/alexx-in-chainss/">Alexx in Chainss</a>, <a href="/artists/soltek/">Soltek</a></span> <span class="slots">Fri, Oct 16 · III POINTS RADIO · <a href="#set-iiip-alexx-in-chainss-b2b-solte">02:30</a></span></li>
-      <li><span class="act">Alezsandro B2B Dalva</span> <span class="slots"><a href="/artists/alezsandro/">Alezsandro</a>, <a href="/artists/dalva/">Dalva</a></span> <span class="slots">Sat, Oct 17 · VERTEX · <a href="#set-iiip-alezsandro-b2b-dalva">17:30</a></span></li>
-      <li><span class="act">Allnightkev B2B Lo-G</span> <span class="slots"><a href="/artists/allnightkev/">Allnightkev</a>, <a href="/artists/lo-g/">Lo-G</a></span> <span class="slots">Sat, Oct 17 · VERTEX · <a href="#set-iiip-allnightkev-b2b-lo-g">16:00</a></span></li>
-      <li><a class="act" href="/artists/amar/">amar</a> <span class="slots">Fri, Oct 16 · SECTOR 3 · <a href="#set-iiip-amar">18:10</a></span></li>
-      <li><span class="act">Aphex Twink B2B FORESEER</span> <span class="slots"><a href="/artists/aphex-twink/">Aphex Twink</a>, <a href="/artists/foreseer/">FORESEER</a></span> <span class="slots">Fri, Oct 16 · HALO 88 · <a href="#set-iiip-aphex-twink-b2b-foreseer">16:00</a></span></li>
-      <li><span class="act">Ashley Venom B2B Souls Departed</span> <span class="slots"><a href="/artists/ashley-venom/">Ashley Venom</a>, <a href="/artists/souls-departed/">Souls Departed</a></span> <span class="slots">Sat, Oct 17 · DOOR IV · <a href="#set-iiip-ashley-venom-b2b-souls-dep">02:30</a></span></li>
-      <li><a class="act" href="/artists/b0yg1rl/">B0YG1RL</a> <span class="slots">Fri, Oct 16 · GRAND CENTRAL · <a href="#set-iiip-b0yg1rl">00:20</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 231 acts</summary>
       <ul class="lineup">
+        <li><span class="act">Ahmed Spins B2B OMRI.</span> <span class="slots"><a href="/artists/ahmed-spins/">Ahmed Spins</a>, <a href="/artists/omri/">Omri.</a></span> <span class="slots">Fri, Oct 16 · ISOTROPIC · <a href="#set-iiip-ahmed-spins-b2b-omri">00:30</a></span></li>
+        <li><span class="act">Ale Acosta B2B Hazón</span> <span class="slots"><a href="/artists/ale-acosta/">Ale Acosta</a>, <a href="/artists/hazon/">Hazón</a></span> <span class="slots">Sat, Oct 17 · UNFORESEEN · <a href="#set-iiip-ale-acosta-b2b-hazon">20:00</a></span></li>
+        <li><a class="act" href="/artists/alejo/">ALEJO</a> <span class="slots">Fri, Oct 16 · HALO 88 · <a href="#set-iiip-alejo">19:00</a></span></li>
+        <li><span class="act">Alexx in Chainss B2B Soltek</span> <span class="slots"><a href="/artists/alexx-in-chainss/">Alexx in Chainss</a>, <a href="/artists/soltek/">Soltek</a></span> <span class="slots">Fri, Oct 16 · III POINTS RADIO · <a href="#set-iiip-alexx-in-chainss-b2b-solte">02:30</a></span></li>
+        <li><span class="act">Alezsandro B2B Dalva</span> <span class="slots"><a href="/artists/alezsandro/">Alezsandro</a>, <a href="/artists/dalva/">Dalva</a></span> <span class="slots">Sat, Oct 17 · VERTEX · <a href="#set-iiip-alezsandro-b2b-dalva">17:30</a></span></li>
+        <li><span class="act">Allnightkev B2B Lo-G</span> <span class="slots"><a href="/artists/allnightkev/">Allnightkev</a>, <a href="/artists/lo-g/">Lo-G</a></span> <span class="slots">Sat, Oct 17 · VERTEX · <a href="#set-iiip-allnightkev-b2b-lo-g">16:00</a></span></li>
+        <li><a class="act" href="/artists/amar/">amar</a> <span class="slots">Fri, Oct 16 · SECTOR 3 · <a href="#set-iiip-amar">18:10</a></span></li>
+        <li><span class="act">Aphex Twink B2B FORESEER</span> <span class="slots"><a href="/artists/aphex-twink/">Aphex Twink</a>, <a href="/artists/foreseer/">FORESEER</a></span> <span class="slots">Fri, Oct 16 · HALO 88 · <a href="#set-iiip-aphex-twink-b2b-foreseer">16:00</a></span></li>
+        <li><span class="act">Ashley Venom B2B Souls Departed</span> <span class="slots"><a href="/artists/ashley-venom/">Ashley Venom</a>, <a href="/artists/souls-departed/">Souls Departed</a></span> <span class="slots">Sat, Oct 17 · DOOR IV · <a href="#set-iiip-ashley-venom-b2b-souls-dep">02:30</a></span></li>
+        <li><a class="act" href="/artists/b0yg1rl/">B0YG1RL</a> <span class="slots">Fri, Oct 16 · GRAND CENTRAL · <a href="#set-iiip-b0yg1rl">00:20</a></span></li>
         <li><span class="act">Baby Jesus B2B CHAOS!</span> <span class="slots"><a href="/artists/baby-jesus/">Baby Jesus</a>, <a href="/artists/chaos/">Chaos!</a></span> <span class="slots">Fri, Oct 16 · PLAYERS CLUB · <a href="#set-iiip-baby-jesus-b2b-chaos">21:15</a></span></li>
         <li><a class="act" href="/artists/bakke/">Bakke</a> <span class="slots">Fri, Oct 16 · UNFORESEEN · <a href="#set-iiip-bakke">01:15</a></span></li>
         <li><a class="act" href="/artists/bassvictim/">Bassvictim</a> <span class="slots">Sat, Oct 17 · SECTOR 3 · <a href="#set-iiip-bassvictim">00:40</a></span></li>
@@ -2564,6 +2728,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/will-buck/">Will Buck</a><span class="yrs">11 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2017, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/artime/">Artime</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2015, 2016, 2017, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/jbz/">JBZ</a><span class="yrs">10 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2017, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/jacques-greene/">Jacques Greene</a><span class="yrs">9 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2016, 2017, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/thunderpony/">Thunderpony</a><span class="yrs">9 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2015, 2017, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/danyelino/">Danyelino</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
@@ -2571,6 +2739,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/nick-leon/">Nick León</a><span class="yrs">8 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2019, 2021, 2022, 2023, 2025"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/terence-tabeau/">Terence Tabeau</a><span class="yrs">8 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -2581,6 +2750,10 @@
       <li><strong>SECTOR 3</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 11 · Sat, Oct 17: 11</span></li>
       <li><strong>RC95</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 11 · Sat, Oct 17: 10</span></li>
       <li><strong>S3QUENC3</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 8 · Sat, Oct 17: 9</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 9 stages</summary>
+    <ul class="stagelist">
       <li><strong>VERTEX</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 9 · Sat, Oct 17: 9</span></li>
       <li><strong>PLAYERS CLUB</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 9 · Sat, Oct 17: 10</span></li>
       <li><strong>HALO 88</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 9 · Sat, Oct 17: 11</span></li>
@@ -2591,6 +2764,7 @@
       <li><strong>UNFORESEEN</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 8 · Sat, Oct 17: 10</span></li>
       <li><strong>444</strong> · Official stage; pin read off the official 2026 festival map (see gpsAnchors)<br><span class="counts">Fri, Oct 16: 3 · Sat, Oct 17: 3</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -2664,6 +2838,10 @@
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
       <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
       <li style="--c:#2C4096"><a href="/f/portola-2026/">Portola 2026</a><span>Sep 26–27, 2026</span><span>Pier 80</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#22c55e"><a href="/f/edc-orlando-2026/">EDC Orlando 2026</a><span>Nov 6–8, 2026</span><span>Tinker Field</span></li>
       <li style="--c:#a855f7"><a href="/f/nocturnal-wonderland-2026/">Nocturnal Wonderland 2026</a><span>Sep 19–20, 2026</span><span>Glen Helen Regional Park</span></li>
       <li style="--c:#84cc16"><a href="/f/lost-lands-2026/">Lost Lands 2026</a><span>Sep 18–20, 2026</span><span>Legend Valley</span></li>
@@ -2678,6 +2856,7 @@
       <li style="--c:#d946ef"><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a><span>Dec 30–31, 2026</span><span>Colorado Convention Center</span></li>
       <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -2696,6 +2875,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

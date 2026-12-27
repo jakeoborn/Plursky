@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1289,11 +1307,16 @@
       <dd>Yes. The full Ultra Miami 2026 schedule is on this page, day by day and stage by stage, from the official times.</dd>
       <dt>Who is playing Ultra Miami 2026?</dt>
       <dd>164 acts are announced for Ultra Miami 2026, and every one of them is listed on this page.</dd>
+    </dl>
+    <details class="more">
+    <summary>2 more answers</summary>
+    <dl class="answers">
       <dt>How many stages does Ultra Miami 2026 have?</dt>
       <dd>Ultra Miami 2026 has 7 stages at Bayfront Park, each one listed on this page.</dd>
       <dt>Is there a map for Ultra Miami 2026?</dt>
       <dd>This page shows Plursky&#39;s Ultra Miami 2026 site plate. Bayfront Park drawn north-up to scale from the festival&#39;s surveyed stage positions and the surrounding streets. Not the official patron map; no festival artwork is reproduced.</dd>
     </dl>
+    </details>
   </section>
   <section id="watch" class="watch" aria-labelledby="watch-h">
     <h2 id="watch-h">Watch &amp; listen</h2>
@@ -1386,8 +1409,17 @@
     <h2 id="schedule-h">Ultra Miami 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (EDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/ultra-miami-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/ultra-miami-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-03-27" open>
+    <summary>
     <h3>Friday, March 27</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>ULTRA Main Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul1"><time datetime="2026-03-27T16:00">16:00 – 16:50</time> <span>Frank Walker</span></li>
       <li id="set-ul2"><time datetime="2026-03-27T16:50">16:50 – 17:55</time> <span>VOYD</span></li>
@@ -1397,7 +1429,12 @@
       <li id="set-ul6"><time datetime="2026-03-27T21:20">21:20 – 22:45</time> <span>Alesso b2b Martin Garrix</span></li>
       <li id="set-ul7"><time datetime="2026-03-27T22:45">22:45 – 00:00</time> <span>Major Lazer</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Worldwide Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul8"><time datetime="2026-03-27T16:00">16:00 – 17:00</time> <span>Prada2000</span></li>
       <li id="set-ul9"><time datetime="2026-03-27T17:00">17:00 – 18:00</time> <span>Matty Ralph</span></li>
@@ -1407,7 +1444,12 @@
       <li id="set-ul13"><time datetime="2026-03-27T21:00">21:00 – 22:30</time> <span>Armin van Buuren b2b Marlon Hoffstadt</span></li>
       <li id="set-ul14"><time datetime="2026-03-27T22:30">22:30 – 00:00</time> <span>Armin van Buuren</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Megastructure</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul15"><time datetime="2026-03-27T16:00">16:00 – 17:30</time> <span>MAR-T</span></li>
       <li id="set-ul16"><time datetime="2026-03-27T17:30">17:30 – 19:00</time> <span>Massano</span></li>
@@ -1415,7 +1457,12 @@
       <li id="set-ul18"><time datetime="2026-03-27T20:30">20:30 – 22:00</time> <span>Vintage Culture</span></li>
       <li id="set-ul19"><time datetime="2026-03-27T22:00">22:00 – 00:00</time> <span>Eric Prydz</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Cove</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul20"><time datetime="2026-03-27T16:00">16:00 – 17:30</time> <span>Godtripper</span></li>
       <li id="set-ul21"><time datetime="2026-03-27T17:30">17:30 – 19:00</time> <span>ALT8</span></li>
@@ -1423,7 +1470,12 @@
       <li id="set-ul23"><time datetime="2026-03-27T20:30">20:30 – 22:00</time> <span>Clara Cuvé</span></li>
       <li id="set-ul24"><time datetime="2026-03-27T22:00">22:00 – 00:00</time> <span>Sara Landry</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Live Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul25"><time datetime="2026-03-27T17:00">17:00 – 18:15</time> <span>Afrobeta</span></li>
       <li id="set-ul26"><time datetime="2026-03-27T18:15">18:15 – 19:45</time> <span>SHIMA</span></li>
@@ -1431,7 +1483,12 @@
       <li id="set-ul28"><time datetime="2026-03-27T21:15">21:15 – 22:45</time> <span>Of The Trees</span></li>
       <li id="set-ul29"><time datetime="2026-03-27T22:45">22:45 – 00:00</time> <span>Levity presents Lasership</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UMF Radio Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul30"><time datetime="2026-03-27T16:00">16:00 – 16:30</time> <span>Linney</span></li>
       <li id="set-ul31"><time datetime="2026-03-27T16:30">16:30 – 17:15</time> <span>Ookay</span></li>
@@ -1443,7 +1500,12 @@
       <li id="set-ul37"><time datetime="2026-03-27T22:15">22:15 – 23:15</time> <span>Riot Ten</span></li>
       <li id="set-ul38"><time datetime="2026-03-27T23:15">23:15 – 00:00</time> <span>Bloody Beetroots (Throwback Electro Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Oasis</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul39"><time datetime="2026-03-27T16:00">16:00 – 17:00</time> <span>Nundos</span></li>
       <li id="set-ul40"><time datetime="2026-03-27T17:00">17:00 – 18:30</time> <span>Richard Fraioli b2b Jimmy Page b3b DJ Ideal</span></li>
@@ -1454,8 +1516,18 @@
       <li id="set-ul45"><time datetime="2026-03-27T22:00">22:00 – 23:00</time> <span>DJ Hannah</span></li>
       <li id="set-ul46"><time datetime="2026-03-27T23:00">23:00 – 00:00</time> <span>Luca Testa</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-03-28">
+    <summary>
     <h3>Saturday, March 28</h3>
+    <span class="n">67 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>ULTRA Main Stage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul47"><time datetime="2026-03-28T12:00">12:00 – 12:55</time> <span>Gil Glaze</span></li>
       <li id="set-ul48"><time datetime="2026-03-28T12:55">12:55 – 14:00</time> <span>MYKRIS</span></li>
@@ -1469,7 +1541,12 @@
       <li id="set-ul56"><time datetime="2026-03-28T21:35">21:35 – 22:45</time> <span>Armin van Buuren</span></li>
       <li id="set-ul57"><time datetime="2026-03-28T22:45">22:45 – 00:00</time> <span>Sebastian Ingrosso b2b Steve Angello</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Worldwide Stage</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul58"><time datetime="2026-03-28T12:10">12:10 – 13:00</time> <span>Julian Cross</span></li>
       <li id="set-ul59"><time datetime="2026-03-28T13:00">13:00 – 14:00</time> <span>Distinct Motive</span></li>
@@ -1484,7 +1561,12 @@
       <li id="set-ul68"><time datetime="2026-03-28T22:00">22:00 – 23:00</time> <span>¥ØU$UK€ ¥UK1MAT$U</span></li>
       <li id="set-ul69"><time datetime="2026-03-28T23:00">23:00 – 00:00</time> <span>ISOXO</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Megastructure</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul70"><time datetime="2026-03-28T12:00">12:00 – 13:15</time> <span>Andy Pate b2b Rod B.</span></li>
       <li id="set-ul71"><time datetime="2026-03-28T13:15">13:15 – 14:30</time> <span>Juliet Fox</span></li>
@@ -1494,7 +1576,12 @@
       <li id="set-ul75"><time datetime="2026-03-28T19:00">19:00 – 21:00</time> <span>Adam Beyer b2b Joseph Capriati</span></li>
       <li id="set-ul76"><time datetime="2026-03-28T21:00">21:00 – 00:00</time> <span>Carl Cox</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Cove</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul77"><time datetime="2026-03-28T12:00">12:00 – 13:15</time> <span>JOA</span></li>
       <li id="set-ul78"><time datetime="2026-03-28T13:15">13:15 – 14:30</time> <span>Olympe</span></li>
@@ -1505,7 +1592,12 @@
       <li id="set-ul83"><time datetime="2026-03-28T20:30">20:30 – 22:00</time> <span>Cassian</span></li>
       <li id="set-ul84"><time datetime="2026-03-28T22:00">22:00 – 00:00</time> <span>Joris Voorn b2b Korolova</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Live Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul85"><time datetime="2026-03-28T16:00">16:00 – 17:10</time> <span>Miss Bashful</span></li>
       <li id="set-ul86"><time datetime="2026-03-28T17:10">17:10 – 18:30</time> <span>Confidence Man</span></li>
@@ -1514,7 +1606,12 @@
       <li id="set-ul89"><time datetime="2026-03-28T21:30">21:30 – 22:45</time> <span>Boys Noize Live</span></li>
       <li id="set-ul90"><time datetime="2026-03-28T22:45">22:45 – 00:00</time> <span>Brutalismus 3000</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UMF Radio Stage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul91"><time datetime="2026-03-28T12:00">12:00 – 13:30</time> <span>CGK</span></li>
       <li id="set-ul92"><time datetime="2026-03-28T13:30">13:30 – 15:00</time> <span>Darksiderz</span></li>
@@ -1528,7 +1625,12 @@
       <li id="set-ul100"><time datetime="2026-03-28T22:00">22:00 – 23:00</time> <span>Dual Damage</span></li>
       <li id="set-ul101"><time datetime="2026-03-28T23:00">23:00 – 00:00</time> <span>Soren</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Oasis</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul102"><time datetime="2026-03-28T12:00">12:00 – 13:00</time> <span>Cimeo</span></li>
       <li id="set-ul103"><time datetime="2026-03-28T13:00">13:00 – 14:00</time> <span>Juno b2b Wyzzard b3b Bebe Breaks</span></li>
@@ -1543,8 +1645,18 @@
       <li id="set-ul112"><time datetime="2026-03-28T22:00">22:00 – 23:00</time> <span>Alexander Som</span></li>
       <li id="set-ul113"><time datetime="2026-03-28T23:00">23:00 – 00:00</time> <span>Wally Lopez</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-03-29">
+    <summary>
     <h3>Sunday, March 29</h3>
+    <span class="n">53 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>ULTRA Main Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul114"><time datetime="2026-03-29T12:15">12:15 – 13:05</time> <span>Kapuchon</span></li>
       <li id="set-ul115"><time datetime="2026-03-29T13:05">13:05 – 14:10</time> <span>ME N U</span></li>
@@ -1556,7 +1668,12 @@
       <li id="set-ul121"><time datetime="2026-03-29T19:35">19:35 – 20:45</time> <span>DJ Snake</span></li>
       <li id="set-ul122"><time datetime="2026-03-29T20:45">20:45 – 22:00</time> <span>John Summit</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Worldwide Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul123"><time datetime="2026-03-29T12:00">12:00 – 13:00</time> <span>Big Florida</span></li>
       <li id="set-ul124"><time datetime="2026-03-29T13:00">13:00 – 14:00</time> <span>JSTJR</span></li>
@@ -1568,7 +1685,12 @@
       <li id="set-ul130"><time datetime="2026-03-29T19:00">19:00 – 20:30</time> <span>Ray Volpe b2b Sullivan King</span></li>
       <li id="set-ul131"><time datetime="2026-03-29T20:30">20:30 – 22:00</time> <span>Wankdat</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Megastructure</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul132"><time datetime="2026-03-29T12:00">12:00 – 14:00</time> <span>Bassett b2b Christopher James</span></li>
       <li id="set-ul133"><time datetime="2026-03-29T14:00">14:00 – 15:30</time> <span>Scenarios</span></li>
@@ -1577,7 +1699,12 @@
       <li id="set-ul136"><time datetime="2026-03-29T18:30">18:30 – 20:00</time> <span>Boris Brejcha</span></li>
       <li id="set-ul137"><time datetime="2026-03-29T20:00">20:00 – 22:00</time> <span>Amelie Lens b2b Sara Landry</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Cove</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul138"><time datetime="2026-03-29T12:00">12:00 – 13:00</time> <span>M.O.N.R.O.E.</span></li>
       <li id="set-ul139"><time datetime="2026-03-29T13:00">13:00 – 14:00</time> <span>Plastik Funk</span></li>
@@ -1587,7 +1714,12 @@
       <li id="set-ul143"><time datetime="2026-03-29T18:00">18:00 – 20:00</time> <span>Dennis Cruz b2b Seth Troxler</span></li>
       <li id="set-ul144"><time datetime="2026-03-29T20:00">20:00 – 22:00</time> <span>The Martinez Brothers</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Live Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul145"><time datetime="2026-03-29T16:00">16:00 – 17:00</time> <span>BOIISH</span></li>
       <li id="set-ul146"><time datetime="2026-03-29T17:00">17:00 – 18:15</time> <span>Parisi</span></li>
@@ -1595,7 +1727,12 @@
       <li id="set-ul148"><time datetime="2026-03-29T19:30">19:30 – 21:00</time> <span>TIM3LESS</span></li>
       <li id="set-ul149"><time datetime="2026-03-29T21:00">21:00 – 22:00</time> <span>ZHU</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UMF Radio Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul150"><time datetime="2026-03-29T12:00">12:00 – 13:30</time> <span>EERA</span></li>
       <li id="set-ul151"><time datetime="2026-03-29T13:30">13:30 – 15:00</time> <span>Frost Children</span></li>
@@ -1605,7 +1742,12 @@
       <li id="set-ul155"><time datetime="2026-03-29T19:30">19:30 – 20:30</time> <span>DJ Gigola</span></li>
       <li id="set-ul156"><time datetime="2026-03-29T20:30">20:30 – 22:00</time> <span>Peterblue</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Oasis</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ul157"><time datetime="2026-03-29T12:00">12:00 – 13:00</time> <span>Dubplates &amp; Dragons</span></li>
       <li id="set-ul158"><time datetime="2026-03-29T13:00">13:00 – 14:00</time> <span>Andy Ares</span></li>
@@ -1618,6 +1760,8 @@
       <li id="set-ul165"><time datetime="2026-03-29T20:00">20:00 – 21:00</time> <span>X-Con b2b Marvin Delgado b3b CJ</span></li>
       <li id="set-ul166"><time datetime="2026-03-29T21:00">21:00 – 22:00</time> <span>Metaphysical</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1634,20 +1778,20 @@
       <li><a class="act" href="/artists/alan-walker/">Alan Walker</a> <span class="slots">Sat, Mar 28 · ULTRA Main Stage · <a href="#set-ul52">17:15</a></span></li>
       <li><span class="act">Alesso b2b Martin Garrix</span> <span class="slots"><a href="/artists/alesso/">Alesso</a>, <a href="/artists/martin-garrix/">Martin Garrix</a></span> <span class="slots">Fri, Mar 27 · ULTRA Main Stage · <a href="#set-ul6">21:20</a></span></li>
       <li><a class="act" href="/artists/alexander-som/">Alexander Som</a> <span class="slots">Sat, Mar 28 · Oasis · <a href="#set-ul112">22:00</a></span></li>
-      <li><a class="act" href="/artists/alt8/">ALT8</a> <span class="slots">Fri, Mar 27 · The Cove · <a href="#set-ul21">17:30</a></span></li>
-      <li><span class="act">Amelie Lens b2b Sara Landry</span> <span class="slots"><a href="/artists/amelie-lens/">Amelie Lens</a>, <a href="/artists/sara-landry/">Sara Landry</a></span> <span class="slots">Sun, Mar 29 · Megastructure · <a href="#set-ul137">20:00</a></span></li>
-      <li><a class="act" href="/artists/andy-ares/">Andy Ares</a> <span class="slots">Sun, Mar 29 · Oasis · <a href="#set-ul158">13:00</a></span></li>
-      <li><a class="act" href="/artists/andy-c/">Andy C</a> <span class="slots">Sun, Mar 29 · Worldwide Stage · <a href="#set-ul127">16:00</a></span></li>
-      <li><span class="act">Andy Pate b2b Rod B.</span> <span class="slots"><a href="/artists/andy-pate/">Andy Pate</a>, <a href="/artists/rod-b/">Rod B.</a></span> <span class="slots">Sat, Mar 28 · Megastructure · <a href="#set-ul70">12:00</a></span></li>
-      <li><span class="act">Argy b2b Mind Against</span> <span class="slots"><a href="/artists/argy/">Argy</a>, <a href="/artists/mind-against/">Mind Against</a></span> <span class="slots">Sun, Mar 29 · Megastructure · <a href="#set-ul134">15:30</a></span></li>
-      <li><a class="act" href="/artists/armin-van-buuren/">Armin van Buuren</a> <span class="slots">Fri, Mar 27 · Worldwide Stage · <a href="#set-ul14">22:30</a>; Sat, Mar 28 · ULTRA Main Stage · <a href="#set-ul56">21:35</a></span></li>
-      <li><span class="act">Armin van Buuren b2b Marlon Hoffstadt</span> <span class="slots"><a href="/artists/armin-van-buuren/">Armin van Buuren</a>, <a href="/artists/marlon-hoffstadt/">Marlon Hoffstadt</a></span> <span class="slots">Fri, Mar 27 · Worldwide Stage · <a href="#set-ul13">21:00</a></span></li>
-      <li><a class="act" href="/artists/armnhmr/">ARMNHMR</a> <span class="slots">Sat, Mar 28 · Worldwide Stage · <a href="#set-ul62">16:00</a></span></li>
-      <li><a class="act" href="/artists/artbat/">ARTBAT</a> <span class="slots">Sun, Mar 29 · ULTRA Main Stage · <a href="#set-ul118">16:20</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 164 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/alt8/">ALT8</a> <span class="slots">Fri, Mar 27 · The Cove · <a href="#set-ul21">17:30</a></span></li>
+        <li><span class="act">Amelie Lens b2b Sara Landry</span> <span class="slots"><a href="/artists/amelie-lens/">Amelie Lens</a>, <a href="/artists/sara-landry/">Sara Landry</a></span> <span class="slots">Sun, Mar 29 · Megastructure · <a href="#set-ul137">20:00</a></span></li>
+        <li><a class="act" href="/artists/andy-ares/">Andy Ares</a> <span class="slots">Sun, Mar 29 · Oasis · <a href="#set-ul158">13:00</a></span></li>
+        <li><a class="act" href="/artists/andy-c/">Andy C</a> <span class="slots">Sun, Mar 29 · Worldwide Stage · <a href="#set-ul127">16:00</a></span></li>
+        <li><span class="act">Andy Pate b2b Rod B.</span> <span class="slots"><a href="/artists/andy-pate/">Andy Pate</a>, <a href="/artists/rod-b/">Rod B.</a></span> <span class="slots">Sat, Mar 28 · Megastructure · <a href="#set-ul70">12:00</a></span></li>
+        <li><span class="act">Argy b2b Mind Against</span> <span class="slots"><a href="/artists/argy/">Argy</a>, <a href="/artists/mind-against/">Mind Against</a></span> <span class="slots">Sun, Mar 29 · Megastructure · <a href="#set-ul134">15:30</a></span></li>
+        <li><a class="act" href="/artists/armin-van-buuren/">Armin van Buuren</a> <span class="slots">Fri, Mar 27 · Worldwide Stage · <a href="#set-ul14">22:30</a>; Sat, Mar 28 · ULTRA Main Stage · <a href="#set-ul56">21:35</a></span></li>
+        <li><span class="act">Armin van Buuren b2b Marlon Hoffstadt</span> <span class="slots"><a href="/artists/armin-van-buuren/">Armin van Buuren</a>, <a href="/artists/marlon-hoffstadt/">Marlon Hoffstadt</a></span> <span class="slots">Fri, Mar 27 · Worldwide Stage · <a href="#set-ul13">21:00</a></span></li>
+        <li><a class="act" href="/artists/armnhmr/">ARMNHMR</a> <span class="slots">Sat, Mar 28 · Worldwide Stage · <a href="#set-ul62">16:00</a></span></li>
+        <li><a class="act" href="/artists/artbat/">ARTBAT</a> <span class="slots">Sun, Mar 29 · ULTRA Main Stage · <a href="#set-ul118">16:20</a></span></li>
         <li><a class="act" href="/artists/audiofreq/">Audiofreq</a> <span class="slots">Sat, Mar 28 · UMF Radio Stage · <a href="#set-ul93">15:00</a></span></li>
         <li><a class="act" href="/artists/audiosal/">Audiosal</a> <span class="slots">Sun, Mar 29 · Oasis · <a href="#set-ul164">19:00</a></span></li>
         <li><span class="act">Bassett b2b Christopher James</span> <span class="slots"><a href="/artists/bassett/">Bassett</a>, <a href="/artists/christopher-james/">Christopher James</a></span> <span class="slots">Sun, Mar 29 · Megastructure · <a href="#set-ul132">12:00</a></span></li>
@@ -1803,6 +1947,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/afrojack/">Afrojack</a><span class="yrs">14 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="yrs">14 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/carl-cox/">Carl Cox</a><span class="yrs">13 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/metaphysical/">Metaphysical</a><span class="yrs">13 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/david-guetta/">David Guetta</a><span class="yrs">13 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/mykris/">Mykris</a><span class="yrs">12 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
@@ -1810,6 +1958,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/rodrigo-vieira/">Rodrigo Vieira</a><span class="yrs">12 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/tiesto/">Tiësto</a><span class="yrs">12 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1820,10 +1969,15 @@
       <li><strong>Worldwide Stage</strong> · West side, on Biscayne · bass, trance, hard<br><span class="counts">Fri, Mar 27: 7 · Sat, Mar 28: 12 · Sun, Mar 29: 9</span></li>
       <li><strong>Megastructure</strong> · RESISTANCE Megastructure · north end, techno + house<br><span class="counts">Fri, Mar 27: 5 · Sat, Mar 28: 7 · Sun, Mar 29: 6</span></li>
       <li><strong>The Cove</strong> · Bayfront · underground takeovers<br><span class="counts">Fri, Mar 27: 5 · Sat, Mar 28: 8 · Sun, Mar 29: 7</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 3 stages</summary>
+    <ul class="stagelist">
       <li><strong>Live Stage</strong> · FPL Solar Amphitheater · live acts<br><span class="counts">Fri, Mar 27: 5 · Sat, Mar 28: 6 · Sun, Mar 29: 5</span></li>
       <li><strong>UMF Radio Stage</strong> · South end · takeover stage<br><span class="counts">Fri, Mar 27: 9 · Sat, Mar 28: 11 · Sun, Mar 29: 7</span></li>
       <li><strong>Oasis</strong> · South-east, by the bay · local + rising<br><span class="counts">Fri, Mar 27: 8 · Sat, Mar 28: 12 · Sun, Mar 29: 10</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -1908,6 +2062,10 @@
       <li style="--c:#ec4899"><a href="/f/governors-ball-2026/">Governors Ball 2026</a><span>Jun 5–7, 2026</span><span>Flushing Meadows</span></li>
       <li style="--c:#fbbf24"><a href="/f/summerfest-2026/">Summerfest 2026</a><span>Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026</span><span>Henry Maier Festival Park</span></li>
       <li style="--c:#f472b6"><a href="/f/lollapalooza-2026/">Lollapalooza 2026</a><span>Jul 30 – Aug 2, 2026</span><span>Grant Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#E51D1D"><a href="/f/hard-summer-2026/">HARD Summer 2026</a><span>Aug 1–2, 2026</span><span>Hollywood Park</span></li>
       <li style="--c:#22c55e"><a href="/f/outside-lands-2026/">Outside Lands 2026</a><span>Aug 7–9, 2026</span><span>Golden Gate Park</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
@@ -1922,6 +2080,7 @@
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1938,6 +2097,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -23,6 +23,7 @@
 //   4. An edition with fewer than MIN_ACTS acts gets no page (too thin to
 //      answer the search); it stays in the app.
 //   5. <lastmod> moves only when a page's content changes (past/lastmod.json).
+import { fold, findBox, FOLD_CSS, FOLD_JS, FOLD_OVER_SETS } from './lib/page-folds.mjs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
@@ -167,16 +168,13 @@ const CSS = `<style>
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
-  footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
+${FOLD_CSS}  footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>`;
 
 // iOS Safari's Smart App Banner. Page chrome, not content: the lastmod hash
@@ -211,7 +209,7 @@ ${JSON.stringify(ld, null, 2).replace(/</g, '\\u003c')}
 <header class="top"><div class="wrap"><a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a><nav aria-label="Plursky"><a class="btn" href="${appStoreHref(CT)}">Get the app</a></nav></div></header>
 ${body}
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
-<script src="/analytics.js" defer></script>
+${body.includes('<details') ? FOLD_JS : ''}<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
@@ -258,11 +256,13 @@ function editionPage(row) {
   const stageIx = new Map(ed.stages.map((s, i) => [s.id, i]));
   let schedule = '';
   if (timed) {
+    const dayCount = new Set(ed.sets.map(s => s.day)).size, folded = ed.sets.length > FOLD_OVER_SETS;
+    let firstDay = true;
     schedule = `
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">${esc(fest)} ${year} ${anyTime ? 'set times' : 'by day and stage'}</h2>
     <p class="note">${nSets} sets on ${nStages} stage${nStages === 1 ? '' : 's'}. All times local${ed.timezone ? ` (${esc(ed.timezone.split('/').pop().replace(/_/g, ' '))} time)` : ''}.</p>
-${ed.days.map(d => {
+${folded ? findBox('Find a set') + '\n' : ''}${ed.days.map(d => {
       const sets = ed.sets.filter(s => s.day === d.day);
       if (!sets.length) return '';
       const sts = [...new Set(sets.map(s => s.stageId))].sort((a, b) => (stageIx.get(a) ?? 99) - (stageIx.get(b) ?? 99));
@@ -270,27 +270,45 @@ ${ed.days.map(d => {
       // untimed, or one misprinted range) is listed on its stage, untimed,
       // after the timed sets: never dropped and never given a time.
       const untimedDay = sets.every(s => !s.start && !s.billStart);
-      return `    <h3 id="day-${d.day}">${esc(dayHeading(d))}</h3>\n${untimedDay ? '    <p class="note">The source lists this day by stage, without set times.</p>\n' : ''}` + sts.map(st => `    <h4>${esc(stageName.get(st) || 'Stage')}</h4>
-    <ul class="sets">
-${sets.filter(s => s.stageId === st).sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1e9) - (b.start || b.billStart ? mins(b.start || b.billStart) : 1e9) || (a.billStart && b.billStart ? 0 : String(a.id).localeCompare(String(b.id)))).map(s => {
+      const untimedNote = untimedDay ? '    <p class="note">The source lists this day by stage, without set times.</p>\n' : '';
+      const body = sts.map(st => {
+        const rows = sets.filter(s => s.stageId === st);
+        const head = `<h4>${esc(stageName.get(st) || 'Stage')}</h4>`;
+        const list = `    <ul class="sets">
+${rows.sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1e9) - (b.start || b.billStart ? mins(b.start || b.billStart) : 1e9) || (a.billStart && b.billStart ? 0 : String(a.id).localeCompare(String(b.id)))).map(s => {
         const a = actById.get(s.artistId) || { name: s.artistId };
         const t = s.start ? `<time datetime="${d.date}T${esc(s.start)}">${esc(s.start)}${s.end ? ` – ${esc(s.end)}` : ''}</time>` : s.billStart ? `<time datetime="${d.date}T${esc(s.billStart)}">Bill from ${esc(s.billStart)}</time>` : '<time class="untimed">No time</time>';
         return `      <li>${t}<span>${actLink(a)}${alsoHtml(a)}</span></li>`;
       }).join('\n')}
-    </ul>`).join('\n');
+    </ul>`;
+        return folded && sts.length > 1 ? fold({ kind: 'stage', head, count: rows.length, body: list }) : `    ${head}\n${list}`;
+      }).join('\n');
+      const head = `<h3 id="day-${d.day}">${esc(dayHeading(d))}</h3>`;
+      if (!folded || dayCount < 2) return `    ${head}\n${untimedNote}${body}`;
+      const open = firstDay; firstDay = false;
+      return fold({ kind: 'day', head, count: sets.length, body: untimedNote + body, open });
     }).filter(Boolean).join('\n')}
   </section>`;
   }
 
   const sortedActs = [...ed.artists].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+  // Where the schedule above already lists every act, the A to Z is a glance.
+  const actRows = sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`);
+  const open = timed ? 12 : 30, shown = actRows.length > open + 6 ? open : actRows.length;
   const lineup = `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(fest)} ${year} lineup</h2>
     <p class="note">${actsN(ed.artists.length)}, A to Z.${timed ? ' Each act\'s set is in the schedule above.' : ''}</p>
     <ul class="acts">
-${sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`).join('\n')}
+${actRows.slice(0, shown).join('\n')}
     </ul>
-  </section>`;
+${shown < actRows.length ? `    <details class="more">
+    <summary>Show the other ${actRows.length - shown} acts</summary>
+    <ul class="acts">
+${actRows.slice(shown).join('\n')}
+    </ul>
+    </details>
+` : ''}  </section>`;
 
   // The acts on this bill with the most years at this festival (2 or more in all).
   const regs = ed.artists.map(a => ({ a, ys: otherYears(a) })).filter(r => r.ys.length >= 1)
@@ -300,7 +318,7 @@ ${sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`).join('\n')}
     <h2 id="regs-h">Regulars on the ${year} bill</h2>
     <p class="note">Acts from this lineup with the most other years at ${esc(fest)} in Plursky's archive.</p>
     <ul class="regs">
-${regs.map(r => `      <li>${actLink(r.a)} <span class="note">${r.ys.length + 1} years: ${[...r.ys, year].sort((x, y) => x - y).join(', ')}</span></li>`).join('\n')}
+${regs.map(r => `      <li>${actLink(r.a)} <span class="note">${r.ys.length + 1} years: ${yearRange([...r.ys, year].sort((x, y) => x - y))}</span></li>`).join('\n')}
     </ul>
   </section>` : '';
 
@@ -376,8 +394,8 @@ function indexPage() {
   <section aria-labelledby="all-h">
     <h2 id="all-h">Every festival, every year</h2>
     <ul class="fests">
-${fams.map(f => `      <li id="${esc(f.fid)}"><strong>${esc(f.name)}</strong> <span class="note">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}${festPageFor(f.fid) ? ` · <a href="/f/${festPageFor(f.fid)}/">${festPageFor(f.fid).slice(-4)} festival page</a>` : ''}</span>
-        <div class="yrs">${f.eds.map(e => `<a href="${pageHref(e.id)}">${e.year}</a>`).join(' ')}</div></li>`).join('\n')}
+${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summary><strong>${esc(f.name)}</strong> <span class="n">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}</span></summary>
+        <div class="yrs">${f.eds.map(e => `<a href="${pageHref(e.id)}">${e.year}</a>`).join(' ')}</div>${festPageFor(f.fid) ? `<p class="note"><a href="/f/${festPageFor(f.fid)}/">${esc(f.name)} ${festPageFor(f.fid).slice(-4)} festival page</a></p>` : ''}</details></li>`).join('\n')}
     </ul>
     <p class="note">A year with fewer than ${MIN_ACTS} acts on record opens in the Plursky app.</p>
   </section>

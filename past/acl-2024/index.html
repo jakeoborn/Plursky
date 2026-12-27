@@ -40,15 +40,33 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
 <link rel="stylesheet" href="/night.css">
@@ -213,8 +231,17 @@
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Austin City Limits 2024 set times</h2>
     <p class="note">215 sets on 8 stages. All times local (Chicago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Weekend 1 · Friday, October 4</h3>
+    <span class="n">32 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HONDA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T12:55">12:55 – 13:40</time><span><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a><span class="also">Also here 2010–2019, 2022, 2023, 2025, 2026</span></span></li>
       <li><time datetime="2024-10-04T14:25">14:25 – 15:10</time><span>HUDSON WESTBROOK</span></li>
@@ -222,41 +249,71 @@
       <li><time datetime="2024-10-04T18:10">18:10 – 19:10</time><span><a href="/artists/foster-the-people/">FOSTER THE PEOPLE</a><span class="also">Also here 2011, 2014, 2017</span></span></li>
       <li><time datetime="2024-10-04T20:10">20:10</time><span><a href="/artists/blink-182/">BLINK-182</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MILLER LITE</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T13:40">13:40 – 14:25</time><span><a href="/artists/katie-pruitt/">KATIE PRUITT</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2024-10-04T15:10">15:10 – 16:10</time><span><a href="/artists/mannequin-pussy/">MANNEQUIN PUSSY</a></span></li>
       <li><time datetime="2024-10-04T17:10">17:10 – 18:10</time><span><a href="/artists/elderbrook/">ELDERBROOK</a></span></li>
       <li><time datetime="2024-10-04T19:10">19:10 – 20:10</time><span><a href="/artists/porter-robinson/">PORTER ROBINSON</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T13:40">13:40 – 14:25</time><span>MON ROVÎA</span></li>
       <li><time datetime="2024-10-04T15:10">15:10 – 15:55</time><span><a href="/artists/tanner-adell/">TANNER ADELL</a></span></li>
       <li><time datetime="2024-10-04T17:10">17:10 – 18:10</time><span><a href="/artists/dexter-and-the-moonrocks/">DEXTER AND THE MOONROCKS</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>IHG HOTELS &amp; RESORTS</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T14:00">14:00 – 14:45</time><span><a href="/artists/chaparelle/">CHAPARELLE</a></span></li>
       <li><time datetime="2024-10-04T15:30">15:30 – 16:30</time><span><a href="/artists/penny-and-sparrow/">PENNY &amp; SPARROW</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2024-10-04T17:45">17:45 – 18:30</time><span><a href="/artists/connor-price/">CONNOR PRICE</a></span></li>
       <li><time datetime="2024-10-04T19:30">19:30 – 20:30</time><span><a href="/artists/fletcher/">FLETCHER</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>TITO'S HANDMADE VODKA</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T13:15">13:15 – 14:00</time><span>MIDNIGHT NAVY</span></li>
       <li><time datetime="2024-10-04T14:45">14:45 – 15:30</time><span><a href="/artists/paco-versailles/">PACO VERSAILLES</a></span></li>
       <li><time datetime="2024-10-04T16:30">16:30 – 17:30</time><span><a href="/artists/eggy/">EGGY</a></span></li>
       <li><time datetime="2024-10-04T18:30">18:30 – 19:20</time><span><a href="/artists/barry-can-t-swim/">BARRY CAN'T SWIM</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>T-MOBILE</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T14:00">14:00 – 14:45</time><span><a href="/artists/sir-chloe/">SIR CHLOE</a></span></li>
       <li><time datetime="2024-10-04T15:30">15:30 – 16:30</time><span><a href="/artists/chance-pena/">CHANCE PEÑA</a></span></li>
       <li><time datetime="2024-10-04T17:30">17:30 – 18:30</time><span><a href="/artists/stephen-sanchez/">STEPHEN SANCHEZ</a></span></li>
       <li><time datetime="2024-10-04T19:30">19:30 – 20:30</time><span><a href="/artists/the-marias/">THE MARÍAS</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AMERICAN EXPRESS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T13:15">13:15 – 14:00</time><span><a href="/artists/the-saint-cecilia/">THE SAINT CECILIA</a></span></li>
       <li><time datetime="2024-10-04T14:45">14:45 – 15:30</time><span><a href="/artists/dasha/">DASHA</a></span></li>
@@ -264,14 +321,29 @@
       <li><time datetime="2024-10-04T18:30">18:30 – 19:30</time><span><a href="/artists/leon-bridges/">LEON BRIDGES</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2024-10-04T20:30">20:30</time><span><a href="/artists/chris-stapleton/">CHRIS STAPLETON</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AUSTIN KIDDIE LIMITS</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-04T12:45">12:45 – 13:15</time><span>ANDREW &amp; POLLY</span></li>
       <li><time datetime="2024-10-04T14:30">14:30 – 15:00</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-04T16:15">16:15 – 16:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015–2019, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Weekend 1 · Saturday, October 5</h3>
+    <span class="n">38 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HONDA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T12:40">12:40 – 13:25</time><span><a href="/artists/the-criticals/">THE CRITICALS</a></span></li>
       <li><time datetime="2024-10-05T14:10">14:10 – 15:10</time><span>SOMETHING CORPORATE</span></li>
@@ -279,7 +351,12 @@
       <li><time datetime="2024-10-05T18:10">18:10 – 19:10</time><span><a href="/artists/benson-boone/">BENSON BOONE</a></span></li>
       <li><time datetime="2024-10-05T20:10">20:10</time><span><a href="/artists/pretty-lights/">PRETTY LIGHTS</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MILLER LITE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T11:55">11:55 – 12:40</time><span><a href="/artists/godly-the-ruler/">GODLY THE RULER</a></span></li>
       <li><time datetime="2024-10-05T13:25">13:25 – 14:10</time><span>IDKHOW</span></li>
@@ -287,14 +364,24 @@
       <li><time datetime="2024-10-05T17:10">17:10 – 18:10</time><span><a href="/artists/still-woozy/">STILL WOOZY</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2024-10-05T19:10">19:10 – 20:10</time><span><a href="/artists/jungle/">JUNGLE</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T11:55">11:55 – 12:40</time><span>OBED PADILLA</span></li>
       <li><time datetime="2024-10-05T13:25">13:25 – 14:10</time><span><a href="/artists/sawyer-hill/">SAWYER HILL</a></span></li>
       <li><time datetime="2024-10-05T15:10">15:10 – 16:10</time><span><a href="/artists/telescreens/">TELESCREENS</a></span></li>
       <li><time datetime="2024-10-05T17:10">17:10 – 18:10</time><span>RETT MADISON</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>IHG HOTELS &amp; RESORTS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T12:05">12:05 – 12:50</time><span>PROMQUEEN</span></li>
       <li><time datetime="2024-10-05T13:35">13:35 – 14:20</time><span><a href="/artists/valencia-grace/">VALENCIA GRACE</a></span></li>
@@ -302,7 +389,12 @@
       <li><time datetime="2024-10-05T17:20">17:20 – 18:20</time><span><a href="/artists/wave-to-earth/">WAVE TO EARTH</a></span></li>
       <li><time datetime="2024-10-05T19:20">19:20 – 20:20</time><span><a href="/artists/vince-staples/">VINCE STAPLES</a><span class="also">Also here 2015, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>TITO'S HANDMADE VODKA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T12:35">12:35 – 13:20</time><span>SHXWNFRESH</span></li>
       <li><time datetime="2024-10-05T14:05">14:05 – 14:50</time><span><a href="/artists/zach-person/">ZACH PERSON</a><span class="also">Also here 2021</span></span></li>
@@ -310,7 +402,12 @@
       <li><time datetime="2024-10-05T16:20">16:20 – 17:20</time><span><a href="/artists/balthvs/">BALTHVS</a></span></li>
       <li><time datetime="2024-10-05T18:20">18:20 – 19:20</time><span><a href="/artists/kenny-beats/">KENNY BEATS</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>T-MOBILE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T12:05">12:05 – 12:50</time><span><a href="/artists/pawpaw-rod/">PAWPAW ROD</a></span></li>
       <li><time datetime="2024-10-05T13:35">13:35 – 14:20</time><span><a href="/artists/geese/">GEESE</a><span class="also">Also here 2026</span></span></li>
@@ -318,7 +415,12 @@
       <li><time datetime="2024-10-05T17:20">17:20 – 18:20</time><span><a href="/artists/hermanos-gutierrez/">HERMANOS GUTIÉRREZ</a></span></li>
       <li><time datetime="2024-10-05T19:20">19:20 – 20:20</time><span><a href="/artists/renee-rapp/">RENEÉ RAPP</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AMERICAN EXPRESS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T12:50">12:50 – 13:35</time><span><a href="/artists/goldie-boutilier/">GOLDIE BOUTILIER</a></span></li>
       <li><time datetime="2024-10-05T14:20">14:20 – 15:20</time><span><a href="/artists/lola-young/">LOLA YOUNG</a><span class="also">Also here 2026</span></span></li>
@@ -326,15 +428,30 @@
       <li><time datetime="2024-10-05T18:20">18:20 – 19:20</time><span><a href="/artists/khruangbin/">KHRUANGBIN</a><span class="also">Also here 2016, 2018</span></span></li>
       <li><time datetime="2024-10-05T20:20">20:20</time><span><a href="/artists/dua-lipa/">DUA LIPA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AUSTIN KIDDIE LIMITS</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-05T11:30">11:30 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017–2019, 2022, 2023</span></span></li>
       <li><time datetime="2024-10-05T12:45">12:45 – 13:15</time><span>ANDREW &amp; POLLY</span></li>
       <li><time datetime="2024-10-05T14:30">14:30 – 15:00</time><span><a href="/artists/uncle-jumbo/">UNCLE JUMBO</a></span></li>
       <li><time datetime="2024-10-05T16:30">16:30 – 17:00</time><span><a href="/artists/miss-tutti-and-the-fruity-band/">MISS TUTTI &amp; THE FRUITY BAND</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Weekend 1 · Sunday, October 6</h3>
+    <span class="n">38 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HONDA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:55">12:55 – 13:40</time><span><a href="/artists/richy-mitch-and-the-coal-miners/">RICHY MITCH &amp; THE COAL MINERS</a></span></li>
       <li><time datetime="2024-10-06T14:25">14:25 – 15:25</time><span><a href="/artists/misterwives/">MISTERWIVES</a><span class="also">Also here 2015, 2019</span></span></li>
@@ -342,7 +459,12 @@
       <li><time datetime="2024-10-06T18:25">18:25 – 19:25</time><span><a href="/artists/mike/">MIKE.</a></span></li>
       <li><time datetime="2024-10-06T20:40">20:40</time><span><a href="/artists/sturgill-simpson/">STURGILL SIMPSON</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MILLER LITE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:10">12:10 – 12:55</time><span>DEATHBYROMY</span></li>
       <li><time datetime="2024-10-06T13:40">13:40 – 14:25</time><span>FLO</span></li>
@@ -350,14 +472,24 @@
       <li><time datetime="2024-10-06T17:25">17:25 – 18:25</time><span><a href="/artists/jess-glynne/">JESS GLYNNE</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2024-10-06T19:45">19:45 – 20:40</time><span><a href="/artists/kehlani/">KEHLANI</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:10">12:10 – 12:55</time><span>MARLEY BLEU</span></li>
       <li><time datetime="2024-10-06T13:40">13:40 – 14:25</time><span>DEYAZ</span></li>
       <li><time datetime="2024-10-06T15:25">15:25 – 16:25</time><span>VLAD HOLIDAY</span></li>
       <li><time datetime="2024-10-06T17:25">17:25 – 18:25</time><span>TYLER HALVERSON</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>IHG HOTELS &amp; RESORTS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:30">12:30 – 13:15</time><span>CHIEF CLEOPATRA</span></li>
       <li><time datetime="2024-10-06T14:00">14:00 – 14:45</time><span><a href="/artists/petey/">PETEY</a></span></li>
@@ -365,7 +497,12 @@
       <li><time datetime="2024-10-06T17:45">17:45 – 18:45</time><span><a href="/artists/kevin-abstract/">KEVIN ABSTRACT</a></span></li>
       <li><time datetime="2024-10-06T19:45">19:45 – 20:45</time><span><a href="/artists/qveen-herby/">QVEEN HERBY</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>TITO'S HANDMADE VODKA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:15">12:15 – 13:00</time><span><a href="/artists/the-levites/">THE LEVITES</a><span class="also">Also here 2014, 2015</span></span></li>
       <li><time datetime="2024-10-06T13:30">13:30 – 14:15</time><span>WEST 22ND</span></li>
@@ -373,7 +510,12 @@
       <li><time datetime="2024-10-06T16:30">16:30 – 17:30</time><span>DAVID SHAW</span></li>
       <li><time datetime="2024-10-06T18:00">18:00 – 19:00</time><span><a href="/artists/san-holo/">SAN HOLO</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>T-MOBILE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:30">12:30 – 13:15</time><span><a href="/artists/cale-tyson/">CALE TYSON</a></span></li>
       <li><time datetime="2024-10-06T14:00">14:00 – 14:45</time><span><a href="/artists/malcolm-todd/">MALCOLM TODD</a></span></li>
@@ -381,7 +523,12 @@
       <li><time datetime="2024-10-06T17:45">17:45 – 18:45</time><span>THAT MEXICAN OT</span></li>
       <li><time datetime="2024-10-06T19:45">19:45 – 20:45</time><span><a href="/artists/dom-dolla/">DOM DOLLA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AMERICAN EXPRESS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T13:15">13:15 – 14:00</time><span><a href="/artists/empress-of/">EMPRESS OF</a></span></li>
       <li><time datetime="2024-10-06T14:45">14:45 – 15:45</time><span><a href="/artists/flipturn/">FLIPTURN</a></span></li>
@@ -389,15 +536,30 @@
       <li><time datetime="2024-10-06T18:45">18:45 – 19:45</time><span><a href="/artists/chappell-roan/">CHAPPELL ROAN</a></span></li>
       <li><time datetime="2024-10-06T20:45">20:45</time><span><a href="/artists/tyler-the-creator/">TYLER, THE CREATOR</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AUSTIN KIDDIE LIMITS</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-06T12:45">12:45 – 13:15</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-06T14:15">14:15 – 14:45</time><span><a href="/artists/miss-tutti-and-the-fruity-band/">MISS TUTTI &amp; THE FRUITY BAND</a></span></li>
       <li><time datetime="2024-10-06T15:30">15:30 – 15:45</time><span><a href="/artists/saulpaul/">SAULPAUL</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2024-10-06T16:15">16:15 – 16:45</time><span><a href="/artists/uncle-jumbo/">UNCLE JUMBO</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Weekend 2 · Friday, October 11</h3>
+    <span class="n">31 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HONDA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T12:55">12:55 – 13:40</time><span><a href="/artists/late-night-drive-home/">LATE NIGHT DRIVE HOME</a></span></li>
       <li><time datetime="2024-10-11T14:25">14:25 – 15:10</time><span>HUDSON WESTBROOK</span></li>
@@ -405,40 +567,70 @@
       <li><time datetime="2024-10-11T18:10">18:10 – 19:10</time><span><a href="/artists/foster-the-people/">FOSTER THE PEOPLE</a><span class="also">Also here 2011, 2014, 2017</span></span></li>
       <li><time datetime="2024-10-11T20:10">20:10</time><span><a href="/artists/blink-182/">BLINK-182</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MILLER LITE</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T13:40">13:40 – 14:25</time><span><a href="/artists/katie-pruitt/">KATIE PRUITT</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2024-10-11T15:10">15:10 – 16:10</time><span>THEE SINSEERS</span></li>
       <li><time datetime="2024-10-11T17:10">17:10 – 18:10</time><span><a href="/artists/royel-otis/">ROYEL OTIS</a></span></li>
       <li><time datetime="2024-10-11T19:10">19:10 – 20:10</time><span><a href="/artists/elderbrook/">ELDERBROOK</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T13:40">13:40 – 14:25</time><span>VANILLA IS BLACK</span></li>
       <li><time datetime="2024-10-11T15:10">15:10 – 15:55</time><span><a href="/artists/bre-kennedy/">BRE KENNEDY</a></span></li>
       <li><time datetime="2024-10-11T17:10">17:10 – 18:10</time><span>WHOOKILLEDKENNY</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>IHG HOTELS &amp; RESORTS</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T14:00">14:00 – 14:45</time><span>THEO LAWRENCE</span></li>
       <li><time datetime="2024-10-11T15:30">15:30 – 16:30</time><span>MICKEY GUYTON</span></li>
       <li><time datetime="2024-10-11T17:30">17:30 – 18:30</time><span><a href="/artists/st-lucia/">ST. LUCIA</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2024-10-11T19:30">19:30 – 20:30</time><span>JEEZY</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>TITO'S HANDMADE VODKA</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T13:15">13:15 – 14:00</time><span><a href="/artists/the-huston-tillotson-university-jazz-collective/">THE HUSTON - TILLOTSON UNIVERSITY JAZZ COLLECTIVE</a><span class="also">Also here 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-11T14:45">14:45 – 15:30</time><span><a href="/artists/cmat/">CMAT</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2024-10-11T16:30">16:30 – 17:30</time><span><a href="/artists/eggy/">EGGY</a></span></li>
       <li><time datetime="2024-10-11T18:30">18:30 – 19:30</time><span><a href="/artists/santigold/">SANTIGOLD</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>T-MOBILE</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T14:00">14:00 – 14:45</time><span><a href="/artists/sir-chloe/">SIR CHLOE</a></span></li>
       <li><time datetime="2024-10-11T17:30">17:30 – 18:30</time><span><a href="/artists/the-paper-kites/">THE PAPER KITES</a></span></li>
       <li><time datetime="2024-10-11T19:30">19:30 – 20:30</time><span><a href="/artists/the-marias/">THE MARÍAS</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AMERICAN EXPRESS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T13:15">13:15 – 14:00</time><span>PAUL KELLY</span></li>
       <li><time datetime="2024-10-11T14:45">14:45 – 15:30</time><span><a href="/artists/dasha/">DASHA</a></span></li>
@@ -446,14 +638,29 @@
       <li><time datetime="2024-10-11T18:30">18:30 – 19:30</time><span><a href="/artists/leon-bridges/">LEON BRIDGES</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2024-10-11T20:30">20:30</time><span><a href="/artists/chris-stapleton/">CHRIS STAPLETON</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AUSTIN KIDDIE LIMITS</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-11T12:45">12:45 – 13:15</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-11T14:30">14:30 – 15:00</time><span><a href="/artists/mister-g/">MISTER G</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2024-10-11T16:15">16:15 – 16:45</time><span><a href="/artists/q-brothers/">Q BROTHERS</a><span class="also">Also here 2015–2019, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Weekend 2 · Saturday, October 12</h3>
+    <span class="n">38 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HONDA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T12:40">12:40 – 13:25</time><span>BILLY ALLEN &amp; THE POLLIES</span></li>
       <li><time datetime="2024-10-12T14:10">14:10 – 15:10</time><span>MOVEMENTS</span></li>
@@ -461,7 +668,12 @@
       <li><time datetime="2024-10-12T18:10">18:10 – 19:10</time><span><a href="/artists/benson-boone/">BENSON BOONE</a></span></li>
       <li><time datetime="2024-10-12T20:10">20:10</time><span><a href="/artists/pretty-lights/">PRETTY LIGHTS</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MILLER LITE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T11:55">11:55 – 12:40</time><span><a href="/artists/joe-p/">JOE P</a></span></li>
       <li><time datetime="2024-10-12T13:25">13:25 – 14:10</time><span><a href="/artists/nico-vega/">NICO VEGA</a></span></li>
@@ -469,14 +681,24 @@
       <li><time datetime="2024-10-12T17:10">17:10 – 18:10</time><span><a href="/artists/remi-wolf/">REMI WOLF</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2024-10-12T19:10">19:10 – 20:10</time><span><a href="/artists/jungle/">JUNGLE</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T11:55">11:55 – 12:40</time><span><a href="/artists/jordy/">JORDY</a></span></li>
       <li><time datetime="2024-10-12T13:25">13:25 – 14:10</time><span>JON MUQ</span></li>
       <li><time datetime="2024-10-12T15:10">15:10 – 16:10</time><span><a href="/artists/emei/">EMEI</a></span></li>
       <li><time datetime="2024-10-12T17:10">17:10 – 18:10</time><span>BRAXTON KEITH</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>IHG HOTELS &amp; RESORTS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T12:05">12:05 – 12:50</time><span>BEING DEAD</span></li>
       <li><time datetime="2024-10-12T13:35">13:35 – 14:20</time><span><a href="/artists/valencia-grace/">VALENCIA GRACE</a></span></li>
@@ -484,7 +706,12 @@
       <li><time datetime="2024-10-12T17:20">17:20 – 18:20</time><span><a href="/artists/wave-to-earth/">WAVE TO EARTH</a></span></li>
       <li><time datetime="2024-10-12T19:20">19:20 – 20:20</time><span><a href="/artists/vince-staples/">VINCE STAPLES</a><span class="also">Also here 2015, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>TITO'S HANDMADE VODKA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T12:35">12:35 – 13:20</time><span>THE TIARRAS</span></li>
       <li><time datetime="2024-10-12T14:05">14:05 – 14:50</time><span><a href="/artists/bob-schneider/">BOB SCHNEIDER</a></span></li>
@@ -492,7 +719,12 @@
       <li><time datetime="2024-10-12T16:20">16:20 – 17:20</time><span><a href="/artists/elyanna/">ELYANNA</a></span></li>
       <li><time datetime="2024-10-12T18:20">18:20 – 19:20</time><span><a href="/artists/grand-funk-railroad/">GRAND FUNK RAILROAD</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>T-MOBILE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T12:05">12:05 – 12:50</time><span><a href="/artists/jonah-kagen/">JONAH KAGEN</a></span></li>
       <li><time datetime="2024-10-12T13:35">13:35 – 14:20</time><span><a href="/artists/geese/">GEESE</a><span class="also">Also here 2026</span></span></li>
@@ -500,7 +732,12 @@
       <li><time datetime="2024-10-12T17:20">17:20 – 18:20</time><span><a href="/artists/hermanos-gutierrez/">HERMANOS GUTIÉRREZ</a></span></li>
       <li><time datetime="2024-10-12T19:20">19:20 – 20:20</time><span><a href="/artists/renee-rapp/">RENEÉ RAPP</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AMERICAN EXPRESS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T12:50">12:50 – 13:35</time><span><a href="/artists/goldie-boutilier/">GOLDIE BOUTILIER</a></span></li>
       <li><time datetime="2024-10-12T14:20">14:20 – 15:20</time><span><a href="/artists/lola-young/">LOLA YOUNG</a><span class="also">Also here 2026</span></span></li>
@@ -508,15 +745,30 @@
       <li><time datetime="2024-10-12T18:20">18:20 – 19:20</time><span><a href="/artists/khruangbin/">KHRUANGBIN</a><span class="also">Also here 2016, 2018</span></span></li>
       <li><time datetime="2024-10-12T20:20">20:20</time><span><a href="/artists/dua-lipa/">DUA LIPA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AUSTIN KIDDIE LIMITS</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-12T11:30">11:30 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a><span class="also">Also here 2011, 2014, 2015, 2017–2019, 2022, 2023</span></span></li>
       <li><time datetime="2024-10-12T12:45">12:45 – 13:15</time><span><a href="/artists/mister-g/">MISTER G</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2024-10-12T14:30">14:30 – 15:00</time><span><a href="/artists/homescool/">HOMESCOOL</a></span></li>
       <li><time datetime="2024-10-12T16:30">16:30 – 17:00</time><span><a href="/artists/lucy-kalantari-and-the-jazz-cats/">LUCY KALANTARI &amp; THE JAZZ CATS</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-6">Weekend 2 · Sunday, October 13</h3>
+    <span class="n">38 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HONDA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:55">12:55 – 13:40</time><span><a href="/artists/richy-mitch-and-the-coal-miners/">RICHY MITCH &amp; THE COAL MINERS</a></span></li>
       <li><time datetime="2024-10-13T14:25">14:25 – 15:25</time><span><a href="/artists/misterwives/">MISTERWIVES</a><span class="also">Also here 2015, 2019</span></span></li>
@@ -524,7 +776,12 @@
       <li><time datetime="2024-10-13T18:25">18:25 – 19:25</time><span><a href="/artists/mike/">MIKE.</a></span></li>
       <li><time datetime="2024-10-13T20:40">20:40</time><span><a href="/artists/sturgill-simpson/">STURGILL SIMPSON</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MILLER LITE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:10">12:10 – 12:55</time><span>DAIISTAR</span></li>
       <li><time datetime="2024-10-13T13:40">13:40 – 14:25</time><span>DUSTIN KENSRUE</span></li>
@@ -532,14 +789,24 @@
       <li><time datetime="2024-10-13T17:25">17:25 – 18:25</time><span><a href="/artists/jess-glynne/">JESS GLYNNE</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2024-10-13T19:45">19:45 – 20:40</time><span><a href="/artists/the-red-clay-strays/">THE RED CLAY STRAYS</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:10">12:10 – 12:55</time><span>HUDSON INGRAM</span></li>
       <li><time datetime="2024-10-13T13:40">13:40 – 14:25</time><span>EMILY NENNI</span></li>
       <li><time datetime="2024-10-13T15:40">15:40 – 16:25</time><span>AMIRA ELFEKY</span></li>
       <li><time datetime="2024-10-13T17:25">17:25 – 18:25</time><span><a href="/artists/the-droptines/">THE DROPTINES</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>IHG HOTELS &amp; RESORTS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:30">12:30 – 13:15</time><span>RICKSHAW BILLIE'S BURGER PATROL</span></li>
       <li><time datetime="2024-10-13T14:00">14:00 – 14:45</time><span><a href="/artists/petey/">PETEY</a></span></li>
@@ -547,7 +814,12 @@
       <li><time datetime="2024-10-13T17:45">17:45 – 18:45</time><span><a href="/artists/kevin-abstract/">KEVIN ABSTRACT</a></span></li>
       <li><time datetime="2024-10-13T19:45">19:45 – 20:45</time><span><a href="/artists/qveen-herby/">QVEEN HERBY</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>TITO'S HANDMADE VODKA</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:15">12:15 – 13:00</time><span><a href="/artists/the-moriah-sisters/">THE MORIAH SISTERS</a><span class="also">Also here 2023, 2026</span></span></li>
       <li><time datetime="2024-10-13T13:30">13:30 – 14:15</time><span>KALU &amp; THE ELECTRIC JOINT</span></li>
@@ -555,7 +827,12 @@
       <li><time datetime="2024-10-13T16:30">16:30 – 17:30</time><span>DAVID SHAW</span></li>
       <li><time datetime="2024-10-13T18:00">18:00 – 19:00</time><span><a href="/artists/san-holo/">SAN HOLO</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>T-MOBILE</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:30">12:30 – 13:15</time><span>MOLECULAR STEVE</span></li>
       <li><time datetime="2024-10-13T14:00">14:00 – 14:45</time><span><a href="/artists/malcolm-todd/">MALCOLM TODD</a></span></li>
@@ -563,7 +840,12 @@
       <li><time datetime="2024-10-13T17:45">17:45 – 18:45</time><span>THAT MEXICAN OT</span></li>
       <li><time datetime="2024-10-13T19:45">19:45 – 20:45</time><span><a href="/artists/dom-dolla/">DOM DOLLA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AMERICAN EXPRESS</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T13:15">13:15 – 14:00</time><span><a href="/artists/daniel-seavey/">DANIEL SEAVEY</a></span></li>
       <li><time datetime="2024-10-13T14:45">14:45 – 15:45</time><span><a href="/artists/flipturn/">FLIPTURN</a></span></li>
@@ -571,13 +853,20 @@
       <li><time datetime="2024-10-13T18:45">18:45 – 19:45</time><span><a href="/artists/chappell-roan/">CHAPPELL ROAN</a></span></li>
       <li><time datetime="2024-10-13T20:45">20:45</time><span><a href="/artists/tyler-the-creator/">TYLER, THE CREATOR</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>AUSTIN KIDDIE LIMITS</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2024-10-13T12:45">12:45 – 13:15</time><span><a href="/artists/homescool/">HOMESCOOL</a></span></li>
       <li><time datetime="2024-10-13T14:15">14:15 – 14:45</time><span><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a><span class="also">Also here 2013–2019, 2022, 2023, 2025</span></span></li>
       <li><time datetime="2024-10-13T15:30">15:30 – 15:45</time><span><a href="/artists/saulpaul/">SAULPAUL</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2024-10-13T16:15">16:15 – 16:45</time><span><a href="/artists/lucy-kalantari-and-the-jazz-cats/">LUCY KALANTARI &amp; THE JAZZ CATS</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Austin City Limits 2024 lineup</h2>
@@ -595,6 +884,10 @@
       <li><a href="/artists/blink-182/">BLINK-182</a></li>
       <li><a href="/artists/bob-schneider/">BOB SCHNEIDER</a></li>
       <li>BRAXTON KEITH</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 137 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/bre-kennedy/">BRE KENNEDY</a></li>
       <li><a href="/artists/brittany-davis/">BRITTANY DAVIS</a></li>
       <li><a href="/artists/cale-tyson/">CALE TYSON</a></li>
@@ -733,17 +1026,18 @@
       <li>WHOOKILLEDKENNY</li>
       <li><a href="/artists/zach-person/">ZACH PERSON</a><span class="also">Also here 2021</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2024 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Austin City Limits in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a> <span class="note">15 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a> <span class="note">11 years: 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a> <span class="note">9 years: 2011, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2024</span></li>
-      <li><a href="/artists/q-brothers/">Q BROTHERS</a> <span class="note">8 years: 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/asleep-at-the-wheel/">ASLEEP AT THE WHEEL</a> <span class="note">15 years: 2010–2019, 2022–2026</span></li>
+      <li><a href="/artists/school-of-rock/">SCHOOL OF ROCK</a> <span class="note">11 years: 2013–2019, 2022–2025</span></li>
+      <li><a href="/artists/the-barton-hills-choir/">THE BARTON HILLS CHOIR</a> <span class="note">9 years: 2011, 2014, 2015, 2017–2019, 2022–2024</span></li>
+      <li><a href="/artists/q-brothers/">Q BROTHERS</a> <span class="note">8 years: 2015–2019, 2023–2025</span></li>
       <li><a href="/artists/foster-the-people/">FOSTER THE PEOPLE</a> <span class="note">4 years: 2011, 2014, 2017, 2024</span></li>
-      <li><a href="/artists/the-huston-tillotson-university-jazz-collective/">THE HUSTON - TILLOTSON UNIVERSITY JAZZ COLLECTIVE</a> <span class="note">4 years: 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/the-huston-tillotson-university-jazz-collective/">THE HUSTON - TILLOTSON UNIVERSITY JAZZ COLLECTIVE</a> <span class="note">4 years: 2022–2025</span></li>
       <li><a href="/artists/khruangbin/">KHRUANGBIN</a> <span class="note">3 years: 2016, 2018, 2024</span></li>
       <li><a href="/artists/misterwives/">MISTERWIVES</a> <span class="note">3 years: 2015, 2019, 2024</span></li>
       <li><a href="/artists/saulpaul/">SAULPAUL</a> <span class="note">3 years: 2018, 2022, 2024</span></li>
@@ -782,6 +1076,26 @@
 </div>
 </main>
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

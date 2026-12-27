@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -800,8 +818,17 @@
     <h2 id="schedule-h">Portola 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (PDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/portola-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/portola-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-09-26" open>
+    <summary>
     <h3>Saturday, September 26</h3>
+    <span class="n">32 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Pier Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt1-airwolf-paradise"><time datetime="2026-09-26T13:30">13:30 – 14:30</time> <span>AIRWOLF PARADISE</span></li>
       <li id="set-pt1-gelli-haha"><time datetime="2026-09-26T14:40">14:40 – 15:30</time> <span>GELLI HAHA</span></li>
@@ -811,7 +838,12 @@
       <li id="set-pt1-robyn"><time datetime="2026-09-26T19:10">19:10 – 20:10</time> <span>ROBYN</span></li>
       <li id="set-pt1-dog-blood-skrillex-boys-noize"><time datetime="2026-09-26T21:00">21:00 – 22:15</time> <span>DOG BLOOD (SKRILLEX + BOYS NOIZE)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Warehouse</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt1-sam-alfred"><time datetime="2026-09-26T13:30">13:30 – 14:45</time> <span>SAM ALFRED</span></li>
       <li id="set-pt1-ranger-trucco-b2b-alisha"><time datetime="2026-09-26T14:45">14:45 – 15:45</time> <span>RANGER TRUCCO B2B ALISHA</span></li>
@@ -822,7 +854,12 @@
       <li id="set-pt1-beltran-b2b-ben-sterling"><time datetime="2026-09-26T20:30">20:30 – 21:45</time> <span>BELTRAN B2B BEN STERLING</span></li>
       <li id="set-pt1-prospa"><time datetime="2026-09-26T21:45">21:45 – 23:00</time> <span>PROSPA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crane Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt1-erika-b2b-sf-cowboy"><time datetime="2026-09-26T13:30">13:30 – 15:00</time> <span>ERIKA B2B SF COWBOY</span></li>
       <li id="set-pt1-tricky"><time datetime="2026-09-26T15:20">15:20 – 16:10</time> <span>TRICKY</span></li>
@@ -832,7 +869,12 @@
       <li id="set-pt1-fatboy-slim"><time datetime="2026-09-26T19:55">19:55 – 21:25</time> <span>FATBOY SLIM</span></li>
       <li id="set-pt1-soulwax"><time datetime="2026-09-26T21:55">21:55 – 22:55</time> <span>SOULWAX</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ship Tent</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt1-felly-fell"><time datetime="2026-09-26T13:40">13:40 – 14:40</time> <span>FELLY FELL</span></li>
       <li id="set-pt1-mgna-crrrta"><time datetime="2026-09-26T14:50">14:50 – 15:30</time> <span>MGNA CRRRTA</span></li>
@@ -844,12 +886,27 @@
       <li id="set-pt1-nate-sib"><time datetime="2026-09-26T20:55">20:55 – 21:35</time> <span>NATE SIB</span></li>
       <li id="set-pt1-melanie-c-dj-set"><time datetime="2026-09-26T21:50">21:50 – 22:30</time> <span>MELANIE C (DJ SET)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Despacio</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt1-despacio"><time datetime="2026-09-26T14:45">14:45 – 21:45</time> <span>DESPACIO</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-09-27">
+    <summary>
     <h3>Sunday, September 27</h3>
+    <span class="n">32 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Pier Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt2-clearcast"><time datetime="2026-09-27T13:30">13:30 – 14:20</time> <span>CLEARCAST</span></li>
       <li id="set-pt2-mind-enterprises"><time datetime="2026-09-27T14:30">14:30 – 15:20</time> <span>MIND ENTERPRISES</span></li>
@@ -859,7 +916,12 @@
       <li id="set-pt2-zara-larsson"><time datetime="2026-09-27T19:05">19:05 – 20:05</time> <span>ZARA LARSSON</span></li>
       <li id="set-pt2-swedish-house-mafia"><time datetime="2026-09-27T20:45">20:45 – 22:00</time> <span>SWEDISH HOUSE MAFIA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Warehouse</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt2-dean-turnley"><time datetime="2026-09-27T13:30">13:30 – 14:30</time> <span>DEAN TURNLEY</span></li>
       <li id="set-pt2-silva-bumpa"><time datetime="2026-09-27T14:30">14:30 – 15:30</time> <span>SILVA BUMPA</span></li>
@@ -870,7 +932,12 @@
       <li id="set-pt2-overmono"><time datetime="2026-09-27T20:20">20:20 – 21:20</time> <span>OVERMONO</span></li>
       <li id="set-pt2-four-tet"><time datetime="2026-09-27T21:30">21:30 – 23:00</time> <span>FOUR TET</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Crane Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt2-torren-foot"><time datetime="2026-09-27T13:30">13:30 – 14:30</time> <span>TORREN FOOT</span></li>
       <li id="set-pt2-azzecca"><time datetime="2026-09-27T14:30">14:30 – 15:30</time> <span>AZZECCA</span></li>
@@ -881,7 +948,12 @@
       <li id="set-pt2-horsegiirl"><time datetime="2026-09-27T20:10">20:10 – 21:00</time> <span>HORSEGIIRL</span></li>
       <li id="set-pt2-parcels"><time datetime="2026-09-27T21:30">21:30 – 22:45</time> <span>PARCELS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ship Tent</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt2-kaytree"><time datetime="2026-09-27T13:40">13:40 – 14:55</time> <span>KAYTREE</span></li>
       <li id="set-pt2-riria"><time datetime="2026-09-27T14:55">14:55 – 16:10</time> <span>RIRIA</span></li>
@@ -892,10 +964,17 @@
       <li id="set-pt2-jt"><time datetime="2026-09-27T21:00">21:00 – 21:30</time> <span>JT</span></li>
       <li id="set-pt2-baby-j"><time datetime="2026-09-27T21:40">21:40 – 22:30</time> <span>BABY J</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Despacio</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li id="set-pt2-despacio"><time datetime="2026-09-27T15:30">15:30 – 22:30</time> <span>DESPACIO</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -912,20 +991,20 @@
       <li><a class="act" href="/artists/brunello/">BRUNELLO</a> <span class="slots">Sun, Sep 27 · Warehouse · <a href="#set-pt2-brunello">15:30</a></span></li>
       <li><a class="act" href="/artists/channel-tres/">CHANNEL TRES</a> <span class="slots">Sun, Sep 27 · Pier Stage · <a href="#set-pt2-channel-tres">15:30</a></span></li>
       <li><a class="act" href="/artists/chloe-caillet/">CHLOÉ CAILLET</a> <span class="slots">Sat, Sep 26 · Warehouse · <a href="#set-pt1-chloe-caillet">15:45</a></span></li>
-      <li><a class="act" href="/artists/clearcast/">CLEARCAST</a> <span class="slots">Sun, Sep 27 · Pier Stage · <a href="#set-pt2-clearcast">13:30</a></span></li>
-      <li><a class="act" href="/artists/daphni/">DAPHNI</a> <span class="slots">Sun, Sep 27 · Ship Tent · <a href="#set-pt2-daphni">18:30</a></span></li>
-      <li><a class="act" href="/artists/dean-turnley/">DEAN TURNLEY</a> <span class="slots">Sun, Sep 27 · Warehouse · <a href="#set-pt2-dean-turnley">13:30</a></span></li>
-      <li><a class="act" href="/artists/despacio/">DESPACIO</a> <span class="slots">Sat, Sep 26 · Despacio · <a href="#set-pt1-despacio">14:45</a>; Sun, Sep 27 · Despacio · <a href="#set-pt2-despacio">15:30</a></span></li>
-      <li><a class="act" href="/artists/dj-shadow-celebrates-30-years-of-endtroducing/">DJ SHADOW CELEBRATES 30 YEARS OF ENDTRODUCING.....</a> <span class="slots">Sat, Sep 26 · Crane Stage · <a href="#set-pt1-dj-shadow-celebrates-30-years-of-e">17:30</a></span></li>
-      <li><a class="act" href="/artists/dog-blood/">DOG BLOOD (SKRILLEX + BOYS NOIZE)</a> <span class="slots">Sat, Sep 26 · Pier Stage · <a href="#set-pt1-dog-blood-skrillex-boys-noize">21:00</a></span></li>
-      <li><span class="act">EAR</span> <span class="slots">Sun, Sep 27 · Ship Tent · <a href="#set-pt2-ear">16:20</a></span></li>
-      <li><span class="act">ERIKA B2B SF COWBOY</span> <span class="slots"><a href="/artists/erika/">Erika</a>, <a href="/artists/sf-cowboy/">SF COWBOY</a></span> <span class="slots">Sat, Sep 26 · Crane Stage · <a href="#set-pt1-erika-b2b-sf-cowboy">13:30</a></span></li>
-      <li><a class="act" href="/artists/fatboy-slim/">FATBOY SLIM</a> <span class="slots">Sat, Sep 26 · Crane Stage · <a href="#set-pt1-fatboy-slim">19:55</a></span></li>
-      <li><a class="act" href="/artists/fcukers/">FCUKERS</a> <span class="slots">Sat, Sep 26 · Pier Stage · <a href="#set-pt1-fcukers">16:40</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 63 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/clearcast/">CLEARCAST</a> <span class="slots">Sun, Sep 27 · Pier Stage · <a href="#set-pt2-clearcast">13:30</a></span></li>
+        <li><a class="act" href="/artists/daphni/">DAPHNI</a> <span class="slots">Sun, Sep 27 · Ship Tent · <a href="#set-pt2-daphni">18:30</a></span></li>
+        <li><a class="act" href="/artists/dean-turnley/">DEAN TURNLEY</a> <span class="slots">Sun, Sep 27 · Warehouse · <a href="#set-pt2-dean-turnley">13:30</a></span></li>
+        <li><a class="act" href="/artists/despacio/">DESPACIO</a> <span class="slots">Sat, Sep 26 · Despacio · <a href="#set-pt1-despacio">14:45</a>; Sun, Sep 27 · Despacio · <a href="#set-pt2-despacio">15:30</a></span></li>
+        <li><a class="act" href="/artists/dj-shadow-celebrates-30-years-of-endtroducing/">DJ SHADOW CELEBRATES 30 YEARS OF ENDTRODUCING.....</a> <span class="slots">Sat, Sep 26 · Crane Stage · <a href="#set-pt1-dj-shadow-celebrates-30-years-of-e">17:30</a></span></li>
+        <li><a class="act" href="/artists/dog-blood/">DOG BLOOD (SKRILLEX + BOYS NOIZE)</a> <span class="slots">Sat, Sep 26 · Pier Stage · <a href="#set-pt1-dog-blood-skrillex-boys-noize">21:00</a></span></li>
+        <li><span class="act">EAR</span> <span class="slots">Sun, Sep 27 · Ship Tent · <a href="#set-pt2-ear">16:20</a></span></li>
+        <li><span class="act">ERIKA B2B SF COWBOY</span> <span class="slots"><a href="/artists/erika/">Erika</a>, <a href="/artists/sf-cowboy/">SF COWBOY</a></span> <span class="slots">Sat, Sep 26 · Crane Stage · <a href="#set-pt1-erika-b2b-sf-cowboy">13:30</a></span></li>
+        <li><a class="act" href="/artists/fatboy-slim/">FATBOY SLIM</a> <span class="slots">Sat, Sep 26 · Crane Stage · <a href="#set-pt1-fatboy-slim">19:55</a></span></li>
+        <li><a class="act" href="/artists/fcukers/">FCUKERS</a> <span class="slots">Sat, Sep 26 · Pier Stage · <a href="#set-pt1-fcukers">16:40</a></span></li>
         <li><a class="act" href="/artists/felly-fell/">FELLY FELL</a> <span class="slots">Sat, Sep 26 · Ship Tent · <a href="#set-pt1-felly-fell">13:40</a></span></li>
         <li><a class="act" href="/artists/four-tet/">FOUR TET</a> <span class="slots">Sun, Sep 27 · Warehouse · <a href="#set-pt2-four-tet">21:30</a></span></li>
         <li><a class="act" href="/artists/gelli-haha/">GELLI HAHA</a> <span class="slots">Sat, Sep 26 · Pier Stage · <a href="#set-pt1-gelli-haha">14:40</a></span></li>
@@ -980,6 +1059,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/arca/">Arca</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2025"><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/bob-moses/">Bob Moses</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2025"><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/caribou/">Caribou</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2025"><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/dom-dolla/">Dom Dolla</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2023, 2025"><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/kelly-lee-owens/">Kelly Lee Owens</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2025"><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/peggy-gou/">Peggy Gou</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2025"><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
@@ -987,6 +1070,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/the-blessed-madonna/">The Blessed Madonna</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2022, 2025"><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/the-dare/">The Dare</a><span class="yrs">2 years</span></span><span class="dots" role="img" aria-label="Billed in 2023, 2025"><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1054,6 +1138,10 @@
       <li style="--c:#e85d2e"><a href="/f/acl-2026/">Austin City Limits 2026</a><span>Oct 2–4 &amp; 9–11, 2026</span><span>Zilker Park</span></li>
       <li style="--c:#a855f7"><a href="/f/nocturnal-wonderland-2026/">Nocturnal Wonderland 2026</a><span>Sep 19–20, 2026</span><span>Glen Helen Regional Park</span></li>
       <li style="--c:#84cc16"><a href="/f/lost-lands-2026/">Lost Lands 2026</a><span>Sep 18–20, 2026</span><span>Legend Valley</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
@@ -1068,6 +1156,7 @@
       <li style="--c:#ff2d95"><a href="/f/jackpot-2026/">Jackpot Festival 2026</a><span>Dec 26–27, 2026</span><span>The Llama Lot</span></li>
       <li style="--c:#e879f9"><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026</a><span>Dec 30–31, 2026</span><span>Phoenix Raceway</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1084,6 +1173,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

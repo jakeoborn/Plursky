@@ -40,15 +40,33 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
 <link rel="stylesheet" href="/night.css">
@@ -213,8 +231,17 @@
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Lollapalooza 2013 set times</h2>
     <p class="note">147 sets on 8 stages. All times local (Chicago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, August 2</h3>
+    <span class="n">50 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bud Light</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T12:45">12:45 – 13:30</time><span>IO Echo</span></li>
       <li><time datetime="2013-08-02T14:15">14:15 – 15:15</time><span>Ghost bc</span></li>
@@ -222,7 +249,12 @@
       <li><time datetime="2013-08-02T18:15">18:15 – 19:30</time><span>Queens of the Stoneage</span></li>
       <li><time datetime="2013-08-02T20:15">20:15 – 22:00</time><span><a href="/artists/nine-inch-nails/">Nine Inch Nails</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Petrillo</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T12:00">12:00 – 12:45</time><span><a href="/artists/the-neighbourhood/">The Neighbourhood</a><span class="also">Also here 2018, 2026</span></span></li>
       <li><time datetime="2013-08-02T13:30">13:30 – 14:15</time><span><a href="/artists/deap-vally/">Deap Vally</a></span></li>
@@ -230,7 +262,12 @@
       <li><time datetime="2013-08-02T17:15">17:15 – 18:15</time><span><a href="/artists/thievery-corporation/">Thievery Corporation</a></span></li>
       <li><time datetime="2013-08-02T19:30">19:30 – 20:15</time><span>Lance Herbastrong</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T12:00">12:00 – 12:30</time><span><a href="/artists/drowners/">Drowners</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2013-08-02T13:00">13:00 – 13:45</time><span>San Cisco</span></li>
@@ -241,7 +278,12 @@
       <li><time datetime="2013-08-02T19:15">19:15 – 20:15</time><span><a href="/artists/frightened-rabbit/">Frightened Rabbit</a><span class="also">Also here 2010, 2016</span></span></li>
       <li><time datetime="2013-08-02T20:45">20:45 – 21:45</time><span><a href="/artists/lana-del-rey/">Lana Del Rey</a><span class="also">Also here 2016, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T12:00">12:00 – 12:45</time><span>Brite Lite Brite</span></li>
       <li><time datetime="2013-08-02T13:00">13:00 – 13:45</time><span><a href="/artists/keys-n-krates/">Keys N Krates</a></span></li>
@@ -252,7 +294,12 @@
       <li><time datetime="2013-08-02T19:00">19:00 – 20:15</time><span><a href="/artists/flux-pavillion/">Flux Pavillion</a></span></li>
       <li><time datetime="2013-08-02T20:45">20:45 – 22:00</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T11:30">11:30 – 11:55</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2010, 2014, 2016, 2022, 2023, 2025, 2026</span></span></li>
       <li><time datetime="2013-08-02T12:30">12:30 – 12:55</time><span>Ella Jenkins</span></li>
@@ -262,7 +309,12 @@
       <li><time datetime="2013-08-02T15:45">15:45 – 16:00</time><span>Kristian Bush</span></li>
       <li><time datetime="2013-08-02T16:00">16:00 – 16:30</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2010, 2014, 2016, 2022, 2023, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T12:00">12:00 – 12:45</time><span><a href="/artists/american-authors/">American Authors</a></span></li>
       <li><time datetime="2013-08-02T13:10">13:10 – 13:50</time><span>D-Pryde</span></li>
@@ -272,7 +324,12 @@
       <li><time datetime="2013-08-02T17:40">17:40 – 18:20</time><span><a href="/artists/hey-marseilles/">Hey Marseilles</a></span></li>
       <li><time datetime="2013-08-02T18:50">18:50 – 19:30</time><span><a href="/artists/chance-the-rapper/">Chance the Rapper</a><span class="also">Also here 2014, 2017, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Lake Shore</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T12:15">12:15 – 13:00</time><span><a href="/artists/robert-delong/">Robert Delong</a></span></li>
       <li><time datetime="2013-08-02T13:45">13:45 – 14:30</time><span><a href="/artists/icona-pop/">Icona Pop</a></span></li>
@@ -280,7 +337,12 @@
       <li><time datetime="2013-08-02T17:15">17:15 – 18:15</time><span><a href="/artists/imagine-dragons/">Imagine Dragons</a></span></li>
       <li><time datetime="2013-08-02T19:25">19:25 – 20:25</time><span><a href="/artists/hot-chip/">Hot Chip</a><span class="also">Also here 2010, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Red Bull Sound Select</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-02T13:00">13:00 – 13:45</time><span>Emeli Sandí©</span></li>
       <li><time datetime="2013-08-02T14:15">14:15 – 15:15</time><span><a href="/artists/smith-westerns/">Smith Westerns</a><span class="also">Also here 2011</span></span></li>
@@ -288,9 +350,19 @@
       <li><time datetime="2013-08-02T18:15">18:15 – 19:25</time><span><a href="/artists/new-order/">New Order</a></span></li>
       <li><time datetime="2013-08-02T20:25">20:25 – 22:00</time><span><a href="/artists/the-killers/">The Killers</a><span class="also">Also here 2017, 2024</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, August 3</h3>
+    <span class="n">48 sets</span>
+    </summary>
     <p class="note">The source lists this day by stage, without set times.</p>
+    <details class="fold stage">
+    <summary>
     <h4>Bud Light</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/charles-bradley/">Charles Bradley</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/ellie-goulding/">Ellie Goulding</a><span class="also">Also here 2011, 2016</span></span></li>
@@ -298,7 +370,12 @@
       <li><time class="untimed">No time</time><span><a href="/artists/planet-hemp/">Planet Hemp</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/the-postal-service/">The Postal Service</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Petrillo</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/foals/">Foals</a><span class="also">Also here 2016, 2023</span></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/matt-and-kim/">Matt &amp; Kim</a><span class="also">Also here 2010</span></span></li>
@@ -306,7 +383,12 @@
       <li><time class="untimed">No time</time><span>Supreme Cuts</span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/the-bright-light-social-hour/">The Bright Light Social Hour</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span>Badthings</span></li>
       <li><time class="untimed">No time</time><span>Family of the Year</span></li>
@@ -317,7 +399,12 @@
       <li><time class="untimed">No time</time><span><a href="/artists/st-lucia/">St. Lucia</a><span class="also">Also here 2016</span></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/unknown-mortal-orchestra/">Unknown Mortal Orchestra</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span>360</span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/adventure-club/">Adventure Club</a><span class="also">Also here 2016</span></span></li>
@@ -328,7 +415,12 @@
       <li><time class="untimed">No time</time><span><a href="/artists/griz/">Griz</a><span class="also">Also here 2016</span></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/steve-angello/">Steve Angello</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/bad-things/">Bad Things</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/jambo/">Jambo</a></span></li>
@@ -337,7 +429,12 @@
       <li><time class="untimed">No time</time><span>The Blisters</span></li>
       <li><time class="untimed">No time</time><span>The Not Its</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span>Beast Patrol</span></li>
       <li><time class="untimed">No time</time><span>Blondfire</span></li>
@@ -346,7 +443,12 @@
       <li><time class="untimed">No time</time><span><a href="/artists/the-dunwells/">The Dunwells</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/wild-cub/">Wild Cub</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Lake Shore</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span>Courtyard Hounds</span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/eric-church/">Eric Church</a></span></li>
@@ -354,7 +456,12 @@
       <li><time class="untimed">No time</time><span><a href="/artists/the-lumineers/">The Lumineers</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/wheeler-brothers/">Wheeler Brothers</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Red Bull Sound Select</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/ben-howard/">Ben Howard</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/local-natives/">Local Natives</a><span class="also">Also here 2011, 2016, 2022</span></span></li>
@@ -362,8 +469,18 @@
       <li><time class="untimed">No time</time><span>Shovles&amp;Rope</span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/the-national/">The National</a><span class="also">Also here 2010, 2018</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Sunday, August 4</h3>
+    <span class="n">49 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Bud Light</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T13:00">13:00 – 13:45</time><span>The Palma Violets</span></li>
       <li><time datetime="2013-08-04T14:30">14:30 – 15:30</time><span><a href="/artists/alex-clare/">Alex Clare</a></span></li>
@@ -371,7 +488,12 @@
       <li><time datetime="2013-08-04T18:30">18:30 – 19:45</time><span><a href="/artists/vampire-weekend/">Vampire Weekend</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2013-08-04T20:30">20:30 – 22:00</time><span><a href="/artists/phoenix/">Phoenix</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Petrillo</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T12:15">12:15 – 13:00</time><span>Yawn</span></li>
       <li><time datetime="2013-08-04T13:45">13:45 – 14:30</time><span><a href="/artists/jake-bugg/">Jake Bugg</a></span></li>
@@ -379,7 +501,12 @@
       <li><time datetime="2013-08-04T17:30">17:30 – 18:30</time><span><a href="/artists/the-vaccines/">the vaccines</a><span class="also">Also here 2011, 2018</span></span></li>
       <li><time datetime="2013-08-04T19:45">19:45 – 20:30</time><span><a href="/artists/rvsb/">RVSB</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T12:00">12:00 – 12:30</time><span>Rivals of the Peacemaker</span></li>
       <li><time datetime="2013-08-04T13:00">13:00 – 13:45</time><span><a href="/artists/the-orwells/">The Orwells</a></span></li>
@@ -390,7 +517,12 @@
       <li><time datetime="2013-08-04T19:15">19:15 – 20:15</time><span><a href="/artists/2-chainz/">2 Chainz</a></span></li>
       <li><time datetime="2013-08-04T20:45">20:45 – 21:45</time><span><a href="/artists/cat-power/">Cat Power</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T12:00">12:00 – 12:45</time><span><a href="/artists/stratus/">Stratus</a></span></li>
       <li><time datetime="2013-08-04T13:00">13:00 – 13:45</time><span><a href="/artists/alvin-risk/">Alvin Risk</a></span></li>
@@ -401,7 +533,12 @@
       <li><time datetime="2013-08-04T19:00">19:00 – 20:15</time><span><a href="/artists/major-lazer/">Major Lazer</a><span class="also">Also here 2016, 2026</span></span></li>
       <li><time datetime="2013-08-04T20:25">20:25 – 22:00</time><span><a href="/artists/knife-party/">Knife Party</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T11:30">11:30 – 11:55</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2010, 2014, 2016, 2022, 2023, 2025, 2026</span></span></li>
       <li><time datetime="2013-08-04T12:30">12:30 – 12:55</time><span><a href="/artists/the-q-brothers/">The Q Brothers</a><span class="also">Also here 2010, 2014</span></span></li>
@@ -411,7 +548,12 @@
       <li><time datetime="2013-08-04T15:45">15:45 – 16:00</time><span>Britelltebrite</span></li>
       <li><time datetime="2013-08-04T16:05">16:05 – 16:30</time><span>The Blisters</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T13:10">13:10 – 13:50</time><span><a href="/artists/makeshift-prodigy/">Makeshift Prodigy</a></span></li>
       <li><time datetime="2013-08-04T14:10">14:10 – 14:50</time><span><a href="/artists/nightmare-and-the-cat/">Nightmare &amp; The Cat</a></span></li>
@@ -420,7 +562,12 @@
       <li><time datetime="2013-08-04T17:40">17:40 – 18:20</time><span>Bear Mointain</span></li>
       <li><time datetime="2013-08-04T18:50">18:50 – 19:30</time><span><a href="/artists/half-moon-run/">Half Moon Run</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Lake Shore</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T12:00">12:00 – 12:45</time><span>Guards</span></li>
       <li><time datetime="2013-08-04T13:30">13:30 – 14:15</time><span><a href="/artists/wild-belle/">Wild Belle</a><span class="also">Also here 2015</span></span></li>
@@ -428,7 +575,12 @@
       <li><time datetime="2013-08-04T17:00">17:00 – 18:00</time><span><a href="/artists/alt-j/">Alt-J</a><span class="also">Also here 2015, 2017</span></span></li>
       <li><time datetime="2013-08-04T19:00">19:00 – 20:00</time><span><a href="/artists/beach-house/">Beach House</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Red Bull Sound Select</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2013-08-04T12:45">12:45 – 13:30</time><span><a href="/artists/astro/">Astro</a></span></li>
       <li><time datetime="2013-08-04T14:15">14:15 – 15:00</time><span><a href="/artists/wild-nothing/">Wild Nothing</a></span></li>
@@ -436,6 +588,8 @@
       <li><time datetime="2013-08-04T18:00">18:00 – 19:00</time><span><a href="/artists/grizzly-bear/">Grizzly Bear</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2013-08-04T20:00">20:00 – 22:00</time><span><a href="/artists/the-cure/">The Cure</a></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Lollapalooza 2013 lineup</h2>
@@ -453,6 +607,10 @@
       <li><a href="/artists/astro/">Astro</a></li>
       <li><a href="/artists/atlas-genius/">Atlas Genius</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/bad-things/">Bad Things</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 126 acts</summary>
+    <ul class="acts">
       <li>Badthings</li>
       <li><a href="/artists/band-of-horses/">Band of Horses</a><span class="also">Also here 2021</span></li>
       <li><a href="/artists/baroness/">Baroness</a></li>
@@ -580,13 +738,14 @@
       <li><a href="/artists/wild-nothing/">Wild Nothing</a></li>
       <li>Yawn</li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2013 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Lollapalooza in Plursky's archive.</p>
     <ul class="regs">
       <li><a href="/artists/school-of-rock/">School of Rock</a> <span class="note">8 years: 2010, 2013, 2014, 2016, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/peter-distefano-and-tor/">Peter DIStefano &amp; Tor</a> <span class="note">5 years: 2010, 2011, 2012, 2013, 2014</span></li>
+      <li><a href="/artists/peter-distefano-and-tor/">Peter DIStefano &amp; Tor</a> <span class="note">5 years: 2010–2014</span></li>
       <li><a href="/artists/chance-the-rapper/">Chance the Rapper</a> <span class="note">4 years: 2013, 2014, 2017, 2025</span></li>
       <li><a href="/artists/local-natives/">Local Natives</a> <span class="note">4 years: 2011, 2013, 2016, 2022</span></li>
       <li><a href="/artists/alt-j/">Alt-J</a> <span class="note">3 years: 2013, 2015, 2017</span></li>
@@ -630,6 +789,26 @@
 </div>
 </main>
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

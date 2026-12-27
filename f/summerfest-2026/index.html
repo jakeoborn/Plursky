@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -2420,6 +2438,10 @@
       <dd>Summerfest 2026 runs over 3 weekends: Jun 18–20, Jun 25–27 and Jul 2–4.</dd>
       <dt>Have the Summerfest 2026 set times been announced?</dt>
       <dd>Yes. The Summerfest 2026 set times Plursky has are on this page, day by day and stage by stage, from the official times.</dd>
+    </dl>
+    <details class="more">
+    <summary>3 more answers</summary>
+    <dl class="answers">
       <dt>Who is playing Summerfest 2026?</dt>
       <dd>384 acts are announced for Summerfest 2026, and every one of them is listed on this page.</dd>
       <dt>How many stages does Summerfest 2026 have?</dt>
@@ -2427,6 +2449,7 @@
       <dt>Is there a map for Summerfest 2026?</dt>
       <dd>This page shows Plursky&#39;s Summerfest 2026 site plate. Abstract site plate generated from this festival&#39;s own stage and amenity coordinates. Not the official patron map; no festival artwork is reproduced.</dd>
     </dl>
+    </details>
   </section>
 
   <section aria-labelledby="map-h">
@@ -2466,20 +2489,39 @@
     <h2 id="schedule-h">Summerfest 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (CDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/summerfest-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/summerfest-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
     <h3 id="weekend-1">Weekend 1 · Jun 18–20</h3>
+    <details class="fold day" data-ymd="2026-06-18" open>
+    <summary>
     <h4>Thursday, June 18</h4>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su1"><time datetime="2026-06-18T18:30">18:30 – 19:20</time> <span>Solon Holt</span></li>
       <li id="set-su2"><time datetime="2026-06-18T19:30">19:30 – 20:35</time> <span>JP Saxe</span></li>
       <li id="set-su3"><time datetime="2026-06-18T20:45">20:45 – 22:25</time> <span>Megan Moroney</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su4"><time datetime="2026-06-18T19:15">19:15 – 20:20</time> <span>Dannyboy</span></li>
       <li id="set-su5"><time datetime="2026-06-18T22:00">22:00 – 23:30</time> <span>Charlie Wilson</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su6"><time datetime="2026-06-18T13:00">13:00 – 13:45</time> <span>Saint Blonde</span></li>
       <li id="set-su7"><time datetime="2026-06-18T14:30">14:30 – 15:20</time> <span>Avery Cochrane</span></li>
@@ -2488,7 +2530,12 @@
       <li id="set-su10"><time datetime="2026-06-18T20:00">20:00 – 21:05</time> <span>Dora Jar</span></li>
       <li id="set-su11"><time datetime="2026-06-18T22:00">22:00 – 23:30</time> <span>Holly Humberstone</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su12"><time datetime="2026-06-18T14:00">14:00 – 14:50</time> <span>Scott E. Berendt &amp; The US Project</span></li>
       <li id="set-su13"><time datetime="2026-06-18T15:30">15:30 – 16:35</time> <span>Circa 79</span></li>
@@ -2496,7 +2543,12 @@
       <li id="set-su15"><time datetime="2026-06-18T19:30">19:30 – 20:35</time> <span>Modern English</span></li>
       <li id="set-su16"><time datetime="2026-06-18T22:00">22:00 – 23:30</time> <span>Echo &amp; The Bunnymen</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su17"><time datetime="2026-06-18T13:15">13:15 – 14:05</time> <span>Bowling Shoes</span></li>
       <li id="set-su18"><time datetime="2026-06-18T14:45">14:45 – 15:35</time> <span>Mari</span></li>
@@ -2505,14 +2557,24 @@
       <li id="set-su21"><time datetime="2026-06-18T20:30">20:30 – 21:35</time> <span>Hunny</span></li>
       <li id="set-su22"><time datetime="2026-06-18T22:30">22:30 – 00:00</time> <span>Tash Sultana</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su23"><time datetime="2026-06-18T12:00">12:00 – 13:50</time> <span>MKE Live Groove: Summerfest Edition</span></li>
       <li id="set-su25"><time datetime="2026-06-18T18:00">18:00 – 18:45</time> <span>Summerfest Opening Ceremonies</span></li>
       <li id="set-su26"><time datetime="2026-06-18T19:00">19:00 – 20:05</time> <span>Alejandro Escovedo</span></li>
       <li id="set-su27"><time datetime="2026-06-18T21:00">21:00 – 22:30</time> <span>DJ B-Lee</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su28"><time datetime="2026-06-18T14:30">14:30 – 15:20</time> <span>Micah Emrich</span></li>
       <li id="set-su29"><time datetime="2026-06-18T16:15">16:15 – 17:20</time> <span>Maximiano</span></li>
@@ -2520,7 +2582,12 @@
       <li id="set-su31"><time datetime="2026-06-18T20:15">20:15 – 21:20</time> <span>Marlon Funaki</span></li>
       <li id="set-su32"><time datetime="2026-06-18T22:15">22:15 – 23:50</time> <span>Passion Pit</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su33"><time datetime="2026-06-18T12:30">12:30 – 13:15</time> <span>Barely Civil</span></li>
       <li id="set-su34"><time datetime="2026-06-18T14:00">14:00 – 14:45</time> <span>Supertaste</span></li>
@@ -2529,7 +2596,12 @@
       <li id="set-su37"><time datetime="2026-06-18T19:30">19:30 – 20:35</time> <span>The Bends</span></li>
       <li id="set-su38"><time datetime="2026-06-18T22:00">22:00 – 23:30</time> <span>Third Eye Blind</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su39"><time datetime="2026-06-18T12:00">12:00 – 13:05</time> <span>Blues Disciples</span></li>
       <li id="set-su40"><time datetime="2026-06-18T13:45">13:45 – 14:50</time> <span>The Mighty Ms. Erica And the Sound Production</span></li>
@@ -2537,25 +2609,50 @@
       <li id="set-su42"><time datetime="2026-06-18T17:30">17:30 – 18:35</time> <span>5 Card Studs</span></li>
       <li id="set-su43"><time datetime="2026-06-18T19:30">19:30 – 20:35</time> <span>5 Card Studs</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su44"><time datetime="2026-06-18T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su45"><time datetime="2026-06-18T14:00">14:00 – 15:05</time> <span>Stephan Jenkins of Third Eye Blind</span></li>
       <li id="set-su46"><time datetime="2026-06-18T16:00">16:00 – 17:05</time> <span>Passion Pit</span></li>
       <li id="set-su47"><time datetime="2026-06-18T18:00">18:00 – 19:00</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-06-19">
+    <summary>
     <h4>Friday, June 19</h4>
+    <span class="n">49 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li id="set-su48"><time datetime="2026-06-19T19:00">19:00 – 22:45</time> <span>Don Toliver with SahBabii, SoFaygo, Che, Lelo, Chase B, and sosocamo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su49"><time datetime="2026-06-19T17:30">17:30 – 18:35</time> <span>The Lovemonkeys</span></li>
       <li id="set-su50"><time datetime="2026-06-19T19:15">19:15 – 20:20</time> <span>Aldo Nova</span></li>
       <li id="set-su51"><time datetime="2026-06-19T21:00">21:00 – 22:30</time> <span>Styx</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su52"><time datetime="2026-06-19T13:00">13:00 – 13:50</time> <span>Phil Wittliff</span></li>
       <li id="set-su53"><time datetime="2026-06-19T14:30">14:30 – 15:15</time> <span>Brady Lee</span></li>
@@ -2564,7 +2661,12 @@
       <li id="set-su56"><time datetime="2026-06-19T20:00">20:00 – 21:05</time> <span>Adrien Nunez</span></li>
       <li id="set-su57"><time datetime="2026-06-19T22:00">22:00 – 23:30</time> <span>Cameron Whitcomb</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su58"><time datetime="2026-06-19T12:30">12:30 – 13:20</time> <span>flowersatherfeet</span></li>
       <li id="set-su59"><time datetime="2026-06-19T14:00">14:00 – 14:45</time> <span>Initiate</span></li>
@@ -2573,7 +2675,12 @@
       <li id="set-su62"><time datetime="2026-06-19T19:30">19:30 – 20:35</time> <span>Evan Honer</span></li>
       <li id="set-su63"><time datetime="2026-06-19T21:30">21:30 – 23:05</time> <span>Father John Misty</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su64"><time datetime="2026-06-19T13:15">13:15 – 14:00</time> <span>From Ashes to Embers</span></li>
       <li id="set-su65"><time datetime="2026-06-19T14:45">14:45 – 15:35</time> <span>Current Comfort</span></li>
@@ -2582,7 +2689,12 @@
       <li id="set-su68"><time datetime="2026-06-19T20:30">20:30 – 22:00</time> <span>NOBRO</span></li>
       <li id="set-su69"><time datetime="2026-06-19T22:30">22:30 – 00:00</time> <span>Amyl and the Sniffers</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su70"><time datetime="2026-06-19T12:15">12:15 – 14:35</time> <span>Rockonsin</span></li>
       <li id="set-su71"><time datetime="2026-06-19T15:15">15:15 – 16:05</time> <span>Ben Mulwana</span></li>
@@ -2591,7 +2703,12 @@
       <li id="set-su74"><time datetime="2026-06-19T19:00">19:00 – 20:05</time> <span>The Family Stone</span></li>
       <li id="set-su75"><time datetime="2026-06-19T21:00">21:00 – 22:30</time> <span>Nico At Nite</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su76"><time datetime="2026-06-19T12:45">12:45 – 13:30</time> <span>Amy Lowe &amp; King Katz</span></li>
       <li id="set-su77"><time datetime="2026-06-19T14:30">14:30 – 15:15</time> <span>Queen Drie</span></li>
@@ -2600,7 +2717,12 @@
       <li id="set-su80"><time datetime="2026-06-19T20:15">20:15 – 21:20</time> <span>FEE$</span></li>
       <li id="set-su81"><time datetime="2026-06-19T22:15">22:15 – 23:45</time> <span>Tyrese</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su82"><time datetime="2026-06-19T13:45">13:45 – 14:50</time> <span>FieldHockey</span></li>
       <li id="set-su83"><time datetime="2026-06-19T15:30">15:30 – 16:35</time> <span>Tiny Voices</span></li>
@@ -2608,7 +2730,12 @@
       <li id="set-su85"><time datetime="2026-06-19T19:30">19:30 – 20:35</time> <span>State Champs</span></li>
       <li id="set-su86"><time datetime="2026-06-19T21:30">21:30 – 23:00</time> <span>Hot Mulligan</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su87"><time datetime="2026-06-19T12:00">12:00 – 13:05</time> <span>John Kocher</span></li>
       <li id="set-su88"><time datetime="2026-06-19T13:45">13:45 – 14:50</time> <span>Hot &amp; Dirty Brass Band</span></li>
@@ -2616,7 +2743,12 @@
       <li id="set-su90"><time datetime="2026-06-19T17:30">17:30 – 18:35</time> <span>Mrs. Fun</span></li>
       <li id="set-su91"><time datetime="2026-06-19T19:30">19:30 – 20:35</time> <span>Mrs. Fun</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su92"><time datetime="2026-06-19T12:00">12:00 – 13:15</time> <span>DJay Mando</span></li>
       <li id="set-su93"><time datetime="2026-06-19T14:00">14:00 – 15:15</time> <span>State Champs</span></li>
@@ -2624,18 +2756,38 @@
       <li id="set-su95"><time datetime="2026-06-19T18:00">18:00 – 19:00</time> <span>Hot Mulligan</span></li>
       <li id="set-su96"><time datetime="2026-06-19T19:00">19:00 – 20:30</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-06-20">
+    <summary>
     <h4>Saturday, June 20</h4>
+    <span class="n">49 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li id="set-su97"><time datetime="2026-06-20T19:00">19:00 – 20:40</time> <span>Carín León</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su98"><time datetime="2026-06-20T17:30">17:30 – 18:35</time> <span>Substitutes: Tales From The Who</span></li>
       <li id="set-su99"><time datetime="2026-06-20T19:15">19:15 – 20:20</time> <span>Kirstie Kraus</span></li>
       <li id="set-su100"><time datetime="2026-06-20T21:00">21:00 – 22:30</time> <span>David Lee Roth</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su101"><time datetime="2026-06-20T13:00">13:00 – 13:50</time> <span>Sarah Krohn</span></li>
       <li id="set-su102"><time datetime="2026-06-20T14:30">14:30 – 15:15</time> <span>Noah Richardson</span></li>
@@ -2644,7 +2796,12 @@
       <li id="set-su105"><time datetime="2026-06-20T20:00">20:00 – 21:05</time> <span>Weston Estate</span></li>
       <li id="set-su106"><time datetime="2026-06-20T22:00">22:00 – 23:30</time> <span>Connor Price</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su107"><time datetime="2026-06-20T12:30">12:30 – 13:15</time> <span>The Band Solstice</span></li>
       <li id="set-su108"><time datetime="2026-06-20T14:00">14:00 – 14:45</time> <span>Tobacco Road</span></li>
@@ -2653,7 +2810,12 @@
       <li id="set-su111"><time datetime="2026-06-20T19:30">19:30 – 20:35</time> <span>Penelope Road</span></li>
       <li id="set-su112"><time datetime="2026-06-20T21:30">21:30 – 23:00</time> <span>flipturn</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su113"><time datetime="2026-06-20T13:15">13:15 – 14:05</time> <span>IDKCONUNDRUM</span></li>
       <li id="set-su114"><time datetime="2026-06-20T14:45">14:45 – 15:35</time> <span>American Progress</span></li>
@@ -2662,7 +2824,12 @@
       <li id="set-su117"><time datetime="2026-06-20T20:30">20:30 – 21:35</time> <span>Braid</span></li>
       <li id="set-su118"><time datetime="2026-06-20T22:30">22:30 – 00:00</time> <span>The Academy Is...</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su119"><time datetime="2026-06-20T12:15">12:15 – 14:30</time> <span>Rockonsin</span></li>
       <li id="set-su120"><time datetime="2026-06-20T15:15">15:15 – 16:05</time> <span>Cigarettes @ Sunset</span></li>
@@ -2671,7 +2838,12 @@
       <li id="set-su123"><time datetime="2026-06-20T19:00">19:00 – 20:05</time> <span>Dexter And The Moonrocks</span></li>
       <li id="set-su124"><time datetime="2026-06-20T21:00">21:00 – 22:30</time> <span>Aspen</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su125"><time datetime="2026-06-20T12:45">12:45 – 13:35</time> <span>Lauren Gottshall</span></li>
       <li id="set-su126"><time datetime="2026-06-20T14:30">14:30 – 15:20</time> <span>Will Terry</span></li>
@@ -2680,7 +2852,12 @@
       <li id="set-su129"><time datetime="2026-06-20T20:15">20:15 – 21:20</time> <span>McCoy Moore</span></li>
       <li id="set-su130"><time datetime="2026-06-20T22:15">22:15 – 23:50</time> <span>Nate Smith</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su131"><time datetime="2026-06-20T12:30">12:30 – 13:15</time> <span>Milly &amp; The Mayhem</span></li>
       <li id="set-su132"><time datetime="2026-06-20T14:00">14:00 – 14:45</time> <span>Kenneth Brian Band</span></li>
@@ -2689,7 +2866,12 @@
       <li id="set-su135"><time datetime="2026-06-20T19:30">19:30 – 20:35</time> <span>Don Felder</span></li>
       <li id="set-su136"><time datetime="2026-06-20T21:30">21:30 – 23:00</time> <span>Christopher Cross</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su137"><time datetime="2026-06-20T12:00">12:00 – 13:05</time> <span>Daniel Nathan Electracoustic</span></li>
       <li id="set-su138"><time datetime="2026-06-20T13:45">13:45 – 14:50</time> <span>Divas &amp; Jazz</span></li>
@@ -2697,42 +2879,77 @@
       <li id="set-su140"><time datetime="2026-06-20T17:30">17:30 – 18:35</time> <span>Dan Kolesari</span></li>
       <li id="set-su141"><time datetime="2026-06-20T19:30">19:30 – 20:35</time> <span>Dan Kolesari</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su142"><time datetime="2026-06-20T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su143"><time datetime="2026-06-20T14:00">14:00 – 15:05</time> <span>flipturn</span></li>
       <li id="set-su144"><time datetime="2026-06-20T16:00">16:00 – 17:05</time> <span>Weston Estate</span></li>
       <li id="set-su145"><time datetime="2026-06-20T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
     <h3 id="weekend-2">Weekend 2 · Jun 25–27</h3>
+    <details class="fold day" data-ymd="2026-06-25">
+    <summary>
     <h4>Thursday, June 25</h4>
+    <span class="n">42 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su146"><time datetime="2026-06-25T19:30">19:30 – 20:00</time> <span>Aaron Rowe</span></li>
       <li id="set-su147"><time datetime="2026-06-25T20:00">20:00 – 21:15</time> <span>Myles Smith</span></li>
       <li id="set-su148"><time datetime="2026-06-25T21:15">21:15 – 22:45</time> <span>Ed Sheeran</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su149"><time datetime="2026-06-25T17:30">17:30 – 18:35</time> <span>Big Daddy Kane</span></li>
       <li id="set-su150"><time datetime="2026-06-25T19:15">19:15 – 20:15</time> <span>Gabriel Jacoby</span></li>
       <li id="set-su151"><time datetime="2026-06-25T21:00">21:00 – 22:35</time> <span>Common</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su153"><time datetime="2026-06-25T16:30">16:30 – 17:35</time> <span>Robert Randolph &amp; The Family Band</span></li>
       <li id="set-su154"><time datetime="2026-06-25T18:30">18:30 – 19:35</time> <span>The Handcuffs</span></li>
       <li id="set-su155"><time datetime="2026-06-25T20:30">20:30 – 21:35</time> <span>Sincere Engineer</span></li>
       <li id="set-su156"><time datetime="2026-06-25T22:30">22:30 – 00:00</time> <span>Kim Gordon</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su158"><time datetime="2026-06-25T16:15">16:15 – 17:20</time> <span>Booker T. Jones</span></li>
       <li id="set-su159"><time datetime="2026-06-25T17:45">17:45 – 18:55</time> <span>Pat McCurdy</span></li>
       <li id="set-su160"><time datetime="2026-06-25T20:00">20:00 – 21:05</time> <span>Grabbitz</span></li>
       <li id="set-su161"><time datetime="2026-06-25T22:00">22:00 – 23:30</time> <span>Subtronics</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su162"><time datetime="2026-06-25T13:15">13:15 – 14:05</time> <span>OUTDrejas</span></li>
       <li id="set-su163"><time datetime="2026-06-25T14:45">14:45 – 15:35</time> <span>Chrystal Gales</span></li>
@@ -2741,14 +2958,24 @@
       <li id="set-su166"><time datetime="2026-06-25T20:30">20:30 – 21:35</time> <span>Hazlett</span></li>
       <li id="set-su167"><time datetime="2026-06-25T22:30">22:30 – 00:00</time> <span>Kaleo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su169"><time datetime="2026-06-25T16:30">16:30 – 17:15</time> <span>Abby Moeller</span></li>
       <li id="set-su170"><time datetime="2026-06-25T17:45">17:45 – 18:30</time> <span>Boy Golden</span></li>
       <li id="set-su171"><time datetime="2026-06-25T19:00">19:00 – 20:05</time> <span>The Mountain Goats</span></li>
       <li id="set-su172"><time datetime="2026-06-25T21:00">21:00 – 22:30</time> <span>DJ Gemini Gilly</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su174"><time datetime="2026-06-25T16:15">16:15 – 16:55</time> <span>Wire &amp; Nail</span></li>
       <li id="set-su175"><time datetime="2026-06-25T17:15">17:15 – 18:25</time> <span>Old 97&#39;s</span></li>
@@ -2756,14 +2983,24 @@
       <li id="set-su177"><time datetime="2026-06-25T20:15">20:15 – 21:20</time> <span>Lanie Gardner</span></li>
       <li id="set-su178"><time datetime="2026-06-25T22:15">22:15 – 23:45</time> <span>Tucker Wetmore</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su180"><time datetime="2026-06-25T16:15">16:15 – 17:20</time> <span>10,000 Maniacs</span></li>
       <li id="set-su181"><time datetime="2026-06-25T17:45">17:45 – 18:50</time> <span>Lisa Loeb</span></li>
       <li id="set-su182"><time datetime="2026-06-25T19:30">19:30 – 20:35</time> <span>Walk Off The Earth</span></li>
       <li id="set-su183"><time datetime="2026-06-25T21:30">21:30 – 23:05</time> <span>Halestorm</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su184"><time datetime="2026-06-25T12:00">12:00 – 13:05</time> <span>Jimmy Ray &amp; The Hipsters</span></li>
       <li id="set-su185"><time datetime="2026-06-25T13:45">13:45 – 14:50</time> <span>Ghosts in the Gravel</span></li>
@@ -2771,41 +3008,76 @@
       <li id="set-su187"><time datetime="2026-06-25T17:30">17:30 – 18:35</time> <span>The Terry Sims Band</span></li>
       <li id="set-su188"><time datetime="2026-06-25T19:30">19:30 – 20:35</time> <span>The Terry Sims Band</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su189"><time datetime="2026-06-25T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su190"><time datetime="2026-06-25T14:00">14:00 – 15:05</time> <span>Walk Off The Earth</span></li>
       <li id="set-su191"><time datetime="2026-06-25T16:00">16:00 – 17:05</time> <span>Gabriel Jacoby</span></li>
       <li id="set-su192"><time datetime="2026-06-25T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
     <p class="sets-unconfirmed">Times unconfirmed: School of Rock (Big Backyard); School of Rock (Generac Power Stage); School of Rock (Aurora Pavilion); School of Rock (T-Mobile Stage); School of Rock (Uline Warehouse)</p>
+    </details>
+    <details class="fold day" data-ymd="2026-06-26">
+    <summary>
     <h4>Friday, June 26</h4>
+    <span class="n">40 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su193"><time datetime="2026-06-26T19:00">19:00 – 20:05</time> <span>Jessie Murph</span></li>
       <li id="set-su194"><time datetime="2026-06-26T20:30">20:30 – 21:50</time> <span>Cody Johnson</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su195"><time datetime="2026-06-26T17:30">17:30 – 18:35</time> <span>Alex Sampson</span></li>
       <li id="set-su196"><time datetime="2026-06-26T19:15">19:15 – 20:20</time> <span>The Aces</span></li>
       <li id="set-su197"><time datetime="2026-06-26T21:00">21:00 – 22:30</time> <span>Louis Tomlinson</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su199"><time datetime="2026-06-26T16:30">16:30 – 17:35</time> <span>Blonde</span></li>
       <li id="set-su200"><time datetime="2026-06-26T18:15">18:15 – 19:20</time> <span>KSP</span></li>
       <li id="set-su201"><time datetime="2026-06-26T20:00">20:00 – 21:05</time> <span>Henrik</span></li>
       <li id="set-su202"><time datetime="2026-06-26T22:00">22:00 – 23:30</time> <span>Petey USA</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su204"><time datetime="2026-06-26T16:15">16:15 – 17:20</time> <span>7th Heaven</span></li>
       <li id="set-su205"><time datetime="2026-06-26T17:45">17:45 – 18:50</time> <span>Bobby Friss</span></li>
       <li id="set-su206"><time datetime="2026-06-26T19:30">19:30 – 20:40</time> <span>Big Wild</span></li>
       <li id="set-su207"><time datetime="2026-06-26T21:30">21:30 – 23:05</time> <span>Elderbrook</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su208"><time datetime="2026-06-26T13:15">13:15 – 14:05</time> <span>Guardrail</span></li>
       <li id="set-su209"><time datetime="2026-06-26T14:45">14:45 – 15:35</time> <span>Harrison Gordon</span></li>
@@ -2814,28 +3086,48 @@
       <li id="set-su212"><time datetime="2026-06-26T20:30">20:30 – 21:35</time> <span>Lucky Boys Confusion</span></li>
       <li id="set-su213"><time datetime="2026-06-26T22:30">22:30 – 00:00</time> <span>Goldfinger</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su215"><time datetime="2026-06-26T16:30">16:30 – 17:20</time> <span>Siobhan Bodrug</span></li>
       <li id="set-su216"><time datetime="2026-06-26T17:45">17:45 – 18:30</time> <span>Harper O&#39;Neill</span></li>
       <li id="set-su217"><time datetime="2026-06-26T19:00">19:00 – 20:05</time> <span>Sudan Archives</span></li>
       <li id="set-su218"><time datetime="2026-06-26T21:00">21:00 – 22:30</time> <span>Mr. New York</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su220"><time datetime="2026-06-26T16:15">16:15 – 17:20</time> <span>Sugo</span></li>
       <li id="set-su221"><time datetime="2026-06-26T18:15">18:15 – 19:20</time> <span>Greg Koch &amp; The Koch Marshall Trio</span></li>
       <li id="set-su222"><time datetime="2026-06-26T20:15">20:15 – 21:25</time> <span>The Band Loula</span></li>
       <li id="set-su223"><time datetime="2026-06-26T22:15">22:15 – 23:45</time> <span>Marcus King Band</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su225"><time datetime="2026-06-26T16:15">16:15 – 17:20</time> <span>Sons Of The Silent Age</span></li>
       <li id="set-su226"><time datetime="2026-06-26T17:45">17:45 – 18:50</time> <span>Two Feet</span></li>
       <li id="set-su227"><time datetime="2026-06-26T19:30">19:30 – 20:35</time> <span>Grouplove</span></li>
       <li id="set-su228"><time datetime="2026-06-26T21:30">21:30 – 23:00</time> <span>The Revivalists</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su229"><time datetime="2026-06-26T12:00">12:00 – 13:05</time> <span>Allison Mahal</span></li>
       <li id="set-su230"><time datetime="2026-06-26T13:45">13:45 – 14:50</time> <span>Danny Miller Band</span></li>
@@ -2843,28 +3135,53 @@
       <li id="set-su232"><time datetime="2026-06-26T17:30">17:30 – 18:35</time> <span>Testing Floor</span></li>
       <li id="set-su233"><time datetime="2026-06-26T19:30">19:30 – 20:35</time> <span>Testing Floor</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su234"><time datetime="2026-06-26T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su235"><time datetime="2026-06-26T14:00">14:00 – 15:05</time> <span>Grouplove</span></li>
       <li id="set-su236"><time datetime="2026-06-26T16:00">16:00 – 17:05</time> <span>David Shaw and Zack Feinberg of the Revivalists</span></li>
       <li id="set-su237"><time datetime="2026-06-26T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
     <p class="sets-unconfirmed">Times unconfirmed: School of Rock (Big Backyard); School of Rock (Generac Power Stage); School of Rock (Aurora Pavilion); School of Rock (T-Mobile Stage); School of Rock (Uline Warehouse)</p>
+    </details>
+    <details class="fold day" data-ymd="2026-06-27">
+    <summary>
     <h4>Saturday, June 27</h4>
+    <span class="n">52 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su238"><time datetime="2026-06-27T19:00">19:00 – 19:50</time> <span>Carter Faith</span></li>
       <li id="set-su239"><time datetime="2026-06-27T20:30">20:30 – 21:50</time> <span>Post Malone</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su240"><time datetime="2026-06-27T17:00">17:00 – 18:05</time> <span>Alyssia Dominguez</span></li>
       <li id="set-su241"><time datetime="2026-06-27T18:30">18:30 – 19:35</time> <span>Alannah McCready</span></li>
       <li id="set-su242"><time datetime="2026-06-27T20:15">20:15 – 21:20</time> <span>Dylan Schneider</span></li>
       <li id="set-su243"><time datetime="2026-06-27T22:00">22:00 – 23:30</time> <span>Russell Dickerson</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su244"><time datetime="2026-06-27T12:00">12:00 – 12:50</time> <span>Alley Eyes</span></li>
       <li id="set-su245"><time datetime="2026-06-27T13:15">13:15 – 14:05</time> <span>Fuzzysurf</span></li>
@@ -2874,7 +3191,12 @@
       <li id="set-su249"><time datetime="2026-06-27T20:00">20:00 – 21:05</time> <span>PawPaw Rod</span></li>
       <li id="set-su250"><time datetime="2026-06-27T22:00">22:00 – 23:30</time> <span>BØRNS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su251"><time datetime="2026-06-27T12:00">12:00 – 15:05</time> <span>MUSIC6S for Veterans &amp; First Responders</span></li>
       <li id="set-su252"><time datetime="2026-06-27T15:30">15:30 – 16:35</time> <span>Chris Koster</span></li>
@@ -2882,7 +3204,12 @@
       <li id="set-su254"><time datetime="2026-06-27T19:30">19:30 – 20:35</time> <span>King Buffalo</span></li>
       <li id="set-su255"><time datetime="2026-06-27T21:30">21:30 – 23:05</time> <span>Wolfmother</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su256"><time datetime="2026-06-27T13:15">13:15 – 14:05</time> <span>In The Know</span></li>
       <li id="set-su257"><time datetime="2026-06-27T14:45">14:45 – 15:35</time> <span>King Solomon</span></li>
@@ -2891,7 +3218,12 @@
       <li id="set-su260"><time datetime="2026-06-27T20:30">20:30 – 21:35</time> <span>The Movement</span></li>
       <li id="set-su261"><time datetime="2026-06-27T22:30">22:30 – 00:00</time> <span>Pepper</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su262"><time datetime="2026-06-27T12:00">12:00 – 14:40</time> <span>Tempo Dance Co.</span></li>
       <li id="set-su263"><time datetime="2026-06-27T14:45">14:45 – 15:20</time> <span>DJ Andres</span></li>
@@ -2901,7 +3233,12 @@
       <li id="set-su267"><time datetime="2026-06-27T19:00">19:00 – 20:05</time> <span>Mariachi Sol De Mexico</span></li>
       <li id="set-su268"><time datetime="2026-06-27T21:00">21:00 – 22:30</time> <span>DJ Don B</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su269"><time datetime="2026-06-27T12:45">12:45 – 13:30</time> <span>The Taxmen</span></li>
       <li id="set-su270"><time datetime="2026-06-27T14:30">14:30 – 15:35</time> <span>Vincent Van Great</span></li>
@@ -2910,7 +3247,12 @@
       <li id="set-su273"><time datetime="2026-06-27T20:15">20:15 – 21:20</time> <span>Maris</span></li>
       <li id="set-su274"><time datetime="2026-06-27T22:15">22:15 – 23:45</time> <span>Audrey Nuna</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su275"><time datetime="2026-06-27T12:30">12:30 – 13:15</time> <span>The Noize</span></li>
       <li id="set-su276"><time datetime="2026-06-27T14:00">14:00 – 14:45</time> <span>Haley Johnsen</span></li>
@@ -2919,7 +3261,12 @@
       <li id="set-su279"><time datetime="2026-06-27T19:30">19:30 – 20:35</time> <span>Freddy Jones Band</span></li>
       <li id="set-su280"><time datetime="2026-06-27T21:30">21:30 – 23:00</time> <span>Little Feat</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su281"><time datetime="2026-06-27T12:00">12:00 – 13:05</time> <span>Aubrey Marie</span></li>
       <li id="set-su282"><time datetime="2026-06-27T13:45">13:45 – 14:50</time> <span>Organissimo</span></li>
@@ -2927,28 +3274,53 @@
       <li id="set-su284"><time datetime="2026-06-27T17:30">17:30 – 18:35</time> <span>The Hungry Williams</span></li>
       <li id="set-su285"><time datetime="2026-06-27T19:30">19:30 – 20:35</time> <span>The Hungry Williams</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su286"><time datetime="2026-06-27T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su287"><time datetime="2026-06-27T14:00">14:00 – 15:05</time> <span>PawPaw Rod</span></li>
       <li id="set-su288"><time datetime="2026-06-27T16:00">16:00 – 17:05</time> <span>Dylan Schneider</span></li>
       <li id="set-su289"><time datetime="2026-06-27T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
     <h3 id="weekend-3">Weekend 3 · Jul 2–4</h3>
+    <details class="fold day" data-ymd="2026-07-02">
+    <summary>
     <h4>Thursday, July 2</h4>
+    <span class="n">50 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su290"><time datetime="2026-07-02T19:00">19:00 – 19:50</time> <span>Temper City</span></li>
       <li id="set-su291"><time datetime="2026-07-02T20:00">20:00 – 20:50</time> <span>Julia Wolf</span></li>
       <li id="set-su292"><time datetime="2026-07-02T21:10">21:10 – 22:50</time> <span>Muse</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su293"><time datetime="2026-07-02T17:30">17:30 – 18:35</time> <span>*aya</span></li>
       <li id="set-su294"><time datetime="2026-07-02T19:15">19:15 – 20:25</time> <span>Lindsey Lomis</span></li>
       <li id="set-su295"><time datetime="2026-07-02T21:00">21:00 – 22:30</time> <span>Ella Mai</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su296"><time datetime="2026-07-02T13:00">13:00 – 13:45</time> <span>Buffchick</span></li>
       <li id="set-su297"><time datetime="2026-07-02T14:30">14:30 – 15:20</time> <span>Hell On Heels</span></li>
@@ -2957,7 +3329,12 @@
       <li id="set-su300"><time datetime="2026-07-02T20:00">20:00 – 21:05</time> <span>Blondshell</span></li>
       <li id="set-su301"><time datetime="2026-07-02T22:00">22:00 – 23:30</time> <span>The Beths</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su302"><time datetime="2026-07-02T12:30">12:30 – 13:15</time> <span>The President Kings</span></li>
       <li id="set-su303"><time datetime="2026-07-02T14:00">14:00 – 14:45</time> <span>Munroe</span></li>
@@ -2966,7 +3343,12 @@
       <li id="set-su306"><time datetime="2026-07-02T19:30">19:30 – 20:35</time> <span>Buckcherry</span></li>
       <li id="set-su307"><time datetime="2026-07-02T21:30">21:30 – 23:00</time> <span>Candlebox</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su308"><time datetime="2026-07-02T12:30">12:30 – 13:20</time> <span>Jonny T-Bird &amp; The MP&#39;s</span></li>
       <li id="set-su309"><time datetime="2026-07-02T14:45">14:45 – 15:30</time> <span>Superfly</span></li>
@@ -2975,7 +3357,12 @@
       <li id="set-su312"><time datetime="2026-07-02T20:30">20:30 – 21:35</time> <span>Anees</span></li>
       <li id="set-su313"><time datetime="2026-07-02T22:30">22:30 – 00:00</time> <span>Sean Paul</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su314"><time datetime="2026-07-02T12:45">12:45 – 15:00</time> <span>Florentine Opera Company</span></li>
       <li id="set-su315"><time datetime="2026-07-02T15:15">15:15 – 16:00</time> <span>Kyle Ray</span></li>
@@ -2984,7 +3371,12 @@
       <li id="set-su318"><time datetime="2026-07-02T19:00">19:00 – 20:05</time> <span>Matthew Hansen</span></li>
       <li id="set-su319"><time datetime="2026-07-02T21:00">21:00 – 22:30</time> <span>GIRLNEXTDOOR</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su320"><time datetime="2026-07-02T12:45">12:45 – 13:30</time> <span>Pretty Pity</span></li>
       <li id="set-su321"><time datetime="2026-07-02T14:30">14:30 – 15:15</time> <span>Gold Steps</span></li>
@@ -2993,7 +3385,12 @@
       <li id="set-su324"><time datetime="2026-07-02T20:15">20:15 – 21:20</time> <span>KennyHoopla</span></li>
       <li id="set-su325"><time datetime="2026-07-02T22:15">22:15 – 23:45</time> <span>All Time Low</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su326"><time datetime="2026-07-02T12:30">12:30 – 13:15</time> <span>Palm Ghosts</span></li>
       <li id="set-su327"><time datetime="2026-07-02T14:00">14:00 – 14:45</time> <span>Outronaut</span></li>
@@ -3002,7 +3399,12 @@
       <li id="set-su330"><time datetime="2026-07-02T19:30">19:30 – 20:35</time> <span>Spin Doctors</span></li>
       <li id="set-su331"><time datetime="2026-07-02T21:30">21:30 – 23:00</time> <span>Gin Blossoms</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su332"><time datetime="2026-07-02T12:00">12:00 – 13:05</time> <span>Marcya Danielle</span></li>
       <li id="set-su333"><time datetime="2026-07-02T13:45">13:45 – 14:50</time> <span>Paul Spencer Band</span></li>
@@ -3010,26 +3412,51 @@
       <li id="set-su335"><time datetime="2026-07-02T17:30">17:30 – 18:35</time> <span>The Group</span></li>
       <li id="set-su336"><time datetime="2026-07-02T19:30">19:30 – 20:35</time> <span>The Group</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su337"><time datetime="2026-07-02T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su338"><time datetime="2026-07-02T16:00">16:00 – 17:05</time> <span>Spin Doctors</span></li>
       <li id="set-su339"><time datetime="2026-07-02T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-07-03">
+    <summary>
     <h4>Friday, July 3</h4>
+    <span class="n">53 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su340"><time datetime="2026-07-03T18:55">18:55 – 19:35</time> <span>Emei</span></li>
       <li id="set-su341"><time datetime="2026-07-03T19:45">19:45 – 20:50</time> <span>Noah Cyrus</span></li>
       <li id="set-su342"><time datetime="2026-07-03T21:15">21:15 – 23:20</time> <span>Alex Warren</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su343"><time datetime="2026-07-03T17:30">17:30 – 18:35</time> <span>DJ Splackavelli</span></li>
       <li id="set-su344"><time datetime="2026-07-03T19:15">19:15 – 20:20</time> <span>Stephen Marley</span></li>
       <li id="set-su345"><time datetime="2026-07-03T21:00">21:00 – 22:30</time> <span>Buju Banton</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su346"><time datetime="2026-07-03T13:00">13:00 – 13:45</time> <span>Sarah Fierek</span></li>
       <li id="set-su347"><time datetime="2026-07-03T14:30">14:30 – 15:20</time> <span>V-Funk</span></li>
@@ -3038,7 +3465,12 @@
       <li id="set-su350"><time datetime="2026-07-03T20:00">20:00 – 21:05</time> <span>DJ Jazzy Jeff</span></li>
       <li id="set-su351"><time datetime="2026-07-03T22:00">22:00 – 23:30</time> <span>Rev Run</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su352"><time datetime="2026-07-03T12:30">12:30 – 13:15</time> <span>Social Cig</span></li>
       <li id="set-su353"><time datetime="2026-07-03T14:00">14:00 – 14:50</time> <span>Easy Honey</span></li>
@@ -3047,7 +3479,12 @@
       <li id="set-su356"><time datetime="2026-07-03T19:30">19:30 – 20:35</time> <span>Ax And The Hatchetmen</span></li>
       <li id="set-su357"><time datetime="2026-07-03T21:30">21:30 – 23:05</time> <span>Spoon</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su358"><time datetime="2026-07-03T12:30">12:30 – 13:15</time> <span>Fellow Travelers</span></li>
       <li id="set-su359"><time datetime="2026-07-03T14:00">14:00 – 14:50</time> <span>Lost Orange Cat</span></li>
@@ -3057,7 +3494,12 @@
       <li id="set-su363"><time datetime="2026-07-03T20:30">20:30 – 21:35</time> <span>Chase McDaniel</span></li>
       <li id="set-su364"><time datetime="2026-07-03T22:30">22:30 – 00:00</time> <span>Whiskey Myers</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su365"><time datetime="2026-07-03T12:45">12:45 – 13:35</time> <span>wht.rrbt.obj</span></li>
       <li id="set-su366"><time datetime="2026-07-03T14:00">14:00 – 14:50</time> <span>Lunde</span></li>
@@ -3067,7 +3509,12 @@
       <li id="set-su370"><time datetime="2026-07-03T19:00">19:00 – 20:05</time> <span>Neal Francis</span></li>
       <li id="set-su371"><time datetime="2026-07-03T21:00">21:00 – 00:00</time> <span>BG Good</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su372"><time datetime="2026-07-03T12:45">12:45 – 13:35</time> <span>Hanna Simone</span></li>
       <li id="set-su373"><time datetime="2026-07-03T14:30">14:30 – 15:20</time> <span>Manny Torres</span></li>
@@ -3076,7 +3523,12 @@
       <li id="set-su376"><time datetime="2026-07-03T20:15">20:15 – 21:20</time> <span>DJay Mando</span></li>
       <li id="set-su377"><time datetime="2026-07-03T22:15">22:15 – 23:45</time> <span>Flo Rida</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su378"><time datetime="2026-07-03T12:30">12:30 – 13:15</time> <span>Bob Mittnacht &amp; The Crowning Glories</span></li>
       <li id="set-su379"><time datetime="2026-07-03T14:00">14:00 – 14:50</time> <span>Julianna Joy</span></li>
@@ -3085,7 +3537,12 @@
       <li id="set-su382"><time datetime="2026-07-03T19:30">19:30 – 20:35</time> <span>St. Paul And The Broken Bones</span></li>
       <li id="set-su383"><time datetime="2026-07-03T21:30">21:30 – 23:00</time> <span>Gene Simmons Band</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su384"><time datetime="2026-07-03T12:00">12:00 – 13:05</time> <span>Suzanne Grzanna</span></li>
       <li id="set-su385"><time datetime="2026-07-03T13:45">13:45 – 14:55</time> <span>The Kal Bergendahl Project</span></li>
@@ -3093,15 +3550,30 @@
       <li id="set-su387"><time datetime="2026-07-03T17:30">17:30 – 18:35</time> <span>Pierre &#39;Mr. Untouchable&#39; Lee</span></li>
       <li id="set-su388"><time datetime="2026-07-03T19:30">19:30 – 20:35</time> <span>Pierre &#39;Mr. Untouchable&#39; Lee</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su389"><time datetime="2026-07-03T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su390"><time datetime="2026-07-03T14:00">14:00 – 15:05</time> <span>St. Paul And The Broken Bones</span></li>
       <li id="set-su391"><time datetime="2026-07-03T16:00">16:00 – 17:05</time> <span>Spoon</span></li>
       <li id="set-su392"><time datetime="2026-07-03T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-07-04">
+    <summary>
     <h4>Saturday, July 4</h4>
+    <span class="n">55 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam Amphitheater</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su393"><time datetime="2026-07-04T16:30">16:30 – 16:50</time> <span>Sunny Black</span></li>
       <li id="set-su394"><time datetime="2026-07-04T17:00">17:00 – 17:20</time> <span>Ethan Burdick</span></li>
@@ -3109,13 +3581,23 @@
       <li id="set-su396"><time datetime="2026-07-04T18:45">18:45 – 19:35</time> <span>Tyler Hubbard</span></li>
       <li id="set-su397"><time datetime="2026-07-04T20:00">20:00 – 21:20</time> <span>Jelly Roll</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>BMO Pavilion</h5>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su398"><time datetime="2026-07-04T17:30">17:30 – 18:35</time> <span>Palmer Anthony</span></li>
       <li id="set-su399"><time datetime="2026-07-04T19:15">19:15 – 20:20</time> <span>Preston Cooper</span></li>
       <li id="set-su400"><time datetime="2026-07-04T22:00">22:00 – 23:30</time> <span>Sam Barber</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Big Backyard</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su401"><time datetime="2026-07-04T13:00">13:00 – 13:45</time> <span>BERMS.</span></li>
       <li id="set-su402"><time datetime="2026-07-04T14:30">14:30 – 15:20</time> <span>Louie &amp; The Flashbombs</span></li>
@@ -3124,7 +3606,12 @@
       <li id="set-su405"><time datetime="2026-07-04T20:00">20:00 – 21:05</time> <span>John Vincent III</span></li>
       <li id="set-su406"><time datetime="2026-07-04T22:00">22:00 – 23:30</time> <span>Jonah Kagen</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Generac Power Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su407"><time datetime="2026-07-04T12:30">12:30 – 13:20</time> <span>Oh Geeez, Not Again</span></li>
       <li id="set-su408"><time datetime="2026-07-04T14:00">14:00 – 14:45</time> <span>Ur Mom</span></li>
@@ -3133,7 +3620,12 @@
       <li id="set-su411"><time datetime="2026-07-04T19:30">19:30 – 20:35</time> <span>The Jayhawks</span></li>
       <li id="set-su412"><time datetime="2026-07-04T22:00">22:00 – 23:30</time> <span>BoDeans</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Miller Lite Oasis</h5>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su413"><time datetime="2026-07-04T12:15">12:15 – 13:20</time> <span>&quot;Horizon&quot; The Popular Music Group Of Navy Band Great Lakes</span></li>
       <li id="set-su414"><time datetime="2026-07-04T13:45">13:45 – 14:35</time> <span>Flatwounds</span></li>
@@ -3143,7 +3635,12 @@
       <li id="set-su418"><time datetime="2026-07-04T20:30">20:30 – 21:35</time> <span>Sunami</span></li>
       <li id="set-su419"><time datetime="2026-07-04T22:30">22:30 – 00:00</time> <span>Kerry King</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Aurora Pavilion</h5>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su420"><time datetime="2026-07-04T12:45">12:45 – 13:50</time> <span>Rockonsin: Runner Up</span></li>
       <li id="set-su421"><time datetime="2026-07-04T14:00">14:00 – 15:05</time> <span>Rockonsin: Winner</span></li>
@@ -3153,7 +3650,12 @@
       <li id="set-su425"><time datetime="2026-07-04T19:00">19:00 – 20:05</time> <span>Baha Men</span></li>
       <li id="set-su426"><time datetime="2026-07-04T21:00">21:00 – 22:30</time> <span>Sad Boy Saturday</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>T-Mobile Stage</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su427"><time datetime="2026-07-04T12:45">12:45 – 13:30</time> <span>The Last Bees</span></li>
       <li id="set-su428"><time datetime="2026-07-04T14:30">14:30 – 15:20</time> <span>Known Moons</span></li>
@@ -3162,7 +3664,12 @@
       <li id="set-su431"><time datetime="2026-07-04T20:15">20:15 – 21:20</time> <span>Joywave</span></li>
       <li id="set-su432"><time datetime="2026-07-04T22:15">22:15 – 23:45</time> <span>The Temper Trap</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Uline Warehouse</h5>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su433"><time datetime="2026-07-04T12:30">12:30 – 13:20</time> <span>Victor Jones</span></li>
       <li id="set-su434"><time datetime="2026-07-04T14:00">14:00 – 14:45</time> <span>Porcupine</span></li>
@@ -3171,7 +3678,12 @@
       <li id="set-su437"><time datetime="2026-07-04T19:30">19:30 – 20:35</time> <span>Mindi Abair</span></li>
       <li id="set-su438"><time datetime="2026-07-04T22:00">22:00 – 23:30</time> <span>Straight No Chaser</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>Summerville</h5>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su439"><time datetime="2026-07-04T12:00">12:00 – 13:05</time> <span>Frogwater</span></li>
       <li id="set-su440"><time datetime="2026-07-04T13:45">13:45 – 14:50</time> <span>Joe Wray</span></li>
@@ -3179,13 +3691,20 @@
       <li id="set-su442"><time datetime="2026-07-04T17:30">17:30 – 18:35</time> <span>Dorsten</span></li>
       <li id="set-su443"><time datetime="2026-07-04T19:30">19:30 – 20:35</time> <span>Dorsten</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h5>AmFam House</h5>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-su444"><time datetime="2026-07-04T12:00">12:00 – 13:05</time> <span>DJay Mando</span></li>
       <li id="set-su445"><time datetime="2026-07-04T14:00">14:00 – 15:05</time> <span>Soul Asylum</span></li>
       <li id="set-su446"><time datetime="2026-07-04T16:00">16:00 – 17:05</time> <span>The Temper Trap</span></li>
       <li id="set-su447"><time datetime="2026-07-04T18:00">18:00 – 19:05</time> <span>DJay Mando</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -3202,20 +3721,20 @@
       <li><a class="act" href="/artists/abby-moeller/">Abby Moeller</a> <span class="slots">Weekend 2 · Thu, Jun 25 · Aurora Pavilion · <a href="#set-su169">16:30</a></span></li>
       <li><a class="act" href="/artists/adam-warner/">Adam Warner</a> <span class="slots">Weekend 3 · Fri, Jul 3 · Miller Lite Oasis · <a href="#set-su362">18:30</a></span></li>
       <li><a class="act" href="/artists/adrien-nunez/">Adrien Nunez</a> <span class="slots">Weekend 1 · Fri, Jun 19 · Big Backyard · <a href="#set-su56">20:00</a></span></li>
-      <li><a class="act" href="/artists/alannah-mccready/">Alannah McCready</a> <span class="slots">Weekend 2 · Sat, Jun 27 · BMO Pavilion · <a href="#set-su241">18:30</a></span></li>
-      <li><a class="act" href="/artists/aldo-nova/">Aldo Nova</a> <span class="slots">Weekend 1 · Fri, Jun 19 · BMO Pavilion · <a href="#set-su50">19:15</a></span></li>
-      <li><a class="act" href="/artists/alejandro-escovedo/">Alejandro Escovedo</a> <span class="slots">Weekend 1 · Thu, Jun 18 · Aurora Pavilion · <a href="#set-su26">19:00</a></span></li>
-      <li><a class="act" href="/artists/alex-sampson/">Alex Sampson</a> <span class="slots">Weekend 2 · Fri, Jun 26 · BMO Pavilion · <a href="#set-su195">17:30</a></span></li>
-      <li><a class="act" href="/artists/alex-warren/">Alex Warren</a> <span class="slots">Weekend 3 · Fri, Jul 3 · AmFam Amphitheater · <a href="#set-su342">21:15</a></span></li>
-      <li><a class="act" href="/artists/all-time-low/">All Time Low</a> <span class="slots">Weekend 3 · Thu, Jul 2 · T-Mobile Stage · <a href="#set-su325">22:15</a></span></li>
-      <li><a class="act" href="/artists/alley-eyes/">Alley Eyes</a> <span class="slots">Weekend 2 · Sat, Jun 27 · Big Backyard · <a href="#set-su244">12:00</a></span></li>
-      <li><a class="act" href="/artists/allison-mahal/">Allison Mahal</a> <span class="slots">Weekend 2 · Fri, Jun 26 · Summerville · <a href="#set-su229">12:00</a></span></li>
-      <li><a class="act" href="/artists/altered-by-mom/">Altered By Mom</a> <span class="slots">Weekend 1 · Sat, Jun 20 · Aurora Pavilion · <a href="#set-su121">16:30</a></span></li>
-      <li><a class="act" href="/artists/alyssia-dominguez/">Alyssia Dominguez</a> <span class="slots">Weekend 2 · Sat, Jun 27 · BMO Pavilion · <a href="#set-su240">17:00</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 384 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/alannah-mccready/">Alannah McCready</a> <span class="slots">Weekend 2 · Sat, Jun 27 · BMO Pavilion · <a href="#set-su241">18:30</a></span></li>
+        <li><a class="act" href="/artists/aldo-nova/">Aldo Nova</a> <span class="slots">Weekend 1 · Fri, Jun 19 · BMO Pavilion · <a href="#set-su50">19:15</a></span></li>
+        <li><a class="act" href="/artists/alejandro-escovedo/">Alejandro Escovedo</a> <span class="slots">Weekend 1 · Thu, Jun 18 · Aurora Pavilion · <a href="#set-su26">19:00</a></span></li>
+        <li><a class="act" href="/artists/alex-sampson/">Alex Sampson</a> <span class="slots">Weekend 2 · Fri, Jun 26 · BMO Pavilion · <a href="#set-su195">17:30</a></span></li>
+        <li><a class="act" href="/artists/alex-warren/">Alex Warren</a> <span class="slots">Weekend 3 · Fri, Jul 3 · AmFam Amphitheater · <a href="#set-su342">21:15</a></span></li>
+        <li><a class="act" href="/artists/all-time-low/">All Time Low</a> <span class="slots">Weekend 3 · Thu, Jul 2 · T-Mobile Stage · <a href="#set-su325">22:15</a></span></li>
+        <li><a class="act" href="/artists/alley-eyes/">Alley Eyes</a> <span class="slots">Weekend 2 · Sat, Jun 27 · Big Backyard · <a href="#set-su244">12:00</a></span></li>
+        <li><a class="act" href="/artists/allison-mahal/">Allison Mahal</a> <span class="slots">Weekend 2 · Fri, Jun 26 · Summerville · <a href="#set-su229">12:00</a></span></li>
+        <li><a class="act" href="/artists/altered-by-mom/">Altered By Mom</a> <span class="slots">Weekend 1 · Sat, Jun 20 · Aurora Pavilion · <a href="#set-su121">16:30</a></span></li>
+        <li><a class="act" href="/artists/alyssia-dominguez/">Alyssia Dominguez</a> <span class="slots">Weekend 2 · Sat, Jun 27 · BMO Pavilion · <a href="#set-su240">17:00</a></span></li>
         <li><a class="act" href="/artists/american-progress/">American Progress</a> <span class="slots">Weekend 1 · Sat, Jun 20 · Miller Lite Oasis · <a href="#set-su114">14:45</a></span></li>
         <li><a class="act" href="/artists/amy-lowe-and-king-katz/">Amy Lowe &amp; King Katz</a> <span class="slots">Weekend 1 · Fri, Jun 19 · T-Mobile Stage · <a href="#set-su76">12:45</a></span></li>
         <li><a class="act" href="/artists/amyl-and-the-sniffers/">Amyl and the Sniffers</a> <span class="slots">Weekend 1 · Fri, Jun 19 · Miller Lite Oasis · <a href="#set-su69">22:30</a></span></li>
@@ -3591,6 +4110,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/bad-boy/">Bad Boy</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2013, 2014, 2019, 2021, 2022, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/bobby-friss/">Bobby Friss</a><span class="yrs">8 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who">O.A.R.<span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2013, 2014, 2016, 2018, 2021, 2024"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/third-eye-blind/">Third Eye Blind</a><span class="yrs">7 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2015, 2017, 2019, 2022, 2025"><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/willy-porter/">Willy Porter</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2015, 2019, 2021, 2023, 2025"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/de-la-buena/">De La Buena</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2014, 2019, 2021, 2022, 2024"><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
@@ -3598,6 +4121,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/left-on-sunset/">Left On Sunset</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2014, 2019, 2021, 2022, 2023"><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/rhythm-kings/">Rhythm Kings</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2013, 2014, 2019, 2021, 2023"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -3608,6 +4132,10 @@
       <li><strong>BMO Pavilion</strong> · Lakeside · covered pavilion<br><span class="counts">Thu, Jun 18: 2 · Fri, Jun 19: 3 · Sat, Jun 20: 3 · Thu, Jun 25: 3 · Fri, Jun 26: 3 · Sat, Jun 27: 4 · Thu, Jul 2: 3 · Fri, Jul 3: 3 · Sat, Jul 4: 3</span></li>
       <li><strong>Big Backyard</strong> · Briggs &amp; Stratton Big Backyard · indie + singer-songwriter<br><span class="counts">Thu, Jun 18: 6 · Fri, Jun 19: 6 · Sat, Jun 20: 6 · Thu, Jun 25: 4 · Fri, Jun 26: 4 · Sat, Jun 27: 7 · Thu, Jul 2: 6 · Fri, Jul 3: 6 · Sat, Jul 4: 6</span></li>
       <li><strong>Generac Power Stage</strong> · Mid-grounds · rock + alt<br><span class="counts">Thu, Jun 18: 5 · Fri, Jun 19: 6 · Sat, Jun 20: 6 · Thu, Jun 25: 4 · Fri, Jun 26: 4 · Sat, Jun 27: 5 · Thu, Jul 2: 6 · Fri, Jul 3: 6 · Sat, Jul 4: 6</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 6 stages</summary>
+    <ul class="stagelist">
       <li><strong>Miller Lite Oasis</strong> · West · punk, ska, heavy<br><span class="counts">Thu, Jun 18: 6 · Fri, Jun 19: 6 · Sat, Jun 20: 6 · Thu, Jun 25: 6 · Fri, Jun 26: 6 · Sat, Jun 27: 6 · Thu, Jul 2: 6 · Fri, Jul 3: 7 · Sat, Jul 4: 7</span></li>
       <li><strong>Aurora Pavilion</strong> · North · world, jazz, local showcase<br><span class="counts">Thu, Jun 18: 4 · Fri, Jun 19: 6 · Sat, Jun 20: 6 · Thu, Jun 25: 4 · Fri, Jun 26: 4 · Sat, Jun 27: 7 · Thu, Jul 2: 6 · Fri, Jul 3: 7 · Sat, Jul 4: 7</span></li>
       <li><strong>T-Mobile Stage</strong> · North · pop + hip-hop<br><span class="counts">Thu, Jun 18: 5 · Fri, Jun 19: 6 · Sat, Jun 20: 6 · Thu, Jun 25: 5 · Fri, Jun 26: 4 · Sat, Jun 27: 6 · Thu, Jul 2: 6 · Fri, Jul 3: 6 · Sat, Jul 4: 6</span></li>
@@ -3615,6 +4143,7 @@
       <li><strong>Summerville</strong> · Johnsonville Summerville · beer garden, repeat sets<br><span class="counts">Thu, Jun 18: 5 · Fri, Jun 19: 5 · Sat, Jun 20: 5 · Thu, Jun 25: 5 · Fri, Jun 26: 5 · Sat, Jun 27: 5 · Thu, Jul 2: 5 · Fri, Jul 3: 5 · Sat, Jul 4: 5</span></li>
       <li><strong>AmFam House</strong> · American Family Insurance House Stage · acoustic sessions<br><span class="counts">Thu, Jun 18: 4 · Fri, Jun 19: 5 · Sat, Jun 20: 4 · Thu, Jun 25: 4 · Fri, Jun 26: 4 · Sat, Jun 27: 4 · Thu, Jul 2: 3 · Fri, Jul 3: 4 · Sat, Jul 4: 4</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -3694,6 +4223,10 @@
       <li style="--c:#e85d2e"><a href="/f/edc-lv-2026/">EDC Las Vegas 2026</a><span>May 15–17, 2026</span><span>Las Vegas Motor Speedway</span></li>
       <li style="--c:#f472b6"><a href="/f/lollapalooza-2026/">Lollapalooza 2026</a><span>Jul 30 – Aug 2, 2026</span><span>Grant Park</span></li>
       <li style="--c:#E51D1D"><a href="/f/hard-summer-2026/">HARD Summer 2026</a><span>Aug 1–2, 2026</span><span>Hollywood Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#22c55e"><a href="/f/outside-lands-2026/">Outside Lands 2026</a><span>Aug 7–9, 2026</span><span>Golden Gate Park</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
       <li style="--c:#38bdf8"><a href="/f/ultra-miami-2026/">Ultra Miami 2026</a><span>Mar 27–29, 2026</span><span>Bayfront Park</span></li>
@@ -3708,6 +4241,7 @@
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -3725,6 +4259,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
