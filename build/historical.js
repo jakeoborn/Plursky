@@ -585,7 +585,7 @@ function _HistCareer({
       className: "hist-pass-claim"
     }, "festival years, 2016 to 2025")), React.createElement("div", {
       className: "hist-stamps"
-    }, [["EDC Las Vegas", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Tomorrowland", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => React.createElement("div", {
+    }, [["EDC Mexico", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Coachella", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => React.createElement("div", {
       key: y,
       className: "hist-stamp-cell"
     }, React.createElement("span", {
@@ -732,6 +732,21 @@ function _HistSawFirst({
   }, React.createElement("span", null, React.createElement("b", null, "Who did you see first?"), React.createElement("span", {
     className: "np-mono"
   }, ids.length ? `Artists you caught early · ${ids.length === 1 ? "your year is" : `your ${ids.length} years are`} picked` : "Pick your festivals, see who you caught early")), React.createElement("span", {
+    "aria-hidden": "true"
+  }, "→")), React.createElement("a", {
+    "data-birthday": true,
+    className: "hist-orow",
+    href: `${native ? "https://plursky.com" : ""}/birthday/`,
+    ...(native ? {
+      target: "_blank",
+      rel: "noopener"
+    } : {}),
+    style: {
+      textDecoration: "none"
+    }
+  }, React.createElement("span", null, React.createElement("b", null, "Who played on your birthday?"), React.createElement("span", {
+    className: "np-mono"
+  }, "Pick a date, see who closed the stages")), React.createElement("span", {
     "aria-hidden": "true"
   }, "→")));
 }

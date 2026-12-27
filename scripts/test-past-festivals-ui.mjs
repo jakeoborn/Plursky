@@ -132,8 +132,22 @@ try {
     // The empty passport shows a sample of what it becomes, marked as one and
     // hidden from screen readers, and never as the user's own years.
     ok(await page.locator('[data-career="empty"] .hist-pass-sample[aria-hidden="true"] .hist-stamp').count() === 3, "the empty passport shows no sample stamps");
+    // A one-word festival name stays on one line, on a stamp of either size.
+    const broken = await page.evaluate(() => {
+      const names = [...document.querySelectorAll(".hist-pass-sample .hist-stamp-f")];
+      const real = document.createElement("div");
+      real.className = "hist-stamps";
+      real.innerHTML = '<div class="hist-stamp-cell"><span class="hist-stamp"><span class="hist-stamp-f">Tomorrowland</span></span></div>';
+      document.querySelector('[data-career="empty"]').append(real);
+      const lines = n => { const r = document.createRange(); r.selectNodeContents(n); return new Set([...r.getClientRects()].map(b => Math.round(b.top))).size; };
+      const bad = [...names, real.querySelector(".hist-stamp-f")].filter(n => !/\s/.test(n.textContent.trim()) && lines(n) > 1).map(n => n.textContent);
+      real.remove();
+      return bad;
+    });
+    ok(broken.length === 0, `a passport stamp breaks a festival name inside a word: ${broken.join(", ")}`);
     ok(await page.locator('[data-career="empty"]').getByText("A sample. Yours fills in from your own photos.", { exact: true }).count() === 1, "the sample passport is not captioned as a sample");
     ok(await page.locator('[data-career="empty"] button.hist-stamp, [data-career="empty"] [data-career-year]').count() === 0, "a sample stamp reads as one of the user's years");
+    ok(await page.locator("a[data-birthday]").getAttribute("href") === "/birthday/", "the way into Who played on your birthday? is missing");
     ok(await page.locator("a[data-saw-first]").getAttribute("href") === "/first/", "with no career, the way into Who did you see first? is not the plain page");
     ok(await page.locator(".hist-tile.is-mine").count() === 0, "a tile says you were there with no career");
     // search narrows the grid to matching festivals, and clears back to all
