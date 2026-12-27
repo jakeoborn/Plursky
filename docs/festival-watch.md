@@ -107,6 +107,10 @@ watch on does not flood anyone.
 
 Some official lineup pages (Primavera Sound, Sziget, Lollapalooza Argentina and India, Kappa FuturFestival, Parookaville, Mysteryland, ILESONIQ) send an empty page and fill the lineup in with JavaScript, so a plain read finds no names; until 2026-12-24 the watch missed lineups those festivals had already announced. When a plain read finds fewer than 3 known artists, the watch now opens the page once in headless Chromium (the runner's own Google Chrome driven by playwright-core, installed in the workflow outside the repo's dependencies) and reads the rendered page if it shows more names. The first rendered read of a page is a first read ("already there"), never an announcement. If the browser can't be installed or a page won't render, the plain read stands. A page last read rendered that then gives almost no names counts as a failed read: the last good one is kept, so names added in between are still reported.
 
+## Lineups printed as a picture
+
+Lights All Night, VELD, Ubbi Dubbi, Movement and several Lollapaloozas publish the bill, and sometimes the set times, as an image, so the page holds no names to read. The watch keeps the file names of lineup, poster and set-times images on each page it reads, and reports `poster-new` when one it has not seen goes up. One image in several sizes counts once, and an image that comes back is not news. A site whose file names say nothing ("FEED.avif") has `"everyImage": true` in `data/watch/sources.json`, which keeps all of its images. A person still reads the picture: the watch only says that there is one.
+
 ## Cadence
 
 Runs hourly; each edition is read only when due:

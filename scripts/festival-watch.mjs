@@ -36,7 +36,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { freshFetch } from "./lib/fresh-fetch.mjs";
-import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, knownHits, hitsNotInActs, actsOnPage, READER, T } from "./lib/festival-watch.mjs";
+import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, knownHits, hitsNotInActs, actsOnPage, posterImages, READER, T } from "./lib/festival-watch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
@@ -106,12 +106,13 @@ export async function closeBrowser() { const b = await browserP; if (b) await b.
 async function rendered(url) {
   const b = await browser();
   if (!b) return null;
-  const page = await b.newPage({ userAgent: UA });
+  let page = null;
   try {
+    page = await b.newPage({ userAgent: UA }); // throws too if the browser has died: the plain read stands
     await page.goto(url, { waitUntil: "networkidle", timeout: 25000 }).catch(() => {});
     await page.waitForTimeout(2000);
     return await page.content();
-  } catch { return null; } finally { await page.close().catch(() => {}); }
+  } catch { return null; } finally { await page?.close().catch(() => {}); }
 }
 
 // Hosts run in parallel, pages on one host in order.
@@ -210,10 +211,13 @@ async function run(eds, index, state, nowMs, all) {
       state.pages[key] = { ...(prev || {}), lastStatus: r.status || r.error, failedAt: new Date(nowMs).toISOString(), fails: (prev?.fails || 0) + 1 };
       continue;
     }
-    let cur = pageSignal(r.html, index, years);
+    const every = !!sources[ed.id]?.everyImage;
+    let cur = pageSignal(r.html, index, years, every);
     if (r.renderedHtml) {
-      const r2 = pageSignal(r.renderedHtml, index, years);
+      const r2 = pageSignal(r.renderedHtml, index, years, every);
+      const posters = [...new Set([...cur.posters, ...r2.posters])];
       if (r2.hits.length > cur.hits.length) { cur = { ...r2, rendered: true }; r.html = r.renderedHtml; }
+      cur.posters = posters; cur.pictured = true; // the pictures a browser adds are in too
     }
     if (lostRender(prev, cur)) {
       state.pages[key] = { ...prev, lastStatus: "not rendered", failedAt: new Date(nowMs).toISOString(), fails: (prev.fails || 0) + 1 };
@@ -235,6 +239,9 @@ async function run(eds, index, state, nowMs, all) {
         events.push({ edition: ed.id, name: ed.name, type: "insomniac-set-times", url, sets: sets.length, firstSight: !before });
       cur.insomniacLive = sets.length > 0 && v.verdict === "this-edition";
     }
+    // A picture that was up before is not news when it comes back.
+    cur.posters = [...new Set([...cur.posters, ...(prev?.posters || [])])].slice(0, 120);
+    if (prev?.pictured) cur.pictured = true;
     state.pages[key] = { ...cur, lastStatus: 200, readAt: new Date(nowMs).toISOString(), fails: 0 };
   }
   for (const id of checked) state.editions[id] = { checkedAt: new Date(nowMs).toISOString() };
@@ -247,9 +254,10 @@ const LABEL = {
   "lineup-announced": "Lineup announced", "lineup-added": "New names on the lineup", "lineup-dropped": "Acts no longer on the lineup",
   "set-times-published": "Set times published", "set-times-changed": "Set times changed", "insomniac-set-times": "Official set times live (Insomniac pages)",
   "old-lineup-on-page": "Page still shows last edition's lineup", "names-to-check": "May be an act or only a word, please look",
+  "poster-new": "New lineup or set-times image",
 };
 const EDITION = { this: "the page names this edition", other: "the page names another edition or says coming soon", unknown: "the page does not name the edition" };
-export const ALERT_TYPES = new Set(["lineup-announced", "lineup-added", "lineup-dropped", "set-times-published", "set-times-changed", "insomniac-set-times"]);
+export const ALERT_TYPES = new Set(["lineup-announced", "lineup-added", "lineup-dropped", "set-times-published", "set-times-changed", "insomniac-set-times", "poster-new"]);
 export function renderReport(res, nowIso) {
   const alerts = res.events.filter(e => ALERT_TYPES.has(e.type) && !e.firstSight);
   const already = res.events.filter(e => ALERT_TYPES.has(e.type) && e.firstSight);
@@ -777,6 +785,19 @@ async function selfTest() {
     ok("render: a rendered lineup that comes back almost empty is a failed read, rendered or not", lostRender(bill, plain) && lostRender(bill, scrap));
     ok("render: any other read is kept", !lostRender(plain, plain2) && !lostRender(bill, shown2) && !lostRender(scrap, scrap) && !lostRender(bill, { hits: ["A", "B", "C"] }) && !lostRender(null, scrap));
     ok("render: a rendered page that falls back to a plain read is a first read again", comparable(shown, plain2) === null);
+  }
+  {
+    // Real file names, 2026-12-27.
+    const lan = f => `<img src="https://x.imgix.net/2026/09/${f}?w=1024&fm=webp"><img src="https://x.imgix.net/logo.png">`, first = "dac358a4-lan-lineup-day-locals.jpg";
+    const wp = ["", "-225x300", "-768x1024", "-1152x1536", "-scaled"].map(z => `https://veldmusicfestival.com/wp-content/uploads/2026/11/VELD27-LINEUP-3x4-2${z}.png 300w`).join(", ");
+    ok("posters: one picture in several sizes is one picture", posterImages(`<img srcset="${wp}">`).join() === "VELD27-LINEUP-3x4-2.png");
+    ok("posters: an escaped address in a script is read, a logo is not", posterImages('{"img":"https:\\/\\/a.com\\/2026%2FSet-Times_Fri.jpg"} <img src="/img/logo.png">').join() === "Set-Times_Fri.jpg");
+    ok("posters: a site that names its pictures nothing is read in full on request", posterImages('<img src="https://a.com/x/6ae9_FEED.avif">', true).join() === "6ae9_FEED.avif" && !posterImages('<img src="https://a.com/x/6ae9_FEED.avif">').length);
+    const ed0 = { id: "lan-2026", name: "LAN", year: 2026, acts: ["Kaskade"], timed: false, prevLineup: [] }, sig = f => pageSignal(lan(f), index, [2026]);
+    const got = compareSignals(ed0, "u", sig(first), pageSignal(lan(first) + lan("c1-lan-set-times-night1.jpg"), index, [2026]));
+    ok("posters: a set-times picture going up is news", got.length === 1 && got[0].type === "poster-new" && got[0].names.join() === "c1-lan-set-times-night1.jpg" && ALERT_TYPES.has("poster-new"));
+    ok("posters: pictures only a browser shows are not news the first time it reads the page", !compareSignals(ed0, "u", sig(""), { ...sig(first), pictured: true }).length && compareSignals(ed0, "u", { ...sig(""), pictured: true }, { ...sig(first), pictured: true }).length === 1);
+    ok("posters: the same picture, a first read, or a read saved without pictures is not", !compareSignals(ed0, "u", sig(first), sig(first)).length && !compareSignals(ed0, "u", null, sig(first)).length && !compareSignals(ed0, "u", { ...sig(first), posters: undefined }, sig(first)).length);
   }
   console.log(`festival-watch self-test: ${pass}/${pass + fail} (thresholds: announce ${T.announceMin}, added ${T.addedMin}, timetable ${T.timesOn})`);
   process.exit(fail ? 1 : 0);

@@ -275,6 +275,7 @@
   {"id": "crew-ink", "commit": "this change", "what": "Leave and the totem note on the crew card were nearly invisible, and its buttons were small", "guards": ["test:test-crew-membership"]},
   {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]},
   {"id": "watch-js-pages", "commit": "this change", "what": "the festival watch read 0 acts on lineup pages built in JavaScript, so it missed lineups already announced", "guards": ["verify:Festival watch gate"]},
-  {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]}
+  {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]},
+  {"id": "watch-picture-bills", "commit": "this change", "what": "the festival watch could not see a new lineup or set-times poster on festivals that publish the bill as a picture", "guards": ["verify:Festival watch gate"]}
  ]
 }
