@@ -74,9 +74,11 @@ class Simulator:
             "xcrun", "simctl", "location", self.udid, *args, stdin=asyncio.subprocess.DEVNULL)
         try:
             code = await asyncio.wait_for(p.wait(), 30)
-        except asyncio.TimeoutError:
-            p.kill()
-            raise
+        finally:
+            # Stopped halfway: a late "set" must not land after the final "clear".
+            if p.returncode is None:
+                p.kill()
+                await p.wait()
         if code:
             raise RuntimeError(f"simctl location ended with {code}")
 
@@ -227,6 +229,7 @@ async def main():
                 walking.result()
             finally:
                 sending.cancel()
+                await asyncio.wait({sending})
                 with contextlib.suppress(Exception):
                     await asyncio.wait_for(target.clear(), 10)
     finally:
