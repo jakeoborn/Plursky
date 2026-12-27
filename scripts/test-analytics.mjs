@@ -27,13 +27,14 @@ function run(url, { native = false, gpc = false, dnt = null, pref = null } = {})
   const store = new Map(pref ? [['plursky_analytics', pref]] : []);
   const listeners = {};
   const win = {
-    location: { hostname: u.hostname, search: u.search, href: url },
+    location: { hostname: u.hostname, pathname: u.pathname, search: u.search, href: url },
     navigator: { globalPrivacyControl: gpc, doNotTrack: dnt },
     localStorage: { getItem: k => (store.has(k) ? store.get(k) : null) },
     Capacitor: native ? { isNativePlatform: () => true } : undefined,
     addEventListener: (t, fn) => { (listeners[t] ||= []).push(fn); },
     dispatch: (t, detail) => (listeners[t] || []).forEach(fn => fn({ detail })),
     document: {
+      addEventListener: (t, fn) => { (listeners['doc:' + t] ||= []).push(fn); },
       readyState: 'complete',
       createElement: () => ({}),
       head: { appendChild: (el) => { scriptTag = el; } },
@@ -60,7 +61,13 @@ function run(url, { native = false, gpc = false, dnt = null, pref = null } = {})
     win.posthog = { init: (token, cfg) => { initCfg = cfg; initCfg.token = token; cfg.loaded(inst); } };
     scriptTag.onload();
   };
-  return { win, captured, load, get cfg() { return initCfg; }, get tag() { return scriptTag; } };
+  // A tap on something inside a link, the way the browser reports it.
+  const tap = (href, attrs = {}, ev = {}) => {
+    const l = href && new URL(href, url);
+    const a = l && { hostname: l.hostname, pathname: l.pathname, getAttribute: k => attrs[k] ?? null };
+    (listeners['doc:' + (ev.type || 'click')] || []).forEach(fn => fn({ type: 'click', button: 0, ...ev, target: { closest: () => a } }));
+  };
+  return { win, captured, load, tap, taps: () => (listeners['doc:click'] || []).length, get cfg() { return initCfg; }, get tag() { return scriptTag; } };
 }
 
 // Off where it must be off.
@@ -75,6 +82,7 @@ for (const [label, url, opts] of [
   const r = run(url, opts);
   r.win.plurskyTrack('festival_opened', { festival_id: 'x' });
   ok(!r.tag, `${label}: the SDK script must not load`);
+  ok(r.taps() === 0, `${label}: link taps must not be listened for`);
   ok(typeof r.win.plurskyTrack === 'function', `${label}: plurskyTrack must still exist as a no-op`);
 }
 
@@ -113,6 +121,36 @@ for (const e of r.captured) {
   for (const k of ['email', 'obj', 'name', 'displayed_price', 'result']) ok(!(k in p), `${e.event}: property ${k} must be dropped`);
 }
 
+// Link taps: ticket links and the App Store page of this app, nothing else.
+const APP = 'https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&ct=web-fest-x&mt=8';
+const t = run('https://plursky.com/f/edc-lv-2027/');
+t.load();
+t.tap('https://tickets.example/buy?ref=abc', { 'data-plk-ticket': 'official' });
+t.tap(APP);
+t.tap(APP, {}, { type: 'auxclick', button: 1 });
+t.tap(APP, {}, { type: 'auxclick', button: 2 });
+t.tap('https://apps.apple.com/account/subscriptions');
+t.tap('https://apps.apple.com/us/app/other/id1');
+t.tap('https://example.com/tickets');
+t.tap(null);
+ok(JSON.stringify(t.captured.map(e => e.event)) === JSON.stringify(['ticket_link_tapped', 'app_store_link_tapped', 'app_store_link_tapped']),
+  `only ticket and App Store links may be counted, got ${JSON.stringify(t.captured.map(e => e.event))}`);
+const [tk, as] = t.captured.map(e => e.properties);
+ok(tk.source === 'official' && tk.page_type === 'festival' && tk.festival_id === 'edc-lv-2027', 'a ticket tap must carry its kind, page type and festival');
+ok(as.page_type === 'festival' && !('source' in as), 'an App Store tap must carry its page type');
+ok(!/tickets\.example|apps\.apple/.test(JSON.stringify(t.captured)), 'a tap must never carry the address it went to');
+const art = run('https://plursky.com/artists/tiesto/');
+art.load();
+art.tap(APP);
+ok(art.captured[0]?.properties.page_type === 'artist' && art.captured[0].properties.festival_id === null, 'an artist page tap must say so, with no festival');
+
+// Every ticket link carries the mark the counter looks for.
+const gen = readFileSync(path.join(ROOT, 'scripts/gen-festival-pages.mjs'), 'utf8');
+const bare = [...gen.matchAll(/<a [^>]*href="\$\{esc\((?:ticketsUrl|o\.url)\)\}"[^>]*>/g)].filter(m => !m[0].includes('data-plk-ticket'));
+ok(bare.length === 0, `festival pages: ${bare.length} ticket link(s) without data-plk-ticket`);
+ok(/href=\{tmAffiliateUrl\([^>]*data-plk-ticket="ticketmaster"/.test(readFileSync(path.join(ROOT, 'artist.jsx'), 'utf8')), 'artist.jsx: the TICKETS link must carry data-plk-ticket');
+ok(/data-plk-ticket=\{l\.id === "tickets"/.test(readFileSync(path.join(ROOT, 'home.jsx'), 'utf8')), 'home.jsx: the Tickets link must carry data-plk-ticket');
+
 // A preview host opts in for one load and is marked debug.
 const pv = run('https://preview.example/?plursky_analytics=on');
 pv.load();
@@ -139,10 +177,11 @@ for (const f of ['callback.html', 'share.html']) ok(!/analytics\.js/.test(readFi
 ok(/`\.\/analytics\.js\?v=\$\{APP_VER\}`/.test(readFileSync(path.join(ROOT, 'sw.js'), 'utf8')), 'sw.js must precache analytics.js');
 ok(/'analytics\.js'/.test(readFileSync(path.join(ROOT, 'scripts/build.mjs'), 'utf8')), 'build.mjs must copy analytics.js into the iOS bundle');
 ok(/id="posthog"/.test(readFileSync(path.join(ROOT, 'privacy.html'), 'utf8')), 'privacy.html must describe PostHog');
+ok(/taps on ticket links and on links to Plursky in the App Store/.test(readFileSync(path.join(ROOT, 'privacy.html'), 'utf8')), 'privacy.html must say which link taps are counted');
 
 if (fails.length) {
   console.error(`✗ analytics: ${fails.length} of ${checks} checks failed`);
   for (const f of fails) console.error('  - ' + f);
   process.exit(1);
 }
-console.log(`✓ analytics: ${checks} checks (web only, no cookies, URL and property allowlists, five events, every page loads it)`);
+console.log(`✓ analytics: ${checks} checks (web only, no cookies, URL and property allowlists, seven events, every page loads it)`);

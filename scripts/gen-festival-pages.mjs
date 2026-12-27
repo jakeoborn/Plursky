@@ -725,7 +725,7 @@ function ticketsSection(entry, isPast) {
   return `
   <section aria-labelledby="tickets-h">
     <h2 id="tickets-h">Resale tickets</h2>
-    <p>Sold out, or missed the sale? <a href="${esc(href)}" rel="sponsored noopener">Find resale tickets for ${esc(name)} on StubHub</a>. Resale prices are set by sellers and may be above face value. Plursky earns a commission if you buy through this link, at no extra cost to you.</p>
+    <p>Sold out, or missed the sale? <a href="${esc(href)}" rel="sponsored noopener" data-plk-ticket="resale">Find resale tickets for ${esc(name)} on StubHub</a>. Resale prices are set by sellers and may be above face value. Plursky earns a commission if you buy through this link, at no extra cost to you.</p>
   </section>`;
 }
 
@@ -868,8 +868,8 @@ const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); retu
 // looked", never as if they were today's. Nothing when there is none.
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
-  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener">Sold out</a> when we looked</span>`
-  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))} when we looked, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">ticket page</a></span>`;
+  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener" data-plk-ticket="official">Sold out</a> when we looked</span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))} when we looked, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener" data-plk-ticket="official">ticket page</a></span>`;
 // A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
@@ -886,7 +886,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
       ? `<a href="${esc(officialTimes.url)}" rel="noopener">Official set times</a> <span class="sub">Not yet on Plursky</span>`
       : 'Not on Plursky yet'],
     has('map-h') && ['Map', `<a href="#map-h">${plate ? "Plursky's site plate" : "The festival's map"}</a>`],
-    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>${offerLine(offer)}`],
+    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener" data-plk-ticket="official">Official tickets</a>${offerLine(offer)}`],
     facts?.age && ['Ages', `<a href="${esc(facts.age.url)}" rel="noopener">${esc(facts.age.min)}</a>${facts.age.note ? ` <span class="sub">${esc(facts.age.note)}</span>` : ''}${facts.age.alcohol ? ` <span class="sub">${esc(facts.age.alcohol)} to drink</span>` : ''}${factYear(facts.age, cfg)}`],
     facts?.camping && ['Camping', `<a href="${esc(facts.camping.url)}" rel="noopener">${facts.camping.onsite ? 'On site' : 'No camping on site'}</a>${factYear(facts.camping, cfg)}`],
     editions.length && ['Past years', `<a href="#past-h">${yearsN(editions.length)} on Plursky</a>`],
@@ -1299,7 +1299,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
     // The site's read date is shown like every other row's, so the stamp's
     // date (the newest read) is always one a reader can find in this list.
     site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a></li>`,
-    ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener">${esc(ticketsUrl)}</a> (official)</li>`,
+    ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener" data-plk-ticket="official">${esc(ticketsUrl)}</a> (official)</li>`,
     // The lineup's own source. Lineup-only festivals had NO source line at all
     // (III Points listed 218 acts citing nothing); a festival whose set times
     // came from the same page is already cited by the Set times row.
@@ -1660,7 +1660,7 @@ ${stayScript(isPast)}</head>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
-${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
+${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets</a>` : ''}</p>
    </div>
   </div>
  </div>
