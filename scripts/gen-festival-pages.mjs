@@ -1253,10 +1253,10 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     description: desc,
     location: { '@type': 'Place', name: venue, ...(Object.keys(addr).length ? { address: { '@type': 'PostalAddress', ...addr } } : {}) },
-    // Only an image that is ours: the plate, else the site's own share card
-    // (the page's og:image). Card art is official photography and patron maps
+    // Only an image that is ours: the plate, else the festival's own share
+    // card (the page's og:image, scripts/gen-share-cards.mjs). Card art is official photography and patron maps
     // are official art; neither is licensed to us.
-    image: plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/og-card.png`,
+    image: plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/share-cards/${id}.jpg`,
     // performer is emitted ONLY when the names are also visible on the page
     // below — structured data that isn't in the rendered content is a
     // Google structured-data violation.
@@ -1348,11 +1348,11 @@ ${appBannerMeta(festivalCt(id))}
 <meta property="og:title" content="${titleName} — ${titleTail}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
-<meta property="og:image" content="${ORIGIN}/og-card.png">
+<meta property="og:image" content="${ORIGIN}/share-cards/${id}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${titleName} — ${titleTail}">
 <meta name="twitter:description" content="${esc(desc)}">
-<meta name="twitter:image" content="${ORIGIN}/og-card.png">
+<meta name="twitter:image" content="${ORIGIN}/share-cards/${id}.jpg">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">

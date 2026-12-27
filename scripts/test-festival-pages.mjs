@@ -282,9 +282,12 @@ function checkPage(entry, html, { verified }) {
   if (ev) {
     const ORIGIN = 'https://plursky.com';
     // image: always present, and always ours (the plate, else the share card).
-    const ours = plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/og-card.png`;
+    const ours = plate ? `${ORIGIN}/${plate.file}` : `${ORIGIN}/share-cards/${id}.jpg`;
     if (ev.image !== ours) out.push(`JSON-LD image ${ev.image} is not ours (want ${ours})`);
     else if (!existsSync(join(ROOT, ev.image.slice(ORIGIN.length + 1)))) out.push(`JSON-LD image ${ev.image} is not a file in the repo`);
+    // The link preview is the festival's own card.
+    const card = `${ORIGIN}/share-cards/${id}.jpg`;
+    if (html.split(`content="${card}"`).length !== 3 || !existsSync(join(ROOT, 'share-cards', `${id}.jpg`))) out.push(`the link preview is not ${card}`);
     // organizer.url: the festival's own official site, or nothing. Never
     // plursky.com: the organizer is the festival brand, not us.
     const site = cfg.officialEvent && cfg.officialEvent.website;

@@ -7,7 +7,7 @@ Allow: /
 # disallowed here and kept out of sitemap.xml.
 Disallow: /share.html
 
-# plan.html serves per-user festival plans shared by link (#74). It is NOT
+# plan.html and /plan/<festival>/ serve per-user festival plans shared by link (#74). It is NOT
 # disallowed: the page carries <meta name="robots" content="noindex, nofollow">,
 # which a crawler only obeys if it may fetch the page. A Disallow here would
 # hide that tag (a posted link could still be listed as a bare URL) and stop

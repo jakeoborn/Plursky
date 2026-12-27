@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// plan.html, the public page behind a plan-share link (#74 stage 2). Served
+// plan.html and its per-festival copies, the public page behind a plan-share link (#74 stage 2). Served
 // locally with get_public_share stubbed at the network layer (no real
 // Supabase call), it must:
 //   - render exactly the payload's sets, grouped by festival night in the
@@ -42,7 +42,7 @@ try {
   await serverReady(`http://127.0.0.1:${PORT}/plan.html`);
   const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
   const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
-  const open = async (token, reply) => {
+  const open = async (token, reply, at = "/plan/acl-2026/") => {
     const ctx = await browser.newContext({ viewport: { width: 393, height: 844 }, serviceWorkers: "block" });
     await wireVendor(ctx);
     await ctx.clock.install({ time: new Date(NOW) });
@@ -53,7 +53,7 @@ try {
     });
     await ctx.route(/fonts\.(googleapis|gstatic)\.com/, r => r.fulfill({ status: 200, body: "" }));
     const page = await ctx.newPage();
-    await page.goto(`http://127.0.0.1:${PORT}/plan.html?t=${encodeURIComponent(token)}`, { waitUntil: "domcontentloaded" });
+    await page.goto(`http://127.0.0.1:${PORT}${at}?t=${encodeURIComponent(token)}`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("[data-plan-title], [data-plan-ended]", { timeout: 30000 });
     return { ctx, page, calls };
   };
@@ -72,6 +72,11 @@ try {
     check((await page.$eval("meta[name=apple-itunes-app]", e => e.content)) === "app-id=6768888507, affiliate-data=pt=128699342&ct=plan-share", "live: the Smart App Banner carries the plan-share campaign");
     check(!(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)), "live: no horizontal overflow at 393");
     if (process.env.PLAN_SHARE_SHOTS) await page.screenshot({ path: join(process.env.PLAN_SHARE_SHOTS, "plan-page-393.png"), fullPage: true });
+    await ctx.close();
+  }
+  { // links sent before each festival had its own page still open
+    const { ctx, page } = await open(TOK, [row()], "/plan.html");
+    check((await page.$$("[data-plan-set]")).length === 3, "plan.html: a link sent earlier still shows its sets");
     await ctx.close();
   }
   const endedFor = async (label, token, reply, wantCalls) => {
