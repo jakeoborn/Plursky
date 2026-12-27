@@ -246,6 +246,7 @@
   {"id": "untimed-over", "commit": "this change", "what": "after a festival ended its lineup still promised set times", "guards": ["test:test-past-breakages"]},
   {"id": "crew-tab", "commit": "this change", "what": "opening another tab dropped you from your crew", "guards": ["test:test-crew-membership"]},
   {"id": "crew-leave", "commit": "this change", "what": "after Leave the crew kept getting your name and saved sets", "guards": ["test:test-crew-membership"]},
+  {"id": "artist-open-ended", "commit": "this change", "what": "\"Open in Plursky\" on 488 artist pages opened a festival that had ended though the act plays one ahead", "guards": ["test:test-artist-pages"]},
   {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]},
   {"id": "first-forward", "commit": "this change", "what": "Back then Forward on /first/ left a friend's list on screen instead of yours", "guards": ["test:test-saw-first"]},
   {"id": "lineup-fast-scroll", "commit": "this change", "what": "the lineup list ran ahead of your finger: the folding header added its own height to the swipe", "guards": ["test:test-lineup-readability"]},
