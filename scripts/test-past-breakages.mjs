@@ -193,6 +193,13 @@ const CASES = {
     check(/hasn.t published set times/i.test(on.text) && on.text.toLowerCase().includes(on.name.toLowerCase()), "untimed: Today does not list tonight's saved artist");
     check(!/live now|on now/i.test(off.text) && /set times not out yet/i.test(off.text), "untimed: with nothing saved, Today points at an act that is on now");
     check(/STARTS \d/i.test(noon.text) && !/your night is on/i.test(noon.text), "untimed: the night reads as on hours before it opens");
+    // Over, and the times never came: the lineup no longer promises them.
+    const over = await open("lost-lands-2026", { now: "2026-09-25T16:00:00Z" });
+    await over.evaluate(() => { window.ARTISTS = ARTISTS.map(a => ({ ...a, start: "", end: "" })); FESTIVALS_REGISTRY.find(f => f.config.id === "lost-lands-2026").scheduleTBA = true; window._pushNav({ tab: "lineup" }); });
+    await over.waitForTimeout(500);
+    const after = await over.evaluate(() => document.querySelector("[data-sched-tba]")?.innerText || "");
+    check(/no set times/i.test(after) && !/pending|we add set times/i.test(after), `untimed: a week after the festival the lineup says "${after.slice(0, 80)}"`);
+    await over.context().close();
     // A day festival: Governors Ball's Sunday opens before noon, so at 4 PM it is on.
     const day = await open("governors-ball-2026", { now: "2026-06-07T16:00:00-04:00" });
     const early = await day.evaluate(() => ({ night: NOW.night, first: ARTISTS.filter(a => a.day === NOW.night && a.start).map(a => a.start).sort().find(t => t >= "08:00"), starts: tonightStartsAt() }));
