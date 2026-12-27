@@ -21,6 +21,13 @@
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere, so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
  },
  {
+  "id": "dwp-2026:dwp-ride-x-misslee",
+  "printed": "RIDE X MISSLEE",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Joint billing: Misslee is not a known act yet, so it is kept as printed."
+ },
+ {
   "id": "edc-thailand-2026:edcth-siren-th",
   "printed": "Siren (TH)",
   "reason": "parenthetical is not a known set tag",
@@ -2081,13 +2088,6 @@
  {
   "id": "dwp-2023:d1:neon-jungle:1830:misslee-x-nathalie",
   "printed": "Misslee x Nathalie",
-  "reason": "\"x\" billing whose sides are not both known acts",
-  "pending": true,
-  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
- },
- {
-  "id": "dwp-2023:d1:cosmic-station:2350:hbrp-x-east-blake",
-  "printed": "HBRP x East Blake",
   "reason": "\"x\" billing whose sides are not both known acts",
   "pending": true,
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
@@ -7322,6 +7322,34 @@
   "why": "Short name billed at Nocturnal Wonderland 2022 and Lights All Night 2026 (from a press relay of the poster). Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
+  "id": "key:hrt",
+  "printed": "HRT",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:yao",
+  "printed": "YAO",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:kya",
+  "printed": "KYA",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:ltn",
+  "printed": "LTN",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:d-o-d",
   "printed": "D.O.D",
   "reason": "very short name billed at more than one festival brand",
@@ -8034,20 +8062,6 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at Primavera Sound and Sónar 2019 (each on its own official timetable, Sónar's as Ouchhh + Za!: Superstrings). Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
- },
- {
-  "id": "key:ltn",
-  "printed": "LTN",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:kya",
-  "printed": "KYA",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
   "id": "key:aoy",

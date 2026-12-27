@@ -2,15 +2,28 @@
 // DJAKARTA WAREHOUSE PROJECT 2026 — JIExpo Kemayoran · Jakarta, Indonesia
 // Dec 11–13, 2026. Ismaya.
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP-ONLY, OPEN (available: true, scheduleTBA: true; Jake 2026-11-11: switch on the festivals with a full lineup). Set times still TBA. No day split, stages, set
-// times, hours or site map are published, so every act sits unplaced in one
-// TBA bucket.
+// LINEUP-ONLY, OPEN (available: true, scheduleTBA: true; Jake 2026-11-11: switch on the festivals with a full lineup). The festival is
+// over. Every act has its night; no page we may read prints the whole timetable
+// as text, so stages and set times stay empty.
 //
 // SOURCE lineup: dwpfest.com/lineup, read 2026-11-11 — "In alphabetical
 // order", 25 acts, each kept exactly as printed ("Adnan Veron x HBRP",
 // "Axwell B2B Sebastian Ingrosso", "W.w"). Re-read 2026-11-16: 27 acts; the
 // page now also lists ALZENA and NENSHIN (page text as served; the site
-// uppercases every name in CSS), added in their alphabetical places.
+// uppercases every name in CSS), added in their alphabetical places. RE-READ
+// 2026-12-27: the page grew to 66 names. All are here except "Back In The Days"
+// and "Give it to me Harder" (party nights; no source gives their night), and
+// LTN, which it prints twice, is one row.
+// SOURCE nights: eventguide.id 2026/12/11 "Ini Jadwal Lengkapnya" (the acts per
+// day) and lineupscout.com/djakarta-warehouse-project (every act per day), read
+// 2026-12-27. They agree on every act both list. The official page does not list
+// Dipha Barus, nor the VIP Park sets by Bobby Suryadi and Winky Wiryawan:
+// eventguide.id and surabayainside.com/48116 both do. eventguide.id calls Syber
+// Saturday's stage host. ARTBAT and R3hab are two names on the official page and
+// played back to back. lineupscout.com gives a stage and time for 14 acts only,
+// too few for a timetable, so none are used.
+// Local acts no source ties to a profile are marked unlinked. TRISTAN is a
+// "namesake": Dreamstate SoCal 2025 and Primavera Sound 2027 bill another.
 // SOURCE dates: dwpfest.com, read 2026-11-11 — "11 • 12 • 13 DEC 2026
 // JAKARTA, INDONESIA".
 // SOURCE venue: the official pages name only Jakarta. JIExpo Kemayoran is
@@ -39,48 +52,89 @@
     return { ...rest, stage: s[0], start: s[1], end: s[2], day: s[3] ?? act.day,
       bio: "Playing DWP 2026." };
   };
-  const mk = (id, name) => scheduled({
+  const mk = (id, name, day, unlinked) => scheduled({
     id, name, genre: "—", country: "—",
-    stage: null, day: 1, start: "", end: "", tier: 2,
+    stage: null, day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #22d3ee, #0a0f1f)",
-    bio: "Playing Djakarta Warehouse Project 2026. Day, stage and set time " +
-         "are not published yet.",
+    bio: "On the Djakarta Warehouse Project 2026 lineup. We have the night, " +
+         "not the stage or set time.",
     provisional: true,
+    ...(unlinked ? { unlinked } : {}),
   });
 
   const ARTISTS = [
-    mk("dwp-adnan-veron-x-hbrp", "Adnan Veron x HBRP"),
-    mk("dwp-afrojack", "Afrojack"),
-    mk("dwp-agents-of-time", "Agents of Time"),
-    mk("dwp-alok", "Alok"),
-    mk("dwp-alzena", "ALZENA"),
-    mk("dwp-angger-dimas", "Angger Dimas"),
-    mk("dwp-artbat", "ARTBAT"),
-    mk("dwp-axwell-b2b-sebastian-ingrosso", "Axwell B2B Sebastian Ingrosso"),
-    mk("dwp-billy-gillies", "Billy Gillies"),
-    mk("dwp-cosmic-gate", "Cosmic Gate"),
-    mk("dwp-dimension", "Dimension"),
-    mk("dwp-dimitri-vegas", "Dimitri Vegas"),
-    mk("dwp-eli-and-fur", "Eli & Fur"),
-    mk("dwp-ely-oaks", "Ely Oaks"),
-    mk("dwp-gil-glaze", "Gil Glaze"),
-    mk("dwp-halo", "HALO"),
-    mk("dwp-ian-asher", "Ian Asher"),
-    mk("dwp-josiah", "Josiah"),
-    mk("dwp-lilly-palmer", "Lilly Palmer"),
-    mk("dwp-maddix", "Maddix"),
-    mk("dwp-marlo", "Marlo"),
-    mk("dwp-nenshin", "NENSHIN"),
-    mk("dwp-r3hab", "R3hab"),
-    mk("dwp-syber", "Syber"),
-    mk("dwp-tye-turner", "Tye Turner"),
-    mk("dwp-w-w", "W.w"),
-    mk("dwp-whisnu-santika", "Whisnu Santika"),
+    mk("dwp-adnan-veron-x-hbrp", "Adnan Veron x HBRP", 2),
+    mk("dwp-afrojack", "Afrojack", 3),
+    mk("dwp-agents-of-time", "Agents of Time", 1),
+    mk("dwp-alok", "Alok", 2),
+    mk("dwp-alzena", "ALZENA", 2),
+    mk("dwp-angger-dimas", "Angger Dimas", 2),
+    mk("dwp-anton-wirjono-b2b-hogi-wirjono", "ANTON WIRJONO B2B HOGI WIRJONO", 3, true),
+    mk("dwp-aprilia-sky", "APRILIA SKY", 1, true),
+    mk("dwp-aria", "ARIA", 3, true),
+    mk("dwp-aristo-b2b-tanner", "ARISTO B2B TANNER", 1, true),
+    mk("dwp-artbat", "ARTBAT", 1),
+    mk("dwp-axwell-b2b-sebastian-ingrosso", "Axwell B2B Sebastian Ingrosso", 2),
+    mk("dwp-bank", "BANK", 3),
+    mk("dwp-billy-gillies", "Billy Gillies", 2),
+    mk("dwp-bobby-suryadi", "Bobby Suryadi", 2, true),
+    mk("dwp-broertjes", "BROERTJES", 3),
+    mk("dwp-christina-novelli", "Christina Novelli", 1),
+    mk("dwp-cosmic-gate", "Cosmic Gate", 2),
+    mk("dwp-deokeyz", "DEOKEYZ", 1),
+    mk("dwp-devarra", "DEVARRA", 3),
+    mk("dwp-dimension", "Dimension", 1),
+    mk("dwp-dimitri-vegas", "Dimitri Vegas", 1),
+    mk("dwp-dipha-barus", "Dipha Barus", 2),
+    mk("dwp-ditto", "Ditto", 1, true),
+    mk("dwp-downey", "Downey", 1, true),
+    mk("dwp-east-blake", "EAST BLAKE", 2, true),
+    mk("dwp-echobee", "ECHOBEE", 3, true),
+    mk("dwp-eli-and-fur", "Eli & Fur", 3),
+    mk("dwp-ely-oaks", "Ely Oaks", 2),
+    mk("dwp-gil-glaze", "Gil Glaze", 3),
+    mk("dwp-gish", "GISH", 2),
+    mk("dwp-halo", "HALO", 3),
+    mk("dwp-heru", "Heru", 1, true),
+    mk("dwp-hrt", "HRT", 3, true),
+    mk("dwp-ian-asher", "Ian Asher", 3),
+    mk("dwp-jody-mhr", "JODY MHR", 1),
+    mk("dwp-josiah", "Josiah", 2),
+    mk("dwp-karty-b2b-yao", "KARTY B2B YAO", 3),
+    mk("dwp-kya", "KYA", 3),
+    mk("dwp-lilly-palmer", "Lilly Palmer", 3),
+    mk("dwp-ltn", "LTN", 1),
+    mk("dwp-lyonne", "LYONNE", 3, true),
+    mk("dwp-maddix", "Maddix", 2),
+    mk("dwp-mandy", "MANDY", 3),
+    mk("dwp-marlo", "Marlo", 1),
+    mk("dwp-marshall", "MARSHALL", 3, true),
+    mk("dwp-mayo", "Mayo", 1, true),
+    mk("dwp-mezty-mez", "MEZTY MEZ", 1, true),
+    mk("dwp-nathalie", "NATHALIE", 2, true),
+    mk("dwp-nenshin", "NENSHIN", 2),
+    mk("dwp-nikki-frazetta-b2b-nico-cranxx", "NIKKI FRAZETTA B2B NICO CRANXX", 1),
+    mk("dwp-onfaya", "ONFAYA", 1),
+    mk("dwp-oschie", "OSCHIE", 1),
+    mk("dwp-pixiee", "PIXIEE", 2, true),
+    mk("dwp-plastik-funk", "PLASTIK FUNK", 3),
+    mk("dwp-r3hab", "R3hab", 1),
+    mk("dwp-rey-putra", "REY PUTRA", 1),
+    mk("dwp-ride-x-misslee", "RIDE X MISSLEE", 2, true),
+    mk("dwp-sihk-b2b-jourdy-cox", "SIHK B2B JOURDY COX", 1),
+    mk("dwp-six-pratama-b2b-arief-ayip", "SIX PRATAMA B2B ARIEF AYIP", 2),
+    mk("dwp-syber", "Syber", 2),
+    mk("dwp-trance-n-dance", "Trance N Dance", 1, true),
+    mk("dwp-tristan", "TRISTAN", 3, "namesake"),
+    mk("dwp-tye-turner", "Tye Turner", 2),
+    mk("dwp-w-w", "W.w", 3),
+    mk("dwp-whisnu-santika", "Whisnu Santika", 1),
+    mk("dwp-winky-wiryawan", "Winky Wiryawan", 3, true),
   ];
 
   const CONFIG = {
     id: "dwp-2026",
-    lineupSource: { url: "https://dwpfest.com/lineup", observedAt: "2026-11-16", official: true },
+    lineupSource: { url: "https://dwpfest.com/lineup", observedAt: "2026-12-27", official: true },
     name: "Djakarta Warehouse Project 2026",
     shortName: "DWP",
     brand: "Djakarta Warehouse Project",
@@ -101,11 +155,15 @@
     tzAbbr: "WIB",
     utcOffsetHours: 7,
     dayDates: {
-      1: { y: 2026, m: 11, d: 11, name: "Dec 11–13", short: "TBA",
+      1: { y: 2026, m: 11, d: 11, name: "Friday", short: "FRI",
            midnightUtc: Date.UTC(2026, 11, 10, 17, 0, 0) },
+      2: { y: 2026, m: 11, d: 12, name: "Saturday", short: "SAT",
+           midnightUtc: Date.UTC(2026, 11, 11, 17, 0, 0) },
+      3: { y: 2026, m: 11, d: 13, name: "Sunday", short: "SUN",
+           midnightUtc: Date.UTC(2026, 11, 12, 17, 0, 0) },
     },
-    // Computed (NOAA formula) at the gps point for Dec 11; Dec 13 is 05:33 / 18:01.
-    sunTimes: { 1: { rise: "05:32", set: "18:00" } },
+    // Computed (NOAA formula) at the gps point for Dec 11, 12 and 13.
+    sunTimes: { 1: { rise: "05:32", set: "18:00" }, 2: { rise: "05:32", set: "18:00" }, 3: { rise: "05:33", set: "18:01" } },
     gps: { lat: -6.146701, lng: 106.845681, onSiteRadiusMi: 0.4 },
     venue: {
       name: "Jakarta International Expo (JIExpo) Kemayoran",
