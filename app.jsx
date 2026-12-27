@@ -595,7 +595,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
   ];
 
   // Big names with a reviewed photo, for a search that has not started yet.
-  const faces = React.useMemo(() => _onbHeadliners(6, a => !!getPermanentArtistImage(a.name)), []);
+  const faces = useBigNames(6) || [];
 
   return (
     <div data-search style={{
@@ -694,7 +694,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               <section data-search-faces aria-labelledby="search-faces-h" style={{ marginTop: saved.length ? 22 : 0 }}>
                 <h2 id="search-faces-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 20 }}>Big names here</h2>
                 <div className="vx-grid3">
-                  {faces.slice(0, faces.length - faces.length % 3).map(a => <VxFaceTile key={a.id} name={a.name} sub={a.genre} onClick={() => { onSelectArtist(a.id); onClose(); }} />)}
+                  {faces.slice(0, faces.length - faces.length % 3).map(a => <VxFaceTile key={a.id} name={a.name} sub={bigNameGenre(a)} onClick={() => { onSelectArtist(a.id); onClose(); }} />)}
                 </div>
               </section>
             )}

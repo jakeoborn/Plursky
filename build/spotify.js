@@ -79,7 +79,11 @@ function SpotifyScreen({
   var maxCount = topGenres[0]?.count || 1;
   var discoveries = spotifyArtists?.length ? getDiscoveries(spotifyArtists, matched, state.saved, 8) : [];
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
-  var recs = matched.length ? matched : fallback;
+  var bigNames = useBigNames(6);
+  var faces = matched.length || connected && spotifyArtists === null ? [] : bigNames || [];
+  var tiles = faces.length === 6 ? faces : faces.slice(0, 3);
+  var showTiles = tiles.length >= 3;
+  var recs = matched.length ? matched : showTiles || !bigNames ? [] : fallback;
   var handleSaveAll = () => {
     setState(s => ({
       ...s,
@@ -572,7 +576,28 @@ function SpotifyScreen({
       letterSpacing: 1,
       color: "var(--muted)"
     }
-  }, stage.desc.toUpperCase())))), React.createElement("div", {
+  }, stage.desc.toUpperCase())))), showTiles ? React.createElement("section", {
+    "data-music-faces": true,
+    "aria-labelledby": "music-faces-h"
+  }, React.createElement("h2", {
+    id: "music-faces-h",
+    className: "duo-title",
+    style: {
+      margin: "0 0 10px",
+      fontSize: 22
+    }
+  }, "Big names here"), React.createElement("div", {
+    className: tiles.length === 6 ? "vx-mosaic" : "vx-grid3"
+  }, tiles.map((a, i) => React.createElement(VxFaceTile, {
+    key: a.id,
+    big: i === 0 && tiles.length === 6,
+    name: a.name,
+    sub: bigNameGenre(a),
+    onClick: () => setState(s => ({
+      ...s,
+      artist: a.id
+    }))
+  })))) : (recs.length > 0 || connected && spotifyArtists === null) && React.createElement(React.Fragment, null, React.createElement("div", {
     className: "serif",
     style: {
       fontSize: 22,
@@ -587,7 +612,7 @@ function SpotifyScreen({
       color: "var(--muted)",
       marginBottom: 14
     }
-  }, connected && matched.length ? "FROM YOUR SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…" : "HEADLINERS · TAP + TO SAVE"), connected && spotifyArtists === null && React.createElement("div", {
+  }, connected && matched.length ? "FROM YOUR SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…" : "HEADLINERS · TAP + TO SAVE")), connected && spotifyArtists === null && React.createElement("div", {
     style: {
       marginBottom: 14
     }
@@ -17109,26 +17134,9 @@ function RecapStart({
   }, []);
   if (!nights.length) {
     return React.createElement("div", {
-      style: {
-        padding: "40px 0 24px",
-        textAlign: "center"
-      }
-    }, React.createElement("h2", {
-      className: "duo-headline",
-      style: {
-        margin: "0 0 8px"
-      }
-    }, "Nothing to recap yet"), React.createElement("p", {
-      className: "duo-body-s duo-ink2",
-      style: {
-        margin: 0
-      }
-    }, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."), React.createElement("div", {
-      style: {
-        maxWidth: 320,
-        margin: "20px auto 0"
-      }
-    }, React.createElement(FieldButton, {
+      className: "mem-first recap-first",
+      "data-recap-empty": true
+    }, React.createElement("h2", null, "Your recap starts here"), React.createElement("p", null, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."), React.createElement(FieldButton, {
       "data-recap-lineup": true,
       onClick: () => setState(s => ({
         ...s,
@@ -17136,7 +17144,7 @@ function RecapStart({
         artist: null,
         _navStack: []
       }))
-    }, "Open the lineup")));
+    }, "Open the lineup"));
   }
   return React.createElement("div", {
     "data-recap-start": true,

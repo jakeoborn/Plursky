@@ -76,7 +76,13 @@ function SpotifyScreen({ state, setState }) {
     ? getDiscoveries(spotifyArtists, matched, state.saved, 8)
     : [];
   const fallback    = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
-  const recs        = matched.length ? matched : fallback;
+  // No matches yet: the bill's big names, as photos. The plain rows stay for a
+  // lineup with too few reviewed photos to fill the tiles.
+  const bigNames    = useBigNames(6);
+  const faces       = matched.length || (connected && spotifyArtists === null) ? [] : bigNames || [];
+  const tiles       = faces.length === 6 ? faces : faces.slice(0, 3);
+  const showTiles   = tiles.length >= 3;
+  const recs        = matched.length ? matched : showTiles || !bigNames ? [] : fallback;
 
   const handleSaveAll = () => {
     setState(s => ({ ...s, saved: [...new Set([...s.saved, ...matched.map(a => a._realId || a.id)])] }));
@@ -343,12 +349,21 @@ function SpotifyScreen({ state, setState }) {
         )}
 
         {/* ── Artist picks ──────────────────────────────── */}
+        {showTiles ? (
+          <section data-music-faces aria-labelledby="music-faces-h">
+            <h2 id="music-faces-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 22 }}>Big names here</h2>
+            <div className={tiles.length === 6 ? "vx-mosaic" : "vx-grid3"}>
+              {tiles.map((a, i) => <VxFaceTile key={a.id} big={i === 0 && tiles.length === 6} name={a.name} sub={bigNameGenre(a)} onClick={() => setState(s => ({ ...s, artist: a.id }))} />)}
+            </div>
+          </section>
+        ) : (recs.length > 0 || (connected && spotifyArtists === null)) && (<>
         <div className="serif" style={{ fontSize: 22, letterSpacing: -0.3, marginBottom: 3 }}>
           {connected && matched.length ? "Your matches" : connected && spotifyArtists === null ? "Loading your matches" : "Top picks for you"}
         </div>
         <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginBottom: 14 }}>
           {connected && matched.length ? "FROM YOUR SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? (scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…") : "HEADLINERS · TAP + TO SAVE"}
         </div>
+        </>)}
 
         {connected && spotifyArtists === null && (
           <div style={{ marginBottom: 14 }}>
@@ -11757,14 +11772,10 @@ function RecapStart({ state, setState, onDone }) {
   }, []);
   if (!nights.length) {
     return (
-      <div style={{ padding: "40px 0 24px", textAlign: "center" }}>
-        <h2 className="duo-headline" style={{ margin: "0 0 8px" }}>Nothing to recap yet</h2>
-        <p className="duo-body-s duo-ink2" style={{ margin: 0 }}>
-          Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in.
-        </p>
-        <div style={{ maxWidth: 320, margin: "20px auto 0" }}>
-          <FieldButton data-recap-lineup onClick={() => setState(s => ({ ...s, tab: "lineup", artist: null, _navStack: [] }))}>Open the lineup</FieldButton>
-        </div>
+      <div className="mem-first recap-first" data-recap-empty>
+        <h2>Your recap starts here</h2>
+        <p>Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in.</p>
+        <FieldButton data-recap-lineup onClick={() => setState(s => ({ ...s, tab: "lineup", artist: null, _navStack: [] }))}>Open the lineup</FieldButton>
       </div>
     );
   }

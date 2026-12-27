@@ -203,6 +203,27 @@ function usePastEditionIndex() {
   var [res] = useHistorical("index.json");
   return res.status === "ready" ? res.data : null;
 }
+var bigNameGenre = a => /[a-z]/i.test(a.genre || "") ? a.genre : "";
+function useBigNames(n) {
+  var [res] = useHistorical("index.json");
+  var lineup = activeLineup();
+  return React.useMemo(() => {
+    if (res.status === "loading") return null;
+    var led = new Map();
+    for (var e of _histListedEditions(res.data)) for (var t of e.top || []) {
+      var k = t.toLowerCase();
+      led.set(k, (led.get(k) || 0) + 1);
+    }
+    var seen = new Set(),
+      score = a => led.get(a.name.toLowerCase()) || 0;
+    return lineup.filter(a => {
+      var k = String(a.name || "").toLowerCase();
+      if (!k || seen.has(k) || !getPermanentArtistImage(a.name)) return false;
+      seen.add(k);
+      return true;
+    }).sort((a, b) => (b.tier || 0) - (a.tier || 0) || score(b) - score(a)).slice(0, n);
+  }, [res, lineup, n]);
+}
 function openPastEdition(id, before) {
   (window._pushNav || (() => {}))({
     tab: "past",
