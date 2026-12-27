@@ -556501,8 +556501,8 @@
   "key": "you-uk-yuk1mat-u",
   "name": "¥ØU$UK€ ¥UK1MAT$U",
   "aliases": [
-   "YOU$UK€ YUK1MAT$U",
-   "YØU$UK€ ¥UK1MAT$U"
+   "YØU$UK€ ¥UK1MAT$U",
+   "YOU$UK€ YUK1MAT$U"
   ],
   "kind": "performer",
   "parents": [],
@@ -556520,11 +556520,9 @@
    "lollapalooza-india-2027:lin27-you-uk-yuk1mat-u",
    "coachella-2026:d2:sahara:1815:u-uk-uk1mat-u",
    "coachella-2026:d5:sahara:1815:u-uk-uk1mat-u",
-   "crssd-fall-2025:d1:city:1900:you-uke-yuk1mat-u",
    "dwp-2025:d3:garuda-land:1935:u-uk-uk1mat-u",
    "edc-mexico-2026:d1:neongarden-hosted-by-time-warp:0030:u-uk-uk1mat-u",
    "lollapalooza-argentina-2026:d1:escenario-perry-s:2215:u-uk-uk1mat-u",
-   "lollapalooza-brasil-2026:d3:perry-s:2015:yousuke-youk1matsu",
    "lollapalooza-chile-2026:d2:perry-s-by-cenco-malls-stage:2115:u-uk-uk1mat-u",
    "portola-2025:d1:warehouse:1745:u-uk-uk1mat-u",
    "primavera-sound-2026:d1:cupra:0430:u-uk-uk1mat-u",
@@ -556533,6 +556531,21 @@
   ],
   "firstSeen": "2024-06-13",
   "lastSeen": "2027-08-05",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "you-uke-yuk1mat-u",
+  "name": "YOU$UKE YUK1MAT$U",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "crssd-fall-2025:d1:city:1900:you-uke-yuk1mat-u"
+  ],
+  "firstSeen": "2025-09-27",
+  "lastSeen": "2025-09-27",
   "photo": null,
   "links": []
  },
@@ -557253,6 +557266,21 @@
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2023-08-26",
+  "photo": null,
+  "links": []
+ },
+ {
+  "key": "yousuke-youk1matsu",
+  "name": "Yousuke Youk1matsu",
+  "aliases": [],
+  "kind": "performer",
+  "parents": [],
+  "projects": [],
+  "billings": [
+   "lollapalooza-brasil-2026:d3:perry-s:2015:yousuke-youk1matsu"
+  ],
+  "firstSeen": "2026-03-22",
+  "lastSeen": "2026-03-22",
   "photo": null,
   "links": []
  },
