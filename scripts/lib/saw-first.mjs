@@ -142,11 +142,17 @@ function climbingAt(day, acts) {
   }
   return out.sort((a, b) => b.score - a.score || (a.key < b.key ? -1 : 1));
 }
+// Stages are ranked by what was known on that day, so an earlier year's picks
+// never lean on how its acts did later.
+function actsAt(careers, day) {
+  const { setsOf } = stageSets(careers, day);
+  return Object.entries(careers.artists).filter(([, a]) => !a.pending).map(([key, a]) => ({ key, sets: setsOf(a), first: a.b.map(r => r[2]).filter(Boolean).sort()[0] }));
+}
+export const picksOn = (careers, day) => climbingAt(day, actsAt(careers, day));
 export function climbing(careers, asOf) {
-  const { setsOf } = stageSets(careers, asOf), F = careers.festivals;
-  const acts = Object.entries(careers.artists).filter(([, a]) => !a.pending).map(([key, a]) => ({ key, sets: setsOf(a), first: a.b.map(r => r[2]).filter(Boolean).sort()[0] }));
-  const by = new Map(acts.map(a => [a.key, a])), odds = [0, 0];
-  for (const y of ODDS_YEARS) for (const p of climbingAt(`${y}-01-01`, acts)) {
+  const F = careers.festivals;
+  const acts = actsAt(careers, asOf), by = new Map(acts.map(a => [a.key, a])), odds = [0, 0];
+  for (const y of ODDS_YEARS) for (const p of picksOn(careers, `${y}-01-01`)) {
     odds[1]++;
     if (by.get(p.key).sets.some(s => s.date >= `${y}-01-01` && s.date < `${y + ODDS_WITHIN}-01-01` && closedBig(s))) odds[0]++;
   }

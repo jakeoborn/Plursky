@@ -111,6 +111,17 @@ function nextProblems([key, name, page, before, count, then, latest, ahead]) {
   return out;
 }
 for (const p of data.next) { const e = nextProblems(p); check(!e.length, `next ${p[0]}: ${e.join('; ')}`); }
+// An earlier year's picks must be the same when nothing after that day exists.
+{
+  const { picksOn, ODDS_YEARS } = await import('./lib/saw-first.mjs');
+  let picked = 0;
+  for (const y of ODDS_YEARS) {
+    const day = `${y}-01-01`, then = { ...careers, artists: Object.fromEntries(Object.entries(careers.artists).map(([k, a]) => [k, { ...a, b: a.b.filter(r => r[2] && r[2] < day) }])) };
+    const keys = c => picksOn(c, day).map(p => p.key).join(), all = keys(careers); picked += all.split(',').length;
+    check(all === keys(then), `the ${y} picks lean on what happened later`);
+  }
+  check(picked === data.odds[1], `the page says ${data.odds[1]} past picks, the rule makes ${picked}`);
+}
 check(data.next.length >= 5, `only ${data.next.length} acts to catch next`);
 for (const [m, i, v] of [['a wrong festival count', 4, 99], ['a set it never played', 5, ['Nowhere 2024', 'Main', '12:00', 1, 5]], ['a festival it is not billed at', 7, [['no-fest-2027', 'No Fest 2027', '2027-01-01']]]]) check(nextProblems(data.next[0].map((x, j) => j === i ? v : x)).length > 0, `control: ${m} should fail`);
 check(data.odds[0] > 0 && data.odds[0] < data.odds[1] && data.odds[1] >= 50, `the page's track record (${data.odds}) rests on too few acts`);
