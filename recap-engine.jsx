@@ -1195,7 +1195,10 @@ async function _deliverRecapVideo(blob, format) {
       });
       await capShare.share({ title: sheetTitle, files: [dataUrl] });
       return true;
-    } catch (e) { if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-share]", e.message); }
+    } catch (e) {
+      if (/cancel|abort/i.test(e?.message || "")) return false; // closed: no second sheet, no download
+      console.warn("[plursky-share]", e?.message);
+    }
   }
   if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {
     try { await navigator.share({ files: [file], title: sheetTitle }); return true; }
@@ -1542,12 +1545,12 @@ async function _shareCollage({ title, subtitle, kicker, accent, moments, avatars
       blob = await _renderCollageGif({ title, subtitle, kicker, accent, moments, avatars, totemUrl });
     } catch (e) { console.error("[plursky-collage] gif render failed:", e); }
     _gifProgress(false);
-    if (!blob) return false;
+    if (!blob) { window.plurskyToast?.("Couldn't make the GIF. Check your connection and try again.", { error: true }); return false; }
   } else {
     let canvas;
     try {
       canvas = await _renderCollage({ title, subtitle, kicker, accent, moments, avatars, totemUrl });
-    } catch (e) { console.error("[plursky-collage] render failed:", e); return false; }
+    } catch (e) { console.error("[plursky-collage] render failed:", e); window.plurskyToast?.("Couldn't make the picture. Try again.", { error: true }); return false; }
     blob = await new Promise(r => canvas.toBlob(r, "image/png"));
     if (!blob) return false;
   }
@@ -1571,7 +1574,8 @@ async function _shareCollage({ title, subtitle, kicker, accent, moments, avatars
       await capShare.share({ title: sheetTitle, files: [dataUrl] });
       return true;
     } catch (e) {
-      if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-share]", e.message);
+      if (/cancel|abort/i.test(e?.message || "")) return false; // closed: no second sheet, no download
+      console.warn("[plursky-share]", e?.message);
     }
   }
   if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {

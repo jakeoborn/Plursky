@@ -1024,14 +1024,22 @@ function FieldMediaRow({ children }) {
 }
 
 // One bottom sheet: one grabber, one radius, a title and a 44pt close.
-// Escape closes the sheet that is open. One policy for every door: the
-// field sheet, the alerts drawer and the first-timer guide all call this.
-function useEscapeToClose(onClose) {
+// Escape closes the sheet that is open, and only the one on top: with a sheet
+// over a sheet, the first press leaves the one underneath. Everything that
+// closes on Escape calls this. `open`: for a component that is always on
+// screen, whether its menu is open now.
+const _escapeStack = [];
+window.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && _escapeStack.length) _escapeStack[_escapeStack.length - 1].current();
+});
+function useEscapeToClose(onClose, open = true) {
+  const latest = React.useRef(onClose);
+  React.useEffect(() => { latest.current = onClose; });
   React.useEffect(() => {
-    const onKey = (e) => { if (e.key === "Escape") onClose(); };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+    if (!open) return;
+    _escapeStack.push(latest);
+    return () => { _escapeStack.splice(_escapeStack.indexOf(latest), 1); };
+  }, [open]);
 }
 
 // eyebrow: a label over the title. footer: pinned under the scrolling body (actions

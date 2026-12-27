@@ -517,13 +517,14 @@ function lineupSection(entry, blocks, dates, names, hasTimes) {
     const s = artists.filter(a => a.name === n).flatMap(slots);
     return `      <li>${actHtml(n, keysByName.get(n))}${s.length ? ` <span class="slots">${s.join('; ')}</span>` : ''}</li>`;
   });
+  const allStaged = artists.length > 0 && artists.every(a => real.has(a.stage));
   // With set times above, the A to Z is the second list of the same acts.
   const shown = hasTimes ? LINEUP_SHOWN / 2 : LINEUP_SHOWN;
   return `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(cfg.name)} lineup</h2>
     <p>${billedN(cfg, names.length)} announced.</p>
-${hasTimes ? '' : `    <p class="note">Plursky does not have stage assignments or set times for every act at ${esc(cfg.name)} yet; each row shows what it has.</p>\n`}    <ul class="lineup">
+${hasTimes ? '' : `    <p class="note">${allStaged ? `Set times for ${esc(cfg.name)} are not in Plursky yet; each row shows the act's stage.` : `Plursky does not have stage assignments or set times for every act at ${esc(cfg.name)} yet; each row shows what it has.`}</p>\n`}    <ul class="lineup">
 ${rows.slice(0, shown).join('\n')}
     </ul>
 ${rows.length > shown ? `    <details class="more">

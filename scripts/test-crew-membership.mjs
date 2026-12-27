@@ -39,7 +39,7 @@ try {
       return real && { ...real, createClient: (...a) => {
         const c = real.createClient(...a);
         c.channel = (name) => {
-          const ch = { name, on(type, f, cb) { if (name.startsWith("group-")) (window.__hear[f.event] ||= []).push(cb); return ch; },
+          const ch = { name, on(type, f, cb) { if (/^(group-|crew-CREW12:)/.test(name)) (window.__hear[f.event] ||= []).push(cb); return ch; },
             subscribe(cb) { window.__open.add(name); if (cb) setTimeout(() => cb("SUBSCRIBED"), 0); return ch; },
             send(m) { if (name.startsWith("group-")) window.__sent.push(m); }, track: async () => {}, unsubscribe() { window.__open.delete(name); }, presenceState: () => ({}) };
           return ch;
@@ -73,6 +73,15 @@ try {
   await hear("lineup", { pid: "p_ana", name: "Ana", artistIds: [] });
   await page.getByText("2 IN CREW").waitFor({ timeout: 4000 });
 
+  // Every control on the crew card takes a whole fingertip, and Share and
+  // Leave read on its inverted ground (they were ink on ink).
+  const crewCard = page.getByText("CREW CODE").locator("xpath=ancestor::div[2]");
+  const card = await crewCard.evaluate(c => {
+    const lum = v => { const [r, g, b] = v.match(/[\d.]+/g).slice(0, 3).map(x => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+    const bg = getComputedStyle(c).backgroundColor, own = e => { const b = getComputedStyle(e).backgroundColor; return /, 0\)$|transparent/.test(b) ? bg : b; };
+    return [...c.querySelectorAll("button")].map(b => { const a = lum(getComputedStyle(b).color), g = lum(own(b)); return { name: b.getAttribute("aria-label") || b.innerText, h: b.getBoundingClientRect().height, contrast: (Math.max(a, g) + .05) / (Math.min(a, g) + .05) }; });
+  });
+  assert.deepEqual(card.filter(b => b.h < 44 || b.contrast < 4.5), [], "a crew button is small or hard to read");
   // Another tab, then back.
   await tab("Lineup");
   assert.equal(await inCrew(), true, "opening the Lineup does not leave the crew");
@@ -141,6 +150,19 @@ try {
   assert.ok(await page.evaluate(b => sbOutboxList().some(e => e.body === b), ending), "an ending still waiting is kept on the next Leave");
   await go("me");
   assert.equal(await inCrew(), false, "a reload does not rejoin a crew you left");
+  // The "crew gathered" banner lies over the top of the map. The map's own
+  // buttons wait below it, and a crewmate's chat names the stage they share.
+  await page.getByRole("button", { name: /Crew Mode/ }).click();
+  await page.getByRole("button", { name: /START CREW/ }).click();
+  await go("map");
+  await page.evaluate(() => { localStorage.setItem("plursky_share_state", JSON.stringify({ active: true, includeStage: true, stageOnly: 2, expiresAt: Date.now() + 3600e3 })); sbPresenceJoin({ name: "Bo", stageId: "kinetic" }); });
+  for (const [pid, name] of [["p_ana", "Ana"], ["p_max", "Max"]]) await hear("loc", { pid, name, fid: "edc-lv-2026", stageId: "kinetic", color: "#30D158", ts: Date.now() });
+  await page.getByText("CREW GATHERED").waitFor({ timeout: 8000 });
+  assert.ok(await page.getByRole("button", { name: "Show me on the map" }).evaluate(b => { const r = b.getBoundingClientRect(); return b.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }), "the crew banner covers the map's locate button");
+  await page.getByRole("button", { name: "Chat with Ana" }).first().click();
+  await page.getByText(/Kinetic Field · just now/i).waitFor({ timeout: 4000 });
+  await page.getByTitle("Meet here").click();
+  await page.locator(".duo-headline", { hasText: /^Kinetic Field$/ }).first().waitFor({ timeout: 4000 }); // was "Pinned spot"
   assert.deepEqual(errors, [], "no page errors");
   console.log("ok: a crew lasts from Join until Leave, and Leave stops the sharing");
 } finally { await browser?.close(); server.kill(); }
