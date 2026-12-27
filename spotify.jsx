@@ -375,14 +375,15 @@ function SpotifyScreen({ state, setState }) {
               padding: "10px 0", borderBottom: "1px solid var(--line)",
             }}>
               <ArtistSwatch artist={a} size={48} />
-              <div style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                   onClick={() => setState({ ...state, tab: "home", artist: realId })}>
+              <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
+                   onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                   onClick={() => setState({ ...state, artist: realId })}>
                 <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
                 <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
                   {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
                 </div>
               </div>
-              <button onClick={() => toggleSave(state, setState, realId)} style={{
+              <button onClick={() => toggleSave(state, setState, realId)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
                 width: 34, height: 34, borderRadius: 34,
                 background: isSaved ? "var(--ember)" : "transparent",
                 color: isSaved ? "var(--ink)" : "var(--ink)",
@@ -412,8 +413,9 @@ function SpotifyScreen({ state, setState }) {
                   padding: "10px 0", borderBottom: "1px solid var(--line)",
                 }}>
                   <ArtistSwatch artist={a} size={48} />
-                  <div style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                       onClick={() => setState({ ...state, tab: "home", artist: a.id })}>
+                  <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
+                       onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                       onClick={() => setState({ ...state, artist: a.id })}>
                     <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
                     <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
                       {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
@@ -424,7 +426,7 @@ function SpotifyScreen({ state, setState }) {
                       </div>
                     )}
                   </div>
-                  <button onClick={() => toggleSave(state, setState, a.id)} style={{
+                  <button onClick={() => toggleSave(state, setState, a.id)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
                     width: 34, height: 34, borderRadius: 34,
                     background: isSaved ? "var(--ember)" : "transparent",
                     color: isSaved ? "var(--ink)" : "var(--ink)",
@@ -5964,15 +5966,16 @@ function _NightMap({ moments, onPinTap }) {
   if (!moments || !moments.length) return null;
   return (
     <div style={{ marginTop: 8 }}>
-      {/* 38px tall before v341, under the 44 floor. */}
+      {/* 38px tall before v341, under the 44 floor. A pin leads and the action is
+          in words: as a bare row with a small arrow, people missed it. */}
       <button onClick={() => setOpen(o => !o)} aria-expanded={open} className="duo-card" style={{
         display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
         width: "100%", minHeight: 48, padding: "0 16px",
         border: "none", color: "var(--ink)", cursor: "pointer",
       }}>
-        <span className="duo-body-s" style={{ minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15 }}>Where this night happened</span>
-        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
-          style={{ flexShrink: 0, transform: open ? "rotate(90deg)" : "none", transition: "transform .2s" }}><path d="M9 18 L15 12 L9 6"/></svg>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--acc-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+        <span className="duo-body-s" style={{ flex: 1, minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15, fontWeight: 600 }}>Where this night happened</span>
+        <span className="duo-body-s" style={{ flexShrink: 0, color: "var(--acc-ink)", fontWeight: 650 }}>{open ? "Hide" : "Show map"}</span>
       </button>
       {open && <div style={{ marginTop: 8 }}><MemoriesMapTab moments={moments} onPinTap={onPinTap} /></div>}
     </div>
@@ -11740,7 +11743,7 @@ function _RecapVideoCard({ recap, CFG }) {
 
 // Recap before anything is in it. Once saved sets have played it asks which of
 // them you saw, right here, so a recap needs no photos at all.
-function RecapStart({ state, onDone }) {
+function RecapStart({ state, setState, onDone }) {
   const nights = caughtSetsAsk(state.saved);
   const [count, setCount] = React.useState(() => getAttendedCount());
   React.useEffect(() => {
@@ -11755,6 +11758,9 @@ function RecapStart({ state, onDone }) {
         <p className="duo-body-s duo-ink2" style={{ margin: 0 }}>
           Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in.
         </p>
+        <div style={{ maxWidth: 320, margin: "20px auto 0" }}>
+          <FieldButton data-recap-lineup onClick={() => setState(s => ({ ...s, tab: "lineup", artist: null, _navStack: [] }))}>Open the lineup</FieldButton>
+        </div>
       </div>
     );
   }
@@ -11860,7 +11866,7 @@ function RecapScreen({ state, setState }) {
         <ScrollBody style={{ padding: "10px 20px 94px" }}>
           {/* A fresh state object recomputes the recap. Only the button does it:
               ticking one set must not swap the list away mid-way. */}
-          <RecapStart state={state} onDone={() => { _archiveRecap(CFG.id, _computeRecap(state)); setState(s => ({ ...s })); }} />
+          <RecapStart state={state} setState={setState} onDone={() => { _archiveRecap(CFG.id, _computeRecap(state)); setState(s => ({ ...s })); }} />
           {/* #6 (v226): a past-festival user with an empty current festival
               still gets their year recap above the archive list */}
           <FestivalYearCard yearData={yearData} />

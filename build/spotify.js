@@ -650,14 +650,22 @@ function SpotifyScreen({
       artist: a,
       size: 48
     }), React.createElement("div", {
+      role: "button",
+      tabIndex: 0,
+      "aria-label": a.name,
       style: {
         flex: 1,
         minWidth: 0,
         cursor: "pointer"
       },
+      onKeyDown: e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          e.currentTarget.click();
+        }
+      },
       onClick: () => setState({
         ...state,
-        tab: "home",
         artist: realId
       })
     }, React.createElement("div", {
@@ -677,6 +685,9 @@ function SpotifyScreen({
       }
     }, stg?.name || "Stage TBA", " · DAY ", a.day, " · ", setTimeLabel(a))), React.createElement("button", {
       onClick: () => toggleSave(state, setState, realId),
+      className: "hit",
+      "aria-pressed": isSaved,
+      "aria-label": isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`,
       style: {
         width: 34,
         height: 34,
@@ -724,14 +735,22 @@ function SpotifyScreen({
       artist: a,
       size: 48
     }), React.createElement("div", {
+      role: "button",
+      tabIndex: 0,
+      "aria-label": a.name,
       style: {
         flex: 1,
         minWidth: 0,
         cursor: "pointer"
       },
+      onKeyDown: e => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          e.currentTarget.click();
+        }
+      },
       onClick: () => setState({
         ...state,
-        tab: "home",
         artist: a.id
       })
     }, React.createElement("div", {
@@ -759,6 +778,9 @@ function SpotifyScreen({
       }
     }, a._reason)), React.createElement("button", {
       onClick: () => toggleSave(state, setState, a.id),
+      className: "hit",
+      "aria-pressed": isSaved,
+      "aria-label": isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`,
       style: {
         width: 34,
         height: 34,
@@ -9143,32 +9165,43 @@ function _NightMap({
       color: "var(--ink)",
       cursor: "pointer"
     }
-  }, React.createElement("span", {
-    className: "duo-body-s",
-    style: {
-      minWidth: 0,
-      overflowWrap: "anywhere",
-      textAlign: "left",
-      fontSize: 15
-    }
-  }, "Where this night happened"), React.createElement("svg", {
+  }, React.createElement("svg", {
     "aria-hidden": "true",
-    width: "13",
-    height: "13",
+    width: "20",
+    height: "20",
     viewBox: "0 0 24 24",
     fill: "none",
-    stroke: "var(--ink-3)",
-    strokeWidth: "2",
+    stroke: "var(--acc-ink)",
+    strokeWidth: "1.8",
     strokeLinecap: "round",
     strokeLinejoin: "round",
     style: {
-      flexShrink: 0,
-      transform: open ? "rotate(90deg)" : "none",
-      transition: "transform .2s"
+      flexShrink: 0
     }
   }, React.createElement("path", {
-    d: "M9 18 L15 12 L9 6"
-  }))), open && React.createElement("div", {
+    d: "M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"
+  }), React.createElement("circle", {
+    cx: "12",
+    cy: "9.8",
+    r: "2.3"
+  })), React.createElement("span", {
+    className: "duo-body-s",
+    style: {
+      flex: 1,
+      minWidth: 0,
+      overflowWrap: "anywhere",
+      textAlign: "left",
+      fontSize: 15,
+      fontWeight: 600
+    }
+  }, "Where this night happened"), React.createElement("span", {
+    className: "duo-body-s",
+    style: {
+      flexShrink: 0,
+      color: "var(--acc-ink)",
+      fontWeight: 650
+    }
+  }, open ? "Hide" : "Show map")), open && React.createElement("div", {
     style: {
       marginTop: 8
     }
@@ -17062,6 +17095,7 @@ function _RecapVideoCard({
 }
 function RecapStart({
   state,
+  setState,
   onDone
 }) {
   var nights = caughtSetsAsk(state.saved);
@@ -17087,7 +17121,20 @@ function RecapStart({
       style: {
         margin: 0
       }
-    }, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."));
+    }, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."), React.createElement("div", {
+      style: {
+        maxWidth: 320,
+        margin: "20px auto 0"
+      }
+    }, React.createElement(FieldButton, {
+      "data-recap-lineup": true,
+      onClick: () => setState(s => ({
+        ...s,
+        tab: "lineup",
+        artist: null,
+        _navStack: []
+      }))
+    }, "Open the lineup")));
   }
   return React.createElement("div", {
     "data-recap-start": true,
@@ -17235,6 +17282,7 @@ function RecapScreen({
       }
     }, React.createElement(RecapStart, {
       state: state,
+      setState: setState,
       onDone: () => {
         _archiveRecap(CFG.id, _computeRecap(state));
         setState(s => ({
