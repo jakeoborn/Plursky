@@ -594,8 +594,11 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
     ...[...new Set(weekdays.map(d => d.name))].map(name => ({ label: name, q: name.toLowerCase() })),
   ];
 
+  // Big names with a reviewed photo, for a search that has not started yet.
+  const faces = React.useMemo(() => _onbHeadliners(6, a => !!getPermanentArtistImage(a.name)), []);
+
   return (
-    <div style={{
+    <div data-search style={{
       position: "fixed", inset: 0, zIndex: 80, background: "var(--paper)",
       display: "flex", flexDirection: "column",
       animation: "slideUp 0.2s ease-out",
@@ -665,11 +668,11 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                   const st = STAGES.find(s => s.id === a.stage);
                   return (
                     <button key={a.id} onClick={() => { onSelectArtist(a.id); onClose(); }} style={{
-                      display: "flex", gap: 10, padding: "8px 0", width: "100%",
-                      borderBottom: "1px solid var(--line)", background: "transparent",
+                      display: "flex", gap: 12, padding: "9px 0", width: "100%", minHeight: 60,
+                      border: "none", borderBottom: "1px solid var(--line)", background: "transparent",
                       cursor: "pointer", textAlign: "left", alignItems: "center",
                     }}>
-                      <span style={{ width: 6, height: 6, borderRadius: 6, background: "var(--text-3)", flexShrink: 0 }}/>
+                      <DuoAvatar name={a.name} size={42} />
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <div className="serif" style={{ fontSize: 16, lineHeight: 1.1, color: "var(--ink)" }}>{a.name}</div>
                         <div className="mono" style={{ fontSize: 9, letterSpacing: 0.8, color: "var(--muted)", marginTop: 2 }}>
@@ -686,6 +689,14 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                   </div>
                 )}
               </>
+            )}
+            {faces.length >= 3 && (
+              <section data-search-faces aria-labelledby="search-faces-h" style={{ marginTop: saved.length ? 22 : 0 }}>
+                <h2 id="search-faces-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 20 }}>Big names here</h2>
+                <div className="vx-grid3">
+                  {faces.slice(0, faces.length - faces.length % 3).map(a => <VxFaceTile key={a.id} name={a.name} sub={a.genre} onClick={() => { onSelectArtist(a.id); onClose(); }} />)}
+                </div>
+              </section>
             )}
           </div>
         ) : results.length === 0 ? (
@@ -706,13 +717,15 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               const leg = isLegendary(a);
               return (
                 <button key={a.id} onClick={() => { onSelectArtist(a.id); onClose(); }} style={{
-                  display: "flex", gap: 10, padding: "10px 16px",
+                  display: "flex", gap: 12, padding: "10px 16px",
                   width: "100%",
                   background: "transparent", cursor: "pointer", textAlign: "left",
                   alignItems: "center", border: "none", borderBottom: "1px solid var(--line)",
                   animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined,
                 }}>
-                  <div style={{ width: 4, alignSelf: "stretch", background: "var(--line-2)", borderRadius: 3, flexShrink: 0 }} />
+                  {/* A weekday can match hundreds of sets: past the first screens
+                      a row uses the reviewed photo only, never a Spotify lookup. */}
+                  {ri < 40 ? <DuoAvatar name={a.name} size={44} /> : <_ArtFace name={a.name} size={44} />}
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexWrap: "wrap" }}>
                       <span className="serif" style={{ fontSize: 20, lineHeight: 1.05, letterSpacing: -0.2 }}>{a.name}</span>
@@ -735,6 +748,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
             })}
           </>
         )}
+        <PhotoCreditLink />
       </div>
     </div>
   );

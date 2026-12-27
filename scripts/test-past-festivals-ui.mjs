@@ -117,6 +117,8 @@ try {
     ok((await page.locator(`[data-library-edition="${e.id}"]`).getAttribute("aria-label")).includes(`with ${e.top.join(", ")}`), `the ${e.id} tile's name leaves out its acts`);
   }
   await noSideScroll("library");
+  // Years start folded, all but the newest.
+  const openYear = async y => { const t = page.locator(`[data-year-toggle="${y}"]`); if (await t.getAttribute("aria-expanded") === "false") await t.click(); };
   await shot("1-library");
 
   // ── the archive's cover counts what the library holds; an empty career
@@ -146,6 +148,7 @@ try {
   // ── ACL: two weekends of day tabs, day 1 in full ──
   const acl = ED["acl-2025"];
   // ACL has several past editions now; each row names its year.
+  await openYear(2025);
   await page.getByRole("button", { name: /^Austin City Limits .*\b2025\b/ }).click();
   await page.getByText("Official 2025 schedule · archived", { exact: true }).waitFor({ timeout: 10000 });
   await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
@@ -176,7 +179,8 @@ try {
   const a17 = ED["acl-2017"];
   if (a17) {
     await page.getByRole("button", { name: "Back", exact: true }).click();
-    await page.getByRole("button", { name: /^Austin City Limits .*\b2017\b/ }).click();
+    await openYear(2017);
+  await page.getByRole("button", { name: /^Austin City Limits .*\b2017\b/ }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
     const note = a17.notes.find(n => n.days?.includes(4)).text;
     ok(await page.getByText(note).count() === 0 && await page.getByText("Time not confirmed").count() === 0, "ACL 2017 W1 shows the W2 note or an unconfirmed time");
@@ -193,6 +197,7 @@ try {
   // ── EDC: overnight sets sort after the evening, not before noon ──
   await page.getByRole("button", { name: "Back", exact: true }).click();
   // EDC LV has several past editions; this block reads 2025's data, so open 2025's row.
+  await openYear(2025);
   await page.getByRole("button", { name: /^EDC Las Vegas\b.*\b2025\b/ }).click();
   await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
   const edc = ED["edc-las-vegas-2025"];
@@ -301,6 +306,7 @@ try {
     c.kind === "graphic" && all.filter(x => x.kind === "graphic" && x.day === c.day).length > 1));
   if (multi) {
     await page.getByRole("button", { name: "Back", exact: true }).click();
+    await openYear(multi.year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(multi.year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === multi.id).festivalName) }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
@@ -319,6 +325,7 @@ try {
     const ed = ED[id], undated = ed.provenance.captures.filter(c => c.kind === "graphic" && c.published == null);
     ok(undated.length > 0, `${id}: expected undated Instagram sources`);
     await page.getByRole("button", { name: "Back", exact: true }).click();
+    await openYear(ed.year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
@@ -340,6 +347,7 @@ try {
     if (!ed) continue;
     const s = ed.provenance.sources.scheduleSource, site = new URL(s.url).hostname.replace(/^www\./, "");
     await page.getByRole("button", { name: "Back", exact: true }).click();
+    await openYear(ed.year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
@@ -365,6 +373,7 @@ try {
     ok(!!src?.fetchedAt, `${id}: expected an edition with a read date to hide`);
     if (!src) continue;
     await page.getByRole("button", { name: "Back", exact: true }).click();
+    await openYear(ED[id].year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
     await page.getByRole("button", { name: /^About this (schedule|lineup)$/ }).click();
@@ -379,6 +388,7 @@ try {
 
   // ── lineup_only fixture: names, no times, no day tabs ──
   await page.getByRole("button", { name: "Back", exact: true }).click();
+  await openYear(2024);
   await page.getByRole("button", { name: /^Fixture Fest/ }).click();
   await page.getByText("Official 2024 lineup · archived", { exact: true }).waitFor({ timeout: 10000 });
   await page.getByRole("list", { name: "Lineup" }).waitFor({ timeout: 10000 });
@@ -394,6 +404,7 @@ try {
   const openEdition = async (name, id) => {
     await page.getByRole("button", { name: "Back", exact: true }).click();
     await page.evaluate(() => { for (const k of Object.keys(_histCache)) if (k.includes("creamfields-2022")) delete _histCache[k]; });
+    await openYear(ED[id].year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
       .getByRole("button", { name: new RegExp(`^${name}`) }).click();
     await page.getByText(`Official ${ED[id].year} lineup · archived`, { exact: true }).waitFor({ timeout: 10000 });
@@ -459,6 +470,7 @@ try {
     const ds = ED["dreamstate-socal-2025"];
     ok(ds.completeness === "complete_schedule" && ds.sets.length === 84, `Dreamstate 2025 is ${ds.completeness} with ${ds.sets.length} sets (want complete_schedule, 84)`);
     await page.getByRole("button", { name: "Back", exact: true }).click();
+    await openYear(2025);
     await page.locator("section", { has: page.getByRole("heading", { name: "2025", exact: true }) })
       .getByRole("button", { name: /^Dreamstate SoCal/ }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
@@ -470,6 +482,7 @@ try {
     ok(await page.getByText(/Not every stage is here yet/).count() === 0, "Dreamstate 2025, a complete schedule, carries the selected-stages note");
     ok(await page.getByText(/selected stages/).count() === 0, "Dreamstate 2025, a complete schedule, is labelled selected stages");
     await page.getByRole("button", { name: "Back", exact: true }).click();
+    await openYear(2014);
     await page.locator("section", { has: page.getByRole("heading", { name: "2014", exact: true }) })
       .getByRole("button", { name: /^Coachella/ }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
@@ -483,6 +496,7 @@ try {
   await page.getByRole("button", { name: "Back", exact: true }).click();
   failEdition = "hard-summer-2025";
   await page.evaluate(() => { for (const k of Object.keys(_histCache)) if (k.includes("hard-summer")) delete _histCache[k]; });
+  await openYear(2025);
   await page.getByRole("button", { name: /^HARD Summer .*\b2025\b/ }).click();
   await page.getByRole("button", { name: "Try again" }).waitFor({ timeout: 10000 });
   failEdition = null;

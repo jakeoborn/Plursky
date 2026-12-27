@@ -223,8 +223,11 @@ try {
       if (!onMedia) {
         const stack = document.elementsFromPoint(x, y), i0 = stack.findIndex(u => u === el || el.contains(u));
         for (const u of stack.slice(Math.max(0, i0) + 1)) {
-          if (u.contains(el) || el.contains(u)) continue;   // ancestors were walked above
+          if (el.contains(u)) continue;
           const us = getComputedStyle(u);
+          // Ancestors were walked above, but an opaque one (a sticky bar) still
+          // hides whatever scrolls under it.
+          if (u.contains(el)) { const ab = parse(us.backgroundColor); if (ab && ab.a >= 0.999) break; continue; }
           if (['IMG', 'VIDEO', 'CANVAS'].includes(u.tagName) || us.backgroundImage !== 'none') { onMedia = true; break; }
           const ub = parse(us.backgroundColor); if (ub && ub.a >= 0.999) break;
         }

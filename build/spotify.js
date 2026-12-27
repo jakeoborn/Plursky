@@ -113,7 +113,9 @@ function SpotifyScreen({
       position: "relative",
       overflow: "hidden"
     }
-  }, connected && React.createElement("svg", {
+  }, React.createElement(SoundtrackBand, {
+    saved: state.saved
+  }), connected && React.createElement("svg", {
     width: "36",
     height: "36",
     viewBox: "0 0 24 24",
@@ -993,17 +995,46 @@ function SafetyIcon({
   }));
   return null;
 }
+function SoundtrackBand({
+  saved
+}) {
+  var mine = new Set(savedInLineup(saved));
+  var faces = ARTISTS.flatMap(a => {
+    var rec = mine.has(a.id) && getPermanentArtistImage(a.name);
+    return rec ? [{
+      id: a.id,
+      rec
+    }] : [];
+  }).slice(0, 5);
+  return React.createElement("div", {
+    className: "vx-band",
+    "data-soundtrack-band": faces.length >= 3 ? faces.length : 0,
+    "aria-hidden": "true"
+  }, faces.length >= 3 ? faces.map(({
+    id,
+    rec
+  }) => React.createElement("span", {
+    key: id
+  }, React.createElement("img", {
+    src: rec.url,
+    alt: "",
+    loading: "lazy",
+    decoding: "async",
+    style: artistFaceStyle(rec)
+  }))) : React.createElement("span", null, React.createElement("img", {
+    src: "./night-speakers.webp",
+    alt: "",
+    loading: "lazy",
+    decoding: "async"
+  })));
+}
 function SafetyCards({
   state,
   setState
 }) {
   var links = safetyLinks().filter(it => it.id !== "medical" || state && setState);
   return React.createElement("div", {
-    style: {
-      display: "flex",
-      flexDirection: "column",
-      gap: 8
-    }
+    className: "vx-safety"
   }, links.map(item => {
     var onClick = item.href ? () => window.open(item.href, "_blank", "noopener") : () => setState({
       ...state,
@@ -1014,10 +1045,12 @@ function SafetyCards({
         onClick: onClick,
         className: "duo-card",
         style: {
+          position: "relative",
           display: "flex",
+          flexDirection: "column",
           alignItems: "flex-start",
-          gap: 12,
-          padding: "14px 16px",
+          gap: 10,
+          padding: 14,
           border: "none",
           cursor: "pointer",
           textAlign: "left",
@@ -1039,7 +1072,6 @@ function SafetyCards({
         color: item.id === "medical" ? "var(--clash)" : "var(--acc-ink)"
       })), React.createElement("div", {
         style: {
-          flex: 1,
           minWidth: 0
         }
       }, React.createElement("div", {
@@ -1059,8 +1091,9 @@ function SafetyCards({
         stroke: "var(--ink-3)",
         strokeWidth: "2",
         style: {
-          flexShrink: 0,
-          marginTop: 4
+          position: "absolute",
+          top: 16,
+          right: 14
         }
       }, React.createElement("path", {
         d: "M7 17 L17 7"
@@ -14165,12 +14198,14 @@ function RecapCard({
   paper = "var(--paper)",
   children,
   mono,
-  kicker
+  kicker,
+  half = false
 }) {
   return React.createElement("div", {
+    className: half ? "vx-half" : undefined,
     style: {
       borderRadius: 14,
-      padding: 20,
+      padding: half ? 16 : 20,
       marginBottom: 12,
       background: "var(--paper-2)",
       color: "var(--ink)",
@@ -16727,7 +16762,7 @@ function _RecapVideoCard({
       marginTop: 12,
       alignItems: "center"
     }
-  }, [["story", "📱 STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => React.createElement("button", {
+  }, [["story", "STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => React.createElement("button", {
     key: f,
     onClick: () => setVidFormat(f),
     className: "mono",
@@ -16761,7 +16796,7 @@ function _RecapVideoCard({
       color: "var(--text-3)",
       marginBottom: 6
     }
-  }, "🎵 ", selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("button", {
+  }, selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("button", {
     "data-plus-soundtrack": true,
     onClick: () => setVidPlusOpen("custom soundtrack"),
     className: "mono",
@@ -16981,7 +17016,7 @@ function _RecapVideoCard({
       letterSpacing: 1.4,
       fontWeight: 700
     }
-  }, vidState === "rendering" ? "⏳ RENDERING…" : "🎬 CREATE RECAP VIDEO"));
+  }, vidState === "rendering" ? "RENDERING…" : "CREATE RECAP VIDEO"));
 }
 function RecapScreen({
   state,
@@ -17012,6 +17047,7 @@ function RecapScreen({
     }
   }, []);
   var heroPhotoUrl = useMomentPhoto(recap.heroPhotoMoment?.photoId);
+  var heroArt = festivalPhotoFor(String(CFG.id || "").replace(/-\d{4}$/, ""), +String(CFG.id || "").slice(-4) || null)?.src || null;
   var [crewStats, setCrewStats] = React.useState(null);
   React.useEffect(() => {
     var cancelled = false;
@@ -17048,6 +17084,8 @@ function RecapScreen({
       cancelled = true;
     };
   }, []);
+  var headFaces = (recap.headlinerNames || []).filter(n => getPermanentArtistImage(n));
+  var headRest = (recap.headlinerNames || []).filter(n => !headFaces.includes(n));
   if (recap.setsCount === 0 && recap.momentsCount === 0) {
     var archive = typeof _readArchive === "function" ? _readArchive() : {};
     var archived = Object.values(archive).filter(f => f.id !== CFG.id);
@@ -17113,7 +17151,7 @@ function RecapScreen({
     })));
   }
   return React.createElement(ScreenFrame, {
-    bg: "var(--paper-2)"
+    bg: "var(--paper)"
   }, React.createElement("div", {
     style: {
       padding: "8px 20px",
@@ -17153,7 +17191,7 @@ function RecapScreen({
       borderRadius: 22,
       padding: "26px 22px",
       marginBottom: 14,
-      background: heroPhotoUrl ? `linear-gradient(155deg, rgba(var(--shade-rgb),0.72) 0%, rgba(var(--shade-rgb),0.45) 55%, rgba(var(--signal-rgb),0.35) 130%), url(${heroPhotoUrl}) center/cover` : "linear-gradient(155deg, var(--media-ground) 0%, var(--media-ground) 55%, rgba(var(--signal-rgb),0.5) 130%)",
+      background: heroPhotoUrl ? `linear-gradient(155deg, rgba(var(--shade-rgb),0.72) 0%, rgba(var(--shade-rgb),0.45) 55%, rgba(var(--signal-rgb),0.35) 130%), url(${heroPhotoUrl}) center/cover` : heroArt ? `linear-gradient(180deg, rgba(10,10,10,0.5) 0%, rgba(10,10,10,0.72) 45%, rgba(10,10,10,0.88) 100%), url(${heroArt}) center/cover var(--media-ground)` : "linear-gradient(155deg, var(--media-ground) 0%, var(--media-ground) 55%, rgba(var(--signal-rgb),0.5) 130%)",
       color: "var(--media-ink)",
       position: "relative",
       overflow: "hidden"
@@ -17410,13 +17448,16 @@ function RecapScreen({
         fontSize: 14
       }
     }, "♫"), " FIND ON SPOTIFY"));
-  })(), recap.topStage && React.createElement(RecapCard, {
+  })(), React.createElement("div", {
+    className: "vx-pairs"
+  }, recap.topStage && React.createElement(RecapCard, {
+    half: true,
     kicker: "YOUR HEADQUARTERS"
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 32,
-      lineHeight: 1,
+      fontSize: 21,
+      lineHeight: 1.14,
       letterSpacing: -0.4,
       marginBottom: 8
     }
@@ -17435,12 +17476,13 @@ function RecapScreen({
       fontWeight: 600
     }
   }, _fmtHrsMin(recap.topStageMin), " of your weekend was right here")), recap.busiestNightCount > 0 && React.createElement(RecapCard, {
+    half: true,
     kicker: "BUSIEST NIGHT"
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 32,
-      lineHeight: 1.0,
+      fontSize: 21,
+      lineHeight: 1.14,
       letterSpacing: -0.4
     }
   }, React.createElement("span", {
@@ -17449,13 +17491,14 @@ function RecapScreen({
       color: "var(--ember-ink)"
     }
   }, recap.busiestNightLabel), " was your peak —", " ", recap.busiestNightCount, " ", recap.busiestNightCount === 1 ? "set" : "sets", " in one night.")), recap.topGenre && React.createElement(RecapCard, {
+    half: true,
     kicker: "THE SOUND OF YOUR WEEKEND",
     paper: "var(--paper)"
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 28,
-      lineHeight: 1.0,
+      fontSize: 21,
+      lineHeight: 1.14,
       letterSpacing: -0.4
     }
   }, "You went deep on", " ", React.createElement("span", {
@@ -17468,9 +17511,19 @@ function RecapScreen({
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 22,
+      fontSize: 20,
       lineHeight: 1.15,
-      marginBottom: 14
+      marginBottom: 14,
+      display: "flex",
+      alignItems: "center",
+      gap: 14
+    }
+  }, React.createElement(DuoAvatar, {
+    name: recap.firstSet.name,
+    size: 60
+  }), React.createElement("span", {
+    style: {
+      minWidth: 0
     }
   }, "You opened with ", React.createElement("span", {
     style: {
@@ -17481,11 +17534,21 @@ function RecapScreen({
       color: "var(--muted)",
       fontSize: 16
     }
-  }, " · ", fmt12(recap.firstSet.start))), React.createElement("div", {
+  }, " · ", fmt12(recap.firstSet.start)))), React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 22,
-      lineHeight: 1.15
+      fontSize: 20,
+      lineHeight: 1.15,
+      display: "flex",
+      alignItems: "center",
+      gap: 14
+    }
+  }, React.createElement(DuoAvatar, {
+    name: recap.lastSet.name,
+    size: 60
+  }), React.createElement("span", {
+    style: {
+      minWidth: 0
     }
   }, "and closed with ", React.createElement("span", {
     style: {
@@ -17496,13 +17559,14 @@ function RecapScreen({
       color: "var(--muted)",
       fontSize: 16
     }
-  }, " · ", fmt12(recap.lastSet.start)))), recap.sunriseSetsCount > 0 && React.createElement(RecapCard, {
+  }, " · ", fmt12(recap.lastSet.start))))), recap.sunriseSetsCount > 0 && React.createElement(RecapCard, {
+    half: true,
     kicker: "STAYED UP"
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 32,
-      lineHeight: 1.0,
+      fontSize: 21,
+      lineHeight: 1.14,
       letterSpacing: -0.4
     }
   }, recap.sunriseSetsCount === 1 ? "One sunrise set" : `${recap.sunriseSetsCount} sunrise sets`, ".", " ", React.createElement("span", {
@@ -17511,13 +17575,14 @@ function RecapScreen({
       fontStyle: "italic"
     }
   }, "Respect."))), recap.hiddenGem && React.createElement(RecapCard, {
+    half: true,
     kicker: "HIDDEN GEM",
     paper: "var(--paper)"
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 28,
-      lineHeight: 1.05,
+      fontSize: 21,
+      lineHeight: 1.14,
       letterSpacing: -0.3
     }
   }, "Most under-the-radar artist you saw:", " ", React.createElement("span", {
@@ -17534,7 +17599,7 @@ function RecapScreen({
       marginTop: 10,
       fontWeight: 600
     }
-  }, "SPOTIFY POPULARITY ", recap.hiddenGem._pop, " / 100 · TASTE 🤌")), recap.stagesVisitedCount > 0 && React.createElement(RecapCard, {
+  }, "SPOTIFY POPULARITY ", recap.hiddenGem._pop, " / 100")), recap.stagesVisitedCount > 0 && React.createElement(RecapCard, {
     kicker: `STAGES VISITED · ${recap.stagesVisitedCount} OF ${(window.STAGES || []).length}`
   }, React.createElement("div", {
     className: "serif",
@@ -17575,12 +17640,13 @@ function RecapScreen({
       fontWeight: 700
     }
   }, name.toUpperCase())))), recap.walkingMinutesHi > 0 && React.createElement(RecapCard, {
+    half: true,
     kicker: "DISTANCE COVERED"
   }, React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 28,
-      lineHeight: 1.05,
+      fontSize: 21,
+      lineHeight: 1.14,
       letterSpacing: -0.3
     }
   }, "You walked roughly", " ", React.createElement("span", {
@@ -17597,7 +17663,7 @@ function RecapScreen({
       marginTop: 10,
       fontWeight: 600
     }
-  }, "~", recap.walkingMinutesLo, "–", recap.walkingMinutesHi, " MIN WALKING TOTAL")), recap.b2bCount > 0 && React.createElement(RecapCard, {
+  }, "~", recap.walkingMinutesLo, "–", recap.walkingMinutesHi, " MIN WALKING TOTAL"))), recap.b2bCount > 0 && React.createElement(RecapCard, {
     kicker: `B2B SETS · ${recap.b2bCount}`
   }, React.createElement("div", {
     className: "serif",
@@ -17620,14 +17686,30 @@ function RecapScreen({
     }
   }, recap.b2bNames.join(" · "))), recap.headlinersCaught > 0 && React.createElement(RecapCard, {
     kicker: `HEADLINERS CAUGHT · ${recap.headlinersCaught}`
-  }, React.createElement("div", {
+  }, headFaces.length > 0 && React.createElement("div", {
+    className: "vx-grid3",
+    "data-recap-headliners": true,
+    style: {
+      marginBottom: headRest.length ? 12 : 0
+    }
+  }, headFaces.map(n => React.createElement(VxFaceTile, {
+    key: n,
+    name: n,
+    onClick: () => {
+      var a = ARTISTS.find(x => x.name === n);
+      if (a) setState(s => ({
+        ...s,
+        artist: a.id
+      }));
+    }
+  }))), React.createElement("div", {
     style: {
       display: "flex",
       flexWrap: "wrap",
       gap: 6,
       marginTop: 4
     }
-  }, recap.headlinerNames.map(n => React.createElement("span", {
+  }, headRest.map(n => React.createElement("span", {
     key: n,
     className: "mono",
     style: {
@@ -17709,7 +17791,7 @@ function RecapScreen({
       fontWeight: 700,
       cursor: "pointer"
     }
-  }, "📸 SHARE WEEKEND"), React.createElement("button", {
+  }, "SHARE WEEKEND"), React.createElement("button", {
     onClick: async () => {
       var all = [];
       try {
@@ -17732,7 +17814,7 @@ function RecapScreen({
       fontWeight: 700,
       cursor: "pointer"
     }
-  }, "🎬 GIF"))), recap.momentsCount >= 3 && React.createElement(_RecapVideoCard, {
+  }, "GIF"))), recap.momentsCount >= 3 && React.createElement(_RecapVideoCard, {
     recap: recap,
     CFG: CFG
   }), recap.genreBreakdown?.length > 0 && React.createElement(RecapCard, {
@@ -17838,7 +17920,7 @@ function RecapScreen({
     cy: "40",
     r: "34",
     fill: "none",
-    stroke: recap.vibeScore >= 70 ? "#e85d2e" : recap.vibeScore >= 40 ? "#6D28D9" : "#2d7a55",
+    stroke: recap.vibeScore >= 70 ? "var(--ember)" : recap.vibeScore >= 40 ? "var(--signal)" : "var(--success)",
     strokeWidth: "6",
     strokeDasharray: `${recap.vibeScore * 2.136} 213.6`,
     strokeLinecap: "round",
@@ -18095,7 +18177,7 @@ function RecapScreen({
       letterSpacing: 1.4,
       fontWeight: 700
     }
-  }, "🧬 FESTIVAL DNA — YOUR UNIQUE COLOR BARCODE"), React.createElement("button", {
+  }, "FESTIVAL DNA — YOUR UNIQUE COLOR BARCODE"), React.createElement("button", {
     onClick: () => window._shareFestivalPassport?.(state),
     className: "mono",
     style: {
@@ -18109,7 +18191,7 @@ function RecapScreen({
       letterSpacing: 1.4,
       fontWeight: 700
     }
-  }, "🛂 FESTIVAL PASSPORT — STAGE STAMPS"), React.createElement("button", {
+  }, "FESTIVAL PASSPORT — STAGE STAMPS"), React.createElement("button", {
     onClick: async () => {
       var all = [];
       try {
@@ -18130,7 +18212,7 @@ function RecapScreen({
       letterSpacing: 1.4,
       fontWeight: 700
     }
-  }, "🎞️ FILM STRIP — RETRO PHOTO REEL")), !_isPlusSub() && React.createElement("button", {
+  }, "FILM STRIP — RETRO PHOTO REEL")), !_isPlusSub() && React.createElement("button", {
     "data-plus-extras": true,
     onClick: () => setExtrasPlusOpen(true),
     className: "mono",
@@ -18489,7 +18571,7 @@ function RecapScreen({
       marginTop: 10,
       fontWeight: 600
     }
-  }, "PLURSKY · ", CFG.year || ""))), wrappedOpen && React.createElement(WrappedStory, {
+  }, "PLURSKY · ", CFG.year || "")), React.createElement(PhotoCreditLink, null)), wrappedOpen && React.createElement(WrappedStory, {
     recap: recap,
     onClose: () => setWrappedOpen(false)
   }));

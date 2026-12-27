@@ -743,6 +743,7 @@ function _HistSawFirst({
     "aria-hidden": "true"
   }, "→")));
 }
+var _histYearsFlipped = new Set();
 function _HistLibrary({
   state,
   setState
@@ -783,7 +784,18 @@ function _HistLibrary({
     ...s,
     pastEdition: id
   }));
+  var [flipped, setFlipped] = React.useState(() => _histYearsFlipped);
+  React.useEffect(() => {
+    _histYearsFlipped = flipped;
+  }, [flipped]);
+  var isOpen = y => !!query || y === allYears[0] !== flipped.has(y);
+  var toggle = y => setFlipped(s => {
+    var n = new Set(s);
+    if (n.has(y)) n.delete(y);else n.add(y);
+    return n;
+  });
   var jump = y => {
+    if (!isOpen(y)) toggle(y);
     var el = document.getElementById(`hist-y-${y}`);
     if (!el) return;
     var bar = document.querySelector(".hist-libtools");
@@ -840,14 +852,11 @@ function _HistLibrary({
     "aria-hidden": "true"
   }, "Every", React.createElement("br", null), "source", React.createElement("br", null), "named")), React.createElement("div", {
     className: "hist-titlebox"
-  }, React.createElement("div", {
-    className: "hist-year hist-libyear",
-    "aria-hidden": "true"
-  }, first ? `’${String(first).slice(2)}` : "’10"), React.createElement("h1", {
+  }, React.createElement("h1", {
     className: "hist-fname hist-libname"
   }, "Past festivals"), React.createElement("p", {
     className: "hist-libintro"
-  }, "Every lineup and set time we could find, from festival pages, fan-made timetables and articles, with each year's source named inside it. Read-only; nothing here changes your plan.")), res.status === "ready" && React.createElement("dl", {
+  }, "Every lineup and set time we could find. Each year names its source.")), res.status === "ready" && React.createElement("dl", {
     className: "hist-stats",
     "data-library-stats": true
   }, React.createElement("div", null, React.createElement("dt", {
@@ -919,7 +928,10 @@ function _HistLibrary({
     "data-week-edition": e.id,
     "aria-label": `This week in ${e.year}: ${e.festivalName}`,
     onClick: () => open(e.id)
-  }, React.createElement("span", {
+  }, React.createElement(_HistPhoto, {
+    series: e.festivalId,
+    year: e.year
+  }), React.createElement("span", {
     className: "hist-ticket-y"
   }, e.year), React.createElement("span", {
     className: "hist-ticket-n"
@@ -976,10 +988,20 @@ function _HistLibrary({
       className: "hist-yh"
     }, React.createElement("h2", {
       id: `hist-yh-${y}`
-    }, y), React.createElement("span", {
+    }, React.createElement("button", {
+      type: "button",
+      "data-year-toggle": y,
+      "aria-expanded": isOpen(y),
+      "aria-controls": `hist-g-${y}`,
+      onClick: () => toggle(y)
+    }, y)), React.createElement("span", {
       className: "np-mono"
-    }, row.length, " ", row.length === 1 ? "festival" : "festivals", y === 2020 ? " · the year most were canceled" : "")), React.createElement("div", {
-      className: "hist-grid"
+    }, row.length, " ", row.length === 1 ? "festival" : "festivals", y === 2020 ? " · the year most were canceled" : ""), React.createElement("i", {
+      "aria-hidden": "true"
+    }, isOpen(y) ? "−" : "+")), React.createElement("div", {
+      className: "hist-grid",
+      id: `hist-g-${y}`,
+      hidden: !isOpen(y)
     }, row.map(e => {
       var lineupOnly = e.completeness === "lineup_only";
       return React.createElement("button", {
@@ -989,7 +1011,10 @@ function _HistLibrary({
         "data-library-edition": e.id,
         "aria-label": `${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`,
         onClick: () => open(e.id)
-      }, React.createElement("span", {
+      }, React.createElement(_HistPhoto, {
+        series: e.festivalId,
+        year: e.year
+      }), React.createElement("span", {
         className: "hist-tile-top np-mono"
       }, React.createElement("span", null, _histShortRange(e.days)), React.createElement("i", {
         "aria-hidden": "true"
@@ -1005,7 +1030,11 @@ function _HistLibrary({
         "aria-hidden": "true"
       }, "You were here"));
     })));
-  })))))));
+  }))), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingTop: 20
+    }
+  })))));
 }
 var _HIST_METHOD = {
   structured_html: "Read from the festival's official set-times pages",
@@ -1590,6 +1619,24 @@ function _histBill(edition, hist, lineupOnly, year) {
     byHeads: ranked.some(x => x.h > 0)
   };
 }
+function _HistPhoto({
+  series,
+  year
+}) {
+  var pic = React.useMemo(() => typeof festivalPhotoFor === "function" ? festivalPhotoFor(series, year) : null, [series, year]);
+  var [failed, setFailed] = React.useState(false);
+  if (!pic || failed) return null;
+  return React.createElement("span", {
+    className: "hist-pic",
+    "aria-hidden": "true"
+  }, React.createElement("img", {
+    src: pic.src,
+    alt: "",
+    loading: "lazy",
+    decoding: "async",
+    onError: () => setFailed(true)
+  }));
+}
 function _HistCover({
   meta,
   edition,
@@ -1606,10 +1653,21 @@ function _HistCover({
   var bill = _histBill(edition, hist, lineupOnly, meta.year);
   var name = a => a.name;
   var barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
+  var pic = festivalPhotoFor(meta.festivalId, meta.year);
+  var [picFailed, setPicFailed] = React.useState(false);
+  var shown = pic && !picFailed ? pic : null;
   return React.createElement("div", {
     className: "np-poster hist-cover",
     "data-edition-cover": meta.id
   }, React.createElement("div", {
+    className: shown ? "hist-hero media-scope" : undefined
+  }, shown && React.createElement("img", {
+    className: "hist-hero-img",
+    src: shown.src,
+    alt: "",
+    decoding: "async",
+    onError: () => setPicFailed(true)
+  }), React.createElement("div", {
     className: "np-meta"
   }, React.createElement("div", null, React.createElement("div", {
     className: "np-mono"
@@ -1633,7 +1691,10 @@ function _HistCover({
     className: "hist-sr"
   }, " ", meta.year)), range && React.createElement("div", {
     className: "np-mono-m hist-dates"
-  }, range)), React.createElement("dl", {
+  }, range), shown && React.createElement("div", {
+    className: "hist-hero-note",
+    "data-cover-photo-year": shown.year || ""
+  }, shown.year === meta.year ? `Photo from ${meta.year}` : shown.year ? `Photo from ${shown.year}` : "Festival photo, year not given"))), React.createElement("dl", {
     className: "hist-stats",
     "data-edition-stats": true
   }, stats.map(([v, l]) => React.createElement("div", {
@@ -2230,7 +2291,11 @@ function _HistEdition({
     res: res,
     retry: retry,
     what: meta.name
-  }) : React.createElement(React.Fragment, null, noteBlock, body)))), about && e && React.createElement(_HistProvenance, {
+  }) : React.createElement(React.Fragment, null, noteBlock, body)), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingTop: 20
+    }
+  }))), about && e && React.createElement(_HistProvenance, {
     edition: e,
     onClose: () => setAbout(false)
   })));

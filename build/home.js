@@ -2365,7 +2365,7 @@ function HomeScreen({
     state: state,
     setState: setState,
     onAll: () => setSheet("night")
-  }) : claim), React.createElement(NpJourney, {
+  }) : claim), !isPostFestival && React.createElement(NpGuide, null), React.createElement(NpJourney, {
     steps: steps
   }), !isPostFestival && window.HomeMemoriesStrip && React.createElement("div", {
     style: {
@@ -5081,6 +5081,26 @@ function festivalGalleryFor(id) {
   var pics = g[String(id || "").replace(/-\d{4}$/, "")] || [];
   return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
 }
+function festivalPhotoFor(series, year) {
+  var yearOf = p => {
+    var m = `${p.alt || ""} ${p.sourcePage}`.replace(/(?:DSC[FN]?|IMG|MG)[_ -]?\d+/gi, " ").match(/(?:^|\D)((?:19|20)\d\d)(?!\d)/);
+    var y = m ? +m[1] : 0;
+    return y >= 1990 && y <= new Date().getFullYear() ? y : null;
+  };
+  var pics = festivalGalleryFor(series);
+  var pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
+  if (pick) return {
+    src: festivalGallerySrc(pick.file),
+    year: yearOf(pick)
+  };
+  var art = window.PLURSKY_FESTIVAL_ART || {};
+  var id = Object.keys(art).filter(k => k.replace(/-\d{4}$/, "") === series && art[k].kind === "photo").sort().pop();
+  var rec = id && festivalArtFor(id);
+  return rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? {
+    src: `./${rec.card}`,
+    year: null
+  } : null;
+}
 function festivalGallerySrc(file) {
   var own = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
   return (own ? "./" : "https://plursky.com/") + file;
@@ -5122,6 +5142,112 @@ function NpGallery() {
 function _officialTicketsUrl() {
   var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.officialEvent && FESTIVAL_CONFIG.officialEvent.tickets;
   return typeof u === "string" && /^https:\/\//.test(u) ? u : null;
+}
+var _npGuides = null;
+function _npGuideBase() {
+  return typeof location !== "undefined" && /^https?:$/.test(location.protocol) ? "./" : "https://plursky.com/";
+}
+function _npLoadGuides() {
+  if (!_npGuides) _npGuides = fetch(_npGuideBase() + "data/insider-guides.json").then(r => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  }).catch(() => {
+    _npGuides = null;
+    return {};
+  });
+  return _npGuides;
+}
+var _npClock = s => `${Math.floor(s / 60)}:${String(Math.floor(s) % 60).padStart(2, "0")}`;
+function NpGuide() {
+  var id = FESTIVAL_CONFIG.id;
+  var [guide, setGuide] = React.useState(null);
+  var [on, setOn] = React.useState(false);
+  var [at, setAt] = React.useState(0);
+  var [failed, setFailed] = React.useState(false);
+  var [words, setWords] = React.useState(false);
+  var audio = React.useRef(null);
+  React.useEffect(() => {
+    var live = true;
+    _npLoadGuides().then(all => {
+      var g = Object.hasOwn(all, id) ? all[id] : null;
+      if (!live || !g || !(g.seconds > 0) || !Array.isArray(g.acts) || !Array.isArray(g.transcript)) return;
+      var names = new Set(activeLineup().map(a => a.name));
+      if (g.acts.every(a => names.has(a))) setGuide(g);
+    });
+    return () => {
+      live = false;
+    };
+  }, [id]);
+  if (!guide) return null;
+  var toggle = () => {
+    var el = audio.current;
+    if (!el) return;
+    setFailed(false);
+    if (el.paused) el.play().catch(err => {
+      if (err?.name !== "AbortError") setFailed(true);
+    });else el.pause();
+  };
+  var name = String(FESTIVAL_CONFIG.name || "").replace(/\s+\d{4}$/, "");
+  return React.createElement("section", {
+    className: "np-guide",
+    "data-np-guide": id,
+    "aria-labelledby": "np-guide-h"
+  }, React.createElement("div", {
+    className: "np-guide-card"
+  }, React.createElement("h2", {
+    id: "np-guide-h"
+  }, "The insider's guide"), React.createElement("p", null, "Who to see at ", name, ", who to watch, and where to stand."), React.createElement("div", {
+    className: "np-guide-row"
+  }, React.createElement("button", {
+    type: "button",
+    className: "np-guide-play",
+    "data-np-guide-play": true,
+    onClick: toggle,
+    "aria-label": on ? "Pause the insider's guide" : "Listen to the insider's guide"
+  }, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "18",
+    height: "18",
+    viewBox: "0 0 24 24",
+    fill: "currentColor"
+  }, on ? React.createElement("path", {
+    d: "M5 3h5v18H5zM14 3h5v18h-5z"
+  }) : React.createElement("path", {
+    d: "M6 3l15 9-15 9z"
+  })), React.createElement("span", null, on ? "Pause" : at > 0 && at < guide.seconds ? "Resume" : "Listen")), React.createElement("span", {
+    className: "np-guide-time"
+  }, at > 0 ? `${_npClock(at)} / ` : "", _npClock(guide.seconds)), React.createElement("button", {
+    type: "button",
+    className: "np-guide-words",
+    "aria-expanded": words,
+    onClick: () => setWords(v => !v)
+  }, words ? "Hide the words" : "Read it")), React.createElement("div", {
+    className: "np-guide-bar",
+    "aria-hidden": "true"
+  }, React.createElement("i", {
+    style: {
+      transform: `scaleX(${Math.min(1, at / guide.seconds)})`
+    }
+  })), failed && React.createElement("p", {
+    role: "alert"
+  }, "The guide could not play. Check your connection and try again."), words && React.createElement("div", {
+    className: "np-guide-text"
+  }, guide.transcript.map((p, i) => React.createElement("p", {
+    key: i
+  }, p))), React.createElement("p", {
+    className: "np-guide-note"
+  }, "Read by an AI voice."), React.createElement("audio", {
+    ref: audio,
+    preload: "none",
+    src: `${_npGuideBase()}audio/guides/${id}.mp3`,
+    onPlay: () => setOn(true),
+    onPause: () => setOn(false),
+    onEnded: () => {
+      setOn(false);
+      setAt(0);
+    },
+    onTimeUpdate: e => setAt(e.currentTarget.currentTime)
+  })));
 }
 function NpUtility({
   eyebrow,
