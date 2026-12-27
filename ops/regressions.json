@@ -69,6 +69,8 @@
   {"id": "030f465c40", "commit": "030f465c40", "what": "live Shazam cut off matches about to land", "guards": ["test:test-live-set-checkin"]},
   {"id": "fbd7eda49f", "commit": "fbd7eda49f", "what": "photo cards showed the import time, not the capture time", "guards": ["test:test-past-breakages"]},
   {"id": "1dc6749646", "commit": "1dc6749646", "what": "Apple Music connect blocked as a popup", "guards": [], "why": "Only a real Safari enforces the tap rule"},
+  {"id": "apple-playlist-missing-acts", "commit": "this change", "what": "Apple Music playlists left out every B2B and short-named act, and blamed Apple Music when it only asked us to slow down", "guards": ["test:test-apple-music-playlist"]},
+  {"id": "apple-reconnect-loop", "commit": "this change", "what": "reconnecting an expired Apple Music sign-in reused the same dead sign-in", "guards": ["test:test-apple-music-native"]},
   {"id": "c9496cf0e0", "commit": "c9496cf0e0", "what": "EDC badges shown at ACL", "guards": ["lint:plursky/no-festival-literal"]},
   {"id": "d346b3c92b", "commit": "d346b3c92b", "what": "a third festival showed another festival's days and names", "guards": ["test:test-attended-scope"]},
   {"id": "c029c7e321", "commit": "c029c7e321", "what": "partial Coachella archives labelled complete", "guards": ["test:test-historical-editions"]},
@@ -274,7 +276,7 @@
   {"id": "share-twice", "commit": "this change", "what": "closing the iPhone share sheet on a crew picture, recap video, calendar or data export opened a second one", "guards": ["test:test-past-breakages"]},
   {"id": "crew-ink", "commit": "this change", "what": "Leave and the totem note on the crew card were nearly invisible, and its buttons were small", "guards": ["test:test-crew-membership"]},
   {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]},
-  {"id": "apple-playlist-missing-acts", "commit": "this change", "what": "Apple Music playlists left out every B2B and short-named act, and blamed Apple Music when it only asked us to slow down", "guards": ["test:test-apple-music-playlist"]},
-  {"id": "apple-reconnect-loop", "commit": "this change", "what": "reconnecting an expired Apple Music sign-in reused the same dead sign-in", "guards": ["test:test-apple-music-native"]}
+  {"id": "watch-js-pages", "commit": "this change", "what": "the festival watch read 0 acts on lineup pages built in JavaScript, so it missed lineups already announced", "guards": ["verify:Festival watch gate"]},
+  {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]}
  ]
 }
