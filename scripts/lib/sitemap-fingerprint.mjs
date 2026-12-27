@@ -19,7 +19,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { plateFor, pastEditionsFor, pastSetHours, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent } from './festival-page-data.mjs';
+import { plateFor, pastEditionsFor, pastSetHours, lastYearsMap, amenitySummary, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent } from './festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedFingerprintInput, embedWindowStart } from './official-embeds.mjs';
 import { loadDayAfter, selectDayAfter, dayAfterFingerprintInput } from './day-after.mjs';
 
@@ -203,6 +203,8 @@ export function fingerprintInput(entry, { DS, scheduleActs, eventDates, TODAY, t
     // Page sections fed from outside the registry, through the SAME helpers
     // the generator renders with (scripts/lib/festival-page-data.mjs).
     plate: (() => { const p = plateFor(cfg); return p ? [p.file, p.w, p.h, fp(p.svg)] : null; })(),
+    // Last year's layout, linked by a page with a lineup and no map of its own.
+    ...((ds.artists || []).length && !plateFor(cfg) && !cfg.mapSource?.url && lastYearsMap(cfg, DS) ? { lastYearsMap: lastYearsMap(cfg, DS).name } : {}),
     editions: pastEditionsFor(cfg.id),
     // Only a page with a lineup and no set times prints an earlier year's hours.
     ...((ds.artists || []).length && !scheduleActs(ds.artists).some(a => a.start) ? { pastSetHours: fp(pastSetHours(cfg.id)) } : {}),
