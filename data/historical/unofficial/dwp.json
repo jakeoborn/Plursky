@@ -129,6 +129,29 @@
       ]
     ]
   },
+  "dwp-2018": {
+    "festivalId": "dwp",
+    "name": "Djakarta Warehouse Project 2018",
+    "year": 2018,
+    "timezone": "Asia/Makassar",
+    "rolloverHour": 6,
+    "method": "unofficial_lineup",
+    "undated": true,
+    "dates": [
+      [
+        "2018-12-07",
+        "Friday"
+      ],
+      [
+        "2018-12-08",
+        "Saturday"
+      ],
+      [
+        "2018-12-09",
+        "Sunday"
+      ]
+    ]
+  },
   "dwp-2017": {
     "festivalId": "dwp",
     "name": "Djakarta Warehouse Project 2017",

@@ -251,7 +251,6 @@
   {"id": "today-link-arrow", "commit": "this change", "what": "at the largest text size the arrow beside Tickets sat out of line on Today", "guards": ["test:test-text-size"]},
   {"id": "not-an-artist", "commit": "this change", "what": "\"Live\", \"DJ Set\" and \"VIP Happy Hour\" had artist pages, and the sets behind them were missing from the real acts", "guards": ["test:test-artist-registry"]},
   {"id": "past-namesake-link", "commit": "this change", "what": "a past festival page linked \"Ø [Phase]\" to another act called Phase", "guards": ["test:test-past-pages"]},
-  {"id": "dwp-2018-bill", "commit": "this change", "what": "Djakarta Warehouse Project 2018 listed 17 of its 59 acts", "guards": ["test:test-historical-editions"]},
   {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]},
   {"id": "first-forward", "commit": "this change", "what": "Back then Forward on /first/ left a friend's list on screen instead of yours", "guards": ["test:test-saw-first"]},
   {"id": "lineup-fast-scroll", "commit": "this change", "what": "the lineup list ran ahead of your finger: the folding header added its own height to the swipe", "guards": ["test:test-lineup-readability"]},
