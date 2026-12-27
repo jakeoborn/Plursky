@@ -28,7 +28,7 @@ import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
 import { pastPageIds, SHORT_NAMES } from './lib/past-pages.mjs';
-import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
+import { nightClosers, notAct, headsNear, minutesOf } from './historical/night-closers.mjs';
 import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
 import { climbersFor, withClimbing } from './lib/climbing-section.mjs';
 import { loadGuides, guideFor, missingActs, withGuide } from './lib/insider-guide.mjs';
@@ -1006,7 +1006,29 @@ function lineupByDay(cfg, names, blocks, lead) {
   return rows.every(r => r.acts.length) ? rows : null;
 }
 
-function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lead }) {
+// When an edition's first set began and its last one ended, day by day, from a
+// complete archived timetable. null unless every day's latest set has an end.
+const clock12 = m => { const h = Math.floor(m / 60) % 24; return `${h % 12 || 12}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+function editionSpan(id) {
+  const file = path.join(root, 'data/historical/editions', `${id}.json`);
+  if (!existsSync(file)) return null;
+  const ed = JSON.parse(readFileSync(file, 'utf8'));
+  if (ed.completeness !== 'complete_schedule' || ed.status === 'canceled' || !ed.days?.length || ed.days.length > DAYS_MAX) return null;
+  const rows = ed.days.map(d => {
+    const sets = (ed.sets || []).filter(x => x.day === d.day && x.start)
+      .map(x => ({ from: minutesOf(x.start, ed.rolloverHour), to: x.end ? minutesOf(x.end, ed.rolloverHour) : null }));
+    const latest = Math.max(...sets.map(x => x.from));
+    if (!sets.length || sets.some(x => x.from === latest && x.to == null)) return null;
+    const at = new Date(`${d.date}T00:00:00Z`);
+    if (Number.isNaN(+at)) return null;
+    const from = Math.min(...sets.map(x => x.from)), to = Math.max(...sets.map(x => x.to ?? 0));
+    if (to <= latest) return null;
+    return `${MONTH_NAMES[at.getUTCMonth()]} ${at.getUTCDate()}, ${clock12(from)} to ${clock12(to)}`;
+  });
+  return rows.every(Boolean) ? { name: ed.name, year: ed.year, text: rows.join('; ') } : null;
+}
+
+function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lead, editions }) {
   const cfg = entry.config;
   const where = cfg.location || '';
   const items = [];
@@ -1071,6 +1093,21 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
     });
   }
 
+  // This edition's own hours once it is timed; until then the newest timed
+  // year's, named as that year's, with a link to its set times.
+  const own = hasTimes && allTimed ? editionSpan(cfg.id) : null;
+  if (own) {
+    items.push({ q: `What time are the first and last sets at ${cfg.name}?`, a: `First set to last, local time: ${own.text}.` });
+  } else if (names.length && !hasTimes) {
+    const e = editions.find(x => !x.datesOnly && x.year < cfg.year && x.year >= cfg.year - 2 && PAST_PAGES.has(x.id) && editionSpan(x.id));
+    const was = e && editionSpan(e.id);
+    if (was) items.push({
+      q: `What time were the first and last sets at ${was.name}?`,
+      a: `First set to last, local time: ${was.text}. ${cfg.name} may run different hours.`,
+      link: { href: `/past/${e.id}/`, text: `See the ${was.name} set times` },
+    });
+  }
+
   // Only asked when stagesSection() actually renders a stage list — III Points
   // carries 0 stages, so its page never claims a number it cannot show.
   if (stages.length) {
@@ -1106,7 +1143,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
 
 function answersSection(entry, items) {
   if (!items.length) return '';
-  const rows = items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`), shown = items.length > 4 ? (items.some(it => / lineup by day\?$/.test(it.q)) ? 4 : 3) : items.length;
+  const rows = items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}${it.link ? ` <a href="${esc(it.link.href)}">${esc(it.link.text)}</a>` : ''}</dd>`), shown = items.length > 4 ? (items.some(it => / lineup by day\?$/.test(it.q)) ? 4 : 3) : items.length;
   return `
   <section aria-labelledby="answers-h">
     <h2 id="answers-h">${esc(entry.config.name)} — quick answers</h2>
@@ -1241,7 +1278,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const bill = rankBill(entry, names, editions);
   // Only a bill the wall itself shows, so every name led with is on the page twice.
   const lead = bill?.own && bill.ranked.length >= 6 ? bill.ranked.map(x => x.n) : [];
-  const answers = faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lead });
+  const answers = faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lead, editions });
   const sel = selectEmbeds(id, EMBEDS, embedWindowStart(cfg, dates));
   // A recap's day and act are claims about the edition: each must match the
   // official schedule this page renders, or the build stops.
