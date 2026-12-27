@@ -149,6 +149,12 @@ const CASES = {
   async filters() {
     const page = await open("lost-lands-2026", { tab: "lineup" });
     const chips = () => page.evaluate(() => [...document.querySelectorAll("button")].map(b => b.innerText.trim()));
+    // Once a festival has ended nothing can be live either; before that the filter is there.
+    await page.waitForFunction(() => [...document.querySelectorAll("button")].some(b => b.innerText.trim() === "My plan"), null, { timeout: 15000 }).catch(() => {});
+    check(!(await chips()).includes("Live"), "filters: a Live filter is offered after the festival has ended");
+    await page.evaluate(() => { FESTIVAL_CONFIG.endMs = Date.now() + 864e5; window._pushNav({ tab: "home" }); });
+    await page.waitForTimeout(300);
+    await page.evaluate(() => window._pushNav({ tab: "lineup" }));
     await page.waitForFunction(() => [...document.querySelectorAll("button")].some(b => b.innerText.trim() === "Live"), null, { timeout: 15000 }).catch(() => {});
     check((await chips()).includes("Live"), "filters: a festival with set times has no Live filter");
     // The same festival with its times taken away, so no case waits on a real announcement.

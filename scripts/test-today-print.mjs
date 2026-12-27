@@ -24,7 +24,7 @@
 //     invented image; b2b pairs print two whole faces
 //   · every ledger portrait a reachable lineup can show (each b2b half too):
 //     the hero paints that asset; every label on it reads AA against the
-//     pixels behind it; the name is Chivo 800 at 40px (32 b2b) with no shadow,
+//     pixels behind it; the name is Chivo 800 at 52px (34 b2b, 40 or 30 when long) with no shadow,
 //     white, on a neutral shade (no violet cast); the schedule range is one
 //     line at 28px (390) / 22px (320); the credit is visible with the licence or source
 //   · the print accent ledger covers the whole roster, each row sourced and dated
@@ -547,10 +547,11 @@ try {
           const low = ev.labels.filter(l => l.ratio < l.floor);
           check(!low.length, `${tag}: below AA over the photo: ${low.map(l => `${l.label} "${l.text}" ${l.ratio}:1 on rgb(${l.bg.join(',')}) (floor ${l.floor})`).join('; ')}`);
           const t = ev.type;
-          // The name: Chivo 800 at 40px (32 on a b2b), no text shadow, white, whole.
+          // The name: Chivo 800 at 52px (34 on a b2b, 40 or 30 when long), no text shadow, white, whole.
           // A single word too wide for the box is fitted down (fitWords, to 28px)
           // rather than clipped: "UNDERWORLD" at 320.
-          const wantPx = a.parts > 1 ? 32 : 40;
+          const len = (a.parts > 1 ? a.billing : a.name).length; // long billings step down so they stay clear of the controls
+          const wantPx = len > 40 ? 30 : a.parts > 1 ? 34 : len > 24 ? 40 : 52;
           const sizeOk = n => n.px === wantPx || (n.fitted && n.px >= 28 && n.px < wantPx);
           check(!!t.name && sizeOk(t.name) && t.name.weight === 800 && /^Chivo\b/.test(t.name.family) && t.name.shadow === 'none' && !t.name.clipped,
             `${tag}: the name is ${t.name ? `${t.name.px}px/${t.name.weight} ${t.name.family.split(',')[0]} shadow ${t.name.shadow}${t.name.clipped ? ' clipped' : ''}` : 'missing'} (want Chivo 800 ${wantPx}px, or fitted to no less than 28px, no shadow)`);
@@ -563,13 +564,8 @@ try {
           // The schedule range: one line at 28px (390) / 22px (320), Geologica, with both times.
           if (t.clock) check(Math.abs(t.clock.px - (width === 390 ? 28 : 22)) <= 0.6 && t.clock.lines === 1 && !t.clock.clipped && /^Geologica\b/.test(t.clock.family) && /\d.*→.*\d/.test(t.clock.text),
             `${tag}: the schedule range is ${t.clock.px}px, ${t.clock.lines} line(s)${t.clock.clipped ? ', clipped' : ''}, ${t.clock.family.split(',')[0]} "${t.clock.text}" (want one line at ${width === 390 ? 28 : 22}px, start → end)`);
-          // The credit: author and licence visible under the hero.
-          const row = await o.page.evaluate((n) => (window.PLURSKY_ARTIST_PHOTOS || {})[window.PlurskyArtistKey.artistKey(n)] || null, a.name);
-          // A photo from the act's own site has no licence: it names its source, or the photographer via that source.
-          const official = row?.source === 'official';
-          const want = official ? (row.photographer ? `${row.author} · via ${row.publisher} · Cropped` : `Source: ${row.author} · Cropped`) : null;
-          check(!!t.credit && !!row && (official ? !!row.publisher && t.credit.trim() === want : t.credit.includes(row.author) && /CC[0 ]|Public|Press/.test(t.credit)),
-            `${tag}: the credit reads "${t.credit}" (want ${want || `${row?.author} and the licence`})`);
+          // The photo stands alone: names are on photo-credits.html (test-photo-credits.mjs).
+          check(!t.credit, `${tag}: a credit line is on the photo ("${t.credit}")`);
           const hf = await fontEvidence(o.page, HERO_FONT_SAMPLES);
           const wrong = hf.samples.filter(s => !s.absent && !s.ok);
           check(!wrong.length, `${tag}: hero type rendered with the wrong face: ${wrong.map(s => `${s.sel} → ${s.rendered}`).join('; ')}`);

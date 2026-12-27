@@ -38,14 +38,15 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* One look, the app's own: the Today print. Sora throughout (600 display and
-   names, 500 labels and times, 400 body), charcoal paper, cream bands, spaced
-   labels, numbered rows. Tokens are the app's dark values (index.html
+/* One look, the app's own: Chivo for titles, Geologica for everything else,
+   charcoal paper, and one field at dusk behind the opening. Tokens are the app's dark values (index.html
    :root[data-mode="dark"] .np). Self-hosted fonts only; no third-party requests. */
-@font-face{font-family:Sora;font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/sora-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Sora;font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/sora-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root {
   color-scheme: dark;
   --paper: #151C1D;
@@ -67,7 +68,8 @@
   --live: #3DF5A0;
   --fest: #F4511E;
   --phase: var(--signal);
-  --f-ui: Sora, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --f-title: Chivo, "Helvetica Neue", system-ui, sans-serif;
+  --f-ui: Geologica, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 html { background: var(--paper); -webkit-text-size-adjust: 100%; }
@@ -393,6 +395,27 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
 .ob-foot .alt { flex: none; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ── one night: the opening stands in the same field as the app's home screen ── */
+.top { background: #0B1420; }
+.rule { display: none; }
+.wordmark { font: 800 19px/1 var(--f-title); letter-spacing: -.02em; }
+.wordmark sup { font-size: .5em; vertical-align: .7em; }
+.top nav a { font-size: 15px; letter-spacing: 0; text-transform: none; color: #F5F3ED; }
+.btn.primary, .btn.primary:hover { background: #F5F3ED; border-color: #F5F3ED; color: #151C1D; font-weight: 700; }
+.hero { position: relative; isolation: isolate; }
+.hero-sky { position: absolute; z-index: -1; inset: 0 0 auto; height: max(780px, 100vh); overflow: hidden; pointer-events: none; background: #0B1420; }
+.hero-sky video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 100%; }
+.hero-sky::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0B1420, rgba(11,20,32,.3) 22%, rgba(11,20,32,.34) 62%, rgba(21,28,29,.6) 84%, var(--paper)); }
+.hero .meta { display: none; }
+.hero-head { min-height: max(620px, calc(100vh - 150px)); display: flex; flex-direction: column; text-shadow: 0 0 14px rgba(8,14,22,.6), 0 1px 3px rgba(8,14,22,.45); }
+.hero-head .btn, .hero-head .band { text-shadow: none; }
+h1 { font: 800 clamp(62px, 18vw, 150px)/1 var(--f-title); letter-spacing: -.035em; text-transform: none; margin-top: 34px; }
+h1 span.dim { color: #F5F3ED; opacity: .62; }
+.hero .lede { color: #F5F3ED; font-size: 17px; line-height: 1.5; margin: auto 0 20px; padding-top: 170px; }
+.hero .btn:not(.primary) { background: rgba(11,20,32,.6); border-color: rgba(245,243,237,.5); }
+.step h2, .wrap > h2, section h2 { font-family: var(--f-title); font-weight: 800; letter-spacing: -.03em; text-transform: none; }
+@media (max-width: 760px) { .top .btn.small { background: transparent; border-color: rgba(245,243,237,.5); color: #F5F3ED; } }
 </style>
 </head>
 <body>
@@ -417,6 +440,7 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
 
 <main id="top">
   <section class="hero">
+    <div class="hero-sky" aria-hidden="true"><video id="heroSky" poster="/night-dusk.webp" muted playsinline preload="none"></video></div>
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-head">
@@ -562,6 +586,16 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
     </div>
   </section>
 </main>
+<script>
+  // The ribbons move only for people who have not asked for less motion or data.
+  // The film has no pause button, so it plays once and rests on its last frame.
+  (function () {
+    var v = document.getElementById('heroSky'), c = navigator.connection;
+    if (!v || (c && c.saveData) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.src = '/night-dusk.mp4'; var p = v.play(); if (p && p.catch) p.catch(function () {});
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (v.ended) return; var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause(); }).observe(v);
+  })();
+</script>
 
 <footer><div class="wrap guides"><span class="lbl">Festival guides</span><ul><!--__FESTIVAL_GUIDES__--></ul></div><div class="wrap"><span>PLURSKY® · Festival companion. Sample screens use real Escape Halloween 2026 set times; the counts on them are examples.</span><nav><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav></div></footer>
 
