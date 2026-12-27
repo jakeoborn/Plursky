@@ -744,8 +744,8 @@ function _HistLibrary({
   var mine = React.useMemo(() => new Set((career && career.years || []).map(y => y.editionId).filter(Boolean)), [career]);
   var [q, setQ] = React.useState("");
   var [kind, setKind] = React.useState("all");
-  var query = _histFold(q.trim());
-  var shown = editions.filter(e => (kind === "all" || kind === "times" === (e.completeness !== "lineup_only")) && (!query || _histFold(`${e.festivalName} ${e.name} ${e.year}`).includes(query)));
+  var query = q.trim();
+  var shown = editions.filter(e => (kind === "all" || kind === "times" === (e.completeness !== "lineup_only")) && (!query || billedNameMatches(`${e.festivalName} ${e.name} ${e.year}`, query)));
   var years = [...new Set(shown.map(e => e.year))].sort((a, b) => b - a);
   var allYears = [...new Set(editions.map(e => e.year))].sort((a, b) => b - a);
   var festivals = new Set(editions.map(e => e.festivalId)).size;
@@ -1748,7 +1748,7 @@ function _HistEdition({
   }), React.createElement("path", {
     d: "M12 11 V16.5 M12 7.6 V7.5"
   })));
-  var query = _histFold(q.trim());
+  var query = q.trim();
   var time = s => s.billStart ? `Bill from ${fmt12(s.billStart)}` : s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
   var notes = (e?.notes || []).filter(n => !n.days || query || n.days.includes(day));
   var missing = e?.coverage?.missing || [];
@@ -1860,7 +1860,7 @@ function _HistEdition({
     var note = e.provenance?.unofficial ? `Lineup from ${meta.unofficialSource?.name || "a published source"}.${e.provenance.source?.scope === "partial" ? " It names only part of the lineup." : ""} Set times are not shown.` : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     var list;
     if (query || day === "all" || !printedDays) {
-      var hits = e.artists.filter(a => !query || _histFold(a.name).includes(query)).sort(byName);
+      var hits = e.artists.filter(a => !query || billedNameMatches(a.name, query)).sort(byName);
       list = React.createElement(React.Fragment, null, React.createElement("ul", {
         "aria-label": "Lineup",
         style: {
@@ -1919,7 +1919,7 @@ function _HistEdition({
       }
     }, note), list);
   } else if (e && query) {
-    var _hits = e.sets.filter(s => _histFold(s.billing || view.artist[s.artistId]?.name).includes(query));
+    var _hits = e.sets.filter(s => billedNameMatches(s.billing || view.artist[s.artistId]?.name, query));
     body = React.createElement(React.Fragment, null, meta.days.map(d => {
       var rows = _hits.filter(s => s.day === d.day).sort(view.byTime);
       if (!rows.length) return null;

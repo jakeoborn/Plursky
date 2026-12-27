@@ -358,12 +358,12 @@ function OnboardingModal({ onDone, setState, state }) {
   const scanFirst = page === "scan";
   const story = typeof page === "number" && page < 3;
   const cur = PAGES[story ? page : 2];
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const now = Date.now();
   const upcoming = FESTIVALS_REGISTRY
     .filter(f => (f.config.endMs || 0) >= now)
     .sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  const list = upcoming.filter(f => !term || `${f.config.name} ${f.config.location}`.toLowerCase().includes(term));
+  const list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
   // The bottom button never offers a festival that has already ended (a
   // fresh install opens on the bundled default, which can be past): it
   // offers the soonest festival the list itself would let you enter.
@@ -569,16 +569,16 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
     if (dayHits.length) return dayHits.includes(a.day);
     const stage = STAGES.find(s => s.id === a.stage);
     return (
-      a.name.toLowerCase().includes(query) ||
-      a.genre.toLowerCase().includes(query) ||
-      (stage?.name || "").toLowerCase().includes(query) ||
+      billedNameMatches(a.name, query) ||
+      billedNameMatches(a.genre, query) ||
+      billedNameMatches(stage?.name, query) ||
       (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) ||
       (stage?.vibe || "").toLowerCase().includes(query) ||
       (["legend","legendary","sunrise","b2b"].includes(query) && isLegendary(a))
     );
   }).sort((a, b) => {
-    const aStart = a.name.toLowerCase().startsWith(query);
-    const bStart = b.name.toLowerCase().startsWith(query);
+    const aStart = billedNameRank(a.name, query) >= 80;
+    const bStart = billedNameRank(b.name, query) >= 80;
     if (aStart !== bStart) return aStart ? -1 : 1;
     if (a.day !== b.day) return a.day - b.day;
     return toNightMin(a.start) - toNightMin(b.start);

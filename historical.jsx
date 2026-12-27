@@ -508,9 +508,9 @@ function _HistLibrary({ state, setState }) {
 
   const [q, setQ] = React.useState("");
   const [kind, setKind] = React.useState("all");
-  const query = _histFold(q.trim());
+  const query = q.trim();
   const shown = editions.filter(e => (kind === "all" || (kind === "times") === (e.completeness !== "lineup_only"))
-    && (!query || _histFold(`${e.festivalName} ${e.name} ${e.year}`).includes(query)));
+    && (!query || billedNameMatches(`${e.festivalName} ${e.name} ${e.year}`, query)));
   const years = [...new Set(shown.map(e => e.year))].sort((a, b) => b - a);
   const allYears = [...new Set(editions.map(e => e.year))].sort((a, b) => b - a);
   const festivals = new Set(editions.map(e => e.festivalId)).size;
@@ -1159,7 +1159,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
     </button>
   );
 
-  const query = _histFold(q.trim());
+  const query = q.trim();
   const time = s => s.billStart ? `Bill from ${fmt12(s.billStart)}` : s.start == null ? "Time not confirmed" : s.end ? `${fmt12(s.start)} – ${fmt12(s.end)}` : fmt12(s.start);
   // The edition's dated notes that bear on what is on screen: edition-wide
   // ones always, a day's own only on that day (all of them while searching).
@@ -1217,7 +1217,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
       : `Set times not verified for this edition: no official set times survive${printedDays ? `. Days${e.stages.length ? " and stages" : ""} are as the official lineup printed them.` : ", so only the lineup is shown."}`;
     let list;
     if (query || day === "all" || !printedDays) {
-      const hits = e.artists.filter(a => !query || _histFold(a.name).includes(query)).sort(byName);
+      const hits = e.artists.filter(a => !query || billedNameMatches(a.name, query)).sort(byName);
       list = (
         <>
           <ul aria-label="Lineup" style={{ listStyle: "none", margin: 0, padding: 0 }}>{hits.map(a => nameRow(a, place(a)))}</ul>
@@ -1244,7 +1244,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
       </>
     );
   } else if (e && query) {
-    const hits = e.sets.filter(s => _histFold(s.billing || view.artist[s.artistId]?.name).includes(query));
+    const hits = e.sets.filter(s => billedNameMatches(s.billing || view.artist[s.artistId]?.name, query));
     body = (
       <>
         {meta.days.map(d => {

@@ -14,12 +14,6 @@ function isLegendary(a) {
   return false;
 }
 
-// Search folds case AND accents ("chloe" finds "Chloé Caillet"); the row
-// still shows the official spelling.
-function _searchFold(s) {
-  return String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-}
-
 // ── ICS calendar export ──────────────────────────────────────
 function _msToIcsDate(ms) {
   const d = new Date(ms);
@@ -708,9 +702,6 @@ function LineupScreen({ state, setState }) {
   // Wholly untimed (no act has a set time): what the user saves is a
   // SHORTLIST, and search and the shortlist span every day.
   const _untimed = shortlistMode();
-  // Accent folding is part of the opt-in shortlist; other lineups keep
-  // today's case-only match.
-  const _fold = _untimed ? _searchFold : (s => String(s || "").toLowerCase());
   const [filter, setFilter] = React.useState("all"); // all | saved
   const [stageFilter, setStageFilter] = React.useState("all"); // all | stage id
   const [tierFilter, setTierFilter] = React.useState("all"); // all | head | prime | open | legend
@@ -1033,7 +1024,7 @@ function LineupScreen({ state, setState }) {
   // act is found wherever it plays (Day TBA included) without tapping days.
   const _acrossDays = _untimed && (!!q.trim() || filter === "saved");
   const dayArtists = React.useMemo(() => {
-    const term = _fold(q.trim());
+    const term = q.trim();
     return lineupFor(weekendFilter)
       .filter(a => _acrossDays || a.day === day)
       .filter(a => weekendFilter === "all" || actPlaysWeekend(a, weekendFilter))
@@ -1051,9 +1042,9 @@ function LineupScreen({ state, setState }) {
       .filter(a => {
         if (!term) return true;
         const st = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-        return _fold(a.name).includes(term)
-          || _fold(a.genre).includes(term)
-          || _fold(st?.name).includes(term);
+        return billedNameMatches(a.name, term)
+          || billedNameMatches(a.genre, term)
+          || billedNameMatches(st?.name, term);
       })
       .sort((a, b) => {
         // Across days (untimed search or shortlist): in day order, pending last.
@@ -1085,14 +1076,14 @@ function LineupScreen({ state, setState }) {
   // user to tap all three chips to find out. Same name/genre/stage test as the
   // filter above, day deliberately ignored.
   const _otherDayHits = React.useMemo(() => {
-    const term = _fold(q.trim());
+    const term = q.trim();
     if (!term) return 0;
     return lineupFor(weekendFilter).filter(a => {
       if (a.day === day) return false;
       const st = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-      return _fold(a.name).includes(term)
-        || _fold(a.genre).includes(term)
-        || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term)
+        || billedNameMatches(a.genre, term)
+        || billedNameMatches(st?.name, term);
     }).length;
   }, [q, day, weekendFilter]);
 

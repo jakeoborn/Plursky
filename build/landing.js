@@ -1058,8 +1058,8 @@ function GeneralLandingScreen({
     }));
   }, [moments, activeId, setState]);
   var saved = ordered.filter(f => savedIds.includes(f.config.id));
-  var term = q.trim().toLowerCase();
-  var matches = f => (!term || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term)) && (region === "all" || _festivalRegion(f) === region) && (month === "any" || _festivalMonthKey(f) === month);
+  var term = q.trim();
+  var matches = f => (!term || billedNameMatches(`${f.config.name} ${f.config.location || ""}`, term)) && (region === "all" || _festivalRegion(f) === region) && (month === "any" || _festivalMonthKey(f) === month);
   var browse = ordered.filter(matches);
   var phaseOf = f => typeof _festivalPhase === "function" ? _festivalPhase(f, now) : "upcoming";
   var comingUp = ordered.filter(f => {

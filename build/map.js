@@ -3141,26 +3141,18 @@ function MapScreen({
   var dist = Math.sqrt(dx * dx + dy * dy);
   var walk = computeWalkRange(avatar, stage, dist, NOW.time);
   var searchQuery = search.trim().toLowerCase();
-  var _relevance = (name, term) => {
-    var n = name.toLowerCase();
-    if (n === term) return 100;
-    if (n.startsWith(term)) return 80;
-    if (n.split(/\s+/).some(w => w.startsWith(term))) return 60;
-    if (n.includes(term)) return 40;
-    return 0;
-  };
   var stageMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return STAGES.map(s => ({
       s,
-      score: _relevance(s.name, searchQuery)
+      score: billedNameRank(s.name, searchQuery)
     })).filter(x => x.score > 0).sort((a, b) => b.score - a.score).map(x => x.s);
   }, [searchQuery]);
   var artistMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return ARTISTS.map(a => ({
       a,
-      score: _relevance(a.name, searchQuery)
+      score: billedNameRank(a.name, searchQuery)
     })).filter(x => x.score > 0).sort((x, y) => y.score - x.score || (y.a.tier || 0) - (x.a.tier || 0)).slice(0, 16).map(x => x.a);
   }, [searchQuery]);
   var handleMapClick = e => {

@@ -4568,9 +4568,9 @@ function _ReviewPicker({ moments, onClose, onApply }) {
   const [night, setNight] = React.useState(first.night);
   const [q, setQ] = React.useState("");
   const saved = React.useMemo(() => { try { return new Set(JSON.parse(localStorage.getItem(`${fid}_saved_v1`) || "[]")); } catch { return new Set(); } }, [fid]);
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const sets = _reviewLineup(first, night)
-    .filter(a => !term || a.name.toLowerCase().includes(term))
+    .filter(a => !term || billedNameMatches(a.name, term))
     .sort((a, b) => (saved.has(b.id) - saved.has(a.id)) || (typeof toNightMin === "function" && a.start && b.start ? toNightMin(a.start) - toNightMin(b.start) : 0));
   const nights = Object.entries((cfg && cfg.dayDates) || {}).map(([n, d]) => ({ n: Number(n), label: d.short || `DAY ${n}` }));
   const stageOf = id => stages.find(s => s.id === id);
@@ -7923,14 +7923,14 @@ function MemoriesScreen({ state, setState }) {
               // the Wall draw six tiles under a "5 MOMENTS" header, and label
               // two copies of one photo as a burst.
               const canon = wallMoments;
-              const q = memQuery.trim().toLowerCase();
+              const q = memQuery.trim();
               if (!q) return canon;
               return canon.filter(m => {
                 const a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
                 const s = a ? STAGES.find(st => st.id === a.stage) : null;
-                return (a?.name || "").toLowerCase().includes(q)
-                  || (m.confirmedSong || "").toLowerCase().includes(q)
-                  || (s?.name || "").toLowerCase().includes(q);
+                return billedNameMatches(a?.name, q)
+                  || billedNameMatches(m.confirmedSong, q)
+                  || billedNameMatches(s?.name, q);
               });
             })()}
             onOpenLightbox={openLightbox}

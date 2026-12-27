@@ -876,9 +876,9 @@ function GeneralLandingScreen({ state, setState }) {
   }, [moments, activeId, setState]);
 
   const saved = ordered.filter(f => savedIds.includes(f.config.id));
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const matches = (f) => (!term
-    || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term))
+    || billedNameMatches(`${f.config.name} ${f.config.location || ""}`, term))
     && (region === "all" || _festivalRegion(f) === region)
     && (month === "any" || _festivalMonthKey(f) === month);
   // Every registry entry appears EXACTLY ONCE in Browse, using the existing
