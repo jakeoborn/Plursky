@@ -8286,9 +8286,6 @@ function MeScreen({ state, setState }) {
     window.plurskyEditName().then(next => { if (next) setLocalName(next); });
   };
 
-  // Ping code (e.g. SAGE) — exported on window by map.jsx
-  const pingCode = (typeof window.getMyPingCode === "function" ? window.getMyPingCode() : "PLUR");
-
   // Your crew colour: the same hue friends see on your map pin (supabase.jsx
   // _presColor), so the chip here and your dot on their map match.
   const pingColor = typeof _presColor === "function" && typeof _myPresId === "function"
@@ -8411,7 +8408,7 @@ function MeScreen({ state, setState }) {
                 )}
                 <span className="me-pass-code">
                   <span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 999, background: pingColor, display: "inline-block", flexShrink: 0 }}/>
-                  <span>Friend code: {pingCode}{setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : ""}</span>
+                  <span>Your crew color{setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : ""}</span>
                 </span>
               </div>
             </div>

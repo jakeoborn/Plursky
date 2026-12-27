@@ -236,6 +236,9 @@
   {"id": "msg-1", "commit": "this change", "what": "a waiting message was dropped when the server answered with a setup error", "guards": ["test:test-private-messages"]},
   {"id": "setlist-200", "commit": "this change", "what": "a Wi-Fi login page or proxy error read as \"no setlists\" for a day", "guards": ["test:test-setlist-404"]},
   {"id": "wellness-ink", "commit": "this change", "what": "wellness panel readings nearly invisible in Light", "guards": ["test:test-past-breakages"]},
-  {"id": "search-spelling", "commit": "this change", "what": "\"tiesto\" did not find Tiësto, and \"sonar\" did not find Sónar", "guards": ["test:test-past-breakages", "test:test-tagger-trusted-gps"]}
+  {"id": "search-spelling", "commit": "this change", "what": "\"tiesto\" did not find Tiësto, and \"sonar\" did not find Sónar", "guards": ["test:test-past-breakages", "test:test-tagger-trusted-gps"]},
+  {"id": "crew-tab", "commit": "this change", "what": "opening another tab dropped you from your crew", "guards": ["test:test-crew-membership"]},
+  {"id": "crew-leave", "commit": "this change", "what": "after Leave the crew kept getting your name and saved sets", "guards": ["test:test-crew-membership"]},
+  {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]}
  ]
 }

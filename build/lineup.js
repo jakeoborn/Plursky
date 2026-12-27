@@ -1082,6 +1082,7 @@ function LineupScreen({
   });
   var _schedTBA = typeof isScheduleTBA === "function" && isScheduleTBA() || shortlistMode();
   var _untimed = shortlistMode();
+  var crew = useCrewMembers();
   var [filter, setFilter] = React.useState("all");
   var [stageFilter, setStageFilter] = React.useState("all");
   var [tierFilter, setTierFilter] = React.useState("all");
@@ -2365,9 +2366,7 @@ function LineupScreen({
         style: {
           font: "400 13px/1.385 var(--f-ui)",
           color: "var(--ink-2)",
-          whiteSpace: "nowrap",
-          overflow: "hidden",
-          textOverflow: "ellipsis"
+          overflowWrap: "break-word"
         }
       }, React.createElement("span", {
         "aria-hidden": "true",
@@ -2414,7 +2413,14 @@ function LineupScreen({
           font: "400 13px/1.385 var(--f-ui)",
           color: "var(--ink-2)"
         }
-      }, attendWindowLabel(a, win)), clashWith && !pinned && clashWith.map(o => React.createElement("span", {
+      }, attendWindowLabel(a, win)), crewSavedLine(crew, a.id) && React.createElement("span", {
+        "data-crew-saved": a.id,
+        style: {
+          font: "600 13px/1.385 var(--f-ui)",
+          color: "var(--acc-ink)",
+          overflowWrap: "anywhere"
+        }
+      }, crewSavedLine(crew, a.id)), clashWith && !pinned && clashWith.map(o => React.createElement("span", {
         key: o.id,
         "data-clash-with": o.id,
         style: {

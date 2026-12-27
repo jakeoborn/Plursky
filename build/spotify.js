@@ -12266,7 +12266,6 @@ function MeScreen({
       if (next) setLocalName(next);
     });
   };
-  var pingCode = typeof window.getMyPingCode === "function" ? window.getMyPingCode() : "PLUR";
   var pingColor = typeof _presColor === "function" && typeof _myPresId === "function" ? _presColor(_myPresId()) : "var(--signal-ink)";
   var [crewCount, setCrewCount] = React.useState(() => {
     try {
@@ -12383,7 +12382,7 @@ function MeScreen({
       display: "inline-block",
       flexShrink: 0
     }
-  }), React.createElement("span", null, "Friend code: ", pingCode, setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : "")))))), plusActive ? React.createElement(PlusActiveRow, null) : React.createElement("button", {
+  }), React.createElement("span", null, "Your crew color", setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : "")))))), plusActive ? React.createElement(PlusActiveRow, null) : React.createElement("button", {
     onClick: () => setPlusOpen(true),
     "aria-label": "Plursky Plus — see what's included and subscribe",
     style: {

@@ -106,7 +106,7 @@ try {
       localStorage.setItem('onboarded', 'v1'); localStorage.setItem('active_festival_id', fid); localStorage.setItem('active_festival_explicit', '1');
       localStorage.setItem('cloud_nudge_seen', '1'); localStorage.setItem('setup_banner_dismissed', '1'); localStorage.setItem('notif_nudge_dismissed', '1');
       localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(saved));
-      localStorage.setItem('ping_code', 'ECHO'); localStorage.setItem('plursky_pid', 'today-print-gate');
+      localStorage.setItem('plursky_pid', 'today-print-gate');
       localStorage.setItem('plursky.appearance', pick);
       for (const [k, v] of Object.entries(extra)) localStorage.setItem(k, v);
       if (navigator.getBattery) navigator.getBattery = () => Promise.resolve({ level: 1, charging: true, chargingTime: 0, dischargingTime: Infinity, addEventListener() {}, removeEventListener() {} });
