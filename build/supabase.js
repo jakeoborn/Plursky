@@ -2265,14 +2265,6 @@ function FriendsCard({
     window.addEventListener("plursky:display-name", onName);
     return () => window.removeEventListener("plursky:display-name", onName);
   }, []);
-  React.useEffect(() => {
-    if (!myName && state.spotifyConnected) {
-      ensureSpotifyProfile().then(p => {
-        var first = p?.name?.split(/\s+/)[0] || "";
-        if (first && !localStorage.getItem("plursky_display_name")) setMyName(first);
-      });
-    }
-  }, [state.spotifyConnected]);
   var myId = sbGetMyPresId();
   var friends = Object.entries(snap).filter(([id]) => id !== myId).map(([id, e]) => ({
     id,

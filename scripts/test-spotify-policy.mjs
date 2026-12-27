@@ -69,6 +69,7 @@ else {
   if (state.spotifyConnected || state.spotifyProfile || state.saved.length !== 1) bad.push(`Disconnect left the wrong state: ${JSON.stringify(state)}`);
   if (used.size < 5) bad.push(`only ${used.size} Spotify storage keys found (control)`);
 }
+if (/ensureSpotifyProfile/.test(SRC["supabase.jsx"])) bad.push("supabase.jsx reads the Spotify profile again: the crew's live name goes to the server");
 if (!/delete row\.meta\.spotify/.test(read("supabase.jsx"))) bad.push("a push no longer takes the old Spotify profile out of the account");
 
 if (bad.length) {

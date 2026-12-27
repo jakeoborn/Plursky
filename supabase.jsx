@@ -2007,15 +2007,6 @@ function FriendsCard({ state, setState }) {
     return () => window.removeEventListener("plursky:display-name", onName);
   }, []);
 
-  React.useEffect(() => {
-    if (!myName && state.spotifyConnected) {
-      ensureSpotifyProfile().then(p => {
-        const first = p?.name?.split(/\s+/)[0] || "";
-        if (first && !localStorage.getItem("plursky_display_name")) setMyName(first);
-      });
-    }
-  }, [state.spotifyConnected]);
-
   const myId    = sbGetMyPresId();
   const friends = Object.entries(snap)
     .filter(([id]) => id !== myId)

@@ -15249,7 +15249,7 @@ function PlusGate({
       setBusy(false);
     }
   };
-  var _PLUS_BENEFITS = [["Full-quality exports", "1080p, no watermark, unlimited shares"], ["Cloud backup", "Your photos and clips, restored on any device"], ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"], ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"]];
+  var _PLUS_BENEFITS = [["Full-quality exports", "1080p, no watermark, unlimited shares"], ["Cloud backup", "Your photos and clips, restored on any device"], ["Every card and recap", "Set-card exports and premium recap styles"], ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"]];
   var isNative = !!window.Capacitor?.isNativePlatform?.();
   var priceOf = id => live && live[id] || null;
   var PLANS = [{

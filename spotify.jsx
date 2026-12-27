@@ -8189,7 +8189,7 @@ function MeScreen({ state, setState }) {
   // Plursky+ paywall overlay, opened from the always-visible row below.
   // App Review 2.1(b) rejected 1.12: every other paywall entry sits behind
   // content a fresh install does not have — cloud backup needs imported
-  // moments AND the MANAGE toggle, hidden gems needs a connected Spotify,
+  // moments AND the MANAGE toggle,
   // trading cards needs a saved lineup. A reviewer could reach none of
   // them, so the IAPs read as missing. This row is the unconditional one.
   const [plusOpen, setPlusOpen] = React.useState(false);
@@ -8381,7 +8381,7 @@ function MeScreen({ state, setState }) {
 
         {/* ── Festival Recap entry (v145) ───────────────────────────
             Summary of the weekend — sets caught,
-            top stage, top genre, hidden gems. Lives behind a big card
+            top stage, top genre. Lives behind a big card
             on Me so it's discoverable but optional. Only renders once
             the festival is over (otherwise the stats are noise). */}
         {typeof window.FESTIVAL_CONFIG?.endMs === "number" && Date.now() > window.FESTIVAL_CONFIG.endMs && (
@@ -10729,7 +10729,7 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
   const _PLUS_BENEFITS = [
     ["Full-quality exports", "1080p, no watermark, unlimited shares"],
     ["Cloud backup", "Your photos and clips, restored on any device"],
-    ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"],
+    ["Every card and recap", "Set-card exports and premium recap styles"],
     ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"],
   ];
 
@@ -10744,7 +10744,7 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
   // 3.1.1), and #98's new error line had just made the column taller still.
   // Nothing about it was device-specific: a fixed 460 cannot hold content that
   // grows. Do NOT "simplify" this back to one absolute layer — the two inline
-  // callers (hidden gems, trading-cards export) pass REAL children whose
+  // callers (the trading-cards export) pass REAL children whose
   // height must still drive the box, so neither layer can be the sole sizer.
   // A grid cell takes the max, which is the only rule that serves both.
   const isNative = !!window.Capacitor?.isNativePlatform?.();
