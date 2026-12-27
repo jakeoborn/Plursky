@@ -70,6 +70,13 @@ function emptyDaysOf(id, root) {
   return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')).emptyDays || []).length : 0;
 }
 
+// Last year's own festival page, when it shows a stage layout this year's lacks.
+// Read by the map answer and by the page's fingerprint, so both move together.
+export function lastYearsMap(cfg, DS) {
+  const was = DS[`${cfg.id.replace(/-\d{4}$/, '')}-${cfg.year - 1}`]?.config;
+  return was && plateFor(was) ? was : null;
+}
+
 // The set hours of the last two years' editions: a page with no times of its own
 // answers "first and last sets" from one of them, so a corrected hour moves it.
 export function pastSetHours(id, root = ROOT) {
