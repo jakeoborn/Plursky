@@ -38,6 +38,7 @@ h3 { font-size:18px; font-weight:600; margin:26px 0 6px; }
 ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
 ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; }
 ul.sets li time, ul.sets li .tba { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
+ul.sets + .note { margin:8px 0 0; font-size:13px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
 .via { color:var(--text-3); font-size:12px; font-style:italic; }
 dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
@@ -122,6 +123,15 @@ ol.steps .mv b.dn { color:var(--flare); }
 .set .tag.close { background:transparent; color:var(--flare); border:1px solid var(--flare); }
 .set .tag { font-size:11px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--on-signal); background:var(--signal); border-radius:3px; padding:1px 6px; align-self:center; }
 details.more { margin-top:12px; }
+details.yr { margin:0; border-top:1px solid var(--line); }
+details.yr:last-child { border-bottom:1px solid var(--line); }
+details.yr summary { gap:10px; min-height:52px; }
+details.yr summary h3 { margin:0; color:var(--ink); }
+details.yr summary span { color:var(--text-2); font-size:14px; font-weight:400; }
+details.more > summary { list-style:none; }
+details.more > summary::-webkit-details-marker { display:none; }
+details.more > summary::after { content:"+"; margin-left:auto; font-size:24px; font-weight:400; color:var(--text-2); }
+details.more[open] > summary::after { content:"\2212"; }
 details.more summary { cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--signal); }
 ul.partners { padding-left:18px; columns:2 220px; }
 ul.partners li { padding:4px 0; break-inside:avoid; }

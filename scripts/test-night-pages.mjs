@@ -119,6 +119,30 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
   check(!v.loop && v.ended && v.paused && v.len <= 5, `the welcome film plays once and stays still (${JSON.stringify(v)})`);
   await ctx.close();
 }
+// Long pages stay scannable on a phone: the welcome page was 28,500 px and an
+// artist with a long career 20,500 px before their lists folded. Everything
+// folded still opens, and the festival search reaches both lists.
+{
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
+  const page = await ctx.newPage();
+  for (const [url, max] of [['/welcome/', 7000], ['/artists/tiesto/', 9000], ['/artists/fisher/', 8000]]) {
+    await page.goto(BASE + url, { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
+    const tall = await page.evaluate(() => document.documentElement.scrollHeight);
+    check(tall <= max, `${url} is ${tall} px tall on a phone, at most ${max}`);
+  }
+  await page.goto(BASE + '/welcome/', { waitUntil: 'load' });
+  const rows = () => page.locator('#festList .fest-row').count();
+  const total = await page.evaluate(() => +document.getElementById('segUpN').textContent), first = await rows();
+  if (total > 10) {
+    check(first === 8, `the festival list opens with 8 rows (${first})`);
+    await page.click('#festMore');
+    check(await rows() === total && await page.locator('#festMore').isHidden(), `"Show all" lists all ${total}`);
+  }
+  const past = await page.evaluate(() => { const d = new Date().toISOString().slice(0, 10); return window.WELCOME_DATA.festivals.find(f => f.end && f.end < d && f.end.slice(0, 4) === d.slice(0, 4))?.name || null; });
+  if (past) { await page.fill('#festFind', past); check((await page.locator('#festList h3').allTextContents()).includes(past), `searching "${past}" finds an ended festival from the Coming up list`); }
+  await ctx.close();
+}
 // On a phone, words never run under a button: the waiting posts on a festival
 // page, and the longest billings under the artist screen's top controls.
 for (const width of [320, 390]) {
