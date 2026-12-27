@@ -54,6 +54,7 @@ import { parseTimeWarpLineup, parseTimeWarpClassic, parseTimeWarpMannheim, heade
 import { parsePorDia as lbPorDia, parseGrid as lbGrid, parseCards as lbCards, printedRun as lbRun, dayHeading as lbHeading, tabPrints as lbTab } from "./historical/lollabr-lineup.mjs";
 import { parseAwakeningsLineup, awakeningsRows, printedDate as awPrintedDate } from "./historical/awakenings-lineup.mjs";
 import { parseCreamfieldsArtists, creamfieldsRows } from "./historical/creamfields-artists.mjs";
+import { parseDwpLineup, printedDays as dwpPrintedDays } from "./historical/extract-dwp-lineup.mjs";
 import { parseEfLineup, printedRun as efPrintedRun } from "./historical/ef-lineup.mjs";
 import { censusRow, runDates, CENSUS as CREAMFIELDS_CENSUS } from "./historical/extract-creamfields.mjs";
 import { METHOD as UNOFFICIAL_METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, billedIn, censusRun, clashfinderDay, parseClashfinder, sourceProblems, graphicReadRows, graphicReadsAgree } from "./historical/unofficial.mjs";
@@ -1325,6 +1326,17 @@ if (base && edc) {
     latMust("a credit named for an act the page does not print", arPage(), 2015, "argentina", { credits: { "MAGIA REAL": "Jean Paul Olhaberry & Boris Krivoss" } });
     const arCredit = lbPorDia(arPage({ sub: "Jean Paul Olhaberry &amp; Boris Krivoss" }), { year: 2015, site: "argentina", credits: { "Robert Plant": "Jean Paul Olhaberry & Boris Krivoss" } });
     ok(arCredit.days[0].acts[1].artist === "Robert Plant" && arCredit.credits.length === 1, `a subtitle named as a credit must be set apart, not joined: ${JSON.stringify(arCredit.credits)}`);
+    // Djakarta Warehouse Project's lineup page: a header with the run, one card per act.
+    const dwPage = ({ title = "Lineup - DWPX - 10th Anniversary Edition of Djakarta Warehouse Project", run = "10th Anniversary Edition 7,8,9 December 2018, GWK Cultural Park, Bali, Indonesia", acts = ["The Weeknd", "Goldfish &amp; Blink"] } = {}) =>
+      `<title>${title}</title><img src="/assets/images/event-info-small.png" alt="${run}">${acts.map(a => `<div class="card-content">\n<h2 class="h2 card-content-heading">${a}</h2>\n</div>`).join("")}`;
+    const dwp = parseDwpLineup(dwPage(), { year: 2018 });
+    ok(JSON.stringify([dwp.dates, dwp.acts]) === JSON.stringify([["2018-12-07", "2018-12-08", "2018-12-09"], ["The Weeknd", "Goldfish & Blink"]]), `a DWP lineup page must come back as its run and its acts: ${JSON.stringify(dwp)}`);
+    const dwMust = (what, html, year = 2018) => { let bad = false; try { parseDwpLineup(html, { year }); } catch { bad = true; } mutations++; ok(bad, `mutation not caught: ${what}`); };
+    dwMust("a DWP 2018 page read as another year's", dwPage(), 2017);
+    dwMust("a DWP header with an impossible date", dwPage({ run: "Edition 31,32 December 2018, Bali" }));
+    dwMust("a DWP page that is not the lineup", dwPage({ title: "News - Djakarta Warehouse Project" }));
+    dwMust("a DWP act listed twice", dwPage({ acts: ["Alesso", "Alesso"] }));
+    dwMust("a DWP card with no name", dwPage({ acts: ["Alesso", " "] }));
     // Awakenings' old party page: a header with the one date, area tabs, one
     // panel per tab with each set's range and name.
     const awAct = (range, name) => `<li><a href="http://www.awakenings.nl/en/artists/1/x/"><img src="x.jpg" alt="${name}"></a><p>${range}<br><span class="name"><a href="http://www.awakenings.nl/en/artists/1/x/" class="flyercolor">${name}</a></span></p></li>`;
@@ -2121,6 +2133,11 @@ for (const [id, e] of Object.entries(editions)) {
       }
       ok(e.undated && c?.valid && c.captureTimestamp.slice(0, 8) > e.days.at(-1).date.replace(/-/g, "") && run.length === e.days.length && run[d.day - 1] === d.date,
         `${id} day ${d.day}: ${d.date} is not the run its lineup page's title (${df.printed ?? "none"}) or the census (${df.dates ?? "none"}) gives, or the page was not captured after the festival`);
+    } else if (led.method === "official_lineup_html" && led.format === "dwp-lineup") {
+      // The page's own header prints the run; it was captured after the last day.
+      const c = led.considered.find(x => x.captureTimestamp === led.chosen), run = dwpPrintedDays(c?.printedRun, e.year) || [];
+      ok(e.undated && c?.valid && c.printedRun === led.datesFrom?.printed && c.captureTimestamp.slice(0, 8) > e.days.at(-1).date.replace(/-/g, "") && run.length === e.days.length && run[d.day - 1] === d.date,
+        `${id} day ${d.day}: ${d.date} is not in the run its lineup page's header prints ("${c?.printedRun}"), or the page was not captured after the festival`);
     } else if (led.method === "official_lineup_html" && e.undated) {
       // An undated page printed no days: the festival's own home page, captured
       // in the edition's year, printed them in its title.

@@ -535,6 +535,13 @@ export const EDITIONS = {
   "electric-forest-2015": { festivalId: "electric-forest", name: "Electric Forest 2015", year: 2015,
     timezone: "America/Detroit", rolloverHour: 6, method: "official_sources",
     dates: [["2015-06-25", "Thursday"], ["2015-06-26", "Friday"], ["2015-06-27", "Saturday"], ["2015-06-28", "Sunday"]] },
+  // Djakarta Warehouse Project 2018 (DWPX): the festival's own lineup page
+  // (extract-dwp-lineup.mjs, format "dwp-lineup"), two days after it closed.
+  "dwp-2018": { festivalId: "dwp", name: "Djakarta Warehouse Project 2018", year: 2018,
+    timezone: "Asia/Makassar", rolloverHour: 6, method: "official_lineup_html", undated: true,
+    dates: [["2018-12-07", "Friday"], ["2018-12-08", "Saturday"], ["2018-12-09", "Sunday"]],
+    notes: [{ asOf: "2026-12-27", text: "The festival's own lineup page printed no days and no stages, so this is who was billed, as that page listed them two days after the festival, not when or where each act played.",
+      source: "https://web.archive.org/web/20181211180655/http://www.djakartawarehouse.com/lineup" }] },
   // 2011 and 2016: the schedules survive only as graphics, so these come from
   // the festival's own lineup page (ef-lineup.mjs, extract-ef-lineup.mjs,
   // format "ef-lineup"): every billed act, with no day, stage or time.
