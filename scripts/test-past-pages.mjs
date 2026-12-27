@@ -12,6 +12,7 @@
 //   - sitemap-past.xml lists exactly the pages + the index, robots.txt points
 //     at it, and festival pages link each paged year to its /past/ page.
 // Mutations at the end prove the main checks can fail.
+import { pastPhotoSource } from './lib/past-photos.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pastPageIds } from './lib/past-pages.mjs';
@@ -161,6 +162,12 @@ for (const [edition, key, billedName] of [
 
 // The index links every edition: a page when it has one, the app otherwise.
 const index = readFileSync(join(ROOT, 'past/index.html'), 'utf8');
+// Each festival's tile shows its own photo when we hold one, and says who took it.
+for (const fid of new Set(idx.map(e => e.festivalId))) {
+  const li = index.slice(index.indexOf(`<li id="${fid}">`)).split('</summary>')[0], has = !!pastPhotoSource(ROOT, fid);
+  check(li.includes(`src="/past-photos/${fid}.webp"`) === has && existsSync(join(ROOT, 'past-photos', `${fid}.webp`)) === has, `/past/: ${fid} ${has ? 'has a photo but its tile shows none; run scripts/build-past-thumbs.mjs' : 'shows a photo we hold no source for'}`);
+}
+check(index.includes('href="/photo-credits.html#g-'), '/past/ shows photos without a Photo credits link');
 for (const e of idx) check(index.includes(`href="/past/${e.id}/"`) || index.includes(`href="/f/${e.id}/"`) || index.includes(`href="/f/${e.festivalId}-${e.year}/"`) || index.includes(`href="/?tab=past&amp;edition=${e.id}"`), `/past/ does not link ${e.id}`);
 
 // Sitemap and robots.

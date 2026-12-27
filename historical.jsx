@@ -137,6 +137,28 @@ function usePastEditionIndex() {
   return res.status === "ready" ? res.data : null;
 }
 
+// The active lineup's big names that have a reviewed photo, for photo tiles.
+// The top tier first; then the acts that led the most past bills in the
+// library, so a lineup with no tiers yet does not open on its first names in
+// the alphabet. null until the library answers, so tiles never reshuffle.
+const bigNameGenre = a => /[a-z]/i.test(a.genre || "") ? a.genre : "";
+function useBigNames(n) {
+  const [res] = useHistorical("index.json");
+  const lineup = activeLineup();
+  return React.useMemo(() => {
+    if (res.status === "loading") return null;
+    const led = new Map();
+    for (const e of _histListedEditions(res.data)) for (const t of e.top || []) { const k = t.toLowerCase(); led.set(k, (led.get(k) || 0) + 1); }
+    const seen = new Set(), score = a => led.get(a.name.toLowerCase()) || 0;
+    return lineup.filter(a => {
+      const k = String(a.name || "").toLowerCase();
+      if (!k || seen.has(k) || !getPermanentArtistImage(a.name)) return false;
+      seen.add(k);
+      return true;
+    }).sort((a, b) => (b.tier || 0) - (a.tier || 0) || score(b) - score(a)).slice(0, n);
+  }, [res, lineup, n]);
+}
+
 // before: the year of the festival it was opened from, when it was opened as
 // that festival's look-back. The page then never offers that year or a later
 // one in its year ribbon, just as the look-back itself never does.
