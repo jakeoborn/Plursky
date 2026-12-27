@@ -1009,11 +1009,18 @@ function lineupByDay(cfg, names, blocks, lead) {
 // When an edition's first set began and its last one ended, day by day, from a
 // complete archived timetable. null unless every day's latest set has an end.
 const clock12 = m => { const h = Math.floor(m / 60) % 24; return `${h % 12 || 12}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+// An edition not in the archive yet, read from the app's own timetable.
+function liveEdition(id) {
+  const cfg = REG.find(f => f.config.id === id)?.config, dates = cfg && eventDates(cfg);
+  if (!dates || weekendBlocks(cfg).length > 1) return null;
+  const sets = scheduleActs(DS[id]?.artists).map(a => ({ day: Number(a.day), start: a.start, end: a.end }));
+  const days = Object.keys(cfg.dayDates || {}).map(d => ({ day: Number(d), date: dayLabel(cfg.dayDates, d, dates).ymd }));
+  return sets.length ? { completeness: 'complete_schedule', name: cfg.name, year: cfg.year, rolloverHour: 6, days, sets } : null;
+}
 function editionSpan(id) {
   const file = path.join(root, 'data/historical/editions', `${id}.json`);
-  if (!existsSync(file)) return null;
-  const ed = JSON.parse(readFileSync(file, 'utf8'));
-  if (ed.completeness !== 'complete_schedule' || ed.status === 'canceled' || !ed.days?.length || ed.days.length > DAYS_MAX) return null;
+  const ed = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : liveEdition(id);
+  if (!ed || ed.completeness !== 'complete_schedule' || ed.status === 'canceled' || !ed.days?.length || ed.days.length > DAYS_MAX) return null;
   const rows = ed.days.map(d => {
     const sets = (ed.sets || []).filter(x => x.day === d.day && x.start)
       .map(x => ({ from: minutesOf(x.start, ed.rolloverHour), to: x.end ? minutesOf(x.end, ed.rolloverHour) : null }));

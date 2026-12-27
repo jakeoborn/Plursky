@@ -223,6 +223,36 @@ const dayFaults = (html) => {
   if (d && desc.length > 160) out.push(`description is ${desc.length} characters`);
   return { out, day: !!day, desc: !!d };
 };
+// "First and last sets at <edition>": an answer about an earlier year names that
+// year, links its page, and gives the first start its own timetable has.
+const spanFaults = (id, html) => {
+  const q = (ldBlocks(html).find(d => d['@type'] === 'FAQPage')?.mainEntity || []).find(x => /first and last sets at /.test(x.name));
+  if (!q) return null;
+  const out = [], was = /<a href="\/past\/([^/"]+)\/">See the [^<]* set times<\/a>/.exec(html), about = was ? was[1] : id;
+  const file = join(ROOT, 'data/historical/editions', `${about}.json`);
+  if (was) {
+    if (!existsSync(join(ROOT, 'past', about, 'index.html'))) out.push(`links /past/${about}/, which does not exist`);
+    if (/id="schedule-h"/.test(html)) out.push('answers with an earlier year while showing its own set times');
+    if (!/may run different hours\.$/.test(q.acceptedAnswer.text)) out.push('gives an earlier year\'s hours without saying this year may differ');
+  }
+  if (existsSync(file)) {
+    const ed = JSON.parse(readFileSync(file, 'utf8')), roll = ed.rolloverHour ?? 6, mins = t => { const [h, m] = t.split(':').map(Number); return (h < roll ? h + 24 : h) * 60 + m; };
+    if (!q.name.includes(ed.name) && was) out.push(`question does not name ${ed.name}`);
+    const first = ed.sets.filter(x => x.day === ed.days[0].day && x.start).map(x => x.start).sort((a, b) => mins(a) - mins(b))[0];
+    const [h, m] = first.split(':').map(Number), said = `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'} to `;
+    if (!q.acceptedAnswer.text.split(';')[0].includes(`, ${said}`)) out.push(`first day should start ${said.slice(0, -4)}`);
+  }
+  return out;
+};
+let spans = 0;
+for (const id of pages) {
+  const html = readFileSync(join(F_DIR, id, 'index.html'), 'utf8'), out = spanFaults(id, html);
+  if (!out) continue;
+  if (!out.length) ok();
+  for (const f of out) fail(`${id}: ${f}`);
+  if (!spans++ && !spanFaults(id, html.replace(/(First set to last, local time: [A-Z][a-z]+ \d+, )\d+:\d\d/g, '$111:11')).length) fail('MUTATION SURVIVED: a wrong first set time');
+}
+if (!spans) fail('no page answers when its first and last sets are: that check never ran');
 let dayPages = 0, descPages = 0, sample = null;
 for (const id of pages) {
   const html = readFileSync(join(F_DIR, id, 'index.html'), 'utf8'), { out, day, desc } = dayFaults(html);

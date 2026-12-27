@@ -256,6 +256,7 @@
   {"id": "wellness-reset", "commit": "this change", "what": "opening the map sheet put water back to 100% and time on feet back to zero", "guards": ["test:test-past-breakages"]},
   {"id": "switcher-words", "commit": "this change", "what": "the festival switcher called a festival \"Set times TBA\" or \"Soon\" while the home list called it \"Lineup out\" or \"Lineup soon\"", "guards": ["test:test-past-breakages"]},
   {"id": "artist-header-crop", "commit": "this change", "what": "about 200 artist pages in the app cut the face off the header photo or put the name over it", "guards": ["test:test-artist-photo-ledger"]},
+  {"id": "stamp-name-break", "commit": "this change", "what": "a passport stamp in Past festivals broke TOMORROWLAND inside the word on a phone", "guards": ["test:test-past-festivals-ui"]},
   {"id": "back-dead", "commit": "this change", "what": "Back did nothing on Artists, Past festivals and Recap opened from a link or after a refresh", "guards": ["test:test-past-breakages"]},
   {"id": "back-stray", "commit": "this change", "what": "after a tab tap or the browser's Back, Lineup and Map kept a back arrow to an old screen", "guards": ["test:test-past-breakages"]},
   {"id": "back-origin", "commit": "this change", "what": "an artist opened from Music or the Map went back to Today", "guards": ["test:test-past-breakages"]},

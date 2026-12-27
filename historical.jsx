@@ -432,7 +432,7 @@ function _HistCareer({ career, scanNative, open }) {
               <p className="hist-pass-claim">festival years, 2016 to 2025</p>
             </div>
             <div className="hist-stamps">
-              {[["EDC Las Vegas", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Tomorrowland", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => (
+              {[["EDC Mexico", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Coachella", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => (
                 <div key={y} className="hist-stamp-cell">
                   <span className="hist-stamp" style={{ "--tilt": `${_histTilt(f + y)}deg` }}>
                     <span className="hist-stamp-f">{f}</span>
