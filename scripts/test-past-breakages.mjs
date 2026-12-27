@@ -67,7 +67,7 @@ const CASES = {
         await new Promise(r => setTimeout(r, 150));
         box.querySelector("button").click();
         await new Promise(r => setTimeout(r, 150));
-        const labels = [...box.querySelectorAll("span")].filter(e => /^(HYDRATION|ON FEET)$/.test(e.textContent));
+        const labels = [...document.querySelectorAll("span")] /* the panel opens in the sheet host, not in the box */.filter(e => /^(HYDRATION|ON FEET)$/.test(e.textContent));
         if (labels.length !== 2) out.push(`${theme}: the panel did not open`);
         for (const l of labels) for (const e of [l, l.nextElementSibling]) {
           let p = e; while (p && !rgb(getComputedStyle(p).backgroundColor)[3]) p = p.parentElement;
