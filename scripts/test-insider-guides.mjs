@@ -59,8 +59,9 @@ try {
         ok(await page.locator('nav.jumps a').first().textContent() === 'Listen', `${id}: Listen is in the jump bar`);
         await page.locator('section.guide summary').click();
         ok(await page.locator('section.guide .words p').first().isVisible(), `${id}: the words open`);
+        const asked = page.waitForRequest(q => q.url().endsWith(guideFile(id)), { timeout: 15000 }).then(() => true, () => false);
         await btn.click();
-        ok(loads.some(u => u.endsWith(guideFile(id))), `${id}: Listen asks for its own recording`);
+        ok(await asked, `${id}: Listen asks for its own recording`);
         if (await page.evaluate(() => document.createElement('audio').canPlayType('audio/mpeg'))) {
           await page.waitForFunction(() => document.querySelector('section.guide audio').currentTime > 0.3, null, { timeout: 15000 });
           ok((await btn.textContent()).trim() === 'Pause', `${id}: it plays and offers Pause`);

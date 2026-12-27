@@ -2373,7 +2373,7 @@ function _ArtistScreenBody({ a, state, setState }) {
 
                 {/* Ticket link (affiliate-wrapped only when TM_AFFILIATE_BASE is set) */}
                 {ev.url && (
-                  <a href={tmAffiliateUrl(ev.url, "artist_shows")} target="_blank"
+                  <a href={tmAffiliateUrl(ev.url, "artist_shows")} target="_blank" data-plk-ticket="ticketmaster"
                     rel={tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer"} style={{
                     flexShrink: 0,
                     fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,

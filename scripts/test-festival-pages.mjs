@@ -314,8 +314,8 @@ function checkPage(entry, html, { verified }) {
         for (const k of ['price', 'priceCurrency']) if (ev.offers[k] !== want[k]) out.push(`offers ${k} ${ev.offers[k]} is not the recorded reading (${want[k] ?? 'none'})`);
         if (ev.offers.availability !== `https://schema.org/${rec.availability}`) out.push(`offers availability ${ev.offers.availability} is not the recorded ${rec.availability}`);
         const cell = (/<div><dt>Tickets<\/dt><dd>(.*?)<\/dd><\/div>/.exec(html) || [])[1] || '';
-        const words = rec.availability === 'SoldOut' ? `<a href="${esc(rec.url)}" rel="noopener">Sold out</a> when we looked` : `${esc(rec.pass)}: ${esc(offerPriceText(rec))} when we looked, `;
-        if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener">`)) out.push('offers claims a price or stock the Tickets cell does not show');
+        const words = rec.availability === 'SoldOut' ? `<a href="${esc(rec.url)}" rel="noopener" data-plk-ticket="official">Sold out</a> when we looked` : `${esc(rec.pass)}: ${esc(offerPriceText(rec))} when we looked, `;
+        if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener" data-plk-ticket="official">`)) out.push('offers claims a price or stock the Tickets cell does not show');
       } else if (/<div><dt>Tickets<\/dt><dd>[^\n]*<span class="sub">(?:<a [^>]*>Sold out|[^<]*, <a [^>]*>ticket page)/.test(html)) out.push('Tickets cell shows a price or stock the offers markup does not carry');
       if (!html.includes(`<a href="${ev.offers.url}"`)) out.push('offers names a ticket link the page does not show');
       if (daysLeft < -1) out.push('offers on an edition that has ended');
@@ -410,8 +410,8 @@ const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees
 function showReading(html, rec) {
   const fields = rec.availability === 'SoldOut' ? '' : `,\n$2"price": ${JSON.stringify(rec.price)},\n$2"priceCurrency": ${JSON.stringify(rec.currency)}`;
   const line = rec.availability === 'SoldOut'
-    ? ` <span class="sub"><a href="${esc(rec.url)}" rel="noopener">Sold out</a> when we looked</span>`
-    : ` <span class="sub">${esc(rec.pass)}: ${esc(offerPriceText(rec))} when we looked, ${OFFER_FEES[rec.fees]}, <a href="${esc(rec.url)}" rel="noopener">ticket page</a></span>`;
+    ? ` <span class="sub"><a href="${esc(rec.url)}" rel="noopener" data-plk-ticket="official">Sold out</a> when we looked</span>`
+    : ` <span class="sub">${esc(rec.pass)}: ${esc(offerPriceText(rec))} when we looked, ${OFFER_FEES[rec.fees]}, <a href="${esc(rec.url)}" rel="noopener" data-plk-ticket="official">ticket page</a></span>`;
   return html
     .replace(/("@type": "Offer",\n(\s*)"url": "[^"]+")/, `$1${fields},\n$2"availability": "https://schema.org/${rec.availability}"`)
     .replace(/(<div><dt>Tickets<\/dt><dd><a [^>]*>Official tickets<\/a>)(<\/dd>)/, `$1${line}$2`);
