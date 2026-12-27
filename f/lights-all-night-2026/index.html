@@ -321,6 +321,11 @@
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
   @media (max-width:640px) { .top nav a.lnk { display:none; } .hero { padding-top:20px; } .hero .go .btn { flex:1 1 140px; padding:0 14px; } }
+  /* climbing now: an earlier slot, then a later one */
+  ul.climb { list-style:none; margin:10px 0 0; padding:0; }
+  ul.climb li { padding:10px 0; border-bottom:1px solid var(--line); font-size:17px; font-weight:600; }
+  ul.climb span { display:grid; grid-template-columns:3.6em minmax(0,1fr); color:var(--text-2); font-size:14px; font-weight:400; overflow-wrap:anywhere; }
+  ul.climb b { font-variant-numeric:tabular-nums; } ul.climb .later b { color:var(--flare); }
   /* the insider's guide: play button, progress, the words */
   section.guide .player { display:flex; align-items:center; gap:16px; margin:14px 0 0; padding:14px 16px; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:8px; }
   section.guide .player[hidden] { display:none; }
@@ -799,6 +804,14 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-row bill-md"><a href="/artists/kettama/">KETTAMA</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/devault/">Devault</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/gg-magree/">GG Magree</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/william-black/">William Black</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jon-casey/">Jon Casey</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/azyr/">AZYR</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ian-asher/">Ian Asher</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/josh-baker/">Josh Baker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lyny/">LYNY</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ninajirachi/">Ninajirachi</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/avello/">AVELLO</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/madgrrl/">MADGRRL</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 42 acts more in the full lineup</a></p>
     <p class="note">Acts that headlined festivals on Plursky within two years of 2026 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="climbing" aria-labelledby="climbing-h">
+    <h2 id="climbing-h">Climbing now</h2>
+    <p class="note">Newer artists on this lineup whose slots have been getting later. A pattern in past set times, not a prediction. <a href="/first/#next">See everyone climbing</a></p>
+    <ul class="climb">
+      <li><a href="/artists/jigitz/">Jigitz</a><span><b>12:45</b> 2nd of 8 sets on PERRY'S, Lollapalooza 2025</span><span class="later"><b>00:15</b> Next to last set on The Observatory, Electric Forest 2026</span></li>
+      <li><a href="/artists/josh-baker/">Josh Baker</a><span><b>16:00</b> 3rd of 11 sets on APEX, Creamfields 2025</span><span class="later"><b>22:30</b> Last set on neonGARDEN, EDC Orlando 2026</span></li>
+    </ul>
   </section>
   <section class="facts" aria-labelledby="facts-h">
     <h2 id="facts-h">What we know so far</h2>
