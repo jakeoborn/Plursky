@@ -225,6 +225,7 @@ const dayFaults = (html) => {
 };
 // "First and last sets at <edition>": an answer about an earlier year names that
 // year, links its page, and gives the first start its own timetable has.
+let ownSpans = 0;
 const spanFaults = (id, html) => {
   const q = (ldBlocks(html).find(d => d['@type'] === 'FAQPage')?.mainEntity || []).find(x => /first and last sets at /.test(x.name));
   if (!q) return null;
@@ -235,9 +236,24 @@ const spanFaults = (id, html) => {
     if (/id="schedule-h"/.test(html)) out.push('answers with an earlier year while showing its own set times');
     if (!/may run different hours\.$/.test(q.acceptedAnswer.text)) out.push('gives an earlier year\'s hours without saying this year may differ');
   }
-  if (existsSync(file)) {
+  // This year's hours must be the ones in the timetable printed on the page.
+  if (!was) {
+    const say = t => { const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+    const days = html.split(/(?=<details class="fold day"|<section )/).filter(d => /data-ymd="/.test(d.slice(0, 80)) || /^<section [^>]*data-ymd/.test(d));
+    const want = days.map(d => {
+      const sets = [...d.matchAll(/<time datetime="([^"]+)">(\d\d:\d\d) – (\d\d:\d\d)<\/time>/g)].map(m => ({ at: m[1], from: m[2], to: m[3] }));
+      const first = sets.reduce((a, b) => (b.at < a.at ? b : a), sets[0]);
+      // Minutes past the first start puts ends after midnight last.
+      const mins = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; }, past = t => (mins(t) - mins(first.from) + 1440) % 1440;
+      const last = sets.reduce((a, b) => (past(b.to) > past(a.to) ? b : a), sets[0]);
+      return `${say(first.from)} to ${say(last.to)}`;
+    });
+    const got = q.acceptedAnswer.text.replace(/\.$/, '').split('; ').map(x => x.replace(/^.*\d, /, ''));
+    if (want.length) { ownSpans++; if (want.join('; ') !== got.join('; ')) out.push(`hours say ${got.join('; ')}, the page's timetable says ${want.join('; ')}`); }
+  }
+  if (was && existsSync(file)) {
     const ed = JSON.parse(readFileSync(file, 'utf8')), roll = ed.rolloverHour ?? 6, mins = t => { const [h, m] = t.split(':').map(Number); return (h < roll ? h + 24 : h) * 60 + m; };
-    if (!q.name.includes(ed.name) && was) out.push(`question does not name ${ed.name}`);
+    if (!q.name.includes(ed.name)) out.push(`question does not name ${ed.name}`);
     const first = ed.sets.filter(x => x.day === ed.days[0].day && x.start).map(x => x.start).sort((a, b) => mins(a) - mins(b))[0];
     const [h, m] = first.split(':').map(Number), said = `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'} to `;
     if (!q.acceptedAnswer.text.split(';')[0].includes(`, ${said}`)) out.push(`first day should start ${said.slice(0, -4)}`);
@@ -252,6 +268,7 @@ for (const id of pages) {
   for (const f of out) fail(`${id}: ${f}`);
   if (!spans++ && !spanFaults(id, html.replace(/(First set to last, local time: [A-Z][a-z]+ \d+, )\d+:\d\d/g, '$111:11')).length) fail('MUTATION SURVIVED: a wrong first set time');
 }
+if (ownSpans < 3) fail(`only ${ownSpans} pages had their own timetable to check the hours against`);
 if (!spans) fail('no page answers when its first and last sets are: that check never ran');
 let dayPages = 0, descPages = 0, sample = null;
 for (const id of pages) {

@@ -1009,7 +1009,8 @@ function lineupByDay(cfg, names, blocks, lead) {
 // When an edition's first set began and its last one ended, day by day, from a
 // complete archived timetable. null unless every day's latest set has an end.
 const clock12 = m => { const h = Math.floor(m / 60) % 24; return `${h % 12 || 12}:${String(m % 60).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
-// An edition not in the archive yet, read from the app's own timetable.
+// This page's own edition, from the timetable the page renders: the archive's
+// copy can hold fewer sets, and two answers on one page may not disagree.
 function liveEdition(id) {
   const cfg = REG.find(f => f.config.id === id)?.config, dates = cfg && eventDates(cfg);
   if (!dates || weekendBlocks(cfg).length > 1) return null;
@@ -1017,15 +1018,16 @@ function liveEdition(id) {
   const days = Object.keys(cfg.dayDates || {}).map(d => ({ day: Number(d), date: dayLabel(cfg.dayDates, d, dates).ymd }));
   return sets.length ? { completeness: 'complete_schedule', name: cfg.name, year: cfg.year, rolloverHour: 6, days, sets } : null;
 }
-function editionSpan(id) {
+function editionSpan(id, own = false) {
   const file = path.join(root, 'data/historical/editions', `${id}.json`);
-  const ed = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : liveEdition(id);
+  const ed = own ? liveEdition(id) : existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : null;
   if (!ed || ed.completeness !== 'complete_schedule' || ed.status === 'canceled' || !ed.days?.length || ed.days.length > DAYS_MAX) return null;
   const rows = ed.days.map(d => {
     const sets = (ed.sets || []).filter(x => x.day === d.day && x.start)
       .map(x => ({ from: minutesOf(x.start, ed.rolloverHour), to: x.end ? minutesOf(x.end, ed.rolloverHour) : null }));
     const latest = Math.max(...sets.map(x => x.from));
-    if (!sets.length || sets.some(x => x.from === latest && x.to == null)) return null;
+    // An end before its own start ran past the rollover hour: no honest last end.
+    if (!sets.length || sets.some(x => (x.from === latest && x.to == null) || (x.to != null && x.to <= x.from))) return null;
     const at = new Date(`${d.date}T00:00:00Z`);
     if (Number.isNaN(+at)) return null;
     const from = Math.min(...sets.map(x => x.from)), to = Math.max(...sets.map(x => x.to ?? 0));
@@ -1102,7 +1104,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
 
   // This edition's own hours once it is timed; until then the newest timed
   // year's, named as that year's, with a link to its set times.
-  const own = hasTimes && allTimed ? editionSpan(cfg.id) : null;
+  const own = hasTimes && allTimed ? editionSpan(cfg.id, true) : null;
   if (own) {
     items.push({ q: `What time are the first and last sets at ${cfg.name}?`, a: `First set to last, local time: ${own.text}.` });
   } else if (names.length && !hasTimes) {
