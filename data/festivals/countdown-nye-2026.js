@@ -3,8 +3,8 @@
 // Dec 31, 2026–Jan 1, 2027
 // ═══════════════════════════════════════════════════════════════════════
 // LINEUP + NIGHT SPLIT. The official lineup page names the artists and the
-// night each plays. No stage assignments, set times or site map are
-// published. Those gaps stay empty rather than borrowing 2025 data or guessing.
+// night each plays and, since December 2026, its stage. No set times or 2026
+// site map are published. Those gaps stay empty rather than guessed.
 //
 // SOURCE poster (the record until 2026-11-08), embedded on
 // countdownnye.com/, uploaded 2026-09-21:
@@ -51,18 +51,117 @@
 // the app would show. RE-READ 2026-12-26: the page still bills all eight, so
 // they are listed as printed and marked unlinked: name and night, and no
 // borrowed photo. NAR is a "namesake": III Points 2019 bills another Nar.
-// The page now also lists acts by stage; those rows land separately.
+// The page now also lists acts by stage.
+// RE-READ 2026-12-27 (cache-busted, twice): 79 acts, each on a night and a
+// stage. NICK ROSE is new and "Discovery Project" is gone: it has the night and
+// stage that slot had (Thursday, The Mothership), so the slot's row became this act's.
+// 33 Below is still on neither list and its bio says so.
 // RE-READ 2026-12-19 (cache-busted): the same 10 new names and 33 Below
 // still absent; nothing else changed since Dec 17.
 //
-// NOT PUBLISHED: stage assignments, set times, 2026 stage names, stage
-// positions and 2026 map. Every act sits on its night, unplaced and untimed.
+// NOT PUBLISHED: set times, stage positions and the 2026 map (/map/ still
+// shows 2025's). Every act sits on its night and stage, untimed.
 // The app uses real basemap tiles and the surveyed venue footprint.
 (function () {
   "use strict";
 
-  const STAGES = [];
+  // Names as the lineup page's "By Stage" headings print them. The page gives
+  // no positions, so stages carry none.
+  const STAGES = [
+    { id: "mothership", name: "The Mothership", short: "MOTHERSHIP", color: "#A78BFA", size: 1 },
+    { id: "nebula", name: "Nebula", short: "NEBULA", color: "#F472B6", size: 1 },
+    { id: "area51", name: "Area 51", short: "AREA 51", color: "#4ADE80", size: 1 },
+    { id: "twilight", name: "Twilight Zone", short: "TWILIGHT", color: "#60A5FA", size: 1 },
+    { id: "beatbox", name: "Beatbox Stage", short: "BEATBOX", color: "#FBBF24", size: 1,
+      desc: "Also lists ECCHI.MP4, ESSE, Jev, Kelland and SINCERA" },
+  ];
   const AMENITIES = [];
+  // Stage per act from countdownnye.com/lineup/ "By Stage", read 2026-12-27:
+  // 79 acts. Five are listed on two stages. An act holds one stage here, so
+  // the first one is used and the bio names both, until set times say when
+  // each one plays where.
+  const STAGE_OF = {
+    "cdny-acraze": ["nebula"],
+    "cdny-ahee": ["area51"],
+    "cdny-alesso": ["mothership"],
+    "cdny-archie-hamilton": ["twilight"],
+    "cdny-arlo": ["mothership"],
+    "cdny-awsumo": ["beatbox"],
+    "cdny-aych": ["area51"],
+    "cdny-baauer": ["nebula"],
+    "cdny-blaise-bracic": ["twilight"],
+    "cdny-borne": ["nebula"],
+    "cdny-brandon": ["nebula"],
+    "cdny-bunt": ["mothership"],
+    "cdny-bushbaby": ["twilight"],
+    "cdny-cardo": ["beatbox"],
+    "cdny-chozen": ["area51"],
+    "cdny-chvpman": ["beatbox"],
+    "cdny-crumb-pit": ["area51"],
+    "cdny-deathpact": ["area51"],
+    "cdny-dj-diesel": ["area51"],
+    "cdny-dj-guestlist": ["twilight"],
+    "cdny-dj-snake": ["mothership"],
+    "cdny-dmina": ["twilight"],
+    "cdny-ecchi-mp4": ["nebula", "beatbox"],
+    "cdny-ella": ["beatbox"],
+    "cdny-esse": ["nebula", "beatbox"],
+    "cdny-flosstradamus": ["nebula"],
+    "cdny-ghengar": ["area51"],
+    "cdny-gordo": ["mothership"],
+    "cdny-gorillat": ["area51"],
+    "cdny-gravedgr": ["twilight"],
+    "cdny-green-matter": ["area51"],
+    "cdny-heyz-b2b-tynan": ["area51"],
+    "cdny-hills": ["nebula"],
+    "cdny-hol": ["area51"],
+    "cdny-jaden-bojsen": ["nebula"],
+    "cdny-james-hype": ["mothership"],
+    "cdny-jessica-audiffred": ["area51"],
+    "cdny-jev": ["mothership", "beatbox"],
+    "cdny-joshwa": ["twilight"],
+    "cdny-jruiz": ["beatbox"],
+    "cdny-kelland": ["mothership", "beatbox"],
+    "cdny-khrome": ["twilight"],
+    "cdny-kloud": ["twilight"],
+    "cdny-lavern": ["mothership"],
+    "cdny-loud-luxury": ["mothership"],
+    "cdny-lucky": ["area51"],
+    "cdny-lyny-b2b-peekaboo": ["area51"],
+    "cdny-lyon": ["beatbox"],
+    "cdny-madvktm": ["area51"],
+    "cdny-marshmello": ["mothership"],
+    "cdny-matroda": ["nebula"],
+    "cdny-mija-b2b-sim0ne": ["twilight"],
+    "cdny-nar": ["beatbox"],
+    "cdny-nghtmre": ["nebula"],
+    "cdny-nick-rose": ["mothership"],
+    "cdny-noise-mafia": ["twilight"],
+    "cdny-of-the-trees": ["area51"],
+    "cdny-oliver-heldens": ["nebula"],
+    "cdny-r3hab": ["mothership"],
+    "cdny-ranger-trucco": ["twilight"],
+    "cdny-rinzen": ["nebula"],
+    "cdny-ronald": ["beatbox"],
+    "cdny-rz": ["mothership"],
+    "cdny-s-y-n-svdden-death-yvm3-nimda": ["area51"],
+    "cdny-seven-lions": ["nebula"],
+    "cdny-sincera": ["twilight", "beatbox"],
+    "cdny-skilah": ["mothership"],
+    "cdny-smoakland": ["area51"],
+    "cdny-space-laces": ["area51"],
+    "cdny-subtronics": ["mothership"],
+    "cdny-taiki-nulight": ["nebula"],
+    "cdny-tchami": ["mothership"],
+    "cdny-tobehonest": ["twilight"],
+    "cdny-tokimonsta": ["nebula"],
+    "cdny-troyboi": ["nebula"],
+    "cdny-valentina-soto": ["beatbox"],
+    "cdny-walker-and-royce": ["nebula"],
+    "cdny-wax-motif": ["mothership"],
+    "cdny-zingara": ["area51"],
+  };
+  const stageNames = ids => STAGES.filter(s => ids.includes(s.id)).map(s => s.name).join(" and ");
   const SCHEDULE = {};
   const scheduled = act => {
     const s = SCHEDULE[act.id];
@@ -73,10 +172,11 @@
   };
   const mk = (id, name, day, unlinked) => scheduled({
     id, name, genre: "—", country: "—",
-    stage: null, day, start: "", end: "", tier: 2,
+    stage: (STAGE_OF[id] || [null])[0], day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #06b6d4, #07031a)",
-    bio: "Playing Countdown NYE 2026. Stage and set time are not " +
-         "published yet.",
+    bio: STAGE_OF[id]
+      ? `Playing Countdown NYE 2026, listed at ${stageNames(STAGE_OF[id])}. Set time is not published yet.`
+      : "Playing Countdown NYE 2026 according to its poster. The festival's lineup page did not list this act on December 27, 2026.",
     provisional: true,
     ...(unlinked ? { unlinked } : {}),
   });
@@ -101,7 +201,6 @@
     mk("cdny-chozen", "CHOZEN", 2),
     mk("cdny-crumb-pit", "Crumb Pit", 1),
     mk("cdny-deathpact", "Deathpact", 1),
-    mk("cdny-discovery-project", "Discovery Project", 1),
     mk("cdny-dj-diesel", "DJ Diesel", 1),
     mk("cdny-dj-guestlist", "DJ Guestlist", 1),
     mk("cdny-dj-snake", "DJ Snake", 1),
@@ -164,6 +263,7 @@
     mk("cdny-chvpman", "CHVPMAN", 1, true),
     mk("cdny-ella", "ELLA", 1, true),
     mk("cdny-nar", "NAR", 1, "namesake"),
+    mk("cdny-nick-rose", "NICK ROSE", 1, true),
     mk("cdny-valentina-soto", "Valentina Soto", 1, true),
     mk("cdny-jruiz", "JRuiz", 2, true),
     mk("cdny-ronald", "Ronald", 2, true),
@@ -174,7 +274,7 @@
     hours: { label: "Festival", open: "16:00", close: "02:00", daily: true, url: "https://countdownnye.com/guide/hours-and-info/", dated: "Thursday, December 31, 2026 + Friday, January 1, 2027", observedAt: "2026-12-26" },
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
-    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-26", official: true },
+    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-27", official: true },
     name: "Countdown NYE 2026",
     shortName: "Countdown",
     brand: "Countdown",
