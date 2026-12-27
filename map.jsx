@@ -1005,7 +1005,7 @@ function IAmAtSheet({ onClose, initialStage, onStatusSet }) {
   const [selected, setSelected] = React.useState(initialStage || null);
   // "sending" | "sent" | "queued" | "failed" for the find-me beacon.
   const [sent, setSent] = React.useState(null);
-  const crewCode = (() => { try { return localStorage.getItem("plursky_group_code") || ""; } catch { return ""; } })();
+  const crewCode = sbCrewSendCode();
 
   const stage = STAGES.find(s => s.id === selected);
 
@@ -1030,8 +1030,10 @@ function IAmAtSheet({ onClose, initialStage, onStatusSet }) {
     persistMyStatus(selected);
     onStatusSet(selected);
     setSent("sending");
+    sbBeaconNote(crewCode, body);
     const { error, queued } = await sbCrewSendMessage(crewCode, sbGetMyPresId(), plurskyLocalName() || "Me", body);
     const r = queued ? "queued" : error ? "failed" : "sent";
+    if (r === "failed") sbBeaconNote(crewCode, body, false);
     setSent(r);
     if (r !== "failed") setTimeout(onClose, 900);
   };
@@ -1163,7 +1165,7 @@ function ShareLocationSheet({
   const stage         = myStatusStage ? STAGES.find(s => s.id === myStatusStage) : null;
 
   const handleStart = () => {
-    if (!stage) return;
+    if (!stage || !crewCode) return;
     const opt = _SHARE_EXPIRY_OPTIONS.find(o => o.key === expiryKey) || _SHARE_EXPIRY_OPTIONS[1];
     onSave({
       active: true,
@@ -1313,16 +1315,16 @@ function ShareLocationSheet({
         ) : (
           <button onClick={handleStart}
             data-share-start
-            disabled={!stage}
+            disabled={!stage || !crewCode}
             style={{
               width: "100%", padding: "12px 16px", borderRadius: 999,
-              background: !stage ? "var(--paper-2)" : "var(--ember)",
-              color: !stage ? "var(--muted)" : "#fff",
+              background: !stage || !crewCode ? "var(--paper-2)" : "var(--ember)",
+              color: !stage || !crewCode ? "var(--muted)" : "#fff",
               border: "none",
-              cursor: !stage ? "default" : "pointer",
+              cursor: !stage || !crewCode ? "default" : "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 10,
               letterSpacing: 1.3, fontWeight: 700,
-            }}>{stage ? "START SHARING MY STAGE" : "PICK YOUR STAGE FIRST"}</button>
+            }}>{!crewCode ? "JOIN A CREW FIRST" : stage ? "START SHARING MY STAGE" : "PICK YOUR STAGE FIRST"}</button>
         )}
       </div>
     </div>
@@ -1417,7 +1419,7 @@ function MeetupsSheet({ onClose }) {
   };
   // Send to crew (15-feature program #3): the user's tap posts the meetup to
   // the crew thread, stage and time only. No crew code, no button.
-  const crewCode = (() => { try { return localStorage.getItem("plursky_group_code") || ""; } catch { return ""; } })();
+  const crewCode = sbCrewSendCode();
   const [sent, setSent] = React.useState({});
   const sendToCrew = async (m) => {
     const body = _formatMeetupBody(m, FESTIVAL_CONFIG.id);
@@ -3441,7 +3443,7 @@ function MapScreen({ state, setState }) {
         <ShareLocationSheet
           shareState={shareState}
           crewCount={crewFriends.length}
-          crewCode={sbGetOrCreateGroupCode?.() || ""}
+          crewCode={(sbGetOrCreateGroupCode(), sbCrewSendCode())}
           myStatusStage={myStatusStage}
           onPickStage={() => { setShareOpen(false); setIAmAtOpen(true); }}
           onClose={() => setShareOpen(false)}

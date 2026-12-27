@@ -1231,7 +1231,7 @@ const _STORAGE_KEY_CLASSES = {
   ],
   secret: [
     "spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes",
-    "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1",
+    "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_left_v1", "plursky_find_me_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1",
   ],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   // Set tracking's evidence stores (GPS runs, taps, corrections, kept receipts, stage anchors
@@ -1707,9 +1707,7 @@ function _crewFid() {
   return (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id) || null;
 }
 function _presChannelName() {
-  let code = null;
-  try { code = localStorage.getItem("plursky_group_code") || null; } catch {}
-  const fid = _crewFid();
+  const code = sbCrewSendCode(), fid = _crewFid();
   return code && fid ? `crew-${code}:${fid}` : null;
 }
 
@@ -1731,6 +1729,7 @@ function _myPresId() {
 }
 
 let _presCh   = null;
+let _presChName = null;
 let _presCbs  = new Set();
 let _presSnap = {};
 let _presMyId = null;
@@ -1783,7 +1782,12 @@ function sbPresenceJoin({ name, stageId }) {
   if (!_sb || !chName) return;
   _presMyId = _myPresId();
   const color = _presColor(_presMyId);
-  if (_presCh) { _sb.removeChannel(_presCh); _presCh = null; }
+  if (_presCh) {
+    // Moving to another crew or festival: the last one drops this pin now.
+    if (_presChName !== chName) { try { _presCh.send({ type: "broadcast", event: "loc-bye", payload: { pid: _presMyId } }); } catch {} }
+    _sb.removeChannel(_presCh); _presCh = null;
+  }
+  _presChName = chName;
 
   _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, dm: _dmShown, ts: Date.now() };
   sbDMReady();
@@ -1884,13 +1888,16 @@ function sbPresenceRefresh() {
 // past expiresAt from any other tab. Past expiresAt (or once the share is
 // stopped) this persists active:false, leaves the headcount and stops.
 let _shareExpiryId = null;
-function _presenceGuard() {
-  if (_crewShareActive()) return true;
+function _shareEnd() {
   try {
     const s = JSON.parse(localStorage.getItem("plursky_share_state") || "null");
     if (s && s.active) localStorage.setItem("plursky_share_state", JSON.stringify({ ...s, active: false }));
   } catch {}
   sbPresenceLeave();
+}
+function _presenceGuard() {
+  if (_crewShareActive()) return true;
+  _shareEnd();
   return false;
 }
 function _armShareExpiry() {
@@ -1904,6 +1911,7 @@ function sbPresenceLeave() {
   _stopPresenceHeartbeat();
   if (_shareExpiryId) { clearTimeout(_shareExpiryId); _shareExpiryId = null; }
   if (_presCh && _sb) {
+    sbClearRally();
     try { _presCh.send({ type: "broadcast", event: "loc-bye", payload: { pid: _presMyId } }); } catch {}
     _sb.removeChannel(_presCh); _presCh = null;
   }
@@ -2352,6 +2360,16 @@ function sbGroupLeave(code) {
 // the app being closed. The crew card used to own it, so opening the Lineup
 // left the crew without a word.
 const _CREW_JOINED_KEY = "plursky_crew_joined_v1";
+// The crew last left. Its code stays on the card for coming back, and nothing
+// is sent to it until then.
+const _CREW_LEFT_KEY = "plursky_crew_left_v1";
+// The crew this phone may send to: a stage, a find-me, a meetup. "" for none.
+function sbCrewSendCode() {
+  try {
+    const code = localStorage.getItem("plursky_group_code") || "";
+    return code && code !== localStorage.getItem(_CREW_LEFT_KEY) ? code : "";
+  } catch { return ""; }
+}
 const _crewSubs = new Set();
 let _crewMembers = new Map();
 function sbCrewJoined() { try { return (_sb && localStorage.getItem(_CREW_JOINED_KEY)) || null; } catch { return null; } }
@@ -2360,15 +2378,21 @@ function sbOnCrewChange(cb) { _crewSubs.add(cb); return () => { _crewSubs.delete
 function _setCrewMembers(m) { _crewMembers = m; for (const cb of _crewSubs) { try { cb(m); } catch {} } }
 function sbCrewJoin(code, me) {
   const was = sbCrewJoined();
-  if (was && was !== code) sbGroupLeave(was);
-  try { localStorage.setItem(_CREW_JOINED_KEY, code); } catch {}
+  if (was && was !== code) { _withdrawBeacons(was); sbGroupLeave(was); }
+  try { localStorage.setItem(_CREW_JOINED_KEY, code); localStorage.removeItem(_CREW_LEFT_KEY); } catch {}
   _setCrewMembers(new Map());
   sbGroupJoin(code, me, _setCrewMembers);
 }
 function sbCrewLeave() {
   const code = sbCrewJoined();
   try { localStorage.removeItem(_CREW_JOINED_KEY); } catch {}
-  if (code) sbGroupLeave(code);
+  if (code) {
+    _withdrawBeacons(code);
+    sbGroupLeave(code);
+    try { localStorage.setItem(_CREW_LEFT_KEY, code); } catch {}
+  }
+  // The stage share belongs to the crew: it stops here, not at its own end time.
+  _shareEnd();
   _setCrewMembers(new Map());
 }
 // Mounted once, by App: picks the crew up again after a reload and sends the
@@ -3117,6 +3141,42 @@ function _parseBeacon(body) {
 // message, so a beacon can never read live for longer (#375 review: anchoring
 // to each tick's "now" kept a future beacon live forever). The server's insert
 // time caps it too, so a reload (which forgets first sight) can't re-arm one.
+// The find-mes this phone sent, so Leave can end them: [{ code, body }].
+const _BEACONS_KEY = "plursky_find_me_v1";
+function _myBeacons() {
+  try { return JSON.parse(localStorage.getItem(_BEACONS_KEY) || "[]").filter(b => { const p = b && _parseBeacon(b.body); return p && Date.now() < p.ts + BEACON_TTL_MS; }); } catch { return []; }
+}
+function sbBeaconNote(code, body, sent = true) {
+  const rest = _myBeacons().filter(b => b.code !== code || b.body !== body);
+  try { localStorage.setItem(_BEACONS_KEY, JSON.stringify(sent ? [...rest, { code, body }] : rest)); } catch {}
+}
+// Ends a beacon for everyone who reads the thread, late readers too: the same
+// beacon again, dated one lifetime earlier. Every version reads that as ended.
+function _beaconEndBody(b) { return _formatBeaconBody(b.stageId, b.festivalId, b.ts - BEACON_TTL_MS); }
+function _withdrawBeacons(code) {
+  const mine = _myBeacons().filter(b => b.code === code);
+  const waiting = _outAll().filter(e => e.type === "crew_msg" && e.code === code && _parseBeacon(e.body));
+  const going = _outLines.has(code); // one of them may be on its way right now
+  for (const e of waiting) sbOutboxRemove(e.id);
+  for (const b of mine) {
+    sbBeaconNote(code, b.body, false);
+    if (waiting.some(e => e.body === b.body) && !going) continue; // it never went out
+    const end = _beaconEndBody(_parseBeacon(b.body));
+    if (end) sbCrewSendMessage(code, sbGetMyPresId(), plurskyLocalName() || "Me", end);
+  }
+}
+// Which beacons in a thread were ended by their sender, and when: a map from
+// message id to that time. The ending row itself is in `rows`, never shown.
+function beaconsEnded(msgs) {
+  const key = (m, b) => `${m.sender_pid}|${b.festivalId}|${b.stageId}|${b.ts}`;
+  const all = msgs.map(m => ({ m, b: _parseBeacon(m.body) })).filter(x => x.b), live = new Map(all.map(x => [key(x.m, x.b), x.m]));
+  const at = new Map(), rows = new Set();
+  for (const { m, b } of all) {
+    const was = live.get(key(m, { ...b, ts: b.ts + BEACON_TTL_MS }));
+    if (was) { at.set(was.id, Date.parse(m.created_at) || Date.now()); rows.add(m.id); }
+  }
+  return { at, rows };
+}
 const _beaconSeen = new Map();
 function _beaconFirstSeen(key, now) {
   if (!_beaconSeen.has(key)) _beaconSeen.set(key, now);
@@ -3126,11 +3186,11 @@ function beaconLiveUntil(b, now, seenAt = now, receivedAt) {
   return Math.min(b.ts, seenAt, Number.isFinite(receivedAt) ? receivedAt : Infinity) + BEACON_TTL_MS;
 }
 
-function BeaconCard({ beacon, msgId, receivedAt, from, sentAt, onReply }) {
+function BeaconCard({ beacon, msgId, receivedAt, endedAt, from, sentAt, onReply }) {
   const [now, setNow] = React.useState(() => Date.now());
   const [seenAt] = React.useState(() => _beaconFirstSeen(`${msgId}|${beacon.festivalId}|${beacon.stageId}|${beacon.ts}`, Date.now()));
-  const until = beaconLiveUntil(beacon, now, seenAt, receivedAt);
-  const live = now < until;
+  const until = Math.min(beaconLiveUntil(beacon, now, seenAt, receivedAt), endedAt ?? Infinity);
+  const live = endedAt == null && now < until;
   React.useEffect(() => {
     if (!live) return;
     const t = setInterval(() => setNow(Date.now()), 30000);
@@ -3484,6 +3544,7 @@ function CrewChat({ code, myPid, myName }) {
     () => msgs.filter(m => !blockedSet.has(m.sender_pid)),
     [msgs, blockedSet]
   );
+  const endedBeacons = React.useMemo(() => beaconsEnded(visibleMsgs), [visibleMsgs]);
 
   // Polls + vote tallies derived from visibleMsgs. Each user's *latest* VOTE
   // wins, ordered by created_at. Polls and votes are filtered out of
@@ -3714,9 +3775,10 @@ function CrewChat({ code, myPid, myName }) {
           const menuOpen = menuMsgId === m.id;
           const beacon = _parseBeacon(m.body);
           if (beacon) {
+            if (endedBeacons.rows.has(m.id)) return null;
             return (<React.Fragment key={m.id}>
               {_promoCard}
-              <BeaconCard beacon={beacon} msgId={m.id} receivedAt={Date.parse(m.created_at)} from={mine ? "You" : (m.sender_name || "Friend")} sentAt={fmtTime(m.created_at)}
+              <BeaconCard beacon={beacon} msgId={m.id} receivedAt={Date.parse(m.created_at)} endedAt={endedBeacons.at.get(m.id)} from={mine ? "You" : (m.sender_name || "Friend")} sentAt={fmtTime(m.created_at)}
                 onReply={mine ? null : (body) => sbCrewSendMessage(code, myPid, myName, body)} />
               {!mine && (
                 <div data-crew-card-moderation="beacon" style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", marginTop: -2 }}>
@@ -4466,7 +4528,7 @@ Object.assign(window, {
   sbGetMyPresId, sbGetPresSnap,
   sbBroadcastRally, sbClearRally, sbOnRally,
   FriendsCard, CrewCard,
-  sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, crewSavedLine, useCrewMembers, sbCrewJoined, sbCrewJoin, sbCrewLeave, useCrewMembership,
+  sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, crewSavedLine, useCrewMembers, sbCrewJoined, sbCrewJoin, sbCrewLeave, sbCrewSendCode, sbBeaconNote, useCrewMembership,
   sbCrewFetchMessages, sbCrewSendMessage, sbCrewSubscribeMessages,
   sbCrewReportMessage, sbGetBlockedPids, sbIsBlocked, sbBlockPid, sbUnblockPid,
   sbDMRoomCode, sbDMThread, sbDMSend, sbDMId, sbDMReady,

@@ -11,6 +11,7 @@ final class PlurskyBridgeViewController: CAPBridgeViewController {
         bridge?.registerPluginInstance(AppleMusicPlugin())
         bridge?.registerPluginInstance(PhotoScanPlugin())
         bridge?.registerPluginInstance(SetTrackPlugin())
+        bridge?.registerPluginInstance(LocationPlugin())
     }
 
     override func webViewConfiguration(for instanceConfiguration: InstanceConfiguration) -> WKWebViewConfiguration {

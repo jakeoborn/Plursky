@@ -5170,6 +5170,19 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// The iPhone app's location goes through its own plugin, so iOS asks once and by name.
+{
+  console.log("▸ Native location gate — one request, the browser's callbacks, nothing left running");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-native-location.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`native location failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── What other people can send ───────────────────────────────────────────
 {
   console.log("▸ Crew chat gate — a room loads by its code and hears only its own channel");

@@ -41,7 +41,7 @@ try {
         c.channel = (name) => {
           const ch = { name, on(type, f, cb) { if (name.startsWith("group-")) (window.__hear[f.event] ||= []).push(cb); return ch; },
             subscribe(cb) { window.__open.add(name); if (cb) setTimeout(() => cb("SUBSCRIBED"), 0); return ch; },
-            send(m) { if (name.startsWith("group-")) window.__sent.push(m); }, track: async () => {}, unsubscribe() {}, presenceState: () => ({}) };
+            send(m) { if (name.startsWith("group-")) window.__sent.push(m); }, track: async () => {}, unsubscribe() { window.__open.delete(name); }, presenceState: () => ({}) };
           return ch;
         };
         c.removeChannel = ch => { window.__open.delete(ch.name); };
@@ -100,13 +100,42 @@ try {
   await page.getByText("2 IN CREW").waitFor({ timeout: 4000 });
   await hear("left", { pid: "p_ana" });
   await page.getByText("1 IN CREW").waitFor({ timeout: 4000 });
+  // Leave clears the crew: the stage share, and find-me cards sent or waiting.
+  const now = await page.evaluate(() => {
+    const at = Date.now(), b = ts => `[BEACON edc-lv-2026 kinetic ${ts}]`;
+    window.__posted = [];
+    window._sbCrewInsertRaw = async (code, pid, name, body) => { window.__posted.push({ code, body }); return { error: null }; };
+    localStorage.setItem("plursky_share_state", JSON.stringify({ active: true, includeStage: true, stageOnly: 2, expiresAt: at + 3600e3 }));
+    sbPresenceJoin({ name: "Bo", stageId: "kinetic" });
+    sbBeaconNote("CREW12", b(at - 60e3)); sbBeaconNote("CREW12", b(at));
+    sbOutboxAdd({ type: "crew_msg", code: "CREW12", pid: "p_me", name: "Bo", body: b(at) });
+    sbOutboxAdd({ type: "crew_msg", code: "CREW12", pid: "p_me", name: "Bo", body: "see you at the gate" });
+    return at;
+  });
+  await page.waitForTimeout(200);
+  assert.ok(await page.evaluate(() => [...window.__open].some(n => n.startsWith("crew-CREW12:"))), "the stage share is on");
   await page.getByRole("button", { name: "LEAVE", exact: true }).click();
   await page.waitForTimeout(300);
   assert.equal(await inCrew(), false, "Leave closes the crew's channel");
   assert.equal(await page.evaluate(() => window.__sent.at(-1).event), "left", "Leave tells the crew");
+  const left = await page.evaluate(() => ({ open: [...window.__open].filter(n => /CREW12/.test(n)), share: _crewShareActive(), to: sbCrewSendCode(), posted: window.__posted.map(p => p.body), waiting: sbOutboxList().map(e => e.body) }));
+  assert.deepEqual([left.open, left.share, left.to], [[], false, ""], "no share is left running, and nothing can be sent to that crew");
+  assert.ok(left.posted.includes(`[BEACON edc-lv-2026 kinetic ${now - 60e3 - 15 * 60e3}]`), `the find-me that went out is ended (${left.posted})`);
+  assert.ok(![...left.posted, ...left.waiting].some(x => x.includes(`${now}]`) || x.includes(`${now - 15 * 60e3}]`)), "the waiting find-me never goes");
+  assert.ok([...left.posted, ...left.waiting].includes("see you at the gate"), "a written message is kept");
+  // Everyone who reads the thread sees it ended, whichever row came first.
+  assert.deepEqual(await page.evaluate(at => {
+    const row = (id, ts, pid = "p_bo") => ({ id, sender_pid: pid, body: `[BEACON edc-lv-2026 kinetic ${ts}]`, created_at: new Date(at + id * 1000).toISOString() });
+    const e = beaconsEnded([row(2, at - 15 * 60e3), row(1, at), row(3, at, "p_ana")]);
+    return [[...e.at.keys()], [...e.rows]];
+  }, now), [[1], [2]], "only that person's find-me ends, and the ending row is not shown");
   const after = await page.evaluate(() => window.__sent.length);
   await page.waitForTimeout(3200);   // past every repeat and many timer ticks
   assert.equal(await page.evaluate(() => window.__sent.length), after, "nothing is sent after Leave");
+  await page.getByRole("button", { name: /START CREW/ }).click();
+  assert.equal(await page.evaluate(() => sbCrewSendCode()), "CREW12", "coming back turns sending on again");
+  assert.equal(await page.evaluate(() => _crewShareActive()), false, "but not the stage share");
+  await page.getByRole("button", { name: "LEAVE", exact: true }).click();
   await go("me");
   assert.equal(await inCrew(), false, "a reload does not rejoin a crew you left");
   assert.deepEqual(errors, [], "no page errors");

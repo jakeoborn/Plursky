@@ -859,7 +859,9 @@
   .np-srow>span:first-child{text-align:right}
   /* the share control speaks the print's link vocabulary */
   .np [data-share-lineup]{font:500 12px/1.4 var(--f-data)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--ink)!important}
-  .np-link b{font-weight:500;opacity:.78;margin-left:6px}
+  /* The words wrap before they push the arrow past its line. */
+  .np-link>span:first-child{display:flex;flex-wrap:wrap;gap:0 6px;min-width:0}.np-link>span:last-child{flex:none}
+  .np-link b{font-weight:500;opacity:.78}
   .np-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 8px 6px 18px;min-height:52px}
   .np-tools{display:flex;align-items:center;flex:none}
   .np-tool{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:var(--np-ink);cursor:pointer;position:relative}
@@ -1778,6 +1780,7 @@
   <script src="data/festival-safety.js?v=v0000000000"></script>
   <script src="data/world-dots.js?v=v0000000000"></script>
   <script src="data/plan-share-contract.js?v=v0000000000"></script>
+  <script src="build/native-location.js?v=v0000000000"></script>
   <script src="build/chrome.js?v=v0000000000"></script>
   <script src="build/home.js?v=v0000000000"></script>
   <script src="build/map.js?v=v0000000000"></script>
