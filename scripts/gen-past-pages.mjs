@@ -34,6 +34,7 @@ import { artistPageKeys } from './lib/artist-pages.mjs';
 import { yearRange } from './lib/career-lookback.mjs';
 import { pastPageIds, MIN_ACTS, SHORT_NAMES } from './lib/past-pages.mjs';
 import { loadRegistry } from './lib/load-registry.mjs';
+import '../data/artist-key.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
@@ -66,6 +67,23 @@ const UNVERIFIED_HISTORICAL_ARTIST_LINKS = new Map([
   ['boom-festival-2010', 'noon'],
   ['beyond-wonderland-socal-2023', 'kaku'],
 ]);
+// Which artist an act on a past bill is: the artist registry's own answer for
+// that billing, read back from careers.json. The slug in the edition file is
+// only the printed name, so "Ø [Phase]" led to another act called Phase, and
+// "Lost Frequencies (Live)" led nowhere. A billing filed under several artists
+// (a b2b) links to none. An edition careers.json does not carry (a lineup with
+// no published times) falls back to the key the app itself uses for a name.
+const BILLED_AS = new Map();
+for (const [key, a] of Object.entries(CAREERS.artists)) for (const [id] of a.b) (BILLED_AS.get(id) || BILLED_AS.set(id, new Set()).get(id)).add(key);
+function artistKeysOf(ed) {
+  const keys = new Map(ed.artists.map(a => [a.id, new Set(BILLED_AS.get(a.id))]));
+  for (const s of ed.sets) for (const k of BILLED_AS.get(s.id) || []) keys.get(s.artistId)?.add(k);
+  return a => {
+    const known = keys.get(a.id);
+    if (known.size) return known.size === 1 ? [...known][0] : null;
+    return a.performers?.length === 1 ? globalThis.PlurskyArtistKey.artistKey(a.name) : null;
+  };
+}
 const _hist = new Map();
 const historyOf = fid => {
   if (!_hist.has(fid)) { const f = path.join(HIST, 'history', `${fid}.json`); _hist.set(fid, existsSync(f) ? readJson(f) : { artists: {} }); }
@@ -262,9 +280,12 @@ function editionPage(row) {
   const url = `${ORIGIN}/past/${row.id}/`;
   const stageName = new Map(ed.stages.map(s => [s.id, s.name]));
   const actById = new Map(ed.artists.map(a => [a.id, a]));
-  const actLink = a => (a.performers?.length === 1 && ARTIST_PAGES.has(a.performers[0])
-    && UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(row.id) !== a.performers[0])
-    ? `<a href="/artists/${encodeURIComponent(a.performers[0])}/">${esc(a.name)}</a>` : esc(a.name);
+  const keyOf = artistKeysOf(ed);
+  const actLink = a => {
+    const key = keyOf(a);
+    return ARTIST_PAGES.has(key) && UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(row.id) !== key
+      ? `<a href="/artists/${encodeURIComponent(key)}/">${esc(a.name)}</a>` : esc(a.name);
+  };
   // An act's other years at THIS festival, from the history file (one
   // performer only: a b2b's years are each performer's own).
   const otherYears = a => {
