@@ -710,7 +710,7 @@ function LineupScreen({ state, setState }) {
     }
     // Before a festival says who plays which day, some or all of its days hold
     // nobody: open on the first that does, or on Day TBA.
-    const want = state.lineupDay || NOW.day, has = n => ARTISTS.some(x => x.day == n);
+    const want = state.lineupDay || NOW.day, has = n => activeLineup().some(x => x.day == n);
     if (has(want)) return want;
     const first = DAYS.find(d => has(d.n));
     return first ? first.n : has(null) ? null : want;

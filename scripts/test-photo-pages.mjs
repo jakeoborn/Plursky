@@ -152,6 +152,23 @@ const jobs = {
     ok(r && r.imgs.length && !r.text && r.over <= 0 && r.imgs.every(s => !/scdn|spotify/.test(s)), `${tag}: ${JSON.stringify(r)}`);
     await done(tag);
   },
+  // A lineup with no tiers still fills Music, with names people know first;
+  // an empty Recap is a photo with one way on.
+  async empties(width) {
+    const id = 'edc-mexico-2027', tag = `empties @${width}`;
+    const music = await open(`?f=${id}&tab=spotify`, { fid: id, width });
+    await music.page.locator('[data-music-faces] .vx-tile').first().waitFor({ timeout: 20000 });
+    await music.settle(2);
+    checkTiles(await tiles(music.page, '[data-music-faces] .vx-tile'), tag, 6);
+    const names = await music.page.locator('[data-music-faces] .duo-name').allTextContents();
+    ok(names.includes('Tiësto') && names.includes('Martin Garrix'), `${tag}: Music opens on ${names.join(', ')}`);
+    ok(!/—/.test(await music.page.locator('[data-music-faces]').textContent()), `${tag}: a tile prints a dash for a genre`);
+    await music.done(tag);
+    const recap = await open(`?f=${id}&tab=recap`, { fid: id, width });
+    await recap.page.locator('[data-recap-empty] [data-recap-lineup]').waitFor({ timeout: 20000 });
+    ok(await recap.page.evaluate(() => { const e = document.querySelector('[data-recap-empty]'), b = e.querySelector('button').getBoundingClientRect(); return /night-dawn/.test(getComputedStyle(e).backgroundImage) && b.bottom < innerHeight && document.documentElement.scrollWidth <= innerWidth; }), `${tag}: the empty Recap has no photo, or its button is off the screen`);
+    await recap.done(tag);
+  },
   async guide(width) {
     const id = 'ultra-miami-2027', tag = `guide @${width}`, all = JSON.parse(readFileSync(path.join(root, 'data/insider-guides.json'), 'utf8'));
     const { page, settle, done } = await open(`?f=${id}&tab=home`, { fid: id, width });
@@ -181,4 +198,4 @@ if (problems.length) {
   for (const p of problems) console.log(`    ✗ ${p}`);
   process.exit(1);
 }
-console.log(`  ✓ photo pages: ${checks} checks: search, picker, artists, bookings, past festivals, edition covers, music, memories, first run, the insider's guide, at 393 and 320`);
+console.log(`  ✓ photo pages: ${checks} checks: search, picker, artists, bookings, past festivals, edition covers, music, empty Music and Recap, memories, first run, the insider's guide, at 393 and 320`);

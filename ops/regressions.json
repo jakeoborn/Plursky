@@ -58,6 +58,7 @@
   {"id": "8f766fff0a", "commit": "8f766fff0a", "what": "clips tagged to the wrong headliner", "guards": ["test:replay-photo-albums"]},
   {"id": "b35151b22f", "commit": "b35151b22f", "what": "every festival's picture was saved as my-edc-2026.png", "guards": ["lint:plursky/no-festival-literal"]},
   {"id": "b35151b22fb", "commit": "b35151b22f", "what": "muted text too faint in every theme", "guards": ["test:test-appearance", "test:test-memories-a11y"]},
+  {"id": "music-empty-picks", "commit": "this change", "what": "Music showed a heading with nothing under it for a festival whose lineup has no tiers, and search called its first names in the alphabet the big names", "guards": ["test:test-photo-pages"]},
   {"id": "241ef3cbe9", "commit": "241ef3cbe9", "what": "Weekend 2 crashed the lineup: hooks inside a loop", "guards": ["lint:react-hooks/rules-of-hooks"]},
   {"id": "b7c3d91ceb", "commit": "b7c3d91ceb", "what": "one festival's memories shown under another", "guards": ["test:test-festival-migration"]},
   {"id": "dee72549f2", "commit": "dee72549f2", "what": "Shazam never matched a saved clip", "guards": [], "why": "Apple's matcher runs only on a device"},

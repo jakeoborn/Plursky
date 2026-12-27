@@ -24,6 +24,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, rmSync
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { loadRegistry } from './lib/load-registry.mjs';
+import vm from 'node:vm';
+import '../data/artist-key.js';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
 
 const GENRE_FESTIVALS = ['edc-lv-2026'];
@@ -53,6 +55,18 @@ const acts = k => new Set([...tally.get(k).values()].flatMap(s => [...s])).size;
 const genres = [...tally.keys()].sort((x, y) => acts(y) - acts(x) || label.get(x).localeCompare(label.get(y)));
 const paged = genres.filter(k => acts(k) >= MIN_ACTS);
 const cfgOf = id => REG.find(e => e.config.id === id)?.config || {};
+// Openly licensed faces for the tiles: an act tagged with the genre, the one on
+// the most lineups first. Each names its act, and its credit is one tap away.
+const { artistKey } = globalThis.PlurskyArtistKey;
+const PHOTOS = (() => { const w = {}; w.window = w; vm.runInNewContext(readFileSync(path.join(ROOT, 'data/artist-photos.js'), 'utf8'), w); return w.PLURSKY_ARTIST_PHOTOS; })();
+const LINEUPS = new Map(JSON.parse(readFileSync(path.join(ROOT, 'data/artists/directory.json'), 'utf8')).artists.map(a => [a.k, new Set(a.b.map(b => b[0])).size]));
+const facesOf = k => [...new Set([...tally.get(k).values()].flatMap(s => [...s]))].map(name => ({ name, key: artistKey(name) }))
+  .map(a => ({ ...a, p: PHOTOS[a.key], n: LINEUPS.get(a.key) || 0 })).filter(a => a.p?.source === 'commons' && a.p.face && a.p.asset && a.p.author)
+  .sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
+const img = p => `<img src="/${esc(p.asset)}" alt="" width="240" height="240" loading="lazy" decoding="async" style="object-position:${Math.round((p.face[0] + p.face[2] / 2) * 100)}% ${Math.round((p.face[1] + p.face[3] / 2) * 100)}%">`;
+const shown = new Set(), FACE = new Map();
+for (const k of paged) { const all = facesOf(k), a = all.find(x => !shown.has(x.key)) || all[0]; if (a) { shown.add(a.key); FACE.set(k, a); } }
+const plural = n => `${n} act${n === 1 ? '' : 's'}`;
 // Name exactly the lineups a page counts, never a vaguer "festival lineups".
 const namesOf = ids => { const n = ids.map(id => cfgOf(id).name); return n.length < 2 ? n.join('') : `${n.slice(0, -1).join(', ')} and ${n[n.length - 1]}`; };
 const lineupOf = ids => `the ${namesOf(ids)} lineup${ids.length === 1 ? '' : 's'}`;
@@ -76,7 +90,11 @@ const CSS = `<style>
   .intro { font-size:18px; margin:0 0 8px; max-width:44ch; } .checked, .note { color:var(--text-2); font-size:14px; }
   h2 { font-size:clamp(21px,3vw,26px); font-weight:600; margin:40px 0 10px; padding-top:22px; border-top:1px solid var(--line); }
   h2::before { content:""; display:block; width:28px; height:3px; background:var(--flare); margin:0 0 14px; }
-  ol.rank, ul.acts, ul.genres { padding-left:22px; } ul.acts { list-style:none; padding:0; margin:20px 0 28px; text-align:center; text-wrap:balance; font:800 clamp(21px,5.9vw,36px)/1.32 var(--f-title); letter-spacing:-.025em; } ul.acts li { display:inline; } ul.acts li:not(:last-child)::after { content:" ·"; color:var(--signal,#88D7C8); } ul.genres { columns:2 220px; }
+  ol.rank, ul.acts, ul.genres { padding-left:22px; } ul.acts { list-style:none; padding:0; margin:20px 0 28px; text-align:center; text-wrap:balance; font:800 clamp(21px,5.9vw,36px)/1.32 var(--f-title); letter-spacing:-.025em; } ul.acts li { display:inline; } ul.acts li:not(:last-child)::after { content:" ·"; color:var(--signal,#88D7C8); } ul.genres, ul.faces { list-style:none; margin:20px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(136px,1fr)); gap:8px; } ul.faces { grid-template-columns:repeat(auto-fill,minmax(100px,1fr)); }
+  ul.genres li, ul.faces li { padding:0; } ul.genres a, ul.faces a { position:relative; isolation:isolate; display:flex; flex-direction:column; justify-content:flex-end; height:150px; padding:12px; border-radius:14px; overflow:hidden; background:#1E2829; color:#F5F3ED; text-decoration:none; } ul.faces a { padding:10px; } ul.genres a:not(:has(img)) { background:url(/night-peak.webp) 60% 62%/cover; }
+  ul.genres img, ul.faces img { position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; } ul.genres a::before, ul.faces a::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(10,10,10,0) 30%,rgba(10,10,10,.66) 64%,rgba(10,10,10,.92)); }
+  ul.genres strong { font:800 20px/1.08 var(--f-title); letter-spacing:-.02em; overflow-wrap:break-word; } ul.faces strong { font-size:14px; line-height:1.15; overflow-wrap:break-word; } ul.genres a .n { margin-top:3px; color:#E3DFD5; font-size:13px; line-height:1.3; }
+  ul.genres a:focus-visible, ul.faces a:focus-visible { outline:3px solid var(--signal); outline-offset:2px; } .small { margin:20px 0 0; font-size:15px; }
   li { padding:4px 0; break-inside:avoid; } .n { color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>`;
@@ -123,7 +141,7 @@ ${body}
 function genrePage(k) {
   const g = label.get(k), m = tally.get(k);
   const ranked = [...m].sort((x, y) => y[1].size - x[1].size || cfgOf(x[0]).name.localeCompare(cfgOf(y[0]).name));
-  const n = acts(k);
+  const n = acts(k), all = facesOf(k).filter(a => existsSync(path.join(ROOT, 'artists', a.key, 'index.html'))), faces = all.slice(0, all.length >= 6 ? 6 : 3);
   const url = `${ORIGIN}/genres/${k}/`;
   const body = `<main>
 <div class="hero"><div class="wrap">
@@ -132,7 +150,11 @@ function genrePage(k) {
   <p class="intro">${n} ${esc(g)} act${n === 1 ? '' : 's'} on ${esc(lineupOf(ranked.map(r => r[0])))}, by Plursky's own genre tags.</p>
 </div></div>
 <div class="wrap">
-  <section aria-labelledby="fest-h">
+${faces.length >= 3 ? `  <ul class="faces">
+${faces.map(a => `    <li><a href="/artists/${esc(a.key)}/">${img(a.p)}<strong>${esc(a.name)}</strong></a></li>`).join('\n')}
+  </ul>
+  <p class="note"><a href="/photo-credits.html#a-${esc(faces[0].key)}">Photo credits</a></p>
+` : ''}  <section aria-labelledby="fest-h">
     <h2 id="fest-h">Where ${esc(g)} acts are billed</h2>
     <ol class="rank">
 ${ranked.map(([fid, s]) => `      <li><a href="/f/${esc(fid)}/">${esc(cfgOf(fid).name)}</a> <span class="n">${s.size} act${s.size === 1 ? '' : 's'}</span></li>`).join('\n')}
@@ -162,9 +184,10 @@ function indexPage() {
   <section aria-labelledby="g-h">
     <h2 id="g-h">All genres</h2>
     <ul class="genres">
-${genres.map(k => `      <li>${paged.includes(k) ? `<a href="/genres/${k}/">${esc(label.get(k))}</a>` : esc(label.get(k))} <span class="n">${acts(k)} act${acts(k) === 1 ? '' : 's'}</span></li>`).join('\n')}
+${paged.map(k => { const a = FACE.get(k); return `      <li><a href="/genres/${k}/">${a ? img(a.p) : ''}<strong>${esc(label.get(k))}</strong><span class="n">${plural(acts(k))}${a ? `, with ${esc(a.name)}` : ''}</span></a></li>`; }).join('\n')}
     </ul>
-    <p class="note">Genres with fewer than ${MIN_ACTS} acts are listed without a page.</p>
+    <p class="small"><span class="n">Also on the lineup:</span> ${genres.filter(k => !paged.includes(k)).map(k => `${esc(label.get(k))} <span class="n">${acts(k)}</span>`).join(' · ')}</p>
+    <p class="note">Genres with fewer than ${MIN_ACTS} acts are listed without a page. <a href="/photo-credits.html#a-${esc([...FACE.values()][0].key)}">Photo credits</a></p>
   </section>
   <p class="note">${NOTE}</p>
 </div>
