@@ -1202,6 +1202,19 @@ function _ArtistScreenBody({ a, state, setState }) {
   // sources (lane ruling 2026-09-24, on their terms), and api.deezer.com sends
   // no access-control-allow-origin (measured 2026-09-05; removed in v254).
   const heroPhoto = heroPhotoMachine.url;
+  // The header's own shape, so the photo can be aimed at the face in it.
+  const heroBgRef = React.useRef(null);
+  const [heroAspect, setHeroAspect] = React.useState(0);
+  React.useLayoutEffect(() => {
+    const el = heroBgRef.current;
+    if (!el || !heroCacheRec?.face) return;
+    const read = () => { if (el.offsetHeight) setHeroAspect(Math.round(el.offsetWidth / el.offsetHeight * 100) / 100); };
+    read();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(read);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [heroCacheRec, heroPhoto]);
   const heroSource = heroPhoto ? heroPhotoMachine.source : null;
   const [slError,   setSlError]   = React.useState(false);
   const [ytError,   setYtError]   = React.useState(false);
@@ -1551,7 +1564,7 @@ function _ArtistScreenBody({ a, state, setState }) {
         overflow: "hidden",
         color: "var(--ink)",
       }}>
-        <div style={{
+        <div ref={heroBgRef} style={{
           position: "absolute", inset: 0, top: -30,
           // Longhands only: a `background` shorthand holding var() is wiped
           // when React then sets backgroundSize/Position, so the no-photo
@@ -1562,7 +1575,7 @@ function _ArtistScreenBody({ a, state, setState }) {
             ? `url(${heroPhoto})`
             : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
           backgroundSize: "cover",
-          backgroundPosition: heroPhoto ? "center 20%" : "82% 60%",
+          backgroundPosition: heroPhoto ? (artistHeroPosition(heroCacheRec, heroAspect) || "center 20%") : "82% 60%",
           transform: `translateY(${heroParallax}px)`,
           willChange: "transform",
         }}/>

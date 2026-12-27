@@ -467,6 +467,17 @@ function artistFaceStyle(rec) {
   return out;
 }
 
+// The wide header on an artist page: `boxAspect` is its width over height. The
+// face sits across the middle and 40% down, above the name and clear of the
+// buttons; a close-up sits a little lower, to keep the hair. Null keeps the fixed crop.
+function artistHeroPosition(rec, boxAspect) {
+  const f = rec && rec.face;
+  if (!f || !(boxAspect > 0)) return null;
+  const [x, y, w, h, ar] = f, W = ar / boxAspect, H = boxAspect / ar; // the photo, in boxes
+  if (W > 1.001) return `${_pct(((x + w / 2) * W - 0.5) / (W - 1))} 50%`;
+  return H > 1.001 ? `50% ${_pct(((y + h / 2) * H - Math.min(0.5, Math.max(0.4, h * H / 2 + 0.2))) / (H - 1))}` : "50% 50%";
+}
+
 // The entry to SHOW for an artist, or null (missing, expired, or unknown).
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
@@ -2744,13 +2755,15 @@ function FestivalSwitcher({ onClose }) {
     if (isActive) parts.push(<span key="a" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Active</span>);
     else if (phase(f) === "ended") parts.push(<span key="e">Ended</span>);
     else if (!f.available) {
-      parts.push(<span key="l">{f.previewOnly ? "Early access" : "Soon"}</span>);
+      parts.push(<span key="l">{f.previewOnly ? "Early access" : "Lineup soon"}</span>);
       if (lookBack) parts.push(<span key="lb" style={{ color: "var(--signal-ink)", fontWeight: 600 }}>Look back: {lookBack.year}</span>);
     }
     // Open, lineup in, schedule still to come — say so BEFORE the switch, so
-    // nobody taps in expecting a timetable and finds a list of dashes.
-    else if (f.scheduleTBA) parts.push(<span key="tba">Set times TBA</span>);
+    // nobody taps in expecting a timetable and finds a list of dashes. The
+    // words are the home list's (_landingFestivalState), so both agree.
+    else if (f.scheduleTBA) parts.push(<span key="tba">Lineup out</span>);
     else if (st.saved && !st.conflicts) parts.push(<span key="r" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Ready</span>);
+    else if (!st.saved) parts.push(<span key="out">Set times out</span>);
     return (
       <button key={f.config.id} onClick={() => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f)} disabled={locked}
         aria-current={isActive ? "true" : undefined}
@@ -4155,7 +4168,7 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistHeroPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
   PhotoCreditLink, SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,

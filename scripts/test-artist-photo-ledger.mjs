@@ -223,7 +223,7 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   const { validatePhoto } = await import('./lib/artist-photo-ledger.mjs');
   const repo = new URL('..', import.meta.url).pathname;
   const ledger = JSON.parse(readFileSync(join(repo, 'data/artist-photos/ledger.json'), 'utf8'));
-  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;', c);
+  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;this.hero=artistHeroPosition;', c);
   const pct = s => s.split(' ').map(v => parseFloat(v) / 100);
   // Where a point of the image lands in a unit square box, 0..1 each way.
   const lands = (rec, px, py) => {
@@ -233,6 +233,15 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
     assert.ok(z >= 1 && z <= 2.01, 'zoom stays between 1x and 2x');
     return [(x - u) * z + u, (y - v) * z + v];
   };
+  // The artist page's header (a phone, a small phone, a tablet column): the middle of the
+  // face is on screen, under the buttons and above the name.
+  for (const box of [393 / 486, 375 / 390, 320 / 337, 600 / 486]) for (const r of ledger.filter(r => r.face)) {
+    const [x, y, w, h, ar] = r.face, [px, py] = pct(c.hero(r, box)), W = Math.max(1, ar / box), H = Math.max(1, box / ar);
+    const cx = (x + w / 2) * W - px * (W - 1), cy = (y + h / 2) * H - py * (H - 1);
+    assert.ok(cx > 0.05 && cx < 0.95, `${r.artist}: the face is off the side of the artist page header (${cx.toFixed(2)})`);
+    assert.ok(cy > 0.05 && (cy < 0.72 || y + h / 2 > 0.6), `${r.artist}: the face is behind the name on the artist page (${cy.toFixed(2)})`);
+  }
+  assert.equal(c.hero({ url: 'x' }, 0.8), null); assert.equal(c.hero(null, 0.8), null);
   let measured = 0, groups = 0;
   for (const r of ledger.filter(r => r.face)) {
     const [x, y, w, h] = r.face, [cx, cy] = lands(r, x + w / 2, y + h / 2);
