@@ -17,6 +17,7 @@
 //   set-times-changed    the printed times moved on a timetable already in
 //   insomniac-set-times  the exact Insomniac-platform set-times pages went live
 //   old-lineup-on-page   (info) the page still shows the last edition's lineup
+//   names-to-check       (info) a one-word name that may be an act or only a word
 //
 // It never writes festival data. A person (or a Claude thread) imports with
 // fetch-insomniac-settimes.mjs / import-set-times.mjs, which validate every row,
@@ -35,7 +36,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { freshFetch } from "./lib/fresh-fetch.mjs";
-import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, T } from "./lib/festival-watch.mjs";
+import { buildNameIndex, pageSignal, compareSignals, isDue, cadenceHours, knownHits, hitsNotInActs, actsOnPage, READER, T } from "./lib/festival-watch.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const argv = process.argv.slice(2);
@@ -171,6 +172,7 @@ async function run(eds, index, state, nowMs, all) {
     }
     const cur = pageSignal(r.html, index, years);
     // A failed read in between does not count as the "before": compare with the last good read.
+    // compareSignals sets its names aside if older reading rules made it.
     const before = prev?.hits ? prev : null;
     for (const e of compareSignals(ed, url, before, cur)) events.push({ edition: ed.id, name: ed.name, ...e });
     if (/data-timestamp-start=/.test(r.html) && !ed.timed) {
@@ -193,7 +195,7 @@ async function run(eds, index, state, nowMs, all) {
 const LABEL = {
   "lineup-announced": "Lineup announced", "lineup-added": "New names on the lineup", "lineup-dropped": "Acts no longer on the lineup",
   "set-times-published": "Set times published", "set-times-changed": "Set times changed", "insomniac-set-times": "Official set times live (Insomniac pages)",
-  "old-lineup-on-page": "Page still shows last edition's lineup",
+  "old-lineup-on-page": "Page still shows last edition's lineup", "names-to-check": "May be an act or only a word, please look",
 };
 const EDITION = { this: "the page names this edition", other: "the page names another edition or says coming soon", unknown: "the page does not name the edition" };
 export const ALERT_TYPES = new Set(["lineup-announced", "lineup-added", "lineup-dropped", "set-times-published", "set-times-changed", "insomniac-set-times"]);
@@ -202,7 +204,7 @@ export function renderReport(res, nowIso) {
   const already = res.events.filter(e => ALERT_TYPES.has(e.type) && e.firstSight);
   const info = res.events.filter(e => !ALERT_TYPES.has(e.type));
   const line = e => {
-    const what = e.names ? `${e.names.length}: ${e.names.slice(0, 30).join(" · ")}`
+    const what = e.names ? `${e.names.length}: ${(e.type === "names-to-check" ? e.names : e.names.slice(0, 30)).join(" · ")}`
       : e.sample ? `${e.count} known artists on the page (${e.newNames} new)${e.overlapWithLastEdition ? `, ${Math.round(e.overlapWithLastEdition * 100)}% also on the last edition` : ""}; ${EDITION[e.edition] || ""}${e.heading ? ` ("${e.heading.slice(0, 60)}")` : ""}: ${e.sample.slice(0, 15).join(" · ")}`
       : e.sets ? `${e.sets} sets on day 1` : e.times ? `${e.times} printed times${e.before ? ` (was ${e.before})` : ""}` : "";
     return `- **${e.name}** (\`${e.edition}\`) — ${LABEL[e.type] || e.type}: ${what}\n  ${e.url}`;
@@ -233,6 +235,399 @@ async function selfTest() {
   ok("a one-word name that is a page word is ignored (Love)", !s.hits.includes("Love"));
   ok("a name is matched word for word, never inside another word (Fisher in 'Fishermen')", !sig(["Fishermen"]).hits.includes("Fisher"));
   ok("a one-word name under 5 letters is not counted (Zedd): too many page words look like one", !sig(["Zedd"]).hits.includes("Zedd"));
+  // Real lines from dayzerofestival.com/tulum/ and mexico.edc.com (2026-12-23).
+  const lineIndex = buildNameIndex(["Share", "Movement", "SACRED", "THE CHANGE", "Title", "Chlöe", "Chloé Caillet", "Raresh", "Rhadoo", "Satori", "Simon Patterson", "Echoes", "Secret Echoes", "Versa", "FuntCase"].map(name => ({ name, kind: "performer" })));
+  const reads = html => knownHits(html, lineIndex).join();
+  ok("REAL: a sentence that contains a word an act is named after names no act",
+     reads("<p>We are thrilled to share with you an exclusive livestream.</p><p>Firelight, first light, music, movement and human connection come together.</p><p>A sacred ritual where sound, nature and humans meet.</p><p>click the “change sector” button</p>") === "");
+  ok("REAL: an unfilled {title} placeholder is not an act", reads("<h3>{title}</h3>") === "");
+  ok("REAL: CHLOÉ CAILLET is not Chlöe, and SECRET ECHOES (LIVE) is not Echoes", reads("<li>CHLOÉ CAILLET</li><li>SECRET ECHOES (LIVE)</li>") === "Chloé Caillet,Secret Echoes");
+  ok("REAL: names set apart on one line all count (parentheses, commas, B2B, a leading +)",
+     reads("<li>RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</li><li>SATORI (LIVE)</li><li>+ Simon Patterson</li><li>DPMO Presents: beastboi. B2B FuntCase B2B Versa</li>") === "FuntCase,Raresh,Rhadoo,Satori,Simon Patterson,Versa");
+  {
+    const li = buildNameIndex(["Milagres", "Merchandise", "Damian Lazarus"].map(name => ({ name, kind: "performer" })));
+    const hits = html => pageSignal(html, li, [2027]).hits.join();
+    const bill = "<li>DAMIAN LAZARUS</li>";
+    const menu = `<li id="menu-item-109" class="menu-item menu-item-type-post_type"><a href="https://x.test/milagres/"><span>Milagres</span></a></li>`;
+    const footer = `<p><a href="https://x.test/bali/">Bali</a><br /> <a href="https://x.test/milagres/">Milagres</a></p>`;
+    ok("REAL: a menu link is not an act, in the menu or repeated in the footer (Day Zero's Milagres)", hits(menu + bill + footer) === "Damian Lazarus");
+    ok("a <nav> link is a menu link too (Merchandise)", hits(`<nav><a href="/shop">Merchandise</a></nav>${bill}`) === "Damian Lazarus");
+    ok("an act on the bill survives a menu link with the same name", hits(`${menu}${bill}<li>MILAGRES</li>${footer}`) === "Damian Lazarus,Milagres");
+    ok("...also when the bill links the act to its own page", hits(`${menu}${bill}<li><a href="https://x.test/artists/milagres/">Milagres</a></li>${footer}`) === "Damian Lazarus,Milagres");
+  }
+  {
+    const li = buildNameIndex(["Chris Lake", "Chris Lorenzo", "Donato Dozzy", "Batu Khan", "Born Dirty", "Cassius", "Jayceeoh", "Clips x Ahoy", "Collabs3000 (Chris Liebing & Speedy J)", "Chris Liebing", "Speedy J",
+      "Kaskade", "Subtronics", "Charlotte de Witte", "12th Planet", "Tyler, The Creator", "DPMO Presents: beastboi.", "FuntCase", "Ben Nicky Presents Xtreme", "Ben Nicky", "The Martinez Brothers", "Martinez Brothers",
+      "Bonobo", "Bonobo DJ Set", "AKA AKA", "Sterac", "Steve Rachmad", "Above & Beyond", "Movement", "Share", "Dubba D"].map(name => ({ name, kind: "performer" })));
+    const is = (label, html, want) => { const got = pageSignal(html, li, [2027]).hits.join(" | "); ok(`${label} (read: ${got || "nothing"})`, got === want); };
+    is("A & B names both", "<li>Chris Lake &amp; Chris Lorenzo</li>", "Chris Lake | Chris Lorenzo");
+    is("REAL: A & B with one act Plursky does not know names the other", "<li>Donato Dozzy &amp; Batu</li>", "Donato Dozzy");
+    is("A & B & C", "<li>Born Dirty &amp; Jaw &amp; Cassius</li>", "Born Dirty | Cassius");
+    is("an x inside a name beside an &", "<li>Jayceeoh &amp; Clips x Ahoy</li>", "Clips x Ahoy | Jayceeoh");
+    is("REAL: a named project also names its members", "<li>Collabs3000 (Chris Liebing &amp; Speedy J)</li>", "Chris Liebing | Collabs3000 (Chris Liebing & Speedy J) | Speedy J");
+    is("an act whose own name has an & is one act", "<li>Above &amp; Beyond</li>", "Above & Beyond");
+    is("an act whose own name has a comma, inside a comma list", "<p>Tyler, The Creator, Kaskade, Subtronics</p>", "Kaskade | Subtronics | Tyler, The Creator");
+    is("REAL: a name holding 'Presents', in a B2B", "<li>DPMO Presents: beastboi. B2B FuntCase</li>", "DPMO Presents: beastboi. | FuntCase");
+    is("REAL: 'A Presents B' names A", "<li>Ben Nicky Presents Xtreme</li>", "Ben Nicky | Ben Nicky Presents Xtreme");
+    is("REAL: with and without 'The'", "<li>The Martinez Brothers</li>", "Martinez Brothers | The Martinez Brothers");
+    is("REAL: 'aka' separates two names, and is part of one", "<li>Sterac aka Steve Rachmad</li><li>AKA AKA feat. Thalstroem</li>", "AKA AKA | Sterac | Steve Rachmad");
+    is("REAL: a line that starts with B2B", "<div>Kaskade</div><div>B2B Dubba D</div>", "Dubba D | Kaskade");
+    is("a clock time beside the name", "<li>21:00 Kaskade</li><li>Subtronics 9:30 PM</li>", "Kaskade | Subtronics");
+    is("a name wrapped in the source, over spans, or over a <br>", "<h3>Charlotte\n   de Witte</h3>", "Charlotte de Witte");
+    is("...over spans", "<h3><span>Charlotte</span> <span>de Witte</span></h3>", "Charlotte de Witte");
+    is("...over a <br>", "<h3>Charlotte<br>de Witte</h3>", "Charlotte de Witte");
+    is("<br> also sets two acts apart", "<p>Kaskade<br>Subtronics<br>Chris Lake</p>", "Chris Lake | Kaskade | Subtronics");
+    is("buttons, bold runs, definition lists and opening blocks end a line", "<button>Kaskade</button><button>Subtronics</button><strong>Chris Lake</strong><strong>Born Dirty</strong><dl><dt>Cassius</dt><dd>Jayceeoh</dd></dl><div>Hello there everyone <h3>Speedy J</h3></div>", "Born Dirty | Cassius | Chris Lake | Jayceeoh | Kaskade | Speedy J | Subtronics");
+    is("a name that starts with a digit", "<p>12th Planet, Subtronics, Kaskade</p>", "12th Planet | Kaskade | Subtronics");
+    is("a day and a stage beside the name", "<li>Kaskade | Saturday | Main Stage</li><li>Subtronics (Main Stage, Friday)</li>", "Kaskade | Subtronics");
+    is("w/ separates two names", "<li>Kaskade w/ Subtronics</li>", "Kaskade | Subtronics");
+    is("a set label after the name, bracketed or not", "<li>Kaskade Sunrise Set</li><li>Subtronics (Extended Set)</li><li>Bonobo DJ Set</li>", "Bonobo | Bonobo DJ Set | Kaskade | Subtronics");
+    is("a menu that lists the bill's own acts leaves the bill alone", `<nav><a href="/artists/kaskade">Kaskade</a></nav><p><a href="/artists/kaskade">Kaskade</a></p>`, "Kaskade");
+    is("an old '<!--' inside a script does not swallow the page", "<script><!--\nx</script><li>Kaskade</li><!-- end -->", "Kaskade");
+    is("two ordinary words, one of them an act's name, are not a bill", "<p>Yoga, Movement</p><p>Share: Facebook</p><button>Share</button>", "");
+    // One bill, however a site marks it up: every way must read the same names.
+    const names = ["Kaskade", "Chris Lake", "Subtronics", "12th Planet"], want = [...names].sort((x, y) => x.localeCompare(y)).join(" | ");
+    for (const sep of [", ", " / ", " | ", " • ", " &bull; ", " &middot; ", " &ndash; ", " - ", " ★ ", " * ", " ~ ", " ∙ ", " ► ", " + ", " &amp; ", " and ", " x ", " b2b ", "<br>", "<br/>", '<br class="mobile">', "</span><span>", "</strong> <strong>", "</a><a href=\"/x\">", "</small><small>", "</li><li>", "\n"])
+      is(`a bill set apart by ${JSON.stringify(sep)}`, sep === "\n" ? `<pre>${names.join(sep)}</pre>` : `<p>${names.join(sep)}</p>`, want);
+    for (const [label, html] of [["a country", "<h3>Kaskade <span>US</span></h3>"], ["a stage", "<li>Kaskade <small>Main Stage</small></li>"], ["a day", "<li>Friday <strong>Kaskade</strong></li>"], ["a kind of set", "<li>Kaskade (K-Pop Set)</li>"]]) is(`${label} beside a name`, html, "Kaskade");
+    is("an ordinary word beside a page word", "<p>Music and Movement</p><p>Art, Movement</p><p>Stay connected with Friends</p>", "");
+    is("a longer name is not also the shorter one inside it", "<li>Kaskade Chris</li><li>The Movement Project</li>", "");
+    is("a biography names acts that are not on the bill", "<p>His music has been supported by Chris Lake, and he has shared the stage with some of the biggest names in the world, from Miami to Ibiza.</p>", "");
+    is("a list in <nav> that is the bill", `<nav>${["Kaskade", "Chris Lake", "Subtronics", "12th Planet", "Jayceeoh"].map(n => `<a href="/${n}">${n}</a>`).join("")}</nav>`, "12th Planet | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("a menu link to a headliner leaves a full name on the bill", `<nav><a href="/x">Tickets</a><a href="/chris-lake/">Chris Lake</a></nav><p><a href="/chris-lake/">Chris Lake</a></p>`, "Chris Lake");
+    // Markup of the lineup pages of Nocturnal Wonderland and Forbidden Kingdom (2026-12-23).
+    const song = (name, artist) => `<div class="song amplitude-song-container amplitude-play-pause" data-amplitude-song-index="0"><div class="song__meta"><div class="song__name">${name}</div><div class="song__artist">${artist}</div></div></div>`;
+    const player = `<div class="mp__song-playlist">${song("Bass Kick", "Jayceeoh &amp; Clips x Ahoy")}${song("Lose It", "Born Dirty &amp; Jaw &amp; Cassius")}</div>`;
+    is("REAL: the artists of the page's music player are not on the bill", `${player}<li>Kaskade</li>`, "Kaskade");
+    is("...and one of them billed elsewhere on the page is", `<li>Born Dirty</li>${player}<li>Kaskade</li>`, "Born Dirty | Kaskade");
+    is("a player element that is never closed does not hide the bill", `<div class="song"><li>Kaskade</li>`, "Kaskade");
+    is("a time, a label or a stage beside a name with an &", "<li>21:00 Above &amp; Beyond</li>", "Above & Beyond");
+    is("...after it", "<li>Above &amp; Beyond DJ Set</li>", "Above & Beyond");
+    is("a one-word act with its hours and stage", "<li><span>Kaskade</span><span>21:00 - 22:00</span><span>Kinetic Field</span></li>", "Kaskade");
+    is("a one-word act with its country, or as a guest", "<li>Kaskade (IE)</li><li>Subtronics (Special Guest)</li><li>Cassius (Day 1)</li>", "Cassius | Kaskade | Subtronics");
+    is("a sentence above the bill, in the same paragraph", "<p>The first acts for our 2027 edition are:<br>Kaskade<br>Subtronics<br>Chris Lake<br>Cassius<br>Jayceeoh</p>", "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("a comment that mentions a script", "<!-- moved the <script> down --><li>Kaskade</li><script>x</script>", "Kaskade");
+    is("a WordPress menu inside <nav> that is the bill", `<nav><ul>${["Kaskade", "Cassius", "Subtronics", "Jayceeoh", "Chris Lake"].map(n => `<li class="menu-item"><a href="/${n}">${n}</a></li>`).join("")}</ul></nav>`, "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("a name printed over two elements", "<div>Charlotte</div><div>de Witte</div>", "Charlotte de Witte");
+    is("a biography that lists one-word acts", "<p>His music has been supported by Tiësto, Kaskade, Subtronics, Cassius and Jayceeoh</p>", "");
+    is("a page or an act's card that only mentions a playlist is not a player", `<body class="page has-playlist"><section class="lineup playlist"><li class="artist has-song">Kaskade</li></section></body>`, "Kaskade");
+    {
+      const ix = buildNameIndex(["HOAX (BE)", "BONES (UK)", "Bones", "Da Tweekaz", "Darren Styles", "Da Tweekaz & Darren Styles"].map(name => ({ name, kind: "performer" })));
+      ok("a country that is part of a registry name stays part of it", knownHits("<li>HOAX (BE)</li><li>BONES (UK)</li>", ix).join() === "BONES (UK),HOAX (BE)");
+      ok("two acts listed one after the other are not also their joint billing", knownHits("<li>Da Tweekaz</li><li>Darren Styles</li>", ix).join() === "Da Tweekaz,Darren Styles");
+    }
+    is("a set in brackets still names the act, where the registry also has the set", "<li>Bonobo (DJ Set)</li>", "Bonobo");
+    {
+      // Skyline and Nocturnal Wonderland lineup pages, 2026-12-23.
+      const names = ["Future", "future.666", "Nikita", "Nikita, the Wicked", "Tyler", "Skrillex", "Kaskade", "Skrillex, Kaskade"];
+      const read = (html, list = names) => knownHits(html, buildNameIndex(list.map(name => ({ name, kind: "performer" })))).join(" | ");
+      const page = `<li><a href="/artists/future666/">future.666</a></li><li>Nikita, the Wicked</li>`;
+      ok("REAL: future.666 is not also Future, nor Nikita, the Wicked also Nikita", read(page) === "future.666 | Nikita, the Wicked", read(page));
+      ok("...nor Future where the registry has no future.666", read("<li>future.666</li>", ["Future"]) === "");
+      ok("...and Future and Nikita billed beside them are read", read(page + "<li>Future</li><li>Nikita</li>") === "Future | future.666 | Nikita | Nikita, the Wicked");
+      ok("acts joined by a comma are each read", read("<li>Skrillex, Kaskade</li>") === "Kaskade | Skrillex | Skrillex, Kaskade");
+    }
+    is("an introduction and its list in one sentence", "<p>The first acts for our 2027 edition are: Kaskade, Subtronics, Cassius, Jayceeoh, Chris Lake</p>", "Cassius | Chris Lake | Jayceeoh | Kaskade | Subtronics");
+    is("...or with bullets and no colon", "<p>These are the first acts of the 2027 edition • Kaskade • Subtronics • Cassius • Jayceeoh</p>", "Cassius | Jayceeoh | Kaskade | Subtronics");
+    for (const c of ["wp-playlist wp-audio-playlist", "artist-playlist", "playlist-wrapper", "artist-modal__playlist"]) is(`a player with the class "${c}"`, `<div class="${c}"><li>Cassius</li></div><li>Kaskade</li>`, "Kaskade");
+    {
+      const names = ["BONES (UK)", "Bones", "Rhome", "RHOME, TFTI", "RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)", "Raresh", "Rhadoo", "Petre Inspirescu"];
+      const read = html => knownHits(html, buildNameIndex(names.map(name => ({ name, kind: "performer" })))).join(" | ");
+      ok("a name over two elements, half of it an act", read("<div>BONES</div><div>(UK)</div>").includes("BONES (UK)"));
+      ok("REAL: two acts linked apart on Skyline, with a comma", read(`<li><a href="/artists/rhome/">RHOME</a>, <a href="/artists/tfti/">TFTI</a></li>`).includes("Rhome"));
+      ok("a named project also names its one-word members", /Raresh.*Rhadoo|Rhadoo.*Raresh/.test(read("<li>RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)</li>").replace(/\([^)]*\)/, "")));
+    }
+    is("a biography with a colon in it", "<p>She has been a rising force in the scene since 2012. Her sound is built on many styles: house, techno and garage, with support from Kaskade, Cassius, Subtronics and Chris Lake for all of her releases</p>", "");
+    is("acts named in the sentence before a colon", "<p>Chris Lake, Speedy J and Donato Dozzy are the first headliners of 2027: tickets on sale Friday</p>", "Chris Lake | Donato Dozzy | Speedy J");
+    is("a short line about an act's taste", "<p>For fans of: Kaskade, Subtronics, Cassius</p><p>He has played with: Kaskade, Subtronics, Cassius</p>", "");
+    {
+      const names = ["Catalyst (Warface)", "Warface", "Rhome", "RHOME, TFTI"];
+      const read = html => knownHits(html, buildNameIndex(names.map(name => ({ name, kind: "performer" })))).join(" | ");
+      ok("an act with its group in brackets is not also the group", read("<li>Catalyst (Warface)</li>") === "Catalyst (Warface)", read("<li>Catalyst (Warface)</li>"));
+      ok("two acts in plain text with a comma, one too short for the index", read("<li>RHOME, TFTI</li>").includes("Rhome"));
+    }
+    {
+      const names = ["Hybrid Minds", "Hybrid Minds (w/ Tempza)", "Myd", "Bonobo", "Bonobo (live band)", "Max Cooper", "Max Cooper (Live/AV)"];
+      const read = html => knownHits(html, buildNameIndex(names.map(name => ({ name, kind: "performer" })))).join(" | ");
+      ok("an act with a guest or a format in brackets is still the act", read("<li>Hybrid Minds (w/ Tempza)</li><li>Bonobo (live band)</li><li>Max Cooper (Live/AV)</li>")
+        === "Bonobo | Bonobo (live band) | Hybrid Minds | Hybrid Minds (w/ Tempza) | Max Cooper | Max Cooper (Live/AV)", read("<li>Hybrid Minds (w/ Tempza)</li><li>Bonobo (live band)</li><li>Max Cooper (Live/AV)</li>"));
+    }
+    {
+      // Introductions and promo lines, each with one-word names, full names and both.
+      const lists = [["Kaskade", "Subtronics", "Cassius"], ["Chris Lake", "Speedy J", "Donato Dozzy"], ["Kaskade", "Chris Lake", "Cassius", "Speedy J"]];
+      const marks = [l => l.join(", "), l => l.slice(0, -1).join(", ") + " and " + l.at(-1), l => l.join(" • "), l => l.join("<br>")];
+      const bills = ["The first DJs to join us are: ", "The first acts for our 2027 edition are: ", "Joining us in 2027: ", "First names for 2027: ", "Phase one of the lineup: ", "We are proud to announce: ", "Say hello to your 2027 headliners: ",
+        "Meet the artists of Saturday: ", "Playing at the main stage: ", "Lineup: ", "Calling all fans of techno: ", "This year we welcome:<br>", "<b>Here is who will be with you in May:</b> "];
+      const promos = ["For fans of: ", "For fans of ", "If you like: ", "If you like ", "Sounds like: ", "Similar to: ", "He has played with: ", "She has shared the stage with ", "Influences: ", "Influenced by ", "They have collaborated with ", "Has remixed: ", "Remixes for "];
+      const wrong = [];
+      for (const list of lists) for (const mark of marks) {
+        const want = [...list].sort((a, b) => a.localeCompare(b)).join(" | ");
+        for (const t of bills) { const got = knownHits(`<p>${t}${mark(list)}</p>`, li).join(" | "); if (got !== want) wrong.push(`${t}${mark(list)} => ${got}`); }
+        for (const t of promos) { const got = knownHits(`<p>${t}${mark(list)}</p>`, li).join(" | "); if (got) wrong.push(`${t}${mark(list)} => ${got}`); }
+      }
+      const links = ["artists like: ", "artists like ", "acts such as: ", "house acts such as ", "names including: ", "the likes of ", "the likes of: ", "other great DJs like: "];
+      for (const list of lists) for (const mark of marks) for (const t of promos) for (const link of links) {
+        const line = `<p>${t.replace(/[:\s]+$/, " ")}${link}${mark(list)}</p>`, got = knownHits(line, li).join(" | ");
+        if (got) wrong.push(`${line} => ${got}`);
+        const also = knownHits(line + "<li>Chris Lorenzo</li><li>Speedy J</li>", li).join(" | ");
+        if (also !== "Chris Lorenzo | Speedy J") wrong.push(`${line} + billed => ${also}`);
+      }
+      ok(`${(bills.length + promos.length * (1 + links.length)) * lists.length * marks.length} introductions and promo lines`, !wrong.length, `${wrong.length} wrong:\n      ` + wrong.slice(0, 14).join("\n      "));
+      const read = line => knownHits(`<p>${line}</p>`, li).join(" | "), theme = [
+        ["Fans of techno can look forward to Chris Lake, Speedy J and Donato Dozzy.", "Chris Lake | Donato Dozzy | Speedy J"], ["If you love house, don't miss Chris Lake", "Chris Lake"],
+        ["A new stage inspired by nature, with Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Fans of Speedy J will love Chris Lake", "Chris Lake"], ["Fans of techno will love acts like Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["Influenced by artists like Speedy J and Chris Lake", ""],
+        ["Collaborations with Rihanna, Drake and Chris Lake", ""], ["Shared stages with the legendary Chris Lake", ""], ["In collaboration with Factory 93, we present Chris Lake and Speedy J", "Chris Lake | Speedy J"], ["In collaboration with Speedy J, we present Chris Lake", "Chris Lake"], ["Has remixed Rihanna, Drake, Speedy J and Chris Lake", ""]];
+      const off = theme.filter(([line, want]) => read(line) !== want).map(([line]) => line + " => " + read(line));
+      ok("a promo line about a genre or a theme still bills its acts", !off.length, off.join("; "));
+      const both = knownHits("<p>Chris Lake is back. For fans of Kaskade, Cassius and Speedy J.</p><li>Kaskade</li>", li).join(" | ");
+      ok("an act named in a promo line and billed elsewhere counts, as does the act before it", both === "Chris Lake | Kaskade", both);
+    }
+    {
+      const t0 = Date.now();
+      for (const t of ["he has also ".repeat(20000), "fans of the big sound ".repeat(20000), "word ".repeat(60000)]) knownHits(`<p>${t}</p>`, li);
+      ok("very long text is read in seconds, not minutes", Date.now() - t0 < 10000);
+    }
+    const crowd = n => Array.from({ length: n }, (_, i) => `Nobody Knows${i}`);
+    for (const n of [9, 10, 11, 14]) ok(`one more unknown act does not empty a line (${n} unknown)`, knownHits(`<p>${["Kaskade", "Subtronics", "Cassius", "Jayceeoh", "Bonobo", "Sterac", "Chris Lake", "Born Dirty", "Speedy J", "FuntCase", ...crowd(n)].join(", ")}</p>`, li).length === 10);
+    ok("members of a project are split on + too", hitsNotInActs(["Crankdat", "Wooli"], ["Wankdat (Crankdat + Wooli)"]).length === 0);
+  }
+  {
+    // Links to an act's own page, acts named after ordinary words, and words that stand alone.
+    const acts = ["Alesso", "Diplo", "Kaskade", "Subtronics", "Chris Lake", "Movement", "HEALTH", "Wednesday", "April", "Merchandise", "Share", "JUNE OF 44", "La June"];
+    const li = buildNameIndex(acts.map(name => ({ name, kind: "performer" })));
+    const read = html => pageSignal(html, li, [2027]).hits.join(" | ");
+    const is = (label, html, want) => { const got = read(html); ok(`${label} (read: ${got || "nothing"})`, got === want); };
+    // Not counted, and not lost: listed for a person to look at.
+    const unsure = (label, html, names) => { const got = pageSignal(html, li, [2027]).unclear.join(" | "); ok(`${label} (to check: ${got || "nothing"})`, got === names); };
+    const link = n => `<a href="/artists/${n.toLowerCase().replace(/ /g, "-")}/">${n}</a>`;
+    const items = names => names.map(n => `<li>${n}</li>`).join("");
+    const sorted = names => [...names].sort((a, b) => a.localeCompare(b)).join(" | ");
+    for (const names of [["Alesso"], ["Alesso", "Diplo", "Kaskade"], ["Alesso", "Diplo", "Kaskade", "Subtronics"], ["HEALTH", "Movement"]])
+      is(`${names.length} links to acts' own pages in a menu`, `<nav><a href="/">Home</a><a href="/tickets/">Tickets</a>${names.map(link).join("")}</nav>`, sorted(names));
+    is("...in a WordPress menu", `<ul>${["Alesso", "Diplo"].map(n => `<li class="menu-item">${link(n)}</li>`).join("")}</ul>`, "Alesso | Diplo");
+    is("a menu link whose address is not that act's page", `<nav><a href="/artists/">Movement</a><a href="/artists/wellness/">Movement</a><a href="/lineup/wednesday/">Wednesday</a></nav>`, "");
+    {
+      const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake"], timed: 0, prevLineup: [] };
+      const at = names => pageSignal(`<nav>${names.map(link).join("")}</nav>`, li, [2027]);
+      const ev = compareSignals(ed, "u", at(["Chris Lake"]), at(["Chris Lake", "Alesso", "Diplo", "Kaskade"]));
+      ok("three acts added to a menu of artist links are LINEUP-ADDED", ev.length === 1 && ev[0].type === "lineup-added" && ev[0].names.length === 3);
+    }
+    for (const n of ["HEALTH", "Wednesday", "April", "Merchandise", "Share", "JUNE OF 44", "La June"]) {
+      const want = sorted(["Chris Lake", "Kaskade", "Subtronics", n]);
+      is(`${n} billed in a list`, items(["Chris Lake", n, "Kaskade", "Subtronics"]), want);
+      is(`${n} billed between commas`, `<p>Chris Lake, ${n}, Kaskade, Subtronics</p>`, want);
+      const first = `<p>${n}, Chris Lake, Kaskade, Subtronics</p>`;
+      if (/^(Wednesday|April)$/.test(n)) unsure(`${n} first on a line may be its day`, first, n);
+      else is(`${n} billed first`, first, want);
+      is(`${n} billed last in a list`, items(["Chris Lake", "Kaskade", "Subtronics", n]), want);
+      if (n === "Share") unsure("a Share link", `<div>${link(n)}</div>`, n);
+      else is(`${n} linked to its own page`, `<div>${link(n)}</div>`, n);
+    }
+    is("the same words as labels", items(["Health", "Safety", "Wednesday", "April", "Merchandise", "Share"]) + "<p>Health, Safety, Merchandise</p><button>Share</button>", "");
+    is("a day over its acts", "<h3>Wednesday</h3><ul>" + items(["Kaskade", "Alesso"]) + "</ul><h3>Thursday</h3><ul>" + items(["Diplo"]) + "</ul>", "Alesso | Diplo | Kaskade");
+    is("a day before its acts on one line", "<p>Wednesday: Kaskade, Alesso, Diplo</p><p>Wednesday<br>Kaskade<br>Alesso<br>Diplo</p>", "Alesso | Diplo | Kaskade");
+    is("days between acts in the same markup", ["Kaskade", "Wednesday", "Alesso", "Thursday", "Diplo"].map(n => `<div>${n}</div>`).join(""), "Alesso | Diplo | Kaskade");
+    is("...set apart by line breaks", "<p>Kaskade<br>Wednesday<br>Alesso<br>Thursday<br>Diplo</p>", "Alesso | Diplo | Kaskade");
+    is("a Share button on every act's card", ["Kaskade", "Alesso", "Diplo"].map(n => `<div>${n}</div><div>Share</div>`).join(""), "Alesso | Diplo | Kaskade");
+    is("a shop heading under the bill", items(["Kaskade", "Alesso"]) + "<h2>Merchandise</h2><h2>Health</h2>", "Alesso | Kaskade");
+    is("a heading that is only a word", "<h2>Movement</h2><p>Join our wellness team for yoga and breathwork.</p>", "");
+    is("...with a remark, among other headings", "<h2>Movement (wellness)</h2><h2>Yoga</h2><h2>Movement</h2><h2>Food</h2>", "");
+    is("...on a page with a bill", items(["Chris Lake", "Kaskade", "Alesso"]) + "<h2>Movement</h2><p>Join our wellness team.</p>", "Alesso | Chris Lake | Kaskade");
+    is("...in a list of activities", items(["Yoga", "Movement", "Sauna"]), "");
+    unsure("...and it is listed to check", items(["Yoga", "Movement", "Sauna"]), "Movement");
+    unsure("a heading right over a bill: a headliner or a stage", `<h1>Movement</h1><ul>${items(["Chris Lake", "Kaskade"])}</ul>`, "Movement");
+    is("acts as headings, each over its biography", ["Kaskade", "Movement", "Chris Lake"].map(n => `<h3>${n}</h3><p>Plays on the main stage.</p>`).join(""), "Chris Lake | Kaskade | Movement");
+    is("two stages named like acts, each over its own", `<h2>Movement</h2><ul>${items(["Alesso", "Diplo"])}</ul><h2>Subtronics</h2><ul>${items(["Kaskade"])}</ul>`, "Alesso | Diplo | Kaskade");
+    is("REAL: the date of a set-times tab (Forbidden Kingdom)", `<div><a href="/lineup/set-times/day-1/">Saturday, April 25</a><a href="/lineup/set-times/day-2/">Sunday, April 26</a></div>`, "");
+    is("REAL: a stage named like an act, over its acts (Countdown NYE's Nebula)", `<ul>${items(["Alesso", "Diplo"])}</ul><h2 class="lineup__stage_name">Movement</h2><ul>${items(["Kaskade"])}</ul>`, "Alesso | Diplo | Kaskade");
+    const card = n => `<div><a href="/en/lineup/${n.toLowerCase()}"><img alt=""><div>${n}</div><div>Rap</div><div>USA</div><div>Friday</div><div>Main Stage</div></a></div>`;
+    is("REAL: one-word acts on cards, far apart among acts Plursky does not know (bbno$)", ["Movement", "Zqx One", "Kaskade", "Zqx Two", "Alesso"].map(card).join(""), "Alesso | Kaskade | Movement");
+    // Found by review of the first version of these rules, 2026-12-24.
+    const bill = `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "Diplo"])}</ul>`, four = "Alesso | Chris Lake | Diplo | Kaskade", plus = n => sorted(["Alesso", "Chris Lake", "Diplo", "Kaskade", n]);
+    is("a stage link in the menu", `<nav><a href="/lineup/movement/">Movement</a></nav>${bill}`, four);
+    unsure("...and menu links under /lineup/ that may be stages", `<nav>${["alesso", "diplo", "movement"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>`, "Alesso | Diplo | Movement");
+    is("...with full names among them, so a bill", `<nav>${["chris-lake", "la-june", "june-of-44", "alesso", "movement"].map(n => `<a href="/lineup/${n}/">${n.replace(/-/g, " ")}</a>`).join("")}</nav>`, "Alesso | Chris Lake | JUNE OF 44 | La June | Movement");
+    is("an application form and days under /artists/", `<nav>${link("Share")}${link("Wednesday")}<a href="/artists/thursday/">Thursday</a></nav>${bill}`, four);
+    for (const n of ["Merchandise", "Share"]) is(`${n} right after the last act`, `<div>Kaskade</div><div>Alesso</div><div>${n}</div><p>Kaskade<br>Alesso<br>Diplo<br>${n}</p>`, "Alesso | Diplo | Kaskade");
+    is("Wednesday on Friday's bill", `<h2>Friday</h2><ul>${items(["Chris Lake", "Wednesday", "Kaskade"])}</ul>`, "Chris Lake | Kaskade | Wednesday");
+    is("...between commas", "<h2>Friday</h2><p>Chris Lake, Wednesday, Kaskade, Alesso</p>", "Alesso | Chris Lake | Kaskade | Wednesday");
+    { const once = `<ul>${items(["Chris Lake", "HEALTH", "Kaskade"])}</ul>`, want = "Chris Lake | HEALTH | Kaskade";
+      is("a bill printed twice, for phones and computers", once + once, want);
+      is("the same word in the footer", once + "<footer><p>Health</p></footer>", want); }
+    is("a label in a B2B", `<ul>${items(["HEALTH b2b Kaskade", "Alesso"])}</ul>`, "Alesso | HEALTH | Kaskade");
+    is("a label among acts Plursky does not know", "<p>Kaskade, HEALTH, Alesso, Zqx Aa, Zqx Bb, Chris Lake</p>", "Alesso | Chris Lake | HEALTH | Kaskade");
+    is("...in a list", `<ul>${items(["Chris Lake", "Kaskade", "HEALTH", "Zqx Aa"])}</ul>`, "Chris Lake | HEALTH | Kaskade");
+    unsure("a label beside one act", "<p>Kaskade, HEALTH</p>", "HEALTH");
+    for (const [how, html] of [["marks", "<p>Wednesday | Kaskade | Alesso | Diplo</p>"], ["list items", `<ul>${items(["Wednesday", "Kaskade", "Alesso", "Diplo"])}</ul>`], ["blocks", ["Wednesday", "Kaskade", "Alesso", "Diplo"].map(n => `<div>${n}</div>`).join("")]])
+      is(`a day over its acts, in the same ${how}`, html, "Alesso | Diplo | Kaskade");
+    for (const [how, html] of [["after the name", items(["Chris Lake 20:00", "HEALTH 21:00", "Kaskade 22:00"])], ["before it", items(["9:00 PM Chris Lake", "10:00 PM HEALTH", "11:00 PM Kaskade"])],
+      ["in a tag of its own", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<li><span>21:00</span><span>${n}</span></li>`).join("")]])
+      is(`a label with its set time ${how}`, `<table>${html}</table>`, "Chris Lake | HEALTH | Kaskade");
+    unsure("a label in a table cell", ["Chris Lake", "HEALTH", "Kaskade"].map(n => `<tr><td>21:00</td><td>${n}</td></tr>`).join(""), "HEALTH");
+    unsure("a label in a block of its own, outside a list", ["Kaskade", "HEALTH", "Alesso"].map(n => `<div class="artist artist-${n.toLowerCase()}">${n}</div>`).join(""), "HEALTH");
+    for (const href of ["/artists/m%C3%B6vement/", "/artists/movement-2/", "/artists/movement.html"]) is(`an artist page at ${href}`, `<h2><a href="${href}">Movement</a></h2>`, "Movement");
+    is("...without quotes around the address", "<nav><a href=/artists/movement/>Movement</a></nav>", "Movement");
+    {
+      const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake", "HEALTH", "Kaskade", "Alesso"], timed: 0, prevLineup: [] };
+      const at = html => pageSignal(html, li, [2027]), was = at("<p>Chris Lake, HEALTH, Kaskade, Alesso</p>");
+      const now = at("<p>Chris Lake, Kaskade, Alesso</p><p>Health</p>"), gone = at("<p>Chris Lake, Kaskade, Alesso</p>");
+      const said = (a, b, of = ed) => compareSignals(of, "u", a, b).map(e => `${e.type}: ${e.names}`).join("; ");
+      ok("an act still printed, no longer clearly billed, is listed to check, not LINEUP-DROPPED", was.hits.includes("HEALTH") && said(was, now) === "names-to-check: HEALTH", said(was, now));
+      ok("...and is listed again when the page stops printing it", said(now, gone) === "names-to-check: HEALTH", said(now, gone));
+      // Third review: every change is an alert or listed to check, and words alone are never an alert.
+      const bill = `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH"])}</ul>`, plusWords = html => said(at(bill), at(bill + html));
+      for (const [how, html] of [["a footer", `<footer><ul>${items(["Movement", "Diplo", "Subtronics", "Contact"])}</ul></footer>`], ["stages with a description", ["Movement", "Diplo", "Subtronics"].map(n => `<h3>${n}</h3><p>A new home for house.</p>`).join("")],
+        ["stages with one act each", ["Movement", "Diplo", "Subtronics"].map(n => `<h2>${n}</h2><ul><li>Kaskade</li></ul>`).join("")]])
+        ok(`words that are also acts, in ${how}, are listed to check and no alert`, plusWords(html) === "names-to-check: Diplo,Movement,Subtronics", plusWords(html));
+      ok("three acts added, one by its full name, are LINEUP-ADDED", plusWords(`<ul>${items(["La June", "Diplo", "Subtronics"])}</ul>`) === "lineup-added: Diplo,La June,Subtronics", plusWords(`<ul>${items(["La June", "Diplo", "Subtronics"])}</ul>`));
+      const linkedBill = n => `<ul>${["Chris Lake", "La June", "JUNE OF 44"].map(x => `<li><a href="/lineup/${x.toLowerCase().replace(/ /g, "-")}/">${x}</a></li>`).join("")}</ul>${n}`, all = { ...ed, acts: ["Chris Lake", "La June", "JUNE OF 44"] };
+      const st = said(at(linkedBill("")), at(linkedBill(`<nav>${["movement", "diplo", "subtronics"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>`)), all);
+      ok("stage links under /lineup/ beside a linked bill are no alert", st === "names-to-check: Diplo,Movement,Subtronics", st);
+      const heads = at(["Movement", "Diplo", "Subtronics"].map(n => `<h3>${n}</h3><ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH"])}</ul>`).join("")), full = at(`<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement", "Diplo", "Subtronics"])}</ul>`);
+      ok("headliners over a support list, later billed in the list, are listed to check", said(heads, full) === "names-to-check: Diplo,Movement,Subtronics", said(heads, full));
+      // Fourth review.
+      const shared = { ...ed, acts: ["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement B2B Zedd"] }, solo = said(at(bill + "<ul><li>Movement B2B Zedd</li></ul>"), at(bill), shared);
+      ok("an act gone from a shared set whose partner the reader does not know", solo === "names-to-check: Movement", solo);
+      const none = { ...ed, acts: [] }, tease = said(at("<p>Soon</p>"), at(`<ul>${items(["Kaskade", "Subtronics", "Movement"])}</ul>`), none);
+      ok("a few one-word acts on a page Plursky has no lineup for", tease === "names-to-check: Kaskade,Movement,Subtronics", tease);
+      const { reader, unclear, own, single, ...old } = at(bill), turn = said({ ...old, reader: 1 }, at(bill + `<ul>${items(["Movement", "Diplo", "Subtronics"])}</ul>`));
+      ok("one-word acts added since a read by the older rules", turn === "names-to-check: Diplo,Movement,Subtronics", turn);
+      ok("...and nothing when none were", said({ ...old, reader: 1 }, at(bill)) === "", said({ ...old, reader: 1 }, at(bill)));
+      {
+        const many = [..."ABCDEFGHIJKLMN"].map(c => `Zqword${c}`), more = buildNameIndex([...acts, ...many, "New York"].map(name => ({ name, kind: "performer" })).concat({ name: "Bjarki - Live", aliases: ["BJARKI"], kind: "performer" }));
+        const see = (a, b, of) => compareSignals(of, "u", pageSignal(a, more, [2027]), pageSignal(b, more, [2027])).map(e => e.type + ":" + (e.names || []).length).join();
+        ok("an act printed as one word, whatever its registry name", see(bill, bill + "<ul><li>BJARKI</li></ul>", ed) === "names-to-check:1", see(bill, bill + "<ul><li>BJARKI</li></ul>", ed));
+        for (const n of ["BJARKI", "New York"]) { const got = see(bill, bill + `<ul>${items([n, "Movement", "Diplo"])}</ul>`, ed); ok(`${n} does not make two other words an alert`, got.startsWith("names-to-check:"), got); }
+        const words = see("<p>Soon</p>", `<ul>${items(many)}</ul>`, none), real = see("<p>Soon</p>", `<ul>${items([...many, "Chris Lake"])}</ul>`, none);
+        ok("one-word names alone never announce a lineup", words === "names-to-check:14", words);
+        ok("...and with a full name among them they do", real.startsWith("lineup-announced"), real);
+        // Fifth review.
+        const far = buildNameIndex([...acts, ...many, "Doors Open", "Overmono", "Fjaak"].map(name => ({ name, kind: "performer" })).concat([["2manydjs - DJ set", "2MANYDJS"], ["Overmono", "Overmono Live"], ["Fjaak", "Fjaak Live"]].map(([name, a]) => ({ name, aliases: [a], kind: "performer" }))));
+        const page = html => pageSignal(html, far, [2027]), ul = names => `<ul>${items(names)}</ul>`, tell = (a, b, of) => compareSignals(of, "u", a, b).map(e => `${e.type}: ${e.names || e.newNames}`).join("; ");
+        const door = tell(page(bill), page(bill + ul(["Doors Open", "Movement", "Diplo"])), ed);
+        ok("an everyday phrase that is also an act does not make an alert", door === "names-to-check: Diplo,Doors Open,Movement", door);
+        const step = page(ul(many)), later = tell(step, page(ul([...many, "Chris Lake", "La June"])), none);
+        ok("a lineup published in two steps, one-word names first, is announced in full", later === "lineup-announced: 16", later);
+        ok("...and once only", tell(page(ul([...many, "Chris Lake"])), page(ul([...many, "Chris Lake", "La June"])), none) === "");
+        const prose = "<p>Fjaak live is a show you must not miss, it will be at the club and you can see it there</p>", talk = tell(page(prose + bill), page(prose + bill + ul(["Fjaak", "Movement", "Diplo"])), ed);
+        ok("a longer name in a sentence does not make the one word sure", talk === "names-to-check: Diplo,Fjaak,Movement", talk);
+        const { reader: r1, unclear: u1, own: o1, single: s1, ...was14 } = step, rules = tell({ ...was14, reader: 1 }, page(ul([...many, "Movement", "Diplo"])), none);
+        ok("one-word names added across a change of rules, on a page with no lineup in Plursky", rules === "names-to-check: Diplo,Movement", rules);
+        for (const card of ["<li>Overmono (Live)</li>", "<h3>Overmono</h3><p>Live</p>"]) { const got = tell(page(bill), page(bill + card), ed); ok(`a set label is not a second word: ${card}`, got === "names-to-check: Overmono", got); }
+        const alias = tell(page(bill), page(bill + `<ul><li><a href="/artists/2manydjs/">2MANYDJS</a></li>${items(["Movement", "Diplo"])}</ul>`), ed);
+        ok("an artist page linked under another spelling of the name", alias.startsWith("lineup-added"), alias);
+        // Sixth review: real bills that were lost whole.
+        const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Disco Lines", "ACRAZE", "Alok", "Above & Beyond", "OceanLab", "Chase & Status", "Kaskade", "The Change", "The Wedding Present", "Icona Pop & Zqa"].map(name => ({ name, kind: "performer" })));
+        const read = html => pageSignal(html, wide, [2027]).hits.join();
+        const latin = ["Los Rivera de Chile", "Chris Lake", "Hijos de la Luna", "Banda del Sol", "Dom Dolla", "Los Primos por Vida", "Sara Landry", "Grupo de la Costa", "Voces del Rio"];
+        for (const mark of ["<br>", " • ", ", "]) ok(`a bill in one paragraph, most of its acts unknown (${mark})`, read(`<p>${latin.join(mark)}</p>`) === "Chris Lake,Dom Dolla,Sara Landry", read(`<p>${latin.join(mark)}</p>`));
+        const join = read("<p>Join us February 20-21, 2027 at Julian B. Lane Riverfront Park for an intimate, 21+ waterfront experience featuring Alesso, Disco Lines, ACRAZE, Alok, &amp; MORE!</p>");
+        ok("an announcement sentence that ends in its bill", join === "ACRAZE,Alesso,Disco Lines", join);
+        for (const bio of ["He has spent a decade on the road and in the studio, and his debut album featuring Alesso, Disco Lines, Chris Lake, and Dom Dolla was out in 2019.", "She was born in Leeds, raised by her aunt, and has been on tour for most of her life with the band that she and her brother founded, Chris Lake says."])
+          ok("a biography still bills nobody: " + bio.slice(0, 30), read(`<p>${bio}</p>`) === "", read(`<p>${bio}</p>`));
+        const songs = `<p>Zq Oaks makes energetic, celebratory music blending Euro-dance, electro-house, trance, garage, disco, funk, soul, techno, jazz, dub, rap, grime, folk, rock, ska, punk, metal, blues, and pop. The Austrian-born, Berlin-based producer emerged in 2021, but his career truly took off a few years later, when songs like 2023's "Spectrum (Chris Lake) " and 2024's "Tsunami" (with Alok) streamed in the millions. He scored success in the U.K. and Germany with his 2025 singles "Running" and<br>"Borderline" (with Lavinia), and continued issuing songs like "Oh's" (with Dom Dolla)</p>`;
+        ok("a biography of many short pieces is still a biography", read(songs) === "", read(songs));
+        // Seventh review: Ultra's own news pages.
+        const tracks = ["Chris Lake vs. Da Zq – Meet Her", "Dom Dolla &amp; Zqo – Maldad", "Alesso – In the Zq", "Sara Landry – Of the Night", "Zq One – To Be", "Kaskade – On It", "Zq Two – By You", "OceanLab – Her"];
+        const others = "Hijos de la Luna, Banda del Sol, Voces del Rio, Los Primos, Grupo de la Costa, Zq Uno";
+        for (const [what, news] of [["a numbered track list", tracks.map((t, i) => `${i + 1}. ${t}`).join("<br>")], ["a track list", tracks.join("<br>")], ["the acts of an album", `The new album, Chris Lake, Dom Dolla, ${others}, Alesso`],
+          ["a sentence of linked names", `Out now is the one that you and they have been on: <a>Chris Lake</a> <a>Dom Dolla</a> <a>Alesso</a> <a>Zq</a> <a>of the</a> <a>Zqa</a> <a>for you</a> <a>Zqb</a> <a>by</a> <a>Zqc</a> <a>to the</a> <a>Zqd</a> <a>from</a> <a>Zqe</a>`],
+          ["short tracks", ["Chris Lake – To Her", "Dom Dolla – Of It", "Alesso – In the Zq", "Sara Landry – By You", "Zqa – To Be", "Kaskade – On It", "Zqb – By You", "OceanLab – For Her"].join("<br>")],
+          ["a sentence with one long part", "Chris Lake, Zqa, Zqb, Zqc, Zqd, Zqe, Zqf, Zqg, Zqh, Zqi, Zqj, Zqk, and that is all we can say for now of the plans they have for this year in the city by the sea with you"],
+          ["a sentence of middling parts", "It was for the Zqa team, Chris Lake, and for the Zqb team, Dom Dolla, but they were of one mind, and she had to go, so he was in the lead, as it is in life, for they are what they are"],
+          ["a film", "Go behind the scenes with the people who built it for you, featuring Chris Lake, Dom Dolla, Alesso."],
+          ["a video series", "Part 2 of the Zq TV show, UNCUT MIAMI is out now featuring Chris Lake, Dom Dolla, Alesso, Zq James. They unveil their lives before they become the legendary DJs they are today."]])
+          ok(`not a bill: ${what}`, read(`<p>${news}</p>`) === "", read(`<p>${news}</p>`));
+        ok("an act named for its songs hides no bill", read(`<p>${latin.concat("Lemurian Folk Songs").join(", ")}</p>`) === "Chris Lake,Dom Dolla,Sara Landry");
+        const run = "Out for you – Chase &amp; Status Zq it is – Icona Pop &amp; Zqa Zq of it – Above &amp; Beyond Zq to the";
+        ok("a track list with no marks between its tracks bills nobody", read(`<p>${run}</p>`) === "", read(`<p>${run}</p>`));
+        const long = "Join us June 5, she has been with you and for the " + "with them of the ".repeat(8000), began = Date.now(); read(`<p>${long}</p>`);
+        ok("a long text is read in good time", Date.now() - began < 3000, `${Date.now() - began} ms`);
+        const withs = "Chris Lake, Dom Dolla, Zq One, Sara Landry, Zq Two, with Alesso, Kaskade, ACRAZE, and Disco Lines";
+        ok("a bill that says with before its last names keeps them all", read(`<p>${withs}</p>`) === read(`<p>${withs.replace("with ", "")}</p>`) && read(`<p>${withs}</p>`).split(",").length === 7, read(`<p>${withs}</p>`));
+        for (const [text, want] of [["Above &amp; Beyond Acoustic", "Above & Beyond"], ["Above &amp; Beyond present OceanLab", "Above & Beyond,OceanLab"], ["Fri Chase &amp; Status", "Chase & Status"], ["Fri The Wedding Present", "The Wedding Present"], ["Chase &amp; Status present RTRN II Jungle", "Chase & Status"], ['The "change sector" button', ""]])
+          ok(`a name with a mark in it, beside another word: ${text}`, read(`<li>${text}</li>`) === want, read(`<li>${text}</li>`));
+        for (const open of ["A weekend inspired by nature with", "A new stage inspired by Berlin with", "A weekend inspired by nature,", "For lovers of techno,", "FOR FANS OF TECHNO,"])
+          ok(`a theme before the bill: ${open}`, read(`<p>${open} Chris Lake, Dom Dolla, Sara Landry, Alesso</p>`) === "Alesso,Chris Lake,Dom Dolla,Sara Landry", read(`<p>${open} Chris Lake, Dom Dolla, Sara Landry, Alesso</p>`));
+        for (const taste of ["For fans of: Zqunknown, Chris Lake, Dom Dolla", "Inspired by Zqunknown, Chris Lake and Dom Dolla"]) ok(`acts named for taste: ${taste}`, read(`<p>${taste}</p>`) === "", read(`<p>${taste}</p>`));
+        const row = renderReport({ events: [{ type: "names-to-check", name: "X", edition: "x", url: "u", names: Array.from({ length: 45 }, (_, i) => "N" + i) }], checked: [], failed: [], reads: 0 }, "now").md;
+        ok("the report prints every name to check", row.includes("N44"));
+      }
+      const topic = "<h2>Movement</h2><p>Join us</p>", oursToo = { ...ed, acts: [...ed.acts, "Movement"] };
+      ok("one of our acts that stays unclear is listed once, not on every read", said(at(bill + topic), at(bill + topic + "<p>News</p>"), oursToo) === "");
+      ok("after a change of rules, an unclear word or act is not news", said({ ...old, reader: 1 }, at(bill + topic)) === "" && said({ ...old, reader: 1, hits: [...old.hits, "Movement"] }, at(bill + topic), oursToo) === "");
+      const lost = said(at(bill + "<h1>Movement</h1><ul><li>La June</li><li>JUNE OF 44</li></ul>"), at("<p>Page not found</p>"), { ...ed, acts: [...ed.acts, "Movement", "La June", "JUNE OF 44"] });
+      ok("a page that lost most of its names broke, and lists nothing", lost === "", lost);
+      const nav = `<nav><a href="/movement/">Movement</a></nav>`, mine = { ...ed, acts: [...ed.acts, "Movement"] }, off = said(at(nav + `<ul>${items(["Chris Lake", "Kaskade", "Alesso", "HEALTH", "Movement"])}</ul>`), at(nav + bill), mine);
+      ok("an act taken off the bill, its name still in the menu, is listed to check", off === "names-to-check: Movement", off);
+      { const g = compareSignals(ed, "u", was, gone).map(e => `${e.type}: ${e.names}`).join("; "); ok("...and a one-word act the page no longer prints is listed to check, not reported as dropped", g === "names-to-check: HEALTH", g); }
+      // Seventh review: no one-word name goes unseen, and none is reported as dropped.
+      {
+        const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Diplo", "Kaskade", "Subtronics", "Doors Open"].map(name => ({ name, kind: "performer" })));
+        const page = html => pageSignal(html, wide, [2027]), sureBill = "<p>Chris Lake, Dom Dolla, Sara Landry</p>", of = { ...ed, acts: ["Chris Lake", "Dom Dolla", "Sara Landry"] };
+        const tell = (a, b, e = of) => compareSignals(e, "u", page(a), page(b)).map(x => `${x.type}: ${x.names || x.newNames}`).join("; ");
+        for (const row of ["Diplo Kaskade Subtronics", "DIPLO KASKADE SUBTRONICS", "2027 Lineup Diplo Kaskade Subtronics", "Friday Diplo Kaskade Subtronics", "Diplo Zqunknown Kaskade Subtronics", "Diplo+Kaskade+Subtronics", "Joining us are Diplo, Kaskade and Subtronics"]) {
+          const got = tell(sureBill, sureBill + `<p>${row}</p>`); ok(`one-word names in a plain line: ${row}`, got === "names-to-check: Diplo,Kaskade,Subtronics", got);
+        }
+        const same = tell(sureBill, "<p>Chris Lake, Dom Dolla, Sara Landry, Diplo Kaskade Subtronics</p>");
+        ok("one-word names added to the end of a sure bill", same === "names-to-check: Diplo,Kaskade,Subtronics", same);
+        const list = names => `<ul>${items(names)}</ul>`, rest = ["Chris Lake", "Dom Dolla", "Sara Landry"], four = { ...of, acts: ["Alesso", ...rest] };
+        const lost = tell(list(["Alesso", ...rest]), list(rest), four);
+        ok("a one-word act gone from a sure bill is listed to check, and is no alert", lost === "names-to-check: Alesso", lost);
+        const phrase = tell(list(["Doors Open", ...rest]), list(rest), { ...of, acts: ["Doors Open", ...rest] });
+        ok("an everyday phrase gone from the bill is listed to check", phrase === "names-to-check: Doors Open", phrase);
+        const own = tell(list(rest) + '<a href="/artists/alesso/">Alesso</a>', list(rest), four);
+        ok("one that was linked to its own artist page is LINEUP-DROPPED", own === "lineup-dropped: Alesso", own);
+        const full = tell(list(["Alesso", ...rest]), list(["Alesso", "Chris Lake", "Dom Dolla"]), four);
+        ok("a full name gone from the bill is LINEUP-DROPPED", full === "lineup-dropped: Sara Landry", full);
+      }
+      const check = compareSignals(ed, "u", gone, at("<p>Chris Lake, Kaskade, Alesso</p><h2>Movement</h2><p>Join us</p>"));
+      ok("a new word that may be an act is listed to check, and is no alert", check.length === 1 && check[0].type === "names-to-check" && check[0].names.join() === "Movement" && !ALERT_TYPES.has("names-to-check"));
+    }
+    is("a set label beside a word that is also a label", "<li>HEALTH (LIVE)</li><li>Kaskade</li><li>Chris Lake</li>", "Chris Lake | HEALTH | Kaskade");
+    // Found by the second review, 2026-12-24.
+    for (const nl of ["&#10;", "&#xA;", "&#13;&#10;"]) is(`acts set apart by ${nl}`, `<p>Kaskade${nl}Subtronics${nl}Alesso</p>`, "Alesso | Kaskade | Subtronics");
+    for (const [how, html] of [["words after the other day", ["Tuesday Pre-Party", "Kaskade", "Wednesday", "Alesso", "Chris Lake", "Thursday - Day 2", "Diplo"].map(n => `<div>${n}</div>`).join("")],
+      ["a list with short days", `<ul>${items(["Thu", "Kaskade", "Alesso", "Wednesday", "Chris Lake", "Diplo"])}</ul>`], ["short days in a paragraph", "<p>Tue: Kaskade, Alesso<br>Wednesday: Chris Lake, Diplo</p>"]])
+      { is(`a day header, ${how}`, html, four); unsure("...and the day is listed to check", html, "Wednesday"); }
+    unsure("a month header", ["Chris Lake", "April", "Kaskade", "May 2027", "Alesso"].map(n => `<div>${n}</div>`).join(""), "April");
+    is("a footer with a word that is also an act", `${bill}<ul>${items(["Contact", "Movement", "Merchandise", "Health"])}</ul>`, plus("Movement"));
+    is("...in blocks after the acts", ["Chris Lake", "Kaskade", "Alesso", "Diplo", "Health", "Zqx", "Contact"].map(n => `<div>${n}</div>`).join(""), four);
+    is("a shop heading inside a paragraph", "<p>Chris Lake, Kaskade<br>Merchandise: Alesso, Diplo</p>", four);
+    unsure("...set apart by another mark than the acts", "<p>Chris Lake, Kaskade - Merchandise: Alesso, Diplo</p>", "Merchandise");
+    unsure("two days between commas", "<p>Chris Lake, Thu, Kaskade, Wednesday, Alesso, Diplo</p>", "Wednesday");
+    unsure("a list of one-word names only, as footers have", `${bill}<ul>${items(["Movement", "Subtronics", "Merchandise"])}</ul>`, "Merchandise");
+    is("a day's programme", `<ul>${items(["Wednesday feat. Chris Lake", "Friday feat. Kaskade"])}</ul><p>April w/ Alesso</p><p>Wednesday presents Diplo</p>`, four);
+    is("a shop menu of words that are also acts", `<nav><ul>${["Movement", "Merchandise", "Health", "Share", "April", "Tickets", "FAQ"].map(n => `<li><a href="/${n.toLowerCase()}">${n}</a></li>`).join("")}</ul></nav>${bill}`, four);
+    is("a sentence with a label after a taste phrase", "<p>If you love Wednesday nights, come see Chris Lake</p><p>If you like April showers, join Chris Lake</p>", "Chris Lake");
+    unsure("an act on the bill that the menu links to the same address", `<nav><a href=/kaskade/>Kaskade</a></nav><li><a href=/kaskade/>Kaskade</a></li><li>Chris Lake</li><li>Alesso</li>`, "Kaskade");
+    {
+      const few = ["Kaskade", "Alesso", "Diplo", "Subtronics", "Movement"], more = [...acts.map(name => ({ name, kind: "performer" })), { name: "House Music", kind: "performer" }];
+      const cards = pageSignal(few.map(n => `<h3>${n}</h3><p>House Music</p>`).join(""), buildNameIndex(more), [2027]).hits.join(" | ");
+      ok("acts on cards, each over a genre that is also an act's name", few.every(n => cards.includes(n)), cards);
+      const ed = { id: "x-2027", year: 2027, acts: ["Chris Lake", "La June", "Kaskade", "JUNE OF 44"], timed: 0, prevLineup: [] }, at = html => pageSignal(html, li, [2027]);
+      const stages = under => ["Movement", "Alesso", "Diplo"].map(n => `<h2>${n}</h2>${under}<ul>${items(["Chris Lake", "La June", "Kaskade", "JUNE OF 44"])}</ul>`).join("");
+      for (const under of ["<div>14:00 - 23:00</div>", "<p>Hosted by us</p>"]) {
+        ok("a line under a stage's name does not make it an act", at(stages(under)).unclear.length === 3, at(stages(under)).hits.join());
+        ok("...and is no alert", compareSignals(ed, "u", at(stages("")), at(stages(under))).length === 0);
+      }
+      const was = at("<h1>Movement</h1><ul>" + items(["Chris Lake", "Kaskade"]) + "</ul>"), sure = { ...was, hits: [...was.hits, "Movement", "Alesso", "Diplo"], single: ["Kaskade", "Movement", "Alesso", "Diplo"], unclear: [] };
+      ok("names listed to check that now count are no alert", !compareSignals(ed, "u", { ...was, unclear: ["Movement", "Alesso", "Diplo"] }, sure).some(e => ALERT_TYPES.has(e.type)));
+      ok("stage links in a menu are no alert", !compareSignals(ed, "u", at(bill), at(`<nav>${["movement", "subtronics", "diplo"].map(n => `<a href="/lineup/${n}/">${n}</a>`).join("")}</nav>${bill}`)).some(e => ALERT_TYPES.has(e.type)));
+    }
+    for (const [how, html] of [["in a list", items(["Chris Lake 8PM", "Wednesday 9PM", "Kaskade 10PM"])], ["on one line", "<p>Chris Lake 8PM, Wednesday 9PM, Kaskade 10PM</p>"]]) {
+      const got = pageSignal(html, li, [2027]); ok(`an act named after a day, with its hour ${how}, is never lost`, [...got.hits, ...got.unclear].includes("Wednesday"));
+    }
+    unsure("a label the menu links to the same address as the bill", `<nav><a href="/health">HEALTH</a></nav><ul>${items(["Chris Lake", '<a href="/health">HEALTH</a>', "Kaskade"])}</ul>`, "HEALTH");
+    for (const tag of ["div", "h3", "p"]) is(`a bill whose items wrap the name in <${tag}>`, `<ul>${["Chris Lake", "HEALTH", "Kaskade", "Alesso"].map(n => `<li><${tag}>${n}</${tag}></li>`).join("")}</ul>`, "Alesso | Chris Lake | HEALTH | Kaskade");
+    is("a list inside a list item", `<ul><li>Chris Lake<ul><li>Yoga</li></ul></li>${items(["HEALTH", "Kaskade", "Alesso"])}</ul>`, "Alesso | Chris Lake | HEALTH | Kaskade");
+    for (const rest of [" - deep hypnotic grooves", " | Melodic Techno | Berlin based duo"]) is(`a linked act with "${rest}" beside it`, `<p>${link("Movement")}${rest}</p>`, "Movement");
+    is("a heading linked to the act's own page", `<h2>${link("Movement")}</h2><p>Plays on the main stage.</p>`, "Movement");
+  }
+  ok("one word of a comma list of ordinary things is not an act", reads("<p>Yoga, Movement, workshops, food</p>") === "");
+  ok("REAL: an act billed as A + B is on the page when A and B are listed apart", actsOnPage(["John Askew + Simon Patterson"], ["John Askew", "Simon Patterson"]).length === 1 && !actsOnPage(["John Askew + Simon Patterson"], ["John Askew"]).length);
+  ok("a member of a billed project is not a new name", hitsNotInActs(["Raresh", "Rhadoo", "Satori"], ["RPR SOUNDSYSTEM (RARESH, RHADOO, PETRE INSPIRESCU)"]).join() === "Satori");
+  ok("every read says which rules made it", sig([]).reader === READER);
   ok("clock times are counted; years, prices and scores are not", sig([], "<p>9:30 PM 21:30 10h15 2027 $129.99 3-1 24:00</p>").times === 3);
   const stub = { id: "x-2027", year: 2027, acts: [], timed: 0, prevLineup: ["Kaskade", "Zedd", "RL Grime", "ISOxo", "Level Up", "Ocean", "Odesza", "Fisher", "Mau P", "Subtronics", "Dom Dolla", "Chris Lake", "Charlotte de Witte"] };
   const teaser = sig(["Fred again..", "Peggy Gou"]);
@@ -292,6 +687,17 @@ async function selfTest() {
   ok("MUTATION: a festival with times in does not get 'published' again", !compareSignals({ ...have, timed: 40 }, "u", noTimes, withTimes).some(e => e.type === "set-times-published"));
   const moved = sig(["Fred again..", "Peggy Gou", "Sara Landry", "John Summit", "Charlotte de Witte", "Above & Beyond", "Subtronics", "Dom Dolla", "Fisher", "Chris Lake"], tt(23) + "<span>11:45 PM</span>");
   ok("an imported timetable whose times moved is SET-TIMES-CHANGED", compareSignals({ ...have, timed: 40 }, "u", withTimes, moved).some(e => e.type === "set-times-changed"));
+  {
+    const old = r => ({ ...r, reader: READER - 1 });
+    const c = compareSignals({ ...have, timed: 40 }, "u", old(withTimes), moved);
+    ok("after a change of reading rules, a moved timetable is still reported", c.length === 1 && c[0].type === "set-times-changed");
+    const p = compareSignals({ ...have, acts: ["Fisher"] }, "u", old(noTimes), withTimes).find(e => e.type === "set-times-published");
+    ok("...and a timetable that goes up in that same hour is news, not 'already there'", p && !p.firstSight);
+    const names = compareSignals(have, "u", old(p1), p2);
+    ok("...a name added in that hour is reported; one the new rules no longer read is not reported as dropped", names.some(e => e.type === "lineup-added") && !names.some(e => e.type === "lineup-dropped"));
+    ok("...a lineup that drops in that hour is news", compareSignals(stub, "u", old(teaser), full)[0]?.type === "lineup-announced" && !compareSignals(stub, "u", old(teaser), full)[0].firstSight);
+    ok("...a bill the older rules already read is not", compareSignals(stub, "u", old(full), full).every(e => e.firstSight));
+  }
   const ed = (acts, timed, days) => ({ acts, timed, startMs: Date.UTC(2027, 0, 1) + days * 864e5 });
   const now = Date.UTC(2027, 0, 1);
   ok("cadence: a stub inside 240 days every 2 h, beyond every 12 h", cadenceHours(ed([], 0, 100), now) === 2 && cadenceHours(ed([], 0, 300), now) === 12);
