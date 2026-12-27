@@ -3453,7 +3453,9 @@ function planShareDraft(savedIds, displayName, cfg = FESTIVAL_CONFIG, now = Date
 // never reaches the network or storage directly (test-plan-share-stage1.mjs).
 const PLAN_SHARE_ORIGIN = "https://plursky.com";
 const _PLAN_LINKS_KEY = "plursky_plan_links_v1";
-function planShareLinkUrl(token) { return `${PLAN_SHARE_ORIGIN}/plan.html?t=${encodeURIComponent(token)}`; }
+// Each festival has its own copy of plan.html, so the chat preview names the
+// festival and shows its picture (scripts/gen-share-cards.mjs).
+function planShareLinkUrl(token, fid) { return `${PLAN_SHARE_ORIGIN}/plan/${encodeURIComponent(fid)}/?t=${encodeURIComponent(token)}`; }
 function _planShareLinks() { try { return JSON.parse(localStorage.getItem(_PLAN_LINKS_KEY) || "{}") || {}; } catch { return {}; } }
 function planShareLinkRecord(fid, now = Date.now()) {
   const r = _planShareLinks()[fid];
@@ -3495,7 +3497,7 @@ function PlanShareLinkSheet({ saved, onClose }) {
   const [rec, setRec] = React.useState(() => planShareLinkRecord(cfg.id));
   const [busy, setBusy] = React.useState(false);
   const [msg, setMsg] = React.useState("");
-  const url = rec ? planShareLinkUrl(rec.token) : "";
+  const url = rec ? planShareLinkUrl(rec.token, cfg.id) : "";
   const title = `${nameOn && name.trim() ? name.trim() + "'s " : "My "}${cfg.shortName || cfg.name} plan`;
   const LINK_ERR = {
     signin: "Sign in with Apple on the Me tab first, so only you can turn this link off.",

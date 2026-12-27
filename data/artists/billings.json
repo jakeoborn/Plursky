@@ -16002,7 +16002,7 @@
   "setTag": null,
   "performers": [
    {
-    "key": "yousuke-yukimatsu",
+    "key": "you-uk-yuk1mat-u",
     "role": "performer"
    }
   ],
@@ -66594,15 +66594,15 @@
   "stage": null,
   "start": null,
   "end": null,
-  "printed": "YØU$UKE YUK1MAT$U",
+  "printed": "¥ØU$UK€ ¥UK1MAT$U",
   "setTag": null,
   "performers": [
    {
-    "key": "you-uke-yuk1mat-u",
+    "key": "you-uk-yuk1mat-u",
     "role": "performer"
    }
   ],
-  "act": "you-uke-yuk1mat-u",
+  "act": "you-uk-yuk1mat-u",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -69946,8 +69946,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -69974,8 +69974,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70022,8 +70022,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70046,8 +70046,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70070,8 +70070,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70084,6 +70084,110 @@
    }
   ],
   "act": "angger-dimas",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-anton-wirjono-b2b-hogi-wirjono",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "ANTON WIRJONO B2B HOGI WIRJONO",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "anton-wirjono",
+    "role": "b2b"
+   },
+   {
+    "key": "hogi-wirjono",
+    "role": "b2b"
+   }
+  ],
+  "act": "anton-wirjono-b2b-hogi-wirjono",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-aprilia-sky",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "APRILIA SKY",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "aprilia-sky",
+    "role": "performer"
+   }
+  ],
+  "act": "aprilia-sky",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-aria",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "ARIA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "aria",
+    "role": "performer"
+   }
+  ],
+  "act": "aria",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-aristo-b2b-tanner",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "ARISTO B2B TANNER",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "aristo",
+    "role": "b2b"
+   },
+   {
+    "key": "tanner",
+    "role": "b2b"
+   }
+  ],
+  "act": "aristo-b2b-tanner",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -70118,8 +70222,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70141,13 +70245,37 @@
   "mainStage": null
  },
  {
+  "id": "dwp-2026:dwp-bank",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "BANK",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bank",
+    "role": "performer"
+   }
+  ],
+  "act": "bank",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
   "id": "dwp-2026:dwp-billy-gillies",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70165,13 +70293,85 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-cosmic-gate",
+  "id": "dwp-2026:dwp-bobby-suryadi",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Bobby Suryadi",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "bobby-suryadi",
+    "role": "performer"
+   }
+  ],
+  "act": "bobby-suryadi",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-broertjes",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "BROERTJES",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "broertjes",
+    "role": "performer"
+   }
+  ],
+  "act": "broertjes",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-christina-novelli",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Christina Novelli",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "christina-novelli",
+    "role": "performer"
+   }
+  ],
+  "act": "christina-novelli",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-cosmic-gate",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70184,6 +70384,54 @@
    }
   ],
   "act": "cosmic-gate",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-deokeyz",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "DEOKEYZ",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "deokeyz",
+    "role": "performer"
+   }
+  ],
+  "act": "deokeyz",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-devarra",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "DEVARRA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "devarra",
+    "role": "performer"
+   }
+  ],
+  "act": "devarra",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -70237,13 +70485,133 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-eli-and-fur",
+  "id": "dwp-2026:dwp-dipha-barus",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Dipha Barus",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "dipha-barus",
+    "role": "performer"
+   }
+  ],
+  "act": "dipha-barus",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-ditto",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Ditto",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ditto",
+    "role": "performer"
+   }
+  ],
+  "act": "ditto",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-downey",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Downey",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "downey",
+    "role": "performer"
+   }
+  ],
+  "act": "downey",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-east-blake",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "EAST BLAKE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "east-blake",
+    "role": "performer"
+   }
+  ],
+  "act": "east-blake",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-echobee",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "ECHOBEE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "echobee",
+    "role": "performer"
+   }
+  ],
+  "act": "echobee",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-eli-and-fur",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70266,8 +70634,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70290,8 +70658,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70309,13 +70677,37 @@
   "mainStage": null
  },
  {
+  "id": "dwp-2026:dwp-gish",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "GISH",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "gish",
+    "role": "performer"
+   }
+  ],
+  "act": "gish",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
   "id": "dwp-2026:dwp-halo",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70333,13 +70725,37 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-ian-asher",
+  "id": "dwp-2026:dwp-heru",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Heru",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "heru",
+    "role": "performer"
+   }
+  ],
+  "act": "heru",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-ian-asher",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70357,13 +70773,37 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-josiah",
+  "id": "dwp-2026:dwp-jody-mhr",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "JODY MHR",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jody-mhr",
+    "role": "performer"
+   }
+  ],
+  "act": "jody-mhr",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-josiah",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70381,13 +70821,65 @@
   "mainStage": null
  },
  {
+  "id": "dwp-2026:dwp-karty-b2b-yao",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "KARTY B2B YAO",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "karty",
+    "role": "b2b"
+   },
+   {
+    "key": "yao",
+    "role": "b2b"
+   }
+  ],
+  "act": "karty-b2b-yao",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-kya",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "KYA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kya",
+    "role": "performer"
+   }
+  ],
+  "act": "kya",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
   "id": "dwp-2026:dwp-lilly-palmer",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70405,13 +70897,61 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-maddix",
+  "id": "dwp-2026:dwp-ltn",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "LTN",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ltn",
+    "role": "performer"
+   }
+  ],
+  "act": "ltn",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-lyonne",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "LYONNE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "lyonne",
+    "role": "performer"
+   }
+  ],
+  "act": "lyonne",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-maddix",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70424,6 +70964,30 @@
    }
   ],
   "act": "maddix",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-mandy",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "MANDY",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mandy",
+    "role": "performer"
+   }
+  ],
+  "act": "mandy",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -70453,13 +71017,109 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-nenshin",
+  "id": "dwp-2026:dwp-marshall",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "MARSHALL",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "marshall",
+    "role": "performer"
+   }
+  ],
+  "act": "marshall",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-mayo",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Mayo",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mayo",
+    "role": "performer"
+   }
+  ],
+  "act": "mayo",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-mezty-mez",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "MEZTY MEZ",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "mezty-mez",
+    "role": "performer"
+   }
+  ],
+  "act": "mezty-mez",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-nathalie",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "NATHALIE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nathalie",
+    "role": "performer"
+   }
+  ],
+  "act": "nathalie",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-nenshin",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70472,6 +71132,130 @@
    }
   ],
   "act": "nenshin",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-nikki-frazetta-b2b-nico-cranxx",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "NIKKI FRAZETTA B2B NICO CRANXX",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "nikki-frazetta",
+    "role": "b2b"
+   },
+   {
+    "key": "nico-cranxx",
+    "role": "b2b"
+   }
+  ],
+  "act": "nikki-frazetta-b2b-nico-cranxx",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-onfaya",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "ONFAYA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "onfaya",
+    "role": "performer"
+   }
+  ],
+  "act": "onfaya",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-oschie",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "OSCHIE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "oschie",
+    "role": "performer"
+   }
+  ],
+  "act": "oschie",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-pixiee",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "PIXIEE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "pixiee",
+    "role": "performer"
+   }
+  ],
+  "act": "pixiee",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-plastik-funk",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "PLASTIK FUNK",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "plastik-funk",
+    "role": "performer"
+   }
+  ],
+  "act": "plastik-funk",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -70501,13 +71285,118 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-syber",
+  "id": "dwp-2026:dwp-rey-putra",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "REY PUTRA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "rey-putra",
+    "role": "performer"
+   }
+  ],
+  "act": "rey-putra",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-ride-x-misslee",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "RIDE X MISSLEE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ride-x-misslee",
+    "role": "act"
+   }
+  ],
+  "act": "ride-x-misslee",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null,
+  "review": "\"x\" billing whose sides are not both known acts"
+ },
+ {
+  "id": "dwp-2026:dwp-sihk-b2b-jourdy-cox",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-11",
+  "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "SIHK B2B JOURDY COX",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sihk",
+    "role": "b2b"
+   },
+   {
+    "key": "jourdy-cox",
+    "role": "b2b"
+   }
+  ],
+  "act": "sihk-b2b-jourdy-cox",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-six-pratama-b2b-arief-ayip",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "SIX PRATAMA B2B ARIEF AYIP",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "six-pratama",
+    "role": "b2b"
+   },
+   {
+    "key": "arief-ayip",
+    "role": "b2b"
+   }
+  ],
+  "act": "six-pratama-b2b-arief-ayip",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-syber",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70525,13 +71414,37 @@
   "mainStage": null
  },
  {
-  "id": "dwp-2026:dwp-tye-turner",
+  "id": "dwp-2026:dwp-trance-n-dance",
   "source": "live",
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
   "date": "2026-12-11",
   "day": 1,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Trance N Dance",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "trance-n-dance",
+    "role": "performer"
+   }
+  ],
+  "act": "trance-n-dance",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-tye-turner",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-12",
+  "day": 2,
   "stage": null,
   "start": null,
   "end": null,
@@ -70554,8 +71467,8 @@
   "festivalId": "dwp-2026",
   "festivalBrand": "dwp",
   "year": 2026,
-  "date": "2026-12-11",
-  "day": 1,
+  "date": "2026-12-13",
+  "day": 3,
   "stage": null,
   "start": null,
   "end": null,
@@ -70592,6 +71505,30 @@
    }
   ],
   "act": "whisnu-santika",
+  "closing": null,
+  "stageLineage": null,
+  "mainStage": null
+ },
+ {
+  "id": "dwp-2026:dwp-winky-wiryawan",
+  "source": "live",
+  "festivalId": "dwp-2026",
+  "festivalBrand": "dwp",
+  "year": 2026,
+  "date": "2026-12-13",
+  "day": 3,
+  "stage": null,
+  "start": null,
+  "end": null,
+  "printed": "Winky Wiryawan",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "winky-wiryawan",
+    "role": "performer"
+   }
+  ],
+  "act": "winky-wiryawan",
   "closing": null,
   "stageLineage": null,
   "mainStage": null
@@ -633763,14 +634700,13 @@
   "performers": [
    {
     "key": "hbrp-x-east-blake",
-    "role": "act"
+    "role": "collab"
    }
   ],
   "act": "hbrp-x-east-blake",
   "closing": true,
   "stageLineage": "dwp:cosmic-station",
-  "mainStage": null,
-  "review": "\"x\" billing whose sides are not both known acts"
+  "mainStage": null
  },
  {
   "id": "dwp-2023:d2:garuda-land:1835:six-pratama",

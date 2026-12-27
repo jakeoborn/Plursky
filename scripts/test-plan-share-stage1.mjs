@@ -16,7 +16,7 @@
 import { readFileSync, readdirSync, existsSync, mkdirSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { spawn } from "node:child_process";
+import { spawn, spawnSync } from "node:child_process";
 import { createServer } from "node:net";
 import { chromium } from "playwright";
 import { serverReady } from "./lib/server-ready.mjs";
@@ -59,7 +59,14 @@ check(/crypto\.getRandomValues\(b\)/.test(supaJsx) && /new Uint8Array\(32\)/.tes
 const planHtml = read("plan.html");
 check(/<meta name="robots" content="noindex, nofollow">/.test(planHtml), "A. plan.html is noindex, nofollow");
 check(!/^Disallow:\s*\/plan\.html/m.test(read("robots.txt")), "A. robots.txt lets crawlers fetch /plan.html, so they see its noindex and X can build its card");
-check(!/plan\.html/.test(read("sitemap.xml")), "A. sitemap.xml never lists plan.html");
+check(!/plan\.html|plursky\.com\/plan\//.test(read("sitemap.xml")), "A. sitemap.xml never lists plan.html or a festival's copy of it");
+// A chat app reads the page without running it, so the festival's name and
+// picture have to be in the file it fetches (scripts/gen-share-cards.mjs).
+const cards = spawnSync(process.execPath, ["scripts/gen-share-cards.mjs", "--check"], { cwd: ROOT, encoding: "utf8" });
+check(cards.status === 0, `A. every festival has a current share card and plan page: ${(cards.stderr || "").trim()}`);
+const own = read("plan/edc-lv-2027/index.html");
+check(/<meta property="og:title" content="A plan for EDC Las Vegas 2027">/.test(own) && /<meta property="og:image" content="https:\/\/plursky\.com\/share-cards\/edc-lv-2027\.jpg">/.test(own), "A. a festival's plan page previews with its name and picture");
+check(/<meta name="robots" content="noindex, nofollow">/.test(own) && /<meta name="referrer" content="no-referrer">/.test(own), "A. a festival's plan page is never indexed and sends no referrer");
 check(!/innerHTML|insertAdjacentHTML|document\.write/.test(planHtml.slice(planHtml.indexOf("<script>"))), "A. plan.html renders shared text with textContent only");
 check(/rpc\("get_public_share"/.test(planHtml) && !/\.from\(/.test(planHtml), "A. plan.html reads only through get_public_share, never the table");
 
@@ -199,7 +206,7 @@ try {
       const sent = await page.evaluate(() => window.__sent);
       const wantPayload = await page.evaluate(s => window.planShareDraft(s, "").payload, saved);
       check(sent.length === 1 && JSON.stringify(sent[0]) === JSON.stringify(wantPayload), "C. the created link carries exactly the previewed payload");
-      check((await page.$eval("[data-plan-share-url]", e => e.textContent)) === `https://plursky.com/plan.html?t=${TOK}`, "C. the sheet shows the plan.html link");
+      check((await page.$eval("[data-plan-share-url]", e => e.textContent)) === `https://plursky.com/plan/${FID}/?t=${TOK}`, "C. the sheet shows this festival's own plan link");
       const stored = await page.evaluate(fid => JSON.parse(localStorage.getItem("plursky_plan_links_v1") || "{}")[fid], FID);
       check(stored && stored.token === TOK && stored.sets === pick.ids.length, `C. the link is remembered per festival (${JSON.stringify(stored)})`);
       await page.locator("[data-plan-share-off]").click();

@@ -631,6 +631,17 @@
  ],
  "billing": [
   {
+   "printed": "Yousuke Yukimatsu",
+   "performers": [
+    {
+     "name": "YOU$UK€ YUK1MAT$U",
+     "role": "performer"
+    }
+   ],
+   "why": "The same DJ, spelled another way: ¥ØU$UK€ ¥UK1MAT$U is how Yousuke Yukimatsu writes the name (wikidata.org/wiki/Q125789914), and how nearly every lineup prints it. Plain letters here, because the two key builders fold ¥ differently.",
+   "source": "https://www.aclfestival.com/schedule"
+  },
+  {
    "printed": "Fallen with MC Dino",
    "performers": [
     {
@@ -8229,6 +8240,14 @@
  ],
  "pending": [
   {
+   "key": "yao",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "printed": "RIDE X MISSLEE",
+   "why": "Joint billing: Misslee is not a known act yet, so it is kept as printed."
+  },
+  {
    "printed": "Siren (TH)",
    "why": "EDC Thailand prints Siren (TH) as a single artist with its own site ID. Leave the full billing as printed; do not merge with another Siren without identity evidence."
   },
@@ -10401,10 +10420,6 @@
    "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
   },
   {
-   "printed": "HBRP x East Blake",
-   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
-  },
-  {
    "printed": "Chaser (MX)",
    "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
   },
@@ -12406,6 +12421,18 @@
   }
  ],
  "hold": [
+  {
+   "id": "dwp-2026:dwp-hrt",
+   "printed": "HRT",
+   "why": "The registry's HRT is the act billed at Ultra Europe 2026. Nothing first-party ties the local act at DWP 2026 to it, so the billing joins neither until a source does.",
+   "source": "https://dwpfest.com/lineup"
+  },
+  {
+   "id": "dwp-2026:dwp-tristan",
+   "printed": "TRISTAN",
+   "why": "The registry's Tristan is the act billed at Dreamstate SoCal 2025 and Primavera Sound 2027. Nothing first-party ties the local act at DWP 2026 to it, so the billing joins neither until a source does.",
+   "source": "https://dwpfest.com/lineup"
+  },
   {
    "id": "jackpot-2026:jp26-shogun",
    "printed": "Shogun",

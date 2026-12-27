@@ -51,7 +51,7 @@ const fests = readdirSync(fDir, { withFileTypes: true }).filter(d => d.isDirecto
 check(fests.length >= 50, `found ${fests.length} festival pages (the scan broke?)`);
 for (const id of fests) {
   check(CT_RE.test(festivalCt(id)), `f/${id}: campaign "${festivalCt(id)}" is over 40 characters or not a-z 0-9 -`);
-  pages.push([`f/${id}/index.html`, festivalCt(id), 2]);
+  pages.push([`f/${id}/index.html`, festivalCt(id), 2], [`plan/${id}/index.html`, 'plan-share', 1]);
 }
 for (const [dir, ct] of [['artists', 'web-artist'], ['genres', 'web-genre']]) {
   const d = join(ROOT, dir);
