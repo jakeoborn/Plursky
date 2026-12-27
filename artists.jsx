@@ -277,7 +277,7 @@ function _ArtistsWindow({ items, fests, today, onOpen }) {
             const pos = { position: "absolute", top: offsets[i], left: 0, right: 0 };
             if (it.t === "f") return (
               <section key={it.key} data-dir-item={it.key} data-dir-index={i} data-artists-lead aria-labelledby="art-lead-h"
-                style={{ ...pos, padding: "8px 20px 16px", boxSizing: "border-box" }}>
+                style={{ ...pos, padding: "8px 36px 16px 20px", boxSizing: "border-box" }}>
                 <h2 id="art-lead-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 22 }}>Most booked in {it.lead.year}</h2>
                 <div className="vx-mosaic">
                   {it.lead.top.map(({ a, n }, k) => <VxFaceTile key={a.k} big={k === 0} name={a.n} sub={`${n} lineups`} onClick={() => onOpen(a)} />)}

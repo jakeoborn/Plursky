@@ -468,7 +468,7 @@ function _ArtistsWindow({
       "aria-labelledby": "art-lead-h",
       style: {
         ...pos,
-        padding: "8px 20px 16px",
+        padding: "8px 36px 16px 20px",
         boxSizing: "border-box"
       }
     }, React.createElement("h2", {
