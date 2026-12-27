@@ -709,13 +709,7 @@ function SetTimesCardSheet({
       if (made) URL.revokeObjectURL(made);
     };
   }, [saved, dayN]);
-  React.useEffect(() => {
-    var k = e => {
-      if (e.key === "Escape") onClose();
-    };
-    window.addEventListener("keydown", k);
-    return () => window.removeEventListener("keydown", k);
-  }, [onClose]);
+  useEscapeToClose(onClose);
   var go = how => async () => {
     if (busy) return;
     setBusy(true);

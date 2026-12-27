@@ -1331,7 +1331,8 @@ async function sbExportUserData() {
       await capShare.share({ title, files: [dataUrl] });
       return;
     } catch (e) {
-      if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-share]", e.message);
+      if (/cancel|abort/i.test(e?.message || "")) return; // closed: no second sheet, no download
+      console.warn("[plursky-share]", e?.message);
     }
   }
 
@@ -1439,7 +1440,7 @@ function AccountCard({ state, setState }) {
     const { error } = await sbPush(state.saved);
     setSyncing(false);
     setSyncMsg(error === "full" ? "Not saved. This device's storage is full." : error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
-    setTimeout(() => setSyncMsg(""), 2500);
+    setTimeout(() => setSyncMsg(""), error ? 6000 : 2500);
   };
 
   // Compact summary line shown when collapsed. Surfaces whether sync is
@@ -1456,8 +1457,8 @@ function AccountCard({ state, setState }) {
       background: "var(--s2)", boxShadow: "var(--e1)", border: "none",
       borderRadius: 16, padding: 16,
     }}>
-      <button onClick={() => setExpanded(e => !e)} style={{
-        display: "flex", alignItems: "center", gap: 10, width: "100%",
+      <button onClick={() => setExpanded(e => !e)} aria-expanded={expanded} style={{
+        display: "flex", alignItems: "center", gap: 10, width: "100%", minHeight: 44,
         marginBottom: expanded ? 14 : 0,
         background: "transparent", border: "none", padding: 0, cursor: "pointer",
         textAlign: "left", color: "var(--ink)",
@@ -1530,9 +1531,9 @@ function AccountCard({ state, setState }) {
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               <button onClick={handleSync} disabled={syncing} style={{
                 flex: 1,
-                background: syncMsg ? "var(--acc)" : "var(--ink)",
-                color: "var(--paper)", border: "none",
-                borderRadius: "var(--rad-sm)", padding: "10px 14px", cursor: "pointer",
+                background: syncMsg.startsWith("Not") ? "var(--s3)" : syncMsg ? "var(--acc)" : "var(--ink)",
+                color: syncMsg.startsWith("Not") ? "var(--ink)" : syncMsg ? "var(--on-acc)" : "var(--paper)", border: "none",
+                minHeight: 44, borderRadius: "var(--rad-sm)", padding: "10px 14px", cursor: "pointer",
                 fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 600,
                 transition: "background 0.3s",
               }}>
@@ -1540,7 +1541,7 @@ function AccountCard({ state, setState }) {
               </button>
               <button onClick={handleSignOut} style={{
                 background: "transparent", border: "1px solid var(--line-2)",
-                borderRadius: "var(--rad-sm)", padding: "10px 14px", cursor: "pointer",
+                borderRadius: "var(--rad-sm)", minHeight: 44, padding: "10px 14px", cursor: "pointer",
                 fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, color: "var(--ink-2)",
               }}>SIGN OUT</button>
             </div>
@@ -1562,7 +1563,7 @@ function AccountCard({ state, setState }) {
                 confirm so a stray tap can't nuke the user's data. */}
             <div style={{ marginTop: 10, paddingTop: 12, borderTop: "1px solid var(--line)" }}>
               {deletePhase === "idle" && (
-                <button onClick={() => { setDeletePhase("confirming"); setDeleteErr(""); }} style={{
+                <button onClick={() => { setDeletePhase("confirming"); setDeleteErr(""); }} className="hit" style={{
                   background: "transparent", border: "none", padding: "4px 0", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2,
                   color: "var(--ink-2)", textDecoration: "underline",
@@ -1585,7 +1586,7 @@ function AccountCard({ state, setState }) {
                       disabled={deletePhase === "working"}
                       style={{
                         flex: 1, background: "var(--ember)", color: "var(--on-ember)",
-                        border: "none", borderRadius: "var(--rad-sm)", padding: "9px 12px",
+                        border: "none", borderRadius: "var(--rad-sm)", minHeight: 44, padding: "9px 12px",
                         cursor: deletePhase === "working" ? "default" : "pointer",
                         fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
                       }}>
@@ -1596,7 +1597,7 @@ function AccountCard({ state, setState }) {
                       disabled={deletePhase === "working"}
                       style={{
                         background: "transparent", border: "1px solid var(--line-2)",
-                        borderRadius: "var(--rad-sm)", padding: "9px 14px",
+                        borderRadius: "var(--rad-sm)", minHeight: 44, padding: "9px 14px",
                         cursor: deletePhase === "working" ? "default" : "pointer",
                         fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, color: "var(--ink-2)",
                       }}>CANCEL</button>
@@ -1618,7 +1619,7 @@ function AccountCard({ state, setState }) {
             width: "100%", marginBottom: appleErr ? 6 : 0,
             background: appleBusy ? "var(--paper-3)" : "var(--paper)",
             color: "var(--ink)",
-            border: "none", borderRadius: "var(--rad-sm)", padding: "11px 14px",
+            border: "none", borderRadius: "var(--rad-sm)", minHeight: 44, padding: "11px 14px",
             cursor: appleBusy ? "default" : "pointer",
             display: "flex", alignItems: "center", justifyContent: "center", gap: 8,
             fontFamily: "Geist, sans-serif", fontSize: 14, fontWeight: 500,
@@ -1651,7 +1652,7 @@ function AccountCard({ state, setState }) {
               <div style={{ marginBottom: 8, opacity: 0.85, fontSize: 11, wordBreak: "break-word" }}>
                 {appleErr}
               </div>
-              <button onClick={handleApple} className="mono" style={{
+              <button onClick={handleApple} className="mono hit" style={{
                 background: "var(--ink)", color: "var(--paper)",
                 border: "none", borderRadius: 999,
                 padding: "5px 11px", cursor: "pointer",
@@ -2262,7 +2263,7 @@ function _FriendRows({ friends, state, setState }) {
                 {stage?.name || f.stageId || "Unknown"} · {age}
               </div>
             </div>
-            <button onClick={() => setState({ ...state, tab: "map" })} style={{
+            <button onClick={() => setState({ ...state, tab: "map" })} className="hit" style={{
               background: "transparent", border: "1px solid var(--line-2)",
               borderRadius: 999, padding: "6px 10px", cursor: "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
@@ -3308,7 +3309,7 @@ function ReportSheet({ message, code, reporterPid, reporterName, onClose, onSubm
       message, code, reporterPid, reporterName, reason, note,
     });
     setBusy(false);
-    if (error) { setErr(error); return; }
+    if (error) { setErr("Not sent. Check your connection and try again."); return; }
     onSubmitted?.();
   };
 
@@ -3340,7 +3341,7 @@ function ReportSheet({ message, code, reporterPid, reporterName, onClose, onSubm
           const on = reason === r.id;
           return (
             <button key={r.id} onClick={() => setReason(r.id)} style={{
-              padding: "7px 11px", borderRadius: 999,
+              minHeight: 40, padding: "7px 12px", borderRadius: 999,
               background: on ? "var(--ink)" : "var(--paper)",
               color:      on ? "var(--paper)" : "var(--ink)",
               border:     on ? "none" : "1px solid var(--line-2)",
@@ -3358,25 +3359,22 @@ function ReportSheet({ message, code, reporterPid, reporterName, onClose, onSubm
         style={{
           padding: "8px 10px", borderRadius: 8,
           background: "var(--paper)", border: "1px solid var(--line-2)",
-          fontFamily: "Geist", fontSize: 12, color: "var(--ink)", outline: "none",
+          fontFamily: "Geist", fontSize: 16, color: "var(--ink)", outline: "none",
           resize: "vertical", minHeight: 44,
         }}
       />
       {err && (
-        <div className="mono" style={{
-          fontSize: 9, letterSpacing: 1, color: "var(--ember-ink)",
-          padding: "4px 8px", textAlign: "center",
-        }}>· {err.toUpperCase()} ·</div>
+        <div role="alert" style={{ fontSize: 13, color: "var(--ember-ink)", padding: "4px 8px", textAlign: "center" }}>{err}</div>
       )}
       <div style={{ display: "flex", gap: 6 }}>
         <button onClick={onClose} disabled={busy} style={{
-          flex: 1, padding: "9px 10px", borderRadius: 999,
+          flex: 1, minHeight: 44, padding: "9px 10px", borderRadius: 999,
           background: "var(--paper)", color: "var(--ink)",
           border: "1px solid var(--line-2)", cursor: "pointer",
           fontFamily: "Geist Mono, monospace", fontSize: 9.5, letterSpacing: 1.2, fontWeight: 700,
         }}>CANCEL</button>
         <button onClick={submit} disabled={busy} style={{
-          flex: 1, padding: "9px 10px", borderRadius: 999,
+          flex: 1, minHeight: 44, padding: "9px 10px", borderRadius: 999,
           background: busy ? "var(--paper)" : "var(--ember)",
           color: busy ? "var(--muted)" : "var(--ink)",
           border: "none", cursor: busy ? "default" : "pointer",
@@ -3404,8 +3402,8 @@ function BlockedManager({ blockedPids, recentMsgs, onUnblock }) {
 
   return (
     <div style={{ marginBottom: 8 }}>
-      <button onClick={() => setOpen(o => !o)} style={{
-        width: "100%", padding: "7px 11px", borderRadius: 8,
+      <button onClick={() => setOpen(o => !o)} aria-expanded={open} style={{
+        width: "100%", minHeight: 44, padding: "7px 11px", borderRadius: 8,
         background: "var(--paper-2)", border: "1px solid var(--line)",
         color: "var(--muted)", cursor: "pointer", textAlign: "left",
         fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
@@ -3429,7 +3427,7 @@ function BlockedManager({ blockedPids, recentMsgs, onUnblock }) {
               }}>
                 <span style={{ flex: 1, fontSize: 12, color: "var(--ink)" }}>{label}</span>
                 <button onClick={() => onUnblock(pid)} style={{
-                  padding: "4px 9px", borderRadius: 999,
+                  minHeight: 44, padding: "4px 14px", borderRadius: 999,
                   background: "transparent", color: "var(--ink)",
                   border: "1px solid var(--line-2)", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 8.5, letterSpacing: 1, fontWeight: 700,
@@ -3664,11 +3662,12 @@ function CrewChat({ code, myPid, myName }) {
       onClick={() => setMenuMsgId(menuOpen ? null : m.id)}
       aria-label="Message options"
       title="Report or block"
+      className="hit"
       style={{
         background: "transparent", border: "none", padding: "2px 6px",
         borderRadius: 8, color: "var(--muted)", cursor: "pointer",
-        fontFamily: "inherit", fontSize: 12, letterSpacing: 1,
-        minHeight: 18, lineHeight: 1,
+        fontFamily: "inherit", fontSize: 16, letterSpacing: 1,
+        minWidth: 28, minHeight: 24, lineHeight: 1,
       }}
     >⋯</button>
   );
@@ -3681,7 +3680,7 @@ function CrewChat({ code, myPid, myName }) {
         minWidth: 200, maxWidth: "85%",
       }}>
         <button onClick={() => { setReportMsg(m); setMenuMsgId(null); }} style={{
-          padding: "9px 12px", borderRadius: 8,
+          minHeight: 44, padding: "9px 12px", borderRadius: 8,
           background: "transparent", border: "none", cursor: "pointer",
           color: "var(--ink)", textAlign: "left",
           fontFamily: "inherit", fontSize: 13,
@@ -3693,8 +3692,9 @@ function CrewChat({ code, myPid, myName }) {
         <button onClick={() => {
           sbBlockPid(m.sender_pid);
           setMenuMsgId(null);
+          window.plurskyToast?.(`${m.sender_name || "Friend"} is blocked. You can undo it under Blocked.`);
         }} style={{
-          padding: "9px 12px", borderRadius: 8,
+          minHeight: 44, padding: "9px 12px", borderRadius: 8,
           background: "transparent", border: "none", cursor: "pointer",
           color: "var(--ember-ink)", textAlign: "left",
           fontFamily: "inherit", fontSize: 13,
@@ -3704,7 +3704,7 @@ function CrewChat({ code, myPid, myName }) {
           <span>Block {(m.sender_name || "Friend")}</span>
         </button>
         <button onClick={() => setMenuMsgId(null)} style={{
-          padding: "9px 12px", borderRadius: 8,
+          minHeight: 44, padding: "9px 12px", borderRadius: 8,
           background: "transparent", border: "none", cursor: "pointer",
           color: "var(--muted)", textAlign: "left",
           fontFamily: "Geist Mono, monospace", fontSize: 9.5, letterSpacing: 1.2, fontWeight: 700,
@@ -3836,9 +3836,9 @@ function CrewChat({ code, myPid, myName }) {
                     const pct = totalVotes > 0 ? Math.round((count / totalVotes) * 100) : 0;
                     const onMine = myVote === opt;
                     return (
-                      <button key={opt} onClick={() => castVote(parsedPoll.id, opt)} style={{
+                      <button key={opt} aria-pressed={onMine} onClick={() => castVote(parsedPoll.id, opt)} style={{
                         position: "relative", overflow: "hidden",
-                        padding: "8px 12px", borderRadius: 10,
+                        minHeight: 44, padding: "8px 12px", borderRadius: 10,
                         background: "var(--paper)",
                         border: onMine ? "1px solid var(--ember)" : "1px solid var(--line-2)",
                         cursor: "pointer", textAlign: "left",
@@ -3969,7 +3969,7 @@ function CrewChat({ code, myPid, myName }) {
             style={{
               padding: "8px 10px", borderRadius: 8,
               background: "var(--paper)", border: "1px solid var(--line-2)",
-              fontFamily: "Geist", fontSize: 13, color: "var(--ink)", outline: "none",
+              fontFamily: "Geist", fontSize: 16, color: "var(--ink)", outline: "none",
             }}/>
           <div className="mono" style={{ fontSize: 8.5, letterSpacing: 1.1, color: "var(--muted)", fontWeight: 700 }}>
             PICK 2–6 STAGES
@@ -3978,8 +3978,8 @@ function CrewChat({ code, myPid, myName }) {
             {(window.STAGES || []).map(s => {
               const on = pollStageIds.includes(s.id);
               return (
-                <button key={s.id} onClick={() => togglePollStage(s.id)} style={{
-                  padding: "6px 4px", borderRadius: 8,
+                <button key={s.id} aria-pressed={on} aria-label={s.name} onClick={() => togglePollStage(s.id)} style={{
+                  minHeight: 44, padding: "6px 4px", borderRadius: 8,
                   background: on ? s.color : "var(--paper)",
                   color: on ? _inkOnHex(s.color) : "var(--ink)",
                   border: on ? "none" : "1px solid var(--line-2)",
@@ -3991,7 +3991,7 @@ function CrewChat({ code, myPid, myName }) {
           </div>
           <div style={{ display: "flex", gap: 6 }}>
             <button onClick={() => { setPollOpen(false); setPollStageIds([]); }} style={{
-              flex: 1, padding: "8px 10px", borderRadius: 999,
+              flex: 1, minHeight: 44, padding: "8px 10px", borderRadius: 999,
               background: "var(--paper)", color: "var(--ink)",
               border: "1px solid var(--line-2)", cursor: "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 9.5, letterSpacing: 1.2, fontWeight: 700,
@@ -3999,7 +3999,7 @@ function CrewChat({ code, myPid, myName }) {
             <button
               disabled={!pollQ.trim() || pollStageIds.length < 2 || pollStageIds.length > 6 || busy}
               onClick={sendPoll} style={{
-              flex: 1, padding: "8px 10px", borderRadius: 999,
+              flex: 1, minHeight: 44, padding: "8px 10px", borderRadius: 999,
               background: pollQ.trim() && pollStageIds.length >= 2 && pollStageIds.length <= 6 ? "var(--ember)" : "var(--paper)",
               color: pollQ.trim() && pollStageIds.length >= 2 && pollStageIds.length <= 6 ? "var(--ink)" : "var(--muted)",
               border: pollQ.trim() && pollStageIds.length >= 2 && pollStageIds.length <= 6 ? "none" : "1px solid var(--line-2)",
@@ -4010,8 +4010,8 @@ function CrewChat({ code, myPid, myName }) {
         </div>
       )}
       <div style={{ display: "flex", gap: 6 }}>
-        <button onClick={() => setPollOpen(o => !o)} title="Create a poll" aria-label="Poll" style={{
-          padding: "9px 11px", borderRadius: 10,
+        <button onClick={() => setPollOpen(o => !o)} title="Create a poll" aria-label="Create a poll" aria-expanded={pollOpen} style={{
+          minWidth: 44, minHeight: 44, padding: "9px 11px", borderRadius: 10,
           background: pollOpen ? "var(--ink)" : "var(--paper-2)",
           color: pollOpen ? "var(--paper)" : "var(--ink)",
           border: pollOpen ? "none" : "1px solid var(--line-2)",
@@ -4027,12 +4027,12 @@ function CrewChat({ code, myPid, myName }) {
           style={{
             flex: 1, padding: "9px 12px",
             background: "var(--paper-2)", border: "1px solid var(--line-2)",
-            borderRadius: 10, fontFamily: "inherit", fontSize: 13,
+            borderRadius: 10, fontFamily: "inherit", fontSize: 16, minWidth: 0,
             color: "var(--ink)", outline: "none",
           }}
         />
         <button onClick={send} disabled={!input.trim() || busy} style={{
-          padding: "9px 14px",
+          minHeight: 44, padding: "9px 14px",
           background: input.trim() && !busy ? "var(--ember)" : "var(--paper-2)",
           color:      input.trim() && !busy ? "var(--ink)"        : "var(--muted)",
           border: "none", borderRadius: 10,
@@ -4060,6 +4060,7 @@ function CrewCard({ state }) {
   const [codeInput, setCodeInput] = React.useState("");
   const [joining,   setJoining]   = React.useState(false);
   const [copied,    setCopied]    = React.useState(false);
+  const [making,    setMaking]    = React.useState(null); // which crew image is being drawn: "png" | "gif"
   // Collapsed by default until the user opts in — Crew Mode is one of three
   // social sections on the Me tab and most users don't use it. Auto-expand
   // when joined so members stay visible without an extra tap.
@@ -4203,11 +4204,11 @@ function CrewCard({ state }) {
                 style={{
                   flex: 1, padding: "9px 12px",
                   background: "var(--s3)", border: "none",
-                  borderRadius: "var(--rad-sm)", fontFamily: "Geist Mono, monospace", fontSize: 13,
+                  borderRadius: "var(--rad-sm)", fontFamily: "Geist Mono, monospace", fontSize: 16, minWidth: 0,
                   color: "var(--ink)", outline: "none", letterSpacing: 3,
                 }}
               />
-              <button onClick={() => joinCrew(codeInput)} style={{
+              <button onClick={() => joinCrew(codeInput)} disabled={codeInput.trim().length < 4} style={{
                 minHeight: 44, padding: "9px 14px",
                 background: codeInput.length >= 4 ? "var(--ember)" : "var(--paper-2)",
                 color: codeInput.length >= 4 ? "var(--ink)" : "var(--ink-2)",
@@ -4229,21 +4230,22 @@ function CrewCard({ state }) {
           <div style={{
             padding: "14px 16px", borderRadius: "var(--rad-md)", marginBottom: 8,
             background: "var(--ink)", color: "var(--paper)",
-            display: "flex", alignItems: "center", gap: 12,
+            display: "flex", alignItems: "center", flexWrap: "wrap", gap: "8px 12px",
           }}>
+            {/* Inverted card: what is drawn on it takes the paper colour. */}
             <button onClick={() => totemInputRef.current?.click()} aria-label={totemUrl ? "Change crew totem photo" : "Set crew totem photo"} className={totemUrl ? "totem-alive" : ""} style={{
               width: 44, height: 44, borderRadius: 44, flexShrink: 0,
-              border: totemUrl ? "2px solid rgba(var(--ink-rgb),0.5)" : "2px dashed rgba(var(--ink-rgb),0.3)",
+              border: totemUrl ? "2px solid var(--paper)" : "2px dashed var(--paper)",
               background: totemUrl ? `url(${totemUrl}) center/cover` : "rgba(var(--ink-rgb),0.08)",
               cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
-              color: "var(--text-3)", fontSize: 16, padding: 0,
+              color: "var(--paper)", fontSize: 16, padding: 0,
               animation: totemUrl ? "totem-pulse 3s ease-in-out infinite" : "none",
             }}>{totemUrl ? "" : "📷"}</button>
             <input ref={totemInputRef} type="file" accept="image/*" style={{ display: "none" }}
               onChange={e => { pickTotem(e.target.files?.[0]); e.target.value = ""; }} />
-            <div style={{ flex: 1 }}>
-              <div className="mono" style={{ fontSize: 8.5, letterSpacing: 1.2, color: "var(--text-3)", marginBottom: 3 }}>{totemUrl ? "YOUR TOTEM · TAP TO CHANGE" : "TAP 📷 TO SET YOUR TOTEM"}</div>
-              <div className="mono" style={{ fontSize: 28, letterSpacing: 8, fontWeight: 700, lineHeight: 1 }}>{code}</div>
+            <div style={{ flex: "1 1 8em", minWidth: 0 }}>
+              <div className="mono" style={{ fontSize: 11, letterSpacing: 1.2, marginBottom: 3 }}>CREW CODE</div>
+              <div className="mono" style={{ fontSize: 24, letterSpacing: 4, fontWeight: 700, lineHeight: 1 }}>{code}</div>
             </div>
             <button onClick={async () => {
               const url = `${window.location.origin}${window.location.pathname}?crew=${code}`;
@@ -4252,18 +4254,20 @@ function CrewCard({ state }) {
                 try { await navigator.share({ title: "Plursky crew", text, url }); setCopied(true); setTimeout(() => setCopied(false), 1500); return; }
                 catch (e) { if (e?.name === "AbortError") return; }
               }
-              try { await navigator.clipboard.writeText(url); } catch {}
+              try { await navigator.clipboard.writeText(url); }
+              catch { window.plurskyToast?.(`Couldn't copy the link. Your crew code is ${code}.`, { error: true }); return; }
+              window.plurskyToast?.("Crew link copied");
               setCopied(true); setTimeout(() => setCopied(false), 1500);
             }} style={{
-              background: copied ? "rgba(var(--signal-rgb),0.3)" : "rgba(var(--ink-rgb),0.12)",
-              border: "none", borderRadius: 8, padding: "7px 11px", cursor: "pointer",
-              color: copied ? "var(--acc-ink)" : "var(--paper)",
+              background: "var(--paper)", minHeight: 44, minWidth: 64, whiteSpace: "nowrap", flexShrink: 0,
+              border: "none", borderRadius: 10, padding: "7px 12px", cursor: "pointer",
+              color: "var(--ink)", fontWeight: 700,
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
               transition: "all .15s",
-            }}>{copied ? "✓" : "↗ SHARE"}</button>
+            }}>{copied ? "✓" : "SHARE"}</button>
             <button onClick={() => { sbCrewLeave(); setJoined(false); }} style={{
-              background: "rgba(var(--ink-rgb),0.08)", border: "none", borderRadius: 8,
-              padding: "7px 11px", cursor: "pointer", color: "var(--text-3)",
+              background: "transparent", border: "none", minHeight: 44, flexShrink: 0,
+              padding: "7px 4px", cursor: "pointer", color: "var(--paper)", textDecoration: "underline",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
             }}>LEAVE</button>
           </div>
@@ -4360,22 +4364,25 @@ function CrewCard({ state }) {
                   if ((state.saved || []).includes(id)) overlapIds.add(id);
                 }
               }
-              await window._shareCrewCollage?.({ crewNames, avatars: avs, crewArtistIds: [...crewArtistIds], overlapIds: [...overlapIds], format: fmt, totemUrl });
+              setMaking(fmt || "png");
+              try { await window._shareCrewCollage?.({ crewNames, avatars: avs, crewArtistIds: [...crewArtistIds], overlapIds: [...overlapIds], format: fmt, totemUrl }); }
+              catch { window.plurskyToast?.("Couldn't make it. Try again.", { error: true }); }
+              finally { setMaking(null); }
             };
             return (
               <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
-                <button onClick={() => _crewShare()} style={{
-                  flex: 1, padding: "11px",
+                <button onClick={() => _crewShare()} disabled={!!making} style={{
+                  flex: 1, minHeight: 44, padding: "11px", opacity: making ? 0.6 : 1,
                   background: "var(--signal)", color: "var(--on-signal)",
                   border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-                }}>📸 SHARE OUR WEEKEND</button>
-                <button onClick={() => _crewShare("gif")} style={{
-                  padding: "11px 14px",
+                }}>{making === "png" ? "MAKING IT…" : "📸 SHARE OUR WEEKEND"}</button>
+                <button onClick={() => _crewShare("gif")} disabled={!!making} style={{
+                  minHeight: 44, padding: "11px 14px", opacity: making ? 0.6 : 1,
                   background: "var(--signal)", color: "var(--on-signal)",
                   border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-                }}>🎬 GIF</button>
+                }}>{making === "gif" ? "MAKING IT…" : "🎬 GIF"}</button>
               </div>
             );
           })()}
@@ -4383,7 +4390,7 @@ function CrewCard({ state }) {
             <div style={{ display: "flex", flexDirection: "column", gap: 6, marginTop: 6 }}>
               {others.map(([pid, m]) => (
                 <button key={pid} onClick={() => window._shareCrewComparison?.(myName, state, m.name || "Friend", m.artistIds || [])} className="mono" style={{
-                  padding: "8px 11px", background: "rgba(var(--signal-rgb),0.08)", color: "var(--ink)",
+                  minHeight: 44, padding: "8px 11px", background: "rgba(var(--signal-rgb),0.08)", color: "var(--ink)",
                   border: "1px solid rgba(var(--signal-rgb),0.15)", borderRadius: "var(--rad-sm)", cursor: "pointer",
                   fontSize: 9, letterSpacing: 1.2, fontWeight: 700, textAlign: "left",
                 }}>⚔️ SHOWDOWN VS {(m.name || "FRIEND").toUpperCase()}</button>
