@@ -552,11 +552,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
   // focus left the input (e.g. user scrolled the result list or tapped a
   // chip) Escape became a dead key and the modal got stuck open. Listening
   // on document fixes that.
-  React.useEffect(() => {
-    const onKey = (e) => { if (e.key === "Escape") onClose(); };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  useEscapeToClose(onClose);
 
   const query = q.trim().toLowerCase();
   // This festival's own days: Lost Lands runs Wednesday to Sunday, so its day 1

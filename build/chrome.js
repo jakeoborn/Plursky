@@ -1284,14 +1284,22 @@ function FieldMediaRow({
     }
   }, children);
 }
-function useEscapeToClose(onClose) {
+var _escapeStack = [];
+window.addEventListener("keydown", e => {
+  if (e.key === "Escape" && _escapeStack.length) _escapeStack[_escapeStack.length - 1].current();
+});
+function useEscapeToClose(onClose, open = true) {
+  var latest = React.useRef(onClose);
   React.useEffect(() => {
-    var onKey = e => {
-      if (e.key === "Escape") onClose();
+    latest.current = onClose;
+  });
+  React.useEffect(() => {
+    if (!open) return;
+    _escapeStack.push(latest);
+    return () => {
+      _escapeStack.splice(_escapeStack.indexOf(latest), 1);
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  }, [open]);
 }
 function FieldSheet({
   title,

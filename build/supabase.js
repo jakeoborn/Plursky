@@ -1353,7 +1353,8 @@ async function sbExportUserData() {
       });
       return;
     } catch (e) {
-      if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-share]", e.message);
+      if (/cancel|abort/i.test(e?.message || "")) return;
+      console.warn("[plursky-share]", e?.message);
     }
   }
   if (navigator.share && typeof navigator.canShare === "function") {
@@ -1471,7 +1472,7 @@ function AccountCard({
     } = await sbPush(state.saved);
     setSyncing(false);
     setSyncMsg(error === "full" ? "Not saved. This device's storage is full." : error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
-    setTimeout(() => setSyncMsg(""), 2500);
+    setTimeout(() => setSyncMsg(""), error ? 6000 : 2500);
   };
   var summary = !configured ? "NOT CONFIGURED" : sbUser ? React.createElement("span", {
     style: {
@@ -1489,11 +1490,13 @@ function AccountCard({
     }
   }, React.createElement("button", {
     onClick: () => setExpanded(e => !e),
+    "aria-expanded": expanded,
     style: {
       display: "flex",
       alignItems: "center",
       gap: 10,
       width: "100%",
+      minHeight: 44,
       marginBottom: expanded ? 14 : 0,
       background: "transparent",
       border: "none",
@@ -1659,9 +1662,10 @@ function AccountCard({
       disabled: syncing,
       style: {
         flex: 1,
-        background: syncMsg ? "var(--acc)" : "var(--ink)",
-        color: "var(--paper)",
+        background: syncMsg.startsWith("Not") ? "var(--s3)" : syncMsg ? "var(--acc)" : "var(--ink)",
+        color: syncMsg.startsWith("Not") ? "var(--ink)" : syncMsg ? "var(--on-acc)" : "var(--paper)",
         border: "none",
+        minHeight: 44,
         borderRadius: "var(--rad-sm)",
         padding: "10px 14px",
         cursor: "pointer",
@@ -1677,6 +1681,7 @@ function AccountCard({
         background: "transparent",
         border: "1px solid var(--line-2)",
         borderRadius: "var(--rad-sm)",
+        minHeight: 44,
         padding: "10px 14px",
         cursor: "pointer",
         fontFamily: "Geist Mono, monospace",
@@ -1729,6 +1734,7 @@ function AccountCard({
         setDeletePhase("confirming");
         setDeleteErr("");
       },
+      className: "hit",
       style: {
         background: "transparent",
         border: "none",
@@ -1776,6 +1782,7 @@ function AccountCard({
         color: "var(--on-ember)",
         border: "none",
         borderRadius: "var(--rad-sm)",
+        minHeight: 44,
         padding: "9px 12px",
         cursor: deletePhase === "working" ? "default" : "pointer",
         fontFamily: "Geist Mono, monospace",
@@ -1793,6 +1800,7 @@ function AccountCard({
         background: "transparent",
         border: "1px solid var(--line-2)",
         borderRadius: "var(--rad-sm)",
+        minHeight: 44,
         padding: "9px 14px",
         cursor: deletePhase === "working" ? "default" : "pointer",
         fontFamily: "Geist Mono, monospace",
@@ -1817,6 +1825,7 @@ function AccountCard({
       color: "var(--ink)",
       border: "none",
       borderRadius: "var(--rad-sm)",
+      minHeight: 44,
       padding: "11px 14px",
       cursor: appleBusy ? "default" : "pointer",
       display: "flex",
@@ -1869,7 +1878,7 @@ function AccountCard({
     }
   }, appleErr), React.createElement("button", {
     onClick: handleApple,
-    className: "mono",
+    className: "mono hit",
     style: {
       background: "var(--ink)",
       color: "var(--paper)",
@@ -2700,6 +2709,7 @@ function _FriendRows({
         ...state,
         tab: "map"
       }),
+      className: "hit",
       style: {
         background: "transparent",
         border: "1px solid var(--line-2)",
@@ -4153,7 +4163,7 @@ function ReportSheet({
     });
     setBusy(false);
     if (error) {
-      setErr(error);
+      setErr("Not sent. Check your connection and try again.");
       return;
     }
     onSubmitted?.();
@@ -4221,7 +4231,8 @@ function ReportSheet({
       key: r.id,
       onClick: () => setReason(r.id),
       style: {
-        padding: "7px 11px",
+        minHeight: 40,
+        padding: "7px 12px",
         borderRadius: 999,
         background: on ? "var(--ink)" : "var(--paper)",
         color: on ? "var(--paper)" : "var(--ink)",
@@ -4244,22 +4255,21 @@ function ReportSheet({
       background: "var(--paper)",
       border: "1px solid var(--line-2)",
       fontFamily: "Geist",
-      fontSize: 12,
+      fontSize: 16,
       color: "var(--ink)",
       outline: "none",
       resize: "vertical",
       minHeight: 44
     }
   }), err && React.createElement("div", {
-    className: "mono",
+    role: "alert",
     style: {
-      fontSize: 9,
-      letterSpacing: 1,
+      fontSize: 13,
       color: "var(--ember-ink)",
       padding: "4px 8px",
       textAlign: "center"
     }
-  }, "· ", err.toUpperCase(), " ·"), React.createElement("div", {
+  }, err), React.createElement("div", {
     style: {
       display: "flex",
       gap: 6
@@ -4269,6 +4279,7 @@ function ReportSheet({
     disabled: busy,
     style: {
       flex: 1,
+      minHeight: 44,
       padding: "9px 10px",
       borderRadius: 999,
       background: "var(--paper)",
@@ -4285,6 +4296,7 @@ function ReportSheet({
     disabled: busy,
     style: {
       flex: 1,
+      minHeight: 44,
       padding: "9px 10px",
       borderRadius: 999,
       background: busy ? "var(--paper)" : "var(--ember)",
@@ -4317,8 +4329,10 @@ function BlockedManager({
     }
   }, React.createElement("button", {
     onClick: () => setOpen(o => !o),
+    "aria-expanded": open,
     style: {
       width: "100%",
+      minHeight: 44,
       padding: "7px 11px",
       borderRadius: 8,
       background: "var(--paper-2)",
@@ -4369,7 +4383,8 @@ function BlockedManager({
     }, label), React.createElement("button", {
       onClick: () => onUnblock(pid),
       style: {
-        padding: "4px 9px",
+        minHeight: 44,
+        padding: "4px 14px",
         borderRadius: 999,
         background: "transparent",
         color: "var(--ink)",
@@ -4583,6 +4598,7 @@ function CrewChat({
     onClick: () => setMenuMsgId(menuOpen ? null : m.id),
     "aria-label": "Message options",
     title: "Report or block",
+    className: "hit",
     style: {
       background: "transparent",
       border: "none",
@@ -4591,9 +4607,10 @@ function CrewChat({
       color: "var(--muted)",
       cursor: "pointer",
       fontFamily: "inherit",
-      fontSize: 12,
+      fontSize: 16,
       letterSpacing: 1,
-      minHeight: 18,
+      minWidth: 28,
+      minHeight: 24,
       lineHeight: 1
     }
   }, "⋯");
@@ -4617,6 +4634,7 @@ function CrewChat({
       setMenuMsgId(null);
     },
     style: {
+      minHeight: 44,
       padding: "9px 12px",
       borderRadius: 8,
       background: "transparent",
@@ -4639,8 +4657,10 @@ function CrewChat({
     onClick: () => {
       sbBlockPid(m.sender_pid);
       setMenuMsgId(null);
+      window.plurskyToast?.(`${m.sender_name || "Friend"} is blocked. You can undo it under Blocked.`);
     },
     style: {
+      minHeight: 44,
       padding: "9px 12px",
       borderRadius: 8,
       background: "transparent",
@@ -4662,6 +4682,7 @@ function CrewChat({
   }, "🚫"), React.createElement("span", null, "Block ", m.sender_name || "Friend")), React.createElement("button", {
     onClick: () => setMenuMsgId(null),
     style: {
+      minHeight: 44,
       padding: "9px 12px",
       borderRadius: 8,
       background: "transparent",
@@ -4883,10 +4904,12 @@ function CrewChat({
         var onMine = myVote === opt;
         return React.createElement("button", {
           key: opt,
+          "aria-pressed": onMine,
           onClick: () => castVote(parsedPoll.id, opt),
           style: {
             position: "relative",
             overflow: "hidden",
+            minHeight: 44,
             padding: "8px 12px",
             borderRadius: 10,
             background: "var(--paper)",
@@ -5057,7 +5080,7 @@ function CrewChat({
       background: "var(--paper)",
       border: "1px solid var(--line-2)",
       fontFamily: "Geist",
-      fontSize: 13,
+      fontSize: 16,
       color: "var(--ink)",
       outline: "none"
     }
@@ -5079,8 +5102,11 @@ function CrewChat({
     var on = pollStageIds.includes(s.id);
     return React.createElement("button", {
       key: s.id,
+      "aria-pressed": on,
+      "aria-label": s.name,
       onClick: () => togglePollStage(s.id),
       style: {
+        minHeight: 44,
         padding: "6px 4px",
         borderRadius: 8,
         background: on ? s.color : "var(--paper)",
@@ -5105,6 +5131,7 @@ function CrewChat({
     },
     style: {
       flex: 1,
+      minHeight: 44,
       padding: "8px 10px",
       borderRadius: 999,
       background: "var(--paper)",
@@ -5121,6 +5148,7 @@ function CrewChat({
     onClick: sendPoll,
     style: {
       flex: 1,
+      minHeight: 44,
       padding: "8px 10px",
       borderRadius: 999,
       background: pollQ.trim() && pollStageIds.length >= 2 && pollStageIds.length <= 6 ? "var(--ember)" : "var(--paper)",
@@ -5140,8 +5168,11 @@ function CrewChat({
   }, React.createElement("button", {
     onClick: () => setPollOpen(o => !o),
     title: "Create a poll",
-    "aria-label": "Poll",
+    "aria-label": "Create a poll",
+    "aria-expanded": pollOpen,
     style: {
+      minWidth: 44,
+      minHeight: 44,
       padding: "9px 11px",
       borderRadius: 10,
       background: pollOpen ? "var(--ink)" : "var(--paper-2)",
@@ -5170,7 +5201,8 @@ function CrewChat({
       border: "1px solid var(--line-2)",
       borderRadius: 10,
       fontFamily: "inherit",
-      fontSize: 13,
+      fontSize: 16,
+      minWidth: 0,
       color: "var(--ink)",
       outline: "none"
     }
@@ -5178,6 +5210,7 @@ function CrewChat({
     onClick: send,
     disabled: !input.trim() || busy,
     style: {
+      minHeight: 44,
       padding: "9px 14px",
       background: input.trim() && !busy ? "var(--ember)" : "var(--paper-2)",
       color: input.trim() && !busy ? "var(--ink)" : "var(--muted)",
@@ -5213,6 +5246,7 @@ function CrewCard({
   var [codeInput, setCodeInput] = React.useState("");
   var [joining, setJoining] = React.useState(false);
   var [copied, setCopied] = React.useState(false);
+  var [making, setMaking] = React.useState(null);
   var [expanded, setExpanded] = React.useState(() => !!sbCrewJoined() || _crewCardAsked);
   var [expandedPid, setExpandedPid] = React.useState(null);
   var [totemUrl, setTotemUrl] = React.useState(null);
@@ -5484,13 +5518,15 @@ function CrewCard({
       border: "none",
       borderRadius: "var(--rad-sm)",
       fontFamily: "Geist Mono, monospace",
-      fontSize: 13,
+      fontSize: 16,
+      minWidth: 0,
       color: "var(--ink)",
       outline: "none",
       letterSpacing: 3
     }
   }), React.createElement("button", {
     onClick: () => joinCrew(codeInput),
+    disabled: codeInput.trim().length < 4,
     style: {
       minHeight: 44,
       padding: "9px 14px",
@@ -5528,7 +5564,8 @@ function CrewCard({
       color: "var(--paper)",
       display: "flex",
       alignItems: "center",
-      gap: 12
+      flexWrap: "wrap",
+      gap: "8px 12px"
     }
   }, React.createElement("button", {
     onClick: () => totemInputRef.current?.click(),
@@ -5539,13 +5576,13 @@ function CrewCard({
       height: 44,
       borderRadius: 44,
       flexShrink: 0,
-      border: totemUrl ? "2px solid rgba(var(--ink-rgb),0.5)" : "2px dashed rgba(var(--ink-rgb),0.3)",
+      border: totemUrl ? "2px solid var(--paper)" : "2px dashed var(--paper)",
       background: totemUrl ? `url(${totemUrl}) center/cover` : "rgba(var(--ink-rgb),0.08)",
       cursor: "pointer",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
-      color: "var(--text-3)",
+      color: "var(--paper)",
       fontSize: 16,
       padding: 0,
       animation: totemUrl ? "totem-pulse 3s ease-in-out infinite" : "none"
@@ -5563,21 +5600,21 @@ function CrewCard({
     }
   }), React.createElement("div", {
     style: {
-      flex: 1
+      flex: "1 1 8em",
+      minWidth: 0
     }
   }, React.createElement("div", {
     className: "mono",
     style: {
-      fontSize: 8.5,
+      fontSize: 11,
       letterSpacing: 1.2,
-      color: "var(--text-3)",
       marginBottom: 3
     }
-  }, totemUrl ? "YOUR TOTEM · TAP TO CHANGE" : "TAP 📷 TO SET YOUR TOTEM"), React.createElement("div", {
+  }, "CREW CODE"), React.createElement("div", {
     className: "mono",
     style: {
-      fontSize: 28,
-      letterSpacing: 8,
+      fontSize: 24,
+      letterSpacing: 4,
       fontWeight: 700,
       lineHeight: 1
     }
@@ -5601,34 +5638,47 @@ function CrewCard({
       }
       try {
         await navigator.clipboard.writeText(url);
-      } catch {}
+      } catch {
+        window.plurskyToast?.(`Couldn't copy the link. Your crew code is ${code}.`, {
+          error: true
+        });
+        return;
+      }
+      window.plurskyToast?.("Crew link copied");
       setCopied(true);
       setTimeout(() => setCopied(false), 1500);
     },
     style: {
-      background: copied ? "rgba(var(--signal-rgb),0.3)" : "rgba(var(--ink-rgb),0.12)",
+      background: "var(--paper)",
+      minHeight: 44,
+      minWidth: 64,
+      whiteSpace: "nowrap",
+      flexShrink: 0,
       border: "none",
-      borderRadius: 8,
-      padding: "7px 11px",
+      borderRadius: 10,
+      padding: "7px 12px",
       cursor: "pointer",
-      color: copied ? "var(--acc-ink)" : "var(--paper)",
+      color: "var(--ink)",
+      fontWeight: 700,
       fontFamily: "Geist Mono, monospace",
       fontSize: 9,
       letterSpacing: 1.2,
       transition: "all .15s"
     }
-  }, copied ? "✓" : "↗ SHARE"), React.createElement("button", {
+  }, copied ? "✓" : "SHARE"), React.createElement("button", {
     onClick: () => {
       sbCrewLeave();
       setJoined(false);
     },
     style: {
-      background: "rgba(var(--ink-rgb),0.08)",
+      background: "transparent",
       border: "none",
-      borderRadius: 8,
-      padding: "7px 11px",
+      minHeight: 44,
+      flexShrink: 0,
+      padding: "7px 4px",
       cursor: "pointer",
-      color: "var(--text-3)",
+      color: "var(--paper)",
+      textDecoration: "underline",
       fontFamily: "Geist Mono, monospace",
       fontSize: 9,
       letterSpacing: 1.2
@@ -5822,14 +5872,23 @@ function CrewCard({
           if ((state.saved || []).includes(id)) overlapIds.add(id);
         }
       }
-      await window._shareCrewCollage?.({
-        crewNames,
-        avatars: avs,
-        crewArtistIds: [...crewArtistIds],
-        overlapIds: [...overlapIds],
-        format: fmt,
-        totemUrl
-      });
+      setMaking(fmt || "png");
+      try {
+        await window._shareCrewCollage?.({
+          crewNames,
+          avatars: avs,
+          crewArtistIds: [...crewArtistIds],
+          overlapIds: [...overlapIds],
+          format: fmt,
+          totemUrl
+        });
+      } catch {
+        window.plurskyToast?.("Couldn't make it. Try again.", {
+          error: true
+        });
+      } finally {
+        setMaking(null);
+      }
     };
     return React.createElement("div", {
       style: {
@@ -5839,9 +5898,12 @@ function CrewCard({
       }
     }, React.createElement("button", {
       onClick: () => _crewShare(),
+      disabled: !!making,
       style: {
         flex: 1,
+        minHeight: 44,
         padding: "11px",
+        opacity: making ? 0.6 : 1,
         background: "var(--signal)",
         color: "var(--on-signal)",
         border: "none",
@@ -5852,10 +5914,13 @@ function CrewCard({
         letterSpacing: 1.4,
         fontWeight: 700
       }
-    }, "📸 SHARE OUR WEEKEND"), React.createElement("button", {
+    }, making === "png" ? "MAKING IT…" : "📸 SHARE OUR WEEKEND"), React.createElement("button", {
       onClick: () => _crewShare("gif"),
+      disabled: !!making,
       style: {
+        minHeight: 44,
         padding: "11px 14px",
+        opacity: making ? 0.6 : 1,
         background: "var(--signal)",
         color: "var(--on-signal)",
         border: "none",
@@ -5866,7 +5931,7 @@ function CrewCard({
         letterSpacing: 1.4,
         fontWeight: 700
       }
-    }, "🎬 GIF"));
+    }, making === "gif" ? "MAKING IT…" : "🎬 GIF"));
   })(), others.length > 0 && React.createElement("div", {
     style: {
       display: "flex",
@@ -5879,6 +5944,7 @@ function CrewCard({
     onClick: () => window._shareCrewComparison?.(myName, state, m.name || "Friend", m.artistIds || []),
     className: "mono",
     style: {
+      minHeight: 44,
       padding: "8px 11px",
       background: "rgba(var(--signal-rgb),0.08)",
       color: "var(--ink)",

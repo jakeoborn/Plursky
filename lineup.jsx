@@ -80,7 +80,10 @@ async function exportSavedSetsICS(savedIds) {
       });
       await capShare.share({ title: `My ${FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name} schedule`, files: [dataUrl] });
       return;
-    } catch (e) { if (e?.message && !/cancel|abort/i.test(e.message)) console.warn("[plursky-ics]", e.message); }
+    } catch (e) {
+      if (/cancel|abort/i.test(e?.message || "")) return; // closed: no second sheet, no download
+      console.warn("[plursky-ics]", e?.message);
+    }
   }
 
   const shareFile = new File([blob], fileName, { type: "text/plain" });
@@ -2051,6 +2054,7 @@ function _schedSlotText(slot, cfg) {
   return `${wk}${d ? d.short : `DAY ${slot.day}`} · ${slot.start ? fmt12(slot.start) : "time TBA"} · ${st ? st.name : "stage TBA"}`;
 }
 function ScheduleReviewSheet({ saved, onClose }) {
+  useEscapeToClose(onClose);
   const cfg = FESTIVAL_CONFIG, fid = cfg.id;
   const { perm } = useNotifications();
   const [st, setSt] = React.useState({ phase: "checking" });
@@ -3640,7 +3644,7 @@ function ShareLineupButton({ state, weekend }) {
     if (next && btnRef.current) { const r = btnRef.current.getBoundingClientRect(); setAnchor({ top: r.bottom + 6, left: r.left, right: window.innerWidth - r.right }); }
     return next;
   });
-  useEscapeToClose(() => _setOpen(false));
+  useEscapeToClose(() => _setOpen(false), open);
   const [linkOpen, setLinkOpen] = React.useState(false);
   const [cardOpen, setCardOpen] = React.useState(false);
   const [busy, setBusy] = React.useState(false);

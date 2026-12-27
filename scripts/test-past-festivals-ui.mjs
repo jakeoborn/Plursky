@@ -147,6 +147,7 @@ try {
     ok(broken.length === 0, `a passport stamp breaks a festival name inside a word: ${broken.join(", ")}`);
     ok(await page.locator('[data-career="empty"]').getByText("A sample. Yours fills in from your own photos.", { exact: true }).count() === 1, "the sample passport is not captioned as a sample");
     ok(await page.locator('[data-career="empty"] button.hist-stamp, [data-career="empty"] [data-career-year]').count() === 0, "a sample stamp reads as one of the user's years");
+    ok(await page.locator("a[data-birthday]").getAttribute("href") === "/birthday/", "the way into Who played on your birthday? is missing");
     ok(await page.locator("a[data-saw-first]").getAttribute("href") === "/first/", "with no career, the way into Who did you see first? is not the plain page");
     ok(await page.locator(".hist-tile.is-mine").count() === 0, "a tile says you were there with no career");
     // search narrows the grid to matching festivals, and clears back to all

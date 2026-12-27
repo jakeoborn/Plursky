@@ -2610,7 +2610,7 @@ function MapScreen({
   }, [compassStatus]);
   useEscapeToClose(() => {
     if (moreOpen) setMoreOpen(false);else if (menuOpen) setMenuOpen(false);else if (meetMode) clearMeet();
-  });
+  }, !!(moreOpen || menuOpen || meetMode));
   var enableCompass = React.useCallback(async () => {
     if (typeof DeviceOrientationEvent === "undefined") {
       setCompassStatus("unavailable");
@@ -2790,6 +2790,17 @@ function MapScreen({
       };
     }).filter(Boolean);
   }, [crewSnap, myPresId]);
+  var openCrewChat = f => setChatFriend({
+    id: f.id,
+    presId: f.id,
+    dm: f.dm,
+    name: f.name,
+    avatarTone: f.color,
+    x: f.x,
+    y: f.y,
+    stageId: f.stageId,
+    ts: f.ts
+  });
   var crewCluster = React.useMemo(() => {
     if (!crewFriends.length) return null;
     var byStage = {};
@@ -2813,6 +2824,8 @@ function MapScreen({
     }
     return best;
   }, [crewFriends]);
+  var clusterSig = crewCluster ? `${crewCluster.stage.id}:${crewCluster.members.length}` : null;
+  var crewBanner = !!(rallyStage || meetMode || crewCluster && clusterSig !== clusterDismissed);
   React.useEffect(() => {
     try {
       if (shareState) localStorage.setItem("plursky_share_state", JSON.stringify(shareState));else localStorage.removeItem("plursky_share_state");
@@ -3027,7 +3040,7 @@ function MapScreen({
   }, React.createElement("div", {
     style: {
       position: "absolute",
-      top: 12,
+      top: crewBanner ? "calc(64px + env(safe-area-inset-top, 0px))" : 12,
       right: 10,
       zIndex: 4,
       display: "flex",
@@ -3728,15 +3741,17 @@ function MapScreen({
         style: {
           position: "relative",
           flexShrink: 0,
-          width: 22,
-          height: 22,
-          borderRadius: 22,
+          width: 36,
+          height: 36,
+          borderRadius: 36,
           background: f.avatarTone,
           border: "1.5px solid var(--ink)",
           padding: 0,
-          cursor: "pointer"
+          cursor: "pointer",
+          color: "rgb(var(--shade-rgb))",
+          font: "650 14px/1 var(--f-ui)"
         }
-      }, unread > 0 && React.createElement("span", {
+      }, (f.name || "?")[0].toUpperCase(), unread > 0 && React.createElement("span", {
         style: {
           position: "absolute",
           top: -3,
@@ -3750,44 +3765,21 @@ function MapScreen({
       }));
     }), crewFriends.map(f => React.createElement("button", {
       key: f.id,
-      onClick: () => setChatFriend({
-        id: f.id,
-        presId: f.id,
-        dm: f.dm,
-        name: f.name,
-        avatarTone: f.color,
-        x: f.x,
-        y: f.y
-      }),
+      onClick: () => openCrewChat(f),
       "aria-label": `Chat with ${f.name}`,
       style: {
         flexShrink: 0,
-        width: 22,
-        height: 22,
-        borderRadius: 22,
+        width: 36,
+        height: 36,
+        borderRadius: 36,
         background: `${f.color}44`,
         border: `1.5px solid ${f.color}`,
         padding: 0,
         cursor: "pointer",
-        position: "relative"
+        color: "var(--ink)",
+        font: "650 14px/1 var(--f-ui)"
       }
-    }, React.createElement("span", {
-      style: {
-        position: "absolute",
-        inset: 0,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center"
-      }
-    }, React.createElement("span", {
-      style: {
-        width: 6,
-        height: 6,
-        borderRadius: 6,
-        background: f.color,
-        animation: "pulse 1.6s infinite"
-      }
-    }))))), React.createElement("button", {
+    }, (f.name || "?")[0].toUpperCase()))), React.createElement("button", {
       onClick: () => setMoreOpen(o => !o),
       "aria-label": "More options",
       "aria-pressed": moreOpen,
@@ -4222,21 +4214,14 @@ function MapScreen({
       var age = minsAgo == null ? "" : minsAgo < 1 ? " · now" : ` · ${minsAgo}m`;
       return React.createElement("button", {
         key: f.id,
-        onClick: () => setChatFriend({
-          id: f.id,
-          presId: f.id,
-          dm: f.dm,
-          name: f.name,
-          avatarTone: f.color,
-          x: f.x,
-          y: f.y
-        }),
+        onClick: () => openCrewChat(f),
         style: {
           flexShrink: 0,
           display: "flex",
           alignItems: "center",
           gap: 5,
-          padding: "3px 8px 3px 5px",
+          minHeight: 36,
+          padding: "3px 10px 3px 8px",
           borderRadius: 999,
           background: `${f.color}22`,
           border: `1px solid ${f.color}`,
@@ -4398,11 +4383,11 @@ function MapScreen({
     onClick: clearMeet,
     className: "hit",
     style: {
-      background: "rgba(var(--ink-rgb),0.2)",
-      border: "none",
+      background: "transparent",
+      border: "1px solid currentColor",
       borderRadius: 999,
       padding: "5px 12px",
-      color: "var(--ink)",
+      color: "inherit",
       cursor: "pointer",
       fontFamily: "Geist Mono, monospace",
       fontSize: 9,
@@ -4467,7 +4452,7 @@ function MapScreen({
       });
       setIncomingRally(null);
     },
-    className: "mono",
+    className: "mono hit",
     style: {
       background: "var(--ink)",
       color: "var(--on-ink-accent)",
@@ -4486,6 +4471,7 @@ function MapScreen({
       setIncomingRally(null);
     },
     "aria-label": "Dismiss",
+    className: "hit",
     style: {
       background: "rgba(var(--shade-rgb),0.2)",
       color: "var(--on-signal)",
@@ -4499,7 +4485,7 @@ function MapScreen({
     }
   }, "✕")), (() => {
     if (!crewCluster || meetMode || rallyStage) return null;
-    var sig = `${crewCluster.stage.id}:${crewCluster.members.length}`;
+    var sig = clusterSig;
     if (sig === clusterDismissed) return null;
     var headOver = () => {
       setMeetMode(true);
@@ -4576,7 +4562,7 @@ function MapScreen({
       }
     }, crewCluster.members.length, " of your crew at ", crewCluster.stage.name)), React.createElement("button", {
       onClick: headOver,
-      className: "mono",
+      className: "mono hit",
       style: {
         background: "var(--ink)",
         color: "var(--on-ink-accent)",
@@ -4910,6 +4896,13 @@ function MapScreen({
       setMeetMode(true);
       setMeetGroup([chatFriend.id]);
       var f = friends.find(fr => fr.id === chatFriend.id);
+      var at = !f && chatFriend.stageId ? STAGES.find(st => st.id === chatFriend.stageId) : null;
+      if (at) setMeet({
+        x: at.x,
+        y: at.y,
+        label: at.name,
+        stageId: at.id
+      });
       if (f) setMeet({
         x: (avatar.x + f.x) / 2,
         y: (avatar.y + f.y) / 2,
@@ -5791,6 +5784,7 @@ function _packFmtWhen(ms) {
 function OfflinePacksSheet({
   onClose
 }) {
+  useEscapeToClose(onClose);
   var [packs, setPacks] = React.useState(_packMirror);
   var [, tick] = React.useReducer(x => x + 1, 0);
   var [live, setLive] = React.useState({});
@@ -9762,13 +9756,7 @@ function StageNavBar({
   onStop
 }) {
   var eta = walkMinsLabel(walk);
-  React.useEffect(() => {
-    var onKey = e => {
-      if (e.key === "Escape") onStop();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onStop]);
+  useEscapeToClose(onStop);
   return React.createElement("div", {
     style: {
       background: "var(--s1)",
@@ -9913,7 +9901,7 @@ function BottomSheet({
     }));
     var knownEtas = [youMins, ...fEtas.map(e => e.mins)].filter(m => m != null);
     var eta = knownEtas.length ? Math.max(...knownEtas) : null;
-    var title = groupFriends.length === 0 ? "Pinned spot" : groupFriends.length === 1 ? `You + ${groupFriends[0].name}` : `Group · ${groupFriends.length + 1} people`;
+    var title = groupFriends.length === 0 ? meetTarget.stageId || meetTarget.isAmenity ? meetTarget.label : "Pinned spot" : groupFriends.length === 1 ? `You + ${groupFriends[0].name}` : `Group · ${groupFriends.length + 1} people`;
     var routingLabel = !avatar?.live ? "ROUTE PREVIEW" : "YOUR LOCATION LIVE";
     return React.createElement("div", {
       style: {
@@ -9999,7 +9987,7 @@ function BottomSheet({
       }
     }, youMins == null ? React.createElement("span", {
       className: "duo-data-s duo-ink2"
-    }, "Unsurveyed") : React.createElement(React.Fragment, null, youMins, " ", React.createElement("span", {
+    }, "No estimate here") : React.createElement(React.Fragment, null, youMins, " ", React.createElement("span", {
       style: {
         fontSize: 11
       }
@@ -10021,11 +10009,13 @@ function BottomSheet({
         fontSize: 22,
         marginTop: 4
       }
-    }, mins, " ", React.createElement("span", {
+    }, mins == null ? React.createElement("span", {
+      className: "duo-data-s duo-ink2"
+    }, "No estimate here") : React.createElement(React.Fragment, null, mins, " ", React.createElement("span", {
       style: {
         fontSize: 11
       }
-    }, "min"))))));
+    }, "min")))))));
   }
   if (!stage) return null;
   return React.createElement(StageLineupSheet, {
@@ -10182,13 +10172,7 @@ function StageLineupSheet({
   var totalAcrossDays = activeLineup().filter(a => a.stage === stage.id).length;
   var heroInk = _inkOn(stage.color);
   var closer = sets.filter(a => a.start && !(typeof setTimesUnconfirmed === "function" && setTimesUnconfirmed(a))).sort((a, b) => toSlot(b.start) * 60 + parseInt(b.start.split(":")[1] || 0) - (toSlot(a.start) * 60 + parseInt(a.start.split(":")[1] || 0)))[0] || null;
-  React.useEffect(() => {
-    var onKey = e => {
-      if (e.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  useEscapeToClose(onClose);
   var cellNote = t => t == null ? null : String(t).charAt(0) + String(t).slice(1).toLowerCase();
   return React.createElement("div", {
     style: {
@@ -10759,9 +10743,12 @@ function MessageDrawer({
   React.useEffect(() => {
     if (scrollerRef.current) scrollerRef.current.scrollTop = scrollerRef.current.scrollHeight;
   }, [thread, typing]);
-  var friendStage = STAGES.find(s => s.id === friendStatus(friend.id)?.stage);
-  var status = friendStatus(friend.id);
-  var statusAge = status ? Math.round((Date.now() - status.ts) / 60000) : null;
+  var status = friend.stageId ? {
+    stage: friend.stageId,
+    ts: friend.ts
+  } : friendStatus(friend.id);
+  var friendStage = STAGES.find(s => s.id === status?.stage);
+  var statusAge = status?.ts ? Math.round((Date.now() - status.ts) / 60000) : 0;
   var send = async text => {
     var trimmed = text.trim();
     if (!trimmed) return;
@@ -10824,11 +10811,18 @@ function MessageDrawer({
           title: `to ${friend.name}`
         });
         return;
-      } catch {}
+      } catch (e) {
+        if (e?.name === "AbortError") return;
+      }
     }
     try {
       await navigator.clipboard.writeText(text);
-    } catch {}
+      window.plurskyToast?.("Message copied. Paste it into a text.");
+    } catch {
+      window.plurskyToast?.("Couldn't copy the message.", {
+        error: true
+      });
+    }
   };
   var fmtTime = ts => {
     var d = new Date(ts);
@@ -10880,7 +10874,7 @@ function MessageDrawer({
       height: 42,
       borderRadius: 42,
       background: friend.avatarTone,
-      color: "var(--paper)",
+      color: "rgb(var(--shade-rgb))",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -10923,14 +10917,10 @@ function MessageDrawer({
       alignItems: "center",
       gap: 6
     }
-  }, friendStage ? `${friendStage.name} · ${statusAge}m AGO` : "STATUS UNKNOWN", isRealDM && React.createElement("span", {
-    style: {
-      color: "var(--success)",
-      letterSpacing: 1
-    }
-  }, "● LIVE"))), React.createElement("button", {
+  }, friendStage ? `${friendStage.name} · ${statusAge < 1 ? "just now" : `${statusAge}m ago`}` : "Stage not shared")), React.createElement("button", {
     onClick: onSwitchToMeet,
     title: "Meet here",
+    className: "hit",
     style: {
       background: "transparent",
       border: "1px solid var(--line-2)",
@@ -10945,7 +10935,8 @@ function MessageDrawer({
     }
   }, "📍 MEET"), React.createElement("button", {
     onClick: sendNativeSMS,
-    title: "Open in Messages",
+    title: "Share where you are",
+    className: "hit",
     style: {
       background: "transparent",
       border: "1px solid var(--line-2)",
@@ -10961,6 +10952,7 @@ function MessageDrawer({
   }, "SMS"), React.createElement("button", {
     onClick: onClose,
     "aria-label": "Close",
+    className: "hit",
     style: {
       background: "transparent",
       border: "none",
@@ -11100,7 +11092,8 @@ function MessageDrawer({
     }
   }, (() => {
     var myStage = avatarStage ? STAGES.find(s => s.id === avatarStage) : null;
-    var friendStage = friend?.stage ? STAGES.find(s => s.id === friend.stage) : null;
+    var at = friend?.stage || friend?.stageId;
+    var friendStage = at ? STAGES.find(s => s.id === at) : null;
     var nextSavedSet = saved && saved.length ? findNextSavedSet(saved) : null;
     var smart = buildSmartReplies({
       myStage,
@@ -11159,7 +11152,8 @@ function MessageDrawer({
       background: "var(--paper-2)",
       border: "1px solid var(--line)",
       fontFamily: "Geist, sans-serif",
-      fontSize: 14,
+      fontSize: 16,
+      minWidth: 0,
       color: "var(--ink)",
       outline: "none"
     }
@@ -11168,9 +11162,10 @@ function MessageDrawer({
     disabled: !draft.trim(),
     "aria-label": "Send message",
     style: {
-      width: 38,
-      height: 38,
-      borderRadius: 38,
+      width: 44,
+      height: 44,
+      borderRadius: 44,
+      flexShrink: 0,
       background: draft.trim() ? "var(--ember)" : "var(--line-2)",
       color: "var(--ink)",
       border: "none",

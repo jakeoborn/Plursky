@@ -3973,9 +3973,9 @@ function MomentLightbox({
       window.plurskyHaptic?.("MEDIUM");
     } catch {}
   };
+  useEscapeToClose(onClose);
   React.useEffect(() => {
     var onKey = e => {
-      if (e.key === "Escape") onClose();
       if (e.key === "ArrowRight" && index < moments.length - 1) onIndexChange(index + 1);
       if (e.key === "ArrowLeft" && index > 0) onIndexChange(index - 1);
     };
@@ -6446,6 +6446,7 @@ function _ReviewPicker({
   onClose,
   onApply
 }) {
+  useEscapeToClose(onClose);
   var first = moments[0];
   var {
     fid,
@@ -6665,6 +6666,7 @@ function ImportReview({
   onPatch,
   onMove
 }) {
+  useEscapeToClose(onClose);
   var byId = React.useMemo(() => {
     var m = {};
     for (var night of Object.keys(moments || {})) {
@@ -7392,9 +7394,9 @@ function MemoryReel({
       cancelAnimationFrame(raf);
     };
   }, [idx, ended, dur]);
+  useEscapeToClose(onClose);
   React.useEffect(() => {
     var onKey = e => {
-      if (e.key === "Escape") onClose();
       if (e.key === "ArrowRight") advanceRef.current();
       if (e.key === "ArrowLeft") setIdx(i => Math.max(0, i - 1));
     };
@@ -15097,6 +15099,7 @@ function PlusSheet({
   feature,
   onClose
 }) {
+  useEscapeToClose(onClose);
   var stop = e => e.stopPropagation();
   var [step, setStep] = React.useState("benefits");
   var payoff = React.useMemo(() => _payoffMoments(), []);
@@ -19144,6 +19147,7 @@ function LiveCheckinSheet({
   onSave,
   onCancel
 }) {
+  useEscapeToClose(onCancel);
   var {
     cfg,
     res,
