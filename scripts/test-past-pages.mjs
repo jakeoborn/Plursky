@@ -132,6 +132,34 @@ for (const [edition, key, billedName] of [
   check(links.length === 2, 'edc-thailand-2025: verified Lisitsyn links in both schedule and lineup');
 }
 
+// An act links to the artist its billing is filed under: a page that says it
+// played this edition, never one that only shares the letters of its name.
+{
+  const careers = JSON.parse(readFileSync(join(ROOT, 'data/artists/careers.json'), 'utf8')).artists;
+  const played = new Map();   // billing id -> artist keys
+  for (const [k, a] of Object.entries(careers)) for (const [id] of a.b) (played.get(id) || played.set(id, new Set()).get(id)).add(k);
+  const wrongLinks = (id, html) => {
+    const ed = H(`editions/${id}.json`), byName = new Map();
+    const add = (name, ids) => { for (const b of ids) for (const k of played.get(b) || []) (byName.get(name) || byName.set(name, new Set()).get(name)).add(k); };
+    const names = new Map(ed.artists.map(a => [a.id, a.name]));
+    for (const a of ed.artists) add(a.name, [a.id]);
+    for (const s of ed.sets) add(names.get(s.artistId), [s.id]);
+    const out = [];
+    for (const [, key, text] of html.matchAll(/<a href="\/artists\/([^"/]+)\/">([^<]*)<\/a>/g)) {
+      const known = byName.get(unesc(text));
+      if (known && !known.has(decodeURIComponent(key))) out.push(`${unesc(text)} -> ${key}`);
+    }
+    return out;
+  };
+  const pageOf = id => readFileSync(join(ROOT, 'past', id, 'index.html'), 'utf8');
+  for (const id of want) if (dirs.has(id)) { const w = wrongLinks(id, pageOf(id)); check(!w.length, `past/${id}/ links another artist's page: ${w.slice(0, 5).join(', ')}`); }
+  const mv = pageOf('movement-2018');
+  check(mv.includes('Ø [Phase]') && !mv.includes('href="/artists/phase/"'), 'movement-2018: Ø [Phase] links the other act called Phase');
+  check(pageOf('movement-2017').includes('<a href="/artists/hazmat/">Hazmat (Live)</a>'), 'movement-2017: "Hazmat (Live)" does not link Hazmat')
+  check(pageOf('portola-2024').includes('<a href="/artists/barry-can-t-swim/">Barry Can\'t Swim (Live)</a>'), 'portola-2024: "Barry Can\'t Swim (Live)" does not link Barry Can\'t Swim');
+  check(wrongLinks('movement-2018', mv.replace('Ø [Phase]', '<a href="/artists/phase/">Ø [Phase]</a>')).length === 1, 'control: a link to the wrong Phase was not caught');
+}
+
 // The index links every edition: a page when it has one, the app otherwise.
 const index = readFileSync(join(ROOT, 'past/index.html'), 'utf8');
 // Each festival's tile shows its own photo when we hold one, and says who took it.

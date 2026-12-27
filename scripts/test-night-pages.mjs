@@ -25,7 +25,7 @@ const BASE = `http://127.0.0.1:${server.address().port}`;
 const PAGES = [
   ['/welcome/', 'night-dusk'], ['/artists/', 'night-booth'], ['/artists/lyny/', 'night-booth'], ['/artists/martin-garrix/', 'night-booth'], ['/artists/sara-landry/', 'night-booth'], ['/artists/above-and-beyond/', 'night-booth'], ['/genres/', 'night-speakers'], ['/genres/house/', 'night-speakers'],
   ['/past/', 'night-morning'], ['/past/acl-2015/', 'night-morning'], ['/past/tomorrowland-2015/', 'night-morning'], ['/no-such-page/', 'night-fog'], ['/plan.html', 'night-peak'], ['/share.html', 'night-fog'],
-  ['/first/', 'night-dusk'], ['/first/#p=edc-las-vegas-2011', 'night-dusk'],
+  ['/first/', 'night-dusk'], ['/first/#p=edc-las-vegas-2011', 'night-dusk'], ['/birthday/#0805', 'night-peak'],
   ['/privacy.html', null], ['/about.html', null], ['/terms.html', null], ['/f/edc-orlando-2026/', null], ['/f/tomorrowland-2027/', null],
   ['/plan.html#long', 'night-peak'], ['/index.html?tab=memories', 'night-prints'],
 ];
@@ -127,7 +127,7 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
   const page = await ctx.newPage();
   for (const [url, max] of [['/welcome/', 7000], ['/artists/tiesto/', 9000], ['/artists/fisher/', 8000],
-    ['/first/', 2800], ['/f/', 7500], ['/f/edc-lv-2026/', 11000], ['/f/summerfest-2026/', 11500], ['/past/', 6500], ['/past/tomorrowland-2024/', 6000], ['/past/edc-las-vegas-2018/', 5500]]) {
+    ['/first/', 2800], ['/birthday/#0805', 4200], ['/f/', 7500], ['/f/edc-lv-2026/', 11000], ['/f/summerfest-2026/', 11500], ['/past/', 6500], ['/past/tomorrowland-2024/', 6000], ['/past/edc-las-vegas-2018/', 5500]]) {
     await page.goto(BASE + url, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
     const tall = await page.evaluate(() => document.documentElement.scrollHeight);

@@ -19,6 +19,13 @@
   var LETTERS = { "¥": "Y", "Ø": "O", "ø": "o", "Æ": "AE", "æ": "ae", "Œ": "OE", "œ": "oe", "ß": "ss", "Ł": "L", "ł": "l", "Đ": "D", "đ": "d", "Þ": "Th", "þ": "th", "Ð": "D", "ð": "d" };
   var SET_TAG = /^(?:.*\bset|sunrise|sunset|live|hybrid|in the round|unmasked)$/i;
   var PEOPLE_IN_PARENS = /\s[x×+]\s|\sb[23]b\s|,|\s&\s/i;
+  var PRESENTS_A_SET = /^(.*?\S)\s+(?:presents?|pres\.?)\s*:?\s+((?:hybrid )?live(?:\/dj set| band)?|(?:[^\s:]+ ){1,4}set)$/i;
+  var BARE_SET = /^(.*?[^\s&])\s+(dj[ -]?set|(?:detox|throwback|trap|dnb|d&b|hybrid|hardstyle|melodic|disco|club|extended|classics|downtempo|old school) set)$/i;
+  var BARE_LIVE = /^(.*?\S)\s+((?:hybrid )?live(?: set| band)?)$/i;
+  // "Live" is part of these names (AMP Live), or ends a phrase ("Circle of Live").
+  var NAMED_LIVE = /^(?:amp|metro)$|\b(?:dpr|of|long|we|to|the|and|new)$/i;
+  // A show, a pairing or a title before "live" stays whole: the parser or a ruling reads it.
+  var MORE_THAN_A_NAME = /[:+|"'‘’“”]|\s[-–—x×]\s|\b(?:presents?|pres|feat|ft|b[23]b)\b/i;
   // One act, two names: the key a new or other spelling is filed under. An act
   // keeps the key it was first recorded with, so its page, photo, career and
   // saved tags all carry over. The source for each is in the display entry of
@@ -37,8 +44,6 @@
   }
   function splitSetTag(printed) {
     var name = String(printed).trim();
-    // EDC Thailand 2026 prints this exact billed set without delimiters.
-    if (name === "Showtek Hardstyle Set") return { name: "Showtek", setTag: "Hardstyle Set", paren: null };
     // A set tag the page marks with square brackets or stars ("Noisecontrollers
     // [LIVE]", "Ophidian *BLACKBOX SET*") is lifted like a bracketed one; any
     // other such mark stays part of the name ("A*S*Y*S*", "MARLO [TECH ENERGY]").
@@ -49,7 +54,14 @@
     var d = name.match(/^(.*\S)\s+[-–—]\s+([^-–—()]+)$/);
     if (d && SET_TAG.test(d[2].trim())) return { name: d[1].trim(), setTag: d[2].trim(), paren: null };
     var m = name.match(/^(.*?)\s*\(([^()]*)\)\s*$/);
-    if (!m) return { name: name, setTag: null, paren: null };
+    if (!m) {
+      // A set described with no marks round it: "Madeon presents: Live" and
+      // "SBTRKT DJ SET" are the act and a kind of set, never an act called "Live".
+      var p = name.match(PRESENTS_A_SET) || name.match(BARE_SET);
+      if (!p) { p = name.match(BARE_LIVE); if (p && (NAMED_LIVE.test(p[1]) || MORE_THAN_A_NAME.test(p[1]))) p = null; }
+      if (p) return { name: p[1].trim(), setTag: p[2].trim(), paren: null };
+      return { name: name, setTag: null, paren: null };
+    }
     var inner = m[2].trim();
     if (SET_TAG.test(inner) && !PEOPLE_IN_PARENS.test(inner)) return { name: m[1].trim(), setTag: inner, paren: null };
     return { name: name, setTag: null, paren: PEOPLE_IN_PARENS.test(inner) ? "people" : "unknown" };

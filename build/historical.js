@@ -754,6 +754,21 @@ function _HistSawFirst({
     className: "np-mono"
   }, ids.length ? `Artists you caught early · ${ids.length === 1 ? "your year is" : `your ${ids.length} years are`} picked` : "Pick your festivals, see who you caught early")), React.createElement("span", {
     "aria-hidden": "true"
+  }, "→")), React.createElement("a", {
+    "data-birthday": true,
+    className: "hist-orow",
+    href: `${native ? "https://plursky.com" : ""}/birthday/`,
+    ...(native ? {
+      target: "_blank",
+      rel: "noopener"
+    } : {}),
+    style: {
+      textDecoration: "none"
+    }
+  }, React.createElement("span", null, React.createElement("b", null, "Who played on your birthday?"), React.createElement("span", {
+    className: "np-mono"
+  }, "Pick a date, see who closed the stages")), React.createElement("span", {
+    "aria-hidden": "true"
   }, "→")));
 }
 var _histYearsFlipped = new Set();

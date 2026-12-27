@@ -57,6 +57,9 @@ const out = build();
   const { registry, billings, review, excluded, counts } = out;
   check(counts.billings + counts.excluded === counts.rows, `orphans: ${counts.rows} rows, ${counts.billings} billings + ${counts.excluded} excluded`);
   check(new Set(billings.map(b => b.id)).size === billings.length, 'billing ids are not unique');
+  // TALK (Lollapalooza 2023) is a rock artist, not a talk: a name that reads
+  // like a programme item is only dropped when the billing shows it is one.
+  check(billings.some(b => b.festivalId === 'lollapalooza-2023' && b.act === 'talk'), 'TALK, a rock artist, was dropped as if it were a talk');
   check(counts.rows >= 3700, `control: only ${counts.rows} rows read (the scan broke?)`);
   const regKeys = new Set(registry.map(r => r.key));
   const missing = billings.flatMap(b => b.performers.map(p => p.key)).filter(k => !regKeys.has(k));
@@ -73,6 +76,13 @@ const out = build();
   check(cs && cs.name === 'Chris Stassy' && cs.was === 'Chris Stussy' && !('was' in fc), `renamed act: ${JSON.stringify(cs && { name: cs.name, was: cs.was })}`);
   check(JSON.parse(readFileSync('data/artists/directory.json', 'utf8')).artists.find(a => a.k === 'chris-stussy')?.w === 'Chris Stussy', 'the directory row carries no old name for a renamed act');
   // One key for every door: the photo and career lookups in the app call artistKey on whatever name is shown.
+  // "X presents: Live" is X playing live, not an act called Live; words that are
+  // part of a name stay in it.
+  for (const [printed, key] of [['Madeon presents: Live', 'madeon'], ['SBTRKT DJ SET', 'sbtrkt'], ['BICEP LIVE', 'bicep'], ['Excision presents: Detox Set', 'excision'],
+    ['Circle of Live', 'circle-of-live'], ['AMP Live', 'amp-live'], ['Hazmat Live', 'hazmat'], ['The Summer Set', 'the-summer-set']]) {
+    const p = parseBilling(printed);
+    check(same(p.performers.map(x => x.key), [key]) && !!p.setTag === !printed.toLowerCase().endsWith(key.split('-').join(' ')), `"${printed}" is filed as ${JSON.stringify(p)}, not ${key}`);
+  }
   const K = globalThis.PlurskyArtistKey, photos = JSON.parse(readFileSync('data/artist-photos/ledger.json', 'utf8'));
   for (const [now, was] of [['Chris Stassy', 'Chris Stussy'], ['CHRIS STASSY (live)', 'Chris Stussy'], ['BRUTALISMUS3000', 'Brutalismus 3000']]) {
     const k = K.artistKey(now);
@@ -376,6 +386,9 @@ const out = build();
     check(stale.length === 0, `stale RULING_SRC_UNVERIFIED entries (now cited, or gone): ${stale.join(', ')}`);
     check(uncited.length >= 1 || RULING_SRC_UNVERIFIED.size === 0, 'control: the per-row source check read no rows');
   }
+  // The one act called Live is the band billed "LIVE" and "LĪVE".
+  check(billings.filter(b => b.performers.some(x => x.key === 'live')).every(b => /^L[iIīĪ]VE$/i.test(b.printed)), 'a set printed as something else is filed under the band Live');
+  for (const k of ['dj-set', 'vip-happy-hour', 'bicep-live']) check(!registry.some(r => r.key === k), `"${k}" is filed as an artist`);
   const ids = new Set(review.map(r => r.id)), printed = new Set(review.map(r => r.printed));
   for (const o of ov.pending || []) check(o.key ? ids.has(`key:${o.key}`) : printed.has(o.printed), `stale pending entry: ${o.key || o.printed}`);
   const by = t => billings.find(b => b.printed === t);

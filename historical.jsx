@@ -529,7 +529,7 @@ function _HistCareer({ career, scanNative, open }) {
   );
 }
 
-// The way into plursky.com/first/ ("Who did you see first?"), with the years in
+// The ways into plursky.com/birthday/ and /first/ ("Who did you see first?"), the latter with the years in
 // the career already picked. The years ride after the #, which a browser never
 // sends to a server. In the app it opens in the browser, like a festival page.
 function _HistSawFirst({ editions, mine }) {
@@ -542,6 +542,10 @@ function _HistSawFirst({ editions, mine }) {
         <span><b>Who did you see first?</b><span className="np-mono">{ids.length
           ? `Artists you caught early · ${ids.length === 1 ? "your year is" : `your ${ids.length} years are`} picked`
           : "Pick your festivals, see who you caught early"}</span></span>
+        <span aria-hidden="true">→</span>
+      </a>
+      <a data-birthday className="hist-orow" href={`${native ? "https://plursky.com" : ""}/birthday/`} {...(native ? { target: "_blank", rel: "noopener" } : {})} style={{ textDecoration: "none" }}>
+        <span><b>Who played on your birthday?</b><span className="np-mono">Pick a date, see who closed the stages</span></span>
         <span aria-hidden="true">→</span>
       </a>
     </section>
