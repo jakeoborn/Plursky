@@ -16,9 +16,11 @@ function SpotifyScreen({ state, setState }) {
 
   React.useEffect(() => {
     if (!connected) { setSpotifyArtists([]); setScanProgress(""); return; }
+    const epoch = _spotifyEpoch;
     fetchSpotifyTopArtists((msg) => setScanProgress(msg)).then(artists => {
+      if (epoch !== _spotifyEpoch) return;   // disconnected while the scan ran
       setScanProgress("");
-      if (artists === null) { setState({ ...state, spotifyConnected: false }); }
+      if (artists === null) { setState(s => ({ ...s, spotifyConnected: false })); }
       else {
         setSpotifyArtists(artists);
         try {

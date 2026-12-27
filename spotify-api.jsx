@@ -874,7 +874,11 @@ function startSpotifyAuth() {
 const _SPOTIFY_DATA_KEYS = ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_profile",
   "spotify_auth_scopes", "spotify_matched_ids_v1", "spotify_matched_v1", "spotify_top_artists_v1",
   "spotify_artist_data_v1", "preview_urls_v1"];
+// Goes up at each disconnect. A request that was already out checks it before it
+// saves, so a late answer can't put deleted data back.
+let _spotifyEpoch = 0;
 function disconnectSpotify(setState) {
+  _spotifyEpoch++;
   // Keep spotify_pkce_verifier — startSpotifyAuth() may be called immediately
   // after disconnect (reconnect flow) and still needs the pre-warmed verifier.
   // callback.html removes it after a successful token exchange.
@@ -902,6 +906,7 @@ async function getValidToken() {
   if (token && expires && Date.now() < parseInt(expires) - 60000) return token;
   const refreshToken = localStorage.getItem("spotify_refresh_token");
   if (!refreshToken) return null;
+  const epoch = _spotifyEpoch;
   try {
     const res = await fetch("https://accounts.spotify.com/api/token", {
       method: "POST",
@@ -914,7 +919,7 @@ async function getValidToken() {
     });
     if (!res.ok) return null;
     const data = await res.json();
-    if (!data.access_token) return null;
+    if (!data.access_token || epoch !== _spotifyEpoch) return null;
     localStorage.setItem("spotify_token",   data.access_token);
     localStorage.setItem("spotify_expires", Date.now() + data.expires_in * 1000);
     if (data.refresh_token) localStorage.setItem("spotify_refresh_token", data.refresh_token);
@@ -937,6 +942,7 @@ function getSpotifyProfileSync() {
 async function ensureSpotifyProfile() {
   const cached = getSpotifyProfileSync();
   if (cached) return cached;
+  const epoch = _spotifyEpoch;
   const token = await getValidToken();
   if (!token) return null;
   try {
@@ -945,6 +951,7 @@ async function ensureSpotifyProfile() {
     });
     if (!res.ok) return null;
     const p = await res.json();
+    if (epoch !== _spotifyEpoch) return null;
     const prof = {
       id: p.id,
       name: p.display_name || null,
@@ -998,6 +1005,7 @@ async function fetchFollowedEdcArtists(savedIds) {
 
 async function fetchSpotifyTopArtists(onProgress) {
   const _progress = (msg) => { try { onProgress?.(msg); } catch {} };
+  const epoch = _spotifyEpoch;
   const token = await getValidToken();
   if (!token) return [];
   const ranges = [
@@ -1028,6 +1036,8 @@ async function fetchSpotifyTopArtists(onProgress) {
       });
     });
     const top = Array.from(byId.values()).sort((a, b) => b._score - a._score);
+
+    if (epoch !== _spotifyEpoch) return [];
 
     // Persist artist images keyed by lowercase name for ArtistScreen hero
     putArtistImages(top.map(a => ({ name: a.name, url: a.images?.[0]?.url, source: "spotify", spotifyId: a.id })));

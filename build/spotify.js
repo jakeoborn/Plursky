@@ -16,13 +16,15 @@ function SpotifyScreen({
       setScanProgress("");
       return;
     }
+    var epoch = _spotifyEpoch;
     fetchSpotifyTopArtists(msg => setScanProgress(msg)).then(artists => {
+      if (epoch !== _spotifyEpoch) return;
       setScanProgress("");
       if (artists === null) {
-        setState({
-          ...state,
+        setState(s => ({
+          ...s,
           spotifyConnected: false
-        });
+        }));
       } else {
         setSpotifyArtists(artists);
         try {

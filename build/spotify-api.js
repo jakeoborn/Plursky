@@ -935,7 +935,9 @@ function startSpotifyAuth() {
   });
 }
 var _SPOTIFY_DATA_KEYS = ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_profile", "spotify_auth_scopes", "spotify_matched_ids_v1", "spotify_matched_v1", "spotify_top_artists_v1", "spotify_artist_data_v1", "preview_urls_v1"];
+var _spotifyEpoch = 0;
 function disconnectSpotify(setState) {
+  _spotifyEpoch++;
   for (var k of _SPOTIFY_DATA_KEYS) {
     try {
       localStorage.removeItem(k);
@@ -967,6 +969,7 @@ async function getValidToken() {
   if (token && expires && Date.now() < parseInt(expires) - 60000) return token;
   var refreshToken = localStorage.getItem("spotify_refresh_token");
   if (!refreshToken) return null;
+  var epoch = _spotifyEpoch;
   try {
     var res = await fetch("https://accounts.spotify.com/api/token", {
       method: "POST",
@@ -981,7 +984,7 @@ async function getValidToken() {
     });
     if (!res.ok) return null;
     var data = await res.json();
-    if (!data.access_token) return null;
+    if (!data.access_token || epoch !== _spotifyEpoch) return null;
     localStorage.setItem("spotify_token", data.access_token);
     localStorage.setItem("spotify_expires", Date.now() + data.expires_in * 1000);
     if (data.refresh_token) localStorage.setItem("spotify_refresh_token", data.refresh_token);
@@ -1003,6 +1006,7 @@ function getSpotifyProfileSync() {
 async function ensureSpotifyProfile() {
   var cached = getSpotifyProfileSync();
   if (cached) return cached;
+  var epoch = _spotifyEpoch;
   var token = await getValidToken();
   if (!token) return null;
   try {
@@ -1013,6 +1017,7 @@ async function ensureSpotifyProfile() {
     });
     if (!res.ok) return null;
     var p = await res.json();
+    if (epoch !== _spotifyEpoch) return null;
     var prof = {
       id: p.id,
       name: p.display_name || null,
@@ -1068,6 +1073,7 @@ async function fetchSpotifyTopArtists(onProgress) {
       onProgress?.(msg);
     } catch {}
   };
+  var epoch = _spotifyEpoch;
   var token = await getValidToken();
   if (!token) return [];
   var ranges = [{
@@ -1110,6 +1116,7 @@ async function fetchSpotifyTopArtists(onProgress) {
       });
     });
     var top = Array.from(byId.values()).sort((a, b) => b._score - a._score);
+    if (epoch !== _spotifyEpoch) return [];
     putArtistImages(top.map(a => ({
       name: a.name,
       url: a.images?.[0]?.url,

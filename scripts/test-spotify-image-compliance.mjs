@@ -509,6 +509,37 @@ try {
       return [...host.querySelectorAll('[data-photo-source="spotify"]')].map(e => ({ r: parseFloat(getComputedStyle(e).borderRadius), fit: getComputedStyle(e.querySelector('img')).objectFit }));
     }, 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==');
     check(faces.length === 2 && faces.every(f => f.r <= 4 && f.fit === 'contain'), `a small Spotify face is cropped or rounded (${JSON.stringify(faces)})`);
+
+    // Disconnect while the scan is still out: its late answer saves nothing.
+    // The control lets the same scan finish and must see it save.
+    const late = async (disconnect) => {
+      let asked = 0;
+      await page.unroute(/api\.spotify\.com/).catch(() => {});
+      await page.route(/api\.spotify\.com/, async r => {
+        asked++;
+        const name = await page.evaluate(() => window.ARTISTS[0].name);
+        await sleep(1500);
+        const items = [{ id: 's1', name, genres: [], images: [] }];
+        await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(/top\/artists/.test(r.request().url()) ? { items } : /following/.test(r.request().url()) ? { artists: { items: [] } } : { items: [] }) }).catch(() => {});
+      });
+      await page.evaluate(() => {
+        localStorage.setItem('spotify_token', 't'); localStorage.setItem('spotify_expires', String(Date.now() + 3600000));
+        localStorage.removeItem('spotify_matched_ids_v1');
+        window._pushNav({ artist: null, tab: 'spotify', spotifyConnected: true });
+      });
+      const button = page.getByRole('button', { name: 'Disconnect Spotify' });
+      await button.waitFor({ timeout: 10000 });
+      while (!asked) await sleep(50);
+      if (disconnect) await button.click();
+      await sleep(4500);
+      const kept = await page.evaluate(() => localStorage.getItem('spotify_matched_ids_v1'));
+      if (!disconnect) await button.click();
+      await page.evaluate(() => window._pushNav({ tab: 'me' })); await sleep(300);
+      return kept;
+    };
+    const finished = await late(false), cut = await late(true);
+    check(!!finished && finished !== '[]', `control: a finished scan saved no matches (${finished})`);
+    check(cut === null, `a scan that finished after Disconnect saved its matches again (${cut})`);
     await ctx.close();
   }
   await browser.close();
