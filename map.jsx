@@ -206,12 +206,16 @@ function venueDirectionsUrl(cfg) {
   const q = [v.name, v.address].filter(Boolean).join(", ");
   return q ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}` : null;
 }
+// With nothing logged yet both clocks start when the chip is first seen, and
+// keep that start: the chip leaves the screen whenever the sheet opens.
+let _wellnessStart = 0;
 function readWellness() {
   try {
     const raw = localStorage.getItem("wellness");
     if (raw) return JSON.parse(raw);
   } catch {}
-  return { lastDrink: Date.now(), lastRest: Date.now() };
+  if (!_wellnessStart) _wellnessStart = Date.now();
+  return { lastDrink: _wellnessStart, lastRest: _wellnessStart };
 }
 function writeWellness(w) {
   try { localStorage.setItem("wellness", JSON.stringify(w)); } catch {}

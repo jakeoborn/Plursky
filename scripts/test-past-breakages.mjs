@@ -85,6 +85,23 @@ const CASES = {
       return out;
     });
     check(!bad.length, `wellness: too faint on the panel: ${bad.join("; ")}`);
+    // Nothing logged: the chip leaves with the map's closed sheet and comes back
+    // to the same clocks, not to 100% and 0 minutes.
+    const back = await page.evaluate(async () => {
+      localStorage.removeItem("wellness");
+      const now = Date.now, read = async () => {
+        const box = document.body.appendChild(document.createElement("div")), root = ReactDOM.createRoot(box);
+        root.render(React.createElement(WellnessPill));
+        await new Promise(r => setTimeout(r, 150));
+        const label = box.querySelector("button").getAttribute("aria-label");
+        root.unmount(); box.remove(); return label;
+      };
+      const first = await read();
+      Date.now = () => now() + 90 * 60000;
+      const later = await read(); Date.now = now;
+      return { first, later };
+    });
+    check(/Water 100%/.test(back.first) && !/Water 100%/.test(back.later) && /1h30/.test(back.later), `wellness: opening the sheet reset the clocks (${back.first} → ${back.later} after 90 min)`);
     await page.context().close();
   },
   async toast() {
