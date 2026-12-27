@@ -19,6 +19,8 @@
 //   wellness   the map's wellness panel reads on paper, in Light and Dark, at every level
 //   satellite  the map's style button changes the map
 //   untimed    a festival night with no published set times is not "all done"
+//   soon       a saved set about to start says so on every screen, once (M35)
+//   words      the festival switcher and the home list say the same status words (W03)
 //   recap      Recap opens from Me, and with no photos it asks which sets you saw
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -206,6 +208,48 @@ const CASES = {
     check(early.first < "12:00" && early.starts === null, `untimed: at 4 PM a festival that opened at ${early.first} still reads "starts ${early.starts}"`);
     await day.context().close();
     check(![...on.errors, ...off.errors, ...noon.errors].length, `untimed: ${[...on.errors, ...off.errors, ...noon.errors][0]}`);
+  },
+
+  async soon() {
+    const fid = "decadence-arizona-2026", probe = await open(fid);
+    const set = await probe.evaluate(() => { const a = ARTISTS.filter(x => x.day === 2 && x.start).sort((x, y) => toNightMin(x.start) - toNightMin(y.start))[8]; return { id: a.id, name: a.name, at: _artistStartMs(a) }; });
+    await probe.context().close();
+    const at = async (minBefore, saved = [set.id], extra = {}) => {
+      const page = await open(fid, { tab: "lineup", now: set.at - minBefore * 60000 + 5000, storage: { [`${fid}_saved_v1`]: JSON.stringify(saved), ...extra } });
+      await page.waitForTimeout(700);
+      return page;
+    };
+    const say = page => page.evaluate(() => [...document.querySelectorAll('[role="status"]')].map(e => e.innerText).find(t => /in \d+ min/i.test(t)) || "");
+    const near = await at(4);
+    const words = await say(near);
+    check(words.includes(set.name) && /starts in 4 min/.test(words), `soon: 4 minutes before a saved set the lineup says "${words}"`);
+    await near.getByRole("button", { name: "View" }).click(); await near.waitForTimeout(500);
+    check(await near.evaluate(() => new URLSearchParams(location.search).get("artist")) === set.id, "soon: View does not open the act");
+    await near.evaluate(() => window._pushNav({ tab: "me", artist: null })); await near.waitForTimeout(500);
+    check(!await say(near), "soon: the same set is announced twice");
+    check(!near.errors.length, `soon: ${near.errors[0]}`);
+    await near.context().close();
+    for (const [why, page] of [["12 minutes out", await at(12)], ["nothing saved", await at(4, [])], ["a 5-minute push reminder is set", await at(4, [set.id], { reminders_v1: JSON.stringify([{ id: set.id, leadMin: 5, fireMs: 0 }]) })]]) {
+      check(!await say(page), `soon: a notice with ${why}`);
+      await page.context().close();
+    }
+  },
+
+  async words() {
+    const page = await open("decadence-arizona-2026");
+    await page.getByRole("button", { name: /switch festival/i }).first().click();
+    await page.waitForTimeout(600);
+    const seen = await page.evaluate(() => {
+      const sheet = [...document.querySelectorAll("button")].map(b => b.innerText || "");
+      return Object.values(FESTIVALS_REGISTRY).filter(f => f.config.id !== FESTIVAL_CONFIG.id && f.available && !["live", "ended", "tba"].includes(_festivalPhase(f, Date.now()))).map(f => {
+        const row = sheet.find(t => t.includes(f.config.name) && t.includes(f.config.dates));
+        return { name: f.config.name, home: _landingFestivalState(f, Date.now(), false).label, row };
+      }).filter(x => x.row);
+    });
+    const off = seen.filter(x => !x.row.includes(x.home));
+    check(seen.length > 5, `words: only ${seen.length} upcoming festivals read from the switcher`);
+    check(!off.length, `words: ${off[0]?.name} is "${off[0]?.home}" at home and "${off[0]?.row.replace(/\s+/g, " ")}" in the switcher (${off.length} differ)`);
+    await page.context().close();
   },
 
   async recap() {

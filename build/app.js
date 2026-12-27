@@ -1375,6 +1375,67 @@ function ToastHost() {
     }
   }, msg.actionLabel)));
 }
+var SET_SOON_MIN = 5;
+var _setSoonSaid = new Set();
+function savedSetsStartingSoon(savedIds, now = Date.now()) {
+  var pushed = [];
+  try {
+    pushed = JSON.parse(localStorage.getItem(_REMINDERS_KEY) || "[]").filter(p => p?.leadMin === SET_SOON_MIN).map(p => p.id);
+  } catch {}
+  return activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !_setSoonSaid.has(a.id) && !pushed.includes(a.id)).map(a => {
+    if (setTimeStatus(a) !== "confirmed") return null;
+    var w = attendWindow(a, undefined, savedIds),
+      late = !!w?.partial;
+    var at = _artistStartMs(late ? {
+        ...a,
+        start: w.start
+      } : a),
+      min = at ? Math.ceil((at - now) / 60000) : 0;
+    return min > 0 && min <= SET_SOON_MIN ? {
+      a,
+      min,
+      late
+    } : null;
+  }).filter(Boolean);
+}
+function useSetSoonNotice(state, setState) {
+  var saved = state.saved.join(",");
+  React.useEffect(() => {
+    if ((state.tab === "home" || state.tab === "landing") && !state.artist) return;
+    var tick = () => {
+      if (document.visibilityState === "hidden" || typeof window.plurskyToast !== "function") return;
+      var soon = savedSetsStartingSoon(saved ? saved.split(",") : []);
+      if (!soon.length) return;
+      soon.forEach(x => _setSoonSaid.add(x.a.id));
+      var {
+          a,
+          min,
+          late
+        } = soon[0],
+        stage = STAGES.find(s => s.id === a.stage)?.name;
+      window.plurskyToast(soon.length > 1 ? `${soon.map(x => x.a.name).join(" and ")} start within ${Math.max(...soon.map(x => x.min))} min` : `${a.name} ${late ? "is your next stop" : "starts"} in ${min} min${stage ? ` · ${stage}` : ""}`, {
+        duration: 12000,
+        defer: true,
+        actionLabel: soon.length > 1 ? "My plan" : "View",
+        onAction: () => soon.length > 1 ? setState(s => ({
+          ...s,
+          tab: "home",
+          artist: null
+        })) : setState(s => ({
+          ...s,
+          artist: a.id
+        }))
+      });
+    };
+    tick();
+    var t = setInterval(tick, 20000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      clearInterval(t);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, [saved, state.tab, state.artist, setState]);
+}
 var _PLK_NAV_KEY = "plursky_nav_v1";
 var _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
 var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists", "recap"];
@@ -1828,6 +1889,7 @@ function App() {
     pruneAlertsKept(state.saved);
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
+  useSetSoonNotice(state, setState);
   React.useEffect(() => {
     if (!window.sbUseCloudState) return;
     window.sbUseCloudState(setState);

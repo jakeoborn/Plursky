@@ -558,6 +558,15 @@ function artistFaceStyle(rec) {
   }
   return out;
 }
+function artistHeroPosition(rec, boxAspect) {
+  var f = rec && rec.face;
+  if (!f || !(boxAspect > 0)) return null;
+  var [x, y, w, h, ar] = f,
+    W = ar / boxAspect,
+    H = boxAspect / ar;
+  if (W > 1.001) return `${_pct(((x + w / 2) * W - 0.5) / (W - 1))} 50%`;
+  return H > 1.001 ? `50% ${_pct(((y + h / 2) * H - Math.min(0.5, Math.max(0.4, h * H / 2 + 0.2))) / (H - 1))}` : "50% 50%";
+}
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
   var permanent = getPermanentArtistImage(name);
@@ -3588,7 +3597,7 @@ function FestivalSwitcher({
     }, "Ended"));else if (!f.available) {
       parts.push(React.createElement("span", {
         key: "l"
-      }, f.previewOnly ? "Early access" : "Soon"));
+      }, f.previewOnly ? "Early access" : "Lineup soon"));
       if (lookBack) parts.push(React.createElement("span", {
         key: "lb",
         style: {
@@ -3598,13 +3607,15 @@ function FestivalSwitcher({
       }, "Look back: ", lookBack.year));
     } else if (f.scheduleTBA) parts.push(React.createElement("span", {
       key: "tba"
-    }, "Set times TBA"));else if (st.saved && !st.conflicts) parts.push(React.createElement("span", {
+    }, "Lineup out"));else if (st.saved && !st.conflicts) parts.push(React.createElement("span", {
       key: "r",
       style: {
         color: "var(--acc-ink)",
         fontWeight: 650
       }
-    }, "Ready"));
+    }, "Ready"));else if (!st.saved) parts.push(React.createElement("span", {
+      key: "out"
+    }, "Set times out"));
     return React.createElement("button", {
       key: f.config.id,
       onClick: () => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f),
@@ -5658,6 +5669,7 @@ Object.assign(window, {
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
   artistFaceStyle,
+  artistHeroPosition,
   getArtistImage,
   getShareableArtistImage,
   putArtistImage,
