@@ -257,6 +257,9 @@ async function fetchAppleMusicArtists() {
       if (!res.ok) {
         // An expired sign-in answers 401 or 403. It used to show as
         // "connected, 0 matches" with no way to tell why.
+        // With Sync Library off there is no library to read, but the sign-in is
+        // good: keep it, and the card keeps its Sync Library note.
+        if (_amNative() && _amSyncLibraryOff) break;
         if (res.status === 401 || res.status === 403) { _amForgetToken(res.status); return null; }
         break;
       }

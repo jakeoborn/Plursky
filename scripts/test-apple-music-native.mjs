@@ -122,6 +122,9 @@ const bundled = (ctx) => vm.runInContext("APPLE_DEV_TOKEN", ctx);
   const p = await ctx.createAppleMusicPlaylist({ saved: ["a1"] });
   check(p.reason === "sync_off" && /Sync Library/.test(p.userMessage), `a refused playlist names Sync Library (got ${p.reason})`);
   check(store.am_user_token === NATIVE_USER, "the working sign-in is kept");
+  ctx.fetch = async (u, o) => (String(u).includes("/me/library/artists") ? { ok: false, status: 403, json: async () => ({}) } : real(u, o));
+  const lib = await ctx.fetchAppleMusicArtists();
+  check(Array.isArray(lib) && store.am_user_token === NATIVE_USER, "the library read after connecting keeps it too");
 }
 
 // ── 2c. Web: a refused sign-in is forgotten by MusicKit JS too ─────────────

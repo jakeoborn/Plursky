@@ -237,6 +237,7 @@ async function fetchAppleMusicArtists() {
         headers
       });
       if (!res.ok) {
+        if (_amNative() && _amSyncLibraryOff) break;
         if (res.status === 401 || res.status === 403) {
           _amForgetToken(res.status);
           return null;
