@@ -1761,7 +1761,7 @@ const drift = [];
 // so it is normalised by the same rule and for the same reason.
 //
 // The homepage, terms and privacy rows are different: their fingerprints are
-// of committed files only (index.html, about.html, terms.html, privacy.html), with no
+// of committed files only (index.html, first/index.html, about.html, terms.html, privacy.html), with no
 // calendar input, so only a commit can move them. --check holds those rows'
 // ledger entries AND their sitemap <lastmod> to the committed values (see
 // COMMIT_ROWS, after the sitemap is built). Before that, a cache-bust in
@@ -2106,6 +2106,7 @@ const urls = [
   // qualifies; its ledger row is kept so its date survives the wait.
   ...REG.filter(f => pageIndexable(f, DS[f.config.id]))
     .map(f => ({ loc: `${ORIGIN}/f/${f.config.id}/`, pri: '0.8', lastmod: festivalLastmod.get(f.config.id) })),
+  { loc: `${ORIGIN}/first/`, pri: '0.7', lastmod: lastmodFor(`${ORIGIN}/first/`, fileFp('first/index.html')) },
   { loc: `${ORIGIN}/about.html`, pri: '0.4', lastmod: lastmodFor(`${ORIGIN}/about.html`, fileFp('about.html')) },
   { loc: `${ORIGIN}/terms.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/terms.html`, fileFp('terms.html')) },
   { loc: `${ORIGIN}/privacy.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/privacy.html`, fileFp('privacy.html')) },
@@ -2151,6 +2152,7 @@ ${live.map(line).join('\n')}
 - [All festivals](${ORIGIN}/welcome/): upcoming festivals and their past years
 - [Festival artists](${ORIGIN}/artists/): one page per artist, with the festivals they play
 - [Festival genres](${ORIGIN}/genres/): artists grouped by genre
+- [Who did you see first?](${ORIGIN}/first/): pick the festivals you went to and see which artists played them early, before they closed the stage
 - [Past festivals](${ORIGIN}/past/): earlier years of each festival, with the lineup, set times where published, and the source
 
 ## Optional
@@ -2166,7 +2168,7 @@ ${live.map(line).join('\n')}
 // gen-welcome-page.mjs puts no "today" in the file, so only a commit moves it.
 // Without it, running this script BEFORE gen-welcome-page left the welcome row
 // fingerprinting the old page, and plain --check passed anyway (#563).
-const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/about.html`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
+const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/first/`, `${ORIGIN}/about.html`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
 if (CHECK && !CHECK_STRICT) {
   const committed = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
   const published = {};
