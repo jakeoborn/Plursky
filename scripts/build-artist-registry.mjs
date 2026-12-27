@@ -506,7 +506,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     for (const [f, v] of Object.entries(files)) writeFileSync(`${OUT}/${f}`, text(v));
     for (const [f, t] of Object.entries(compact)) writeFileSync(`${OUT}/${f}`, t);
     console.log(`[artists] ${out.counts.rows} rows → ${out.counts.billings} billings (${out.counts.ruled} by ruling), ${out.counts.artists} artists, ${out.counts.review} in review (${out.counts.pending} pending, ${out.counts.unruled} unruled), ${out.counts.excluded} excluded`);
-    // /first/ reads the same careers, so it is rebuilt with them.
+    // /first/ and /birthday/ read the same careers, so they are rebuilt with them.
     execFileSync(process.execPath, [`${ROOT}/scripts/gen-saw-first.mjs`], { stdio: 'inherit' });
+    execFileSync(process.execPath, [`${ROOT}/scripts/gen-birthday.mjs`], { stdio: 'inherit' });
   }
 }
