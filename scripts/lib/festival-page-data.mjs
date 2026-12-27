@@ -70,6 +70,17 @@ function emptyDaysOf(id, root) {
   return existsSync(f) ? (JSON.parse(readFileSync(f, 'utf8')).emptyDays || []).length : 0;
 }
 
+// The set hours of the last two years' editions: a page with no times of its own
+// answers "first and last sets" from one of them, so a corrected hour moves it.
+export function pastSetHours(id, root = ROOT) {
+  const year = +(/-(\d{4})$/.exec(String(id)) || [])[1];
+  return pastEditionsFor(id, root).filter(e => e.year >= year - 2 && !e.lineupOnly).map(e => {
+    const file = path.join(root, 'data', 'historical', 'editions', `${e.id}.json`);
+    const ed = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {};
+    return [e.id, ed.rolloverHour ?? null, (ed.sets || []).map(x => [x.day, x.start, x.end])];
+  });
+}
+
 export function pastEditionsFor(id, root = ROOT) {
   const idx = path.join(root, 'data', 'historical', 'index.json');
   if (!existsSync(idx)) return [];

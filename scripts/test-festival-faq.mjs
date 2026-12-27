@@ -182,6 +182,111 @@ if (!communitySeen) {
   fail('no page exercised the community-sourced branch — its source-bound is UNPROVEN, not satisfied');
 } else ok();
 
+// The by-day answer and the search description name acts. Each must sit in the
+// page's own lineup list, under the day the answer files it on.
+const lineupRows = (html) => {
+  const at = html.indexOf('id="lineup-h"'), end = html.indexOf('</section>', at), rows = new Map();
+  for (const m of html.slice(at, end).matchAll(/<li>([\s\S]*?)<\/li>/g)) {
+    // A b2b row prints its billing, then its performers, then its slots: the
+    // billing is the name and the last span is the slots.
+    const parts = m[1].split('<span class="slots">');
+    rows.set(visibleText(parts[0]), parts.length > 1 ? visibleText(parts[parts.length - 1]) : '');
+  }
+  return rows;
+};
+// "Nikita, The Wicked" is one act: a comma splits two names only when the
+// joined text is not itself a row.
+const splitActs = (text, rows) => text.split(', ').reduce((out, n) => {
+  const joined = out.length ? `${out[out.length - 1]}, ${n}` : '';
+  if (joined && rows.has(joined)) out[out.length - 1] = joined; else out.push(n);
+  return out;
+}, []);
+const dayFaults = (html) => {
+  const out = [], rows = lineupRows(html);
+  const slotsOf = (name) => rows.get(name);
+  const day = (ldBlocks(html).find(d => d['@type'] === 'FAQPage')?.mainEntity || []).find(q => / lineup by day\?$/.test(q.name));
+  const total = rows.size;
+  for (const m of (day?.acceptedAnswer.text || '').matchAll(/([A-Z][a-z]+day), ([A-Z][a-z]{2})[a-z]* (\d+)(?: \(early entry\))?: ([\s\S]*?)\.(?= [A-Z][a-z]+day, [A-Z][a-z]+ \d+|$)/g)) {
+    const label = `${m[1].slice(0, 3)}, ${m[2]} ${m[3]}`, more = / and (\d+) more$/.exec(m[4]);
+    const on = [...rows].filter(([, s]) => s.includes(label) && !/\d/.test(s[s.indexOf(label) + label.length] || '')).length;
+    const names = splitActs(more ? m[4].slice(0, more.index) : m[4].replace(/ and ([^,]*)$/, ', $1'), rows);
+    if (more && names.length + +more[1] !== on) out.push(`${label}: answer counts ${names.length + +more[1]} acts, the list has ${on}`);
+    if (more) for (const n of names) if (!(slotsOf(n) || '').includes(label)) out.push(`${label}: ${n} is not on that day in the lineup list`);
+  }
+  const desc = decode((/<meta name="description" content="([^"]*)"/.exec(html) || [])[1] || '');
+  const d = / lineup(?: by day(?: and stage)?)?: ([\s\S]*?) and (\d+) more at /.exec(desc);
+  if (d) {
+    const names = splitActs(d[1], rows);
+    for (const n of names) if (slotsOf(n) === undefined) out.push(`description names ${n}, who is not in the lineup list`);
+    if (names.length + +d[2] !== total) out.push(`description counts ${names.length + +d[2]} acts, the list has ${total}`);
+  }
+  if (d && desc.length > 160) out.push(`description is ${desc.length} characters`);
+  return { out, day: !!day, desc: !!d };
+};
+// "First and last sets at <edition>": an answer about an earlier year names that
+// year, links its page, and gives the first start its own timetable has.
+let ownSpans = 0;
+const spanFaults = (id, html) => {
+  const q = (ldBlocks(html).find(d => d['@type'] === 'FAQPage')?.mainEntity || []).find(x => /first and last sets at /.test(x.name));
+  if (!q) return null;
+  const out = [], was = /<a href="\/past\/([^/"]+)\/">See the [^<]* set times<\/a>/.exec(html), about = was ? was[1] : id;
+  const file = join(ROOT, 'data/historical/editions', `${about}.json`);
+  if (was) {
+    if (!existsSync(join(ROOT, 'past', about, 'index.html'))) out.push(`links /past/${about}/, which does not exist`);
+    if (/id="schedule-h"/.test(html)) out.push('answers with an earlier year while showing its own set times');
+    if (!/may run different hours\.$/.test(q.acceptedAnswer.text)) out.push('gives an earlier year\'s hours without saying this year may differ');
+  }
+  // This year's hours must be the ones in the timetable printed on the page.
+  if (!was) {
+    const say = t => { const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+    const days = html.split(/(?=<details class="fold day"|<section )/).filter(d => /data-ymd="/.test(d.slice(0, 80)) || /^<section [^>]*data-ymd/.test(d));
+    const want = days.map(d => {
+      const sets = [...d.matchAll(/<time datetime="([^"]+)">(\d\d:\d\d) – (\d\d:\d\d)<\/time>/g)].map(m => ({ at: m[1], from: m[2], to: m[3] }));
+      const first = sets.reduce((a, b) => (b.at < a.at ? b : a), sets[0]);
+      // Minutes past the first start puts ends after midnight last.
+      const mins = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; }, past = t => (mins(t) - mins(first.from) + 1440) % 1440;
+      const last = sets.reduce((a, b) => (past(b.to) > past(a.to) ? b : a), sets[0]);
+      return `${say(first.from)} to ${say(last.to)}`;
+    });
+    const got = q.acceptedAnswer.text.replace(/\.$/, '').split('; ').map(x => x.replace(/^.*\d, /, ''));
+    if (want.length) { ownSpans++; if (want.join('; ') !== got.join('; ')) out.push(`hours say ${got.join('; ')}, the page's timetable says ${want.join('; ')}`); }
+  }
+  if (was && existsSync(file)) {
+    const ed = JSON.parse(readFileSync(file, 'utf8')), roll = ed.rolloverHour ?? 6, mins = t => { const [h, m] = t.split(':').map(Number); return (h < roll ? h + 24 : h) * 60 + m; };
+    if (!q.name.includes(ed.name)) out.push(`question does not name ${ed.name}`);
+    const first = ed.sets.filter(x => x.day === ed.days[0].day && x.start).map(x => x.start).sort((a, b) => mins(a) - mins(b))[0];
+    const [h, m] = first.split(':').map(Number), said = `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'} to `;
+    if (!q.acceptedAnswer.text.split(';')[0].includes(`, ${said}`)) out.push(`first day should start ${said.slice(0, -4)}`);
+  }
+  return out;
+};
+let spans = 0;
+for (const id of pages) {
+  const html = readFileSync(join(F_DIR, id, 'index.html'), 'utf8'), out = spanFaults(id, html);
+  if (!out) continue;
+  if (!out.length) ok();
+  for (const f of out) fail(`${id}: ${f}`);
+  if (!spans++ && !spanFaults(id, html.replace(/(First set to last, local time: [A-Z][a-z]+ \d+, )\d+:\d\d/g, '$111:11')).length) fail('MUTATION SURVIVED: a wrong first set time');
+}
+if (ownSpans < 3) fail(`only ${ownSpans} pages had their own timetable to check the hours against`);
+if (!spans) fail('no page answers when its first and last sets are: that check never ran');
+let dayPages = 0, descPages = 0, sample = null;
+for (const id of pages) {
+  const html = readFileSync(join(F_DIR, id, 'index.html'), 'utf8'), { out, day, desc } = dayFaults(html);
+  dayPages += day; descPages += desc;
+  if (day && desc && !sample) sample = html;
+  for (const f of out) fail(`${id}: ${f}`);
+  if (!out.length) ok();
+}
+if (!sample) fail('no page carries both a by-day answer and a description that names acts: that check never ran');
+else {
+  const swap = sample.replace(/(lineup by day\?",\s*"acceptedAnswer":\s*\{\s*"@type":\s*"Answer",\s*"text":\s*"[^:]*: )[^,]*/, '$1Nobody Real');
+  const wrong = sample.replace(/(name="description" content="[^"]*?: )[^,]*/, '$1Nobody Real');
+  for (const [what, m] of [['an act filed on the wrong day', swap], ['a description naming an absent act', wrong]]) {
+    if (m === sample || !dayFaults(m).out.length) fail(`MUTATION SURVIVED: ${what}`); else ok();
+  }
+}
+
 if (failed) {
   console.log(`\n  ${failed}/${checks} checks FAILED — structured data claims something the page does not show.`);
   process.exit(1);
