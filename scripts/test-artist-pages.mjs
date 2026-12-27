@@ -257,6 +257,24 @@ for (const [label, k, mut] of mutants) {
     if (stamped(read(k).replace(/<span class="tba">([^<]*\(day TBA\))<\/span>/, '<time datetime="2027-01-01">$1</time>'))) { caught++; ok(); } else fail(`mutation "a machine-readable day on a day-TBA row" on ${k}: NOT caught`);
   }
 }
+{
+  // "Open in Plursky" goes to a festival still ahead when the act has one there, never
+  // to one that ended: 488 pages opened last season's. "Ahead" is ahead of the
+  // newest edition in the library, plus about a week, so the answer never depends on today.
+  const { loadRegistry } = await import('./lib/load-registry.mjs');
+  const cfg = new Map(loadRegistry(ROOT).REG.filter(e => e.available).map(e => [e.config.id, e.config]));
+  let last = '';
+  for (const fn of readdirSync(join(ROOT, 'data/historical/editions')).filter(f => f.endsWith('.json')))
+    for (const d of JSON.parse(readFileSync(join(ROOT, 'data/historical/editions', fn), 'utf8')).days || []) if (d.date > last) last = d.date;
+  const ahead = c => !!c && c.endMs > Date.parse(last) + 8 * 864e5;
+  const target = html => /class="btn primary" href="\/\?f=([a-z0-9-]+)&amp;artist=/.exec(html)?.[1];
+  let asked = 0;
+  const stale = [];
+  const wrong = (k, html) => { const t = target(html); return !!t && !ahead(cfg.get(t)) && careers.artists[k].b.some(r => r[13] && ahead(cfg.get(careers.festivals[r[1]]?.id))); };
+  for (const k of dirs) if (careers.artists[k]) { const h = read(k); if (target(h)) asked++; if (wrong(k, h)) stale.push(k); }
+  if (asked < 1000) fail(`only ${asked} pages open the app on the act`); else ok();
+  if (stale.length) fail(`${stale.length} page(s) open the app on a festival that ended though the act plays one ahead: ${stale.slice(0, 3).join(', ')}`); else ok();
+}
 const pendingK = Object.keys(careers.artists).find(k => careers.artists[k].pending);
 if (pendingK && !want(pendingK)) { caught++; ok(); } else fail('mutation "a page for a key under review": the coverage rule would not catch it');
 

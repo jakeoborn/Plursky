@@ -315,7 +315,12 @@ ${mates.map(m => `    <p class="mates"><strong>${festLink(m.fest)}</strong> · $
   const longest = Math.max(...name.split(/\s+/).map(w => [...w].length));
   const [fx, fy, fw] = photo?.face || [];
   const heroVars = `--w:${longest}` + (photo?.face ? `;--fp:${Math.round((fx + fw / 2) * 100)}% ${Math.round(Math.max(0, fy - .05) * 100)}%` : '');
-  const open = now.find(b => b.liveId && cfgOf.get(b.fest.id)?.available);
+  // The next festival they play, or the last one when none is ahead. Counted from a
+  // week after AS_OF: the library adds an edition some days after it ends, and a
+  // rerun on another day must write the same page.
+  const openable = now.filter(b => b.liveId && cfgOf.get(b.fest.id)?.available)
+    .map(b => ({ ...b, at: cfgOf.get(b.fest.id).config })).sort((x, y) => (x.at.startMs || 0) - (y.at.startMs || 0));
+  const open = openable.find(b => b.at.endMs >= Date.parse(AS_OF) + 7 * 864e5) || openable.at(-1);
   const openHref = open ? `/?f=${esc(open.fest.id)}&amp;artist=${esc(open.liveId)}` : '/';
 
   const url = `${ORIGIN}/artists/${key}/`;
