@@ -439,7 +439,9 @@ const HEADS = (() => {
 })();
 const headsOf = (k, year) => headsNear(HEADS.get(k), year);
 const editionCount = k => new Set(CAREERS.artists[k].b.map(r => r[1])).size;
-function billSection(entry, names, editions) {
+// The wall's order, shared with the answers and the search description so all
+// three lead with the same names. null when there is no bill to rank.
+function rankBill(entry, names, editions) {
   const cfg = entry.config;
   let acts, own = true, past = null, byNight = false, timed = false;
   if (names.length) {
@@ -461,7 +463,7 @@ function billSection(entry, names, editions) {
   } else {
     // No lineup yet: the newest past edition's bill, said plainly as that year's.
     past = editions.find(e => !e.datesOnly && existsSync(path.join(root, 'data/historical/editions', `${e.id}.json`)));
-    if (!past) return '';
+    if (!past) return null;
     const ed = JSON.parse(readFileSync(path.join(root, 'data/historical/editions', `${past.id}.json`), 'utf8'));
     // A past year with set times leads with its headline slots, main stage
     // first, as its poster in the app does (night-closers.mjs).
@@ -480,7 +482,12 @@ function billSection(entry, names, editions) {
     .sort((a, b) => (b.head || 0) - (a.head || 0) || (b.stage || 0) - (a.stage || 0) || b.h - a.h || b.c - a.c || a.n.localeCompare(b.n));
   byNight = ranked.slice(0, 21).some(x => x.head);
   const byHeads = !byNight && ranked.slice(0, 21).some(x => x.h);
-  if (ranked.length < 6) return '';
+  return { ranked, own, past, byNight, byHeads };
+}
+function billSection(entry, names, bill) {
+  const cfg = entry.config;
+  if (!bill || bill.ranked.length < 6) return '';
+  const { ranked, own, past, byNight, byHeads } = bill;
   const rows = BILL_SIZES.map(([a, b]) => ranked.slice(a, b)).filter(r => r.length);
   const more = own ? names.length - rows.flat().length : 0;
   return `
@@ -981,7 +988,25 @@ ${bars.join('\n')}
 // fingerprint, so an answer cannot go stale behind a frozen <lastmod>.
 // Nothing here is written by hand per festival: a sentence nobody can source
 // is a sentence this page does not get to say.
-function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
+// The day-by-day answer: each day's acts in the bill's order, only where every
+// act carries a day this festival has. Past DAYS_MAX days it stops being an answer.
+const DAYS_MAX = 5, PER_DAY = 6, WHO_MAX = 8;
+const listed = (all, max) => all.length <= max ? all.join(', ').replace(/, ([^,]*)$/, ' and $1')
+  : `${all.slice(0, max).join(', ')} and ${all.length - max} more`;
+function lineupByDay(cfg, names, blocks, lead) {
+  const dd = cfg.dayDates || {}, days = Object.keys(dd);
+  if (blocks.length > 1 || days.length < 2 || days.length > DAYS_MAX) return null;
+  const acts = scheduleActs(DS[cfg.id]?.artists).filter(a => a.name);
+  if (!acts.length || acts.some(a => !dd[a.day]) || names.some(n => !acts.some(a => a.name === n))) return null;
+  const order = [...lead, ...names.filter(n => !lead.includes(n))], dates = eventDates(cfg);
+  const rows = days.sort((a, b) => a - b).map(d => {
+    const on = new Set(acts.filter(a => String(a.day) === d).map(a => a.name));
+    return { label: dayLabel(dd, d, dates).label, acts: order.filter(n => on.has(n)) };
+  });
+  return rows.every(r => r.acts.length) ? rows : null;
+}
+
+function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lead }) {
   const cfg = entry.config;
   const where = cfg.location || '';
   const items = [];
@@ -1035,9 +1060,14 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
   if (names.length) {
     items.push({
       q: `Who is playing ${cfg.name}?`,
-      a: cfg.stageScope
-        ? `${billedN(cfg, names.length)} ${names.length === 1 ? 'is' : 'are'} in the published ${cfg.name} lineup, and every one of them is listed on this page.`
-        : `${actsN(names.length)} ${names.length === 1 ? 'is' : 'are'} announced for ${cfg.name}, and every one of them is listed on this page.`,
+      a: `${billedN(cfg, names.length)} ${names.length === 1 ? 'is' : 'are'} ${cfg.stageScope ? `in the published ${cfg.name} lineup` : `announced for ${cfg.name}`}, ${lead.length > WHO_MAX
+        ? `including ${lead.slice(0, WHO_MAX).join(', ').replace(/, ([^,]*)$/, ' and $1')}. Every one of them is listed on this page.`
+        : 'and every one of them is listed on this page.'}`,
+    });
+    const byDay = lineupByDay(cfg, names, blocks, lead);
+    if (byDay) items.push({
+      q: `What is the ${cfg.name} lineup by day?`,
+      a: byDay.map(r => `${r.label}: ${listed(r.acts, PER_DAY)}.`).join(' '),
     });
   }
 
@@ -1076,7 +1106,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
 
 function answersSection(entry, items) {
   if (!items.length) return '';
-  const rows = items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`), shown = items.length > 4 ? 3 : items.length;
+  const rows = items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`), shown = items.length > 4 ? (items.some(it => / lineup by day\?$/.test(it.q)) ? 4 : 3) : items.length;
   return `
   <section aria-labelledby="answers-h">
     <h2 id="answers-h">${esc(entry.config.name)} — quick answers</h2>
@@ -1093,6 +1123,7 @@ ${rows.slice(shown).join('\n')}
 }
 
 const TODAY = new Date().toISOString().slice(0, 10);
+const DESC_MAX = 158;
 assertDayAfter(DAY_AFTER, fid => ({ cfg: REG.find(f => f.config.id === fid)?.config, acts: scheduleActs(DS[fid]?.artists), embeds: EMBEDS }));
 
 // Other festivals, nearest in time first, eight at most. A festival with no
@@ -1186,7 +1217,8 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   // so a date range that ends in that same year drops it.
   const year = (cfg.name.match(/\b(20\d{2})$/) || [])[1];
   const titleDates = dates ? String(cfg.dates || '').replace(year ? new RegExp(`,? ${year}$`) : /$^/, '') : '';
-  const sections = promised.join(', ').replace(/, ([^,]*)$/, ' &amp; $1');
+  const byDayKnown = !!names.length && !!lineupByDay(cfg, names, blocks, []);
+  const sections = promised.map(p => (p === 'Lineup' && byDayKnown && !hasTimes ? 'Lineup by Day' : p)).join(', ').replace(/, ([^,]*)$/, ' &amp; $1');
   // "Djakarta Warehouse Project (DWP) 2026": the short name people type, once.
   const short = SHORT_NAMES[id.replace(/-20\d{2}$/, '')];
   const titleName = esc(short && year ? cfg.name.replace(year, `(${short}) ${year}`) : cfg.name);
@@ -1206,7 +1238,10 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
     && allStages.every(s => s && s.x != null && s.y != null)
     && !!(cfg.mapImage || cfg.mapMode);
   const allTimed = names.length > 0 && names.every(n => scheduleActs(artists).some(a => a.name === n && a.start && a.start !== ''));
-  const answers = faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate });
+  const bill = rankBill(entry, names, editions);
+  // Only a bill the wall itself shows, so every name led with is on the page twice.
+  const lead = bill?.own && bill.ranked.length >= 6 ? bill.ranked.map(x => x.n) : [];
+  const answers = faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lead });
   const sel = selectEmbeds(id, EMBEDS, embedWindowStart(cfg, dates));
   // A recap's day and act are claims about the edition: each must match the
   // official schedule this page renders, or the build stops.
@@ -1224,11 +1259,13 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
     stageName: sid => (ds?.stages || []).find(t => t.id === sid)?.name || sid,
   });
 
-  const desc = hasTimes
-    ? `${cfg.name} set times and lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. Set times by day and stage. Plan your weekend with Plursky.`
-    : names.length
-      ? `${cfg.name} lineup — ${billedN(cfg, names.length)} at ${venue}, ${cfg.dates}. ${cfg.id === 'jackpot-2026' ? 'Save the acts you want to see' : 'Build your schedule'} and share your weekend with Plursky.`
-      : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
+  // The search result's text names who is playing, as many as fit (DESC_MAX).
+  const descHead = `${cfg.name} ${hasTimes ? 'set times and lineup' : 'lineup'}${hasTimes ? ' by day and stage' : byDayKnown ? ' by day' : ''}: `;
+  const descTail = n => `${n ? ` and ${names.length - n} more` : billedN(cfg, names.length)} at ${venue}, ${cfg.dates}.`;
+  let descN = Math.min(lead.length, 6);
+  while (descN > 0 && (names.length <= descN || (descHead + lead.slice(0, descN).join(', ') + descTail(descN)).length > DESC_MAX)) descN--;
+  const desc = names.length ? descHead + lead.slice(0, descN).join(', ') + descTail(descN)
+    : `${cfg.name} dates: ${cfg.dates} at ${venue}, from the festival's own site. Plus past lineups and where to stay. Plan your weekend with Plursky.`;
 
   // Real URLs from our data only (GSC Events, 2026-11-11). https or nothing.
   const httpsOr = u => (typeof u === 'string' && /^https:\/\/[^\s"<>]+$/.test(u) ? u : null);
@@ -1326,7 +1363,7 @@ ${lineupSection(entry, blocks, dates, names, hasTimes)}${regularsSection(entry, 
 ${stagesSection(entry, blocks, dates)}
 ${pastSection(entry, editions, story, { isPast, next })}${numbersSection(entry, story)}
 ${planSection(entry, amenities)}${ticketsSection(entry, isPast)}${staySection(entry, dates, isPast)}${eatSection(entry)}`;
-  const bodyHtml = `${billSection(entry, names, editions)}${photosSection(entry)}${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts, offer })}
+  const bodyHtml = `${billSection(entry, names, bill)}${photosSection(entry)}${factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body: mainHtml, facts, offer })}
 ${mainHtml}`;
   const hero2 = heroJump(bodyHtml, names);
   // The poster's art is the gallery's first photo when the series has one;

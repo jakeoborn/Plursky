@@ -182,6 +182,64 @@ if (!communitySeen) {
   fail('no page exercised the community-sourced branch — its source-bound is UNPROVEN, not satisfied');
 } else ok();
 
+// The by-day answer and the search description name acts. Each must sit in the
+// page's own lineup list, under the day the answer files it on.
+const lineupRows = (html) => {
+  const at = html.indexOf('id="lineup-h"'), end = html.indexOf('</section>', at), rows = new Map();
+  for (const m of html.slice(at, end).matchAll(/<li>([\s\S]*?)<\/li>/g)) {
+    // A b2b row prints its billing, then its performers, then its slots: the
+    // billing is the name and the last span is the slots.
+    const parts = m[1].split('<span class="slots">');
+    rows.set(visibleText(parts[0]), parts.length > 1 ? visibleText(parts[parts.length - 1]) : '');
+  }
+  return rows;
+};
+// "Nikita, The Wicked" is one act: a comma splits two names only when the
+// joined text is not itself a row.
+const splitActs = (text, rows) => text.split(', ').reduce((out, n) => {
+  const joined = out.length ? `${out[out.length - 1]}, ${n}` : '';
+  if (joined && rows.has(joined)) out[out.length - 1] = joined; else out.push(n);
+  return out;
+}, []);
+const dayFaults = (html) => {
+  const out = [], rows = lineupRows(html);
+  const slotsOf = (name) => rows.get(name);
+  const day = (ldBlocks(html).find(d => d['@type'] === 'FAQPage')?.mainEntity || []).find(q => / lineup by day\?$/.test(q.name));
+  const total = rows.size;
+  for (const m of (day?.acceptedAnswer.text || '').matchAll(/([A-Z][a-z]+day), ([A-Z][a-z]{2})[a-z]* (\d+)(?: \(early entry\))?: ([\s\S]*?)\.(?= [A-Z][a-z]+day, [A-Z][a-z]+ \d+|$)/g)) {
+    const label = `${m[1].slice(0, 3)}, ${m[2]} ${m[3]}`, more = / and (\d+) more$/.exec(m[4]);
+    const on = [...rows].filter(([, s]) => s.includes(label) && !/\d/.test(s[s.indexOf(label) + label.length] || '')).length;
+    const names = splitActs(more ? m[4].slice(0, more.index) : m[4].replace(/ and ([^,]*)$/, ', $1'), rows);
+    if (more && names.length + +more[1] !== on) out.push(`${label}: answer counts ${names.length + +more[1]} acts, the list has ${on}`);
+    if (more) for (const n of names) if (!(slotsOf(n) || '').includes(label)) out.push(`${label}: ${n} is not on that day in the lineup list`);
+  }
+  const desc = decode((/<meta name="description" content="([^"]*)"/.exec(html) || [])[1] || '');
+  const d = / lineup(?: by day(?: and stage)?)?: ([\s\S]*?) and (\d+) more at /.exec(desc);
+  if (d) {
+    const names = splitActs(d[1], rows);
+    for (const n of names) if (slotsOf(n) === undefined) out.push(`description names ${n}, who is not in the lineup list`);
+    if (names.length + +d[2] !== total) out.push(`description counts ${names.length + +d[2]} acts, the list has ${total}`);
+  }
+  if (d && desc.length > 160) out.push(`description is ${desc.length} characters`);
+  return { out, day: !!day, desc: !!d };
+};
+let dayPages = 0, descPages = 0, sample = null;
+for (const id of pages) {
+  const html = readFileSync(join(F_DIR, id, 'index.html'), 'utf8'), { out, day, desc } = dayFaults(html);
+  dayPages += day; descPages += desc;
+  if (day && desc && !sample) sample = html;
+  for (const f of out) fail(`${id}: ${f}`);
+  if (!out.length) ok();
+}
+if (!sample) fail('no page carries both a by-day answer and a description that names acts: that check never ran');
+else {
+  const swap = sample.replace(/(lineup by day\?",\s*"acceptedAnswer":\s*\{\s*"@type":\s*"Answer",\s*"text":\s*"[^:]*: )[^,]*/, '$1Nobody Real');
+  const wrong = sample.replace(/(name="description" content="[^"]*?: )[^,]*/, '$1Nobody Real');
+  for (const [what, m] of [['an act filed on the wrong day', swap], ['a description naming an absent act', wrong]]) {
+    if (m === sample || !dayFaults(m).out.length) fail(`MUTATION SURVIVED: ${what}`); else ok();
+  }
+}
+
 if (failed) {
   console.log(`\n  ${failed}/${checks} checks FAILED — structured data claims something the page does not show.`);
   process.exit(1);
