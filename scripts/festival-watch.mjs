@@ -177,6 +177,9 @@ async function discover(eds, index) {
 }
 
 // ---------- one watch run ----------
+// A page last read rendered that now gives almost no names did not render this time: a failed
+// read, so the last good one is kept and what changes in between is still reported.
+export const lostRender = (prev, cur) => !!prev?.rendered && !cur.rendered && cur.hits.length < RENDER_BELOW;
 export function comparable(prev, cur) { return prev?.hits && !!prev.rendered === !!cur.rendered ? prev : null; }
 async function run(eds, index, state, nowMs, all) {
   const sources = JSON.parse(readFileSync(SOURCES, "utf8")).editions || {};
@@ -197,7 +200,7 @@ async function run(eds, index, state, nowMs, all) {
   await closeBrowser();
   if (thin.length) console.log(`Rendered ${thin.length} thin page(s)${(await browserP) ? "" : " (no browser: plain reads kept)"}:\n` + thin.map(x =>
     `  ${x.ed.id} ${x.url}: plain ${pageSignal(x.r.html, index, years).hits.length}, rendered ${x.r.renderedHtml ? pageSignal(x.r.renderedHtml, index, years).hits.length + ` (${x.r.renderedHtml.length} bytes)` : "failed"}`).join("\n"));
-  const events = [], checked = new Set();
+  const events = [], checked = new Set(), unrendered = [];
   state.editions ||= {}; state.pages ||= {};
   for (const { ed, url, r } of reads) {
     checked.add(ed.id);
@@ -211,6 +214,11 @@ async function run(eds, index, state, nowMs, all) {
     if (r.renderedHtml) {
       const r2 = pageSignal(r.renderedHtml, index, years);
       if (r2.hits.length > cur.hits.length) { cur = { ...r2, rendered: true }; r.html = r.renderedHtml; }
+    }
+    if (lostRender(prev, cur)) {
+      state.pages[key] = { ...prev, lastStatus: "not rendered", failedAt: new Date(nowMs).toISOString(), fails: (prev.fails || 0) + 1 };
+      unrendered.push(`${ed.id} ${url} (not rendered)`);
+      continue;
     }
     // A failed read in between does not count as the "before": compare with the last good read.
     // compareSignals sets its names aside if older reading rules made it.
@@ -231,7 +239,7 @@ async function run(eds, index, state, nowMs, all) {
   }
   for (const id of checked) state.editions[id] = { checkedAt: new Date(nowMs).toISOString() };
   state.lastRun = new Date(nowMs).toISOString();
-  return { events, checked: [...checked], reads: reads.length, failed: reads.filter(x => x.r.status !== 200).map(x => `${x.ed.id} ${x.url} (${x.r.status || x.r.error})`) };
+  return { events, checked: [...checked], reads: reads.length, failed: reads.filter(x => x.r.status !== 200).map(x => `${x.ed.id} ${x.url} (${x.r.status || x.r.error})`).concat(unrendered) };
 }
 
 // ---------- report ----------
@@ -609,8 +617,12 @@ async function selfTest() {
         const wide = buildNameIndex(["Chris Lake", "Dom Dolla", "Sara Landry", "Alesso", "Diplo", "Kaskade", "Subtronics", "Doors Open"].map(name => ({ name, kind: "performer" })));
         const page = html => pageSignal(html, wide, [2027]), sureBill = "<p>Chris Lake, Dom Dolla, Sara Landry</p>", of = { ...ed, acts: ["Chris Lake", "Dom Dolla", "Sara Landry"] };
         const tell = (a, b, e = of) => compareSignals(e, "u", page(a), page(b)).map(x => `${x.type}: ${x.names || x.newNames}`).join("; ");
-        for (const row of ["Diplo Kaskade Subtronics", "DIPLO KASKADE SUBTRONICS", "2027 Lineup Diplo Kaskade Subtronics", "Friday Diplo Kaskade Subtronics", "Diplo Zqunknown Kaskade Subtronics", "Diplo+Kaskade+Subtronics", "Joining us are Diplo, Kaskade and Subtronics"]) {
+        for (const row of ["Diplo Kaskade Subtronics", "DIPLO KASKADE SUBTRONICS", "2027 Lineup Diplo Kaskade Subtronics", "Friday Diplo Kaskade Subtronics", "Diplo Zqunknown Kaskade Subtronics", "Diplo+Kaskade+Subtronics", "Joining us are Diplo, Kaskade and Subtronics",
+          "diplo kaskade subtronics", "2027 lineup diplo kaskade subtronics", "friday diplo kaskade subtronics", "diplo zqunknown kaskade subtronics", "Zqunknown diplo kaskade subtronics", "joining us are diplo, kaskade and subtronics"]) {
           const got = tell(sureBill, sureBill + `<p>${row}</p>`); ok(`one-word names in a plain line: ${row}`, got === "names-to-check: Diplo,Kaskade,Subtronics", got);
+        }
+        for (const row of ["we love the diplo sound and more to come", "all of our kaskade fans will be in the front for subtronics"]) {
+          const got = tell(sureBill, sureBill + `<p>${row}</p>`); ok(`lowercase names in a sentence are no list: ${row}`, got === "", got);
         }
         const same = tell(sureBill, "<p>Chris Lake, Dom Dolla, Sara Landry, Diplo Kaskade Subtronics</p>");
         ok("one-word names added to the end of a sure bill", same === "names-to-check: Diplo,Kaskade,Subtronics", same);
@@ -752,6 +764,7 @@ async function selfTest() {
     const plain = { hits: [] }, plain2 = { hits: ["A"] }, shown = { hits: ["A", "B"], rendered: true }, shown2 = { hits: ["A", "B", "C"], rendered: true };
     ok("render: the first rendered read of a page read plain before is a first read, not news", comparable(plain, shown) === null);
     ok("render: plain after plain and rendered after rendered compare as before", comparable(plain, plain2) === plain && comparable(shown, shown2) === shown);
+    ok("render: a rendered page that comes back empty is a failed read, not a new start", lostRender(shown, plain) && !lostRender(plain, plain2) && !lostRender(shown, shown2) && !lostRender(shown, { hits: ["A", "B", "C"] }));
     ok("render: a rendered page that falls back to a plain read is a first read again", comparable(shown, plain2) === null);
   }
   console.log(`festival-watch self-test: ${pass}/${pass + fail} (thresholds: announce ${T.announceMin}, added ${T.addedMin}, timetable ${T.timesOn})`);

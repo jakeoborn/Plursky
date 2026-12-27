@@ -243,7 +243,20 @@ function blockHits(block, index, page = NO_PAGE) {
   // One-word names with only spaces between them, or beside words the index lacks ("Diplo Kaskade
   // Subtronics", "Joining us are Diplo"): no telling where one ends, so they are listed to check.
   const caps = new Set((block.match(/(?<![\p{L}\p{N}])[\p{Lu}\d][\p{L}\p{N}'’]*/gu) || []).map(normWords));
-  const stray = new Set(words.filter(({ w, entry }, i) => entry % 2 === 0 && !covered[i] && caps.has(w) && index.has(w) && !index.labels?.has(w) && !DAYISH.test(w) && !LABEL.test(w)).map(x => index.get(x.w)));
+  const name = ({ w, entry }, i) => entry % 2 === 0 && !covered[i] && index.has(w) && !index.labels?.has(w) && !DAYISH.test(w) && !LABEL.test(w);
+  // Some bills print in lowercase ("diplo kaskade subtronics"), so there are no capitals to go by.
+  // Names there count when two or more stand together and are at least half of the words: in one
+  // entry, or in the whole block if it has no capitals at all ("joining us are diplo, kaskade").
+  const plain = !/\p{Lu}/u.test(block), runs = new Map();
+  const run = entry => plain ? 0 : entry;
+  words.forEach((x, i) => {
+    if (x.entry % 2 || covered[i] || LABEL.test(x.w) || DAYISH.test(x.w)) return;
+    const r = runs.get(run(x.entry)) || { names: new Set(), size: 0 };
+    r.size++; if (name(x, i)) r.names.add(x.w);
+    runs.set(run(x.entry), r);
+  });
+  const lowerRun = entry => { const r = runs.get(run(entry)); return !!r && r.names.size > 1 && r.names.size * 2 >= r.size; };
+  const stray = new Set(words.filter((x, i) => name(x, i) && (caps.has(x.w) || lowerRun(x.entry))).map(x => index.get(x.w)));
   if (new Set([...stray, ...hits]).size > 1) for (const h of stray) page.unclear.add(h);
   // A label ("HEALTH") counts only as one more name of a line of acts, set apart by the same
   // mark on both sides, or in a B2B. "Merchandise: Kaskade" and "Wednesday feat. Kaskade" do not.
