@@ -129,12 +129,21 @@ try {
     const g = canvas.getContext("2d");
     const jpeg = (i) => { g.fillStyle = `hsl(${(i * 47) % 360},70%,${30 + (i % 5) * 8}%)`; g.fillRect(0, 0, 64, 64); g.fillStyle = "#fff"; g.fillText(String(i), 8, 30);
       return new Promise(r => canvas.toBlob(r, "image/jpeg", 0.9)); };
+    // A clip stopped before the recorder got a frame is only a 110-byte
+    // header, the same bytes every time, so on a busy machine both videos came
+    // out identical and Scan rightly skipped one ("scan 2 stored 24, want 25").
+    // Draw for longer until the clip has frames in it.
     const webm = async (i) => {
-      const rec = new MediaRecorder(canvas.captureStream(10), { mimeType: "video/webm" });
-      const chunks = []; rec.ondataavailable = e => chunks.push(e.data);
-      const done = new Promise(r => { rec.onstop = r; }); rec.start();
-      for (let k = 0; k < 4; k++) { g.fillStyle = `hsl(${(i * 90 + k * 20) % 360},60%,50%)`; g.fillRect(0, 0, 64, 64); await new Promise(r => setTimeout(r, 60)); }
-      rec.stop(); await done; return new Blob(chunks, { type: "video/webm" });
+      for (let frames = 4; frames <= 64; frames *= 2) {
+        const rec = new MediaRecorder(canvas.captureStream(10), { mimeType: "video/webm" });
+        const chunks = []; rec.ondataavailable = e => chunks.push(e.data);
+        const done = new Promise(r => { rec.onstop = r; }); rec.start();
+        for (let k = 0; k < frames; k++) { g.fillStyle = `hsl(${(i * 90 + k * 20) % 360},60%,50%)`; g.fillRect(0, 0, 64, 64); await new Promise(r => setTimeout(r, 60)); }
+        rec.stop(); await done;
+        const blob = new Blob(chunks, { type: "video/webm" });
+        if (blob.size > 200) return blob;
+      }
+      throw new Error("fixture: the recorder never got a frame");
     };
     const out = [];
     const add = async (night, min, kind, expect, extra = {}) => {
@@ -158,6 +167,12 @@ try {
     return out.map(({ id, mediaType, expect, shared }) => ({ id, mediaType, expect, shared }));
   }, plan);
   t(lib.length === 27 && lib.filter(a => a.mediaType === "video").length === 2, `fixture: library ${lib.length} items`);
+  const clips = await page.evaluate(async () => {
+    const [a, b] = window.__lib.filter(x => x.mediaType === "video").map(x => window.__blobs[x.id]);
+    const text = async u => (await (await fetch(u)).blob()).text();
+    return (await text(a)) !== (await text(b));
+  });
+  t(clips, "fixture: the two videos are the same bytes, so Scan would rightly skip one");
 
   // 3. A prior manual Pick of asset-0, hand-tagged to another act. Its
   // fingerprint is the Pick's own (FNV-1a of the first 2 KB, size, the Pick's

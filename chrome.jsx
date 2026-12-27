@@ -2376,7 +2376,7 @@ function NotificationsCard({ state }) {
           {_REMINDER_LEAD_OPTIONS.map(m => {
             const on = m === leadMin;
             return (
-              <button key={m} onClick={() => onPickLead(m)} className="mono" style={{
+              <button key={m} onClick={() => onPickLead(m)} aria-label={`${m} minutes before`} aria-pressed={on} className="mono hit" style={{
                 padding: "4px 9px", borderRadius: 999, cursor: "pointer",
                 background: on ? "var(--s1)" : "transparent", boxShadow: on ? "var(--e1)" : "none",
                 color: on ? "var(--ink)" : "var(--ink-2)",
@@ -2834,7 +2834,7 @@ function FestivalSwitcher({ onClose }) {
       </button>
       <p style={{ margin: "16px 0", fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
         Switching reloads the app with that festival's lineup and map.
-        {festivalPhotoCredits().length > 0 && <> <button data-photo-credits-open="1" onClick={() => setCreditsOpen(true)} style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", textDecoration: "underline", textUnderlineOffset: 2, cursor: "pointer" }}>Photo credits</button></>}
+        {festivalPhotoCredits().length > 0 && <> <button data-photo-credits-open="1" className="hit" onClick={() => setCreditsOpen(true)} style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", textDecoration: "underline", textUnderlineOffset: 2, cursor: "pointer" }}>Photo credits</button></>}
       </p>
       {creditsOpen && <PhotoCreditsSheet onClose={() => setCreditsOpen(false)} />}
       <FieldButton onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "lineup", artist: null }); }}>Build plan</FieldButton>

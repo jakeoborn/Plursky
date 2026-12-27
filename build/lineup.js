@@ -650,7 +650,7 @@ function LineupOverview({
   var pct = m => `${(m - t0) / span * 100}%`;
   var nowMin = liveNight && NOW.time ? toNightMin(NOW.time) : null;
   var showNow = nowMin != null && nowMin >= t0 && nowMin <= t1;
-  var step = span > 8 * 60 ? 120 : 60;
+  var step = span > 6 * 60 ? 120 : 60;
   var ticks = [];
   for (var m = Math.ceil(t0 / step) * step; m <= t1; m += step) ticks.push(m);
   var tick = m => {
@@ -5477,6 +5477,7 @@ function ShareLineupButton({
     }
     return next;
   });
+  useEscapeToClose(() => _setOpen(false));
   var [linkOpen, setLinkOpen] = React.useState(false);
   var [cardOpen, setCardOpen] = React.useState(false);
   var [busy, setBusy] = React.useState(false);

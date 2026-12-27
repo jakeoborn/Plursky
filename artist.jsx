@@ -645,7 +645,7 @@ function ShareArtistButton({ artist, backed }) {
     }
   };
   return (
-    <button onClick={handleShare} aria-label={copied ? "Link copied" : "Share artist"} style={{
+    <button onClick={handleShare} aria-label={copied ? "Link copied" : "Share artist"} className="hit" style={{
       width: 32, height: 32, borderRadius: 32,
       background: copied ? "rgba(var(--signal-rgb),0.85)" : backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.15)",
       backdropFilter: "blur(8px)",
@@ -2442,7 +2442,7 @@ function _ArtistScreenBody({ a, state, setState }) {
               <div data-setlists-empty={slError ? "error" : "none"} className="duo-body-s duo-ink2" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "6px 12px", lineHeight: 1.45 }}>
                 <span>{slError ? "Setlists didn't load." : "No setlists documented yet."}</span>
                 {slError && (
-                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} style={{
+                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} className="hit" style={{
                     minHeight: 32, padding: "0 12px", borderRadius: 999,
                     background: "var(--s3)", border: "none",
                     color: "var(--ink)", fontSize: 13, fontWeight: 600, fontFamily: "inherit",

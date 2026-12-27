@@ -628,13 +628,13 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
           }}
         />
         {q && (
-          <button onClick={() => setQ("")} style={{
+          <button onClick={() => setQ("")} className="hit" style={{
             background: "var(--paper-2)", border: "none", borderRadius: 99,
             width: 20, height: 20, color: "var(--muted)", fontSize: 13,
             cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
           }} aria-label="Clear">×</button>
         )}
-        <button onClick={onClose} style={{
+        <button onClick={onClose} className="hit" style={{
           background: "transparent", border: "none", color: "var(--ember-ink)",
           fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
           cursor: "pointer", whiteSpace: "nowrap",
@@ -650,7 +650,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               {QUICK.map((t, qi) => (
                 <button key={t.label} onClick={() => setQ(t.q)} style={{
                   background: "var(--paper-2)", border: "1px solid var(--line-2)",
-                  borderRadius: 999, padding: "6px 14px", cursor: "pointer",
+                  borderRadius: 999, minHeight: 36, padding: "6px 14px", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1, color: "var(--ink)",
                   fontWeight: 600, transition: "background 0.12s, border-color 0.12s",
                   animation: `springIn 0.3s ease-out ${qi * 25}ms both`,
@@ -971,6 +971,13 @@ function plurskyNavTo(url, replace) {
   if (replace) _plkNavReplace(url); else _plkNavPush(url);
 }
 
+// The in-app Back list after the browser moved to a screen: a step back uses up
+// its last entry, any other jump starts it over.
+function _navStackAfter(stack, tab, artist) {
+  const last = stack[stack.length - 1];
+  return last && last.tab === tab && (last.artist || null) === artist ? stack.slice(0, -1) : [];
+}
+
 function App() {
   // First-time visitors get the welcome wizard auto-fired (hybrid C):
   // the wizard collects name + offers Spotify/notifications, but every
@@ -1250,11 +1257,15 @@ function App() {
     }));
   }, []);
 
+  // With nothing behind it (the screen was opened from a link or a refresh),
+  // Back closes the artist, or goes up to the tab the screen lives under. It
+  // used to change nothing on Artists, Past festivals and Recap.
   const _popNav = React.useCallback(() => {
     setState(prev => {
       const stack = [...(prev._navStack || [])];
       const entry = stack.pop();
-      if (!entry) return { ...prev, artist: null };
+      if (!entry) return prev.artist ? { ...prev, artist: null }
+        : { ...prev, tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me", pastEdition: null };
       return { ...prev, ...entry, _navStack: stack };
     });
   }, []);
@@ -1315,6 +1326,7 @@ function App() {
       _navFollowRef.current = true;
       setState(p => ({
         ...p, tab: nextTab, artist: nextArtist,
+        _navStack: _navStackAfter(p._navStack || [], nextTab, nextArtist),
         // A look-back's cap holds while Back/Forward stays on that festival.
         ...(nextTab === "past" ? { pastEdition: nextEdition, pastBefore: nextEdition && p.pastEdition
           && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null } : {}),
@@ -1494,7 +1506,7 @@ function App() {
               active={meFold.includes(state.tab) ? "me" : state.tab}
               current={state.artist ? null : state.tab}
               railOnly={!!state.artist}
-              onChange={t => setState({ ...state, tab: t, artist: null })}
+              onChange={t => setState({ ...state, tab: t, artist: null, _navStack: [] })}
             />
           );
         })()}
@@ -1548,6 +1560,11 @@ styleTag.textContent = `
   @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
   button:active { opacity: 0.75; }
+  /* A small button with a full 44px finger target: looks the same, taps easier. */
+  /* The map's credits button sits above the search sheet, not under it. */
+  [data-wide="full"] .maplibregl-ctrl-bottom-right { bottom: 128px; }
+  .hit { position: relative; }
+  .hit::after { content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
   @keyframes confetti-fall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
 `;
 document.head.appendChild(styleTag);
