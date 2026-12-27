@@ -517,13 +517,13 @@ export const READER = 2;
 // news. `every` takes all pictures, for a site that names them nothing ("FEED.avif").
 const POSTER = /line[-_ ]?up|poster|cartaz|cartel|set[-_ ]?times?|schedule|timetable|horarios?/i;
 export function posterImages(html, every = false) {
-  const files = String(html).replace(/\\\//g, "/").match(/(?:https?:)?\/[^\s"'()<>\\,&?]+\.(?:png|jpe?g|webp|avif)/gi) || [];
+  const files = String(html).replace(/\\\//g, "/").match(/[^\s"'()<>\\,&?]+\.(?:png|jpe?g|webp|avif)/gi) || [];
   const out = new Set();
   for (const f of files) {
     let name = f.split("/").pop();
     try { name = decodeURIComponent(name).split("/").pop(); } catch { /* not encoded */ }
     // One picture in several sizes: WordPress "-768x1024", "-scaled"; Webflow "-p-1080".
-    name = name.replace(/(?:-\d{2,4}x\d{2,4}|-scaled|-p-\d{3,4})(?=\.\w+$)/i, "");
+    name = name.replace(/(?:-\d{2,4}x\d{2,4}|-scaled|-p-\d{3,4})+(?=\.\w+$)/i, "");
     if (every || POSTER.test(name)) out.add(name);
   }
   return [...out].sort().slice(0, 60);

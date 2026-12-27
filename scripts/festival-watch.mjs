@@ -789,9 +789,10 @@ async function selfTest() {
   {
     // Real file names, 2026-12-27.
     const lan = f => `<img src="https://x.imgix.net/2026/09/${f}?w=1024&fm=webp"><img src="https://x.imgix.net/logo.png">`, first = "dac358a4-lan-lineup-day-locals.jpg";
-    const wp = ["", "-225x300", "-768x1024", "-1152x1536", "-scaled"].map(z => `https://veldmusicfestival.com/wp-content/uploads/2026/11/VELD27-LINEUP-3x4-2${z}.png 300w`).join(", ");
+    const wp = ["", "-225x300", "-768x1024", "-1152x1536", "-scaled", "-scaled-768x1024"].map(z => `https://veldmusicfestival.com/wp-content/uploads/2026/11/VELD27-LINEUP-3x4-2${z}.png 300w`).join(", ");
     ok("posters: one picture in several sizes is one picture", posterImages(`<img srcset="${wp}">`).join() === "VELD27-LINEUP-3x4-2.png");
     ok("posters: an escaped address in a script is read, a logo is not", posterImages('{"img":"https:\\/\\/a.com\\/2026%2FSet-Times_Fri.jpg"} <img src="/img/logo.png">').join() === "Set-Times_Fri.jpg");
+    ok("posters: an address with no folder is read", posterImages('<img src="set-times.jpg"><img src=poster.webp>').join() === "poster.webp,set-times.jpg");
     ok("posters: a site that names its pictures nothing is read in full on request", posterImages('<img src="https://a.com/x/6ae9_FEED.avif">', true).join() === "6ae9_FEED.avif" && !posterImages('<img src="https://a.com/x/6ae9_FEED.avif">').length);
     const ed0 = { id: "lan-2026", name: "LAN", year: 2026, acts: ["Kaskade"], timed: false, prevLineup: [] }, sig = f => pageSignal(lan(f), index, [2026]);
     const got = compareSignals(ed0, "u", sig(first), pageSignal(lan(first) + lan("c1-lan-set-times-night1.jpg"), index, [2026]));
