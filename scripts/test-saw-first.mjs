@@ -1,0 +1,119 @@
+#!/usr/bin/env node
+// "Who did you see first?" (/first/).
+//   1. Every line in first/data.json is read again from careers.json, by code
+//      that shares nothing with the generator: both sets exist, their order on
+//      the stage is right, and the festival counts before and since are right.
+//      Four mutations prove that reading can fail.
+//   2. The page in a browser: pick years, see the acts, remove one, share, and
+//      open a shared list without losing your own.
+//      node scripts/test-saw-first.mjs          both
+//      node scripts/test-saw-first.mjs data     the first part only
+import fs from 'node:fs';
+import http from 'node:http';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const J = p => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
+let bad = 0, n = 0;
+const check = (ok, m) => { n++; if (!ok) { bad++; if (bad < 30) console.log(`  ✗ ${m}`); } return ok; };
+
+const careers = J('data/artists/careers.json'), facts = J('data/artists/facts.json').artists, data = J('first/data.json');
+const mins = t => { const [h, m] = t.split(':').map(Number); return (h < 8 ? h + 24 : h) * 60 + m; };
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]/g, '').replace(/(.)stage$/, '$1');
+const stageNights = new Map();
+for (const a of Object.values(careers.artists)) for (const r of a.b) if (r[2] && r[4] && r[3] && r[2] < data.asOf) {
+  const k = [careers.festivals[r[1]].name, r[2], fold(r[3])].join('|');
+  stageNights.set(k, (stageNights.get(k) || new Set()).add(mins(r[4])));
+}
+const nameOf = new Map(careers.festivals.map(f => [f.id, f.name]));
+function problems(id, f, act) {
+  const [key, date, stage, start, pos, of, before, since, li] = f, out = [], a = careers.artists[key], late = act?.late?.[li];
+  if (!a || a.pending || !late) return ['no such act, act under review, or no later set'];
+  if (a.n !== act.n) out.push('name');
+  const rows = a.b.filter(r => r[2] && r[2] < data.asOf), place = (fest, d, s, t) => { const o = [...(stageNights.get([fest, d, fold(s)].join('|')) || [])].sort((x, y) => x - y); return [o.indexOf(mins(t)) + 1, o.length]; };
+  if (!rows.some(r => careers.festivals[r[1]].id === id && r[2] === date && r[3] === stage && r[4] === start)) out.push('the early set is not in the records');
+  if (String(place(nameOf.get(id), date, stage, start)) !== String([pos, of])) out.push('the early set is out of order');
+  if (pos / of > 0.6 || of < 4 || before > 3 || since < 8) out.push('not early by the page\'s own rule');
+  const fests = when => new Set(rows.filter(r => careers.festivals[r[1]].id !== id && when(r[2])).map(r => r[1]));
+  const was = fests(d => d < date), firsts = [...fests(d => d > date)].filter(i => !was.has(i));
+  if (was.size !== before || firsts.length !== since) out.push(`festivals before and since are ${was.size} and ${firsts.length}, the page says ${before} and ${since}`);
+  const then = rows.filter(r => careers.festivals[r[1]].name === late[0] && r[3] === late[1] && r[4] === late[2] && r[2] > date);
+  if (!then.some(r => String(place(late[0], r[2], late[1], late[2])) === String([late[3], late[4]]))) out.push('the later set is not in the records');
+  if (late[3] < late[4] - 1) out.push('the later set is not a last or next to last set');
+  const rel = facts[key]?.first?.[2];
+  if (rel && +id.slice(-4) - rel > 6) out.push('first release is too old for "early"');
+  return out;
+}
+let lines = 0;
+for (const s of data.series) for (const [id, year, list] of s.eds) {
+  check(nameOf.has(id) || !list.length, `${id} is not in the records`);
+  check(id.endsWith(String(year)) || !/\d{4}$/.test(id), `${id} is listed as ${year}`);
+  for (const f of list) { lines++; const p = problems(id, f, data.acts[f[0]]); check(!p.length, `${id} ${f[0]}: ${p.join('; ')}`); }
+}
+check(lines > 1000, `only ${lines} early sets in the data`);
+for (const [k, a] of Object.entries(data.acts)) if (a.p) check(fs.existsSync(path.join(ROOT, 'artists', k, 'index.html')), `links /artists/${k}/, which has no page`);
+{
+  const [id, , list] = data.series.flatMap(s => s.eds).find(e => e[2].length), f = list[0], act = data.acts[f[0]];
+  const mut = (m, g, a = act) => check(problems(id, g, a).length > 0, `control: ${m} should fail`);
+  mut('a wrong start time', f.map((v, i) => i === 3 ? '04:44' : v));
+  mut('a wrong place in the order', f.map((v, i) => i === 4 ? v + 1 : v));
+  mut('a wrong count since', f.map((v, i) => i === 7 ? v + 1 : v));
+  mut('a later set that never was', f, { ...act, late: act.late.map(l => [l[0], 'No Such Stage', ...l.slice(2)]) });
+}
+
+if (process.argv[2] !== 'data') {
+  const { chromium } = await import('playwright');
+  const TYPES = { '.html': 'text/html', '.css': 'text/css', '.js': 'text/javascript', '.webp': 'image/webp', '.json': 'application/json', '.woff2': 'font/woff2', '.png': 'image/png' };
+  const server = http.createServer((q, r) => {
+    const f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0]).replace(/\/$/, '/index.html'));
+    fs.readFile(f, (e, d) => { r.writeHead(e || !f.startsWith(ROOT) ? 404 : 200, { 'content-type': TYPES[path.extname(f)] || 'application/octet-stream' }); r.end(e ? '' : d); });
+  });
+  await new Promise(ok => server.listen(0, '127.0.0.1', ok));
+  const BASE = `http://127.0.0.1:${server.address().port}/first/`;
+  const executablePath = [process.env.CHROME_PATH, '/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(p => p && fs.existsSync(p));
+  const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
+  try {
+    const ctx = await browser.newContext({ viewport: { width: 320, height: 640 }, reducedMotion: 'reduce', serviceWorkers: 'block' });
+    await ctx.route(u => u.hostname !== '127.0.0.1', r => r.abort());
+    const page = await ctx.newPage();
+    page.on('pageerror', e => check(false, `page error: ${e.message}`));
+    const names = () => page.$$eval('#list h3', hs => hs.map(h => h.textContent));
+    await page.goto(BASE); await page.waitForSelector('#fests li');
+    check(await page.isVisible('#example .find') && !await page.isVisible('#results'), 'opens on an example, with no results yet');
+    check(await page.locator('#fests li').count() === 8, 'opens on eight festivals');
+    await page.fill('#q', 'edc 2'); check(/No festival/.test(await page.textContent('#none')), 'says when no festival matches');
+    await page.fill('#q', 'dwp'); check((await page.textContent('#fests')).includes('Djakarta'), 'finds a festival by its short name');
+    await page.fill('#q', 'edclv'); await page.fill('#q', 'edc las');
+    await page.click('[aria-label="EDC Las Vegas 2011"]');
+    check(await page.getAttribute('[aria-label="EDC Las Vegas 2011"]', 'aria-pressed') === 'true', 'a picked year reads as pressed');
+    const ed = data.series.flatMap(s => s.eds).find(e => e[0] === 'edc-las-vegas-2011');
+    check((await page.textContent('#bar-n')) === `${ed[2].length} artists caught early`, 'the bar counts the acts in the data');
+    await page.fill('#q', ''); await page.click('#see');
+    check((await page.textContent('#res-h')).includes(`${ed[2].length} artists`), 'the heading counts the same');
+    if (await page.isVisible('#more')) await page.click('#more');
+    const all = await names(); check(all.length === ed[2].length && new Set(all).size === all.length, 'lists every act once');
+    await page.click('#list .drop'); check(!(await names()).includes(all[0]), 'a missed act leaves the list');
+    await page.waitForFunction(() => !document.getElementById('send').disabled, null, { timeout: 15000 });
+    const card = await page.evaluate(async () => { const i = document.getElementById('card'); await i.decode(); return { w: i.naturalWidth, h: i.naturalHeight, alt: i.alt }; });
+    check(card.w === 1080 && card.h === 1920 && !card.alt.includes(all[0]) && card.alt.includes(all[1]), 'the picture is 1080 x 1920 and shows the acts left');
+    await page.evaluate(() => { Object.defineProperty(navigator, 'clipboard', { value: { writeText: t => { window.__copied = t; return Promise.resolve(); } }, configurable: true }); });
+    await page.click('#copy'); const link = await page.evaluate(() => window.__copied);
+    check(/^https:\/\/plursky\.com\/first\/#p=edc-las-vegas-2011&x=/.test(link), `the link carries the list after the # (${link})`);
+    check(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'fits a 320 px phone');
+    check(await page.evaluate(() => [...document.querySelectorAll('button,.btn')].filter(b => b.checkVisibility()).every(b => b.getBoundingClientRect().height >= 44)), 'every button is at least 44 px tall');
+    await page.reload(); await page.waitForSelector('#list h3'); check(!(await names()).includes(all[0]), 'picks and removals survive a reload');
+    // A friend's link: their list, read only, and yours untouched.
+    await page.goto('about:blank'); await page.goto(`${BASE}#p=coachella-2012`); await page.waitForSelector('#list h3');
+    check(/^They caught/.test(await page.textContent('#res-h')) && !await page.isVisible('#pick') && !await page.isVisible('.drop'), 'a shared link opens their list, read only');
+    await page.click('#mine'); check(/^You caught/.test(await page.textContent('#res-h')) && (await page.textContent('#res-n')).includes('EDC Las Vegas 2011') && !(await page.textContent('#res-n')).includes('Coachella'), 'your own picks are still yours');
+    await page.goto('about:blank'); await page.goto(`${BASE}#add=coachella-2012`); await page.waitForSelector('#list h3');
+    check(/EDC Las Vegas 2011, Coachella 2012/.test(await page.textContent('#res-n')) && !page.url().includes('#'), 'a past festival page adds its year to yours');
+    await page.goto('about:blank'); await page.goto(`${BASE}#p=no-such-festival,<img>`); await page.waitForSelector('#fests li');
+    check(await page.isVisible('#pick'), 'a broken link opens the normal page');
+    await page.route('**/first/data.json', r => r.abort()); await page.goto('about:blank'); await page.goto(BASE);
+    await page.waitForFunction(() => /didn't load/.test(document.getElementById('none').textContent)); check(await page.isVisible('#none'), 'says so when the data does not load');
+  } finally { await browser.close(); server.close(); }
+}
+if (bad) { console.log(`✗ saw first: ${bad} of ${n} checks failed`); process.exit(1); }
+console.log(`✓ saw first: ${n} checks, ${lines} early sets read again from the records`);
