@@ -2556,21 +2556,12 @@ function MapScreen({ state, setState }) {
   // Search matches stages AND artists. Artist rows surface as
   // "Artist → stage", and tapping focuses that performer's stage on the map.
   const searchQuery = search.trim().toLowerCase();
-  // Relevance score so "mar" surfaces "Marshmello" above "Armin van…" etc.
-  // exact > prefix > word-start > substring, with a small tier tiebreak so
-  // headliners win ties. (report-card #7)
-  const _relevance = (name, term) => {
-    const n = name.toLowerCase();
-    if (n === term) return 100;
-    if (n.startsWith(term)) return 80;
-    if (n.split(/\s+/).some(w => w.startsWith(term))) return 60;
-    if (n.includes(term)) return 40;
-    return 0;
-  };
+  // billedNameRank puts "Marshmello" above "Armin van…" for "mar", with a small
+  // tier tiebreak so headliners win ties. (report-card #7)
   const stageMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return STAGES
-      .map(s => ({ s, score: _relevance(s.name, searchQuery) }))
+      .map(s => ({ s, score: billedNameRank(s.name, searchQuery) }))
       .filter(x => x.score > 0)
       .sort((a, b) => b.score - a.score)
       .map(x => x.s);
@@ -2578,7 +2569,7 @@ function MapScreen({ state, setState }) {
   const artistMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return ARTISTS
-      .map(a => ({ a, score: _relevance(a.name, searchQuery) }))
+      .map(a => ({ a, score: billedNameRank(a.name, searchQuery) }))
       .filter(x => x.score > 0)
       .sort((x, y) => (y.score - x.score) || ((y.a.tier || 0) - (x.a.tier || 0)))
       .slice(0, 16)

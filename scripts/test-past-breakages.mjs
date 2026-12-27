@@ -10,6 +10,7 @@
 //   card time  a photo card prints when it was taken, not when it was imported
 //   filters    no "Live" filter before set times exist (#693), no "TBA 20" tab (#449)
 //   search     a weekday finds that weekday, on a festival that opens on a Wednesday
+//   spelling   "tiesto" finds Tiësto and "above and beyond" finds Above & Beyond
 //   covered    nothing floats over a paywall button (#101) or the last row of a tab
 //   return     coming back from an artist keeps the chosen day
 //   live       My plan on a live night keeps Share in reach (#540)
@@ -187,6 +188,32 @@ const CASES = {
     check(found.wed && found.wedLabel, "search: \"wed\" does not find Wednesday's acts at Lost Lands");
     check(found.fri, "search: \"fri\" finds Wednesday's acts at Lost Lands");
     check(/Wednesday/.test(found.chips) && !/Kinetic/.test(found.chips), "search: the suggestions are another festival's");
+    await page.context().close();
+  },
+
+  async spelling() {
+    // Search and the Lineup tab, on a festival with set times: EDC bills Tiësto and Above & Beyond.
+    const page = await open("edc-lv-2026", { tab: "lineup" });
+    const found = await page.evaluate(async () => {
+      const wait = ms => new Promise(r => setTimeout(r, ms)), set = Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value").set;
+      const box = document.body.appendChild(document.createElement("div"));
+      ReactDOM.createRoot(box).render(React.createElement(SearchModal, { onClose() {}, onSelectArtist() {}, saved: [] }));
+      await wait(300);
+      const input = box.querySelector("input"), out = {};
+      for (const q of ["tiesto", "above and beyond"]) {
+        set.call(input, q); input.dispatchEvent(new Event("input", { bubbles: true }));
+        await wait(300);
+        out[q] = box.innerText;
+      }
+      box.remove();
+      return out;
+    });
+    check(/Tiësto/i.test(found.tiesto), "spelling: Search does not find Tiësto for \"tiesto\"");
+    check(/Above & Beyond/i.test(found["above and beyond"]), "spelling: Search does not find Above & Beyond for \"above and beyond\"");
+    await page.locator('button[aria-label*="earch"]').first().click();
+    await page.getByPlaceholder("Search artists, stages, genres…").fill("tiesto");
+    await page.waitForTimeout(400);
+    check(/Tiësto|other day/i.test(await text(page)), "spelling: the Lineup tab does not find Tiësto for \"tiesto\"");
     await page.context().close();
   },
 

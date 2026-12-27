@@ -2609,22 +2609,45 @@ const ARTISTS = [
 // flagged guess beats tagging nothing at all.
 // Folds a billed name for search: accents dropped, case ignored, and the
 // stylized letters festivals bill with read as the letters they stand for
-// (III Points bills Yousuke Yukimatsu as "¥ØU$UK€ ¥UK1MAT$U"). Spaces and
-// punctuation are dropped, so "yuki matsu" and "Yukimatsu" both match.
-// Apply it to BOTH sides of a comparison.
-const _STYLIZED_LETTERS = { "¥": "y", "ø": "o", "$": "s", "€": "e", "1": "i" };
-function foldBilledName(s) {
+// (III Points bills Yousuke Yukimatsu as "¥ØU$UK€ ¥UK1MAT$U"). Punctuation is
+// dropped; words stay apart, one space between them.
+const _STYLIZED_LETTERS = { "¥": "y", "ø": "o", "$": "s", "€": "e", "1": "i", "¢": "c", "ƶ": "z", "ł": "l", "æ": "ae", "œ": "oe", "ß": "ss", "ð": "d", "đ": "d", "ı": "i", "λ": "a", "ξ": "e", "я": "r", "ʊ": "u" };
+function foldBilledWords(s) {
   return String(s || "").toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "")
-    .replace(/[¥ø$€1]/g, c => _STYLIZED_LETTERS[c]).replace(/[^\p{L}\p{N}]+/gu, "");
+    .replace(/[¥ø$€1¢ƶłæœßðđıλξяʊ]/g, c => _STYLIZED_LETTERS[c])
+    // An apostrophe joins (Anfisa's, Rob Gasd'rop), every other mark parts two words.
+    .replace(/['’‘`]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 }
-// Does `query` find `name`? A plain substring, or the folded forms.
-function billedNameMatches(name, query) {
-  const q = String(query || "").trim().toLowerCase();
-  if (!q) return false;
-  if (String(name || "").toLowerCase().includes(q)) return true;
-  const fq = foldBilledName(q);
-  return !!fq && foldBilledName(name).includes(fq);
+const _foldedBillings = new Map();
+function _foldedBilling(name) {
+  let f = _foldedBillings.get(name);
+  if (!f) {
+    const words = foldBilledWords(name), bare = words.replace(/\band\b/g, " ").replace(/ +/g, " ").trim();
+    f = { words, bare, joined: words.replace(/ /g, ""), bareJoined: bare.replace(/ /g, "") };
+    _foldedBillings.set(name, f);
+  }
+  return f;
 }
+// How well `query` finds `name`, for every search box in the app: 100 the whole
+// name, 80 its start, 60 the start of a word, 40 anywhere in it, 0 not at all.
+// "tiesto" finds Tiësto, "above and beyond" finds Above & Beyond, and "yuki
+// matsu" finds Yukimatsu. One letter is compared as typed: folded, "$" would
+// find every name with an s in it.
+function billedNameRank(name, query) {
+  const q = String(query || "").trim().toLowerCase(), n = String(name || "").toLowerCase();
+  if (!q || !n) return 0;
+  const rank = (text, term) => !term ? 0 : text === term ? 100 : text.startsWith(term) ? 80 : text.includes(" " + term) ? 60 : text.includes(term) ? 40 : 0;
+  const typed = rank(n, q), fq = foldBilledWords(q);
+  if (typed === 100 || fq.length < 2) return typed;
+  const f = _foldedBilling(name), bare = fq.replace(/\band\b/g, " ").replace(/ +/g, " ").trim();
+  const joined = fq.replace(/ /g, ""), bareJoined = bare.replace(/ /g, "");
+  return Math.max(typed, rank(f.words, fq), rank(f.bare, bare),
+    // Spaces typed differently from the billing. From four letters up, so a
+    // short term does not match across the gap between two words.
+    joined.length >= 4 && f.joined.includes(joined) ? 40 : 0,
+    bareJoined.length >= 4 && f.bareJoined.includes(bareJoined) ? 40 : 0);
+}
+function billedNameMatches(name, query) { return billedNameRank(name, query) > 0; }
 function resolvedStageAnchors(cfg) {
   const byId = new Map();
   for (const g of (cfg?.gpsAnchors || [])) {

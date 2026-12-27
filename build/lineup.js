@@ -7,9 +7,6 @@ function isLegendary(a) {
   }
   return false;
 }
-function _searchFold(s) {
-  return String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-}
 function _msToIcsDate(ms) {
   var d = new Date(ms);
   var pad = n => String(n).padStart(2, "0");
@@ -1085,7 +1082,6 @@ function LineupScreen({
   });
   var _schedTBA = typeof isScheduleTBA === "function" && isScheduleTBA() || shortlistMode();
   var _untimed = shortlistMode();
-  var _fold = _untimed ? _searchFold : s => String(s || "").toLowerCase();
   var [filter, setFilter] = React.useState("all");
   var [stageFilter, setStageFilter] = React.useState("all");
   var [tierFilter, setTierFilter] = React.useState("all");
@@ -1345,7 +1341,7 @@ function LineupScreen({
   var savedSetIds = React.useMemo(() => new Set(state.saved), [state.saved]);
   var _acrossDays = _untimed && (!!q.trim() || filter === "saved");
   var dayArtists = React.useMemo(() => {
-    var term = _fold(q.trim());
+    var term = q.trim();
     return lineupFor(weekendFilter).filter(a => _acrossDays || a.day === day).filter(a => weekendFilter === "all" || actPlaysWeekend(a, weekendFilter)).filter(a => filter === "all" || (filter === "saved" ? savedSetIds.has(a.id) : isSetLive(a))).filter(a => stageFilter === "all" || a.stage === stageFilter).filter(a => genreFilter === "all" || a.genre === genreFilter).filter(a => {
       if (tierFilter === "all") return true;
       if (tierFilter === "head") return a.tier === 3;
@@ -1356,7 +1352,7 @@ function LineupScreen({
     }).filter(a => {
       if (!term) return true;
       var st = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-      return _fold(a.name).includes(term) || _fold(a.genre).includes(term) || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term) || billedNameMatches(a.genre, term) || billedNameMatches(st?.name, term);
     }).sort((a, b) => {
       if (_acrossDays && a.day !== b.day) return (a.day ?? 99) - (b.day ?? 99);
       if (sortBy === "tier") {
@@ -1370,12 +1366,12 @@ function LineupScreen({
     });
   }, [day, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q, savedSetIds, _nowBucket, _acrossDays]);
   var _otherDayHits = React.useMemo(() => {
-    var term = _fold(q.trim());
+    var term = q.trim();
     if (!term) return 0;
     return lineupFor(weekendFilter).filter(a => {
       if (a.day === day) return false;
       var st = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-      return _fold(a.name).includes(term) || _fold(a.genre).includes(term) || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term) || billedNameMatches(a.genre, term) || billedNameMatches(st?.name, term);
     }).length;
   }, [q, day, weekendFilter]);
   var attendV = useAttendVersion();

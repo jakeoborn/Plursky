@@ -6406,8 +6406,8 @@ function _ReviewPicker({
       return new Set();
     }
   }, [fid]);
-  var term = q.trim().toLowerCase();
-  var sets = _reviewLineup(first, night).filter(a => !term || a.name.toLowerCase().includes(term)).sort((a, b) => saved.has(b.id) - saved.has(a.id) || (typeof toNightMin === "function" && a.start && b.start ? toNightMin(a.start) - toNightMin(b.start) : 0));
+  var term = q.trim();
+  var sets = _reviewLineup(first, night).filter(a => !term || billedNameMatches(a.name, term)).sort((a, b) => saved.has(b.id) - saved.has(a.id) || (typeof toNightMin === "function" && a.start && b.start ? toNightMin(a.start) - toNightMin(b.start) : 0));
   var nights = Object.entries(cfg && cfg.dayDates || {}).map(([n, d]) => ({
     n: Number(n),
     label: d.short || `DAY ${n}`
@@ -11714,12 +11714,12 @@ function MemoriesScreen({
   }), React.createElement(MemoryGrid, {
     allMoments: (() => {
       var canon = wallMoments;
-      var q = memQuery.trim().toLowerCase();
+      var q = memQuery.trim();
       if (!q) return canon;
       return canon.filter(m => {
         var a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
         var s = a ? STAGES.find(st => st.id === a.stage) : null;
-        return (a?.name || "").toLowerCase().includes(q) || (m.confirmedSong || "").toLowerCase().includes(q) || (s?.name || "").toLowerCase().includes(q);
+        return billedNameMatches(a?.name, q) || billedNameMatches(m.confirmedSong, q) || billedNameMatches(s?.name, q);
       });
     })(),
     onOpenLightbox: openLightbox

@@ -235,6 +235,7 @@
   {"id": "live-8", "commit": "this change", "what": "the first tap back to the opening map style did nothing", "guards": ["test:test-past-breakages"]},
   {"id": "msg-1", "commit": "this change", "what": "a waiting message was dropped when the server answered with a setup error", "guards": ["test:test-private-messages"]},
   {"id": "setlist-200", "commit": "this change", "what": "a Wi-Fi login page or proxy error read as \"no setlists\" for a day", "guards": ["test:test-setlist-404"]},
-  {"id": "wellness-ink", "commit": "this change", "what": "wellness panel readings nearly invisible in Light", "guards": ["test:test-past-breakages"]}
+  {"id": "wellness-ink", "commit": "this change", "what": "wellness panel readings nearly invisible in Light", "guards": ["test:test-past-breakages"]},
+  {"id": "search-spelling", "commit": "this change", "what": "\"tiesto\" did not find Tiësto, and \"sonar\" did not find Sónar", "guards": ["test:test-past-breakages", "test:test-tagger-trusted-gps"]}
  ]
 }
