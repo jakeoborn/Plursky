@@ -6195,7 +6195,7 @@ function _LibraryCover({ moment, onClick, label }) {
   const thumb = useMomentThumb(moment);
   if (!moment) return null;
   return (
-    <button onClick={onClick} aria-label={label || "Open this set's photos"} style={{
+    <button className="vx-memory-cover" data-cover={thumb && !thumb.url && (thumb.status || thumb.noPoster) ? "none" : ""} onClick={onClick} aria-label={label || "Open this set's photos"} style={{
       flexShrink: 0, width: 56, height: 56, borderRadius: "var(--rad-sm)", padding: 0, cursor: "pointer",
       overflow: "hidden", border: "none", background: "var(--s3)",
       position: "relative",
@@ -6309,7 +6309,7 @@ function LibraryGroupCard({ group, onOpenLightbox, onArtistClick, onReview, onSe
     ? () => onArtistClick(group.artistId)
     : (group.ordered.length > 0 ? () => openAt(0) : null);
   return (
-    <div className="duo-card" style={{
+    <div className={`duo-card${group.kind === "set" && group.hero ? " vx-memory" : ""}`} style={{
       marginTop: 10, padding: "10px 12px 10px 16px",
       // Review and Between sets keep their spine as an inset edge; a set
       // card has none (stage colours stay on the map).
@@ -6318,7 +6318,8 @@ function LibraryGroupCard({ group, onOpenLightbox, onArtistClick, onReview, onSe
       // resolves and cannot jump when it fails, so scroll survives both.
       minHeight: 64, boxSizing: "border-box",
     }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+      <div className="vx-memory-head" style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        {group.kind === "set" && !group.hero && group.artist && <DuoAvatar name={group.artist.name} size={44} />}
         <button
           onClick={titleTap || undefined}
           disabled={!titleTap}
@@ -8098,7 +8099,7 @@ function MemoriesScreen({ state, setState }) {
                       outside the viewport are not in the DOM and hold no
                       decoded media, and the spacer keeps the scroll position. */}
                   {day.groups.map(g => (
-                    <_LazyMount key={`${g.key}:${mediaEpoch}`} minHeight={g.count > 0 ? 120 : 76}>
+                    <_LazyMount key={`${g.key}:${mediaEpoch}`} minHeight={g.kind === "set" && g.hero ? 280 : g.count > 0 ? 120 : 76}>
                       <LibraryGroupCard
                         group={g}
                         onOpenLightbox={openLightbox}
@@ -8147,6 +8148,7 @@ function MemoriesScreen({ state, setState }) {
         {/* Storage meter + per-night CLEAR + CLEAR-ALL is destructive admin —
             keep it off the browse surface, behind ⚙ MANAGE. */}
         {manage && <MomentStorage all={all} onChange={() => setAll(_readMoments())} />}
+        {view === "library" && filter !== "recaps" && Object.values(getAllAttended()).some(ids => ids.length > 0) && <PhotoCreditLink />}
       </ScrollBody>
     </ScreenFrame>
   );

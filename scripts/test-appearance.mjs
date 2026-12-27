@@ -202,7 +202,9 @@ try {
       const rg = document.createRange(); rg.selectNodeContents(el);
       const r = [...rg.getClientRects()].find(q => q.width > 1 && q.height > 1 && q.bottom > 0 && q.top < H && q.right > 0 && q.left < W);
       if (!r) continue;
-      const x = Math.min(W - 1, Math.max(0, r.left + r.width / 2)), y = Math.min(H - 1, Math.max(0, r.top + r.height / 2));
+      // The middle of the part that is on screen: the middle of the whole box can
+      // lie past the edge, and the point then lands beside the text.
+      const x = (Math.max(0, r.left) + Math.min(W - 1, r.right)) / 2, y = (Math.max(0, r.top) + Math.min(H - 1, r.bottom)) / 2;
       const hit = document.elementFromPoint(x, y);
       if (!hit || !(hit === el || el.contains(hit) || hit.contains(el))) continue;   // covered
       // Walk up collecting backgrounds and opacity. A background image

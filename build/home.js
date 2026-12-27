@@ -5154,6 +5154,7 @@ function festivalPhotoFor(series, year) {
     var y = m ? +m[1] : 0;
     return y >= 1990 && y <= new Date().getFullYear() ? y : null;
   };
+  if (series === "edc-las-vegas") series = "edc-lv";
   var pics = festivalGalleryFor(series);
   var pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
   if (pick) return {
