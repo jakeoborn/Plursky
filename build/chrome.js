@@ -1439,6 +1439,36 @@ function DuoFace({
     onError: () => setFailed(photo)
   }) : _duoInitials(name));
 }
+function VxFaceTile({
+  name,
+  sub = "",
+  onClick,
+  big = false,
+  ...rest
+}) {
+  var rec = getPermanentArtistImage(name);
+  var [failed, setFailed] = React.useState(false);
+  return React.createElement("button", {
+    type: "button",
+    className: `vx-tile vx-face${big ? " vx-big" : ""}`,
+    onClick: onClick,
+    ...rest
+  }, rec && !failed && React.createElement("span", {
+    className: "vx-media",
+    "aria-hidden": "true"
+  }, React.createElement("img", {
+    src: rec.url,
+    alt: "",
+    loading: "lazy",
+    decoding: "async",
+    style: artistFaceStyle(rec),
+    onError: () => setFailed(true)
+  })), React.createElement("span", {
+    className: "vx-text"
+  }, React.createElement("b", {
+    className: "duo-name"
+  }, name), sub && React.createElement("span", null, sub)));
+}
 function DuoAvatar({
   name,
   size = 40,

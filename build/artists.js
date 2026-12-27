@@ -144,11 +144,49 @@ function ArtistsDirectoryScreen({
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
       if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || old.has(s) && _artFold(old.get(s)).includes(fq))) return false;
       return true;
-    }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
+    }).sort((x, y) => +(_artLetter(x) === "#") - +(_artLetter(y) === "#") || _artFold(x.n).localeCompare(_artFold(y.n)));
   }, [data, q, playing, fest, today, year]);
+  var lead = React.useMemo(() => {
+    if (!data) return null;
+    var _loop = function (y) {
+        var acts = [];
+        for (var a of data.artists) {
+          if (a.pending) continue;
+          var at = new Set(a.b.filter(b => ((b[1] || "").slice(0, 4) || String(data.festivals[b[0]].year || "")) === y).map(b => b[0]));
+          if (at.size > 2) acts.push({
+            a,
+            n: at.size
+          });
+        }
+        acts.sort((p, r) => r.n - p.n || p.a.n.localeCompare(r.a.n));
+        var top = [];
+        for (var x of acts) {
+          if (getPermanentArtistImage(x.a.n)) top.push(x);
+          if (top.length === 6) break;
+        }
+        if (top.length === 6) return {
+          v: {
+            year: y,
+            top
+          }
+        };
+      },
+      _ret;
+    for (var y of [year, String(+year - 1)]) {
+      _ret = _loop(y);
+      if (_ret) return _ret.v;
+    }
+    return null;
+  }, [data, year]);
+  var browsing = !q.trim() && !playing && fest === "";
   var items = React.useMemo(() => {
     var out = [];
     var cur = null;
+    if (browsing && lead) out.push({
+      t: "f",
+      key: "f:lead",
+      lead
+    });
     for (var a of list) {
       var L = _artLetter(a);
       if (L !== cur) {
@@ -166,7 +204,7 @@ function ArtistsDirectoryScreen({
       });
     }
     return out;
-  }, [list]);
+  }, [list, browsing, lead]);
   var back = () => {
     if (window._popNav) window._popNav();else setState(s => ({
       ...s,
@@ -289,7 +327,8 @@ function ArtistsDirectoryScreen({
 }
 var _ART_EST = {
   h: 40,
-  r: 72
+  r: 72,
+  f: 400
 };
 function _ArtistsWindow({
   items,
@@ -421,6 +460,36 @@ function _ArtistsWindow({
       left: 0,
       right: 0
     };
+    if (it.t === "f") return React.createElement("section", {
+      key: it.key,
+      "data-dir-item": it.key,
+      "data-dir-index": i,
+      "data-artists-lead": true,
+      "aria-labelledby": "art-lead-h",
+      style: {
+        ...pos,
+        padding: "8px 20px 16px",
+        boxSizing: "border-box"
+      }
+    }, React.createElement("h2", {
+      id: "art-lead-h",
+      className: "duo-title",
+      style: {
+        margin: "0 0 10px",
+        fontSize: 22
+      }
+    }, "Most booked in ", it.lead.year), React.createElement("div", {
+      className: "vx-mosaic"
+    }, it.lead.top.map(({
+      a,
+      n
+    }, k) => React.createElement(VxFaceTile, {
+      key: a.k,
+      big: k === 0,
+      name: a.n,
+      sub: `${n} lineups`,
+      onClick: () => onOpen(a)
+    }))));
     if (it.t === "h") return React.createElement("h2", {
       key: it.key,
       "data-dir-item": it.key,
@@ -708,7 +777,7 @@ function _careerModel(c, fests, today) {
     var mine = bs.filter(x => fests[x[1]].brand === br);
     var ys = [...new Set(mine.map(year))].sort(),
       moves = [];
-    var _loop = function (i) {
+    var _loop2 = function (i) {
       var from = mine.filter(x => year(x) === ys[i - 1]).slice(-1)[0],
         to = mine.find(x => year(x) === ys[i]);
       var timed = !!(from[4] && to[4]);
@@ -719,7 +788,7 @@ function _careerModel(c, fests, today) {
       });
     };
     for (var i = 1; i < ys.length; i++) {
-      _loop(i);
+      _loop2(i);
     }
     return {
       br,

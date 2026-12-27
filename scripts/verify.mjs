@@ -3272,6 +3272,17 @@ for (const [script, label] of [
     fail(`insider guides failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+{
+  console.log("▸ Photo pages: reviewed photos only under names, tiles filled, the archive folds, the guide plays");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-photo-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`photo pages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Safety & care on the Me tab opens the active festival's own page (board C54).
 {
   console.log("▸ Safety links — each festival opens its own safety page, and no row without a source");
