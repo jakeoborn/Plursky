@@ -1089,7 +1089,7 @@ function LineupScreen({
       if (a) return a.day;
     }
     var want = state.lineupDay || NOW.day,
-      has = n => ARTISTS.some(x => x.day == n);
+      has = n => activeLineup().some(x => x.day == n);
     if (has(want)) return want;
     var first = DAYS.find(d => has(d.n));
     return first ? first.n : has(null) ? null : want;
