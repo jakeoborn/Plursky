@@ -3210,8 +3210,8 @@ function MapScreen({ state, setState }) {
               }}>{rallySent ? "✓ CREW PINGED" : "📣 RALLY CREW"}</button>
             )}
             <button onClick={clearMeet} className="hit" style={{
-              background: "rgba(var(--ink-rgb),0.2)", border: "none", borderRadius: 999,
-              padding: "5px 12px", color: "var(--ink)", cursor: "pointer",
+              background: "transparent", border: "1px solid currentColor", borderRadius: 999,
+              padding: "5px 12px", color: "inherit", cursor: "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
             }}>× CANCEL</button>
           </div>
@@ -7322,7 +7322,8 @@ function BottomSheet({ stage, nowAtStage, dist, walk, peek, setPeek, meetMode, m
     // is left there is no group ETA to state.
     const knownEtas = [youMins, ...fEtas.map(e => e.mins)].filter(m => m != null);
     const eta = knownEtas.length ? Math.max(...knownEtas) : null;
-    const title = groupFriends.length === 0 ? "Pinned spot"
+    // A stage or a water point has a name; only a pin dropped by hand does not.
+    const title = groupFriends.length === 0 ? (meetTarget.stageId || meetTarget.isAmenity ? meetTarget.label : "Pinned spot")
       : groupFriends.length === 1 ? `You + ${groupFriends[0].name}`
       : `Group · ${groupFriends.length + 1} people`;
     // LIVE only when YOUR dot is a real, fresh on-site fix. The demo avatar
@@ -7347,13 +7348,15 @@ function BottomSheet({ stage, nowAtStage, dist, walk, peek, setPeek, meetMode, m
           <div className="duo-card" style={{ flex: "1 0 calc(50% - 4px)", padding: "10px 12px" }}>
             <div className="duo-label duo-ink3">Your ETA</div>
             <div className="duo-clock" style={{ fontSize: 22, marginTop: 4 }}>{youMins == null
-              ? <span className="duo-data-s duo-ink2">Unsurveyed</span>
+              ? <span className="duo-data-s duo-ink2">No estimate here</span>
               : <>{youMins} <span style={{ fontSize: 11 }}>min</span></>}</div>
           </div>
           {fEtas.map(({ f, mins }) => (
             <div key={f.id} className="duo-card" style={{ flex: "1 0 calc(50% - 4px)", padding: "10px 12px" }}>
               <div className="duo-label duo-ink3">{f.name} ETA</div>
-              <div className="duo-clock" style={{ fontSize: 22, marginTop: 4 }}>{mins} <span style={{ fontSize: 11 }}>min</span></div>
+              <div className="duo-clock" style={{ fontSize: 22, marginTop: 4 }}>{mins == null
+                ? <span className="duo-data-s duo-ink2">No estimate here</span>
+                : <>{mins} <span style={{ fontSize: 11 }}>min</span></>}</div>
             </div>
           ))}
         </div>

@@ -4383,11 +4383,11 @@ function MapScreen({
     onClick: clearMeet,
     className: "hit",
     style: {
-      background: "rgba(var(--ink-rgb),0.2)",
-      border: "none",
+      background: "transparent",
+      border: "1px solid currentColor",
       borderRadius: 999,
       padding: "5px 12px",
-      color: "var(--ink)",
+      color: "inherit",
       cursor: "pointer",
       fontFamily: "Geist Mono, monospace",
       fontSize: 9,
@@ -9822,7 +9822,7 @@ function BottomSheet({
     }));
     var knownEtas = [youMins, ...fEtas.map(e => e.mins)].filter(m => m != null);
     var eta = knownEtas.length ? Math.max(...knownEtas) : null;
-    var title = groupFriends.length === 0 ? "Pinned spot" : groupFriends.length === 1 ? `You + ${groupFriends[0].name}` : `Group · ${groupFriends.length + 1} people`;
+    var title = groupFriends.length === 0 ? meetTarget.stageId || meetTarget.isAmenity ? meetTarget.label : "Pinned spot" : groupFriends.length === 1 ? `You + ${groupFriends[0].name}` : `Group · ${groupFriends.length + 1} people`;
     var routingLabel = !avatar?.live ? "ROUTE PREVIEW" : "YOUR LOCATION LIVE";
     return React.createElement("div", {
       style: {
@@ -9908,7 +9908,7 @@ function BottomSheet({
       }
     }, youMins == null ? React.createElement("span", {
       className: "duo-data-s duo-ink2"
-    }, "Unsurveyed") : React.createElement(React.Fragment, null, youMins, " ", React.createElement("span", {
+    }, "No estimate here") : React.createElement(React.Fragment, null, youMins, " ", React.createElement("span", {
       style: {
         fontSize: 11
       }
@@ -9930,11 +9930,13 @@ function BottomSheet({
         fontSize: 22,
         marginTop: 4
       }
-    }, mins, " ", React.createElement("span", {
+    }, mins == null ? React.createElement("span", {
+      className: "duo-data-s duo-ink2"
+    }, "No estimate here") : React.createElement(React.Fragment, null, mins, " ", React.createElement("span", {
       style: {
         fontSize: 11
       }
-    }, "min"))))));
+    }, "min")))))));
   }
   if (!stage) return null;
   return React.createElement(StageLineupSheet, {

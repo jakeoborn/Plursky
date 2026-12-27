@@ -161,6 +161,8 @@ try {
   assert.ok(await page.getByRole("button", { name: "Show me on the map" }).evaluate(b => { const r = b.getBoundingClientRect(); return b.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }), "the crew banner covers the map's locate button");
   await page.getByRole("button", { name: "Chat with Ana" }).first().click();
   await page.getByText(/Kinetic Field · just now/i).waitFor({ timeout: 4000 });
+  await page.getByTitle("Meet here").click();
+  await page.locator(".duo-headline", { hasText: /^Kinetic Field$/ }).first().waitFor({ timeout: 4000 }); // was "Pinned spot"
   assert.deepEqual(errors, [], "no page errors");
   console.log("ok: a crew lasts from Join until Leave, and Leave stops the sharing");
 } finally { await browser?.close(); server.kill(); }
