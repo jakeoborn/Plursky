@@ -179,7 +179,7 @@ async function discover(eds, index) {
 // ---------- one watch run ----------
 // A page last read rendered that now gives almost no names did not render this time: a failed
 // read, so the last good one is kept and what changes in between is still reported.
-export const lostRender = (prev, cur) => !!prev?.rendered && !cur.rendered && cur.hits.length < RENDER_BELOW;
+export const lostRender = (prev, cur) => !!prev?.rendered && prev.hits.length >= RENDER_BELOW && cur.hits.length < RENDER_BELOW;
 export function comparable(prev, cur) { return prev?.hits && !!prev.rendered === !!cur.rendered ? prev : null; }
 async function run(eds, index, state, nowMs, all) {
   const sources = JSON.parse(readFileSync(SOURCES, "utf8")).editions || {};
@@ -773,7 +773,9 @@ async function selfTest() {
     const plain = { hits: [] }, plain2 = { hits: ["A"] }, shown = { hits: ["A", "B"], rendered: true }, shown2 = { hits: ["A", "B", "C"], rendered: true };
     ok("render: the first rendered read of a page read plain before is a first read, not news", comparable(plain, shown) === null);
     ok("render: plain after plain and rendered after rendered compare as before", comparable(plain, plain2) === plain && comparable(shown, shown2) === shown);
-    ok("render: a rendered page that comes back empty is a failed read, not a new start", lostRender(shown, plain) && !lostRender(plain, plain2) && !lostRender(shown, shown2) && !lostRender(shown, { hits: ["A", "B", "C"] }));
+    const bill = { hits: ["A", "B", "C"], rendered: true }, scrap = { hits: ["A"], rendered: true };
+    ok("render: a rendered lineup that comes back almost empty is a failed read, rendered or not", lostRender(bill, plain) && lostRender(bill, scrap));
+    ok("render: any other read is kept", !lostRender(plain, plain2) && !lostRender(bill, shown2) && !lostRender(scrap, scrap) && !lostRender(bill, { hits: ["A", "B", "C"] }) && !lostRender(null, scrap));
     ok("render: a rendered page that falls back to a plain read is a first read again", comparable(shown, plain2) === null);
   }
   console.log(`festival-watch self-test: ${pass}/${pass + fail} (thresholds: announce ${T.announceMin}, added ${T.addedMin}, timetable ${T.timesOn})`);
