@@ -154,9 +154,9 @@ try {
   // buttons wait below it, and a crewmate's chat names the stage they share.
   await page.getByRole("button", { name: /Crew Mode/ }).click();
   await page.getByRole("button", { name: /START CREW/ }).click();
+  await go("map");
   await page.evaluate(() => { localStorage.setItem("plursky_share_state", JSON.stringify({ active: true, includeStage: true, stageOnly: 2, expiresAt: Date.now() + 3600e3 })); sbPresenceJoin({ name: "Bo", stageId: "kinetic" }); });
   for (const [pid, name] of [["p_ana", "Ana"], ["p_max", "Max"]]) await hear("loc", { pid, name, fid: "edc-lv-2026", stageId: "kinetic", color: "#30D158", ts: Date.now() });
-  await tab("Map");
   await page.getByText("CREW GATHERED").waitFor({ timeout: 8000 });
   assert.ok(await page.getByRole("button", { name: "Show me on the map" }).evaluate(b => { const r = b.getBoundingClientRect(); return b.contains(document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2)); }), "the crew banner covers the map's locate button");
   await page.getByRole("button", { name: "Chat with Ana" }).first().click();
