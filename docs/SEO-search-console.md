@@ -114,6 +114,7 @@ Then, useful on day one:
 together:
 
 ```bash
+node scripts/gen-share-cards.mjs      # the link picture and plan page of a new or changed festival
 node scripts/gen-festival-pages.mjs
 ```
 
