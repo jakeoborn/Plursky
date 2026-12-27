@@ -239,6 +239,7 @@
   {"id": "search-spelling", "commit": "this change", "what": "\"tiesto\" did not find Tiësto, and \"sonar\" did not find Sónar", "guards": ["test:test-past-breakages", "test:test-tagger-trusted-gps"]},
   {"id": "crew-tab", "commit": "this change", "what": "opening another tab dropped you from your crew", "guards": ["test:test-crew-membership"]},
   {"id": "crew-leave", "commit": "this change", "what": "after Leave the crew kept getting your name and saved sets", "guards": ["test:test-crew-membership"]},
-  {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]}
+  {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]},
+  {"id": "first-forward", "commit": "this change", "what": "Back then Forward on /first/ left a friend's list on screen instead of yours", "guards": ["test:test-saw-first"]}
  ]
 }
