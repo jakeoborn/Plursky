@@ -485,6 +485,25 @@ function _HistCareer({ career, scanNative, open }) {
   );
 }
 
+// The way into plursky.com/first/ ("Who did you see first?"), with the years in
+// the career already picked. The years ride after the #, which a browser never
+// sends to a server. In the app it opens in the browser, like a festival page.
+function _HistSawFirst({ editions, mine }) {
+  const ids = editions.filter(e => mine.has(e.id) && e.completeness !== "lineup_only").map(e => e.id);
+  const native = !!window.Capacitor?.isNativePlatform?.();
+  const href = `${native ? "https://plursky.com" : ""}/first/${ids.length ? `#add=${ids.join(",")}` : ""}`;
+  return (
+    <section className="hist-photoonly">
+      <a data-saw-first className="hist-orow" href={href} {...(native ? { target: "_blank", rel: "noopener" } : {})} style={{ textDecoration: "none" }}>
+        <span><b>Who did you see first?</b><span className="np-mono">{ids.length
+          ? `Artists you caught early · ${ids.length === 1 ? "your year is" : `your ${ids.length} years are`} picked`
+          : "Pick your festivals, see who you caught early"}</span></span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  );
+}
+
 function _HistLibrary({ state, setState }) {
   const [res, retry] = useHistorical("index.json");
   const editions = React.useMemo(() => (res.status === "ready" ? _histListedEditions(res.data) : []), [res]);
@@ -569,6 +588,7 @@ function _HistLibrary({ state, setState }) {
             {res.status !== "ready" && <div style={{ padding: "0 20px" }}><_HistStatus res={res} retry={retry} what="past festivals" /></div>}
 
             {res.status === "ready" && <_HistCareer career={career} scanNative={scanNative} open={open} />}
+            {res.status === "ready" && <_HistSawFirst editions={editions} mine={mine} />}
 
             {photoOnly.length > 0 && (
               <section data-photo-only-years className="hist-photoonly" aria-labelledby="hist-photoonly-h">

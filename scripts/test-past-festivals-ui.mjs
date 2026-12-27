@@ -132,6 +132,7 @@ try {
     ok(await page.locator('[data-career="empty"] .hist-pass-sample[aria-hidden="true"] .hist-stamp').count() === 3, "the empty passport shows no sample stamps");
     ok(await page.locator('[data-career="empty"]').getByText("A sample. Yours fills in from your own photos.", { exact: true }).count() === 1, "the sample passport is not captioned as a sample");
     ok(await page.locator('[data-career="empty"] button.hist-stamp, [data-career="empty"] [data-career-year]').count() === 0, "a sample stamp reads as one of the user's years");
+    ok(await page.locator("a[data-saw-first]").getAttribute("href") === "/first/", "with no career, the way into Who did you see first? is not the plain page");
     ok(await page.locator(".hist-tile.is-mine").count() === 0, "a tile says you were there with no career");
     // search narrows the grid to matching festivals, and clears back to all
     const search = page.getByRole("searchbox", { name: "Search past festivals" });
@@ -506,6 +507,14 @@ try {
     if (lv26) ok(await page.locator(`[data-library-edition="${lv26.id}"].is-mine`).count() === 1, "the 2026 tile does not say you were there (a set marked seen)");
     ok(await page.locator("[data-career-stats] dd").first().textContent() === "1", "the career does not count one festival");
     await noSideScroll("career");
+    // The years you were there go along to /first/, already picked.
+    const first = await page.locator("a[data-saw-first]").getAttribute("href");
+    ok((first.split("#add=")[1] || "").split(",").includes(lv.id), `the way into Who did you see first? carries ${first}, without ${lv.id}`);
+    const tab = await ctx.newPage();
+    await tab.goto(`http://127.0.0.1:${PORT}${first}`, { waitUntil: "domcontentloaded" });
+    await tab.locator("#results:not([hidden])").waitFor({ timeout: 15000 }).catch(() => {});
+    ok((await tab.locator("#res-n").textContent()).includes(`EDC Las Vegas ${lv.year}`), "Who did you see first? does not open with your year picked");
+    await tab.close();
     await shot("2-career");
     await page.getByRole("button", { name: `You were at EDC Las Vegas ${lv.year}` }).click();
     await page.getByRole("heading", { level: 1, name: `EDC Las Vegas ${lv.year}` }).waitFor({ timeout: 15000 }).catch(() => {});

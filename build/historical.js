@@ -717,6 +717,32 @@ function _HistCareer({
     className: "np-mono"
   }, "First in Plursky"), React.createElement("b", null, c.first.festivalName, " ", c.first.year))));
 }
+function _HistSawFirst({
+  editions,
+  mine
+}) {
+  var ids = editions.filter(e => mine.has(e.id) && e.completeness !== "lineup_only").map(e => e.id);
+  var native = !!window.Capacitor?.isNativePlatform?.();
+  var href = `${native ? "https://plursky.com" : ""}/first/${ids.length ? `#add=${ids.join(",")}` : ""}`;
+  return React.createElement("section", {
+    className: "hist-photoonly"
+  }, React.createElement("a", {
+    "data-saw-first": true,
+    className: "hist-orow",
+    href: href,
+    ...(native ? {
+      target: "_blank",
+      rel: "noopener"
+    } : {}),
+    style: {
+      textDecoration: "none"
+    }
+  }, React.createElement("span", null, React.createElement("b", null, "Who did you see first?"), React.createElement("span", {
+    className: "np-mono"
+  }, ids.length ? `Artists you caught early · ${ids.length === 1 ? "your year is" : `your ${ids.length} years are`} picked` : "Pick your festivals, see who you caught early")), React.createElement("span", {
+    "aria-hidden": "true"
+  }, "→")));
+}
 function _HistLibrary({
   state,
   setState
@@ -852,6 +878,9 @@ function _HistLibrary({
     career: career,
     scanNative: scanNative,
     open: open
+  }), res.status === "ready" && React.createElement(_HistSawFirst, {
+    editions: editions,
+    mine: mine
   }), photoOnly.length > 0 && React.createElement("section", {
     "data-photo-only-years": true,
     className: "hist-photoonly",
