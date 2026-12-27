@@ -2136,7 +2136,7 @@ function MapScreen({ state, setState }) {
     if (moreOpen) setMoreOpen(false);
     else if (menuOpen) setMenuOpen(false);
     else if (meetMode) clearMeet();
-  });
+  }, !!(moreOpen || menuOpen || meetMode));
   const enableCompass = React.useCallback(async () => {
     if (typeof DeviceOrientationEvent === "undefined") {
       setCompassStatus("unavailable"); return;
@@ -4131,6 +4131,7 @@ function _packFmtWhen(ms) {
 // when, one action per row. The active festival first, then upcoming ones by
 // start; an ended festival shows only while its pack still takes space.
 function OfflinePacksSheet({ onClose }) {
+  useEscapeToClose(onClose);
   const [packs, setPacks] = React.useState(_packMirror);
   const [, tick] = React.useReducer(x => x + 1, 0);
   const [live, setLive] = React.useState({});
@@ -7256,11 +7257,7 @@ function _inkOn(hex) { return _inkOnHex(hex); }
 // STOP deselects the stage.
 function StageNavBar({ stage, walk, onDetails, onStop }) {
   const eta = walkMinsLabel(walk);
-  React.useEffect(() => {
-    const onKey = (e) => { if (e.key === "Escape") onStop(); };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onStop]);
+  useEscapeToClose(onStop);
   return (
     <div style={{
       background: "var(--s1)", color: "var(--ink)",
@@ -7451,11 +7448,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
   const closer = sets.filter(a => a.start && !(typeof setTimesUnconfirmed === "function" && setTimesUnconfirmed(a)))
     .sort((a, b) => toSlot(b.start) * 60 + parseInt(b.start.split(":")[1] || 0) - (toSlot(a.start) * 60 + parseInt(a.start.split(":")[1] || 0)))[0] || null;
   // Esc closes the place card (keyboard / a11y parity with the × button).
-  React.useEffect(() => {
-    const onKey = (e) => { if (e.key === "Escape") onClose(); };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  useEscapeToClose(onClose);
 
   // The board's place card: an s1 sheet with the stage's colour as a dot
   // only (stage colours stay on the map), board stat cards, the accent

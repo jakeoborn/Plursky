@@ -2955,6 +2955,7 @@ function ScheduleReviewSheet({
   saved,
   onClose
 }) {
+  useEscapeToClose(onClose);
   var cfg = FESTIVAL_CONFIG,
     fid = cfg.id;
   var {
@@ -5477,7 +5478,7 @@ function ShareLineupButton({
     }
     return next;
   });
-  useEscapeToClose(() => _setOpen(false));
+  useEscapeToClose(() => _setOpen(false), open);
   var [linkOpen, setLinkOpen] = React.useState(false);
   var [cardOpen, setCardOpen] = React.useState(false);
   var [busy, setBusy] = React.useState(false);

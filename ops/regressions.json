@@ -261,6 +261,7 @@
   {"id": "back-origin", "commit": "this change", "what": "an artist opened from Music or the Map went back to Today", "guards": ["test:test-past-breakages"]},
   {"id": "silent-switch", "commit": "this change", "what": "the map's Reminders and Compass switches did nothing without saying why", "guards": ["test:test-past-breakages"]},
   {"id": "share-closed", "commit": "this change", "what": "closing the share sheet on four recap cards saved a file anyway, and a download gave no sign", "guards": ["test:test-past-breakages"]},
-  {"id": "live-card-ink", "commit": "this change", "what": "words on the Go live card were nearly invisible", "guards": ["test:test-past-breakages"]}
+  {"id": "live-card-ink", "commit": "this change", "what": "words on the Go live card were nearly invisible", "guards": ["test:test-past-breakages"]},
+  {"id": "escape-top", "commit": "this change", "what": "Escape did nothing on the Plursky+, offline map, schedule update, import review and check-in sheets", "guards": ["test:test-past-breakages"]}
  ]
 }

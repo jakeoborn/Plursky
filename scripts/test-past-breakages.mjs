@@ -468,6 +468,17 @@ const CASES = {
     check(await page.getByText("Rideshare").count() === 1, "taps: More options did not open");
     await page.keyboard.press("Escape"); await page.waitForTimeout(200);
     check(await page.getByText("Rideshare").count() === 0, "taps: Escape left the map menu open");
+    // A sheet over a sheet: Escape takes the top one only.
+    const sheet = name => page.getByRole("dialog", { name, exact: true }).count();
+    await page.getByRole("button", { name: "Map layers" }).click();
+    await page.getByRole("button", { name: /offline/i }).first().click();
+    await page.getByRole("dialog", { name: "Offline map" }).getByRole("button", { name: "SAVE", exact: true }).first().click();
+    await page.getByRole("dialog", { name: "Plursky+" }).waitFor();
+    await page.keyboard.press("Escape"); await page.waitForTimeout(200);
+    check(await sheet("Plursky+") === 0, "taps: Escape left the Plursky+ sheet open");
+    check(await sheet("Offline map") === 1, "taps: Escape on the Plursky+ sheet closed the sheet under it too");
+    await page.keyboard.press("Escape"); await page.waitForTimeout(200);
+    check(await sheet("Offline map") === 0, "taps: Escape left the offline map sheet open");
     await page.evaluate(() => { Object.defineProperty(window, "Notification", { value: undefined, configurable: true }); });
     await page.getByRole("button", { name: "Map layers" }).click();
     await page.getByRole("button", { name: "Reminders" }).click(); await page.waitForTimeout(200);

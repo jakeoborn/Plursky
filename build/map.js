@@ -2610,7 +2610,7 @@ function MapScreen({
   }, [compassStatus]);
   useEscapeToClose(() => {
     if (moreOpen) setMoreOpen(false);else if (menuOpen) setMenuOpen(false);else if (meetMode) clearMeet();
-  });
+  }, !!(moreOpen || menuOpen || meetMode));
   var enableCompass = React.useCallback(async () => {
     if (typeof DeviceOrientationEvent === "undefined") {
       setCompassStatus("unavailable");
@@ -5740,6 +5740,7 @@ function _packFmtWhen(ms) {
 function OfflinePacksSheet({
   onClose
 }) {
+  useEscapeToClose(onClose);
   var [packs, setPacks] = React.useState(_packMirror);
   var [, tick] = React.useReducer(x => x + 1, 0);
   var [live, setLive] = React.useState({});
@@ -9683,13 +9684,7 @@ function StageNavBar({
   onStop
 }) {
   var eta = walkMinsLabel(walk);
-  React.useEffect(() => {
-    var onKey = e => {
-      if (e.key === "Escape") onStop();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onStop]);
+  useEscapeToClose(onStop);
   return React.createElement("div", {
     style: {
       background: "var(--s1)",
@@ -10103,13 +10098,7 @@ function StageLineupSheet({
   var totalAcrossDays = activeLineup().filter(a => a.stage === stage.id).length;
   var heroInk = _inkOn(stage.color);
   var closer = sets.filter(a => a.start && !(typeof setTimesUnconfirmed === "function" && setTimesUnconfirmed(a))).sort((a, b) => toSlot(b.start) * 60 + parseInt(b.start.split(":")[1] || 0) - (toSlot(a.start) * 60 + parseInt(a.start.split(":")[1] || 0)))[0] || null;
-  React.useEffect(() => {
-    var onKey = e => {
-      if (e.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  useEscapeToClose(onClose);
   var cellNote = t => t == null ? null : String(t).charAt(0) + String(t).slice(1).toLowerCase();
   return React.createElement("div", {
     style: {
