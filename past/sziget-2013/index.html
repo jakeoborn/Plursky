@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,111 +232,111 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Sziget 2013 lineup</h2>
-    <p class="note">99 acts, A to Z.</p>
+    <p class="note">99 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li><a href="/artists/chk-chk-chk/">!!! (chk chk chk)</a></li>
-      <li>Afterhours</li>
-      <li><a href="/artists/alex-clare/">Alex Clare</a><span class="also">Also here 2017</span></li>
-      <li><a href="/artists/bad-religion/">Bad Religion</a><span class="also">Also here 2017</span></li>
-      <li>Balthazar</li>
-      <li><a href="/artists/bat-for-lashes/">Bat For Lashes</a></li>
-      <li><a href="/artists/besh-o-drom/">Besh o droM</a><span class="also">Also here 2015, 2017–2019</span></li>
-      <li><a href="/artists/biffy-clyro/">Biffy Clyro</a><span class="also">Also here 2017, 2026</span></li>
-      <li>Blaudzun<span class="also">Also here 2018</span></li>
-      <li><a href="/artists/blur/">Blur</a></li>
-      <li><a href="/artists/booka-shade/">Booka Shade</a></li>
-      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2016, 2026</span></li>
-      <li>Calexico</li>
-      <li><a href="/artists/camo-and-krooked/">Camo &amp; Krooked (DJ Set)</a></li>
-      <li>Cankisou</li>
-      <li><a href="/artists/chase-and-status/">Chase &amp; Status</a></li>
-      <li><a href="/artists/chris-liebing/">Chris Liebing</a><span class="also">Also here 2025</span></li>
-      <li><a href="/artists/chuckie/">Chuckie</a></li>
-      <li>Csik Band</li>
-      <li><a href="/artists/daily-bread/">Daily Bread</a></li>
-      <li><a href="/artists/dakhabrakha/">DakhaBrakha</a><span class="also">Also here 2015, 2017</span></li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2016, 2023</span></li>
-      <li>Deichkind</li>
-      <li>Die Arzte</li>
-      <li><a href="/artists/dizzee-rascal/">Dizzee Rascal</a></li>
-      <li>Donots</li>
-      <li>dOP</li>
-      <li><a href="/artists/dry-the-river/">Dry The River</a></li>
-      <li><a href="/artists/dub-fx/">Dub FX</a></li>
-      <li>Dubioza Kolektiv<span class="also">Also here 2012, 2017</span></li>
+      <li><a href="/artists/chk-chk-chk/">!!! (chk chk chk)</a><span class="on">Friday, Main Stage</span></li>
+      <li>Afterhours<span class="on">Wednesday, Arena Tent</span></li>
+      <li><a href="/artists/alex-clare/">Alex Clare</a><span class="on">Wednesday, Main Stage</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/bad-religion/">Bad Religion</a><span class="on">Thursday, A38 stage</span><span class="also">Also here 2017</span></li>
+      <li>Balthazar<span class="on">Arena Tent</span></li>
+      <li><a href="/artists/bat-for-lashes/">Bat For Lashes</a><span class="on">Wednesday, A38 stage</span></li>
+      <li><a href="/artists/besh-o-drom/">Besh o droM</a><span class="on">Sunday, World Music Stage</span><span class="also">Also here 2015, 2017–2019</span></li>
+      <li><a href="/artists/biffy-clyro/">Biffy Clyro</a><span class="on">Thursday, Main Stage</span><span class="also">Also here 2017, 2026</span></li>
+      <li>Blaudzun<span class="on">Wednesday, Arena Tent</span><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/blur/">Blur</a><span class="on">Friday, Main Stage</span></li>
+      <li><a href="/artists/booka-shade/">Booka Shade</a><span class="on">Friday, Arena Tent</span></li>
+      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="on">Sunday, Arena Tent</span><span class="also">Also here 2016, 2026</span></li>
+      <li>Calexico<span class="on">Friday, World Music Stage</span></li>
+      <li><a href="/artists/camo-and-krooked/">Camo &amp; Krooked (DJ Set)</a><span class="on">Sunday, A38 stage</span></li>
+      <li>Cankisou<span class="on">Saturday, World Music Stage</span></li>
+      <li><a href="/artists/chase-and-status/">Chase &amp; Status</a><span class="on">Wednesday, Arena Tent</span></li>
+      <li><a href="/artists/chris-liebing/">Chris Liebing</a><span class="on">Wednesday, Arena Tent</span><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/chuckie/">Chuckie</a><span class="on">Arena Tent</span></li>
+      <li>Csik Band<span class="on">Wednesday, World Music Stage</span></li>
+      <li><a href="/artists/daily-bread/">Daily Bread</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/dakhabrakha/">DakhaBrakha</a><span class="on">Friday, World Music Stage</span><span class="also">Also here 2015, 2017</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2016, 2023</span></li>
+      <li>Deichkind<span class="on">Wednesday, Arena Tent</span></li>
+      <li>Die Arzte<span class="on">Wednesday, Main Stage</span></li>
+      <li><a href="/artists/dizzee-rascal/">Dizzee Rascal</a><span class="on">Thursday, Main Stage</span></li>
+      <li>Donots<span class="on">Thursday, A38 stage</span></li>
+      <li>dOP<span class="on">Thursday, A38 stage</span></li>
+      <li><a href="/artists/dry-the-river/">Dry The River</a><span class="on">A38 stage</span></li>
+      <li><a href="/artists/dub-fx/">Dub FX</a><span class="on">Thursday, A38 stage</span></li>
+      <li>Dubioza Kolektiv<span class="on">Wednesday, World Music Stage</span><span class="also">Also here 2012, 2017</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 69 acts</summary>
     <ul class="acts">
-      <li>Editors<span class="also">Also here 2024</span></li>
-      <li>Emiliana Torrini</li>
-      <li>Emir Kusturica &amp; The No Smoking Orchestra<span class="also">Also here 2012</span></li>
-      <li><a href="/artists/empire-of-the-sun/">Empire Of The Sun</a><span class="also">Also here 2025</span></li>
-      <li>Enter Shikari<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/erol-alkan/">Erol Alkan</a></li>
-      <li>Everything Everything<span class="also">Also here 2018</span></li>
-      <li>Fanfara Tirana meets Transglobal Underground</li>
-      <li><a href="/artists/feed-me/">Feed Me (DJ Set)</a></li>
-      <li><a href="/artists/felix-cartal/">Felix Cartal</a></li>
-      <li>Figli Di Madre Ignota<span class="also">Also here 2012</span></li>
-      <li><a href="/artists/flogging-molly/">Flogging Molly</a></li>
-      <li><a href="/artists/franz-ferdinand/">Franz Ferdinand</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/gesaffelstein/">Gesaffelstein</a></li>
-      <li><a href="/artists/guy-j/">Guy J</a></li>
-      <li>Hadouken!</li>
-      <li>Hoffmaestro</li>
-      <li><a href="/artists/john-digweed/">John Digweed</a><span class="also">Also here 2016, 2019</span></li>
-      <li>Jozif</li>
-      <li>Katy B</li>
-      <li>La Pegatina</li>
-      <li>Left Boy</li>
-      <li><a href="/artists/leningrad/">Leningrad</a><span class="also">Also here 2012, 2014–2017</span></li>
-      <li>Les Tambours du Bronx</li>
-      <li><a href="/artists/little-boots/">Little Boots</a></li>
-      <li><a href="/artists/michael-kiwanuka/">Michael Kiwanuka</a><span class="also">Also here 2014, 2019, 2025</span></li>
-      <li><a href="/artists/mika/">Mika</a></li>
-      <li>Moana and the Tribe</li>
-      <li>Mokoomba<span class="also">Also here 2017</span></li>
-      <li>Monophona</li>
-      <li>Mystery Jets</li>
-      <li><a href="/artists/nero/">Nero</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/netsky/">Netsky</a></li>
-      <li><a href="/artists/nick-cave-and-the-bad-seeds/">Nick Cave &amp; The Bad Seeds</a></li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2016</span></li>
-      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/nneka/">Nneka</a></li>
-      <li><a href="/artists/noisia/">Noisia</a></li>
-      <li><a href="/artists/oscar-mulero/">Oscar Mulero</a></li>
-      <li>Pannonia All-Stars Ska Orchestra<span class="also">Also here 2015</span></li>
-      <li>Parno Graszt &amp; Latcho Drom</li>
-      <li><a href="/artists/parov-stelar/">Parov Stelar</a><span class="also">Also here 2016, 2018</span></li>
-      <li>Peter, Bjorn and John</li>
-      <li>R.U.T.A.</li>
-      <li>Rachid Taha<span class="also">Also here 2016</span></li>
-      <li>Rangleklods</li>
-      <li>Regina Spektor</li>
-      <li>Rubik</li>
-      <li><a href="/artists/sebastian-ingrosso/">Sebastian Ingrosso</a></li>
-      <li><a href="/artists/seeed/">Seeed</a></li>
-      <li>Shutka Roma Rap</li>
-      <li>Ska-P<span class="also">Also here 2014</span></li>
-      <li>Skip &amp; Die</li>
-      <li>Skunk Anansie<span class="also">Also here 2016</span></li>
-      <li><a href="/artists/sondorgo/">Sondorgo</a><span class="also">Also here 2015, 2017</span></li>
-      <li>Splendid</li>
-      <li>Tako Lako</li>
-      <li><a href="/artists/tame-impala/">Tame Impala</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/the-bots/">The Bots</a></li>
-      <li><a href="/artists/the-cribs/">The Cribs</a></li>
-      <li><a href="/artists/the-gaslight-anthem/">The Gaslight Anthem</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/the-joy-formidable/">The Joy Formidable</a></li>
-      <li>Timbuktu</li>
-      <li><a href="/artists/totally-enormous-extinct-dinosaurs/">Totally Enormous Extinct Dinosaurs</a></li>
-      <li>Triggerfinger<span class="also">Also here 2014</span></li>
-      <li>Warsaw Village Band<span class="also">Also here 2018</span></li>
-      <li>Wax Tailor</li>
-      <li><a href="/artists/woodkid/">Woodkid</a><span class="also">Also here 2022</span></li>
-      <li>Zaz</li>
+      <li>Editors<span class="on">Saturday, Main Stage</span><span class="also">Also here 2024</span></li>
+      <li>Emiliana Torrini<span class="on">A38 stage</span></li>
+      <li>Emir Kusturica &amp; The No Smoking Orchestra<span class="on">Friday, World Music Stage</span><span class="also">Also here 2012</span></li>
+      <li><a href="/artists/empire-of-the-sun/">Empire Of The Sun</a><span class="on">Sunday, Arena Tent</span><span class="also">Also here 2025</span></li>
+      <li>Enter Shikari<span class="on">Saturday, Main Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/erol-alkan/">Erol Alkan</a><span class="on">Sunday, Arena Tent</span></li>
+      <li>Everything Everything<span class="on">Wednesday, A38 stage</span><span class="also">Also here 2018</span></li>
+      <li>Fanfara Tirana meets Transglobal Underground<span class="on">Sunday, World Music Stage</span></li>
+      <li><a href="/artists/feed-me/">Feed Me (DJ Set)</a><span class="on">Wednesday, A38 stage</span></li>
+      <li><a href="/artists/felix-cartal/">Felix Cartal</a><span class="on">Sunday, Arena Tent</span></li>
+      <li>Figli Di Madre Ignota<span class="on">Sunday, World Music Stage</span><span class="also">Also here 2012</span></li>
+      <li><a href="/artists/flogging-molly/">Flogging Molly</a><span class="on">Wednesday, A38 stage</span></li>
+      <li><a href="/artists/franz-ferdinand/">Franz Ferdinand</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/gesaffelstein/">Gesaffelstein</a><span class="on">Saturday, A38 stage</span></li>
+      <li><a href="/artists/guy-j/">Guy J</a><span class="on">Arena Tent</span></li>
+      <li>Hadouken!<span class="on">Saturday, A38 stage</span></li>
+      <li>Hoffmaestro<span class="on">Wednesday, A38 stage</span></li>
+      <li><a href="/artists/john-digweed/">John Digweed</a><span class="on">Arena Tent</span><span class="also">Also here 2016, 2019</span></li>
+      <li>Jozif<span class="on">Arena Tent</span></li>
+      <li>Katy B<span class="on">Sunday, A38 stage</span></li>
+      <li>La Pegatina<span class="on">Wednesday, World Music Stage</span></li>
+      <li>Left Boy<span class="on">Friday, Arena Tent</span></li>
+      <li><a href="/artists/leningrad/">Leningrad</a><span class="on">Saturday, World Music Stage</span><span class="also">Also here 2012, 2014–2017</span></li>
+      <li>Les Tambours du Bronx<span class="on">Sunday, Main Stage</span></li>
+      <li><a href="/artists/little-boots/">Little Boots</a><span class="on">Friday, A38 stage</span></li>
+      <li><a href="/artists/michael-kiwanuka/">Michael Kiwanuka</a><span class="on">Thursday, A38 stage</span><span class="also">Also here 2014, 2019, 2025</span></li>
+      <li><a href="/artists/mika/">Mika</a><span class="on">Saturday, Main Stage</span></li>
+      <li>Moana and the Tribe<span class="on">Wednesday, World Music Stage</span></li>
+      <li>Mokoomba<span class="on">Saturday, World Music Stage</span><span class="also">Also here 2017</span></li>
+      <li>Monophona<span class="on">Friday, Arena Tent</span></li>
+      <li>Mystery Jets<span class="on">Friday, Main Stage</span></li>
+      <li><a href="/artists/nero/">Nero</a><span class="on">Thursday, Arena Tent</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/netsky/">Netsky</a><span class="on">Sunday, A38 stage</span></li>
+      <li><a href="/artists/nick-cave-and-the-bad-seeds/">Nick Cave &amp; The Bad Seeds</a><span class="on">Wednesday, Main Stage</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="on">Thursday, Arena Tent</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="on">Wednesday, Arena Tent</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/nneka/">Nneka</a><span class="on">A38 stage</span></li>
+      <li><a href="/artists/noisia/">Noisia</a><span class="on">A38 stage</span></li>
+      <li><a href="/artists/oscar-mulero/">Oscar Mulero</a><span class="on">Wednesday, Arena Tent</span></li>
+      <li>Pannonia All-Stars Ska Orchestra<span class="on">Thursday, World Music Stage</span><span class="also">Also here 2015</span></li>
+      <li>Parno Graszt &amp; Latcho Drom<span class="on">Thursday, World Music Stage</span></li>
+      <li><a href="/artists/parov-stelar/">Parov Stelar</a><span class="on">Saturday, A38 stage</span><span class="also">Also here 2016, 2018</span></li>
+      <li>Peter, Bjorn and John<span class="on">Friday, A38 stage</span></li>
+      <li>R.U.T.A.<span class="on">Sunday, World Music Stage</span></li>
+      <li>Rachid Taha<span class="on">Thursday, World Music Stage</span><span class="also">Also here 2016</span></li>
+      <li>Rangleklods<span class="on">Friday, A38 stage</span></li>
+      <li>Regina Spektor<span class="on">Thursday, Main Stage</span></li>
+      <li>Rubik<span class="on">Arena Tent</span></li>
+      <li><a href="/artists/sebastian-ingrosso/">Sebastian Ingrosso</a><span class="on">Friday, Arena Tent</span></li>
+      <li><a href="/artists/seeed/">Seeed</a><span class="on">Friday, Main Stage</span></li>
+      <li>Shutka Roma Rap<span class="on">Friday, World Music Stage</span></li>
+      <li>Ska-P<span class="on">Thursday, Main Stage</span><span class="also">Also here 2014</span></li>
+      <li>Skip &amp; Die<span class="on">Friday, A38 stage</span></li>
+      <li>Skunk Anansie<span class="on">Wednesday, Main Stage</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/sondorgo/">Sondorgo</a><span class="on">Saturday, World Music Stage</span><span class="also">Also here 2015, 2017</span></li>
+      <li>Splendid<span class="on">Sunday, Arena Tent</span></li>
+      <li>Tako Lako<span class="on">Wednesday, World Music Stage</span></li>
+      <li><a href="/artists/tame-impala/">Tame Impala</a><span class="on">Sunday, A38 stage</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/the-bots/">The Bots</a><span class="on">Sunday, A38 stage</span></li>
+      <li><a href="/artists/the-cribs/">The Cribs</a><span class="on">Sunday, A38 stage</span></li>
+      <li><a href="/artists/the-gaslight-anthem/">The Gaslight Anthem</a><span class="on">Main Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/the-joy-formidable/">The Joy Formidable</a><span class="on">Wednesday, Arena Tent</span></li>
+      <li>Timbuktu<span class="on">A38 stage</span></li>
+      <li><a href="/artists/totally-enormous-extinct-dinosaurs/">Totally Enormous Extinct Dinosaurs</a><span class="on">Wednesday, A38 stage</span></li>
+      <li>Triggerfinger<span class="on">Thursday, A38 stage</span><span class="also">Also here 2014</span></li>
+      <li>Warsaw Village Band<span class="on">Thursday, World Music Stage</span><span class="also">Also here 2018</span></li>
+      <li>Wax Tailor<span class="on">Thursday, A38 stage</span></li>
+      <li><a href="/artists/woodkid/">Woodkid</a><span class="on">Friday, A38 stage</span><span class="also">Also here 2022</span></li>
+      <li>Zaz<span class="on">Sunday, A38 stage</span></li>
     </ul>
     </details>
   </section>

@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,66 +232,66 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Medusa Festival 2018 lineup</h2>
-    <p class="note">54 acts, A to Z.</p>
+    <p class="note">54 acts, A to Z. The stage beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2016, 2024, 2026</span></li>
-      <li><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2017</span></li>
-      <li><a href="/artists/alex-cervera/">Alex Cervera</a><span class="also">Also here 2014–2017, 2023–2026</span></li>
-      <li><a href="/artists/andrea-oliva/">Andrea Oliva</a><span class="also">Also here 2017, 2023, 2024</span></li>
-      <li><a href="/artists/angerfist/">Angerfist</a><span class="also">Also here 2023–2026</span></li>
-      <li><a href="/artists/art-of-fighters/">Art of Fighters</a><span class="also">Also here 2024–2026</span></li>
-      <li>Arzadous<span class="also">Also here 2019</span></li>
-      <li><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2015, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/chelina-manuhutu/">Chelina Manuhutu</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/christian-millan/">Christian Millán</a><span class="also">Also here 2016, 2017, 2022–2025</span></li>
-      <li>Cristian Valera<span class="also">Also here 2014, 2019</span></li>
-      <li>David Cabeza<span class="also">Also here 2014, 2015, 2017, 2025</span></li>
-      <li>David de Radical<span class="also">Also here 2017</span></li>
-      <li>David DTX<span class="also">Also here 2014–2017</span></li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/deadmau5/">Deadmau5</a></li>
-      <li><a href="/artists/di-carlo/">Di Carlo</a><span class="also">Also here 2016, 2017, 2019, 2023, 2024</span></li>
-      <li><a href="/artists/dj-batiste/">Dj Batiste</a><span class="also">Also here 2015–2017, 2019, 2022, 2026</span></li>
-      <li>Dj Juandy<span class="also">Also here 2017, 2023</span></li>
-      <li><a href="/artists/dj-marta/">Dj Marta</a><span class="also">Also here 2014, 2016, 2017, 2019, 2022–2026</span></li>
-      <li>Dj Napo<span class="also">Also here 2017, 2023</span></li>
-      <li>Dj Skudero b2b Xavi Metralla</li>
-      <li><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="also">Also here 2019, 2023</span></li>
-      <li><a href="/artists/francisco-allendes/">Francisco Allendes</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/head-hornys/">Head Hornys</a><span class="also">Also here 2015, 2017, 2019, 2023, 2024</span></li>
-      <li><a href="/artists/headhunterz/">Headhunterz</a><span class="also">Also here 2015, 2023</span></li>
-      <li><a href="/artists/ismael-lora/">Ismael Lora</a><span class="also">Also here 2014, 2016, 2017, 2019, 2022, 2024–2026</span></li>
-      <li><a href="/artists/javi-boss/">Javi Boss</a><span class="also">Also here 2014–2017, 2019, 2022–2026</span></li>
-      <li>Javi Crecente<span class="also">Also here 2015, 2016</span></li>
-      <li><a href="/artists/john-digweed/">John Digweed</a><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/adam-beyer/">Adam Beyer</a><span class="on">Techno Stage</span><span class="also">Also here 2016, 2024, 2026</span></li>
+      <li><a href="/artists/alesso/">Alesso</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/alex-cervera/">Alex Cervera</a><span class="on">Symphony</span><span class="also">Also here 2014–2017, 2023–2026</span></li>
+      <li><a href="/artists/andrea-oliva/">Andrea Oliva</a><span class="on">Techno Stage</span><span class="also">Also here 2017, 2023, 2024</span></li>
+      <li><a href="/artists/angerfist/">Angerfist</a><span class="on">Beach Club</span><span class="also">Also here 2023–2026</span></li>
+      <li><a href="/artists/art-of-fighters/">Art of Fighters</a><span class="on">Beach Club</span><span class="also">Also here 2024–2026</span></li>
+      <li>Arzadous<span class="on">Beach Club</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/carl-cox/">Carl Cox</a><span class="on">Techno Stage</span><span class="also">Also here 2015, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/chelina-manuhutu/">Chelina Manuhutu</a><span class="on">Techno Stage</span><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/christian-millan/">Christian Millán</a><span class="on">Symphony</span><span class="also">Also here 2016, 2017, 2022–2025</span></li>
+      <li>Cristian Valera<span class="on">Techno Stage</span><span class="also">Also here 2014, 2019</span></li>
+      <li>David Cabeza<span class="on">Symphony</span><span class="also">Also here 2014, 2015, 2017, 2025</span></li>
+      <li>David de Radical<span class="on">Symphony</span><span class="also">Also here 2017</span></li>
+      <li>David DTX<span class="on">Symphony</span><span class="also">Also here 2014–2017</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/deadmau5/">Deadmau5</a><span class="on">Mainstage (Invaders)</span></li>
+      <li><a href="/artists/di-carlo/">Di Carlo</a><span class="on">Symphony</span><span class="also">Also here 2016, 2017, 2019, 2023, 2024</span></li>
+      <li><a href="/artists/dj-batiste/">Dj Batiste</a><span class="on">Symphony</span><span class="also">Also here 2015–2017, 2019, 2022, 2026</span></li>
+      <li>Dj Juandy<span class="on">Symphony</span><span class="also">Also here 2017, 2023</span></li>
+      <li><a href="/artists/dj-marta/">Dj Marta</a><span class="on">Symphony</span><span class="also">Also here 2014, 2016, 2017, 2019, 2022–2026</span></li>
+      <li>Dj Napo<span class="on">Symphony</span><span class="also">Also here 2017, 2023</span></li>
+      <li>Dj Skudero b2b Xavi Metralla<span class="on">Symphony</span></li>
+      <li><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2019, 2023</span></li>
+      <li><a href="/artists/francisco-allendes/">Francisco Allendes</a><span class="on">Techno Stage</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/head-hornys/">Head Hornys</a><span class="on">Symphony</span><span class="also">Also here 2015, 2017, 2019, 2023, 2024</span></li>
+      <li><a href="/artists/headhunterz/">Headhunterz</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2015, 2023</span></li>
+      <li><a href="/artists/ismael-lora/">Ismael Lora</a><span class="on">Symphony</span><span class="also">Also here 2014, 2016, 2017, 2019, 2022, 2024–2026</span></li>
+      <li><a href="/artists/javi-boss/">Javi Boss</a><span class="on">Beach Club; Symphony</span><span class="also">Also here 2014–2017, 2019, 2022–2026</span></li>
+      <li>Javi Crecente<span class="on">Symphony</span><span class="also">Also here 2015, 2016</span></li>
+      <li><a href="/artists/john-digweed/">John Digweed</a><span class="on">Techno Stage</span><span class="also">Also here 2015</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 24 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/jon-rundell/">Jon Rundell</a></li>
-      <li><a href="/artists/joris-voorn/">Joris Voorn</a><span class="also">Also here 2016</span></li>
-      <li><a href="/artists/jose-conca/">José Conca</a><span class="also">Also here 2014–2017, 2019, 2022–2026</span></li>
-      <li><a href="/artists/krewella/">Krewella</a><span class="also">Also here 2025</span></li>
-      <li>La Luna</li>
-      <li><a href="/artists/mad-dog/">Mad Dog</a><span class="also">Also here 2016, 2023–2025</span></li>
-      <li><a href="/artists/marshmello/">Marshmello</a></li>
-      <li>Mathias Tanzman</li>
-      <li><a href="/artists/miguel-serna/">Miguel Serna</a><span class="also">Also here 2014–2017, 2019, 2022–2026</span></li>
-      <li><a href="/artists/miss-k8/">Miss k8</a><span class="also">Also here 2017, 2022, 2024, 2025</span></li>
-      <li>Nic Fianculli</li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2024, 2026</span></li>
-      <li>Nolz</li>
-      <li><a href="/artists/pastis-and-buenri/">Pastis &amp; Buenri</a><span class="also">Also here 2017, 2019, 2022, 2023</span></li>
-      <li><a href="/artists/pendulum/">Pendulum Dj Set</a></li>
-      <li><a href="/artists/quintino/">Quintino</a><span class="also">Also here 2019, 2022, 2023, 2025</span></li>
-      <li><a href="/artists/radical-redemption/">Radical Redemption</a></li>
-      <li>Raúl Platero<span class="also">Also here 2015, 2017</span></li>
-      <li>Sensity World<span class="also">Also here 2017, 2024</span></li>
-      <li>Sergio Jiménez<span class="also">Also here 2015–2017, 2019</span></li>
-      <li>Stuned Guys</li>
-      <li>Tim Wokan</li>
-      <li><a href="/artists/w-and-w/">W&amp;W</a><span class="also">Also here 2015, 2016, 2023</span></li>
-      <li><a href="/artists/warface/">Warface</a></li>
+      <li><a href="/artists/jon-rundell/">Jon Rundell</a><span class="on">Techno Stage</span></li>
+      <li><a href="/artists/joris-voorn/">Joris Voorn</a><span class="on">Techno Stage</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/jose-conca/">José Conca</a><span class="on">Symphony</span><span class="also">Also here 2014–2017, 2019, 2022–2026</span></li>
+      <li><a href="/artists/krewella/">Krewella</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2025</span></li>
+      <li>La Luna<span class="on">Symphony</span></li>
+      <li><a href="/artists/mad-dog/">Mad Dog</a><span class="on">Beach Club</span><span class="also">Also here 2016, 2023–2025</span></li>
+      <li><a href="/artists/marshmello/">Marshmello</a><span class="on">Mainstage (Invaders)</span></li>
+      <li>Mathias Tanzman<span class="on">Techno Stage</span></li>
+      <li><a href="/artists/miguel-serna/">Miguel Serna</a><span class="on">Symphony</span><span class="also">Also here 2014–2017, 2019, 2022–2026</span></li>
+      <li><a href="/artists/miss-k8/">Miss k8</a><span class="on">Beach Club</span><span class="also">Also here 2017, 2022, 2024, 2025</span></li>
+      <li>Nic Fianculli<span class="on">Techno Stage</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2024, 2026</span></li>
+      <li>Nolz<span class="on">Beach Club</span></li>
+      <li><a href="/artists/pastis-and-buenri/">Pastis &amp; Buenri</a><span class="on">Symphony</span><span class="also">Also here 2017, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/pendulum/">Pendulum Dj Set</a><span class="on">Mainstage (Invaders)</span></li>
+      <li><a href="/artists/quintino/">Quintino</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/radical-redemption/">Radical Redemption</a><span class="on">Beach Club</span></li>
+      <li>Raúl Platero<span class="on">Symphony</span><span class="also">Also here 2015, 2017</span></li>
+      <li>Sensity World<span class="on">Symphony</span><span class="also">Also here 2017, 2024</span></li>
+      <li>Sergio Jiménez<span class="on">Symphony</span><span class="also">Also here 2015–2017, 2019</span></li>
+      <li>Stuned Guys<span class="on">Beach Club</span></li>
+      <li>Tim Wokan<span class="on">Symphony</span></li>
+      <li><a href="/artists/w-and-w/">W&amp;W</a><span class="on">Mainstage (Invaders)</span><span class="also">Also here 2015, 2016, 2023</span></li>
+      <li><a href="/artists/warface/">Warface</a><span class="on">Beach Club</span></li>
     </ul>
     </details>
   </section>

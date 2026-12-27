@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -199,25 +200,25 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Escape Halloween 2012 lineup</h2>
-    <p class="note">17 acts, A to Z.</p>
+    <p class="note">17 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li>An21 &amp; Max Vangelli</li>
-      <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2016, 2023</span></li>
-      <li><a href="/artists/borgore/">Borgore</a><span class="also">Also here 2011, 2016, 2019</span></li>
-      <li><a href="/artists/calvin-harris/">Calvin Harris</a></li>
-      <li><a href="/artists/dubfire/">Dubfire</a><span class="also">Also here 2013, 2015, 2018, 2019</span></li>
-      <li><a href="/artists/infected-mushroom/">Infected Mushroom</a></li>
-      <li><a href="/artists/laidback-luke/">Laidback Luke</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2014–2016, 2018, 2021, 2023</span></li>
-      <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="also">Also here 2016</span></li>
-      <li><a href="/artists/nervo/">Nervo</a><span class="also">Also here 2011, 2026</span></li>
-      <li><a href="/artists/noisia/">Noisia</a><span class="also">Also here 2014, 2018, 2021</span></li>
-      <li><a href="/artists/rebecca-and-fiona/">Rebecca &amp; Fiona</a></li>
-      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2013, 2015, 2016, 2026</span></li>
-      <li><a href="/artists/sander-van-doorn/">Sander van Doorn</a><span class="also">Also here 2014</span></li>
-      <li><a href="/artists/steve-angello/">Steve Angello</a><span class="also">Also here 2011, 2014</span></li>
-      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/thomas-gold/">Thomas Gold</a><span class="also">Also here 2011</span></li>
+      <li>An21 &amp; Max Vangelli<span class="on">Saturday</span></li>
+      <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="on">Saturday</span><span class="also">Also here 2016, 2023</span></li>
+      <li><a href="/artists/borgore/">Borgore</a><span class="on">Saturday</span><span class="also">Also here 2011, 2016, 2019</span></li>
+      <li><a href="/artists/calvin-harris/">Calvin Harris</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/dubfire/">Dubfire</a><span class="on">Saturday</span><span class="also">Also here 2013, 2015, 2018, 2019</span></li>
+      <li><a href="/artists/infected-mushroom/">Infected Mushroom</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/laidback-luke/">Laidback Luke</a><span class="on">Saturday</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="on">Saturday</span><span class="also">Also here 2014–2016, 2018, 2021, 2023</span></li>
+      <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="on">Saturday</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/nervo/">Nervo</a><span class="on">Saturday</span><span class="also">Also here 2011, 2026</span></li>
+      <li><a href="/artists/noisia/">Noisia</a><span class="on">Saturday</span><span class="also">Also here 2014, 2018, 2021</span></li>
+      <li><a href="/artists/rebecca-and-fiona/">Rebecca &amp; Fiona</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="on">Saturday</span><span class="also">Also here 2013, 2015, 2016, 2026</span></li>
+      <li><a href="/artists/sander-van-doorn/">Sander van Doorn</a><span class="on">Saturday</span><span class="also">Also here 2014</span></li>
+      <li><a href="/artists/steve-angello/">Steve Angello</a><span class="on">Saturday</span><span class="also">Also here 2011, 2014</span></li>
+      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="on">Saturday</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/thomas-gold/">Thomas Gold</a><span class="on">Saturday</span><span class="also">Also here 2011</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">

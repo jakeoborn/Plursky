@@ -252,6 +252,7 @@
   {"id": "not-an-artist", "commit": "this change", "what": "\"Live\", \"DJ Set\" and \"VIP Happy Hour\" had artist pages, and the sets behind them were missing from the real acts", "guards": ["test:test-artist-registry"]},
   {"id": "yukimatsu-spelling", "commit": "this change", "what": "Lights All Night 2026 spelled ¥ØU$UK€ ¥UK1MAT$U differently from its poster, which made a second artist with no history", "guards": ["test:test-artist-registry"]},
     {"id": "lineup-empty-first-day", "commit": "this change", "what": "Lineup opened on a day with no acts when a festival has not split its days yet", "guards": ["test:test-lineup-first-day"]},
+    {"id": "past-lineup-day-hidden", "commit": "this change", "what": "past lineup pages left out the day and stage the source printed for each act", "guards": ["test:test-past-pages"]},
   {"id": "plan-link-preview", "commit": "this change", "what": "a shared plan link previewed as \"A festival plan\" with no festival name or picture", "guards": ["test:test-plan-share-stage1"]},
   {"id": "past-namesake-link", "commit": "this change", "what": "a past festival page linked \"Ø [Phase]\" to another act called Phase", "guards": ["test:test-past-pages"]},
   {"id": "row-stage", "commit": "this change", "what": "a live lineup row cut off its stage name on phones", "guards": ["test:test-past-breakages"]},
