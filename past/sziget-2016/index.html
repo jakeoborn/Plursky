@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,204 +232,204 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Sziget 2016 lineup</h2>
-    <p class="note">192 acts, A to Z.</p>
+    <p class="note">192 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li><a href="/artists/and-me/">&amp;ME</a></li>
-      <li><a href="/artists/30y/">30Y</a><span class="also">Also here 2012, 2017, 2018</span></li>
-      <li>Abu</li>
-      <li><a href="/artists/afrojack/">Afrojack</a></li>
-      <li><a href="/artists/anima-sound-system/">Anima Sound System</a><span class="also">Also here 2012, 2018, 2019</span></li>
-      <li><a href="/artists/anna-and-the-barbies/">Anna and the Barbies</a><span class="also">Also here 2017, 2018</span></li>
-      <li><a href="/artists/aurora/">Aurora</a><span class="also">Also here 2018, 2024</span></li>
-      <li>AVEC</li>
-      <li>AYKU</li>
-      <li>Aziza Brahim</li>
-      <li>Babel<span class="also">Also here 2015</span></li>
-      <li>Barbados</li>
-      <li>Baro Drom Orkestar</li>
-      <li>Baron Mantis</li>
-      <li><a href="/artists/bastille/">Bastille</a><span class="also">Also here 2014, 2018, 2022</span></li>
-      <li><a href="/artists/behrouz/">Behrouz</a></li>
-      <li><a href="/artists/belga/">Bëlga</a><span class="also">Also here 2017, 2018, 2026</span></li>
-      <li>Bin-Jip<span class="also">Also here 2010</span></li>
-      <li><a href="/artists/bloc-party/">Bloc Party</a></li>
-      <li>Boddika</li>
-      <li>Bombay</li>
-      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2013, 2026</span></li>
-      <li>Brains<span class="also">Also here 2012, 2017</span></li>
-      <li><a href="/artists/bring-me-the-horizon/">Bring Me the Horizon</a><span class="also">Also here 2026</span></li>
-      <li>Brunettes Shoot Blondes</li>
-      <li>Budapest Bár<span class="also">Also here 2012</span></li>
-      <li>Bugo</li>
-      <li>Buika</li>
-      <li>Bullet For My Valentine</li>
-      <li><a href="/artists/butch/">Butch</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/and-me/">&amp;ME</a><span class="on">Friday</span></li>
+      <li><a href="/artists/30y/">30Y</a><span class="on">Monday</span><span class="also">Also here 2012, 2017, 2018</span></li>
+      <li>Abu<span class="on">Saturday</span></li>
+      <li><a href="/artists/afrojack/">Afrojack</a><span class="on">Thursday</span></li>
+      <li><a href="/artists/anima-sound-system/">Anima Sound System</a><span class="on">Monday</span><span class="also">Also here 2012, 2018, 2019</span></li>
+      <li><a href="/artists/anna-and-the-barbies/">Anna and the Barbies</a><span class="on">Friday</span><span class="also">Also here 2017, 2018</span></li>
+      <li><a href="/artists/aurora/">Aurora</a><span class="on">Tuesday</span><span class="also">Also here 2018, 2024</span></li>
+      <li>AVEC<span class="on">Friday</span></li>
+      <li>AYKU<span class="on">Friday</span></li>
+      <li>Aziza Brahim<span class="on">Sunday</span></li>
+      <li>Babel<span class="on">Sunday</span><span class="also">Also here 2015</span></li>
+      <li>Barbados<span class="on">Thursday</span></li>
+      <li>Baro Drom Orkestar<span class="on">Saturday</span></li>
+      <li>Baron Mantis<span class="on">Friday</span></li>
+      <li><a href="/artists/bastille/">Bastille</a><span class="on">Friday</span><span class="also">Also here 2014, 2018, 2022</span></li>
+      <li><a href="/artists/behrouz/">Behrouz</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/belga/">Bëlga</a><span class="on">Tuesday</span><span class="also">Also here 2017, 2018, 2026</span></li>
+      <li>Bin-Jip<span class="on">Wednesday</span><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/bloc-party/">Bloc Party</a><span class="on">Sunday</span></li>
+      <li>Boddika<span class="on">Friday</span></li>
+      <li>Bombay<span class="on">Friday</span></li>
+      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="on">Thursday</span><span class="also">Also here 2013, 2026</span></li>
+      <li>Brains<span class="on">Sunday</span><span class="also">Also here 2012, 2017</span></li>
+      <li><a href="/artists/bring-me-the-horizon/">Bring Me the Horizon</a><span class="on">Saturday</span><span class="also">Also here 2026</span></li>
+      <li>Brunettes Shoot Blondes<span class="on">Friday</span></li>
+      <li>Budapest Bár<span class="on">Wednesday</span><span class="also">Also here 2012</span></li>
+      <li>Bugo<span class="on">Friday</span></li>
+      <li>Buika<span class="on">Thursday</span></li>
+      <li>Bullet For My Valentine<span class="on">Tuesday</span></li>
+      <li><a href="/artists/butch/">Butch</a><span class="on">Monday</span><span class="also">Also here 2019</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 162 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/carnage/">Carnage</a><span class="also">Also here 2019</span></li>
-      <li>Ceza</li>
-      <li><a href="/artists/chvrches/">CHVRCHES</a><span class="also">Also here 2019</span></li>
-      <li>Cimbaliband</li>
-      <li><a href="/artists/crystal-castles/">Crystal Castles</a></li>
-      <li><a href="/artists/datsik/">Datsik</a></li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2013, 2023</span></li>
-      <li>Deluxe</li>
-      <li>Demi</li>
-      <li><a href="/artists/die-antwoord/">Die Antwoord</a></li>
-      <li>Die Nerven</li>
-      <li><a href="/artists/dillon-francis/">Dillon Francis</a></li>
-      <li>Dirty Harry's Dynamite</li>
-      <li>DJ Fülöp, Lobenwein &amp; Murak</li>
-      <li>DJ Gypsy Box</li>
-      <li>DJ MPS Pilot</li>
-      <li>DJ Radnai<span class="also">Also here 2017</span></li>
-      <li>DJ Robert Soko</li>
-      <li>DJ Scratchy</li>
-      <li><a href="/artists/dj-sliink/">DJ Sliink</a></li>
-      <li>DJ Tagada<span class="also">Also here 2015</span></li>
-      <li>Django Lassi</li>
-      <li><a href="/artists/dope-calypso/">Dope Calypso</a><span class="also">Also here 2017, 2018</span></li>
-      <li>Dorisburg</li>
-      <li>Dud Tassa &amp; The Kuwaitis</li>
-      <li><a href="/artists/dvbbs/">DVBBS</a></li>
-      <li><a href="/artists/dyro/">Dyro</a><span class="also">Also here 2019</span></li>
-      <li>Dzambo Agusevi Orchestra</li>
-      <li>EN.DRU</li>
-      <li>Enzo Avitabile &amp; Bottari + Scorribanda</li>
-      <li><a href="/artists/excision/">Excision</a></li>
-      <li>Fanfare Ciocarlia<span class="also">Also here 2012</span></li>
-      <li><a href="/artists/fidlar/">Fidlar</a></li>
-      <li>Fuckaine</li>
-      <li>Future &amp; Kemon</li>
-      <li><a href="/artists/golan/">Golan</a></li>
-      <li><a href="/artists/goran-bregovic-wedding-and-funeral-band/">Goran Bregović Wedding and Funeral Band</a><span class="also">Also here 2015, 2017</span></li>
-      <li>Groove Salvation</li>
-      <li>Hackney Colliery Band</li>
-      <li><a href="/artists/hardwell/">Hardwell</a></li>
-      <li><a href="/artists/hiperkarma/">Hiperkarma</a><span class="also">Also here 2017, 2018</span></li>
-      <li>I Ministri</li>
-      <li>Ilaria Graziano, Francesco Forni</li>
-      <li>Intim Torna Illegál<span class="also">Also here 2012, 2018</span></li>
-      <li><a href="/artists/irie-maffia/">Irie Maffia</a><span class="also">Also here 2012, 2014, 2015, 2017, 2018, 2026</span></li>
-      <li>Isolation Berlin</li>
-      <li><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2017–2019, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/jain/">Jain</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/jake-bugg/">Jake Bugg</a><span class="also">Also here 2014</span></li>
-      <li><a href="/artists/jess-glynne/">Jess Glynne</a></li>
-      <li>Johannes Heil</li>
-      <li><a href="/artists/john-coffey/">John Coffey</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/john-digweed/">John Digweed</a><span class="also">Also here 2013, 2019</span></li>
-      <li><a href="/artists/john-newman/">John Newman</a></li>
-      <li>K.I.Z.</li>
-      <li><a href="/artists/kaiser-chiefs/">Kaiser Chiefs</a></li>
-      <li>Kevin Luke<span class="also">Also here 2023</span></li>
-      <li><a href="/artists/kiscsillag/">Kiscsillag</a><span class="also">Also here 2012, 2017, 2018</span></li>
-      <li><a href="/artists/kodaline/">Kodaline</a><span class="also">Also here 2019</span></li>
-      <li>Kovacs</li>
-      <li>Kultur Shock</li>
-      <li>L'Orso</li>
-      <li>La Cafeteria Roja</li>
-      <li>La Dame Blanche</li>
-      <li>La Smala</li>
-      <li>La-33</li>
-      <li>Lajkó Félix feat. Óperentzia<span class="also">Also here 2017</span></li>
-      <li>Landlord</li>
-      <li>Las Aves</li>
-      <li><a href="/artists/leningrad/">Leningrad</a><span class="also">Also here 2012–2015, 2017</span></li>
-      <li>Les Hurlements d'Léo</li>
-      <li>Lola</li>
-      <li>M83<span class="also">Also here 2023</span></li>
-      <li>Magashegyi Underground<span class="also">Also here 2012</span></li>
-      <li>Malasañers</li>
-      <li>Manu Chao La Ventura</li>
-      <li><a href="/artists/margaret-island/">Margaret Island</a><span class="also">Also here 2017, 2018</span></li>
-      <li>Marky Ramone's Blitzkrieg</li>
-      <li><a href="/artists/mary-popkids/">Mary Popkids</a><span class="also">Also here 2014, 2017, 2018</span></li>
-      <li>Mau Mau</li>
-      <li><a href="/artists/max-cooper/">Max Cooper</a></li>
-      <li><a href="/artists/maxisun/">Maxisun</a><span class="also">Also here 2017, 2018</span></li>
-      <li>Mendo</li>
-      <li>Middlemist Red<span class="also">Also here 2015, 2017</span></li>
-      <li><a href="/artists/mind-against/">Mind Against</a><span class="also">Also here 2018</span></li>
-      <li>MØ<span class="also">Also here 2015, 2018, 2024</span></li>
-      <li><a href="/artists/molotov/">Molotov</a><span class="also">Also here 2012</span></li>
-      <li>Movits!</li>
-      <li>Müller Péter Sziámi and Friends<span class="also">Also here 2019</span></li>
-      <li><a href="/artists/muse/">Muse</a></li>
-      <li><a href="/artists/nastia/">Nastia</a></li>
-      <li>Naughty Boy</li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/noel-gallagher-s-high-flying-birds/">Noel Gallagher's High Flying Birds</a></li>
-      <li>Odett</li>
-      <li>OSC2X</li>
-      <li><a href="/artists/oscar-and-the-wolf/">Oscar and the Wolf</a><span class="also">Also here 2018</span></li>
-      <li>Palace Winter</li>
-      <li><a href="/artists/palotai/">Palotai</a><span class="also">Also here 2012, 2017, 2018</span></li>
-      <li><a href="/artists/pannonia-allstars-ska-orchestra/">Pannonia Allstars Ska Orchestra</a><span class="also">Also here 2012, 2017, 2018</span></li>
-      <li>Parkway Drive</li>
-      <li><a href="/artists/parov-stelar/">Parov Stelar</a><span class="also">Also here 2013, 2018</span></li>
-      <li><a href="/artists/perturbator/">Perturbator</a><span class="also">Also here 2018, 2026</span></li>
-      <li><a href="/artists/peterfy-bori-and-love-band/">Péterfy Bori &amp; Love Band</a><span class="also">Also here 2012, 2015, 2017, 2018, 2026</span></li>
-      <li>PhotØgraph</li>
-      <li>Psycho Mutants<span class="also">Also here 2019</span></li>
-      <li>Pulsinger &amp; Irl</li>
-      <li><a href="/artists/punnany-massif/">Punnany Massif</a><span class="also">Also here 2012, 2014, 2017–2019</span></li>
-      <li>Queer Jane</li>
-      <li><a href="/artists/quimby/">Quimby</a><span class="also">Also here 2012, 2015, 2017, 2019, 2026</span></li>
-      <li>Rachid Taha<span class="also">Also here 2013</span></li>
-      <li>Rico &amp; Sticks</li>
-      <li>Rihanna</li>
-      <li>Rilan &amp; The Bombardiers</li>
-      <li><a href="/artists/roisin-murphy/">Róisín Murphy</a></li>
-      <li>Rupa &amp; The April Fishes</li>
-      <li>Salmo</li>
-      <li><a href="/artists/sam-paganini/">Sam Paganini</a><span class="also">Also here 2024</span></li>
-      <li><a href="/artists/sasha/">Sasha</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/satellites/">Satellites</a><span class="also">Also here 2019</span></li>
-      <li>Say Yes Dog</li>
-      <li>Selton</li>
-      <li>Serafyn</li>
-      <li><a href="/artists/sharam/">Sharam</a></li>
-      <li>Sia</li>
-      <li><a href="/artists/sigur-ros/">Sigur Rós</a></li>
-      <li>Skunk Anansie<span class="also">Also here 2013</span></li>
-      <li>Sofia Brunetta</li>
-      <li>Soviet Suprem</li>
-      <li>Spanish Wax<span class="also">Also here 2015, 2017</span></li>
-      <li>Sum 41<span class="also">Also here 2012</span></li>
-      <li>Swamp</li>
-      <li>Systema Solar</li>
-      <li><a href="/artists/szabo-balazs-bandaja/">Szabó Balázs Bandája</a><span class="also">Also here 2017, 2018</span></li>
-      <li><a href="/artists/tale-of-us/">Tale Of Us</a><span class="also">Also here 2023</span></li>
-      <li>Teapot Industries</li>
-      <li><a href="/artists/tesco-disco/">Tesco Disco</a><span class="also">Also here 2017–2019, 2026</span></li>
-      <li><a href="/artists/the-biebers/">The Biebers</a><span class="also">Also here 2015, 2017, 2018</span></li>
-      <li><a href="/artists/the-last-shadow-puppets/">The Last Shadow Puppets</a></li>
-      <li><a href="/artists/the-lumineers/">The Lumineers</a></li>
-      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2018</span></li>
-      <li><a href="/artists/the-neighbourhood/">The Neighbourhood</a></li>
-      <li><a href="/artists/the-picard/">The Picard</a><span class="also">Also here 2017, 2018</span></li>
-      <li>The Zen Circus</li>
-      <li>Therr Maitz</li>
-      <li>Thunder &amp; Co.</li>
-      <li><a href="/artists/tourist/">Tourist</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/travis-scott/">Travis Scott</a></li>
-      <li><a href="/artists/troyboi/">Troyboi</a><span class="also">Also here 2023</span></li>
-      <li>Tudósok<span class="also">Also here 2017</span></li>
-      <li>UNKLE</li>
-      <li><a href="/artists/vad-fruttik/">Vad Fruttik</a><span class="also">Also here 2012, 2017, 2018</span></li>
-      <li>Värttinä</li>
-      <li><a href="/artists/vinai/">Vinai</a></li>
-      <li>We Are Match</li>
-      <li>Wellhello<span class="also">Also here 2017</span></li>
-      <li><a href="/artists/wilkinson/">Wilkinson</a></li>
-      <li><a href="/artists/woo-york/">Woo York</a></li>
-      <li>Woodbell</li>
-      <li><a href="/artists/years-and-years/">Years &amp; Years</a><span class="also">Also here 2019</span></li>
-      <li>Yiddish Twist Orchestra</li>
-      <li><a href="/artists/zedd/">Zedd</a></li>
+      <li><a href="/artists/carnage/">Carnage</a><span class="on">Monday</span><span class="also">Also here 2019</span></li>
+      <li>Ceza<span class="on">Saturday</span></li>
+      <li><a href="/artists/chvrches/">CHVRCHES</a><span class="on">Monday</span><span class="also">Also here 2019</span></li>
+      <li>Cimbaliband<span class="on">Monday</span></li>
+      <li><a href="/artists/crystal-castles/">Crystal Castles</a><span class="on">Tuesday</span></li>
+      <li><a href="/artists/datsik/">Datsik</a><span class="on">Thursday</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="on">Sunday</span><span class="also">Also here 2013, 2023</span></li>
+      <li>Deluxe<span class="on">Tuesday</span></li>
+      <li>Demi<span class="on">Tuesday</span></li>
+      <li><a href="/artists/die-antwoord/">Die Antwoord</a><span class="on">Wednesday</span></li>
+      <li>Die Nerven<span class="on">Tuesday</span></li>
+      <li><a href="/artists/dillon-francis/">Dillon Francis</a><span class="on">Monday</span></li>
+      <li>Dirty Harry's Dynamite<span class="on">Sunday</span></li>
+      <li>DJ Fülöp, Lobenwein &amp; Murak<span class="on">Saturday</span></li>
+      <li>DJ Gypsy Box<span class="on">Friday</span></li>
+      <li>DJ MPS Pilot<span class="on">Sunday</span></li>
+      <li>DJ Radnai<span class="on">Thursday</span><span class="also">Also here 2017</span></li>
+      <li>DJ Robert Soko<span class="on">Tuesday</span></li>
+      <li>DJ Scratchy<span class="on">Monday</span></li>
+      <li><a href="/artists/dj-sliink/">DJ Sliink</a><span class="on">Thursday</span></li>
+      <li>DJ Tagada<span class="on">Saturday</span><span class="also">Also here 2015</span></li>
+      <li>Django Lassi<span class="on">Friday</span></li>
+      <li><a href="/artists/dope-calypso/">Dope Calypso</a><span class="on">Saturday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>Dorisburg<span class="on">Monday</span></li>
+      <li>Dud Tassa &amp; The Kuwaitis<span class="on">Sunday</span></li>
+      <li><a href="/artists/dvbbs/">DVBBS</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/dyro/">Dyro</a><span class="on">Saturday</span><span class="also">Also here 2019</span></li>
+      <li>Dzambo Agusevi Orchestra<span class="on">Sunday</span></li>
+      <li>EN.DRU<span class="on">Sunday</span></li>
+      <li>Enzo Avitabile &amp; Bottari + Scorribanda<span class="on">Friday</span></li>
+      <li><a href="/artists/excision/">Excision</a><span class="on">Saturday</span></li>
+      <li>Fanfare Ciocarlia<span class="on">Tuesday</span><span class="also">Also here 2012</span></li>
+      <li><a href="/artists/fidlar/">Fidlar</a><span class="on">Tuesday</span></li>
+      <li>Fuckaine<span class="on">Sunday</span></li>
+      <li>Future &amp; Kemon<span class="on">Sunday</span></li>
+      <li><a href="/artists/golan/">Golan</a><span class="on">Tuesday</span></li>
+      <li><a href="/artists/goran-bregovic-wedding-and-funeral-band/">Goran Bregović Wedding and Funeral Band</a><span class="on">Friday</span><span class="also">Also here 2015, 2017</span></li>
+      <li>Groove Salvation<span class="on">Saturday</span></li>
+      <li>Hackney Colliery Band<span class="on">Tuesday</span></li>
+      <li><a href="/artists/hardwell/">Hardwell</a><span class="on">Tuesday</span></li>
+      <li><a href="/artists/hiperkarma/">Hiperkarma</a><span class="on">Friday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>I Ministri<span class="on">Friday</span></li>
+      <li>Ilaria Graziano, Francesco Forni<span class="on">Thursday</span></li>
+      <li>Intim Torna Illegál<span class="on">Thursday</span><span class="also">Also here 2012, 2018</span></li>
+      <li><a href="/artists/irie-maffia/">Irie Maffia</a><span class="on">Saturday</span><span class="also">Also here 2012, 2014, 2015, 2017, 2018, 2026</span></li>
+      <li>Isolation Berlin<span class="on">Friday</span></li>
+      <li><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="on">Thursday</span><span class="also">Also here 2014, 2017–2019, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/jain/">Jain</a><span class="on">Friday</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/jake-bugg/">Jake Bugg</a><span class="on">Thursday</span><span class="also">Also here 2014</span></li>
+      <li><a href="/artists/jess-glynne/">Jess Glynne</a><span class="on">Tuesday</span></li>
+      <li>Johannes Heil<span class="on">Sunday</span></li>
+      <li><a href="/artists/john-coffey/">John Coffey</a><span class="on">Sunday</span><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/john-digweed/">John Digweed</a><span class="on">Tuesday</span><span class="also">Also here 2013, 2019</span></li>
+      <li><a href="/artists/john-newman/">John Newman</a><span class="on">Friday</span></li>
+      <li>K.I.Z.<span class="on">Friday</span></li>
+      <li><a href="/artists/kaiser-chiefs/">Kaiser Chiefs</a><span class="on">Monday</span></li>
+      <li>Kevin Luke<span class="on">Thursday</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/kiscsillag/">Kiscsillag</a><span class="on">Sunday</span><span class="also">Also here 2012, 2017, 2018</span></li>
+      <li><a href="/artists/kodaline/">Kodaline</a><span class="on">Saturday</span><span class="also">Also here 2019</span></li>
+      <li>Kovacs<span class="on">Friday</span></li>
+      <li>Kultur Shock<span class="on">Saturday</span></li>
+      <li>L'Orso<span class="on">Monday</span></li>
+      <li>La Cafeteria Roja<span class="on">Tuesday</span></li>
+      <li>La Dame Blanche<span class="on">Tuesday</span></li>
+      <li>La Smala<span class="on">Monday</span></li>
+      <li>La-33<span class="on">Monday</span></li>
+      <li>Lajkó Félix feat. Óperentzia<span class="on">Monday</span><span class="also">Also here 2017</span></li>
+      <li>Landlord<span class="on">Sunday</span></li>
+      <li>Las Aves<span class="on">Monday</span></li>
+      <li><a href="/artists/leningrad/">Leningrad</a><span class="on">Saturday</span><span class="also">Also here 2012–2015, 2017</span></li>
+      <li>Les Hurlements d'Léo<span class="on">Tuesday</span></li>
+      <li>Lola<span class="on">Monday</span></li>
+      <li>M83<span class="on">Monday</span><span class="also">Also here 2023</span></li>
+      <li>Magashegyi Underground<span class="on">Wednesday</span><span class="also">Also here 2012</span></li>
+      <li>Malasañers<span class="on">Sunday</span></li>
+      <li>Manu Chao La Ventura<span class="on">Friday</span></li>
+      <li><a href="/artists/margaret-island/">Margaret Island</a><span class="on">Friday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>Marky Ramone's Blitzkrieg<span class="on">Wednesday</span></li>
+      <li><a href="/artists/mary-popkids/">Mary Popkids</a><span class="on">Saturday</span><span class="also">Also here 2014, 2017, 2018</span></li>
+      <li>Mau Mau<span class="on">Monday</span></li>
+      <li><a href="/artists/max-cooper/">Max Cooper</a><span class="on">Tuesday</span></li>
+      <li><a href="/artists/maxisun/">Maxisun</a><span class="on">Monday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>Mendo<span class="on">Saturday</span></li>
+      <li>Middlemist Red<span class="on">Thursday</span><span class="also">Also here 2015, 2017</span></li>
+      <li><a href="/artists/mind-against/">Mind Against</a><span class="on">Thursday</span><span class="also">Also here 2018</span></li>
+      <li>MØ<span class="on">Thursday</span><span class="also">Also here 2015, 2018, 2024</span></li>
+      <li><a href="/artists/molotov/">Molotov</a><span class="on">Saturday</span><span class="also">Also here 2012</span></li>
+      <li>Movits!<span class="on">Thursday</span></li>
+      <li>Müller Péter Sziámi and Friends<span class="on">Tuesday</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/muse/">Muse</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/nastia/">Nastia</a><span class="on">Monday</span></li>
+      <li>Naughty Boy<span class="on">Thursday</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="on">Monday</span><span class="also">Also here 2013</span></li>
+      <li><a href="/artists/noel-gallagher-s-high-flying-birds/">Noel Gallagher's High Flying Birds</a><span class="on">Monday</span></li>
+      <li>Odett<span class="on">Monday</span></li>
+      <li>OSC2X<span class="on">Sunday</span></li>
+      <li><a href="/artists/oscar-and-the-wolf/">Oscar and the Wolf</a><span class="on">Sunday</span><span class="also">Also here 2018</span></li>
+      <li>Palace Winter<span class="on">Monday</span></li>
+      <li><a href="/artists/palotai/">Palotai</a><span class="on">Tuesday</span><span class="also">Also here 2012, 2017, 2018</span></li>
+      <li><a href="/artists/pannonia-allstars-ska-orchestra/">Pannonia Allstars Ska Orchestra</a><span class="on">Tuesday</span><span class="also">Also here 2012, 2017, 2018</span></li>
+      <li>Parkway Drive<span class="on">Tuesday</span></li>
+      <li><a href="/artists/parov-stelar/">Parov Stelar</a><span class="on">Thursday</span><span class="also">Also here 2013, 2018</span></li>
+      <li><a href="/artists/perturbator/">Perturbator</a><span class="on">Saturday</span><span class="also">Also here 2018, 2026</span></li>
+      <li><a href="/artists/peterfy-bori-and-love-band/">Péterfy Bori &amp; Love Band</a><span class="on">Sunday</span><span class="also">Also here 2012, 2015, 2017, 2018, 2026</span></li>
+      <li>PhotØgraph<span class="on">Tuesday</span></li>
+      <li>Psycho Mutants<span class="on">Friday</span><span class="also">Also here 2019</span></li>
+      <li>Pulsinger &amp; Irl<span class="on">Wednesday</span></li>
+      <li><a href="/artists/punnany-massif/">Punnany Massif</a><span class="on">Thursday</span><span class="also">Also here 2012, 2014, 2017–2019</span></li>
+      <li>Queer Jane<span class="on">Sunday</span></li>
+      <li><a href="/artists/quimby/">Quimby</a><span class="on">Friday</span><span class="also">Also here 2012, 2015, 2017, 2019, 2026</span></li>
+      <li>Rachid Taha<span class="on">Sunday</span><span class="also">Also here 2013</span></li>
+      <li>Rico &amp; Sticks<span class="on">Thursday</span></li>
+      <li>Rihanna<span class="on">Thursday</span></li>
+      <li>Rilan &amp; The Bombardiers<span class="on">Friday</span></li>
+      <li><a href="/artists/roisin-murphy/">Róisín Murphy</a><span class="on">Saturday</span></li>
+      <li>Rupa &amp; The April Fishes<span class="on">Thursday</span></li>
+      <li>Salmo<span class="on">Tuesday</span></li>
+      <li><a href="/artists/sam-paganini/">Sam Paganini</a><span class="on">Sunday</span><span class="also">Also here 2024</span></li>
+      <li><a href="/artists/sasha/">Sasha</a><span class="on">Friday</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/satellites/">Satellites</a><span class="on">Tuesday</span><span class="also">Also here 2019</span></li>
+      <li>Say Yes Dog<span class="on">Monday</span></li>
+      <li>Selton<span class="on">Saturday</span></li>
+      <li>Serafyn<span class="on">Sunday</span></li>
+      <li><a href="/artists/sharam/">Sharam</a><span class="on">Saturday</span></li>
+      <li>Sia<span class="on">Monday</span></li>
+      <li><a href="/artists/sigur-ros/">Sigur Rós</a><span class="on">Saturday</span></li>
+      <li>Skunk Anansie<span class="on">Wednesday</span><span class="also">Also here 2013</span></li>
+      <li>Sofia Brunetta<span class="on">Tuesday</span></li>
+      <li>Soviet Suprem<span class="on">Saturday</span></li>
+      <li>Spanish Wax<span class="on">Wednesday</span><span class="also">Also here 2015, 2017</span></li>
+      <li>Sum 41<span class="on">Sunday</span><span class="also">Also here 2012</span></li>
+      <li>Swamp<span class="on">Thursday</span></li>
+      <li>Systema Solar<span class="on">Monday</span></li>
+      <li><a href="/artists/szabo-balazs-bandaja/">Szabó Balázs Bandája</a><span class="on">Wednesday</span><span class="also">Also here 2017, 2018</span></li>
+      <li><a href="/artists/tale-of-us/">Tale Of Us</a><span class="on">Wednesday</span><span class="also">Also here 2023</span></li>
+      <li>Teapot Industries<span class="on">Thursday</span></li>
+      <li><a href="/artists/tesco-disco/">Tesco Disco</a><span class="on">Monday</span><span class="also">Also here 2017–2019, 2026</span></li>
+      <li><a href="/artists/the-biebers/">The Biebers</a><span class="on">Saturday</span><span class="also">Also here 2015, 2017, 2018</span></li>
+      <li><a href="/artists/the-last-shadow-puppets/">The Last Shadow Puppets</a><span class="on">Tuesday</span></li>
+      <li><a href="/artists/the-lumineers/">The Lumineers</a><span class="on">Tuesday</span></li>
+      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="on">Thursday</span><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/the-neighbourhood/">The Neighbourhood</a><span class="on">Monday</span></li>
+      <li><a href="/artists/the-picard/">The Picard</a><span class="on">Friday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>The Zen Circus<span class="on">Monday</span></li>
+      <li>Therr Maitz<span class="on">Saturday</span></li>
+      <li>Thunder &amp; Co.<span class="on">Sunday</span></li>
+      <li><a href="/artists/tourist/">Tourist</a><span class="on">Monday</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/travis-scott/">Travis Scott</a><span class="on">Thursday</span></li>
+      <li><a href="/artists/troyboi/">Troyboi</a><span class="on">Monday</span><span class="also">Also here 2023</span></li>
+      <li>Tudósok<span class="on">Tuesday</span><span class="also">Also here 2017</span></li>
+      <li>UNKLE<span class="on">Friday</span></li>
+      <li><a href="/artists/vad-fruttik/">Vad Fruttik</a><span class="on">Saturday</span><span class="also">Also here 2012, 2017, 2018</span></li>
+      <li>Värttinä<span class="on">Saturday</span></li>
+      <li><a href="/artists/vinai/">Vinai</a><span class="on">Friday</span></li>
+      <li>We Are Match<span class="on">Saturday</span></li>
+      <li>Wellhello<span class="on">Sunday</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/wilkinson/">Wilkinson</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/woo-york/">Woo York</a><span class="on">Wednesday</span></li>
+      <li>Woodbell<span class="on">Tuesday</span></li>
+      <li><a href="/artists/years-and-years/">Years &amp; Years</a><span class="on">Monday</span><span class="also">Also here 2019</span></li>
+      <li>Yiddish Twist Orchestra<span class="on">Friday</span></li>
+      <li><a href="/artists/zedd/">Zedd</a><span class="on">Sunday</span></li>
     </ul>
     </details>
   </section>

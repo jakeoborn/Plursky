@@ -197,6 +197,7 @@ const CSS = `<style>
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -358,12 +359,18 @@ ${rows.sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1
 
   const sortedActs = [...ed.artists].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
   // Where the schedule above already lists every act, the A to Z is a glance.
-  const actRows = sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`);
+  // A lineup with no set times can still have printed who played which day, or
+  // on which stage: said beside the act, and only what was printed.
+  const dayOf = new Map(ed.days.map(d => [d.day, d.label]));
+  const printed = a => timed ? '' : [...new Set((a.appearances || []).map(x => [dayOf.get(x.day), stageName.get(x.stageId)].filter(Boolean).join(', ')).filter(Boolean))].map(esc).join('; ');
+  const onHtml = a => { const p = printed(a); return p ? `<span class="on">${p}</span>` : ''; };
+  const said = timed ? '' : [ed.artists.some(a => a.appearances?.some(x => dayOf.has(x.day))) && 'day', ed.artists.some(a => a.appearances?.some(x => stageName.has(x.stageId))) && 'stage'].filter(Boolean).join(' and ');
+  const actRows = sortedActs.map(a => `      <li>${actLink(a)}${onHtml(a)}${alsoHtml(a)}</li>`);
   const open = timed ? 12 : 30, shown = actRows.length > open + 6 ? open : actRows.length;
   const lineup = `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(fest)} ${year} lineup</h2>
-    <p class="note">${actsN(ed.artists.length)}, A to Z.${timed ? ' Each act\'s set is in the schedule above.' : ''}</p>
+    <p class="note">${actsN(ed.artists.length)}, A to Z.${timed ? ' Each act\'s set is in the schedule above.' : said ? ` The ${said} beside an act ${said.includes(' and ') ? 'are' : 'is'} as the lineup printed ${said.includes(' and ') ? 'them' : 'it'}.` : ''}</p>
     <ul class="acts">
 ${actRows.slice(0, shown).join('\n')}
     </ul>

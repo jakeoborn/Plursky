@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,74 +232,74 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Ultra Europe 2014 lineup</h2>
-    <p class="note">62 acts, A to Z.</p>
+    <p class="note">62 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li><a href="/artists/above-and-beyond/">Above &amp; Beyond</a><span class="also">Also here 2019, 2022</span></li>
-      <li>Adrian Fuerte</li>
-      <li><a href="/artists/afrojack/">AfroJack</a><span class="also">Also here 2013, 2015–2019, 2022–2026</span></li>
-      <li><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2015, 2018, 2019, 2022, 2023, 2025</span></li>
-      <li><a href="/artists/aly-and-fila/">Aly &amp; Fila</a></li>
-      <li><a href="/artists/andrew-rayel/">Andrew Rayel</a><span class="also">Also here 2015, 2016</span></li>
-      <li><a href="/artists/armin-van-buuren/">Armin Van Buuren</a><span class="also">Also here 2013, 2015, 2017–2019, 2022, 2024–2026</span></li>
-      <li>Barks</li>
-      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2013, 2015–2019, 2023, 2025</span></li>
-      <li><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="also">Also here 2018</span></li>
-      <li><a href="/artists/danny-avila/">Danny Avila</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2015–2019</span></li>
-      <li>David Mel</li>
-      <li><a href="/artists/deorro/">Deorro</a></li>
-      <li><a href="/artists/disclosure/">Disclosure (DJ Set)</a></li>
-      <li>DJ Max<span class="also">Also here 2015, 2017</span></li>
-      <li><a href="/artists/dj-snake/">DJ Snake</a><span class="also">Also here 2017–2019, 2022–2024, 2026</span></li>
-      <li>Edy C</li>
-      <li><a href="/artists/elio-riso/">Elio Riso</a><span class="also">Also here 2015, 2017, 2019</span></li>
-      <li>Emrah Is</li>
-      <li><a href="/artists/erick-morillo/">Erick Morillo</a></li>
-      <li><a href="/artists/example/">Example</a></li>
-      <li><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="also">Also here 2013, 2017, 2023</span></li>
-      <li>Gelab</li>
-      <li><a href="/artists/gramatik/">Gramatik</a></li>
-      <li><a href="/artists/hardwell/">Hardwell</a><span class="also">Also here 2013, 2015–2018, 2022–2026</span></li>
-      <li><a href="/artists/hot-since-82/">Hot Since 82</a><span class="also">Also here 2015, 2016</span></li>
-      <li>Jewelz &amp; Sparks<span class="also">Also here 2017, 2018</span></li>
-      <li><a href="/artists/kill-the-noise/">Kill The Noise</a></li>
+      <li><a href="/artists/above-and-beyond/">Above &amp; Beyond</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2019, 2022</span></li>
+      <li>Adrian Fuerte<span class="on">Sunday, UMF Radio Stage</span></li>
+      <li><a href="/artists/afrojack/">AfroJack</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2013, 2015–2019, 2022–2026</span></li>
+      <li><a href="/artists/alesso/">Alesso</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2015, 2018, 2019, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/aly-and-fila/">Aly &amp; Fila</a><span class="on">Sunday, Ultra Worldwide Arena</span></li>
+      <li><a href="/artists/andrew-rayel/">Andrew Rayel</a><span class="on">Sunday, Ultra Worldwide Arena</span><span class="also">Also here 2015, 2016</span></li>
+      <li><a href="/artists/armin-van-buuren/">Armin Van Buuren</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2013, 2015, 2017–2019, 2022, 2024–2026</span></li>
+      <li>Barks<span class="on">Friday, Ultra Worldwide Arena</span></li>
+      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/carl-cox/">Carl Cox</a><span class="on">Saturday, Ultra Worldwide Arena</span><span class="also">Also here 2013, 2015–2019, 2023, 2025</span></li>
+      <li><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="on">Sunday, Ultra Worldwide Arena</span><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/danny-avila/">Danny Avila</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2013</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2015–2019</span></li>
+      <li>David Mel<span class="on">Saturday, UMF Radio Stage</span></li>
+      <li><a href="/artists/deorro/">Deorro</a><span class="on">Friday, Main Stage</span></li>
+      <li><a href="/artists/disclosure/">Disclosure (DJ Set)</a><span class="on">Friday, Ultra Worldwide Arena</span></li>
+      <li>DJ Max<span class="on">Sunday, UMF Radio Stage</span><span class="also">Also here 2015, 2017</span></li>
+      <li><a href="/artists/dj-snake/">DJ Snake</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2017–2019, 2022–2024, 2026</span></li>
+      <li>Edy C<span class="on">Friday, UMF Radio Stage</span></li>
+      <li><a href="/artists/elio-riso/">Elio Riso</a><span class="on">Friday, UMF Radio Stage</span><span class="also">Also here 2015, 2017, 2019</span></li>
+      <li>Emrah Is<span class="on">Saturday, UMF Radio Stage</span></li>
+      <li><a href="/artists/erick-morillo/">Erick Morillo</a><span class="on">Saturday, Ultra Worldwide Arena</span></li>
+      <li><a href="/artists/example/">Example</a><span class="on">Friday, Main Stage</span></li>
+      <li><a href="/artists/fedde-le-grand/">Fedde Le Grand</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2013, 2017, 2023</span></li>
+      <li>Gelab<span class="on">Saturday, UMF Radio Stage</span></li>
+      <li><a href="/artists/gramatik/">Gramatik</a><span class="on">Friday, Ultra Worldwide Arena</span></li>
+      <li><a href="/artists/hardwell/">Hardwell</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2013, 2015–2018, 2022–2026</span></li>
+      <li><a href="/artists/hot-since-82/">Hot Since 82</a><span class="on">Friday, Ultra Worldwide Arena</span><span class="also">Also here 2015, 2016</span></li>
+      <li>Jewelz &amp; Sparks<span class="on">Saturday, Main Stage</span><span class="also">Also here 2017, 2018</span></li>
+      <li><a href="/artists/kill-the-noise/">Kill The Noise</a><span class="on">Saturday, Main Stage</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 32 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/knife-party/">Knife Party</a><span class="also">Also here 2013, 2015</span></li>
-      <li><a href="/artists/kryoman/">Kryoman (DJ Set)</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/laidback-luke/">Laidback Luke</a></li>
-      <li><a href="/artists/marco-carola/">Marco Carola</a><span class="also">Also here 2013, 2015, 2017–2019, 2022</span></li>
-      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="also">Also here 2015–2017, 2022–2026</span></li>
-      <li>Max Cartoux</li>
-      <li>MayaVanya</li>
-      <li>Mossel</li>
-      <li><a href="/artists/mykris/">Mykris</a><span class="also">Also here 2015–2017, 2022–2026</span></li>
-      <li><a href="/artists/nic-fanciulli/">Nic Fanciulli</a><span class="also">Also here 2015–2019</span></li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="also">Also here 2013, 2015, 2017, 2019, 2022</span></li>
-      <li><a href="/artists/orjan-nilsen/">Orjan Nilsen</a><span class="also">Also here 2015, 2017</span></li>
-      <li><a href="/artists/paul-kalkbrenner/">Paul Kalkbrenner</a></li>
-      <li><a href="/artists/paul-van-dyk/">Paul van Dyk</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/pero-fullhouse/">Pero Fullhouse</a><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022–2024</span></li>
-      <li>Phntm</li>
-      <li><a href="/artists/pretty-lights/">Pretty Lights</a></li>
-      <li>Riot Gear</li>
-      <li>Rory Lynman</li>
-      <li><a href="/artists/sebastian-ingrosso/">Sebastian Ingrosso</a></li>
-      <li><a href="/artists/showtek/">Showtek</a></li>
-      <li>Silvio Hrabar<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2017–2019, 2022, 2023</span></li>
-      <li>Steve Mulder<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="also">Also here 2013, 2019</span></li>
-      <li><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="also">Also here 2015, 2018, 2019</span></li>
-      <li><a href="/artists/tiesto/">Tiesto</a><span class="also">Also here 2015, 2017, 2022, 2025</span></li>
-      <li><a href="/artists/twoloud/">Twoloud</a></li>
-      <li><a href="/artists/vanillaz/">Vanillaz</a><span class="also">Also here 2017–2019, 2023, 2025, 2026</span></li>
-      <li>Vice V<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/vicetone/">Vicetone</a></li>
-      <li><a href="/artists/w-and-w/">W&amp;W</a><span class="also">Also here 2013, 2015–2017, 2023, 2024</span></li>
+      <li><a href="/artists/knife-party/">Knife Party</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2013, 2015</span></li>
+      <li><a href="/artists/kryoman/">Kryoman (DJ Set)</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/laidback-luke/">Laidback Luke</a><span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/marco-carola/">Marco Carola</a><span class="on">Saturday, Ultra Worldwide Arena</span><span class="also">Also here 2013, 2015, 2017–2019, 2022</span></li>
+      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2015–2017, 2022–2026</span></li>
+      <li>Max Cartoux<span class="on">Sunday, UMF Radio Stage</span></li>
+      <li>MayaVanya<span class="on">Sunday, UMF Radio Stage</span></li>
+      <li>Mossel<span class="on">Saturday, UMF Radio Stage</span></li>
+      <li><a href="/artists/mykris/">Mykris</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2015–2017, 2022–2026</span></li>
+      <li><a href="/artists/nic-fanciulli/">Nic Fanciulli</a><span class="on">Saturday, Ultra Worldwide Arena</span><span class="also">Also here 2015–2019</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2013, 2015, 2017, 2019, 2022</span></li>
+      <li><a href="/artists/orjan-nilsen/">Orjan Nilsen</a><span class="on">Sunday, Ultra Worldwide Arena</span><span class="also">Also here 2015, 2017</span></li>
+      <li><a href="/artists/paul-kalkbrenner/">Paul Kalkbrenner</a><span class="on">Friday, Ultra Worldwide Arena</span></li>
+      <li><a href="/artists/paul-van-dyk/">Paul van Dyk</a><span class="on">Sunday, Ultra Worldwide Arena</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/pero-fullhouse/">Pero Fullhouse</a><span class="on">Friday, UMF Radio Stage</span><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022–2024</span></li>
+      <li>Phntm<span class="on">Friday, UMF Radio Stage</span></li>
+      <li><a href="/artists/pretty-lights/">Pretty Lights</a><span class="on">Friday, Ultra Worldwide Arena</span></li>
+      <li>Riot Gear<span class="on">Friday, UMF Radio Stage; Saturday, Ultra Worldwide Arena</span></li>
+      <li>Rory Lynman<span class="on">Saturday, UMF Radio Stage</span></li>
+      <li><a href="/artists/sebastian-ingrosso/">Sebastian Ingrosso</a><span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/showtek/">Showtek</a><span class="on">Friday, Main Stage</span></li>
+      <li>Silvio Hrabar<span class="on">Friday, UMF Radio Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/steve-aoki/">Steve Aoki</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2017–2019, 2022, 2023</span></li>
+      <li>Steve Mulder<span class="on">Friday, UMF Radio Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/sunnery-james-and-ryan-marciano/">Sunnery James &amp; Ryan Marciano</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2013, 2019</span></li>
+      <li><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="on">Friday, Main Stage</span><span class="also">Also here 2015, 2018, 2019</span></li>
+      <li><a href="/artists/tiesto/">Tiesto</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2015, 2017, 2022, 2025</span></li>
+      <li><a href="/artists/twoloud/">Twoloud</a><span class="on">Sunday, Main Stage</span></li>
+      <li><a href="/artists/vanillaz/">Vanillaz</a><span class="on">Sunday, UMF Radio Stage</span><span class="also">Also here 2017–2019, 2023, 2025, 2026</span></li>
+      <li>Vice V<span class="on">Sunday, UMF Radio Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/vicetone/">Vicetone</a><span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/w-and-w/">W&amp;W</a><span class="on">Sunday, Main Stage; Sunday, Ultra Worldwide Arena</span><span class="also">Also here 2013, 2015–2017, 2023, 2024</span></li>
     </ul>
     </details>
   </section>
