@@ -3477,6 +3477,20 @@ for (const [script, label] of [
   }
 }
 
+// ── Lineup's first day ────────────────────────────────────────────────────
+// Before a day split is out, Lineup opens on a day that has acts, or on TBA.
+{
+  console.log("▸ Lineup first day — never opens on an empty day while acts are listed");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-lineup-first-day.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`lineup first day failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist photo reach ────────────────────────────────────────────────────
 // The batch 5 licensed portraits resolve by printed act name (the artist
 // screen's lookup), decode, are precached and show on their artist screen.

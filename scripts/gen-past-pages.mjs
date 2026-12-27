@@ -197,6 +197,7 @@ const CSS = `<style>
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -358,12 +359,18 @@ ${rows.sort((a, b) => (a.start || a.billStart ? mins(a.start || a.billStart) : 1
 
   const sortedActs = [...ed.artists].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
   // Where the schedule above already lists every act, the A to Z is a glance.
-  const actRows = sortedActs.map(a => `      <li>${actLink(a)}${alsoHtml(a)}</li>`);
+  // A lineup with no set times can still have printed who played which day, or
+  // on which stage: said beside the act, and only what was printed.
+  const dayOf = new Map(ed.days.map(d => [d.day, d.label]));
+  const printed = a => timed ? '' : [...new Set((a.appearances || []).map(x => [dayOf.get(x.day), stageName.get(x.stageId)].filter(Boolean).join(', ')).filter(Boolean))].map(esc).join('; ');
+  const onHtml = a => { const p = printed(a); return p ? `<span class="on">${p}</span>` : ''; };
+  const said = timed ? '' : [ed.artists.some(a => a.appearances?.some(x => dayOf.has(x.day))) && 'day', ed.artists.some(a => a.appearances?.some(x => stageName.has(x.stageId))) && 'stage'].filter(Boolean).join(' and ');
+  const actRows = sortedActs.map(a => `      <li>${actLink(a)}${onHtml(a)}${alsoHtml(a)}</li>`);
   const open = timed ? 12 : 30, shown = actRows.length > open + 6 ? open : actRows.length;
   const lineup = `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(fest)} ${year} lineup</h2>
-    <p class="note">${actsN(ed.artists.length)}, A to Z.${timed ? ' Each act\'s set is in the schedule above.' : ''}</p>
+    <p class="note">${actsN(ed.artists.length)}, A to Z.${timed ? ' Each act\'s set is in the schedule above.' : said ? ` The ${said} beside an act ${said.includes(' and ') ? 'are' : 'is'} as the lineup printed ${said.includes(' and ') ? 'them' : 'it'}.` : ''}</p>
     <ul class="acts">
 ${actRows.slice(0, shown).join('\n')}
     </ul>
@@ -470,6 +477,24 @@ const EARLY = new Map(readJson(path.join(ROOT, 'first/data.json')).series.flatMa
 function sawFirstLink(id) { return EARLY.get(id) >= SAW_FIRST_MIN ? `<a class="btn ghost" href="/first/#add=${id}">Were you there? See who you saw first</a>` : ''; }
 const SAW_FIRST_LINKS = /<a class="btn ghost" href="\/first\/[^>]*>[^<]*<\/a>/g;
 
+// Only on the index, so the edition pages keep their <lastmod>. Each festival is
+// a photo tile, two across on a phone; the open one takes the full row and its
+// years unfold under the photo.
+const TILE_CSS = `<style>
+  ul.fests { display:grid; grid-template-columns:repeat(auto-fill,minmax(136px,1fr)); grid-auto-flow:dense; gap:8px; }
+  ul.fests > li:has(details[open]) { grid-column:1/-1; }
+  ul.fests summary { position:relative; isolation:isolate; display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start; gap:3px; height:128px; min-height:0; padding:12px; border:0; border-radius:14px; overflow:hidden; background:#1E2829; color:#F5F3ED; }
+  ul.fests summary > img { position:absolute; inset:0; z-index:-2; width:100%; height:100%; object-fit:cover; }
+  ul.fests summary::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(180deg,rgba(10,10,10,.06) 20%,rgba(10,10,10,.66) 62%,rgba(10,10,10,.92)); }
+  ul.fests strong { font-size:18px; line-height:1.08; max-width:100%; overflow-wrap:break-word; }
+  ul.fests summary .n { margin:0; color:#E3DFD5; font-size:13px; }
+  ul.fests details.fold > summary::after { position:absolute; right:10px; top:8px; width:26px; height:26px; border-radius:50%; background:rgba(10,10,10,.62); color:#F5F3ED; font-size:19px; line-height:25px; }
+  ul.fests summary:focus-visible { outline:3px solid var(--signal); outline-offset:2px; }
+  ul.fests details[open] > summary { height:180px; } ul.fests details[open] strong { font-size:26px; }
+</style>
+`;
+const photoOf = fid => existsSync(path.join(ROOT, 'past-photos', `${fid}.webp`)) ? `<img src="/past-photos/${fid}.webp" alt="" width="480" height="320" loading="lazy" decoding="async">` : '';
+
 function indexPage() {
   const fams = [...new Set(INDEX.map(e => e.festivalId))]
     .map(fid => ({ fid, name: INDEX.find(e => e.festivalId === fid).festivalName, eds: familyOf(fid) }))
@@ -486,14 +511,14 @@ function indexPage() {
   <section aria-labelledby="all-h">
     <h2 id="all-h">Every festival, every year</h2>
     <ul class="fests">
-${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summary><strong>${esc(f.name)}</strong> <span class="n">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}</span></summary>
+${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summary>${photoOf(f.fid)}<strong>${esc(f.name)}</strong> <span class="n">${f.eds.length} year${f.eds.length === 1 ? '' : 's'}</span></summary>
         <div class="yrs">${f.eds.map(e => `<a href="${pageHref(e.id)}">${e.year}</a>`).join(' ')}</div>${festPageFor(f.fid) ? `<p class="note"><a href="/f/${festPageFor(f.fid)}/">${esc(f.name)} ${festPageFor(f.fid).slice(-4)} festival page</a></p>` : ''}</details></li>`).join('\n')}
     </ul>
-    <p class="note">A year with fewer than ${MIN_ACTS} acts on record opens in the Plursky app.</p>
+    <p class="note">A year with fewer than ${MIN_ACTS} acts on record opens in the Plursky app. <a href="/photo-credits.html#g-acl">Photo credits</a></p>
   </section>
 </div>
 </main>`;
-  return { title: 'Past festival lineups & set times · Plursky', desc: `${total} past editions of ${fams.length} festivals: lineups and set times by day and stage.`, url: `${ORIGIN}/past/`,
+  return { title: 'Past festival lineups & set times · Plursky', desc: `${total} past editions of ${fams.length} festivals: lineups and set times by day and stage.`, url: `${ORIGIN}/past/`, css: TILE_CSS,
     ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Past festivals', url: `${ORIGIN}/past/` }, body };
 }
 

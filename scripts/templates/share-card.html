@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Plursky festival share card</title>
+<!-- Drawn to /share-cards/<festival id>.jpg by scripts/gen-share-cards.mjs, which fills in the words. -->
+<style>
+@font-face { font-family: Chivo; font-weight: 600 900; src: url(../../fonts/chivo-latin.woff2) format("woff2"); }
+@font-face { font-family: Chivo; font-weight: 600 900; src: url(../../fonts/chivo-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+1E00-1EFF; }
+@font-face { font-family: Geologica; font-weight: 300 700; src: url(../../fonts/geologica-latin.woff2) format("woff2"); }
+* { box-sizing: border-box; margin: 0; }
+body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: #0B1420; color: #F5F3ED; }
+.sky { position: absolute; inset: 0; background: url(../../night-dusk.webp) 0 -712px / 1200px auto no-repeat; }
+.sky::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11, 20, 32, .5), rgba(11, 20, 32, .16) 55%, rgba(11, 20, 32, 0) 75%); }
+.words { position: absolute; inset: 0; padding: 50px 64px; text-shadow: 0 0 18px rgba(8, 14, 22, .5), 0 2px 4px rgba(8, 14, 22, .4); }
+.wm { font: 800 38px/1 Chivo; letter-spacing: -.02em; }
+.wm sup { font-size: .5em; vertical-align: .7em; line-height: 0; }
+.name { position: absolute; left: 62px; right: 330px; bottom: 50px; }
+.bar { width: 120px; height: 12px; margin-bottom: 26px; background: var(--accent, #88D7C8); }
+h1 { font: 800 118px/.98 Chivo; letter-spacing: -.035em; text-wrap: balance; }
+p { margin-top: 24px; font: 600 38px/1.25 Geologica; }
+</style>
+</head>
+<body>
+<div class="sky"></div>
+<div class="words"><div class="wm">PLURSKY<sup>®</sup></div><div class="name"><div class="bar"></div><h1></h1><p class="when"></p><p class="where" style="margin-top:2px"></p></div></div>
+</body>
+</html>

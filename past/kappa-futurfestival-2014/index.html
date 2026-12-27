@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,43 +232,43 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Kappa FuturFestival 2014 lineup</h2>
-    <p class="note">35 acts, A to Z.</p>
+    <p class="note">35 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li>88 BROS</li>
-      <li><a href="/artists/adam-beyer/">ADAM BEYER</a><span class="also">Also here 2018, 2024, 2025</span></li>
-      <li><a href="/artists/alan-fitzpatrick/">ALAN FITZPATRICK</a></li>
-      <li>CANBLASTER</li>
-      <li>CKRONO &amp; SLESH live</li>
-      <li><a href="/artists/derrick-may/">DERRICK MAY</a><span class="also">Also here 2018, 2019</span></li>
-      <li><a href="/artists/disclosure/">DISCLOSURE live</a></li>
-      <li><a href="/artists/dj-sneak/">DJ SNEAK</a></li>
-      <li>EDANTICOF live</li>
-      <li><a href="/artists/gandalf/">GANDALF</a><span class="also">Also here 2012, 2017, 2018, 2022–2026</span></li>
-      <li>GIORGIO GIGLI</li>
-      <li>ICEBREAKER</li>
-      <li><a href="/artists/jackmaster/">JACKMASTER</a><span class="also">Also here 2017, 2018</span></li>
-      <li>JUST A MOOD</li>
-      <li>KARMATIC live</li>
-      <li>KEVIN SAUDERSON</li>
-      <li><a href="/artists/len-faki/">LEN FAKI</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/leon/">LEON</a><span class="also">Also here 2013</span></li>
-      <li>LNRIPLEY live</li>
-      <li><a href="/artists/lollino/">LOLLINO</a><span class="also">Also here 2012, 2017–2019</span></li>
-      <li><a href="/artists/lucy/">LUCY live</a></li>
-      <li><a href="/artists/maceo-plex/">MACEO PLEX</a><span class="also">Also here 2017, 2023–2026</span></li>
-      <li><a href="/artists/mano-le-tough/">MANO LE TOUGH</a><span class="also">Also here 2017</span></li>
-      <li><a href="/artists/marco-carola/">MARCO CAROLA</a><span class="also">Also here 2013, 2016, 2018</span></li>
-      <li>OMAR S</li>
-      <li>PINK HOLY DAYS live</li>
-      <li>RAFFAELE ATTANASIO live</li>
-      <li>RAZIHEL</li>
-      <li><a href="/artists/richie-hawtin/">RICHIE HAWTIN</a><span class="also">Also here 2013, 2019</span></li>
-      <li><a href="/artists/rude/">RUDE</a><span class="also">Also here 2017, 2018, 2022, 2024, 2025</span></li>
-      <li><a href="/artists/soul-clap/">SOUL CLAP</a></li>
-      <li><a href="/artists/tale-of-us/">TALE OF US</a><span class="also">Also here 2015, 2017, 2022–2024</span></li>
-      <li><a href="/artists/the-bloody-beetroots/">THE BLOODY BEETROOTS live</a></li>
-      <li><a href="/artists/the-martinez-brothers/">THE MARTINEZ BROTHERS</a><span class="also">Also here 2015, 2017, 2018, 2022–2025</span></li>
-      <li>TONY HUMPHRIES</li>
+      <li>88 BROS<span class="on">Saturday</span></li>
+      <li><a href="/artists/adam-beyer/">ADAM BEYER</a><span class="on">Sunday</span><span class="also">Also here 2018, 2024, 2025</span></li>
+      <li><a href="/artists/alan-fitzpatrick/">ALAN FITZPATRICK</a><span class="on">Saturday</span></li>
+      <li>CANBLASTER<span class="on">Saturday</span></li>
+      <li>CKRONO &amp; SLESH live<span class="on">Saturday</span></li>
+      <li><a href="/artists/derrick-may/">DERRICK MAY</a><span class="on">Sunday</span><span class="also">Also here 2018, 2019</span></li>
+      <li><a href="/artists/disclosure/">DISCLOSURE live</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/dj-sneak/">DJ SNEAK</a><span class="on">Sunday</span></li>
+      <li>EDANTICOF live<span class="on">Sunday</span></li>
+      <li><a href="/artists/gandalf/">GANDALF</a><span class="on">Sunday</span><span class="also">Also here 2012, 2017, 2018, 2022–2026</span></li>
+      <li>GIORGIO GIGLI<span class="on">Sunday</span></li>
+      <li>ICEBREAKER<span class="on">Saturday</span></li>
+      <li><a href="/artists/jackmaster/">JACKMASTER</a><span class="on">Sunday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>JUST A MOOD<span class="on">Saturday</span></li>
+      <li>KARMATIC live<span class="on">Saturday</span></li>
+      <li>KEVIN SAUDERSON<span class="on">Saturday</span></li>
+      <li><a href="/artists/len-faki/">LEN FAKI</a><span class="on">Saturday</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/leon/">LEON</a><span class="on">Saturday</span><span class="also">Also here 2013</span></li>
+      <li>LNRIPLEY live<span class="on">Saturday</span></li>
+      <li><a href="/artists/lollino/">LOLLINO</a><span class="on">Sunday</span><span class="also">Also here 2012, 2017–2019</span></li>
+      <li><a href="/artists/lucy/">LUCY live</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/maceo-plex/">MACEO PLEX</a><span class="on">Saturday</span><span class="also">Also here 2017, 2023–2026</span></li>
+      <li><a href="/artists/mano-le-tough/">MANO LE TOUGH</a><span class="on">Sunday</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/marco-carola/">MARCO CAROLA</a><span class="on">Saturday</span><span class="also">Also here 2013, 2016, 2018</span></li>
+      <li>OMAR S<span class="on">Saturday</span></li>
+      <li>PINK HOLY DAYS live<span class="on">Saturday</span></li>
+      <li>RAFFAELE ATTANASIO live<span class="on">Sunday</span></li>
+      <li>RAZIHEL<span class="on">Saturday</span></li>
+      <li><a href="/artists/richie-hawtin/">RICHIE HAWTIN</a><span class="on">Sunday</span><span class="also">Also here 2013, 2019</span></li>
+      <li><a href="/artists/rude/">RUDE</a><span class="on">Saturday</span><span class="also">Also here 2017, 2018, 2022, 2024, 2025</span></li>
+      <li><a href="/artists/soul-clap/">SOUL CLAP</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/tale-of-us/">TALE OF US</a><span class="on">Sunday</span><span class="also">Also here 2015, 2017, 2022–2024</span></li>
+      <li><a href="/artists/the-bloody-beetroots/">THE BLOODY BEETROOTS live</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/the-martinez-brothers/">THE MARTINEZ BROTHERS</a><span class="on">Sunday</span><span class="also">Also here 2015, 2017, 2018, 2022–2025</span></li>
+      <li>TONY HUMPHRIES<span class="on">Saturday</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">

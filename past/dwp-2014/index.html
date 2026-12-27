@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,24 +232,24 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Djakarta Warehouse Project 2014 lineup</h2>
-    <p class="note">49 acts, A to Z.</p>
+    <p class="note">49 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
       <li>AAY<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/above-and-beyond/">Above &amp; Beyond</a></li>
+      <li><a href="/artists/above-and-beyond/">Above &amp; Beyond</a><span class="on">Saturday</span></li>
       <li>Adhe Bachtiar</li>
-      <li><a href="/artists/adventure-club/">Adventure Club</a></li>
+      <li><a href="/artists/adventure-club/">Adventure Club</a><span class="on">Saturday</span></li>
       <li>Anton Wirjono</li>
       <li>Astronaughty</li>
       <li>AVVE</li>
-      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="also">Also here 2016, 2019</span></li>
-      <li>Bondax</li>
+      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="on">Saturday</span><span class="also">Also here 2016, 2019</span></li>
+      <li>Bondax<span class="on">Saturday</span></li>
       <li>Creme De La Creme<span class="also">Also here 2013</span></li>
-      <li><a href="/artists/damian-lazarus/">Damian Lazarus</a></li>
+      <li><a href="/artists/damian-lazarus/">Damian Lazarus</a><span class="on">Friday</span></li>
       <li><a href="/artists/dj-bone/">DJ Bone</a></li>
       <li>Dub Youth</li>
-      <li><a href="/artists/dvbbs/">DVBBS</a><span class="also">Also here 2015, 2017</span></li>
+      <li><a href="/artists/dvbbs/">DVBBS</a><span class="on">Saturday</span><span class="also">Also here 2015, 2017</span></li>
       <li><a href="/artists/evan-virgan/">Evan Virgan</a><span class="also">Also here 2016, 2019, 2022–2025</span></li>
-      <li><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/ferry-corsten/">Ferry Corsten</a><span class="on">Friday</span><span class="also">Also here 2010</span></li>
       <li>Goldfish &amp; Blink<span class="also">Also here 2016</span></li>
       <li>Hikia &amp; WW</li>
       <li>Hogi</li>
@@ -259,32 +260,32 @@
       <li>Joyfull Noise Project</li>
       <li>Joyo<span class="also">Also here 2015, 2016, 2019, 2022</span></li>
       <li>Justeen X SLIQQ</li>
-      <li><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2010, 2015</span></li>
-      <li><a href="/artists/laidback-luke/">Laidback Luke</a></li>
-      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="also">Also here 2016, 2019, 2022</span></li>
-      <li><a href="/artists/matthew-koma/">Matthew Koma</a></li>
+      <li><a href="/artists/kaskade/">Kaskade</a><span class="on">Saturday</span><span class="also">Also here 2010, 2015</span></li>
+      <li><a href="/artists/laidback-luke/">Laidback Luke</a><span class="on">Friday</span></li>
+      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="on">Friday</span><span class="also">Also here 2016, 2019, 2022</span></li>
+      <li><a href="/artists/matthew-koma/">Matthew Koma</a><span class="on">Saturday</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 19 acts</summary>
     <ul class="acts">
-      <li>Maya Janes Cole</li>
+      <li>Maya Janes Cole<span class="on">Friday</span></li>
       <li>Midnight Quickie<span class="also">Also here 2012</span></li>
       <li>N.E.V</li>
-      <li><a href="/artists/nervo/">Nervo</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/new-world-punx/">New World Punx</a></li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a></li>
-      <li>Orjan Nilsen b2b Marlo</li>
-      <li>Peking Duck</li>
+      <li><a href="/artists/nervo/">Nervo</a><span class="on">Saturday</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/new-world-punx/">New World Punx</a><span class="on">Friday</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="on">Saturday</span></li>
+      <li>Orjan Nilsen b2b Marlo<span class="on">Friday</span></li>
+      <li>Peking Duck<span class="on">Saturday</span></li>
       <li>PFN</li>
       <li>Rama</li>
-      <li>Rasmus Faber feat Frida Sundemo</li>
+      <li>Rasmus Faber feat Frida Sundemo<span class="on">Saturday</span></li>
       <li>Rewind</li>
       <li>RRT Live</li>
-      <li><a href="/artists/showtek/">Showtek</a><span class="also">Also here 2013, 2018</span></li>
-      <li><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2019, 2025</span></li>
-      <li>Steve Angelo<span class="also">Also here 2023</span></li>
-      <li><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2017, 2024</span></li>
-      <li><a href="/artists/twrk/">Twrk</a></li>
+      <li><a href="/artists/showtek/">Showtek</a><span class="on">Friday</span><span class="also">Also here 2013, 2018</span></li>
+      <li><a href="/artists/skrillex/">Skrillex</a><span class="on">Friday</span><span class="also">Also here 2019, 2025</span></li>
+      <li>Steve Angelo<span class="on">Friday</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/steve-aoki/">Steve Aoki</a><span class="on">Saturday</span><span class="also">Also here 2017, 2024</span></li>
+      <li><a href="/artists/twrk/">Twrk</a><span class="on">Friday</span></li>
       <li>Winky Wiryawan</li>
     </ul>
     </details>

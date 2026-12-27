@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,36 +232,36 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Kappa FuturFestival 2015 lineup</h2>
-    <p class="note">28 acts, A to Z.</p>
+    <p class="note">28 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li>Alex Bau</li>
-      <li><a href="/artists/alix-perez/">Alix Perez</a></li>
-      <li><a href="/artists/black-coffee/">Black Coffee</a><span class="also">Also here 2023, 2024</span></li>
-      <li><a href="/artists/calyx-and-teebee/">Calyx &amp; Teebee</a></li>
-      <li><a href="/artists/die-antwoord/">Die Antwoord</a></li>
-      <li>Discrete Circuit</li>
-      <li><a href="/artists/eats-everything/">Eats Everything</a><span class="also">Also here 2018</span></li>
-      <li>Harvey’s Discoteque (Dj Harvey, Daniele Baldelli, Prins Thomas, Young Marco)</li>
-      <li><a href="/artists/ivy-lab/">Ivy Lab</a></li>
-      <li><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2017–2019, 2022–2024, 2026</span></li>
-      <li>Jonas Kopp (live)</li>
-      <li><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="also">Also here 2013, 2017, 2018, 2022, 2025, 2026</span></li>
-      <li>Kings of House (David Morales, Louie Vega, Tony Humphries)</li>
-      <li><a href="/artists/kolsch/">Kölsch</a><span class="also">Also here 2017, 2018, 2024</span></li>
-      <li>Marcel Dettmann &amp; Ben Klock</li>
-      <li><a href="/artists/oscar-mulero/">Oscar Mulero</a></li>
-      <li><a href="/artists/pan-pot/">Pan-Pot</a><span class="also">Also here 2018, 2022, 2024</span></li>
-      <li><a href="/artists/pillowtalk/">Pillowtalk (live)</a></li>
-      <li><a href="/artists/recondite/">Recondite (live)</a></li>
-      <li><a href="/artists/rockwell/">Rockwell</a></li>
-      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2017–2019, 2022–2026</span></li>
-      <li>Siriusmodeselektor</li>
-      <li><a href="/artists/solomun/">Solomun</a><span class="also">Also here 2016, 2018, 2019, 2022, 2024–2026</span></li>
-      <li><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2016, 2017, 2026</span></li>
-      <li><a href="/artists/tale-of-us/">Tale of us</a><span class="also">Also here 2014, 2017, 2022–2024</span></li>
-      <li><a href="/artists/ten-walls/">Ten Walls</a></li>
-      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2014, 2017, 2018, 2022–2025</span></li>
-      <li>Victor Chissano aka Kwality Mc &amp; The Dreamers</li>
+      <li>Alex Bau<span class="on">Sunday, TECHNO STAGE</span></li>
+      <li><a href="/artists/alix-perez/">Alix Perez</a><span class="on">Saturday, BASS STAGE</span></li>
+      <li><a href="/artists/black-coffee/">Black Coffee</a><span class="on">Saturday</span><span class="also">Also here 2023, 2024</span></li>
+      <li><a href="/artists/calyx-and-teebee/">Calyx &amp; Teebee</a><span class="on">Saturday, BASS STAGE</span></li>
+      <li><a href="/artists/die-antwoord/">Die Antwoord</a><span class="on">Sunday</span></li>
+      <li>Discrete Circuit<span class="on">Sunday, TECHNO STAGE</span></li>
+      <li><a href="/artists/eats-everything/">Eats Everything</a><span class="on">Saturday</span><span class="also">Also here 2018</span></li>
+      <li>Harvey’s Discoteque (Dj Harvey, Daniele Baldelli, Prins Thomas, Young Marco)<span class="on">Sunday</span></li>
+      <li><a href="/artists/ivy-lab/">Ivy Lab</a><span class="on">Saturday, BASS STAGE</span></li>
+      <li><a href="/artists/jamie-jones/">Jamie Jones</a><span class="on">Sunday</span><span class="also">Also here 2017–2019, 2022–2024, 2026</span></li>
+      <li>Jonas Kopp (live)<span class="on">Sunday, TECHNO STAGE</span></li>
+      <li><a href="/artists/joseph-capriati/">Joseph Capriati</a><span class="on">Sunday</span><span class="also">Also here 2013, 2017, 2018, 2022, 2025, 2026</span></li>
+      <li>Kings of House (David Morales, Louie Vega, Tony Humphries)<span class="on">Saturday</span></li>
+      <li><a href="/artists/kolsch/">Kölsch</a><span class="on">Sunday</span><span class="also">Also here 2017, 2018, 2024</span></li>
+      <li>Marcel Dettmann &amp; Ben Klock<span class="on">Saturday</span></li>
+      <li><a href="/artists/oscar-mulero/">Oscar Mulero</a><span class="on">Sunday, TECHNO STAGE</span></li>
+      <li><a href="/artists/pan-pot/">Pan-Pot</a><span class="on">Saturday</span><span class="also">Also here 2018, 2022, 2024</span></li>
+      <li><a href="/artists/pillowtalk/">Pillowtalk (live)</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/recondite/">Recondite (live)</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/rockwell/">Rockwell</a><span class="on">Saturday, BASS STAGE</span></li>
+      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="on">Saturday</span><span class="also">Also here 2017–2019, 2022–2026</span></li>
+      <li>Siriusmodeselektor<span class="on">Saturday</span></li>
+      <li><a href="/artists/solomun/">Solomun</a><span class="on">Saturday</span><span class="also">Also here 2016, 2018, 2019, 2022, 2024–2026</span></li>
+      <li><a href="/artists/sven-vath/">Sven Väth</a><span class="on">Sunday</span><span class="also">Also here 2016, 2017, 2026</span></li>
+      <li><a href="/artists/tale-of-us/">Tale of us</a><span class="on">Saturday</span><span class="also">Also here 2014, 2017, 2022–2024</span></li>
+      <li><a href="/artists/ten-walls/">Ten Walls</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="on">Saturday</span><span class="also">Also here 2014, 2017, 2018, 2022–2025</span></li>
+      <li>Victor Chissano aka Kwality Mc &amp; The Dreamers<span class="on">Saturday, BASS STAGE</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">

@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -171,18 +172,18 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Day Zero Tulum 2017 lineup</h2>
-    <p class="note">10 acts, A to Z.</p>
+    <p class="note">10 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li>Âme</li>
-      <li><a href="/artists/damian-lazarus/">Damian Lazarus</a><span class="also">Also here 2012, 2014, 2016, 2019, 2020, 2022–2026</span></li>
-      <li>Dinky</li>
-      <li><a href="/artists/dixon/">Dixon</a></li>
-      <li><a href="/artists/dj-three/">DJ Three</a><span class="also">Also here 2015, 2016, 2019, 2022</span></li>
-      <li>Lum<span class="also">Also here 2016, 2025, 2026</span></li>
-      <li>Mathew Johnson</li>
-      <li><a href="/artists/metrika/">Metrika</a><span class="also">Also here 2012, 2014, 2019, 2023, 2026</span></li>
-      <li><a href="/artists/satori/">Satori</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/serge-devant/">Serge Devant</a><span class="also">Also here 2016, 2019, 2020, 2023</span></li>
+      <li>Âme<span class="on">Friday</span></li>
+      <li><a href="/artists/damian-lazarus/">Damian Lazarus</a><span class="on">Friday</span><span class="also">Also here 2012, 2014, 2016, 2019, 2020, 2022–2026</span></li>
+      <li>Dinky<span class="on">Friday</span></li>
+      <li><a href="/artists/dixon/">Dixon</a><span class="on">Friday</span></li>
+      <li><a href="/artists/dj-three/">DJ Three</a><span class="on">Friday</span><span class="also">Also here 2015, 2016, 2019, 2022</span></li>
+      <li>Lum<span class="on">Friday</span><span class="also">Also here 2016, 2025, 2026</span></li>
+      <li>Mathew Johnson<span class="on">Friday</span></li>
+      <li><a href="/artists/metrika/">Metrika</a><span class="on">Friday</span><span class="also">Also here 2012, 2014, 2019, 2023, 2026</span></li>
+      <li><a href="/artists/satori/">Satori</a><span class="on">Friday</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/serge-devant/">Serge Devant</a><span class="on">Friday</span><span class="also">Also here 2016, 2019, 2020, 2023</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">

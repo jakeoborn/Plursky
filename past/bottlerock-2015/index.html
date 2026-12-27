@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,84 +232,84 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">BottleRock Napa Valley 2015 lineup</h2>
-    <p class="note">72 acts, A to Z.</p>
+    <p class="note">72 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li>Aer</li>
-      <li><a href="/artists/afrolicious/">Afrolicious</a></li>
-      <li><a href="/artists/american-authors/">American Authors</a></li>
-      <li><a href="/artists/awolnation/">AWOLNATION</a></li>
-      <li>Battle Tapes</li>
-      <li>Big Talk</li>
-      <li>Black English</li>
-      <li>Brett Dennen</li>
-      <li><a href="/artists/cage-the-elephant/">Cage The Elephant</a><span class="also">Also here 2021, 2025</span></li>
-      <li><a href="/artists/capital-cities/">Capital Cities</a></li>
-      <li><a href="/artists/con-brio/">Con Brio</a><span class="also">Also here 2017, 2019, 2024</span></li>
-      <li><a href="/artists/courtney-barnett/">Courtney Barnett</a></li>
-      <li>Doe Eye</li>
-      <li>EagleWolfSnake</li>
-      <li><a href="/artists/echosmith/">Echosmith</a></li>
-      <li>Emily Wolfe</li>
-      <li><a href="/artists/finish-ticket/">Finish Ticket</a></li>
-      <li><a href="/artists/foster-the-people/">Foster The People</a></li>
-      <li>Fritz Montana</li>
-      <li>Gipsy Kings</li>
-      <li>Grass Child<span class="also">Also here 2014, 2021</span></li>
-      <li>Grizfolk</li>
-      <li><a href="/artists/imagine-dragons/">Imagine Dragons</a><span class="also">Also here 2019</span></li>
-      <li>Jessica Malone</li>
-      <li>JJ Grey &amp; Mofro</li>
-      <li><a href="/artists/kawehi/">Kawehi</a></li>
-      <li>Knox Hamilton</li>
-      <li>Kopecky</li>
-      <li><a href="/artists/lettuce/">Lettuce</a></li>
-      <li>Los Amigos Invisibles</li>
+      <li>Aer<span class="on">Friday</span></li>
+      <li><a href="/artists/afrolicious/">Afrolicious</a><span class="on">Friday</span></li>
+      <li><a href="/artists/american-authors/">American Authors</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/awolnation/">AWOLNATION</a><span class="on">Sunday</span></li>
+      <li>Battle Tapes<span class="on">Sunday</span></li>
+      <li>Big Talk<span class="on">Friday</span></li>
+      <li>Black English<span class="on">Saturday</span></li>
+      <li>Brett Dennen<span class="on">Sunday</span></li>
+      <li><a href="/artists/cage-the-elephant/">Cage The Elephant</a><span class="on">Friday</span><span class="also">Also here 2021, 2025</span></li>
+      <li><a href="/artists/capital-cities/">Capital Cities</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/con-brio/">Con Brio</a><span class="on">Saturday</span><span class="also">Also here 2017, 2019, 2024</span></li>
+      <li><a href="/artists/courtney-barnett/">Courtney Barnett</a><span class="on">Friday</span></li>
+      <li>Doe Eye<span class="on">Saturday</span></li>
+      <li>EagleWolfSnake<span class="on">Sunday</span></li>
+      <li><a href="/artists/echosmith/">Echosmith</a><span class="on">Sunday</span></li>
+      <li>Emily Wolfe<span class="on">Sunday</span></li>
+      <li><a href="/artists/finish-ticket/">Finish Ticket</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/foster-the-people/">Foster The People</a><span class="on">Friday</span></li>
+      <li>Fritz Montana<span class="on">Saturday</span></li>
+      <li>Gipsy Kings<span class="on">Sunday</span></li>
+      <li>Grass Child<span class="on">Sunday</span><span class="also">Also here 2014, 2021</span></li>
+      <li>Grizfolk<span class="on">Saturday</span></li>
+      <li><a href="/artists/imagine-dragons/">Imagine Dragons</a><span class="on">Friday</span><span class="also">Also here 2019</span></li>
+      <li>Jessica Malone<span class="on">Saturday</span></li>
+      <li>JJ Grey &amp; Mofro<span class="on">Sunday</span></li>
+      <li><a href="/artists/kawehi/">Kawehi</a><span class="on">Sunday</span></li>
+      <li>Knox Hamilton<span class="on">Saturday</span></li>
+      <li>Kopecky<span class="on">Friday</span></li>
+      <li><a href="/artists/lettuce/">Lettuce</a><span class="on">Saturday</span></li>
+      <li>Los Amigos Invisibles<span class="on">Sunday</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 42 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/los-lobos/">Los Lobos</a><span class="also">Also here 2023</span></li>
-      <li>Matthew Moon</li>
-      <li><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="also">Also here 2013, 2016–2019, 2022</span></li>
-      <li><a href="/artists/moonalice/">Moonalice</a><span class="also">Also here 2013, 2014, 2016, 2018, 2019, 2022–2025</span></li>
-      <li><a href="/artists/mother-mother/">Mother Mother</a></li>
-      <li>Napa Crossroads Live Featuring: David Pack, John Elefante, Bill Champlin, Jim Peterik</li>
-      <li>No Doubt</li>
-      <li><a href="/artists/passion-pit/">Passion Pit</a></li>
-      <li><a href="/artists/people-under-the-stairs/">People Under the Stairs</a></li>
-      <li>Pion 2 Zion</li>
-      <li><a href="/artists/portugal-the-man/">Portugal. The Man</a><span class="also">Also here 2021</span></li>
-      <li><a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a></li>
-      <li><a href="/artists/public-enemy/">Public Enemy</a><span class="also">Also here 2025</span></li>
-      <li>Robert Plant</li>
-      <li>Ryan Sims Band</li>
-      <li>Scott Weiland &amp; The Wildabouts</li>
-      <li>Silverado Pickups<span class="also">Also here 2016, 2017, 2021</span></li>
-      <li><a href="/artists/sister-sparrow-and-the-dirty-birds/">Sister Sparrow &amp; The Dirty Birds</a></li>
-      <li>Sneakout</li>
-      <li>Snoop Dogg<span class="also">Also here 2018</span></li>
-      <li><a href="/artists/the-avett-brothers/">The Avett Brothers</a><span class="also">Also here 2013</span></li>
-      <li>The Bad Jones</li>
-      <li><a href="/artists/the-brothers-comatose/">The Brothers Comatose</a><span class="also">Also here 2022</span></li>
-      <li>The Chris Robinson Brotherhood</li>
-      <li>The Deadlies<span class="also">Also here 2014, 2016</span></li>
-      <li>The Frail</li>
-      <li>The Iron Heart<span class="also">Also here 2013, 2016</span></li>
-      <li><a href="/artists/the-last-internationale/">The Last Internationale</a></li>
-      <li><a href="/artists/the-london-souls/">The London Souls</a></li>
-      <li>The Mowgli's</li>
-      <li><a href="/artists/the-record-company/">The Record Company</a><span class="also">Also here 2018, 2024</span></li>
-      <li>The Trims</li>
-      <li><a href="/artists/trampled-by-turtles/">Trampled By Turtles</a></li>
-      <li>Transfer</li>
-      <li>Tristan Prettyman<span class="also">Also here 2013</span></li>
-      <li>Vacationer</li>
-      <li>Wild Ones</li>
-      <li>Wildlife Control</li>
-      <li>Xavier Rudd &amp; the United Nations</li>
-      <li><a href="/artists/young-the-giant/">Young the Giant</a><span class="also">Also here 2021</span></li>
-      <li><a href="/artists/zella-day/">Zella Day</a></li>
-      <li><a href="/artists/zz-ward/">ZZ Ward</a></li>
+      <li><a href="/artists/los-lobos/">Los Lobos</a><span class="on">Friday</span><span class="also">Also here 2023</span></li>
+      <li>Matthew Moon<span class="on">Sunday</span></li>
+      <li><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="on">Friday</span><span class="also">Also here 2013, 2016–2019, 2022</span></li>
+      <li><a href="/artists/moonalice/">Moonalice</a><span class="on">Sunday</span><span class="also">Also here 2013, 2014, 2016, 2018, 2019, 2022–2025</span></li>
+      <li><a href="/artists/mother-mother/">Mother Mother</a><span class="on">Saturday</span></li>
+      <li>Napa Crossroads Live Featuring: David Pack, John Elefante, Bill Champlin, Jim Peterik<span class="on">Saturday</span></li>
+      <li>No Doubt<span class="on">Sunday</span></li>
+      <li><a href="/artists/passion-pit/">Passion Pit</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/people-under-the-stairs/">People Under the Stairs</a><span class="on">Sunday</span></li>
+      <li>Pion 2 Zion<span class="on">Friday</span></li>
+      <li><a href="/artists/portugal-the-man/">Portugal. The Man</a><span class="on">Saturday</span><span class="also">Also here 2021</span></li>
+      <li><a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/public-enemy/">Public Enemy</a><span class="on">Friday</span><span class="also">Also here 2025</span></li>
+      <li>Robert Plant<span class="on">Saturday</span></li>
+      <li>Ryan Sims Band<span class="on">Friday</span></li>
+      <li>Scott Weiland &amp; The Wildabouts<span class="on">Saturday</span></li>
+      <li>Silverado Pickups<span class="on">Sunday</span><span class="also">Also here 2016, 2017, 2021</span></li>
+      <li><a href="/artists/sister-sparrow-and-the-dirty-birds/">Sister Sparrow &amp; The Dirty Birds</a><span class="on">Friday</span></li>
+      <li>Sneakout<span class="on">Sunday</span></li>
+      <li>Snoop Dogg<span class="on">Sunday</span><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/the-avett-brothers/">The Avett Brothers</a><span class="on">Saturday</span><span class="also">Also here 2013</span></li>
+      <li>The Bad Jones<span class="on">Friday</span></li>
+      <li><a href="/artists/the-brothers-comatose/">The Brothers Comatose</a><span class="on">Saturday</span><span class="also">Also here 2022</span></li>
+      <li>The Chris Robinson Brotherhood<span class="on">Sunday</span></li>
+      <li>The Deadlies<span class="on">Friday</span><span class="also">Also here 2014, 2016</span></li>
+      <li>The Frail<span class="on">Sunday</span></li>
+      <li>The Iron Heart<span class="on">Friday</span><span class="also">Also here 2013, 2016</span></li>
+      <li><a href="/artists/the-last-internationale/">The Last Internationale</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/the-london-souls/">The London Souls</a><span class="on">Friday</span></li>
+      <li>The Mowgli's<span class="on">Friday</span></li>
+      <li><a href="/artists/the-record-company/">The Record Company</a><span class="on">Saturday</span><span class="also">Also here 2018, 2024</span></li>
+      <li>The Trims<span class="on">Saturday</span></li>
+      <li><a href="/artists/trampled-by-turtles/">Trampled By Turtles</a><span class="on">Sunday</span></li>
+      <li>Transfer<span class="on">Saturday</span></li>
+      <li>Tristan Prettyman<span class="on">Sunday</span><span class="also">Also here 2013</span></li>
+      <li>Vacationer<span class="on">Friday</span></li>
+      <li>Wild Ones<span class="on">Saturday</span></li>
+      <li>Wildlife Control<span class="on">Friday</span></li>
+      <li>Xavier Rudd &amp; the United Nations<span class="on">Friday</span></li>
+      <li><a href="/artists/young-the-giant/">Young the Giant</a><span class="on">Saturday</span><span class="also">Also here 2021</span></li>
+      <li><a href="/artists/zella-day/">Zella Day</a><span class="on">Friday</span></li>
+      <li><a href="/artists/zz-ward/">ZZ Ward</a><span class="on">Saturday</span></li>
     </ul>
     </details>
   </section>

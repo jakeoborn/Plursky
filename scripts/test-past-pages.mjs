@@ -12,6 +12,7 @@
 //   - sitemap-past.xml lists exactly the pages + the index, robots.txt points
 //     at it, and festival pages link each paged year to its /past/ page.
 // Mutations at the end prove the main checks can fail.
+import { pastPhotoSource } from './lib/past-photos.mjs';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { pastPageIds } from './lib/past-pages.mjs';
@@ -90,6 +91,11 @@ function problems(row, html) {
   const acts = [...lineup.matchAll(/<li>(?:<a [^>]+>)?([^<]*)/g)].map(m => unesc(m[1])).sort();
   const expActs = ed.artists.map(a => a.name).sort();
   if (acts.length !== expActs.length || acts.some((x, i) => x !== expActs[i])) out.push(`lineup has ${acts.length} acts, edition has ${expActs.length}`);
+  // A lineup with no times still says the day and stage the source printed, and nothing else.
+  const shownOn = [...lineup.matchAll(/<li>(?:<a [^>]+>)?([^<]*)(?:<\/a>)?<span class="on">([^<]*)/g)].map(m => `${unesc(m[1])}|${unesc(m[2])}`).sort();
+  const dayName = new Map(ed.days.map(d => [d.day, d.label])), stName = new Map(ed.stages.map(s => [s.id, s.name]));
+  const expOn = timed ? [] : ed.artists.map(a => [a.name, [...new Set((a.appearances || []).map(x => [dayName.get(x.day), stName.get(x.stageId)].filter(Boolean).join(', ')).filter(Boolean))].join('; ')]).filter(x => x[1]).map(x => x.join('|')).sort();
+  if (shownOn.join('\n') !== expOn.join('\n')) out.push(`lineup says a day or stage for ${shownOn.length} acts, the source for ${expOn.length}${shownOn.find((x, i) => x !== expOn[i]) ? ` (first diff ${shownOn.find((x, i) => x !== expOn[i])})` : ''}`);
   // Google asks every Event for a description: the page's own summary line.
   const meta = unesc((/<meta name="description" content="([^"]*)"/.exec(html) || [])[1] || '');
   const evs = [...html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)].map(m => { try { return JSON.parse(m[1]); } catch { return null; } }).flat().filter(d => d?.['@type'] === 'MusicEvent');
@@ -161,6 +167,12 @@ for (const [edition, key, billedName] of [
 
 // The index links every edition: a page when it has one, the app otherwise.
 const index = readFileSync(join(ROOT, 'past/index.html'), 'utf8');
+// Each festival's tile shows its own photo when we hold one, and says who took it.
+for (const fid of new Set(idx.map(e => e.festivalId))) {
+  const li = index.slice(index.indexOf(`<li id="${fid}">`)).split('</summary>')[0], has = !!pastPhotoSource(ROOT, fid);
+  check(li.includes(`src="/past-photos/${fid}.webp"`) === has && existsSync(join(ROOT, 'past-photos', `${fid}.webp`)) === has, `/past/: ${fid} ${has ? 'has a photo but its tile shows none; run scripts/build-past-thumbs.mjs' : 'shows a photo we hold no source for'}`);
+}
+check(index.includes('href="/photo-credits.html#g-'), '/past/ shows photos without a Photo credits link');
 for (const e of idx) check(index.includes(`href="/past/${e.id}/"`) || index.includes(`href="/f/${e.id}/"`) || index.includes(`href="/f/${e.festivalId}-${e.year}/"`) || index.includes(`href="/?tab=past&amp;edition=${e.id}"`), `/past/ does not link ${e.id}`);
 
 // Sitemap and robots.
@@ -197,6 +209,12 @@ if (sample) {
   check(problems(dwp, dh.replace(/<strong>(\d+) of the/, (m, n) => `<strong>${+n + 1} of the`)).length > 0, 'mutation not caught: a wrong count of shared acts');
   check(problems(dwp, dh.replace(' (DWP) 2015 ', ' 2015 ')).length > 0, 'mutation not caught: a title without the short name');
 } else check(false, 'no unofficial timed edition to mutate');
+// A lineup whose source printed days and stages.
+{
+  const cf = byId.get('creamfields-2011'), ch = readFileSync(join(ROOT, 'past/creamfields-2011/index.html'), 'utf8');
+  check(problems(cf, ch.replace('<span class="on">Sunday, Cream</span>', '')).length > 0, 'mutation not caught: a printed day and stage left out');
+  check(problems(cf, ch.replace('<span class="on">Sunday, Cream</span>', '<span class="on">Saturday, Cream</span>')).length > 0, 'mutation not caught: a wrong day beside an act');
+}
 { // Every report a note rests on is linked on its page.
   let n = 0;
   for (const row of idx) { const f = join(ROOT, 'past', row.id, 'index.html'), ep = join(ROOT, 'data/historical/editions', `${row.id}.json`);
@@ -241,4 +259,4 @@ if (sample) {
 }
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 11 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 13 mutations caught)`);

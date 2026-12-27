@@ -2,11 +2,10 @@
 // SÓNAR BARCELONA 2027 — Barcelona, Spain
 // Thu Jun 17 – Sat Jun 19, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
-// The billings are official; stages, set times, hours, a 2027 map, sun times
-// and a site GPS point are NOT published here and none are invented below.
-// Switching it on in the app is a flip: its own PR, on Jake's word (AGENTS.md
-// "Festival flips").
+// LINEUP ONLY, OPEN (available + scheduleTBA; Jake 2026-12-26 said yes to
+// showing the 2027 festivals in the app, lineup only).
+// The billings are official; stages, set times, hours, a 2027 map and sun
+// times are NOT published here and none are invented below.
 //
 // ── SOURCE ──
 // The organizer's line-up page, read 2026-12-23: "17.18.19 June 2027", "Lineup
@@ -25,7 +24,8 @@
 // the first day 00:00 local, endMs the morning after the last day 06:00 local:
 // calendar bounds, NOT published hours. Dates as the gated preview had them
 // (read 2026-11-12) and as the page above prints them.
-// NO GPS: no published site point yet; add one with its source before a flip.
+// VENUE: sonar.es/en/tickets, read 2026-12-27: "three days and two nights ... at Fira Gran Via".
+// GPS is that venue's row in data/historical/scan-calendar/venues.tsv.
 // NO WEATHER: api.weather.gov covers the US only.
 (function () {
   "use strict";
@@ -74,7 +74,7 @@
   const CONFIG = {
     id: "sonar-2027",
     lineupSource: { url: "https://sonar.es/en/programme/line-up", observedAt: "2026-12-23", official: true },
-    officialEvent: { website: "https://sonar.es/en", observedAt: "2026-11-12" },
+    officialEvent: { website: "https://sonar.es/en", tickets: "https://sonar.es/en/tickets", observedAt: "2026-11-12" },
     name: "Sónar Barcelona 2027",
     shortName: "Sónar",
     brand: "Sónar",
@@ -95,7 +95,10 @@
       2: { y: 2027, m: 5, d: 18, name: "Friday", short: "FRI", midnightUtc: Date.UTC(2027, 5, 18, -OFF, 0, 0) },
       3: { y: 2027, m: 5, d: 19, name: "Saturday", short: "SAT", midnightUtc: Date.UTC(2027, 5, 19, -OFF, 0, 0) },
     },
-    venue: { name: "Barcelona", address: "Barcelona, Spain" },
+    // The venue's point, NOT a stage or map position. The app reads it for
+    // on-site checks and the map's centre.
+    gps: { lat: 41.352222, lng: 2.130833, onSiteRadiusMi: 0.7 },
+    venue: { name: "Fira Gran Via", address: "Fira Gran Via, Barcelona, Spain" },
     weatherEndpoint: null,
     mainStageId: null,
     mapMode: "real",
@@ -106,7 +109,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["sonar-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#facc15", emoji: "🔊", region: "Europe" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#facc15", emoji: "🔊", region: "Europe" },
   };
 })();

@@ -1088,7 +1088,11 @@ function LineupScreen({
       var a = ARTISTS.find(x => x.id === highlightId);
       if (a) return a.day;
     }
-    return state.lineupDay || NOW.day;
+    var want = state.lineupDay || NOW.day,
+      has = n => activeLineup().some(x => x.day == n);
+    if (has(want)) return want;
+    var first = DAYS.find(d => has(d.n));
+    return first ? first.n : has(null) ? null : want;
   });
   var _schedTBA = typeof isScheduleTBA === "function" && isScheduleTBA() || shortlistMode();
   var _untimed = shortlistMode();
@@ -5064,8 +5068,8 @@ function planShareDraft(savedIds, displayName, cfg = FESTIVAL_CONFIG, now = Date
 }
 var PLAN_SHARE_ORIGIN = "https://plursky.com";
 var _PLAN_LINKS_KEY = "plursky_plan_links_v1";
-function planShareLinkUrl(token) {
-  return `${PLAN_SHARE_ORIGIN}/plan.html?t=${encodeURIComponent(token)}`;
+function planShareLinkUrl(token, fid) {
+  return `${PLAN_SHARE_ORIGIN}/plan/${encodeURIComponent(fid)}/?t=${encodeURIComponent(token)}`;
 }
 function _planShareLinks() {
   try {
@@ -5162,7 +5166,7 @@ function PlanShareLinkSheet({
   var [rec, setRec] = React.useState(() => planShareLinkRecord(cfg.id));
   var [busy, setBusy] = React.useState(false);
   var [msg, setMsg] = React.useState("");
-  var url = rec ? planShareLinkUrl(rec.token) : "";
+  var url = rec ? planShareLinkUrl(rec.token, cfg.id) : "";
   var title = `${nameOn && name.trim() ? name.trim() + "'s " : "My "}${cfg.shortName || cfg.name} plan`;
   var LINK_ERR = {
     signin: "Sign in with Apple on the Me tab first, so only you can turn this link off.",

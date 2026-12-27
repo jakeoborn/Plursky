@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,119 +232,119 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Movement 2012 lineup</h2>
-    <p class="note">107 acts, A to Z.</p>
+    <p class="note">107 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li><a href="/artists/actress/">Actress</a></li>
-      <li>Adam Jay</li>
-      <li><a href="/artists/adventure-club/">Adventure Club</a></li>
-      <li><a href="/artists/andres/">Andres</a><span class="also">Also here 2014, 2018, 2022</span></li>
-      <li><a href="/artists/araabmuzik/">araabMUZIK</a></li>
-      <li>AvA</li>
-      <li><a href="/artists/benoit-and-sergio/">Benoit &amp; Sergio</a></li>
-      <li>Bok Bok</li>
-      <li><a href="/artists/brenmar/">Brenmar</a></li>
-      <li>Brian Gillespie<span class="also">Also here 2016</span></li>
-      <li><a href="/artists/calico/">Calico</a><span class="also">Also here 2013, 2015, 2016</span></li>
-      <li>Camea</li>
-      <li><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2013, 2014, 2016–2019, 2022, 2024–2026</span></li>
-      <li><a href="/artists/carlo-lio/">Carlo Lio</a></li>
-      <li><a href="/artists/cassy/">Cassy</a><span class="also">Also here 2010, 2017, 2023</span></li>
-      <li>Chris Liebling</li>
-      <li>Clark Warner<span class="also">Also here 2011, 2018</span></li>
-      <li><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="also">Also here 2010, 2014, 2016, 2018, 2022, 2025, 2026</span></li>
-      <li><a href="/artists/damian-lazarus/">Damian Lazarus</a><span class="also">Also here 2014</span></li>
-      <li>Daniel Andres</li>
-      <li><a href="/artists/danny-daze/">Danny Daze</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/davide-squillace/">Davide Squillace</a><span class="also">Also here 2016</span></li>
-      <li><a href="/artists/derek-plaslaiko/">Derek Plaslaiko</a><span class="also">Also here 2015, 2016</span></li>
-      <li><a href="/artists/derrick-carter/">Derrick Carter</a><span class="also">Also here 2010, 2022, 2023</span></li>
-      <li><a href="/artists/dillon-francis/">Dillon Francis</a></li>
-      <li><a href="/artists/dj-godfather/">DJ Godfather</a><span class="also">Also here 2014, 2016, 2018, 2019, 2022–2026</span></li>
-      <li><a href="/artists/dj-psycho/">DJ Psycho</a><span class="also">Also here 2014, 2017, 2024</span></li>
-      <li><a href="/artists/dj-sneak/">DJ Sneak</a><span class="also">Also here 2010, 2014</span></li>
-      <li>dOP<span class="also">Also here 2010</span></li>
-      <li>Dopplereffekt</li>
+      <li><a href="/artists/actress/">Actress</a><span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li>Adam Jay<span class="on">Monday, Underground Stage</span></li>
+      <li><a href="/artists/adventure-club/">Adventure Club</a><span class="on">Sunday, Underground Stage</span></li>
+      <li><a href="/artists/andres/">Andres</a><span class="on">Saturday, Made In Detroit Stage</span><span class="also">Also here 2014, 2018, 2022</span></li>
+      <li><a href="/artists/araabmuzik/">araabMUZIK</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li>AvA<span class="on">Saturday, Beatport Stage</span></li>
+      <li><a href="/artists/benoit-and-sergio/">Benoit &amp; Sergio</a><span class="on">Saturday, Beatport Stage</span></li>
+      <li>Bok Bok<span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/brenmar/">Brenmar</a><span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li>Brian Gillespie<span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/calico/">Calico</a><span class="on">Sunday, Underground Stage</span><span class="also">Also here 2013, 2015, 2016</span></li>
+      <li>Camea<span class="on">Sunday, Beatport Stage</span></li>
+      <li><a href="/artists/carl-craig/">Carl Craig</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2013, 2014, 2016–2019, 2022, 2024–2026</span></li>
+      <li><a href="/artists/carlo-lio/">Carlo Lio</a><span class="on">Monday, Underground Stage</span></li>
+      <li><a href="/artists/cassy/">Cassy</a><span class="on">Monday, Main Stage</span><span class="also">Also here 2010, 2017, 2023</span></li>
+      <li>Chris Liebling<span class="on">Monday, Main Stage</span></li>
+      <li>Clark Warner<span class="on">Monday, Beatport Stage</span><span class="also">Also here 2011, 2018</span></li>
+      <li><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="on">Sunday, Beatport Stage</span><span class="also">Also here 2010, 2014, 2016, 2018, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/damian-lazarus/">Damian Lazarus</a><span class="on">Saturday, Beatport Stage</span><span class="also">Also here 2014</span></li>
+      <li>Daniel Andres<span class="on">Saturday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/danny-daze/">Danny Daze</a><span class="on">Monday, Red Bull Music Academy Stage</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/davide-squillace/">Davide Squillace</a><span class="on">Saturday, Beatport Stage</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/derek-plaslaiko/">Derek Plaslaiko</a><span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2015, 2016</span></li>
+      <li><a href="/artists/derrick-carter/">Derrick Carter</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2010, 2022, 2023</span></li>
+      <li><a href="/artists/dillon-francis/">Dillon Francis</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/dj-godfather/">DJ Godfather</a><span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2014, 2016, 2018, 2019, 2022–2026</span></li>
+      <li><a href="/artists/dj-psycho/">DJ Psycho</a><span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2014, 2017, 2024</span></li>
+      <li><a href="/artists/dj-sneak/">DJ Sneak</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2010, 2014</span></li>
+      <li>dOP<span class="on">Saturday, Beatport Stage</span><span class="also">Also here 2010</span></li>
+      <li>Dopplereffekt<span class="on">Sunday, Underground Stage</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 77 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/droog/">Droog</a></li>
-      <li><a href="/artists/dru-ruiz/">Dru Ruiz</a><span class="also">Also here 2017, 2023, 2026</span></li>
-      <li>Dwayne Jensen</li>
-      <li><a href="/artists/earl-mixxin-mckinney/">Earl Mixxin McKinney</a><span class="also">Also here 2015, 2017, 2019</span></li>
-      <li><a href="/artists/eddie-fowlkes/">Eddie Fowlkes</a><span class="also">Also here 2014–2016, 2018, 2023, 2026</span></li>
-      <li>Erno the Inferno</li>
-      <li>FaltyDL</li>
-      <li>Filsonik b2b Patrick</li>
-      <li><a href="/artists/gold-panda/">Gold Panda</a></li>
-      <li>Greg Wilson</li>
-      <li><a href="/artists/griz/">GRiZ</a><span class="also">Also here 2013, 2015</span></li>
-      <li><a href="/artists/heidi/">Heidi</a><span class="also">Also here 2014, 2016, 2017, 2019, 2023</span></li>
-      <li><a href="/artists/hot-natured/">Hot Natured</a></li>
-      <li>Ian Pooley</li>
-      <li>Jay Haze</li>
-      <li><a href="/artists/jesse-rose/">Jesse Rose</a></li>
-      <li><a href="/artists/jimmy-edgar/">Jimmy Edgar</a><span class="also">Also here 2014</span></li>
-      <li>John Arnold</li>
-      <li><a href="/artists/josh-wink/">Josh Wink</a><span class="also">Also here 2010, 2015, 2017, 2019</span></li>
-      <li>Joshua Harrison</li>
-      <li><a href="/artists/juan-atkins/">Juan Atkins</a><span class="also">Also here 2022</span></li>
-      <li>Keef Boxx</li>
-      <li><a href="/artists/kevin-saunderson/">Kevin Saunderson</a><span class="also">Also here 2014, 2016, 2018, 2019, 2023–2026</span></li>
-      <li><a href="/artists/keys-n-krates/">Keys N Krates</a></li>
-      <li>Kyle Hall b2b Jay Daniel</li>
-      <li><a href="/artists/lil-louis/">Lil’ Louis</a></li>
-      <li><a href="/artists/lindstrom/">Lindstrom</a></li>
-      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2011, 2014–2016, 2018, 2019, 2022, 2025</span></li>
-      <li><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2014–2016, 2018, 2022, 2023, 2026</span></li>
-      <li><a href="/artists/major-lazer/">Major Lazer</a></li>
-      <li>Malik Alston</li>
-      <li>Marcellus Pittman</li>
-      <li><a href="/artists/marco-carola/">Marco Carola</a><span class="also">Also here 2010, 2014</span></li>
-      <li><a href="/artists/mark-farina/">Mark Farina (Mushroom Jazz set)</a></li>
-      <li><a href="/artists/mathew-jonson/">Mathew Jonson</a></li>
-      <li><a href="/artists/matias-aguayo/">Matias Aguayo</a></li>
-      <li>Matthew Hawtin<span class="also">Also here 2010, 2011</span></li>
-      <li><a href="/artists/maya-jane-coles/">Maya Jane Coles</a><span class="also">Also here 2015, 2019, 2022</span></li>
-      <li><a href="/artists/michael-mayer/">Michael Mayer</a><span class="also">Also here 2010, 2014, 2017</span></li>
-      <li><a href="/artists/michal-menert/">Michal Menert</a></li>
-      <li><a href="/artists/mike-huckaby/">Mike Huckaby</a><span class="also">Also here 2014, 2016, 2018</span></li>
-      <li><a href="/artists/minnesota/">Minnesota</a></li>
-      <li><a href="/artists/mk-marc-kinchen/">MK (Marc Kinchen)</a><span class="also">Also here 2016</span></li>
-      <li><a href="/artists/monty-luke/">Monty Luke</a><span class="also">Also here 2010, 2014</span></li>
-      <li>Mr. C</li>
-      <li>Mykel Waters</li>
-      <li><a href="/artists/nadastrom/">Nadastrom</a></li>
-      <li>Nic Fanciulli b2b Joris Voorn</li>
-      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2013, 2015, 2016, 2018, 2025</span></li>
-      <li><a href="/artists/no-regular-play/">No Regular Play</a></li>
-      <li>OktoRed</li>
-      <li>Phil Agosta</li>
-      <li>Photek</li>
-      <li>Pirahnahead</li>
-      <li><a href="/artists/project-313/">Project 313 (live)</a><span class="also">Also here 2014, 2016, 2017</span></li>
-      <li><a href="/artists/public-enemy/">Public Enemy</a></li>
-      <li>Pursuit Grooves</li>
-      <li><a href="/artists/radio-slave/">Radio Slave</a><span class="also">Also here 2010, 2018</span></li>
-      <li><a href="/artists/rick-wilhite/">Rick Wilhite</a><span class="also">Also here 2010, 2015, 2022</span></li>
-      <li><a href="/artists/roni-size/">Roni Size</a></li>
-      <li>Ryan Richards</li>
-      <li><a href="/artists/salva/">Salva</a></li>
-      <li><a href="/artists/sbtrkt/">SBTRKT</a></li>
-      <li>Seth Troxler b2b Guy Gerber</li>
-      <li>Slow Hands</li>
-      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2013–2019, 2022–2026</span></li>
-      <li><a href="/artists/steve-bug/">Steve Bug</a></li>
-      <li><a href="/artists/subb-an/">Subb-an</a></li>
-      <li><a href="/artists/tale-of-us/">Tale of Us</a><span class="also">Also here 2014, 2016, 2019</span></li>
-      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2014, 2018, 2022, 2026</span></li>
-      <li>The Wizard aka Jeff Mills</li>
-      <li><a href="/artists/tiger-and-woods/">Tiger &amp; Woods</a></li>
-      <li><a href="/artists/todd-terje/">Todd Terje</a></li>
-      <li>Tony Ollivierra</li>
-      <li><a href="/artists/two-fresh/">Two Fresh</a></li>
-      <li><a href="/artists/wolf-lamb/">Wolf + Lamb</a></li>
-      <li><a href="/artists/zeds-dead/">Zeds Dead</a></li>
+      <li><a href="/artists/droog/">Droog</a><span class="on">Saturday, Underground Stage</span></li>
+      <li><a href="/artists/dru-ruiz/">Dru Ruiz</a><span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2017, 2023, 2026</span></li>
+      <li>Dwayne Jensen<span class="on">Sunday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/earl-mixxin-mckinney/">Earl Mixxin McKinney</a><span class="on">Saturday, Made In Detroit Stage</span><span class="also">Also here 2015, 2017, 2019</span></li>
+      <li><a href="/artists/eddie-fowlkes/">Eddie Fowlkes</a><span class="on">Sunday, Underground Stage</span><span class="also">Also here 2014–2016, 2018, 2023, 2026</span></li>
+      <li>Erno the Inferno<span class="on">Sunday, Made In Detroit Stage</span></li>
+      <li>FaltyDL<span class="on">Sunday, Underground Stage</span></li>
+      <li>Filsonik b2b Patrick<span class="on">Saturday, Beatport Stage</span></li>
+      <li><a href="/artists/gold-panda/">Gold Panda</a><span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li>Greg Wilson<span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/griz/">GRiZ</a><span class="on">Sunday, Underground Stage</span><span class="also">Also here 2013, 2015</span></li>
+      <li><a href="/artists/heidi/">Heidi</a><span class="on">Sunday, Beatport Stage</span><span class="also">Also here 2014, 2016, 2017, 2019, 2023</span></li>
+      <li><a href="/artists/hot-natured/">Hot Natured</a><span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li>Ian Pooley<span class="on">Sunday, Beatport Stage</span></li>
+      <li>Jay Haze<span class="on">Monday, Underground Stage</span></li>
+      <li><a href="/artists/jesse-rose/">Jesse Rose</a><span class="on">Monday, Underground Stage</span></li>
+      <li><a href="/artists/jimmy-edgar/">Jimmy Edgar</a><span class="on">Saturday, Underground Stage</span><span class="also">Also here 2014</span></li>
+      <li>John Arnold<span class="on">Sunday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/josh-wink/">Josh Wink</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2010, 2015, 2017, 2019</span></li>
+      <li>Joshua Harrison<span class="on">Monday, Beatport Stage</span></li>
+      <li><a href="/artists/juan-atkins/">Juan Atkins</a><span class="on">Sunday, Underground Stage</span><span class="also">Also here 2022</span></li>
+      <li>Keef Boxx<span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/kevin-saunderson/">Kevin Saunderson</a><span class="on">Monday, Main Stage</span><span class="also">Also here 2014, 2016, 2018, 2019, 2023–2026</span></li>
+      <li><a href="/artists/keys-n-krates/">Keys N Krates</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li>Kyle Hall b2b Jay Daniel<span class="on">Saturday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/lil-louis/">Lil’ Louis</a><span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/lindstrom/">Lindstrom</a><span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/loco-dice/">Loco Dice</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2011, 2014–2016, 2018, 2019, 2022, 2025</span></li>
+      <li><a href="/artists/maceo-plex/">Maceo Plex</a><span class="on">Sunday, Beatport Stage</span><span class="also">Also here 2014–2016, 2018, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/major-lazer/">Major Lazer</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li>Malik Alston<span class="on">Sunday, Made In Detroit Stage</span></li>
+      <li>Marcellus Pittman<span class="on">Saturday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/marco-carola/">Marco Carola</a><span class="on">Sunday, Main Stage</span><span class="also">Also here 2010, 2014</span></li>
+      <li><a href="/artists/mark-farina/">Mark Farina (Mushroom Jazz set)</a><span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/mathew-jonson/">Mathew Jonson</a><span class="on">Sunday, Beatport Stage</span></li>
+      <li><a href="/artists/matias-aguayo/">Matias Aguayo</a><span class="on">Saturday, Underground Stage</span></li>
+      <li>Matthew Hawtin<span class="on">Sunday, Beatport Stage</span><span class="also">Also here 2010, 2011</span></li>
+      <li><a href="/artists/maya-jane-coles/">Maya Jane Coles</a><span class="on">Sunday, Beatport Stage</span><span class="also">Also here 2015, 2019, 2022</span></li>
+      <li><a href="/artists/michael-mayer/">Michael Mayer</a><span class="on">Saturday, Underground Stage</span><span class="also">Also here 2010, 2014, 2017</span></li>
+      <li><a href="/artists/michal-menert/">Michal Menert</a><span class="on">Sunday, Underground Stage</span></li>
+      <li><a href="/artists/mike-huckaby/">Mike Huckaby</a><span class="on">Saturday, Made In Detroit Stage</span><span class="also">Also here 2014, 2016, 2018</span></li>
+      <li><a href="/artists/minnesota/">Minnesota</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/mk-marc-kinchen/">MK (Marc Kinchen)</a><span class="on">Sunday, Made In Detroit Stage</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/monty-luke/">Monty Luke</a><span class="on">Monday, Beatport Stage</span><span class="also">Also here 2010, 2014</span></li>
+      <li>Mr. C<span class="on">Saturday, Underground Stage</span></li>
+      <li>Mykel Waters<span class="on">Saturday, Underground Stage</span></li>
+      <li><a href="/artists/nadastrom/">Nadastrom</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li>Nic Fanciulli b2b Joris Voorn<span class="on">Monday, Beatport Stage</span></li>
+      <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="on">Monday, Main Stage</span><span class="also">Also here 2013, 2015, 2016, 2018, 2025</span></li>
+      <li><a href="/artists/no-regular-play/">No Regular Play</a><span class="on">Monday, Red Bull Music Academy Stage</span></li>
+      <li>OktoRed<span class="on">Monday, Underground Stage</span></li>
+      <li>Phil Agosta<span class="on">Saturday, Underground Stage</span></li>
+      <li>Photek<span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li>Pirahnahead<span class="on">Sunday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/project-313/">Project 313 (live)</a><span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2014, 2016, 2017</span></li>
+      <li><a href="/artists/public-enemy/">Public Enemy</a><span class="on">Sunday, Main Stage</span></li>
+      <li>Pursuit Grooves<span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/radio-slave/">Radio Slave</a><span class="on">Monday, Main Stage</span><span class="also">Also here 2010, 2018</span></li>
+      <li><a href="/artists/rick-wilhite/">Rick Wilhite</a><span class="on">Sunday, Made In Detroit Stage</span><span class="also">Also here 2010, 2015, 2022</span></li>
+      <li><a href="/artists/roni-size/">Roni Size</a><span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li>Ryan Richards<span class="on">Monday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/salva/">Salva</a><span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/sbtrkt/">SBTRKT</a><span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li>Seth Troxler b2b Guy Gerber<span class="on">Saturday, Beatport Stage</span></li>
+      <li>Slow Hands<span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="on">Monday, Made In Detroit Stage</span><span class="also">Also here 2010, 2013–2019, 2022–2026</span></li>
+      <li><a href="/artists/steve-bug/">Steve Bug</a><span class="on">Monday, Beatport Stage</span></li>
+      <li><a href="/artists/subb-an/">Subb-an</a><span class="on">Monday, Beatport Stage</span></li>
+      <li><a href="/artists/tale-of-us/">Tale of Us</a><span class="on">Saturday, Beatport Stage</span><span class="also">Also here 2014, 2016, 2019</span></li>
+      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="on">Monday, Beatport Stage</span><span class="also">Also here 2014, 2018, 2022, 2026</span></li>
+      <li>The Wizard aka Jeff Mills<span class="on">Monday, Main Stage</span></li>
+      <li><a href="/artists/tiger-and-woods/">Tiger &amp; Woods</a><span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/todd-terje/">Todd Terje</a><span class="on">Saturday, Main Stage</span></li>
+      <li>Tony Ollivierra<span class="on">Saturday, Made In Detroit Stage</span></li>
+      <li><a href="/artists/two-fresh/">Two Fresh</a><span class="on">Saturday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/wolf-lamb/">Wolf + Lamb</a><span class="on">Sunday, Red Bull Music Academy Stage</span></li>
+      <li><a href="/artists/zeds-dead/">Zeds Dead</a><span class="on">Sunday, Red Bull Music Academy Stage</span></li>
     </ul>
     </details>
   </section>

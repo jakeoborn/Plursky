@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,81 +232,81 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Djakarta Warehouse Project 2019 lineup</h2>
-    <p class="note">69 acts, A to Z.</p>
+    <p class="note">69 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li><a href="/artists/22-bullets/">22 Bullets</a></li>
-      <li>Andre Dunant<span class="also">Also here 2017, 2018</span></li>
-      <li>Aydra<span class="also">Also here 2016, 2018</span></li>
-      <li><a href="/artists/bassjackers/">Bassjackers</a><span class="also">Also here 2017</span></li>
-      <li>Bate</li>
-      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="also">Also here 2014, 2016</span></li>
-      <li><a href="/artists/brohug/">Brohug</a></li>
-      <li><a href="/artists/calvin-harris/">Calvin Harris</a><span class="also">Also here 2012, 2025</span></li>
-      <li><a href="/artists/cash-cash/">Cash Cash</a></li>
-      <li><a href="/artists/chelina-manuhutu/">Chelina Manuhutu</a><span class="also">Also here 2017</span></li>
-      <li><a href="/artists/chromeo/">Chromeo (DJ set)</a></li>
-      <li><a href="/artists/claptone/">Claptone</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/coone/">Coone</a></li>
-      <li><a href="/artists/devarra/">Devarra</a><span class="also">Also here 2015–2017, 2022–2025</span></li>
-      <li><a href="/artists/disclosure/">Disclosure</a></li>
-      <li>DJ L<span class="also">Also here 2016, 2017</span></li>
-      <li><a href="/artists/evan-virgan/">Evan Virgan</a><span class="also">Also here 2014, 2016, 2022–2025</span></li>
-      <li>Fendy</li>
-      <li>Fun On A Weekend<span class="also">Also here 2017</span></li>
-      <li><a href="/artists/generik/">Generik</a></li>
-      <li>Get Looze B2B Fungfung</li>
-      <li><a href="/artists/ghastly/">Ghastly</a></li>
-      <li>Hachi</li>
-      <li>Hai</li>
-      <li>Hathoris<span class="also">Also here 2022, 2024</span></li>
-      <li>Hizkia<span class="also">Also here 2015–2017</span></li>
-      <li>Hyde</li>
-      <li>Jeffrey Sutorius (Dash Berlin)</li>
-      <li>Jody</li>
-      <li><a href="/artists/jonas-blue/">Jonas Blue</a></li>
+      <li><a href="/artists/22-bullets/">22 Bullets</a><span class="on">Friday</span></li>
+      <li>Andre Dunant<span class="on">Saturday</span><span class="also">Also here 2017, 2018</span></li>
+      <li>Aydra<span class="on">Friday</span><span class="also">Also here 2016, 2018</span></li>
+      <li><a href="/artists/bassjackers/">Bassjackers</a><span class="on">Saturday</span><span class="also">Also here 2017</span></li>
+      <li>Bate<span class="on">Sunday</span></li>
+      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="on">Friday</span><span class="also">Also here 2014, 2016</span></li>
+      <li><a href="/artists/brohug/">Brohug</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/calvin-harris/">Calvin Harris</a><span class="on">Sunday</span><span class="also">Also here 2012, 2025</span></li>
+      <li><a href="/artists/cash-cash/">Cash Cash</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/chelina-manuhutu/">Chelina Manuhutu</a><span class="on">Saturday</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/chromeo/">Chromeo (DJ set)</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/claptone/">Claptone</a><span class="on">Saturday</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/coone/">Coone</a><span class="on">Friday</span></li>
+      <li><a href="/artists/devarra/">Devarra</a><span class="on">Friday</span><span class="also">Also here 2015–2017, 2022–2025</span></li>
+      <li><a href="/artists/disclosure/">Disclosure</a><span class="on">Saturday</span></li>
+      <li>DJ L<span class="on">Saturday</span><span class="also">Also here 2016, 2017</span></li>
+      <li><a href="/artists/evan-virgan/">Evan Virgan</a><span class="on">Friday</span><span class="also">Also here 2014, 2016, 2022–2025</span></li>
+      <li>Fendy<span class="on">Sunday</span></li>
+      <li>Fun On A Weekend<span class="on">Saturday</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/generik/">Generik</a><span class="on">Sunday</span></li>
+      <li>Get Looze B2B Fungfung<span class="on">Friday</span></li>
+      <li><a href="/artists/ghastly/">Ghastly</a><span class="on">Friday</span></li>
+      <li>Hachi<span class="on">Sunday</span></li>
+      <li>Hai<span class="on">Friday</span></li>
+      <li>Hathoris<span class="on">Friday</span><span class="also">Also here 2022, 2024</span></li>
+      <li>Hizkia<span class="on">Sunday</span><span class="also">Also here 2015–2017</span></li>
+      <li>Hyde<span class="on">Saturday</span></li>
+      <li>Jeffrey Sutorius (Dash Berlin)<span class="on">Friday</span></li>
+      <li>Jody<span class="on">Saturday</span></li>
+      <li><a href="/artists/jonas-blue/">Jonas Blue</a><span class="on">Sunday</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 39 acts</summary>
     <ul class="acts">
-      <li>Joyo<span class="also">Also here 2014–2016, 2022</span></li>
-      <li>Kentaro</li>
-      <li><a href="/artists/krewella/">Krewella</a></li>
-      <li><a href="/artists/marc-maya/">Marc Maya</a></li>
-      <li>Mario Biani</li>
-      <li>Mark Sixma B2B Jordan Suckley</li>
-      <li><a href="/artists/markus-schulz/">Markus Schulz</a><span class="also">Also here 2012</span></li>
-      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="also">Also here 2014, 2016, 2022</span></li>
-      <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/mattn/">Mattn</a></li>
-      <li><a href="/artists/meduza/">Meduza</a></li>
-      <li><a href="/artists/moksi/">Moksi</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/motez/">Motez</a></li>
-      <li>Nathalie<span class="also">Also here 2024</span></li>
-      <li>Okiocto</li>
-      <li><a href="/artists/oliver-heldens/">Oliver Heldens</a><span class="also">Also here 2015, 2023</span></li>
-      <li><a href="/artists/patricia-schuldtz/">Patricia Schuldtz</a><span class="also">Also here 2015, 2017, 2022, 2023</span></li>
-      <li>Pixiee<span class="also">Also here 2024</span></li>
-      <li>PYT Soundsystem</li>
-      <li><a href="/artists/r3hab/">R3HAB</a><span class="also">Also here 2015, 2017</span></li>
-      <li><a href="/artists/rayray/">Rayray</a></li>
-      <li><a href="/artists/ride/">Ride</a><span class="also">Also here 2022, 2024</span></li>
-      <li><a href="/artists/riva-starr/">Riva Starr</a></li>
-      <li><a href="/artists/salvatore-ganacci/">Salvatore Ganacci</a></li>
-      <li><a href="/artists/sihk/">Sihk</a><span class="also">Also here 2022, 2025</span></li>
-      <li><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2014, 2025</span></li>
-      <li><a href="/artists/softest-hard/">Softest Hard</a></li>
-      <li>Stan<span class="also">Also here 2016–2018, 2025</span></li>
-      <li><a href="/artists/tinashe/">Tinashe</a></li>
-      <li>Trilions<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/w-w/">w.W</a><span class="also">Also here 2015–2018, 2022–2025</span></li>
-      <li><a href="/artists/whisnu-santika/">Whisnu Santika</a><span class="also">Also here 2024, 2025</span></li>
-      <li><a href="/artists/wiwek/">Wiwek</a></li>
-      <li><a href="/artists/yako/">Yako</a></li>
-      <li><a href="/artists/yellow-claw/">Yellow Claw</a><span class="also">Also here 2016, 2022</span></li>
-      <li>Yesterday Afternoon Boys<span class="also">Also here 2016, 2017</span></li>
-      <li><a href="/artists/yung-bae/">Yung Bae</a></li>
-      <li><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2013, 2016, 2022, 2024</span></li>
-      <li>Zippy<span class="also">Also here 2024</span></li>
+      <li>Joyo<span class="on">Saturday</span><span class="also">Also here 2014–2016, 2022</span></li>
+      <li>Kentaro<span class="on">Saturday</span></li>
+      <li><a href="/artists/krewella/">Krewella</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/marc-maya/">Marc Maya</a><span class="on">Saturday</span></li>
+      <li>Mario Biani<span class="on">Saturday</span></li>
+      <li>Mark Sixma B2B Jordan Suckley<span class="on">Friday</span></li>
+      <li><a href="/artists/markus-schulz/">Markus Schulz</a><span class="on">Friday</span><span class="also">Also here 2012</span></li>
+      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="on">Friday</span><span class="also">Also here 2014, 2016, 2022</span></li>
+      <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="on">Sunday</span><span class="also">Also here 2013</span></li>
+      <li><a href="/artists/mattn/">Mattn</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/meduza/">Meduza</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/moksi/">Moksi</a><span class="on">Friday</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/motez/">Motez</a><span class="on">Sunday</span></li>
+      <li>Nathalie<span class="on">Sunday</span><span class="also">Also here 2024</span></li>
+      <li>Okiocto<span class="on">Saturday</span></li>
+      <li><a href="/artists/oliver-heldens/">Oliver Heldens</a><span class="on">Saturday</span><span class="also">Also here 2015, 2023</span></li>
+      <li><a href="/artists/patricia-schuldtz/">Patricia Schuldtz</a><span class="on">Sunday</span><span class="also">Also here 2015, 2017, 2022, 2023</span></li>
+      <li>Pixiee<span class="on">Friday</span><span class="also">Also here 2024</span></li>
+      <li>PYT Soundsystem<span class="on">Sunday</span></li>
+      <li><a href="/artists/r3hab/">R3HAB</a><span class="on">Saturday</span><span class="also">Also here 2015, 2017</span></li>
+      <li><a href="/artists/rayray/">Rayray</a><span class="on">Friday</span></li>
+      <li><a href="/artists/ride/">Ride</a><span class="on">Friday</span><span class="also">Also here 2022, 2024</span></li>
+      <li><a href="/artists/riva-starr/">Riva Starr</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/salvatore-ganacci/">Salvatore Ganacci</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/sihk/">Sihk</a><span class="on">Friday</span><span class="also">Also here 2022, 2025</span></li>
+      <li><a href="/artists/skrillex/">Skrillex</a><span class="on">Saturday</span><span class="also">Also here 2014, 2025</span></li>
+      <li><a href="/artists/softest-hard/">Softest Hard</a><span class="on">Saturday</span></li>
+      <li>Stan<span class="on">Friday</span><span class="also">Also here 2016–2018, 2025</span></li>
+      <li><a href="/artists/tinashe/">Tinashe</a><span class="on">Sunday</span></li>
+      <li>Trilions<span class="on">Friday</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/w-w/">w.W</a><span class="on">Saturday</span><span class="also">Also here 2015–2018, 2022–2025</span></li>
+      <li><a href="/artists/whisnu-santika/">Whisnu Santika</a><span class="on">Sunday</span><span class="also">Also here 2024, 2025</span></li>
+      <li><a href="/artists/wiwek/">Wiwek</a><span class="on">Friday</span></li>
+      <li><a href="/artists/yako/">Yako</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/yellow-claw/">Yellow Claw</a><span class="on">Friday</span><span class="also">Also here 2016, 2022</span></li>
+      <li>Yesterday Afternoon Boys<span class="on">Sunday</span><span class="also">Also here 2016, 2017</span></li>
+      <li><a href="/artists/yung-bae/">Yung Bae</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/zedd/">Zedd</a><span class="on">Friday</span><span class="also">Also here 2013, 2016, 2022, 2024</span></li>
+      <li>Zippy<span class="on">Friday</span><span class="also">Also here 2024</span></li>
     </ul>
     </details>
   </section>
