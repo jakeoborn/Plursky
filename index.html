@@ -716,10 +716,10 @@
   .hist-pass-stats{margin-bottom:4px}
   .hist-stamps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px;padding:20px 0 10px}
   .hist-stamp-cell{display:flex;justify-content:center;min-width:0}
-  .hist-stamp{--tilt:0deg;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:86%;max-width:160px;aspect-ratio:1;padding:12px;box-sizing:border-box;border:2px solid currentColor;border-radius:50%;box-shadow:inset 0 0 0 4px var(--np-paper),inset 0 0 0 5px currentColor;background:none;color:var(--np-ink);text-align:center;font:inherit;transform:rotate(var(--tilt));cursor:pointer}
+  .hist-stamp{--tilt:0deg;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:86%;max-width:160px;aspect-ratio:1;padding:12px 6px;box-sizing:border-box;border:2px solid currentColor;border-radius:50%;box-shadow:inset 0 0 0 4px var(--np-paper),inset 0 0 0 5px currentColor;background:none;color:var(--np-ink);text-align:center;font:inherit;transform:rotate(var(--tilt));cursor:pointer}
   .hist-stamp-cell:nth-child(3n+2)>.hist-stamp{border-radius:6px}
   span.hist-stamp{cursor:default}
-  .hist-stamp-f{max-width:100%;font:600 11px/1.15 var(--f-ui);letter-spacing:.02em;text-transform:uppercase;overflow-wrap:anywhere}
+  .hist-stamp-f{max-width:100%;font:600 min(11px,3vw)/1.15 var(--f-ui);letter-spacing:.02em;text-transform:uppercase;overflow-wrap:anywhere}
   .hist-stamp-y{font:800 clamp(26px,8vw,34px)/1 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
   .hist-stamp-c{color:var(--np-ink-2)}
   @media (prefers-reduced-motion:no-preference){.hist-stamp{transition:transform .2s ease}button.hist-stamp:hover{transform:rotate(0deg) scale(1.03)}}
