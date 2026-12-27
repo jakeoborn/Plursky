@@ -1168,11 +1168,15 @@ function LineupScreen({
     tapLockRef.current = performance.now() + 400;
     setHeader(false, true);
   };
+  var topHRef = React.useRef(0);
+  var ownScrollRef = React.useRef(0);
+  var topEl = () => _lineupScroller()?.querySelector("[data-lineup-top], [data-grid-lead]") || null;
   React.useLayoutEffect(() => {
     var el = filtersRef.current,
       bar = compactRef.current,
       frame = frameRef.current;
     if (!el || !bar || !frame) return undefined;
+    var top = null;
     var measure = () => {
       var h = el.offsetHeight,
         c = bar.offsetHeight,
@@ -1182,12 +1186,27 @@ function LineupScreen({
       frame.style.setProperty("--lh-bar", c + "px");
       frame.style.setProperty("--lh-over", over + "px");
       overRef.current = over;
-      var sc = _lineupScroller();
-      if (sc && over !== was && sc.scrollTop > 0 && sc.scrollTop >= was) sc.scrollTop += over - was;
+      var sc = _lineupScroller(),
+        t = topEl(),
+        topWas = topHRef.current,
+        topH = t ? t.offsetHeight : 0;
+      topHRef.current = topH;
+      if (t !== top) {
+        if (ro && top) ro.unobserve(top);
+        top = t;
+        if (ro && t) ro.observe(t);
+      } else if (sc && sc.scrollTop > 0) {
+        var at = sc.scrollTop,
+          shift = at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+        if (shift) {
+          sc.scrollTop = at + shift;
+          ownScrollRef.current += sc.scrollTop - at;
+        }
+      }
       placeHeader(false);
     };
-    measure();
     var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
+    measure();
     if (ro) {
       ro.observe(el);
       ro.observe(bar);
@@ -1234,14 +1253,18 @@ function LineupScreen({
       if (!el) return;
       var y = el.scrollTop,
         over = overRef.current,
-        d = y - lastY,
+        d = y - lastY - ownScrollRef.current,
         t = performance.now();
       lastY = y;
+      ownScrollRef.current = 0;
       if (d > 0) {
         down += d;
         up = 0;
       } else if (d < 0) {
         up -= d;
+        down = 0;
+      } else {
+        up = 0;
         down = 0;
       }
       if (openHoldRef.current) return;
@@ -1281,6 +1304,9 @@ function LineupScreen({
     var need = Math.max(0, Math.ceil(top + sc.clientHeight - base));
     if (Math.abs(need - tail.offsetHeight) > 1) tail.style.height = need + "px";
   };
+  React.useLayoutEffect(() => {
+    topHRef.current = topEl()?.offsetHeight || 0;
+  }, [day, viewMode, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
   React.useLayoutEffect(() => {
     var tail = document.querySelector("[data-lineup-scroll] [data-open-tail]");
     if (tail) tail.style.height = "0px";
@@ -2285,16 +2311,18 @@ function LineupScreen({
       overflowAnchor: "none"
     }
   }, !gridLead && React.createElement("div", {
+    "data-lineup-top": true
+  }, React.createElement("div", {
     "data-lineup-room": true,
     "aria-hidden": "true",
     style: {
       height: "var(--lh-over, 0px)"
     }
-  }), !gridLead && (conflictCard || keepAlertsCard || vibeCard) && React.createElement("div", {
+  }), (conflictCard || keepAlertsCard || vibeCard) && React.createElement("div", {
     style: {
       margin: "0 -20px"
     }
-  }, conflictCard, keepAlertsCard, vibeCard), _schedTBA && viewMode === "list" && React.createElement("div", {
+  }, conflictCard, keepAlertsCard, vibeCard)), _schedTBA && viewMode === "list" && React.createElement("div", {
     role: "status",
     "data-sched-tba": true,
     className: "duo-card",

@@ -820,23 +820,35 @@ function LineupScreen({ state, setState }) {
   // a moment that is not a drag.
   const tapLockRef = React.useRef(0);
   const unfoldByTap = () => { tapLockRef.current = performance.now() + 400; setHeader(false, true); };
+  // Everything above the first row (the header's room, then the plan's cards)
+  // is one block, and its height is remembered: a card that arrives late, or a
+  // header that grows, must not push the rows the reader is on. The scroll
+  // that makes up for it is the app's own, never a swipe that folds the header.
+  const topHRef = React.useRef(0);
+  const ownScrollRef = React.useRef(0);
+  const topEl = () => _lineupScroller()?.querySelector("[data-lineup-top], [data-grid-lead]") || null;
   // Both heights are measured, not guessed (text size, weekend row, search).
   React.useLayoutEffect(() => {
     const el = filtersRef.current, bar = compactRef.current, frame = frameRef.current;
     if (!el || !bar || !frame) return undefined;
+    let top = null;
     const measure = () => {
       const h = el.offsetHeight, c = bar.offsetHeight, over = Math.max(0, h - c), was = overRef.current;
       frame.style.setProperty("--lh-full", h + "px");
       frame.style.setProperty("--lh-bar", c + "px");
       frame.style.setProperty("--lh-over", over + "px");
       overRef.current = over;
-      // The spacer is above the rows: scrolled past it, keep the rows still.
-      const sc = _lineupScroller();
-      if (sc && over !== was && sc.scrollTop > 0 && sc.scrollTop >= was) sc.scrollTop += over - was;
+      const sc = _lineupScroller(), t = topEl(), topWas = topHRef.current, topH = t ? t.offsetHeight : 0;
+      topHRef.current = topH;
+      if (t !== top) { if (ro && top) ro.unobserve(top); top = t; if (ro && t) ro.observe(t); }
+      else if (sc && sc.scrollTop > 0) {
+        const at = sc.scrollTop, shift = at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+        if (shift) { sc.scrollTop = at + shift; ownScrollRef.current += sc.scrollTop - at; }
+      }
       placeHeader(false);
     };
-    measure();
     const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
+    measure();
     if (ro) { ro.observe(el); ro.observe(bar); }
     return () => { if (ro) ro.disconnect(); };
   }, [viewMode, placeHeader]);
@@ -862,9 +874,9 @@ function LineupScreen({ state, setState }) {
     // collapse silently never fire under a throttled rAF.
     function onScroll() {
       if (!el) return;
-      const y = el.scrollTop, over = overRef.current, d = y - lastY, t = performance.now();
-      lastY = y;
-      if (d > 0) { down += d; up = 0; } else if (d < 0) { up -= d; down = 0; }
+      const y = el.scrollTop, over = overRef.current, d = y - lastY - ownScrollRef.current, t = performance.now();
+      lastY = y; ownScrollRef.current = 0;
+      if (d > 0) { down += d; up = 0; } else if (d < 0) { up -= d; down = 0; } else { up = 0; down = 0; }
       if (openHoldRef.current) return;
       if (collapsedRef.current) {
         // Back inside the header's own room: it scrolls in with the list.
@@ -909,6 +921,10 @@ function LineupScreen({ state, setState }) {
     const need = Math.max(0, Math.ceil(top + sc.clientHeight - base));
     if (Math.abs(need - tail.offsetHeight) > 1) tail.style.height = need + "px";
   };
+  // A new list is placed from its top by the effects below, so the height
+  // above its rows starts again from here, with nothing to make up for.
+  React.useLayoutEffect(() => { topHRef.current = topEl()?.offsetHeight || 0; },
+    [day, viewMode, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
   // The tail is the open's alone: a filter, search or sort on the running
   // night is a new list that does not scroll to the hour, so the tail goes
   // back to 0 rather than end it in blank space. Declared before the open
@@ -1621,8 +1637,10 @@ function LineupScreen({ state, setState }) {
       }>
         {/* The room the open header covers, then the plan's own cards: they
             scroll with the list instead of holding the top of the screen. */}
-        {!gridLead && <div data-lineup-room aria-hidden="true" style={{ height: "var(--lh-over, 0px)" }} />}
-        {!gridLead && (conflictCard || keepAlertsCard || vibeCard) && <div style={{ margin: "0 -20px" }}>{conflictCard}{keepAlertsCard}{vibeCard}</div>}
+        {!gridLead && <div data-lineup-top>
+          <div data-lineup-room aria-hidden="true" style={{ height: "var(--lh-over, 0px)" }} />
+          {(conflictCard || keepAlertsCard || vibeCard) && <div style={{ margin: "0 -20px" }}>{conflictCard}{keepAlertsCard}{vibeCard}</div>}
+        </div>}
         {/* Open, lineup in, schedule still to come. Without this the screen is a
             list of acts with no times, which looks like the app failed to load
             them rather than like the festival hasn't said yet. It rides INSIDE

@@ -152,6 +152,23 @@ try {
     const focused = await page.evaluate(() => document.activeElement?.getAttribute('aria-label'));
     check(focused === 'Search the lineup', `the bar's search button does not focus search (focused: ${focused})`);
     await ctx.close();
+    const slow = await open({ at: '2026-09-30T18:00:00Z' });
+    await drag(slow.page, 700, 6);
+    // Search makes the open header taller, and the app scrolls to keep the rows
+    // still. On a slow phone that scroll lands late (here: the clock is 600 ms
+    // on by then). It is not a swipe, so it must not fold the header.
+    await slow.page.evaluate(() => { const now = performance.now.bind(performance); document.querySelector('[data-lineup-search-open]').click(); performance.now = () => now() + 600; });
+    await slow.page.waitForTimeout(400);
+    check(!(await state(slow.page)).collapsed, 'opening search folds the header again when its own scroll lands late');
+    // A card that arrives above the rows after the page settled moves nothing.
+    await slow.page.clock.runFor(500);
+    const rowTop = () => slow.page.evaluate(() => { const r = document.querySelector('[data-lineup-scroll]').getBoundingClientRect(); return [...document.querySelectorAll('[data-set-name]')].map(e => e.getBoundingClientRect().top - r.top).find(y => y > 0 && y < r.height); });
+    const rowWas = await rowTop();
+    await slow.page.evaluate(() => { const d = document.createElement('div'); d.style.height = '180px'; document.querySelector('[data-lineup-top]').append(d); });
+    await slow.page.waitForTimeout(400);
+    const rowNow = await rowTop();
+    check(Math.abs(rowNow - rowWas) <= 1, `a late card above the list moved the rows ${Math.round(rowNow - rowWas)}px`);
+    await slow.ctx.close();
   } catch (err) { check(false, `Header, LIST block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 
   // ── Reduced motion ───────────────────────────────────────────────────────

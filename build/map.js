@@ -336,7 +336,7 @@ function WellnessPill({
     style: {
       color: hyd > 70 ? undefined : hyd > 40 ? "var(--warn)" : "var(--alert)"
     }
-  }, hyd, "%"))), open && (panel => host ? ReactDOM.createPortal(panel, host) : panel)(React.createElement("div", {
+  }, hyd, "%"))), open && ReactDOM.createPortal(React.createElement("div", {
     style: {
       position: "absolute",
       inset: 0,
@@ -497,7 +497,7 @@ function WellnessPill({
       cursor: "pointer",
       textTransform: "uppercase"
     }
-  }, "Close")))));
+  }, "Close"))), host || sheetHost()));
 }
 var FESTIVAL_LAT = FESTIVAL_CONFIG.gps.lat;
 var FESTIVAL_LNG = FESTIVAL_CONFIG.gps.lng;

@@ -259,7 +259,7 @@ function WellnessPill({ host = null }) {
         </span>
       </button>
 
-      {open && ((panel) => host ? ReactDOM.createPortal(panel, host) : panel)(
+      {open && ReactDOM.createPortal(
         <div style={{ position: "absolute", inset: 0, zIndex: 6 }}>
           <div onClick={() => setOpen(false)} style={{ position: "absolute", inset: 0, background: "rgba(var(--shade-rgb),0.4)" }}/>
           <div style={{
@@ -321,7 +321,8 @@ function WellnessPill({ host = null }) {
               cursor: "pointer", textTransform: "uppercase",
             }}>Close</button>
           </div>
-        </div>
+        </div>,
+        host || sheetHost()
       )}
     </>
   );
