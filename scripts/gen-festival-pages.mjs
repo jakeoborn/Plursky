@@ -1143,6 +1143,15 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
         ? `Yes. This page links the official ${cfg.name} map on the festival's own site.`
         : `This page links the festival's own map page${src.mapYear == null ? '' : `, which showed the ${src.mapYear} map when we looked`}.`,
     });
+  } else if (names.length) {
+    // No map here yet, but last year's page has one: say so and link it.
+    const base = cfg.id.replace(/-\d{4}$/, '');
+    const was = REG.find(f => f.config.id === `${base}-${cfg.year - 1}`)?.config;
+    if (was && plateFor(was)) items.push({
+      q: `Is there a map for ${cfg.name}?`,
+      a: `Plursky does not have a map for ${cfg.name} yet. Our ${was.name} stage layout is on that year's page.`,
+      link: { href: `/f/${was.id}/#map-h`, text: `See the ${was.name} map` },
+    });
   }
 
   return items;
