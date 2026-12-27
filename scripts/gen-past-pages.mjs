@@ -220,7 +220,9 @@ ${body.includes('<details') ? FOLD_JS : ''}<script src="/analytics.js" defer></s
 // link rule above does not trust on that edition is left out.
 const _bill = new Map();
 const billOf = id => {
-  if (!_bill.has(id)) _bill.set(id, new Set(readJson(path.join(HIST, 'editions', `${id}.json`)).artists.flatMap(a => a.performers || []).filter(k => UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(id) !== k)));
+  // An index row with no edition file (a year without a page) has no bill to compare.
+  const file = path.join(HIST, 'editions', `${id}.json`);
+  if (!_bill.has(id)) _bill.set(id, new Set((existsSync(file) ? readJson(file).artists : []).flatMap(a => a.performers || []).filter(k => UNVERIFIED_HISTORICAL_ARTIST_LINKS.get(id) !== k)));
   return _bill.get(id);
 };
 const SHARED_SHOWN = 8;
