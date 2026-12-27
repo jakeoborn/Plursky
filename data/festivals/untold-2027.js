@@ -100,6 +100,7 @@
     gps: { lat: 46.768333, lng: 23.572222, onSiteRadiusMi: 0.6 },
     weatherEndpoint: null,
     mainStageId: null,
+    stageScope: "named so far",   // the artists page names only the stages its first acts play
     mapMode: "real",
     mapPrintsStageNames: false,
     mapArtIsGeoregistered: false,
