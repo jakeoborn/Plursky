@@ -1088,7 +1088,11 @@ function LineupScreen({
       var a = ARTISTS.find(x => x.id === highlightId);
       if (a) return a.day;
     }
-    return state.lineupDay || NOW.day;
+    var want = state.lineupDay || NOW.day,
+      has = n => ARTISTS.some(x => x.day == n);
+    if (has(want)) return want;
+    var first = DAYS.find(d => has(d.n));
+    return first ? first.n : has(null) ? null : want;
   });
   var _schedTBA = typeof isScheduleTBA === "function" && isScheduleTBA() || shortlistMode();
   var _untimed = shortlistMode();
