@@ -34,7 +34,7 @@ const fail = m => { checks++; failed++; console.log(`  ✗  ${m}`); };
 const ok = () => { checks++; };
 if (!existsSync(DIR) || Object.keys(careers.artists).length < 1000) { console.log('  ✗  HARNESS DEAD: artists/ missing or careers.json is short'); process.exit(1); }
 
-const FOOT = "Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.";
+const FOOT = "Past schedules are shown as they were printed at the time. Each year's page lists where its times come from under Sources. They may differ from what was played on the night.";
 const NEVER = /\b(final|complete|confirmed|official final)\b|full schedule|every set|all sets/i;
 const decode = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&');
 const visible = h => decode(h.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').trim();
@@ -70,6 +70,7 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
   const archived = a.b.filter(r => r[11] && careers.festivals[r[1]]?.year < 2026).length;
   const pub = (html.match(/class="pub">as published<\/span>/g) || []).length;
   if (pub !== archived) out.push(`${k}: ${pub} "as published" labels for ${archived} archived billings`);
+  if (/ class="via"|clashfinder|fan-made|tryhumble/i.test(html)) out.push(`${k}: names a timetable's source, which belongs on the year's own page`);
   if (archived && !html.includes(FOOT.replace(/'/g, '&#39;')) && !html.includes(FOOT)) out.push(`${k}: archived billings without the snapshot footnote`);
   // Release titles and act names under Releases and background sit in <cite>:
   // "The Final Frontier" or "The Complete Works" is the title, not our claim.
