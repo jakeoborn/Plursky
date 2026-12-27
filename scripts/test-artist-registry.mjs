@@ -57,6 +57,9 @@ const out = build();
   const { registry, billings, review, excluded, counts } = out;
   check(counts.billings + counts.excluded === counts.rows, `orphans: ${counts.rows} rows, ${counts.billings} billings + ${counts.excluded} excluded`);
   check(new Set(billings.map(b => b.id)).size === billings.length, 'billing ids are not unique');
+  // TALK (Lollapalooza 2023) is a rock artist, not a talk: a name that reads
+  // like a programme item is only dropped when the billing shows it is one.
+  check(billings.some(b => b.festivalId === 'lollapalooza-2023' && b.act === 'talk'), 'TALK, a rock artist, was dropped as if it were a talk');
   check(counts.rows >= 3700, `control: only ${counts.rows} rows read (the scan broke?)`);
   const regKeys = new Set(registry.map(r => r.key));
   const missing = billings.flatMap(b => b.performers.map(p => p.key)).filter(k => !regKeys.has(k));

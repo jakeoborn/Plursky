@@ -1082774,6 +1082774,30 @@
   "mainStage": null
  },
  {
+  "id": "lightning-in-a-bottle-2025:d5:grand-artique:1445:global-brunch",
+  "source": "edition",
+  "festivalId": "lightning-in-a-bottle-2025",
+  "festivalBrand": "lightning-in-a-bottle",
+  "year": 2025,
+  "date": "2025-05-25",
+  "day": 5,
+  "stage": "Grand Artique",
+  "start": "14:45",
+  "end": "16:45",
+  "printed": "Global Brunch",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "global-brunch",
+    "role": "performer"
+   }
+  ],
+  "act": "global-brunch",
+  "closing": false,
+  "stageLineage": "lightning-in-a-bottle:grand-artique",
+  "mainStage": null
+ },
+ {
   "id": "lightning-in-a-bottle-2025:d5:grand-artique:1730:grand-artique-talent-show",
   "source": "edition",
   "festivalId": "lightning-in-a-bottle-2025",
@@ -1152196,6 +1152220,30 @@
   "mainStage": null
  },
  {
+  "id": "lollapalooza-2023:d2:bmi:1740:talk",
+  "source": "edition",
+  "festivalId": "lollapalooza-2023",
+  "festivalBrand": "lollapalooza",
+  "year": 2023,
+  "date": "2023-08-04",
+  "day": 2,
+  "stage": "BMI",
+  "start": "17:40",
+  "end": "18:20",
+  "printed": "TALK",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "talk",
+    "role": "performer"
+   }
+  ],
+  "act": "talk",
+  "closing": false,
+  "stageLineage": "lollapalooza:bmi",
+  "mainStage": null
+ },
+ {
   "id": "lollapalooza-2023:d2:bmi:1850:tiacorine",
   "source": "edition",
   "festivalId": "lollapalooza-2023",
@@ -1152769,6 +1152817,30 @@
   "act": "kendrick-lamar",
   "closing": true,
   "stageLineage": "lollapalooza:t-mobile",
+  "mainStage": null
+ },
+ {
+  "id": "lollapalooza-2023:d2:toyota-music-den:1400:talk",
+  "source": "edition",
+  "festivalId": "lollapalooza-2023",
+  "festivalBrand": "lollapalooza",
+  "year": 2023,
+  "date": "2023-08-04",
+  "day": 2,
+  "stage": "TOYOTA MUSIC DEN",
+  "start": "14:00",
+  "end": "14:30",
+  "printed": "TALK",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "talk",
+    "role": "performer"
+   }
+  ],
+  "act": "talk",
+  "closing": false,
+  "stageLineage": "lollapalooza:toyota-music-den",
   "mainStage": null
  },
  {
@@ -1559153,6 +1559225,30 @@
   "act": "brunello",
   "closing": true,
   "stageLineage": "shambhala:pagoda",
+  "mainStage": null
+ },
+ {
+  "id": "shambhala-2026:d2:riverside:1600:party-games",
+  "source": "edition",
+  "festivalId": "shambhala-2026",
+  "festivalBrand": "shambhala",
+  "year": 2026,
+  "date": "2026-07-25",
+  "day": 2,
+  "stage": "Riverside",
+  "start": "16:00",
+  "end": "17:00",
+  "printed": "Party Games",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "party-games",
+    "role": "performer"
+   }
+  ],
+  "act": "party-games",
+  "closing": true,
+  "stageLineage": "shambhala:riverside",
   "mainStage": null
  },
  {
