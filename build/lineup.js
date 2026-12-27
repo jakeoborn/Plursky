@@ -1018,6 +1018,12 @@ function _lineupHeadliners(dayArtists) {
     billed: false
   };
 }
+function _lineupDayOver(day) {
+  var m = FESTIVAL_CONFIG.dayDates?.[day];
+  if (!m?.y) return false;
+  var left = _calendarDaysUntil(`${m.y}-${String(m.m + 1).padStart(2, "0")}-${String(m.d).padStart(2, "0")}`, Date.now());
+  return left != null && left < 0;
+}
 function LineupHeadliners({
   acts,
   billed,
@@ -2369,17 +2375,22 @@ function LineupScreen({
       acts,
       billed
     } = _lineupHeadliners(dayArtists);
-    if (!acts.length) return null;
+    var over = _lineupDayOver(day);
+    if (!acts.length && over) return null;
     var dayLabel = FESTIVAL_CONFIG.dayDates?.[day]?.name || DAYS.find(d => d.n === day)?.label || `Day ${day}`;
-    return React.createElement(LineupHeadliners, {
+    var onOpen = id => setState({
+      ...state,
+      artist: id
+    });
+    return React.createElement(React.Fragment, null, acts.length > 0 && React.createElement(LineupHeadliners, {
       acts: acts,
       billed: billed,
       dayLabel: dayLabel,
-      onOpen: id => setState({
-        ...state,
-        artist: id
-      })
-    });
+      onOpen: onOpen
+    }), !over && React.createElement(LineupClimbing, {
+      dayActs: dayArtists,
+      onOpen: onOpen
+    }));
   })(), gridLead && (() => {
     var dayMeta = DAYS.find(x => x.n === day);
     var dayArt = lineupFor(weekendFilter).filter(a => a.day === day).filter(a => weekendFilter === "all" || a.weekend === weekendFilter || a.weekend === "both");
