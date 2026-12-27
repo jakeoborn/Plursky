@@ -273,6 +273,8 @@
   {"id": "escape-top", "commit": "this change", "what": "Escape did nothing on the Plursky+, offline map, schedule update, import review and check-in sheets", "guards": ["test:test-past-breakages"]},
   {"id": "share-twice", "commit": "this change", "what": "closing the iPhone share sheet on a crew picture, recap video, calendar or data export opened a second one", "guards": ["test:test-past-breakages"]},
   {"id": "crew-ink", "commit": "this change", "what": "Leave and the totem note on the crew card were nearly invisible, and its buttons were small", "guards": ["test:test-crew-membership"]},
-  {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]}
+  {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]},
+  {"id": "watch-js-pages", "commit": "this change", "what": "the festival watch read 0 acts on lineup pages built in JavaScript, so it missed lineups already announced", "guards": ["verify:Festival watch gate"]},
+  {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]}
  ]
 }
