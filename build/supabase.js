@@ -1189,7 +1189,7 @@ async function sbGetArtistSaveCounts(artistIds) {
 var _STORAGE_KEY_CLASSES = {
   mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
   setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
-  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
+  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_left_v1", "plursky_find_me_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
   others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
@@ -1858,11 +1858,8 @@ function _crewFid() {
   return typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id || null;
 }
 function _presChannelName() {
-  var code = null;
-  try {
-    code = localStorage.getItem("plursky_group_code") || null;
-  } catch {}
-  var fid = _crewFid();
+  var code = sbCrewSendCode(),
+    fid = _crewFid();
   return code && fid ? `crew-${code}:${fid}` : null;
 }
 function _presColor(id) {
@@ -1885,6 +1882,7 @@ function _myPresId() {
   return id;
 }
 var _presCh = null;
+var _presChName = null;
 var _presCbs = new Set();
 var _presSnap = {};
 var _presMyId = null;
@@ -1948,9 +1946,21 @@ function sbPresenceJoin({
   _presMyId = _myPresId();
   var color = _presColor(_presMyId);
   if (_presCh) {
+    if (_presChName !== chName) {
+      try {
+        _presCh.send({
+          type: "broadcast",
+          event: "loc-bye",
+          payload: {
+            pid: _presMyId
+          }
+        });
+      } catch {}
+    }
     _sb.removeChannel(_presCh);
     _presCh = null;
   }
+  _presChName = chName;
   _myLoc = {
     pid: _presMyId,
     name,
@@ -2089,8 +2099,7 @@ function sbPresenceRefresh() {
   return true;
 }
 var _shareExpiryId = null;
-function _presenceGuard() {
-  if (_crewShareActive()) return true;
+function _shareEnd() {
   try {
     var s = JSON.parse(localStorage.getItem("plursky_share_state") || "null");
     if (s && s.active) localStorage.setItem("plursky_share_state", JSON.stringify({
@@ -2099,6 +2108,10 @@ function _presenceGuard() {
     }));
   } catch {}
   sbPresenceLeave();
+}
+function _presenceGuard() {
+  if (_crewShareActive()) return true;
+  _shareEnd();
   return false;
 }
 function _armShareExpiry() {
@@ -2123,6 +2136,7 @@ function sbPresenceLeave() {
     _shareExpiryId = null;
   }
   if (_presCh && _sb) {
+    sbClearRally();
     try {
       _presCh.send({
         type: "broadcast",
@@ -2730,6 +2744,15 @@ function sbGroupLeave(code) {
   } catch {}
 }
 var _CREW_JOINED_KEY = "plursky_crew_joined_v1";
+var _CREW_LEFT_KEY = "plursky_crew_left_v1";
+function sbCrewSendCode() {
+  try {
+    var code = localStorage.getItem("plursky_group_code") || "";
+    return code && code !== localStorage.getItem(_CREW_LEFT_KEY) ? code : "";
+  } catch {
+    return "";
+  }
+}
 var _crewSubs = new Set();
 var _crewMembers = new Map();
 function sbCrewJoined() {
@@ -2758,9 +2781,13 @@ function _setCrewMembers(m) {
 }
 function sbCrewJoin(code, me) {
   var was = sbCrewJoined();
-  if (was && was !== code) sbGroupLeave(was);
+  if (was && was !== code) {
+    _withdrawBeacons(was);
+    sbGroupLeave(was);
+  }
   try {
     localStorage.setItem(_CREW_JOINED_KEY, code);
+    localStorage.removeItem(_CREW_LEFT_KEY);
   } catch {}
   _setCrewMembers(new Map());
   sbGroupJoin(code, me, _setCrewMembers);
@@ -2770,7 +2797,14 @@ function sbCrewLeave() {
   try {
     localStorage.removeItem(_CREW_JOINED_KEY);
   } catch {}
-  if (code) sbGroupLeave(code);
+  if (code) {
+    _withdrawBeacons(code);
+    sbGroupLeave(code);
+    try {
+      localStorage.setItem(_CREW_LEFT_KEY, code);
+    } catch {}
+  }
+  _shareEnd();
   _setCrewMembers(new Map());
 }
 function useCrewMembership(saved) {
@@ -3754,6 +3788,74 @@ function _parseBeacon(body) {
     ts: +m[3]
   };
 }
+var _BEACONS_KEY = "plursky_find_me_v1";
+function _myBeacons() {
+  try {
+    return JSON.parse(localStorage.getItem(_BEACONS_KEY) || "[]").filter(b => {
+      var p = b && _parseBeacon(b.body);
+      return p && Date.now() < p.ts + BEACON_TTL_MS;
+    });
+  } catch {
+    return [];
+  }
+}
+function sbBeaconNote(code, body, sent = true) {
+  var rest = _myBeacons().filter(b => b.code !== code || b.body !== body);
+  try {
+    localStorage.setItem(_BEACONS_KEY, JSON.stringify(sent ? [...rest, {
+      code,
+      body
+    }] : rest));
+  } catch {}
+}
+function _beaconEndBody(b) {
+  return _formatBeaconBody(b.stageId, b.festivalId, b.ts - BEACON_TTL_MS);
+}
+function _withdrawBeacons(code) {
+  var mine = _myBeacons().filter(b => b.code === code);
+  var waiting = _outAll().filter(e => {
+    var p = e.type === "crew_msg" && e.code === code && _parseBeacon(e.body);
+    return p && Date.now() < p.ts + BEACON_TTL_MS;
+  });
+  var going = _outLines.has(code);
+  for (var e of waiting) sbOutboxRemove(e.id);
+  var _loop3 = function (b) {
+    sbBeaconNote(code, b.body, false);
+    if (waiting.some(e => e.body === b.body) && !going) return 1;
+    var end = _beaconEndBody(_parseBeacon(b.body));
+    if (end) sbCrewSendMessage(code, sbGetMyPresId(), plurskyLocalName() || "Me", end);
+  };
+  for (var b of mine) {
+    if (_loop3(b)) continue;
+  }
+}
+function beaconsEnded(msgs) {
+  var key = (m, b) => `${m.sender_pid}|${b.festivalId}|${b.stageId}|${b.ts}`;
+  var all = msgs.map(m => ({
+      m,
+      b: _parseBeacon(m.body)
+    })).filter(x => x.b),
+    live = new Map(all.map(x => [key(x.m, x.b), x.m]));
+  var at = new Map(),
+    rows = new Set();
+  for (var {
+    m,
+    b
+  } of all) {
+    var was = live.get(key(m, {
+      ...b,
+      ts: b.ts + BEACON_TTL_MS
+    }));
+    if (was) {
+      at.set(was.id, Date.parse(m.created_at) || Date.now());
+      rows.add(m.id);
+    }
+  }
+  return {
+    at,
+    rows
+  };
+}
 var _beaconSeen = new Map();
 function _beaconFirstSeen(key, now) {
   if (!_beaconSeen.has(key)) _beaconSeen.set(key, now);
@@ -3766,14 +3868,15 @@ function BeaconCard({
   beacon,
   msgId,
   receivedAt,
+  endedAt,
   from,
   sentAt,
   onReply
 }) {
   var [now, setNow] = React.useState(() => Date.now());
   var [seenAt] = React.useState(() => _beaconFirstSeen(`${msgId}|${beacon.festivalId}|${beacon.stageId}|${beacon.ts}`, Date.now()));
-  var until = beaconLiveUntil(beacon, now, seenAt, receivedAt);
-  var live = now < until;
+  var until = Math.min(beaconLiveUntil(beacon, now, seenAt, receivedAt), endedAt ?? Infinity);
+  var live = endedAt == null && now < until;
   React.useEffect(() => {
     if (!live) return;
     var t = setInterval(() => setNow(Date.now()), 30000);
@@ -4292,6 +4395,7 @@ function CrewChat({
     if (el) el.scrollTop = el.scrollHeight;
   }, [msgs.length]);
   var visibleMsgs = React.useMemo(() => msgs.filter(m => !blockedSet.has(m.sender_pid)), [msgs, blockedSet]);
+  var endedBeacons = React.useMemo(() => beaconsEnded(visibleMsgs), [visibleMsgs]);
   var pollState = React.useMemo(() => {
     var polls = {};
     visibleMsgs.forEach(m => {
@@ -4621,12 +4725,14 @@ function CrewChat({
     var menuOpen = menuMsgId === m.id;
     var beacon = _parseBeacon(m.body);
     if (beacon) {
+      if (endedBeacons.rows.has(m.id)) return null;
       return React.createElement(React.Fragment, {
         key: m.id
       }, _promoCard, React.createElement(BeaconCard, {
         beacon: beacon,
         msgId: m.id,
         receivedAt: Date.parse(m.created_at),
+        endedAt: endedBeacons.at.get(m.id),
         from: mine ? "You" : m.sender_name || "Friend",
         sentAt: fmtTime(m.created_at),
         onReply: mine ? null : body => sbCrewSendMessage(code, myPid, myName, body)
@@ -5888,6 +5994,8 @@ Object.assign(window, {
   sbCrewJoined,
   sbCrewJoin,
   sbCrewLeave,
+  sbCrewSendCode,
+  sbBeaconNote,
   useCrewMembership,
   sbCrewFetchMessages,
   sbCrewSendMessage,

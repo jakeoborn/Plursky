@@ -40,21 +40,22 @@ const SCREENS = [
   { name: 'artist', q: '?artist=k1', grows: '.cr-row, .duo-headline, .duo-body-s' },
   { name: 'past', q: '?tab=past', grows: '.np-body, .np-mono' },
   { name: 'landing', q: '?landing=1', grows: '.lp-lede', landing: true },
+  { name: 'today, tickets on sale', q: '?tab=home&f=edc-lv-2027', grows: '.np-mono, .np-mono-m, .np-body', fest: 'edc-lv-2027', now: '2026-12-27T18:00:00Z' },
 ];
 
 async function open(browser, s, width) {
   const ctx = await browser.newContext({ viewport: { width, height: 852 }, isMobile: true, hasTouch: true, deviceScaleFactor: 1, serviceWorkers: 'block', timezoneId: 'America/Los_Angeles', reducedMotion: 'reduce' });
   await wireVendor(ctx);
-  await ctx.addInitScript((landing) => {
+  await ctx.addInitScript(({ landing, fest }) => {
     const set = (k, v) => localStorage.setItem(k, v);
     set('onboarded', 'v1'); set('user_name', 'Jake');
     for (const k of ['cloud_nudge_seen', 'ft_guide_seen', 'notif_nudge_dismissed', 'plursky_recap_seen_v1', 'plursky_landing_migrated_v1']) set(k, '1');
     if (landing) return;
-    set('active_festival_id', 'edc-lv-2026'); set('active_festival_explicit', '1'); set('plursky_last_festival_id', 'edc-lv-2026');
+    set('active_festival_id', fest); set('active_festival_explicit', '1'); set('plursky_last_festival_id', fest);
     set('edc-lv-2026_saved_v1', JSON.stringify(['n4', 'k1', 'k6'])); set('plursky_attended_v1', JSON.stringify({ 1: ['n4', 'k1', 'k6'] }));
-  }, !!s.landing);
+  }, { landing: !!s.landing, fest: s.fest || 'edc-lv-2026' });
   const page = await ctx.newPage();
-  await page.clock.setFixedTime(NIGHT);
+  await page.clock.setFixedTime(s.now ? Date.parse(s.now) : NIGHT);
   await page.goto(BASE + s.q, { waitUntil: 'domcontentloaded' });
   await page.waitForFunction(() => document.getElementById('root')?.childElementCount > 0 && window.ARTISTS?.length > 0, null, { timeout: 30000 });
   await page.evaluate(() => document.fonts.ready);
@@ -133,6 +134,13 @@ try {
       const broke = b.broken.filter(t => !a.broken.includes(t));
       check(broke.length === 0, `${at}: words broken inside themselves: ${broke.slice(0, 4).join(' / ')}`);
       check(b.times === 0, `${at}: ${b.times} set times wider than their column`);
+      // Today's links: every arrow ends at its row's edge, level with the words,
+      // and a second line of words starts under the first.
+      const off = await page.$$eval('.np-link', els => els.filter(e => { const r = e.getBoundingClientRect(), a = e.lastElementChild.getBoundingClientRect(), t = document.createRange(); t.selectNodeContents(e.lastElementChild);
+        return Math.abs(r.right - a.right) > 1 || Math.abs(a.top + a.bottom - r.top - r.bottom) > 4 || t.getBoundingClientRect().width > a.width + 1
+          || [...e.querySelectorAll('b')].some(b => { const q = b.getBoundingClientRect(); return q.top > r.top + r.height / 2 - 4 && q.left > r.left + 1; }); }).map(e => e.textContent));
+      if (s.fest) check(await page.$('[data-np-link=tickets]'), `${at}: the Tickets link is there to check`);
+      check(off.length === 0, `${at}: links out of line: ${off.join(' / ')}`);
       await ctx.close();
     }
   }));

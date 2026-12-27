@@ -1016,13 +1016,7 @@ function IAmAtSheet({
 }) {
   var [selected, setSelected] = React.useState(initialStage || null);
   var [sent, setSent] = React.useState(null);
-  var crewCode = (() => {
-    try {
-      return localStorage.getItem("plursky_group_code") || "";
-    } catch {
-      return "";
-    }
-  })();
+  var crewCode = sbCrewSendCode();
   var stage = STAGES.find(s => s.id === selected);
   var shareLink = async () => {
     if (!stage) return;
@@ -1050,11 +1044,13 @@ function IAmAtSheet({
     persistMyStatus(selected);
     onStatusSet(selected);
     setSent("sending");
+    sbBeaconNote(crewCode, body);
     var {
       error,
       queued
     } = await sbCrewSendMessage(crewCode, sbGetMyPresId(), plurskyLocalName() || "Me", body);
     var r = queued ? "queued" : error ? "failed" : "sent";
+    if (r === "failed") sbBeaconNote(crewCode, body, false);
     setSent(r);
     if (r !== "failed") setTimeout(onClose, 900);
   };
@@ -1271,7 +1267,7 @@ function ShareLocationSheet({
   var active = !!shareState?.active && (!shareState?.expiresAt || shareState.expiresAt > Date.now());
   var stage = myStatusStage ? STAGES.find(s => s.id === myStatusStage) : null;
   var handleStart = () => {
-    if (!stage) return;
+    if (!stage || !crewCode) return;
     var opt = _SHARE_EXPIRY_OPTIONS.find(o => o.key === expiryKey) || _SHARE_EXPIRY_OPTIONS[1];
     onSave({
       active: true,
@@ -1513,21 +1509,21 @@ function ShareLocationSheet({
   }, "STOP SHARING") : React.createElement("button", {
     onClick: handleStart,
     "data-share-start": true,
-    disabled: !stage,
+    disabled: !stage || !crewCode,
     style: {
       width: "100%",
       padding: "12px 16px",
       borderRadius: 999,
-      background: !stage ? "var(--paper-2)" : "var(--ember)",
-      color: !stage ? "var(--muted)" : "#fff",
+      background: !stage || !crewCode ? "var(--paper-2)" : "var(--ember)",
+      color: !stage || !crewCode ? "var(--muted)" : "#fff",
       border: "none",
-      cursor: !stage ? "default" : "pointer",
+      cursor: !stage || !crewCode ? "default" : "pointer",
       fontFamily: "Geist Mono, monospace",
       fontSize: 10,
       letterSpacing: 1.3,
       fontWeight: 700
     }
-  }, stage ? "START SHARING MY STAGE" : "PICK YOUR STAGE FIRST")));
+  }, !crewCode ? "JOIN A CREW FIRST" : stage ? "START SHARING MY STAGE" : "PICK YOUR STAGE FIRST")));
 }
 function _migrateShareState(s) {
   if (!s || s.stageOnly === 2) return s;
@@ -1656,13 +1652,7 @@ function MeetupsSheet({
     removeMeetup(id);
     setList(upcomingMeetups());
   };
-  var crewCode = (() => {
-    try {
-      return localStorage.getItem("plursky_group_code") || "";
-    } catch {
-      return "";
-    }
-  })();
+  var crewCode = sbCrewSendCode();
   var [sent, setSent] = React.useState({});
   var sendToCrew = async m => {
     var body = _formatMeetupBody(m, FESTIVAL_CONFIG.id);
@@ -4905,7 +4895,7 @@ function MapScreen({
   }), shareOpen && React.createElement(ShareLocationSheet, {
     shareState: shareState,
     crewCount: crewFriends.length,
-    crewCode: sbGetOrCreateGroupCode?.() || "",
+    crewCode: (sbGetOrCreateGroupCode(), sbCrewSendCode()),
     myStatusStage: myStatusStage,
     onPickStage: () => {
       setShareOpen(false);
