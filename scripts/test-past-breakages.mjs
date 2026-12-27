@@ -450,7 +450,7 @@ const CASES = {
     check(await stray() === 0, "back: the browser's Back left a back arrow on Lineup");
     await page.context().close();
     const music = await open(fid, { tab: "spotify" });
-    await music.locator('[role="button"][aria-label]').first().click(); await settle(music);
+    await music.locator('[data-music-faces] .vx-tile').first().click(); await settle(music);
     check(/artist=/.test(music.url()), "back: a pick on Music did not open its artist");
     await music.locator('button[aria-label="Back"]').first().click(); await settle(music);
     check(await shown(music) === "spotify", `back: an artist opened from Music went back to "${await shown(music)}"`);
