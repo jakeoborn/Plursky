@@ -176,7 +176,7 @@
     img: "linear-gradient(135deg, #06b6d4, #07031a)",
     bio: STAGE_OF[id]
       ? `Playing Countdown NYE 2026, listed at ${stageNames(STAGE_OF[id])}. Set time is not published yet.`
-      : "Announced for Countdown NYE 2026, but not on the festival's own lineup page as of December 27, 2026.",
+      : "Playing Countdown NYE 2026 according to its poster. The festival's lineup page did not list this act on December 27, 2026.",
     provisional: true,
     ...(unlinked ? { unlinked } : {}),
   });
