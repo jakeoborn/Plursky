@@ -82,6 +82,7 @@ async function _amNativeTokens(prompt) {
   };
   if (r?.status === "authorized" && r.userToken && r.developerToken) {
     _amNativeDevToken = r.developerToken;
+    _amSyncLibraryOff = typeof r.hasCloudLibraryEnabled === "boolean" ? !r.hasCloudLibraryEnabled : null;
     try {
       localStorage.setItem("am_user_token", r.userToken);
       if (prompt) localStorage.setItem(_AM_NATIVE_CONNECTED, "1");
@@ -97,7 +98,46 @@ function _amNativeErrorMessage(e) {
   if (e?.code === "developer_token_failed") return "Apple Music isn't set up for this build yet. Try again after the next update.";
   return "Apple Music didn't connect. Check you're signed in to the Music app, then tap CONNECT again.";
 }
+function _amChanged(problem) {
+  try {
+    window.dispatchEvent(new CustomEvent("plursky:applemusic", {
+      detail: {
+        problem: problem || ""
+      }
+    }));
+  } catch {}
+}
+function _amForgetToken(status) {
+  try {
+    localStorage.removeItem("am_user_token");
+  } catch {}
+  if (!_amNative()) _amWebSignOut();
+  _amChanged(appleMusicFailureMessage({
+    ok: false,
+    reason: "reconnect",
+    status
+  }));
+}
+function _amWebSignOut() {
+  if (!_appleMusicOriginOk()) return;
+  var epoch = _amEpoch;
+  _ensureMusicKitConfigured().then(m => {
+    var fresh = null;
+    try {
+      fresh = localStorage.getItem("am_user_token");
+    } catch {}
+    if (_amStale(epoch) || fresh) return;
+    return m.unauthorize();
+  }).catch(() => {});
+}
+var _amSyncLibraryOff = null;
+var AM_SYNC_LIBRARY = "Turn on Sync Library in Settings → Music so Plursky can add playlists to your library.";
 async function connectAppleMusic() {
+  var r = await _connectAppleMusic();
+  if (r.ok) _amChanged();
+  return r;
+}
+async function _connectAppleMusic() {
   if (!APPLE_DEV_TOKEN) return {
     error: "not_configured"
   };
@@ -108,7 +148,7 @@ async function connectAppleMusic() {
         if (r.hasCloudLibraryEnabled === false) {
           return {
             ok: true,
-            warning: "Turn on Sync Library in Settings → Music so Plursky can add playlists to your library."
+            warning: AM_SYNC_LIBRARY
           };
         }
         return {
@@ -148,6 +188,9 @@ async function connectAppleMusic() {
     };
   } catch (e) {
     var msg = e?.message || "";
+    if (/^unauthorized$/i.test(msg)) return {
+      error: "Apple Music sign-in wasn't finished. Tap to try again."
+    };
     if (!msg || /popup|window|blocked|AUTHORIZATION_ERROR/i.test(msg)) {
       return {
         error: "Apple's sign-in window couldn't open. Allow pop-ups for plursky.com, then tap CONNECT again."
@@ -167,11 +210,8 @@ function disconnectAppleMusic() {
     } catch {}
   }
   _amNativeDevToken = null;
-  if (typeof MusicKit !== "undefined") {
-    try {
-      MusicKit.getInstance().unauthorize();
-    } catch {}
-  }
+  if (!_amNative()) _amWebSignOut();
+  _amChanged();
 }
 async function fetchAppleMusicArtists() {
   var epoch = _amEpoch;
@@ -197,7 +237,10 @@ async function fetchAppleMusicArtists() {
         headers
       });
       if (!res.ok) {
-        if (res.status === 401) localStorage.removeItem("am_user_token");
+        if (res.status === 401 || res.status === 403) {
+          _amForgetToken(res.status);
+          return null;
+        }
         break;
       }
       var json = await res.json();
@@ -269,15 +312,45 @@ function _amNorm(s) {
 function _amCredits(artistName) {
   return String(artistName || "").split(/\s*(?:,|&|\bx\b|\band\b|\bfeat\.?|\bft\.?|\bwith\b|\bvs\.?)\s*/i).map(_amNorm).filter(Boolean).concat(_amNorm(artistName));
 }
+var _AM_MISPRINTS = {
+  "lost frequencie": "Lost Frequencies"
+};
+function _amActName(name) {
+  var look = typeof _lookupName === "function" ? _lookupName : x => x;
+  var t = look(name).replace(/\s+(?:presents|pres\.)\s.*$/i, "").replace(/\s+["“]live["”]$/i, "").trim();
+  return _AM_MISPRINTS[_amNorm(t)] || t || name;
+}
+function _amActs(billed) {
+  var parts = typeof _b2bParts === "function" ? _b2bParts(billed) : [billed];
+  return [...new Set((parts.length ? parts : [billed]).map(_amActName))];
+}
+function _amJointActs(name) {
+  var parts = String(name || "").split(/\s+(?:x|\+)\s+(?![^()]*\))/i).map(x => x.trim()).filter(Boolean);
+  return parts.length > 1 ? parts.map(_amActName) : [];
+}
+var _amDances = a => (a?.attributes?.genreNames || []).some(g => _AM_DANCE.test(g));
+var _AM_DANCE = /dance|electronic|house|techno|trance|dubstep|drum|bass|hardcore|garage|jungle/i;
+function _amPickArtist(artists, name) {
+  var want = _amNorm(name);
+  if (!want) return null;
+  var all = artists || [];
+  var exact = all.filter(a => _amNorm(a?.attributes?.name) === want);
+  var dance = exact.filter(_amDances);
+  var first = all[0];
+  if (exact.length === 1 && (exact[0] === first || dance.length === 1)) return exact[0];
+  if (dance.length === 1 && dance[0] === first) return first;
+  return null;
+}
 function _amTargets(billed) {
   var look = typeof _lookupName === "function" ? _lookupName : x => x;
-  var parts = typeof _b2bParts === "function" ? _b2bParts(billed) : [billed];
+  var parts = [...(typeof _b2bParts === "function" ? _b2bParts(billed) : [billed]), ..._amActs(billed)];
   return [...new Set([billed, look(billed), ...parts, ...parts.map(look)].map(_amNorm).filter(Boolean))];
 }
 function _amCredited(song, billed) {
-  var targets = _amTargets(billed);
+  var tight = x => x.replace(/ /g, "");
+  var targets = _amTargets(billed).map(tight);
   if (!targets.length) return false;
-  var credits = _amCredits(song?.attributes?.artistName);
+  var credits = _amCredits(song?.attributes?.artistName).map(tight);
   return credits.some(c => targets.includes(c));
 }
 function _amBaseTitle(t) {
@@ -312,7 +385,9 @@ function appleMusicFailureMessage(r) {
     case "unlinked":
       return "We haven't confirmed which artist profiles belong to the acts you saved.";
     case "reconnect":
-      return "Apple Music sign-in expired. Tap to reconnect.";
+      return r.status === 403 ? "Apple Music refused the sign-in. Playlists need an Apple Music subscription with Sync Library on. Tap to reconnect." : "Apple Music sign-in expired. Tap to reconnect.";
+    case "sync_off":
+      return AM_SYNC_LIBRARY;
     case "create_fail":
       return `Apple Music refused the playlist (${r.status || "network"})${r.message ? `: ${r.message}` : ""}.`;
     default:
@@ -389,7 +464,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   var source = opts.source === "attended" ? "attended" : "saved";
   var sourceIds = source === "attended" ? Object.values(window.getAllAttended?.() || {}).flat() : state.saved || [];
   var saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
-  if (!saved.length) return {
+  var momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
+  if (!saved.length && !momentSongs.length) return {
     ok: false,
     reason: "empty",
     source
@@ -416,14 +492,61 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       error: String(e?.message || e)
     });
   }
-  var search = async (term, limit) => {
-    var r = await fetch(`https://api.music.apple.com/v1/catalog/${storefront}/search?types=songs&limit=${limit}&term=${encodeURIComponent(term)}`, {
-      headers: devHeaders
-    });
-    if (!r.ok) throw Object.assign(new Error(`search ${r.status}`), {
-      status: r.status
-    });
-    return (await r.json()).results?.songs?.data || [];
+  var waitForApple = true;
+  var catalog = async path => {
+    var _loop2 = async function (attempt) {
+        if (_amStale(epoch)) throw Object.assign(new Error("disconnected"), {
+          status: "stale"
+        });
+        var r = await fetch(`https://api.music.apple.com/v1/catalog/${storefront}/${path}`, {
+          headers: devHeaders
+        });
+        if (r.ok) return {
+          v: r.json()
+        };
+        var busy = r.status === 429 || r.status >= 500;
+        if (busy && attempt >= 3) waitForApple = false;
+        if (!busy || !waitForApple) throw Object.assign(new Error(`catalog ${r.status}`), {
+          status: r.status
+        });
+        await new Promise(done => setTimeout(done, 1000 * 2 ** attempt));
+      },
+      _ret2;
+    for (var attempt = 0;; attempt++) {
+      _ret2 = await _loop2(attempt);
+      if (_ret2) return _ret2.v;
+    }
+  };
+  var search = async (term, limit) => (await catalog(`search?types=songs&limit=${limit}&term=${encodeURIComponent(term)}`)).results?.songs?.data || [];
+  var actSongs = async name => {
+    var found = _amPickArtistSongs(await search(name, 25), name, 25);
+    return found.length ? found : await artistSongs(name);
+  };
+  var artistSongs = async (name, danceOnly) => {
+    var list = (await catalog(`search?types=artists&limit=25&term=${encodeURIComponent(name)}`)).results?.artists?.data;
+    var artist = _amPickArtist(list, name);
+    if (!artist || danceOnly && !_amDances(artist)) return [];
+    try {
+      return _amPickArtistSongs((await catalog(`artists/${artist.id}/view/top-songs?limit=25`)).data, name, 25);
+    } catch (e) {
+      if (e.status === 404) return [];
+      throw e;
+    }
+  };
+  var billedSongs = async billed => {
+    var acts = _amActs(billed);
+    var pools = [];
+    for (var act of acts) {
+      var own = await actSongs(act);
+      if (own.length) {
+        pools.push(own);
+        continue;
+      }
+      for (var part of _amJointActs(act)) pools.push(await artistSongs(part, true));
+    }
+    var out = [];
+    for (var i = 0; i < 25; i++) for (var p of pools) if (p[i]) out.push(p[i]);
+    return out;
   };
   var tracks = [];
   var seen = new Set();
@@ -432,7 +555,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     searches = 0;
   var songsMatched = 0;
   if (opts.soundtrack) {
-    for (var ms of _collectMomentSongs()) {
+    for (var ms of momentSongs) {
       prog(`Finding ${ms.title}…`);
       var label = ms.artist ? `${ms.artist} — ${ms.title}` : ms.title;
       if (!ms.artist) {
@@ -484,8 +607,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     prog(`Finding ${a.name}…`);
     searches++;
     try {
-      var term = typeof _lookupName === "function" ? _lookupName(a.name) : a.name;
-      var pool = _amPickArtistSongs(await search(term, 25), a.name, 25);
+      var pool = await billedSongs(a.name);
       var added = 0;
       for (var _s of pool) {
         if (added >= trackLimit(a.tier)) break;
@@ -512,7 +634,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       });
     }
   }
-  var missed = skipped.filter(x => x.kind === "act" && x.reason !== "unlinked").length;
+  var missed = skipped.filter(x => x.kind === "act" && x.reason === "no_match").length;
+  var unchecked = skipped.filter(x => x.kind === "act" && /^search_fail/.test(x.reason)).length;
   if (!tracks.length && !searches && skipped.length) return {
     ok: false,
     reason: "unlinked",
@@ -526,6 +649,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   };
   prog("Creating playlist…");
   var CFG = window.FESTIVAL_CONFIG || {};
+  var setCount = `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   var dateStr = new Date().toLocaleDateString("en-US", {
     month: "short",
     day: "numeric"
@@ -542,7 +666,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       body: JSON.stringify({
         attributes: {
           name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — Plursky`,
-          description: opts.soundtrack ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for + ${saved.length} sets · built with Plursky · ${dateStr}` : `${saved.length} sets · headliners deep · FRI→SAT→SUN · built with Plursky · ${dateStr}`
+          description: opts.soundtrack ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}` : `${setCount} · built with Plursky · ${dateStr}`
         },
         relationships: {
           tracks: {
@@ -565,10 +689,15 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       var j = await res.json();
       detail = j.errors?.[0]?.detail || j.errors?.[0]?.title || "";
     } catch {}
+    if (_amNative() && _amSyncLibraryOff) return {
+      ok: false,
+      reason: "sync_off",
+      status: res.status,
+      message: detail,
+      skipped
+    };
     if (res.status === 401 || res.status === 403) {
-      try {
-        localStorage.removeItem("am_user_token");
-      } catch {}
+      _amForgetToken(res.status);
       return {
         ok: false,
         reason: "reconnect",
@@ -596,6 +725,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     service: "apple",
     added: tracks.length,
     missed,
+    unchecked,
     skipped,
     songsMatched,
     id,
@@ -1209,7 +1339,7 @@ async function fetchSpotifyTopArtists(onProgress) {
     var _playlistCount = 0;
     var _playlistScanOk = _missingScopeRecord ? false : false;
     var fetchPlaylistsWithRetry = async url => {
-      var _loop2 = async function () {
+      var _loop3 = async function () {
           var r = await fetch(url, {
             headers: {
               Authorization: "Bearer " + token
@@ -1222,10 +1352,10 @@ async function fetchSpotifyTopArtists(onProgress) {
           var wait = Math.min(retryAfter * 1000, 4000) + attempt * 500;
           if (attempt < 2) await new Promise(res => setTimeout(res, wait));
         },
-        _ret2;
+        _ret3;
       for (var attempt = 0; attempt < 3; attempt++) {
-        _ret2 = await _loop2();
-        if (_ret2) return _ret2.v;
+        _ret3 = await _loop3();
+        if (_ret3) return _ret3.v;
       }
       return null;
     };
@@ -1440,6 +1570,9 @@ Object.assign(window, {
   createAppleMusicPlaylist,
   appleMusicFailureMessage,
   _amPickArtistSongs,
+  _amPickArtist,
+  _amActs,
+  _amJointActs,
   _amPickMomentSong,
   _appleMusicConfigured,
   _ensureMusicKitConfigured,

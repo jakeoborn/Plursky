@@ -32,6 +32,16 @@ function SpotifyScreen({ state, setState }) {
     });
   }, [connected]);
 
+  // The playlist button can connect too, and can find the sign-in expired.
+  React.useEffect(() => {
+    const sync = (e) => {
+      try { setAmConnected(!!localStorage.getItem("am_user_token")); } catch {}
+      setAmError(e.detail?.problem || "");
+    };
+    window.addEventListener("plursky:applemusic", sync);
+    return () => window.removeEventListener("plursky:applemusic", sync);
+  }, []);
+
   React.useEffect(() => {
     if (!amConnected) { setAmArtists(null); return; }
     fetchAppleMusicArtists().then(artists => {
@@ -55,12 +65,14 @@ function SpotifyScreen({ state, setState }) {
     setAmLoading(true); setAmError("");
     const result = await connectAppleMusic();
     setAmLoading(false);
-    if (result.ok) { setAmConnected(true); }
+    // Connected, but Apple will refuse a playlist until Sync Library is on.
+    if (result.ok) { setAmConnected(true); setAmError(result.warning || ""); }
     else setAmError(result.error || "Connection failed");
   };
 
   const handleAmDisconnect = () => {
     disconnectAppleMusic();
+    setAmError("");
     setAmConnected(false);
     setAmArtists(null);
   };
@@ -197,7 +209,7 @@ function SpotifyScreen({ state, setState }) {
           </div>
           <div className="serif" style={{ fontSize: 22, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 8, maxWidth: "78%" }}>
             {amConnected
-              ? <>{amMatched.length} festival <span style={{ fontStyle: "italic" }}>matches</span> found</>
+              ? <>{amMatched.length} festival <span style={{ fontStyle: "italic" }}>{amMatched.length === 1 ? "match" : "matches"}</span> found</>
               : <>Match the lineup to <span style={{ fontStyle: "italic" }}>Apple Music</span></>}
           </div>
 
@@ -219,6 +231,9 @@ function SpotifyScreen({ state, setState }) {
             </>
           )}
 
+          {amConnected && amError && (
+            <div style={{ fontSize: 13, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 12 }}>{amError}</div>
+          )}
           {amConnected && (
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               {amMatched.length > 0 && (
@@ -229,7 +244,7 @@ function SpotifyScreen({ state, setState }) {
                   borderRadius: 999, padding: "10px 16px", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 600,
                 }}>
-                  Save all {amMatched.length} artists
+                  {amMatched.length === 1 ? "Save 1 artist" : `Save all ${amMatched.length} artists`}
                 </button>
               )}
               <button onClick={handleAmDisconnect} style={{
@@ -8922,7 +8937,9 @@ function AppleMusicPlaylistButton({ state, soundtrack }) {
   } else if (status === "done") {
     const sm = result?.songsMatched || 0;
     const open = result?.url ? " — open ↗" : "";
-    const miss = result?.missed ? ` · ${result.missed} act${result.missed === 1 ? "" : "s"} not on Apple Music` : "";
+    const acts = n => `${n} act${n === 1 ? "" : "s"}`;
+    const miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "")
+      + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
     label = soundtrack && sm > 0
       ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}`
       : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;

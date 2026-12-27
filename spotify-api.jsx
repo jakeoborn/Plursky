@@ -118,6 +118,7 @@ async function _amNativeTokens(prompt) {
   if (_amStale(epoch)) return { status: "stale" };   // DISCONNECT landed while this was in flight
   if (r?.status === "authorized" && r.userToken && r.developerToken) {
     _amNativeDevToken = r.developerToken;
+    _amSyncLibraryOff = typeof r.hasCloudLibraryEnabled === "boolean" ? !r.hasCloudLibraryEnabled : null;
     try {
       localStorage.setItem("am_user_token", r.userToken);
       if (prompt) localStorage.setItem(_AM_NATIVE_CONNECTED, "1");
@@ -136,7 +137,43 @@ function _amNativeErrorMessage(e) {
   return "Apple Music didn't connect. Check you're signed in to the Music app, then tap CONNECT again.";
 }
 
+// Screens that show the connection listen for this, so a playlist button that
+// connects (or finds the sign-in expired) updates the Apple Music card too.
+function _amChanged(problem) {
+  try { window.dispatchEvent(new CustomEvent("plursky:applemusic", { detail: { problem: problem || "" } })); } catch {}
+}
+// Apple refused the stored sign-in. MusicKit JS keeps its own copy of the
+// token and authorize() hands that copy straight back, so forgetting only
+// ours made every "Tap to reconnect" fail again with the same dead token.
+// Loading MusicKit here also has it ready before the reconnect tap: Safari
+// blocks the sign-in window when the tap is spent loading a script.
+function _amForgetToken(status) {
+  try { localStorage.removeItem("am_user_token"); } catch {}
+  if (!_amNative()) _amWebSignOut();
+  _amChanged(appleMusicFailureMessage({ ok: false, reason: "reconnect", status }));
+}
+function _amWebSignOut() {
+  if (!_appleMusicOriginOk()) return;
+  const epoch = _amEpoch;
+  _ensureMusicKitConfigured().then(m => {
+    // A sign-in that finished meanwhile is a new one: leave it alone.
+    let fresh = null;
+    try { fresh = localStorage.getItem("am_user_token"); } catch {}
+    if (_amStale(epoch) || fresh) return;
+    return m.unauthorize();
+  }).catch(() => {});
+}
+// Last thing MusicKit said about the account in the iPhone app: null until it
+// answers. A playlist can only be written with Sync Library on.
+let _amSyncLibraryOff = null;
+const AM_SYNC_LIBRARY = "Turn on Sync Library in Settings → Music so Plursky can add playlists to your library.";
+
 async function connectAppleMusic() {
+  const r = await _connectAppleMusic();
+  if (r.ok) _amChanged();
+  return r;
+}
+async function _connectAppleMusic() {
   if (!APPLE_DEV_TOKEN) return { error: "not_configured" };
   if (_amNative()) {
     try {
@@ -144,7 +181,7 @@ async function connectAppleMusic() {
       if (r?.status === "authorized" && r.userToken) {
         // Signed in, but a library playlist also needs Sync Library on.
         if (r.hasCloudLibraryEnabled === false) {
-          return { ok: true, warning: "Turn on Sync Library in Settings → Music so Plursky can add playlists to your library." };
+          return { ok: true, warning: AM_SYNC_LIBRARY };
         }
         return { ok: true };
       }
@@ -173,6 +210,8 @@ async function connectAppleMusic() {
     return { ok: true };
   } catch (e) {
     const msg = e?.message || "";
+    // What MusicKit reports when the sign-in window is closed or refused.
+    if (/^unauthorized$/i.test(msg)) return { error: "Apple Music sign-in wasn't finished. Tap to try again." };
     // A blocked/closed popup surfaces as a bare AUTHORIZATION_ERROR (or no
     // message at all) — name the real likely cause instead of a shrug.
     if (!msg || /popup|window|blocked|AUTHORIZATION_ERROR/i.test(msg)) {
@@ -187,9 +226,10 @@ function disconnectAppleMusic() {
   localStorage.removeItem("am_user_token");
   if (_amNative()) { try { localStorage.setItem(_AM_NATIVE_CONNECTED, "0"); } catch {} }
   _amNativeDevToken = null;
-  if (typeof MusicKit !== "undefined") {
-    try { MusicKit.getInstance().unauthorize(); } catch {}
-  }
+  // Loaded or not: a connected listener never needed the script on this visit,
+  // and MusicKit's own copy of the sign-in outlived the disconnect.
+  if (!_amNative()) _amWebSignOut();
+  _amChanged();
 }
 
 // Paginate through the user's entire Apple Music library and return
@@ -215,7 +255,9 @@ async function fetchAppleMusicArtists() {
         { headers }
       );
       if (!res.ok) {
-        if (res.status === 401) localStorage.removeItem("am_user_token");
+        // An expired sign-in answers 401 or 403. It used to show as
+        // "connected, 0 matches" with no way to tell why.
+        if (res.status === 401 || res.status === 403) { _amForgetToken(res.status); return null; }
         break;
       }
       const json  = await res.json();
@@ -291,15 +333,56 @@ function _amCredits(artistName) {
 // The billed name, its set-note-free form ("GZA performing Liquid Swords" is
 // GZA) and each side of a B2B (split by the shared _b2bParts, which never
 // cuts inside a parenthetical).
+// Lineup print that names the act and then the show: "Paul van Dyk presents The
+// Essence of Acid", 'Secret Echoes "Live"'. Plus one misprint a festival keeps
+// on its own poster (EDC Mexico 2027), ruled in data/artists/overrides.json.
+const _AM_MISPRINTS = { "lost frequencie": "Lost Frequencies" };
+function _amActName(name) {
+  const look = typeof _lookupName === "function" ? _lookupName : (x => x);
+  const t = look(name).replace(/\s+(?:presents|pres\.)\s.*$/i, "").replace(/\s+["“]live["”]$/i, "").trim();
+  return _AM_MISPRINTS[_amNorm(t)] || t || name;
+}
+// The acts to ask the catalog for. One search for "A B2B B" finds nothing, so
+// each side of a B2B is asked for by itself.
+function _amActs(billed) {
+  const parts = typeof _b2bParts === "function" ? _b2bParts(billed) : [billed];
+  return [...new Set((parts.length ? parts : [billed]).map(_amActName))];
+}
+// "A x B" and "A + B" may be one act's name, so they are split only after the
+// whole name found nothing. Never inside a parenthetical, like _b2bParts.
+function _amJointActs(name) {
+  const parts = String(name || "").split(/\s+(?:x|\+)\s+(?![^()]*\))/i).map(x => x.trim()).filter(Boolean);
+  return parts.length > 1 ? parts.map(_amActName) : [];
+}
+// The catalog artist a billed name means, when a song search does not surface
+// them ("Underworld" and "NCT" return other people's songs). Names repeat, so
+// this answers only when it is clear: an exact name that is either the one
+// match and Apple's first result, or the one dance act of that name and also
+// the first result or the only match. Anything else is left out, not guessed.
+const _amDances = a => (a?.attributes?.genreNames || []).some(g => _AM_DANCE.test(g));
+const _AM_DANCE = /dance|electronic|house|techno|trance|dubstep|drum|bass|hardcore|garage|jungle/i;
+function _amPickArtist(artists, name) {
+  const want = _amNorm(name);
+  if (!want) return null;
+  const all = artists || [];
+  const exact = all.filter(a => _amNorm(a?.attributes?.name) === want);
+  const dance = exact.filter(_amDances);
+  const first = all[0];
+  if (exact.length === 1 && (exact[0] === first || dance.length === 1)) return exact[0];
+  if (dance.length === 1 && dance[0] === first) return first;
+  return null;
+}
 function _amTargets(billed) {
   const look = typeof _lookupName === "function" ? _lookupName : (x => x);
-  const parts = typeof _b2bParts === "function" ? _b2bParts(billed) : [billed];
+  const parts = [...(typeof _b2bParts === "function" ? _b2bParts(billed) : [billed]), ..._amActs(billed)];
   return [...new Set([billed, look(billed), ...parts, ...parts.map(look)].map(_amNorm).filter(Boolean))];
 }
 function _amCredited(song, billed) {
-  const targets = _amTargets(billed);
+  // Spacing is not identity: the lineup's "Miss Lupe" is Apple's "MissLupe".
+  const tight = x => x.replace(/ /g, "");
+  const targets = _amTargets(billed).map(tight);
   if (!targets.length) return false;
-  const credits = _amCredits(song?.attributes?.artistName);
+  const credits = _amCredits(song?.attributes?.artistName).map(tight);
   return credits.some(c => targets.includes(c));
 }
 function _amBaseTitle(t) {
@@ -335,7 +418,10 @@ function appleMusicFailureMessage(r) {
       ? "Couldn't reach Apple Music's catalog. Check your connection and try again."
       : (looked => `Apple Music has no songs credited to ${looked.length === 1 ? looked[0].name : `your ${looked.length} acts`}.`)((r.skipped || []).filter(x => x.reason !== "unlinked"));
     case "unlinked":       return "We haven't confirmed which artist profiles belong to the acts you saved.";
-    case "reconnect":      return "Apple Music sign-in expired. Tap to reconnect.";
+    case "reconnect":      return r.status === 403
+      ? "Apple Music refused the sign-in. Playlists need an Apple Music subscription with Sync Library on. Tap to reconnect."
+      : "Apple Music sign-in expired. Tap to reconnect.";
+    case "sync_off":       return AM_SYNC_LIBRARY;
     case "create_fail":    return `Apple Music refused the playlist (${r.status || "network"})${r.message ? `: ${r.message}` : ""}.`;
     default:               return `Apple Music playlist failed (${r.reason || "unknown"}).`;
   }
@@ -345,7 +431,7 @@ function appleMusicFailureMessage(r) {
 // Spotify: the Apple Music API has NO Development-Mode 5-user cap and NO
 // playlist-creation block — any Apple Music subscriber can authorize and we
 // POST /me/library/playlists directly. Inert until APPLE_DEV_TOKEN is set
-// (see top of file). Day-ordered FRI→SAT→SUN, more tracks for higher-tier
+// (see top of file). In set order, more tracks for higher-tier
 // acts. Apple Music is the only service Plursky writes a playlist to: Spotify
 // is read-only here (listening import and artist photos). Every outcome is
 // logged with the [plursky:applemusic] tag (Xcode console on device, devtools
@@ -387,7 +473,9 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     ? Object.values(window.getAllAttended?.() || {}).flat()
     : (state.saved || []);
   const saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
-  if (!saved.length) return { ok: false, reason: "empty", source };
+  // Songs found in moments make a soundtrack by themselves, with no set saved.
+  const momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
+  if (!saved.length && !momentSongs.length) return { ok: false, reason: "empty", source };
 
   const timeKey = hhmm => { const h = parseInt(hhmm); return h < 6 ? h + 24 : h; };
   // Timed sets keep their hour order; an untimed one (NaN here before, an
@@ -407,10 +495,51 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     else _amLog("storefront_fallback_us", { status: sr.status });
   } catch (e) { _amLog("storefront_fallback_us", { error: String(e?.message || e) }); }
 
-  const search = async (term, limit) => {
-    const r = await fetch(`https://api.music.apple.com/v1/catalog/${storefront}/search?types=songs&limit=${limit}&term=${encodeURIComponent(term)}`, { headers: devHeaders });
-    if (!r.ok) throw Object.assign(new Error(`search ${r.status}`), { status: r.status });
-    return (await r.json()).results?.songs?.data || [];
+  // Apple limits how fast one app may ask, all listeners together, and answers
+  // 429. Wait and ask again: an act skipped for that is not a missing act.
+  // Once waiting has not helped, the rest are asked once each, so an outage
+  // ends in seconds rather than minutes.
+  let waitForApple = true;
+  const catalog = async (path) => {
+    for (let attempt = 0; ; attempt++) {
+      if (_amStale(epoch)) throw Object.assign(new Error("disconnected"), { status: "stale" });
+      const r = await fetch(`https://api.music.apple.com/v1/catalog/${storefront}/${path}`, { headers: devHeaders });
+      if (r.ok) return r.json();
+      const busy = r.status === 429 || r.status >= 500;
+      if (busy && attempt >= 3) waitForApple = false;
+      if (!busy || !waitForApple) throw Object.assign(new Error(`catalog ${r.status}`), { status: r.status });
+      await new Promise(done => setTimeout(done, 1000 * 2 ** attempt));
+    }
+  };
+  const search = async (term, limit) =>
+    (await catalog(`search?types=songs&limit=${limit}&term=${encodeURIComponent(term)}`)).results?.songs?.data || [];
+  // One act's songs: credited songs from the search, else the top songs of the
+  // catalog artist this name clearly means.
+  const actSongs = async (name) => {
+    const found = _amPickArtistSongs(await search(name, 25), name, 25);
+    return found.length ? found : (await artistSongs(name));
+  };
+  const artistSongs = async (name, danceOnly) => {
+    const list = (await catalog(`search?types=artists&limit=25&term=${encodeURIComponent(name)}`)).results?.artists?.data;
+    const artist = _amPickArtist(list, name);
+    if (!artist || (danceOnly && !_amDances(artist))) return [];
+    try { return _amPickArtistSongs((await catalog(`artists/${artist.id}/view/top-songs?limit=25`)).data, name, 25); }
+    catch (e) { if (e.status === 404) return []; throw e; }
+  };
+  // Every act in a billing, taking turns, so a B2B is not all one side.
+  const billedSongs = async (billed) => {
+    const acts = _amActs(billed);
+    const pools = [];
+    for (const act of acts) {
+      const own = await actSongs(act);
+      if (own.length) { pools.push(own); continue; }
+      // Splitting "A x B" is our reading, so each half has to be a clear dance
+      // act: "Maho + Alzada" is not the rapper Alzada.
+      for (const part of _amJointActs(act)) pools.push(await artistSongs(part, true));
+    }
+    const out = [];
+    for (let i = 0; i < 25; i++) for (const p of pools) if (p[i]) out.push(p[i]);
+    return out;
   };
 
   const tracks = [];
@@ -422,7 +551,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   // moments — the real tracks you were there for — then fill with saved sets.
   let songsMatched = 0;
   if (opts.soundtrack) {
-    for (const ms of _collectMomentSongs()) {
+    for (const ms of momentSongs) {
       prog(`Finding ${ms.title}…`);
       const label = ms.artist ? `${ms.artist} — ${ms.title}` : ms.title;
       if (!ms.artist) { skipped.push({ name: label, kind: "song", reason: "no_artist" }); continue; }
@@ -441,8 +570,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     prog(`Finding ${a.name}…`);
     searches++;
     try {
-      const term = typeof _lookupName === "function" ? _lookupName(a.name) : a.name;
-      const pool = _amPickArtistSongs(await search(term, 25), a.name, 25);
+      const pool = await billedSongs(a.name);
       let added = 0;
       for (const s of pool) {
         if (added >= trackLimit(a.tier)) break;
@@ -451,13 +579,16 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       if (!added) skipped.push({ name: a.name, kind: "act", reason: pool.length ? "duplicates_only" : "no_match" });
     } catch (e) { searchErrors++; skipped.push({ name: a.name, kind: "act", reason: `search_fail:${e.status || "network"}` }); }
   }
-  // An unlinked act was never searched, so it is not counted as missing.
-  const missed = skipped.filter(x => x.kind === "act" && x.reason !== "unlinked").length;
+  // Missing means Apple answered and had nothing. An unlinked act was never
+  // searched, and one whose search failed is counted by itself.
+  const missed = skipped.filter(x => x.kind === "act" && x.reason === "no_match").length;
+  const unchecked = skipped.filter(x => x.kind === "act" && /^search_fail/.test(x.reason)).length;
   if (!tracks.length && !searches && skipped.length) return { ok: false, reason: "unlinked", skipped };
   if (!tracks.length) return { ok: false, reason: "no_tracks", skipped, searchFailed: searches > 0 && searchErrors === searches };
 
   prog("Creating playlist…");
   const CFG = window.FESTIVAL_CONFIG || {};
+  const setCount = `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   const dateStr = new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" });
   // The track searches above await; a DISCONNECT during them stops the write.
   if (_amStale(epoch)) return disconnected;
@@ -470,8 +601,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
         attributes: {
           name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — Plursky`,
           description: opts.soundtrack
-            ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for + ${saved.length} sets · built with Plursky · ${dateStr}`
-            : `${saved.length} sets · headliners deep · FRI→SAT→SUN · built with Plursky · ${dateStr}`,
+            ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}`
+            : `${setCount} · built with Plursky · ${dateStr}`,
         },
         relationships: { tracks: { data: tracks } },
       }),
@@ -482,8 +613,11 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   if (!res.ok) {
     let detail = "";
     try { const j = await res.json(); detail = j.errors?.[0]?.detail || j.errors?.[0]?.title || ""; } catch {}
+    // The sign-in is fine when the app says Sync Library is off: signing in
+    // again would only fail the same way.
+    if (_amNative() && _amSyncLibraryOff) return { ok: false, reason: "sync_off", status: res.status, message: detail, skipped };
     if (res.status === 401 || res.status === 403) {
-      try { localStorage.removeItem("am_user_token"); } catch {}
+      _amForgetToken(res.status);
       return { ok: false, reason: "reconnect", status: res.status, message: detail, skipped };
     }
     return { ok: false, reason: "create_fail", status: res.status, message: detail, skipped };
@@ -492,7 +626,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   try { const j = await res.json(); id = j.data?.[0]?.id || null; } catch {}
   // Library-playlist deep link — opens the Music app on iOS, web player otherwise.
   const url = id ? `https://music.apple.com/library/playlist/${id}` : null;
-  return { ok: true, service: "apple", added: tracks.length, missed, skipped, songsMatched, id, url };
+  return { ok: true, service: "apple", added: tracks.length, missed, unchecked, skipped, songsMatched, id, url };
 }
 
 // ShazamKit bridge — iOS only, auto-detects via Capacitor
@@ -1393,6 +1527,6 @@ function getDiscoveries(spotifyArtists, matched, savedIds, max = 8) {
 Object.assign(window, {
   startSpotifyAuth, ensureSpotifyProfile, getSpotifyProfileSync,
   fetchPreviewUrl,
-  connectAppleMusic, disconnectAppleMusic, createAppleMusicPlaylist, appleMusicFailureMessage, _amPickArtistSongs, _amPickMomentSong, _appleMusicConfigured, _ensureMusicKitConfigured, _amNative,
+  connectAppleMusic, disconnectAppleMusic, createAppleMusicPlaylist, appleMusicFailureMessage, _amPickArtistSongs, _amPickArtist, _amActs, _amJointActs, _amPickMomentSong, _appleMusicConfigured, _ensureMusicKitConfigured, _amNative,
   _collectMomentSongs,
 });
