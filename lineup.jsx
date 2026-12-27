@@ -642,6 +642,13 @@ function _lineupHeadliners(dayArtists) {
   }
   return { acts, billed: false };
 }
+// A day that has already happened is no place for "who to catch".
+function _lineupDayOver(day) {
+  const m = FESTIVAL_CONFIG.dayDates?.[day];
+  if (!m?.y) return false;
+  const left = _calendarDaysUntil(`${m.y}-${String(m.m + 1).padStart(2, "0")}-${String(m.d).padStart(2, "0")}`, Date.now());
+  return left != null && left < 0;
+}
 function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
   const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   const [failed, setFailed] = React.useState(false);
@@ -1679,9 +1686,14 @@ function LineupScreen({ state, setState }) {
         )}
         {viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
           const { acts, billed } = _lineupHeadliners(dayArtists);
-          if (!acts.length) return null;
+          const over = _lineupDayOver(day);
+          if (!acts.length && over) return null;
           const dayLabel = FESTIVAL_CONFIG.dayDates?.[day]?.name || DAYS.find(d => d.n === day)?.label || `Day ${day}`;
-          return <LineupHeadliners acts={acts} billed={billed} dayLabel={dayLabel} onOpen={id => setState({ ...state, artist: id })} />;
+          const onOpen = id => setState({ ...state, artist: id });
+          return <>
+            {acts.length > 0 && <LineupHeadliners acts={acts} billed={billed} dayLabel={dayLabel} onOpen={onOpen} />}
+            {!over && <LineupClimbing dayActs={dayArtists} onOpen={onOpen} />}
+          </>;
         })()}
         {gridLead && (() => {
           // v165: grid now shows only the selected day (like list mode) so

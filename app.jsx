@@ -827,6 +827,51 @@ function ToastHost() {
   );
 }
 
+// ── "Starts in 5 min" (board M35) ────────────────────────────────────────
+// While Plursky is open on the night, a saved set about to start says so on
+// whatever screen you are on. No permission needed, unlike the push reminder.
+const SET_SOON_MIN = 5;
+const _setSoonSaid = new Set();
+// The saved sets starting within SET_SOON_MIN, not said yet. Same rules as
+// scheduleReminders: the weekend you are on, and your arrival time on a split.
+function savedSetsStartingSoon(savedIds, now = Date.now()) {
+  // A 5-minute push reminder already says exactly this.
+  let pushed = [];
+  try { pushed = JSON.parse(localStorage.getItem(_REMINDERS_KEY) || "[]").filter(p => p?.leadMin === SET_SOON_MIN).map(p => p.id); } catch {}
+  return activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !_setSoonSaid.has(a.id) && !pushed.includes(a.id)).map(a => {
+    if (setTimeStatus(a) !== "confirmed") return null;
+    const w = attendWindow(a, undefined, savedIds), late = !!w?.partial;
+    const at = _artistStartMs(late ? { ...a, start: w.start } : a), min = at ? Math.ceil((at - now) / 60000) : 0;
+    return min > 0 && min <= SET_SOON_MIN ? { a, min, late } : null;
+  }).filter(Boolean);
+}
+function useSetSoonNotice(state, setState) {
+  const saved = state.saved.join(",");
+  React.useEffect(() => {
+    // Today's own card is already counting down to it.
+    if ((state.tab === "home" || state.tab === "landing") && !state.artist) return;
+    const tick = () => {
+      if (document.visibilityState === "hidden" || typeof window.plurskyToast !== "function") return;
+      const soon = savedSetsStartingSoon(saved ? saved.split(",") : []);
+      if (!soon.length) return;
+      soon.forEach(x => _setSoonSaid.add(x.a.id));
+      const { a, min, late } = soon[0], stage = STAGES.find(s => s.id === a.stage)?.name;
+      window.plurskyToast(soon.length > 1
+        ? `${soon.map(x => x.a.name).join(" and ")} start within ${Math.max(...soon.map(x => x.min))} min`
+        : `${a.name} ${late ? "is your next stop" : "starts"} in ${min} min${stage ? ` · ${stage}` : ""}`, {
+        duration: 12000, defer: true, actionLabel: soon.length > 1 ? "My plan" : "View",
+        onAction: () => soon.length > 1
+          ? setState(s => ({ ...s, tab: "home", artist: null }))
+          : setState(s => ({ ...s, artist: a.id })),
+      });
+    };
+    tick();
+    const t = setInterval(tick, 20000);
+    document.addEventListener("visibilitychange", tick);
+    return () => { clearInterval(t); document.removeEventListener("visibilitychange", tick); };
+  }, [saved, state.tab, state.artist, setState]);
+}
+
 // ── Screen links (v687) ──────────────────────────────────────────────────
 // Every screen has its own address, so Back, refresh and a copied link all
 // land where you were. The URL is written FROM state (App's effect below),
@@ -1318,6 +1363,8 @@ function App() {
     pruneAlertsKept(state.saved);
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
+
+  useSetSoonNotice(state, setState);
 
   // Read this account's cloud row once per open, before anything is pushed, so a
   // new phone or browser gets the backup instead of overwriting it.
