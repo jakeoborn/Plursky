@@ -158,5 +158,5 @@ export const headsNear = (years, year) => (years || []).filter(y => Math.abs(y -
 // a surprise slot, a ceremony, a game, a festival's own bar or area. Kept in
 // the full schedule; never sized on a bill or a tile. Exact names only, so a
 // real act (Bingo Players, Ceremony, Silent Servant) is never caught.
-const NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
+const NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|school of rock(?: .*)?|(?:the performer )?plug in (?:performer )?showcase)$/i;
 export const notAct = name => NOT_ACTS.test(String(name || "").trim());

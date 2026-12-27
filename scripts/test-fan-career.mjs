@@ -229,7 +229,7 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
   }
   {
     const nc = await import("./historical/night-closers.mjs");
-    for (const n of ["Donavan's Yard", "Bingo Players", "Special Guest: Sub Focus", "SURPRISE TBA", "Surprise (possibly X)", "The Performer Plug In Showcase", "MKE Live Groove: Friday", "Ceremony"]) ok(nc.notAct(n) === hist._histNotAct(n), `the app and the tiles disagree on whether ${n} is an act`);
+    for (const n of ["Donavan's Yard", "Bingo Players", "Special Guest: Sub Focus", "SURPRISE TBA", "Surprise (possibly X)", "The Performer Plug In Showcase", "MKE Live Groove: Friday", "School of Rock", "School of Rock AllStars", "Old School of Rock Band", "Ceremony"]) ok(nc.notAct(n) === hist._histNotAct(n), `the app and the tiles disagree on whether ${n} is an act`);
   }
   if (existsSync(D("editions/edc-las-vegas-2025.json")) && existsSync(D("history/edc-lv.json")))
     ok(hist._histBill(JSON.parse(readFileSync(D("editions/edc-las-vegas-2025.json"), "utf8")), JSON.parse(readFileSync(D("history/edc-lv.json"), "utf8"))).byNight === false, "EDC 2025, with no headline slot, says headline slots lead its bill");

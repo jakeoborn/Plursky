@@ -1070,7 +1070,7 @@ function _histClosers(edition) {
 // Lineup rows that are not acts: placeholders and festival attractions
 // ("Donavan's Yard", a bingo tent). Mirrors NOT_ACTS in
 // scripts/historical/night-closers.mjs; keep the two in step.
-const _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|(?:the performer )?plug in (?:performer )?showcase)$/i;
+const _HIST_NOT_ACTS = /^(?:(?:special |surprise )?guests?|surprise(?: set| guest| takeovers?)?|tba|tbd|opening|closing|surprise (?:tba|sunset|b2b2b)|surprise(?: guest)? \(.*\)|silent disco|special guest b2b special guest|donavan'?s yard|psychedelic friendship bingo|summerfest opening ceremonies|mke live groove(?::.*)?|the closing ritual|school of rock(?: .*)?|(?:the performer )?plug in (?:performer )?showcase)$/i;
 const _histNotAct = name => _HIST_NOT_ACTS.test(String(name || "").trim());
 // A lineup-only year has no set times to say who closed the night, so acts
 // lead by how many years within two of it gave them a headline slot at any
