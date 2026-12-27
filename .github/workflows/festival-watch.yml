@@ -62,6 +62,17 @@ jobs:
       - name: Watch self-test (no network)
         run: node scripts/festival-watch.mjs --self-test
 
+      # Headless Chrome (the runner's own) for official pages that fill their
+      # lineup in with JavaScript (a plain read of those finds no names).
+      # playwright-core goes outside the repo's own dependencies; if this step
+      # fails, the watch reads plain as before.
+      - name: Browser for pages built in JavaScript
+        continue-on-error: true
+        run: |
+          google-chrome --version
+          npm install --prefix "$RUNNER_TEMP/pw" --no-audit --no-fund playwright-core@1.60.0
+          echo "WATCH_PLAYWRIGHT=$RUNNER_TEMP/pw/node_modules/playwright-core/index.mjs" >> "$GITHUB_ENV"
+
       - name: Load the last reads (watch-state branch)
         if: github.event_name != 'pull_request'
         run: |
