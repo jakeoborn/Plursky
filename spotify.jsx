@@ -11768,9 +11768,11 @@ function RecapStart({ state, onDone }) {
           <AttendanceReview night={d.n} savedNightArtists={d.sets} />
         </section>
       ))}
-      <div style={{ marginTop: 16 }}>
-        <FieldButton data-recap-see onClick={onDone} disabled={count === 0}>See my recap</FieldButton>
-      </div>
+      {count > 0 && (
+        <div style={{ marginTop: 16 }}>
+          <FieldButton data-recap-see onClick={onDone}>See my recap</FieldButton>
+        </div>
+      )}
     </div>
   );
 }

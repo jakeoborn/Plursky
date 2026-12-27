@@ -17118,14 +17118,13 @@ function RecapStart({
   }, FESTIVAL_CONFIG.dayDates?.[d.n]?.name || `Day ${d.n}`), React.createElement(AttendanceReview, {
     night: d.n,
     savedNightArtists: d.sets
-  }))), React.createElement("div", {
+  }))), count > 0 && React.createElement("div", {
     style: {
       marginTop: 16
     }
   }, React.createElement(FieldButton, {
     "data-recap-see": true,
-    onClick: onDone,
-    disabled: count === 0
+    onClick: onDone
   }, "See my recap")));
 }
 function RecapScreen({
