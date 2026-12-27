@@ -473,9 +473,9 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   if (isPassThrough(req.url)) return;
-  // Film: the browser asks for it in byte ranges, which a cached whole file
+  // Film and audio: the browser asks for it in byte ranges, which a cached whole file
   // cannot answer. It goes straight to the network; offline, the still shows.
-  if (/\.mp4(\?|$)/.test(req.url)) return;
+  if (/\.(mp4|mp3)(\?|$)/.test(req.url)) return;
 
   // Map tiles + style + glyphs + sprites: cache-first into the dedicated
   // tile cache. Tiles for a given (z, x, y) are immutable so we never need
