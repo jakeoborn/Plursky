@@ -12050,20 +12050,23 @@ function MemoriesScreen({
   })));
 }
 function caughtSetsAsk(savedIds) {
-  var mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
-  var nowMin = toNightMin(NOW.time);
+  var now = Date.now(),
+    H = 3600000;
+  var w2 = FESTIVAL_CONFIG.weekendStartMs?.W2;
+  var past = d => !!d && typeof d.midnightUtc === "number" && now >= d.midnightUtc + 32 * H;
   var played = a => {
+    var d = artistDayDate(a);
+    if (past(d)) return true;
+    if (w2 && now < w2 && a.weekend !== "W2" && past(FESTIVAL_CONFIG.dayDates?.[a.day])) return true;
+    if (!d || now < d.midnightUtc + 8 * H) return false;
     var t = setTimingMin(a);
-    return t && t.start != null ? nowMin >= t.start : !tonightStartsAt();
+    return t && t.start != null ? toNightMin(NOW.time) >= t.start : !tonightStartsAt();
   };
-  return festivalDayNums().map(n => {
-    var night = _nightWindowFlags(n);
-    var sets = mine.filter(a => a.day === n && (night.isPast || night.isLive && played(a)));
-    return {
-      n,
-      sets
-    };
-  }).filter(d => d.sets.length > 0);
+  var mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(a => a && played(a));
+  return festivalDayNums().map(n => ({
+    n,
+    sets: mine.filter(a => a.day === n)
+  })).filter(d => d.sets.length > 0);
 }
 function AttendanceReview({
   night,

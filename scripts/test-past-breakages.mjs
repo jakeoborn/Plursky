@@ -249,6 +249,15 @@ const CASES = {
     const bare = await text(page);
     check(/sets caught/i.test(bare) && !/\b0m\b/i.test(bare), "recap: sets without times add up to 0m on dancefloors");
     await page.context().close();
+    // Between ACL's two weekends: the first weekend's sets have played, the second's have not.
+    const acl = await open("acl-2026", { now: "2026-10-05T17:00:00Z" });
+    const between = await acl.evaluate(() => {
+      const pick = w => ARTISTS.find(a => a.day === 1 && (a.weekend || "") === w);
+      const both = ARTISTS.find(a => a.day === 1 && a.weekend !== "W1" && a.weekend !== "W2");
+      return { w1: caughtSetsAsk([pick("W1").id]).length, w2: caughtSetsAsk([pick("W2").id]).length, both: caughtSetsAsk([both.id]).length };
+    });
+    check(between.w1 === 1 && between.both === 1 && between.w2 === 0, `recap: between two weekends the played sets read ${JSON.stringify(between)}`);
+    await acl.context().close();
   },
 
   async search() {

@@ -236,13 +236,22 @@ try {
     await ctx.setOffline(true);
     await p.goto(APP_URL(port), { waitUntil: 'commit', timeout: 30000 }).catch(() => {});
     const opens = await mounted(p, 8000);
+    // The next version is on the server before the signal is back: opening the app
+    // checks for an update by itself, and must not find the last one again.
+    state.fail = '/geo-maps/acl-2026.webp'; state.pictures = 0; state.version = 'v2222222222';
     await ctx.setOffline(false);
     if (name === 'control') {
       ok(swapped && !opens, 'negative control: the previous install handler swaps in an empty copy after one lost file, and the app no longer opens offline');
     } else {
       ok(!swapped && opens, `one file lost while a new version installs: the saved app still opens offline (${JSON.stringify(await held())})`);
-      state.fail = '/geo-maps/acl-2026.webp'; state.pictures = 0; state.version = 'v2222222222';
-      const took = await update();
+      // The browser's own check may have fetched the last version already and finish
+      // installing it first, so ask again until the newest one is the one running.
+      let took = false;
+      for (let i = 0; i < 4 && !took; i++) {
+        await update();
+        took = await until(p, async () => (await caches.keys()).filter(k => /^plursky-v/.test(k)).join() === 'plursky-v2222222222'
+          && (await navigator.serviceWorker.getRegistration()).active?.state === 'activated', 5000);
+      }
       const have = await held();
       ok(took && Object.keys(have).join() === 'plursky-v2222222222' && have['plursky-v2222222222'] > 300, `the next good install takes over with everything saved (${JSON.stringify(have)})`);
       ok(await p.evaluate(() => caches.match('./geo-maps/acl-2026.webp').then(Boolean)), 'a map that could not be downloaded keeps the copy already on the phone');

@@ -8161,16 +8161,23 @@ function MemoriesScreen({ state, setState }) {
 
 // The nights with saved sets that have already played, for asking "which did you
 // see?" when there are no photos to answer it. A set without a published time
-// counts once its night has opened.
+// counts once its night has opened. Dates are each act's own weekend; between two
+// weekends the clock already points at the second, so the first one's nights are
+// read from the base dates or its crowd would be told nothing had played.
 function caughtSetsAsk(savedIds) {
-  const mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
-  const nowMin = toNightMin(NOW.time);
-  const played = a => { const t = setTimingMin(a); return t && t.start != null ? nowMin >= t.start : !tonightStartsAt(); };
-  return festivalDayNums().map(n => {
-    const night = _nightWindowFlags(n);
-    const sets = mine.filter(a => a.day === n && (night.isPast || (night.isLive && played(a))));
-    return { n, sets };
-  }).filter(d => d.sets.length > 0);
+  const now = Date.now(), H = 3600000;
+  const w2 = FESTIVAL_CONFIG.weekendStartMs?.W2;
+  const past = d => !!d && typeof d.midnightUtc === "number" && now >= d.midnightUtc + 32 * H;
+  const played = a => {
+    const d = artistDayDate(a);
+    if (past(d)) return true;
+    if (w2 && now < w2 && a.weekend !== "W2" && past(FESTIVAL_CONFIG.dayDates?.[a.day])) return true;
+    if (!d || now < d.midnightUtc + 8 * H) return false;
+    const t = setTimingMin(a);
+    return t && t.start != null ? toNightMin(NOW.time) >= t.start : !tonightStartsAt();
+  };
+  const mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(a => a && played(a));
+  return festivalDayNums().map(n => ({ n, sets: mine.filter(a => a.day === n) })).filter(d => d.sets.length > 0);
 }
 
 // v137: manual attendance review — checkbox list of every saved set for a
