@@ -209,7 +209,7 @@ const LOCAL = [
   './artist-photos/tokischa.webp',
   './artist-photos/tricky.webp',
   './artist-photos/underworld.webp',
-  './artist-photos/you-uke-yuk1mat-u.webp',
+  './artist-photos/you-uk-yuk1mat-u.webp',
   './artist-photos/zedd.webp',
   './festival-art/acl-2026.webp',
   './festival-art/arc-2026.webp',
