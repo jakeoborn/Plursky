@@ -25,6 +25,8 @@ const asOf = new Date(Date.parse(`${last}T12:00:00Z`) + 864e5).toISOString().sli
 
 const careers = read('data/artists/careers.json'), facts = read('data/artists/facts.json'), index = read('data/historical/index.json');
 const data = pageData(careers, facts, index, asOf), climbs = climbData(careers, facts, index, asOf);
+// A festival still ahead links to its page where it has one.
+for (const p of data.next) for (const f of p[7]) if (existsSync(path.join(root, 'f', f[0], 'index.html'))) f.push(1);
 // One edition a line, so a change to one festival reads as one line.
 const files = [[OUT, JSON.stringify(data) + '\n'], [CLIMBS, `{\n${Object.entries(climbs).map(([id, l]) => `${JSON.stringify(id)}:${JSON.stringify(l)}`).join(',\n')}\n}\n`]];
 if (process.argv.includes('--check')) {

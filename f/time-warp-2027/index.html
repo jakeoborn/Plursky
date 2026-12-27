@@ -336,6 +336,11 @@
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
   @media (max-width:640px) { .top nav a.lnk { display:none; } .hero { padding-top:20px; } .hero .go .btn { flex:1 1 140px; padding:0 14px; } }
+  /* climbing now: an earlier slot, then a later one */
+  ul.climb { list-style:none; margin:10px 0 0; padding:0; }
+  ul.climb li { padding:10px 0; border-bottom:1px solid var(--line); font-size:17px; font-weight:600; }
+  ul.climb span { display:grid; grid-template-columns:3.6em minmax(0,1fr); color:var(--text-2); font-size:14px; font-weight:400; overflow-wrap:anywhere; }
+  ul.climb b { font-variant-numeric:tabular-nums; } ul.climb .later b { color:var(--flare); }
 </style>
 <script type="application/ld+json">
 {
@@ -652,6 +657,13 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-row bill-md"><a href="/artists/sven-vath/">Sven Väth</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/enrico-sangiuliano/">Enrico Sangiuliano</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/indira-paganotto/">Indira Paganotto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/novah/">Novah</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dennis-cruz/">Dennis Cruz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/funk-tribu/">Funk Tribu</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sama-abdulhadi/">SAMA&#39; ABDULHADI</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/whomadewho/">WhoMadeWho (Hybrid DJ Set)</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/josh-baker/">Josh Baker</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/ahmed-spins/">Ahmed Spins</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/seebase/">SEEBASE</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/biia/">BIIA</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 17 acts more in the full lineup</a></p>
     <p class="note">Sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="climbing" aria-labelledby="climbing-h">
+    <h2 id="climbing-h">Climbing now</h2>
+    <p class="note">Newer artists on this lineup whose slots have been getting later. A pattern in past set times, not a prediction. <a href="/first/#next">See everyone climbing</a></p>
+    <ul class="climb">
+      <li><a href="/artists/josh-baker/">Josh Baker</a><span><b>16:00</b> 3rd of 11 sets on APEX, Creamfields 2025</span><span class="later"><b>22:30</b> Last set on neonGARDEN, EDC Orlando 2026</span></li>
+    </ul>
   </section>
   <section class="photos" aria-labelledby="photos-h">
     <h2 id="photos-h">Photos from Time Warp Germany</h2>

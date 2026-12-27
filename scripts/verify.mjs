@@ -3260,6 +3260,17 @@ for (const [script, label] of [
     fail(`festival gallery failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// Climbing now: the right acts on the right upcoming /f/ pages, none on ended ones.
+{
+  console.log("▸ Climbing now — each act on every upcoming festival it is billed at");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-climbing-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`climbing now failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Insider guides: the Listen button on /f/ pages plays, and a stale guide hides.
 {
   console.log("▸ Insider guides — Listen plays the recording, words on the page, stale guides hide");

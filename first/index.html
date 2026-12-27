@@ -31,7 +31,7 @@
 </style>
 <link rel="stylesheet" href="/night.css">
 <style>
-  .hero { padding-bottom:210px; } @media (min-width:760px) { .hero { min-height:480px; } }
+  .hero { padding-bottom:160px; } @media (min-width:760px) { .hero { min-height:480px; } }
   /* This scene is a tall picture, so on a phone it fills the width. */
   @media (max-width:759px) { .hero { background:linear-gradient(180deg,#0B1420,rgba(11,20,32,.72) 45%,rgba(11,20,32,.1) 75%,var(--paper)), var(--scene) 50% 100% / cover no-repeat #0B1420; } }
   section { padding:8px 0 40px; scroll-margin-top:8px; } h2 { margin:28px 0 6px; } h2 + .note { margin:0 0 16px; }
@@ -41,6 +41,7 @@
   .tn { grid-column:1 / -1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:0; } .tn div { min-width:0; }
   .tn dt { font-size:13px; color:var(--text-2); } .tn dd { margin:0; } .tn .t { font:800 clamp(24px,7vw,34px)/1.15 var(--f-title); letter-spacing:-.03em; font-variant-numeric:tabular-nums; color:var(--text-2); white-space:nowrap; }
   .tn .now .t { color:var(--flare); } .tn .w { font-size:14px; line-height:1.4; overflow-wrap:anywhere; } .find .since { grid-column:1 / -1; margin:10px 0 0; font-size:14px; color:var(--text-2); }
+  .tabs { display:flex; border:1px solid rgba(242,243,235,.4); border-radius:4px; max-width:360px; } .tabs button { flex:1; min-height:44px; padding:0; border:0; border-radius:3px; background:none; font-weight:600; } .tabs button[aria-pressed="true"] { background:var(--signal); color:#152624; } .tabs + h2 { margin-top:22px; }
   .drop[aria-pressed="true"] { color:var(--signal); text-decoration:none; }
   .drop { align-self:start; min-height:44px; padding:0 0 0 8px; border:0; background:none; color:var(--text-2); font-size:14px; text-decoration:underline; text-underline-offset:3px; }
   .search { display:block; width:100%; min-height:50px; padding:0 14px; font:400 16px/1.2 var(--f-ui); color:var(--ink); background:var(--paper-2); border:1px solid rgba(242,243,235,.4); border-radius:4px; -webkit-appearance:none; appearance:none; } .search::placeholder { color:var(--text-3); opacity:1; }
@@ -56,7 +57,7 @@
   .share { display:grid; gap:22px; align-items:start; } .share img { display:block; width:min(100%,300px); height:auto; border-radius:6px; } .share h3 { margin:0 0 6px; font-size:26px; }
   @media (min-width:760px) { .out { display:grid; grid-template-columns:minmax(0,1fr) 300px; column-gap:56px; align-items:start; } .out .share { position:sticky; top:20px; } }
   @media (max-width:759px) { .share { margin-top:30px; } }
-  .how p { max-width:62ch; } footer { border-top:1px solid var(--line); padding:22px 0 40px; font-size:14px; color:var(--text-2); }
+  .how p { max-width:62ch; } .how summary { display:flex; align-items:center; min-height:60px; list-style:none; cursor:pointer; } .how summary::-webkit-details-marker { display:none; } .how summary h2 { margin:0; } .how summary::after { content:"+"; margin-left:auto; width:16px; text-align:center; color:var(--text-2); font-size:24px; } .how details[open] summary::after { content:"\2212"; } footer { border-top:1px solid var(--line); padding:22px 0 40px; font-size:14px; color:var(--text-2); }
   @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
 </style>
 </head>
@@ -70,8 +71,9 @@
 <div class="wrap">
   <noscript><p>This page needs JavaScript to look through your festivals. You can still read every set time in <a href="/past/">past festivals</a>.</p></noscript>
   <section id="blew" aria-labelledby="blew-h" hidden>
+    <div class="tabs" role="group" aria-label="Which artists"><button id="tab-ups" type="button" aria-pressed="true">Blew up</button><button id="tab-next" type="button" aria-pressed="false">Climbing now</button></div>
     <h2 id="blew-h">Before they blew up</h2>
-    <p class="note">Small slots, then the last set on a big stage. Were you there?</p>
+    <p class="note" id="blew-n">Small slots, then the last set on a big stage. Were you there?</p>
     <div id="ups"></div><button class="btn ghost wide" id="ups-all" type="button"></button>
   </section>
   <section id="pick" aria-labelledby="pick-h" hidden>
@@ -90,10 +92,12 @@
   </section>
   <section id="theirs" hidden><button class="btn primary wide" id="mine" type="button">Now find yours</button></section>
   <section class="how" id="how" aria-labelledby="how-h">
-    <h2 id="how-h">How we count</h2>
+    <details id="how-d"><summary><h2 id="how-h">How we count</h2></summary>
     <p>An artist counts as early if it was one of their first four festivals on Plursky's records and they were in the first 60% of that stage's sets. They also had to play at least eight more festivals, and later get the last or next to last set on one of the stronger stages of the day, meaning the half whose artists play the most festivals. We leave out artists whose first known release was more than six years earlier.</p>
     <p>"Before they blew up" is stricter: a set in the first third of the stage's night, no more than four years after a first known release, and later the last set on one of those stronger stages, starting at least three hours further into the night. The biggest climbs come first, with up to three from one festival.</p>
+    <p id="odds" hidden></p>
     <p>The times come from <a href="/past/">past festival timetables</a>, which start in 2010 and don't cover every festival. A timetable can't tell us which sets you watched, so remove any you missed. Your picks stay in this browser unless you share them.</p>
+    </details>
   </section>
 </div>
 </main>

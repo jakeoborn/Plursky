@@ -336,6 +336,11 @@
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
   @media (max-width:640px) { .top nav a.lnk { display:none; } .hero { padding-top:20px; } .hero .go .btn { flex:1 1 140px; padding:0 14px; } }
+  /* climbing now: an earlier slot, then a later one */
+  ul.climb { list-style:none; margin:10px 0 0; padding:0; }
+  ul.climb li { padding:10px 0; border-bottom:1px solid var(--line); font-size:17px; font-weight:600; }
+  ul.climb span { display:grid; grid-template-columns:3.6em minmax(0,1fr); color:var(--text-2); font-size:14px; font-weight:400; overflow-wrap:anywhere; }
+  ul.climb b { font-variant-numeric:tabular-nums; } ul.climb .later b { color:var(--flare); }
   /* the insider's guide: play button, progress, the words */
   section.guide .player { display:flex; align-items:center; gap:16px; margin:14px 0 0; padding:14px 16px; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:8px; }
   section.guide .player[hidden] { display:none; }
@@ -1366,6 +1371,16 @@ two.parentNode.insertBefore(twenty, two);
     <p class="bill-row bill-md"><a href="/artists/slander/">SLANDER</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/illenium/">Illenium</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/sub-zero-project/">Sub Zero Project</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/don-diablo/">Don Diablo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/brennan-heart/">Brennan Heart</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jessica-audiffred/">Jessica Audiffred</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kayzo/">Kayzo</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/lost-frequencies/">Lost Frequencie (Sunset Set)</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/wooli/">Wooli</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/galantis/">Galantis</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/laidback-luke/">Laidback Luke</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 157 acts more in the full lineup</a></p>
     <p class="note">Acts that headlined festivals on Plursky within two years of 2027 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
+  </section>
+  <section class="climbing" aria-labelledby="climbing-h">
+    <h2 id="climbing-h">Climbing now</h2>
+    <p class="note">Newer artists on this lineup whose slots have been getting later. A pattern in past set times, not a prediction. <a href="/first/#next">See everyone climbing</a></p>
+    <ul class="climb">
+      <li><a href="/artists/linska/">Linska</a><span><b>19:00</b> First set on Stereo Bloom, EDC Las Vegas 2025</span><span class="later"><b>20:00</b> Next to last set on Woogie, Lightning in a Bottle 2026</span></li>
+      <li><a href="/artists/laszewo/">Laszewo</a><span><b>16:25</b> 4th of 10 sets on circuitGROUNDS, EDC Orlando 2025</span><span class="later"><b>01:30</b> Next to last set on Tripolee, Electric Forest 2026</span></li>
+      <li><a href="/artists/capochino/">Capochino</a><span><b>16:00</b> First set on MAD HATTER'S CASTLE, Beyond Wonderland SoCal 2025</span><span class="later"><b>17:40</b> 4th of 9 sets on Dubbi Stage, Ubbi Dubbi 2026</span></li>
+      <li><a href="/artists/jackie-hollander/">Jackie Hollander</a><span><b>12:00</b> First set on SOMA, Outside Lands 2024</span><span class="later"><b>21:00</b> 5th of 8 sets on Disco Rodeo, Lights All Night 2025</span></li>
+    </ul>
   </section>
   <section class="photos" aria-labelledby="photos-h">
     <h2 id="photos-h">Photos from EDC Mexico</h2>
