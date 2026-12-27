@@ -504,6 +504,9 @@ function _HistSawFirst({ editions, mine }) {
   );
 }
 
+// The years someone opened or closed, kept while the app runs: Back from an
+// edition returns to the list as they left it.
+let _histYearsFlipped = new Set();
 function _HistLibrary({ state, setState }) {
   const [res, retry] = useHistorical("index.json");
   const editions = React.useMemo(() => (res.status === "ready" ? _histListedEditions(res.data) : []), [res]);
@@ -538,7 +541,14 @@ function _HistLibrary({ state, setState }) {
   const week = React.useMemo(() => _histThisWeek(editions), [editions]);
   const scanNative = typeof onbScanAvailable === "function" && onbScanAvailable();
   const open = id => setState(s => ({ ...s, pastEdition: id }));
+  // One year open at a time to start (the newest), so the archive is a short
+  // page. A search opens every year it finds; the year jump opens its year.
+  const [flipped, setFlipped] = React.useState(() => _histYearsFlipped);
+  React.useEffect(() => { _histYearsFlipped = flipped; }, [flipped]);
+  const isOpen = y => !!query || (y === allYears[0]) !== flipped.has(y);
+  const toggle = y => setFlipped(s => { const n = new Set(s); if (n.has(y)) n.delete(y); else n.add(y); return n; });
   const jump = y => {
+    if (!isOpen(y)) toggle(y);
     const el = document.getElementById(`hist-y-${y}`);
     if (!el) return;
     // Clear the sticky search bar, however tall it wraps on a narrow screen.
@@ -568,9 +578,8 @@ function _HistLibrary({ state, setState }) {
                 <div className="np-stamp" aria-hidden="true">Every<br />source<br />named</div>
               </div>
               <div className="hist-titlebox">
-                <div className="hist-year hist-libyear" aria-hidden="true">{first ? `’${String(first).slice(2)}` : "’10"}</div>
                 <h1 className="hist-fname hist-libname">Past festivals</h1>
-                <p className="hist-libintro">Every lineup and set time we could find, from festival pages, fan-made timetables and articles, with each year's source named inside it. Read-only; nothing here changes your plan.</p>
+                <p className="hist-libintro">Every lineup and set time we could find. Each year names its source.</p>
               </div>
               {res.status === "ready" && (
                 <dl className="hist-stats" data-library-stats>
@@ -612,6 +621,7 @@ function _HistLibrary({ state, setState }) {
                   {week.map(e => (
                     <button key={e.id} type="button" className="hist-ticket" data-week-edition={e.id}
                       aria-label={`This week in ${e.year}: ${e.festivalName}`} onClick={() => open(e.id)}>
+                      <_HistPhoto series={e.festivalId} year={e.year} />
                       <span className="hist-ticket-y">{e.year}</span>
                       <span className="hist-ticket-n">{e.festivalName}</span>
                       <span className="np-mono">{_histShortRange(e.days)}</span>
@@ -645,16 +655,18 @@ function _HistLibrary({ state, setState }) {
                     return (
                       <section key={y} id={`hist-y-${y}`} className="hist-ysec" aria-labelledby={`hist-yh-${y}`}>
                         <div className="hist-yh">
-                          <h2 id={`hist-yh-${y}`}>{y}</h2>
+                          <h2 id={`hist-yh-${y}`}><button type="button" data-year-toggle={y} aria-expanded={isOpen(y)} aria-controls={`hist-g-${y}`} onClick={() => toggle(y)}>{y}</button></h2>
                           <span className="np-mono">{row.length} {row.length === 1 ? "festival" : "festivals"}{y === 2020 ? " · the year most were canceled" : ""}</span>
+                          <i aria-hidden="true">{isOpen(y) ? "−" : "+"}</i>
                         </div>
-                        <div className="hist-grid">
+                        <div className="hist-grid" id={`hist-g-${y}`} hidden={!isOpen(y)}>
                           {row.map(e => {
                             const lineupOnly = e.completeness === "lineup_only";
                             return (
                               <button key={e.id} type="button" className={`hist-tile${mine.has(e.id) ? " is-mine" : ""}`} data-library-edition={e.id}
                                 aria-label={`${e.festivalName} ${e.year}, ${lineupOnly ? "lineup only" : "set times"}${e.top && e.top.length ? `, with ${e.top.join(", ")}` : ""}${mine.has(e.id) ? ", you were here" : ""}`}
                                 onClick={() => open(e.id)}>
+                                <_HistPhoto series={e.festivalId} year={e.year} />
                                 <span className="hist-tile-top np-mono"><span>{_histShortRange(e.days)}</span><i aria-hidden="true">{lineupOnly ? "□" : "■"}</i></span>
                                 <span className="hist-tile-name">{e.festivalName}</span>
                                 {e.top && e.top.length > 0 && (
@@ -675,6 +687,7 @@ function _HistLibrary({ state, setState }) {
                 </div>
               </>
             )}
+            <PhotoCreditLink style={{ paddingTop: 20 }} />
           </div>
         </ScrollBody>
       </div>
@@ -1063,6 +1076,15 @@ function _histBill(edition, hist, lineupOnly, year) {
   return { xl: top.slice(0, 3), l: top.slice(3, 9), m: top.slice(9, 21), more: edition.artists.length - top.length, most, byNight: ranked.some(x => x.head), byHeads: ranked.some(x => x.h > 0) };
 }
 
+// A festival's picture behind or above its card. Decoration: the card's own
+// words name the festival. A photo that cannot load leaves the card plain.
+function _HistPhoto({ series, year }) {
+  const pic = React.useMemo(() => (typeof festivalPhotoFor === "function" ? festivalPhotoFor(series, year) : null), [series, year]);
+  const [failed, setFailed] = React.useState(false);
+  if (!pic || failed) return null;
+  return <span className="hist-pic" aria-hidden="true"><img src={pic.src} alt="" loading="lazy" decoding="async" onError={() => setFailed(true)} /></span>;
+}
+
 function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
   const lineupOnly = meta.completeness === "lineup_only";
   const order = [...years].sort((a, b) => a.year - b.year);
@@ -1076,8 +1098,13 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
   const bill = _histBill(edition, hist, lineupOnly, meta.year);
   const name = a => a.name;
   const barcode = typeof npBarcode === "function" ? npBarcode(meta.id) : undefined;
+  const pic = festivalPhotoFor(meta.festivalId, meta.year);
+  const [picFailed, setPicFailed] = React.useState(false);
+  const shown = pic && !picFailed ? pic : null;
   return (
     <div className="np-poster hist-cover" data-edition-cover={meta.id}>
+      <div className={shown ? "hist-hero media-scope" : undefined}>
+      {shown && <img className="hist-hero-img" src={shown.src} alt="" decoding="async" onError={() => setPicFailed(true)} />}
       <div className="np-meta">
         <div>
           <div className="np-mono">Plursky archive</div>
@@ -1089,6 +1116,9 @@ function _HistCover({ meta, edition, hist, years, go, archiveSize }) {
         <div className="hist-year" aria-hidden="true">{meta.year}</div>
         <h1 className="hist-fname">{meta.festivalName}<span className="hist-sr"> {meta.year}</span></h1>
         {range && <div className="np-mono-m hist-dates">{range}</div>}
+        {/* The year is printed across the picture, so say when it is not that year's. */}
+        {shown && <div className="hist-hero-note" data-cover-photo-year={shown.year || ""}>{shown.year === meta.year ? `Photo from ${meta.year}` : shown.year ? `Photo from ${shown.year}` : "Festival photo, year not given"}</div>}
+      </div>
       </div>
       <dl className="hist-stats" data-edition-stats>
         {stats.map(([v, l]) => (
@@ -1411,6 +1441,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
             <div style={{ padding: "8px 20px 0" }}>
               {res.status !== "ready" ? <_HistStatus res={res} retry={retry} what={meta.name} /> : <>{noteBlock}{body}</>}
             </div>
+            <PhotoCreditLink style={{ paddingTop: 20 }} />
           </div>
         </ScrollBody>
         {about && e && <_HistProvenance edition={e} onClose={() => setAbout(false)} />}

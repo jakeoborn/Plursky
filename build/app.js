@@ -919,7 +919,9 @@ function SearchModal({
     label: name,
     q: name.toLowerCase()
   }))];
+  var faces = React.useMemo(() => _onbHeadliners(6, a => !!getPermanentArtistImage(a.name)), []);
   return React.createElement("div", {
+    "data-search": true,
     style: {
       position: "fixed",
       inset: 0,
@@ -1064,23 +1066,20 @@ function SearchModal({
       },
       style: {
         display: "flex",
-        gap: 10,
-        padding: "8px 0",
+        gap: 12,
+        padding: "9px 0",
         width: "100%",
+        minHeight: 60,
+        border: "none",
         borderBottom: "1px solid var(--line)",
         background: "transparent",
         cursor: "pointer",
         textAlign: "left",
         alignItems: "center"
       }
-    }, React.createElement("span", {
-      style: {
-        width: 6,
-        height: 6,
-        borderRadius: 6,
-        background: "var(--text-3)",
-        flexShrink: 0
-      }
+    }, React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 42
     }), React.createElement("div", {
       style: {
         flex: 1,
@@ -1116,7 +1115,30 @@ function SearchModal({
       padding: "8px 0",
       textAlign: "center"
     }
-  }, "+", saved.length - 6, " MORE"))) : results.length === 0 ? React.createElement("div", {
+  }, "+", saved.length - 6, " MORE")), faces.length >= 3 && React.createElement("section", {
+    "data-search-faces": true,
+    "aria-labelledby": "search-faces-h",
+    style: {
+      marginTop: saved.length ? 22 : 0
+    }
+  }, React.createElement("h2", {
+    id: "search-faces-h",
+    className: "duo-title",
+    style: {
+      margin: "0 0 10px",
+      fontSize: 20
+    }
+  }, "Big names here"), React.createElement("div", {
+    className: "vx-grid3"
+  }, faces.slice(0, faces.length - faces.length % 3).map(a => React.createElement(VxFaceTile, {
+    key: a.id,
+    name: a.name,
+    sub: a.genre,
+    onClick: () => {
+      onSelectArtist(a.id);
+      onClose();
+    }
+  }))))) : results.length === 0 ? React.createElement("div", {
     style: {
       padding: 48,
       textAlign: "center"
@@ -1161,7 +1183,7 @@ function SearchModal({
       },
       style: {
         display: "flex",
-        gap: 10,
+        gap: 12,
         padding: "10px 16px",
         width: "100%",
         background: "transparent",
@@ -1172,14 +1194,12 @@ function SearchModal({
         borderBottom: "1px solid var(--line)",
         animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined
       }
-    }, React.createElement("div", {
-      style: {
-        width: 4,
-        alignSelf: "stretch",
-        background: "var(--line-2)",
-        borderRadius: 3,
-        flexShrink: 0
-      }
+    }, ri < 40 ? React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 44
+    }) : React.createElement(_ArtFace, {
+      name: a.name,
+      size: 44
     }), React.createElement("div", {
       style: {
         flex: 1,
@@ -1266,7 +1286,7 @@ function SearchModal({
     }, React.createElement("path", {
       d: "M9 18 L15 12 L9 6"
     })));
-  }))));
+  })), React.createElement(PhotoCreditLink, null)));
 }
 var TOAST_LAYER_Z = 10100;
 var TOAST_ERROR_MS = 6000;

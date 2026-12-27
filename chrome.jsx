@@ -1114,6 +1114,19 @@ function DuoFace({ name, size, ring = "", style, className = "", tone = /** @typ
     </span>
   );
 }
+// A photo tile with the act's name on it. Only a reviewed ledger photo may
+// carry words (Spotify's terms keep text off its pictures), so an act without
+// one gets no tile; callers filter with getPermanentArtistImage.
+function VxFaceTile({ name, sub = "", onClick, big = false, ...rest }) {
+  const rec = getPermanentArtistImage(name);
+  const [failed, setFailed] = React.useState(false);
+  return (
+    <button type="button" className={`vx-tile vx-face${big ? " vx-big" : ""}`} onClick={onClick} {...rest}>
+      {rec && !failed && <span className="vx-media" aria-hidden="true"><img src={rec.url} alt="" loading="lazy" decoding="async" style={artistFaceStyle(rec)} onError={() => setFailed(true)} /></span>}
+      <span className="vx-text"><b className="duo-name">{name}</b>{sub && <span>{sub}</span>}</span>
+    </button>
+  );
+}
 // A pair's layout lives in CSS (.duo-avp / .duo-avp-a / .duo-avp-b with --av as the slot):
 // the board overlaps the two faces in one slot; the print sets them side by side, whole.
 function DuoAvatar({ name, size = 40, ring = "", tone = /** @type {string|null} */ (null) }) {

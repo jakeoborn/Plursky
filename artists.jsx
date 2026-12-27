@@ -137,18 +137,39 @@ function ArtistsDirectoryScreen({ state, setState }) {
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
       if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || (old.has(s) && _artFold(old.get(s)).includes(fq)))) return false;
       return true;
-    }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
+    }).sort((x, y) => +(_artLetter(x) === "#") - +(_artLetter(y) === "#") || _artFold(x.n).localeCompare(_artFold(y.n)));   // numbers and symbols after Z
   }, [data, q, playing, fest, today, year]);
+
+  // The acts on the most lineups this year, with a reviewed photo. Early in a
+  // year with too few lineups out, last year's.
+  const lead = React.useMemo(() => {
+    if (!data) return null;
+    for (const y of [year, String(+year - 1)]) {
+      const acts = [];
+      for (const a of data.artists) {
+        if (a.pending) continue;
+        const at = new Set(a.b.filter(b => ((b[1] || "").slice(0, 4) || String(data.festivals[b[0]].year || "")) === y).map(b => b[0]));
+        if (at.size > 2) acts.push({ a, n: at.size });
+      }
+      acts.sort((p, r) => r.n - p.n || p.a.n.localeCompare(r.a.n));
+      const top = [];
+      for (const x of acts) { if (getPermanentArtistImage(x.a.n)) top.push(x); if (top.length === 6) break; }
+      if (top.length === 6) return { year: y, top };
+    }
+    return null;
+  }, [data, year]);
+  const browsing = !q.trim() && !playing && fest === "";
 
   const items = React.useMemo(() => {
     const out = []; let cur = null;
+    if (browsing && lead) out.push({ t: "f", key: "f:lead", lead });
     for (const a of list) {
       const L = _artLetter(a);
       if (L !== cur) { cur = L; out.push({ t: "h", key: `h:${L}`, letter: L }); }
       out.push({ t: "r", key: a.k, a });
     }
     return out;
-  }, [list]);
+  }, [list, browsing, lead]);
 
   const back = () => { if (window._popNav) window._popNav(); else setState(s => ({ ...s, tab: "me" })); };
   const openBilling = (b) => { _artOpenBilling(fests[b[0]], b[7], setState); setOpen(null); };
@@ -189,7 +210,7 @@ function ArtistsDirectoryScreen({ state, setState }) {
   );
 }
 
-const _ART_EST = { h: 40, r: 72 };
+const _ART_EST = { h: 40, r: 72, f: 400 };
 function _ArtistsWindow({ items, fests, today, onOpen }) {
   const scRef = React.useRef(null);
   const heights = React.useRef(new Map());
@@ -254,6 +275,15 @@ function _ArtistsWindow({ items, fests, today, onOpen }) {
           {items.slice(lo, hi).map((it, j) => {
             const i = lo + j;
             const pos = { position: "absolute", top: offsets[i], left: 0, right: 0 };
+            if (it.t === "f") return (
+              <section key={it.key} data-dir-item={it.key} data-dir-index={i} data-artists-lead aria-labelledby="art-lead-h"
+                style={{ ...pos, padding: "8px 36px 16px 20px", boxSizing: "border-box" }}>
+                <h2 id="art-lead-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 22 }}>Most booked in {it.lead.year}</h2>
+                <div className="vx-mosaic">
+                  {it.lead.top.map(({ a, n }, k) => <VxFaceTile key={a.k} big={k === 0} name={a.n} sub={`${n} lineups`} onClick={() => onOpen(a)} />)}
+                </div>
+              </section>
+            );
             if (it.t === "h") return (
               <h2 key={it.key} data-dir-item={it.key} data-dir-index={i} data-dir-letter={it.letter} className="duo-sect"
                 style={{ ...pos, margin: 0, padding: "16px 40px 6px 20px", boxSizing: "border-box" }}>{it.letter}</h2>
