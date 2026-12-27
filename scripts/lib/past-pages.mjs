@@ -24,3 +24,8 @@ export function pastPageIds(root, regIds) {
   _cache.set(root, out);
   return out;
 }
+
+// The short name people type for a festival, where the full name does not
+// contain it ("dwp 2015 lineup" was the most common search that reached a /past/
+// page, and none of them said DWP). Only names in wide use.
+export const SHORT_NAMES = { dwp: 'DWP', acl: 'ACL', 'governors-ball': 'Gov Ball', lollapalooza: 'Lolla', 'lights-all-night': 'LAN', 'lightning-in-a-bottle': 'LIB' };

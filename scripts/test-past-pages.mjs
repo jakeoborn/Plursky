@@ -20,6 +20,8 @@ const ROOT = process.cwd();
 const H = p => JSON.parse(readFileSync(join(ROOT, 'data/historical', p), 'utf8'));
 const idx = H('index.json').editions;
 const want = pastPageIds(ROOT);
+const SHORT = { dwp: 'DWP', acl: 'ACL', 'governors-ball': 'Gov Ball', lollapalooza: 'Lolla', 'lights-all-night': 'LAN', 'lightning-in-a-bottle': 'LIB' };
+const UNTRUSTED = { 'boom-festival-2010': 'noon', 'beyond-wonderland-socal-2023': 'kaku' };
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; if (failed <= 30) console.log(`  ✗  ${msg}`); } return ok; };
 const unesc = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
@@ -37,7 +39,17 @@ function problems(row, html) {
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   if (!html.includes(`<link rel="canonical" href="https://plursky.com/past/${row.id}/">`)) out.push('canonical');
   if (!html.includes(`<h1>${esc(name)}</h1>`)) out.push('h1');
-  if (!html.includes(`<title>${esc(name)} `)) out.push('title');
+  // The title names the festival and year, with the short name people search for where there is one.
+  const short = SHORT[row.festivalId];
+  if (!html.includes(`<title>${esc(short ? `${row.festivalName} (${short}) ${row.year}` : name)} `)) out.push('title');
+  // "N of the M acts are on the 2014 bill too": counted here from both editions.
+  for (const [, n, of, year] of html.matchAll(/<p class="shared"><strong>(\d+) of the (\d+) acts?<\/strong>[^\n]*?>(\d{4}) bill<\/a>/g)) {
+    const other = idx.find(e => e.festivalId === row.festivalId && e.year === +year);
+    const keys = e => new Set(H(`editions/${e.id}.json`).artists.flatMap(a => a.performers || []).filter(k => UNTRUSTED[e.id] !== k));
+    const mine = keys(row), theirs = other ? keys(other) : new Set();
+    const both = ed.artists.filter(a => (a.performers || []).some(k => mine.has(k) && theirs.has(k))).length;
+    if (+n !== both || +of !== ed.artists.length) out.push(`says ${n} of ${of} acts are on the ${year} bill, the editions say ${both} of ${ed.artists.length}`);
+  }
   if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
   const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
   if (row.unofficialSource && !intro.includes(esc(row.unofficialSource.name))) out.push(`intro does not name the source ${row.unofficialSource.name}`);
@@ -144,6 +156,9 @@ if (sample) {
     ['no app link', h => h.replaceAll(`href="/?tab=past&amp;edition=${row.id}"`, 'href="/"')],
   ];
   for (const [what, mut] of MUTANTS) check(problems(row, mut(html)).length > 0, `mutation not caught: ${what}`);
+  const dwp = byId.get('dwp-2015'), dh = readFileSync(join(ROOT, 'past/dwp-2015/index.html'), 'utf8');
+  check(problems(dwp, dh.replace(/<strong>(\d+) of the/, (m, n) => `<strong>${+n + 1} of the`)).length > 0, 'mutation not caught: a wrong count of shared acts');
+  check(problems(dwp, dh.replace(' (DWP) 2015 ', ' 2015 ')).length > 0, 'mutation not caught: a title without the short name');
 } else check(false, 'no unofficial timed edition to mutate');
 { // Every report a note rests on is linked on its page.
   let n = 0;
