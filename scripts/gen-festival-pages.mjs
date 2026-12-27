@@ -725,7 +725,7 @@ function ticketsSection(entry, isPast) {
   return `
   <section aria-labelledby="tickets-h">
     <h2 id="tickets-h">Resale tickets</h2>
-    <p>Sold out, or missed the sale? <a href="${esc(href)}" rel="sponsored noopener">Find resale tickets for ${esc(name)} on StubHub</a>. Resale prices are set by sellers and may be above face value. Plursky earns a commission if you buy through this link, at no extra cost to you.</p>
+    <p>Sold out, or missed the sale? <a href="${esc(href)}" rel="sponsored noopener" data-plk-ticket="resale">Find resale tickets for ${esc(name)} on StubHub</a>. Resale prices are set by sellers and may be above face value. Plursky earns a commission if you buy through this link, at no extra cost to you.</p>
   </section>`;
 }
 
@@ -868,8 +868,8 @@ const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); retu
 // looked", never as if they were today's. Nothing when there is none.
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
-  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener">Sold out</a> when we looked</span>`
-  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))} when we looked, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">ticket page</a></span>`;
+  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener" data-plk-ticket="official">Sold out</a> when we looked</span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))} when we looked, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener" data-plk-ticket="official">ticket page</a></span>`;
 // A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
@@ -886,7 +886,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
       ? `<a href="${esc(officialTimes.url)}" rel="noopener">Official set times</a> <span class="sub">Not yet on Plursky</span>`
       : 'Not on Plursky yet'],
     has('map-h') && ['Map', `<a href="#map-h">${plate ? "Plursky's site plate" : "The festival's map"}</a>`],
-    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>${offerLine(offer)}`],
+    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener" data-plk-ticket="official">Official tickets</a>${offerLine(offer)}`],
     facts?.age && ['Ages', `<a href="${esc(facts.age.url)}" rel="noopener">${esc(facts.age.min)}</a>${facts.age.note ? ` <span class="sub">${esc(facts.age.note)}</span>` : ''}${facts.age.alcohol ? ` <span class="sub">${esc(facts.age.alcohol)} to drink</span>` : ''}${factYear(facts.age, cfg)}`],
     facts?.camping && ['Camping', `<a href="${esc(facts.camping.url)}" rel="noopener">${facts.camping.onsite ? 'On site' : 'No camping on site'}</a>${factYear(facts.camping, cfg)}`],
     editions.length && ['Past years', `<a href="#past-h">${yearsN(editions.length)} on Plursky</a>`],
@@ -1299,7 +1299,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
     // The site's read date is shown like every other row's, so the stamp's
     // date (the newest read) is always one a reader can find in this list.
     site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a></li>`,
-    ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener">${esc(ticketsUrl)}</a> (official)</li>`,
+    ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener" data-plk-ticket="official">${esc(ticketsUrl)}</a> (official)</li>`,
     // The lineup's own source. Lineup-only festivals had NO source line at all
     // (III Points listed 218 acts citing nothing); a festival whose set times
     // came from the same page is already cited by the Set times row.
@@ -1660,7 +1660,7 @@ ${stayScript(isPast)}</head>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
-${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
+${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets</a>` : ''}</p>
    </div>
   </div>
  </div>
@@ -1758,7 +1758,7 @@ const drift = [];
 // so it is normalised by the same rule and for the same reason.
 //
 // The homepage, terms and privacy rows are different: their fingerprints are
-// of committed files only (index.html, about.html, terms.html, privacy.html), with no
+// of committed files only (index.html, first/index.html, about.html, terms.html, privacy.html), with no
 // calendar input, so only a commit can move them. --check holds those rows'
 // ledger entries AND their sitemap <lastmod> to the committed values (see
 // COMMIT_ROWS, after the sitemap is built). Before that, a cache-bust in
@@ -2089,6 +2089,7 @@ const urls = [
   // qualifies; its ledger row is kept so its date survives the wait.
   ...REG.filter(f => pageIndexable(f, DS[f.config.id]))
     .map(f => ({ loc: `${ORIGIN}/f/${f.config.id}/`, pri: '0.8', lastmod: festivalLastmod.get(f.config.id) })),
+  { loc: `${ORIGIN}/first/`, pri: '0.7', lastmod: lastmodFor(`${ORIGIN}/first/`, fileFp('first/index.html')) },
   { loc: `${ORIGIN}/about.html`, pri: '0.4', lastmod: lastmodFor(`${ORIGIN}/about.html`, fileFp('about.html')) },
   { loc: `${ORIGIN}/terms.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/terms.html`, fileFp('terms.html')) },
   { loc: `${ORIGIN}/privacy.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/privacy.html`, fileFp('privacy.html')) },
@@ -2134,6 +2135,7 @@ ${live.map(line).join('\n')}
 - [All festivals](${ORIGIN}/welcome/): upcoming festivals and their past years
 - [Festival artists](${ORIGIN}/artists/): one page per artist, with the festivals they play
 - [Festival genres](${ORIGIN}/genres/): artists grouped by genre
+- [Who did you see first?](${ORIGIN}/first/): pick the festivals you went to and see which artists played them early, before they closed the stage
 - [Past festivals](${ORIGIN}/past/): earlier years of each festival, with the lineup, set times where published, and the source
 
 ## Optional
@@ -2149,7 +2151,7 @@ ${live.map(line).join('\n')}
 // gen-welcome-page.mjs puts no "today" in the file, so only a commit moves it.
 // Without it, running this script BEFORE gen-welcome-page left the welcome row
 // fingerprinting the old page, and plain --check passed anyway (#563).
-const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/about.html`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
+const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/first/`, `${ORIGIN}/about.html`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
 if (CHECK && !CHECK_STRICT) {
   const committed = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
   const published = {};

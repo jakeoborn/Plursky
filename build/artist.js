@@ -3330,6 +3330,7 @@ function _ArtistScreenBody({
   }, ev.location, ev.time ? ` · ${typeof fmt12 === "function" ? fmt12(ev.time.slice(0, 5)) : ev.time.slice(0, 5)}` : "")), ev.url && React.createElement("a", {
     href: tmAffiliateUrl(ev.url, "artist_shows"),
     target: "_blank",
+    "data-plk-ticket": "ticketmaster",
     rel: tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer",
     style: {
       flexShrink: 0,

@@ -5140,6 +5140,7 @@ function NpUtility({
     key: l.id,
     className: "np-link",
     "data-np-link": l.id,
+    "data-plk-ticket": l.id === "tickets" ? "official" : undefined,
     href: l.href,
     target: "_blank",
     rel: "noopener noreferrer",
