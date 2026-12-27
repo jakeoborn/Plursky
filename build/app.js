@@ -1286,7 +1286,7 @@ function SearchModal({
     }, React.createElement("path", {
       d: "M9 18 L15 12 L9 6"
     })));
-  }))));
+  })), React.createElement(PhotoCreditLink, null)));
 }
 var TOAST_LAYER_Z = 10100;
 var TOAST_ERROR_MS = 6000;

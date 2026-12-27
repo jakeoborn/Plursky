@@ -18571,7 +18571,7 @@ function RecapScreen({
       marginTop: 10,
       fontWeight: 600
     }
-  }, "PLURSKY · ", CFG.year || ""))), wrappedOpen && React.createElement(WrappedStory, {
+  }, "PLURSKY · ", CFG.year || "")), React.createElement(PhotoCreditLink, null)), wrappedOpen && React.createElement(WrappedStory, {
     recap: recap,
     onClose: () => setWrappedOpen(false)
   }));

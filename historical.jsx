@@ -687,6 +687,7 @@ function _HistLibrary({ state, setState }) {
                 </div>
               </>
             )}
+            <PhotoCreditLink style={{ paddingTop: 20 }} />
           </div>
         </ScrollBody>
       </div>
@@ -1440,6 +1441,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
             <div style={{ padding: "8px 20px 0" }}>
               {res.status !== "ready" ? <_HistStatus res={res} retry={retry} what={meta.name} /> : <>{noteBlock}{body}</>}
             </div>
+            <PhotoCreditLink style={{ paddingTop: 20 }} />
           </div>
         </ScrollBody>
         {about && e && <_HistProvenance edition={e} onClose={() => setAbout(false)} />}

@@ -1030,7 +1030,11 @@ function _HistLibrary({
         "aria-hidden": "true"
       }, "You were here"));
     })));
-  })))))));
+  }))), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingTop: 20
+    }
+  })))));
 }
 var _HIST_METHOD = {
   structured_html: "Read from the festival's official set-times pages",
@@ -2287,7 +2291,11 @@ function _HistEdition({
     res: res,
     retry: retry,
     what: meta.name
-  }) : React.createElement(React.Fragment, null, noteBlock, body)))), about && e && React.createElement(_HistProvenance, {
+  }) : React.createElement(React.Fragment, null, noteBlock, body)), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingTop: 20
+    }
+  }))), about && e && React.createElement(_HistProvenance, {
     edition: e,
     onClose: () => setAbout(false)
   })));

@@ -748,6 +748,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
             })}
           </>
         )}
+        <PhotoCreditLink />
       </div>
     </div>
   );

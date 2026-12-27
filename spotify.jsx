@@ -12512,6 +12512,7 @@ function RecapScreen({ state, setState }) {
             PLURSKY · {CFG.year || ""}
           </div>
         </RecapCard>
+        <PhotoCreditLink />
       </ScrollBody>
       {wrappedOpen && <WrappedStory recap={recap} onClose={() => setWrappedOpen(false)} />}
     </ScreenFrame>
