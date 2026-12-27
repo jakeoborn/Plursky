@@ -1377,6 +1377,25 @@
   .vx-next>.vx-tile{flex:0 0 158px;width:158px;box-sizing:border-box;aspect-ratio:auto;min-height:212px;scroll-snap-align:start;padding:12px}
   .vx-next>div.vx-tile{cursor:default}
   .vx-next .vx-text>b{font-size:16px}
+  /* Past editions on Today: the newest year large, the rest three across. */
+  .pe{padding:0 20px}
+  .pe-h{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:10px}
+  .pe-h>span{font:400 13px/1.3 var(--f-ui);color:var(--text-2);font-variant-numeric:tabular-nums}
+  .pe-card .vx-text>.pe-y{margin:0 0 4px;font:800 34px/.9 var(--f-display);letter-spacing:-.02em;color:var(--media-ink);font-variant-numeric:tabular-nums}
+  .pe-card.pe-lead{aspect-ratio:5/4;padding:16px}
+  .pe-lead .vx-text>.pe-y{margin-bottom:8px;font-size:clamp(56px,18vw,88px);line-height:.8}
+  .pe-lead .vx-text>b{font-size:18px}
+  @media (min-width:700px){.pe-card.pe-lead{aspect-ratio:auto;height:300px}}
+  .pe-lead .vx-text>span:last-child{font-size:13px}
+  .pe-grid{margin-top:8px}
+  .pe-grid>.vx-tile{aspect-ratio:3/4}
+  .pe-grid .vx-text>.pe-y{font-size:clamp(24px,7.6vw,32px)}
+  .pe-grid .vx-text>b{font-size:13px}
+  .pe-more{display:grid;place-content:center;gap:4px;min-width:0;padding:8px;border:1px solid var(--line-2,var(--line));border-radius:var(--rad-md);background:none;color:var(--ink);text-align:center;font:inherit;cursor:pointer}
+  .pe-more>b{font:800 clamp(24px,7.6vw,32px)/1 var(--f-display);letter-spacing:-.02em}
+  .pe-more>span{font:500 12px/1.3 var(--f-ui);color:var(--text-2);font-variant-numeric:tabular-nums}
+  .pe-more:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+  @media (min-width:700px){.pe-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
   .vx-tile>.hist-pic{position:absolute;inset:0;z-index:-1;background:none}
   .vx-tile>.hist-pic::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.05) 18%,rgba(10,10,10,.72) 55%,rgba(10,10,10,.93) 100%)}
   /* Memories: a set you shot opens on your own photo. */

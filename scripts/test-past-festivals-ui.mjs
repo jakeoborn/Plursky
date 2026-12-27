@@ -150,7 +150,7 @@ try {
   // ACL has several past editions now; each row names its year.
   await openYear(2025);
   await page.getByRole("button", { name: /^Austin City Limits .*\b2025\b/ }).click();
-  await page.getByText("Official 2025 schedule · archived", { exact: true }).waitFor({ timeout: 10000 });
+  await page.getByText("Official 2025 schedule", { exact: true }).waitFor({ timeout: 10000 });
   await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
   const groups = [...new Set(acl.days.map(d => d.label.split(" · ")[0]))];
   for (const g of groups) ok(await page.getByRole("group", { name: g }).getByRole("button").count() === acl.days.filter(d => d.label.startsWith(g + " · ")).length, `ACL day tabs are not grouped under ${g}`);
@@ -351,9 +351,9 @@ try {
     await page.locator("section", { has: page.getByRole("heading", { name: String(ed.year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    const head = s.official ? `${ed.year} schedule · from the festival's own schedule` : `${ed.year} schedule · from ${site}`;
+    const head = `${ed.year} schedule`;
     ok(await page.getByText(head, { exact: true }).count() === 1, `${id}: the header does not read "${head}"`);
-    ok(await page.getByText(/· archived$/).count() === 0, `${id}: a live-schedule edition is called archived`);
+    ok(await page.getByText(/^Official \d{4} schedule/).count() === 0, `${id}: a live-schedule edition is called official`);
     await page.getByRole("button", { name: "About this schedule" }).click();
     const about = page.getByRole("dialog", { name: "About this schedule" });
     await about.waitFor({ timeout: 5000 });
@@ -376,6 +376,8 @@ try {
     await openYear(ED[id].year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
       .getByRole("button", { name: new RegExp("^" + INDEX.editions.find(e => e.id === id).festivalName) }).click();
+    await page.locator("[data-edition-cover]").waitFor({ timeout: 10000 });
+    ok(!/clashfinder|tryhumble|fan-made|unofficial|every source/i.test(await page.locator(".hist-page").innerText()), `${id}: the page names its source outside the About sheet`);
     await page.getByRole("button", { name: /^About this (schedule|lineup)$/ }).click();
     const about = page.getByRole("dialog", { name: /^About this (schedule|lineup)$/ });
     await about.waitFor({ timeout: 5000 });
@@ -390,7 +392,7 @@ try {
   await page.getByRole("button", { name: "Back", exact: true }).click();
   await openYear(2024);
   await page.getByRole("button", { name: /^Fixture Fest/ }).click();
-  await page.getByText("Official 2024 lineup · archived", { exact: true }).waitFor({ timeout: 10000 });
+  await page.getByText("Official 2024 lineup", { exact: true }).waitFor({ timeout: 10000 });
   await page.getByRole("list", { name: "Lineup" }).waitFor({ timeout: 10000 });
   ok(await page.getByRole("list", { name: "Lineup" }).getByRole("listitem").count() === FIXTURE.artists.length, "lineup_only does not list every artist");
   ok(await page.getByText(/\d:\d\d [AP]M/).count() === 0, "lineup_only shows a time");
@@ -407,7 +409,7 @@ try {
     await openYear(ED[id].year);
     await page.locator("section", { has: page.getByRole("heading", { name: String(ED[id].year), exact: true }) })
       .getByRole("button", { name: new RegExp(`^${name}`) }).click();
-    await page.getByText(`Official ${ED[id].year} lineup · archived`, { exact: true }).waitFor({ timeout: 10000 });
+    await page.getByText(`Official ${ED[id].year} lineup`, { exact: true }).waitFor({ timeout: 10000 });
     await page.getByText(/^Set times not verified for this edition: no official set times survive/).waitFor({ timeout: 10000 });
   };
   const onDay = (e, d) => e.artists.filter(a => a.appearances.some(x => x.day === d));
@@ -486,7 +488,7 @@ try {
     await page.locator("section", { has: page.getByRole("heading", { name: "2014", exact: true }) })
       .getByRole("button", { name: /^Coachella/ }).click();
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
-    ok(await page.getByText("Official 2014 schedule, selected stages · archived", { exact: true }).count() === 1, "Coachella 2014's header does not say selected stages");
+    ok(await page.getByText("Official 2014 schedule · some stages", { exact: true }).count() === 1, "Coachella 2014's header does not say some stages");
     const note = page.getByText(/Not every stage is here yet\. The official schedule also listed Heineken House \(both weekends\) and Do Lab \(Weekend 1\)/);
     ok(await note.count() === 1, "Coachella 2014 does not name Heineken House and the Weekend 1 Do Lab as missing");
     await shot("selected-stages-coachella-2014");

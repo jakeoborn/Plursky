@@ -14,9 +14,10 @@
 //   1. Everything printed comes from the edition file, the library index, the
 //      scan calendar (venue) and the per-festival history file. Nothing typed
 //      here by hand, nothing guessed.
-//   2. The source is always said: an unofficial lineup or timetable names its
-//      source on the page, in the intro, never only in a footnote. A
-//      lineup-only edition says set times were not verified.
+//   2. The source is always on the page, in its Sources section at the foot,
+//      and never in the intro (Jake, 2026-12-27). The intro calls a schedule
+//      official only when it is, and a lineup-only edition says set times
+//      were not verified.
 //   3. An edition that already has a /f/ festival page (a finished 2026
 //      edition) gets no /past/ page: the festival page is that edition's one
 //      canonical page, and the index links there instead (lib/past-pages.mjs).
@@ -121,7 +122,7 @@ const familyOf = fid => INDEX.filter(e => e.festivalId === fid).sort((a, b) => b
 // The festival's newest /f/ page (its upcoming or latest edition), if it has one.
 const festPageFor = fid => [...FEST_PAGES].filter(id => new RegExp(`^${fid.replace(/[-]/g, '\\-')}-\\d{4}$`).test(id)).sort().pop() || null;
 
-// What the source is, said once, in the intro. Same wording rules as the /f/
+// What the source is, said once, under Sources. Same wording rules as the /f/
 // pages' editionSummary: a billing line is an ACT, never "artists".
 function sourceSentence(row, ed) {
   const pv = ed.provenance || {};
@@ -147,6 +148,17 @@ function sourceSentence(row, ed) {
   if (!(ed.sets || []).some(s => s.start)) return `The day and stage of each set are as the festival's official schedule printed them, without set times.`;
   const miss = row.missingStages?.length ? ` Selected stages: the official schedule also listed ${listJoin(row.missingStages.map(m => `${esc(m.stage)} (${esc(m.when)})`))}, not included yet.` : '';
   return `The day, stage and time of each set are as the festival's official schedule printed them.${miss}`;
+}
+
+// The intro's last words: what a reader has to know about the record itself.
+// Where it was read is under Sources, so only a schedule the festival printed
+// says so here.
+function introNote(row, ed) {
+  const un = row.unofficialSource;
+  if (row.completeness === 'lineup_only') return un ? 'Set times were not verified for this edition.' : sourceSentence(row, ed);
+  if (row.liveSource) return 'This is the schedule Plursky showed during the festival.';
+  if (!un || un.kind === 'festival_site') return un ? "The day, stage and time of each set are from the festival's own timetable." : sourceSentence(row, ed);
+  return [ed.provenance?.source?.heldOut, ed.partial?.text, ...(ed.notes || []).filter(n => n.report).map(n => n.text)].filter(Boolean).map(esc).join(' ');
 }
 
 // Every source link the edition records, deduplicated, archive copies first.
@@ -419,7 +431,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
   <span class="stamp">Past edition</span>
   <h1>${esc(fest)} ${year}</h1>
   <p class="meta">${esc(when)}${venue ? ` · ${esc(venue)}` : ''}${street ? ` · ${esc(street)}` : ''}</p>
-  <p class="intro">${anyTime ? `${esc(full)} ${year} set times and lineup: ` : timed ? `${esc(full)} ${year} lineup by day and stage: ` : `${esc(full)} ${year} lineup: `}${lead} ${sourceSentence(row, ed)}</p>
+  <p class="intro">${anyTime ? `${esc(full)} ${year} set times and lineup: ` : timed ? `${esc(full)} ${year} lineup by day and stage: ` : `${esc(full)} ${year} lineup: `}${[lead, introNote(row, ed)].filter(Boolean).join(' ')}</p>
   <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}${sawFirstLink(row.id)}</div>
 </div></div>
 <div class="wrap">${schedule}${blew}${lineup}${regulars}${years}${sources}
@@ -467,7 +479,7 @@ function indexPage() {
 <div class="hero"><div class="wrap">
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Past festivals</span></nav>
   <h1>Past festivals</h1>
-  <p class="intro">${total} past editions of ${fams.length} festivals: lineups, and set times by day and stage where a schedule was published. Each page names its source.</p>
+  <p class="intro">${total} past editions of ${fams.length} festivals: lineups, and set times by day and stage where a schedule was published.</p>
   <div class="ctas"><a class="btn ghost" href="/first/">Who did you see first?</a></div>
 </div></div>
 <div class="wrap">
@@ -481,7 +493,7 @@ ${fams.map(f => `      <li id="${esc(f.fid)}"><details class="fold fest"><summar
   </section>
 </div>
 </main>`;
-  return { title: 'Past festival lineups & set times · Plursky', desc: `${total} past editions of ${fams.length} festivals: lineups and set times by day and stage, each with its source.`, url: `${ORIGIN}/past/`,
+  return { title: 'Past festival lineups & set times · Plursky', desc: `${total} past editions of ${fams.length} festivals: lineups and set times by day and stage.`, url: `${ORIGIN}/past/`,
     ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Past festivals', url: `${ORIGIN}/past/` }, body };
 }
 
