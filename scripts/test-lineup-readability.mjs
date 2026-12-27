@@ -12,8 +12,8 @@
 //   lane ruling 2026-09-26 supersedes #236's ellipsis), the stage
 //   under it, nothing else (no genre, no "—", no weekend, no Don't miss / In
 //   your music / crew); rows ≤ 60px; meta text meets WCAG AA; save buttons are
-//   44px and vertically centred. Dots are neutral in the main list and carry
-//   the map's stage colour in Saved and Now; Clash and Live are a prefix word.
+//   44px and vertically centred. Dots carry the stage's hue from the timeline
+//   above, in every view; Clash and Live are a prefix word.
 //   "Save top picks" lives in the header, never between rows. The folded bar
 //   keeps Saved/Now when a stage is picked.
 // The clock is pinned to a live ACL Weekend 1 evening. No network.
@@ -72,7 +72,9 @@ try {
   // A thumb: small wheel steps with the clock moving between them.
   const drag = async (page, dy, steps = 6, sel = '[data-lineup-scroll]') => {
     const box = await page.locator(sel).first().boundingBox();
-    await page.mouse.move(box.x + box.width / 2, box.y + Math.min(box.height / 2, 300));
+    // On the list itself: the open header lies over the top of its box.
+    const under = await page.evaluate(() => { const f = document.querySelector('[data-lineup-filters]'); return f && f.dataset.collapsed !== '1' ? f.getBoundingClientRect().bottom : 0; });
+    await page.mouse.move(box.x + box.width / 2, Math.max(box.y + Math.min(box.height / 2, 300), under + 60));
     const tops = [];
     for (let i = 0; i < steps; i++) {
       await page.mouse.wheel(0, dy / steps);
@@ -92,21 +94,28 @@ try {
     // The end-of-night tail is the running night's alone.
     check(await page.evaluate(() => !document.querySelector('[data-open-tail]')), 'a day that is not running carries the end-of-night tail');
     check(s.compactH < 1 && s.compactInert, `the compact bar is hidden and inert while the header is open (${s.compactH}px, inert=${s.compactInert})`);
-    // A scroll the page makes (no wheel, touch or key) never folds it: only
-    // the user's own scrolling does.
+    // The header lies over the list, so however the list got there (a jump, a
+    // long fling) being past it means the bar, and the list is not moved.
     await page.evaluate(() => { document.querySelector('[data-lineup-scroll]').scrollTop = 900; });
     await page.clock.runFor(400); await page.waitForTimeout(300);
     s = await state(page);
-    check(!s.collapsed && s.scrollTop >= 800, `a scripted scroll folded the header (collapsed=${s.collapsed}, scrollTop ${s.scrollTop})`);
+    check(s.collapsed && Math.abs(s.scrollTop - 900) <= 1, `a jump down the list leaves the header half gone, or moves the list (collapsed=${s.collapsed}, scrollTop ${s.scrollTop})`);
     await page.evaluate(() => { document.querySelector('[data-lineup-scroll]').scrollTop = 0; });
     await page.clock.runFor(400); await page.waitForTimeout(300);
     // A tiny scroll must not fold it.
     await drag(page, 30, 3);
     s = await state(page);
-    check(!s.collapsed, 'a 30px scroll folds the header (no threshold)');
+    check(!s.collapsed && s.scrollTop > 0, 'a 30px scroll folds the header (no threshold)');
     // A real downward drag folds everything into one bar.
     const t0 = (await state(page)).scrollTop;
+    // What the eye follows is a row on the screen, not scrollTop: it moves by
+    // exactly the swipe. (Folding in the same column used to add the header's
+    // height to it: 340px for a 216px drag, 2026-12-27.)
+    const rowY = () => page.evaluate(() => document.querySelectorAll('[data-lineup-scroll] [data-set-name]')[12].getBoundingClientRect().top);
+    const row0 = await rowY();
     const tops = await drag(page, 700, 8);
+    const rowMoved = row0 - await rowY(), scrolled = tops[tops.length - 1] - t0;
+    check(scrolled > 200 && Math.abs(rowMoved - scrolled) <= 2, `folding the header moved a row ${rowMoved}px for a ${scrolled}px scroll`);
     const maxTop = await page.evaluate(() => { const e = document.querySelector('[data-lineup-scroll]'); return e.scrollHeight - e.clientHeight; });
     s = await state(page);
     check(s.collapsed, 'a downward scroll past the threshold does not fold the header');
@@ -143,7 +152,7 @@ try {
     const focused = await page.evaluate(() => document.activeElement?.getAttribute('aria-label'));
     check(focused === 'Search the lineup', `the bar's search button does not focus search (focused: ${focused})`);
     await ctx.close();
-  } catch (err) { check(false, `Header, LIST block threw: ${String(err.message || err).split("\n")[0]}`); }
+  } catch (err) { check(false, `Header, LIST block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 
   // ── Reduced motion ───────────────────────────────────────────────────────
   try {
@@ -159,7 +168,7 @@ try {
     const rs = await state(page);
     check(rs.collapsed && rs.scrollTop > 56, `reduced motion: the running night does not stay folded at the hour (collapsed=${rs.collapsed}, scrollTop ${rs.scrollTop})`);
     await ctx.close();
-  } catch (err) { check(false, `Reduced motion block threw: ${String(err.message || err).split("\n")[0]}`); }
+  } catch (err) { check(false, `Reduced motion block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 
   // ── GRID: same behaviour on its own scroller ─────────────────────────────
   try {
@@ -179,7 +188,7 @@ try {
     await drag(page, -150, 4, '[data-grid-scroll]');
     check(!(await state(page)).collapsed, 'grid: an upward scroll does not bring the header back');
     await ctx.close();
-  } catch (err) { check(false, `GRID block threw: ${String(err.message || err).split("\n")[0]}`); }
+  } catch (err) { check(false, `GRID block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 
   // ── L1: the folded bar keeps the way around ─────────────────────────────
   // Folded (GRID opens folded), the bar still carries List/Grid, My plan and
@@ -225,7 +234,7 @@ try {
         check(sum.includes(name), `L1 ${width}: after the ${name} pill the bar reads "${sum}" (want the stage named)`);
       }
       await ctx.close();
-    } catch (err) { check(false, `L1 ${width} block threw: ${String(err.message || err).split("\n")[0]}`); }
+    } catch (err) { check(false, `L1 ${width} block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
   }
 
   // ── Rows ─────────────────────────────────────────────────────────────────
@@ -293,8 +302,9 @@ try {
       check(s.off <= 2, `${at} save button is ${s.off.toFixed(1)}px off the row's vertical centre`);
       check(s.rowH >= 44, `${at} row height ${s.rowH} under the 44px tap floor`);
     }
-    // The main list keeps one neutral dot (live rows use the signal dot).
-    check(r.dots.length > 5 && new Set(r.dots).size === 1, `${at} main-list dots carry stage colours (${[...new Set(r.dots)].join(' ')}); they stay neutral there`);
+    // The dot is the stage's hue, as the timeline above draws it (Jacob,
+    // 2026-12-27, on the grey dots: "this looks bad").
+    check(r.dots.length > 5 && new Set(r.dots).size >= 2, `${at} main-list dots do not carry the stage hues (${[...new Set(r.dots)].join(' ')})`);
     await ctx.close();
   }
 
@@ -321,19 +331,19 @@ try {
         const row = n.closest('[data-animate]'), meta = row.querySelector('[data-set-meta]');
         const text = meta.textContent.trim(), stageName = text.replace(/^(Live · |Clash · )+/, '');
         const st = (window.STAGES || []).find(s => s.name === stageName);
-        return { text, dot: getComputedStyle(meta.querySelector('span')).backgroundColor, want: st && st.color ? norm(st.color) : null };
+        return { text, dot: getComputedStyle(meta.querySelector('span')).backgroundColor, want: st ? norm(window.stageLaneHue(st.id)?.stroke) : null };
       });
     });
     await page.locator('[data-lineup-show=saved]').click(); await page.clock.runFor(500); await page.waitForTimeout(300);
     const saved = await dotsFor();
     check(saved.length >= 3, `control: Saved shows ${saved.length} rows`);
-    check(saved.every(d => d.want && d.dot === d.want), `Saved: a dot is not its stage's map colour: ${JSON.stringify(saved)}`);
+    check(saved.every(d => d.want && d.dot === d.want), `Saved: a dot is not its stage's timeline hue: ${JSON.stringify(saved)}`);
     check(new Set(saved.map(d => d.dot)).size >= 2, 'Saved: dots do not vary by stage');
     check(saved.filter(d => /^Clash · /.test(d.text)).length >= 2, `Saved: overlapping sets carry no "Clash ·" prefix: ${JSON.stringify(saved.map(d => d.text))}`);
     await page.locator('[data-lineup-show=now]').click(); await page.clock.runFor(500); await page.waitForTimeout(300);
     const now = await dotsFor();
     check(now.length >= 2, `control: Now shows ${now.length} live rows at the pinned clock`);
-    check(now.every(d => d.want && d.dot === d.want), `Now: a dot is not its stage's map colour: ${JSON.stringify(now)}`);
+    check(now.every(d => d.want && d.dot === d.want), `Now: a dot is not its stage's timeline hue: ${JSON.stringify(now)}`);
     // P2: pick a stage in the Filters sheet, keep Saved; the folded bar names both.
     await page.locator('[data-lineup-show=saved]').click(); await page.clock.runFor(300);
     await page.locator('button[aria-label^="Filters"]').click(); await page.clock.runFor(500); await page.waitForTimeout(300);
@@ -383,7 +393,7 @@ try {
         const day = window.ARTISTS.filter(a => a.day === 2);
         const want = window.STAGES.filter(s => day.some(a => a.stage === s.id)).map(s => s.name);
         const names = ov ? [...ov.querySelectorAll('[data-overview-stage]')].map(b => ({ t: b.textContent.trim(), clip: b.scrollWidth > b.clientWidth + 1 })) : [];
-        const chips = [...document.querySelectorAll('[data-lineup-filters] .duo-chip')].map(c => Math.round(c.getBoundingClientRect().top));
+        const chips = [...document.querySelectorAll('[data-lineup-filters] .duo-chip:not([data-lineup-now])')].map(c => Math.round(c.getBoundingClientRect().top));
         const pinned = [...document.querySelectorAll('[data-now-on-plan]')].map(n => n.dataset.nowOnPlan);
         const actions = document.querySelector('[data-lineup-actions]')?.textContent || '';
         return {
@@ -411,7 +421,7 @@ try {
       const a2 = await page.evaluate(() => document.querySelector('[data-lineup-actions]')?.textContent || '');
       check(/My night/.test(a2) && /Calendar/.test(a2) && /Updates/.test(a2), `${width}: My plan lacks its actions: "${a2}"`);
       await ctx.close();
-    } catch (err) { check(false, `${width} board block threw: ${String(err.message || err).split("\n")[0]}`); }
+    } catch (err) { check(false, `${width} board block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
   }
   // Late in the running night (ACL Fri 2 at 20:30 CDT) the sets after the
   // hour are shorter than the screen; the list still opens with the hour at
@@ -439,7 +449,7 @@ try {
       check(o.first && o.first.ok, `${tag}: the first set in view is neither playing nor this hour: ${JSON.stringify(o.first)}`);
       check((await state(page)).collapsed, `${tag}: the running night does not open folded`);
       await ctx.close();
-    } catch (err) { check(false, `ACL late ${scheme} ${width} block threw: ${String(err.message || err).split("\n")[0]}`); }
+    } catch (err) { check(false, `ACL late ${scheme} ${width} block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
   }
   try {
     // Motion off, so the fold has settled: the tail adds exactly the room the
@@ -450,7 +460,7 @@ try {
       return { tail: tl ? tl.offsetHeight : null, spare: Math.round(sc.scrollHeight - sc.clientHeight - (a.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop)) }; });
     check(t.tail > 0 && Math.abs(t.spare) <= 2, `ACL late: the end-of-night tail is ${t.tail}px and leaves ${t.spare}px of scroll past the hour (want 0)`);
     await ctx.close();
-  } catch (err) { check(false, `ACL late tail block threw: ${String(err.message || err).split("\n")[0]}`); }
+  } catch (err) { check(false, `ACL late tail block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
   // The tail is for the open only. Switching to My plan or Live on the
   // running night gives a new, shorter list; the tail must not stay at its
   // open size there (it left ~221px of blank list after the last set). The
@@ -486,7 +496,7 @@ try {
       const back = await end();
       check(back.anchorDy !== null && Math.abs(back.anchorDy) <= 2 && back.tail > 0, `${show}: after the filter, reopening the night puts the hour ${back.anchorDy}px from the top (tail ${back.tail}px)`);
       await ctx.close();
-    } catch (err) { check(false, `ACL late ${show} filter block threw: ${String(err.message || err).split("\n")[0]}`); }
+    } catch (err) { check(false, `ACL late ${show} filter block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
   }
 
   // Nothing saved is live (empty plan): no lifted card, never a placeholder.
@@ -500,7 +510,7 @@ try {
     const e = await page.evaluate(() => { const sc = document.querySelector('[data-lineup-scroll]'), a = sc.querySelector('[data-open-anchor]'); return a ? Math.round(a.getBoundingClientRect().top - sc.getBoundingClientRect().top) : null; });
     check(e !== null && Math.abs(e) <= 2, `empty plan: the hour is ${e}px from the top of the list after the page settles`);
     await ctx.close();
-  } catch (err) { check(false, `empty-plan block threw: ${String(err.message || err).split("\n")[0]}`); }
+  } catch (err) { check(false, `empty-plan block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
 
   // ── A single-weekend festival: summary has no weekend, rows unchanged ────
   try {
@@ -519,7 +529,7 @@ try {
     check(edc.legendaryShown > 0, `EDC control: no legendary act on screen (${edc.legendaryShown}), so the flag rule is untested`);
     check(edc.flagged === 0, `EDC: ${edc.flagged} rows carry a flag line (Don't miss / In your music / crew)`);
     await ctx.close();
-  } catch (err) { check(false, `A single-weekend festival block threw: ${String(err.message || err).split("\n")[0]}`); }
+  } catch (err) { check(false, `A single-weekend festival block threw: ${String(err.stack || err).split("\n").filter((l,i)=>i<1||/readability|waiting|intercept/.test(l)).slice(0,5).join(" | ")}`); }
   await browser.close();
 } finally { server.kill(); }
 

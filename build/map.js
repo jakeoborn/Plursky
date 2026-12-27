@@ -245,6 +245,11 @@ function persistMyStatus(stageId) {
 }
 var HYD_DRIFT_PER_MIN = 60 / 90;
 var HYD_DRIFT_CAP_MIN = 6 * 60;
+function venueDirectionsUrl(cfg) {
+  var v = cfg && cfg.venue || {};
+  var q = [v.name, v.address].filter(Boolean).join(", ");
+  return q ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}` : null;
+}
 function readWellness() {
   try {
     var raw = localStorage.getItem("wellness");
@@ -264,7 +269,9 @@ function computeHydration(lastDrink) {
   var minsSince = Math.min(HYD_DRIFT_CAP_MIN, (Date.now() - lastDrink) / 60000);
   return Math.max(0, Math.round(100 - minsSince * HYD_DRIFT_PER_MIN));
 }
-function WellnessPill() {
+function WellnessPill({
+  host = null
+}) {
   var [w, setW] = React.useState(readWellness);
   var [open, setOpen] = React.useState(false);
   var [tick, setTick] = React.useState(0);
@@ -299,50 +306,37 @@ function WellnessPill() {
   };
   var restLabel = restMin < 60 ? `${restMin}m` : `${Math.floor(restMin / 60)}h${(restMin % 60).toString().padStart(2, "0")}`;
   return React.createElement(React.Fragment, null, React.createElement("button", {
+    "data-map-wellness": true,
     onClick: () => setOpen(o => !o),
+    "aria-expanded": open,
+    "aria-label": `Water ${hyd}%, on your feet ${restLabel}`,
+    className: "duo-chip",
     style: {
-      position: "absolute",
-      top: 14,
-      left: 10,
-      zIndex: 4,
-      display: "flex",
-      alignItems: "center",
-      gap: 7,
-      padding: "5px 10px 5px 7px",
-      borderRadius: 999,
-      background: "rgba(var(--glass),0.88)",
-      border: `1px solid ${hyd < 40 || restMin > 120 ? "var(--alert)" : "var(--line-2)"}`,
-      backdropFilter: "blur(10px)",
-      WebkitBackdropFilter: "blur(10px)",
-      color: "var(--ink)",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 9,
-      letterSpacing: 0.8,
-      fontWeight: 600,
-      cursor: "pointer",
-      boxShadow: hyd < 40 ? "0 0 0 4px rgba(var(--alert-rgb),0.16)" : "0 2px 8px rgba(var(--shade-rgb),0.06)"
+      flex: "none"
     }
   }, React.createElement("span", {
     style: {
-      fontSize: 12
+      gap: 6,
+      ...(hyd < 40 || restMin > 120 ? {
+        boxShadow: "inset 0 0 0 1.5px var(--alert)"
+      } : {})
     }
-  }, "💧"), React.createElement("span", {
+  }, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "14",
+    height: "14",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "2",
+    strokeLinejoin: "round"
+  }, React.createElement("path", {
+    d: "M12 3 C12 3 5 11 5 15.5 a7 7 0 0 0 14 0 C19 11 12 3 12 3 Z"
+  })), React.createElement("span", {
     style: {
-      color: hyd > 70 ? "var(--ink)" : hyd > 40 ? "var(--warn)" : "var(--alert)",
-      fontWeight: 700
+      color: hyd > 70 ? undefined : hyd > 40 ? "var(--warn)" : "var(--alert)"
     }
-  }, hyd, "%"), React.createElement("span", {
-    style: {
-      width: 1,
-      height: 10,
-      background: "var(--line-2)"
-    }
-  }), React.createElement("span", {
-    style: {
-      color: restColor,
-      fontWeight: 700
-    }
-  }, restLabel)), open && React.createElement("div", {
+  }, hyd, "%"))), open && (panel => host ? ReactDOM.createPortal(panel, host) : panel)(React.createElement("div", {
     style: {
       position: "absolute",
       inset: 0,
@@ -503,7 +497,7 @@ function WellnessPill() {
       cursor: "pointer",
       textTransform: "uppercase"
     }
-  }, "Close"))));
+  }, "Close")))));
 }
 var FESTIVAL_LAT = FESTIVAL_CONFIG.gps.lat;
 var FESTIVAL_LNG = FESTIVAL_CONFIG.gps.lng;
@@ -2570,6 +2564,7 @@ function MapScreen({
   var zoomInOff = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   var zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   var zoomMoved = useRealMap ? !realView.atHome : mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0;
+  var [mapBox, setMapBox] = React.useState(null);
   var [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   var [shareOpen, setShareOpen] = React.useState(false);
   var [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -2900,6 +2895,9 @@ function MapScreen({
   };
   var gpsLabel = !gpsLive ? "OFF" : gpsStatus === "live" ? fixUnplaced ? "ON SITE" : isLiveOnSite ? "LIVE" : "OFF-SITE" : gpsStatus === "locating" ? "FINDING…" : gpsStatus === "stale" ? "NO FIX" : gpsStatus === "denied" ? "OFF" : gpsStatus === "unavailable" ? "N/A" : "DEMO";
   var gpsActive = gpsLive && (gpsStatus === "live" || gpsStatus === "locating");
+  var awayLabel = gpsLive && gpsStatus === "live" && liveAvatar?.offSite ? liveAvatar.mi >= 1 ? `${Math.round(liveAvatar.mi).toLocaleString("en-US")} mi away` : "Outside the venue" : null;
+  var demoDotShown = !!awayLabel && (!useRealMap || !!_realMapTarget(avatar));
+  var gpsLit = gpsActive && !awayLabel;
   var mapCachedOffline = useMapCachedOffline(FESTIVAL_CONFIG);
   return React.createElement(ScreenFrame, {
     bg: "var(--paper)",
@@ -3012,13 +3010,14 @@ function MapScreen({
       color: "var(--ink-2)"
     }
   }, "Location off · allow it to see yourself on the map")), React.createElement("div", {
+    ref: setMapBox,
     style: {
       flex: 1,
       position: "relative",
       overflow: "hidden",
       background: "var(--paper-2)"
     }
-  }, NOW.night != null && React.createElement(WellnessPill, null), React.createElement("div", {
+  }, React.createElement("div", {
     style: {
       position: "absolute",
       top: 12,
@@ -3040,16 +3039,16 @@ function MapScreen({
       minHeight: 44,
       padding: gpsLive ? "6px 8px" : "7px 12px 7px 10px",
       borderRadius: "var(--rad-sm)",
-      background: gpsActive ? "var(--acc)" : "rgba(var(--glass),0.92)",
-      color: gpsActive ? "var(--on-acc)" : "var(--ink)",
-      border: gpsActive ? "none" : "1px solid var(--line-2)",
+      background: gpsLit ? "var(--acc)" : "rgba(var(--glass),0.92)",
+      color: gpsLit ? "var(--on-acc)" : "var(--ink)",
+      border: gpsLit ? "none" : "1px solid var(--line-2)",
       backdropFilter: "blur(10px)",
       WebkitBackdropFilter: "blur(10px)",
       cursor: "pointer",
       display: "flex",
-      flexDirection: gpsLive ? "column" : "row",
+      flexDirection: gpsLive && !awayLabel ? "column" : "row",
       alignItems: "center",
-      gap: gpsLive ? 2 : 8,
+      gap: gpsLive && !awayLabel ? 2 : 8,
       textAlign: "left",
       boxShadow: "0 4px 12px rgba(var(--shade-rgb),0.10)"
     }
@@ -3070,13 +3069,31 @@ function MapScreen({
     cx: "12",
     cy: "12",
     r: "6"
-  }), gpsActive && React.createElement("circle", {
+  }), gpsLit && React.createElement("circle", {
     cx: "12",
     cy: "12",
     r: "2.5",
     fill: "currentColor",
     stroke: "none"
-  })), gpsLive ? React.createElement("span", {
+  })), awayLabel ? React.createElement("span", {
+    "data-map-away": true,
+    style: {
+      display: "flex",
+      flexDirection: "column",
+      gap: 2
+    }
+  }, React.createElement("span", {
+    style: {
+      font: "600 13px/1.2 var(--f-ui)",
+      whiteSpace: "nowrap"
+    }
+  }, awayLabel), demoDotShown && React.createElement("span", {
+    style: {
+      font: "400 11px/1.2 var(--f-ui)",
+      color: "var(--ink-2)",
+      whiteSpace: "nowrap"
+    }
+  }, "Sample dot shown")) : gpsLive ? React.createElement("span", {
     style: {
       font: "500 11px/1 var(--f-data)",
       letterSpacing: "-0.01em"
@@ -3117,7 +3134,7 @@ function MapScreen({
     "aria-pressed": menuOpen,
     style: {
       width: 46,
-      height: 36,
+      height: 44,
       padding: 0,
       background: menuOpen ? "var(--acc)" : "transparent",
       color: menuOpen ? "var(--on-acc)" : "var(--ink)",
@@ -3149,7 +3166,7 @@ function MapScreen({
     "aria-label": "Zoom in",
     style: {
       width: 46,
-      height: 36,
+      height: 44,
       padding: 0,
       background: "transparent",
       border: "none",
@@ -3171,7 +3188,7 @@ function MapScreen({
     "aria-label": "Zoom out",
     style: {
       width: 46,
-      height: 36,
+      height: 44,
       padding: 0,
       background: "transparent",
       border: "none",
@@ -3212,8 +3229,8 @@ function MapScreen({
     "aria-label": "Map layers",
     style: {
       position: "absolute",
-      top: 90,
-      right: 10,
+      top: 62,
+      right: 64,
       zIndex: 6,
       background: "var(--s1)",
       border: "none",
@@ -3464,7 +3481,7 @@ function MapScreen({
     "aria-label": "Stop sharing your stage with your crew",
     style: {
       position: "absolute",
-      top: 108,
+      top: 66,
       left: 10,
       whiteSpace: "nowrap",
       zIndex: 6,
@@ -3495,29 +3512,7 @@ function MapScreen({
       letterSpacing: 1.2,
       fontWeight: 800
     }
-  }, "SHARING STAGE · TAP TO STOP")), liveAvatar?.offSite && !(gpsLive && gpsStatus === "denied") && React.createElement("div", {
-    style: {
-      position: "absolute",
-      top: 12,
-      left: "50%",
-      transform: "translateX(-50%)",
-      zIndex: 4,
-      padding: "5px 12px",
-      borderRadius: 999,
-      background: "rgba(var(--signal-rgb),0.95)",
-      color: "var(--ink)",
-      backdropFilter: "blur(8px)",
-      boxShadow: "0 2px 10px rgba(var(--shade-rgb),0.15)"
-    },
-    title: `${liveAvatar.mi.toFixed(1)} mi from venue · showing demo`
-  }, React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      letterSpacing: 1,
-      fontWeight: 700
-    }
-  }, liveAvatar.mi >= 1 ? `${liveAvatar.mi.toFixed(0)} MI AWAY` : "OUTSIDE VENUE", " · DEMO")), (() => {
+  }, "SHARING STAGE · TAP TO STOP")), (() => {
     var hasPlaceCard = !!(stage || meetMode && meetTarget);
     var sheetMode = hasPlaceCard ? "place-card" : search.trim().length > 0 ? "full" : searchSheetExpanded ? "half" : "collapsed";
     var isShort = typeof window !== "undefined" && window.innerHeight < 700;
@@ -3668,12 +3663,42 @@ function MapScreen({
       r: "2.5"
     }), React.createElement("path", {
       d: "M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.3c2.6-.4 4.9 1.2 5.6 4.2"
-    }))), meetMode ? "Cancel" : "Meet up")), React.createElement("div", {
+    }))), meetMode ? "Cancel" : "Meet up")), useRealMap && !REAL_MAP_STAGES.length && venueDirectionsUrl(FESTIVAL_CONFIG) && React.createElement("a", {
+      "data-map-directions": true,
+      "aria-label": "Directions to the venue",
+      className: "duo-chip",
+      href: venueDirectionsUrl(FESTIVAL_CONFIG),
+      target: "_blank",
+      rel: "noopener noreferrer",
+      style: {
+        flex: "none",
+        textDecoration: "none"
+      }
+    }, React.createElement("span", null, React.createElement("svg", {
+      "aria-hidden": "true",
+      width: "14",
+      height: "14",
+      viewBox: "0 0 24 24",
+      fill: "none",
+      stroke: "currentColor",
+      strokeWidth: "1.8",
+      strokeLinejoin: "round"
+    }, React.createElement("path", {
+      d: "M21 3 L3 10.5 L10.5 13.5 L13.5 21 Z"
+    })), React.createElement("b", {
+      "data-map-directions-word": true,
+      style: {
+        font: "inherit"
+      }
+    }, "Directions"))), NOW.night != null && React.createElement(WellnessPill, {
+      host: mapBox
+    }), React.createElement("div", {
       className: "no-scrollbar",
       style: {
         display: "flex",
         gap: 3,
         flex: 1,
+        minWidth: 0,
         overflowX: "auto",
         scrollbarWidth: "none"
       }
@@ -3753,12 +3778,12 @@ function MapScreen({
         background: "var(--paper-2)",
         border: "1px solid var(--line-2)",
         borderRadius: 999,
-        width: 26,
-        height: 22,
+        width: 40,
+        height: 34,
         padding: 0,
         cursor: "pointer",
         flexShrink: 0,
-        fontSize: 14,
+        fontSize: 16,
         fontWeight: 700,
         display: "flex",
         alignItems: "center",
@@ -5133,13 +5158,14 @@ function StageIcon({
   }));
 }
 var OPENING_PITCH_PINNED = 40;
+var VENUE_GLOW = "#8FD9CB";
 var REAL_MAP_STYLES = {
   stylized: {
-    label: "STYLIZED",
+    label: "Map",
     url: "https://tiles.openfreemap.org/styles/liberty"
   },
   satellite: {
-    label: "SATELLITE",
+    label: "Satellite",
     style: {
       version: 8,
       sources: {
@@ -6692,43 +6718,54 @@ function RealMap({
       var applyPlurskyPalette = () => {
         try {
           var layers = map.getStyle().layers || [];
+          var NIGHT = {
+            ground: "#121A1B",
+            water: "#16303A",
+            park: "#16231F",
+            building: "#26393A",
+            major: "#50696B",
+            mid: "#3B4F51",
+            minor: "#2A3A3C",
+            text: "#A9BBBA"
+          };
+          var set = (id, k, v) => {
+            try {
+              map.setPaintProperty(id, k, v);
+            } catch {}
+          };
           layers.forEach(lyr => {
             var id = lyr.id || "";
-            if (/water|river|ocean|lake/i.test(id) && lyr.type === "fill") {
-              map.setPaintProperty(id, "fill-color", "#2a1a3d");
-            }
-            if (/(park|landuse|natural|grass|wood|forest)/i.test(id) && lyr.type === "fill") {
-              map.setPaintProperty(id, "fill-color", "#1a120d");
-              map.setPaintProperty(id, "fill-opacity", 0.22);
+            if (lyr.type === "background") set(id, "background-color", NIGHT.ground);
+            if (/water|river|ocean|lake/i.test(id) && lyr.type === "fill") set(id, "fill-color", NIGHT.water);
+            if (/(park|landuse|landcover|natural|grass|wood|forest)/i.test(id) && lyr.type === "fill") {
+              set(id, "fill-color", NIGHT.park);
+              set(id, "fill-opacity", 0.6);
             }
             if (lyr.type === "fill-extrusion" && /building/i.test(id)) {
               try {
                 map.setLayoutProperty(id, "visibility", "visible");
               } catch {}
-              try {
-                map.setPaintProperty(id, "fill-extrusion-color", "#3a2a4d");
-              } catch {}
-              try {
-                map.setPaintProperty(id, "fill-extrusion-opacity", 0.72);
-              } catch {}
+              set(id, "fill-extrusion-color", NIGHT.building);
+              set(id, "fill-extrusion-opacity", 0.8);
             } else if (/(building|parking|housenum)/i.test(id) && lyr.type === "fill") {
               try {
                 map.setLayoutProperty(id, "visibility", "none");
               } catch {}
             }
             if (lyr.type === "line" && /road|highway|street|motorway|primary|secondary|tertiary|service|bridge|tunnel|path/i.test(id)) {
-              if (/motorway|primary|trunk/.test(id)) map.setPaintProperty(id, "line-color", "#e85d2e");else if (/secondary|tertiary/.test(id)) map.setPaintProperty(id, "line-color", "#f59a36");else map.setPaintProperty(id, "line-color", "rgba(247,237,224,0.35)");
+              if (/rail|path|pedestrian/i.test(id)) {
+                try {
+                  map.setLayoutProperty(id, "visibility", "none");
+                } catch {}
+                return;
+              }
+              var c = /casing/i.test(id) ? NIGHT.ground : /motorway|primary|trunk/.test(id) ? NIGHT.major : /secondary|tertiary/.test(id) ? NIGHT.mid : NIGHT.minor;
+              set(id, "line-color", c);
             }
             if (lyr.type === "symbol") {
-              try {
-                map.setPaintProperty(id, "text-color", "rgba(247,237,224,0.85)");
-              } catch {}
-              try {
-                map.setPaintProperty(id, "text-halo-color", "rgba(10,6,24,0.85)");
-              } catch {}
-            }
-            if (lyr.type === "background") {
-              map.setPaintProperty(id, "background-color", "#0a0618");
+              set(id, "text-color", NIGHT.text);
+              set(id, "text-halo-color", NIGHT.ground);
+              set(id, "text-halo-width", 1.4);
             }
           });
         } catch {}
@@ -6813,7 +6850,7 @@ function RealMap({
               type: "fill",
               source: "outside-mask",
               paint: {
-                "fill-color": "#eee0cb",
+                "fill-color": "#121A1B",
                 "fill-opacity": 0.97,
                 "fill-antialias": true
               }
@@ -6841,6 +6878,55 @@ function RealMap({
               }
             });
           }
+        });
+        _safeLayer("venue-line", () => {
+          var ring = !stages.length && _footprintRing();
+          if (!ring) return;
+          if (!map.getSource("venue-line")) map.addSource("venue-line", {
+            type: "geojson",
+            data: {
+              type: "Feature",
+              geometry: {
+                type: "Polygon",
+                coordinates: [ring]
+              }
+            }
+          });
+          if (!map.getLayer("venue-fill")) map.addLayer({
+            id: "venue-fill",
+            type: "fill",
+            source: "venue-line",
+            paint: {
+              "fill-color": VENUE_GLOW,
+              "fill-opacity": 0.14
+            }
+          });
+          if (!map.getLayer("venue-glow")) map.addLayer({
+            id: "venue-glow",
+            type: "line",
+            source: "venue-line",
+            layout: {
+              "line-join": "round"
+            },
+            paint: {
+              "line-color": VENUE_GLOW,
+              "line-width": 14,
+              "line-blur": 12,
+              "line-opacity": 0.55
+            }
+          });
+          if (!map.getLayer("venue-line")) map.addLayer({
+            id: "venue-line",
+            type: "line",
+            source: "venue-line",
+            layout: {
+              "line-join": "round"
+            },
+            paint: {
+              "line-color": VENUE_GLOW,
+              "line-width": 2.5
+            }
+          });
         });
         var stageZonesData = () => ({
           type: "FeatureCollection",
@@ -7061,7 +7147,7 @@ function RealMap({
             });
           }
         });
-        var _top = ["outside-mask", "festival-floor", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter(id => map.getLayer(id));
+        var _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter(id => map.getLayer(id));
         var _order = (() => {
           try {
             return (map.getStyle().layers || []).map(l => l.id);
@@ -7118,7 +7204,9 @@ function RealMap({
         }));
         try {
           (map.getStyle().layers || []).forEach(lyr => {
-            if (lyr.type === "symbol" && lyr.id !== MOMENT_PIN_COUNT) map.setLayoutProperty(lyr.id, "visibility", "none");
+            if (lyr.type !== "symbol" || lyr.id === MOMENT_PIN_COUNT) return;
+            var street = /^highway-name-(major|minor)/.test(lyr.id) && !map.getLayer("outside-mask") && POSTER_TIER === "none";
+            map.setLayoutProperty(lyr.id, "visibility", street ? "visible" : "none");
           });
         } catch {}
       };
@@ -7180,6 +7268,20 @@ function RealMap({
           }).setLngLat([lng, lat]).addTo(map);
         });
         _mapLog("[plursky-map] stage name pills added:", stages.length);
+        var _venueName = FESTIVAL_CONFIG.venue?.name;
+        var _venueRing = _footprintRing();
+        if (!stages.length && _venueName && POSTER_TIER === "none") {
+          var xs = _venueRing ? _venueRing.map(p => p[0]) : [FESTIVAL_CONFIG.gps?.lng ?? 0],
+            ys = _venueRing ? _venueRing.map(p => p[1]) : [FESTIVAL_CONFIG.gps?.lat ?? 0];
+          var el = document.createElement("div");
+          el.setAttribute("data-realmap-venue", "");
+          el.style.cssText = "max-width:200px;padding:7px 13px;border-radius:999px;background:rgba(18,26,27,0.94);color:#F2F2EA;text-align:center;" + `box-shadow:inset 0 0 0 1.5px ${VENUE_GLOW},0 6px 18px rgba(0,0,0,0.45);font:700 14px/1.2 var(--f-ui);pointer-events:none;`;
+          el.textContent = _venueName;
+          new maplibregl.Marker({
+            element: el,
+            anchor: "center"
+          }).setLngLat([(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2]).addTo(map);
+        }
         var home = {
           center: map.getCenter(),
           zoom: map.getZoom(),
@@ -7651,7 +7753,7 @@ function RealMap({
     className: "duo-code",
     style: {
       position: "absolute",
-      top: 58,
+      top: 12,
       left: 10,
       zIndex: 4,
       background: "var(--offline-badge-bg, var(--paper))",
@@ -7666,7 +7768,7 @@ function RealMap({
     "data-realmap-style-switch": true,
     style: {
       position: "absolute",
-      top: 58,
+      top: 12,
       left: 10,
       zIndex: 4,
       display: "flex",
@@ -7688,13 +7790,12 @@ function RealMap({
         background: on ? "var(--acc)" : "transparent",
         color: on ? "var(--on-acc)" : "var(--ink)",
         border: "none",
-        padding: "0 12px",
+        padding: "0 14px",
         minHeight: 36,
         borderRadius: 999,
         fontFamily: "var(--f-ui)",
-        fontSize: 11,
-        letterSpacing: ".04em",
-        fontWeight: 700,
+        fontSize: 13,
+        fontWeight: 600,
         cursor: "pointer",
         transition: "background 0.15s"
       }

@@ -200,6 +200,12 @@ function persistMyStatus(stageId) {
 const HYD_DRIFT_PER_MIN = 60 / 90;       // ~0.67%/min
 const HYD_DRIFT_CAP_MIN = 6 * 60;        // 6h max drift
 
+// Directions to the festival's own venue, by its name and address.
+function venueDirectionsUrl(cfg) {
+  const v = (cfg && cfg.venue) || {};
+  const q = [v.name, v.address].filter(Boolean).join(", ");
+  return q ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}` : null;
+}
 function readWellness() {
   try {
     const raw = localStorage.getItem("wellness");
@@ -215,7 +221,9 @@ function computeHydration(lastDrink) {
   return Math.max(0, Math.round(100 - minsSince * HYD_DRIFT_PER_MIN));
 }
 
-function WellnessPill() {
+// The chip sits in the map's bottom sheet, beside Meet up; its panel opens over
+// the map (`host`), because the sheet clips what is inside it.
+function WellnessPill({ host = null }) {
   const [w, setW] = React.useState(readWellness);
   const [open, setOpen] = React.useState(false);
   const [tick, setTick] = React.useState(0);
@@ -244,26 +252,14 @@ function WellnessPill() {
 
   return (
     <>
-      <button onClick={() => setOpen(o => !o)} style={{
-        position: "absolute", top: 14, left: 10, zIndex: 4,
-        display: "flex", alignItems: "center", gap: 7,
-        padding: "5px 10px 5px 7px", borderRadius: 999,
-        background: "rgba(var(--glass),0.88)",
-        border: `1px solid ${hyd < 40 || restMin > 120 ? "var(--alert)" : "var(--line-2)"}`,
-        backdropFilter: "blur(10px)",
-        WebkitBackdropFilter: "blur(10px)",
-        color: "var(--ink)",
-        fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 0.8, fontWeight: 600,
-        cursor: "pointer",
-        boxShadow: hyd < 40 ? "0 0 0 4px rgba(var(--alert-rgb),0.16)" : "0 2px 8px rgba(var(--shade-rgb),0.06)",
-      }}>
-        <span style={{ fontSize: 12 }}>💧</span>
-        <span style={{ color: hyd > 70 ? "var(--ink)" : hyd > 40 ? "var(--warn)" : "var(--alert)", fontWeight: 700 }}>{hyd}%</span>
-        <span style={{ width: 1, height: 10, background: "var(--line-2)" }}/>
-        <span style={{ color: restColor, fontWeight: 700 }}>{restLabel}</span>
+      <button data-map-wellness onClick={() => setOpen(o => !o)} aria-expanded={open} aria-label={`Water ${hyd}%, on your feet ${restLabel}`} className="duo-chip" style={{ flex: "none" }}>
+        <span style={{ gap: 6, ...(hyd < 40 || restMin > 120 ? { boxShadow: "inset 0 0 0 1.5px var(--alert)" } : {}) }}>
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round"><path d="M12 3 C12 3 5 11 5 15.5 a7 7 0 0 0 14 0 C19 11 12 3 12 3 Z"/></svg>
+          <span style={{ color: hyd > 70 ? undefined : hyd > 40 ? "var(--warn)" : "var(--alert)" }}>{hyd}%</span>
+        </span>
       </button>
 
-      {open && (
+      {open && ((panel) => host ? ReactDOM.createPortal(panel, host) : panel)(
         <div style={{ position: "absolute", inset: 0, zIndex: 6 }}>
           <div onClick={() => setOpen(false)} style={{ position: "absolute", inset: 0, background: "rgba(var(--shade-rgb),0.4)" }}/>
           <div style={{
@@ -2070,6 +2066,7 @@ function MapScreen({ state, setState }) {
   const zoomInOff  = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   const zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   const zoomMoved  = useRealMap ? !realView.atHome : (mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0);
+  const [mapBox, setMapBox] = React.useState(null);   // where the wellness panel opens
   const [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   const [shareOpen, setShareOpen] = React.useState(false);
   const [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -2427,6 +2424,13 @@ function MapScreen({ state, setState }) {
     : gpsStatus === "unavailable" ? "N/A"
     : "DEMO";
   const gpsActive = gpsLive && (gpsStatus === "live" || gpsStatus === "locating");
+  // Far from the venue the locate button says how far, quietly: lit means "you
+  // are on this map". It replaces a second pill that repeated the news.
+  const awayLabel = gpsLive && gpsStatus === "live" && liveAvatar?.offSite
+    ? (liveAvatar.mi >= 1 ? `${Math.round(liveAvatar.mi).toLocaleString("en-US")} mi away` : "Outside the venue") : null;
+  // The stand-in dot is drawn only where checked geometry places it; say so there.
+  const demoDotShown = !!awayLabel && (!useRealMap || !!_realMapTarget(avatar));
+  const gpsLit = gpsActive && !awayLabel;
   // L7: the locate button says it works with no signal only where this
   // festival's map is on the device (one predicate, _mapCachedOffline).
   const mapCachedOffline = useMapCachedOffline(FESTIVAL_CONFIG);
@@ -2491,11 +2495,7 @@ function MapScreen({ state, setState }) {
       </div>
       {/* MAP + PEEK WINDOW — full bleed; chrome floats over the map
           (Apple Maps / Snap Map pattern). */}
-      <div style={{ flex: 1, position: "relative", overflow: "hidden", background: "var(--paper-2)" }}>
-        {/* Water + feet timers only on a real festival night (W15): before
-            the gates they counted down on a desk with no explanation. */}
-        {NOW.night != null && <WellnessPill />}
-
+      <div ref={setMapBox} style={{ flex: 1, position: "relative", overflow: "hidden", background: "var(--paper-2)" }}>
         {/* ── Top-right icon column — GPS toggle + Layers menu. Glass
             background so it reads over any map style. */}
         <div style={{
@@ -2510,22 +2510,27 @@ function MapScreen({ state, setState }) {
           <button data-map-locate={gpsLive ? "on" : "off"} onClick={() => setGpsLive(g => !g)} aria-label="Show me on the map" aria-pressed={gpsActive} style={{
             alignSelf: "flex-end",
             minWidth: 46, minHeight: 44, padding: gpsLive ? "6px 8px" : "7px 12px 7px 10px", borderRadius: "var(--rad-sm)",
-            background: gpsActive ? "var(--acc)" : "rgba(var(--glass),0.92)",
-            color: gpsActive ? "var(--on-acc)" : "var(--ink)", // denial is said by the banner; the chip stays quiet
-            border: gpsActive ? "none" : "1px solid var(--line-2)",
+            background: gpsLit ? "var(--acc)" : "rgba(var(--glass),0.92)",
+            color: gpsLit ? "var(--on-acc)" : "var(--ink)", // denial is said by the banner; the chip stays quiet
+            border: gpsLit ? "none" : "1px solid var(--line-2)",
             backdropFilter: "blur(10px)",
             WebkitBackdropFilter: "blur(10px)",
             cursor: "pointer",
-            display: "flex", flexDirection: gpsLive ? "column" : "row", alignItems: "center", gap: gpsLive ? 2 : 8,
+            display: "flex", flexDirection: gpsLive && !awayLabel ? "column" : "row", alignItems: "center", gap: gpsLive && !awayLabel ? 2 : 8,
             textAlign: "left",
             boxShadow: "0 4px 12px rgba(var(--shade-rgb),0.10)",
           }}>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" style={{ flexShrink: 0 }}>
               <path d="M12 2 L12 5 M12 19 L12 22 M2 12 L5 12 M19 12 L22 12"/>
               <circle cx="12" cy="12" r="6"/>
-              {gpsActive && <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>}
+              {gpsLit && <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>}
             </svg>
-            {gpsLive ? (
+            {awayLabel ? (
+              <span data-map-away style={{ display: "flex", flexDirection: "column", gap: 2 }}>
+                <span style={{ font: "600 13px/1.2 var(--f-ui)", whiteSpace: "nowrap" }}>{awayLabel}</span>
+                {demoDotShown && <span style={{ font: "400 11px/1.2 var(--f-ui)", color: "var(--ink-2)", whiteSpace: "nowrap" }}>Sample dot shown</span>}
+              </span>
+            ) : gpsLive ? (
               <span style={{ font: "500 11px/1 var(--f-data)", letterSpacing: "-0.01em" }}>{gpsLabel}</span>
             ) : (
               <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
@@ -2547,7 +2552,7 @@ function MapScreen({ state, setState }) {
             boxShadow: "0 4px 12px rgba(var(--shade-rgb),0.10)",
           }}>
             <button onClick={() => setMenuOpen(o => !o)} aria-label="Map layers" aria-pressed={menuOpen} style={{
-              width: 46, height: 36, padding: 0,
+              width: 46, height: 44, padding: 0,
               background: menuOpen ? "var(--acc)" : "transparent",
               color: menuOpen ? "var(--on-acc)" : "var(--ink)",
               border: "none",
@@ -2562,7 +2567,7 @@ function MapScreen({ state, setState }) {
               </svg>
             </button>
             <button onClick={zoomIn} disabled={zoomInOff} aria-label="Zoom in" style={{
-              width: 46, height: 36, padding: 0,
+              width: 46, height: 44, padding: 0,
               background: "transparent", border: "none",
               borderBottom: "1px solid var(--line)",
               cursor: zoomInOff ? "default" : "pointer",
@@ -2572,7 +2577,7 @@ function MapScreen({ state, setState }) {
               fontSize: 20, fontWeight: 500, lineHeight: 1,
             }}>+</button>
             <button onClick={zoomOut} disabled={zoomOutOff} aria-label="Zoom out" style={{
-              width: 46, height: 36, padding: 0,
+              width: 46, height: 44, padding: 0,
               background: "transparent", border: "none",
               cursor: zoomOutOff ? "default" : "pointer",
               opacity: zoomOutOff ? 0.35 : 1,
@@ -2597,7 +2602,7 @@ function MapScreen({ state, setState }) {
           <>
             <div onClick={() => setMenuOpen(false)} style={{ position: "fixed", inset: 0, zIndex: 5 }}/>
             <div role="group" aria-label="Map layers" style={{
-              position: "absolute", top: 90, right: 10, zIndex: 6,
+              position: "absolute", top: 62, right: 64, zIndex: 6,
               background: "var(--s1)", border: "none",
               borderRadius: "var(--rad-md)", padding: 6, minWidth: 232,
               boxShadow: "var(--e2)",
@@ -2729,12 +2734,12 @@ function MapScreen({ state, setState }) {
         {/* #6 Persistent live-sharing badge — sharing state is the trust
             backbone of the crew moat, so it's unmissable + one tap to stop
             (was buried in the overflow menu / a fumbleable GPS icon). */}
-        {/* Left column, under the Stylized/Satellite toggle (top 58): centred
+        {/* Left column, under the Map/Satellite toggle (top 12): centred
             at top 46 it covered that toggle at 390 and wrapped over it at 320.
             One line, and it names what is shared: the stage, never a position. */}
         {isSharing && (
           <button data-sharing-pill onClick={() => setShareState(null)} aria-label="Stop sharing your stage with your crew" style={{
-            position: "absolute", top: 108, left: 10, whiteSpace: "nowrap",
+            position: "absolute", top: 66, left: 10, whiteSpace: "nowrap",
             zIndex: 6, display: "flex", alignItems: "center", gap: 7,
             padding: "5px 12px", borderRadius: 999, cursor: "pointer", border: "none",
             background: "rgba(var(--signal-rgb),0.96)", color: "var(--ink)",
@@ -2743,22 +2748,6 @@ function MapScreen({ state, setState }) {
             <span style={{ width: 7, height: 7, borderRadius: 7, background: "var(--ink)", animation: "pulse 1.6s infinite" }}/>
             <span className="mono" style={{ fontSize: 9, letterSpacing: 1.2, fontWeight: 800 }}>SHARING STAGE · TAP TO STOP</span>
           </button>
-        )}
-
-        {/* Off-site demo pill — top-center near GPS denied; clarifies we're showing demo data */}
-        {liveAvatar?.offSite && !(gpsLive && gpsStatus === "denied") && (
-          <div style={{
-            position: "absolute", top: 12, left: "50%", transform: "translateX(-50%)",
-            zIndex: 4,
-            padding: "5px 12px", borderRadius: 999,
-            background: "rgba(var(--signal-rgb),0.95)", color: "var(--ink)",
-            backdropFilter: "blur(8px)",
-            boxShadow: "0 2px 10px rgba(var(--shade-rgb),0.15)",
-          }} title={`${liveAvatar.mi.toFixed(1)} mi from venue · showing demo`}>
-            <span className="mono" style={{ fontSize: 10, letterSpacing: 1, fontWeight: 700 }}>
-              {liveAvatar.mi >= 1 ? `${liveAvatar.mi.toFixed(0)} MI AWAY` : "OUTSIDE VENUE"} · DEMO
-            </span>
-          </div>
         )}
 
         {/* Rideshare FAB — hidden; accessible via ⋯ menu to reduce map clutter */}
@@ -2846,7 +2835,17 @@ function MapScreen({ state, setState }) {
                   }} className="duo-chip" aria-pressed={meetMode}><span>
                     <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{meetMode ? <path d="M6 6 L18 18 M18 6 L6 18"/> : <><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.3c2.6-.4 4.9 1.2 5.6 4.2"/></>}</svg>
                     {meetMode ? "Cancel" : "Meet up"}</span></button>
-                  <div className="no-scrollbar" style={{ display: "flex", gap: 3, flex: 1, overflowX: "auto", scrollbarWidth: "none" }}>
+                  {/* No stage pins to tap yet: the way to the gate is the most
+                      useful thing this map has. */}
+                  {useRealMap && !REAL_MAP_STAGES.length && venueDirectionsUrl(FESTIVAL_CONFIG) && (
+                    <a data-map-directions aria-label="Directions to the venue" className="duo-chip" href={venueDirectionsUrl(FESTIVAL_CONFIG)} target="_blank" rel="noopener noreferrer" style={{ flex: "none", textDecoration: "none" }}><span>
+                      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M21 3 L3 10.5 L10.5 13.5 L13.5 21 Z"/></svg>
+                      <b data-map-directions-word style={{ font: "inherit" }}>Directions</b></span></a>
+                  )}
+                  {/* Water + feet timers only on a real festival night (W15):
+                      before the gates they counted down with no explanation. */}
+                  {NOW.night != null && <WellnessPill host={mapBox} />}
+                  <div className="no-scrollbar" style={{ display: "flex", gap: 3, flex: 1, minWidth: 0, overflowX: "auto", scrollbarWidth: "none" }}>
                     {friends.map(f => {
                       const unread = unreadCount(f.id);
                       return (
@@ -2877,8 +2876,8 @@ function MapScreen({ state, setState }) {
                   </div>
                   <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} style={{
                     background: "var(--paper-2)", border: "1px solid var(--line-2)",
-                    borderRadius: 999, width: 26, height: 22, padding: 0,
-                    cursor: "pointer", flexShrink: 0, fontSize: 14, fontWeight: 700,
+                    borderRadius: 999, width: 40, height: 34, padding: 0,
+                    cursor: "pointer", flexShrink: 0, fontSize: 16, fontWeight: 700,
                     display: "flex", alignItems: "center", justifyContent: "center", color: "var(--ink)",
                   }}>⋯</button>
                 </div>
@@ -3598,15 +3597,17 @@ function StageIcon({ id, cx, cy, r, on, color }) {
 // venue-only view uses: at 55° the far stages crowd toward the horizon and
 // their pills collide at the opening zoom (Summerfest, #313 review).
 const OPENING_PITCH_PINNED = 40;
+// The accent's dark-mode value: the real map is a night map in both modes.
+const VENUE_GLOW = "#8FD9CB";
 
 // ─── Map styles (kept simple, all free / no token required) ──────
 const REAL_MAP_STYLES = {
   stylized: {
-    label: "STYLIZED",
+    label: "Map",
     url: "https://tiles.openfreemap.org/styles/liberty",
   },
   satellite: {
-    label: "SATELLITE",
+    label: "Satellite",
     // Inline raster style: Esri World Imagery tiles, free for non-commercial.
     // If commercial use becomes a concern, swap to Mapbox/MapTiler satellite.
     style: {
@@ -4936,47 +4937,42 @@ function RealMap({
       const applyPlurskyPalette = () => {
         try {
           const layers = map.getStyle().layers || [];
+          // One quiet night palette in the app's own greens: ground, water,
+          // buildings and roads step up in lightness only, so the venue, the
+          // stages and you are the one bright thing on the map. (Roads used to
+          // be orange and red, and the streets outshone the festival.)
+          const NIGHT = { ground: "#121A1B", water: "#16303A", park: "#16231F", building: "#26393A", major: "#50696B", mid: "#3B4F51", minor: "#2A3A3C", text: "#A9BBBA" };
+          const set = (id, k, v) => { try { map.setPaintProperty(id, k, v); } catch {} };
           layers.forEach((lyr) => {
             const id = lyr.id || "";
-            // Water — deep horizon purple
-            if (/water|river|ocean|lake/i.test(id) && lyr.type === "fill") {
-              map.setPaintProperty(id, "fill-color", "#2a1a3d");
+            if (lyr.type === "background") set(id, "background-color", NIGHT.ground);
+            if (/water|river|ocean|lake/i.test(id) && lyr.type === "fill") set(id, "fill-color", NIGHT.water);
+            if (/(park|landuse|landcover|natural|grass|wood|forest)/i.test(id) && lyr.type === "fill") {
+              set(id, "fill-color", NIGHT.park);
+              set(id, "fill-opacity", 0.6);
             }
-            // Park / landuse — dim ink with very low opacity
-            if (/(park|landuse|natural|grass|wood|forest)/i.test(id) && lyr.type === "fill") {
-              map.setPaintProperty(id, "fill-color", "#1a120d");
-              map.setPaintProperty(id, "fill-opacity", 0.22);
-            }
-            // 3D buildings — SHOWN (Jake, 2026-09-11: "unhide the
-            // building-3d layer"). Liberty's extrusion layer gives the
-            // venue real massing at the 55° default pitch, tinted into the
-            // night palette so the stage pillars and pills stay the
-            // brightest things on the map.
+            // 3D buildings: SHOWN (Jake, 2026-09-11: "unhide the building-3d
+            // layer"), so the venue has real massing.
             if (lyr.type === "fill-extrusion" && /building/i.test(id)) {
               try { map.setLayoutProperty(id, "visibility", "visible"); } catch {}
-              try { map.setPaintProperty(id, "fill-extrusion-color", "#3a2a4d"); } catch {}
-              try { map.setPaintProperty(id, "fill-extrusion-opacity", 0.72); } catch {}
+              set(id, "fill-extrusion-color", NIGHT.building);
+              set(id, "fill-extrusion-opacity", 0.8);
             }
-            // Flat building footprints + parking — still hidden: under the
-            // extrusions they only double-draw, and parking lots clutter
-            // the festival ground.
+            // Flat building footprints and parking stay hidden: under the
+            // extrusions they only double-draw.
             else if (/(building|parking|housenum)/i.test(id) && lyr.type === "fill") {
               try { map.setLayoutProperty(id, "visibility", "none"); } catch {}
             }
-            // Roads — ember on motorways, flare on secondary, muted on side
             if (lyr.type === "line" && /road|highway|street|motorway|primary|secondary|tertiary|service|bridge|tunnel|path/i.test(id)) {
-              if (/motorway|primary|trunk/.test(id))   map.setPaintProperty(id, "line-color", "#e85d2e");
-              else if (/secondary|tertiary/.test(id))   map.setPaintProperty(id, "line-color", "#f59a36");
-              else                                       map.setPaintProperty(id, "line-color", "rgba(247,237,224,0.35)");
+              // Rail ties and footpaths draw as dashes that read as noise here.
+              if (/rail|path|pedestrian/i.test(id)) { try { map.setLayoutProperty(id, "visibility", "none"); } catch {} return; }
+              const c = /casing/i.test(id) ? NIGHT.ground : /motorway|primary|trunk/.test(id) ? NIGHT.major : /secondary|tertiary/.test(id) ? NIGHT.mid : NIGHT.minor;
+              set(id, "line-color", c);
             }
-            // Text labels — keep mono-cap feel; recolor to paper
             if (lyr.type === "symbol") {
-              try { map.setPaintProperty(id, "text-color", "rgba(247,237,224,0.85)"); } catch {}
-              try { map.setPaintProperty(id, "text-halo-color", "rgba(10,6,24,0.85)"); } catch {}
-            }
-            // Background = deep night sky
-            if (lyr.type === "background") {
-              map.setPaintProperty(id, "background-color", "#0a0618");
+              set(id, "text-color", NIGHT.text);
+              set(id, "text-halo-color", NIGHT.ground);
+              set(id, "text-halo-width", 1.4);
             }
           });
         } catch {}
@@ -5112,7 +5108,7 @@ function RealMap({
               type: "fill",
               source: "outside-mask",
               paint: {
-                "fill-color":   "#eee0cb",  // Plursky --paper-2
+                "fill-color":   "#121A1B",  // the night map's own ground
                 "fill-opacity": 0.97,
                 "fill-antialias": true,
               },
@@ -5142,6 +5138,18 @@ function RealMap({
               },
             });
           }
+        });
+
+        // With no stage to pin, the venue itself is what this map is for: its
+        // surveyed outline (venue.footprint, never the estimated box) lit in
+        // the accent, over streets or satellite.
+        _safeLayer("venue-line", () => {
+          const ring = !stages.length && _footprintRing();
+          if (!ring) return;
+          if (!map.getSource("venue-line")) map.addSource("venue-line", { type: "geojson", data: { type: "Feature", geometry: { type: "Polygon", coordinates: [ring] } } });
+          if (!map.getLayer("venue-fill")) map.addLayer({ id: "venue-fill", type: "fill", source: "venue-line", paint: { "fill-color": VENUE_GLOW, "fill-opacity": 0.14 } });
+          if (!map.getLayer("venue-glow")) map.addLayer({ id: "venue-glow", type: "line", source: "venue-line", layout: { "line-join": "round" }, paint: { "line-color": VENUE_GLOW, "line-width": 14, "line-blur": 12, "line-opacity": 0.55 } });
+          if (!map.getLayer("venue-line")) map.addLayer({ id: "venue-line", type: "line", source: "venue-line", layout: { "line-join": "round" }, paint: { "line-color": VENUE_GLOW, "line-width": 2.5 } });
         });
 
         // Plursky-native stage zone glows — colored ground patches in each
@@ -5406,7 +5414,7 @@ function RealMap({
         // 125 styledata in 2 s on III Points and on ACL). The style never
         // settles, so map "load" never fires and the avatar, stage and
         // landmark markers it adds never appear, while the GPU churns.
-        const _top = ["outside-mask", "festival-floor", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
+        const _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
         const _order = (() => { try { return (map.getStyle().layers || []).map((l) => l.id); } catch { return []; } })();
         const _tail = _order.slice(_order.length - _top.length);
         if (_top.some((id, i) => _tail[i] !== id)) _top.forEach((id) => {
@@ -5456,7 +5464,11 @@ function RealMap({
         // The moment-pin count is ours and sits above the mask, so it stays.
         try {
           (map.getStyle().layers || []).forEach((lyr) => {
-            if (lyr.type === "symbol" && lyr.id !== MOMENT_PIN_COUNT) map.setLayoutProperty(lyr.id, "visibility", "none");
+            if (lyr.type !== "symbol" || lyr.id === MOMENT_PIN_COUNT) return;
+            // On an open street map (no mask, no festival art over it) the
+            // street names stay: they are how you find the gate.
+            const street = /^highway-name-(major|minor)/.test(lyr.id) && !map.getLayer("outside-mask") && POSTER_TIER === "none";
+            map.setLayoutProperty(lyr.id, "visibility", street ? "visible" : "none");
           });
         } catch {}
 
@@ -5549,6 +5561,21 @@ function RealMap({
             .addTo(map);
         });
         _mapLog("[plursky-map] stage name pills added:", stages.length);
+
+        // No stages to name: name the venue, on its own ground.
+        const _venueName = FESTIVAL_CONFIG.venue?.name;
+        const _venueRing = _footprintRing();
+        if (!stages.length && _venueName && POSTER_TIER === "none") {
+          const xs = _venueRing ? _venueRing.map(p => p[0]) : [FESTIVAL_CONFIG.gps?.lng ?? 0], ys = _venueRing ? _venueRing.map(p => p[1]) : [FESTIVAL_CONFIG.gps?.lat ?? 0];
+          const el = document.createElement("div");
+          el.setAttribute("data-realmap-venue", "");
+          el.style.cssText = "max-width:200px;padding:7px 13px;border-radius:999px;background:rgba(18,26,27,0.94);color:#F2F2EA;text-align:center;" +
+            `box-shadow:inset 0 0 0 1.5px ${VENUE_GLOW},0 6px 18px rgba(0,0,0,0.45);font:700 14px/1.2 var(--f-ui);pointer-events:none;`;
+          el.textContent = _venueName;
+          new maplibregl.Marker({ element: el, anchor: "center" })
+            .setLngLat([(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2])
+            .addTo(map);
+        }
 
         // Opening view (#313 review: Summerfest's pills piled up under the
         // style switch). Frame the pinned stages inside the chrome — the
@@ -6006,14 +6033,14 @@ function RealMap({
           flipped true for some users → toggle was hidden). */}
       {packMode ? (
         <div role="status" className="duo-code" style={{
-          position: "absolute", top: 58, left: 10, zIndex: 4,
+          position: "absolute", top: 12, left: 10, zIndex: 4,
           background: "var(--offline-badge-bg, var(--paper))", color: "var(--ink)",
           borderColor: "rgba(var(--ink-rgb),0.18)", padding: "8px 10px 7px",
           backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)",
         }}>OFFLINE — SHOWING CACHED MAP</div>
       ) : (
       <div ref={styleSwitchRef} data-realmap-style-switch style={{
-        position: "absolute", top: 58, left: 10, zIndex: 4,
+        position: "absolute", top: 12, left: 10, zIndex: 4,
         display: "flex", background: "var(--paper)",
         border: "1px solid rgba(var(--ink-rgb),0.18)",
         borderRadius: 999, padding: 3, gap: 2,
@@ -6026,9 +6053,8 @@ function RealMap({
             <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} style={{
               background: on ? "var(--acc)" : "transparent",
               color: on ? "var(--on-acc)" : "var(--ink)", border: "none",
-              padding: "0 12px", minHeight: 36, borderRadius: 999,
-              fontFamily: "var(--f-ui)", fontSize: 11,
-              letterSpacing: ".04em", fontWeight: 700,
+              padding: "0 14px", minHeight: 36, borderRadius: 999,
+              fontFamily: "var(--f-ui)", fontSize: 13, fontWeight: 600,
               cursor: "pointer", transition: "background 0.15s",
             }}>{cfg.label}</button>
           );

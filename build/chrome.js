@@ -1410,7 +1410,8 @@ function DuoFace({
   size,
   ring = "",
   style,
-  className = ""
+  className = "",
+  tone = (null)
 }) {
   var resolved = useArtistPhoto(name);
   var rec = getArtistImage(name);
@@ -1421,9 +1422,10 @@ function DuoFace({
     "aria-hidden": "true",
     "data-face": name,
     "data-photo-source": photo ? rec?.source || "" : "initials",
+    "data-tone": !photo && tone ? "" : undefined,
     style: {
-      ...(!photo && _duoFaceAccent() ? {
-        "--face-acc": _duoFaceAccent()
+      ...(!photo && (tone || _duoFaceAccent()) ? {
+        "--face-acc": tone || _duoFaceAccent()
       } : {}),
       ...(size ? {
         width: size,
@@ -1442,13 +1444,15 @@ function DuoFace({
 function DuoAvatar({
   name,
   size = 40,
-  ring = ""
+  ring = "",
+  tone = (null)
 }) {
   var ms = _duoMembers(name);
   if (ms.length < 2) return React.createElement(DuoFace, {
     name: name,
     size: size,
-    ring: ring
+    ring: ring,
+    tone: tone
   });
   return React.createElement("span", {
     className: "duo-avp",
@@ -1460,10 +1464,12 @@ function DuoAvatar({
   }, React.createElement(DuoFace, {
     name: ms[0],
     ring: ring,
+    tone: tone,
     className: "duo-avp-a"
   }), React.createElement(DuoFace, {
     name: ms[1],
     ring: ring,
+    tone: tone,
     className: "duo-avp-b"
   }));
 }
