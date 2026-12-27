@@ -1,8 +1,13 @@
-# Festival watch — 2026-12-27 12:32 UTC
+# Festival watch — 2026-12-27 13:27 UTC
 
-Checked 7 festival editions (8 page reads). Read-only: nothing in the app changed.
+Checked 44 festival editions (61 page reads, 2 failed). Read-only: nothing in the app changed.
 
 ## New since the last check (0)
 
 Nothing new.
+
+## Pages that did not load
+
+- parookaville-2027 https://www.parookaville.com/de/line-up (404)
+- parookaville-2027 https://www.parookaville.com/en/line-up (404)
 
