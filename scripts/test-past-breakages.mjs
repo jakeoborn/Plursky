@@ -18,6 +18,7 @@
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
 //   wellness   the map's wellness panel reads on paper, in Light and Dark, at every level
 //   satellite  the map's style button changes the map
+//   untimed    a festival night with no published set times is not "all done"
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -166,6 +167,32 @@ const CASES = {
     check(!(await chips()).includes("Live"), "filters: a Live filter is offered with no set times");
     check(await page.evaluate(() => _lineupUnsplit([{ label: "TBA" }]) && !_lineupUnsplit([{ label: "FRI" }, { label: "SAT" }])), "filters: an unsplit lineup is not recognised, so its tab reads \"TBA 20\"");
     await page.context().close();
+  },
+
+  async untimed() {
+    // Night 2 of a festival whose set times were never published: Countdown, Lights All
+    // Night and Decadence Colorado two days before New Year's Eve 2026. The times are taken
+    // away here, so the case never waits on a real announcement.
+    const ids = await (async () => { const p = await open("lost-lands-2026"); const v = await p.evaluate(() => [1, 2].map(d => ARTISTS.find(a => a.day === d).id)); await p.context().close(); return v; })();
+    const at = async (hhmm, saved) => {
+      const [y, m, d] = [2026, 9, 17];   // night 2 of Lost Lands 2026
+      const page = await open("lost-lands-2026", { now: `${y}-0${m}-${d}T${hhmm}:00-04:00`, storage: { "lost-lands-2026_saved_v1": JSON.stringify(saved) } });
+      await page.evaluate(() => { window.ARTISTS = ARTISTS.map(a => ({ ...a, start: "", end: "" })); FESTIVALS_REGISTRY.find(f => f.config.id === "lost-lands-2026").scheduleTBA = true; window._pushNav({ tab: "lineup" }); });
+      await page.clock.setFixedTime(new Date(Date.parse(`${y}-0${m}-${d}T${hhmm}:00-04:00`) + 31000));   // past NOW's 30 s cache
+      await page.waitForTimeout(300);
+      await page.evaluate(() => window._pushNav({ tab: "home" }));
+      await page.waitForTimeout(500);
+      const out = { text: await text(page), name: await page.evaluate(id => ARTISTS.find(a => a.id === id).name, ids[1]), day: await page.evaluate(() => NOW.day), night: await page.evaluate(() => NOW.night), errors: page.errors };
+      await page.context().close();
+      return out;
+    };
+    const on = await at("22:30", ids), off = await at("22:30", []), noon = await at("09:00", ids);
+    check(on.night === 2 && on.day === 2, `untimed: on night 2 the day reads ${on.day}, night ${on.night}`);
+    check(!/all done/i.test(on.text), "untimed: saved sets read \"all done\" though no set time was published");
+    check(/hasn.t published set times/i.test(on.text) && on.text.toLowerCase().includes(on.name.toLowerCase()), "untimed: Today does not list tonight's saved artist");
+    check(!/live now|on now/i.test(off.text) && /set times not out yet/i.test(off.text), "untimed: with nothing saved, Today points at an act that is on now");
+    check(/STARTS \d/i.test(noon.text) && !/your night is on/i.test(noon.text), "untimed: the night reads as on hours before it opens");
+    check(![...on.errors, ...off.errors, ...noon.errors].length, `untimed: ${[...on.errors, ...off.errors, ...noon.errors][0]}`);
   },
 
   async search() {
