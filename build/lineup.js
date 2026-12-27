@@ -2364,13 +2364,13 @@ function LineupScreen({
     style: {
       fontSize: 15
     }
-  }, "Set times pending from the festival"), React.createElement("div", {
+  }, Date.now() > (FESTIVAL_CONFIG.endMs || Infinity) ? "No set times for this one" : "Set times pending from the festival"), React.createElement("div", {
     className: "duo-body-s duo-ink2",
     style: {
       marginTop: 2,
       fontWeight: 400
     }
-  }, "Browse the lineup announced so far. Save the acts you want now. We add set times here after ", FESTIVAL_CONFIG.shortName || "the festival", " publishes them.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
+  }, Date.now() > (FESTIVAL_CONFIG.endMs || Infinity) ? `${FESTIVAL_CONFIG.shortName || "The festival"} is over. This is who was on the bill.` : `Browse the lineup announced so far. Save the acts you want now. We add set times here after ${FESTIVAL_CONFIG.shortName || "the festival"} publishes them.`)), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
     var {
       acts,
       billed

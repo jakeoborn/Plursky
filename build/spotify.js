@@ -11595,7 +11595,18 @@ function MemoriesScreen({
     className: "mem-first"
   }, React.createElement("h2", null, "Your weekend, remembered"), React.createElement("p", null, _memoriesImportCopy(pickerAvailable, scanAvailable).invite), pickerAvailable ? React.createElement(FieldButton, {
     onClick: handlePickClick
-  }, "Import from camera roll") : React.createElement("p", null, "Sets you mark as attended on the Lineup still build your library and your recap.")), totalCount === 0 && attendedTotal > 0 && React.createElement("div", {
+  }, "Import from camera roll") : React.createElement("p", null, "The sets you mark as seen still build your library and your recap."), caughtSetsAsk(state.saved).length > 0 && React.createElement(FieldButton, {
+    "data-mem-mark-sets": true,
+    kind: "secondary",
+    style: {
+      marginTop: 10
+    },
+    onClick: () => setState(s => ({
+      ...s,
+      tab: "recap",
+      artist: null
+    }))
+  }, "Mark the sets you saw")), totalCount === 0 && attendedTotal > 0 && React.createElement("div", {
     style: {
       marginTop: 16
     }
@@ -12044,6 +12055,25 @@ function MemoriesScreen({
     onChange: () => setAll(_readMoments())
   }), view === "library" && filter !== "recaps" && Object.values(getAllAttended()).some(ids => ids.length > 0) && React.createElement(PhotoCreditLink, null)));
 }
+function caughtSetsAsk(savedIds) {
+  var now = Date.now(),
+    H = 3600000;
+  var w2 = FESTIVAL_CONFIG.weekendStartMs?.W2;
+  var past = d => !!d && typeof d.midnightUtc === "number" && now >= d.midnightUtc + 32 * H;
+  var played = a => {
+    var d = artistDayDate(a);
+    if (past(d)) return true;
+    if (w2 && now < w2 && a.weekend !== "W2" && past(FESTIVAL_CONFIG.dayDates?.[a.day])) return true;
+    if (!d || now < d.midnightUtc + 8 * H) return false;
+    var t = setTimingMin(a);
+    return t && t.start != null ? toNightMin(NOW.time) >= t.start : !tonightStartsAt();
+  };
+  var mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(a => a && played(a));
+  return festivalDayNums().map(n => ({
+    n,
+    sets: mine.filter(a => a.day === n)
+  })).filter(d => d.sets.length > 0);
+}
 function AttendanceReview({
   night,
   savedNightArtists
@@ -12159,7 +12189,7 @@ function AttendanceReview({
         marginTop: 2,
         fontWeight: 600
       }
-    }, (stage?.short || "").toUpperCase(), " · ", setTimeLabel(a)), tracked && tracked.label && React.createElement("span", {
+    }, [(stage?.short || "").toUpperCase(), a.start ? setTimeLabel(a) : "SET TIME NOT PUBLISHED"].filter(Boolean).join(" · ")), tracked && tracked.label && React.createElement("span", {
       "data-set-track-badge": true,
       className: "mono",
       style: {
@@ -13760,11 +13790,12 @@ function _computeRecap(state) {
     var em = window.toNightMin?.(a.end) || 0;
     stageMinutes[a.stage] = (stageMinutes[a.stage] || 0) + Math.max(0, em - sm);
   });
-  var topStageId = Object.keys(stageMinutes).sort((x, y) => stageMinutes[y] - stageMinutes[x])[0];
+  var topStageId = Object.keys(stageMinutes).filter(k => stageMinutes[k] > 0).sort((x, y) => stageMinutes[y] - stageMinutes[x])[0];
   var topStage = topStageId ? STAGES.find(s => s.id === topStageId) : null;
   var topStageMin = topStageId ? stageMinutes[topStageId] : 0;
   var byGenre = {};
-  caughtArtists.forEach(a => {
+  var genreOf = a => /[a-z0-9]/i.test(a.genre || "") ? a.genre : "";
+  caughtArtists.filter(genreOf).forEach(a => {
     byGenre[a.genre] = (byGenre[a.genre] || 0) + 1;
   });
   var topGenre = Object.keys(byGenre).sort((x, y) => byGenre[y] - byGenre[x])[0] || null;
@@ -13781,7 +13812,7 @@ function _computeRecap(state) {
   var headlinersCaught = caughtArtists.filter(a => a.tier === 3);
   var headlinerNames = headlinersCaught.map(a => a.name);
   var sunriseSets = caughtArtists.filter(a => {
-    var [h] = a.start.split(":").map(Number);
+    var h = a.start ? Number(a.start.split(":")[0]) : -1;
     return h >= 4 && h <= 8;
   });
   var hiddenGem = null;
@@ -13805,11 +13836,11 @@ function _computeRecap(state) {
   var photoMoments = allMoments.filter(m => m.photoId);
   var videoMoments = allMoments.filter(m => m.kind === "video");
   var heroPhotoMoment = photoMoments.filter(m => m.kind !== "video").slice().sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0))[0] || null;
-  var stagesVisited = Array.from(new Set(caughtArtists.map(a => a.stage)));
+  var stagesVisited = Array.from(new Set(caughtArtists.map(a => a.stage))).filter(id => STAGES.some(s => s.id === id));
   var stagesVisitedNames = stagesVisited.map(id => STAGES.find(s => s.id === id)).filter(Boolean).map(s => s.name);
   var _artistEpochM = a => {
     var dm = CFG?.dayDates?.[a._night];
-    if (!dm) return 0;
+    if (!dm || !a.start) return 0;
     var [h, m] = a.start.split(":").map(Number);
     return dm.midnightUtc + (h < 6 ? h + 24 : h) * 3600000 + m * 60000;
   };
@@ -13865,7 +13896,7 @@ function _computeRecap(state) {
     genreBreakdown: (() => {
       var counts = {};
       caughtArtists.forEach(a => {
-        var g = (a.genre || "").toLowerCase();
+        var g = genreOf(a).toLowerCase();
         if (g) counts[g] = (counts[g] || 0) + 1;
       });
       return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([genre, count]) => ({
@@ -13879,7 +13910,7 @@ function _computeRecap(state) {
       var energy = 0,
         total = 0;
       caughtArtists.forEach(a => {
-        var g = (a.genre || "").toLowerCase();
+        var g = genreOf(a).toLowerCase();
         if (!g) return;
         total++;
         if (highEnergy.some(k => g.includes(k))) energy++;else if (chill.some(k => g.includes(k))) energy -= 0.3;else energy += 0.5;
@@ -13940,17 +13971,19 @@ function WrappedStory({
   var heroUrl = useMomentPhoto(recap.heroPhotoMoment?.photoId);
   var cards = React.useMemo(() => {
     var c = [];
+    var n = (v, word) => `${v} ${word}${v === 1 ? "" : "s"}`;
+    var stages = recap.stagesVisitedCount > 0 ? n(recap.stagesVisitedCount, "stage") : "";
     c.push({
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: _festivalYearKicker(CFG),
       headline: React.createElement(React.Fragment, null, "Your ", React.createElement("em", null, "Wrapped")),
-      sub: `${recap.setsCount} sets · ${recap.nights} nights · ${recap.stagesVisitedCount} stages`
+      sub: [n(recap.setsCount, "set"), n(recap.nights, "night"), stages].filter(Boolean).join(" · ")
     });
     if (recap.setsCount > 0) c.push({
       bg: "linear-gradient(155deg, #1a120d 0%, #e85d2e 100%)",
       kicker: "SETS CAUGHT",
       headline: React.createElement(React.Fragment, null, recap.setsCount),
-      sub: `across ${recap.nights} night${recap.nights !== 1 ? "s" : ""} and ${recap.stagesVisitedCount} stages`
+      sub: `across ${[n(recap.nights, "night"), stages].filter(Boolean).join(" and ")}`
     });
     if (recap.topStage) c.push({
       bg: `linear-gradient(155deg, #0a0618 0%, ${recap.topStage.color} 100%)`,
@@ -13962,7 +13995,10 @@ function WrappedStory({
       bg: "linear-gradient(155deg, #0a0618 0%, #ec4899 100%)",
       kicker: "TOP GENRE",
       headline: React.createElement(React.Fragment, null, recap.topGenre),
-      sub: recap.genreBreakdown ? Object.entries(recap.genreBreakdown).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([g, n]) => `${g}: ${n}`).join(" · ") : ""
+      sub: (recap.genreBreakdown || []).slice(0, 3).map(({
+        genre,
+        count
+      }) => `${genre}: ${count}`).join(" · ")
     });
     if (recap.totalMin > 0) {
       var mi = recap.walkingMetersHi ? (recap.walkingMetersHi / 1609.34).toFixed(1) : null;
@@ -13974,7 +14010,7 @@ function WrappedStory({
             fontSize: "0.5em"
           }
         }, " hours")),
-        sub: mi ? `~${mi} miles walked between stages` : `${recap.setsCount} sets across ${recap.nights} nights`
+        sub: mi ? `~${mi} miles walked between stages` : `${n(recap.setsCount, "set")} across ${n(recap.nights, "night")}`
       });
     }
     if (recap.sunriseSetsCount > 0) c.push({
@@ -14040,7 +14076,7 @@ function WrappedStory({
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: "THAT'S A WRAP",
       headline: React.createElement(React.Fragment, null, "See you next year"),
-      sub: `${recap.setsCount} sets · ${recap.stagesVisitedCount} stages · ${recap.momentsCount} memories`,
+      sub: [n(recap.setsCount, "set"), stages, recap.momentsCount > 0 ? recap.momentsCount === 1 ? "1 memory" : `${recap.momentsCount} memories` : ""].filter(Boolean).join(" · "),
       final: true
     });
     return c;
@@ -17024,6 +17060,73 @@ function _RecapVideoCard({
     }
   }, vidState === "rendering" ? "RENDERING…" : "CREATE RECAP VIDEO"));
 }
+function RecapStart({
+  state,
+  onDone
+}) {
+  var nights = caughtSetsAsk(state.saved);
+  var [count, setCount] = React.useState(() => getAttendedCount());
+  React.useEffect(() => {
+    var refresh = () => setCount(getAttendedCount());
+    window.addEventListener("plursky-attended-change", refresh);
+    return () => window.removeEventListener("plursky-attended-change", refresh);
+  }, []);
+  if (!nights.length) {
+    return React.createElement("div", {
+      style: {
+        padding: "40px 0 24px",
+        textAlign: "center"
+      }
+    }, React.createElement("h2", {
+      className: "duo-headline",
+      style: {
+        margin: "0 0 8px"
+      }
+    }, "Nothing to recap yet"), React.createElement("p", {
+      className: "duo-body-s duo-ink2",
+      style: {
+        margin: 0
+      }
+    }, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."));
+  }
+  return React.createElement("div", {
+    "data-recap-start": true,
+    style: {
+      padding: "12px 0 24px"
+    }
+  }, React.createElement("h2", {
+    className: "duo-headline",
+    style: {
+      margin: "0 0 4px"
+    }
+  }, "Which sets did you see?"), React.createElement("p", {
+    className: "duo-body-s duo-ink2",
+    style: {
+      margin: 0
+    }
+  }, "Tap each one. No photos needed."), nights.map(d => React.createElement("section", {
+    key: d.n,
+    style: {
+      marginTop: 16
+    }
+  }, React.createElement("h3", {
+    className: "duo-body-s",
+    style: {
+      margin: 0,
+      fontWeight: 650
+    }
+  }, FESTIVAL_CONFIG.dayDates?.[d.n]?.name || `Day ${d.n}`), React.createElement(AttendanceReview, {
+    night: d.n,
+    savedNightArtists: d.sets
+  }))), count > 0 && React.createElement("div", {
+    style: {
+      marginTop: 16
+    }
+  }, React.createElement(FieldButton, {
+    "data-recap-see": true,
+    onClick: onDone
+  }, "See my recap")));
+}
 function RecapScreen({
   state,
   setState
@@ -17130,27 +17233,15 @@ function RecapScreen({
       style: {
         padding: "10px 20px 94px"
       }
-    }, React.createElement("div", {
-      style: {
-        padding: "40px 0 24px",
-        textAlign: "center"
+    }, React.createElement(RecapStart, {
+      state: state,
+      onDone: () => {
+        _archiveRecap(CFG.id, _computeRecap(state));
+        setState(s => ({
+          ...s
+        }));
       }
-    }, React.createElement("div", {
-      className: "serif",
-      style: {
-        fontSize: 24,
-        color: "var(--muted)",
-        fontStyle: "italic",
-        marginBottom: 8
-      }
-    }, "Nothing to recap yet"), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 10,
-        letterSpacing: 1.2,
-        color: "var(--muted)"
-      }
-    }, "MARK SETS YOU CAUGHT IN MEMORIES — TODAY'S WEEKEND RECAP WILL FILL IN")), React.createElement(FestivalYearCard, {
+    }), React.createElement(FestivalYearCard, {
       yearData: yearData
     }), archived.length > 0 && React.createElement(FestivalArchiveList, {
       archive: archived
@@ -17273,7 +17364,7 @@ function RecapScreen({
       color: "var(--media-ink-2)",
       marginTop: 3
     }
-  }, "SETS CAUGHT")), React.createElement("div", null, React.createElement("div", {
+  }, "SETS CAUGHT")), recap.totalMin > 0 && React.createElement("div", null, React.createElement("div", {
     className: "serif",
     style: {
       fontSize: 36,

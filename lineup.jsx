@@ -1676,9 +1676,11 @@ function LineupScreen({ state, setState }) {
             "When I scroll down it's weird"). LIST only: TBA forces list mode. */}
         {_schedTBA && viewMode === "list" && (
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
-            <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
+            <div className="duo-headline" style={{ fontSize: 15 }}>{Date.now() > (FESTIVAL_CONFIG.endMs || Infinity) ? "No set times for this one" : "Set times pending from the festival"}</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              Browse the lineup announced so far. Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
+              {Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)
+                ? `${FESTIVAL_CONFIG.shortName || "The festival"} is over. This is who was on the bill.`
+                : `Browse the lineup announced so far. Save the acts you want now. We add set times here after ${FESTIVAL_CONFIG.shortName || "the festival"} publishes them.`}
             </div>
           </div>
         )}

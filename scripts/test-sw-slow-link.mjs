@@ -13,6 +13,9 @@
 //   3. a slow network loses the race but still refreshes the cache in the
 //      background, so the NEXT open has the new copy;
 //   4. offline still opens from the cache;
+//   4b. a deploy whose install loses one file (the signal drops) leaves the
+//      saved app alone, a good install afterwards takes over without
+//      downloading the pictures again, and one missing picture blocks nothing;
 //   5. negative control: the same held-network open on main's previous sw.js
 //      (network-first, no deadline) shows no readable row, so (1) measures the fix;
 //   6. negative control: the static SEO fallback in index.html is not "ready".
@@ -27,6 +30,7 @@ import { wireVendor } from './lib/vendor-cdn.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SW_NEW = readFileSync(join(ROOT, 'sw.js'));
+const APP_VER = SW_NEW.toString('utf8').match(/APP_VER    = '(v[^']+)'/)[1];
 // The pre-fix own-origin handler, rebuilt from this sw.js so the control
 // tracks the current precache list: only the own-origin respondWith changes.
 const SW_OLD = (() => {
@@ -44,6 +48,15 @@ const SW_OLD = (() => {
   return Buffer.from(out);
 })();
 
+// The pre-fix install handler: everything atomic, a failure only warned about.
+const SW_OLD_INSTALL = (() => {
+  const s = SW_NEW.toString('utf8');
+  const out = s.replace(/  e\.waitUntil\(\(async \(\) => \{[\s\S]*?\n  \}\)\(\)\);/, `  e.waitUntil(caches.open(CACHE).then(c =>
+    c.addAll(LOCAL.map(u => new Request(u, { cache: 'no-store' }))).catch(err => console.warn('[sw]', err))));`);
+  if (out === s) throw new Error('negative control: could not find the install handler in sw.js');
+  return Buffer.from(out);
+})();
+
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.json': 'application/json',
   '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.woff2': 'font/woff2', '.jpg': 'image/jpeg' };
 
@@ -57,7 +70,7 @@ const ok = (cond, msg) => { if (cond) { passes++; console.log(`  ✓ ${msg}`); }
 const SLOW_MS = 6000;
 function startServer(swBody) {
   const held = [];
-  const state = { marker: 'm0', held: 0, builds: 0, _mode: 'normal',
+  const state = { marker: 'm0', held: 0, builds: 0, pictures: 0, fail: null, version: null, _mode: 'normal',
     get mode() { return this._mode; },
     // Leaving 'hold' drops the held sockets: the browser keeps only six
     // HTTP/1.1 connections per host, and six held ones would queue every
@@ -69,10 +82,12 @@ function startServer(swBody) {
     if (path === '/' || path === '') path = '/index.html';
     const file = join(ROOT, path);
     if (path.startsWith('/build/')) state.builds++;
+    if (/^\/(artist-photos|festival-art)\//.test(path)) state.pictures++;
+    if (path === state.fail) return void res.socket.destroy();
     const send = () => {
       if (path === '/sw.js') {
         res.writeHead(200, { 'content-type': TYPES['.js'], 'cache-control': 'no-store' });
-        return res.end(swBody);
+        return res.end(state.version ? swBody.toString('utf8').replaceAll(APP_VER, state.version) : swBody);
       }
       if (!file.startsWith(ROOT) || !existsSync(file) || statSync(file).isDirectory()) { res.writeHead(404); return res.end(); }
       let body = readFileSync(file);
@@ -195,6 +210,56 @@ try {
     await ctx.setOffline(false);
 
     ok(errs.length === 0, `no page errors${errs.length ? ` (${errs.slice(0, 2).join(' | ')})` : ''}`);
+    await ctx.close();
+    server.closeAllConnections(); server.close();
+  }
+
+  // ── 4b. a new version arrives on a bad signal ──
+  for (const [name, body] of [['fix', SW_NEW], ['control', SW_OLD_INSTALL]]) {
+    const { server, state, port } = await startServer(body);
+    const { ctx, p } = await warm(browser, port);
+    const update = () => p.evaluate(async () => {
+      const reg = await navigator.serviceWorker.getRegistration();
+      const before = reg.active;
+      await reg.update().catch(() => {});
+      const w = reg.installing || reg.waiting;
+      if (w) await new Promise(r => { const on = () => /activated|redundant/.test(w.state) && r(); w.addEventListener('statechange', on); on(); setTimeout(r, 40000); });
+      return reg.active !== before;
+    });
+    const held = () => p.evaluate(async () => {
+      const app = (await caches.keys()).filter(k => /^plursky-v/.test(k)), out = {};
+      for (const k of app) out[k] = (await (await caches.open(k)).keys()).length;
+      return out;
+    });
+    state.version = 'v1111111111'; state.fail = '/data/festivals/movement-2027.js';
+    const swapped = await update();
+    await ctx.setOffline(true);
+    await p.goto(APP_URL(port), { waitUntil: 'commit', timeout: 30000 }).catch(() => {});
+    const opens = await mounted(p, 8000);
+    // The next version is on the server before the signal is back: opening the app
+    // checks for an update by itself, and must not find the last one again.
+    state.fail = '/geo-maps/acl-2026.webp'; state.pictures = 0; state.version = 'v2222222222';
+    await ctx.setOffline(false);
+    if (name === 'control') {
+      ok(swapped && !opens, 'negative control: the previous install handler swaps in an empty copy after one lost file, and the app no longer opens offline');
+    } else {
+      ok(!swapped && opens, `one file lost while a new version installs: the saved app still opens offline (${JSON.stringify(await held())})`);
+      // The browser's own check may have fetched the last version already and finish
+      // installing it first, so ask again until the newest one is the one running.
+      let took = false;
+      for (let i = 0; i < 4 && !took; i++) {
+        await update();
+        took = await until(p, async () => (await caches.keys()).filter(k => /^plursky-v/.test(k)).join() === 'plursky-v2222222222'
+          && (await navigator.serviceWorker.getRegistration()).active?.state === 'activated', 5000);
+      }
+      const have = await held();
+      ok(took && Object.keys(have).join() === 'plursky-v2222222222' && have['plursky-v2222222222'] > 300, `the next good install takes over with everything saved (${JSON.stringify(have)})`);
+      ok(await p.evaluate(() => caches.match('./geo-maps/acl-2026.webp').then(Boolean)), 'a map that could not be downloaded keeps the copy already on the phone');
+      ok(state.pictures === 0, `a new version reuses the pictures already on the phone (${state.pictures} downloaded again)`);
+      await ctx.setOffline(true);
+      await p.goto(APP_URL(port), { waitUntil: 'commit', timeout: 30000 }).catch(() => {});
+      ok(await mounted(p, 20000), 'and the new version opens offline');
+    }
     await ctx.close();
     server.closeAllConnections(); server.close();
   }
