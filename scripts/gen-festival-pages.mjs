@@ -30,6 +30,7 @@ import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mj
 import { pastPageIds, SHORT_NAMES } from './lib/past-pages.mjs';
 import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
 import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
+import { climbersFor, withClimbing } from './lib/climbing-section.mjs';
 import { loadGuides, guideFor, missingActs, withGuide } from './lib/insider-guide.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -60,6 +61,7 @@ const EMBEDS = loadEmbedData(root);
 const GALLERY = loadGallery(root);
 // Narrated insider guides, added to the finished page in the emit step below.
 const GUIDES = loadGuides(root);
+const CLIMBERS = JSON.parse(readFileSync(path.join(root, 'first/data.json'), 'utf8')).next;
 const NOW_MS = Date.now();
 // Day-after cards (row 9): every record is checked, whatever its status, so a
 // bad draft stops the build instead of waiting to be published.
@@ -1855,12 +1857,15 @@ const fileFp = (rel) => fp(existsSync(path.join(root, rel)) ? readFileSync(path.
 // date and no other's.
 const actNames = (id) => (DS[id]?.artists || []).map(a => a.name);
 const pageGuide = (entry, status) => guideFor(GUIDES, entry.config.id, actNames(entry.config.id), status);
+const playingKeys = (id) => { const by = performersByAct(CAREERS, id, ALL_ARTIST_KEYS); return new Set((DS[id]?.artists || []).flatMap(a => [...(by.get(String(a.id)) || [])])); };
+const pageClimbers = (entry, status) => climbersFor(CLIMBERS, entry.config.id, playingKeys(entry.config.id), status);
 const pageWithGuide = (entry, status, lastmod, offer) =>
-  withGuide(stub(entry, status, lastmod, offer), entry.config.id, entry.config.name, pageGuide(entry, status));
+  withGuide(withClimbing(stub(entry, status, lastmod, offer), entry.config.id, pageClimbers(entry, status)), entry.config.id, entry.config.name, pageGuide(entry, status));
 const festivalFp = (entry) => {
   const base = festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY, NOW_MS });
-  const g = pageGuide(entry, statusOf(entry.config, TODAY));
-  return g ? fp([base, g]) : base;
+  const g = pageGuide(entry, statusOf(entry.config, TODAY)), up = pageClimbers(entry, statusOf(entry.config, TODAY));
+  const own = g ? fp([base, g]) : base;
+  return up.length ? fp([own, up]) : own;
 };
 for (const [id, g] of Object.entries(GUIDES)) {
   const gone = missingActs(g, actNames(id));
