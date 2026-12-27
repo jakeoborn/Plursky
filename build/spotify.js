@@ -37,6 +37,16 @@ function SpotifyScreen({
     });
   }, [connected]);
   React.useEffect(() => {
+    var sync = e => {
+      try {
+        setAmConnected(!!localStorage.getItem("am_user_token"));
+      } catch {}
+      setAmError(e.detail?.problem || "");
+    };
+    window.addEventListener("plursky:applemusic", sync);
+    return () => window.removeEventListener("plursky:applemusic", sync);
+  }, []);
+  React.useEffect(() => {
     if (!amConnected) {
       setAmArtists(null);
       return;
@@ -60,10 +70,12 @@ function SpotifyScreen({
     setAmLoading(false);
     if (result.ok) {
       setAmConnected(true);
+      setAmError(result.warning || "");
     } else setAmError(result.error || "Connection failed");
   };
   var handleAmDisconnect = () => {
     disconnectAppleMusic();
+    setAmError("");
     setAmConnected(false);
     setAmArtists(null);
   };
@@ -287,7 +299,7 @@ function SpotifyScreen({
     style: {
       fontStyle: "italic"
     }
-  }, "matches"), " found") : React.createElement(React.Fragment, null, "Match the lineup to ", React.createElement("span", {
+  }, amMatched.length === 1 ? "match" : "matches"), " found") : React.createElement(React.Fragment, null, "Match the lineup to ", React.createElement("span", {
     style: {
       fontStyle: "italic"
     }
@@ -319,7 +331,14 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       fontWeight: 600
     }
-  }, amLoading ? "Connecting…" : "Connect Apple Music")), amConnected && React.createElement("div", {
+  }, amLoading ? "Connecting…" : "Connect Apple Music")), amConnected && amError && React.createElement("div", {
+    style: {
+      fontSize: 13,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginBottom: 12
+    }
+  }, amError), amConnected && React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
@@ -344,7 +363,7 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       fontWeight: 600
     }
-  }, "Save all ", amMatched.length, " artists"), React.createElement("button", {
+  }, amMatched.length === 1 ? "Save 1 artist" : `Save all ${amMatched.length} artists`), React.createElement("button", {
     onClick: handleAmDisconnect,
     style: {
       background: "rgba(var(--ink-rgb),0.12)",
@@ -13383,7 +13402,8 @@ function AppleMusicPlaylistButton({
   } else if (status === "done") {
     var sm = result?.songsMatched || 0;
     var open = result?.url ? " — open ↗" : "";
-    var miss = result?.missed ? ` · ${result.missed} act${result.missed === 1 ? "" : "s"} not on Apple Music` : "";
+    var acts = n => `${n} act${n === 1 ? "" : "s"}`;
+    var miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "") + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
     label = soundtrack && sm > 0 ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}` : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
     bg = "var(--apple-music)";
     color = "var(--on-apple-music)";

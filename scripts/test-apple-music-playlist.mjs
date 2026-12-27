@@ -30,12 +30,29 @@ try {
   const song=(id,name,artistName)=>({id,type:'songs',attributes:{name,artistName}});
   let mode='ok', posted=null;
   await ctx.route(/api\.music\.apple\.com\/v1\/me\/storefront/,r=>r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({data:[{id:'us'}]})}));
+  let asked=[], busy=0;
+  const artist=(id,name,genre)=>({id,type:'artists',attributes:{name,genreNames:[genre]}});
+  await ctx.route(/api\.music\.apple\.com\/v1\/catalog\/us\/artists\/[^/]+\/view\/top-songs/,r=>{
+    const id=/artists\/([^/]+)\//.exec(r.request().url())[1];
+    return r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({data:id==='ar1'?[song('u1','Born','SHORTNAME')]:id==='ar5'?[song('l0','Royals','Lorde')]:id==='ar6'?[song('a1','One','ALPHA')]:[song('x9','Wrong','LUCKY')]})});
+  });
   await ctx.route(/api\.music\.apple\.com\/v1\/catalog\/us\/search/,r=>{
     if(mode==='search503') return r.fulfill({status:503,body:'{}'});
-    const term=new URL(r.request().url()).searchParams.get('term');
+    if(busy>0){busy--;return r.fulfill({status:429,body:'{}'});}
+    const q=new URL(r.request().url()).searchParams, term=q.get('term');
+    if(q.get('types')==='artists'){
+      const A={
+        'SHORTNAME':[artist('ar1','SHORTNAME','Electronic'),artist('ar2','Shortname','Hip-Hop/Rap')],
+        'Lorde':[artist('ar5','Lorde','House')],'ALPHA':[artist('ar6','ALPHA','Techno')],'RAPPER':[artist('ar7','RAPPER','Hip-Hop/Rap')],
+        'LUCKY':[artist('ar3','Lucky','Rock'),artist('ar4','Lucky','Electronic')],
+      };
+      return r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({results:{artists:{data:A[term]||[]}}})});
+    }
+    asked.push(term);
     const T={
       'ALPHA': [song('x1','Alpha Song','Somebody Else'),song('a1','One','ALPHA'),song('a2','Two','Guest & ALPHA'),song('a3','Three','ALPHA feat. Guest')],
       'NOMATCH': [song('x2','Nomatch','A Different Act'),song('x3','Nomatch (Cover)','Cover Band')],
+      'Lorde': [song('l0','Royals','Lorde')],
       'Ribs Lorde': [song('x4','Ribs','Lorde Tribute Band'),song('l2','Ribs (Live)','Lorde'),song('l1','Ribs','Lorde')],
       'Ghost Song Nobody': [song('x5','Ghost Song','Someone Real')],
     };
@@ -44,6 +61,7 @@ try {
   await ctx.route(/api\.music\.apple\.com\/v1\/me\/library\/playlists/,r=>{
     posted=JSON.parse(r.request().postData()||'{}');
     if(mode==='create500') return r.fulfill({status:500,contentType:'application/json',body:JSON.stringify({errors:[{detail:'Upstream unavailable'}]})});
+    if(mode==='create403') return r.fulfill({status:403,body:'{}'});
     if(mode==='create401') return r.fulfill({status:401,body:'{}'});
     return r.fulfill({status:201,contentType:'application/json',body:JSON.stringify({data:[{id:'p.TEST123'}]})});
   });
@@ -68,6 +86,7 @@ try {
   const pure=await page.evaluate(()=>{
     const s=(id,name,artistName)=>({id,attributes:{name,artistName}});
     return {
+      spacing:_amPickArtistSongs([s('1','x','MissLupe & Guest')],'Miss Lupe',5).length,
       above:_amPickArtistSongs([s('1','x','Above & Beyond')],'Above & Beyond',5).length,
       b2b:_amPickArtistSongs([s('1','x','Peach'),s('2','y','Shanti Celeste'),s('3','z','Peachy Keen')],'Shanti Celeste B2B Peach',5).map(x=>x.id).join(','),
       collab:_amPickArtistSongs([s('1','x','Fred again.., Skrillex & Four Tet')],'Four Tet',5).length,
@@ -80,6 +99,7 @@ try {
     };
   });
   check('"Above & Beyond" matches its own credit',pure.above===1,JSON.stringify(pure));
+  check('spacing is not identity ("Miss Lupe" = "MissLupe")',pure.spacing===1);
   check('a B2B billing matches either side, not a lookalike',pure.b2b==='1,2',pure.b2b);
   check('a multi-artist credit matches one of its artists',pure.collab===1);
   check('a substring is not a credit ("Lorde Tribute Band", "Lordes")',pure.substr===0);
@@ -105,6 +125,26 @@ try {
   await page.evaluate(()=>{window.nameLookupHeld=window.__held;});
   check('saved: playlist url returned',r.url==='https://music.apple.com/library/playlist/p.TEST123',r.url);
 
+  // 1b. What Apple's real catalog did on 2026-12-27: a B2B searched as one name
+  // finds nothing, and a short name's songs are buried under other acts'.
+  const named=async(n0,n1='NOMATCH')=>{ await page.evaluate(([x,y])=>{window.ARTISTS[0].name=x;window.ARTISTS[1].name=y;},[n0,n1]); asked=[]; const out=await run('ok'); return {out,ids:(posted?.relationships?.tracks?.data||[]).map(t=>t.id).join(',')}; };
+  let c=await named('ALPHA B2B Lorde');
+  check('a B2B asks for each side and takes turns',c.ids==='a1,l0,a2,a3'&&!asked.includes('ALPHA B2B Lorde'),c.ids+' | '+asked.join(' / '));
+  c=await named('ALPHA x Lorde');
+  check('"A x B" is split when the whole name finds nothing',c.ids==='a1,l0'&&asked[0]==='ALPHA x Lorde',c.ids);
+  c=await named('ALPHA + RAPPER');
+  check('a half that is not clearly a dance act is left out',c.ids==='a1',c.ids);
+  c=await named('ALPHA presents A Show');
+  check('"X presents Y" is X',c.ids==='a1,a2,a3',c.ids);
+  c=await named('SHORTNAME');
+  check('a buried short name uses its own artist page',c.ids==='u1',c.ids);
+  c=await named('LUCKY','ALPHA');
+  check('a name several artists share is left out, not guessed',c.ids==='a1,a2,a3'&&c.out.missed===1,c.ids);
+  busy=2; c=await named('ALPHA');
+  check('Apple says slow down (429): it waits and asks again',c.ids==='a1,a2,a3'&&!c.out.unchecked,JSON.stringify(c.out.skipped));
+  check('the playlist note names no weekday',!/FRI|SAT|SUN|headliners/.test(posted.attributes.description)&&/^2 sets · /.test(posted.attributes.description),posted.attributes.description);
+  await named('ALPHA');
+
   // 2. Soundtrack: the credited exact title, never the tribute band's or the live cut.
   r=await run('ok',{soundtrack:true});
   const sids=(posted?.relationships?.tracks?.data||[]).map(t=>t.id);
@@ -113,6 +153,9 @@ try {
   check('soundtrack: a song with no artist is skipped with its reason',r.skipped?.some(x=>x.kind==='song'&&x.reason==='no_artist'));
   check('soundtrack: songsMatched counts only real matches',r.songsMatched===1,String(r.songsMatched));
 
+  const only=await page.evaluate(async()=>{localStorage.setItem('am_user_token','t');return createAppleMusicPlaylist({saved:[]},{soundtrack:true});});
+  check('soundtrack: songs from moments are enough with no set saved',only.ok&&only.songsMatched===1,JSON.stringify(only));
+
   // 3. Failures each carry a user-facing sentence with the reason.
   r=await run('create500');
   check('create 500: reason + Apple detail reach the user',r.reason==='create_fail'&&/500/.test(r.userMessage)&&/Upstream unavailable/.test(r.userMessage),r.userMessage);
@@ -120,6 +163,8 @@ try {
   const tokenGone=await page.evaluate(()=>localStorage.getItem('am_user_token'));
   check('create 401: reconnect message, stale token cleared',r.reason==='reconnect'&&/reconnect/i.test(r.userMessage),r.userMessage);
   check('create 401: token removed',tokenGone===null,String(tokenGone));
+  r=await run('create403');
+  check('create 403: says what Apple needs, not only "expired"',r.reason==='reconnect'&&/subscription with Sync Library/.test(r.userMessage),r.userMessage);
   r=await run('search503');
   check('every search fails: connection message, not "no songs"',r.reason==='no_tracks'&&r.searchFailed===true&&/connection/i.test(r.userMessage),r.userMessage);
   r=await page.evaluate(async(saved)=>{ localStorage.removeItem('am_user_token'); return createAppleMusicPlaylist({saved},{}); },setup.saved);
@@ -127,7 +172,7 @@ try {
   r=await page.evaluate(async()=>{ localStorage.setItem('am_user_token','t'); return createAppleMusicPlaylist({saved:[]},{}); });
   check('nothing saved: "Save sets first"',r.reason==='empty'&&/save sets/i.test(r.userMessage),r.userMessage);
   // Every reason the code can return has words.
-  const reasons=await page.evaluate(()=>['not_configured','not_connected','empty','no_tracks','reconnect','create_fail','mystery'].map(reason=>appleMusicFailureMessage({ok:false,reason,skipped:[]})));
+  const reasons=await page.evaluate(()=>['not_configured','not_connected','empty','sync_off','no_tracks','reconnect','create_fail','mystery'].map(reason=>appleMusicFailureMessage({ok:false,reason,skipped:[]})));
   check('every failure reason has a non-empty sentence',reasons.every(x=>x&&x.length>10),JSON.stringify(reasons));
   check('every outcome is logged with the [plursky:applemusic] tag',logs.filter(l=>/created|failed/.test(l)).length>=7,`${logs.length} log lines`);
   await browser.close();
