@@ -57,6 +57,9 @@ const out = build();
   const { registry, billings, review, excluded, counts } = out;
   check(counts.billings + counts.excluded === counts.rows, `orphans: ${counts.rows} rows, ${counts.billings} billings + ${counts.excluded} excluded`);
   check(new Set(billings.map(b => b.id)).size === billings.length, 'billing ids are not unique');
+  // Every billing of this act lands on one artist, however a poster spells it.
+  const yuk = new Set(billings.filter(b => /UK1?I?MAT\$?S?U/i.test(b.printed)).map(b => b.act));
+  check(yuk.size === 1, `¥ØU$UK€ ¥UK1MAT$U is ${yuk.size} artists: ${[...yuk].join(', ')}`);
   // TALK (Lollapalooza 2023) is a rock artist, not a talk: a name that reads
   // like a programme item is only dropped when the billing shows it is one.
   check(billings.some(b => b.festivalId === 'lollapalooza-2023' && b.act === 'talk'), 'TALK, a rock artist, was dropped as if it were a talk');

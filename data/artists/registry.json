@@ -224698,11 +224698,10 @@
   "parents": [],
   "projects": [],
   "billings": [
-   "dwp-2026:dwp-hrt",
    "ultra-europe-2026:d3:umf-radio:0200:hrt"
   ],
   "firstSeen": "2026-07-12",
-  "lastSeen": "2026-12-13",
+  "lastSeen": "2026-07-12",
   "photo": null,
   "links": []
  },
@@ -556508,19 +556507,23 @@
   "parents": [],
   "projects": [],
   "billings": [
+   "acl-2026:as32",
    "ultra-miami-2026:ul68",
    "outside-lands-2026:os32",
    "iii-points-2026:iiip-u-uk-uk1mat-u",
    "hard-summer-2026:hs1-u-uk-uk1mat-u",
    "decadence-colorado-2026:dec-yousuke-yukimatsu",
+   "lights-all-night-2026:lan-yousuke-yuk1matsu",
    "untold-2027:untold27-yousuke-yuk1matsu",
    "creamfields-2027:cream27-yousuke-yukimatsu",
    "lollapalooza-india-2027:lin27-you-uk-yuk1mat-u",
    "coachella-2026:d2:sahara:1815:u-uk-uk1mat-u",
    "coachella-2026:d5:sahara:1815:u-uk-uk1mat-u",
+   "crssd-fall-2025:d1:city:1900:you-uke-yuk1mat-u",
    "dwp-2025:d3:garuda-land:1935:u-uk-uk1mat-u",
    "edc-mexico-2026:d1:neongarden-hosted-by-time-warp:0030:u-uk-uk1mat-u",
    "lollapalooza-argentina-2026:d1:escenario-perry-s:2215:u-uk-uk1mat-u",
+   "lollapalooza-brasil-2026:d3:perry-s:2015:yousuke-youk1matsu",
    "lollapalooza-chile-2026:d2:perry-s-by-cenco-malls-stage:2115:u-uk-uk1mat-u",
    "portola-2025:d1:warehouse:1745:u-uk-uk1mat-u",
    "primavera-sound-2026:d1:cupra:0430:u-uk-uk1mat-u",
@@ -556529,24 +556532,6 @@
   ],
   "firstSeen": "2024-06-13",
   "lastSeen": "2027-08-05",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "you-uke-yuk1mat-u",
-  "name": "YOU$UKE YUK1MAT$U",
-  "aliases": [
-   "YØU$UKE YUK1MAT$U"
-  ],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "lights-all-night-2026:lan-yousuke-yuk1matsu",
-   "crssd-fall-2025:d1:city:1900:you-uke-yuk1mat-u"
-  ],
-  "firstSeen": "2025-09-27",
-  "lastSeen": "2026-12-31",
   "photo": null,
   "links": []
  },
@@ -557267,36 +557252,6 @@
   ],
   "firstSeen": "2010-03-27",
   "lastSeen": "2023-08-26",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "yousuke-youk1matsu",
-  "name": "Yousuke Youk1matsu",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "lollapalooza-brasil-2026:d3:perry-s:2015:yousuke-youk1matsu"
-  ],
-  "firstSeen": "2026-03-22",
-  "lastSeen": "2026-03-22",
-  "photo": null,
-  "links": []
- },
- {
-  "key": "yousuke-yukimatsu",
-  "name": "Yousuke Yukimatsu",
-  "aliases": [],
-  "kind": "performer",
-  "parents": [],
-  "projects": [],
-  "billings": [
-   "acl-2026:as32"
-  ],
-  "firstSeen": "2026-10-03",
-  "lastSeen": "2026-10-03",
   "photo": null,
   "links": []
  },

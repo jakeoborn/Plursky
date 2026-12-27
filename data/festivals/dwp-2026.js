@@ -22,8 +22,9 @@
 // Saturday's stage host. ARTBAT and R3hab are two names on the official page and
 // played back to back. lineupscout.com gives a stage and time for 14 acts only,
 // too few for a timetable, so none are used.
-// Local acts no source ties to a profile are marked unlinked. TRISTAN is a
-// "namesake": Dreamstate SoCal 2025 and Primavera Sound 2027 bill another.
+// Local acts no source ties to a profile are marked unlinked. HRT is a "namesake"
+// (Ultra Europe 2026 bills another) and so is TRISTAN:
+// Dreamstate SoCal 2025 and Primavera Sound 2027 bill another.
 // SOURCE dates: dwpfest.com, read 2026-11-11 — "11 • 12 • 13 DEC 2026
 // JAKARTA, INDONESIA".
 // SOURCE venue: the official pages name only Jakarta. JIExpo Kemayoran is
@@ -96,7 +97,7 @@
     mk("dwp-gish", "GISH", 2),
     mk("dwp-halo", "HALO", 3),
     mk("dwp-heru", "Heru", 1, true),
-    mk("dwp-hrt", "HRT", 3, true),
+    mk("dwp-hrt", "HRT", 3, "namesake"),
     mk("dwp-ian-asher", "Ian Asher", 3),
     mk("dwp-jody-mhr", "JODY MHR", 1),
     mk("dwp-josiah", "Josiah", 2),

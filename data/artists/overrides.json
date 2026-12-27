@@ -631,6 +631,39 @@
  ],
  "billing": [
   {
+   "printed": "Yousuke Yukimatsu",
+   "performers": [
+    {
+     "name": "¥ØU$UK€ ¥UK1MAT$U",
+     "role": "performer"
+    }
+   ],
+   "why": "The same DJ, spelled another way: ¥ØU$UK€ ¥UK1MAT$U is how Yousuke Yukimatsu writes the name (wikidata.org/wiki/Q125789914), and how nearly every lineup prints it.",
+   "source": "https://www.aclfestival.com/schedule"
+  },
+  {
+   "printed": "YOU$UKE YUK1MAT$U",
+   "performers": [
+    {
+     "name": "¥ØU$UK€ ¥UK1MAT$U",
+     "role": "performer"
+    }
+   ],
+   "why": "The same DJ, spelled another way: ¥ØU$UK€ ¥UK1MAT$U is how Yousuke Yukimatsu writes the name (wikidata.org/wiki/Q125789914), and how nearly every lineup prints it.",
+   "source": "https://clashfinder.com/m/2025crssd/"
+  },
+  {
+   "printed": "Yousuke Youk1matsu",
+   "performers": [
+    {
+     "name": "¥ØU$UK€ ¥UK1MAT$U",
+     "role": "performer"
+    }
+   ],
+   "why": "The same DJ, spelled another way: ¥ØU$UK€ ¥UK1MAT$U is how Yousuke Yukimatsu writes the name (wikidata.org/wiki/Q125789914), and how nearly every lineup prints it.",
+   "source": "https://clashfinder.com/m/lollabr26/"
+  },
+  {
    "printed": "Fallen with MC Dino",
    "performers": [
     {
@@ -8229,10 +8262,6 @@
  ],
  "pending": [
   {
-   "key": "hrt",
-   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
-  },
-  {
    "key": "yao",
    "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
   },
@@ -12414,6 +12443,12 @@
   }
  ],
  "hold": [
+  {
+   "id": "dwp-2026:dwp-hrt",
+   "printed": "HRT",
+   "why": "The registry's HRT is the act billed at Ultra Europe 2026. Nothing first-party ties the local act at DWP 2026 to it, so the billing joins neither until a source does.",
+   "source": "https://dwpfest.com/lineup"
+  },
   {
    "id": "dwp-2026:dwp-tristan",
    "printed": "TRISTAN",
