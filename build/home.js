@@ -5082,7 +5082,11 @@ function festivalGalleryFor(id) {
   return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
 }
 function festivalPhotoFor(series, year) {
-  var yearOf = p => +((`${p.alt || ""} ${p.sourcePage}`.match(/(?:19|20)\d\d(?!\d)/) || [])[0] || 0) || null;
+  var yearOf = p => {
+    var m = `${p.alt || ""} ${p.sourcePage}`.replace(/(?:DSC[FN]?|IMG|MG)[_ -]?\d+/gi, " ").match(/(?:^|\D)((?:19|20)\d\d)(?!\d)/);
+    var y = m ? +m[1] : 0;
+    return y >= 1990 && y <= new Date().getFullYear() ? y : null;
+  };
   var pics = festivalGalleryFor(series);
   var pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
   if (pick) return {

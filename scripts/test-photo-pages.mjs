@@ -83,6 +83,9 @@ const jobs = {
     ok(Math.abs(gap) < 2, `${tag}: the list starts ${gap}px from the photos`);
     await page.locator('input[aria-label*="artist" i],input[placeholder*="artist" i]').first().fill('tiesto'); await settle(2);
     ok(await page.locator('[data-artists-lead]').count() === 0, `${tag}: a search shows only its results`);
+    // No picture claims a year its title does not give (a Flickr id ends in digits too).
+    const wrong = await page.evaluate(() => Object.keys(window.PLURSKY_FESTIVAL_GALLERY).flatMap(k => [2012, 2016, 2019, 2023, 2025].map(y => ({ k, got: festivalPhotoFor(k, y) }))).filter(({ got }) => got && got.year && (got.year > new Date().getFullYear() || got.year < 1990)).map(x => `${x.k} ${x.got.year}`));
+    ok(!wrong.length, `${tag}: impossible photo years ${wrong.join(', ')}`);
     await done(tag);
   },
   async past(width) {

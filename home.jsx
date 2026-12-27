@@ -3258,7 +3258,13 @@ function festivalGalleryFor(id) {
 // Commons title names that year, else the festival's own card photo (never key
 // art or a logo). { src, year } or null; year is null when the title gives none.
 function festivalPhotoFor(series, year) {
-  const yearOf = p => +((`${p.alt || ""} ${p.sourcePage}`.match(/(?:19|20)\d\d(?!\d)/) || [])[0] || 0) || null;
+  // A year stands alone: the last digits of a Flickr id, or a camera's file
+  // number (DSC_2018), are not one. (No lookbehind: older iPhones can't parse it.)
+  const yearOf = p => {
+    const m = `${p.alt || ""} ${p.sourcePage}`.replace(/(?:DSC[FN]?|IMG|MG)[_ -]?\d+/gi, " ").match(/(?:^|\D)((?:19|20)\d\d)(?!\d)/);
+    const y = m ? +m[1] : 0;
+    return y >= 1990 && y <= new Date().getFullYear() ? y : null;
+  };
   const pics = festivalGalleryFor(series);
   const pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
   if (pick) return { src: festivalGallerySrc(pick.file), year: yearOf(pick) };
