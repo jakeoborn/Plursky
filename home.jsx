@@ -3295,7 +3295,7 @@ function NpUtility({ eyebrow, links }) {
       <div className="np-links" data-today-essentials>
         {links.map(l => (
           l.href ? (
-            <a key={l.id} className="np-link" data-np-link={l.id} href={l.href} target="_blank" rel="noopener noreferrer"
+            <a key={l.id} className="np-link" data-np-link={l.id} data-plk-ticket={l.id === "tickets" ? "official" : undefined} href={l.href} target="_blank" rel="noopener noreferrer"
               aria-label={`${l.sub ? `${l.label}, ${l.sub}` : l.label} (opens the festival's site)`}>
               <span>{l.label}{l.sub && <b>{l.sub}</b>}</span><span aria-hidden="true">↗</span>
             </a>
