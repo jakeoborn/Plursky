@@ -174,19 +174,13 @@ async function _sbAndroidAppleSignIn() {
   if (error || !data?.url) return {
     error: error?.message || "Sign in failed"
   };
-  return new Promise(async resolve => {
-    var subs = [];
-    var done = false;
-    var end = r => {
-      if (done) return;
-      done = true;
-      subs.forEach(s => {
-        try {
-          s?.remove?.();
-        } catch {}
-      });
-      resolve(r);
-    };
+  var subs = [];
+  var answer;
+  var answered = new Promise(resolve => {
+    answer = resolve;
+  });
+  var end = r => answer(r);
+  try {
     subs.push(await P.App.addListener("appUrlOpen", async ({
       url
     }) => {
@@ -210,16 +204,21 @@ async function _sbAndroidAppleSignIn() {
       error: null,
       cancelled: true
     }), 1500)));
+    await P.Browser.open({
+      url: data.url
+    });
+  } catch (e) {
+    end({
+      error: e?.message || "Sign in failed"
+    });
+  }
+  var result = await answered;
+  subs.forEach(s => {
     try {
-      await P.Browser.open({
-        url: data.url
-      });
-    } catch (e) {
-      end({
-        error: e?.message || "Sign in failed"
-      });
-    }
+      s?.remove?.();
+    } catch {}
   });
+  return result;
 }
 function _randNonce() {
   var a = new Uint8Array(16);

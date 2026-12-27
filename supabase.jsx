@@ -338,9 +338,10 @@ async function _sbAndroidAppleSignIn() {
   if (!P.App?.addListener || !P.Browser?.open) return { error: "Sign in with Apple is unavailable on this build." };
   const { data, error } = await _sb.auth.signInWithOAuth({ provider: "apple", options: { redirectTo: "plursky://auth", skipBrowserRedirect: true } });
   if (error || !data?.url) return { error: error?.message || "Sign in failed" };
-  return new Promise(async (resolve) => {
-    const subs = []; let done = false;
-    const end = (r) => { if (done) return; done = true; subs.forEach(s => { try { s?.remove?.(); } catch {} }); resolve(r); };
+  const subs = []; let answer;
+  const answered = new Promise((resolve) => { answer = resolve; });
+  const end = (r) => answer(r);
+  try {
     subs.push(await P.App.addListener("appUrlOpen", async ({ url }) => {
       if (!/^plursky:\/\/auth/i.test(url || "")) return;
       try { P.Browser.close?.()?.catch?.(() => {}); } catch {}
@@ -352,8 +353,11 @@ async function _sbAndroidAppleSignIn() {
     }));
     // The page closed with no answer: a moment's grace for the address to arrive.
     subs.push(await P.Browser.addListener?.("browserFinished", () => setTimeout(() => end({ error: null, cancelled: true }), 1500)));
-    try { await P.Browser.open({ url: data.url }); } catch (e) { end({ error: e?.message || "Sign in failed" }); }
-  });
+    await P.Browser.open({ url: data.url });
+  } catch (e) { end({ error: e?.message || "Sign in failed" }); }
+  const result = await answered;
+  subs.forEach(s => { try { s?.remove?.(); } catch {} });
+  return result;
 }
 
 function _randNonce() {
