@@ -1824,6 +1824,7 @@ function AccountCard({
     }
   }, React.createElement("button", {
     "data-account-export": "1",
+    className: "hit",
     disabled: exporting,
     onClick: async () => {
       setExporting(true);
@@ -2406,7 +2407,7 @@ function FriendsCard({
       flexShrink: 0,
       background: sharing ? _presColor(_presMyId || "x") : "var(--paper-2)",
       border: sharing ? "none" : "1px solid var(--line-2)",
-      color: sharing ? "var(--ink)" : "var(--ink-2)",
+      color: sharing ? "rgb(var(--shade-rgb))" : "var(--ink-2)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -2433,7 +2434,7 @@ function FriendsCard({
   }, React.createElement("div", {
     className: "duo-headline"
   }, myName || "You"), React.createElement("div", {
-    className: "duo-body-s duo-ink2",
+    className: sharing ? "duo-body-s" : "duo-body-s duo-ink2",
     style: {
       marginTop: 2,
       fontWeight: 400
@@ -2490,7 +2491,7 @@ function FriendsCard({
       marginTop: 10
     }
   }, React.createElement("div", {
-    className: "duo-label duo-ink3",
+    className: "duo-label",
     style: {
       marginBottom: 6
     }
@@ -5242,16 +5243,18 @@ function CrewCard({
   return React.createElement("div", {
     ref: cardRef,
     style: {
-      marginTop: 28
+      marginTop: 17
     }
   }, React.createElement("button", {
     onClick: () => setExpanded(e => !e),
+    "aria-expanded": expanded,
     style: {
       display: "flex",
-      alignItems: "baseline",
+      alignItems: "center",
       justifyContent: "space-between",
       width: "100%",
-      marginBottom: expanded ? 10 : 0,
+      minHeight: 44,
+      marginBottom: expanded ? 4 : 0,
       background: "transparent",
       border: "none",
       padding: 0,
@@ -5379,6 +5382,7 @@ function CrewCard({
     onClick: () => joinCrew(code),
     style: {
       width: "100%",
+      minHeight: 44,
       padding: "11px",
       background: "var(--ink)",
       color: "var(--paper)",
@@ -5423,6 +5427,7 @@ function CrewCard({
   }), React.createElement("button", {
     onClick: () => joinCrew(codeInput),
     style: {
+      minHeight: 44,
       padding: "9px 14px",
       background: codeInput.length >= 4 ? "var(--ember)" : "var(--paper-2)",
       color: codeInput.length >= 4 ? "var(--ink)" : "var(--ink-2)",
@@ -5438,6 +5443,7 @@ function CrewCard({
     onClick: () => setJoining(true),
     style: {
       width: "100%",
+      minHeight: 44,
       padding: "9px",
       background: "transparent",
       border: "1px solid var(--line-2)",

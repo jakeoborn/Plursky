@@ -2596,6 +2596,21 @@ function MapScreen({
   var [compass, setCompass] = React.useState(false);
   var [compassHeading, setCompassHeading] = React.useState(0);
   var [compassStatus, setCompassStatus] = React.useState("off");
+  React.useEffect(() => {
+    if (compassStatus === "denied") window.plurskyToast?.("Compass access is off. Allow motion access to turn the map with you.", {
+      error: true
+    });
+    if (compassStatus === "unavailable") window.plurskyToast?.("This device has no compass.");
+    if (compassStatus !== "locating") return;
+    var t = setTimeout(() => {
+      setCompass(false);
+      setCompassStatus("unavailable");
+    }, 4000);
+    return () => clearTimeout(t);
+  }, [compassStatus]);
+  useEscapeToClose(() => {
+    if (moreOpen) setMoreOpen(false);else if (menuOpen) setMenuOpen(false);else if (meetMode) clearMeet();
+  });
   var enableCompass = React.useCallback(async () => {
     if (typeof DeviceOrientationEvent === "undefined") {
       setCompassStatus("unavailable");
@@ -3236,8 +3251,18 @@ function MapScreen({
     label: "Reminders",
     active: notifyEnabled,
     onToggle: async () => {
-      if (typeof Notification === "undefined") return;
-      if (Notification.permission === "denied") return;
+      if (typeof Notification === "undefined" || Notification.permission === "denied") {
+        window.plurskyToast?.(typeof Notification === "undefined" ? "Set reminders are in Me, under Settings." : "Notifications are blocked. Allow them in your browser’s settings for this site.", {
+          duration: 6000,
+          actionLabel: "Open Me",
+          onAction: () => setState(s => ({
+            ...s,
+            tab: "me",
+            artist: null
+          }))
+        });
+        return;
+      }
       if (notifyEnabled) {
         writeNotifyEnabled(false);
         setNotifyEnabled(false);
@@ -3766,6 +3791,7 @@ function MapScreen({
       onClick: () => setMoreOpen(o => !o),
       "aria-label": "More options",
       "aria-pressed": moreOpen,
+      className: "hit",
       style: {
         background: "var(--paper-2)",
         border: "1px solid var(--line-2)",
@@ -4107,6 +4133,7 @@ function MapScreen({
       onClick: () => setMoreOpen(o => !o),
       "aria-label": "More options",
       "aria-pressed": moreOpen,
+      className: "hit",
       style: {
         background: moreOpen ? "var(--ink)" : "var(--paper-2)",
         color: moreOpen ? "var(--paper)" : "var(--ink)",
@@ -4354,6 +4381,7 @@ function MapScreen({
       if (ok) setRallySent(true);
     },
     disabled: rallySent,
+    className: "hit",
     style: {
       background: rallySent ? "rgba(var(--ink-rgb),0.25)" : "var(--ink)",
       color: rallySent ? "var(--ink)" : "var(--ember-ink)",
@@ -4368,6 +4396,7 @@ function MapScreen({
     }
   }, rallySent ? "✓ CREW PINGED" : "📣 RALLY CREW"), React.createElement("button", {
     onClick: clearMeet,
+    className: "hit",
     style: {
       background: "rgba(var(--ink-rgb),0.2)",
       border: "none",
@@ -4563,6 +4592,7 @@ function MapScreen({
     }, "HEAD OVER"), React.createElement("button", {
       onClick: () => setClusterDismissed(sig),
       "aria-label": "Dismiss",
+      className: "hit",
       style: {
         background: "rgba(var(--shade-rgb),0.2)",
         color: "var(--on-signal)",
@@ -4607,7 +4637,6 @@ function MapScreen({
     onCancelMeet: clearMeet,
     onOpenArtist: id => setState({
       ...state,
-      tab: "home",
       artist: id
     }),
     onGoHere: canRouteToStage ? goToStage : null,
@@ -4646,6 +4675,7 @@ function MapScreen({
       display: "flex",
       alignItems: "center",
       gap: 10,
+      minHeight: 44,
       padding: "9px 11px",
       background: "transparent",
       border: "none",
@@ -4677,6 +4707,7 @@ function MapScreen({
       display: "flex",
       alignItems: "center",
       gap: 10,
+      minHeight: 44,
       padding: "9px 11px",
       background: isSharing ? "rgba(var(--signal-rgb),0.10)" : "transparent",
       border: "none",
@@ -4689,6 +4720,7 @@ function MapScreen({
     style: {
       width: 14,
       height: 14,
+      margin: "0 2px",
       borderRadius: 14,
       background: isSharing ? "var(--success)" : "var(--line-2)",
       animation: isSharing ? "pulse 1.6s infinite" : "none"
@@ -4720,6 +4752,7 @@ function MapScreen({
         display: "flex",
         alignItems: "center",
         gap: 10,
+        minHeight: 44,
         padding: "9px 11px",
         background: "transparent",
         border: "none",
@@ -4759,6 +4792,7 @@ function MapScreen({
       display: "flex",
       alignItems: "center",
       gap: 10,
+      minHeight: 44,
       padding: "9px 11px",
       background: "transparent",
       border: "none",
@@ -4797,6 +4831,7 @@ function MapScreen({
       display: "flex",
       alignItems: "center",
       gap: 10,
+      minHeight: 44,
       padding: "9px 11px",
       background: "transparent",
       border: "none",
@@ -4825,7 +4860,7 @@ function MapScreen({
       color: "var(--muted)",
       fontWeight: 700
     }
-  }, "UBER / LYFT")), surveyOn && React.createElement("button", {
+  }, FESTIVAL_CONFIG.rideshareGps ? "UBER / LYFT" : "SOON")), surveyOn && React.createElement("button", {
     onClick: () => {
       setSurveyOpen(true);
       setMoreOpen(false);
@@ -4835,6 +4870,7 @@ function MapScreen({
       display: "flex",
       alignItems: "center",
       gap: 10,
+      minHeight: 44,
       padding: "9px 11px",
       background: "transparent",
       border: "none",
@@ -4919,7 +4955,6 @@ function MapScreen({
       setPinView(null);
       setState({
         ...state,
-        tab: "home",
         artist: id
       });
     },
@@ -7795,7 +7830,15 @@ function RealMap({
   })), err && React.createElement("div", {
     style: {
       position: "absolute",
-      inset: 0,
+      top: "44%",
+      left: "50%",
+      transform: "translate(-50%, -50%)",
+      zIndex: 3,
+      width: "min(300px, calc(100% - 40px))",
+      boxSizing: "border-box",
+      background: "var(--s1)",
+      borderRadius: "var(--rad-md)",
+      boxShadow: "var(--e2)",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
@@ -9205,7 +9248,7 @@ function TopDownMap({
       top: `${mapY(avatar.y)}%`,
       transform: `translate(-50%, -22px)${counterRot}`,
       background: "rgba(var(--signal-rgb),0.95)",
-      color: "var(--ink)",
+      color: "var(--on-signal)",
       padding: "2px 8px",
       borderRadius: 999,
       fontFamily: "Geist Mono, monospace",

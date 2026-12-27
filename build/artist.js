@@ -612,6 +612,7 @@ function ShareArtistButton({
   return React.createElement("button", {
     onClick: handleShare,
     "aria-label": copied ? "Link copied" : "Share artist",
+    className: "hit",
     style: {
       width: 32,
       height: 32,
@@ -3456,6 +3457,7 @@ function _ArtistScreenBody({
         setSlError(true);
       });
     },
+    className: "hit",
     style: {
       minHeight: 32,
       padding: "0 12px",

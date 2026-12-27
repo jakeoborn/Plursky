@@ -1664,7 +1664,7 @@ function AccountCard({ state, setState }) {
       {/* Export: everything this phone keeps that the person made or chose
           (sbExportUserData). Signed in or not, since nearly all of it is local. */}
       <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid var(--line)" }}>
-        <button data-account-export="1" disabled={exporting} onClick={async () => {
+        <button data-account-export="1" className="hit" disabled={exporting} onClick={async () => {
           setExporting(true);
           try { await sbExportUserData(); } catch {} finally { setExporting(false); }
         }} style={{
@@ -2119,7 +2119,8 @@ function FriendsCard({ state, setState }) {
             width: 38, height: 38, borderRadius: 38, flexShrink: 0,
             background: sharing ? _presColor(_presMyId || "x") : "var(--paper-2)",
             border: sharing ? "none" : "1px solid var(--line-2)",
-            color: sharing ? "var(--ink)" : "var(--ink-2)",
+            // The crew colours are all bright, so the initial is dark in both modes.
+            color: sharing ? "rgb(var(--shade-rgb))" : "var(--ink-2)",
             display: "flex", alignItems: "center", justifyContent: "center",
             fontSize: 16, fontWeight: 650, position: "relative",
           }}>
@@ -2136,7 +2137,7 @@ function FriendsCard({ state, setState }) {
             <div className="duo-headline">
               {myName || "You"}
             </div>
-            <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
+            <div className={sharing ? "duo-body-s" : "duo-body-s duo-ink2"} style={{ marginTop: 2, fontWeight: 400 }}>
               {sharing
                 ? (STAGES?.find(s => s.id === stageId)?.name || stageId) + " · live"
                 : (myName ? "You · tap Go live to share" : "Add a name, then go live to share")}
@@ -2180,7 +2181,7 @@ function FriendsCard({ state, setState }) {
 
         {sharing && (
           <div style={{ marginTop: 10 }}>
-            <div className="duo-label duo-ink3" style={{ marginBottom: 6 }}>Current stage</div>
+            <div className="duo-label" style={{ marginBottom: 6 }}>Current stage</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
               {STAGES?.map(s => (
                 <button key={s.id} onClick={() => handleStage(s.id)} aria-pressed={stageId === s.id} style={{
@@ -4141,10 +4142,10 @@ function CrewCard({ state }) {
   if (!configured) return null;
 
   return (
-    <div ref={cardRef} style={{ marginTop: 28 }}>
-      <button onClick={() => setExpanded(e => !e)} style={{
-        display: "flex", alignItems: "baseline", justifyContent: "space-between",
-        width: "100%", marginBottom: expanded ? 10 : 0,
+    <div ref={cardRef} style={{ marginTop: 17 }}>
+      <button onClick={() => setExpanded(e => !e)} aria-expanded={expanded} style={{
+        display: "flex", alignItems: "center", justifyContent: "space-between",
+        width: "100%", minHeight: 44, marginBottom: expanded ? 4 : 0,
         background: "transparent", border: "none", padding: 0, cursor: "pointer",
         textAlign: "left", color: "var(--ink)",
       }}>
@@ -4185,7 +4186,7 @@ function CrewCard({ state }) {
             Share a crew code with friends. When they join, you'll see which sets overlap, and the lineup shows who saved each one.
           </div>
           <button onClick={() => joinCrew(code)} style={{
-            width: "100%", padding: "11px", background: "var(--ink)", color: "var(--paper)",
+            width: "100%", minHeight: 44, padding: "11px", background: "var(--ink)", color: "var(--paper)",
             border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
             fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
             marginBottom: 8,
@@ -4207,7 +4208,7 @@ function CrewCard({ state }) {
                 }}
               />
               <button onClick={() => joinCrew(codeInput)} style={{
-                padding: "9px 14px",
+                minHeight: 44, padding: "9px 14px",
                 background: codeInput.length >= 4 ? "var(--ember)" : "var(--paper-2)",
                 color: codeInput.length >= 4 ? "var(--ink)" : "var(--ink-2)",
                 border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
@@ -4216,7 +4217,7 @@ function CrewCard({ state }) {
             </div>
           ) : (
             <button onClick={() => setJoining(true)} style={{
-              width: "100%", padding: "9px", background: "transparent",
+              width: "100%", minHeight: 44, padding: "9px", background: "transparent",
               border: "1px solid var(--line-2)", borderRadius: "var(--rad-sm)", cursor: "pointer",
               color: "var(--ink-2)", fontFamily: "Geist Mono, monospace",
               fontSize: 9.5, letterSpacing: 1.2,

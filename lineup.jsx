@@ -431,7 +431,8 @@ function LineupOverview({ sets, savedSet, liveNight, stageFilter, onStage }) {
   const pct = m => `${((m - t0) / span) * 100}%`;
   const nowMin = liveNight && NOW.time ? toNightMin(NOW.time) : null;
   const showNow = nowMin != null && nowMin >= t0 && nowMin <= t1;
-  const step = span > 8 * 60 ? 120 : 60;
+  // Every two hours past six: hourly labels ran together ("12A1A") on a phone.
+  const step = span > 6 * 60 ? 120 : 60;
   const ticks = []; for (let m = Math.ceil(t0 / step) * step; m <= t1; m += step) ticks.push(m);
   const tick = m => { const h = Math.floor(m / 60) % 24; return `${h % 12 || 12}${h >= 12 ? "P" : "A"}`; };
   return (
@@ -3639,6 +3640,7 @@ function ShareLineupButton({ state, weekend }) {
     if (next && btnRef.current) { const r = btnRef.current.getBoundingClientRect(); setAnchor({ top: r.bottom + 6, left: r.left, right: window.innerWidth - r.right }); }
     return next;
   });
+  useEscapeToClose(() => _setOpen(false));
   const [linkOpen, setLinkOpen] = React.useState(false);
   const [cardOpen, setCardOpen] = React.useState(false);
   const [busy, setBusy] = React.useState(false);
