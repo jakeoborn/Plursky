@@ -56,6 +56,7 @@ const unescape = s => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/
 
 // Counted here from the billings, not through the generator's own rule.
 const listed = k => new Set(careers.artists[k].b.map(r => r[1])).size >= INDEX_MIN_EDITIONS;
+const minsFrom = (x, y) => { const m = t => +t.slice(0, 2) * 60 + +t.slice(3); return (m(y) - m(x) + 1440) % 1440; };
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 // No page says when we last looked at a source.
 const CHECK_DATE = /(?:last (?:checked|updated)|(?:checked|read|confirmed|observed|as of)(?: on)? (?:\d{4}-\d{2}|[A-Z][a-z]{2,8} \d))/i;
@@ -129,6 +130,18 @@ function checkPage(k, html, PHOTOS = PHOTO_ROWS) {
     const ys = [...h.matchAll(/set times (20\d\d)|(20\d\d) set times/gi)].map(m => +(m[1] || m[2]));
     if ((h.match(/set times/gi) || []).length !== ys.length || ys.some(y => !timedIn(k, y))) out.push(`${k}: "${h}" says "set times" for a year with no timed set`);
   }
+  // "right before" and "right after" name an act whose set on that stage, that
+  // night, ends or starts within half an hour of this artist's, read here from
+  // the billings.
+  for (const li of html.match(/<li>[^\n]*class="near"[^\n]*/g) || []) {
+    const day = (li.match(/<time datetime="([^"]*)"/) || [])[1];
+    for (const part of (li.match(/class="near">Same stage: ([\s\S]*?)<\/span>/) || ['', ''])[1].split(/(?<=right before), /)) {
+      const after = / right after$/.test(part), other = (part.match(/href="\/artists\/([^"/]+)\/"/) || [])[1];
+      const good = other && a.b.some(r => r[2] === day && r[4] && r[5] && careers.artists[other].b.some(q => q[1] === r[1] && q[2] === day && q[3] === r[3] && q[4] && q[5] && q[0] !== r[0]
+        && (after ? minsFrom(r[5], q[4]) : minsFrom(q[5], r[4])) <= 30));
+      if (!good) out.push(`${k}: "${visible(part)}" on ${day} is not what the set times say`);
+    }
+  }
   // The title leads with the newest live year the artist is billed in.
   const newest = newestOf(k);
   if (newest && !title.replace(/ \+ 20\d\d set times/, '').includes(` ${newest}`)) out.push(`${k}: the title does not name ${newest}, the newest year billed`);
@@ -201,6 +214,7 @@ const mutants = [
   ['a blank date cell', archivedK, h => h.replace(/<li><time datetime="[^"]*">[^<]*<\/time>/, '<li><time datetime=""></time>')],
   ['a datetime that is not the day printed', archivedK, h => h.replace(/<li><time datetime="[^"]*">/, '<li><time datetime="2001-01-01">')],
   ['"set times" for a year with none', untimedK, h => h.replace(/<title>([^<]*?) (20\d\d) lineup:/, '<title>$1 set times $2:')],
+  ['the acts before and after swapped', pick((k, h) => /right before, .*right after/.test(h)), h => h.replace(/Same stage: (.*?) right before, (.*?) right after/, 'Same stage: $2 right before, $1 right after')],
   ['a title that names an older year', twoYearK, h => h.replace(/<title>([^<]*?) 20\d\d lineup:/, `<title>$1 ${FROM} lineup:`)],
   ['a one-year range in the intro', pick((k, h) => /in Plursky's records, all in \d{4}/.test(h)), h => h.replace(/(<p class="intro">[^<]*in Plursky's records, )all in (\d{4})/, '$1$2 to $2')],
   ['an inflated edition count in the intro', pastOnlyK, h => h.replace(/(<p class="intro">[^<]*?is billed at )(\d+)( past festival edition)/, (x, p, n, q) => `${p}${+n + 1}${q}`)],

@@ -40,7 +40,7 @@ import { loadRegistry } from './lib/load-registry.mjs';
 import '../data/artist-key.js';
 import { pageEligible, pageListed, INDEX_MIN_EDITIONS, LIVE_FROM } from './lib/artist-pages.mjs';
 import { appStoreHref, appBannerMeta } from './lib/app-store-link.mjs';
-import { lookback, chartFrame, clockOfNight, yearRange, careerMap, brandContext, runText } from './lib/career-lookback.mjs';
+import { lookback, chartFrame, clockOfNight, nightMinutes, stageFold, yearRange, careerMap, brandContext, runText } from './lib/career-lookback.mjs';
 import { sourceShort } from './historical/unofficial.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
@@ -176,6 +176,34 @@ function whenCell(b) {
 
 // Up to this many past billings are listed open; more fold by year.
 const HISTORY_OPEN = 8;
+// Who is on the same stage right before and right after a set, for the years
+// the app carries live. Named only where both sets have a start and an end, the
+// gap is half an hour or less, nothing else overlaps the set on that stage, and
+// an act in the neighbouring set has a page here. The set-time tables have
+// this; an artist page is where someone looks for it.
+const NEAR_GAP = 30;
+const stageNight = b => `${b.fest.id}|${b.date}|${stageFold(b.stage)}`;
+const slotOf = b => { const from = nightMinutes(b.start); let to = nightMinutes(b.end); if (from == null || to == null || b.openEnd) return null; if (to <= from) to += 1440; return { from, to }; };
+const onStage = new Map();
+for (const k of keys) for (const row of careers.artists[k].b) {
+  const b = B(row);
+  if (!(b.fest?.year >= LIVE_FROM) || !b.start || !b.stage) continue;
+  const at = stageNight(b);
+  if (!onStage.has(at)) onStage.set(at, new Map());
+  const sets = onStage.get(at);
+  if (!sets.has(b.id)) sets.set(b.id, { id: b.id, slot: slotOf(b), ks: [] });
+  sets.get(b.id).ks.push(k);
+}
+function neighbours(key, b) {
+  const me = b.start && b.stage && slotOf(b);
+  const sets = me && [...onStage.get(stageNight(b)).values()].filter(s => s.id !== b.id);
+  if (!sets || sets.some(s => !s.slot || (s.slot.from < me.to && s.slot.to > me.from))) return '';
+  const pick = xs => { const [s, tie] = xs; return s && !(tie && tie.gap === s.gap) && s.gap <= NEAR_GAP && !s.ks.includes(key) && s.ks.some(k => onSite.has(k)) ? s.ks.map(link).join(' and ') : ''; };
+  const near = f => pick(sets.map(s => ({ ...s, gap: f(s.slot) })).filter(s => s.gap >= 0).sort((x, y) => x.gap - y.gap));
+  const before = near(t => me.from - t.to), after = near(t => t.from - me.to);
+  return before || after ? ` <span class="near">Same stage: ${[before && `${before} right before`, after && `${after} right after`].filter(Boolean).join(', ')}</span>` : '';
+}
+
 function setLine(b) {
   const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : untimed(b.bill) || 'billed, time TBA';
   return [b.stage, time].filter(Boolean).join(' · ');
@@ -205,6 +233,28 @@ function artistPage(key) {
     ? `${name} is billed at ${seasons.map(s => `${s.fests.map(bareName).join(', ').replace(/, ([^,]*)$/, ' and $1')} in ${s.year}`).join(', and at ')}.`
     : `${name} is billed at ${pastEds} past festival edition${pastEds === 1 ? '' : 's'} in Plursky's records, ${Math.min(...years) === Math.max(...years) ? `${pastEds === 1 ? '' : 'all '}in ${years[0]}` : `${Math.min(...years)} to ${Math.max(...years)}`}.`;
 
+  // The search result's text answers when and where: each set's day, start and
+  // stage, as many as fit. The page's own intro stays the short list.
+  const DESC_MAX = 158;
+  const timedSeason = seasons.find(s => s.timed);
+  let desc = intro;
+  if (!top && years.length) {
+    const eds = [...new Map([...past].sort((x, y) => y.fest.year - x.fest.year || (y.date > x.date ? 1 : -1)).map(b => [b.fest.id, b.fest])).values()];
+    const tail = `${past.some(b => b.start) ? ' Stages and set times' : ' Lineups'} by year, ${yearRange([...new Set(years)])}.`;
+    let n = Math.min(4, eds.length);
+    const line = n => `${name} on festival lineups: ${eds.slice(0, n).map(f => f.name).join(', ')}${eds.length > n ? ` and ${eds.length - n} more` : ''}.${tail}`;
+    while (n > 1 && line(n).length > DESC_MAX) n--;
+    desc = line(n);
+  }
+  if (timedSeason) {
+    const lead = top.timed ? '' : `${top.year} lineup: ${festList(top.fests, 2)}. `;
+    const bits = timedSeason.rows.filter(b => b.start).map(b => `${bareName(b.fest)}, ${tbaDates(b.fest.id) || !b.date ? '' : `${dayLabel(b.date).replace(/,.*/, '')}, `}${clock(b.start)}${b.stage ? `, ${b.stage}` : ''}`);
+    const head = `${name} ${lead}${timedSeason.year} set times: `;
+    let n = 1;
+    while (n < bits.length && `${head}${bits.slice(0, n + 1).join('; ')}${n + 1 < bits.length ? ` and ${bits.length - n - 1} more` : ''}.`.length <= DESC_MAX) n++;
+    desc = `${head}${bits.slice(0, n).join('; ')}${n < bits.length ? ` and ${bits.length - n} more` : ''}.`;
+  }
+
   // 1. One section per live year, one block per festival, with its zone and source line.
   const festBlock = f => {
     const e = cfgOf.get(f.id), cfg = e?.config || {};
@@ -216,7 +266,7 @@ function artistPage(key) {
     const head = hasFestPage(f.id) ? `<a href="/f/${esc(f.id)}/">${esc(f.name)}</a>` : esc(f.name);
     return `    <h3>${head}</h3>
     <ul class="sets">
-${rows.map(b => `      <li>${whenCell(b)}<span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
+${rows.map(b => `      <li>${whenCell(b)}<span>${esc(setLine(b))}${cfg.tzAbbr && b.start ? ` <span class="tz">${esc(cfg.tzAbbr)}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}${neighbours(key, b)}</span></li>`).join('\n')}
     </ul>
 ${srcLine ? `    <p class="note">${srcLine}</p>\n` : ''}`;
   };
@@ -290,7 +340,7 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${fac
 ${seasonHtml}${look}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
 </div>
 </main>`;
-  return { title, desc: intro, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
+  return { title, desc, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
 }
 
 // ── The career look-back (scripts/lib/career-lookback.mjs) ────────────
@@ -599,6 +649,7 @@ ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15p
 ul.sets li time, ul.sets li .tba { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
 ul.sets + .note { margin:8px 0 0; font-size:13px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
+.near { display:block; color:var(--text-2); font-size:13px; margin-top:2px; }
 .via { color:var(--text-3); font-size:12px; font-style:italic; }
 dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
 dl.stats div { display:flex; flex-direction:column-reverse; }
