@@ -3458,6 +3458,22 @@ function _attendPresenceMs(runs, w) {
   return ms;
 }
 
+// Minutes inside the set, between two stretches at its stage, when this phone
+// saw you nowhere at all: a missed GPS sample, a dead spot, the app closed by
+// iOS. A gap with a fix at another stage in it is time you were away, so it
+// does not count. The minutes are then a floor, and the label says so.
+function _attendUnseenMs(intervals, stageId, gps, w) {
+  const rs = gps.filter(r => r.to > w.startMs && r.from < w.endMs).sort((x, y) => x.from - y.from || x.to - y.to);
+  const elsewhere = (lo, hi) => Object.keys(intervals || {}).some(k => k !== String(stageId)
+    && (intervals[k] || []).some(r => r && r.src !== "photo" && r.to > lo && r.from < hi));
+  let ms = 0, end = rs.length ? rs[0].to : 0;
+  for (const r of rs) {
+    if (r.from > end && !elsewhere(end, r.from)) ms += Math.max(0, Math.min(r.from, w.endMs) - Math.max(end, w.startMs));
+    end = Math.max(end, r.to);
+  }
+  return ms;
+}
+
 // intervals: { [stageId]: [{ from, to, src: "gps" | "photo" }] }.
 // opts.manual ("full" | "partial") always wins and GPS never downgrades it.
 function attendanceVerdict(a, intervals, cfg, opts = {}) {
@@ -3476,6 +3492,7 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   const P = _attendPresenceMs(gps, w), L = w.endMs - w.startMs;
   const minutes = Math.round(P / 60000);
   const reached = P >= ATTEND_PARTIAL_MS || P >= ATTEND_PARTIAL_SHARE * L;
+  const floor = _attendUnseenMs(intervals, a.stage, gps, w) >= ATTEND_GAP_MS ? { atLeast: true } : {};
   if (timeClass === "third_party") return reached || gps.length < inside.length ? res("unknown", true, minutes, setMin, span(inside)) : res("brief", false, minutes, setMin, span(inside));
   const first = gps.length ? Math.min(...gps.map(r => r.from)) : Infinity;
   const last = gps.length ? Math.max(...gps.map(r => r.to)) : -Infinity;
@@ -3483,16 +3500,19 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   // its end: the receipt's only inputs. Never a time of day.
   const edges = { arrivedMin: Math.max(0, Math.round((first - w.startMs) / 60000)), leftEarlyMin: Math.max(0, Math.round((w.endMs - last) / 60000)) };
   if (P >= ATTEND_FULL_SHARE * L && first <= w.startMs + ATTEND_FULL_EDGE_MS && last >= w.endMs - ATTEND_FULL_EDGE_MS) return { ...res("full", true, minutes, setMin, span(inside)), ...edges };
-  if (reached) return { ...res("partial", true, minutes, setMin, span(inside)), ...edges };
+  if (reached) return { ...res("partial", true, minutes, setMin, span(inside)), ...edges, ...floor };
   if (gps.length < inside.length) return res("unknown", true, minutes, setMin, span(inside));   // a photo lifts it to caught, never to full
   return res("brief", false, minutes, setMin, span(inside));
 }
 
 // "Full set" / "≈ 30 of 60 min": the minutes round to 5 and always say ≈.
+// With a stretch nobody saw in the middle (atLeast) they round down and say
+// "At least": "≈ 25 of 65 min" beside "You: 6:20 PM to 7:25 PM" read as wrong.
 function attendanceVerdictLabel(v) {
   if (!v) return "";
   if (v.verdict === "full") return "Full set";
   const r5 = n => Math.max(5, Math.round(n / 5) * 5);
+  if (v.verdict === "partial" && v.atLeast && v.minutes != null && v.setMin) return `At least ${Math.max(5, Math.floor(v.minutes / 5) * 5)} of ${r5(v.setMin)} min`;
   if (v.verdict === "partial") return v.minutes != null && v.setMin ? `≈ ${r5(v.minutes)} of ${r5(v.setMin)} min` : "Part of the set";
   if (v.verdict === "unknown" && v.caught && v.minutes) return `≈ ${r5(v.minutes)} min`;
   return "";
@@ -3549,6 +3569,15 @@ function setTrackEligibility(cfg, nowMs) {
 // with no timed sets there are no hours and the session never holds a fix.
 // Windows that ended before nowMs are dropped.
 const SET_TRACK_MERGE_MS = 90 * 60000;
+// The iPhone's session may start this long before a day's first set (leadMs in
+// SetTrackPlugin.swift; the consent panel says so). Someone who opens Plursky
+// on the way there and locks the phone is counted from the first set, though
+// the festival itself is not live until its gates open.
+const SET_TRACK_LEAD_MS = 6 * 3600000;
+function setTrackLeadIn(cfg, artists, nowMs) {
+  if (setTrackEligibility(cfg, nowMs) !== "not-live") return false;
+  return setTrackWindows(cfg, artists, nowMs).some(x => nowMs >= x.from - SET_TRACK_LEAD_MS && nowMs <= x.to);
+}
 function setTrackWindows(cfg, artists, nowMs) {
   const raw = [];
   const shifts = festivalWeekendShifts(cfg).filter(w => w.shift > 0);
