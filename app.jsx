@@ -847,7 +847,7 @@ const _PLK_NAV_KEY = "plursky_nav_v1";
 // tags) is carried through untouched.
 const _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
 // Tabs that may be named in an address: the boot parser's list.
-const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists"];
+const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists","recap"];
 function _plkNavRead() {
   try { const a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; }
 }
@@ -869,9 +869,9 @@ function plurskyScreenUrl(s, keep) {
   if (s && s.tab && s.tab !== "landing") {
     const fid = (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id) || "";
     if (fid) q.set("f", fid);
-    // A tab the boot cannot reopen (recap, survey screens) is written as the
-    // festival's Today, so a refresh lands somewhere real instead of General
-    // Home.
+    // A tab the boot cannot reopen is written as the festival's Today, so a
+    // refresh lands somewhere real. Every tab is on the list today: one left off
+    // shares Today's address, so opening it can read as a step back to Today.
     const tab = _PLK_LINK_TABS.includes(s.tab) ? s.tab : "home";
     if (tab !== "home") q.set("tab", tab);
     if (tab === "past" && s.pastEdition) q.set("edition", s.pastEdition);
@@ -1063,7 +1063,7 @@ function App() {
     const dlFrom   = params.get("from"); // optional friend name
     const dlCrew   = params.get("crew"); // crew code from a shared invite link
     const validArtist = dlArtist && ARTISTS.find(a => a.id === dlArtist) ? dlArtist : null;
-    const validTab    = ["home","map","lineup","spotify","me","memories","past","artists"].includes(dlTab) ? dlTab : null;
+    const validTab    = _PLK_LINK_TABS.includes(dlTab) ? dlTab : null;
     // ?tab=past&edition=<id>: a festival page's "Look back" link. Only the
     // shape is checked here; HistoricalEditionView opens an id only if the
     // library index lists it, so a bad id reads "not in the library".
@@ -1170,7 +1170,7 @@ function App() {
         const raw = u.search || (u.hash?.startsWith("#?") ? u.hash.slice(1) : "");
         const params = new URLSearchParams(raw);
         const tab = params.get("tab");
-        if (["home","map","lineup","spotify","me","memories","past","artists"].includes(tab)) {
+        if (_PLK_LINK_TABS.includes(tab)) {
           const edition = params.get("edition");
           const pastEdition = tab === "past" && /^[a-z0-9-]+-\d{4}$/.test(edition || "") ? edition : null;
           setState(prev => ({ ...prev, tab, ...(tab === "past" ? { pastEdition } : {}) }));

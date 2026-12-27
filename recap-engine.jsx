@@ -97,8 +97,10 @@ async function _renderRecapShareCard(recap) {
   // 2x2 stats grid
   const cells = [
     { big: String(recap.setsCount),                small: "SETS CAUGHT" },
-    { big: _fmtHrsMin(recap.totalMin),             small: "ON DANCEFLOORS" },
-    { big: String(recap.stagesVisitedCount || recap.nights), small: recap.stagesVisitedCount != null ? `OF ${(window.STAGES || []).length} STAGES` : "NIGHTS" },
+    // Without published set times there are no hours to add up, and no stages.
+    recap.totalMin > 0 ? { big: _fmtHrsMin(recap.totalMin), small: "ON DANCEFLOORS" } : { big: String(recap.nights), small: recap.nights === 1 ? "NIGHT" : "NIGHTS" },
+    recap.stagesVisitedCount ? { big: String(recap.stagesVisitedCount), small: `OF ${(window.STAGES || []).length} STAGES` }
+      : { big: String(recap.momentsCount || 0), small: recap.momentsCount === 1 ? "MEMORY" : "MEMORIES" },
     { big: String(recap.headlinersCaught),         small: "HEADLINERS" },
   ];
   const gridTop = 600, cellH = 240, cellW = W / 2;

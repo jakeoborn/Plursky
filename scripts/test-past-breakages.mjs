@@ -19,6 +19,7 @@
 //   wellness   the map's wellness panel reads on paper, in Light and Dark, at every level
 //   satellite  the map's style button changes the map
 //   untimed    a festival night with no published set times is not "all done"
+//   recap      Recap opens from Me, and with no photos it asks which sets you saw
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -193,6 +194,49 @@ const CASES = {
     check(!/live now|on now/i.test(off.text) && /set times not out yet/i.test(off.text), "untimed: with nothing saved, Today points at an act that is on now");
     check(/STARTS \d/i.test(noon.text) && !/your night is on/i.test(noon.text), "untimed: the night reads as on hours before it opens");
     check(![...on.errors, ...off.errors, ...noon.errors].length, `untimed: ${[...on.errors, ...off.errors, ...noon.errors][0]}`);
+  },
+
+  async recap() {
+    // The morning after, three saved sets, no photos. One act has no known genre.
+    const fid = "lost-lands-2026", now = "2026-09-21T16:00:00Z";
+    const probe = await open(fid);
+    const ids = await probe.evaluate(() => ARTISTS.filter(a => a.day === 1 && a.start).slice(0, 3).map(a => a.id));
+    await probe.context().close();
+    const page = await open(fid, { now, storage: { [`${fid}_saved_v1`]: JSON.stringify(ids) } });
+    await page.evaluate(ids => ids.forEach(id => { ARTISTS.find(a => a.id === id).genre = "—"; }), ids);
+    const go = async tab => { await page.evaluate(t => window._pushNav({ tab: t }), tab); await page.waitForTimeout(500); };
+    await go("me"); await go("recap");
+    check(/which sets did you see/i.test(await text(page)), "recap: Recap opened from Me went somewhere else, or did not ask which sets you saw");
+    await page.goBack(); await page.waitForTimeout(500);
+    check(await page.evaluate(() => /tab=me/.test(location.search)), "recap: browser Back from Recap did not return to Me");
+    await go("memories");
+    const ask = page.locator("[data-mem-mark-sets]");
+    check(await ask.count() === 1, "recap: Memories with no photos has no way to mark the sets you saw");
+    if (await ask.count()) await ask.click();
+    const rows = page.locator("[data-recap-start] section button");
+    await rows.first().waitFor({ timeout: 5000 }).catch(() => {});
+    check(await rows.count() === 3, `recap: ${await rows.count()} of 3 saved sets offered`);
+    for (let i = 0; i < await rows.count(); i++) await rows.nth(i).click();
+    check(await rows.count() === 3, "recap: the list left the screen before you were done ticking");
+    if (await rows.count()) await page.locator("[data-recap-see]").click();
+    await page.waitForTimeout(500);
+    const filled = await text(page);
+    check(/that was your weekend/i.test(filled) && /sets caught/i.test(filled), "recap: marked sets did not fill the recap");
+    check(!/went deep on —|festival was —/i.test(filled), "recap: an unknown genre is reported as \"—\"");
+    // Genres that are known read as words, never as an object.
+    await page.evaluate(ids => ids.forEach(id => { ARTISTS.find(a => a.id === id).genre = "Dubstep"; }), ids);
+    await go("me"); await go("recap");
+    await page.getByText("Your Wrapped").first().click().catch(() => {});
+    const seen = [];
+    for (let i = 0; i < 6; i++) { await page.waitForTimeout(150); seen.push(await text(page)); await page.mouse.click(330, 500); }
+    check(seen.some(t => /top genre/i.test(t)) && !seen.some(t => /\[object/i.test(t)), "recap: Wrapped's genre card prints [object Object]");
+    check(!page.errors.length, `recap: ${page.errors[0]}`);
+    // A festival that never published times: no crash, no "0m on dancefloors".
+    await page.evaluate(ids => ids.forEach(id => { const a = ARTISTS.find(x => x.id === id); a.start = ""; a.end = ""; }), ids);
+    await go("me"); await go("recap");
+    const bare = await text(page);
+    check(/sets caught/i.test(bare) && !/\b0m\b/i.test(bare), "recap: sets without times add up to 0m on dancefloors");
+    await page.context().close();
   },
 
   async search() {
