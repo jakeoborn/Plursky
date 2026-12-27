@@ -174,6 +174,8 @@ function whenCell(b) {
   return t ? `<span class="tba">${esc(t)} (day TBA)</span>` : `<time datetime="${esc(b.date)}">${esc(dayLabel(b.date))}</time>`;
 }
 
+// Up to this many past billings are listed open; more fold by year.
+const HISTORY_OPEN = 8;
 function setLine(b) {
   const time = b.start ? `${clock(b.start)}${b.end && !b.openEnd ? `–${clock(b.end)}` : ''}` : untimed(b.bill) || 'billed, time TBA';
   return [b.stage, time].filter(Boolean).join(' · ');
@@ -224,11 +226,14 @@ ${srcLine ? `    <p class="note">${srcLine}</p>\n` : ''}`;
   const byYear = new Map();
   for (const b of past) { const y = b.fest.year; if (!byYear.has(y)) byYear.set(y, []); byYear.get(y).push(b); }
   const archived = past.some(b => b.published);
-  const history = [...byYear.keys()].sort((x, y) => y - x).map(y => `    <h3>${y}</h3>
+  // A long history folds by year; a short one stays open.
+  const fold = past.length > HISTORY_OPEN && byYear.size > 1;
+  const yearHead = y => { const n = new Set(byYear.get(y).map(b => b.fest.id)).size; return `<h3>${y}</h3> <span>${n} festival${n === 1 ? '' : 's'}</span>`; };
+  const history = [...byYear.keys()].sort((x, y) => y - x).map(y => `${fold ? `    <details class="more yr"><summary>${yearHead(y)}</summary>` : `    <h3>${y}</h3>`}
     <ul class="sets">
 ${byYear.get(y).map(b => `      <li>${whenCell(b)}<span><strong>${festLink(b.fest)}</strong> · ${esc(setLine(b))}${b.published ? ` · <span class="pub">as published</span>` : ''}${viaOf.has(b.fest.id) ? ` <span class="via">via ${esc(viaOf.get(b.fest.id))}</span>` : ''}${b.partners.length ? ` <span class="with">with ${b.partners.map(link).join(', ')}</span>` : ''}</span></li>`).join('\n')}
     </ul>
-`).join('');
+${fold ? '    </details>\n' : ''}`).join('');
 
   // 3. Billed partners (b2b and co-billed sets), most shared first.
   const pc = new Map();
@@ -282,7 +287,7 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${fac
   </div></div>
 </div></div>
 <div class="wrap">
-${look}${seasonHtml}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
+${seasonHtml}${look}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as each festival printed them on its official site or its own social account, or, where a row names one, as the fan-made timetable or article it was read from. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
 </div>
 </main>`;
   return { title, desc: intro, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
@@ -417,16 +422,14 @@ function lookbackHtml(name, L) {
 ${L.facts.map(f => `      <div data-fact="${f.k}"><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd><dd class="sub">${esc(f.sub)}</dd></div>`).join('\n')}
     </dl>
 ` : '';
-  const shown = L.festivals.slice(0, 6), more = L.festivals.slice(6);
-  const fests = L.festivals.length ? `    <h3>Year by year at each festival</h3>
+  // The map above already gives each festival and year; the full timelines open on request.
+  const n = L.festivals.length;
+  const fests = n ? `    <details class="more"><summary>Year by year at ${n === 1 ? esc(L.festivals[0].name) : `${n} festivals`}</summary>
     <p class="note">Each year's stages and start times. The arrow compares that year's latest set with the year before's. Times are as each source printed them, in the festival's own time zone.</p>
     <div class="fests">
-${shown.map(festTimeline).join('')}    </div>
-${more.length ? `    <details class="more"><summary>${more.length} more festival${more.length === 1 ? '' : 's'}</summary>
-    <div class="fests">
-${more.map(festTimeline).join('')}    </div>
+${L.festivals.map(festTimeline).join('')}    </div>
     </details>
-` : ''}` : '';
+` : '';
   const chart = chartHtml(name, L), cmap = mapHtml(name, L);
   return `  <section aria-labelledby="look-h" class="look">
     <h2 id="look-h">Career look-back</h2>
@@ -594,6 +597,7 @@ h3 { font-size:18px; font-weight:600; margin:26px 0 6px; }
 ul.sets { list-style:none; padding:0; margin:4px 0 0; border-top:1px solid var(--line); }
 ul.sets li { padding:9px 4px; border-bottom:1px solid var(--line); font-size:15px; display:flex; gap:14px; }
 ul.sets li time, ul.sets li .tba { color:var(--text-3); font-size:13px; font-weight:500; font-variant-numeric:tabular-nums; min-width:104px; flex:none; padding-top:1px; }
+ul.sets + .note { margin:8px 0 0; font-size:13px; }
 .tz, .pub, .with { color:var(--text-2); font-size:13px; }
 .via { color:var(--text-3); font-size:12px; font-style:italic; }
 dl.stats { display:flex; flex-wrap:wrap; gap:10px 28px; margin:16px 0 0; }
@@ -678,6 +682,15 @@ ol.steps .mv b.dn { color:var(--flare); }
 .set .tag.close { background:transparent; color:var(--flare); border:1px solid var(--flare); }
 .set .tag { font-size:11px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:var(--on-signal); background:var(--signal); border-radius:3px; padding:1px 6px; align-self:center; }
 details.more { margin-top:12px; }
+details.yr { margin:0; border-top:1px solid var(--line); }
+details.yr:last-child { border-bottom:1px solid var(--line); }
+details.yr summary { gap:10px; min-height:52px; }
+details.yr summary h3 { margin:0; color:var(--ink); }
+details.yr summary span { color:var(--text-2); font-size:14px; font-weight:400; }
+details.more > summary { list-style:none; }
+details.more > summary::-webkit-details-marker { display:none; }
+details.more > summary::after { content:"+"; margin-left:auto; font-size:24px; font-weight:400; color:var(--text-2); }
+details.more[open] > summary::after { content:"\\2212"; }
 details.more summary { cursor:pointer; min-height:44px; display:flex; align-items:center; font-weight:600; color:var(--signal); }
 ul.partners { padding-left:18px; columns:2 220px; }
 ul.partners li { padding:4px 0; break-inside:avoid; }
