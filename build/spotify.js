@@ -9398,6 +9398,8 @@ function _LibraryCover({
   var thumb = useMomentThumb(moment);
   if (!moment) return null;
   return React.createElement("button", {
+    className: "vx-memory-cover",
+    "data-cover": thumb && !thumb.url && (thumb.status || thumb.noPoster) ? "none" : "",
     onClick: onClick,
     "aria-label": label || "Open this set's photos",
     style: {
@@ -9563,7 +9565,7 @@ function LibraryGroupCard({
   var openAt = i => onOpenLightbox(group.ordered, i);
   var titleTap = group.kind === "set" && group.artistId ? () => onArtistClick(group.artistId) : group.ordered.length > 0 ? () => openAt(0) : null;
   return React.createElement("div", {
-    className: "duo-card",
+    className: `duo-card${group.kind === "set" && group.hero ? " vx-memory" : ""}`,
     style: {
       marginTop: 10,
       padding: "10px 12px 10px 16px",
@@ -9572,12 +9574,16 @@ function LibraryGroupCard({
       boxSizing: "border-box"
     }
   }, React.createElement("div", {
+    className: "vx-memory-head",
     style: {
       display: "flex",
       alignItems: "center",
       gap: 10
     }
-  }, React.createElement("button", {
+  }, group.kind === "set" && !group.hero && group.artist && React.createElement(DuoAvatar, {
+    name: group.artist.name,
+    size: 44
+  }), React.createElement("button", {
     onClick: titleTap || undefined,
     disabled: !titleTap,
     style: {
@@ -11977,7 +11983,7 @@ function MemoriesScreen({
       onPinTap: p => openLightbox(p.items, 0)
     }), day.groups.map(g => React.createElement(_LazyMount, {
       key: `${g.key}:${mediaEpoch}`,
-      minHeight: g.count > 0 ? 120 : 76
+      minHeight: g.kind === "set" && g.hero ? 280 : g.count > 0 ? 120 : 76
     }, React.createElement(LibraryGroupCard, {
       group: g,
       onOpenLightbox: openLightbox,
@@ -12036,7 +12042,7 @@ function MemoriesScreen({
   }), manage && React.createElement(MomentStorage, {
     all: all,
     onChange: () => setAll(_readMoments())
-  })));
+  }), view === "library" && filter !== "recaps" && Object.values(getAllAttended()).some(ids => ids.length > 0) && React.createElement(PhotoCreditLink, null)));
 }
 function AttendanceReview({
   night,

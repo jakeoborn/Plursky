@@ -1,6 +1,7 @@
 #!/usr/bin/env node
-// Photo-led pages (2026-12-27): search, the festival picker, Artists, Past
-// festivals, Music, and the insider's guide on Today. Words over an artist's
+// Photo-led pages (2026-12-27): search, the festival picker, Artists and an
+// artist's bookings, Past festivals, Music, Memories, the first-run story and
+// the insider's guide on Today. Words over an artist's
 // picture need a reviewed photo; pictures must fill their tile; the archive
 // opens as a short page; the guide plays, and goes when it is out of date.
 import http from 'node:http';
@@ -30,16 +31,16 @@ const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '
 const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
 
 const EDC = 'edc-lv-2026', NOW = '2026-12-27T20:00:00Z';
-async function open(query, { fid = EDC, width = 393, at = NOW, saved = [], guides = null } = {}) {
+async function open(query, { fid = EDC, width = 393, at = NOW, saved = [], guides = null, more = {} } = {}) {
   const ctx = await browser.newContext({ viewport: { width, height: 852 }, serviceWorkers: 'block', reducedMotion: 'reduce', timezoneId: 'America/Los_Angeles' });
   await ctx.route(u => !u.href.startsWith(base) && !/unpkg|jsdelivr|cdnjs/.test(u.href), r => r.abort());
   await wireVendor(ctx);
   if (guides) await ctx.route('**/data/insider-guides.json', r => r.fulfill({ json: guides }));
   await ctx.clock.install({ time: new Date(at) });
-  await ctx.addInitScript(({ fid, saved }) => {
-    const kv = { onboarded: 'v1', 'plursky.appearance': 'dark', cloud_nudge_seen: '1', ft_guide_seen: '1', notif_nudge_dismissed: '1', active_festival_id: fid, active_festival_explicit: '1', plursky_use_realmap: '0', plursky_switcher_view_v1: 'grid', [`${fid}_saved_v1`]: JSON.stringify(saved) };
+  await ctx.addInitScript(({ fid, saved, more }) => {
+    const kv = { onboarded: 'v1', 'plursky.appearance': 'dark', cloud_nudge_seen: '1', ft_guide_seen: '1', notif_nudge_dismissed: '1', active_festival_id: fid, active_festival_explicit: '1', plursky_use_realmap: '0', plursky_switcher_view_v1: 'grid', [`${fid}_saved_v1`]: JSON.stringify(saved), ...more };
     for (const k in kv) localStorage.setItem(k, kv[k]);
-  }, { fid, saved });
+  }, { fid, saved, more });
   const page = await ctx.newPage();
   const errors = []; page.on('pageerror', e => errors.push(e.message));
   await page.goto(`${base}index.html${query}`, { waitUntil: 'domcontentloaded' });
@@ -83,9 +84,6 @@ const jobs = {
     ok(Math.abs(gap) < 2, `${tag}: the list starts ${gap}px from the photos`);
     await page.locator('input[aria-label*="artist" i],input[placeholder*="artist" i]').first().fill('tiesto'); await settle(2);
     ok(await page.locator('[data-artists-lead]').count() === 0, `${tag}: a search shows only its results`);
-    // No picture claims a year its title does not give (a Flickr id ends in digits too).
-    const wrong = await page.evaluate(() => Object.keys(window.PLURSKY_FESTIVAL_GALLERY).flatMap(k => [2012, 2016, 2019, 2023, 2025].map(y => ({ k, got: festivalPhotoFor(k, y) }))).filter(({ got }) => got && got.year && (got.year > new Date().getFullYear() || got.year < 1990)).map(x => `${x.k} ${x.got.year}`));
-    ok(!wrong.length, `${tag}: impossible photo years ${wrong.join(', ')}`);
     await done(tag);
   },
   async past(width) {
@@ -109,6 +107,43 @@ const jobs = {
     await page.waitForSelector('[data-edition-cover]', { timeout: 30000 });
     const r = await page.evaluate(() => { const n = document.querySelector('[data-cover-photo-year]'); return { year: n?.dataset.coverPhotoYear, text: n?.textContent }; });
     ok(r.text && (r.year ? r.text === `Photo from ${r.year}` : /year not given/.test(r.text)), `${tag}: ${JSON.stringify(r)}`);
+    // No picture claims a year its title does not give (a Flickr id ends in digits too).
+    const wrong = await page.evaluate(() => Object.keys(window.PLURSKY_FESTIVAL_GALLERY).flatMap(k => [2012, 2016, 2019, 2023, 2025].map(y => ({ k, y, got: festivalPhotoFor(k, y) }))).filter(({ got }) => got && got.year && (got.year > new Date().getFullYear() || got.year < 1990)).map(x => `${x.k} ${x.got.year}`));
+    const forest = await page.evaluate(() => festivalPhotoFor('electric-forest', 2016)?.year ?? null);
+    ok(!wrong.length && forest !== 2051, `${tag}: impossible photo years ${wrong.join(', ')} ${forest}`);
+    await done(tag);
+  },
+  async bookings(width) {
+    // What's next is one swipe row of cards, and no year repeats it unasked.
+    const tag = `bookings @${width}`, { page, done } = await open(`?f=${EDC}&tab=lineup&artist=k16`, { width, at: '2026-05-10T18:00:00Z' });
+    await page.waitForSelector('[data-career-upcoming]', { timeout: 30000 });
+    const r = await page.evaluate(() => { const s = document.querySelector('[data-career-upcoming]'), row = s.querySelector('.vx-next'); return { n: row.children.length, h: s.offsetHeight, pics: row.querySelectorAll('img').length, cut: [...row.children].filter(c => c.scrollHeight > c.clientHeight + 1).length, open: document.querySelectorAll('[data-career-year]>button[aria-expanded="true"]').length, pan: document.documentElement.scrollWidth - innerWidth }; });
+    ok(r.n >= 5 && r.h < 340 && r.pics >= 1 && !r.cut && !r.open && r.pan <= 0, `${tag}: ${JSON.stringify(r)}`);
+    await done(tag);
+  },
+  async memories(width) {
+    const m = (id, artistId, takenAt) => ({ id, night: 1, artistId, takenAt, createdAt: 1, photoId: id, kind: 'photo' });
+    const tag = `memories @${width}`, { page, settle, done } = await open(`?f=${EDC}&tab=home`, { width, at: '2026-05-20T18:00:00Z',
+      more: { plursky_moments_v1: JSON.stringify({ 1: [m('here', 'k1', '2026-05-15 20:30'), m('gone', 'k6', '2026-05-16 00:40')] }), plursky_attended_v1: JSON.stringify({ 1: ['k1', 'k6', 'k2'] }) } });
+    await page.evaluate(async () => { await window._putPhoto('here', await (await fetch('night-peak.webp')).blob()); window._pushNav({ tab: 'memories', artist: null }); });
+    await settle(3);
+    await page.setViewportSize({ width, height: 1500 }); await settle(3);   // cards mount as they near the screen
+    const r = await page.evaluate(() => [...document.querySelectorAll('.vx-memory')].map(c => { const b = c.querySelector('.vx-memory-cover'); return { state: b.dataset.cover, w: b.offsetWidth, h: b.offsetHeight, card: c.offsetWidth, img: !!b.querySelector('img') }; }));
+    const big = r.find(x => x.img), small = r.find(x => x.state === 'none');
+    ok(r.length === 2 && big && big.w >= big.card - 3 && big.h > 120, `${tag}: a set opens on its own photo: ${JSON.stringify(r)}`);
+    ok(small && small.w === 56 && small.h === 56, `${tag}: a missing photo stays a small tile: ${JSON.stringify(r)}`);
+    await done(tag);
+  },
+  async story(width) {
+    const tag = `first run @${width}`, { page, settle, done } = await open(`?f=${EDC}`, { width, at: '2026-05-10T18:00:00Z', more: { onboarded: '' } });
+    const dlg = page.locator('[role=dialog][aria-label="Welcome to Plursky"]');
+    await dlg.getByRole('button', { name: 'Continue on the web' }).click(); await settle(1);
+    for (const n of [1, 3]) {
+      await dlg.getByRole('button', { name: /^Continue/ }).click(); await settle(1);
+      await page.waitForFunction(n => document.querySelectorAll('img[alt$="set card"]').length >= n, n, { timeout: 20000 });
+      const r = await page.evaluate(() => { const c = document.querySelector('.onb-card>div,.onb-fan>div').getBoundingClientRect(), b = document.querySelector('.onb-story').getBoundingClientRect(), go = [...document.querySelectorAll('.onb-story button')].pop().getBoundingClientRect(); return { share: c.width / b.width, top: c.top - b.top, go: b.bottom - go.bottom, pan: document.documentElement.scrollWidth - innerWidth }; });
+      ok(r.share > (n === 1 ? .7 : .45) && r.top >= 40 && r.go >= 0 && r.pan <= 0, `${tag}: page with ${n} card(s) ${JSON.stringify(r)}`);
+    }
     await done(tag);
   },
   async music(width) {
@@ -146,4 +181,4 @@ if (problems.length) {
   for (const p of problems) console.log(`    ✗ ${p}`);
   process.exit(1);
 }
-console.log(`  ✓ photo pages: ${checks} checks: search, picker, artists, past festivals, edition covers, music, the insider's guide, at 393 and 320`);
+console.log(`  ✓ photo pages: ${checks} checks: search, picker, artists, bookings, past festivals, edition covers, music, memories, first run, the insider's guide, at 393 and 320`);
