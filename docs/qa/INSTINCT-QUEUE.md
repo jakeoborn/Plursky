@@ -150,7 +150,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Coachella 2027 | `coachella-2027` | Apr 9–11 & 16–18, 2027 | 155 | 0 | 155 | 0 | live |
 | Forbidden Kingdom 2027 | `forbidden-kingdom-2027` | Apr 23–25, 2027 | 117 | 0 | 117 | 0 | live |
 | Ubbi Dubbi 2027 | `ubbi-dubbi-2027` | Apr 23–24, 2027 | 42 | 0 | 42 | 0 | live |
-| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 43 | 0 | 43 | 0 | live |
+| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 118 | 0 | 118 | 0 | live |
 | Lightning in a Bottle 2027 | `lightning-in-a-bottle-2027` | May 26–30, 2027 | 69 | 0 | 69 | 0 | live |
 | Movement 2027 | `movement-2027` | May 29–31, 2027 | 18 | 0 | 18 | 0 | live |
 | Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 145 | 0 | 145 | 0 | live |

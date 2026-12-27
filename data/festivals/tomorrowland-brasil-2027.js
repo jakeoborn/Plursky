@@ -2,25 +2,26 @@
 // TOMORROWLAND BRASIL 2027 — Parque Maeda · Itu, São Paulo, Brazil
 // Fri Apr 30 – Sun May 2, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, FIRST DAY. The billing names and their days are official;
+// LINEUP ONLY. The billing names and their days are official;
 // stages, set times, a 2027 map and sun times are NOT published and none are
 // invented below. Was a gated preview in data.jsx (added 2026-11-11).
 //
-// ── SOURCE (observed 2026-12-24) ──
-// brasil.tomorrowland.com/en/line-up/, the festival's own page: "Discover
-// the artists who will lead another unforgettable chapter of Tomorrowland
-// Brasil, from April 30 to May 2, 2027", then one day block, "FRIDAY", with
-// the names separated by dots. The page builds this in the browser; it was
-// read through a rendered copy. Saturday and Sunday are not announced yet.
-// Symphony of Unity: the same page says the orchestra plays "on all three
-// festival days", so it is loaded on each day (ids -d1/-d2/-d3).
-// Counts: 41 Friday billings, all loaded, plus Symphony of Unity on Saturday
-// and Sunday.
+// ── SOURCE (observed 2026-12-27) ──
+// brasil.tomorrowland.com/en/line-up/, the festival's own page. The page opens
+// on "FRI 30 APR" and keeps the other nights behind the "SAT 1 MAY" and
+// "SUN 2 MAY" buttons, which the 2026-12-24 read never pressed, so this file
+// said they were not announced. They are. It is built in the browser: open each
+// day button in a real one, then the "ARTISTS" button for the A to Z check.
+// Counts: Friday 41, Saturday 36, Sunday 41, all loaded. The A to Z names no one the
+// day lists lack.
+// An act billed on more than one day has a row per day (ids -d2/-d3).
+// Sunday prints "Ekanta & Swarup + Special Surprise Act"; the unnamed guest is
+// not an act, so the row is Ekanta & Swarup.
 //
 // ── HOW THE ROSTER WAS ACCEPTED ──
 //   - name: one row per printed billing, verbatim. b2b billings stay whole;
 //     "Smash The House Take Over: ..." keeps the host label as printed.
-//   - day: 1 for the FRIDAY block.
+//   - day: 1, 2 or 3 for the FRIDAY, SATURDAY and SUNDAY lists.
 //   - id: "tmb27-" + the registry key of the printed name.
 //
 // ── DATES ──
@@ -87,11 +88,88 @@
     mk("tmb27-symphony-of-unity-d3", "Symphony of Unity", 3),
     mk("tmb27-third-party", "Third Party", 1),
     mk("tmb27-yves-v", "Yves V", 1),
+    // Saturday, 36 billings (Symphony of Unity is above).
+    mk("tmb27-amber-broos", "Amber Broos", 2),
+    mk("tmb27-antdot", "Antdot", 2),
+    mk("tmb27-bhaskar", "Bhaskar", 2),
+    mk("tmb27-brina-knauss", "Brina Knauss", 2),
+    mk("tmb27-bruna-strait", "Bruna Strait", 2),
+    mk("tmb27-cat-dealers", "Cat Dealers", 2),
+    mk("tmb27-chelina-manuhutu", "Chelina Manuhutu", 2),
+    mk("tmb27-deer-jade", "Deer Jade", 2),
+    mk("tmb27-dimitri-vegas", "Dimitri Vegas", 2),
+    mk("tmb27-dino-lenny", "Dino Lenny", 2),
+    mk("tmb27-eli-iwasa", "Eli Iwasa", 2),
+    mk("tmb27-enrico-sangiuliano", "Enrico Sangiuliano", 2),
+    mk("tmb27-jackson", "Jackson", 2),
+    mk("tmb27-k-motionz", "K Motionz", 2),
+    mk("tmb27-kevin-de-vries", "Kevin de Vries", 2),
+    mk("tmb27-krewella", "Krewella", 2),
+    mk("tmb27-kris-kross-amsterdam", "Kris Kross Amsterdam", 2),
+    mk("tmb27-lilly-palmer", "Lilly Palmer", 2),
+    mk("tmb27-marian", "Marian", 2),
+    mk("tmb27-mc-stretch-d2", "MC STRETCH", 2),
+    mk("tmb27-meduza", "Meduza", 2),
+    mk("tmb27-merow", "Merow", 2),
+    mk("tmb27-miss-monique", "Miss Monique", 2),
+    mk("tmb27-nervo", "Nervo", 2),
+    mk("tmb27-nghtmre", "NGHTMRE", 2),
+    mk("tmb27-novah", "Novah", 2),
+    mk("tmb27-oscar-and-the-wolf", "Oscar and the Wolf", 2),
+    mk("tmb27-pendulum-dj-set", "Pendulum (DJ-set)", 2),
+    mk("tmb27-ray-volpe", "Ray Volpe", 2),
+    mk("tmb27-scorsi", "Scorsi", 2),
+    mk("tmb27-silvio-soul", "Silvio Soul", 2),
+    mk("tmb27-steve-aoki", "Steve Aoki", 2),
+    mk("tmb27-unfazed", "Unfazed", 2),
+    mk("tmb27-vegas", "Vegas", 2),
+    mk("tmb27-viot", "Viot", 2),
+    // Sunday, 41 billings (Symphony of Unity is above).
+    mk("tmb27-999999999", "999999999", 3),
+    mk("tmb27-adalamoon", "Adalamoon", 3),
+    mk("tmb27-aline-rocha-b2b-ratier", "Aline Rocha b2b Ratier", 3),
+    mk("tmb27-alok-d3", "Alok", 3),
+    mk("tmb27-andromedik", "Andromedik", 3),
+    mk("tmb27-ashibah", "Ashibah", 3),
+    mk("tmb27-astrix", "Astrix", 3),
+    mk("tmb27-bauhouse-b2b-simo-not-simon", "Bauhouse b2b simo not simon", 3),
+    mk("tmb27-bebe-rexha", "Bebe Rexha", 3),
+    mk("tmb27-blazy", "Blazy", 3),
+    mk("tmb27-camila-jun", "Camila Jun", 3),
+    mk("tmb27-carola-b2b-lp-giobbi", "Carola b2b LP Giobbi", 3),
+    mk("tmb27-d-nox", "D-Nox", 3),
+    mk("tmb27-delcu", "Delcu", 3),
+    mk("tmb27-ekanta-and-swarup", "Ekanta & Swarup", 3),
+    mk("tmb27-emilija", "Emilija", 3),
+    mk("tmb27-fernanda-pistelli", "Fernanda Pistelli", 3),
+    mk("tmb27-ferry-corsten-b2b-marsh", "Ferry Corsten b2b Marsh", 3),
+    mk("tmb27-fezzo", "Fezzo", 3),
+    mk("tmb27-gareth-emery", "Gareth Emery", 3),
+    mk("tmb27-halo", "HALŌ", 3),
+    mk("tmb27-illenium", "Illenium", 3),
+    mk("tmb27-jord", "Jørd", 3),
+    mk("tmb27-mad-maxx-b2b-stryker", "Mad Maxx b2b Stryker", 3),
+    mk("tmb27-maddix", "Maddix", 3),
+    mk("tmb27-mandy", "MANDY", 3),
+    mk("tmb27-marie-vaunt-b2b-space-92", "Marie Vaunt b2b Space 92", 3),
+    mk("tmb27-maz", "Maz", 3),
+    mk("tmb27-mc-stretch-d3", "MC STRETCH", 3),
+    mk("tmb27-me-n-u", "me n ü", 3),
+    mk("tmb27-omiki", "Omiki", 3),
+    mk("tmb27-phaxe", "Phaxe", 3),
+    mk("tmb27-riascode", "Riascode", 3),
+    mk("tmb27-sara-landry", "Sara Landry", 3),
+    mk("tmb27-sub-zero-project", "Sub Zero Project", 3),
+    mk("tmb27-the-chainsmokers", "The Chainsmokers", 3),
+    mk("tmb27-timmy-trumpet", "Timmy Trumpet", 3),
+    mk("tmb27-vermont", "Vermont", 3),
+    mk("tmb27-volkoder", "Volkoder", 3),
+    mk("tmb27-zac", "Zac", 3),
   ];
   const day = (y, m, d, name, short) => ({ y, m, d, name, short, midnightUtc: Date.UTC(y, m, d, -BRT, 0, 0) });
   const CONFIG = {
     id: "tomorrowland-brasil-2027",
-    lineupSource: { url: "https://brasil.tomorrowland.com/en/line-up/", observedAt: "2026-12-24", official: true },
+    lineupSource: { url: "https://brasil.tomorrowland.com/en/line-up/", observedAt: "2026-12-27", official: true },
     officialEvent: { website: "https://brasil.tomorrowland.com/", tickets: "https://brasil.tomorrowland.com/en/tickets/", observedAt: "2026-11-11" },
     name: "Tomorrowland Brasil 2027",
     shortName: "Tomorrowland Brasil",
