@@ -3014,6 +3014,17 @@ function _attendPresenceMs(runs, w) {
   for (var r of runs || []) if (r.src !== "photo") ms += Math.max(0, Math.min(r.to, w.endMs) - Math.max(r.from, w.startMs));
   return ms;
 }
+function _attendUnseenMs(intervals, stageId, gps, w) {
+  var rs = gps.filter(r => r.to > w.startMs && r.from < w.endMs).sort((x, y) => x.from - y.from || x.to - y.to);
+  var elsewhere = (lo, hi) => Object.keys(intervals || {}).some(k => k !== String(stageId) && (intervals[k] || []).some(r => r && r.src !== "photo" && r.to > lo && r.from < hi));
+  var ms = 0,
+    end = rs.length ? rs[0].to : 0;
+  for (var r of rs) {
+    if (r.from > end && !elsewhere(end, r.from)) ms += Math.max(0, Math.min(r.from, w.endMs) - Math.max(end, w.startMs));
+    end = Math.max(end, r.to);
+  }
+  return ms;
+}
 function attendanceVerdict(a, intervals, cfg, opts = {}) {
   var timeClass = attendTimeClass(a);
   var runs = (intervals && a && intervals[a.stage] || []).filter(r => r && typeof r.from === "number" && typeof r.to === "number" && r.to >= r.from);
@@ -3042,6 +3053,9 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
     L = w.endMs - w.startMs;
   var minutes = Math.round(P / 60000);
   var reached = P >= ATTEND_PARTIAL_MS || P >= ATTEND_PARTIAL_SHARE * L;
+  var floor = _attendUnseenMs(intervals, a.stage, gps, w) >= ATTEND_GAP_MS ? {
+    atLeast: true
+  } : {};
   if (timeClass === "third_party") return reached || gps.length < inside.length ? res("unknown", true, minutes, setMin, span(inside)) : res("brief", false, minutes, setMin, span(inside));
   var first = gps.length ? Math.min(...gps.map(r => r.from)) : Infinity;
   var last = gps.length ? Math.max(...gps.map(r => r.to)) : -Infinity;
@@ -3055,7 +3069,8 @@ function attendanceVerdict(a, intervals, cfg, opts = {}) {
   };
   if (reached) return {
     ...res("partial", true, minutes, setMin, span(inside)),
-    ...edges
+    ...edges,
+    ...floor
   };
   if (gps.length < inside.length) return res("unknown", true, minutes, setMin, span(inside));
   return res("brief", false, minutes, setMin, span(inside));
@@ -3064,6 +3079,7 @@ function attendanceVerdictLabel(v) {
   if (!v) return "";
   if (v.verdict === "full") return "Full set";
   var r5 = n => Math.max(5, Math.round(n / 5) * 5);
+  if (v.verdict === "partial" && v.atLeast && v.minutes != null && v.setMin) return `At least ${Math.max(5, Math.floor(v.minutes / 5) * 5)} of ${r5(v.setMin)} min`;
   if (v.verdict === "partial") return v.minutes != null && v.setMin ? `≈ ${r5(v.minutes)} of ${r5(v.setMin)} min` : "Part of the set";
   if (v.verdict === "unknown" && v.caught && v.minutes) return `≈ ${r5(v.minutes)} min`;
   return "";
@@ -3116,6 +3132,11 @@ function setTrackEligibility(cfg, nowMs) {
   return phase === "live" ? "live" : phase === "ended" ? "ended" : "not-live";
 }
 var SET_TRACK_MERGE_MS = 90 * 60000;
+var SET_TRACK_LEAD_MS = 6 * 3600000;
+function setTrackLeadIn(cfg, artists, nowMs) {
+  if (setTrackEligibility(cfg, nowMs) !== "not-live") return false;
+  return setTrackWindows(cfg, artists, nowMs).some(x => nowMs >= x.from - SET_TRACK_LEAD_MS && nowMs <= x.to);
+}
 function setTrackWindows(cfg, artists, nowMs) {
   var raw = [];
   var shifts = festivalWeekendShifts(cfg).filter(w => w.shift > 0);

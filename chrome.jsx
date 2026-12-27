@@ -1965,13 +1965,42 @@ function clearStageCalibration(festivalId) {
 // stage calibration are deleted. Corrections stay: they are answers, not
 // location. A festival whose lineup is not loaded is skipped, so nothing is
 // deleted before its receipts are written.
-const SET_SUMMARY_STORE_KEY = "plursky_set_summary_v1";   // { [festivalId]: { [artistId]: { verdict, caught, minutes, setMin, timeClass, arrivedMin, leftEarlyMin } } }
+const SET_SUMMARY_STORE_KEY = "plursky_set_summary_v1";   // { [festivalId]: { [artistId]: { verdict, caught, minutes, setMin, timeClass, arrivedMin, leftEarlyMin, atLeast, weekend } } }
 const SET_RETAIN_MS = 30 * 86400000;
-const _SET_SUMMARY_FIELDS = ["verdict", "caught", "minutes", "setMin", "timeClass", "arrivedMin", "leftEarlyMin"];
+const _SET_SUMMARY_FIELDS = ["verdict", "caught", "minutes", "setMin", "timeClass", "arrivedMin", "leftEarlyMin", "atLeast"];
 function getSetSummary(festivalId) {
   const s = _readJsonStore(SET_SUMMARY_STORE_KEY)[festivalId];
   return s && typeof s === "object" && !Array.isArray(s) ? s : null;
 }
+// The weekend a both-weekends act was seen on ("W1" | "W2"), or null when the
+// festival has one weekend, the act carries its own tag, or its time is blank.
+function _twoWeekends(cfg) {
+  const wk = cfg && cfg.weekendStartMs;
+  return !!wk && typeof wk.W1 === "number" && typeof wk.W2 === "number" && wk.W2 > wk.W1;
+}
+function _setEvidenceWeekend(a, cfg, runs) {
+  if (!_twoWeekends(cfg) || a.weekend === "W1" || a.weekend === "W2" || attendTimeClass(a) === "blank") return null;
+  const w = attendSetWindowMs(a, cfg, runs), w1 = attendSetWindowMs({ ...a, weekend: "W1" }, cfg, []);
+  return w && w1 ? (w.startMs === w1.startMs ? "W1" : "W2") : null;
+}
+// The weekend this person went to, for a set nothing on the phone places:
+// where the rest of their evidence is, else the weekend they chose, else the
+// weekend-only acts they saved. null when none of those says.
+function _setPersonWeekend(cfg, evidence) {
+  if (!_twoWeekends(cfg)) return null;
+  const cut = (cfg.weekendStartMs.W1 + cfg.weekendStartMs.W2) / 2;
+  let w1 = 0, w2 = 0;
+  for (const runs of Object.values(evidence || {})) for (const r of runs || []) if (r.from >= cut) w2++; else w1++;
+  for (const k of Object.values(getSetSummary(cfg.id) || {})) if (k && k.weekend === "W2") w2++; else if (k && k.weekend === "W1") w1++;
+  if (w1 !== w2) return w2 > w1 ? "W2" : "W1";
+  const chosen = typeof chosenWeekend === "function" ? chosenWeekend(cfg) : null;
+  if (chosen) return chosen;
+  const saved = new Set(_savedSetIds(cfg.id));
+  const ds = _attendedDataSets()[cfg.id] || {};
+  for (const a of ds.artists || []) if (saved.has(a.id)) { if (a.weekend === "W2") w2++; else if (a.weekend === "W1") w1++; }
+  return w1 === w2 ? null : w2 > w1 ? "W2" : "W1";
+}
+const _onWeekend = (a, wk) => (wk && a.weekend !== "W1" && a.weekend !== "W2" ? { ...a, weekend: wk } : a);
 // Returns the festival ids it collapsed. Pure apart from the stores.
 function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
   const runs = _readSetTrackStore(), taps = _readJsonStore(SET_TAP_STORE_KEY), calib = _readJsonStore(SET_CALIB_STORE_KEY);
@@ -1990,6 +2019,10 @@ function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
       if (v.verdict === "none") continue;
       const row = {};
       for (const k of _SET_SUMMARY_FIELDS) if (v[k] !== undefined) row[k] = v[k];
+      // Which weekend it was, while the runs still say so: without it a
+      // Weekend 2 set reads as Weekend 1 once the runs are gone.
+      const wk = _setEvidenceWeekend(a, c, iv[a.stage]);
+      if (wk) row.weekend = wk;
       out[a.id] = row;
     }
     if (Object.keys(out).length) {
@@ -2062,6 +2095,8 @@ function SetTrackingWatcher() {
   const locked = !!fid && setTrackLockedConsent(fid);
   const visible = document.visibilityState !== "hidden";
   const elig = setTrackEligibility(cfg, Date.now());
+  // Before the gates on the first day too: up to 6 h before the first set.
+  const leadIn = native && pref && setTrackLeadIn(cfg, ((window._DATA_SETS && window._DATA_SETS[fid]) || {}).artists || window.ARTISTS || [], Date.now());
   // iPhone app: arm the plugin with this festival's set hours while the page
   // is visible (a When In Use session can only start in front), drain what it
   // holds whenever the page is visible, and disarm when off or not a live
@@ -2071,9 +2106,9 @@ function SetTrackingWatcher() {
     const P = _setTrackNative();
     if (!P || !visible) return;
     let alive = true;
-    const want = pref && fid && elig === "live" && locked;
+    const ds = window._DATA_SETS && window._DATA_SETS[fid];
+    const want = pref && fid && (elig === "live" || leadIn) && locked;
     const arm = () => {
-      const ds = window._DATA_SETS && window._DATA_SETS[fid];
       P.arm({ festivalId: fid, windows: setTrackWindows(cfg, (ds && ds.artists) || window.ARTISTS || [], Date.now()), saver: !!bsActive })
         .then(r => alive && _setTrackNativeSet(r)).catch(() => {});
     };
@@ -2091,7 +2126,7 @@ function SetTrackingWatcher() {
       try { P.status().then(r => alive && _setTrackNativeSet(r)).catch(() => {}); } catch {}
     }, 60000);
     return () => { alive = false; clearInterval(t); };
-  }, [native, visible, pref, locked, fid, elig, bsActive]);
+  }, [native, visible, pref, locked, fid, elig, leadIn, bsActive]);
   // The foreground watch: the web, and the iPhone app while its session is
   // not running (then the plugin counts, open or locked, and this stays off
   // so the phone never runs two GPS watches).
@@ -3196,6 +3231,7 @@ function SetTrackingCard() {
     : native ? (elig === "live"
       ? (_setTrackNativeOn ? `On for ${name}. Counts during sets, even with the screen locked. iOS shows the location arrow while it runs.`
         : `On for ${name}. Counting while Plursky is open. Once set hours start, it keeps counting with the screen locked.`)
+      : _setTrackNativeOn ? `On for ${name}, and ready for today. It starts counting at the first set, even with the screen locked.`
       : `On for ${name}. On ${name}'s festival days, open Plursky once and it counts during sets, even with the screen locked.`)
     : elig === "live" ? `On for ${name}. Counting while Plursky is open. Lock the screen and the count pauses.`
     : `On for ${name}. It starts on ${name}'s festival days, and counts only while Plursky is open.`;
@@ -3406,16 +3442,21 @@ function setReviewRows(cfg = window.FESTIVAL_CONFIG) {
   const attended = new Set(Object.values(getAllAttended(cfg.id)).flat());
   const saved = new Set(_savedSetIds(cfg.id));
   const now = Date.now();
+  const wk = _setPersonWeekend(cfg, iv);
   const rows = [];
   for (const a of artists) {
     const manual = getSetManual(cfg.id, a.id);
     const ev = attendEvidenceList(a, iv, cfg);
     // A saved set counts here only once it is over: before that, no record
     // just means "not yet".
-    const w = saved.has(a.id) && attendTimeClass(a) !== "blank" ? attendSetWindowMs(a, cfg, []) : null;
+    const w = saved.has(a.id) && attendTimeClass(a) !== "blank" ? attendSetWindowMs(_onWeekend(a, wk), cfg, []) : null;
     const savedOver = !!w && w.endMs < now;
     if (!manual && !ev.length && !kept[a.id] && !attended.has(a.id) && !savedOver) continue;
-    rows.push({ a, manual, ev, verdict: setTrackVerdict(a, cfg) });
+    // The weekend the evidence cannot answer for this row: the kept receipt's,
+    // else the one the person went to. Unknown on a two-weekend festival stays
+    // unknown (null), so nothing shows a date that is only a guess.
+    const at = (kept[a.id] && kept[a.id].weekend) || wk;
+    rows.push({ a, manual, ev, verdict: setTrackVerdict(a, cfg), weekend: at });
   }
   const key = r => (r.ev[0] && r.ev[0].from) || 0;
   const min = a => { const n = toNightMin(a.start); return Number.isFinite(n) ? n : 9999; };
@@ -3451,7 +3492,8 @@ function yourWeekendNights(rows, cfg) {
     if (!(manual === "full" || manual === "partial" || (verdict && verdict.caught))) continue;
     const ev = r.ev || [];
     const runs = ev.map(e => ({ from: e.from, to: e.to, src: e.kind === "gps" ? "gps" : "photo" }));
-    const w = attendTimeClass(a) === "blank" ? null : attendSetWindowMs(a, cfg, runs);
+    const w = attendTimeClass(a) === "blank" ? null : attendSetWindowMs(ev.length ? a : _onWeekend(a, r.weekend), cfg, runs);
+    const dated = !_twoWeekends(cfg) || ev.length > 0 || !!r.weekend || a.weekend === "W1" || a.weekend === "W2";
     const marks = [];
     if (w) {
       const L = w.endMs - w.startMs;
@@ -3476,10 +3518,12 @@ function yourWeekendNights(rows, cfg) {
     const you = youTimes.length ? { fromMs: Math.min(...youTimes.map(t => t[0])), toMs: Math.max(...youTimes.map(t => t[1])) } : null;
     const youText = you
       ? (you.toMs > you.fromMs ? `You: ${_setClock(you.fromMs, cfg)} to ${_setClock(you.toMs, cfg)}` : `You: ${_setClock(you.fromMs, cfg)}`)
+      // 30 days after the festival the clock times go and the receipt stays.
+      : verdict && verdict.kept ? (verdict.receipt ? verdict.receipt[0].toUpperCase() + verdict.receipt.slice(1) : "Clock times are kept for 30 days")
       : "Your times: nothing on this phone";
     const dd = cfg && cfg.dayDates && cfg.dayDates[a.day];
-    const label = w ? nightOf(w.startMs) : (dd && dd.short) || (a.day != null ? `Day ${a.day}` : "");
-    const key = w ? `n:${label}` : `d:${a.day}`;
+    const label = w && dated ? nightOf(w.startMs) : (dd && dd.short) || (a.day != null ? `Day ${a.day}` : "");
+    const key = w && dated ? `n:${label}` : `d:${a.day}`;
     if (!nights.has(key)) nights.set(key, { key, label, sortMs: Infinity, day: typeof a.day === "number" ? a.day : 99, sets: [] });
     const n = nights.get(key);
     if (w && w.startMs < n.sortMs) n.sortMs = w.startMs;
@@ -3536,7 +3580,8 @@ function YourWeekendSheet({ cfg = window.FESTIVAL_CONFIG, onClose }) {
                 <div className="duo-data-s duo-ink3" style={{ marginBottom: 6 }}>
                   {[stage && (stage.short || stage.name), s.start && s.end ? `Set ${fmt12(s.start)} to ${fmt12(s.end)}` : "Set time not published"].filter(Boolean).join(" · ")}
                 </div>
-                <div data-your-weekend-you className={s.you ? "duo-data-s" : "duo-data-s duo-ink3"} style={{ marginBottom: 6, color: s.you ? "var(--ink)" : undefined }}>{s.youText}</div>
+                {/* Your own answer with no times: the tag already says it is yours. */}
+                {(s.you || !s.mine) && <div data-your-weekend-you className={s.you ? "duo-data-s" : "duo-data-s duo-ink3"} style={{ marginBottom: 6, color: s.you ? "var(--ink)" : undefined }}>{s.youText}</div>}
                 {/* No evidence (your own answer alone) draws no track: an empty one reads as zero minutes. */}
                 {s.startMs != null && s.marks.length > 0 && (
                   <div data-your-weekend-track aria-hidden="true" style={{ position: "relative", height: 8, borderRadius: 4, background: "var(--s3)" }}>
@@ -3552,6 +3597,10 @@ function YourWeekendSheet({ cfg = window.FESTIVAL_CONFIG, onClose }) {
           })}
         </section>
       ))}
+      {/* A set the phone missed is one answer away, and nothing here said so. */}
+      <div data-your-weekend-add className="duo-data-s duo-ink2">
+        {count ? "Something wrong? Tap a set to fix it. " : ""}To add one, open the artist in Lineup and tap “Were you here?”
+      </div>
     </FieldSheet>
   );
 }
@@ -3598,7 +3647,9 @@ function SetCorrectionPanel({ a, cfg }) {
           ))}
         </ul>
       ) : (
-        <div style={{ fontSize: 14, color: "var(--ink-2)", marginBottom: 14 }}>Nothing on this phone places you at this stage during the set.</div>
+        <div data-set-why-none style={{ fontSize: 14, color: "var(--ink-2)", marginBottom: 14 }}>
+          {v && v.kept ? "Your clock times were removed 30 days after the festival. How long you stayed is kept." : "Nothing on this phone places you at this stage during the set."}
+        </div>
       )}
       <div className="duo-label duo-ink3" style={{ marginBottom: 6 }}>YOUR ANSWER</div>
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
@@ -3678,13 +3729,15 @@ function SetAttendanceRow({ a }) {
   const stages = ((_attendedDataSets()[cfg.id] || {}).stages) || window.STAGES || [];
   const mobile = _stageIsMobile(a.stage, stages);
   const phase = typeof _festivalPhase === "function" ? _festivalPhase({ config: cfg }, Date.now()) : "upcoming";
-  const elig = mobile ? (phase === "live" || phase === "ended" ? phase : "not-live") : setTrackEligibility(cfg, Date.now());
+  // No measured stage: a location can't answer, but you still can.
+  const byHand = !mobile && setTrackEligibility(cfg, Date.now()) === "no-stages";
+  const elig = mobile || byHand ? (phase === "live" || phase === "ended" ? phase : "not-live") : setTrackEligibility(cfg, Date.now());
   if (elig !== "live" && elig !== "ended") return null;
-  const live = elig === "live" && typeof isSetLive === "function" && isSetLive(a);
+  const live = !byHand && elig === "live" && typeof isSetLive === "function" && isSetLive(a);
   const v = setTrackVerdict(a, cfg);
   const manual = getSetManual(cfg.id, a.id);
   // Asking "were you here?" before a set starts makes no sense.
-  const w = attendTimeClass(a) === "blank" ? null : attendSetWindowMs(a, cfg, []);
+  const w = attendTimeClass(a) === "blank" ? null : attendSetWindowMs(_onWeekend(a, _setPersonWeekend(cfg, setTrackEvidence(cfg))), cfg, []);
   const started = !!w && w.startMs <= Date.now();
   if (!live && !v && !manual && !started) return null;
   const onTap = async () => {
