@@ -459,7 +459,7 @@ function indexPage() {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Past festivals</span></nav>
   <h1>Past festivals</h1>
   <p class="intro">${total} past editions of ${fams.length} festivals: lineups, and set times by day and stage where a schedule was published.</p>
-  <div class="ctas"><a class="btn ghost" href="/first/">Who did you see first?</a></div>
+  <div class="ctas"><a class="btn ghost" href="/first/">Who did you see first?</a><a class="btn ghost" href="/birthday/">Who played on your birthday?</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="all-h">

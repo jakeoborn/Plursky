@@ -133,7 +133,7 @@
   // "/f/edc-lv-2027/" is a festival page, "/" is the app itself.
   function pageType() {
     var first = String(w.location.pathname || "/").split("/")[1];
-    return { f: "festival", past: "past", artists: "artist", genres: "genre", welcome: "welcome", first: "first" }[first] || "app";
+    return { f: "festival", past: "past", artists: "artist", genres: "genre", welcome: "welcome", first: "first", birthday: "birthday" }[first] || "app";
   }
   function festivalId() {
     var m = /^\/f\/([a-z0-9-]+)\//.exec(w.location.pathname || "");
