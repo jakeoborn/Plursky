@@ -185,7 +185,7 @@
     picks = ["edc-las-vegas-2011"].filter(function (id) { return ED[id]; }); var ex = finds()[0]; if (ex) $("ex").append(row(ex, false));
     start();
     new IntersectionObserver(function (es) { resultsSeen = es[es.length - 1].isIntersecting; $("bar").hidden = shared || !picks.length || resultsSeen; document.body.classList.toggle("picking", !$("bar").hidden); }, { rootMargin: "0px 0px -35% 0px" }).observe($("results"));
-    addEventListener("hashchange", function () { if (/^#(p|add)=/.test(location.hash)) { start(); scrollTo(0, 0); } });
+    addEventListener("hashchange", function () { if (shared || /^#(p|add)=/.test(location.hash)) { start(); scrollTo(0, 0); } });
   }).catch(function () { $("pick").hidden = false; $("fests").hidden = $("q").hidden = $("all").hidden = true; $("none").textContent = "The set times didn't load. Check your connection and reload the page."; });
 
   $("q").addEventListener("input", drawPicker);

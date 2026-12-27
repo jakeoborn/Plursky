@@ -107,6 +107,8 @@ if (process.argv[2] !== 'data') {
     await page.goto('about:blank'); await page.goto(`${BASE}#p=coachella-2012`); await page.waitForSelector('#list h3');
     check(/^They caught/.test(await page.textContent('#res-h')) && !await page.isVisible('#pick') && !await page.isVisible('.drop'), 'a shared link opens their list, read only');
     await page.click('#mine'); check(/^You caught/.test(await page.textContent('#res-h')) && (await page.textContent('#res-n')).includes('EDC Las Vegas 2011') && !(await page.textContent('#res-n')).includes('Coachella'), 'your own picks are still yours');
+    await page.goBack(); await page.waitForFunction(() => /^They/.test(document.getElementById('res-h').textContent)); await page.goForward();
+    check(await page.waitForFunction(() => /^You caught/.test(document.getElementById('res-h').textContent), null, { timeout: 5000 }).then(() => true, () => false), 'Back then Forward returns to your own list');
     await page.goto('about:blank'); await page.goto(`${BASE}#add=coachella-2012`); await page.waitForSelector('#list h3');
     check(/EDC Las Vegas 2011, Coachella 2012/.test(await page.textContent('#res-n')) && !page.url().includes('#'), 'a past festival page adds its year to yours');
     await page.goto('about:blank'); await page.goto(`${BASE}#p=no-such-festival,<img>`); await page.waitForSelector('#fests li');
