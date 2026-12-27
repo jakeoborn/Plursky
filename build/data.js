@@ -3695,10 +3695,10 @@ function _computeNow() {
   });
   var currentArtist = liveNow.find(a => a.stage === FESTIVAL_CONFIG.mainStageId) || [...liveNow].sort((a, b) => (b.tier || 0) - (a.tier || 0))[0] || null;
   var nextArtist = activeLineup().filter(a => absMs(a.day, a.start) > utcNow).sort((a, b) => absMs(a.day, a.start) - absMs(b.day, b.start))[0] || null;
-  var day = currentArtist?.day || nextArtist?.day || 1;
   var elapsedMin = currentArtist ? Math.max(0, Math.floor((utcNow - absMs(currentArtist.day, currentArtist.start)) / 60000)) : 0;
   var cfgNow = typeof window !== "undefined" && window.FESTIVAL_CONFIG || FESTIVAL_CONFIG;
   var nightNum = Object.keys(cfgNow.dayDates || {}).map(Number).find(n => _nightWindowFlags(n, utcNow).isLive);
+  var day = currentArtist?.day || nextArtist?.day || nightNum || 1;
   _nowCache = {
     day,
     night: nightNum == null ? null : nightNum,

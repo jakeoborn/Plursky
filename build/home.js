@@ -847,6 +847,17 @@ function liveAcrossStages() {
     };
   });
 }
+function savedUntimedTonight(savedIds) {
+  return NOW.night == null ? [] : activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !a.start && a.day === NOW.night);
+}
+function tonightStartsAt() {
+  var n = NOW.night;
+  if (n == null) return null;
+  var first = activeLineup().filter(a => a.day === n && a.start).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
+  var gates = new Date((FESTIVAL_CONFIG.startMs || 0) + (FESTIVAL_CONFIG.utcOffsetHours || 0) * 3600000).toISOString().slice(11, 16);
+  var t = first ? first.start : FESTIVAL_CONFIG.hours?.open || gates;
+  return t && festivalNightDate(n, t).getTime() > Date.now() ? fmt12(t) : null;
+}
 function buildTonightsPlan(state) {
   var night = NOW.night;
   if (night == null) return [];
@@ -990,7 +1001,7 @@ function PostFestivalRecap({
         tab: "home",
         artist: a.id
       }),
-      "aria-label": setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`,
+      "aria-label": setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : !a.start ? `${a.name}, set time not published` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`,
       style: {
         display: "flex",
         alignItems: "center",
@@ -1019,7 +1030,7 @@ function PostFestivalRecap({
       }
     }, React.createElement("span", {
       className: "np-pair"
-    }, React.createElement("span", null, stage.name.toUpperCase()), React.createElement("span", null, setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end)))))));
+    }, (a.start || a.stage) && React.createElement("span", null, stage.name.toUpperCase()), React.createElement("span", null, setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : !a.start ? "SET TIME NOT PUBLISHED" : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end)))))));
   })))), savedIds.length === 0 && React.createElement("div", {
     className: "duo-card",
     style: {
@@ -2092,7 +2103,7 @@ function HomeScreen({
     label: "Last night",
     icon: icon("M3 12 A9 9 0 1 0 6 5.3 M3 4 V9 H8 M12 7 V12 L15 14"),
     onClick: () => setSheet("lastnight")
-  }, isLive && NOW.day < 3 && {
+  }, isLive && festivalDayNums().includes(NOW.day + 1) && {
     id: "upcoming",
     label: "Coming up",
     icon: icon("M4 6 H20 V20 H4 Z M4 10 H20 M8 3 V7 M16 3 V7"),
@@ -2194,7 +2205,7 @@ function HomeScreen({
     id: "night",
     title: ["Follow", "your night."],
     aria: isPostFestival ? "Follow your night: open your recap" : "Follow your night: open my night",
-    sub: isPostFestival ? "How your weekend went." : isLive ? "Now, next, and every stage." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
+    sub: isPostFestival ? "How your weekend went." : isLive && !tba ? "Now, next, and every stage." : isLive && savedIds.length ? "Who you saved for tonight." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
     onClick: () => isPostFestival ? setState({
       ...state,
       tab: "recap"
@@ -2231,11 +2242,12 @@ function HomeScreen({
     onClick,
     href
   }));
+  var startsAt = isLive ? tonightStartsAt() : null;
   var claim = isLive ? React.createElement(NpClaim, {
-    eyebrow: `${liveCount} LIVE NOW / NO SETS SAVED`,
+    eyebrow: tba ? "SET TIMES NOT OUT YET / NO SETS SAVED" : startsAt ? `FIRST SET ${startsAt} / NO SETS SAVED` : `${liveCount} LIVE NOW / NO SETS SAVED`,
     title: "ONE SET. YOUR WHOLE NIGHT.",
-    body: "Nothing saved yet. Pick an act that's on now, or the next one up.",
-    action: "FIND A SET NOW",
+    body: tba ? "Nothing saved yet. Start with who's playing tonight. Set times land here if the festival publishes them." : startsAt ? "Nothing saved yet. Pick who you want to see tonight." : "Nothing saved yet. Pick an act that's on now, or the next one up.",
+    action: tba || startsAt ? "SEE TONIGHT'S LINEUP" : "FIND A SET NOW",
     onAction: () => setState({
       ...state,
       tab: "lineup"
@@ -2306,7 +2318,7 @@ function HomeScreen({
     foldRight: npNoBreak(FESTIVAL_CONFIG.dates)
   }) : isLive ? React.createElement(NpStrip, {
     status: duoNightLabel().toUpperCase(),
-    fold: "YOUR NIGHT IS ON",
+    fold: startsAt ? `STARTS ${startsAt}` : "YOUR NIGHT IS ON",
     foldRight: FESTIVAL_CONFIG.dates,
     sunrise: duoSunrise()
   }) : React.createElement(NpPoster, {
@@ -2973,6 +2985,60 @@ function DuoPlanCard({
     ...state,
     artist: id
   });
+  var untimed = live ? [] : savedUntimedTonight(savedIds);
+  if (untimed.length && (!set || set.day !== NOW.night)) {
+    return React.createElement("section", {
+      style: {
+        padding: "0 20px"
+      }
+    }, React.createElement("div", {
+      className: "duo-card",
+      "data-duo-plan-untimed": true,
+      style: {
+        padding: 16
+      }
+    }, React.createElement(DuoSect, {
+      title: "Your plan",
+      right: React.createElement("span", {
+        className: "duo-label duo-ink3"
+      }, "Tonight")
+    }), React.createElement("p", {
+      className: "duo-body duo-ink2",
+      style: {
+        margin: "10px 0 6px"
+      }
+    }, "The festival hasn't published set times yet. You saved:"), untimed.slice(0, 4).map((a, i) => React.createElement("button", {
+      key: a.id,
+      className: `duo-press${i ? " duo-hair" : ""}`,
+      onClick: () => open(a.id),
+      style: {
+        display: "flex",
+        alignItems: "center",
+        gap: 12,
+        padding: "8px 0",
+        minHeight: 44
+      }
+    }, React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 36
+    }), React.createElement("span", {
+      className: "duo-headline duo-name",
+      style: {
+        flex: 1,
+        minWidth: 0
+      }
+    }, actDisplayName(a.name)))), React.createElement("button", {
+      className: "duo-btn pri",
+      style: {
+        width: "100%",
+        marginTop: 10
+      },
+      onClick: () => setState(s => ({
+        ...s,
+        tab: "lineup"
+      }))
+    }, untimed.length > 4 ? `See all ${untimed.length} in the lineup` : "Browse lineup")));
+  }
   if (!set) {
     return React.createElement("section", {
       style: {
@@ -3648,6 +3714,7 @@ function TonightsPlan({
   var bannerText = clashN && tightN ? `${clashN} clash${clashN > 1 ? "es" : ""} · ${tightN} tight transition${tightN > 1 ? "s" : ""}` : clashN ? `${clashN} clash${clashN > 1 ? "es" : ""}` : `${tightN} tight transition${tightN > 1 ? "s" : ""} · check leave-by times`;
   var [resolverOpen, setResolverOpen] = React.useState(false);
   var [splitPair, setSplitPair] = React.useState(null);
+  var untimed = savedUntimedTonight(savedInLineup(state.saved));
   return React.createElement(React.Fragment, null, React.createElement("div", {
     style: {
       display: "flex",
@@ -3671,13 +3738,13 @@ function TonightsPlan({
     }
   }, React.createElement("div", {
     className: "duo-headline"
-  }, "No sets saved for tonight"), React.createElement("div", {
+  }, untimed.length ? "Set times aren't out yet" : "No sets saved for tonight"), React.createElement("div", {
     className: "duo-body-s duo-ink2",
     style: {
       marginTop: 4,
       fontWeight: 400
     }
-  }, "Tap + on any set in the Lineup to add it.")) : React.createElement(React.Fragment, null, (clashN > 0 || tightN > 0) && React.createElement("div", {
+  }, untimed.length ? `Saved for tonight: ${untimed.map(a => actDisplayName(a.name)).join(", ")}.` : "Tap + on any set in the Lineup to add it.")) : React.createElement(React.Fragment, null, (clashN > 0 || tightN > 0) && React.createElement("div", {
     className: "duo-card",
     style: {
       display: "flex",
