@@ -67,12 +67,18 @@ async function _renderRecapShareCard(recap) {
   var cells = [{
     big: String(recap.setsCount),
     small: "SETS CAUGHT"
-  }, {
+  }, recap.totalMin > 0 ? {
     big: _fmtHrsMin(recap.totalMin),
     small: "ON DANCEFLOORS"
-  }, {
-    big: String(recap.stagesVisitedCount || recap.nights),
-    small: recap.stagesVisitedCount != null ? `OF ${(window.STAGES || []).length} STAGES` : "NIGHTS"
+  } : {
+    big: String(recap.nights),
+    small: recap.nights === 1 ? "NIGHT" : "NIGHTS"
+  }, recap.stagesVisitedCount ? {
+    big: String(recap.stagesVisitedCount),
+    small: `OF ${(window.STAGES || []).length} STAGES`
+  } : {
+    big: String(recap.momentsCount || 0),
+    small: recap.momentsCount === 1 ? "MEMORY" : "MEMORIES"
   }, {
     big: String(recap.headlinersCaught),
     small: "HEADLINERS"

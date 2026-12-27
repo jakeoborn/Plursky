@@ -1377,7 +1377,7 @@ function ToastHost() {
 }
 var _PLK_NAV_KEY = "plursky_nav_v1";
 var _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
-var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"];
+var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists", "recap"];
 function _plkNavRead() {
   try {
     var a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]");
@@ -1582,7 +1582,7 @@ function App() {
     var dlFrom = params.get("from");
     var dlCrew = params.get("crew");
     var validArtist = dlArtist && ARTISTS.find(a => a.id === dlArtist) ? dlArtist : null;
-    var validTab = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"].includes(dlTab) ? dlTab : null;
+    var validTab = _PLK_LINK_TABS.includes(dlTab) ? dlTab : null;
     var dlEdition = params.get("edition");
     var validEdition = validTab === "past" && /^[a-z0-9-]+-\d{4}$/.test(dlEdition || "") ? dlEdition : null;
     var validStage = dlStage && STAGES.find(s => s.id === dlStage || (s.code || s.short || "").toLowerCase() === dlStage.toLowerCase()) ? dlStage : null;
@@ -1656,7 +1656,7 @@ function App() {
         var raw = u.search || (u.hash?.startsWith("#?") ? u.hash.slice(1) : "");
         var params = new URLSearchParams(raw);
         var tab = params.get("tab");
-        if (["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"].includes(tab)) {
+        if (_PLK_LINK_TABS.includes(tab)) {
           var edition = params.get("edition");
           var pastEdition = tab === "past" && /^[a-z0-9-]+-\d{4}$/.test(edition || "") ? edition : null;
           setState(prev => ({

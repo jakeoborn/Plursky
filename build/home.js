@@ -856,7 +856,7 @@ function tonightStartsAt() {
   var first = activeLineup().filter(a => a.day === n && a.start).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
   var gates = new Date((FESTIVAL_CONFIG.startMs || 0) + (FESTIVAL_CONFIG.utcOffsetHours || 0) * 3600000).toISOString().slice(11, 16);
   var t = first ? first.start : FESTIVAL_CONFIG.hours?.open || gates;
-  return t && festivalNightDate(n, t).getTime() > Date.now() ? fmt12(t) : null;
+  return t && toNightMin(t) > toNightMin(NOW.time) ? fmt12(t) : null;
 }
 function buildTonightsPlan(state) {
   var night = NOW.night;
