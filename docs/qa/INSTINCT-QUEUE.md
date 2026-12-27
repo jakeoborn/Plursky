@@ -132,10 +132,10 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Tomorrowland Thailand 2026 | `tomorrowland-thailand-2026` | Dec 11–13, 2026 | 158 | 158 | 0 | 7 | live |
 | EDC Thailand 2026 | `edc-thailand-2026` | Dec 18–20, 2026 | 126 | 126 | 0 | 6 | live |
 | Jackpot Festival 2026 | `jackpot-2026` | Dec 26–27, 2026 | 34 | 34 | 0 | 2 | live |
-| Decadence Colorado 2026 | `decadence-colorado-2026` | Dec 30–31, 2026 | 30 | 0 | 30 | 0 | live |
 | Lights All Night 2026 | `lights-all-night-2026` | Dec 30–31, 2026 | 64 | 0 | 64 | 0 | live |
 | Decadence Arizona 2026 | `decadence-arizona-2026` | Dec 30–31, 2026 | 99 | 99 | 0 | 7 | live |
-| Countdown NYE 2026 | `countdown-nye-2026` | Dec 31, 2026 – Jan 1, 2027 | 80 | 0 | 80 | 0 | live |
+| Decadence Colorado 2026 | `decadence-colorado-2026` | Dec 30–31, 2026 | 30 | 0 | 30 | 0 | live |
+| Countdown NYE 2026 | `countdown-nye-2026` | Dec 31, 2026 – Jan 1, 2027 | 80 | 0 | 1 | 5 | live |
 | Day Zero Tulum 2027 | `day-zero-tulum-2027` | Jan 9, 2027 | 30 | 0 | 30 | 0 | live |
 | Groove Cruise Miami 2027 | `groove-cruise-2027` | Jan 21–25, 2027 | 106 | 0 | 106 | 0 | live |
 | Lollapalooza India 2027 | `lollapalooza-india-2027` | Jan 23–24, 2027 | 45 | 0 | 45 | 0 | live |
@@ -150,7 +150,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | Coachella 2027 | `coachella-2027` | Apr 9–11 & 16–18, 2027 | 155 | 0 | 155 | 0 | live |
 | Forbidden Kingdom 2027 | `forbidden-kingdom-2027` | Apr 23–25, 2027 | 117 | 0 | 117 | 0 | live |
 | Ubbi Dubbi 2027 | `ubbi-dubbi-2027` | Apr 23–24, 2027 | 42 | 0 | 42 | 0 | live |
-| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 43 | 0 | 43 | 0 | live |
+| Tomorrowland Brasil 2027 | `tomorrowland-brasil-2027` | Apr 30 – May 2, 2027 | 118 | 0 | 118 | 0 | live |
 | Lightning in a Bottle 2027 | `lightning-in-a-bottle-2027` | May 26–30, 2027 | 69 | 0 | 69 | 0 | live |
 | Movement 2027 | `movement-2027` | May 29–31, 2027 | 18 | 0 | 18 | 0 | live |
 | Primavera Sound Barcelona 2027 | `primavera-sound-2027` | Jun 3–5, 2027 | 145 | 0 | 145 | 0 | live |
