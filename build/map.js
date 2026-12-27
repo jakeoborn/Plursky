@@ -250,14 +250,16 @@ function venueDirectionsUrl(cfg) {
   var q = [v.name, v.address].filter(Boolean).join(", ");
   return q ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}` : null;
 }
+var _wellnessStart = 0;
 function readWellness() {
   try {
     var raw = localStorage.getItem("wellness");
     if (raw) return JSON.parse(raw);
   } catch {}
+  if (!_wellnessStart) _wellnessStart = Date.now();
   return {
-    lastDrink: Date.now(),
-    lastRest: Date.now()
+    lastDrink: _wellnessStart,
+    lastRest: _wellnessStart
   };
 }
 function writeWellness(w) {
