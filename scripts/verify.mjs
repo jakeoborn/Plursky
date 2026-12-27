@@ -4443,6 +4443,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8g. Who did you see first (/first/) ───────────────────────────────
+// first/data.json is generated from data/artists/careers.json: --check fails
+// when it is stale, and the test reads every line again from the records, then
+// picks, removes, shares and opens a shared list in a browser.
+{
+  console.log("▸ Saw-first gate — every early and later set is in the records, picks stay yours");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-saw-first.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-saw-first.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`saw first failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b8b. 404 page ──────────────────────────────────────────────────────
 // GitHub Pages serves 404.html at every missing path: noindex, root-absolute
 // links that resolve, and the install path (banner + App Store link).

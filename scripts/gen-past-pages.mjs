@@ -379,7 +379,7 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
   <h1>${esc(fest)} ${year}</h1>
   <p class="meta">${esc(when)}${venue ? ` · ${esc(venue)}` : ''}${street ? ` · ${esc(street)}` : ''}</p>
   <p class="intro">${anyTime ? `${esc(full)} ${year} set times and lineup: ` : timed ? `${esc(full)} ${year} lineup by day and stage: ` : `${esc(full)} ${year} lineup: `}${lead} ${sourceSentence(row, ed)}</p>
-  <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}</div>
+  <div class="ctas"><a class="btn" href="${appHref(row.id)}">Open ${esc(fest)} ${year} in Plursky</a>${festPage && festPageYear > year ? `<a class="btn ghost" href="/f/${festPage}/">${esc(fest)} ${festPageYear}</a>` : ''}${sawFirstLink(row.id)}</div>
 </div></div>
 <div class="wrap">${schedule}${lineup}${regulars}${years}${sources}
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
@@ -406,6 +406,13 @@ ${links.length ? `    <ul class="src">\n${links.map(([u, l]) => `      <li><a hr
   return { title, desc, url, ld, body };
 }
 
+// Years that had enough acts early link to /first/ with that year picked. Left
+// out of the page's fingerprint, like the app banner, so <lastmod> holds still.
+const SAW_FIRST_MIN = 3;
+const EARLY = new Map(readJson(path.join(ROOT, 'first/data.json')).series.flatMap(s => s.eds.map(e => [e[0], e[2].length])));
+function sawFirstLink(id) { return EARLY.get(id) >= SAW_FIRST_MIN ? `<a class="btn ghost" href="/first/#add=${id}">Were you there? See who you saw first</a>` : ''; }
+const SAW_FIRST_LINKS = /<a class="btn ghost" href="\/first\/[^>]*>[^<]*<\/a>/g;
+
 function indexPage() {
   const fams = [...new Set(INDEX.map(e => e.festivalId))]
     .map(fid => ({ fid, name: INDEX.find(e => e.festivalId === fid).festivalName, eds: familyOf(fid) }))
@@ -416,6 +423,7 @@ function indexPage() {
   <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Plursky</a> › <span aria-current="page">Past festivals</span></nav>
   <h1>Past festivals</h1>
   <p class="intro">${total} past editions of ${fams.length} festivals: lineups, and set times by day and stage where a schedule was published. Each page names its source.</p>
+  <div class="ctas"><a class="btn ghost" href="/first/">Who did you see first?</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="all-h">
@@ -437,7 +445,7 @@ const ledger = existsSync(LEDGER) ? readJson(LEDGER) : {};
 const next = {}, files = new Map(), rows = [];
 const hash = s => createHash('sha256').update(s).digest('hex').slice(0, 16);
 const emit = (rel, model, k) => {
-  const h = hash(shell(model, null).replace(APP_BANNER, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
+  const h = hash(shell(model, null).replace(APP_BANNER, '').replace(SAW_FIRST_LINKS, '')), d = ledger[k]?.h === h ? ledger[k].d : TODAY;
   next[k] = { h, d }; files.set(rel, shell(model, d)); rows.push([model.url, d]);
 };
 emit('index.html', indexPage(), '_index');
