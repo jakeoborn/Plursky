@@ -273,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -911,11 +929,16 @@
       <dd>Yes. The full HARD Summer 2026 schedule is on this page, day by day and stage by stage, from the official times.</dd>
       <dt>Who is playing HARD Summer 2026?</dt>
       <dd>91 acts are announced for HARD Summer 2026, and every one of them is listed on this page.</dd>
+    </dl>
+    <details class="more">
+    <summary>2 more answers</summary>
+    <dl class="answers">
       <dt>How many stages does HARD Summer 2026 have?</dt>
       <dd>HARD Summer 2026 has 7 stages at Hollywood Park, each one listed on this page.</dd>
       <dt>Is there a map for HARD Summer 2026?</dt>
       <dd>Yes. This page links the official HARD Summer 2026 map on the festival&#39;s own site.</dd>
     </dl>
+    </details>
   </section>
   <section id="watch" class="watch" aria-labelledby="watch-h">
     <h2 id="watch-h">Watch &amp; listen</h2>
@@ -983,8 +1006,17 @@
     <h2 id="schedule-h">HARD Summer 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (PDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/hard-summer-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/hard-summer-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-08-01" open>
+    <summary>
     <h3>Saturday, August 1</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HARD</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-quinn-blake"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>Quinn Blake</span></li>
       <li id="set-hs1-bushbaby"><time datetime="2026-08-01T15:00">15:00 – 16:10</time> <span>Bushbaby</span></li>
@@ -993,7 +1025,12 @@
       <li id="set-hs1-mau-p"><time datetime="2026-08-01T18:45">18:45 – 20:15</time> <span>Mau P</span></li>
       <li id="set-hs1-kali-uchis"><time datetime="2026-08-01T20:56">20:56 – 22:00</time> <span>Kali Uchis</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HARDER</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-shaking"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>SHAKING</span></li>
       <li id="set-hs1-jon-casey"><time datetime="2026-08-01T15:00">15:00 – 16:00</time> <span>Jon Casey</span></li>
@@ -1003,7 +1040,12 @@
       <li id="set-hs1-brutalismus-3000"><time datetime="2026-08-01T19:35">19:35 – 20:35</time> <span>Brutalismus 3000</span></li>
       <li id="set-hs1-charlotte-de-witte"><time datetime="2026-08-01T20:45">20:45 – 22:00</time> <span>Charlotte de Witte</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Green</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-dj-warning"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>DJ Warning</span></li>
       <li id="set-hs1-lovefoxy"><time datetime="2026-08-01T15:00">15:00 – 16:00</time> <span>Lovefoxy</span></li>
@@ -1013,7 +1055,12 @@
       <li id="set-hs1-hannah-laing"><time datetime="2026-08-01T19:30">19:30 – 20:45</time> <span>Hannah Laing</span></li>
       <li id="set-hs1-interplanetary-criminal-b2b-main-p"><time datetime="2026-08-01T20:45">20:45 – 22:00</time> <span>Interplanetary Criminal B2B Main Phase</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Purple</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-cquestt"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>Cquestt</span></li>
       <li id="set-hs1-nick-leon"><time datetime="2026-08-01T15:00">15:00 – 16:00</time> <span>Nick León</span></li>
@@ -1023,7 +1070,12 @@
       <li id="set-hs1-zack-fox"><time datetime="2026-08-01T19:30">19:30 – 20:45</time> <span>Zack Fox</span></li>
       <li id="set-hs1-u-uk-uk1mat-u"><time datetime="2026-08-01T20:45">20:45 – 22:00</time> <span>¥ØU$UK€ ¥UK1MAT$U</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pink</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-dreya-v"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>DREYA V</span></li>
       <li id="set-hs1-brunello"><time datetime="2026-08-01T15:00">15:00 – 16:00</time> <span>Brunello</span></li>
@@ -1033,7 +1085,12 @@
       <li id="set-hs1-dj-seinfeld-b2b-luuk-van-dijk"><time datetime="2026-08-01T19:00">19:00 – 20:30</time> <span>DJ Seinfeld B2B Luuk van Dijk</span></li>
       <li id="set-hs1-maceo-plex"><time datetime="2026-08-01T20:30">20:30 – 22:00</time> <span>Maceo Plex</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ice Cream Truck</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-naomi-green"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>Naomi Green</span></li>
       <li id="set-hs1-gay-felony"><time datetime="2026-08-01T15:00">15:00 – 16:00</time> <span>Gay Felony</span></li>
@@ -1042,7 +1099,12 @@
       <li id="set-hs1-lake-hills-b2b-nyx"><time datetime="2026-08-01T19:00">19:00 – 20:30</time> <span>Lake Hills B2B Ønyx</span></li>
       <li id="set-hs1-capes"><time datetime="2026-08-01T20:30">20:30 – 22:00</time> <span>Capes</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatbox Art Car</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs1-montique"><time datetime="2026-08-01T14:00">14:00 – 15:00</time> <span>Montique</span></li>
       <li id="set-hs1-sim-ivy"><time datetime="2026-08-01T15:00">15:00 – 16:00</time> <span>Sim Ivy</span></li>
@@ -1051,8 +1113,18 @@
       <li id="set-hs1-spinorita"><time datetime="2026-08-01T19:00">19:00 – 20:30</time> <span>Spiñorita</span></li>
       <li id="set-hs1-dj-blackmarket"><time datetime="2026-08-01T20:30">20:30 – 22:00</time> <span>DJ Blackmarket</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-08-02">
+    <summary>
     <h3>Sunday, August 2</h3>
+    <span class="n">45 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>HARD</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-strawbry"><time datetime="2026-08-02T14:00">14:00 – 15:05</time> <span>Strawbry</span></li>
       <li id="set-hs2-1tbsp"><time datetime="2026-08-02T15:05">15:05 – 16:20</time> <span>1tbsp</span></li>
@@ -1061,7 +1133,12 @@
       <li id="set-hs2-sammy-virji"><time datetime="2026-08-02T19:00">19:00 – 20:15</time> <span>Sammy Virji</span></li>
       <li id="set-hs2-knock2-b2b-zedd"><time datetime="2026-08-02T20:45">20:45 – 22:00</time> <span>Knock2 B2B Zedd</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HARDER</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-ksofresko"><time datetime="2026-08-02T14:00">14:00 – 15:00</time> <span>KsoFresKo</span></li>
       <li id="set-hs2-canary-yellow"><time datetime="2026-08-02T15:00">15:00 – 16:10</time> <span>Canary Yellow</span></li>
@@ -1071,7 +1148,12 @@
       <li id="set-hs2-rl-grime"><time datetime="2026-08-02T20:00">20:00 – 21:00</time> <span>RL Grime</span></li>
       <li id="set-hs2-dj-snake-hip-hop-set"><time datetime="2026-08-02T21:00">21:00 – 22:00</time> <span>DJ Snake (Hip Hop Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Green</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-etari"><time datetime="2026-08-02T14:00">14:00 – 15:00</time> <span>Etari</span></li>
       <li id="set-hs2-dj-fuckoff"><time datetime="2026-08-02T15:00">15:00 – 16:00</time> <span>DJ Fuckoff</span></li>
@@ -1080,7 +1162,12 @@
       <li id="set-hs2-vtss"><time datetime="2026-08-02T19:30">19:30 – 20:45</time> <span>VTSS</span></li>
       <li id="set-hs2-amelie-lens"><time datetime="2026-08-02T20:45">20:45 – 22:00</time> <span>Amelie Lens</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Purple</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-fun2bjane"><time datetime="2026-08-02T14:00">14:00 – 14:45</time> <span>fun2bjane</span></li>
       <li id="set-hs2-10cust"><time datetime="2026-08-02T14:45">14:45 – 15:40</time> <span>10cust</span></li>
@@ -1091,7 +1178,12 @@
       <li id="set-hs2-2hollis"><time datetime="2026-08-02T19:50">19:50 – 20:35</time> <span>2hollis</span></li>
       <li id="set-hs2-b3k-b2b-boys-noize"><time datetime="2026-08-02T20:50">20:50 – 22:00</time> <span>B3K B2B Boys Noize</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pink</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-cole-terrazas"><time datetime="2026-08-02T14:00">14:00 – 15:00</time> <span>Cole Terrazas</span></li>
       <li id="set-hs2-miluhska"><time datetime="2026-08-02T15:00">15:00 – 16:00</time> <span>Miluhska</span></li>
@@ -1100,7 +1192,12 @@
       <li id="set-hs2-tiga"><time datetime="2026-08-02T19:00">19:00 – 20:30</time> <span>Tiga</span></li>
       <li id="set-hs2-vintage-culture"><time datetime="2026-08-02T20:30">20:30 – 22:00</time> <span>Vintage Culture</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Ice Cream Truck</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-adult-hits"><time datetime="2026-08-02T14:00">14:00 – 15:00</time> <span>Adult Hits</span></li>
       <li id="set-hs2-bahar-khadem"><time datetime="2026-08-02T15:00">15:00 – 16:00</time> <span>Bahar Khadem</span></li>
@@ -1109,7 +1206,12 @@
       <li id="set-hs2-mez-monty-b2b-shane-thomas"><time datetime="2026-08-02T19:00">19:00 – 20:30</time> <span>Mez Monty B2B Shane Thomas</span></li>
       <li id="set-hs2-oscar-osorio"><time datetime="2026-08-02T20:30">20:30 – 22:00</time> <span>Oscar Osorio</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatbox Art Car</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-hs2-chloe404-b2b-kyle-arthur"><time datetime="2026-08-02T14:00">14:00 – 15:00</time> <span>Chloe404 B2B Kyle Arthur</span></li>
       <li id="set-hs2-edge-control"><time datetime="2026-08-02T15:00">15:00 – 16:00</time> <span>Edge Control</span></li>
@@ -1118,6 +1220,8 @@
       <li id="set-hs2-pitchblack"><time datetime="2026-08-02T19:00">19:00 – 20:30</time> <span>PITCHBLACK</span></li>
       <li id="set-hs2-flabbergast"><time datetime="2026-08-02T20:30">20:30 – 22:00</time> <span>FLABBERGAST</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1134,20 +1238,20 @@
       <li><span class="act">Alarico B2B Yanamaste</span> <span class="slots"><a href="/artists/alarico/">Alarico</a>, <a href="/artists/yanamaste/">Yanamaste</a></span> <span class="slots">Sun, Aug 2 · Green · <a href="#set-hs2-alarico-b2b-yanamaste">16:00</a></span></li>
       <li><a class="act" href="/artists/amelie-lens/">Amelie Lens</a> <span class="slots">Sun, Aug 2 · Green · <a href="#set-hs2-amelie-lens">20:45</a></span></li>
       <li><a class="act" href="/artists/anetha/">Anetha</a> <span class="slots">Sat, Aug 1 · Green · <a href="#set-hs1-anetha">18:30</a></span></li>
-      <li><span class="act">B3K B2B Boys Noize</span> <span class="slots"><a href="/artists/boys-noize/">Boys Noize</a></span> <span class="slots">Sun, Aug 2 · Purple · <a href="#set-hs2-b3k-b2b-boys-noize">20:50</a></span></li>
-      <li><a class="act" href="/artists/bahar-khadem/">Bahar Khadem</a> <span class="slots">Sun, Aug 2 · Ice Cream Truck · <a href="#set-hs2-bahar-khadem">15:00</a></span></li>
-      <li><span class="act">Bianca Oblivion B2B Star Eyes</span> <span class="slots"><a href="/artists/bianca-oblivion/">Bianca Oblivion</a>, <a href="/artists/star-eyes/">Star Eyes</a></span> <span class="slots">Sun, Aug 2 · Ice Cream Truck · <a href="#set-hs2-bianca-oblivion-b2b-star-eyes">17:30</a></span></li>
-      <li><a class="act" href="/artists/bolo/">BOLO</a> <span class="slots">Sat, Aug 1 · HARD · <a href="#set-hs1-bolo">16:15</a></span></li>
-      <li><a class="act" href="/artists/brunello/">Brunello</a> <span class="slots">Sat, Aug 1 · Pink · <a href="#set-hs1-brunello">15:00</a></span></li>
-      <li><a class="act" href="/artists/brutalismus-3000/">Brutalismus 3000</a> <span class="slots">Sat, Aug 1 · HARDER · <a href="#set-hs1-brutalismus-3000">19:35</a></span></li>
-      <li><a class="act" href="/artists/bushbaby/">Bushbaby</a> <span class="slots">Sat, Aug 1 · HARD · <a href="#set-hs1-bushbaby">15:00</a></span></li>
-      <li><a class="act" href="/artists/canary-yellow/">Canary Yellow</a> <span class="slots">Sun, Aug 2 · HARDER · <a href="#set-hs2-canary-yellow">15:00</a></span></li>
-      <li><a class="act" href="/artists/capes/">Capes</a> <span class="slots">Sat, Aug 1 · Ice Cream Truck · <a href="#set-hs1-capes">20:30</a></span></li>
-      <li><a class="act" href="/artists/cerulo/">Cerulo</a> <span class="slots">Sun, Aug 2 · Beatbox Art Car · <a href="#set-hs2-cerulo">16:00</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 91 acts</summary>
       <ul class="lineup">
+        <li><span class="act">B3K B2B Boys Noize</span> <span class="slots"><a href="/artists/boys-noize/">Boys Noize</a></span> <span class="slots">Sun, Aug 2 · Purple · <a href="#set-hs2-b3k-b2b-boys-noize">20:50</a></span></li>
+        <li><a class="act" href="/artists/bahar-khadem/">Bahar Khadem</a> <span class="slots">Sun, Aug 2 · Ice Cream Truck · <a href="#set-hs2-bahar-khadem">15:00</a></span></li>
+        <li><span class="act">Bianca Oblivion B2B Star Eyes</span> <span class="slots"><a href="/artists/bianca-oblivion/">Bianca Oblivion</a>, <a href="/artists/star-eyes/">Star Eyes</a></span> <span class="slots">Sun, Aug 2 · Ice Cream Truck · <a href="#set-hs2-bianca-oblivion-b2b-star-eyes">17:30</a></span></li>
+        <li><a class="act" href="/artists/bolo/">BOLO</a> <span class="slots">Sat, Aug 1 · HARD · <a href="#set-hs1-bolo">16:15</a></span></li>
+        <li><a class="act" href="/artists/brunello/">Brunello</a> <span class="slots">Sat, Aug 1 · Pink · <a href="#set-hs1-brunello">15:00</a></span></li>
+        <li><a class="act" href="/artists/brutalismus-3000/">Brutalismus 3000</a> <span class="slots">Sat, Aug 1 · HARDER · <a href="#set-hs1-brutalismus-3000">19:35</a></span></li>
+        <li><a class="act" href="/artists/bushbaby/">Bushbaby</a> <span class="slots">Sat, Aug 1 · HARD · <a href="#set-hs1-bushbaby">15:00</a></span></li>
+        <li><a class="act" href="/artists/canary-yellow/">Canary Yellow</a> <span class="slots">Sun, Aug 2 · HARDER · <a href="#set-hs2-canary-yellow">15:00</a></span></li>
+        <li><a class="act" href="/artists/capes/">Capes</a> <span class="slots">Sat, Aug 1 · Ice Cream Truck · <a href="#set-hs1-capes">20:30</a></span></li>
+        <li><a class="act" href="/artists/cerulo/">Cerulo</a> <span class="slots">Sun, Aug 2 · Beatbox Art Car · <a href="#set-hs2-cerulo">16:00</a></span></li>
         <li><a class="act" href="/artists/charlotte-de-witte/">Charlotte de Witte</a> <span class="slots">Sat, Aug 1 · HARDER · <a href="#set-hs1-charlotte-de-witte">20:45</a></span></li>
         <li><span class="act">Chloe404 B2B Kyle Arthur</span> <span class="slots"><a href="/artists/chloe404/">Chloe404</a>, <a href="/artists/kyle-arthur/">Kyle Arthur</a></span> <span class="slots">Sun, Aug 2 · Beatbox Art Car · <a href="#set-hs2-chloe404-b2b-kyle-arthur">14:00</a></span></li>
         <li><a class="act" href="/artists/chris-lorenzo/">Chris Lorenzo</a> <span class="slots">Sat, Aug 1 · HARD · <a href="#set-hs1-chris-lorenzo">17:25</a></span></li>
@@ -1230,6 +1334,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/wax-motif/">Wax Motif</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2014, 2015, 2016, 2017, 2021, 2022, 2024"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/flosstradamus/">Flosstradamus</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2016, 2018, 2019, 2022, 2023"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/justin-martin/">Justin Martin</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2016, 2017, 2019, 2022"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/destructo/">Destructo</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2010, 2011, 2013, 2014, 2015, 2016, 2017"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/boys-noize/">Boys Noize</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2015, 2016, 2023, 2024"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/zeds-dead/">Zeds Dead</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2022, 2024"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
@@ -1237,6 +1345,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/a-trak/">A-Trak</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2017, 2018, 2019, 2021"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/baauer/">Baauer</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2016, 2017, 2018, 2021"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1247,10 +1356,15 @@
       <li><strong>HARDER</strong> · Second stage<br><span class="counts">Sat, Aug 1: 7 · Sun, Aug 2: 7</span></li>
       <li><strong>Green</strong><br><span class="counts">Sat, Aug 1: 7 · Sun, Aug 2: 6</span></li>
       <li><strong>Purple</strong><br><span class="counts">Sat, Aug 1: 7 · Sun, Aug 2: 8</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 3 stages</summary>
+    <ul class="stagelist">
       <li><strong>Pink</strong><br><span class="counts">Sat, Aug 1: 7 · Sun, Aug 2: 6</span></li>
       <li><strong>Ice Cream Truck</strong> · Art car<br><span class="counts">Sat, Aug 1: 6 · Sun, Aug 2: 6</span></li>
       <li><strong>Beatbox Art Car</strong> · Art car<br><span class="counts">Sat, Aug 1: 6 · Sun, Aug 2: 6</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -1330,6 +1444,10 @@
       <li style="--c:#22c55e"><a href="/f/outside-lands-2026/">Outside Lands 2026</a><span>Aug 7–9, 2026</span><span>Golden Gate Park</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
       <li style="--c:#fbbf24"><a href="/f/summerfest-2026/">Summerfest 2026</a><span>Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026</span><span>Henry Maier Festival Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#84cc16"><a href="/f/lost-lands-2026/">Lost Lands 2026</a><span>Sep 18–20, 2026</span><span>Legend Valley</span></li>
       <li style="--c:#a855f7"><a href="/f/nocturnal-wonderland-2026/">Nocturnal Wonderland 2026</a><span>Sep 19–20, 2026</span><span>Glen Helen Regional Park</span></li>
       <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
@@ -1344,6 +1462,7 @@
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
       <li style="--c:#22c55e"><a href="/f/edc-orlando-2026/">EDC Orlando 2026</a><span>Nov 6–8, 2026</span><span>Tinker Field</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1361,6 +1480,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

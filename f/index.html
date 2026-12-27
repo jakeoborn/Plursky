@@ -17,7 +17,7 @@
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <link rel="stylesheet" href="/artists/artists.css">
-<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-direction:column; gap:2px; } ul.sets li time { min-width:0; } }</style>
+<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } details.more li.past { opacity:1; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-flow:row wrap; gap:0 8px; align-items:baseline; } ul.sets li > span { display:contents; } ul.sets li a { order:-1; flex:1 0 100%; } ul.sets li time { min-width:0; } }</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -672,7 +672,7 @@
   <footer><p><a href="/past/">Past festival years</a> · <a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a> · <a href="https://apps.apple.com/us/app/plursky-live/id6768888507?pt=128699342&amp;ct=web-festivals&amp;mt=8">Get the app</a></p></footer>
 </div>
 </main>
-<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');ul.appendChild(li);}});});})();</script>
+<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){var done=[];[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');done.push(li);}});if(done.length<4){done.forEach(function(li){ul.appendChild(li);});return;}var d=document.createElement('details'),s=d.appendChild(document.createElement('summary')),u=d.appendChild(document.createElement('ul'));d.className='more';u.className='sets';s.textContent='Show '+done.length+' that already happened';done.forEach(function(li){u.appendChild(li);});ul.parentNode.insertBefore(d,ul.nextSibling);});})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -273,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -977,8 +995,17 @@ two.parentNode.insertBefore(twenty, two);
     <h2 id="schedule-h">Decadence Arizona 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (MST).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/decadence-arizona-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/decadence-arizona-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-12-30" open>
+    <summary>
     <h3>Wednesday, December 30</h3>
+    <span class="n">52 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Grand Palace</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-donk"><time datetime="2026-12-30T18:00">18:00 – 19:00</time> <span>DONK</span></li>
       <li id="set-daz-a-hundred-drums-b2b-zen-selekta"><time datetime="2026-12-30T19:05">19:05 – 20:05</time> <span>A Hundred Drums B2B Zen Selekta</span></li>
@@ -988,7 +1015,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-i-hate-models"><time datetime="2026-12-31T00:10">00:10 – 01:40</time> <span>I Hate Models</span></li>
       <li id="set-daz-wankdat"><time datetime="2026-12-31T01:45">01:45 – 03:00</time> <span>Wankdat (Crankdat + Wooli)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Royal Ballroom</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-zuze"><time datetime="2026-12-30T18:00">18:00 – 19:00</time> <span>ZUZE</span></li>
       <li id="set-daz-azzecca"><time datetime="2026-12-30T19:05">19:05 – 20:20</time> <span>Azzecca</span></li>
@@ -998,7 +1030,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-polo-and-pan"><time datetime="2026-12-31T00:25">00:25 – 01:40</time> <span>Polo &amp; Pan</span></li>
       <li id="set-daz-eli-brown"><time datetime="2026-12-31T01:45">01:45 – 03:00</time> <span>Eli Brown</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Conservatory</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-cece"><time datetime="2026-12-30T18:00">18:00 – 19:00</time> <span>CECE</span></li>
       <li id="set-daz-ruze"><time datetime="2026-12-30T19:00">19:00 – 21:00</time> <span>Ruze</span></li>
@@ -1006,7 +1043,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-sosa"><time datetime="2026-12-30T23:00">23:00 – 01:00</time> <span>SOSA</span></li>
       <li id="set-daz-max-dean-b2b-luke-dean"><time datetime="2026-12-31T01:00">01:00 – 03:00</time> <span>Max Dean B2B Luke Dean</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Playhouse</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-finbeatz"><time datetime="2026-12-30T18:00">18:00 – 19:00</time> <span>Finbeatz</span></li>
       <li id="set-daz-psytori"><time datetime="2026-12-30T19:00">19:00 – 20:00</time> <span>Psytori</span></li>
@@ -1018,7 +1060,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-point-zero"><time datetime="2026-12-31T01:00">01:00 – 02:00</time> <span>POINT.ZERO</span></li>
       <li id="set-daz-avery-dahl"><time datetime="2026-12-31T02:00">02:00 – 03:00</time> <span>Avery Dahl</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quiet Quarters: Channel 1</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-orchid"><time datetime="2026-12-30T18:00">18:00 – 19:00</time> <span>Orchid</span></li>
       <li id="set-daz-hvllow"><time datetime="2026-12-30T19:00">19:00 – 20:00</time> <span>HVLLOW</span></li>
@@ -1030,7 +1077,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-arseniic"><time datetime="2026-12-31T01:00">01:00 – 02:00</time> <span>ARSENIIC</span></li>
       <li id="set-daz-r3nd"><time datetime="2026-12-31T02:00">02:00 – 03:00</time> <span>R3ND</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quiet Quarters: Channel 2</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-juan-moore"><time datetime="2026-12-30T18:00">18:00 – 19:00</time> <span>Juan Moore</span></li>
       <li id="set-daz-chino-sf"><time datetime="2026-12-30T19:00">19:00 – 20:00</time> <span>CHINO SF</span></li>
@@ -1042,7 +1094,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-c808s"><time datetime="2026-12-31T01:00">01:00 – 02:00</time> <span>c808s</span></li>
       <li id="set-daz-moose"><time datetime="2026-12-31T02:00">02:00 – 03:00</time> <span>Moose</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Bazaar</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-posh"><time datetime="2026-12-30T18:00">18:00 – 19:30</time> <span>Posh</span></li>
       <li id="set-daz-avitas"><time datetime="2026-12-30T19:30">19:30 – 21:00</time> <span>Avitas</span></li>
@@ -1051,8 +1108,18 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-karyme"><time datetime="2026-12-31T00:00">00:00 – 01:30</time> <span>Karyme</span></li>
       <li id="set-daz-mcwhite"><time datetime="2026-12-31T01:30">01:30 – 03:00</time> <span>McWhite</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-12-31">
+    <summary>
     <h3>Thursday, December 31</h3>
+    <span class="n">47 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Grand Palace</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-randy-perez"><time datetime="2026-12-31T18:00">18:00 – 18:45</time> <span>Randy Perez</span></li>
       <li id="set-daz-ero808"><time datetime="2026-12-31T18:50">18:50 – 19:50</time> <span>Ero808</span></li>
@@ -1063,7 +1130,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-isoxo"><time datetime="2027-01-01T00:45">00:45 – 01:45</time> <span>ISOxo</span></li>
       <li id="set-daz-levity"><time datetime="2027-01-01T01:50">01:50 – 03:00</time> <span>Levity</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Royal Ballroom</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-felix-mun"><time datetime="2026-12-31T18:00">18:00 – 19:00</time> <span>Felix Mün</span></li>
       <li id="set-daz-jkyl-and-hyde"><time datetime="2026-12-31T19:05">19:05 – 20:20</time> <span>Jkyl &amp; Hyde</span></li>
@@ -1073,7 +1145,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-kettama"><time datetime="2027-01-01T00:25">00:25 – 01:40</time> <span>KETTAMA</span></li>
       <li id="set-daz-beltran"><time datetime="2027-01-01T01:45">01:45 – 03:00</time> <span>Beltran</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Conservatory</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-brayden-terzo"><time datetime="2026-12-31T18:00">18:00 – 19:00</time> <span>Braydon Terzo</span></li>
       <li id="set-daz-mellizos"><time datetime="2026-12-31T19:00">19:00 – 21:00</time> <span>Mellizos</span></li>
@@ -1081,7 +1158,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-patrick-topping"><time datetime="2026-12-31T23:00">23:00 – 00:30</time> <span>Patrick Topping</span></li>
       <li id="set-daz-beauz"><time datetime="2027-01-01T00:30">00:30 – 02:00</time> <span>Beauz</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Playhouse</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-mogul"><time datetime="2026-12-31T18:00">18:00 – 19:00</time> <span>Mogul</span></li>
       <li id="set-daz-nurse"><time datetime="2026-12-31T19:00">19:00 – 20:00</time> <span>Nurse</span></li>
@@ -1091,7 +1173,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-offlift"><time datetime="2027-01-01T00:30">00:30 – 02:00</time> <span>OFFLIFT</span></li>
       <li id="set-daz-kvolx"><time datetime="2027-01-01T02:00">02:00 – 03:00</time> <span>KVOLX</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quiet Quarters: Channel 1</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-slabz"><time datetime="2026-12-31T18:00">18:00 – 19:00</time> <span>Slabz</span></li>
       <li id="set-daz-symbreon"><time datetime="2026-12-31T19:00">19:00 – 20:00</time> <span>Symbreon</span></li>
@@ -1101,7 +1188,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-nprogress"><time datetime="2027-01-01T00:30">00:30 – 02:00</time> <span>Nprogress</span></li>
       <li id="set-daz-vani"><time datetime="2027-01-01T02:00">02:00 – 03:00</time> <span>Vâni</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quiet Quarters: Channel 2</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-knuuklz"><time datetime="2026-12-31T18:00">18:00 – 19:00</time> <span>Knuuklz</span></li>
       <li id="set-daz-bpm"><time datetime="2026-12-31T19:00">19:00 – 20:00</time> <span>BPM</span></li>
@@ -1111,7 +1203,12 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-izzy-neutron"><time datetime="2027-01-01T00:30">00:30 – 02:00</time> <span>IZZY NEUTRON</span></li>
       <li id="set-daz-bedroom-archives"><time datetime="2027-01-01T02:00">02:00 – 03:00</time> <span>Bedroom Archives</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Bazaar</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-daz-lilian"><time datetime="2026-12-31T18:00">18:00 – 19:30</time> <span>Lilian</span></li>
       <li id="set-daz-cafe-caderas"><time datetime="2026-12-31T19:30">19:30 – 21:00</time> <span>Cafe Caderas</span></li>
@@ -1120,6 +1217,8 @@ two.parentNode.insertBefore(twenty, two);
       <li id="set-daz-diego-us"><time datetime="2027-01-01T00:30">00:30 – 01:30</time> <span>DIEGO (US)</span></li>
       <li id="set-daz-carmona"><time datetime="2027-01-01T01:30">01:30 – 03:00</time> <span>Carmona</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1136,20 +1235,20 @@ two.parentNode.insertBefore(twenty, two);
       <li><a class="act" href="/artists/bedroom-archives/">Bedroom Archives</a> <span class="slots">Thu, Dec 31 · Quiet Quarters: Channel 2 · <a href="#set-daz-bedroom-archives">02:00</a></span></li>
       <li><a class="act" href="/artists/beltran/">Beltran</a> <span class="slots">Thu, Dec 31 · Royal Ballroom · <a href="#set-daz-beltran">01:45</a></span></li>
       <li><a class="act" href="/artists/bmarz/">Bmarz</a> <span class="slots">Thu, Dec 31 · Quiet Quarters: Channel 1 · <a href="#set-daz-bmarz">22:00</a></span></li>
-      <li><a class="act" href="/artists/bpm/">BPM</a> <span class="slots">Thu, Dec 31 · Quiet Quarters: Channel 2 · <a href="#set-daz-bpm">19:00</a></span></li>
-      <li><span class="act">Braydon Terzo</span> <span class="slots">Thu, Dec 31 · The Conservatory · <a href="#set-daz-brayden-terzo">18:00</a></span></li>
-      <li><a class="act" href="/artists/bunt/">Bunt.</a> <span class="slots">Thu, Dec 31 · Grand Palace · <a href="#set-daz-bunt">22:20</a></span></li>
-      <li><a class="act" href="/artists/c808s/">c808s</a> <span class="slots">Wed, Dec 30 · Quiet Quarters: Channel 2 · <a href="#set-daz-c808s">01:00</a></span></li>
-      <li><a class="act" href="/artists/cafe-caderas/">Cafe Caderas</a> <span class="slots">Thu, Dec 31 · The Bazaar · <a href="#set-daz-cafe-caderas">19:30</a></span></li>
-      <li><a class="act" href="/artists/carmona/">Carmona</a> <span class="slots">Thu, Dec 31 · The Bazaar · <a href="#set-daz-carmona">01:30</a></span></li>
-      <li><a class="act" href="/artists/cece/">CECE</a> <span class="slots">Wed, Dec 30 · The Conservatory · <a href="#set-daz-cece">18:00</a></span></li>
-      <li><a class="act" href="/artists/chili/">CHILI</a> <span class="slots">Wed, Dec 30 · The Playhouse · <a href="#set-daz-chili">20:00</a></span></li>
-      <li><a class="act" href="/artists/chino-sf/">CHINO SF</a> <span class="slots">Wed, Dec 30 · Quiet Quarters: Channel 2 · <a href="#set-daz-chino-sf">19:00</a></span></li>
-      <li><a class="act" href="/artists/chris-lake/">Chris Lake</a> <span class="slots">Wed, Dec 30 · Grand Palace · <a href="#set-daz-chris-lake">22:50</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 99 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/bpm/">BPM</a> <span class="slots">Thu, Dec 31 · Quiet Quarters: Channel 2 · <a href="#set-daz-bpm">19:00</a></span></li>
+        <li><span class="act">Braydon Terzo</span> <span class="slots">Thu, Dec 31 · The Conservatory · <a href="#set-daz-brayden-terzo">18:00</a></span></li>
+        <li><a class="act" href="/artists/bunt/">Bunt.</a> <span class="slots">Thu, Dec 31 · Grand Palace · <a href="#set-daz-bunt">22:20</a></span></li>
+        <li><a class="act" href="/artists/c808s/">c808s</a> <span class="slots">Wed, Dec 30 · Quiet Quarters: Channel 2 · <a href="#set-daz-c808s">01:00</a></span></li>
+        <li><a class="act" href="/artists/cafe-caderas/">Cafe Caderas</a> <span class="slots">Thu, Dec 31 · The Bazaar · <a href="#set-daz-cafe-caderas">19:30</a></span></li>
+        <li><a class="act" href="/artists/carmona/">Carmona</a> <span class="slots">Thu, Dec 31 · The Bazaar · <a href="#set-daz-carmona">01:30</a></span></li>
+        <li><a class="act" href="/artists/cece/">CECE</a> <span class="slots">Wed, Dec 30 · The Conservatory · <a href="#set-daz-cece">18:00</a></span></li>
+        <li><a class="act" href="/artists/chili/">CHILI</a> <span class="slots">Wed, Dec 30 · The Playhouse · <a href="#set-daz-chili">20:00</a></span></li>
+        <li><a class="act" href="/artists/chino-sf/">CHINO SF</a> <span class="slots">Wed, Dec 30 · Quiet Quarters: Channel 2 · <a href="#set-daz-chino-sf">19:00</a></span></li>
+        <li><a class="act" href="/artists/chris-lake/">Chris Lake</a> <span class="slots">Wed, Dec 30 · Grand Palace · <a href="#set-daz-chris-lake">22:50</a></span></li>
         <li><a class="act" href="/artists/coone/">Coone</a> <span class="slots">Wed, Dec 30 · Royal Ballroom · <a href="#set-daz-coone">20:25</a></span></li>
         <li><a class="act" href="/artists/cosmix/">Cosmix</a> <span class="slots">Wed, Dec 30 · Quiet Quarters: Channel 1 · <a href="#set-daz-cosmix">20:00</a></span></li>
         <li><a class="act" href="/artists/daily-bread/">daily bread</a> <span class="slots">Thu, Dec 31 · Royal Ballroom · <a href="#set-daz-daily-bread">21:45</a></span></li>
@@ -1240,6 +1339,10 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/avitas/">Avitas</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2021, 2023, 2025"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/fisher/">Fisher</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2021, 2022, 2025"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/green-velvet/">Green Velvet</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2018, 2023, 2025"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/bijou/">Bijou</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2021, 2024"><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/lujan/">Lujan</a><span class="yrs">4 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2019, 2021, 2024"><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/michael-james/">Michael James</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2018, 2024"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></span></li>
@@ -1247,6 +1350,7 @@ two.parentNode.insertBefore(twenty, two);
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/brett-ortiz/">Brett Ortiz</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2021, 2022"><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/ghost-effect/">Ghost Effect</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2018, 2019"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1257,10 +1361,15 @@ two.parentNode.insertBefore(twenty, two);
       <li><strong>Royal Ballroom</strong><br><span class="counts">Wed, Dec 30: 7 · Thu, Dec 31: 7</span></li>
       <li><strong>The Conservatory</strong><br><span class="counts">Wed, Dec 30: 5 · Thu, Dec 31: 5</span></li>
       <li><strong>The Playhouse</strong><br><span class="counts">Wed, Dec 30: 9 · Thu, Dec 31: 7</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 3 stages</summary>
+    <ul class="stagelist">
       <li><strong>Quiet Quarters: Channel 1</strong><br><span class="counts">Wed, Dec 30: 9 · Thu, Dec 31: 7</span></li>
       <li><strong>Quiet Quarters: Channel 2</strong><br><span class="counts">Wed, Dec 30: 9 · Thu, Dec 31: 7</span></li>
       <li><strong>The Bazaar</strong><br><span class="counts">Wed, Dec 30: 6 · Thu, Dec 31: 6</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -1335,6 +1444,10 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
       <li style="--c:#60a5fa"><a href="/f/countdown-nye-2026/">Countdown NYE 2026</a><span>Dec 31, 2026 – Jan 1, 2027</span><span>NOS Events Center</span></li>
       <li style="--c:#ff2d95"><a href="/f/jackpot-2026/">Jackpot Festival 2026</a><span>Dec 26–27, 2026</span><span>The Llama Lot</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#d4a373"><a href="/f/day-zero-tulum-2027/">Day Zero Tulum 2027</a><span>Jan 9, 2027</span><span>Tulum</span></li>
       <li style="--c:#2dd4bf"><a href="/f/edc-thailand-2026/">EDC Thailand 2026</a><span>Dec 18–20, 2026</span><span>Rhythm Park</span></li>
       <li style="--c:#22d3ee"><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026</a><span>Dec 11–13, 2026</span><span>JIExpo Kemayoran</span></li>
@@ -1349,6 +1462,7 @@ two.parentNode.insertBefore(twenty, two);
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1367,6 +1481,26 @@ two.parentNode.insertBefore(twenty, two);
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

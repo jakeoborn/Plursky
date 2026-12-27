@@ -273,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1219,8 +1237,17 @@
     <h2 id="schedule-h">EDC Orlando 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (EST).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/edc-orlando-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/edc-orlando-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-11-06" open>
+    <summary>
     <h3>Friday, November 6</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>kineticFIELD</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecf36"><time datetime="2026-11-06T13:00">13:00 – 14:25</time> <span>Zack Martino</span></li>
       <li id="set-ecf17"><time datetime="2026-11-06T14:25">14:25 – 15:25</time> <span>JOA</span></li>
@@ -1232,7 +1259,12 @@
       <li id="set-ecf26"><time datetime="2026-11-06T21:13">21:13 – 22:28</time> <span>Mau P</span></li>
       <li id="set-ecf12"><time datetime="2026-11-06T22:31">22:31 – 23:56</time> <span>David Guetta</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>circuitGROUNDS</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecf33"><time datetime="2026-11-06T13:00">13:00 – 14:15</time> <span>Sloth</span></li>
       <li id="set-ecf6"><time datetime="2026-11-06T14:15">14:15 – 15:30</time> <span>Benda B2B Vastive</span></li>
@@ -1245,7 +1277,12 @@
       <li id="set-ecf23"><time datetime="2026-11-06T21:35">21:35 – 22:45</time> <span>Levity</span></li>
       <li id="set-ecf35"><time datetime="2026-11-06T22:45">22:45 – 00:00</time> <span>Wooli</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>neonGARDEN</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecf25"><time datetime="2026-11-06T13:00">13:00 – 15:00</time> <span>Matthias</span></li>
       <li id="set-ecf15"><time datetime="2026-11-06T15:00">15:00 – 16:30</time> <span>Inbal</span></li>
@@ -1255,7 +1292,12 @@
       <li id="set-ecf9"><time datetime="2026-11-06T21:00">21:00 – 22:30</time> <span>Brunello</span></li>
       <li id="set-ecf18"><time datetime="2026-11-06T22:30">22:30 – 00:00</time> <span>Josh Baker</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>stereoBLOOM</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecf32"><time datetime="2026-11-06T13:00">13:00 – 14:15</time> <span>RAJE</span></li>
       <li id="set-ecf1"><time datetime="2026-11-06T14:15">14:15 – 15:30</time> <span>AAT</span></li>
@@ -1267,7 +1309,12 @@
       <li id="set-ecf27"><time datetime="2026-11-06T21:15">21:15 – 22:30</time> <span>MPH</span></li>
       <li id="set-ecf11"><time datetime="2026-11-06T22:30">22:30 – 00:00</time> <span>Chris Lorenzo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CASA BACARDÍ</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecf37"><time datetime="2026-11-06T13:00">13:00 – 14:00</time> <span>2AR</span></li>
       <li id="set-ecf45"><time datetime="2026-11-06T14:00">14:00 – 15:00</time> <span>Seeing Double</span></li>
@@ -1279,8 +1326,18 @@
       <li id="set-ecf41"><time datetime="2026-11-06T21:30">21:30 – 22:45</time> <span>Kashovski</span></li>
       <li id="set-ecf38"><time datetime="2026-11-06T22:45">22:45 – 00:00</time> <span>Chantel Jeffries</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-11-07">
+    <summary>
     <h3>Saturday, November 7</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>kineticFIELD</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecs28"><time datetime="2026-11-07T13:00">13:00 – 13:33</time> <span>Monoky</span></li>
       <li id="set-ecs26"><time datetime="2026-11-07T13:33">13:33 – 14:33</time> <span>Me n ü</span></li>
@@ -1293,7 +1350,12 @@
       <li id="set-ecs13"><time datetime="2026-11-07T21:13">21:13 – 22:28</time> <span>Disco Lines</span></li>
       <li id="set-ecs20"><time datetime="2026-11-07T22:31">22:31 – 00:00</time> <span>Kaskade</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>circuitGROUNDS</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecs16"><time datetime="2026-11-07T13:00">13:00 – 14:30</time> <span>Fury with MC Dino</span></li>
       <li id="set-ecs23"><time datetime="2026-11-07T14:30">14:30 – 15:30</time> <span>MADVKTM</span></li>
@@ -1306,7 +1368,12 @@
       <li id="set-ecs33"><time datetime="2026-11-07T21:35">21:35 – 22:45</time> <span>Skull Machine (Black Tiger Sex Machine x Kai Wachi)</span></li>
       <li id="set-ecs4"><time datetime="2026-11-07T22:45">22:45 – 00:00</time> <span>Alison Wonderland</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>neonGARDEN</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecs24"><time datetime="2026-11-07T13:00">13:00 – 14:30</time> <span>Mai Iachetti</span></li>
       <li id="set-ecs21"><time datetime="2026-11-07T14:30">14:30 – 16:00</time> <span>KinAhau</span></li>
@@ -1316,7 +1383,12 @@
       <li id="set-ecs10"><time datetime="2026-11-07T20:30">20:30 – 22:00</time> <span>Dennis Cruz</span></li>
       <li id="set-ecs15"><time datetime="2026-11-07T22:00">22:00 – 00:00</time> <span>Franky Rizardo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>stereoBLOOM</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecs6"><time datetime="2026-11-07T13:00">13:00 – 14:30</time> <span>Alves</span></li>
       <li id="set-ecs17"><time datetime="2026-11-07T14:30">14:30 – 15:30</time> <span>Gabss</span></li>
@@ -1328,7 +1400,12 @@
       <li id="set-ecs8"><time datetime="2026-11-07T21:15">21:15 – 22:30</time> <span>AYYBO</span></li>
       <li id="set-ecs9"><time datetime="2026-11-07T22:30">22:30 – 00:00</time> <span>ChaseWest</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CASA BACARDÍ</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecs39"><time datetime="2026-11-07T13:00">13:00 – 14:00</time> <span>JFUSE</span></li>
       <li id="set-ecs41"><time datetime="2026-11-07T14:00">14:00 – 15:00</time> <span>Landis</span></li>
@@ -1339,8 +1416,18 @@
       <li id="set-ecs40"><time datetime="2026-11-07T21:00">21:00 – 22:30</time> <span>Juos</span></li>
       <li id="set-ecs44"><time datetime="2026-11-07T22:30">22:30 – 00:00</time> <span>Rommii</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-11-08">
+    <summary>
     <h3>Sunday, November 8</h3>
+    <span class="n">45 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>kineticFIELD</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecu12"><time datetime="2026-11-08T13:00">13:00 – 14:35</time> <span>ESSE</span></li>
       <li id="set-ecu4"><time datetime="2026-11-08T14:35">14:35 – 15:35</time> <span>AR/CO</span></li>
@@ -1352,7 +1439,12 @@
       <li id="set-ecu13"><time datetime="2026-11-08T21:15">21:15 – 22:25</time> <span>Hardwell</span></li>
       <li id="set-ecu25"><time datetime="2026-11-08T22:28">22:28 – 23:56</time> <span>Martin Garrix</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>circuitGROUNDS</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecu42"><time datetime="2026-11-08T13:00">13:00 – 13:10</time> <span>DJ3piece</span></li>
       <li id="set-ecu39"><time datetime="2026-11-08T13:10">13:10 – 14:25</time> <span>Bella Grazia</span></li>
@@ -1366,7 +1458,12 @@
       <li id="set-ecu5"><time datetime="2026-11-08T21:50">21:50 – 22:55</time> <span>ATLiens</span></li>
       <li id="set-ecu14"><time datetime="2026-11-08T22:55">22:55 – 00:00</time> <span>Holy Priest</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>neonGARDEN</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecu36"><time datetime="2026-11-08T13:00">13:00 – 15:00</time> <span>Ultrathem</span></li>
       <li id="set-ecu31"><time datetime="2026-11-08T15:00">15:00 – 16:30</time> <span>SHDW</span></li>
@@ -1376,7 +1473,12 @@
       <li id="set-ecu19"><time datetime="2026-11-08T21:00">21:00 – 22:30</time> <span>KI/KI</span></li>
       <li id="set-ecu20"><time datetime="2026-11-08T22:30">22:30 – 00:00</time> <span>Klangkuenstler</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>stereoBLOOM</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecu22"><time datetime="2026-11-08T13:00">13:00 – 14:10</time> <span>M81!</span></li>
       <li id="set-ecu9"><time datetime="2026-11-08T14:10">14:10 – 15:10</time> <span>CØNTRA</span></li>
@@ -1389,7 +1491,12 @@
       <li id="set-ecu6"><time datetime="2026-11-08T21:40">21:40 – 22:50</time> <span>Boogie T</span></li>
       <li id="set-ecu35"><time datetime="2026-11-08T22:50">22:50 – 00:00</time> <span>TroyBoi</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>CASA BACARDÍ</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-ecu41"><time datetime="2026-11-08T13:00">13:00 – 14:00</time> <span>Bryan Softwell B2B Chini</span></li>
       <li id="set-ecu45"><time datetime="2026-11-08T14:00">14:00 – 15:00</time> <span>Marian (BR)</span></li>
@@ -1400,6 +1507,8 @@
       <li id="set-ecu44"><time datetime="2026-11-08T21:00">21:00 – 22:30</time> <span>Kofla</span></li>
       <li id="set-ecu46"><time datetime="2026-11-08T22:30">22:30 – 00:00</time> <span>William Kiss</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1416,20 +1525,20 @@
       <li><a class="act" href="/artists/afrojack/">Afrojack</a> <span class="slots">Fri, Nov 6 · kineticFIELD · <a href="#set-ecf3">20:00</a></span></li>
       <li><a class="act" href="/artists/alan-walker/">Alan Walker (Sunset Set)</a> <span class="slots">Sat, Nov 7 · kineticFIELD · <a href="#set-ecs3">17:38</a></span></li>
       <li><a class="act" href="/artists/alesso/">Alesso (Sunset Set)</a> <span class="slots">Fri, Nov 6 · kineticFIELD · <a href="#set-ecf4">17:28</a></span></li>
-      <li><a class="act" href="/artists/alison-wonderland/">Alison Wonderland</a> <span class="slots">Sat, Nov 7 · circuitGROUNDS · <a href="#set-ecs4">22:45</a></span></li>
-      <li><a class="act" href="/artists/alleycvt/">ALLEYCVT</a> <span class="slots">Sat, Nov 7 · circuitGROUNDS · <a href="#set-ecs5">19:30</a></span></li>
-      <li><a class="act" href="/artists/allnightkev/">Allnightkev</a> <span class="slots">Sat, Nov 7 · CASA BACARDÍ · <a href="#set-ecs37">16:30</a></span></li>
-      <li><a class="act" href="/artists/alok/">Alok</a> <span class="slots">Sun, Nov 8 · kineticFIELD · <a href="#set-ecu3">20:02</a></span></li>
-      <li><a class="act" href="/artists/alves/">Alves</a> <span class="slots">Sat, Nov 7 · stereoBLOOM · <a href="#set-ecs6">13:00</a>; Sun, Nov 8 · CASA BACARDÍ · <a href="#set-ecu37">16:30</a></span></li>
-      <li><a class="act" href="/artists/andrea-quintero/">Andrea Quintero</a> <span class="slots">Sun, Nov 8 · CASA BACARDÍ · <a href="#set-ecu38">19:30</a></span></li>
-      <li><a class="act" href="/artists/ar-co/">AR/CO</a> <span class="slots">Sun, Nov 8 · kineticFIELD · <a href="#set-ecu4">14:35</a></span></li>
-      <li><a class="act" href="/artists/atliens/">ATLiens</a> <span class="slots">Sun, Nov 8 · circuitGROUNDS · <a href="#set-ecu5">21:50</a></span></li>
-      <li><a class="act" href="/artists/avello/">AVELLO</a> <span class="slots">Sat, Nov 7 · circuitGROUNDS · <a href="#set-ecs7">16:30</a></span></li>
-      <li><a class="act" href="/artists/ayybo/">AYYBO</a> <span class="slots">Sat, Nov 7 · stereoBLOOM · <a href="#set-ecs8">21:15</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 128 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/alison-wonderland/">Alison Wonderland</a> <span class="slots">Sat, Nov 7 · circuitGROUNDS · <a href="#set-ecs4">22:45</a></span></li>
+        <li><a class="act" href="/artists/alleycvt/">ALLEYCVT</a> <span class="slots">Sat, Nov 7 · circuitGROUNDS · <a href="#set-ecs5">19:30</a></span></li>
+        <li><a class="act" href="/artists/allnightkev/">Allnightkev</a> <span class="slots">Sat, Nov 7 · CASA BACARDÍ · <a href="#set-ecs37">16:30</a></span></li>
+        <li><a class="act" href="/artists/alok/">Alok</a> <span class="slots">Sun, Nov 8 · kineticFIELD · <a href="#set-ecu3">20:02</a></span></li>
+        <li><a class="act" href="/artists/alves/">Alves</a> <span class="slots">Sat, Nov 7 · stereoBLOOM · <a href="#set-ecs6">13:00</a>; Sun, Nov 8 · CASA BACARDÍ · <a href="#set-ecu37">16:30</a></span></li>
+        <li><a class="act" href="/artists/andrea-quintero/">Andrea Quintero</a> <span class="slots">Sun, Nov 8 · CASA BACARDÍ · <a href="#set-ecu38">19:30</a></span></li>
+        <li><a class="act" href="/artists/ar-co/">AR/CO</a> <span class="slots">Sun, Nov 8 · kineticFIELD · <a href="#set-ecu4">14:35</a></span></li>
+        <li><a class="act" href="/artists/atliens/">ATLiens</a> <span class="slots">Sun, Nov 8 · circuitGROUNDS · <a href="#set-ecu5">21:50</a></span></li>
+        <li><a class="act" href="/artists/avello/">AVELLO</a> <span class="slots">Sat, Nov 7 · circuitGROUNDS · <a href="#set-ecs7">16:30</a></span></li>
+        <li><a class="act" href="/artists/ayybo/">AYYBO</a> <span class="slots">Sat, Nov 7 · stereoBLOOM · <a href="#set-ecs8">21:15</a></span></li>
         <li><a class="act" href="/artists/azzecca/">Azzecca</a> <span class="slots">Fri, Nov 6 · neonGARDEN · <a href="#set-ecf5">16:30</a></span></li>
         <li><a class="act" href="/artists/bella-grazia/">Bella Grazia</a> <span class="slots">Sun, Nov 8 · circuitGROUNDS · <a href="#set-ecu39">13:10</a></span></li>
         <li><span class="act">Benda B2B Vastive</span> <span class="slots"><a href="/artists/benda/">Benda</a>, <a href="/artists/vastive/">Vastive</a></span> <span class="slots">Fri, Nov 6 · circuitGROUNDS · <a href="#set-ecf6">14:15</a></span></li>
@@ -1549,6 +1658,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/carlos-mendoza/">Carlos Mendoza</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2019, 2023, 2025"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/excision/">Excision</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2017, 2019, 2021, 2023, 2025"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="yrs">7 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2018, 2019, 2022, 2023, 2024"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2016, 2019, 2021, 2024"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/chris-lake/">Chris Lake</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2016, 2019, 2022, 2025"><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/kaskade/">Kaskade</a><span class="yrs">6 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2018, 2021, 2023, 2024"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i></span></li>
@@ -1556,6 +1669,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/seven-lions/">Seven Lions</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2015, 2017, 2019, 2021, 2023"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2017, 2021, 2023, 2025"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1646,6 +1760,10 @@
       <li style="--c:#6366f1"><a href="/f/dreamstate-socal-2026/">Dreamstate SoCal 2026</a><span>Nov 20–21, 2026</span><span>Queen Mary Waterfront</span></li>
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#e85d2e"><a href="/f/acl-2026/">Austin City Limits 2026</a><span>Oct 2–4 &amp; 9–11, 2026</span><span>Zilker Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#22d3ee"><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026</a><span>Dec 11–13, 2026</span><span>JIExpo Kemayoran</span></li>
       <li style="--c:#f59e0b"><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026</a><span>Dec 11–13, 2026</span><span>Wisdom Valley</span></li>
       <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
@@ -1660,6 +1778,7 @@
       <li style="--c:#d946ef"><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a><span>Dec 30–31, 2026</span><span>Colorado Convention Center</span></li>
       <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1677,6 +1796,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -273,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1541,8 +1559,17 @@
     <h2 id="schedule-h">Lost Lands 2026 schedule &amp; set times</h2>
     <p class="note">Set times gathered from community sources. Plursky shows the official schedule once it has one. All times local (EDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/lost-lands-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/lost-lands-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-09-16" open>
+    <summary>
     <h3>Wednesday, September 16 (early entry)</h3>
+    <span class="n">20 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>The Crater</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llw19"><time datetime="2026-09-16T13:00">13:00 – 14:00</time> <span>Fresh Meat: NEGAT1VE5PACE</span></li>
       <li id="set-llw13"><time datetime="2026-09-16T14:00">14:00 – 15:00</time> <span>Mile32</span></li>
@@ -1554,7 +1581,12 @@
       <li id="set-llw17"><time datetime="2026-09-16T20:00">20:00 – 21:00</time> <span>Riot Ten</span></li>
       <li id="set-llw1"><time datetime="2026-09-16T21:00">21:00 – 22:00</time> <span>Barely Alive</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llw20"><time datetime="2026-09-16T13:00">13:00 – 14:00</time> <span>Fresh Meat: Hevnfall</span></li>
       <li id="set-llw14"><time datetime="2026-09-16T14:00">14:00 – 15:00</time> <span>MPORT</span></li>
@@ -1568,8 +1600,18 @@
       <li id="set-llw5"><time datetime="2026-09-16T20:50">20:50 – 21:40</time> <span>Distinct Motive</span></li>
       <li id="set-llw3"><time datetime="2026-09-16T21:40">21:40 – 22:30</time> <span>Caspa</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-09-17">
+    <summary>
     <h3>Thursday, September 17 (early entry)</h3>
+    <span class="n">12 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>The Crater</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llh13"><time datetime="2026-09-17T13:00">13:00 – 14:00</time> <span>Fresh Meat: Keeb</span></li>
       <li id="set-llh2"><time datetime="2026-09-17T14:00">14:00 – 15:00</time> <span>Deadcrow</span></li>
@@ -1578,7 +1620,12 @@
       <li id="set-llh10"><time datetime="2026-09-17T17:00">17:00 – 18:00</time> <span>RZRKT</span></li>
       <li id="set-llh4"><time datetime="2026-09-17T18:00">18:00 – 19:00</time> <span>Funtcase</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Grove</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llh7"><time datetime="2026-09-17T13:00">13:00 – 14:00</time> <span>Mindset</span></li>
       <li id="set-llh12"><time datetime="2026-09-17T14:00">14:00 – 15:00</time> <span>Zen Selekta</span></li>
@@ -1587,8 +1634,18 @@
       <li id="set-llh11"><time datetime="2026-09-17T17:00">17:00 – 18:00</time> <span>Super Future</span></li>
       <li id="set-llh3"><time datetime="2026-09-17T18:00">18:00 – 19:00</time> <span>Dirt Monkey</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-09-18">
+    <summary>
     <h3>Friday, September 18</h3>
+    <span class="n">60 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Prehistoric Paradox</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llf52"><time datetime="2026-09-18T14:00">14:00 – 15:00</time> <span>TYNAN</span></li>
       <li id="set-llf43"><time datetime="2026-09-18T15:00">15:00 – 16:00</time> <span>Seth David</span></li>
@@ -1600,7 +1657,12 @@
       <li id="set-llf28"><time datetime="2026-09-18T21:00">21:00 – 22:00</time> <span>Levity</span></li>
       <li id="set-llf60"><time datetime="2026-09-18T22:10">22:10 – 00:00</time> <span>Excision (2 Hour Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Wompy Woods</h4>
+    <span class="n">13 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llf35"><time datetime="2026-09-18T14:30">14:30 – 15:30</time> <span>Paper Skies</span></li>
       <li id="set-llf54"><time datetime="2026-09-18T15:30">15:30 – 16:30</time> <span>VKTM</span></li>
@@ -1616,7 +1678,12 @@
       <li id="set-llf42"><time datetime="2026-09-19T02:05">02:05 – 03:00</time> <span>Riot</span></li>
       <li id="set-llf34"><time datetime="2026-09-19T03:00">03:00 – 04:00</time> <span>Oliverse</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Crater</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llf61"><time datetime="2026-09-18T14:00">14:00 – 15:15</time> <span>Shank Aaron</span></li>
       <li id="set-llf10"><time datetime="2026-09-18T15:15">15:15 – 16:25</time> <span>Crizzly</span></li>
@@ -1628,7 +1695,12 @@
       <li id="set-llf12"><time datetime="2026-09-18T21:50">21:50 – 22:55</time> <span>Dirtysnatcha</span></li>
       <li id="set-llf50"><time datetime="2026-09-18T22:55">22:55 – 00:00</time> <span>The Widdler</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Subsidia Stage</h4>
+    <span class="n">13 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llf27"><time datetime="2026-09-18T15:00">15:00 – 16:00</time> <span>Lazrus</span></li>
       <li id="set-llf37"><time datetime="2026-09-18T16:00">16:00 – 17:00</time> <span>Poni</span></li>
@@ -1644,7 +1716,12 @@
       <li id="set-llf9"><time datetime="2026-09-19T02:00">02:00 – 03:00</time> <span>Casey Club</span></li>
       <li id="set-llf31"><time datetime="2026-09-19T03:00">03:00 – 04:00</time> <span>Neumonic</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llf15"><time datetime="2026-09-18T16:00">16:00 – 17:00</time> <span>Dr. Ushuu</span></li>
       <li id="set-llf2"><time datetime="2026-09-18T17:00">17:00 – 18:00</time> <span>Austeria</span></li>
@@ -1659,15 +1736,30 @@
       <li id="set-llf55"><time datetime="2026-09-19T02:00">02:00 – 03:00</time> <span>Wiley</span></li>
       <li id="set-llf51"><time datetime="2026-09-19T03:00">03:00 – 04:00</time> <span>Twopercent</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Raptor Alley</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llf63"><time datetime="2026-09-19T00:00">00:00 – 01:00</time> <span>Funtcase B2B Doctor P (DnB Set)</span></li>
       <li id="set-llf45"><time datetime="2026-09-19T01:00">01:00 – 02:00</time> <span>Sigma</span></li>
       <li id="set-llf47"><time datetime="2026-09-19T02:00">02:00 – 03:00</time> <span>Subsonic</span></li>
       <li id="set-llf4"><time datetime="2026-09-19T03:00">03:00 – 04:00</time> <span>Basstripper</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-09-19">
+    <summary>
     <h3>Saturday, September 19</h3>
+    <span class="n">61 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Prehistoric Paradox</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-lls44"><time datetime="2026-09-19T14:00">14:00 – 15:00</time> <span>Neotek</span></li>
       <li id="set-lls10"><time datetime="2026-09-19T15:00">15:00 – 16:00</time> <span>Capochino</span></li>
@@ -1680,7 +1772,12 @@
       <li id="set-lls50"><time datetime="2026-09-19T21:50">21:50 – 22:50</time> <span>Slander</span></li>
       <li id="set-lls30"><time datetime="2026-09-19T22:50">22:50 – 00:00</time> <span>Illenium</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Wompy Woods</h4>
+    <span class="n">13 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-lls3"><time datetime="2026-09-19T14:30">14:30 – 15:30</time> <span>All The Reason</span></li>
       <li id="set-lls29"><time datetime="2026-09-19T15:30">15:30 – 16:30</time> <span>HVDES</span></li>
@@ -1696,7 +1793,12 @@
       <li id="set-lls54"><time datetime="2026-09-20T02:05">02:05 – 03:00</time> <span>Tisoki</span></li>
       <li id="set-lls9"><time datetime="2026-09-20T03:00">03:00 – 04:00</time> <span>Brainrack</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Crater</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-lls1"><time datetime="2026-09-19T14:00">14:00 – 15:15</time> <span>2DY4</span></li>
       <li id="set-lls57"><time datetime="2026-09-19T15:15">15:15 – 16:25</time> <span>Whales</span></li>
@@ -1708,7 +1810,12 @@
       <li id="set-lls19"><time datetime="2026-09-19T21:50">21:50 – 22:55</time> <span>Dr. Fresch</span></li>
       <li id="set-lls21"><time datetime="2026-09-19T22:55">22:55 – 00:00</time> <span>Flosstradamus</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Subsidia Stage</h4>
+    <span class="n">13 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-lls42"><time datetime="2026-09-19T15:00">15:00 – 16:00</time> <span>Myrias</span></li>
       <li id="set-lls26"><time datetime="2026-09-19T16:00">16:00 – 17:00</time> <span>Green Matter</span></li>
@@ -1724,7 +1831,12 @@
       <li id="set-lls34"><time datetime="2026-09-20T02:00">02:00 – 03:00</time> <span>Josh Teed</span></li>
       <li id="set-lls39"><time datetime="2026-09-20T03:00">03:00 – 04:00</time> <span>Lowcation</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-lls14"><time datetime="2026-09-19T16:00">16:00 – 17:00</time> <span>Crumb Pit</span></li>
       <li id="set-lls6"><time datetime="2026-09-19T17:00">17:00 – 18:00</time> <span>Bella Renee</span></li>
@@ -1739,15 +1851,30 @@
       <li id="set-lls13"><time datetime="2026-09-20T02:00">02:00 – 03:00</time> <span>Craze B2B Dieselboy</span></li>
       <li id="set-lls31"><time datetime="2026-09-20T03:00">03:00 – 04:00</time> <span>Imanu</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Raptor Alley</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-lls38"><time datetime="2026-09-20T00:00">00:00 – 01:00</time> <span>Lil Texas</span></li>
       <li id="set-lls25"><time datetime="2026-09-20T01:00">01:00 – 02:00</time> <span>Gladde Paling</span></li>
       <li id="set-lls16"><time datetime="2026-09-20T02:00">02:00 – 03:00</time> <span>Darksiderz B2B Madgrrl</span></li>
       <li id="set-lls5"><time datetime="2026-09-20T03:00">03:00 – 04:00</time> <span>Audiofreq</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-09-20">
+    <summary>
     <h3>Sunday, September 20</h3>
+    <span class="n">53 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Prehistoric Paradox</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llu44"><time datetime="2026-09-20T14:00">14:00 – 14:55</time> <span>Usaybflow</span></li>
       <li id="set-llu27"><time datetime="2026-09-20T14:55">14:55 – 15:50</time> <span>Mad Dubz</span></li>
@@ -1758,7 +1885,12 @@
       <li id="set-llu2"><time datetime="2026-09-20T20:30">20:30 – 21:30</time> <span>Crankdat B2B Alleycvt</span></li>
       <li id="set-llu15"><time datetime="2026-09-20T21:40">21:40 – 22:47</time> <span>Excision B2B Space Laces</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Wompy Woods</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llu12"><time datetime="2026-09-20T15:00">15:00 – 16:00</time> <span>Dream Takers</span></li>
       <li id="set-llu49"><time datetime="2026-09-20T16:00">16:00 – 17:00</time> <span>Wonkywilla</span></li>
@@ -1773,7 +1905,12 @@
       <li id="set-llu10"><time datetime="2026-09-21T01:05">01:05 – 02:00</time> <span>Crystal Skies</span></li>
       <li id="set-llu50"><time datetime="2026-09-21T02:00">02:00 – 03:00</time> <span>Yetep</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Crater</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llu32"><time datetime="2026-09-20T14:00">14:00 – 15:15</time> <span>Pretty Sweet</span></li>
       <li id="set-llu26"><time datetime="2026-09-20T15:15">15:15 – 16:25</time> <span>Luci</span></li>
@@ -1784,7 +1921,12 @@
       <li id="set-llu25"><time datetime="2026-09-20T20:45">20:45 – 21:50</time> <span>Krewella</span></li>
       <li id="set-llu8"><time datetime="2026-09-20T21:50">21:50 – 23:00</time> <span>Champagne Drip</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Subsidia Stage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llu16"><time datetime="2026-09-20T16:00">16:00 – 17:00</time> <span>FINNUH</span></li>
       <li id="set-llu40"><time datetime="2026-09-20T17:00">17:00 – 18:00</time> <span>SQISHI</span></li>
@@ -1798,7 +1940,12 @@
       <li id="set-llu29"><time datetime="2026-09-21T01:00">01:00 – 02:00</time> <span>OG NIXIN</span></li>
       <li id="set-llu30"><time datetime="2026-09-21T02:00">02:00 – 03:00</time> <span>Onara</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llu35"><time datetime="2026-09-20T16:00">16:00 – 17:00</time> <span>Ryns</span></li>
       <li id="set-llu11"><time datetime="2026-09-20T17:00">17:00 – 18:00</time> <span>Distant Matter</span></li>
@@ -1812,12 +1959,19 @@
       <li id="set-llu53"><time datetime="2026-09-21T01:00">01:00 – 02:00</time> <span>Black Tiger Sex Machine (Unmasked)</span></li>
       <li id="set-llu17"><time datetime="2026-09-21T02:00">02:00 – 03:00</time> <span>Ghastly</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Raptor Alley</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-llu39"><time datetime="2026-09-20T23:00">23:00 – 00:00</time> <span>Sportmode</span></li>
       <li id="set-llu33"><time datetime="2026-09-21T00:00">00:00 – 01:00</time> <span>Remk</span></li>
       <li id="set-llu22"><time datetime="2026-09-21T01:00">01:00 – 02:00</time> <span>Killmatter</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1834,20 +1988,20 @@
       <li><a class="act" href="/artists/atliens/">Atliens (Sunset Set)</a> <span class="slots">Sun, Sep 20 · Prehistoric Paradox · <a href="#set-llu5">19:30</a></span></li>
       <li><span class="act">Au5</span> <span class="slots">Sat, Sep 19 · Subsidia Stage · <a href="#set-lls4">23:00</a></span></li>
       <li><a class="act" href="/artists/audiofreq/">Audiofreq</a> <span class="slots">Sat, Sep 19 · Raptor Alley · <a href="#set-lls5">03:00</a></span></li>
-      <li><a class="act" href="/artists/austeria/">Austeria</a> <span class="slots">Fri, Sep 18 · Forest Stage · <a href="#set-llf2">17:00</a></span></li>
-      <li><a class="act" href="/artists/avello/">Avello</a> <span class="slots">Sun, Sep 20 · Prehistoric Paradox · <a href="#set-llu6">15:50</a></span></li>
-      <li><a class="act" href="/artists/badklaat/">Badklaat</a> <span class="slots">Fri, Sep 18 · The Crater · <a href="#set-llf3">16:25</a></span></li>
-      <li><a class="act" href="/artists/barely-alive/">Barely Alive</a> <span class="slots">Wed, Sep 16 (early entry) · The Crater · <a href="#set-llw1">21:00</a></span></li>
-      <li><a class="act" href="/artists/basstripper/">Basstripper</a> <span class="slots">Fri, Sep 18 · Raptor Alley · <a href="#set-llf4">03:00</a></span></li>
-      <li><a class="act" href="/artists/bear-grillz/">Bear Grillz</a> <span class="slots">Fri, Sep 18 · The Crater · <a href="#set-llf5">18:35</a></span></li>
-      <li><a class="act" href="/artists/bella-renee/">Bella Renee</a> <span class="slots">Sat, Sep 19 · Forest Stage · <a href="#set-lls6">17:00</a></span></li>
-      <li><a class="act" href="/artists/benda/">Benda</a> <span class="slots">Fri, Sep 18 · Wompy Woods · <a href="#set-llf6">16:30</a></span></li>
-      <li><a class="act" href="/artists/big-florida/">Big Florida</a> <span class="slots">Sat, Sep 19 · Wompy Woods · <a href="#set-lls7">16:30</a></span></li>
-      <li><a class="act" href="/artists/black-tiger-sex-machine/">Black Tiger Sex Machine (Unmasked)</a> <span class="slots">Sun, Sep 20 · Forest Stage · <a href="#set-llu53">01:00</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 206 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/austeria/">Austeria</a> <span class="slots">Fri, Sep 18 · Forest Stage · <a href="#set-llf2">17:00</a></span></li>
+        <li><a class="act" href="/artists/avello/">Avello</a> <span class="slots">Sun, Sep 20 · Prehistoric Paradox · <a href="#set-llu6">15:50</a></span></li>
+        <li><a class="act" href="/artists/badklaat/">Badklaat</a> <span class="slots">Fri, Sep 18 · The Crater · <a href="#set-llf3">16:25</a></span></li>
+        <li><a class="act" href="/artists/barely-alive/">Barely Alive</a> <span class="slots">Wed, Sep 16 (early entry) · The Crater · <a href="#set-llw1">21:00</a></span></li>
+        <li><a class="act" href="/artists/basstripper/">Basstripper</a> <span class="slots">Fri, Sep 18 · Raptor Alley · <a href="#set-llf4">03:00</a></span></li>
+        <li><a class="act" href="/artists/bear-grillz/">Bear Grillz</a> <span class="slots">Fri, Sep 18 · The Crater · <a href="#set-llf5">18:35</a></span></li>
+        <li><a class="act" href="/artists/bella-renee/">Bella Renee</a> <span class="slots">Sat, Sep 19 · Forest Stage · <a href="#set-lls6">17:00</a></span></li>
+        <li><a class="act" href="/artists/benda/">Benda</a> <span class="slots">Fri, Sep 18 · Wompy Woods · <a href="#set-llf6">16:30</a></span></li>
+        <li><a class="act" href="/artists/big-florida/">Big Florida</a> <span class="slots">Sat, Sep 19 · Wompy Woods · <a href="#set-lls7">16:30</a></span></li>
+        <li><a class="act" href="/artists/black-tiger-sex-machine/">Black Tiger Sex Machine (Unmasked)</a> <span class="slots">Sun, Sep 20 · Forest Stage · <a href="#set-llu53">01:00</a></span></li>
         <li><a class="act" href="/artists/boogie-t/">Boogie T</a> <span class="slots">Sun, Sep 20 · Wompy Woods · <a href="#set-llu7">21:45</a></span></li>
         <li><a class="act" href="/artists/borgore/">Borgore</a> <span class="slots">Fri, Sep 18 · The Crater · <a href="#set-llf7">20:45</a></span></li>
         <li><span class="act">Bou</span> <span class="slots">Sat, Sep 19 · Forest Stage · <a href="#set-lls8">21:00</a></span></li>
@@ -2045,6 +2199,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/dion-timmer/">Dion Timmer</a><span class="yrs">8 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/excision/">Excision</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/sullivan-king/">Sullivan King</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/wooli/">Wooli</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/kompany/">Kompany</a><span class="yrs">7 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/phaseone/">PhaseOne</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
@@ -2052,6 +2210,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/calcium/">Calcium</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/dieselboy/">Dieselboy</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -2062,10 +2221,15 @@
       <li><strong>Wompy Woods</strong> · Forest-draped second stage<br><span class="counts">Fri, Sep 18: 13 · Sat, Sep 19: 13 · Sun, Sep 20: 12</span></li>
       <li><strong>The Crater</strong> · 360-degree immersive stage<br><span class="counts">Wed, Sep 16 (early entry): 9 · Thu, Sep 17 (early entry): 6 · Fri, Sep 18: 9 · Sat, Sep 19: 9 · Sun, Sep 20: 8</span></li>
       <li><strong>Subsidia Stage</strong> · Excision-label showcase stage<br><span class="counts">Fri, Sep 18: 13 · Sat, Sep 19: 13 · Sun, Sep 20: 11</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 3 stages</summary>
+    <ul class="stagelist">
       <li><strong>Forest Stage</strong> · Deep-in-the-trees stage<br><span class="counts">Fri, Sep 18: 12 · Sat, Sep 19: 12 · Sun, Sep 20: 11</span></li>
       <li><strong>Raptor Alley</strong> · Late-night after-hours lane<br><span class="counts">Fri, Sep 18: 4 · Sat, Sep 19: 4 · Sun, Sep 20: 3</span></li>
       <li><strong>The Grove</strong> · Campground stage<br><span class="counts">Wed, Sep 16 (early entry): 11 · Thu, Sep 17 (early entry): 6</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -2131,6 +2295,10 @@
       <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
       <li style="--c:#2C4096"><a href="/f/portola-2026/">Portola 2026</a><span>Sep 26–27, 2026</span><span>Pier 80</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#e85d2e"><a href="/f/acl-2026/">Austin City Limits 2026</a><span>Oct 2–4 &amp; 9–11, 2026</span><span>Zilker Park</span></li>
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
@@ -2145,6 +2313,7 @@
       <li style="--c:#fbbf24"><a href="/f/summerfest-2026/">Summerfest 2026</a><span>Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026</span><span>Henry Maier Festival Park</span></li>
       <li style="--c:#ff2d95"><a href="/f/jackpot-2026/">Jackpot Festival 2026</a><span>Dec 26–27, 2026</span><span>The Llama Lot</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -2161,6 +2330,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

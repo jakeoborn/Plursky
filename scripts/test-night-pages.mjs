@@ -125,12 +125,34 @@ for (const [width, height] of [[320, 568], [375, 667], [393, 852], [1280, 800]])
 {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, serviceWorkers: 'block', reducedMotion: 'reduce' });
   const page = await ctx.newPage();
-  for (const [url, max] of [['/welcome/', 7000], ['/artists/tiesto/', 9000], ['/artists/fisher/', 8000]]) {
+  for (const [url, max] of [['/welcome/', 7000], ['/artists/tiesto/', 9000], ['/artists/fisher/', 8000],
+    ['/f/', 7500], ['/f/edc-lv-2026/', 11000], ['/f/summerfest-2026/', 11500], ['/past/', 6500], ['/past/tomorrowland-2024/', 6000], ['/past/edc-las-vegas-2018/', 5500]]) {
     await page.goto(BASE + url, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
     const tall = await page.evaluate(() => document.documentElement.scrollHeight);
     check(tall <= max, `${url} is ${tall} px tall on a phone, at most ${max}`);
   }
+  // A folded set time is still reachable: by its link, and by name.
+  for (const url of ['/f/edc-lv-2026/', '/past/edc-las-vegas-2018/']) {
+    await page.goto(BASE + url, { waitUntil: 'load' });
+    const act = 'Tiësto', seen = () => page.evaluate(() => [...document.querySelectorAll('ul.sets li')].filter(li => li.checkVisibility()).map(li => li.lastElementChild.textContent));
+    check((await seen()).length === 0, `${url} opens with its stages folded`);
+    await page.fill('.find input', 'tiesto');
+    const hits = await seen();
+    check(hits.length > 0 && hits.every(t => t.includes(act)), `${url} finds ${act} by name (${hits.length})`);
+    await page.fill('.find input', '');
+    check((await seen()).length === 0, `${url} folds again when the search is cleared`);
+  }
+  await page.goto(BASE + '/f/edc-lv-2026/', { waitUntil: 'load' });
+  const link = page.locator('#lineup-h ~ ul.lineup a[href^="#set-"]').first(), target = await link.getAttribute('href');
+  for (const again of [false, true]) {
+    if (again) await page.evaluate(() => document.querySelectorAll('details').forEach(d => { d.open = false; }));
+    await link.click();
+    await page.waitForTimeout(200);
+    check(await page.evaluate(h => { const e = document.querySelector(h), r = e.getBoundingClientRect(); return e.checkVisibility() && r.top >= 0 && r.bottom <= innerHeight; }, target), `a lineup time opens its set${again ? ' a second time' : ''}`);
+  }
+  await page.goto(BASE + '/past/#edc-lv', { waitUntil: 'load' });
+  check(await page.locator('#edc-lv .yrs').isVisible(), '/past/#edc-lv opens that festival’s years');
   await page.goto(BASE + '/welcome/', { waitUntil: 'load' });
   const rows = () => page.locator('#festList .fest-row').count();
   const total = await page.evaluate(() => +document.getElementById('segUpN').textContent), first = await rows();

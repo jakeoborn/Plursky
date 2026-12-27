@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1061,11 +1079,16 @@
       <dd>Yes. The full Escape Halloween 2026 schedule is on this page, day by day and stage by stage, from the official times.</dd>
       <dt>Who is playing Escape Halloween 2026?</dt>
       <dd>116 acts are announced for Escape Halloween 2026, and every one of them is listed on this page.</dd>
+    </dl>
+    <details class="more">
+    <summary>2 more answers</summary>
+    <dl class="answers">
       <dt>How many stages does Escape Halloween 2026 have?</dt>
       <dd>Escape Halloween 2026 has 7 stages at NOS Events Center, each one listed on this page.</dd>
       <dt>Is there a map for Escape Halloween 2026?</dt>
       <dd>This page links the festival&#39;s own map page, which showed the 2025 map when we looked.</dd>
     </dl>
+    </details>
   </section>
   <section id="watch" class="watch" aria-labelledby="watch-h">
     <h2 id="watch-h">Watch &amp; listen</h2>
@@ -1115,8 +1138,17 @@
     <h2 id="schedule-h">Escape Halloween 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (PDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/escape-halloween-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/escape-halloween-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-10-30" open>
+    <summary>
     <h3>Friday, October 30</h3>
+    <span class="n">58 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>The Big Top</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-solitaire-d1"><time datetime="2026-10-30T16:00">16:00 – 17:15</time> <span>Solitaire</span></li>
       <li id="set-esc-nervo-d1"><time datetime="2026-10-30T17:15">17:15 – 18:30</time> <span>Nervo</span></li>
@@ -1128,7 +1160,12 @@
       <li id="set-esc-steve-aoki-d1"><time datetime="2026-10-30T23:30">23:30 – 00:40</time> <span>Steve Aoki</span></li>
       <li id="set-esc-cloonee-d1"><time datetime="2026-10-31T00:45">00:45 – 02:00</time> <span>Cloonee</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Feeding Grounds</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-pixie-dust-d1"><time datetime="2026-10-30T16:00">16:00 – 17:00</time> <span>Pixie Dust</span></li>
       <li id="set-esc-kqd-presents-kill-the-kid-d1"><time datetime="2026-10-30T17:00">17:00 – 18:00</time> <span>k?d presents: Kill The Kid</span></li>
@@ -1141,7 +1178,12 @@
       <li id="set-esc-coone-b2b-dj-isaac-d1"><time datetime="2026-10-31T00:00">00:00 – 01:00</time> <span>Coone B2B DJ Isaac</span></li>
       <li id="set-esc-lady-faith-b2b-lny-tnz-d1"><time datetime="2026-10-31T01:00">01:00 – 02:00</time> <span>Lady Faith B2B LNY TNZ</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Warehouse</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-morelia-d1"><time datetime="2026-10-30T16:00">16:00 – 17:00</time> <span>Morelia</span></li>
       <li id="set-esc-trancemaster-krause-d1"><time datetime="2026-10-30T17:00">17:00 – 18:25</time> <span>Trancemaster Krause</span></li>
@@ -1151,7 +1193,12 @@
       <li id="set-esc-clara-cuv-d1"><time datetime="2026-10-30T22:40">22:40 – 00:10</time> <span>Clara Cuvé</span></li>
       <li id="set-esc-trym-d1"><time datetime="2026-10-31T00:10">00:10 – 02:00</time> <span>Trym</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sewer District</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-all-the-reason-d1"><time datetime="2026-10-30T16:00">16:00 – 16:45</time> <span>All The Reason</span></li>
       <li id="set-esc-modal-nodes-d1"><time datetime="2026-10-30T16:45">16:45 – 17:45</time> <span>MODAL NODES</span></li>
@@ -1164,7 +1211,12 @@
       <li id="set-esc-kai-wachi-d1"><time datetime="2026-10-30T23:55">23:55 – 00:55</time> <span>Kai Wachi</span></li>
       <li id="set-esc-excision-d1"><time datetime="2026-10-31T01:00">01:00 – 02:00</time> <span>Excision</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Cage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-kana-hishiya-d1"><time datetime="2026-10-30T16:00">16:00 – 17:30</time> <span>Kana Hishiya</span></li>
       <li id="set-esc-silvie-loto-d1"><time datetime="2026-10-30T17:30">17:30 – 19:00</time> <span>Silvie Loto</span></li>
@@ -1173,7 +1225,12 @@
       <li id="set-esc-joseph-capriati-b2b-sosa-d1"><time datetime="2026-10-30T22:00">22:00 – 00:00</time> <span>Joseph Capriati B2B Sosa</span></li>
       <li id="set-esc-jamie-jones-b2b-franky-rizardo-d1"><time datetime="2026-10-31T00:00">00:00 – 02:00</time> <span>Jamie Jones B2B Franky Rizardo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Danse Macabre</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-unscheduled-hiwater"><time datetime="2026-10-30T16:00">16:00 – 17:00</time> <span>HIWATER</span></li>
       <li id="set-esc-unscheduled-kimmo"><time datetime="2026-10-30T17:00">17:00 – 18:00</time> <span>Kimmo</span></li>
@@ -1186,7 +1243,12 @@
       <li id="set-esc-unscheduled-death-simulator"><time datetime="2026-10-31T00:00">00:00 – 01:00</time> <span>Death Simulator</span></li>
       <li id="set-esc-unscheduled-comadoses"><time datetime="2026-10-31T01:00">01:00 – 02:00</time> <span>Comadoses</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatbox Art Car</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-mr-fowler-d1"><time datetime="2026-10-30T16:00">16:00 – 17:30</time> <span>Mr. Fowler</span></li>
       <li id="set-esc-lady-sinclair-d1"><time datetime="2026-10-30T17:30">17:30 – 19:00</time> <span>Lady Sinclair</span></li>
@@ -1195,8 +1257,18 @@
       <li id="set-esc-dr-greco-d1"><time datetime="2026-10-30T22:00">22:00 – 00:00</time> <span>Dr. Greco</span></li>
       <li id="set-esc-morelia-b2b-pixie-dust-d1"><time datetime="2026-10-31T00:00">00:00 – 02:00</time> <span>Morelia B2B Pixie Dust</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-10-31">
+    <summary>
     <h3>Saturday, October 31</h3>
+    <span class="n">60 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>The Big Top</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-lumi-d2"><time datetime="2026-10-31T16:00">16:00 – 17:00</time> <span>LUMI</span></li>
       <li id="set-esc-telykast-d2"><time datetime="2026-10-31T17:00">17:00 – 18:00</time> <span>TELYKAST</span></li>
@@ -1208,7 +1280,12 @@
       <li id="set-esc-disco-lines-d2"><time datetime="2026-10-31T23:25">23:25 – 00:40</time> <span>Disco Lines</span></li>
       <li id="set-esc-zedd-d2"><time datetime="2026-11-01T00:45">00:45 – 02:00</time> <span>Zedd</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Feeding Grounds</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-cat-and-maomi-d2"><time datetime="2026-10-31T16:00">16:00 – 17:00</time> <span>Cat &amp; Maomi</span></li>
       <li id="set-esc-pedroz-d2"><time datetime="2026-10-31T17:00">17:00 – 18:00</time> <span>PEDROZ</span></li>
@@ -1219,7 +1296,12 @@
       <li id="set-esc-san-pacho-d2"><time datetime="2026-10-31T23:00">23:00 – 00:30</time> <span>San Pacho</span></li>
       <li id="set-esc-omnom-d2"><time datetime="2026-11-01T00:30">00:30 – 02:00</time> <span>OMNOM</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Warehouse</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-chrysalis-d2"><time datetime="2026-10-31T16:00">16:00 – 17:15</time> <span>Chrysalis</span></li>
       <li id="set-esc-alex-chapman-b2b-zoe-gitter-d2"><time datetime="2026-10-31T17:15">17:15 – 18:45</time> <span>Alex Chapman B2B Zoe Gitter</span></li>
@@ -1230,7 +1312,12 @@
       <li id="set-esc-malugi-d2"><time datetime="2026-10-31T23:30">23:30 – 00:40</time> <span>MALUGI</span></li>
       <li id="set-esc-malugi-presents-matteo-and-friends-b2b-d2"><time datetime="2026-11-01T00:40">00:40 – 01:40</time> <span>MALUGI presents Matteo &amp; Friends B2B</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sewer District</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-acyan-d2"><time datetime="2026-10-31T16:00">16:00 – 16:40</time> <span>Acyan</span></li>
       <li id="set-esc-ero808-d2"><time datetime="2026-10-31T16:40">16:40 – 17:40</time> <span>ero808</span></li>
@@ -1244,7 +1331,12 @@
       <li id="set-esc-ja-rule-d2"><time datetime="2026-11-01T00:15">00:15 – 00:45</time> <span>Ja Rule</span></li>
       <li id="set-esc-dabin-d2"><time datetime="2026-11-01T00:50">00:50 – 02:00</time> <span>Dabin</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Cage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-jsmn-d2"><time datetime="2026-10-31T16:00">16:00 – 17:15</time> <span>JSMN</span></li>
       <li id="set-esc-yanamaste-d2"><time datetime="2026-10-31T17:15">17:15 – 18:30</time> <span>Yanamaste</span></li>
@@ -1254,7 +1346,12 @@
       <li id="set-esc-indira-paganotto-d2"><time datetime="2026-10-31T23:00">23:00 – 00:30</time> <span>Indira Paganotto</span></li>
       <li id="set-esc-999999999-d2"><time datetime="2026-11-01T00:30">00:30 – 02:00</time> <span>999999999</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Danse Macabre</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-unscheduled-landopolo"><time datetime="2026-10-31T16:00">16:00 – 17:00</time> <span>Landopolo</span></li>
       <li id="set-esc-unscheduled-coe"><time datetime="2026-10-31T17:00">17:00 – 18:00</time> <span>$coe</span></li>
@@ -1267,7 +1364,12 @@
       <li id="set-esc-unscheduled-marie-nyx"><time datetime="2026-11-01T00:00">00:00 – 01:00</time> <span>Marie Nyx</span></li>
       <li id="set-esc-unscheduled-tykni"><time datetime="2026-11-01T01:00">01:00 – 02:00</time> <span>TYKNI</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatbox Art Car</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-esc-killmatter-d2"><time datetime="2026-10-31T16:00">16:00 – 17:00</time> <span>KILLMATTER</span></li>
       <li id="set-esc-craymak-d2"><time datetime="2026-10-31T17:00">17:00 – 18:30</time> <span>CRaymak</span></li>
@@ -1277,6 +1379,8 @@
       <li id="set-esc-fvlako-d2"><time datetime="2026-10-31T23:00">23:00 – 00:30</time> <span>FVLAKO</span></li>
       <li id="set-esc-juos-d2"><time datetime="2026-11-01T00:30">00:30 – 02:00</time> <span>Juos</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1293,20 +1397,20 @@
       <li><span class="act">Alex Chapman B2B Zoe Gitter</span> <span class="slots"><a href="/artists/alex-chapman/">Alex Chapman</a>, <a href="/artists/zoe-gitter/">Zoe Gitter</a></span> <span class="slots">Sat, Oct 31 · The Warehouse · <a href="#set-esc-alex-chapman-b2b-zoe-gitter-d2">17:15</a></span></li>
       <li><a class="act" href="/artists/all-rise/">All Rise</a> <span class="slots">Fri, Oct 30 · Danse Macabre · <a href="#set-esc-unscheduled-all-rise">19:00</a></span></li>
       <li><a class="act" href="/artists/all-the-reason/">All The Reason</a> <span class="slots">Fri, Oct 30 · Sewer District · <a href="#set-esc-all-the-reason-d1">16:00</a></span></li>
-      <li><a class="act" href="/artists/alok/">Alok</a> <span class="slots">Sat, Oct 31 · The Big Top · <a href="#set-esc-alok-d2">21:00</a></span></li>
-      <li><span class="act">Andruss B2B Juos</span> <span class="slots"><a href="/artists/andruss/">Andruss</a>, <a href="/artists/juos/">Juos</a></span> <span class="slots">Sat, Oct 31 · Feeding Grounds · <a href="#set-esc-andruss-b2b-juos-d2">19:00</a></span></li>
-      <li><a class="act" href="/artists/anime-no-boundaries/">AniMe - No Boundaries</a> <span class="slots">Fri, Oct 30 · Feeding Grounds · <a href="#set-esc-anime-no-boundaries-d1">21:00</a></span></li>
-      <li><a class="act" href="/artists/avalon-emerson/">Avalon Emerson</a> <span class="slots">Sat, Oct 31 · The Warehouse · <a href="#set-esc-avalon-emerson-d2">21:10</a></span></li>
-      <li><a class="act" href="/artists/azyr/">Azyr</a> <span class="slots">Fri, Oct 30 · The Warehouse · <a href="#set-esc-azyr-d1">21:15</a></span></li>
-      <li><a class="act" href="/artists/b2/">B2</a> <span class="slots">Fri, Oct 30 · Danse Macabre · <a href="#set-esc-b2-d1">23:00</a></span></li>
-      <li><a class="act" href="/artists/benni-ola/">Benni Ola</a> <span class="slots">Fri, Oct 30 · Beatbox Art Car · <a href="#set-esc-benni-ola-d1">19:00</a></span></li>
-      <li><a class="act" href="/artists/benny-benassi/">Benny Benassi</a> <span class="slots">Fri, Oct 30 · The Big Top · <a href="#set-esc-benny-benassi-d1">21:00</a></span></li>
-      <li><span class="act">Bou</span> <span class="slots">Sat, Oct 31 · Sewer District · <a href="#set-esc-bou-d2">19:40</a></span></li>
-      <li><a class="act" href="/artists/cascada/">Cascada</a> <span class="slots">Fri, Oct 30 · The Big Top · <a href="#set-esc-cascada-d1">18:30</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 116 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/alok/">Alok</a> <span class="slots">Sat, Oct 31 · The Big Top · <a href="#set-esc-alok-d2">21:00</a></span></li>
+        <li><span class="act">Andruss B2B Juos</span> <span class="slots"><a href="/artists/andruss/">Andruss</a>, <a href="/artists/juos/">Juos</a></span> <span class="slots">Sat, Oct 31 · Feeding Grounds · <a href="#set-esc-andruss-b2b-juos-d2">19:00</a></span></li>
+        <li><a class="act" href="/artists/anime-no-boundaries/">AniMe - No Boundaries</a> <span class="slots">Fri, Oct 30 · Feeding Grounds · <a href="#set-esc-anime-no-boundaries-d1">21:00</a></span></li>
+        <li><a class="act" href="/artists/avalon-emerson/">Avalon Emerson</a> <span class="slots">Sat, Oct 31 · The Warehouse · <a href="#set-esc-avalon-emerson-d2">21:10</a></span></li>
+        <li><a class="act" href="/artists/azyr/">Azyr</a> <span class="slots">Fri, Oct 30 · The Warehouse · <a href="#set-esc-azyr-d1">21:15</a></span></li>
+        <li><a class="act" href="/artists/b2/">B2</a> <span class="slots">Fri, Oct 30 · Danse Macabre · <a href="#set-esc-b2-d1">23:00</a></span></li>
+        <li><a class="act" href="/artists/benni-ola/">Benni Ola</a> <span class="slots">Fri, Oct 30 · Beatbox Art Car · <a href="#set-esc-benni-ola-d1">19:00</a></span></li>
+        <li><a class="act" href="/artists/benny-benassi/">Benny Benassi</a> <span class="slots">Fri, Oct 30 · The Big Top · <a href="#set-esc-benny-benassi-d1">21:00</a></span></li>
+        <li><span class="act">Bou</span> <span class="slots">Sat, Oct 31 · Sewer District · <a href="#set-esc-bou-d2">19:40</a></span></li>
+        <li><a class="act" href="/artists/cascada/">Cascada</a> <span class="slots">Fri, Oct 30 · The Big Top · <a href="#set-esc-cascada-d1">18:30</a></span></li>
         <li><a class="act" href="/artists/cat-and-maomi/">Cat &amp; Maomi</a> <span class="slots">Sat, Oct 31 · Feeding Grounds · <a href="#set-esc-cat-and-maomi-d2">16:00</a>; Sat, Oct 31 · Beatbox Art Car · <a href="#set-esc-cat-and-maomi-d2-s2">21:30</a></span></li>
         <li><a class="act" href="/artists/cera-khin/">Cera Khin</a> <span class="slots">Fri, Oct 30 · The Warehouse · <a href="#set-esc-cera-khin-d1">19:50</a></span></li>
         <li><a class="act" href="/artists/champion/">Champion</a> <span class="slots">Sat, Oct 31 · The Warehouse · <a href="#set-esc-champion-d2">20:00</a></span></li>
@@ -1414,6 +1518,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/eric-prydz/">Eric Prydz</a><span class="yrs">7 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2019, 2021, 2022"><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/benny-benassi/">Benny Benassi</a><span class="yrs">5 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2014, 2015, 2016, 2021"><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/dubfire/">Dubfire</a><span class="yrs">5 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2015, 2018, 2019"><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/angerfist/">Angerfist</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2024, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/dj-isaac/">DJ Isaac</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2021, 2023, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/dj-snake/">DJ Snake</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2021, 2023, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i></span></li>
@@ -1421,6 +1529,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/kshmr/">Kshmr</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2018, 2021, 2025"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/nicole-moudaber/">Nicole Moudaber</a><span class="yrs">4 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2019, 2021, 2025"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1431,10 +1540,15 @@
       <li><strong>Feeding Grounds</strong> · Giant creepy crawlers, waiting in the dark<br><span class="counts">Fri, Oct 30: 10 · Sat, Oct 31: 8</span></li>
       <li><strong>The Warehouse</strong> · The last curtain call — where the show ends and the spirits remain<br><span class="counts">Fri, Oct 30: 7 · Sat, Oct 31: 8</span></li>
       <li><strong>Sewer District</strong> · Dystopian lockdown · subliminal minimalism and live art<br><span class="counts">Fri, Oct 30: 10 · Sat, Oct 31: 11</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 3 stages</summary>
+    <ul class="stagelist">
       <li><strong>The Cage</strong> · Realm of hellfire — fire-breathers, metal-benders and welders<br><span class="counts">Fri, Oct 30: 6 · Sat, Oct 31: 7</span></li>
       <li><strong>Danse Macabre</strong> · On the official 2026 set times<br><span class="counts">Fri, Oct 30: 10 · Sat, Oct 31: 10</span></li>
       <li><strong>Beatbox Art Car</strong> · Art car · on the official 2026 set times<br><span class="counts">Fri, Oct 30: 6 · Sat, Oct 31: 7</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -1508,6 +1622,10 @@
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#6366f1"><a href="/f/dreamstate-socal-2026/">Dreamstate SoCal 2026</a><span>Nov 20–21, 2026</span><span>Queen Mary Waterfront</span></li>
       <li style="--c:#e85d2e"><a href="/f/acl-2026/">Austin City Limits 2026</a><span>Oct 2–4 &amp; 9–11, 2026</span><span>Zilker Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
       <li style="--c:#2C4096"><a href="/f/portola-2026/">Portola 2026</a><span>Sep 26–27, 2026</span><span>Pier 80</span></li>
       <li style="--c:#a855f7"><a href="/f/nocturnal-wonderland-2026/">Nocturnal Wonderland 2026</a><span>Sep 19–20, 2026</span><span>Glen Helen Regional Park</span></li>
@@ -1522,6 +1640,7 @@
       <li style="--c:#d946ef"><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a><span>Dec 30–31, 2026</span><span>Colorado Convention Center</span></li>
       <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1540,6 +1659,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

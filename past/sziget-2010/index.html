@@ -40,15 +40,33 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
 <link rel="stylesheet" href="/night.css">
@@ -213,14 +231,28 @@
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Sziget 2010 set times</h2>
     <p class="note">146 sets on 5 stages. All times local (Budapest time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Monday, August 9</h3>
+    <span class="n">2 sets</span>
+    </summary>
     <h4>Main Stage</h4>
     <ul class="sets">
       <li><time datetime="2010-08-09T19:00">19:00</time><span><a href="/artists/esti-kornel/">Esti Kornél</a><span class="also">Also here 2017–2019, 2026</span></span></li>
       <li><time datetime="2010-08-09T20:00">20:00</time><span><a href="/artists/kispal-es-a-borz/">Kispál és a Borz</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Tuesday, August 10</h3>
+    <span class="n">6 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-10T15:00">15:00</time><span><a href="/artists/ladanybene-27/">Ladánybene 27</a><span class="also">Also here 2012, 2015, 2018</span></span></li>
       <li><time datetime="2010-08-10T16:30">16:30</time><span><a href="/artists/the-aggrolites/">The Aggrolites</a></span></li>
@@ -228,12 +260,27 @@
       <li><time datetime="2010-08-10T19:45">19:45</time><span><a href="/artists/the-wailers/">The Wailers</a></span></li>
       <li><time datetime="2010-08-10T21:30">21:30</time><span>UB40</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>World Music Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-10T18:00">18:00</time><span>In Memoriam: Tamás Cseh</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Wednesday, August 11</h3>
+    <span class="n">28 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-11T15:00">15:00</time><span>Gwar (US)</span></li>
       <li><time datetime="2010-08-11T16:30">16:30</time><span>The Toy Dolls (UK)</span></li>
@@ -241,14 +288,24 @@
       <li><time datetime="2010-08-11T19:45">19:45</time><span>The Hives (S)</span></li>
       <li><time datetime="2010-08-11T21:30">21:30</time><span>Madness (UK)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>World Music Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-11T17:00">17:00</time><span>Cankisou (CZ)</span></li>
       <li><time datetime="2010-08-11T18:15">18:15</time><span>Csík Zenekar (H)</span></li>
       <li><time datetime="2010-08-11T19:45">19:45</time><span>Amparo Sanchez (E)</span></li>
       <li><time datetime="2010-08-11T21:30">21:30</time><span>Orquesta Buena Vista Social Club® és Omara Portuondo (CUB)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MTV Headbangers Ball Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-11T15:00">15:00</time><span>The Grenma</span></li>
       <li><time datetime="2010-08-11T16:30">16:30</time><span>ManGod.Inc</span></li>
@@ -258,7 +315,12 @@
       <li><time datetime="2010-08-11T23:10">23:10</time><span><a href="/artists/road/">Road</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-08-11T00:40">00:40</time><span>Insane</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A38-wan2 stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-11T17:00">17:00</time><span>The Picturebooks (D)</span></li>
       <li><time datetime="2010-08-11T18:40">18:40</time><span>Inspector Cluzo (FR)</span></li>
@@ -267,7 +329,12 @@
       <li><time datetime="2010-08-11T23:30">23:30</time><span>Bad Religion (USA)</span></li>
       <li><time datetime="2010-08-11T01:30">01:30</time><span>Alvin és a mókusok<span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Party Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-11T19:30">19:30</time><span>DJ Shadow (USA )</span></li>
       <li><time datetime="2010-08-11T22:00">22:00</time><span>Pole Position</span></li>
@@ -276,8 +343,18 @@
       <li><time datetime="2010-08-11T01:30">01:30</time><span>Sander van Doorn (NL)</span></li>
       <li><time datetime="2010-08-11T03:30">03:30</time><span>Kühl</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Thursday, August 12</h3>
+    <span class="n">27 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-12T15:00">15:00</time><span>K.I.Z. (D)</span></li>
       <li><time datetime="2010-08-12T16:30">16:30</time><span>Young Punx (UK)</span></li>
@@ -285,14 +362,24 @@
       <li><time datetime="2010-08-12T19:45">19:45</time><span>The Specials (UK)</span></li>
       <li><time datetime="2010-08-12T21:30">21:30</time><span>Faithless (UK)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>World Music Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-12T17:00">17:00</time><span>Kries (CRO)</span></li>
       <li><time datetime="2010-08-12T18:15">18:15</time><span>Besh o droM (H)</span></li>
       <li><time datetime="2010-08-12T19:45">19:45</time><span>Dirtmusic és Tamikrest (Mali, USA, AUS)</span></li>
       <li><time datetime="2010-08-12T21:30">21:30</time><span>Tony Allen (NIG)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MTV Headbangers Ball Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-12T15:00">15:00</time><span><a href="/artists/aws/">AWS</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2010-08-12T16:30">16:30</time><span>Drums are for Parades (B)</span></li>
@@ -302,7 +389,12 @@
       <li><time datetime="2010-08-12T23:10">23:10</time><span><a href="/artists/nevergreen/">Nevergreen</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-08-12T00:40">00:40</time><span>Rómeó Vérzik</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A38-wan2 stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-12T17:00">17:00</time><span>Foreign Beggars (UK)</span></li>
       <li><time datetime="2010-08-12T18:40">18:40</time><span>Black Box Revelation (B)</span></li>
@@ -311,7 +403,12 @@
       <li><time datetime="2010-08-12T23:30">23:30</time><span>Gorillaz Sound System (UK)</span></li>
       <li><time datetime="2010-08-12T01:30">01:30</time><span><a href="/artists/zagar/">Zagar</a><span class="also">Also here 2011, 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Party Arena</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-12T19:30">19:30</time><span>Simian Mobile Disco Live (UK)</span></li>
       <li><time datetime="2010-08-12T22:00">22:00</time><span>Junkie &amp; Hawky</span></li>
@@ -319,8 +416,18 @@
       <li><time datetime="2010-08-12T00:30">00:30</time><span>Boys Noize vs. Erol Alkan (D)</span></li>
       <li><time datetime="2010-08-12T03:30">03:30</time><span><a href="/artists/coyote/">Coyote</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Friday, August 13</h3>
+    <span class="n">28 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-13T15:00">15:00</time><span>Lyapis Trubetskoy (BY)</span></li>
       <li><time datetime="2010-08-13T16:30">16:30</time><span>Papa Roach (USA)</span></li>
@@ -328,14 +435,24 @@
       <li><time datetime="2010-08-13T19:45">19:45</time><span>Mika (UK)</span></li>
       <li><time datetime="2010-08-13T21:30">21:30</time><span>Thirty Seconds to Mars (USA)<span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>World Music Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-13T17:00">17:00</time><span>Daniel Kahn &amp; The Painted Bird (USA)</span></li>
       <li><time datetime="2010-08-13T18:15">18:15</time><span>Söndörgő + Ferus Mustafov (H, MAC)</span></li>
       <li><time datetime="2010-08-13T19:45">19:45</time><span>Rotfront (D, H, UKR)</span></li>
       <li><time datetime="2010-08-13T21:30">21:30</time><span>Oi Va Voi (UK)<span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MTV Headbangers Ball Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-13T15:00">15:00</time><span>Room Of The Mad Robots</span></li>
       <li><time datetime="2010-08-13T16:30">16:30</time><span>Overdrive (SRB)</span></li>
@@ -345,7 +462,12 @@
       <li><time datetime="2010-08-13T23:10">23:10</time><span><a href="/artists/dalriada/">Dalriada</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-08-13T00:40">00:40</time><span>Antitela (UKR)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A38-wan2 stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-13T17:00">17:00</time><span>Déja vu Revue</span></li>
       <li><time datetime="2010-08-13T18:40">18:40</time><span>zZz (NL)</span></li>
@@ -354,7 +476,12 @@
       <li><time datetime="2010-08-13T23:30">23:30</time><span>Charlie Winston (UK)</span></li>
       <li><time datetime="2010-08-13T01:30">01:30</time><span>Erik Sumo Band feat. Kiss Erzsi</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Party Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-13T19:30">19:30</time><span>Gotan Project (F)<span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-08-13T22:00">22:00</time><span>Collins &amp; Behnam</span></li>
@@ -363,8 +490,18 @@
       <li><time datetime="2010-08-13T03:00">03:00</time><span>Joel Mull (S)</span></li>
       <li><time datetime="2010-08-13T04:30">04:30</time><span><a href="/artists/hot-x/">Hot X</a><span class="also">Also here 2012, 2017–2019, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-6">Saturday, August 14</h3>
+    <span class="n">28 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-14T15:00">15:00</time><span>Vodafone Havervagy Tánc</span></li>
       <li><time datetime="2010-08-14T15:30">15:30</time><span>Subsonica (I)</span></li>
@@ -372,14 +509,24 @@
       <li><time datetime="2010-08-14T18:45">18:45</time><span>Tankcsapda (H)</span></li>
       <li><time datetime="2010-08-14T21:00">21:00</time><span>Iron Maiden (UK)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>World Music Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-14T17:00">17:00</time><span>Jaune Toujours (B)</span></li>
       <li><time datetime="2010-08-14T18:15">18:15</time><span>György Ferenczi &amp; Rackajam &amp; Guests</span></li>
       <li><time datetime="2010-08-14T19:45">19:45</time><span>Rupa &amp; the April Fishes (USA)</span></li>
       <li><time datetime="2010-08-14T21:30">21:30</time><span>Los De Abajo (MEX)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MTV Headbangers Ball Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-14T15:00">15:00</time><span>Holtidő</span></li>
       <li><time datetime="2010-08-14T16:15">16:15</time><span>Zorall</span></li>
@@ -389,7 +536,12 @@
       <li><time datetime="2010-08-14T23:10">23:10</time><span>Kamelot (USA)</span></li>
       <li><time datetime="2010-08-14T00:40">00:40</time><span>Kalapács</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A38-wan2 stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-14T17:00">17:00</time><span>Carbovaris</span></li>
       <li><time datetime="2010-08-14T18:40">18:40</time><span>Wildbirds &amp; Peacedrums (S)</span></li>
@@ -398,7 +550,12 @@
       <li><time datetime="2010-08-14T23:30">23:30</time><span>Nina Hagen (D)</span></li>
       <li><time datetime="2010-08-14T01:30">01:30</time><span>VHK</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Party Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-14T19:30">19:30</time><span>Calvin Harris (UK)</span></li>
       <li><time datetime="2010-08-14T22:00">22:00</time><span>Karányi</span></li>
@@ -407,22 +564,42 @@
       <li><time datetime="2010-08-14T02:30">02:30</time><span>Danger</span></li>
       <li><time datetime="2010-08-14T04:00">04:00</time><span><a href="/artists/sikztah/">Sikztah</a><span class="also">Also here 2012, 2014, 2017, 2019, 2026</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-7">Sunday, August 15</h3>
+    <span class="n">27 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-15T16:30">16:30</time><span>Danko Jones (CAN)</span></li>
       <li><time datetime="2010-08-15T18:00">18:00</time><span>Billy Talent (CAN)</span></li>
       <li><time datetime="2010-08-15T19:45">19:45</time><span>Kasabian (UK)<span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-08-15T21:30">21:30</time><span>Muse (UK)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>World Music Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-15T17:00">17:00</time><span>Mahala Rai Banda (ROM)</span></li>
       <li><time datetime="2010-08-15T18:15">18:15</time><span>Parno Graszt (H)</span></li>
       <li><time datetime="2010-08-15T19:45">19:45</time><span>O8OO1 (E)</span></li>
       <li><time datetime="2010-08-15T21:30">21:30</time><span>Shantel &amp; Bucovina Club Orkestar (D)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>MTV Headbangers Ball Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-15T15:00">15:00</time><span>Green Path</span></li>
       <li><time datetime="2010-08-15T16:30">16:30</time><span>Neck Sprain</span></li>
@@ -432,7 +609,12 @@
       <li><time datetime="2010-08-15T23:10">23:10</time><span><a href="/artists/superbutt/">Superbutt</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2010-08-15T00:40">00:40</time><span>Watch My Dying</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>A38-wan2 stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-15T17:00">17:00</time><span>Skip The Use (F)</span></li>
       <li><time datetime="2010-08-15T18:40">18:40</time><span>Madensuyu (B)</span></li>
@@ -441,7 +623,12 @@
       <li><time datetime="2010-08-15T23:30">23:30</time><span>Major Lazer (JAM)</span></li>
       <li><time datetime="2010-08-15T01:30">01:30</time><span>Kees van Hondt &amp; friends (NL) Feest / Mulatsag / Fest<span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Party Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2010-08-15T19:30">19:30</time><span>Die Antwoord (ZA)</span></li>
       <li><time datetime="2010-08-15T22:00">22:00</time><span>Soneec</span></li>
@@ -450,6 +637,8 @@
       <li><time datetime="2010-08-15T01:30">01:30</time><span><a href="/artists/timo-maas/">Timo Maas</a></span></li>
       <li><time datetime="2010-08-15T03:30">03:30</time><span><a href="/artists/slam-jr/">Slam Jr.</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Sziget 2010 lineup</h2>
@@ -467,6 +656,10 @@
       <li>Billy Talent (CAN)</li>
       <li>Bin Jip<span class="also">Also here 2016</span></li>
       <li>Black Box Revelation (B)</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 134 acts</summary>
+    <ul class="acts">
       <li>Blind Myself</li>
       <li>Boys Noize vs. Erol Alkan (D)</li>
       <li>C-Mon &amp; Kypski (NL)</li>
@@ -602,18 +795,19 @@
       <li>Zorall</li>
       <li>zZz (NL)</li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2010 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Sziget in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/hot-x/">Hot X</a> <span class="note">7 years: 2010, 2012, 2017, 2018, 2019, 2023, 2025</span></li>
+      <li><a href="/artists/hot-x/">Hot X</a> <span class="note">7 years: 2010, 2012, 2017–2019, 2023, 2025</span></li>
       <li><a href="/artists/sikztah/">Sikztah</a> <span class="note">6 years: 2010, 2012, 2014, 2017, 2019, 2026</span></li>
-      <li><a href="/artists/esti-kornel/">Esti Kornél</a> <span class="note">5 years: 2010, 2017, 2018, 2019, 2026</span></li>
+      <li><a href="/artists/esti-kornel/">Esti Kornél</a> <span class="note">5 years: 2010, 2017–2019, 2026</span></li>
       <li><a href="/artists/ladanybene-27/">Ladánybene 27</a> <span class="note">4 years: 2010, 2012, 2015, 2018</span></li>
-      <li><a href="/artists/subscribe/">Subscribe</a> <span class="note">4 years: 2010, 2011, 2012, 2015</span></li>
-      <li><a href="/artists/kowalsky-meg-a-vega/">Kowalsky meg a Vega</a> <span class="note">3 years: 2010, 2011, 2012</span></li>
-      <li><a href="/artists/zagar/">Zagar</a> <span class="note">3 years: 2010, 2011, 2012</span></li>
+      <li><a href="/artists/subscribe/">Subscribe</a> <span class="note">4 years: 2010–2012, 2015</span></li>
+      <li><a href="/artists/kowalsky-meg-a-vega/">Kowalsky meg a Vega</a> <span class="note">3 years: 2010–2012</span></li>
+      <li><a href="/artists/zagar/">Zagar</a> <span class="note">3 years: 2010–2012</span></li>
       <li>Alvin és a mókusok <span class="note">2 years: 2010, 2012</span></li>
       <li><a href="/artists/aws/">AWS</a> <span class="note">2 years: 2010, 2026</span></li>
       <li>Bin Jip <span class="note">2 years: 2010, 2016</span></li>
@@ -658,6 +852,26 @@
 </div>
 </main>
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

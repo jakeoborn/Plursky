@@ -288,9 +288,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -1661,11 +1679,16 @@
       <dd>Yes. The full EDC Las Vegas 2026 schedule is on this page, day by day and stage by stage, gathered from community sources.</dd>
       <dt>Who is playing EDC Las Vegas 2026?</dt>
       <dd>241 acts are announced for EDC Las Vegas 2026, and every one of them is listed on this page.</dd>
+    </dl>
+    <details class="more">
+    <summary>2 more answers</summary>
+    <dl class="answers">
       <dt>How many stages does EDC Las Vegas 2026 have?</dt>
       <dd>EDC Las Vegas 2026 has 9 stages at Las Vegas Motor Speedway, each one listed on this page.</dd>
       <dt>Is there a map for EDC Las Vegas 2026?</dt>
       <dd>Yes. This page links the official EDC Las Vegas 2026 map on the festival&#39;s own site.</dd>
     </dl>
+    </details>
   </section>
   <section id="watch" class="watch" aria-labelledby="watch-h">
     <h2 id="watch-h">Watch &amp; listen</h2>
@@ -1733,8 +1756,17 @@
     <h2 id="schedule-h">EDC Las Vegas 2026 schedule &amp; set times</h2>
     <p class="note">Set times gathered from community sources. Plursky shows the official schedule once it has one. All times local (PDT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/edc-lv-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/edc-lv-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-05-15" open>
+    <summary>
     <h3>Friday, May 15</h3>
+    <span class="n">82 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-k1"><time datetime="2026-05-15T19:00">19:00 – 20:00</time> <span>Laidback Luke b2b Chuckie</span></li>
       <li id="set-k2"><time datetime="2026-05-15T20:00">20:00 – 21:00</time> <span>Korolova</span></li>
@@ -1746,7 +1778,12 @@
       <li id="set-k8"><time datetime="2026-05-16T03:01">03:01 – 04:11</time> <span>Porter Robinson (DJ Set)</span></li>
       <li id="set-k9"><time datetime="2026-05-16T04:14">04:14 – 05:29</time> <span>Charlotte de Witte</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quantum Valley</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-q1"><time datetime="2026-05-15T19:00">19:00 – 20:00</time> <span>Sarah de Warren</span></li>
       <li id="set-q2"><time datetime="2026-05-15T20:00">20:00 – 21:00</time> <span>Matty Ralph</span></li>
@@ -1759,7 +1796,12 @@
       <li id="set-q9"><time datetime="2026-05-16T03:00">03:00 – 04:00</time> <span>Paul van Dyk</span></li>
       <li id="set-q10"><time datetime="2026-05-16T04:00">04:00 – 05:30</time> <span>Darren Porter</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Bionic Jungle</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-b2"><time datetime="2026-05-15T19:00">19:00 – 20:00</time> <span>Stacy Christine</span></li>
       <li id="set-b3"><time datetime="2026-05-15T20:00">20:00 – 21:30</time> <span>The Carry Nation</span></li>
@@ -1769,7 +1811,12 @@
       <li id="set-b7"><time datetime="2026-05-16T02:30">02:30 – 04:00</time> <span>Robert Hood</span></li>
       <li id="set-b8"><time datetime="2026-05-16T04:00">04:00 – 05:30</time> <span>Avalon Emerson</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-s1"><time datetime="2026-05-15T19:00">19:00 – 20:00</time> <span>Abana b2b Juliet Mendoza</span></li>
       <li id="set-s2"><time datetime="2026-05-15T20:00">20:00 – 21:00</time> <span>Slamm</span></li>
@@ -1781,7 +1828,12 @@
       <li id="set-s8"><time datetime="2026-05-16T03:15">03:15 – 04:30</time> <span>Obskür</span></li>
       <li id="set-s9"><time datetime="2026-05-16T04:30">04:30 – 05:30</time> <span>Toman</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cosmic Meadow</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-c2"><time datetime="2026-05-15T19:00">19:00 – 19:55</time> <span>Jackie Hollander</span></li>
       <li id="set-c3"><time datetime="2026-05-15T19:55">19:55 – 20:55</time> <span>Roddy Lima</span></li>
@@ -1793,7 +1845,12 @@
       <li id="set-c9"><time datetime="2026-05-16T02:47">02:47 – 04:02</time> <span>MPH</span></li>
       <li id="set-c10"><time datetime="2026-05-16T04:02">04:02 – 05:30</time> <span>San Pacho</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-n1"><time datetime="2026-05-15T19:00">19:00 – 20:30</time> <span>Anastazja</span></li>
       <li id="set-n2"><time datetime="2026-05-15T20:30">20:30 – 22:00</time> <span>Mestiza</span></li>
@@ -1803,7 +1860,12 @@
       <li id="set-n6"><time datetime="2026-05-16T02:30">02:30 – 04:00</time> <span>Joseph Capriati</span></li>
       <li id="set-n7"><time datetime="2026-05-16T04:00">04:00 – 05:30</time> <span>Eli Brown</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Wasteland</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-w1"><time datetime="2026-05-15T19:00">19:00 – 20:30</time> <span>Dømina</span></li>
       <li id="set-w2"><time datetime="2026-05-15T20:30">20:30 – 21:30</time> <span>Serafina</span></li>
@@ -1816,7 +1878,12 @@
       <li id="set-w9"><time datetime="2026-05-16T03:30">03:30 – 04:30</time> <span>Dyen</span></li>
       <li id="set-w10"><time datetime="2026-05-16T04:30">04:30 – 05:30</time> <span>Stan Christ</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Basspod</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-bp21"><time datetime="2026-05-15T19:00">19:00 – 19:50</time> <span>Riot</span></li>
       <li id="set-bp22"><time datetime="2026-05-15T19:50">19:50 – 20:40</time> <span>Heyz</span></li>
@@ -1830,7 +1897,12 @@
       <li id="set-bp30"><time datetime="2026-05-16T03:30">03:30 – 04:30</time> <span>Culture Shock</span></li>
       <li id="set-bp31"><time datetime="2026-05-16T04:30">04:30 – 05:30</time> <span>Cyclops</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-cg1"><time datetime="2026-05-15T19:00">19:00 – 20:00</time> <span>1991</span></li>
       <li id="set-cg2"><time datetime="2026-05-15T20:00">20:00 – 21:00</time> <span>Bou</span></li>
@@ -1843,8 +1915,18 @@
       <li id="set-cg9"><time datetime="2026-05-16T03:30">03:30 – 04:30</time> <span>Ray Volpe</span></li>
       <li id="set-cg10"><time datetime="2026-05-16T04:30">04:30 – 05:30</time> <span>Level Up</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-05-16">
+    <summary>
     <h3>Saturday, May 16</h3>
+    <span class="n">79 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-k10"><time datetime="2026-05-16T19:00">19:00 – 20:00</time> <span>AR/CO</span></li>
       <li id="set-k11"><time datetime="2026-05-16T20:00">20:00 – 21:00</time> <span>Hayla</span></li>
@@ -1856,7 +1938,12 @@
       <li id="set-k17"><time datetime="2026-05-17T03:01">03:01 – 04:11</time> <span>Kaskade</span></li>
       <li id="set-k18"><time datetime="2026-05-17T04:14">04:14 – 05:29</time> <span>Above &amp; Beyond (Sunrise Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quantum Valley</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-q11"><time datetime="2026-05-16T19:00">19:00 – 20:30</time> <span>Maria Healy</span></li>
       <li id="set-q12"><time datetime="2026-05-16T20:30">20:30 – 21:30</time> <span>Superstrings</span></li>
@@ -1869,7 +1956,12 @@
       <li id="set-q19"><time datetime="2026-05-17T03:30">03:30 – 04:30</time> <span>T78</span></li>
       <li id="set-q20"><time datetime="2026-05-17T04:30">04:30 – 05:30</time> <span>Thomas Schumacher</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Bionic Jungle</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-b9"><time datetime="2026-05-16T20:00">20:00 – 21:00</time> <span>Spray</span></li>
       <li id="set-b10"><time datetime="2026-05-16T21:00">21:00 – 22:30</time> <span>Bashkka b2b Sedef Adasi</span></li>
@@ -1880,7 +1972,12 @@
       <li id="set-b15"><time datetime="2026-05-17T03:30">03:30 – 04:30</time> <span>Baugruppe90</span></li>
       <li id="set-b16"><time datetime="2026-05-17T04:30">04:30 – 05:30</time> <span>Club Angel</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-s10"><time datetime="2026-05-16T19:00">19:00 – 20:00</time> <span>Slugg</span></li>
       <li id="set-s11"><time datetime="2026-05-16T21:00">21:00 – 22:00</time> <span>Discip</span></li>
@@ -1891,7 +1988,12 @@
       <li id="set-s16"><time datetime="2026-05-17T03:00">03:00 – 04:15</time> <span>HNTR</span></li>
       <li id="set-s17"><time datetime="2026-05-17T04:15">04:15 – 05:30</time> <span>Bolo (Sunrise Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cosmic Meadow</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-c11"><time datetime="2026-05-16T19:00">19:00 – 20:15</time> <span>Frost Children</span></li>
       <li id="set-c12"><time datetime="2026-05-16T20:15">20:15 – 21:25</time> <span>Hannah Laing</span></li>
@@ -1903,7 +2005,12 @@
       <li id="set-c18"><time datetime="2026-05-17T03:30">03:30 – 04:30</time> <span>Malugi</span></li>
       <li id="set-c19"><time datetime="2026-05-17T04:30">04:30 – 05:30</time> <span>DJ Gigola b2b MCR-T</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-n8"><time datetime="2026-05-16T19:00">19:00 – 20:30</time> <span>Mink</span></li>
       <li id="set-n9"><time datetime="2026-05-16T20:30">20:30 – 22:00</time> <span>Silvie Loto</span></li>
@@ -1912,7 +2019,12 @@
       <li id="set-n12"><time datetime="2026-05-17T01:30">01:30 – 03:30</time> <span>Prospa</span></li>
       <li id="set-n13"><time datetime="2026-05-17T03:30">03:30 – 05:30</time> <span>Josh Baker b2b Kettama b2b Prospa</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Wasteland</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-w11"><time datetime="2026-05-16T19:00">19:00 – 20:30</time> <span>Cutdwn</span></li>
       <li id="set-w12"><time datetime="2026-05-16T20:30">20:30 – 21:30</time> <span>Dead X</span></li>
@@ -1925,7 +2037,12 @@
       <li id="set-w19"><time datetime="2026-05-17T03:30">03:30 – 04:30</time> <span>Mish</span></li>
       <li id="set-w30"><time datetime="2026-05-17T04:30">04:30 – 05:30</time> <span>Alyssa Jolee</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Basspod</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-bp1"><time datetime="2026-05-16T19:00">19:00 – 19:50</time> <span>Fallen with MC Dino</span></li>
       <li id="set-bp2"><time datetime="2026-05-16T19:50">19:50 – 20:40</time> <span>Avello b2b Dennett</span></li>
@@ -1939,7 +2056,12 @@
       <li id="set-bp10"><time datetime="2026-05-17T03:30">03:30 – 04:30</time> <span>Hol!</span></li>
       <li id="set-bp11"><time datetime="2026-05-17T04:30">04:30 – 05:30</time> <span>Mary Droppinz</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-cg11"><time datetime="2026-05-16T19:00">19:00 – 20:00</time> <span>DJ Mandy</span></li>
       <li id="set-cg12"><time datetime="2026-05-16T20:00">20:00 – 21:15</time> <span>RØZ</span></li>
@@ -1950,8 +2072,18 @@
       <li id="set-cg17"><time datetime="2026-05-17T03:15">03:15 – 04:30</time> <span>Boys Noize</span></li>
       <li id="set-cg18"><time datetime="2026-05-17T04:30">04:30 – 05:30</time> <span>Lilly Palmer</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-05-17">
+    <summary>
     <h3>Sunday, May 17</h3>
+    <span class="n">80 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-k19"><time datetime="2026-05-17T19:00">19:00 – 20:00</time> <span>Trace</span></li>
       <li id="set-k20"><time datetime="2026-05-17T20:00">20:00 – 21:00</time> <span>Ship Wrek</span></li>
@@ -1963,7 +2095,12 @@
       <li id="set-k26"><time datetime="2026-05-18T03:01">03:01 – 04:11</time> <span>Cloonee</span></li>
       <li id="set-k27"><time datetime="2026-05-18T04:14">04:14 – 05:29</time> <span>Armin van Buuren (Sunrise Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Quantum Valley</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-q21"><time datetime="2026-05-17T19:00">19:00 – 20:00</time> <span>Warung</span></li>
       <li id="set-q22"><time datetime="2026-05-17T20:00">20:00 – 21:00</time> <span>Shingo Nakamura</span></li>
@@ -1976,7 +2113,12 @@
       <li id="set-q29"><time datetime="2026-05-18T03:30">03:30 – 04:30</time> <span>Innellea</span></li>
       <li id="set-q30"><time datetime="2026-05-18T04:30">04:30 – 05:30</time> <span>Kream</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Bionic Jungle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-b17"><time datetime="2026-05-17T19:00">19:00 – 20:30</time> <span>Alves</span></li>
       <li id="set-b18"><time datetime="2026-05-17T20:30">20:30 – 22:30</time> <span>Isabella</span></li>
@@ -1985,7 +2127,12 @@
       <li id="set-b21"><time datetime="2026-05-18T01:30">01:30 – 03:30</time> <span>DJ Tennis b2b Red Axes</span></li>
       <li id="set-b22"><time datetime="2026-05-18T03:30">03:30 – 05:30</time> <span>Beltran b2b Simas</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-s18"><time datetime="2026-05-17T19:00">19:00 – 20:00</time> <span>KLO</span></li>
       <li id="set-s19"><time datetime="2026-05-17T20:00">20:00 – 21:15</time> <span>Murphy&#39;s Law</span></li>
@@ -1997,7 +2144,12 @@
       <li id="set-s25"><time datetime="2026-05-18T03:30">03:30 – 04:30</time> <span>Morgan Seatree</span></li>
       <li id="set-s26"><time datetime="2026-05-18T04:30">04:30 – 05:30</time> <span>Lu.Re</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Cosmic Meadow</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-c20"><time datetime="2026-05-17T19:00">19:00 – 20:00</time> <span>Gravagerz</span></li>
       <li id="set-c21"><time datetime="2026-05-17T20:00">20:00 – 21:00</time> <span>Nostalgix</span></li>
@@ -2010,7 +2162,12 @@
       <li id="set-c28"><time datetime="2026-05-18T03:20">03:20 – 04:30</time> <span>Black Tiger Sex Machine</span></li>
       <li id="set-c29"><time datetime="2026-05-18T04:30">04:30 – 05:30</time> <span>Nico Moreno b2b Holy Priest</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-n14"><time datetime="2026-05-17T19:00">19:00 – 20:15</time> <span>Bad Beat</span></li>
       <li id="set-n21"><time datetime="2026-05-17T20:15">20:15 – 21:30</time> <span>Frankie Bones</span></li>
@@ -2021,7 +2178,12 @@
       <li id="set-n18"><time datetime="2026-05-18T02:50">02:50 – 04:10</time> <span>Ki/Ki</span></li>
       <li id="set-n19"><time datetime="2026-05-18T04:10">04:10 – 05:30</time> <span>Klangkuenstler</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Wasteland</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-w20"><time datetime="2026-05-17T19:00">19:00 – 20:30</time> <span>Sihk</span></li>
       <li id="set-w21"><time datetime="2026-05-17T20:30">20:30 – 21:30</time> <span>Clawz</span></li>
@@ -2034,7 +2196,12 @@
       <li id="set-w28"><time datetime="2026-05-18T03:30">03:30 – 04:30</time> <span>Warface</span></li>
       <li id="set-w29"><time datetime="2026-05-18T04:30">04:30 – 05:30</time> <span>Madgrrl b2b Vessel</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Basspod</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-bp12"><time datetime="2026-05-17T19:00">19:00 – 19:50</time> <span>Nightstalker with MC Dino</span></li>
       <li id="set-bp13"><time datetime="2026-05-17T19:50">19:50 – 20:40</time> <span>Sippy</span></li>
@@ -2048,7 +2215,12 @@
       <li id="set-bp20"><time datetime="2026-05-18T03:30">03:30 – 04:30</time> <span>Boogie T b2b Distinct Motive</span></li>
       <li id="set-bp33"><time datetime="2026-05-18T04:30">04:30 – 05:30</time> <span>Æon:Mode (Sunrise Set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-cg19"><time datetime="2026-05-17T19:00">19:00 – 20:30</time> <span>Linska</span></li>
       <li id="set-cg20"><time datetime="2026-05-17T20:30">20:30 – 22:00</time> <span>ANNA</span></li>
@@ -2058,6 +2230,8 @@
       <li id="set-cg24"><time datetime="2026-05-18T02:30">02:30 – 04:00</time> <span>Vintage Culture</span></li>
       <li id="set-cg25"><time datetime="2026-05-18T04:00">04:00 – 05:30</time> <span>Kevin de Vries</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -2074,20 +2248,20 @@
       <li><a class="act" href="/artists/adriatique/">Adriatique</a> <span class="slots">Fri, May 15 · Neon Garden · <a href="#set-n5">01:00</a></span></li>
       <li><a class="act" href="/artists/adventure-club/">Adventure Club (Throwback Set)</a> <span class="slots">Fri, May 15 · Basspod · <a href="#set-bp29">02:30</a></span></li>
       <li><a class="act" href="/artists/aeon-mode/">Æon:Mode (Sunrise Set)</a> <span class="slots">Sun, May 17 · Basspod · <a href="#set-bp33">04:30</a></span></li>
-      <li><span class="act">Ahee b2b Liquid Stranger</span> <span class="slots"><a href="/artists/ahee/">Ahee</a>, <a href="/artists/liquid-stranger/">Liquid Stranger</a></span> <span class="slots">Sun, May 17 · Basspod · <a href="#set-bp18">01:30</a></span></li>
-      <li><a class="act" href="/artists/ahmed-spins/">Ahmed Spins</a> <span class="slots">Sat, May 16 · Neon Garden · <a href="#set-n10">22:00</a></span></li>
-      <li><a class="act" href="/artists/alison-wonderland/">Alison Wonderland</a> <span class="slots">Sun, May 17 · Cosmic Meadow · <a href="#set-c25">00:05</a></span></li>
-      <li><a class="act" href="/artists/alves/">Alves</a> <span class="slots">Sun, May 17 · Bionic Jungle · <a href="#set-b17">19:00</a></span></li>
-      <li><a class="act" href="/artists/alyssa-jolee/">Alyssa Jolee</a> <span class="slots">Sat, May 16 · Wasteland · <a href="#set-w30">04:30</a></span></li>
-      <li><a class="act" href="/artists/anastazja/">Anastazja</a> <span class="slots">Fri, May 15 · Neon Garden · <a href="#set-n1">19:00</a></span></li>
-      <li><a class="act" href="/artists/andrew-rayel/">Andrew Rayel</a> <span class="slots">Sat, May 16 · Quantum Valley · <a href="#set-q15">23:30</a></span></li>
-      <li><a class="act" href="/artists/anna/">ANNA</a> <span class="slots">Sun, May 17 · Circuit Grounds · <a href="#set-cg20">20:30</a></span></li>
-      <li><a class="act" href="/artists/ar-co/">AR/CO</a> <span class="slots">Sat, May 16 · Kinetic Field · <a href="#set-k10">19:00</a></span></li>
-      <li><a class="act" href="/artists/argy/">Argy</a> <span class="slots">Fri, May 15 · Kinetic Field · <a href="#set-k3">21:00</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 241 acts</summary>
       <ul class="lineup">
+        <li><span class="act">Ahee b2b Liquid Stranger</span> <span class="slots"><a href="/artists/ahee/">Ahee</a>, <a href="/artists/liquid-stranger/">Liquid Stranger</a></span> <span class="slots">Sun, May 17 · Basspod · <a href="#set-bp18">01:30</a></span></li>
+        <li><a class="act" href="/artists/ahmed-spins/">Ahmed Spins</a> <span class="slots">Sat, May 16 · Neon Garden · <a href="#set-n10">22:00</a></span></li>
+        <li><a class="act" href="/artists/alison-wonderland/">Alison Wonderland</a> <span class="slots">Sun, May 17 · Cosmic Meadow · <a href="#set-c25">00:05</a></span></li>
+        <li><a class="act" href="/artists/alves/">Alves</a> <span class="slots">Sun, May 17 · Bionic Jungle · <a href="#set-b17">19:00</a></span></li>
+        <li><a class="act" href="/artists/alyssa-jolee/">Alyssa Jolee</a> <span class="slots">Sat, May 16 · Wasteland · <a href="#set-w30">04:30</a></span></li>
+        <li><a class="act" href="/artists/anastazja/">Anastazja</a> <span class="slots">Fri, May 15 · Neon Garden · <a href="#set-n1">19:00</a></span></li>
+        <li><a class="act" href="/artists/andrew-rayel/">Andrew Rayel</a> <span class="slots">Sat, May 16 · Quantum Valley · <a href="#set-q15">23:30</a></span></li>
+        <li><a class="act" href="/artists/anna/">ANNA</a> <span class="slots">Sun, May 17 · Circuit Grounds · <a href="#set-cg20">20:30</a></span></li>
+        <li><a class="act" href="/artists/ar-co/">AR/CO</a> <span class="slots">Sat, May 16 · Kinetic Field · <a href="#set-k10">19:00</a></span></li>
+        <li><a class="act" href="/artists/argy/">Argy</a> <span class="slots">Fri, May 15 · Kinetic Field · <a href="#set-k3">21:00</a></span></li>
         <li><a class="act" href="/artists/armin-van-buuren/">Armin van Buuren (Sunrise Set)</a> <span class="slots">Sun, May 17 · Kinetic Field · <a href="#set-k27">04:14</a></span></li>
         <li><a class="act" href="/artists/astrix/">Astrix</a> <span class="slots">Sat, May 16 · Quantum Valley · <a href="#set-q18">02:30</a></span></li>
         <li><a class="act" href="/artists/atliens/">ATLiens</a> <span class="slots">Fri, May 15 · Basspod · <a href="#set-bp27">00:30</a></span></li>
@@ -2320,6 +2494,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/excision/">Excision</a><span class="yrs">13 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/lady-faith/">Lady Faith</a><span class="yrs">13 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="yrs">12 years</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/alesso/">Alesso</a><span class="yrs">11 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2014, 2015, 2016, 2017, 2019, 2021, 2022, 2024, 2025"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/afrojack/">Afrojack</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2021, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/cosmic-gate/">Cosmic Gate</a><span class="yrs">10 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2011, 2013, 2015, 2017, 2018, 2019, 2021, 2022, 2023, 2025"><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
@@ -2327,6 +2505,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/eric-prydz/">Eric Prydz</a><span class="yrs">10 years</span></span><span class="dots" role="img" aria-label="Billed in 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2022, 2024, 2025"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/kaskade/">Kaskade</a><span class="yrs">10 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2012, 2014, 2015, 2016, 2018, 2019, 2021, 2023, 2024, 2025"><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -2337,12 +2516,17 @@
       <li><strong>Quantum Valley</strong> · Trance, psytrance<br><span class="counts">Fri, May 15: 10 · Sat, May 16: 10 · Sun, May 17: 10</span></li>
       <li><strong>Bionic Jungle</strong> · House, tech house<br><span class="counts">Fri, May 15: 7 · Sat, May 16: 8 · Sun, May 17: 6</span></li>
       <li><strong>Stereo Bloom</strong> · Tech house, underground<br><span class="counts">Fri, May 15: 9 · Sat, May 16: 8 · Sun, May 17: 9</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 5 stages</summary>
+    <ul class="stagelist">
       <li><strong>Cosmic Meadow</strong> · Open-air · big room, legends<br><span class="counts">Fri, May 15: 9 · Sat, May 16: 9 · Sun, May 17: 10</span></li>
       <li><strong>Neon Garden</strong> · House, deep techno<br><span class="counts">Fri, May 15: 7 · Sat, May 16: 6 · Sun, May 17: 8</span></li>
       <li><strong>Wasteland</strong> · Dubstep, bass<br><span class="counts">Fri, May 15: 10 · Sat, May 16: 10 · Sun, May 17: 10</span></li>
       <li><strong>Basspod</strong> · Dubstep, hard bass<br><span class="counts">Fri, May 15: 11 · Sat, May 16: 11 · Sun, May 17: 11</span></li>
       <li><strong>Circuit Grounds</strong> · Techno, big room<br><span class="counts">Fri, May 15: 10 · Sat, May 16: 8 · Sun, May 17: 7</span></li>
     </ul>
+    </details>
   </section>
 
   <section aria-labelledby="past-h">
@@ -2425,6 +2609,10 @@
       <li style="--c:#fbbf24"><a href="/f/summerfest-2026/">Summerfest 2026</a><span>Jun 18–20, Jun 25–27 &amp; Jul 2–4, 2026</span><span>Henry Maier Festival Park</span></li>
       <li style="--c:#38bdf8"><a href="/f/ultra-miami-2026/">Ultra Miami 2026</a><span>Mar 27–29, 2026</span><span>Bayfront Park</span></li>
       <li style="--c:#f472b6"><a href="/f/lollapalooza-2026/">Lollapalooza 2026</a><span>Jul 30 – Aug 2, 2026</span><span>Grant Park</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#E51D1D"><a href="/f/hard-summer-2026/">HARD Summer 2026</a><span>Aug 1–2, 2026</span><span>Hollywood Park</span></li>
       <li style="--c:#22c55e"><a href="/f/outside-lands-2026/">Outside Lands 2026</a><span>Aug 7–9, 2026</span><span>Golden Gate Park</span></li>
       <li style="--c:#C4F82A"><a href="/f/arc-2026/">ARC Music Festival 2026</a><span>Sep 4–7, 2026</span><span>Union Park</span></li>
@@ -2439,6 +2627,7 @@
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -2456,6 +2645,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

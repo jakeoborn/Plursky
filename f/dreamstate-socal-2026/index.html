@@ -273,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -852,8 +870,17 @@
     <h2 id="schedule-h">Dreamstate SoCal 2026 schedule &amp; set times</h2>
     <p class="note">Official set times. All times local (PST).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/dreamstate-socal-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/dreamstate-socal-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-11-20" open>
+    <summary>
     <h3>Friday, November 20</h3>
+    <span class="n">36 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Sequence</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-maximizer"><time datetime="2026-11-20T16:00">16:00 – 17:00</time> <span>Maximizer</span></li>
       <li id="set-dssc-terra"><time datetime="2026-11-20T17:00">17:00 – 18:00</time> <span>Terra</span></li>
@@ -865,7 +892,12 @@
       <li id="set-dssc-neelix"><time datetime="2026-11-20T23:00">23:00 – 00:00</time> <span>Neelix</span></li>
       <li id="set-dssc-infected-mushroom"><time datetime="2026-11-21T00:00">00:00 – 01:00</time> <span>Infected Mushroom</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Void</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-shay-de-castro"><time datetime="2026-11-20T16:00">16:00 – 17:00</time> <span>Shay De Castro</span></li>
       <li id="set-dssc-bk"><time datetime="2026-11-20T17:00">17:00 – 18:00</time> <span>BK</span></li>
@@ -877,7 +909,12 @@
       <li id="set-dssc-enrico-sangiuliano"><time datetime="2026-11-20T23:00">23:00 – 00:00</time> <span>Enrico Sangiuliano</span></li>
       <li id="set-dssc-reinier-zonneveld-live"><time datetime="2026-11-21T00:00">00:00 – 01:00</time> <span>Reinier Zonneveld (Live)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Vision</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-karm"><time datetime="2026-11-20T16:00">16:00 – 17:00</time> <span>KARMÅ</span></li>
       <li id="set-dssc-steve-dekay"><time datetime="2026-11-20T17:00">17:00 – 18:00</time> <span>Steve Dekay</span></li>
@@ -889,7 +926,12 @@
       <li id="set-dssc-bt"><time datetime="2026-11-20T23:00">23:00 – 00:00</time> <span>BT</span></li>
       <li id="set-dssc-marco-v"><time datetime="2026-11-21T00:00">00:00 – 01:00</time> <span>Marco V</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Dream</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-visionv"><time datetime="2026-11-20T16:00">16:00 – 17:00</time> <span>VisionV</span></li>
       <li id="set-dssc-matty-ralph"><time datetime="2026-11-20T17:00">17:00 – 18:00</time> <span>Matty Ralph</span></li>
@@ -901,8 +943,18 @@
       <li id="set-dssc-hannah-laing-and-marie-vaunt"><time datetime="2026-11-20T23:00">23:00 – 00:00</time> <span>Hannah Laing + Marie Vaunt</span></li>
       <li id="set-dssc-artbat"><time datetime="2026-11-21T00:00">00:00 – 01:00</time> <span>ARTBAT</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-11-21">
+    <summary>
     <h3>Saturday, November 21</h3>
+    <span class="n">34 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Sequence</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-barakuda"><time datetime="2026-11-21T16:00">16:00 – 17:00</time> <span>Barakuda</span></li>
       <li id="set-dssc-perfect-stranger"><time datetime="2026-11-21T17:00">17:00 – 18:00</time> <span>Perfect Stranger</span></li>
@@ -914,7 +966,12 @@
       <li id="set-dssc-ace-ventura"><time datetime="2026-11-21T23:00">23:00 – 00:00</time> <span>Ace Ventura</span></li>
       <li id="set-dssc-animato"><time datetime="2026-11-22T00:00">00:00 – 01:00</time> <span>Animato</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Void</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-hausman"><time datetime="2026-11-21T16:00">16:00 – 17:00</time> <span>Hausman</span></li>
       <li id="set-dssc-roman-messer"><time datetime="2026-11-21T17:00">17:00 – 18:00</time> <span>Roman Messer</span></li>
@@ -925,7 +982,12 @@
       <li id="set-dssc-aly-and-fila-and-billy-gillies"><time datetime="2026-11-21T22:30">22:30 – 23:45</time> <span>Aly &amp; Fila + Billy Gillies</span></li>
       <li id="set-dssc-paul-van-dyk-pres-essence-of-acid"><time datetime="2026-11-21T23:45">23:45 – 01:00</time> <span>Paul van Dyk pres Essence Of Acid</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Vision</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-sequence-six"><time datetime="2026-11-21T16:00">16:00 – 17:00</time> <span>Sequence Six</span></li>
       <li id="set-dssc-maria-healy"><time datetime="2026-11-21T17:00">17:00 – 18:00</time> <span>Maria Healy</span></li>
@@ -937,7 +999,12 @@
       <li id="set-dssc-4-strings-classics-set"><time datetime="2026-11-21T23:00">23:00 – 00:00</time> <span>4 Strings (Classics Set)</span></li>
       <li id="set-dssc-solarstone"><time datetime="2026-11-22T00:00">00:00 – 01:00</time> <span>Solarstone</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Dream</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-dssc-das-pharaoh"><time datetime="2026-11-21T16:00">16:00 – 17:00</time> <span>Das Pharaoh</span></li>
       <li id="set-dssc-th-en"><time datetime="2026-11-21T17:00">17:00 – 18:00</time> <span>TH;EN</span></li>
@@ -948,6 +1015,8 @@
       <li id="set-dssc-ferry-corsten-and-marsh"><time datetime="2026-11-21T22:00">22:00 – 23:00</time> <span>Ferry Corsten + Marsh</span></li>
       <li id="set-dssc-above-and-beyond-anjunabeats-classics"><time datetime="2026-11-21T23:00">23:00 – 01:00</time> <span>Above &amp; Beyond (Anjunabeats Classics)</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -964,20 +1033,20 @@
       <li><span class="act">Aly &amp; Fila + Billy Gillies</span> <span class="slots"><a href="/artists/aly-and-fila/">Aly &amp; Fila</a>, <a href="/artists/billy-gillies/">Billy Gillies</a></span> <span class="slots">Sat, Nov 21 · Void · <a href="#set-dssc-aly-and-fila-and-billy-gillies">22:30</a></span></li>
       <li><a class="act" href="/artists/extasia/">Andrew Rayel pres Extasia</a> <span class="slots">Fri, Nov 20 · Dream · <a href="#set-dssc-andrew-rayel-pres-extasia">21:00</a></span></li>
       <li><a class="act" href="/artists/andy-moor/">Andy Moor</a> <span class="slots">Sat, Nov 21 · Vision · <a href="#set-dssc-andy-moor">19:00</a></span></li>
-      <li><a class="act" href="/artists/animato/">Animato</a> <span class="slots">Sat, Nov 21 · Sequence · <a href="#set-dssc-animato">00:00</a></span></li>
-      <li><a class="act" href="/artists/artbat/">ARTBAT</a> <span class="slots">Fri, Nov 20 · Dream · <a href="#set-dssc-artbat">00:00</a></span></li>
-      <li><a class="act" href="/artists/astrix/">Astrix</a> <span class="slots">Fri, Nov 20 · Sequence · <a href="#set-dssc-astrix">22:00</a></span></li>
-      <li><a class="act" href="/artists/barakuda/">Barakuda</a> <span class="slots">Sat, Nov 21 · Sequence · <a href="#set-dssc-barakuda">16:00</a></span></li>
-      <li><span class="act">BK</span> <span class="slots">Fri, Nov 20 · Void · <a href="#set-dssc-bk">17:00</a></span></li>
-      <li><a class="act" href="/artists/key4050/">Bryan Kearney + John O&#39;Callaghan pres Key4050</a> <span class="slots">Sat, Nov 21 · Void · <a href="#set-dssc-bryan-kearney-and-john-ocallaghan-pres-key4050">21:15</a></span></li>
-      <li><span class="act">BT</span> <span class="slots">Fri, Nov 20 · Vision · <a href="#set-dssc-bt">23:00</a></span></li>
-      <li><a class="act" href="/artists/burn-in-noise/">Burn In Noise</a> <span class="slots">Fri, Nov 20 · Sequence · <a href="#set-dssc-burn-in-noise">19:00</a></span></li>
-      <li><a class="act" href="/artists/chris-metcalfe/">Chris Metcalfe</a> <span class="slots">Sat, Nov 21 · Vision · <a href="#set-dssc-chris-metcalfe">18:00</a></span></li>
-      <li><a class="act" href="/artists/cold-blue/">Cold Blue</a> <span class="slots">Sat, Nov 21 · Vision · <a href="#set-dssc-cold-blue">22:00</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 70 acts</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/animato/">Animato</a> <span class="slots">Sat, Nov 21 · Sequence · <a href="#set-dssc-animato">00:00</a></span></li>
+        <li><a class="act" href="/artists/artbat/">ARTBAT</a> <span class="slots">Fri, Nov 20 · Dream · <a href="#set-dssc-artbat">00:00</a></span></li>
+        <li><a class="act" href="/artists/astrix/">Astrix</a> <span class="slots">Fri, Nov 20 · Sequence · <a href="#set-dssc-astrix">22:00</a></span></li>
+        <li><a class="act" href="/artists/barakuda/">Barakuda</a> <span class="slots">Sat, Nov 21 · Sequence · <a href="#set-dssc-barakuda">16:00</a></span></li>
+        <li><span class="act">BK</span> <span class="slots">Fri, Nov 20 · Void · <a href="#set-dssc-bk">17:00</a></span></li>
+        <li><a class="act" href="/artists/key4050/">Bryan Kearney + John O&#39;Callaghan pres Key4050</a> <span class="slots">Sat, Nov 21 · Void · <a href="#set-dssc-bryan-kearney-and-john-ocallaghan-pres-key4050">21:15</a></span></li>
+        <li><span class="act">BT</span> <span class="slots">Fri, Nov 20 · Vision · <a href="#set-dssc-bt">23:00</a></span></li>
+        <li><a class="act" href="/artists/burn-in-noise/">Burn In Noise</a> <span class="slots">Fri, Nov 20 · Sequence · <a href="#set-dssc-burn-in-noise">19:00</a></span></li>
+        <li><a class="act" href="/artists/chris-metcalfe/">Chris Metcalfe</a> <span class="slots">Sat, Nov 21 · Vision · <a href="#set-dssc-chris-metcalfe">18:00</a></span></li>
+        <li><a class="act" href="/artists/cold-blue/">Cold Blue</a> <span class="slots">Sat, Nov 21 · Vision · <a href="#set-dssc-cold-blue">22:00</a></span></li>
         <li><span class="act">Darren Porter + Sean Tyas</span> <span class="slots"><a href="/artists/darren-porter/">Darren Porter</a>, <a href="/artists/sean-tyas/">Sean Tyas</a></span> <span class="slots">Sat, Nov 21 · Vision · <a href="#set-dssc-darren-porter-and-sean-tyas">21:00</a></span></li>
         <li><a class="act" href="/artists/das-pharaoh/">Das Pharaoh</a> <span class="slots">Sat, Nov 21 · Dream · <a href="#set-dssc-das-pharaoh">16:00</a></span></li>
         <li><a class="act" href="/artists/dash-berlin/">Dash Berlin</a> <span class="slots">Fri, Nov 20 · Dream · <a href="#set-dssc-dash-berlin">22:00</a></span></li>
@@ -1039,6 +1108,10 @@
       <li><span class="rank" aria-hidden="true">02</span><span class="who"><a href="/artists/vini-vici/">Vini Vici</a><span class="yrs">9 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">03</span><span class="who"><a href="/artists/ace-ventura/">Ace Ventura</a><span class="yrs">8 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">04</span><span class="who"><a href="/artists/khromata/">Khromata</a><span class="yrs">8 years</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></li>
+    </ol>
+    <details class="more">
+    <summary>Show the other 6</summary>
+    <ol class="regulars" start="5">
       <li><span class="rank" aria-hidden="true">05</span><span class="who"><a href="/artists/solarstone/">Solarstone</a><span class="yrs">7 years</span><span class="chip chip-upcoming">On this lineup</span></span><span class="dots" role="img" aria-label="Billed in 2017, 2018, 2019, 2021, 2022, 2024, 2025"><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">06</span><span class="who"><a href="/artists/bryan-kearney/">Bryan Kearney</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2017, 2018, 2022, 2023, 2025"><i class="on"></i><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i></span></li>
       <li><span class="rank" aria-hidden="true">07</span><span class="who"><a href="/artists/john-o-callaghan/">John O&#39;Callaghan</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2017, 2018, 2024, 2025"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i></span></li>
@@ -1046,6 +1119,7 @@
       <li><span class="rank" aria-hidden="true">09</span><span class="who"><a href="/artists/captain-hook/">Captain Hook</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2016, 2017, 2021, 2022, 2023, 2024"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></li>
       <li><span class="rank" aria-hidden="true">10</span><span class="who"><a href="/artists/paul-van-dyk/">Paul van Dyk</a><span class="yrs">6 years</span></span><span class="dots" role="img" aria-label="Billed in 2015, 2016, 2018, 2021, 2022, 2024"><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i class="on"></i><i class="on"></i><i></i><i class="on"></i><i></i></span></li>
     </ol>
+    </details>
   </section>
 
   <section aria-labelledby="stages-h">
@@ -1131,6 +1205,10 @@
       <li style="--c:#22d3ee"><a href="/f/dwp-2026/">Djakarta Warehouse Project 2026</a><span>Dec 11–13, 2026</span><span>JIExpo Kemayoran</span></li>
       <li style="--c:#F4511E"><a href="/f/escape-halloween-2026/">Escape Halloween 2026</a><span>Oct 30–31, 2026</span><span>NOS Events Center</span></li>
       <li style="--c:#f59e0b"><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026</a><span>Dec 11–13, 2026</span><span>Wisdom Valley</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 10 more</summary>
+    <ul class="cards">
       <li style="--c:#2dd4bf"><a href="/f/edc-thailand-2026/">EDC Thailand 2026</a><span>Dec 18–20, 2026</span><span>Rhythm Park</span></li>
       <li style="--c:#22d3ee"><a href="/f/iii-points-2026/">III Points 2026</a><span>Oct 16–17, 2026</span><span>Mana Wynwood</span></li>
       <li style="--c:#ff2d95"><a href="/f/jackpot-2026/">Jackpot Festival 2026</a><span>Dec 26–27, 2026</span><span>The Llama Lot</span></li>
@@ -1145,6 +1223,7 @@
       <li style="--c:#56fbf1"><a href="/f/crssd-fall-2026/">CRSSD Fest Fall 2026</a><span>Sep 26–27, 2026</span><span>Waterfront Park</span></li>
       <li style="--c:#2C4096"><a href="/f/portola-2026/">Portola 2026</a><span>Sep 26–27, 2026</span><span>Pier 80</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
@@ -1163,6 +1242,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -40,15 +40,33 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
 <link rel="stylesheet" href="/night.css">
@@ -213,26 +231,50 @@
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Summerfest 2014 set times</h2>
     <p class="note">493 sets on 10 stages. All times local (Chicago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Wednesday, June 25</h3>
+    <span class="n">45 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T19:00">Bill from 19:00</time><span><a href="/artists/bruno-mars/">Bruno Mars</a></span></li>
       <li><time datetime="2014-06-25T19:00">Bill from 19:00</time><span><a href="/artists/aloe-blacc/">Aloe Blacc</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T14:00">14:00</time><span>Replica</span></li>
       <li><time datetime="2014-06-25T17:00">17:00</time><span><a href="/artists/nikhil-korula-band/">Nikhil Korula Band</a><span class="also">Also here 2010, 2011, 2013, 2021, 2024</span></span></li>
       <li><time datetime="2014-06-25T20:00">Bill from 20:00</time><span><a href="/artists/ray-lamontagne/">Ray LaMontagne</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2014-06-25T20:00">Bill from 20:00</time><span><a href="/artists/foy-vance/">Foy Vance</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T12:00">12:00</time><span><a href="/artists/greatest-hits-band/">Greatest Hits Band</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2014-06-25T18:30">18:30</time><span>Briggs Backyard Band</span></li>
       <li><time datetime="2014-06-25T22:00">22:00</time><span>Clay Walker</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T12:00">12:00</time><span>Run Carolina</span></li>
       <li><time datetime="2014-06-25T14:00">14:00</time><span><a href="/artists/maple-road-blues-band/">Maple Road Blues Band</a><span class="also">Also here 2010, 2011, 2019</span></span></li>
@@ -241,13 +283,23 @@
       <li><time datetime="2014-06-25T20:00">20:00</time><span>Greg Koch and The Tone Controls</span></li>
       <li><time datetime="2014-06-25T22:00">22:00</time><span>Ben Harper and Charlie Musselwhite</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-25T16:00">16:00</time><span>Consult the Briefcase</span></li>
       <li><time datetime="2014-06-25T20:00">20:00</time><span>Element 13</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T12:00">12:00</time><span><a href="/artists/mark-croft/">Mark Croft</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2014-06-25T14:30">14:30</time><span>Misha Siegfried Band</span></li>
@@ -255,7 +307,12 @@
       <li><time datetime="2014-06-25T19:30">19:30</time><span><a href="/artists/paul-cebar-tomorrow-sound/">Paul Cebar Tomorrow Sound</a><span class="also">Also here 2010, 2019, 2021, 2022, 2025</span></span></li>
       <li><time datetime="2014-06-25T22:00">22:00</time><span><a href="/artists/trombone-shorty-and-orleans-avenue/">Trombone Shorty and Orleans Avenue</a><span class="also">Also here 2015, 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T13:30">13:30</time><span><a href="/artists/kyle-feerick/">Kyle Feerick</a><span class="also">Also here 2010, 2025</span></span></li>
       <li><time datetime="2014-06-25T16:00">16:00</time><span><a href="/artists/doozey/">Doozey</a><span class="also">Also here 2019, 2021, 2022, 2024, 2025</span></span></li>
@@ -263,7 +320,12 @@
       <li><time datetime="2014-06-25T19:30">19:30</time><span><a href="/artists/empires/">Empires</a></span></li>
       <li><time datetime="2014-06-25T20:30">20:30</time><span>Ivy Spokes</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T14:00">14:00</time><span>King Washington</span></li>
       <li><time datetime="2014-06-25T16:30">16:30</time><span><a href="/artists/white-denim/">White Denim</a></span></li>
@@ -271,7 +333,12 @@
       <li><time datetime="2014-06-25T20:00">20:00</time><span><a href="/artists/san-fermin/">San Fermin</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2014-06-25T22:00">22:00</time><span><a href="/artists/arctic-monkeys/">Arctic Monkeys</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T12:30">12:30</time><span>Chevonne and the Fuzz</span></li>
       <li><time datetime="2014-06-25T15:00">15:00</time><span>Caroline Smith</span></li>
@@ -281,7 +348,12 @@
       <li><time datetime="2014-06-25T20:00">20:00</time><span><a href="/artists/smallpools/">Smallpools</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2014-06-25T22:00">22:00</time><span><a href="/artists/neon-trees/">Neon Trees</a><span class="also">Also here 2010, 2011, 2013, 2019, 2021, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-25T15:00">15:00</time><span>Onward, etc.</span></li>
       <li><time datetime="2014-06-25T17:00">17:00</time><span>Skinny Lister</span></li>
@@ -289,19 +361,39 @@
       <li><time datetime="2014-06-25T20:00">20:00</time><span><a href="/artists/the-trews/">The Trews</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2014-06-25T22:00">22:00</time><span><a href="/artists/rick-springfield/">Rick Springfield</a><span class="also">Also here 2013, 2018, 2022, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Thursday, June 26</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T19:00">Bill from 19:00</time><span><a href="/artists/lady-gaga/">Lady Gaga</a></span></li>
       <li><time datetime="2014-06-26T19:00">Bill from 19:00</time><span>Crayon Pop</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T14:00">14:00</time><span><a href="/artists/shattered/">Shattered</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-06-26T17:00">17:00</time><span>Project 3:13</span></li>
       <li><time datetime="2014-06-26T20:00">20:00</time><span>Kenny Wayne Shepherd<span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T12:00">12:00</time><span><a href="/artists/listening-party/">Listening Party</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2014-06-26T14:30">14:30</time><span>Life in a Tree</span></li>
@@ -309,7 +401,12 @@
       <li><time datetime="2014-06-26T19:30">19:30</time><span>The Buddy Rich Big Band featuring Cathy Rich and Gregg Potter</span></li>
       <li><time datetime="2014-06-26T22:00">22:00</time><span>Pentatonix</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T12:00">12:00</time><span><a href="/artists/mojo-perry-band/">Mojo Perry Band</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-06-26T14:00">14:00</time><span>Sociables</span></li>
@@ -317,13 +414,23 @@
       <li><time datetime="2014-06-26T20:00">20:00</time><span>Austin Webb</span></li>
       <li><time datetime="2014-06-26T21:30">21:30</time><span><a href="/artists/scotty-mccreery/">Scotty McCreery</a><span class="also">Also here 2021, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-26T16:00">16:00</time><span><a href="/artists/dirty-boogie/">Dirty Boogie</a><span class="also">Also here 2010, 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-26T20:00">20:00</time><span><a href="/artists/off-tha-hook/">Off tha Hook</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T12:00">12:00</time><span>KatieBeth</span></li>
       <li><time datetime="2014-06-26T14:30">14:30</time><span>Xeno and Happy Jax</span></li>
@@ -331,7 +438,12 @@
       <li><time datetime="2014-06-26T20:30">20:30</time><span>The Wigs</span></li>
       <li><time datetime="2014-06-26T22:00">22:00</time><span>Yipes!</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T14:00">14:00</time><span>Matt Schwanke</span></li>
       <li><time datetime="2014-06-26T15:45">15:45</time><span><a href="/artists/joe-richter/">Joe Richter</a><span class="also">Also here 2019</span></span></li>
@@ -339,14 +451,24 @@
       <li><time datetime="2014-06-26T19:15">19:15</time><span>Brett Newski</span></li>
       <li><time datetime="2014-06-26T21:00">21:00</time><span>The Guilty Wanted</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T15:00">15:00</time><span>Your Villain My Hero</span></li>
       <li><time datetime="2014-06-26T18:00">18:00</time><span>Wave Chapelle</span></li>
       <li><time datetime="2014-06-26T20:00">20:00</time><span><a href="/artists/lizzo/">Lizzo</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2014-06-26T22:00">22:00</time><span>B.o.B</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T12:30">12:30</time><span><a href="/artists/the-melismatics/">The Melismatics</a><span class="also">Also here 2010, 2011, 2013</span></span></li>
       <li><time datetime="2014-06-26T15:00">15:00</time><span>Jule Vera</span></li>
@@ -356,25 +478,50 @@
       <li><time datetime="2014-06-26T20:00">20:00</time><span><a href="/artists/st-lucia/">St. Lucia</a></span></li>
       <li><time datetime="2014-06-26T22:00">22:00</time><span><a href="/artists/best-coast/">Best Coast</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-26T15:00">15:00</time><span><a href="/artists/tim-stop/">Tim Stop</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-06-26T22:00">22:00</time><span><a href="/artists/kansas/">Kansas</a><span class="also">Also here 2011, 2015</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Friday, June 27</h3>
+    <span class="n">49 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T19:00">Bill from 19:00</time><span>Brad Paisley</span></li>
       <li><time datetime="2014-06-27T19:00">Bill from 19:00</time><span>Darius Rucker</span></li>
       <li><time datetime="2014-06-27T19:00">Bill from 19:00</time><span>Joel Crouse</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T14:00">14:00</time><span><a href="/artists/the-whiskeybelles/">The WhiskeyBelles</a><span class="also">Also here 2019, 2021, 2022</span></span></li>
       <li><time datetime="2014-06-27T17:00">17:00</time><span>The Cadillac Three</span></li>
       <li><time datetime="2014-06-27T20:00">20:00</time><span><a href="/artists/third-eye-blind/">Third Eye Blind</a><span class="also">Also here 2011, 2015, 2017, 2019, 2022, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T12:00">12:00</time><span>Albatross</span></li>
       <li><time datetime="2014-06-27T16:00">16:00</time><span><a href="/artists/lil-debbie-and-the-tone-gods/">Lil Debbie and the Tone Gods</a><span class="also">Also here 2010</span></span></li>
@@ -382,7 +529,12 @@
       <li><time datetime="2014-06-27T20:00">20:00</time><span>SoHo Ghetto</span></li>
       <li><time datetime="2014-06-27T22:00">22:00</time><span><a href="/artists/tegan-and-sara/">Tegan and Sara</a><span class="also">Also here 2017, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T12:00">12:00</time><span><a href="/artists/conniption/">Conniption</a><span class="also">Also here 2019, 2022</span></span></li>
       <li><time datetime="2014-06-27T15:00">15:00</time><span><a href="/artists/the-pretty-reckless/">The Pretty Reckless</a><span class="also">Also here 2023</span></span></li>
@@ -391,13 +543,23 @@
       <li><time datetime="2014-06-27T20:30">20:30</time><span>Stars in Stereo</span></li>
       <li><time datetime="2014-06-27T22:00">22:00</time><span>Five Finger Death Punch</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-27T16:00">16:00</time><span><a href="/artists/road-crew/">Road Crew</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2014-06-27T20:00">20:00</time><span>Five Card Studs</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T12:00">12:00</time><span>David Miller Band</span></li>
       <li><time datetime="2014-06-27T14:30">14:30</time><span><a href="/artists/bryan-cherry/">Bryan Cherry</a><span class="also">Also here 2025</span></span></li>
@@ -405,12 +567,22 @@
       <li><time datetime="2014-06-27T19:30">19:30</time><span>Otis Taylor<span class="also">Also here 2016</span></span></li>
       <li><time datetime="2014-06-27T22:00">22:00</time><span>Taj Mahal Trio</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T19:30">19:30</time><span>The Midwestern Charm</span></li>
       <li><time datetime="2014-06-27T21:00">21:00</time><span>The Championship<span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T12:00">12:00</time><span><a href="/artists/brother-ali/">Brother Ali</a><span class="also">Also here 2017, 2019</span></span></li>
       <li><time datetime="2014-06-27T15:00">15:00</time><span>Get Cryphy</span></li>
@@ -423,7 +595,12 @@
       <li><time datetime="2014-06-27T21:30">21:30</time><span>Get Cryphy</span></li>
       <li><time datetime="2014-06-27T22:00">22:00</time><span><a href="/artists/atmosphere/">Atmosphere</a><span class="also">Also here 2012, 2013, 2017, 2019, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T12:30">12:30</time><span>Hot Jam Factory</span></li>
       <li><time datetime="2014-06-27T15:00">15:00</time><span>Friendly People</span></li>
@@ -433,7 +610,12 @@
       <li><time datetime="2014-06-27T20:00">20:00</time><span><a href="/artists/wild-cub/">Wild Cub</a></span></li>
       <li><time datetime="2014-06-27T22:00">22:00</time><span><a href="/artists/bleachers/">Bleachers</a><span class="also">Also here 2017, 2021, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-27T15:00">15:00</time><span>Esh</span></li>
       <li><time datetime="2014-06-27T17:00">17:00</time><span>The Litmus Vinyl</span></li>
@@ -441,19 +623,39 @@
       <li><time datetime="2014-06-27T20:00">20:00</time><span><a href="/artists/saints-of-valory/">Saints of Valory</a></span></li>
       <li><time datetime="2014-06-27T22:00">22:00</time><span><a href="/artists/zz-ward/">ZZ Ward</a><span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Saturday, June 28</h3>
+    <span class="n">42 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T19:30">Bill from 19:30</time><span><a href="/artists/luke-bryan/">Luke Bryan</a><span class="also">Also here 2013, 2016, 2017, 2021</span></span></li>
       <li><time datetime="2014-06-28T19:30">Bill from 19:30</time><span>Danielle Bradbery</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T15:00">15:00</time><span>The Yardbirds</span></li>
       <li><time datetime="2014-06-28T20:00">Bill from 20:00</time><span><a href="/artists/reo-speedwagon/">REO Speedwagon</a><span class="also">Also here 2013, 2016, 2017, 2021, 2024</span></span></li>
       <li><time datetime="2014-06-28T20:00">Bill from 20:00</time><span>Babe Ruth</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T12:00">12:00</time><span>This Side Up</span></li>
       <li><time datetime="2014-06-28T14:00">14:00</time><span>Georgia Overdrive</span></li>
@@ -461,27 +663,47 @@
       <li><time datetime="2014-06-28T18:30">18:30</time><span>Briggs Backyard Band</span></li>
       <li><time datetime="2014-06-28T22:00">22:00</time><span>Dennis DeYoung</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T16:00">16:00</time><span>Pet Tigers</span></li>
       <li><time datetime="2014-06-28T18:30">18:30</time><span>Rachel Taylor</span></li>
       <li><time datetime="2014-06-28T20:00">20:00</time><span>A Great Big World</span></li>
       <li><time datetime="2014-06-28T22:00">22:00</time><span><a href="/artists/walk-off-the-earth/">Walk Off the Earth</a><span class="also">Also here 2017, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T13:00">13:00</time><span>Special K</span></li>
       <li><time datetime="2014-06-28T16:00">16:00</time><span><a href="/artists/crossfire/">Crossfire</a><span class="also">Also here 2010, 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-28T20:00">20:00</time><span><a href="/artists/the-toys/">The Toys</a><span class="also">Also here 2010, 2011, 2013, 2019, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T16:00">16:00</time><span>Beth Kille Band</span></li>
       <li><time datetime="2014-06-28T18:00">18:00</time><span><a href="/artists/joe-2-0/">Joe 2.0</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-28T20:00">20:00</time><span><a href="/artists/cory-chisel-and-the-wandering-sons/">Cory Chisel and the Wandering Sons</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-06-28T22:00">22:00</time><span><a href="/artists/kopecky-family-band/">Kopecky Family Band</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T15:00">15:00</time><span>Sexy Ester</span></li>
       <li><time datetime="2014-06-28T15:45">15:45</time><span>Joe Neary &amp; The Middle Ground</span></li>
@@ -489,7 +711,12 @@
       <li><time datetime="2014-06-28T19:30">19:30</time><span>Carbon Tigers</span></li>
       <li><time datetime="2014-06-28T21:00">21:00</time><span>Midwestern Death Rattle</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T12:00">12:00</time><span><a href="/artists/bad-habitz/">Bad Habitz</a><span class="also">Also here 2019, 2021</span></span></li>
       <li><time datetime="2014-06-28T15:00">15:00</time><span><a href="/artists/left-on-sunset/">Left on Sunset</a><span class="also">Also here 2010, 2011, 2019, 2021–2023, 2026</span></span></li>
@@ -497,7 +724,12 @@
       <li><time datetime="2014-06-28T20:00">20:00</time><span><a href="/artists/robert-delong/">Robert DeLong</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2014-06-28T22:00">22:00</time><span><a href="/artists/girl-talk/">Girl Talk</a><span class="also">Also here 2011, 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T15:00">15:00</time><span><a href="/artists/the-stone-foxes/">The Stone Foxes</a></span></li>
       <li><time datetime="2014-06-28T16:15">16:15</time><span>The Traveling Suitcase</span></li>
@@ -506,7 +738,12 @@
       <li><time datetime="2014-06-28T20:00">20:00</time><span><a href="/artists/moon-taxi/">Moon Taxi</a></span></li>
       <li><time datetime="2014-06-28T22:00">22:00</time><span><a href="/artists/kongos/">Kongos</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-28T15:00">15:00</time><span>John Hiatt and the Combo</span></li>
       <li><time datetime="2014-06-28T17:00">17:00</time><span><a href="/artists/lovin-kind/">Lovin Kind</a><span class="also">Also here 2019, 2022</span></span></li>
@@ -514,18 +751,38 @@
       <li><time datetime="2014-06-28T20:00">20:00</time><span>Streetlife with Warren Wiegratz</span></li>
       <li><time datetime="2014-06-28T22:00">22:00</time><span><a href="/artists/michael-mcdonald/">Michael McDonald</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Sunday, June 29</h3>
+    <span class="n">43 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T19:00">Bill from 19:00</time><span><a href="/artists/outkast/">Outkast</a></span></li>
       <li><time datetime="2014-06-29T19:00">Bill from 19:00</time><span><a href="/artists/gary-clark-jr/">Gary Clark Jr.</a><span class="also">Also here 2012, 2015, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T20:00">Bill from 20:00</time><span><a href="/artists/38-special/">.38 Special</a><span class="also">Also here 2010, 2016, 2019, 2023</span></span></li>
       <li><time datetime="2014-06-29T20:00">Bill from 20:00</time><span><a href="/artists/bad-boy/">Bad Boy</a><span class="also">Also here 2010, 2011, 2013, 2019, 2021, 2022, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T12:00">12:00</time><span><a href="/artists/moshe-skier-band/">Moshe Skier Band</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-06-29T14:00">14:00</time><span><a href="/artists/rooftop-jumpers/">Rooftop Jumpers</a><span class="also">Also here 2011</span></span></li>
@@ -534,27 +791,47 @@
       <li><time datetime="2014-06-29T20:00">20:00</time><span><a href="/artists/the-wild-feathers/">The Wild Feathers</a><span class="also">Also here 2018, 2022</span></span></li>
       <li><time datetime="2014-06-29T22:00">22:00</time><span><a href="/artists/the-head-and-the-heart/">The Head and the Heart</a><span class="also">Also here 2019, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T16:00">16:00</time><span>Geoff Landon and the Wolfpack</span></li>
       <li><time datetime="2014-06-29T18:00">18:00</time><span><a href="/artists/southbound/">Southbound</a><span class="also">Also here 2010, 2011, 2019, 2021, 2022</span></span></li>
       <li><time datetime="2014-06-29T20:00">20:00</time><span><a href="/artists/chicken-wire-empire/">Chicken Wire Empire</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2014-06-29T22:00">22:00</time><span><a href="/artists/umphrey-s-mcgee/">Umphrey's McGee</a><span class="also">Also here 2010, 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-06-29T16:00">16:00</time><span><a href="/artists/marcell-of-the-rhythm-kings/">Marcell of The Rhythm Kings</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2014-06-29T20:00">20:00</time><span><a href="/artists/rhythm-kings/">Rhythm Kings</a><span class="also">Also here 2010, 2011, 2013, 2019, 2021, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T16:00">16:00</time><span>The Incorruptibles with Big Bob</span></li>
       <li><time datetime="2014-06-29T18:00">18:00</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2019, 2021–2023, 2025, 2026</span></span></li>
       <li><time datetime="2014-06-29T20:00">20:00</time><span><a href="/artists/semi-twang/">Semi-Twang</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-06-29T22:00">22:00</time><span>Marcia Ball</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T15:00">15:00</time><span>Panalure</span></li>
       <li><time datetime="2014-06-29T16:30">16:30</time><span>Animals in Human Attire</span></li>
@@ -562,7 +839,12 @@
       <li><time datetime="2014-06-29T19:30">19:30</time><span><a href="/artists/crooked-keys/">Crooked Keys</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-06-29T21:00">21:00</time><span><a href="/artists/paper-holland/">Paper Holland</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T12:00">12:00</time><span><a href="/artists/random-maxx/">Random Maxx</a><span class="also">Also here 2010, 2011, 2021, 2022</span></span></li>
       <li><time datetime="2014-06-29T15:00">15:00</time><span>52nd Street</span></li>
@@ -571,7 +853,12 @@
       <li><time datetime="2014-06-29T20:00">20:00</time><span>Max Schneider</span></li>
       <li><time datetime="2014-06-29T22:00">22:00</time><span>O.A.R.<span class="also">Also here 2010, 2011, 2013, 2016, 2018, 2021, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T15:00">15:00</time><span>White Arrows</span></li>
       <li><time datetime="2014-06-29T16:15">16:15</time><span>Purple Apples</span></li>
@@ -580,7 +867,12 @@
       <li><time datetime="2014-06-29T20:00">20:00</time><span>Kitten</span></li>
       <li><time datetime="2014-06-29T22:00">22:00</time><span><a href="/artists/the-neighbourhood/">The Neighbourhood</a><span class="also">Also here 2013, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-06-29T15:00">15:00</time><span><a href="/artists/nora-collins/">Nora Collins</a><span class="also">Also here 2019, 2021, 2022</span></span></li>
       <li><time datetime="2014-06-29T17:00">17:00</time><span>Dean Alexander</span></li>
@@ -588,21 +880,41 @@
       <li><time datetime="2014-06-29T20:00">20:00</time><span>Ryan Kinder<span class="also">Also here 2016</span></span></li>
       <li><time datetime="2014-06-29T22:00">22:00</time><span>David Nail</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-6">Tuesday, July 1</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T19:30">Bill from 19:30</time><span><a href="/artists/onerepublic/">OneRepublic</a></span></li>
       <li><time datetime="2014-07-01T19:30">Bill from 19:30</time><span><a href="/artists/mayer-hawthorne/">Mayer Hawthorne</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2014-07-01T19:30">Bill from 19:30</time><span><a href="/artists/american-authors/">American Authors</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T14:00">14:00</time><span><a href="/artists/failure-to-launch/">Failure to Launch</a><span class="also">Also here 2019, 2022</span></span></li>
       <li><time datetime="2014-07-01T17:00">17:00</time><span>Mantz Brothers</span></li>
       <li><time datetime="2014-07-01T20:00">Bill from 20:00</time><span><a href="/artists/kip-moore/">Kip Moore</a><span class="also">Also here 2011, 2013, 2015, 2018</span></span></li>
       <li><time datetime="2014-07-01T20:00">Bill from 20:00</time><span>Blackjack Billy</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T12:00">12:00</time><span><a href="/artists/black-star-drum-line/">Black Star Drum Line</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2014-07-01T14:00">14:00</time><span>Tallan Noble Latz Band</span></li>
@@ -611,7 +923,12 @@
       <li><time datetime="2014-07-01T20:00">20:00</time><span>Familiar Looking Strangers</span></li>
       <li><time datetime="2014-07-01T22:00">22:00</time><span>Rusted Root</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T14:00">14:00</time><span>Milwaukee's Finest</span></li>
       <li><time datetime="2014-07-01T16:30">16:30</time><span><a href="/artists/altered-five/">Altered Five</a><span class="also">Also here 2010</span></span></li>
@@ -620,20 +937,35 @@
       <li><time datetime="2014-07-01T20:00">20:00</time><span><a href="/artists/prophetic/">Prophetic</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-01T22:00">22:00</time><span>Nas</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-07-01T16:00">16:00</time><span>Mirage III</span></li>
       <li><time datetime="2014-07-01T20:00">20:00</time><span><a href="/artists/eddie-butts-band/">Eddie Butts Band</a><span class="also">Also here 2019, 2021, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T15:00">15:00</time><span><a href="/artists/spanglish/">Spanglish</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-07-01T17:00">17:00</time><span><a href="/artists/h2-oh/">h2-OH</a><span class="also">Also here 2010, 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-07-01T19:30">19:30</time><span>Lake Street Drive</span></li>
       <li><time datetime="2014-07-01T22:00">22:00</time><span><a href="/artists/los-lonely-boys/">Los Lonely Boys</a><span class="also">Also here 2011, 2017, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T14:00">14:00</time><span>Gracie</span></li>
       <li><time datetime="2014-07-01T15:00">15:00</time><span>Steel Strings</span></li>
@@ -642,13 +974,23 @@
       <li><time datetime="2014-07-01T19:30">19:30</time><span>Sandra Lynn</span></li>
       <li><time datetime="2014-07-01T21:00">21:00</time><span>Copper Box<span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T15:00">15:00</time><span><a href="/artists/ed-kowalczyk/">Ed Kowalczyk</a></span></li>
       <li><time datetime="2014-07-01T20:00">20:00</time><span>DJ Cassidy</span></li>
       <li><time datetime="2014-07-01T22:00">22:00</time><span><a href="/artists/g-love-and-special-sauce/">G. Love &amp; Special Sauce</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T15:00">15:00</time><span>Briar Rabbit</span></li>
       <li><time datetime="2014-07-01T16:15">16:15</time><span><a href="/artists/mike-mains-and-the-branches/">Mike Mains &amp; The Branches</a><span class="also">Also here 2022</span></span></li>
@@ -657,7 +999,12 @@
       <li><time datetime="2014-07-01T20:00">20:00</time><span>The Balconies</span></li>
       <li><time datetime="2014-07-01T22:00">22:00</time><span><a href="/artists/switchfoot/">Switchfoot</a><span class="also">Also here 2011, 2013, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-01T13:00">13:00</time><span>Strawberry Jam Band</span></li>
       <li><time datetime="2014-07-01T15:00">15:00</time><span>Revae</span></li>
@@ -665,46 +1012,86 @@
       <li><time datetime="2014-07-01T19:00">19:00</time><span><a href="/artists/railroad-earth/">Railroad Earth</a></span></li>
       <li><time datetime="2014-07-01T22:00">22:00</time><span><a href="/artists/yonder-mountain-string-band/">Yonder Mountain String Band</a><span class="also">Also here 2011, 2018</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-7">Wednesday, July 2</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T19:00">19:00</time><span><a href="/artists/dave-matthews-band/">Dave Matthews Band</a><span class="also">Also here 2018, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T14:00">14:00</time><span>The Booze Brothers Show Band</span></li>
       <li><time datetime="2014-07-02T17:00">17:00</time><span>3rd Coast Blues with Jim Liban, Milwaukee Slim and Stokes</span></li>
       <li><time datetime="2014-07-02T20:00">Bill from 20:00</time><span>Bonnie Raitt</span></li>
       <li><time datetime="2014-07-02T20:00">Bill from 20:00</time><span>James Hunter Six</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T12:00">12:00</time><span>The Fat Babies</span></li>
       <li><time datetime="2014-07-02T16:00">16:00</time><span>Burgundy Ties</span></li>
       <li><time datetime="2014-07-02T18:00">18:00</time><span>Nineteen Thirteen</span></li>
       <li><time datetime="2014-07-02T22:00">22:00</time><span>Jake Miller</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T14:00">14:00</time><span><a href="/artists/ethan-keller-group/">Ethan Keller Group</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2014-07-02T16:00">16:00</time><span>Wifee and The Huzz Band</span></li>
       <li><time datetime="2014-07-02T18:00">18:00</time><span><a href="/artists/i-m-not-a-pilot/">I'm Not a Pilot</a><span class="also">Also here 2010, 2011, 2013</span></span></li>
       <li><time datetime="2014-07-02T22:00">22:00</time><span>DJ Pauly D</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-07-02T16:00">16:00</time><span><a href="/artists/modern-giants/">Modern Giants</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-07-02T20:00">20:00</time><span>Oil Can Harry</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T16:00">16:00</time><span><a href="/artists/christopher-s-project/">Christopher's Project</a><span class="also">Also here 2011, 2019, 2021, 2022, 2025</span></span></li>
       <li><time datetime="2014-07-02T18:00">18:00</time><span><a href="/artists/oumar-sagna-and-sindoolaa/">Oumar Sagna and Sindoolaa</a><span class="also">Also here 2019, 2022</span></span></li>
       <li><time datetime="2014-07-02T20:00">20:00</time><span><a href="/artists/king-solomon/">King Solomon</a><span class="also">Also here 2010, 2011, 2026</span></span></li>
       <li><time datetime="2014-07-02T22:00">22:00</time><span>Wailers</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T14:00">14:00</time><span>Donoma</span></li>
       <li><time datetime="2014-07-02T15:45">15:45</time><span><a href="/artists/a-friend-called-fire/">A Friend Called Fire</a><span class="also">Also here 2021</span></span></li>
@@ -712,7 +1099,12 @@
       <li><time datetime="2014-07-02T19:30">19:30</time><span>The Sleepwalkers</span></li>
       <li><time datetime="2014-07-02T21:00">21:00</time><span>Maritime</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T12:00">12:00</time><span>Pulse</span></li>
       <li><time datetime="2014-07-02T15:00">15:00</time><span>Miller Rhythm &amp; Brews Revue</span></li>
@@ -721,7 +1113,12 @@
       <li><time datetime="2014-07-02T20:00">20:00</time><span>YO-DOT</span></li>
       <li><time datetime="2014-07-02T22:00">22:00</time><span><a href="/artists/ludacris/">Ludacris</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T12:30">12:30</time><span>The Ivorys<span class="also">Also here 2013</span></span></li>
       <li><time datetime="2014-07-02T15:00">15:00</time><span>Workout Music</span></li>
@@ -731,7 +1128,12 @@
       <li><time datetime="2014-07-02T20:00">20:00</time><span>The Colourist</span></li>
       <li><time datetime="2014-07-02T22:00">22:00</time><span><a href="/artists/the-airborne-toxic-event/">The Airborne Toxic Event</a><span class="also">Also here 2011, 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-02T13:00">13:00</time><span>FLINTface</span></li>
       <li><time datetime="2014-07-02T15:00">15:00</time><span><a href="/artists/berlin-featuring-terri-nunn/">Berlin featuring Terri Nunn</a><span class="also">Also here 2021</span></span></li>
@@ -740,20 +1142,40 @@
       <li><time datetime="2014-07-02T20:00">20:00</time><span>Richie Ramone</span></li>
       <li><time datetime="2014-07-02T22:00">22:00</time><span><a href="/artists/joan-jett-and-the-blackhearts/">Joan Jett &amp; The Blackhearts</a><span class="also">Also here 2010, 2016, 2021</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-8">Thursday, July 3</h3>
+    <span class="n">45 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T19:00">Bill from 19:00</time><span><a href="/artists/zac-brown-band/">Zac Brown Band</a><span class="also">Also here 2017, 2019, 2021, 2023</span></span></li>
       <li><time datetime="2014-07-03T19:00">Bill from 19:00</time><span><a href="/artists/jared-and-the-mill/">Jared &amp; The Mill</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T14:00">14:00</time><span><a href="/artists/animation/">Animation</a><span class="also">Also here 2010, 2011, 2019</span></span></li>
       <li><time datetime="2014-07-03T17:00">17:00</time><span><a href="/artists/animation/">Animation</a><span class="also">Also here 2010, 2011, 2019</span></span></li>
       <li><time datetime="2014-07-03T20:00">Bill from 20:00</time><span><a href="/artists/new-order/">New Order</a></span></li>
       <li><time datetime="2014-07-03T20:00">Bill from 20:00</time><span>Jon Dasilva</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T14:00">14:00</time><span><a href="/artists/cache-milwaukee/">Cache Milwaukee</a><span class="also">Also here 2019, 2021</span></span></li>
       <li><time datetime="2014-07-03T16:00">16:00</time><span><a href="/artists/in-black-and-white/">In Black and White</a><span class="also">Also here 2010, 2011</span></span></li>
@@ -761,7 +1183,12 @@
       <li><time datetime="2014-07-03T20:00">20:00</time><span><a href="/artists/ras-movement/">Ras Movement</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-07-03T22:00">22:00</time><span><a href="/artists/ziggy-marley/">Ziggy Marley</a><span class="also">Also here 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T12:00">12:00</time><span>Spare Change Trio</span></li>
       <li><time datetime="2014-07-03T14:30">14:30</time><span>Soul Kitchen</span></li>
@@ -770,19 +1197,34 @@
       <li><time datetime="2014-07-03T20:30">20:30</time><span>June Divided</span></li>
       <li><time datetime="2014-07-03T22:00">22:00</time><span><a href="/artists/rise-against/">Rise Against</a><span class="also">Also here 2011, 2016, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T16:00">16:00</time><span><a href="/artists/grand-union/">Grand Union</a><span class="also">Also here 2010, 2019</span></span></li>
       <li><time datetime="2014-07-03T20:00">20:00</time><span><a href="/artists/three-beers-til-dubuque/">Three Beers til Dubuque</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T16:00">16:00</time><span>Thrifttones</span></li>
       <li><time datetime="2014-07-03T18:00">18:00</time><span><a href="/artists/reverend-raven-and-the-chain-smoking-altar-boys/">Reverend Raven and The Chain Smoking Altar Boys</a><span class="also">Also here 2010, 2019</span></span></li>
       <li><time datetime="2014-07-03T20:00">20:00</time><span>Sammy Llanas</span></li>
       <li><time datetime="2014-07-03T22:00">22:00</time><span><a href="/artists/cowboy-mouth/">Cowboy Mouth</a><span class="also">Also here 2010, 2011, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T13:30">13:30</time><span><a href="/artists/returning-forward/">Returning Forward</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-07-03T15:15">15:15</time><span>Daughter &amp; Son</span></li>
@@ -790,7 +1232,12 @@
       <li><time datetime="2014-07-03T19:30">19:30</time><span>Hero Jr.</span></li>
       <li><time datetime="2014-07-03T20:30">20:30</time><span><a href="/artists/the-delta-routine/">The Delta Routine</a><span class="also">Also here 2011, 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T12:00">12:00</time><span><a href="/artists/rabid-aardvarks/">Rabid Aardvarks</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-03T15:00">15:00</time><span><a href="/artists/the-gleasons/">The Gleasons</a><span class="also">Also here 2019</span></span></li>
@@ -798,7 +1245,12 @@
       <li><time datetime="2014-07-03T20:00">20:00</time><span>Oh Honey</span></li>
       <li><time datetime="2014-07-03T22:00">22:00</time><span><a href="/artists/the-fray/">The Fray</a><span class="also">Also here 2016, 2018, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T12:30">12:30</time><span>Independent Idols</span></li>
       <li><time datetime="2014-07-03T15:00">15:00</time><span>Daniel Amedee</span></li>
@@ -808,7 +1260,12 @@
       <li><time datetime="2014-07-03T20:00">20:00</time><span><a href="/artists/trapper-schoepp-and-the-shades/">Trapper Schoepp &amp; The Shades</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-07-03T22:00">22:00</time><span><a href="/artists/the-hold-steady/">The Hold Steady</a><span class="also">Also here 2010, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-03T15:00">15:00</time><span><a href="/artists/daphni/">Daphni</a></span></li>
       <li><time datetime="2014-07-03T17:00">17:00</time><span>Jon Chi</span></li>
@@ -816,20 +1273,40 @@
       <li><time datetime="2014-07-03T20:00">20:00</time><span>Kalin &amp; Myles</span></li>
       <li><time datetime="2014-07-03T22:00">22:00</time><span><a href="/artists/somo/">SoMo</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-9">Friday, July 4</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T19:00">Bill from 19:00</time><span><a href="/artists/motley-crue/">Motley Crue</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2014-07-04T19:00">Bill from 19:00</time><span>Alice Cooper<span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T14:00">14:00</time><span>The Davis Family</span></li>
       <li><time datetime="2014-07-04T17:00">17:00</time><span><a href="/artists/terry-sims/">Terry Sims</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-04T20:00">Bill from 20:00</time><span><a href="/artists/kool-and-the-gang/">Kool and the Gang</a><span class="also">Also here 2010, 2016</span></span></li>
       <li><time datetime="2014-07-04T20:00">Bill from 20:00</time><span>Harvey Scales and the Seven Sounds</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T12:00">12:00</time><span>Dinny Bulca</span></li>
       <li><time datetime="2014-07-04T14:00">14:00</time><span>Dave Fitzpatrick Band</span></li>
@@ -838,7 +1315,12 @@
       <li><time datetime="2014-07-04T20:00">20:00</time><span>The Autumn Defense</span></li>
       <li><time datetime="2014-07-04T22:00">22:00</time><span><a href="/artists/fitz-and-the-tantrums/">Fitz and the Tantrums</a><span class="also">Also here 2011, 2012, 2016, 2021, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T14:00">14:00</time><span><a href="/artists/bel-airs/">Bel Airs</a><span class="also">Also here 2011, 2021</span></span></li>
       <li><time datetime="2014-07-04T16:00">16:00</time><span>Applaud the Collapse</span></li>
@@ -846,20 +1328,35 @@
       <li><time datetime="2014-07-04T20:00">20:00</time><span><a href="/artists/kevin-devine-and-the-goddamn-band/">Kevin Devine and the Goddamn Band</a></span></li>
       <li><time datetime="2014-07-04T22:00">22:00</time><span><a href="/artists/brand-new/">Brand New</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-07-04T16:00">16:00</time><span>Blue Light Scene</span></li>
       <li><time datetime="2014-07-04T20:00">20:00</time><span><a href="/artists/boogie-men/">Boogie Men</a><span class="also">Also here 2010, 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T16:00">16:00</time><span><a href="/artists/alex-wilson-band/">Alex Wilson Band</a><span class="also">Also here 2010, 2019, 2021</span></span></li>
       <li><time datetime="2014-07-04T17:00">17:00</time><span>Hugh Bob and the Hustle</span></li>
       <li><time datetime="2014-07-04T20:00">20:00</time><span>The Black Cadillacs</span></li>
       <li><time datetime="2014-07-04T22:00">22:00</time><span><a href="/artists/delta-rae/">Delta Rae</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T14:00">14:00</time><span>Annie B &amp; The Complication</span></li>
       <li><time datetime="2014-07-04T15:45">15:45</time><span>Zach Pietrini &amp; The Broken Bones</span></li>
@@ -867,7 +1364,12 @@
       <li><time datetime="2014-07-04T19:15">19:15</time><span>Ian &amp; The Dream</span></li>
       <li><time datetime="2014-07-04T21:00">21:00</time><span>Bright Kind<span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T12:00">12:00</time><span>The Tons 'O Fun Band</span></li>
       <li><time datetime="2014-07-04T15:00">15:00</time><span>Bobby Friss Band</span></li>
@@ -875,7 +1377,12 @@
       <li><time datetime="2014-07-04T20:00">20:00</time><span><a href="/artists/misterwives/">Misterwives</a><span class="also">Also here 2015, 2017</span></span></li>
       <li><time datetime="2014-07-04T22:00">22:00</time><span><a href="/artists/timeflies/">Timeflies</a><span class="also">Also here 2013, 2015, 2016, 2018, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T15:00">15:00</time><span>Tall Heights</span></li>
       <li><time datetime="2014-07-04T16:15">16:15</time><span>The Ballroom Thieves<span class="also">Also here 2013</span></span></li>
@@ -884,7 +1391,12 @@
       <li><time datetime="2014-07-04T20:00">20:00</time><span><a href="/artists/bad-suns/">Bad Suns</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2014-07-04T22:00">22:00</time><span><a href="/artists/bear-hands/">Bear Hands</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-04T13:00">13:00</time><span>Running Blind</span></li>
       <li><time datetime="2014-07-04T15:00">15:00</time><span>Electric Revolution</span></li>
@@ -893,21 +1405,41 @@
       <li><time datetime="2014-07-04T20:00">20:00</time><span>Black Boots</span></li>
       <li><time datetime="2014-07-04T22:00">22:00</time><span><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="also">Also here 2017</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-10">Saturday, July 5</h3>
+    <span class="n">48 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T19:00">Bill from 19:00</time><span>Fall Out Boy</span></li>
       <li><time datetime="2014-07-05T19:00">Bill from 19:00</time><span><a href="/artists/paramore/">Paramore</a></span></li>
       <li><time datetime="2014-07-05T19:00">Bill from 19:00</time><span><a href="/artists/new-politics/">New Politics</a><span class="also">Also here 2010, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T14:00">14:00</time><span><a href="/artists/boomer-nation/">Boomer Nation</a><span class="also">Also here 2019, 2021, 2022</span></span></li>
       <li><time datetime="2014-07-05T17:00">17:00</time><span><a href="/artists/bobby-way-and-the-fabulous-wayouts/">Bobby Way and The Fabulous Wayouts</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2014-07-05T20:00">Bill from 20:00</time><span><a href="/artists/thompson-square/">Thompson Square</a><span class="also">Also here 2013, 2021</span></span></li>
       <li><time datetime="2014-07-05T20:00">Bill from 20:00</time><span><a href="/artists/chasin-mason/">Chasin' Mason</a><span class="also">Also here 2010, 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T12:00">12:00</time><span>Ramshackle Shakedown</span></li>
       <li><time datetime="2014-07-05T14:00">14:00</time><span>Lorenzo Menzerschmidt</span></li>
@@ -915,7 +1447,12 @@
       <li><time datetime="2014-07-05T20:00">20:00</time><span>Rebel Grace</span></li>
       <li><time datetime="2014-07-05T22:00">22:00</time><span>Ingrid Michaelson</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T12:00">12:00</time><span>Low Commotion</span></li>
       <li><time datetime="2014-07-05T14:00">14:00</time><span><a href="/artists/sigmund-snopek/">Sigmund Snopek</a><span class="also">Also here 2011, 2021</span></span></li>
@@ -924,20 +1461,35 @@
       <li><time datetime="2014-07-05T20:00">20:00</time><span>Naima Adedapo</span></li>
       <li><time datetime="2014-07-05T22:00">22:00</time><span><a href="/artists/matisyahu/">Matisyahu</a><span class="also">Also here 2011, 2016, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T13:00">13:00</time><span><a href="/artists/downtown-harrison/">Downtown Harrison</a><span class="also">Also here 2011, 2019, 2021</span></span></li>
       <li><time datetime="2014-07-05T16:00">16:00</time><span><a href="/artists/spoiled-rotten/">Spoiled Rotten</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-05T20:00">20:00</time><span><a href="/artists/love-monkeys/">Love Monkeys</a><span class="also">Also here 2013, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T16:00">16:00</time><span><a href="/artists/michael-and-the-bystanders/">Michael and The Bystanders</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2014-07-05T18:00">18:00</time><span><a href="/artists/midnight-groove/">Midnight Groove</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-05T20:00">20:00</time><span><a href="/artists/steely-dane/">Steely Dane</a><span class="also">Also here 2019, 2021</span></span></li>
       <li><time datetime="2014-07-05T22:00">22:00</time><span><a href="/artists/gabriel-sanchez-and-the-prince-experience/">Gabriel Sanchez and the Prince Experience</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T14:00">14:00</time><span>Fur Coats for Sportsmen</span></li>
       <li><time datetime="2014-07-05T15:45">15:45</time><span><a href="/artists/the-black-saints/">The Black Saints</a><span class="also">Also here 2011</span></span></li>
@@ -945,7 +1497,12 @@
       <li><time datetime="2014-07-05T19:30">19:30</time><span><a href="/artists/herman-astro/">Herman Astro</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-05T21:00">21:00</time><span>Kane Place Record Club</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T15:00">15:00</time><span><a href="/artists/substitute/">Substitute</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2014-07-05T17:00">17:00</time><span><a href="/artists/ec-twins/">EC Twins</a></span></li>
@@ -953,7 +1510,12 @@
       <li><time datetime="2014-07-05T20:00">20:00</time><span><a href="/artists/marcus-schossow/">Marcus Schossow</a></span></li>
       <li><time datetime="2014-07-05T22:00">22:00</time><span><a href="/artists/the-crystal-method/">The Crystal Method</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T12:30">Bill from 12:30</time><span>Hour 24</span></li>
       <li><time datetime="2014-07-05T12:30">Bill from 12:30</time><span>Gabe Kubanda</span></li>
@@ -964,7 +1526,12 @@
       <li><time datetime="2014-07-05T18:45">18:45</time><span>The Last Year</span></li>
       <li><time datetime="2014-07-05T22:00">22:00</time><span><a href="/artists/phantogram/">Phantogram</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-05T15:00">15:00</time><span><a href="/artists/the-steepwater-band/">The Steepwater Band</a><span class="also">Also here 2019, 2021–2023</span></span></li>
       <li><time datetime="2014-07-05T17:00">17:00</time><span><a href="/artists/stray-voltage/">Stray Voltage</a><span class="also">Also here 2010, 2011</span></span></li>
@@ -972,19 +1539,39 @@
       <li><time datetime="2014-07-05T20:00">20:00</time><span>Larry McCray</span></li>
       <li><time datetime="2014-07-05T22:00">22:00</time><span><a href="/artists/george-thorogood-and-the-destroyers/">George Thorogood &amp; The Destroyers</a><span class="also">Also here 2018, 2021, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-11">Sunday, July 6</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Marcus Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T21:30">Bill from 21:30</time><span><a href="/artists/usher/">Usher</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-07-06T21:30">Bill from 21:30</time><span><a href="/artists/bebe-rexha/">Bebe Rexha</a><span class="also">Also here 2017, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Harris Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T17:00">17:00</time><span><a href="/artists/johnny-wad/">Johnny Wad</a><span class="also">Also here 2010, 2011, 2019, 2021, 2022</span></span></li>
       <li><time datetime="2014-07-06T20:00">Bill from 20:00</time><span><a href="/artists/cheap-trick/">Cheap Trick</a><span class="also">Also here 2016, 2018, 2022, 2023</span></span></li>
       <li><time datetime="2014-07-06T20:00">Bill from 20:00</time><span><a href="/artists/no-quarter/">No Quarter</a><span class="also">Also here 2011, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T14:00">14:00</time><span>Room to Move</span></li>
       <li><time datetime="2014-07-06T16:00">16:00</time><span>C3 Band</span></li>
@@ -992,7 +1579,12 @@
       <li><time datetime="2014-07-06T19:30">19:30</time><span>Crowder</span></li>
       <li><time datetime="2014-07-06T22:00">22:00</time><span><a href="/artists/nitty-gritty-dirt-band/">Nitty Gritty Dirt Band</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Harley-Davidson Roadhouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T12:00">12:00</time><span><a href="/artists/ecuador-manta/">Ecuador Manta</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2014-07-06T14:00">14:00</time><span>Orquesta United in Christ</span></li>
@@ -1000,12 +1592,22 @@
       <li><time datetime="2014-07-06T19:00">19:00</time><span>Domenic Marte<span class="also">Also here 2017</span></span></li>
       <li><time datetime="2014-07-06T22:00">22:00</time><span>Ismael Miranda</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jo Jo's Martini Lounge</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T16:00">16:00</time><span>Up All Night</span></li>
       <li><time datetime="2014-07-06T20:00">20:00</time><span><a href="/artists/shag/">Shag</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnson Controls World Sound Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T12:00">12:00</time><span>Cuddly Riot</span></li>
       <li><time datetime="2014-07-06T13:15">13:15</time><span>The Tritonics</span></li>
@@ -1014,7 +1616,12 @@
       <li><time datetime="2014-07-06T19:30">19:30</time><span>Mali Blues Group</span></li>
       <li><time datetime="2014-07-06T22:00">22:00</time><span><a href="/artists/bombino/">Bombino</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>KNE New Music Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T14:00">14:00</time><span>Left Of Reason</span></li>
       <li><time datetime="2014-07-06T15:45">15:45</time><span>Blood Red Boots</span></li>
@@ -1022,7 +1629,12 @@
       <li><time datetime="2014-07-06T19:30">19:30</time><span>Dogs in Ecstacy</span></li>
       <li><time datetime="2014-07-06T21:00">21:00</time><span><a href="/artists/the-fatty-acids/">The Fatty Acids</a><span class="also">Also here 2010, 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T12:00">12:00</time><span>Rocky Mountain Oyster Band</span></li>
       <li><time datetime="2014-07-06T15:00">15:00</time><span>Paper House</span></li>
@@ -1030,7 +1642,12 @@
       <li><time datetime="2014-07-06T20:00">20:00</time><span><a href="/artists/ronnie-nyles-and-tallulah-who/">Ronnie Nyles and Tallulah Who</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-07-06T22:00">22:00</time><span>Melissa Etheridge</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>U.S. Cellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T15:00">15:00</time><span>Todd Kessler and The New Folk</span></li>
       <li><time datetime="2014-07-06T16:15">16:15</time><span>Ace Reporter</span></li>
@@ -1039,7 +1656,12 @@
       <li><time datetime="2014-07-06T20:00">20:00</time><span><a href="/artists/the-orwells/">The Orwells</a></span></li>
       <li><time datetime="2014-07-06T22:00">22:00</time><span><a href="/artists/jake-bugg/">Jake Bugg</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-07-06T15:00">15:00</time><span><a href="/artists/slo-fi/">Slo-Fi</a><span class="also">Also here 2010, 2011</span></span></li>
       <li><time datetime="2014-07-06T17:00">17:00</time><span><a href="/artists/elizabeth-lyons/">Elizabeth Lyons</a><span class="also">Also here 2021</span></span></li>
@@ -1047,6 +1669,8 @@
       <li><time datetime="2014-07-06T20:00">20:00</time><span>Jacob Martin Band</span></li>
       <li><time datetime="2014-07-06T22:00">22:00</time><span><a href="/artists/cole-swindell/">Cole Swindell</a><span class="also">Also here 2017, 2019</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Summerfest 2014 lineup</h2>
@@ -1064,6 +1688,10 @@
       <li>Alice Cooper<span class="also">Also here 2013</span></li>
       <li><a href="/artists/aloe-blacc/">Aloe Blacc</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/altered-five/">Altered Five</a><span class="also">Also here 2010</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 467 acts</summary>
+    <ul class="acts">
       <li>AlterEgo</li>
       <li><a href="/artists/american-authors/">American Authors</a></li>
       <li>Animals in Human Attire</li>
@@ -1532,21 +2160,22 @@
       <li><a href="/artists/ziggy-marley/">Ziggy Marley</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/zz-ward/">ZZ Ward</a><span class="also">Also here 2013</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2014 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Summerfest in Plursky's archive.</p>
     <ul class="regs">
       <li><a href="/artists/bad-boy/">Bad Boy</a> <span class="note">8 years: 2010, 2011, 2013, 2014, 2019, 2021, 2022, 2025</span></li>
-      <li><a href="/artists/left-on-sunset/">Left on Sunset</a> <span class="note">8 years: 2010, 2011, 2014, 2019, 2021, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/left-on-sunset/">Left on Sunset</a> <span class="note">8 years: 2010, 2011, 2014, 2019, 2021–2023, 2026</span></li>
       <li>O.A.R. <span class="note">8 years: 2010, 2011, 2013, 2014, 2016, 2018, 2021, 2024</span></li>
       <li><a href="/artists/pat-mccurdy/">Pat McCurdy</a> <span class="note">8 years: 2010, 2011, 2013, 2014, 2019, 2021, 2022, 2026</span></li>
       <li><a href="/artists/third-eye-blind/">Third Eye Blind</a> <span class="note">8 years: 2011, 2014, 2015, 2017, 2019, 2022, 2025, 2026</span></li>
       <li><a href="/artists/de-la-buena/">De La Buena</a> <span class="note">7 years: 2010, 2011, 2014, 2019, 2021, 2022, 2024</span></li>
-      <li><a href="/artists/mrs-fun/">Mrs. Fun</a> <span class="note">7 years: 2014, 2019, 2021, 2022, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/mrs-fun/">Mrs. Fun</a> <span class="note">7 years: 2014, 2019, 2021–2023, 2025, 2026</span></li>
       <li><a href="/artists/neon-trees/">Neon Trees</a> <span class="note">7 years: 2010, 2011, 2013, 2014, 2019, 2021, 2024</span></li>
       <li><a href="/artists/rhythm-kings/">Rhythm Kings</a> <span class="note">7 years: 2010, 2011, 2013, 2014, 2019, 2021, 2023</span></li>
-      <li><a href="/artists/atmosphere/">Atmosphere</a> <span class="note">6 years: 2012, 2013, 2014, 2017, 2019, 2022</span></li>
+      <li><a href="/artists/atmosphere/">Atmosphere</a> <span class="note">6 years: 2012–2014, 2017, 2019, 2022</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -1581,6 +2210,26 @@
 </div>
 </main>
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

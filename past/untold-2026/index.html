@@ -40,15 +40,33 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
 <link rel="stylesheet" href="/night.css">
@@ -213,8 +231,17 @@
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Untold 2026 set times</h2>
     <p class="note">286 sets on 8 stages. All times local (Bucharest time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Thursday, August 6</h3>
+    <span class="n">74 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T18:00">18:00 – 18:30</time><span><a href="/artists/olix-and-aner-kiss-fm/">OLiX &amp; Aner // Kiss FM</a></span></li>
       <li><time datetime="2026-08-06T18:30">18:30 – 18:45</time><span><a href="/artists/alexandra-capitanescu/">ALEXANDRA CĂPITĂNESCU</a></span></li>
@@ -228,7 +255,12 @@
       <li><time datetime="2026-08-06T01:45">01:45 – 03:15</time><span><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2026-08-06T03:30">03:30 – 05:00</time><span><a href="/artists/maddix/">Maddix</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Galaxy</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T21:00">21:00 – 22:00</time><span>PERSIC B2B PAUL SVENSON</span></li>
       <li><time datetime="2026-08-06T22:00">22:00 – 23:00</time><span>RBØR<span class="also">Also here 2025</span></span></li>
@@ -237,7 +269,12 @@
       <li><time datetime="2026-08-06T03:00">03:00 – 05:00</time><span><a href="/artists/priku/">Priku</a><span class="also">Also here 2023–2025</span></span></li>
       <li><time datetime="2026-08-06T05:00">05:00 – 07:00</time><span><a href="/artists/cezar/">CEZAR</a><span class="also">Also here 2024, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Daydreaming</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T16:00">16:00 – 18:00</time><span><a href="/artists/ety/">ETY</a></span></li>
       <li><time datetime="2026-08-06T18:00">18:00 – 20:00</time><span><a href="/artists/wolo/">WOLO</a><span class="also">Also here 2025</span></span></li>
@@ -247,7 +284,12 @@
       <li><time datetime="2026-08-06T01:30">01:30 – 03:30</time><span><a href="/artists/armen-miran/">ARMEN MIRAN</a><span class="also">Also here 2021, 2025</span></span></li>
       <li><time datetime="2026-08-06T03:30">03:30 – 06:00</time><span><a href="/artists/beard2beard/">BEARD2BEARD</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Alchemy</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T17:30">17:30 – 18:15</time><span><a href="/artists/zo/">ZO</a><span class="also">Also here 2017–2019, 2021–2025</span></span></li>
       <li><time datetime="2026-08-06T18:20">18:20 – 18:40</time><span><a href="/artists/tzu/">TZU</a><span class="also">Also here 2025</span></span></li>
@@ -259,7 +301,12 @@
       <li><time datetime="2026-08-06T23:10">23:10 – 00:25</time><span><a href="/artists/gramatik/">Gramatik</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2026-08-06T00:35">00:35 – 01:50</time><span><a href="/artists/sigma/">Sigma</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Time</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T16:00">16:00 – 16:45</time><span><a href="/artists/da-vinci/">DA VINCI</a></span></li>
       <li><time datetime="2026-08-06T16:45">16:45 – 17:30</time><span><a href="/artists/viiiain/">VIIIAIN</a></span></li>
@@ -273,7 +320,12 @@
       <li><time datetime="2026-08-06T01:00">01:00 – 02:30</time><span><a href="/artists/hvmza/">HVMZA</a><span class="also">Also here 2023–2025</span></span></li>
       <li><time datetime="2026-08-06T02:30">02:30 – 04:00</time><span><a href="/artists/andre-rizo/">ANDRE RIZO</a><span class="also">Also here 2018, 2019, 2021–2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tram</h4>
+    <span class="n">16 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T16:00">16:00 – 16:35</time><span><a href="/artists/rers/">RERS</a></span></li>
       <li><time datetime="2026-08-06T16:35">16:35 – 17:10</time><span><a href="/artists/asaway/">ASAWAY</a></span></li>
@@ -292,7 +344,12 @@
       <li><time datetime="2026-08-06T03:30">03:30 – 04:15</time><span><a href="/artists/candino-d/">CANDINO D</a><span class="also">Also here 2024, 2025</span></span></li>
       <li><time datetime="2026-08-06T04:15">04:15 – 05:00</time><span><a href="/artists/christian-thomson/">CHRISTIAN THOMSON</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Retro</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T17:00">17:00 – 17:45</time><span><a href="/artists/rers/">RERS</a></span></li>
       <li><time datetime="2026-08-06T17:45">17:45 – 18:30</time><span><a href="/artists/asaway/">ASAWAY</a></span></li>
@@ -305,15 +362,30 @@
       <li><time datetime="2026-08-06T02:00">02:00 – 04:00</time><span><a href="/artists/emo-reunion/">EMO REUNION</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-06T04:00">04:00 – 06:00</time><span><a href="/artists/dan-t-and-mc-zedho/">DAN T &amp; MC ZEDHO</a><span class="also">Also here 2023–2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Soul Circle</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-06T18:00">18:00 – 19:00</time><span><a href="/artists/pilates-flow-with-andrada-veclenit/">PILATES FLOW WITH ANDRADA VECLENIȚ</a></span></li>
       <li><time datetime="2026-08-06T19:00">19:00 – 20:30</time><span><a href="/artists/songs-of-ancient-memory-alive-music-journey/">SONGS OF ANCIENT MEMORY - ALIVE MUSIC JOURNEY</a></span></li>
       <li><time datetime="2026-08-06T20:45">20:45 – 22:15</time><span><a href="/artists/reinhardt-buhr/">REINHARDT BUHR</a></span></li>
       <li><time datetime="2026-08-06T22:30">22:30 – 00:00</time><span><a href="/artists/ecstatic-dance-with-ecstatic-dance-cluj-napoca/">ECSTATIC DANCE WITH ECSTATIC DANCE CLUJ-NAPOCA</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Friday, August 7</h3>
+    <span class="n">70 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T18:00">18:00 – 18:30</time><span><a href="/artists/dj-silent-disciple/">DJ SILENT DISCIPLE</a><span class="also">Also here 2015, 2018</span></span></li>
       <li><time datetime="2026-08-07T18:40">18:40 – 19:25</time><span><a href="/artists/puya/">Puya</a><span class="also">Also here 2023–2025</span></span></li>
@@ -327,7 +399,12 @@
       <li><time datetime="2026-08-07T02:40">02:40 – 03:55</time><span><a href="/artists/marshmello/">Marshmello</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2026-08-07T04:15">04:15 – 05:15</time><span><a href="/artists/tchami/">TCHAMI</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Galaxy</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T20:30">20:30 – 21:00</time><span><a href="/artists/trixie/">TRIXIE</a></span></li>
       <li><time datetime="2026-08-07T21:00">21:00 – 21:30</time><span><a href="/artists/poltom/">POLTOM</a><span class="also">Also here 2023–2025</span></span></li>
@@ -338,7 +415,12 @@
       <li><time datetime="2026-08-07T03:00">03:00 – 05:00</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2026-08-07T05:00">05:00 – 07:00</time><span><a href="/artists/gordo/">Gordo</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Daydreaming</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T16:00">16:00 – 17:30</time><span><a href="/artists/akos/">AKOS</a><span class="also">Also here 2015, 2017–2019, 2021, 2022, 2024, 2025</span></span></li>
       <li><time datetime="2026-08-07T17:30">17:30 – 18:30</time><span><a href="/artists/danaga/">DANAGA</a><span class="also">Also here 2015, 2017–2019</span></span></li>
@@ -349,7 +431,12 @@
       <li><time datetime="2026-08-07T02:00">02:00 – 04:00</time><span><a href="/artists/mano-le-tough/">Mano Le Tough</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-07T04:00">04:00 – 06:00</time><span>AWEN(HYBRID)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Alchemy</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T17:30">17:30 – 18:15</time><span><a href="/artists/facey/">FACEY</a></span></li>
       <li><time datetime="2026-08-07T18:25">18:25 – 19:10</time><span><a href="/artists/dj-nasa/">DJ NASA</a></span></li>
@@ -360,7 +447,12 @@
       <li><time datetime="2026-08-07T23:00">23:00 – 00:00</time><span><a href="/artists/bbno/">bbno$</a></span></li>
       <li><time datetime="2026-08-07T00:10">00:10 – 01:25</time><span><a href="/artists/pendulum-dj-set/">Pendulum DJ Set</a><span class="also">Also here 2017–2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Time</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T16:00">16:00 – 16:45</time><span><a href="/artists/dario-di-bona/">DARIO DI BONA</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-07T16:45">16:45 – 17:30</time><span><a href="/artists/jay-ko/">JAY KO</a><span class="also">Also here 2017, 2023, 2024</span></span></li>
@@ -373,7 +465,12 @@
       <li><time datetime="2026-08-07T01:00">01:00 – 02:30</time><span><a href="/artists/grossomoddo/">GROSSOMODDO</a></span></li>
       <li><time datetime="2026-08-07T02:30">02:30 – 04:00</time><span>RBØR B2B TAYLLOR</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tram</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T16:00">16:00 – 18:00</time><span><a href="/artists/dezbatere-ciic-zero-move-zero-emission-mobility-initiatives/">DEZBATERE CIIC - ZERO-MOVE: ZERO EMISSION MOBILITY INITIATIVES</a></span></li>
       <li><time datetime="2026-08-07T18:00">18:00 – 18:30</time><span><a href="/artists/eric-rizescu/">ERIC RIZESCU</a></span></li>
@@ -388,7 +485,12 @@
       <li><time datetime="2026-08-07T03:00">03:00 – 04:00</time><span><a href="/artists/andrew-dum/">ANDREW DUM</a><span class="also">Also here 2018, 2019, 2021–2025</span></span></li>
       <li><time datetime="2026-08-07T04:00">04:00 – 05:00</time><span><a href="/artists/marvo/">MARVO</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Retro</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T17:00">17:00 – 17:45</time><span><a href="/artists/nill-cukjati/">NILL CUKJATI</a></span></li>
       <li><time datetime="2026-08-07T17:45">17:45 – 18:30</time><span><a href="/artists/luiree/">LUIREE</a></span></li>
@@ -400,15 +502,30 @@
       <li><time datetime="2026-08-07T01:30">01:30 – 03:30</time><span><a href="/artists/antenna/">ANTENNA</a></span></li>
       <li><time datetime="2026-08-07T03:30">03:30 – 06:00</time><span><a href="/artists/shurubel-celia/">SHURUBEL + CELIA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Soul Circle</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-07T18:00">18:00 – 19:00</time><span><a href="/artists/miracle-of-mind-meditation-by-isha/">MIRACLE OF MIND MEDITATION BY ISHA</a></span></li>
       <li><time datetime="2026-08-07T19:00">19:00 – 20:00</time><span><a href="/artists/damian-draghici-meditatii-atlasul-emotiilor/">DAMIAN DRĂGHICI - MEDITAȚII ATLASUL EMOȚIILOR</a></span></li>
       <li><time datetime="2026-08-07T20:15">20:15 – 21:45</time><span><a href="/artists/malte-marten/">MALTE MARTEN</a></span></li>
       <li><time datetime="2026-08-07T22:00">22:00 – 23:30</time><span><a href="/artists/namiri/">NAMIRÍ</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Saturday, August 8</h3>
+    <span class="n">70 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T18:00">18:00 – 19:00</time><span><a href="/artists/saguna/">ȘAGUNA</a></span></li>
       <li><time datetime="2026-08-08T19:20">19:20 – 19:50</time><span><a href="/artists/junii-sibiului-and-guests/">JUNII SIBIULUI &amp; GUESTS</a></span></li>
@@ -421,7 +538,12 @@
       <li><time datetime="2026-08-08T02:30">02:30 – 04:00</time><span><a href="/artists/martin-garrix/">Martin Garrix</a><span class="also">Also here 2016, 2017, 2019, 2021, 2023–2025</span></span></li>
       <li><time datetime="2026-08-08T04:15">04:15 – 05:15</time><span><a href="/artists/tujamo/">Tujamo</a><span class="also">Also here 2015–2019, 2021–2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Galaxy</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T21:00">21:00 – 22:15</time><span><a href="/artists/budai-house-clique/">Budai House Clique</a></span></li>
       <li><time datetime="2026-08-08T22:15">22:15 – 00:00</time><span><a href="/artists/marwan-dua/">Marwan Dua</a><span class="also">Also here 2023–2025</span></span></li>
@@ -430,7 +552,12 @@
       <li><time datetime="2026-08-08T03:45">03:45 – 05:45</time><span><a href="/artists/mau-p/">MAU P</a></span></li>
       <li><time datetime="2026-08-08T05:45">05:45 – 07:15</time><span><a href="/artists/holy-priest/">Holy Priest</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Daydreaming</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T16:00">16:00 – 17:30</time><span><a href="/artists/vladipit/">VLADIPIT</a></span></li>
       <li><time datetime="2026-08-08T17:30">17:30 – 19:00</time><span><a href="/artists/deian/">DEIAN</a></span></li>
@@ -441,7 +568,12 @@
       <li><time datetime="2026-08-08T02:00">02:00 – 04:00</time><span><a href="/artists/tinlicker-dj-set/">TINLICKER DJ SET</a></span></li>
       <li><time datetime="2026-08-08T04:00">04:00 – 06:00</time><span><a href="/artists/shimza/">Shimza</a><span class="also">Also here 2024, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Alchemy</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T17:30">17:30 – 18:00</time><span>BIPOLVR B2B CHVOS</span></li>
       <li><time datetime="2026-08-08T18:10">18:10 – 18:55</time><span><a href="/artists/yny-sebi/">YNY SEBI</a><span class="also">Also here 2022–2025</span></span></li>
@@ -453,7 +585,12 @@
       <li><time datetime="2026-08-08T23:15">23:15 – 00:15</time><span><a href="/artists/denzel-curry/">Denzel Curry</a></span></li>
       <li><time datetime="2026-08-08T00:25">00:25 – 01:40</time><span><a href="/artists/camo-and-krooked/">Camo &amp; Krooked</a><span class="also">Also here 2017, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Time</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T16:00">16:00 – 16:45</time><span><a href="/artists/ethan-english/">ETHAN ENGLISH</a></span></li>
       <li><time datetime="2026-08-08T16:45">16:45 – 17:30</time><span><a href="/artists/dansen/">DANSEN</a></span></li>
@@ -467,7 +604,12 @@
       <li><time datetime="2026-08-08T01:15">01:15 – 02:45</time><span><a href="/artists/sllash-and-doppe/">SLLASH &amp; DOPPE</a><span class="also">Also here 2019, 2021</span></span></li>
       <li><time datetime="2026-08-08T02:45">02:45 – 04:00</time><span><a href="/artists/vidojean/">VIDOJEAN</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tram</h4>
+    <span class="n">13 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T16:00">16:00 – 16:35</time><span><a href="/artists/rivera-music/">RIVERA MUSIC</a></span></li>
       <li><time datetime="2026-08-08T16:35">16:35 – 17:10</time><span><a href="/artists/sasac/">SASAC</a></span></li>
@@ -483,7 +625,12 @@
       <li><time datetime="2026-08-08T03:00">03:00 – 04:00</time><span><a href="/artists/clanker-jones/">CLANKER JONES</a><span class="also">Also here 2018, 2023, 2025</span></span></li>
       <li><time datetime="2026-08-08T04:00">04:00 – 05:00</time><span><a href="/artists/marc-rayen/">MARC RAYEN</a><span class="also">Also here 2019, 2023–2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Retro</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T17:00">17:00 – 17:45</time><span><a href="/artists/ciucu/">CIUCU</a></span></li>
       <li><time datetime="2026-08-08T17:45">17:45 – 18:30</time><span><a href="/artists/anastas/">ANASTAS</a></span></li>
@@ -495,15 +642,30 @@
       <li><time datetime="2026-08-08T01:00">01:00 – 03:30</time><span><a href="/artists/pappa-m-and-mc-dylma-arsenium/">PAPPA M &amp; MC DYLMA + ARSENIUM</a></span></li>
       <li><time datetime="2026-08-08T03:30">03:30 – 06:00</time><span><a href="/artists/aurik-and-pelin-denisa/">AURIK &amp; PELIN + DENISA</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Soul Circle</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-08T18:00">18:00 – 19:00</time><span><a href="/artists/expressive-dance-workshop-move-and-be-moved-with-cristina-nectar/">EXPRESSIVE DANCE WORKSHOP. MOVE &amp; BE MOVED WITH CRISTINA NECTAR</a></span></li>
       <li><time datetime="2026-08-08T19:00">19:00 – 20:30</time><span><a href="/artists/ape-chimba/">APE CHIMBA</a></span></li>
       <li><time datetime="2026-08-08T20:45">20:45 – 22:00</time><span><a href="/artists/nasiri/">NASIRI</a></span></li>
       <li><time datetime="2026-08-08T22:15">22:15 – 00:00</time><span><a href="/artists/awo-hybrid-dj-set-by-ape-chimba-and-pablo-vicencio/">AWO HYBRID DJ SET BY APE CHIMBA &amp; PABLO VICENCIO</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Sunday, August 9</h3>
+    <span class="n">72 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Main</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T18:00">18:00 – 18:45</time><span><a href="/artists/dan-t-digi-fm/">DAN T - DIGI FM</a></span></li>
       <li><time datetime="2026-08-09T18:55">18:55 – 19:55</time><span><a href="/artists/grasu-xxl/">Grasu XXL</a><span class="also">Also here 2017, 2018, 2021, 2024, 2025</span></span></li>
@@ -516,7 +678,12 @@
       <li><time datetime="2026-08-09T02:05">02:05 – 03:35</time><span><a href="/artists/steve-aoki/">Steve Aoki</a><span class="also">Also here 2017–2019, 2021–2024</span></span></li>
       <li><time datetime="2026-08-09T03:45">03:45 – 05:00</time><span><a href="/artists/padre-guilherme/">PADRE GUILHERME</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Galaxy</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T21:00">21:00 – 21:30</time><span><a href="/artists/celavi/">Celavi</a><span class="also">Also here 2024, 2025</span></span></li>
       <li><time datetime="2026-08-09T21:30">21:30 – 22:15</time><span><a href="/artists/just2/">JUST2</a></span></li>
@@ -526,7 +693,12 @@
       <li><time datetime="2026-08-09T03:00">03:00 – 05:00</time><span><a href="/artists/mrak/">MRAK</a></span></li>
       <li><time datetime="2026-08-09T05:00">05:00 – 07:00</time><span><a href="/artists/sara-landry/">Sara Landry</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Daydreaming</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T16:00">16:00 – 17:00</time><span><a href="/artists/julian-m/">JULIAN M</a><span class="also">Also here 2021, 2024, 2025</span></span></li>
       <li><time datetime="2026-08-09T17:00">17:00 – 18:00</time><span><a href="/artists/langerhans/">LANGERHANS</a></span></li>
@@ -538,7 +710,12 @@
       <li><time datetime="2026-08-09T03:00">03:00 – 04:30</time><span><a href="/artists/paax/">PAAX</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-09T04:30">04:30 – 06:00</time><span><a href="/artists/major-league-djz/">Major League DJz</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Alchemy</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T17:30">17:30 – 18:15</time><span><a href="/artists/dj-sauce/">DJ SAUCE</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2026-08-09T18:25">18:25 – 19:10</time><span><a href="/artists/berechet/">BERECHET</a><span class="also">Also here 2023</span></span></li>
@@ -549,7 +726,12 @@
       <li><time datetime="2026-08-09T23:00">23:00</time><span><a href="/artists/satra-b-e-n-z/">Șatra B.E.N.Z.</a><span class="also">Also here 2019, 2023–2025</span></span></li>
       <li><time datetime="2026-08-09T00:25">00:25 – 01:40</time><span><a href="/artists/andy-c/">Andy C</a><span class="also">Also here 2017, 2018, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Time</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T16:00">16:00 – 16:45</time><span><a href="/artists/cemi/">CEMI</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2026-08-09T16:45">16:45 – 17:45</time><span><a href="/artists/sean-norvis-x-miguel/">SEAN NORVIS X MIGUEL</a></span></li>
@@ -562,7 +744,12 @@
       <li><time datetime="2026-08-09T01:00">01:00 – 02:30</time><span><a href="/artists/sunnery-james-and-ryan-marciano/">SUNNERY JAMES &amp; RYAN MARCIANO</a><span class="also">Also here 2015, 2017</span></span></li>
       <li><time datetime="2026-08-09T02:30">02:30 – 04:00</time><span>TOBY ROMEO B2B ARIAS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tram</h4>
+    <span class="n">15 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T16:00">16:00 – 16:35</time><span><a href="/artists/dizzy/">DIZZY</a></span></li>
       <li><time datetime="2026-08-09T16:35">16:35 – 17:10</time><span><a href="/artists/moonica/">MOONICA</a><span class="also">Also here 2025</span></span></li>
@@ -580,7 +767,12 @@
       <li><time datetime="2026-08-09T03:00">03:00 – 04:00</time><span><a href="/artists/bipolvr/">BIPOLVR</a><span class="also">Also here 2023–2025</span></span></li>
       <li><time datetime="2026-08-09T04:00">04:00 – 05:00</time><span><a href="/artists/underr/">UNDERR</a><span class="also">Also here 2024, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Retro</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T17:00">17:00 – 17:45</time><span><a href="/artists/alexsen/">ALEXSEN</a></span></li>
       <li><time datetime="2026-08-09T17:45">17:45 – 18:30</time><span><a href="/artists/pinkfish/">PINKFISH</a></span></li>
@@ -593,12 +785,19 @@
       <li><time datetime="2026-08-09T01:30">01:30 – 03:30</time><span><a href="/artists/dan-t-and-mc-zedho/">DAN T &amp; MC ZEDHO</a><span class="also">Also here 2023–2025</span></span></li>
       <li><time datetime="2026-08-09T03:30">03:30 – 06:00</time><span><a href="/artists/pappa-m-and-mc-dylma-ellie-white/">PAPPA M &amp; MC DYLMA + ELLIE WHITE</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Soul Circle</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2026-08-09T18:00">18:00 – 21:00</time><span><a href="/artists/heartbeat-cacao-dance-ceremony-with-the-white-arrow-and-dj-ben-chi/">HEARTBEAT - CACAO DANCE CEREMONY WITH THE WHITE ARROW &amp; DJ BEN CHI</a></span></li>
       <li><time datetime="2026-08-09T21:15">21:15 – 22:30</time><span><a href="/artists/madalina-paval-orchestra/">MĂDĂLINA PAVĂL ORCHESTRA</a></span></li>
       <li><time datetime="2026-08-09T22:45">22:45 – 00:00</time><span><a href="/artists/drum-and-jam-session-with-cercul-intreg/">DRUM &amp; JAM SESSION WITH CERCUL ÎNTREG</a></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Untold 2026 lineup</h2>
@@ -616,6 +815,10 @@
       <li><a href="/artists/alex-velea-and-madatoricelli/">ALEX VELEA &amp; MADATORICELLI</a></li>
       <li><a href="/artists/alex-velea-special-show/">ALEX VELEA SPECIAL SHOW</a></li>
       <li><a href="/artists/alexandra-capitanescu/">ALEXANDRA CĂPITĂNESCU</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 257 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/alexsen/">ALEXSEN</a></li>
       <li><a href="/artists/allen/">ALLEN</a></li>
       <li><a href="/artists/anastas/">ANASTAS</a></li>
@@ -874,21 +1077,22 @@
       <li><a href="/artists/zo/">ZO</a><span class="also">Also here 2017–2019, 2021–2025</span></li>
       <li><a href="/artists/zoics/">ZOICS</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2026 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Untold in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/tujamo/">Tujamo</a> <span class="note">11 years: 2015, 2016, 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/akos/">AKOS</a> <span class="note">9 years: 2015, 2017, 2018, 2019, 2021, 2022, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/zo/">ZO</a> <span class="note">9 years: 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/andre-rizo/">ANDRE RIZO</a> <span class="note">8 years: 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/andrew-dum/">ANDREW DUM</a> <span class="note">8 years: 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/digitalove/">DIGITALOVE</a> <span class="note">8 years: 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/mahony/">MAHONY</a> <span class="note">8 years: 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/manuel-riva/">MANUEL RIVA</a> <span class="note">8 years: 2015, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/martin-garrix/">Martin Garrix</a> <span class="note">8 years: 2016, 2017, 2019, 2021, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/steve-aoki/">Steve Aoki</a> <span class="note">8 years: 2017, 2018, 2019, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/tujamo/">Tujamo</a> <span class="note">11 years: 2015–2019, 2021–2026</span></li>
+      <li><a href="/artists/akos/">AKOS</a> <span class="note">9 years: 2015, 2017–2019, 2021, 2022, 2024–2026</span></li>
+      <li><a href="/artists/zo/">ZO</a> <span class="note">9 years: 2017–2019, 2021–2026</span></li>
+      <li><a href="/artists/andre-rizo/">ANDRE RIZO</a> <span class="note">8 years: 2018, 2019, 2021–2026</span></li>
+      <li><a href="/artists/andrew-dum/">ANDREW DUM</a> <span class="note">8 years: 2018, 2019, 2021–2026</span></li>
+      <li><a href="/artists/digitalove/">DIGITALOVE</a> <span class="note">8 years: 2018, 2019, 2021–2026</span></li>
+      <li><a href="/artists/mahony/">MAHONY</a> <span class="note">8 years: 2018, 2019, 2021–2026</span></li>
+      <li><a href="/artists/manuel-riva/">MANUEL RIVA</a> <span class="note">8 years: 2015, 2017–2019, 2022, 2024–2026</span></li>
+      <li><a href="/artists/martin-garrix/">Martin Garrix</a> <span class="note">8 years: 2016, 2017, 2019, 2021, 2023–2026</span></li>
+      <li><a href="/artists/steve-aoki/">Steve Aoki</a> <span class="note">8 years: 2017–2019, 2021–2024, 2026</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -919,6 +1123,26 @@
 </div>
 </main>
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -40,15 +40,33 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
-  /* The index: each festival a name you can spot, its years a quiet row of figures. */
-  ul.fests { margin-top:20px; } ul.fests li { padding:22px 0 20px; border-bottom:1px solid var(--line); }
-  ul.fests strong { display:block; font:800 clamp(24px,6.4vw,32px)/1.08 var(--f-title); letter-spacing:-.025em; } ul.fests .note { display:block; margin:6px 0 10px; font-size:14px; }
-  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; } ul.fests .yrs a { display:flex; align-items:center; min-height:40px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; }
-  @media (min-width:760px) { ul.fests li { display:grid; grid-template-columns:320px 1fr; column-gap:40px; } ul.fests .yrs { grid-column:2; grid-row:1/3; align-self:center; } ul.fests .note { grid-column:1; margin-bottom:0; } }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
 <link rel="stylesheet" href="/night.css">
@@ -213,8 +231,17 @@
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Outside Lands 2017 set times</h2>
     <p class="note">109 sets on 6 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, August 11</h3>
+    <span class="n">36 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Lands End</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-11T12:45">12:45 – 13:35</time><span><a href="/artists/hundred-waters/">Hundred Waters</a></span></li>
       <li><time datetime="2017-08-11T14:05">14:05 – 14:55</time><span><a href="/artists/dr-octagon/">Dr. Octagon</a></span></li>
@@ -223,7 +250,12 @@
       <li><time datetime="2017-08-11T18:15">18:15 – 19:25</time><span><a href="/artists/little-dragon/">Little Dragon</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2017-08-11T20:05">20:05 – 21:55</time><span><a href="/artists/gorillaz/">Gorillaz</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sutro</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-11T12:25">12:25 – 13:10</time><span><a href="/artists/porches/">Porches</a></span></li>
       <li><time datetime="2017-08-11T13:50">13:50 – 14:30</time><span><a href="/artists/hamilton-leithauser/">Hamilton Leithauser</a></span></li>
@@ -232,7 +264,12 @@
       <li><time datetime="2017-08-11T17:40">17:40 – 18:40</time><span><a href="/artists/belle-and-sebastian/">Belle and Sebastian</a></span></li>
       <li><time datetime="2017-08-11T19:10">19:10 – 20:20</time><span><a href="/artists/fleet-foxes/">Fleet Foxes</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Twin Peaks</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-11T12:40">12:40 – 13:20</time><span><a href="/artists/sam-dew/">Sam Dew</a></span></li>
       <li><time datetime="2017-08-11T14:05">14:05 – 14:55</time><span><a href="/artists/kali-uchis/">Kali Uchis</a><span class="also">Also here 2022</span></span></li>
@@ -241,7 +278,12 @@
       <li><time datetime="2017-08-11T18:50">18:50 – 19:50</time><span><a href="/artists/future-islands/">Future Islands</a></span></li>
       <li><time datetime="2017-08-11T20:40">20:40 – 21:55</time><span><a href="/artists/alt-j/">Alt-J</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Panhandle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-11T12:00">12:00 – 12:40</time><span>BERKLEE COLLEGE OF MUSIC WITH DWILLY AND GUEST HUNTER LAMAR</span></li>
       <li><time datetime="2017-08-11T13:20">13:20 – 14:00</time><span><a href="/artists/oliver-tree/">Oliver Tree</a><span class="also">Also here 2022</span></span></li>
@@ -250,7 +292,12 @@
       <li><time datetime="2017-08-11T18:05">18:05 – 18:45</time><span><a href="/artists/sohn/">SOHN</a></span></li>
       <li><time datetime="2017-08-11T19:50">19:50 – 20:35</time><span>RAC</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The House by Heineken</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-11T12:00">12:00 – 13:30</time><span>King Most</span></li>
       <li><time datetime="2017-08-11T13:30">13:30 – 14:30</time><span><a href="/artists/dj-umami/">DJ UMAMI</a><span class="also">Also here 2022, 2025</span></span></li>
@@ -259,7 +306,12 @@
       <li><time datetime="2017-08-11T17:00">17:00 – 18:00</time><span><a href="/artists/dj-jazzy-jeff/">DJ Jazzy Jeff</a></span></li>
       <li><time datetime="2017-08-11T18:00">18:00 – 20:00</time><span><a href="/artists/brodinski/">BRODINSKI</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Presidio</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-11T12:00">12:00 – 13:00</time><span>FIELD MEDIC</span></li>
       <li><time datetime="2017-08-11T13:15">13:15 – 14:15</time><span>FIELD MEDIC</span></li>
@@ -268,8 +320,18 @@
       <li><time datetime="2017-08-11T17:50">17:50 – 18:30</time><span>OWL PAWS</span></li>
       <li><time datetime="2017-08-11T18:45">18:45 – 19:45</time><span>OWL PAWS</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, August 12</h3>
+    <span class="n">35 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Lands End</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-12T12:30">12:30 – 13:20</time><span><a href="/artists/san-fermin/">San Fermin</a></span></li>
       <li><time datetime="2017-08-12T13:50">13:50 – 14:40</time><span><a href="/artists/temples/">Temples</a></span></li>
@@ -278,7 +340,12 @@
       <li><time datetime="2017-08-12T18:00">18:00 – 19:10</time><span><a href="/artists/cage-the-elephant/">CAGE THE ELEPHANT</a></span></li>
       <li><time datetime="2017-08-12T19:55">19:55 – 21:55</time><span><a href="/artists/metallica/">Metallica</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sutro</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-12T12:00">12:00 – 12:45</time><span>John Moreland</span></li>
       <li><time datetime="2017-08-12T13:15">13:15 – 14:00</time><span><a href="/artists/joseph/">Joseph</a></span></li>
@@ -287,7 +354,12 @@
       <li><time datetime="2017-08-12T17:10">17:10 – 18:10</time><span><a href="/artists/vance-joy/">Vance Joy</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2017-08-12T18:40">18:40 – 19:50</time><span><a href="/artists/the-avett-brothers/">The Avett Brothers</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Twin Peaks</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-12T12:40">12:40 – 13:25</time><span><a href="/artists/muna/">MUNA</a></span></li>
       <li><time datetime="2017-08-12T14:10">14:10 – 15:00</time><span><a href="/artists/the-japanese-house/">The Japanese House</a><span class="also">Also here 2024</span></span></li>
@@ -296,7 +368,12 @@
       <li><time datetime="2017-08-12T19:00">19:00 – 20:05</time><span><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="also">Also here 2022, 2025</span></span></li>
       <li><time datetime="2017-08-12T20:55">20:55 – 21:55</time><span><a href="/artists/empire-of-the-sun/">Empire Of The Sun</a><span class="also">Also here 2010, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Panhandle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-12T12:00">12:00 – 12:40</time><span><a href="/artists/lawrence/">Lawrence</a></span></li>
       <li><time datetime="2017-08-12T13:25">13:25 – 14:05</time><span><a href="/artists/mondo-cozmo/">Mondo Cozmo</a></span></li>
@@ -305,7 +382,12 @@
       <li><time datetime="2017-08-12T18:20">18:20 – 19:00</time><span><a href="/artists/foxygen/">Foxygen</a></span></li>
       <li><time datetime="2017-08-12T20:05">20:05 – 20:50</time><span><a href="/artists/bomba-estereo/">Bomba Estéreo</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The House by Heineken</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-12T12:00">12:00 – 13:30</time><span>DJ TYME</span></li>
       <li><time datetime="2017-08-12T13:30">13:30 – 15:00</time><span>MOTION POTION (METALLICA SET)</span></li>
@@ -313,7 +395,12 @@
       <li><time datetime="2017-08-12T16:00">16:00 – 18:00</time><span><a href="/artists/infinity-ink/">Infinity Ink</a></span></li>
       <li><time datetime="2017-08-12T18:00">18:00 – 20:00</time><span><a href="/artists/josh-wink/">Josh Wink</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Presidio</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-12T12:00">12:00 – 13:00</time><span><a href="/artists/sweet-plot/">SWEET PLOT</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2017-08-12T13:15">13:15 – 14:15</time><span><a href="/artists/sweet-plot/">SWEET PLOT</a><span class="also">Also here 2018</span></span></li>
@@ -322,8 +409,18 @@
       <li><time datetime="2017-08-12T17:50">17:50 – 18:30</time><span>FIELD MEDIC</span></li>
       <li><time datetime="2017-08-12T18:45">18:45 – 19:45</time><span>FIELD MEDIC</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Sunday, August 13</h3>
+    <span class="n">38 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Lands End</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-13T12:10">12:10 – 13:00</time><span><a href="/artists/lee-fields-and-the-expressions/">Lee Fields &amp; The Expressions</a></span></li>
       <li><time datetime="2017-08-13T13:30">13:30 – 14:20</time><span><a href="/artists/k-flay/">K.Flay</a><span class="also">Also here 2011, 2024</span></span></li>
@@ -332,7 +429,12 @@
       <li><time datetime="2017-08-13T17:40">17:40 – 18:50</time><span><a href="/artists/lorde/">Lorde</a></span></li>
       <li><time datetime="2017-08-13T19:35">19:35 – 21:35</time><span>The Who</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sutro</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-13T12:00">12:00 – 12:45</time><span><a href="/artists/mon-laferte/">Mon Laferte</a></span></li>
       <li><time datetime="2017-08-13T13:15">13:15 – 14:00</time><span><a href="/artists/jacob-banks/">JACOB BANKS</a></span></li>
@@ -342,7 +444,12 @@
       <li><time datetime="2017-08-13T18:50">18:50 – 20:00</time><span><a href="/artists/rebelution/">Rebelution</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2017-08-13T20:45">20:45 – 21:35</time><span><a href="/artists/solange/">Solange</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Twin Peaks</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-13T12:40">12:40 – 13:20</time><span><a href="/artists/swet-shop-boys/">SWET SHOP BOYS</a></span></li>
       <li><time datetime="2017-08-13T14:00">14:00 – 14:45</time><span><a href="/artists/kamaiyah/">Kamaiyah</a></span></li>
@@ -351,7 +458,12 @@
       <li><time datetime="2017-08-13T18:40">18:40 – 19:40</time><span><a href="/artists/schoolboy-q/">Schoolboy Q</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2017-08-13T20:25">20:25 – 21:35</time><span><a href="/artists/above-and-beyond/">Above &amp; Beyond</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Panhandle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-13T12:00">12:00 – 12:40</time><span>The She's</span></li>
       <li><time datetime="2017-08-13T13:20">13:20 – 14:00</time><span><a href="/artists/marco-benevento/">Marco Benevento</a></span></li>
@@ -360,7 +472,12 @@
       <li><time datetime="2017-08-13T17:55">17:55 – 18:35</time><span><a href="/artists/how-to-dress-well/">How To Dress Well</a></span></li>
       <li><time datetime="2017-08-13T19:40">19:40 – 20:25</time><span><a href="/artists/goldroom/">Goldroom</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The House by Heineken</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-13T12:00">12:00 – 13:30</time><span>DJ Celeste Lear</span></li>
       <li><time datetime="2017-08-13T13:30">13:30 – 15:00</time><span>TekFreaks: Jeff Taisch &amp; Cosmic Selector</span></li>
@@ -370,7 +487,12 @@
       <li><time datetime="2017-08-13T17:40">17:40 – 18:30</time><span><a href="/artists/no-regular-play/">No Regular Play</a></span></li>
       <li><time datetime="2017-08-13T18:30">18:30 – 20:00</time><span>TOTALLY ENORMOUS EXTINCT DINOSAURS (DJ SET)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Presidio</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-08-13T12:00">12:00 – 13:00</time><span>OWL PAWS</span></li>
       <li><time datetime="2017-08-13T13:15">13:15 – 14:15</time><span>OWL PAWS</span></li>
@@ -379,6 +501,8 @@
       <li><time datetime="2017-08-13T17:50">17:50 – 18:30</time><span><a href="/artists/sweet-plot/">SWEET PLOT</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2017-08-13T18:45">18:45 – 19:45</time><span><a href="/artists/sweet-plot/">SWEET PLOT</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Outside Lands 2017 lineup</h2>
@@ -396,6 +520,10 @@
       <li><a href="/artists/cage-the-elephant/">CAGE THE ELEPHANT</a></li>
       <li><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="also">Also here 2022, 2025</span></li>
       <li><a href="/artists/dawes/">Dawes</a><span class="also">Also here 2010, 2013</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 82 acts</summary>
+    <ul class="acts">
       <li>DJ Celeste Lear</li>
       <li><a href="/artists/dj-jazzy-jeff/">DJ Jazzy Jeff</a></li>
       <li>DJ TYME</li>
@@ -479,6 +607,7 @@
       <li><a href="/artists/warpaint/">Warpaint</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/young-the-giant/">Young The Giant</a><span class="also">Also here 2013, 2024</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2017 bill</h2>
@@ -532,6 +661,26 @@
 </div>
 </main>
 <footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
