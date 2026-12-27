@@ -23,6 +23,7 @@ import math
 import random
 import subprocess
 import sys
+import threading
 from datetime import datetime, timedelta
 
 # Open desert beside a race track, so no one's home or venue is in the repo.
@@ -99,7 +100,29 @@ async def simulator(udid):
 
 
 async def ask(text):
-    return (await asyncio.to_thread(input, text)).strip()
+    """input() on a daemon thread, so losing the phone can end the script while it waits."""
+    loop = asyncio.get_running_loop()
+    answer = loop.create_future()
+
+    def finish(line, error):
+        if answer.done():
+            return
+        if error:
+            answer.set_exception(error)
+        else:
+            answer.set_result(line.strip())
+
+    def read():
+        line, error = "", None
+        try:
+            line = input(text)
+        except EOFError:
+            error = RuntimeError("no keyboard to read from")
+        with contextlib.suppress(RuntimeError):    # the loop has already closed
+            loop.call_soon_threadsafe(finish, line, error)
+
+    threading.Thread(target=read, daemon=True).start()
+    return await answer
 
 
 def first_set_at(text, now):
@@ -145,9 +168,12 @@ async def steps(walker):
         except ValueError:
             print("That isn't a time like 21:45.")
             continue
-        if start - datetime.now() < timedelta(minutes=7):
+        wait = start - datetime.now()
+        # A walk that would cross 08:00 waits for it (practiceWalkStart in chrome.jsx).
+        if wait < timedelta(minutes=7) or (start.hour, start.minute) == (8, 0) and wait < timedelta(minutes=END_MIN):
             break
-        print("The first set starts about 5 minutes after Start. Check the time on the phone.")
+        print("The first set starts about 5 minutes after Start, or at 08:00 for an early-morning walk. "
+              "Check the time on the phone.")
     walker.worst_gap = 0.0
     walker.where = lambda: position((datetime.now() - start).total_seconds() / 60)
     end = start + timedelta(minutes=END_MIN)
@@ -182,9 +208,10 @@ async def main():
             try:
                 await asyncio.wait({sending, walking}, return_when=asyncio.FIRST_COMPLETED)
                 if sending.done():
-                    print("\nLost the phone, so this walk doesn't count. Check the cable and start again.")
+                    print(f"\nLost the phone ({type(sending.exception()).__name__}), so this walk doesn't count. "
+                          "Check the cable, run this with --clear, and start again.")
                     walking.cancel()
-                    sending.result()
+                    return 1
                 walking.result()
             finally:
                 sending.cancel()
