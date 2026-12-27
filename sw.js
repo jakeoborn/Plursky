@@ -6,7 +6,7 @@ const TILE_CACHE = 'plursky-tiles-v1';
 const APP_VER    = 'v0000000000';
 
 // Own-origin app files â€” versioned to match what index.html requests.
-// addAll is atomic so a missed own-origin file fails the install fast.
+// Pages, scripts and data install all or nothing; pictures one by one.
 const LOCAL = [
   './',
   './index.html',
@@ -83,6 +83,14 @@ const LOCAL = [
   `./data/festivals/awakenings-2027.js?v=${APP_VER}`,
   `./data/festivals/sonar-2027.js?v=${APP_VER}`,
   `./data/festivals/creamfields-2027.js?v=${APP_VER}`,
+  `./data/festivals/lollapalooza-india-2027.js?v=${APP_VER}`,
+  `./data/festivals/primavera-sound-2027.js?v=${APP_VER}`,
+  `./data/festivals/tomorrowland-brasil-2027.js?v=${APP_VER}`,
+  `./data/festivals/electric-forest-2027.js?v=${APP_VER}`,
+  `./data/festivals/sziget-2027.js?v=${APP_VER}`,
+  `./data/festivals/lollapalooza-argentina-2027.js?v=${APP_VER}`,
+  `./data/festivals/movement-2027.js?v=${APP_VER}`,
+  `./data/festivals/veld-2027.js?v=${APP_VER}`,
   // Licensed artist-photo ledger runtime (data/artist-photos/ledger.json → build-artist-photo-ledger.mjs).
   `./data/artist-photos.js?v=${APP_VER}`,
   // One artist key for the photo lookup and the registry (artist repository M3).
@@ -91,6 +99,8 @@ const LOCAL = [
   `./data/festival-art.js?v=${APP_VER}`,
   // Festival photo galleries: Commons credits ledger (the photos load on demand).
   `./data/festival-gallery.js?v=${APP_VER}`,
+  // Each festival's own safety page (Me tab, Safety & care).
+  `./data/festival-safety.js?v=${APP_VER}`,
   // General Home's dotted world (scripts/gen-world-dots.mjs).
   `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
@@ -98,9 +108,9 @@ const LOCAL = [
   // Ground plates (mapImage targets). Not every festival module has one: ARC,
   // III Points, CRSSD and Portola ship mapMode "real" and no plate.
   //
-  // ⚠ THIS LIST IS ATOMIC. The install handler below uses cache.addAll(), which
-  // rejects as a unit — ONE entry that 404s and NOTHING here gets cached, so the
-  // whole app silently stops working offline. It only console.warn()s, so the
+  // ⚠ THE SCRIPTS, DATA AND FONTS IN THIS LIST ARE ATOMIC. The install handler
+  // below uses cache.addAll() for them, which rejects as a unit — ONE entry that
+  // 404s and no phone gets a new offline copy. It only console.warn()s, so the
   // symptom is invisible until someone is on a festival field with no signal.
   // That is why the "precache integrity" gate in scripts/verify.mjs asserts, in
   // both directions, that every mapImage is listed here and every own-origin
@@ -124,6 +134,9 @@ const LOCAL = [
   './night-dusk.webp',
   './night-peak.webp',
   './night-dawn.webp',
+  './night-prints.webp',
+  './night-booth.webp',
+  './night-speakers.webp',
   './edco-tinker-2026.webp',
   './dreamstate-socal-2026-map.webp',
   // Official map art fitted to each venue (scripts/build-geo-plate.py).
@@ -369,6 +382,7 @@ const LOCAL = [
   `./build/data.js?v=${APP_VER}`,
   `./build/supabase.js?v=${APP_VER}`,
   `./build/machine.js?v=${APP_VER}`,
+  `./build/native-location.js?v=${APP_VER}`,
   `./build/chrome.js?v=${APP_VER}`,
   `./build/home.js?v=${APP_VER}`,
   `./build/map.js?v=${APP_VER}`,
@@ -425,20 +439,56 @@ function isTile(url) {
   return TILE_HOSTS.some(h => url.includes(h));
 }
 
+// What the app cannot open without: pages, compiled scripts, festival data and
+// fonts. Pictures are the other 60% of the bytes and the app reads without them.
+const PICTURE = /\.(webp|jpe?g|png|svg)$/;
+// How long an install waits for pictures. On a crawl the app itself is worth
+// having now; a picture that did not make it is saved the first time it is seen.
+const PICTURES_WAIT_MS = 120000;
+
 self.addEventListener('install', e => {
   self.skipWaiting();
-  e.waitUntil(
-    caches.open(CACHE).then(async c => {
-      // Own-origin critical path â€” atomic, fail-fast
-      await c.addAll(LOCAL.map(u => new Request(u, { cache: 'no-store' })))
-             .catch(err => console.warn('[sw] local precache fail', err));
-      // CDN â€” best-effort, each caught individually
-      await Promise.all(CDN.map(u =>
-        c.add(new Request(u, { mode: 'cors', credentials: 'omit' }))
-         .catch(err => console.warn('[sw] cdn precache miss', u, err))
-      ));
-    })
-  );
+  e.waitUntil((async () => {
+    const older = (await caches.keys()).filter(k => k.startsWith('plursky-') && k !== CACHE && k !== TILE_CACHE);
+    const c = await caches.open(CACHE);
+    // Every deploy is a new CACHE, and activating it deletes the last one. So a
+    // worker that could not fetch the whole app must not replace one that has
+    // it: that left a phone at the venue with nothing saved. Failing the install
+    // keeps the old worker and its copy, and the browser tries again on the next
+    // open. With no older copy there is nothing to protect, so it carries on and
+    // saves files as they are used.
+    try {
+      await c.addAll(LOCAL.filter(u => !PICTURE.test(u)).map(u => new Request(u, { cache: 'no-store' })));
+    } catch (err) {
+      console.warn('[sw] local precache fail', err);
+      if (older.length) { await caches.delete(CACHE); throw err; }
+    }
+    // Artist and festival pictures and pinned CDN files carry over from the last
+    // version instead of being downloaded again on every deploy; one changed in
+    // place refreshes the next time it is shown (ownOrigin asks the network
+    // first). Maps are downloaded: a redrawn map must match its new pins. The
+    // last version's copy stands in when that fails.
+    const carry = async url => {
+      for (const k of older) {
+        const had = await (await caches.open(k)).match(url);
+        if (had) { await c.put(url, had); return true; }
+      }
+      return false;
+    };
+    const save = async (url, init) => {
+      const settled = /^(https:|\.\/(artist-photos|festival-art)\/)/.test(url);
+      try {
+        if (settled && await carry(url)) return;
+        await c.add(new Request(url, init));
+      } catch (err) {
+        console.warn('[sw] precache miss', url, err);
+        if (!settled) await carry(url).catch(() => {});
+      }
+    };
+    await Promise.all(CDN.map(u => save(u, { mode: 'cors', credentials: 'omit' })));
+    const pictures = Promise.all(LOCAL.filter(u => PICTURE.test(u)).map(u => save(u, { cache: 'no-store' })));
+    await Promise.race([pictures, new Promise(r => setTimeout(r, PICTURES_WAIT_MS))]);
+  })());
 });
 
 self.addEventListener('activate', e => {
@@ -459,9 +509,9 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   if (isPassThrough(req.url)) return;
-  // Film: the browser asks for it in byte ranges, which a cached whole file
+  // Film and audio: the browser asks for it in byte ranges, which a cached whole file
   // cannot answer. It goes straight to the network; offline, the still shows.
-  if (/\.mp4(\?|$)/.test(req.url)) return;
+  if (/\.(mp4|mp3)(\?|$)/.test(req.url)) return;
 
   // Map tiles + style + glyphs + sprites: cache-first into the dedicated
   // tile cache. Tiles for a given (z, x, y) are immutable so we never need
@@ -471,11 +521,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       caches.match(req).then(cached => {
         if (cached) return cached;
-        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => {
-          if (resp && resp.status === 200)
-            caches.open(TILE_CACHE).then(c => c.put(req, resp.clone()));
-          return resp;
-        }).catch(() => cached);
+        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => keep(e, TILE_CACHE, req, resp));
       })
     );
     return;
@@ -486,11 +532,7 @@ self.addEventListener('fetch', e => {
     e.respondWith(
       caches.match(req).then(cached => {
         if (cached) return cached;
-        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => {
-          if (resp && resp.status === 200)
-            caches.open(CACHE).then(c => c.put(req, resp.clone()));
-          return resp;
-        });
+        return fetch(req, { mode: 'cors', credentials: 'omit' }).then(resp => keep(e, CACHE, req, resp));
       })
     );
     return;
@@ -521,7 +563,22 @@ self.addEventListener('fetch', e => {
 // no-deadline path below.
 const OWN_DEADLINE_MS = 3000;
 
+// Save a copy and hand the response on. The copy is taken now: once the page
+// starts reading the response it can no longer be copied.
+function keep(e, name, req, resp) {
+  if (resp && resp.status === 200) {
+    const copy = resp.clone();
+    e.waitUntil(caches.open(name).then(c => c.put(req, copy)).catch(() => {}));
+  }
+  return resp;
+}
+
 async function ownOrigin(e, req) {
+  // A file asked for by this version never changes: the saved copy is the file.
+  if (new URL(req.url).searchParams.get('v') === APP_VER) {
+    const same = await caches.match(req);
+    if (same) return same;
+  }
   let saved = null;
   const net = fetch(req, { cache: 'no-store' }).then(async resp => {
     if (!resp || resp.status !== 200) return resp;
@@ -540,7 +597,14 @@ async function ownOrigin(e, req) {
     // Nothing saved for this URL (first visit, or a new deploy's files): wait
     // for the network as before; offline falls back to the app shell.
     try { return await net; }
-    catch { return (await caches.match('./index.html')) || Response.error(); }
+    catch {
+      // The signal died between a new index.html and its scripts: the last
+      // version of the same file, never the page's HTML in place of a script.
+      const last = await caches.match(req, { ignoreSearch: true });
+      if (last) return last;
+      if (req.mode !== 'navigate' && /\.(js|css|json)$/.test(new URL(req.url).pathname)) return Response.error();
+      return (await caches.match('./index.html')) || Response.error();
+    }
   }
   let timer;
   const deadline = new Promise(r => { timer = setTimeout(() => r(null), OWN_DEADLINE_MS); });

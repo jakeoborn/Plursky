@@ -1,6 +1,10 @@
 var SUPABASE_URL = "https://pzoijbqsbbwyuyjinjtj.supabase.co";
 var SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6b2lqYnFzYmJ3eXV5amluanRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzczNTY4OTYsImV4cCI6MjA5MjkzMjg5Nn0.193dyHNHbc_zsm6l6UfQnpz4jXqRoPFBC4TWylyFPfA";
-var _sb = SUPABASE_URL && SUPABASE_ANON ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON) : null;
+var _sb = SUPABASE_URL && SUPABASE_ANON ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, {
+  auth: {
+    flowType: "pkce"
+  }
+}) : null;
 var PAYWALL_EVENTS_ON = false;
 var PAYWALL_EVENT_NAMES = ["offer_shown", "offer_accept", "offer_decline", "cancel_save"];
 function _paywallSlug(s) {
@@ -92,12 +96,16 @@ async function sbSignInWithApple() {
       if (!identityToken) return {
         error: "Apple did not return an identity token."
       };
-      try {
-        var given = res?.response?.givenName || "";
-        var family = res?.response?.familyName || "";
-        var full = `${given} ${family}`.trim();
-        if (full) localStorage.setItem("plursky_apple_name", full);
-      } catch {}
+      var who = res.response;
+      if (who.user && (who.givenName || who.familyName)) {
+        _appleWho = {
+          user: who.user,
+          given: who.givenName,
+          family: who.familyName,
+          email: who.email
+        };
+        _withRoom(() => localStorage.setItem(_APPLE_KEY, JSON.stringify(_appleWho)));
+      }
       var out = await _sb.auth.signInWithIdToken({
         provider: "apple",
         token: identityToken,
@@ -117,18 +125,6 @@ async function sbSignInWithApple() {
           error: out.error.message
         };
       }
-      var who = res?.response || {};
-      if (who.givenName || who.familyName || who.email) {
-        try {
-          await _sb.auth.updateUser({
-            data: {
-              full_name: [who.givenName, who.familyName].filter(Boolean).join(" ") || undefined,
-              email: who.email || undefined
-            }
-          });
-        } catch {}
-      }
-      plurskyClaimProviderName(who.givenName);
       return {
         error: null
       };
@@ -254,19 +250,27 @@ async function sbDeleteAccount() {
       }
     });
     var body = await res.json().catch(() => ({}));
-    if (!res.ok) return {
+    if (!res.ok && !(res.status === 401 && (await _sb.auth.getUser(accessToken)).error?.code === "user_not_found")) return {
       error: body?.error || `delete failed (${res.status})`
     };
-    try {
-      await _sb.auth.signOut();
-    } catch {}
-    try {
-      localStorage.removeItem("plursky_apple_name");
-      localStorage.removeItem("spotify_profile");
-      localStorage.removeItem("spotify_token");
-      localStorage.removeItem("spotify_refresh_token");
-      localStorage.removeItem("spotify_expires");
-    } catch {}
+    _dropSession();
+    var owner = _readMarks(_OWNER_KEY),
+      photo = _totemId();
+    if (!owner || owner === session.user?.id) {
+      _stopTracking();
+      _cancelAlerts(_alertIds());
+      _moveThings(() => {
+        for (var k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || _isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k)) localStorage.removeItem(k);
+        var ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
+        if (ids.length) try {
+          localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])]));
+        } catch {}
+      });
+      _leaving = true;
+      if (typeof indexedDB !== "undefined") await Promise.race([_totem(s => s.delete(photo)), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+    }
+    _cloudSeen = null;
+    _restart();
     return {
       error: null
     };
@@ -277,8 +281,44 @@ async function sbDeleteAccount() {
   }
 }
 async function sbSignOut() {
-  if (!_sb) return;
-  await _sb.auth.signOut();
+  if (!_sb) return {
+    error: null
+  };
+  var {
+    data
+  } = await _sb.auth.getSession();
+  var user = data?.session?.user;
+  await _keepTracking();
+  var {
+    error
+  } = await _sb.auth.signOut();
+  if (error) return {
+    error: "failed"
+  };
+  var owner = _readMarks(_OWNER_KEY) || user?.id;
+  if (!owner || user && user.id !== owner) return {
+    error: null
+  };
+  if (!_moveThings(() => _setAside(owner))) return {
+    error: "full"
+  };
+  _stopTracking();
+  localStorage.removeItem(_OWNER_KEY);
+  _restart();
+  return {
+    error: null
+  };
+}
+function _dropSession() {
+  for (var k of _storedKeys()) if (/^sb-.+-auth-token$/.test(k)) localStorage.removeItem(k);
+}
+async function _keepTracking() {
+  if (typeof setTrackDrainNative === "function") await Promise.race([setTrackDrainNative(), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+}
+function _stopTracking() {
+  try {
+    if (typeof _setTrackNative === "function") _setTrackNative()?.disarm()?.catch?.(() => {});
+  } catch {}
 }
 async function sbGetUser() {
   if (!_sb) return null;
@@ -341,7 +381,12 @@ function sbOnAuthChange(cb) {
   var {
     data
   } = _sb.auth.onAuthStateChange((event, session) => {
-    cb(event, session?.user || null, session);
+    var user = session?.user,
+      theirs = !user || _claimDevice(user.id) || _stillTheirs(user.id);
+    if (!theirs && (_leaving || _readMarks(_OWNER_KEY))) return;
+    cb(event, user || null, session);
+    if (!theirs) return;
+    if (user) _finishAppleName(user);
     if (event === "SIGNED_IN" && session?.provider_token) {
       try {
         localStorage.setItem("spotify_token", session.provider_token);
@@ -393,35 +438,59 @@ function _slimMomentsForSync(all) {
   return out;
 }
 var _MOMENTS_SYNC_BUDGET = 2000000;
-async function sbPush(artistIds, notes) {
-  if (!_sb) return;
-  var user = await sbGetUser();
-  if (!user) return;
-  var row = {
-    user_id: user.id,
-    updated_at: new Date().toISOString()
+async function sbPush(artistIds, tries = 0) {
+  if (!_sb) return {
+    error: "offline"
   };
-  var server = {};
-  try {
-    var {
-      data
-    } = await _sb.from("user_data").select("artist_ids, notes, meta").eq("user_id", user.id).single();
-    if (data && typeof data === "object") server = data;
-  } catch {}
-  row.artist_ids = Array.isArray(artistIds) ? artistIds : Array.isArray(server.artist_ids) ? server.artist_ids : [];
-  row.notes = notes && typeof notes === "object" ? notes : server.notes && typeof server.notes === "object" ? server.notes : {};
+  if (!_cloudSetState) return {
+    error: "unread"
+  };
+  var user = await sbGetUser();
+  if (!user) return {
+    error: "signin"
+  };
+  if (!_claimDevice(user.id)) return {
+    error: _leaving ? "switched" : "full"
+  };
+  _finishAppleName(user);
+  var row = {
+    user_id: user.id
+  };
+  var read = await _readCloudRow(user.id);
+  if (read.error) return {
+    error: "unread"
+  };
+  if (!_stillTheirs(user.id)) return {
+    error: "switched"
+  };
+  var server = read.row || {};
+  row.updated_at = new Date(Math.max(Date.now(), (Date.parse(server.updated_at) || 0) + 1)).toISOString();
+  if (_mergeCloudRow(user, read.row)) return _cloudPush;
   var serverMeta = server.meta && typeof server.meta === "object" ? server.meta : {};
   row.meta = {
     ...serverMeta
   };
   delete row.meta.momentsSyncWarning;
+  var marks = _savedMarks(server);
+  row.notes = _mergeNotes(_readMarks("artist_notes_v1"), server, marks);
+  var lists = _readLocalSaved(),
+    open = _openFestivalId();
+  if (open && Array.isArray(artistIds)) lists[open] = artistIds;
+  row.meta.saved_by_festival = {};
+  for (var fid of new Set([...Object.keys(_savedByFestival(serverMeta)), ...Object.keys(lists)])) {
+    row.meta.saved_by_festival[fid] = _mergeFestival(lists[fid], server, fid, marks);
+  }
+  row.artist_ids = row.meta.saved_by_festival[open] || (Array.isArray(server.artist_ids) ? server.artist_ids : []);
+  row.meta.dm_secret = _isDmSecret(serverMeta.dm_secret) && serverMeta.dm_secret !== _dmDead() ? serverMeta.dm_secret : _dmSecret();
+  _dmAdopt(row.meta.dm_secret);
+  row.meta.removed_at = marks.removed;
+  row.meta.saved_at = marks.saved;
+  var unsorted = [...new Set([...(serverMeta.unsorted_saved || []), ..._freshList(server)])];
+  if (unsorted.length) row.meta.unsorted_saved = unsorted;
+  row.meta.sorted_at = row.updated_at;
   try {
     var raw = localStorage.getItem("spotify_profile");
     if (raw) row.meta.spotify = JSON.parse(raw);
-  } catch {}
-  try {
-    var removedRaw = localStorage.getItem("plursky_removed_at_v1");
-    if (removedRaw) row.meta.removed_at = JSON.parse(removedRaw);
   } catch {}
   var momentRemoved = {};
   try {
@@ -431,7 +500,8 @@ async function sbPush(artistIds, notes) {
   try {
     var momentsRaw = localStorage.getItem("plursky_moments_v1");
     if (momentsRaw) {
-      var slim = _slimMomentsForSync(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
+      var here = _accountMoments(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
+      var slim = _slimMomentsForSync(_mergeCloudMoments(here, serverMeta.moments, momentRemoved).local);
       var size = JSON.stringify(slim).length;
       if (size <= _MOMENTS_SYNC_BUDGET) {
         row.meta.moments = slim;
@@ -444,20 +514,629 @@ async function sbPush(artistIds, notes) {
       }
     }
   } catch {}
-  await _sb.from("user_data").upsert(row);
+  var wrote = await _writeCloudRow(row, read.row);
+  if (wrote === "raced") return tries < 4 ? sbPush(artistIds, tries + 1) : {
+    error: "failed"
+  };
+  if (wrote !== "ok") return {
+    error: "failed"
+  };
+  _cloudSeen = {
+    user: user.id,
+    at: Date.parse(row.updated_at)
+  };
+  return {
+    error: null
+  };
 }
-function mergeCloudSaved(localSaved, cloud, removedAt) {
-  var cloudUpdated = cloud && cloud.updated_at || new Date(0).toISOString();
-  var union = new Set([...(localSaved || []), ...(cloud && cloud.artist_ids || [])]);
-  for (var [id, ts] of Object.entries(removedAt || {})) {
-    if (ts > cloudUpdated) union.delete(id);
+var _OWNER_KEY = "plursky_cloud_user_v1";
+function _asideKey(userId, key) {
+  return `plursky_aside_v1~${userId}~${key}~`;
+}
+var _pageUser = (() => {
+  try {
+    return JSON.parse(localStorage.getItem(_OWNER_KEY)) || null;
+  } catch {
+    return null;
   }
-  return [...union];
+})();
+function _isPersonal(key) {
+  if (key.startsWith("plursky_plus_")) return false;
+  return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key)) || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_scan_seen_v1", "am_native_connected_v1"].includes(key);
+}
+function _storedKeys() {
+  var out = [];
+  for (var i = 0; i < localStorage.length; i++) out.push(localStorage.key(i));
+  return out;
+}
+function _claimDevice(userId) {
+  return !_leaving && _moveThings(() => _claim(userId));
+}
+function _claim(userId) {
+  var owner = _readMarks(_OWNER_KEY) || null;
+  if (owner !== _pageUser) {
+    _restart();
+    return false;
+  }
+  if (owner && owner !== userId) {
+    if (!_setAside(owner)) {
+      _noRoom();
+      return false;
+    }
+    _stopTracking();
+  }
+  if (owner !== userId && !_withRoom(() => _putKey(_OWNER_KEY, JSON.stringify(userId)))) {
+    window.plurskyToast?.("Not backed up: this device's storage is full");
+    if (owner) {
+      localStorage.removeItem(_OWNER_KEY);
+      _restart();
+    }
+    return false;
+  }
+  if (_bringBack(userId) || owner && owner !== userId) {
+    _restart(_dropTwicePhotos());
+    return false;
+  }
+  if (_pageUser !== userId) {
+    _pageUser = userId;
+    _claimTotem();
+  }
+  return true;
+}
+function _stillTheirs(userId) {
+  return _readMarks(_OWNER_KEY) === userId;
+}
+try {
+  var check = () => {
+    if ((_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart();
+  };
+  window.addEventListener("storage", e => {
+    if (e.key === _OWNER_KEY) check();
+  });
+  window.addEventListener("pageshow", e => {
+    if (e.persisted) check();
+  });
+} catch {}
+var _leaving = false,
+  _moving = false;
+function _restart(first) {
+  _leaving = true;
+  var go = () => window.location.reload();
+  if (first) Promise.race([first, new Promise(r => setTimeout(r, 2000))]).then(go, go);else go();
+}
+function _staleWrite(key) {
+  if (_moving || !_isPersonal(key)) return false;
+  if (_leaving) return true;
+  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;
+  _restart();
+  return true;
+}
+function _guardStorage(proto) {
+  var _loop = function () {
+    var real = proto[name];
+    proto[name] = function (key, value) {
+      var stale = false;
+      try {
+        stale = this === localStorage && _staleWrite(String(key));
+      } catch {}
+      if (!stale) return real.call(this, key, value);
+    };
+  };
+  for (var name of ["setItem", "removeItem"]) {
+    _loop();
+  }
+}
+function _moveThings(fn) {
+  _moving = true;
+  try {
+    return fn();
+  } finally {
+    _moving = false;
+  }
+}
+var _APPLE_KEY = "plursky_apple_pending_v1";
+var _namingApple = false,
+  _appleWho = null;
+function _finishAppleName(user) {
+  var who = _appleWho || _readMarks(_APPLE_KEY);
+  if (!who?.user || _namingApple || !_stillTheirs(user?.id)) return;
+  if (![...(user.identities || []).map(i => i?.identity_data?.sub || i?.id), user.user_metadata?.sub].includes(who.user)) return;
+  var full = [who.given, who.family].filter(Boolean).join(" ");
+  if (full) try {
+    localStorage.setItem("plursky_apple_name", full);
+  } catch {}
+  plurskyClaimProviderName(who.given);
+  _namingApple = true;
+  setTimeout(() => {
+    _sb.auth.updateUser({
+      data: {
+        full_name: full || undefined,
+        email: who.email || undefined
+      }
+    }).then(r => {
+      if (!r?.error) {
+        _appleWho = null;
+        localStorage.removeItem(_APPLE_KEY);
+      }
+    }).catch(() => {}).then(() => {
+      _namingApple = false;
+    });
+  }, 0);
+}
+var _noRoomSaid = false;
+function _noRoom() {
+  if (_noRoomSaid) return;
+  _noRoomSaid = true;
+  setTimeout(() => {
+    _sb.auth.signOut({
+      scope: "local"
+    }).catch(() => ({
+      error: true
+    })).then(r => {
+      if (r?.error) _dropSession();
+      _noRoomSaid = false;
+      window.plurskyToast?.("Not signed in: this device's storage is full, and it still holds another account's data");
+    });
+  }, 0);
+}
+function _setAside(owner) {
+  var alerts = _alertIds(),
+    done = [];
+  for (var k of _storedKeys()) {
+    if (k.startsWith("plursky_aside_v1~") || !_isPersonal(k)) continue;
+    var to = _asideKey(owner, k),
+      had = _readKey(_asideKey(owner, k));
+    if (_moveKey(to, k, had === null ? null : _mergeStored(k, had, _readKey(k), false))) done.push([k, to, had]);else {
+      for (var [from, was, old] of done.reverse()) {
+        _moveKey(from, was, null);
+        if (old !== null) try {
+          _putKey(was, old);
+        } catch {}
+      }
+      return false;
+    }
+  }
+  _cancelAlerts(alerts);
+  return true;
+}
+function _bringBack(userId) {
+  var prefix = _asideKey(userId, "").slice(0, -1);
+  var any = false;
+  for (var k of _storedKeys().filter(k => k.startsWith(prefix))) {
+    var own = k.slice(prefix.length, -1),
+      here = _readKey(own);
+    if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;else _twicePhotos.length = 0;
+  }
+  return any;
+}
+var _twicePhotos = [];
+function _dropTwicePhotos() {
+  var ids = _twicePhotos.splice(0);
+  return ids.length ? _totem(s => {
+    for (var id of ids) {
+      s.delete(id);
+    }
+  }).catch(() => {}) : null;
+}
+function _mergeStored(key, old, now, keepOld) {
+  if (key.startsWith("spotify_")) return keepOld ? old : now;
+  var a, b;
+  try {
+    a = JSON.parse(old);
+    b = JSON.parse(now);
+  } catch {
+    return keepOld ? old : now;
+  }
+  var rec = v => v && typeof v === "object" && !Array.isArray(v);
+  var list = (x, y) => {
+    var seen = new Set();
+    return [...x, ...y].filter(v => {
+      var s = JSON.stringify(v);
+      return !seen.has(s) && seen.add(s);
+    });
+  };
+  if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify(list(a, b));
+  if (!rec(a) || !rec(b)) return keepOld ? old : now;
+  if (key === "plursky_moments_v1") {
+    var print = m => m?._contentSha256 || m?._fingerprint,
+      had = new Map(Object.values(a).flat().filter(print).map(m => [print(m), m]));
+    for (var n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => {
+      var kept = had.get(print(m));
+      if (!kept) return true;
+      var byHand = m.tagSource && m.autoTagged === false,
+        own = ["id", "photoId", "posterId", "createdAt", "backedUp", "backedUpBytes"];
+      for (var [k, v] of Object.entries(m)) if (!own.includes(k) && (byHand && /^(artistId|stageId|night|festivalId|autoTagged|needsRetag|tag[A-Z].*)$/.test(k) || v && !kept[k])) kept[k] = v;
+      if (keepOld && m.photoId && m.photoId !== kept.photoId) _twicePhotos.push(m.photoId);
+      return false;
+    });
+    return JSON.stringify(_mergeCloudMoments(b, a).local);
+  }
+  if (key === "plursky_dm_pins_v1") return JSON.stringify(keepOld ? {
+    ...b,
+    ...a
+  } : {
+    ...a,
+    ...b
+  });
+  if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
+  var join = (x, y) => {
+    if (Array.isArray(x) && Array.isArray(y)) return list(x, y);
+    if (!rec(x) || !rec(y)) return y === undefined ? x : y;
+    var out = {
+      ...x,
+      ...y
+    };
+    for (var k of Object.keys(x)) out[k] = join(x[k], y[k]);
+    return out;
+  };
+  return JSON.stringify(join(a, b));
+}
+function _alertIds() {
+  try {
+    return (_readMarks("reminders_v1") || []).map(p => p && p.notifId).filter(n => typeof n === "number");
+  } catch {
+    return [];
+  }
+}
+function _cancelAlerts(ids) {
+  try {
+    if (ids.length) _capLocalNotifications()?.cancel({
+      notifications: ids.map(id => ({
+        id
+      }))
+    })?.catch?.(() => {});
+  } catch {}
+}
+function _moveKey(to, from, value) {
+  var v = _takeKey(from);
+  if (_withRoom(() => localStorage.setItem(to, value === null ? v : value))) return true;
+  try {
+    _putKey(from, v);
+  } catch {}
+  return false;
+}
+function _takeKey(key) {
+  var v = localStorage.getItem(key);
+  localStorage.removeItem(key);
+  return v;
+}
+function _readKey(key) {
+  return localStorage.getItem(key);
+}
+function _putKey(key, v) {
+  localStorage.setItem(key, v);
+}
+function _withRoom(write) {
+  try {
+    write();
+    return true;
+  } catch {}
+  for (var k of _storedKeys()) if (_storageKeyClass(k) === "cache" && !/^(plursky_packs|spotify_)/.test(k)) localStorage.removeItem(k);
+  try {
+    write();
+    return true;
+  } catch {
+    return false;
+  }
+}
+function _accountMoments(all) {
+  var skip = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  if (!skip.size || !all || typeof all !== "object") return all;
+  return Object.fromEntries(Object.entries(all).map(([n, arr]) => [n, Array.isArray(arr) ? arr.filter(m => !skip.has(m?.id)) : arr]));
+}
+async function _readCloudRow(userId) {
+  try {
+    var {
+      data,
+      error
+    } = await _sb.from("user_data").select("user_id, artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
+    return error ? {
+      error: "failed"
+    } : {
+      row: data || null
+    };
+  } catch {
+    return {
+      error: "failed"
+    };
+  }
+}
+function _totemId() {
+  return _pageUser ? "crew_totem~" + _pageUser : "crew_totem";
+}
+function _totem(run) {
+  return new Promise((done, fail) => {
+    var open = indexedDB.open("plursky_memories", 1);
+    open.onupgradeneeded = () => {
+      if (!open.result.objectStoreNames.contains("photos")) open.result.createObjectStore("photos", {
+        keyPath: "id"
+      });
+    };
+    open.onerror = () => fail(open.error);
+    open.onsuccess = () => {
+      var tx = open.result.transaction("photos", "readwrite"),
+        out = run(tx.objectStore("photos"));
+      tx.oncomplete = () => {
+        open.result.close();
+        done(out?.result);
+      };
+      tx.onerror = tx.onabort = () => {
+        open.result.close();
+        fail(tx.error);
+      };
+    };
+  });
+}
+function _claimTotem() {
+  var id = _totemId();
+  if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
+  return _totem(s => {
+    var r = s.get("crew_totem"),
+      mine = s.get(id);
+    mine.onsuccess = () => {
+      if (r.result) {
+        if (!mine.result) s.put({
+          ...r.result,
+          id
+        });
+        s.delete("crew_totem");
+      }
+    };
+  }).catch(() => {});
+}
+function _unlinkedCount() {
+  var ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  return ids.size ? Object.values(_readMarks("plursky_moments_v1") || {}).flat().filter(m => ids.has(m?.id)).length : 0;
+}
+function sbKeepUnlinked() {
+  var ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []),
+    all = _readMarks("plursky_moments_v1") || {};
+  for (var n of Object.keys(all)) if (Array.isArray(all[n])) all[n] = all[n].map(m => {
+    if (!ids.has(m?.id)) return m;
+    var {
+      backedUp,
+      backedUpBytes,
+      ...rest
+    } = m;
+    return rest;
+  });
+  try {
+    localStorage.setItem("plursky_moments_v1", JSON.stringify(all));
+    localStorage.removeItem("plursky_moments_unlinked_v1");
+  } catch {
+    return;
+  }
+  window.dispatchEvent(new Event("plursky-moments-change"));
+}
+async function _writeCloudRow(row, was) {
+  var t = _sb.from("user_data");
+  try {
+    if (!was) {
+      var {
+        error: _error
+      } = await t.insert(row);
+      return !_error ? "ok" : _error.code === "23505" ? "raced" : "failed";
+    }
+    var same = t.update(row).eq("user_id", row.user_id);
+    var {
+      data,
+      error
+    } = await (was.updated_at ? same.eq("updated_at", was.updated_at) : same.is("updated_at", null)).select("user_id");
+    return error ? "failed" : data?.length ? "ok" : "raced";
+  } catch {
+    return "failed";
+  }
+}
+function _openFestivalId() {
+  return typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id || null;
+}
+function _savedByFestival(meta) {
+  var m = meta && meta.saved_by_festival;
+  return m && typeof m === "object" && !Array.isArray(m) ? m : {};
+}
+function _readLocalSaved() {
+  var out = {};
+  for (var i = 0; i < localStorage.length; i++) {
+    var m = /^(.+)_saved_v1$/.exec(localStorage.key(i) || "");
+    if (!m) continue;
+    try {
+      var v = JSON.parse(localStorage.getItem(`${m[1]}_saved_v1`));
+      if (Array.isArray(v)) out[m[1]] = v;
+    } catch {}
+  }
+  return out;
+}
+var _cloudSeen = null;
+var _cloudSetState = null;
+var _cloudPush = null;
+function sbUseCloudState(setState) {
+  _cloudSetState = setState;
+}
+async function sbMergeCloud(user) {
+  if (!_sb || !user || !_claimDevice(user.id)) return;
+  var {
+    row,
+    error
+  } = await _readCloudRow(user.id);
+  if (!error && _stillTheirs(user.id)) _mergeCloudRow(user, row);
+}
+function _mergeCloudRow(user, row) {
+  var at = row && Date.parse(row.updated_at) || 0;
+  if (!_cloudSetState || _cloudSeen?.user === user.id && _cloudSeen.at === at) return false;
+  _cloudSeen = {
+    user: user.id,
+    at
+  };
+  if (row) _applyCloudRow(row, _cloudSetState);
+  _cloudPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({
+    error: "failed"
+  }));
+  return true;
+}
+function _readMarks(key) {
+  try {
+    return JSON.parse(localStorage.getItem(key));
+  } catch {
+    return null;
+  }
+}
+function _localMarks() {
+  var removed = _mergeMomentTombstones(_readMarks("plursky_removed_at_v1"));
+  var saved = _readMarks("plursky_saved_at_v1");
+  if (!saved) {
+    saved = {};
+    var now = new Date().toISOString();
+    for (var id of Object.values(_readLocalSaved()).flat()) saved[id] = removed[id] > now ? removed[id] : now;
+    try {
+      localStorage.setItem("plursky_saved_at_v1", JSON.stringify(saved));
+    } catch {}
+  }
+  return {
+    removed: _mergeMomentTombstones(removed, _unstored.removed),
+    saved: _mergeMomentTombstones(saved, _unstored.saved)
+  };
+}
+var _unstored = {
+  removed: {},
+  saved: {}
+};
+function _mark(kind, id) {
+  var marks = _localMarks();
+  var last = Math.max(Date.parse(marks.saved[id]) || 0, Date.parse(marks.removed[id]) || 0);
+  marks[kind][id] = _unstored[kind][id] = new Date(Math.max(Date.now(), last + 1)).toISOString();
+  try {
+    if (kind === "saved") localStorage.setItem("plursky_saved_at_v1", JSON.stringify(marks.saved));else localStorage.setItem("plursky_removed_at_v1", JSON.stringify(marks.removed));
+    _unstored[kind] = {};
+  } catch {}
+}
+function sbMarkSaved(id) {
+  _mark("saved", id);
+}
+function sbMarkRemoved(id) {
+  _mark("removed", id);
+}
+var _notTheirChange = new WeakSet();
+function sbNoteSavedChange(before, after) {
+  if (before === after || _notTheirChange.has(after)) return;
+  for (var id of after) if (!before.includes(id)) sbMarkSaved(id);
+  for (var _id of before) if (!after.includes(_id)) sbMarkRemoved(_id);
+}
+function sbQuietSaved(list) {
+  _notTheirChange.add(list);
+  return list;
+}
+function _savedMarks(cloud) {
+  var meta = cloud.meta || {};
+  var local = _localMarks();
+  var removed = _mergeMomentTombstones(meta.removed_at, local.removed),
+    saved = _mergeMomentTombstones(meta.saved_at, local.saved);
+  for (var id of _freshList(cloud)) if (removed[id] && removed[id] <= _rowTime(cloud) && !(saved[id] >= removed[id])) saved[id] = _rowTime(cloud);
+  return {
+    removed,
+    saved,
+    localSaved: local.saved,
+    cloudSaved: meta.saved_at || {}
+  };
+}
+function _rowTime(cloud) {
+  return cloud?.updated_at ? new Date(cloud.updated_at).toISOString() : "";
+}
+function _fromOlderApp(cloud) {
+  var at = cloud.meta?.sorted_at;
+  return !(at && Date.parse(at) === Date.parse(cloud.updated_at));
+}
+function _freshList(cloud) {
+  return _fromOlderApp(cloud) ? cloud.artist_ids || [] : [];
+}
+function mergeCloudSaved(localSaved, cloud, removedAt, savedAt = {}, sorted = []) {
+  var fresh = new Set(cloud?.artist_ids || []);
+  return [...new Set([...(localSaved || []), ...sorted, ...fresh])].filter(id => {
+    var gone = removedAt?.[id];
+    return !gone || savedAt[id] >= gone || fresh.has(id) && gone <= _rowTime(cloud);
+  });
+}
+function _mergeFestival(here, cloud, fid, marks) {
+  var own = _savedByFestival(cloud.meta)[fid];
+  var ours = ids => fid !== _openFestivalId() ? [] : typeof savedInLineup === "function" ? savedInLineup(ids) : ids;
+  return mergeCloudSaved(here, {
+    updated_at: cloud.updated_at,
+    artist_ids: ours(_freshList(cloud))
+  }, marks.removed, marks.saved, [...(Array.isArray(own) ? own : []), ...ours(cloud.meta?.unsorted_saved || [])]);
+}
+function _mergeNotes(local, cloud, marks) {
+  var here = local || {},
+    there = cloud.notes || {},
+    out = {};
+  for (var id of new Set([...Object.keys(there), ...Object.keys(here)])) {
+    var k = "note:" + id,
+      mine = marks.localSaved[k] || "",
+      theirs = marks.cloudSaved[k] || "";
+    if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;
+    var a = here[id],
+      b = there[id];
+    if (a === undefined || b === undefined) out[id] = a ?? b;else if (mine && _fromOlderApp(cloud)) out[id] = a.includes(b) ? a : b.includes(a) ? b : `${a}\n${b}`;else out[id] = mine > theirs || mine && mine === theirs && a > b ? a : b;
+  }
+  return out;
+}
+function _applyCloudRow(cloud, setState) {
+  var read = key => {
+    try {
+      return JSON.parse(localStorage.getItem(key) || "{}") || {};
+    } catch {
+      return {};
+    }
+  };
+  _dmAdopt(cloud.meta?.dm_secret);
+  var marks = _savedMarks(cloud);
+  var notes = _mergeNotes(read("artist_notes_v1"), cloud, marks);
+  var open = _openFestivalId();
+  setState(st => ({
+    ...st,
+    saved: sbQuietSaved(_mergeFestival(st.saved, cloud, open, marks))
+  }));
+  var lists = _readLocalSaved();
+  for (var fid of Object.keys(_savedByFestival(cloud.meta))) {
+    if (fid !== open) try {
+      localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(_mergeFestival(lists[fid], cloud, fid, marks)));
+    } catch {}
+  }
+  try {
+    localStorage.setItem("plursky_removed_at_v1", JSON.stringify(marks.removed));
+    localStorage.setItem("plursky_saved_at_v1", JSON.stringify(marks.saved));
+    localStorage.setItem("artist_notes_v1", JSON.stringify(notes));
+  } catch {}
+  try {
+    var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
+    if (Object.keys(removed).length) {
+      try {
+        localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed));
+      } catch {}
+    }
+    var pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
+    var cloudMoments = cloud.meta?.moments;
+    var {
+      local,
+      added
+    } = cloudMoments && typeof cloudMoments === "object" ? _mergeCloudMoments(pruned.moments, cloudMoments, removed) : {
+      local: pruned.moments,
+      added: 0
+    };
+    if (added || pruned.dropped) {
+      localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
+      try {
+        if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local);
+      } catch {}
+      try {
+        window.dispatchEvent(new Event("plursky-moments-change"));
+      } catch {}
+    }
+  } catch {}
 }
 async function sbPushMoments() {
-  if (!_sb) return;
-  var saved = null,
-    notes = null;
+  if (!_sb) return {
+    error: "offline"
+  };
+  var saved = null;
   try {
     var fid = window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id;
     var raw = fid ? localStorage.getItem(`${fid}_saved_v1`) : null;
@@ -466,21 +1145,7 @@ async function sbPushMoments() {
       if (Array.isArray(p)) saved = p;
     }
   } catch {}
-  try {
-    var _raw = localStorage.getItem("artist_notes_v1");
-    if (_raw) {
-      var _p = JSON.parse(_raw);
-      if (_p && typeof _p === "object") notes = _p;
-    }
-  } catch {}
-  await sbPush(saved, notes);
-}
-function sbMarkRemoved(artistId) {
-  try {
-    var map = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-    map[artistId] = new Date().toISOString();
-    localStorage.setItem("plursky_removed_at_v1", JSON.stringify(map));
-  } catch {}
+  return sbPush(saved);
 }
 var MOMENT_REMOVED_KEY = "plursky_moment_removed_v1";
 var _MOMENT_TOMBSTONE_CAP = 5000;
@@ -505,7 +1170,7 @@ function _mergeMomentTombstones(...maps) {
   if (ids.length <= _MOMENT_TOMBSTONE_CAP) return out;
   ids.sort((a, b) => out[b] > out[a] ? 1 : out[b] < out[a] ? -1 : 0);
   var kept = {};
-  for (var _id of ids.slice(0, _MOMENT_TOMBSTONE_CAP)) kept[_id] = out[_id];
+  for (var _id2 of ids.slice(0, _MOMENT_TOMBSTONE_CAP)) kept[_id2] = out[_id2];
   return kept;
 }
 function sbMarkMomentsRemoved(ids) {
@@ -542,23 +1207,11 @@ function _dropRemovedMoments(all, removed) {
     dropped
   };
 }
-function sbClearRemoved(artistId) {
-  try {
-    var map = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-    if (map[artistId]) {
-      delete map[artistId];
-      localStorage.setItem("plursky_removed_at_v1", JSON.stringify(map));
-    }
-  } catch {}
-}
 async function sbPull() {
   if (!_sb) return null;
   var user = await sbGetUser();
   if (!user) return null;
-  var {
-    data
-  } = await _sb.from("user_data").select("artist_ids, notes, meta, updated_at").eq("user_id", user.id).single();
-  return data || null;
+  return (await _readCloudRow(user.id)).row || null;
 }
 async function sbGetArtistSaveCounts(artistIds) {
   if (!_sb || !artistIds?.length) return {};
@@ -600,13 +1253,13 @@ async function sbGetArtistSaveCounts(artistIds) {
   return result;
 }
 var _STORAGE_KEY_CLASSES = {
-  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
-  setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_crew_autojoin", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
-  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state"],
-  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
+  mine: ["*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1", "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1", "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1", "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1", "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1", "plursky_survey_v1", "wellness", "status_me", "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile", "spotify_top_artists_v1", "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1", "plursky_share_count", "plursky_recap_visits_v1"],
+  setting: ["battery_saver_mode", "notify_enabled", "plursky_reminder_lead_min", "plursky_custom_accent", "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap", "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1", "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id", "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled"],
+  secret: ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes", "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_left_v1", "plursky_find_me_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1"],
+  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
-  cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
-  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1"]
+  cache: ["artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at"],
+  internal: ["onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed", "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at", "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1", "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1", "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1", "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1"]
 };
 var _EXPORTED_CLASSES = ["mine", "setting"];
 var _storageKeyRules = Object.entries(_STORAGE_KEY_CLASSES).flatMap(([cls, globs]) => globs.map(g => ({
@@ -621,6 +1274,9 @@ function _storageKeyClass(k) {
   var hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
   return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
 }
+try {
+  _guardStorage(Storage.prototype);
+} catch {}
 var _EXPORT_DROP_FIELD = /token|secret|verifier|salt|password|api[_-]?key|session|authorization|cookie|(^|_)code$/i;
 function _exportScrub(v) {
   if (typeof v === "string") return /^(data|blob):/i.test(v) ? "[stays on this device]" : v;
@@ -753,79 +1409,7 @@ function AccountCard({
           spotifyConnected: true
         }));
       }
-      if (event === "SIGNED_IN" && user) {
-        sbPull().then(cloud => {
-          if (!cloud) return;
-          setState(st => {
-            var cloudRemoved = cloud.meta?.removed_at || {};
-            var localRemoved = {};
-            try {
-              localRemoved = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-            } catch {}
-            var mergedRemoved = {
-              ...cloudRemoved
-            };
-            Object.entries(localRemoved).forEach(([id, ts]) => {
-              if (!mergedRemoved[id] || ts > mergedRemoved[id]) mergedRemoved[id] = ts;
-            });
-            try {
-              localStorage.setItem("plursky_removed_at_v1", JSON.stringify(mergedRemoved));
-            } catch {}
-            var merged = mergeCloudSaved(st.saved, cloud, mergedRemoved);
-            var localNotes = {};
-            try {
-              localNotes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-            } catch {}
-            var mergedNotes = {
-              ...localNotes,
-              ...cloud.notes
-            };
-            try {
-              localStorage.setItem("artist_notes_v1", JSON.stringify(mergedNotes));
-            } catch {}
-            return {
-              ...st,
-              saved: merged
-            };
-          });
-          try {
-            var removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
-            if (Object.keys(removed).length) {
-              try {
-                localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed));
-              } catch {}
-            }
-            var pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
-            var cloudMoments = cloud.meta?.moments;
-            var {
-              local,
-              added
-            } = cloudMoments && typeof cloudMoments === "object" ? _mergeCloudMoments(pruned.moments, cloudMoments, removed) : {
-              local: pruned.moments,
-              added: 0
-            };
-            if (added || pruned.dropped) {
-              localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
-              try {
-                if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local);
-              } catch {}
-              try {
-                window.dispatchEvent(new Event("plursky-moments-change"));
-              } catch {}
-            }
-          } catch {}
-          try {
-            var localRaw = localStorage.getItem("plursky_moments_v1");
-            if (localRaw && localRaw.length > 2 && window.sbPushMoments) {
-              setTimeout(() => {
-                try {
-                  window.sbPushMoments()?.catch?.(() => {});
-                } catch {}
-              }, 1500);
-            }
-          } catch {}
-        });
-      }
+      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user).catch(() => {}), 0);
     });
   }, [configured]);
   var handleApple = async () => {
@@ -853,7 +1437,13 @@ function AccountCard({
     }
   };
   var handleSignOut = async () => {
-    await sbSignOut();
+    var {
+      error
+    } = await sbSignOut();
+    if (error === "full") window.plurskyToast?.("Signed out. This device's storage is full, so your saves and Memories are still on it");else if (error) {
+      window.plurskyToast?.("Not signed out. Check your connection and try again.");
+      return;
+    }
     setSbUser(null);
   };
   var handleDelete = async () => {
@@ -871,19 +1461,17 @@ function AccountCard({
     setDeletePhase("idle");
     setState(st => ({
       ...st,
-      saved: []
+      saved: sbQuietSaved([])
     }));
   };
   var handleSync = async () => {
     setSyncing(true);
     setSyncMsg("");
-    var notes = {};
-    try {
-      notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-    } catch {}
-    await sbPush(state.saved, notes);
+    var {
+      error
+    } = await sbPush(state.saved);
     setSyncing(false);
-    setSyncMsg("Saved to cloud ✓");
+    setSyncMsg(error === "full" ? "Not saved. This device's storage is full." : error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
     setTimeout(() => setSyncMsg(""), 2500);
   };
   var summary = !configured ? "NOT CONFIGURED" : sbUser ? React.createElement("span", {
@@ -1099,6 +1687,40 @@ function AccountCard({
       }
     }, "SIGN OUT")), React.createElement("div", {
       style: {
+        fontSize: 12,
+        color: "var(--ink-2)",
+        lineHeight: 1.45,
+        marginTop: 8
+      }
+    }, "Signing out puts your saves and Memories on this device away until you sign in again."), _unlinkedCount() > 0 && React.createElement("div", {
+      style: {
+        fontSize: 12,
+        color: "var(--ink)",
+        lineHeight: 1.45,
+        marginTop: 10
+      }
+    }, _unlinkedCount() === 1 ? "1 Memory" : `${_unlinkedCount()} Memories`, " on this device came from a deleted account, so this account does not back ", _unlinkedCount() === 1 ? "it" : "them", " up.", React.createElement("button", {
+      onClick: async () => {
+        sbKeepUnlinked();
+        setSyncMsg("");
+        await sbPushMoments();
+        setSyncMsg("Added ✓");
+        setTimeout(() => setSyncMsg(""), 2500);
+      },
+      style: {
+        display: "block",
+        marginTop: 6,
+        minHeight: 44,
+        padding: "0 14px",
+        borderRadius: "var(--rad-sm)",
+        cursor: "pointer",
+        background: "transparent",
+        border: "1px solid var(--line-2)",
+        color: "var(--ink)",
+        fontSize: 12
+      }
+    }, "Add to this account")), React.createElement("div", {
+      style: {
         marginTop: 10,
         paddingTop: 12,
         borderTop: "1px solid var(--line)"
@@ -1141,7 +1763,7 @@ function AccountCard({
         lineHeight: 1.45,
         marginBottom: 10
       }
-    }, "Permanently removes your saved sets, notes, and sign-in. This can't be undone."), React.createElement("div", {
+    }, "Permanently removes your saved sets, sets you watched, notes, pins, past festivals and sign-in. Photos and videos in Memories stay on this device only. This can't be undone."), React.createElement("div", {
       style: {
         display: "flex",
         gap: 8
@@ -1268,6 +1890,7 @@ function AccountCard({
     }
   }, React.createElement("button", {
     "data-account-export": "1",
+    className: "hit",
     disabled: exporting,
     onClick: async () => {
       setExporting(true);
@@ -1302,11 +1925,8 @@ function _crewFid() {
   return typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id || null;
 }
 function _presChannelName() {
-  var code = null;
-  try {
-    code = localStorage.getItem("plursky_group_code") || null;
-  } catch {}
-  var fid = _crewFid();
+  var code = sbCrewSendCode(),
+    fid = _crewFid();
   return code && fid ? `crew-${code}:${fid}` : null;
 }
 function _presColor(id) {
@@ -1329,6 +1949,7 @@ function _myPresId() {
   return id;
 }
 var _presCh = null;
+var _presChName = null;
 var _presCbs = new Set();
 var _presSnap = {};
 var _presMyId = null;
@@ -1366,7 +1987,7 @@ function _crewLocPayload(l) {
     fid: l.fid || null,
     stageId: l.stageId || null,
     color: l.color,
-    pingCode: l.pingCode,
+    dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined,
     ts: l.ts || Date.now()
   };
 }
@@ -1392,22 +2013,31 @@ function sbPresenceJoin({
   _presMyId = _myPresId();
   var color = _presColor(_presMyId);
   if (_presCh) {
+    if (_presChName !== chName) {
+      try {
+        _presCh.send({
+          type: "broadcast",
+          event: "loc-bye",
+          payload: {
+            pid: _presMyId
+          }
+        });
+      } catch {}
+    }
     _sb.removeChannel(_presCh);
     _presCh = null;
   }
-  var pingCode;
-  try {
-    pingCode = localStorage.getItem("ping_code") || undefined;
-  } catch {}
+  _presChName = chName;
   _myLoc = {
     pid: _presMyId,
     name,
     fid: _crewFid(),
     stageId,
     color,
-    pingCode,
+    dm: _dmShown,
     ts: Date.now()
   };
+  sbDMReady();
   _syncStageHeadcount();
   _armShareExpiry();
   _presCh = _sb.channel(chName, {
@@ -1423,6 +2053,7 @@ function sbPresenceJoin({
     payload
   }) => {
     if (!payload?.pid || payload.pid === _presMyId || payload.fid !== _crewFid()) return;
+    _dmSeen(payload.pid, payload.dm);
     _presSnap[payload.pid] = _crewLocPayload(payload);
     _presNotify();
   }).on("broadcast", {
@@ -1535,8 +2166,7 @@ function sbPresenceRefresh() {
   return true;
 }
 var _shareExpiryId = null;
-function _presenceGuard() {
-  if (_crewShareActive()) return true;
+function _shareEnd() {
   try {
     var s = JSON.parse(localStorage.getItem("plursky_share_state") || "null");
     if (s && s.active) localStorage.setItem("plursky_share_state", JSON.stringify({
@@ -1545,6 +2175,10 @@ function _presenceGuard() {
     }));
   } catch {}
   sbPresenceLeave();
+}
+function _presenceGuard() {
+  if (_crewShareActive()) return true;
+  _shareEnd();
   return false;
 }
 function _armShareExpiry() {
@@ -1569,6 +2203,7 @@ function sbPresenceLeave() {
     _shareExpiryId = null;
   }
   if (_presCh && _sb) {
+    sbClearRally();
     try {
       _presCh.send({
         type: "broadcast",
@@ -1670,22 +2305,6 @@ function sbGetPresSnap() {
   return {
     ..._presSnap
   };
-}
-function sbFindByPingCode(code) {
-  var upper = (code || "").trim().toUpperCase();
-  if (!upper) return null;
-  for (var [id, entry] of Object.entries(_presSnap)) {
-    if ((entry.pingCode || "").toUpperCase() === upper) {
-      return {
-        presId: id,
-        name: entry.name,
-        stageId: entry.stageId,
-        color: entry.color,
-        ts: entry.ts
-      };
-    }
-  }
-  return null;
 }
 function plurskyLocalName() {
   try {
@@ -1854,7 +2473,7 @@ function FriendsCard({
       flexShrink: 0,
       background: sharing ? _presColor(_presMyId || "x") : "var(--paper-2)",
       border: sharing ? "none" : "1px solid var(--line-2)",
-      color: sharing ? "var(--ink)" : "var(--ink-2)",
+      color: sharing ? "rgb(var(--shade-rgb))" : "var(--ink-2)",
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
@@ -1881,7 +2500,7 @@ function FriendsCard({
   }, React.createElement("div", {
     className: "duo-headline"
   }, myName || "You"), React.createElement("div", {
-    className: "duo-body-s duo-ink2",
+    className: sharing ? "duo-body-s" : "duo-body-s duo-ink2",
     style: {
       marginTop: 2,
       fontWeight: 400
@@ -1938,7 +2557,7 @@ function FriendsCard({
       marginTop: 10
     }
   }, React.createElement("div", {
-    className: "duo-label duo-ink3",
+    className: "duo-label",
     style: {
       marginBottom: 6
     }
@@ -2130,6 +2749,7 @@ function sbGroupJoin(code, {
   var ch = _sb.channel(`group-${code}`);
   entry.ch = ch;
   var sendState = () => {
+    if (_groupChannels.get(code) !== entry) return;
     try {
       ch.send({
         type: "broadcast",
@@ -2155,11 +2775,18 @@ function sbGroupJoin(code, {
       sendState();
       setTimeout(sendState, 1500);
     }
+  }).on("broadcast", {
+    event: "left"
+  }, ({
+    payload
+  }) => {
+    if (payload?.pid && members.delete(payload.pid)) onChange?.(new Map(members));
   }).subscribe(status => {
-    if (status !== "SUBSCRIBED") return;
+    if (status !== "SUBSCRIBED" || _groupChannels.get(code) !== entry) return;
     sendState();
     setTimeout(sendState, 800);
     setTimeout(sendState, 2500);
+    if (entry.hb) clearInterval(entry.hb);
     entry.hb = setInterval(sendState, 25000);
   });
   _groupChannels.set(code, entry);
@@ -2168,10 +2795,98 @@ function sbGroupJoin(code, {
 function sbGroupLeave(code) {
   var entry = _groupChannels.get(code);
   if (!entry) return;
+  if (entry.hb) clearInterval(entry.hb);
+  _groupChannels.delete(code);
+  try {
+    entry.ch.send({
+      type: "broadcast",
+      event: "left",
+      payload: {
+        pid: entry.myState.pid
+      }
+    });
+  } catch {}
   try {
     _sb.removeChannel(entry.ch);
   } catch {}
-  _groupChannels.delete(code);
+}
+var _CREW_JOINED_KEY = "plursky_crew_joined_v1";
+var _CREW_LEFT_KEY = "plursky_crew_left_v1";
+function sbCrewSendCode() {
+  try {
+    var code = localStorage.getItem("plursky_group_code") || "";
+    return code && code !== localStorage.getItem(_CREW_LEFT_KEY) ? code : "";
+  } catch {
+    return "";
+  }
+}
+var _crewSubs = new Set();
+var _crewMembers = new Map();
+function sbCrewJoined() {
+  try {
+    return _sb && localStorage.getItem(_CREW_JOINED_KEY) || null;
+  } catch {
+    return null;
+  }
+}
+function sbCrewMembers() {
+  return _crewMembers;
+}
+function sbOnCrewChange(cb) {
+  _crewSubs.add(cb);
+  return () => {
+    _crewSubs.delete(cb);
+  };
+}
+function _setCrewMembers(m) {
+  _crewMembers = m;
+  for (var cb of _crewSubs) {
+    try {
+      cb(m);
+    } catch {}
+  }
+}
+function sbCrewJoin(code, me) {
+  var was = sbCrewJoined();
+  if (was && was !== code) {
+    _withdrawBeacons(was);
+    sbGroupLeave(was);
+  }
+  try {
+    localStorage.setItem(_CREW_JOINED_KEY, code);
+    localStorage.removeItem(_CREW_LEFT_KEY);
+  } catch {}
+  _setCrewMembers(new Map());
+  sbGroupJoin(code, me, _setCrewMembers);
+}
+function sbCrewLeave() {
+  var code = sbCrewJoined();
+  try {
+    localStorage.removeItem(_CREW_JOINED_KEY);
+  } catch {}
+  if (code) {
+    _withdrawBeacons(code);
+    sbGroupLeave(code);
+    try {
+      localStorage.setItem(_CREW_LEFT_KEY, code);
+    } catch {}
+  }
+  _shareEnd();
+  _setCrewMembers(new Map());
+}
+function useCrewMembership(saved) {
+  var picks = savedInLineup(saved),
+    key = picks.join(",");
+  React.useEffect(() => {
+    var code = sbCrewJoined();
+    if (!code) return;
+    var me = {
+      pid: sbGetMyPresId(),
+      name: plurskyLocalName() || "Me",
+      artistIds: picks
+    };
+    if (_groupChannels.has(code)) sbGroupUpdate(code, me);else sbGroupJoin(code, me, _setCrewMembers);
+  }, [key]);
 }
 function sbGroupUpdate(code, payload) {
   var entry = _groupChannels.get(code);
@@ -2185,19 +2900,24 @@ function sbGroupUpdate(code, payload) {
     });
   } catch {}
 }
-function sbGetCrewCount(artistId) {
-  var myPid = sbGetMyPresId();
-  for (var [, entry] of _groupChannels) {
-    var n = 0;
-    for (var [pid, m] of entry.members) {
-      if (pid !== myPid && (m.artistIds || []).includes(artistId)) n++;
-    }
-    return n;
-  }
-  return 0;
+function useCrewMembers() {
+  var [members, setMembers] = React.useState(sbCrewMembers);
+  React.useEffect(() => {
+    setMembers(sbCrewMembers());
+    return sbOnCrewChange(setMembers);
+  }, []);
+  return members;
 }
-async function sbCrewFetchMessages(code, limit = 50) {
-  if (!_sb || !code) return [];
+function crewSavedLine(members, artistId) {
+  var mine = sbGetMyPresId(),
+    who = [];
+  for (var [pid, m] of members || []) if (pid !== mine && Array.isArray(m.artistIds) && m.artistIds.includes(artistId)) who.push(String(m.name || "Friend").trim().slice(0, 20) || "Friend");
+  if (!who.length) return "";
+  var names = who.length > 2 ? `${who[0]}, ${who[1]} and ${who.length - 2} more` : who.join(" and ");
+  return `${names} saved this`;
+}
+async function sbCrewFetchMessages(code, limit = 50, orNull) {
+  if (!_sb || !code) return orNull ? null : [];
   var {
     data,
     error
@@ -2205,7 +2925,7 @@ async function sbCrewFetchMessages(code, limit = 50) {
     p_code: code,
     p_limit: limit
   });
-  if (error) return [];
+  if (error) return orNull ? null : [];
   return (data || []).slice().reverse();
 }
 var OUTBOX_KEY = "plursky_outbox_v1";
@@ -2217,18 +2937,30 @@ function sbOutboxList() {
   }
 }
 function sbOutboxAdd(entry) {
-  var list = sbOutboxList();
-  list.push({
-    id: Date.now() + "_" + Math.random().toString(36).slice(2, 8),
+  var e = {
+    id: _outId(),
     ts: Date.now(),
     attempts: 0,
     ...entry
-  });
-  try {
-    localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
-  } catch {}
+  };
+  _outKept.push(e);
+  if (_outStore()) return true;
+  _outKept = _outKept.filter(x => x !== e);
+  return false;
 }
+var _outKept = [];
+function _outStore() {
+  var list = [...sbOutboxList(), ..._outKept.map(e => e.key ? {
+    ...e,
+    key: _dmKeyOf(e.key)
+  } : e)];
+  if (!_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) || sbOutboxList().length < list.length) return false;
+  _outKept = [];
+  return true;
+}
+var _outId = () => Date.now() + "_" + Math.random().toString(36).slice(2, 8);
 function sbOutboxRemove(id) {
+  _outKept = _outKept.filter(e => e.id !== id);
   var list = sbOutboxList().filter(e => e.id !== id);
   try {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
@@ -2244,6 +2976,12 @@ function sbOutboxBumpAttempts(id) {
     localStorage.setItem(OUTBOX_KEY, JSON.stringify(list));
   } catch {}
 }
+function _wholeText(t) {
+  return (t || "").replace(/[\ud800-\udbff]$/, "").trim();
+}
+function _msgText(t) {
+  return _wholeText((t || "").trim().slice(0, 500));
+}
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return {
     error: "no_supabase"
@@ -2254,11 +2992,12 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
     } = await _sb.from("crew_messages").insert({
       crew_code: code,
       sender_pid: pid,
-      sender_name: name || "Friend",
-      body
+      sender_name: _wholeText(name) || "Friend",
+      body: _wholeText(body)
     });
     return {
-      error: error?.message || null
+      error: error?.message || null,
+      refused: /^(22|23|42|PGRST102)/.test(error?.code || "")
     };
   } catch (e) {
     return {
@@ -2269,24 +3008,79 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
 var _outboxDraining = false;
 async function sbOutboxDrain() {
   if (_outboxDraining) return;
+  if (_dmOld().length) sbDMReady();
   _outboxDraining = true;
   try {
-    var list = sbOutboxList();
-    for (var e of list) {
-      if (e.type !== "crew_msg") continue;
-      var {
-        error
-      } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
-      if (!error) {
-        sbOutboxRemove(e.id);
-      } else {
-        sbOutboxBumpAttempts(e.id);
-        break;
-      }
-    }
+    for (var talk of new Set(_outAll().map(_outTalk))) await Promise.race([_outLine(talk), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
   } finally {
     _outboxDraining = false;
   }
+}
+var _OUT_PATIENCE_MS = 8000;
+var _outLines = new Map();
+var _outAsked = new Map();
+var _outTalk = e => e.type === "dm" ? sbDMRoomCode(e.pid, e.presId) : e.code;
+var _outAll = () => [...sbOutboxList(), ..._outKept].filter(e => e.type === "crew_msg" || e.type === "dm");
+function _outLine(talk) {
+  if (!_outLines.has(talk)) _outLines.set(talk, _outRun(talk));
+  return _outLines.get(talk);
+}
+async function _outRun(talk) {
+  await null;
+  try {
+    var tried = new Set();
+    for (var e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+      tried.add(e.id);
+      if (!(await _outSend(e))) return;
+    }
+  } finally {
+    _outLines.delete(talk);
+  }
+}
+async function _outSend(e) {
+  var dm = e.type === "dm" ? e : _dmWaiting(e),
+    key = dm && (dm.key || _dmSecret());
+  var sent = dm ? await _dmSendAs(key, {
+    p_other: dm.to,
+    p_name: _wholeText(e.name),
+    p_body: _wholeText(e.body),
+    p_send_id: e.id
+  }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  if (sent.missing) {
+    if (_dmPinOf(dm.presId)?.used) {
+      sbOutboxBumpAttempts(e.id);
+      return false;
+    }
+    sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
+  }
+  var {
+      error,
+      refused,
+      dead,
+      data
+    } = sent,
+    asked = _outAsked.has(e.id);
+  if (dead && !asked && _dmKeyOf(key) === _dmSecret()) {
+    _dmRefused(_dmSecret());
+    return false;
+  }
+  if (error && !refused) {
+    sbOutboxBumpAttempts(e.id);
+    return false;
+  }
+  sbOutboxRemove(e.id);
+  if (!error) window.plurskyNoteNetQueued?.(false);
+  if (asked) _outAsked.set(e.id, {
+    error: error || null,
+    queued: false,
+    ...(data != null && {
+      id: "d" + data
+    })
+  });else if (error) {
+    window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+    if (e.chat) window.plurskyNotSent?.(e.chat, e.id);
+  }
+  return !dead;
 }
 var _outboxInitialized = false;
 function sbOutboxInit() {
@@ -2305,36 +3099,50 @@ async function sbCrewSendMessage(code, pid, name, body) {
     error: "no_code",
     queued: false
   };
-  var trimmed = (body || "").trim().slice(0, 500);
+  var trimmed = _msgText(body);
   if (!trimmed) return {
     error: "empty",
     queued: false
   };
-  if (!_sb) {
-    sbOutboxAdd({
+  var behind = () => sbOutboxList().some(e => _outTalk(e) === code);
+  if (_sb && behind()) await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+  if (!_sb || behind()) {
+    if (_sb) window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({
       type: "crew_msg",
       code,
       pid,
       name,
       body: trimmed
-    });
+    })) return {
+      error: "no_room",
+      queued: false
+    };
     return {
       error: null,
       queued: true
     };
   }
   var {
-    error
+    error,
+    refused
   } = await _sbCrewInsertRaw(code, pid, name, trimmed);
+  if (refused) return {
+    error,
+    queued: false
+  };
   if (error) {
-    sbOutboxAdd({
+    window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({
       type: "crew_msg",
       code,
       pid,
       name,
       body: trimmed
-    });
-    window.plurskyNoteNetQueued?.(true);
+    })) return {
+      error: "no_room",
+      queued: false
+    };
     return {
       error: null,
       queued: true
@@ -2364,17 +3172,449 @@ function sbCrewSubscribeMessages(code, onMessage) {
     } catch {}
   };
 }
+var _DM_KEY = "plursky_dm_secret_v1";
+var _DM_OLD_KEY = "plursky_dm_old_v1";
+var _DM_PINS_KEY = "plursky_dm_pins_v1";
+var _DM_DEAD_KEY = "plursky_dm_dead_v1";
+var _isDmSecret = v => typeof v === "string" && /^[0-9a-f]{64}$/.test(v);
+var _isDmId = v => typeof v === "string" && /^d_[0-9a-f]{32}$/.test(v);
+var _dmMine = {
+  secret: null,
+  id: null
+};
+var _dmShown = null;
+var _dmFull = null;
+function _dmKeep(secret) {
+  _dmFull = _withRoom(() => localStorage.setItem(_DM_KEY, secret)) ? null : secret;
+}
+function _dmSecret() {
+  var s = _dmFull;
+  if (s) {
+    _dmKeep(s);
+    if (!_dmFull) setTimeout(() => {
+      sbDMReady();
+      for (var t of _dmThreads) t.again();
+    }, 0);
+    return s;
+  }
+  try {
+    s = localStorage.getItem(_DM_KEY);
+  } catch {}
+  if (_isDmSecret(s)) return s;
+  s = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2, "0")).join("");
+  _dmKeep(s);
+  return s;
+}
+function _dmAdopt(secret) {
+  if (!_isDmSecret(secret) || secret === _dmDead() || secret === _dmSecret()) return;
+  var shared = _storedKeys().some(k => k.startsWith("plursky_aside_v1")),
+    was = _dmSecret();
+  if (!shared && !(_dmRekey(was, secret) && _dmReplaced(was))) return;
+  if (!_withRoom(() => localStorage.setItem(_DM_KEY, secret))) return;
+  _dmFull = null;
+  if (shared) {
+    try {
+      localStorage.removeItem("plursky_pid");
+    } catch {}
+    return _restart();
+  }
+  _dmMine = {
+    secret: null,
+    id: null
+  };
+  sbDMReady();
+}
+var _dmNext = new Map();
+function _dmRekey(from, to) {
+  var list = sbOutboxList();
+  if (list.some(e => e.key === from) && !_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list.map(e => e.key === from ? {
+    ...e,
+    key: to
+  } : e))))) return false;
+  _dmNext.set(from, to);
+  _dmNext.delete(to);
+  return true;
+}
+function _dmKeyOf(key) {
+  while (key !== _dmSecret() && _dmNext.has(key)) key = _dmNext.get(key);
+  return key;
+}
+async function _dmSendAs(key, args) {
+  for (;;) {
+    var k = _dmKeyOf(key),
+      r = await _dmCall("dm_send", args, k);
+    if (!r.dead || _dmKeyOf(key) === k) return r;
+  }
+}
+function _dmWaiting(e) {
+  var pid = null;
+  try {
+    pid = localStorage.getItem("plursky_pid");
+  } catch {}
+  if (!/^dm-/.test(e.code) || e.pid !== pid || _dmFull) return null;
+  var all = {
+      ..._dmPins(),
+      ..._dmPinsNow
+    },
+    presId = Object.keys(all).find(k => sbDMRoomCode(e.pid, k) === e.code);
+  return presId ? {
+    to: all[presId].id,
+    presId
+  } : null;
+}
+function _dmDead() {
+  try {
+    return localStorage.getItem(_DM_DEAD_KEY);
+  } catch {
+    return null;
+  }
+}
+function _dmRefused(secret) {
+  if (secret !== _dmSecret() || !_withRoom(() => localStorage.setItem(_DM_DEAD_KEY, secret))) return false;
+  try {
+    localStorage.removeItem(_DM_KEY);
+    localStorage.removeItem("plursky_pid");
+  } catch {}
+  _restart();
+  return true;
+}
+function _dmOld() {
+  try {
+    return (JSON.parse(localStorage.getItem(_DM_OLD_KEY)) || []).filter(_isDmSecret);
+  } catch {
+    return [];
+  }
+}
+function _dmReplaced(secret) {
+  return _withRoom(() => localStorage.setItem(_DM_OLD_KEY, JSON.stringify([...new Set([..._dmOld(), secret])])));
+}
+var _dmMoving = null;
+function _dmMoveOld() {
+  return _dmMoving || (_dmMoving = (async () => {
+    var moved = 0;
+    var _loop2 = async function (old) {
+        if (old !== _dmSecret()) {
+          var r = await _dmCall("dm_move", {
+            p_old: old
+          });
+          if (r.error) return {
+            v: null
+          };
+          moved++;
+        }
+        var left = _dmOld().filter(s => s !== old);
+        try {
+          left.length ? localStorage.setItem(_DM_OLD_KEY, JSON.stringify(left)) : localStorage.removeItem(_DM_OLD_KEY);
+        } catch {}
+        if (_dmOld()[0] === old) return {
+          v: null
+        };
+      },
+      _ret;
+    for (var old; old = _dmOld()[0];) {
+      _ret = await _loop2(old);
+      if (_ret) return _ret.v;
+    }
+    return moved;
+  })().finally(() => {
+    _dmMoving = null;
+  }));
+}
+async function sbDMId() {
+  var secret = _dmSecret();
+  if (_dmMine.secret !== secret) {
+    var h = await _sha256Hex(secret);
+    _dmMine = {
+      secret,
+      id: "d_" + h.slice(0, 32)
+    };
+  }
+  return _dmMine.id;
+}
+async function sbDMReady() {
+  try {
+    var moved = await _dmMoveOld(),
+      id = await sbDMId();
+    if (moved === null || _dmFull) return;
+    _dmShown = id;
+    if (_myLoc && _myLoc.dm !== id) {
+      _myLoc = {
+        ..._myLoc,
+        dm: id
+      };
+      _broadcastMyLoc();
+    }
+    if (moved) for (var t of _dmThreads) t.again();
+  } catch {}
+}
+function _dmPins() {
+  try {
+    return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(_DM_PINS_KEY)) || {}).filter(([, p]) => _isDmId(p?.id)));
+  } catch {
+    return {};
+  }
+}
+var _dmPinsNow = {};
+var _dmAsked = new Map();
+var _dmThreads = new Set();
+function _dmPinOf(presId) {
+  return _dmPinsNow[presId] || _dmPins()[presId] || null;
+}
+function _dmPin(presId, id, {
+  used,
+  back
+} = {}) {
+  var pin = {
+      id,
+      ...(used ? {
+        used: 1
+      } : {}),
+      ...(back ? {
+        back: 1
+      } : {})
+    },
+    all = _dmPins();
+  _dmPinsNow[presId] = pin;
+  delete all[presId];
+  all[presId] = pin;
+  var spare = Object.keys(all).filter(k => !all[k].used);
+  for (var k of spare.slice(0, Math.max(0, spare.length - 200))) delete all[k];
+  _withRoom(() => localStorage.setItem(_DM_PINS_KEY, JSON.stringify(all)));
+}
+function _dmReopen(presId) {
+  for (var t of _dmThreads) if (t.presId === presId) t.again();
+}
+function _dmSeen(presId, id) {
+  var pin = _dmPinOf(presId);
+  if (!_isDmId(id) || id === pin?.id) return;
+  if (!pin) {
+    _dmPin(presId, id);
+    return _dmReopen(presId);
+  }
+  if (Date.now() - (_dmAsked.get(presId) || 0) < 60000) return;
+  _dmAsked.set(presId, Date.now());
+  _dmCall("dm_open", {
+    p_other: pin.id,
+    p_limit: 1
+  }).then(r => {
+    var now = r.data?.other;
+    if (_isDmId(now) && now !== pin.id) {
+      _dmPin(presId, now, pin);
+      _dmReopen(presId);
+    }
+  }).catch(() => {});
+}
+function _dmTo(friend) {
+  if (_dmFull) return null;
+  var pin = _dmPinOf(friend.presId);
+  return pin ? pin.id : _isDmId(friend.dm) ? friend.dm : null;
+}
+async function _dmCall(fn, args, secret = _dmSecret()) {
+  if (!_sb) return {
+    error: "offline"
+  };
+  try {
+    var {
+      data,
+      error
+    } = await _sb.rpc(fn, {
+      p_secret: secret,
+      ...args
+    });
+    var dead = error?.code === "28000";
+    if (dead) setTimeout(() => _dmRefused(secret), 0);
+    var missing = /^(PGRST202|42883)$/.test(error?.code || "");
+    return {
+      data,
+      error: error?.message || null,
+      missing,
+      dead,
+      refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "")
+    };
+  } catch (e) {
+    return {
+      error: e?.message || "network"
+    };
+  }
+}
 function sbDMRoomCode(idA, idB) {
   return `dm-${[idA, idB].sort().join("-")}`;
 }
-async function sbDMFetchMessages(myPid, otherPid, limit = 100) {
-  return sbCrewFetchMessages(sbDMRoomCode(myPid, otherPid), limit);
+function sbDMThread(myPid, friend, onRows, onMessage) {
+  var turn = 0,
+    stop = null,
+    stopOlder = null,
+    timer = null,
+    timerOlder = null;
+  var quiet = () => {
+    clearTimeout(timer);
+    clearTimeout(timerOlder);
+    stop?.();
+    stopOlder?.();
+    stop = stopOlder = null;
+  };
+  var begin = () => {
+    quiet();
+    var mine = ++turn,
+      on = () => mine === turn;
+    var code = sbDMRoomCode(myPid, friend.presId),
+      to = _dmTo(friend);
+    var later = f => {
+      clearTimeout(timer);
+      timer = setTimeout(f, _DM_RETRY_MS);
+    };
+    var done = () => !!to && !!_dmPinOf(friend.presId)?.back;
+    var wrote = false,
+      reading = false,
+      again = false;
+    var heard = new Set();
+    var older = async id => {
+      if (id != null) heard.add(id);
+      if (reading) {
+        again = true;
+        return;
+      }
+      clearTimeout(timerOlder);
+      if (!on() || done()) return;
+      reading = true;
+      for (;;) {
+        again = false;
+        var last = wrote,
+          rows = await sbCrewFetchMessages(code, 100, true).catch(() => null);
+        if (!on()) return;
+        if (!rows) {
+          timerOlder = setTimeout(older, _DM_RETRY_MS);
+          break;
+        }
+        for (var m of rows) if (heard.delete(m.id)) onMessage(m);
+        var stored = onRows(rows, "") !== false;
+        if (again) continue;
+        if (stored && last) {
+          _dmPin(friend.presId, to, {
+            used: 1,
+            back: 1
+          });
+          stopOlder?.();
+          stopOlder = null;
+        }
+        break;
+      }
+      reading = false;
+    };
+    if (!done()) stopOlder = sbCrewSubscribeMessages(code, m => older(m.id));
+    if (!to) return older();
+    var load = async id => {
+      var r = await _dmCall("dm_open", {
+        p_other: to,
+        p_limit: 100
+      });
+      if (!on() || r.error) return r;
+      var me = r.data.me,
+        rows = (r.data.messages || []).map(m => ({
+          ...m,
+          id: "d" + m.id,
+          sender_pid: m.sender_pid === me ? myPid : friend.presId
+        }));
+      var row = id && rows.find(m => m.id === id);
+      if (row) onMessage(row);
+      onRows(rows, "d");
+      wrote = rows.some(m => m.sender_pid !== myPid);
+      older();
+      return r;
+    };
+    var reload = async id => {
+      var r = await load(id);
+      if (on() && r.error && !r.refused) later(reload);
+    };
+    var open = async () => {
+      var r = await load();
+      if (!on()) return;
+      var pin = _dmPinOf(friend.presId);
+      if (r.missing && !pin?.used) return older();
+      if (r.error) {
+        if (!r.refused) later(open);
+        return;
+      }
+      if (!pin?.used) _dmPin(friend.presId, to, {
+        ...pin,
+        used: 1
+      });
+      var ch = _sb.channel(r.data.channel).on("broadcast", {
+        event: "msg"
+      }, ({
+        payload
+      }) => {
+        if (on()) reload("d" + payload?.id);
+      }).on("broadcast", {
+        event: "moved"
+      }, () => {
+        if (on()) begin();
+      }).subscribe(status => {
+        if (status === "SUBSCRIBED" && on()) reload();
+      });
+      stop = () => {
+        try {
+          _sb.removeChannel(ch);
+        } catch {}
+      };
+    };
+    open();
+  };
+  var t = {
+    presId: friend.presId,
+    again: begin
+  };
+  _dmThreads.add(t);
+  begin();
+  return () => {
+    _dmThreads.delete(t);
+    turn++;
+    quiet();
+  };
 }
-async function sbDMSend(myPid, otherPid, myName, body) {
-  return sbCrewSendMessage(sbDMRoomCode(myPid, otherPid), myPid, myName, body);
-}
-function sbDMSubscribe(myPid, otherPid, onMessage) {
-  return sbCrewSubscribeMessages(sbDMRoomCode(myPid, otherPid), onMessage);
+var _DM_RETRY_MS = 5000;
+async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
+  var text = _msgText(body),
+    talk = sbDMRoomCode(myPid, friend.presId),
+    to = _dmTo(friend);
+  if (!text) return {
+    error: "empty",
+    queued: false
+  };
+  var e = {
+    id,
+    ts: Date.now(),
+    attempts: 0,
+    pid: myPid,
+    name: myName,
+    body: text,
+    chat: friend.id,
+    ...(to ? {
+      type: "dm",
+      key: _dmSecret(),
+      to,
+      presId: friend.presId
+    } : {
+      type: "crew_msg",
+      code: talk
+    })
+  };
+  _outAsked.set(e.id, null);
+  if (!sbOutboxAdd(e)) _outKept.push(e);
+  await _outLine(talk);
+  var answer = _outAsked.get(e.id);
+  _outAsked.delete(e.id);
+  if (answer) return answer;
+  window.plurskyNoteNetQueued?.(true);
+  if (!_outKept.includes(e) || _outStore()) return {
+    error: null,
+    queued: true
+  };
+  sbOutboxRemove(e.id);
+  return {
+    error: "no_room",
+    queued: false
+  };
 }
 function sbGenerateShareToken() {
   try {
@@ -2615,6 +3855,74 @@ function _parseBeacon(body) {
     ts: +m[3]
   };
 }
+var _BEACONS_KEY = "plursky_find_me_v1";
+function _myBeacons() {
+  try {
+    return JSON.parse(localStorage.getItem(_BEACONS_KEY) || "[]").filter(b => {
+      var p = b && _parseBeacon(b.body);
+      return p && Date.now() < p.ts + BEACON_TTL_MS;
+    });
+  } catch {
+    return [];
+  }
+}
+function sbBeaconNote(code, body, sent = true) {
+  var rest = _myBeacons().filter(b => b.code !== code || b.body !== body);
+  try {
+    localStorage.setItem(_BEACONS_KEY, JSON.stringify(sent ? [...rest, {
+      code,
+      body
+    }] : rest));
+  } catch {}
+}
+function _beaconEndBody(b) {
+  return _formatBeaconBody(b.stageId, b.festivalId, b.ts - BEACON_TTL_MS);
+}
+function _withdrawBeacons(code) {
+  var mine = _myBeacons().filter(b => b.code === code);
+  var waiting = _outAll().filter(e => {
+    var p = e.type === "crew_msg" && e.code === code && _parseBeacon(e.body);
+    return p && Date.now() < p.ts + BEACON_TTL_MS;
+  });
+  var going = _outLines.has(code);
+  for (var e of waiting) sbOutboxRemove(e.id);
+  var _loop3 = function (b) {
+    sbBeaconNote(code, b.body, false);
+    if (waiting.some(e => e.body === b.body) && !going) return 1;
+    var end = _beaconEndBody(_parseBeacon(b.body));
+    if (end) sbCrewSendMessage(code, sbGetMyPresId(), plurskyLocalName() || "Me", end);
+  };
+  for (var b of mine) {
+    if (_loop3(b)) continue;
+  }
+}
+function beaconsEnded(msgs) {
+  var key = (m, b) => `${m.sender_pid}|${b.festivalId}|${b.stageId}|${b.ts}`;
+  var all = msgs.map(m => ({
+      m,
+      b: _parseBeacon(m.body)
+    })).filter(x => x.b),
+    live = new Map(all.map(x => [key(x.m, x.b), x.m]));
+  var at = new Map(),
+    rows = new Set();
+  for (var {
+    m,
+    b
+  } of all) {
+    var was = live.get(key(m, {
+      ...b,
+      ts: b.ts + BEACON_TTL_MS
+    }));
+    if (was) {
+      at.set(was.id, Date.parse(m.created_at) || Date.now());
+      rows.add(m.id);
+    }
+  }
+  return {
+    at,
+    rows
+  };
+}
 var _beaconSeen = new Map();
 function _beaconFirstSeen(key, now) {
   if (!_beaconSeen.has(key)) _beaconSeen.set(key, now);
@@ -2627,14 +3935,15 @@ function BeaconCard({
   beacon,
   msgId,
   receivedAt,
+  endedAt,
   from,
   sentAt,
   onReply
 }) {
   var [now, setNow] = React.useState(() => Date.now());
   var [seenAt] = React.useState(() => _beaconFirstSeen(`${msgId}|${beacon.festivalId}|${beacon.stageId}|${beacon.ts}`, Date.now()));
-  var until = beaconLiveUntil(beacon, now, seenAt, receivedAt);
-  var live = now < until;
+  var until = Math.min(beaconLiveUntil(beacon, now, seenAt, receivedAt), endedAt ?? Infinity);
+  var live = endedAt == null && now < until;
   React.useEffect(() => {
     if (!live) return;
     var t = setInterval(() => setNow(Date.now()), 30000);
@@ -3153,6 +4462,7 @@ function CrewChat({
     if (el) el.scrollTop = el.scrollHeight;
   }, [msgs.length]);
   var visibleMsgs = React.useMemo(() => msgs.filter(m => !blockedSet.has(m.sender_pid)), [msgs, blockedSet]);
+  var endedBeacons = React.useMemo(() => beaconsEnded(visibleMsgs), [visibleMsgs]);
   var pollState = React.useMemo(() => {
     var polls = {};
     visibleMsgs.forEach(m => {
@@ -3482,12 +4792,14 @@ function CrewChat({
     var menuOpen = menuMsgId === m.id;
     var beacon = _parseBeacon(m.body);
     if (beacon) {
+      if (endedBeacons.rows.has(m.id)) return null;
       return React.createElement(React.Fragment, {
         key: m.id
       }, _promoCard, React.createElement(BeaconCard, {
         beacon: beacon,
         msgId: m.id,
         receivedAt: Date.parse(m.created_at),
+        endedAt: endedBeacons.at.get(m.id),
         from: mine ? "You" : m.sender_name || "Friend",
         sentAt: fmtTime(m.created_at),
         onReply: mine ? null : body => sbCrewSendMessage(code, myPid, myName, body)
@@ -3883,21 +5195,29 @@ function CrewChat({
     onClose: () => setPlusOpen(false)
   }));
 }
+var _crewCardAsked = false;
+function openCrewCard(setState) {
+  _crewCardAsked = true;
+  setState(s => ({
+    ...s,
+    tab: "me",
+    artist: null
+  }));
+}
 function CrewCard({
   state
 }) {
   var configured = !!(SUPABASE_URL && SUPABASE_ANON);
   var [code, setCode] = React.useState(() => sbGetOrCreateGroupCode());
-  var [joined, setJoined] = React.useState(false);
-  var [members, setMembers] = React.useState(new Map());
+  var [joined, setJoined] = React.useState(() => !!sbCrewJoined());
+  var members = useCrewMembers();
   var [codeInput, setCodeInput] = React.useState("");
   var [joining, setJoining] = React.useState(false);
   var [copied, setCopied] = React.useState(false);
-  var [expanded, setExpanded] = React.useState(false);
+  var [expanded, setExpanded] = React.useState(() => !!sbCrewJoined() || _crewCardAsked);
   var [expandedPid, setExpandedPid] = React.useState(null);
   var [totemUrl, setTotemUrl] = React.useState(null);
   var totemInputRef = React.useRef(null);
-  var leaveRef = React.useRef(null);
   var myPid = sbGetMyPresId();
   var myName = plurskyLocalName() || "Me";
   var joinCrew = async c => {
@@ -3909,57 +5229,51 @@ function CrewCard({
     try {
       localStorage.setItem("plursky_group_code", newCode);
     } catch {}
-    if (leaveRef.current) leaveRef.current();
-    leaveRef.current = sbGroupJoin(newCode, {
+    sbCrewJoin(newCode, {
       pid: myPid,
       name: joinName,
       artistIds: savedInLineup(state.saved)
-    }, setMembers);
+    });
     setJoined(true);
     setJoining(false);
     setCodeInput("");
     setExpanded(true);
     sbPresenceRefresh();
   };
+  var cardRef = React.useRef(null);
   React.useEffect(() => {
-    if (joined) sbGroupUpdate(code, {
-      pid: myPid,
-      name: myName,
-      artistIds: savedInLineup(state.saved)
+    if (!_crewCardAsked) return;
+    _crewCardAsked = false;
+    cardRef.current?.scrollIntoView?.({
+      block: "center"
     });
-  }, [state.saved.join(","), joined]);
-  React.useEffect(() => {
-    var pending = null;
+  }, []);
+  var [invite, setInvite] = React.useState(() => {
     try {
-      pending = localStorage.getItem("plursky_crew_autojoin");
-    } catch {}
-    if (pending && configured) {
-      try {
-        localStorage.removeItem("plursky_crew_autojoin");
-      } catch {}
-      joinCrew(code);
+      return configured && localStorage.getItem("plursky_crew_invite_v1") || null;
+    } catch {
+      return null;
     }
+  });
+  var inviteRef = React.useRef(null);
+  React.useEffect(() => {
+    if (invite) inviteRef.current?.scrollIntoView?.({
+      block: "center"
+    });
   }, []);
-  React.useEffect(() => () => {
-    if (leaveRef.current) leaveRef.current();
-  }, []);
+  var answerInvite = yes => {
+    try {
+      localStorage.removeItem("plursky_crew_invite_v1");
+    } catch {}
+    setInvite(null);
+    if (yes) joinCrew(invite);
+  };
   React.useEffect(() => {
     (async () => {
       try {
-        var db = await new Promise((res, rej) => {
-          var r = indexedDB.open("plursky_memories", 1);
-          r.onsuccess = e => res(e.target.result);
-          r.onerror = e => rej(e.target.error);
-          r.onupgradeneeded = e => {
-            if (!e.target.result.objectStoreNames.contains("photos")) e.target.result.createObjectStore("photos", {
-              keyPath: "id"
-            });
-          };
-        });
-        var r = db.transaction("photos", "readonly").objectStore("photos").get("crew_totem");
-        r.onsuccess = () => {
-          if (r.result?.blob) setTotemUrl(URL.createObjectURL(r.result.blob));
-        };
+        await _claimTotem();
+        var kept = await _totem(s => s.get(_totemId()));
+        if (kept?.blob) setTotemUrl(URL.createObjectURL(kept.blob));
       } catch {}
     })();
   }, []);
@@ -3982,34 +5296,31 @@ function CrewCard({
     ctx.drawImage(img, (256 - dw) / 2, (256 - dh) / 2, dw, dh);
     var blob = await new Promise(r => canvas.toBlob(r, "image/jpeg", 0.85));
     try {
-      var db = await new Promise((res, rej) => {
-        var r = indexedDB.open("plursky_memories", 1);
-        r.onsuccess = e => res(e.target.result);
-        r.onerror = e => rej(e.target.error);
-      });
-      var tx = db.transaction("photos", "readwrite");
-      tx.objectStore("photos").put({
-        id: "crew_totem",
+      await _totem(s => s.put({
+        id: _totemId(),
         blob,
         createdAt: Date.now()
-      });
+      }));
     } catch {}
     setTotemUrl(URL.createObjectURL(blob));
   };
   var others = [...members.entries()].filter(([pid]) => pid !== myPid);
   if (!configured) return null;
   return React.createElement("div", {
+    ref: cardRef,
     style: {
-      marginTop: 28
+      marginTop: 17
     }
   }, React.createElement("button", {
     onClick: () => setExpanded(e => !e),
+    "aria-expanded": expanded,
     style: {
       display: "flex",
-      alignItems: "baseline",
+      alignItems: "center",
       justifyContent: "space-between",
       width: "100%",
-      marginBottom: expanded ? 10 : 0,
+      minHeight: 44,
+      marginBottom: expanded ? 4 : 0,
       background: "transparent",
       border: "none",
       padding: 0,
@@ -4060,7 +5371,66 @@ function CrewCard({
     }
   }, React.createElement("path", {
     d: "M9 18 L15 12 L9 6"
-  })))), !expanded ? null : !joined ? React.createElement("div", {
+  })))), invite && React.createElement("div", {
+    ref: inviteRef,
+    role: "group",
+    "aria-label": "Crew invitation",
+    style: {
+      marginTop: 10,
+      marginBottom: 10,
+      padding: "15px 14px",
+      borderRadius: "var(--rad-md)",
+      background: "var(--paper)",
+      border: "1px solid var(--line-2)"
+    }
+  }, React.createElement("div", {
+    className: "serif",
+    style: {
+      fontSize: 18,
+      color: "var(--ink)"
+    }
+  }, "Join crew ", invite.slice(0, 6), "?"), React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--ink-2)",
+      lineHeight: 1.43,
+      margin: "4px 0 12px"
+    }
+  }, "Everyone in it will see your name and saved sets, and your spot on the map when you share it. Join only if you know who sent the link."), React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 8
+    }
+  }, React.createElement("button", {
+    onClick: () => answerInvite(true),
+    style: {
+      flex: 1,
+      minHeight: 44,
+      background: "var(--ink)",
+      color: "var(--paper)",
+      border: "none",
+      borderRadius: "var(--rad-sm)",
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 11,
+      letterSpacing: 1.2,
+      fontWeight: 700
+    }
+  }, "JOIN CREW"), React.createElement("button", {
+    onClick: () => answerInvite(false),
+    style: {
+      flex: 1,
+      minHeight: 44,
+      background: "transparent",
+      color: "var(--ink-2)",
+      border: "1px solid var(--line-2)",
+      borderRadius: "var(--rad-sm)",
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 11,
+      letterSpacing: 1.2
+    }
+  }, "NOT NOW"))), !expanded ? null : !joined ? React.createElement("div", {
     style: {
       padding: "15px 14px",
       borderRadius: "var(--rad-md)",
@@ -4074,10 +5444,11 @@ function CrewCard({
       lineHeight: 1.43,
       marginBottom: 14
     }
-  }, "Share a crew code with friends. When they join, you'll see which sets overlap — and the lineup shows crew badges."), React.createElement("button", {
+  }, "Share a crew code with friends. When they join, you'll see which sets overlap, and the lineup shows who saved each one."), React.createElement("button", {
     onClick: () => joinCrew(code),
     style: {
       width: "100%",
+      minHeight: 44,
       padding: "11px",
       background: "var(--ink)",
       color: "var(--paper)",
@@ -4122,6 +5493,7 @@ function CrewCard({
   }), React.createElement("button", {
     onClick: () => joinCrew(codeInput),
     style: {
+      minHeight: 44,
       padding: "9px 14px",
       background: codeInput.length >= 4 ? "var(--ember)" : "var(--paper-2)",
       color: codeInput.length >= 4 ? "var(--ink)" : "var(--ink-2)",
@@ -4137,6 +5509,7 @@ function CrewCard({
     onClick: () => setJoining(true),
     style: {
       width: "100%",
+      minHeight: 44,
       padding: "9px",
       background: "transparent",
       border: "1px solid var(--line-2)",
@@ -4247,9 +5620,8 @@ function CrewCard({
     }
   }, copied ? "✓" : "↗ SHARE"), React.createElement("button", {
     onClick: () => {
-      if (leaveRef.current) leaveRef.current();
+      sbCrewLeave();
       setJoined(false);
-      setMembers(new Map());
     },
     style: {
       background: "rgba(var(--ink-rgb),0.08)",
@@ -4661,11 +6033,17 @@ Object.assign(window, {
   sbGetUser,
   sbPush,
   sbPull,
+  sbUseCloudState,
+  sbMergeCloud,
   sbOnAuthChange,
+  sbNoteSavedChange,
+  sbMarkSaved,
   sbMarkRemoved,
-  sbClearRemoved,
   sbPushMoments,
   sbMarkMomentsRemoved,
+  _accountMoments,
+  _stillTheirs,
+  sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin,
   sbPresenceUpdate,
@@ -4674,7 +6052,6 @@ Object.assign(window, {
   sbOnPresenceChange,
   sbGetMyPresId,
   sbGetPresSnap,
-  sbFindByPingCode,
   sbBroadcastRally,
   sbClearRally,
   sbOnRally,
@@ -4684,7 +6061,14 @@ Object.assign(window, {
   sbGroupJoin,
   sbGroupLeave,
   sbGroupUpdate,
-  sbGetCrewCount,
+  crewSavedLine,
+  useCrewMembers,
+  sbCrewJoined,
+  sbCrewJoin,
+  sbCrewLeave,
+  sbCrewSendCode,
+  sbBeaconNote,
+  useCrewMembership,
   sbCrewFetchMessages,
   sbCrewSendMessage,
   sbCrewSubscribeMessages,
@@ -4694,9 +6078,10 @@ Object.assign(window, {
   sbBlockPid,
   sbUnblockPid,
   sbDMRoomCode,
-  sbDMFetchMessages,
+  sbDMThread,
   sbDMSend,
-  sbDMSubscribe,
+  sbDMId,
+  sbDMReady,
   sbOutboxList,
   sbOutboxDrain,
   sbOutboxInit,

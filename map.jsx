@@ -101,7 +101,48 @@ function loadThread(friendId) {
   return _SEED_MSGS[friendId] || [];
 }
 function saveThread(friendId, msgs) {
-  try { localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs)); } catch {}
+  try { localStorage.setItem(`msg_${friendId}`, JSON.stringify(msgs.slice(-300))); return true; } catch { return false; }
+}
+// A message that waited and was then turned down: its bubble says so, in the
+// stored thread and in one that is open.
+const _notSent = (thread, sid) => thread.map(m => m.sid === sid && m.id == null ? { ...m, status: "failed" } : m);
+function plurskyNotSent(friendId, sid) {
+  saveThread(friendId, _notSent(loadThread(friendId), sid));
+  window.dispatchEvent(new CustomEvent("plursky-not-sent", { detail: { friendId, sid } }));
+}
+window.plurskyNotSent = plurskyNotSent;
+// Server rows into the thread on screen. Nothing already there is dropped: a
+// message with an id is there once, and one sent from here that has no id yet
+// becomes its server copy, each copy used once. The same words from long before
+// (a quick reply sent last week) are another message: the server's numbers tell,
+// or with none known yet, the times. A live one is new whatever the clock says.
+const _msgNo = (id) => { const p = /^(d?)(\d+)$/.exec(id); return p && [p[1], +p[2]]; };
+// The newest number a thread holds, of each kind read since the chat was opened
+// (a stored thread alone may be behind what another phone has sent), or with no
+// `heard`, of each kind stored at all.
+function _threadAfter(thread, heard) {
+  const out = { ...heard };
+  for (const m of thread) { const n = _msgNo(m.id); if (n && (!heard || n[0] in out)) out[n[0]] = Math.max(out[n[0]] || 0, n[1]); }
+  return out;
+}
+function _isLater(r, m) {
+  const n = _msgNo(r.id), after = n && m.after?.[n[0]], seen = n && m.seen?.[n[0]];
+  if (after != null) return n[1] > after;
+  // Written before the chat could be read. This phone's clock may be wrong, but
+  // one that waited gets a number above everything stored here at the time.
+  return r.ts > m.ts - 600000 || (seen != null && n[1] > seen && m.status === "queued");
+}
+function _joinThread(thread, rows, live) {
+  const fresh = new Map(rows.map(r => [r.id, r])), out = thread.map(m => {
+    const same = m.id != null && fresh.get(m.id);
+    if (same) fresh.delete(m.id);
+    return same || m;
+  });
+  for (const r of fresh.values()) {
+    const i = r.from === "me" ? out.findIndex(m => m.id == null && m.from === "me" && m.status !== "failed" && _wholeText(m.text) === r.text && (live || _isLater(r, m))) : -1;
+    if (i >= 0) out[i] = r; else out.push(r);
+  }
+  return out.sort((a, b) => a.ts - b.ts);
 }
 function clearAllThreads() {
   Object.keys(localStorage).filter(k => k.startsWith("msg_")).forEach(k => localStorage.removeItem(k));
@@ -159,12 +200,22 @@ function persistMyStatus(stageId) {
 const HYD_DRIFT_PER_MIN = 60 / 90;       // ~0.67%/min
 const HYD_DRIFT_CAP_MIN = 6 * 60;        // 6h max drift
 
+// Directions to the festival's own venue, by its name and address.
+function venueDirectionsUrl(cfg) {
+  const v = (cfg && cfg.venue) || {};
+  const q = [v.name, v.address].filter(Boolean).join(", ");
+  return q ? `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}` : null;
+}
+// With nothing logged yet both clocks start when the chip is first seen, and
+// keep that start: the chip leaves the screen whenever the sheet opens.
+let _wellnessStart = 0;
 function readWellness() {
   try {
     const raw = localStorage.getItem("wellness");
     if (raw) return JSON.parse(raw);
   } catch {}
-  return { lastDrink: Date.now(), lastRest: Date.now() };
+  if (!_wellnessStart) _wellnessStart = Date.now();
+  return { lastDrink: _wellnessStart, lastRest: _wellnessStart };
 }
 function writeWellness(w) {
   try { localStorage.setItem("wellness", JSON.stringify(w)); } catch {}
@@ -174,7 +225,9 @@ function computeHydration(lastDrink) {
   return Math.max(0, Math.round(100 - minsSince * HYD_DRIFT_PER_MIN));
 }
 
-function WellnessPill() {
+// The chip sits in the map's bottom sheet, beside Meet up; its panel opens over
+// the map (`host`), because the sheet clips what is inside it.
+function WellnessPill({ host = null }) {
   const [w, setW] = React.useState(readWellness);
   const [open, setOpen] = React.useState(false);
   const [tick, setTick] = React.useState(0);
@@ -186,8 +239,10 @@ function WellnessPill() {
 
   const hyd = computeHydration(w.lastDrink);
   const restMin = Math.floor((Date.now() - w.lastRest) / 60000);
-  const hydColor = hyd > 70 ? "#34d399" : hyd > 40 ? "#f59a36" : "#f87171";
-  const restColor = restMin < 75 ? "rgba(247,237,224,0.85)" : restMin < 120 ? "#f59a36" : "#f87171";
+  // The panel sits on var(--paper), so its colours come from the theme tokens:
+  // fixed hexes tuned for a dark panel left "ON FEET" blank on light paper.
+  const hydColor = hyd > 70 ? "var(--success)" : hyd > 40 ? "var(--warn)" : "var(--alert)";
+  const restColor = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
 
   const drank = () => {
     const nw = { ...w, lastDrink: Date.now() };
@@ -199,29 +254,16 @@ function WellnessPill() {
   };
   const restLabel = restMin < 60 ? `${restMin}m` : `${Math.floor(restMin / 60)}h${(restMin % 60).toString().padStart(2, "0")}`;
 
-  const restColorLight = restMin < 75 ? "var(--ink)" : restMin < 120 ? "var(--warn)" : "var(--alert)";
   return (
     <>
-      <button onClick={() => setOpen(o => !o)} style={{
-        position: "absolute", top: 14, left: 10, zIndex: 4,
-        display: "flex", alignItems: "center", gap: 7,
-        padding: "5px 10px 5px 7px", borderRadius: 999,
-        background: "rgba(var(--glass),0.88)",
-        border: `1px solid ${hyd < 40 || restMin > 120 ? "var(--alert)" : "var(--line-2)"}`,
-        backdropFilter: "blur(10px)",
-        WebkitBackdropFilter: "blur(10px)",
-        color: "var(--ink)",
-        fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 0.8, fontWeight: 600,
-        cursor: "pointer",
-        boxShadow: hyd < 40 ? "0 0 0 4px rgba(var(--alert-rgb),0.16)" : "0 2px 8px rgba(var(--shade-rgb),0.06)",
-      }}>
-        <span style={{ fontSize: 12 }}>💧</span>
-        <span style={{ color: hyd > 70 ? "var(--ink)" : hyd > 40 ? "var(--warn)" : "var(--alert)", fontWeight: 700 }}>{hyd}%</span>
-        <span style={{ width: 1, height: 10, background: "var(--line-2)" }}/>
-        <span style={{ color: restColorLight, fontWeight: 700 }}>{restLabel}</span>
+      <button data-map-wellness onClick={() => setOpen(o => !o)} aria-expanded={open} aria-label={`Water ${hyd}%, on your feet ${restLabel}`} className="duo-chip" style={{ flex: "none" }}>
+        <span style={{ gap: 6, ...(hyd < 40 || restMin > 120 ? { boxShadow: "inset 0 0 0 1.5px var(--alert)" } : {}) }}>
+          <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round"><path d="M12 3 C12 3 5 11 5 15.5 a7 7 0 0 0 14 0 C19 11 12 3 12 3 Z"/></svg>
+          <span style={{ color: hyd > 70 ? undefined : hyd > 40 ? "var(--warn)" : "var(--alert)" }}>{hyd}%</span>
+        </span>
       </button>
 
-      {open && (
+      {open && ReactDOM.createPortal(
         <div style={{ position: "absolute", inset: 0, zIndex: 6 }}>
           <div onClick={() => setOpen(false)} style={{ position: "absolute", inset: 0, background: "rgba(var(--shade-rgb),0.4)" }}/>
           <div style={{
@@ -231,7 +273,7 @@ function WellnessPill() {
             boxShadow: "0 14px 40px rgba(var(--shade-rgb),0.4)",
           }}>
             <div className="mono" style={{ fontSize: 10, letterSpacing: 1.6, color: "var(--muted)", marginBottom: 6 }}>
-              WELLNESS · DESERT DEFAULTS
+              WELLNESS · FROM WHAT YOU LOG
             </div>
             <div className="serif" style={{ fontSize: 22, lineHeight: 1.05, marginBottom: 12 }}>
               Take care of you.
@@ -247,7 +289,7 @@ function WellnessPill() {
                 <div style={{ width: `${hyd}%`, height: "100%", background: hydColor, borderRadius: 6, transition: "width .35s" }}/>
               </div>
               <div style={{ fontSize: 10, color: "var(--muted)", marginTop: 5, lineHeight: 1.4 }}>
-                {hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. ~−1% per 90 sec in the heat."}
+                {hyd > 70 ? "Cruising — top up next set." : hyd > 40 ? "Hit a water station soon." : "Drink water now. It drops ~1% every 90 sec after your last logged drink."}
               </div>
               <button onClick={drank} style={{
                 marginTop: 8, width: "100%",
@@ -283,7 +325,8 @@ function WellnessPill() {
               cursor: "pointer", textTransform: "uppercase",
             }}>Close</button>
           </div>
-        </div>
+        </div>,
+        host || sheetHost()
       )}
     </>
   );
@@ -502,7 +545,7 @@ function readoutHonest(avatar) {
 // draw, fitted by scripts/build-geo-plate.py into a north-up plate
 // (cfg.mapGeoref). That places the art, never a stage: stages keep following
 // gpsAnchors and the gates above, so a fitted festival still pins nothing and
-// reads STAGES PENDING until its stages are checked. Only a fit whose ties
+// reads NO STAGE PINS until its stages are checked. Only a fit whose ties
 // agree within ARTFIT_MAX_RMS_M counts; a looser one is ignored, not faded.
 // The one exception is a fit its ties file marks `approximate` (Jake,
 // 2026-11-12: "I think we can make it work with event map over the location
@@ -958,193 +1001,11 @@ function findNextSavedSet(savedIds) {
   };
 }
 
-// ── Friend ping codes ─────────────────────────────────────────
-// Each user gets a friendly 4-letter code (LIME, FROG, etc.) generated
-// once + persisted. Share your code with a friend; they enter it in
-// their app to drop a "find me" pin on your live position. Without a
-// backend, lookup is demo-only: codes that match one of the seeded
-// friends drop the pin on that friend; unknown codes drop near the
-// avatar with a "code not found, demo pin" notice.
-const PING_WORDS = [
-  "LIME","KIWI","PLUM","SAGE","ROSE","DUSK","DAWN","NEON",
-  "LOFT","FROG","STAR","MOTH","MINT","JADE","RUBY","PINE",
-  "FERN","SOLO","HOWL","WAVE","MOON","ECHO","HAZE","SAGA",
-];
-function getMyPingCode() {
-  try {
-    let c = localStorage.getItem("ping_code");
-    if (c && /^[A-Z]{4}$/.test(c)) return c;
-    c = PING_WORDS[Math.floor(Math.random() * PING_WORDS.length)];
-    localStorage.setItem("ping_code", c);
-    return c;
-  } catch {
-    return "PLUR";
-  }
-}
-// Demo-only: 4-letter "address book" mapping codes to seeded friends.
-// In production this would be a server lookup against the user's actual
-// friend list / contacts.
-const DEMO_FRIEND_CODES = { LIME: "f1", FROG: "f2", NEON: "f3", PLUM: "f4" };
-
-function PingSheet({ onClose, onDropPin, friends }) {
-  const myCode = getMyPingCode();
-  const [input, setInput] = React.useState("");
-  const [feedback, setFeedback] = React.useState(null);
-  const [copied, setCopied] = React.useState(false);
-
-  const submit = () => {
-    const c = input.trim().toUpperCase();
-    if (!/^[A-Z]{4}$/.test(c)) {
-      setFeedback({ kind: "err", text: "Enter a 4-letter code." });
-      return;
-    }
-    // Check live CREW presence first — real lookup, no server needed
-    if (typeof sbFindByPingCode === "function") {
-      const live = sbFindByPingCode(c);
-      if (live) {
-        const st = STAGES.find(s => s.id === live.stageId);
-        if (st) {
-          onDropPin({ x: st.x, y: st.y, label: `${live.name} (${c})` });
-          setFeedback({ kind: "ok", text: `Live pin dropped on ${live.name} at ${st.name}.` });
-          setTimeout(onClose, 900);
-          return;
-        }
-      }
-    }
-    // Fall back to demo address book
-    const friendId = DEMO_FRIEND_CODES[c];
-    if (friendId) {
-      const f = friends.find(fr => fr.id === friendId);
-      if (f) {
-        onDropPin({ x: f.x, y: f.y, label: `${f.name} (${c})` });
-        setFeedback({ kind: "ok", text: `Pin dropped on ${f.name}.` });
-        setTimeout(onClose, 700);
-        return;
-      }
-    }
-    setFeedback({ kind: "warn", text: `"${c}" isn't in CREW right now. Ask them to join CREW so their code goes live.` });
-  };
-
-  const copyCode = async () => {
-    try {
-      if (navigator.clipboard?.writeText) {
-        await navigator.clipboard.writeText(`Find me on Plursky — code ${myCode}`);
-        setCopied(true);
-        setTimeout(() => setCopied(false), 1500);
-      }
-    } catch {}
-  };
-  const shareCode = async () => {
-    try {
-      if (navigator.share) {
-        await navigator.share({
-          title: "Plursky",
-          text: `Find me on Plursky — code ${myCode}`,
-        });
-      } else {
-        copyCode();
-      }
-    } catch {}
-  };
-
-  return (
-    <div onClick={onClose} style={{
-      position: "fixed", inset: 0, background: "rgba(var(--shade-rgb),0.55)",
-      zIndex: 60, display: "flex", alignItems: "flex-end", justifyContent: "center",
-    }}>
-      <div onClick={e => e.stopPropagation()} style={{
-        width: "100%", maxWidth: 460,
-        background: "var(--paper)", color: "var(--ink)",
-        borderRadius: "16px 16px 0 0",
-        padding: "16px 18px 22px",
-        boxShadow: "0 -8px 32px rgba(var(--shade-rgb),0.35)",
-      }}>
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 12 }}>
-          <span className="mono" style={{ fontSize: 10, letterSpacing: 1.5, fontWeight: 800 }}>PING CODES</span>
-          <button onClick={onClose} aria-label="Close" style={{
-            background: "transparent", border: "none", color: "var(--muted)",
-            fontSize: 18, cursor: "pointer", lineHeight: 1,
-          }}>×</button>
-        </div>
-
-        <div className="serif" style={{ fontSize: 14, color: "var(--muted)", marginBottom: 10 }}>
-          Share your code so a friend can drop a pin on you.
-        </div>
-
-        <div style={{
-          background: "var(--ink)", color: "var(--paper)",
-          borderRadius: 14, padding: "16px 18px", marginBottom: 14,
-          display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12,
-        }}>
-          <div>
-            <div className="mono" style={{ fontSize: 9, letterSpacing: 1.5, opacity: 0.6, marginBottom: 2 }}>YOUR CODE</div>
-            <div className="serif" style={{ fontSize: 34, letterSpacing: 4, fontWeight: 400 }}>{myCode}</div>
-          </div>
-          <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-            <button onClick={shareCode} style={{
-              background: "var(--ember)", color: "var(--on-ember)", border: "none",
-              borderRadius: 8, padding: "7px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-              cursor: "pointer",
-            }}>SHARE</button>
-            <button onClick={copyCode} style={{
-              background: "transparent", color: "var(--ink)",
-              border: "1px solid rgba(var(--ink-rgb),0.35)",
-              borderRadius: 8, padding: "7px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-              cursor: "pointer",
-            }}>{copied ? "COPIED" : "COPY"}</button>
-          </div>
-        </div>
-
-        <div className="mono" style={{ fontSize: 10, letterSpacing: 1.4, fontWeight: 700, color: "var(--muted)", marginBottom: 6 }}>
-          DROP A PIN FROM A FRIEND'S CODE
-        </div>
-        <div style={{ display: "flex", gap: 8 }}>
-          <input
-            type="text"
-            placeholder="LIME"
-            maxLength={4}
-            value={input}
-            onChange={e => setInput(e.target.value.toUpperCase())}
-            onKeyDown={e => e.key === "Enter" && submit()}
-            style={{
-              flex: 1, background: "var(--paper-2)", color: "var(--ink)",
-              border: "1px solid var(--line-2)",
-              borderRadius: 10, padding: "10px 14px",
-              fontFamily: "Geist Mono, monospace", fontSize: 18,
-              letterSpacing: 4, fontWeight: 700, textTransform: "uppercase",
-              outline: "none",
-            }}
-          />
-          <button onClick={submit} style={{
-            background: "var(--ink)", color: "var(--paper)", border: "none",
-            borderRadius: 10, padding: "10px 18px",
-            fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-            cursor: "pointer",
-          }}>DROP PIN</button>
-        </div>
-        {feedback && (
-          <div className="mono" style={{
-            marginTop: 10, fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
-            color: feedback.kind === "ok" ? "var(--success)"
-                 : feedback.kind === "err" ? "var(--ember)"
-                 : "var(--horizon)",
-          }}>{feedback.text}</div>
-        )}
-        <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 14, lineHeight: 1.5 }}>
-          TIP: use the <span style={{ color: "var(--success)", fontWeight: 700 }}>CREW</span> button above for live real-time tracking with friends.
-        </div>
-      </div>
-    </div>
-  );
-}
-
 function IAmAtSheet({ onClose, initialStage, onStatusSet }) {
   const [selected, setSelected] = React.useState(initialStage || null);
   // "sending" | "sent" | "queued" | "failed" for the find-me beacon.
   const [sent, setSent] = React.useState(null);
-  const crewCode = (() => { try { return localStorage.getItem("plursky_group_code") || ""; } catch { return ""; } })();
+  const crewCode = sbCrewSendCode();
 
   const stage = STAGES.find(s => s.id === selected);
 
@@ -1169,8 +1030,10 @@ function IAmAtSheet({ onClose, initialStage, onStatusSet }) {
     persistMyStatus(selected);
     onStatusSet(selected);
     setSent("sending");
+    sbBeaconNote(crewCode, body);
     const { error, queued } = await sbCrewSendMessage(crewCode, sbGetMyPresId(), plurskyLocalName() || "Me", body);
     const r = queued ? "queued" : error ? "failed" : "sent";
+    if (r === "failed") sbBeaconNote(crewCode, body, false);
     setSent(r);
     if (r !== "failed") setTimeout(onClose, 900);
   };
@@ -1302,7 +1165,7 @@ function ShareLocationSheet({
   const stage         = myStatusStage ? STAGES.find(s => s.id === myStatusStage) : null;
 
   const handleStart = () => {
-    if (!stage) return;
+    if (!stage || !crewCode) return;
     const opt = _SHARE_EXPIRY_OPTIONS.find(o => o.key === expiryKey) || _SHARE_EXPIRY_OPTIONS[1];
     onSave({
       active: true,
@@ -1452,16 +1315,16 @@ function ShareLocationSheet({
         ) : (
           <button onClick={handleStart}
             data-share-start
-            disabled={!stage}
+            disabled={!stage || !crewCode}
             style={{
               width: "100%", padding: "12px 16px", borderRadius: 999,
-              background: !stage ? "var(--paper-2)" : "var(--ember)",
-              color: !stage ? "var(--muted)" : "#fff",
+              background: !stage || !crewCode ? "var(--paper-2)" : "var(--ember)",
+              color: !stage || !crewCode ? "var(--muted)" : "#fff",
               border: "none",
-              cursor: !stage ? "default" : "pointer",
+              cursor: !stage || !crewCode ? "default" : "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 10,
               letterSpacing: 1.3, fontWeight: 700,
-            }}>{stage ? "START SHARING MY STAGE" : "PICK YOUR STAGE FIRST"}</button>
+            }}>{!crewCode ? "JOIN A CREW FIRST" : stage ? "START SHARING MY STAGE" : "PICK YOUR STAGE FIRST"}</button>
         )}
       </div>
     </div>
@@ -1556,7 +1419,7 @@ function MeetupsSheet({ onClose }) {
   };
   // Send to crew (15-feature program #3): the user's tap posts the meetup to
   // the crew thread, stage and time only. No crew code, no button.
-  const crewCode = (() => { try { return localStorage.getItem("plursky_group_code") || ""; } catch { return ""; } })();
+  const crewCode = sbCrewSendCode();
   const [sent, setSent] = React.useState({});
   const sendToCrew = async (m) => {
     const body = _formatMeetupBody(m, FESTIVAL_CONFIG.id);
@@ -1740,16 +1603,14 @@ function writeNotifyEnabled(v) {
   try { localStorage.setItem("notify_enabled", v ? "1" : "0"); } catch {}
 }
 function _setStartRealMs(artist) {
-  // Use FESTIVAL_CONFIG.dayDates to map (day, "HH:MM") → real local Date.
-  const meta = FESTIVAL_CONFIG.dayDates?.[artist.day];
+  // (day, "HH:MM") → the instant the set starts.
+  const meta = _cfgActDayDate(FESTIVAL_CONFIG, artist);
   if (!meta) return null;
   // No reminder without a confirmed time (it used to fall out as NaN by luck).
   if (setTimeStatus(artist) !== "confirmed") return null;
-  const [h, m] = artist.start.split(":").map(Number);
-  const d = new Date(meta.y, meta.m, meta.d, h, m, 0, 0);
-  // Sets before 08:00 are early-morning of the *next* calendar day
-  if (h < 8) d.setDate(d.getDate() + 1);
-  return d.getTime();
+  // The festival's clock, not the phone's: a phone still on another time zone
+  // would otherwise ring hours off.
+  return _wallMs(meta, artist.start, FESTIVAL_CONFIG.tz);
 }
 function useSavedSetReminders(savedIds, enabled) {
   const firedRef = React.useRef(new Set());
@@ -2169,8 +2030,8 @@ function MapScreen({ state, setState }) {
   const artOnScreen = useRealMap ? POSTER_TIER !== "none" : !!FESTIVAL_CONFIG.mapImage;
   const artYear = artOnScreen && _mapArtIsOtherEdition(FESTIVAL_CONFIG) ? `${FESTIVAL_CONFIG.mapArtYear} MAP · ` : "";
   const mapPostureLabel = artYear + (REAL_MAP_ONLY || (useRealMap && !REAL_MAP_PLACES_CHECKED)
-    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · STAGES PENDING" : "OFFICIAL MAP · STAGES PENDING")
-      : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · STAGES PENDING" : "VENUE MAP · STAGES PENDING")
+    ? (useRealMap && POSTER_TIER === "fitted" ? (ART_GEOREF && ART_GEOREF.approximate ? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS")
+      : useRealMap && POSTER_TIER === "unchecked" ? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS")
     : FESTIVAL_CONFIG.mapImage && (FESTIVAL_CONFIG.gpsAnchors || []).length >= 3
         ? "OFFICIAL MAP"
         : "LAYOUT ONLY");
@@ -2212,7 +2073,7 @@ function MapScreen({ state, setState }) {
   const zoomInOff  = useRealMap ? realView.atMax : mapZoom >= MAP_ZOOM_MAX;
   const zoomOutOff = useRealMap ? realView.atMin : mapZoom <= MAP_ZOOM_MIN;
   const zoomMoved  = useRealMap ? !realView.atHome : (mapZoom !== 1 || mapPan.x !== 0 || mapPan.y !== 0);
-  const [pingOpen, setPingOpen] = React.useState(false);
+  const [mapBox, setMapBox] = React.useState(null);   // where the wellness panel opens
   const [iAmAtOpen, setIAmAtOpen] = React.useState(false);
   const [shareOpen, setShareOpen] = React.useState(false);
   const [meetupsOpen, setMeetupsOpen] = React.useState(false);
@@ -2261,6 +2122,21 @@ function MapScreen({ state, setState }) {
   const [compassHeading, setCompassHeading] = React.useState(0);
   const [compassStatus, setCompassStatus] = React.useState("off"); // off/locating/live/denied/unavailable
 
+  // Allowed but silent (a computer, a phone with no compass): say so, and let
+  // the switch go back to off.
+  React.useEffect(() => {
+    if (compassStatus === "denied") window.plurskyToast?.("Compass access is off. Allow motion access to turn the map with you.", { error: true });
+    if (compassStatus === "unavailable") window.plurskyToast?.("This device has no compass.");
+    if (compassStatus !== "locating") return;
+    const t = setTimeout(() => { setCompass(false); setCompassStatus("unavailable"); }, 4000);
+    return () => clearTimeout(t);
+  }, [compassStatus]);
+  // Escape closes the menu that is open, then leaves meet mode.
+  useEscapeToClose(() => {
+    if (moreOpen) setMoreOpen(false);
+    else if (menuOpen) setMenuOpen(false);
+    else if (meetMode) clearMeet();
+  });
   const enableCompass = React.useCallback(async () => {
     if (typeof DeviceOrientationEvent === "undefined") {
       setCompassStatus("unavailable"); return;
@@ -2429,7 +2305,7 @@ function MapScreen({ state, setState }) {
         const st = e.stageId ? STAGES.find(s => s.id === e.stageId) : null;
         if (!st) return null;
         return {
-          id, name: e.name || "?",
+          id, dm: e.dm, name: e.name || "?",
           color: e.color || "var(--text-2)",
           x: st.x, y: st.y, gps: null,
           stageId: e.stageId, ts: e.ts,
@@ -2516,21 +2392,12 @@ function MapScreen({ state, setState }) {
   // Search matches stages AND artists. Artist rows surface as
   // "Artist → stage", and tapping focuses that performer's stage on the map.
   const searchQuery = search.trim().toLowerCase();
-  // Relevance score so "mar" surfaces "Marshmello" above "Armin van…" etc.
-  // exact > prefix > word-start > substring, with a small tier tiebreak so
-  // headliners win ties. (report-card #7)
-  const _relevance = (name, term) => {
-    const n = name.toLowerCase();
-    if (n === term) return 100;
-    if (n.startsWith(term)) return 80;
-    if (n.split(/\s+/).some(w => w.startsWith(term))) return 60;
-    if (n.includes(term)) return 40;
-    return 0;
-  };
+  // billedNameRank puts "Marshmello" above "Armin van…" for "mar", with a small
+  // tier tiebreak so headliners win ties. (report-card #7)
   const stageMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return STAGES
-      .map(s => ({ s, score: _relevance(s.name, searchQuery) }))
+      .map(s => ({ s, score: billedNameRank(s.name, searchQuery) }))
       .filter(x => x.score > 0)
       .sort((a, b) => b.score - a.score)
       .map(x => x.s);
@@ -2538,7 +2405,7 @@ function MapScreen({ state, setState }) {
   const artistMatches = React.useMemo(() => {
     if (!searchQuery) return [];
     return ARTISTS
-      .map(a => ({ a, score: _relevance(a.name, searchQuery) }))
+      .map(a => ({ a, score: billedNameRank(a.name, searchQuery) }))
       .filter(x => x.score > 0)
       .sort((x, y) => (y.score - x.score) || ((y.a.tier || 0) - (x.a.tier || 0)))
       .slice(0, 16)
@@ -2579,6 +2446,13 @@ function MapScreen({ state, setState }) {
     : gpsStatus === "unavailable" ? "N/A"
     : "DEMO";
   const gpsActive = gpsLive && (gpsStatus === "live" || gpsStatus === "locating");
+  // Far from the venue the locate button says how far, quietly: lit means "you
+  // are on this map". It replaces a second pill that repeated the news.
+  const awayLabel = gpsLive && gpsStatus === "live" && liveAvatar?.offSite
+    ? (liveAvatar.mi >= 1 ? `${Math.round(liveAvatar.mi).toLocaleString("en-US")} mi away` : "Outside the venue") : null;
+  // The stand-in dot is drawn only where checked geometry places it; say so there.
+  const demoDotShown = !!awayLabel && (!useRealMap || !!_realMapTarget(avatar));
+  const gpsLit = gpsActive && !awayLabel;
   // L7: the locate button says it works with no signal only where this
   // festival's map is on the device (one predicate, _mapCachedOffline).
   const mapCachedOffline = useMapCachedOffline(FESTIVAL_CONFIG);
@@ -2586,7 +2460,7 @@ function MapScreen({ state, setState }) {
   // Unified sheet handles visibility internally based on stage/meetMode/search state.
 
   return (
-    <Screen bg="var(--paper)" ink="var(--ink)">
+    <ScreenFrame bg="var(--paper)" ink="var(--ink)">
       {/* The board's header: the title, where this map comes from (the same
           posture label as before) and, when location is denied, one line
           that says so. On solid ground, never floating on the artwork. */}
@@ -2597,7 +2471,7 @@ function MapScreen({ state, setState }) {
           </button>
         )}
         {/* The title never shrinks under the posture label: a long label
-            ("NOT TO SCALE · STAGES PENDING") wraps to its own line instead
+            ("NOT TO SCALE · NO STAGE PINS") wraps to its own line instead
             of printing over "Map" (#313 review, 320–393 pt), and a label
             longer than the header ("2025 MAP · NOT TO SCALE · STAGES
             PENDING" at 280) wraps inside it instead of running off screen. */}
@@ -2643,11 +2517,7 @@ function MapScreen({ state, setState }) {
       </div>
       {/* MAP + PEEK WINDOW — full bleed; chrome floats over the map
           (Apple Maps / Snap Map pattern). */}
-      <div style={{ flex: 1, position: "relative", overflow: "hidden", background: "var(--paper-2)" }}>
-        {/* Water + feet timers only on a real festival night (W15): before
-            the gates they counted down on a desk with no explanation. */}
-        {NOW.night != null && <WellnessPill />}
-
+      <div ref={setMapBox} style={{ flex: 1, position: "relative", overflow: "hidden", background: "var(--paper-2)" }}>
         {/* ── Top-right icon column — GPS toggle + Layers menu. Glass
             background so it reads over any map style. */}
         <div style={{
@@ -2662,22 +2532,27 @@ function MapScreen({ state, setState }) {
           <button data-map-locate={gpsLive ? "on" : "off"} onClick={() => setGpsLive(g => !g)} aria-label="Show me on the map" aria-pressed={gpsActive} style={{
             alignSelf: "flex-end",
             minWidth: 46, minHeight: 44, padding: gpsLive ? "6px 8px" : "7px 12px 7px 10px", borderRadius: "var(--rad-sm)",
-            background: gpsActive ? "var(--acc)" : "rgba(var(--glass),0.92)",
-            color: gpsActive ? "var(--on-acc)" : "var(--ink)", // denial is said by the banner; the chip stays quiet
-            border: gpsActive ? "none" : "1px solid var(--line-2)",
+            background: gpsLit ? "var(--acc)" : "rgba(var(--glass),0.92)",
+            color: gpsLit ? "var(--on-acc)" : "var(--ink)", // denial is said by the banner; the chip stays quiet
+            border: gpsLit ? "none" : "1px solid var(--line-2)",
             backdropFilter: "blur(10px)",
             WebkitBackdropFilter: "blur(10px)",
             cursor: "pointer",
-            display: "flex", flexDirection: gpsLive ? "column" : "row", alignItems: "center", gap: gpsLive ? 2 : 8,
+            display: "flex", flexDirection: gpsLive && !awayLabel ? "column" : "row", alignItems: "center", gap: gpsLive && !awayLabel ? 2 : 8,
             textAlign: "left",
             boxShadow: "0 4px 12px rgba(var(--shade-rgb),0.10)",
           }}>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" style={{ flexShrink: 0 }}>
               <path d="M12 2 L12 5 M12 19 L12 22 M2 12 L5 12 M19 12 L22 12"/>
               <circle cx="12" cy="12" r="6"/>
-              {gpsActive && <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>}
+              {gpsLit && <circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/>}
             </svg>
-            {gpsLive ? (
+            {awayLabel ? (
+              <span data-map-away style={{ display: "flex", flexDirection: "column", gap: 2 }}>
+                <span style={{ font: "600 13px/1.2 var(--f-ui)", whiteSpace: "nowrap" }}>{awayLabel}</span>
+                {demoDotShown && <span style={{ font: "400 11px/1.2 var(--f-ui)", color: "var(--ink-2)", whiteSpace: "nowrap" }}>Sample dot shown</span>}
+              </span>
+            ) : gpsLive ? (
               <span style={{ font: "500 11px/1 var(--f-data)", letterSpacing: "-0.01em" }}>{gpsLabel}</span>
             ) : (
               <span style={{ display: "flex", flexDirection: "column", gap: 2 }}>
@@ -2699,7 +2574,7 @@ function MapScreen({ state, setState }) {
             boxShadow: "0 4px 12px rgba(var(--shade-rgb),0.10)",
           }}>
             <button onClick={() => setMenuOpen(o => !o)} aria-label="Map layers" aria-pressed={menuOpen} style={{
-              width: 46, height: 36, padding: 0,
+              width: 46, height: 44, padding: 0,
               background: menuOpen ? "var(--acc)" : "transparent",
               color: menuOpen ? "var(--on-acc)" : "var(--ink)",
               border: "none",
@@ -2714,7 +2589,7 @@ function MapScreen({ state, setState }) {
               </svg>
             </button>
             <button onClick={zoomIn} disabled={zoomInOff} aria-label="Zoom in" style={{
-              width: 46, height: 36, padding: 0,
+              width: 46, height: 44, padding: 0,
               background: "transparent", border: "none",
               borderBottom: "1px solid var(--line)",
               cursor: zoomInOff ? "default" : "pointer",
@@ -2724,7 +2599,7 @@ function MapScreen({ state, setState }) {
               fontSize: 20, fontWeight: 500, lineHeight: 1,
             }}>+</button>
             <button onClick={zoomOut} disabled={zoomOutOff} aria-label="Zoom out" style={{
-              width: 46, height: 36, padding: 0,
+              width: 46, height: 44, padding: 0,
               background: "transparent", border: "none",
               cursor: zoomOutOff ? "default" : "pointer",
               opacity: zoomOutOff ? 0.35 : 1,
@@ -2749,7 +2624,7 @@ function MapScreen({ state, setState }) {
           <>
             <div onClick={() => setMenuOpen(false)} style={{ position: "fixed", inset: 0, zIndex: 5 }}/>
             <div role="group" aria-label="Map layers" style={{
-              position: "absolute", top: 90, right: 10, zIndex: 6,
+              position: "absolute", top: 62, right: 64, zIndex: 6,
               background: "var(--s1)", border: "none",
               borderRadius: "var(--rad-md)", padding: 6, minWidth: 232,
               boxShadow: "var(--e2)",
@@ -2758,8 +2633,12 @@ function MapScreen({ state, setState }) {
                 { id: "notify", label: "Reminders",
                   active: notifyEnabled,
                   onToggle: async () => {
-                    if (typeof Notification === "undefined") return;
-                    if (Notification.permission === "denied") return;
+                    // A switch that cannot turn on says why and where to go.
+                    if (typeof Notification === "undefined" || Notification.permission === "denied") {
+                      window.plurskyToast?.(typeof Notification === "undefined" ? "Set reminders are in Me, under Settings." : "Notifications are blocked. Allow them in your browser’s settings for this site.",
+                        { duration: 6000, actionLabel: "Open Me", onAction: () => setState(s => ({ ...s, tab: "me", artist: null })) });
+                      return;
+                    }
                     if (notifyEnabled) { writeNotifyEnabled(false); setNotifyEnabled(false); return; }
                     let perm = Notification.permission;
                     if (perm === "default") {
@@ -2881,12 +2760,12 @@ function MapScreen({ state, setState }) {
         {/* #6 Persistent live-sharing badge — sharing state is the trust
             backbone of the crew moat, so it's unmissable + one tap to stop
             (was buried in the overflow menu / a fumbleable GPS icon). */}
-        {/* Left column, under the Stylized/Satellite toggle (top 58): centred
+        {/* Left column, under the Map/Satellite toggle (top 12): centred
             at top 46 it covered that toggle at 390 and wrapped over it at 320.
             One line, and it names what is shared: the stage, never a position. */}
         {isSharing && (
           <button data-sharing-pill onClick={() => setShareState(null)} aria-label="Stop sharing your stage with your crew" style={{
-            position: "absolute", top: 98, left: 10, whiteSpace: "nowrap",
+            position: "absolute", top: 66, left: 10, whiteSpace: "nowrap",
             zIndex: 6, display: "flex", alignItems: "center", gap: 7,
             padding: "5px 12px", borderRadius: 999, cursor: "pointer", border: "none",
             background: "rgba(var(--signal-rgb),0.96)", color: "var(--ink)",
@@ -2895,22 +2774,6 @@ function MapScreen({ state, setState }) {
             <span style={{ width: 7, height: 7, borderRadius: 7, background: "var(--ink)", animation: "pulse 1.6s infinite" }}/>
             <span className="mono" style={{ fontSize: 9, letterSpacing: 1.2, fontWeight: 800 }}>SHARING STAGE · TAP TO STOP</span>
           </button>
-        )}
-
-        {/* Off-site demo pill — top-center near GPS denied; clarifies we're showing demo data */}
-        {liveAvatar?.offSite && !(gpsLive && gpsStatus === "denied") && (
-          <div style={{
-            position: "absolute", top: 12, left: "50%", transform: "translateX(-50%)",
-            zIndex: 4,
-            padding: "5px 12px", borderRadius: 999,
-            background: "rgba(var(--signal-rgb),0.95)", color: "var(--ink)",
-            backdropFilter: "blur(8px)",
-            boxShadow: "0 2px 10px rgba(var(--shade-rgb),0.15)",
-          }} title={`${liveAvatar.mi.toFixed(1)} mi from venue · showing demo`}>
-            <span className="mono" style={{ fontSize: 10, letterSpacing: 1, fontWeight: 700 }}>
-              {liveAvatar.mi >= 1 ? `${liveAvatar.mi.toFixed(0)} MI AWAY` : "OUTSIDE VENUE"} · DEMO
-            </span>
-          </div>
         )}
 
         {/* Rideshare FAB — hidden; accessible via ⋯ menu to reduce map clutter */}
@@ -2998,7 +2861,17 @@ function MapScreen({ state, setState }) {
                   }} className="duo-chip" aria-pressed={meetMode}><span>
                     <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{meetMode ? <path d="M6 6 L18 18 M18 6 L6 18"/> : <><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.3c2.6-.4 4.9 1.2 5.6 4.2"/></>}</svg>
                     {meetMode ? "Cancel" : "Meet up"}</span></button>
-                  <div className="no-scrollbar" style={{ display: "flex", gap: 3, flex: 1, overflowX: "auto", scrollbarWidth: "none" }}>
+                  {/* No stage pins to tap yet: the way to the gate is the most
+                      useful thing this map has. */}
+                  {useRealMap && !REAL_MAP_STAGES.length && venueDirectionsUrl(FESTIVAL_CONFIG) && (
+                    <a data-map-directions aria-label="Directions to the venue" className="duo-chip" href={venueDirectionsUrl(FESTIVAL_CONFIG)} target="_blank" rel="noopener noreferrer" style={{ flex: "none", textDecoration: "none" }}><span>
+                      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round"><path d="M21 3 L3 10.5 L10.5 13.5 L13.5 21 Z"/></svg>
+                      <b data-map-directions-word style={{ font: "inherit" }}>Directions</b></span></a>
+                  )}
+                  {/* Water + feet timers only on a real festival night (W15):
+                      before the gates they counted down with no explanation. */}
+                  {NOW.night != null && <WellnessPill host={mapBox} />}
+                  <div className="no-scrollbar" style={{ display: "flex", gap: 3, flex: 1, minWidth: 0, overflowX: "auto", scrollbarWidth: "none" }}>
                     {friends.map(f => {
                       const unread = unreadCount(f.id);
                       return (
@@ -3016,7 +2889,7 @@ function MapScreen({ state, setState }) {
                       );
                     })}
                     {crewFriends.map(f => (
-                      <button key={f.id} onClick={() => setChatFriend({ id: f.id, presId: f.id, name: f.name, avatarTone: f.color, x: f.x, y: f.y })} aria-label={`Chat with ${f.name}`} style={{
+                      <button key={f.id} onClick={() => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y })} aria-label={`Chat with ${f.name}`} style={{
                         flexShrink: 0, width: 22, height: 22, borderRadius: 22,
                         background: `${f.color}44`, border: `1.5px solid ${f.color}`,
                         padding: 0, cursor: "pointer", position: "relative",
@@ -3027,10 +2900,10 @@ function MapScreen({ state, setState }) {
                       </button>
                     ))}
                   </div>
-                  <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} style={{
+                  <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} className="hit" style={{
                     background: "var(--paper-2)", border: "1px solid var(--line-2)",
-                    borderRadius: 999, width: 26, height: 22, padding: 0,
-                    cursor: "pointer", flexShrink: 0, fontSize: 14, fontWeight: 700,
+                    borderRadius: 999, width: 40, height: 34, padding: 0,
+                    cursor: "pointer", flexShrink: 0, fontSize: 16, fontWeight: 700,
                     display: "flex", alignItems: "center", justifyContent: "center", color: "var(--ink)",
                   }}>⋯</button>
                 </div>
@@ -3084,6 +2957,7 @@ function MapScreen({ state, setState }) {
                         <div className="duo-body-s duo-ink2" style={{ fontWeight: 400 }}>Try an artist name, a stage, or a genre.</div>
                       </div>
                     )}
+                    {artistMatches.length > 0 && <PhotoCreditLink />}
                   </div>
                 </div>
               )}
@@ -3175,7 +3049,7 @@ function MapScreen({ state, setState }) {
                     }} className="duo-chip" aria-pressed={meetMode}><span>
                       <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{meetMode ? <path d="M6 6 L18 18 M18 6 L6 18"/> : <><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.3c2.6-.4 4.9 1.2 5.6 4.2"/></>}</svg>
                       {meetMode ? "Cancel" : "Meet up"}</span></button>
-                    <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} style={{
+                    <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} className="hit" style={{
                       background: moreOpen ? "var(--ink)" : "var(--paper-2)",
                       color: moreOpen ? "var(--paper)" : "var(--ink)",
                       border: moreOpen ? "none" : "1px solid var(--line-2)",
@@ -3219,7 +3093,7 @@ function MapScreen({ state, setState }) {
                         const age = minsAgo == null ? "" : minsAgo < 1 ? " · now" : ` · ${minsAgo}m`;
                         return (
                           <button key={f.id}
-                            onClick={() => setChatFriend({ id: f.id, presId: f.id, name: f.name, avatarTone: f.color, x: f.x, y: f.y })}
+                            onClick={() => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y })}
                             style={{
                               flexShrink: 0, display: "flex", alignItems: "center", gap: 5,
                               padding: "3px 8px 3px 5px", borderRadius: 999,
@@ -3324,7 +3198,7 @@ function MapScreen({ state, setState }) {
                   stageId: meetTarget.stageId || _nearestStageId(meetTarget.x, meetTarget.y),
                 });
                 if (ok) setRallySent(true);
-              }} disabled={rallySent} style={{
+              }} disabled={rallySent} className="hit" style={{
                 background: rallySent ? "rgba(var(--ink-rgb),0.25)" : "var(--ink)",
                 color: rallySent ? "var(--ink)" : "var(--ember-ink)",
                 border: "none", borderRadius: 999, padding: "5px 12px",
@@ -3332,7 +3206,7 @@ function MapScreen({ state, setState }) {
                 fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 800,
               }}>{rallySent ? "✓ CREW PINGED" : "📣 RALLY CREW"}</button>
             )}
-            <button onClick={clearMeet} style={{
+            <button onClick={clearMeet} className="hit" style={{
               background: "rgba(var(--ink-rgb),0.2)", border: "none", borderRadius: 999,
               padding: "5px 12px", color: "var(--ink)", cursor: "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
@@ -3414,7 +3288,7 @@ function MapScreen({ state, setState }) {
                 background: "var(--ink)", color: "var(--on-ink-accent)", border: "none", borderRadius: 999,
                 padding: "6px 13px", cursor: "pointer", fontSize: 9, letterSpacing: 1.2, fontWeight: 800, flexShrink: 0,
               }}>HEAD OVER</button>
-              <button onClick={() => setClusterDismissed(sig)} aria-label="Dismiss" style={{
+              <button onClick={() => setClusterDismissed(sig)} aria-label="Dismiss" className="hit" style={{
                 background: "rgba(var(--shade-rgb),0.2)", color: "var(--on-signal)", border: "none", borderRadius: 999,
                 width: 26, height: 26, cursor: "pointer", fontSize: 12, flexShrink: 0,
               }}>✕</button>
@@ -3440,7 +3314,7 @@ function MapScreen({ state, setState }) {
                 meetMode={meetMode} meetTarget={meetTarget} friends={friends} meetGroup={meetGroup} avatar={avatar}
                 onClose={() => setSelectedStage(null)}
                 onCancelMeet={clearMeet}
-                onOpenArtist={(id) => setState({ ...state, tab: "home", artist: id })}
+                onOpenArtist={(id) => setState({ ...state, artist: id })}
                 onGoHere={canRouteToStage ? goToStage : null}
                 stageSaved={stage ? savedStages.has(stage.id) : false}
                 onToggleSave={toggleSavedStage}
@@ -3450,7 +3324,7 @@ function MapScreen({ state, setState }) {
           </div>
         )}
 
-        {/* More-actions popover (PING / CREW / I'M AT) */}
+        {/* More-actions popover (INVITE / CREW / I'M AT) */}
         {moreOpen && (
           <>
             <div onClick={() => setMoreOpen(false)} style={{
@@ -3463,24 +3337,23 @@ function MapScreen({ state, setState }) {
               borderRadius: 14, padding: 5,
               boxShadow: "0 10px 28px rgba(var(--shade-rgb),0.20)",
             }}>
-              <button onClick={() => { setPingOpen(true); setMoreOpen(false); }} style={{
+              <button data-map-invite onClick={() => { setMoreOpen(false); openCrewCard(setState); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px", background: "transparent", border: "none",
+                minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
-                <span style={{ fontSize: 14, width: 18 }}>◉</span>
-                <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Ping code</span>
-                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>SHARE / DROP</span>
+                <span aria-hidden="true" style={{ fontSize: 14, width: 18 }}>◉</span>
+                <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Invite friends to your crew</span>
               </button>
               <button onClick={() => { setShareOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px",
+                minHeight: 44, padding: "9px 11px",
                 background: isSharing ? "rgba(var(--signal-rgb),0.10)" : "transparent",
                 border: "none", borderRadius: 8, cursor: "pointer",
                 color: "var(--ink)", textAlign: "left",
               }}>
                 <span style={{
-                  width: 14, height: 14, borderRadius: 14,
+                  width: 14, height: 14, margin: "0 2px", borderRadius: 14,
                   background: isSharing ? "var(--success)" : "var(--line-2)",
                   animation: isSharing ? "pulse 1.6s infinite" : "none",
                 }}/>
@@ -3496,7 +3369,7 @@ function MapScreen({ state, setState }) {
                 return (
                   <button onClick={() => { setIAmAtOpen(true); setMoreOpen(false); }} style={{
                     width: "100%", display: "flex", alignItems: "center", gap: 10,
-                    padding: "9px 11px", background: "transparent", border: "none",
+                    minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                     borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
                   }}>
                     <span style={{ fontSize: 14, width: 18 }}>📍</span>
@@ -3510,7 +3383,7 @@ function MapScreen({ state, setState }) {
               })()}
               <button onClick={() => { setMeetupsOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px", background: "transparent", border: "none",
+                minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
                 <span style={{ fontSize: 14, width: 18 }}>🗓</span>
@@ -3521,17 +3394,17 @@ function MapScreen({ state, setState }) {
               </button>
               <button onClick={() => { setRideshareOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px", background: "transparent", border: "none",
+                minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
                 <span style={{ fontSize: 14, width: 18 }}>🚗</span>
                 <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Rideshare</span>
-                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>UBER / LYFT</span>
+                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>{FESTIVAL_CONFIG.rideshareGps ? "UBER / LYFT" : "SOON"}</span>
               </button>
               {surveyOn && (
                 <button onClick={() => { setSurveyOpen(true); setMoreOpen(false); }} style={{
                   width: "100%", display: "flex", alignItems: "center", gap: 10,
-                  padding: "9px 11px", background: "transparent", border: "none",
+                  minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                   borderTop: "1px solid var(--line)", borderRadius: 8,
                   cursor: "pointer", color: "var(--ink)", textAlign: "left",
                 }}>
@@ -3571,17 +3444,6 @@ function MapScreen({ state, setState }) {
           same circularity this whole change exists to stop. */}
       {surveyOpen && <SurveyPanel onClose={() => setSurveyOpen(false)} nearestStageId={selectedStage} />}
 
-      {pingOpen && (
-        <PingSheet
-          friends={friends}
-          onClose={() => setPingOpen(false)}
-          onDropPin={(target) => {
-            setMeetMode(true);
-            setMeet(target);
-          }}
-        />
-      )}
-
       {iAmAtOpen && (
         <IAmAtSheet
           initialStage={myStatusStage}
@@ -3600,7 +3462,7 @@ function MapScreen({ state, setState }) {
         <ShareLocationSheet
           shareState={shareState}
           crewCount={crewFriends.length}
-          crewCode={sbGetOrCreateGroupCode?.() || ""}
+          crewCode={(sbGetOrCreateGroupCode(), sbCrewSendCode())}
           myStatusStage={myStatusStage}
           onPickStage={() => { setShareOpen(false); setIAmAtOpen(true); }}
           onClose={() => setShareOpen(false)}
@@ -3620,7 +3482,7 @@ function MapScreen({ state, setState }) {
           showNight
           onClose={() => setPinView(null)}
           onIndexChange={(i) => setPinView(v => v ? { ...v, index: i } : v)}
-          onArtistClick={(id) => { setPinView(null); setState({ ...state, tab: "home", artist: id }); }}
+          onArtistClick={(id) => { setPinView(null); setState({ ...state, artist: id }); }}
           onUpdate={(mom, patch) => {
             try {
               const all = _readMoments();
@@ -3631,7 +3493,7 @@ function MapScreen({ state, setState }) {
           }}
         />
       )}
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -3761,15 +3623,17 @@ function StageIcon({ id, cx, cy, r, on, color }) {
 // venue-only view uses: at 55° the far stages crowd toward the horizon and
 // their pills collide at the opening zoom (Summerfest, #313 review).
 const OPENING_PITCH_PINNED = 40;
+// The accent's dark-mode value: the real map is a night map in both modes.
+const VENUE_GLOW = "#8FD9CB";
 
 // ─── Map styles (kept simple, all free / no token required) ──────
 const REAL_MAP_STYLES = {
   stylized: {
-    label: "STYLIZED",
+    label: "Map",
     url: "https://tiles.openfreemap.org/styles/liberty",
   },
   satellite: {
-    label: "SATELLITE",
+    label: "Satellite",
     // Inline raster style: Esri World Imagery tiles, free for non-commercial.
     // If commercial use becomes a concern, swap to Mapbox/MapTiler satellite.
     style: {
@@ -4873,6 +4737,8 @@ function RealMap({
   const [styleKey, setStyleKey] = React.useState(() => {
     try { return localStorage.getItem("plursky_real_map_style") || "satellite"; } catch { return "satellite"; }
   });
+  const styleKeyRef = React.useRef(styleKey), shownStyleRef = React.useRef(null);
+  styleKeyRef.current = styleKey;
 
   // Read through a ref so the map-init effect (which runs once) always sees
   // the CURRENT toggle state without listing showLabels as a dependency and
@@ -4971,7 +4837,9 @@ function RealMap({
       }
       if (packModeRef.current && !packStyle) { _fatalNow("No network connection"); return; }
       const center = FESTIVAL_CONFIG.gps;
-      const initialStyle = REAL_MAP_STYLES[styleKey] || REAL_MAP_STYLES.stylized;
+      // The style picked by now, which may not be the one it mounted with.
+      const initialStyle = REAL_MAP_STYLES[styleKeyRef.current] || REAL_MAP_STYLES.stylized;
+      shownStyleRef.current = styleKeyRef.current;
       const map = new maplibregl.Map({
         container: containerRef.current,
         style: packStyle || initialStyle.style || initialStyle.url,
@@ -5147,47 +5015,42 @@ function RealMap({
       const applyPlurskyPalette = () => {
         try {
           const layers = map.getStyle().layers || [];
+          // One quiet night palette in the app's own greens: ground, water,
+          // buildings and roads step up in lightness only, so the venue, the
+          // stages and you are the one bright thing on the map. (Roads used to
+          // be orange and red, and the streets outshone the festival.)
+          const NIGHT = { ground: "#121A1B", water: "#16303A", park: "#16231F", building: "#26393A", major: "#50696B", mid: "#3B4F51", minor: "#2A3A3C", text: "#A9BBBA" };
+          const set = (id, k, v) => { try { map.setPaintProperty(id, k, v); } catch {} };
           layers.forEach((lyr) => {
             const id = lyr.id || "";
-            // Water — deep horizon purple
-            if (/water|river|ocean|lake/i.test(id) && lyr.type === "fill") {
-              map.setPaintProperty(id, "fill-color", "#2a1a3d");
+            if (lyr.type === "background") set(id, "background-color", NIGHT.ground);
+            if (/water|river|ocean|lake/i.test(id) && lyr.type === "fill") set(id, "fill-color", NIGHT.water);
+            if (/(park|landuse|landcover|natural|grass|wood|forest)/i.test(id) && lyr.type === "fill") {
+              set(id, "fill-color", NIGHT.park);
+              set(id, "fill-opacity", 0.6);
             }
-            // Park / landuse — dim ink with very low opacity
-            if (/(park|landuse|natural|grass|wood|forest)/i.test(id) && lyr.type === "fill") {
-              map.setPaintProperty(id, "fill-color", "#1a120d");
-              map.setPaintProperty(id, "fill-opacity", 0.22);
-            }
-            // 3D buildings — SHOWN (Jake, 2026-09-11: "unhide the
-            // building-3d layer"). Liberty's extrusion layer gives the
-            // venue real massing at the 55° default pitch, tinted into the
-            // night palette so the stage pillars and pills stay the
-            // brightest things on the map.
+            // 3D buildings: SHOWN (Jake, 2026-09-11: "unhide the building-3d
+            // layer"), so the venue has real massing.
             if (lyr.type === "fill-extrusion" && /building/i.test(id)) {
               try { map.setLayoutProperty(id, "visibility", "visible"); } catch {}
-              try { map.setPaintProperty(id, "fill-extrusion-color", "#3a2a4d"); } catch {}
-              try { map.setPaintProperty(id, "fill-extrusion-opacity", 0.72); } catch {}
+              set(id, "fill-extrusion-color", NIGHT.building);
+              set(id, "fill-extrusion-opacity", 0.8);
             }
-            // Flat building footprints + parking — still hidden: under the
-            // extrusions they only double-draw, and parking lots clutter
-            // the festival ground.
+            // Flat building footprints and parking stay hidden: under the
+            // extrusions they only double-draw.
             else if (/(building|parking|housenum)/i.test(id) && lyr.type === "fill") {
               try { map.setLayoutProperty(id, "visibility", "none"); } catch {}
             }
-            // Roads — ember on motorways, flare on secondary, muted on side
             if (lyr.type === "line" && /road|highway|street|motorway|primary|secondary|tertiary|service|bridge|tunnel|path/i.test(id)) {
-              if (/motorway|primary|trunk/.test(id))   map.setPaintProperty(id, "line-color", "#e85d2e");
-              else if (/secondary|tertiary/.test(id))   map.setPaintProperty(id, "line-color", "#f59a36");
-              else                                       map.setPaintProperty(id, "line-color", "rgba(247,237,224,0.35)");
+              // Rail ties and footpaths draw as dashes that read as noise here.
+              if (/rail|path|pedestrian/i.test(id)) { try { map.setLayoutProperty(id, "visibility", "none"); } catch {} return; }
+              const c = /casing/i.test(id) ? NIGHT.ground : /motorway|primary|trunk/.test(id) ? NIGHT.major : /secondary|tertiary/.test(id) ? NIGHT.mid : NIGHT.minor;
+              set(id, "line-color", c);
             }
-            // Text labels — keep mono-cap feel; recolor to paper
             if (lyr.type === "symbol") {
-              try { map.setPaintProperty(id, "text-color", "rgba(247,237,224,0.85)"); } catch {}
-              try { map.setPaintProperty(id, "text-halo-color", "rgba(10,6,24,0.85)"); } catch {}
-            }
-            // Background = deep night sky
-            if (lyr.type === "background") {
-              map.setPaintProperty(id, "background-color", "#0a0618");
+              set(id, "text-color", NIGHT.text);
+              set(id, "text-halo-color", NIGHT.ground);
+              set(id, "text-halo-width", 1.4);
             }
           });
         } catch {}
@@ -5323,7 +5186,7 @@ function RealMap({
               type: "fill",
               source: "outside-mask",
               paint: {
-                "fill-color":   "#eee0cb",  // Plursky --paper-2
+                "fill-color":   "#121A1B",  // the night map's own ground
                 "fill-opacity": 0.97,
                 "fill-antialias": true,
               },
@@ -5353,6 +5216,18 @@ function RealMap({
               },
             });
           }
+        });
+
+        // With no stage to pin, the venue itself is what this map is for: its
+        // surveyed outline (venue.footprint, never the estimated box) lit in
+        // the accent, over streets or satellite.
+        _safeLayer("venue-line", () => {
+          const ring = !stages.length && _footprintRing();
+          if (!ring) return;
+          if (!map.getSource("venue-line")) map.addSource("venue-line", { type: "geojson", data: { type: "Feature", geometry: { type: "Polygon", coordinates: [ring] } } });
+          if (!map.getLayer("venue-fill")) map.addLayer({ id: "venue-fill", type: "fill", source: "venue-line", paint: { "fill-color": VENUE_GLOW, "fill-opacity": 0.14 } });
+          if (!map.getLayer("venue-glow")) map.addLayer({ id: "venue-glow", type: "line", source: "venue-line", layout: { "line-join": "round" }, paint: { "line-color": VENUE_GLOW, "line-width": 14, "line-blur": 12, "line-opacity": 0.55 } });
+          if (!map.getLayer("venue-line")) map.addLayer({ id: "venue-line", type: "line", source: "venue-line", layout: { "line-join": "round" }, paint: { "line-color": VENUE_GLOW, "line-width": 2.5 } });
         });
 
         // Plursky-native stage zone glows — colored ground patches in each
@@ -5617,7 +5492,7 @@ function RealMap({
         // 125 styledata in 2 s on III Points and on ACL). The style never
         // settles, so map "load" never fires and the avatar, stage and
         // landmark markers it adds never appear, while the GPU churns.
-        const _top = ["outside-mask", "festival-floor", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
+        const _top = ["outside-mask", "festival-floor", "venue-fill", "venue-glow", "venue-line", "stage-zones", "plaza", "plaza-stroke", "stages-3d-base", "stages-3d", "route", MOMENT_ACC_FILL, MOMENT_ACC_LINE, MOMENT_ACC_LINE_COARSE, MOMENT_PIN_CLUSTER, MOMENT_PIN_POINT, MOMENT_PIN_COUNT].filter((id) => map.getLayer(id));
         const _order = (() => { try { return (map.getStyle().layers || []).map((l) => l.id); } catch { return []; } })();
         const _tail = _order.slice(_order.length - _top.length);
         if (_top.some((id, i) => _tail[i] !== id)) _top.forEach((id) => {
@@ -5667,7 +5542,11 @@ function RealMap({
         // The moment-pin count is ours and sits above the mask, so it stays.
         try {
           (map.getStyle().layers || []).forEach((lyr) => {
-            if (lyr.type === "symbol" && lyr.id !== MOMENT_PIN_COUNT) map.setLayoutProperty(lyr.id, "visibility", "none");
+            if (lyr.type !== "symbol" || lyr.id === MOMENT_PIN_COUNT) return;
+            // On an open street map (no mask, no festival art over it) the
+            // street names stay: they are how you find the gate.
+            const street = /^highway-name-(major|minor)/.test(lyr.id) && !map.getLayer("outside-mask") && POSTER_TIER === "none";
+            map.setLayoutProperty(lyr.id, "visibility", street ? "visible" : "none");
           });
         } catch {}
 
@@ -5761,6 +5640,21 @@ function RealMap({
         });
         _mapLog("[plursky-map] stage name pills added:", stages.length);
 
+        // No stages to name: name the venue, on its own ground.
+        const _venueName = FESTIVAL_CONFIG.venue?.name;
+        const _venueRing = _footprintRing();
+        if (!stages.length && _venueName && POSTER_TIER === "none") {
+          const xs = _venueRing ? _venueRing.map(p => p[0]) : [FESTIVAL_CONFIG.gps?.lng ?? 0], ys = _venueRing ? _venueRing.map(p => p[1]) : [FESTIVAL_CONFIG.gps?.lat ?? 0];
+          const el = document.createElement("div");
+          el.setAttribute("data-realmap-venue", "");
+          el.style.cssText = "max-width:200px;padding:7px 13px;border-radius:999px;background:rgba(18,26,27,0.94);color:#F2F2EA;text-align:center;" +
+            `box-shadow:inset 0 0 0 1.5px ${VENUE_GLOW},0 6px 18px rgba(0,0,0,0.45);font:700 14px/1.2 var(--f-ui);pointer-events:none;`;
+          el.textContent = _venueName;
+          new maplibregl.Marker({ element: el, anchor: "center" })
+            .setLngLat([(Math.min(...xs) + Math.max(...xs)) / 2, (Math.min(...ys) + Math.max(...ys)) / 2])
+            .addTo(map);
+        }
+
         // Opening view (#313 review: Summerfest's pills piled up under the
         // style switch). Frame the pinned stages inside the chrome — the
         // battery pill and style switch on top, the control column on the
@@ -5775,7 +5669,10 @@ function RealMap({
           else grounds.forEach((ll) => b.extend(ll));
           const box = containerRef.current?.getBoundingClientRect();
           // Sides leave half a pill's width (~90 px) so an edge stage's name fits.
-          const pad = { top: 150, bottom: 150, left: 95, right: 105 };
+          // With nothing pinned there are no names to fit: fill the width with the
+          // grounds. Someone's own photo pins keep the wider view, or the closer
+          // one opens with a pin past the edge.
+          const pad = stages.length >= 2 || photoPinsRef.current.length ? { top: 150, bottom: 150, left: 95, right: 105 } : { top: 120, bottom: 140, left: 60, right: 56 };
           const cam = box && box.width > pad.left + pad.right + 40 && box.height > pad.top + pad.bottom + 40
             ? map.cameraForBounds(b, { padding: pad, bearing: 0 }) : null;
           if (cam) { home.center = cam.center; home.zoom = Math.min(cam.zoom, 17.5); home.pitch = OPENING_PITCH_PINNED; }
@@ -5961,11 +5858,15 @@ function RealMap({
       seenIds.add(f.id);
       const { lat, lng } = ll;
       const seen = formatLastSeen(f.ts);
-      const initial = (f.name?.[0] || "?").toUpperCase();
+      // Name and colour arrive from the friend's own device, so neither may
+      // reach the marker as markup.
+      const text = (v) => String(v).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+      const color = /^#[0-9a-f]{3,8}$/i.test(f.color) ? f.color : _presColor(f.id);
+      const initial = text((f.name?.[0] || "?").toUpperCase());
       // Signature changes when display-affecting fields change — avoid
       // re-rendering DOM when only position changes (positions update via
       // setLngLat on the same element).
-      const sig = `${initial}|${f.color}|${seen.color}|${seen.freshness}|${seen.label}|${f.name}`;
+      const sig = `${initial}|${color}|${seen.color}|${seen.freshness}|${seen.label}|${f.name}`;
 
       let entry = live[f.id];
       if (!entry) {
@@ -5976,8 +5877,8 @@ function RealMap({
       }
       if (entry.sig !== sig) {
         entry.wrap.innerHTML =
-          `<div style="width:30px;height:30px;border-radius:999px;background:${f.color};` +
-          `border:2px solid rgba(255,255,255,0.95);box-shadow:0 3px 12px ${f.color}aa,0 0 0 1px rgba(0,0,0,0.4);` +
+          `<div style="width:30px;height:30px;border-radius:999px;background:${color};` +
+          `border:2px solid rgba(255,255,255,0.95);box-shadow:0 3px 12px ${color}aa,0 0 0 1px rgba(0,0,0,0.4);` +
           `display:flex;align-items:center;justify-content:center;color:#fff;` +
           `font-family:'Instrument Serif',serif;font-size:17px;line-height:1;` +
           `opacity:${seen.freshness === "cold" ? 0.78 : 1};">${initial}</div>` +
@@ -5989,7 +5890,7 @@ function RealMap({
           `font-weight:700;white-space:nowrap;">` +
           `<span style="width:5px;height:5px;border-radius:5px;background:${seen.color};` +
           `${seen.freshness === "fresh" ? "animation:pulse 1.6s infinite;" : ""}"></span>` +
-          `${f.name.toUpperCase()}${seen.label && seen.freshness !== "fresh" ? ` · ${seen.label}` : ""}` +
+          `${text(String(f.name || "Friend").toUpperCase())}${seen.label && seen.freshness !== "fresh" ? ` · ${seen.label}` : ""}` +
           `</div>`;
         entry.sig = sig;
       }
@@ -6151,21 +6052,18 @@ function RealMap({
 
   // Swap the basemap style when the user toggles Stylized / Satellite.
   // styledata listener re-adds overlay layers; markers persist across swaps.
-  // Track whether we've handled the initial styleKey so we don't double-set
-  // the basemap on first mount (constructor already booted with it).
-  const _styleKeyInitRef = React.useRef(styleKey);
+  // Only a style the map is not already showing is set. (Skipping "the first
+  // one" instead also swallowed the first tap back to the opening style.)
   React.useEffect(() => {
     if (!mapRef.current) return;
-    if (_styleKeyInitRef.current === styleKey) {
-      _styleKeyInitRef.current = "__seeded__"; // first run, skip
-      return;
-    }
+    if (shownStyleRef.current === styleKey) return;
     if (packModeRef.current) return;          // the saved pack is street-only
     const cfg = REAL_MAP_STYLES[styleKey];
     if (!cfg) return;
     try {
       _mapLog("[plursky-map] setStyle →", styleKey);
       mapRef.current.setStyle(cfg.style || cfg.url);
+      shownStyleRef.current = styleKey;
     } catch (e) { console.error("[plursky-map] setStyle failed:", e); }
   }, [styleKey]);
 
@@ -6213,15 +6111,15 @@ function RealMap({
           flipped true for some users → toggle was hidden). */}
       {packMode ? (
         <div role="status" className="duo-code" style={{
-          position: "absolute", top: 58, left: 10, zIndex: 4,
-          background: "var(--offline-badge-bg, rgba(var(--shade-rgb),0.78))", color: "var(--ink)",
+          position: "absolute", top: 12, left: 10, zIndex: 4,
+          background: "var(--offline-badge-bg, var(--paper))", color: "var(--ink)",
           borderColor: "rgba(var(--ink-rgb),0.18)", padding: "8px 10px 7px",
           backdropFilter: "blur(8px)", WebkitBackdropFilter: "blur(8px)",
         }}>{packMode === "ground" ? (ART_GEOREF ? "OFFLINE — FESTIVAL MAP" : "OFFLINE — VENUE OUTLINE") : "OFFLINE — SHOWING CACHED MAP"}</div>
       ) : (
       <div ref={styleSwitchRef} data-realmap-style-switch style={{
-        position: "absolute", top: 58, left: 10, zIndex: 4,
-        display: "flex", background: "rgba(var(--shade-rgb),0.78)",
+        position: "absolute", top: 12, left: 10, zIndex: 4,
+        display: "flex", background: "var(--paper)",
         border: "1px solid rgba(var(--ink-rgb),0.18)",
         borderRadius: 999, padding: 3, gap: 2,
         backdropFilter: "blur(8px)",
@@ -6230,12 +6128,11 @@ function RealMap({
         {Object.entries(REAL_MAP_STYLES).map(([k, cfg]) => {
           const on = styleKey === k;
           return (
-            <button key={k} onClick={() => pickStyle(k)} style={{
-              background: on ? "var(--ember)" : "transparent",
-              color: "var(--ink)", border: "none",
-              padding: "5px 11px", borderRadius: 999,
-              fontFamily: "'Geist Mono',monospace", fontSize: 9,
-              letterSpacing: 1.3, fontWeight: 700,
+            <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} style={{
+              background: on ? "var(--acc)" : "transparent",
+              color: on ? "var(--on-acc)" : "var(--ink)", border: "none",
+              padding: "0 14px", minHeight: 36, borderRadius: 999,
+              fontFamily: "var(--f-ui)", fontSize: 13, fontWeight: 600,
               cursor: "pointer", transition: "background 0.15s",
             }}>{cfg.label}</button>
           );
@@ -6248,8 +6145,12 @@ function RealMap({
           "loading" curtain on top of an already-painting map was noise.
           Errors still show the {err} block below.) */}
       {err && (
+        // A card of its own: the venue outline and its name are drawn even when
+        // the tiles fail, and ran through bare text.
         <div style={{
-          position: "absolute", inset: 0,
+          position: "absolute", top: "44%", left: "50%", transform: "translate(-50%, -50%)", zIndex: 3,
+          width: "min(300px, calc(100% - 40px))", boxSizing: "border-box",
+          background: "var(--s1)", borderRadius: "var(--rad-md)", boxShadow: "var(--e2)",
           display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
           color: "var(--ink-2)",
           fontFamily: "'Geist Mono',monospace", fontSize: 10, letterSpacing: 1.3,
@@ -7160,7 +7061,7 @@ function TopDownMap({ avatar, heading, friends, stages, saved = [], showLabels =
               {/* Name + last-seen pill */}
               <div style={{
                 display: "flex", alignItems: "center", gap: 4,
-                background: "rgba(var(--shade-rgb),0.85)", color: "var(--ink)",
+                background: "rgba(var(--shade-rgb),0.85)", color: "var(--media-ink)",
                 border: "1px solid rgba(var(--ink-rgb),0.18)",
                 padding: "2px 7px", borderRadius: 999,
                 fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1, fontWeight: 700,
@@ -7190,7 +7091,7 @@ function TopDownMap({ avatar, heading, friends, stages, saved = [], showLabels =
         {!avatar.unplaced && <div data-avatar-label style={{
           position: "absolute", left: `${avatar.x}%`, top: `${mapY(avatar.y)}%`,
           transform: `translate(-50%, -22px)${counterRot}`,
-          background: "rgba(var(--signal-rgb),0.95)", color: "var(--ink)",
+          background: "rgba(var(--signal-rgb),0.95)", color: "var(--on-signal)",
           padding: "2px 8px", borderRadius: 999,
           fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.3, fontWeight: 700,
           pointerEvents: "none", boxShadow: "0 3px 10px rgba(var(--signal-rgb),0.45)",
@@ -7380,7 +7281,7 @@ function GroundPeek({ stage, onClose }) {
         position: "absolute", top: 4, right: 4,
         width: 20, height: 20, borderRadius: 20,
         background: "rgba(var(--shade-rgb),0.85)", border: "1px solid rgba(var(--ink-rgb),0.3)",
-        color: "var(--ink)", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
+        color: "var(--media-ink)", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
         fontSize: 10, padding: 0,
       }}>×</button>
       <div style={{
@@ -7770,14 +7671,14 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
 
       {/* Now playing (only if today): the board's lifted card. */}
       {day === NOW.night && nowAtStage && (
-        <div onClick={() => onOpenArtist(nowAtStage.id)} className="duo-card duo-lift" style={{
+        <div onClick={() => onOpenArtist(setActs(nowAtStage, state?.saved)[0].id)} data-on-stage-now className="duo-card duo-lift" style={{
           display: "flex", alignItems: "center", gap: 12,
           padding: "10px 12px", marginBottom: 8, cursor: "pointer",
         }}>
-          <DuoAvatar name={nowAtStage.name} size={42} ring="on" />
+          <DuoAvatar name={setActs(nowAtStage, state?.saved).map(a => a.name).join(" + ")} size={42} ring="on" />
           <div style={{ flex: 1, minWidth: 0 }}>
             <DuoLive>On stage now</DuoLive>
-            <div className="duo-headline duo-name" style={{ fontWeight: 700, marginTop: 2 }}>{actDisplayName(nowAtStage.name)}</div>
+            <div className="duo-headline duo-name" style={{ fontWeight: 700, marginTop: 2 }}>{setActsLine(setActs(nowAtStage, state?.saved))}</div>
             <div className="duo-data-s duo-ink2" style={{ marginTop: 2 }}>
               {fmt12(nowAtStage.start)}–{fmt12(nowAtStage.end)}
             </div>
@@ -7800,10 +7701,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           const toggleSaveSet = (e) => {
             e.stopPropagation();
             if (!state || !setState) return;
-            const next = isSaved
-              ? state.saved.filter(id => id !== s.id)
-              : [...state.saved, s.id];
-            setState({ ...state, saved: next });
+            setState(st => ({ ...st, saved: isSaved ? st.saved.filter(id => id !== s.id) : [...new Set([...st.saved, s.id])] }));
           };
           return (
             <div key={s.id} onClick={() => onOpenArtist(s.id)}
@@ -7838,6 +7736,7 @@ function StageLineupSheet({ stage, walk, dist, distM, peek, setPeek, onClose, on
           See all {sets.length} sets ↓
         </button>
       )}
+      <PhotoCreditLink />
       </div>
     </div>
   );
@@ -7870,39 +7769,39 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   const scrollerRef = React.useRef(null);
   const replyTimer = React.useRef(null);
   const threadRef = React.useRef(thread);
-  threadRef.current = thread;
+  // Every change goes through here, from the latest thread and not the last draw.
+  // A send can finish after closing, when the stored copy may be ahead of this one.
+  const openRef = React.useRef(true), heardRef = React.useRef({});
+  const sendingRef = React.useRef(new Set()); // on their way now; every other queued one waits for signal
+  const put = (change) => {
+    threadRef.current = change(openRef.current ? threadRef.current : loadThread(friend.id));
+    setThread(threadRef.current); return saveThread(friend.id, threadRef.current);
+  };
 
   React.useEffect(() => {
-    markRead(friend.id);
-    return () => { if (replyTimer.current) clearTimeout(replyTimer.current); };
+    markRead(friend.id); openRef.current = true;
+    return () => { openRef.current = false; if (replyTimer.current) clearTimeout(replyTimer.current); };
   }, [friend.id]);
 
-  // Persisted DM path: fetch the full thread from crew_messages on open
-  // (server is source of truth) and subscribe to new INSERTs. Failures
-  // fall through to the localStorage-only thread so offline-on-open
-  // still shows something.
+  React.useEffect(() => {
+    const on = (e) => { if (e.detail.friendId === friend.id) put(t => _notSent(t, e.detail.sid)); };
+    window.addEventListener("plursky-not-sent", on);
+    return () => window.removeEventListener("plursky-not-sent", on);
+  }, [friend.id]);
+
+  // Server messages are added to the copy on this phone, which stays on screen
+  // with no signal.
   React.useEffect(() => {
     if (!isRealDM) return;
-    let cancelled = false;
-    sbDMFetchMessages(myPresId, friend.presId).then(rows => {
-      if (cancelled) return;
-      const server = rows.map(r => _crewRowToThreadItem(r, myPresId));
-      // Preserve any local "queued" items not yet on server (offline sends).
-      const localPending = threadRef.current.filter(m => m.status === "queued");
-      const next = [...server, ...localPending];
-      setThread(next);
-      saveThread(friend.id, next);
-    }).catch(() => {});
-    const unsub = sbDMSubscribe(myPresId, friend.presId, (row) => {
-      // Skip our own echoes — the optimistic stub from `send` covers it.
-      if (row.sender_pid === myPresId) return;
-      const incoming = _crewRowToThreadItem(row, myPresId);
-      // De-dup on row id in case the same INSERT fires more than once.
-      if (threadRef.current.some(m => m.id === incoming.id)) return;
-      const updated = [...threadRef.current, incoming];
-      setThread(updated);
-      saveThread(friend.id, updated);
-      setTyping(false);
+    let cancelled = false; heardRef.current = {};
+    const add = (rows, live) => {
+      if (cancelled) return false;
+      if (typeof live === "string") heardRef.current[live] = 0; // this kind has been read
+      return put(t => _joinThread(t, rows.map(r => _crewRowToThreadItem(r, myPresId)), live === true));
+    };
+    const unsub = sbDMThread(myPresId, friend, add, (row) => {
+      add([row], true);
+      if (row.sender_pid !== myPresId) setTyping(false);
     });
     return () => { cancelled = true; unsub?.(); };
   }, [isRealDM, myPresId, friend.presId]);
@@ -7918,28 +7817,25 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   const send = async (text) => {
     const trimmed = text.trim();
     if (!trimmed) return;
-    const stamped = trimmed +
+    const stamped = _msgText(trimmed +
       (avatarStage && /(my (loc|spot)|where|here)/i.test(trimmed) && !/[a-z]field|stage/i.test(trimmed)
-        ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : "");
-    const optimisticTs = Date.now();
-    const optimistic = { from: "me", text: stamped, ts: optimisticTs, status: navigator.onLine ? "sent" : "queued" };
-    const newThread = [...thread, optimistic];
-    setThread(newThread);
-    saveThread(friend.id, newThread);
+        ? ` (${STAGES.find(s => s.id === avatarStage)?.short || ""})` : ""));
+    const optimisticTs = Math.max(Date.now(), ...threadRef.current.map(m => m.ts + 1)); // last, and its own
+    const sid = isRealDM ? _outId() : undefined;
+    const optimistic = { from: "me", text: stamped, ts: optimisticTs, sid, status: isRealDM || !navigator.onLine ? "queued" : "sent", after: _threadAfter(threadRef.current, heardRef.current), seen: _threadAfter(threadRef.current) };
+    if (isRealDM) sendingRef.current.add(optimisticTs);
+    put(t => [...t, optimistic]);
     setDraft("");
 
     if (isRealDM) {
-      // Persisted DM via crew_messages with `dm-${sortedPids}` room id.
-      // sbCrewSendMessage queues to the offline outbox if the network is
-      // down, so the message isn't lost. The realtime INSERT echo will
-      // arrive shortly and de-dup against the row id we get back on
-      // refetch — for now the optimistic stub stays as-is.
-      const { error } = await sbDMSend(myPresId, friend.presId, myName, stamped);
+      const { error, queued, id } = await sbDMSend(myPresId, friend, myName, stamped, sid);
+      sendingRef.current.delete(optimisticTs);
+      const sent = (m) => m.ts === optimisticTs && m.from === "me" && m.id == null;
+      if (id) put(t => t.some(m => m.id === id) ? t.filter(m => !sent(m)) : t.map(m => sent(m) ? { ...m, id, status: "sent" } : m));
+      else if (!error) put(t => t.map(m => sent(m) ? { ...m, status: queued ? "queued" : "sent" } : m));
       if (error && error !== "queued") {
         // Mark the optimistic stub as failed so the user can see it.
-        setThread(prev => prev.map(m =>
-          m.ts === optimisticTs && m.from === "me" ? { ...m, status: "failed" } : m
-        ));
+        put(t => t.map(m => sent(m) ? { ...m, status: "failed" } : m));
       }
     } else {
       // Demo bot (LIME/FROG/NEON/PLUM — no presId, no server room).
@@ -7947,15 +7843,13 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
       setTyping(true);
       replyTimer.current = setTimeout(() => {
         setTyping(false);
-        const next = [...newThread, { from: "them", text: reply, ts: Date.now() }];
-        setThread(next);
-        saveThread(friend.id, next);
+        put(t => [...t, { from: "them", text: reply, ts: Date.now() }]);
       }, delay);
     }
   };
 
   const sendNativeSMS = async () => {
-    const text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : "EDC"} — meet up?`;
+    const text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name} — meet up?`;
     if (navigator.share) {
       try { await navigator.share({ text, title: `to ${friend.name}` }); return; } catch {}
     }
@@ -8074,9 +7968,14 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
                     {m.text}
                   </div>
                 </div>
-                {mine && m.status === "queued" && i === thread.length - 1 && (
+                {mine && m.status === "failed" && (
+                  <div data-dm-failed style={{ textAlign: "right", fontSize: 12, color: "var(--alert)", marginRight: 4, marginBottom: 4 }}>
+                    Not sent
+                  </div>
+                )}
+                {mine && m.status === "queued" && thread[i + 1]?.status !== "queued" && (
                   <div className="mono" style={{ textAlign: "right", fontSize: 8, letterSpacing: 1.2, color: "var(--ember-ink)", marginRight: 4, marginBottom: 4 }}>
-                    QUEUED
+                    {sendingRef.current.has(m.ts) ? "SENDING" : "QUEUED"}
                   </div>
                 )}
               </React.Fragment>
@@ -8171,7 +8070,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
 // exported because the verify control flips one entry to prove minutes return
 // when geometry clears; nothing in the app may write to it.
 Object.assign(window, {
-  MapScreen, getMyPingCode, WALK_PAIRS, _pairKey,
+  MapScreen, WALK_PAIRS, _pairKey,
   geometryVerifiedFor, _geomVerifiedMemo, MAP_REGISTRATION_SOURCED, readoutHonest,
   posterTierFor, POSTER_TIER, POSTER_OPACITY_UNCHECKED, POSTER_OPACITY_FITTED, artGeorefFor, ART_GEOREF, OFFICIAL_MAP_SRC, _geoPlateCorners, REAL_MAP_PLACES_CHECKED, REAL_MAP_AMENITIES, _realMapTarget, _meetTargetFor, _groundsLngLats,
 });

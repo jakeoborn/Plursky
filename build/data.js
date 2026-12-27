@@ -381,41 +381,6 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
-    id: "electric-forest-2027",
-    officialEvent: {
-      website: "https://www.electricforest.com/",
-      observedAt: "2026-12-04"
-    },
-    mapSource: {
-      url: "https://www.electricforestfestival.com/maps",
-      observedAt: "2026-09-24",
-      mapYear: 2026
-    },
-    name: "Electric Forest 2027",
-    shortName: "Forest 2027",
-    brand: "Electric Forest",
-    tagline: "Four days under the electric canopy",
-    location: "Double JJ Ranch · Rothbury, MI",
-    locationShort: "Double JJ Ranch",
-    dates: "Jun 24–27, 2027",
-    year: 2027,
-    print: {
-      accent: "#6244BB",
-      source: {
-        url: "https://www.electricforestfestival.com/",
-        observedAt: "2026-10-09",
-        seenAs: "Inline <style> in the homepage HTML: `.c-button.primary { background-color:#6244BB; border:3px solid #6244BB }`, `a:hover { color:#6244BB }`, `.c-primaryButton:hover` text/border (21 uses); the AEG template sheet style.v3.css carries no site colour.",
-        confidence: "high"
-      },
-      note: "No <meta theme-color> and no custom properties; the site-specific inline CSS makes purple #6244BB the primary button and link-hover colour (dark green #2d4031 is used for borders/pass headers, teal #02A1A9 for info bars)."
-    }
-  },
-  available: false,
-  accent: "#34d399",
-  emoji: "🌲",
-  region: "North America"
-}, {
-  config: {
     id: "das-energi-2027",
     officialEvent: {
       website: "https://dasenergifestival.com/info-faq/",
@@ -441,34 +406,6 @@ var FESTIVALS_REGISTRY = [{
   available: false,
   accent: "#22d3ee",
   emoji: "⚡",
-  region: "North America"
-}, {
-  config: {
-    id: "movement-2027",
-    officialEvent: {
-      website: "https://movementfestival.com/",
-      observedAt: "2026-11-11"
-    },
-    name: "Movement 2027",
-    shortName: "Movement",
-    brand: "Movement",
-    tagline: "Memorial Day weekend of techno in downtown Detroit",
-    location: "Hart Plaza · Detroit, MI",
-    locationShort: "Hart Plaza",
-    dates: "May 29–31, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://movementfestival.com/",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#94a3b8",
-  emoji: "🏙️",
   region: "North America"
 }, {
   config: {
@@ -696,6 +633,34 @@ var FESTIVALS_REGISTRY = [{
   region: "North America"
 }, {
   config: {
+    id: "edc-thailand-2027",
+    officialEvent: {
+      website: "https://thailand.edc.com/en/",
+      observedAt: "2026-12-24"
+    },
+    name: "EDC Thailand 2027",
+    shortName: "EDC Thailand",
+    brand: "EDC",
+    tagline: "Under the Electric Sky in Phuket",
+    location: "Rhythm Park · Phuket, Thailand",
+    locationShort: "Rhythm Park",
+    dates: "Dec 17–19, 2027",
+    year: 2027,
+    print: {
+      accent: null,
+      source: {
+        url: "https://thailand.edc.com/en/",
+        observedAt: "2026-12-24"
+      },
+      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
+    }
+  },
+  available: false,
+  accent: "#2dd4bf",
+  emoji: "🏝️",
+  region: "Asia"
+}, {
+  config: {
     id: "edc-lv-2027",
     officialEvent: {
       website: "https://lasvegas.edc.com/",
@@ -723,62 +688,6 @@ var FESTIVALS_REGISTRY = [{
   accent: "#ec4899",
   emoji: "🌼",
   region: "North America"
-}, {
-  config: {
-    id: "tomorrowland-brasil-2027",
-    officialEvent: {
-      website: "https://brasil.tomorrowland.com/",
-      observedAt: "2026-11-11"
-    },
-    name: "Tomorrowland Brasil 2027",
-    shortName: "Tomorrowland Brasil",
-    brand: "Tomorrowland",
-    tagline: "Three days of Tomorrowland in São Paulo state",
-    location: "Itu, Brazil",
-    locationShort: "Itu",
-    dates: "Apr 30 – May 2, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://brasil.tomorrowland.com/",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#22c55e",
-  emoji: "🦜",
-  region: "Latin America"
-}, {
-  config: {
-    id: "primavera-sound-2027",
-    officialEvent: {
-      website: "https://www.primaverasound.com/en/barcelona",
-      observedAt: "2026-11-11"
-    },
-    name: "Primavera Sound Barcelona 2027",
-    shortName: "Primavera Sound",
-    brand: "Primavera Sound",
-    tagline: "The 25th edition by the sea",
-    location: "Parc del Fòrum · Barcelona, Spain",
-    locationShort: "Parc del Fòrum",
-    dates: "Jun 3–5, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://www.primaverasound.com/en/barcelona",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#f472b6",
-  emoji: "🌊",
-  region: "Europe"
 }, {
   config: {
     id: "boom-festival-2027",
@@ -809,34 +718,6 @@ var FESTIVALS_REGISTRY = [{
   region: "Europe"
 }, {
   config: {
-    id: "sziget-2027",
-    officialEvent: {
-      website: "https://szigetfestival.com/en/festival-info",
-      observedAt: "2026-11-11"
-    },
-    name: "Sziget 2027",
-    shortName: "Sziget",
-    brand: "Sziget Festival",
-    tagline: "Five days on the Island of Freedom",
-    location: "Budapest, Hungary",
-    locationShort: "Budapest",
-    dates: "Aug 10–14, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://szigetfestival.com/en/festival-info",
-        observedAt: "2026-11-11"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#ef4444",
-  emoji: "🏝️",
-  region: "Europe"
-}, {
-  config: {
     id: "ozora-2027",
     officialEvent: {
       website: "https://ozorafestival.eu/",
@@ -863,64 +744,6 @@ var FESTIVALS_REGISTRY = [{
   accent: "#a3e635",
   emoji: "🍄",
   region: "Europe"
-}, {
-  config: {
-    id: "lollapalooza-india-2027",
-    officialEvent: {
-      website: "https://lollaindia.com/",
-      tickets: "https://in.bookmyshow.com/events/lollapalooza-india-2027/ET00513740",
-      observedAt: "2026-11-22"
-    },
-    name: "Lollapalooza India 2027",
-    shortName: "Lolla India",
-    brand: "Lollapalooza",
-    tagline: "Two days of Lollapalooza in Mumbai",
-    location: "Mahalaxmi Race Course · Mumbai, India",
-    locationShort: "Mahalaxmi Race Course",
-    dates: "Jan 23–24, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://lollaindia.com/",
-        observedAt: "2026-11-15"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#f97316",
-  emoji: "🎪",
-  region: "Asia"
-}, {
-  config: {
-    id: "lollapalooza-argentina-2027",
-    officialEvent: {
-      website: "https://www.lollapaloozaar.com/",
-      tickets: "https://www.allaccess.com.ar/event/lollapalooza-2027",
-      observedAt: "2026-11-22"
-    },
-    name: "Lollapalooza Argentina 2027",
-    shortName: "Lolla Argentina",
-    brand: "Lollapalooza",
-    tagline: "Three days of Lollapalooza outside Buenos Aires",
-    location: "Hipódromo de San Isidro · San Isidro, Argentina",
-    locationShort: "Hipódromo de San Isidro",
-    dates: "Mar 12–14, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://www.lollapaloozaar.com/",
-        observedAt: "2026-11-15"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#38bdf8",
-  emoji: "🎪",
-  region: "Latin America"
 }, {
   config: {
     id: "ultra-south-africa-2027",
@@ -1200,34 +1023,6 @@ var FESTIVALS_REGISTRY = [{
   available: false,
   accent: "#f97316",
   emoji: "☢️",
-  region: "North America"
-}, {
-  config: {
-    id: "veld-2027",
-    officialEvent: {
-      website: "https://veld.frontgatetickets.com/",
-      observedAt: "2026-11-25"
-    },
-    name: "VELD Music Festival 2027",
-    shortName: "VELD",
-    brand: "VELD",
-    tagline: "Three days of electronic music at Downsview Park",
-    location: "Downsview Park · Toronto, ON",
-    locationShort: "Downsview Park",
-    dates: "Jul 30 – Aug 1, 2027",
-    year: 2027,
-    print: {
-      accent: null,
-      source: {
-        url: "https://veld.frontgatetickets.com/",
-        observedAt: "2026-11-25"
-      },
-      note: "Not measured yet; read the site's own CSS before setting a first-party colour."
-    }
-  },
-  available: false,
-  accent: "#22d3ee",
-  emoji: "🍁",
   region: "North America"
 }, {
   config: {
@@ -2460,17 +2255,56 @@ var _STYLIZED_LETTERS = {
   "ø": "o",
   "$": "s",
   "€": "e",
-  "1": "i"
+  "1": "i",
+  "¢": "c",
+  "ƶ": "z",
+  "ł": "l",
+  "æ": "ae",
+  "œ": "oe",
+  "ß": "ss",
+  "ð": "d",
+  "đ": "d",
+  "ı": "i",
+  "λ": "a",
+  "ξ": "e",
+  "я": "r",
+  "ʊ": "u"
 };
-function foldBilledName(s) {
-  return String(s || "").toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[¥ø$€1]/g, c => _STYLIZED_LETTERS[c]).replace(/[^\p{L}\p{N}]+/gu, "");
+function foldBilledWords(s) {
+  return String(s || "").toLowerCase().normalize("NFKD").replace(/\p{M}/gu, "").replace(/[¥ø$€1¢ƶłæœßðđıλξяʊ]/g, c => _STYLIZED_LETTERS[c]).replace(/['’‘`]/g, "").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+}
+var _foldedBillings = new Map();
+function _foldedBilling(name) {
+  var f = _foldedBillings.get(name);
+  if (!f) {
+    var words = foldBilledWords(name),
+      bare = words.replace(/\band\b/g, " ").replace(/ +/g, " ").trim();
+    f = {
+      words,
+      bare,
+      joined: words.replace(/ /g, ""),
+      bareJoined: bare.replace(/ /g, "")
+    };
+    _foldedBillings.set(name, f);
+  }
+  return f;
+}
+function billedNameRank(name, query) {
+  var q = String(query || "").trim().toLowerCase(),
+    n = String(name || "").toLowerCase();
+  if (!q || !n) return 0;
+  var rank = (text, term) => !term ? 0 : text === term ? 100 : text.startsWith(term) ? 80 : text.includes(" " + term) ? 60 : text.includes(term) ? 40 : 0;
+  var typed = rank(n, q),
+    fq = foldBilledWords(q);
+  if (typed === 100 || fq.length < 2) return typed;
+  var f = _foldedBilling(name),
+    bare = fq.replace(/\band\b/g, " ").replace(/ +/g, " ").trim();
+  var joined = fq.replace(/ /g, ""),
+    bareJoined = bare.replace(/ /g, "");
+  return Math.max(typed, rank(f.words, fq), rank(f.bare, bare), joined.length >= 4 && f.joined.includes(joined) ? 40 : 0, bareJoined.length >= 4 && f.bareJoined.includes(bareJoined) ? 40 : 0);
 }
 function billedNameMatches(name, query) {
-  var q = String(query || "").trim().toLowerCase();
-  if (!q) return false;
-  if (String(name || "").toLowerCase().includes(q)) return true;
-  var fq = foldBilledName(q);
-  return !!fq && foldBilledName(name).includes(fq);
+  return billedNameRank(name, query) > 0;
 }
 function resolvedStageAnchors(cfg) {
   var byId = new Map();
@@ -2692,7 +2526,7 @@ function attendWindow(a, fid, savedIds) {
     if (Array.isArray(saved) && !saved.includes(w.with)) return whole;
     var partner = _attendLineup(fid).find(x => x.id === w.with);
     var back = all[w.with];
-    if (!partner || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
+    if (!partner || sameSet(a, partner) || !_attendSameNight(a, partner) || !back || back.with !== a.id || !_attendFits(partner, back)) return whole;
   }
   return {
     start: w.start,
@@ -2753,14 +2587,23 @@ function acceptClash(a, b) {
 function attendOverlaps(a, b, fid, savedIds) {
   return overlaps(attendWindow(a, fid, savedIds), attendWindow(b, fid, savedIds));
 }
+function sameSet(a, b) {
+  return !!a && !!b && a.id !== b.id && !!a.stage && a.stage === b.stage && a.day === b.day && !!a.start && a.start === b.start && !!a.end && a.end === b.end && (a.weekend || null) === (b.weekend || null);
+}
+function setActs(a, savedIds) {
+  var acts = a ? [a, ...activeLineup().filter(b => sameSet(a, b))] : [];
+  var mine = new Set(savedIds || []);
+  return acts.sort((x, y) => mine.has(y.id) - mine.has(x.id));
+}
+var setActsLine = acts => acts.map(x => actDisplayName(x.name)).join(" + ");
 function setsClash(a, b, fid, savedIds) {
-  return attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b);
+  return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && !clashAccepted(a, b);
 }
 function setsOverlapAccepted(a, b, fid, savedIds) {
-  return attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b);
+  return !sameSet(a, b) && attendOverlaps(a, b, fid, savedIds) && clashAccepted(a, b);
 }
 function splitRange(a, b) {
-  if (!a || !b || !a.start || !a.end || !b.start || !b.end) return {
+  if (!a || !b || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return {
     first: null,
     second: null,
     lo: 0,
@@ -3630,7 +3473,7 @@ function _schedNightMin(t) {
   return (h < 8 ? h + 24 : h) * 60 + m;
 }
 function _schedClash(a, b) {
-  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end) return false;
+  if (a.day !== b.day || !a.start || !a.end || !b.start || !b.end || sameSet(a, b)) return false;
   var wa = a.weekend,
     wb = b.weekend;
   if (wa && wb && wa !== "both" && wb !== "both" && wa !== wb) return false;
@@ -3852,10 +3695,10 @@ function _computeNow() {
   });
   var currentArtist = liveNow.find(a => a.stage === FESTIVAL_CONFIG.mainStageId) || [...liveNow].sort((a, b) => (b.tier || 0) - (a.tier || 0))[0] || null;
   var nextArtist = activeLineup().filter(a => absMs(a.day, a.start) > utcNow).sort((a, b) => absMs(a.day, a.start) - absMs(b.day, b.start))[0] || null;
-  var day = currentArtist?.day || nextArtist?.day || 1;
   var elapsedMin = currentArtist ? Math.max(0, Math.floor((utcNow - absMs(currentArtist.day, currentArtist.start)) / 60000)) : 0;
   var cfgNow = typeof window !== "undefined" && window.FESTIVAL_CONFIG || FESTIVAL_CONFIG;
   var nightNum = Object.keys(cfgNow.dayDates || {}).map(Number).find(n => _nightWindowFlags(n, utcNow).isLive);
+  var day = currentArtist?.day || nextArtist?.day || nightNum || 1;
   _nowCache = {
     day,
     night: nightNum == null ? null : nightNum,
@@ -4977,7 +4820,7 @@ var UNPLACED_STAGE = {
   color: "#8a8580",
   size: 1
 };
-var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "jackpot-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027"];
+var _WAVE1_IDS = ["ultra-miami-2026", "governors-ball-2026", "summerfest-2026", "lollapalooza-2026", "outside-lands-2026", "iii-points-2026", "nocturnal-wonderland-2026", "crssd-fall-2026", "portola-2026", "hard-summer-2026", "arc-2026", "escape-halloween-2026", "dreamstate-socal-2026", "decadence-colorado-2026", "jackpot-2026", "countdown-nye-2026", "lights-all-night-2026", "decadence-arizona-2026", "sunset-on-the-river-2027", "dwp-2026", "edc-thailand-2026", "tomorrowland-thailand-2026", "groove-cruise-2027", "day-zero-tulum-2027", "coachella-2027", "time-warp-2027", "tomorrowland-winter-2027", "lollapalooza-brasil-2027", "lollapalooza-chile-2027", "forbidden-kingdom-2027", "ubbi-dubbi-2027", "lightning-in-a-bottle-2027", "edc-mexico-2027", "ultra-miami-2027", "untold-2027", "world-club-dome-2027", "bass-coast-2027", "awakenings-2027", "sonar-2027", "creamfields-2027", "lollapalooza-india-2027", "primavera-sound-2027", "tomorrowland-brasil-2027", "electric-forest-2027", "sziget-2027", "lollapalooza-argentina-2027", "movement-2027", "veld-2027"];
 var _WAVE1 = typeof window !== "undefined" && window.PLURSKY_FESTIVALS || {};
 for (var _id of _WAVE1_IDS) {
   var _f = _WAVE1[_id];

@@ -5,7 +5,7 @@
 // actually opens. Instinct's #313 review, all six points:
 //   1. Pins only where geometry is checked: Summerfest pins its stages; Ultra
 //      (unchecked anchors, art up to 387 m off) and III Points (no anchors)
-//      pin none and read STAGES PENDING.
+//      pin none and read NO STAGE PINS.
 //   2. The + / − / Reset column moves the real map's camera.
 //   3. A failed overlay stays off: styledata re-runs the layer setup, and the
 //      overlay must not re-add itself after an error. (Control first: with no
@@ -196,10 +196,10 @@ try {
     } else {
       check(r.pills === 0, `${tag}: pins OFF (got ${r.pills} stage pills)`);
       check(r.dots === 0, `${tag}: no amenity dots from poster positions (got ${r.dots})`);
-      check(/STAGES PENDING/.test(r.posture || ""), `${tag}: posture "${r.posture}" must read STAGES PENDING`);
+      check(/NO STAGE PINS/.test(r.posture || ""), `${tag}: posture "${r.posture}" must read NO STAGE PINS`);
       if (C.overlay === "unchecked") check(/NOT TO SCALE/.test(r.posture || ""), `${tag}: unchecked art says NOT TO SCALE ("${r.posture}")`);
-      if (C.overlay === "fitted" && !C.approx) check(r.posture === "OFFICIAL MAP · STAGES PENDING", `${tag}: fitted art reads OFFICIAL MAP · STAGES PENDING ("${r.posture}")`);
-      if (C.overlay === "fitted" && C.approx) check(r.posture === "APPROX MAP · STAGES PENDING", `${tag}: approximate fitted art reads APPROX MAP · STAGES PENDING ("${r.posture}")`);
+      if (C.overlay === "fitted" && !C.approx) check(r.posture === "OFFICIAL MAP · NO STAGE PINS", `${tag}: fitted art reads OFFICIAL MAP · NO STAGE PINS ("${r.posture}")`);
+      if (C.overlay === "fitted" && C.approx) check(r.posture === "APPROX MAP · NO STAGE PINS", `${tag}: approximate fitted art reads APPROX MAP · NO STAGE PINS ("${r.posture}")`);
     }
     const clash = r.title && r.postureBox && r.title.l < r.postureBox.r && r.title.r > r.postureBox.l && r.title.t < r.postureBox.b && r.title.b > r.postureBox.t;
     check(!clash, `${tag}: posture label prints over the "Map" title at ${C.w || 393} pt`);

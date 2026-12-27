@@ -5,8 +5,7 @@
  "year": 2017,
  "timezone": "America/New_York",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -19,277 +18,28 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "sunset-on-the-river-2017:sunset-stage",
+   "name": "Sunset Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2017:eclipse-stage",
+   "name": "Eclipse Stage"
+  },
+  {
+   "id": "sunset-on-the-river-2017:horizon-stage",
+   "name": "Horizon Stage"
+  }
+ ],
  "artists": [
-  {
-   "id": "sunset-on-the-river-2017:4b",
-   "name": "4B",
-   "key": "4b",
-   "performers": [
-    "4b"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:a-trak",
-   "name": "A-Trak",
-   "key": "a-trak",
-   "performers": [
-    "a-trak"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
-   "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:alok",
-   "name": "Alok",
-   "key": "alok",
-   "performers": [
-    "alok"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:aly-and-fila",
-   "name": "Aly & Fila",
-   "key": "aly-and-fila",
-   "performers": [
-    "aly-and-fila"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:bleep-bloop",
-   "name": "Bleep Bloop",
-   "key": "bleep-bloop",
-   "performers": [
-    "bleep-bloop"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:brohug",
-   "name": "Brohug",
-   "key": "brohug",
-   "performers": [
-    "brohug"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:buku",
-   "name": "Buku",
-   "key": "buku",
-   "performers": [
-    "buku"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:cedric-gervais",
-   "name": "Cedric Gervais",
-   "key": "cedric-gervais",
-   "performers": [
-    "cedric-gervais"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:crywolf",
-   "name": "Crywolf",
-   "key": "crywolf",
-   "performers": [
-    "crywolf"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:drezo",
-   "name": "Drezo",
-   "key": "drezo",
-   "performers": [
-    "drezo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:dusky",
-   "name": "Dusky",
-   "key": "dusky",
-   "performers": [
-    "dusky"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:g-jones",
-   "name": "G Jones",
-   "key": "g-jones",
-   "performers": [
-    "g-jones"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:ganja-white-night",
-   "name": "Ganja White Night",
-   "key": "ganja-white-night",
-   "performers": [
-    "ganja-white-night"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:gareth-emery",
-   "name": "Gareth Emery",
-   "key": "gareth-emery",
-   "performers": [
-    "gareth-emery"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:getter",
-   "name": "Getter",
-   "key": "getter",
-   "performers": [
-    "getter"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:ghastly",
-   "name": "Ghastly",
-   "key": "ghastly",
-   "performers": [
-    "ghastly"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:goldroom-live",
-   "name": "Goldroom – live",
-   "key": "goldroom-live",
-   "performers": [
-    "goldroom-live"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:illenium",
-   "name": "Illenium",
-   "key": "illenium",
-   "performers": [
-    "illenium"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:infuze",
-   "name": "Infuze",
-   "key": "infuze",
-   "performers": [
-    "infuze"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:k-d",
-   "name": "K?D",
-   "key": "k-d",
-   "performers": [
-    "k-d"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:kayzo",
-   "name": "Kayzo",
-   "key": "kayzo",
-   "performers": [
-    "kayzo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:kill-the-noise",
-   "name": "Kill The Noise",
-   "key": "kill-the-noise",
-   "performers": [
-    "kill-the-noise"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:kungs",
-   "name": "Kungs",
-   "key": "kungs",
-   "performers": [
-    "kungs"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:loosid",
-   "name": "Loosid",
-   "key": "loosid",
-   "performers": [
-    "loosid"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:louis-the-child",
-   "name": "Louis The Child",
-   "key": "louis-the-child",
-   "performers": [
-    "louis-the-child"
-   ],
-   "appearances": []
-  },
   {
    "id": "sunset-on-the-river-2017:major-lazer",
    "name": "Major Lazer",
    "key": "major-lazer",
    "performers": [
     "major-lazer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:marlo",
-   "name": "MaRLo",
-   "key": "marlo",
-   "performers": [
-    "marlo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:mk",
-   "name": "MK",
-   "key": "mk",
-   "performers": [
-    "mk"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:ookay",
-   "name": "Ookay",
-   "key": "ookay",
-   "performers": [
-    "ookay"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "sunset-on-the-river-2017:rl-grime",
@@ -297,62 +47,7 @@
    "key": "rl-grime",
    "performers": [
     "rl-grime"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:san-holo",
-   "name": "San Holo",
-   "key": "san-holo",
-   "performers": [
-    "san-holo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:slander",
-   "name": "Slander",
-   "key": "slander",
-   "performers": [
-    "slander"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:slushii",
-   "name": "Slushii",
-   "key": "slushii",
-   "performers": [
-    "slushii"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:snails",
-   "name": "Snails",
-   "key": "snails",
-   "performers": [
-    "snails"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:spag-heddy",
-   "name": "Spag Heddy",
-   "key": "spag-heddy",
-   "performers": [
-    "spag-heddy"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "sunset-on-the-river-2017:styles-and-complete",
-   "name": "Styles & Complete",
-   "key": "styles-and-complete",
-   "performers": [
-    "styles-and-complete"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "sunset-on-the-river-2017:tritonal",
@@ -360,8 +55,95 @@
    "key": "tritonal",
    "performers": [
     "tritonal"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:a-trak",
+   "name": "A-Trak",
+   "key": "a-trak",
+   "performers": [
+    "a-trak"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:slushii",
+   "name": "Slushii",
+   "key": "slushii",
+   "performers": [
+    "slushii"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:slander",
+   "name": "Slander",
+   "key": "slander",
+   "performers": [
+    "slander"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:4b",
+   "name": "4B",
+   "key": "4b",
+   "performers": [
+    "4b"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:k-d",
+   "name": "K?D",
+   "key": "k-d",
+   "performers": [
+    "k-d"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:christian-alexander",
+   "name": "Christian Alexander",
+   "key": "christian-alexander",
+   "performers": [
+    "christian-alexander"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:getter",
+   "name": "Getter",
+   "key": "getter",
+   "performers": [
+    "getter"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:kill-the-noise",
+   "name": "Kill The Noise",
+   "key": "kill-the-noise",
+   "performers": [
+    "kill-the-noise"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:ghastly",
+   "name": "Ghastly",
+   "key": "ghastly",
+   "performers": [
+    "ghastly"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:san-holo",
+   "name": "San Holo",
+   "key": "san-holo",
+   "performers": [
+    "san-holo"
+   ]
   },
   {
    "id": "sunset-on-the-river-2017:unlike-pluto",
@@ -369,8 +151,71 @@
    "key": "unlike-pluto",
    "performers": [
     "unlike-pluto"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:ganja-white-night",
+   "name": "Ganja White Night",
+   "key": "ganja-white-night",
+   "performers": [
+    "ganja-white-night"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:styles-and-complete",
+   "name": "Styles & Complete",
+   "key": "styles-and-complete",
+   "performers": [
+    "styles-and-complete"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:dvnk-sinatrv",
+   "name": "DVNK SINATRV",
+   "key": "dvnk-sinatrv",
+   "performers": [
+    "dvnk-sinatrv"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:aly-and-fila",
+   "name": "Aly & Fila",
+   "key": "aly-and-fila",
+   "performers": [
+    "aly-and-fila"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:gareth-emery",
+   "name": "Gareth Emery",
+   "key": "gareth-emery",
+   "performers": [
+    "gareth-emery"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:cedric-gervais",
+   "name": "Cedric Gervais",
+   "key": "cedric-gervais",
+   "performers": [
+    "cedric-gervais"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:marlo",
+   "name": "MaRLo",
+   "key": "marlo",
+   "performers": [
+    "marlo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:drezo",
+   "name": "Drezo",
+   "key": "drezo",
+   "performers": [
+    "drezo"
+   ]
   },
   {
    "id": "sunset-on-the-river-2017:wax-motif",
@@ -378,35 +223,31 @@
    "key": "wax-motif",
    "performers": [
     "wax-motif"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "sunset-on-the-river-2017:wingtip",
-   "name": "Wingtip",
-   "key": "wingtip",
+   "id": "sunset-on-the-river-2017:brohug",
+   "name": "Brohug",
+   "key": "brohug",
    "performers": [
-    "wingtip"
-   ],
-   "appearances": []
+    "brohug"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2017:yellow-claw",
-   "name": "Yellow Claw",
-   "key": "yellow-claw",
+   "id": "sunset-on-the-river-2017:nate-verde",
+   "name": "Nate Verde",
+   "key": "nate-verde",
    "performers": [
-    "yellow-claw"
-   ],
-   "appearances": []
+    "nate-verde"
+   ]
   },
   {
-   "id": "sunset-on-the-river-2017:yotto",
-   "name": "Yotto",
-   "key": "yotto",
+   "id": "sunset-on-the-river-2017:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
    "performers": [
-    "yotto"
-   ],
-   "appearances": []
+    "above-and-beyond"
+   ]
   },
   {
    "id": "sunset-on-the-river-2017:zeds-dead",
@@ -414,33 +255,616 @@
    "key": "zeds-dead",
    "performers": [
     "zeds-dead"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:yellow-claw",
+   "name": "Yellow Claw",
+   "key": "yellow-claw",
+   "performers": [
+    "yellow-claw"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
+   "performers": [
+    "louis-the-child"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:ookay",
+   "name": "Ookay",
+   "key": "ookay",
+   "performers": [
+    "ookay"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:alok",
+   "name": "Alok",
+   "key": "alok",
+   "performers": [
+    "alok"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:winta",
+   "name": "Winta",
+   "key": "winta",
+   "performers": [
+    "winta"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:snails",
+   "name": "Snails",
+   "key": "snails",
+   "performers": [
+    "snails"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:illenium",
+   "name": "Illenium",
+   "key": "illenium",
+   "performers": [
+    "illenium"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:kayzo",
+   "name": "Kayzo",
+   "key": "kayzo",
+   "performers": [
+    "kayzo"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:spag-heddy",
+   "name": "Spag Heddy",
+   "key": "spag-heddy",
+   "performers": [
+    "spag-heddy"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:buku",
+   "name": "Buku",
+   "key": "buku",
+   "performers": [
+    "buku"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:bleep-bloop",
+   "name": "Bleep Bloop",
+   "key": "bleep-bloop",
+   "performers": [
+    "bleep-bloop"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:loosid",
+   "name": "Loosid",
+   "key": "loosid",
+   "performers": [
+    "loosid"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:infuze",
+   "name": "Infuze",
+   "key": "infuze",
+   "performers": [
+    "infuze"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:nerd-rage",
+   "name": "Nerd Rage",
+   "key": "nerd-rage",
+   "performers": [
+    "nerd-rage"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:goldroom-live",
+   "name": "Goldroom Live",
+   "key": "goldroom-live",
+   "performers": [
+    "goldroom-live"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:dusky",
+   "name": "Dusky",
+   "key": "dusky",
+   "performers": [
+    "dusky"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:mk",
+   "name": "MK",
+   "key": "mk",
+   "performers": [
+    "mk"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:yotto",
+   "name": "Yotto",
+   "key": "yotto",
+   "performers": [
+    "yotto"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:kungs",
+   "name": "Kungs",
+   "key": "kungs",
+   "performers": [
+    "kungs"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:crywolf",
+   "name": "Crywolf",
+   "key": "crywolf",
+   "performers": [
+    "crywolf"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:wingtip",
+   "name": "Wingtip",
+   "key": "wingtip",
+   "performers": [
+    "wingtip"
+   ]
+  },
+  {
+   "id": "sunset-on-the-river-2017:squid-blood",
+   "name": "Squid Blood",
+   "key": "squid-blood",
+   "performers": [
+    "squid-blood"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:2245:major-lazer",
+   "artistId": "sunset-on-the-river-2017:major-lazer",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:2130:rl-grime",
+   "artistId": "sunset-on-the-river-2017:rl-grime",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "21:30",
+   "end": "22:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:2020:tritonal",
+   "artistId": "sunset-on-the-river-2017:tritonal",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:1917:a-trak",
+   "artistId": "sunset-on-the-river-2017:a-trak",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "19:17",
+   "end": "20:17"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:1817:slushii",
+   "artistId": "sunset-on-the-river-2017:slushii",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "18:17",
+   "end": "19:17"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:1717:slander",
+   "artistId": "sunset-on-the-river-2017:slander",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "17:17",
+   "end": "18:17"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:1617:4b",
+   "artistId": "sunset-on-the-river-2017:4b",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "16:17",
+   "end": "17:17"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:1517:k-d",
+   "artistId": "sunset-on-the-river-2017:k-d",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "15:17",
+   "end": "16:17"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:sunset-stage:1500:christian-alexander",
+   "artistId": "sunset-on-the-river-2017:christian-alexander",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "15:00",
+   "end": "15:17"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:2245:getter",
+   "artistId": "sunset-on-the-river-2017:getter",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:2130:kill-the-noise",
+   "artistId": "sunset-on-the-river-2017:kill-the-noise",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:2030:ghastly",
+   "artistId": "sunset-on-the-river-2017:ghastly",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "20:30",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:1930:g-jones",
+   "artistId": "sunset-on-the-river-2017:g-jones",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "19:30",
+   "end": "20:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:1830:san-holo",
+   "artistId": "sunset-on-the-river-2017:san-holo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "18:30",
+   "end": "19:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:1730:unlike-pluto",
+   "artistId": "sunset-on-the-river-2017:unlike-pluto",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:1625:ganja-white-night",
+   "artistId": "sunset-on-the-river-2017:ganja-white-night",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "16:25",
+   "end": "17:25"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:1515:styles-and-complete",
+   "artistId": "sunset-on-the-river-2017:styles-and-complete",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "15:15",
+   "end": "16:15"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:eclipse-stage:1500:dvnk-sinatrv",
+   "artistId": "sunset-on-the-river-2017:dvnk-sinatrv",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "15:00",
+   "end": "15:15"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:2245:aly-and-fila",
+   "artistId": "sunset-on-the-river-2017:aly-and-fila",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "22:45",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:2130:gareth-emery",
+   "artistId": "sunset-on-the-river-2017:gareth-emery",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:2015:cedric-gervais",
+   "artistId": "sunset-on-the-river-2017:cedric-gervais",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:1915:marlo",
+   "artistId": "sunset-on-the-river-2017:marlo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "19:15",
+   "end": "20:15"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:1800:drezo",
+   "artistId": "sunset-on-the-river-2017:drezo",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "18:00",
+   "end": "19:15"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:1700:wax-motif",
+   "artistId": "sunset-on-the-river-2017:wax-motif",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:1600:brohug",
+   "artistId": "sunset-on-the-river-2017:brohug",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d1:horizon-stage:1500:nate-verde",
+   "artistId": "sunset-on-the-river-2017:nate-verde",
+   "day": 1,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:2230:above-and-beyond",
+   "artistId": "sunset-on-the-river-2017:above-and-beyond",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "22:30",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:2120:zeds-dead",
+   "artistId": "sunset-on-the-river-2017:zeds-dead",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:2015:yellow-claw",
+   "artistId": "sunset-on-the-river-2017:yellow-claw",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "20:15",
+   "end": "21:15"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:1912:louis-the-child",
+   "artistId": "sunset-on-the-river-2017:louis-the-child",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "19:12",
+   "end": "20:12"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:1812:ookay",
+   "artistId": "sunset-on-the-river-2017:ookay",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "18:12",
+   "end": "19:12"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:1712:alok",
+   "artistId": "sunset-on-the-river-2017:alok",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "17:12",
+   "end": "18:12"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:1612:christian-alexander",
+   "artistId": "sunset-on-the-river-2017:christian-alexander",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "16:12",
+   "end": "17:12"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:sunset-stage:1500:winta",
+   "artistId": "sunset-on-the-river-2017:winta",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:sunset-stage",
+   "start": "15:00",
+   "end": "16:12"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:2300:snails",
+   "artistId": "sunset-on-the-river-2017:snails",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:2200:illenium",
+   "artistId": "sunset-on-the-river-2017:illenium",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:2100:kayzo",
+   "artistId": "sunset-on-the-river-2017:kayzo",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:2000:spag-heddy",
+   "artistId": "sunset-on-the-river-2017:spag-heddy",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:1900:buku",
+   "artistId": "sunset-on-the-river-2017:buku",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:1800:bleep-bloop",
+   "artistId": "sunset-on-the-river-2017:bleep-bloop",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:1655:loosid",
+   "artistId": "sunset-on-the-river-2017:loosid",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:1555:infuze",
+   "artistId": "sunset-on-the-river-2017:infuze",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "15:55",
+   "end": "16:55"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:eclipse-stage:1500:nerd-rage",
+   "artistId": "sunset-on-the-river-2017:nerd-rage",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:eclipse-stage",
+   "start": "15:00",
+   "end": "15:55"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:2300:goldroom-live",
+   "artistId": "sunset-on-the-river-2017:goldroom-live",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:2130:dusky",
+   "artistId": "sunset-on-the-river-2017:dusky",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "21:30",
+   "end": "22:45"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:2015:mk",
+   "artistId": "sunset-on-the-river-2017:mk",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "20:15",
+   "end": "21:30"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:1900:yotto",
+   "artistId": "sunset-on-the-river-2017:yotto",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "19:00",
+   "end": "20:15"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:1800:kungs",
+   "artistId": "sunset-on-the-river-2017:kungs",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:1655:crywolf",
+   "artistId": "sunset-on-the-river-2017:crywolf",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "16:55",
+   "end": "17:55"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:1545:wingtip",
+   "artistId": "sunset-on-the-river-2017:wingtip",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "15:45",
+   "end": "16:45"
+  },
+  {
+   "id": "sunset-on-the-river-2017:d2:horizon-stage:1500:squid-blood",
+   "artistId": "sunset-on-the-river-2017:squid-blood",
+   "day": 2,
+   "stageId": "sunset-on-the-river-2017:horizon-stage",
+   "start": "15:00",
+   "end": "15:45"
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
    "site": "groovecruisechris.com",
-   "url": "https://www.groovecruisechris.com/official-lineup-announced-sunset-music-festival-2017/",
-   "title": "Official Lineup Announced for Sunset Music Festival 2017",
+   "url": "https://www.groovecruisechris.com/smf-2017-set-times-released/",
+   "title": "SMF 2017 Set Times Released",
    "publisher": "Groove Cruise Chris",
-   "published": "2017-03-28",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "8e622fc690b1c8281702a578c2d6481416a43c7c8353d985799be87cbc4c2be7",
-   "bytes": 1580
+   "sha256": "a2fd3b9c2b75aa27a37711449617540ef668122c9674ba01f659e7dbdf27f557",
+   "bytes": 6260
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.groovecruisechris.com/official-lineup-announced-sunset-music-festival-2017/",
-    "fetchedAt": "2026-12-02",
-    "sha256": "8e622fc690b1c8281702a578c2d6481416a43c7c8353d985799be87cbc4c2be7"
+    "page": "schedule",
+    "url": "https://www.groovecruisechris.com/smf-2017-set-times-released/",
+    "fetchedAt": "2026-12-26",
+    "sha256": "a2fd3b9c2b75aa27a37711449617540ef668122c9674ba01f659e7dbdf27f557"
    }
   ]
  }

@@ -656,6 +656,7 @@ async function _buildSpotifyAuthUrl() {
   // auth-domain redirect; the other usually survives.
   try { localStorage.setItem("spotify_pkce_verifier", verifier); } catch {}
   try { sessionStorage.setItem("spotify_pkce_verifier", verifier); } catch {}
+  try { sessionStorage.setItem("spotify_pkce_owner", localStorage.getItem("plursky_cloud_user_v1") || ""); } catch {} // callback.html checks it
   // Note: `spotify_auth_scopes` is the GRANTED-scope record, not the requested
   // one — only callback.html writes it (after the token exchange returns the
   // actual `scope` field). Writing here would falsely promise scopes that

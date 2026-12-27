@@ -14,34 +14,35 @@
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="./apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;600&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
 <style>
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(./fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(./fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(./fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(./fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
   *{box-sizing:border-box;margin:0;padding:0}
   body{
-    background:#f7ede0;color:#1a120d;font-family:'Geist',system-ui,sans-serif;
+    background:#151C1D;color:#F2F3EB;font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif;
     line-height:1.6;padding:40px 22px 80px;max-width:680px;margin:0 auto;
   }
-  h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:42px;line-height:1.05;margin-bottom:6px}
-  h2{font-family:'Instrument Serif',serif;font-weight:400;font-size:24px;margin:30px 0 8px}
-  .mono{font-family:'Geist Mono',monospace;font-size:11px;letter-spacing:1.3px;color:rgba(26,18,13,0.55);text-transform:uppercase}
+  h1{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:clamp(52px,14vw,84px);line-height:1;margin-bottom:6px}
+  h2{font-family:Chivo,'Helvetica Neue',system-ui,sans-serif;font-weight:800;letter-spacing:-.03em;font-size:24px;line-height:1.15;margin:30px 0 8px}
+  .mono{font-family:Geologica,-apple-system,'Helvetica Neue',system-ui,sans-serif;font-size:14px;color:#A6B4AF;}
   p{margin-bottom:10px;font-size:15px}
   ul{margin:6px 0 12px 22px}
   li{margin-bottom:5px;font-size:15px}
-  a{color:#e85d2e;text-decoration:underline}
+  a{color:#88D7C8;text-decoration:underline}
   strong{font-weight:600}
-  .lede{font-size:17px;color:rgba(26,18,13,0.78);margin:14px 0 22px}
-  .note{background:#eee0cb;border-left:3px solid #e85d2e;padding:12px 14px;margin:18px 0;font-size:14px}
-  hr{border:none;border-top:1px solid rgba(26,18,13,0.12);margin:30px 0}
-  footer{margin-top:40px;font-size:12px;color:rgba(26,18,13,0.55)}
+  .lede{font-size:17px;color:#D8DDD5;margin:14px 0 22px}
+  .note{background:#1E2829;padding:12px 14px;margin:18px 0;font-size:14px}
+  hr{border:none;border-top:1px solid rgba(242,243,235,.15);margin:30px 0}
+  footer{margin-top:40px;font-size:14px;color:#A6B4AF}
 </style>
 </head>
 <body>
 
-<div class="mono">PLURSKY · PRIVACY POLICY</div>
+<div class="mono">Plursky privacy policy</div>
 <h1>Privacy.</h1>
-<p class="mono">LAST UPDATED 3 DECEMBER 2026</p>
+<p class="mono">Last updated 27 December 2026</p>
 
 <p class="lede">
   Plursky is a festival companion app supporting EDC, ACL, and more. We try to
@@ -93,25 +94,34 @@
 
 <h2>What we don't collect</h2>
 <ul>
-  <li>No analytics of any kind in the iOS app. On the website, only the anonymous visit counts described under PostHog below: no Google Analytics and no advertising or cross-site tracking, and those counts use no cookies.</li>
-  <li>No advertising identifiers (IDFA, etc.). Plursky displays no ads.</li>
+  <li>No analytics of any kind in the iOS app. On the website, only the anonymous counts described under PostHog below: no Google Analytics and no advertising or cross-site tracking, and those counts use no cookies.</li>
+  <li>No advertising identifiers (IDFA, etc.). Plursky displays no ads today, in the app or on the website. See <a href="#ads">Ads on plursky.com</a> for what would change on the website if that does.</li>
   <li>No browsing history outside the app.</li>
   <li>No contacts, no health data.</li>
   <li>No passive listening or recording: the microphone and camera/gallery open only when you deliberately start Shazam or add a moment.</li>
   <li>No card or payment details — Apple and RevenueCat handle purchases end to end.</li>
 </ul>
 
+<h2 id="ads">Ads on plursky.com</h2>
+<p>There are no ads on Plursky today. We plan to show ads from Google on the website, plursky.com, and this is what will apply once they're on:</p>
+<ul>
+  <li>Third-party vendors, including Google, use cookies to serve ads based on your earlier visits to plursky.com or other websites.</li>
+  <li>Google's advertising cookies let Google and its partners show you ads based on your visits to plursky.com and other sites. To do that, they may also use technical details such as your IP address. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses data when you use our partners' sites or apps</a>.</li>
+  <li>You can turn off personalized ads from Google in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google's Ads Settings</a>, and from many other vendors at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</li>
+  <li>Where the law asks for your consent first, you'll be asked before any advertising cookie is set.</li>
+</ul>
+
 <h2>Who we share data with</h2>
 <p>We share what's necessary with the following service providers, and nothing more:</p>
 <ul>
   <li><strong>Supabase</strong> — hosts the backend database, sign-in verification, and (if you enable backup) your backed-up Moments media. <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
-  <li><strong>Spotify</strong> — in the app, only if you connect; data flows directly browser ↔ Spotify. Separately, some festival pages on plursky.com show the festival's official Spotify playlist player, which loads from Spotify when you scroll to it and may set Spotify's own cookies. <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">spotify.com/legal/privacy-policy</a></li>
+  <li><strong>Spotify</strong> — in the app, only if you connect; data flows directly browser ↔ Spotify. Separately, some festival pages on plursky.com show the festival's official Spotify playlist player, which loads from Spotify when you scroll to it and may set Spotify's own cookies. Many artist photos, in the app and on artist pages, also load from Spotify when they are shown, so Spotify receives technical details such as your IP address and browser. We send nothing that identifies you to look them up, only the artist's name. <a href="https://www.spotify.com/legal/privacy-policy/" target="_blank" rel="noopener">spotify.com/legal/privacy-policy</a></li>
   <li><strong>Apple</strong> — for Sign in with Apple identity tokens, Apple Music (MusicKit) library access, Shazam song recognition, and App Store payment processing. <a href="https://www.apple.com/legal/privacy/en-ww/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
   <li><strong>RevenueCat</strong> — processes Plursky+ purchase status (no card details; a purchase identifier tied to your install). <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener">revenuecat.com/privacy</a></li>
   <li><strong>YouTube</strong> — fetched read-only for artist trailer thumbnails. Some festival pages on plursky.com also show the festival's official trailer or aftermovie in YouTube's privacy-enhanced mode (youtube-nocookie.com); the player loads from YouTube when you scroll to it. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
   <li id="social-embeds"><strong>Instagram &amp; X</strong> — festival pages on plursky.com show some official festival posts, which load from Instagram or X only when you tap that post, never on their own; once a post loads, Meta (Instagram) or X receives your request and may collect data about your browsing, including for interest-based ads and personalisation, and may set its own cookies. <a href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener">instagram.com privacy</a> · <a href="https://x.com/en/privacy" target="_blank" rel="noopener">x.com/en/privacy</a> · <a id="x-opt-out" href="https://help.x.com/en/safety-and-security/privacy-controls-for-tailored-ads" target="_blank" rel="noopener">turn off X's personalized ads</a></li>
   <li id="stay22"><strong>Stay22</strong> — upcoming festival pages on plursky.com load a script from Stay22 and carry a "Where to stay" link, which turn travel mentions into hotel and rental booking links. Plursky earns a commission if you book through one, at no extra cost to you. When the page loads, Stay22 receives technical details such as your IP address, browser, device and region, and if you book through a partner such as Booking.com or Expedia, Stay22 learns that a booking was made so it can be credited. <a href="https://www.stay22.com/privacy-policy" target="_blank" rel="noopener">stay22.com/privacy-policy</a></li>
-  <li id="posthog"><strong>PostHog</strong> — on plursky.com only, never in the iOS app, we count page views and four actions (opening a festival, viewing a lineup, starting a photo import, and viewing or starting a Plursky+ purchase), with the festival involved. Each count carries the page address without its query string (except the festival, tab and artist on screen), the referring site, your browser, device type and screen size, and an approximate country and city that PostHog works out from your IP address as the count arrives. The IP address itself is then discarded and never stored. A random visitor ID is kept in your browser's session storage and is deleted when you close the tab, so a visit can be counted but you are not followed from one visit to the next. No cookies, no recordings of your screen, no clicks or text you type, and nothing from your account, saved sets or photos is sent. Browsers that send Global Privacy Control or Do Not Track are not counted. PostHog keeps these events for up to one year. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">posthog.com/privacy</a></li>
+  <li id="posthog"><strong>PostHog</strong> — on plursky.com only, never in the iOS app, we count page views and four actions (opening a festival, viewing a lineup, starting a photo import, and viewing or starting a Plursky+ purchase), with the festival involved. We also count taps on ticket links and on links to Plursky in the App Store, without anything that identifies you. Each count carries the page address without its query string (except the festival, tab and artist on screen), the referring site, your browser, device type and screen size, and an approximate country and city that PostHog works out from your IP address as the count arrives. The IP address itself is then discarded and never stored. A random visitor ID is kept in your browser's session storage and is deleted when you close the tab, so a visit can be counted but you are not followed from one visit to the next. No cookies, no recordings of your screen, no other clicks, no text you type, and nothing from your account, saved sets or photos is sent. Browsers that send Global Privacy Control or Do Not Track are not counted. PostHog keeps these events for up to one year. <a href="https://posthog.com/privacy" target="_blank" rel="noopener">posthog.com/privacy</a></li>
   <li><strong>setlist.fm & 1001tracklists</strong> — read-only setlist lookups through our backend; queried by artist name only, never with anything identifying you. <a href="https://www.setlist.fm/help/privacy" target="_blank" rel="noopener">setlist.fm/help/privacy</a></li>
   <li><strong>U.S. National Weather Service</strong> — read-only weather lookup for festival locations; no personal data is sent. <a href="https://www.weather.gov/privacy" target="_blank" rel="noopener">weather.gov/privacy</a></li>
 </ul>
@@ -134,7 +144,7 @@
 
 <hr>
 <footer>
-  <a href="./index.html">← Back to Plursky</a>
+  <a href="./index.html">← Back to Plursky</a> · <a href="https://plursky.com/about.html">About Plursky</a>
 </footer>
 
 </body>

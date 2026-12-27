@@ -138,7 +138,7 @@ ok(_histTileLine({ ...EDITIONS[2], unofficialSource: { name: "jambase.com" } }) 
 ok(_histTileLine(EDITIONS[0]) === "2 days · 240 sets", `tile line: ${_histTileLine(EDITIONS[0])}`);
 // Jake, 2026-12-11: "Don't say unofficial". No tile carries the word.
 ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: false, site: "fan.example" } }) === "2 days · 240 sets", "a year scheduled from a fan site says unofficial");
-ok(_histTileLine({ ...EDITIONS[0], unofficialSource: { kind: "fan_timetable", name: "Clashfinder (fan-made)" } }) === "2 days · 240 sets", "a year from a fan timetable says unofficial");
+ok(_histTileLine({ ...EDITIONS[0], unofficialSource: { kind: "fan_timetable", name: "Clashfinder" } }) === "2 days · 240 sets", "a year from a fan timetable says unofficial");
 ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival.example" } }) === "2 days · 240 sets", "a year from the festival's own schedule gains a label");
 
 // ── a tile's big names are the top of its year poster's bill ──
@@ -213,7 +213,9 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
   // Only headline slots within two years count: Mumford & Sons, a small act
   // in 2010 who headlined from 2015, does not lead Lollapalooza 2010.
   has("acl-2010", ["The Strokes", "The Black Keys"]);
-  has("lollapalooza-2010", ["The Strokes", "Arcade Fire"]);
+  // Lollapalooza 2010 has its set times now (2026-12-26): it leads with the
+  // acts that closed its two biggest stages with two-hour sets.
+  has("lollapalooza-2010", ["Green Day", "Lady Gaga", "Soundgarden"]);
   { const t = top("lollapalooza-2010"); if (t) ok(!t.includes("Mumford & Sons"), "Lollapalooza 2010 leads with Mumford & Sons, who headlined years later"); }
   has("sziget-2022", ["Dua Lipa"]);
   ok(hist._histHeadsNear([2023, 2015, 2012], 2010) === 1 && hist._histHeadsNear(null, 2010) === 0, "headline years count outside two years of the year shown");
@@ -227,7 +229,7 @@ ok(_histTileLine({ ...EDITIONS[0], liveSource: { official: true, site: "festival
   }
   {
     const nc = await import("./historical/night-closers.mjs");
-    for (const n of ["Donavan's Yard", "Bingo Players", "Special Guest: Sub Focus", "SURPRISE TBA", "Surprise (possibly X)", "The Performer Plug In Showcase", "MKE Live Groove: Friday", "Ceremony"]) ok(nc.notAct(n) === hist._histNotAct(n), `the app and the tiles disagree on whether ${n} is an act`);
+    for (const n of ["Donavan's Yard", "Bingo Players", "Special Guest: Sub Focus", "SURPRISE TBA", "Surprise (possibly X)", "The Performer Plug In Showcase", "MKE Live Groove: Friday", "School of Rock", "School of Rock AllStars", "Old School of Rock Band", "Ceremony"]) ok(nc.notAct(n) === hist._histNotAct(n), `the app and the tiles disagree on whether ${n} is an act`);
   }
   if (existsSync(D("editions/edc-las-vegas-2025.json")) && existsSync(D("history/edc-lv.json")))
     ok(hist._histBill(JSON.parse(readFileSync(D("editions/edc-las-vegas-2025.json"), "utf8")), JSON.parse(readFileSync(D("history/edc-lv.json"), "utf8"))).byNight === false, "EDC 2025, with no headline slot, says headline slots lead its bill");

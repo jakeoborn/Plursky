@@ -9,7 +9,7 @@
 //      decodes, whose asset is in sw.js's precache list, and whose name some
 //      festival prints;
 //   2. two batch 5 acts open on their artist screen with the photo as the hero
-//      background and the credit naming the ledger's author.
+//      background and no credit line (test-photo-credits.mjs holds the names).
 // Fails on main before batch 5 (no rows for these acts); passes with it.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -39,6 +39,7 @@ const BATCH5 = [
 // lands, so Martin Garrix is checked on EDC Las Vegas, where he is also billed.
 const SCREENS = [["edc-lv-2026", "Martin Garrix"], ["escape-halloween-2026", "Nina Kraviz"]];
 
+const html = readFileSync(join(ROOT, "photo-credits.html"), "utf8");
 const sw = readFileSync(join(ROOT, "sw.js"), "utf8");
 const ledger = JSON.parse(readFileSync(join(ROOT, "data/artist-photos/ledger.json"), "utf8"));
 
@@ -103,7 +104,7 @@ try {
     await ctx.close();
   }
 
-  // 2: the artist screen shows the portrait and its credit.
+  // 2: the artist screen shows the portrait, with no credit line on it.
   for (const [fid, name] of SCREENS) {
     const { ctx, page } = await boot(fid);
     const id = await page.evaluate(n => window.ARTISTS.find(a => a.name === n)?.id, name);
@@ -111,15 +112,17 @@ try {
     if (id) {
       await page.evaluate(i => window._pushNav({ artist: i }), id);
       await page.waitForSelector("[data-artist-hero]", { timeout: 15000 }).catch(() => {});
-      const s = await page.evaluate(() => ({
+      const s = await page.evaluate(i => ({
         hero: document.querySelector("[data-artist-hero]")?.getAttribute("data-artist-hero"),
         bg: [...document.querySelectorAll("[data-artist-hero] *, [data-artist-hero]")].map(e => e.style.backgroundImage).join(" "),
         credit: document.querySelector("[data-artist-photo-credit]")?.textContent || "",
-      }));
+        link: document.querySelector("a[data-photo-credits-link][href*=\"#a-\"]")?.href || "", key: window.PlurskyArtistKey.artistKey(window.ARTISTS.find(a => a.id === i)?.name || ""),
+      }), id);
       const row = ledger.find(r => r.artist === name);
       check(s.hero === "photo", `${name}: the hero is a photo (got ${s.hero})`);
       check(!!row && s.bg.includes(row.asset), `${name}: the hero background is ${row?.asset}`);
-      check(!!row && s.credit.includes(row.author), `${name}: the credit names ${row?.author} (got "${s.credit}")`);
+      check(s.link.endsWith(`/photo-credits.html#a-${s.key}`) && html.includes(`id="a-${s.key}"`), `${name}: the foot of the screen links its own credit row (${s.link})`);
+      check(s.credit === "", `${name}: no credit line on the photo (got "${s.credit}")`);
     }
     await ctx.close();
   }

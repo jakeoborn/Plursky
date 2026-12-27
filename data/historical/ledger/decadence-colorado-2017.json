@@ -1,24 +1,43 @@
 {
   "id": "decadence-colorado-2017",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/decadence-colorado-2017",
-    "title": "Decadence Colorado 2017",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2017/12/28/decadence-colorado-2017-essentials/",
+    "title": "Decadence Colorado 2017 || The Essentials",
+    "publisher": "EDM Identity",
+    "published": "2017-12-28",
+    "fetchedAt": "2026-12-25",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "a1439b3ae05eab11f4dab01e4d71e1a33c5c650cc324b6791b04ff44f45c84c9",
-    "bytes": 941
+    "sha256": "0b26287327144785becd16d3ab9995738d5800ea85dec65aad54c463f82cb5fb",
+    "bytes": 1316,
+    "image": {
+      "url": "https://edmidentity.com/wp-content/uploads/2017/12/Decadence_Colorado_SetTimes.jpg",
+      "width": 621,
+      "height": 960
+    },
+    "reads": [
+      {
+        "at": "2026-12-25T19:49Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-25T20:31Z",
+        "zoom": 3
+      }
+    ],
+    "read2Sha256": "b530bdfe7631c6060e374be33217fabf7516803ebed906ba3cae329f3ed07945",
+    "heldOut": "The Cyber District silent disco (three channels each night) is not included: its print is too small to read with confidence."
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2017",
-      "2": "Dec 31, 2017"
-    }
+      "1": "Saturday",
+      "2": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +48,15 @@
     "evidence": "https://edmidentity.com/2017/09/21/decadence-colorado-2017-phase-one-lineup/",
     "published": "2017-09-21"
   },
-  "note": "JamBase's festival listing page, which prints the lineup by night (no stages). The page's 2017-10-04 date is when the listing was created, so it gives no publication date for this lineup. Text saved from Exa's search extract of the page.",
+  "note": "The festival's two-night set-times graphic; 29 sets on the two main stages.",
   "verified": {
-    "billings": 25,
-    "inSourceText": true
+    "billings": 30,
+    "inSourceText": true,
+    "sets": 30
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Time Vault Stage",
+    "The Grid Stage"
+  ],
   "dropped": []
 }

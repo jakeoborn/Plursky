@@ -54,9 +54,59 @@ const median = xs => {
   return n ? (n % 2 ? s[(n - 1) / 2] : (s[n / 2 - 1] + s[n / 2]) / 2) : null;
 };
 
+// The country each festival series is held in, for "Festival countries". Every
+// series in careers.json is listed (test-career-lookback.mjs holds that); null
+// is one with no country to count (a cruise at sea).
+const COUNTRY_BRANDS = {
+  'the United States': ['acl', 'arc', 'bass-canyon', 'beyond-wonderland-gorge', 'beyond-wonderland-midwest', 'beyond-wonderland-socal', 'bottlerock', 'bumbershoot', 'coachella', 'countdown-nye', 'crssd-fall', 'das-energi',
+    'decadence-arizona', 'decadence-colorado', 'dreamstate-socal', 'edc-lv', 'edc-orlando', 'electric-forest', 'escape-halloween', 'forbidden-kingdom', 'governors-ball', 'hard-summer', 'iii-points', 'jackpot', 'lightning-in-a-bottle',
+    'lights-all-night', 'lollapalooza', 'lost-in-dreams', 'lost-lands', 'movement', 'nocturnal-wonderland', 'outside-lands', 'portola', 'project-glow', 'suenos', 'summerfest', 'sunset-on-the-river', 'ubbi-dubbi', 'ultra-miami', 'wasteland', 'wobbleland'],
+  Canada: ['bass-coast', 'feq', 'fvded', 'ilesoniq', 'shambhala', 'veld'], Mexico: ['day-zero-tulum', 'edc-mexico'],
+  Argentina: ['lollapalooza-argentina'], Brazil: ['lollapalooza-brasil', 'tomorrowland-brasil'], Chile: ['lollapalooza-chile'],
+  Belgium: ['tomorrowland'], France: ['tomorrowland-winter'], Germany: ['parookaville', 'time-warp', 'world-club-dome'], 'the Netherlands': ['awakenings', 'defqon1', 'mysteryland'],
+  Austria: ['electric-love'], Croatia: ['ultra-europe'], Hungary: ['ozora', 'sziget'], Italy: ['kappa-futurfestival'], Portugal: ['boom-festival'], Romania: ['untold'], Spain: ['medusa', 'primavera-sound', 'sonar'], 'the United Kingdom': ['creamfields'],
+  India: ['lollapalooza-india'], Indonesia: ['dwp'], 'South Africa': ['ultra-south-africa'], Thailand: ['edc-thailand', 'tomorrowland-thailand'],
+};
+export const BRAND_COUNTRY = { 'groove-cruise': null, ...Object.fromEntries(Object.entries(COUNTRY_BRANDS).flatMap(([c, bs]) => bs.map(b => [b, c]))) };
+
+// What the rest of the records say about each festival series, for "on 9 of
+// the 11 timetables Plursky has since 2015" and "more years than any other act":
+//   held   brand -> the years Plursky holds a timetable for, played by asOf
+//   most   brand -> [most years any act has there, how many acts have that many]
+export function brandContext(careers, asOf) {
+  const held = new Map(), counts = new Map();
+  for (const a of Object.values(careers.artists)) {
+    const mine = new Map();
+    for (const r of a.b) {
+      const f = careers.festivals[r[1]];
+      if (!f?.brand || !f.year || !(r[2] ? r[2] < asOf : String(f.year) < asOf.slice(0, 4))) continue;
+      if (!held.has(f.brand)) held.set(f.brand, new Set());
+      held.get(f.brand).add(f.year);
+      if (!mine.has(f.brand)) mine.set(f.brand, new Set());
+      mine.get(f.brand).add(f.year);
+    }
+    if (a.pending) continue;
+    for (const [b, ys] of mine) { if (!counts.has(b)) counts.set(b, []); counts.get(b).push(ys.size); }
+  }
+  const most = new Map([...counts].map(([b, ns]) => { const m = Math.max(...ns); return [b, [m, ns.filter(n => n === m).length]]; }));
+  return { held, most };
+}
+// One festival's run: on N of the M timetables held since the act's first year
+// there, and whether any act has more. A tie of more than three is not a record.
+export const RECORD_MIN_YEARS = 4;
+export function festivalRun(brand, years, ctx) {
+  const held = [...(ctx?.held.get(brand) || [])].filter(y => y >= years[0]);
+  const [most, acts] = ctx?.most.get(brand) || [];
+  return { on: years.length, of: held.length, since: years[0],
+    record: years.length >= RECORD_MIN_YEARS && years.length === most ? (acts === 1 ? 'alone' : acts <= 3 ? 'level' : null) : null };
+}
+export const runText = r => `on ${r.on === r.of ? (r.of === 2 ? 'both' : `all ${r.of}`) : `${r.on} of the ${r.of}`} timetables Plursky has since ${r.since}${r.record === 'alone' ? ', more years there than any other act' : r.record === 'level' ? ', level with the most of any act' : ''}`;
+const listOf = xs => xs.length < 3 ? xs.join(' and ') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`;
+
 // rows: careers rows of one artist. festivals: careers.festivals.
 // asOf: YYYY-MM-DD; rows on or after it are upcoming and never compared.
-export function lookback(rows, festivals, asOf) {
+// ctx: brandContext(careers, asOf), for how an act's run compares.
+export function lookback(rows, festivals, asOf, ctx = null) {
   const R = rows.map(r => {
     const f = festivals[r[1]] || {};
     return { id: r[0], fest: f, brand: f.brand, year: f.year || Number(String(r[2] || '').slice(0, 4)) || null, date: r[2], stage: r[3],
@@ -97,10 +147,15 @@ export function lookback(rows, festivals, asOf) {
       }
       const sa = new Set(a.sets.map(x => stageFold(x.stage)).filter(Boolean)), sb = b.sets.map(x => stageFold(x.stage)).filter(Boolean);
       if (sa.size && sb.length && !sb.some(x => sa.has(x))) move.stageChange = true;
-      if (!a.sets.some(x => x.main) && b.sets.some(x => x.main)) move.toMain = true;
+      // "To the main stage" only when the year before played none of this
+      // year's main-flagged stages: the flag is sparse, so an unflagged
+      // printing of the same stage (ULTRA MAIN STAGE, then ULTRA Main Stage) is
+      // not a step up.
+      const mainB = new Set(b.sets.filter(x => x.main).map(x => stageFold(x.stage)));
+      if (!a.sets.some(x => x.main) && mainB.size && !a.sets.some(x => mainB.has(stageFold(x.stage)))) move.toMain = true;
       if (Object.keys(move).length) b.move = move;
     }
-    festivalsOut.push({ brand: br, name: String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), years, steps });
+    festivalsOut.push({ brand: br, name: String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), years, steps, ...(ctx && { run: festivalRun(br, years, ctx) }) });
   }
   festivalsOut.sort((a, b) => b.years.length - a.years.length || a.name.localeCompare(b.name));
 
@@ -126,8 +181,19 @@ export function lookback(rows, festivals, asOf) {
   }
   const top = festivalsOut[0];
   if (top) facts.push({ k: 'regular', ids: top.steps.flatMap(s => s.sets.map(x => x.id)), label: 'Most years at one festival', value: `${top.name}`, sub: `${top.years.length} years: ${yearRange(top.years)}` });
+  const lands = [...new Set(played.map(x => BRAND_COUNTRY[x.brand]).filter(Boolean))];
+  if (lands.length >= 3) {
+    const n = new Map(lands.map(c => [c, new Set(played.filter(x => BRAND_COUNTRY[x.brand] === c).map(x => x.fest.id)).size]));
+    const by = [...lands].sort((a, b) => n.get(b) - n.get(a) || a.localeCompare(b));
+    facts.push({ k: 'countries', ids: played.filter(x => BRAND_COUNTRY[x.brand]).map(x => x.id), label: 'Festival countries', value: `${lands.length}`,
+      sub: lands.length <= 4 ? listOf(by) : `${by.slice(0, 3).join(', ')} and ${lands.length - 3} more` });
+  }
   const closes = played.filter(x => x.closing);
-  if (closes.length) facts.push({ k: 'closing', ids: closes.map(x => x.id), label: 'Closed the stage', value: `${closes.length} time${closes.length === 1 ? '' : 's'}`, sub: 'last set on its stage that night' });
+  if (closes.length) {
+    const mains = closes.filter(x => x.main).length;
+    facts.push({ k: 'closing', ids: closes.map(x => x.id), label: 'Closed the stage', value: `${closes.length} time${closes.length === 1 ? '' : 's'}`,
+      sub: mains ? `last set on its stage that night; ${mains === closes.length ? (mains === 1 ? 'on the main stage' : 'all on the main stage') : `${mains} on the main stage`}` : 'last set on its stage that night' });
+  }
 
   return { played, timed, byYear, festivals: festivalsOut, facts };
 }
@@ -150,4 +216,52 @@ export function chartFrame(timed) {
   let lo = Math.floor(Math.min(...timed.map(x => x.n)) / 60) * 60, hi = Math.ceil(Math.max(...timed.map(x => x.n)) / 60) * 60;
   while (hi - lo < 360) { if (lo > 12 * 60) lo -= 60; if (hi - lo < 360) hi += 60; }
   return { lo, hi };
+}
+
+// The career map: one row per festival (brand) played in two or more years,
+// then one row for the festivals played once, one column per year from the
+// first played year to the last; each cell the strongest thing the rows say
+// about that year. Tiers, strongest first:
+//   close   closed its stage (the registry's closing flag)
+//   timed   a timed set
+//   billed  billed, no published time
+// "Main stage" stays off the map: the flag is set only where a source rules
+// it, so most main-stage sets carry none and a mark would mislead. A year the
+// act was not on that festival's records is empty: it says nothing about
+// whether they played.
+export const MAP_TIERS = ['close', 'timed', 'billed'];
+export const ONCE = '\u0000once';
+export function tierOf(x) {
+  return x.closing ? 'close' : x.n != null ? 'timed' : 'billed';
+}
+export function careerMap(L) {
+  const ys = L.played.map(x => x.year).filter(Boolean);
+  if (!ys.length) return null;
+  const y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const brands = [];
+  for (const x of L.played) if (x.brand && x.year && !brands.includes(x.brand)) brands.push(x.brand);
+  const yearsOf = br => new Set(L.played.filter(x => x.brand === br && x.year).map(x => x.year)).size;
+  const multi = brands.filter(br => yearsOf(br) >= 2), once = brands.filter(br => yearsOf(br) === 1);
+  const build = (key, name, mine, extra = {}) => {
+    const cells = new Map();
+    for (const x of mine) {
+      const c = cells.get(x.year) || { year: x.year, sets: [] };
+      c.sets.push(x);
+      cells.set(x.year, c);
+    }
+    for (const c of cells.values()) {
+      c.tier = MAP_TIERS[Math.min(...c.sets.map(x => MAP_TIERS.indexOf(tierOf(x))))];
+      c.sets.sort((a, b) => String(a.date).localeCompare(String(b.date)) || (a.n ?? 9e9) - (b.n ?? 9e9));
+    }
+    const years = [...cells.keys()].sort((a, b) => a - b);
+    return { brand: key, name, first: years[0], years, cells, ...extra };
+  };
+  const rows = multi.map(br => {
+    const mine = L.played.filter(x => x.brand === br && x.year);
+    return build(br, String(mine[mine.length - 1].fest.name || br).replace(/\s+\d{4}$/, ''), mine);
+  });
+  // First festival first; the same first year, more years first.
+  rows.sort((a, b) => a.first - b.first || b.years.length - a.years.length || a.name.localeCompare(b.name));
+  if (once.length) rows.push(build(ONCE, `${once.length} more, once each`, L.played.filter(x => once.includes(x.brand) && x.year), { once: once.length }));
+  return { y0, y1, rows };
 }

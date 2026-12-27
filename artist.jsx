@@ -45,6 +45,14 @@ const _SL_TTL = 24 * 3600000; // cache 24 h
 function _slUpstreamNoResult(body) {
   return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
 }
+// setlist.fm's own result body, as the proxy passes it through (read live
+// 2026-12-19): {"type":"setlists","itemsPerPage":20,"page":1,"total":…,
+// "setlist":[…]}. An artist with none is the 404 above, never a 200, so a 200
+// without this shape (a captive-portal page, a proxy error object, {}) is not
+// a result: it must not cache as "no setlists" for 24 h.
+function _slUpstreamSetlists(body) {
+  return !!body && typeof body === "object" && body.type === "setlists" && Array.isArray(body.setlist);
+}
 // v2 cache key — invalidates the empty `[]` arrays stale clients wrote
 // while the direct fetch was CORS-failing.
 async function fetchSetlists(artistName) {
@@ -89,11 +97,15 @@ async function fetchSetlists(artistName) {
       }
     }
     if (!res.ok) { const e = new Error("api"); e._retry = true; throw e; }
-    const json = await res.json();
+    // A 200 counts only with setlist.fm's shape; a non-JSON or foreign body is
+    // a retryable error with no cache write.
+    let json = null;
+    try { json = await res.json(); } catch {}
+    if (!_slUpstreamSetlists(json)) throw Object.assign(new Error("shape"), { _retry: true });
     // Prefer setlists with songs (they're more useful), but accept gig-only
     // entries too. Sort with-songs first so the section leads with the
     // richest data, then top up with venue-only entries to fill the slot.
-    const all = json.setlist || [];
+    const all = json.setlist;
     const withSongs = all.filter(s => (s.sets?.set || []).some(set => (set.song || []).length > 0));
     const venueOnly = all.filter(s => !(s.sets?.set || []).some(set => (set.song || []).length > 0));
     const lists = [...withSongs.slice(0, 3), ...venueOnly.slice(0, Math.max(0, 5 - withSongs.length))].slice(0, 5);
@@ -223,9 +235,18 @@ async function fetchYouTubeSet(artistName) {
 // Free public API — no key required.
 const _MC_TTL = 24 * 3600000;
 
+const _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ø/g, "o").replace(/\$/g, "s").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+function _mixNames(item, artistName) {
+  const n = _mixWords(artistName), user = (item && item.user) || {};
+  if (!n.trim()) return false;
+  // An uploader may close the name up ("ChrisLake"); only the whole of it counts.
+  const joined = t => _mixWords(t).replace(/ /g, "");
+  return _mixWords(item && item.name).includes(n) || _mixWords(user.name).includes(n)
+    || joined(user.name) === joined(artistName) || joined(user.username) === joined(artistName);
+}
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
-  const cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v2`;
+  const cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
   try {
     const c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _MC_TTL) return c.data;
@@ -240,7 +261,10 @@ async function fetchMixcloud(artistName) {
     const _brand = (FESTIVAL_CONFIG.brand || "").toLowerCase();
     const _loc = (FESTIVAL_CONFIG.locationShort || "").toLowerCase();
     let items = await fetchItems(`${artistName} ${FESTIVAL_CONFIG.brand || "festival"}`);
-    if (!items.length) items = await fetchItems(artistName);
+    // Mixcloud's search is loose: "Kofla" also returns "Dj Kofland". Keep only
+    // mixes whose title or uploader has the artist's whole name.
+    items = items.filter(it => _mixNames(it, artistName));
+    if (!items.length) items = (await fetchItems(artistName)).filter(it => _mixNames(it, artistName));
     if (!items.length) return [];
     const an = artistName.toLowerCase();
     const now = Date.now();
@@ -556,7 +580,7 @@ function SpiderWeb({ currentArtist, currentStage, similar, onSelectArtist }) {
         {nodes.map((n, i) => {
           const r = n.edcArtist ? 21 : 14;
           const labelY = n.y + r + 13;
-          const dayLabel = n.edcArtist ? ["FRI","SAT","SUN"][n.edcArtist.day - 1] : null;
+          const dayLabel = n.edcArtist ? DAYS.find(d => d.n === n.edcArtist.day)?.label : null;
           return (
             <g key={`n${i}`}
               onClick={() => n.edcArtist && onSelectArtist(n.edcArtist.id)}
@@ -614,14 +638,14 @@ function ShareArtistButton({ artist, backed }) {
     if (navigator.share) {
       navigator.share({ title: artist.name + " @ " + (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name), url }).catch(() => {});
     } else {
-      navigator.clipboard.writeText(url).then(() => {
+      navigator.clipboard?.writeText(url).then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       }).catch(() => {});
     }
   };
   return (
-    <button onClick={handleShare} aria-label={copied ? "Link copied" : "Share artist"} style={{
+    <button onClick={handleShare} aria-label={copied ? "Link copied" : "Share artist"} className="hit" style={{
       width: 32, height: 32, borderRadius: 32,
       background: copied ? "rgba(var(--signal-rgb),0.85)" : backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.15)",
       backdropFilter: "blur(8px)",
@@ -1045,9 +1069,60 @@ function SpotifyArtistPlayer({ name, spotifyId, searchUrl }) {
   );
 }
 
+// The day the festival announced for an act, as its DAYS entry, or null. A
+// lineup published without a day split sits in one bucket labelled "TBA", and
+// an act nobody has placed has no day; neither is an announced day. The
+// `provisional` flag is not the test: it also marks lineups whose days are
+// official and whose stages and times are still to come.
+function announcedDay(a, days = DAYS) {
+  if (a?.day == null) return null;
+  const d = days.find(x => x.n === a.day) || { n: a.day, label: `DAY ${a.day}` };
+  return /^tba$/i.test(String(d.label).trim()) ? null : d;
+}
+
+function _ArtistSectionChips({ sections, artistId }) {
+  const [activeChip, setActiveChip] = React.useState(sections[0].id);
+  React.useEffect(() => {
+    if (!window.IntersectionObserver) return;
+    const obs = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (e.isIntersecting) { setActiveChip(e.target.id); break; }
+      }
+    }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
+    sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
+    return () => obs.disconnect();
+  }, [artistId]);
+  return (
+    <div style={{
+      display: "flex", gap: 8, overflowX: "auto", overflowY: "hidden",
+      marginBottom: 8, marginLeft: -20, marginRight: -20,
+      paddingLeft: 20, paddingRight: 20,
+      scrollbarWidth: "none",
+    }}>
+      {sections.map(c => {
+        const on = activeChip === c.id;
+        return (
+          <button
+            key={c.id}
+            className="duo-chip" aria-pressed={on}
+            onClick={() => {
+              document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+            }}
+          ><span>{c.label}</span></button>
+        );
+      })}
+    </div>
+  );
+}
+
+// The lookup sits in its own component: the screen's hooks may not come after
+// an early return, or an artist dropping out of the lineup while the page is
+// open changes the hook count and React crashes.
 function ArtistScreen({ state, setState }) {
   const a = ARTISTS.find(ar => ar.id === state.artist);
-  if (!a) return null;
+  return a ? <_ArtistScreenBody a={a} state={state} setState={setState} /> : null;
+}
+function _ArtistScreenBody({ a, state, setState }) {
   // stage is null when a lineup is published before stage assignments
   // (Escape Halloween 2026, III Points 2026). See UNPLACED_STAGE in data.jsx.
   const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
@@ -1092,7 +1167,8 @@ function ArtistScreen({ state, setState }) {
   const handleNote = (text) => {
     setNote(text);
     const notes = _getArtistNotes();
-    if (text.trim()) notes[a.id] = text; else delete notes[a.id];
+    if (text.trim()) { notes[a.id] = text; window.sbMarkSaved?.("note:" + a.id); }
+    else { delete notes[a.id]; window.sbMarkRemoved?.("note:" + a.id); }
     try { localStorage.setItem(ARTIST_NOTES_KEY, JSON.stringify(notes)); } catch {}
     // Notes are the other hand-written store, and they had no sync trigger of
     // their own: app.jsx's auto-push only re-runs when the SAVED LIST changes,
@@ -1126,6 +1202,19 @@ function ArtistScreen({ state, setState }) {
   // sources (lane ruling 2026-09-24, on their terms), and api.deezer.com sends
   // no access-control-allow-origin (measured 2026-09-05; removed in v254).
   const heroPhoto = heroPhotoMachine.url;
+  // The header's own shape, so the photo can be aimed at the face in it.
+  const heroBgRef = React.useRef(null);
+  const [heroAspect, setHeroAspect] = React.useState(0);
+  React.useLayoutEffect(() => {
+    const el = heroBgRef.current;
+    if (!el || !heroCacheRec?.face) return;
+    const read = () => { if (el.offsetHeight) setHeroAspect(Math.round(el.offsetWidth / el.offsetHeight * 100) / 100); };
+    read();
+    if (typeof ResizeObserver === "undefined") return;
+    const ro = new ResizeObserver(read);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [heroCacheRec, heroPhoto]);
   const heroSource = heroPhoto ? heroPhotoMachine.source : null;
   const [slError,   setSlError]   = React.useState(false);
   const [ytError,   setYtError]   = React.useState(false);
@@ -1199,13 +1288,13 @@ function ArtistScreen({ state, setState }) {
     // The hero machine must not wait in loading: no token means no lookup
     // could be made (none); a failed request below is offline.
     if (!token) { if (!heroCacheRec) heroPhotoMachine.noLookup(); return; }
-    fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(lookupName)}&type=artist&limit=10`, {
+    fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
       headers: { Authorization: "Bearer " + token }, signal: ctrl.signal,
     }).then(r => r.ok ? r.json() : null).then(async d => {
       const items = d?.artists?.items || [];
       // Exact name only (chrome.jsx): a near name is another act's face.
       const match = (typeof _spotifyExactArtist === "function"
-        ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, activeName)
+        ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName))
         : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
       if (!match) { if (!heroCacheRec) heroPhotoMachine.report(null); return; }
       // Photo
@@ -1372,10 +1461,9 @@ function ArtistScreen({ state, setState }) {
           {/* The time joins only when there is one: fmt12("") is an em dash, and
               "DAY TBA · —" reads as a time that exists. One text node, so the
               gate can assert the exact string. */}
-          {/* A provisional act (lineup out, schedule not) carries day: 1 as a
-              placeholder, so it reads DAY TBA, not DAY 1. */}
+          {/* The day the festival announced, or DAY TBA (announcedDay). */}
           <span data-artist-day-pill data-artist-hero-label="day">
-            {[a.day != null && !a.provisional ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · ")}
+            {[announcedDay(a) ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · ")}
           </span>
         </Pill>
         <ShareArtistButton artist={a} backed={backed} />
@@ -1422,13 +1510,13 @@ function ArtistScreen({ state, setState }) {
           down (fitWords, chrome.jsx) instead of clipping; "UNDERWORLD" at 40px
           ran past the 320 hero. */}
       <div className="serif" data-fit-words data-fit-min="28" data-artist-hero-name data-artist-hero-label="name" style={{
-        fontSize: isB2B ? 32 : 40, fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.05em",
+        fontSize: a.name.length > 40 ? 30 : isB2B ? 34 : a.name.length > 24 ? 40 : 52, fontWeight: 600, lineHeight: 1, letterSpacing: "-0.05em",
       }}>{a.name}</div>
     </>
   );
 
   return (
-    <Screen bg="var(--paper)" scope="artist">
+    <ScreenFrame bg="var(--paper)" scope="artist">
       <ScrollBody ref={scrollBodyRef} onScroll={(e) => {
         const y = e.currentTarget.scrollTop;
         setHeroParallax(Math.min(60, y * 0.3));
@@ -1468,11 +1556,15 @@ function ArtistScreen({ state, setState }) {
         </div>
       ) : (
       <div className="media-scope" data-artist-hero={heroPhoto ? "photo" : "gradient"} data-photo-status={heroPhotoMachine.status} style={{
-        height: 300, position: "relative",
+        // The name is in flow, below the 76px the controls take: a very long
+        // billing makes the hero taller instead of running under them.
+        minHeight: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300, position: "relative",
+        boxSizing: "border-box", paddingTop: 84,
+        display: "flex", flexDirection: "column", justifyContent: "flex-end",
         overflow: "hidden",
         color: "var(--ink)",
       }}>
-        <div style={{
+        <div ref={heroBgRef} style={{
           position: "absolute", inset: 0, top: -30,
           // Longhands only: a `background` shorthand holding var() is wiped
           // when React then sets backgroundSize/Position, so the no-photo
@@ -1481,25 +1573,13 @@ function ArtistScreen({ state, setState }) {
           backgroundColor: "var(--media-ground)",
           backgroundImage: heroPhoto
             ? `url(${heroPhoto})`
-            : `linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
+            : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
           backgroundSize: "cover",
-          backgroundPosition: "center 20%",
+          backgroundPosition: heroPhoto ? (artistHeroPosition(heroCacheRec, heroAspect) || "center 20%") : "82% 60%",
           transform: `translateY(${heroParallax}px)`,
           willChange: "transform",
         }}/>
         {heroPhoto && <ArtistAtmosphere genre={a.genre} stageColor={"var(--signal)"} tier={a.tier} />}
-        {!heroPhoto && (
-          <div style={{
-            position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex: 1,
-          }}>
-            <div style={{
-              position: "absolute", top: "30%", left: "50%", transform: "translate(-50%, -50%)",
-              width: 180, height: 180, borderRadius: "50%",
-              background: `radial-gradient(circle, rgba(var(--signal-rgb),0.19), transparent 70%)`,
-              animation: "vfx-pulse 4s ease-in-out infinite",
-            }}/>
-          </div>
-        )}
         {a.tier === 3 && heroPhoto && <PyroStarburst color={"var(--signal)"} />}
         <div style={{
           position: "absolute", inset: 0, zIndex: 2,
@@ -1520,20 +1600,10 @@ function ArtistScreen({ state, setState }) {
             improve legibility by darkening the scrim dimmed the text by the
             same amount — proven by painting the scrim solid green and
             watching the name go green with it. */}
-        <div style={{ position: "absolute", bottom: 16, left: 18, right: 18, zIndex: 3 }}>
+        <div style={{ position: "relative", padding: "0 18px 16px", minWidth: 0, zIndex: 3 }}>
           {heroNameInner(true)}
         </div>
       </div>
-      )}
-
-      {/* Licensed photo credit, a caption directly under the photo it
-          credits: label type (11px floor) in --text-3, links underlined in
-          the same colour. The author links to the source page, the license
-          name to its deed; "Cropped" is the change notice. One line at 320:
-          the ledger caps author length (scripts/lib/artist-photo-ledger.mjs). */}
-      {heroCacheRec && artistPhotoCredit(heroCacheRec) && (
-        <PhotoCredit data-artist-photo-credit="1" style={{ padding: "8px 18px 0", whiteSpace: "nowrap" }}
-          credit={artistPhotoCredit(heroCacheRec)} />
       )}
 
       {/* B2B artist tabs — one per individual artist */}
@@ -1555,9 +1625,6 @@ function ArtistScreen({ state, setState }) {
       )}
 
       <div style={{ padding: "18px 20px 24px" }}>
-        {/* The career arc opens the body (B6 spec §4): this act's history on
-            festival lineups, from the career slice (artists.jsx). */}
-        {typeof ArtistCareer === "function" && <ArtistCareer part="arc" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
         {/* Stage & time: the board's set card. Lifted while the set is on,
             with minutes left and progress (Today's math); otherwise the day
             and the clock. A billed act no official schedule has placed
@@ -1565,7 +1632,10 @@ function ArtistScreen({ state, setState }) {
             rather than look up a day that does not exist and crash. */}
         {(() => {
           const live = typeof isSetLive === "function" && isSetLive(a);
-          const dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || { label: `DAY ${a.day}` }).label;
+          const day = announcedDay(a);
+          const dayLabel = day && day.label;
+          // With no stage to name, the day is the card's headline ("Sunday").
+          const dayName = day && (FESTIVAL_CONFIG.dayDates?.[a.day]?.name || day.label);
           let minsLeft = null, pct = 0;
           if (live && a.start && a.end && typeof festivalNightDate === "function") {
             try {
@@ -1581,7 +1651,7 @@ function ArtistScreen({ state, setState }) {
           // time read "Day TBA", "Stage TBA" and "DAY + SET TIME NOT PUBLISHED"
           // on one card, and offered "On map" with no stage to show.
           const placed = !!stage.id;
-          const noDay = a.day == null || !!a.provisional;   // a provisional day is a lineup bucket, not a published day
+          const noDay = !day;
           const missing = noDay || !a.start
             ? (noDay ? (placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED")
               : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : (placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED"))
@@ -1590,12 +1660,12 @@ function ArtistScreen({ state, setState }) {
             <div data-artist-set-card className={`duo-card${live ? " duo-lift" : ""}`} style={{ padding: "14px 16px", marginBottom: 16 }}>
               <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", columnGap: 12, rowGap: 4, flexWrap: "wrap" }}>
                 {live ? <span style={{ whiteSpace: "nowrap" }}><DuoLive>{`Live now${dayLabel ? ` · ${dayLabel}` : ""}`}</DuoLive></span>
-                  : dayLabel ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
+                  : dayLabel && placed ? <span className="duo-label duo-ink3">{dayLabel}</span> : null}
                 {minsLeft != null && <span className="duo-data-s duo-ink3" style={{ whiteSpace: "nowrap" }}>{minsLeft} MIN LEFT</span>}
               </div>
               {placed
                 ? <div className="duo-headline" style={{ marginTop: live || dayLabel ? 8 : 0 }}>{stage.name}</div>
-                : !dayLabel && !live && <div className="duo-headline">Not on the schedule yet</div>}
+                : !live && <div className="duo-headline">{dayName || "Not on the schedule yet"}</div>}
               {a.day != null && a.start && <div className="duo-clock" style={{ fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)", marginTop: 6 }}>{fmt12(a.start)}<span className="duo-ink3" style={{ fontSize: "0.65em" }}> → </span>{fmt12(a.end)}</div>}
               {missing && <div data-artist-set-missing className="duo-data-s duo-ink2" style={{ marginTop: 6 }}>{missing}</div>}
               {live && <div className="duo-track" style={{ marginTop: 12 }}><b style={{ width: `${pct}%` }} /></div>}
@@ -1623,7 +1693,15 @@ function ArtistScreen({ state, setState }) {
             .sort((x, y) => toNightMin(x.start) - toNightMin(y.start));
           const i = night.findIndex(x => x.id === a.id);
           if (i < 0 || night.length < 2) return null;
-          const rows = [night[i - 1] && [night[i - 1], "Before"], [a, "This set"], night[i + 1] && [night[i + 1], "After"]].filter(Boolean);
+          // A shared slot has a row per act: its partners are this set, and a
+          // neighbouring slot names everyone in it.
+          const slot = (x) => x ? night.filter(y => y.id === x.id || sameSet(y, x)) : [];
+          const mine = slot(a);
+          const rows = [
+            ...slot(night.slice(0, i).reverse().find(x => !mine.includes(x))).map(x => [x, "Before"]),
+            [a, "This set"], ...mine.filter(x => x.id !== a.id).map(x => [x, "Same set"]),
+            ...slot(night.slice(i + 1).find(x => !mine.includes(x))).map(x => [x, "After"]),
+          ];
           const open = (id) => (window._pushNav || ((x) => setState({ ...state, ...x })))({ artist: id });
           return (
             <section data-artist-stage-night style={{ marginBottom: 20 }}>
@@ -1647,6 +1725,9 @@ function ArtistScreen({ state, setState }) {
           );
         })()}
 
+        {/* The career follows the set itself (when and where they play is what a
+            fan opens this page for): this act's history on festival lineups, from the career slice (artists.jsx). */}
+        {typeof ArtistCareer === "function" && <ArtistCareer part="arc" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
         {/* The rest of the career: coming up, year by year, partners, shared lineups. */}
         {typeof ArtistCareer === "function" && <ArtistCareer part="detail" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
 
@@ -1691,38 +1772,7 @@ function ArtistScreen({ state, setState }) {
             { id: "artist-section-upcoming",   label: "Upcoming" },
           ].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName))
            .filter(s => s.id !== "artist-section-upcoming" || (TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0)));
-          const [activeChip, setActiveChip] = React.useState(sections[0].id);
-          React.useEffect(() => {
-            if (!window.IntersectionObserver) return;
-            const obs = new IntersectionObserver((entries) => {
-              for (const e of entries) {
-                if (e.isIntersecting) { setActiveChip(e.target.id); break; }
-              }
-            }, { rootMargin: "-40% 0px -50% 0px", threshold: 0 });
-            sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
-            return () => obs.disconnect();
-          }, [a.id]);
-          return (
-            <div style={{
-              display: "flex", gap: 8, overflowX: "auto", overflowY: "hidden",
-              marginBottom: 8, marginLeft: -20, marginRight: -20,
-              paddingLeft: 20, paddingRight: 20,
-              scrollbarWidth: "none",
-            }}>
-              {sections.map(c => {
-                const on = activeChip === c.id;
-                return (
-                  <button
-                    key={c.id}
-                    className="duo-chip" aria-pressed={on}
-                    onClick={() => {
-                      document.getElementById(c.id)?.scrollIntoView({ behavior: "smooth", block: "start" });
-                    }}
-                  ><span>{c.label}</span></button>
-                );
-              })}
-            </div>
-          );
+          return <_ArtistSectionChips sections={sections} artistId={a.id} />;
         })()}
 
         {/* Bio — moved above the stage card so it sits in the initial
@@ -1802,7 +1852,7 @@ function ArtistScreen({ state, setState }) {
                   <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                     <span style={{ fontSize: 14 }}>♫</span>
                     <span className="mono" style={{ fontSize: 9, letterSpacing: 1.6, fontWeight: 700, color: "var(--signal-ink)" }}>
-                      WHAT THEY PLAYED AT {(FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.brand || "EDC").toUpperCase()}
+                      WHAT THEY PLAYED AT {(FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name).toUpperCase()}
                     </span>
                   </div>
                   <span className="mono" style={{ fontSize: 8, letterSpacing: 1, color: "var(--text-3)" }}>
@@ -2336,7 +2386,7 @@ function ArtistScreen({ state, setState }) {
 
                 {/* Ticket link (affiliate-wrapped only when TM_AFFILIATE_BASE is set) */}
                 {ev.url && (
-                  <a href={tmAffiliateUrl(ev.url, "artist_shows")} target="_blank"
+                  <a href={tmAffiliateUrl(ev.url, "artist_shows")} target="_blank" data-plk-ticket="ticketmaster"
                     rel={tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer"} style={{
                     flexShrink: 0,
                     fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
@@ -2392,7 +2442,7 @@ function ArtistScreen({ state, setState }) {
               <div data-setlists-empty={slError ? "error" : "none"} className="duo-body-s duo-ink2" style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: "6px 12px", lineHeight: 1.45 }}>
                 <span>{slError ? "Setlists didn't load." : "No setlists documented yet."}</span>
                 {slError && (
-                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} style={{
+                  <button onClick={() => { setSlError(false); setSetlists(undefined); fetchSetlists(lookupName).then(setSetlists).catch(() => { setSetlists([]); setSlError(true); }); }} className="hit" style={{
                     minHeight: 32, padding: "0 12px", borderRadius: 999,
                     background: "var(--s3)", border: "none",
                     color: "var(--ink)", fontSize: 13, fontWeight: 600, fontFamily: "inherit",
@@ -2571,6 +2621,7 @@ function ArtistScreen({ state, setState }) {
           </div>
         </div>}
 
+        <PhotoCreditLink artist={activeName} />
       </div>
       </ScrollBody>
 
@@ -2609,7 +2660,7 @@ function ArtistScreen({ state, setState }) {
           </svg>
         </button>
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }
 

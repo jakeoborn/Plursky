@@ -8,6 +8,10 @@
 // Reads <cache>/unofficial/<id>/source.json and source.txt. source.json:
 //   { kind, url, title, fetchedAt, fetchedVia, scope: "full"|"partial",
 //     format: "clashfinder" | "rows", publisher?, published?, note? }
+// A schedule graphic (kind schedule_graphic) is read twice: source.txt and
+// read2.txt hold the two readings, rows.tsv the rows they agree on
+// (unofficial.mjs, graphicReadsAgree); source.json adds image, reads and,
+// when any slot is missing, heldOut.
 // format "clashfinder" parses the line-up view (clashfinder.com/m/<event>/):
 // each day heading must name one of the edition's dates; each act is billed
 // on its day and stage, never with its time. format "rows" reads rows.tsv
@@ -45,7 +49,7 @@ import { fileURLToPath } from "node:url";
 import { EDITIONS, setDropReason, assertPublicationExclusions } from "./editions.mjs";
 import { sha256 } from "./wayback.mjs";
 import { censusRow, CENSUS } from "./extract-creamfields.mjs";
-import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
+import { METHOD, SCHEDULE_METHOD, UNOFFICIAL_METHODS, SCHEDULE_KINDS, SCHEDULE_ONLY_KINDS, graphicReadRows, graphicReadsAgree, readSource, hostOf, billedIn, sourceProblems, parseClashfinder, clashfinderDay, clashfinderTimes, localHHMM, censusRun } from "./unofficial.mjs";
 import { slug } from "./lib.mjs";
 import { parseDates, expandDays } from "./build-scan-calendar.mjs";
 
@@ -112,7 +116,14 @@ export function extract(id) {
   // `dates` below is the whole run: source day numbers count over it.
   const dates = run;
   const cancelled = cancelledDays(id, ed, run);
-  const ran = run.filter(d => !cancelled.some(c => c.date === d));
+  // A day the festival never opened on (Summerfest's Monday off) is not a
+  // festival day: closedDays names it, with why.
+  const closed = (ed.closedDays || []).map(c => {
+    if (!run.includes(c.date) || c.date === run[0] || c.date === run.at(-1)) throw new Error(`${id}: closed day ${c.date} is not inside the census run`);
+    if (!c.why) throw new Error(`${id}: closed day ${c.date} has no why`);
+    return { date: c.date, why: c.why };
+  });
+  const ran = run.filter(d => !cancelled.some(c => c.date === d) && !closed.some(c => c.date === d));
   // The registry's dates: the days that ran, less at most an empty first and
   // an empty last day (checked against the rows below).
   const kept = ed.dates.map(([d]) => d);
@@ -126,11 +137,20 @@ export function extract(id) {
   const source = { kind: meta.kind, site: hostOf(meta.url), url: meta.url, title: meta.title, ...(meta.publisher && { publisher: meta.publisher }),
     ...(meta.published && { published: meta.published }), ...(timed && meta.editDate && { edited: meta.editDate }), fetchedAt: meta.fetchedAt, fetchedVia: meta.fetchedVia, scope: meta.scope,
     sha256: sha256(Buffer.from(text, "utf8")), bytes: Buffer.byteLength(text, "utf8") };
+  // A schedule graphic (unofficial.mjs) keeps its picture, both readings and
+  // the sentence that names any slot held out.
+  const read2File = join(dir, "read2.txt");
+  const read2 = meta.kind === "schedule_graphic" && existsSync(read2File) ? readFileSync(read2File, "utf8") : null;
+  if (meta.kind === "schedule_graphic") Object.assign(source, { ...(meta.images ? { images: meta.images } : { image: meta.image }), reads: meta.reads,
+    ...(read2 != null && { read2Sha256: sha256(Buffer.from(read2, "utf8")) }), ...(meta.heldOut && { heldOut: meta.heldOut }) });
   const bad = sourceProblems(source, id);
+  if (meta.kind === "schedule_graphic" && read2 == null) bad.push(`${id}: a schedule graphic needs its second reading, ${read2File}`);
+  if (meta.kind === "schedule_graphic" && meta.format !== "rows") bad.push(`${id}: a schedule graphic is listed as rows`);
   // A timetable that misses stages or days the festival had would claim a
   // complete schedule it does not have.
   if (timed && source.scope !== "full") bad.push(`${id}: a ${source.scope} timetable cannot make a schedule; keep its lineup`);
   if (!timed && source.kind === "festival_site") bad.push(`${id}: the festival's own site is read for a lineup from its archived captures, not as an unofficial source`);
+  if (!timed && source.kind === "schedule_graphic") bad.push(`${id}: a schedule graphic is read for its set times; its lineup comes from a lineup source`);
   if (timed && !SCHEDULE_KINDS.includes(source.kind)) bad.push(`${id}: a ${source.kind} source is not trusted for set times (${SCHEDULE_KINDS.join(", ")} only)`);
   // A festival held over two weekends may keep each weekend on its own
   // Clashfinder page (tml2025w1, tml2025w2). source.json's `parts` names a
@@ -310,6 +330,13 @@ export function extract(id) {
       if (r.stage && !stageOrder.includes(r.stage)) stageOrder.push(r.stage);
     }
     printed = { days: meta.days || null };
+    if (meta.kind === "schedule_graphic") {
+      // Only the rows both readings give are kept (unofficial.mjs).
+      const agree = graphicReadsAgree(graphicReadRows(text), graphicReadRows(read2), readSheet(file));
+      if (agree.problems.length) throw new Error(agree.problems.map(x => `${id}: ${x}`).join("\n"));
+      if (agree.heldOut.length && !meta.heldOut) throw new Error(`${id}: the readings disagree on ${agree.heldOut.length} row(s), so source.json needs heldOut, the sentence that says which slots are missing`);
+      printed.heldOutRows = agree.heldOut;
+    }
     if (!ed.undated) everyDay(id, rows, dates, cancelled, kept);
     if (ed.undated && rows.some(r => r.day !== "")) throw new Error(`${id}: undated, but a row carries a day`);
   } else throw new Error(`${id}: unknown source format "${meta.format}"`);
@@ -381,7 +408,8 @@ export function extract(id) {
   // lineup's name, when the printing is exactly the first letter of each of
   // that name's words. A timetable sorted by name may print a "The" band
   // library-style ("Funk Hunters, The"); that printing is read under the
-  // lineup's "The Funk Hunters" too. The ledger lists them.
+  // lineup's "The Funk Hunters" too, and so is one that only adds "DJ" to the
+  // lineup's name ("DJ Anna" for Anna). The ledger lists them.
   const billingSpellings = ed.billingSpellings || {};
   if (Object.keys(billingSpellings).length) {
     const lf = join(ROOT, "data", "historical", "sheets", `${id}.lineup.tsv`);
@@ -394,7 +422,8 @@ export function extract(id) {
       if (lineup.has(from) || slug(from) === slug(to)) throw new Error(`${id}: billing spelling "${from}" is not a misspelling of "${to}"`);
       const initials = to.split(/[^\p{L}\p{N}]+/u).filter(Boolean).map(w => w[0]).join("").toLowerCase();
       const inverted = /^The \S/.test(to) && from === `${to.slice(4)}, The`;
-      if (editDistance(slug(from), slug(to)) > 2 && !inverted && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
+      const djPrefix = from === `DJ ${to}`;
+      if (editDistance(slug(from), slug(to)) > 2 && !inverted && !djPrefix && !(/^[\p{Lu}\p{N}]{2,}$/u.test(from) && from.toLowerCase() === initials)) throw new Error(`${id}: billing spelling "${from}" is more than two letters from "${to}", and not its initials`);
     }
     for (const r of rows) if (billingSpellings[r.artist]) r.artist = billingSpellings[r.artist];
   }
@@ -413,7 +442,7 @@ export function extract(id) {
   }
   rows = rows.filter(r => r.day === "" || !cancelled.some(c => c.date === run[r.day - 1]))
     .map(r => r.day === "" ? r : { ...r, day: kept.indexOf(run[r.day - 1]) + 1 });
-  const emptyDays = ed.undated ? [] : run.filter(d => !kept.includes(d) && !cancelled.some(c => c.date === d));
+  const emptyDays = ed.undated ? [] : run.filter(d => !kept.includes(d) && !cancelled.some(c => c.date === d) && !closed.some(c => c.date === d));
   // One row per billing, day and stage, in source order.
   const seen = new Set();
   rows = rows.filter(r => { const k = `${r.day}|${r.stage}|${timed ? r.start + "|" : ""}${r.artist}`; return !seen.has(k) && seen.add(k); });
@@ -439,14 +468,16 @@ export function extract(id) {
     let lineup = null;
     if (existsSync(snap)) {
       const l = JSON.parse(readFileSync(snap, "utf8"));
-      if (l.method === METHOD) lineup = { source: l.source, dates: l.datesFrom?.dates, emptyDays: l.emptyDays || [], cancelled: (l.cancelledDays || []).map(c => c.date) };
+      if (l.method === METHOD) lineup = { source: l.source, dates: l.datesFrom?.dates, emptyDays: [...(l.emptyDays || []), ...(l.closedDays || []).map(c => c.date)], cancelled: (l.cancelledDays || []).map(c => c.date) };
       // The festival's own lineup page, as the Wayback Machine archived it
       // (an official lineup edition moved to a fan timetable): its capture is
       // the lineup source, over the edition's own dates.
       else if (l.method === "official_lineup_html" && /^https:\/\/web\.archive\.org\/web\/\d{14}\//.test(l.archivedUrl || "") && l.official) {
         const site = hostOf(l.official).replace(/^www\./, ""), at = String(l.chosen || "");
         lineup = { source: { kind: "festival_site", site, url: l.archivedUrl, title: l.title || site, publisher: site, archivedAt: `${at.slice(0, 4)}-${at.slice(4, 6)}-${at.slice(6, 8)}`, fetchedVia: "wayback", scope: "full", sha256: l.sha256 },
-          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [] };
+          dates: l.datesFrom?.dates || `${ed.dates[0][0]}..${ed.dates.at(-1)[0]}`, emptyDays: [], cancelled: [],
+          // A row the lineup's own extraction dropped (an unnamed contest slot) stays dropped.
+          dropped: (l.dropped || []).map(d => ({ billing: d.billing, day: d.day, category: d.category })) };
       } else throw new Error(`${id}: ${snap} is not a lineup ledger`);
     }
     else if (existsSync(prior)) lineup = JSON.parse(readFileSync(prior, "utf8")).billedWithoutTime?.lineup || null;
@@ -476,6 +507,14 @@ export function extract(id) {
       if (!lineRows.some(r => r.artist === l)) throw new Error(`${id}: sameAs "${l}" is not on the lineup sheet`);
       if (!rows.some(r => r.artist === t)) throw new Error(`${id}: sameAs "${l}" names "${t}", which the timetable does not keep`);
     }
+    // An act whose lineup stage is one the timetable prints keeps that stage,
+    // with no time: the registry's stages maps the lineup's name for it to
+    // the timetable's. Any other act is under "No set time found".
+    const stageMap = ed.billedWithoutTime.stages || {};
+    for (const [l, t] of Object.entries(stageMap)) {
+      if (!lineRows.some(r => r.stage === l)) throw new Error(`${id}: billedWithoutTime stage "${l}" is not on the lineup sheet`);
+      if (!stageOrder.includes(t)) throw new Error(`${id}: billedWithoutTime stage "${l}" names "${t}", which the timetable does not print`);
+    }
     const kept_ = index(rows), gone_ = index(excluded.map(x => ({ artist: x.billing })));
     const near = (a, b) => {
       if (Math.abs(a.length - b.length) > 1 || Math.min(a.length, b.length) < 8) return false;
@@ -496,6 +535,8 @@ export function extract(id) {
     for (const r of lineRows) {
       if (isTimed(r.artist) || seenAct.has(`${fold(r.artist)}|${r.day}`)) continue;
       if (exBillings.has(r.artist)) { notPlaced.push({ billing: r.artist, why: "the registry excludes it" }); continue; }
+      const lineupDropped = (lineup.dropped || []).find(d => d.billing === r.artist && String(d.day ?? "") === String(r.day ?? ""));
+      if (lineupDropped) { notPlaced.push({ billing: r.artist, why: `not an act (${lineupDropped.category}, dropped from the lineup too)` }); continue; }
       // A lineup row the edition's drop rules never keep as an act (an
       // unnamed slot, an opening ceremony) is not a billed act either.
       const notAct = setDropReason(id, { day: +r.day || 0, stage: r.stage || "", start: "", artist: r.artist });
@@ -507,7 +548,7 @@ export function extract(id) {
       const day = date ? kept.indexOf(date) + 1 : 0;
       if (!day) { notPlaced.push({ billing: r.artist, why: r.day ? `billed for ${date || `lineup day ${r.day}`}, which the schedule does not keep` : "the lineup prints no day for it" }); continue; }
       seenAct.add(`${fold(r.artist)}|${r.day}`);
-      acts.push({ artist: r.artist, day, stage: "No set time found", start: "", end: "", untimed: true });
+      acts.push({ artist: r.artist, day, stage: stageMap[r.stage] || "No set time found", start: "", end: "", untimed: true });
     }
     // Every act the lineup billed stays on the record: one this cannot place
     // on a kept day (no lineup day, or a day the timetable does not keep)
@@ -516,9 +557,9 @@ export function extract(id) {
     if (lost.length) throw new Error(`${id}: billedWithoutTime cannot place ${lost.length} billed act(s): ${lost.map(x => `${x.billing} (${x.why})`).join("; ")}`);
     if (!acts.length) throw new Error(`${id}: billedWithoutTime is set but the timetable already holds every billed act; remove it`);
     rows.push(...acts);
-    if (acts.length && !stageOrder.includes("No set time found")) stageOrder.push("No set time found");
-    billed = { why: ed.billedWithoutTime.why, ...(Object.keys(sameAs).length && { sameAs }), lineup: { source: lineup.source, dates: lineup.dates, ...(lineup.emptyDays.length && { emptyDays: lineup.emptyDays }), ...(lineup.cancelled.length && { cancelled: lineup.cancelled }), sheetSha256: sheetSha },
-      acts: acts.map(a => ({ billing: a.artist, day: a.day })), ...(notPlaced.length && { notPlaced }) };
+    if (acts.some(a => a.stage === "No set time found") && !stageOrder.includes("No set time found")) stageOrder.push("No set time found");
+    billed = { why: ed.billedWithoutTime.why, ...(Object.keys(sameAs).length && { sameAs }), ...(Object.keys(stageMap).length && { stages: stageMap }), lineup: { source: lineup.source, dates: lineup.dates, ...(lineup.emptyDays.length && { emptyDays: lineup.emptyDays }), ...(lineup.cancelled.length && { cancelled: lineup.cancelled }), sheetSha256: sheetSha },
+      acts: acts.map(a => ({ billing: a.artist, day: a.day, ...(a.stage !== "No set time found" && { stage: a.stage }) })), ...(notPlaced.length && { notPlaced }) };
   }
 
   const ledger = { id, method: ed.method, format: meta.format, source, printed,
@@ -526,6 +567,7 @@ export function extract(id) {
     ...(meta.note && { note: meta.note }),
     ...(cancelled.length && { cancelledDays: cancelled }),
     ...(emptyDays.length && { emptyDays }),
+    ...(closed.length && { closedDays: closed }),
     ...(Object.keys(spellings).length && { spellings }),
     ...(Object.keys(billingSpellings).length && { billingSpellings, billingSpellingsWhy: ed.billingSpellingsWhy }),
     ...(Object.keys(stageHosts).length && { stageHosts }),

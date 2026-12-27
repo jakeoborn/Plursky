@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Austin City Limits 2015 Set Times &amp; Lineup · Plursky</title>
-<meta name="description" content="Austin City Limits 2015 set times: 246 sets on 8 stages at Zilker Park, Oct 2–4 &amp; 9–11, 2015. Every day and stage, with Foo Fighters, The Strokes and Florence + The Machine.">
+<title>Austin City Limits (ACL) 2015 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Austin City Limits (ACL) 2015 set times: 246 sets on 8 stages at Zilker Park, Oct 2–4 &amp; 9–11, 2015. Every day and stage, with Foo Fighters, The Strokes and Florence + The Machine.">
 <link rel="canonical" href="https://plursky.com/past/acl-2015/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Austin City Limits 2015 Set Times &amp; Lineup · Plursky">
-<meta property="og:description" content="Austin City Limits 2015 set times: 246 sets on 8 stages at Zilker Park, Oct 2–4 &amp; 9–11, 2015. Every day and stage, with Foo Fighters, The Strokes and Florence + The Machine.">
+<meta property="og:title" content="Austin City Limits (ACL) 2015 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Austin City Limits (ACL) 2015 set times: 246 sets on 8 stages at Zilker Park, Oct 2–4 &amp; 9–11, 2015. Every day and stage, with Foo Fighters, The Strokes and Florence + The Machine.">
 <meta property="og:url" content="https://plursky.com/past/acl-2015/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "Austin City Limits 2015",
     "url": "https://plursky.com/past/acl-2015/",
+    "description": "Austin City Limits (ACL) 2015 set times: 246 sets on 8 stages at Zilker Park, Oct 2–4 & 9–11, 2015. Every day and stage, with Foo Fighters, The Strokes and Florence + The Machine.",
     "startDate": "2015-10-02",
     "endDate": "2015-10-11",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,23 +225,37 @@
   <span class="stamp">Past edition</span>
   <h1>Austin City Limits 2015</h1>
   <p class="meta">Oct 2–4 &amp; 9–11, 2015 · Zilker Park</p>
-  <p class="intro">Austin City Limits 2015 set times and lineup: 246 sets on 8 stages at Zilker Park, Oct 2–4 &amp; 9–11, 2015. The day, stage and time of each set are as the festival's official schedule printed them.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=acl-2015">Open Austin City Limits 2015 in Plursky</a><a class="btn ghost" href="/f/acl-2026/">Austin City Limits 2026</a></div>
+  <p class="intro">Austin City Limits (ACL) 2015 set times and lineup: 246 sets on 8 stages at Zilker Park, Oct 2–4 &amp; 9–11, 2015, with <a href="/artists/foo-fighters/">Foo Fighters</a>, <a href="/artists/the-strokes/">The Strokes</a> and <a href="/artists/florence-the-machine/">Florence + The Machine</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=acl-2015">Open Austin City Limits 2015 in Plursky</a><a class="btn ghost" href="/f/acl-2026/">Austin City Limits 2026</a><a class="btn ghost" href="/first/#add=acl-2015">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Austin City Limits 2015 set times</h2>
     <p class="note">246 sets on 8 stages. All times local (Chicago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Weekend 1 · Friday, October 2</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Honda</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-02T12:15">12:15 – 13:00</time><span><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2015-10-02T12:15">12:15 – 13:00</time><span><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a><span class="also">Also here 2010–2014, 2016–2019, 2022–2026</span></span></li>
       <li><time datetime="2015-10-02T14:00">14:00 – 15:00</time><span><a href="/artists/nate-ruess/">Nate Ruess</a></span></li>
       <li><time datetime="2015-10-02T16:00">16:00 – 17:00</time><span><a href="/artists/leon-bridges/">Leon Bridges</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2015-10-02T18:00">18:00 – 19:00</time><span><a href="/artists/brandon-flowers/">Brandon Flowers</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2015-10-02T20:00">20:00 – 21:30</time><span><a href="/artists/disclosure/">Disclosure</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-02T11:30">11:30 – 12:15</time><span><a href="/artists/in-the-whale/">In The Whale</a></span></li>
       <li><time datetime="2015-10-02T13:00">13:00 – 14:00</time><span><a href="/artists/the-maccabees/">The Maccabees</a></span></li>
@@ -223,7 +263,12 @@
       <li><time datetime="2015-10-02T17:00">17:00 – 18:00</time><span><a href="/artists/run-the-jewels/">Run The Jewels</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-02T19:00">19:00 – 20:00</time><span><a href="/artists/flosstradamus/">Flosstradamus</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Ventures</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-02T11:15">11:15 – 11:45</time><span>Calliope Musicals</span></li>
       <li><time datetime="2015-10-02T12:00">12:00 – 12:40</time><span>Leopold and his Fiction</span></li>
@@ -233,30 +278,50 @@
       <li><time datetime="2015-10-02T17:00">17:00 – 18:00</time><span><a href="/artists/moon-taxi/">MOON TAXI</a></span></li>
       <li><time datetime="2015-10-02T19:00">19:00 – 20:00</time><span><a href="/artists/george-ezra/">George Ezra</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Kiddie Limits</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-02T12:30">12:30 – 12:55</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-10-02T12:30">12:30 – 12:55</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016–2019, 2022–2025</span></span></li>
       <li><time datetime="2015-10-02T13:30">13:30 – 13:55</time><span>Residual Kid</span></li>
       <li><time datetime="2015-10-02T14:30">14:30 – 14:55</time><span>Tim Kubart with Mother Falcon</span></li>
       <li><time datetime="2015-10-02T15:30">15:30 – 16:00</time><span><a href="/artists/justin-roberts-and-the-not-ready-for-naptime-players/">Justin Roberts &amp; the Not Ready for Naptime Players</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tito's Handmade Vodka</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-02T11:15">11:15 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a><span class="also">Also here 2011, 2014, 2017, 2018, 2019, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2015-10-02T11:15">11:15 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a><span class="also">Also here 2011, 2014, 2017–2019, 2022–2024</span></span></li>
       <li><time datetime="2015-10-02T12:15">12:15 – 13:00</time><span>BLESSED</span></li>
       <li><time datetime="2015-10-02T13:15">13:15 – 14:00</time><span>A Tribute to Andrae Crouch</span></li>
       <li><time datetime="2015-10-02T14:15">14:15 – 15:00</time><span><a href="/artists/con-brio/">Con Brio</a></span></li>
       <li><time datetime="2015-10-02T16:00">16:00 – 17:00</time><span><a href="/artists/rey-pila/">Rey Pila</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2015-10-02T18:00">18:00 – 19:00</time><span>Rhiannon Giddens</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-02T12:15">12:15 – 13:00</time><span>American Aquarium</span></li>
       <li><time datetime="2015-10-02T14:00">14:00 – 15:00</time><span><a href="/artists/jessica-hernandez-and-the-deltas/">Jessica Hernandez &amp; The Deltas</a></span></li>
       <li><time datetime="2015-10-02T16:00">16:00 – 17:00</time><span>Maggie Koerner</span></li>
       <li><time datetime="2015-10-02T18:00">18:00 – 19:00</time><span>Sons of Bill</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HomeAway</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-02T11:30">11:30 – 12:15</time><span>Talk In Tongues</span></li>
       <li><time datetime="2015-10-02T13:00">13:00 – 14:00</time><span><a href="/artists/ruen-brothers/">Ruen Brothers</a></span></li>
@@ -264,7 +329,12 @@
       <li><time datetime="2015-10-02T17:00">17:00 – 18:00</time><span><a href="/artists/brand-new/">Brand New</a></span></li>
       <li><time datetime="2015-10-02T19:00">19:00 – 20:00</time><span><a href="/artists/gary-clark-jr/">Gary Clark Jr.</a><span class="also">Also here 2011, 2012, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Samsung</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-02T12:15">12:15 – 13:00</time><span><a href="/artists/meg-myers/">Meg Myers</a></span></li>
       <li><time datetime="2015-10-02T14:00">14:00 – 15:00</time><span><a href="/artists/royal-blood/">Royal Blood</a><span class="also">Also here 2017</span></span></li>
@@ -272,8 +342,18 @@
       <li><time datetime="2015-10-02T18:00">18:00 – 19:00</time><span><a href="/artists/tame-impala/">Tame Impala</a><span class="also">Also here 2013, 2019</span></span></li>
       <li><time datetime="2015-10-02T20:00">20:00 – 22:00</time><span><a href="/artists/foo-fighters/">Foo Fighters</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Weekend 1 · Saturday, October 3</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Honda</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T12:45">12:45 – 13:30</time><span><a href="/artists/milo-greene/">Milo Greene</a></span></li>
       <li><time datetime="2015-10-03T14:20">14:20 – 15:20</time><span><a href="/artists/father-john-misty/">Father John Misty</a><span class="also">Also here 2012, 2018</span></span></li>
@@ -281,7 +361,12 @@
       <li><time datetime="2015-10-03T18:20">18:20 – 19:20</time><span><a href="/artists/alabama-shakes/">Alabama Shakes</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2015-10-03T20:20">20:20 – 21:30</time><span><a href="/artists/deadmau5/">deadmau5</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T12:00">12:00 – 12:45</time><span><a href="/artists/waters/">Waters</a></span></li>
       <li><time datetime="2015-10-03T13:30">13:30 – 14:20</time><span><a href="/artists/san-fermin/">San Fermin</a></span></li>
@@ -289,7 +374,12 @@
       <li><time datetime="2015-10-03T17:20">17:20 – 18:20</time><span><a href="/artists/walk-the-moon/">WALK THE MOON</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2015-10-03T19:20">19:20 – 20:20</time><span><a href="/artists/tv-on-the-radio/">TV on the Radio</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Ventures</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T11:45">11:45 – 12:15</time><span>The Wind and The Wave</span></li>
       <li><time datetime="2015-10-03T12:30">12:30 – 13:10</time><span>William Clark Green</span></li>
@@ -299,14 +389,24 @@
       <li><time datetime="2015-10-03T17:30">17:30 – 18:30</time><span><a href="/artists/unknown-mortal-orchestra/">Unknown Mortal Orchestra</a></span></li>
       <li><time datetime="2015-10-03T19:30">19:30 – 20:20</time><span>BOOTS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Kiddie Limits</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T13:00">13:00 – 13:25</time><span><a href="/artists/big-don/">Big Don</a><span class="also">Also here 2012, 2017</span></span></li>
       <li><time datetime="2015-10-03T14:00">14:00 – 14:25</time><span>Tim Kubart with Mother Falcon</span></li>
-      <li><time datetime="2015-10-03T15:00">15:00 – 15:25</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-10-03T15:00">15:00 – 15:25</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016–2019, 2023–2025</span></span></li>
       <li><time datetime="2015-10-03T16:00">16:00 – 16:30</time><span>Residual Kid</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tito's Handmade Vodka</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T11:45">11:45 – 12:30</time><span><a href="/artists/wesley-bray-and-the-disciples-of-joy/">Wesley Bray and the Disciples of Joy</a><span class="also">Also here 2010, 2014, 2016, 2018, 2019, 2022, 2023</span></span></li>
       <li><time datetime="2015-10-03T12:45">12:45 – 13:30</time><span><a href="/artists/the-levites/">The Levites</a><span class="also">Also here 2014, 2024</span></span></li>
@@ -315,14 +415,24 @@
       <li><time datetime="2015-10-03T16:30">16:30 – 17:30</time><span>El Tule</span></li>
       <li><time datetime="2015-10-03T18:30">18:30 – 19:30</time><span><a href="/artists/jose-gonzalez/">José González</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T12:45">12:45 – 13:30</time><span>Mikaela Davis</span></li>
       <li><time datetime="2015-10-03T14:30">14:30 – 15:30</time><span>Sol Cat</span></li>
       <li><time datetime="2015-10-03T16:30">16:30 – 17:30</time><span>Koa</span></li>
       <li><time datetime="2015-10-03T18:30">18:30 – 19:30</time><span><a href="/artists/rayland-baxter/">Rayland Baxter</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HomeAway</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T12:00">12:00 – 12:45</time><span>In The Valley Below</span></li>
       <li><time datetime="2015-10-03T13:30">13:30 – 14:30</time><span><a href="/artists/ryn-weaver/">Ryn Weaver</a></span></li>
@@ -330,7 +440,12 @@
       <li><time datetime="2015-10-03T17:30">17:30 – 18:30</time><span><a href="/artists/g-eazy/">G-Eazy</a></span></li>
       <li><time datetime="2015-10-03T19:30">19:30 – 20:30</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Samsung</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-03T12:45">12:45 – 13:30</time><span><a href="/artists/echosmith/">Echosmith</a></span></li>
       <li><time datetime="2015-10-03T14:30">14:30 – 15:30</time><span><a href="/artists/glass-animals/">Glass Animals</a><span class="also">Also here 2017</span></span></li>
@@ -338,8 +453,18 @@
       <li><time datetime="2015-10-03T18:30">18:30 – 19:30</time><span><a href="/artists/a-ap-rocky/">A$AP Rocky</a></span></li>
       <li><time datetime="2015-10-03T20:30">20:30 – 22:00</time><span><a href="/artists/drake/">Drake</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Weekend 1 · Sunday, October 4</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Honda</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T12:45">12:45 – 13:30</time><span><a href="/artists/lion-babe/">Lion Babe</a></span></li>
       <li><time datetime="2015-10-04T14:30">14:30 – 15:30</time><span>BØRNS<span class="also">Also here 2018</span></span></li>
@@ -347,7 +472,12 @@
       <li><time datetime="2015-10-04T18:30">18:30 – 19:30</time><span><a href="/artists/alt-j/">alt-J</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2015-10-04T20:30">20:30 – 21:30</time><span><a href="/artists/the-weeknd/">The Weeknd</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T12:00">12:00 – 12:45</time><span><a href="/artists/waxahatchee/">Waxahatchee</a></span></li>
       <li><time datetime="2015-10-04T13:30">13:30 – 14:30</time><span><a href="/artists/daughter/">Daughter</a></span></li>
@@ -355,7 +485,12 @@
       <li><time datetime="2015-10-04T17:30">17:30 – 18:30</time><span><a href="/artists/chance-the-rapper/">Chance The Rapper</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-04T19:30">19:30 – 20:30</time><span><a href="/artists/nero/">Nero</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Ventures</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T11:45">11:45 – 12:15</time><span>Night Drive</span></li>
       <li><time datetime="2015-10-04T12:30">12:30 – 13:10</time><span>Ume</span></li>
@@ -365,14 +500,24 @@
       <li><time datetime="2015-10-04T17:30">17:30 – 18:30</time><span><a href="/artists/kurt-vile-and-the-violators/">Kurt Vile and The Violators</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2015-10-04T19:30">19:30 – 20:30</time><span>Dwight Yoakam</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Kiddie Limits</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T13:00">13:00 – 13:25</time><span><a href="/artists/big-don/">Big Don</a><span class="also">Also here 2012, 2017</span></span></li>
-      <li><time datetime="2015-10-04T14:00">14:00 – 14:25</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2015-10-04T15:00">15:00 – 15:25</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-10-04T14:00">14:00 – 14:25</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016–2019, 2023–2025</span></span></li>
+      <li><time datetime="2015-10-04T15:00">15:00 – 15:25</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016–2019, 2022–2025</span></span></li>
       <li><time datetime="2015-10-04T16:00">16:00 – 16:30</time><span><a href="/artists/justin-roberts-and-the-not-ready-for-naptime-players/">Justin Roberts &amp; the Not Ready for Naptime Players</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tito's Handmade Vodka</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T11:45">11:45 – 12:30</time><span><a href="/artists/kings-of-harmony-1/">Kings of Harmony +1</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-04T12:45">12:45 – 13:30</time><span><a href="/artists/disciples-of-christ/">Disciples of Christ</a><span class="also">Also here 2011, 2013, 2017, 2019, 2021, 2025</span></span></li>
@@ -381,14 +526,24 @@
       <li><time datetime="2015-10-04T16:30">16:30 – 17:30</time><span><a href="/artists/classixx/">Classixx</a></span></li>
       <li><time datetime="2015-10-04T18:30">18:30 – 19:30</time><span><a href="/artists/griz/">GRiZ</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T12:45">12:45 – 13:30</time><span>Hunter Sharpe</span></li>
       <li><time datetime="2015-10-04T14:30">14:30 – 15:30</time><span><a href="/artists/kehlani/">Kehlani</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2015-10-04T16:30">16:30 – 17:30</time><span><a href="/artists/the-suffers/">The Suffers</a></span></li>
       <li><time datetime="2015-10-04T18:30">18:30 – 19:30</time><span><a href="/artists/muddy-magnolias/">Muddy Magnolias</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HomeAway</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T12:00">12:00 – 12:45</time><span>Boom Forest</span></li>
       <li><time datetime="2015-10-04T13:30">13:30 – 14:30</time><span>Amason</span></li>
@@ -396,7 +551,12 @@
       <li><time datetime="2015-10-04T17:30">17:30 – 18:30</time><span><a href="/artists/vance-joy/">Vance Joy</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-04T19:30">19:30 – 20:30</time><span><a href="/artists/hozier/">Hozier</a><span class="also">Also here 2018, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Samsung</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-04T12:45">12:45 – 13:30</time><span><a href="/artists/jidenna/">Jidenna</a></span></li>
       <li><time datetime="2015-10-04T14:30">14:30 – 15:30</time><span><a href="/artists/lord-huron/">Lord Huron</a></span></li>
@@ -404,16 +564,31 @@
       <li><time datetime="2015-10-04T18:30">18:30 – 19:30</time><span><a href="/artists/of-monsters-and-men/">Of Monsters and Men</a></span></li>
       <li><time datetime="2015-10-04T20:30">20:30 – 22:00</time><span><a href="/artists/the-strokes/">The Strokes</a><span class="also">Also here 2010, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Weekend 2 · Friday, October 9</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Honda</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-09T12:15">12:15 – 13:00</time><span><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2015-10-09T12:15">12:15 – 13:00</time><span><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a><span class="also">Also here 2010–2014, 2016–2019, 2022–2026</span></span></li>
       <li><time datetime="2015-10-09T14:00">14:00 – 15:00</time><span><a href="/artists/nate-ruess/">Nate Ruess</a></span></li>
       <li><time datetime="2015-10-09T16:00">16:00 – 17:00</time><span><a href="/artists/leon-bridges/">Leon Bridges</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2015-10-09T18:00">18:00 – 19:00</time><span><a href="/artists/future/">Future</a></span></li>
       <li><time datetime="2015-10-09T20:00">20:00 – 21:30</time><span><a href="/artists/disclosure/">Disclosure</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-09T11:30">11:30 – 12:15</time><span><a href="/artists/whiskey-myers/">Whiskey Myers</a></span></li>
       <li><time datetime="2015-10-09T13:00">13:00 – 14:00</time><span><a href="/artists/the-maccabees/">The Maccabees</a></span></li>
@@ -421,7 +596,12 @@
       <li><time datetime="2015-10-09T17:00">17:00 – 18:00</time><span><a href="/artists/run-the-jewels/">Run The Jewels</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-09T19:00">19:00 – 20:00</time><span><a href="/artists/flosstradamus/">Flosstradamus</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Ventures</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-09T11:15">11:15 – 11:45</time><span>Tameca Jones</span></li>
       <li><time datetime="2015-10-09T12:00">12:00 – 12:40</time><span>THE NIGHTOWLS</span></li>
@@ -431,30 +611,50 @@
       <li><time datetime="2015-10-09T17:00">17:00 – 18:00</time><span><a href="/artists/moon-taxi/">MOON TAXI</a></span></li>
       <li><time datetime="2015-10-09T19:00">19:00 – 20:00</time><span><a href="/artists/george-ezra/">George Ezra</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Kiddie Limits</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-09T12:30">12:30 – 12:55</time><span><a href="/artists/big-don/">Big Don</a><span class="also">Also here 2012, 2017</span></span></li>
-      <li><time datetime="2015-10-09T13:30">13:30 – 13:55</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-10-09T13:30">13:30 – 13:55</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016–2019, 2023–2025</span></span></li>
       <li><time datetime="2015-10-09T14:30">14:30 – 14:55</time><span><a href="/artists/mister-g/">Mister G</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2015-10-09T15:30">15:30 – 16:00</time><span>EmiSunshine</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tito's Handmade Vodka</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-09T11:15">11:15 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a><span class="also">Also here 2011, 2014, 2017, 2018, 2019, 2022, 2023, 2024</span></span></li>
+      <li><time datetime="2015-10-09T11:15">11:15 – 12:00</time><span><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a><span class="also">Also here 2011, 2014, 2017–2019, 2022–2024</span></span></li>
       <li><time datetime="2015-10-09T12:15">12:15 – 13:00</time><span>BLESSED</span></li>
       <li><time datetime="2015-10-09T13:15">13:15 – 14:00</time><span>A Tribute to Andrae Crouch</span></li>
       <li><time datetime="2015-10-09T14:15">14:15 – 15:00</time><span><a href="/artists/con-brio/">Con Brio</a></span></li>
       <li><time datetime="2015-10-09T16:00">16:00 – 17:00</time><span>El Tule</span></li>
       <li><time datetime="2015-10-09T18:00">18:00 – 19:00</time><span>Rhiannon Giddens</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-09T12:15">12:15 – 13:00</time><span><a href="/artists/the-marcus-king-band/">The Marcus King Band</a></span></li>
       <li><time datetime="2015-10-09T14:00">14:00 – 15:00</time><span><a href="/artists/the-london-souls/">The London Souls</a></span></li>
       <li><time datetime="2015-10-09T16:00">16:00 – 17:00</time><span>Kansas Bible Company</span></li>
       <li><time datetime="2015-10-09T18:00">18:00 – 19:00</time><span>DeRobert &amp; The Half-Truths</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HomeAway</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-09T11:30">11:30 – 12:15</time><span>Avers</span></li>
       <li><time datetime="2015-10-09T13:00">13:00 – 14:00</time><span><a href="/artists/ruen-brothers/">Ruen Brothers</a></span></li>
@@ -462,7 +662,12 @@
       <li><time datetime="2015-10-09T17:00">17:00 – 18:00</time><span><a href="/artists/brand-new/">Brand New</a></span></li>
       <li><time datetime="2015-10-09T19:00">19:00 – 20:00</time><span><a href="/artists/gary-clark-jr/">Gary Clark Jr.</a><span class="also">Also here 2011, 2012, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Samsung</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-09T12:15">12:15 – 13:00</time><span><a href="/artists/meg-myers/">Meg Myers</a></span></li>
       <li><time datetime="2015-10-09T14:00">14:00 – 15:00</time><span><a href="/artists/royal-blood/">Royal Blood</a><span class="also">Also here 2017</span></span></li>
@@ -470,8 +675,18 @@
       <li><time datetime="2015-10-09T18:00">18:00 – 19:00</time><span><a href="/artists/tame-impala/">Tame Impala</a><span class="also">Also here 2013, 2019</span></span></li>
       <li><time datetime="2015-10-09T20:00">20:00 – 22:00</time><span><a href="/artists/foo-fighters/">Foo Fighters</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Weekend 2 · Saturday, October 10</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Honda</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-10T12:45">12:45 – 13:30</time><span><a href="/artists/milo-greene/">Milo Greene</a></span></li>
       <li><time datetime="2015-10-10T14:20">14:20 – 15:20</time><span><a href="/artists/father-john-misty/">Father John Misty</a><span class="also">Also here 2012, 2018</span></span></li>
@@ -479,7 +694,12 @@
       <li><time datetime="2015-10-10T18:20">18:20 – 19:20</time><span><a href="/artists/modest-mouse/">Modest Mouse</a><span class="also">Also here 2021, 2025</span></span></li>
       <li><time datetime="2015-10-10T20:20">20:20 – 21:30</time><span><a href="/artists/deadmau5/">deadmau5</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-10T12:00">12:00 – 12:45</time><span><a href="/artists/fidlar/">FIDLAR</a><span class="also">Also here 2013, 2019</span></span></li>
       <li><time datetime="2015-10-10T13:30">13:30 – 14:20</time><span><a href="/artists/san-fermin/">San Fermin</a></span></li>
@@ -487,7 +707,12 @@
       <li><time datetime="2015-10-10T17:20">17:20 – 18:20</time><span><a href="/artists/walk-the-moon/">WALK THE MOON</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2015-10-10T19:20">19:20 – 20:20</time><span><a href="/artists/tv-on-the-radio/">TV on the Radio</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Ventures</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-10T11:45">11:45 – 12:15</time><span><a href="/artists/riders-against-the-storm/">Riders Against The Storm</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2015-10-10T12:30">12:30 – 13:10</time><span>Bee Caves</span></li>
@@ -497,14 +722,24 @@
       <li><time datetime="2015-10-10T17:30">17:30 – 18:30</time><span><a href="/artists/unknown-mortal-orchestra/">Unknown Mortal Orchestra</a></span></li>
       <li><time datetime="2015-10-10T19:30">19:30 – 20:20</time><span>BOOTS</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Kiddie Limits</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-10T13:00">13:00 – 13:25</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-10-10T13:00">13:00 – 13:25</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016–2019, 2022–2025</span></span></li>
       <li><time datetime="2015-10-10T14:00">14:00 – 14:25</time><span><a href="/artists/mister-g/">Mister G</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2015-10-10T15:00">15:00 – 15:25</time><span>EmiSunshine</span></li>
       <li><time datetime="2015-10-10T16:00">16:00 – 16:30</time><span><a href="/artists/the-pop-ups/">The Pop Ups</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tito's Handmade Vodka</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-10T11:45">11:45 – 12:30</time><span><a href="/artists/wesley-bray-and-the-disciples-of-joy/">Wesley Bray and the Disciples of Joy</a><span class="also">Also here 2010, 2014, 2016, 2018, 2019, 2022, 2023</span></span></li>
       <li><time datetime="2015-10-10T12:45">12:45 – 13:30</time><span><a href="/artists/the-levites/">The Levites</a><span class="also">Also here 2014, 2024</span></span></li>
@@ -513,14 +748,24 @@
       <li><time datetime="2015-10-10T16:30">16:30 – 17:30</time><span>Luis Coronel</span></li>
       <li><time datetime="2015-10-10T18:30">18:30 – 19:30</time><span><a href="/artists/jose-gonzalez/">José González</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-10T12:45">12:45 – 13:30</time><span>Adia Victoria</span></li>
+      <li><time datetime="2015-10-10T12:45">12:45 – 13:30</time><span><a href="/artists/adia-victoria/">Adia Victoria</a></span></li>
       <li><time datetime="2015-10-10T14:30">14:30 – 15:30</time><span>Sugar + The Hi-Lows</span></li>
       <li><time datetime="2015-10-10T16:30">16:30 – 17:30</time><span>Sounds del Mar</span></li>
       <li><time datetime="2015-10-10T18:30">18:30 – 19:30</time><span><a href="/artists/alessia-cara/">Alessia Cara</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HomeAway</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-10T12:00">12:00 – 12:45</time><span><a href="/artists/holychild/">HOLYCHILD</a></span></li>
       <li><time datetime="2015-10-10T13:30">13:30 – 14:30</time><span><a href="/artists/ryn-weaver/">Ryn Weaver</a></span></li>
@@ -528,7 +773,12 @@
       <li><time datetime="2015-10-10T17:30">17:30 – 18:30</time><span><a href="/artists/g-eazy/">G-Eazy</a></span></li>
       <li><time datetime="2015-10-10T19:30">19:30 – 20:30</time><span><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Samsung</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-10T12:45">12:45 – 13:30</time><span><a href="/artists/echosmith/">Echosmith</a></span></li>
       <li><time datetime="2015-10-10T14:30">14:30 – 15:30</time><span><a href="/artists/glass-animals/">Glass Animals</a><span class="also">Also here 2017</span></span></li>
@@ -536,8 +786,18 @@
       <li><time datetime="2015-10-10T18:30">18:30 – 19:30</time><span><a href="/artists/a-ap-rocky/">A$AP Rocky</a></span></li>
       <li><time datetime="2015-10-10T20:30">20:30 – 22:00</time><span><a href="/artists/drake/">Drake</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-6">Weekend 2 · Sunday, October 11</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Honda</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T12:45">12:45 – 13:30</time><span><a href="/artists/lion-babe/">Lion Babe</a></span></li>
       <li><time datetime="2015-10-11T14:30">14:30 – 15:30</time><span>BØRNS<span class="also">Also here 2018</span></span></li>
@@ -545,7 +805,12 @@
       <li><time datetime="2015-10-11T18:30">18:30 – 19:30</time><span><a href="/artists/alt-j/">alt-J</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2015-10-11T20:30">20:30 – 21:30</time><span><a href="/artists/the-weeknd/">The Weeknd</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T12:00">12:00 – 12:45</time><span><a href="/artists/marian-hill/">Marian Hill</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2015-10-11T13:30">13:30 – 14:30</time><span><a href="/artists/daughter/">Daughter</a></span></li>
@@ -553,7 +818,12 @@
       <li><time datetime="2015-10-11T17:30">17:30 – 18:30</time><span><a href="/artists/chance-the-rapper/">Chance The Rapper</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-11T19:30">19:30 – 20:30</time><span><a href="/artists/nero/">Nero</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Ventures</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T11:45">11:45 – 12:15</time><span>Knifight</span></li>
       <li><time datetime="2015-10-11T12:30">12:30 – 13:10</time><span><a href="/artists/the-hunts/">The Hunts</a><span class="also">Also here 2014</span></span></li>
@@ -563,14 +833,24 @@
       <li><time datetime="2015-10-11T17:30">17:30 – 18:30</time><span><a href="/artists/kurt-vile-and-the-violators/">Kurt Vile and The Violators</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2015-10-11T19:30">19:30 – 20:30</time><span>Dwight Yoakam</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Austin Kiddie Limits</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-10-11T13:00">13:00 – 13:25</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2015-10-11T14:00">14:00 – 14:25</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-10-11T13:00">13:00 – 13:25</time><span><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016–2019, 2022–2025</span></span></li>
+      <li><time datetime="2015-10-11T14:00">14:00 – 14:25</time><span><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016–2019, 2023–2025</span></span></li>
       <li><time datetime="2015-10-11T15:00">15:00 – 15:25</time><span><a href="/artists/motown-pete/">Motown Pete</a></span></li>
       <li><time datetime="2015-10-11T16:00">16:00 – 16:30</time><span><a href="/artists/the-pop-ups/">The Pop Ups</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tito's Handmade Vodka</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T11:45">11:45 – 12:30</time><span><a href="/artists/kings-of-harmony-1/">Kings of Harmony +1</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-11T12:45">12:45 – 13:30</time><span><a href="/artists/disciples-of-christ/">Disciples of Christ</a><span class="also">Also here 2011, 2013, 2017, 2019, 2021, 2025</span></span></li>
@@ -579,14 +859,24 @@
       <li><time datetime="2015-10-11T16:30">16:30 – 17:30</time><span><a href="/artists/classixx/">Classixx</a></span></li>
       <li><time datetime="2015-10-11T18:30">18:30 – 19:30</time><span><a href="/artists/griz/">GRiZ</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMI</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T12:45">12:45 – 13:30</time><span>Mandolin Orange</span></li>
       <li><time datetime="2015-10-11T14:30">14:30 – 15:30</time><span>Spirit Family Reunion</span></li>
       <li><time datetime="2015-10-11T16:30">16:30 – 17:30</time><span>Steelism</span></li>
       <li><time datetime="2015-10-11T18:30">18:30 – 19:30</time><span>Lanz Pierce</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HomeAway</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T12:00">12:00 – 12:45</time><span><a href="/artists/beat-connection/">Beat Connection</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2015-10-11T13:30">13:30 – 14:30</time><span>Amason</span></li>
@@ -594,7 +884,12 @@
       <li><time datetime="2015-10-11T17:30">17:30 – 18:30</time><span><a href="/artists/vance-joy/">Vance Joy</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-10-11T19:30">19:30 – 20:30</time><span><a href="/artists/hozier/">Hozier</a><span class="also">Also here 2018, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Samsung</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-10-11T12:45">12:45 – 13:30</time><span><a href="/artists/jidenna/">Jidenna</a></span></li>
       <li><time datetime="2015-10-11T14:30">14:30 – 15:30</time><span><a href="/artists/lord-huron/">Lord Huron</a></span></li>
@@ -602,6 +897,8 @@
       <li><time datetime="2015-10-11T18:30">18:30 – 19:30</time><span><a href="/artists/of-monsters-and-men/">Of Monsters and Men</a></span></li>
       <li><time datetime="2015-10-11T20:30">20:30 – 22:00</time><span><a href="/artists/florence-the-machine/">Florence + The Machine</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Austin City Limits 2015 lineup</h2>
@@ -609,7 +906,7 @@
     <ul class="acts">
       <li>A Tribute to Andrae Crouch</li>
       <li><a href="/artists/a-ap-rocky/">A$AP Rocky</a></li>
-      <li>Adia Victoria</li>
+      <li><a href="/artists/adia-victoria/">Adia Victoria</a></li>
       <li><a href="/artists/alabama-shakes/">Alabama Shakes</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/albert-hammond-jr/">Albert Hammond Jr.</a></li>
       <li><a href="/artists/alessia-cara/">Alessia Cara</a></li>
@@ -617,8 +914,12 @@
       <li><a href="/artists/alt-j/">alt-J</a><span class="also">Also here 2012</span></li>
       <li>Amason</li>
       <li>American Aquarium</li>
-      <li><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a><span class="also">Also here 2010, 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a><span class="also">Also here 2010–2014, 2016–2019, 2022–2026</span></li>
       <li>Avers</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 140 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/bassnectar/">Bassnectar</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/beat-connection/">Beat Connection</a><span class="also">Also here 2014</span></li>
       <li>Bee Caves</li>
@@ -701,7 +1002,7 @@
       <li><a href="/artists/nero/">Nero</a></li>
       <li>Night Drive</li>
       <li><a href="/artists/of-monsters-and-men/">Of Monsters and Men</a></li>
-      <li><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/q-brothers/">Q Brothers</a><span class="also">Also here 2016–2019, 2023–2025</span></li>
       <li><a href="/artists/rayland-baxter/">Rayland Baxter</a></li>
       <li>Residual Kid</li>
       <li><a href="/artists/rey-pila/">Rey Pila</a><span class="also">Also here 2014</span></li>
@@ -712,7 +1013,7 @@
       <li><a href="/artists/run-the-jewels/">Run The Jewels</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/ryn-weaver/">Ryn Weaver</a></li>
       <li><a href="/artists/san-fermin/">San Fermin</a></li>
-      <li><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/school-of-rock/">School of Rock</a><span class="also">Also here 2013, 2014, 2016–2019, 2022–2025</span></li>
       <li><a href="/artists/shakey-graves/">Shakey Graves</a><span class="also">Also here 2013, 2018</span></li>
       <li><a href="/artists/sheppard/">Sheppard</a></li>
       <li>Sol Cat</li>
@@ -728,7 +1029,7 @@
       <li>Talk In Tongues</li>
       <li><a href="/artists/tame-impala/">Tame Impala</a><span class="also">Also here 2013, 2019</span></li>
       <li>Tameca Jones</li>
-      <li><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a><span class="also">Also here 2011, 2014, 2017, 2018, 2019, 2022, 2023, 2024</span></li>
+      <li><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a><span class="also">Also here 2011, 2014, 2017–2019, 2022–2024</span></li>
       <li><a href="/artists/the-decemberists/">The Decemberists</a></li>
       <li>The Eagle Rock Gospel Singers</li>
       <li><a href="/artists/the-hunts/">The Hunts</a><span class="also">Also here 2014</span></li>
@@ -760,16 +1061,17 @@
       <li><a href="/artists/wolf-alice/">Wolf Alice</a></li>
       <li><a href="/artists/years-and-years/">Years &amp; Years</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2015 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Austin City Limits in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a> <span class="note">15 years: 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/school-of-rock/">School of Rock</a> <span class="note">11 years: 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a> <span class="note">9 years: 2011, 2014, 2015, 2017, 2018, 2019, 2022, 2023, 2024</span></li>
-      <li><a href="/artists/q-brothers/">Q Brothers</a> <span class="note">8 years: 2015, 2016, 2017, 2018, 2019, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/wesley-bray-and-the-disciples-of-joy/">Wesley Bray and the Disciples of Joy</a> <span class="note">8 years: 2010, 2014, 2015, 2016, 2018, 2019, 2022, 2023</span></li>
+      <li><a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a> <span class="note">15 years: 2010–2019, 2022–2026</span></li>
+      <li><a href="/artists/school-of-rock/">School of Rock</a> <span class="note">11 years: 2013–2019, 2022–2025</span></li>
+      <li><a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a> <span class="note">9 years: 2011, 2014, 2015, 2017–2019, 2022–2024</span></li>
+      <li><a href="/artists/q-brothers/">Q Brothers</a> <span class="note">8 years: 2015–2019, 2023–2025</span></li>
+      <li><a href="/artists/wesley-bray-and-the-disciples-of-joy/">Wesley Bray and the Disciples of Joy</a> <span class="note">8 years: 2010, 2014–2016, 2018, 2019, 2022, 2023</span></li>
       <li><a href="/artists/disciples-of-christ/">Disciples of Christ</a> <span class="note">7 years: 2011, 2013, 2015, 2017, 2019, 2021, 2025</span></li>
       <li><a href="/artists/gary-clark-jr/">Gary Clark Jr.</a> <span class="note">4 years: 2011, 2012, 2015, 2019</span></li>
       <li><a href="/artists/houndmouth/">Houndmouth</a> <span class="note">4 years: 2013, 2015, 2018, 2026</span></li>
@@ -797,10 +1099,12 @@
       <li><a href="/past/acl-2011/">2011</a></li>
       <li><a href="/past/acl-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>8 of the 152 acts</strong> are on the <a href="/past/acl-2014/">2014 bill</a> too: <a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a>, <a href="/artists/beat-connection/">Beat Connection</a>, <a href="/artists/rey-pila/">Rey Pila</a>, <a href="/artists/school-of-rock/">School of Rock</a>, <a href="/artists/the-barton-hills-choir/">The Barton Hills Choir</a>, <a href="/artists/the-hunts/">The Hunts</a>, <a href="/artists/the-levites/">The Levites</a> and <a href="/artists/wesley-bray-and-the-disciples-of-joy/">Wesley Bray and the Disciples of Joy</a>.</p>
+    <p class="shared"><strong>4 of the 152 acts</strong> are on the <a href="/past/acl-2016/">2016 bill</a> too: <a href="/artists/asleep-at-the-wheel/">Asleep At The Wheel</a>, <a href="/artists/q-brothers/">Q Brothers</a>, <a href="/artists/school-of-rock/">School of Rock</a> and <a href="/artists/wesley-bray-and-the-disciples-of-joy/">Wesley Bray and the Disciples of Joy</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2015-10-26.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20151014040506/http://www.aclfestival.com:80/2015-schedule-weekend-one/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://web.archive.org/web/20151026064649/http://www.aclfestival.com:80/2015-schedule-weekend-two/" rel="nofollow noopener">Archived official page</a></li>
@@ -810,7 +1114,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

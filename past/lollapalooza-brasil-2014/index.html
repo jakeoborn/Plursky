@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "Lollapalooza Brasil 2014",
     "url": "https://plursky.com/past/lollapalooza-brasil-2014/",
+    "description": "Lollapalooza Brasil 2014 set times: 48 sets on 5 stages at Autódromo de Interlagos, Apr 5–6, 2014. Every day and stage, with Nine Inch Nails, Muse and Arcade Fire.",
     "startDate": "2014-04-05",
     "endDate": "2014-04-06",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,22 +225,36 @@
   <span class="stamp">Past edition</span>
   <h1>Lollapalooza Brasil 2014</h1>
   <p class="meta">Apr 5–6, 2014 · Autódromo de Interlagos</p>
-  <p class="intro">Lollapalooza Brasil 2014 set times and lineup: 48 sets on 5 stages at Autódromo de Interlagos, Apr 5–6, 2014. The day, stage and time of each set are from tryhumble.com.</p>
+  <p class="intro">Lollapalooza Brasil 2014 set times and lineup: 48 sets on 5 stages at Autódromo de Interlagos, Apr 5–6, 2014, with <a href="/artists/nine-inch-nails/">Nine Inch Nails</a>, <a href="/artists/muse/">Muse</a> and <a href="/artists/arcade-fire/">Arcade Fire</a>.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=lollapalooza-brasil-2014">Open Lollapalooza Brasil 2014 in Plursky</a><a class="btn ghost" href="/f/lollapalooza-brasil-2027/">Lollapalooza Brasil 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Lollapalooza Brasil 2014 set times</h2>
     <p class="note">48 sets on 5 stages. All times local (Sao Paulo time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, April 5</h3>
+    <span class="n">24 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Chevrolet</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-05T13:10">13:10 – 13:55</time><span><a href="/artists/silva-br/">Silva (BR)</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2014-04-05T15:05">15:05 – 16:05</time><span><a href="/artists/cage-the-elephant/">Cage The Elephant</a><span class="also">Also here 2012, 2017</span></span></li>
       <li><time datetime="2014-04-05T17:15">17:15 – 18:30</time><span><a href="/artists/imagine-dragons/">Imagine Dragons</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2014-04-05T19:55">19:55 – 21:25</time><span><a href="/artists/nine-inch-nails/">Nine Inch Nails</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Interlagos</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-05T12:45">12:45 – 13:30</time><span><a href="/artists/red-oblivion/">Red Oblivion</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2014-04-05T14:00">14:00 – 15:00</time><span>Lucas Santtana</span></li>
@@ -224,11 +264,21 @@
       <li><time datetime="2014-04-05T20:00">20:00 – 21:00</time><span><a href="/artists/nacao-zumbi/">Nação Zumbi</a></span></li>
       <li><time datetime="2014-04-05T21:30">21:30 – 23:00</time><span><a href="/artists/disclosure/">Disclosure</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-05T17:00">17:00 – 18:00</time><span>Coisinha</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-05T12:45">12:45 – 13:45</time><span><a href="/artists/elekfantz/">Elekfantz</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2014-04-05T14:15">14:15 – 15:15</time><span><a href="/artists/digitaria/">Digitaria</a></span></li>
@@ -238,7 +288,12 @@
       <li><time datetime="2014-04-05T19:45">19:45 – 21:00</time><span><a href="/artists/wolfgang-gartner/">Wolfgang Gartner</a></span></li>
       <li><time datetime="2014-04-05T21:30">21:30 – 22:30</time><span><a href="/artists/kid-cudi/">Kid Cudi</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Skol</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-05T12:20">12:20 – 13:05</time><span>Vespas Mandarinas</span></li>
       <li><time datetime="2014-04-05T14:00">14:00 – 15:00</time><span><a href="/artists/capital-cities/">Capital Cities</a></span></li>
@@ -246,29 +301,54 @@
       <li><time datetime="2014-04-05T18:35">18:35 – 19:50</time><span><a href="/artists/phoenix/">Phoenix</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2014-04-05T21:30">21:30 – 23:00</time><span><a href="/artists/muse/">Muse</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, April 6</h3>
+    <span class="n">24 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Chevrolet</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-06T12:40">12:40 – 13:25</time><span><a href="/artists/illya-kuryaki-and-the-valderramas/">Illya Kuryaki &amp; The Valderramas</a></span></li>
       <li><time datetime="2014-04-06T14:20">14:20 – 15:20</time><span><a href="/artists/johnny-marr/">Johnny Marr</a></span></li>
       <li><time datetime="2014-04-06T16:30">16:30 – 17:30</time><span><a href="/artists/vampire-weekend/">Vampire Weekend</a></span></li>
       <li><time datetime="2014-04-06T18:55">18:55 – 20:25</time><span><a href="/artists/soundgarden/">Soundgarden</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Interlagos</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-06T12:15">12:15 – 13:00</time><span>Apanhador Só</span></li>
       <li><time datetime="2014-04-06T13:30">13:30 – 14:15</time><span>Brothers of Brazil</span></li>
-      <li><time datetime="2014-04-06T14:45">14:45 – 15:30</time><span>Selvagens à Procura de Lei<span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2014-04-06T14:45">14:45 – 15:30</time><span><a href="/artists/selvagens-a-procura-de-lei/">Selvagens à Procura de Lei</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2014-04-06T16:00">16:00 – 17:00</time><span><a href="/artists/savages/">Savages</a></span></li>
       <li><time datetime="2014-04-06T17:30">17:30 – 18:30</time><span>AFI</span></li>
       <li><time datetime="2014-04-06T19:00">19:00 – 20:00</time><span><a href="/artists/jake-bugg/">Jake Bugg</a></span></li>
       <li><time datetime="2014-04-06T20:30">20:30 – 22:00</time><span><a href="/artists/new-order/">New Order</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-06T16:00">16:00 – 17:00</time><span>Barbatuques</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Perry's</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-06T12:30">12:30 – 13:15</time><span><a href="/artists/ftampa/">FTampa</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2014-04-06T13:30">13:30 – 14:30</time><span><a href="/artists/gabe/">Gabe</a><span class="also">Also here 2024</span></span></li>
@@ -278,7 +358,12 @@
       <li><time datetime="2014-04-06T19:00">19:00 – 20:15</time><span><a href="/artists/the-bloody-beetroots/">The Bloody Beetroots</a></span></li>
       <li><time datetime="2014-04-06T20:45">20:45 – 22:00</time><span><a href="/artists/axwell/">Axwell</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Skol</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-04-06T11:50">11:50 – 12:35</time><span><a href="/artists/francisca-valenzuela/">Francisca Valenzuela</a></span></li>
       <li><time datetime="2014-04-06T13:30">13:30 – 14:15</time><span>Raimundos</span></li>
@@ -286,6 +371,8 @@
       <li><time datetime="2014-04-06T17:35">17:35 – 18:50</time><span><a href="/artists/pixies/">Pixies</a></span></li>
       <li><time datetime="2014-04-06T20:30">20:30 – 22:00</time><span><a href="/artists/arcade-fire/">Arcade Fire</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Lollapalooza Brasil 2014 lineup</h2>
@@ -303,6 +390,10 @@
       <li><a href="/artists/capital-cities/">Capital Cities</a></li>
       <li>Coisinha</li>
       <li>Cone Crew Diretoria</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 36 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/digitaria/">Digitaria</a></li>
       <li><a href="/artists/disclosure/">Disclosure</a></li>
       <li><a href="/artists/elekfantz/">Elekfantz</a><span class="also">Also here 2019</span></li>
@@ -332,7 +423,7 @@
       <li>Raimundos</li>
       <li><a href="/artists/red-oblivion/">Red Oblivion</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/savages/">Savages</a></li>
-      <li>Selvagens à Procura de Lei<span class="also">Also here 2018</span></li>
+      <li><a href="/artists/selvagens-a-procura-de-lei/">Selvagens à Procura de Lei</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/silva-br/">Silva (BR)</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/soundgarden/">Soundgarden</a></li>
       <li><a href="/artists/the-bloody-beetroots/">The Bloody Beetroots</a></li>
@@ -340,6 +431,7 @@
       <li>Vespas Mandarinas</li>
       <li><a href="/artists/wolfgang-gartner/">Wolfgang Gartner</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2014 bill</h2>
@@ -375,10 +467,11 @@
       <li><a href="/past/lollapalooza-brasil-2013/">2013</a></li>
       <li><a href="/past/lollapalooza-brasil-2012/">2012</a></li>
     </ul>
+    <p class="shared"><strong>1 of the 48 acts</strong> is on the <a href="/past/lollapalooza-brasil-2013/">2013 bill</a> too: <a href="/artists/red-oblivion/">Red Oblivion</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/lollapalooza-brasil-2014" rel="nofollow noopener">Lollapalooza Brasil 2014 Set Times &amp; Lineup — April 5 - 6, 2014 • Humble</a></li>
     </ul>
@@ -386,7 +479,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

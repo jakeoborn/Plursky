@@ -52,6 +52,22 @@ function _artToday() {
 function _artDay(ymd, weekday) {
   try { return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", ...(weekday ? { weekday: "short" } : {}) }); } catch { return ymd; }
 }
+// The festival's own dates ("Jan 21–25") when it has not said which day this
+// act plays: the lineup is one bucket labelled "TBA" (its date is only the
+// opening day, a placeholder), or the act has no day. Null for any other act.
+// The artist web pages follow the same rule (tbaDates, gen-artist-pages).
+function _artDatesOnly(festId, ymd) {
+  const cfg = typeof _DATA_SETS !== "undefined" ? _DATA_SETS[festId]?.config : null;
+  const days = Object.values(cfg?.dayDates || {});
+  if (!cfg?.dates || (ymd && !(days.length === 1 && days[0]?.short === "TBA"))) return null;
+  return cfg.dates.replace(/, \d{4}$/, "");
+}
+// A billing's day as its row prints it; also is Weekend 2's date.
+function _artWhen(festId, ymd, also) {
+  const dates = _artDatesOnly(festId, ymd);
+  if (dates) return `${dates} (day TBA)`;
+  return ymd ? _artDay(ymd, true) + (also ? ` and ${_artDay(also, true)}` : "") : "Date to be announced";
+}
 // Section letter: A–Z by the folded display name, everything else under #.
 function _artLetter(a) { const c = _artFold(a.n)[0] || "#"; return /[a-z]/.test(c) ? c.toUpperCase() : "#"; }
 
@@ -63,7 +79,7 @@ function _artMeta(a, fests, today) {
   const brands = new Set(a.b.map(b => fests[b[0]].brand));
   const parts = [`${brands.size} festival${brands.size === 1 ? "" : "s"}`];
   const next = a.b.find(b => _artUpcoming(b, today));
-  if (next) parts.push(`next: ${_artFestShort(fests[next[0]].name)}, ${_artDay(_artUpcoming(next, today))}`);
+  if (next) parts.push(`next: ${_artFestShort(fests[next[0]].name)}, ${_artDatesOnly(fests[next[0]].id, next[1]) || _artDay(_artUpcoming(next, today))}`);
   else {
     const last = [...a.b].reverse().find(b => b[1]);
     if (last) parts.push(`last: ${_artFestShort(fests[last[0]].name)} ${last[1].slice(0, 4)}`);
@@ -83,6 +99,54 @@ function _artSecond(a) {
   if (a.m) return a.m.join(" · ");
   if (a.p) return `Also plays as ${a.p.join(", ")}`;
   return null;
+}
+
+// "Climbing now": newer acts whose slots have been getting later
+// (data/artists/climbing.json, written by scripts/gen-saw-first.mjs; the rule
+// is printed on plursky.com/first/). It describes past set times and never
+// says who will be big. Null until it loads, and when it cannot.
+function useClimbing() {
+  const [res] = _useArtSlice("data/artists/climbing.json");
+  return res.status === "ready" ? res.data : null;
+}
+// "2nd of 8 sets", "Last set": where a set sat on its stage that day.
+function _climbSlot(pos, of) {
+  if (pos === of) return "Last set";
+  if (pos === 1) return "First set";
+  if (pos === of - 1) return "Next to last set";
+  const t = pos % 100;
+  return `${pos}${t > 10 && t < 14 ? "th" : ["th", "st", "nd", "rd"][pos % 10] || "th"} of ${of} sets`;
+}
+function _ClimbLines({ act }) {
+  return [act.then, act.latest].map(([fest, stage, , pos, of], i) => (
+    <span key={i} className={`climb-line${i ? " later" : ""}`}><b>{_climbSlot(pos, of)}</b> on {stage}, {fest}</span>
+  ));
+}
+function ClimbingRow({ act, onOpen }) {
+  return (
+    <button className="climb-row" data-climbing-row onClick={onOpen}>
+      <_ArtFace name={act.n} size={44} />
+      <span style={{ flex: 1, minWidth: 0 }}>
+        <span className="duo-body" style={{ display: "block", fontWeight: 600, overflowWrap: "anywhere" }}>{act.n}</span>
+        <_ClimbLines act={act} />
+      </span>
+    </button>
+  );
+}
+// The climbing acts on one day of the lineup, under its headliners.
+function LineupClimbing({ dayActs, onOpen }) {
+  const data = useClimbing(), at = data && data.at[FESTIVAL_CONFIG.id];
+  if (!at) return null;
+  const rows = [], seen = new Set();
+  for (const a of dayActs) for (const k of at[a.id] || []) if (!seen.has(k)) { seen.add(k); rows.push({ k, id: a.id }); }
+  if (!rows.length) return null;
+  return (
+    <section data-lineup-climbing aria-labelledby="lineup-climb-h" style={{ margin: "16px 0 24px" }}>
+      <h2 id="lineup-climb-h" className="duo-sect" style={{ margin: 0, padding: "4px 0 0" }}>Climbing now</h2>
+      <p className="climb-note">Newer artists getting later sets. A pattern, not a prediction.</p>
+      {rows.map(r => <ClimbingRow key={r.k} act={data.acts[r.k]} onOpen={() => onOpen(r.id)} />)}
+    </section>
+  );
 }
 
 // A reviewed ledger photo or initials. Never a Spotify lookup: scrolling
@@ -121,18 +185,46 @@ function ArtistsDirectoryScreen({ state, setState }) {
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
       if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || (old.has(s) && _artFold(old.get(s)).includes(fq)))) return false;
       return true;
-    }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
+    }).sort((x, y) => +(_artLetter(x) === "#") - +(_artLetter(y) === "#") || _artFold(x.n).localeCompare(_artFold(y.n)));   // numbers and symbols after Z
   }, [data, q, playing, fest, today, year]);
+
+  // The acts on the most lineups this year, with a reviewed photo. Early in a
+  // year with too few lineups out, last year's.
+  const lead = React.useMemo(() => {
+    if (!data) return null;
+    for (const y of [year, String(+year - 1)]) {
+      const acts = [];
+      for (const a of data.artists) {
+        if (a.pending) continue;
+        const at = new Set(a.b.filter(b => ((b[1] || "").slice(0, 4) || String(data.festivals[b[0]].year || "")) === y).map(b => b[0]));
+        if (at.size > 2) acts.push({ a, n: at.size });
+      }
+      acts.sort((p, r) => r.n - p.n || p.a.n.localeCompare(r.a.n));
+      const top = [];
+      for (const x of acts) { if (getPermanentArtistImage(x.a.n)) top.push(x); if (top.length === 6) break; }
+      if (top.length === 6) return { year: y, top };
+    }
+    return null;
+  }, [data, year]);
+  const browsing = !q.trim() && !playing && fest === "";
+  const climbData = useClimbing();
+  const climbers = React.useMemo(() => {
+    if (!data || !climbData) return [];
+    const by = new Map(data.artists.map(a => [a.k, a]));
+    return Object.entries(climbData.acts).filter(([k]) => by.has(k)).map(([k, act]) => ({ a: by.get(k), act }));
+  }, [data, climbData]);
 
   const items = React.useMemo(() => {
     const out = []; let cur = null;
+    if (browsing && lead) out.push({ t: "f", key: "f:lead", lead });
+    if (browsing && climbers.length) out.push({ t: "c", key: "c:climb", climbers });
     for (const a of list) {
       const L = _artLetter(a);
       if (L !== cur) { cur = L; out.push({ t: "h", key: `h:${L}`, letter: L }); }
       out.push({ t: "r", key: a.k, a });
     }
     return out;
-  }, [list]);
+  }, [list, browsing, lead, climbers]);
 
   const back = () => { if (window._popNav) window._popNav(); else setState(s => ({ ...s, tab: "me" })); };
   const openBilling = (b) => { _artOpenBilling(fests[b[0]], b[7], setState); setOpen(null); };
@@ -140,7 +232,7 @@ function ArtistsDirectoryScreen({ state, setState }) {
   const festOptions = fests.map((f, i) => ({ i, f })).sort((x, y) => (y.f.year || 0) - (x.f.year || 0) || x.f.name.localeCompare(y.f.name));
 
   return (
-    <Screen>
+    <ScreenFrame>
       <_HistHeader title="Artists" sub={fest === "" ? "Across every festival" : "At one festival"} onBack={back} />
       <div data-artists-controls style={{ padding: "8px 20px 4px", display: "grid", gap: 4 }}>
         <input type="search" value={q} onChange={e => setQ(e.target.value)} placeholder="Search artists"
@@ -158,7 +250,10 @@ function ArtistsDirectoryScreen({ state, setState }) {
             </select>
           </label>
         </div>
-        {data && <div className="duo-data-s duo-ink3" data-artists-count aria-live="polite">{list.length.toLocaleString("en-US")} {list.length === 1 ? "artist" : "artists"}</div>}
+        {data && <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 44 }}>
+          <div className="duo-data-s duo-ink3" data-artists-count aria-live="polite">{list.length.toLocaleString("en-US")} {list.length === 1 ? "artist" : "artists"}</div>
+          <PhotoCreditLink style={{ padding: 0 }} />
+        </div>}
       </div>
       {res.status !== "ready"
         ? <_HistStatus res={res} retry={retry} what="artists" />
@@ -166,16 +261,18 @@ function ArtistsDirectoryScreen({ state, setState }) {
           ? <_ArtistsWindow items={items} fests={fests} today={today} onOpen={setOpen} />
           : <p role="status" className="duo-body-s duo-ink2" style={{ margin: "24px 20px", fontWeight: 400 }}>No artist matches. Names are as each festival billed them.</p>}
       {open && <_ArtistBillingsSheet a={open} fests={fests} today={today} onClose={() => setOpen(null)} onOpenBilling={openBilling} />}
-    </Screen>
+    </ScreenFrame>
   );
 }
 
-const _ART_EST = { h: 40, r: 72 };
+const _ART_EST = { h: 40, r: 72, f: 400, c: 400 };
+const _CLIMB_SHOWN = 3;
 function _ArtistsWindow({ items, fests, today, onOpen }) {
   const scRef = React.useRef(null);
   const heights = React.useRef(new Map());
   const [ver, setVer] = React.useState(0);
   const [view, setView] = React.useState({ top: 0, h: 800 });
+  const [allClimb, setAllClimb] = React.useState(false);
   const offsets = React.useMemo(() => {
     const o = new Float64Array(items.length + 1);
     for (let i = 0; i < items.length; i++) o[i + 1] = o[i] + (heights.current.get(items[i].key) ?? _ART_EST[items[i].t]);
@@ -235,6 +332,26 @@ function _ArtistsWindow({ items, fests, today, onOpen }) {
           {items.slice(lo, hi).map((it, j) => {
             const i = lo + j;
             const pos = { position: "absolute", top: offsets[i], left: 0, right: 0 };
+            if (it.t === "f") return (
+              <section key={it.key} data-dir-item={it.key} data-dir-index={i} data-artists-lead aria-labelledby="art-lead-h"
+                style={{ ...pos, padding: "8px 36px 16px 20px", boxSizing: "border-box" }}>
+                <h2 id="art-lead-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 22 }}>Most booked in {it.lead.year}</h2>
+                <div className="vx-mosaic">
+                  {it.lead.top.map(({ a, n }, k) => <VxFaceTile key={a.k} big={k === 0} name={a.n} sub={`${n} lineups`} onClick={() => onOpen(a)} />)}
+                </div>
+              </section>
+            );
+            if (it.t === "c") return (
+              <section key={it.key} data-dir-item={it.key} data-dir-index={i} data-artists-climbing aria-labelledby="art-climb-h"
+                style={{ ...pos, padding: "8px 36px 8px 20px", boxSizing: "border-box" }}>
+                <h2 id="art-climb-h" className="duo-title" style={{ margin: 0, fontSize: 22 }}>Climbing now</h2>
+                <p className="climb-note">Newer artists getting later sets. A pattern, not a prediction.</p>
+                {(allClimb ? it.climbers : it.climbers.slice(0, _CLIMB_SHOWN)).map(({ a, act }) => <ClimbingRow key={a.k} act={act} onOpen={() => onOpen(a)} />)}
+                {it.climbers.length > _CLIMB_SHOWN && <button className="climb-more" data-climbing-more aria-expanded={allClimb} onClick={() => setAllClimb(v => !v)}>
+                  {allClimb ? "Show fewer" : `Show all ${it.climbers.length}`}
+                </button>}
+              </section>
+            );
             if (it.t === "h") return (
               <h2 key={it.key} data-dir-item={it.key} data-dir-index={i} data-dir-letter={it.letter} className="duo-sect"
                 style={{ ...pos, margin: 0, padding: "16px 40px 6px 20px", boxSizing: "border-box" }}>{it.letter}</h2>
@@ -306,7 +423,7 @@ function _ArtistBillingsSheet({ a, fests, today, onClose, onOpenBilling }) {
             {a.b.filter(b => ((b[1] || "").slice(0, 4) || String(fests[b[0]].year || "")) === y).slice().reverse().map((b, i) => {
               const f = fests[b[0]];
               const can = (b[7] && f.id === activeId) || !b[7];
-              const when = [b[1] ? _artDay(b[1], true) + (b[8] ? ` and ${_artDay(b[8], true)}` : "") : "Date to be announced", b[3] && typeof fmt12 === "function" ? fmt12(b[3]) : b[3]].filter(Boolean).join(" · ");
+              const when = [_artWhen(f.id, b[1], b[8]), b[3] && typeof fmt12 === "function" ? fmt12(b[3]) : b[3]].filter(Boolean).join(" · ");
               const where = [b[2], b[4]].filter(Boolean).join(" · ");
               const body = (
                 <span style={{ flex: 1, minWidth: 0 }}>
@@ -345,9 +462,6 @@ const _crYear = (x, fests) => (x[2] || "").slice(0, 4) || String(fests[x[1]].yea
 const _crTime = t => (t && typeof fmt12 === "function" ? fmt12(t) : t);
 // x[15]: the start of a bill several acts shared, or 0 where published schedules disagree on the time.
 const _crWhen = x => x[4] ? _crTime(x[4]) : x[15] ? `on a bill from ${_crTime(x[15])}` : x[15] === 0 ? "published times differ" : "time TBA";
-function _crPublished(ymd) {
-  try { return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", { timeZone: "UTC", month: "short", day: "numeric", year: "numeric" }); } catch { return ymd; }
-}
 const _crIsPartnerRole = x => x[7] === "b2b" || x[7] === "cobilled";
 
 // The page's act → its registry key: the billing this page shows, and the
@@ -387,7 +501,6 @@ function _careerModel(c, fests, today) {
   });
   const facts = [];
   facts.push({ ids: [bs[0][0]], text: `First on a lineup in our records: ${fests[bs[0][1]].name}` });
-  if (years.length > 1) facts.push({ ids: bs.map(x => x[0]), text: years.map(y => { const n = new Set(bs.filter(x => year(x) === y).map(x => x[1])).size; return `${y}: ${n} festival${n === 1 ? "" : "s"}`; }).join(" → ") });
   const closed = new Map();
   for (const x of bs) if (x[8] === true && x[3]) { const t = `Closed ${x[3]}, ${fests[x[1]].name}`; closed.set(t, [...(closed.get(t) || []), x[0]]); }
   for (const [text, ids] of closed) facts.push({ ids, text });
@@ -423,7 +536,7 @@ function _CareerNode({ x, fests }) {
 // a longer one gives the track the full width and the name sits above it, so
 // a long career never squeezes its dots into each other. Axis labels: past 6
 // columns '10 '11, past 10 every other year plus the last.
-const _crAxisLabel = (y, i, n) => (n > 10 && i % 2 === 1 && i !== n - 1) ? "" : (n > 6 ? `’${y.slice(2)}` : y);
+const _crAxisLabel = (y, i, n) => (n > 10 && i % 2 === 1 && i !== n - 1) ? "" : (n > 4 ? `’${y.slice(2)}` : y);
 function _crSpan(years) {
   const a = +years[0], z = +years[years.length - 1];
   if (!(a > 0) || !(z >= a) || z - a > 40) return years.slice();
@@ -435,6 +548,10 @@ function _CareerLadder({ m, fests }) {
   const axis = _crSpan(m.years), n = axis.length, cols = `repeat(${n}, minmax(0, 1fr))`;
   const side = n <= 8;
   const [showMoves, setShowMoves] = React.useState(false);
+  // A long career opens on the festivals they have played most.
+  const [showAll, setShowAll] = React.useState(false);
+  const long = m.ladder.length > 8;
+  const lead = new Set(long ? m.ladder.map((r, i) => [r, i, r.cells.flat().length]).sort((p, q) => q[2] - p[2] || p[1] - q[1]).slice(0, 6).map(p => p[0]) : m.ladder);
   const moveCount = m.ladder.reduce((t, r) => t + r.moves.length, 0);
   const cellsOf = row => axis.map(y => { const i = m.years.indexOf(y); return i >= 0 ? row.cells[i] : []; });
   const all = m.ladder.flatMap(r => r.cells.flat());
@@ -470,7 +587,7 @@ function _CareerLadder({ m, fests }) {
           </div>
         </div>
         {m.ladder.map(row => (
-          <div key={row.br} data-ladder-row={row.br} className="cr-row">
+          <div key={row.br} data-ladder-row={row.br} className="cr-row" style={{ display: showAll || lead.has(row) ? undefined : "none" }}>
             <div className="cr-name">{row.label}</div>
             {track(row)}
             {row.moves.map(mv => (
@@ -478,6 +595,11 @@ function _CareerLadder({ m, fests }) {
             ))}
           </div>
         ))}
+        {long && (
+          <button data-career-all aria-expanded={showAll} onClick={() => setShowAll(v => !v)} className="cr-toggle">
+            {showAll ? "Show fewer festivals" : `Show all ${m.ladder.length} festivals`}
+          </button>
+        )}
         {n > 1 && (
           <div aria-hidden="true" className="cr-row cr-bars-row">
             <div className="cr-name cr-bars-k">Sets a year</div>
@@ -522,9 +644,28 @@ function _CareerYear({ y, rows, row, startOpen }) {
   );
 }
 
+// Firsts lead; a long run of closing slots waits behind a button.
+function _CareerFacts({ facts }) {
+  const [all, setAll] = React.useState(false);
+  const closing = f => f.text.startsWith("Closed ");
+  const list = [...facts.filter(f => !closing(f)), ...facts.filter(closing).reverse()];
+  const shown = all || list.length <= 5 ? list : list.slice(0, 4);
+  return (
+    <div className="cr-facts">
+      {shown.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
+      {list.length > 5 && (
+        <button data-career-facts-toggle aria-expanded={all} onClick={() => setAll(v => !v)} className="cr-toggle">
+          {all ? "Show fewer" : `Show all ${list.length} highlights`}
+        </button>
+      )}
+    </div>
+  );
+}
+
 function ArtistCareer({ part, festivalId, artistId, name, setState }) {
   const career = useArtistCareer(festivalId, artistId, name);
   const [sheet, setSheet] = React.useState(null);
+  const climbs = useClimbing();
   if (!career) return null;
   const { c, fests, nameOf } = career;
   const today = _artToday();
@@ -542,6 +683,13 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
     return (
       <section data-artist-career style={{ marginBottom: 16 }}>
         <h2 className="duo-sect" style={{ padding: "4px 0 6px" }}>Career in our records</h2>
+        {climbs && climbs.acts[career.key] && (
+          <div data-artist-climbing className="climb-card">
+            <span className="duo-body" style={{ display: "block", fontWeight: 600 }}>Climbing now</span>
+            <_ClimbLines act={climbs.acts[career.key]} />
+            <p className="climb-note">Their sets have been getting later. A pattern, not a prediction.</p>
+          </div>
+        )}
         {c.b.length === 1
           ? <div data-career-single style={{ display: "flex", alignItems: "center", gap: 10 }}>
               <_CareerNode x={c.b[0]} fests={fests} />
@@ -549,9 +697,7 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
             </div>
           : <>
               <_CareerLadder m={m} fests={fests} />
-              <div className="cr-facts">
-                {m.facts.map(f => <p key={f.text} data-claim="fact" data-billings={f.ids.join(" ")} className="cr-fact">{f.text}</p>)}
-              </div>
+              <_CareerFacts facts={m.facts} />
             </>}
       </section>
     );
@@ -560,8 +706,8 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
   const row = (x, i) => {
     const f = fests[x[1]], live = x[13];
     const can = (live && f.id === festivalId && live !== artistId) || !live;
-    const when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
-    const line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
+    const when = _artWhen(f.id, x[2], x[14]);
+    const line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
     const with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     const body = (
       <span style={{ flex: 1, minWidth: 0 }}>
@@ -579,18 +725,38 @@ function ArtistCareer({ part, festivalId, artistId, name, setState }) {
         </button>
       : <div key={i} data-career-billing={x[0]} style={st}>{body}</div>;
   };
+  // What's next, as the festival's own picture: a row to swipe, so ten
+  // bookings take one card's height. Same words as a row in the years below.
+  const card = (x, i) => {
+    const f = fests[x[1]], live = x[13];
+    const can = (live && f.id === festivalId && live !== artistId) || !live;
+    const line = [_artWhen(f.id, x[2], x[14]), x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
+    const with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
+    const body = <>
+      <_HistPhoto series={f.id.replace(/-\d{4}$/, "")} year={f.year} />
+      <span className="vx-text">
+        <b>{f.name}</b>
+        <span data-claim="billing" data-billings={x[0]}>{line}</span>
+        {with_ && <span data-claim="partners" data-billings={x[0]}>{with_}</span>}
+      </span>
+    </>;
+    return can
+      ? <button type="button" key={i} className="vx-tile" data-career-billing={x[0]} onClick={() => _artOpenBilling(f, live, setState)}>{body}</button>
+      : <div key={i} className="vx-tile" data-career-billing={x[0]}>{body}</div>;
+  };
+  const upcoming = m && c.b.length > 1 ? m.upcoming : [];
   const yearsDesc = [...new Set(c.b.map(x => _crYear(x, fests)))].sort().reverse();
   return (
     <div data-artist-career-detail>
-      {m && m.upcoming.length > 0 && c.b.length > 1 && (
+      {upcoming.length > 0 && (
         <section data-career-upcoming style={{ marginBottom: 18 }}>
           <h2 className="duo-sect" style={{ padding: "4px 0 2px" }}>Coming up</h2>
-          {m.upcoming.map(row)}
+          <div className="vx-next" role="group" aria-label="Coming up" tabIndex={0}>{upcoming.map(card)}</div>
         </section>
       )}
       <section data-career-years style={{ marginBottom: 18 }}>
         <h2 className="duo-sect" style={{ padding: "4px 0 2px" }}>{c.pending ? "Billings under this name" : "Year by year"}</h2>
-        {yearsDesc.map((y, i) => <_CareerYear key={y} y={y} rows={c.b.filter(x => _crYear(x, fests) === y)} row={row} startOpen={i === 0} />)}
+        {yearsDesc.map((y, i) => <_CareerYear key={y} y={y} rows={c.b.filter(x => _crYear(x, fests) === y)} row={row} startOpen={i === 0 && !upcoming.length} />)}
       </section>
       {m && m.partners.length > 0 && (
         <section data-career-partners style={{ marginBottom: 18 }}>

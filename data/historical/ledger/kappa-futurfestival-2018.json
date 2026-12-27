@@ -1,24 +1,23 @@
 {
   "id": "kappa-futurfestival-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "lapresse.it",
-    "url": "https://www.lapresse.it/spettacoli/2018/07/06/torino-tutto-pronto-per-il-kappa-futurfestival-2018-attese-50mila-persone/",
-    "title": "Torino, tutto pronto per il Kappa FuturFestival 2018: attese 50mila persone",
-    "publisher": "LaPresse",
-    "published": "2018-07-06",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "tuttomoltofestival.com",
+    "url": "https://www.tuttomoltofestival.com/it_IT/7131/kappa-futur-festival-2018-torino",
+    "title": "Kappa Futur Festival, Torino (TO)",
+    "publisher": "Tuttomoltofestival",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "8c8a6c3be06f65484847c15f15de7171799dd08d7b620735cacf8f4e71c730fb",
-    "bytes": 4342
+    "sha256": "a66df2b26b4ceef9d0cc5e23690064a0a2782568c1d171b0357e309724186b8a",
+    "bytes": 1672
   },
   "printed": {
     "days": {
-      "1": "Day 1 – Sabato 7 luglio",
-      "2": "Day 2 – Domenica 8 luglio"
+      "1": "sab 07 lug 2018",
+      "2": "dom 08 lug 2018"
     }
   },
   "datesFrom": {
@@ -30,16 +29,60 @@
     "evidence": "https://billboard.it/eventi/lesperienza-al-kappa-futurfestival-2018/2018/07/1111220/",
     "published": "2018-07-11"
   },
-  "note": "LaPresse article from the eve of the festival printing the full lineup by day and stage; later changes are not shown.",
+  "note": "Start times only. Acts printed with one start on a stage share it.",
+  "billedWithoutTime": {
+    "why": "The timetable prints no time for the first act on two stages (Timo Maas on Saturday, Marcelo Tag on Sunday) and leaves out Andrea Oliva and the Body & Soul billing, so the acts on the lineup are kept with no set time.",
+    "sameAs": {
+      "APPARAT DJ Set": "Apparat",
+      "GIORGIA ANGIULI Live": "Giorgia Angiuli",
+      "JOAQUIN 'JOE' CLAUSSELL": "Joe Claussell",
+      "JOSH MILAN (from BLAZE)": "Josh Milan",
+      "KiNK Live": "Kink",
+      "MR FINGERS Live aka LARRY HEARD": "Mr Fingers aka Larry Heard"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "lapresse.it",
+        "url": "https://www.lapresse.it/spettacoli/2018/07/06/torino-tutto-pronto-per-il-kappa-futurfestival-2018-attese-50mila-persone/",
+        "title": "Torino, tutto pronto per il Kappa FuturFestival 2018: attese 50mila persone",
+        "publisher": "LaPresse",
+        "published": "2018-07-06",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "8c8a6c3be06f65484847c15f15de7171799dd08d7b620735cacf8f4e71c730fb",
+        "bytes": 4342
+      },
+      "dates": "2018-07-07..2018-07-08",
+      "sheetSha256": "e46b9b85abcf619f33e86a57abfeb048fd066cfc537157aec0f80b35680914e1"
+    },
+    "acts": [
+      {
+        "billing": "TIMO MAAS",
+        "day": 1
+      },
+      {
+        "billing": "ANDREA OLIVA",
+        "day": 1
+      },
+      {
+        "billing": "BODY & SOUL",
+        "day": 1
+      }
+    ]
+  },
   "verified": {
-    "billings": 43,
-    "inSourceText": true
+    "billings": 63,
+    "inSourceText": true,
+    "sets": 63
   },
   "stageOrder": [
-    "JAGER STAGE",
-    "BURN STAGE",
-    "FUTUR STAGE",
-    "DORA STAGE"
+    "Jäger Stage",
+    "Futur Stage",
+    "Burn Stage",
+    "Dora Stage",
+    "No set time found"
   ],
   "dropped": []
 }

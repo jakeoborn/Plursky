@@ -14,21 +14,24 @@
 // data.jsx is a browser script (top-level consts + a window export), so it is
 // evaluated in a VM with a window shim rather than imported.
 
+import { fold, findBox, FOLD_CSS, FOLD_JS, FOLD_OVER_SETS } from './lib/page-folds.mjs';
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, checkedOn, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
-import { pastPageIds } from './lib/past-pages.mjs';
+import { pastPageIds, SHORT_NAMES } from './lib/past-pages.mjs';
 import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
-import { loadGallery, galleryFor, licenseLabel } from './lib/festival-gallery.mjs';
+import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
+import { climbersFor, withClimbing } from './lib/climbing-section.mjs';
+import { loadGuides, guideFor, missingActs, withGuide } from './lib/insider-guide.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ORIGIN = 'https://plursky.com';
@@ -56,6 +59,9 @@ const OUT_DIR = path.join(root, 'f');
 const EMBEDS = loadEmbedData(root);
 // Openly licensed festival photos (Wikimedia Commons), one gallery per series.
 const GALLERY = loadGallery(root);
+// Narrated insider guides, added to the finished page in the emit step below.
+const GUIDES = loadGuides(root);
+const CLIMBERS = JSON.parse(readFileSync(path.join(root, 'first/data.json'), 'utf8')).next;
 const NOW_MS = Date.now();
 // Day-after cards (row 9): every record is checked, whatever its status, so a
 // bad draft stops the build instead of waiting to be published.
@@ -219,21 +225,29 @@ function scheduleGrid(entry, dates, blocks) {
     || String(sid || 'Other').replace(/[-_]/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
   const multi = blocks.length > 1;
   const [hDay, hStage] = multi ? ['h4', 'h5'] : ['h3', 'h4'];
+  const folded = acts.length > FOLD_OVER_SETS, dayCount = blocks.reduce((n, b) => n + new Set(acts.filter(inBlock(blocks, b)).map(a => a.day)).size, 0);
+  let firstDay = true;
   const body = blocks.map(b => {
     const bActs = acts.filter(inBlock(blocks, b));
     if (!bActs.length) return '';
     const days = [...new Set(bActs.map(a => a.day))].sort((x, y) => x - y);
     const head = multi ? `    <h3 id="weekend-${b.n}">Weekend ${b.n} · ${esc(blockRange(cfg, b))}</h3>\n` : '';
+    // A set before 08:00 belongs to the night before (the app's own rule), so it
+    // is listed last and its date is the next calendar day.
+    const late = t => /^0[0-7]:/.test(String(t)), nightKey = t => (late(t) ? '1' : '0') + String(t);
+    const dateOf = (ymd, t) => late(t) ? new Date(Date.parse(ymd) + 864e5).toISOString().slice(0, 10) : ymd;
     return head + days.map(d => {
       const { label, ymd } = dayLabel(cfg.dayDates, d, dates, b.shift);
       const dayActs = bActs.filter(a => a.day === d);
       const stageIds = [...new Set(dayActs.map(a => a.stage))].sort((x, y) => stageIx(x) - stageIx(y));
-      return `    <${hDay}>${esc(label)}</${hDay}>\n` + stageIds.map(st => {
+      const dayBody = stageIds.map(st => {
         const sets = dayActs.filter(a => a.stage === st)
-          .sort((a, b2) => String(a.start).localeCompare(String(b2.start)));
-        return `    <${hStage}>${esc(stageName(st))}</${hStage}>\n    <ul class="sets">\n` +
-          sets.map(a => `      <li id="${setId(b, a)}"><time${ymd ? ` datetime="${ymd}T${esc(a.start)}"` : ''}>${esc(a.start)}${a.end ? ' – ' + esc(a.end) : ''}</time> <span>${esc(a.name)}</span></li>`).join('\n') +
+          .sort((a, b2) => nightKey(a.start).localeCompare(nightKey(b2.start)));
+        const stHead = `<${hStage}>${esc(stageName(st))}</${hStage}>`;
+        const list = `    <ul class="sets">\n` +
+          sets.map(a => `      <li id="${setId(b, a)}"><time${ymd ? ` datetime="${dateOf(ymd, a.start)}T${esc(a.start)}"` : ''}>${esc(a.start)}${a.end ? ' – ' + esc(a.end) : ''}</time> <span>${esc(a.name)}</span></li>`).join('\n') +
           `\n    </ul>`;
+        return folded && stageIds.length > 1 ? fold({ kind: 'stage', head: stHead, count: sets.length, body: list }) : `    ${stHead}\n${list}`;
       }).join('\n') + (() => {
         const un = unconfirmed.filter(a => a.day === d && inBlock(blocks, b)(a))
           .sort((x, y) => stageIx(x.stage) - stageIx(y.stage) || String(x.id).localeCompare(String(y.id)));
@@ -241,11 +255,15 @@ function scheduleGrid(entry, dates, blocks) {
           ? `\n    <p class="sets-unconfirmed">Times unconfirmed: ${un.map(a => `${esc(a.name)} (${esc(stageName(a.stage))})`).join('; ')}</p>`
           : '';
       })();
+      const head = `<${hDay}>${esc(label)}</${hDay}>`;
+      if (!folded || dayCount < 2) return `    ${head}\n${dayBody}`;
+      const open = firstDay; firstDay = false;
+      return fold({ kind: 'day', head, count: dayActs.length, body: dayBody, open, ymd });
     }).join('\n');
   }).filter(Boolean).join('\n');
   const src = cfg.scheduleSource;
   const srcNote = src && src.official === true
-    ? `Official set times${src.observedAt ? `, confirmed ${esc(src.observedAt)}` : ''}.`
+    ? 'Official set times.'
     // Bounded to OUR provenance and OUR behaviour. "the moment it drops" said the
     // official grid had not dropped — a publisher-state claim we cannot source.
     : 'Set times gathered from community sources. Plursky shows the official schedule once it has one.';
@@ -253,7 +271,7 @@ function scheduleGrid(entry, dates, blocks) {
   <section aria-labelledby="schedule-h">
     <h2 id="schedule-h">${esc(cfg.name)} schedule &amp; set times</h2>
     <p class="note">${srcNote}${cfg.tzAbbr ? ` All times local (${esc(cfg.tzAbbr)}).` : ''}</p>${calendarLinks(entry)}
-${body}
+${folded ? findBox('Find a set') + '\n' : ''}${body}
   </section>`;
 }
 
@@ -288,7 +306,7 @@ function stageProgrammingSection(entry) {
     <h2 id="stage-programming-h">Friday &amp; Saturday stage schedules</h2>
     <p class="note">Set times from III Points' official "Updated set times for the weekend" grids, published October 16 on the festival's Instagram. Both days, 13 stages and 231 intervals. The Saturday RC95 close reflects that update: Charlotte de Witte 1:30 – 2:45 AM, then 999999999 2:45 – 4:00 AM.</p>
     <p class="note">Times are local to Miami (EDT). Midnight belongs to the preceding festival night: Friday 12:00 AM is early Saturday; Saturday 12:00 AM is early Sunday. The venue map is still pending.</p>
-    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid · checked ${esc(data.source.observedAt)}</p>
+    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid</p>
 ${[1,2].map(day => `    <h3>${day === 1 ? 'Friday, October 16' : 'Saturday, October 17'}</h3>
 ` + data.stages.map(stage => {
     const block = stage.days.find(d => d.day === day);
@@ -336,8 +354,8 @@ ${placed.map(s => `        <li>${esc(s.name)}</li>`).join('\n')}
   if (src && src.url) {
     const label = src.mapYear === cfg.year ? `Official ${cfg.name} map` : `Official ${cfg.brand || cfg.name} festival map page`;
     const yearNote = src.mapYear == null
-      ? ` Plursky could not confirm which year's map it shows (checked ${esc(src.observedAt)}).`
-      : src.mapYear !== cfg.year ? ` When checked on ${esc(src.observedAt)} it showed the ${src.mapYear} map.` : '';
+      ? ` Plursky could not confirm which year's map it shows.`
+      : src.mapYear !== cfg.year ? ` It showed the ${src.mapYear} map when we looked.` : '';
     link = `
     <p><a href="${esc(src.url)}" rel="noopener">${esc(label)}</a>, on the festival's own site.${yearNote}</p>`;
   }
@@ -499,17 +517,19 @@ function lineupSection(entry, blocks, dates, names, hasTimes) {
     const s = artists.filter(a => a.name === n).flatMap(slots);
     return `      <li>${actHtml(n, keysByName.get(n))}${s.length ? ` <span class="slots">${s.join('; ')}</span>` : ''}</li>`;
   });
+  // With set times above, the A to Z is the second list of the same acts.
+  const shown = hasTimes ? LINEUP_SHOWN / 2 : LINEUP_SHOWN;
   return `
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">${esc(cfg.name)} lineup</h2>
     <p>${billedN(cfg, names.length)} announced.</p>
 ${hasTimes ? '' : `    <p class="note">Plursky does not have stage assignments or set times for every act at ${esc(cfg.name)} yet; each row shows what it has.</p>\n`}    <ul class="lineup">
-${rows.slice(0, LINEUP_SHOWN).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </ul>
-${rows.length > LINEUP_SHOWN ? `    <details class="more">
+${rows.length > shown ? `    <details class="more">
       <summary>Show all ${billedN(cfg, rows.length)}</summary>
       <ul class="lineup">
-${rows.slice(LINEUP_SHOWN).map(r => '  ' + r).join('\n')}
+${rows.slice(shown).map(r => '  ' + r).join('\n')}
       </ul>
     </details>
 ` : ''}  </section>`;
@@ -554,15 +574,22 @@ function stagesSection(entry, blocks, dates) {
     const n = acts.filter(a => a.stage === st).length;
     return n ? `${n} act${n === 1 ? '' : 's'}` : '';
   };
-  const n = stages.length;
+  const n = stages.length, shown = n > 6 ? 4 : n;
+  const rows = stages.map(st => { const c = count(st.id); return `      <li><strong>${esc(st.name)}</strong>${st.desc ? ` · ${esc(st.desc)}` : ''}${c ? `<br><span class="counts">${esc(c)}</span>` : ''}</li>`; });
   return `
   <section aria-labelledby="stages-h">
     <h2 id="stages-h">${esc(cfg.name)} stages</h2>
     <p>Plursky has ${n} stage${n === 1 ? '' : 's'} for ${esc(cfg.name)}${cfg.locationShort ? ` at ${esc(cfg.locationShort)}` : ''}, each one listed below${timed.length ? ' with its sets per day' : ''}.</p>
     <ul class="stagelist">
-${stages.map(st => { const c = count(st.id); return `      <li><strong>${esc(st.name)}</strong>${st.desc ? ` · ${esc(st.desc)}` : ''}${c ? `<br><span class="counts">${esc(c)}</span>` : ''}</li>`; }).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </ul>
-  </section>`;
+${shown < n ? `    <details class="more">
+    <summary>Show the other ${n - shown} stages</summary>
+    <ul class="stagelist">
+${rows.slice(shown).join('\n')}
+    </ul>
+    </details>
+` : ''}  </section>`;
 }
 
 // ── Plan your day ─────────────────────────────────────────────────────
@@ -583,7 +610,7 @@ function planSection(entry, amenities) {
   return `
   <section aria-labelledby="plan-h">
     <h2 id="plan-h">Plan your day at ${esc(cfg.name)}</h2>
-${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>, checked ${esc(eh.observedAt)}.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
+${hours ? `    <p class="hours">${esc(hours + door)} <span class="note">Per the <a href="${esc(eh.url)}" rel="noopener">official hours page</a>.</span></p>\n` : ''}${amenities.length ? `    <p>Amenities Plursky lists for ${esc(cfg.name)}: ${amenities.map(([k, v]) => `${esc(k)} (${v})`).join(' · ')}.</p>\n` : ''}  </section>`;
 }
 
 // ── Eat nearby (Dim Hour) ─────────────────────────────────────────────
@@ -703,7 +730,7 @@ function ticketsSection(entry, isPast) {
   return `
   <section aria-labelledby="tickets-h">
     <h2 id="tickets-h">Resale tickets</h2>
-    <p>Sold out, or missed the sale? <a href="${esc(href)}" rel="sponsored noopener">Find resale tickets for ${esc(name)} on StubHub</a>. Resale prices are set by sellers and may be above face value. Plursky earns a commission if you buy through this link, at no extra cost to you.</p>
+    <p>Sold out, or missed the sale? <a href="${esc(href)}" rel="sponsored noopener" data-plk-ticket="resale">Find resale tickets for ${esc(name)} on StubHub</a>. Resale prices are set by sellers and may be above face value. Plursky earns a commission if you buy through this link, at no extra cost to you.</p>
   </section>`;
 }
 
@@ -732,10 +759,10 @@ const pastHref = e => PAST_PAGES.has(e.id) ? `/past/${esc(e.id)}/` : editionHref
 const missingList = ms => { const p = ms.map(m => `${esc(m.stage)} (${esc(m.when)})`); return p.length < 2 ? p.join('') : `${p.slice(0, -1).join(', ')} and ${p[p.length - 1]}`; };
 function editionSummary(e) {
   return e.lineupOnly
-    ? e.unofficial ? `${actsN(e.artists)} from ${esc(e.unofficial)}. Set times not verified for this edition.`
+    ? e.unofficial ? `${actsN(e.artists)}. Set times not verified for this edition.`
       : `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
-    : e.unofficial && e.ownSite ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from the festival's own timetable on ${esc(e.unofficial)}.`
-    : e.unofficial ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from ${esc(e.unofficial)}.`
+    : e.unofficial && e.ownSite ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from the festival's own timetable.`
+    : e.unofficial ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time of each.`
     : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : esc(e.liveSource.site)}.`
     : `${e.sets} sets on ${e.stages} stages, with the day, stage and time the festival's official schedule printed.${e.missingStages ? ` Selected stages: the official schedule also listed ${missingList(e.missingStages)}, not included yet.` : ''}`;
 }
@@ -776,9 +803,8 @@ function photosSection(entry) {
   <section class="photos" aria-labelledby="photos-h">
     <h2 id="photos-h">Photos from ${esc(name)}</h2>
     <ul class="strip">
-${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"><figcaption><a href="${esc(p.sourcePage)}" rel="noopener">${esc(p.author)}</a> · <a href="${esc(p.licenseUrl)}" rel="license noopener">${esc(licenseLabel(p.license))}</a>${p.changes ? ` · ${esc(p.changes)}` : ''}</figcaption></figure></li>`).join('\n')}
+${pics.map((p, i) => `      <li><figure><img src="/${esc(p.file)}" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt || `${name} photo ${i + 1} of ${pics.length}`)}"></figure></li>`).join('\n')}
     </ul>
-    <p class="note">Photos by festival-goers and photographers on Wikimedia Commons, shared under open licences.</p>
   </section>`;
 }
 function lookBackSection(entry, editions) {
@@ -788,7 +814,7 @@ function lookBackSection(entry, editions) {
   <section class="lookback" aria-labelledby="lookback-h" style="border:1px solid var(--line);border-radius:12px;padding:4px 16px 8px;margin:8px 0 0">
     <h2 id="lookback-h" style="margin-top:12px">Look back: ${e.year}</h2>
     <p class="meta"><span class="chip chip-past">Past edition</span>${esc(e.name)} · ${ymdLabel(e.first, e.last)}${listedNote(e)}</p>
-    <p>${editionSummary(e)}${e.archived ? ` <span class="note">${e.sourceLabel} ${ymdLabel(e.archived)}.</span>` : ''}</p>
+    <p>${editionSummary(e)}${e.sourceLabel ? ` <span class="note">${e.sourceLabel}.</span>` : ''}</p>
     <p><a href="${editionHref(e)}">Open ${esc(e.name)} in Plursky</a></p>
     <p class="note">This is the ${e.year} edition. Nothing here is ${esc(entry.config.name)}'s lineup or schedule.</p>
   </section>`;
@@ -803,7 +829,9 @@ function lookBackSection(entry, editions) {
 const nameNoYear = cfg => String(cfg.name).replace(/\s+\d{4}$/, '');
 const yearsN = n => `${n} year${n === 1 ? '' : 's'}`;
 function pastSection(entry, editions, story, { isPast, next }) {
-  if (!editions.length) return '';
+  // A first edition the library already holds (Tomorrowland Thailand 2026)
+  // has no earlier years, but its own tile still links its data.
+  if (!editions.length && !story.own) return '';
   const cfg = entry.config;
   const datesOnly = editions.some(e => e.datesOnly);
   const yr = y => `<span class="yr" aria-hidden="true">${y}</span>`;
@@ -817,15 +845,15 @@ function pastSection(entry, editions, story, { isPast, next }) {
   const tiles = [
     ...editions.map(e => ({ year: e.year, html: e.datesOnly
       ? `      <li>${yr(e.year)}<a href="${editionHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${e.venue ? `, ${esc(e.venue)}` : ''}, lineup coming</li>`
-      : `      <li>${yr(e.year)}<a href="${pastHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? (e.unofficial ? `, lineup from ${esc(e.unofficial)}, set times not verified` : ', set times not verified') : e.unofficial ? `, set times from ${esc(e.unofficial)}` : ''}${e.missingStages ? ', selected stages' : ''}</li>` })),
+      : `      <li>${yr(e.year)}<a href="${pastHref(e)}">${esc(e.name)}</a><span class="sep"> — </span>${ymdLabel(e.first, e.last)}${listedNote(e)}${e.artists != null ? `, ${actsN(e.artists)}` : ''}${e.sets != null ? `, ${e.sets} sets` : ''}${e.lineupOnly ? ', set times not verified' : ''}${e.missingStages ? ', selected stages' : ''}</li>` })),
     ...story.gaps.filter(g => !editions.some(e => e.year === g.year)).map(g => ({ year: g.year,
       html: `      <li class="gap">${yr(g.year)}<span class="stamp">${esc(g.label)}</span> <span class="what">${esc(nameNoYear(cfg))} ${g.year}</span>${g.evidence ? ` <a class="src" href="${esc(g.evidence)}" rel="noopener">Source</a>` : ''}</li>` })),
   ].sort((a, b) => b.year - a.year);
-  const first = Math.min(...tiles.map(t => t.year));
+  const first = tiles.length ? Math.min(...tiles.map(t => t.year)) : story.own.year;
   return `
   <section aria-labelledby="past-h">
     <h2 id="past-h">${esc(nameNoYear(cfg))} through the years</h2>
-    <p class="note">${yearsN(editions.length)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
+    <p class="note">${yearsN(editions.length || 1)} on Plursky, back to ${first}. Pick a year to see its lineup and set times${datesOnly ? ', or its dates' : ''}.</p>
     <ul class="ribbon">
 ${[lead, own, ...tiles.map(t => t.html)].filter(Boolean).join('\n')}
     </ul>
@@ -841,11 +869,12 @@ const FACT_MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Se
 const factDay = d => { const [y, m, dd] = String(d).split('-').map(Number); return `${FACT_MONTHS[m - 1]} ${dd}, ${y}`; };
 // The ticket reading the offers markup carries, said on the page in the same
 // terms: the pass, its price and what the price covers, or that it was sold
-// out, with the day and the page it was read on. Nothing when there is none.
+// out, with the page it was read on. Prices and stock move, so both say "when we
+// looked", never as if they were today's. Nothing when there is none.
 const OFFER_FEES = { included: 'incl. fees', extra: 'plus fees', unstated: 'fees not stated' };
 const offerLine = o => !o ? '' : o.availability === 'SoldOut'
-  ? ` <span class="sub">Sold out when <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`
-  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))}, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener">checked ${factDay(o.checked)}</a></span>`;
+  ? ` <span class="sub"><a href="${esc(o.url)}" rel="noopener" data-plk-ticket="official">Sold out</a> when we looked</span>`
+  : ` <span class="sub">${esc(o.pass)}: ${esc(offerPriceText(o))} when we looked, ${OFFER_FEES[o.fees]}, <a href="${esc(o.url)}" rel="noopener" data-plk-ticket="official">ticket page</a></span>`;
 // A fact read off a page about another edition says which.
 const factYear = (f, cfg) => f.edition && f.edition !== String(cfg.year || cfg.id.slice(-4)) ? `<span class="sub">${f.edition === 'undated' ? 'Page has no year' : `${esc(f.edition)} rules`}</span>` : '';
 function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, blocks, body, facts, offer }) {
@@ -862,7 +891,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
       ? `<a href="${esc(officialTimes.url)}" rel="noopener">Official set times</a> <span class="sub">Not yet on Plursky</span>`
       : 'Not on Plursky yet'],
     has('map-h') && ['Map', `<a href="#map-h">${plate ? "Plursky's site plate" : "The festival's map"}</a>`],
-    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener">Official tickets</a>${offerLine(offer)}`],
+    ticketsUrl && ['Tickets', `<a href="${esc(ticketsUrl)}" rel="noopener" data-plk-ticket="official">Official tickets</a>${offerLine(offer)}`],
     facts?.age && ['Ages', `<a href="${esc(facts.age.url)}" rel="noopener">${esc(facts.age.min)}</a>${facts.age.note ? ` <span class="sub">${esc(facts.age.note)}</span>` : ''}${facts.age.alcohol ? ` <span class="sub">${esc(facts.age.alcohol)} to drink</span>` : ''}${factYear(facts.age, cfg)}`],
     facts?.camping && ['Camping', `<a href="${esc(facts.camping.url)}" rel="noopener">${facts.camping.onsite ? 'On site' : 'No camping on site'}</a>${factYear(facts.camping, cfg)}`],
     editions.length && ['Past years', `<a href="#past-h">${yearsN(editions.length)} on Plursky</a>`],
@@ -874,7 +903,7 @@ function factsSection(entry, { names, isPast, plate, editions, ticketsUrl, block
     <dl class="facts">
 ${cells.map(([k, v]) => `      <div><dt>${k}</dt><dd>${v}</dd></div>`).join('\n')}
     </dl>${facts && (facts.age || facts.camping) ? `
-    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site, checked ${factDay(facts.checked)}. Each links the page that says so.</p>` : ''}
+    <p class="note">Ages and camping are from ${esc(nameNoYear(cfg))}'s official site. Each links the page that says so.</p>` : ''}
   </section>`;
 }
 
@@ -891,14 +920,21 @@ function regularsSection(entry, story, names) {
   const span = Array.from({ length: last - first + 1 }, (_, i) => first + i);
   const playing = new Set(names);
   const back = regs.some(r => playing.has(r.name));
+  const rows = regs.map((r, i) => `      <li><span class="rank" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span class="who">${ARTIST_PAGES.has(r.key) ? `<a href="${artistHref(r.key)}">${esc(r.name)}</a>` : esc(r.name)}<span class="yrs">${yearsN(r.years.length)}</span>${playing.has(r.name) ? '<span class="chip chip-upcoming">On this lineup</span>' : ''}</span><span class="dots" role="img" aria-label="Billed in ${r.years.join(', ')}">${span.map(y => `<i${r.years.includes(y) ? ' class="on"' : ''}></i>`).join('')}</span></li>`), shown = regs.length > 6 ? 4 : regs.length;
   return `
   <section class="regulars" aria-labelledby="regulars-h">
     <h2 id="regulars-h">The regulars</h2>
     <p class="note">The acts billed at ${esc(nameNoYear(cfg))} in the most years Plursky has, ${first} to ${last}. These are past performers${names.length ? '' : `, not ${esc(cfg.name)}'s lineup`}.${back ? ` A tag marks the ones on this year's lineup.` : ''}</p>
     <ol class="regulars">
-${regs.map((r, i) => `      <li><span class="rank" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span><span class="who">${ARTIST_PAGES.has(r.key) ? `<a href="${artistHref(r.key)}">${esc(r.name)}</a>` : esc(r.name)}<span class="yrs">${yearsN(r.years.length)}</span>${playing.has(r.name) ? '<span class="chip chip-upcoming">On this lineup</span>' : ''}</span><span class="dots" role="img" aria-label="Billed in ${r.years.join(', ')}">${span.map(y => `<i${r.years.includes(y) ? ' class="on"' : ''}></i>`).join('')}</span></li>`).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </ol>
-  </section>`;
+${shown < rows.length ? `    <details class="more">
+    <summary>Show the other ${rows.length - shown}</summary>
+    <ol class="regulars" start="${shown + 1}">
+${rows.slice(shown).join('\n')}
+    </ol>
+    </details>
+` : ''}  </section>`;
 }
 
 // The festival in numbers: the library's years, how many different acts they
@@ -978,7 +1014,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
     items.push({
       q: `Have the ${cfg.name} set times been announced?`,
       a: src && src.official === true
-        ? `Yes. ${schedLead} on this page, day by day and stage by stage${src.observedAt ? `, from the official times confirmed ${src.observedAt}` : ''}.`
+        ? `Yes. ${schedLead} on this page, day by day and stage by stage, from the official times.`
         // Stops at where OUR times came from. "until the official grid is
         // published" asserted the publisher had not published one — the same
         // defect class as reporting our data absence as their silence.
@@ -1031,7 +1067,7 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
       q: `Is there a map for ${cfg.name}?`,
       a: src.mapYear === cfg.year
         ? `Yes. This page links the official ${cfg.name} map on the festival's own site.`
-        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which showed the ${src.mapYear} map when Plursky checked it on ${src.observedAt}`}.`,
+        : `This page links the festival's own map page${src.mapYear == null ? '' : `, which showed the ${src.mapYear} map when we looked`}.`,
     });
   }
 
@@ -1040,13 +1076,20 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate }) {
 
 function answersSection(entry, items) {
   if (!items.length) return '';
+  const rows = items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`), shown = items.length > 4 ? 3 : items.length;
   return `
   <section aria-labelledby="answers-h">
     <h2 id="answers-h">${esc(entry.config.name)} — quick answers</h2>
     <dl class="answers">
-${items.map(it => `      <dt>${esc(it.q)}</dt>\n      <dd>${esc(it.a)}</dd>`).join('\n')}
+${rows.slice(0, shown).join('\n')}
     </dl>
-  </section>`;
+${shown < rows.length ? `    <details class="more">
+    <summary>${rows.length - shown} more answers</summary>
+    <dl class="answers">
+${rows.slice(shown).join('\n')}
+    </dl>
+    </details>
+` : ''}  </section>`;
 }
 
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -1138,9 +1181,19 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const indexable = pageIndexable(entry, ds);
   // The title promises only the sections this page renders.
   const promised = [hasTimes && 'Set Times', names.length && 'Lineup', mapHtml && 'Map'].filter(Boolean);
-  const titleTail = promised.length
-    ? promised.join(', ').replace(/, ([^,]*)$/, ' &amp; $1')
-    : 'Dates &amp; Venue';
+  // Until set times exist, the title answers what people look up next: how
+  // many acts are announced and when it is. The name already carries the year,
+  // so a date range that ends in that same year drops it.
+  const year = (cfg.name.match(/\b(20\d{2})$/) || [])[1];
+  const titleDates = dates ? String(cfg.dates || '').replace(year ? new RegExp(`,? ${year}$`) : /$^/, '') : '';
+  const sections = promised.join(', ').replace(/, ([^,]*)$/, ' &amp; $1');
+  // "Djakarta Warehouse Project (DWP) 2026": the short name people type, once.
+  const short = SHORT_NAMES[id.replace(/-20\d{2}$/, '')];
+  const titleName = esc(short && year ? cfg.name.replace(year, `(${short}) ${year}`) : cfg.name);
+  const titleTail = hasTimes ? sections
+    : names.length ? `${sections}: ${billedN(cfg, names.length)}${titleDates ? `, ${esc(titleDates)}` : ''}`
+      : titleDates ? `${mapHtml ? 'Dates &amp; Map' : 'Dates'}: ${esc(titleDates)}`
+        : sections || 'Dates &amp; Venue';
   // Does THIS festival's data back "find stages on a live map"?
   // map.jsx picks the real map on `mapImage && gpsAnchors.length >= 3` and
   // otherwise falls back to the SVG TopDownMap — which, with no placed stages,
@@ -1246,21 +1299,20 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
 
   const src = cfg.scheduleSource;
   const site = cfg.officialEvent && cfg.officialEvent.website;
-  const checked = checkedOn(cfg);
   const officialTimes = officialScheduleLink(cfg.id);
   const sources = [
     // The site's read date is shown like every other row's, so the stamp's
     // date (the newest read) is always one a reader can find in this list.
-    site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a>${/^\d{4}-\d{2}-\d{2}$/.test(String(cfg.officialEvent.observedAt || '')) ? ` (read ${esc(cfg.officialEvent.observedAt)})` : ''}</li>`,
-    ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener">${esc(ticketsUrl)}</a> (official)</li>`,
+    site && `      <li>Official site: <a href="${esc(site)}" rel="noopener">${esc(site)}</a></li>`,
+    ticketsUrl && `      <li>Tickets: <a href="${esc(ticketsUrl)}" rel="noopener" data-plk-ticket="official">${esc(ticketsUrl)}</a> (official)</li>`,
     // The lineup's own source. Lineup-only festivals had NO source line at all
     // (III Points listed 218 acts citing nothing); a festival whose set times
     // came from the same page is already cited by the Set times row.
-    cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'}${cfg.lineupSource.observedAt ? `, read ${esc(cfg.lineupSource.observedAt)}` : ''})</li>`,
-    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'}${src.observedAt ? `, checked ${esc(src.observedAt)}` : ''})</li>`,
-    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official, checked ${esc(officialTimes.observedAt)})</li>`,
-    cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official, checked ${esc(cfg.mapSource.observedAt)})</li>`,
-    editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official, checked ${esc(cfg.hours.observedAt)})</li>`,
+    cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'})</li>`,
+    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'})</li>`,
+    !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official)</li>`,
+    cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official)</li>`,
+    editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official)</li>`,
   ].filter(Boolean);
 
   // The festival's own accent tints the header rule and the hero glow. Only a
@@ -1287,33 +1339,33 @@ ${mainHtml}`;
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(cfg.name)} — ${titleTail} · Plursky</title>
+<title>${titleName} — ${titleTail} · Plursky</title>
 <meta name="description" content="${esc(desc)}">
 ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${url}">
 ${appBannerMeta(festivalCt(id))}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="${esc(cfg.name)} — ${titleTail}">
+<meta property="og:title" content="${titleName} — ${titleTail}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${ORIGIN}/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(cfg.name)} — ${titleTail}">
+<meta name="twitter:title" content="${titleName} — ${titleTail}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${ORIGIN}/og-card.png">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">
-<link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  /* The app's Today print, as on /welcome/: Sora, charcoal paper, signal teal,
+  /* The app's Today print, as on /welcome/: Chivo and Geologica, charcoal paper, signal teal,
      flare labels, the festival's own accent on the rule and the hero glow.
      The older role names (--ember, --panel, --muted, --acc …) are kept as
      aliases so the shared blocks (day-after, stage programming) need no edit. */
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
@@ -1321,7 +1373,7 @@ ${appBannerMeta(festivalCt(id))}
           --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; }
   html { background:var(--paper); -webkit-text-size-adjust:100%; scroll-padding-top:128px; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
@@ -1331,7 +1383,7 @@ ${appBannerMeta(festivalCt(id))}
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font-weight:600; font-size:14px; letter-spacing:.14em; text-decoration:none; }
+  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
   .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
@@ -1339,8 +1391,8 @@ ${appBannerMeta(festivalCt(id))}
   .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
-  .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
-  .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
+  .btn.primary { background:#F5F3ED; border-color:#F5F3ED; color:#151C1D; }
+  .btn.primary:hover { background:#fff; border-color:#fff; }
   /* hero */
   .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
   /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
@@ -1373,7 +1425,7 @@ ${appBannerMeta(festivalCt(id))}
 ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
-  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row { font-family:Chivo,sans-serif; margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
   .bill-row a { color:var(--ink); text-decoration:none; }
   .bill-row a:hover { color:var(--fest); }
   .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
@@ -1392,7 +1444,8 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
-  .poster-copy { padding:20px 18px 22px; }
+  .poster-copy { padding:20px 18px 22px; min-width:0; }
+  .poster-copy h1 { font-size:clamp(34px,10.4vw,56px); overflow-wrap:anywhere; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
   .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
@@ -1412,11 +1465,12 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
     .poster-art .hills { bottom:96px; height:90px; }
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
-    .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; min-width:0; }
+    .poster-copy h1 { font-size:clamp(38px,4.6vw,56px); overflow-wrap:anywhere; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
-  h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
+  h1 { font-family:Chivo,sans-serif; font-size:clamp(38px,7.4vw,68px); font-weight:800; line-height:1; letter-spacing:-.035em; margin:0 0 14px; text-wrap:balance; }
   .meta { color:var(--text-2); margin:0 0 14px; font-size:15px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; }
   .chip { display:inline-flex; align-items:center; padding:3px 10px; border-radius:999px; border:1px solid var(--line-2);
           color:var(--ink); font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; line-height:1.5; }
@@ -1436,11 +1490,10 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   nav.jumps a:hover { color:var(--ink); border-color:var(--line-2); }
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
-  h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
+  h2 { font-family:Chivo,sans-serif; font-size:clamp(28px,5.4vw,44px); font-weight:800; letter-spacing:-.03em; line-height:1.05; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
   main > .wrap { counter-reset:sec; }
-  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
-               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
-  h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
+  h2::before { content:none; }
+  h3 { font-family:Chivo,sans-serif; font-size:21px; font-weight:800; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
@@ -1508,11 +1561,13 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
   @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
   /* What we know: a grid of facts, each a label over its value. */
-  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
-  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
-  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
-  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
-  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  dl.facts { margin:18px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+  @media (min-width:760px) { dl.facts { grid-template-columns:repeat(3,1fr); gap:0 40px; } }
+  dl.facts > div { border-top:1px solid var(--line); padding:14px 0 18px; }
+  dl.facts dt { font-size:14px; color:var(--text-2); margin:0 0 3px; }
+  dl.facts dd { margin:0; font:800 19px/1.25 var(--f-title,Chivo),sans-serif; letter-spacing:-.01em; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd a { color:var(--ink); text-decoration-color:var(--signal); text-decoration-thickness:1px; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font:400 13px/1.45 var(--f-ui,Geologica),sans-serif; letter-spacing:0; }
   /* The regulars: a numbered bill, each with a dot per year on record. */
   ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
   ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
@@ -1529,7 +1584,7 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
   .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
   .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
   .stats span { color:var(--text-2); font-size:13px; }
-  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars { position:relative; list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
   ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
   ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
   ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
@@ -1554,10 +1609,7 @@ ${heroPic ? PHOTOS_CSS : ''}  /* the bill: the lineup as a poster wall */
 ${stageProgrammingFor(entry.config.id) ? STAGE_PROGRAMMING_CSS : ''}  section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
-  section.watch .embed { margin:16px 0 20px; }
+${FOLD_CSS}  section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
   /* Instagram's embed.js stamps an inline 326px min-width on its iframe. On a
@@ -1575,10 +1627,11 @@ ${stageProgrammingFor(entry.config.id) ? STAGE_PROGRAMMING_CSS : ''}  section.so
      date, one button and the notice; nothing from Instagram or X is requested.
      The blockquote stays empty and hidden until the tap fills it. */
   section.watch blockquote.tap-embed { display:none; }
-  section.watch .embed-tap { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; max-width:540px; box-sizing:border-box; }
-  section.watch .embed-what { color:var(--ink); font-size:15px; font-weight:600; margin:0 0 10px; }
-  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; cursor:pointer; }
-  section.watch .embed-tap-note { color:var(--text-2); font-size:13px; margin:8px 0 0; }
+  section.watch .embed-tap { display:grid; gap:10px 16px; align-items:center; justify-items:start; border-top:1px solid var(--line-2,var(--line)); padding:16px 0 0; max-width:540px; box-sizing:border-box; }
+  section.watch .embed-what { color:var(--ink); font-size:16px; line-height:1.35; font-weight:600; margin:0; text-wrap:balance; }
+  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; white-space:nowrap; cursor:pointer; }
+  @media (min-width:560px) { section.watch .embed-tap { grid-template-columns:minmax(0,1fr) auto; } }
+  section.watch .embed-tap-note { grid-column:1/-1; color:var(--text-2); font-size:13px; margin:0; }
   section.watch figure.tapped .embed-tap { display:none; }
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }${dayAfterHtml ? DAY_AFTER_CSS : ''}
@@ -1612,7 +1665,7 @@ ${stayScript(isPast)}</head>
   <h1>${esc(cfg.name)}</h1>
   <p class="meta">${status ? `<span class="chip chip-${status}">${STATUS_LABEL[status]}</span>` : ''}${esc(cfg.dates)}${where ? ' · ' + esc(where) : ''}</p>
   <p class="tag">${esc(cfg.tagline || '')}</p>
-${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}${checked ? `  <p class="checked">Sources last checked on <time datetime="${checked}">${checked}</time>.</p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets>Official tickets</a>` : ''}</p>
+${!isPast && dates ? `  <p class="countdown" data-start="${dates.start}" hidden></p>\n` : ''}  <p class="go"><a class="btn primary" href="/?f=${esc(id)}${isPast && entry.available ? '&amp;tab=memories' : ''}">${entry.available ? (isPast ? 'Relive it in Plursky' : 'Plan it in Plursky') : 'Open Plursky'}</a>${hero2 ? `<a class="btn" href="#${hero2.id}">${hero2.hero}</a>` : ''}${ticketsUrl ? `<a class="btn" href="${esc(ticketsUrl)}" rel="noopener" data-hero-tickets data-plk-ticket="official">Official tickets</a>` : ''}</p>
    </div>
   </div>
  </div>
@@ -1639,21 +1692,24 @@ ${entry.available
     <h2 id="other-h">Explore more festivals</h2>
     <h3>Around the same time</h3>
     <ul class="cards">
-${shownNear.map(cardOf).join('\n')}
+${shownNear.slice(0, 4).map(cardOf).join('\n')}
     </ul>
-${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class="cards">\n${shownRegion.map(cardOf).join('\n')}\n    </ul>\n` : ''}    <p class="note"><a href="/f/">See every festival on Plursky</a></p>
+${shownNear.length > 4 || shownRegion.length ? `    <details class="more">
+    <summary>Show ${shownNear.slice(4).length + shownRegion.length} more</summary>
+${shownNear.length > 4 ? `    <ul class="cards">\n${shownNear.slice(4).map(cardOf).join('\n')}\n    </ul>\n` : ''}${shownRegion.length ? `    <h3>Also in ${esc(entry.region)}</h3>\n    <ul class="cards">\n${shownRegion.map(cardOf).join('\n')}\n    </ul>\n` : ''}    </details>
+` : ''}    <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
     <h2 id="sources-h">Sources</h2>
-${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}${lastmod ? `    <p class="note">Last updated <time class="updated" datetime="${lastmod}">${lastmod}</time>.</p>\n` : ''}  </section>
+${sources.length ? `    <ul>\n${sources.join('\n')}\n    </ul>\n` : ''}  </section>
 
   <footer>
-    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>
+    <a href="/">Plursky</a> · <a href="/welcome/">All festivals</a> · <a href="/terms.html">Terms</a> · <a href="/privacy.html">Privacy</a>${galleryFor(GALLERY, id).length ? ` · <a href="/photo-credits.html#g-${seriesOf(id)}">Photo credits</a>` : ''}
   </footer>
 </div>
 </main>
-<script src="/analytics.js" defer></script>
+${bodyHtml.includes('<details') || shownNear.length > 4 ? FOLD_JS : ''}<script src="/analytics.js" defer></script>
 </body>
 </html>
 `;
@@ -1707,7 +1763,7 @@ const drift = [];
 // so it is normalised by the same rule and for the same reason.
 //
 // The homepage, terms and privacy rows are different: their fingerprints are
-// of committed files only (index.html, terms.html, privacy.html), with no
+// of committed files only (index.html, first/index.html, about.html, terms.html, privacy.html), with no
 // calendar input, so only a commit can move them. --check holds those rows'
 // ledger entries AND their sitemap <lastmod> to the committed values (see
 // COMMIT_ROWS, after the sitemap is built). Before that, a cache-bust in
@@ -1797,7 +1853,24 @@ const fileFp = (rel) => fp(existsSync(path.join(root, rel)) ? readFileSync(path.
 // live in scripts/lib/sitemap-fingerprint.mjs — shared with
 // scripts/test-sitemap-fingerprint.mjs so the generator and its regression
 // mutants hash through one function rather than two copies of a rule.
-const festivalFp = (entry) => festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY, NOW_MS });
+// An insider guide is part of its own page's content, so it moves that page's
+// date and no other's.
+const actNames = (id) => (DS[id]?.artists || []).map(a => a.name);
+const pageGuide = (entry, status) => guideFor(GUIDES, entry.config.id, actNames(entry.config.id), status);
+const playingKeys = (id) => { const by = performersByAct(CAREERS, id, ALL_ARTIST_KEYS); return new Set((DS[id]?.artists || []).flatMap(a => [...(by.get(String(a.id)) || [])])); };
+const pageClimbers = (entry, status) => climbersFor(CLIMBERS, entry.config.id, playingKeys(entry.config.id), status);
+const pageWithGuide = (entry, status, lastmod, offer) =>
+  withGuide(withClimbing(stub(entry, status, lastmod, offer), entry.config.id, pageClimbers(entry, status)), entry.config.id, entry.config.name, pageGuide(entry, status));
+const festivalFp = (entry) => {
+  const base = festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY, NOW_MS });
+  const g = pageGuide(entry, statusOf(entry.config, TODAY)), up = pageClimbers(entry, statusOf(entry.config, TODAY));
+  const own = g ? fp([base, g]) : base;
+  return up.length ? fp([own, up]) : own;
+};
+for (const [id, g] of Object.entries(GUIDES)) {
+  const gone = missingActs(g, actNames(id));
+  if (gone.length) console.warn(`[gen] insider guide for ${id} left off its page: ${gone.join(', ')} not on the lineup. Re-record it.`);
+}
 
 // First run has no ledger. Seeding from the sitemap already committed keeps
 // every published date that is still true, rather than announcing that all 28
@@ -1843,8 +1916,8 @@ for (const entry of REG) {
   // A ticket price also leaves the page with the calendar (OFFER_DAYS after it
   // was read), so the PR check accepts the page with or without it too.
   const offerStates = festivalFacts(id)?.offer ? [true, false] : [undefined];
-  emit(path.join(dir, 'index.html'), stub(entry, status, lastmod),
-       CHECK && !CHECK_STRICT && status ? STATUSES.flatMap(x => offerStates.map(o => [x, o])).filter(([x, o]) => x !== status || o !== undefined).map(([x, o]) => stub(entry, x, lastmod, o)) : null);
+  emit(path.join(dir, 'index.html'), pageWithGuide(entry, status, lastmod),
+       CHECK && !CHECK_STRICT && status ? STATUSES.flatMap(x => offerStates.map(o => [x, o])).filter(([x, o]) => x !== status || o !== undefined).map(([x, o]) => pageWithGuide(entry, x, lastmod, o)) : null);
   // Every open festival ships a feed, INCLUDING one whose set times are still
   // pending. A blank feed is not a fabricated one: `source` is null and each
   // act carries start "" / end "", which is a first-class state throughout —
@@ -1871,13 +1944,15 @@ for (const entry of REG) {
 const INDEX = path.join(root, 'index.html');
 let idx = readFileSync(INDEX, 'utf8');
 // Descriptive anchor text: "<festival> set times" once a schedule exists,
-// "<festival> lineup" until then. The bare name told a crawler nothing about
+// "<festival> lineup" once acts are announced, "<festival> dates" until then.
+// The bare name told a crawler nothing about
 // what the target page answers, and it is the homepage — the highest-authority
 // internal link surface on the site. The verb tracks `a.start` rather than a
 // hand-kept list, so an anchor cannot promise set times a page does not carry.
 const anchorText = (f) => {
-  const timed = scheduleActs(DS[f.config.id]?.artists).some(a => a.start && a.start !== '');
-  return `${f.config.name} ${timed ? 'set times' : 'lineup'}`;
+  const acts = scheduleActs(DS[f.config.id]?.artists);
+  const timed = acts.some(a => a.start && a.start !== '');
+  return `${f.config.name} ${timed ? 'set times' : acts.length ? 'lineup' : 'dates'}`;
 };
 const listHtml = (indent) => REG.map(f =>
   `${indent}<li><a href="/f/${f.config.id}/">${esc(anchorText(f))}</a> — ${esc(f.config.dates)} · ${esc(f.config.location || '')}</li>`
@@ -1962,7 +2037,7 @@ ${appBannerMeta(ct)}
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <link rel="stylesheet" href="/artists/artists.css">
-<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-direction:column; gap:2px; } ul.sets li time { min-width:0; } }</style>
+<style>ul.sets li time { min-width:180px; } ul.sets li > span { display:flex; flex-wrap:wrap; column-gap:8px; } ul.sets li.past { opacity:.55; } details.more li.past { opacity:1; } h2 .pub { font-weight:500; } nav.letters a { padding:0 12px; } @media (max-width:640px) { ul.sets li { flex-flow:row wrap; gap:0 8px; align-items:baseline; } ul.sets li > span { display:contents; } ul.sets li a { order:-1; flex:1 0 100%; } ul.sets li time { min-width:0; } }</style>
 <script type="application/ld+json">
 ${JSON.stringify(ld, null, 2)}
 </script>
@@ -1984,7 +2059,7 @@ ${sections}
   <footer><p><a href="/past/">Past festival years</a> · <a href="/artists/">Festival artists</a> · <a href="/genres/">Genres</a> · <a href="${appStoreHref(ct)}">Get the app</a></p></footer>
 </div>
 </main>
-<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');ul.appendChild(li);}});});})();</script>
+<script>(function(){var t=new Date(),y=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);document.querySelectorAll('ul.sets').forEach(function(ul){var done=[];[].slice.call(ul.children).forEach(function(li){var e=li.getAttribute('data-end');if(e&&e<y){li.classList.add('past');done.push(li);}});if(done.length<4){done.forEach(function(li){ul.appendChild(li);});return;}var d=document.createElement('details'),s=d.appendChild(document.createElement('summary')),u=d.appendChild(document.createElement('ul'));d.className='more';u.className='sets';s.textContent='Show '+done.length+' that already happened';done.forEach(function(li){u.appendChild(li);});ul.parentNode.insertBefore(d,ul.nextSibling);});})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
@@ -2036,6 +2111,8 @@ const urls = [
   // qualifies; its ledger row is kept so its date survives the wait.
   ...REG.filter(f => pageIndexable(f, DS[f.config.id]))
     .map(f => ({ loc: `${ORIGIN}/f/${f.config.id}/`, pri: '0.8', lastmod: festivalLastmod.get(f.config.id) })),
+  { loc: `${ORIGIN}/first/`, pri: '0.7', lastmod: lastmodFor(`${ORIGIN}/first/`, fileFp('first/index.html')) },
+  { loc: `${ORIGIN}/about.html`, pri: '0.4', lastmod: lastmodFor(`${ORIGIN}/about.html`, fileFp('about.html')) },
   { loc: `${ORIGIN}/terms.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/terms.html`, fileFp('terms.html')) },
   { loc: `${ORIGIN}/privacy.html`, pri: '0.3', lastmod: lastmodFor(`${ORIGIN}/privacy.html`, fileFp('privacy.html')) },
 ];
@@ -2080,10 +2157,12 @@ ${live.map(line).join('\n')}
 - [All festivals](${ORIGIN}/welcome/): upcoming festivals and their past years
 - [Festival artists](${ORIGIN}/artists/): one page per artist, with the festivals they play
 - [Festival genres](${ORIGIN}/genres/): artists grouped by genre
+- [Who did you see first?](${ORIGIN}/first/): pick the festivals you went to and see which artists played them early, before they closed the stage
 - [Past festivals](${ORIGIN}/past/): earlier years of each festival, with the lineup, set times where published, and the source
 
 ## Optional
 
+- [About Plursky](${ORIGIN}/about.html): where the lineups and set times come from, and how to reach us
 - [Terms](${ORIGIN}/terms.html)
 - [Privacy](${ORIGIN}/privacy.html)
 `);
@@ -2094,7 +2173,7 @@ ${live.map(line).join('\n')}
 // gen-welcome-page.mjs puts no "today" in the file, so only a commit moves it.
 // Without it, running this script BEFORE gen-welcome-page left the welcome row
 // fingerprinting the old page, and plain --check passed anyway (#563).
-const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
+const COMMIT_ROWS = [`${ORIGIN}/`, `${ORIGIN}/welcome/`, `${ORIGIN}/f/`, `${ORIGIN}/first/`, `${ORIGIN}/about.html`, `${ORIGIN}/terms.html`, `${ORIGIN}/privacy.html`];
 if (CHECK && !CHECK_STRICT) {
   const committed = existsSync(LEDGER) ? JSON.parse(readFileSync(LEDGER, 'utf8')) : {};
   const published = {};

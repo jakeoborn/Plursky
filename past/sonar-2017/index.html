@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +106,7 @@
     "@type": "MusicEvent",
     "name": "Sónar Barcelona 2017",
     "url": "https://plursky.com/past/sonar-2017/",
+    "description": "Sónar Barcelona 2017 set times: 141 sets on 10 stages at Fira Montjuïc and Fira Gran Via, Jun 14–18, 2017. Every day and stage, with Nina Kraviz, Eric Prydz and Marco Carola.",
     "startDate": "2017-06-14",
     "endDate": "2017-06-18",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,34 +228,58 @@
   <span class="stamp">Past edition</span>
   <h1>Sónar Barcelona 2017</h1>
   <p class="meta">Jun 14–18, 2017 · Fira Montjuïc and Fira Gran Via</p>
-  <p class="intro">Sónar Barcelona 2017 set times and lineup: 141 sets on 10 stages at Fira Montjuïc and Fira Gran Via, Jun 14–18, 2017. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <p class="intro">Sónar Barcelona 2017 set times and lineup: 141 sets on 10 stages at Fira Montjuïc and Fira Gran Via, Jun 14–18, 2017, with <a href="/artists/nina-kraviz/">Nina Kraviz</a>, <a href="/artists/eric-prydz/">Eric Prydz</a> and <a href="/artists/marco-carola/">Marco Carola</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=sonar-2017">Open Sónar Barcelona 2017 in Plursky</a><a class="btn ghost" href="/f/sonar-2027/">Sónar Barcelona 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Sónar Barcelona 2017 set times</h2>
     <p class="note">141 sets on 10 stages. All times local (Madrid time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Wednesday, June 14</h3>
+    <span class="n">1 set</span>
+    </summary>
     <h4>SonarHall</h4>
     <ul class="sets">
       <li><time datetime="2017-06-14T20:00">20:00 – 00:00</time><span>Björk DJ Set (Opening Night - separate ticket)</span></li>
     </ul>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Thursday, June 15</h3>
+    <span class="n">31 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>SonarHall</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-15T14:30">14:30 – 15:30</time><span>Boris Chimp 504</span></li>
       <li><time datetime="2017-06-15T16:15">16:15 – 17:15</time><span><a href="/artists/tommy-cash/">Tommy Cash</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2017-06-15T18:30">18:30 – 19:30</time><span><a href="/artists/forest-swords/">Forest Swords</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2017-06-15T21:00">21:00 – 22:00</time><span>Arca (live) &amp; Jesse Kanda (AV)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarComplex</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-15T13:30">13:30 – 14:20</time><span>TodaysArt: Dopplereffekt + Antivj + Scientists + Artist-coders - Entropy</span></li>
       <li><time datetime="2017-06-15T16:00">16:00 – 16:50</time><span>TodaysArt: Dopplereffekt + Antivj + Scientists + Artist-coders - Entropy</span></li>
       <li><time datetime="2017-06-15T18:00">18:00 – 19:00</time><span>TodaysArt: Tarik Barri ft. Lea Fabrikant</span></li>
       <li><time datetime="2017-06-15T20:00">20:00 – 21:00</time><span>TodaysArt: Andy Stott</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarDôme</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-15T13:00">13:00 – 13:45</time><span>Lanoche</span></li>
       <li><time datetime="2017-06-15T13:50">13:50 – 14:50</time><span><a href="/artists/rayray/">RayRay</a></span></li>
@@ -237,7 +290,12 @@
       <li><time datetime="2017-06-15T19:15">19:15 – 20:25</time><span>RP Boo</span></li>
       <li><time datetime="2017-06-15T20:30">20:30 – 22:00</time><span><a href="/artists/denis-sulta/">Denis Sulta</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarVillage by Estrella Damm</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-15T13:00">13:00 – 14:30</time><span><a href="/artists/tutu/">Tutu</a><span class="also">Also here 2013, 2019</span></span></li>
       <li><time datetime="2017-06-15T14:30">14:30 – 15:35</time><span><a href="/artists/bflecha/">BFlecha</a><span class="also">Also here 2010, 2014</span></span></li>
@@ -249,31 +307,56 @@
       <li><time datetime="2017-06-15T21:00">21:00 – 22:00</time><span><a href="/artists/hvob/">HVOB</a></span></li>
       <li><time datetime="2017-06-15T22:10">22:10 – 00:00</time><span><a href="/artists/craig-richards/">Craig Richards</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarXS</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-15T16:00">16:00 – 16:45</time><span>Conor Thomas</span></li>
       <li><time datetime="2017-06-15T16:50">16:50 – 17:50</time><span>Toxe</span></li>
-      <li><time datetime="2017-06-15T17:55">17:55 – 18:55</time><span>BSN Posse<span class="also">Also here 2014</span></span></li>
+      <li><time datetime="2017-06-15T17:55">17:55 – 18:55</time><span><a href="/artists/bsn-posse/">BSN Posse</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2017-06-15T19:00">19:00 – 19:45</time><span><a href="/artists/yung-beef/">Yung Beef</a></span></li>
       <li><time datetime="2017-06-15T19:50">19:50 – 20:20</time><span><a href="/artists/yves-tumor/">Yves Tumor</a></span></li>
       <li><time datetime="2017-06-15T20:25">20:25 – 21:30</time><span>DJ Bus Replacement Service</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Friday, June 16</h3>
+    <span class="n">54 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>SonarHall</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T14:30">14:30 – 15:30</time><span>Kinder Malo &amp; Pimp Flaco</span></li>
       <li><time datetime="2017-06-16T16:30">16:30 – 17:30</time><span>Jacques</span></li>
-      <li><time datetime="2017-06-16T18:30">18:30 – 19:30</time><span><a href="/artists/evian-christ/">Evian Christ</a><span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2017-06-16T18:30">18:30 – 19:30</time><span><a href="/artists/evian-christ/">Evian Christ</a><span class="also">Also here 2014, 2015</span></span></li>
       <li><time datetime="2017-06-16T20:30">20:30 – 21:30</time><span><a href="/artists/clark/">Clark</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarComplex</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T14:00">14:00 – 15:00</time><span>Aitor Etxebarria</span></li>
       <li><time datetime="2017-06-16T16:00">16:00 – 17:00</time><span>LCC<span class="also">Also here 2015</span></span></li>
       <li><time datetime="2017-06-16T18:00">18:00 – 19:00</time><span>Elysia Crampton</span></li>
       <li><time datetime="2017-06-16T20:00">20:00 – 20:45</time><span>Nonotak</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarDôme</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T13:00">13:00 – 13:45</time><span>Julián Mayorga</span></li>
       <li><time datetime="2017-06-16T13:50">13:50 – 15:00</time><span>Etyen</span></li>
@@ -285,7 +368,12 @@
       <li><time datetime="2017-06-16T19:50">19:50 – 20:50</time><span>Marie Davidson presents &quot;Bullshit Threshold&quot;</span></li>
       <li><time datetime="2017-06-16T21:00">21:00 – 22:00</time><span>Floorplan Live (Robert Hood &amp; Lyric Hood)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarVillage by Estrella Damm</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T13:00">13:00 – 14:00</time><span>Diego Armando</span></li>
       <li><time datetime="2017-06-16T14:00">14:00 – 15:00</time><span><a href="/artists/playback-maracas/">Playback Maracas</a></span></li>
@@ -296,7 +384,12 @@
       <li><time datetime="2017-06-16T19:35">19:35 – 20:50</time><span>Fat Freddy's Drop</span></li>
       <li><time datetime="2017-06-16T21:00">21:00 – 23:00</time><span><a href="/artists/damian-lazarus/">Damian Lazarus</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarXS</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T16:00">16:00 – 16:45</time><span>Juan Ingaramo</span></li>
       <li><time datetime="2017-06-16T16:50">16:50 – 17:50</time><span>Kablam</span></li>
@@ -305,13 +398,23 @@
       <li><time datetime="2017-06-16T19:15">19:15 – 20:15</time><span>DJ Florentino</span></li>
       <li><time datetime="2017-06-16T20:20">20:20 – 21:30</time><span><a href="/artists/kiddy-smile/">Kiddy Smile</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarCar</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T00:00">00:00 – 06:00</time><span>Masters At Work (6h set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarClub</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2017-06-16T21:30">21:30 – 22:25</time><span>Mario Nieto<span class="also">Also here 2014</span></span></li>
+      <li><time datetime="2017-06-16T21:30">21:30 – 22:25</time><span><a href="/artists/mario-nieto/">Mario Nieto</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2017-06-16T22:30">22:30 – 23:30</time><span><a href="/artists/dj-shadow/">DJ Shadow</a></span></li>
       <li><time datetime="2017-06-16T23:35">23:35 – 00:55</time><span>Jon Hopkins (DJ)</span></li>
       <li><time datetime="2017-06-16T01:00">01:00 – 02:15</time><span><a href="/artists/moderat/">Moderat</a><span class="also">Also here 2014, 2022</span></span></li>
@@ -319,7 +422,12 @@
       <li><time datetime="2017-06-16T03:50">03:50 – 05:00</time><span><a href="/artists/soulwax/">Soulwax</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2017-06-16T05:10">05:10 – 07:00</time><span><a href="/artists/dubfire/">Dubfire</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarLab</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T21:30">21:30 – 22:25</time><span>Ches</span></li>
       <li><time datetime="2017-06-16T22:30">22:30 – 23:25</time><span>Sandro Jeeawock</span></li>
@@ -331,31 +439,56 @@
       <li><time datetime="2017-06-16T04:10">04:10 – 05:10</time><span><a href="/artists/lunice/">Lunice</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2017-06-16T05:15">05:15 – 07:00</time><span><a href="/artists/benji-b/">Benji B</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarPub by Thunder Bitch</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-16T22:00">22:00 – 23:20</time><span>Judah<span class="also">Also here 2011</span></span></li>
       <li><time datetime="2017-06-16T23:30">23:30 – 00:30</time><span><a href="/artists/anderson-paak-and-the-free-nationals/">Anderson .Paak &amp; The Free Nationals</a></span></li>
       <li><time datetime="2017-06-16T00:35">00:35 – 01:35</time><span><a href="/artists/clams-casino/">Clams Casino</a></span></li>
-      <li><time datetime="2017-06-16T01:45">01:45 – 03:15</time><span><a href="/artists/nicolas-jaar/">Nicolas Jaar</a><span class="also">Also here 2011, 2012, 2013</span></span></li>
+      <li><time datetime="2017-06-16T01:45">01:45 – 03:15</time><span><a href="/artists/nicolas-jaar/">Nicolas Jaar</a><span class="also">Also here 2011–2013</span></span></li>
       <li><time datetime="2017-06-16T03:20">03:20 – 05:00</time><span><a href="/artists/derrick-carter/">Derrick Carter</a></span></li>
       <li><time datetime="2017-06-16T05:05">05:05 – 07:00</time><span><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2012</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Saturday, June 17</h3>
+    <span class="n">54 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>SonarHall</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T14:30">14:30 – 15:15</time><span><a href="/artists/animic/">Anímic</a></span></li>
       <li><time datetime="2017-06-17T16:30">16:30 – 17:30</time><span>GAIKA</span></li>
       <li><time datetime="2017-06-17T18:30">18:30 – 19:30</time><span>Nosaj Thing + Daito Manabe</span></li>
       <li><time datetime="2017-06-17T20:30">20:30 – 21:30</time><span><a href="/artists/sohn/">Sohn</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarComplex</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T14:00">14:00 – 15:00</time><span>Connectome</span></li>
       <li><time datetime="2017-06-17T16:00">16:00 – 17:00</time><span>Nico Muhly</span></li>
       <li><time datetime="2017-06-17T18:00">18:00 – 19:00</time><span>Valgeir Sigurdsson</span></li>
       <li><time datetime="2017-06-17T20:00">20:00 – 21:00</time><span><a href="/artists/amnesia-scanner/">Amnesia Scanner</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarDôme</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T13:00">13:00 – 13:35</time><span>Ghostly Enemies</span></li>
       <li><time datetime="2017-06-17T13:45">13:45 – 14:25</time><span>Huma</span></li>
@@ -367,7 +500,12 @@
       <li><time datetime="2017-06-17T19:35">19:35 – 20:35</time><span><a href="/artists/thundercat/">Thundercat</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2017-06-17T20:45">20:45 – 22:00</time><span>Star Eyes b2b Jubilee</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarVillage by Estrella Damm</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T13:00">13:00 – 14:00</time><span>Pauk</span></li>
       <li><time datetime="2017-06-17T14:00">14:00 – 14:45</time><span>Fira Fem</span></li>
@@ -379,7 +517,12 @@
       <li><time datetime="2017-06-17T20:10">20:10 – 21:10</time><span><a href="/artists/keys-n-krates/">Keys N Krates</a><span class="also">Also here 2012</span></span></li>
       <li><time datetime="2017-06-17T21:15">21:15 – 23:00</time><span><a href="/artists/optimo/">Optimo</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarXS</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T16:00">16:00 – 16:40</time><span>Oblique &amp; Carlos Bayona</span></li>
       <li><time datetime="2017-06-17T16:45">16:45 – 17:45</time><span>Aethereal Arthropod</span></li>
@@ -388,11 +531,21 @@
       <li><time datetime="2017-06-17T19:40">19:40 – 20:25</time><span>Dellafuente y Maka</span></li>
       <li><time datetime="2017-06-17T20:30">20:30 – 21:30</time><span>Total Freedom</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarCar</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T00:00">00:00 – 06:00</time><span>Seth Troxler &amp; Tiga (6h set)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarClub</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T21:30">21:30 – 22:40</time><span>Fran Lenaers</span></li>
       <li><time datetime="2017-06-17T22:45">22:45 – 23:45</time><span>Cerrone</span></li>
@@ -402,17 +555,27 @@
       <li><time datetime="2017-06-17T04:00">04:00 – 05:30</time><span><a href="/artists/eric-prydz/">Eric Prydz</a><span class="also">Also here 2022, 2025</span></span></li>
       <li><time datetime="2017-06-17T05:35">05:35 – 07:00</time><span><a href="/artists/marco-carola/">Marco Carola</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarLab</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T21:30">21:30 – 22:25</time><span><a href="/artists/ylia/">Ylia</a><span class="also">Also here 2019</span></span></li>
-      <li><time datetime="2017-06-17T22:30">22:30 – 23:20</time><span><a href="/artists/overmono/">Overmono</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2017-06-17T22:30">22:30 – 23:20</time><span><a href="/artists/overmono/">Overmono</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2017-06-17T23:30">23:30 – 00:30</time><span>Carl Craig presents Versus Synthesizer Ensemble</span></li>
       <li><time datetime="2017-06-17T00:40">00:40 – 01:40</time><span>t q d (royal t, dj q &amp; flava d)</span></li>
-      <li><time datetime="2017-06-17T01:45">01:45 – 03:00</time><span>Beautiful Swimmers</span></li>
+      <li><time datetime="2017-06-17T01:45">01:45 – 03:00</time><span><a href="/artists/beautiful-swimmers/">Beautiful Swimmers</a></span></li>
       <li><time datetime="2017-06-17T03:05">03:05 – 05:00</time><span>Marcel Dettmann &amp; Dr. Rubinstein</span></li>
       <li><time datetime="2017-06-17T05:05">05:05 – 07:00</time><span>Daphni &amp; Hunee</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>SonarPub by Thunder Bitch</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2017-06-17T22:00">22:00 – 22:50</time><span>Fuego Squad: DJ2D2 &amp; Will Blake</span></li>
       <li><time datetime="2017-06-17T23:00">23:00 – 00:15</time><span>Fat Freddy's Drop</span></li>
@@ -422,10 +585,24 @@
       <li><time datetime="2017-06-17T04:00">04:00 – 05:00</time><span>Vitalic - ODC live</span></li>
       <li><time datetime="2017-06-17T05:05">05:05 – 07:00</time><span><a href="/artists/the-black-madonna/">The Black Madonna</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Sunday, June 18</h3>
+    <span class="n">1 set</span>
+    </summary>
     <h4>L'Auditori</h4>
     <ul class="sets">
       <li><time datetime="2017-06-18T20:30">20:30 – 21:30</time><span>Closing Night &quot;Death Speaks&quot; by David Lang: performed by Stargaze and Nico Muhly</span></li>
+    </ul>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Sónar Barcelona 2017, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/overmono/">Overmono</a><span class="note"><b>22:30</b> 2nd of 7 sets on SonarLab</span><span class="note"><b class="hot">03:00</b> Last set on Occident, Primavera Sound 2026</span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -442,13 +619,17 @@
       <li>Avalon Emerson &amp; Courtesy</li>
       <li><a href="/artists/bad-gyal/">Bad Gyal</a><span class="also">Also here 2019, 2023</span></li>
       <li><a href="/artists/bawrut/">Bawrut</a><span class="also">Also here 2018</span></li>
-      <li>Beautiful Swimmers</li>
+      <li><a href="/artists/beautiful-swimmers/">Beautiful Swimmers</a></li>
       <li><a href="/artists/bejo/">Bejo</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 127 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/benji-b/">Benji B</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/bflecha/">BFlecha</a><span class="also">Also here 2010, 2014</span></li>
       <li>Björk DJ Set (Opening Night - separate ticket)</li>
       <li>Boris Chimp 504</li>
-      <li>BSN Posse<span class="also">Also here 2014</span></li>
+      <li><a href="/artists/bsn-posse/">BSN Posse</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/c-tangana/">C. Tangana</a><span class="also">Also here 2013, 2022</span></li>
       <li>c/o pop: Lena Willikens</li>
       <li>c/o pop: Roosevelt</li>
@@ -482,7 +663,7 @@
       <li>Elysia Crampton</li>
       <li><a href="/artists/eric-prydz/">Eric Prydz</a><span class="also">Also here 2022, 2025</span></li>
       <li>Etyen</li>
-      <li><a href="/artists/evian-christ/">Evian Christ</a><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/evian-christ/">Evian Christ</a><span class="also">Also here 2014, 2015</span></li>
       <li>Fat Freddy's Drop</li>
       <li>Father ft. Danger Incorporated</li>
       <li>Fira Fem</li>
@@ -518,7 +699,7 @@
       <li>Marcel Dettmann &amp; Dr. Rubinstein</li>
       <li><a href="/artists/marco-carola/">Marco Carola</a></li>
       <li>Marie Davidson presents &quot;Bullshit Threshold&quot;</li>
-      <li>Mario Nieto<span class="also">Also here 2014</span></li>
+      <li><a href="/artists/mario-nieto/">Mario Nieto</a><span class="also">Also here 2014</span></li>
       <li>Masters At Work (6h set)</li>
       <li><a href="/artists/matmos/">Matmos</a><span class="also">Also here 2014</span></li>
       <li>MIIIN</li>
@@ -526,7 +707,7 @@
       <li>Nadia Rose</li>
       <li><a href="/artists/nick-hook/">Nick Hook</a><span class="also">Also here 2015</span></li>
       <li>Nico Muhly</li>
-      <li><a href="/artists/nicolas-jaar/">Nicolas Jaar</a><span class="also">Also here 2011, 2012, 2013</span></li>
+      <li><a href="/artists/nicolas-jaar/">Nicolas Jaar</a><span class="also">Also here 2011–2013</span></li>
       <li><a href="/artists/nina-kraviz/">Nina Kraviz</a><span class="also">Also here 2012</span></li>
       <li>Nonotak</li>
       <li>Nosaj Thing + Daito Manabe</li>
@@ -572,21 +753,22 @@
       <li><a href="/artists/yves-tumor/">Yves Tumor</a></li>
       <li>Zutzut &amp; Imaabs</li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2017 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Sónar Barcelona in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/nicolas-jaar/">Nicolas Jaar</a> <span class="note">4 years: 2011, 2012, 2013, 2017</span></li>
+      <li><a href="/artists/nicolas-jaar/">Nicolas Jaar</a> <span class="note">4 years: 2011–2013, 2017</span></li>
       <li><a href="/artists/bad-gyal/">Bad Gyal</a> <span class="note">3 years: 2017, 2019, 2023</span></li>
       <li><a href="/artists/bflecha/">BFlecha</a> <span class="note">3 years: 2010, 2014, 2017</span></li>
       <li><a href="/artists/c-tangana/">C. Tangana</a> <span class="note">3 years: 2013, 2017, 2022</span></li>
       <li><a href="/artists/eric-prydz/">Eric Prydz</a> <span class="note">3 years: 2017, 2022, 2025</span></li>
+      <li><a href="/artists/evian-christ/">Evian Christ</a> <span class="note">3 years: 2014, 2015, 2017</span></li>
       <li><a href="/artists/moderat/">Moderat</a> <span class="note">3 years: 2014, 2017, 2022</span></li>
       <li><a href="/artists/tutu/">Tutu</a> <span class="note">3 years: 2013, 2017, 2019</span></li>
       <li><a href="/artists/aj-tracey/">AJ Tracey</a> <span class="note">2 years: 2017, 2022</span></li>
       <li><a href="/artists/amnesia-scanner/">Amnesia Scanner</a> <span class="note">2 years: 2017, 2022</span></li>
-      <li><a href="/artists/bawrut/">Bawrut</a> <span class="note">2 years: 2017, 2018</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -609,10 +791,12 @@
       <li><a href="/past/sonar-2011/">2011</a></li>
       <li><a href="/past/sonar-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>1 of the 139 acts</strong> is on the <a href="/past/sonar-2016/">2016 bill</a> too: <a href="/artists/the-black-madonna/">The Black Madonna</a>.</p>
+    <p class="shared"><strong>1 of the 139 acts</strong> is on the <a href="/past/sonar-2018/">2018 bill</a> too: <a href="/artists/bawrut/">Bawrut</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2018-06-15.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20180615215543/https://sonar.es/en/2017/schedules" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://sonar.es/en" rel="nofollow noopener">Official site</a></li>
@@ -621,7 +805,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

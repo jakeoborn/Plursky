@@ -1,6 +1,6 @@
 ﻿// Screen shell + bottom tab nav + shared atoms
 
-function Screen({ children, bg = "var(--paper)", pad = true, ink = "var(--ink)", scope }) {
+function ScreenFrame({ children, bg = "var(--paper)", pad = true, ink = "var(--ink)", scope }) {
   return (
     <div data-screen={scope} style={{
       position: "absolute", inset: 0,
@@ -400,18 +400,44 @@ function _artistImageShowable(rec, now = Date.now()) {
   return false;
 }
 
+// The person to look up for a billing's photo: the act's name without the note
+// printed after it. "Wooli (Sunset Set)" is Wooli, "Boys Noize Live" is Boys
+// Noize, "Paul van Dyk presents ..." is Paul van Dyk. Kept whole: a country or
+// other tag that tells namesakes apart ("Marian (BR)"), a label's "Presents:"
+// slot, a b2b or an "x" pairing, and an act simply called "Live".
+function photoLookupName(name) {
+  const raw = String(name || "").trim();
+  const K = window.PlurskyArtistKey;
+  let s = K ? K.splitSetTag(raw).name : raw;
+  s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "")
+    .replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "")
+    .replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
+  return s || raw;
+}
+
 // Reviewed self-hosted artwork wins over temporary platform images. It is
 // keyed by artist key (data/artist-key.js), so "Lorde", "LORDE" and a set-tag
 // billing all find the one reviewed photo. The build
 // validates source, license, attribution and asset hash; localStorage cannot
 // promote an arbitrary URL to permanent artwork.
+function permanentArtistKey(name) {
+  const K = window.PlurskyArtistKey, all = window.PLURSKY_ARTIST_PHOTOS;
+  // A "(... Classics)" billing keeps its own key: the reviewed photo is for the act's
+  // main billing (test-artist-photo-ledger), so that set asks Spotify instead.
+  const plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  return [name, plain].map(n => K.artistKey(n || "")).find(k => all?.[k]) || "";
+}
 function getPermanentArtistImage(name) {
-  const rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
+  const rec = window.PLURSKY_ARTIST_PHOTOS?.[permanentArtistKey(name)];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.sourceUrl) return null;
   // An official publication has no licence (the page is not a grant); every other source does.
   if (rec.source === "official" ? !rec.publisher : (!rec.license || !rec.licenseUrl)) return null;
+  // Whole-catalog photos are not bundled into the native app: there they load
+  // from plursky.com (same rule as festivalGallerySrc, home.jsx).
+  if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol)))
+    return { ...rec, url: "https://plursky.com/" + rec.url.slice(2) };
   return rec;
 }
 
@@ -439,6 +465,17 @@ function artistFaceStyle(rec) {
     out.transformOrigin = `${_pct((X - ox) / (1 - side))} ${_pct((Y - oy) / (1 - side))}`;
   }
   return out;
+}
+
+// The wide header on an artist page: `boxAspect` is its width over height. The
+// face sits across the middle and 40% down, above the name and clear of the
+// buttons; a close-up sits a little lower, to keep the hair. Null keeps the fixed crop.
+function artistHeroPosition(rec, boxAspect) {
+  const f = rec && rec.face;
+  if (!f || !(boxAspect > 0)) return null;
+  const [x, y, w, h, ar] = f, W = ar / boxAspect, H = boxAspect / ar; // the photo, in boxes
+  if (W > 1.001) return `${_pct(((x + w / 2) * W - 0.5) / (W - 1))} 50%`;
+  return H > 1.001 ? `50% ${_pct(((y + h / 2) * H - Math.min(0.5, Math.max(0.4, h * H / 2 + 0.2))) / (H - 1))}` : "50% 50%";
 }
 
 // The entry to SHOW for an artist, or null (missing, expired, or unknown).
@@ -658,7 +695,8 @@ function nameLookupHeld(name) {
     for (const [id, d] of Object.entries(sets)) for (const a of d.artists || []) {
       const billed = _spotifyNameKey(a.name);
       if (!a.unlinked) linked.add(billed);
-      else { if (id === fest) here.add(billed); if (a.unlinked !== "namesake") only.add(billed); }
+      // The act sheet's B2B tabs look up each half, so an unlinked pair holds both.
+      else for (const n of new Set([a.name, ..._b2bParts(a.name)].map(_spotifyNameKey))) { if (id === fest) here.add(n); if (a.unlinked !== "namesake") only.add(n); }
     }
     _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
   }
@@ -673,15 +711,17 @@ function _spotifyExactArtist(items, name) {
 }
 // The proxy's answer for one name: { url, spotifyId } or null. Stores the URL
 // (24 h) so every face of this act picks it up.
-function _fetchProxyPhoto(name) {
-  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
+function _fetchProxyPhoto(billed) {
+  const name = photoLookupName(billed);
+  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) { _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60); return null; }
     if (r.status === 404 || r.status === 503) { _photoProxyOff = true; return null; }
     return r.ok ? r.json() : null;
   }).then(d => {
     if (!d || !d.url) return null;
-    putArtistImage(name, d.url, "spotify", { spotifyId: d.spotifyId });
+    // Filed under the printed billing, which is what every face reads.
+    putArtistImage(billed, d.url, "spotify", { spotifyId: d.spotifyId });
     return { url: d.url, spotifyId: d.spotifyId || null };
   }).catch(() => null);
 }
@@ -696,11 +736,12 @@ function _drainPhotoQueue() {
     _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
     return;
   }
+  const look = photoLookupName(name);
   fetch(
-    `https://api.spotify.com/v1/search?q=${encodeURIComponent(name)}&type=artist&limit=10`,
+    `https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`,
     { headers: { Authorization: "Bearer " + localStorage.getItem("spotify_token") } }
   ).then(r => r.ok ? r.json() : null).then(d => {
-    const match = _spotifyExactArtist(d?.artists?.items, name);
+    const match = _spotifyExactArtist(d?.artists?.items, look);
     const img = match?.images?.[0]?.url || null;
     if (img) putArtistImage(name, img, "spotify", { spotifyId: match.id });
     resolve(img);
@@ -763,7 +804,7 @@ const ARTIST_PHOTO_MACHINE = createMachine({
     none: {
       MOUNT: _apAsk, PARAM_CHANGE: _apAsk, CACHE_HIT: null, CACHE_MISS: null,
       FETCH_RESOLVE: null, FETCH_MISS: null, FETCH_REJECT: null,
-      CACHE_WRITTEN: _apWritten, CACHE_EXPIRED: null, RETRY: (ctx, p) => (ctx.name ? _apReread("retry")(ctx, p) : null), ONLINE: null, UNMOUNT: _apStop,
+      CACHE_WRITTEN: _apWritten, CACHE_EXPIRED: null, RETRY: (ctx, p) => (ctx.name ? _apReread("retry")(ctx) : null), ONLINE: null, UNMOUNT: _apStop,
     },
     loading: {
       MOUNT: null, PARAM_CHANGE: _apAsk,
@@ -1066,7 +1107,9 @@ function _duoFaceAccent() {
     return e && /^#[0-9a-f]{6}$/i.test(e.accent || "") ? e.accent : null;
   } catch { return null; }
 }
-function DuoFace({ name, size, ring = "", style, className = "" }) {
+// `tone` tints the initials with another colour than the festival's own (the
+// Lineup passes the stage's hue, so an act with no photo still says where).
+function DuoFace({ name, size, ring = "", style, className = "", tone = /** @type {string|null} */ (null) }) {
   const resolved = useArtistPhoto(name);
   const rec = getArtistImage(name);
   // A URL is not bytes: offline, a ledger portrait the SW never cached (or a
@@ -1076,21 +1119,34 @@ function DuoFace({ name, size, ring = "", style, className = "" }) {
   const photo = resolved && resolved !== failed ? resolved : null;
   return (
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
-      data-photo-source={photo ? (rec?.source || "") : "initials"}
-      style={{ ...(!photo && _duoFaceAccent() ? { "--face-acc": _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
+      data-photo-source={photo ? (rec?.source || "") : "initials"} data-tone={!photo && tone ? "" : undefined}
+      style={{ ...(!photo && (tone || _duoFaceAccent()) ? { "--face-acc": tone || _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
       {photo ? <img src={photo} alt="" style={rec && rec.url === photo ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
 }
+// A photo tile with the act's name on it. Only a reviewed ledger photo may
+// carry words (Spotify's terms keep text off its pictures), so an act without
+// one gets no tile; callers filter with getPermanentArtistImage.
+function VxFaceTile({ name, sub = "", onClick, big = false, ...rest }) {
+  const rec = getPermanentArtistImage(name);
+  const [failed, setFailed] = React.useState(false);
+  return (
+    <button type="button" className={`vx-tile vx-face${big ? " vx-big" : ""}`} onClick={onClick} {...rest}>
+      {rec && !failed && <span className="vx-media" aria-hidden="true"><img src={rec.url} alt="" loading="lazy" decoding="async" style={artistFaceStyle(rec)} onError={() => setFailed(true)} /></span>}
+      <span className="vx-text"><b className="duo-name">{name}</b>{sub && <span>{sub}</span>}</span>
+    </button>
+  );
+}
 // A pair's layout lives in CSS (.duo-avp / .duo-avp-a / .duo-avp-b with --av as the slot):
 // the board overlaps the two faces in one slot; the print sets them side by side, whole.
-function DuoAvatar({ name, size = 40, ring = "" }) {
+function DuoAvatar({ name, size = 40, ring = "", tone = /** @type {string|null} */ (null) }) {
   const ms = _duoMembers(name);
-  if (ms.length < 2) return <DuoFace name={name} size={size} ring={ring} />;
+  if (ms.length < 2) return <DuoFace name={name} size={size} ring={ring} tone={tone} />;
   return (
     <span className="duo-avp" aria-hidden="true" data-pair={name} style={{ "--av": size + "px" }}>
-      <DuoFace name={ms[0]} ring={ring} className="duo-avp-a" />
-      <DuoFace name={ms[1]} ring={ring} className="duo-avp-b" />
+      <DuoFace name={ms[0]} ring={ring} tone={tone} className="duo-avp-a" />
+      <DuoFace name={ms[1]} ring={ring} tone={tone} className="duo-avp-b" />
     </span>
   );
 }
@@ -1702,7 +1758,7 @@ function setTrackIngestDrain(r) {
 let _setTrackDraining = null;
 function setTrackDrainNative() {
   const P = _setTrackNative();
-  if (!P) return Promise.resolve(0);
+  if (!P || window.sbPageLeaving?.()) return Promise.resolve(0); // reading empties it, and this page can no longer store it
   if (_setTrackDraining) return _setTrackDraining;
   _setTrackDraining = P.drain()
     .then(r => setTrackIngestDrain(r))
@@ -2339,7 +2395,7 @@ function NotificationsCard({ state }) {
           {_REMINDER_LEAD_OPTIONS.map(m => {
             const on = m === leadMin;
             return (
-              <button key={m} onClick={() => onPickLead(m)} className="mono" style={{
+              <button key={m} onClick={() => onPickLead(m)} aria-label={`${m} minutes before`} aria-pressed={on} className="mono hit" style={{
                 padding: "4px 9px", borderRadius: 999, cursor: "pointer",
                 background: on ? "var(--s1)" : "transparent", boxShadow: on ? "var(--e1)" : "none",
                 color: on ? "var(--ink)" : "var(--ink-2)",
@@ -2557,8 +2613,9 @@ function FestivalThumb({ entry, size = 56, editorial = false }) {
   );
 }
 // ── Photo credits (one path for every licensed photo) ──
-// A Commons, press-kit or official photo is shown with its credit: the author
-// linked to the source page, the licence linked to its deed (for an official
+// No picture carries a line of its own. The names live on
+// one page, photo-credits.html (Me > Photo credits), and in the festival
+// switcher's sheet below. A credit is the author linked to the source page, the licence linked to its deed (for an official
 // publication, the publishing page itself), and what was changed.
 // Artist heroes, onboarding portraits and festival art all call this, so the
 // credit reads the same everywhere. Share cards export plain (no credit line).
@@ -2567,34 +2624,8 @@ function photoLicenseLabel(id) {
   return String(id || "").replace(/^CC-/, "CC ").replace(/-(\d)/, " $1").replace(/-DE$/, " DE").replace(/^(Public|Press)-/, "$1 ");
 }
 const _photoCreditLink = { color: "inherit", textDecoration: "underline", textUnderlineOffset: 2 };
-// The credit for one reviewed artist photo, built in ONE place for every door
-// that shows it (artist hero, onboarding/recap card). An official publication
-// carries no licence: it names the photographer when the source does
-// ("Photo: Jane Doe · via Label"), else the publisher as the SOURCE
-// ("Source: Label"), never the publisher as photographer (Instinct, Dec 20).
-function artistPhotoCredit(rec, changes = "Cropped") {
-  if (!rec || !rec.author || !rec.sourceUrl) return null;
-  if (rec.source === "official") return rec.publisher ? { official: true, author: rec.author, sourceUrl: rec.sourceUrl, via: rec.photographer ? rec.publisher : null, changes } : null;
-  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
-  return { author: rec.author, sourceUrl: rec.sourceUrl, license: rec.license, licenseUrl: rec.licenseUrl, changes };
-}
-// credit: { author, sourceUrl, license (id), licenseUrl, changes } or, for an
-// official publication, { official, author, sourceUrl, via, changes }.
+// credit: { author, sourceUrl, license (id), licenseUrl, changes }.
 function PhotoCredit({ credit, style, ...rest }) {
-  if (credit && credit.official && credit.author && credit.sourceUrl) {
-    const changes = credit.changes || "";
-    const label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
-    return (
-      <div aria-label={label + (changes ? ", " + changes.toLowerCase() : "")} {...rest} style={{
-        fontSize: "var(--fs-label)", lineHeight: "16px", color: "var(--text-3)", ...style,
-      }}>
-        {credit.via ? null : "Source: "}
-        <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" style={_photoCreditLink}>{credit.author}</a>
-        {credit.via ? " · via " + credit.via : ""}
-        {changes ? " · " + changes : ""}
-      </div>
-    );
-  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   const lic = photoLicenseLabel(credit.license), changes = credit.changes || "";
   return (
@@ -2604,6 +2635,21 @@ function PhotoCredit({ credit, style, ...rest }) {
       <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer" style={_photoCreditLink}>{credit.author}</a>
       {" · "}<a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer" style={_photoCreditLink}>{lic}</a>
       {changes ? " · " + changes : ""}
+    </div>
+  );
+}
+// The way from a screen that shows ledger photos to their names: a quiet text
+// link at the foot of the screen, never on a picture. `artist` opens that
+// act's own row when it has one (its page shows other acts' faces too).
+function PhotoCreditLink({ artist = null, style = {} }) {
+  const rec = artist ? getPermanentArtistImage(artist) : null;
+  const hash = rec ? "#a-" + permanentArtistKey(artist) : "";
+  return (
+    <div style={{ textAlign: "center", padding: "8px 0 4px", ...style }}>
+      <a href={"https://plursky.com/photo-credits.html" + hash} target="_blank" rel="noopener noreferrer" data-photo-credits-link
+        style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 12px", font: "400 13px/1.3 var(--f-ui)", color: "var(--ink-2)", textDecoration: "underline", textUnderlineOffset: 2 }}>
+        {rec ? "Photo credit" : "Photo credits"}
+      </a>
     </div>
   );
 }
@@ -2728,13 +2774,15 @@ function FestivalSwitcher({ onClose }) {
     if (isActive) parts.push(<span key="a" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Active</span>);
     else if (phase(f) === "ended") parts.push(<span key="e">Ended</span>);
     else if (!f.available) {
-      parts.push(<span key="l">{f.previewOnly ? "Early access" : "Soon"}</span>);
+      parts.push(<span key="l">{f.previewOnly ? "Early access" : "Lineup soon"}</span>);
       if (lookBack) parts.push(<span key="lb" style={{ color: "var(--signal-ink)", fontWeight: 600 }}>Look back: {lookBack.year}</span>);
     }
     // Open, lineup in, schedule still to come — say so BEFORE the switch, so
-    // nobody taps in expecting a timetable and finds a list of dashes.
-    else if (f.scheduleTBA) parts.push(<span key="tba">Set times TBA</span>);
+    // nobody taps in expecting a timetable and finds a list of dashes. The
+    // words are the home list's (_landingFestivalState), so both agree.
+    else if (f.scheduleTBA) parts.push(<span key="tba">Lineup out</span>);
     else if (st.saved && !st.conflicts) parts.push(<span key="r" style={{ color: "var(--acc-ink)", fontWeight: 650 }}>Ready</span>);
+    else if (!st.saved) parts.push(<span key="out">Set times out</span>);
     return (
       <button key={f.config.id} onClick={() => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f)} disabled={locked}
         aria-current={isActive ? "true" : undefined}
@@ -2805,7 +2853,7 @@ function FestivalSwitcher({ onClose }) {
       </button>
       <p style={{ margin: "16px 0", fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>
         Switching reloads the app with that festival's lineup and map.
-        {festivalPhotoCredits().length > 0 && <> <button data-photo-credits-open="1" onClick={() => setCreditsOpen(true)} style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", textDecoration: "underline", textUnderlineOffset: 2, cursor: "pointer" }}>Photo credits</button></>}
+        {festivalPhotoCredits().length > 0 && <> <button data-photo-credits-open="1" className="hit" onClick={() => setCreditsOpen(true)} style={{ background: "none", border: 0, padding: 0, font: "inherit", color: "inherit", textDecoration: "underline", textUnderlineOffset: 2, cursor: "pointer" }}>Photo credits</button></>}
       </p>
       {creditsOpen && <PhotoCreditsSheet onClose={() => setCreditsOpen(false)} />}
       <FieldButton onClick={() => { onClose(); (window._pushNav || (() => {}))({ tab: "lineup", artist: null }); }}>Build plan</FieldButton>
@@ -3709,10 +3757,17 @@ if (!window._appearanceNativeInited && window.PlurskyAppearance) {
 // A fit is keyed on the name and its width: an ordinary re-render (a colour
 // mode switch, a fold of the header) must not re-measure a name that sits on
 // the borderline, or it can land a pixel the other way and reflow the list.
+// The size an element was given, in px. With the iPhone's text size on, WebKit
+// reports the scaled size; writing that back would scale the name twice.
+function _givenPx(el) {
+  const T = window.PlurskyTextSize;
+  return T ? T.px(el) : parseFloat(getComputedStyle(el).fontSize);
+}
+const _textScale = () => (window.PlurskyTextSize ? window.PlurskyTextSize.scale() : 1);
 function fitName(el, force) {
-  const key = el.textContent + "|" + el.clientWidth;
+  const key = el.textContent + "|" + el.clientWidth + "|" + _textScale();
   if (!force && el.dataset.fitKey === key) return;
-  const base = parseFloat(el.dataset.fitBase || getComputedStyle(el).fontSize);
+  const base = parseFloat(el.dataset.fitBase || _givenPx(el));
   if (!el.dataset.fitBase) el.dataset.fitBase = String(base);
   const min = parseFloat(el.dataset.fitMin || "14");
   el.style.whiteSpace = "nowrap"; el.style.fontSize = base + "px";
@@ -3725,7 +3780,7 @@ function fitName(el, force) {
   let size = base;
   while (over() && size > min) { size -= 1; el.style.fontSize = size + "px"; }
   if (over()) el.style.whiteSpace = "normal";
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + _textScale();
 }
 function fitNames(root, force) {
   if (!root) return;
@@ -3812,12 +3867,12 @@ function fitWords(el) {
   for (const n of nodes) n.style.setProperty("transition", "none", "important");
   const done = () => { nodes.forEach((n, i) => { if (trs[i][0]) n.style.setProperty("transition", trs[i][0], trs[i][1]); else n.style.removeProperty("transition"); }); };
   const cs = getComputedStyle(el);
-  const cur = parseFloat(cs.fontSize);
+  const cur = _givenPx(el);
   if (el.dataset.fitSet == null || Math.abs(cur - parseFloat(el.dataset.fitSet)) > 0.1) el.dataset.fitBase = String(cur);
   const base = parseFloat(el.dataset.fitBase);
   // The face is part of the key: a family swap (a fallback replaced) changes
   // every word's width without moving the box.
-  const key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  const key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   if (el.dataset.fitKey === key) { done(); return; }
   // Words split on space, hyphen, dash, slash and the middot: a break AFTER
   // "Auto-" is a hyphen doing its job, not a word broken inside itself.
@@ -3855,17 +3910,17 @@ function fitWords(el) {
     const w0 = el.getBoundingClientRect().width;
     if (size > min) {
       set(size - 1);
-      const took = Math.abs(parseFloat(getComputedStyle(el).fontSize) - (size - 1)) < 0.1;
+      const took = Math.abs(_givenPx(el) - (size - 1)) < 0.1;
       if (!took || el.getBoundingClientRect().width < w0 - 0.5) {
         _fitSize(el, null); el.style.overflowWrap = "";
-        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily; done(); return;
+        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily; done(); return;
       }
       size -= 1;
     }
     while (broken() && size > min) { size -= 1; set(size); }
     if (broken()) el.style.overflowWrap = "anywhere";
   }
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   done();
 }
 // Siblings sharing a data-fit-group (the tab labels) then all take the
@@ -3874,8 +3929,8 @@ function fitWordGroups(r) {
   const groups = {};
   for (const n of r.querySelectorAll("[data-fit-group]")) (groups[n.dataset.fitGroup] ||= []).push(n);
   for (const g of Object.values(groups)) {
-    const size = Math.min(...g.map(n => parseFloat(getComputedStyle(n).fontSize)));
-    for (const n of g) if (Math.abs(parseFloat(getComputedStyle(n).fontSize) - size) > 0.1) _fitSize(n, size);
+    const size = Math.min(...g.map(n => _givenPx(n)));
+    for (const n of g) if (Math.abs(_givenPx(n) - size) > 0.1) _fitSize(n, size);
   }
 }
 // One observer for the whole app, so no screen can forget to fit: new text is
@@ -3935,6 +3990,8 @@ if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationO
     // A mode switch re-renders without moving a box, so nothing above fires:
     // settle now, so the switched page matches a fresh load in that mode.
     try { window.PlurskyAppearance && window.PlurskyAppearance.onChange(() => { settle(); settleSoon(); }); } catch {}
+    // A new text size changes every word's width without a render.
+    try { window.PlurskyTextSize && window.PlurskyTextSize.onChange(() => { settle(); settleSoon(); }); } catch {}
   };
   if (document.body) start(); else document.addEventListener("DOMContentLoaded", start);
 }
@@ -4129,9 +4186,9 @@ function plurskyHaptic(style = "LIGHT") {
 })();
 
 Object.assign(window, {
-  Screen, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
-  SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
+  ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
+  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistHeroPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  PhotoCreditLink, SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
   getAllAttended, getAttendedStore, getAttendedForNight, getAttendedCount, markAttended, unmarkAttended,

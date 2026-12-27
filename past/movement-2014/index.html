@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "Movement 2014",
     "url": "https://plursky.com/past/movement-2014/",
+    "description": "Movement 2014 set times: 121 sets on 5 stages at Hart Plaza, May 24–26, 2014. Every day and stage, with Richie Hawtin, Jamie Jones and Loco Dice.",
     "startDate": "2014-05-24",
     "endDate": "2014-05-26",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,29 +225,43 @@
   <span class="stamp">Past edition</span>
   <h1>Movement 2014</h1>
   <p class="meta">May 24–26, 2014 · Hart Plaza</p>
-  <p class="intro">Movement 2014 set times and lineup: 121 sets on 5 stages at Hart Plaza, May 24–26, 2014. The day, stage and time of each set are from Clashfinder (fan-made).</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=movement-2014">Open Movement 2014 in Plursky</a><a class="btn ghost" href="/f/movement-2027/">Movement 2027</a></div>
+  <p class="intro">Movement 2014 set times and lineup: 121 sets on 5 stages at Hart Plaza, May 24–26, 2014, with <a href="/artists/richie-hawtin/">Richie Hawtin</a>, <a href="/artists/jamie-jones/">Jamie Jones</a> and <a href="/artists/loco-dice/">Loco Dice</a>.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=movement-2014">Open Movement 2014 in Plursky</a><a class="btn ghost" href="/f/movement-2027/">Movement 2027</a><a class="btn ghost" href="/first/#add=movement-2014">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Movement 2014 set times</h2>
     <p class="note">121 sets on 5 stages. All times local (Detroit time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, May 24</h3>
+    <span class="n">40 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Red Bull</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-24T14:00">14:00 – 15:00</time><span>Shadowbox (live)</span></li>
       <li><time datetime="2014-05-24T15:00">15:00 – 16:30</time><span>Moritz Von Oswald</span></li>
       <li><time datetime="2014-05-24T16:30">16:30 – 17:30</time><span>Benoit &amp; Sergio (live)</span></li>
       <li><time datetime="2014-05-24T17:30">17:30 – 18:30</time><span>Los Hermanos (live)</span></li>
-      <li><time datetime="2014-05-24T18:30">18:30 – 20:00</time><span><a href="/artists/michael-mayer/">Michael Mayer</a><span class="also">Also here 2012, 2017</span></span></li>
+      <li><time datetime="2014-05-24T18:30">18:30 – 20:00</time><span><a href="/artists/michael-mayer/">Michael Mayer</a><span class="also">Also here 2010, 2012, 2017</span></span></li>
       <li><time datetime="2014-05-24T20:00">20:00 – 21:00</time><span>Metro Area (live)</span></li>
       <li><time datetime="2014-05-24T21:00">21:00 – 22:30</time><span><a href="/artists/tale-of-us/">Tale of Us</a><span class="also">Also here 2012, 2016, 2019</span></span></li>
       <li><time datetime="2014-05-24T22:30">22:30 – 00:00</time><span>UR presents: Timeline (live)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatport</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-24T12:00">12:00 – 13:30</time><span><a href="/artists/deadbeat/">Deadbeat</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2014-05-24T13:30">13:30 – 15:00</time><span>Monty Luke<span class="also">Also here 2010, 2012</span></span></li>
+      <li><time datetime="2014-05-24T13:30">13:30 – 15:00</time><span><a href="/artists/monty-luke/">Monty Luke</a><span class="also">Also here 2010, 2012</span></span></li>
       <li><time datetime="2014-05-24T15:00">15:00 – 16:30</time><span><a href="/artists/tini/">tINI</a><span class="also">Also here 2011, 2016</span></span></li>
       <li><time datetime="2014-05-24T16:30">16:30 – 18:00</time><span><a href="/artists/justin-martin/">Justin Martin</a><span class="also">Also here 2011, 2016, 2018, 2022</span></span></li>
       <li><time datetime="2014-05-24T18:00">18:00 – 19:30</time><span>Simian Mobile Disco (dj set)</span></li>
@@ -229,20 +269,30 @@
       <li><time datetime="2014-05-24T21:00">21:00 – 22:30</time><span><a href="/artists/green-velvet/">Green Velvet</a><span class="also">Also here 2023, 2026</span></span></li>
       <li><time datetime="2014-05-24T22:30">22:30 – 00:00</time><span><a href="/artists/claude-vonstroke/">Claude Vonstroke</a><span class="also">Also here 2010, 2012, 2016, 2018, 2022, 2025, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Made in Detroit</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-24T12:00">12:00 – 14:00</time><span>Aran Daniels</span></li>
       <li><time datetime="2014-05-24T14:00">14:00 – 15:00</time><span><a href="/artists/asher-perkins/">Asher Perkins</a><span class="also">Also here 2017, 2023</span></span></li>
-      <li><time datetime="2014-05-24T15:00">15:00 – 16:00</time><span>Sean Deason<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2014-05-24T15:00">15:00 – 16:00</time><span><a href="/artists/sean-deason/">Sean Deason</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-05-24T16:00">16:00 – 17:00</time><span><a href="/artists/keith-kemp/">Keith Kemp</a><span class="also">Also here 2015, 2017</span></span></li>
-      <li><time datetime="2014-05-24T17:00">17:00 – 18:00</time><span>Anthony &quot;Shake&quot; Shakir<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2014-05-24T17:00">17:00 – 18:00</time><span><a href="/artists/anthony-shake-shakir/">Anthony &quot;Shake&quot; Shakir</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2014-05-24T18:00">18:00 – 19:00</time><span><a href="/artists/terrence-dixon/">Terrence Dixon</a></span></li>
-      <li><time datetime="2014-05-24T19:00">19:00 – 20:00</time><span><a href="/artists/dj-minx/">DJ Minx</a><span class="also">Also here 2015, 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2014-05-24T19:00">19:00 – 20:00</time><span><a href="/artists/dj-minx/">DJ Minx</a><span class="also">Also here 2015, 2017, 2019, 2022–2026</span></span></li>
       <li><time datetime="2014-05-24T20:00">20:00 – 21:00</time><span>BMG<span class="also">Also here 2023</span></span></li>
       <li><time datetime="2014-05-24T21:00">21:00 – 22:00</time><span>DBX (live)</span></li>
-      <li><time datetime="2014-05-24T22:00">22:00 – 23:30</time><span><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2014-05-24T22:00">22:00 – 23:30</time><span><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012, 2013, 2015–2019, 2022–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Moog</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-24T13:00">13:00 – 14:00</time><span>Cold English (live)</span></li>
       <li><time datetime="2014-05-24T14:00">14:00 – 17:00</time><span>Konkrete Jungle Detroit</span></li>
@@ -253,7 +303,12 @@
       <li><time datetime="2014-05-24T21:30">21:30 – 22:30</time><span><a href="/artists/dj-marky/">DJ Marky</a></span></li>
       <li><time datetime="2014-05-24T22:30">22:30 – 23:30</time><span>Ed Rush &amp; Optical w/ MC Armanni Reign</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Underground</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-24T14:00">14:00 – 15:00</time><span><a href="/artists/altstadt-echo/">Altstadt Echo</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2014-05-24T15:00">15:00 – 16:30</time><span>Project 313 (live)<span class="also">Also here 2012, 2016, 2017</span></span></li>
@@ -262,34 +317,54 @@
       <li><time datetime="2014-05-24T19:30">19:30 – 21:00</time><span>Black Asteroid (live)</span></li>
       <li><time datetime="2014-05-24T21:00">21:00 – 00:00</time><span><a href="/artists/chris-liebing/">Chris Liebing</a><span class="also">Also here 2010, 2016, 2017, 2019, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, May 25</h3>
+    <span class="n">40 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Red Bull</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-25T13:00">13:00 – 14:00</time><span><a href="/artists/nightwave/">Nightwave</a></span></li>
       <li><time datetime="2014-05-25T14:00">14:00 – 15:00</time><span>May Roosevelt</span></li>
       <li><time datetime="2014-05-25T15:00">15:00 – 16:00</time><span>Amp Fiddler (live)</span></li>
       <li><time datetime="2014-05-25T16:00">16:00 – 17:30</time><span><a href="/artists/jimmy-edgar/">Jimmy Edgar</a><span class="also">Also here 2012</span></span></li>
-      <li><time datetime="2014-05-25T17:30">17:30 – 19:00</time><span><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2014-05-25T17:30">17:30 – 19:00</time><span><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2016–2019, 2022–2025</span></span></li>
       <li><time datetime="2014-05-25T19:00">19:00 – 20:30</time><span><a href="/artists/marco-carola/">Marco Carola</a><span class="also">Also here 2010, 2012</span></span></li>
       <li><time datetime="2014-05-25T20:30">20:30 – 22:00</time><span><a href="/artists/john-digweed/">John Digweed</a><span class="also">Also here 2013, 2016, 2018</span></span></li>
-      <li><time datetime="2014-05-25T22:00">22:00 – 00:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2011, 2013, 2015, 2016, 2017, 2019, 2022, 2026</span></span></li>
+      <li><time datetime="2014-05-25T22:00">22:00 – 00:00</time><span><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2011, 2013, 2015–2017, 2019, 2022, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatport</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-25T12:00">12:00 – 13:30</time><span><a href="/artists/heathered-pearls/">Heathered Pearls</a><span class="also">Also here 2015, 2019</span></span></li>
       <li><time datetime="2014-05-25T13:30">13:30 – 15:00</time><span><a href="/artists/max-cooper/">Max Cooper</a></span></li>
       <li><time datetime="2014-05-25T15:00">15:00 – 16:30</time><span><a href="/artists/adriatique/">Adriatique</a></span></li>
       <li><time datetime="2014-05-25T16:30">16:30 – 18:00</time><span>Martin Buttrich (live)<span class="also">Also here 2011</span></span></li>
-      <li><time datetime="2014-05-25T18:00">18:00 – 19:30</time><span><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2010, 2012, 2018, 2022, 2026</span></span></li>
+      <li><time datetime="2014-05-25T18:00">18:00 – 19:30</time><span><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2012, 2018, 2022, 2026</span></span></li>
       <li><time datetime="2014-05-25T19:30">19:30 – 21:00</time><span><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2015, 2017</span></span></li>
       <li><time datetime="2014-05-25T21:00">21:00 – 22:30</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2012, 2015, 2016, 2018, 2022, 2023, 2026</span></span></li>
       <li><time datetime="2014-05-25T22:30">22:30 – 00:00</time><span><a href="/artists/dj-sneak/">DJ Sneak</a><span class="also">Also here 2010, 2012</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Made in Detroit</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-25T12:00">12:00 – 14:00</time><span><a href="/artists/gabi/">Gabi</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2014-05-25T14:00">14:00 – 15:00</time><span><a href="/artists/golf-clap/">Golf Clap</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
-      <li><time datetime="2014-05-25T15:00">15:00 – 16:00</time><span><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2016, 2018, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2014-05-25T14:00">14:00 – 15:00</time><span><a href="/artists/golf-clap/">Golf Clap</a><span class="also">Also here 2017–2019</span></span></li>
+      <li><time datetime="2014-05-25T15:00">15:00 – 16:00</time><span><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2016, 2018, 2022, 2024–2026</span></span></li>
       <li><time datetime="2014-05-25T16:00">16:00 – 17:00</time><span><a href="/artists/dj-psycho/">DJ Psycho</a><span class="also">Also here 2012, 2017, 2024</span></span></li>
       <li><time datetime="2014-05-25T17:00">17:00 – 18:00</time><span>Malik Alston (live)</span></li>
       <li><time datetime="2014-05-25T18:00">18:00 – 19:00</time><span>Kevin Reynolds (live)<span class="also">Also here 2023, 2025</span></span></li>
@@ -298,7 +373,12 @@
       <li><time datetime="2014-05-25T21:00">21:00 – 22:00</time><span><a href="/artists/delano-smith/">Delano Smith</a><span class="also">Also here 2011, 2016, 2018, 2022, 2024, 2026</span></span></li>
       <li><time datetime="2014-05-25T22:00">22:00 – 23:30</time><span><a href="/artists/mike-huckaby/">Mike Huckaby</a><span class="also">Also here 2012, 2016, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Moog</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-25T14:00">14:00 – 15:00</time><span>Rai Knight</span></li>
       <li><time datetime="2014-05-25T15:00">15:00 – 16:00</time><span>Secrets (live)<span class="also">Also here 2011, 2024</span></span></li>
@@ -308,28 +388,48 @@
       <li><time datetime="2014-05-25T21:00">21:00 – 22:15</time><span><a href="/artists/kode9/">Kode9</a></span></li>
       <li><time datetime="2014-05-25T22:30">22:30 – 00:00</time><span><a href="/artists/baauer/">Baauer</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Underground</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-25T14:00">14:00 – 15:00</time><span>Orphx (live)<span class="also">Also here 2017</span></span></li>
       <li><time datetime="2014-05-25T15:00">15:00 – 16:00</time><span>Voices from the Lake (live)</span></li>
       <li><time datetime="2014-05-25T16:00">16:00 – 18:00</time><span>Luis Flores (live)</span></li>
-      <li><time datetime="2014-05-25T18:00">18:00 – 20:00</time><span>Zeitgeber (Speedy J &amp; Lucy)</span></li>
+      <li><time datetime="2014-05-25T18:00">18:00 – 20:00</time><span><a href="/artists/zeitgeber-speedy-j-and-lucy/">Zeitgeber (Speedy J &amp; Lucy)</a></span></li>
       <li><time datetime="2014-05-25T20:00">20:00 – 21:00</time><span>Function (live)<span class="also">Also here 2017</span></span></li>
       <li><time datetime="2014-05-25T21:00">21:00 – 23:00</time><span><a href="/artists/oscar-mulero/">Oscar Mulero</a><span class="also">Also here 2019, 2026</span></span></li>
       <li><time datetime="2014-05-25T23:00">23:00 – 00:00</time><span>Robert Hood (live)<span class="also">Also here 2017, 2023</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Monday, May 26</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Red Bull</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-26T13:00">13:00 – 15:00</time><span><a href="/artists/daniel-avery/">Daniel Avery</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2014-05-26T15:00">15:00 – 16:30</time><span><a href="/artists/marques-wyatt/">Marques Wyatt</a></span></li>
       <li><time datetime="2014-05-26T16:30">16:30 – 18:00</time><span><a href="/artists/miguel-migs/">Miguel Migs</a></span></li>
-      <li><time datetime="2014-05-26T18:00">18:00 – 19:30</time><span><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012, 2013, 2016, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2014-05-26T18:00">18:00 – 19:30</time><span><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012, 2013, 2016–2019, 2022, 2024–2026</span></span></li>
       <li><time datetime="2014-05-26T19:30">19:30 – 21:00</time><span><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2010, 2017</span></span></li>
       <li><time datetime="2014-05-26T21:00">21:00 – 22:30</time><span><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2011, 2012, 2015, 2016, 2018, 2019, 2022, 2025</span></span></li>
       <li><time datetime="2014-05-26T22:30">22:30 – 00:00</time><span><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2017, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Beatport</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-26T13:00">13:00 – 14:00</time><span>Christopher Jarvis</span></li>
       <li><time datetime="2014-05-26T14:00">14:00 – 15:00</time><span>Ben Negative</span></li>
@@ -338,9 +438,14 @@
       <li><time datetime="2014-05-26T18:00">18:00 – 19:30</time><span><a href="/artists/lee-foss/">Lee Foss</a><span class="also">Also here 2015, 2023</span></span></li>
       <li><time datetime="2014-05-26T19:30">19:30 – 21:00</time><span><a href="/artists/pete-tong/">Pete Tong</a></span></li>
       <li><time datetime="2014-05-26T21:00">21:00 – 22:30</time><span><a href="/artists/tiga/">Tiga</a><span class="also">Also here 2016, 2018, 2024, 2026</span></span></li>
-      <li><time datetime="2014-05-26T22:30">22:30 – 00:00</time><span><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2016, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2014-05-26T22:30">22:30 – 00:00</time><span><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2016, 2024–2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Made in Detroit</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-26T12:00">12:00 – 14:00</time><span>Appian</span></li>
       <li><time datetime="2014-05-26T14:00">14:00 – 15:00</time><span>Exhale</span></li>
@@ -354,7 +459,12 @@
       <li><time datetime="2014-05-26T21:45">21:45 – 22:30</time><span>Kevin Saunderson b2b Seth Troxler</span></li>
       <li><time datetime="2014-05-26T22:30">22:30 – 00:00</time><span>Octave One (live)<span class="also">Also here 2015, 2017, 2019, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Moog</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-26T13:00">13:00 – 14:00</time><span><a href="/artists/perseus/">Perseus</a></span></li>
       <li><time datetime="2014-05-26T14:00">14:00 – 15:00</time><span><a href="/artists/moon-boots/">Moon Boots</a></span></li>
@@ -366,15 +476,22 @@
       <li><time datetime="2014-05-26T21:30">21:30 – 22:30</time><span><a href="/artists/dj-snake/">DJ Snake</a></span></li>
       <li><time datetime="2014-05-26T22:30">22:30 – 00:00</time><span><a href="/artists/flosstradamus/">Flosstradamus</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Underground</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2014-05-26T14:00">14:00 – 15:30</time><span>Donor</span></li>
       <li><time datetime="2014-05-26T15:30">15:30 – 17:00</time><span><a href="/artists/raiz/">Raíz</a></span></li>
       <li><time datetime="2014-05-26T17:00">17:00 – 18:30</time><span><a href="/artists/dj-hyperactive/">DJ Hyperactive</a><span class="also">Also here 2017</span></span></li>
-      <li><time datetime="2014-05-26T18:30">18:30 – 20:00</time><span>Dustin Zahn</span></li>
+      <li><time datetime="2014-05-26T18:30">18:30 – 20:00</time><span><a href="/artists/dustin-zahn/">Dustin Zahn</a></span></li>
       <li><time datetime="2014-05-26T20:00">20:00 – 21:00</time><span>Adam X (live)</span></li>
       <li><time datetime="2014-05-26T21:00">21:00 – 00:00</time><span><a href="/artists/jeff-mills/">Jeff Mills</a><span class="also">Also here 2022, 2025</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Movement 2014 lineup</h2>
@@ -386,21 +503,25 @@
       <li><a href="/artists/altstadt-echo/">Altstadt Echo</a><span class="also">Also here 2017</span></li>
       <li>Amp Fiddler (live)</li>
       <li><a href="/artists/andres/">Andrés</a><span class="also">Also here 2012, 2018, 2022</span></li>
-      <li>Anthony &quot;Shake&quot; Shakir<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/anthony-shake-shakir/">Anthony &quot;Shake&quot; Shakir</a><span class="also">Also here 2010</span></li>
       <li>Appian</li>
       <li>Aran Daniels</li>
       <li><a href="/artists/asher-perkins/">Asher Perkins</a><span class="also">Also here 2017, 2023</span></li>
       <li><a href="/artists/baauer/">Baauer</a></li>
       <li>Ben Negative</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 109 acts</summary>
+    <ul class="acts">
       <li>Benoit &amp; Sergio (live)</li>
       <li><a href="/artists/bicep/">Bicep</a></li>
       <li>Black Asteroid (live)</li>
       <li>BMG<span class="also">Also here 2023</span></li>
       <li>Bonobo (dj set)<span class="also">Also here 2023</span></li>
-      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2016, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2016, 2024–2026</span></li>
       <li>Brian Sanhaji (live)</li>
       <li><a href="/artists/carl-cox/">Carl Cox</a><span class="also">Also here 2017, 2026</span></li>
-      <li><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012, 2013, 2016, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/carl-craig/">Carl Craig</a><span class="also">Also here 2012, 2013, 2016–2019, 2022, 2024–2026</span></li>
       <li><a href="/artists/chris-liebing/">Chris Liebing</a><span class="also">Also here 2010, 2016, 2017, 2019, 2023, 2025</span></li>
       <li>Christopher Jarvis</li>
       <li><a href="/artists/claude-vonstroke/">Claude Vonstroke</a><span class="also">Also here 2010, 2012, 2016, 2018, 2022, 2025, 2026</span></li>
@@ -416,13 +537,13 @@
       <li>DJ Godfather b2b DJ Zebo feat. MC Flipside</li>
       <li><a href="/artists/dj-hyperactive/">DJ Hyperactive</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/dj-marky/">DJ Marky</a></li>
-      <li><a href="/artists/dj-minx/">DJ Minx</a><span class="also">Also here 2015, 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dj-minx/">DJ Minx</a><span class="also">Also here 2015, 2017, 2019, 2022–2026</span></li>
       <li><a href="/artists/dj-psycho/">DJ Psycho</a><span class="also">Also here 2012, 2017, 2024</span></li>
       <li><a href="/artists/dj-snake/">DJ Snake</a></li>
       <li><a href="/artists/dj-sneak/">DJ Sneak</a><span class="also">Also here 2010, 2012</span></li>
       <li>Donor</li>
       <li>DTM 2x4 DJ Seoul &amp; T. Linder</li>
-      <li>Dustin Zahn</li>
+      <li><a href="/artists/dustin-zahn/">Dustin Zahn</a></li>
       <li>Ed Rush &amp; Optical w/ MC Armanni Reign</li>
       <li><a href="/artists/eddie-fowlkes/">Eddie Fowlkes</a><span class="also">Also here 2012, 2015, 2016, 2018, 2023, 2026</span></li>
       <li>Escort (live)</li>
@@ -430,7 +551,7 @@
       <li><a href="/artists/flosstradamus/">Flosstradamus</a></li>
       <li>Function (live)<span class="also">Also here 2017</span></li>
       <li><a href="/artists/gabi/">Gabi</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/golf-clap/">Golf Clap</a><span class="also">Also here 2017, 2018, 2019</span></li>
+      <li><a href="/artists/golf-clap/">Golf Clap</a><span class="also">Also here 2017–2019</span></li>
       <li><a href="/artists/green-velvet/">Green Velvet</a><span class="also">Also here 2023, 2026</span></li>
       <li><a href="/artists/heathered-pearls/">Heathered Pearls</a><span class="also">Also here 2015, 2019</span></li>
       <li><a href="/artists/heidi/">Heidi</a><span class="also">Also here 2012, 2016, 2017, 2019, 2023</span></li>
@@ -461,11 +582,11 @@
       <li><a href="/artists/max-cooper/">Max Cooper</a></li>
       <li>May Roosevelt</li>
       <li>Metro Area (live)</li>
-      <li><a href="/artists/michael-mayer/">Michael Mayer</a><span class="also">Also here 2012, 2017</span></li>
+      <li><a href="/artists/michael-mayer/">Michael Mayer</a><span class="also">Also here 2010, 2012, 2017</span></li>
       <li><a href="/artists/miguel-migs/">Miguel Migs</a></li>
       <li><a href="/artists/mike-huckaby/">Mike Huckaby</a><span class="also">Also here 2012, 2016, 2018</span></li>
       <li><a href="/artists/monoloc/">Monoloc</a></li>
-      <li>Monty Luke<span class="also">Also here 2010, 2012</span></li>
+      <li><a href="/artists/monty-luke/">Monty Luke</a><span class="also">Also here 2010, 2012</span></li>
       <li><a href="/artists/moon-boots/">Moon Boots</a></li>
       <li>Moritz Von Oswald</li>
       <li>Move D</li>
@@ -479,42 +600,43 @@
       <li>Project 313 (live)<span class="also">Also here 2012, 2016, 2017</span></li>
       <li>Rai Knight</li>
       <li><a href="/artists/raiz/">Raíz</a></li>
-      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2011, 2013, 2015, 2016, 2017, 2019, 2022, 2026</span></li>
+      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a><span class="also">Also here 2010, 2011, 2013, 2015–2017, 2019, 2022, 2026</span></li>
       <li>RiFF RAFF w/ Lil Debbie</li>
       <li>Robert Hood (live)<span class="also">Also here 2017, 2023</span></li>
       <li><a href="/artists/ryan-hemsworth/">Ryan Hemsworth</a></li>
-      <li>Sean Deason<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/sean-deason/">Sean Deason</a><span class="also">Also here 2010</span></li>
       <li>Secrets (live)<span class="also">Also here 2011, 2024</span></li>
-      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="also">Also here 2012, 2016–2019, 2022–2025</span></li>
       <li>Shadowbox (live)</li>
       <li><a href="/artists/shaun-reeves/">Shaun Reeves</a><span class="also">Also here 2016, 2019, 2023</span></li>
       <li>Simian Mobile Disco (dj set)</li>
       <li><a href="/artists/skream/">Skream</a><span class="also">Also here 2024, 2026</span></li>
-      <li><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2016, 2018, 2022, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/stacey-hotwaxx-hale/">Stacey &quot;Hotwaxx&quot; Hale</a><span class="also">Also here 2016, 2018, 2022, 2024–2026</span></li>
+      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a><span class="also">Also here 2010, 2012, 2013, 2015–2019, 2022–2026</span></li>
       <li><a href="/artists/tale-of-us/">Tale of Us</a><span class="also">Also here 2012, 2016, 2019</span></li>
       <li><a href="/artists/terrence-dixon/">Terrence Dixon</a></li>
-      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2010, 2012, 2018, 2022, 2026</span></li>
+      <li><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2012, 2018, 2022, 2026</span></li>
       <li><a href="/artists/tiga/">Tiga</a><span class="also">Also here 2016, 2018, 2024, 2026</span></li>
       <li><a href="/artists/tini/">tINI</a><span class="also">Also here 2011, 2016</span></li>
       <li><a href="/artists/tourist/">Tourist</a></li>
       <li>UR presents: Timeline (live)</li>
       <li>Voices from the Lake (live)</li>
-      <li>Zeitgeber (Speedy J &amp; Lucy)</li>
+      <li><a href="/artists/zeitgeber-speedy-j-and-lucy/">Zeitgeber (Speedy J &amp; Lucy)</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2014 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Movement in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a> <span class="note">14 years: 2010, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/carl-craig/">Carl Craig</a> <span class="note">11 years: 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/seth-troxler/">Seth Troxler</a> <span class="note">10 years: 2012, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/dj-minx/">DJ Minx</a> <span class="note">9 years: 2014, 2015, 2017, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/loco-dice/">Loco Dice</a> <span class="note">9 years: 2011, 2012, 2014, 2015, 2016, 2018, 2019, 2022, 2025</span></li>
-      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a> <span class="note">9 years: 2011, 2013, 2014, 2015, 2016, 2017, 2019, 2022, 2026</span></li>
+      <li><a href="/artists/stacey-pullen/">Stacey Pullen</a> <span class="note">14 years: 2010, 2012–2019, 2022–2026</span></li>
+      <li><a href="/artists/carl-craig/">Carl Craig</a> <span class="note">11 years: 2012–2014, 2016–2019, 2022, 2024–2026</span></li>
+      <li><a href="/artists/richie-hawtin/">Richie Hawtin</a> <span class="note">10 years: 2010, 2011, 2013–2017, 2019, 2022, 2026</span></li>
+      <li><a href="/artists/seth-troxler/">Seth Troxler</a> <span class="note">10 years: 2012, 2014, 2016–2019, 2022–2025</span></li>
+      <li><a href="/artists/dj-minx/">DJ Minx</a> <span class="note">9 years: 2014, 2015, 2017, 2019, 2022–2026</span></li>
+      <li><a href="/artists/loco-dice/">Loco Dice</a> <span class="note">9 years: 2011, 2012, 2014–2016, 2018, 2019, 2022, 2025</span></li>
       <li><a href="/artists/claude-vonstroke/">Claude Vonstroke</a> <span class="note">8 years: 2010, 2012, 2014, 2016, 2018, 2022, 2025, 2026</span></li>
-      <li><a href="/artists/maceo-plex/">Maceo Plex</a> <span class="note">8 years: 2012, 2014, 2015, 2016, 2018, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/maceo-plex/">Maceo Plex</a> <span class="note">8 years: 2012, 2014–2016, 2018, 2022, 2023, 2026</span></li>
       <li><a href="/artists/chris-liebing/">Chris Liebing</a> <span class="note">7 years: 2010, 2014, 2016, 2017, 2019, 2023, 2025</span></li>
       <li><a href="/artists/delano-smith/">Delano Smith</a> <span class="note">7 years: 2011, 2014, 2016, 2018, 2022, 2024, 2026</span></li>
     </ul>
@@ -539,10 +661,12 @@
       <li><a href="/past/movement-2011/">2011</a></li>
       <li><a href="/past/movement-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>6 of the 121 acts</strong> are on the <a href="/past/movement-2013/">2013 bill</a> too: <a href="/artists/carl-craig/">Carl Craig</a>, <a href="/artists/dantiez-saunderson/">Dantiez Saunderson</a>, <a href="/artists/deadbeat/">Deadbeat</a>, <a href="/artists/john-digweed/">John Digweed</a>, <a href="/artists/richie-hawtin/">Richie Hawtin</a> and <a href="/artists/stacey-pullen/">Stacey Pullen</a>.</p>
+    <p class="shared"><strong>12 of the 121 acts</strong> are on the <a href="/past/movement-2015/">2015 bill</a> too: <a href="/artists/dixon/">Dixon</a>, <a href="/artists/dj-minx/">DJ Minx</a>, <a href="/artists/eddie-fowlkes/">Eddie Fowlkes</a>, <a href="/artists/gabi/">Gabi</a>, <a href="/artists/heathered-pearls/">Heathered Pearls</a>, <a href="/artists/keith-kemp/">Keith Kemp</a>, <a href="/artists/lee-foss/">Lee Foss</a>, <a href="/artists/loco-dice/">Loco Dice</a> and 4 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from Clashfinder (fan-made). Source read 2026-12-15.</p>
+    <p class="note">The day, stage and time of each set are from Clashfinder.</p>
     <ul class="src">
       <li><a href="https://clashfinder.com/m/mvmt2014/" rel="nofollow noopener">Movement 2014 Line-Up</a></li>
     </ul>
@@ -550,7 +674,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-17">2026-12-17</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

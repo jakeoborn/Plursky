@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Sziget 2023 Lineup · Plursky</title>
-<meta name="description" content="Sziget 2023 lineup: 40 acts at Óbuda Island, Aug 10–15, 2023, with Imagine Dragons, Jamie xx and Billie Eilish.">
+<title>Sziget 2023 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Sziget 2023 set times: 157 sets on 4 stages at Óbuda Island, Aug 10–15, 2023. Every day and stage, with Adam Beyer, David Guetta and Vintage Culture.">
 <link rel="canonical" href="https://plursky.com/past/sziget-2023/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Sziget 2023 Lineup · Plursky">
-<meta property="og:description" content="Sziget 2023 lineup: 40 acts at Óbuda Island, Aug 10–15, 2023, with Imagine Dragons, Jamie xx and Billie Eilish.">
+<meta property="og:title" content="Sziget 2023 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Sziget 2023 set times: 157 sets on 4 stages at Óbuda Island, Aug 10–15, 2023. Every day and stage, with Adam Beyer, David Guetta and Vintage Culture.">
 <meta property="og:url" content="https://plursky.com/past/sziget-2023/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "Sziget 2023",
     "url": "https://plursky.com/past/sziget-2023/",
+    "description": "Sziget 2023 set times: 157 sets on 4 stages at Óbuda Island, Aug 10–15, 2023. Every day and stage, with Adam Beyer, David Guetta and Vintage Culture.",
     "startDate": "2023-08-10",
     "endDate": "2023-08-15",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -88,39 +114,7 @@
     "performer": [
       {
         "@type": "PerformingGroup",
-        "name": "Billie Eilish"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Imagine Dragons"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Jamie xx"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "070 Shake"
-      },
-      {
-        "@type": "PerformingGroup",
         "name": "Adam Beyer"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Amyl And The Sniffers"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Arlo Parks"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Ben Böhmer"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Bonobo"
       },
       {
         "@type": "PerformingGroup",
@@ -128,63 +122,95 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Devin Wild"
+        "name": "Vintage Culture"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Diplo"
+        "name": "070 Shake"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Florence and the Machine"
+        "name": "999999999"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Foals"
+        "name": "Acid Arab live"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Frank Carter & The Rattlesnakes"
+        "name": "Adrenalize"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Girl in red"
+        "name": "Afriqua"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Hannah Grae"
+        "name": "AJR"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Jungle by Night"
+        "name": "Amyl And The Sniffers"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Lazza"
+        "name": "AND/OR & dtnb."
       },
       {
         "@type": "PerformingGroup",
-        "name": "Lorde"
+        "name": "Anetha"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Los Bitchos"
+        "name": "Arlo Parks"
       },
       {
         "@type": "PerformingGroup",
-        "name": "M83"
+        "name": "Ashibah"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Macklemore"
+        "name": "Asymptote"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Mimi Webb"
+        "name": "Azzecca"
       },
       {
         "@type": "PerformingGroup",
-        "name": "Moderat"
+        "name": "Baby Queen"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Barely Alive & Kompany & Herobust"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Bart Skils"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Ben Böhmer live"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Bernathy Zsiga live"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Billie Eilish"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Bonobo"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Byron Yeates"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "Carlita"
       }
     ]
   }
@@ -199,70 +225,582 @@
   <span class="stamp">Past edition</span>
   <h1>Sziget 2023</h1>
   <p class="meta">Aug 10–15, 2023 · Óbuda Island</p>
-  <p class="intro">Sziget 2023 lineup: 40 acts at Óbuda Island, Aug 10–15, 2023. The lineup is from Wikipedia. Set times were not verified for this edition.</p>
+  <p class="intro">Sziget 2023 set times and lineup: 157 sets on 4 stages at Óbuda Island, Aug 10–15, 2023, with <a href="/artists/adam-beyer/">Adam Beyer</a>, <a href="/artists/david-guetta/">David Guetta</a> and <a href="/artists/vintage-culture/">Vintage Culture</a>.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=sziget-2023">Open Sziget 2023 in Plursky</a><a class="btn ghost" href="/f/sziget-2027/">Sziget 2027</a></div>
 </div></div>
 <div class="wrap">
+  <section aria-labelledby="sched-h">
+    <h2 id="sched-h">Sziget 2023 set times</h2>
+    <p class="note">157 sets on 4 stages. All times local (Budapest time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
+    <h3 id="day-1">Thursday, August 10</h3>
+    <span class="n">26 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Nagyszínpad</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-10T16:00">16:00</time><span>Son Mieux</span></li>
+      <li><time datetime="2023-08-10T17:30">17:30</time><span><a href="/artists/foals/">Foals</a><span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2023-08-10T19:15">19:15</time><span><a href="/artists/sam-fender/">Sam Fender</a><span class="also">Also here 2022</span></span></li>
+      <li><time datetime="2023-08-10T21:15">21:15</time><span><a href="/artists/florence-the-machine/">Florence + the Machine</a><span class="also">Also here 2015, 2019, 2026</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>FreeDome</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-10T17:00">17:00</time><span><a href="/artists/destroy-boys/">Destroy Boys</a></span></li>
+      <li><time datetime="2023-08-10T18:45">18:45</time><span><a href="/artists/los-bitchos/">Los Bitchos</a></span></li>
+      <li><time datetime="2023-08-10T22:45">22:45</time><span><a href="/artists/the-comet-is-coming/">The Comet Is Coming</a></span></li>
+      <li><time datetime="2023-08-10T00:30">00:30</time><span><a href="/artists/bonobo/">Bonobo</a><span class="also">Also here 2014</span></span></li>
+      <li><time datetime="2023-08-10T01:45">01:45</time><span><a href="/artists/parra-for-cuva/">Parra For Cuva</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Samsung Party Arena</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-10T22:00">22:00</time><span><a href="/artists/adrenalize/">Adrenalize</a></span></li>
+      <li><time datetime="2023-08-10T23:00">23:00</time><span><a href="/artists/sound-rush/">Sound Rush</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-10T00:00">00:00</time><span><a href="/artists/sub-zero-project/">Sub Zero Project</a></span></li>
+      <li><time datetime="2023-08-10T01:00">01:00</time><span><a href="/artists/devin-wild/">Devin Wild</a></span></li>
+      <li><time datetime="2023-08-10T02:00">02:00</time><span><a href="/artists/ran-d/">Ran-D</a></span></li>
+      <li><time datetime="2023-08-10T03:00">03:00</time><span>Warface &amp; Vertile</span></li>
+      <li><time datetime="2023-08-10T04:00">04:00</time><span><a href="/artists/evil-activities/">Evil Activities</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>TicketSwap Colosseum</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-10T12:00">12:00</time><span><a href="/artists/sonic-rain/">Sonic Rain</a><span class="also">Also here 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-10T13:30">13:30</time><span>AND/OR &amp; dtnb.</span></li>
+      <li><time datetime="2023-08-10T15:00">15:00</time><span>Nakrasia</span></li>
+      <li><time datetime="2023-08-10T16:30">16:30</time><span><a href="/artists/u-r-trax/">u.r.trax</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-10T17:30">17:30</time><span>Sugar</span></li>
+      <li><time datetime="2023-08-10T19:00">19:00</time><span><a href="/artists/estella-boersma/">Estella Boersma</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-10T20:30">20:30</time><span>Marrøn</span></li>
+      <li><time datetime="2023-08-10T22:00">22:00</time><span><a href="/artists/vtss/">VTSS</a></span></li>
+      <li><time datetime="2023-08-10T23:30">23:30</time><span><a href="/artists/patrick-mason/">Patrick Mason</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-10T01:00">01:00</time><span>Herrensauna XXL</span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-2">Friday, August 11</h3>
+    <span class="n">25 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Nagyszínpad</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-11T16:00">16:00</time><span><a href="/artists/easy-life/">Easy Life</a></span></li>
+      <li><time datetime="2023-08-11T17:30">17:30</time><span><a href="/artists/carson-coma/">Carson Coma</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-11T19:15">19:15</time><span><a href="/artists/yungblud/">YUNGBLUD</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2023-08-11T21:15">21:15</time><span><a href="/artists/imagine-dragons/">Imagine Dragons</a><span class="also">Also here 2014</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>FreeDome</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-11T17:00">17:00</time><span><a href="/artists/youngr/">Youngr</a></span></li>
+      <li><time datetime="2023-08-11T18:45">18:45</time><span>Lucie Antunes</span></li>
+      <li><time datetime="2023-08-11T20:30">20:30</time><span><a href="/artists/loyle-carner/">Loyle Carner</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-11T22:45">22:45</time><span>Ben Böhmer live</span></li>
+      <li><time datetime="2023-08-11T00:30">00:30</time><span><a href="/artists/jamie-xx/">Jamie xx</a></span></li>
+      <li><time datetime="2023-08-11T01:45">01:45</time><span>yunè pinku DJ set</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Samsung Party Arena</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-11T22:00">22:00</time><span><a href="/artists/grace-dahl/">Grace Dahl</a></span></li>
+      <li><time datetime="2023-08-11T23:30">23:30</time><span><a href="/artists/joyhauser/">Joyhauser</a></span></li>
+      <li><time datetime="2023-08-11T01:00">01:00</time><span><a href="/artists/bart-skils/">Bart Skils</a><span class="also">Also here 2024</span></span></li>
+      <li><time datetime="2023-08-11T02:30">02:30</time><span><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2012</span></span></li>
+      <li><time datetime="2023-08-11T04:15">04:15</time><span><a href="/artists/reinier-zonneveld-live/">Reinier Zonneveld Live</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>TicketSwap Colosseum</h4>
+    <span class="n">10 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-11T12:00">12:00</time><span>Cry Later</span></li>
+      <li><time datetime="2023-08-11T14:00">14:00</time><span><a href="/artists/crb/">CRB</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-11T16:00">16:00</time><span>Vedat Akdag</span></li>
+      <li><time datetime="2023-08-11T18:00">18:00</time><span>Afriqua</span></li>
+      <li><time datetime="2023-08-11T19:30">19:30</time><span><a href="/artists/juicy-romance/">Juicy Romance</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-11T21:00">21:00</time><span>JKS</span></li>
+      <li><time datetime="2023-08-11T22:30">22:30</time><span><a href="/artists/dj-gigola/">DJ Gigola</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-11T00:00">00:00</time><span>Kettama b2b Miley Serious</span></li>
+      <li><time datetime="2023-08-11T02:00">02:00</time><span><a href="/artists/partiboi69/">Partiboi69</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-11T04:00">04:00</time><span><a href="/artists/mall-grab/">Mall Grab</a></span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-3">Saturday, August 12</h3>
+    <span class="n">30 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Nagyszínpad</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-12T16:00">16:00</time><span><a href="/artists/halott-penz/">Halott Pénz</a><span class="also">Also here 2017–2019</span></span></li>
+      <li><time datetime="2023-08-12T17:45">17:45</time><span><a href="/artists/mimi-webb/">Mimi Webb</a></span></li>
+      <li><time datetime="2023-08-12T19:30">19:30</time><span><a href="/artists/niall-horan/">Niall Horan</a></span></li>
+      <li><time datetime="2023-08-12T21:15">21:15</time><span><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2013, 2016</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>FreeDome</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-12T17:00">17:00</time><span><a href="/artists/jazzbois/">Jazzbois</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-12T18:45">18:45</time><span><a href="/artists/tv-girl/">TV Girl</a></span></li>
+      <li><time datetime="2023-08-12T20:45">20:45</time><span><a href="/artists/jungle-by-night/">Jungle By Night</a><span class="also">Also here 2012, 2019</span></span></li>
+      <li><time datetime="2023-08-12T22:45">22:45</time><span><a href="/artists/two-feet/">Two Feet</a></span></li>
+      <li><time datetime="2023-08-12T00:30">00:30</time><span><a href="/artists/moderat/">Moderat</a></span></li>
+      <li><time datetime="2023-08-12T02:00">02:00</time><span>Kelly Lee Owens DJ set</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Samsung Party Arena</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-12T22:00">22:00</time><span><a href="/artists/skrude-and-myamo/">Skrude &amp; Myamo</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2023-08-12T23:00">23:00</time><span><a href="/artists/dublic/">Dublic</a><span class="also">Also here 2012, 2017–2019, 2024</span></span></li>
+      <li><time datetime="2023-08-12T00:00">00:00</time><span><a href="/artists/troyboi/">TroyBoi</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2023-08-12T01:00">01:00</time><span>Barely Alive &amp; Kompany &amp; Herobust</span></li>
+      <li><time datetime="2023-08-12T02:00">02:00</time><span><a href="/artists/macky-gee/">Macky Gee</a></span></li>
+      <li><time datetime="2023-08-12T03:00">03:00</time><span><a href="/artists/murdock/">Murdock</a><span class="also">Also here 2024</span></span></li>
+      <li><time datetime="2023-08-12T04:00">04:00</time><span>Nosphere &amp; B’Andre</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>TicketSwap Colosseum</h4>
+    <span class="n">13 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-12T12:00">12:00</time><span><a href="/artists/dave-wincent/">Dave Wincent</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-12T13:30">13:30</time><span><a href="/artists/kitti-kay/">Kitti Kay</a><span class="also">Also here 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-12T15:00">15:00</time><span>Bernathy Zsiga live<span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2023-08-12T16:00">16:00</time><span>Shabaam b2b Raul Young b2b Aladarus</span></li>
+      <li><time datetime="2023-08-12T17:30">17:30</time><span><a href="/artists/sanfranciscobeat/">SanFranciscoBeat</a><span class="also">Also here 2017, 2019, 2025</span></span></li>
+      <li><time datetime="2023-08-12T19:00">19:00</time><span>Asymptote</span></li>
+      <li><time datetime="2023-08-12T20:15">20:15</time><span>Stephan Krus</span></li>
+      <li><time datetime="2023-08-12T21:30">21:30</time><span><a href="/artists/marco-bailey/">Marco Bailey</a><span class="also">Also here 2017, 2019</span></span></li>
+      <li><time datetime="2023-08-12T23:00">23:00</time><span><a href="/artists/hot-x/">Hot X</a><span class="also">Also here 2010, 2012, 2017–2019, 2025</span></span></li>
+      <li><time datetime="2023-08-12T00:00">00:00</time><span><a href="/artists/hadone/">Hadone</a></span></li>
+      <li><time datetime="2023-08-12T01:30">01:30</time><span><a href="/artists/shdw-and-obscure-shape/">SHDW &amp; Obscure Shape</a></span></li>
+      <li><time datetime="2023-08-12T03:00">03:00</time><span><a href="/artists/jeff-mills/">Jeff Mills</a></span></li>
+      <li><time datetime="2023-08-12T04:30">04:30</time><span><a href="/artists/paula-temple/">Paula Temple</a><span class="also">Also here 2018, 2022</span></span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-4">Sunday, August 13</h3>
+    <span class="n">26 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Nagyszínpad</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-13T16:00">16:00</time><span><a href="/artists/tom-grennan/">Tom Grennan</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2023-08-13T17:30">17:30</time><span>AJR</span></li>
+      <li><time datetime="2023-08-13T19:15">19:15</time><span><a href="/artists/arlo-parks/">Arlo Parks</a></span></li>
+      <li><time datetime="2023-08-13T21:15">21:15</time><span><a href="/artists/mumford-and-sons/">Mumford &amp; Sons</a><span class="also">Also here 2018</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>FreeDome</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-13T17:00">17:00</time><span><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2016–2019, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-13T18:45">18:45</time><span><a href="/artists/baby-queen/">Baby Queen</a></span></li>
+      <li><time datetime="2023-08-13T20:45">20:45</time><span><a href="/artists/frank-carter-and-the-rattlesnakes/">Frank Carter &amp; the Rattlesnakes</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2023-08-13T22:45">22:45</time><span><a href="/artists/nothing-but-thieves/">Nothing But Thieves</a><span class="also">Also here 2017, 2018</span></span></li>
+      <li><time datetime="2023-08-13T00:30">00:30</time><span>M83<span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2023-08-13T02:15">02:15</time><span>Coloray</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Samsung Party Arena</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-13T22:00">22:00</time><span><a href="/artists/azzecca/">Azzecca</a></span></li>
+      <li><time datetime="2023-08-13T00:00">00:00</time><span><a href="/artists/kilimanjaro/">Kilimanjaro</a></span></li>
+      <li><time datetime="2023-08-13T02:00">02:00</time><span><a href="/artists/diplo/">Diplo</a></span></li>
+      <li><time datetime="2023-08-13T03:30">03:30</time><span>Diplo b2b Carlita</span></li>
+      <li><time datetime="2023-08-13T04:00">04:00</time><span><a href="/artists/carlita/">Carlita</a><span class="also">Also here 2025</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>TicketSwap Colosseum</h4>
+    <span class="n">11 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-13T12:00">12:00</time><span>Lerm &amp; SouveQ</span></li>
+      <li><time datetime="2023-08-13T13:30">13:30</time><span>Kevin Luke<span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2023-08-13T15:00">15:00</time><span><a href="/artists/raasa/">Raasa</a><span class="also">Also here 2017–2019, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-13T16:30">16:30</time><span>Mulya &amp; Sobek</span></li>
+      <li><time datetime="2023-08-13T18:00">18:00</time><span><a href="/artists/secret-factory/">Secret Factory</a><span class="also">Also here 2012, 2017–2019, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-13T19:30">19:30</time><span><a href="/artists/marino-canal/">Marino Canal</a></span></li>
+      <li><time datetime="2023-08-13T21:00">21:00</time><span><a href="/artists/gheist/">GHEIST</a></span></li>
+      <li><time datetime="2023-08-13T22:30">22:30</time><span><a href="/artists/massano/">Massano</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-13T00:00">00:00</time><span><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2015, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-13T02:00">02:00</time><span><a href="/artists/dj-tennis/">DJ Tennis</a></span></li>
+      <li><time datetime="2023-08-13T03:30">03:30</time><span>Soft Crash</span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-5">Monday, August 14</h3>
+    <span class="n">24 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Nagyszínpad</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-14T16:00">16:00</time><span>Lazza</span></li>
+      <li><time datetime="2023-08-14T17:30">17:30</time><span><a href="/artists/caroline-polachek/">Caroline Polachek</a></span></li>
+      <li><time datetime="2023-08-14T19:15">19:15</time><span><a href="/artists/lorde/">Lorde</a></span></li>
+      <li><time datetime="2023-08-14T21:15">21:15</time><span><a href="/artists/macklemore/">Macklemore</a><span class="also">Also here 2019</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>FreeDome</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-14T17:00">17:00</time><span><a href="/artists/the-aces/">The Aces</a></span></li>
+      <li><time datetime="2023-08-14T18:45">18:45</time><span><a href="/artists/giant-rooks/">Giant Rooks</a><span class="also">Also here 2022</span></span></li>
+      <li><time datetime="2023-08-14T20:45">20:45</time><span><a href="/artists/amyl-and-the-sniffers/">Amyl And The Sniffers</a></span></li>
+      <li><time datetime="2023-08-14T22:45">22:45</time><span><a href="/artists/confidence-man/">Confidence Man</a></span></li>
+      <li><time datetime="2023-08-14T00:30">00:30</time><span><a href="/artists/sg-lewis/">SG Lewis</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2023-08-14T02:00">02:00</time><span><a href="/artists/acid-arab-live/">Acid Arab live</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Samsung Party Arena</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-14T22:00">22:00</time><span><a href="/artists/denes-toth/">Denes Toth</a><span class="also">Also here 2017–2019, 2024</span></span></li>
+      <li><time datetime="2023-08-14T23:00">23:00</time><span><a href="/artists/metha/">Metha</a><span class="also">Also here 2017, 2018, 2024–2026</span></span></li>
+      <li><time datetime="2023-08-14T00:00">00:00</time><span><a href="/artists/chris-avantgarde/">Chris Avantgarde</a></span></li>
+      <li><time datetime="2023-08-14T01:30">01:30</time><span><a href="/artists/tale-of-us/">Tale Of Us</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2023-08-14T03:30">03:30</time><span><a href="/artists/mateo-and-spirit/">Mateo &amp; Spirit</a><span class="also">Also here 2017–2019, 2025</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>TicketSwap Colosseum</h4>
+    <span class="n">9 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-14T12:00">12:00</time><span><a href="/artists/surprise/">Surprise</a></span></li>
+      <li><time datetime="2023-08-14T13:30">13:30</time><span>Roocha</span></li>
+      <li><time datetime="2023-08-14T15:00">15:00</time><span>Pola</span></li>
+      <li><time datetime="2023-08-14T16:30">16:30</time><span><a href="/artists/poli/">Poli</a><span class="also">Also here 2017–2019</span></span></li>
+      <li><time datetime="2023-08-14T18:00">18:00</time><span><a href="/artists/chaos-in-the-cbd/">Chaos In The CBD</a></span></li>
+      <li><time datetime="2023-08-14T20:00">20:00</time><span>Byron Yeates</span></li>
+      <li><time datetime="2023-08-14T22:00">22:00</time><span><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2024</span></span></li>
+      <li><time datetime="2023-08-14T01:00">01:00</time><span><a href="/artists/anetha/">Anetha</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-14T03:00">03:00</time><span><a href="/artists/courtesy/">Courtesy</a><span class="also">Also here 2019</span></span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-6">Tuesday, August 15</h3>
+    <span class="n">26 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>Nagyszínpad</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-15T16:00">16:00</time><span>Dzsúdló</span></li>
+      <li><time datetime="2023-08-15T17:30">17:30</time><span><a href="/artists/yung-lean/">Yung Lean</a><span class="also">Also here 2022</span></span></li>
+      <li><time datetime="2023-08-15T19:30">19:30</time><span><a href="/artists/girl-in-red/">girl in red</a></span></li>
+      <li><time datetime="2023-08-15T21:15">21:15</time><span><a href="/artists/billie-eilish/">Billie Eilish</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>FreeDome</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-15T17:00">17:00</time><span>Hannah Grae</span></li>
+      <li><time datetime="2023-08-15T18:45">18:45</time><span><a href="/artists/krubi/">Krúbi</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-15T20:45">20:45</time><span><a href="/artists/sleaford-mods/">Sleaford Mods</a></span></li>
+      <li><time datetime="2023-08-15T22:45">22:45</time><span><a href="/artists/070-shake/">070 Shake</a></span></li>
+      <li><time datetime="2023-08-15T00:30">00:30</time><span><a href="/artists/uncle-waffles/">Uncle Waffles</a></span></li>
+      <li><time datetime="2023-08-15T01:30">01:30</time><span>TxC</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Samsung Party Arena</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-15T22:00">22:00</time><span>James Cole &amp; Pat Duff</span></li>
+      <li><time datetime="2023-08-15T23:00">23:00</time><span>Maz</span></li>
+      <li><time datetime="2023-08-15T00:00">00:00</time><span><a href="/artists/ashibah/">Ashibah</a></span></li>
+      <li><time datetime="2023-08-15T01:00">01:00</time><span><a href="/artists/mochakk/">Mochakk</a></span></li>
+      <li><time datetime="2023-08-15T03:00">03:00</time><span><a href="/artists/vintage-culture/">Vintage Culture</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>TicketSwap Colosseum</h4>
+    <span class="n">11 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2023-08-15T12:00">12:00</time><span>SFB</span></li>
+      <li><time datetime="2023-08-15T14:00">14:00</time><span><a href="/artists/999999999/">999999999</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-15T15:30">15:30</time><span><a href="/artists/svetec/">Svetec</a><span class="also">Also here 2026</span></span></li>
+      <li><time datetime="2023-08-15T17:00">17:00</time><span><a href="/artists/frazi-er/">Frazi.er</a></span></li>
+      <li><time datetime="2023-08-15T18:30">18:30</time><span><a href="/artists/lee-ann-roberts/">Lee Ann Roberts</a></span></li>
+      <li><time datetime="2023-08-15T20:00">20:00</time><span><a href="/artists/lokier/">Lokier</a></span></li>
+      <li><time datetime="2023-08-15T21:30">21:30</time><span><a href="/artists/rebekah/">Rebekah</a><span class="also">Also here 2018</span></span></li>
+      <li><time datetime="2023-08-15T23:00">23:00</time><span><a href="/artists/kobosil/">Kobosil</a></span></li>
+      <li><time datetime="2023-08-15T00:30">00:30</time><span>Shlømo</span></li>
+      <li><time datetime="2023-08-15T02:00">02:00</time><span><a href="/artists/i-hate-models/">I Hate Models</a><span class="also">Also here 2025</span></span></li>
+      <li><time datetime="2023-08-15T03:30">03:30</time><span><a href="/artists/sara-landry/">Sara Landry</a><span class="also">Also here 2026</span></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Sziget 2023 lineup</h2>
-    <p class="note">40 acts, A to Z.</p>
+    <p class="note">157 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
       <li><a href="/artists/070-shake/">070 Shake</a></li>
+      <li><a href="/artists/999999999/">999999999</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/acid-arab-live/">Acid Arab live</a></li>
       <li><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2012</span></li>
+      <li><a href="/artists/adrenalize/">Adrenalize</a></li>
+      <li>Afriqua</li>
+      <li>AJR</li>
       <li><a href="/artists/amyl-and-the-sniffers/">Amyl And The Sniffers</a></li>
+      <li>AND/OR &amp; dtnb.</li>
+      <li><a href="/artists/anetha/">Anetha</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/arlo-parks/">Arlo Parks</a></li>
-      <li><a href="/artists/ben-bohmer/">Ben Böhmer</a></li>
+      <li><a href="/artists/ashibah/">Ashibah</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 145 acts</summary>
+    <ul class="acts">
+      <li>Asymptote</li>
+      <li><a href="/artists/azzecca/">Azzecca</a></li>
+      <li><a href="/artists/baby-queen/">Baby Queen</a></li>
+      <li>Barely Alive &amp; Kompany &amp; Herobust</li>
+      <li><a href="/artists/bart-skils/">Bart Skils</a><span class="also">Also here 2024</span></li>
+      <li>Ben Böhmer live</li>
+      <li>Bernathy Zsiga live<span class="also">Also here 2018</span></li>
       <li><a href="/artists/billie-eilish/">Billie Eilish</a></li>
       <li><a href="/artists/bonobo/">Bonobo</a><span class="also">Also here 2014</span></li>
+      <li>Byron Yeates</li>
+      <li><a href="/artists/carlita/">Carlita</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/caroline-polachek/">Caroline Polachek</a></li>
+      <li><a href="/artists/carson-coma/">Carson Coma</a><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/chaos-in-the-cbd/">Chaos In The CBD</a></li>
+      <li><a href="/artists/chris-avantgarde/">Chris Avantgarde</a></li>
+      <li>Coloray</li>
+      <li><a href="/artists/confidence-man/">Confidence Man</a></li>
+      <li><a href="/artists/courtesy/">Courtesy</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/crb/">CRB</a><span class="also">Also here 2026</span></li>
+      <li>Cry Later</li>
+      <li><a href="/artists/dave-wincent/">Dave Wincent</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2013, 2016</span></li>
+      <li><a href="/artists/denes-toth/">Denes Toth</a><span class="also">Also here 2017–2019, 2024</span></li>
+      <li><a href="/artists/destroy-boys/">Destroy Boys</a></li>
       <li><a href="/artists/devin-wild/">Devin Wild</a></li>
       <li><a href="/artists/diplo/">Diplo</a></li>
-      <li><a href="/artists/florence-and-the-machine/">Florence and the Machine</a></li>
+      <li>Diplo b2b Carlita</li>
+      <li><a href="/artists/dixon/">Dixon</a><span class="also">Also here 2015, 2025, 2026</span></li>
+      <li><a href="/artists/dj-gigola/">DJ Gigola</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/dj-tennis/">DJ Tennis</a></li>
+      <li><a href="/artists/dublic/">Dublic</a><span class="also">Also here 2012, 2017–2019, 2024</span></li>
+      <li>Dzsúdló</li>
+      <li><a href="/artists/easy-life/">Easy Life</a></li>
+      <li><a href="/artists/estella-boersma/">Estella Boersma</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/evil-activities/">Evil Activities</a></li>
+      <li><a href="/artists/florence-the-machine/">Florence + the Machine</a><span class="also">Also here 2015, 2019, 2026</span></li>
       <li><a href="/artists/foals/">Foals</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/frank-carter-and-the-rattlesnakes/">Frank Carter &amp; The Rattlesnakes</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/girl-in-red/">Girl in red</a></li>
+      <li><a href="/artists/frank-carter-and-the-rattlesnakes/">Frank Carter &amp; the Rattlesnakes</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/frazi-er/">Frazi.er</a></li>
+      <li><a href="/artists/gheist/">GHEIST</a></li>
+      <li><a href="/artists/giant-rooks/">Giant Rooks</a><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/girl-in-red/">girl in red</a></li>
+      <li><a href="/artists/grace-dahl/">Grace Dahl</a></li>
+      <li><a href="/artists/hadone/">Hadone</a></li>
+      <li><a href="/artists/halott-penz/">Halott Pénz</a><span class="also">Also here 2017–2019</span></li>
       <li>Hannah Grae</li>
+      <li>Herrensauna XXL</li>
+      <li><a href="/artists/hot-x/">Hot X</a><span class="also">Also here 2010, 2012, 2017–2019, 2025</span></li>
+      <li><a href="/artists/i-hate-models/">I Hate Models</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/imagine-dragons/">Imagine Dragons</a><span class="also">Also here 2014</span></li>
+      <li><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a><span class="also">Also here 2014, 2016–2019, 2025, 2026</span></li>
+      <li>James Cole &amp; Pat Duff</li>
       <li><a href="/artists/jamie-xx/">Jamie xx</a></li>
-      <li>Jungle by Night<span class="also">Also here 2012, 2019</span></li>
+      <li><a href="/artists/jazzbois/">Jazzbois</a><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/jeff-mills/">Jeff Mills</a></li>
+      <li>JKS</li>
+      <li><a href="/artists/joyhauser/">Joyhauser</a></li>
+      <li><a href="/artists/juicy-romance/">Juicy Romance</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/jungle-by-night/">Jungle By Night</a><span class="also">Also here 2012, 2019</span></li>
+      <li>Kelly Lee Owens DJ set</li>
+      <li>Kettama b2b Miley Serious</li>
+      <li>Kevin Luke<span class="also">Also here 2016</span></li>
+      <li><a href="/artists/kilimanjaro/">Kilimanjaro</a></li>
+      <li><a href="/artists/kitti-kay/">Kitti Kay</a><span class="also">Also here 2025, 2026</span></li>
+      <li><a href="/artists/kobosil/">Kobosil</a></li>
+      <li><a href="/artists/krubi/">Krúbi</a><span class="also">Also here 2025</span></li>
       <li>Lazza</li>
+      <li><a href="/artists/lee-ann-roberts/">Lee Ann Roberts</a></li>
+      <li>Lerm &amp; SouveQ</li>
+      <li><a href="/artists/lokier/">Lokier</a></li>
       <li><a href="/artists/lorde/">Lorde</a></li>
-      <li>Los Bitchos</li>
+      <li><a href="/artists/los-bitchos/">Los Bitchos</a></li>
+      <li><a href="/artists/loyle-carner/">Loyle Carner</a><span class="also">Also here 2026</span></li>
+      <li>Lucie Antunes</li>
       <li>M83<span class="also">Also here 2016</span></li>
       <li><a href="/artists/macklemore/">Macklemore</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/macky-gee/">Macky Gee</a></li>
+      <li><a href="/artists/mall-grab/">Mall Grab</a></li>
+      <li><a href="/artists/marco-bailey/">Marco Bailey</a><span class="also">Also here 2017, 2019</span></li>
+      <li><a href="/artists/marino-canal/">Marino Canal</a></li>
+      <li>Marrøn</li>
+      <li><a href="/artists/massano/">Massano</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/mateo-and-spirit/">Mateo &amp; Spirit</a><span class="also">Also here 2017–2019, 2025</span></li>
+      <li>Maz</li>
+      <li><a href="/artists/metha/">Metha</a><span class="also">Also here 2017, 2018, 2024–2026</span></li>
       <li><a href="/artists/mimi-webb/">Mimi Webb</a></li>
+      <li><a href="/artists/mochakk/">Mochakk</a></li>
       <li><a href="/artists/moderat/">Moderat</a></li>
+      <li>Mulya &amp; Sobek</li>
       <li><a href="/artists/mumford-and-sons/">Mumford &amp; Sons</a><span class="also">Also here 2018</span></li>
-      <li>Niall Horan</li>
+      <li><a href="/artists/murdock/">Murdock</a><span class="also">Also here 2024</span></li>
+      <li>Nakrasia</li>
+      <li><a href="/artists/niall-horan/">Niall Horan</a></li>
+      <li>Nosphere &amp; B’Andre</li>
       <li><a href="/artists/nothing-but-thieves/">Nothing But Thieves</a><span class="also">Also here 2017, 2018</span></li>
+      <li><a href="/artists/parra-for-cuva/">Parra For Cuva</a></li>
+      <li><a href="/artists/partiboi69/">Partiboi69</a><span class="also">Also here 2025</span></li>
+      <li><a href="/artists/patrick-mason/">Patrick Mason</a><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/paula-temple/">Paula Temple</a><span class="also">Also here 2018, 2022</span></li>
+      <li>Pola</li>
+      <li><a href="/artists/poli/">Poli</a><span class="also">Also here 2017–2019</span></li>
+      <li><a href="/artists/raasa/">Raasa</a><span class="also">Also here 2017–2019, 2025, 2026</span></li>
       <li><a href="/artists/ran-d/">Ran-D</a></li>
-      <li><a href="/artists/reinier-zonneveld/">Reinier Zonneveld</a></li>
+      <li><a href="/artists/rebekah/">Rebekah</a><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/reinier-zonneveld-live/">Reinier Zonneveld Live</a></li>
+      <li>Roocha</li>
       <li><a href="/artists/sam-fender/">Sam Fender</a><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/sanfranciscobeat/">SanFranciscoBeat</a><span class="also">Also here 2017, 2019, 2025</span></li>
+      <li><a href="/artists/sara-landry/">Sara Landry</a><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/secret-factory/">Secret Factory</a><span class="also">Also here 2012, 2017–2019, 2025, 2026</span></li>
       <li>SFB</li>
       <li><a href="/artists/sg-lewis/">SG Lewis</a><span class="also">Also here 2018</span></li>
+      <li>Shabaam b2b Raul Young b2b Aladarus</li>
+      <li><a href="/artists/shdw-and-obscure-shape/">SHDW &amp; Obscure Shape</a></li>
+      <li>Shlømo</li>
+      <li><a href="/artists/skrude-and-myamo/">Skrude &amp; Myamo</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/sleaford-mods/">Sleaford Mods</a></li>
+      <li>Soft Crash</li>
       <li>Son Mieux</li>
+      <li><a href="/artists/sonic-rain/">Sonic Rain</a><span class="also">Also here 2025, 2026</span></li>
+      <li><a href="/artists/sound-rush/">Sound Rush</a><span class="also">Also here 2025</span></li>
+      <li>Stephan Krus</li>
+      <li><a href="/artists/sub-zero-project/">Sub Zero Project</a></li>
+      <li>Sugar</li>
+      <li><a href="/artists/surprise/">Surprise</a></li>
       <li><a href="/artists/sven-vath/">Sven Väth</a><span class="also">Also here 2024</span></li>
+      <li><a href="/artists/svetec/">Svetec</a><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/tale-of-us/">Tale Of Us</a><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/the-aces/">The Aces</a></li>
+      <li><a href="/artists/the-comet-is-coming/">The Comet Is Coming</a></li>
       <li><a href="/artists/tom-grennan/">Tom Grennan</a><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/troyboi/">TroyBoi</a><span class="also">Also here 2016</span></li>
       <li><a href="/artists/tv-girl/">TV Girl</a></li>
       <li><a href="/artists/two-feet/">Two Feet</a></li>
+      <li>TxC</li>
+      <li><a href="/artists/u-r-trax/">u.r.trax</a><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/uncle-waffles/">Uncle Waffles</a></li>
+      <li>Vedat Akdag</li>
+      <li><a href="/artists/vintage-culture/">Vintage Culture</a></li>
+      <li><a href="/artists/vtss/">VTSS</a></li>
+      <li>Warface &amp; Vertile</li>
+      <li><a href="/artists/youngr/">Youngr</a></li>
+      <li>yunè pinku DJ set</li>
       <li><a href="/artists/yung-lean/">Yung Lean</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/yungblud/">Yungblud</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/yungblud/">YUNGBLUD</a><span class="also">Also here 2019</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2023 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Sziget in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/david-guetta/">David Guetta</a> <span class="note">3 years: 2013, 2016, 2023</span></li>
-      <li>Jungle by Night <span class="note">3 years: 2012, 2019, 2023</span></li>
-      <li><a href="/artists/nothing-but-thieves/">Nothing But Thieves</a> <span class="note">3 years: 2017, 2018, 2023</span></li>
-      <li><a href="/artists/adam-beyer/">Adam Beyer</a> <span class="note">2 years: 2012, 2023</span></li>
-      <li><a href="/artists/bonobo/">Bonobo</a> <span class="note">2 years: 2014, 2023</span></li>
-      <li><a href="/artists/foals/">Foals</a> <span class="note">2 years: 2015, 2023</span></li>
-      <li><a href="/artists/frank-carter-and-the-rattlesnakes/">Frank Carter &amp; The Rattlesnakes</a> <span class="note">2 years: 2019, 2023</span></li>
-      <li><a href="/artists/imagine-dragons/">Imagine Dragons</a> <span class="note">2 years: 2014, 2023</span></li>
-      <li>M83 <span class="note">2 years: 2016, 2023</span></li>
-      <li><a href="/artists/macklemore/">Macklemore</a> <span class="note">2 years: 2019, 2023</span></li>
+      <li><a href="/artists/ivan-and-the-parazol/">Ivan &amp; The Parazol</a> <span class="note">8 years: 2014, 2016–2019, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/hot-x/">Hot X</a> <span class="note">7 years: 2010, 2012, 2017–2019, 2023, 2025</span></li>
+      <li><a href="/artists/secret-factory/">Secret Factory</a> <span class="note">7 years: 2012, 2017–2019, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/dublic/">Dublic</a> <span class="note">6 years: 2012, 2017–2019, 2023, 2024</span></li>
+      <li><a href="/artists/metha/">Metha</a> <span class="note">6 years: 2017, 2018, 2023–2026</span></li>
+      <li><a href="/artists/raasa/">Raasa</a> <span class="note">6 years: 2017–2019, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/denes-toth/">Denes Toth</a> <span class="note">5 years: 2017–2019, 2023, 2024</span></li>
+      <li><a href="/artists/mateo-and-spirit/">Mateo &amp; Spirit</a> <span class="note">5 years: 2017–2019, 2023, 2025</span></li>
+      <li><a href="/artists/dixon/">Dixon</a> <span class="note">4 years: 2015, 2023, 2025, 2026</span></li>
+      <li><a href="/artists/florence-the-machine/">Florence + the Machine</a> <span class="note">4 years: 2015, 2019, 2023, 2026</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -285,18 +823,40 @@
       <li><a href="/past/sziget-2011/">2011</a></li>
       <li><a href="/past/sziget-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>4 of the 157 acts</strong> are on the <a href="/past/sziget-2022/">2022 bill</a> too: <a href="/artists/giant-rooks/">Giant Rooks</a>, <a href="/artists/paula-temple/">Paula Temple</a>, <a href="/artists/sam-fender/">Sam Fender</a> and <a href="/artists/yung-lean/">Yung Lean</a>.</p>
+    <p class="shared"><strong>6 of the 157 acts</strong> are on the <a href="/past/sziget-2024/">2024 bill</a> too: <a href="/artists/bart-skils/">Bart Skils</a>, <a href="/artists/denes-toth/">Denes Toth</a>, <a href="/artists/dublic/">Dublic</a>, <a href="/artists/metha/">Metha</a>, <a href="/artists/murdock/">Murdock</a> and <a href="/artists/sven-vath/">Sven Väth</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from Wikipedia. Set times were not verified for this edition. Source read 2026-11-27.</p>
+    <p class="note">The day, stage and time of each set are from f21.hu.</p>
     <ul class="src">
-      <li><a href="https://nl.wikipedia.org/wiki/Sziget-festival" rel="nofollow noopener">Sziget-festival</a></li>
+      <li><a href="https://f21.hu/programajanlo/hat-nap-mulva-startol-a-sziget/" rel="nofollow noopener">Billie Eilish, David Guetta, Imagine Dragons – Hat nap múlva startol a 29. Sziget Fesztivál</a></li>
     </ul>
   </section>
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

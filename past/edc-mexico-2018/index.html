@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +106,7 @@
     "@type": "MusicEvent",
     "name": "EDC Mexico 2018",
     "url": "https://plursky.com/past/edc-mexico-2018/",
+    "description": "EDC Mexico 2018 set times: 157 sets on 8 stages at Autódromo Hermanos Rodríguez, Feb 24–25, 2018. Every day and stage, with Zedd, Tiësto and Adam Beyer.",
     "startDate": "2018-02-24",
     "endDate": "2018-02-25",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,15 +228,24 @@
   <span class="stamp">Past edition</span>
   <h1>EDC Mexico 2018</h1>
   <p class="meta">Feb 24–25, 2018 · Autódromo Hermanos Rodríguez</p>
-  <p class="intro">EDC Mexico 2018 set times and lineup: 157 sets on 8 stages at Autódromo Hermanos Rodríguez, Feb 24–25, 2018. The day, stage and time of each set are from tryhumble.com.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=edc-mexico-2018">Open EDC Mexico 2018 in Plursky</a><a class="btn ghost" href="/f/edc-mexico-2027/">EDC Mexico 2027</a></div>
+  <p class="intro">EDC Mexico 2018 set times and lineup: 157 sets on 8 stages at Autódromo Hermanos Rodríguez, Feb 24–25, 2018, with <a href="/artists/zedd/">Zedd</a>, <a href="/artists/tiesto/">Tiësto</a> and <a href="/artists/adam-beyer/">Adam Beyer</a>.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=edc-mexico-2018">Open EDC Mexico 2018 in Plursky</a><a class="btn ghost" href="/f/edc-mexico-2027/">EDC Mexico 2027</a><a class="btn ghost" href="/first/#add=edc-mexico-2018">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">EDC Mexico 2018 set times</h2>
     <p class="note">157 sets on 8 stages. All times local (Mexico City time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, February 24</h3>
+    <span class="n">78 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Boombox Art Car</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:50">14:50 – 15:50</time><span>Ricardo Reyna</span></li>
       <li><time datetime="2018-02-24T15:50">15:50 – 16:50</time><span>D-John</span></li>
@@ -221,7 +259,12 @@
       <li><time datetime="2018-02-24T00:00">00:00 – 01:00</time><span><a href="/artists/alan-rosales/">Alan Rosales</a><span class="also">Also here 2019, 2022</span></span></li>
       <li><time datetime="2018-02-24T01:00">01:00 – 02:00</time><span><a href="/artists/artelax/">Artelax</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Dos Equis Stage</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:00">14:00 – 15:00</time><span>Kepler. B2B Dizzo</span></li>
       <li><time datetime="2018-02-24T15:00">15:00 – 16:00</time><span><a href="/artists/fasko/">Fasko</a><span class="also">Also here 2023, 2025</span></span></li>
@@ -236,7 +279,12 @@
       <li><time datetime="2018-02-24T00:00">00:00 – 01:00</time><span><a href="/artists/dombresky/">Dombresky</a><span class="also">Also here 2020, 2022, 2026</span></span></li>
       <li><time datetime="2018-02-24T01:00">01:00 – 02:00</time><span><a href="/artists/born-dirty/">Born Dirty</a><span class="also">Also here 2020, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Parliament Art Car</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:40">14:40 – 15:40</time><span>Hot Shakes!</span></li>
       <li><time datetime="2018-02-24T15:40">15:40 – 16:40</time><span><a href="/artists/ale-q/">Ale Q</a><span class="also">Also here 2020</span></span></li>
@@ -250,7 +298,12 @@
       <li><time datetime="2018-02-24T00:00">00:00 – 01:00</time><span>Hammer</span></li>
       <li><time datetime="2018-02-24T01:00">01:00 – 02:00</time><span><a href="/artists/sinego/">Sinego</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Upside-downHOUSE</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:30">14:30 – 16:30</time><span><a href="/artists/barakuda/">Barakuda</a></span></li>
       <li><time datetime="2018-02-24T16:30">16:30 – 18:30</time><span>Zyrus 7</span></li>
@@ -259,7 +312,12 @@
       <li><time datetime="2018-02-24T22:30">22:30 – 00:00</time><span><a href="/artists/interactive-noise/">Interactive Noise</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2018-02-24T00:00">00:00 – 02:00</time><span><a href="/artists/mandragora/">Mandragora</a><span class="also">Also here 2020, 2023, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>circuitGROUNDS</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:20">14:20 – 15:30</time><span><a href="/artists/jay-silva/">Jay Silva</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2018-02-24T15:30">15:30 – 16:30</time><span>Anoraak</span></li>
@@ -272,7 +330,12 @@
       <li><time datetime="2018-02-24T23:15">23:15 – 00:30</time><span><a href="/artists/alok/">Alok</a><span class="also">Also here 2023, 2026</span></span></li>
       <li><time datetime="2018-02-24T00:40">00:40 – 02:00</time><span><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2020, 2022, 2024, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>kineticFIELD</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:00">14:00 – 14:58</time><span><a href="/artists/ghetto-kids/">Ghetto Kids</a><span class="also">Also here 2017, 2020, 2022</span></span></li>
       <li><time datetime="2018-02-24T14:58">14:58 – 15:56</time><span>Price &amp; Takis</span></li>
@@ -285,10 +348,15 @@
       <li><time datetime="2018-02-24T22:56">22:56 – 00:25</time><span><a href="/artists/eric-prydz/">Eric Prydz</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2018-02-24T00:27">00:27 – 01:56</time><span><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2015, 2020, 2023, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>neonGARDEN</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:30">14:30 – 15:30</time><span><a href="/artists/paulor/">Paulor</a><span class="also">Also here 2019, 2020, 2022, 2023</span></span></li>
-      <li><time datetime="2018-02-24T15:30">15:30 – 16:15</time><span><a href="/artists/rebolledo/">Rebolledo</a><span class="also">Also here 2019, 2020, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2018-02-24T15:30">15:30 – 16:15</time><span><a href="/artists/rebolledo/">Rebolledo</a><span class="also">Also here 2019, 2020, 2022–2026</span></span></li>
       <li><time datetime="2018-02-24T16:15">16:15 – 17:30</time><span><a href="/artists/moon-boots/">Moon Boots</a><span class="also">Also here 2015</span></span></li>
       <li><time datetime="2018-02-24T17:30">17:30 – 19:15</time><span><a href="/artists/cristoph/">Cristoph</a><span class="also">Also here 2020, 2024</span></span></li>
       <li><time datetime="2018-02-24T19:15">19:15 – 20:30</time><span>Lindstrøm</span></li>
@@ -296,7 +364,12 @@
       <li><time datetime="2018-02-24T22:15">22:15 – 00:00</time><span>Âme (DJ Set)</span></li>
       <li><time datetime="2018-02-24T00:00">00:00 – 02:00</time><span><a href="/artists/maceo-plex/">Maceo Plex</a><span class="also">Also here 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>wasteLAND</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-24T14:00">14:00 – 15:15</time><span><a href="/artists/loojan/">Loojan</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2018-02-24T15:15">15:15 – 16:30</time><span><a href="/artists/noizekid/">Noizekid</a><span class="also">Also here 2016, 2020, 2023</span></span></li>
@@ -309,8 +382,18 @@
       <li><time datetime="2018-02-24T23:30">23:30 – 00:45</time><span><a href="/artists/kill-the-noise/">KILL THE NOISE</a></span></li>
       <li><time datetime="2018-02-24T00:45">00:45 – 02:00</time><span><a href="/artists/borgore/">Borgore</a><span class="also">Also here 2014, 2020, 2022</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, February 25</h3>
+    <span class="n">79 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Boombox Art Car</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:30">14:30 – 15:30</time><span><a href="/artists/cesar-mannix/">Cesar Mannix</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2018-02-25T15:30">15:30 – 16:30</time><span>Nopality</span></li>
@@ -324,7 +407,12 @@
       <li><time datetime="2018-02-25T00:00">00:00 – 01:00</time><span>DJ NAX</span></li>
       <li><time datetime="2018-02-25T01:00">01:00 – 02:00</time><span><a href="/artists/bonhaus/">BonHaus</a><span class="also">Also here 2020, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Dos Equis Stage</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:00">14:00 – 15:00</time><span>Ivan Dola</span></li>
       <li><time datetime="2018-02-25T15:00">15:00 – 16:00</time><span><a href="/artists/milomilo/">MiloMilo</a><span class="also">Also here 2020</span></span></li>
@@ -339,7 +427,12 @@
       <li><time datetime="2018-02-25T00:00">00:00 – 01:00</time><span><a href="/artists/burak-yeter/">Burak Yeter</a></span></li>
       <li><time datetime="2018-02-25T01:00">01:00 – 02:00</time><span>Bright Lights</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Parliament Art Car</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:45">14:45 – 15:45</time><span>Noxxville</span></li>
       <li><time datetime="2018-02-25T15:45">15:45 – 16:45</time><span><a href="/artists/dave-ralph/">Dave Ralph</a><span class="also">Also here 2019, 2020</span></span></li>
@@ -352,7 +445,12 @@
       <li><time datetime="2018-02-25T00:00">00:00 – 01:00</time><span><a href="/artists/criminal-sounds/">Criminal Sounds</a><span class="also">Also here 2020, 2025</span></span></li>
       <li><time datetime="2018-02-25T01:00">01:00 – 02:00</time><span>Gaminow</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Upside-downHOUSE</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:10">14:10 – 15:30</time><span>Blakks</span></li>
       <li><time datetime="2018-02-25T15:30">15:30 – 17:00</time><span>Rubinskee</span></li>
@@ -362,7 +460,12 @@
       <li><time datetime="2018-02-25T22:00">22:00 – 00:00</time><span><a href="/artists/harvard-bass/">Harvard Bass</a></span></li>
       <li><time datetime="2018-02-25T00:00">00:00 – 02:00</time><span>Zombies In Miami (Live)<span class="also">Also here 2016, 2019, 2020</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>circuitGROUNDS</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:00">14:00 – 14:40</time><span>Thee Cool Cats</span></li>
       <li><time datetime="2018-02-25T14:40">14:40 – 15:20</time><span><a href="/artists/tom-and-collins/">Tom &amp; Collins</a><span class="also">Also here 2014, 2016, 2020, 2022, 2023, 2026</span></span></li>
@@ -376,9 +479,14 @@
       <li><time datetime="2018-02-25T23:00">23:00 – 00:20</time><span><a href="/artists/above-and-beyond/">Above &amp; Beyond</a><span class="also">Also here 2016, 2023, 2026</span></span></li>
       <li><time datetime="2018-02-25T00:45">00:45 – 02:00</time><span><a href="/artists/deadmau5/">deadmau5</a><span class="also">Also here 2022, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>kineticFIELD</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2018-02-25T14:00">14:00 – 14:58</time><span><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2016, 2017, 2019, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2018-02-25T14:00">14:00 – 14:58</time><span><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2016, 2017, 2019, 2022–2024, 2026</span></span></li>
       <li><time datetime="2018-02-25T14:58">14:58 – 15:56</time><span><a href="/artists/bonnie-x-clyde/">BONNIE X CLYDE</a></span></li>
       <li><time datetime="2018-02-25T15:56">15:56 – 16:54</time><span>CID<span class="also">Also here 2023</span></span></li>
       <li><time datetime="2018-02-25T16:54">16:54 – 17:52</time><span><a href="/artists/goldfish/">GoldFish</a></span></li>
@@ -389,7 +497,12 @@
       <li><time datetime="2018-02-25T22:54">22:54 – 00:23</time><span><a href="/artists/marshmello/">Marshmello</a><span class="also">Also here 2017, 2023</span></span></li>
       <li><time datetime="2018-02-25T00:25">00:25 – 01:54</time><span><a href="/artists/flosstradamus/">Flosstradamus</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>neonGARDEN</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:15">14:15 – 15:00</time><span><a href="/artists/andy-martin/">Andy Martin</a></span></li>
       <li><time datetime="2018-02-25T15:00">15:00 – 16:00</time><span>Kydus</span></li>
@@ -400,7 +513,12 @@
       <li><time datetime="2018-02-25T22:00">22:00 – 00:00</time><span><a href="/artists/cirez-d/">Cirez D</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2018-02-25T00:00">00:00 – 02:00</time><span><a href="/artists/adam-beyer/">Adam Beyer</a><span class="also">Also here 2023, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>wasteLAND</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2018-02-25T14:10">14:10 – 15:30</time><span>ABS3NT</span></li>
       <li><time datetime="2018-02-25T15:30">15:30 – 17:30</time><span><a href="/artists/kikeone/">KikeONE</a><span class="also">Also here 2016</span></span></li>
@@ -412,6 +530,15 @@
       <li><time datetime="2018-02-25T23:00">23:00 – 00:00</time><span><a href="/artists/dr-phunk/">Dr Phunk</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2018-02-25T00:00">00:00 – 01:00</time><span><a href="/artists/the-prophet/">THE PROPHET</a></span></li>
       <li><time datetime="2018-02-25T01:00">01:00 – 02:00</time><span><a href="/artists/headhunterz/">Headhunterz</a><span class="also">Also here 2014, 2020</span></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at EDC Mexico 2018, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="note"><b>14:00</b> First set on kineticFIELD</span><span class="note"><b class="hot">00:30</b> Last set on wasteLAND, EDC Mexico 2019</span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -430,6 +557,10 @@
       <li><a href="/artists/andy-martin/">Andy Martin</a></li>
       <li>Anoraak</li>
       <li><a href="/artists/artelax/">Artelax</a><span class="also">Also here 2016</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 145 acts</summary>
+    <ul class="acts">
       <li>ATB</li>
       <li>Autograf (DJ Set)</li>
       <li><a href="/artists/baggi/">Baggi</a><span class="also">Also here 2023, 2025, 2026</span></li>
@@ -495,7 +626,7 @@
       <li>Ivan Dola</li>
       <li><a href="/artists/jauz/">Jauz</a><span class="also">Also here 2020</span></li>
       <li><a href="/artists/jay-silva/">Jay Silva</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2016, 2017, 2019, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a><span class="also">Also here 2016, 2017, 2019, 2022–2024, 2026</span></li>
       <li>Jinco</li>
       <li><a href="/artists/joyryde/">JOYRYDE</a><span class="also">Also here 2020</span></li>
       <li><a href="/artists/jstjr/">JSTJR</a><span class="also">Also here 2019, 2023, 2026</span></li>
@@ -542,7 +673,7 @@
       <li><a href="/artists/paulor/">Paulor</a><span class="also">Also here 2019, 2020, 2022, 2023</span></li>
       <li>Price &amp; Takis</li>
       <li><a href="/artists/r3hab/">R3HAB</a><span class="also">Also here 2015, 2023</span></li>
-      <li><a href="/artists/rebolledo/">Rebolledo</a><span class="also">Also here 2019, 2020, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/rebolledo/">Rebolledo</a><span class="also">Also here 2019, 2020, 2022–2026</span></li>
       <li><a href="/artists/rezz/">Rezz</a><span class="also">Also here 2019, 2022, 2024</span></li>
       <li>Ricardo Reyna</li>
       <li><a href="/artists/robert-firth/">Robert Firth</a><span class="also">Also here 2023</span></li>
@@ -576,19 +707,20 @@
       <li>Zombies In Miami (Live)<span class="also">Also here 2016, 2019, 2020</span></li>
       <li>Zyrus 7</li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2018 bill</h2>
     <p class="note">Acts from this lineup with the most other years at EDC Mexico in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a> <span class="note">8 years: 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/rebolledo/">Rebolledo</a> <span class="note">8 years: 2018, 2019, 2020, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/jessica-audiffred/">Jessica Audiffred</a> <span class="note">8 years: 2016–2019, 2022–2024, 2026</span></li>
+      <li><a href="/artists/rebolledo/">Rebolledo</a> <span class="note">8 years: 2018–2020, 2022–2026</span></li>
       <li><a href="/artists/tom-and-collins/">Tom &amp; Collins</a> <span class="note">7 years: 2014, 2016, 2018, 2020, 2022, 2023, 2026</span></li>
-      <li><a href="/artists/cabizbajo/">Cabizbajo</a> <span class="note">6 years: 2018, 2019, 2020, 2022, 2023, 2025</span></li>
+      <li><a href="/artists/cabizbajo/">Cabizbajo</a> <span class="note">6 years: 2018–2020, 2022, 2023, 2025</span></li>
       <li><a href="/artists/fito-silva/">Fito Silva</a> <span class="note">5 years: 2018, 2020, 2022, 2024, 2026</span></li>
-      <li><a href="/artists/paulor/">Paulor</a> <span class="note">5 years: 2018, 2019, 2020, 2022, 2023</span></li>
+      <li><a href="/artists/paulor/">Paulor</a> <span class="note">5 years: 2018–2020, 2022, 2023</span></li>
       <li><a href="/artists/tiesto/">Tiësto</a> <span class="note">5 years: 2015, 2018, 2020, 2023, 2025</span></li>
-      <li><a href="/artists/yousef/">Yousef</a> <span class="note">5 years: 2016, 2017, 2018, 2019, 2020</span></li>
+      <li><a href="/artists/yousef/">Yousef</a> <span class="note">5 years: 2016–2020</span></li>
       <li><a href="/artists/zedd/">Zedd</a> <span class="note">5 years: 2018, 2020, 2022, 2024, 2026</span></li>
       <li><a href="/artists/above-and-beyond/">Above &amp; Beyond</a> <span class="note">4 years: 2016, 2018, 2023, 2026</span></li>
     </ul>
@@ -610,10 +742,12 @@
       <li><a href="/past/edc-mexico-2015/">2015</a></li>
       <li><a href="/past/edc-mexico-2014/">2014</a></li>
     </ul>
+    <p class="shared"><strong>10 of the 157 acts</strong> are on the <a href="/past/edc-mexico-2017/">2017 bill</a> too: <a href="/artists/boombox-cartel/">Boombox Cartel</a>, <a href="/artists/ghetto-kids/">Ghetto Kids</a>, <a href="/artists/jessica-audiffred/">Jessica Audiffred</a>, Kepler. B2B Dizzo, <a href="/artists/loojan/">Loojan</a>, <a href="/artists/lujavo/">LUJAVO</a>, <a href="/artists/marshmello/">Marshmello</a>, <a href="/artists/paul-woolford/">Paul Woolford</a>, <a href="/artists/royal-highness/">Royal Highness</a> and <a href="/artists/yousef/">Yousef</a>.</p>
+    <p class="shared"><strong>19 of the 157 acts</strong> are on the <a href="/past/edc-mexico-2019/">2019 bill</a> too: <a href="/artists/alan-rosales/">Alan Rosales</a>, <a href="/artists/cabizbajo/">Cabizbajo</a>, <a href="/artists/cesar-mannix/">Cesar Mannix</a>, <a href="/artists/crismajor/">CrisMajor</a>, <a href="/artists/dave-ralph/">Dave Ralph</a>, <a href="/artists/jessica-audiffred/">Jessica Audiffred</a>, <a href="/artists/jstjr/">JSTJR</a>, Kepler. B2B Dizzo and 11 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/edc-mexico-2018" rel="nofollow noopener">EDC Mexico 2018 Set Times &amp; Lineup — February 24 - 25, 2018 • Humble</a></li>
     </ul>
@@ -621,7 +755,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "HARD Summer 2023",
     "url": "https://plursky.com/past/hard-summer-2023/",
+    "description": "HARD Summer 2023 set times: 82 sets on 5 stages at Los Angeles Memorial Coliseum, Aug 5–6, 2023. Every day and stage, with Dillon Francis, Loco Dice and Deorro.",
     "startDate": "2023-08-05",
     "endDate": "2023-08-06",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>HARD Summer 2023</h1>
   <p class="meta">Aug 5–6, 2023 · Los Angeles Memorial Coliseum</p>
-  <p class="intro">HARD Summer 2023 set times and lineup: 82 sets on 5 stages at Los Angeles Memorial Coliseum, Aug 5–6, 2023. The day, stage and time of each set are from tryhumble.com.</p>
+  <p class="intro">HARD Summer 2023 set times and lineup: 82 sets on 5 stages at Los Angeles Memorial Coliseum, Aug 5–6, 2023, with <a href="/artists/dillon-francis/">Dillon Francis</a>, <a href="/artists/loco-dice/">Loco Dice</a> and <a href="/artists/deorro/">Deorro</a>.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=hard-summer-2023">Open HARD Summer 2023 in Plursky</a><a class="btn ghost" href="/f/hard-summer-2026/">HARD Summer 2026</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">HARD Summer 2023 set times</h2>
     <p class="note">82 sets on 5 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, August 5</h3>
+    <span class="n">42 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Green Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-05T14:00">14:00 – 15:00</time><span><a href="/artists/nik-p/">Nik P</a></span></li>
       <li><time datetime="2023-08-05T15:00">15:00 – 16:00</time><span><a href="/artists/rohaan/">Rohaan</a><span class="also">Also here 2022</span></span></li>
@@ -219,7 +254,12 @@
       <li><time datetime="2023-08-05T21:00">21:00 – 22:00</time><span><a href="/artists/saymynitti/">SAYMYNITTI</a></span></li>
       <li><time datetime="2023-08-05T22:00">22:00 – 23:00</time><span><a href="/artists/dj-diesel/">DJ DIESEL</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HARD Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-05T14:00">14:00 – 15:00</time><span><a href="/artists/chyl/">CHYL</a></span></li>
       <li><time datetime="2023-08-05T15:00">15:00 – 16:00</time><span><a href="/artists/odd-mob/">Odd Mob</a></span></li>
@@ -227,11 +267,16 @@
       <li><time datetime="2023-08-05T17:00">17:00 – 18:00</time><span><a href="/artists/noizu/">Noizu</a><span class="also">Also here 2019, 2021</span></span></li>
       <li><time datetime="2023-08-05T18:30">18:30 – 19:30</time><span><a href="/artists/isoxo/">ISOxo</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2023-08-05T19:30">19:30 – 20:00</time><span><a href="/artists/thee-mike-b/">Thee Mike B</a><span class="also">Also here 2013, 2021, 2022</span></span></li>
-      <li><time datetime="2023-08-05T20:00">20:00 – 21:00</time><span><a href="/artists/dillon-francis/">Dillon Francis</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021</span></span></li>
+      <li><time datetime="2023-08-05T20:00">20:00 – 21:00</time><span><a href="/artists/dillon-francis/">Dillon Francis</a><span class="also">Also here 2011–2016, 2018, 2019, 2021</span></span></li>
       <li><time datetime="2023-08-05T21:00">21:00 – 21:30</time><span><a href="/artists/thee-mike-b/">Thee Mike B</a><span class="also">Also here 2013, 2021, 2022</span></span></li>
       <li><time datetime="2023-08-05T21:30">21:30 – 23:00</time><span>Kaskade B2B John Summit</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HARDER Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-05T14:00">14:00 – 15:30</time><span>Nøll</span></li>
       <li><time datetime="2023-08-05T15:30">15:30 – 16:30</time><span><a href="/artists/chuwe/">Chuwe</a></span></li>
@@ -242,7 +287,12 @@
       <li><time datetime="2023-08-05T20:45">20:45 – 22:00</time><span>4B B2B JSTJR</span></li>
       <li><time datetime="2023-08-05T22:00">22:00 – 23:00</time><span>Kayzo B2B Sullivan King</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pink Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-05T14:00">14:00 – 15:00</time><span><a href="/artists/dj-dials/">DJ Dials</a><span class="also">Also here 2022, 2024</span></span></li>
       <li><time datetime="2023-08-05T15:00">15:00 – 16:00</time><span><a href="/artists/azzecca/">Azzecca</a></span></li>
@@ -253,7 +303,12 @@
       <li><time datetime="2023-08-05T20:15">20:15 – 21:45</time><span><a href="/artists/loco-dice/">Loco Dice</a><span class="also">Also here 2019, 2025</span></span></li>
       <li><time datetime="2023-08-05T21:45">21:45 – 23:00</time><span><a href="/artists/gorgon-city/">Gorgon City</a><span class="also">Also here 2013, 2014</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Purple Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-05T14:00">14:00 – 14:50</time><span><a href="/artists/ninajirachi/">Ninajirachi</a></span></li>
       <li><time datetime="2023-08-05T14:55">14:55 – 15:50</time><span><a href="/artists/yune-pinku/">Yunè Pinku</a></span></li>
@@ -264,8 +319,18 @@
       <li><time datetime="2023-08-05T20:40">20:40 – 22:00</time><span>Diplo B2B BLOND:ISH</span></li>
       <li><time datetime="2023-08-05T22:15">22:15 – 23:00</time><span><a href="/artists/21-savage/">21 Savage</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, August 6</h3>
+    <span class="n">40 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Green Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-06T14:00">14:00 – 15:00</time><span><a href="/artists/tape-b/">Tape B</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2023-08-06T15:00">15:00 – 16:00</time><span><a href="/artists/sippy/">Sippy</a><span class="also">Also here 2021</span></span></li>
@@ -277,7 +342,12 @@
       <li><time datetime="2023-08-06T21:00">21:00 – 22:00</time><span><a href="/artists/peekaboo/">PEEKABOO</a><span class="also">Also here 2025</span></span></li>
       <li><time datetime="2023-08-06T22:00">22:00 – 23:00</time><span>Yellow Claw B2B Flosstradamus</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HARD Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-06T14:00">14:00 – 15:15</time><span><a href="/artists/team-ezy/">Team EZY</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2023-08-06T15:15">15:15 – 16:30</time><span><a href="/artists/uniiqu3/">UNIIQU3</a><span class="also">Also here 2017, 2022</span></span></li>
@@ -288,7 +358,12 @@
       <li><time datetime="2023-08-06T21:00">21:00 – 21:30</time><span><a href="/artists/thee-mike-b/">Thee Mike B</a><span class="also">Also here 2013, 2021, 2022</span></span></li>
       <li><time datetime="2023-08-06T21:30">21:30 – 23:00</time><span>Skrillex B2B Four Tet</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>HARDER Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-06T14:00">14:00 – 15:00</time><span><a href="/artists/senza/">Senza</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2023-08-06T15:00">15:00 – 16:30</time><span>Laxcity</span></li>
@@ -299,7 +374,12 @@
       <li><time datetime="2023-08-06T20:30">20:30 – 22:00</time><span>Fly With Us</span></li>
       <li><time datetime="2023-08-06T22:00">22:00 – 23:00</time><span><a href="/artists/deorro/">Deorro</a><span class="also">Also here 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Pink Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-08-06T14:00">14:00 – 14:30</time><span>Club Tularosa</span></li>
       <li><time datetime="2023-08-06T15:00">15:00 – 16:00</time><span><a href="/artists/fleur-shore/">Fleur Shore</a></span></li>
@@ -310,9 +390,14 @@
       <li><time datetime="2023-08-06T20:00">20:00 – 21:30</time><span><a href="/artists/pawsa/">PAWSA</a></span></li>
       <li><time datetime="2023-08-06T21:30">21:30 – 23:00</time><span><a href="/artists/the-martinez-brothers/">The Martinez Brothers</a><span class="also">Also here 2014</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Purple Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2023-08-06T14:00">14:00 – 14:30</time><span><a href="/artists/fun2bjane/">fun2bjane</a><span class="also">Also here 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2023-08-06T14:00">14:00 – 14:30</time><span><a href="/artists/fun2bjane/">fun2bjane</a><span class="also">Also here 2024–2026</span></span></li>
       <li><time datetime="2023-08-06T15:25">15:25 – 16:15</time><span>Kitty Ca$h</span></li>
       <li><time datetime="2023-08-06T16:20">16:20 – 17:20</time><span><a href="/artists/disco-lines/">Disco Lines</a></span></li>
       <li><time datetime="2023-08-06T17:40">17:40 – 18:40</time><span><a href="/artists/gioli-and-assia/">Giolì &amp; Assia</a></span></li>
@@ -320,6 +405,8 @@
       <li><time datetime="2023-08-06T20:30">20:30 – 21:30</time><span><a href="/artists/bicep-live/">BICEP (Live)</a></span></li>
       <li><time datetime="2023-08-06T22:00">22:00 – 23:00</time><span><a href="/artists/kid-cudi/">Kid Cudi</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">HARD Summer 2023 lineup</h2>
@@ -337,13 +424,17 @@
       <li><a href="/artists/blossom/">Blossom</a></li>
       <li><a href="/artists/boys-noize/">Boys Noize</a><span class="also">Also here 2011, 2012, 2015, 2016, 2024, 2026</span></li>
       <li><a href="/artists/chasewest/">ChaseWest</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 67 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/chuwe/">Chuwe</a></li>
       <li><a href="/artists/chyl/">CHYL</a></li>
       <li>Club Tularosa</li>
       <li><a href="/artists/denis-sulta/">Denis Sulta</a></li>
       <li><a href="/artists/deorro/">Deorro</a><span class="also">Also here 2025</span></li>
       <li><a href="/artists/devault/">Devault</a><span class="also">Also here 2018</span></li>
-      <li><a href="/artists/dillon-francis/">Dillon Francis</a><span class="also">Also here 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021</span></li>
+      <li><a href="/artists/dillon-francis/">Dillon Francis</a><span class="also">Also here 2011–2016, 2018, 2019, 2021</span></li>
       <li>Diplo B2B BLOND:ISH</li>
       <li><a href="/artists/dirt-monkey/">Dirt Monkey</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/disco-lines/">Disco Lines</a></li>
@@ -353,7 +444,7 @@
       <li><a href="/artists/fleur-shore/">Fleur Shore</a></li>
       <li>Fly With Us</li>
       <li><a href="/artists/frosttop/">FrostTop</a></li>
-      <li><a href="/artists/fun2bjane/">fun2bjane</a><span class="also">Also here 2024, 2025, 2026</span></li>
+      <li><a href="/artists/fun2bjane/">fun2bjane</a><span class="also">Also here 2024–2026</span></li>
       <li><a href="/artists/gioli-and-assia/">Giolì &amp; Assia</a></li>
       <li><a href="/artists/gorgon-city/">Gorgon City</a><span class="also">Also here 2013, 2014</span></li>
       <li><a href="/artists/hamdi/">Hamdi</a><span class="also">Also here 2024</span></li>
@@ -405,17 +496,18 @@
       <li><a href="/artists/yune-pinku/">Yunè Pinku</a></li>
       <li><a href="/artists/yung-bae/">Yung Bae</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2023 bill</h2>
     <p class="note">Acts from this lineup with the most other years at HARD Summer in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/dillon-francis/">Dillon Francis</a> <span class="note">10 years: 2011, 2012, 2013, 2014, 2015, 2016, 2018, 2019, 2021, 2023</span></li>
+      <li><a href="/artists/dillon-francis/">Dillon Francis</a> <span class="note">10 years: 2011–2016, 2018, 2019, 2021, 2023</span></li>
       <li><a href="/artists/boys-noize/">Boys Noize</a> <span class="note">7 years: 2011, 2012, 2015, 2016, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/fun2bjane/">fun2bjane</a> <span class="note">4 years: 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/fun2bjane/">fun2bjane</a> <span class="note">4 years: 2023–2026</span></li>
       <li><a href="/artists/mija/">Mija</a> <span class="note">4 years: 2015, 2016, 2018, 2023</span></li>
-      <li><a href="/artists/thee-mike-b/">Thee Mike B</a> <span class="note">4 years: 2013, 2021, 2022, 2023</span></li>
-      <li><a href="/artists/dj-dials/">DJ Dials</a> <span class="note">3 years: 2022, 2023, 2024</span></li>
+      <li><a href="/artists/thee-mike-b/">Thee Mike B</a> <span class="note">4 years: 2013, 2021–2023</span></li>
+      <li><a href="/artists/dj-dials/">DJ Dials</a> <span class="note">3 years: 2022–2024</span></li>
       <li><a href="/artists/gorgon-city/">Gorgon City</a> <span class="note">3 years: 2013, 2014, 2023</span></li>
       <li><a href="/artists/kai-wachi/">Kai Wachi</a> <span class="note">3 years: 2018, 2022, 2023</span></li>
       <li><a href="/artists/knock2/">Knock2</a> <span class="note">3 years: 2022, 2023, 2026</span></li>
@@ -442,10 +534,12 @@
       <li><a href="/past/hard-summer-2011/">2011</a></li>
       <li><a href="/past/hard-summer-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>12 of the 79 acts</strong> are on the <a href="/past/hard-summer-2022/">2022 bill</a> too: <a href="/artists/21-savage/">21 Savage</a>, Diplo B2B BLOND:ISH, <a href="/artists/dj-dials/">DJ Dials</a>, <a href="/artists/isoxo/">ISOxo</a>, <a href="/artists/kai-wachi/">Kai Wachi</a>, Kayzo B2B Sullivan King, <a href="/artists/knock2/">Knock2</a>, <a href="/artists/rohaan/">Rohaan</a> and 4 more.</p>
+    <p class="shared"><strong>4 of the 79 acts</strong> are on the <a href="/past/hard-summer-2024/">2024 bill</a> too: <a href="/artists/boys-noize/">Boys Noize</a>, <a href="/artists/dj-dials/">DJ Dials</a>, <a href="/artists/fun2bjane/">fun2bjane</a> and <a href="/artists/hamdi/">Hamdi</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/hard-summer-2023" rel="nofollow noopener">HARD Summer 2023 Set Times &amp; Lineup — August 5 - 6, 2023 • Humble</a></li>
     </ul>
@@ -453,7 +547,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-18">2026-12-18</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -1,22 +1,42 @@
 {
   "id": "decadence-arizona-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "dancingastronaut.com",
-    "url": "https://dancingastronaut.com/2016/12/decadence-arizona-announces-final-lineup-2016-event-enter-win-vip-tickets/",
-    "title": "Decadence Arizona announces final lineup for 2016 event; Enter to win VIP tickets",
-    "publisher": "Dancing Astronaut",
-    "published": "2016-12-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "edmidentity.com",
+    "url": "https://edmidentity.com/2016/12/30/decadence-arizona-2016-essentials/",
+    "title": "Decadence Arizona 2016 || The Essentials",
+    "publisher": "EDM Identity",
+    "published": "2016-12-30",
+    "fetchedAt": "2026-12-25",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "944dddcf094fb4bcf6246321fdb3328d3b86dfb0a5c24000a144f950585b0f1a",
-    "bytes": 1033
+    "sha256": "1ddd4d04cc97513f9fc7fbe767f310e335104534a2ebb1ada239eab5d031edd7",
+    "bytes": 1719,
+    "image": {
+      "url": "https://edmidentity.com/wp-content/uploads/2016/12/15732123_1864050657156925_2775934347273301881_o-1024x1024.jpg",
+      "width": 1024,
+      "height": 1024
+    },
+    "reads": [
+      {
+        "at": "2026-12-25T20:30:35Z",
+        "zoom": 2.5
+      },
+      {
+        "at": "2026-12-25T20:30:52Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "56f432e7839f98cd62c07cab5dfca96a4d8182b6004805dec3727dc2136d4b16"
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +47,16 @@
     "evidence": "https://www.phoenixnewtimes.com/music/the-best-and-worst-things-from-decadence-8953913/",
     "published": "2017-01-02"
   },
-  "note": "The final lineup as announced on 21 December 2016, not split by day; later changes are not shown. Text saved from the search result's extract of the article.",
+  "note": "The festival's two-night set-times graphic; 42 sets on 3 stages. It prints 13 Emerald Carnival and opening acts the press lineup did not list; they are credited to this graphic.",
   "verified": {
-    "billings": 29,
-    "inSourceText": true
+    "billings": 42,
+    "inSourceText": true,
+    "sets": 42
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Diamond Arena",
+    "Sapphire Hall",
+    "Emerald Carnival"
+  ],
   "dropped": []
 }

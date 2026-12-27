@@ -183,7 +183,9 @@ try {
             // A thumb, as scripts/test-lineup-readability.mjs drives it: small wheel steps
             // at the list's centre with the clock moving between them; CSS transitions run on real time.
             const box = await page.locator('[data-lineup-scroll]').first().boundingBox();
-            await page.mouse.move(box.x + box.width / 2, box.y + Math.min(box.height / 2, 300));
+            // Below the open header, which lies over the top of the list's box.
+            const under = await page.evaluate(() => document.querySelector('[data-lineup-filters]').getBoundingClientRect().bottom);
+            await page.mouse.move(box.x + box.width / 2, Math.max(box.y + Math.min(box.height / 2, 300), under + 60));
             for (let i = 0; i < 6; i++) { await page.mouse.wheel(0, 100); await page.clock.runFor(40); }
             await page.clock.runFor(400); await page.waitForTimeout(600);
             const pill = await page.evaluate(() => { const first = document.querySelector('[data-lineup-compact] [data-mini-stage]'); if (!first) return null;

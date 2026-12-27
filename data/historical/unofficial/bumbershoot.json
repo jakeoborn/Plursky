@@ -5,8 +5,7 @@
     "year": 2010,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2010-09-04",
@@ -28,7 +27,7 @@
     "year": 2011,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2011-09-03",
@@ -42,7 +41,16 @@
         "2011-09-05",
         "Monday"
       ]
-    ]
+    ],
+    "sharedBills": {
+      "stages": [
+        "Exhibition Hall"
+      ],
+      "why": "The source prints one start time, 10 p.m., for each act on the closing dance bill in the Exhibition Hall, so it is when the bill starts, not when each act played."
+    },
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "bumbershoot-2012": {
     "festivalId": "bumbershoot",
@@ -50,7 +58,7 @@
     "year": 2012,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2012-09-01",
@@ -64,7 +72,20 @@
         "2012-09-03",
         "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "billings": [
+        "Tacocat"
+      ],
+      "why": "the guide prints Tacocat on Sunday at 12:15 p.m. on the Fountain Lawn, fifteen minutes into Gold Leaves on the same stage, while the lineup bills them on Saturday; the printed day looks wrong, so the time is left out and the billing is kept from the lineup"
+    },
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "Nude": "Nude Pop",
+        "Star Anna": "Star Anna and the Laughing Dogs"
+      }
+    }
   },
   "bumbershoot-2013": {
     "festivalId": "bumbershoot",
@@ -72,7 +93,7 @@
     "year": 2013,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2013-08-31",
@@ -86,7 +107,10 @@
         "2013-09-02",
         "Monday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    }
   },
   "bumbershoot-2014": {
     "festivalId": "bumbershoot",
@@ -94,7 +118,7 @@
     "year": 2014,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2014-08-30",
@@ -108,7 +132,13 @@
         "2014-09-01",
         "Monday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+      "sameAs": {
+        "G-Easy": "G-Eazy"
+      }
+    }
   },
   "bumbershoot-2015": {
     "festivalId": "bumbershoot",

@@ -1,0 +1,258 @@
+{
+ "note": "Hand rulings for scripts/build-artist-facts.mjs. confirm: this key is this MusicBrainz artist. hold: the automatic match was another act of the same name (or cannot be told apart), so the key gets no facts.",
+ "confirm": [
+  {
+   "key": "kevin-saunderson",
+   "mb": "bf259ecd-fe89-4738-82fc-ecdd67de1fcc",
+   "why": "Detroit techno's Kevin Saunderson, billed at Movement"
+  },
+  {
+   "key": "kerri-chandler",
+   "mb": "b2233a1e-2b25-4660-a578-b2e2de990792",
+   "why": "the New Jersey house producer"
+  },
+  {
+   "key": "rob-gee",
+   "mb": "268be9ed-c3ab-465d-8d78-b817e208f471",
+   "why": "the US hardcore DJ billed at Defqon.1"
+  },
+  {
+   "key": "the-darkraver",
+   "mb": "ecdf63dd-c3b5-4731-9c31-04335d9fd453",
+   "why": "the Dutch hardcore DJ billed at Defqon.1"
+  },
+  {
+   "key": "cinthie",
+   "mb": "846f980d-246b-4087-840b-ce8d21dd574b",
+   "why": "the Berlin house DJ"
+  },
+  {
+   "key": "sterac",
+   "mb": "b7aedb11-6c9d-4cec-9878-8c979bcc652b",
+   "why": "Steve Rachmad's techno name, billed at Awakenings"
+  },
+  {
+   "key": "anna",
+   "mb": "898a73a5-580a-4ce6-8e71-ea0e6a1209fb",
+   "why": "the Sao Paulo techno DJ, out of 80 artists named Anna"
+  },
+  {
+   "key": "green-velvet",
+   "mb": "e425b041-c28a-4ae8-9d5c-997890433cd4",
+   "why": "the Chicago house producer"
+  },
+  {
+   "key": "slander",
+   "mb": "e33994a3-2f5c-42f5-8df1-4d23c331a4a5",
+   "why": "the Los Angeles DJ duo"
+  },
+  {
+   "key": "eric-prydz",
+   "mb": "35dac7d2-0b1f-470f-9a5a-c53c8821f6d6",
+   "why": "the only artist of that name"
+  },
+  {
+   "key": "level-up",
+   "mb": "d85dea8c-6939-4ed1-917e-d147cd2d2981",
+   "why": "the US dubstep DJ"
+  },
+  {
+   "key": "jauz",
+   "mb": "2b996e5c-7941-4619-9840-9021c6756954",
+   "why": "the only artist of that name"
+  },
+  {
+   "key": "mau-p",
+   "mb": "429ea265-e9d0-40fc-b193-e1e4b6b7fbdf",
+   "why": "the only artist of that name"
+  },
+  {
+   "key": "camelphat",
+   "mb": "61314ff2-7b52-4296-a0b8-af61dc08bdd1",
+   "why": "the British house duo"
+  },
+  {
+   "key": "dimension",
+   "mb": "50b41344-7a92-4e53-8c93-f38c66cf68f3",
+   "why": "the London drum and bass producer"
+  },
+  {
+   "key": "kill-the-noise",
+   "mb": "a9930a14-8fbb-435a-ad25-f4b6cae71523",
+   "why": "the US bass producer"
+  },
+  {
+   "key": "999999999",
+   "mb": "fee18f64-e35c-4ca6-be78-605d73d0cefa",
+   "why": "the Italian acid techno duo"
+  },
+  {
+   "key": "black-coffee",
+   "mb": "7fa03932-cd68-498f-aa4f-d4a6a2ce6071",
+   "why": "the South African house DJ"
+  },
+  {
+   "key": "noizu",
+   "mb": "d0f31126-6b12-4d5a-a08b-c31af0287c71",
+   "why": "the Los Angeles house producer"
+  },
+  {
+   "key": "skream",
+   "mb": "fb5ee67e-e31a-40cf-8b06-5f1a0f53529a",
+   "why": "the UK dubstep and house producer"
+  },
+  {
+   "key": "whipped-cream",
+   "mb": "243fb43a-1e78-4bdc-b7c1-171ec7ff3995",
+   "why": "the Canadian DJ"
+  },
+  {
+   "key": "marlo",
+   "mb": "7c3f9729-db09-4721-af67-56d7017445cd",
+   "why": "the Dutch-born Australian trance DJ"
+  },
+  {
+   "key": "reaper",
+   "mb": "102952f1-2762-4b83-9153-0f0007cf2dd7",
+   "why": "the Monstercat drum and bass act"
+  },
+  {
+   "key": "john-o-callaghan",
+   "mb": "8c0a04b6-8a33-4f6b-9cc5-bc2bbec03d31",
+   "why": "the Irish trance DJ"
+  },
+  {
+   "key": "caribou",
+   "mb": "735e3514-a8ae-401f-af3b-6300df1b8d2c",
+   "why": "Dan Snaith's act"
+  },
+  {
+   "key": "levity",
+   "mb": "204407c3-26ab-469a-b487-40ae6b067c1b",
+   "why": "the US bass trio"
+  },
+  {
+   "key": "infekt",
+   "mb": "41d95b1d-643b-441d-bc9e-aa3ad732b7b1",
+   "why": "the German dubstep producer"
+  },
+  {
+   "key": "space-laces",
+   "mb": "5c2ece0c-880b-42bb-b696-df3e417c811c",
+   "why": "the US dubstep producer"
+  },
+  {
+   "key": "the-blessed-madonna",
+   "mb": "3f351696-75a2-4167-86b1-c5cd37770600",
+   "why": "the US house DJ"
+  },
+  {
+   "key": "dj-diesel",
+   "mb": "1e6f48fc-6a0a-4ded-afd0-3bc809812d36",
+   "why": "Shaquille O'Neal's DJ name"
+  },
+  {
+   "key": "will-atkinson",
+   "mb": "2d01ddb4-db29-4a1d-bf6e-c6c9c9dd9e04",
+   "why": "the UK trance producer"
+  },
+  {
+   "key": "matador",
+   "mb": "7859ec20-67f5-4bbf-b533-4823bef1295b",
+   "why": "the Irish techno producer"
+  },
+  {
+   "key": "phaseone",
+   "mb": "759a6693-8071-41ae-9489-7c505d248bb9",
+   "why": "the Australian dubstep and metal producer"
+  },
+  {
+   "key": "sasha",
+   "mb": "68be8273-cb12-4053-964d-157b7e5cf265",
+   "why": "the Welsh DJ"
+  },
+  {
+   "key": "bro-safari",
+   "mb": "784677f3-ddc9-4d34-b699-ff3abe77da45",
+   "why": "the only artist of that name"
+  },
+  {
+   "key": "culture-shock",
+   "mb": "0068b96e-42d7-4d88-b3c1-a8299db93526",
+   "why": "the drum and bass producer"
+  },
+  {
+   "key": "hi-lo",
+   "mb": "6fd38c3b-00c0-4f92-befc-fa460f1cdcf4",
+   "why": "Oliver Heldens's techno name"
+  },
+  {
+   "key": "murdock",
+   "mb": "6099676c-7d62-427a-915d-dcc901ffce84",
+   "why": "the Belgian drum and bass DJ"
+  },
+  {
+   "key": "the-magician",
+   "mb": "075b86e3-6045-4a49-a1c8-a0b81c1a9dc0",
+   "why": "the Belgian house DJ"
+  },
+  {
+   "key": "erol-alkan",
+   "mb": "80cb9f52-04b5-4084-a2eb-6098c91cb48a",
+   "why": "the only artist of that name"
+  },
+  {
+   "key": "endymion",
+   "mb": "6c11d222-c84b-43c7-8646-b88d35c09268",
+   "why": "the Dutch hardcore act"
+  },
+  {
+   "key": "rebekah",
+   "mb": "10d274f0-a063-4fb6-a924-5631e9d9b633",
+   "why": "the UK techno DJ"
+  },
+  {
+   "key": "gene-farris",
+   "mb": "bd8c8c33-51ed-4a99-bd58-7b7260ca8e46",
+   "why": "the only artist of that name"
+  }
+ ],
+ "hold": [
+  {
+   "key": "mele",
+   "why": "matched a German singer; the billing is the UK DJ Melé"
+  },
+  {
+   "key": "rossy",
+   "why": "matched a Malagasy multi-instrumentalist; the billing is a US bass act"
+  },
+  {
+   "key": "live",
+   "why": "billings mix the rock band with sets printed only as \"Live\""
+  },
+  {
+   "key": "villanelle",
+   "why": "MusicBrainz files a 1995 album by another act under this artist"
+  },
+  {
+   "key": "akin",
+   "why": "matched a lo-fi artist"
+  },
+  {
+   "key": "wilma",
+   "why": "matched a cello player"
+  },
+  {
+   "key": "baby-jesus",
+   "why": "matched the rapper DaBaby's old name"
+  },
+  {
+   "key": "dj-hanzel",
+   "why": "Dillon Francis's comedy character; its background is part of the joke"
+  },
+  {
+   "key": "luna",
+   "why": "several dance acts share the name"
+  }
+ ]
+}

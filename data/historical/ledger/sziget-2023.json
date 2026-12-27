@@ -1,28 +1,28 @@
 {
   "id": "sziget-2023",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "nl.wikipedia.org",
-    "url": "https://nl.wikipedia.org/wiki/Sziget-festival",
-    "title": "Sziget-festival",
-    "publisher": "Wikipedia (Dutch)",
-    "published": "2026-07-14",
-    "fetchedAt": "2026-11-27",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "c7929da4401260c58765f9ad2222c75ea61e4bd1c45bda7b7e768858603dc98d",
-    "bytes": 947
+    "kind": "press",
+    "site": "f21.hu",
+    "url": "https://f21.hu/programajanlo/hat-nap-mulva-startol-a-sziget/",
+    "title": "Billie Eilish, David Guetta, Imagine Dragons – Hat nap múlva startol a 29. Sziget Fesztivál",
+    "publisher": "f21.hu",
+    "published": "2023-08-04",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "91c03f69c52e7c2e84075209d5ce839c5d24e54f81bc50fb98611743493e2946",
+    "bytes": 8294
   },
   "printed": {
     "days": {
-      "1": "10 aug",
-      "2": "11 aug",
-      "3": "12 aug",
-      "4": "13 aug",
-      "5": "14 aug",
-      "6": "15 aug"
+      "1": "Augusztus 10.",
+      "2": "Augusztus 11.",
+      "3": "Augusztus 12.",
+      "4": "Augusztus 13.",
+      "5": "Augusztus 14.",
+      "6": "Augusztus 15."
     }
   },
   "datesFrom": {
@@ -34,13 +34,75 @@
     "evidence": "https://www.euronews.com/2023/08/16/sziget-festival-wraps-up-in-hungary-after-six-days-of-partying",
     "published": "2023-08-16"
   },
-  "note": "The Dutch Wikipedia article table of each day of Sziget 2023 headliners, on the Main Stage and on other stages it does not name; the date is the article revision Exa reported.",
+  "note": "Prints four stages with start times only, and sends the reader to the official site for the smaller stages.",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Nagyszínpad",
+      "start": "18:30",
+      "end": null,
+      "billing": "Dima Malakhov: Make Art Not War – Together for Ukraine",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    },
+    {
+      "day": 1,
+      "stage": "FreeDome",
+      "start": "20:45",
+      "end": null,
+      "billing": "V**gra Boys",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    },
+    {
+      "day": 2,
+      "stage": "Nagyszínpad",
+      "start": "18:30",
+      "end": null,
+      "billing": "JJ Bola UNHCR Goodwill Ambassador: Somewhere to Call Home",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    },
+    {
+      "day": 3,
+      "stage": "Nagyszínpad",
+      "start": "18:30",
+      "end": null,
+      "billing": "Superar Children’s Choir: Singing Together",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    },
+    {
+      "day": 4,
+      "stage": "Nagyszínpad",
+      "start": "18:30",
+      "end": null,
+      "billing": "Body Carnival: Respect is Free!",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    },
+    {
+      "day": 5,
+      "stage": "Nagyszínpad",
+      "start": "18:30",
+      "end": null,
+      "billing": "Joshua Beamish Dance: Natural Tendencies",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    },
+    {
+      "day": 6,
+      "stage": "Nagyszínpad",
+      "start": "18:30",
+      "end": null,
+      "billing": "Tori Tsui & Vanessa Nakate Climate Activists: Echoes of our Planet",
+      "why": "Six are talks, dance shows and a guest choir between main-stage concerts, not festival acts; the source masks the seventh name with asterisks, so it is not printed as billed."
+    }
+  ],
   "verified": {
-    "billings": 40,
-    "inSourceText": true
+    "billings": 157,
+    "inSourceText": true,
+    "sets": 157
   },
   "stageOrder": [
-    "Main Stage"
+    "Nagyszínpad",
+    "FreeDome",
+    "Samsung Party Arena",
+    "TicketSwap Colosseum"
   ],
   "dropped": []
 }

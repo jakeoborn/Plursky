@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +106,7 @@
     "@type": "MusicEvent",
     "name": "Electric Forest 2015",
     "url": "https://plursky.com/past/electric-forest-2015/",
+    "description": "Electric Forest 2015 set times: 203 sets on 7 stages at Rothbury, MI, Jun 25–28, 2015. Every day and stage, with Kaskade, Skrillex and Alison Wonderland.",
     "startDate": "2015-06-25",
     "endDate": "2015-06-28",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,24 +228,38 @@
   <span class="stamp">Past edition</span>
   <h1>Electric Forest 2015</h1>
   <p class="meta">Jun 25–28, 2015 · Rothbury, MI</p>
-  <p class="intro">Electric Forest 2015 set times and lineup: 203 sets on 7 stages at Rothbury, MI, Jun 25–28, 2015. The day, stage and time of each set are as the festival's official schedule printed them.</p>
-  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=electric-forest-2015">Open Electric Forest 2015 in Plursky</a><a class="btn ghost" href="/f/electric-forest-2027/">Electric Forest 2027</a></div>
+  <p class="intro">Electric Forest 2015 set times and lineup: 203 sets on 7 stages at Rothbury, MI, Jun 25–28, 2015, with <a href="/artists/kaskade/">Kaskade</a>, <a href="/artists/skrillex/">Skrillex</a> and <a href="/artists/alison-wonderland/">Alison Wonderland</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=electric-forest-2015">Open Electric Forest 2015 in Plursky</a><a class="btn ghost" href="/f/electric-forest-2027/">Electric Forest 2027</a><a class="btn ghost" href="/first/#add=electric-forest-2015">Were you there? See who you saw first</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Electric Forest 2015 set times</h2>
     <p class="note">203 sets on 7 stages. All times local (Detroit time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Thursday, June 25</h3>
+    <span class="n">43 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Ranch Arena</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-06-25T16:00">16:00 – 16:45</time><span><a href="/artists/dabin/">Dabin</a><span class="also">Also here 2017, 2023</span></span></li>
-      <li><time datetime="2015-06-25T17:00">17:00 – 18:15</time><span><a href="/artists/galantis/">Galantis</a><span class="also">Also here 2018, 2026</span></span></li>
+      <li><time datetime="2015-06-25T16:00">16:00 – 16:45</time><span><a href="/artists/dabin/">Dabin</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2017, 2023</span></span></li>
+      <li><time datetime="2015-06-25T17:00">17:00 – 18:15</time><span><a href="/artists/galantis/">Galantis</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2018, 2026</span></span></li>
       <li><time datetime="2015-06-25T18:45">18:45 – 20:00</time><span><a href="/artists/borgeous/">Borgeous</a></span></li>
       <li><time datetime="2015-06-25T20:30">20:30 – 21:45</time><span>Shpongle (Simon Posford DJ Set)</span></li>
       <li><time datetime="2015-06-25T22:15">22:15 – 23:30</time><span><a href="/artists/odesza/">ODESZA</a><span class="also">Also here 2017, 2019, 2023</span></span></li>
       <li><time datetime="2015-06-25T00:00">00:00 – 01:15</time><span><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2011, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sherwood Court</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-25T17:30">17:30 – 18:30</time><span>Future Classic: Nadus</span></li>
       <li><time datetime="2015-06-25T18:30">18:30 – 19:45</time><span>Future Classic: Mr. Carmack</span></li>
@@ -226,7 +269,12 @@
       <li><time datetime="2015-06-25T23:15">23:15 – 00:30</time><span>Future Classic: Four Tet</span></li>
       <li><time datetime="2015-06-25T00:45">00:45 – 02:00</time><span>Future Classic: Flume</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tripolee</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-25T16:45">16:45 – 19:00</time><span>Carl Cox &amp; Friends: Saeed Younan</span></li>
       <li><time datetime="2015-06-25T19:00">19:00 – 20:30</time><span>Carl Cox &amp; Friends: Matrixxman</span></li>
@@ -235,24 +283,39 @@
       <li><time datetime="2015-06-25T23:15">23:15 – 00:30</time><span>Carl Cox &amp; Friends: John Digweed</span></li>
       <li><time datetime="2015-06-25T00:30">00:30 – 02:00</time><span>Carl Cox &amp; Friends: Carl Cox</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Hangar</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-06-25T16:00">16:00 – 17:15</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2015-06-25T16:00">16:00 – 17:15</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017–2019</span></span></li>
       <li><time datetime="2015-06-25T18:00">18:00 – 19:30</time><span>The Gentlemen Callers</span></li>
       <li><time datetime="2015-06-25T20:00">20:00 – 21:30</time><span><a href="/artists/bart-and-baker/">Bart&amp;Baker</a></span></li>
       <li><time datetime="2015-06-25T22:30">22:30 – 00:00</time><span>Jaga Jazzist</span></li>
       <li><time datetime="2015-06-25T00:30">00:30 – 02:00</time><span><a href="/artists/jpod/">JPOD</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jubilee</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-25T17:00">17:00 – 18:00</time><span>Chaz French</span></li>
       <li><time datetime="2015-06-25T18:15">18:15 – 19:30</time><span><a href="/artists/martyparty/">MartyParty</a></span></li>
       <li><time datetime="2015-06-25T19:45">19:45 – 21:00</time><span><a href="/artists/sango/">Sango</a></span></li>
       <li><time datetime="2015-06-25T21:15">21:15 – 22:15</time><span><a href="/artists/brodinski/">Brodinski</a></span></li>
       <li><time datetime="2015-06-25T22:30">22:30 – 23:45</time><span><a href="/artists/phutureprimitive/">Phutureprimitive</a><span class="also">Also here 2017</span></span></li>
-      <li><time datetime="2015-06-25T00:15">00:15 – 01:45</time><span><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2026</span></span></li>
+      <li><time datetime="2015-06-25T00:15">00:15 – 01:45</time><span><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011–2014, 2016–2019, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-25T16:00">16:00 – 16:30</time><span>The Imagine Nation</span></li>
       <li><time datetime="2015-06-25T17:00">17:00 – 18:00</time><span>Vibe Street</span></li>
@@ -262,24 +325,44 @@
       <li><time datetime="2015-06-25T23:00">23:00 – 00:00</time><span><a href="/artists/jacklndn/">jackLNDN</a></span></li>
       <li><time datetime="2015-06-25T00:30">00:30 – 02:00</time><span><a href="/artists/martyparty/">MartyParty</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Observatory</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-06-25T16:30">16:30 – 17:30</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2015-06-25T16:30">16:30 – 17:30</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><a class="up" href="#blew-h">Before they blew up</a><span class="also">Also here 2012–2014, 2016–2019, 2022–2026</span></span></li>
       <li><time datetime="2015-06-25T18:00">18:00 – 19:00</time><span><a href="/artists/the-accidentals/">The Accidentals</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-06-25T19:30">19:30 – 20:45</time><span><a href="/artists/mike-love/">MIKE LOVE</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2015-06-25T21:15">21:15 – 22:15</time><span><a href="/artists/flint-eastwood/">Flint Eastwood</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-06-25T22:45">22:45 – 00:00</time><span>Superhuman Happiness</span></li>
       <li><time datetime="2015-06-25T00:30">00:30 – 01:30</time><span>The Fungineers &amp; Bubble Gutter</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Friday, June 26</h3>
+    <span class="n">56 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Ranch Arena</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T15:30">15:30 – 16:45</time><span>The Ragbirds<span class="also">Also here 2011</span></span></li>
       <li><time datetime="2015-06-26T17:30">17:30 – 19:00</time><span><a href="/artists/g-eazy/">G-Eazy</a></span></li>
-      <li><time datetime="2015-06-26T20:00">20:00 – 23:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2012, 2013, 2014, 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-06-26T20:00">20:00 – 23:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011–2014, 2017, 2018, 2022–2025</span></span></li>
       <li><time datetime="2015-06-26T00:30">00:30 – 02:00</time><span><a href="/artists/skrillex/">Skrillex</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sherwood Court</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T17:00">17:00 – 18:15</time><span>Superhuman Happiness</span></li>
       <li><time datetime="2015-06-26T19:00">19:00 – 20:15</time><span><a href="/artists/the-motet/">The Motet</a><span class="also">Also here 2017</span></span></li>
@@ -287,7 +370,12 @@
       <li><time datetime="2015-06-26T22:30">22:30 – 00:00</time><span><a href="/artists/lettuce/">Lettuce</a><span class="also">Also here 2011, 2013, 2017, 2019, 2022, 2024</span></span></li>
       <li><time datetime="2015-06-26T00:30">00:30 – 02:30</time><span><a href="/artists/lotus/">Lotus</a><span class="also">Also here 2011, 2013, 2017, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tripolee</h4>
+    <span class="n">12 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T13:30">13:30 – 14:45</time><span>Bassrush: Illenium</span></li>
       <li><time datetime="2015-06-26T14:45">14:45 – 16:15</time><span>Bassrush: Son of Kick</span></li>
@@ -302,18 +390,28 @@
       <li><time datetime="2015-06-26T00:30">00:30 – 01:45</time><span>Bassrush: Carnage</span></li>
       <li><time datetime="2015-06-26T01:45">01:45 – 03:15</time><span>Bassrush: Flux Pavilion</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Hangar</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T14:00">14:00 – 15:30</time><span><a href="/artists/jpod/">JPOD</a></span></li>
       <li><time datetime="2015-06-26T16:00">16:00 – 17:00</time><span><a href="/artists/lance-herbstrong/">Lance Herbstrong</a><span class="also">Also here 2011, 2013, 2016</span></span></li>
       <li><time datetime="2015-06-26T17:30">17:30 – 18:30</time><span><a href="/artists/lafa-taylor/">Lafa Taylor</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2015-06-26T19:00">19:00 – 20:00</time><span>The Gentlemen Callers</span></li>
-      <li><time datetime="2015-06-26T20:30">20:30 – 22:00</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2015-06-26T20:30">20:30 – 22:00</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017–2019</span></span></li>
       <li><time datetime="2015-06-26T22:30">22:30 – 23:30</time><span>Jerk Church</span></li>
       <li><time datetime="2015-06-26T00:00">00:00 – 01:00</time><span><a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a><span class="also">Also here 2016, 2017</span></span></li>
       <li><time datetime="2015-06-26T01:30">01:30 – 03:00</time><span><a href="/artists/bart-and-baker/">Bart&amp;Baker</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jubilee</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T16:45">16:45 – 18:00</time><span><a href="/artists/everyone-orchestra/">Everyone Orchestra</a><span class="also">Also here 2017, 2018, 2022</span></span></li>
       <li><time datetime="2015-06-26T18:30">18:30 – 19:30</time><span><a href="/artists/trevor-hall/">Trevor Hall</a><span class="also">Also here 2017</span></span></li>
@@ -322,7 +420,12 @@
       <li><time datetime="2015-06-26T23:15">23:15 – 00:30</time><span><a href="/artists/charles-bradley-and-his-extraordinaires/">Charles Bradley &amp; His Extraordinaires</a></span></li>
       <li><time datetime="2015-06-26T01:00">01:00 – 03:00</time><span>The Motet (Mixtape 1975)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T14:00">14:00 – 15:00</time><span>Vibe Street</span></li>
       <li><time datetime="2015-06-26T15:30">15:30 – 16:30</time><span><a href="/artists/the-unsheathed/">The Unsheathed!</a><span class="also">Also here 2014</span></span></li>
@@ -336,7 +439,12 @@
       <li><time datetime="2015-06-26T23:30">23:30 – 00:30</time><span>Crew Love: Midnight Magic Live</span></li>
       <li><time datetime="2015-06-26T00:30">00:30 – 02:45</time><span>Crew Love: Soul Clap &amp; Friends</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Observatory</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-26T13:45">13:45 – 14:45</time><span>Communion: Pan Astral</span></li>
       <li><time datetime="2015-06-26T15:15">15:15 – 16:15</time><span>Communion: Devon Baldwin</span></li>
@@ -347,17 +455,32 @@
       <li><time datetime="2015-06-26T22:30">22:30 – 23:30</time><span>Communion: Autograf</span></li>
       <li><time datetime="2015-06-26T00:00">00:00 – 01:00</time><span>The Fungineers &amp; Bubble Gutter</span></li>
       <li><time datetime="2015-06-26T01:15">01:15 – 02:15</time><span><a href="/artists/the-funk-hunters/">The Funk Hunters</a><span class="also">Also here 2019</span></span></li>
-      <li><time datetime="2015-06-26T02:30">02:30 – 03:30</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2015-06-26T02:30">02:30 – 03:30</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012–2014, 2016–2019, 2022–2026</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Saturday, June 27</h3>
+    <span class="n">53 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Ranch Arena</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T15:45">15:45 – 17:15</time><span><a href="/artists/seun-kuti-and-egypt-80/">Seun Kuti &amp; Egypt 80</a></span></li>
       <li><time datetime="2015-06-27T18:00">18:00 – 19:30</time><span><a href="/artists/edward-sharpe-and-the-magnetic-zeros/">Edward Sharpe And The Magnetic Zeros</a><span class="also">Also here 2011</span></span></li>
-      <li><time datetime="2015-06-27T20:15">20:15 – 23:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2012, 2013, 2014, 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
-      <li><time datetime="2015-06-27T00:30">00:30 – 02:00</time><span><a href="/artists/bassnectar/">BASSNECTAR</a><span class="also">Also here 2011, 2012, 2016, 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2015-06-27T20:15">20:15 – 23:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011–2014, 2017, 2018, 2022–2025</span></span></li>
+      <li><time datetime="2015-06-27T00:30">00:30 – 02:00</time><span><a href="/artists/bassnectar/">BASSNECTAR</a><span class="also">Also here 2011, 2012, 2016–2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sherwood Court</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T16:15">16:15 – 17:30</time><span>People's Blues of Richmond</span></li>
       <li><time datetime="2015-06-27T18:00">18:00 – 19:15</time><span>Nattali Rize &amp; NOTIS</span></li>
@@ -366,7 +489,12 @@
       <li><time datetime="2015-06-27T23:00">23:00 – 00:30</time><span>Electron</span></li>
       <li><time datetime="2015-06-27T01:00">01:00 – 02:30</time><span><a href="/artists/joe-russo-s-almost-dead/">Joe Russo's Almost Dead</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tripolee</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T13:45">13:45 – 15:00</time><span>Vibe Street</span></li>
       <li><time datetime="2015-06-27T15:00">15:00 – 16:15</time><span><a href="/artists/jacklndn/">jackLNDN</a></span></li>
@@ -379,18 +507,28 @@
       <li><time datetime="2015-06-27T00:30">00:30 – 01:45</time><span><a href="/artists/green-velvet/">Green Velvet</a><span class="also">Also here 2018, 2024</span></span></li>
       <li><time datetime="2015-06-27T01:45">01:45 – 03:15</time><span><a href="/artists/claude-vonstroke/">Claude VonStroke</a><span class="also">Also here 2017, 2019, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Hangar</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T14:30">14:30 – 15:45</time><span>Jerk Church</span></li>
       <li><time datetime="2015-06-27T16:15">16:15 – 17:15</time><span><a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a><span class="also">Also here 2016, 2017</span></span></li>
       <li><time datetime="2015-06-27T17:45">17:45 – 18:45</time><span>Marcella Puppini</span></li>
       <li><time datetime="2015-06-27T19:15">19:15 – 20:15</time><span><a href="/artists/bart-and-baker/">Bart&amp;Baker</a></span></li>
-      <li><time datetime="2015-06-27T20:45">20:45 – 22:00</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2015-06-27T20:45">20:45 – 22:00</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017–2019</span></span></li>
       <li><time datetime="2015-06-27T22:30">22:30 – 23:30</time><span>The Gentlemen Callers</span></li>
       <li><time datetime="2015-06-27T00:00">00:00 – 01:00</time><span><a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a><span class="also">Also here 2016, 2017</span></span></li>
       <li><time datetime="2015-06-27T01:30">01:30 – 03:30</time><span><a href="/artists/jpod/">JPOD</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jubilee</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T15:15">15:15 – 16:15</time><span><a href="/artists/the-accidentals/">The Accidentals</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-06-27T16:45">16:45 – 18:00</time><span><a href="/artists/tauk/">TAUK</a><span class="also">Also here 2017, 2019</span></span></li>
@@ -400,10 +538,15 @@
       <li><time datetime="2015-06-27T23:30">23:30 – 00:45</time><span><a href="/artists/dopapod/">Dopapod</a><span class="also">Also here 2013</span></span></li>
       <li><time datetime="2015-06-27T01:15">01:15 – 03:00</time><span>Galactic with Macy Gray</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T13:00">13:00 – 14:00</time><span><a href="/artists/the-unsheathed/">The Unsheathed!</a><span class="also">Also here 2014</span></span></li>
-      <li><time datetime="2015-06-27T14:30">14:30 – 15:30</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2015-06-27T14:30">14:30 – 15:30</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012–2014, 2016–2019, 2022–2026</span></span></li>
       <li><time datetime="2015-06-27T16:00">16:00 – 17:00</time><span><a href="/artists/snbrn/">SNBRN</a><span class="also">Also here 2017, 2019</span></span></li>
       <li><time datetime="2015-06-27T17:30">17:30 – 18:30</time><span>Jakubi</span></li>
       <li><time datetime="2015-06-27T19:00">19:00 – 20:00</time><span><a href="/artists/minnesota/">Minnesota</a><span class="also">Also here 2012, 2017, 2019</span></span></li>
@@ -413,7 +556,12 @@
       <li><time datetime="2015-06-27T01:00">01:00 – 02:00</time><span>Low Temp: GiBBZ</span></li>
       <li><time datetime="2015-06-27T02:00">02:00 – 03:30</time><span>Low Temp: Russ Liquid</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Observatory</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-27T15:15">15:15 – 16:15</time><span>Katie Boeck</span></li>
       <li><time datetime="2015-06-27T16:45">16:45 – 17:45</time><span><a href="/artists/joseph/">Joseph</a></span></li>
@@ -424,23 +572,43 @@
       <li><time datetime="2015-06-27T00:15">00:15 – 01:15</time><span>The Fungineers &amp; Bubble Gutter</span></li>
       <li><time datetime="2015-06-27T01:45">01:45 – 03:15</time><span><a href="/artists/everyone-orchestra/">Everyone Orchestra</a><span class="also">Also here 2017, 2018, 2022</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Sunday, June 28</h3>
+    <span class="n">51 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Ranch Arena</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-28T16:00">16:00 – 17:30</time><span>Keller Williams’ Grateful Grass</span></li>
-      <li><time datetime="2015-06-28T18:15">18:15 – 19:45</time><span>Yonder Mountain String Band</span></li>
-      <li><time datetime="2015-06-28T20:30">20:30 – 00:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2012, 2013, 2014, 2017, 2018, 2022, 2023, 2024, 2025</span></span></li>
+      <li><time datetime="2015-06-28T18:15">18:15 – 19:45</time><span><a href="/artists/yonder-mountain-string-band/">Yonder Mountain String Band</a></span></li>
+      <li><time datetime="2015-06-28T20:30">20:30 – 00:45</time><span><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011–2014, 2017, 2018, 2022–2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Sherwood Court</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-28T15:45">15:45 – 17:00</time><span>The Heard</span></li>
       <li><time datetime="2015-06-28T17:30">17:30 – 18:15</time><span><a href="/artists/leikeli47/">Leikeli47</a></span></li>
       <li><time datetime="2015-06-28T18:45">18:45 – 20:15</time><span><a href="/artists/dopapod/">Dopapod</a><span class="also">Also here 2013</span></span></li>
-      <li><time datetime="2015-06-28T20:45">20:45 – 22:00</time><span>Goldroom Live</span></li>
+      <li><time datetime="2015-06-28T20:45">20:45 – 22:00</time><span><a href="/artists/goldroom-live/">Goldroom Live</a></span></li>
       <li><time datetime="2015-06-28T22:45">22:45 – 00:00</time><span><a href="/artists/gramatik/">Gramatik</a><span class="also">Also here 2012, 2019</span></span></li>
       <li><time datetime="2015-06-28T00:30">00:30 – 01:45</time><span>Big Gigantic feat. The Motet</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tripolee</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-28T13:15">13:15 – 14:15</time><span><a href="/artists/the-unsheathed/">The Unsheathed!</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2015-06-28T14:30">14:30 – 15:30</time><span>Borahm Lee (DJ Set)<span class="also">Also here 2017</span></span></li>
@@ -453,9 +621,14 @@
       <li><time datetime="2015-06-28T23:15">23:15 – 00:15</time><span><a href="/artists/wiwek/">Wiwek</a></span></li>
       <li><time datetime="2015-06-28T00:30">00:30 – 01:45</time><span><a href="/artists/paul-oakenfold/">Paul Oakenfold</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Hangar</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2015-06-28T14:30">14:30 – 15:30</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017, 2018, 2019</span></span></li>
+      <li><time datetime="2015-06-28T14:30">14:30 – 15:30</time><span><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017–2019</span></span></li>
       <li><time datetime="2015-06-28T15:45">15:45 – 17:00</time><span><a href="/artists/jpod/">JPOD</a></span></li>
       <li><time datetime="2015-06-28T17:30">17:30 – 18:30</time><span>The Shadowboxers</span></li>
       <li><time datetime="2015-06-28T19:00">19:00 – 20:00</time><span>The Gentlemen Callers</span></li>
@@ -464,17 +637,27 @@
       <li><time datetime="2015-06-28T23:30">23:30 – 00:45</time><span><a href="/artists/bart-and-baker/">Bart&amp;Baker</a></span></li>
       <li><time datetime="2015-06-28T01:15">01:15 – 02:15</time><span><a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a><span class="also">Also here 2016, 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Jubilee</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-28T15:15">15:15 – 16:15</time><span><a href="/artists/the-accidentals/">The Accidentals</a><span class="also">Also here 2017</span></span></li>
       <li><time datetime="2015-06-28T16:45">16:45 – 17:45</time><span>Nattali Rize &amp; NOTIS</span></li>
       <li><time datetime="2015-06-28T18:15">18:15 – 19:15</time><span><a href="/artists/made-in-heights/">Made In Heights</a></span></li>
-      <li><time datetime="2015-06-28T19:45">19:45 – 21:00</time><span>Exmag</span></li>
+      <li><time datetime="2015-06-28T19:45">19:45 – 21:00</time><span><a href="/artists/exmag/">Exmag</a></span></li>
       <li><time datetime="2015-06-28T21:30">21:30 – 22:45</time><span><a href="/artists/tauk/">TAUK</a><span class="also">Also here 2017, 2019</span></span></li>
       <li><time datetime="2015-06-28T23:15">23:15 – 00:30</time><span><a href="/artists/dam-funk/">DāM-FunK</a></span></li>
       <li><time datetime="2015-06-28T01:00">01:00 – 02:15</time><span><a href="/artists/break-science/">Break Science</a><span class="also">Also here 2011, 2013, 2017</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Forest Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-28T13:15">13:15 – 14:15</time><span>Bobby McManus</span></li>
       <li><time datetime="2015-06-28T14:45">14:45 – 15:45</time><span>Armstrong Leigh</span></li>
@@ -486,7 +669,12 @@
       <li><time datetime="2015-06-28T22:30">22:30 – 23:30</time><span>Goldroom DJ Set</span></li>
       <li><time datetime="2015-06-28T23:45">23:45 – 01:00</time><span><a href="/artists/goldfish/">Goldfish</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>The Observatory</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2015-06-28T13:45">13:45 – 14:45</time><span>Katie Boeck</span></li>
       <li><time datetime="2015-06-28T15:15">15:15 – 16:15</time><span>Talia Keys<span class="also">Also here 2016</span></span></li>
@@ -495,7 +683,18 @@
       <li><time datetime="2015-06-28T19:45">19:45 – 21:00</time><span><a href="/artists/marco-benevento/">Marco Benevento</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2015-06-28T21:30">21:30 – 22:45</time><span>People's Blues of Richmond</span></li>
       <li><time datetime="2015-06-28T23:15">23:15 – 00:15</time><span>The Fungineers &amp; Bubble Gutter</span></li>
-      <li><time datetime="2015-06-28T00:45">00:45 – 01:45</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></span></li>
+      <li><time datetime="2015-06-28T00:45">00:45 – 01:45</time><span><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012–2014, 2016–2019, 2022–2026</span></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Electric Forest 2015, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/dabin/">Dabin</a><span class="note"><b>16:00</b> First set on Ranch Arena</span><span class="note"><b class="hot">00:50</b> Last set on Sewer District, Escape Halloween 2026</span></li>
+      <li><a href="/artists/galantis/">Galantis</a><span class="note"><b>17:00</b> 2nd of 6 sets on Ranch Arena</span><span class="note"><b class="hot">04:18</b> Last set on KINETICFIELD, EDC Las Vegas 2016</span></li>
+      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="note"><b>16:30</b> First set on The Observatory</span><span class="note"><b class="hot">00:45</b> Last set on The Observatory, Electric Forest 2022</span></li>
     </ul>
   </section>
   <section aria-labelledby="lineup-h">
@@ -507,13 +706,17 @@
       <li>American Babies</li>
       <li>Armstrong Leigh</li>
       <li><a href="/artists/bart-and-baker/">Bart&amp;Baker</a></li>
-      <li><a href="/artists/bassnectar/">BASSNECTAR</a><span class="also">Also here 2011, 2012, 2016, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/bassnectar/">BASSNECTAR</a><span class="also">Also here 2011, 2012, 2016–2019</span></li>
       <li>Bassrush: Carnage</li>
       <li>Bassrush: Crizzly</li>
       <li>Bassrush: Datsik</li>
       <li>Bassrush: Ed Rush &amp; Optical</li>
       <li>Bassrush: Flux Pavilion</li>
       <li>Bassrush: Illenium</li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 141 acts</summary>
+    <ul class="acts">
       <li>Bassrush: KOAN Sound</li>
       <li>Bassrush: Minnesota</li>
       <li>Bassrush: Mt Eden</li>
@@ -555,13 +758,13 @@
       <li><a href="/artists/dabin/">Dabin</a><span class="also">Also here 2017, 2023</span></li>
       <li><a href="/artists/dam-funk/">DāM-FunK</a></li>
       <li><a href="/artists/delhi-2-dublin/">Delhi 2 Dublin</a><span class="also">Also here 2013</span></li>
-      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
+      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a><span class="also">Also here 2012–2014, 2016–2019, 2022–2026</span></li>
       <li><a href="/artists/dopapod/">Dopapod</a><span class="also">Also here 2013</span></li>
       <li><a href="/artists/edward-sharpe-and-the-magnetic-zeros/">Edward Sharpe And The Magnetic Zeros</a><span class="also">Also here 2011</span></li>
       <li>Electron</li>
-      <li><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011, 2012, 2013, 2014, 2016, 2017, 2018, 2019, 2026</span></li>
+      <li><a href="/artists/eoto/">EOTO</a><span class="also">Also here 2011–2014, 2016–2019, 2026</span></li>
       <li><a href="/artists/everyone-orchestra/">Everyone Orchestra</a><span class="also">Also here 2017, 2018, 2022</span></li>
-      <li>Exmag</li>
+      <li><a href="/artists/exmag/">Exmag</a></li>
       <li><a href="/artists/flint-eastwood/">Flint Eastwood</a><span class="also">Also here 2017</span></li>
       <li>Future Classic: Flume</li>
       <li>Future Classic: Four Tet</li>
@@ -575,7 +778,7 @@
       <li><a href="/artists/galantis/">Galantis</a><span class="also">Also here 2018, 2026</span></li>
       <li><a href="/artists/goldfish/">Goldfish</a></li>
       <li>Goldroom DJ Set</li>
-      <li>Goldroom Live</li>
+      <li><a href="/artists/goldroom-live/">Goldroom Live</a></li>
       <li><a href="/artists/gramatik/">Gramatik</a><span class="also">Also here 2012, 2019</span></li>
       <li><a href="/artists/green-velvet/">Green Velvet</a><span class="also">Also here 2018, 2024</span></li>
       <li><a href="/artists/haywyre/">Haywyre</a><span class="also">Also here 2017</span></li>
@@ -644,27 +847,28 @@
       <li>The Motet (Mixtape 1975)</li>
       <li>The Ragbirds<span class="also">Also here 2011</span></li>
       <li>The Shadowboxers</li>
-      <li><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011, 2012, 2013, 2014, 2017, 2018, 2022, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a><span class="also">Also here 2011–2014, 2017, 2018, 2022–2025</span></li>
       <li><a href="/artists/the-unsheathed/">The Unsheathed!</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/the-werks/">The Werks</a><span class="also">Also here 2011, 2013, 2018</span></li>
       <li><a href="/artists/tokimonsta/">TOKiMONSTA</a><span class="also">Also here 2019, 2022</span></li>
       <li><a href="/artists/trevor-hall/">Trevor Hall</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/vaski/">Vaski</a></li>
       <li>Vibe Street</li>
-      <li><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017, 2018, 2019</span></li>
+      <li><a href="/artists/vourteque/">Vourteque</a><span class="also">Also here 2017–2019</span></li>
       <li><a href="/artists/wiwek/">Wiwek</a></li>
       <li>Yojimbo</li>
-      <li>Yonder Mountain String Band</li>
+      <li><a href="/artists/yonder-mountain-string-band/">Yonder Mountain String Band</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2015 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Electric Forest in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a> <span class="note">13 years: 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a> <span class="note">11 years: 2011, 2012, 2013, 2014, 2015, 2017, 2018, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/eoto/">EOTO</a> <span class="note">10 years: 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2026</span></li>
-      <li><a href="/artists/bassnectar/">BASSNECTAR</a> <span class="note">7 years: 2011, 2012, 2015, 2016, 2017, 2018, 2019</span></li>
+      <li><a href="/artists/dixon-s-violin/">Dixon's Violin</a> <span class="note">13 years: 2012–2019, 2022–2026</span></li>
+      <li><a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a> <span class="note">11 years: 2011–2015, 2017, 2018, 2022–2025</span></li>
+      <li><a href="/artists/eoto/">EOTO</a> <span class="note">10 years: 2011–2019, 2026</span></li>
+      <li><a href="/artists/bassnectar/">BASSNECTAR</a> <span class="note">7 years: 2011, 2012, 2015–2019</span></li>
       <li><a href="/artists/lettuce/">Lettuce</a> <span class="note">7 years: 2011, 2013, 2015, 2017, 2019, 2022, 2024</span></li>
       <li><a href="/artists/lotus/">Lotus</a> <span class="note">5 years: 2011, 2013, 2015, 2017, 2022</span></li>
       <li><a href="/artists/break-science/">Break Science</a> <span class="note">4 years: 2011, 2013, 2015, 2017</span></li>
@@ -692,10 +896,12 @@
       <li><a href="/past/electric-forest-2012/">2012</a></li>
       <li><a href="/past/electric-forest-2011/">2011</a></li>
     </ul>
+    <p class="shared"><strong>4 of the 153 acts</strong> are on the <a href="/past/electric-forest-2014/">2014 bill</a> too: <a href="/artists/dixon-s-violin/">Dixon's Violin</a>, <a href="/artists/eoto/">EOTO</a>, <a href="/artists/the-string-cheese-incident/">The String Cheese Incident</a> and <a href="/artists/the-unsheathed/">The Unsheathed!</a>.</p>
+    <p class="shared"><strong>7 of the 153 acts</strong> are on the <a href="/past/electric-forest-2016/">2016 bill</a> too: <a href="/artists/bassnectar/">BASSNECTAR</a>, <a href="/artists/dixon-s-violin/">Dixon's Violin</a>, <a href="/artists/eoto/">EOTO</a>, <a href="/artists/lafa-taylor/">Lafa Taylor</a>, <a href="/artists/lance-herbstrong/">Lance Herbstrong</a>, <a href="/artists/preservation-hall-jazz-band/">Preservation Hall Jazz Band</a> and Talia Keys.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2015-09-06.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20150906033019/http://www.electricforestfestival.com/scheduler/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://electricforestfestival.com/" rel="nofollow noopener">Official site</a></li>
@@ -704,7 +910,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -14,12 +14,6 @@ function isLegendary(a) {
   return false;
 }
 
-// Search folds case AND accents ("chloe" finds "Chloé Caillet"); the row
-// still shows the official spelling.
-function _searchFold(s) {
-  return String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-}
-
 // ── ICS calendar export ──────────────────────────────────────
 function _msToIcsDate(ms) {
   const d = new Date(ms);
@@ -132,6 +126,7 @@ function NightWizard({ state, setState, onClose }) {
   });
 
   const [local, setLocal] = React.useState(() => new Set(state.saved));
+  const opened = React.useRef(state.saved).current;
   // Every read below acts on `local`, the in-progress selection, so the
   // weekend is resolved from `local` too, and so are clashes: a split whose
   // partner is deselected here previews as the whole set Save will leave. The ICS export already did; the
@@ -184,7 +179,8 @@ function NightWizard({ state, setState, onClose }) {
   const add  = id => setLocal(p => new Set([...p, id]));
 
   const handleSave = () => {
-    setState(st => ({ ...st, saved: Array.from(local) }));
+    // Only what was picked or dropped in here: the list may have grown since.
+    setState(st => ({ ...st, saved: [...new Set([...st.saved.filter(id => local.has(id) || !opened.includes(id)), ...[...local].filter(id => !opened.includes(id))])] }));
     onClose();
   };
 
@@ -207,7 +203,7 @@ function NightWizard({ state, setState, onClose }) {
     });
   };
 
-  const sunrise = FESTIVAL_CONFIG.sunTimes[activeDay]?.rise;
+  const sunrise = FESTIVAL_CONFIG.sunTimes?.[activeDay]?.rise;
   const fmtGap = m => m >= 60 ? `${Math.floor(m / 60)}H ${m % 60}M` : `${m}M`;
 
   return (
@@ -382,6 +378,7 @@ function NightWizard({ state, setState, onClose }) {
                 </div>
               </div>
             )}
+            <PhotoCreditLink />
           </>
         )}
       </div>
@@ -434,7 +431,8 @@ function LineupOverview({ sets, savedSet, liveNight, stageFilter, onStage }) {
   const pct = m => `${((m - t0) / span) * 100}%`;
   const nowMin = liveNight && NOW.time ? toNightMin(NOW.time) : null;
   const showNow = nowMin != null && nowMin >= t0 && nowMin <= t1;
-  const step = span > 8 * 60 ? 120 : 60;
+  // Every two hours past six: hourly labels ran together ("12A1A") on a phone.
+  const step = span > 6 * 60 ? 120 : 60;
   const ticks = []; for (let m = Math.ceil(t0 / step) * step; m <= t1; m += step) ticks.push(m);
   const tick = m => { const h = Math.floor(m / 60) % 24; return `${h % 12 || 12}${h >= 12 ? "P" : "A"}`; };
   return (
@@ -470,7 +468,7 @@ function LineupOverview({ sets, savedSet, liveNight, stageFilter, onStage }) {
         })}
         <span />
         <div aria-hidden="true" style={{ position: "relative", height: 16 }}>
-          {ticks.map(m => <span key={m} className="duo-data-s duo-ink3" style={{ position: "absolute", left: pct(m), top: 4, transform: m === t0 ? "none" : m === t1 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 11, lineHeight: "12px", whiteSpace: "nowrap" }}>{tick(m)}</span>)}
+          {ticks.map(m => <span key={m} data-fixed-type className="duo-data-s duo-ink3" style={{ position: "absolute", left: pct(m), top: 4, transform: m === t0 ? "none" : m === t1 ? "translateX(-100%)" : "translateX(-50%)", fontSize: 11, lineHeight: "12px", whiteSpace: "nowrap" }}>{tick(m)}</span>)}
         </div>
       </div>
     </div>
@@ -645,13 +643,17 @@ function _lineupHeadliners(dayArtists) {
   }
   return { acts, billed: false };
 }
+// A day that has already happened is no place for "who to catch".
+function _lineupDayOver(day) {
+  const m = FESTIVAL_CONFIG.dayDates?.[day];
+  if (!m?.y) return false;
+  const left = _calendarDaysUntil(`${m.y}-${String(m.m + 1).padStart(2, "0")}-${String(m.d).padStart(2, "0")}`, Date.now());
+  return left != null && left < 0;
+}
 function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
   const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   const [failed, setFailed] = React.useState(false);
   const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
-  const credit = photo && rec.author && rec.licenseId && rec.licenseUrl
-    ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-    : null;
   // Top of the poster when it bills one; else these are just the last sets
   // on each stage, so the card says so rather than calling them headliners.
   const word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
@@ -681,11 +683,13 @@ function LineupHeadliners({ acts, billed, dayLabel, onOpen }) {
           })}
         </ol>
       </div>
-      {credit && typeof PhotoCredit === "function" && (
-        <PhotoCredit className="spot-credit" credit={credit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-      )}
     </section>
   );
+}
+
+// The one element that scrolls: the grid's own box in GRID, else the list.
+function _lineupScroller() {
+  return document.querySelector("[data-grid-scroll]") || document.querySelector("[data-lineup-scroll]");
 }
 
 function LineupScreen({ state, setState }) {
@@ -711,9 +715,7 @@ function LineupScreen({ state, setState }) {
   // Wholly untimed (no act has a set time): what the user saves is a
   // SHORTLIST, and search and the shortlist span every day.
   const _untimed = shortlistMode();
-  // Accent folding is part of the opt-in shortlist; other lineups keep
-  // today's case-only match.
-  const _fold = _untimed ? _searchFold : (s => String(s || "").toLowerCase());
+  const crew = useCrewMembers();
   const [filter, setFilter] = React.useState("all"); // all | saved
   const [stageFilter, setStageFilter] = React.useState("all"); // all | stage id
   const [tierFilter, setTierFilter] = React.useState("all"); // all | head | prime | open | legend
@@ -782,89 +784,128 @@ function LineupScreen({ state, setState }) {
   const viewMode = _schedTBA ? "list" : viewModePref;
 
   // ── Collapsing header ────────────────────────────────────────────────────
-  // The title block + dates + day cards + weekend toggle + toolbar + search
-  // stacked ~250-300px above the set list and none of it yielded on scroll.
-  // Scrolling down folds the title away; the day chips and weekend toggle
-  // stay — they are the primary navigation and must always be reachable.
-  // Scrolling up brings it back. Height + opacity, never display:none, so
-  // the list underneath does not jump.
+  // The header lies OVER the list, never beside it. The list's own box starts
+  // under the compact bar and never changes size; a spacer at the top of its
+  // content (--lh-over: how much taller the full header is than the bar) holds
+  // the room the open header covers. So the list moves exactly as far as the
+  // finger, whatever the header does. (It used to share the column: folding
+  // mid-drag slid the whole list up by the header's height on top of the
+  // swipe, 340px of travel for a 216px drag. Jacob, 2026-12-27: "it scrolls
+  // down way too fast".)
+  //   flow       near the top the header scrolls away with the list, 1:1
+  //   collapsed  past it, the compact bar
+  //   pinned     brought back over the list by an upward scroll or a tap
   const [collapsed, setCollapsed] = React.useState(false);
   const collapsedRef = React.useRef(false);
-  collapsedRef.current = collapsed;
+  const pinnedRef = React.useRef(false);
+  const overRef = React.useRef(0);
+  const frameRef = React.useRef(null);
+  const compactRef = React.useRef(null);
+  const filtersRef = React.useRef(null);
+  const reduceMotion = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  // Draws the header where its state says. Written straight to the DOM, so it
+  // keeps up with the scroll without a render.
+  const placeHeader = React.useCallback((animate) => {
+    const el = filtersRef.current, frame = frameRef.current;
+    if (!el || !frame) return;
+    const sc = _lineupScroller(), over = overRef.current;
+    const y = collapsedRef.current ? over : pinnedRef.current ? 0 : Math.max(0, Math.min(over, sc ? sc.scrollTop : 0));
+    el.style.transition = animate && !reduceMotion ? "transform 240ms ease" : "none";
+    el.style.transform = y ? `translateY(${-y}px)` : "none";
+    // GRID's stage names stick below a header that is pinned over the grid.
+    frame.style.setProperty("--lh-pin", (pinnedRef.current && !collapsedRef.current ? over : 0) + "px");
+  }, [reduceMotion]);
+  const setHeader = React.useCallback((fold, pin, animate = true) => {
+    collapsedRef.current = fold; pinnedRef.current = !fold && pin;
+    setCollapsed(fold); placeHeader(animate);
+  }, [placeHeader]);
   // Opening at the current hour HOLDS the hour while the page settles: until
   // the user's first input (touch, wheel, pointer, key) or 1.5 s, whichever
-  // comes first. Until then nothing the page does moves the
-  // list off it, the fold, a late font, a row that resizes, and no scroll
-  // event folds or unfolds the header, because none of them is the user.
+  // comes first. Until then nothing the page does moves the list off it, and
+  // no scroll event folds or unfolds the header, because none is the user.
   const openHoldRef = React.useRef(false);
-  // A fold or unfold the user asked for by a tap (the bar, search) resizes the
-  // list and nudges its scroll; for a moment that is not a drag either.
+  // Puts the hour back at the top while the list has not been touched; says
+  // whether it did. Set by the hold effect below.
+  const reanchorRef = React.useRef(/** @type {null | (() => boolean)} */ (null));
+  // A tap that unfolds may be followed by a small scroll the page makes; for
+  // a moment that is not a drag.
   const tapLockRef = React.useRef(0);
-  const unfoldByTap = () => { tapLockRef.current = performance.now() + 400; setCollapsed(false); };
-  // The whole filter header folds, so its height is measured, not guessed:
-  // max-height animates to the real number and the list never jumps.
-  const filtersRef = React.useRef(null);
-  const [filtersH, setFiltersH] = React.useState(0);
-  const filtersHRef = React.useRef(0);
-  filtersHRef.current = filtersH;
+  const unfoldByTap = () => { tapLockRef.current = performance.now() + 400; setHeader(false, true); };
+  // Everything above the first row (the header's room, then the plan's cards)
+  // is one block, and its height is remembered: a card that arrives late, or a
+  // header that grows, must not push the rows the reader is on. The scroll
+  // that makes up for it is the app's own, never a swipe that folds the header.
+  const topHRef = React.useRef(0);
+  const ownScrollRef = React.useRef(0);
+  const topEl = () => _lineupScroller()?.querySelector("[data-lineup-top], [data-grid-lead]") || null;
+  // Both heights are measured, not guessed (text size, weekend row, search).
   React.useLayoutEffect(() => {
-    const el = filtersRef.current;
-    if (!el) return;
-    const measure = () => setFiltersH(el.offsetHeight);
-    measure();
+    const el = filtersRef.current, bar = compactRef.current, frame = frameRef.current;
+    if (!el || !bar || !frame) return undefined;
+    let top = null;
+    const measure = () => {
+      const h = el.offsetHeight, c = bar.offsetHeight, over = Math.max(0, h - c), was = overRef.current;
+      frame.style.setProperty("--lh-full", h + "px");
+      frame.style.setProperty("--lh-bar", c + "px");
+      frame.style.setProperty("--lh-over", over + "px");
+      overRef.current = over;
+      const sc = _lineupScroller(), t = topEl(), topWas = topHRef.current, topH = t ? t.offsetHeight : 0;
+      topHRef.current = topH;
+      const first = t !== top;
+      if (first) { if (ro && top) ro.unobserve(top); top = t; if (ro && t) ro.observe(t); }
+      if (sc && sc.scrollTop > 0 && !reanchorRef.current?.()) {
+        // GRID scrolls to the hour before this first runs, while the header's
+        // room is still 0: the room it did not know about is added here.
+        const at = sc.scrollTop, shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+        if (shift) { sc.scrollTop = at + shift; ownScrollRef.current += sc.scrollTop - at; }
+      }
+      placeHeader(false);
+    };
     const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
-    if (ro) ro.observe(el);
+    measure();
+    if (ro) { ro.observe(el); ro.observe(bar); }
     return () => { if (ro) ro.disconnect(); };
-  }, [viewMode]);
-  const reduceMotion = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  }, [viewMode, placeHeader]);
   React.useEffect(() => {
     // The scrolling element differs by mode: LIST scrolls the page body,
     // GRID scrolls the grid itself (it owns the only scroll region there).
-    let el = null, lastY = 0, lockUntil = 0, lastH = 0, lastInput = -1e9;
-    // Only scrolling the user drives folds or unfolds the header. The page
-    // moves the list too (opening at the hour, scroll anchoring after a
-    // resize, Jump to now), and none of that may toggle it.
+    let el = null, lastY = 0, lastInput = -1e9, up = 0, down = 0;
     const onInput = () => { lastInput = performance.now(); };
     const onKey = (e) => { if (/^(Arrow(Up|Down)|Page(Up|Down)|Home|End| )$/.test(e.key)) onInput(); };
     const attach = () => {
-      const next = document.querySelector(viewMode === "grid" ? "[data-grid-scroll]" : "[data-lineup-scroll]");
+      const next = _lineupScroller();
       if (next === el) return;
       if (el) { el.removeEventListener("scroll", onScroll); el.removeEventListener("wheel", onInput); el.removeEventListener("touchmove", onInput); }
       el = next;
       lastY = el ? el.scrollTop : 0;
-      lastH = el ? el.clientHeight : 0;
       if (el) {
         el.addEventListener("scroll", onScroll, { passive: true });
         el.addEventListener("wheel", onInput, { passive: true });
         el.addEventListener("touchmove", onInput, { passive: true });
       }
     };
-    // Read straight through — no rAF. The handler only reads scrollTop and
-    // may set one boolean, and coalescing it behind a frame made the collapse
-    // silently never fire under a throttled rAF.
+    // Read straight through — no rAF: coalescing it behind a frame made the
+    // collapse silently never fire under a throttled rAF.
     function onScroll() {
       if (!el) return;
-      const y = el.scrollTop;
-      const t = performance.now();
-      // While the header animates, the list's own box is resizing; those
-      // scroll events are not the user's and must not flip it back. Folding
-      // makes the scroller taller, which CLAMPS scrollTop upward near the
-      // end of the list: read as "the user scrolled up", that reopened the
-      // header, the list re-clamped, and GRID oscillated every ~500ms.
-      if (t < lockUntil || t < tapLockRef.current || openHoldRef.current || t - lastInput > 1500 || el.clientHeight !== lastH) { lastY = y; lastH = el.clientHeight; return; }
-      // Hysteresis: collapse only after a real downward drag, expand on any
-      // meaningful upward move. Without the gap the header flickers on the
-      // momentum bounce.
-      if (y > 56 && y > lastY + 4) {
-        // Only when the list still scrolls with the header gone. Otherwise
-        // folding it clamps scrollTop under 24 and bounces it open again.
-        if (!collapsedRef.current && el.scrollHeight - el.clientHeight - filtersHRef.current > 80) {
-          lockUntil = t + 280; setCollapsed(true);
-        }
-      } else if ((y < lastY - 8 || y < 24) && collapsedRef.current) {
-        lockUntil = t + 280; setCollapsed(false);
+      const y = el.scrollTop, over = overRef.current, d = y - lastY - ownScrollRef.current, t = performance.now();
+      lastY = y; ownScrollRef.current = 0;
+      if (d > 0) { down += d; up = 0; } else if (d < 0) { up -= d; down = 0; } else { up = 0; down = 0; }
+      if (openHoldRef.current) return;
+      if (collapsedRef.current) {
+        // Back inside the header's own room: it scrolls in with the list.
+        if (y < over) { setHeader(false, false, false); return; }
+        // Only an upward scroll the user makes brings it back over the list.
+        if (up > 24 && t - lastInput < 1500 && t > tapLockRef.current) setHeader(false, true);
+        return;
       }
-      lastY = y;
+      if (pinnedRef.current) {
+        if (y <= 0) pinnedRef.current = false;
+        else if (down > 8 && t - lastInput < 1500 && t > tapLockRef.current) setHeader(y >= over, false);
+        return;
+      }
+      if (over > 0 && y >= over) setHeader(true, false, false);
+      else placeHeader(false);
     }
     attach();
     window.addEventListener("keydown", onKey, true);
@@ -875,7 +916,7 @@ function LineupScreen({ state, setState }) {
       window.removeEventListener("keydown", onKey, true);
       if (el) { el.removeEventListener("scroll", onScroll); el.removeEventListener("wheel", onInput); el.removeEventListener("touchmove", onInput); }
     };
-  }, [viewMode, day]);
+  }, [viewMode, day, placeHeader, setHeader]);
   // GRID opens collapsed: the grid IS the content there, and an expanded
   // header left it ~390px of an 812px screen. LIST opens expanded, the title
   // first, EXCEPT on the night that is running: there it opens at the current
@@ -894,6 +935,10 @@ function LineupScreen({ state, setState }) {
     const need = Math.max(0, Math.ceil(top + sc.clientHeight - base));
     if (Math.abs(need - tail.offsetHeight) > 1) tail.style.height = need + "px";
   };
+  // A new list is placed from its top by the effects below, so the height
+  // above its rows starts again from here, with nothing to make up for.
+  React.useLayoutEffect(() => { topHRef.current = topEl()?.offsetHeight || 0; },
+    [day, viewMode, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
   // The tail is the open's alone: a filter, search or sort on the running
   // night is a new list that does not scroll to the hour, so the tail goes
   // back to 0 rather than end it in blank space. Declared before the open
@@ -903,11 +948,15 @@ function LineupScreen({ state, setState }) {
     if (tail) tail.style.height = "0px";
     // That new list clamps the scroller back to the top, and no scroll the
     // user drove reaches onScroll, so a header the open folded stayed folded:
-    // My plan on a live night hid Share and Calendar under the list. At the
-    // top the header is open, the same rule onScroll applies (y < 24).
+    // My plan on a live night hid Share and Calendar under the list. Inside
+    // the header's own room it is open, the same rule onScroll applies.
     const sc = viewMode === "list" && document.querySelector("[data-lineup-scroll]");
-    if (sc && sc.scrollTop < 24 && collapsedRef.current) setCollapsed(false);
-  }, [filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
+    // A narrower list is read from its first row, not from wherever the last
+    // one was: the clash card at its top opened half scrolled away.
+    if (sc && !pinnedRef.current && sc.scrollTop > overRef.current) sc.scrollTop = overRef.current;
+    else if (sc && pinnedRef.current) sc.scrollTop = 0;
+    if (sc && sc.scrollTop < overRef.current && collapsedRef.current) setHeader(false, false, false);
+  }, [filter, stageFilter, genreFilter, tierFilter, sortBy, q, setHeader]);
   React.useLayoutEffect(() => {
     if (viewMode === "list") {
       const sc = document.querySelector("[data-lineup-scroll]");
@@ -915,19 +964,24 @@ function LineupScreen({ state, setState }) {
       if (anchor) {
         fitOpenTail(sc);
         const top = anchor.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-        // Near the top already (the night's first hour), or a list too short
-        // to scroll once folded: open as any other day.
-        if (top > 56 && sc.scrollHeight - sc.clientHeight - filtersHRef.current > 80) {
+        // Near the top already (the night's first hour): open as any other day.
+        if (top > overRef.current + 56) {
           openHoldRef.current = true;
-          setCollapsed(true);
           sc.scrollTop = top;
+          setHeader(true, false, false);
           return;
         }
       }
     }
     openHoldRef.current = false;
-    setCollapsed(viewMode === "grid");
-  }, [day, viewMode, weekendFilter]);
+    // Another day in LIST is another list: it starts at its top, header open.
+    const l = viewMode === "list" ? document.querySelector("[data-lineup-scroll]") : null;
+    if (l) l.scrollTop = 0;
+    // GRID opens scrolled past the header's room, so it opens on the bar.
+    const g = viewMode === "grid" ? document.querySelector("[data-grid-scroll]") : null;
+    if (g && g.scrollTop < overRef.current) g.scrollTop = overRef.current;
+    setHeader(!!g && overRef.current > 0 && g.scrollTop >= overRef.current - 1, false, false);
+  }, [day, viewMode, weekendFilter, setHeader]);
   // The hold: re-anchor whenever the list box or anything above the hour
   // resizes (the fold shrinks the plan actions; Chrome's scroll anchoring
   // compensates, WebKit's does not), and let go on the first input.
@@ -935,26 +989,37 @@ function LineupScreen({ state, setState }) {
     if (!openHoldRef.current) return undefined;
     const sc = document.querySelector("[data-lineup-scroll]");
     if (!sc) return undefined;
+    let held = sc.scrollTop;
     const reanchor = () => {
-      if (!openHoldRef.current) return;
       const a = sc.querySelector("[data-open-anchor]");
-      if (!a) return;
+      if (!a) return false;
+      // Past the hold it goes on only while the list is where it was left: a
+      // scroll with no input event (a screen reader's) ends it too.
+      if (!openHoldRef.current && Math.abs(sc.scrollTop - held) > 1) { stop(); return false; }
       fitOpenTail(sc);
-      const top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-      if (Math.abs(sc.scrollTop - top) > 1) sc.scrollTop = top;
+      const at = sc.scrollTop, top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + at;
+      if (Math.abs(at - top) > 1) { sc.scrollTop = top; ownScrollRef.current += sc.scrollTop - at; }
+      held = sc.scrollTop;
+      return true;
     };
-    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(reanchor) : null;
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => { reanchor(); }) : null;
     if (ro) {
       ro.observe(sc);
-      for (const c of sc.children) { if (c.hasAttribute("data-open-anchor")) break; ro.observe(c); }
+      for (const c of sc.children) { if (c.hasAttribute("data-open-anchor")) break; ro.observe(c, { box: "border-box" }); }
     }
     const INPUT = ["wheel", "touchstart", "pointerdown", "keydown"];
-    const settle = setTimeout(() => release(), 1500);
-    const stop = () => { clearTimeout(settle); if (ro) ro.disconnect(); INPUT.forEach(e => window.removeEventListener(e, release, true)); };
+    // After 1.5 s scrolls count as the user's again, but late fonts and names
+    // that refit above the hour still must not move it off the top.
+    const settle = setTimeout(() => { reanchor(); openHoldRef.current = false; }, 1500);
+    function stop() {
+      clearTimeout(settle); if (ro) ro.disconnect(); reanchorRef.current = null;
+      INPUT.forEach(e => window.removeEventListener(e, release, true));
+    }
     // The fold may still be settling when the hold lets go: size the tail to
     // the final box once more, so it never adds more room than the hour needs.
     function release() { openHoldRef.current = false; stop(); fitOpenTail(sc); }
     INPUT.forEach(e => window.addEventListener(e, release, { capture: true, passive: true }));
+    reanchorRef.current = reanchor;
     reanchor();
     return stop;
   }, [day, viewMode, weekendFilter]);
@@ -1036,7 +1101,7 @@ function LineupScreen({ state, setState }) {
   // act is found wherever it plays (Day TBA included) without tapping days.
   const _acrossDays = _untimed && (!!q.trim() || filter === "saved");
   const dayArtists = React.useMemo(() => {
-    const term = _fold(q.trim());
+    const term = q.trim();
     return lineupFor(weekendFilter)
       .filter(a => _acrossDays || a.day === day)
       .filter(a => weekendFilter === "all" || actPlaysWeekend(a, weekendFilter))
@@ -1054,9 +1119,9 @@ function LineupScreen({ state, setState }) {
       .filter(a => {
         if (!term) return true;
         const st = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-        return _fold(a.name).includes(term)
-          || _fold(a.genre).includes(term)
-          || _fold(st?.name).includes(term);
+        return billedNameMatches(a.name, term)
+          || billedNameMatches(a.genre, term)
+          || billedNameMatches(st?.name, term);
       })
       .sort((a, b) => {
         // Across days (untimed search or shortlist): in day order, pending last.
@@ -1088,14 +1153,14 @@ function LineupScreen({ state, setState }) {
   // user to tap all three chips to find out. Same name/genre/stage test as the
   // filter above, day deliberately ignored.
   const _otherDayHits = React.useMemo(() => {
-    const term = _fold(q.trim());
+    const term = q.trim();
     if (!term) return 0;
     return lineupFor(weekendFilter).filter(a => {
       if (a.day === day) return false;
       const st = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-      return _fold(a.name).includes(term)
-        || _fold(a.genre).includes(term)
-        || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term)
+        || billedNameMatches(a.genre, term)
+        || billedNameMatches(st?.name, term);
     }).length;
   }, [q, day, weekendFilter]);
 
@@ -1193,6 +1258,33 @@ function LineupScreen({ state, setState }) {
     return () => io.disconnect();
   }, [viewMode, day, dayArtists, filter, sortBy]);
 
+  // Jump to now: only on the running night. LIST offers it while the NOW rule
+  // is out of view, GRID always. It rides in the header (beside the title, and
+  // in the compact bar), never over the sets: floating at the bottom it sat
+  // on an artist's name.
+  const jumpToNow = () => {
+    // A header pinned open over the sets would cover the hour it jumps to.
+    if (pinnedRef.current) setHeader((_lineupScroller()?.scrollTop || 0) >= overRef.current, false);
+    if (viewMode === "grid") {
+      const el = document.querySelector("[data-grid-scroll]");
+      const nowMin = toNightMin(NOW.time);
+      if (el && nowMin >= GRID_START_MIN && nowMin <= GRID_END_MIN) {
+        // The utility stack rides above the timetable in the same scroller.
+        const lead = el.querySelector("[data-grid-lead]");
+        const top = (lead ? lead.offsetHeight : 0) + (nowMin - GRID_START_MIN) * GRID_PX_PER_MIN - 120;
+        el.scrollTo({ top: Math.max(overRef.current, top), behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    } else {
+      const r = document.querySelector("[data-now-rule]");
+      if (r) try { r.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" }); } catch {}
+    }
+  };
+  const nowButton = NOW.night === day && NOW.time && (viewMode === "grid" || (nowOff && filter !== "now" && sortBy === "time")) ? (
+    <button data-lineup-now onClick={jumpToNow} aria-label="Jump to now" className="duo-chip" style={{ flex: "none" }}>
+      <span><span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 4, background: "var(--acc)" }} />Now</span>
+    </button>
+  ) : null;
+
   const searchInputRef = React.useRef(null);
   // The compact bar's search button: unfold, then focus the one search input
   // (in GRID it rides the grid's own scroller, so bring that to the top).
@@ -1238,7 +1330,8 @@ function LineupScreen({ state, setState }) {
       {[{ id: "saved", label: _untimed ? "Shortlist" : "My plan", n: _untimed ? totalSaved : dayStats.find(x => x.n === day)?.count }, { id: "now", label: "Live", n: NOW.night === day ? (NOW.liveIds || []).length : 0 }]
         // No set times yet means nothing can be live: a "Live" chip there is a
         // dead filter (walkthrough W13, DWP before its times were published).
-        .filter(o => !(o.id === "now" && _untimed)).map(o => {
+        // The same once the festival has ended.
+        .filter(o => !(o.id === "now" && (_untimed || Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)))).map(o => {
         const on = filter === o.id;
         return (
           <button key={o.id} aria-pressed={on} className="duo-chip" style={{ flex: "none" }}
@@ -1261,7 +1354,7 @@ function LineupScreen({ state, setState }) {
   const showMini = !_schedTBA;
   const compactSummary = (() => {
     const d = dayStats.find(x => x.n === day);
-    const dayText = !d ? "" : _lineupUnsplit(dayStats) ? "Full lineup"
+    const dayText = !d ? "" : _lineupUnsplit(dayStats) ? "All days"
       : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
     const stageName = stageFilter !== "all" ? (STAGES.find(x => x.id === stageFilter) || {}).name : null;
     const show = [stageName, filter === "saved" ? "My plan" : filter === "now" ? "Live" : null].filter(Boolean).join(" · ") || "All stages";
@@ -1368,7 +1461,7 @@ function LineupScreen({ state, setState }) {
       conflicts={conflicts}
       onKeep={(keepId, dropId) => {
         noteClashLoser(dropId);
-        setState({ ...state, saved: state.saved.filter(id => id !== dropId) });
+        setState(s => ({ ...s, saved: s.saved.filter(id => id !== dropId) }));
       }}
       onKeepBoth={(pair) => ackPair(pair[0].id, pair[1].id)}
       onSplit={(pair) => setSplitPair(pair)}
@@ -1397,23 +1490,30 @@ function LineupScreen({ state, setState }) {
   })() : null;
 
   return (
-    <Screen bg="var(--paper)">
-      {/* The whole filter header (title, days, weekend, show row, search,
-          count) folds on a downward scroll into one compact bar, and returns
-          on an upward scroll or a tap on that bar. Height + opacity to the
-          MEASURED height, never display:none, so the list never jumps; inert
-          while folded so focus cannot land on a control nobody can see.
-          minHeight:0 because a column flex item's default min-height:auto
-          would floor it at its content height. */}
+    <ScreenFrame bg="var(--paper)">
+      {!online && (
+        <div role="status" className="duo-card duo-body-s" style={{ flexShrink: 0, margin: "8px 16px 0", padding: "10px 14px", display: "flex", alignItems: "center", gap: 10, color: "var(--ink-2)", fontWeight: 400 }}>
+          <i aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--ink-3)", flexShrink: 0 }} />
+          Offline · showing the schedule saved on this phone
+        </div>
+      )}
+      <div ref={frameRef} data-lineup-frame style={{ flex: 1, minHeight: 0, display: "flex", flexDirection: "column", position: "relative", overflow: "hidden" }}>
+      {/* The room the compact bar takes. The list starts right under it. */}
+      <div aria-hidden="true" style={{ flexShrink: 0, height: "var(--lh-bar, 101px)" }} />
+      {/* The whole filter header (title, days, weekend, show row, search)
+          scrolls away with the list into one compact bar, and returns on an
+          upward scroll or a tap on that bar. Inert while folded so focus
+          cannot land on a control nobody can see. The box itself takes no
+          touches: only the header inside it does. */}
       <div data-lineup-filters data-collapsed={collapsed ? "1" : "0"}
         inert={collapsed ? "" : undefined} aria-hidden={collapsed || undefined}
         style={{
-          flexShrink: 0, minHeight: 0, overflow: "hidden",
-          maxHeight: collapsed ? 0 : (filtersH ? filtersH : "none"),
+          position: "absolute", top: 0, left: 0, right: 0, zIndex: 9, overflow: "hidden", pointerEvents: "none",
+          maxHeight: collapsed ? 0 : "var(--lh-full, none)",
           opacity: collapsed ? 0 : 1,
-          transition: reduceMotion ? "none" : "max-height 240ms ease, opacity 180ms ease",
+          transition: reduceMotion ? "none" : collapsed ? "opacity 160ms ease, max-height 0s linear 160ms" : "opacity 160ms ease",
         }}>
-      <div ref={filtersRef}>
+      <div ref={filtersRef} style={{ background: "var(--paper)", pointerEvents: "auto" }}>
       <div data-lineup-header style={{
         padding: "8px 8px 4px 20px",
         display: "flex", alignItems: "center", gap: 4,
@@ -1426,6 +1526,7 @@ function LineupScreen({ state, setState }) {
         <div style={{ flex: 1, minWidth: 0 }}>
           <h1 className="duo-title" style={{ margin: 0 }}>Lineup</h1>
         </div>
+        {nowButton}
         {/* The board's two header actions: search and Filters. */}
         <button data-lineup-search-toggle onClick={() => (searchOpen || q) ? (setQ(""), setSearchOpen(false)) : openSearch()}
           aria-label="Search" aria-expanded={!!(searchOpen || q)} style={{ ...fieldIconBtn, color: "var(--ink-2)" }}>
@@ -1447,7 +1548,7 @@ function LineupScreen({ state, setState }) {
         {dayStats.map(d => {
           const on = d.n === day;
           const unsplit = _lineupUnsplit(dayStats);
-          const label = d.n == null ? "TBA" : unsplit ? "Full lineup" : d.label;
+          const label = d.n == null ? "TBA" : unsplit ? "All days" : d.label;
           const dateText = unsplit ? _lineupUnsplitRange(d.n) : String(d.date || "").split(" ")[1];
           return (
             <button key={d.n ?? "tba"} role="tab" aria-selected={on} className="duo-tab"
@@ -1456,7 +1557,7 @@ function LineupScreen({ state, setState }) {
               <span className="duo-label" style={{ fontSize: 12 }}>{label}</span>
               {d.n != null && <span className="duo-data-s" style={{ color: on ? "var(--ink-2)" : "var(--ink-3)" }}>{dateText}</span>}
               {d.count > 0 && (
-                <span aria-hidden="true" className="duo-data-s" style={{ color: d.clashes ? "var(--clash)" : "var(--acc-ink)", whiteSpace: "nowrap" }}>
+                <span aria-hidden="true" className={`day-n${d.clashes ? " clash" : ""}`}>
                   {d.count}
                 </span>
               )}
@@ -1517,11 +1618,11 @@ function LineupScreen({ state, setState }) {
       <div data-lineup-compact data-collapsed={collapsed ? "1" : "0"}
         inert={collapsed ? undefined : ""} aria-hidden={collapsed ? undefined : true}
         style={{
-          flexShrink: 0, minHeight: 0, overflow: "hidden",
-          maxHeight: collapsed ? (showMini ? 104 : 56) : 0, opacity: collapsed ? 1 : 0,
-          borderBottom: collapsed ? "1px solid var(--line)" : "none",
-          transition: reduceMotion ? "none" : "max-height 240ms ease, opacity 180ms ease",
+          position: "absolute", top: 0, left: 0, right: 0, zIndex: 8, overflow: "hidden",
+          maxHeight: collapsed ? "var(--lh-bar, none)" : 0, opacity: collapsed ? 1 : 0,
+          transition: reduceMotion ? "none" : collapsed ? "opacity 120ms ease" : "opacity 160ms ease, max-height 0s linear 240ms",
         }}>
+        <div ref={compactRef} style={{ background: "var(--paper)", boxShadow: "inset 0 -1px 0 var(--line)" }}>
         <div style={{ display: "flex", alignItems: "center", gap: 4, padding: "2px 8px 2px 20px", minHeight: 48 }}>
           <button data-lineup-expand onClick={unfoldByTap}
             aria-label={`Show days and filters. Showing ${compactSummary}`}
@@ -1534,6 +1635,7 @@ function LineupScreen({ state, setState }) {
             <span style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap", fontVariantNumeric: "tabular-nums" }}>{compactSummary}</span>
             <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><path d="M6 9 L12 15 L18 9"/></svg>
           </button>
+          {nowButton}
           <button data-lineup-search-open aria-label="Search" onClick={openSearch} style={{ ...fieldIconBtn, color: "var(--ink)" }}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21 L16.65 16.65"/></svg>
           </button>
@@ -1544,23 +1646,12 @@ function LineupScreen({ state, setState }) {
             {modeChips(true)}
           </LineupMiniStrip>
         )}
-      </div>
-      {!online && (
-        <div role="status" className="duo-card duo-body-s" style={{ margin: "8px 16px 0", padding: "10px 14px", display: "flex", alignItems: "center", gap: 10, color: "var(--ink-2)", fontWeight: 400 }}>
-          <i aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--ink-3)", flexShrink: 0 }} />
-          Offline · showing the schedule saved on this phone
         </div>
-      )}
-
-
+      </div>
 
       {wizardOpen && (
         <NightWizard state={state} setState={setState} onClose={() => setWizardOpen(false)} />
       )}
-
-      {!gridLead && conflictCard}
-      {!gridLead && keepAlertsCard}
-      {!gridLead && vibeCard}
 
       {/* In GRID mode this stops being a scroll container: the grid owns the
           only scrolling element on the screen. Two nested scroll regions was
@@ -1569,8 +1660,14 @@ function LineupScreen({ state, setState }) {
       <ScrollBody data-lineup-scroll ref={useStaggerFade(`${day}-${viewMode}-${filter}-${stageFilter}-${tierFilter}-${genreFilter}-${sortBy}-${weekendFilter}`, viewMode === "list" && NOW.night === day && !!NOW.time && sortBy === "time")} style={
         viewMode === "grid"
           ? { overflowY: "hidden", display: "flex", flexDirection: "column", padding: 0 }
-          : { padding: "0 20px 96px" }
+          : { padding: "0 20px 96px", overflowAnchor: "none" }
       }>
+        {/* The room the open header covers, then the plan's own cards: they
+            scroll with the list instead of holding the top of the screen. */}
+        {!gridLead && <div data-lineup-top>
+          <div data-lineup-room aria-hidden="true" style={{ height: "var(--lh-over, 0px)" }} />
+          {(conflictCard || keepAlertsCard || vibeCard) && <div style={{ margin: "0 -20px" }}>{conflictCard}{keepAlertsCard}{vibeCard}</div>}
+        </div>}
         {/* Open, lineup in, schedule still to come. Without this the screen is a
             list of acts with no times, which looks like the app failed to load
             them rather than like the festival hasn't said yet. It rides INSIDE
@@ -1580,17 +1677,24 @@ function LineupScreen({ state, setState }) {
             "When I scroll down it's weird"). LIST only: TBA forces list mode. */}
         {_schedTBA && viewMode === "list" && (
           <div role="status" data-sched-tba className="duo-card" style={{ margin: "8px 0 4px", padding: "12px 16px" }}>
-            <div className="duo-headline" style={{ fontSize: 15 }}>Set times pending from the festival</div>
+            <div className="duo-headline" style={{ fontSize: 15 }}>{Date.now() > (FESTIVAL_CONFIG.endMs || Infinity) ? "No set times for this one" : "Set times pending from the festival"}</div>
             <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
-              {FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here."} Save the acts you want now. We add set times here after {FESTIVAL_CONFIG.shortName || "the festival"} publishes them.
+              {Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)
+                ? `${FESTIVAL_CONFIG.shortName || "The festival"} is over. This is who was on the bill.`
+                : `Browse the lineup announced so far. Save the acts you want now. We add set times here after ${FESTIVAL_CONFIG.shortName || "the festival"} publishes them.`}
             </div>
           </div>
         )}
         {viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
           const { acts, billed } = _lineupHeadliners(dayArtists);
-          if (!acts.length) return null;
+          const over = _lineupDayOver(day);
+          if (!acts.length && over) return null;
           const dayLabel = FESTIVAL_CONFIG.dayDates?.[day]?.name || DAYS.find(d => d.n === day)?.label || `Day ${day}`;
-          return <LineupHeadliners acts={acts} billed={billed} dayLabel={dayLabel} onOpen={id => setState({ ...state, artist: id })} />;
+          const onOpen = id => setState({ ...state, artist: id });
+          return <>
+            {acts.length > 0 && <LineupHeadliners acts={acts} billed={billed} dayLabel={dayLabel} onOpen={onOpen} />}
+            {!over && <LineupClimbing dayActs={dayArtists} onOpen={onOpen} />}
+          </>;
         })()}
         {gridLead && (() => {
           // v165: grid now shows only the selected day (like list mode) so
@@ -1684,9 +1788,14 @@ function LineupScreen({ state, setState }) {
             const isHighlighted = highlightId === a.id;
             const isLive = isSetLive(a);
             const ring = saved || isLive ? (clashWith ? "cl" : "on") : "";
-            // Dot: neutral in the main list; the stage colour in Saved/Now,
-            // which interleave stages. One dot, never coloured text.
-            const dotColor = filter === "all" ? "var(--ink-3)" : (stage.color || "var(--ink-3)");
+            // Dot: the stage's hue, the one the timeline above draws it in
+            // (stageLaneHue). One dot, never coloured text. An act with no
+            // photo carries the same hue in its initials.
+            const hue = stageLaneHue(a.stage)?.stroke || null;
+            const dotColor = hue || "var(--ink-3)";
+            // Already played tonight: it steps back, so what is left stands out.
+            const over = nowMin != null && !isLive && toNightMin(a.end) <= nowMin;
+            const partners = a.start && !setTimesUnconfirmed(a) ? dayArtists.filter(b => sameSet(a, b)) : [];
             // The board's list row: time, face, name over stage, circled add.
             // On your plan = a faint accent wash; playing now = the lifted card.
             return (
@@ -1694,6 +1803,7 @@ function LineupScreen({ state, setState }) {
                 data-animate
                 data-now-on-plan={pinned ? a.id : undefined}
                 data-lineup-highlight={isHighlighted && !pinned ? "true" : undefined}
+                data-set-over={over ? "" : undefined}
                 className={`duo-lrow${isLive ? " live" : saved ? " plan" : ""}`}
                 style={{ animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined }}>
                 {timeCol && (
@@ -1702,23 +1812,24 @@ function LineupScreen({ state, setState }) {
                     {setTimesUnconfirmed(a) ? null : fmt12(a.start)}
                   </div>
                 )}
-                <DuoAvatar name={a.name} size={42} ring={ring} />
+                <DuoAvatar name={a.name} size={42} ring={ring} tone={hue} />
                 <button onClick={() => setState({ ...state, artist: a.id })} style={{
                   flex: 1, minWidth: 0, minHeight: 44, padding: 0, background: "transparent", border: "none",
                   color: "var(--ink)", textAlign: "left", cursor: "pointer",
                   display: "flex", flexDirection: "column", justifyContent: "center", alignItems: "stretch",
                 }}>
                   <span data-set-name data-fit-name data-fit-min="14" className="duo-headline"
-                    style={{ fontWeight: 700, color: "var(--ink)", whiteSpace: "nowrap", overflowWrap: "break-word" }}>{actDisplayName(a.name)}</span>
+                    style={{ fontWeight: 700, color: over ? "var(--ink-2)" : "var(--ink)", whiteSpace: "nowrap", overflowWrap: "break-word" }}>{actDisplayName(a.name)}</span>
                   <span data-set-meta style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
+                    overflowWrap: "break-word" }}>
                     <span aria-hidden="true" style={{ display: "inline-block", width: 7, height: 7, borderRadius: 4,
-                      background: isLive && filter === "all" ? "var(--live)" : dotColor, marginRight: 6, verticalAlign: "1px" }} />
+                      background: dotColor, marginRight: 6, verticalAlign: "1px" }} />
                     {isLive && filter !== "now" && <span style={{ color: "var(--live)", fontWeight: 600 }}>Live · </span>}
                     {clashWith && <span style={{ color: "var(--clash)", fontWeight: 600 }}>Clash · </span>}
                     {isTopBilled(a) && <span data-top-billed style={{ color: "var(--ink)", fontWeight: 600 }}>{TOP_BILLED} · </span>}
                     {acceptedWith && <span data-overlap-accepted style={{ color: "var(--ink-2)", fontWeight: 600 }}>Overlap accepted · </span>}
                     {_lineupMetaValue(stage.name)}
+                    {partners.length > 0 && <span data-set-b2b> · B2B with {partners.map(b => actDisplayName(b.name)).join(" + ")}</span>}
                   </span>
                   {/* The time column is 61px (a full "12:32 AM" is 60) and cannot hold the words, so the
                       status is its own line under the name: text, not a dash. */}
@@ -1726,6 +1837,7 @@ function LineupScreen({ state, setState }) {
                     <span data-set-time-status style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{SET_TIMES_UNCONFIRMED}</span>
                   )}
                   {win && win.partial && <span data-attend-window={a.id} style={{ font: "400 13px/1.385 var(--f-ui)", color: "var(--ink-2)" }}>{attendWindowLabel(a, win)}</span>}
+                  {crewSavedLine(crew, a.id) && <span data-crew-saved={a.id} style={{ font: "600 13px/1.385 var(--f-ui)", color: "var(--acc-ink)", overflowWrap: "anywhere" }}>{crewSavedLine(crew, a.id)}</span>}
                   {/* A clash names the other side (lane ruling 2026-09-26), so
                       choosing between them means something. It wraps: a name
                       is never truncated. */}
@@ -1782,41 +1894,9 @@ function LineupScreen({ state, setState }) {
           }
           return rows;
         })()}
+        {viewMode === "list" && <PhotoCreditLink />}
       </ScrollBody>
-
-      {/* Jump to now: only on the running night. LIST shows it only while
-          the NOW rule is out of view; GRID keeps it (its now-line is drawn
-          inside the timetable). */}
-      {NOW.night === day && NOW.time && (viewMode === "grid" || (nowOff && filter !== "now" && sortBy === "time")) && (
-        <button onClick={() => {
-          if (viewMode === "grid") {
-            const el = document.querySelector("[data-grid-scroll]");
-            const nowMin = toNightMin(NOW.time);
-            if (el && nowMin >= GRID_START_MIN && nowMin <= GRID_END_MIN) {
-              // The utility stack rides above the timetable in the same scroller.
-              const lead = el.querySelector("[data-grid-lead]");
-              const top = (lead ? lead.offsetHeight : 0) + (nowMin - GRID_START_MIN) * GRID_PX_PER_MIN - 120;
-              el.scrollTo({ top: Math.max(0, top), behavior: "smooth" });
-            }
-          } else {
-            const r = document.querySelector("[data-now-rule]");
-            if (r) try { r.scrollIntoView({ behavior: "smooth", block: "center" }); } catch {}
-          }
-        }} aria-label="Jump to now" style={{
-          // Bottom-centre: the right edge is the bookmark column, and a pill
-          // there sat on a live row's Save. It shows only while the NOW rule
-          // is scrolled away, so it never parks over a row for long.
-          position: "absolute", left: "50%", transform: "translateX(-50%)", bottom: 16, zIndex: 8,
-          minHeight: 44, padding: "0 16px 0 14px", borderRadius: 22,
-          background: "var(--chrome)", border: "1px solid var(--line-2)", color: "var(--ink)",
-          backdropFilter: "blur(20px) saturate(160%)", WebkitBackdropFilter: "blur(20px) saturate(160%)",
-          fontSize: 15, lineHeight: "20px", fontWeight: 600,
-          cursor: "pointer", display: "flex", alignItems: "center", gap: 8,
-        }}>
-          <span aria-hidden="true" style={{ width: 8, height: 8, borderRadius: 4, background: "var(--signal)" }}/>
-          Now
-        </button>
-      )}
+      </div>
 
       {filterSheetOpen && (
         <LineupFilterSheet
@@ -1845,7 +1925,7 @@ function LineupScreen({ state, setState }) {
         />
       )}
       {syncOpen && <ScheduleReviewSheet saved={state.saved || []} onClose={() => setSyncOpen(false)} />}
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -1970,12 +2050,6 @@ function _schedSlotText(slot, cfg) {
   const wk = slot.weekend && slot.weekend !== "both" ? `${slot.weekend} · ` : "";
   return `${wk}${d ? d.short : `DAY ${slot.day}`} · ${slot.start ? fmt12(slot.start) : "time TBA"} · ${st ? st.name : "stage TBA"}`;
 }
-function _schedObserved(src) {
-  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec((src && src.observedAt) || "");
-  if (!m) return "";
-  const mon = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2] - 1];
-  return m[3] ? `${mon} ${+m[3]}` : `${mon} ${m[1]}`;
-}
 function ScheduleReviewSheet({ saved, onClose }) {
   const cfg = FESTIVAL_CONFIG, fid = cfg.id;
   const { perm } = useNotifications();
@@ -1995,6 +2069,7 @@ function ScheduleReviewSheet({ saved, onClose }) {
   React.useEffect(() => { check(); }, [check]);
   const apply = () => {
     const next = applyScheduleReview(st.r, saved);
+    try { window.sbNoteSavedChange?.(saved, next); } catch {} // the page reloads before App can note it
     try { localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(next)); } catch {}
     window.location.reload();
   };
@@ -2033,10 +2108,10 @@ function ScheduleReviewSheet({ saved, onClose }) {
     if (rem) out.push(rem.to == null ? "Its reminder is cancelled." : rem.from == null ? `New reminder at ${clock(rem.to)}.` : `Reminder moves to ${clock(rem.to)}.`);
     return out;
   };
-  const src = r && r.source, observed = _schedObserved(src);
+  const src = r && r.source;
   let host = "";
   try { host = src && src.url ? new URL(src.url).hostname.replace(/^www\./, "") : ""; } catch {}
-  const basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`, observed && `observed ${observed}`].filter(Boolean).join(" · ") : "";
+  const basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`][0] : "";
   const others = r && !r.upToDate ? r.shown.changes.filter(c => !saved.includes(c.id)) : [];
   const counts = r && r.shown.counts;
   const moved = r ? r.shown.changes.filter(c => c.before && c.after).length : 0;
@@ -2334,7 +2409,7 @@ function fitGridBlocks(root) {
     let byLeft = cols.get(b.parentElement); if (!byLeft) cols.set(b.parentElement, byLeft = new Map());
     if (!byLeft.has(b.dataset.left)) byLeft.set(b.dataset.left, []); byLeft.get(b.dataset.left).push(b);
     if (time) time.style.display = "";
-    if (!name.dataset.base) name.dataset.base = String(parseFloat(getComputedStyle(name).fontSize));
+    if (!name.dataset.base) name.dataset.base = String(_givenPx(name));
     const base = parseFloat(name.dataset.base);
     name.style.fontSize = base + "px";
     const over = () => b.scrollHeight > b.clientHeight + 1;
@@ -2359,10 +2434,16 @@ function fitGridBlocks(root) {
 function GridSetBlock({
   a, stage, state, setState, top, height, left, width,
   active, saved, clash, matched, isHighlighted, refStore,
-  showEndTime, dueMins, narrow = false,
+  showEndTime, dueMins, narrow = false, over = false, join = /** @type {string|null} */ (null),
 }) {
   const isHeadliner = a.tier === 3;
-  // One accent: the rail marks what you saved; the stage is its column header.
+  // The block wears its stage's hue as a quiet wash and a lit left edge, the
+  // same hue as the timeline above. Your plan keeps the accent for itself.
+  const hue = stageLaneHue(a.stage)?.stroke || null;
+  const wash = (pct) => hue ? `color-mix(in oklab, ${hue} ${pct}%, var(--s2))` : "var(--s2)";
+  // Two or three stages leave wide blocks: a bigger face and name, and the
+  // whole time, instead of a corner of small type in an empty box.
+  const roomy = width >= 140 && height >= 84;
   const _saved = (state.saved || []).includes(a.id);
   const _live = typeof isSetLive === "function" && isSetLive(a);
   const _store = refStore;
@@ -2394,12 +2475,12 @@ function GridSetBlock({
       onPointerCancel={_resetHold}
       style={{
         position: "absolute", top, left, width, height,
-        // The board's timetable block: your plan is an accent wash with an
-        // accent edge (the clash colour when it clashes); everything else is
-        // a plain card. No side rail and no star: one accent, one meaning.
-        background: _saved ? "var(--acc-wash)" : "var(--s2)",
-        borderRadius: narrow ? 8 : 10,
-        padding: narrow ? "3px 4px" : "5px 6px 5px 7px",
+        // Your plan is an accent wash with an accent edge (the clash colour
+        // when it clashes).
+        // An act you did not save wears its stage's hue.
+        background: _saved ? "var(--acc-wash)" : wash(_live ? 24 : over ? 0 : 9), // played: the wash goes, the words stay readable
+        borderRadius: join === "first" ? "10px 0 0 10px" : join === "last" ? "0 10px 10px 0" : join === "mid" ? 0 : narrow ? 8 : 10,
+        padding: roomy ? "10px 10px 8px 13px" : narrow ? "3px 4px 3px 6px" : "5px 6px 5px 9px",
         cursor: "pointer", overflow: "hidden",
         opacity: active || isHighlighted ? 1 : 0.32,
         transition: "opacity 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease",
@@ -2407,8 +2488,8 @@ function GridSetBlock({
           ? "var(--glow)"
           : _saved
             ? `inset 0 0 0 1.5px ${clash && active ? "var(--clash)" : "var(--acc)"}`
-            : "inset 0 0 0 1px var(--line)",
-        "--ring-bg": _saved ? "var(--acc-wash)" : "var(--s2)",
+            : `inset ${join === "mid" || join === "last" ? 0 : 3}px 0 0 ${!hue ? "transparent" : over ? `color-mix(in srgb, ${hue} 45%, transparent)` : hue}, inset 0 0 0 1px ${hue ? `color-mix(in srgb, ${hue} ${_live ? 60 : over ? 10 : 26}%, transparent)` : "var(--line)"}`,
+        "--ring-bg": _saved ? "var(--acc-wash)" : wash(9),
         zIndex: isHighlighted ? 6 : dueMins != null ? 5 : undefined,
         animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined,
         display: "flex", flexDirection: "column",
@@ -2418,19 +2499,20 @@ function GridSetBlock({
           room for either and the hour gutter carries the time. */}
       {!narrow && (
         <div data-grid-time className="duo-gb-head">
-          {height > 40 && <DuoAvatar name={a.name} size={22} ring={_saved ? (clash && active ? "cl" : "on") : ""} />}
-          <span className="duo-data-s" style={{ fontSize: 11, whiteSpace: "nowrap", marginLeft: "auto",
-            color: clash && active ? "var(--clash)" : _live ? "var(--live)" : "var(--ink-3)" }}>
-            {clash && active ? "CLASH" : _live ? "LIVE" : fmt12(a.start)}
+          {height > 40 && <DuoAvatar name={a.name} size={roomy ? 40 : 22} ring={_saved ? (clash && active ? "cl" : "on") : ""} tone={hue} />}
+          <span className="duo-data-s" style={{ fontSize: roomy ? 12 : 11, whiteSpace: "nowrap", marginLeft: "auto", alignSelf: roomy ? "flex-start" : undefined, fontWeight: _live ? 700 : undefined,
+            color: clash && active ? "var(--clash)" : _live ? "var(--live)" : "var(--ink-2)" }}>
+            {clash && active ? "CLASH" : _live ? "LIVE" : roomy && showEndTime ? `${fmt12(a.start).replace(/ [AP]M$/, "")} – ${fmt12(a.end)}` : fmt12(a.start)}
           </span>
         </div>
       )}
       <div data-grid-name style={{
-        fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
+        fontSize: roomy ? 16 : narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
         // Geologica runs wider than the old face: 500/600 at -0.02em keeps
         // "Baugruppe90" whole in a 100px column.
-        fontWeight: _saved ? 700 : isHeadliner ? 600 : 500, letterSpacing: "-0.02em",
-        lineHeight: narrow ? 1.05 : 1.15, color: _saved ? "var(--ink)" : "var(--ink-2)",
+        fontWeight: _saved || roomy ? 700 : isHeadliner ? 600 : 500, letterSpacing: "-0.02em",
+        marginTop: roomy ? 4 : 0,
+        lineHeight: narrow ? 1.05 : 1.15, color: over && !_saved ? "var(--ink-2)" : "var(--ink)",
         // The whole name, always: no clamp, no ellipsis (a name is never
         // truncated). Hyphenation splits a long word at a syllable instead of
         // "Interplanetar / y".
@@ -2636,7 +2718,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
         ref={scrollRef}
         data-grid-scroll
         style={{
-          flex: 1, minHeight: 0, overflow: "auto",
+          flex: 1, minHeight: 0, overflow: "auto", overflowAnchor: "none",
           WebkitOverflowScrolling: "touch",
           overscrollBehavior: "contain",
         }}>
@@ -2649,6 +2731,8 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
               every column. */}
           {lead && (
             <div ref={leadRef} data-grid-lead style={{ position: "sticky", left: 0, width: boxW, background: "var(--paper)" }}>
+              {/* The room the open header covers (LineupScreen's --lh-over). */}
+              <div aria-hidden="true" style={{ height: "var(--lh-over, 0px)" }} />
               {lead}
             </div>
           )}
@@ -2659,7 +2743,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
               "SNAPCHAT STAGE · 2/7 · SWIPE FOR STAGES" bar was standing in
               for: you never have to be told which stage you are looking at,
               because the label is attached to the column. */}
-          <div style={{ display: "flex", position: "sticky", top: 0, zIndex: 8, height: HEAD_H }}>
+          <div style={{ display: "flex", position: "sticky", top: "var(--lh-pin, 0px)", zIndex: 7, height: HEAD_H }}>
             {/* Corner. Opaque, and pinned in both axes, so the hour labels
                 cannot slide out from under the headers. */}
             <div style={{
@@ -2685,6 +2769,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
                     display: "flex", alignItems: "center", justifyContent: "center", gap: 5,
                     font: "600 12px/1.15 var(--f-ui)",
                   }}>
+                  {stageLaneHue(s.id) && <span aria-hidden="true" style={{ flex: "none", width: 8, height: 8, borderRadius: 2, background: stageLaneHue(s.id)?.stroke }} />}
                   <span style={{ textAlign: "center" }}>{s.short}</span>
                   {n > 0 && (
                     <span aria-label={`${n} on your plan`} className="duo-data-s" style={{ flexShrink: 0, fontSize: 11, color: "var(--acc-ink)" }}>{n}</span>
@@ -2732,6 +2817,15 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
             )}
             {cols.map(({ stage, artists: stageArtists }, si) => {
               const lanes = layoutLanes(stageArtists);
+              // One shared set billed as separate acts (sameSet): its halves sit
+              // side by side as one joined block with a B2B mark on the seam.
+              // Each half still opens and saves its own act.
+              const joinOf = (a) => {
+                const set = [a, ...stageArtists.filter(b => sameSet(a, b))];
+                if (set.length < 2 || !set.every(x => lanes[x.id]?.lanes === set.length)) return null;
+                const l = lanes[a.id].lane;
+                return l === 0 ? "first" : l === set.length - 1 ? "last" : "mid";
+              };
               return (
                 <div key={stage.id} style={{
                   width: COL_W, flexShrink: 0,
@@ -2746,12 +2840,13 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
                     const top = minToTop(start);
                     const height = Math.max(24, minToTop(end) - top);
                     const lay = lanes[a.id] || { lane: 0, lanes: 1 };
-                    const laneGap = lay.lanes > 1 ? 1.5 : 0;
+                    const join = lay.lanes > 1 ? joinOf(a) : null;
+                    const laneGap = lay.lanes > 1 && !join ? 1.5 : 0;
                     const laneW = (COL_W - 4 - laneGap * (lay.lanes - 1)) / lay.lanes;
                     const laneLeft = 2 + lay.lane * (laneW + laneGap);
                     return (
+                      <React.Fragment key={a.id}>
                       <GridSetBlock
-                        key={a.id}
                         a={a} stage={stage} state={state} setState={setState}
                         top={top} height={height} left={laneLeft} width={laneW}
                         active={matchesActive(a)}
@@ -2763,7 +2858,17 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
                         showEndTime={showEndTime && lay.lanes === 1}
                         narrow={narrow || laneW < 72}
                         dueMins={due && due.id === a.id ? due.mins : null}
+                        over={nowMin != null && end <= nowMin}
+                        join={join}
                       />
+                      {join && join !== "first" && height >= 48 && (
+                        <span data-grid-b2b aria-hidden="true" className="duo-data-s" style={{
+                          position: "absolute", left: laneLeft, top: top + height - 15, transform: "translate(-50%, -50%)", zIndex: 5, pointerEvents: "none",
+                          padding: "2px 6px", borderRadius: 999, background: "var(--paper)", color: "var(--ink)", fontSize: 11, fontWeight: 700,
+                          boxShadow: `inset 0 0 0 1px ${stageLaneHue(stage.id)?.stroke || "var(--line-2)"}`,
+                        }}>B2B</span>
+                      )}
+                      </React.Fragment>
                     );
                   })}
                 </div>
@@ -2779,6 +2884,7 @@ function TimelineGrid({ lead, day, allDayArtists, state, setState, matchesActive
           {unplaced.length > 0 && (
             <GridUnplacedGroup width={boxW} sets={unplaced} state={state} setState={setState} />
           )}
+          <PhotoCreditLink style={{ position: "sticky", left: 0, width: boxW, paddingBottom: 24 }} />
         </div>
       </div>
     </div>
@@ -3021,38 +3127,12 @@ function TierStars({ tier }) {
 }
 
 // ── .ics calendar export ──
-// Festival timezone + day → date map come from FESTIVAL_CONFIG so this
-// works for any festival once the config is loaded. Emit DTSTART/DTEND
-// with TZID so any calendar app picks the right local time.
-const _TZ_DB = {
-  "America/Los_Angeles": { std: "PST", dst: "PDT", stdOff: "-0800", dstOff: "-0700", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-  "America/Chicago":     { std: "CST", dst: "CDT", stdOff: "-0600", dstOff: "-0500", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-  "America/New_York":    { std: "EST", dst: "EDT", stdOff: "-0500", dstOff: "-0400", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-  "America/Denver":      { std: "MST", dst: "MDT", stdOff: "-0700", dstOff: "-0600", dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU", stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU" },
-};
-function _icsTimezone(tz) {
-  const t = _TZ_DB[tz] || _TZ_DB["America/Los_Angeles"];
-  return [
-    "BEGIN:VTIMEZONE", `TZID:${tz}`,
-    "BEGIN:DAYLIGHT", `TZOFFSETFROM:${t.stdOff}`, `TZOFFSETTO:${t.dstOff}`,
-    `TZNAME:${t.dst}`, "DTSTART:19700308T020000", `RRULE:${t.dstStart}`, "END:DAYLIGHT",
-    "BEGIN:STANDARD", `TZOFFSETFROM:${t.dstOff}`, `TZOFFSETTO:${t.stdOff}`,
-    `TZNAME:${t.std}`, "DTSTART:19701101T020000", `RRULE:${t.stdStart}`, "END:STANDARD",
-    "END:VTIMEZONE",
-  ];
-}
-function _setTimeToLocalDate(day, hhmm) {
-  const meta = FESTIVAL_CONFIG.dayDates[day];
-  const d = new Date(meta.y, meta.m, meta.d);
-  const [h, m] = hhmm.split(":").map(Number);
-  // Times before 08:00 are early-morning of the next calendar day
-  if (h < 8) d.setDate(d.getDate() + 1);
-  d.setHours(h, m, 0, 0);
-  return d;
-}
-function _icsLocal(d) {
-  const pad = (n) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+// Every time is written as the exact instant (…Z), worked out on the festival's
+// own clock, so any calendar shows it right wherever the phone is. Naming a time
+// zone instead means shipping its daylight-saving rules, and a zone without a
+// rule here (Bangkok, Jakarta) was exported with Los Angeles's.
+function _icsUtc(ms) {
+  return new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g, "");
 }
 function _icsEscape(s) {
   return String(s || "").replace(/[\\,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
@@ -3075,11 +3155,12 @@ async function exportLineupICS(state) {
   const fid = FESTIVAL_CONFIG.id;
   const fname = FESTIVAL_CONFIG.shortName;
   const venue = FESTIVAL_CONFIG.locationShort;
-  const dtstamp = _icsLocal(new Date());
+  const dtstamp = _icsUtc(Date.now());
   const events = timed.map(a => {
     const stage = (STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE);
-    const start = _icsLocal(_setTimeToLocalDate(a.day, a.start));
-    const end   = _icsLocal(_setTimeToLocalDate(a.day, a.end));
+    // The act's own weekend: a second-weekend set used to export a week early.
+    const night = _cfgActDayDate(FESTIVAL_CONFIG, a);
+    const start = _icsUtc(_wallMs(night, a.start, tz)), end = _icsUtc(_wallMs(night, a.end, tz));
     const summary = _icsEscape(`${a.name} · ${stage.short}`);
     const desc = _icsEscape(`${a.genre} · ${stage.name}\\nbuilt with Plursky · plursky.com`);
     const loc = _icsEscape(`${stage.name} · ${venue}`);
@@ -3087,8 +3168,8 @@ async function exportLineupICS(state) {
       "BEGIN:VEVENT",
       `UID:plursky-${a.id}-${fid}@plursky.com`,
       `DTSTAMP:${dtstamp}`,
-      `DTSTART;TZID=${tz}:${start}`,
-      `DTEND;TZID=${tz}:${end}`,
+      `DTSTART:${start}`,
+      `DTEND:${end}`,
       `SUMMARY:${summary}`,
       `LOCATION:${loc}`,
       `DESCRIPTION:${desc}`,
@@ -3109,7 +3190,6 @@ async function exportLineupICS(state) {
     "METHOD:PUBLISH",
     `X-WR-CALNAME:My ${fname}`,
     `X-WR-TIMEZONE:${tz}`,
-    ..._icsTimezone(tz),
     events,
     "END:VCALENDAR",
   ].join("\r\n");
@@ -3560,6 +3640,7 @@ function ShareLineupButton({ state, weekend }) {
     if (next && btnRef.current) { const r = btnRef.current.getBoundingClientRect(); setAnchor({ top: r.bottom + 6, left: r.left, right: window.innerWidth - r.right }); }
     return next;
   });
+  useEscapeToClose(() => _setOpen(false));
   const [linkOpen, setLinkOpen] = React.useState(false);
   const [cardOpen, setCardOpen] = React.useState(false);
   const [busy, setBusy] = React.useState(false);
@@ -3684,12 +3765,7 @@ function ShareMenuItem({ icon, label, sub, onClick, disabled }) {
 
 function toggleSave(state, setState, id) {
   const has = state.saved.includes(id);
-  const prevSaved = state.saved;
   const next = has ? state.saved.filter(x => x !== id) : [...state.saved, id];
-  // Tombstone tracking for cloud sync conflict resolution — unsaves get a
-  // timestamp so deletion propagates instead of being undone by union merge
-  if (has) { try { window.sbMarkRemoved?.(id); } catch {} }
-  else     { try { window.sbClearRemoved?.(id); } catch {} }
   const a = ARTISTS.find(x => x.id === id);
   const hasConflict = !has && a && next.some(sid => {
     if (sid === id) return false;
@@ -3703,7 +3779,7 @@ function toggleSave(state, setState, id) {
     try { navigator.vibrate([has ? 15 : 30]); } catch {}
     try { window.plurskyHaptic?.(has ? "LIGHT" : "MEDIUM"); } catch {}
   }
-  setState(s => ({ ...s, saved: next }));
+  setState(s => ({ ...s, saved: has ? s.saved.filter(x => x !== id) : [...new Set([...s.saved, id])] }));
   try {
     const label = a?.name ? a.name.toUpperCase() : "SET";
     const liveNext = savedInLineup(next).length;
@@ -3716,13 +3792,10 @@ function toggleSave(state, setState, id) {
       : isMilestone ? `✦ ${liveNext} ${unit}S · ${label} · LINEUP GROWING`
       : hasConflict ? `SAVED · ${label} · ⚠ CLASH`
       : `SAVED · ${liveNext} ${unit}S`;
-    // 3s UNDO toast — restores the exact prior saved set and reverses the
-    // cloud-sync tombstone so an accidental tap (or long-press) is one tap to
-    // revert. Re-saving clears the removal tombstone; un-saving re-adds it.
+    // 3s UNDO toast: takes back this one change, and leaves anything that
+    // arrived meanwhile (a merge from another device) in place.
     const undo = () => {
-      if (has) { try { window.sbClearRemoved?.(id); } catch {} }
-      else     { try { window.sbMarkRemoved?.(id); } catch {} }
-      setState(s => ({ ...s, saved: prevSaved }));
+      setState(s => ({ ...s, saved: has ? [...new Set([...s.saved, id])] : s.saved.filter(x => x !== id) }));
       try { window.plurskyHaptic?.("LIGHT"); } catch {}
       window.plurskyToast?.(has ? `RE-SAVED · ${label}` : `REMOVED · ${label}`);
     };

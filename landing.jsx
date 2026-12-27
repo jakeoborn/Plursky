@@ -321,7 +321,9 @@ function LandingFinder({ upcoming, region, setRegion, month, setMonth, now }) {
   const regions = _LANDING_REGIONS.filter(r => byRegion[r.id]);
   const months = [];
   const start = new Date(now);
-  for (let i = 0; i < 12; i++) {
+  // Two years ahead: a next edition can be dated more than twelve months out,
+  // and a festival with no month chip could not be found by month at all.
+  for (let i = 0; i < 24; i++) {
     const d = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + i, 1));
     const key = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}`;
     const n = upcoming.filter(f => _festivalMonthKey(f) === key && (region === "all" || _festivalRegion(f) === region)).length;
@@ -631,8 +633,8 @@ function LandingPosterWall({ ordered, now, plus, onEnter }) {
 // can actually walk into, each as its ledger photo (data/festival-art.js
 // `card`), swipeable, with how soon it starts. Only enterable festivals with a
 // card are shown: a locked or art-less festival stays in Browse below, which
-// still lists every festival exactly once. A licensed photo carries the shared
-// PhotoCredit under its card (a link cannot live inside the card's button).
+// still lists every festival exactly once. Its photographer is named on
+// photo-credits.html.
 function _spotlightWhen(entry, now) {
   const phase = typeof _festivalPhase === "function" ? _festivalPhase(entry, now) : "upcoming";
   if (phase === "live") return { live: true, label: "Happening now" };
@@ -681,9 +683,6 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
           // Full name without the trailing year: "DWP" or "LAN" means nothing
           // to someone who has not been yet. Long names step down a size.
           const spotTitle = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
-          const credit = rec.author && rec.licenseId && rec.licenseUrl
-            ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-            : null;
           return (
             <div key={c.id} className="spot-item" style={{ animationDelay: `${Math.min(i, 5) * 70}ms` }}>
               <button
@@ -702,9 +701,6 @@ function LandingSpotlight({ ordered, now, plus, onEnter }) {
                   <span className="spot-meta">{c.location}{c.dates ? " · " + c.dates : ""}</span>
                 </span>
               </button>
-              {credit && typeof PhotoCredit === "function" && (
-                <PhotoCredit className="spot-credit" credit={credit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-              )}
             </div>
           );
         })}
@@ -836,7 +832,7 @@ function GeneralLandingScreen({ state, setState }) {
   // screens show, and lands on that festival's Today screen — and it refuses
   // a festival the screen would not let you into, because a handler that
   // trusts its callers is a lock every future caller can forget to check.
-  const enterFestival = React.useCallback((id, tab) => {
+  const enterFestival = React.useCallback((id, tab = undefined) => {
     const entry = (typeof FESTIVALS_REGISTRY !== "undefined" ? FESTIVALS_REGISTRY : [])
       .find(f => f && f.config && f.config.id === id);
     // Entitlement is re-read at ACTION time, not taken from the paint.
@@ -880,9 +876,9 @@ function GeneralLandingScreen({ state, setState }) {
   }, [moments, activeId, setState]);
 
   const saved = ordered.filter(f => savedIds.includes(f.config.id));
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const matches = (f) => (!term
-    || `${f.config.name} ${f.config.location || ""}`.toLowerCase().includes(term))
+    || billedNameMatches(`${f.config.name} ${f.config.location || ""}`, term))
     && (region === "all" || _festivalRegion(f) === region)
     && (month === "any" || _festivalMonthKey(f) === month);
   // Every registry entry appears EXACTLY ONCE in Browse, using the existing
@@ -960,8 +956,9 @@ function GeneralLandingScreen({ state, setState }) {
   };
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       <ScrollBody className="np lp" data-landing-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 calc(96px + env(safe-area-inset-bottom, 0px))", ...(typeof npSchemeVars === "function" ? npSchemeVars() : {}) }}>
+        <div className="np-clock" aria-hidden="true" />
         <div className="lp-sheet">
         <LandingNight>
         <header className="np-head lp-head">
@@ -1064,6 +1061,7 @@ function GeneralLandingScreen({ state, setState }) {
             )}
             <a href="https://plursky.com/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>
             <a href="https://plursky.com/terms" target="_blank" rel="noopener noreferrer">Terms</a>
+            <a href="https://plursky.com/photo-credits.html" target="_blank" rel="noopener noreferrer" data-photo-credits-link>Photo credits</a>
             <a href="mailto:hello@plursky.com">Contact</a>
           </nav>
           <span className="np-mono">Plursky · every festival, one look</span>
@@ -1071,7 +1069,7 @@ function GeneralLandingScreen({ state, setState }) {
         </footer>
         </div>
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 

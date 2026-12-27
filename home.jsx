@@ -727,6 +727,26 @@ function liveAcrossStages() {
 // Only on a REAL festival night (NOW.night): with NOW.day, a clock later
 // than a set's end marked it DONE a week before it played. Inside the night,
 // clock-of-day math is exact (toNightMin folds the small hours in).
+// Saved acts for tonight whose set times the festival has not published. The
+// plan and the plan card sort by clock, so without this they were dropped, and
+// a festival with no set times read "all done" the minute its doors opened.
+function savedUntimedTonight(savedIds) {
+  return NOW.night == null ? [] : activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !a.start && a.day === NOW.night);
+}
+// "6:00 PM" while tonight's music is still hours away, else null. The night's
+// window opens at 8 AM, so at noon the page would otherwise say it is on. Reads
+// tonight's first set, or, without set times, the hour the festival opens.
+function tonightStartsAt() {
+  const n = NOW.night;
+  if (n == null) return null;
+  const first = activeLineup().filter(a => a.day === n && a.start).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
+  const gates = new Date((FESTIVAL_CONFIG.startMs || 0) + (FESTIVAL_CONFIG.utcOffsetHours || 0) * 3600000).toISOString().slice(11, 16);
+  const t = first ? first.start : FESTIVAL_CONFIG.hours?.open || gates;
+  // Clock against clock: inside the running night both roll over at 8 AM, so an
+  // 11:25 AM first set is this morning, not tomorrow's (festivalNightDate).
+  return t && toNightMin(t) > toNightMin(NOW.time) ? fmt12(t) : null;
+}
+
 function buildTonightsPlan(state) {
   const night = NOW.night;
   if (night == null) return [];
@@ -864,12 +884,12 @@ function PostFestivalRecap({ state, setState }) {
                 return (
                   <button key={a.id} className={`duo-press${i ? " duo-hair" : ""}`}
                     onClick={() => setState({ ...state, tab: "home", artist: a.id })}
-                    aria-label={setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`}
+                    aria-label={setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : !a.start ? `${a.name}, set time not published` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`}
                     style={{ display: "flex", alignItems: "center", gap: 12, padding: "10px 0", minHeight: 44 }}>
                     <DuoAvatar name={a.name} size={40} />
                     <span style={{ flex: 1, minWidth: 0 }}>
                       <span className="duo-headline duo-name" style={{ display: "block" }}>{actDisplayName(a.name)}</span>
-                      <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 3 }}><span className="np-pair"><span>{stage.name.toUpperCase()}</span><span>{setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span></span></span>
+                      <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 3 }}><span className="np-pair">{(a.start || a.stage) && <span>{stage.name.toUpperCase()}</span>}<span>{setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : !a.start ? "SET TIME NOT PUBLISHED" : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span></span></span>
                     </span>
                   </button>
                 );
@@ -1669,7 +1689,7 @@ function HomeScreen({ state, setState }) {
       onClick: () => setSheet("headliners") },
     isLive && NOW.day > 1 && { id: "lastnight", label: "Last night", icon: icon("M3 12 A9 9 0 1 0 6 5.3 M3 4 V9 H8 M12 7 V12 L15 14"),
       onClick: () => setSheet("lastnight") },
-    isLive && NOW.day < 3 && { id: "upcoming", label: "Coming up", icon: icon("M4 6 H20 V20 H4 Z M4 10 H20 M8 3 V7 M16 3 V7"),
+    isLive && festivalDayNums().includes(NOW.day + 1) && { id: "upcoming", label: "Coming up", icon: icon("M4 6 H20 V20 H4 Z M4 10 H20 M8 3 V7 M16 3 V7"),
       onClick: () => setSheet("upcoming") },
     { id: "basics", label: "Basics", icon: icon("M12 3 A9 9 0 1 0 12 21 A9 9 0 1 0 12 3 M12 11 V16 M12 8 V8.5"),
       onClick: () => setFirstTimerOpen(true) },
@@ -1708,7 +1728,7 @@ function HomeScreen({ state, setState }) {
       sub: isPostFestival ? (savedIds.length ? `${savedIds.length} picked. See who you caught.` : "The artists you came for.") : savedIds.length ? `${savedIds.length} picked. Find more.` : "Find the artists you came for.",
       onClick: () => setState({ ...state, tab: "lineup" }) },
     { id: "night", title: ["Follow", "your night."], aria: isPostFestival ? "Follow your night: open your recap" : "Follow your night: open my night",
-      sub: isPostFestival ? "How your weekend went." : isLive ? "Now, next, and every stage." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
+      sub: isPostFestival ? "How your weekend went." : isLive && !tba ? "Now, next, and every stage." : isLive && savedIds.length ? "Who you saved for tonight." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
       onClick: () => isPostFestival ? setState({ ...state, tab: "recap" }) : setSheet("night") },
     { id: "playlist", title: ["Build your", "playlist."], aria: "Build your playlist: open Music",
       sub: "Take the music with you.", onClick: () => setState({ ...state, tab: "spotify" }) },
@@ -1716,16 +1736,20 @@ function HomeScreen({ state, setState }) {
       sub: "Keep your festival photos together.", onClick: () => setState({ ...state, tab: "memories" }) },
   ];
   const utilityLinks = essentials.map(({ id, label, sub, onClick, href }) => ({ id, label: label.toUpperCase(), sub: sub ? sub.toUpperCase() : null, onClick, href }));
+  const startsAt = isLive ? tonightStartsAt() : null;
   const claim = isLive
-    ? <NpClaim eyebrow={`${liveCount} LIVE NOW / NO SETS SAVED`} title="ONE SET. YOUR WHOLE NIGHT." body="Nothing saved yet. Pick an act that's on now, or the next one up." action="FIND A SET NOW" onAction={() => setState({ ...state, tab: "lineup" })} />
+    ? <NpClaim eyebrow={tba ? "SET TIMES NOT OUT YET / NO SETS SAVED" : startsAt ? `FIRST SET ${startsAt} / NO SETS SAVED` : `${liveCount} LIVE NOW / NO SETS SAVED`} title="ONE SET. YOUR WHOLE NIGHT."
+        body={tba ? "Nothing saved yet. Start with who's playing tonight. Set times land here if the festival publishes them." : startsAt ? "Nothing saved yet. Pick who you want to see tonight." : "Nothing saved yet. Pick an act that's on now, or the next one up."}
+        action={tba || startsAt ? "SEE TONIGHT'S LINEUP" : "FIND A SET NOW"} onAction={() => setState({ ...state, tab: "lineup" })} />
     : <NpClaim eyebrow={`NO SETS SAVED / ${bill} ON THE BILL`} title="ONE SET. YOUR WHOLE NIGHT."
         body={tba ? "No sets saved yet. Start with one artist. Set times land here when they're published." : "No sets saved yet. Start with one artist. Then make the festival yours."}
         action="FIND YOUR FIRST SET" onAction={() => setState({ ...state, tab: "lineup" })} />;
   const boardGap = { display: "flex", flexDirection: "column", gap: 24, padding: "24px 0" };
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       <ScrollBody ref={scrollRef} className="np" data-night-print style={{ padding: "calc(var(--top-pad, 0px) + 4px) 0 0", ...npSchemeVars() }} onTouchStart={handlePullStart} onTouchMove={handlePullMove}>
+      <div className="np-clock" aria-hidden="true" />
       {pullRefresh && (
         <div style={{ display: "flex", justifyContent: "center", padding: "12px 0" }}>
           <div style={{
@@ -1746,7 +1770,7 @@ function HomeScreen({ state, setState }) {
       {isPostFestival
         ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
         : isLive
-          ? <NpStrip status={duoNightLabel().toUpperCase()} fold="YOUR NIGHT IS ON" foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
+          ? <NpStrip status={duoNightLabel().toUpperCase()} fold={startsAt ? `STARTS ${startsAt}` : "YOUR NIGHT IS ON"} foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
           : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
 
       {isPostFestival && (
@@ -1782,6 +1806,8 @@ function HomeScreen({ state, setState }) {
         </>
       )}
 
+      {!isPostFestival && <NpGuide />}
+
       <NpJourney steps={steps} />
 
       {/* Recent memories: the rewatch loop's front door. Post-festival,
@@ -1797,6 +1823,7 @@ function HomeScreen({ state, setState }) {
       {/* This festival's past editions (historical.jsx), newest first.
           Read-only look-backs; nothing renders when there are none. */}
       {typeof PastEditionsSection === "function" && <div style={{ padding: "8px 0 32px" }} data-np-after><PastEditionsSection festivalId={FESTIVAL_CONFIG.id} /></div>}
+      <PhotoCreditLink style={{ paddingBottom: 24 }} />
       </div>
       </ScrollBody>
 
@@ -1829,7 +1856,7 @@ function HomeScreen({ state, setState }) {
         </FieldSheet>
       )}
       </div>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -1942,7 +1969,9 @@ function SavedByDay({ state, setState }) {
             const walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
             const win = attendWindow(a, undefined, state.saved);
             const tight = !!prev && walk != null && walk > 0 && (toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end)) < walk;
-            const conflict = prev && setsClash(prev, a, undefined, state.saved);
+            // Every earlier row, as buildTonightsPlan does: the row above can be
+            // this set's partner in a shared slot, or a set it does not overlap.
+            const conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
             const stage = STAGES.find(s => s.id === a.stage);
             const prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
             return (
@@ -1974,7 +2003,7 @@ function SavedByDay({ state, setState }) {
                     {stage && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{stage.name}</div>}
                     {win.partial && <div data-attend-window={a.id} style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{attendWindowLabel(a, win)}</div>}
                     {setTimesUnconfirmed(a) && <div data-set-time-status style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", color: "var(--text-2)" }}>{SET_TIMES_UNCONFIRMED}</div>}
-                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(prev.name)} · {fmt12(prev.start)} · {(STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"}</div>}
+                    {conflict && <div style={{ marginTop: 2, fontSize: 13, lineHeight: "18px", fontWeight: 600, color: "var(--warn)" }}>⚠ Clashes with {actDisplayName(conflict.name)} · {fmt12(conflict.start)} · {(STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"}</div>}
                   </div>
                 </button>
               </div>
@@ -2119,6 +2148,25 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
     .sort((x, y) => x.t - y.t)[0] || {}).a || null;
   const set = live || next;
   const open = (id) => setState({ ...state, artist: id });
+  const untimed = live ? [] : savedUntimedTonight(savedIds);
+  if (untimed.length && (!set || set.day !== NOW.night)) {
+    return (
+      <section style={{ padding: "0 20px" }}>
+        <div className="duo-card" data-duo-plan-untimed style={{ padding: 16 }}>
+          <DuoSect title="Your plan" right={<span className="duo-label duo-ink3">Tonight</span>} />
+          <p className="duo-body duo-ink2" style={{ margin: "10px 0 6px" }}>The festival hasn't published set times yet. You saved:</p>
+          {untimed.slice(0, 4).map((a, i) => (
+            <button key={a.id} className={`duo-press${i ? " duo-hair" : ""}`} onClick={() => open(a.id)}
+              style={{ display: "flex", alignItems: "center", gap: 12, padding: "8px 0", minHeight: 44 }}>
+              <DuoAvatar name={a.name} size={36} />
+              <span className="duo-headline duo-name" style={{ flex: 1, minWidth: 0 }}>{actDisplayName(a.name)}</span>
+            </button>
+          ))}
+          <button className="duo-btn pri" style={{ width: "100%", marginTop: 10 }} onClick={() => setState(s => ({ ...s, tab: "lineup" }))}>{untimed.length > 4 ? `See all ${untimed.length} in the lineup` : "Browse lineup"}</button>
+        </div>
+      </section>
+    );
+  }
   if (!set) {
     return (
       <section style={{ padding: "0 20px" }}>
@@ -2132,6 +2180,7 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
       </section>
     );
   }
+  const acts = setActs(set, savedIds), names = setActsLine(acts), full = acts.map(a => a.name).join(" + "); // two acts can share one set
   const stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   const { w: win, s: startMs, e: endMs } = winMs(set);
   const minsLeft = Math.max(0, Math.round((endMs - now) / 60000));
@@ -2159,12 +2208,12 @@ function DuoPlanCard({ state, setState, plan, onOpenNight }) {
       <div className="duo-card duo-lift" data-duo-plan style={{ padding: "14px 16px" }}>
         <DuoSect title={<button className="duo-press" onClick={onOpenNight} aria-label="Your plan, open my night" style={{ display: "inline-flex", alignItems: "center", gap: 6, width: "auto", minHeight: 32, color: "inherit", font: "inherit", letterSpacing: "inherit", textTransform: "inherit" }}>Your plan<svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>}
           right={live ? <DuoLive /> : <span className="duo-label duo-ink3">Next · {until}</span>} />
-        <button className="duo-press" onClick={() => open(set.id)} aria-label={`${set.name}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`}
+        <button className="duo-press" onClick={() => open(set.id)} aria-label={`${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`}
           style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: 14, marginTop: 12 }}>
           <span style={{ display: "flex", alignItems: "flex-start", gap: 12, minWidth: 0 }}>
-            <DuoAvatar name={set.name} size={52} ring="on" />
+            <DuoAvatar name={full} size={52} ring="on" />
             <span style={{ minWidth: 0, paddingTop: 3 }}>
-              <span className="duo-name" style={{ display: "block", fontWeight: 700, fontSize: 18, lineHeight: 1.222, fontFamily: "var(--f-ui)" }}>{actDisplayName(set.name)}</span>
+              <span className="duo-name" style={{ display: "block", fontWeight: 700, fontSize: 18, lineHeight: 1.222, fontFamily: "var(--f-ui)" }}>{names}</span>
               <span className="duo-data-s duo-ink3" style={{ display: "block", marginTop: 4 }}><span className="np-pair"><span>{stage.name.toUpperCase()}</span><span>{live ? `TO ${duoClock(win.end)}` : duoClock(win.start)}</span></span></span>
             </span>
           </span>
@@ -2202,7 +2251,9 @@ function duoStageNowNext() {
     const next = night == null ? null : lineup
       .filter(a => a.stage === stage.id && a.day === night && a.start && toNightMin(a.start) > nowMin && a !== on)
       .sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0] || null;
-    return { stage, on, next };
+    // A shared slot has a row per act; the board names everyone playing it.
+    const all = x => x ? [x, ...lineup.filter(a => sameSet(a, x))] : [];
+    return { stage, on, next, onAll: all(on), nextAll: all(next) };
   }).filter(r => r.on || r.next);
 }
 
@@ -2213,7 +2264,7 @@ function DuoStageBoard({ state, setState }) {
   // festival night. The board opens on the stages that carry one of your sets (filled
   // to three with stages that are live), and one row shows every stage in place.
   const [allStages, setAllStages] = React.useState(false);
-  const lead = new Set(rows.filter(r => (r.on && savedSet.has(r.on.id)) || (r.next && savedSet.has(r.next.id))).map(r => r.stage.id));
+  const lead = new Set(rows.filter(r => [...r.onAll, ...r.nextAll].some(a => savedSet.has(a.id))).map(r => r.stage.id));
   for (const r of rows) { if (lead.size >= 3) break; if (r.on) lead.add(r.stage.id); }
   for (const r of rows) { if (lead.size >= 3) break; lead.add(r.stage.id); }
   if (!rows.length) return null;
@@ -2221,7 +2272,7 @@ function DuoStageBoard({ state, setState }) {
   const shown = folded ? rows.filter(r => lead.has(r.stage.id)) : rows;
   const liveCount = rows.filter(r => r.on).length;
   const cell = (a, detail, spoken, tag) => a ? (
-    <button className="duo-press" onClick={() => setState({ ...state, artist: a.id })} aria-label={`${a.name}, ${spoken}`}
+    <button key={a.id} className="duo-press" onClick={() => setState({ ...state, artist: a.id })} aria-label={`${a.name}, ${spoken}`}
       style={{ display: "flex", alignItems: "flex-start", gap: 10, minWidth: 0, minHeight: 44 }}>
       <DuoAvatar name={a.name} size={36} ring={savedSet.has(a.id) ? "on" : ""} />
       <span style={{ minWidth: 0, paddingTop: 1 }}>
@@ -2230,6 +2281,9 @@ function DuoStageBoard({ state, setState }) {
       </span>
     </button>
   ) : <span className="duo-body-s duo-ink3" style={{ fontWeight: 400, paddingTop: 8 }}><span className="duo-sb-tag">{tag} · </span>Stage closed</span>;
+  const cells = (acts, detail, spoken, tag) => acts.length > 1
+    ? <div style={{ display: "grid", gap: 8, minWidth: 0, alignContent: "start" }}>{acts.map(a => cell(a, detail, spoken, tag))}</div>
+    : cell(acts[0], detail, spoken, tag);
   return (
     <section style={{ padding: "0 20px" }} data-duo-stages>
       <DuoSect title={folded ? `${shown.length} of ${rows.length} stages` : "Every stage"} right={<span className="duo-data-s duo-ink3">{liveCount} LIVE</span>} />
@@ -2237,12 +2291,12 @@ function DuoStageBoard({ state, setState }) {
         <div className="duo-sb-grid duo-sb-head" style={{ padding: "10px 16px 8px" }}>
           <DuoLive>Now</DuoLive><span className="duo-label duo-ink3">Next</span>
         </div>
-        {shown.map(({ stage, on, next }) => (
+        {shown.map(({ stage, on, next, onAll, nextAll }) => (
           <div key={stage.id} className="duo-hair" style={{ padding: "12px 16px 14px" }}>
             <div className="duo-ink2" style={{ font: "600 13px/1.23 var(--f-ui)" }}>{stage.name}</div>
             <div className="duo-sb-grid" style={{ marginTop: 10 }}>
-              {cell(on, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now")}
-              {cell(next, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")}
+              {cells(onAll, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now")}
+              {cells(nextAll, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")}
             </div>
           </div>
         ))}
@@ -2300,14 +2354,16 @@ function LiveAcrossStrip({ strip, state, setState }) {
       </div>
       <div className="no-scrollbar" style={{ display: "flex", gap: 7, overflowX: "auto", scrollbarWidth: "none", marginRight: -16, paddingRight: 16 }}>
         {strip.map(({ stage, artist, upcoming, minsUntil }) => {
-          const isSaved   = artist   && savedSet.has(artist.id);
-          const nextSaved = upcoming && savedSet.has(upcoming.id);
+          // A set two acts share names both, and opens the one you saved.
+          const acts = setActs(artist || upcoming, state.saved), lead = acts[0], names = acts.map(a => a.name).join(" + ");
+          const isSaved   = !!artist   && savedSet.has(lead.id);
+          const nextSaved = !!upcoming && savedSet.has(lead.id);
+          const nameWrap = acts.length > 1 ? { overflowWrap: "anywhere" } : { whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" };
           return (
             <button
               key={stage.id}
               onClick={() => {
-                if (artist)   return setState({ ...state, tab: "home", artist: artist.id });
-                if (upcoming) return setState({ ...state, tab: "home", artist: upcoming.id });
+                if (lead) return setState({ ...state, tab: "home", artist: lead.id });
                 setState({ ...state, tab: "map", focusStage: stage.id });
               }}
               style={{
@@ -2349,10 +2405,9 @@ function LiveAcrossStrip({ strip, state, setState }) {
                 <>
                   <div className="serif" style={{
                     fontSize: 14, lineHeight: 1.1, marginTop: 4,
-                    color: "var(--ink)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis",
+                    color: "var(--ink)", ...nameWrap,
                   }}>
-                    {artist.name}
+                    {names}
                   </div>
                   <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 2 }}>
                     {fmt12(artist.start)}–{fmt12(artist.end)}
@@ -2363,10 +2418,9 @@ function LiveAcrossStrip({ strip, state, setState }) {
                   <div style={{
                     fontSize: 10, lineHeight: 1.15, marginTop: 4,
                     color: nextSaved ? "var(--signal-ink)" : "var(--muted)",
-                    whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis",
-                    fontStyle: "italic",
+                    fontStyle: "italic", ...nameWrap,
                   }}>
-                    {upcoming.name}
+                    {names}
                   </div>
                   <div className="mono" style={{ fontSize: 8, letterSpacing: 1, color: "var(--muted)", marginTop: 2 }}>
                     IN {minsUntil}m · {fmt12(upcoming.start)}
@@ -2401,6 +2455,7 @@ function TonightsPlan({ plan, state, setState }) {
     : `${tightN} tight transition${tightN > 1 ? "s" : ""} · check leave-by times`;
   const [resolverOpen, setResolverOpen] = React.useState(false);
   const [splitPair, setSplitPair] = React.useState(null);
+  const untimed = savedUntimedTonight(savedInLineup(state.saved));
   return (
     <>
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between", marginBottom: 10 }}>
@@ -2410,9 +2465,9 @@ function TonightsPlan({ plan, state, setState }) {
 
       {plan.length === 0 ? (
         <div className="duo-well" style={{ padding: "20px 16px", textAlign: "center" }}>
-          <div className="duo-headline">No sets saved for tonight</div>
+          <div className="duo-headline">{untimed.length ? "Set times aren't out yet" : "No sets saved for tonight"}</div>
           <div className="duo-body-s duo-ink2" style={{ marginTop: 4, fontWeight: 400 }}>
-            Tap + on any set in the Lineup to add it.
+            {untimed.length ? `Saved for tonight: ${untimed.map(a => actDisplayName(a.name)).join(", ")}.` : "Tap + on any set in the Lineup to add it."}
           </div>
         </div>
       ) : (
@@ -2444,7 +2499,7 @@ function TonightsPlan({ plan, state, setState }) {
                 conflicts={conflicts}
                 onKeep={(keepId, dropId) => {
                   noteClashLoser(dropId);
-                  setState({ ...state, saved: state.saved.filter(id => id !== dropId) });
+                  setState(s => ({ ...s, saved: s.saved.filter(id => id !== dropId) }));
                   setResolverOpen(false);
                 }}
                 onKeepBoth={(pair) => acceptClash(pair[0], pair[1])}
@@ -2459,6 +2514,7 @@ function TonightsPlan({ plan, state, setState }) {
       {NOW.night != null && (
         <KeepAlertsRows acts={activeLineup(state.saved).filter(a => a.day === NOW.night)} saved={state.saved} style={{ margin: "10px 0 0" }} />
       )}
+      {plan.length > 0 && <PhotoCreditLink />}
     </>
   );
 }
@@ -2790,15 +2846,13 @@ function FriendLineupBanner({ state, setState }) {
   const dismiss = () => setState({ ...state, friendLineup: null, friendName: null });
 
   const addAll = () => {
-    const merged = [...new Set([...(state.saved || []), ...friendIds])];
-    setState({ ...state, saved: merged });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...friendIds])] }));
   };
   const addOverlap = () => {
     // Already-overlapping IDs are by definition already saved — meaningful only
     // when the friend has sets you don't yet. Falls back to addAll otherwise.
     if (!fresh.length) return;
-    const merged = [...new Set([...(state.saved || []), ...fresh])];
-    setState({ ...state, saved: merged });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...fresh])] }));
   };
 
   return (
@@ -3112,21 +3166,14 @@ function NpPoster({ countdown, stampText, fold, foldRight, status }) {
 // The festival's own photo across the poster, above the fold (Jake, Nov 13:
 // "design looks weak need photos"). Same ledger frame as the switcher card
 // (data/festival-art.js); a festival with no card keeps the type-only poster.
-// A licensed photo carries the shared PhotoCredit (author, licence deed,
-// changes) on the frame, the same line as everywhere else in the app.
+// Its photographer is named on photo-credits.html, not on the frame.
 function NpPhoto() {
   const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   const [failed, setFailed] = React.useState(false);
   if (!rec || !rec.card || !/^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) || failed) return null;
-  const credit = rec.author && rec.licenseId && rec.licenseUrl
-    ? { author: rec.author, sourceUrl: rec.sourcePage, license: rec.licenseId, licenseUrl: rec.licenseUrl, changes: rec.changes }
-    : null;
   return (
     <figure className="np-photo" data-np-photo>
       <img src={`./${rec.card}`} alt="" decoding="async" onError={() => setFailed(true)} />
-      {credit && typeof PhotoCredit === "function" && (
-        <figcaption className="np-photo-credit"><PhotoCredit credit={credit} style={{ color: "#fff" }} /></figcaption>
-      )}
     </figure>
   );
 }
@@ -3240,8 +3287,8 @@ function NpJourney({ steps }) {
   );
 }
 // Photos from this festival: the series' openly licensed gallery
-// (data/festival-gallery.js, Wikimedia Commons), each frame with the shared
-// PhotoCredit. Galleries are keyed by series, so every edition of a festival
+// (data/festival-gallery.js, Wikimedia Commons), each photographer named on
+// photo-credits.html. Galleries are keyed by series, so every edition of a festival
 // shares one. The files are not bundled into the app: on the web they come
 // from this origin, in the native app from plursky.com, and a frame that
 // cannot load (offline) drops out; with none left the section goes too.
@@ -3249,6 +3296,26 @@ function festivalGalleryFor(id) {
   const g = window.PLURSKY_FESTIVAL_GALLERY || {};
   const pics = g[String(id || "").replace(/-\d{4}$/, "")] || [];
   return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
+}
+// One picture for a festival series: a gallery photo, from `year` when its
+// Commons title names that year, else the festival's own card photo (never key
+// art or a logo). { src, year } or null; year is null when the title gives none.
+function festivalPhotoFor(series, year) {
+  // A year stands alone: the last digits of a Flickr id, or a camera's file
+  // number (DSC_2018), are not one. (No lookbehind: older iPhones can't parse it.)
+  const yearOf = p => {
+    const m = `${p.alt || ""} ${p.sourcePage}`.replace(/(?:DSC[FN]?|IMG|MG)[_ -]?\d+/gi, " ").match(/(?:^|\D)((?:19|20)\d\d)(?!\d)/);
+    const y = m ? +m[1] : 0;
+    return y >= 1990 && y <= new Date().getFullYear() ? y : null;
+  };
+  if (series === "edc-las-vegas") series = "edc-lv";   // the archive's name for it
+  const pics = festivalGalleryFor(series);
+  const pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
+  if (pick) return { src: festivalGallerySrc(pick.file), year: yearOf(pick) };
+  const art = window.PLURSKY_FESTIVAL_ART || {};
+  const id = Object.keys(art).filter(k => k.replace(/-\d{4}$/, "") === series && art[k].kind === "photo").sort().pop();
+  const rec = id && festivalArtFor(id);
+  return rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? { src: `./${rec.card}`, year: null } : null;
 }
 function festivalGallerySrc(file) {
   const own = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
@@ -3270,9 +3337,6 @@ function NpGallery() {
               <img src={festivalGallerySrc(p.file)} width={p.width} height={p.height} loading="lazy" decoding="async"
                 alt={p.alt || `${name} photo ${i + 1} of ${pics.length}`}
                 onError={() => setFailed(f => new Set(f).add(i))} />
-              {typeof PhotoCredit === "function" && (
-                <figcaption><PhotoCredit credit={{ author: p.author, sourceUrl: p.sourcePage, license: p.license, licenseUrl: p.licenseUrl, changes: p.changes }} style={{ overflowWrap: "anywhere", color: "inherit" }} /></figcaption>
-              )}
             </figure>
           </li>
         ))}
@@ -3289,6 +3353,72 @@ function _officialTicketsUrl() {
   return typeof u === "string" && /^https:\/\//.test(u) ? u : null;
 }
 
+// The insider's guide (data/insider-guides.json, the same recording as the
+// festival's /f/ page): about 80 seconds on who to see and where to stand.
+// Neither the list nor the audio is in the app bundle, so with no signal the
+// section is absent. It also goes when an act it names leaves the lineup.
+let _npGuides = null;
+function _npGuideBase() {
+  return typeof location !== "undefined" && /^https?:$/.test(location.protocol) ? "./" : "https://plursky.com/";
+}
+function _npLoadGuides() {
+  if (!_npGuides) _npGuides = fetch(_npGuideBase() + "data/insider-guides.json").then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
+    .catch(() => { _npGuides = null; return {}; });
+  return _npGuides;
+}
+const _npClock = s => `${Math.floor(s / 60)}:${String(Math.floor(s) % 60).padStart(2, "0")}`;
+function NpGuide() {
+  const id = FESTIVAL_CONFIG.id;
+  const [guide, setGuide] = React.useState(null);
+  const [on, setOn] = React.useState(false);
+  const [at, setAt] = React.useState(0);
+  const [failed, setFailed] = React.useState(false);
+  const [words, setWords] = React.useState(false);
+  const audio = React.useRef(null);
+  React.useEffect(() => {
+    let live = true;
+    _npLoadGuides().then(all => {
+      const g = Object.hasOwn(all, id) ? all[id] : null;
+      if (!live || !g || !(g.seconds > 0) || !Array.isArray(g.acts) || !Array.isArray(g.transcript)) return;
+      const names = new Set(activeLineup().map(a => a.name));
+      if (g.acts.every(a => names.has(a))) setGuide(g);
+    });
+    return () => { live = false; };
+  }, [id]);
+  if (!guide) return null;
+  const toggle = () => {
+    const el = audio.current;
+    if (!el) return;
+    setFailed(false);
+    if (el.paused) el.play().catch(err => { if (err?.name !== "AbortError") setFailed(true); });
+    else el.pause();
+  };
+  const name = String(FESTIVAL_CONFIG.name || "").replace(/\s+\d{4}$/, "");
+  return (
+    <section className="np-guide" data-np-guide={id} aria-labelledby="np-guide-h">
+      <div className="np-guide-card">
+        <h2 id="np-guide-h">The insider's guide</h2>
+        <p>Who to see at {name}, who to watch, and where to stand.</p>
+        <div className="np-guide-row">
+          <button type="button" className="np-guide-play" data-np-guide-play onClick={toggle} aria-label={on ? "Pause the insider's guide" : "Listen to the insider's guide"}>
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">{on ? <path d="M5 3h5v18H5zM14 3h5v18h-5z" /> : <path d="M6 3l15 9-15 9z" />}</svg>
+            <span>{on ? "Pause" : at > 0 && at < guide.seconds ? "Resume" : "Listen"}</span>
+          </button>
+          <span className="np-guide-time">{at > 0 ? `${_npClock(at)} / ` : ""}{_npClock(guide.seconds)}</span>
+          <button type="button" className="np-guide-words" aria-expanded={words} onClick={() => setWords(v => !v)}>{words ? "Hide the words" : "Read it"}</button>
+        </div>
+        <div className="np-guide-bar" aria-hidden="true"><i style={{ transform: `scaleX(${Math.min(1, at / guide.seconds)})` }} /></div>
+        {failed && <p role="alert">The guide could not play. Check your connection and try again.</p>}
+        {words && <div className="np-guide-text">{guide.transcript.map((p, i) => <p key={i}>{p}</p>)}</div>}
+        <p className="np-guide-note">Read by an AI voice.</p>
+        <audio ref={audio} preload="none" src={`${_npGuideBase()}audio/guides/${id}.mp3`}
+          onPlay={() => setOn(true)} onPause={() => setOn(false)} onEnded={() => { setOn(false); setAt(0); }}
+          onTimeUpdate={e => setAt(e.currentTarget.currentTime)} />
+      </div>
+    </section>
+  );
+}
+
 function NpUtility({ eyebrow, links }) {
   return (
     <section className="np-util" data-np-util aria-label={eyebrow}>
@@ -3296,7 +3426,7 @@ function NpUtility({ eyebrow, links }) {
       <div className="np-links" data-today-essentials>
         {links.map(l => (
           l.href ? (
-            <a key={l.id} className="np-link" data-np-link={l.id} href={l.href} target="_blank" rel="noopener noreferrer"
+            <a key={l.id} className="np-link" data-np-link={l.id} data-plk-ticket={l.id === "tickets" ? "official" : undefined} href={l.href} target="_blank" rel="noopener noreferrer"
               aria-label={`${l.sub ? `${l.label}, ${l.sub}` : l.label} (opens the festival's site)`}>
               <span>{l.label}{l.sub && <b>{l.sub}</b>}</span><span aria-hidden="true">↗</span>
             </a>

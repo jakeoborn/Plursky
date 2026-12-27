@@ -23,10 +23,9 @@
 // 28 -> 112px) and "200%" was really 2x-8x.
 //
 // The 200% pass DOUBLES every resolved font size. That is a proxy, not the
-// real thing: Plursky styles in px with no text-size-adjust, rem units or
-// Apple text styles, so iOS Dynamic Type does not currently scale the app's
-// text at all. Device evidence is still required; this gate keeps the layout
-// honest for the day the typography does scale. Renders the two
+// real thing: the app follows the iPhone's text size to 135% through
+// -webkit-text-size-adjust (test-text-size.mjs renders that); this gate keeps
+// the layout honest past it, for the accessibility sizes. Renders the two
 // flagship surfaces with every inline font-size DOUBLED (the app styles in px,
 // so browser font scaling is inert — this is the honest in-browser proxy for
 // iOS Dynamic Type at 200%), then measures clipping, pan and target size.

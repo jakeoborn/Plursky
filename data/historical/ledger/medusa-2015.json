@@ -1,24 +1,24 @@
 {
   "id": "medusa-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "dodmagazine.es",
-    "url": "https://www.dodmagazine.es/medusa-sunbeach-2015-cartel-por-dias/",
-    "title": "Medusa Sunbeach 2015 - Cartel por días",
-    "publisher": "DOD Magazine",
-    "published": "2015-08-05",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "a30a316c29a3c698b9eaf0d4c475a16b3d11dad9576616c4dc73dcdab6793711",
-    "bytes": 1602
+    "site": "piquitosfestivaleros.com",
+    "url": "https://piquitosfestivaleros.com/2015/08/13/arranca-el-medusasunbeach-festival/",
+    "title": "Arranca el MedusaSunBeach Festival",
+    "publisher": "PiquitosFestivaleros",
+    "published": "2015-08-13",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "693178dd0d7ff5d9b2480f107465f5ad96c3e3e911fefa3f9ef18779814a4594",
+    "bytes": 3766
   },
   "printed": {
     "days": {
-      "2": "Viernes",
-      "3": "Sábado"
+      "2": "Viernes 14 de agosto",
+      "3": "Sábado 15 de agosto"
     }
   },
   "datesFrom": {
@@ -30,18 +30,67 @@
     "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-sunbeach-festival-deja-impacto-tres-millones-euros-cullera-20150817172129.html",
     "published": "2015-08-17"
   },
-  "note": "DOD Magazine article a week before the festival printing the lineup by day for the indie, techno and EDM zones only; the Remember zone and the Thursday opening party are not listed, so the lineup is partial.",
+  "note": "The last set on each stage is printed \"cierre\" (until closing), so it has no end time. Misprints (Remenber, Mados, Karreterd, Uner&Tecnhasia, L’Elefant Terrible, Poggie Bear, 2Gem) are corrected in the saved text, from the same article’s lineup.",
   "emptyDays": [
     "2015-08-13"
   ],
+  "spellings": {
+    "Ismael Lora&Alex Cervera": "Ismael Lora & Alex Cervera"
+  },
+  "billedWithoutTime": {
+    "why": "The daily lineup bills Musicazul DJs on the Indie stage on Friday, but the timetable prints no slot for them.",
+    "sameAs": {
+      "Nudo Winsor": "Nudo Windsor",
+      "Los Planetas DJ Set": "Los Planetas Djs",
+      "CAfé & Cigarro DJs": "Café&Cigarro",
+      "L’enfant Terrible & Sideburn DJ": "L’Enfant Terrible",
+      "Sindrome Moscow": "Moscow",
+      "Eqbert": "Egbert Live",
+      "Matador": "Matador Live",
+      "Dimitri Vegas": "Dimitri Vegas & Like Mike",
+      "Brian Cross": "Brian Cross & Lara Taylor",
+      "Head Hunter": "HeadHunterz",
+      "Sandro Silva": "Sandro Silva",
+      "Tujanno": "Tujamo"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "dodmagazine.es",
+        "url": "https://www.dodmagazine.es/medusa-sunbeach-2015-cartel-por-dias/",
+        "title": "Medusa Sunbeach 2015 - Cartel por días",
+        "publisher": "DOD Magazine",
+        "published": "2015-08-05",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "partial",
+        "sha256": "a30a316c29a3c698b9eaf0d4c475a16b3d11dad9576616c4dc73dcdab6793711",
+        "bytes": 1602
+      },
+      "dates": "2015-08-13..2015-08-15",
+      "emptyDays": [
+        "2015-08-13"
+      ],
+      "sheetSha256": "b8b934197a78cd0f675c0506cc4d92161b19a7eaa8c4e8478275e21412382ddc"
+    },
+    "acts": [
+      {
+        "billing": "Musiczul DJs",
+        "day": 1
+      }
+    ]
+  },
   "verified": {
-    "billings": 60,
-    "inSourceText": true
+    "billings": 89,
+    "inSourceText": true,
+    "sets": 98
   },
   "stageOrder": [
-    "ZONA INDIE",
-    "ZONA TECHNO",
-    "ZONA EDM"
+    "Ron Barceló EDM área",
+    "Hawker Techno área",
+    "Indie área",
+    "Remember área",
+    "No set time found"
   ],
   "dropped": []
 }

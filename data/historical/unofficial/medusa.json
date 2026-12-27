@@ -19,7 +19,7 @@
     "year": 2015,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2015-08-14",
@@ -29,7 +29,24 @@
         "2015-08-15",
         "Saturday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The daily lineup bills Musicazul DJs on the Indie stage on Friday, but the timetable prints no slot for them.",
+      "sameAs": {
+        "Nudo Winsor": "Nudo Windsor",
+        "Los Planetas DJ Set": "Los Planetas Djs",
+        "CAfé & Cigarro DJs": "Café&Cigarro",
+        "L’enfant Terrible & Sideburn DJ": "L’Enfant Terrible",
+        "Sindrome Moscow": "Moscow",
+        "Eqbert": "Egbert Live",
+        "Matador": "Matador Live",
+        "Dimitri Vegas": "Dimitri Vegas & Like Mike",
+        "Brian Cross": "Brian Cross & Lara Taylor",
+        "Head Hunter": "HeadHunterz",
+        "Sandro Silva": "Sandro Silva",
+        "Tujanno": "Tujamo"
+      }
+    }
   },
   "medusa-2016": {
     "festivalId": "medusa",
@@ -253,7 +270,7 @@
     "year": 2026,
     "timezone": "Europe/Madrid",
     "rolloverHour": 8,
-    "method": "unofficial_lineup",
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2026-08-13",
@@ -271,6 +288,30 @@
         "2026-08-16",
         "Sunday"
       ]
-    ]
+    ],
+    "coverage": {
+      "asOf": "2026-12-26",
+      "missing": [
+        {
+          "stage": "Acts with no stage named",
+          "days": [
+            2,
+            3,
+            4
+          ],
+          "when": "the timetable lists 47 more acts with no stage or time"
+        }
+      ]
+    },
+    "billedWithoutTime": {
+      "why": "The timetable gives some acts the lineup billed no set time; they are kept from the lineup with no time.",
+      "sameAs": {
+        "Relajita": "Relajadita"
+      }
+    },
+    "billingSpellings": {
+      "Olivier Heldens": "Oliver Heldens"
+    },
+    "billingSpellingsWhy": "The timetable's misspelling of an act its own lineup bills."
   }
 }

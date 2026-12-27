@@ -12,6 +12,9 @@ var _SL_TTL = 24 * 3600000;
 function _slUpstreamNoResult(body) {
   return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
 }
+function _slUpstreamSetlists(body) {
+  return !!body && typeof body === "object" && body.type === "setlists" && Array.isArray(body.setlist);
+}
 async function fetchSetlists(artistName) {
   artistName = _lookupName(artistName);
   var cacheKey = `setlist_${artistName.toLowerCase().replace(/\W+/g, "_")}_v4`;
@@ -51,8 +54,14 @@ async function fetchSetlists(artistName) {
       _e._retry = true;
       throw _e;
     }
-    var json = await res.json();
-    var all = json.setlist || [];
+    var json = null;
+    try {
+      json = await res.json();
+    } catch {}
+    if (!_slUpstreamSetlists(json)) throw Object.assign(new Error("shape"), {
+      _retry: true
+    });
+    var all = json.setlist;
     var withSongs = all.filter(s => (s.sets?.set || []).some(set => (set.song || []).length > 0));
     var venueOnly = all.filter(s => !(s.sets?.set || []).some(set => (set.song || []).length > 0));
     var lists = [...withSongs.slice(0, 3), ...venueOnly.slice(0, Math.max(0, 5 - withSongs.length))].slice(0, 5);
@@ -176,9 +185,17 @@ async function fetchYouTubeSet(artistName) {
   }
 }
 var _MC_TTL = 24 * 3600000;
+var _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ø/g, "o").replace(/\$/g, "s").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+function _mixNames(item, artistName) {
+  var n = _mixWords(artistName),
+    user = item && item.user || {};
+  if (!n.trim()) return false;
+  var joined = t => _mixWords(t).replace(/ /g, "");
+  return _mixWords(item && item.name).includes(n) || _mixWords(user.name).includes(n) || joined(user.name) === joined(artistName) || joined(user.username) === joined(artistName);
+}
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
-  var cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v2`;
+  var cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
   try {
     var c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _MC_TTL) return c.data;
@@ -193,7 +210,8 @@ async function fetchMixcloud(artistName) {
     var _brand = (FESTIVAL_CONFIG.brand || "").toLowerCase();
     var _loc = (FESTIVAL_CONFIG.locationShort || "").toLowerCase();
     var items = await fetchItems(`${artistName} ${FESTIVAL_CONFIG.brand || "festival"}`);
-    if (!items.length) items = await fetchItems(artistName);
+    items = items.filter(it => _mixNames(it, artistName));
+    if (!items.length) items = (await fetchItems(artistName)).filter(it => _mixNames(it, artistName));
     if (!items.length) return [];
     var an = artistName.toLowerCase();
     var now = Date.now();
@@ -521,7 +539,7 @@ function SpiderWeb({
   })(), nodes.map((n, i) => {
     var r = n.edcArtist ? 21 : 14;
     var labelY = n.y + r + 13;
-    var dayLabel = n.edcArtist ? ["FRI", "SAT", "SUN"][n.edcArtist.day - 1] : null;
+    var dayLabel = n.edcArtist ? DAYS.find(d => d.n === n.edcArtist.day)?.label : null;
     return React.createElement("g", {
       key: `n${i}`,
       onClick: () => n.edcArtist && onSelectArtist(n.edcArtist.id),
@@ -585,7 +603,7 @@ function ShareArtistButton({
         url
       }).catch(() => {});
     } else {
-      navigator.clipboard.writeText(url).then(() => {
+      navigator.clipboard?.writeText(url).then(() => {
         setCopied(true);
         setTimeout(() => setCopied(false), 1800);
       }).catch(() => {});
@@ -594,6 +612,7 @@ function ShareArtistButton({
   return React.createElement("button", {
     onClick: handleShare,
     "aria-label": copied ? "Link copied" : "Share artist",
+    className: "hit",
     style: {
       width: 32,
       height: 32,
@@ -1272,12 +1291,82 @@ function SpotifyArtistPlayer({
     }
   }, "SPOTIFY")));
 }
+function announcedDay(a, days = DAYS) {
+  if (a?.day == null) return null;
+  var d = days.find(x => x.n === a.day) || {
+    n: a.day,
+    label: `DAY ${a.day}`
+  };
+  return /^tba$/i.test(String(d.label).trim()) ? null : d;
+}
+function _ArtistSectionChips({
+  sections,
+  artistId
+}) {
+  var [activeChip, setActiveChip] = React.useState(sections[0].id);
+  React.useEffect(() => {
+    if (!window.IntersectionObserver) return;
+    var obs = new IntersectionObserver(entries => {
+      for (var e of entries) {
+        if (e.isIntersecting) {
+          setActiveChip(e.target.id);
+          break;
+        }
+      }
+    }, {
+      rootMargin: "-40% 0px -50% 0px",
+      threshold: 0
+    });
+    sections.forEach(s => {
+      var el = document.getElementById(s.id);
+      if (el) obs.observe(el);
+    });
+    return () => obs.disconnect();
+  }, [artistId]);
+  return React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 8,
+      overflowX: "auto",
+      overflowY: "hidden",
+      marginBottom: 8,
+      marginLeft: -20,
+      marginRight: -20,
+      paddingLeft: 20,
+      paddingRight: 20,
+      scrollbarWidth: "none"
+    }
+  }, sections.map(c => {
+    var on = activeChip === c.id;
+    return React.createElement("button", {
+      key: c.id,
+      className: "duo-chip",
+      "aria-pressed": on,
+      onClick: () => {
+        document.getElementById(c.id)?.scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      }
+    }, React.createElement("span", null, c.label));
+  }));
+}
 function ArtistScreen({
   state,
   setState
 }) {
   var a = ARTISTS.find(ar => ar.id === state.artist);
-  if (!a) return null;
+  return a ? React.createElement(_ArtistScreenBody, {
+    a: a,
+    state: state,
+    setState: setState
+  }) : null;
+}
+function _ArtistScreenBody({
+  a,
+  state,
+  setState
+}) {
   var stage = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
   var b2bParts = _b2bParts(a.name);
   var isB2B = b2bParts.length > 1;
@@ -1304,7 +1393,13 @@ function ArtistScreen({
   var handleNote = text => {
     setNote(text);
     var notes = _getArtistNotes();
-    if (text.trim()) notes[a.id] = text;else delete notes[a.id];
+    if (text.trim()) {
+      notes[a.id] = text;
+      window.sbMarkSaved?.("note:" + a.id);
+    } else {
+      delete notes[a.id];
+      window.sbMarkRemoved?.("note:" + a.id);
+    }
     try {
       localStorage.setItem(ARTIST_NOTES_KEY, JSON.stringify(notes));
     } catch {}
@@ -1327,6 +1422,20 @@ function ArtistScreen({
   var [mcTracks, setMcTracks] = React.useState(undefined);
   var [mcPlaying, setMcPlaying] = React.useState(null);
   var heroPhoto = heroPhotoMachine.url;
+  var heroBgRef = React.useRef(null);
+  var [heroAspect, setHeroAspect] = React.useState(0);
+  React.useLayoutEffect(() => {
+    var el = heroBgRef.current;
+    if (!el || !heroCacheRec?.face) return;
+    var read = () => {
+      if (el.offsetHeight) setHeroAspect(Math.round(el.offsetWidth / el.offsetHeight * 100) / 100);
+    };
+    read();
+    if (typeof ResizeObserver === "undefined") return;
+    var ro = new ResizeObserver(read);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [heroCacheRec, heroPhoto]);
   var heroSource = heroPhoto ? heroPhotoMachine.source : null;
   var [slError, setSlError] = React.useState(false);
   var [ytError, setYtError] = React.useState(false);
@@ -1425,14 +1534,14 @@ function ArtistScreen({
         if (!heroCacheRec) heroPhotoMachine.noLookup();
         return;
       }
-      fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(lookupName)}&type=artist&limit=10`, {
+      fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
         headers: {
           Authorization: "Bearer " + token
         },
         signal: ctrl.signal
       }).then(r => r.ok ? r.json() : null).then(async d => {
         var items = d?.artists?.items || [];
-        var match = (typeof _spotifyExactArtist === "function" ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, activeName) : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
+        var match = (typeof _spotifyExactArtist === "function" ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName)) : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
         if (!match) {
           if (!heroCacheRec) heroPhotoMachine.report(null);
           return;
@@ -1658,7 +1767,7 @@ function ArtistScreen({
   }, React.createElement("span", {
     "data-artist-day-pill": true,
     "data-artist-hero-label": "day"
-  }, [a.day != null && !a.provisional ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · "))), React.createElement(ShareArtistButton, {
+  }, [announcedDay(a) ? `DAY ${a.day}` : "DAY TBA", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : a.start ? fmt12(a.start) : null].filter(Boolean).join(" · "))), React.createElement(ShareArtistButton, {
     artist: a,
     backed: backed
   })));
@@ -1710,13 +1819,13 @@ function ArtistScreen({
     "data-artist-hero-name": true,
     "data-artist-hero-label": "name",
     style: {
-      fontSize: isB2B ? 32 : 40,
+      fontSize: a.name.length > 40 ? 30 : isB2B ? 34 : a.name.length > 24 ? 40 : 52,
       fontWeight: 600,
-      lineHeight: 1.05,
+      lineHeight: 1,
       letterSpacing: "-0.05em"
     }
   }, a.name));
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)",
     scope: "artist"
   }, React.createElement(ScrollBody, {
@@ -1774,20 +1883,26 @@ function ArtistScreen({
     "data-artist-hero": heroPhoto ? "photo" : "gradient",
     "data-photo-status": heroPhotoMachine.status,
     style: {
-      height: 300,
+      minHeight: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300,
       position: "relative",
+      boxSizing: "border-box",
+      paddingTop: 84,
+      display: "flex",
+      flexDirection: "column",
+      justifyContent: "flex-end",
       overflow: "hidden",
       color: "var(--ink)"
     }
   }, React.createElement("div", {
+    ref: heroBgRef,
     style: {
       position: "absolute",
       inset: 0,
       top: -30,
       backgroundColor: "var(--media-ground)",
-      backgroundImage: heroPhoto ? `url(${heroPhoto})` : `linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
+      backgroundImage: heroPhoto ? `url(${heroPhoto})` : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
       backgroundSize: "cover",
-      backgroundPosition: "center 20%",
+      backgroundPosition: heroPhoto ? artistHeroPosition(heroCacheRec, heroAspect) || "center 20%" : "82% 60%",
       transform: `translateY(${heroParallax}px)`,
       willChange: "transform"
     }
@@ -1795,27 +1910,7 @@ function ArtistScreen({
     genre: a.genre,
     stageColor: "var(--signal)",
     tier: a.tier
-  }), !heroPhoto && React.createElement("div", {
-    style: {
-      position: "absolute",
-      inset: 0,
-      overflow: "hidden",
-      pointerEvents: "none",
-      zIndex: 1
-    }
-  }, React.createElement("div", {
-    style: {
-      position: "absolute",
-      top: "30%",
-      left: "50%",
-      transform: "translate(-50%, -50%)",
-      width: 180,
-      height: 180,
-      borderRadius: "50%",
-      background: `radial-gradient(circle, rgba(var(--signal-rgb),0.19), transparent 70%)`,
-      animation: "vfx-pulse 4s ease-in-out infinite"
-    }
-  })), a.tier === 3 && heroPhoto && React.createElement(PyroStarburst, {
+  }), a.tier === 3 && heroPhoto && React.createElement(PyroStarburst, {
     color: "var(--signal)"
   }), React.createElement("div", {
     style: {
@@ -1826,20 +1921,12 @@ function ArtistScreen({
     }
   }), heroControls(true), React.createElement("div", {
     style: {
-      position: "absolute",
-      bottom: 16,
-      left: 18,
-      right: 18,
+      position: "relative",
+      padding: "0 18px 16px",
+      minWidth: 0,
       zIndex: 3
     }
-  }, heroNameInner(true))), heroCacheRec && artistPhotoCredit(heroCacheRec) && React.createElement(PhotoCredit, {
-    "data-artist-photo-credit": "1",
-    style: {
-      padding: "8px 18px 0",
-      whiteSpace: "nowrap"
-    },
-    credit: artistPhotoCredit(heroCacheRec)
-  }), isB2B && React.createElement("div", {
+  }, heroNameInner(true))), isB2B && React.createElement("div", {
     style: {
       display: "flex",
       background: "var(--paper-2)",
@@ -1866,17 +1953,11 @@ function ArtistScreen({
     style: {
       padding: "18px 20px 24px"
     }
-  }, typeof ArtistCareer === "function" && React.createElement(ArtistCareer, {
-    part: "arc",
-    festivalId: FESTIVAL_CONFIG.id,
-    artistId: a.id,
-    name: activeName,
-    setState: setState
-  }), (() => {
+  }, (() => {
     var live = typeof isSetLive === "function" && isSetLive(a);
-    var dayLabel = a.day == null || a.provisional ? null : (DAYS.find(d => d.n === a.day) || {
-      label: `DAY ${a.day}`
-    }).label;
+    var day = announcedDay(a);
+    var dayLabel = day && day.label;
+    var dayName = day && (FESTIVAL_CONFIG.dayDates?.[a.day]?.name || day.label);
     var minsLeft = null,
       pct = 0;
     if (live && a.start && a.end && typeof festivalNightDate === "function") {
@@ -1893,7 +1974,7 @@ function ArtistScreen({
       ...x
     })))(n);
     var placed = !!stage.id;
-    var noDay = a.day == null || !!a.provisional;
+    var noDay = !day;
     var missing = noDay || !a.start ? noDay ? placed ? "DAY + SET TIME NOT PUBLISHED" : "DAY, STAGE + SET TIME NOT PUBLISHED" : setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : placed ? "SET TIME NOT PUBLISHED" : "STAGE + SET TIME NOT PUBLISHED" : placed ? null : "STAGE NOT PUBLISHED";
     return React.createElement("div", {
       "data-artist-set-card": true,
@@ -1915,7 +1996,7 @@ function ArtistScreen({
       style: {
         whiteSpace: "nowrap"
       }
-    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel ? React.createElement("span", {
+    }, React.createElement(DuoLive, null, `Live now${dayLabel ? ` · ${dayLabel}` : ""}`)) : dayLabel && placed ? React.createElement("span", {
       className: "duo-label duo-ink3"
     }, dayLabel) : null, minsLeft != null && React.createElement("span", {
       className: "duo-data-s duo-ink3",
@@ -1927,9 +2008,9 @@ function ArtistScreen({
       style: {
         marginTop: live || dayLabel ? 8 : 0
       }
-    }, stage.name) : !dayLabel && !live && React.createElement("div", {
+    }, stage.name) : !live && React.createElement("div", {
       className: "duo-headline"
-    }, "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
+    }, dayName || "Not on the schedule yet"), a.day != null && a.start && React.createElement("div", {
       className: "duo-clock",
       style: {
         fontSize: "clamp(22px, calc(22px + (100vw - 320px) * 0.0857), 28px)",
@@ -1992,7 +2073,9 @@ function ArtistScreen({
     var night = pool.filter(x => x.stage === a.stage && x.day === a.day && x.start && sameWk(x)).sort((x, y) => toNightMin(x.start) - toNightMin(y.start));
     var i = night.findIndex(x => x.id === a.id);
     if (i < 0 || night.length < 2) return null;
-    var rows = [night[i - 1] && [night[i - 1], "Before"], [a, "This set"], night[i + 1] && [night[i + 1], "After"]].filter(Boolean);
+    var slot = x => x ? night.filter(y => y.id === x.id || sameSet(y, x)) : [];
+    var mine = slot(a);
+    var rows = [...slot(night.slice(0, i).reverse().find(x => !mine.includes(x))).map(x => [x, "Before"]), [a, "This set"], ...mine.filter(x => x.id !== a.id).map(x => [x, "Same set"]), ...slot(night.slice(i + 1).find(x => !mine.includes(x))).map(x => [x, "After"])];
     var open = id => (window._pushNav || (x => setState({
       ...state,
       ...x
@@ -2063,6 +2146,12 @@ function ArtistScreen({
       }, fmt12(x.start)));
     }));
   })(), typeof ArtistCareer === "function" && React.createElement(ArtistCareer, {
+    part: "arc",
+    festivalId: FESTIVAL_CONFIG.id,
+    artistId: a.id,
+    name: activeName,
+    setState: setState
+  }), typeof ArtistCareer === "function" && React.createElement(ArtistCareer, {
     part: "detail",
     festivalId: FESTIVAL_CONFIG.id,
     artistId: a.id,
@@ -2131,53 +2220,10 @@ function ArtistScreen({
       id: "artist-section-upcoming",
       label: "Upcoming"
     }].filter(s => s.id !== "artist-section-setlists" || !nameLookupHeld(lookupName)).filter(s => s.id !== "artist-section-upcoming" || TICKETMASTER_KEY && !(Array.isArray(tmEvents) && tmEvents.length === 0));
-    var [activeChip, setActiveChip] = React.useState(sections[0].id);
-    React.useEffect(() => {
-      if (!window.IntersectionObserver) return;
-      var obs = new IntersectionObserver(entries => {
-        for (var e of entries) {
-          if (e.isIntersecting) {
-            setActiveChip(e.target.id);
-            break;
-          }
-        }
-      }, {
-        rootMargin: "-40% 0px -50% 0px",
-        threshold: 0
-      });
-      sections.forEach(s => {
-        var el = document.getElementById(s.id);
-        if (el) obs.observe(el);
-      });
-      return () => obs.disconnect();
-    }, [a.id]);
-    return React.createElement("div", {
-      style: {
-        display: "flex",
-        gap: 8,
-        overflowX: "auto",
-        overflowY: "hidden",
-        marginBottom: 8,
-        marginLeft: -20,
-        marginRight: -20,
-        paddingLeft: 20,
-        paddingRight: 20,
-        scrollbarWidth: "none"
-      }
-    }, sections.map(c => {
-      var on = activeChip === c.id;
-      return React.createElement("button", {
-        key: c.id,
-        className: "duo-chip",
-        "aria-pressed": on,
-        onClick: () => {
-          document.getElementById(c.id)?.scrollIntoView({
-            behavior: "smooth",
-            block: "start"
-          });
-        }
-      }, React.createElement("span", null, c.label));
-    }));
+    return React.createElement(_ArtistSectionChips, {
+      sections: sections,
+      artistId: a.id
+    });
   })(), React.createElement("div", {
     id: "artist-section-bio",
     className: "serif",
@@ -2324,7 +2370,7 @@ function ArtistScreen({
         fontWeight: 700,
         color: "var(--signal-ink)"
       }
-    }, "WHAT THEY PLAYED AT ", (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.brand || "EDC").toUpperCase())), React.createElement("span", {
+    }, "WHAT THEY PLAYED AT ", (FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name).toUpperCase())), React.createElement("span", {
       className: "mono",
       style: {
         fontSize: 8,
@@ -3300,6 +3346,7 @@ function ArtistScreen({
   }, ev.location, ev.time ? ` · ${typeof fmt12 === "function" ? fmt12(ev.time.slice(0, 5)) : ev.time.slice(0, 5)}` : "")), ev.url && React.createElement("a", {
     href: tmAffiliateUrl(ev.url, "artist_shows"),
     target: "_blank",
+    "data-plk-ticket": "ticketmaster",
     rel: tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer",
     style: {
       flexShrink: 0,
@@ -3410,6 +3457,7 @@ function ArtistScreen({
         setSlError(true);
       });
     },
+    className: "hit",
     style: {
       minHeight: 32,
       padding: "0 12px",
@@ -3699,7 +3747,9 @@ function ArtistScreen({
       borderRadius: 2,
       transition: "height 0.12s ease, background 0.3s"
     }
-  })))))), React.createElement("div", {
+  })))), React.createElement(PhotoCreditLink, {
+    artist: activeName
+  }))), React.createElement("div", {
     style: {
       flexShrink: 0,
       padding: "12px 20px calc(10px + env(safe-area-inset-bottom)) 20px",

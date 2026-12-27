@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
-<title>Bumbershoot 2013 Lineup · Plursky</title>
-<meta name="description" content="Bumbershoot 2013 lineup: 99 acts at Seattle Center, Aug 31 – Sep 2, 2013, with Kendrick Lamar, Dannic and BASSNECTAR.">
+<title>Bumbershoot 2013 Set Times &amp; Lineup · Plursky</title>
+<meta name="description" content="Bumbershoot 2013 set times: 102 sets on 6 stages at Seattle Center, Aug 31 – Sep 2, 2013. Every day and stage, with Dannic, GTA and BASSNECTAR.">
 <link rel="canonical" href="https://plursky.com/past/bumbershoot-2013/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="Bumbershoot 2013 Lineup · Plursky">
-<meta property="og:description" content="Bumbershoot 2013 lineup: 99 acts at Seattle Center, Aug 31 – Sep 2, 2013, with Kendrick Lamar, Dannic and BASSNECTAR.">
+<meta property="og:title" content="Bumbershoot 2013 Set Times &amp; Lineup · Plursky">
+<meta property="og:description" content="Bumbershoot 2013 set times: 102 sets on 6 stages at Seattle Center, Aug 31 – Sep 2, 2013. Every day and stage, with Dannic, GTA and BASSNECTAR.">
 <meta property="og:url" content="https://plursky.com/past/bumbershoot-2013/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,41 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>
+  ul.ups { list-style:none; margin:0; padding:0; } ul.ups li { padding:10px 0; border-bottom:1px solid var(--line); } ul.ups li > a, ul.ups li { font-size:17px; font-weight:600; } ul.ups .note { display:grid; grid-template-columns:3.6em minmax(0,1fr); margin:0; font-size:14px; font-weight:400; } ul.ups b { font-variant-numeric:tabular-nums; } ul.ups .hot, a.up { color:var(--flare); } a.up { display:block; width:max-content; font-size:12px; }
+</style>
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +106,7 @@
     "@type": "MusicEvent",
     "name": "Bumbershoot 2013",
     "url": "https://plursky.com/past/bumbershoot-2013/",
+    "description": "Bumbershoot 2013 set times: 102 sets on 6 stages at Seattle Center, Aug 31 – Sep 2, 2013. Every day and stage, with Dannic, GTA and BASSNECTAR.",
     "startDate": "2013-08-31",
     "endDate": "2013-09-02",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -96,7 +125,11 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Kendrick Lamar"
+        "name": "GTA"
+      },
+      {
+        "@type": "PerformingGroup",
+        "name": "!!! (Chk Chk Chk)"
       },
       {
         "@type": "PerformingGroup",
@@ -112,7 +145,7 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Ayron Jones & The Way"
+        "name": "Ayron Jones & the Way"
       },
       {
         "@type": "PerformingGroup",
@@ -172,7 +205,7 @@
       },
       {
         "@type": "PerformingGroup",
-        "name": "Death Cab for Cutie plays Transatlanticism"
+        "name": "Death Cab for Cutie"
       },
       {
         "@type": "PerformingGroup",
@@ -181,10 +214,6 @@
       {
         "@type": "PerformingGroup",
         "name": "Delta Rae"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "Diamond Rings"
       }
     ]
   }
@@ -199,35 +228,326 @@
   <span class="stamp">Past edition</span>
   <h1>Bumbershoot 2013</h1>
   <p class="meta">Aug 31 – Sep 2, 2013 · Seattle Center</p>
-  <p class="intro">Bumbershoot 2013 lineup: 99 acts at Seattle Center, Aug 31 – Sep 2, 2013. The lineup is from jambase.com. Set times were not verified for this edition.</p>
+  <p class="intro">Bumbershoot 2013 set times and lineup: 102 sets on 6 stages at Seattle Center, Aug 31 – Sep 2, 2013, with <a href="/artists/dannic/">Dannic</a>, GTA and <a href="/artists/bassnectar/">BASSNECTAR</a>.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=bumbershoot-2013">Open Bumbershoot 2013 in Plursky</a><a class="btn ghost" href="/f/bumbershoot-2027/">Bumbershoot 2027</a></div>
 </div></div>
 <div class="wrap">
+  <section aria-labelledby="sched-h">
+    <h2 id="sched-h">Bumbershoot 2013 set times</h2>
+    <p class="note">102 sets on 6 stages. All times local (Los Angeles time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
+    <h3 id="day-1">Saturday, August 31</h3>
+    <span class="n">36 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>KeyArena</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-08-31T14:45">14:45 – 15:30</time><span><a href="/artists/joey-bada/">Joey Bada$$</a></span></li>
+      <li><time datetime="2013-08-31T16:00">16:00 – 17:15</time><span><a href="/artists/kendrick-lamar/">Kendrick Lamar</a><span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2013-08-31T20:30">20:30 – 21:15</time><span>Jason Bonham’s Led Zeppelin Experience</span></li>
+      <li><time datetime="2013-08-31T21:45">21:45 – 23:15</time><span><a href="/artists/heart/">Heart</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Mural Amphitheatre</h4>
+    <span class="n">8 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-08-31T12:00">12:00 – 12:30</time><span>Matt Jorgensen +451</span></li>
+      <li><time datetime="2013-08-31T12:30">12:30 – 13:00</time><span>Human Spirit</span></li>
+      <li><time datetime="2013-08-31T13:10">13:10 – 14:00</time><span>Ernie Watts with New Stories</span></li>
+      <li><time datetime="2013-08-31T14:45">14:45 – 16:00</time><span>Robert Glasper Experiment</span></li>
+      <li><time datetime="2013-08-31T16:45">16:45 – 17:45</time><span><a href="/artists/zz-ward/">ZZ Ward</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2013-08-31T18:30">18:30 – 19:15</time><span>Total Experience Gospel Choir</span></li>
+      <li><time datetime="2013-08-31T20:00">20:00 – 21:00</time><span><a href="/artists/charles-bradley-and-his-extraordinaires/">Charles Bradley and His Extraordinaires</a></span></li>
+      <li><time datetime="2013-08-31T21:45">21:45 – 23:00</time><span>Maceo Parker</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Fisher Green</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-08-31T11:45">11:45 – 12:30</time><span><a href="/artists/the-flavr-blue/">The Flavr Blue</a><span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2013-08-31T13:15">13:15 – 14:00</time><span><a href="/artists/nacho-picasso/">Nacho Picasso</a><span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2013-08-31T14:45">14:45 – 15:45</time><span>Diamond Rings</span></li>
+      <li><time datetime="2013-08-31T16:30">16:30 – 17:30</time><span><a href="/artists/icona-pop/">Icona Pop</a></span></li>
+      <li><time datetime="2013-08-31T18:15">18:15 – 19:15</time><span><a href="/artists/chk-chk-chk/">!!! (Chk Chk Chk)</a></span></li>
+      <li><time datetime="2013-08-31T20:00">20:00 – 21:00</time><span><a href="/artists/gary-numan/">Gary Numan</a></span></li>
+      <li><time datetime="2013-08-31T22:00">22:00 – 23:15</time><span><a href="/artists/crystal-castles/">Crystal Castles</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Fountain Lawn</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-08-31T12:30">12:30 – 13:15</time><span><a href="/artists/dave-b/">Dave B</a><span class="also">Also here 2015, 2023</span></span></li>
+      <li><time datetime="2013-08-31T14:00">14:00 – 14:45</time><span><a href="/artists/grynch/">Grynch</a><span class="also">Also here 2010, 2018, 2024</span></span></li>
+      <li><time datetime="2013-08-31T15:30">15:30 – 16:30</time><span><a href="/artists/thao-and-the-get-down-stay-down/">Thao &amp; the Get Down Stay Down</a></span></li>
+      <li><time datetime="2013-08-31T17:15">17:15 – 18:15</time><span><a href="/artists/the-physics/">The Physics</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2013-08-31T19:00">19:00 – 20:00</time><span><a href="/artists/watsky/">Watsky</a><span class="also">Also here 2017</span></span></li>
+      <li><time datetime="2013-08-31T21:00">21:00 – 22:00</time><span><a href="/artists/washed-out/">Washed Out</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Next 50 Plaza</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-08-31T14:00">14:00 – 15:00</time><span>Down North</span></li>
+      <li><time datetime="2013-08-31T15:30">15:30 – 16:30</time><span>Davidson Hart Kingsbery</span></li>
+      <li><time datetime="2013-08-31T17:00">17:00 – 18:00</time><span>Gus + Scout</span></li>
+      <li><time datetime="2013-08-31T18:30">18:30 – 19:30</time><span><a href="/artists/lake-street-dive/">Lake Street Dive</a></span></li>
+      <li><time datetime="2013-08-31T20:00">20:00 – 21:00</time><span><a href="/artists/kris-orlowski/">Kris Orlowski</a><span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2013-08-31T21:30">21:30 – 22:30</time><span><a href="/artists/sallie-ford-and-the-sound-outside/">Sallie Ford &amp; The Sound Outside</a><span class="also">Also here 2011</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Sky Church</h4>
+    <span class="n">5 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-08-31T19:00">19:00 – 20:00</time><span>Tyler Brown</span></li>
+      <li><time datetime="2013-08-31T20:00">20:00 – 21:00</time><span><a href="/artists/sean-majors/">Sean Majors</a></span></li>
+      <li><time datetime="2013-08-31T21:00">21:00 – 22:00</time><span><a href="/artists/hyperfunk/">Hyperfunk</a></span></li>
+      <li><time datetime="2013-08-31T22:00">22:00 – 23:00</time><span><a href="/artists/dannic/">Dannic</a></span></li>
+      <li><time datetime="2013-08-31T23:00">23:00 – 00:00</time><span><a href="/artists/cookie-monsta/">Cookie Monsta</a></span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-2">Sunday, September 1</h3>
+    <span class="n">37 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>KeyArena</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-01T14:00">14:00 – 15:00</time><span><a href="/artists/tegan-and-sara/">Tegan and Sara</a></span></li>
+      <li><time datetime="2013-09-01T15:30">15:30 – 16:45</time><span>fun.</span></li>
+      <li><time datetime="2013-09-01T20:15">20:15 – 21:15</time><span><a href="/artists/ra-ra-riot/">Ra Ra Riot</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2013-09-01T21:45">21:45 – 23:15</time><span><a href="/artists/death-cab-for-cutie/">Death Cab for Cutie</a><span class="also">Also here 2016, 2026</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Mural Amphitheatre</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-01T12:00">12:00 – 12:45</time><span>Ayron Jones &amp; the Way</span></li>
+      <li><time datetime="2013-09-01T13:15">13:15 – 14:15</time><span>Nikki Hill</span></li>
+      <li><time datetime="2013-09-01T15:00">15:00 – 16:00</time><span>The Duke Robillard Band</span></li>
+      <li><time datetime="2013-09-01T16:45">16:45 – 17:45</time><span>Eric Burdon &amp; the Animals</span></li>
+      <li><time datetime="2013-09-01T18:30">18:30 – 19:30</time><span><a href="/artists/vintage-trouble/">Vintage Trouble</a></span></li>
+      <li><time datetime="2013-09-01T20:15">20:15 – 21:15</time><span>The Zombies</span></li>
+      <li><time datetime="2013-09-01T22:00">22:00 – 23:15</time><span>Vicci Martinez</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Fisher Green</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-01T11:45">11:45 – 12:30</time><span>Kithkin</span></li>
+      <li><time datetime="2013-09-01T13:00">13:00 – 14:00</time><span><a href="/artists/the-mowglis/">The Mowglis</a></span></li>
+      <li><time datetime="2013-09-01T14:45">14:45 – 15:45</time><span><a href="/artists/fidlar/">FIDLAR</a></span></li>
+      <li><time datetime="2013-09-01T16:30">16:30 – 17:30</time><span><a href="/artists/charli-xcx/">Charli XCX</a></span></li>
+      <li><time datetime="2013-09-01T18:15">18:15 – 19:15</time><span><a href="/artists/bob-mould/">Bob Mould</a></span></li>
+      <li><time datetime="2013-09-01T20:00">20:00 – 21:00</time><span><a href="/artists/the-breeders/">The Breeders</a></span></li>
+      <li><time datetime="2013-09-01T22:00">22:00 – 23:15</time><span><a href="/artists/matt-and-kim/">Matt and Kim</a><span class="also">Also here 2023</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Fountain Lawn</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-01T12:15">12:15 – 13:00</time><span><a href="/artists/the-redwood-plan/">The Redwood Plan</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2013-09-01T13:45">13:45 – 14:45</time><span>Ramona Falls</span></li>
+      <li><time datetime="2013-09-01T15:30">15:30 – 16:30</time><span><a href="/artists/david-bazan/">David Bazan</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2013-09-01T17:15">17:15 – 18:15</time><span>Mates of State</span></li>
+      <li><time datetime="2013-09-01T19:00">19:00 – 20:00</time><span><a href="/artists/tamaryn/">Tamaryn</a></span></li>
+      <li><time datetime="2013-09-01T20:45">20:45 – 22:00</time><span><a href="/artists/beats-antique/">Beats Antique</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Next 50 Plaza</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-01T13:45">13:45 – 15:00</time><span>The Round 100</span></li>
+      <li><time datetime="2013-09-01T15:30">15:30 – 16:30</time><span>Midday Veil</span></li>
+      <li><time datetime="2013-09-01T17:00">17:00 – 18:00</time><span>The Comettes</span></li>
+      <li><time datetime="2013-09-01T18:30">18:30 – 19:30</time><span><a href="/artists/the-grizzled-mighty/">The Grizzled Mighty</a><span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2013-09-01T20:00">20:00 – 21:00</time><span>BRONCHO</span></li>
+      <li><time datetime="2013-09-01T21:30">21:30 – 22:30</time><span>Matt Pond</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Sky Church</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-01T19:00">19:00 – 19:45</time><span>DJ Phase</span></li>
+      <li><time datetime="2013-09-01T19:45">19:45 – 20:15</time><span>Rise Over Run</span></li>
+      <li><time datetime="2013-09-01T20:15">20:15 – 21:00</time><span>Supreme La Rock</span></li>
+      <li><time datetime="2013-09-01T21:00">21:00 – 22:00</time><span>DJ Girl 6</span></li>
+      <li><time datetime="2013-09-01T22:00">22:00 – 22:45</time><span><a href="/artists/guy/">GUY</a><span class="also">Also here 2012</span></span></li>
+      <li><time datetime="2013-09-01T22:45">22:45 – 00:00</time><span>DJ White Shadow</span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time class="untimed">No time</time><span>River Giant</span></li>
+    </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
+    <h3 id="day-3">Monday, September 2</h3>
+    <span class="n">31 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
+    <h4>KeyArena</h4>
+    <span class="n">4 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-02T14:00">14:00 – 15:00</time><span><a href="/artists/alt-j/">alt-J</a><a class="up" href="#blew-h">Before they blew up</a></span></li>
+      <li><time datetime="2013-09-02T15:30">15:30 – 16:45</time><span><a href="/artists/mgmt/">MGMT</a></span></li>
+      <li><time datetime="2013-09-02T20:15">20:15 – 21:15</time><span>GTA</span></li>
+      <li><time datetime="2013-09-02T21:45">21:45 – 23:15</time><span><a href="/artists/bassnectar/">BASSNECTAR</a><span class="also">Also here 2015</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Mural Amphitheatre</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-02T11:45">11:45 – 12:30</time><span>Hot Bodies in Motion</span></li>
+      <li><time datetime="2013-09-02T13:00">13:00 – 14:00</time><span><a href="/artists/the-maldives/">The Maldives</a><span class="also">Also here 2010, 2017</span></span></li>
+      <li><time datetime="2013-09-02T14:45">14:45 – 15:45</time><span><a href="/artists/lissie/">Lissie</a></span></li>
+      <li><time datetime="2013-09-02T16:30">16:30 – 17:30</time><span><a href="/artists/the-sheepdogs/">The Sheepdogs</a></span></li>
+      <li><time datetime="2013-09-02T18:15">18:15 – 19:15</time><span><a href="/artists/delta-rae/">Delta Rae</a></span></li>
+      <li><time datetime="2013-09-02T20:00">20:00 – 21:00</time><span><a href="/artists/justin-townes-earle/">Justin Townes Earle</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2013-09-02T21:45">21:45 – 23:00</time><span><a href="/artists/trampled-by-turtles/">Trampled By Turtles</a><span class="also">Also here 2010</span></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Fisher Green</h4>
+    <span class="n">7 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-02T11:45">11:45 – 12:30</time><span><a href="/artists/cascadia-10/">Cascadia ‘10</a><span class="also">Also here 2012</span></span></li>
+      <li><time datetime="2013-09-02T13:00">13:00 – 14:00</time><span>Aurelio</span></li>
+      <li><time datetime="2013-09-02T14:45">14:45 – 15:45</time><span><a href="/artists/red-baraat/">Red Baraat</a></span></li>
+      <li><time datetime="2013-09-02T16:30">16:30 – 17:30</time><span><a href="/artists/kinky/">Kinky</a></span></li>
+      <li><time datetime="2013-09-02T18:15">18:15 – 19:15</time><span><a href="/artists/sol/">Sol</a><span class="also">Also here 2011, 2019, 2023</span></span></li>
+      <li><time datetime="2013-09-02T20:00">20:00 – 21:15</time><span><a href="/artists/allen-stone/">Allen Stone</a><span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2013-09-02T22:00">22:00 – 23:15</time><span><a href="/artists/the-joy-formidable/">The Joy Formidable</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Fountain Lawn</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-02T12:15">12:15 – 13:15</time><span>BellaMaine</span></li>
+      <li><time datetime="2013-09-02T13:45">13:45 – 14:45</time><span><a href="/artists/the-men/">The Men</a></span></li>
+      <li><time datetime="2013-09-02T15:30">15:30 – 16:30</time><span>Redd Kross</span></li>
+      <li><time datetime="2013-09-02T17:15">17:15 – 18:15</time><span><a href="/artists/baroness/">Baroness</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2013-09-02T19:00">19:00 – 20:00</time><span><a href="/artists/superchunk/">Superchunk</a></span></li>
+      <li><time datetime="2013-09-02T21:00">21:00 – 22:00</time><span><a href="/artists/deerhunter/">Deerhunter</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>Next 50 Plaza</h4>
+    <span class="n">6 sets</span>
+    </summary>
+    <ul class="sets">
+      <li><time datetime="2013-09-02T13:30">13:30 – 14:30</time><span>Red Jacket Mine</span></li>
+      <li><time datetime="2013-09-02T15:00">15:00 – 16:00</time><span>St. Paul de Vence</span></li>
+      <li><time datetime="2013-09-02T16:30">16:30 – 17:30</time><span><a href="/artists/kopecky-family-band/">Kopecky Family Band</a></span></li>
+      <li><time datetime="2013-09-02T18:00">18:00 – 19:00</time><span>Mark Pickerel and His Praying Hands</span></li>
+      <li><time datetime="2013-09-02T19:30">19:30 – 20:30</time><span>Ivan &amp; Alyosha</span></li>
+      <li><time datetime="2013-09-02T21:00">21:00 – 22:00</time><span><a href="/artists/the-lone-bellow/">The Lone Bellow</a></span></li>
+    </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
+    <h4>No set time found</h4>
+    <span class="n">1 set</span>
+    </summary>
+    <ul class="sets">
+      <li><time class="untimed">No time</time><span><a href="/artists/bajofondo/">Bajofondo</a></span></li>
+    </ul>
+    </details>
+    </details>
+  </section>
+  <section aria-labelledby="blew-h">
+    <h2 id="blew-h">Before they blew up</h2>
+    <p class="note">Small slots at Bumbershoot 2013, then the last set on a big stage. <a href="/first/#how">How we count</a></p>
+    <ul class="ups">
+      <li><a href="/artists/alt-j/">alt-J</a><span class="note"><b>14:00</b> First set on KeyArena</span><span class="note"><b class="hot">20:40</b> Last set on Twin Peaks, Outside Lands 2017</span></li>
+    </ul>
+  </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Bumbershoot 2013 lineup</h2>
-    <p class="note">99 acts, A to Z.</p>
+    <p class="note">104 acts, A to Z. Each act's set is in the schedule above.</p>
     <ul class="acts">
+      <li><a href="/artists/chk-chk-chk/">!!! (Chk Chk Chk)</a></li>
       <li><a href="/artists/allen-stone/">Allen Stone</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/alt-j/">alt-J</a></li>
       <li>Aurelio</li>
-      <li>Ayron Jones &amp; The Way</li>
-      <li>Bajofondo</li>
+      <li>Ayron Jones &amp; the Way</li>
+      <li><a href="/artists/bajofondo/">Bajofondo</a></li>
       <li><a href="/artists/baroness/">Baroness</a><span class="also">Also here 2010</span></li>
       <li><a href="/artists/bassnectar/">BASSNECTAR</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/beats-antique/">Beats Antique</a></li>
       <li>BellaMaine</li>
       <li><a href="/artists/bob-mould/">Bob Mould</a></li>
       <li>BRONCHO</li>
-      <li>Cascadia ‘10<span class="also">Also here 2012</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 92 acts</summary>
+    <ul class="acts">
+      <li><a href="/artists/cascadia-10/">Cascadia ‘10</a><span class="also">Also here 2012</span></li>
       <li><a href="/artists/charles-bradley-and-his-extraordinaires/">Charles Bradley and His Extraordinaires</a></li>
       <li><a href="/artists/charli-xcx/">Charli XCX</a></li>
       <li><a href="/artists/cookie-monsta/">Cookie Monsta</a></li>
       <li><a href="/artists/crystal-castles/">Crystal Castles</a></li>
       <li><a href="/artists/dannic/">Dannic</a></li>
       <li><a href="/artists/dave-b/">Dave B</a><span class="also">Also here 2015, 2023</span></li>
-      <li>David Bazan<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/david-bazan/">David Bazan</a><span class="also">Also here 2010</span></li>
       <li>Davidson Hart Kingsbery</li>
-      <li>Death Cab for Cutie plays Transatlanticism</li>
+      <li><a href="/artists/death-cab-for-cutie/">Death Cab for Cutie</a><span class="also">Also here 2016, 2026</span></li>
       <li><a href="/artists/deerhunter/">Deerhunter</a></li>
       <li><a href="/artists/delta-rae/">Delta Rae</a></li>
       <li>Diamond Rings</li>
@@ -235,29 +555,30 @@
       <li>DJ Phase</li>
       <li>DJ White Shadow</li>
       <li>Down North</li>
-      <li>Eric Burdon</li>
+      <li>Eric Burdon &amp; the Animals</li>
       <li>Ernie Watts with New Stories</li>
       <li><a href="/artists/fidlar/">FIDLAR</a></li>
       <li>fun.</li>
       <li><a href="/artists/gary-numan/">Gary Numan</a></li>
       <li><a href="/artists/grynch/">Grynch</a><span class="also">Also here 2010, 2018, 2024</span></li>
+      <li>GTA</li>
       <li>Gus + Scout</li>
-      <li>GUY</li>
-      <li>Heart</li>
-      <li>Hot Bodies In Motion</li>
+      <li><a href="/artists/guy/">GUY</a><span class="also">Also here 2012</span></li>
+      <li><a href="/artists/heart/">Heart</a></li>
+      <li>Hot Bodies in Motion</li>
       <li>Human Spirit</li>
-      <li>Hyperfunk</li>
+      <li><a href="/artists/hyperfunk/">Hyperfunk</a></li>
       <li><a href="/artists/icona-pop/">Icona Pop</a></li>
       <li>Ivan &amp; Alyosha</li>
       <li>Jason Bonham’s Led Zeppelin Experience</li>
       <li><a href="/artists/joey-bada/">Joey Bada$$</a></li>
-      <li>Justin Townes Earle<span class="also">Also here 2010</span></li>
-      <li><a href="/artists/kendrick-lamar/">Kendrick Lamar</a></li>
-      <li>Kinky</li>
+      <li><a href="/artists/justin-townes-earle/">Justin Townes Earle</a><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/kendrick-lamar/">Kendrick Lamar</a><span class="also">Also here 2011</span></li>
+      <li><a href="/artists/kinky/">Kinky</a></li>
       <li>Kithkin</li>
       <li><a href="/artists/kopecky-family-band/">Kopecky Family Band</a></li>
-      <li>Kris Orlowski<span class="also">Also here 2015</span></li>
-      <li>Lake Street Drive</li>
+      <li><a href="/artists/kris-orlowski/">Kris Orlowski</a><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/lake-street-dive/">Lake Street Dive</a></li>
       <li><a href="/artists/lissie/">Lissie</a></li>
       <li>Maceo Parker</li>
       <li>Mark Pickerel and His Praying Hands</li>
@@ -266,40 +587,43 @@
       <li>Matt Jorgensen +451</li>
       <li>Matt Pond</li>
       <li><a href="/artists/mgmt/">MGMT</a></li>
-      <li>Nacho Picasso<span class="also">Also here 2015</span></li>
+      <li>Midday Veil</li>
+      <li><a href="/artists/nacho-picasso/">Nacho Picasso</a><span class="also">Also here 2015</span></li>
       <li>Nikki Hill</li>
       <li><a href="/artists/ra-ra-riot/">Ra Ra Riot</a><span class="also">Also here 2010</span></li>
       <li>Ramona Falls</li>
+      <li><a href="/artists/red-baraat/">Red Baraat</a></li>
       <li>Red Jacket Mine</li>
       <li>Redd Kross</li>
       <li>Rise Over Run</li>
       <li>River Giant</li>
       <li>Robert Glasper Experiment</li>
-      <li>Sallie Ford and The Sound Outside<span class="also">Also here 2011</span></li>
-      <li>Sean Majors</li>
-      <li>Sol<span class="also">Also here 2011, 2019, 2023</span></li>
+      <li><a href="/artists/sallie-ford-and-the-sound-outside/">Sallie Ford &amp; The Sound Outside</a><span class="also">Also here 2011</span></li>
+      <li><a href="/artists/sean-majors/">Sean Majors</a></li>
+      <li><a href="/artists/sol/">Sol</a><span class="also">Also here 2011, 2019, 2023</span></li>
       <li>St. Paul de Vence</li>
       <li><a href="/artists/superchunk/">Superchunk</a></li>
-      <li>Supreme LaRock</li>
-      <li>Tamaryn</li>
+      <li>Supreme La Rock</li>
+      <li><a href="/artists/tamaryn/">Tamaryn</a></li>
       <li><a href="/artists/tegan-and-sara/">Tegan and Sara</a></li>
-      <li>Thao + The Get Down Stay Down</li>
+      <li><a href="/artists/thao-and-the-get-down-stay-down/">Thao &amp; the Get Down Stay Down</a></li>
       <li><a href="/artists/the-breeders/">The Breeders</a></li>
       <li>The Comettes</li>
       <li>The Duke Robillard Band</li>
-      <li>The Flavr Blue<span class="also">Also here 2016</span></li>
-      <li>The Grizzled Mighty<span class="also">Also here 2015</span></li>
+      <li><a href="/artists/the-flavr-blue/">The Flavr Blue</a><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/the-grizzled-mighty/">The Grizzled Mighty</a><span class="also">Also here 2015</span></li>
       <li><a href="/artists/the-joy-formidable/">The Joy Formidable</a></li>
       <li><a href="/artists/the-lone-bellow/">The Lone Bellow</a></li>
-      <li>The Maldives<span class="also">Also here 2010, 2017</span></li>
+      <li><a href="/artists/the-maldives/">The Maldives</a><span class="also">Also here 2010, 2017</span></li>
       <li><a href="/artists/the-men/">The Men</a></li>
-      <li>The Mowgli’s</li>
-      <li>The Physics<span class="also">Also here 2010</span></li>
-      <li>The Redwood Plan<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/the-mowglis/">The Mowglis</a></li>
+      <li><a href="/artists/the-physics/">The Physics</a><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/the-redwood-plan/">The Redwood Plan</a><span class="also">Also here 2010</span></li>
+      <li>The Round 100</li>
       <li><a href="/artists/the-sheepdogs/">The Sheepdogs</a></li>
       <li>The Zombies</li>
       <li>Total Experience Gospel Choir</li>
-      <li><a href="/artists/trampled-by-turtles/">Trampled by Turtles</a><span class="also">Also here 2010</span></li>
+      <li><a href="/artists/trampled-by-turtles/">Trampled By Turtles</a><span class="also">Also here 2010</span></li>
       <li>Tyler Brown</li>
       <li>Vicci Martinez</li>
       <li><a href="/artists/vintage-trouble/">Vintage Trouble</a></li>
@@ -307,21 +631,22 @@
       <li><a href="/artists/watsky/">Watsky</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/zz-ward/">ZZ Ward</a><span class="also">Also here 2017</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2013 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Bumbershoot in Plursky's archive.</p>
     <ul class="regs">
       <li><a href="/artists/grynch/">Grynch</a> <span class="note">4 years: 2010, 2013, 2018, 2024</span></li>
-      <li>Sol <span class="note">4 years: 2011, 2013, 2019, 2023</span></li>
+      <li><a href="/artists/sol/">Sol</a> <span class="note">4 years: 2011, 2013, 2019, 2023</span></li>
       <li><a href="/artists/dave-b/">Dave B</a> <span class="note">3 years: 2013, 2015, 2023</span></li>
-      <li>The Maldives <span class="note">3 years: 2010, 2013, 2017</span></li>
+      <li><a href="/artists/death-cab-for-cutie/">Death Cab for Cutie</a> <span class="note">3 years: 2013, 2016, 2026</span></li>
+      <li><a href="/artists/the-maldives/">The Maldives</a> <span class="note">3 years: 2010, 2013, 2017</span></li>
       <li><a href="/artists/allen-stone/">Allen Stone</a> <span class="note">2 years: 2011, 2013</span></li>
       <li><a href="/artists/baroness/">Baroness</a> <span class="note">2 years: 2010, 2013</span></li>
       <li><a href="/artists/bassnectar/">BASSNECTAR</a> <span class="note">2 years: 2013, 2015</span></li>
-      <li>Cascadia ‘10 <span class="note">2 years: 2012, 2013</span></li>
-      <li>David Bazan <span class="note">2 years: 2010, 2013</span></li>
-      <li>Justin Townes Earle <span class="note">2 years: 2010, 2013</span></li>
+      <li><a href="/artists/cascadia-10/">Cascadia ‘10</a> <span class="note">2 years: 2012, 2013</span></li>
+      <li><a href="/artists/david-bazan/">David Bazan</a> <span class="note">2 years: 2010, 2013</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -343,18 +668,40 @@
       <li><a href="/past/bumbershoot-2011/">2011</a></li>
       <li><a href="/past/bumbershoot-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>2 of the 104 acts</strong> are on the <a href="/past/bumbershoot-2012/">2012 bill</a> too: <a href="/artists/cascadia-10/">Cascadia ‘10</a> and <a href="/artists/guy/">GUY</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The lineup is from jambase.com. Set times were not verified for this edition. Source read 2026-12-02.</p>
+    <p class="note">The day, stage and time of each set are from thestranger.com. 2 acts on the lineup from JamBase are not on that timetable, so they are listed under “No set time found”.</p>
     <ul class="src">
+      <li><a href="https://www.thestranger.com/wp-content/uploads/2013/08/schedule_saturday.pdf" rel="nofollow noopener">Bumbershoot 2013 daily schedule, Saturday, Sunday and Monday</a></li>
       <li><a href="https://www.jambase.com/article/bumbershoot-2013-heart-death-cab-for-cutie-bassnectar" rel="nofollow noopener">Bumbershoot 2013: Heart, Death Cab For Cutie, Bassnectar</a></li>
     </ul>
   </section>
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

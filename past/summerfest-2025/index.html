@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-itunes-app" content="app-id=6768888507, affiliate-data=pt=128699342&amp;ct=web-past">
 <title>Summerfest 2025 Set Times &amp; Lineup · Plursky</title>
-<meta name="description" content="Summerfest 2025 set times: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025. Every day and stage, with School of Rock, Loud Luxury and Porter Robinson.">
+<meta name="description" content="Summerfest 2025 set times: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025. Every day and stage, with Gary Clark Jr., Loud Luxury and Porter Robinson.">
 <link rel="canonical" href="https://plursky.com/past/summerfest-2025/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
 <meta property="og:title" content="Summerfest 2025 Set Times &amp; Lineup · Plursky">
-<meta property="og:description" content="Summerfest 2025 set times: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025. Every day and stage, with School of Rock, Loud Luxury and Porter Robinson.">
+<meta property="og:description" content="Summerfest 2025 set times: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025. Every day and stage, with Gary Clark Jr., Loud Luxury and Porter Robinson.">
 <meta property="og:url" content="https://plursky.com/past/summerfest-2025/">
 <meta property="og:image" content="https://plursky.com/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "Summerfest 2025",
     "url": "https://plursky.com/past/summerfest-2025/",
+    "description": "Summerfest 2025 set times: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 & 26–28 & Jul 3–5, 2025. Every day and stage, with Gary Clark Jr., Loud Luxury and Porter Robinson.",
     "startDate": "2025-06-19",
     "endDate": "2025-07-05",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -88,15 +114,15 @@
     "performer": [
       {
         "@type": "PerformingGroup",
+        "name": "Gary Clark Jr."
+      },
+      {
+        "@type": "PerformingGroup",
         "name": "Loud Luxury"
       },
       {
         "@type": "PerformingGroup",
         "name": "Porter Robinson"
-      },
-      {
-        "@type": "PerformingGroup",
-        "name": "School of Rock"
       },
       {
         "@type": "PerformingGroup",
@@ -199,64 +225,103 @@
   <span class="stamp">Past edition</span>
   <h1>Summerfest 2025</h1>
   <p class="meta">Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025 · Henry Maier Festival Park</p>
-  <p class="intro">Summerfest 2025 set times and lineup: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025. The day, stage and time of each set are from milwaukeemag.com. “Bill from” is the start of a bill several acts shared; the source gives no time for each act. June 21: published schedules disagree on when the amphitheater show started, so it has no time here. July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here.</p>
+  <p class="intro">Summerfest 2025 set times and lineup: 396 sets on 10 stages at Henry Maier Festival Park, Jun 19–21 &amp; 26–28 &amp; Jul 3–5, 2025, with <a href="/artists/gary-clark-jr/">Gary Clark Jr.</a>, <a href="/artists/loud-luxury/">Loud Luxury</a> and <a href="/artists/porter-robinson/">Porter Robinson</a>. June 21: published schedules disagree on when the amphitheater show started, so it has no time here. July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=summerfest-2025">Open Summerfest 2025 in Plursky</a><a class="btn ghost" href="/f/summerfest-2026/">Summerfest 2026</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Summerfest 2025 set times</h2>
     <p class="note">396 sets on 10 stages. All times local (Chicago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Weekend 1 · Thursday, June 19</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-19T19:30">Bill from 19:30</time><span>Def Leppard<span class="also">Also here 2011, 2016, 2018</span></span></li>
+      <li><time datetime="2025-06-19T19:30">Bill from 19:30</time><span><a href="/artists/def-leppard/">Def Leppard</a><span class="also">Also here 2011, 2016, 2018</span></span></li>
       <li><time datetime="2025-06-19T19:30">Bill from 19:30</time><span><a href="/artists/tesla/">Tesla</a><span class="also">Also here 2016, 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-19T12:00">12:00</time><span><a href="/artists/christopher-s-project/">Christopher’s Project</a><span class="also">Also here 2011, 2021, 2022</span></span></li>
-      <li><time datetime="2025-06-19T13:45">13:45</time><span><a href="/artists/leroy-airmaster-with-junior-brantley/">Leroy Airmaster with Junior Brantley</a><span class="also">Also here 2021, 2022</span></span></li>
-      <li><time datetime="2025-06-19T15:30">15:30</time><span><a href="/artists/leroy-airmaster-with-junior-brantley/">Leroy Airmaster with Junior Brantley</a><span class="also">Also here 2021, 2022</span></span></li>
-      <li><time datetime="2025-06-19T17:50">17:50</time><span><a href="/artists/the-terry-sims-band/">The Terry Sims Band</a><span class="also">Also here 2021, 2022, 2026</span></span></li>
-      <li><time datetime="2025-06-19T19:30">19:30</time><span><a href="/artists/the-terry-sims-band/">The Terry Sims Band</a><span class="also">Also here 2021, 2022, 2026</span></span></li>
+      <li><time datetime="2025-06-19T12:00">12:00</time><span><a href="/artists/christopher-s-project/">Christopher’s Project</a><span class="also">Also here 2011, 2014, 2019, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-19T13:45">13:45</time><span><a href="/artists/leroy-airmaster-with-junior-brantley/">Leroy Airmaster with Junior Brantley</a><span class="also">Also here 2014, 2019, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-19T15:30">15:30</time><span><a href="/artists/leroy-airmaster-with-junior-brantley/">Leroy Airmaster with Junior Brantley</a><span class="also">Also here 2014, 2019, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-19T17:50">17:50</time><span><a href="/artists/the-terry-sims-band/">The Terry Sims Band</a><span class="also">Also here 2019, 2021, 2022, 2026</span></span></li>
+      <li><time datetime="2025-06-19T19:30">19:30</time><span><a href="/artists/the-terry-sims-band/">The Terry Sims Band</a><span class="also">Also here 2019, 2021, 2022, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T12:00">12:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T14:00">14:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T16:00">16:00</time><span><a href="/artists/ava-maybee/">Ava Maybee</a></span></li>
       <li><time datetime="2025-06-19T18:00">18:00</time><span><a href="/artists/zinadelphia/">Zinadelphia</a></span></li>
       <li><time datetime="2025-06-19T20:00">20:00</time><span><a href="/artists/aly-and-aj/">Aly &amp; AJ</a></span></li>
-      <li><time datetime="2025-06-19T22:00">22:00</time><span><a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a></span></li>
+      <li><time datetime="2025-06-19T22:00">22:00</time><span><a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T12:00">12:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T14:00">14:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
-      <li><time datetime="2025-06-19T16:15">16:15</time><span><a href="/artists/holy-pinto/">Holy Pinto</a><span class="also">Also here 2021, 2023</span></span></li>
+      <li><time datetime="2025-06-19T16:15">16:15</time><span><a href="/artists/holy-pinto/">Holy Pinto</a><span class="also">Also here 2019, 2021, 2023</span></span></li>
       <li><time datetime="2025-06-19T18:00">18:00</time><span>Adam Jensen</span></li>
       <li><time datetime="2025-06-19T19:45">19:45</time><span>Augustana</span></li>
       <li><time datetime="2025-06-19T22:00">22:00</time><span><a href="/artists/jack-s-mannequin/">Jack’s Mannequin</a><span class="also">Also here 2011</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T12:00">12:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T13:45">13:45</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T15:30">15:30</time><span>Fort Frances</span></li>
       <li><time datetime="2025-06-19T17:30">17:30</time><span><a href="/artists/hiss-golden-messenger/">Hiss Golden Messenger</a></span></li>
-      <li><time datetime="2025-06-19T19:30">19:30</time><span><a href="/artists/the-record-company/">The Record Company</a><span class="also">Also here 2022</span></span></li>
-      <li><time datetime="2025-06-19T22:00">22:00</time><span>The Allman Betts Band</span></li>
+      <li><time datetime="2025-06-19T19:30">19:30</time><span><a href="/artists/the-record-company/">The Record Company</a><span class="also">Also here 2014, 2022</span></span></li>
+      <li><time datetime="2025-06-19T22:00">22:00</time><span><a href="/artists/the-allman-betts-band/">The Allman Betts Band</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-19T13:00">13:00</time><span>Bryan Cherry</span></li>
+      <li><time datetime="2025-06-19T13:00">13:00</time><span><a href="/artists/bryan-cherry/">Bryan Cherry</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2025-06-19T14:45">14:45</time><span><a href="/artists/ben-mulwana/">Ben Mulwana</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-19T16:30">16:30</time><span><a href="/artists/buffalo-nichols/">Buffalo Nichols</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-19T18:30">18:30</time><span>The Shonn Hinton Experience</span></li>
       <li><time datetime="2025-06-19T20:30">20:30</time><span><a href="/artists/joy-oladokun/">Joy Oladokun</a></span></li>
       <li><time datetime="2025-06-19T22:15">22:15</time><span><a href="/artists/gary-clark-jr/">Gary Clark Jr.</a><span class="also">Also here 2012, 2014, 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T12:45">12:45</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T14:30">14:30</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
@@ -265,13 +330,23 @@
       <li><time datetime="2025-06-19T20:15">20:15</time><span>Ginuwine</span></li>
       <li><time datetime="2025-06-19T22:00">22:00</time><span>Fabolous</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T14:00">14:00</time><span><a href="/artists/joy-oladokun/">Joy Oladokun</a></span></li>
       <li><time datetime="2025-06-19T16:00">16:00</time><span>Ginuwine</span></li>
       <li><time datetime="2025-06-19T18:00">18:00</time><span><a href="/artists/aly-and-aj/">Aly &amp; AJ</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T14:00">14:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-19T16:30">16:30</time><span><a href="/artists/jazzmen/">Jazzmen</a><span class="also">Also here 2026</span></span></li>
@@ -279,23 +354,48 @@
       <li><time datetime="2025-06-19T19:30">19:30</time><span>Eric Benét<span class="also">Also here 2012</span></span></li>
       <li><time datetime="2025-06-19T22:00">22:00</time><span>The Isley Brothers<span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-19T19:00">19:00</time><span>Bow Wow</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Weekend 1 · Friday, June 20</h3>
+    <span class="n">43 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T19:30">Bill from 19:30</time><span><a href="/artists/hozier/">Hozier</a></span></li>
       <li><time datetime="2025-06-20T19:30">Bill from 19:30</time><span><a href="/artists/gigi-perez/">Gigi Perez</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T15:30">15:30</time><span>Panchromatic Steel</span></li>
       <li><time datetime="2025-06-20T17:30">17:30</time><span><a href="/artists/the-hungry-williams/">The Hungry Williams</a><span class="also">Also here 2022, 2026</span></span></li>
       <li><time datetime="2025-06-20T19:30">19:30</time><span><a href="/artists/the-hungry-williams/">The Hungry Williams</a><span class="also">Also here 2022, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T12:00">12:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-20T14:00">14:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
@@ -304,7 +404,12 @@
       <li><time datetime="2025-06-20T20:00">20:00</time><span><a href="/artists/austin-snell/">Austin Snell</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-20T22:00">22:00</time><span>Muscadine Bloodline</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T12:00">12:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-20T14:00">14:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
@@ -313,24 +418,39 @@
       <li><time datetime="2025-06-20T19:45">19:45</time><span><a href="/artists/yoke-lore/">Yoke Lore</a></span></li>
       <li><time datetime="2025-06-20T21:30">21:30</time><span><a href="/artists/the-head-and-the-heart/">The Head and the Heart</a><span class="also">Also here 2014, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T12:00">12:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-20T13:45">13:45</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-20T15:30">15:30</time><span><a href="/artists/wang-chung/">Wang Chung</a><span class="also">Also here 2010, 2023</span></span></li>
       <li><time datetime="2025-06-20T17:30">17:30</time><span>Paul Young</span></li>
       <li><time datetime="2025-06-20T19:30">19:30</time><span><a href="/artists/grand-funk-railroad/">Grand Funk Railroad</a></span></li>
-      <li><time datetime="2025-06-20T21:30">21:30</time><span><a href="/artists/rick-springfield/">Rick Springfield</a><span class="also">Also here 2013, 2018, 2022</span></span></li>
+      <li><time datetime="2025-06-20T21:30">21:30</time><span><a href="/artists/rick-springfield/">Rick Springfield</a><span class="also">Also here 2013, 2014, 2018, 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-20T13:00">13:00</time><span><a href="/artists/eric-look-band/">Eric Look Band</a><span class="also">Also here 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-20T13:00">13:00</time><span><a href="/artists/eric-look-band/">Eric Look Band</a><span class="also">Also here 2019, 2021, 2022</span></span></li>
       <li><time datetime="2025-06-20T16:30">16:30</time><span><a href="/artists/bombargo/">Bombargo</a></span></li>
       <li><time datetime="2025-06-20T18:30">18:30</time><span><a href="/artists/eggy/">Eggy</a></span></li>
       <li><time datetime="2025-06-20T20:30">20:30</time><span>John Butler</span></li>
       <li><time datetime="2025-06-20T22:15">22:15</time><span><a href="/artists/dispatch/">Dispatch</a><span class="also">Also here 2013, 2017, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T12:45">12:45</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
       <li><time datetime="2025-06-20T14:30">14:30</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
@@ -339,39 +459,74 @@
       <li><time datetime="2025-06-20T20:15">20:15</time><span>Hoodie Allen</span></li>
       <li><time datetime="2025-06-20T22:00">22:00</time><span><a href="/artists/mike-posner/">Mike Posner</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T16:00">16:00</time><span><a href="/artists/gigi-perez/">Gigi Perez</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T14:00">14:00</time><span><a href="/artists/school-of-rock/">School of Rock</a></span></li>
-      <li><time datetime="2025-06-20T16:30">16:30</time><span><a href="/artists/bad-boy/">Bad Boy</a><span class="also">Also here 2010, 2011, 2013, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-20T16:30">16:30</time><span><a href="/artists/bad-boy/">Bad Boy</a><span class="also">Also here 2010, 2011, 2013, 2014, 2019, 2021, 2022</span></span></li>
       <li><time datetime="2025-06-20T18:00">18:00</time><span><a href="/artists/substitute-tales-from-the-who/">Substitute: Tales From the Who</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2025-06-20T19:30">19:30</time><span><a href="/artists/foghat/">Foghat</a><span class="also">Also here 2015, 2019, 2022</span></span></li>
-      <li><time datetime="2025-06-20T21:30">21:30</time><span>George Thorogood &amp; The Destroyers<span class="also">Also here 2014, 2018, 2021</span></span></li>
+      <li><time datetime="2025-06-20T21:30">21:30</time><span><a href="/artists/george-thorogood-and-the-destroyers/">George Thorogood &amp; The Destroyers</a><span class="also">Also here 2014, 2018, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-20T16:30">16:30</time><span>Marielle Kraft</span></li>
       <li><time datetime="2025-06-20T19:00">19:00</time><span><a href="/artists/betty-who/">Betty Who</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2025-06-20T21:00">21:00</time><span><a href="/artists/snow-wife/">Snow Wife</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Weekend 1 · Saturday, June 21</h3>
+    <span class="n">47 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/james-taylor/">James Taylor</a><span class="also">Also here 2023</span></span></li>
-      <li><time class="untimed">No time</time><span>Jason Mraz<span class="also">Also here 2011, 2019</span></span></li>
+      <li><time class="untimed">No time</time><span><a href="/artists/jason-mraz/">Jason Mraz</a><span class="also">Also here 2011, 2019</span></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/tiny-habits/">Tiny Habits</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-21T13:45">13:45</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021, 2022, 2023, 2026</span></span></li>
-      <li><time datetime="2025-06-21T15:30">15:30</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021, 2022, 2023, 2026</span></span></li>
-      <li><time datetime="2025-06-21T17:30">17:30</time><span>Something to Do<span class="also">Also here 2010, 2011, 2021</span></span></li>
-      <li><time datetime="2025-06-21T19:30">19:30</time><span>Something to Do<span class="also">Also here 2010, 2011, 2021</span></span></li>
+      <li><time datetime="2025-06-21T13:45">13:45</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2014, 2019, 2021–2023, 2026</span></span></li>
+      <li><time datetime="2025-06-21T15:30">15:30</time><span><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2014, 2019, 2021–2023, 2026</span></span></li>
+      <li><time datetime="2025-06-21T17:30">17:30</time><span><a href="/artists/something-to-do/">Something to Do</a><span class="also">Also here 2010, 2011, 2019, 2021</span></span></li>
+      <li><time datetime="2025-06-21T19:30">19:30</time><span><a href="/artists/something-to-do/">Something to Do</a><span class="also">Also here 2010, 2011, 2019, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T12:00">12:00</time><span>Aubrie Marie</span></li>
       <li><time datetime="2025-06-21T14:00">14:00</time><span><a href="/artists/haley-johnsen/">Haley Johnsen</a><span class="also">Also here 2026</span></span></li>
@@ -380,25 +535,40 @@
       <li><time datetime="2025-06-21T20:00">20:00</time><span><a href="/artists/the-army-the-navy/">The Army, The Navy</a></span></li>
       <li><time datetime="2025-06-21T22:00">22:00</time><span><a href="/artists/matt-maltese/">Matt Maltese</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T12:00">12:00</time><span>Ellee Grim</span></li>
       <li><time datetime="2025-06-21T14:00">14:00</time><span>Pink Halo</span></li>
-      <li><time datetime="2025-06-21T16:00">16:00</time><span>Immortal Girlfriend</span></li>
+      <li><time datetime="2025-06-21T16:00">16:00</time><span><a href="/artists/immortal-girlfriend/">Immortal Girlfriend</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2025-06-21T18:00">18:00</time><span><a href="/artists/iann-dior/">Iann Dior</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-06-21T19:45">19:45</time><span><a href="/artists/good-neighbours/">Good Neighbours</a></span></li>
       <li><time datetime="2025-06-21T21:30">21:30</time><span><a href="/artists/artemas/">Artemas</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T12:00">12:00</time><span><a href="/artists/johnny-stimson/">Johnny Stimson</a></span></li>
       <li><time datetime="2025-06-21T13:45">13:45</time><span>Justin Nozuka</span></li>
-      <li><time datetime="2025-06-21T15:30">15:30</time><span>Raine Stern<span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-06-21T15:30">15:30</time><span><a href="/artists/raine-stern/">Raine Stern</a><span class="also">Also here 2019, 2021</span></span></li>
       <li><time datetime="2025-06-21T17:30">17:30</time><span>Ben Rector<span class="also">Also here 2017</span></span></li>
       <li><time datetime="2025-06-21T19:30">19:30</time><span><a href="/artists/the-strike/">The Strike</a></span></li>
       <li><time datetime="2025-06-21T21:30">21:30</time><span><a href="/artists/lindsey-stirling/">Lindsey Stirling</a><span class="also">Also here 2015, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T13:00">13:00</time><span>Waiting for Eddie</span></li>
       <li><time datetime="2025-06-21T14:45">14:45</time><span>The Back Alley</span></li>
@@ -407,7 +577,12 @@
       <li><time datetime="2025-06-21T20:30">20:30</time><span>Kashus Culpepper</span></li>
       <li><time datetime="2025-06-21T22:00">22:00</time><span><a href="/artists/yung-gravy/">Yung Gravy</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T12:45">12:45</time><span><a href="/artists/in-the-know/">In the Know</a><span class="also">Also here 2021, 2026</span></span></li>
       <li><time datetime="2025-06-21T16:15">16:15</time><span>Luke Borchelt</span></li>
@@ -415,34 +590,64 @@
       <li><time datetime="2025-06-21T20:15">20:15</time><span>Shaylen</span></li>
       <li><time datetime="2025-06-21T22:00">22:00</time><span>Billy Currington<span class="also">Also here 2015, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T14:00">14:00</time><span>Eric Bellinger</span></li>
       <li><time datetime="2025-06-21T16:00">16:00</time><span><a href="/artists/good-neighbours/">Good Neighbours</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T14:00">14:00</time><span>Brie Stoner</span></li>
-      <li><time datetime="2025-06-21T16:00">16:00</time><span>Collections of Colonies of Bees<span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2025-06-21T17:45">17:45</time><span>Caley Conway<span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-06-21T16:00">16:00</time><span><a href="/artists/collections-of-colonies-of-bees/">Collections of Colonies of Bees</a><span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2025-06-21T17:45">17:45</time><span><a href="/artists/caley-conway/">Caley Conway</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2025-06-21T19:30">19:30</time><span><a href="/artists/ratboys/">Ratboys</a></span></li>
       <li><time datetime="2025-06-21T21:30">21:30</time><span><a href="/artists/japanese-breakfast/">Japanese Breakfast</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-21T12:00">12:00</time><span><a href="/artists/mke-live-groove-summerfest-edition/">MKE Live Groove: Summerfest Edition</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-06-21T14:00">14:00</time><span><a href="/artists/mke-live-groove-summerfest-edition/">MKE Live Groove: Summerfest Edition</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2025-06-21T17:45">17:45</time><span>Groovy</span></li>
       <li><time datetime="2025-06-21T19:00">19:00</time><span>Eric Bellinger</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-4">Weekend 2 · Thursday, June 26</h3>
+    <span class="n">43 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T19:30">Bill from 19:30</time><span><a href="/artists/lainey-wilson/">Lainey Wilson</a></span></li>
-      <li><time datetime="2025-06-26T19:30">Bill from 19:30</time><span>Lukas Nelson<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2025-06-26T19:30">Bill from 19:30</time><span><a href="/artists/lukas-nelson/">Lukas Nelson</a><span class="also">Also here 2010</span></span></li>
       <li><time datetime="2025-06-26T19:30">Bill from 19:30</time><span><a href="/artists/shane-smith-and-the-saints/">Shane Smith &amp; The Saints</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T12:00">12:00</time><span>Valley Fox</span></li>
       <li><time datetime="2025-06-26T13:45">13:45</time><span><a href="/artists/driveway-thriftdwellers/">Driveway Thriftdwellers</a><span class="also">Also here 2022</span></span></li>
@@ -450,23 +655,38 @@
       <li><time datetime="2025-06-26T17:30">17:30</time><span><a href="/artists/mike-mangione/">Mike Mangione</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-26T19:30">19:30</time><span><a href="/artists/mike-mangione/">Mike Mangione</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T14:00">14:00</time><span>Neriah</span></li>
       <li><time datetime="2025-06-26T16:00">16:00</time><span>Mike Skill-Formerly of The Romantics</span></li>
       <li><time datetime="2025-06-26T18:00">18:00</time><span>Lille Venn</span></li>
       <li><time datetime="2025-06-26T19:30">19:30</time><span>CIL</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T12:00">12:00</time><span><a href="/artists/the-taxmen/">The Taxmen</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-26T14:00">14:00</time><span>The Quilz</span></li>
       <li><time datetime="2025-06-26T16:00">16:00</time><span><a href="/artists/circa-79/">Circa 79</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-06-26T18:00">18:00</time><span>The English Beat</span></li>
+      <li><time datetime="2025-06-26T18:00">18:00</time><span><a href="/artists/the-english-beat/">The English Beat</a></span></li>
       <li><time datetime="2025-06-26T19:45">19:45</time><span><a href="/artists/the-chameleons/">The Chameleons</a></span></li>
       <li><time datetime="2025-06-26T21:30">21:30</time><span>The Psychedelic Furs</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T12:00">12:00</time><span><a href="/artists/lost-orange-cat/">Lost Orange Cat</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-26T13:45">13:45</time><span>Brett Newski &amp; The Bad Inventions</span></li>
@@ -475,83 +695,148 @@
       <li><time datetime="2025-06-26T19:30">19:30</time><span><a href="/artists/the-producers/">The Producers</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-06-26T21:30">21:30</time><span><a href="/artists/devo/">Devo</a><span class="also">Also here 2010</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-26T13:00">13:00</time><span><a href="/artists/avenues/">Avenues</a><span class="also">Also here 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-26T13:00">13:00</time><span><a href="/artists/avenues/">Avenues</a><span class="also">Also here 2019, 2021, 2022</span></span></li>
       <li><time datetime="2025-06-26T14:45">14:45</time><span>Be the Young</span></li>
       <li><time datetime="2025-06-26T16:30">16:30</time><span>The Summer Set</span></li>
       <li><time datetime="2025-06-26T18:30">18:30</time><span>Olive Vox</span></li>
       <li><time datetime="2025-06-26T20:30">20:30</time><span>The Maine</span></li>
       <li><time datetime="2025-06-26T22:15">22:15</time><span>Mayday Parade</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-26T14:00">14:00</time><span>Bound for Branson</span></li>
+      <li><time datetime="2025-06-26T14:00">14:00</time><span><a href="/artists/bound-for-branson/">Bound for Branson</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2025-06-26T15:15">15:15</time><span><a href="/artists/scout-speer/">Scout Speer</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-06-26T16:30">16:30</time><span>Cowboy Mouth<span class="also">Also here 2010, 2011, 2014</span></span></li>
+      <li><time datetime="2025-06-26T16:30">16:30</time><span><a href="/artists/cowboy-mouth/">Cowboy Mouth</a><span class="also">Also here 2010, 2011, 2014</span></span></li>
       <li><time datetime="2025-06-26T20:15">20:15</time><span>Lecade</span></li>
       <li><time datetime="2025-06-26T22:00">22:00</time><span>Gavin Adcock</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">1 set</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T16:00">16:00</time><span>Mayday Parade</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-26T14:00">14:00</time><span><a href="/artists/willow-hill/">Willow Hill</a><span class="also">Also here 2021, 2023</span></span></li>
+      <li><time datetime="2025-06-26T14:00">14:00</time><span><a href="/artists/willow-hill/">Willow Hill</a><span class="also">Also here 2019, 2021, 2023</span></span></li>
       <li><time datetime="2025-06-26T17:45">17:45</time><span><a href="/artists/bandits-on-the-run/">Bandits on the Run</a><span class="also">Also here 2022, 2023</span></span></li>
-      <li><time datetime="2025-06-26T19:30">19:30</time><span><a href="/artists/willy-porter/">Willy Porter</a><span class="also">Also here 2010, 2011, 2015, 2021, 2023</span></span></li>
+      <li><time datetime="2025-06-26T19:30">19:30</time><span><a href="/artists/willy-porter/">Willy Porter</a><span class="also">Also here 2010, 2011, 2015, 2019, 2021, 2023</span></span></li>
       <li><time datetime="2025-06-26T21:30">21:30</time><span><a href="/artists/the-avett-brothers/">The Avett Brothers</a><span class="also">Also here 2012, 2013, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-26T15:15">15:15</time><span>Violet Wilder</span></li>
       <li><time datetime="2025-06-26T17:45">17:45</time><span><a href="/artists/tiera-kennedy/">Tiera Kennedy</a></span></li>
       <li><time datetime="2025-06-26T19:00">19:00</time><span>Allison Russell</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-5">Weekend 2 · Friday, June 27</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T19:30">Bill from 19:30</time><span><a href="/artists/the-killers/">The Killers</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2025-06-27T19:30">Bill from 19:30</time><span><a href="/artists/cold-war-kids/">Cold War Kids</a><span class="also">Also here 2021, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-27T13:45">13:45</time><span>The Zach Pietrini Band<span class="also">Also here 2021</span></span></li>
-      <li><time datetime="2025-06-27T15:30">15:30</time><span>The Zach Pietrini Band<span class="also">Also here 2021</span></span></li>
-      <li><time datetime="2025-06-27T17:30">17:30</time><span>Kyle Feerick<span class="also">Also here 2010</span></span></li>
-      <li><time datetime="2025-06-27T19:30">19:30</time><span>Kyle Feerick<span class="also">Also here 2010</span></span></li>
+      <li><time datetime="2025-06-27T13:45">13:45</time><span><a href="/artists/the-zach-pietrini-band/">The Zach Pietrini Band</a><span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-06-27T15:30">15:30</time><span><a href="/artists/the-zach-pietrini-band/">The Zach Pietrini Band</a><span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-06-27T17:30">17:30</time><span><a href="/artists/kyle-feerick/">Kyle Feerick</a><span class="also">Also here 2010, 2014</span></span></li>
+      <li><time datetime="2025-06-27T19:30">19:30</time><span><a href="/artists/kyle-feerick/">Kyle Feerick</a><span class="also">Also here 2010, 2014</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T16:00">16:00</time><span>Dauzat St. Marie</span></li>
       <li><time datetime="2025-06-27T18:00">18:00</time><span>Isabel Dumaa</span></li>
       <li><time datetime="2025-06-27T20:00">20:00</time><span>Yves Jarvis</span></li>
       <li><time datetime="2025-06-27T22:00">22:00</time><span><a href="/artists/malcolm-todd/">Malcolm Todd</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T12:00">12:00</time><span>Live After 5</span></li>
       <li><time datetime="2025-06-27T14:00">14:00</time><span>Mood Medication</span></li>
       <li><time datetime="2025-06-27T16:00">16:00</time><span><a href="/artists/people-r-ugly/">People R Ugly</a></span></li>
       <li><time datetime="2025-06-27T17:45">17:45</time><span><a href="/artists/showoff/">Showoff</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-27T19:45">19:45</time><span>Plain White T’s<span class="also">Also here 2018</span></span></li>
-      <li><time datetime="2025-06-27T21:30">21:30</time><span>Motion City Soundtrack<span class="also">Also here 2015</span></span></li>
+      <li><time datetime="2025-06-27T21:30">21:30</time><span><a href="/artists/motion-city-soundtrack/">Motion City Soundtrack</a><span class="also">Also here 2015</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T14:00">14:00</time><span><a href="/artists/adam-warner/">Adam Warner</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-27T16:00">16:00</time><span><a href="/artists/hotel-california-a-salute-to-the-eagles/">Hotel California/A Salute to The Eagles</a><span class="also">Also here 2023</span></span></li>
-      <li><time datetime="2025-06-27T19:30">19:30</time><span><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-27T19:30">19:30</time><span><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010–2013, 2015–2018, 2021, 2022</span></span></li>
       <li><time datetime="2025-06-27T21:30">21:30</time><span>Jo Dee Messina</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T16:30">16:30</time><span><a href="/artists/bad-skin/">Bad Skin</a><span class="also">Also here 2023</span></span></li>
       <li><time datetime="2025-06-27T20:30">20:30</time><span>Local H</span></li>
       <li><time datetime="2025-06-27T22:15">22:15</time><span>Billy Corgan and The Machine of God</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T12:45">12:45</time><span>Manwolves</span></li>
       <li><time datetime="2025-06-27T14:30">14:30</time><span>81355</span></li>
@@ -562,12 +847,22 @@
       <li><time datetime="2025-06-27T20:45">20:45</time><span>1900Rugrat</span></li>
       <li><time datetime="2025-06-27T22:00">22:00</time><span>Offset</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T14:00">14:00</time><span>Plain White T’s<span class="also">Also here 2018</span></span></li>
       <li><time datetime="2025-06-27T16:00">16:00</time><span>Jo Dee Messina</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T14:00">14:00</time><span><a href="/artists/alley-eyes/">Alley Eyes</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-27T16:00">16:00</time><span><a href="/artists/social-cig/">Social Cig</a><span class="also">Also here 2026</span></span></li>
@@ -575,19 +870,39 @@
       <li><time datetime="2025-06-27T19:30">19:30</time><span>Wishy</span></li>
       <li><time datetime="2025-06-27T21:30">21:30</time><span><a href="/artists/cake/">Cake</a><span class="also">Also here 2012, 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-27T16:30">16:30</time><span><a href="/artists/chaparelle/">Chaparelle</a></span></li>
       <li><time datetime="2025-06-27T17:45">17:45</time><span><a href="/artists/torres/">Torres</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2025-06-27T19:00">19:00</time><span><a href="/artists/rubblebucket/">Rubblebucket</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-6">Weekend 2 · Saturday, June 28</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T19:30">Bill from 19:30</time><span><a href="/artists/megan-thee-stallion/">Megan Thee Stallion</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2025-06-28T19:30">Bill from 19:30</time><span><a href="/artists/flo-milli/">Flo Milli</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T12:00">12:00</time><span><a href="/artists/amy-lowe-and-king-katz/">Amy Lowe &amp; King Katz</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-28T13:45">13:45</time><span>Tall Tall Trees</span></li>
@@ -595,31 +910,51 @@
       <li><time datetime="2025-06-28T17:30">17:30</time><span><a href="/artists/allison-mahal/">Allison Mahal</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-28T19:30">19:30</time><span><a href="/artists/allison-mahal/">Allison Mahal</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T12:00">12:00</time><span><a href="/artists/new-constellations/">New Constellations</a></span></li>
       <li><time datetime="2025-06-28T14:00">14:00</time><span>Bermuda Search Party</span></li>
-      <li><time datetime="2025-06-28T16:00">16:00</time><span><a href="/artists/paul-cebar-tomorrow-sound/">Paul Cebar Tomorrow Sound</a><span class="also">Also here 2010, 2019, 2021, 2022</span></span></li>
+      <li><time datetime="2025-06-28T16:00">16:00</time><span><a href="/artists/paul-cebar-tomorrow-sound/">Paul Cebar Tomorrow Sound</a><span class="also">Also here 2010, 2014, 2019, 2021, 2022</span></span></li>
       <li><time datetime="2025-06-28T18:00">18:00</time><span><a href="/artists/dumpstaphunk/">Dumpstaphunk</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2025-06-28T20:00">20:00</time><span>The Cat Empire</span></li>
       <li><time datetime="2025-06-28T22:00">22:00</time><span><a href="/artists/here-come-the-mummies/">Here Come the Mummies</a><span class="also">Also here 2010, 2011, 2022, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T19:15">19:15</time><span>Chicken P</span></li>
       <li><time datetime="2025-06-28T20:00">20:00</time><span>Chuckyy</span></li>
       <li><time datetime="2025-06-28T20:50">20:50</time><span>YTB Fatt</span></li>
       <li><time datetime="2025-06-28T21:45">21:45</time><span><a href="/artists/bossman-dlow/">BossMan Dlow</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T13:45">13:45</time><span>Rachel Bochner</span></li>
       <li><time datetime="2025-06-28T15:30">15:30</time><span>Nicotine Dolls</span></li>
       <li><time datetime="2025-06-28T17:30">17:30</time><span><a href="/artists/amble/">Amble</a></span></li>
       <li><time datetime="2025-06-28T19:30">19:30</time><span>Zach Seabaugh</span></li>
-      <li><time datetime="2025-06-28T21:30">21:30</time><span>The Fray<span class="also">Also here 2014, 2016, 2018</span></span></li>
+      <li><time datetime="2025-06-28T21:30">21:30</time><span><a href="/artists/the-fray/">The Fray</a><span class="also">Also here 2014, 2016, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T13:00">13:00</time><span>Berlyn-Lloyd Quartet</span></li>
       <li><time datetime="2025-06-28T14:45">14:45</time><span><a href="/artists/sugo/">SUGO</a><span class="also">Also here 2024, 2026</span></span></li>
@@ -628,49 +963,89 @@
       <li><time datetime="2025-06-28T20:30">20:30</time><span><a href="/artists/cassandra-lewis/">Cassandra Lewis</a></span></li>
       <li><time datetime="2025-06-28T22:15">22:15</time><span><a href="/artists/the-mavericks/">The Mavericks</a><span class="also">Also here 2013</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T14:30">14:30</time><span><a href="/artists/7000apart/">7000apart</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2025-06-28T16:15">16:15</time><span><a href="/artists/dogpark/">Dogpark</a></span></li>
       <li><time datetime="2025-06-28T18:30">18:30</time><span>Haffway</span></li>
-      <li><time datetime="2025-06-28T20:15">20:15</time><span><a href="/artists/smallpools/">Smallpools</a></span></li>
+      <li><time datetime="2025-06-28T20:15">20:15</time><span><a href="/artists/smallpools/">Smallpools</a><span class="also">Also here 2014</span></span></li>
       <li><time datetime="2025-06-28T22:00">22:00</time><span><a href="/artists/young-the-giant/">Young the Giant</a><span class="also">Also here 2011, 2016, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-06-28T14:00">14:00</time><span>The Fray<span class="also">Also here 2014, 2016, 2018</span></span></li>
+      <li><time datetime="2025-06-28T14:00">14:00</time><span><a href="/artists/the-fray/">The Fray</a><span class="also">Also here 2014, 2016, 2018</span></span></li>
       <li><time datetime="2025-06-28T16:00">16:00</time><span><a href="/artists/young-the-giant/">Young the Giant</a><span class="also">Also here 2011, 2016, 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T14:00">14:00</time><span>Brady Lee Band</span></li>
       <li><time datetime="2025-06-28T16:00">16:00</time><span><a href="/artists/wire-and-nail/">Wire &amp; Nail</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-06-28T17:45">17:45</time><span>Bryan Andrews</span></li>
       <li><time datetime="2025-06-28T19:30">19:30</time><span><a href="/artists/preston-cooper/">Preston Cooper</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-06-28T21:30">21:30</time><span>Riley Green<span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2025-06-28T21:30">21:30</time><span><a href="/artists/riley-green/">Riley Green</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-06-28T15:15">15:15</time><span>Orquesta Salsoul</span></li>
-      <li><time datetime="2025-06-28T16:30">16:30</time><span>Junior Rivera and his orchestra</span></li>
-      <li><time datetime="2025-06-28T17:45">17:45</time><span>J Torres<span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-06-28T16:30">16:30</time><span><a href="/artists/junior-rivera-and-his-orchestra/">Junior Rivera and his orchestra</a><span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2025-06-28T17:45">17:45</time><span><a href="/artists/j-torres/">J Torres</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2025-06-28T19:00">19:00</time><span>Grupo Mania</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-7">Weekend 3 · Thursday, July 3</h3>
+    <span class="n">46 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time class="untimed">No time</time><span><a href="/artists/benson-boone/">Benson Boone</a></span></li>
       <li><time class="untimed">No time</time><span><a href="/artists/bishop-briggs/">Bishop Briggs</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-07-03T12:00">12:00</time><span><a href="/artists/the-group/">The Group</a><span class="also">Also here 2021, 2024, 2026</span></span></li>
+      <li><time datetime="2025-07-03T12:00">12:00</time><span><a href="/artists/the-group/">The Group</a><span class="also">Also here 2019, 2021, 2024, 2026</span></span></li>
       <li><time datetime="2025-07-03T13:45">13:45</time><span><a href="/artists/breaking-cadence/">Breaking Cadence</a><span class="also">Also here 2021, 2026</span></span></li>
       <li><time datetime="2025-07-03T15:00">15:00</time><span><a href="/artists/breaking-cadence/">Breaking Cadence</a><span class="also">Also here 2021, 2026</span></span></li>
       <li><time datetime="2025-07-03T17:30">17:30</time><span>The People Brothers Band</span></li>
       <li><time datetime="2025-07-03T19:30">19:30</time><span>The People Brothers Band</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-03T12:00">12:00</time><span>Tangled Lines</span></li>
       <li><time datetime="2025-07-03T14:00">14:00</time><span>Luke Bower</span></li>
@@ -679,14 +1054,24 @@
       <li><time datetime="2025-07-03T20:00">20:00</time><span><a href="/artists/hey-nothing/">hey, nothing</a></span></li>
       <li><time datetime="2025-07-03T22:00">22:00</time><span><a href="/artists/mj-lenderman/">MJ Lenderman</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-07-03T15:30">15:30</time><span><a href="/artists/love-monkeys/">Love Monkeys</a><span class="also">Also here 2013, 2023</span></span></li>
-      <li><time datetime="2025-07-03T17:00">17:00</time><span><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2021, 2022, 2023, 2024, 2026</span></span></li>
+      <li><time datetime="2025-07-03T15:30">15:30</time><span><a href="/artists/love-monkeys/">Love Monkeys</a><span class="also">Also here 2013, 2014, 2023</span></span></li>
+      <li><time datetime="2025-07-03T17:00">17:00</time><span><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2019, 2021–2024, 2026</span></span></li>
       <li><time datetime="2025-07-03T19:45">19:45</time><span><a href="/artists/twinsick/">TWINSICK</a></span></li>
       <li><time datetime="2025-07-03T21:30">21:30</time><span><a href="/artists/loud-luxury/">Loud Luxury</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-03T13:45">13:45</time><span><a href="/artists/chronic-edge/">Chronic Edge</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-07-03T15:30">15:30</time><span>Enuff Z’Nuff</span></li>
@@ -694,7 +1079,12 @@
       <li><time datetime="2025-07-03T19:30">19:30</time><span>Rocket Mafia featuring Rikki Rocket</span></li>
       <li><time datetime="2025-07-03T21:30">21:30</time><span>Sebastian Bach</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-03T13:00">13:00</time><span><a href="/artists/ur-mom/">Ur Mom</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-07-03T14:45">14:45</time><span><a href="/artists/oh-geeez-not-again/">Oh Geeez, Not Again</a><span class="also">Also here 2026</span></span></li>
@@ -703,7 +1093,12 @@
       <li><time datetime="2025-07-03T20:30">20:30</time><span><a href="/artists/i-dont-know-how-but-they-found-me/">I Dont Know How But They Found Me</a></span></li>
       <li><time datetime="2025-07-03T22:15">22:15</time><span><a href="/artists/lovejoy/">Lovejoy</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-03T12:45">12:45</time><span>Aya<span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-07-03T14:30">14:30</time><span>Klassic</span></li>
@@ -713,43 +1108,78 @@
       <li><time datetime="2025-07-03T20:15">20:15</time><span><a href="/artists/gashi/">GASHI</a></span></li>
       <li><time datetime="2025-07-03T22:00">22:00</time><span><a href="/artists/ayra-starr/">Ayra Starr</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-03T14:00">14:00</time><span><a href="/artists/the-aces/">The Aces</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-07-03T16:00">16:00</time><span><a href="/artists/hey-nothing/">hey, nothing</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-07-03T14:00">14:00</time><span><a href="/artists/doozey/">Doozey</a><span class="also">Also here 2021, 2022, 2024</span></span></li>
+      <li><time datetime="2025-07-03T14:00">14:00</time><span><a href="/artists/doozey/">Doozey</a><span class="also">Also here 2014, 2019, 2021, 2022, 2024</span></span></li>
       <li><time datetime="2025-07-03T16:00">16:00</time><span>BUG MOMENT</span></li>
-      <li><time datetime="2025-07-03T17:45">17:45</time><span><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-07-03T17:45">17:45</time><span><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2025-07-03T19:30">19:30</time><span>Badflower</span></li>
       <li><time datetime="2025-07-03T21:30">21:30</time><span>311<span class="also">Also here 2010, 2011, 2013, 2016, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-03T15:15">15:15</time><span>Petti Hendrix</span></li>
       <li><time datetime="2025-07-03T16:30">16:30</time><span><a href="/artists/midwxst/">Midwxst</a></span></li>
       <li><time datetime="2025-07-03T17:45">17:45</time><span>UnoTheActivist</span></li>
       <li><time datetime="2025-07-03T19:00">19:00</time><span><a href="/artists/nettspend/">Nettspend</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-8">Weekend 3 · Friday, July 4</h3>
+    <span class="n">44 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T19:30">Bill from 19:30</time><span>Bad Omens</span></li>
       <li><time datetime="2025-07-04T19:30">Bill from 19:30</time><span>Spiritbox</span></li>
       <li><time datetime="2025-07-04T19:30">Bill from 19:30</time><span>We Came as Romans</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T12:00">12:00</time><span>Capital Soiree</span></li>
       <li><time datetime="2025-07-04T14:00">14:00</time><span><a href="/artists/lunde/">Lunde</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-07-04T16:00">16:00</time><span><a href="/artists/fuzzysurf/">Fuzzysurf</a><span class="also">Also here 2021, 2026</span></span></li>
-      <li><time datetime="2025-07-04T18:00">18:00</time><span>Everclear<span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-07-04T18:00">18:00</time><span><a href="/artists/everclear/">Everclear</a><span class="also">Also here 2021</span></span></li>
       <li><time datetime="2025-07-04T20:00">20:00</time><span>Tripping Daisy</span></li>
       <li><time datetime="2025-07-04T22:00">22:00</time><span>Fountains of Wayne</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T14:00">14:00</time><span><a href="/artists/7th-heaven/">7th heaven</a><span class="also">Also here 2010, 2022, 2026</span></span></li>
       <li><time datetime="2025-07-04T16:00">16:00</time><span>Little Texas</span></li>
@@ -757,9 +1187,14 @@
       <li><time datetime="2025-07-04T19:45">19:45</time><span><a href="/artists/frost-children/">Frost Children</a></span></li>
       <li><time datetime="2025-07-04T21:30">21:30</time><span><a href="/artists/porter-robinson/">Porter Robinson</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-07-04T12:00">12:00</time><span><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021, 2022, 2023</span></span></li>
+      <li><time datetime="2025-07-04T12:00">12:00</time><span><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021–2023</span></span></li>
       <li><time datetime="2025-07-04T13:30">13:30</time><span><a href="/artists/rico/">Rico!</a></span></li>
       <li><time datetime="2025-07-04T15:00">15:00</time><span>Headley Garage- A Led Zeppelin Tribute</span></li>
       <li><time datetime="2025-07-04T16:30">16:30</time><span>Hannah Mrozak</span></li>
@@ -767,37 +1202,62 @@
       <li><time datetime="2025-07-04T19:30">19:30</time><span>John Oates</span></li>
       <li><time datetime="2025-07-04T21:30">21:30</time><span>Richard Marx<span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T13:00">13:00</time><span>Chapped Lips</span></li>
-      <li><time datetime="2025-07-04T18:30">18:30</time><span>The Ike Reilly Assassination<span class="also">Also here 2011</span></span></li>
+      <li><time datetime="2025-07-04T18:30">18:30</time><span><a href="/artists/the-ike-reilly-assassination/">The Ike Reilly Assassination</a><span class="also">Also here 2011</span></span></li>
       <li><time datetime="2025-07-04T20:30">20:30</time><span><a href="/artists/bully/">Bully</a></span></li>
       <li><time datetime="2025-07-04T22:15">22:15</time><span><a href="/artists/social-distortion/">Social Distortion</a><span class="also">Also here 2013, 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T12:45">12:45</time><span><a href="/artists/paul-spencer-band/">Paul Spencer Band</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-07-04T14:30">14:30</time><span>Esquires II</span></li>
+      <li><time datetime="2025-07-04T14:30">14:30</time><span><a href="/artists/esquires-ii/">Esquires II</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2025-07-04T16:15">16:15</time><span>Gary Lewis and the Playboys</span></li>
       <li><time datetime="2025-07-04T18:00">18:00</time><span>Darren Kiely</span></li>
       <li><time datetime="2025-07-04T19:15">19:15</time><span>Georgie Najar</span></li>
       <li><time datetime="2025-07-04T20:15">20:15</time><span><a href="/artists/max-mcnown/">Max McNown</a></span></li>
       <li><time datetime="2025-07-04T22:30">22:30</time><span><a href="/artists/alex-warren/">Alex Warren</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T16:00">16:00</time><span><a href="/artists/alex-warren/">Alex Warren</a><span class="also">Also here 2026</span></span></li>
-      <li><time datetime="2025-07-04T18:00">18:00</time><span>Everclear<span class="also">Also here 2021</span></span></li>
+      <li><time datetime="2025-07-04T18:00">18:00</time><span><a href="/artists/everclear/">Everclear</a><span class="also">Also here 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T14:00">14:00</time><span><a href="/artists/kitty-soft-paw/">Kitty Soft Paw</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2025-07-04T16:00">16:00</time><span>Bear Supply</span></li>
-      <li><time datetime="2025-07-04T17:45">17:45</time><span><a href="/artists/cold-sweat-and-the-brew-city-horns/">Cold Sweat and the Brew City Horns</a><span class="also">Also here 2011, 2013, 2021, 2023</span></span></li>
+      <li><time datetime="2025-07-04T17:45">17:45</time><span><a href="/artists/cold-sweat-and-the-brew-city-horns/">Cold Sweat and the Brew City Horns</a><span class="also">Also here 2011, 2013, 2019, 2021, 2023</span></span></li>
       <li><time datetime="2025-07-04T19:30">19:30</time><span><a href="/artists/platinum/">Platinum</a><span class="also">Also here 2022</span></span></li>
-      <li><time datetime="2025-07-04T21:30">21:30</time><span>Chicago<span class="also">Also here 2019</span></span></li>
+      <li><time datetime="2025-07-04T21:30">21:30</time><span><a href="/artists/chicago/">Chicago</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-04T12:45">12:45</time><span>Ila Rose</span></li>
       <li><time datetime="2025-07-04T15:15">15:15</time><span>Tyler Nance</span></li>
@@ -805,20 +1265,40 @@
       <li><time datetime="2025-07-04T17:45">17:45</time><span>Tim Gleason</span></li>
       <li><time datetime="2025-07-04T19:00">19:00</time><span><a href="/artists/lanco/">LANCO</a><span class="also">Also here 2017, 2019</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-9">Weekend 3 · Saturday, July 5</h3>
+    <span class="n">42 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance Amphitheater</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T19:30">Bill from 19:30</time><span><a href="/artists/the-lumineers/">The Lumineers</a></span></li>
       <li><time datetime="2025-07-05T19:30">Bill from 19:30</time><span><a href="/artists/hippo-campus/">Hippo Campus</a><span class="also">Also here 2016, 2017, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Johnsonville Summerville</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T13:45">13:45</time><span>Mattias Thedens</span></li>
       <li><time datetime="2025-07-05T15:30">15:30</time><span>Mattias Thedens</span></li>
       <li><time datetime="2025-07-05T17:30">17:30</time><span><a href="/artists/dorsten/">Dorsten</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2025-07-05T19:30">19:30</time><span><a href="/artists/dorsten/">Dorsten</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Briggs &amp; Stratton Big Backyard</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T14:00">14:00</time><span><a href="/artists/lines-in-the-sky/">Lines in the Sky</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2025-07-05T16:00">16:00</time><span>Rivals</span></li>
@@ -826,7 +1306,12 @@
       <li><time datetime="2025-07-05T20:00">20:00</time><span><a href="/artists/dorothy/">Dorothy</a></span></li>
       <li><time datetime="2025-07-05T22:00">22:00</time><span><a href="/artists/the-warning/">The Warning</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Generac Power Stage</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T14:00">14:00</time><span>Paytra</span></li>
       <li><time datetime="2025-07-05T16:15">16:15</time><span>Ray Rizzy</span></li>
@@ -836,7 +1321,12 @@
       <li><time datetime="2025-07-05T20:15">20:15</time><span>310babii</span></li>
       <li><time datetime="2025-07-05T21:30">21:30</time><span><a href="/artists/tee-grizzley/">Tee Grizzley</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Uline Warehouse Stage</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T12:00">12:00</time><span>Would You Kindly?</span></li>
       <li><time datetime="2025-07-05T13:45">13:45</time><span>Pseutopia</span></li>
@@ -845,39 +1335,66 @@
       <li><time datetime="2025-07-05T19:30">19:30</time><span>Jinjer</span></li>
       <li><time datetime="2025-07-05T21:30">21:30</time><span>BABYMETAL</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Miller Lite Oasis Stage</h4>
+    <span class="n">3 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T18:30">18:30</time><span><a href="/artists/saxsquatch/">Saxsquatch</a></span></li>
       <li><time datetime="2025-07-05T20:30">20:30</time><span>ROME</span></li>
-      <li><time datetime="2025-07-05T22:15">22:15</time><span>Dirty Heads<span class="also">Also here 2015, 2021</span></span></li>
+      <li><time datetime="2025-07-05T22:15">22:15</time><span><a href="/artists/dirty-heads/">Dirty Heads</a><span class="also">Also here 2015, 2021</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>UScellular Connection Stage</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T14:00">14:00</time><span>Josh Ross</span></li>
       <li><time datetime="2025-07-05T16:15">16:15</time><span>Aidan Canfield</span></li>
       <li><time datetime="2025-07-05T18:30">18:30</time><span>Lauren Watkins</span></li>
       <li><time datetime="2025-07-05T22:00">22:00</time><span><a href="/artists/nate-smith/">Nate Smith</a><span class="also">Also here 2023, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>American Family Insurance House Stage</h4>
+    <span class="n">2 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T14:00">14:00</time><span>Josh Ross</span></li>
       <li><time datetime="2025-07-05T16:00">16:00</time><span><a href="/artists/the-warning/">The Warning</a><span class="also">Also here 2022</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>BMO Pavilion</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2025-07-05T14:00">14:00</time><span>Coral Moons</span></li>
       <li><time datetime="2025-07-05T16:00">16:00</time><span>Sun Blind</span></li>
       <li><time datetime="2025-07-05T17:45">17:45</time><span><a href="/artists/louie-and-the-flashbombs/">Louie &amp; The Flashbombs</a><span class="also">Also here 2022, 2026</span></span></li>
       <li><time datetime="2025-07-05T19:30">19:30</time><span><a href="/artists/the-gufs/">The Gufs</a><span class="also">Also here 2010, 2011, 2021, 2023</span></span></li>
-      <li><time datetime="2025-07-05T21:30">21:30</time><span><a href="/artists/third-eye-blind/">Third Eye Blind</a><span class="also">Also here 2011, 2015, 2017, 2019, 2022, 2026</span></span></li>
+      <li><time datetime="2025-07-05T21:30">21:30</time><span><a href="/artists/third-eye-blind/">Third Eye Blind</a><span class="also">Also here 2011, 2014, 2015, 2017, 2019, 2022, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Aurora Pavilion</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2025-07-05T12:45">12:45</time><span><a href="/artists/florentine-opera-company/">Florentine Opera Company</a><span class="also">Also here 2024, 2026</span></span></li>
+      <li><time datetime="2025-07-05T12:45">12:45</time><span><a href="/artists/florentine-opera-company/">Florentine Opera Company</a><span class="also">Also here 2019, 2024, 2026</span></span></li>
       <li><time datetime="2025-07-05T16:30">16:30</time><span>Diany Dior</span></li>
       <li><time datetime="2025-07-05T17:45">17:45</time><span>Sophie Hunter</span></li>
       <li><time datetime="2025-07-05T19:00">19:00</time><span>Show Tha Product</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Summerfest 2025 lineup</h2>
@@ -895,6 +1412,10 @@
       <li>Aidan Canfield</li>
       <li><a href="/artists/alex-warren/">Alex Warren</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/alley-eyes/">Alley Eyes</a><span class="also">Also here 2026</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 335 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/allison-mahal/">Allison Mahal</a><span class="also">Also here 2026</span></li>
       <li>Allison Russell</li>
       <li><a href="/artists/aly-and-aj/">Aly &amp; AJ</a></li>
@@ -907,11 +1428,11 @@
       <li>Augustana</li>
       <li><a href="/artists/austin-snell/">Austin Snell</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/ava-maybee/">Ava Maybee</a></li>
-      <li><a href="/artists/avenues/">Avenues</a><span class="also">Also here 2021, 2022</span></li>
+      <li><a href="/artists/avenues/">Avenues</a><span class="also">Also here 2019, 2021, 2022</span></li>
       <li>Aya<span class="also">Also here 2026</span></li>
       <li><a href="/artists/ayra-starr/">Ayra Starr</a></li>
       <li>BABYMETAL</li>
-      <li><a href="/artists/bad-boy/">Bad Boy</a><span class="also">Also here 2010, 2011, 2013, 2021, 2022</span></li>
+      <li><a href="/artists/bad-boy/">Bad Boy</a><span class="also">Also here 2010, 2011, 2013, 2014, 2019, 2021, 2022</span></li>
       <li>Bad Omens</li>
       <li><a href="/artists/bad-skin/">Bad Skin</a><span class="also">Also here 2023</span></li>
       <li>Badflower</li>
@@ -928,53 +1449,53 @@
       <li>Billy Currington<span class="also">Also here 2015, 2018</span></li>
       <li><a href="/artists/bishop-briggs/">Bishop Briggs</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/bloodywood/">Bloodywood</a></li>
-      <li><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2021, 2022, 2023, 2024, 2026</span></li>
+      <li><a href="/artists/bobby-friss/">Bobby Friss</a><span class="also">Also here 2010, 2011, 2019, 2021–2024, 2026</span></li>
       <li><a href="/artists/bombargo/">Bombargo</a></li>
       <li><a href="/artists/bossman-dlow/">BossMan Dlow</a></li>
-      <li>Bound for Branson</li>
+      <li><a href="/artists/bound-for-branson/">Bound for Branson</a><span class="also">Also here 2019</span></li>
       <li>Bow Wow</li>
       <li>Brady Lee Band</li>
       <li><a href="/artists/breaking-cadence/">Breaking Cadence</a><span class="also">Also here 2021, 2026</span></li>
       <li>Brett Newski &amp; The Bad Inventions</li>
       <li>Brie Stoner</li>
       <li>Bryan Andrews</li>
-      <li>Bryan Cherry</li>
+      <li><a href="/artists/bryan-cherry/">Bryan Cherry</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/buffalo-nichols/">Buffalo Nichols</a><span class="also">Also here 2022</span></li>
       <li>BUG MOMENT</li>
       <li><a href="/artists/bully/">Bully</a></li>
       <li><a href="/artists/cake/">Cake</a><span class="also">Also here 2012, 2013</span></li>
-      <li>Caley Conway<span class="also">Also here 2021</span></li>
+      <li><a href="/artists/caley-conway/">Caley Conway</a><span class="also">Also here 2021</span></li>
       <li>Capital Soiree</li>
       <li><a href="/artists/cassandra-lewis/">Cassandra Lewis</a></li>
       <li><a href="/artists/certified-trapper/">Certified Trapper</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/chaparelle/">Chaparelle</a></li>
       <li>Chapped Lips</li>
-      <li>Chicago<span class="also">Also here 2019</span></li>
+      <li><a href="/artists/chicago/">Chicago</a><span class="also">Also here 2019</span></li>
       <li>Chicken P</li>
       <li>Chris Haise Band</li>
-      <li><a href="/artists/christopher-s-project/">Christopher’s Project</a><span class="also">Also here 2011, 2021, 2022</span></li>
+      <li><a href="/artists/christopher-s-project/">Christopher’s Project</a><span class="also">Also here 2011, 2014, 2019, 2021, 2022</span></li>
       <li><a href="/artists/chronic-edge/">Chronic Edge</a><span class="also">Also here 2022</span></li>
       <li>Chuckyy</li>
       <li>Church of Cash</li>
       <li>CIL</li>
       <li><a href="/artists/circa-79/">Circa 79</a><span class="also">Also here 2026</span></li>
       <li>Claire Martine</li>
-      <li><a href="/artists/cold-sweat-and-the-brew-city-horns/">Cold Sweat and the Brew City Horns</a><span class="also">Also here 2011, 2013, 2021, 2023</span></li>
+      <li><a href="/artists/cold-sweat-and-the-brew-city-horns/">Cold Sweat and the Brew City Horns</a><span class="also">Also here 2011, 2013, 2019, 2021, 2023</span></li>
       <li><a href="/artists/cold-war-kids/">Cold War Kids</a><span class="also">Also here 2021, 2024</span></li>
-      <li>Collections of Colonies of Bees<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/collections-of-colonies-of-bees/">Collections of Colonies of Bees</a><span class="also">Also here 2010</span></li>
       <li>Cooper Ramsey</li>
       <li>Coral Moons</li>
-      <li>Cowboy Mouth<span class="also">Also here 2010, 2011, 2014</span></li>
+      <li><a href="/artists/cowboy-mouth/">Cowboy Mouth</a><span class="also">Also here 2010, 2011, 2014</span></li>
       <li>Daniyel</li>
       <li>Darren Kiely</li>
       <li>Dauzat St. Marie</li>
-      <li>Def Leppard<span class="also">Also here 2011, 2016, 2018</span></li>
+      <li><a href="/artists/def-leppard/">Def Leppard</a><span class="also">Also here 2011, 2016, 2018</span></li>
       <li><a href="/artists/devo/">Devo</a><span class="also">Also here 2010</span></li>
       <li>Diany Dior</li>
-      <li>Dirty Heads<span class="also">Also here 2015, 2021</span></li>
+      <li><a href="/artists/dirty-heads/">Dirty Heads</a><span class="also">Also here 2015, 2021</span></li>
       <li><a href="/artists/dispatch/">Dispatch</a><span class="also">Also here 2013, 2017, 2019</span></li>
       <li><a href="/artists/dogpark/">Dogpark</a></li>
-      <li><a href="/artists/doozey/">Doozey</a><span class="also">Also here 2021, 2022, 2024</span></li>
+      <li><a href="/artists/doozey/">Doozey</a><span class="also">Also here 2014, 2019, 2021, 2022, 2024</span></li>
       <li><a href="/artists/dorothy/">Dorothy</a></li>
       <li><a href="/artists/dorsten/">Dorsten</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/driveway-thriftdwellers/">Driveway Thriftdwellers</a><span class="also">Also here 2022</span></li>
@@ -985,12 +1506,12 @@
       <li>Enuff Z’Nuff</li>
       <li>Eric Bellinger</li>
       <li>Eric Benét<span class="also">Also here 2012</span></li>
-      <li><a href="/artists/eric-look-band/">Eric Look Band</a><span class="also">Also here 2021, 2022</span></li>
-      <li>Esquires II</li>
-      <li>Everclear<span class="also">Also here 2021</span></li>
+      <li><a href="/artists/eric-look-band/">Eric Look Band</a><span class="also">Also here 2019, 2021, 2022</span></li>
+      <li><a href="/artists/esquires-ii/">Esquires II</a><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/everclear/">Everclear</a><span class="also">Also here 2021</span></li>
       <li>Fabolous</li>
       <li><a href="/artists/flo-milli/">Flo Milli</a></li>
-      <li><a href="/artists/florentine-opera-company/">Florentine Opera Company</a><span class="also">Also here 2024, 2026</span></li>
+      <li><a href="/artists/florentine-opera-company/">Florentine Opera Company</a><span class="also">Also here 2019, 2024, 2026</span></li>
       <li><a href="/artists/foghat/">Foghat</a><span class="also">Also here 2015, 2019, 2022</span></li>
       <li>Fort Frances</li>
       <li>Fountains of Wayne</li>
@@ -1002,7 +1523,7 @@
       <li>Gary Lewis and the Playboys</li>
       <li><a href="/artists/gashi/">GASHI</a></li>
       <li>Gavin Adcock</li>
-      <li>George Thorogood &amp; The Destroyers<span class="also">Also here 2014, 2018, 2021</span></li>
+      <li><a href="/artists/george-thorogood-and-the-destroyers/">George Thorogood &amp; The Destroyers</a><span class="also">Also here 2014, 2018, 2021</span></li>
       <li>Georgie Najar</li>
       <li><a href="/artists/gigi-perez/">Gigi Perez</a></li>
       <li>Ginuwine</li>
@@ -1019,7 +1540,7 @@
       <li>Hezdes</li>
       <li><a href="/artists/hippo-campus/">Hippo Campus</a><span class="also">Also here 2016, 2017, 2024</span></li>
       <li><a href="/artists/hiss-golden-messenger/">Hiss Golden Messenger</a></li>
-      <li><a href="/artists/holy-pinto/">Holy Pinto</a><span class="also">Also here 2021, 2023</span></li>
+      <li><a href="/artists/holy-pinto/">Holy Pinto</a><span class="also">Also here 2019, 2021, 2023</span></li>
       <li>Hoodie Allen</li>
       <li><a href="/artists/hotel-california-a-salute-to-the-eagles/">Hotel California/A Salute to The Eagles</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/hozier/">Hozier</a></li>
@@ -1027,16 +1548,16 @@
       <li><a href="/artists/iann-dior/">Iann Dior</a><span class="also">Also here 2022</span></li>
       <li>Ila Rose</li>
       <li><a href="/artists/illiterate-light/">Illiterate Light</a></li>
-      <li>Immortal Girlfriend</li>
+      <li><a href="/artists/immortal-girlfriend/">Immortal Girlfriend</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/in-the-know/">In the Know</a><span class="also">Also here 2021, 2026</span></li>
       <li>Isabel Dumaa</li>
       <li>IshDARR<span class="also">Also here 2017</span></li>
-      <li>J Torres<span class="also">Also here 2021</span></li>
+      <li><a href="/artists/j-torres/">J Torres</a><span class="also">Also here 2021</span></li>
       <li>Jack Wharff &amp; The Tobacco Flatts</li>
       <li><a href="/artists/jack-s-mannequin/">Jack’s Mannequin</a><span class="also">Also here 2011</span></li>
       <li><a href="/artists/james-taylor/">James Taylor</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/japanese-breakfast/">Japanese Breakfast</a><span class="also">Also here 2023</span></li>
-      <li>Jason Mraz<span class="also">Also here 2011, 2019</span></li>
+      <li><a href="/artists/jason-mraz/">Jason Mraz</a><span class="also">Also here 2011, 2019</span></li>
       <li><a href="/artists/jason-scott-and-the-high-heat/">Jason Scott &amp; The High Heat</a></li>
       <li><a href="/artists/jazzmen/">Jazzmen</a><span class="also">Also here 2026</span></li>
       <li>Jinjer</li>
@@ -1048,17 +1569,17 @@
       <li>Josh Ross</li>
       <li><a href="/artists/joy-oladokun/">Joy Oladokun</a></li>
       <li>Jungle Baby</li>
-      <li>Junior Rivera and his orchestra</li>
+      <li><a href="/artists/junior-rivera-and-his-orchestra/">Junior Rivera and his orchestra</a><span class="also">Also here 2019</span></li>
       <li>Justin Nozuka</li>
       <li>Kashus Culpepper</li>
       <li><a href="/artists/kitty-soft-paw/">Kitty Soft Paw</a><span class="also">Also here 2021, 2022</span></li>
       <li>Klassic</li>
-      <li>Kyle Feerick<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/kyle-feerick/">Kyle Feerick</a><span class="also">Also here 2010, 2014</span></li>
       <li><a href="/artists/lainey-wilson/">Lainey Wilson</a></li>
       <li><a href="/artists/lanco/">LANCO</a><span class="also">Also here 2017, 2019</span></li>
       <li>Lauren Watkins</li>
       <li>Lecade</li>
-      <li><a href="/artists/leroy-airmaster-with-junior-brantley/">Leroy Airmaster with Junior Brantley</a><span class="also">Also here 2021, 2022</span></li>
+      <li><a href="/artists/leroy-airmaster-with-junior-brantley/">Leroy Airmaster with Junior Brantley</a><span class="also">Also here 2014, 2019, 2021, 2022</span></li>
       <li>Lille Venn</li>
       <li><a href="/artists/lindsey-stirling/">Lindsey Stirling</a><span class="also">Also here 2015, 2021</span></li>
       <li><a href="/artists/lines-in-the-sky/">Lines in the Sky</a><span class="also">Also here 2022</span></li>
@@ -1068,9 +1589,9 @@
       <li><a href="/artists/lost-orange-cat/">Lost Orange Cat</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/loud-luxury/">Loud Luxury</a></li>
       <li><a href="/artists/louie-and-the-flashbombs/">Louie &amp; The Flashbombs</a><span class="also">Also here 2022, 2026</span></li>
-      <li><a href="/artists/love-monkeys/">Love Monkeys</a><span class="also">Also here 2013, 2023</span></li>
+      <li><a href="/artists/love-monkeys/">Love Monkeys</a><span class="also">Also here 2013, 2014, 2023</span></li>
       <li><a href="/artists/lovejoy/">Lovejoy</a></li>
-      <li>Lukas Nelson<span class="also">Also here 2010</span></li>
+      <li><a href="/artists/lukas-nelson/">Lukas Nelson</a><span class="also">Also here 2010</span></li>
       <li>Luke Borchelt</li>
       <li>Luke Bower</li>
       <li><a href="/artists/lunde/">Lunde</a><span class="also">Also here 2026</span></li>
@@ -1093,10 +1614,10 @@
       <li><a href="/artists/mke-live-groove-summerfest-edition/">MKE Live Groove: Summerfest Edition</a><span class="also">Also here 2024, 2026</span></li>
       <li>Molly Tuttle</li>
       <li>Mood Medication</li>
-      <li>Motion City Soundtrack<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2021, 2022, 2023, 2026</span></li>
+      <li><a href="/artists/motion-city-soundtrack/">Motion City Soundtrack</a><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/mrs-fun/">Mrs. Fun</a><span class="also">Also here 2014, 2019, 2021–2023, 2026</span></li>
       <li>Muscadine Bloodline</li>
-      <li><a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a></li>
+      <li><a href="/artists/natasha-bedingfield/">Natasha Bedingfield</a><span class="also">Also here 2021</span></li>
       <li><a href="/artists/nate-smith/">Nate Smith</a><span class="also">Also here 2023, 2026</span></li>
       <li>Neriah</li>
       <li><a href="/artists/nettspend/">Nettspend</a></li>
@@ -1109,14 +1630,14 @@
       <li>Olive Vox</li>
       <li>Orquesta Salsoul</li>
       <li>Panchromatic Steel</li>
-      <li><a href="/artists/paul-cebar-tomorrow-sound/">Paul Cebar Tomorrow Sound</a><span class="also">Also here 2010, 2019, 2021, 2022</span></li>
+      <li><a href="/artists/paul-cebar-tomorrow-sound/">Paul Cebar Tomorrow Sound</a><span class="also">Also here 2010, 2014, 2019, 2021, 2022</span></li>
       <li><a href="/artists/paul-spencer-band/">Paul Spencer Band</a><span class="also">Also here 2026</span></li>
       <li>Paul Young</li>
       <li>Paytra</li>
       <li><a href="/artists/people-r-ugly/">People R Ugly</a></li>
       <li>Petti Hendrix</li>
       <li>Phantom Planet</li>
-      <li><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2021, 2022</span></li>
+      <li><a href="/artists/phil-vassar/">Phil Vassar</a><span class="also">Also here 2010–2013, 2015–2018, 2021, 2022</span></li>
       <li>Phoneboy</li>
       <li>Pink Halo</li>
       <li>Plain White T’s<span class="also">Also here 2018</span></li>
@@ -1125,14 +1646,14 @@
       <li><a href="/artists/preston-cooper/">Preston Cooper</a><span class="also">Also here 2026</span></li>
       <li>Pseutopia</li>
       <li>Rachel Bochner</li>
-      <li>Raine Stern<span class="also">Also here 2021</span></li>
+      <li><a href="/artists/raine-stern/">Raine Stern</a><span class="also">Also here 2019, 2021</span></li>
       <li><a href="/artists/ratboys/">Ratboys</a></li>
       <li>Ray Nitti</li>
       <li>Ray Rizzy</li>
       <li>Richard Marx<span class="also">Also here 2016</span></li>
-      <li><a href="/artists/rick-springfield/">Rick Springfield</a><span class="also">Also here 2013, 2018, 2022</span></li>
+      <li><a href="/artists/rick-springfield/">Rick Springfield</a><span class="also">Also here 2013, 2014, 2018, 2022</span></li>
       <li><a href="/artists/rico/">Rico!</a></li>
-      <li>Riley Green<span class="also">Also here 2019</span></li>
+      <li><a href="/artists/riley-green/">Riley Green</a><span class="also">Also here 2019</span></li>
       <li>Rivals</li>
       <li>Rocket Mafia featuring Rikki Rocket</li>
       <li>ROME</li>
@@ -1146,11 +1667,11 @@
       <li>Show Tha Product</li>
       <li><a href="/artists/showoff/">Showoff</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/skrilla/">Skrilla</a></li>
-      <li><a href="/artists/smallpools/">Smallpools</a></li>
+      <li><a href="/artists/smallpools/">Smallpools</a><span class="also">Also here 2014</span></li>
       <li><a href="/artists/snow-wife/">Snow Wife</a></li>
       <li><a href="/artists/social-cig/">Social Cig</a><span class="also">Also here 2026</span></li>
       <li><a href="/artists/social-distortion/">Social Distortion</a><span class="also">Also here 2013, 2018</span></li>
-      <li>Something to Do<span class="also">Also here 2010, 2011, 2021</span></li>
+      <li><a href="/artists/something-to-do/">Something to Do</a><span class="also">Also here 2010, 2011, 2019, 2021</span></li>
       <li>Sophie Hunter</li>
       <li>Spiritbox</li>
       <li>Spyro Gyra</li>
@@ -1163,21 +1684,21 @@
       <li><a href="/artists/tee-grizzley/">Tee Grizzley</a></li>
       <li><a href="/artists/tesla/">Tesla</a><span class="also">Also here 2016, 2023</span></li>
       <li><a href="/artists/the-aces/">The Aces</a><span class="also">Also here 2026</span></li>
-      <li>The Allman Betts Band</li>
+      <li><a href="/artists/the-allman-betts-band/">The Allman Betts Band</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/the-army-the-navy/">The Army, The Navy</a></li>
       <li><a href="/artists/the-avett-brothers/">The Avett Brothers</a><span class="also">Also here 2012, 2013, 2019</span></li>
       <li>The Back Alley</li>
       <li>The Cat Empire</li>
       <li><a href="/artists/the-chameleons/">The Chameleons</a></li>
-      <li>The English Beat</li>
-      <li>The Fray<span class="also">Also here 2014, 2016, 2018</span></li>
-      <li><a href="/artists/the-group/">The Group</a><span class="also">Also here 2021, 2024, 2026</span></li>
+      <li><a href="/artists/the-english-beat/">The English Beat</a></li>
+      <li><a href="/artists/the-fray/">The Fray</a><span class="also">Also here 2014, 2016, 2018</span></li>
+      <li><a href="/artists/the-group/">The Group</a><span class="also">Also here 2019, 2021, 2024, 2026</span></li>
       <li><a href="/artists/the-gufs/">The Gufs</a><span class="also">Also here 2010, 2011, 2021, 2023</span></li>
       <li><a href="/artists/the-head-and-the-heart/">The Head and the Heart</a><span class="also">Also here 2014, 2019</span></li>
       <li><a href="/artists/the-hungry-williams/">The Hungry Williams</a><span class="also">Also here 2022, 2026</span></li>
-      <li>The Ike Reilly Assassination<span class="also">Also here 2011</span></li>
+      <li><a href="/artists/the-ike-reilly-assassination/">The Ike Reilly Assassination</a><span class="also">Also here 2011</span></li>
       <li>The Isley Brothers<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/the-keystones/">The Keystones</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/the-killers/">The Killers</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/the-lumineers/">The Lumineers</a></li>
       <li>The Maine</li>
@@ -1186,21 +1707,21 @@
       <li><a href="/artists/the-producers/">The Producers</a><span class="also">Also here 2024</span></li>
       <li>The Psychedelic Furs</li>
       <li>The Quilz</li>
-      <li><a href="/artists/the-record-company/">The Record Company</a><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/the-record-company/">The Record Company</a><span class="also">Also here 2014, 2022</span></li>
       <li>The Shonn Hinton Experience</li>
       <li><a href="/artists/the-strike/">The Strike</a></li>
       <li>The Summer Set</li>
       <li><a href="/artists/the-taxmen/">The Taxmen</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/the-terry-sims-band/">The Terry Sims Band</a><span class="also">Also here 2021, 2022, 2026</span></li>
+      <li><a href="/artists/the-terry-sims-band/">The Terry Sims Band</a><span class="also">Also here 2019, 2021, 2022, 2026</span></li>
       <li><a href="/artists/the-warning/">The Warning</a><span class="also">Also here 2022</span></li>
-      <li>The Zach Pietrini Band<span class="also">Also here 2021</span></li>
-      <li><a href="/artists/third-eye-blind/">Third Eye Blind</a><span class="also">Also here 2011, 2015, 2017, 2019, 2022, 2026</span></li>
+      <li><a href="/artists/the-zach-pietrini-band/">The Zach Pietrini Band</a><span class="also">Also here 2021</span></li>
+      <li><a href="/artists/third-eye-blind/">Third Eye Blind</a><span class="also">Also here 2011, 2014, 2015, 2017, 2019, 2022, 2026</span></li>
       <li><a href="/artists/tiera-kennedy/">Tiera Kennedy</a></li>
       <li>Tim Gleason</li>
       <li>Timmy Skelly</li>
       <li><a href="/artists/tiny-habits/">Tiny Habits</a></li>
       <li>Todd Cameron</li>
-      <li><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021, 2022, 2023</span></li>
+      <li><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="also">Also here 2021–2023</span></li>
       <li><a href="/artists/torres/">Torres</a><span class="also">Also here 2021</span></li>
       <li>Tripping Daisy</li>
       <li><a href="/artists/troy-tyler/">Troy Tyler</a><span class="also">Also here 2026</span></li>
@@ -1216,8 +1737,8 @@
       <li><a href="/artists/walt-disco/">Walt Disco</a></li>
       <li><a href="/artists/wang-chung/">Wang Chung</a><span class="also">Also here 2010, 2023</span></li>
       <li>We Came as Romans</li>
-      <li><a href="/artists/willow-hill/">Willow Hill</a><span class="also">Also here 2021, 2023</span></li>
-      <li><a href="/artists/willy-porter/">Willy Porter</a><span class="also">Also here 2010, 2011, 2015, 2021, 2023</span></li>
+      <li><a href="/artists/willow-hill/">Willow Hill</a><span class="also">Also here 2019, 2021, 2023</span></li>
+      <li><a href="/artists/willy-porter/">Willy Porter</a><span class="also">Also here 2010, 2011, 2015, 2019, 2021, 2023</span></li>
       <li><a href="/artists/wire-and-nail/">Wire &amp; Nail</a><span class="also">Also here 2026</span></li>
       <li>Wishy</li>
       <li>Would You Kindly?</li>
@@ -1231,21 +1752,22 @@
       <li>Zeeblast</li>
       <li><a href="/artists/zinadelphia/">Zinadelphia</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2025 bill</h2>
     <p class="note">Acts from this lineup with the most other years at Summerfest in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/phil-vassar/">Phil Vassar</a> <span class="note">11 years: 2010, 2011, 2012, 2013, 2015, 2016, 2017, 2018, 2021, 2022, 2025</span></li>
-      <li><a href="/artists/bobby-friss/">Bobby Friss</a> <span class="note">8 years: 2010, 2011, 2021, 2022, 2023, 2024, 2025, 2026</span></li>
-      <li><a href="/artists/third-eye-blind/">Third Eye Blind</a> <span class="note">7 years: 2011, 2015, 2017, 2019, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/phil-vassar/">Phil Vassar</a> <span class="note">11 years: 2010–2013, 2015–2018, 2021, 2022, 2025</span></li>
+      <li><a href="/artists/bobby-friss/">Bobby Friss</a> <span class="note">9 years: 2010, 2011, 2019, 2021–2026</span></li>
+      <li><a href="/artists/bad-boy/">Bad Boy</a> <span class="note">8 years: 2010, 2011, 2013, 2014, 2019, 2021, 2022, 2025</span></li>
+      <li><a href="/artists/third-eye-blind/">Third Eye Blind</a> <span class="note">8 years: 2011, 2014, 2015, 2017, 2019, 2022, 2025, 2026</span></li>
+      <li><a href="/artists/mrs-fun/">Mrs. Fun</a> <span class="note">7 years: 2014, 2019, 2021–2023, 2025, 2026</span></li>
+      <li><a href="/artists/willy-porter/">Willy Porter</a> <span class="note">7 years: 2010, 2011, 2015, 2019, 2021, 2023, 2025</span></li>
       <li>311 <span class="note">6 years: 2010, 2011, 2013, 2016, 2021, 2025</span></li>
-      <li><a href="/artists/bad-boy/">Bad Boy</a> <span class="note">6 years: 2010, 2011, 2013, 2021, 2022, 2025</span></li>
-      <li><a href="/artists/willy-porter/">Willy Porter</a> <span class="note">6 years: 2010, 2011, 2015, 2021, 2023, 2025</span></li>
-      <li><a href="/artists/cold-sweat-and-the-brew-city-horns/">Cold Sweat and the Brew City Horns</a> <span class="note">5 years: 2011, 2013, 2021, 2023, 2025</span></li>
-      <li><a href="/artists/here-come-the-mummies/">Here Come the Mummies</a> <span class="note">5 years: 2010, 2011, 2022, 2024, 2025</span></li>
-      <li><a href="/artists/mrs-fun/">Mrs. Fun</a> <span class="note">5 years: 2021, 2022, 2023, 2025, 2026</span></li>
-      <li><a href="/artists/paul-cebar-tomorrow-sound/">Paul Cebar Tomorrow Sound</a> <span class="note">5 years: 2010, 2019, 2021, 2022, 2025</span></li>
+      <li><a href="/artists/christopher-s-project/">Christopher’s Project</a> <span class="note">6 years: 2011, 2014, 2019, 2021, 2022, 2025</span></li>
+      <li><a href="/artists/cold-sweat-and-the-brew-city-horns/">Cold Sweat and the Brew City Horns</a> <span class="note">6 years: 2011, 2013, 2019, 2021, 2023, 2025</span></li>
+      <li><a href="/artists/doozey/">Doozey</a> <span class="note">6 years: 2014, 2019, 2021, 2022, 2024, 2025</span></li>
     </ul>
   </section>
   <section aria-labelledby="years-h">
@@ -1268,10 +1790,12 @@
       <li><a href="/past/summerfest-2011/">2011</a></li>
       <li><a href="/past/summerfest-2010/">2010</a></li>
     </ul>
+    <p class="shared"><strong>15 of the 347 acts</strong> are on the <a href="/past/summerfest-2024/">2024 bill</a> too: <a href="/artists/414bigfrank/">414bigfrank</a>, <a href="/artists/7000apart/">7000apart</a>, <a href="/artists/bobby-friss/">Bobby Friss</a>, <a href="/artists/certified-trapper/">Certified Trapper</a>, <a href="/artists/cold-war-kids/">Cold War Kids</a>, <a href="/artists/doozey/">Doozey</a>, <a href="/artists/florentine-opera-company/">Florentine Opera Company</a>, <a href="/artists/freddy-jones-band/">Freddy Jones Band</a> and 7 more.</p>
+    <p class="shared"><strong>42 of the 347 acts</strong> are on the <a href="/f/summerfest-2026/">2026 bill</a> too: <a href="/artists/7th-heaven/">7th heaven</a>, <a href="/artists/adam-warner/">Adam Warner</a>, <a href="/artists/alex-warren/">Alex Warren</a>, <a href="/artists/alley-eyes/">Alley Eyes</a>, <a href="/artists/allison-mahal/">Allison Mahal</a>, <a href="/artists/amy-lowe-and-king-katz/">Amy Lowe &amp; King Katz</a>, Aya, <a href="/artists/ben-mulwana/">Ben Mulwana</a> and 34 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from milwaukeemag.com. “Bill from” is the start of a bill several acts shared; the source gives no time for each act. June 21: published schedules disagree on when the amphitheater show started, so it has no time here. July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here. Source read 2026-12-08.</p>
+    <p class="note">The day, stage and time of each set are from milwaukeemag.com. “Bill from” is the start of a bill several acts shared; the source gives no time for each act. June 21: published schedules disagree on when the amphitheater show started, so it has no time here. July 3: published schedules disagree on which acts shared the amphitheater show, so it has no time here.</p>
     <ul class="src">
       <li><a href="https://www.milwaukeemag.com/2025-summerfest-lineup/" rel="nofollow noopener">Here’s the 2025 Summerfest Lineup</a></li>
       <li><a href="https://milwaukeerecord.com/music/hey-heres-the-2025-summerfest-lineup/" rel="nofollow noopener">Report on milwaukeerecord.com</a></li>
@@ -1280,7 +1804,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

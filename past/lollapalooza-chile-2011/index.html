@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "Lollapalooza Chile 2011",
     "url": "https://plursky.com/past/lollapalooza-chile-2011/",
+    "description": "Lollapalooza Chile 2011 set times: 60 sets on 5 stages at Parque O'Higgins, Apr 2–3, 2011. Every day and stage, with The Killers, Kanye West and Armin van Buuren.",
     "startDate": "2011-04-02",
     "endDate": "2011-04-03",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,22 +225,36 @@
   <span class="stamp">Past edition</span>
   <h1>Lollapalooza Chile 2011</h1>
   <p class="meta">Apr 2–3, 2011 · Parque O'Higgins</p>
-  <p class="intro">Lollapalooza Chile 2011 set times and lineup: 60 sets on 5 stages at Parque O'Higgins, Apr 2–3, 2011. The day, stage and time of each set are from tryhumble.com.</p>
+  <p class="intro">Lollapalooza Chile 2011 set times and lineup: 60 sets on 5 stages at Parque O'Higgins, Apr 2–3, 2011, with <a href="/artists/the-killers/">The Killers</a>, <a href="/artists/kanye-west/">Kanye West</a> and <a href="/artists/armin-van-buuren/">Armin van Buuren</a>.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=lollapalooza-chile-2011">Open Lollapalooza Chile 2011 in Plursky</a><a class="btn ghost" href="/f/lollapalooza-chile-2027/">Lollapalooza Chile 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">Lollapalooza Chile 2011 set times</h2>
     <p class="note">60 sets on 5 stages. All times local (Santiago time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Saturday, April 2</h3>
+    <span class="n">30 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Claro</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-02T12:45">12:45 – 13:45</time><span><a href="/artists/los-bunkers/">Los Bunkers</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2011-04-02T14:45">14:45 – 16:00</time><span><a href="/artists/cypress-hill/">Cypress Hill</a><span class="also">Also here 2015</span></span></li>
-      <li><time datetime="2011-04-02T17:15">17:15 – 18:15</time><span>Ben Harper</span></li>
+      <li><time datetime="2011-04-02T17:15">17:15 – 18:15</time><span><a href="/artists/ben-harper/">Ben Harper</a></span></li>
       <li><time datetime="2011-04-02T19:30">19:30 – 21:00</time><span><a href="/artists/deftones/">Deftones</a><span class="also">Also here 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Coca-Cola</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-02T12:00">12:00 – 12:45</time><span><a href="/artists/francisca-valenzuela/">Francisca Valenzuela</a><span class="also">Also here 2014, 2019, 2024</span></span></li>
       <li><time datetime="2011-04-02T13:45">13:45 – 14:45</time><span><a href="/artists/steel-pulse/">Steel Pulse</a></span></li>
@@ -222,14 +262,24 @@
       <li><time datetime="2011-04-02T18:15">18:15 – 19:30</time><span><a href="/artists/the-national/">The National</a><span class="also">Also here 2018</span></span></li>
       <li><time datetime="2011-04-02T21:00">21:00 – 23:00</time><span><a href="/artists/the-killers/">The Killers</a><span class="also">Also here 2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">4 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-02T12:45">12:45 – 13:30</time><span>Magic Twins</span></li>
       <li><time datetime="2011-04-02T14:45">14:45 – 15:30</time><span><a href="/artists/power-peralta/">Power Peralta</a><span class="also">Also here 2015, 2022</span></span></li>
-      <li><time datetime="2011-04-02T16:45">16:45 – 17:30</time><span>Los Pulentos</span></li>
+      <li><time datetime="2011-04-02T16:45">16:45 – 17:30</time><span><a href="/artists/los-pulentos/">Los Pulentos</a><span class="also">Also here 2019</span></span></li>
       <li><time datetime="2011-04-02T18:45">18:45 – 19:30</time><span>Achú</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>LG</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-02T12:00">12:00 – 12:30</time><span>Ital (CL)</span></li>
       <li><time datetime="2011-04-02T12:45">12:45 – 13:30</time><span>New Kids on the Noise</span></li>
@@ -241,7 +291,12 @@
       <li><time datetime="2011-04-02T20:00">20:00 – 20:55</time><span><a href="/artists/empire-of-the-sun/">Empire of the Sun</a></span></li>
       <li><time datetime="2011-04-02T21:15">21:15 – 22:45</time><span><a href="/artists/fatboy-slim/">Fatboy Slim</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tech</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-02T12:00">12:00 – 12:30</time><span>Devil Presley</span></li>
       <li><time datetime="2011-04-02T12:45">12:45 – 13:15</time><span><a href="/artists/astro-cl/">Astro (CL)</a><span class="also">Also here 2015</span></span></li>
@@ -252,16 +307,31 @@
       <li><time datetime="2011-04-02T18:30">18:30 – 19:30</time><span>Datarock</span></li>
       <li><time datetime="2011-04-02T20:00">20:00 – 21:00</time><span>CSS</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Sunday, April 3</h3>
+    <span class="n">30 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Claro</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-03T12:00">12:00 – 12:30</time><span><a href="/artists/quique-neira/">Quique Neira</a><span class="also">Also here 2015, 2018</span></span></li>
-      <li><time datetime="2011-04-03T13:30">13:30 – 14:30</time><span>Todos Tus Muertos<span class="also">Also here 2016</span></span></li>
+      <li><time datetime="2011-04-03T13:30">13:30 – 14:30</time><span><a href="/artists/todos-tus-muertos/">Todos Tus Muertos</a><span class="also">Also here 2016</span></span></li>
       <li><time datetime="2011-04-03T15:30">15:30 – 16:30</time><span><a href="/artists/chico-trujillo/">Chico Trujillo</a></span></li>
-      <li><time datetime="2011-04-03T17:30">17:30 – 18:30</time><span>Sublime with Rome</span></li>
+      <li><time datetime="2011-04-03T17:30">17:30 – 18:30</time><span><a href="/artists/sublime-with-rome/">Sublime with Rome</a></span></li>
       <li><time datetime="2011-04-03T19:30">19:30 – 21:00</time><span><a href="/artists/jane-s-addiction/">Jane's Addiction</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Coca-Cola</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-03T12:30">12:30 – 13:30</time><span>Mala Rodríguez</span></li>
       <li><time datetime="2011-04-03T14:30">14:30 – 15:30</time><span>311</span></li>
@@ -269,15 +339,25 @@
       <li><time datetime="2011-04-03T18:30">18:30 – 19:30</time><span><a href="/artists/thirty-seconds-to-mars/">Thirty Seconds to Mars</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2011-04-03T21:00">21:00 – 23:00</time><span><a href="/artists/kanye-west/">Kanye West</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Kidzapalooza</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-03T12:45">12:45 – 13:30</time><span>Cuchara (CL)</span></li>
       <li><time datetime="2011-04-03T14:45">14:45 – 15:30</time><span>Fractal (CL) &amp; Joe Vasconcellos</span></li>
       <li><time datetime="2011-04-03T16:30">16:30 – 17:30</time><span>Achú &amp; Los Plumabits</span></li>
       <li><time datetime="2011-04-03T18:30">18:30 – 18:50</time><span><a href="/artists/power-peralta/">Power Peralta</a><span class="also">Also here 2015, 2022</span></span></li>
-      <li><time datetime="2011-04-03T18:50">18:50 – 19:30</time><span>Los Pulentos</span></li>
+      <li><time datetime="2011-04-03T18:50">18:50 – 19:30</time><span><a href="/artists/los-pulentos/">Los Pulentos</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>LG</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-03T12:15">12:15 – 13:00</time><span><a href="/artists/matanza/">Matanza</a><span class="also">Also here 2015, 2018</span></span></li>
       <li><time datetime="2011-04-03T13:15">13:15 – 14:00</time><span><a href="/artists/javiera-mena/">Javiera Mena</a><span class="also">Also here 2016, 2022</span></span></li>
@@ -287,7 +367,12 @@
       <li><time datetime="2011-04-03T18:45">18:45 – 20:00</time><span><a href="/artists/boys-noize/">Boys Noize</a></span></li>
       <li><time datetime="2011-04-03T20:30">20:30 – 22:30</time><span><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2023</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Tech</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2011-04-03T12:00">12:00 – 12:30</time><span>Mundano (CL)</span></li>
       <li><time datetime="2011-04-03T12:45">12:45 – 13:15</time><span><a href="/artists/como-asesinar-a-felipes/">Como Asesinar a Felipes</a><span class="also">Also here 2018, 2026</span></span></li>
@@ -298,6 +383,8 @@
       <li><time datetime="2011-04-03T18:30">18:30 – 19:30</time><span><a href="/artists/the-drums/">The Drums</a></span></li>
       <li><time datetime="2011-04-03T20:00">20:00 – 21:00</time><span><a href="/artists/cold-war-kids/">Cold War Kids</a></span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Lollapalooza Chile 2011 lineup</h2>
@@ -309,12 +396,16 @@
       <li><a href="/artists/ana-tijoux/">Ana Tijoux</a><span class="also">Also here 2014, 2015, 2019, 2024</span></li>
       <li><a href="/artists/armin-van-buuren/">Armin van Buuren</a><span class="also">Also here 2023</span></li>
       <li><a href="/artists/astro-cl/">Astro (CL)</a><span class="also">Also here 2015</span></li>
-      <li>Ben Harper</li>
+      <li><a href="/artists/ben-harper/">Ben Harper</a></li>
       <li><a href="/artists/bomba-estereo/">Bomba Estéreo</a><span class="also">Also here 2017</span></li>
       <li><a href="/artists/boys-noize/">Boys Noize</a></li>
       <li><a href="/artists/cat-power/">Cat Power</a></li>
       <li><a href="/artists/chico-trujillo/">Chico Trujillo</a></li>
       <li><a href="/artists/cold-war-kids/">Cold War Kids</a></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 46 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/como-asesinar-a-felipes/">Como Asesinar a Felipes</a><span class="also">Also here 2018, 2026</span></li>
       <li>CSS</li>
       <li>Cuchara (CL)</li>
@@ -341,7 +432,7 @@
       <li><a href="/artists/kanye-west/">Kanye West</a></li>
       <li><a href="/artists/latin-bitman/">Latin Bitman</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/los-bunkers/">Los Bunkers</a><span class="also">Also here 2026</span></li>
-      <li>Los Pulentos</li>
+      <li><a href="/artists/los-pulentos/">Los Pulentos</a><span class="also">Also here 2019</span></li>
       <li>Magic Twins</li>
       <li>Mala Rodríguez</li>
       <li><a href="/artists/matanza/">Matanza</a><span class="also">Also here 2015, 2018</span></li>
@@ -351,17 +442,18 @@
       <li><a href="/artists/power-peralta/">Power Peralta</a><span class="also">Also here 2015, 2022</span></li>
       <li><a href="/artists/quique-neira/">Quique Neira</a><span class="also">Also here 2015, 2018</span></li>
       <li><a href="/artists/steel-pulse/">Steel Pulse</a></li>
-      <li>Sublime with Rome</li>
+      <li><a href="/artists/sublime-with-rome/">Sublime with Rome</a></li>
       <li><a href="/artists/the-drums/">The Drums</a></li>
       <li><a href="/artists/the-flaming-lips/">The Flaming Lips</a></li>
       <li><a href="/artists/the-ganjas/">The Ganjas</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/the-killers/">The Killers</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/the-national/">The National</a><span class="also">Also here 2018</span></li>
       <li><a href="/artists/thirty-seconds-to-mars/">Thirty Seconds to Mars</a><span class="also">Also here 2024</span></li>
-      <li>Todos Tus Muertos<span class="also">Also here 2016</span></li>
+      <li><a href="/artists/todos-tus-muertos/">Todos Tus Muertos</a><span class="also">Also here 2016</span></li>
       <li><a href="/artists/toy-selectah/">Toy Selectah</a></li>
       <li><a href="/artists/zeta-bosio/">Zeta Bosio</a></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2011 bill</h2>
@@ -398,10 +490,11 @@
       <li><a href="/past/lollapalooza-chile-2012/">2012</a></li>
       <li><strong aria-current="page">2011</strong></li>
     </ul>
+    <p class="shared"><strong>1 of the 58 acts</strong> is on the <a href="/past/lollapalooza-chile-2012/">2012 bill</a> too: <a href="/artists/perryetty/">PerryEtty</a>.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are from tryhumble.com. Source read 2026-12-16.</p>
+    <p class="note">The day, stage and time of each set are from tryhumble.com.</p>
     <ul class="src">
       <li><a href="https://tryhumble.com/festivals/lollapalooza-chile-2011" rel="nofollow noopener">Lollapalooza Chile 2011 Set Times &amp; Lineup — April 2 - 3, 2011 • Humble</a></li>
     </ul>
@@ -409,7 +502,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-22">2026-12-22</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

@@ -5,7 +5,7 @@
  "year": 2010,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -21,35 +21,19 @@
   {
    "id": "hard-summer-2010:harder-stage",
    "name": "HARDER Stage"
+  },
+  {
+   "id": "hard-summer-2010:no-set-time-found",
+   "name": "No set time found"
   }
  ],
  "artists": [
-  {
-   "id": "hard-summer-2010:destructo",
-   "name": "Destructo",
-   "key": "destructo",
-   "performers": [
-    "destructo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
-   ]
-  },
   {
    "id": "hard-summer-2010:soulwax",
    "name": "Soulwax",
    "key": "soulwax",
    "performers": [
     "soulwax"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -58,12 +42,6 @@
    "key": "major-lazer",
    "performers": [
     "major-lazer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -72,12 +50,6 @@
    "key": "crystal-castles",
    "performers": [
     "crystal-castles"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -86,12 +58,6 @@
    "key": "diplo",
    "performers": [
     "diplo"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -100,12 +66,6 @@
    "key": "erol-alkan",
    "performers": [
     "erol-alkan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -114,12 +74,6 @@
    "key": "green-velvet",
    "performers": [
     "green-velvet"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -128,12 +82,6 @@
    "key": "the-twelves",
    "performers": [
     "the-twelves"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -142,12 +90,6 @@
    "key": "breakbot",
    "performers": [
     "breakbot"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -156,12 +98,6 @@
    "key": "theophilus-london",
    "performers": [
     "theophilus-london"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -170,12 +106,6 @@
    "key": "rory-phillips",
    "performers": [
     "rory-phillips"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -184,12 +114,6 @@
    "key": "afghanistan",
    "performers": [
     "afghanistan"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:hard-stage"
-    }
    ]
   },
   {
@@ -198,12 +122,6 @@
    "key": "digitalism",
    "performers": [
     "digitalism"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -212,12 +130,6 @@
    "key": "tiga",
    "performers": [
     "tiga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -226,12 +138,6 @@
    "key": "proxy",
    "performers": [
     "proxy"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -240,12 +146,6 @@
    "key": "flying-lotus",
    "performers": [
     "flying-lotus"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -254,12 +154,6 @@
    "key": "caspa",
    "performers": [
     "caspa"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -268,12 +162,6 @@
    "key": "skream",
    "performers": [
     "skream"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -282,12 +170,6 @@
    "key": "benga",
    "performers": [
     "benga"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -296,12 +178,6 @@
    "key": "switch",
    "performers": [
     "switch"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -310,12 +186,6 @@
    "key": "sinden",
    "performers": [
     "sinden"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -324,12 +194,6 @@
    "key": "the-gaslamp-killer",
    "performers": [
     "the-gaslamp-killer"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -338,12 +202,6 @@
    "key": "sticky",
    "performers": [
     "sticky"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
    ]
   },
   {
@@ -352,18 +210,214 @@
    "key": "keith-2-0",
    "performers": [
     "keith-2-0"
-   ],
-   "appearances": [
-    {
-     "day": 1,
-     "stageId": "hard-summer-2010:harder-stage"
-    }
+   ]
+  },
+  {
+   "id": "hard-summer-2010:destructo",
+   "name": "Destructo",
+   "key": "destructo",
+   "performers": [
+    "destructo"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "hard-summer-2010:d1:hard-stage:2300:soulwax",
+   "artistId": "hard-summer-2010:soulwax",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:2140:major-lazer",
+   "artistId": "hard-summer-2010:major-lazer",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "21:40",
+   "end": "22:40"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:2020:crystal-castles",
+   "artistId": "hard-summer-2010:crystal-castles",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1900:diplo",
+   "artistId": "hard-summer-2010:diplo",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1800:erol-alkan",
+   "artistId": "hard-summer-2010:erol-alkan",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1700:green-velvet",
+   "artistId": "hard-summer-2010:green-velvet",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1600:the-twelves",
+   "artistId": "hard-summer-2010:the-twelves",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1515:breakbot",
+   "artistId": "hard-summer-2010:breakbot",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1430:theophilus-london",
+   "artistId": "hard-summer-2010:theophilus-london",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "14:30",
+   "end": "15:15"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1345:rory-phillips",
+   "artistId": "hard-summer-2010:rory-phillips",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "13:45",
+   "end": "14:30"
+  },
+  {
+   "id": "hard-summer-2010:d1:hard-stage:1300:afghanistan",
+   "artistId": "hard-summer-2010:afghanistan",
+   "day": 1,
+   "stageId": "hard-summer-2010:hard-stage",
+   "start": "13:00",
+   "end": "13:45"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:2300:digitalism",
+   "artistId": "hard-summer-2010:digitalism",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:2200:tiga",
+   "artistId": "hard-summer-2010:tiga",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:2100:proxy",
+   "artistId": "hard-summer-2010:proxy",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:2000:flying-lotus",
+   "artistId": "hard-summer-2010:flying-lotus",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1900:caspa",
+   "artistId": "hard-summer-2010:caspa",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1800:skream",
+   "artistId": "hard-summer-2010:skream",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1700:benga",
+   "artistId": "hard-summer-2010:benga",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1600:switch",
+   "artistId": "hard-summer-2010:switch",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1500:sinden",
+   "artistId": "hard-summer-2010:sinden",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "15:00",
+   "end": "16:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1400:the-gaslamp-killer",
+   "artistId": "hard-summer-2010:the-gaslamp-killer",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "14:00",
+   "end": "15:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1315:sticky",
+   "artistId": "hard-summer-2010:sticky",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "13:15",
+   "end": "14:00"
+  },
+  {
+   "id": "hard-summer-2010:d1:harder-stage:1230:keith-2-0",
+   "artistId": "hard-summer-2010:keith-2-0",
+   "day": 1,
+   "stageId": "hard-summer-2010:harder-stage",
+   "start": "12:30",
+   "end": "13:15"
+  },
+  {
+   "id": "hard-summer-2010:d1:no-set-time-found:billed:destructo",
+   "artistId": "hard-summer-2010:destructo",
+   "day": 1,
+   "stageId": "hard-summer-2010:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
    "kind": "press",
@@ -371,20 +425,36 @@
    "url": "https://laist.com/news/entertainment/hard-summer-take-two",
    "title": "Take Two: HARD Summer Announces Set Times",
    "publisher": "LAist",
-   "published": "2010-08-02",
-   "fetchedAt": "2026-12-03",
-   "fetchedVia": "exa",
+   "published": "2010-08-01",
+   "fetchedAt": "2026-12-26",
+   "fetchedVia": "http",
    "scope": "full",
-   "sha256": "9bdae2692ca7268ef36ad30a200f60797ec6856317c85e0daf00bf75b611e990",
-   "bytes": 1852
+   "sha256": "509e3456add0faad31596411fa62f93e850555aea26221baa0a40892772f02fb",
+   "bytes": 5658
   },
   "captures": [
    {
-    "page": "lineup",
+    "page": "schedule",
     "url": "https://laist.com/news/entertainment/hard-summer-take-two",
-    "fetchedAt": "2026-12-03",
-    "sha256": "9bdae2692ca7268ef36ad30a200f60797ec6856317c85e0daf00bf75b611e990"
+    "fetchedAt": "2026-12-26",
+    "sha256": "509e3456add0faad31596411fa62f93e850555aea26221baa0a40892772f02fb"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "laist.com",
+    "url": "https://laist.com/news/entertainment/hard-summer-take-two",
+    "title": "Take Two: HARD Summer Announces Set Times",
+    "publisher": "LAist",
+    "published": "2010-08-02",
+    "fetchedAt": "2026-12-03",
+    "fetchedVia": "exa",
+    "scope": "full",
+    "sha256": "9bdae2692ca7268ef36ad30a200f60797ec6856317c85e0daf00bf75b611e990",
+    "bytes": 1852
+   },
+   "acts": 1
+  }
  }
 }

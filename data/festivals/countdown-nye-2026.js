@@ -3,8 +3,8 @@
 // Dec 31, 2026–Jan 1, 2027
 // ═══════════════════════════════════════════════════════════════════════
 // LINEUP + NIGHT SPLIT. The official lineup page names the artists and the
-// night each plays. No stage assignments, set times or site map are
-// published. Those gaps stay empty rather than borrowing 2025 data or guessing.
+// night each plays and, since December 2026, its stage. No set times or 2026
+// site map are published. Those gaps stay empty rather than guessed.
 //
 // SOURCE poster (the record until 2026-11-08), embedded on
 // countdownnye.com/, uploaded 2026-09-21:
@@ -35,9 +35,9 @@
 // NOS Events Center, 689 S E St., 4 PM–2 AM, 18+ entry and 21+ alcohol. That
 // page's dated block reads "Thursday, December 31, 2025 + Friday, January 1"
 // (re-read 2026-09-24). The weekday fits 2026 but the year says 2025, so the
-// block is not provably this edition's. Lane ruling 2026-09-24: no hours field
-// until the page prints a block dated for Dec 31, 2026 (the edition gate,
-// editionHours() in scripts/lib/festival-page-data.mjs, refuses anything else).
+// block was not provably this edition's (lane ruling 2026-09-24: no hours field
+// until it is). RE-READ 2026-12-26: it now reads "Thursday, December 31, 2026 +
+// Friday, January 1, 2027", Festival Hours 4:00pm – 2:00am, so the hours ship.
 // SOURCE venue geometry: OpenStreetMap way 563078901, legal name "National
 // Orange Show & Event Center". The same surveyed venue data already used by
 // Escape 2026 is reused here; no festival layout is inferred from it.
@@ -47,23 +47,121 @@
 // page: Awsumo, Baauer, Cardo, CHVPMAN, ELLA, JRuiz, Lyøn, NAR, Ronald,
 // Valentina Soto. Added: Baauer (the registry's Baauer, billed at Countdown
 // NYE 2016) and Lyøn (no artist record, no exact-name Spotify artist).
-// HELD, listed here so the gap stays visible: the app looks up a face by
-// name for every act, and nothing ties these names to the profile it would
-// show. Awsumo, Cardo, CHVPMAN, JRuiz, Valentina Soto: an exact-name Spotify
-// artist; ELLA, NAR, Ronald: common names (NAR would also join III Points
-// 2019's "Nar"). Add each once a source ties the act to an identity.
-// The page now also lists acts by stage; those rows land separately.
+// The other eight were held because nothing ties these names to the profile
+// the app would show. RE-READ 2026-12-26: the page still bills all eight, so
+// they are listed as printed and marked unlinked: name and night, and no
+// borrowed photo. NAR is a "namesake": III Points 2019 bills another Nar.
+// The page now also lists acts by stage.
+// RE-READ 2026-12-27 (cache-busted, twice): 79 acts, each on a night and a
+// stage. NICK ROSE is new and "Discovery Project" is gone: it has the night and
+// stage that slot had (Thursday, The Mothership), so the slot's row became this act's.
+// 33 Below is still on neither list and its bio says so.
 // RE-READ 2026-12-19 (cache-busted): the same 10 new names and 33 Below
 // still absent; nothing else changed since Dec 17.
 //
-// NOT PUBLISHED: stage assignments, set times, 2026 stage names, stage
-// positions and 2026 map. Every act sits on its night, unplaced and untimed.
+// NOT PUBLISHED: set times, stage positions and the 2026 map (/map/ still
+// shows 2025's). Every act sits on its night and stage, untimed.
 // The app uses real basemap tiles and the surveyed venue footprint.
 (function () {
   "use strict";
 
-  const STAGES = [];
+  // Names as the lineup page's "By Stage" headings print them. The page gives
+  // no positions, so stages carry none.
+  const STAGES = [
+    { id: "mothership", name: "The Mothership", short: "MOTHERSHIP", color: "#A78BFA", size: 1 },
+    { id: "nebula", name: "Nebula", short: "NEBULA", color: "#F472B6", size: 1 },
+    { id: "area51", name: "Area 51", short: "AREA 51", color: "#4ADE80", size: 1 },
+    { id: "twilight", name: "Twilight Zone", short: "TWILIGHT", color: "#60A5FA", size: 1 },
+    { id: "beatbox", name: "Beatbox Stage", short: "BEATBOX", color: "#FBBF24", size: 1,
+      desc: "Also lists ECCHI.MP4, ESSE, Jev, Kelland and SINCERA" },
+  ];
   const AMENITIES = [];
+  // Stage per act from countdownnye.com/lineup/ "By Stage", read 2026-12-27:
+  // 79 acts. Five are listed on two stages. An act holds one stage here, so
+  // the first one is used and the bio names both, until set times say when
+  // each one plays where.
+  const STAGE_OF = {
+    "cdny-acraze": ["nebula"],
+    "cdny-ahee": ["area51"],
+    "cdny-alesso": ["mothership"],
+    "cdny-archie-hamilton": ["twilight"],
+    "cdny-arlo": ["mothership"],
+    "cdny-awsumo": ["beatbox"],
+    "cdny-aych": ["area51"],
+    "cdny-baauer": ["nebula"],
+    "cdny-blaise-bracic": ["twilight"],
+    "cdny-borne": ["nebula"],
+    "cdny-brandon": ["nebula"],
+    "cdny-bunt": ["mothership"],
+    "cdny-bushbaby": ["twilight"],
+    "cdny-cardo": ["beatbox"],
+    "cdny-chozen": ["area51"],
+    "cdny-chvpman": ["beatbox"],
+    "cdny-crumb-pit": ["area51"],
+    "cdny-deathpact": ["area51"],
+    "cdny-dj-diesel": ["area51"],
+    "cdny-dj-guestlist": ["twilight"],
+    "cdny-dj-snake": ["mothership"],
+    "cdny-dmina": ["twilight"],
+    "cdny-ecchi-mp4": ["nebula", "beatbox"],
+    "cdny-ella": ["beatbox"],
+    "cdny-esse": ["nebula", "beatbox"],
+    "cdny-flosstradamus": ["nebula"],
+    "cdny-ghengar": ["area51"],
+    "cdny-gordo": ["mothership"],
+    "cdny-gorillat": ["area51"],
+    "cdny-gravedgr": ["twilight"],
+    "cdny-green-matter": ["area51"],
+    "cdny-heyz-b2b-tynan": ["area51"],
+    "cdny-hills": ["nebula"],
+    "cdny-hol": ["area51"],
+    "cdny-jaden-bojsen": ["nebula"],
+    "cdny-james-hype": ["mothership"],
+    "cdny-jessica-audiffred": ["area51"],
+    "cdny-jev": ["mothership", "beatbox"],
+    "cdny-joshwa": ["twilight"],
+    "cdny-jruiz": ["beatbox"],
+    "cdny-kelland": ["mothership", "beatbox"],
+    "cdny-khrome": ["twilight"],
+    "cdny-kloud": ["twilight"],
+    "cdny-lavern": ["mothership"],
+    "cdny-loud-luxury": ["mothership"],
+    "cdny-lucky": ["area51"],
+    "cdny-lyny-b2b-peekaboo": ["area51"],
+    "cdny-lyon": ["beatbox"],
+    "cdny-madvktm": ["area51"],
+    "cdny-marshmello": ["mothership"],
+    "cdny-matroda": ["nebula"],
+    "cdny-mija-b2b-sim0ne": ["twilight"],
+    "cdny-nar": ["beatbox"],
+    "cdny-nghtmre": ["nebula"],
+    "cdny-nick-rose": ["mothership"],
+    "cdny-noise-mafia": ["twilight"],
+    "cdny-of-the-trees": ["area51"],
+    "cdny-oliver-heldens": ["nebula"],
+    "cdny-r3hab": ["mothership"],
+    "cdny-ranger-trucco": ["twilight"],
+    "cdny-rinzen": ["nebula"],
+    "cdny-ronald": ["beatbox"],
+    "cdny-rz": ["mothership"],
+    "cdny-s-y-n-svdden-death-yvm3-nimda": ["area51"],
+    "cdny-seven-lions": ["nebula"],
+    "cdny-sincera": ["twilight", "beatbox"],
+    "cdny-skilah": ["mothership"],
+    "cdny-smoakland": ["area51"],
+    "cdny-space-laces": ["area51"],
+    "cdny-subtronics": ["mothership"],
+    "cdny-taiki-nulight": ["nebula"],
+    "cdny-tchami": ["mothership"],
+    "cdny-tobehonest": ["twilight"],
+    "cdny-tokimonsta": ["nebula"],
+    "cdny-troyboi": ["nebula"],
+    "cdny-valentina-soto": ["beatbox"],
+    "cdny-walker-and-royce": ["nebula"],
+    "cdny-wax-motif": ["mothership"],
+    "cdny-zingara": ["area51"],
+  };
+  const stageNames = ids => STAGES.filter(s => ids.includes(s.id)).map(s => s.name).join(" and ");
   const SCHEDULE = {};
   const scheduled = act => {
     const s = SCHEDULE[act.id];
@@ -72,13 +170,15 @@
     return { ...rest, stage: s[0], start: s[1], end: s[2], day: s[3] ?? act.day,
       bio: "Playing Countdown NYE 2026." };
   };
-  const mk = (id, name, day) => scheduled({
+  const mk = (id, name, day, unlinked) => scheduled({
     id, name, genre: "—", country: "—",
-    stage: null, day, start: "", end: "", tier: 2,
+    stage: (STAGE_OF[id] || [null])[0], day, start: "", end: "", tier: 2,
     img: "linear-gradient(135deg, #06b6d4, #07031a)",
-    bio: "Playing Countdown NYE 2026. Stage and set time are not " +
-         "published yet.",
+    bio: STAGE_OF[id]
+      ? `Playing Countdown NYE 2026, listed at ${stageNames(STAGE_OF[id])}. Set time is not published yet.`
+      : "Playing Countdown NYE 2026 according to its poster. The festival's lineup page did not list this act on December 27, 2026.",
     provisional: true,
+    ...(unlinked ? { unlinked } : {}),
   });
 
   const ARTISTS = [
@@ -101,7 +201,6 @@
     mk("cdny-chozen", "CHOZEN", 2),
     mk("cdny-crumb-pit", "Crumb Pit", 1),
     mk("cdny-deathpact", "Deathpact", 1),
-    mk("cdny-discovery-project", "Discovery Project", 1),
     mk("cdny-dj-diesel", "DJ Diesel", 1),
     mk("cdny-dj-guestlist", "DJ Guestlist", 1),
     mk("cdny-dj-snake", "DJ Snake", 1),
@@ -157,15 +256,25 @@
     mk("cdny-walker-and-royce", "Walker & Royce", 1),
     mk("cdny-wax-motif", "Wax Motif", 2),
     mk("cdny-zingara", "Zingara", 1),
+    // Billed on the lineup page; no source ties these names to a profile, so
+    // nothing is looked up by name for them (nameLookupHeld).
+    mk("cdny-awsumo", "Awsumo", 1, true),
+    mk("cdny-cardo", "Cardo", 1, true),
+    mk("cdny-chvpman", "CHVPMAN", 1, true),
+    mk("cdny-ella", "ELLA", 1, true),
+    mk("cdny-nar", "NAR", 1, "namesake"),
+    mk("cdny-nick-rose", "NICK ROSE", 1, true),
+    mk("cdny-valentina-soto", "Valentina Soto", 1, true),
+    mk("cdny-jruiz", "JRuiz", 2, true),
+    mk("cdny-ronald", "Ronald", 2, true),
   ];
 
   const CONFIG = {
     id: "countdown-nye-2026",
-    // No hours field: the official page's dated block says 2025 (see SOURCE
-    // hours above). Add one only with a `dated` block for this edition.
+    hours: { label: "Festival", open: "16:00", close: "02:00", daily: true, url: "https://countdownnye.com/guide/hours-and-info/", dated: "Thursday, December 31, 2026 + Friday, January 1, 2027", observedAt: "2026-12-26" },
     // Where the lineup rows came from (the SOURCE note above), as data so the
     // public /f/ page can cite it. observedAt = the date it was read.
-    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-19", official: true },
+    lineupSource: { url: "https://countdownnye.com/lineup/", observedAt: "2026-12-27", official: true },
     name: "Countdown NYE 2026",
     shortName: "Countdown",
     brand: "Countdown",

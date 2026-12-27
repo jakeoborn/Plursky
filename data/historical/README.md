@@ -924,6 +924,8 @@ UNTOLD's own Artists page (2024, 2025, format `untold-artists`):
 
     PLURSKY_WAYBACK_RELAY=1 node scripts/historical/extract-untold.mjs untold-2024 untold-2025
     # writes sheets/<id>.lineup.tsv and the ledger; lineup_only, no times
+    # (both years have since moved to unofficial set times: their lineup sheets
+    # stay as the check on what the festival billed)
 
 untold.com/artists on the Next.js site (from late 2023) draws its list from
 data the page embeds in itself (`<script id="__NEXT_DATA__">`): one entry per
@@ -1050,6 +1052,29 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
 
 - The source's `scope` must be `full`: a timetable that misses stages or days
   the festival had keeps its lineup instead.
+- **Schedule graphics** (`schedule_graphic`, 2026-12-25). Many years' set times
+  survive only as the festival's own day-by-day schedule graphic, republished
+  in a news post (EDM Identity's "essentials" guides, JamBase). Jake asked on
+  2026-12-25 for other ways to get set times. Such a picture is a set-time
+  source; a lineup poster, which prints no times, still never is. The picture
+  is read in a browser, not downloaded (several news hosts refuse downloads
+  from this machine, and a refused download is not worked around), so there
+  is no file to hash. Instead it is read twice, separately, each reading
+  zoomed in at least 2x, into rows `artist, day, stage, start, end`:
+  `source.txt` is the first reading (with a `Headings:` line giving the day
+  words the graphic prints), `read2.txt` the second, and `rows.tsv` exactly
+  the rows both give. A row only one reading gives is held out; a row both
+  give cannot be dropped. `source.json` names the picture (`image`: https
+  address, width and height, at least 500 pixels a side; a post with one
+  picture a day names them all in `images` instead, in order), both readings
+  (`reads`: UTC time and zoom) and `fetchedVia: "browser"`. When any slot is
+  missing, whether the readings disagreed or a part of the graphic (a silent
+  disco's channels) was not read, `heldOut` says so in a sentence, and that
+  sentence is shown on the year's page and in the app's About sheet, so a
+  missing slot never reads as if it never happened. The ledger keeps the
+  second reading's hash and every held-out row. A graphic is read for set
+  times only; the year's lineup stays with its lineup source, and an act only
+  the graphic prints is credited to the graphic.
 - A full timetable may still leave out a few acts the lineup billed (a late
   booking, a name the editor never added). On 2026-12-18 Jake asked for set
   times and artists for the remaining years from any source, so the registry's
@@ -1066,13 +1091,21 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
   in `sameAs` (`{"lineup billing": "timetable billing"}`, both checked). The
   run stops when an act cannot be placed on a kept day, when its only
   timetable set is one the registry left out, or when nothing is missing.
-  A billed-only row is not a set in any count. An official lineup edition
+  A billed-only row is not a set in any count. Where the lineup prints an
+  act's stage and the timetable prints that stage too, `stages`
+  (`{"lineup stage": "timetable stage"}`, both checked) keeps the act on its
+  stage with no time instead (Summerfest 2021). An official lineup edition
   (`official_lineup_html`) moved to a fan timetable (2026-12-22) uses its own
   ledger as `lineup-ledger.json`: the lineup source is then the festival's own
   page as the Wayback Machine archived it (`festival_site`, the capture's
   address and date), over the edition's dates. A lineup row the edition's
   drop rules would never keep as an act (an unnamed slot such as "To Be
   Announced", an opening ceremony) is not kept as a billed act either.
+- A day inside the run on which the festival never opened (Summerfest's
+  Monday) is named in the registry's `closedDays` (`[{ date, why }]`): it is
+  not one of the edition's days, must fall strictly inside the census run,
+  and is kept in the ledger with its reason. Rows still count days over the
+  whole run.
 - A Clashfinder editor may enter every date the same number of days off.
   `dayShift` (`{ by, why }`) reads the headings `by` days earlier, and the run
   checks the shift against the lineup's own days (five acts at least, at most
@@ -1104,6 +1137,10 @@ lineup sources, which stay in `<cache>/unofficial/`). The extractor writes
 - A Clashfinder day heading may print the date alone, month first
   ("9/19/2025") or day first ("28/3/2025", "24/5/25"). It names a day only
   when exactly one of the two readings is one of the edition's dates.
+- A timetable that misspells an act the edition's lineup prints names it in
+  `billingSpellings` (with `billingSpellingsWhy`): at most two letters apart, the
+  act's initials, a "The" band printed library-style, or "DJ" added in front of
+  the lineup's name.
 - A 12-hour view's timestamps are read at the offset the page itself declares
   (`tzOffset`, one value, in seconds), whose wall clock is what it prints;
   the ledger records it as `pageOffset` in place of a time zone (ARC 2025's editor set UTC+1 for a Chicago festival).
@@ -1272,3 +1309,16 @@ decides:
   page or graphic captured after the event is still a schedule.
 
 Anything else is `scheduled_unverified`, with the reason in `note`.
+
+## Years with no set times yet
+
+After adding a past year, run `node scripts/test-artist-facts.mjs`. A new, earlier billing can break two rules of
+`data/artists/facts.json`: an act that is now under review gets no facts, and a "first release" later than the act's
+first lineup is dropped. Remove those entries there; `build-artist-facts.mjs` applies the same rules when it is next run.
+
+`no-set-times.json` gives the reason for every `lineup_only` edition: the
+timetable is only a picture, only part of it was found, its site asks AI
+agents not to read it, another work item has it, or searches found nothing.
+A new lineup-only year needs an entry, and a year that gets its times leaves
+the list; `scripts/test-historical-editions.mjs` checks both. Before searching
+for a year again, read its entry.

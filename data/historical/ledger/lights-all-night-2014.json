@@ -1,6 +1,6 @@
 {
   "id": "lights-all-night-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
@@ -9,11 +9,11 @@
     "title": "LIGHTS ALL NIGHT Music Festival December 26 & 27 Dallas w. Skrillex, Zedd and More Unveils Set Times and Updated Ticket Info",
     "publisher": "Infrared Magazine",
     "published": "2014-12-18",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "0dab3be800e041ce3b8a98e8bcb62b6a63bf8971cda98318beec5c796fb01ee8",
-    "bytes": 2361
+    "sha256": "c1a1209a79c02fcbf9f1675f77add8986897a920f373bf8813c33b4a2b33b905",
+    "bytes": 1876
   },
   "printed": {
     "days": {
@@ -30,15 +30,54 @@
     "evidence": "https://music.mxdwn.com/2015/01/24/reviews/lights-all-night-2014/",
     "published": "2015-01-24"
   },
-  "note": "Set-time release of 18 December 2014, by day and stage (times not used). The second main room is printed only as 'STAGE???', so its acts carry no stage. Names are printed in capitals and are given in ordinary case with spelling as printed (e.g. 'Jesse Huton', 'Sunnery James &Ryan Marciano', '12 th Planet', 'Zed’s Dead', 'Jayceooh'). 'DJ WINNER' (an unnamed contest-winner slot) is left out. Saved text trimmed of sponsor and ticket paragraphs and press contacts.",
+  "note": "The announcement prints the second stage as \"STAGE???\". Its name, The Drop, comes from an attendee review that calls it the second stage and places Oliver Heldens and Seven Lions there, as this timetable does: https://heleneinbetween.com/2014/12/eat-sleep-rave-repeat-lights-all-night-review-and-recap-dallas.html",
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "The Drop",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "DJ Winner",
+      "why": "A DJ contest winner the announcement does not name, so there is no act to list."
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable prints Surain on Saturday with the same start and end time (6:00-6:00), a misprint, so the act is kept with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "infraredmag.com",
+        "url": "https://infraredmag.com/lights-all-night-music-festival-december-26-27-dallas-w-skrillex-zedd-and-more-unveils-set-times-and-updated-ticket-info/",
+        "title": "LIGHTS ALL NIGHT Music Festival December 26 & 27 Dallas w. Skrillex, Zedd and More Unveils Set Times and Updated Ticket Info",
+        "publisher": "Infrared Magazine",
+        "published": "2014-12-18",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "0dab3be800e041ce3b8a98e8bcb62b6a63bf8971cda98318beec5c796fb01ee8",
+        "bytes": 2361
+      },
+      "dates": "2014-12-26..2014-12-27",
+      "sheetSha256": "ba1e48d7d5d158b85ceab2f01a3b899bbd76ebfe2f0a1f85b184218f51af8909"
+    },
+    "acts": [
+      {
+        "billing": "Surain",
+        "day": 2
+      }
+    ]
+  },
   "verified": {
-    "billings": 56,
-    "inSourceText": true
+    "billings": 55,
+    "inSourceText": true,
+    "sets": 55
   },
   "stageOrder": [
-    "MOTHERSHIP 2.0",
-    "THE DEEP END",
-    "THE TURN UP"
+    "Mothership 2.0",
+    "The Drop",
+    "The Deep End",
+    "The Turn Up",
+    "No set time found"
   ],
   "dropped": []
 }

@@ -30,6 +30,7 @@ const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 540 * 1024;   // 80 tiles at ~6.7 
 // why.
 const FALLBACK = {   // 2026-12-18: FVDED and EDC Orlando 2027 got festival-site art on Jake's pick
   'jackpot-2026': 'no photo cleared for reuse yet (2026-12-23); shows the letter tile until one is',
+  'edc-thailand-2027': 'no photo picked for 2027 yet (2026-12-24); shows the letter tile until one is',
 };
 // Sat Oct 17, 4 pm ET: III Points is live, so all three chip kinds are on the page.
 const AT = "2026-10-17T20:00:00Z";

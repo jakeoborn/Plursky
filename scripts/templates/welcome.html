@@ -38,14 +38,15 @@
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-/* One look, the app's own: the Today print. Sora throughout (600 display and
-   names, 500 labels and times, 400 body), charcoal paper, cream bands, spaced
-   labels, numbered rows. Tokens are the app's dark values (index.html
+/* One look, the app's own: Chivo for titles, Geologica for everything else,
+   charcoal paper, and one field at dusk behind the opening. Tokens are the app's dark values (index.html
    :root[data-mode="dark"] .np). Self-hosted fonts only; no third-party requests. */
-@font-face{font-family:Sora;font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/sora-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Sora;font-style:normal;font-weight:400 600;font-display:swap;src:url(/fonts/sora-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root {
   color-scheme: dark;
   --paper: #151C1D;
@@ -67,7 +68,8 @@
   --live: #3DF5A0;
   --fest: #F4511E;
   --phase: var(--signal);
-  --f-ui: Sora, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
+  --f-title: Chivo, "Helvetica Neue", system-ui, sans-serif;
+  --f-ui: Geologica, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
 html { background: var(--paper); -webkit-text-size-adjust: 100%; }
@@ -120,15 +122,17 @@ h1 span.dim { color: var(--text-3); opacity: .3; }
 .band .live-dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: #006644; margin-right: 8px; vertical-align: 1px; animation: blink 1.4s infinite; }
 
 .steps { margin-top: 28px; }
-.step { display: grid; grid-template-columns: 52px minmax(0, 1fr) 28px; gap: 0 14px; align-items: start; width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line-2); padding: 30px 18px 30px 0; cursor: pointer; color: var(--ink); transition: background .35s, color .35s, padding .35s; }
-.step .n { font-size: 18px; font-weight: 500; padding-top: 10px; font-variant-numeric: tabular-nums; }
-.step h2 { margin: 0; font-weight: 600; font-size: clamp(34px, 4.6vw, 56px); line-height: 1.02; letter-spacing: -.055em; text-wrap: balance; }
-.step p { margin: 14px 0 0; font-size: 17px; }
+.step { display: grid; grid-template-columns: 40px minmax(0, 1fr) 28px; gap: 0 14px; align-items: start; width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line-2); padding: 16px 18px 16px 0; cursor: pointer; color: var(--ink); transition: background .35s, color .35s, padding .35s; }
+.step .n { font-size: 16px; font-weight: 500; padding-top: 4px; font-variant-numeric: tabular-nums; }
+.step h2 { margin: 0; font-weight: 600; font-size: clamp(24px, 2.8vw, 36px); line-height: 1.1; text-wrap: balance; }
+.step p { margin: 8px 0 0; font-size: 16px; }
+@media (max-width: 480px) { .step p { min-height: 3.1em; } }
+.step[aria-selected="false"] p, .step[aria-selected="false"] .ph { display: none; }
 .step .ph { display: block; margin-bottom: 8px; font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--text-3); }
-.step svg { margin-top: 10px; }
+.step svg { margin-top: 4px; }
 .step[aria-selected="true"] { background: var(--cream); color: var(--on-cream); padding-left: 18px; border-bottom-color: transparent; }
 .step[aria-selected="true"] .ph { color: var(--on-cream-2); }
-.step .bar { grid-column: 1 / -1; height: 2px; margin-top: 22px; background: var(--cream-line); overflow: hidden; display: none; }
+.step .bar { grid-column: 1 / -1; height: 2px; margin-top: 14px; background: var(--cream-line); overflow: hidden; display: none; }
 .step[aria-selected="true"] .bar { display: block; }
 .step .bar i { display: block; height: 100%; width: 0; background: var(--on-cream); }
 .step[aria-selected="true"] .bar i { animation: fill 6.5s linear forwards; }
@@ -228,13 +232,17 @@ h1 span.dim { color: var(--text-3); opacity: .3; }
 
 /* ── features (cream block) ── */
 .cream-sec { background: var(--cream); color: var(--on-cream); }
-.cream-sec .wrap { padding-block: 84px; }
-.sec-meta { display: flex; justify-content: space-between; gap: 16px; }
-.h2x { margin: 14px 0 0; font-weight: 600; text-transform: uppercase; font-size: clamp(40px, 6.6vw, 88px); line-height: .98; letter-spacing: -.065em; text-wrap: balance; }
-.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 56px; }
-.col h3 { margin: 0 0 6px; font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
-.col h3::before { content: ""; width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
-.col .when { font-size: 12px; color: var(--on-cream-2); margin: 0 0 14px; }
+.cream-sec .wrap { padding-block: 64px; }
+.h2x { margin: 14px 0 0; font-weight: 600; text-transform: uppercase; font-size: clamp(38px, 5vw, 64px); line-height: 1; letter-spacing: -.065em; text-wrap: balance; }
+.cols3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 40px; margin-top: 32px; align-items: start; }
+.col { border-top: 1px solid var(--cream-line); }
+.col summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: minmax(0, 1fr) 20px; gap: 4px 12px; align-items: center; padding: 18px 0; }
+.col summary::-webkit-details-marker { display: none; }
+.col summary::after { content: "+"; grid-row: 1 / span 2; grid-column: 2; font-size: 26px; line-height: 1; font-weight: 400; text-align: center; }
+.col[open] summary::after { content: "\2212"; }
+.col summary h3 { margin: 0; font: 800 22px/1.15 var(--f-title); letter-spacing: -.02em; display: flex; align-items: center; gap: 10px; }
+.col summary h3::before { content: ""; width: 10px; height: 10px; border-radius: 2px; background: var(--c); }
+.col .when { grid-column: 1; font-size: 14px; color: var(--on-cream-2); }
 .feat { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; padding: 16px 0; border-top: 1px solid var(--cream-line); }
 .feat b { font-size: 16px; font-weight: 600; letter-spacing: -.01em; }
 .feat p { grid-column: 1; margin: 0; font-size: 14px; color: var(--on-cream-2); }
@@ -243,50 +251,41 @@ h1 span.dim { color: var(--text-3); opacity: .3; }
 .tag.new { border-color: #B0123F; color: #B0123F; }
 .tag.plus { background: var(--on-cream); border-color: var(--on-cream); color: var(--cream); }
 .tag.soon { border-color: rgba(21, 28, 29, .35); color: var(--on-cream-2); border-style: dashed; }
-@media (max-width: 900px) { .cols3 { grid-template-columns: minmax(0, 1fr); gap: 28px; } }
+@media (max-width: 900px) { .cols3 { grid-template-columns: minmax(0, 1fr); margin-top: 20px; } .col:last-child { border-bottom: 1px solid var(--cream-line); } }
 
 /* ── sections ── */
-.sec { padding-block: 84px; border-bottom: 1px solid var(--line); }
+.sec, .hero-rows { scroll-margin-top: 48px; }
+.sec { padding-block: 64px; border-bottom: 1px solid var(--line); }
 .sec-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 20px 48px; align-items: end; }
 .sec-head p { margin: 0; color: var(--text-2); font-size: 17px; max-width: 46ch; }
-@media (max-width: 760px) { .sec-head { grid-template-columns: minmax(0, 1fr); } .sec, .cream-sec .wrap { padding-block: 60px; } }
-.gallery { margin-top: 44px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px; scrollbar-color: var(--line-2) transparent; }
-.gallery-in { display: flex; gap: 22px; width: max-content; }
-.g-item { scroll-snap-align: start; display: flex; flex-direction: column; gap: 14px; }
-.g-item .phone { width: 320px; height: 680px; border-radius: 48px; }
-.g-item .scr { border-radius: 38px; }
-.g-cap { display: flex; gap: 12px; align-items: baseline; }
-.g-cap .num { color: var(--text-3); font-size: 12px; }
-.g-cap b { font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
-.g-cap small { display: block; color: var(--text-2); font-size: 13px; max-width: 30ch; }
-
-.fest-list { margin-top: 28px; border-top: 1px solid var(--line-2); }
-.fest-row { display: grid; grid-template-columns: 48px 72px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--line-2); color: var(--ink); }
-.fest-row > .num { font-size: 15px; color: var(--text-2); }
-.art { width: 72px; height: 72px; border-radius: 4px; display: grid; place-items: center; font-weight: 600; font-size: 20px; letter-spacing: -.04em; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
-.fest-row h3 { margin: 0; font-size: clamp(22px, 2.6vw, 32px); font-weight: 600; letter-spacing: -.045em; line-height: 1.08; }
+@media (max-width: 760px) { .sec-head { grid-template-columns: minmax(0, 1fr); } .sec, .cream-sec .wrap { padding-block: 44px; } }
+.fest-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 28px; }
+.fest-find { flex: 0 1 320px; min-width: 0; min-height: 46px; padding: 0 14px; font: 400 16px/1.2 var(--f-ui); color: var(--ink); background: var(--paper-2); border: 1px solid var(--line-2); border-radius: 4px; -webkit-appearance: none; appearance: none; }
+.fest-find::placeholder { color: var(--text-3); opacity: 1; }
+.fest-more { width: 100%; margin-top: 16px; }
+.fest-list { margin-top: 16px; border-top: 1px solid var(--line-2); }
+.fest-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--line); color: var(--ink); }
+.art { width: 48px; height: 48px; border-radius: 4px; display: grid; place-items: center; font-weight: 600; font-size: 15px; letter-spacing: -.03em; color: #fff; text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+.fest-row h3 { margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -.03em; line-height: 1.2; }
 .fest-row h3 a { color: inherit; text-decoration: none; transition: color .2s; }
 .fest-row h3 a:hover { color: var(--signal); }
 .fest-row.off h3 { color: var(--text-2); }
-.fest-row p { margin: 4px 0 0; color: var(--text-2); font-size: 14.5px; }
+.fest-row p { margin: 2px 0 0; color: var(--text-2); font-size: 14px; line-height: 1.4; }
+.fest-row p a { color: inherit; text-underline-offset: 3px; }
 .fest-act { display: flex; align-items: center; gap: 12px; }
 .fest-act .pill { font-size: 12px; padding: 7px 14px; }
 .years { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 12px; }
 .years .lbl { font-size: 10.5px; color: var(--text-3); margin-right: 4px; }
 .years a { font-size: 12.5px; font-weight: 500; padding: 4px 9px; border: 1px solid var(--line-2); border-radius: 4px; color: var(--text-2); text-decoration: none; }
 .years a:hover { border-color: var(--signal); color: var(--signal); }
-.seg { display: inline-flex; margin-top: 32px; border: 1px solid var(--line-2); border-radius: 4px; padding: 3px; gap: 3px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: 4px; padding: 3px; gap: 3px; }
 .seg button { font: inherit; font-size: 12px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; padding: 9px 14px; border: 0; border-radius: 2px; background: none; color: var(--text-2); cursor: pointer; }
 .seg button[aria-selected="true"] { background: var(--ink); color: var(--paper); }
 .seg button span { opacity: .6; margin-left: 4px; }
-.mob-pill { display: none; }
+@media (min-width: 900px) { .fest-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; } }
 @media (max-width: 700px) {
-  .fest-row { grid-template-columns: 56px minmax(0, 1fr); gap: 14px; align-items: start; }
-  .fest-row > .num, .fest-act > .pill { display: none; }
-  .fest-row .art { width: 56px; height: 56px; font-size: 16px; }
-  .fest-row .mob-pill { display: inline-block; margin-top: 8px; }
-  .fest-act { grid-column: 2; }
-  .seg { display: flex; }
+  .fest-row h3 { font-size: 17px; }
+  .seg, .fest-find { flex: 1 1 100%; }
   .seg button { flex: 1; padding: 9px 8px; }
 }
 .ob-group { margin: 22px 0 4px; color: var(--text-3); }
@@ -296,21 +295,22 @@ h1 span.dim { color: var(--text-3); opacity: .3; }
 .relive-nights b { display: block; font-size: 22px; font-weight: 600; letter-spacing: -.04em; }
 .relive-nights small { color: var(--text-2); font-size: 12px; }
 
-.plus-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 40px; }
+.plus-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; margin-top: 28px; }
+.tier p { margin: 0; font-size: 16px; }
 .tier { border: 1px solid var(--line-2); border-radius: 4px; padding: 28px; min-width: 0; }
 .tier.p { background: var(--cream); color: var(--on-cream); border-color: var(--cream); }
 .tier .k { font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--text-2); }
 .tier.p .k { color: var(--on-cream-2); }
-.tier h3 { margin: 8px 0 20px; font-weight: 600; font-size: 44px; letter-spacing: -.06em; line-height: 1; text-transform: uppercase; }
+.tier h3 { margin: 6px 0 14px; font: 800 32px/1 var(--f-title); letter-spacing: -.03em; }
 .tier ul { list-style: none; margin: 0; padding: 0; }
-.tier li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 13px 0; border-top: 1px solid var(--line); font-size: 15.5px; }
+.tier li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); font-size: 15.5px; }
 .tier.p li { border-top-color: var(--cream-line); }
 .tier li .tag { grid-row: auto; }
 .tier .foot { margin-top: 18px; font-size: 13.5px; color: var(--text-2); }
 .tier.p .foot { color: var(--on-cream-2); }
-@media (max-width: 760px) { .plus-grid { grid-template-columns: minmax(0, 1fr); } .tier h3 { font-size: 36px; } .tier { padding: 22px; } }
+@media (max-width: 760px) { .plus-grid { grid-template-columns: minmax(0, 1fr); } .tier h3 { font-size: 28px; } .tier { padding: 22px; } }
 
-.final { padding-block: 96px 72px; }
+.final { padding-block: 64px 56px; }
 .final .h2x { font-size: clamp(48px, 10vw, 140px); }
 .final .cta-row { margin-top: 32px; }
 /* Desktop only: a computer can't install an iPhone app, so offer the phone a code to scan. */
@@ -321,8 +321,8 @@ figure.appqr figcaption { color:var(--text-2); font-size:14px; max-width:28ch; }
 footer { border-top: 1px solid var(--line); }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 24px; padding-bottom: max(40px, env(safe-area-inset-bottom, 0px)); font-size: 12.5px; color: var(--text-3); }
 footer nav { display: flex; gap: 18px; }
-footer .wrap.guides { display: block; padding-top: 28px; padding-bottom: 4px; }
-footer .guides .lbl { color: var(--text-2); }
+footer .wrap.guides { display: block; padding-top: 12px; padding-bottom: 0; }
+footer .guides summary { cursor: pointer; min-height: 44px; line-height: 44px; font-size: 15px; font-weight: 600; color: var(--ink); }
 footer .guides ul { list-style: none; margin: 14px 0 0; padding: 0; columns: 4 150px; column-gap: 24px; }
 footer .guides li { break-inside: avoid; padding: 4px 0; font-size: 13.5px; }
 footer .guides a { color: var(--text-2); text-decoration: none; }
@@ -393,6 +393,27 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
 .ob-foot .alt { flex: none; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* ── one night: the opening stands in the same field as the app's home screen ── */
+.top { background: #0B1420; }
+.rule { display: none; }
+.wordmark { font: 800 19px/1 var(--f-title); letter-spacing: -.02em; }
+.wordmark sup { font-size: .5em; vertical-align: .7em; }
+.top nav a { font-size: 15px; letter-spacing: 0; text-transform: none; color: #F5F3ED; }
+.btn.primary, .btn.primary:hover { background: #F5F3ED; border-color: #F5F3ED; color: #151C1D; font-weight: 700; }
+.hero { position: relative; isolation: isolate; }
+.hero-sky { position: absolute; z-index: -1; inset: 0 0 auto; height: max(780px, 100vh); overflow: hidden; pointer-events: none; background: #0B1420; }
+.hero-sky video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 100%; }
+.hero-sky::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, #0B1420, rgba(11,20,32,.3) 22%, rgba(11,20,32,.34) 62%, rgba(21,28,29,.6) 84%, var(--paper)); }
+.hero .meta { display: none; }
+.hero-head { min-height: max(620px, calc(100vh - 150px)); display: flex; flex-direction: column; text-shadow: 0 0 14px rgba(8,14,22,.6), 0 1px 3px rgba(8,14,22,.45); }
+.hero-head .btn, .hero-head .band { text-shadow: none; }
+h1 { font: 800 clamp(62px, 18vw, 150px)/1 var(--f-title); letter-spacing: -.035em; text-transform: none; margin-top: 34px; }
+h1 span.dim { color: #F5F3ED; opacity: .62; }
+.hero .lede { color: #F5F3ED; font-size: 17px; line-height: 1.5; margin: auto 0 20px; padding-top: 170px; }
+.hero .btn:not(.primary) { background: rgba(11,20,32,.6); border-color: rgba(245,243,237,.5); }
+.step h2, .wrap > h2, section h2, .sec-head .h2x { font-family: var(--f-title); font-weight: 800; letter-spacing: -.03em; text-transform: none; }
+@media (max-width: 760px) { .top .btn.small { background: transparent; border-color: rgba(245,243,237,.5); color: #F5F3ED; } }
 </style>
 </head>
 <body>
@@ -409,7 +430,7 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
 <header class="top">
   <div class="wrap">
     <a class="wordmark" href="/welcome/">PLURSKY<sup>®</sup></a>
-    <nav aria-label="Sections"><a href="#how">How it works</a><a href="#screens">Screens</a><a href="#festivals">Festivals</a><a href="#plus">Plursky+</a></nav>
+    <nav aria-label="Sections"><a href="#how">How it works</a><a href="#festivals">Festivals</a><a href="#plus">Plursky+</a></nav>
     <button class="btn primary small" type="button" data-open-ob>Get started</button>
   </div>
   <div class="rule" aria-hidden="true"></div>
@@ -417,6 +438,7 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
 
 <main id="top">
   <section class="hero">
+    <div class="hero-sky" aria-hidden="true"><video id="heroSky" poster="/night-dusk.webp" muted playsinline preload="none"></video></div>
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-head">
@@ -450,22 +472,40 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
     </div>
   </section>
 
-  <section class="cream-sec" style="margin-top:84px">
+  <section class="sec" id="festivals">
     <div class="wrap">
-      <div class="sec-meta"><span class="lbl">Everything, one weekend</span><span class="lbl">Live · New · Plursky+ · Soon</span></div>
-      <h2 class="h2x">Before the gates.<br>During the night.<br>After the night.</h2>
+      <div class="sec-head">
+        <h2 class="h2x">Every festival, every year.</h2>
+        <p>Plan the next one, or relive one you went to. Been to a few? <a href="/first/">See who you saw first</a>.</p>
+      </div>
+      <div class="fest-tools">
+        <div class="seg" role="tablist" aria-label="Festivals">
+          <button type="button" role="tab" id="segUp" aria-selected="true" aria-controls="festList">Coming up<span id="segUpN"></span></button>
+          <button type="button" role="tab" id="segPast" aria-selected="false" aria-controls="festList">Earlier this year<span id="segPastN"></span></button>
+        </div>
+        <input class="fest-find" id="festFind" type="search" placeholder="Find a festival or city" aria-label="Find a festival or city" autocomplete="off" enterkeyhint="search">
+      </div>
+      <div class="fest-list" id="festList" role="tabpanel"></div>
+      <p class="sr" id="festSay" role="status"></p>
+      <button type="button" class="btn fest-more" id="festMore" aria-controls="festList" hidden></button>
+    </div>
+  </section>
+
+  <section class="cream-sec" id="features">
+    <div class="wrap">
+      <h2 class="h2x">Everything it does.</h2>
       <div class="cols3">
-        <div class="col" style="--c:#14685F">
-          <h3>Before the gates</h3><p class="when">Lineup drop to gates open</p>
+        <details class="col" style="--c:#14685F">
+          <summary><h3>Before the gates</h3><span class="when">Lineup, clashes, crew, playlist, calendar</span></summary>
           <div class="feat"><b>Lineup builder</b><span class="tag live">Live</span><p>Save sets from the official lineup, by day and stage.</p></div>
           <div class="feat"><b>Clash finder</b><span class="tag live">Live</span><p>See which saved sets overlap, and by how many minutes.</p></div>
           <div class="feat"><b>Crew</b><span class="tag live">Live</span><p>See each other's picks and message in one place.</p></div>
           <div class="feat"><b>Saved-sets playlist</b><span class="tag live">Live</span><p>An Apple Music playlist from the artists you saved.</p></div>
           <div class="feat"><b>Calendar, weather, amenities</b><span class="tag live">Live</span><p>Your plan in your calendar, plus the forecast, water and lockers.</p></div>
           <div class="feat"><b>Set-time change alerts</b><span class="tag soon">Soon</span><p>A heads-up when a set you saved moves.</p></div>
-        </div>
-        <div class="col" style="--c:#9A3D00">
-          <h3>During the night</h3><p class="when">Gates to the last set</p>
+        </details>
+        <details class="col" style="--c:#9A3D00">
+          <summary><h3>During the night</h3><span class="when">Now and next, live map, meetups, offline</span></summary>
           <div class="feat"><b>Now and next</b><span class="tag live">Live</span><p>Every stage at a glance, with time left on each set.</p></div>
           <div class="feat"><b>Live map, walking times</b><span class="tag live">Live</span><p>Stages, water, medical and charging, with a walk time to each.</p></div>
           <div class="feat"><b>Crew meetups</b><span class="tag live">Live</span><p>Drop a rally point and everyone knows where to go.</p></div>
@@ -473,9 +513,9 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
           <div class="feat"><b>Song ID and live setlists</b><span class="tag live">Live</span><p>Catch the track and keep it with the set you heard it in.</p></div>
           <div class="feat"><b>Offline mode</b><span class="tag live">Live</span><p>Schedule and map keep working with no signal.</p></div>
           <div class="feat"><b>Next set on your lock screen</b><span class="tag soon">Soon</span><p>See what's next without unlocking.</p></div>
-        </div>
-        <div class="col" style="--c:#B0123F">
-          <h3>After the night</h3><p class="when">Last set to next year</p>
+        </details>
+        <details class="col" style="--c:#B0123F">
+          <summary><h3>After the night</h3><span class="when">Photo scan, tagging, recap video, badges</span></summary>
           <div class="feat"><b>Scan my weekend</b><span class="tag new">New</span><p>One tap finds every photo and video from festival nights.</p></div>
           <div class="feat"><b>Photo and video tagging</b><span class="tag live">Live</span><p>Each shot lands on the set you were at, by time and place.</p></div>
           <div class="feat"><b>Recap video</b><span class="tag live">Live</span><p>A story-sized recap with the songs you caught.</p></div>
@@ -483,55 +523,22 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
           <div class="feat"><b>Festival year and DNA</b><span class="tag plus">Plursky+</span><p>Your year in festivals, badges and what your taste says.</p></div>
           <div class="feat"><b>As-played playlist</b><span class="tag soon">Soon</span><p>Built from the real setlists of the sets you saw.</p></div>
           <div class="feat"><b>Crew album per set</b><span class="tag soon">Soon</span><p>Everyone's clips from the same set, in one album.</p></div>
-        </div>
+        </details>
       </div>
-    </div>
-  </section>
-
-  <section class="sec" id="screens">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="kick">Every screen</span><h2 class="h2x">One design, five tabs.</h2></div>
-        <p>Home, Today, Lineup, Memories and Me, in one language: a big headline, a cream band for what matters now, and numbered rows.</p>
-      </div>
-      <div class="gallery" tabindex="0" role="region" aria-label="App screens, scroll sideways">
-        <div class="gallery-in" id="gallery"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="festivals">
-    <div class="wrap">
-      <div class="sec-head">
-        <div><span class="kick">Every festival</span><h2 class="h2x">Every festival, every year.</h2></div>
-        <p>Plan the ones coming up and relive the ones you went to. Every festival has its own page, with each earlier year Plursky holds.</p>
-      </div>
-      <div class="seg" role="tablist" aria-label="Festivals">
-        <button type="button" role="tab" id="segUp" aria-selected="true" aria-controls="festList">Coming up<span id="segUpN"></span></button>
-        <button type="button" role="tab" id="segPast" aria-selected="false" aria-controls="festList">Earlier this year<span id="segPastN"></span></button>
-      </div>
-      <div class="fest-list" id="festList" role="tabpanel"></div>
     </div>
   </section>
 
   <section class="sec" id="plus">
     <div class="wrap">
       <div class="sec-head">
-        <div><span class="kick">Plursky+</span><h2 class="h2x">Free to plan. Plus to keep it.</h2></div>
+        <h2 class="h2x">Free to plan. Plus to keep it.</h2>
         <p>Everything you need on the day is free. Plursky+ is for the weekend in full quality, backed up and broken down.</p>
       </div>
       <div class="plus-grid">
         <div class="tier">
           <div class="k">Free · every festival</div>
           <h3>Plursky</h3>
-          <ul>
-            <li>Lineup builder, clashes and reminders</li>
-            <li>Live map, walking times and offline</li>
-            <li>Crew, meetups and messages</li>
-            <li>Photo tagging and Scan my weekend</li>
-            <li>Saved-sets and Sets I saw playlists</li>
-            <li>Recap video, with a watermark</li>
-          </ul>
+          <p>Lineups, clashes and reminders. Live map and offline. Crew and meetups. Photo tagging, playlists and a recap video with a watermark.</p>
         </div>
         <div class="tier p">
           <div class="k">Season Pass or Monthly</div>
@@ -562,8 +569,18 @@ footer .guides a:hover { color: var(--ink); text-decoration: underline; }
     </div>
   </section>
 </main>
+<script>
+  // The ribbons move only for people who have not asked for less motion or data.
+  // The film has no pause button, so it plays once and rests on its last frame.
+  (function () {
+    var v = document.getElementById('heroSky'), c = navigator.connection;
+    if (!v || (c && c.saveData) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.src = '/night-dusk.mp4'; var p = v.play(); if (p && p.catch) p.catch(function () {});
+    if (window.IntersectionObserver) new IntersectionObserver(function (e) { if (e[0].isIntersecting) { if (v.ended) return; var q = v.play(); if (q && q.catch) q.catch(function () {}); } else v.pause(); }).observe(v);
+  })();
+</script>
 
-<footer><div class="wrap guides"><span class="lbl">Festival guides</span><ul><!--__FESTIVAL_GUIDES__--></ul></div><div class="wrap"><span>PLURSKY® · Festival companion. Sample screens use real Escape Halloween 2026 set times; the counts on them are examples.</span><nav><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav></div></footer>
+<footer><details class="wrap guides"><summary>All festival guides</summary><ul><!--__FESTIVAL_GUIDES__--></ul></details><div class="wrap"><span>PLURSKY® · Festival companion. Sample screens use real Escape Halloween 2026 set times; the counts on them are examples.</span><nav><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a></nav></div></footer>
 
 <div class="ob" id="ob" hidden role="dialog" aria-modal="true" aria-labelledby="obTitle">
   <div class="sheet">
@@ -662,7 +679,7 @@ window.WELCOME_DATA = /*__WELCOME_DATA__*/null;
   var fmt = function (m) { var h = Math.floor(m / 60) % 24, ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12; return h + ":" + pad(m % 60) + " " + ap; };
   var sim = toMin("9:20 PM");
 
-  /* ---------- app screens, shared by the hero phone and the gallery ---------- */
+  /* ---------- app screens, for the hero phone ---------- */
   var TAB_OF = { home: null, today: "today", lineup: "lineup", memories: "memories", me: "me" };
   var chrome = function (accent) { return '<div class="ah"><span class="wm">PLURSKY®</span><span class="ic">' + ico("search") + ico("bell") + '</span></div><div class="arule" style="background:' + accent + '"></div>'; };
   function stagesHTML() {
@@ -766,10 +783,6 @@ window.WELCOME_DATA = /*__WELCOME_DATA__*/null;
   if (reduce) stepsEl.classList.add("paused");
   show(0);
 
-  /* ---------- gallery ---------- */
-  var G = [["home", "Home", "Pick a festival and see what's next."], ["today", "Today", "Live now and next, your crew and your next set."], ["lineup", "Lineup", "Your plan by day, stage colors, clashes called out."], ["memories", "Memories", "Scan my weekend up top, albums by set below."], ["me", "Me", "Your year in numbers, then every record and badge."]];
-  $("gallery").innerHTML = G.map(function (g, i) { return '<div class="g-item"><div class="phone" aria-hidden="true"><div class="scr">' + screenHTML(g[0], false) + '</div></div><div class="g-cap"><span class="num">' + pad(i + 1) + '</span><span><b>' + g[1] + '</b><small>' + g[2] + '</small></span></div></div>'; }).join("");
-
   /* ---------- hero band + live tick ---------- */
   if (NEXT) {
     $("heroBand").hidden = false;
@@ -794,12 +807,11 @@ window.WELCOME_DATA = /*__WELCOME_DATA__*/null;
   }, 1500);
 
   /* ---------- every festival: coming up, or earlier this year ---------- */
+  // The years themselves are listed on the festival's own page.
   function yearsHTML(f) {
-    var p = (f.past || []).slice(0, 8);
+    var p = f.past || [];
     if (!p.length) return "";
-    return '<div class="years"><span class="lbl">Earlier years</span>' + p.map(function (e) {
-      return '<a href="' + editionHref(e.id) + '" aria-label="' + esc(e.name) + ' in Past Festivals' + (e.datesOnly ? ', lineup coming' : '') + '">' + e.year + '</a>';
-    }).join("") + ((f.past || []).length > p.length && f.page ? '<a href="' + esc(f.page) + '">All ' + f.past.length + '</a>' : "") + '</div>';
+    return ' · <a href="' + (f.page ? esc(f.page) : editionHref(p[0].id)) + '" aria-label="' + esc(f.name) + ', ' + p.length + ' earlier year' + (p.length === 1 ? "" : "s") + '">' + p.length + ' earlier year' + (p.length === 1 ? "" : "s") + '</a>';
   }
   function actionHTML(f) {
     if (f.archive) return '<a class="btn small" href="' + editionHref(f.id) + '">Open</a>';
@@ -807,27 +819,45 @@ window.WELCOME_DATA = /*__WELCOME_DATA__*/null;
     return f.page ? '<a class="btn small" href="' + esc(f.page) + '">Details</a>' : "";
   }
   function festRows(list) {
-    if (!list.length) return '<p class="hint" style="padding:22px 0">Nothing here yet.</p>';
-    return list.map(function (f, i) {
+    if (!list.length) return '<p class="hint" style="padding:22px 0">No festival matches that. Try the name or the city.</p>';
+    return list.map(function (f) {
       var name = f.page && !f.archive ? '<a href="' + esc(f.page) + '">' + esc(f.name) + '</a>' : esc(f.name);
+      // The year is in the name, so the dates leave it out.
+      var when = f.datesShort || f.dates.replace(/, 20\d\d$/, "");
       return '<div class="fest-row' + (f.open || f.archive ? "" : " off") + '">' +
-        '<span class="num">' + pad(i + 1) + '</span><span class="art" style="background:' + f.art + '" aria-hidden="true">' + esc(f.mono) + '</span>' +
-        '<span><h3>' + name + '</h3><p>' + esc(f.location) + ' · ' + esc(f.dates) + '</p><span class="' + pillCls(f) + ' mob-pill">' + statusOf(f) + '</span>' + yearsHTML(f) + '</span>' +
-        '<span class="fest-act"><span class="' + pillCls(f) + '">' + statusOf(f) + '</span>' + actionHTML(f) + '</span></div>';
+        '<span class="art" style="background:' + f.art + '" aria-hidden="true">' + esc(f.mono) + '</span>' +
+        '<div><h3>' + name + '</h3><p>' + esc(f.city) + ' · ' + esc(when) + '<br>' + statusOf(f) + yearsHTML(f) + '</p></div>' +
+        '<span class="fest-act">' + actionHTML(f) + '</span></div>';
     }).join("");
   }
   $("segUpN").textContent = UPCOMING.length;
   $("segPastN").textContent = ENDED.length;
   $("segPast").childNodes[0].nodeValue = "Earlier in " + YEAR;
-  function showList(past) {
-    $("segUp").setAttribute("aria-selected", String(!past));
-    $("segPast").setAttribute("aria-selected", String(past));
-    $("festList").setAttribute("aria-labelledby", past ? "segPast" : "segUp");
-    $("festList").innerHTML = festRows(past ? ENDED : UPCOMING);
+  // Eight rows, then the rest on request. A search looks through both lists.
+  var ROWS = 8, listPast = false, listAll = false;
+  var plain = function (s) { return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+  function drawList() {
+    var words = plain($("festFind").value).split(/\s+/).filter(Boolean), base = listPast ? ENDED : UPCOMING;
+    var list = words.length ? UPCOMING.concat(ENDED).filter(function (f) { var t = plain([f.name, f.short, f.location, f.dates].join(" ")); return words.every(function (w) { return t.indexOf(w) >= 0; }); }) : base;
+    var cut = !listAll && list.length > ROWS + 2;
+    $("segUp").setAttribute("aria-selected", String(!words.length && !listPast));
+    $("segPast").setAttribute("aria-selected", String(!words.length && listPast));
+    if (words.length) { $("festList").removeAttribute("aria-labelledby"); $("festList").setAttribute("aria-label", "Search results"); }
+    else { $("festList").removeAttribute("aria-label"); $("festList").setAttribute("aria-labelledby", listPast ? "segPast" : "segUp"); }
+    $("festList").innerHTML = festRows(cut ? list.slice(0, ROWS) : list);
+    $("festMore").hidden = !cut;
+    $("festMore").textContent = "Show all " + list.length;
+    $("festSay").textContent = words.length ? list.length + (list.length === 1 ? " festival" : " festivals") + " found" : "";
   }
+  function showList(past) { listPast = past; listAll = false; $("festFind").value = ""; drawList(); }
   $("segUp").addEventListener("click", function () { showList(false); });
   $("segPast").addEventListener("click", function () { showList(true); });
-  showList(false);
+  $("festFind").addEventListener("input", function () { listAll = false; drawList(); });
+  $("festMore").addEventListener("click", function () {
+    listAll = true; drawList();
+    var next = $("festList").querySelectorAll(".fest-row")[ROWS], to = next && next.querySelector("a, button"); if (to) to.focus({ preventScroll: true });
+  });
+  drawList();
 
   /* ---------- onboarding: real lineup in, real picks out ---------- */
   // Writes the same keys the app reads, then hands off with ?f=<id>:

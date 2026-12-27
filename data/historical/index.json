@@ -40,8 +40,8 @@
     "sets": 96
    },
    "top": [
-    "MAU P",
     "I HATE MODELS",
+    "MAU P",
     "CHASE & STATUS"
    ]
   },
@@ -55,7 +55,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -96,7 +96,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -137,7 +137,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -178,7 +178,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -241,8 +241,8 @@
    },
    "top": [
     "FISHER",
-    "The Martinez Brothers",
-    "Nicole Moudaber"
+    "Nicole Moudaber",
+    "The Martinez Brothers"
    ]
   },
   {
@@ -1030,7 +1030,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1071,7 +1071,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1140,7 +1140,7 @@
    "top": [
     "Mochakk",
     "Richie Hawtin",
-    "Nina Kraviz"
+    "Vintage Culture"
    ]
   },
   {
@@ -1153,7 +1153,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1189,7 +1189,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1230,7 +1230,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1266,7 +1266,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1299,11 +1299,11 @@
    "name": "Awakenings Festival 2017",
    "year": 2017,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Resident Advisor",
-    "scope": "partial"
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
    },
    "days": [
     {
@@ -1318,9 +1318,10 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 97,
-    "sets": 0
+    "stages": 10,
+    "artists": 96,
+    "sets": 102,
+    "billedOnly": 2
    },
    "top": [
     "Adam Beyer",
@@ -1335,10 +1336,10 @@
    "name": "Awakenings Festival 2016",
    "year": 2016,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "3voor12.vpro.nl",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1354,9 +1355,9 @@
     }
    ],
    "counts": {
-    "stages": 8,
+    "stages": 12,
     "artists": 95,
-    "sets": 0
+    "sets": 103
    },
    "top": [
     "Adam Beyer",
@@ -1371,10 +1372,10 @@
    "name": "Awakenings Festival 2015",
    "year": 2015,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "3voor12.vpro.nl",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1390,9 +1391,9 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 93,
-    "sets": 0
+    "stages": 13,
+    "artists": 102,
+    "sets": 110
    },
    "top": [
     "Adam Beyer",
@@ -1407,10 +1408,10 @@
    "name": "Awakenings Festival 2014",
    "year": 2014,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "medellinstyle.com",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1426,9 +1427,9 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 88,
-    "sets": 0
+    "stages": 10,
+    "artists": 87,
+    "sets": 93
    },
    "top": [
     "Adam Beyer",
@@ -1443,10 +1444,10 @@
    "name": "Awakenings Festival 2013",
    "year": 2013,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "3voor12.vpro.nl",
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
     "scope": "full"
    },
    "days": [
@@ -1459,7 +1460,7 @@
    "counts": {
     "stages": 8,
     "artists": 60,
-    "sets": 0
+    "sets": 60
    },
    "top": [
     "Adam Beyer",
@@ -1474,7 +1475,12 @@
    "name": "Awakenings Festival 2012",
    "year": 2012,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -1485,7 +1491,7 @@
    "counts": {
     "stages": 8,
     "artists": 56,
-    "sets": 0
+    "sets": 56
    },
    "top": [
     "Adam Beyer",
@@ -1500,7 +1506,12 @@
    "name": "Awakenings Festival 2011",
    "year": 2011,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -1511,7 +1522,7 @@
    "counts": {
     "stages": 8,
     "artists": 58,
-    "sets": 0
+    "sets": 59
    },
    "top": [
     "Adam Beyer",
@@ -1526,7 +1537,12 @@
    "name": "Awakenings Festival 2010",
    "year": 2010,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "festival_site",
+    "name": "awakenings.com, read in 2026",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -1537,7 +1553,7 @@
    "counts": {
     "stages": 6,
     "artists": 46,
-    "sets": 0
+    "sets": 46
    },
    "top": [
     "Adam Beyer",
@@ -1582,8 +1598,8 @@
    },
    "top": [
     "Excision",
-    "NGHTMRE",
-    "Borgore"
+    "Borgore",
+    "NGHTMRE"
    ]
   },
   {
@@ -1755,7 +1771,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -1878,7 +1894,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -2750,7 +2766,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -2823,7 +2839,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -2859,7 +2875,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -2926,7 +2942,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -3424,9 +3440,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Astrix",
-    "Ace Ventura",
-    "Avalon"
+    "Ace Ventura"
    ]
   },
   {
@@ -3708,7 +3724,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -3873,7 +3889,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -4101,7 +4117,7 @@
    "top": [
     "Red Hot Chili Peppers",
     "Florence + The Machine",
-    "Michael Franti & Spearhead"
+    "Death Cab For Cutie"
    ]
   },
   {
@@ -4147,10 +4163,10 @@
    "name": "BottleRock Napa Valley 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "sfstation.com",
+    "name": "musicjunkiepress.com",
     "scope": "full"
    },
    "days": [
@@ -4171,14 +4187,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 74,
-    "sets": 0
+    "stages": 6,
+    "artists": 90,
+    "sets": 94,
+    "billedOnly": 1
    },
    "top": [
-    "Outkast",
+    "OutKast",
     "The Cure",
-    "Matt & Kim"
+    "Eric Church"
    ]
   },
   {
@@ -4237,7 +4254,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -4345,7 +4362,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -4464,7 +4481,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -4585,10 +4602,10 @@
    "name": "Bumbershoot 2014",
    "year": 2014,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "diffuser.fm",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4609,14 +4626,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 97,
-    "sets": 0
+    "stages": 6,
+    "artists": 118,
+    "sets": 115,
+    "billedOnly": 3
    },
    "top": [
-    "J. Cole",
     "Foster the People",
-    "Mac DeMarco"
+    "Mac DeMarco",
+    "Bomba Estéreo"
    ]
   },
   {
@@ -4626,10 +4644,10 @@
    "name": "Bumbershoot 2013",
    "year": 2013,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "jambase.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4650,14 +4668,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 99,
-    "sets": 0
+    "stages": 6,
+    "artists": 104,
+    "sets": 102,
+    "billedOnly": 2
    },
    "top": [
     "BASSNECTAR",
-    "Kendrick Lamar",
-    "Dannic"
+    "Dannic",
+    "GTA"
    ]
   },
   {
@@ -4667,10 +4686,10 @@
    "name": "Bumbershoot 2012",
    "year": 2012,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "seattlemet.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4691,14 +4710,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 88,
-    "sets": 0
+    "stages": 6,
+    "artists": 109,
+    "sets": 108,
+    "billedOnly": 1
    },
    "top": [
     "Skrillex",
     "Passion Pit",
-    "Jane’s Addiction"
+    "The Wombats"
    ]
   },
   {
@@ -4708,10 +4728,10 @@
    "name": "Bumbershoot 2011",
    "year": 2011,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "seattlemet.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4732,14 +4752,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 117,
-    "sets": 0
+    "stages": 7,
+    "artists": 129,
+    "sets": 128,
+    "billedOnly": 1
    },
    "top": [
-    "Fitz and the Tantrums",
-    "Phantogram",
-    "Warpaint"
+    "Claude VonStroke",
+    "Four Tet",
+    "Fitz and the Tantrums"
    ]
   },
   {
@@ -4749,10 +4770,10 @@
    "name": "Bumbershoot 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "sunbreakmagazine.com",
+    "name": "thestranger.com",
     "scope": "full"
    },
    "days": [
@@ -4773,9 +4794,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 109,
-    "sets": 0
+    "stages": 7,
+    "artists": 112,
+    "sets": 112
    },
    "top": [
     "Bomba Estereo",
@@ -5048,7 +5069,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5104,7 +5125,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5565,7 +5586,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5622,7 +5643,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5689,7 +5710,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5906,7 +5927,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5952,7 +5973,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -5998,7 +6019,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6044,7 +6065,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6172,7 +6193,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6260,7 +6281,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6338,9 +6359,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "Tiësto",
-    "Above & Beyond",
-    "Nicky Romero"
+    "Above & Beyond"
    ]
   },
   {
@@ -6609,7 +6630,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6645,7 +6666,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6681,7 +6702,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6753,7 +6774,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6897,7 +6918,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -6969,7 +6990,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7010,7 +7031,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7046,7 +7067,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7082,7 +7103,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7154,7 +7175,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7190,7 +7211,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7226,7 +7247,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7262,7 +7283,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7298,7 +7319,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7393,11 +7414,11 @@
    "name": "Das Energi 2013",
    "year": 2013,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "theuntz.com",
-    "scope": "partial"
+    "name": "discopresents.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -7407,9 +7428,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 5,
-    "sets": 0
+    "stages": 3,
+    "artists": 30,
+    "sets": 30
    },
    "top": [
     "Hardwell",
@@ -7458,7 +7479,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -7660,9 +7681,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Black Coffee",
-    "Damian Lazarus",
-    "DJ Tennis"
+    "Damian Lazarus"
    ]
   },
   {
@@ -7691,9 +7712,9 @@
     "sets": 0
    },
    "top": [
+    "Satori",
     "Dixon",
-    "Damian Lazarus",
-    "Âme"
+    "Damian Lazarus"
    ]
   },
   {
@@ -7912,7 +7933,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8056,7 +8077,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8092,7 +8113,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8125,10 +8146,10 @@
    "name": "Decadence Arizona 2016",
    "year": 2016,
    "timezone": "America/Phoenix",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "Dancing Astronaut",
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
     "scope": "full"
    },
    "days": [
@@ -8144,14 +8165,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 29,
-    "sets": 0
+    "stages": 3,
+    "artists": 42,
+    "sets": 42
    },
    "top": [
-    "Zedd",
-    "Disclosure",
-    "DJ Snake"
+    "ZEDD",
+    "DJ Snake",
+    "Green Velvet"
    ]
   },
   {
@@ -8186,8 +8207,8 @@
    },
    "top": [
     "Pretty Lights",
-    "Above & Beyond",
-    "ODESZA"
+    "Jack Ü",
+    "Above & Beyond"
    ]
   },
   {
@@ -8200,7 +8221,7 @@
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "setlist.fm (fan-made)",
+    "name": "setlist.fm",
     "scope": "partial"
    },
    "days": [
@@ -8267,7 +8288,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8303,7 +8324,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8411,7 +8432,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8480,10 +8501,10 @@
    "name": "Decadence Colorado 2017",
    "year": 2017,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "jambase.com",
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
     "scope": "full"
    },
    "days": [
@@ -8499,14 +8520,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 2,
+    "artists": 30,
+    "sets": 30
    },
    "top": [
+    "Armin van Buuren",
     "Zedd",
-    "Bassnectar",
-    "Porter Robinson"
+    "W&W"
    ]
   },
   {
@@ -8577,8 +8598,8 @@
    },
    "top": [
     "deadmau5",
-    "Bassnectar",
-    "ODESZA"
+    "Jack Ü",
+    "Bassnectar"
    ]
   },
   {
@@ -8588,10 +8609,10 @@
    "name": "Decadence Colorado 2014",
    "year": 2014,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "fan_timetable",
-    "name": "setlist.fm (fan-made)",
+    "kind": "press",
+    "name": "triaddragons.com",
     "scope": "full"
    },
    "days": [
@@ -8607,14 +8628,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 25,
-    "sets": 0
+    "stages": 3,
+    "artists": 27,
+    "sets": 28
    },
    "top": [
+    "Armin Van Buuren",
     "Zedd",
-    "Kaskade",
-    "Disclosure"
+    "W&W"
    ]
   },
   {
@@ -8624,11 +8645,11 @@
    "name": "Decadence Colorado 2013",
    "year": 2013,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
-    "scope": "partial"
+    "name": "triaddragons.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -8643,14 +8664,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 18,
-    "sets": 0
+    "stages": 5,
+    "artists": 31,
+    "sets": 31
    },
    "top": [
-    "Pretty Lights",
     "Tiesto",
-    "Bassnectar"
+    "Above & Beyond",
+    "Nervo"
    ]
   },
   {
@@ -8660,10 +8681,10 @@
    "name": "Decadence Colorado 2012",
    "year": 2012,
    "timezone": "America/Denver",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "electronicmidwest.com",
+    "name": "triaddragons.com",
     "scope": "full"
    },
    "days": [
@@ -8676,7 +8697,7 @@
    "counts": {
     "stages": 2,
     "artists": 14,
-    "sets": 0
+    "sets": 14
    },
    "top": [
     "Zeds Dead",
@@ -8725,7 +8746,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8756,7 +8777,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8802,7 +8823,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8848,7 +8869,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8894,7 +8915,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8940,7 +8961,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -8981,7 +9002,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -9022,7 +9043,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -9060,12 +9081,7 @@
    "name": "Defqon.1 2016",
    "year": 2016,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -9085,8 +9101,8 @@
    ],
    "counts": {
     "stages": 11,
-    "artists": 211,
-    "sets": 0
+    "artists": 213,
+    "sets": 215
    },
    "top": [
     "Da Tweekaz",
@@ -9221,10 +9237,10 @@
    "name": "Defqon.1 2012",
    "year": 2012,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com",
     "scope": "full"
    },
    "days": [
@@ -9245,9 +9261,10 @@
     }
    ],
    "counts": {
-    "stages": 13,
-    "artists": 174,
-    "sets": 0
+    "stages": 14,
+    "artists": 173,
+    "sets": 182,
+    "billedOnly": 3
    },
    "top": [
     "Da Tweekaz",
@@ -9262,10 +9279,10 @@
    "name": "Defqon.1 2011",
    "year": 2011,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com",
     "scope": "full"
    },
    "days": [
@@ -9276,9 +9293,10 @@
     }
    ],
    "counts": {
-    "stages": 12,
-    "artists": 115,
-    "sets": 0
+    "stages": 13,
+    "artists": 124,
+    "sets": 124,
+    "billedOnly": 1
    },
    "top": [
     "Coone",
@@ -9293,10 +9311,10 @@
    "name": "Defqon.1 2010",
    "year": 2010,
    "timezone": "Europe/Amsterdam",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com",
     "scope": "full"
    },
    "days": [
@@ -9309,12 +9327,12 @@
    "counts": {
     "stages": 11,
     "artists": 99,
-    "sets": 0
+    "sets": 100
    },
    "top": [
     "Coone",
     "Brennan Heart",
-    "Wildstylez"
+    "Headhunterz"
    ]
   },
   {
@@ -9447,10 +9465,10 @@
    "name": "Djakarta Warehouse Project 2022",
    "year": 2022,
    "timezone": "Asia/Jakarta",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "cnnindonesia.com",
+    "name": "superapps.kompas.com",
     "scope": "full"
    },
    "days": [
@@ -9471,14 +9489,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 51,
+    "sets": 50,
+    "billedOnly": 1
    },
    "top": [
     "Armin van Buuren",
-    "Zedd",
-    "Illenium"
+    "Martin Garrix",
+    "Hardwell"
    ]
   },
   {
@@ -9558,8 +9577,8 @@
     "sets": 0
    },
    "top": [
-    "Porter Robinson",
     "The Weeknd",
+    "Porter Robinson",
     "Armin van Buuren"
    ]
   },
@@ -9668,7 +9687,7 @@
    "top": [
     "Kaskade",
     "Major Lazer",
-    "Tiësto"
+    "Jack Ü"
    ]
   },
   {
@@ -10005,7 +10024,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -10096,7 +10115,7 @@
    "top": [
     "Cosmic Gate",
     "Vini Vici",
-    "Paul van Dyk"
+    "Markus Schulz"
    ]
   },
   {
@@ -10402,7 +10421,7 @@
    ],
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -10473,7 +10492,7 @@
    ],
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -10514,7 +10533,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -10822,7 +10841,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -10863,7 +10882,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -10904,7 +10923,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -11063,7 +11082,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -11449,8 +11468,8 @@
     "sets": 172
    },
    "top": [
-    "TIËSTO",
     "Afrojack",
+    "TIËSTO",
     "Martin Garrix"
    ]
   },
@@ -11634,7 +11653,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -11764,8 +11783,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -11799,8 +11818,8 @@
     "sets": 71
    },
    "top": [
-    "Tiësto",
     "AFROJACK",
+    "Tiësto",
     "Chris Lake"
    ]
   },
@@ -11814,7 +11833,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -11840,8 +11859,8 @@
     "sets": 112
    },
    "top": [
-    "Tiësto",
     "Afrojack",
+    "Tiësto",
     "Da Tweekaz"
    ]
   },
@@ -11855,7 +11874,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -11947,7 +11966,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -11993,7 +12012,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -12026,7 +12045,7 @@
    "top": [
     "Zeds Dead",
     "Above & Beyond",
-    "Rezz"
+    "Cosmic Gate"
    ]
   },
   {
@@ -12039,7 +12058,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -12085,7 +12104,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -12131,7 +12150,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -12197,7 +12216,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -12673,7 +12692,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -12783,7 +12802,7 @@
    "top": [
     "DJ Snake",
     "Marshmello",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -12904,9 +12923,9 @@
     "sets": 0
    },
    "top": [
+    "Jack Ü",
     "Deorro",
-    "Nicky Romero",
-    "The Chainsmokers"
+    "Nicky Romero"
    ]
   },
   {
@@ -13263,7 +13282,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -13315,8 +13334,8 @@
     "sets": 69
    },
    "top": [
-    "TIËSTO",
     "AFROJACK",
+    "TIËSTO",
     "JAMIE JONES"
    ]
   },
@@ -13330,7 +13349,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -13513,7 +13532,7 @@
    "top": [
     "AFROJACK",
     "Dimitri Vegas & Like Mike",
-    "Marco Carola"
+    "Borgore"
    ]
   },
   {
@@ -13523,10 +13542,10 @@
    "name": "Forbidden Kingdom 2026",
    "year": 2026,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "orlandoshine.com",
+    "name": "festivaldust.com",
     "scope": "full"
    },
    "days": [
@@ -13542,13 +13561,13 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 64,
-    "sets": 0
+    "stages": 4,
+    "artists": 65,
+    "sets": 65
    },
    "top": [
-    "Subtronics",
     "Zeds Dead",
+    "Subtronics",
     "SVDDEN DEATH"
    ]
   },
@@ -13562,7 +13581,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -13670,7 +13689,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -13932,7 +13951,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -13973,7 +13992,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -14014,7 +14033,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -14160,10 +14179,10 @@
    "name": "Governors Ball 2016",
    "year": 2016,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "press",
+    "name": "murphguide.com",
     "scope": "full"
    },
    "days": [
@@ -14181,12 +14200,12 @@
    "counts": {
     "stages": 4,
     "artists": 44,
-    "sets": 0
+    "sets": 44
    },
    "top": [
-    "The Killers",
-    "The Strokes",
-    "Jamie xx"
+    "Duke Dumont",
+    "Louis the Child",
+    "Jamie XX"
    ]
   },
   {
@@ -14410,7 +14429,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15268,7 +15287,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15309,7 +15328,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15413,7 +15432,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15449,7 +15468,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15652,7 +15671,7 @@
    "name": "HARD Summer 2010",
    "year": 2010,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "laist.com",
@@ -15668,7 +15687,8 @@
    "counts": {
     "stages": 2,
     "artists": 24,
-    "sets": 0
+    "sets": 23,
+    "billedOnly": 1
    },
    "top": [
     "Green Velvet",
@@ -15889,7 +15909,7 @@
    "top": [
     "Eric Prydz",
     "Maceo Plex",
-    "Patrick Topping"
+    "Black Coffee"
    ]
   },
   {
@@ -15902,7 +15922,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15943,7 +15963,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -15984,7 +16004,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16012,7 +16032,7 @@
    "top": [
     "Black Coffee",
     "Dixon",
-    "Maya Jane Coles"
+    "DJ Tennis"
    ]
   },
   {
@@ -16143,7 +16163,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16184,7 +16204,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16225,7 +16245,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16381,10 +16401,10 @@
    "name": "Kappa FuturFestival 2018",
    "year": 2018,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lapresse.it",
+    "name": "tuttomoltofestival.com",
     "scope": "full"
    },
    "days": [
@@ -16401,13 +16421,14 @@
    ],
    "counts": {
     "stages": 4,
-    "artists": 43,
-    "sets": 0
+    "artists": 66,
+    "sets": 63,
+    "billedOnly": 3
    },
    "top": [
-    "JAMIE JONES",
-    "ADAM BEYER",
-    "SETH TROXLER"
+    "Jamie Jones",
+    "Adam Beyer",
+    "Seth Troxler"
    ]
   },
   {
@@ -16417,11 +16438,11 @@
    "name": "Kappa FuturFestival 2017",
    "year": 2017,
    "timezone": "Europe/Rome",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "lostingroove.com",
-    "scope": "partial"
+    "name": "outsidersweb.it",
+    "scope": "full"
    },
    "days": [
     {
@@ -16437,8 +16458,8 @@
    ],
    "counts": {
     "stages": 3,
-    "artists": 25,
-    "sets": 0
+    "artists": 37,
+    "sets": 37
    },
    "top": [
     "Jamie Jones",
@@ -16636,7 +16657,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16687,7 +16708,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16738,7 +16759,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16789,7 +16810,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -16840,7 +16861,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -17029,7 +17050,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -17062,7 +17083,7 @@
    "top": [
     "TOKIMONSTA",
     "Big Gigantic",
-    "Jamie XX"
+    "Four Tet"
    ]
   },
   {
@@ -17075,7 +17096,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -17353,7 +17374,7 @@
    "top": [
     "Big Gigantic",
     "The Glitch Mob",
-    "El Papachango"
+    "Lee Burridge"
    ]
   },
   {
@@ -17402,7 +17423,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -17723,7 +17744,7 @@
    "name": "Lights All Night 2014",
    "year": 2014,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "infraredmag.com",
@@ -17742,14 +17763,15 @@
     }
    ],
    "counts": {
-    "stages": 3,
+    "stages": 4,
     "artists": 56,
-    "sets": 0
+    "sets": 55,
+    "billedOnly": 1
    },
    "top": [
+    "Armin van Buuren",
     "Zedd",
-    "Skrillex",
-    "Armin van Buuren"
+    "DJ Snake"
    ]
   },
   {
@@ -17836,7 +17858,7 @@
    "name": "Lights All Night 2011",
    "year": 2011,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dfwhappenings.com",
@@ -17857,12 +17879,12 @@
    "counts": {
     "stages": 3,
     "artists": 35,
-    "sets": 0
+    "sets": 35
    },
    "top": [
     "Tiesto",
-    "Kill the Noise",
-    "Girl Talk"
+    "Excision",
+    "Laidback Luke"
    ]
   },
   {
@@ -17891,8 +17913,8 @@
     "sets": 0
    },
    "top": [
-    "Ghostland Observatory",
     "Two Fresh",
+    "Ghostland Observatory",
     "Archnemesis"
    ]
   },
@@ -18497,10 +18519,10 @@
    "name": "Lollapalooza 2010",
    "year": 2010,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
+    "kind": "schedule_graphic",
+    "name": "bearsandbullets.blogspot.com",
     "scope": "full"
    },
    "days": [
@@ -18523,12 +18545,13 @@
    "counts": {
     "stages": 8,
     "artists": 145,
-    "sets": 0
+    "sets": 142,
+    "billedOnly": 11
    },
    "top": [
-    "The Strokes",
-    "Arcade Fire",
-    "The Black Keys"
+    "Green Day",
+    "Lady Gaga",
+    "Soundgarden"
    ]
   },
   {
@@ -18743,12 +18766,7 @@
    "name": "Lollapalooza Argentina 2019",
    "year": 2019,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "press",
-    "name": "clarin.com",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -18767,14 +18785,14 @@
     }
    ],
    "counts": {
-    "stages": 4,
-    "artists": 91,
-    "sets": 0
+    "stages": 5,
+    "artists": 107,
+    "sets": 107
    },
    "top": [
-    "Zhu",
-    "RL Grime",
-    "Odesza"
+    "Arctic Monkeys",
+    "TWENTY ØNE PILØTS",
+    "Steve Aoki"
    ]
   },
   {
@@ -18823,7 +18841,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -18888,7 +18906,12 @@
    "name": "Lollapalooza Argentina 2015",
    "year": 2015,
    "timezone": "America/Argentina/Buenos_Aires",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "ciudad.com.ar",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -18902,14 +18925,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 4,
     "artists": 50,
-    "sets": 0
+    "sets": 50
    },
    "top": [
-    "Skrillex",
-    "Major Lazer",
-    "Jack White"
+    "Dj snake",
+    "Nicky Romero",
+    "Dillon Francis"
    ]
   },
   {
@@ -18958,7 +18981,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -18999,7 +19022,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -19040,7 +19063,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -19081,7 +19104,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -19164,7 +19187,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -19203,7 +19226,12 @@
    "name": "Lollapalooza Brasil 2018",
    "year": 2018,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19222,14 +19250,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 72,
-    "sets": 0
+    "stages": 4,
+    "artists": 73,
+    "sets": 72,
+    "billedOnly": 1
    },
    "top": [
-    "Red Hot Chili Peppers",
     "The Killers",
-    "DJ Snake"
+    "Red Hot Chili Peppers",
+    "Pearl Jam"
    ]
   },
   {
@@ -19239,7 +19268,7 @@
    "name": "Lollapalooza Brasil 2017",
    "year": 2017,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19255,11 +19284,11 @@
    "counts": {
     "stages": 4,
     "artists": 47,
-    "sets": 0
+    "sets": 47
    },
    "top": [
-    "Metallica",
     "The Strokes",
+    "Metallica",
     "The Weeknd"
    ]
   },
@@ -19306,7 +19335,12 @@
    "name": "Lollapalooza Brasil 2015",
    "year": 2015,
    "timezone": "America/Sao_Paulo",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "rollingstone.com.br",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19320,14 +19354,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 4,
+    "artists": 49,
+    "sets": 48,
+    "billedOnly": 1
    },
    "top": [
-    "Skrillex",
-    "Major Lazer",
-    "Jack White"
+    "Jack White",
+    "Pharrell Williams",
+    "The Smashing Pumpkins"
    ]
   },
   {
@@ -19655,12 +19690,7 @@
    "name": "Lollapalooza Chile 2019",
    "year": 2019,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19679,14 +19709,14 @@
     }
    ],
    "counts": {
-    "stages": 7,
-    "artists": 121,
-    "sets": 0
+    "stages": 8,
+    "artists": 132,
+    "sets": 136
    },
    "top": [
-    "Zhu",
-    "RL Grime",
-    "Odesza"
+    "Satori",
+    "Valesuchi",
+    "Arctic Monkeys"
    ]
   },
   {
@@ -19699,7 +19729,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -19737,12 +19767,7 @@
    "name": "Lollapalooza Chile 2017",
    "year": 2017,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
-   "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "full"
-   },
+   "completeness": "complete_schedule",
    "days": [
     {
      "day": 1,
@@ -19756,14 +19781,14 @@
     }
    ],
    "counts": {
-    "stages": 5,
-    "artists": 61,
-    "sets": 0
+    "stages": 7,
+    "artists": 76,
+    "sets": 78
    },
    "top": [
     "Metallica",
-    "The Strokes",
-    "The Weeknd"
+    "Martin Garrix",
+    "Oliver Heldens"
    ]
   },
   {
@@ -19773,7 +19798,12 @@
    "name": "Lollapalooza Chile 2016",
    "year": 2016,
    "timezone": "America/Santiago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "potq.net",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -19787,14 +19817,15 @@
     }
    ],
    "counts": {
-    "stages": 1,
+    "stages": 6,
     "artists": 66,
-    "sets": 0
+    "sets": 65,
+    "billedOnly": 2
    },
    "top": [
-    "Zedd",
-    "Florence + The Machine",
-    "Eminem"
+    "Föllakzoid",
+    "Eminem",
+    "Jack Ü"
    ]
   },
   {
@@ -19989,7 +20020,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20025,7 +20056,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20061,7 +20092,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20097,7 +20128,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20168,8 +20199,8 @@
     "sets": 206
    },
    "top": [
-    "Nghtmre",
     "Borgore",
+    "Nghtmre",
     "Slander"
    ]
   },
@@ -20183,7 +20214,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20224,7 +20255,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20265,7 +20296,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20306,7 +20337,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20347,7 +20378,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20416,7 +20447,7 @@
    "top": [
     "Excision",
     "Zeds Dead",
-    "NGHTMRE"
+    "Borgore"
    ]
   },
   {
@@ -20429,7 +20460,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20508,11 +20539,17 @@
    "name": "Medusa Festival 2026",
    "year": 2026,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Acts with no stage named",
+     "when": "the timetable lists 47 more acts with no stage or time"
+    }
+   ],
    "unofficialSource": {
-    "kind": "press",
-    "name": "abc.es",
-    "scope": "partial"
+    "kind": "fan_timetable",
+    "name": "festapp.io",
+    "scope": "full"
    },
    "days": [
     {
@@ -20537,14 +20574,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 6,
+    "artists": 124,
+    "sets": 131,
+    "billedOnly": 2
    },
    "top": [
-    "Carl Cox",
     "Steve Aoki",
-    "Tiësto"
+    "Tiësto",
+    "Adam Beyer"
    ]
   },
   {
@@ -20603,7 +20641,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20644,7 +20682,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20685,7 +20723,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -20877,11 +20915,11 @@
    "name": "Medusa Festival 2015",
    "year": 2015,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "dodmagazine.es",
-    "scope": "partial"
+    "name": "piquitosfestivaleros.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -20896,14 +20934,15 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 60,
-    "sets": 0
+    "stages": 4,
+    "artists": 90,
+    "sets": 98,
+    "billedOnly": 1
    },
    "top": [
     "Steve Aoki",
     "W&W",
-    "Carl Cox"
+    "Dimitri Vegas & Like Mike"
    ]
   },
   {
@@ -20988,7 +21027,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21029,7 +21068,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21070,7 +21109,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21111,7 +21150,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21152,7 +21191,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21190,7 +21229,7 @@
    "name": "Movement 2018",
    "year": 2018,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "Dancing Astronaut",
@@ -21216,7 +21255,7 @@
    "counts": {
     "stages": 5,
     "artists": 89,
-    "sets": 0
+    "sets": 89
    },
    "top": [
     "Seth Troxler",
@@ -21275,7 +21314,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21357,7 +21396,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21398,7 +21437,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -21518,10 +21557,10 @@
    "name": "Movement 2010",
    "year": 2010,
    "timezone": "America/Detroit",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "mlive.com",
+    "kind": "fan_timetable",
+    "name": "mixesdb.com",
     "scope": "full"
    },
    "days": [
@@ -21543,13 +21582,14 @@
    ],
    "counts": {
     "stages": 5,
-    "artists": 88,
-    "sets": 0
+    "artists": 97,
+    "sets": 93,
+    "billedOnly": 4
    },
    "top": [
     "Jamie Jones",
     "Excision",
-    "The Martinez Brothers"
+    "Richie Hawtin"
    ]
   },
   {
@@ -21816,7 +21856,12 @@
    "name": "Nocturnal Wonderland 2016",
    "year": 2016,
    "timezone": "America/Los_Angeles",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "schedule_graphic",
+    "name": "EDM Identity",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -21835,14 +21880,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 140,
-    "sets": 0
+    "stages": 7,
+    "artists": 151,
+    "sets": 163,
+    "billedOnly": 4
    },
    "top": [
+    "Oliver Heldens",
     "Above & Beyond",
-    "Deorro",
-    "Bassnectar"
+    "Coone"
    ]
   },
   {
@@ -23195,7 +23241,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23293,8 +23339,8 @@
     "sets": 93
    },
    "top": [
-    "The Weeknd",
     "Florence + the Machine",
+    "The Weeknd",
     "Janet Jackson"
    ]
   },
@@ -23591,7 +23637,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23632,7 +23678,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23714,7 +23760,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23755,7 +23801,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23783,7 +23829,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiesto"
+    "Afrojack"
    ]
   },
   {
@@ -23796,7 +23842,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23837,7 +23883,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -23878,7 +23924,7 @@
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festivalviewer.com (fan-made)",
+    "name": "festivalviewer.com",
     "scope": "full"
    },
    "days": [
@@ -23919,7 +23965,7 @@
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festivalviewer.com (fan-made)",
+    "name": "festivalviewer.com",
     "scope": "full"
    },
    "days": [
@@ -23955,7 +24001,7 @@
    "completeness": "lineup_only",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "festivalviewer.com (fan-made)",
+    "name": "festivalviewer.com",
     "scope": "full"
    },
    "days": [
@@ -24026,7 +24072,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24062,7 +24108,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24134,7 +24180,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24170,7 +24216,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24211,7 +24257,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24252,7 +24298,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24293,7 +24339,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24334,7 +24380,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24595,7 +24641,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24637,7 +24683,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24712,10 +24758,16 @@
    "name": "Primavera Sound 2011",
    "year": 2011,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Escenario adidas Originals",
+     "when": "billed on the official lineup; the published timetable leaves this stage out"
+    }
+   ],
    "unofficialSource": {
     "kind": "press",
-    "name": "altafidelidad.org",
+    "name": "myfeetinflames.wordpress.com",
     "scope": "full"
    },
    "days": [
@@ -24736,14 +24788,15 @@
     }
    ],
    "counts": {
-    "stages": 8,
+    "stages": 7,
     "artists": 153,
-    "sets": 0
+    "sets": 132,
+    "billedOnly": 23
    },
    "top": [
-    "Girl Talk",
-    "Animal Collective",
-    "Jamie XX"
+    "Jamie XX",
+    "Caribou",
+    "Interpol"
    ]
   },
   {
@@ -24756,7 +24809,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24797,7 +24850,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24925,7 +24978,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -24971,7 +25024,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -25447,7 +25500,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -25488,7 +25541,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -25529,7 +25582,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -25570,7 +25623,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -25598,7 +25651,7 @@
    "top": [
     "RICHIE HAWTIN",
     "AMELIE LENS",
-    "SOLOMUN"
+    "BLACK COFFEE"
    ]
   },
   {
@@ -25849,10 +25902,10 @@
    "name": "Sónar Barcelona 2014",
    "year": 2014,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "altafidelidad.org",
+    "name": "dodmagazine.es",
     "scope": "full"
    },
    "days": [
@@ -25873,14 +25926,15 @@
     }
    ],
    "counts": {
-    "stages": 0,
+    "stages": 10,
     "artists": 141,
-    "sets": 0
+    "sets": 143,
+    "billedOnly": 3
    },
    "top": [
-    "Pretty Lights",
     "Loco Dice",
-    "Richie Hawtin"
+    "Richie Hawtin",
+    "DJ Snake"
    ]
   },
   {
@@ -25890,7 +25944,7 @@
    "name": "Sónar Barcelona 2013",
    "year": 2013,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "dodmagazine.es",
@@ -25915,13 +25969,13 @@
    ],
    "counts": {
     "stages": 8,
-    "artists": 123,
-    "sets": 0
+    "artists": 127,
+    "sets": 128
    },
    "top": [
+    "Seth Troxler",
     "Skrillex",
-    "Major Lazer",
-    "Justice"
+    "Maceo Plex"
    ]
   },
   {
@@ -25934,7 +25988,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -26013,7 +26067,7 @@
    "name": "Sónar Barcelona 2010",
    "year": 2010,
    "timezone": "Europe/Madrid",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "altafidelidad.org",
@@ -26039,12 +26093,12 @@
    "counts": {
     "stages": 11,
     "artists": 127,
-    "sets": 0
+    "sets": 142
    },
    "top": [
-    "The Chemical Brothers",
     "Claude VonStroke",
-    "Dixon"
+    "Dixon",
+    "TOKiMONSTA"
    ]
   },
   {
@@ -26365,7 +26419,7 @@
    "top": [
     "Porter Robinson",
     "Loud Luxury",
-    "School of Rock"
+    "Gary Clark Jr."
    ]
   },
   {
@@ -26588,10 +26642,10 @@
    "name": "Summerfest 2021",
    "year": 2021,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "milwaukeerecord.com",
+    "name": "radiomilwaukee.org",
     "scope": "full"
    },
    "days": [
@@ -26643,13 +26697,14 @@
    ],
    "counts": {
     "stages": 10,
-    "artists": 466,
-    "sets": 0
+    "artists": 481,
+    "sets": 257,
+    "billedOnly": 231
    },
    "top": [
-    "Twenty One Pilots",
-    "Miley Cyrus",
-    "Guns N’ Roses"
+    "Diplo",
+    "Big Wild",
+    "Fitz and the Tantrums"
    ]
   },
   {
@@ -26659,11 +26714,11 @@
    "name": "Summerfest 2019",
    "year": 2019,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
-    "kind": "press",
-    "name": "milwaukeerecord.com",
-    "scope": "partial"
+    "kind": "schedule_graphic",
+    "name": "radiomilwaukee.org",
+    "scope": "full"
    },
    "days": [
     {
@@ -26693,49 +26748,44 @@
     },
     {
      "day": 6,
-     "date": "2019-07-01",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2019-07-02",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2019-07-03",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2019-07-04",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2019-07-05",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2019-07-06",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2019-07-07",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 1,
-    "artists": 159,
-    "sets": 0
+    "stages": 10,
+    "artists": 457,
+    "sets": 470
    },
    "top": [
-    "The Killers",
-    "Billie Eilish",
-    "Lord Huron"
+    "Steve Aoki",
+    "Gryffin",
+    "Paul Oakenfold"
    ]
   },
   {
@@ -26819,9 +26869,9 @@
     "sets": 0
    },
    "top": [
+    "The Weeknd",
     "J. Cole",
-    "Marshmello",
-    "Chromeo"
+    "Marshmello"
    ]
   },
   {
@@ -27079,7 +27129,7 @@
    "top": [
     "Kaskade",
     "Blackberry Smoke",
-    "Gary Clark, Jr."
+    "Sublime with Rome"
    ]
   },
   {
@@ -27089,11 +27139,11 @@
    "name": "Summerfest 2014",
    "year": 2014,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "gazettextra.com",
-    "scope": "partial"
+    "name": "cbs58.com",
+    "scope": "full"
    },
    "days": [
     {
@@ -27123,49 +27173,44 @@
     },
     {
      "day": 6,
-     "date": "2014-06-30",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2014-07-01",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2014-07-02",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2014-07-03",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2014-07-04",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2014-07-05",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2014-07-06",
      "label": "Sunday"
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 89,
-    "sets": 0
+    "stages": 10,
+    "artists": 479,
+    "sets": 493
    },
    "top": [
-    "New Order",
-    "Nas",
-    "Outkast"
+    "The Chainsmokers",
+    "Fitz and the Tantrums",
+    "Phantogram"
    ]
   },
   {
@@ -27347,7 +27392,7 @@
    "name": "Summerfest 2011",
    "year": 2011,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "archive.jsonline.com",
@@ -27381,36 +27426,31 @@
     },
     {
      "day": 6,
-     "date": "2011-07-04",
-     "label": "Monday"
-    },
-    {
-     "day": 7,
      "date": "2011-07-05",
      "label": "Tuesday"
     },
     {
-     "day": 8,
+     "day": 7,
      "date": "2011-07-06",
      "label": "Wednesday"
     },
     {
-     "day": 9,
+     "day": 8,
      "date": "2011-07-07",
      "label": "Thursday"
     },
     {
-     "day": 10,
+     "day": 9,
      "date": "2011-07-08",
      "label": "Friday"
     },
     {
-     "day": 11,
+     "day": 10,
      "date": "2011-07-09",
      "label": "Saturday"
     },
     {
-     "day": 12,
+     "day": 11,
      "date": "2011-07-10",
      "label": "Sunday"
     }
@@ -27418,12 +27458,12 @@
    "counts": {
     "stages": 10,
     "artists": 533,
-    "sets": 0
+    "sets": 544
    },
    "top": [
-    "The Black Keys",
-    "Kanye West",
-    "Kid Cudi"
+    "Nervo",
+    "Cage the Elephant",
+    "Fitz & the Tantrums"
    ]
   },
   {
@@ -27433,7 +27473,7 @@
    "name": "Summerfest 2010",
    "year": 2010,
    "timezone": "America/Chicago",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "archive.jsonline.com",
@@ -27499,12 +27539,12 @@
    "counts": {
     "stages": 10,
     "artists": 506,
-    "sets": 0
+    "sets": 515
    },
    "top": [
+    "Cage the Elephant",
     "Passion Pit",
-    "Modest Mouse",
-    "Cage the Elephant"
+    "Thievery Corporation"
    ]
   },
   {
@@ -27553,7 +27593,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -27694,7 +27734,7 @@
    "name": "Sunset Music Festival 2017",
    "year": 2017,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
     "name": "groovecruisechris.com",
@@ -27713,14 +27753,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 44,
-    "sets": 0
+    "stages": 3,
+    "artists": 50,
+    "sets": 51
    },
    "top": [
-    "Major Lazer",
     "Zeds Dead",
-    "Above & Beyond"
+    "Above & Beyond",
+    "Yellow Claw"
    ]
   },
   {
@@ -27730,10 +27770,10 @@
    "name": "Sunset Music Festival 2016",
    "year": 2016,
    "timezone": "America/New_York",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "groovecruisechris.com",
+    "name": "festivalsurvivalguide.com",
     "scope": "full"
    },
    "days": [
@@ -27749,14 +27789,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 49,
-    "sets": 0
+    "stages": 3,
+    "artists": 55,
+    "sets": 55
    },
    "top": [
-    "The Chainsmokers",
-    "Marshmello",
-    "Lane 8"
+    "Hardwell",
+    "Rezz",
+    "Borgore"
    ]
   },
   {
@@ -27769,7 +27809,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -27805,7 +27845,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -27903,7 +27943,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -27954,7 +27994,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -28064,11 +28104,17 @@
    "name": "Sziget 2023",
    "year": 2023,
    "timezone": "Europe/Budapest",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "The smaller stages",
+     "when": "the article prints four stages and sends the reader to the official site for the others"
+    }
+   ],
    "unofficialSource": {
-    "kind": "wikipedia",
-    "name": "Wikipedia",
-    "scope": "partial"
+    "kind": "press",
+    "name": "f21.hu",
+    "scope": "full"
    },
    "days": [
     {
@@ -28103,14 +28149,14 @@
     }
    ],
    "counts": {
-    "stages": 1,
-    "artists": 40,
-    "sets": 0
+    "stages": 4,
+    "artists": 157,
+    "sets": 157
    },
    "top": [
-    "Jamie xx",
-    "Billie Eilish",
-    "Imagine Dragons"
+    "Adam Beyer",
+    "David Guetta",
+    "Vintage Culture"
    ]
   },
   {
@@ -28179,7 +28225,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -28241,7 +28287,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -28303,7 +28349,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -28703,8 +28749,8 @@
    },
    "top": [
     "Subscribe",
-    "Žagar",
-    "Kerekes Band"
+    "Kerekes Band",
+    "Žagar"
    ]
   },
   {
@@ -28765,8 +28811,8 @@
    },
    "top": [
     "Tsubi",
-    "The Wailers",
-    "Hot X"
+    "Hot X",
+    "The Wailers"
    ]
   },
   {
@@ -28779,7 +28825,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -28836,7 +28882,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -28870,7 +28916,12 @@
    "name": "Time Warp Germany 2023",
    "year": 2023,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -28879,14 +28930,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 39,
-    "sets": 0
+    "stages": 6,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
-    "Boris Brejcha",
-    "DJ Koze",
-    "Jamie Jones"
+    "Jamie Jones",
+    "Adam Beyer",
+    "Loco Dice"
    ]
   },
   {
@@ -28987,7 +29038,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -29093,7 +29144,12 @@
    "name": "Time Warp Germany 2014",
    "year": 2014,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "karantanija.com",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29102,9 +29158,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 43,
-    "sets": 0
+    "stages": 6,
+    "artists": 41,
+    "sets": 41
    },
    "top": [
     "Jamie Jones",
@@ -29119,7 +29175,12 @@
    "name": "Time Warp Germany 2013",
    "year": 2013,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29128,9 +29189,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 46,
-    "sets": 0
+    "stages": 6,
+    "artists": 43,
+    "sets": 43
    },
    "top": [
     "Jamie Jones",
@@ -29145,7 +29206,12 @@
    "name": "Time Warp Germany 2012",
    "year": 2012,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "fazemag.de",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -29154,9 +29220,9 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 42,
-    "sets": 0
+    "stages": 6,
+    "artists": 40,
+    "sets": 40
    },
    "top": [
     "Jamie Jones",
@@ -29223,7 +29289,7 @@
    "top": [
     "Loco Dice",
     "Marco Carola",
-    "Dubfire"
+    "Sven Väth"
    ]
   },
   {
@@ -29236,7 +29302,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -29292,7 +29358,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -29348,7 +29414,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -29391,7 +29457,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29442,7 +29508,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -29508,7 +29574,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29559,7 +29625,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29610,7 +29676,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29661,7 +29727,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29697,7 +29763,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29733,7 +29799,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29784,7 +29850,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29820,7 +29886,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -29891,8 +29957,8 @@
    },
    "top": [
     "Steve Aoki",
-    "Tiësto",
-    "Afrojack"
+    "Afrojack",
+    "Tiësto"
    ]
   },
   {
@@ -29977,7 +30043,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30018,7 +30084,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30039,8 +30105,8 @@
     "sets": 83
    },
    "top": [
-    "Tiësto",
     "Afrojack",
+    "Tiësto",
     "Martin Garrix"
    ]
   },
@@ -30129,6 +30195,46 @@
    ]
   },
   {
+   "id": "tomorrowland-thailand-2026",
+   "festivalId": "tomorrowland-thailand",
+   "festivalName": "Tomorrowland Thailand",
+   "name": "Tomorrowland Thailand 2026",
+   "year": 2026,
+   "timezone": "Asia/Bangkok",
+   "completeness": "complete_schedule",
+   "liveSource": {
+    "official": true,
+    "site": "thailand.tomorrowland.com"
+   },
+   "days": [
+    {
+     "day": 1,
+     "date": "2026-12-11",
+     "label": "Friday"
+    },
+    {
+     "day": 2,
+     "date": "2026-12-12",
+     "label": "Saturday"
+    },
+    {
+     "day": 3,
+     "date": "2026-12-13",
+     "label": "Sunday"
+    }
+   ],
+   "counts": {
+    "stages": 7,
+    "artists": 150,
+    "sets": 158
+   },
+   "top": [
+    "Steve Aoki",
+    "Afrojack",
+    "Martin Garrix"
+   ]
+  },
+  {
    "id": "tomorrowland-winter-2026",
    "festivalId": "tomorrowland-winter",
    "festivalName": "Tomorrowland Winter",
@@ -30138,7 +30244,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30199,7 +30305,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30260,7 +30366,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30321,7 +30427,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30382,7 +30488,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30443,7 +30549,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30607,7 +30713,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30746,7 +30852,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30814,8 +30920,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -30828,7 +30934,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30869,7 +30975,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -30938,7 +31044,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -30951,7 +31057,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -31137,8 +31243,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -31286,7 +31392,7 @@
    "top": [
     "ARMIN VAN BUUREN",
     "STEVE AOKI",
-    "TIËSTO"
+    "AFROJACK"
    ]
   },
   {
@@ -31357,8 +31463,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "AFROJACK"
+    "AFROJACK",
+    "TIËSTO"
    ]
   },
   {
@@ -31393,8 +31499,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "AFROJACK"
+    "AFROJACK",
+    "TIËSTO"
    ]
   },
   {
@@ -31429,8 +31535,8 @@
    },
    "top": [
     "ARMIN VAN BUUREN",
-    "TIËSTO",
-    "AFROJACK"
+    "AFROJACK",
+    "TIËSTO"
    ]
   },
   {
@@ -31443,7 +31549,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -31471,7 +31577,7 @@
    "top": [
     "Armin Van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "Afrojack"
    ]
   },
   {
@@ -31507,7 +31613,7 @@
    "top": [
     "ARMIN VAN BUUREN",
     "STEVE AOKI",
-    "TIËSTO"
+    "AFROJACK"
    ]
   },
   {
@@ -31556,7 +31662,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -31584,7 +31690,7 @@
    "top": [
     "Armin Van Buuren",
     "Steve Aoki",
-    "Tiesto"
+    "Afrojack"
    ]
   },
   {
@@ -31625,8 +31731,8 @@
    },
    "top": [
     "Armin van Buuren",
-    "Tiësto",
-    "AFROJACK"
+    "AFROJACK",
+    "Tiësto"
    ]
   },
   {
@@ -31723,7 +31829,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -31765,7 +31871,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -31801,7 +31907,7 @@
    "top": [
     "Armin van Buuren",
     "Steve Aoki",
-    "Tiësto"
+    "AFROJACK"
    ]
   },
   {
@@ -31814,7 +31920,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -32203,7 +32309,12 @@
    "name": "Untold 2025",
    "year": 2025,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
+   "unofficialSource": {
+    "kind": "press",
+    "name": "euronews.ro",
+    "scope": "full"
+   },
    "days": [
     {
      "day": 1,
@@ -32227,14 +32338,14 @@
     }
    ],
    "counts": {
-    "stages": 8,
-    "artists": 213,
-    "sets": 0
+    "stages": 9,
+    "artists": 234,
+    "sets": 250
    },
    "top": [
-    "FISHER",
-    "DOM DOLLA",
-    "POST MALONE"
+    "ARMIN VAN BUUREN",
+    "MARTIN GARRIX",
+    "FISHER"
    ]
   },
   {
@@ -32247,7 +32358,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -32294,7 +32405,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -32383,11 +32494,11 @@
    "name": "Untold 2021",
    "year": 2021,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "monitorulcj.ro",
-    "scope": "partial"
+    "name": "radioimpuls.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32412,9 +32523,10 @@
     }
    ],
    "counts": {
-    "stages": 6,
-    "artists": 102,
-    "sets": 0
+    "stages": 7,
+    "artists": 191,
+    "sets": 199,
+    "billedOnly": 1
    },
    "top": [
     "Steve Aoki",
@@ -32432,7 +32544,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -32475,11 +32587,11 @@
    "name": "Untold 2018",
    "year": 2018,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "ziarulunirea.ro",
-    "scope": "partial"
+    "name": "clujulcultural.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32504,14 +32616,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 35,
-    "sets": 0
+    "stages": 9,
+    "artists": 224,
+    "sets": 251
    },
    "top": [
-    "THE CHAINSMOKERS",
-    "KYGO",
-    "The Glitch Mob"
+    "Armin van Buuren",
+    "Steve Aoki",
+    "Afrojack"
    ]
   },
   {
@@ -32521,11 +32633,11 @@
    "name": "Untold 2017",
    "year": 2017,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "gherlainfo.ro",
-    "scope": "partial"
+    "name": "iconcert.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32550,14 +32662,14 @@
     }
    ],
    "counts": {
-    "stages": 0,
-    "artists": 33,
-    "sets": 0
+    "stages": 8,
+    "artists": 235,
+    "sets": 237
    },
    "top": [
-    "Ellie Goulding",
-    "Dillon Francis",
-    "Marshmello"
+    "Armin Van Buuren",
+    "Steve Aoki",
+    "Afrojack"
    ]
   },
   {
@@ -32613,11 +32725,11 @@
    "name": "Untold 2015",
    "year": 2015,
    "timezone": "Europe/Bucharest",
-   "completeness": "lineup_only",
+   "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "press",
-    "name": "infomusic.ro",
-    "scope": "partial"
+    "name": "gherlainfo.ro",
+    "scope": "full"
    },
    "days": [
     {
@@ -32642,9 +32754,10 @@
     }
    ],
    "counts": {
-    "stages": 3,
-    "artists": 64,
-    "sets": 0
+    "stages": 8,
+    "artists": 183,
+    "sets": 185,
+    "billedOnly": 2
    },
    "top": [
     "Armin Van Buuren",
@@ -32826,7 +32939,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [
@@ -32864,11 +32977,17 @@
    "name": "World Club Dome 2019",
    "year": 2019,
    "timezone": "Europe/Berlin",
-   "completeness": "lineup_only",
+   "completeness": "selected_stages",
+   "missingStages": [
+    {
+     "stage": "Club Music Circle",
+     "when": "the article names some of its acts, with no stage or time"
+    }
+   ],
    "unofficialSource": {
     "kind": "press",
     "name": "djmag.de",
-    "scope": "partial"
+    "scope": "full"
    },
    "days": [
     {
@@ -32890,12 +33009,12 @@
    "counts": {
     "stages": 10,
     "artists": 93,
-    "sets": 0
+    "sets": 94
    },
    "top": [
-    "Marshmello",
     "Armin van Buuren",
-    "W&W"
+    "W&W",
+    "Da Tweekaz"
    ]
   },
   {
@@ -33072,7 +33191,7 @@
    "completeness": "complete_schedule",
    "unofficialSource": {
     "kind": "fan_timetable",
-    "name": "Clashfinder (fan-made)",
+    "name": "Clashfinder",
     "scope": "full"
    },
    "days": [

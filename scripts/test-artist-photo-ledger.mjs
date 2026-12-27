@@ -223,7 +223,7 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   const { validatePhoto } = await import('./lib/artist-photo-ledger.mjs');
   const repo = new URL('..', import.meta.url).pathname;
   const ledger = JSON.parse(readFileSync(join(repo, 'data/artist-photos/ledger.json'), 'utf8'));
-  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;', c);
+  const c = {}; runInNewContext(source.slice(source.indexOf('// Where to aim a photo.'), source.indexOf('// The entry to SHOW for an artist')) + ';this.face=artistFaceStyle;this.hero=artistHeroPosition;', c);
   const pct = s => s.split(' ').map(v => parseFloat(v) / 100);
   // Where a point of the image lands in a unit square box, 0..1 each way.
   const lands = (rec, px, py) => {
@@ -233,6 +233,15 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
     assert.ok(z >= 1 && z <= 2.01, 'zoom stays between 1x and 2x');
     return [(x - u) * z + u, (y - v) * z + v];
   };
+  // The artist page's header (a phone, a small phone, a tablet column): the middle of the
+  // face is on screen, under the buttons and above the name.
+  for (const box of [393 / 486, 375 / 390, 320 / 337, 600 / 486]) for (const r of ledger.filter(r => r.face)) {
+    const [x, y, w, h, ar] = r.face, [px, py] = pct(c.hero(r, box)), W = Math.max(1, ar / box), H = Math.max(1, box / ar);
+    const cx = (x + w / 2) * W - px * (W - 1), cy = (y + h / 2) * H - py * (H - 1);
+    assert.ok(cx > 0.05 && cx < 0.95, `${r.artist}: the face is off the side of the artist page header (${cx.toFixed(2)})`);
+    assert.ok(cy > 0.05 && (cy < 0.72 || y + h / 2 > 0.6), `${r.artist}: the face is behind the name on the artist page (${cy.toFixed(2)})`);
+  }
+  assert.equal(c.hero({ url: 'x' }, 0.8), null); assert.equal(c.hero(null, 0.8), null);
   let measured = 0, groups = 0;
   for (const r of ledger.filter(r => r.face)) {
     const [x, y, w, h] = r.face, [cx, cy] = lands(r, x + w / 2, y + h / 2);
@@ -282,33 +291,4 @@ console.log(`Artist photo runtime: ${runtimeChecks} checks passed`);
   assert.deepEqual(orphans, [], `sw.js precaches portraits with no ledger row: ${orphans.join(', ')}`);
   const pc = ledger.filter(r => !pipeline(r)).length;
   console.log(`Artist photo precache: ${ledger.length} ledger portraits on disk, ${pc} hand-reviewed precached, ${ledger.length - pc} runtime-cached, no orphans`);
-}
-// The credit every artist-photo door shows (artist hero, onboarding/recap card),
-// rendered from the COMPILED app code with a stub createElement: an official
-// row credits its photographer "via" the publisher, or the publisher as the
-// source; it never shows a licence, and Commons rows keep theirs.
-{
-  const built = readFileSync(new URL('../build/chrome.js', import.meta.url), 'utf8');
-  const from = built.indexOf('function photoLicenseLabel('), to = built.indexOf('function festivalPhotoCredits(');
-  assert.ok(from > 0 && to > from, 'credit functions found in build/chrome.js');
-  const h = (type, props, ...kids) => ({ type, props: props || {}, kids: kids.flat() });
-  const text = n => n == null || n === false ? '' : typeof n === 'string' || typeof n === 'number' ? String(n) : typeof n.type === 'function' ? text(n.type({ ...n.props, children: n.kids })) : n.kids.map(text).join('');
-  const links = n => !n || typeof n !== 'object' ? [] : [...(n.type === 'a' ? [n.props.href] : []), ...n.kids.flatMap(links)];
-  const ctx = { React: { createElement: h, Fragment: 'frag' } };
-  runInNewContext(built.slice(from, to) + ';this.credit = artistPhotoCredit; this.PC = PhotoCredit;', ctx);
-  const { license, licenseUrl, ...noLic } = row;
-  const src = { ...noLic, source: 'official', publisher: 'Fixture Records', author: 'Fixture Records', sourceUrl: 'https://label.example/artists/test/' };
-  const asSource = ctx.PC({ credit: ctx.credit(src) });
-  assert.equal(text(asSource), 'Source: Fixture Records · Cropped', 'no photographer: the publisher is the source');
-  assert.deepEqual(links(asSource), [src.sourceUrl], 'one link, to the publishing page, no licence deed');
-  assert.match(asSource.props['aria-label'], /^Photo source: Fixture Records/);
-  const byPhotographer = ctx.PC({ credit: ctx.credit({ ...src, photographer: 'Jane Doe', author: 'Jane Doe' }) });
-  assert.equal(text(byPhotographer), 'Jane Doe · via Fixture Records · Cropped', 'a named photographer is credited via the publisher');
-  assert.equal(ctx.credit({ ...src, publisher: undefined }), null, 'official with no publisher: no credit');
-  const commons = ctx.PC({ credit: ctx.credit(row) });
-  assert.equal(text(commons), 'Fixture Photographer · CC BY 4.0 · Cropped', 'Commons keeps author and licence');
-  assert.deepEqual(links(commons), [row.sourceUrl, row.licenseUrl]);
-  assert.equal(ctx.credit({ ...row, license: undefined }), null, 'Commons without a licence: no credit');
-  assert.equal(ctx.credit({ ...row, source: 'spotify' }), null, 'unreviewed source: no credit');
-  console.log('Artist photo credit: 10 checks passed');
 }

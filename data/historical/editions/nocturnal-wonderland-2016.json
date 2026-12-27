@@ -5,7 +5,7 @@
  "year": 2016,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -23,85 +23,47 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "nocturnal-wonderland-2016:wolves-den",
+   "name": "Wolves' Den"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:labyrinth",
+   "name": "Labyrinth"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:sunken-garden",
+   "name": "Sunken Garden"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:boombox-art-car",
+   "name": "Boombox Art Car"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:upside-down-house",
+   "name": "Upside Down House"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:smirnoff-house",
+   "name": "Smirnoff House"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:temple-noctem",
+   "name": "Temple Noctem"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "nocturnal-wonderland-2016:above-and-beyond",
-   "name": "Above & Beyond",
-   "key": "above-and-beyond",
+   "id": "nocturnal-wonderland-2016:convex",
+   "name": "Convex",
+   "key": "convex",
    "performers": [
-    "above-and-beyond"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:laidback-luke",
-   "name": "Laidback Luke",
-   "key": "laidback-luke",
-   "performers": [
-    "laidback-luke"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:oliver-heldens",
-   "name": "Oliver Heldens",
-   "key": "oliver-heldens",
-   "performers": [
-    "oliver-heldens"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:3lau-b2b-audien",
-   "name": "3LAU B2B Audien",
-   "key": "3lau-b2b-audien",
-   "performers": [
-    "3lau",
-    "audien"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:valentino-khan",
-   "name": "Valentino Khan",
-   "key": "valentino-khan",
-   "performers": [
-    "valentino-khan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:chris-lorenzo",
-   "name": "Chris Lorenzo",
-   "key": "chris-lorenzo",
-   "performers": [
-    "chris-lorenzo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "convex"
    ]
   },
   {
@@ -110,115 +72,62 @@
    "key": "wuki",
    "performers": [
     "wuki"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:convex",
-   "name": "Convex",
-   "key": "convex",
+   "id": "nocturnal-wonderland-2016:chris-lorenzo",
+   "name": "Chris Lorenzo",
+   "key": "chris-lorenzo",
    "performers": [
-    "convex"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "chris-lorenzo"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:big-gigantic",
-   "name": "Big Gigantic",
-   "key": "big-gigantic",
+   "id": "nocturnal-wonderland-2016:valentino-khan",
+   "name": "Valentino Khan",
+   "key": "valentino-khan",
    "performers": [
-    "big-gigantic"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "valentino-khan"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:mat-zo",
-   "name": "Mat Zo",
-   "key": "mat-zo",
+   "id": "nocturnal-wonderland-2016:3lau",
+   "name": "3LAU",
+   "key": "3lau",
    "performers": [
-    "mat-zo"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "3lau"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:gramatik",
-   "name": "Gramatik",
-   "key": "gramatik",
+   "id": "nocturnal-wonderland-2016:audien",
+   "name": "Audien",
+   "key": "audien",
    "performers": [
-    "gramatik"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "audien"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:pantyraid",
-   "name": "Pantyraid",
-   "key": "pantyraid",
+   "id": "nocturnal-wonderland-2016:oliver-heldens",
+   "name": "Oliver Heldens",
+   "key": "oliver-heldens",
    "performers": [
-    "pantyraid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "oliver-heldens"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:giraffage",
-   "name": "Giraffage",
-   "key": "giraffage",
+   "id": "nocturnal-wonderland-2016:laidback-luke",
+   "name": "Laidback Luke",
+   "key": "laidback-luke",
    "performers": [
-    "giraffage"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "laidback-luke"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:coyote-kisses",
-   "name": "Coyote Kisses",
-   "key": "coyote-kisses",
+   "id": "nocturnal-wonderland-2016:above-and-beyond",
+   "name": "Above & Beyond",
+   "key": "above-and-beyond",
    "performers": [
-    "coyote-kisses"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:starro",
-   "name": "starRo",
-   "key": "starro",
-   "performers": [
-    "starro"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "above-and-beyond"
    ]
   },
   {
@@ -227,76 +136,62 @@
    "key": "nukid",
    "performers": [
     "nukid"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:john-digweed",
-   "name": "John Digweed",
-   "key": "john-digweed",
+   "id": "nocturnal-wonderland-2016:starro",
+   "name": "Starro",
+   "key": "starro",
    "performers": [
-    "john-digweed"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "starro"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:nicole-moudaber",
-   "name": "Nicole Moudaber",
-   "key": "nicole-moudaber",
+   "id": "nocturnal-wonderland-2016:coyote-kisses",
+   "name": "Coyote Kisses",
+   "key": "coyote-kisses",
    "performers": [
-    "nicole-moudaber"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "coyote-kisses"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:matador-live",
-   "name": "Matador (Live)",
-   "key": "matador-live",
+   "id": "nocturnal-wonderland-2016:giraffage",
+   "name": "Giraffage",
+   "key": "giraffage",
    "performers": [
-    "matador-live"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "giraffage"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:pig-and-dan",
-   "name": "Pig & Dan",
-   "key": "pig-and-dan",
+   "id": "nocturnal-wonderland-2016:pantyraid",
+   "name": "Pantyraid",
+   "key": "pantyraid",
    "performers": [
-    "pig-and-dan"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "pantyraid"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:anna",
-   "name": "Anna",
-   "key": "anna",
+   "id": "nocturnal-wonderland-2016:gramatik",
+   "name": "Gramatik",
+   "key": "gramatik",
    "performers": [
-    "anna"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "gramatik"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:mat-zo",
+   "name": "Mat Zo",
+   "key": "mat-zo",
+   "performers": [
+    "mat-zo"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:big-gigantic",
+   "name": "Big Gigantic",
+   "key": "big-gigantic",
+   "performers": [
+    "big-gigantic"
    ]
   },
   {
@@ -305,220 +200,46 @@
    "key": "matt-lange",
    "performers": [
     "matt-lange"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:grandtheft",
-   "name": "Grandtheft",
-   "key": "grandtheft",
+   "id": "nocturnal-wonderland-2016:anna",
+   "name": "Anna",
+   "key": "anna",
    "performers": [
-    "grandtheft"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "anna"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:jstjr",
-   "name": "JSTJR",
-   "key": "jstjr",
+   "id": "nocturnal-wonderland-2016:pig-and-dan",
+   "name": "Pig & Dan",
+   "key": "pig-and-dan",
    "performers": [
-    "jstjr"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "pig-and-dan"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:gitchii",
-   "name": "Gitchii",
-   "key": "gitchii",
+   "id": "nocturnal-wonderland-2016:matador-live",
+   "name": "Matador (Live)",
+   "key": "matador-live",
    "performers": [
-    "gitchii"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "matador-live"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:saint",
-   "name": "Saint",
-   "key": "saint",
+   "id": "nocturnal-wonderland-2016:nicole-moudaber",
+   "name": "Nicole Moudaber",
+   "key": "nicole-moudaber",
    "performers": [
-    "saint"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "nicole-moudaber"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:bones",
-   "name": "Bones",
-   "key": "bones",
+   "id": "nocturnal-wonderland-2016:john-digweed",
+   "name": "John Digweed",
+   "key": "john-digweed",
    "performers": [
-    "bones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:bonnie-x-clyde",
-   "name": "Bonnie X Clyde",
-   "key": "bonnie-x-clyde",
-   "performers": [
-    "bonnie-x-clyde"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:clips-x-ahoy-b2b-hype-turner",
-   "name": "Clips X Ahoy B2B Hype Turner",
-   "key": "clips-x-ahoy-b2b-hype-turner",
-   "performers": [
-    "clips-x-ahoy",
-    "hype-turner"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:des-mcmahon",
-   "name": "Des McMahon",
-   "key": "des-mcmahon",
-   "performers": [
-    "des-mcmahon"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:brandon-elliot",
-   "name": "Brandon Elliot",
-   "key": "brandon-elliot",
-   "performers": [
-    "brandon-elliot"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:ruff-hauser",
-   "name": "Ruff Hauser",
-   "key": "ruff-hauser",
-   "performers": [
-    "ruff-hauser"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:roy-wilkins",
-   "name": "Roy Wilkins",
-   "key": "roy-wilkins",
-   "performers": [
-    "roy-wilkins"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:moni",
-   "name": "Moni",
-   "key": "moni",
-   "performers": [
-    "moni"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:trouble",
-   "name": "Trouble",
-   "key": "trouble",
-   "performers": [
-    "trouble"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:neon-black",
-   "name": "Neon Black",
-   "key": "neon-black",
-   "performers": [
-    "neon-black"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:johnny-darko",
-   "name": "Johnny Darko",
-   "key": "johnny-darko",
-   "performers": [
-    "johnny-darko"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:chris-jay",
-   "name": "Chris Jay",
-   "key": "chris-jay",
-   "performers": [
-    "chris-jay"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "john-digweed"
    ]
   },
   {
@@ -527,102 +248,158 @@
    "key": "pw-jones",
    "performers": [
     "pw-jones"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:odesza",
-   "name": "Odesza",
-   "key": "odesza",
+   "id": "nocturnal-wonderland-2016:chris-jay",
+   "name": "Chris Jay",
+   "key": "chris-jay",
    "performers": [
-    "odesza"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "chris-jay"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:knife-party",
-   "name": "Knife Party",
-   "key": "knife-party",
+   "id": "nocturnal-wonderland-2016:johnny-darko",
+   "name": "Johnny Darko",
+   "key": "johnny-darko",
    "performers": [
-    "knife-party"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "johnny-darko"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:showtek",
-   "name": "Showtek",
-   "key": "showtek",
+   "id": "nocturnal-wonderland-2016:neon-black",
+   "name": "Neon Black",
+   "key": "neon-black",
    "performers": [
-    "showtek"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "neon-black"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:tjr",
-   "name": "TJR",
-   "key": "tjr",
+   "id": "nocturnal-wonderland-2016:trouble",
+   "name": "Trouble",
+   "key": "trouble",
    "performers": [
-    "tjr"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "trouble"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:bro-safari",
-   "name": "Bro Safari",
-   "key": "bro-safari",
+   "id": "nocturnal-wonderland-2016:moni",
+   "name": "Moni",
+   "key": "moni",
    "performers": [
-    "bro-safari"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "moni"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:felix-jaehn",
-   "name": "Felix Jaehn",
-   "key": "felix-jaehn",
+   "id": "nocturnal-wonderland-2016:roy-wilkins",
+   "name": "Roy Wilkins",
+   "key": "roy-wilkins",
    "performers": [
-    "felix-jaehn"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "roy-wilkins"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:illenium",
-   "name": "Illenium",
-   "key": "illenium",
+   "id": "nocturnal-wonderland-2016:ruff-hauser",
+   "name": "Ruff Hauser",
+   "key": "ruff-hauser",
    "performers": [
-    "illenium"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ruff-hauser"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:brandon-elliot",
+   "name": "Brandon Elliot",
+   "key": "brandon-elliot",
+   "performers": [
+    "brandon-elliot"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:des-mcmahon",
+   "name": "Des McMahon",
+   "key": "des-mcmahon",
+   "performers": [
+    "des-mcmahon"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:chips-x-ahoy-hype-turner",
+   "name": "Chips X Ahoy, Hype Turner",
+   "key": "chips-x-ahoy-hype-turner",
+   "performers": [
+    "chips-x-ahoy-hype-turner"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:bonnie-x-clyde",
+   "name": "Bonnie X Clyde",
+   "key": "bonnie-x-clyde",
+   "performers": [
+    "bonnie-x-clyde"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:bones",
+   "name": "Bones",
+   "key": "bones",
+   "performers": [
+    "bones"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:saint",
+   "name": "Saint",
+   "key": "saint",
+   "performers": [
+    "saint"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:gitchii",
+   "name": "Gitchii",
+   "key": "gitchii",
+   "performers": [
+    "gitchii"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:jstjr",
+   "name": "JSTJR",
+   "key": "jstjr",
+   "performers": [
+    "jstjr"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:grandtheft",
+   "name": "Grandtheft",
+   "key": "grandtheft",
+   "performers": [
+    "grandtheft"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:alex-ayers",
+   "name": "Alex Ayers",
+   "key": "alex-ayers",
+   "performers": [
+    "alex-ayers"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:christina-leorosa",
+   "name": "Christina Leorosa",
+   "key": "christina-leorosa",
+   "performers": [
+    "christina-leorosa"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:matador",
+   "name": "Matador",
+   "key": "matador",
+   "performers": [
+    "matador"
    ]
   },
   {
@@ -631,130 +408,62 @@
    "key": "riot",
    "performers": [
     "riot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:caspa-b2b-rusko",
-   "name": "Caspa B2B Rusko",
-   "key": "caspa-b2b-rusko",
+   "id": "nocturnal-wonderland-2016:illenium",
+   "name": "Illenium",
+   "key": "illenium",
    "performers": [
-    "caspa",
-    "rusko"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "illenium"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:troyboi",
-   "name": "TroyBoi",
-   "key": "troyboi",
+   "id": "nocturnal-wonderland-2016:felix-jaehn",
+   "name": "Felix Jaehn",
+   "key": "felix-jaehn",
    "performers": [
-    "troyboi"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "felix-jaehn"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:sub-focus",
-   "name": "Sub Focus",
-   "key": "sub-focus",
+   "id": "nocturnal-wonderland-2016:bro-safari",
+   "name": "Bro Safari",
+   "key": "bro-safari",
    "performers": [
-    "sub-focus"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "bro-safari"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:minnesota-b2b-g-jones",
-   "name": "Minnesota B2B G Jones",
-   "key": "minnesota-b2b-g-jones",
+   "id": "nocturnal-wonderland-2016:tjr",
+   "name": "TJR",
+   "key": "tjr",
    "performers": [
-    "minnesota",
-    "g-jones"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "tjr"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:liquid-stranger",
-   "name": "Liquid Stranger",
-   "key": "liquid-stranger",
+   "id": "nocturnal-wonderland-2016:showtek",
+   "name": "Showtek",
+   "key": "showtek",
    "performers": [
-    "liquid-stranger"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "showtek"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:spor",
-   "name": "Spor",
-   "key": "spor",
+   "id": "nocturnal-wonderland-2016:knife-party",
+   "name": "Knife Party",
+   "key": "knife-party",
    "performers": [
-    "spor"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "knife-party"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:gentlemen-s-club",
-   "name": "Gentlemen's Club",
-   "key": "gentlemen-s-club",
+   "id": "nocturnal-wonderland-2016:odesza",
+   "name": "Odesza",
+   "key": "odesza",
    "performers": [
-    "gentlemen-s-club"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:apashe",
-   "name": "Apashe",
-   "key": "apashe",
-   "performers": [
-    "apashe"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:prolix",
-   "name": "Prolix",
-   "key": "prolix",
-   "performers": [
-    "prolix"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "odesza"
    ]
   },
   {
@@ -763,115 +472,78 @@
    "key": "dimond-saints",
    "performers": [
     "dimond-saints"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:bassrush-experience",
-   "name": "Bassrush Experience",
-   "key": "bassrush-experience",
+   "id": "nocturnal-wonderland-2016:prolix",
+   "name": "Prolix",
+   "key": "prolix",
    "performers": [
-    "bassrush-experience"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "prolix"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:ame-live",
-   "name": "Âme (Live)",
-   "key": "ame-live",
+   "id": "nocturnal-wonderland-2016:apashe",
+   "name": "Apashe",
+   "key": "apashe",
    "performers": [
-    "ame-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "apashe"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:lane-8",
-   "name": "Lane 8",
-   "key": "lane-8",
+   "id": "nocturnal-wonderland-2016:gentlemen-s-club",
+   "name": "Gentlemen's Club",
+   "key": "gentlemen-s-club",
    "performers": [
-    "lane-8"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "gentlemen-s-club"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:simian-mobile-disco-dj-set",
-   "name": "Simian Mobile Disco (DJ Set)",
-   "key": "simian-mobile-disco-dj-set",
+   "id": "nocturnal-wonderland-2016:spor",
+   "name": "Spor",
+   "key": "spor",
    "performers": [
-    "simian-mobile-disco-dj-set"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "spor"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:henrik-schwarz-live",
-   "name": "Henrik Schwarz (Live)",
-   "key": "henrik-schwarz-live",
+   "id": "nocturnal-wonderland-2016:liquid-stranger",
+   "name": "Liquid Stranger",
+   "key": "liquid-stranger",
    "performers": [
-    "henrik-schwarz-live"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "liquid-stranger"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:yotto",
-   "name": "Yotto",
-   "key": "yotto",
+   "id": "nocturnal-wonderland-2016:minnesota-g-jones",
+   "name": "Minnesota, G Jones",
+   "key": "minnesota-g-jones",
    "performers": [
-    "yotto"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "minnesota-g-jones"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:cubicolor",
-   "name": "Cubicolor",
-   "key": "cubicolor",
+   "id": "nocturnal-wonderland-2016:sub-focus",
+   "name": "Sub Focus",
+   "key": "sub-focus",
    "performers": [
-    "cubicolor"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "sub-focus"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:george-fitzgerald",
-   "name": "George FitzGerald",
-   "key": "george-fitzgerald",
+   "id": "nocturnal-wonderland-2016:troyboi",
+   "name": "TroyBoi",
+   "key": "troyboi",
    "performers": [
-    "george-fitzgerald"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "troyboi"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:caspa-rusko",
+   "name": "Caspa, Rusko",
+   "key": "caspa-rusko",
+   "performers": [
+    "caspa-rusko"
    ]
   },
   {
@@ -880,219 +552,62 @@
    "key": "gab-rhome",
    "performers": [
     "gab-rhome"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:anjunadeep",
-   "name": "Anjunadeep",
-   "key": "anjunadeep",
+   "id": "nocturnal-wonderland-2016:george-fitzgerald",
+   "name": "George FitzGerald",
+   "key": "george-fitzgerald",
    "performers": [
-    "anjunadeep"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "george-fitzgerald"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:taiki-nulight",
-   "name": "Taiki Nulight",
-   "key": "taiki-nulight",
+   "id": "nocturnal-wonderland-2016:cubicolor",
+   "name": "Cubicolor",
+   "key": "cubicolor",
    "performers": [
-    "taiki-nulight"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "cubicolor"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:sluggers",
-   "name": "Sluggers",
-   "key": "sluggers",
+   "id": "nocturnal-wonderland-2016:yotto",
+   "name": "Yotto",
+   "key": "yotto",
    "performers": [
-    "sluggers"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "yotto"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:astronomar",
-   "name": "Astronomar",
-   "key": "astronomar",
+   "id": "nocturnal-wonderland-2016:henrik-schwarz-live",
+   "name": "Henrik Schwarz (Live)",
+   "key": "henrik-schwarz-live",
    "performers": [
-    "astronomar"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "henrik-schwarz-live"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:bot",
-   "name": "Bot",
-   "key": "bot",
+   "id": "nocturnal-wonderland-2016:simian-mobile-disco-dj-set",
+   "name": "Simian Mobile Disco (DJ Set)",
+   "key": "simian-mobile-disco-dj-set",
    "performers": [
-    "bot"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "simian-mobile-disco-dj-set"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:stranger",
-   "name": "Stranger",
-   "key": "stranger",
+   "id": "nocturnal-wonderland-2016:lane-8",
+   "name": "Lane 8",
+   "key": "lane-8",
    "performers": [
-    "stranger"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lane-8"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:sinden",
-   "name": "Sinden",
-   "key": "sinden",
+   "id": "nocturnal-wonderland-2016:ame-live",
+   "name": "Ame (Live)",
+   "key": "ame-live",
    "performers": [
-    "sinden"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:cln",
-   "name": "cln",
-   "key": "cln",
-   "performers": [
-    "cln"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:assembly",
-   "name": "Assembly",
-   "key": "assembly",
-   "performers": [
-    "assembly"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:evil-activities",
-   "name": "Evil Activities",
-   "key": "evil-activities",
-   "performers": [
-    "evil-activities"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:darren-styles",
-   "name": "Darren Styles",
-   "key": "darren-styles",
-   "performers": [
-    "darren-styles"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:technoboy",
-   "name": "Technoboy",
-   "key": "technoboy",
-   "performers": [
-    "technoboy"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:lny-tnz",
-   "name": "LNY TNZ",
-   "key": "lny-tnz",
-   "performers": [
-    "lny-tnz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:max-enforcer",
-   "name": "Max Enforcer",
-   "key": "max-enforcer",
-   "performers": [
-    "max-enforcer"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:crisis-era",
-   "name": "Crisis Era",
-   "key": "crisis-era",
-   "performers": [
-    "crisis-era"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:darksiderz",
-   "name": "Darksiderz",
-   "key": "darksiderz",
-   "performers": [
-    "darksiderz"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "ame-live"
    ]
   },
   {
@@ -1101,128 +616,62 @@
    "key": "mekanikal",
    "performers": [
     "mekanikal"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:basscon",
-   "name": "Basscon",
-   "key": "basscon",
+   "id": "nocturnal-wonderland-2016:darksiderz",
+   "name": "Darksiderz",
+   "key": "darksiderz",
    "performers": [
-    "basscon"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "darksiderz"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:oscure",
-   "name": "Oscure",
-   "key": "oscure",
+   "id": "nocturnal-wonderland-2016:crisis-era",
+   "name": "Crisis Era",
+   "key": "crisis-era",
    "performers": [
-    "oscure"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "crisis-era"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:fester",
-   "name": "Fester",
-   "key": "fester",
+   "id": "nocturnal-wonderland-2016:max-enforcer",
+   "name": "Max Enforcer",
+   "key": "max-enforcer",
    "performers": [
-    "fester"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "max-enforcer"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:dj-trance",
-   "name": "DJ Trance",
-   "key": "dj-trance",
+   "id": "nocturnal-wonderland-2016:lny-tnz",
+   "name": "LNY TNZ",
+   "key": "lny-tnz",
    "performers": [
-    "dj-trance"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "lny-tnz"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:zack-hill",
-   "name": "Zack Hill",
-   "key": "zack-hill",
+   "id": "nocturnal-wonderland-2016:technoboy",
+   "name": "Technoboy",
+   "key": "technoboy",
    "performers": [
-    "zack-hill"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "technoboy"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:oscar-da-grouch",
-   "name": "Oscar Da Grouch",
-   "key": "oscar-da-grouch",
+   "id": "nocturnal-wonderland-2016:darren-styles",
+   "name": "Darren Styles",
+   "key": "darren-styles",
    "performers": [
-    "oscar-da-grouch"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "darren-styles"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:jesse-brooks",
-   "name": "Jesse Brooks",
-   "key": "jesse-brooks",
+   "id": "nocturnal-wonderland-2016:evil-activities",
+   "name": "Evil Activities",
+   "key": "evil-activities",
    "performers": [
-    "jesse-brooks"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:mr-bubble",
-   "name": "Mr. Bubble",
-   "key": "mr-bubble",
-   "performers": [
-    "mr-bubble"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:j-splat",
-   "name": "J. Splat",
-   "key": "j-splat",
-   "performers": [
-    "j-splat"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
+    "evil-activities"
    ]
   },
   {
@@ -1231,141 +680,166 @@
    "key": "liquid-fish",
    "performers": [
     "liquid-fish"
-   ],
-   "appearances": [
-    {
-     "day": 2
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:dxxxy",
-   "name": "DXXXY",
-   "key": "dxxxy",
+   "id": "nocturnal-wonderland-2016:j-splat",
+   "name": "J. Splat",
+   "key": "j-splat",
    "performers": [
-    "dxxxy"
-   ],
-   "appearances": [
-    {
-     "day": 1
-    }
+    "j-splat"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:deorro",
-   "name": "Deorro",
-   "key": "deorro",
+   "id": "nocturnal-wonderland-2016:mr-bubble",
+   "name": "Mr. Bubble",
+   "key": "mr-bubble",
    "performers": [
-    "deorro"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mr-bubble"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:bassnectar",
-   "name": "Bassnectar",
-   "key": "bassnectar",
+   "id": "nocturnal-wonderland-2016:jesse-brooks",
+   "name": "Jesse Brooks",
+   "key": "jesse-brooks",
    "performers": [
-    "bassnectar"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "jesse-brooks"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:flux-pavilion",
-   "name": "Flux Pavilion",
-   "key": "flux-pavilion",
+   "id": "nocturnal-wonderland-2016:oscar-da-grouch",
+   "name": "Oscar Da Grouch",
+   "key": "oscar-da-grouch",
    "performers": [
-    "flux-pavilion"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "oscar-da-grouch"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:bingo-players",
-   "name": "Bingo Players",
-   "key": "bingo-players",
+   "id": "nocturnal-wonderland-2016:zack-hill",
+   "name": "Zack Hill",
+   "key": "zack-hill",
    "performers": [
-    "bingo-players"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "zack-hill"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:alison-wonderland",
-   "name": "Alison Wonderland",
-   "key": "alison-wonderland",
+   "id": "nocturnal-wonderland-2016:dj-trance",
+   "name": "DJ Trance",
+   "key": "dj-trance",
    "performers": [
-    "alison-wonderland"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dj-trance"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:ephwurd",
-   "name": "Ephwurd",
-   "key": "ephwurd",
+   "id": "nocturnal-wonderland-2016:fester",
+   "name": "Fester",
+   "key": "fester",
    "performers": [
-    "ephwurd"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "fester"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:dabin",
-   "name": "Dabin",
-   "key": "dabin",
+   "id": "nocturnal-wonderland-2016:oscure",
+   "name": "Oscure",
+   "key": "oscure",
    "performers": [
-    "dabin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "oscure"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:anevo",
-   "name": "Anevo",
-   "key": "anevo",
+   "id": "nocturnal-wonderland-2016:assembly",
+   "name": "Assembly",
+   "key": "assembly",
    "performers": [
-    "anevo"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "assembly"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:baggi",
-   "name": "Baggi",
-   "key": "baggi",
+   "id": "nocturnal-wonderland-2016:cln",
+   "name": "cln",
+   "key": "cln",
    "performers": [
-    "baggi"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "cln"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:sinden",
+   "name": "Sinden",
+   "key": "sinden",
+   "performers": [
+    "sinden"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:stranger",
+   "name": "Stranger",
+   "key": "stranger",
+   "performers": [
+    "stranger"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:bot",
+   "name": "Bot",
+   "key": "bot",
+   "performers": [
+    "bot"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:astronomar",
+   "name": "Astronomar",
+   "key": "astronomar",
+   "performers": [
+    "astronomar"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:sluggers",
+   "name": "Sluggers",
+   "key": "sluggers",
+   "performers": [
+    "sluggers"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:taiki-nulight",
+   "name": "Taiki Nulight",
+   "key": "taiki-nulight",
+   "performers": [
+    "taiki-nulight"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:wonsik",
+   "name": "Wonsik",
+   "key": "wonsik",
+   "performers": [
+    "wonsik"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:fritz-carlton",
+   "name": "Fritz Carlton",
+   "key": "fritz-carlton",
+   "performers": [
+    "fritz-carlton"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:g-jones",
+   "name": "G Jones",
+   "key": "g-jones",
+   "performers": [
+    "g-jones"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:minnesota",
+   "name": "Minnesota",
+   "key": "minnesota",
+   "performers": [
+    "minnesota"
    ]
   },
   {
@@ -1374,102 +848,78 @@
    "key": "modus",
    "performers": [
     "modus"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:chromeo-live",
-   "name": "Chromeo (Live)",
-   "key": "chromeo-live",
+   "id": "nocturnal-wonderland-2016:baggi",
+   "name": "Baggi",
+   "key": "baggi",
    "performers": [
-    "chromeo-live"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "baggi"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:keys-n-krates",
-   "name": "Keys N Krates",
-   "key": "keys-n-krates",
+   "id": "nocturnal-wonderland-2016:anevo",
+   "name": "Anevo",
+   "key": "anevo",
    "performers": [
-    "keys-n-krates"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "anevo"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:hermitude-live",
-   "name": "Hermitude (Live)",
-   "key": "hermitude-live",
+   "id": "nocturnal-wonderland-2016:dabin",
+   "name": "Dabin",
+   "key": "dabin",
    "performers": [
-    "hermitude-live"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "dabin"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:black-tiger-sex-machine",
-   "name": "Black Tiger Sex Machine",
-   "key": "black-tiger-sex-machine",
+   "id": "nocturnal-wonderland-2016:ephwurd",
+   "name": "Ephwurd",
+   "key": "ephwurd",
    "performers": [
-    "black-tiger-sex-machine"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "ephwurd"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:gryffin",
-   "name": "Gryffin",
-   "key": "gryffin",
+   "id": "nocturnal-wonderland-2016:alison-wonderland",
+   "name": "Alison Wonderland",
+   "key": "alison-wonderland",
    "performers": [
-    "gryffin"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "alison-wonderland"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:autograf",
-   "name": "Autograf",
-   "key": "autograf",
+   "id": "nocturnal-wonderland-2016:bingo-players",
+   "name": "Bingo Players",
+   "key": "bingo-players",
    "performers": [
-    "autograf"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "bingo-players"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:angelz",
-   "name": "Angelz",
-   "key": "angelz",
+   "id": "nocturnal-wonderland-2016:flux-pavilion",
+   "name": "Flux Pavilion",
+   "key": "flux-pavilion",
    "performers": [
-    "angelz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "flux-pavilion"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:bassnectar",
+   "name": "Bassnectar",
+   "key": "bassnectar",
+   "performers": [
+    "bassnectar"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:deorro",
+   "name": "Deorro",
+   "key": "deorro",
+   "performers": [
+    "deorro"
    ]
   },
   {
@@ -1478,91 +928,62 @@
    "key": "kyle-walker",
    "performers": [
     "kyle-walker"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:hot-since-82",
-   "name": "Hot Since 82",
-   "key": "hot-since-82",
+   "id": "nocturnal-wonderland-2016:angelz",
+   "name": "Angelz",
+   "key": "angelz",
    "performers": [
-    "hot-since-82"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "angelz"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:eats-everything-b2b-skream",
-   "name": "Eats Everything B2B Skream",
-   "key": "eats-everything-b2b-skream",
+   "id": "nocturnal-wonderland-2016:autograf",
+   "name": "Autograf",
+   "key": "autograf",
    "performers": [
-    "eats-everything",
-    "skream"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "autograf"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:guy-gerber",
-   "name": "Guy Gerber",
-   "key": "guy-gerber",
+   "id": "nocturnal-wonderland-2016:gryffin",
+   "name": "Gryffin",
+   "key": "gryffin",
    "performers": [
-    "guy-gerber"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "gryffin"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:mind-against",
-   "name": "Mind Against",
-   "key": "mind-against",
+   "id": "nocturnal-wonderland-2016:black-tiger-sex-machine",
+   "name": "Black Tiger Sex Machine",
+   "key": "black-tiger-sex-machine",
    "performers": [
-    "mind-against"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "black-tiger-sex-machine"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:yousef",
-   "name": "Yousef",
-   "key": "yousef",
+   "id": "nocturnal-wonderland-2016:hermitude-live",
+   "name": "Hermitude (Live)",
+   "key": "hermitude-live",
    "performers": [
-    "yousef"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hermitude-live"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:sante-b2b-sidney-charles",
-   "name": "Santé B2B Sidney Charles",
-   "key": "sante-b2b-sidney-charles",
+   "id": "nocturnal-wonderland-2016:keys-n-krates",
+   "name": "Keys N Krates",
+   "key": "keys-n-krates",
    "performers": [
-    "sante",
-    "sidney-charles"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "keys-n-krates"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:chromeo-live",
+   "name": "Chromeo (Live)",
+   "key": "chromeo-live",
+   "performers": [
+    "chromeo-live"
    ]
   },
   {
@@ -1571,193 +992,54 @@
    "key": "cristoph",
    "performers": [
     "cristoph"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:attlas",
-   "name": "ATTLAS",
-   "key": "attlas",
+   "id": "nocturnal-wonderland-2016:sante-sidney-charles",
+   "name": "Santé, Sidney Charles",
+   "key": "sante-sidney-charles",
    "performers": [
-    "attlas"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "sante-sidney-charles"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:sacha-robotti",
-   "name": "Sacha Robotti",
-   "key": "sacha-robotti",
+   "id": "nocturnal-wonderland-2016:yousef",
+   "name": "Yousef",
+   "key": "yousef",
    "performers": [
-    "sacha-robotti"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "yousef"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:humans",
-   "name": "Humans",
-   "key": "humans",
+   "id": "nocturnal-wonderland-2016:mind-against",
+   "name": "Mind Against",
+   "key": "mind-against",
    "performers": [
-    "humans"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "mind-against"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:doorly",
-   "name": "Doorly",
-   "key": "doorly",
+   "id": "nocturnal-wonderland-2016:guy-gerber",
+   "name": "Guy Gerber",
+   "key": "guy-gerber",
    "performers": [
-    "doorly"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "guy-gerber"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:wingtip",
-   "name": "Wingtip",
-   "key": "wingtip",
+   "id": "nocturnal-wonderland-2016:eats-everything-skream",
+   "name": "Eats Everything, Skream",
+   "key": "eats-everything-skream",
    "performers": [
-    "wingtip"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "eats-everything-skream"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:masha",
-   "name": "Masha",
-   "key": "masha",
+   "id": "nocturnal-wonderland-2016:hot-since-82",
+   "name": "Hot Since 82",
+   "key": "hot-since-82",
    "performers": [
-    "masha"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:chevvy-chase",
-   "name": "Chevvy Chase",
-   "key": "chevvy-chase",
-   "performers": [
-    "chevvy-chase"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:gammer",
-   "name": "Gammer",
-   "key": "gammer",
-   "performers": [
-    "gammer"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:atmozfears",
-   "name": "Atmozfears",
-   "key": "atmozfears",
-   "performers": [
-    "atmozfears"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:coone",
-   "name": "Coone",
-   "key": "coone",
-   "performers": [
-    "coone"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:audiofreq",
-   "name": "Audiofreq",
-   "key": "audiofreq",
-   "performers": [
-    "audiofreq"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:lady-faith",
-   "name": "Lady Faith",
-   "key": "lady-faith",
-   "performers": [
-    "lady-faith"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:saymyname",
-   "name": "SAYMYNAME",
-   "key": "saymyname",
-   "performers": [
-    "saymyname"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
-   ]
-  },
-  {
-   "id": "nocturnal-wonderland-2016:pulsatorz",
-   "name": "Pulsatorz",
-   "key": "pulsatorz",
-   "performers": [
-    "pulsatorz"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "hot-since-82"
    ]
   },
   {
@@ -1766,76 +1048,62 @@
    "key": "leiel",
    "performers": [
     "leiel"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:fawks",
-   "name": "Fawks",
-   "key": "fawks",
+   "id": "nocturnal-wonderland-2016:pulsatorz",
+   "name": "Pulsatorz",
+   "key": "pulsatorz",
    "performers": [
-    "fawks"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "pulsatorz"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:cassio",
-   "name": "Cassio",
-   "key": "cassio",
+   "id": "nocturnal-wonderland-2016:saymyname",
+   "name": "SAYMYNAME",
+   "key": "saymyname",
    "performers": [
-    "cassio"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "saymyname"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:swage",
-   "name": "Swage",
-   "key": "swage",
+   "id": "nocturnal-wonderland-2016:lady-faith",
+   "name": "Lady Faith",
+   "key": "lady-faith",
    "performers": [
-    "swage"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "lady-faith"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:fake-shoes",
-   "name": "Fake Shoes",
-   "key": "fake-shoes",
+   "id": "nocturnal-wonderland-2016:audiofreq",
+   "name": "Audiofreq",
+   "key": "audiofreq",
    "performers": [
-    "fake-shoes"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "audiofreq"
    ]
   },
   {
-   "id": "nocturnal-wonderland-2016:cammakid",
-   "name": "Cammakid",
-   "key": "cammakid",
+   "id": "nocturnal-wonderland-2016:coone",
+   "name": "Coone",
+   "key": "coone",
    "performers": [
-    "cammakid"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+    "coone"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:atmozfears",
+   "name": "Atmozfears",
+   "key": "atmozfears",
+   "performers": [
+    "atmozfears"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:gammer",
+   "name": "Gammer",
+   "key": "gammer",
+   "performers": [
+    "gammer"
    ]
   },
   {
@@ -1844,25 +1112,1560 @@
    "key": "barrels",
    "performers": [
     "barrels"
-   ],
-   "appearances": [
-    {
-     "day": 3
-    }
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:cammakid",
+   "name": "Cammakid",
+   "key": "cammakid",
+   "performers": [
+    "cammakid"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:fake-shoes",
+   "name": "Fake Shoes",
+   "key": "fake-shoes",
+   "performers": [
+    "fake-shoes"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:swage",
+   "name": "Swage",
+   "key": "swage",
+   "performers": [
+    "swage"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:cassio",
+   "name": "Cassio",
+   "key": "cassio",
+   "performers": [
+    "cassio"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:fawks",
+   "name": "Fawks",
+   "key": "fawks",
+   "performers": [
+    "fawks"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:chevvy-chase",
+   "name": "Chevvy Chase",
+   "key": "chevvy-chase",
+   "performers": [
+    "chevvy-chase"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:masha",
+   "name": "Masha",
+   "key": "masha",
+   "performers": [
+    "masha"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:wingtip",
+   "name": "Wingtip",
+   "key": "wingtip",
+   "performers": [
+    "wingtip"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:doorly",
+   "name": "Doorly",
+   "key": "doorly",
+   "performers": [
+    "doorly"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:humans",
+   "name": "Humans",
+   "key": "humans",
+   "performers": [
+    "humans"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:sacha-robotti",
+   "name": "Sacha Robotti",
+   "key": "sacha-robotti",
+   "performers": [
+    "sacha-robotti"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:attlas",
+   "name": "Attlas",
+   "key": "attlas",
+   "performers": [
+    "attlas"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:kotch",
+   "name": "Kotch",
+   "key": "kotch",
+   "performers": [
+    "kotch"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:ephwurd-and-friends",
+   "name": "Ephwurd & Friends",
+   "key": "ephwurd-and-friends",
+   "performers": [
+    "ephwurd-and-friends"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:bingo-players-throwback-set",
+   "name": "Bingo Players (Throwback Set)",
+   "key": "bingo-players-throwback-set",
+   "performers": [
+    "bingo-players-throwback-set"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:bassrush-experience",
+   "name": "Bassrush Experience",
+   "key": "bassrush-experience",
+   "performers": [
+    "bassrush-experience"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:anjunadeep",
+   "name": "Anjunadeep",
+   "key": "anjunadeep",
+   "performers": [
+    "anjunadeep"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:basscon",
+   "name": "Basscon",
+   "key": "basscon",
+   "performers": [
+    "basscon"
+   ]
+  },
+  {
+   "id": "nocturnal-wonderland-2016:dxxxy",
+   "name": "DXXXY",
+   "key": "dxxxy",
+   "performers": [
+    "dxxxy"
    ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:1600:convex",
+   "artistId": "nocturnal-wonderland-2016:convex",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:1700:wuki",
+   "artistId": "nocturnal-wonderland-2016:wuki",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "17:00",
+   "end": "18:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:1815:chris-lorenzo",
+   "artistId": "nocturnal-wonderland-2016:chris-lorenzo",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "18:15",
+   "end": "19:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:1930:valentino-khan",
+   "artistId": "nocturnal-wonderland-2016:valentino-khan",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "19:30",
+   "end": "20:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:2045:3lau",
+   "artistId": "nocturnal-wonderland-2016:3lau",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:2045:audien",
+   "artistId": "nocturnal-wonderland-2016:audien",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:2200:oliver-heldens",
+   "artistId": "nocturnal-wonderland-2016:oliver-heldens",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "22:00",
+   "end": "23:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:2315:laidback-luke",
+   "artistId": "nocturnal-wonderland-2016:laidback-luke",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "23:15",
+   "end": "00:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:wolves-den:0030:above-and-beyond",
+   "artistId": "nocturnal-wonderland-2016:above-and-beyond",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:1600:nukid",
+   "artistId": "nocturnal-wonderland-2016:nukid",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "16:00",
+   "end": "18:20"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:1820:starro",
+   "artistId": "nocturnal-wonderland-2016:starro",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "18:20",
+   "end": "19:20"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:1920:coyote-kisses",
+   "artistId": "nocturnal-wonderland-2016:coyote-kisses",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:2020:giraffage",
+   "artistId": "nocturnal-wonderland-2016:giraffage",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "20:20",
+   "end": "21:20"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:2120:pantyraid",
+   "artistId": "nocturnal-wonderland-2016:pantyraid",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "21:20",
+   "end": "22:20"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:2230:gramatik",
+   "artistId": "nocturnal-wonderland-2016:gramatik",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "22:30",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:2335:mat-zo",
+   "artistId": "nocturnal-wonderland-2016:mat-zo",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "23:35",
+   "end": "00:40"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:labyrinth:0100:big-gigantic",
+   "artistId": "nocturnal-wonderland-2016:big-gigantic",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:sunken-garden:1600:matt-lange",
+   "artistId": "nocturnal-wonderland-2016:matt-lange",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:sunken-garden:1730:anna",
+   "artistId": "nocturnal-wonderland-2016:anna",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:sunken-garden:1900:pig-and-dan",
+   "artistId": "nocturnal-wonderland-2016:pig-and-dan",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:sunken-garden:2030:matador-live",
+   "artistId": "nocturnal-wonderland-2016:matador-live",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:sunken-garden:2200:nicole-moudaber",
+   "artistId": "nocturnal-wonderland-2016:nicole-moudaber",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "22:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:sunken-garden:0000:john-digweed",
+   "artistId": "nocturnal-wonderland-2016:john-digweed",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:1600:pw-jones",
+   "artistId": "nocturnal-wonderland-2016:pw-jones",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:1700:chris-jay",
+   "artistId": "nocturnal-wonderland-2016:chris-jay",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:1830:johnny-darko",
+   "artistId": "nocturnal-wonderland-2016:johnny-darko",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:1945:neon-black",
+   "artistId": "nocturnal-wonderland-2016:neon-black",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:2100:trouble",
+   "artistId": "nocturnal-wonderland-2016:trouble",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:2200:moni",
+   "artistId": "nocturnal-wonderland-2016:moni",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:2300:roy-wilkins",
+   "artistId": "nocturnal-wonderland-2016:roy-wilkins",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:0000:ruff-hauser",
+   "artistId": "nocturnal-wonderland-2016:ruff-hauser",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:boombox-art-car:0100:brandon-elliot",
+   "artistId": "nocturnal-wonderland-2016:brandon-elliot",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:1600:des-mcmahon",
+   "artistId": "nocturnal-wonderland-2016:des-mcmahon",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:1715:chips-x-ahoy-hype-turner",
+   "artistId": "nocturnal-wonderland-2016:chips-x-ahoy-hype-turner",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:1830:bonnie-x-clyde",
+   "artistId": "nocturnal-wonderland-2016:bonnie-x-clyde",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:1945:bones",
+   "artistId": "nocturnal-wonderland-2016:bones",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:2100:saint",
+   "artistId": "nocturnal-wonderland-2016:saint",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:2215:gitchii",
+   "artistId": "nocturnal-wonderland-2016:gitchii",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:2330:jstjr",
+   "artistId": "nocturnal-wonderland-2016:jstjr",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:upside-down-house:0045:grandtheft",
+   "artistId": "nocturnal-wonderland-2016:grandtheft",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:1600:bones",
+   "artistId": "nocturnal-wonderland-2016:bones",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:1730:alex-ayers",
+   "artistId": "nocturnal-wonderland-2016:alex-ayers",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "17:30",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:1830:christina-leorosa",
+   "artistId": "nocturnal-wonderland-2016:christina-leorosa",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:2000:laidback-luke",
+   "artistId": "nocturnal-wonderland-2016:laidback-luke",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:2100:mat-zo",
+   "artistId": "nocturnal-wonderland-2016:mat-zo",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:2200:matt-lange",
+   "artistId": "nocturnal-wonderland-2016:matt-lange",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:2300:anna",
+   "artistId": "nocturnal-wonderland-2016:anna",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:smirnoff-house:0000:matador",
+   "artistId": "nocturnal-wonderland-2016:matador",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "00:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:1600:riot",
+   "artistId": "nocturnal-wonderland-2016:riot",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:1715:illenium",
+   "artistId": "nocturnal-wonderland-2016:illenium",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:1830:felix-jaehn",
+   "artistId": "nocturnal-wonderland-2016:felix-jaehn",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:1945:bro-safari",
+   "artistId": "nocturnal-wonderland-2016:bro-safari",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:2100:tjr",
+   "artistId": "nocturnal-wonderland-2016:tjr",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:2215:showtek",
+   "artistId": "nocturnal-wonderland-2016:showtek",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:2330:knife-party",
+   "artistId": "nocturnal-wonderland-2016:knife-party",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:wolves-den:0100:odesza",
+   "artistId": "nocturnal-wonderland-2016:odesza",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:1600:dimond-saints",
+   "artistId": "nocturnal-wonderland-2016:dimond-saints",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:1700:prolix",
+   "artistId": "nocturnal-wonderland-2016:prolix",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "17:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:1800:apashe",
+   "artistId": "nocturnal-wonderland-2016:apashe",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:1900:gentlemen-s-club",
+   "artistId": "nocturnal-wonderland-2016:gentlemen-s-club",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:2000:spor",
+   "artistId": "nocturnal-wonderland-2016:spor",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:2100:liquid-stranger",
+   "artistId": "nocturnal-wonderland-2016:liquid-stranger",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:2200:minnesota-g-jones",
+   "artistId": "nocturnal-wonderland-2016:minnesota-g-jones",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:2300:sub-focus",
+   "artistId": "nocturnal-wonderland-2016:sub-focus",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:0000:troyboi",
+   "artistId": "nocturnal-wonderland-2016:troyboi",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:labyrinth:0100:caspa-rusko",
+   "artistId": "nocturnal-wonderland-2016:caspa-rusko",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:1600:gab-rhome",
+   "artistId": "nocturnal-wonderland-2016:gab-rhome",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:1715:george-fitzgerald",
+   "artistId": "nocturnal-wonderland-2016:george-fitzgerald",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:1830:cubicolor",
+   "artistId": "nocturnal-wonderland-2016:cubicolor",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:1945:yotto",
+   "artistId": "nocturnal-wonderland-2016:yotto",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:2100:henrik-schwarz-live",
+   "artistId": "nocturnal-wonderland-2016:henrik-schwarz-live",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:2215:simian-mobile-disco-dj-set",
+   "artistId": "nocturnal-wonderland-2016:simian-mobile-disco-dj-set",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:2330:lane-8",
+   "artistId": "nocturnal-wonderland-2016:lane-8",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:sunken-garden:0045:ame-live",
+   "artistId": "nocturnal-wonderland-2016:ame-live",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:1600:mekanikal",
+   "artistId": "nocturnal-wonderland-2016:mekanikal",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:1730:darksiderz",
+   "artistId": "nocturnal-wonderland-2016:darksiderz",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:1900:crisis-era",
+   "artistId": "nocturnal-wonderland-2016:crisis-era",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:2030:max-enforcer",
+   "artistId": "nocturnal-wonderland-2016:max-enforcer",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:2200:lny-tnz",
+   "artistId": "nocturnal-wonderland-2016:lny-tnz",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:2300:technoboy",
+   "artistId": "nocturnal-wonderland-2016:technoboy",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:0000:darren-styles",
+   "artistId": "nocturnal-wonderland-2016:darren-styles",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:temple-noctem:0100:evil-activities",
+   "artistId": "nocturnal-wonderland-2016:evil-activities",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:1600:liquid-fish",
+   "artistId": "nocturnal-wonderland-2016:liquid-fish",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "16:00",
+   "end": "18:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:1800:j-splat",
+   "artistId": "nocturnal-wonderland-2016:j-splat",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:1900:mr-bubble",
+   "artistId": "nocturnal-wonderland-2016:mr-bubble",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "19:00",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:2000:jesse-brooks",
+   "artistId": "nocturnal-wonderland-2016:jesse-brooks",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:2100:oscar-da-grouch",
+   "artistId": "nocturnal-wonderland-2016:oscar-da-grouch",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:2200:zack-hill",
+   "artistId": "nocturnal-wonderland-2016:zack-hill",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:2300:dj-trance",
+   "artistId": "nocturnal-wonderland-2016:dj-trance",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:0000:fester",
+   "artistId": "nocturnal-wonderland-2016:fester",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:boombox-art-car:0100:oscure",
+   "artistId": "nocturnal-wonderland-2016:oscure",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:1600:assembly",
+   "artistId": "nocturnal-wonderland-2016:assembly",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:1715:cln",
+   "artistId": "nocturnal-wonderland-2016:cln",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "17:15",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:1830:sinden",
+   "artistId": "nocturnal-wonderland-2016:sinden",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:1945:stranger",
+   "artistId": "nocturnal-wonderland-2016:stranger",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:2100:bot",
+   "artistId": "nocturnal-wonderland-2016:bot",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:2215:astronomar",
+   "artistId": "nocturnal-wonderland-2016:astronomar",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:2330:sluggers",
+   "artistId": "nocturnal-wonderland-2016:sluggers",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:upside-down-house:0045:taiki-nulight",
+   "artistId": "nocturnal-wonderland-2016:taiki-nulight",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:1600:wonsik",
+   "artistId": "nocturnal-wonderland-2016:wonsik",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "16:00",
+   "end": "17:40"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:1745:fritz-carlton",
+   "artistId": "nocturnal-wonderland-2016:fritz-carlton",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "17:45",
+   "end": "18:50"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:1850:bot",
+   "artistId": "nocturnal-wonderland-2016:bot",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "18:50",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:2000:troyboi",
+   "artistId": "nocturnal-wonderland-2016:troyboi",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:2100:astronomar",
+   "artistId": "nocturnal-wonderland-2016:astronomar",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:2200:sinden",
+   "artistId": "nocturnal-wonderland-2016:sinden",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:2300:taiki-nulight",
+   "artistId": "nocturnal-wonderland-2016:taiki-nulight",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:0000:g-jones",
+   "artistId": "nocturnal-wonderland-2016:g-jones",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "00:00",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:smirnoff-house:0045:minnesota",
+   "artistId": "nocturnal-wonderland-2016:minnesota",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "00:45",
+   "end": "01:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:1600:modus",
+   "artistId": "nocturnal-wonderland-2016:modus",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:1645:baggi",
+   "artistId": "nocturnal-wonderland-2016:baggi",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "16:45",
+   "end": "17:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:1745:anevo",
+   "artistId": "nocturnal-wonderland-2016:anevo",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:1845:dabin",
+   "artistId": "nocturnal-wonderland-2016:dabin",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "18:45",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:1945:ephwurd",
+   "artistId": "nocturnal-wonderland-2016:ephwurd",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "19:45",
+   "end": "20:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:2045:alison-wonderland",
+   "artistId": "nocturnal-wonderland-2016:alison-wonderland",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "20:45",
+   "end": "21:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:2145:bingo-players",
+   "artistId": "nocturnal-wonderland-2016:bingo-players",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "21:45",
+   "end": "22:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:2245:flux-pavilion",
+   "artistId": "nocturnal-wonderland-2016:flux-pavilion",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "22:45",
+   "end": "23:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:2355:bassnectar",
+   "artistId": "nocturnal-wonderland-2016:bassnectar",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "23:55",
+   "end": "00:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:wolves-den:0100:deorro",
+   "artistId": "nocturnal-wonderland-2016:deorro",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:wolves-den",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:1600:kyle-walker",
+   "artistId": "nocturnal-wonderland-2016:kyle-walker",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "16:00",
+   "end": "17:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:1715:angelz",
+   "artistId": "nocturnal-wonderland-2016:angelz",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "17:15",
+   "end": "18:35"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:1845:autograf",
+   "artistId": "nocturnal-wonderland-2016:autograf",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "18:45",
+   "end": "19:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:1955:gryffin",
+   "artistId": "nocturnal-wonderland-2016:gryffin",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "19:55",
+   "end": "20:55"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:2105:black-tiger-sex-machine",
+   "artistId": "nocturnal-wonderland-2016:black-tiger-sex-machine",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "21:05",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:2215:hermitude-live",
+   "artistId": "nocturnal-wonderland-2016:hermitude-live",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:2330:keys-n-krates",
+   "artistId": "nocturnal-wonderland-2016:keys-n-krates",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "23:30",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:labyrinth:0100:chromeo-live",
+   "artistId": "nocturnal-wonderland-2016:chromeo-live",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:labyrinth",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:1600:cristoph",
+   "artistId": "nocturnal-wonderland-2016:cristoph",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:1700:sante-sidney-charles",
+   "artistId": "nocturnal-wonderland-2016:sante-sidney-charles",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:1830:yousef",
+   "artistId": "nocturnal-wonderland-2016:yousef",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:2000:mind-against",
+   "artistId": "nocturnal-wonderland-2016:mind-against",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "20:00",
+   "end": "21:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:2130:guy-gerber",
+   "artistId": "nocturnal-wonderland-2016:guy-gerber",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "21:30",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:2300:eats-everything-skream",
+   "artistId": "nocturnal-wonderland-2016:eats-everything-skream",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "23:00",
+   "end": "00:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:sunken-garden:0030:hot-since-82",
+   "artistId": "nocturnal-wonderland-2016:hot-since-82",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:sunken-garden",
+   "start": "00:30",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:1600:leiel",
+   "artistId": "nocturnal-wonderland-2016:leiel",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "16:00",
+   "end": "17:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:1730:pulsatorz",
+   "artistId": "nocturnal-wonderland-2016:pulsatorz",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "17:30",
+   "end": "19:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:1900:saymyname",
+   "artistId": "nocturnal-wonderland-2016:saymyname",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "19:00",
+   "end": "20:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:2030:lady-faith",
+   "artistId": "nocturnal-wonderland-2016:lady-faith",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "20:30",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:2200:audiofreq",
+   "artistId": "nocturnal-wonderland-2016:audiofreq",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:2300:coone",
+   "artistId": "nocturnal-wonderland-2016:coone",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:0000:atmozfears",
+   "artistId": "nocturnal-wonderland-2016:atmozfears",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:temple-noctem:0100:gammer",
+   "artistId": "nocturnal-wonderland-2016:gammer",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:temple-noctem",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:boombox-art-car:1830:barrels",
+   "artistId": "nocturnal-wonderland-2016:barrels",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:boombox-art-car:1945:cammakid",
+   "artistId": "nocturnal-wonderland-2016:cammakid",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:boombox-art-car:2100:fake-shoes",
+   "artistId": "nocturnal-wonderland-2016:fake-shoes",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:boombox-art-car:2215:swage",
+   "artistId": "nocturnal-wonderland-2016:swage",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:boombox-art-car:2330:cassio",
+   "artistId": "nocturnal-wonderland-2016:cassio",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:boombox-art-car:0045:fawks",
+   "artistId": "nocturnal-wonderland-2016:fawks",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:boombox-art-car",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:1600:chevvy-chase",
+   "artistId": "nocturnal-wonderland-2016:chevvy-chase",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "16:00",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:1830:masha",
+   "artistId": "nocturnal-wonderland-2016:masha",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "18:30",
+   "end": "19:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:1945:wingtip",
+   "artistId": "nocturnal-wonderland-2016:wingtip",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "19:45",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:2100:doorly",
+   "artistId": "nocturnal-wonderland-2016:doorly",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "21:00",
+   "end": "22:15"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:2215:humans",
+   "artistId": "nocturnal-wonderland-2016:humans",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "22:15",
+   "end": "23:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:2330:sacha-robotti",
+   "artistId": "nocturnal-wonderland-2016:sacha-robotti",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "23:30",
+   "end": "00:45"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:upside-down-house:0045:attlas",
+   "artistId": "nocturnal-wonderland-2016:attlas",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:upside-down-house",
+   "start": "00:45",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:1600:kotch",
+   "artistId": "nocturnal-wonderland-2016:kotch",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "16:00",
+   "end": "17:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:1700:cristoph",
+   "artistId": "nocturnal-wonderland-2016:cristoph",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "17:00",
+   "end": "18:30"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:1830:modus",
+   "artistId": "nocturnal-wonderland-2016:modus",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "18:30",
+   "end": "20:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:2000:angelz",
+   "artistId": "nocturnal-wonderland-2016:angelz",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:2100:keys-n-krates",
+   "artistId": "nocturnal-wonderland-2016:keys-n-krates",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "21:00",
+   "end": "22:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:2200:attlas",
+   "artistId": "nocturnal-wonderland-2016:attlas",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "22:00",
+   "end": "23:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:2300:ephwurd-and-friends",
+   "artistId": "nocturnal-wonderland-2016:ephwurd-and-friends",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "23:00",
+   "end": "00:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:0000:bingo-players-throwback-set",
+   "artistId": "nocturnal-wonderland-2016:bingo-players-throwback-set",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "00:00",
+   "end": "01:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d3:smirnoff-house:0100:sacha-robotti",
+   "artistId": "nocturnal-wonderland-2016:sacha-robotti",
+   "day": 3,
+   "stageId": "nocturnal-wonderland-2016:smirnoff-house",
+   "start": "01:00",
+   "end": "02:00"
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:no-set-time-found:billed:bassrush-experience",
+   "artistId": "nocturnal-wonderland-2016:bassrush-experience",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:no-set-time-found:billed:anjunadeep",
+   "artistId": "nocturnal-wonderland-2016:anjunadeep",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d2:no-set-time-found:billed:basscon",
+   "artistId": "nocturnal-wonderland-2016:basscon",
+   "day": 2,
+   "stageId": "nocturnal-wonderland-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "nocturnal-wonderland-2016:d1:no-set-time-found:billed:dxxxy",
+   "artistId": "nocturnal-wonderland-2016:dxxxy",
+   "day": 1,
+   "stageId": "nocturnal-wonderland-2016:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "official_lineup_html",
-  "official": "https://nocturnalwonderland.com/experience/lineup/",
+  "extractionMethod": "unofficial_schedule",
+  "unofficial": true,
+  "source": {
+   "kind": "schedule_graphic",
+   "site": "edmidentity.com",
+   "url": "https://edmidentity.com/2016/08/30/nocturnal-wonderland-2016-essentials/",
+   "title": "Nocturnal Wonderland 2016 || The Essentials",
+   "publisher": "EDM Identity",
+   "published": "2016-08-30",
+   "fetchedAt": "2026-12-25",
+   "fetchedVia": "browser",
+   "scope": "full",
+   "sha256": "961461e1acaa0edaf2eeb052f4372680795382d4a9efc4d1f7d7183870392454",
+   "bytes": 6434,
+   "image": {
+    "url": "https://edmidentity.com/wp-content/uploads/2016/08/NocturnalWonderland_2016_Friday.jpg",
+    "width": 900,
+    "height": 1600,
+    "pages": [
+     "https://edmidentity.com/wp-content/uploads/2016/08/NocturnalWonderland_2016_Saturday.jpg",
+     "https://edmidentity.com/wp-content/uploads/2016/08/NocturnalWonderland_2016_Sunday.jpg"
+    ]
+   },
+   "reads": [
+    {
+     "at": "2026-12-25T19:46Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-25T20:30Z",
+     "zoom": 2.5
+    }
+   ],
+   "read2Sha256": "b00c7edcbd91881e96aff6554467df039baadcaac3c21c65d61a54efbb5813c1"
+  },
   "captures": [
    {
-    "page": "lineup",
-    "archivedUrl": "https://web.archive.org/web/20161111043001/https://nocturnalwonderland.com/experience/lineup/",
-    "captureTimestamp": "20161111043001",
-    "sha256": "5c4ae9d1143d1c3e9c675e8853c7f73d3491b34b23bb35882bd0a941e74b5f33"
+    "page": "schedule",
+    "url": "https://edmidentity.com/2016/08/30/nocturnal-wonderland-2016-essentials/",
+    "fetchedAt": "2026-12-25",
+    "sha256": "961461e1acaa0edaf2eeb052f4372680795382d4a9efc4d1f7d7183870392454"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "festival_site",
+    "site": "nocturnalwonderland.com",
+    "url": "https://web.archive.org/web/20161111043001/https://nocturnalwonderland.com/experience/lineup/",
+    "title": "LINEUP - Nocturnal 2016",
+    "publisher": "nocturnalwonderland.com",
+    "archivedAt": "2016-11-11",
+    "fetchedVia": "wayback",
+    "scope": "full",
+    "sha256": "5c4ae9d1143d1c3e9c675e8853c7f73d3491b34b23bb35882bd0a941e74b5f33"
+   },
+   "acts": 4
+  }
  }
 }

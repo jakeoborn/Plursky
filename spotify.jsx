@@ -79,14 +79,13 @@ function SpotifyScreen({ state, setState }) {
   const recs        = matched.length ? matched : fallback;
 
   const handleSaveAll = () => {
-    const newSaved = [...new Set([...state.saved, ...matched.map(a => a._realId || a.id)])];
-    setState({ ...state, saved: newSaved });
+    setState(s => ({ ...s, saved: [...new Set([...s.saved, ...matched.map(a => a._realId || a.id)])] }));
     setSaveFlash(true);
     setTimeout(() => setSaveFlash(false), 2200);
   };
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {/* TopBar brings its own 20px side padding: a second 20 here set the
           title 20px in from everything under it. */}
       <div style={{ padding: "8px 0" }}>
@@ -106,6 +105,7 @@ function SpotifyScreen({ state, setState }) {
           color: "var(--ink)", marginBottom: 20,
           position: "relative", overflow: "hidden",
         }}>
+          <SoundtrackBand saved={state.saved} />
           {connected && <svg width="36" height="36" viewBox="0 0 24 24" style={{ position: "absolute", top: 16, right: 16 }}>
             <circle cx="12" cy="12" r="11" fill="var(--spotify)"/>
             <path d="M6 10 Q12 8 18 11" stroke="var(--paper)" strokeWidth="1.6" strokeLinecap="round" fill="none"/>
@@ -217,8 +217,7 @@ function SpotifyScreen({ state, setState }) {
             <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
               {amMatched.length > 0 && (
                 <button onClick={() => {
-                  const newSaved = [...new Set([...state.saved, ...amMatched.map(a => a.id)])];
-                  setState({ ...state, saved: newSaved });
+                  setState(s => ({ ...s, saved: [...new Set([...s.saved, ...amMatched.map(a => a.id)])] }));
                 }} style={{
                   background: "var(--apple-music)", color: "var(--on-apple-music)", border: "none",
                   borderRadius: 999, padding: "10px 16px", cursor: "pointer",
@@ -376,14 +375,15 @@ function SpotifyScreen({ state, setState }) {
               padding: "10px 0", borderBottom: "1px solid var(--line)",
             }}>
               <ArtistSwatch artist={a} size={48} />
-              <div style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                   onClick={() => setState({ ...state, tab: "home", artist: realId })}>
+              <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
+                   onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                   onClick={() => setState({ ...state, artist: realId })}>
                 <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
                 <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
                   {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
                 </div>
               </div>
-              <button onClick={() => toggleSave(state, setState, realId)} style={{
+              <button onClick={() => toggleSave(state, setState, realId)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
                 width: 34, height: 34, borderRadius: 34,
                 background: isSaved ? "var(--ember)" : "transparent",
                 color: isSaved ? "var(--ink)" : "var(--ink)",
@@ -413,8 +413,9 @@ function SpotifyScreen({ state, setState }) {
                   padding: "10px 0", borderBottom: "1px solid var(--line)",
                 }}>
                   <ArtistSwatch artist={a} size={48} />
-                  <div style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                       onClick={() => setState({ ...state, tab: "home", artist: a.id })}>
+                  <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
+                       onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
+                       onClick={() => setState({ ...state, artist: a.id })}>
                     <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
                     <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
                       {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
@@ -425,7 +426,7 @@ function SpotifyScreen({ state, setState }) {
                       </div>
                     )}
                   </div>
-                  <button onClick={() => toggleSave(state, setState, a.id)} style={{
+                  <button onClick={() => toggleSave(state, setState, a.id)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
                     width: 34, height: 34, borderRadius: 34,
                     background: isSaved ? "var(--ember)" : "transparent",
                     color: isSaved ? "var(--ink)" : "var(--ink)",
@@ -486,86 +487,72 @@ function SpotifyScreen({ state, setState }) {
             )}
           </div>
         )}
+        <PhotoCreditLink style={{ paddingTop: 20 }} />
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
 // ── ME SCREEN ─────────────────────────────────────────────────
-// ── Safety & Wellness — harm-reduction surface ────────────────
-// Ground Control, Amnesty Boxes and Insomniac Cares are Insomniac's own
-// programs, so they show only at an Insomniac festival. Every other festival
-// gets the two that hold anywhere: medical on the map, and DanceSafe's
-// harm-reduction guides (read-up, not a claim of on-site drug checking).
-const _INSOMNIAC_FEST = /^(edc|beyond-wonderland|nocturnal-wonderland|escape-|countdown-|dreamstate-|wasteland-|project-glow|hard-summer|lost-in-dreams)/;
-function _isInsomniacFest() {
-  const c = window.FESTIVAL_CONFIG || (typeof FESTIVAL_CONFIG !== "undefined" ? FESTIVAL_CONFIG : {}) || {};
-  const ev = c.officialEvent || {};
-  return _INSOMNIAC_FEST.test(c.id || "") || /insomniac\.com/.test(ev.url || "");
+// ── Safety & care ─────────────────────────────────────────────
+// The first row opens the ACTIVE festival's own page (data/festival-safety.js),
+// never another festival's. Until 2026-12-26 every Insomniac festival opened one
+// EDC Las Vegas page that had gone 404, and rows for Amnesty Boxes and a consent
+// line had no source. A row shows only when its claim holds here: Ground Control
+// where the festival's page names the team, Medical where the map has a medical
+// pin. DanceSafe is read-up, not a claim of on-site drug checking.
+// Gate: scripts/test-safety-links.mjs.
+function safetyLinks() {
+  const c = window.FESTIVAL_CONFIG || {};
+  const own = (window.PLURSKY_FESTIVAL_SAFETY || {})[String(c.id || "").replace(/-\d{4}$/, "")] || { kind: "none" };
+  const site = (c.officialEvent || {}).website;
+  const rows = [];
+  if (own.kind === "safety") {
+    rows.push({ id: "guide", icon: "shield", title: "Health & safety", sub: "Medical help and staying safe, from the festival itself.", href: own.url });
+  } else if (own.kind === "guide") {
+    rows.push({ id: "guide", icon: "shield", title: "Festival guide", sub: "Entry and visitor information, from the festival itself.", href: own.url });
+  } else if (site) {
+    rows.push({ id: "guide", icon: "shield", title: "Official site", sub: "Check here for entry and safety details before you go.", href: site });
+  }
+  if (own.ground) {
+    rows.push({ id: "ground", icon: "people", title: "Ground Control", sub: "The team in purple shirts. Flag them down if you or a friend needs a hand.", href: "https://www.insomniac.com/ground-control-and-hx/" });
+  }
+  if ((window.AMENITIES || []).some(a => a.type === "med")) {
+    rows.push({ id: "medical", icon: "med", title: "Medical", sub: "Find the medical tents on the festival map.", tab: "map" });
+  }
+  rows.push({ id: "dancesafe", icon: "info", title: "DanceSafe", sub: "Drug information and harm reduction. Independent nonprofit.", href: "https://dancesafe.org/" });
+  return rows;
 }
-const SAFETY_LINKS = [
-  {
-    id: "ground",
-    insomniac: true,
-    title: "Ground Control",
-    sub: "Free water · cool down · friendly faces. Look for the high-vis vests.",
-    color: "var(--horizon)",
-    icon: "shield",
-    href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/",
-  },
-  {
-    id: "amnesty",
-    insomniac: true,
-    title: "Amnesty Boxes",
-    sub: "Drop unwanted substances at any entrance. No questions, no consequences.",
-    color: "var(--ember-ink)",
-    icon: "amnesty",
-    href: "https://insomniac.com/festival/edc-las-vegas/2026/info/health-safety/",
-  },
-  {
-    id: "dancesafe",
-    title: "DanceSafe",
-    sub: "Harm-reduction guides and peer support. Independent nonprofit.",
-    color: "var(--signal-ink)",
-    icon: "info",
-    href: "https://dancesafe.org",
-  },
-  {
-    id: "consent",
-    insomniac: true,
-    title: "Consent Reporting",
-    sub: "Report anonymously. Insomniac Cares + 24/7 confidential line.",
-    color: "var(--ink)",
-    icon: "consent",
-    href: "https://insomniac.com/cares",
-  },
-  {
-    id: "medical",
-    title: "Medical",
-    sub: "Find the medical tents on the festival map.",
-    color: "var(--alert)",
-    icon: "med",
-    tab: "map",
-  },
-];
 
 function SafetyIcon({ kind, color }) {
   const stroke = color || "currentColor";
   if (kind === "shield") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3 L20 6 V12 C20 17 16 20.5 12 22 C8 20.5 4 17 4 12 V6 Z"/><path d="M9 12 L11 14 L15 10"/></svg>;
-  if (kind === "amnesty") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="4" y="8" width="16" height="12" rx="1.5"/><path d="M8 8 V6 a4 4 0 0 1 8 0 V8"/><path d="M9 14 H15"/></svg>;
   if (kind === "info") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11 V16"/><circle cx="12" cy="8" r="0.7" fill={stroke}/></svg>;
-  if (kind === "consent") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M21 12 a9 9 0 1 1-3-6.7"/><path d="M21 4 V10 H15"/></svg>;
+  if (kind === "people") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20 a6.5 6.5 0 0 1 13 0"/><path d="M16 4.8 a3.5 3.5 0 0 1 0 6.4"/><path d="M18 14 a6.5 6.5 0 0 1 3.5 6"/></svg>;
   if (kind === "med") return <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke={stroke} strokeWidth="1.6" strokeLinecap="round"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M12 10 V16"/><path d="M9 13 H15"/></svg>;
   return null;
 }
 
+// The faces of the saved sets across the top of the soundtrack card: reviewed
+// photos only, no words on them. With fewer than three, the site's own scene.
+function SoundtrackBand({ saved }) {
+  const mine = new Set(savedInLineup(saved));
+  const faces = ARTISTS.flatMap(a => { const rec = mine.has(a.id) && getPermanentArtistImage(a.name); return rec ? [{ id: a.id, rec }] : []; }).slice(0, 5);
+  return (
+    <div className="vx-band" data-soundtrack-band={faces.length >= 3 ? faces.length : 0} aria-hidden="true">
+      {faces.length >= 3
+        ? faces.map(({ id, rec }) => <span key={id}><img src={rec.url} alt="" loading="lazy" decoding="async" style={artistFaceStyle(rec)} /></span>)
+        : <span><img src="./night-speakers.webp" alt="" loading="lazy" decoding="async" /></span>}
+    </div>
+  );
+}
+
 function SafetyCards({ state, setState }) {
-  const insomniac = _isInsomniacFest();
   // Medical opens the map tab; after a festival the tab bar swaps Map for
   // Memories, so the row only shows while there is a map to open.
-  const links = SAFETY_LINKS.filter(it => (insomniac || !it.insomniac) && (it.id !== "medical" || (state && setState)));
+  const links = safetyLinks().filter(it => it.id !== "medical" || (state && setState));
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+    <div className="vx-safety">
       {links.map(item => {
         const onClick = item.href
           ? () => window.open(item.href, "_blank", "noopener")
@@ -574,8 +561,8 @@ function SafetyCards({ state, setState }) {
           // Board card: one icon well, the accent for every team and the
           // clash red only for Medical, so the colour still means "urgent".
           <button key={item.id} onClick={onClick} className="duo-card" style={{
-            display: "flex", alignItems: "flex-start", gap: 12,
-            padding: "14px 16px", border: "none",
+            position: "relative", display: "flex", flexDirection: "column", alignItems: "flex-start", gap: 10,
+            padding: 14, border: "none",
             cursor: "pointer", textAlign: "left", color: "var(--ink)",
             fontFamily: "inherit",
           }}>
@@ -586,12 +573,12 @@ function SafetyCards({ state, setState }) {
             }}>
               <SafetyIcon kind={item.icon} color={item.id === "medical" ? "var(--clash)" : "var(--acc-ink)"} />
             </div>
-            <div style={{ flex: 1, minWidth: 0 }}>
+            <div style={{ minWidth: 0 }}>
               <div className="duo-headline">{item.title}</div>
               <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>{item.sub}</div>
             </div>
             {item.href && (
-              <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" style={{ flexShrink: 0, marginTop: 4 }}>
+              <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" style={{ position: "absolute", top: 16, right: 14 }}>
                 <path d="M7 17 L17 7"/><path d="M9 7 H17 V15"/>
               </svg>
             )}
@@ -734,6 +721,7 @@ function PackListCard() {
 // special badges come from a per-festival pack below — ACL was showing
 // EDC content (Quantum Valley, Sunrise Survivor, 30 Years Crew) because
 // the old list hardcoded EDC stage ids + lore.
+/* eslint-disable plursky/no-festival-literal -- one pack per festival, looked up by its id */
 const _FESTIVAL_BADGE_PACKS = {
   "edc-lv-2026": (ctx) => [
     { id: "sunrise",       icon: "☀", name: "Sunrise Survivor", desc: "Save a set running past 2 AM",
@@ -781,6 +769,7 @@ const _FESTIVAL_BADGE_PACKS = {
     { id: "forest-family",     icon: "✺", name: "Forest Family",      desc: "Part of Forest Family 2027",        earned: true },
   ],
 };
+/* eslint-enable plursky/no-festival-literal */
 
 // Single source of truth for badge defs + earned state. BadgesSection AND
 // the Me-grid earned count both call this — the old separate mirror in
@@ -1198,6 +1187,9 @@ function _videoDuration(blob) {
       v.onloadedmetadata = () => done(v.duration);
       v.onerror = () => done(null);
       v.src = url;
+      // iOS can stay silent on a clip it will not decode; no length badge
+      // beats an import that never finishes.
+      setTimeout(() => done(null), 8000);
     } catch { resolve(null); }
   });
 }
@@ -1567,6 +1559,8 @@ async function _sweepOrphanPosters() {
   try {
     const keys = (await _allPhotoKeys()).filter(k => typeof k === "string" && k.startsWith(_POSTER_PREFIX));
     if (!keys.length) return 0;
+    // Another account's moments, set aside on this device, still use theirs.
+    for (let i = 0; i < localStorage.length; i++) if (/^plursky_aside_v1~.*~plursky_moments_v1~$/.test(localStorage.key(i))) return 0;
     const live = new Set();
     const all = _readMoments();
     for (const night of Object.keys(all)) {
@@ -1916,7 +1910,7 @@ function _TapToPlayVideo({ moment, height = "min(300px, 40vh)", style }) {
           <_ThumbMedia moment={moment} thumb={thumb} showLength={false}/>
           <span aria-hidden="true" style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", pointerEvents: "none" }}>
             <span style={{
-              width: 52, height: 52, borderRadius: 52, background: "rgba(var(--shade-rgb),0.5)", color: "var(--ink)",
+              width: 52, height: 52, borderRadius: 52, background: "rgba(var(--shade-rgb),0.5)", color: "var(--media-ink)",
               display: "flex", alignItems: "center", justifyContent: "center", fontSize: 19, paddingLeft: 3,
             }}>▶</span>
           </span>
@@ -1980,7 +1974,7 @@ async function _backupMyWeekend(onProgress) {
   if (typeof window.sbUploadMomentMedia !== "function") return { error: "offline" };
   const user = window.sbGetUser ? await window.sbGetUser() : null;
   if (!user) return { error: "signin" };
-  const all = _readMoments();
+  const all = _accountMoments(_readMoments());
   let usedBytes = _backedUpBytes(all);
   const pending = [];
   for (const n of Object.keys(all)) for (const m of (all[n] || [])) {
@@ -1990,6 +1984,7 @@ async function _backupMyWeekend(onProgress) {
   const succeeded = {}; // id -> bytes
   let gpsHeld = 0;
   for (const m of pending) {
+    if (!_stillTheirs(user.id)) return { error: "signin" }; // another account's photos now
     let blob = await _getPhoto(m.photoId).catch(() => null);
     if (!blob) { failed++; onProgress?.({ done, failed, total: pending.length }); continue; }
     if (usedBytes + blob.size > _BACKUP_HARD_CAP) { capped = true; break; }
@@ -3160,7 +3155,7 @@ function MomentLightbox({ moments, index, onClose, onIndexChange, onArtistClick,
             </div>
             <div style={{ fontSize: 12, lineHeight: 1.4 }}>
               This clip's date was unverified, but its song is {recovery.name}'s and they played once —
-              night {recovery.night}{STAGES.find(s => s.id === recovery.stage)?.name ? ` at ${STAGES.find(s => s.id === recovery.stage).name}` : ""}. File it there?
+              night {recovery.night}{STAGES.find(s => s.id === recovery.stage)?.name ? ` at ${STAGES.find(s => s.id === recovery.stage)?.name}` : ""}. File it there?
             </div>
           </button>
         )}
@@ -3250,7 +3245,7 @@ function _LightboxVideo({ src }) {
           width: 66, height: 66, borderRadius: 66,
           background: "rgba(var(--shade-rgb),0.5)", display: "flex",
           alignItems: "center", justifyContent: "center",
-          color: "var(--ink)", fontSize: 26, paddingLeft: playing ? 0 : 4,
+          color: "var(--media-ink)", fontSize: 26, paddingLeft: playing ? 0 : 4,
           transition: "opacity .2s", opacity: 1,
         }}>{playing ? "❚❚" : "▶"}</div>
       )}
@@ -3258,7 +3253,7 @@ function _LightboxVideo({ src }) {
       <button onClick={(e) => { stop(e); setMuted(mm => { const nx = !mm; try { localStorage.setItem("plursky_lb_muted_v1", nx ? "1" : "0"); } catch {} return nx; }); }}
         aria-label={muted ? "Unmute" : "Mute"} style={{
           position: "absolute", top: 12, right: 12, width: 38, height: 38, borderRadius: 38,
-          background: "rgba(var(--shade-rgb),0.5)", border: "none", color: "var(--ink)", fontSize: 15, cursor: "pointer",
+          background: "rgba(var(--shade-rgb),0.5)", border: "none", color: "var(--media-ink)", fontSize: 15, cursor: "pointer",
           display: "flex", alignItems: "center", justifyContent: "center",
         }}>{muted ? "🔇" : "🔊"}</button>
       {/* Scrubber */}
@@ -4336,7 +4331,7 @@ function AddMomentForm({ night, savedNightArtists, onAdd, onCancel }) {
           <button onClick={clearPhoto} aria-label="Remove media" style={{
             position: "absolute", top: 8, right: 8,
             width: 28, height: 28, borderRadius: 999,
-            background: "rgba(var(--shade-rgb),0.55)", color: "var(--ink)",
+            background: "rgba(var(--shade-rgb),0.55)", color: "var(--media-ink)",
             border: "none", cursor: "pointer", fontSize: 14, fontWeight: 700,
             display: "flex", alignItems: "center", justifyContent: "center",
             backdropFilter: "blur(6px)",
@@ -4426,7 +4421,7 @@ function AddMomentForm({ night, savedNightArtists, onAdd, onCancel }) {
 // nothing leaks.
 // Delete exactly what the surface LISTED, and nothing else.
 //
-// Both purges used to walk the whole moment store while StorageManager, the
+// Both purges used to walk the whole moment store while MomentStorage, the
 // only screen that offers them, renders _activeMoments() — one festival.
 // Measured 2026-09-07 against a seeded library of 42 moments, 3 of them on
 // the active festival: the night row read "1 TOTAL" and CLEAR removed 14;
@@ -4590,9 +4585,9 @@ function _ReviewPicker({ moments, onClose, onApply }) {
   const [night, setNight] = React.useState(first.night);
   const [q, setQ] = React.useState("");
   const saved = React.useMemo(() => { try { return new Set(JSON.parse(localStorage.getItem(`${fid}_saved_v1`) || "[]")); } catch { return new Set(); } }, [fid]);
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const sets = _reviewLineup(first, night)
-    .filter(a => !term || a.name.toLowerCase().includes(term))
+    .filter(a => !term || billedNameMatches(a.name, term))
     .sort((a, b) => (saved.has(b.id) - saved.has(a.id)) || (typeof toNightMin === "function" && a.start && b.start ? toNightMin(a.start) - toNightMin(b.start) : 0));
   const nights = Object.entries((cfg && cfg.dayDates) || {}).map(([n, d]) => ({ n: Number(n), label: d.short || `DAY ${n}` }));
   const stageOf = id => stages.find(s => s.id === id);
@@ -4829,7 +4824,7 @@ function ImportReview({ results, moments, onClose, onPatch, onMove }) {
   );
 }
 
-function StorageManager({ all, onChange }) {
+function MomentStorage({ all, onChange }) {
   const [usage, setUsage] = React.useState(null);
   const [busy, setBusy]   = React.useState(false);
   const [confirming, setConfirming] = React.useState(null); // night | 'all' | null
@@ -5191,7 +5186,7 @@ function MemoryReel({ moments, festival, nightLabel, night, onClose, onOpenArtis
 
           {pausedUI && (
             <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center", pointerEvents: "none", zIndex: 5 }}>
-              <div style={{ width: 64, height: 64, borderRadius: 64, background: "rgba(var(--shade-rgb),0.45)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--ink)", fontSize: 24 }}>❚❚</div>
+              <div style={{ width: 64, height: 64, borderRadius: 64, background: "rgba(var(--shade-rgb),0.45)", display: "flex", alignItems: "center", justifyContent: "center", color: "var(--media-ink)", fontSize: 24 }}>❚❚</div>
             </div>
           )}
         </>
@@ -5293,7 +5288,7 @@ function _MemoryStoryBeat({ moment, isLast, onOpen }) {
                 }}>
                   <span style={{
                     width: 52, height: 52, borderRadius: 52,
-                    background: "rgba(var(--shade-rgb),0.5)", color: "var(--ink)",
+                    background: "rgba(var(--shade-rgb),0.5)", color: "var(--media-ink)",
                     display: "flex", alignItems: "center", justifyContent: "center",
                     fontSize: 19, paddingLeft: 3,
                   }}>▶</span>
@@ -5557,7 +5552,7 @@ function _GridTile({ moment, onClick, stackCount = 1 }) {
         <span className="mono" aria-label={`Burst of ${stackCount}`} style={{
           position: "absolute", top: 5, right: 5,
           display: "inline-flex", alignItems: "center", gap: 3,
-          background: "rgba(var(--shade-rgb),0.6)", color: "var(--ink)",
+          background: "rgba(var(--shade-rgb),0.6)", color: "var(--media-ink)",
           fontSize: 8, letterSpacing: 0.5, fontWeight: 700,
           padding: "2px 6px", borderRadius: 999, pointerEvents: "none",
         }}><span style={{ fontSize: 9 }}>⧉</span>{stackCount}</span>
@@ -5646,7 +5641,8 @@ function MemoriesMapLens({ moments, onPinTap }) {
       const a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
       if (!stageId && a) stageId = a.stage;
       const stage = stageId ? STAGES.find(s => s.id === stageId) : null;
-      if (!stage) { unplaced++; continue; }
+      // A stage with no position on record cannot be drawn: it would land in the corner.
+      if (!stage || !Number.isFinite(stage.x) || !Number.isFinite(stage.y)) { unplaced++; continue; }
       if (!byStage.has(stageId)) byStage.set(stageId, []);
       byStage.get(stageId).push(m);
     }
@@ -5710,7 +5706,7 @@ function MemoriesMapLens({ moments, onPinTap }) {
       </div>
       {unplaced > 0 && (
         <div className="mono" style={{ fontSize: 8.5, letterSpacing: 1, color: "var(--muted)", fontWeight: 600, marginTop: 8, opacity: 0.8 }}>
-          +{unplaced} UNTAGGED MOMENT{unplaced === 1 ? "" : "S"} NOT ON THE MAP
+          +{unplaced} MOMENT{unplaced === 1 ? "" : "S"} NOT ON THE MAP
         </div>
       )}
     </div>
@@ -5761,7 +5757,7 @@ function _PhotoPin({ cluster, onTap }) {
       {m.kind === "video" && (
         <span className="mono" style={{
           position: "absolute", bottom: 3, left: 3, display: "inline-flex", alignItems: "center",
-          background: "rgba(var(--shade-rgb),0.62)", color: "var(--ink)", fontSize: 7, fontWeight: 800,
+          background: "rgba(var(--shade-rgb),0.62)", color: "var(--media-ink)", fontSize: 7, fontWeight: 800,
           padding: "1px 4px", borderRadius: 999, pointerEvents: "none",
         }}>▶</span>
       )}
@@ -5970,15 +5966,20 @@ function _NightMap({ moments, onPinTap }) {
   if (!moments || !moments.length) return null;
   return (
     <div style={{ marginTop: 8 }}>
-      {/* 38px tall before v341, under the 44 floor. */}
+      {/* 38px tall before v341, under the 44 floor. A pin leads and the action is
+          in words: as a bare row with a small arrow, people missed it. */}
       <button onClick={() => setOpen(o => !o)} aria-expanded={open} className="duo-card" style={{
-        display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
-        width: "100%", minHeight: 48, padding: "0 16px",
+        display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "2px 10px",
+        width: "100%", minHeight: 48, padding: "6px 16px",
         border: "none", color: "var(--ink)", cursor: "pointer",
       }}>
-        <span className="duo-body-s" style={{ minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15 }}>Where this night happened</span>
-        <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"
-          style={{ flexShrink: 0, transform: open ? "rotate(90deg)" : "none", transition: "transform .2s" }}><path d="M9 18 L15 12 L9 6"/></svg>
+        {/* The width is in em so large text sends "Show map" to its own line
+            instead of squeezing these words until they break. */}
+        <span className="duo-body-s" style={{ flex: "1 1 9em", minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15, fontWeight: 600 }}>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--acc-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ verticalAlign: "-4px", marginRight: 10 }}><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+          Where this night happened
+        </span>
+        <span className="duo-body-s" style={{ flexShrink: 0, color: "var(--acc-ink)", fontWeight: 650 }}>{open ? "Hide" : "Show map"}</span>
       </button>
       {open && <div style={{ marginTop: 8 }}><MemoriesMapTab moments={moments} onPinTap={onPinTap} /></div>}
     </div>
@@ -6201,7 +6202,7 @@ function _LibraryCover({ moment, onClick, label }) {
   const thumb = useMomentThumb(moment);
   if (!moment) return null;
   return (
-    <button onClick={onClick} aria-label={label || "Open this set's photos"} style={{
+    <button className="vx-memory-cover" data-cover={thumb && !thumb.url && (thumb.status || thumb.noPoster) ? "none" : ""} onClick={onClick} aria-label={label || "Open this set's photos"} style={{
       flexShrink: 0, width: 56, height: 56, borderRadius: "var(--rad-sm)", padding: 0, cursor: "pointer",
       overflow: "hidden", border: "none", background: "var(--s3)",
       position: "relative",
@@ -6315,7 +6316,7 @@ function LibraryGroupCard({ group, onOpenLightbox, onArtistClick, onReview, onSe
     ? () => onArtistClick(group.artistId)
     : (group.ordered.length > 0 ? () => openAt(0) : null);
   return (
-    <div className="duo-card" style={{
+    <div className={`duo-card${group.kind === "set" && group.hero ? " vx-memory" : ""}`} style={{
       marginTop: 10, padding: "10px 12px 10px 16px",
       // Review and Between sets keep their spine as an inset edge; a set
       // card has none (stage colours stay on the map).
@@ -6324,7 +6325,8 @@ function LibraryGroupCard({ group, onOpenLightbox, onArtistClick, onReview, onSe
       // resolves and cannot jump when it fails, so scroll survives both.
       minHeight: 64, boxSizing: "border-box",
     }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+      <div className="vx-memory-head" style={{ display: "flex", alignItems: "center", gap: 10 }}>
+        {group.kind === "set" && !group.hero && group.artist && <DuoAvatar name={group.artist.name} size={44} />}
         <button
           onClick={titleTap || undefined}
           disabled={!titleTap}
@@ -6904,7 +6906,6 @@ function MemoriesScreen({ state, setState }) {
     if (pickerState && pickerState.status === "nopicker") return false;
     const c = _pickerCapability();
     return !c.native || c.plugin;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pickerState]);
   const pickViaNative = async () => {
     const cap = window.Capacitor;
@@ -7431,13 +7432,17 @@ function MemoriesScreen({ state, setState }) {
   // auto-backup gate below stopped catching up the rest for good once the
   // active festival was clean.
   const everyMoment = React.useMemo(
-    () => Object.values(rawAll || {}).flatMap(a => Array.isArray(a) ? a : []),
+    () => Object.values(_accountMoments(rawAll) || {}).flatMap(a => Array.isArray(a) ? a : []),
     [rawAll]);
   const backupStat = React.useMemo(() => {
     let total = 0, done = 0, bytes = 0;
     for (const m of everyMoment) { if (!m.photoId) continue; total++; if (m.backedUp) { done++; bytes += (m.backedUpBytes || 0); } }
     return { total, done, bytes };
   }, [everyMoment]);
+  // Still here from a deleted account, so not in this one's backup.
+  const unlinkedPhotos = React.useMemo(
+    () => Object.values(rawAll || {}).flat().filter(m => m?.photoId).length - backupStat.total,
+    [rawAll, backupStat.total]);
   // The header above this row reads "3 MOMENTS · ACL 2026" and this row now
   // reads 42, because 42 is genuinely what the button uploads. Say which,
   // rather than leaving the reader to reconcile two numbers on one screen.
@@ -7483,7 +7488,7 @@ function MemoriesScreen({ state, setState }) {
   }, [everyMoment, autoOn]);
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {review && (
         <ImportReview
           results={review}
@@ -7770,11 +7775,12 @@ function MemoriesScreen({ state, setState }) {
               <span style={{ fontSize: 16 }}>☁️</span>
               <div style={{ textAlign: "left", minWidth: 0 }}>
                 <div className="serif" style={{ fontSize: 15, lineHeight: 1.1 }}>
-                  {backupBusy ? "Backing up…" : (backupStat.done >= backupStat.total ? "Memories backed up" : "Back up my weekend")}
+                  {backupBusy ? "Backing up…" : (backupStat.done < backupStat.total ? "Back up my weekend" : unlinkedPhotos > 0 ? `${unlinkedPhotos} not backed up` : "Memories backed up")}
                 </div>
                 <div style={{ fontSize: 13, lineHeight: 1.38, marginTop: 2, fontVariantNumeric: "tabular-nums",
                   color: backupStat.bytes >= _BACKUP_SOFT_CAP ? "var(--warn)" : "var(--text-2)" }}>
                   {backupBusy && backupProg ? `BACKING UP… ${backupProg.done}/${backupProg.total}`
+                    : backupStat.done >= backupStat.total && unlinkedPhotos > 0 ? "From a deleted account. Add them on the Me tab."
                     : backupStat.done >= backupStat.total ? `ALL SAFE${backupScopeHint} · ${_fmtSize(backupStat.bytes)}`
                     : `${backupStat.done}/${backupStat.total}${backupScopeHint} · ${_fmtSize(backupStat.bytes)} · WI-FI`}
                   {backupStat.bytes >= _BACKUP_SOFT_CAP ? ` · NEAR ${_fmtSize(_BACKUP_HARD_CAP)} LIMIT` : ""}
@@ -7782,7 +7788,7 @@ function MemoriesScreen({ state, setState }) {
               </div>
             </div>
             <span style={{ flexShrink: 0, fontSize: 15, lineHeight: 1.33, fontWeight: 600, color: _isPlusSub() ? "var(--ink)" : "var(--text-2)" }}>
-              {_isPlusSub() ? (backupStat.done >= backupStat.total ? "✓" : "Back up") : "Plursky+"}
+              {_isPlusSub() ? (backupStat.done < backupStat.total ? "Back up" : unlinkedPhotos > 0 ? "" : "✓") : "Plursky+"}
             </span>
           </button>
         )}
@@ -7818,18 +7824,25 @@ function MemoriesScreen({ state, setState }) {
                                             available it points at Scan
                                             instead (_memoriesImportCopy) */}
         {totalCount === 0 && attendedTotal === 0 && (
-          <div style={{ marginTop: 24 }}>
-            <div style={{ fontSize: 20, lineHeight: 1.25, fontWeight: 600 }}>Your weekend, remembered</div>
-            <p style={{ margin: "6px 0 16px", fontSize: 15, lineHeight: 1.4, color: "var(--text-2)" }}>
+          <div className="mem-first">
+            <h2>Your weekend, remembered</h2>
+            <p>
               {_memoriesImportCopy(pickerAvailable, scanAvailable).invite}
             </p>
             {pickerAvailable
               ? <FieldButton onClick={handlePickClick}>Import from camera roll</FieldButton>
               : (
-                <p style={{ margin: 0, fontSize: 13, lineHeight: 1.38, color: "var(--text-2)" }}>
-                  Sets you mark as attended on the Lineup still build your library and your recap.
+                <p>
+                  The sets you mark as seen still build your library and your recap.
                 </p>
               )}
+            {/* The ticks in this screen sit behind Manage, which only shows once
+                there is something to manage. Recap asks which sets you saw, so
+                a person with no photos can mark them too. */}
+            {caughtSetsAsk(state.saved).length > 0 && (
+              <FieldButton data-mem-mark-sets kind="secondary" style={{ marginTop: 10 }}
+                onClick={() => setState(s => ({ ...s, tab: "recap", artist: null }))}>Mark the sets you saw</FieldButton>
+            )}
           </div>
         )}
         {totalCount === 0 && attendedTotal > 0 && (
@@ -7940,14 +7953,14 @@ function MemoriesScreen({ state, setState }) {
               // the Wall draw six tiles under a "5 MOMENTS" header, and label
               // two copies of one photo as a burst.
               const canon = wallMoments;
-              const q = memQuery.trim().toLowerCase();
+              const q = memQuery.trim();
               if (!q) return canon;
               return canon.filter(m => {
                 const a = m.artistId ? ARTISTS.find(x => x.id === m.artistId) : null;
                 const s = a ? STAGES.find(st => st.id === a.stage) : null;
-                return (a?.name || "").toLowerCase().includes(q)
-                  || (m.confirmedSong || "").toLowerCase().includes(q)
-                  || (s?.name || "").toLowerCase().includes(q);
+                return billedNameMatches(a?.name, q)
+                  || billedNameMatches(m.confirmedSong, q)
+                  || billedNameMatches(s?.name, q);
               });
             })()}
             onOpenLightbox={openLightbox}
@@ -8100,7 +8113,7 @@ function MemoriesScreen({ state, setState }) {
                       outside the viewport are not in the DOM and hold no
                       decoded media, and the spacer keeps the scroll position. */}
                   {day.groups.map(g => (
-                    <_LazyMount key={`${g.key}:${mediaEpoch}`} minHeight={g.count > 0 ? 120 : 76}>
+                    <_LazyMount key={`${g.key}:${mediaEpoch}`} minHeight={g.kind === "set" && g.hero ? 280 : g.count > 0 ? 120 : 76}>
                       <LibraryGroupCard
                         group={g}
                         onOpenLightbox={openLightbox}
@@ -8148,10 +8161,32 @@ function MemoriesScreen({ state, setState }) {
 
         {/* Storage meter + per-night CLEAR + CLEAR-ALL is destructive admin —
             keep it off the browse surface, behind ⚙ MANAGE. */}
-        {manage && <StorageManager all={all} onChange={() => setAll(_readMoments())} />}
+        {manage && <MomentStorage all={all} onChange={() => setAll(_readMoments())} />}
+        {view === "library" && filter !== "recaps" && Object.values(getAllAttended()).some(ids => ids.length > 0) && <PhotoCreditLink />}
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
+}
+
+// The nights with saved sets that have already played, for asking "which did you
+// see?" when there are no photos to answer it. A set without a published time
+// counts once its night has opened. Dates are each act's own weekend; between two
+// weekends the clock already points at the second, so the first one's nights are
+// read from the base dates or its crowd would be told nothing had played.
+function caughtSetsAsk(savedIds) {
+  const now = Date.now(), H = 3600000;
+  const w2 = FESTIVAL_CONFIG.weekendStartMs?.W2;
+  const past = d => !!d && typeof d.midnightUtc === "number" && now >= d.midnightUtc + 32 * H;
+  const played = a => {
+    const d = artistDayDate(a);
+    if (past(d)) return true;
+    if (w2 && now < w2 && a.weekend !== "W2" && past(FESTIVAL_CONFIG.dayDates?.[a.day])) return true;
+    if (!d || now < d.midnightUtc + 8 * H) return false;
+    const t = setTimingMin(a);
+    return t && t.start != null ? toNightMin(NOW.time) >= t.start : !tonightStartsAt();
+  };
+  const mine = (savedIds || []).map(id => ARTISTS.find(a => a.id === id)).filter(a => a && played(a));
+  return festivalDayNums().map(n => ({ n, sets: mine.filter(a => a.day === n) })).filter(d => d.sets.length > 0);
 }
 
 // v137: manual attendance review — checkbox list of every saved set for a
@@ -8212,7 +8247,7 @@ function AttendanceReview({ night, savedNightArtists }) {
                 <div style={{ flex: 1, minWidth: 0 }}>
                   <div className="serif" style={{ fontSize: 14, lineHeight: 1.1 }}>{a.name}</div>
                   <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", marginTop: 2, fontWeight: 600 }}>
-                    {(stage?.short || "").toUpperCase()} · {setTimeLabel(a)}
+                    {[(stage?.short || "").toUpperCase(), a.start ? setTimeLabel(a) : "SET TIME NOT PUBLISHED"].filter(Boolean).join(" · ")}
                   </div>
                   {tracked && tracked.label && (
                     <span data-set-track-badge className="mono" style={{
@@ -8303,9 +8338,6 @@ function MeScreen({ state, setState }) {
     window.plurskyEditName().then(next => { if (next) setLocalName(next); });
   };
 
-  // Ping code (e.g. SAGE) — exported on window by map.jsx
-  const pingCode = (typeof window.getMyPingCode === "function" ? window.getMyPingCode() : "PLUR");
-
   // Your crew colour: the same hue friends see on your map pin (supabase.jsx
   // _presColor), so the chip here and your dot on their map match.
   const pingColor = typeof _presColor === "function" && typeof _myPresId === "function"
@@ -8384,12 +8416,9 @@ function MeScreen({ state, setState }) {
   const _passRec = typeof festivalArtFor === "function" ? festivalArtFor(_cfg.id) : null;
   const [passFailed, setPassFailed] = React.useState(false);
   const passPhoto = _passRec && /^festival-art\/[a-z0-9-]+\.webp$/.test(_passRec.card || "") && !passFailed ? _passRec.card : null;
-  const passCredit = passPhoto && _passRec.author && _passRec.licenseId && _passRec.licenseUrl
-    ? { author: _passRec.author, sourceUrl: _passRec.sourcePage, license: _passRec.licenseId, licenseUrl: _passRec.licenseUrl, changes: _passRec.changes }
-    : null;
 
   return (
-    <Screen bg="var(--paper)">
+    <ScreenFrame bg="var(--paper)">
       {/* TopBar brings its own 20px side padding: a second 20 here set the
           title 20px in from everything under it. */}
       <div style={{ padding: "8px 0" }}>
@@ -8431,14 +8460,11 @@ function MeScreen({ state, setState }) {
                 )}
                 <span className="me-pass-code">
                   <span aria-hidden="true" style={{ width: 7, height: 7, borderRadius: 999, background: pingColor, display: "inline-block", flexShrink: 0 }}/>
-                  <span>PING · {pingCode}{setsCaught > 0 ? ` · ${setsCaught} SET${setsCaught === 1 ? "" : "S"} CAUGHT` : ""}</span>
+                  <span>Your crew color{setsCaught > 0 ? ` · ${setsCaught} set${setsCaught === 1 ? "" : "s"} caught` : ""}</span>
                 </span>
               </div>
             </div>
           </div>
-          {passCredit && typeof PhotoCredit === "function" && (
-            <PhotoCredit className="spot-credit" credit={passCredit} style={{ padding: "0 2px", lineHeight: 1.35, overflowWrap: "anywhere" }} />
-          )}
         </section>
 
         {/* ── Plursky+ entry (v249) ─────────────────────────────
@@ -8527,7 +8553,7 @@ function MeScreen({ state, setState }) {
               }}>
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">{a.icon}</svg>
               </span>
-              <span data-fit-words style={{ font: "500 13px/1.25 var(--f-ui)", color: "var(--ink-2)", textAlign: "center", maxWidth: "100%" }}>{a.label}</span>
+              <span data-fit-words data-fixed-type style={{ font: "500 13px/1.25 var(--f-ui)", color: "var(--ink-2)", textAlign: "center", maxWidth: "100%" }}>{a.label}</span>
               {a.count > 0 && <span className="duo-data-s" style={{ marginTop: -6, color: "var(--ink-3)" }}>{a.count}</span>}
             </button>
           ))}
@@ -8552,7 +8578,7 @@ function MeScreen({ state, setState }) {
                 Your <span style={{ color: "var(--acc-ink)" }}>{_cfg.brand || "festival"}</span> weekend
               </div>
               <div className="duo-data-s duo-ink2" style={{ marginTop: 4 }}>
-                THE RECAP · {getAttendedCount?.() || 0} SETS CAUGHT · TAP TO SEE
+                {(n => n > 0 ? `See your recap · ${n} set${n === 1 ? "" : "s"} caught` : "See your recap")(getAttendedCount?.() || 0)}
               </div>
             </div>
             <span style={{ fontSize: 18, opacity: 0.75 }}>→</span>
@@ -8581,6 +8607,7 @@ function MeScreen({ state, setState }) {
               {/* The festival page owns Save/Unsave (v341). Saving is separate
                   from entering: browsing a festival never saves it, and saving
                   never navigates. */}
+              <div className="me-group">
               {typeof FestivalSaveRow === "function" && (
                 <FestivalSaveRow festivalId={FESTIVAL_CONFIG?.id} name={FESTIVAL_CONFIG?.shortName || FESTIVAL_CONFIG?.name} />
               )}
@@ -8589,6 +8616,7 @@ function MeScreen({ state, setState }) {
               <MeRow onClick={() => setState(s => ({ ...s, tab: "landing", artist: null }))}
                 icon="grid" title="All festivals" sub="Your plan is kept" />
               {typeof ArtistsDirectoryRow === "function" && <ArtistsDirectoryRow />}
+              </div>
               <HistoryRecordsSection state={state} setState={setState} />
               <div style={{ marginTop: 14 }}/>
               <div id="plursky-badges-anchor"/>
@@ -8712,7 +8740,7 @@ function MeScreen({ state, setState }) {
         ) : (<>
           <h2 className="duo-sect" style={{ marginTop: 24 }}>Safety &amp; care</h2>
           <div className="duo-body-s duo-ink2" style={{ marginTop: 4, marginBottom: 12 }}>
-            {_isInsomniacFest() ? "On-site teams. No questions asked." : "Medical help on site, and where to read up first."}
+            Where to get help, and what to read before you go.
           </div>
           <SafetyCards state={state} setState={setState} />
         </>)}
@@ -8768,6 +8796,10 @@ function MeScreen({ state, setState }) {
               className="duo-body-s duo-ink2" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 8px", textDecoration: "none" }}>
               Terms
             </a>
+            <a href="https://plursky.com/photo-credits.html" target="_blank" rel="noopener noreferrer" data-photo-credits-link
+              className="duo-body-s duo-ink2" style={{ display: "inline-flex", alignItems: "center", minHeight: 44, padding: "0 8px", textDecoration: "none" }}>
+              Photo credits
+            </a>
             <button onClick={() => window.open("mailto:hello@plursky.com")}
               className="duo-body-s duo-ink2" style={{ minHeight: 44, padding: "0 8px", background: "none", border: "none", cursor: "pointer" }}>
               Contact
@@ -8775,7 +8807,7 @@ function MeScreen({ state, setState }) {
           </div>
         </div>
       </ScrollBody>
-    </Screen>
+    </ScreenFrame>
   );
 }
 
@@ -9453,13 +9485,15 @@ function _computeRecap(state) {
     const em = window.toNightMin?.(a.end)   || 0;
     stageMinutes[a.stage] = (stageMinutes[a.stage] || 0) + Math.max(0, em - sm);
   });
-  const topStageId = Object.keys(stageMinutes).sort((x, y) => stageMinutes[y] - stageMinutes[x])[0];
+  const topStageId = Object.keys(stageMinutes).filter(k => stageMinutes[k] > 0).sort((x, y) => stageMinutes[y] - stageMinutes[x])[0];
   const topStage   = topStageId ? STAGES.find(s => s.id === topStageId) : null;
   const topStageMin = topStageId ? stageMinutes[topStageId] : 0;
 
   // Genre tally
   const byGenre = {};
-  caughtArtists.forEach(a => { byGenre[a.genre] = (byGenre[a.genre] || 0) + 1; });
+  // An act with no known genre is stored as "—": that is not a genre to report.
+  const genreOf = a => /[a-z0-9]/i.test(a.genre || "") ? a.genre : "";
+  caughtArtists.filter(genreOf).forEach(a => { byGenre[a.genre] = (byGenre[a.genre] || 0) + 1; });
   const topGenre = Object.keys(byGenre).sort((x, y) => byGenre[y] - byGenre[x])[0] || null;
 
   // First and last set (chronologically across all 3 nights)
@@ -9482,7 +9516,7 @@ function _computeRecap(state) {
 
   // Sunrise sets caught (started at or after 04:00 next-day, i.e. early-AM)
   const sunriseSets = caughtArtists.filter(a => {
-    const [h] = a.start.split(":").map(Number);
+    const h = a.start ? Number(a.start.split(":")[0]) : -1;
     return h >= 4 && h <= 8;
   });
 
@@ -9518,7 +9552,8 @@ function _computeRecap(state) {
     .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0))[0] || null;
 
   // v147: stages visited (unique stages with ≥1 attended set)
-  const stagesVisited = Array.from(new Set(caughtArtists.map(a => a.stage)));
+  const stagesVisited = Array.from(new Set(caughtArtists.map(a => a.stage)))
+    .filter(id => STAGES.some(s => s.id === id));   // no stage published yet is not a stage
   const stagesVisitedNames = stagesVisited
     .map(id => STAGES.find(s => s.id === id))
     .filter(Boolean)
@@ -9529,7 +9564,7 @@ function _computeRecap(state) {
   // approximate metres at festival pace (~75 m/min).
   const _artistEpochM = (a) => {
     const dm = CFG?.dayDates?.[a._night];
-    if (!dm) return 0;
+    if (!dm || !a.start) return 0;
     const [h, m] = a.start.split(":").map(Number);
     return dm.midnightUtc + (h < 6 ? h + 24 : h) * 3600000 + m * 60000;
   };
@@ -9597,7 +9632,7 @@ function _computeRecap(state) {
     genreBreakdown: (() => {
       const counts = {};
       caughtArtists.forEach(a => {
-        const g = (a.genre || "").toLowerCase();
+        const g = genreOf(a).toLowerCase();
         if (g) counts[g] = (counts[g] || 0) + 1;
       });
       return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([genre, count]) => ({ genre, count }));
@@ -9609,7 +9644,7 @@ function _computeRecap(state) {
       const chill = ["ambient","downtempo","lofi","acoustic","folk","singer-songwriter","jazz","blues"];
       let energy = 0, total = 0;
       caughtArtists.forEach(a => {
-        const g = (a.genre || "").toLowerCase();
+        const g = genreOf(a).toLowerCase();
         if (!g) return;
         total++;
         if (highEnergy.some(k => g.includes(k))) energy++;
@@ -9665,17 +9700,20 @@ function WrappedStory({ recap, onClose }) {
 
   const cards = React.useMemo(() => {
     const c = [];
+    // Stages are left out when none was published: "0 stages" is not a fact.
+    const n = (v, word) => `${v} ${word}${v === 1 ? "" : "s"}`;
+    const stages = recap.stagesVisitedCount > 0 ? n(recap.stagesVisitedCount, "stage") : "";
     c.push({
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: _festivalYearKicker(CFG),
       headline: <>Your <em>Wrapped</em></>,
-      sub: `${recap.setsCount} sets · ${recap.nights} nights · ${recap.stagesVisitedCount} stages`,
+      sub: [n(recap.setsCount, "set"), n(recap.nights, "night"), stages].filter(Boolean).join(" · "),
     });
     if (recap.setsCount > 0) c.push({
       bg: "linear-gradient(155deg, #1a120d 0%, #e85d2e 100%)",
       kicker: "SETS CAUGHT",
       headline: <>{recap.setsCount}</>,
-      sub: `across ${recap.nights} night${recap.nights !== 1 ? "s" : ""} and ${recap.stagesVisitedCount} stages`,
+      sub: `across ${[n(recap.nights, "night"), stages].filter(Boolean).join(" and ")}`,
     });
     if (recap.topStage) c.push({
       bg: `linear-gradient(155deg, #0a0618 0%, ${recap.topStage.color} 100%)`,
@@ -9687,7 +9725,7 @@ function WrappedStory({ recap, onClose }) {
       bg: "linear-gradient(155deg, #0a0618 0%, #ec4899 100%)",
       kicker: "TOP GENRE",
       headline: <>{recap.topGenre}</>,
-      sub: recap.genreBreakdown ? Object.entries(recap.genreBreakdown).sort((a,b) => b[1]-a[1]).slice(0,3).map(([g,n]) => `${g}: ${n}`).join(" · ") : "",
+      sub: (recap.genreBreakdown || []).slice(0, 3).map(({ genre, count }) => `${genre}: ${count}`).join(" · "),
     });
     if (recap.totalMin > 0) {
       const mi = recap.walkingMetersHi ? (recap.walkingMetersHi / 1609.34).toFixed(1) : null;
@@ -9695,7 +9733,7 @@ function WrappedStory({ recap, onClose }) {
         bg: "linear-gradient(155deg, #1a120d 0%, #22c55e 100%)",
         kicker: "TIME UNDER THE SKY",
         headline: <>{Math.round(recap.totalMin / 60 * 10) / 10}<span style={{ fontSize: "0.5em" }}> hours</span></>,
-        sub: mi ? `~${mi} miles walked between stages` : `${recap.setsCount} sets across ${recap.nights} nights`,
+        sub: mi ? `~${mi} miles walked between stages` : `${n(recap.setsCount, "set")} across ${n(recap.nights, "night")}`,
       });
     }
     if (recap.sunriseSetsCount > 0) c.push({
@@ -9744,7 +9782,7 @@ function WrappedStory({ recap, onClose }) {
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: "THAT'S A WRAP",
       headline: <>See you next year</>,
-      sub: `${recap.setsCount} sets · ${recap.stagesVisitedCount} stages · ${recap.momentsCount} memories`,
+      sub: [n(recap.setsCount, "set"), stages, recap.momentsCount > 0 ? (recap.momentsCount === 1 ? "1 memory" : `${recap.momentsCount} memories`) : ""].filter(Boolean).join(" · "),
       final: true,
     });
     return c;
@@ -9842,13 +9880,13 @@ function WrappedStory({ recap, onClose }) {
   );
 }
 
-function RecapCard({ accent = "var(--ink)", paper = "var(--paper)", children, mono, kicker }) {
+function RecapCard({ accent = "var(--ink)", paper = "var(--paper)", children, mono, kicker, half = false }) {
   // Field Mode: one flat surface for every recap block. The per-card paper
   // and accent colours (purple nights, neon washes) are ignored on purpose:
   // real media supplies colour, the card doesn't.
   return (
-    <div style={{
-      borderRadius: 14, padding: 20, marginBottom: 12,
+    <div className={half ? "vx-half" : undefined} style={{
+      borderRadius: 14, padding: half ? 16 : 20, marginBottom: 12,
       background: "var(--paper-2)", color: "var(--ink)",
       display: "flex", flexDirection: "column",
     }}>
@@ -9967,15 +10005,17 @@ async function _initRevenueCat() {
     const Purchases = _rcPlugin();
     await _withTimeout(Purchases.configure({ apiKey }), 12000, "RevenueCat configure");
     _rcInitialized = true;
-    try { _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null; } catch {}
-    const { customerInfo } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
-    _syncEntitlements(customerInfo);
+    // First, so a purchase that finishes late unlocks Plus even when one of the
+    // reads below times out.
     // CustomerInfoUpdateListener = (customerInfo: CustomerInfo) => void — the
     // listener receives CustomerInfo DIRECTLY. Destructuring `.customerInfo`
     // off it gave undefined, and _syncEntitlements(undefined) calls
     // _setPlusSub(false) — so every push update REVOKED Plus instead of
     // syncing it. Also identical in v9 and v13.
     Purchases.addCustomerInfoUpdateListener((info) => _syncEntitlements(info));
+    try { _rcAppUserId = (await _withTimeout(Purchases.getAppUserID(), 5000, "RevenueCat getAppUserID"))?.appUserID || null; } catch {}
+    const { customerInfo } = await _withTimeout(Purchases.getCustomerInfo(), 12000, "RevenueCat getCustomerInfo");
+    _syncEntitlements(customerInfo);
     if (typeof DEV !== "undefined") console.log("[plursky-iap] RevenueCat initialized");
   } catch (e) { console.warn("[plursky-iap] init failed:", _iapMsg(e)); }
 }
@@ -11522,6 +11562,237 @@ function HeroCards({ state }) {
   );
 }
 
+// Its own component because it has hooks and only shows from three moments on:
+// inline, the third moment arriving changed RecapScreen's hook count and crashed it.
+function _RecapVideoCard({ recap, CFG }) {
+  const [vidTemplate, setVidTemplate] = React.useState("highlight");
+  const [vidPlusOpen, setVidPlusOpen] = React.useState(false);
+  const [vidFormat, setVidFormat] = React.useState("story");
+  const [vidState, setVidState] = React.useState("idle");
+  const [trackQuery, setTrackQuery] = React.useState("");
+  const [trackResults, setTrackResults] = React.useState([]);
+  const [selectedTrack, setSelectedTrack] = React.useState(null);
+  const [previewAudio, setPreviewAudio] = React.useState(null);
+  const [searching, setSearching] = React.useState(false);
+
+  const searchTracks = async (q) => {
+    if (!q || q.length < 2) { setTrackResults([]); return; }
+    setSearching(true);
+    try {
+      const token = localStorage.getItem("spotify_token");
+      if (token) {
+        const res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, { headers: { Authorization: `Bearer ${token}` } });
+        if (res.ok) {
+          const d = await res.json();
+          setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
+        }
+      } else {
+        // No iTunes fallback: its previews may only promote store
+        // content next to a store badge (see _previewPlayable).
+        setTrackResults([]);
+      }
+    } catch {}
+    setSearching(false);
+  };
+
+  const togglePreview = (url) => {
+    if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
+    if (previewAudio?.src === url) return;
+    const a = new Audio(url);
+    a.play().catch(() => {});
+    setPreviewAudio(a);
+  };
+
+  return (
+    <RecapCard kicker="RECAP VIDEO" paper="#1a120d" accent="#fff">
+      <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, color: "var(--ink)", letterSpacing: -0.3 }}>
+        Turn your memories into a{" "}
+        <span style={{ fontStyle: "italic", color: "var(--signal-ink)" }}>video</span>.
+      </div>
+      <div style={{ display: "flex", gap: 6, marginTop: 12 }}>
+        {["highlight", "diary", "ditl"].map(t => {
+          const locked = t !== "highlight" && !_isPlusSub();
+          return (
+            <button key={t} onClick={() => locked ? setVidPlusOpen(true) : setVidTemplate(t)} className="mono" style={{
+              padding: "5px 10px", borderRadius: 999, cursor: "pointer", border: "none",
+              background: vidTemplate === t ? "var(--signal)" : "rgba(var(--ink-rgb),0.1)",
+              color: vidTemplate === t ? "var(--ink)" : locked ? "rgba(var(--ink-rgb),0.25)" : "rgba(var(--ink-rgb),0.5)",
+              fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
+              opacity: locked ? 0.6 : 1,
+            }}>{t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE"}{locked ? "" : ""}</button>
+          );
+        })}
+      </div>
+      {vidPlusOpen && <PlusSheet feature={typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles"} onClose={() => setVidPlusOpen(false)} />}
+      <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 8, letterSpacing: 1 }}>
+        {vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
+      </div>
+
+      {/* Export format — story-first, modeled on Riveo/Lapse export
+          pickers (ratio chips above the export CTA). 9:16 lands in
+          IG Stories / TikTok; 4:5 is the classic feed cut. */}
+      <div style={{ display: "flex", gap: 6, marginTop: 12, alignItems: "center" }}>
+        {[["story", "STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => (
+          <button key={f} onClick={() => setVidFormat(f)} className="mono" style={{
+            padding: "5px 10px", borderRadius: 999, cursor: "pointer",
+            border: vidFormat === f ? "1px solid var(--signal)" : "1px solid rgba(var(--ink-rgb),0.15)",
+            background: vidFormat === f ? "rgba(var(--signal-rgb),0.35)" : "transparent",
+            color: vidFormat === f ? "var(--ink)" : "rgba(var(--ink-rgb),0.5)",
+            fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
+          }}>{label}</button>
+        ))}
+        <span className="mono" style={{ fontSize: 8, color: "var(--text-3)", letterSpacing: 1 }}>
+          {vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED"}
+        </span>
+      </div>
+
+      {/* Track picker — Plus-only custom music */}
+      <div style={{ marginTop: 14 }}>
+        <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)", marginBottom: 6 }}>
+          {selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"}
+        </div>
+        {!_isPlusSub() && !selectedTrack ? (
+          // A button, not a note: a locked control must open the offer
+          // at the point of intent (#115), never dead-end.
+          <button data-plus-soundtrack onClick={() => setVidPlusOpen("custom soundtrack")} className="mono" style={{ display: "block", width: "100%", minHeight: 44, padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-2)", fontSize: 10, textAlign: "center", cursor: "pointer", fontFamily: "inherit" }}>
+            Pick your own soundtrack with Plursky+ ›
+          </button>
+        ) : selectedTrack ? (
+          <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 10px", borderRadius: 10, background: "rgba(var(--signal-rgb),0.2)" }}>
+            {selectedTrack.album?.images?.[0]?.url && (
+              <img src={selectedTrack.album.images[0].url} alt="" style={{ width: 32, height: 32, borderRadius: 6 }} />
+            )}
+            <div style={{ flex: 1, minWidth: 0 }}>
+              <div style={{ fontSize: 13, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{selectedTrack.name}</div>
+              <div className="mono" style={{ fontSize: 9, color: "var(--text-3)" }}>{selectedTrack.artists?.[0]?.name}</div>
+            </div>
+            <button onClick={() => { setSelectedTrack(null); if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); } }} aria-label="Remove song" className="mono" style={{
+              background: "none", border: "none", color: "var(--text-3)", cursor: "pointer", fontSize: 14, padding: "4px",
+            }}>×</button>
+          </div>
+        ) : !localStorage.getItem("spotify_token") ? (
+          // Song search runs on Spotify, which is no longer offered
+          // as a connection; say so rather than show a dead box.
+          <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)" }}>SONG SEARCH IS OFF FOR NOW</div>
+        ) : (
+          <>
+            <input
+              type="text" value={trackQuery}
+              onChange={e => { setTrackQuery(e.target.value); searchTracks(e.target.value); }}
+              placeholder="Search for a song…"
+              style={{
+                width: "100%", padding: "8px 12px", borderRadius: 10,
+                background: "rgba(var(--ink-rgb),0.08)", border: "1px solid rgba(var(--ink-rgb),0.1)",
+                color: "var(--ink)", fontFamily: "Geist Mono, monospace", fontSize: 10,
+                outline: "none",
+              }}
+            />
+            {trackResults.length > 0 && (
+              <div style={{ marginTop: 6, display: "flex", flexDirection: "column", gap: 4 }}>
+                {trackResults.map((tr, i) => (
+                  <button key={i} onClick={() => { setSelectedTrack(tr); setTrackResults([]); setTrackQuery(""); togglePreview(tr.preview_url); }} style={{
+                    display: "flex", alignItems: "center", gap: 8, padding: "6px 8px", borderRadius: 8,
+                    background: "rgba(var(--ink-rgb),0.05)", border: "none", cursor: "pointer", textAlign: "left", width: "100%",
+                  }}>
+                    {tr.album?.images?.[0]?.url && <img src={tr.album.images[0].url} alt="" style={{ width: 28, height: 28, borderRadius: 4 }} />}
+                    <div style={{ flex: 1, minWidth: 0 }}>
+                      <div style={{ fontSize: 12, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{tr.name}</div>
+                      <div className="mono" style={{ fontSize: 8, color: "var(--text-3)" }}>{tr.artists?.[0]?.name}</div>
+                    </div>
+                    <div className="mono" style={{ fontSize: 8, color: "var(--signal-ink)" }}>▶</div>
+                  </button>
+                ))}
+              </div>
+            )}
+            {searching && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>Searching…</div>}
+          </>
+        )}
+      </div>
+
+      <button
+        disabled={vidState === "rendering"}
+        onClick={async () => {
+          if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
+          setVidState("rendering");
+          const all = [];
+          try {
+            const raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
+            for (const n of Object.keys(raw)) for (const m of (raw[n] || [])) all.push(m);
+          } catch {}
+          let audioUrl = selectedTrack?.preview_url || null;
+          // #8: prefer a song you ACTUALLY heard (Shazam-confirmed in
+          // your moments) as the recap soundtrack — your real festival
+          // audio over a generic top track.
+          if (!audioUrl) {
+            try {
+              const mine = (window._collectMomentSongs?.() || [])[0];
+              if (mine) { const r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim()); audioUrl = r?.url; }
+            } catch {}
+          }
+          if (!audioUrl && recap.topByPop?.name) {
+            try { const r = await fetchPreviewUrl(recap.topByPop.name); audioUrl = r?.url; } catch {}
+          }
+          await window._shareRecapVideo?.({
+            moments: all, audioUrl, template: vidTemplate, format: vidFormat, recap,
+            title: "My Weekend",
+            subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
+            accent: "#6D28D9",
+          });
+          setVidState("idle");
+        }}
+        className="mono"
+        style={{
+          width: "100%", marginTop: 14, padding: "13px",
+          background: vidState === "rendering" ? "rgba(var(--signal-rgb),0.4)" : "linear-gradient(135deg, var(--signal), var(--signal))",
+          color: "var(--ink)", border: "none", borderRadius: 12, cursor: vidState === "rendering" ? "wait" : "pointer",
+          fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
+        }}>{vidState === "rendering" ? "RENDERING…" : "CREATE RECAP VIDEO"}</button>
+    </RecapCard>
+  );
+}
+
+// Recap before anything is in it. Once saved sets have played it asks which of
+// them you saw, right here, so a recap needs no photos at all.
+function RecapStart({ state, setState, onDone }) {
+  const nights = caughtSetsAsk(state.saved);
+  const [count, setCount] = React.useState(() => getAttendedCount());
+  React.useEffect(() => {
+    const refresh = () => setCount(getAttendedCount());
+    window.addEventListener("plursky-attended-change", refresh);
+    return () => window.removeEventListener("plursky-attended-change", refresh);
+  }, []);
+  if (!nights.length) {
+    return (
+      <div style={{ padding: "40px 0 24px", textAlign: "center" }}>
+        <h2 className="duo-headline" style={{ margin: "0 0 8px" }}>Nothing to recap yet</h2>
+        <p className="duo-body-s duo-ink2" style={{ margin: 0 }}>
+          Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in.
+        </p>
+        <div style={{ maxWidth: 320, margin: "20px auto 0" }}>
+          <FieldButton data-recap-lineup onClick={() => setState(s => ({ ...s, tab: "lineup", artist: null, _navStack: [] }))}>Open the lineup</FieldButton>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div data-recap-start style={{ padding: "12px 0 24px" }}>
+      <h2 className="duo-headline" style={{ margin: "0 0 4px" }}>Which sets did you see?</h2>
+      <p className="duo-body-s duo-ink2" style={{ margin: 0 }}>Tap each one. No photos needed.</p>
+      {nights.map(d => (
+        <section key={d.n} style={{ marginTop: 16 }}>
+          <h3 className="duo-body-s" style={{ margin: 0, fontWeight: 650 }}>{FESTIVAL_CONFIG.dayDates?.[d.n]?.name || `Day ${d.n}`}</h3>
+          <AttendanceReview night={d.n} savedNightArtists={d.sets} />
+        </section>
+      ))}
+      {count > 0 && (
+        <div style={{ marginTop: 16 }}>
+          <FieldButton data-recap-see onClick={onDone}>See my recap</FieldButton>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function RecapScreen({ state, setState }) {
   const recap = React.useMemo(() => _computeRecap(state), [state]);
   // v226 (#6): cross-festival annual aggregate — null-safe so a recap
@@ -11551,6 +11822,8 @@ function RecapScreen({ state, setState }) {
   // v148: async-load the hero photo blob from IndexedDB so we can paint it
   // as the hero card background. Falls back to the gradient when no photo.
   const heroPhotoUrl = useMomentPhoto(recap.heroPhotoMoment?.photoId);
+  // No photo of their own yet: the festival's picture, under a heavier shade.
+  const heroArt = festivalPhotoFor(String(CFG.id || "").replace(/-\d{4}$/, ""), +String(CFG.id || "").slice(-4) || null)?.src || null;
 
   // v148: crew highlights — pull last 100 crew_messages for the user's
   // current crew code (if any) and derive simple stats. One round-trip,
@@ -11581,13 +11854,17 @@ function RecapScreen({ state, setState }) {
     return () => { cancelled = true; };
   }, []);
 
+  // Acts with a reviewed photo get a tile, the rest a name.
+  const headFaces = (recap.headlinerNames || []).filter(n => getPermanentArtistImage(n));
+  const headRest = (recap.headlinerNames || []).filter(n => !headFaces.includes(n));
+
   // Empty-state guard — nothing to recap (for the current festival).
   // Still show past festival archives if any exist.
   if (recap.setsCount === 0 && recap.momentsCount === 0) {
     const archive = (typeof _readArchive === "function") ? _readArchive() : {};
     const archived = Object.values(archive).filter(f => f.id !== CFG.id);
     return (
-      <Screen bg="var(--paper)">
+      <ScreenFrame bg="var(--paper)">
         <div style={{ padding: "8px 20px", display: "flex", alignItems: "center", gap: 10 }}>
           <button onClick={back} aria-label="Back" style={{
             background: "transparent", border: "none", padding: 0, cursor: "pointer",
@@ -11597,25 +11874,20 @@ function RecapScreen({ state, setState }) {
           <TopBar title="Recap" sub={CFG.shortName?.toUpperCase()} tight />
         </div>
         <ScrollBody style={{ padding: "10px 20px 94px" }}>
-          <div style={{ padding: "40px 0 24px", textAlign: "center" }}>
-            <div className="serif" style={{ fontSize: 24, color: "var(--muted)", fontStyle: "italic", marginBottom: 8 }}>
-              Nothing to recap yet
-            </div>
-            <div className="mono" style={{ fontSize: 10, letterSpacing: 1.2, color: "var(--muted)" }}>
-              MARK SETS YOU CAUGHT IN MEMORIES — TODAY'S WEEKEND RECAP WILL FILL IN
-            </div>
-          </div>
+          {/* A fresh state object recomputes the recap. Only the button does it:
+              ticking one set must not swap the list away mid-way. */}
+          <RecapStart state={state} setState={setState} onDone={() => { _archiveRecap(CFG.id, _computeRecap(state)); setState(s => ({ ...s })); }} />
           {/* #6 (v226): a past-festival user with an empty current festival
               still gets their year recap above the archive list */}
           <FestivalYearCard yearData={yearData} />
           {archived.length > 0 && <FestivalArchiveList archive={archived} />}
         </ScrollBody>
-      </Screen>
+      </ScreenFrame>
     );
   }
 
   return (
-    <Screen bg="var(--paper-2)">
+    <ScreenFrame bg="var(--paper)">
       <div style={{ padding: "8px 20px", display: "flex", alignItems: "center", gap: 10, background: "var(--paper)" }}>
         <button onClick={back} aria-label="Back" style={{
           background: "transparent", border: "none", padding: 0, cursor: "pointer",
@@ -11630,6 +11902,8 @@ function RecapScreen({ state, setState }) {
           borderRadius: 22, padding: "26px 22px", marginBottom: 14,
           background: heroPhotoUrl
             ? `linear-gradient(155deg, rgba(var(--shade-rgb),0.72) 0%, rgba(var(--shade-rgb),0.45) 55%, rgba(var(--signal-rgb),0.35) 130%), url(${heroPhotoUrl}) center/cover`
+            : heroArt
+            ? `linear-gradient(180deg, rgba(10,10,10,0.5) 0%, rgba(10,10,10,0.72) 45%, rgba(10,10,10,0.88) 100%), url(${heroArt}) center/cover var(--media-ground)`
             : "linear-gradient(155deg, var(--media-ground) 0%, var(--media-ground) 55%, rgba(var(--signal-rgb),0.5) 130%)",
           // A media card in both modes, photo or not: dark ground, and every
           // word on it in media ink. Theme ink (--ink, --text-2) follows the
@@ -11662,10 +11936,13 @@ function RecapScreen({ state, setState }) {
               <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{recap.setsCount}</div>
               <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>SETS CAUGHT</div>
             </div>
-            <div>
-              <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{_fmtHrsMin(recap.totalMin)}</div>
-              <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>ON DANCEFLOORS</div>
-            </div>
+            {/* No published set times, no hours to add up. */}
+            {recap.totalMin > 0 && (
+              <div>
+                <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{_fmtHrsMin(recap.totalMin)}</div>
+                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>ON DANCEFLOORS</div>
+              </div>
+            )}
             <div>
               <div className="serif" style={{ fontSize: 36, lineHeight: 1 }}>{recap.nights}</div>
               <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, fontWeight: 700, color: "var(--media-ink-2)", marginTop: 3 }}>NIGHTS</div>
@@ -11758,10 +12035,11 @@ function RecapScreen({ state, setState }) {
           );
         })()}
 
+        <div className="vx-pairs">
         {/* TOP STAGE */}
         {recap.topStage && (
-          <RecapCard kicker="YOUR HEADQUARTERS">
-            <div className="serif" style={{ fontSize: 32, lineHeight: 1, letterSpacing: -0.4, marginBottom: 8 }}>
+          <RecapCard half kicker="YOUR HEADQUARTERS">
+            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.4, marginBottom: 8 }}>
               You lived at <span style={{ fontStyle: "italic", color: "var(--signal-ink)" }}>{recap.topStage.name}</span>
             </div>
             <div className="mono" style={{ fontSize: 10, letterSpacing: 1, color: "var(--muted)", marginTop: 6, fontWeight: 600 }}>
@@ -11772,8 +12050,8 @@ function RecapScreen({ state, setState }) {
 
         {/* BUSIEST NIGHT */}
         {recap.busiestNightCount > 0 && (
-          <RecapCard kicker="BUSIEST NIGHT">
-            <div className="serif" style={{ fontSize: 32, lineHeight: 1.0, letterSpacing: -0.4 }}>
+          <RecapCard half kicker="BUSIEST NIGHT">
+            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.4 }}>
               <span style={{ fontStyle: "italic", color: "var(--ember-ink)" }}>{recap.busiestNightLabel}</span> was your peak —
               {" "}{recap.busiestNightCount} {recap.busiestNightCount === 1 ? "set" : "sets"} in one night.
             </div>
@@ -11782,8 +12060,8 @@ function RecapScreen({ state, setState }) {
 
         {/* TOP GENRE */}
         {recap.topGenre && (
-          <RecapCard kicker="THE SOUND OF YOUR WEEKEND" paper="var(--paper)">
-            <div className="serif" style={{ fontSize: 28, lineHeight: 1.0, letterSpacing: -0.4 }}>
+          <RecapCard half kicker="THE SOUND OF YOUR WEEKEND" paper="var(--paper)">
+            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.4 }}>
               You went deep on{" "}
               <span style={{ fontStyle: "italic", color: "var(--horizon)" }}>{recap.topGenre}</span>.
             </div>
@@ -11793,21 +12071,23 @@ function RecapScreen({ state, setState }) {
         {/* FIRST + LAST */}
         {recap.firstSet && recap.lastSet && (
           <RecapCard kicker="BOOKENDS">
-            <div className="serif" style={{ fontSize: 22, lineHeight: 1.15, marginBottom: 14 }}>
-              You opened with <span style={{ color: "var(--ember-ink)" }}>{recap.firstSet.name}</span>
-              <span style={{ color: "var(--muted)", fontSize: 16 }}> · {fmt12(recap.firstSet.start)}</span>
+            <div className="serif" style={{ fontSize: 20, lineHeight: 1.15, marginBottom: 14, display: "flex", alignItems: "center", gap: 14 }}>
+              <DuoAvatar name={recap.firstSet.name} size={60} />
+              <span style={{ minWidth: 0 }}>You opened with <span style={{ color: "var(--ember-ink)" }}>{recap.firstSet.name}</span>
+              <span style={{ color: "var(--muted)", fontSize: 16 }}> · {fmt12(recap.firstSet.start)}</span></span>
             </div>
-            <div className="serif" style={{ fontSize: 22, lineHeight: 1.15 }}>
-              and closed with <span style={{ color: "var(--ember-ink)" }}>{recap.lastSet.name}</span>
-              <span style={{ color: "var(--muted)", fontSize: 16 }}> · {fmt12(recap.lastSet.start)}</span>
+            <div className="serif" style={{ fontSize: 20, lineHeight: 1.15, display: "flex", alignItems: "center", gap: 14 }}>
+              <DuoAvatar name={recap.lastSet.name} size={60} />
+              <span style={{ minWidth: 0 }}>and closed with <span style={{ color: "var(--ember-ink)" }}>{recap.lastSet.name}</span>
+              <span style={{ color: "var(--muted)", fontSize: 16 }}> · {fmt12(recap.lastSet.start)}</span></span>
             </div>
           </RecapCard>
         )}
 
         {/* SUNRISE */}
         {recap.sunriseSetsCount > 0 && (
-          <RecapCard kicker="STAYED UP">
-            <div className="serif" style={{ fontSize: 32, lineHeight: 1.0, letterSpacing: -0.4 }}>
+          <RecapCard half kicker="STAYED UP">
+            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.4 }}>
               {recap.sunriseSetsCount === 1 ? "One sunrise set" : `${recap.sunriseSetsCount} sunrise sets`}.{" "}
               <span style={{ color: "var(--flare)", fontStyle: "italic" }}>Respect.</span>
             </div>
@@ -11816,13 +12096,13 @@ function RecapScreen({ state, setState }) {
 
         {/* HIDDEN GEM */}
         {recap.hiddenGem && (
-          <RecapCard kicker="HIDDEN GEM" paper="var(--paper)">
-            <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, letterSpacing: -0.3 }}>
+          <RecapCard half kicker="HIDDEN GEM" paper="var(--paper)">
+            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.3 }}>
               Most under-the-radar artist you saw:{" "}
               <span style={{ fontStyle: "italic", color: "var(--horizon)" }}>{recap.hiddenGem.name}</span>.
             </div>
             <div className="mono" style={{ fontSize: 10, letterSpacing: 1, color: "var(--muted)", marginTop: 10, fontWeight: 600 }}>
-              SPOTIFY POPULARITY {recap.hiddenGem._pop} / 100 · TASTE 🤌
+              SPOTIFY POPULARITY {recap.hiddenGem._pop} / 100
             </div>
           </RecapCard>
         )}
@@ -11849,8 +12129,8 @@ function RecapScreen({ state, setState }) {
 
         {/* WALKING DISTANCE */}
         {recap.walkingMinutesHi > 0 && (
-          <RecapCard kicker="DISTANCE COVERED">
-            <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, letterSpacing: -0.3 }}>
+          <RecapCard half kicker="DISTANCE COVERED">
+            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.3 }}>
               You walked roughly{" "}
               <span style={{ fontStyle: "italic", color: "var(--horizon)" }}>
                 {recap.walkingMetersHi >= 1000
@@ -11864,6 +12144,8 @@ function RecapScreen({ state, setState }) {
             </div>
           </RecapCard>
         )}
+
+        </div>
 
         {/* B2B SETS */}
         {recap.b2bCount > 0 && (
@@ -11880,8 +12162,13 @@ function RecapScreen({ state, setState }) {
         {/* HEADLINERS */}
         {recap.headlinersCaught > 0 && (
           <RecapCard kicker={`HEADLINERS CAUGHT · ${recap.headlinersCaught}`}>
+            {headFaces.length > 0 && (
+              <div className="vx-grid3" data-recap-headliners style={{ marginBottom: headRest.length ? 12 : 0 }}>
+                {headFaces.map(n => <VxFaceTile key={n} name={n} onClick={() => { const a = ARTISTS.find(x => x.name === n); if (a) setState(s => ({ ...s, artist: a.id })); }} />)}
+              </div>
+            )}
             <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginTop: 4 }}>
-              {recap.headlinerNames.map(n => (
+              {headRest.map(n => (
                 <span key={n} className="mono" style={{
                   padding: "6px 11px", borderRadius: 999,
                   background: "var(--ink)", color: "var(--paper)",
@@ -11928,7 +12215,7 @@ function RecapScreen({ state, setState }) {
                   background: "var(--ember)", color: "var(--on-ember)", border: "none",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
                   cursor: "pointer",
-                }}>📸 SHARE WEEKEND</button>
+                }}>SHARE WEEKEND</button>
               <button
                 onClick={async () => {
                   const all = [];
@@ -11945,198 +12232,13 @@ function RecapScreen({ state, setState }) {
                   background: "var(--signal)", color: "var(--on-signal)", border: "none",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
                   cursor: "pointer",
-                }}>🎬 GIF</button>
+                }}>GIF</button>
             </div>
           </RecapCard>
         )}
 
         {/* RECAP VIDEO */}
-        {recap.momentsCount >= 3 && (() => {
-          const [vidTemplate, setVidTemplate] = React.useState("highlight");
-          const [vidPlusOpen, setVidPlusOpen] = React.useState(false);
-          const [vidFormat, setVidFormat] = React.useState("story");
-          const [vidState, setVidState] = React.useState("idle");
-          const [trackQuery, setTrackQuery] = React.useState("");
-          const [trackResults, setTrackResults] = React.useState([]);
-          const [selectedTrack, setSelectedTrack] = React.useState(null);
-          const [previewAudio, setPreviewAudio] = React.useState(null);
-          const [searching, setSearching] = React.useState(false);
-
-          const searchTracks = async (q) => {
-            if (!q || q.length < 2) { setTrackResults([]); return; }
-            setSearching(true);
-            try {
-              const token = localStorage.getItem("spotify_token");
-              if (token) {
-                const res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, { headers: { Authorization: `Bearer ${token}` } });
-                if (res.ok) {
-                  const d = await res.json();
-                  setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
-                }
-              } else {
-                // No iTunes fallback: its previews may only promote store
-                // content next to a store badge (see _previewPlayable).
-                setTrackResults([]);
-              }
-            } catch {}
-            setSearching(false);
-          };
-
-          const togglePreview = (url) => {
-            if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
-            if (previewAudio?.src === url) return;
-            const a = new Audio(url);
-            a.play().catch(() => {});
-            setPreviewAudio(a);
-          };
-
-          return (
-            <RecapCard kicker="RECAP VIDEO" paper="#1a120d" accent="#fff">
-              <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, color: "var(--ink)", letterSpacing: -0.3 }}>
-                Turn your memories into a{" "}
-                <span style={{ fontStyle: "italic", color: "var(--signal-ink)" }}>video</span>.
-              </div>
-              <div style={{ display: "flex", gap: 6, marginTop: 12 }}>
-                {["highlight", "diary", "ditl"].map(t => {
-                  const locked = t !== "highlight" && !_isPlusSub();
-                  return (
-                    <button key={t} onClick={() => locked ? setVidPlusOpen(true) : setVidTemplate(t)} className="mono" style={{
-                      padding: "5px 10px", borderRadius: 999, cursor: "pointer", border: "none",
-                      background: vidTemplate === t ? "var(--signal)" : "rgba(var(--ink-rgb),0.1)",
-                      color: vidTemplate === t ? "var(--ink)" : locked ? "rgba(var(--ink-rgb),0.25)" : "rgba(var(--ink-rgb),0.5)",
-                      fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-                      opacity: locked ? 0.6 : 1,
-                    }}>{t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE"}{locked ? "" : ""}</button>
-                  );
-                })}
-              </div>
-              {vidPlusOpen && <PlusSheet feature={typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles"} onClose={() => setVidPlusOpen(false)} />}
-              <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 8, letterSpacing: 1 }}>
-                {vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
-              </div>
-
-              {/* Export format — story-first, modeled on Riveo/Lapse export
-                  pickers (ratio chips above the export CTA). 9:16 lands in
-                  IG Stories / TikTok; 4:5 is the classic feed cut. */}
-              <div style={{ display: "flex", gap: 6, marginTop: 12, alignItems: "center" }}>
-                {[["story", "📱 STORY 9:16"], ["feed", "FEED 4:5"]].map(([f, label]) => (
-                  <button key={f} onClick={() => setVidFormat(f)} className="mono" style={{
-                    padding: "5px 10px", borderRadius: 999, cursor: "pointer",
-                    border: vidFormat === f ? "1px solid var(--signal)" : "1px solid rgba(var(--ink-rgb),0.15)",
-                    background: vidFormat === f ? "rgba(var(--signal-rgb),0.35)" : "transparent",
-                    color: vidFormat === f ? "var(--ink)" : "rgba(var(--ink-rgb),0.5)",
-                    fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
-                  }}>{label}</button>
-                ))}
-                <span className="mono" style={{ fontSize: 8, color: "var(--text-3)", letterSpacing: 1 }}>
-                  {vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED"}
-                </span>
-              </div>
-
-              {/* Track picker — Plus-only custom music */}
-              <div style={{ marginTop: 14 }}>
-                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)", marginBottom: 6 }}>
-                  🎵 {selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"}
-                </div>
-                {!_isPlusSub() && !selectedTrack ? (
-                  // A button, not a note: a locked control must open the offer
-                  // at the point of intent (#115), never dead-end.
-                  <button data-plus-soundtrack onClick={() => setVidPlusOpen("custom soundtrack")} className="mono" style={{ display: "block", width: "100%", minHeight: 44, padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-2)", fontSize: 10, textAlign: "center", cursor: "pointer", fontFamily: "inherit" }}>
-                    Pick your own soundtrack with Plursky+ ›
-                  </button>
-                ) : selectedTrack ? (
-                  <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 10px", borderRadius: 10, background: "rgba(var(--signal-rgb),0.2)" }}>
-                    {selectedTrack.album?.images?.[0]?.url && (
-                      <img src={selectedTrack.album.images[0].url} alt="" style={{ width: 32, height: 32, borderRadius: 6 }} />
-                    )}
-                    <div style={{ flex: 1, minWidth: 0 }}>
-                      <div style={{ fontSize: 13, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{selectedTrack.name}</div>
-                      <div className="mono" style={{ fontSize: 9, color: "var(--text-3)" }}>{selectedTrack.artists?.[0]?.name}</div>
-                    </div>
-                    <button onClick={() => { setSelectedTrack(null); if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); } }} aria-label="Remove song" className="mono" style={{
-                      background: "none", border: "none", color: "var(--text-3)", cursor: "pointer", fontSize: 14, padding: "4px",
-                    }}>×</button>
-                  </div>
-                ) : !localStorage.getItem("spotify_token") ? (
-                  // Song search runs on Spotify, which is no longer offered
-                  // as a connection; say so rather than show a dead box.
-                  <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)" }}>SONG SEARCH IS OFF FOR NOW</div>
-                ) : (
-                  <>
-                    <input
-                      type="text" value={trackQuery}
-                      onChange={e => { setTrackQuery(e.target.value); searchTracks(e.target.value); }}
-                      placeholder="Search for a song…"
-                      style={{
-                        width: "100%", padding: "8px 12px", borderRadius: 10,
-                        background: "rgba(var(--ink-rgb),0.08)", border: "1px solid rgba(var(--ink-rgb),0.1)",
-                        color: "var(--ink)", fontFamily: "Geist Mono, monospace", fontSize: 10,
-                        outline: "none",
-                      }}
-                    />
-                    {trackResults.length > 0 && (
-                      <div style={{ marginTop: 6, display: "flex", flexDirection: "column", gap: 4 }}>
-                        {trackResults.map((tr, i) => (
-                          <button key={i} onClick={() => { setSelectedTrack(tr); setTrackResults([]); setTrackQuery(""); togglePreview(tr.preview_url); }} style={{
-                            display: "flex", alignItems: "center", gap: 8, padding: "6px 8px", borderRadius: 8,
-                            background: "rgba(var(--ink-rgb),0.05)", border: "none", cursor: "pointer", textAlign: "left", width: "100%",
-                          }}>
-                            {tr.album?.images?.[0]?.url && <img src={tr.album.images[0].url} alt="" style={{ width: 28, height: 28, borderRadius: 4 }} />}
-                            <div style={{ flex: 1, minWidth: 0 }}>
-                              <div style={{ fontSize: 12, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{tr.name}</div>
-                              <div className="mono" style={{ fontSize: 8, color: "var(--text-3)" }}>{tr.artists?.[0]?.name}</div>
-                            </div>
-                            <div className="mono" style={{ fontSize: 8, color: "var(--signal-ink)" }}>▶</div>
-                          </button>
-                        ))}
-                      </div>
-                    )}
-                    {searching && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>Searching…</div>}
-                  </>
-                )}
-              </div>
-
-              <button
-                disabled={vidState === "rendering"}
-                onClick={async () => {
-                  if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
-                  setVidState("rendering");
-                  const all = [];
-                  try {
-                    const raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
-                    for (const n of Object.keys(raw)) for (const m of (raw[n] || [])) all.push(m);
-                  } catch {}
-                  let audioUrl = selectedTrack?.preview_url || null;
-                  // #8: prefer a song you ACTUALLY heard (Shazam-confirmed in
-                  // your moments) as the recap soundtrack — your real festival
-                  // audio over a generic top track.
-                  if (!audioUrl) {
-                    try {
-                      const mine = (window._collectMomentSongs?.() || [])[0];
-                      if (mine) { const r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim()); audioUrl = r?.url; }
-                    } catch {}
-                  }
-                  if (!audioUrl && recap.topByPop?.name) {
-                    try { const r = await fetchPreviewUrl(recap.topByPop.name); audioUrl = r?.url; } catch {}
-                  }
-                  await window._shareRecapVideo?.({
-                    moments: all, audioUrl, template: vidTemplate, format: vidFormat, recap,
-                    title: "My Weekend",
-                    subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
-                    accent: "#6D28D9",
-                  });
-                  setVidState("idle");
-                }}
-                className="mono"
-                style={{
-                  width: "100%", marginTop: 14, padding: "13px",
-                  background: vidState === "rendering" ? "rgba(var(--signal-rgb),0.4)" : "linear-gradient(135deg, var(--signal), var(--signal))",
-                  color: "var(--ink)", border: "none", borderRadius: 12, cursor: vidState === "rendering" ? "wait" : "pointer",
-                  fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-                }}>{vidState === "rendering" ? "⏳ RENDERING…" : "🎬 CREATE RECAP VIDEO"}</button>
-            </RecapCard>
-          );
-        })()}
+        {recap.momentsCount >= 3 && <_RecapVideoCard recap={recap} CFG={CFG} />}
 
         {/* S2: GENRE BREAKDOWN */}
         {recap.genreBreakdown?.length > 0 && (
@@ -12174,7 +12276,7 @@ function RecapScreen({ state, setState }) {
               <div style={{ position: "relative", width: 80, height: 80, flexShrink: 0 }}>
                 <svg width="80" height="80" viewBox="0 0 80 80">
                   <circle cx="40" cy="40" r="34" fill="none" stroke="var(--line)" strokeWidth="6" />
-                  <circle cx="40" cy="40" r="34" fill="none" stroke={recap.vibeScore >= 70 ? "#e85d2e" : recap.vibeScore >= 40 ? "#6D28D9" : "#2d7a55"} strokeWidth="6"
+                  <circle cx="40" cy="40" r="34" fill="none" stroke={recap.vibeScore >= 70 ? "var(--ember)" : recap.vibeScore >= 40 ? "var(--signal)" : "var(--success)"} strokeWidth="6"
                     strokeDasharray={`${recap.vibeScore * 2.136} 213.6`} strokeLinecap="round"
                     transform="rotate(-90 40 40)" />
                 </svg>
@@ -12316,12 +12418,12 @@ function RecapScreen({ state, setState }) {
               }} className="mono" style={{
                 padding: "12px", background: "var(--signal)", color: "var(--on-signal)",
                 border: "none", borderRadius: 10, cursor: "pointer", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-              }}>🧬 FESTIVAL DNA — YOUR UNIQUE COLOR BARCODE</button>
+              }}>FESTIVAL DNA — YOUR UNIQUE COLOR BARCODE</button>
               <button onClick={() => window._shareFestivalPassport?.(state)} className="mono" style={{
                 padding: "12px", background: "rgba(var(--ink-rgb),0.08)", color: "var(--ink)",
                 border: "1px solid rgba(var(--ink-rgb),0.15)", borderRadius: 10, cursor: "pointer",
                 fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-              }}>🛂 FESTIVAL PASSPORT — STAGE STAMPS</button>
+              }}>FESTIVAL PASSPORT — STAGE STAMPS</button>
               <button onClick={async () => {
                 const all = []; try { const raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"); for (const n of Object.keys(raw)) for (const m of (raw[n] || [])) all.push(m); } catch {}
                 await window._shareFilmStrip?.(all);
@@ -12329,7 +12431,7 @@ function RecapScreen({ state, setState }) {
                 padding: "12px", background: "rgba(var(--ink-rgb),0.08)", color: "var(--ink)",
                 border: "1px solid rgba(var(--ink-rgb),0.15)", borderRadius: 10, cursor: "pointer",
                 fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
-              }}>🎞️ FILM STRIP — RETRO PHOTO REEL</button>
+              }}>FILM STRIP — RETRO PHOTO REEL</button>
             </div>
             {!_isPlusSub() && (
               <button data-plus-extras onClick={() => setExtrasPlusOpen(true)} className="mono" style={{
@@ -12499,9 +12601,10 @@ function RecapScreen({ state, setState }) {
             PLURSKY · {CFG.year || ""}
           </div>
         </RecapCard>
+        <PhotoCreditLink />
       </ScrollBody>
       {wrappedOpen && <WrappedStory recap={recap} onClose={() => setWrappedOpen(false)} />}
-    </Screen>
+    </ScreenFrame>
   );
 }
 

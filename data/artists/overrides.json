@@ -699,8 +699,8 @@
      ]
     }
    ],
-   "why": "The parenthetical names the people behind the billed name: the billed name is a project with them as parents, and it never counts as either person billed alone.",
-   "source": "https://decadencearizona.com/lineup"
+   "why": "The parenthetical names the people behind the billed name: the billed name is a project with them as parents, and it never counts as either person billed alone. The organizer's lineup page prints the names; its schedule bills the same set as Wankdat.",
+   "source": "https://decadencearizona.com/schedule"
   },
   {
    "printed": "Leveltronics (Subtronics B2B Level Up)",
@@ -1315,7 +1315,8 @@
    "why": "The billed name is the act's own name and contains \"with\" (Mark With a K): one performer, nobody is added.",
    "source": [
     "https://www.tomorrowland.com/",
-    "https://www.defqon1.nl/nl/timetable/"
+    "https://www.defqon1.nl/nl/timetable/",
+    "https://www.defqon1.nl/en/timetable/"
    ]
   },
   {
@@ -7575,6 +7576,67 @@
    ],
    "why": "The printing names the project and the artist behind it (\"A presents C\"). Chris Stassy is Chris Stussy's name since August 2026 (https://www.awakenings.com/en/artists/chris-stussy/248/), so the project hangs on that one artist.",
    "source": "https://www.coachella.com/lineup"
+  },
+  {
+   "printed": "Smash The House Take Over: Bassjackers",
+   "performers": [
+    {
+     "name": "Bassjackers",
+     "role": "performer"
+    }
+   ],
+   "why": "\"Smash The House Take Over:\" names the label hosting the stage (Dimitri Vegas & Like Mike's Smash The House), not an act: the set counts on Bassjackers.",
+   "source": "https://brasil.tomorrowland.com/en/line-up/"
+  },
+  {
+   "printed": "Smash The House Take Over: Dimitri Vegas b2b Lilly Palmer",
+   "performers": [
+    {
+     "name": "Dimitri Vegas",
+     "role": "b2b"
+    },
+    {
+     "name": "Lilly Palmer",
+     "role": "b2b"
+    }
+   ],
+   "why": "\"Smash The House Take Over:\" names the label hosting the stage, not an act: a b2b of Dimitri Vegas and Lilly Palmer.",
+   "source": "https://brasil.tomorrowland.com/en/line-up/"
+  },
+  {
+   "printed": "TINI",
+   "performers": [
+    {
+     "name": "Tini Stoessel",
+     "role": "performer"
+    }
+   ],
+   "why": "On Lollapalooza Argentina's poster TINI is Martina \"Tini\" Stoessel, the Argentine pop singer billed among the day's headliners, not the German techno DJ the registry keys as tini (tINI, Tini). Her own key, under the name she was billed by before she shortened it, keeps the two careers apart (a display name of TINI would fold into tINI's).",
+   "source": "https://www.lollapaloozaar.com/lineup"
+  },
+  {
+   "printed": "TINLICKER (DJ)",
+   "performers": [
+    {
+     "name": "Tinlicker",
+     "role": "performer"
+    }
+   ],
+   "setTag": "DJ",
+   "why": "\"(DJ)\" is the set tag: Tinlicker's DJ set rather than the live show.",
+   "source": "https://veldmusicfestival.com/"
+  },
+  {
+   "printed": "deadmau5 (retro5pective)",
+   "performers": [
+    {
+     "name": "deadmau5",
+     "role": "performer"
+    }
+   ],
+   "setTag": "retro5pective",
+   "why": "\"retro5pective\" names the show the act plays, not a person: it is the set tag, and the billing counts on deadmau5 (the Sian (Techno Classics) rule).",
+   "source": "https://veldmusicfestival.com/"
   }
  ],
  "pending": [
@@ -10471,19 +10533,11 @@
    "why": "Left as printed, one act: who is behind the \"+\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
   },
   {
-   "printed": "Ø [Phase] X Matrixxman",
-   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
-  },
-  {
    "printed": "SHDW X Obscure Shape",
    "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
   },
   {
    "printed": "Perc (live) X Ansome Hybrid (live)",
-   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
-  },
-  {
-   "printed": "Darling X Tracey",
    "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
   },
   {
@@ -11311,10 +11365,6 @@
    "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
   },
   {
-   "printed": "Candyboii x Solomon",
-   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
-  },
-  {
    "printed": "Deliric x Silent strike with Muse Orchestra",
    "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
   },
@@ -11429,6 +11479,422 @@
   {
    "printed": "Footnores Dance Co-Basic TS (Soulwaves)",
    "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+  },
+  {
+   "printed": "Zaturno feat. MC Piri",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "DIEGO (US)",
+   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere, so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+  },
+  {
+   "printed": "Team Westside (The Darkraver, The Viper, Luna & Nosferatu)",
+   "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "D-Attack (DJ Contest Winner)",
+   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+  },
+  {
+   "printed": "Chips X Ahoy, Hype Turner",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "RANJ X CLIFR",
+   "why": "Lollapalooza India 2027's official poster prints RANJ X CLIFR as one billing: left as printed, one act. Whether it is two acts (Ranj and Clifr) is not sourced."
+  },
+  {
+   "key": "jt",
+   "why": "Short name: Primavera Sound 2027 prints JT, and Portola 2026 bills a JT too. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+  },
+  {
+   "printed": "S.A.S.S (Saoirse, Moxie, Peach, Shanti Celeste)",
+   "why": "Primavera Sound 2027 prints the collective with its four members in brackets: left as printed, one act. Splitting credit to each DJ needs a ruling."
+  },
+  {
+   "printed": "Ernie Watts with New Stories",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "The 44’s with Kid Ramos",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "DUB FX feat. WOODNOTE",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Gus + Scout",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Evan Flory Barnes + Infinity Upright!",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "MARKO GLASS X BVCOVIA",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "DELIRIC x SILENT STRIKE",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "KAMIL x MC SHUTHY",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "!!! (Chk Chk Chk)",
+   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+  },
+  {
+   "key": "dom",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "aer",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "tie",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "printed": "LL Cool J with DJ Z-Trip",
+   "why": "BottleRock 2014's set times are press-read, so the first-party ruling for the same pair does not apply to this printing; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "Deliric X Silent Strike",
+   "why": "Untold 2018 prints the pair as one billing. Whether it is one project or two acts sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Pink Noise (Fernanda Martins & Candy Cox)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "God's Army (Frank Kvitta & Boris S)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "PET Trio (PET DUO & Miss Djax)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "JUNCTION HANDS (Markantonio & Rino Cerrone)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Underdogz (Lukas & Malke)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Triple Religion (Arkus P, Boris S & Robert Natus)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Keinemusik (Adam Port, &ME, Rampa, David Mayer)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Schwarzmann (Henrik Schwarz & Âme)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "TRADE (Surgeon & Blawan)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "_UNSUBSCRIBE_ (Dave Clarke & Mr. Jones)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Collabs 3000 (Chris Liebing & Speedy J)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "No.Dolls (Candy Cox & Daniela Haverbeck)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Noir (with Hayze live)",
+   "why": "The bracket is not a known set label; left as printed until a source says what it means."
+  },
+  {
+   "printed": "Black Rose (Henrik Schwarz & Jesse Rose)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "bcn216 + Tristan Perich",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Loud Objects (Tristan Perich, Kunal Gupta, Katie Shima)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "bcn216 + Cristian Vogel, Ricard Marxer & Oscar Sol: Japó",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Phill Niblock + Carlos Casas",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Carte Blanche (DJ Mehdi & Riton)",
+   "why": "The bracket names the people in a named project; the printing is kept whole until a first-party page shows how the act bills itself."
+  },
+  {
+   "printed": "Caspa feat. MC Rod Azlan",
+   "why": "A guest or joint billing read from a timetable that is not the festival's own page; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "Del Palo Soundsystem: Griffi + DJ2D2",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Sara Galán & Edu Comelles: Cello + Laptop",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Busy P (ed banger megamix)",
+   "why": "The bracket is not a known set label; left as printed until a source says what it means."
+  },
+  {
+   "printed": "Clockwork feat. Avatism",
+   "why": "A guest or joint billing read from a timetable that is not the festival's own page; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "Bradien + Eduard Escoffet",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Kraftwerk (3D show)",
+   "why": "The bracket is not a known set label; left as printed until a source says what it means."
+  },
+  {
+   "printed": "Pascal Comelade + Richard Pinhas",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Oren Ambarchi presents Knots with Sinfonietta Cracovia",
+   "why": "A guest or joint billing read from a timetable that is not the festival's own page; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "Sonia Gómez & Lucy Suggate with James Holden",
+   "why": "A guest or joint billing read from a timetable that is not the festival's own page; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "Neneh Cherry with RocketNumberNine",
+   "why": "A guest or joint billing read from a timetable that is not the festival's own page; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "CHIC feat. Nile Rodgers",
+   "why": "A guest or joint billing read from a timetable that is not the festival's own page; left as printed until a first-party page is read."
+  },
+  {
+   "printed": "Machine Variation: Bernier + Messier",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Made from Scratch & Cumicu + AIS the Chef",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Example + DJ Wire",
+   "why": "The timetable joins the names with \"+\": whether they are one act or two sharing a set is not sourced; left as printed."
+  },
+  {
+   "printed": "Thugfucker (Greg)",
+   "why": "The bracket is not a known set label; left as printed until a source says what it means."
+  },
+  {
+   "key": "l-b-s",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "dop",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "dza",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "printed": "AhVantSoul with Jon Pierre Gee and Kat Webb",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Streetlife with Warren Wiegratz",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "The Incorruptibles with Big Bob",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "3rd Coast Blues with Jim Liban, Milwaukee Slim and Stokes",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Ahvant Soul with Jon Pierre Gee & Kat Webb",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Lil’ Rev with Jim Eannelli",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Reverend Raven & The Chain Smokin’ Alter Boys ft. Westside Andy",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "AhVantSou w/ Katt Webb, Rai Hudson, Sandra Soul, Wikkedness",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "MammothWVH ft. Wolfgang Van Halen",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Turkuaz ft. Jerry Harrison & Adrian Belew",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Sublime With Rome",
+   "why": "One band whose name holds \"With\". Left as printed until a first-party page rules it."
+  },
+  {
+   "printed": "Winky Wiryawan feat. Osvaldo Nugroho & Sara Fajira",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Whisnu Santika feat. Liquid Silva",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "ATSY x Taner",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "MISS LEE Feat. Nathalie",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Back In The Days feat. Anton & Hogi Wirjono",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Cuzo + Damo Suzuki",
+   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "printed": "Aka Aka feat. Thalstroem live",
+   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+  },
+  {
+   "key": "b-o-b",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "kya",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "aoy",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "key": "esh",
+   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+  },
+  {
+   "printed": "Alpha² ft. Beat Providers",
+   "why": "Guest billing: the page prints one slot for the pair, and Beat Providers is not a confirmed act here."
+  },
+  {
+   "printed": "Traxtorm Stars with Anime, Amnesys, Mad Dog",
+   "why": "Label showcase billing: one slot under the label's name, kept as printed."
+  },
+  {
+   "printed": "Hicks With Sticks",
+   "why": "Looks like a guest billing but is one act's name; no first-party link yet."
+  },
+  {
+   "printed": "Jack Bass x Riot Ten",
+   "why": "Joint billing: one side is not a known act yet, so it is kept as printed."
+  },
+  {
+   "printed": "Sinistarr w/ MC Teddy & Bombscare",
+   "why": "Guest billing with an MC: kept as printed."
+  },
+  {
+   "printed": "DZ feat. Toophaced",
+   "why": "Guest billing: Toophaced is not a known act yet, so it is kept as printed."
+  },
+  {
+   "printed": "K-Hand (Kelli Hand)",
+   "why": "The parenthetical is the artist's own name; no first-party link yet, so it is kept as printed."
+  },
+  {
+   "printed": "Big Bob and the Ballroom Blitz w/ Sam McCue",
+   "why": "Whether the second name is a billed act or a guest is not settled by the source."
+  },
+  {
+   "printed": "Brother Louie with Velo Sonic",
+   "why": "Whether the second name is a billed act or a guest is not settled by the source."
+  },
+  {
+   "printed": "Cowboy Troy with Cross County Junction",
+   "why": "Whether the second name is a billed act or a guest is not settled by the source."
+  },
+  {
+   "printed": "Steve Aoki feat. Timbaland",
+   "why": "Whether the second name is a billed act or a guest is not settled by the source."
+  },
+  {
+   "key": "k-os",
+   "why": "Medusa 2026 bills a Spanish club DJ as K-OS; k-os is also a Canadian rapper, and other festivals bill the name. Not checked yet."
+  },
+  {
+   "printed": "Leroy Airmaster with Greg Koch",
+   "why": "Summerfest 2011's newspaper schedule prints it on one line; whether it is one billing or an act and a guest is not checked yet."
+  },
+  {
+   "printed": "Elements with Ellen Winter",
+   "why": "Summerfest 2011's newspaper schedule prints it on one line; whether it is one billing or an act and a guest is not checked yet."
+  },
+  {
+   "printed": "Big Bob & the Ballroom Blitz with Greg Koch",
+   "why": "Summerfest 2011's newspaper schedule prints it on one line; whether it is one billing or an act and a guest is not checked yet."
+  },
+  {
+   "key": "ume",
+   "why": "Short name billed at Summerfest 2011 (from a newspaper schedule) and at another festival brand. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+  },
+  {
+   "printed": "Moving Castle (Dirty Chocolate, Robokid, Yung Wall Street)",
+   "why": "Left as printed, one act: the parenthetical names who plays the label takeover, but no first-party page rules how the billing splits, so it is neither split nor credited to them."
+  },
+  {
+   "key": "jks",
+   "why": "Short name billed at Sziget 2023 (from a magazine's schedule) and at another festival brand. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+  },
+  {
+   "key": "txc",
+   "why": "Short name billed at Sziget 2023 (from a magazine's schedule) and at another festival brand. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+  },
+  {
+   "printed": "Harmonica House Party with Lee Oskar and Magic Dick",
+   "why": "Left as printed, one act: the billing is a named show with two players, and no first-party page rules how it splits, so it is neither split nor credited to them."
+  },
+  {
+   "printed": "The Greenhornes with very special guest Eric Burdon",
+   "why": "Left as printed, one act: the lineup names a guest inside the billing, and no first-party page rules it, so it is neither split nor credited to Eric Burdon."
+  },
+  {
+   "key": "low",
+   "why": "Short name billed at Bumbershoot 2012 (from a newspaper's guide) and at Primavera Sound. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
   }
  ],
  "hold": [
@@ -11443,6 +11909,30 @@
    "printed": "stellar",
    "why": "The registry's Stellar is billed once, at Das Energi 2026. A common name with no first-party link between the two; kept apart until a source shows it is the same act.",
    "source": "https://jackpotfestlv.com/lineup/"
+  },
+  {
+   "id": "decadence-arizona-2026:daz-migz",
+   "printed": "MIGZ",
+   "why": "The registry's Migz is the act billed at Shambhala 2023 and 2026. Nothing first-party ties the Decadence Arizona 2026 act to it, so the billing joins neither until a source does.",
+   "source": "https://decadencearizona.com/schedule"
+  },
+  {
+   "id": "decadence-arizona-2026:daz-brayden-terzo",
+   "printed": "Braydon Terzo",
+   "why": "The registry's Braydon Terzo is billed once, at Nocturnal Wonderland 2026. No first-party link between the two; kept apart until a source shows it is the same act.",
+   "source": "https://decadencearizona.com/schedule"
+  },
+  {
+   "id": "countdown-nye-2026:cdny-nar",
+   "printed": "NAR",
+   "why": "The registry's Nar is billed at III Points 2019 and Nocturnal Wonderland 2025. A common name with no first-party link to the Countdown NYE 2026 act; kept apart until a source shows it is the same act.",
+   "source": "https://countdownnye.com/lineup/"
+  },
+  {
+   "id": "lights-all-night-2026:lan-gamma",
+   "printed": "GAMMA",
+   "why": "The registry's GAMMA is billed once, at Forbidden Kingdom 2027. A common name with no first-party link between the two; kept apart until a source shows it is the same act.",
+   "source": "https://lightsallnight.com/lineup"
   }
  ]
 }

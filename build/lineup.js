@@ -7,9 +7,6 @@ function isLegendary(a) {
   }
   return false;
 }
-function _searchFold(s) {
-  return String(s || "").normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-}
 function _msToIcsDate(ms) {
   var d = new Date(ms);
   var pad = n => String(n).padStart(2, "0");
@@ -119,6 +116,7 @@ function NightWizard({
     return best.n;
   });
   var [local, setLocal] = React.useState(() => new Set(state.saved));
+  var opened = React.useRef(state.saved).current;
   var localIds = Array.from(local);
   var liveLocalIds = savedInLineup(localIds);
   var dayStats = DAYS.map(d => {
@@ -173,7 +171,7 @@ function NightWizard({
   var handleSave = () => {
     setState(st => ({
       ...st,
-      saved: Array.from(local)
+      saved: [...new Set([...st.saved.filter(id => local.has(id) || !opened.includes(id)), ...[...local].filter(id => !opened.includes(id))])]
     }));
     onClose();
   };
@@ -194,7 +192,7 @@ function NightWizard({
       return merged;
     });
   };
-  var sunrise = FESTIVAL_CONFIG.sunTimes[activeDay]?.rise;
+  var sunrise = FESTIVAL_CONFIG.sunTimes?.[activeDay]?.rise;
   var fmtGap = m => m >= 60 ? `${Math.floor(m / 60)}H ${m % 60}M` : `${m}M`;
   return React.createElement("div", {
     style: {
@@ -610,7 +608,7 @@ function NightWizard({
     }
   }), React.createElement("span", {
     className: "duo-label duo-sun"
-  }, "Sunrise"))))));
+  }, "Sunrise"))), React.createElement(PhotoCreditLink, null))));
 }
 function stageLaneHue(stageId) {
   var i = (typeof STAGES !== "undefined" ? STAGES : []).findIndex(s => s.id === stageId);
@@ -652,7 +650,7 @@ function LineupOverview({
   var pct = m => `${(m - t0) / span * 100}%`;
   var nowMin = liveNight && NOW.time ? toNightMin(NOW.time) : null;
   var showNow = nowMin != null && nowMin >= t0 && nowMin <= t1;
-  var step = span > 8 * 60 ? 120 : 60;
+  var step = span > 6 * 60 ? 120 : 60;
   var ticks = [];
   for (var m = Math.ceil(t0 / step) * step; m <= t1; m += step) ticks.push(m);
   var tick = m => {
@@ -763,6 +761,7 @@ function LineupOverview({
     }
   }, ticks.map(m => React.createElement("span", {
     key: m,
+    "data-fixed-type": true,
     className: "duo-data-s duo-ink3",
     style: {
       position: "absolute",
@@ -1019,6 +1018,12 @@ function _lineupHeadliners(dayArtists) {
     billed: false
   };
 }
+function _lineupDayOver(day) {
+  var m = FESTIVAL_CONFIG.dayDates?.[day];
+  if (!m?.y) return false;
+  var left = _calendarDaysUntil(`${m.y}-${String(m.m + 1).padStart(2, "0")}-${String(m.d).padStart(2, "0")}`, Date.now());
+  return left != null && left < 0;
+}
 function LineupHeadliners({
   acts,
   billed,
@@ -1028,13 +1033,6 @@ function LineupHeadliners({
   var rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   var [failed, setFailed] = React.useState(false);
   var photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
-  var credit = photo && rec.author && rec.licenseId && rec.licenseUrl ? {
-    author: rec.author,
-    sourceUrl: rec.sourcePage,
-    license: rec.licenseId,
-    licenseUrl: rec.licenseUrl,
-    changes: rec.changes
-  } : null;
   var word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
   return React.createElement("section", {
     "data-lineup-headliners": true,
@@ -1073,15 +1071,10 @@ function LineupHeadliners({
     }, actDisplayName(a.name)), React.createElement("span", {
       className: "lh-meta"
     }, [when, stage].filter(Boolean).join(" · "))));
-  }))), credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    className: "spot-credit",
-    credit: credit,
-    style: {
-      padding: "0 2px",
-      lineHeight: 1.35,
-      overflowWrap: "anywhere"
-    }
-  }));
+  }))));
+}
+function _lineupScroller() {
+  return document.querySelector("[data-grid-scroll]") || document.querySelector("[data-lineup-scroll]");
 }
 function LineupScreen({
   state,
@@ -1098,7 +1091,7 @@ function LineupScreen({
   });
   var _schedTBA = typeof isScheduleTBA === "function" && isScheduleTBA() || shortlistMode();
   var _untimed = shortlistMode();
-  var _fold = _untimed ? _searchFold : s => String(s || "").toLowerCase();
+  var crew = useCrewMembers();
   var [filter, setFilter] = React.useState("all");
   var [stageFilter, setStageFilter] = React.useState("all");
   var [tierFilter, setTierFilter] = React.useState("all");
@@ -1152,35 +1145,91 @@ function LineupScreen({
   var viewMode = _schedTBA ? "list" : viewModePref;
   var [collapsed, setCollapsed] = React.useState(false);
   var collapsedRef = React.useRef(false);
-  collapsedRef.current = collapsed;
+  var pinnedRef = React.useRef(false);
+  var overRef = React.useRef(0);
+  var frameRef = React.useRef(null);
+  var compactRef = React.useRef(null);
+  var filtersRef = React.useRef(null);
+  var reduceMotion = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  var placeHeader = React.useCallback(animate => {
+    var el = filtersRef.current,
+      frame = frameRef.current;
+    if (!el || !frame) return;
+    var sc = _lineupScroller(),
+      over = overRef.current;
+    var y = collapsedRef.current ? over : pinnedRef.current ? 0 : Math.max(0, Math.min(over, sc ? sc.scrollTop : 0));
+    el.style.transition = animate && !reduceMotion ? "transform 240ms ease" : "none";
+    el.style.transform = y ? `translateY(${-y}px)` : "none";
+    frame.style.setProperty("--lh-pin", (pinnedRef.current && !collapsedRef.current ? over : 0) + "px");
+  }, [reduceMotion]);
+  var setHeader = React.useCallback((fold, pin, animate = true) => {
+    collapsedRef.current = fold;
+    pinnedRef.current = !fold && pin;
+    setCollapsed(fold);
+    placeHeader(animate);
+  }, [placeHeader]);
   var openHoldRef = React.useRef(false);
+  var reanchorRef = React.useRef(null);
   var tapLockRef = React.useRef(0);
   var unfoldByTap = () => {
     tapLockRef.current = performance.now() + 400;
-    setCollapsed(false);
+    setHeader(false, true);
   };
-  var filtersRef = React.useRef(null);
-  var [filtersH, setFiltersH] = React.useState(0);
-  var filtersHRef = React.useRef(0);
-  filtersHRef.current = filtersH;
+  var topHRef = React.useRef(0);
+  var ownScrollRef = React.useRef(0);
+  var topEl = () => _lineupScroller()?.querySelector("[data-lineup-top], [data-grid-lead]") || null;
   React.useLayoutEffect(() => {
-    var el = filtersRef.current;
-    if (!el) return;
-    var measure = () => setFiltersH(el.offsetHeight);
-    measure();
+    var el = filtersRef.current,
+      bar = compactRef.current,
+      frame = frameRef.current;
+    if (!el || !bar || !frame) return undefined;
+    var top = null;
+    var measure = () => {
+      var h = el.offsetHeight,
+        c = bar.offsetHeight,
+        over = Math.max(0, h - c),
+        was = overRef.current;
+      frame.style.setProperty("--lh-full", h + "px");
+      frame.style.setProperty("--lh-bar", c + "px");
+      frame.style.setProperty("--lh-over", over + "px");
+      overRef.current = over;
+      var sc = _lineupScroller(),
+        t = topEl(),
+        topWas = topHRef.current,
+        topH = t ? t.offsetHeight : 0;
+      topHRef.current = topH;
+      var first = t !== top;
+      if (first) {
+        if (ro && top) ro.unobserve(top);
+        top = t;
+        if (ro && t) ro.observe(t);
+      }
+      if (sc && sc.scrollTop > 0 && !reanchorRef.current?.()) {
+        var at = sc.scrollTop,
+          shift = first ? over - was : at >= topWas ? topH - topWas : at >= was ? over - was : 0;
+        if (shift) {
+          sc.scrollTop = at + shift;
+          ownScrollRef.current += sc.scrollTop - at;
+        }
+      }
+      placeHeader(false);
+    };
     var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
-    if (ro) ro.observe(el);
+    measure();
+    if (ro) {
+      ro.observe(el);
+      ro.observe(bar);
+    }
     return () => {
       if (ro) ro.disconnect();
     };
-  }, [viewMode]);
-  var reduceMotion = typeof window !== "undefined" && !!window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+  }, [viewMode, placeHeader]);
   React.useEffect(() => {
     var el = null,
       lastY = 0,
-      lockUntil = 0,
-      lastH = 0,
-      lastInput = -1e9;
+      lastInput = -1e9,
+      up = 0,
+      down = 0;
     var onInput = () => {
       lastInput = performance.now();
     };
@@ -1188,7 +1237,7 @@ function LineupScreen({
       if (/^(Arrow(Up|Down)|Page(Up|Down)|Home|End| )$/.test(e.key)) onInput();
     };
     var attach = () => {
-      var next = document.querySelector(viewMode === "grid" ? "[data-grid-scroll]" : "[data-lineup-scroll]");
+      var next = _lineupScroller();
       if (next === el) return;
       if (el) {
         el.removeEventListener("scroll", onScroll);
@@ -1197,7 +1246,6 @@ function LineupScreen({
       }
       el = next;
       lastY = el ? el.scrollTop : 0;
-      lastH = el ? el.clientHeight : 0;
       if (el) {
         el.addEventListener("scroll", onScroll, {
           passive: true
@@ -1212,23 +1260,36 @@ function LineupScreen({
     };
     function onScroll() {
       if (!el) return;
-      var y = el.scrollTop;
-      var t = performance.now();
-      if (t < lockUntil || t < tapLockRef.current || openHoldRef.current || t - lastInput > 1500 || el.clientHeight !== lastH) {
-        lastY = y;
-        lastH = el.clientHeight;
+      var y = el.scrollTop,
+        over = overRef.current,
+        d = y - lastY - ownScrollRef.current,
+        t = performance.now();
+      lastY = y;
+      ownScrollRef.current = 0;
+      if (d > 0) {
+        down += d;
+        up = 0;
+      } else if (d < 0) {
+        up -= d;
+        down = 0;
+      } else {
+        up = 0;
+        down = 0;
+      }
+      if (openHoldRef.current) return;
+      if (collapsedRef.current) {
+        if (y < over) {
+          setHeader(false, false, false);
+          return;
+        }
+        if (up > 24 && t - lastInput < 1500 && t > tapLockRef.current) setHeader(false, true);
         return;
       }
-      if (y > 56 && y > lastY + 4) {
-        if (!collapsedRef.current && el.scrollHeight - el.clientHeight - filtersHRef.current > 80) {
-          lockUntil = t + 280;
-          setCollapsed(true);
-        }
-      } else if ((y < lastY - 8 || y < 24) && collapsedRef.current) {
-        lockUntil = t + 280;
-        setCollapsed(false);
+      if (pinnedRef.current) {
+        if (y <= 0) pinnedRef.current = false;else if (down > 8 && t - lastInput < 1500 && t > tapLockRef.current) setHeader(y >= over, false);
+        return;
       }
-      lastY = y;
+      if (over > 0 && y >= over) setHeader(true, false, false);else placeHeader(false);
     }
     attach();
     window.addEventListener("keydown", onKey, true);
@@ -1242,7 +1303,7 @@ function LineupScreen({
         el.removeEventListener("touchmove", onInput);
       }
     };
-  }, [viewMode, day]);
+  }, [viewMode, day, placeHeader, setHeader]);
   var fitOpenTail = sc => {
     var a = sc.querySelector("[data-open-anchor]"),
       tail = sc.querySelector("[data-open-tail]");
@@ -1253,11 +1314,15 @@ function LineupScreen({
     if (Math.abs(need - tail.offsetHeight) > 1) tail.style.height = need + "px";
   };
   React.useLayoutEffect(() => {
+    topHRef.current = topEl()?.offsetHeight || 0;
+  }, [day, viewMode, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
+  React.useLayoutEffect(() => {
     var tail = document.querySelector("[data-lineup-scroll] [data-open-tail]");
     if (tail) tail.style.height = "0px";
     var sc = viewMode === "list" && document.querySelector("[data-lineup-scroll]");
-    if (sc && sc.scrollTop < 24 && collapsedRef.current) setCollapsed(false);
-  }, [filter, stageFilter, genreFilter, tierFilter, sortBy, q]);
+    if (sc && !pinnedRef.current && sc.scrollTop > overRef.current) sc.scrollTop = overRef.current;else if (sc && pinnedRef.current) sc.scrollTop = 0;
+    if (sc && sc.scrollTop < overRef.current && collapsedRef.current) setHeader(false, false, false);
+  }, [filter, stageFilter, genreFilter, tierFilter, sortBy, q, setHeader]);
   React.useLayoutEffect(() => {
     if (viewMode === "list") {
       var sc = document.querySelector("[data-lineup-scroll]");
@@ -1265,44 +1330,66 @@ function LineupScreen({
       if (anchor) {
         fitOpenTail(sc);
         var top = anchor.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-        if (top > 56 && sc.scrollHeight - sc.clientHeight - filtersHRef.current > 80) {
+        if (top > overRef.current + 56) {
           openHoldRef.current = true;
-          setCollapsed(true);
           sc.scrollTop = top;
+          setHeader(true, false, false);
           return;
         }
       }
     }
     openHoldRef.current = false;
-    setCollapsed(viewMode === "grid");
-  }, [day, viewMode, weekendFilter]);
+    var l = viewMode === "list" ? document.querySelector("[data-lineup-scroll]") : null;
+    if (l) l.scrollTop = 0;
+    var g = viewMode === "grid" ? document.querySelector("[data-grid-scroll]") : null;
+    if (g && g.scrollTop < overRef.current) g.scrollTop = overRef.current;
+    setHeader(!!g && overRef.current > 0 && g.scrollTop >= overRef.current - 1, false, false);
+  }, [day, viewMode, weekendFilter, setHeader]);
   React.useEffect(() => {
     if (!openHoldRef.current) return undefined;
     var sc = document.querySelector("[data-lineup-scroll]");
     if (!sc) return undefined;
+    var held = sc.scrollTop;
     var reanchor = () => {
-      if (!openHoldRef.current) return;
       var a = sc.querySelector("[data-open-anchor]");
-      if (!a) return;
+      if (!a) return false;
+      if (!openHoldRef.current && Math.abs(sc.scrollTop - held) > 1) {
+        stop();
+        return false;
+      }
       fitOpenTail(sc);
-      var top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + sc.scrollTop;
-      if (Math.abs(sc.scrollTop - top) > 1) sc.scrollTop = top;
+      var at = sc.scrollTop,
+        top = a.getBoundingClientRect().top - sc.getBoundingClientRect().top + at;
+      if (Math.abs(at - top) > 1) {
+        sc.scrollTop = top;
+        ownScrollRef.current += sc.scrollTop - at;
+      }
+      held = sc.scrollTop;
+      return true;
     };
-    var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(reanchor) : null;
+    var ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(() => {
+      reanchor();
+    }) : null;
     if (ro) {
       ro.observe(sc);
       for (var c of sc.children) {
         if (c.hasAttribute("data-open-anchor")) break;
-        ro.observe(c);
+        ro.observe(c, {
+          box: "border-box"
+        });
       }
     }
     var INPUT = ["wheel", "touchstart", "pointerdown", "keydown"];
-    var settle = setTimeout(() => release(), 1500);
-    var stop = () => {
+    var settle = setTimeout(() => {
+      reanchor();
+      openHoldRef.current = false;
+    }, 1500);
+    function stop() {
       clearTimeout(settle);
       if (ro) ro.disconnect();
+      reanchorRef.current = null;
       INPUT.forEach(e => window.removeEventListener(e, release, true));
-    };
+    }
     function release() {
       openHoldRef.current = false;
       stop();
@@ -1312,6 +1399,7 @@ function LineupScreen({
       capture: true,
       passive: true
     }));
+    reanchorRef.current = reanchor;
     reanchor();
     return stop;
   }, [day, viewMode, weekendFilter]);
@@ -1358,7 +1446,7 @@ function LineupScreen({
   var savedSetIds = React.useMemo(() => new Set(state.saved), [state.saved]);
   var _acrossDays = _untimed && (!!q.trim() || filter === "saved");
   var dayArtists = React.useMemo(() => {
-    var term = _fold(q.trim());
+    var term = q.trim();
     return lineupFor(weekendFilter).filter(a => _acrossDays || a.day === day).filter(a => weekendFilter === "all" || actPlaysWeekend(a, weekendFilter)).filter(a => filter === "all" || (filter === "saved" ? savedSetIds.has(a.id) : isSetLive(a))).filter(a => stageFilter === "all" || a.stage === stageFilter).filter(a => genreFilter === "all" || a.genre === genreFilter).filter(a => {
       if (tierFilter === "all") return true;
       if (tierFilter === "head") return a.tier === 3;
@@ -1369,7 +1457,7 @@ function LineupScreen({
     }).filter(a => {
       if (!term) return true;
       var st = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-      return _fold(a.name).includes(term) || _fold(a.genre).includes(term) || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term) || billedNameMatches(a.genre, term) || billedNameMatches(st?.name, term);
     }).sort((a, b) => {
       if (_acrossDays && a.day !== b.day) return (a.day ?? 99) - (b.day ?? 99);
       if (sortBy === "tier") {
@@ -1383,12 +1471,12 @@ function LineupScreen({
     });
   }, [day, weekendFilter, filter, stageFilter, genreFilter, tierFilter, sortBy, q, savedSetIds, _nowBucket, _acrossDays]);
   var _otherDayHits = React.useMemo(() => {
-    var term = _fold(q.trim());
+    var term = q.trim();
     if (!term) return 0;
     return lineupFor(weekendFilter).filter(a => {
       if (a.day === day) return false;
       var st = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-      return _fold(a.name).includes(term) || _fold(a.genre).includes(term) || _fold(st?.name).includes(term);
+      return billedNameMatches(a.name, term) || billedNameMatches(a.genre, term) || billedNameMatches(st?.name, term);
     }).length;
   }, [q, day, weekendFilter]);
   var attendV = useAttendVersion();
@@ -1479,6 +1567,46 @@ function LineupScreen({
     io.observe(rule);
     return () => io.disconnect();
   }, [viewMode, day, dayArtists, filter, sortBy]);
+  var jumpToNow = () => {
+    if (pinnedRef.current) setHeader((_lineupScroller()?.scrollTop || 0) >= overRef.current, false);
+    if (viewMode === "grid") {
+      var el = document.querySelector("[data-grid-scroll]");
+      var nowMin = toNightMin(NOW.time);
+      if (el && nowMin >= GRID_START_MIN && nowMin <= GRID_END_MIN) {
+        var lead = el.querySelector("[data-grid-lead]");
+        var top = (lead ? lead.offsetHeight : 0) + (nowMin - GRID_START_MIN) * GRID_PX_PER_MIN - 120;
+        el.scrollTo({
+          top: Math.max(overRef.current, top),
+          behavior: reduceMotion ? "auto" : "smooth"
+        });
+      }
+    } else {
+      var r = document.querySelector("[data-now-rule]");
+      if (r) try {
+        r.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "center"
+        });
+      } catch {}
+    }
+  };
+  var nowButton = NOW.night === day && NOW.time && (viewMode === "grid" || nowOff && filter !== "now" && sortBy === "time") ? React.createElement("button", {
+    "data-lineup-now": true,
+    onClick: jumpToNow,
+    "aria-label": "Jump to now",
+    className: "duo-chip",
+    style: {
+      flex: "none"
+    }
+  }, React.createElement("span", null, React.createElement("span", {
+    "aria-hidden": "true",
+    style: {
+      width: 7,
+      height: 7,
+      borderRadius: 4,
+      background: "var(--acc)"
+    }
+  }), "Now")) : null;
   var searchInputRef = React.useRef(null);
   var openSearch = () => {
     setSearchOpen(true);
@@ -1555,7 +1683,7 @@ function LineupScreen({
     id: "now",
     label: "Live",
     n: NOW.night === day ? (NOW.liveIds || []).length : 0
-  }].filter(o => !(o.id === "now" && _untimed)).map(o => {
+  }].filter(o => !(o.id === "now" && (_untimed || Date.now() > (FESTIVAL_CONFIG.endMs || Infinity)))).map(o => {
     var on = filter === o.id;
     return React.createElement("button", {
       key: o.id,
@@ -1580,7 +1708,7 @@ function LineupScreen({
   var showMini = !_schedTBA;
   var compactSummary = (() => {
     var d = dayStats.find(x => x.n === day);
-    var dayText = !d ? "" : _lineupUnsplit(dayStats) ? "Full lineup" : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
+    var dayText = !d ? "" : _lineupUnsplit(dayStats) ? "All days" : `${_lineupDayWord(d.label)} ${String(d.date).split(" ")[1] || ""}`.trim();
     var stageName = stageFilter !== "all" ? (STAGES.find(x => x.id === stageFilter) || {}).name : null;
     var show = [stageName, filter === "saved" ? "My plan" : filter === "now" ? "Live" : null].filter(Boolean).join(" · ") || "All stages";
     var extra = otherFilterCount - (stageFilter !== "all" ? 1 : 0);
@@ -1759,10 +1887,10 @@ function LineupScreen({
     conflicts: conflicts,
     onKeep: (keepId, dropId) => {
       noteClashLoser(dropId);
-      setState({
-        ...state,
-        saved: state.saved.filter(id => id !== dropId)
-      });
+      setState(s => ({
+        ...s,
+        saved: s.saved.filter(id => id !== dropId)
+      }));
     },
     onKeepBoth: pair => ackPair(pair[0].id, pair[1].id),
     onSplit: pair => setSplitPair(pair)
@@ -1820,23 +1948,70 @@ function LineupScreen({
       }
     }, "Show on map"));
   })() : null;
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
+  }, !online && React.createElement("div", {
+    role: "status",
+    className: "duo-card duo-body-s",
+    style: {
+      flexShrink: 0,
+      margin: "8px 16px 0",
+      padding: "10px 14px",
+      display: "flex",
+      alignItems: "center",
+      gap: 10,
+      color: "var(--ink-2)",
+      fontWeight: 400
+    }
+  }, React.createElement("i", {
+    "aria-hidden": "true",
+    style: {
+      width: 8,
+      height: 8,
+      borderRadius: "50%",
+      background: "var(--ink-3)",
+      flexShrink: 0
+    }
+  }), "Offline · showing the schedule saved on this phone"), React.createElement("div", {
+    ref: frameRef,
+    "data-lineup-frame": true,
+    style: {
+      flex: 1,
+      minHeight: 0,
+      display: "flex",
+      flexDirection: "column",
+      position: "relative",
+      overflow: "hidden"
+    }
   }, React.createElement("div", {
+    "aria-hidden": "true",
+    style: {
+      flexShrink: 0,
+      height: "var(--lh-bar, 101px)"
+    }
+  }), React.createElement("div", {
     "data-lineup-filters": true,
     "data-collapsed": collapsed ? "1" : "0",
     inert: collapsed ? "" : undefined,
     "aria-hidden": collapsed || undefined,
     style: {
-      flexShrink: 0,
-      minHeight: 0,
+      position: "absolute",
+      top: 0,
+      left: 0,
+      right: 0,
+      zIndex: 9,
       overflow: "hidden",
-      maxHeight: collapsed ? 0 : filtersH ? filtersH : "none",
+      pointerEvents: "none",
+      maxHeight: collapsed ? 0 : "var(--lh-full, none)",
       opacity: collapsed ? 0 : 1,
-      transition: reduceMotion ? "none" : "max-height 240ms ease, opacity 180ms ease"
+      transition: reduceMotion ? "none" : collapsed ? "opacity 160ms ease, max-height 0s linear 160ms" : "opacity 160ms ease"
     }
   }, React.createElement("div", {
-    ref: filtersRef
+    ref: filtersRef,
+    style: {
+      background: "var(--paper)",
+      pointerEvents: "auto"
+    }
   }, React.createElement("div", {
     "data-lineup-header": true,
     style: {
@@ -1873,7 +2048,7 @@ function LineupScreen({
     style: {
       margin: 0
     }
-  }, "Lineup")), React.createElement("button", {
+  }, "Lineup")), nowButton, React.createElement("button", {
     "data-lineup-search-toggle": true,
     onClick: () => searchOpen || q ? (setQ(""), setSearchOpen(false)) : openSearch(),
     "aria-label": "Search",
@@ -1952,7 +2127,7 @@ function LineupScreen({
   }, dayStats.map(d => {
     var on = d.n === day;
     var unsplit = _lineupUnsplit(dayStats);
-    var label = d.n == null ? "TBA" : unsplit ? "Full lineup" : d.label;
+    var label = d.n == null ? "TBA" : unsplit ? "All days" : d.label;
     var dateText = unsplit ? _lineupUnsplitRange(d.n) : String(d.date || "").split(" ")[1];
     return React.createElement("button", {
       key: d.n ?? "tba",
@@ -1979,11 +2154,7 @@ function LineupScreen({
       }
     }, dateText), d.count > 0 && React.createElement("span", {
       "aria-hidden": "true",
-      className: "duo-data-s",
-      style: {
-        color: d.clashes ? "var(--clash)" : "var(--acc-ink)",
-        whiteSpace: "nowrap"
-      }
+      className: `day-n${d.clashes ? " clash" : ""}`
     }, d.count));
   })), hasWeekends && _wkChoice && weekendFilter === "all" && React.createElement("div", {
     "data-weekend-ask": true,
@@ -2056,13 +2227,21 @@ function LineupScreen({
     inert: collapsed ? undefined : "",
     "aria-hidden": collapsed ? undefined : true,
     style: {
-      flexShrink: 0,
-      minHeight: 0,
+      position: "absolute",
+      top: 0,
+      left: 0,
+      right: 0,
+      zIndex: 8,
       overflow: "hidden",
-      maxHeight: collapsed ? showMini ? 104 : 56 : 0,
+      maxHeight: collapsed ? "var(--lh-bar, none)" : 0,
       opacity: collapsed ? 1 : 0,
-      borderBottom: collapsed ? "1px solid var(--line)" : "none",
-      transition: reduceMotion ? "none" : "max-height 240ms ease, opacity 180ms ease"
+      transition: reduceMotion ? "none" : collapsed ? "opacity 120ms ease" : "opacity 160ms ease, max-height 0s linear 240ms"
+    }
+  }, React.createElement("div", {
+    ref: compactRef,
+    style: {
+      background: "var(--paper)",
+      boxShadow: "inset 0 -1px 0 var(--line)"
     }
   }, React.createElement("div", {
     style: {
@@ -2117,7 +2296,7 @@ function LineupScreen({
     }
   }, React.createElement("path", {
     d: "M6 9 L12 15 L18 9"
-  }))), React.createElement("button", {
+  }))), nowButton, React.createElement("button", {
     "data-lineup-search-open": true,
     "aria-label": "Search",
     onClick: openSearch,
@@ -2144,32 +2323,11 @@ function LineupScreen({
     savedSet: savedSetIds,
     stageFilter: viewMode === "list" ? stageFilter : "all",
     onStage: onOverviewStage
-  }, modeChips(true))), !online && React.createElement("div", {
-    role: "status",
-    className: "duo-card duo-body-s",
-    style: {
-      margin: "8px 16px 0",
-      padding: "10px 14px",
-      display: "flex",
-      alignItems: "center",
-      gap: 10,
-      color: "var(--ink-2)",
-      fontWeight: 400
-    }
-  }, React.createElement("i", {
-    "aria-hidden": "true",
-    style: {
-      width: 8,
-      height: 8,
-      borderRadius: "50%",
-      background: "var(--ink-3)",
-      flexShrink: 0
-    }
-  }), "Offline · showing the schedule saved on this phone"), wizardOpen && React.createElement(NightWizard, {
+  }, modeChips(true)))), wizardOpen && React.createElement(NightWizard, {
     state: state,
     setState: setState,
     onClose: () => setWizardOpen(false)
-  }), !gridLead && conflictCard, !gridLead && keepAlertsCard, !gridLead && vibeCard, React.createElement(ScrollBody, {
+  }), React.createElement(ScrollBody, {
     "data-lineup-scroll": true,
     ref: useStaggerFade(`${day}-${viewMode}-${filter}-${stageFilter}-${tierFilter}-${genreFilter}-${sortBy}-${weekendFilter}`, viewMode === "list" && NOW.night === day && !!NOW.time && sortBy === "time"),
     style: viewMode === "grid" ? {
@@ -2178,9 +2336,22 @@ function LineupScreen({
       flexDirection: "column",
       padding: 0
     } : {
-      padding: "0 20px 96px"
+      padding: "0 20px 96px",
+      overflowAnchor: "none"
     }
-  }, _schedTBA && viewMode === "list" && React.createElement("div", {
+  }, !gridLead && React.createElement("div", {
+    "data-lineup-top": true
+  }, React.createElement("div", {
+    "data-lineup-room": true,
+    "aria-hidden": "true",
+    style: {
+      height: "var(--lh-over, 0px)"
+    }
+  }), (conflictCard || keepAlertsCard || vibeCard) && React.createElement("div", {
+    style: {
+      margin: "0 -20px"
+    }
+  }, conflictCard, keepAlertsCard, vibeCard)), _schedTBA && viewMode === "list" && React.createElement("div", {
     role: "status",
     "data-sched-tba": true,
     className: "duo-card",
@@ -2193,28 +2364,33 @@ function LineupScreen({
     style: {
       fontSize: 15
     }
-  }, "Set times pending from the festival"), React.createElement("div", {
+  }, Date.now() > (FESTIVAL_CONFIG.endMs || Infinity) ? "No set times for this one" : "Set times pending from the festival"), React.createElement("div", {
     className: "duo-body-s duo-ink2",
     style: {
       marginTop: 2,
       fontWeight: 400
     }
-  }, FESTIVAL_CONFIG.id === "lights-all-night-2026" ? "Browse the announced acts." : "The full lineup is here.", " Save the acts you want now. We add set times here after ", FESTIVAL_CONFIG.shortName || "the festival", " publishes them.")), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
+  }, Date.now() > (FESTIVAL_CONFIG.endMs || Infinity) ? `${FESTIVAL_CONFIG.shortName || "The festival"} is over. This is who was on the bill.` : `Browse the lineup announced so far. Save the acts you want now. We add set times here after ${FESTIVAL_CONFIG.shortName || "the festival"} publishes them.`)), viewMode === "list" && filter === "all" && !q.trim() && !_chipFilterActive && NOW.night !== day && (() => {
     var {
       acts,
       billed
     } = _lineupHeadliners(dayArtists);
-    if (!acts.length) return null;
+    var over = _lineupDayOver(day);
+    if (!acts.length && over) return null;
     var dayLabel = FESTIVAL_CONFIG.dayDates?.[day]?.name || DAYS.find(d => d.n === day)?.label || `Day ${day}`;
-    return React.createElement(LineupHeadliners, {
+    var onOpen = id => setState({
+      ...state,
+      artist: id
+    });
+    return React.createElement(React.Fragment, null, acts.length > 0 && React.createElement(LineupHeadliners, {
       acts: acts,
       billed: billed,
       dayLabel: dayLabel,
-      onOpen: id => setState({
-        ...state,
-        artist: id
-      })
-    });
+      onOpen: onOpen
+    }), !over && React.createElement(LineupClimbing, {
+      dayActs: dayArtists,
+      onOpen: onOpen
+    }));
   })(), gridLead && (() => {
     var dayMeta = DAYS.find(x => x.n === day);
     var dayArt = lineupFor(weekendFilter).filter(a => a.day === day).filter(a => weekendFilter === "all" || a.weekend === weekendFilter || a.weekend === "both");
@@ -2327,12 +2503,16 @@ function LineupScreen({
       var isHighlighted = highlightId === a.id;
       var isLive = isSetLive(a);
       var ring = saved || isLive ? clashWith ? "cl" : "on" : "";
-      var dotColor = filter === "all" ? "var(--ink-3)" : stage.color || "var(--ink-3)";
+      var hue = stageLaneHue(a.stage)?.stroke || null;
+      var dotColor = hue || "var(--ink-3)";
+      var over = nowMin != null && !isLive && toNightMin(a.end) <= nowMin;
+      var partners = a.start && !setTimesUnconfirmed(a) ? dayArtists.filter(b => sameSet(a, b)) : [];
       return React.createElement("div", {
         key: pinned ? `pin-${a.id}` : a.id,
         "data-animate": true,
         "data-now-on-plan": pinned ? a.id : undefined,
         "data-lineup-highlight": isHighlighted && !pinned ? "true" : undefined,
+        "data-set-over": over ? "" : undefined,
         className: `duo-lrow${isLive ? " live" : saved ? " plan" : ""}`,
         style: {
           animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined
@@ -2349,7 +2529,8 @@ function LineupScreen({
       }, setTimesUnconfirmed(a) ? null : fmt12(a.start)), React.createElement(DuoAvatar, {
         name: a.name,
         size: 42,
-        ring: ring
+        ring: ring,
+        tone: hue
       }), React.createElement("button", {
         onClick: () => setState({
           ...state,
@@ -2377,7 +2558,7 @@ function LineupScreen({
         className: "duo-headline",
         style: {
           fontWeight: 700,
-          color: "var(--ink)",
+          color: over ? "var(--ink-2)" : "var(--ink)",
           whiteSpace: "nowrap",
           overflowWrap: "break-word"
         }
@@ -2386,9 +2567,7 @@ function LineupScreen({
         style: {
           font: "400 13px/1.385 var(--f-ui)",
           color: "var(--ink-2)",
-          whiteSpace: "nowrap",
-          overflow: "hidden",
-          textOverflow: "ellipsis"
+          overflowWrap: "break-word"
         }
       }, React.createElement("span", {
         "aria-hidden": "true",
@@ -2397,7 +2576,7 @@ function LineupScreen({
           width: 7,
           height: 7,
           borderRadius: 4,
-          background: isLive && filter === "all" ? "var(--live)" : dotColor,
+          background: dotColor,
           marginRight: 6,
           verticalAlign: "1px"
         }
@@ -2423,7 +2602,9 @@ function LineupScreen({
           color: "var(--ink-2)",
           fontWeight: 600
         }
-      }, "Overlap accepted · "), _lineupMetaValue(stage.name)), setTimesUnconfirmed(a) && React.createElement("span", {
+      }, "Overlap accepted · "), _lineupMetaValue(stage.name), partners.length > 0 && React.createElement("span", {
+        "data-set-b2b": true
+      }, " · B2B with ", partners.map(b => actDisplayName(b.name)).join(" + "))), setTimesUnconfirmed(a) && React.createElement("span", {
         "data-set-time-status": true,
         style: {
           font: "400 13px/1.385 var(--f-ui)",
@@ -2435,7 +2616,14 @@ function LineupScreen({
           font: "400 13px/1.385 var(--f-ui)",
           color: "var(--ink-2)"
         }
-      }, attendWindowLabel(a, win)), clashWith && !pinned && clashWith.map(o => React.createElement("span", {
+      }, attendWindowLabel(a, win)), crewSavedLine(crew, a.id) && React.createElement("span", {
+        "data-crew-saved": a.id,
+        style: {
+          font: "600 13px/1.385 var(--f-ui)",
+          color: "var(--acc-ink)",
+          overflowWrap: "anywhere"
+        }
+      }, crewSavedLine(crew, a.id)), clashWith && !pinned && clashWith.map(o => React.createElement("span", {
         key: o.id,
         "data-clash-with": o.id,
         style: {
@@ -2527,61 +2715,7 @@ function LineupScreen({
       }));
     }
     return rows;
-  })()), NOW.night === day && NOW.time && (viewMode === "grid" || nowOff && filter !== "now" && sortBy === "time") && React.createElement("button", {
-    onClick: () => {
-      if (viewMode === "grid") {
-        var el = document.querySelector("[data-grid-scroll]");
-        var nowMin = toNightMin(NOW.time);
-        if (el && nowMin >= GRID_START_MIN && nowMin <= GRID_END_MIN) {
-          var lead = el.querySelector("[data-grid-lead]");
-          var top = (lead ? lead.offsetHeight : 0) + (nowMin - GRID_START_MIN) * GRID_PX_PER_MIN - 120;
-          el.scrollTo({
-            top: Math.max(0, top),
-            behavior: "smooth"
-          });
-        }
-      } else {
-        var r = document.querySelector("[data-now-rule]");
-        if (r) try {
-          r.scrollIntoView({
-            behavior: "smooth",
-            block: "center"
-          });
-        } catch {}
-      }
-    },
-    "aria-label": "Jump to now",
-    style: {
-      position: "absolute",
-      left: "50%",
-      transform: "translateX(-50%)",
-      bottom: 16,
-      zIndex: 8,
-      minHeight: 44,
-      padding: "0 16px 0 14px",
-      borderRadius: 22,
-      background: "var(--chrome)",
-      border: "1px solid var(--line-2)",
-      color: "var(--ink)",
-      backdropFilter: "blur(20px) saturate(160%)",
-      WebkitBackdropFilter: "blur(20px) saturate(160%)",
-      fontSize: 15,
-      lineHeight: "20px",
-      fontWeight: 600,
-      cursor: "pointer",
-      display: "flex",
-      alignItems: "center",
-      gap: 8
-    }
-  }, React.createElement("span", {
-    "aria-hidden": "true",
-    style: {
-      width: 8,
-      height: 8,
-      borderRadius: 4,
-      background: "var(--signal)"
-    }
-  }), "Now"), filterSheetOpen && React.createElement(LineupFilterSheet, {
+  })(), viewMode === "list" && React.createElement(PhotoCreditLink, null))), filterSheetOpen && React.createElement(LineupFilterSheet, {
     day: day,
     dayGenres: dayGenres,
     savedIds: savedInLineup(state.saved),
@@ -2817,12 +2951,6 @@ function _schedSlotText(slot, cfg) {
   var wk = slot.weekend && slot.weekend !== "both" ? `${slot.weekend} · ` : "";
   return `${wk}${d ? d.short : `DAY ${slot.day}`} · ${slot.start ? fmt12(slot.start) : "time TBA"} · ${st ? st.name : "stage TBA"}`;
 }
-function _schedObserved(src) {
-  var m = /^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(src && src.observedAt || "");
-  if (!m) return "";
-  var mon = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][+m[2] - 1];
-  return m[3] ? `${mon} ${+m[3]}` : `${mon} ${m[1]}`;
-}
 function ScheduleReviewSheet({
   saved,
   onClose
@@ -2863,6 +2991,9 @@ function ScheduleReviewSheet({
   }, [check]);
   var apply = () => {
     var next = applyScheduleReview(st.r, saved);
+    try {
+      window.sbNoteSavedChange?.(saved, next);
+    } catch {}
     try {
       localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(next));
     } catch {}
@@ -2978,13 +3109,12 @@ function ScheduleReviewSheet({
     if (rem) out.push(rem.to == null ? "Its reminder is cancelled." : rem.from == null ? `New reminder at ${clock(rem.to)}.` : `Reminder moves to ${clock(rem.to)}.`);
     return out;
   };
-  var src = r && r.source,
-    observed = _schedObserved(src);
+  var src = r && r.source;
   var host = "";
   try {
     host = src && src.url ? new URL(src.url).hostname.replace(/^www\./, "") : "";
   } catch {}
-  var basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`, observed && `observed ${observed}`].filter(Boolean).join(" · ") : "";
+  var basis = src ? [src.official ? "Official schedule" : `Source: ${host || "community"}`][0] : "";
   var others = r && !r.upToDate ? r.shown.changes.filter(c => !saved.includes(c.id)) : [];
   var counts = r && r.shown.counts;
   var moved = r ? r.shown.changes.filter(c => c.before && c.after).length : 0;
@@ -3399,7 +3529,7 @@ function fitGridBlocks(root) {
       if (!byLeft.has(b.dataset.left)) byLeft.set(b.dataset.left, []);
       byLeft.get(b.dataset.left).push(b);
       if (time) time.style.display = "";
-      if (!name.dataset.base) name.dataset.base = String(parseFloat(getComputedStyle(name).fontSize));
+      if (!name.dataset.base) name.dataset.base = String(_givenPx(name));
       var base = parseFloat(name.dataset.base);
       name.style.fontSize = base + "px";
       var over = () => b.scrollHeight > b.clientHeight + 1;
@@ -3446,9 +3576,14 @@ function GridSetBlock({
   refStore,
   showEndTime,
   dueMins,
-  narrow = false
+  narrow = false,
+  over = false,
+  join = (null)
 }) {
   var isHeadliner = a.tier === 3;
+  var hue = stageLaneHue(a.stage)?.stroke || null;
+  var wash = pct => hue ? `color-mix(in oklab, ${hue} ${pct}%, var(--s2))` : "var(--s2)";
+  var roomy = width >= 140 && height >= 84;
   var _saved = (state.saved || []).includes(a.id);
   var _live = typeof isSetLive === "function" && isSetLive(a);
   var _store = refStore;
@@ -3517,15 +3652,15 @@ function GridSetBlock({
       left,
       width,
       height,
-      background: _saved ? "var(--acc-wash)" : "var(--s2)",
-      borderRadius: narrow ? 8 : 10,
-      padding: narrow ? "3px 4px" : "5px 6px 5px 7px",
+      background: _saved ? "var(--acc-wash)" : wash(_live ? 24 : over ? 0 : 9),
+      borderRadius: join === "first" ? "10px 0 0 10px" : join === "last" ? "0 10px 10px 0" : join === "mid" ? 0 : narrow ? 8 : 10,
+      padding: roomy ? "10px 10px 8px 13px" : narrow ? "3px 4px 3px 6px" : "5px 6px 5px 9px",
       cursor: "pointer",
       overflow: "hidden",
       opacity: active || isHighlighted ? 1 : 0.32,
       transition: "opacity 0.2s ease, background 0.2s ease, box-shadow 0.2s ease, transform 0.12s ease",
-      boxShadow: dueMins != null ? "var(--glow)" : _saved ? `inset 0 0 0 1.5px ${clash && active ? "var(--clash)" : "var(--acc)"}` : "inset 0 0 0 1px var(--line)",
-      "--ring-bg": _saved ? "var(--acc-wash)" : "var(--s2)",
+      boxShadow: dueMins != null ? "var(--glow)" : _saved ? `inset 0 0 0 1.5px ${clash && active ? "var(--clash)" : "var(--acc)"}` : `inset ${join === "mid" || join === "last" ? 0 : 3}px 0 0 ${!hue ? "transparent" : over ? `color-mix(in srgb, ${hue} 45%, transparent)` : hue}, inset 0 0 0 1px ${hue ? `color-mix(in srgb, ${hue} ${_live ? 60 : over ? 10 : 26}%, transparent)` : "var(--line)"}`,
+      "--ring-bg": _saved ? "var(--acc-wash)" : wash(9),
       zIndex: isHighlighted ? 6 : dueMins != null ? 5 : undefined,
       animation: isHighlighted ? "lineupFlash 1.8s ease-out" : undefined,
       display: "flex",
@@ -3536,24 +3671,28 @@ function GridSetBlock({
     className: "duo-gb-head"
   }, height > 40 && React.createElement(DuoAvatar, {
     name: a.name,
-    size: 22,
-    ring: _saved ? clash && active ? "cl" : "on" : ""
+    size: roomy ? 40 : 22,
+    ring: _saved ? clash && active ? "cl" : "on" : "",
+    tone: hue
   }), React.createElement("span", {
     className: "duo-data-s",
     style: {
-      fontSize: 11,
+      fontSize: roomy ? 12 : 11,
       whiteSpace: "nowrap",
       marginLeft: "auto",
-      color: clash && active ? "var(--clash)" : _live ? "var(--live)" : "var(--ink-3)"
+      alignSelf: roomy ? "flex-start" : undefined,
+      fontWeight: _live ? 700 : undefined,
+      color: clash && active ? "var(--clash)" : _live ? "var(--live)" : "var(--ink-2)"
     }
-  }, clash && active ? "CLASH" : _live ? "LIVE" : fmt12(a.start))), React.createElement("div", {
+  }, clash && active ? "CLASH" : _live ? "LIVE" : roomy && showEndTime ? `${fmt12(a.start).replace(/ [AP]M$/, "")} – ${fmt12(a.end)}` : fmt12(a.start))), React.createElement("div", {
     "data-grid-name": true,
     style: {
-      fontSize: narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
-      fontWeight: _saved ? 700 : isHeadliner ? 600 : 500,
+      fontSize: roomy ? 16 : narrow ? 9.5 : isHeadliner ? 12.5 : 11.5,
+      fontWeight: _saved || roomy ? 700 : isHeadliner ? 600 : 500,
       letterSpacing: "-0.02em",
+      marginTop: roomy ? 4 : 0,
       lineHeight: narrow ? 1.05 : 1.15,
-      color: _saved ? "var(--ink)" : "var(--ink-2)",
+      color: over && !_saved ? "var(--ink-2)" : "var(--ink)",
       hyphens: "auto",
       WebkitHyphens: "auto",
       overflowWrap: "break-word",
@@ -3750,6 +3889,7 @@ function TimelineGrid({
         flex: 1,
         minHeight: 0,
         overflow: "auto",
+        overflowAnchor: "none",
         WebkitOverflowScrolling: "touch",
         overscrollBehavior: "contain"
       }
@@ -3767,12 +3907,17 @@ function TimelineGrid({
         width: boxW,
         background: "var(--paper)"
       }
-    }, lead), cols.length > 0 ? React.createElement(React.Fragment, null, React.createElement("div", {
+    }, React.createElement("div", {
+      "aria-hidden": "true",
+      style: {
+        height: "var(--lh-over, 0px)"
+      }
+    }), lead), cols.length > 0 ? React.createElement(React.Fragment, null, React.createElement("div", {
       style: {
         display: "flex",
         position: "sticky",
-        top: 0,
-        zIndex: 8,
+        top: "var(--lh-pin, 0px)",
+        zIndex: 7,
         height: HEAD_H
       }
     }, React.createElement("div", {
@@ -3818,7 +3963,16 @@ function TimelineGrid({
           gap: 5,
           font: "600 12px/1.15 var(--f-ui)"
         }
-      }, React.createElement("span", {
+      }, stageLaneHue(s.id) && React.createElement("span", {
+        "aria-hidden": "true",
+        style: {
+          flex: "none",
+          width: 8,
+          height: 8,
+          borderRadius: 2,
+          background: stageLaneHue(s.id)?.stroke
+        }
+      }), React.createElement("span", {
         style: {
           textAlign: "center"
         }
@@ -3887,6 +4041,12 @@ function TimelineGrid({
       artists: stageArtists
     }, si) => {
       var lanes = layoutLanes(stageArtists);
+      var joinOf = a => {
+        var set = [a, ...stageArtists.filter(b => sameSet(a, b))];
+        if (set.length < 2 || !set.every(x => lanes[x.id]?.lanes === set.length)) return null;
+        var l = lanes[a.id].lane;
+        return l === 0 ? "first" : l === set.length - 1 ? "last" : "mid";
+      };
       return React.createElement("div", {
         key: stage.id,
         style: {
@@ -3909,11 +4069,13 @@ function TimelineGrid({
           lane: 0,
           lanes: 1
         };
-        var laneGap = lay.lanes > 1 ? 1.5 : 0;
+        var join = lay.lanes > 1 ? joinOf(a) : null;
+        var laneGap = lay.lanes > 1 && !join ? 1.5 : 0;
         var laneW = (COL_W - 4 - laneGap * (lay.lanes - 1)) / lay.lanes;
         var laneLeft = 2 + lay.lane * (laneW + laneGap);
-        return React.createElement(GridSetBlock, {
-          key: a.id,
+        return React.createElement(React.Fragment, {
+          key: a.id
+        }, React.createElement(GridSetBlock, {
           a: a,
           stage: stage,
           state: state,
@@ -3933,8 +4095,29 @@ function TimelineGrid({
           }),
           showEndTime: showEndTime && lay.lanes === 1,
           narrow: narrow || laneW < 72,
-          dueMins: due && due.id === a.id ? due.mins : null
-        });
+          dueMins: due && due.id === a.id ? due.mins : null,
+          over: nowMin != null && end <= nowMin,
+          join: join
+        }), join && join !== "first" && height >= 48 && React.createElement("span", {
+          "data-grid-b2b": true,
+          "aria-hidden": "true",
+          className: "duo-data-s",
+          style: {
+            position: "absolute",
+            left: laneLeft,
+            top: top + height - 15,
+            transform: "translate(-50%, -50%)",
+            zIndex: 5,
+            pointerEvents: "none",
+            padding: "2px 6px",
+            borderRadius: 999,
+            background: "var(--paper)",
+            color: "var(--ink)",
+            fontSize: 11,
+            fontWeight: 700,
+            boxShadow: `inset 0 0 0 1px ${stageLaneHue(stage.id)?.stroke || "var(--line-2)"}`
+          }
+        }, "B2B"));
       }));
     }))) : !unplaced.length && React.createElement("div", {
       className: "mono",
@@ -3953,6 +4136,13 @@ function TimelineGrid({
       sets: unplaced,
       state: state,
       setState: setState
+    }), React.createElement(PhotoCreditLink, {
+      style: {
+        position: "sticky",
+        left: 0,
+        width: boxW,
+        paddingBottom: 24
+      }
     }))))
   );
 }
@@ -4509,55 +4699,8 @@ function TierStars({
     d: "M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
   }))));
 }
-var _TZ_DB = {
-  "America/Los_Angeles": {
-    std: "PST",
-    dst: "PDT",
-    stdOff: "-0800",
-    dstOff: "-0700",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  },
-  "America/Chicago": {
-    std: "CST",
-    dst: "CDT",
-    stdOff: "-0600",
-    dstOff: "-0500",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  },
-  "America/New_York": {
-    std: "EST",
-    dst: "EDT",
-    stdOff: "-0500",
-    dstOff: "-0400",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  },
-  "America/Denver": {
-    std: "MST",
-    dst: "MDT",
-    stdOff: "-0700",
-    dstOff: "-0600",
-    dstStart: "FREQ=YEARLY;BYMONTH=3;BYDAY=2SU",
-    stdStart: "FREQ=YEARLY;BYMONTH=11;BYDAY=1SU"
-  }
-};
-function _icsTimezone(tz) {
-  var t = _TZ_DB[tz] || _TZ_DB["America/Los_Angeles"];
-  return ["BEGIN:VTIMEZONE", `TZID:${tz}`, "BEGIN:DAYLIGHT", `TZOFFSETFROM:${t.stdOff}`, `TZOFFSETTO:${t.dstOff}`, `TZNAME:${t.dst}`, "DTSTART:19700308T020000", `RRULE:${t.dstStart}`, "END:DAYLIGHT", "BEGIN:STANDARD", `TZOFFSETFROM:${t.dstOff}`, `TZOFFSETTO:${t.stdOff}`, `TZNAME:${t.std}`, "DTSTART:19701101T020000", `RRULE:${t.stdStart}`, "END:STANDARD", "END:VTIMEZONE"];
-}
-function _setTimeToLocalDate(day, hhmm) {
-  var meta = FESTIVAL_CONFIG.dayDates[day];
-  var d = new Date(meta.y, meta.m, meta.d);
-  var [h, m] = hhmm.split(":").map(Number);
-  if (h < 8) d.setDate(d.getDate() + 1);
-  d.setHours(h, m, 0, 0);
-  return d;
-}
-function _icsLocal(d) {
-  var pad = n => String(n).padStart(2, "0");
-  return `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+function _icsUtc(ms) {
+  return new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g, "");
 }
 function _icsEscape(s) {
   return String(s || "").replace(/[\\,;]/g, m => "\\" + m).replace(/\n/g, "\\n");
@@ -4583,17 +4726,18 @@ async function exportLineupICS(state) {
   var fid = FESTIVAL_CONFIG.id;
   var fname = FESTIVAL_CONFIG.shortName;
   var venue = FESTIVAL_CONFIG.locationShort;
-  var dtstamp = _icsLocal(new Date());
+  var dtstamp = _icsUtc(Date.now());
   var events = timed.map(a => {
     var stage = STAGES.find(s => s.id === a.stage) || UNPLACED_STAGE;
-    var start = _icsLocal(_setTimeToLocalDate(a.day, a.start));
-    var end = _icsLocal(_setTimeToLocalDate(a.day, a.end));
+    var night = _cfgActDayDate(FESTIVAL_CONFIG, a);
+    var start = _icsUtc(_wallMs(night, a.start, tz)),
+      end = _icsUtc(_wallMs(night, a.end, tz));
     var summary = _icsEscape(`${a.name} · ${stage.short}`);
     var desc = _icsEscape(`${a.genre} · ${stage.name}\\nbuilt with Plursky · plursky.com`);
     var loc = _icsEscape(`${stage.name} · ${venue}`);
-    return ["BEGIN:VEVENT", `UID:plursky-${a.id}-${fid}@plursky.com`, `DTSTAMP:${dtstamp}`, `DTSTART;TZID=${tz}:${start}`, `DTEND;TZID=${tz}:${end}`, `SUMMARY:${summary}`, `LOCATION:${loc}`, `DESCRIPTION:${desc}`, "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT15M", `DESCRIPTION:${summary} starts in 15 min`, "END:VALARM", "END:VEVENT"].join("\r\n");
+    return ["BEGIN:VEVENT", `UID:plursky-${a.id}-${fid}@plursky.com`, `DTSTAMP:${dtstamp}`, `DTSTART:${start}`, `DTEND:${end}`, `SUMMARY:${summary}`, `LOCATION:${loc}`, `DESCRIPTION:${desc}`, "BEGIN:VALARM", "ACTION:DISPLAY", "TRIGGER:-PT15M", `DESCRIPTION:${summary} starts in 15 min`, "END:VALARM", "END:VEVENT"].join("\r\n");
   }).join("\r\n");
-  var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Plursky//${fname}//EN`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:My ${fname}`, `X-WR-TIMEZONE:${tz}`, ..._icsTimezone(tz), events, "END:VCALENDAR"].join("\r\n");
+  var ics = ["BEGIN:VCALENDAR", "VERSION:2.0", `PRODID:-//Plursky//${fname}//EN`, "CALSCALE:GREGORIAN", "METHOD:PUBLISH", `X-WR-CALNAME:My ${fname}`, `X-WR-TIMEZONE:${tz}`, events, "END:VCALENDAR"].join("\r\n");
   var blob = new Blob([ics], {
     type: "text/calendar;charset=utf-8"
   });
@@ -5333,6 +5477,7 @@ function ShareLineupButton({
     }
     return next;
   });
+  useEscapeToClose(() => _setOpen(false));
   var [linkOpen, setLinkOpen] = React.useState(false);
   var [cardOpen, setCardOpen] = React.useState(false);
   var [busy, setBusy] = React.useState(false);
@@ -5646,17 +5791,7 @@ function ShareMenuItem({
 }
 function toggleSave(state, setState, id) {
   var has = state.saved.includes(id);
-  var prevSaved = state.saved;
   var next = has ? state.saved.filter(x => x !== id) : [...state.saved, id];
-  if (has) {
-    try {
-      window.sbMarkRemoved?.(id);
-    } catch {}
-  } else {
-    try {
-      window.sbClearRemoved?.(id);
-    } catch {}
-  }
   var a = ARTISTS.find(x => x.id === id);
   var hasConflict = !has && a && next.some(sid => {
     if (sid === id) return false;
@@ -5680,7 +5815,7 @@ function toggleSave(state, setState, id) {
   }
   setState(s => ({
     ...s,
-    saved: next
+    saved: has ? s.saved.filter(x => x !== id) : [...new Set([...s.saved, id])]
   }));
   try {
     var label = a?.name ? a.name.toUpperCase() : "SET";
@@ -5690,18 +5825,9 @@ function toggleSave(state, setState, id) {
     var unit = shortlistMode() ? "ARTIST" : "SET";
     var msg = has ? `REMOVED · ${label}` : isFirstSave ? `✦ FIRST ${unit} SAVED · ${label} · LET'S GO` : isMilestone ? `✦ ${liveNext} ${unit}S · ${label} · LINEUP GROWING` : hasConflict ? `SAVED · ${label} · ⚠ CLASH` : `SAVED · ${liveNext} ${unit}S`;
     var undo = () => {
-      if (has) {
-        try {
-          window.sbClearRemoved?.(id);
-        } catch {}
-      } else {
-        try {
-          window.sbMarkRemoved?.(id);
-        } catch {}
-      }
       setState(s => ({
         ...s,
-        saved: prevSaved
+        saved: has ? [...new Set([...s.saved, id])] : s.saved.filter(x => x !== id)
       }));
       try {
         window.plurskyHaptic?.("LIGHT");

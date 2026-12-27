@@ -20,6 +20,8 @@ const ROOT = process.cwd();
 const H = p => JSON.parse(readFileSync(join(ROOT, 'data/historical', p), 'utf8'));
 const idx = H('index.json').editions;
 const want = pastPageIds(ROOT);
+const SHORT = { dwp: 'DWP', acl: 'ACL', 'governors-ball': 'Gov Ball', lollapalooza: 'Lolla', 'lights-all-night': 'LAN', 'lightning-in-a-bottle': 'LIB' };
+const UNTRUSTED = { 'boom-festival-2010': 'noon', 'beyond-wonderland-socal-2023': 'kaku' };
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; if (failed <= 30) console.log(`  ✗  ${msg}`); } return ok; };
 const unesc = s => s.replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
@@ -37,10 +39,28 @@ function problems(row, html) {
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   if (!html.includes(`<link rel="canonical" href="https://plursky.com/past/${row.id}/">`)) out.push('canonical');
   if (!html.includes(`<h1>${esc(name)}</h1>`)) out.push('h1');
-  if (!html.includes(`<title>${esc(name)} `)) out.push('title');
+  // The title names the festival and year, with the short name people search for where there is one.
+  const short = SHORT[row.festivalId];
+  if (!html.includes(`<title>${esc(short ? `${row.festivalName} (${short}) ${row.year}` : name)} `)) out.push('title');
+  // "N of the M acts are on the 2014 bill too": counted here from both editions.
+  for (const [, n, of, year] of html.matchAll(/<p class="shared"><strong>(\d+) of the (\d+) acts?<\/strong>[^\n]*?>(\d{4}) bill<\/a>/g)) {
+    const other = idx.find(e => e.festivalId === row.festivalId && e.year === +year);
+    const keys = e => new Set(H(`editions/${e.id}.json`).artists.flatMap(a => a.performers || []).filter(k => UNTRUSTED[e.id] !== k));
+    const mine = keys(row), theirs = other ? keys(other) : new Set();
+    const both = ed.artists.filter(a => (a.performers || []).some(k => mine.has(k) && theirs.has(k))).length;
+    if (+n !== both || +of !== ed.artists.length) out.push(`says ${n} of ${of} acts are on the ${year} bill, the editions say ${both} of ${ed.artists.length}`);
+  }
   if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
   const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
-  if (row.unofficialSource && !intro.includes(esc(row.unofficialSource.name))) out.push(`intro does not name the source ${row.unofficialSource.name}`);
+  // Jake, 2026-12-27: the source is credited in the Sources section and nowhere above it.
+  const srcAt = html.indexOf('<section aria-labelledby="src-h">');
+  if (row.unofficialSource) {
+    const name = esc(row.unofficialSource.name), above = html.slice(html.indexOf('<main>'), srcAt).replace(/<[^>]+>/g, ' ');
+    if (srcAt < 0 || !html.slice(srcAt).includes(name)) out.push(`Sources does not name ${row.unofficialSource.name}`);
+    if (above.includes(name)) out.push(`names ${row.unofficialSource.name} above Sources`);
+    if (row.unofficialSource.kind !== 'festival_site' && row.unofficialSource.kind !== 'schedule_graphic' && /official schedule printed|official lineup/i.test(intro)) out.push('intro calls a schedule read elsewhere official');
+  }
+  if (/fan-made/i.test(html)) out.push('page says "fan-made"');
   // Jake, 2026-12-11: "Don't say unofficial". The source is named, the word never shown.
   if (/unofficial/i.test(html)) out.push('page says "unofficial"');
   if (!timed && !intro.includes('Set times were not verified')) out.push('lineup-only intro does not say set times were not verified');
@@ -70,6 +90,11 @@ function problems(row, html) {
   const acts = [...lineup.matchAll(/<li>(?:<a [^>]+>)?([^<]*)/g)].map(m => unesc(m[1])).sort();
   const expActs = ed.artists.map(a => a.name).sort();
   if (acts.length !== expActs.length || acts.some((x, i) => x !== expActs[i])) out.push(`lineup has ${acts.length} acts, edition has ${expActs.length}`);
+  // Google asks every Event for a description: the page's own summary line.
+  const meta = unesc((/<meta name="description" content="([^"]*)"/.exec(html) || [])[1] || '');
+  const evs = [...html.matchAll(/<script type="application\/ld\+json">\s*([\s\S]*?)\s*<\/script>/g)].map(m => { try { return JSON.parse(m[1]); } catch { return null; } }).flat().filter(d => d?.['@type'] === 'MusicEvent');
+  if (!evs.length) out.push('no MusicEvent in JSON-LD');
+  for (const ev of evs) if (!ev.description || ev.description !== meta) out.push('MusicEvent description is missing or not the page summary');
   // Internal links land on files.
   for (const [, h] of html.matchAll(/href="(\/[^"#?]*)(?:#[^"]*)?"/g)) {
     if (h === '/' || h.startsWith('/?')) continue;
@@ -131,13 +156,18 @@ if (sample) {
   const [row, html] = sample;
   const MUTANTS = [
     ['a dropped set', h => h.replace(/\n      <li><time [^\n]*/, '')],
-    ['the source unnamed', h => h.replace(/(<p class="intro">[\s\S]*?)are from [^.]*\./, '$1are from a source.')],
+    ['the source unnamed', h => { const at = h.indexOf('id="src-h"'); return h.slice(0, at) + h.slice(at).replaceAll(row.unofficialSource.name, 'a source'); }],
+    ['the source named in the intro', h => h.replace('<p class="intro">', `<p class="intro">From ${row.unofficialSource.name}. `)],
     ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
     ['the word unofficial', h => h.replace('<p class="intro">', '<p class="intro">Unofficial. ')],
     ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],
+    ['an event with no description', h => h.replace(/\n\s*"description": "[^"]*",/, '')],
     ['no app link', h => h.replaceAll(`href="/?tab=past&amp;edition=${row.id}"`, 'href="/"')],
   ];
   for (const [what, mut] of MUTANTS) check(problems(row, mut(html)).length > 0, `mutation not caught: ${what}`);
+  const dwp = byId.get('dwp-2015'), dh = readFileSync(join(ROOT, 'past/dwp-2015/index.html'), 'utf8');
+  check(problems(dwp, dh.replace(/<strong>(\d+) of the/, (m, n) => `<strong>${+n + 1} of the`)).length > 0, 'mutation not caught: a wrong count of shared acts');
+  check(problems(dwp, dh.replace(' (DWP) 2015 ', ' 2015 ')).length > 0, 'mutation not caught: a title without the short name');
 } else check(false, 'no unofficial timed edition to mutate');
 { // Every report a note rests on is linked on its page.
   let n = 0;
@@ -154,10 +184,13 @@ if (sample) {
 }
 
 { // A street address is printed only where venue-addresses.json has one, in the text and the event data alike.
+  // An event status is printed only where the same file sets one.
   const ADDR = H('venue-addresses.json').editions;
   const addressProblems = (id, html) => {
     const out = [], want = ADDR[id]?.address;
     const ev = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].flatMap(m => JSON.parse(m[1])).find(x => x['@type'] === 'MusicEvent');
+    const status = ADDR[id]?.eventStatus;
+    if (ev?.eventStatus !== (status && `https://schema.org/${status}`)) out.push(`event status is ${ev?.eventStatus || 'missing'}`);
     const { '@type': type, ...got } = ev?.location?.address || {};
     if (!want) { if (type) out.push('an address with no source'); return out; }
     if (type !== 'PostalAddress' || JSON.stringify(got) !== JSON.stringify(want)) out.push('event address');
@@ -174,8 +207,10 @@ if (sample) {
   for (const id of dirs) { const p = addressProblems(id, page(id)); check(!p.length, `${id}: ${p.join('; ')}`); }
   const [id] = Object.keys(ADDR), bare = [...dirs].find(d => !ADDR[d] && page(d).includes('"@type": "Place"'));
   check(addressProblems(id, page(id).replace(ADDR[id].address.streetAddress, '1 Wrong St')).length > 0, 'mutation not caught: a wrong street');
+  check(addressProblems('dwp-2025', page('dwp-2025').replace(/\s*"eventStatus": "[^"]*",/, '')).length > 0, 'mutation not caught: a missing event status');
+  check(addressProblems(bare, page(bare).replace('"@type": "MusicEvent",', '"@type": "MusicEvent", "eventStatus": "https://schema.org/EventScheduled",')).length > 0, 'mutation not caught: an unsourced event status');
   check(addressProblems(bare, page(bare).replace('"@type": "Place",', '"@type": "Place", "address": {"@type": "PostalAddress"},')).length > 0, 'mutation not caught: an unsourced address');
 }
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 9 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 11 mutations caught)`);

@@ -92,15 +92,15 @@ function OnbSchedulePreview() {
           </div>
         );
       })}
+      <PhotoCreditLink style={{ padding: 0 }} />
     </div>
   );
 }
 
 // The real hero-card renderer, so onboarding shows the card a user keeps. With
 // none of their own photos yet, the act's ledger portrait stands in, on screen
-// only (_renderHeroPreview), so the story never shows an empty black card. A
-// ledger portrait is a licensed photo, so its credit shows under the card, as
-// under the artist page's hero (PhotoCredit).
+// only (_renderHeroPreview), so the story never shows an empty black card. Its
+// photographer is named on photo-credits.html.
 function OnbCardPreview({ artists, count = 1 }) {
   const [cards, setCards] = React.useState({});
   React.useEffect(() => {
@@ -114,23 +114,23 @@ function OnbCardPreview({ artists, count = 1 }) {
         if (!live || !blob) continue;
         const u = URL.createObjectURL(blob);
         made.push(u);
-        setCards(prev => ({ ...prev, [i]: { url: u, credit: c._photoCredit || null } }));
+        setCards(prev => ({ ...prev, [i]: { url: u } }));
       }
     })();
     return () => { live = false; made.forEach(u => { try { URL.revokeObjectURL(u); } catch {} }); };
   }, []);
   return (
-    <div style={{ display: "flex", justifyContent: "center", gap: 8 }}>
+    <div>
+      <div className={count === 1 ? "onb-card" : "onb-fan"}>
       {artists.slice(0, count).map((a, i) => (
-        <div key={a.id} style={{ width: count === 1 ? "72%" : "31%", minWidth: 0 }}>
+        <div key={a.id}>
           <div style={{ aspectRatio: "4 / 5", borderRadius: 14, overflow: "hidden", background: "var(--paper-2)" }}>
             {cards[i] && <img src={cards[i].url} alt={`${a.name} set card`} style={{ width: "100%", height: "100%", display: "block" }} />}
           </div>
-          {cards[i]?.credit && typeof PhotoCredit === "function" && (
-            <PhotoCredit data-onb-photo-credit="1" credit={cards[i].credit} style={{ marginTop: 4, overflowWrap: "anywhere" }} />
-          )}
         </div>
       ))}
+      </div>
+      <PhotoCreditLink />
     </div>
   );
 }
@@ -358,12 +358,12 @@ function OnboardingModal({ onDone, setState, state }) {
   const scanFirst = page === "scan";
   const story = typeof page === "number" && page < 3;
   const cur = PAGES[story ? page : 2];
-  const term = q.trim().toLowerCase();
+  const term = q.trim();
   const now = Date.now();
   const upcoming = FESTIVALS_REGISTRY
     .filter(f => (f.config.endMs || 0) >= now)
     .sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  const list = upcoming.filter(f => !term || `${f.config.name} ${f.config.location}`.toLowerCase().includes(term));
+  const list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
   // The bottom button never offers a festival that has already ended (a
   // fresh install opens on the bundled default, which can be past): it
   // offers the soonest festival the list itself would let you enter.
@@ -376,7 +376,7 @@ function OnboardingModal({ onDone, setState, state }) {
       display: "flex", flexDirection: "column",
       paddingTop: "var(--top-pad, 0px)", paddingBottom: "env(safe-area-inset-bottom, 0px)",
       animation: "fadeIn .25s",
-    }} className={page === 0 ? "onb-editorial-modal media-scope" : ""}>
+    }} className={page === 0 ? "onb-editorial-modal media-scope" : story ? `onb-story onb-story-${page} media-scope` : ""}>
       <div className={page === 0 ? "onb-editorial-top" : ""} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", minHeight: 52, padding: "0 8px 0 20px" }}>
         <span className={story ? "duo-data-s duo-ink2" : "duo-label duo-ink3"}>{scanFirst ? "Welcome" : story ? (page === 0 ? "PLURSKY / FIELD MODE" : `${page + 1} / 3`) : "Almost there"}</span>
         {story && <button onClick={() => setPage(3)} style={{ ...fieldIconBtn, width: "auto", padding: "0 12px", color: "var(--text-2)", fontSize: 15, fontWeight: 500 }}>Skip</button>}
@@ -559,23 +559,26 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
   }, [onClose]);
 
   const query = q.trim().toLowerCase();
-  const DAY_MAP = { fri: 1, friday: 1, "day 1": 1, sat: 2, saturday: 2, "day 2": 2, sun: 3, sunday: 3, "day 3": 3 };
-  const dayFilter = DAY_MAP[query];
+  // This festival's own days: Lost Lands runs Wednesday to Sunday, so its day 1
+  // is not a Friday. Two weekends share a weekday, so one word can mean both.
+  const dayName = n => String(FESTIVAL_CONFIG.dayDates?.[n]?.name || "").split(/[ ,]/)[0];
+  const weekdays = DAYS.map(d => ({ n: d.n, name: dayName(d.n) })).filter(d => /day$/i.test(d.name));
+  const dayHits = weekdays.filter(d => [d.name.toLowerCase(), d.name.slice(0, 3).toLowerCase(), `day ${d.n}`].includes(query)).map(d => d.n);
 
   const results = query.length === 0 ? [] : activeLineup().filter(a => {
-    if (dayFilter) return a.day === dayFilter;
+    if (dayHits.length) return dayHits.includes(a.day);
     const stage = STAGES.find(s => s.id === a.stage);
     return (
-      a.name.toLowerCase().includes(query) ||
-      a.genre.toLowerCase().includes(query) ||
-      (stage?.name || "").toLowerCase().includes(query) ||
+      billedNameMatches(a.name, query) ||
+      billedNameMatches(a.genre, query) ||
+      billedNameMatches(stage?.name, query) ||
       (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) ||
       (stage?.vibe || "").toLowerCase().includes(query) ||
       (["legend","legendary","sunrise","b2b"].includes(query) && isLegendary(a))
     );
   }).sort((a, b) => {
-    const aStart = a.name.toLowerCase().startsWith(query);
-    const bStart = b.name.toLowerCase().startsWith(query);
+    const aStart = billedNameRank(a.name, query) >= 80;
+    const bStart = billedNameRank(b.name, query) >= 80;
     if (aStart !== bStart) return aStart ? -1 : 1;
     if (a.day !== b.day) return a.day - b.day;
     return toNightMin(a.start) - toNightMin(b.start);
@@ -584,19 +587,18 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
   const QUICK = [
     { label: "★ Legendary / B2B", q: "legendary" },
     { label: "Sunrise sets",       q: "sunrise"   },
-    { label: "Kinetic Field",      q: "kinetic"   },
+    ...STAGES.filter(s => s.id === FESTIVAL_CONFIG.mainStageId).map(s => ({ label: s.name, q: s.name.toLowerCase() })),
     { label: "Tech House",         q: "tech house"},
     { label: "Techno",             q: "techno"    },
     { label: "Trance",             q: "trance"    },
-    { label: "Friday",             q: "fri"       },
-    { label: "Saturday",           q: "sat"       },
-    { label: "Sunday",             q: "sun"       },
+    ...[...new Set(weekdays.map(d => d.name))].map(name => ({ label: name, q: name.toLowerCase() })),
   ];
 
-  const DAY_LABEL = { 1: "FRI", 2: "SAT", 3: "SUN" };
+  // Big names with a reviewed photo, for a search that has not started yet.
+  const faces = React.useMemo(() => _onbHeadliners(6, a => !!getPermanentArtistImage(a.name)), []);
 
   return (
-    <div style={{
+    <div data-search style={{
       position: "fixed", inset: 0, zIndex: 80, background: "var(--paper)",
       display: "flex", flexDirection: "column",
       animation: "slideUp 0.2s ease-out",
@@ -626,13 +628,13 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
           }}
         />
         {q && (
-          <button onClick={() => setQ("")} style={{
+          <button onClick={() => setQ("")} className="hit" style={{
             background: "var(--paper-2)", border: "none", borderRadius: 99,
             width: 20, height: 20, color: "var(--muted)", fontSize: 13,
             cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center",
           }} aria-label="Clear">×</button>
         )}
-        <button onClick={onClose} style={{
+        <button onClick={onClose} className="hit" style={{
           background: "transparent", border: "none", color: "var(--ember-ink)",
           fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.1, fontWeight: 700,
           cursor: "pointer", whiteSpace: "nowrap",
@@ -648,7 +650,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               {QUICK.map((t, qi) => (
                 <button key={t.label} onClick={() => setQ(t.q)} style={{
                   background: "var(--paper-2)", border: "1px solid var(--line-2)",
-                  borderRadius: 999, padding: "6px 14px", cursor: "pointer",
+                  borderRadius: 999, minHeight: 36, padding: "6px 14px", cursor: "pointer",
                   fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1, color: "var(--ink)",
                   fontWeight: 600, transition: "background 0.12s, border-color 0.12s",
                   animation: `springIn 0.3s ease-out ${qi * 25}ms both`,
@@ -666,11 +668,11 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                   const st = STAGES.find(s => s.id === a.stage);
                   return (
                     <button key={a.id} onClick={() => { onSelectArtist(a.id); onClose(); }} style={{
-                      display: "flex", gap: 10, padding: "8px 0", width: "100%",
-                      borderBottom: "1px solid var(--line)", background: "transparent",
+                      display: "flex", gap: 12, padding: "9px 0", width: "100%", minHeight: 60,
+                      border: "none", borderBottom: "1px solid var(--line)", background: "transparent",
                       cursor: "pointer", textAlign: "left", alignItems: "center",
                     }}>
-                      <span style={{ width: 6, height: 6, borderRadius: 6, background: "var(--text-3)", flexShrink: 0 }}/>
+                      <DuoAvatar name={a.name} size={42} />
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <div className="serif" style={{ fontSize: 16, lineHeight: 1.1, color: "var(--ink)" }}>{a.name}</div>
                         <div className="mono" style={{ fontSize: 9, letterSpacing: 0.8, color: "var(--muted)", marginTop: 2 }}>
@@ -687,6 +689,14 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                   </div>
                 )}
               </>
+            )}
+            {faces.length >= 3 && (
+              <section data-search-faces aria-labelledby="search-faces-h" style={{ marginTop: saved.length ? 22 : 0 }}>
+                <h2 id="search-faces-h" className="duo-title" style={{ margin: "0 0 10px", fontSize: 20 }}>Big names here</h2>
+                <div className="vx-grid3">
+                  {faces.slice(0, faces.length - faces.length % 3).map(a => <VxFaceTile key={a.id} name={a.name} sub={a.genre} onClick={() => { onSelectArtist(a.id); onClose(); }} />)}
+                </div>
+              </section>
             )}
           </div>
         ) : results.length === 0 ? (
@@ -707,13 +717,15 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
               const leg = isLegendary(a);
               return (
                 <button key={a.id} onClick={() => { onSelectArtist(a.id); onClose(); }} style={{
-                  display: "flex", gap: 10, padding: "10px 16px",
-                  borderBottom: "1px solid var(--line)", width: "100%",
+                  display: "flex", gap: 12, padding: "10px 16px",
+                  width: "100%",
                   background: "transparent", cursor: "pointer", textAlign: "left",
                   alignItems: "center", border: "none", borderBottom: "1px solid var(--line)",
                   animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined,
                 }}>
-                  <div style={{ width: 4, alignSelf: "stretch", background: "var(--line-2)", borderRadius: 3, flexShrink: 0 }} />
+                  {/* A weekday can match hundreds of sets: past the first screens
+                      a row uses the reviewed photo only, never a Spotify lookup. */}
+                  {ri < 40 ? <DuoAvatar name={a.name} size={44} /> : <_ArtFace name={a.name} size={44} />}
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexWrap: "wrap" }}>
                       <span className="serif" style={{ fontSize: 20, lineHeight: 1.05, letterSpacing: -0.2 }}>{a.name}</span>
@@ -723,7 +735,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                       <span style={{ width: 6, height: 6, borderRadius: 6, background: "var(--text-3)", flexShrink: 0 }}/>
                       <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--text-2)", fontWeight: 600, textTransform: "uppercase" }}>{stage.short}</span>
                       <span style={{ color: "var(--muted)" }}>·</span>
-                      <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)" }}>{DAY_LABEL[a.day]} {setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span>
+                      <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)" }}>{dayName(a.day).slice(0, 3).toUpperCase()} {setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : <>{fmt12(a.start)}–{fmt12(a.end)}</>}</span>
                       <span style={{ color: "var(--muted)" }}>·</span>
                       <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", textTransform: "uppercase" }}>{a.genre}</span>
                     </div>
@@ -736,6 +748,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
             })}
           </>
         )}
+        <PhotoCreditLink />
       </div>
     </div>
   );
@@ -814,6 +827,51 @@ function ToastHost() {
   );
 }
 
+// ── "Starts in 5 min" (board M35) ────────────────────────────────────────
+// While Plursky is open on the night, a saved set about to start says so on
+// whatever screen you are on. No permission needed, unlike the push reminder.
+const SET_SOON_MIN = 5;
+const _setSoonSaid = new Set();
+// The saved sets starting within SET_SOON_MIN, not said yet. Same rules as
+// scheduleReminders: the weekend you are on, and your arrival time on a split.
+function savedSetsStartingSoon(savedIds, now = Date.now()) {
+  // A 5-minute push reminder already says exactly this.
+  let pushed = [];
+  try { pushed = JSON.parse(localStorage.getItem(_REMINDERS_KEY) || "[]").filter(p => p?.leadMin === SET_SOON_MIN).map(p => p.id); } catch {}
+  return activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !_setSoonSaid.has(a.id) && !pushed.includes(a.id)).map(a => {
+    if (setTimeStatus(a) !== "confirmed") return null;
+    const w = attendWindow(a, undefined, savedIds), late = !!w?.partial;
+    const at = _artistStartMs(late ? { ...a, start: w.start } : a), min = at ? Math.ceil((at - now) / 60000) : 0;
+    return min > 0 && min <= SET_SOON_MIN ? { a, min, late } : null;
+  }).filter(Boolean);
+}
+function useSetSoonNotice(state, setState) {
+  const saved = state.saved.join(",");
+  React.useEffect(() => {
+    // Today's own card is already counting down to it.
+    if ((state.tab === "home" || state.tab === "landing") && !state.artist) return;
+    const tick = () => {
+      if (document.visibilityState === "hidden" || typeof window.plurskyToast !== "function") return;
+      const soon = savedSetsStartingSoon(saved ? saved.split(",") : []);
+      if (!soon.length) return;
+      soon.forEach(x => _setSoonSaid.add(x.a.id));
+      const { a, min, late } = soon[0], stage = STAGES.find(s => s.id === a.stage)?.name;
+      window.plurskyToast(soon.length > 1
+        ? `${soon.map(x => x.a.name).join(" and ")} start within ${Math.max(...soon.map(x => x.min))} min`
+        : `${a.name} ${late ? "is your next stop" : "starts"} in ${min} min${stage ? ` · ${stage}` : ""}`, {
+        duration: 12000, defer: true, actionLabel: soon.length > 1 ? "My plan" : "View",
+        onAction: () => soon.length > 1
+          ? setState(s => ({ ...s, tab: "home", artist: null }))
+          : setState(s => ({ ...s, artist: a.id })),
+      });
+    };
+    tick();
+    const t = setInterval(tick, 20000);
+    document.addEventListener("visibilitychange", tick);
+    return () => { clearInterval(t); document.removeEventListener("visibilitychange", tick); };
+  }, [saved, state.tab, state.artist, setState]);
+}
+
 // ── Screen links (v687) ──────────────────────────────────────────────────
 // Every screen has its own address, so Back, refresh and a copied link all
 // land where you were. The URL is written FROM state (App's effect below),
@@ -834,7 +892,7 @@ const _PLK_NAV_KEY = "plursky_nav_v1";
 // tags) is carried through untouched.
 const _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
 // Tabs that may be named in an address: the boot parser's list.
-const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists"];
+const _PLK_LINK_TABS = ["home","map","lineup","spotify","me","memories","past","artists","recap"];
 function _plkNavRead() {
   try { const a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; }
 }
@@ -856,9 +914,9 @@ function plurskyScreenUrl(s, keep) {
   if (s && s.tab && s.tab !== "landing") {
     const fid = (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id) || "";
     if (fid) q.set("f", fid);
-    // A tab the boot cannot reopen (recap, survey screens) is written as the
-    // festival's Today, so a refresh lands somewhere real instead of General
-    // Home.
+    // A tab the boot cannot reopen is written as the festival's Today, so a
+    // refresh lands somewhere real. Every tab is on the list today: one left off
+    // shares Today's address, so opening it can read as a step back to Today.
     const tab = _PLK_LINK_TABS.includes(s.tab) ? s.tab : "home";
     if (tab !== "home") q.set("tab", tab);
     if (tab === "past" && s.pastEdition) q.set("edition", s.pastEdition);
@@ -911,6 +969,13 @@ function plurskyNavTo(url, replace) {
     try { window.history.back(); return; } catch {}
   }
   if (replace) _plkNavReplace(url); else _plkNavPush(url);
+}
+
+// The in-app Back list after the browser moved to a screen: a step back uses up
+// its last entry, any other jump starts it over.
+function _navStackAfter(stack, tab, artist) {
+  const last = stack[stack.length - 1];
+  return last && last.tab === tab && (last.artist || null) === artist ? stack.slice(0, -1) : [];
 }
 
 function App() {
@@ -979,7 +1044,7 @@ function App() {
     return () => window.removeEventListener("plursky-spotify-connect", onConnect);
   }, []);
   const { perm: notifPerm, showLocal } = useNotifications();
-  const [state, setState] = React.useState(() => {
+  const [state, setStateRaw] = React.useState(() => {
     let saved;
     try {
       const raw = localStorage.getItem(_SAVED_KEY);
@@ -1050,7 +1115,7 @@ function App() {
     const dlFrom   = params.get("from"); // optional friend name
     const dlCrew   = params.get("crew"); // crew code from a shared invite link
     const validArtist = dlArtist && ARTISTS.find(a => a.id === dlArtist) ? dlArtist : null;
-    const validTab    = ["home","map","lineup","spotify","me","memories","past","artists"].includes(dlTab) ? dlTab : null;
+    const validTab    = _PLK_LINK_TABS.includes(dlTab) ? dlTab : null;
     // ?tab=past&edition=<id>: a festival page's "Look back" link. Only the
     // shape is checked here; HistoricalEditionView opens an id only if the
     // library index lists it, so a bad id reads "not in the library".
@@ -1064,20 +1129,11 @@ function App() {
       ? dlLineup.split(",").map(s => s.trim()).filter(id => ARTISTS.find(a => a.id === id))
       : [];
     const validFrom = (dlFrom || "").slice(0, 24).replace(/[^a-zA-Z0-9 _.-]/g, "") || null;
-    // Crew codes are short alphanumerics — sanitise hard so a malformed link
-    // can't poison the localStorage key that scopes our presence channel.
+    // Crew codes are short alphanumerics — sanitise hard. A link only asks: the
+    // CrewCard shows the invitation, and nothing about this person is shared
+    // with that crew until they press Join.
     const validCrew = (dlCrew || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || null;
-    if (validCrew) {
-      try { localStorage.setItem("plursky_group_code", validCrew); } catch {}
-      // Flag for CrewCard mount to auto-join the broadcast channel — otherwise
-      // a friend who opens the share link sets the code locally but never
-      // subscribes, so neither side sees the other in the crew.
-      try { localStorage.setItem("plursky_crew_autojoin", "1"); } catch {}
-      // Migrate any active presence to the crew-scoped channel. Safe no-op if
-      // the user hasn't joined presence yet — sbPresenceJoin will pick the
-      // crew channel automatically the next time it's called.
-      try { window.sbPresenceRefresh?.(); } catch {}
-    }
+    if (validCrew) try { localStorage.setItem("plursky_crew_invite_v1", validCrew); } catch {}
 
     // Clean the URL without reloading (so back button / sharing still works)
     if (dlArtist || dlTab || dlStage || dlDay || dlLineup || dlFrom || dlCrew) {
@@ -1125,7 +1181,7 @@ function App() {
     const bootTab = (validStage ? "lineup" : validTab) || (validCrew ? "me" : null);
     return {
       // Crew deep-link without an explicit tab routes to Me so CrewCard mounts
-      // and auto-joins (otherwise the friend never subscribes to broadcasts).
+      // and shows the invitation.
       tab:             bootTab || (deepLinked || enteredFromLanding ? "home" : "landing"),
       saved:           saved ?? [],
       spotifyConnected: spotifyTokenValid(),
@@ -1139,9 +1195,25 @@ function App() {
     };
   });
 
+  // Screens spread `state` from the render they were drawn in, and some write it
+  // back after a wait. The saved list they carry along may be older than a cloud
+  // merge, and is never what they meant to change: keep today's.
+  const pastSaved = React.useRef(new WeakSet()).current;
+  const setState = React.useCallback((next) => setStateRaw(cur => {
+    const out = typeof next === "function" ? next(cur) : next;
+    pastSaved.add(cur.saved);
+    return out.saved !== cur.saved && pastSaved.has(out.saved) ? { ...out, saved: cur.saved } : out;
+  }), []);
+
+  // Every screen's save and un-save passes through here, so the cloud merge
+  // knows when each one happened.
+  const savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
+    try { window.sbNoteSavedChange?.(savedBefore.current, state.saved); } catch {}
+    savedBefore.current = state.saved;
     try { localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved)); } catch {}
   }, [state.saved]);
+  useCrewMembership(state.saved);
 
   React.useEffect(() => {
     const applyUrlParams = (rawUrl) => {
@@ -1150,7 +1222,7 @@ function App() {
         const raw = u.search || (u.hash?.startsWith("#?") ? u.hash.slice(1) : "");
         const params = new URLSearchParams(raw);
         const tab = params.get("tab");
-        if (["home","map","lineup","spotify","me","memories","past","artists"].includes(tab)) {
+        if (_PLK_LINK_TABS.includes(tab)) {
           const edition = params.get("edition");
           const pastEdition = tab === "past" && /^[a-z0-9-]+-\d{4}$/.test(edition || "") ? edition : null;
           setState(prev => ({ ...prev, tab, ...(tab === "past" ? { pastEdition } : {}) }));
@@ -1177,17 +1249,6 @@ function App() {
     return () => { try { sub?.remove?.(); } catch {}; delete window.plurskyApplyUrlParams; };
   }, []);
 
-  React.useEffect(() => {
-    if (!state.saved.length) return;
-    const id = setTimeout(async () => {
-      try {
-        const user = await window.sbGetUser?.();
-        if (user) await window.sbPush?.(state.saved);
-      } catch {}
-    }, 3000);
-    return () => clearTimeout(id);
-  }, [state.saved.join(",")]);
-
   const _pushNav = React.useCallback((next) => {
     setState(prev => ({
       ...prev,
@@ -1196,11 +1257,15 @@ function App() {
     }));
   }, []);
 
+  // With nothing behind it (the screen was opened from a link or a refresh),
+  // Back closes the artist, or goes up to the tab the screen lives under. It
+  // used to change nothing on Artists, Past festivals and Recap.
   const _popNav = React.useCallback(() => {
     setState(prev => {
       const stack = [...(prev._navStack || [])];
       const entry = stack.pop();
-      if (!entry) return { ...prev, artist: null };
+      if (!entry) return prev.artist ? { ...prev, artist: null }
+        : { ...prev, tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me", pastEdition: null };
       return { ...prev, ...entry, _navStack: stack };
     });
   }, []);
@@ -1261,6 +1326,7 @@ function App() {
       _navFollowRef.current = true;
       setState(p => ({
         ...p, tab: nextTab, artist: nextArtist,
+        _navStack: _navStackAfter(p._navStack || [], nextTab, nextArtist),
         // A look-back's cap holds while Back/Forward stays on that festival.
         ...(nextTab === "past" ? { pastEdition: nextEdition, pastBefore: nextEdition && p.pastEdition
           && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null } : {}),
@@ -1310,6 +1376,21 @@ function App() {
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
 
+  useSetSoonNotice(state, setState);
+
+  // Read this account's cloud row once per open, before anything is pushed, so a
+  // new phone or browser gets the backup instead of overwriting it.
+  React.useEffect(() => {
+    if (!window.sbUseCloudState) return;
+    window.sbUseCloudState(setState);
+    const merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
+    merge();
+    // Back online: merge, and send what was saved while offline.
+    const send = () => window.sbPushMoments?.()?.catch?.(() => {});
+    window.addEventListener("online", send);
+    return () => window.removeEventListener("online", send);
+  }, []);
+
   // Cloud-backup auto-push: when the user is signed in to Supabase, push their
   // saved lineup + notes 1s after the most recent change. Silent — the cloud
   // card already shows sync status. When NOT signed in, fire a one-time toast
@@ -1320,15 +1401,14 @@ function App() {
       if (cancelled) return;
       try {
         const user = window.sbGetUser ? await window.sbGetUser() : null;
+        if (cancelled) return; // the list changed while we waited; its own timer pushes it
         // The `!state.saved.length` early-return that used to sit here blocked
         // the PUSH as well as the nudge. Two things broke: a note-only or
         // moment-only user never synced at all, and un-saving your LAST artist
         // never propagated — the server kept the stale artist_ids forever. The
         // nudge toast still waits for a real save; the push no longer does.
         if (user && window.sbPush) {
-          let notes = {};
-          try { notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-          await window.sbPush(state.saved, notes);
+          await window.sbPush(state.saved);
         } else if (state.saved.length) {
           const seen = (() => { try { return localStorage.getItem("cloud_nudge_seen") === "1"; } catch { return false; } })();
           if (!seen && typeof window.plurskyToast === "function") {
@@ -1426,7 +1506,7 @@ function App() {
               active={meFold.includes(state.tab) ? "me" : state.tab}
               current={state.artist ? null : state.tab}
               railOnly={!!state.artist}
-              onChange={t => setState({ ...state, tab: t, artist: null })}
+              onChange={t => setState({ ...state, tab: t, artist: null, _navStack: [] })}
             />
           );
         })()}
@@ -1480,6 +1560,11 @@ styleTag.textContent = `
   @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
   button:active { opacity: 0.75; }
+  /* A small button with a full 44px finger target: looks the same, taps easier. */
+  /* The map's credits button sits above the search sheet, not under it. */
+  [data-wide="full"] .maplibregl-ctrl-bottom-right { bottom: 128px; }
+  .hit { position: relative; }
+  .hit::after { content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
   @keyframes confetti-fall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
 `;
 document.head.appendChild(styleTag);
@@ -1610,9 +1695,9 @@ function SetStartingCinematic() {
   const { artist: a, stage, minsLeft } = show;
   const vfx = _genreToVfx(a.genre);
   return (
-    <div style={{
+    <div className="media-scope" style={{
       position: "fixed", inset: 0, zIndex: 9998,
-      background: "rgba(var(--shade-rgb),0.92)", color: "var(--ink)",
+      background: "rgba(var(--shade-rgb),0.92)", color: "var(--media-ink)",
       display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
       animation: "fadeIn 0.5s ease-out",
       backdropFilter: "blur(12px)",
@@ -1624,7 +1709,7 @@ function SetStartingCinematic() {
       }}/>
       <div style={{ position: "relative", textAlign: "center", padding: "0 32px" }}>
         <div className="mono" style={{
-          fontSize: 10, letterSpacing: 3, color: "var(--signal-ink)", fontWeight: 800, marginBottom: 12,
+          fontSize: 10, letterSpacing: 3, color: "var(--media-ink)", fontWeight: 800, marginBottom: 12,
           animation: "vfx-pulse 1.5s ease-in-out infinite",
         }}>SET STARTING</div>
         <div className="serif" style={{

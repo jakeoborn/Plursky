@@ -1,22 +1,24 @@
 {
   "id": "sunset-on-the-river-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "groovecruisechris.com",
-    "url": "https://www.groovecruisechris.com/official-lineup-announced-sunset-music-festival-2016/",
-    "title": "Official Lineup Announced for Sunset Music Festival 2016",
-    "publisher": "Groove Cruise Chris",
-    "published": "2016-03-22",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "festivalsurvivalguide.com",
+    "url": "https://festivalsurvivalguide.com/sunset-music-festival-2016-festival-guide/",
+    "title": "Sunset Music Festival 2016 – Festival Guide",
+    "publisher": "Festival Survival Guide",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "b285926f340db732b7f8e1f9b2d31298b8b42513ed84f635b7aa33570e50cac0",
-    "bytes": 1557
+    "sha256": "d38a3ce7b1599bbf2cd1ca805e57c54f69a1519734862fb541a603374b687436",
+    "bytes": 4600
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "DAY 1: SATURDAY, MAY 28",
+      "2": "DAY 2: SUNDAY, MAY 29"
+    }
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +29,15 @@
     "evidence": "https://www.fox13news.com/news/review-of-sunset-music-festival-associated-deaths-complete",
     "published": "2016-08-26"
   },
-  "note": "A fan blog's copy of the official lineup announced on 22 March 2016, in alphabetical order and without days; later changes are not shown.",
   "verified": {
-    "billings": 49,
-    "inSourceText": true
+    "billings": 55,
+    "inSourceText": true,
+    "sets": 55
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Sunset Stage",
+    "Eclipse Stage",
+    "Horizon Stage"
+  ],
   "dropped": []
 }

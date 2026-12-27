@@ -33,32 +33,28 @@ import { serverReady } from "./lib/server-ready.mjs";
 import { wireVendor } from "./lib/vendor-cdn.mjs";
 import { pastEditionsFor, sourceDate } from "./lib/festival-page-data.mjs";
 import { loadRegistry } from "./lib/load-registry.mjs";
-import { sourceShort } from "./historical/unofficial.mjs";
 
 const ROOT = process.cwd();
 const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8"));
 // What a look-back may claim about its source, stated here and not read from
 // the generator: a Wayback capture is "archived"; an official_sources edition
 // can date from a re-hosted graphic's publish date, so it says "latest source".
-// An unofficial lineup (a fan-made timetable, an article) was read, not archived.
-const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "Festival timetable read" : "Source read", app: "source read" }
+// A record read elsewhere (a timetable site, an article) claims nothing here:
+// its source is on the year's own page and in the app's (i) sheet (Jake, 2026-12-27).
+const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "From the festival's own timetable" : null }
   : ed.provenance?.extractionMethod === "official_sources"
-  ? { page: "Latest official source", app: "latest source" } : { page: "Official source archived", app: "source archived" };
+  ? { page: "From official sources" } : { page: "Official source archived" };
 // A live_dataset edition is the schedule the app itself showed during the
 // festival: it was read, not archived, and its source may be a third-party
 // site. Its read date can be a whole day or only a month ("May 2026").
 const live = ed => ed.provenance?.extractionMethod === "live_dataset" ? (() => {
   const s = ed.provenance.sources?.scheduleSource || {};
   let site = ""; try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
-  const at = s.observedAt || "", [y, m, d] = at.split("-").map(Number);
-  const read = /^\d{4}-\d{2}-\d{2}$/.test(at) ? `${MON[m - 1]} ${d}, ${y}` : /^\d{4}-\d{2}$/.test(at) ? `${MON[m - 1]} ${y}` : "";
-  return { official: s.official === true, site, read };
+  return { official: s.official === true, site };
 })() : null;
-// An unofficial schedule names its source (historical.jsx _histUnofficialTag).
-const unofficialTag = src => `from ${sourceShort(src)}`;
-const frozenLabel = (ed, year) => { const l = live(ed); return ed.provenance?.unofficial ? `${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"} · ${unofficialTag(ed.provenance.source)}` : l ? `${year} schedule · ${l.official ? "from the festival's own schedule" : `from ${l.site}`}` : `Official ${year} schedule · archived`; };
-const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const dateLabel = iso => { const [y, m, d] = iso.split("-").map(Number); return `${MON[m - 1]} ${d}, ${y}`; };
+// The app's header: "Official" only for a schedule read from the festival
+// itself, and never where a record was read (that is in the (i) sheet).
+const frozenLabel = (ed, year) => `${ed.provenance?.unofficial || live(ed) ? "" : "Official "}${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"}${ed.completeness === "selected_stages" ? " · some stages" : ""}`;
 const INDEX = H("index.json");
 const SHOTS = process.env.PLURSKY_PAST_SHOTS;
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
@@ -108,9 +104,12 @@ for (const f of REG) {
   ok(section.includes(`<span class="chip chip-past">Past edition</span>${lb.name}`), `/f/${id}/ look-back does not name ${lb.name} as a Past edition`);
   ok(section.includes(`href="/?tab=past&amp;edition=${lb.id}"`), `/f/${id}/ look-back does not link to ${lb.id}`);
   const lbEd = H(`editions/${lb.id}.json`), lv = live(lbEd), src = sourceDate(lbEd);
+  const NAMED = /clashfinder|tryhumble|fan-made|unofficial/i;
+  ok(!NAMED.test(html.replace(/<script[\s\S]*?<\/script>/g, "")), `/f/${id}/ names a past year's timetable source`);
   const want = lv ? `the schedule Plursky showed during the festival, read from ${lv.official ? "the festival's own schedule" : lv.site}.`
-    : src && `${wording(lbEd).page} ${dateLabel(src.date)}.`;
-  ok(!!want && section.includes(want), `/f/${id}/ look-back does not say "${want}" for its source`);
+    : src && wording(lbEd).page && `${wording(lbEd).page}.`;
+  ok(!/\b(read|checked|archived|source) (on )?[A-Z][a-z]{2} \d/.test(section), `/f/${id}/ look-back prints the day its source was read`);
+  ok(want ? section.includes(want) : !/official/i.test(section), `/f/${id}/ look-back says the wrong thing about its source (want ${want || "no claim"})`);
   if (lv) ok(!/archived|Official source/.test(section), `/f/${id}/ look-back calls a schedule read during the festival archived or official`);
   ok(lb.completeness === "lineup_only" ? section.includes("Set times not verified for this edition") : section.includes(`${lb.counts.sets} sets on ${lb.counts.stages} stages`),
     `/f/${id}/ look-back misstates what the ${lb.year} record holds`);
@@ -212,9 +211,8 @@ try {
     await page.locator("[data-edition-status]").waitFor({ timeout: 10000 });
     await page.locator("[data-stage]").first().waitFor({ timeout: 10000 });
     const status = await page.locator("[data-edition-status]").textContent();
-    const src = sourceDate(ed), lv = live(ed), want = lv ? lv.read && `· source read ${lv.read}` : src && `· ${wording(ed).app} ${dateLabel(src.date)}`;
-    ok(status.startsWith("Past edition · ") && status.includes(String(lb.year)) && !!want && status.endsWith(want),
-      `the look-back does not say Past edition, its dates and "${want}": "${status}"`);
+    ok(status.startsWith("Past edition · ") && status.includes(String(lb.year)) && !/source|read|archived|checked/i.test(status),
+      `the look-back does not say Past edition and its dates, with no day the source was read: "${status}"`);
     ok(await page.getByText(frozenLabel(ed, lb.year), { exact: true }).count() === 1, `the look-back is not labelled "${frozenLabel(ed, lb.year)}"`);
     ok(await page.getByText(String(yearOf(Q.id))).count() === 0, `the ${lb.year} look-back shows the year ${yearOf(Q.id)}`);
     const d1 = ed.sets.filter(s => s.day === 1).length;
@@ -269,7 +267,7 @@ try {
   try {
 
     // Prefer a festival with a long archive, so the fold (W17) is exercised.
-    const withEd = REG.find(f => f.available && pastEditionsFor(f.config.id).length > 4) || REG.find(f => f.available && pastEditionsFor(f.config.id).length);
+    const withEd = REG.find(f => f.available && pastEditionsFor(f.config.id).length > 7) || REG.find(f => f.available && pastEditionsFor(f.config.id).length);
     const without = REG.find(f => f.available && !pastEditionsFor(f.config.id).length && !f.config.id.startsWith("edc-orlando"));
     for (const [f, want] of [[withEd, true], [without, false]]) {
       if (!f) { ok(false, `no available festival ${want ? "with" : "without"} past editions to test Home on`); continue; }
@@ -280,15 +278,21 @@ try {
       const eds = pastEditionsFor(f.config.id);
       if (want) {
         await page.getByRole("heading", { name: "Past editions" }).waitFor({ timeout: 15000 }).catch(() => {});
-        // More than four editions fold to the newest three plus one "Show all N years" row (W17).
+        // The newest year leads and the rest are three across: no card
+        // names its source, and a long archive folds behind one tile (W17).
+        const sec = page.locator('section[aria-labelledby="past-editions-h"]');
+        ok(!/clashfinder|tryhumble|fan-made|unofficial|\bfrom\b/i.test(await sec.innerText()), `${f.config.id} Home names a past year's source`);
+        const h = await sec.evaluate(el => el.getBoundingClientRect().height);
+        ok(h < 660, `${f.config.id} Home's past editions are ${Math.round(h)}px tall`);
+        ok(await sec.locator(".pe-lead").count() === 1 && (await sec.locator(".pe-lead").getAttribute("data-past-year")) === String(eds[0].year), `${f.config.id} Home does not lead with ${eds[0].year}`);
         const more = page.locator("[data-past-more]");
-        if (eds.length > 4) {
-          ok(await more.count() === 1 && (await more.textContent()).includes(`Show all ${eds.length} years`), `${f.config.id} Home does not fold ${eds.length} past editions behind "Show all ${eds.length} years"`);
-          ok(await page.getByRole("button", { name: /^Look back: / }).count() === 3, `${f.config.id} Home shows more than three past editions before "Show all"`);
+        if (eds.length > 7) {
+          ok(await more.count() === 1 && await more.getAttribute("aria-label") === `Show all ${eds.length} years`, `${f.config.id} Home does not fold ${eds.length} past editions`);
+          ok(await page.getByRole("button", { name: /^Look back: / }).count() === 6, `${f.config.id} Home shows more than six past editions before the fold`);
           await more.click().catch(() => {});
         } else ok(await more.count() === 0, `${f.config.id} Home folds ${eds.length} past editions`);
         for (const e of eds) ok(await page.getByRole("button", { name: new RegExp(`^Look back: ${e.year}`) }).count() === 1, `${f.config.id} Home does not offer "Look back: ${e.year}"`);
-        console.log(`  · Home past editions checked on ${f.config.id} (${eds.length} editions${eds.length > 4 ? ", folded" : ""})`);
+        console.log(`  · Home past editions checked on ${f.config.id} (${eds.length} editions)`);
         await page.getByRole("heading", { name: "Past editions" }).scrollIntoViewIfNeeded().catch(() => {});
         await noSideScroll(page, `${f.config.id} Home`);
         await shot(page, "lookback-4-home");

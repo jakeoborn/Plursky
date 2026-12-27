@@ -116,8 +116,9 @@ for (const id of readdirSync(join(ROOT, 'f')).sort()) {
     const row = rows.get(anchor);
     if (!row) { check(false, `${id}: event ${e.uid} points at #${anchor}, which is not a set row on the page`); continue; }
     const at = local(e.start, tz);
-    const h = +row.hm.slice(0, 2);
-    const wantYmd = h < lib.LATE_NIGHT_HOUR ? nextDay(row.ymd) : row.ymd;
+    // The page dates a set after midnight on the day it really starts, as the
+    // calendar does, so the two must agree with no adjustment.
+    const wantYmd = row.ymd;
     compared++;
     if (at.hm !== row.hm.padStart(5, '0') || at.ymd !== wantYmd) check(false, `${id}: ${e.uid} starts ${at.ymd} ${at.hm} ${tz}, page row says ${wantYmd} ${row.hm}`);
     if (!row.end) { if (e.end !== null) check(false, `${id}: ${e.uid} has DTEND ${e.end} but its page row prints no end`); continue; }

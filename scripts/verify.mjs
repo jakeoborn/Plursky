@@ -428,7 +428,8 @@ if (fdata.length) {
 //                  on, and failing an unrelated PR for it teaches everyone to
 //                  ignore a red tick. Owned by .github/workflows/page-freshness.yml,
 //                  which runs the same script daily with --check-strict and,
-//                  when it fails, opens a regen PR from a bot/ branch.
+//                  when only the date moved, refreshes main itself
+//                  (refresh-calendar-pages.mjs); otherwise it opens a PR.
 //
 // So this gate deliberately runs the CALENDAR-TOLERANT --check: it renders each
 // stub on both sides of its end date and accepts either, which means a registry
@@ -2773,6 +2774,28 @@ for (const [script, label] of [
   }
 }
 {
+  console.log("▸ Cloud backup gate — a device merges the account's row before it writes over it");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-cloud-backup.mjs", "--self-test"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 120000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Cloud backup failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
+  console.log("▸ Cloud backup in the app — the account's saves arrive, a tap and an un-save reach it, then it goes quiet");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-cloud-backup-app.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Cloud backup in the app failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
   console.log("▸ Share mark — plursky.com on exported cards reads at feed size (board M24)");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-share-mark.mjs"],
@@ -3101,6 +3124,19 @@ for (const [script, label] of [
   }
 }
 
+// The daily refresh that pushes date-only page changes to main by itself.
+{
+  console.log("▸ Calendar refresh gate — only date-driven page changes reach main without a person");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-refresh-calendar-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`calendar refresh failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // Issue #740: the Pages deploy names its artifact per run attempt, waits
 // (bounded) for it to be listed, and deploys that same name.
 {
@@ -3238,6 +3274,63 @@ for (const [script, label] of [
     fail(`festival gallery failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// Climbing now: the right acts on the right upcoming /f/ pages, none on ended ones.
+{
+  console.log("▸ Climbing now — each act on every upcoming festival it is billed at");
+  try {
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-climbing-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`climbing now failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+// Insider guides: the Listen button on /f/ pages plays, and a stale guide hides.
+{
+  console.log("▸ Insider guides — Listen plays the recording, words on the page, stale guides hide");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-insider-guides.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`insider guides failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
+  console.log("▸ Photo pages: reviewed photos only under names, tiles filled, the archive folds, the guide plays");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-photo-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`photo pages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+{
+  console.log("▸ Climbing now in the app: right acts on the right day, both sets shown, worded as a pattern");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-climbing-app.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`climbing in the app failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+// Safety & care on the Me tab opens the active festival's own page (board C54).
+{
+  console.log("▸ Safety links — each festival opens its own safety page, and no row without a source");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-safety-links.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`safety links failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // The landing opens on a picture that runs from dusk to sunrise as you scroll.
 // Its text has no CSS background to check, so the gate reads the pixels behind it.
 {
@@ -3249,6 +3342,18 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`landing night failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+// The web pages open on the same field. Same method: the pixels behind each line.
+{
+  console.log("▸ Night pages — text on the scenes, titles, posters and fonts on 16 pages");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-night-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`night pages failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 // Item 6: festival list rows carry official art from the festival-art ledger
@@ -3292,6 +3397,21 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`film strip names failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── Past breakages no other gate looks at ─────────────────────────────────
+// ops/regressions.json lists every breakage shipped and the check that stops
+// each one; the cases here are the ones only a running screen can show.
+{
+  console.log("▸ Past breakages — calendar times, covered buttons, search by day, the map's style button");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-past-breakages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`past breakages failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -3942,6 +4062,21 @@ for (const [label, file] of [
   }
 }
 
+// ── Spotify photos on the public artist pages (artist-face.js): a photo only
+// for a confirmed artist, whole, with Spotify's logo and link; and the name a
+// billing's photo is looked up by.
+{
+  console.log("▸ Artist page faces — the right artist's Spotify photo or the letter");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-artist-face.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`artist page faces failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── Artist photo machine (machine.jsx): the swatch hook and the artist hero
 // share one table. Exhaustive (every state × event pair handled or a written-
 // down no-op), every rule stepped, a write during a lookup comes up with no
@@ -4083,9 +4218,9 @@ for (const [label, file] of [
 // Target size, accessible names, heading structure, horizontal pan, clipping,
 // text-over-text and reduced motion, at 393 and 320 CSS px and again with
 // every font size doubled. The doubling is a PROXY for iOS Dynamic Type at
-// 200% — Plursky styles in px with no text-size-adjust, so Dynamic Type does
-// not scale it today — and it is what surfaced the px line-heights that made
-// a scaled title print through the eyebrow above it.
+// 200%, past the 135% the app follows the iPhone to today (1z-b5g), and it is
+// what surfaced the px line-heights that made a scaled title print through
+// the eyebrow above it.
 {
   console.log("▸ Memories-a11y gate — 44x44, headings, no pan/clip/overlap, at normal and 200% type");
   try {
@@ -4095,6 +4230,22 @@ for (const [label, file] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`memories a11y failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b5g. Text follows the iPhone's text size ───────────────────────────
+// Eight screens at 393 and 320px, at the default step and the top of the
+// standard slider: reading text grows, the tab bar does not, nothing pans,
+// clips or breaks inside a word, and a fitted name is never scaled twice.
+{
+  console.log("▸ Text-size gate — reading text follows the iPhone's setting on every main screen");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-text-size.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`text size failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -4225,6 +4376,9 @@ for (const [label, file] of [
     // The career look-back: every time, move and count traced to the rows.
     process.stdout.write(execFileSync(process.execPath, ["scripts/test-career-lookback.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+    // Releases and background: every fact traced to data/artists/facts.json.
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-artist-facts.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
@@ -4351,6 +4505,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   }
 }
 
+// ── 1z-b8e2. Photo credits page ──────────────────────────────────────────
+// Pictures carry no credit line, so photo-credits.html must name every
+// photographer, source and licence the three photo ledgers hold.
+{
+  console.log("▸ Photo credits gate — every shown photo has its row, no line on a picture");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-photo-credits.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    const out = execFileSync(process.execPath, ["scripts/test-photo-credits.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`photo credits failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
 // ── 1z-b8f. Past festival year pages ──────────────────────────────────────
 // past/ is generated from the Past Festivals library: --check fails on a stale
 // page, an orphan or a stale sitemap-past.xml, and the test holds every set and
@@ -4365,6 +4534,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`past pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8g. Who did you see first (/first/) ───────────────────────────────
+// first/data.json is generated from data/artists/careers.json: --check fails
+// when it is stale, and the test reads every line again from the records, then
+// picks, removes, shares and opens a shared list in a browser.
+{
+  console.log("▸ Saw-first gate — every early and later set is in the records, picks stay yours");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-saw-first.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-saw-first.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`saw first failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
   }
 }
 
@@ -5004,6 +5188,70 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`crew radar failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// A crew lasts from Join until Leave, across tabs and reloads, and Leave stops
+// this phone sending its name and picks.
+{
+  console.log("▸ Crew membership gate — Join to Leave, across tabs and reloads; nothing sent after Leave");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-crew-membership.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`crew membership failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// The iPhone app's location goes through its own plugin, so iOS asks once and by name.
+{
+  console.log("▸ Native location gate — one request, the browser's callbacks, nothing left running");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-native-location.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`native location failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── What other people can send ───────────────────────────────────────────
+{
+  console.log("▸ Crew chat gate — a room loads by its code and hears only its own channel");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-crew-chat.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`crew chat failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
+  console.log("▸ Direct message gate — only the two people in a thread can open it or hear it");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-private-messages.mjs", "--self-test"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`direct messages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
+  console.log("▸ Outside input gate — an invitation link asks first, a crewmate name stays text, sign-in uses pkce");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-outside-input.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`outside input failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

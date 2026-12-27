@@ -7,11 +7,11 @@
 //   id + deed, Commons page and changes; every series is a registry series.
 //   Never official festival-art/ on a public page.
 //   Pages: every /f/ page of a series with photos has the Photos section with
-//   one credited figure per photo and the first photo as the poster's art;
+//   one figure per photo and the first photo as the poster's art;
 //   pages without photos have neither.
 //   Wiring: index.html loads the ledger, sw.js precaches it, build.mjs copies
 //   it (the photos stay on the web), and the Today page renders the strip
-//   with a PhotoCredit per frame (rendered at 390 and 320).
+//   photos only (rendered at 390 and 320).
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -93,8 +93,9 @@ for (const f of REG) {
   const figs = sec.match(/<figure>/g) || [];
   check(figs.length === pics.length, `/f/${id}/: one figure per photo (${figs.length} of ${pics.length})`);
   for (const p of pics) {
-    check(sec.includes(`src="/${p.file}"`) && sec.includes(p.licenseUrl), `/f/${id}/: ${p.file} shown with its licence deed`);
+    check(sec.includes(`src="/${p.file}"`) && !sec.includes(p.licenseUrl), `/f/${id}/: ${p.file} shown, no credit line on it`);
   }
+  check(html.includes(`href="/photo-credits.html#g-${seriesOf(id)}"`), `/f/${id}/: links its photo credits`);
   check(!/alt=""/.test(sec), `/f/${id}/: every photo has alt text`);
   check(html.includes(`class="poster-art has-photo"`) && html.includes(`<img class="photo" src="/${pics[0].file}"`), `/f/${id}/: the poster's art is the first photo`);
   check(html.includes('href="#photos-h"'), `/f/${id}/: the jump bar links Photos`);
@@ -147,7 +148,7 @@ try {
         const items = [...sec.querySelectorAll("[data-np-gallery-photo]")];
         return {
           n: items.length,
-          credited: items.filter(li => li.querySelector('[aria-label^="Photo credit:"] a[href*="commons.wikimedia.org"]') && li.querySelector('a[href*="creativecommons.org"]')).length,
+          captions: items.filter(li => li.textContent.trim()).length,
           alts: items.filter(li => (li.querySelector("img")?.alt || "").length > 3).length,
           loaded: items.slice(0, 1).every(li => li.querySelector("img").complete && li.querySelector("img").naturalWidth > 0),
           heading: sec.querySelector("h2")?.textContent || "", name: String(window.FESTIVAL_CONFIG?.name || "").replace(/\s+\d{4}$/, "").toUpperCase(),
@@ -156,7 +157,7 @@ try {
       });
       const want = (G[seriesOf(FEST)] || []).length;
       check(r.n === want, `${tag}: one frame per photo (${r.n} of ${want})`);
-      check(r.credited === r.n, `${tag}: every frame carries its PhotoCredit (${r.credited})`);
+      check(r.captions === 0, `${tag}: photos only, no text under a frame (${r.captions})`);
       check(r.alts === r.n, `${tag}: every frame has alt text`);
       check(r.loaded, `${tag}: the first photo loads`);
       check(r.name && r.heading.trim() === `PHOTOS FROM ${r.name}`, `${tag}: heading names the festival (${r.heading})`);
@@ -168,4 +169,4 @@ try {
   await browser.close();
 } finally { server.kill(); }
 if (failed) { console.log(`✗ festival gallery: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ festival gallery: ${checks} checks (${photos} Commons photos in ${keys.length} galleries, credited on ${withPhotos} festival pages and the Today page)`);
+console.log(`✓ festival gallery: ${checks} checks (${photos} Commons photos in ${keys.length} galleries, shown on ${withPhotos} festival pages and the Today page)`);

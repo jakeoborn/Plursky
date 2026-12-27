@@ -53,14 +53,16 @@ export function sourceDate(edition) {
   const ts = (pv.captures || []).map(c => c.captureTimestamp || c.pageCapture || c.imageCapture || (c.published || c.fetchedAt)?.replace(/-/g, ''))
     .filter(t => /^\d{8}/.test(t || '')).sort().pop();
   if (!ts) {
-    // A 2026 edition kept from the app's live schedule: when that was read.
+    // A 2026 edition kept from the app's live schedule: when that was read. Its
+    // summary already names the source, so it has no label of its own.
     const at = pv.extractionMethod === 'live_dataset' ? pv.sources?.scheduleSource?.observedAt || '' : '';
-    return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: 'Schedule source read' } : null;
+    return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: null } : null;
   }
   const latest = pv.extractionMethod === 'official_sources';
-  // An unofficial lineup (a fan-made timetable, an article) was read, not archived.
+  // A lineup or timetable read elsewhere claims nothing here: the edition's own
+  // page lists where it was read, under Sources (Jake, 2026-12-27).
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
-    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'Festival timetable read' : 'Source read') : latest ? 'Latest official source' : 'Official source archived' };
+    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'From the festival\'s own timetable' : null) : latest ? 'From official sources' : 'Official source archived' };
 }
 
 function emptyDaysOf(id, root) {
@@ -180,36 +182,17 @@ export function hoursMatchEdition(h, dates) {
   const ed = editionStart(dates);
   if (!h || !h.dated || !ed) return false;
   const q = String(h.dated), year = (q.match(/\b(?:19|20)\d{2}\b/) || [])[0];
-  const days = [...q.matchAll(/\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\b/g)].filter(m => MON.includes(m[1].toLowerCase()));
+  const days = [...q.matchAll(/\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})(?:st|nd|rd|th)?\b/g)].filter(m => MON.includes(m[1].toLowerCase()));
   return +year === ed.year && days.some(m => m[1].toLowerCase() === ed.mon && +m[2] === ed.day);
 }
 export const editionHours = cfg => (cfg && hoursMatchEdition(cfg.hours, cfg.dates) ? cfg.hours : null);
 
-// "Checked on <date>" (SPEC-206 C): the newest date a source for this edition
-// was actually read, taken only from the observedAt fields the data records
-// for the facts the page shows (official site, lineup, set times, map, hours).
-// Never TODAY, never the page's lastmod, and never the colour source in
-// cfg.print, so the stamp cannot claim a check that did not happen. A
-// festival with no recorded read gets no stamp.
-const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
 // Organizer schedule links are separate from ingested scheduleSource data.
 // The edition key prevents a rolling organizer URL from wiring other years.
 export function officialScheduleLink(id) {
   return id === 'edc-thailand-2026'
     ? { url: 'https://thailand.edc.com/en/set-times/', observedAt: '2026-12-13' }
     : null;
-}
-
-export function checkedOn(cfg) {
-  if (!cfg) return null;
-  // Only a source the page lists (it has a link) counts, so the stamp's date
-  // is always the read date printed on one of the page's Sources rows. It is
-  // the NEWEST read, so the page says "Sources last checked on", never that
-  // every source was checked that day.
-  const site = cfg.officialEvent && cfg.officialEvent.website ? cfg.officialEvent : null;
-  const reads = [site, cfg.lineupSource, cfg.scheduleSource, cfg.mapSource, editionHours(cfg)]
-    .filter(s => s && (s.url || s.website)).map(s => s.observedAt).filter(d => ISO_DAY.test(String(d || '')));
-  return reads.sort().pop() || null;
 }
 
 // Amenity TYPES and counts, never positions: a list of what the app carries

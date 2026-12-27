@@ -1,80 +1,76 @@
 {
   "id": "lollapalooza-chile-2016",
-  "method": "official_lineup_html",
-  "format": "lollacl-por-dia",
-  "official": "http://www.lollapaloozacl.com/lineupdiario2016/",
-  "window": [
-    "20160101",
-    "20160320"
-  ],
-  "chosen": "20160312181051",
-  "archivedUrl": "https://web.archive.org/web/20160312181051/http://www.lollapaloozacl.com/lineupdiario2016/",
-  "sha256": "c4726952358baef0da1ce069a8120a4e7948f21a0c7f60ff35d6021317153126",
-  "title": "Lineup Por día | Lollapalooza Chile",
-  "relayedVia": "firecrawl",
-  "stageOrder": [
-    "Kidzapalooza"
-  ],
-  "creditsNotKept": [
-    {
-      "date": "2016-03-19",
-      "stage": "Kidzapalooza",
-      "artist": "MAGIA REAL",
-      "credit": "Jean Paul Olhaberry & Boris Krivoss"
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "press",
+    "site": "potq.net",
+    "url": "https://www.potq.net/noticias/lollapalooza-chile-anuncia-los-horarios-de-su-edicion-2016/",
+    "title": "Lollapalooza Chile anuncia los horarios de su edición 2016",
+    "publisher": "POTQ Magazine",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
+    "scope": "full",
+    "sha256": "a16f2adfcfce98922402c0424cdcd2976e175531ab3aa94f1b918d071b909dcb",
+    "bytes": 2162
+  },
+  "printed": {
+    "days": {
+      "1": "Día 1 – Sábado 19 de marzo",
+      "2": "Día 2 – Domingo 20 de marzo"
     }
-  ],
-  "considered": [
-    {
-      "captureTimestamp": "20160111075822",
-      "notFiled": "relay: capture 20160111075822 of http://www.lollapaloozacl.com/lineupdiario2016/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160127223630",
-      "notFiled": "relay: capture 20160127223630 of http://www.lollapaloozacl.com/lineupdiario2016/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160131133544",
-      "notFiled": "relay: capture 20160131133544 of http://www.lollapaloozacl.com/lineupdiario2016/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160220053643",
-      "notFiled": "relay: capture 20160220053643 of http://www.lollapaloozacl.com/lineupdiario2016/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160303010915",
-      "notFiled": "relay: capture 20160303010915 of http://www.lollapaloozacl.com/lineupdiario2016/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160312181051",
-      "archivedUrl": "https://web.archive.org/web/20160312181051/http://www.lollapaloozacl.com/lineupdiario2016/",
-      "sha256": "c4726952358baef0da1ce069a8120a4e7948f21a0c7f60ff35d6021317153126",
-      "bytes": 109580,
-      "via": "firecrawl",
-      "title": "Lineup Por día | Lollapalooza Chile",
-      "valid": true,
-      "days": [
-        "Saturday 19 March 2016",
-        "Sunday 20 March 2016"
-      ],
-      "printed": {
-        "dates": "19 y 20 de Marzo, 2016 · Parque O'Higgins",
-        "lists": [
-          "Sábado 19",
-          "Domingo 20"
-        ]
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-chile",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-03-19..2016-03-20",
+    "evidence": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Lollapalooza_Chile&rvprop=ids|timestamp|content&rvslots=main&format=json",
+    "published": "2026-11-18T21:18:06Z rev 1386491244"
+  },
+  "note": "The heading misprint KIDAZAPALOOZA is corrected in the saved text.",
+  "billedWithoutTime": {
+    "why": "The daily lineup bills Rootz Hi-Fi & M8cky Banton on both days, but the timetable prints no slot for the act.",
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "lollapaloozacl.com",
+        "url": "https://web.archive.org/web/20160312181051/http://www.lollapaloozacl.com/lineupdiario2016/",
+        "title": "Lineup Por día | Lollapalooza Chile",
+        "publisher": "lollapaloozacl.com",
+        "archivedAt": "2016-03-12",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "c4726952358baef0da1ce069a8120a4e7948f21a0c7f60ff35d6021317153126"
       },
-      "billings": 66
-    }
+      "dates": "2016-03-19..2016-03-20",
+      "sheetSha256": "3a75b7b3678ff690d605f5f8ca35c73635d6f77015080ec6b887ddb47b7774a7"
+    },
+    "acts": [
+      {
+        "billing": "Rootz Hi-Fi & M8cky Banton",
+        "day": 1
+      },
+      {
+        "billing": "Rootz Hi-Fi & M8cky Banton",
+        "day": 2
+      }
+    ]
+  },
+  "verified": {
+    "billings": 65,
+    "inSourceText": true,
+    "sets": 65
+  },
+  "stageOrder": [
+    "VTR Stage",
+    "Itaú Stage",
+    "Acer – Windows 10 Stage",
+    "Perry’s Stage by VTR",
+    "Lotus Stage",
+    "Kidzapalooza Stage",
+    "No set time found"
   ],
   "dropped": []
 }

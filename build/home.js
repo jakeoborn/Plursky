@@ -847,6 +847,17 @@ function liveAcrossStages() {
     };
   });
 }
+function savedUntimedTonight(savedIds) {
+  return NOW.night == null ? [] : activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !a.start && a.day === NOW.night);
+}
+function tonightStartsAt() {
+  var n = NOW.night;
+  if (n == null) return null;
+  var first = activeLineup().filter(a => a.day === n && a.start).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
+  var gates = new Date((FESTIVAL_CONFIG.startMs || 0) + (FESTIVAL_CONFIG.utcOffsetHours || 0) * 3600000).toISOString().slice(11, 16);
+  var t = first ? first.start : FESTIVAL_CONFIG.hours?.open || gates;
+  return t && toNightMin(t) > toNightMin(NOW.time) ? fmt12(t) : null;
+}
 function buildTonightsPlan(state) {
   var night = NOW.night;
   if (night == null) return [];
@@ -990,7 +1001,7 @@ function PostFestivalRecap({
         tab: "home",
         artist: a.id
       }),
-      "aria-label": setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`,
+      "aria-label": setTimesUnconfirmed(a) ? `${a.name}, ${stage.name}, set times unconfirmed` : !a.start ? `${a.name}, set time not published` : `${a.name}, ${stage.name}, ${fmt12(a.start)} to ${fmt12(a.end)}`,
       style: {
         display: "flex",
         alignItems: "center",
@@ -1019,7 +1030,7 @@ function PostFestivalRecap({
       }
     }, React.createElement("span", {
       className: "np-pair"
-    }, React.createElement("span", null, stage.name.toUpperCase()), React.createElement("span", null, setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end)))))));
+    }, (a.start || a.stage) && React.createElement("span", null, stage.name.toUpperCase()), React.createElement("span", null, setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED.toUpperCase() : !a.start ? "SET TIME NOT PUBLISHED" : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end)))))));
   })))), savedIds.length === 0 && React.createElement("div", {
     className: "duo-card",
     style: {
@@ -2092,7 +2103,7 @@ function HomeScreen({
     label: "Last night",
     icon: icon("M3 12 A9 9 0 1 0 6 5.3 M3 4 V9 H8 M12 7 V12 L15 14"),
     onClick: () => setSheet("lastnight")
-  }, isLive && NOW.day < 3 && {
+  }, isLive && festivalDayNums().includes(NOW.day + 1) && {
     id: "upcoming",
     label: "Coming up",
     icon: icon("M4 6 H20 V20 H4 Z M4 10 H20 M8 3 V7 M16 3 V7"),
@@ -2194,7 +2205,7 @@ function HomeScreen({
     id: "night",
     title: ["Follow", "your night."],
     aria: isPostFestival ? "Follow your night: open your recap" : "Follow your night: open my night",
-    sub: isPostFestival ? "How your weekend went." : isLive ? "Now, next, and every stage." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
+    sub: isPostFestival ? "How your weekend went." : isLive && !tba ? "Now, next, and every stage." : isLive && savedIds.length ? "Who you saved for tonight." : savedIds.length ? "Your saved sets, in order." : "Save a set and it lands here.",
     onClick: () => isPostFestival ? setState({
       ...state,
       tab: "recap"
@@ -2231,11 +2242,12 @@ function HomeScreen({
     onClick,
     href
   }));
+  var startsAt = isLive ? tonightStartsAt() : null;
   var claim = isLive ? React.createElement(NpClaim, {
-    eyebrow: `${liveCount} LIVE NOW / NO SETS SAVED`,
+    eyebrow: tba ? "SET TIMES NOT OUT YET / NO SETS SAVED" : startsAt ? `FIRST SET ${startsAt} / NO SETS SAVED` : `${liveCount} LIVE NOW / NO SETS SAVED`,
     title: "ONE SET. YOUR WHOLE NIGHT.",
-    body: "Nothing saved yet. Pick an act that's on now, or the next one up.",
-    action: "FIND A SET NOW",
+    body: tba ? "Nothing saved yet. Start with who's playing tonight. Set times land here if the festival publishes them." : startsAt ? "Nothing saved yet. Pick who you want to see tonight." : "Nothing saved yet. Pick an act that's on now, or the next one up.",
+    action: tba || startsAt ? "SEE TONIGHT'S LINEUP" : "FIND A SET NOW",
     onAction: () => setState({
       ...state,
       tab: "lineup"
@@ -2256,7 +2268,7 @@ function HomeScreen({
     gap: 24,
     padding: "24px 0"
   };
-  return React.createElement(Screen, {
+  return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement(ScrollBody, {
     ref: scrollRef,
@@ -2268,7 +2280,10 @@ function HomeScreen({
     },
     onTouchStart: handlePullStart,
     onTouchMove: handlePullMove
-  }, pullRefresh && React.createElement("div", {
+  }, React.createElement("div", {
+    className: "np-clock",
+    "aria-hidden": "true"
+  }), pullRefresh && React.createElement("div", {
     style: {
       display: "flex",
       justifyContent: "center",
@@ -2303,7 +2318,7 @@ function HomeScreen({
     foldRight: npNoBreak(FESTIVAL_CONFIG.dates)
   }) : isLive ? React.createElement(NpStrip, {
     status: duoNightLabel().toUpperCase(),
-    fold: "YOUR NIGHT IS ON",
+    fold: startsAt ? `STARTS ${startsAt}` : "YOUR NIGHT IS ON",
     foldRight: FESTIVAL_CONFIG.dates,
     sunrise: duoSunrise()
   }) : React.createElement(NpPoster, {
@@ -2362,7 +2377,7 @@ function HomeScreen({
     state: state,
     setState: setState,
     onAll: () => setSheet("night")
-  }) : claim), React.createElement(NpJourney, {
+  }) : claim), !isPostFestival && React.createElement(NpGuide, null), React.createElement(NpJourney, {
     steps: steps
   }), !isPostFestival && window.HomeMemoriesStrip && React.createElement("div", {
     style: {
@@ -2381,7 +2396,11 @@ function HomeScreen({
     "data-np-after": true
   }, React.createElement(PastEditionsSection, {
     festivalId: FESTIVAL_CONFIG.id
-  })))), React.createElement("div", {
+  })), React.createElement(PhotoCreditLink, {
+    style: {
+      paddingBottom: 24
+    }
+  }))), React.createElement("div", {
     className: "np",
     style: {
       display: "contents"
@@ -2622,7 +2641,7 @@ function SavedByDay({
     var walk = prev ? stageWalkMinutes(prev.stage, a.stage) : 0;
     var win = attendWindow(a, undefined, state.saved);
     var tight = !!prev && walk != null && walk > 0 && toNightMin(win.start) - toNightMin(attendWindow(prev, undefined, state.saved).end) < walk;
-    var conflict = prev && setsClash(prev, a, undefined, state.saved);
+    var conflict = artists.slice(0, i).reverse().find(b => setsClash(b, a, undefined, state.saved));
     var stage = STAGES.find(s => s.id === a.stage);
     var prevStage = prev ? STAGES.find(s => s.id === prev.stage) : null;
     return React.createElement("div", {
@@ -2717,7 +2736,7 @@ function SavedByDay({
         fontWeight: 600,
         color: "var(--warn)"
       }
-    }, "⚠ Clashes with ", actDisplayName(prev.name), " · ", fmt12(prev.start), " · ", (STAGES.find(s => s.id === prev.stage) || {}).name || "stage TBA"))));
+    }, "⚠ Clashes with ", actDisplayName(conflict.name), " · ", fmt12(conflict.start), " · ", (STAGES.find(s => s.id === conflict.stage) || {}).name || "stage TBA"))));
   }))));
 }
 var _fieldEyebrow = {
@@ -2966,6 +2985,60 @@ function DuoPlanCard({
     ...state,
     artist: id
   });
+  var untimed = live ? [] : savedUntimedTonight(savedIds);
+  if (untimed.length && (!set || set.day !== NOW.night)) {
+    return React.createElement("section", {
+      style: {
+        padding: "0 20px"
+      }
+    }, React.createElement("div", {
+      className: "duo-card",
+      "data-duo-plan-untimed": true,
+      style: {
+        padding: 16
+      }
+    }, React.createElement(DuoSect, {
+      title: "Your plan",
+      right: React.createElement("span", {
+        className: "duo-label duo-ink3"
+      }, "Tonight")
+    }), React.createElement("p", {
+      className: "duo-body duo-ink2",
+      style: {
+        margin: "10px 0 6px"
+      }
+    }, "The festival hasn't published set times yet. You saved:"), untimed.slice(0, 4).map((a, i) => React.createElement("button", {
+      key: a.id,
+      className: `duo-press${i ? " duo-hair" : ""}`,
+      onClick: () => open(a.id),
+      style: {
+        display: "flex",
+        alignItems: "center",
+        gap: 12,
+        padding: "8px 0",
+        minHeight: 44
+      }
+    }, React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 36
+    }), React.createElement("span", {
+      className: "duo-headline duo-name",
+      style: {
+        flex: 1,
+        minWidth: 0
+      }
+    }, actDisplayName(a.name)))), React.createElement("button", {
+      className: "duo-btn pri",
+      style: {
+        width: "100%",
+        marginTop: 10
+      },
+      onClick: () => setState(s => ({
+        ...s,
+        tab: "lineup"
+      }))
+    }, untimed.length > 4 ? `See all ${untimed.length} in the lineup` : "Browse lineup")));
+  }
   if (!set) {
     return React.createElement("section", {
       style: {
@@ -2994,6 +3067,9 @@ function DuoPlanCard({
       })
     }, "Browse lineup")));
   }
+  var acts = setActs(set, savedIds),
+    names = setActsLine(acts),
+    full = acts.map(a => a.name).join(" + ");
   var stage = STAGES.find(s => s.id === set.stage) || UNPLACED_STAGE;
   var {
     w: win,
@@ -3088,7 +3164,7 @@ function DuoPlanCard({
   }), React.createElement("button", {
     className: "duo-press",
     onClick: () => open(set.id),
-    "aria-label": `${set.name}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
+    "aria-label": `${full}, ${stage.name}, ${live ? `live until ${fmt12(win.end)}` : `${until}, ${fmt12(win.start)}`}`,
     style: {
       display: "flex",
       alignItems: "flex-start",
@@ -3104,7 +3180,7 @@ function DuoPlanCard({
       minWidth: 0
     }
   }, React.createElement(DuoAvatar, {
-    name: set.name,
+    name: full,
     size: 52,
     ring: "on"
   }), React.createElement("span", {
@@ -3121,7 +3197,7 @@ function DuoPlanCard({
       lineHeight: 1.222,
       fontFamily: "var(--f-ui)"
     }
-  }, actDisplayName(set.name)), React.createElement("span", {
+  }, names), React.createElement("span", {
     className: "duo-data-s duo-ink3",
     style: {
       display: "block",
@@ -3204,10 +3280,13 @@ function duoStageNowNext() {
   return STAGES.map(stage => {
     var on = lineup.find(a => a.stage === stage.id && isSetLive(a)) || null;
     var next = night == null ? null : lineup.filter(a => a.stage === stage.id && a.day === night && a.start && toNightMin(a.start) > nowMin && a !== on).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0] || null;
+    var all = x => x ? [x, ...lineup.filter(a => sameSet(a, x))] : [];
     return {
       stage,
       on,
-      next
+      next,
+      onAll: all(on),
+      nextAll: all(next)
     };
   }).filter(r => r.on || r.next);
 }
@@ -3218,7 +3297,7 @@ function DuoStageBoard({
   var rows = duoStageNowNext();
   var savedSet = new Set(state.saved || []);
   var [allStages, setAllStages] = React.useState(false);
-  var lead = new Set(rows.filter(r => r.on && savedSet.has(r.on.id) || r.next && savedSet.has(r.next.id)).map(r => r.stage.id));
+  var lead = new Set(rows.filter(r => [...r.onAll, ...r.nextAll].some(a => savedSet.has(a.id))).map(r => r.stage.id));
   for (var r of rows) {
     if (lead.size >= 3) break;
     if (r.on) lead.add(r.stage.id);
@@ -3232,6 +3311,7 @@ function DuoStageBoard({
   var shown = folded ? rows.filter(r => lead.has(r.stage.id)) : rows;
   var liveCount = rows.filter(r => r.on).length;
   var cell = (a, detail, spoken, tag) => a ? React.createElement("button", {
+    key: a.id,
     className: "duo-press",
     onClick: () => setState({
       ...state,
@@ -3280,6 +3360,14 @@ function DuoStageBoard({
   }, React.createElement("span", {
     className: "duo-sb-tag"
   }, tag, " · "), "Stage closed");
+  var cells = (acts, detail, spoken, tag) => acts.length > 1 ? React.createElement("div", {
+    style: {
+      display: "grid",
+      gap: 8,
+      minWidth: 0,
+      alignContent: "start"
+    }
+  }, acts.map(a => cell(a, detail, spoken, tag))) : cell(acts[0], detail, spoken, tag);
   return React.createElement("section", {
     style: {
       padding: "0 20px"
@@ -3306,7 +3394,9 @@ function DuoStageBoard({
   }, "Next")), shown.map(({
     stage,
     on,
-    next
+    next,
+    onAll,
+    nextAll
   }) => React.createElement("div", {
     key: stage.id,
     className: "duo-hair",
@@ -3323,7 +3413,7 @@ function DuoStageBoard({
     style: {
       marginTop: 10
     }
-  }, cell(on, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now"), cell(next, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")))), rows.length > 4 && React.createElement("button", {
+  }, cells(onAll, on ? `TO ${duoClock(on.end)}` : "", on ? `until ${fmt12(on.end)}` : "", "Now"), cells(nextAll, next ? duoClock(next.start) : "", next ? `next at ${fmt12(next.start)}` : "", "Next")))), rows.length > 4 && React.createElement("button", {
     className: "duo-link duo-hair",
     "data-duo-stages-toggle": true,
     "aria-expanded": !folded,
@@ -3483,20 +3573,25 @@ function LiveAcrossStrip({
     upcoming,
     minsUntil
   }) => {
-    var isSaved = artist && savedSet.has(artist.id);
-    var nextSaved = upcoming && savedSet.has(upcoming.id);
+    var acts = setActs(artist || upcoming, state.saved),
+      lead = acts[0],
+      names = acts.map(a => a.name).join(" + ");
+    var isSaved = !!artist && savedSet.has(lead.id);
+    var nextSaved = !!upcoming && savedSet.has(lead.id);
+    var nameWrap = acts.length > 1 ? {
+      overflowWrap: "anywhere"
+    } : {
+      whiteSpace: "nowrap",
+      overflow: "hidden",
+      textOverflow: "ellipsis"
+    };
     return React.createElement("button", {
       key: stage.id,
       onClick: () => {
-        if (artist) return setState({
+        if (lead) return setState({
           ...state,
           tab: "home",
-          artist: artist.id
-        });
-        if (upcoming) return setState({
-          ...state,
-          tab: "home",
-          artist: upcoming.id
+          artist: lead.id
         });
         setState({
           ...state,
@@ -3562,11 +3657,9 @@ function LiveAcrossStrip({
         lineHeight: 1.1,
         marginTop: 4,
         color: "var(--ink)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis"
+        ...nameWrap
       }
-    }, artist.name), React.createElement("div", {
+    }, names), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 9,
@@ -3580,12 +3673,10 @@ function LiveAcrossStrip({
         lineHeight: 1.15,
         marginTop: 4,
         color: nextSaved ? "var(--signal-ink)" : "var(--muted)",
-        whiteSpace: "nowrap",
-        overflow: "hidden",
-        textOverflow: "ellipsis",
-        fontStyle: "italic"
+        fontStyle: "italic",
+        ...nameWrap
       }
-    }, upcoming.name), React.createElement("div", {
+    }, names), React.createElement("div", {
       className: "mono",
       style: {
         fontSize: 8,
@@ -3623,6 +3714,7 @@ function TonightsPlan({
   var bannerText = clashN && tightN ? `${clashN} clash${clashN > 1 ? "es" : ""} · ${tightN} tight transition${tightN > 1 ? "s" : ""}` : clashN ? `${clashN} clash${clashN > 1 ? "es" : ""}` : `${tightN} tight transition${tightN > 1 ? "s" : ""} · check leave-by times`;
   var [resolverOpen, setResolverOpen] = React.useState(false);
   var [splitPair, setSplitPair] = React.useState(null);
+  var untimed = savedUntimedTonight(savedInLineup(state.saved));
   return React.createElement(React.Fragment, null, React.createElement("div", {
     style: {
       display: "flex",
@@ -3646,13 +3738,13 @@ function TonightsPlan({
     }
   }, React.createElement("div", {
     className: "duo-headline"
-  }, "No sets saved for tonight"), React.createElement("div", {
+  }, untimed.length ? "Set times aren't out yet" : "No sets saved for tonight"), React.createElement("div", {
     className: "duo-body-s duo-ink2",
     style: {
       marginTop: 4,
       fontWeight: 400
     }
-  }, "Tap + on any set in the Lineup to add it.")) : React.createElement(React.Fragment, null, (clashN > 0 || tightN > 0) && React.createElement("div", {
+  }, untimed.length ? `Saved for tonight: ${untimed.map(a => actDisplayName(a.name)).join(", ")}.` : "Tap + on any set in the Lineup to add it.")) : React.createElement(React.Fragment, null, (clashN > 0 || tightN > 0) && React.createElement("div", {
     className: "duo-card",
     style: {
       display: "flex",
@@ -3706,10 +3798,10 @@ function TonightsPlan({
     conflicts: conflicts,
     onKeep: (keepId, dropId) => {
       noteClashLoser(dropId);
-      setState({
-        ...state,
-        saved: state.saved.filter(id => id !== dropId)
-      });
+      setState(s => ({
+        ...s,
+        saved: s.saved.filter(id => id !== dropId)
+      }));
       setResolverOpen(false);
     },
     onKeepBoth: pair => acceptClash(pair[0], pair[1]),
@@ -3726,7 +3818,7 @@ function TonightsPlan({
     style: {
       margin: "10px 0 0"
     }
-  }));
+  }), plan.length > 0 && React.createElement(PhotoCreditLink, null));
 }
 function PlanRow({
   entry,
@@ -4289,19 +4381,17 @@ function FriendLineupBanner({
     friendName: null
   });
   var addAll = () => {
-    var merged = [...new Set([...(state.saved || []), ...friendIds])];
-    setState({
-      ...state,
-      saved: merged
-    });
+    setState(s => ({
+      ...s,
+      saved: [...new Set([...s.saved, ...friendIds])]
+    }));
   };
   var addOverlap = () => {
     if (!fresh.length) return;
-    var merged = [...new Set([...(state.saved || []), ...fresh])];
-    setState({
-      ...state,
-      saved: merged
-    });
+    setState(s => ({
+      ...s,
+      saved: [...new Set([...s.saved, ...fresh])]
+    }));
   };
   return React.createElement("div", {
     className: "duo-card",
@@ -4824,13 +4914,6 @@ function NpPhoto() {
   var rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
   var [failed, setFailed] = React.useState(false);
   if (!rec || !rec.card || !/^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) || failed) return null;
-  var credit = rec.author && rec.licenseId && rec.licenseUrl ? {
-    author: rec.author,
-    sourceUrl: rec.sourcePage,
-    license: rec.licenseId,
-    licenseUrl: rec.licenseUrl,
-    changes: rec.changes
-  } : null;
   return React.createElement("figure", {
     className: "np-photo",
     "data-np-photo": true
@@ -4839,14 +4922,7 @@ function NpPhoto() {
     alt: "",
     decoding: "async",
     onError: () => setFailed(true)
-  }), credit && typeof PhotoCredit === "function" && React.createElement("figcaption", {
-    className: "np-photo-credit"
-  }, React.createElement(PhotoCredit, {
-    credit: credit,
-    style: {
-      color: "#fff"
-    }
-  })));
+  }));
 }
 function NpStrip({
   status,
@@ -5072,6 +5148,27 @@ function festivalGalleryFor(id) {
   var pics = g[String(id || "").replace(/-\d{4}$/, "")] || [];
   return pics.filter(p => /^festival-gallery\/[a-z0-9-]+\/\d+\.webp$/.test(p.file || "") && p.author && p.license && p.licenseUrl && p.sourcePage);
 }
+function festivalPhotoFor(series, year) {
+  var yearOf = p => {
+    var m = `${p.alt || ""} ${p.sourcePage}`.replace(/(?:DSC[FN]?|IMG|MG)[_ -]?\d+/gi, " ").match(/(?:^|\D)((?:19|20)\d\d)(?!\d)/);
+    var y = m ? +m[1] : 0;
+    return y >= 1990 && y <= new Date().getFullYear() ? y : null;
+  };
+  if (series === "edc-las-vegas") series = "edc-lv";
+  var pics = festivalGalleryFor(series);
+  var pick = pics.find(p => year && yearOf(p) === +year) || pics[0];
+  if (pick) return {
+    src: festivalGallerySrc(pick.file),
+    year: yearOf(pick)
+  };
+  var art = window.PLURSKY_FESTIVAL_ART || {};
+  var id = Object.keys(art).filter(k => k.replace(/-\d{4}$/, "") === series && art[k].kind === "photo").sort().pop();
+  var rec = id && festivalArtFor(id);
+  return rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? {
+    src: `./${rec.card}`,
+    year: null
+  } : null;
+}
 function festivalGallerySrc(file) {
   var own = typeof location !== "undefined" && /^https?:$/.test(location.protocol);
   return (own ? "./" : "https://plursky.com/") + file;
@@ -5108,23 +5205,117 @@ function NpGallery() {
     decoding: "async",
     alt: p.alt || `${name} photo ${i + 1} of ${pics.length}`,
     onError: () => setFailed(f => new Set(f).add(i))
-  }), typeof PhotoCredit === "function" && React.createElement("figcaption", null, React.createElement(PhotoCredit, {
-    credit: {
-      author: p.author,
-      sourceUrl: p.sourcePage,
-      license: p.license,
-      licenseUrl: p.licenseUrl,
-      changes: p.changes
-    },
-    style: {
-      overflowWrap: "anywhere",
-      color: "inherit"
-    }
-  })))))));
+  }))))));
 }
 function _officialTicketsUrl() {
   var u = FESTIVAL_CONFIG && FESTIVAL_CONFIG.officialEvent && FESTIVAL_CONFIG.officialEvent.tickets;
   return typeof u === "string" && /^https:\/\//.test(u) ? u : null;
+}
+var _npGuides = null;
+function _npGuideBase() {
+  return typeof location !== "undefined" && /^https?:$/.test(location.protocol) ? "./" : "https://plursky.com/";
+}
+function _npLoadGuides() {
+  if (!_npGuides) _npGuides = fetch(_npGuideBase() + "data/insider-guides.json").then(r => {
+    if (!r.ok) throw new Error(String(r.status));
+    return r.json();
+  }).catch(() => {
+    _npGuides = null;
+    return {};
+  });
+  return _npGuides;
+}
+var _npClock = s => `${Math.floor(s / 60)}:${String(Math.floor(s) % 60).padStart(2, "0")}`;
+function NpGuide() {
+  var id = FESTIVAL_CONFIG.id;
+  var [guide, setGuide] = React.useState(null);
+  var [on, setOn] = React.useState(false);
+  var [at, setAt] = React.useState(0);
+  var [failed, setFailed] = React.useState(false);
+  var [words, setWords] = React.useState(false);
+  var audio = React.useRef(null);
+  React.useEffect(() => {
+    var live = true;
+    _npLoadGuides().then(all => {
+      var g = Object.hasOwn(all, id) ? all[id] : null;
+      if (!live || !g || !(g.seconds > 0) || !Array.isArray(g.acts) || !Array.isArray(g.transcript)) return;
+      var names = new Set(activeLineup().map(a => a.name));
+      if (g.acts.every(a => names.has(a))) setGuide(g);
+    });
+    return () => {
+      live = false;
+    };
+  }, [id]);
+  if (!guide) return null;
+  var toggle = () => {
+    var el = audio.current;
+    if (!el) return;
+    setFailed(false);
+    if (el.paused) el.play().catch(err => {
+      if (err?.name !== "AbortError") setFailed(true);
+    });else el.pause();
+  };
+  var name = String(FESTIVAL_CONFIG.name || "").replace(/\s+\d{4}$/, "");
+  return React.createElement("section", {
+    className: "np-guide",
+    "data-np-guide": id,
+    "aria-labelledby": "np-guide-h"
+  }, React.createElement("div", {
+    className: "np-guide-card"
+  }, React.createElement("h2", {
+    id: "np-guide-h"
+  }, "The insider's guide"), React.createElement("p", null, "Who to see at ", name, ", who to watch, and where to stand."), React.createElement("div", {
+    className: "np-guide-row"
+  }, React.createElement("button", {
+    type: "button",
+    className: "np-guide-play",
+    "data-np-guide-play": true,
+    onClick: toggle,
+    "aria-label": on ? "Pause the insider's guide" : "Listen to the insider's guide"
+  }, React.createElement("svg", {
+    "aria-hidden": "true",
+    width: "18",
+    height: "18",
+    viewBox: "0 0 24 24",
+    fill: "currentColor"
+  }, on ? React.createElement("path", {
+    d: "M5 3h5v18H5zM14 3h5v18h-5z"
+  }) : React.createElement("path", {
+    d: "M6 3l15 9-15 9z"
+  })), React.createElement("span", null, on ? "Pause" : at > 0 && at < guide.seconds ? "Resume" : "Listen")), React.createElement("span", {
+    className: "np-guide-time"
+  }, at > 0 ? `${_npClock(at)} / ` : "", _npClock(guide.seconds)), React.createElement("button", {
+    type: "button",
+    className: "np-guide-words",
+    "aria-expanded": words,
+    onClick: () => setWords(v => !v)
+  }, words ? "Hide the words" : "Read it")), React.createElement("div", {
+    className: "np-guide-bar",
+    "aria-hidden": "true"
+  }, React.createElement("i", {
+    style: {
+      transform: `scaleX(${Math.min(1, at / guide.seconds)})`
+    }
+  })), failed && React.createElement("p", {
+    role: "alert"
+  }, "The guide could not play. Check your connection and try again."), words && React.createElement("div", {
+    className: "np-guide-text"
+  }, guide.transcript.map((p, i) => React.createElement("p", {
+    key: i
+  }, p))), React.createElement("p", {
+    className: "np-guide-note"
+  }, "Read by an AI voice."), React.createElement("audio", {
+    ref: audio,
+    preload: "none",
+    src: `${_npGuideBase()}audio/guides/${id}.mp3`,
+    onPlay: () => setOn(true),
+    onPause: () => setOn(false),
+    onEnded: () => {
+      setOn(false);
+      setAt(0);
+    },
+    onTimeUpdate: e => setAt(e.currentTarget.currentTime)
+  })));
 }
 function NpUtility({
   eyebrow,
@@ -5143,6 +5334,7 @@ function NpUtility({
     key: l.id,
     className: "np-link",
     "data-np-link": l.id,
+    "data-plk-ticket": l.id === "tickets" ? "official" : undefined,
     href: l.href,
     target: "_blank",
     rel: "noopener noreferrer",

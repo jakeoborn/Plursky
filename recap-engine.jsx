@@ -8,7 +8,7 @@
 //
 // Cross-file contract (unchanged): these are top-level declarations, so
 // they're global like the rest of the SPA. Runtime calls into spotify.jsx
-// helpers (_canShare, _getPhoto, _imgFromBlob, _frameFromVideoBlob,
+// helpers (_canShare, _getPhoto, _imgFromBlob, _shareMomentSource,
 // _drawCover, _isPlusSub, _exportW/_exportH, _showShareLimitToast,
 // _incShareCount, FESTIVAL_CONFIG, ARTISTS, STAGES) resolve at call time
 // regardless of load order. Loaded BEFORE spotify.jsx in index.html.
@@ -83,7 +83,7 @@ async function _renderRecapShareCard(recap) {
   ctx.fillStyle = "rgba(247,237,224,0.65)";
   ctx.font = "700 26px 'Geist Mono', monospace";
   ctx.textAlign = "left";
-  ctx.fillText(`PLURSKY · ${(CFG.shortName || "EDC LV").toUpperCase()} · ${CFG.year || ""}`, 72, 130);
+  ctx.fillText(`PLURSKY · ${(CFG.shortName || CFG.name || "").toUpperCase()} · ${CFG.year || ""}`, 72, 130);
 
   // Title
   ctx.fillStyle = "#f7ede0";
@@ -97,8 +97,10 @@ async function _renderRecapShareCard(recap) {
   // 2x2 stats grid
   const cells = [
     { big: String(recap.setsCount),                small: "SETS CAUGHT" },
-    { big: _fmtHrsMin(recap.totalMin),             small: "ON DANCEFLOORS" },
-    { big: String(recap.stagesVisitedCount || recap.nights), small: recap.stagesVisitedCount != null ? `OF ${(window.STAGES || []).length} STAGES` : "NIGHTS" },
+    // Without published set times there are no hours to add up, and no stages.
+    recap.totalMin > 0 ? { big: _fmtHrsMin(recap.totalMin), small: "ON DANCEFLOORS" } : { big: String(recap.nights), small: recap.nights === 1 ? "NIGHT" : "NIGHTS" },
+    recap.stagesVisitedCount ? { big: String(recap.stagesVisitedCount), small: `OF ${(window.STAGES || []).length} STAGES` }
+      : { big: String(recap.momentsCount || 0), small: recap.momentsCount === 1 ? "MEMORY" : "MEMORIES" },
     { big: String(recap.headlinersCaught),         small: "HEADLINERS" },
   ];
   const gridTop = 600, cellH = 240, cellW = W / 2;
@@ -168,6 +170,10 @@ async function _shareRecapCard(recap) {
     title: `My ${window.FESTIVAL_CONFIG?.shortName || "festival"}`,
   });
 }
+
+// On a computer a share ends as a file in Downloads, often with no sign of it
+// in the page. Say so, unless the caller's own message follows and replaces it.
+function _saidDownloaded() { window.plurskyToast?.("Saved to your downloads.", { duration: 2600 }); }
 
 // v226: shared PNG share tail — canvas → blob → native Capacitor sheet →
 // web navigator.share({ files }) → download fallback. Extracted verbatim
@@ -248,6 +254,7 @@ async function _shareBlobAsImage(blob, { filename, title, deadline = null }) {
   a.click();
   document.body.removeChild(a);
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  _saidDownloaded();
   return { ok: true, mode: "download" };
 }
 
@@ -272,8 +279,8 @@ async function _heroCardSource(artist) {
       const blob = await _getPhoto(m.photoId).catch(() => null);
       if (!blob) continue;
       if (m.kind === "video") {
-        const frame = await _frameFromVideoBlob(blob);
-        if (frame) return { src: frame, revoke: null };
+        const r = await _shareMomentSource(m);
+        if (r.source) return { src: r.source, revoke: r.revoke || null };
         continue;
       }
       try { const { img, revoke } = await _imgFromBlob(blob); return { src: img, revoke }; } catch {}
@@ -389,8 +396,6 @@ async function _renderHeroPreview(artist) {
       });
       const c = _drawHeroCard(artist, img, rec.face);
       c.getContext("2d").getImageData(0, 0, 1, 1);
-      // A licensed ledger photo carries its credit to whoever shows the canvas.
-      c._photoCredit = artistPhotoCredit(rec);
       return c;
     } catch {}
   }
@@ -421,6 +426,7 @@ async function _saveCanvasImage(canvas, { filename, title }) {
   a.href = url; a.download = filename;
   document.body.appendChild(a); a.click(); document.body.removeChild(a);
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  _saidDownloaded();
   return true;
 }
 
@@ -691,8 +697,10 @@ async function _recapSources(moments, cap, opts = {}) {
         const v = await new Promise(r => {
           const el = document.createElement("video");
           el.muted = true; el.playsInline = true; el.preload = "auto";
-          el.onloadeddata = () => r(el);
-          el.onerror = () => r(null);
+          // iOS can fire neither event for a clip it will not decode.
+          const late = setTimeout(() => r(null), _POSTER_TIMEOUT_MS);
+          el.onloadeddata = () => { clearTimeout(late); r(el); };
+          el.onerror = () => { clearTimeout(late); r(null); };
           el.src = URL.createObjectURL(blob);
         });
         if (!v || !v.videoWidth) { opts.onUnplayable?.(m); continue; }
@@ -704,9 +712,9 @@ async function _recapSources(moments, cap, opts = {}) {
         img = v;
       } else if (isVideo) {
         // Static surface: a frame stands in for the clip.
-        const c = (typeof _frameFromVideoBlob === "function") ? await _frameFromVideoBlob(blob) : null;
-        if (!c) continue;
-        img = c;
+        const r = await _shareMomentSource(m);
+        if (!r.source) continue;
+        img = r.source;
       } else {
         img = await new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = URL.createObjectURL(blob); });
         if (!img) continue;
@@ -1002,7 +1010,7 @@ async function _renderRecapVideo({ moments, audioUrl, template, title, subtitle,
       audioEl = new Audio();
       audioEl.crossOrigin = "anonymous";
       audioEl.src = audioUrl;
-      await new Promise((r, j) => { audioEl.oncanplaythrough = r; audioEl.onerror = () => { audioEl = null; r(); }; });
+      await new Promise((r, j) => { audioEl.oncanplaythrough = r; audioEl.onerror = () => { audioEl = null; r(); }; setTimeout(r, 8000); });
       if (audioEl) {
         const actx = new (window.AudioContext || window.webkitAudioContext)();
         const src = actx.createMediaElementSource(audioEl);
@@ -1198,6 +1206,7 @@ async function _deliverRecapVideo(blob, format) {
   a.href = url; a.download = filename;
   document.body.appendChild(a); a.click(); document.body.removeChild(a);
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  _saidDownloaded();
   return true;
 }
 
@@ -1578,6 +1587,7 @@ async function _shareCollage({ title, subtitle, kicker, accent, moments, avatars
   a.href = url; a.download = filename;
   document.body.appendChild(a); a.click(); document.body.removeChild(a);
   setTimeout(() => URL.revokeObjectURL(url), 1000);
+  _saidDownloaded();
   return true;
 }
 
@@ -1777,16 +1787,8 @@ async function _shareFestivalDNA(moments) {
   if (!blob) return false;
   try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   _incShareCount();
-  const file = new File([blob], "plursky-festival-dna.png", { type: "image/png" });
-  const sheetTitle = `My Festival DNA — ${window.FESTIVAL_CONFIG?.shortName || "festival"}`;
-  if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: sheetTitle }); return true; } catch {}
-  }
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a"); a.href = url; a.download = "plursky-festival-dna.png";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-  return true;
+  const r = await _shareBlobAsImage(blob, { filename: "plursky-festival-dna.png", title: `My Festival DNA — ${window.FESTIVAL_CONFIG?.shortName || "festival"}` });
+  return !!r.ok && r.mode !== "abort";
 }
 
 // W3: Festival Passport — stamped stage card
@@ -1922,15 +1924,8 @@ async function _shareFestivalPassport(state) {
   if (!blob) return false;
   try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   _incShareCount();
-  const file = new File([blob], "plursky-festival-passport.png", { type: "image/png" });
-  if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: "My Festival Passport" }); return true; } catch {}
-  }
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a"); a.href = url; a.download = "plursky-festival-passport.png";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-  return true;
+  const r = await _shareBlobAsImage(blob, { filename: "plursky-festival-passport.png", title: "My Festival Passport" });
+  return !!r.ok && r.mode !== "abort";
 }
 
 // W5: Photo Film Strip — retro Kodak negative export
@@ -2013,15 +2008,8 @@ async function _shareFilmStrip(moments) {
   if (!blob) return false;
   try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   _incShareCount();
-  const file = new File([blob], "plursky-film-strip.png", { type: "image/png" });
-  if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: "Festival Film Strip" }); return true; } catch {}
-  }
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a"); a.href = url; a.download = "plursky-film-strip.png";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-  return true;
+  const r = await _shareBlobAsImage(blob, { filename: "plursky-film-strip.png", title: "Festival Film Strip" });
+  return !!r.ok && r.mode !== "abort";
 }
 
 // W6: Crew Comparison Card — head-to-head stats
@@ -2163,15 +2151,8 @@ async function _shareCrewComparison(myName, myState, otherName, otherArtistIds) 
   if (!blob) return false;
   try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   _incShareCount();
-  const file = new File([blob], "plursky-crew-showdown.png", { type: "image/png" });
-  if (navigator.share && typeof navigator.canShare === "function" && navigator.canShare({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: "Crew Showdown" }); return true; } catch {}
-  }
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement("a"); a.href = url; a.download = "plursky-crew-showdown.png";
-  document.body.appendChild(a); a.click(); document.body.removeChild(a);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-  return true;
+  const r = await _shareBlobAsImage(blob, { filename: "plursky-crew-showdown.png", title: "Crew Showdown" });
+  return !!r.ok && r.mode !== "abort";
 }
 
 // Window exports — identical set spotify.jsx exported for the engine

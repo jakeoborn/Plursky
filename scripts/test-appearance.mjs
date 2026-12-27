@@ -125,7 +125,7 @@ try {
       localStorage.setItem('plursky_display_name', '');   // quick-name ask already skipped: Me opens unobstructed
       // A real plan: John Summit live, Subtronics and Mathame clashing next, a b2b.
       localStorage.setItem(`${FID}_saved_v1`, JSON.stringify(['k15', 'k16', 'q17', 'bp8']));
-      localStorage.setItem('ping_code', 'ECHO'); localStorage.setItem('plursky_pid', 'appearance-test');   // per-install randoms, pinned
+      localStorage.setItem('plursky_pid', 'appearance-test');   // per-install randoms, pinned
       if (pick) localStorage.setItem('plursky.appearance', pick);
       for (const [k, v] of Object.entries(extra)) localStorage.setItem(k, v);
     }, { FID: fid, pick, extra });
@@ -202,7 +202,9 @@ try {
       const rg = document.createRange(); rg.selectNodeContents(el);
       const r = [...rg.getClientRects()].find(q => q.width > 1 && q.height > 1 && q.bottom > 0 && q.top < H && q.right > 0 && q.left < W);
       if (!r) continue;
-      const x = Math.min(W - 1, Math.max(0, r.left + r.width / 2)), y = Math.min(H - 1, Math.max(0, r.top + r.height / 2));
+      // The middle of the part that is on screen: the middle of the whole box can
+      // lie past the edge, and the point then lands beside the text.
+      const x = (Math.max(0, r.left) + Math.min(W - 1, r.right)) / 2, y = (Math.max(0, r.top) + Math.min(H - 1, r.bottom)) / 2;
       const hit = document.elementFromPoint(x, y);
       if (!hit || !(hit === el || el.contains(hit) || hit.contains(el))) continue;   // covered
       // Walk up collecting backgrounds and opacity. A background image
@@ -223,8 +225,11 @@ try {
       if (!onMedia) {
         const stack = document.elementsFromPoint(x, y), i0 = stack.findIndex(u => u === el || el.contains(u));
         for (const u of stack.slice(Math.max(0, i0) + 1)) {
-          if (u.contains(el) || el.contains(u)) continue;   // ancestors were walked above
+          if (el.contains(u)) continue;
           const us = getComputedStyle(u);
+          // Ancestors were walked above, but an opaque one (a sticky bar) still
+          // hides whatever scrolls under it.
+          if (u.contains(el)) { const ab = parse(us.backgroundColor); if (ab && ab.a >= 0.999) break; continue; }
           if (['IMG', 'VIDEO', 'CANVAS'].includes(u.tagName) || us.backgroundImage !== 'none') { onMedia = true; break; }
           const ub = parse(us.backgroundColor); if (ub && ub.a >= 0.999) break;
         }

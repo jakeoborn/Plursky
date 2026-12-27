@@ -31,18 +31,26 @@ export function axisMinutes(label) {
 }
 
 // The axis is valid only if every label prints a meridiem and they step 1 h.
+// An axis may run past midnight ("11:00pm", "12:00am", "1:00am", as
+// Lollapalooza Argentina's does): a label read as an hour before the one
+// above it continues the same night, and the axis then `wraps`.
 export function readAxis(labels) {
   const mins = labels.map(axisMinutes);
   if (!mins.length || mins.some(m => m === null)) return null;
-  for (let i = 1; i < mins.length; i++) if (mins[i] - mins[i - 1] !== 60) return null;
-  return { start: mins[0], labels };
+  let wraps = false;
+  for (let i = 1; i < mins.length; i++) {
+    if (mins[i] - mins[i - 1] === 60 - 24 * 60 && !wraps) { wraps = true; for (let j = i; j < mins.length; j++) mins[j] += 24 * 60; }
+    if (mins[i] - mins[i - 1] !== 60) return null;
+  }
+  return { start: mins[0], labels, ...(wraps && { wraps }) };
 }
 
 const hm = s => { const m = /^(\d{1,2}):(\d{2})$/.exec(s.trim()); return m ? [+m[1], +m[2]] : null; };
 const fmt = min => `${String(Math.floor(min / 60) % 24).padStart(2, "0")}:${String(min % 60).padStart(2, "0")}`;
 
-// Both 24h readings of a printed clock time with no meridiem.
-const readings = ([h, m]) => [...new Set([(h % 12) * 60 + m, ((h % 12) + 12) * 60 + m])];
+// Both 24h readings of a printed clock time with no meridiem; on an axis that
+// runs past midnight, the same night's after-midnight reading too.
+const readings = ([h, m], wraps = false) => [...new Set([(h % 12) * 60 + m, ((h % 12) + 12) * 60 + m, ...(wraps ? [((h % 12) + 24) * 60 + m] : [])])];
 
 // One weekend page → { tabs: [{date, weekday, label}], days: [{date, axis, scale, timed, sets}] }.
 export function parseAclSchedule(html) {
@@ -122,12 +130,13 @@ export function parseAclSchedule(html) {
     const sets = rows.map(r => {
       const [a, z] = r.printed.split(/\s*[-–]\s*/).map(hm);
       if (!r.axis || !scale || r.top === null || !a || !z) return { ...r, start: "", end: "", meridiem: null };
-      if (bad.has(r)) return { ...r, start: "", end: "", meridiem: null, rangeMismatch: true };
+      // A range that ends where it starts ("12:00-12:00") is a misprint too.
+      if (bad.has(r) || (a[0] === z[0] && a[1] === z[1])) return { ...r, start: "", end: "", meridiem: null, rangeMismatch: true };
       const at = r.axis.start + r.top / scale;
       // A block placed outside the printed axis proves nothing about its time.
       if (at < r.axis.start - TOLERANCE_MIN || at > r.axis.start + r.axis.labels.length * 60 + TOLERANCE_MIN)
         return { ...r, start: "", end: "", meridiem: null, offAxis: true };
-      const fits = readings(a).filter(min => Math.abs(min - at) <= TOLERANCE_MIN);
+      const fits = readings(a, r.axis.wraps).filter(min => Math.abs(min - at) <= TOLERANCE_MIN);
       if (fits.length !== 1) return { ...r, start: "", end: "", meridiem: null };
       const start = fits[0];
       let end = (z[0] % 12) * 60 + z[1];

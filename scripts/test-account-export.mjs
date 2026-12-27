@@ -42,7 +42,7 @@ const sample = g => g.replace(/\*/g, "fest-1");
 const { keys: scanned, unresolved } = scanStorageKeys(ROOT);
 const globs = [...scanned.keys()].sort();
 check(globs.length >= 100, `positive control: the scan finds the app's keys (${globs.length})`);
-for (const known of ["plursky_moments_v1", "*_saved_v1", "spotify_refresh_token", "msg_*", "plursky_set_manual_v1", "setlist_*_v4"])
+for (const known of ["plursky_moments_v1", "*_saved_v1", "spotify_refresh_token", "msg_*", "plursky_set_manual_v1", "setlist_*_v4", "plursky_aside_v1~*~*~"])
   check(scanned.has(known), `positive control: the scan finds ${known}`);
 check(unresolved.length === 0, `every localStorage read/write in the source resolves to a key (${unresolved.slice(0, 3).join(" | ")})`);
 

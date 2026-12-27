@@ -1,4 +1,4 @@
-function Screen({
+function ScreenFrame({
   children,
   bg = "var(--paper)",
   pad = true,
@@ -513,10 +513,27 @@ function _artistImageShowable(rec, now = Date.now()) {
   }
   return false;
 }
+function photoLookupName(name) {
+  var raw = String(name || "").trim();
+  var K = window.PlurskyArtistKey;
+  var s = K ? K.splitSetTag(raw).name : raw;
+  s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "").replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "").replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
+  return s || raw;
+}
+function permanentArtistKey(name) {
+  var K = window.PlurskyArtistKey,
+    all = window.PLURSKY_ARTIST_PHOTOS;
+  var plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
+  return [name, plain].map(n => K.artistKey(n || "")).find(k => all?.[k]) || "";
+}
 function getPermanentArtistImage(name) {
-  var rec = window.PLURSKY_ARTIST_PHOTOS?.[window.PlurskyArtistKey.artistKey(name || "")];
+  var rec = window.PLURSKY_ARTIST_PHOTOS?.[permanentArtistKey(name)];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
   if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
+  if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol))) return {
+    ...rec,
+    url: "https://plursky.com/" + rec.url.slice(2)
+  };
   return rec;
 }
 var _clamp01 = v => Math.min(1, Math.max(0, v));
@@ -540,6 +557,15 @@ function artistFaceStyle(rec) {
     out.transformOrigin = `${_pct((X - ox) / (1 - side))} ${_pct((Y - oy) / (1 - side))}`;
   }
   return out;
+}
+function artistHeroPosition(rec, boxAspect) {
+  var f = rec && rec.face;
+  if (!f || !(boxAspect > 0)) return null;
+  var [x, y, w, h, ar] = f,
+    W = ar / boxAspect,
+    H = boxAspect / ar;
+  if (W > 1.001) return `${_pct(((x + w / 2) * W - 0.5) / (W - 1))} 50%`;
+  return H > 1.001 ? `50% ${_pct(((y + h / 2) * H - Math.min(0.5, Math.max(0.4, h * H / 2 + 0.2))) / (H - 1))}` : "50% 50%";
 }
 function getArtistImage(name, now = Date.now()) {
   if (!name) return null;
@@ -753,9 +779,9 @@ function nameLookupHeld(name) {
       linked = new Set();
     for (var [id, d] of Object.entries(sets)) for (var a of d.artists || []) {
       var billed = _spotifyNameKey(a.name);
-      if (!a.unlinked) linked.add(billed);else {
-        if (id === fest) here.add(billed);
-        if (a.unlinked !== "namesake") only.add(billed);
+      if (!a.unlinked) linked.add(billed);else for (var n of new Set([a.name, ..._b2bParts(a.name)].map(_spotifyNameKey))) {
+        if (id === fest) here.add(n);
+        if (a.unlinked !== "namesake") only.add(n);
       }
     }
     _heldNames = new Set([...here, ...[...only].filter(n => !linked.has(n))]);
@@ -767,8 +793,9 @@ function _spotifyExactArtist(items, name) {
   var k = _spotifyNameKey(name);
   return k ? (items || []).find(x => x && _spotifyNameKey(x.name) === k) || null : null;
 }
-function _fetchProxyPhoto(name) {
-  if (nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
+function _fetchProxyPhoto(billed) {
+  var name = photoLookupName(billed);
+  if (nameLookupHeld(billed) || nameLookupHeld(name) || !_photoProxyUsable()) return Promise.resolve(null);
   return fetch(SPOTIFY_PHOTO_PROXY_URL + "?name=" + encodeURIComponent(name)).then(r => {
     if (r.status === 429) {
       _photoProxyPausedUntil = Date.now() + 1000 * Math.min(600, parseInt(r.headers.get("Retry-After")) || 60);
@@ -781,7 +808,7 @@ function _fetchProxyPhoto(name) {
     return r.ok ? r.json() : null;
   }).then(d => {
     if (!d || !d.url) return null;
-    putArtistImage(name, d.url, "spotify", {
+    putArtistImage(billed, d.url, "spotify", {
       spotifyId: d.spotifyId
     });
     return {
@@ -811,12 +838,13 @@ function _drainPhotoQueue() {
     _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
     return;
   }
-  fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(name)}&type=artist&limit=10`, {
+  var look = photoLookupName(name);
+  fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`, {
     headers: {
       Authorization: "Bearer " + localStorage.getItem("spotify_token")
     }
   }).then(r => r.ok ? r.json() : null).then(d => {
-    var match = _spotifyExactArtist(d?.artists?.items, name);
+    var match = _spotifyExactArtist(d?.artists?.items, look);
     var img = match?.images?.[0]?.url || null;
     if (img) putArtistImage(name, img, "spotify", {
       spotifyId: match.id
@@ -888,7 +916,7 @@ var ARTIST_PHOTO_MACHINE = createMachine({
       FETCH_REJECT: null,
       CACHE_WRITTEN: _apWritten,
       CACHE_EXPIRED: null,
-      RETRY: (ctx, p) => ctx.name ? _apReread("retry")(ctx, p) : null,
+      RETRY: (ctx, p) => ctx.name ? _apReread("retry")(ctx) : null,
       ONLINE: null,
       UNMOUNT: _apStop
     },
@@ -1391,7 +1419,8 @@ function DuoFace({
   size,
   ring = "",
   style,
-  className = ""
+  className = "",
+  tone = (null)
 }) {
   var resolved = useArtistPhoto(name);
   var rec = getArtistImage(name);
@@ -1402,9 +1431,10 @@ function DuoFace({
     "aria-hidden": "true",
     "data-face": name,
     "data-photo-source": photo ? rec?.source || "" : "initials",
+    "data-tone": !photo && tone ? "" : undefined,
     style: {
-      ...(!photo && _duoFaceAccent() ? {
-        "--face-acc": _duoFaceAccent()
+      ...(!photo && (tone || _duoFaceAccent()) ? {
+        "--face-acc": tone || _duoFaceAccent()
       } : {}),
       ...(size ? {
         width: size,
@@ -1420,16 +1450,48 @@ function DuoFace({
     onError: () => setFailed(photo)
   }) : _duoInitials(name));
 }
+function VxFaceTile({
+  name,
+  sub = "",
+  onClick,
+  big = false,
+  ...rest
+}) {
+  var rec = getPermanentArtistImage(name);
+  var [failed, setFailed] = React.useState(false);
+  return React.createElement("button", {
+    type: "button",
+    className: `vx-tile vx-face${big ? " vx-big" : ""}`,
+    onClick: onClick,
+    ...rest
+  }, rec && !failed && React.createElement("span", {
+    className: "vx-media",
+    "aria-hidden": "true"
+  }, React.createElement("img", {
+    src: rec.url,
+    alt: "",
+    loading: "lazy",
+    decoding: "async",
+    style: artistFaceStyle(rec),
+    onError: () => setFailed(true)
+  })), React.createElement("span", {
+    className: "vx-text"
+  }, React.createElement("b", {
+    className: "duo-name"
+  }, name), sub && React.createElement("span", null, sub)));
+}
 function DuoAvatar({
   name,
   size = 40,
-  ring = ""
+  ring = "",
+  tone = (null)
 }) {
   var ms = _duoMembers(name);
   if (ms.length < 2) return React.createElement(DuoFace, {
     name: name,
     size: size,
-    ring: ring
+    ring: ring,
+    tone: tone
   });
   return React.createElement("span", {
     className: "duo-avp",
@@ -1441,10 +1503,12 @@ function DuoAvatar({
   }, React.createElement(DuoFace, {
     name: ms[0],
     ring: ring,
+    tone: tone,
     className: "duo-avp-a"
   }), React.createElement(DuoFace, {
     name: ms[1],
     ring: ring,
+    tone: tone,
     className: "duo-avp-b"
   }));
 }
@@ -2105,7 +2169,7 @@ function setTrackIngestDrain(r) {
 var _setTrackDraining = null;
 function setTrackDrainNative() {
   var P = _setTrackNative();
-  if (!P) return Promise.resolve(0);
+  if (!P || window.sbPageLeaving?.()) return Promise.resolve(0);
   if (_setTrackDraining) return _setTrackDraining;
   _setTrackDraining = P.drain().then(r => setTrackIngestDrain(r)).catch(() => 0).finally(() => {
     _setTrackDraining = null;
@@ -2886,7 +2950,9 @@ function NotificationsCard({
     return React.createElement("button", {
       key: m,
       onClick: () => onPickLead(m),
-      className: "mono",
+      "aria-label": `${m} minutes before`,
+      "aria-pressed": on,
+      className: "mono hit",
       style: {
         padding: "4px 9px",
         borderRadius: 999,
@@ -3304,48 +3370,11 @@ var _photoCreditLink = {
   textDecoration: "underline",
   textUnderlineOffset: 2
 };
-function artistPhotoCredit(rec, changes = "Cropped") {
-  if (!rec || !rec.author || !rec.sourceUrl) return null;
-  if (rec.source === "official") return rec.publisher ? {
-    official: true,
-    author: rec.author,
-    sourceUrl: rec.sourceUrl,
-    via: rec.photographer ? rec.publisher : null,
-    changes
-  } : null;
-  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
-  return {
-    author: rec.author,
-    sourceUrl: rec.sourceUrl,
-    license: rec.license,
-    licenseUrl: rec.licenseUrl,
-    changes
-  };
-}
 function PhotoCredit({
   credit,
   style,
   ...rest
 }) {
-  if (credit && credit.official && credit.author && credit.sourceUrl) {
-    var _changes = credit.changes || "";
-    var label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
-    return React.createElement("div", {
-      "aria-label": label + (_changes ? ", " + _changes.toLowerCase() : ""),
-      ...rest,
-      style: {
-        fontSize: "var(--fs-label)",
-        lineHeight: "16px",
-        color: "var(--text-3)",
-        ...style
-      }
-    }, credit.via ? null : "Source: ", React.createElement("a", {
-      href: credit.sourceUrl,
-      target: "_blank",
-      rel: "noopener noreferrer",
-      style: _photoCreditLink
-    }, credit.author), credit.via ? " · via " + credit.via : "", _changes ? " · " + _changes : "");
-  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   var lic = photoLicenseLabel(credit.license),
     changes = credit.changes || "";
@@ -3369,6 +3398,35 @@ function PhotoCredit({
     rel: "noopener noreferrer",
     style: _photoCreditLink
   }, lic), changes ? " · " + changes : "");
+}
+function PhotoCreditLink({
+  artist = null,
+  style = {}
+}) {
+  var rec = artist ? getPermanentArtistImage(artist) : null;
+  var hash = rec ? "#a-" + permanentArtistKey(artist) : "";
+  return React.createElement("div", {
+    style: {
+      textAlign: "center",
+      padding: "8px 0 4px",
+      ...style
+    }
+  }, React.createElement("a", {
+    href: "https://plursky.com/photo-credits.html" + hash,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "data-photo-credits-link": true,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      minHeight: 44,
+      padding: "0 12px",
+      font: "400 13px/1.3 var(--f-ui)",
+      color: "var(--ink-2)",
+      textDecoration: "underline",
+      textUnderlineOffset: 2
+    }
+  }, rec ? "Photo credit" : "Photo credits"));
 }
 function festivalPhotoCredits() {
   var art = window.PLURSKY_FESTIVAL_ART || {};
@@ -3578,7 +3636,7 @@ function FestivalSwitcher({
     }, "Ended"));else if (!f.available) {
       parts.push(React.createElement("span", {
         key: "l"
-      }, f.previewOnly ? "Early access" : "Soon"));
+      }, f.previewOnly ? "Early access" : "Lineup soon"));
       if (lookBack) parts.push(React.createElement("span", {
         key: "lb",
         style: {
@@ -3588,13 +3646,15 @@ function FestivalSwitcher({
       }, "Look back: ", lookBack.year));
     } else if (f.scheduleTBA) parts.push(React.createElement("span", {
       key: "tba"
-    }, "Set times TBA"));else if (st.saved && !st.conflicts) parts.push(React.createElement("span", {
+    }, "Lineup out"));else if (st.saved && !st.conflicts) parts.push(React.createElement("span", {
       key: "r",
       style: {
         color: "var(--acc-ink)",
         fontWeight: 650
       }
-    }, "Ready"));
+    }, "Ready"));else if (!st.saved) parts.push(React.createElement("span", {
+      key: "out"
+    }, "Set times out"));
     return React.createElement("button", {
       key: f.config.id,
       onClick: () => lookBack ? (onClose(), openPastEdition(lookBack.id, +f.config.id.slice(-4))) : onPick(f.config.id, f),
@@ -3808,6 +3868,7 @@ function FestivalSwitcher({
       }
     }, "Switching reloads the app with that festival's lineup and map.", festivalPhotoCredits().length > 0 && React.createElement(React.Fragment, null, " ", React.createElement("button", {
       "data-photo-credits-open": "1",
+      className: "hit",
       onClick: () => setCreditsOpen(true),
       style: {
         background: "none",
@@ -5130,10 +5191,15 @@ if (!window._appearanceNativeInited && window.PlurskyAppearance) {
   _syncNativeAppearance(window.PlurskyAppearance.mode(), window.PlurskyAppearance.choice());
   window.PlurskyAppearance.onChange((m, c) => _syncNativeAppearance(m, c));
 }
+function _givenPx(el) {
+  var T = window.PlurskyTextSize;
+  return T ? T.px(el) : parseFloat(getComputedStyle(el).fontSize);
+}
+var _textScale = () => window.PlurskyTextSize ? window.PlurskyTextSize.scale() : 1;
 function fitName(el, force) {
-  var key = el.textContent + "|" + el.clientWidth;
+  var key = el.textContent + "|" + el.clientWidth + "|" + _textScale();
   if (!force && el.dataset.fitKey === key) return;
-  var base = parseFloat(el.dataset.fitBase || getComputedStyle(el).fontSize);
+  var base = parseFloat(el.dataset.fitBase || _givenPx(el));
   if (!el.dataset.fitBase) el.dataset.fitBase = String(base);
   var min = parseFloat(el.dataset.fitMin || "14");
   el.style.whiteSpace = "nowrap";
@@ -5147,7 +5213,7 @@ function fitName(el, force) {
     el.style.fontSize = size + "px";
   }
   if (over()) el.style.whiteSpace = "normal";
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + _textScale();
 }
 function fitNames(root, force) {
   if (!root) return;
@@ -5208,10 +5274,10 @@ function fitWords(el) {
     });
   };
   var cs = getComputedStyle(el);
-  var cur = parseFloat(cs.fontSize);
+  var cur = _givenPx(el);
   if (el.dataset.fitSet == null || Math.abs(cur - parseFloat(el.dataset.fitSet)) > 0.1) el.dataset.fitBase = String(cur);
   var base = parseFloat(el.dataset.fitBase);
-  var key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  var key = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   if (el.dataset.fitKey === key) {
     done();
     return;
@@ -5247,11 +5313,11 @@ function fitWords(el) {
     var w0 = el.getBoundingClientRect().width;
     if (size > min) {
       set(size - 1);
-      var took = Math.abs(parseFloat(getComputedStyle(el).fontSize) - (size - 1)) < 0.1;
+      var took = Math.abs(_givenPx(el) - (size - 1)) < 0.1;
       if (!took || el.getBoundingClientRect().width < w0 - 0.5) {
         _fitSize(el, null);
         el.style.overflowWrap = "";
-        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+        el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
         done();
         return;
       }
@@ -5263,15 +5329,15 @@ function fitWords(el) {
     }
     if (broken()) el.style.overflowWrap = "anywhere";
   }
-  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + getComputedStyle(el).fontFamily;
+  el.dataset.fitKey = el.textContent + "|" + el.clientWidth + "|" + base + "|" + _textScale() + "|" + getComputedStyle(el).fontFamily;
   done();
 }
 function fitWordGroups(r) {
   var groups = {};
   for (var n of r.querySelectorAll("[data-fit-group]")) (groups[n.dataset.fitGroup] ||= []).push(n);
   for (var g of Object.values(groups)) {
-    var size = Math.min(...g.map(n => parseFloat(getComputedStyle(n).fontSize)));
-    for (var _n2 of g) if (Math.abs(parseFloat(getComputedStyle(_n2).fontSize) - size) > 0.1) _fitSize(_n2, size);
+    var size = Math.min(...g.map(n => _givenPx(n)));
+    for (var _n2 of g) if (Math.abs(_givenPx(_n2) - size) > 0.1) _fitSize(_n2, size);
   }
 }
 if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationObserver !== "undefined") {
@@ -5339,6 +5405,12 @@ if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationO
     } catch {}
     try {
       window.PlurskyAppearance && window.PlurskyAppearance.onChange(() => {
+        settle();
+        settleSoon();
+      });
+    } catch {}
+    try {
+      window.PlurskyTextSize && window.PlurskyTextSize.onChange(() => {
         settle();
         settleSoon();
       });
@@ -5625,21 +5697,24 @@ function plurskyHaptic(style = "LIGHT") {
   });
 })();
 Object.assign(window, {
-  Screen,
+  ScreenFrame,
   ScrollBody,
   TopBar,
   TabBar,
   Pill,
   ArtistSwatch,
   Wordmark,
+  photoLookupName,
   useArtistPhoto,
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
   artistFaceStyle,
+  artistHeroPosition,
   getArtistImage,
   getShareableArtistImage,
   putArtistImage,
   putArtistImages,
+  PhotoCreditLink,
   SpotifyFullLogo,
   SpotifyPhotoCredit,
   SPOTIFY_IMAGE_TTL_MS,

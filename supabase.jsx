@@ -156,7 +156,9 @@ const SUPABASE_URL  = "https://pzoijbqsbbwyuyjinjtj.supabase.co";
 const SUPABASE_ANON = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6b2lqYnFzYmJ3eXV5amluanRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzczNTY4OTYsImV4cCI6MjA5MjkzMjg5Nn0.193dyHNHbc_zsm6l6UfQnpz4jXqRoPFBC4TWylyFPfA";
 
 const _sb = (SUPABASE_URL && SUPABASE_ANON)
-  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON)
+  // pkce: a sign-in finishes only in the browser that started it, so a link
+  // carrying someone else's session cannot sign this one in.
+  ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON, { auth: { flowType: "pkce" } })
   : null;
 
 // ── Paywall funnel events (SPEC-183 E1) ───────────────────────
@@ -282,20 +284,17 @@ async function sbSignInWithApple() {
       const identityToken = res?.response?.identityToken;
       if (!identityToken) return { error: "Apple did not return an identity token." };
 
-      // Cache the display name Apple sends on first sign-in only.
-      try {
-        const given  = res?.response?.givenName  || "";
-        const family = res?.response?.familyName || "";
-        const full   = `${given} ${family}`.trim();
-        if (full) localStorage.setItem("plursky_apple_name", full);
-      } catch {}
-
       // First attempt: nonce-verified. Supabase GoTrue has an open bug
       // (issue #2378) around hex vs base64url nonce encoding that can
       // produce "Nonces mismatch" on otherwise-valid native tokens. We
       // try the verified path first and transparently retry without the
       // nonce on mismatch — the token is still verified by Apple's RSA
       // signature + aud/iss/exp claims either way.
+      const who = res.response;
+      if (who.user && (who.givenName || who.familyName)) {
+        _appleWho = { user: who.user, given: who.givenName, family: who.familyName, email: who.email };
+        _withRoom(() => localStorage.setItem(_APPLE_KEY, JSON.stringify(_appleWho)));
+      }
       let out = await _sb.auth.signInWithIdToken({
         provider: "apple",
         token:    identityToken,
@@ -312,23 +311,6 @@ async function sbSignInWithApple() {
         return { error: out.error.message };
       }
 
-      // Apple only ships givenName/familyName/email on the very first
-      // authorize. Patch them into Supabase user_metadata so the profile
-      // carries the user's actual name forever after.
-      const who = res?.response || {};
-      if (who.givenName || who.familyName || who.email) {
-        try {
-          await _sb.auth.updateUser({
-            data: {
-              full_name: [who.givenName, who.familyName].filter(Boolean).join(" ") || undefined,
-              email:     who.email || undefined,
-            },
-          });
-        } catch {}
-      }
-      // Apple's first name becomes the local name only when none is set: a
-      // name typed before signing in stays.
-      plurskyClaimProviderName(who.givenName);
       return { error: null };
     } catch (e) {
       // User-cancellation should not surface as a scary error.
@@ -405,17 +387,26 @@ async function sbDeleteAccount() {
       },
     });
     const body = await res.json().catch(() => ({}));
-    if (!res.ok) return { error: body?.error || `delete failed (${res.status})` };
-    // Sign out locally so the cached session can't hit RLS on the now-missing row.
-    try { await _sb.auth.signOut(); } catch {}
-    // Wipe local app state tied to the deleted identity.
-    try {
-      localStorage.removeItem("plursky_apple_name");
-      localStorage.removeItem("spotify_profile");
-      localStorage.removeItem("spotify_token");
-      localStorage.removeItem("spotify_refresh_token");
-      localStorage.removeItem("spotify_expires");
-    } catch {}
+    // A try whose answer was lost may have worked: then the account is gone.
+    if (!res.ok && !(res.status === 401 && (await _sb.auth.getUser(accessToken)).error?.code === "user_not_found")) return { error: body?.error || `delete failed (${res.status})` };
+    // Straight away, with nothing to wait for: the account is gone, so its
+    // session only needs dropping here. Everything of theirs on this phone goes,
+    // for every festival, so none of it becomes the next account's. Memories
+    // stay, and are not backed up to it.
+    _dropSession();
+    const owner = _readMarks(_OWNER_KEY), photo = _totemId();
+    if (!owner || owner === session.user?.id) {
+      _stopTracking(); _cancelAlerts(_alertIds());
+      _moveThings(() => {
+        for (const k of _storedKeys()) if (k === _OWNER_KEY || k === _APPLE_KEY || (_isPersonal(k) && !["plursky_moments_v1", "plursky_moment_removed_v1", "plursky_moments_unlinked_v1", "plursky_scan_seen_v1"].includes(k))) localStorage.removeItem(k);
+        const ids = Object.values(_readMarks("plursky_moments_v1") || {}).flat().map(m => m && m.id).filter(Boolean);
+        if (ids.length) try { localStorage.setItem("plursky_moments_unlinked_v1", JSON.stringify([...new Set([...(_readMarks("plursky_moments_unlinked_v1") || []), ...ids])])); } catch {}
+      });
+      _leaving = true;
+      if (typeof indexedDB !== "undefined") await Promise.race([_totem(s => s.delete(photo)), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+    }
+    _cloudSeen = null;
+    _restart(); // the crew connection and open screens still have the old name
     return { error: null };
   } catch (e) {
     return { error: e?.message || "network error" };
@@ -423,8 +414,34 @@ async function sbDeleteAccount() {
 }
 
 async function sbSignOut() {
-  if (!_sb) return;
-  await _sb.auth.signOut();
+  if (!_sb) return { error: null };
+  const { data } = await _sb.auth.getSession();
+  const user = data?.session?.user;
+  await _keepTracking();
+  const { error } = await _sb.auth.signOut();
+  if (error) return { error: "failed" }; // no connection: still signed in, nothing moved
+  // What is saved from here on is the next person's, whoever that is. A session
+  // that had run out names nobody, but the device knows whose data it holds.
+  // With no room to record that, it is the person signed in.
+  const owner = _readMarks(_OWNER_KEY) || user?.id;
+  if (!owner || (user && user.id !== owner)) return { error: null };
+  if (!_moveThings(() => _setAside(owner))) return { error: "full" };
+  _stopTracking();
+  localStorage.removeItem(_OWNER_KEY);
+  _restart();
+  return { error: null };
+}
+function _dropSession() {
+  for (const k of _storedKeys()) if (/^sb-.+-auth-token$/.test(k)) localStorage.removeItem(k);
+}
+// Set tracking on iPhone holds where the person was until the page reads it.
+// Signing out reads it first, so it goes away with their things; anyone else
+// taking over must never get it.
+async function _keepTracking() {
+  if (typeof setTrackDrainNative === "function") await Promise.race([setTrackDrainNative(), new Promise(r => setTimeout(r, 2000))]).catch(() => {});
+}
+function _stopTracking() {
+  try { if (typeof _setTrackNative === "function") _setTrackNative()?.disarm()?.catch?.(() => {}); } catch {}
 }
 
 async function sbGetUser() {
@@ -467,7 +484,12 @@ async function sbPlanShareRevoke(token) {
 function sbOnAuthChange(cb) {
   if (!_sb) return () => {};
   const { data } = _sb.auth.onAuthStateChange((event, session) => {
-    cb(event, session?.user || null, session);
+    // Before anything below writes this account's sign-in over the last one's.
+    const user = session?.user, theirs = !user || _claimDevice(user.id) || _stillTheirs(user.id);
+    if (!theirs && (_leaving || _readMarks(_OWNER_KEY))) return;
+    cb(event, user || null, session);
+    if (!theirs) return; // signed in, but no room to record whose data this is
+    if (user) _finishAppleName(user);
     if (event === "SIGNED_IN" && session?.provider_token) {
       try {
         localStorage.setItem("spotify_token",   session.provider_token);
@@ -535,43 +557,61 @@ function _slimMomentsForSync(all) {
 // heavy use); this holds ~3,200 slimmed ones.
 const _MOMENTS_SYNC_BUDGET = 2000000;
 
-async function sbPush(artistIds, notes) {
-  if (!_sb) return;
+// Returns { error }: null when the cloud row was written, a short code when it
+// was not. A caller that tells the person "saved" must read it.
+async function sbPush(artistIds, tries = 0) {
+  if (!_sb) return { error: "offline" };
+  // App registers before it pushes. Without it nothing can be merged first.
+  if (!_cloudSetState) return { error: "unread" };
   const user = await sbGetUser();
-  if (!user) return;
-  const row = {
-    user_id:    user.id,
-    updated_at: new Date().toISOString(),
-  };
-  // EVERY column here is upserted WHOLESALE, so anything we fail to rebuild on
-  // this pass is deleted server-side. Read the row first and treat it as the
-  // floor: a local read that throws leaves the cloud copy STALE instead of
-  // WIPING it. `null`/undefined from a caller means "I could not read this —
-  // keep what is up there"; an empty array or object means "genuinely empty,
-  // write it". That distinction matters because sbPushMoments pushes on behalf
-  // of the moment store and has no App state to source a saved list from —
-  // without it, one moment write would clear the user's whole saved lineup.
-  let server = {};
-  try {
-    const { data } = await _sb.from("user_data").select("artist_ids, notes, meta").eq("user_id", user.id).single();
-    if (data && typeof data === "object") server = data;
-  } catch {}
-  row.artist_ids = Array.isArray(artistIds) ? artistIds : (Array.isArray(server.artist_ids) ? server.artist_ids : []);
-  row.notes      = (notes && typeof notes === "object") ? notes : (server.notes && typeof server.notes === "object" ? server.notes : {});
+  if (!user) return { error: "signin" };
+  if (!_claimDevice(user.id)) return { error: _leaving ? "switched" : "full" };
+  _finishAppleName(user);
+  const row = { user_id: user.id };
+  // Every column here is upserted whole, so anything not rebuilt on this pass is
+  // deleted server-side. Read the row first and treat it as the floor: a local
+  // read that throws leaves the cloud copy stale instead of wiping it.
+  // A read that FAILED is not an empty row: stop, and leave the cloud copy be.
+  const read = await _readCloudRow(user.id);
+  if (read.error) return { error: "unread" };
+  if (!_stillTheirs(user.id)) return { error: "switched" };
+  const server = read.row || {};
+  // Later than the row it replaces, whatever this device's clock says: the date
+  // is also the row's version (_writeCloudRow).
+  row.updated_at = new Date(Math.max(Date.now(), (Date.parse(server.updated_at) || 0) + 1)).toISOString();
+  // The row is written whole. If this device has not merged it as it stands now
+  // (first time, or another device wrote since), merge, and let the push that
+  // follows the merge send the result.
+  if (_mergeCloudRow(user, read.row)) return _cloudPush;
   const serverMeta = (server.meta && typeof server.meta === "object") ? server.meta : {};
   row.meta = { ...serverMeta };
   delete row.meta.momentsSyncWarning;
-  // Attach Spotify profile + removed_at tombstones so deletions
-  // propagate across devices. Without this, union-merge would resurrect
-  // unsaved artists on every sync. Separate try blocks: one bad key must not
-  // take the others down with it.
+  // Even now the write only adds: whatever the row holds and this device lacks
+  // stays, unless its removal is on record. So a stale list from a second tab,
+  // or a write that lost a race, cannot delete anything.
+  const marks = _savedMarks(server);
+  row.notes = _mergeNotes(_readMarks("artist_notes_v1"), server, marks); // read with its marks, after the wait
+  // artist_ids holds one festival, the open one. Every festival's saves on this
+  // device go in saved_by_festival; the ones only the cloud knows stay.
+  const lists = _readLocalSaved(), open = _openFestivalId();
+  if (open && Array.isArray(artistIds)) lists[open] = artistIds;
+  row.meta.saved_by_festival = {};
+  for (const fid of new Set([...Object.keys(_savedByFestival(serverMeta)), ...Object.keys(lists)])) {
+    row.meta.saved_by_festival[fid] = _mergeFestival(lists[fid], server, fid, marks);
+  }
+  row.artist_ids = row.meta.saved_by_festival[open] || (Array.isArray(server.artist_ids) ? server.artist_ids : []);
+  row.meta.dm_secret = _isDmSecret(serverMeta.dm_secret) && serverMeta.dm_secret !== _dmDead() ? serverMeta.dm_secret : _dmSecret();
+  _dmAdopt(row.meta.dm_secret);
+  row.meta.removed_at = marks.removed;
+  row.meta.saved_at = marks.saved;
+  // Saves from before that map existed, or from an older app: one list that does
+  // not say which festival it is for. Kept, and offered to each (_mergeFestival).
+  const unsorted = [...new Set([...(serverMeta.unsorted_saved || []), ..._freshList(server)])];
+  if (unsorted.length) row.meta.unsorted_saved = unsorted;
+  row.meta.sorted_at = row.updated_at;
   try {
     const raw = localStorage.getItem("spotify_profile");
     if (raw) row.meta.spotify = JSON.parse(raw);
-  } catch {}
-  try {
-    const removedRaw = localStorage.getItem("plursky_removed_at_v1");
-    if (removedRaw) row.meta.removed_at = JSON.parse(removedRaw);
   } catch {}
   // Back up Memories METADATA (tags, confirmed songs, times, stages — the
   // irreplaceable hand-tagged data) so a wiped/switched phone can restore it.
@@ -588,7 +628,8 @@ async function sbPush(artistIds, notes) {
   try {
     const momentsRaw = localStorage.getItem("plursky_moments_v1");
     if (momentsRaw) {
-      const slim = _slimMomentsForSync(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
+      const here = _accountMoments(_dropRemovedMoments(JSON.parse(momentsRaw), momentRemoved).moments);
+      const slim = _slimMomentsForSync(_mergeCloudMoments(here, serverMeta.moments, momentRemoved).local);
       const size = JSON.stringify(slim).length;
       if (size <= _MOMENTS_SYNC_BUDGET) {
         row.meta.moments = slim;
@@ -601,21 +642,463 @@ async function sbPush(artistIds, notes) {
       }
     }
   } catch {}
-  await _sb.from("user_data").upsert(row);
+  const wrote = await _writeCloudRow(row, read.row);
+  // Another device wrote first: read again, merge what it wrote, and send both.
+  if (wrote === "raced") return tries < 4 ? sbPush(artistIds, tries + 1) : { error: "failed" };
+  if (wrote !== "ok") return { error: "failed" };
+  _cloudSeen = { user: user.id, at: Date.parse(row.updated_at) };
+  return { error: null };
 }
 
-// Sign-in merge of the saved list: the union of local and cloud, minus any id
-// whose removal tombstone is newer than the cloud row (a device unsaved it
-// after that row was last pushed). An id the active lineup no longer carries
-// is NOT a removal: it stays in the union, so storage and the cloud row keep
-// it until an explicit data-retention decision (savedInLineup hides it).
-function mergeCloudSaved(localSaved, cloud, removedAt) {
-  const cloudUpdated = (cloud && cloud.updated_at) || new Date(0).toISOString();
-  const union = new Set([...(localSaved || []), ...((cloud && cloud.artist_ids) || [])]);
-  for (const [id, ts] of Object.entries(removedAt || {})) {
-    if (ts > cloudUpdated) union.delete(id);
+// ── Whose data this device holds ──────────────────────────────
+// One account's at a time. The first account to sign in takes what was saved
+// here signed out. Signing out, or a different account signing in, sets that
+// account's things aside under its id; they come back when it signs in. The
+// page then starts again, so no screen still shows (or saves) the last person's.
+const _OWNER_KEY = "plursky_cloud_user_v1";
+// The last ~ keeps it from matching "*_saved_v1".
+function _asideKey(userId, key) { return `plursky_aside_v1~${userId}~${key}~`; }
+let _pageUser = (() => { try { return JSON.parse(localStorage.getItem(_OWNER_KEY)) || null; } catch { return null; } })(); // whose data this page read; null: nobody's
+// Everything a person made, chose to connect, agreed to or received. Not the
+// store purchase, which belongs to the phone's Apple account.
+function _isPersonal(key) {
+  if (key.startsWith("plursky_plus_")) return false;
+  return ["mine", "secret", "others", "device"].includes(_storageKeyClass(key))
+    || ["plursky_outbox_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1", "plursky_moments_unlinked_v1",
+      "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1", "plursky_scan_seen_v1", "am_native_connected_v1"].includes(key);
+}
+function _storedKeys() { const out = []; for (let i = 0; i < localStorage.length; i++) out.push(localStorage.key(i)); return out; }
+// True when this page may read and write for that account. When it may not, the
+// page is already restarting, or the phone had no room and nothing changed.
+function _claimDevice(userId) {
+  return !_leaving && _moveThings(() => _claim(userId));
+}
+function _claim(userId) {
+  const owner = _readMarks(_OWNER_KEY) || null;
+  // Another tab changed accounts after this page read its data.
+  if (owner !== _pageUser) { _restart(); return false; }
+  if (owner && owner !== userId) {
+    if (!_setAside(owner)) { _noRoom(); return false; }
+    _stopTracking();
   }
-  return [...union];
+  if (owner !== userId && !_withRoom(() => _putKey(_OWNER_KEY, JSON.stringify(userId)))) {
+    window.plurskyToast?.("Not backed up: this device's storage is full");
+    if (owner) { localStorage.removeItem(_OWNER_KEY); _restart(); } // the last person's things are already away
+    return false;
+  }
+  // Every time, not only on a switch: an earlier one may have been cut short.
+  if (_bringBack(userId) || (owner && owner !== userId)) { _restart(_dropTwicePhotos()); return false; }
+  if (_pageUser !== userId) { _pageUser = userId; _claimTotem(); }
+  return true;
+}
+// After a wait: another tab may have changed accounts meanwhile.
+function _stillTheirs(userId) { return _readMarks(_OWNER_KEY) === userId; }
+try {
+  const check = () => { if ((_readMarks(_OWNER_KEY) || null) !== _pageUser) _restart(); };
+  window.addEventListener("storage", e => { if (e.key === _OWNER_KEY) check(); });
+  window.addEventListener("pageshow", e => { if (e.persisted) check(); });
+} catch {}
+// Set while the page is on its way out, and while this file itself moves things.
+let _leaving = false, _moving = false;
+function _restart(first) { // `first`: a clean-up to finish, for at most 2 seconds
+  _leaving = true;
+  const go = () => window.location.reload();
+  if (first) Promise.race([first, new Promise(r => setTimeout(r, 2000))]).then(go, go); else go();
+}
+// A page can go on writing after its account has changed: until it unloads, in
+// a second tab, or brought back by the back button. Every screen writes what it
+// loaded, so this one gate stops them all from putting it in the next account.
+function _staleWrite(key) {
+  if (_moving || !_isPersonal(key)) return false;
+  if (_leaving) return true;
+  if ((_readMarks(_OWNER_KEY) || null) === _pageUser) return false;
+  _restart();
+  return true;
+}
+function _guardStorage(proto) {
+  for (const name of ["setItem", "removeItem"]) {
+    const real = proto[name];
+    proto[name] = function (key, value) {
+      let stale = false; try { stale = this === localStorage && _staleWrite(String(key)); } catch {}
+      if (!stale) return real.call(this, key, value);
+    };
+  }
+}
+function _moveThings(fn) {
+  _moving = true;
+  try { return fn(); } finally { _moving = false; }
+}
+// Apple gives the person's name once, on the first approval. It is kept until
+// that Apple account is signed in here, however many tries or restarts it takes.
+const _APPLE_KEY = "plursky_apple_pending_v1";
+let _namingApple = false, _appleWho = null; // _appleWho: when storage has no room
+function _finishAppleName(user) {
+  const who = _appleWho || _readMarks(_APPLE_KEY);
+  if (!who?.user || _namingApple || !_stillTheirs(user?.id)) return;
+  if (![...(user.identities || []).map(i => i?.identity_data?.sub || i?.id), user.user_metadata?.sub].includes(who.user)) return;
+  const full = [who.given, who.family].filter(Boolean).join(" ");
+  if (full) try { localStorage.setItem("plursky_apple_name", full); } catch {}
+  plurskyClaimProviderName(who.given); // only when no name was typed
+  _namingApple = true;
+  setTimeout(() => { // not from inside the sign-in callback, which holds a lock
+    _sb.auth.updateUser({ data: { full_name: full || undefined, email: who.email || undefined } })
+      .then(r => { if (!r?.error) { _appleWho = null; localStorage.removeItem(_APPLE_KEY); } }).catch(() => {}).then(() => { _namingApple = false; });
+  }, 0);
+}
+// Someone else's data cannot be put away, so nobody new may sign in on top of it.
+let _noRoomSaid = false;
+function _noRoom() {
+  if (_noRoomSaid) return;
+  _noRoomSaid = true;
+  setTimeout(() => { // not from inside the sign-in callback, which holds a lock
+    _sb.auth.signOut({ scope: "local" }).catch(() => ({ error: true })).then(r => {
+      if (r?.error) _dropSession();
+      _noRoomSaid = false;
+      window.plurskyToast?.("Not signed in: this device's storage is full, and it still holds another account's data");
+    });
+  }, 0);
+}
+function _setAside(owner) {
+  const alerts = _alertIds(), done = [];
+  for (const k of _storedKeys()) {
+    if (k.startsWith("plursky_aside_v1~") || !_isPersonal(k)) continue;
+    const to = _asideKey(owner, k), had = _readKey(_asideKey(owner, k));
+    if (_moveKey(to, k, had === null ? null : _mergeStored(k, had, _readKey(k), false))) done.push([k, to, had]);
+    else {
+      for (const [from, was, old] of done.reverse()) { _moveKey(from, was, null); if (old !== null) try { _putKey(was, old); } catch {} }
+      return false;
+    }
+  }
+  _cancelAlerts(alerts);
+  return true;
+}
+// What this account left here, joined with anything saved since. True when
+// something came back.
+function _bringBack(userId) {
+  const prefix = _asideKey(userId, "").slice(0, -1);
+  let any = false;
+  for (const k of _storedKeys().filter(k => k.startsWith(prefix))) {
+    const own = k.slice(prefix.length, -1), here = _readKey(own);
+    if (_moveKey(own, k, here === null ? null : _mergeStored(own, _readKey(k), here, true))) any = true;
+    else _twicePhotos.length = 0; // nothing was joined, so nothing is spare
+  }
+  return any;
+}
+let _twicePhotos = [];
+function _dropTwicePhotos() {
+  const ids = _twicePhotos.splice(0);
+  return ids.length ? _totem(s => { for (const id of ids) { s.delete(id); } }).catch(() => {}) : null;
+}
+// Two stored values of one key. Lists and records are joined, the newer value
+// of an entry winning; a single value (a name, an id) is one or the other.
+function _mergeStored(key, old, now, keepOld) {
+  if (key.startsWith("spotify_")) return keepOld ? old : now; // one Spotify account's, never half of each
+  let a, b; try { a = JSON.parse(old); b = JSON.parse(now); } catch { return keepOld ? old : now; }
+  const rec = (v) => v && typeof v === "object" && !Array.isArray(v);
+  const list = (x, y) => { const seen = new Set(); return [...x, ...y].filter(v => { const s = JSON.stringify(v); return !seen.has(s) && seen.add(s); }); };
+  if (Array.isArray(a) && Array.isArray(b)) return JSON.stringify(list(a, b));
+  if (!rec(a) || !rec(b)) return keepOld ? old : now;
+  if (key === "plursky_moments_v1") {
+    // A photo scanned again while signed out is the same photo under a new id.
+    // It stays once, under the id the backup knows, with what was added since.
+    const print = (m) => m?._contentSha256 || m?._fingerprint, had = new Map(Object.values(a).flat().filter(print).map(m => [print(m), m]));
+    for (const n of Object.keys(b)) if (Array.isArray(b[n])) b[n] = b[n].filter(m => {
+      const kept = had.get(print(m));
+      if (!kept) return true;
+      // A tag made by hand beats any earlier one; the app's own guess only fills a gap.
+      const byHand = m.tagSource && m.autoTagged === false, own = ["id", "photoId", "posterId", "createdAt", "backedUp", "backedUpBytes"];
+      for (const [k, v] of Object.entries(m)) if (!own.includes(k) && (byHand && /^(artistId|stageId|night|festivalId|autoTagged|needsRetag|tag[A-Z].*)$/.test(k) || (v && !kept[k]))) kept[k] = v;
+      if (keepOld && m.photoId && m.photoId !== kept.photoId) _twicePhotos.push(m.photoId);
+      return false;
+    });
+    return JSON.stringify(_mergeCloudMoments(b, a).local);
+  }
+  if (key === "plursky_dm_pins_v1") return JSON.stringify(keepOld ? { ...b, ...a } : { ...a, ...b }); // an id met signed out never replaces one already known
+  if (["plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1"].includes(key)) return JSON.stringify(_mergeMomentTombstones(a, b));
+  // At every depth: attendance is festival, then night, then the list.
+  const join = (x, y) => {
+    if (Array.isArray(x) && Array.isArray(y)) return list(x, y);
+    if (!rec(x) || !rec(y)) return y === undefined ? x : y;
+    const out = { ...x, ...y };
+    for (const k of Object.keys(x)) out[k] = join(x[k], y[k]);
+    return out;
+  };
+  return JSON.stringify(join(a, b));
+}
+// iOS keeps a set alert whoever is signed in, so the last person's go now.
+function _alertIds() {
+  try { return (_readMarks("reminders_v1") || []).map(p => p && p.notifId).filter(n => typeof n === "number"); } catch { return []; }
+}
+function _cancelAlerts(ids) {
+  try {
+    if (ids.length) _capLocalNotifications()?.cancel({ notifications: ids.map(id => ({ id })) })?.catch?.(() => {});
+  } catch {}
+}
+// `value` replaces what is moved. The old key goes first, so a nearly full
+// phone can still do it. False when there was no room, and nothing changed.
+function _moveKey(to, from, value) {
+  const v = _takeKey(from);
+  if (_withRoom(() => localStorage.setItem(to, value === null ? v : value))) return true;
+  try { _putKey(from, v); } catch {}
+  return false;
+}
+function _takeKey(key) {
+  const v = localStorage.getItem(key); localStorage.removeItem(key);
+  return v;
+}
+function _readKey(key) {
+  return localStorage.getItem(key);
+}
+function _putKey(key, v) {
+  localStorage.setItem(key, v);
+}
+// Runs a write; when storage is full, once more without what the app can fetch
+// again (artist pictures, weather). Not the offline maps' own list.
+function _withRoom(write) {
+  try { write(); return true; } catch {}
+  for (const k of _storedKeys()) if (_storageKeyClass(k) === "cache" && !/^(plursky_packs|spotify_)/.test(k)) localStorage.removeItem(k);
+  try { write(); return true; } catch { return false; }
+}
+// Moments left on the phone by a deleted account are not backed up to another.
+function _accountMoments(all) {
+  const skip = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  if (!skip.size || !all || typeof all !== "object") return all;
+  return Object.fromEntries(Object.entries(all).map(([n, arr]) => [n, Array.isArray(arr) ? arr.filter(m => !skip.has(m?.id)) : arr]));
+}
+
+// ── Reading the cloud row, and the first merge ──
+async function _readCloudRow(userId) {
+  try {
+    const { data, error } = await _sb.from("user_data")
+      .select("user_id, artist_ids, notes, meta, updated_at").eq("user_id", userId).maybeSingle();
+    return error ? { error: "failed" } : { row: data || null };
+  } catch { return { error: "failed" }; }
+}
+// The crew photo, one per account; "crew_totem" is the one picked signed out,
+// which goes to whoever signs in next, unless they have their own.
+function _totemId() { return _pageUser ? "crew_totem~" + _pageUser : "crew_totem"; }
+function _totem(run) {
+  return new Promise((done, fail) => {
+    const open = indexedDB.open("plursky_memories", 1);
+    open.onupgradeneeded = () => { if (!open.result.objectStoreNames.contains("photos")) open.result.createObjectStore("photos", { keyPath: "id" }); };
+    open.onerror = () => fail(open.error);
+    open.onsuccess = () => {
+      const tx = open.result.transaction("photos", "readwrite"), out = run(tx.objectStore("photos"));
+      tx.oncomplete = () => { open.result.close(); done(out?.result); };
+      tx.onerror = tx.onabort = () => { open.result.close(); fail(tx.error); };
+    };
+  });
+}
+function _claimTotem() {
+  const id = _totemId();
+  if (typeof indexedDB === "undefined" || id === "crew_totem") return Promise.resolve();
+  return _totem(s => { const r = s.get("crew_totem"), mine = s.get(id);
+    mine.onsuccess = () => { if (r.result) { if (!mine.result) s.put({ ...r.result, id }); s.delete("crew_totem"); } }; }).catch(() => {});
+}
+function _unlinkedCount() {
+  const ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []);
+  return ids.size ? Object.values(_readMarks("plursky_moments_v1") || {}).flat().filter(m => ids.has(m?.id)).length : 0;
+}
+// The person says they are theirs. Their photos went with the old account, so
+// they count as not backed up yet.
+function sbKeepUnlinked() {
+  const ids = new Set(_readMarks("plursky_moments_unlinked_v1") || []), all = _readMarks("plursky_moments_v1") || {};
+  for (const n of Object.keys(all)) if (Array.isArray(all[n])) all[n] = all[n].map(m => { if (!ids.has(m?.id)) return m; const { backedUp, backedUpBytes, ...rest } = m; return rest; });
+  try { localStorage.setItem("plursky_moments_v1", JSON.stringify(all)); localStorage.removeItem("plursky_moments_unlinked_v1"); } catch { return; }
+  window.dispatchEvent(new Event("plursky-moments-change"));
+}
+
+// Writes the row only if it is still the one that was read, so two devices
+// saving at once cannot overwrite each other. "ok", "raced" or "failed".
+async function _writeCloudRow(row, was) {
+  const t = _sb.from("user_data");
+  try {
+    if (!was) {
+      const { error } = await t.insert(row);
+      return !error ? "ok" : error.code === "23505" ? "raced" : "failed"; // 23505: the row is there now
+    }
+    const same = t.update(row).eq("user_id", row.user_id);
+    const { data, error } = await (was.updated_at ? same.eq("updated_at", was.updated_at) : same.is("updated_at", null)).select("user_id");
+    return error ? "failed" : data?.length ? "ok" : "raced";
+  } catch { return "failed"; }
+}
+function _openFestivalId() {
+  return (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id) || null;
+}
+function _savedByFestival(meta) {
+  const m = meta && meta.saved_by_festival;
+  return m && typeof m === "object" && !Array.isArray(m) ? m : {};
+}
+// { [festivalId]: [artistId] } for every festival saved on this device.
+function _readLocalSaved() {
+  const out = {};
+  for (let i = 0; i < localStorage.length; i++) {
+    const m = /^(.+)_saved_v1$/.exec(localStorage.key(i) || "");
+    if (!m) continue;
+    try { const v = JSON.parse(localStorage.getItem(`${m[1]}_saved_v1`)); if (Array.isArray(v)) out[m[1]] = v; } catch {}
+  }
+  return out;
+}
+
+// Which version of whose cloud row this device last merged or wrote. A row with
+// any other date holds something this device has not seen.
+let _cloudSeen = null;
+let _cloudSetState = null;
+let _cloudPush = null; // the push that follows the latest merge
+function sbUseCloudState(setState) { _cloudSetState = setState; }
+// Read the account's row and merge it, without waiting for a change to push.
+async function sbMergeCloud(user) {
+  if (!_sb || !user || !_claimDevice(user.id)) return;
+  const { row, error } = await _readCloudRow(user.id);
+  if (!error && _stillTheirs(user.id)) _mergeCloudRow(user, row);
+}
+// True when the row had something to merge. An account with no row yet counts
+// too: what this device already holds goes up, once.
+function _mergeCloudRow(user, row) {
+  const at = (row && Date.parse(row.updated_at)) || 0; // never NaN: that equals nothing, and the push would wait forever
+  if (!_cloudSetState || (_cloudSeen?.user === user.id && _cloudSeen.at === at)) return false;
+  _cloudSeen = { user: user.id, at };
+  if (row) _applyCloudRow(row, _cloudSetState);
+  // App stores the merged list first; sbPushMoments reads it from there.
+  _cloudPush = new Promise(r => setTimeout(r, 1500)).then(sbPushMoments).catch(() => ({ error: "failed" }));
+  return true;
+}
+
+// ── Merging ───────────────────────────────────────────────────
+// A thing missing from one side is never read as removed: the other side may
+// not have heard of it. Only a mark on record removes. Each save and un-save
+// (sbNoteSavedChange) and each note edit is stamped with its time, per artist
+// id or "note:<id>", and the later stamp wins.
+// _mergeMomentTombstones is that union: the later time per id, newest kept.
+function _readMarks(key) { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } }
+function _localMarks() {
+  const removed = _mergeMomentTombstones(_readMarks("plursky_removed_at_v1"));
+  let saved = _readMarks("plursky_saved_at_v1");
+  if (!saved) {
+    // First run with save stamps. When these were saved is unknown, so they
+    // count as saved now: no removal on record here or in the cloud can take a
+    // save away from someone who still has it. At worst one comes back.
+    saved = {};
+    const now = new Date().toISOString();
+    for (const id of Object.values(_readLocalSaved()).flat()) saved[id] = removed[id] > now ? removed[id] : now;
+    try { localStorage.setItem("plursky_saved_at_v1", JSON.stringify(saved)); } catch {}
+  }
+  return { removed: _mergeMomentTombstones(removed, _unstored.removed), saved: _mergeMomentTombstones(saved, _unstored.saved) };
+}
+const _unstored = { removed: {}, saved: {} }; // marks a full phone could not store
+function _mark(kind, id) {
+  const marks = _localMarks();
+  // Always after the last mark, so a clock that was ahead cannot outrank it.
+  const last = Math.max(Date.parse(marks.saved[id]) || 0, Date.parse(marks.removed[id]) || 0);
+  marks[kind][id] = _unstored[kind][id] = new Date(Math.max(Date.now(), last + 1)).toISOString();
+  try {
+    if (kind === "saved") localStorage.setItem("plursky_saved_at_v1", JSON.stringify(marks.saved));
+    else localStorage.setItem("plursky_removed_at_v1", JSON.stringify(marks.removed));
+    _unstored[kind] = {};
+  } catch {}
+}
+function sbMarkSaved(id)   { _mark("saved", id); }
+function sbMarkRemoved(id) { _mark("removed", id); }
+// App reports every change of the open festival's list here, whichever screen
+// made it. Lists a merge produced are not the person's own changes.
+const _notTheirChange = new WeakSet();
+function sbNoteSavedChange(before, after) {
+  if (before === after || _notTheirChange.has(after)) return;
+  for (const id of after) if (!before.includes(id)) sbMarkSaved(id);
+  for (const id of before) if (!after.includes(id)) sbMarkRemoved(id);
+}
+function sbQuietSaved(list) { _notTheirChange.add(list); return list; }
+
+// Both sides' marks.
+function _savedMarks(cloud) {
+  const meta = cloud.meta || {};
+  const local = _localMarks();
+  const removed = _mergeMomentTombstones(meta.removed_at, local.removed), saved = _mergeMomentTombstones(meta.saved_at, local.saved);
+  // An older app leaves no save stamps: its list counts as saved when it wrote.
+  for (const id of _freshList(cloud)) if (removed[id] && removed[id] <= _rowTime(cloud) && !(saved[id] >= removed[id])) saved[id] = _rowTime(cloud);
+  return { removed, saved, localSaved: local.saved, cloudSaved: meta.saved_at || {} };
+}
+function _rowTime(cloud) { return cloud?.updated_at ? new Date(cloud.updated_at).toISOString() : ""; }
+// A row last written by a version that sorts saves by festival carries its own
+// date in sorted_at. Any other row's artist_ids came from an older app.
+function _fromOlderApp(cloud) {
+  const at = cloud.meta?.sorted_at;
+  return !(at && Date.parse(at) === Date.parse(cloud.updated_at));
+}
+function _freshList(cloud) { return _fromOlderApp(cloud) ? cloud.artist_ids || [] : []; }
+// The union of this device's list, the cloud's sorted list and an older app's
+// fresh one, minus what was removed after it was last saved. An id the active
+// lineup no longer carries is NOT a removal (savedInLineup hides it).
+function mergeCloudSaved(localSaved, cloud, removedAt, savedAt = {}, sorted = []) {
+  const fresh = new Set(cloud?.artist_ids || []);
+  return [...new Set([...(localSaved || []), ...sorted, ...fresh])].filter(id => {
+    const gone = removedAt?.[id];
+    return !gone || savedAt[id] >= gone || (fresh.has(id) && gone <= _rowTime(cloud));
+  });
+}
+// One festival's saves from both sides. An unsorted list does not say which
+// festival it is for: the open one takes the ids its lineup has.
+function _mergeFestival(here, cloud, fid, marks) {
+  const own = _savedByFestival(cloud.meta)[fid];
+  const ours = (ids) => (fid !== _openFestivalId() ? [] : typeof savedInLineup === "function" ? savedInLineup(ids) : ids);
+  return mergeCloudSaved(here, { updated_at: cloud.updated_at, artist_ids: ours(_freshList(cloud)) }, marks.removed, marks.saved,
+    [...(Array.isArray(own) ? own : []), ...ours(cloud.meta?.unsorted_saved || [])]);
+}
+// The later edit wins; with no stamp on either side, the cloud's text does. An
+// older app stamps nothing, so its text may be newer or stale: keep both.
+function _mergeNotes(local, cloud, marks) {
+  const here = local || {}, there = cloud.notes || {}, out = {};
+  for (const id of new Set([...Object.keys(there), ...Object.keys(here)])) {
+    const k = "note:" + id, mine = marks.localSaved[k] || "", theirs = marks.cloudSaved[k] || "";
+    if (marks.removed[k] && !(marks.saved[k] >= marks.removed[k])) continue;
+    const a = here[id], b = there[id];
+    if (a === undefined || b === undefined) out[id] = a ?? b;
+    else if (mine && _fromOlderApp(cloud)) out[id] = a.includes(b) ? a : b.includes(a) ? b : `${a}\n${b}`;
+    else out[id] = mine > theirs || (mine && mine === theirs && a > b) ? a : b;
+  }
+  return out;
+}
+
+// Merge a cloud row into this device: saves, notes and moments are added, and
+// what was removed elsewhere goes.
+function _applyCloudRow(cloud, setState) {
+  const read = (key) => { try { return JSON.parse(localStorage.getItem(key) || "{}") || {}; } catch { return {}; } };
+  _dmAdopt(cloud.meta?.dm_secret);
+  const marks = _savedMarks(cloud);
+  const notes = _mergeNotes(read("artist_notes_v1"), cloud, marks);
+  const open = _openFestivalId();
+  setState(st => ({ ...st, saved: sbQuietSaved(_mergeFestival(st.saved, cloud, open, marks)) }));
+  // The other festivals' saves go straight to storage; App reads a festival's
+  // list from there when it opens.
+  const lists = _readLocalSaved();
+  for (const fid of Object.keys(_savedByFestival(cloud.meta))) {
+    if (fid !== open) try { localStorage.setItem(`${fid}_saved_v1`, JSON.stringify(_mergeFestival(lists[fid], cloud, fid, marks))); } catch {}
+  }
+  try {
+    localStorage.setItem("plursky_removed_at_v1", JSON.stringify(marks.removed));
+    localStorage.setItem("plursky_saved_at_v1", JSON.stringify(marks.saved));
+    localStorage.setItem("artist_notes_v1", JSON.stringify(notes));
+  } catch {}
+  // Restore Memories metadata from the cloud — add any moment not
+  // present locally so a wiped/new device gets the archive back. Local
+  // wins (never clobber on-device edits). Blobs aren't restored here.
+  try {
+    // Deletions first: take the cloud's tombstones, and drop any
+    // moment another device deleted before restoring what is missing.
+    const removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
+    if (Object.keys(removed).length) { try { localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed)); } catch {} }
+    const pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
+    const cloudMoments = cloud.meta?.moments;
+    const { local, added } = (cloudMoments && typeof cloudMoments === "object")
+      ? _mergeCloudMoments(pruned.moments, cloudMoments, removed)
+      : { local: pruned.moments, added: 0 };
+    if (added || pruned.dropped) {
+      localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
+      // Build 39 scan diagnostic: this restore bypasses _writeMoments.
+      try { if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local); } catch {}
+      try { window.dispatchEvent(new Event("plursky-moments-change")); } catch {}
+    }
+  } catch {}
 }
 
 // Moment writes have to sync too. sbPush needs the saved list + notes, which
@@ -624,30 +1107,16 @@ function mergeCloudSaved(localSaved, cloud, removedAt) {
 // photos but saves no artists synced NOTHING. This reads both from
 // localStorage so any moment write can trigger its own push.
 async function sbPushMoments() {
-  if (!_sb) return;
+  if (!_sb) return { error: "offline" };
   // null, NOT [] — see the merge comment in sbPush. A missing key or a parse
   // failure must not be reported as "the user saved nothing".
-  let saved = null, notes = null;
+  let saved = null;
   try {
     const fid = window.FESTIVAL_CONFIG && window.FESTIVAL_CONFIG.id;
     const raw = fid ? localStorage.getItem(`${fid}_saved_v1`) : null;
     if (raw) { const p = JSON.parse(raw); if (Array.isArray(p)) saved = p; }
   } catch {}
-  try {
-    const raw = localStorage.getItem("artist_notes_v1");
-    if (raw) { const p = JSON.parse(raw); if (p && typeof p === "object") notes = p; }
-  } catch {}
-  await sbPush(saved, notes);
-}
-
-// Tombstone an artist removal locally so subsequent sbPush includes it
-// and other devices respect the deletion.
-function sbMarkRemoved(artistId) {
-  try {
-    const map = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-    map[artistId] = new Date().toISOString();
-    localStorage.setItem("plursky_removed_at_v1", JSON.stringify(map));
-  } catch {}
+  return sbPush(saved);
 }
 
 // Moment deletions sync as tombstones: { [momentId]: ISO time }. Without them
@@ -711,24 +1180,11 @@ function _dropRemovedMoments(all, removed) {
   return { moments: dropped ? out : all, dropped };
 }
 
-// Clear tombstone when user re-saves an artist they previously removed
-function sbClearRemoved(artistId) {
-  try {
-    const map = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}");
-    if (map[artistId]) { delete map[artistId]; localStorage.setItem("plursky_removed_at_v1", JSON.stringify(map)); }
-  } catch {}
-}
-
 async function sbPull() {
   if (!_sb) return null;
   const user = await sbGetUser();
   if (!user) return null;
-  const { data } = await _sb
-    .from("user_data")
-    .select("artist_ids, notes, meta, updated_at")
-    .eq("user_id", user.id)
-    .single();
-  return data || null;
+  return (await _readCloudRow(user.id)).row || null;
 }
 
 // Returns { [artistId]: count } for each id in artistIds.
@@ -782,7 +1238,7 @@ async function sbGetArtistSaveCounts(artistIds) {
 const _STORAGE_KEY_CLASSES = {
   mine: [
     "*_saved_v1", "edc_saved", "*_attend_v1", "*_alerts_kept_v1", "*_weekend_v1", "*_pack_v1", "pack_custom_v1",
-    "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_moment_removed_v1",
+    "plursky_attended_v1", "plursky_attended_v2", "plursky_attended_source_v1", "plursky_removed_at_v1", "plursky_saved_at_v1", "plursky_moment_removed_v1",
     "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1",
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
@@ -796,14 +1252,14 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_lineup_view", "plursky_maplens_mode", "plursky_real_map_style", "plursky_use_realmap",
     "plursky_memories_view_v1", "plursky_switcher_view_v1", "plursky_festival_view_v1", "plursky_schedule_overlay_v1",
     "plursky_set_tracking_v1", "plursky_set_tracking_v2", "plursky_set_tracking_locked_v1",
-    "plursky_autobackup", "plursky_crew_autojoin", "plursky_lb_muted_v1", "active_festival_id",
+    "plursky_autobackup", "plursky_lb_muted_v1", "active_festival_id",
     "active_festival_explicit", "plursky_last_festival_id", "plursky_flag_your_weekend", "plursky_survey_enabled",
   ],
   secret: [
     "spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_pkce_verifier", "spotify_auth_scopes",
-    "am_user_token", "plursky_group_code", "ping_code", "plursky_scan_diag_salt_v1", "plursky_share_state",
+    "am_user_token", "plursky_group_code", "plursky_crew_joined_v1", "plursky_crew_left_v1", "plursky_find_me_v1", "plursky_crew_invite_v1", "plursky_scan_diag_salt_v1", "plursky_share_state", "plursky_dm_secret_v1", "plursky_dm_old_v1", "plursky_dm_dead_v1",
   ],
-  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1"],
+  others: ["msg_*", "msg_read_*", "status_*", "plursky_blocked_pids_v1", "plursky_dm_pins_v1"],
   // Set tracking's evidence stores (GPS runs, taps, corrections, kept receipts, stage anchors
   // with lat/lng) never leave the phone; only chrome.jsx reads them. Globs, so
   // this file never names their keys. The verdicts they produce are exported
@@ -811,7 +1267,7 @@ const _STORAGE_KEY_CLASSES = {
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_stage_calib_*"],
   cache: [
     "artist_images_v*", "preview_urls_v1", "spotify_artist_data_v1", "spotify_matched_v1", "spotify_matched_ids_v1",
-    "setlist_*_v*", "yt_*_v2", "mc_*_v2", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
+    "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [
     "onboarded", "cloud_nudge_seen", "ft_guide_seen", "install_dismissed", "notif_nudge_dismissed", "setup_banner_dismissed",
@@ -819,7 +1275,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1",
     "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1",
     "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
-    "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1",
+    "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1",
   ],
 };
 const _EXPORTED_CLASSES = ["mine", "setting"];
@@ -836,6 +1292,7 @@ function _storageKeyClass(k) {
   const hits = _storageKeyRules.filter(r => !r.exact && r.re.test(k));
   return (hits.find(r => !_EXPORTED_CLASSES.includes(r.cls)) || hits[0])?.cls || null;
 }
+try { _guardStorage(Storage.prototype); } catch {}
 // A data: or blob: URL is a picture's bytes or a pointer to them on this
 // device; neither belongs in the file (photos stay local), so it is replaced.
 // A field named like a credential (a crew join code, a token) is dropped
@@ -953,70 +1410,9 @@ function AccountCard({ state, setState }) {
       if (event === "SIGNED_IN" && session?.provider_token) {
         setState(st => ({ ...st, spotifyConnected: true }));
       }
-      // On sign-in, pull cloud data and merge into local state.
-      // Conflict resolution: union the saved sets, then exclude any
-      // artist with a removal tombstone newer than the cloud row's
-      // updated_at (local deletion wins) AND any artist with a CLOUD
-      // tombstone newer than its local re-save (cloud deletion wins).
-      if (event === "SIGNED_IN" && user) {
-        sbPull().then(cloud => {
-          if (!cloud) return;
-          setState(st => {
-            // Merge tombstones: cloud + local, taking the latest timestamp per artist
-            const cloudRemoved = cloud.meta?.removed_at || {};
-            let localRemoved = {};
-            try { localRemoved = JSON.parse(localStorage.getItem("plursky_removed_at_v1") || "{}"); } catch {}
-            const mergedRemoved = { ...cloudRemoved };
-            Object.entries(localRemoved).forEach(([id, ts]) => {
-              if (!mergedRemoved[id] || ts > mergedRemoved[id]) mergedRemoved[id] = ts;
-            });
-            try { localStorage.setItem("plursky_removed_at_v1", JSON.stringify(mergedRemoved)); } catch {}
-
-            const merged = mergeCloudSaved(st.saved, cloud, mergedRemoved);
-            let localNotes = {};
-            try { localNotes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-            const mergedNotes = { ...localNotes, ...cloud.notes };
-            try { localStorage.setItem("artist_notes_v1", JSON.stringify(mergedNotes)); } catch {}
-            return { ...st, saved: merged };
-          });
-          // Restore Memories metadata from the cloud — add any moment not
-          // present locally so a wiped/new device gets the archive back. Local
-          // wins (never clobber on-device edits). Blobs aren't restored here.
-          try {
-            // Deletions first: take the cloud's tombstones, and drop any
-            // moment another device deleted before restoring what is missing.
-            const removed = _mergeMomentTombstones(cloud.meta?.moment_removed, _readMomentTombstones());
-            if (Object.keys(removed).length) { try { localStorage.setItem(MOMENT_REMOVED_KEY, JSON.stringify(removed)); } catch {} }
-            const pruned = _dropRemovedMoments(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}"), removed);
-            const cloudMoments = cloud.meta?.moments;
-            const { local, added } = (cloudMoments && typeof cloudMoments === "object")
-              ? _mergeCloudMoments(pruned.moments, cloudMoments, removed)
-              : { local: pruned.moments, added: 0 };
-            if (added || pruned.dropped) {
-              localStorage.setItem("plursky_moments_v1", JSON.stringify(local));
-              // Build 39 scan diagnostic: this restore bypasses _writeMoments.
-              try { if (typeof _scanDiagLog === "function") _scanDiagLog("cloud-restore", local); } catch {}
-              try { window.dispatchEvent(new Event("plursky-moments-change")); } catch {}
-            }
-          } catch {}
-          // BACKFILL. The push hook lives in _writeMoments, so it only fires on
-          // a WRITE — a library that was imported before this shipped would sit
-          // on-device forever, never touched again, never uploaded. (Measured
-          // 2026-08-29: a real account had a full local library and an empty
-          // server meta.moments with updated_at untouched since June 13.) Note
-          // the restore above writes localStorage DIRECTLY rather than through
-          // _writeMoments, so it does not trigger the hook either. One shot per
-          // auth event, after the merge, so local-only moments reach the cloud
-          // without the user having to touch anything. Converges: pull merged
-          // cloud into local, this pushes the union back up.
-          try {
-            const localRaw = localStorage.getItem("plursky_moments_v1");
-            if (localRaw && localRaw.length > 2 && window.sbPushMoments) {
-              setTimeout(() => { try { window.sbPushMoments()?.catch?.(() => {}); } catch {} }, 1500);
-            }
-          } catch {}
-        });
-      }
+      // Signing in here (Apple in the app) never reloads, so App's boot merge
+      // has already passed. Not awaited inside the auth callback.
+      if (event === "SIGNED_IN" && user) setTimeout(() => sbMergeCloud(user).catch(() => {}), 0);
     });
   }, [configured]);
 
@@ -1045,7 +1441,9 @@ function AccountCard({ state, setState }) {
   };
 
   const handleSignOut = async () => {
-    await sbSignOut();
+    const { error } = await sbSignOut();
+    if (error === "full") window.plurskyToast?.("Signed out. This device's storage is full, so your saves and Memories are still on it");
+    else if (error) { window.plurskyToast?.("Not signed out. Check your connection and try again."); return; }
     setSbUser(null);
   };
 
@@ -1058,17 +1456,15 @@ function AccountCard({ state, setState }) {
     setDeletePhase("idle");
     // Clear the in-memory app state's saved list too — the cloud row is gone
     // and we just wiped the local mirror via sbDeleteAccount's cleanup.
-    setState(st => ({ ...st, saved: [] }));
+    setState(st => ({ ...st, saved: sbQuietSaved([]) }));
   };
 
   const handleSync = async () => {
     setSyncing(true);
     setSyncMsg("");
-    let notes = {};
-    try { notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}"); } catch {}
-    await sbPush(state.saved, notes);
+    const { error } = await sbPush(state.saved);
     setSyncing(false);
-    setSyncMsg("Saved to cloud ✓");
+    setSyncMsg(error === "full" ? "Not saved. This device's storage is full." : error ? "Not saved. Check your connection and try again." : "Saved to cloud ✓");
     setTimeout(() => setSyncMsg(""), 2500);
   };
 
@@ -1174,6 +1570,18 @@ function AccountCard({ state, setState }) {
                 fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, color: "var(--ink-2)",
               }}>SIGN OUT</button>
             </div>
+            <div style={{ fontSize: 12, color: "var(--ink-2)", lineHeight: 1.45, marginTop: 8 }}>
+              Signing out puts your saves and Memories on this device away until you sign in again.
+            </div>
+            {_unlinkedCount() > 0 && (
+              <div style={{ fontSize: 12, color: "var(--ink)", lineHeight: 1.45, marginTop: 10 }}>
+                {_unlinkedCount() === 1 ? "1 Memory" : `${_unlinkedCount()} Memories`} on this device came from a deleted account, so this account does not back {_unlinkedCount() === 1 ? "it" : "them"} up.
+                <button onClick={async () => { sbKeepUnlinked(); setSyncMsg(""); await sbPushMoments(); setSyncMsg("Added ✓"); setTimeout(() => setSyncMsg(""), 2500); }} style={{
+                  display: "block", marginTop: 6, minHeight: 44, padding: "0 14px", borderRadius: "var(--rad-sm)", cursor: "pointer",
+                  background: "transparent", border: "1px solid var(--line-2)", color: "var(--ink)", fontSize: 12,
+                }}>Add to this account</button>
+              </div>
+            )}
 
             {/* Delete account — required by Apple App Store Guideline 5.1.1(v)
                 for any app that supports account creation. Two-step inline
@@ -1195,7 +1603,7 @@ function AccountCard({ state, setState }) {
                     DELETE ACCOUNT?
                   </div>
                   <div style={{ fontSize: 12, color: "var(--ink)", lineHeight: 1.45, marginBottom: 10 }}>
-                    Permanently removes your saved sets, notes, and sign-in. This can't be undone.
+                    Permanently removes your saved sets, sets you watched, notes, pins, past festivals and sign-in. Photos and videos in Memories stay on this device only. This can't be undone.
                   </div>
                   <div style={{ display: "flex", gap: 8 }}>
                     <button
@@ -1282,7 +1690,7 @@ function AccountCard({ state, setState }) {
       {/* Export: everything this phone keeps that the person made or chose
           (sbExportUserData). Signed in or not, since nearly all of it is local. */}
       <div style={{ marginTop: 14, paddingTop: 12, borderTop: "1px solid var(--line)" }}>
-        <button data-account-export="1" disabled={exporting} onClick={async () => {
+        <button data-account-export="1" className="hit" disabled={exporting} onClick={async () => {
           setExporting(true);
           try { await sbExportUserData(); } catch {} finally { setExporting(false); }
         }} style={{
@@ -1307,7 +1715,7 @@ function AccountCard({ state, setState }) {
 // my stage to every Plursky user at the festival.
 
 // Crew identity hues, the one place a friend's colour comes from: their map
-// pin, chat avatar and (for you) the PING chip on Me. Six hues far apart on
+// pin, chat avatar and (for you) the colour dot on Me. Six hues far apart on
 // the wheel and bright on the dark canvas. The dark theme folded every accent
 // token into purple, so this stays a literal set, not tokens. No red: that
 // reads as the alert colour.
@@ -1325,9 +1733,7 @@ function _crewFid() {
   return (typeof FESTIVAL_CONFIG !== "undefined" && FESTIVAL_CONFIG && FESTIVAL_CONFIG.id) || null;
 }
 function _presChannelName() {
-  let code = null;
-  try { code = localStorage.getItem("plursky_group_code") || null; } catch {}
-  const fid = _crewFid();
+  const code = sbCrewSendCode(), fid = _crewFid();
   return code && fid ? `crew-${code}:${fid}` : null;
 }
 
@@ -1349,6 +1755,7 @@ function _myPresId() {
 }
 
 let _presCh   = null;
+let _presChName = null;
 let _presCbs  = new Set();
 let _presSnap = {};
 let _presMyId = null;
@@ -1363,7 +1770,7 @@ let _rallyCbs   = new Set();
 // self) on this project, while broadcast delivered reliably (5/5). So
 // crew location now rides the same broadcast mechanism the group-lineup
 // share already uses successfully. Public API is unchanged — callers
-// (map pins, FindByPingCode, etc.) still read _presSnap via sbGetPresSnap
+// (map pins, crew radar, etc.) still read _presSnap via sbGetPresSnap
 // / sbOnPresenceChange. Each member periodically re-broadcasts (fire-and-
 // forget has no history), late joiners send a "request" that prompts
 // everyone to re-announce, and stale entries (>90s) are pruned.
@@ -1389,7 +1796,7 @@ function _presNotify() {
 // (15-feature program #2): no lat/lng goes out, and none is kept from a
 // crewmate on an older version that still sends it.
 function _crewLocPayload(l) {
-  return { pid: l.pid, name: l.name, fid: l.fid || null, stageId: l.stageId || null, color: l.color, pingCode: l.pingCode, ts: l.ts || Date.now() };
+  return { pid: l.pid, name: l.name, fid: l.fid || null, stageId: l.stageId || null, color: l.color, dm: /^d_[0-9a-f]{32}$/.test(l.dm || "") ? l.dm : undefined, ts: l.ts || Date.now() };
 }
 function _broadcastMyLoc() {
   if (!_presCh || !_myLoc || !_presenceGuard()) return;
@@ -1401,11 +1808,15 @@ function sbPresenceJoin({ name, stageId }) {
   if (!_sb || !chName) return;
   _presMyId = _myPresId();
   const color = _presColor(_presMyId);
-  if (_presCh) { _sb.removeChannel(_presCh); _presCh = null; }
+  if (_presCh) {
+    // Moving to another crew or festival: the last one drops this pin now.
+    if (_presChName !== chName) { try { _presCh.send({ type: "broadcast", event: "loc-bye", payload: { pid: _presMyId } }); } catch {} }
+    _sb.removeChannel(_presCh); _presCh = null;
+  }
+  _presChName = chName;
 
-  let pingCode;
-  try { pingCode = localStorage.getItem("ping_code") || undefined; } catch {}
-  _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, pingCode, ts: Date.now() };
+  _myLoc = { pid: _presMyId, name, fid: _crewFid(), stageId, color, dm: _dmShown, ts: Date.now() };
+  sbDMReady();
   _syncStageHeadcount();
   _armShareExpiry();
 
@@ -1414,6 +1825,7 @@ function sbPresenceJoin({ name, stageId }) {
     // Someone shared their location → merge into the snapshot
     .on("broadcast", { event: "loc" }, ({ payload }) => {
       if (!payload?.pid || payload.pid === _presMyId || payload.fid !== _crewFid()) return;
+      _dmSeen(payload.pid, payload.dm);
       _presSnap[payload.pid] = _crewLocPayload(payload);
       _presNotify();
     })
@@ -1502,13 +1914,16 @@ function sbPresenceRefresh() {
 // past expiresAt from any other tab. Past expiresAt (or once the share is
 // stopped) this persists active:false, leaves the headcount and stops.
 let _shareExpiryId = null;
-function _presenceGuard() {
-  if (_crewShareActive()) return true;
+function _shareEnd() {
   try {
     const s = JSON.parse(localStorage.getItem("plursky_share_state") || "null");
     if (s && s.active) localStorage.setItem("plursky_share_state", JSON.stringify({ ...s, active: false }));
   } catch {}
   sbPresenceLeave();
+}
+function _presenceGuard() {
+  if (_crewShareActive()) return true;
+  _shareEnd();
   return false;
 }
 function _armShareExpiry() {
@@ -1522,6 +1937,7 @@ function sbPresenceLeave() {
   _stopPresenceHeartbeat();
   if (_shareExpiryId) { clearTimeout(_shareExpiryId); _shareExpiryId = null; }
   if (_presCh && _sb) {
+    sbClearRally();
     try { _presCh.send({ type: "broadcast", event: "loc-bye", payload: { pid: _presMyId } }); } catch {}
     _sb.removeChannel(_presCh); _presCh = null;
   }
@@ -1588,17 +2004,6 @@ function sbOnRally(cb) { _rallyCbs.add(cb); return () => _rallyCbs.delete(cb); }
 // CrewCard / CrewChat that depend on this id never see null on a fresh tab.
 function sbGetMyPresId() { return _presMyId || _myPresId(); }
 function sbGetPresSnap()  { return { ..._presSnap }; }
-
-function sbFindByPingCode(code) {
-  const upper = (code || "").trim().toUpperCase();
-  if (!upper) return null;
-  for (const [id, entry] of Object.entries(_presSnap)) {
-    if ((entry.pingCode || "").toUpperCase() === upper) {
-      return { presId: id, name: entry.name, stageId: entry.stageId, color: entry.color, ts: entry.ts };
-    }
-  }
-  return null;
-}
 
 // ── Local name: what Plursky calls you, signed in or not ─────
 // One answer for every door: crew presence, the picks a crew sees, crew
@@ -1740,7 +2145,8 @@ function FriendsCard({ state, setState }) {
             width: 38, height: 38, borderRadius: 38, flexShrink: 0,
             background: sharing ? _presColor(_presMyId || "x") : "var(--paper-2)",
             border: sharing ? "none" : "1px solid var(--line-2)",
-            color: sharing ? "var(--ink)" : "var(--ink-2)",
+            // The crew colours are all bright, so the initial is dark in both modes.
+            color: sharing ? "rgb(var(--shade-rgb))" : "var(--ink-2)",
             display: "flex", alignItems: "center", justifyContent: "center",
             fontSize: 16, fontWeight: 650, position: "relative",
           }}>
@@ -1757,7 +2163,7 @@ function FriendsCard({ state, setState }) {
             <div className="duo-headline">
               {myName || "You"}
             </div>
-            <div className="duo-body-s duo-ink2" style={{ marginTop: 2, fontWeight: 400 }}>
+            <div className={sharing ? "duo-body-s" : "duo-body-s duo-ink2"} style={{ marginTop: 2, fontWeight: 400 }}>
               {sharing
                 ? (STAGES?.find(s => s.id === stageId)?.name || stageId) + " · live"
                 : (myName ? "You · tap Go live to share" : "Add a name, then go live to share")}
@@ -1801,7 +2207,7 @@ function FriendsCard({ state, setState }) {
 
         {sharing && (
           <div style={{ marginTop: 10 }}>
-            <div className="duo-label duo-ink3" style={{ marginBottom: 6 }}>Current stage</div>
+            <div className="duo-label" style={{ marginBottom: 6 }}>Current stage</div>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
               {STAGES?.map(s => (
                 <button key={s.id} onClick={() => handleStage(s.id)} aria-pressed={stageId === s.id} style={{
@@ -1920,7 +2326,11 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
   const entry = { ch: null, members, myState: { pid, name, artistIds }, hb: null };
   const ch = _sb.channel(`group-${code}`);
   entry.ch = ch;
+  // Nothing is sent once this crew is left. supabase-js posts a broadcast over
+  // plain HTTP when its channel is closed, so a timer that outlived LEAVE kept
+  // telling the crew this person's name and picks.
   const sendState = () => {
+    if (_groupChannels.get(code) !== entry) return;
     try { ch.send({ type: "broadcast", event: "lineup", payload: entry.myState }); } catch {}
   };
   ch.on("broadcast", { event: "lineup" }, ({ payload }) => {
@@ -1940,8 +2350,10 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
       sendState();
       setTimeout(sendState, 1500);
     }
+  }).on("broadcast", { event: "left" }, ({ payload }) => {
+    if (payload?.pid && members.delete(payload.pid)) onChange?.(new Map(members));
   }).subscribe(status => {
-    if (status !== "SUBSCRIBED") return;
+    if (status !== "SUBSCRIBED" || _groupChannels.get(code) !== entry) return;
     // Initial broadcast salvo: send immediately, then again at 800ms and 2.5s.
     // Handles the case where we're the LATE joiner — the host's echo is in
     // flight and might arrive before our subscribe is fully wired, but ours
@@ -1955,6 +2367,7 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
     // and any member who drops + rejoins quickly gets picked up by everyone
     // else. 25s is shorter than Supabase's default WS ping (30s) so we
     // refresh strictly inside the connection's keep-alive window.
+    if (entry.hb) clearInterval(entry.hb);   // a dropped line subscribes again
     entry.hb = setInterval(sendState, 25000);
   });
   _groupChannels.set(code, entry);
@@ -1964,8 +2377,62 @@ function sbGroupJoin(code, { pid, name, artistIds }, onChange) {
 function sbGroupLeave(code) {
   const entry = _groupChannels.get(code);
   if (!entry) return;
-  try { _sb.removeChannel(entry.ch); } catch {}
+  if (entry.hb) clearInterval(entry.hb);
   _groupChannels.delete(code);
+  try { entry.ch.send({ type: "broadcast", event: "left", payload: { pid: entry.myState.pid } }); } catch {}
+  try { _sb.removeChannel(entry.ch); } catch {}
+}
+
+// The crew this phone is in, from Join until Leave: across tabs, reloads and
+// the app being closed. The crew card used to own it, so opening the Lineup
+// left the crew without a word.
+const _CREW_JOINED_KEY = "plursky_crew_joined_v1";
+// The crew last left. Its code stays on the card for coming back, and nothing
+// is sent to it until then.
+const _CREW_LEFT_KEY = "plursky_crew_left_v1";
+// The crew this phone may send to: a stage, a find-me, a meetup. "" for none.
+function sbCrewSendCode() {
+  try {
+    const code = localStorage.getItem("plursky_group_code") || "";
+    return code && code !== localStorage.getItem(_CREW_LEFT_KEY) ? code : "";
+  } catch { return ""; }
+}
+const _crewSubs = new Set();
+let _crewMembers = new Map();
+function sbCrewJoined() { try { return (_sb && localStorage.getItem(_CREW_JOINED_KEY)) || null; } catch { return null; } }
+function sbCrewMembers() { return _crewMembers; }
+function sbOnCrewChange(cb) { _crewSubs.add(cb); return () => { _crewSubs.delete(cb); }; }
+function _setCrewMembers(m) { _crewMembers = m; for (const cb of _crewSubs) { try { cb(m); } catch {} } }
+function sbCrewJoin(code, me) {
+  const was = sbCrewJoined();
+  if (was && was !== code) { _withdrawBeacons(was); sbGroupLeave(was); }
+  try { localStorage.setItem(_CREW_JOINED_KEY, code); localStorage.removeItem(_CREW_LEFT_KEY); } catch {}
+  _setCrewMembers(new Map());
+  sbGroupJoin(code, me, _setCrewMembers);
+}
+function sbCrewLeave() {
+  const code = sbCrewJoined();
+  try { localStorage.removeItem(_CREW_JOINED_KEY); } catch {}
+  if (code) {
+    _withdrawBeacons(code);
+    sbGroupLeave(code);
+    try { localStorage.setItem(_CREW_LEFT_KEY, code); } catch {}
+  }
+  // The stage share belongs to the crew: it stops here, not at its own end time.
+  _shareEnd();
+  _setCrewMembers(new Map());
+}
+// Mounted once, by App: picks the crew up again after a reload and sends the
+// crew each change to what is saved, whichever tab is open.
+function useCrewMembership(saved) {
+  const picks = savedInLineup(saved), key = picks.join(",");
+  React.useEffect(() => {
+    const code = sbCrewJoined();
+    if (!code) return;
+    const me = { pid: sbGetMyPresId(), name: plurskyLocalName() || "Me", artistIds: picks };
+    if (_groupChannels.has(code)) sbGroupUpdate(code, me);
+    else sbGroupJoin(code, me, _setCrewMembers);
+  }, [key]);
 }
 
 function sbGroupUpdate(code, payload) {
@@ -1977,16 +2444,20 @@ function sbGroupUpdate(code, payload) {
   try { entry.ch.send({ type: "broadcast", event: "lineup", payload }); } catch {}
 }
 
-function sbGetCrewCount(artistId) {
-  const myPid = sbGetMyPresId();
-  for (const [, entry] of _groupChannels) {
-    let n = 0;
-    for (const [pid, m] of entry.members) {
-      if (pid !== myPid && (m.artistIds || []).includes(artistId)) n++;
-    }
-    return n;
-  }
-  return 0;
+// The crew as it stands, for a screen that shows it.
+function useCrewMembers() {
+  const [members, setMembers] = React.useState(sbCrewMembers);
+  React.useEffect(() => { setMembers(sbCrewMembers()); return sbOnCrewChange(setMembers); }, []);
+  return members;
+}
+// "Ana saved this", "Ana and Max saved this", "Ana, Max and 2 more saved this":
+// who in the crew holds this set, or "" for nobody.
+function crewSavedLine(members, artistId) {
+  const mine = sbGetMyPresId(), who = [];
+  for (const [pid, m] of members || []) if (pid !== mine && Array.isArray(m.artistIds) && m.artistIds.includes(artistId)) who.push(String(m.name || "Friend").trim().slice(0, 20) || "Friend");
+  if (!who.length) return "";
+  const names = who.length > 2 ? `${who[0]}, ${who[1]} and ${who.length - 2} more` : who.join(" and ");
+  return `${names} saved this`;
 }
 
 // ── Crew chat (v98) ──────────────────────────────────────────────
@@ -1995,10 +2466,10 @@ function sbGetCrewCount(artistId) {
 // trust model: anyone with the code can read/write. The thread is read through
 // crew_thread(code), never from the table. See SQL block at top of file.
 
-async function sbCrewFetchMessages(code, limit = 50) {
-  if (!_sb || !code) return [];
+async function sbCrewFetchMessages(code, limit = 50, orNull) { // orNull: tell a failure from an empty room
+  if (!_sb || !code) return orNull ? null : [];
   const { data, error } = await _sb.rpc("crew_thread", { p_code: code, p_limit: limit });
-  if (error) return [];
+  if (error) return orNull ? null : [];
   return (data || []).slice().reverse(); // ascending for render
 }
 
@@ -2014,17 +2485,26 @@ const OUTBOX_KEY = "plursky_outbox_v1";
 function sbOutboxList() {
   try { return JSON.parse(localStorage.getItem(OUTBOX_KEY) || "[]"); } catch { return []; }
 }
+// Answers whether the phone really kept it: a message is only "waiting" if so.
 function sbOutboxAdd(entry) {
-  const list = sbOutboxList();
-  list.push({
-    id: Date.now() + "_" + Math.random().toString(36).slice(2, 8),
-    ts: Date.now(),
-    attempts: 0,
-    ...entry,
-  });
-  try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
+  const e = { id: _outId(), ts: Date.now(), attempts: 0, ...entry };
+  _outKept.push(e);
+  if (_outStore()) return true;
+  _outKept = _outKept.filter(x => x !== e);
+  return false;
 }
+// Sends storage had no room for stay in memory while they are tried, and move
+// into it, in order, as soon as there is room.
+let _outKept = [];
+function _outStore() {
+  const list = [...sbOutboxList(), ..._outKept.map(e => e.key ? { ...e, key: _dmKeyOf(e.key) } : e)];
+  if (!_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list))) || sbOutboxList().length < list.length) return false;
+  _outKept = [];
+  return true;
+}
+const _outId = () => Date.now() + "_" + Math.random().toString(36).slice(2, 8);
 function sbOutboxRemove(id) {
+  _outKept = _outKept.filter(e => e.id !== id);
   const list = sbOutboxList().filter(e => e.id !== id);
   try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
 }
@@ -2035,15 +2515,22 @@ function sbOutboxBumpAttempts(id) {
   try { localStorage.setItem(OUTBOX_KEY, JSON.stringify(list)); } catch {}
 }
 
+// Text cut to a length can end in half an emoji, which the server cannot read.
+function _wholeText(t) { return (t || "").replace(/[\ud800-\udbff]$/, "").trim(); }
+// What the server keeps of a message.
+function _msgText(t) { return _wholeText((t || "").trim().slice(0, 500)); }
+
 // Raw insert that does NOT re-queue on failure. Used by the drainer to
 // avoid an infinite re-queue loop.
 async function _sbCrewInsertRaw(code, pid, name, body) {
   if (!_sb) return { error: "no_supabase" };
   try {
     const { error } = await _sb.from("crew_messages").insert({
-      crew_code: code, sender_pid: pid, sender_name: name || "Friend", body,
+      crew_code: code, sender_pid: pid, sender_name: _wholeText(name) || "Friend", body: _wholeText(body),
     });
-    return { error: error?.message || null };
+    // The server said no (bad value, no permission, a request it cannot read).
+    // Sending it again cannot help, unlike a lost connection, with no such code.
+    return { error: error?.message || null, refused: /^(22|23|42|PGRST102)/.test(error?.code || "") };
   } catch (e) {
     return { error: e?.message || "network" };
   }
@@ -2052,23 +2539,62 @@ async function _sbCrewInsertRaw(code, pid, name, body) {
 let _outboxDraining = false;
 async function sbOutboxDrain() {
   if (_outboxDraining) return;
+  if (_dmOld().length) sbDMReady(); // a move that had no signal
   _outboxDraining = true;
   try {
-    const list = sbOutboxList();
-    for (const e of list) {
-      if (e.type !== "crew_msg") continue;
-      const { error } = await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
-      if (!error) {
-        sbOutboxRemove(e.id);
-      } else {
-        sbOutboxBumpAttempts(e.id);
-        // Stop on first failure — likely still offline. Try again later.
-        break;
-      }
-    }
+    // In turn, but a slow one is left to finish by itself while the next begins.
+    for (const talk of new Set(_outAll().map(_outTalk))) await Promise.race([_outLine(talk), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
   } finally {
     _outboxDraining = false;
   }
+}
+// Each conversation has one line. Its messages go out one at a time in the
+// order written, and one that cannot go yet holds up only its own line.
+const _OUT_PATIENCE_MS = 8000;
+const _outLines = new Map();
+const _outAsked = new Map(); // sends whose screen waits for the answer
+const _outTalk = (e) => e.type === "dm" ? sbDMRoomCode(e.pid, e.presId) : e.code;
+const _outAll = () => [...sbOutboxList(), ..._outKept].filter(e => e.type === "crew_msg" || e.type === "dm");
+function _outLine(talk) {
+  if (!_outLines.has(talk)) _outLines.set(talk, _outRun(talk));
+  return _outLines.get(talk);
+}
+async function _outRun(talk) {
+  await null; // the line is known by now
+  try {
+    const tried = new Set(); // read again each time: one written meanwhile goes too
+    // Once the page is leaving, the list may already be the next person's.
+    for (let e; !_leaving && (e = _outAll().find(x => _outTalk(x) === talk && !tried.has(x.id)));) {
+      tried.add(e.id);
+      if (!await _outSend(e)) return;
+    }
+  } finally {
+    _outLines.delete(talk);
+  }
+}
+// Sends one, and answers whether the next in its line may go. One sent again
+// because its answer was lost has the same id, and dm_send keeps the first.
+async function _outSend(e) {
+  const dm = e.type === "dm" ? e : _dmWaiting(e), key = dm && (dm.key || _dmSecret());
+  let sent = dm ? await _dmSendAs(key, { p_other: dm.to, p_name: _wholeText(e.name), p_body: _wholeText(e.body), p_send_id: e.id }) : await _sbCrewInsertRaw(e.code, e.pid, e.name, e.body);
+  if (sent.missing) {
+    if (_dmPinOf(dm.presId)?.used) { sbOutboxBumpAttempts(e.id); return false; } // stays private; it waits
+    sent = await _sbCrewInsertRaw(sbDMRoomCode(e.pid, dm.presId), e.pid, e.name, e.body);
+  }
+  const { error, refused, dead, data } = sent, asked = _outAsked.has(e.id);
+  if (dead && !asked && _dmKeyOf(key) === _dmSecret()) {
+    _dmRefused(_dmSecret()); // this phone starts again; with no room to do that yet, it waits
+    return false;
+  }
+  if (error && !refused) { sbOutboxBumpAttempts(e.id); return false; } // likely still offline
+  sbOutboxRemove(e.id); // a refused one too, or it would hold up every message behind it
+  if (!error) window.plurskyNoteNetQueued?.(false);
+  if (asked) _outAsked.set(e.id, { error: error || null, queued: false, ...(data != null && { id: "d" + data }) });
+  else if (error) {
+    window.plurskyToast?.(`Not sent: "${e.body.slice(0, 40)}"`);
+    if (e.chat) window.plurskyNotSent?.(e.chat, e.id); // it waited, so its chat still says so
+  }
+  return !dead;
 }
 
 let _outboxInitialized = false;
@@ -2085,21 +2611,26 @@ function sbOutboxInit() {
 
 async function sbCrewSendMessage(code, pid, name, body) {
   if (!code) return { error: "no_code", queued: false };
-  const trimmed = (body || "").trim().slice(0, 500);
+  const trimmed = _msgText(body);
   if (!trimmed) return { error: "empty", queued: false };
-  // No Supabase yet — queue and let the drainer pick it up later.
-  if (!_sb) {
-    sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
+  // Earlier ones to this crew that wait go first. While they cannot, or with no
+  // Supabase yet, this one waits behind them.
+  const behind = () => sbOutboxList().some(e => _outTalk(e) === code);
+  if (_sb && behind()) await Promise.race([_outLine(code), new Promise(r => setTimeout(r, _OUT_PATIENCE_MS))]);
+  if (!_sb || behind()) {
+    if (_sb) window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
     return { error: null, queued: true };
   }
-  const { error } = await _sbCrewInsertRaw(code, pid, name, trimmed);
+  const { error, refused } = await _sbCrewInsertRaw(code, pid, name, trimmed);
+  if (refused) return { error, queued: false };
   if (error) {
     // Network blip / offline / Supabase outage — persist for retry. Tell
     // the caller this was queued (not a true permanent failure) so the
     // optimistic stub shows "⏱ QUEUED" instead of "FAILED · TAP TO RETRY"
     // (which would create a duplicate when the drainer eventually succeeds).
-    sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed });
     window.plurskyNoteNetQueued?.(true);
+    if (!sbOutboxAdd({ type: "crew_msg", code, pid, name, body: trimmed })) return { error: "no_room", queued: false };
     return { error: null, queued: true };
   }
   window.plurskyNoteNetQueued?.(false);
@@ -2119,27 +2650,275 @@ function sbCrewSubscribeMessages(code, onMessage) {
   return () => { try { _sb.removeChannel(ch); } catch {} };
 }
 
-// ── Persisted 1:1 DMs (v132) ──────────────────────────────────
-// Piggyback on crew_messages with `crew_code = dm-${sortedPidA}-${sortedPidB}`
-// so 1:1 friend threads survive reloads AND offline gaps (vs the previous
-// ephemeral broadcast channel). The sorted-pair key means both sides
-// compute the same room id without coordinating.
-//
-// The crew_messages RLS policy was widened in v132 to allow crew_code
-// length up to 40 — see the SQL doc at top of file. Until that ALTER
-// POLICY has been run on a project, sbDMSend will fail with
-// "violates row-level security policy".
+// ── Direct messages ───────────────────────────────────────────
+// Each person holds a secret and shares only its fingerprint, the DM id their
+// crew sees. Reading or sending takes the secret (dm_open, dm_send), and the
+// server names the thread's live channel.
+// Signed in, the secret is kept in the person's own cloud row (sbPush), so a
+// new phone has the same threads. A friend on an older version has no DM id,
+// and a server without the functions says so: both use the older room.
+const _DM_KEY = "plursky_dm_secret_v1";
+const _DM_OLD_KEY = "plursky_dm_old_v1";
+const _DM_PINS_KEY = "plursky_dm_pins_v1";
+const _DM_DEAD_KEY = "plursky_dm_dead_v1";
+const _isDmSecret = (v) => typeof v === "string" && /^[0-9a-f]{64}$/.test(v);
+const _isDmId = (v) => typeof v === "string" && /^d_[0-9a-f]{32}$/.test(v);
+let _dmMine = { secret: null, id: null };
+let _dmShown = null; // the id the crew may be told (sbDMReady)
+// A new secret storage had no room for. It would be gone after a reload, so its
+// id is not announced and the older room is used until it is stored.
+let _dmFull = null;
+function _dmKeep(secret) {
+  _dmFull = _withRoom(() => localStorage.setItem(_DM_KEY, secret)) ? null : secret;
+}
+function _dmSecret() {
+  let s = _dmFull;
+  if (s) {
+    _dmKeep(s);
+    if (!_dmFull) setTimeout(() => { sbDMReady(); for (const t of _dmThreads) t.again(); }, 0); // stored at last
+    return s;
+  }
+  try { s = localStorage.getItem(_DM_KEY); } catch {}
+  if (_isDmSecret(s)) return s;
+  s = Array.from(crypto.getRandomValues(new Uint8Array(32)), b => b.toString(16).padStart(2, "0")).join("");
+  _dmKeep(s);
+  return s;
+}
+// The account's copy wins, so two phones end up with one. The replaced one's
+// threads are moved over on the server (_dmMoveOld), unless accounts share this
+// phone: then it may be another person's, and this one starts again under a new
+// crew id, since friends keep the old one to the old secret. With no room to remember the replaced
+// one, nothing changes yet; the next sync tries again.
+function _dmAdopt(secret) {
+  if (!_isDmSecret(secret) || secret === _dmDead() || secret === _dmSecret()) return;
+  const shared = _storedKeys().some(k => k.startsWith("plursky_aside_v1")), was = _dmSecret();
+  if (!shared && !(_dmRekey(was, secret) && _dmReplaced(was))) return;
+  if (!_withRoom(() => localStorage.setItem(_DM_KEY, secret))) return;
+  _dmFull = null;
+  if (shared) { try { localStorage.removeItem("plursky_pid"); } catch {} return _restart(); }
+  _dmMine = { secret: null, id: null };
+  sbDMReady();
+}
+// A waiting message keeps its writer's secret, so it is never sent as the next
+// person on this phone. When that same person's secret is replaced, what waits
+// is rewritten before anything else changes, and _dmNext leads one that is on
+// its way at that moment to the new secret, however often it changes.
+const _dmNext = new Map();
+function _dmRekey(from, to) {
+  const list = sbOutboxList();
+  if (list.some(e => e.key === from) && !_withRoom(() => localStorage.setItem(OUTBOX_KEY, JSON.stringify(list.map(e => e.key === from ? { ...e, key: to } : e))))) return false;
+  _dmNext.set(from, to); _dmNext.delete(to); // the last one leads nowhere
+  return true;
+}
+function _dmKeyOf(key) {
+  while (key !== _dmSecret() && _dmNext.has(key)) key = _dmNext.get(key);
+  return key;
+}
+// Sends as the writer of `key`. A secret replaced while the message was on its
+// way is refused by the server, and the same message goes again at once under
+// the new one, so nothing written after it can get there first.
+async function _dmSendAs(key, args) {
+  for (;;) {
+    const k = _dmKeyOf(key), r = await _dmCall("dm_send", args, k);
+    if (!r.dead || _dmKeyOf(key) === k) return r;
+  }
+}
+// One an earlier version left for the older room, when its friend now has a
+// private thread and the same person is still here.
+function _dmWaiting(e) {
+  let pid = null; try { pid = localStorage.getItem("plursky_pid"); } catch {}
+  if (!/^dm-/.test(e.code) || e.pid !== pid || _dmFull) return null;
+  const all = { ..._dmPins(), ..._dmPinsNow }, presId = Object.keys(all).find(k => sbDMRoomCode(e.pid, k) === e.code);
+  return presId ? { to: all[presId].id, presId } : null;
+}
+// The server refuses a secret that was moved to another. If this phone still
+// uses one, it starts again with a new secret and crew id, and never takes the
+// refused one back from the account.
+function _dmDead() { try { return localStorage.getItem(_DM_DEAD_KEY); } catch { return null; } }
+function _dmRefused(secret) {
+  if (secret !== _dmSecret() || !_withRoom(() => localStorage.setItem(_DM_DEAD_KEY, secret))) return false;
+  try { localStorage.removeItem(_DM_KEY); localStorage.removeItem("plursky_pid"); } catch {}
+  _restart();
+  return true;
+}
+function _dmOld() { try { return (JSON.parse(localStorage.getItem(_DM_OLD_KEY)) || []).filter(_isDmSecret); } catch { return []; } }
+function _dmReplaced(secret) {
+  return _withRoom(() => localStorage.setItem(_DM_OLD_KEY, JSON.stringify([...new Set([..._dmOld(), secret])])));
+}
+let _dmMoving = null;
+// Resolves to how many were moved, or null while some still wait.
+function _dmMoveOld() {
+  return _dmMoving || (_dmMoving = (async () => {
+    let moved = 0;
+    for (let old; (old = _dmOld()[0]);) { // read each time: another can be replaced meanwhile
+      if (old !== _dmSecret()) { const r = await _dmCall("dm_move", { p_old: old }); if (r.error) return null; moved++; }
+      const left = _dmOld().filter(s => s !== old);
+      try { left.length ? localStorage.setItem(_DM_OLD_KEY, JSON.stringify(left)) : localStorage.removeItem(_DM_OLD_KEY); } catch {}
+      if (_dmOld()[0] === old) return null; // no room, or the page is leaving
+    }
+    return moved;
+  })().finally(() => { _dmMoving = null; }));
+}
+async function sbDMId() {
+  const secret = _dmSecret();
+  if (_dmMine.secret !== secret) { const h = await _sha256Hex(secret); _dmMine = { secret, id: "d_" + h.slice(0, 32) }; }
+  return _dmMine.id;
+}
+// The crew learns it with the next location ping, once old threads are moved:
+// their phones ask the server whether the change is real.
+async function sbDMReady() {
+  try {
+    const moved = await _dmMoveOld(), id = await sbDMId();
+    if (moved === null || _dmFull) return;
+    _dmShown = id;
+    if (_myLoc && _myLoc.dm !== id) { _myLoc = { ..._myLoc, dm: id }; _broadcastMyLoc(); }
+    if (moved) for (const t of _dmThreads) t.again();
+  } catch {}
+}
+// The first DM id seen for
+// a person is kept ({ id, used, back }), and after that only the server's word that
+// the same person moved changes it. used: a private thread was opened with them,
+// so nothing to them goes to the older room again. back: they wrote in it, so
+// nothing from them comes from the older room again.
+function _dmPins() { try { return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(_DM_PINS_KEY)) || {}).filter(([, p]) => _isDmId(p?.id))); } catch { return {}; } }
+const _dmPinsNow = {}; // the same, when storage has no room
+const _dmAsked = new Map();
+const _dmThreads = new Set();
+function _dmPinOf(presId) { return _dmPinsNow[presId] || _dmPins()[presId] || null; }
+function _dmPin(presId, id, { used, back } = {}) {
+  const pin = { id, ...(used ? { used: 1 } : {}), ...(back ? { back: 1 } : {}) }, all = _dmPins();
+  _dmPinsNow[presId] = pin; delete all[presId]; all[presId] = pin; // newest last
+  // Only people never written with make room, so a long list never pushes a friend out.
+  const spare = Object.keys(all).filter(k => !all[k].used); for (const k of spare.slice(0, Math.max(0, spare.length - 200))) delete all[k];
+  _withRoom(() => localStorage.setItem(_DM_PINS_KEY, JSON.stringify(all)));
+}
+function _dmReopen(presId) { for (const t of _dmThreads) if (t.presId === presId) t.again(); }
+function _dmSeen(presId, id) {
+  const pin = _dmPinOf(presId);
+  if (!_isDmId(id) || id === pin?.id) return;
+  if (!pin) { _dmPin(presId, id); return _dmReopen(presId); }
+  if (Date.now() - (_dmAsked.get(presId) || 0) < 60000) return;
+  _dmAsked.set(presId, Date.now());
+  _dmCall("dm_open", { p_other: pin.id, p_limit: 1 }).then(r => {
+    const now = r.data?.other;
+    if (_isDmId(now) && now !== pin.id) { _dmPin(presId, now, pin); _dmReopen(presId); }
+  }).catch(() => {});
+}
+// What the crew announces counts only for someone with no kept id.
+function _dmTo(friend) {
+  if (_dmFull) return null;
+  const pin = _dmPinOf(friend.presId);
+  return pin ? pin.id : _isDmId(friend.dm) ? friend.dm : null;
+}
+async function _dmCall(fn, args, secret = _dmSecret()) {
+  if (!_sb) return { error: "offline" };
+  try {
+    const { data, error } = await _sb.rpc(fn, { p_secret: secret, ...args });
+    const dead = error?.code === "28000";
+    if (dead) setTimeout(() => _dmRefused(secret), 0); // after the caller has marked its message: nothing is stored once the page restarts
+    const missing = /^(PGRST202|42883)$/.test(error?.code || "");
+    return { data, error: error?.message || null, missing, dead, refused: !missing && /^(22|23|28|42|PGRST102)/.test(error?.code || "") };
+  } catch (e) { return { error: e?.message || "network" }; }
+}
+// The older room, named after both crew ids.
 function sbDMRoomCode(idA, idB) {
   return `dm-${[idA, idB].sort().join("-")}`;
 }
-async function sbDMFetchMessages(myPid, otherPid, limit = 100) {
-  return sbCrewFetchMessages(sbDMRoomCode(myPid, otherPid), limit);
+// Opens the thread with one friend ({ presId, dm }). onRows gets server rows to
+// add, and "d" for the private thread or "" for the older room: on opening,
+// again each time the live channel comes up, and after either person's id
+// changes; it answers false when it could not store them. onMessage gets each
+// new one. With no signal it keeps trying. Returns a stop function.
+function sbDMThread(myPid, friend, onRows, onMessage) {
+  let turn = 0, stop = null, stopOlder = null, timer = null, timerOlder = null;
+  const quiet = () => { clearTimeout(timer); clearTimeout(timerOlder); stop?.(); stopOlder?.(); stop = stopOlder = null; };
+  const begin = () => {
+    quiet();
+    const mine = ++turn, on = () => mine === turn;
+    const code = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
+    const later = (f) => { clearTimeout(timer); timer = setTimeout(f, _DM_RETRY_MS); };
+    // The older room is read until the
+    // friend has written in the private thread, which shows their phone uses it,
+    // and once more then, for what they said before. Its live channel, like the
+    // private one, only says to ask the server.
+    const done = () => !!to && !!_dmPinOf(friend.presId)?.back;
+    // One read at a time. Anything that asks during a read gets another after it,
+    // so the last one started after the last thing heard.
+    let wrote = false, reading = false, again = false;
+    const heard = new Set();
+    const older = async (id) => {
+      if (id != null) heard.add(id);
+      if (reading) { again = true; return; }
+      clearTimeout(timerOlder);
+      if (!on() || done()) return;
+      reading = true;
+      for (;;) {
+        again = false;
+        const last = wrote, rows = await sbCrewFetchMessages(code, 100, true).catch(() => null);
+        if (!on()) return;
+        if (!rows) { timerOlder = setTimeout(older, _DM_RETRY_MS); break; }
+        for (const m of rows) if (heard.delete(m.id)) onMessage(m);
+        const stored = onRows(rows, "") !== false;
+        if (again) continue;
+        if (stored && last) { _dmPin(friend.presId, to, { used: 1, back: 1 }); stopOlder?.(); stopOlder = null; }
+        break;
+      }
+      reading = false;
+    };
+    if (!done()) stopOlder = sbCrewSubscribeMessages(code, m => older(m.id)); // before the first read, so nothing falls between
+    if (!to) return older();
+    // Rows come under DM ids; the screen knows people by crew id. "d" keeps
+    // their numbers apart from the older room's.
+    const load = async (id) => {
+      const r = await _dmCall("dm_open", { p_other: to, p_limit: 100 });
+      if (!on() || r.error) return r;
+      const me = r.data.me, rows = (r.data.messages || []).map(m => ({ ...m, id: "d" + m.id, sender_pid: m.sender_pid === me ? myPid : friend.presId }));
+      const row = id && rows.find(m => m.id === id);
+      if (row) onMessage(row);
+      onRows(rows, "d");
+      wrote = rows.some(m => m.sender_pid !== myPid); older();
+      return r;
+    };
+    const reload = async (id) => { const r = await load(id); if (on() && r.error && !r.refused) later(reload); };
+    const open = async () => {
+      const r = await load();
+      if (!on()) return;
+      const pin = _dmPinOf(friend.presId);
+      if (r.missing && !pin?.used) return older();
+      if (r.error) { if (!r.refused) later(open); return; }
+      if (!pin?.used) _dmPin(friend.presId, to, { ...pin, used: 1 });
+      const ch = _sb.channel(r.data.channel)
+        // What arrives here only
+        // says to ask the server, and the server's copy is shown.
+        .on("broadcast", { event: "msg" }, ({ payload }) => { if (on()) reload("d" + payload?.id); })
+        .on("broadcast", { event: "moved" }, () => { if (on()) begin(); })
+        .subscribe(status => { if (status === "SUBSCRIBED" && on()) reload(); });
+      stop = () => { try { _sb.removeChannel(ch); } catch {} };
+    };
+    open();
+  };
+  const t = { presId: friend.presId, again: begin };
+  _dmThreads.add(t); begin();
+  return () => { _dmThreads.delete(t); turn++; quiet(); };
 }
-async function sbDMSend(myPid, otherPid, myName, body) {
-  return sbCrewSendMessage(sbDMRoomCode(myPid, otherPid), myPid, myName, body);
-}
-function sbDMSubscribe(myPid, otherPid, onMessage) {
-  return sbCrewSubscribeMessages(sbDMRoomCode(myPid, otherPid), onMessage);
+const _DM_RETRY_MS = 5000;
+// Kept on the phone first, then sent in its turn. Nothing is lost if the app
+// closes on the way, and it stays its writer's, whoever signs in meanwhile.
+async function sbDMSend(myPid, friend, myName, body, id = _outId()) {
+  const text = _msgText(body), talk = sbDMRoomCode(myPid, friend.presId), to = _dmTo(friend);
+  if (!text) return { error: "empty", queued: false };
+  const e = { id, ts: Date.now(), attempts: 0, pid: myPid, name: myName, body: text, chat: friend.id,
+    ...(to ? { type: "dm", key: _dmSecret(), to, presId: friend.presId } : { type: "crew_msg", code: talk }) };
+  _outAsked.set(e.id, null);
+  if (!sbOutboxAdd(e)) _outKept.push(e);
+  await _outLine(talk);
+  const answer = _outAsked.get(e.id);
+  _outAsked.delete(e.id);
+  if (answer) return answer;
+  window.plurskyNoteNetQueued?.(true);
+  if (!_outKept.includes(e) || _outStore()) return { error: null, queued: true };
+  sbOutboxRemove(e.id);
+  return { error: "no_room", queued: false };
 }
 
 // ─── Live Share links ───────────────────────────────────────────
@@ -2184,7 +2963,7 @@ function sbGenerateShareToken() {
 
 // No caller since #2 (stage-only crew share): the live_shares table these
 // write to was never created in prod, so every write failed silently, and a
-// public link is out of scope. Kept only so an old share.html link fails soft.
+// public link is out of scope. share.html now only says such a link has ended.
 async function sbLiveShareStart({ token, pid, name, color, expiresAt, gps, stageId }) {
   if (!_sb || !token) return { error: "no_supabase_or_token" };
   const row = {
@@ -2389,6 +3168,43 @@ function _parseBeacon(body) {
 // message, so a beacon can never read live for longer (#375 review: anchoring
 // to each tick's "now" kept a future beacon live forever). The server's insert
 // time caps it too, so a reload (which forgets first sight) can't re-arm one.
+// The find-mes this phone sent, so Leave can end them: [{ code, body }].
+const _BEACONS_KEY = "plursky_find_me_v1";
+function _myBeacons() {
+  try { return JSON.parse(localStorage.getItem(_BEACONS_KEY) || "[]").filter(b => { const p = b && _parseBeacon(b.body); return p && Date.now() < p.ts + BEACON_TTL_MS; }); } catch { return []; }
+}
+function sbBeaconNote(code, body, sent = true) {
+  const rest = _myBeacons().filter(b => b.code !== code || b.body !== body);
+  try { localStorage.setItem(_BEACONS_KEY, JSON.stringify(sent ? [...rest, { code, body }] : rest)); } catch {}
+}
+// Ends a beacon for everyone who reads the thread, late readers too: the same
+// beacon again, dated one lifetime earlier. Every version reads that as ended.
+function _beaconEndBody(b) { return _formatBeaconBody(b.stageId, b.festivalId, b.ts - BEACON_TTL_MS); }
+function _withdrawBeacons(code) {
+  const mine = _myBeacons().filter(b => b.code === code);
+  // Only live ones: an ending still waiting for signal has to go out.
+  const waiting = _outAll().filter(e => { const p = e.type === "crew_msg" && e.code === code && _parseBeacon(e.body); return p && Date.now() < p.ts + BEACON_TTL_MS; });
+  const going = _outLines.has(code); // one of them may be on its way right now
+  for (const e of waiting) sbOutboxRemove(e.id);
+  for (const b of mine) {
+    sbBeaconNote(code, b.body, false);
+    if (waiting.some(e => e.body === b.body) && !going) continue; // it never went out
+    const end = _beaconEndBody(_parseBeacon(b.body));
+    if (end) sbCrewSendMessage(code, sbGetMyPresId(), plurskyLocalName() || "Me", end);
+  }
+}
+// Which beacons in a thread were ended by their sender, and when: a map from
+// message id to that time. The ending row itself is in `rows`, never shown.
+function beaconsEnded(msgs) {
+  const key = (m, b) => `${m.sender_pid}|${b.festivalId}|${b.stageId}|${b.ts}`;
+  const all = msgs.map(m => ({ m, b: _parseBeacon(m.body) })).filter(x => x.b), live = new Map(all.map(x => [key(x.m, x.b), x.m]));
+  const at = new Map(), rows = new Set();
+  for (const { m, b } of all) {
+    const was = live.get(key(m, { ...b, ts: b.ts + BEACON_TTL_MS }));
+    if (was) { at.set(was.id, Date.parse(m.created_at) || Date.now()); rows.add(m.id); }
+  }
+  return { at, rows };
+}
 const _beaconSeen = new Map();
 function _beaconFirstSeen(key, now) {
   if (!_beaconSeen.has(key)) _beaconSeen.set(key, now);
@@ -2398,11 +3214,11 @@ function beaconLiveUntil(b, now, seenAt = now, receivedAt) {
   return Math.min(b.ts, seenAt, Number.isFinite(receivedAt) ? receivedAt : Infinity) + BEACON_TTL_MS;
 }
 
-function BeaconCard({ beacon, msgId, receivedAt, from, sentAt, onReply }) {
+function BeaconCard({ beacon, msgId, receivedAt, endedAt, from, sentAt, onReply }) {
   const [now, setNow] = React.useState(() => Date.now());
   const [seenAt] = React.useState(() => _beaconFirstSeen(`${msgId}|${beacon.festivalId}|${beacon.stageId}|${beacon.ts}`, Date.now()));
-  const until = beaconLiveUntil(beacon, now, seenAt, receivedAt);
-  const live = now < until;
+  const until = Math.min(beaconLiveUntil(beacon, now, seenAt, receivedAt), endedAt ?? Infinity);
+  const live = endedAt == null && now < until;
   React.useEffect(() => {
     if (!live) return;
     const t = setInterval(() => setNow(Date.now()), 30000);
@@ -2756,6 +3572,7 @@ function CrewChat({ code, myPid, myName }) {
     () => msgs.filter(m => !blockedSet.has(m.sender_pid)),
     [msgs, blockedSet]
   );
+  const endedBeacons = React.useMemo(() => beaconsEnded(visibleMsgs), [visibleMsgs]);
 
   // Polls + vote tallies derived from visibleMsgs. Each user's *latest* VOTE
   // wins, ordered by created_at. Polls and votes are filtered out of
@@ -2986,9 +3803,10 @@ function CrewChat({ code, myPid, myName }) {
           const menuOpen = menuMsgId === m.id;
           const beacon = _parseBeacon(m.body);
           if (beacon) {
+            if (endedBeacons.rows.has(m.id)) return null;
             return (<React.Fragment key={m.id}>
               {_promoCard}
-              <BeaconCard beacon={beacon} msgId={m.id} receivedAt={Date.parse(m.created_at)} from={mine ? "You" : (m.sender_name || "Friend")} sentAt={fmtTime(m.created_at)}
+              <BeaconCard beacon={beacon} msgId={m.id} receivedAt={Date.parse(m.created_at)} endedAt={endedBeacons.at.get(m.id)} from={mine ? "You" : (m.sender_name || "Friend")} sentAt={fmtTime(m.created_at)}
                 onReply={mine ? null : (body) => sbCrewSendMessage(code, myPid, myName, body)} />
               {!mine && (
                 <div data-crew-card-moderation="beacon" style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", marginTop: -2 }}>
@@ -3253,22 +4071,28 @@ function CrewChat({ code, myPid, myName }) {
   );
 }
 
+// The map's "Invite friends to your crew": opens Me on this card.
+let _crewCardAsked = false;
+function openCrewCard(setState) {
+  _crewCardAsked = true;
+  setState(s => ({ ...s, tab: "me", artist: null }));
+}
+
 function CrewCard({ state }) {
   const configured = !!(SUPABASE_URL && SUPABASE_ANON);
   const [code,      setCode]      = React.useState(() => sbGetOrCreateGroupCode());
-  const [joined,    setJoined]    = React.useState(false);
-  const [members,   setMembers]   = React.useState(new Map());
+  const [joined,    setJoined]    = React.useState(() => !!sbCrewJoined());
+  const members = useCrewMembers();
   const [codeInput, setCodeInput] = React.useState("");
   const [joining,   setJoining]   = React.useState(false);
   const [copied,    setCopied]    = React.useState(false);
   // Collapsed by default until the user opts in — Crew Mode is one of three
   // social sections on the Me tab and most users don't use it. Auto-expand
   // when joined so members stay visible without an extra tap.
-  const [expanded, setExpanded] = React.useState(false);
+  const [expanded, setExpanded] = React.useState(() => !!sbCrewJoined() || _crewCardAsked);
   const [expandedPid, setExpandedPid] = React.useState(null); // crew member whose lineup is open
   const [totemUrl, setTotemUrl] = React.useState(null);
   const totemInputRef = React.useRef(null);
-  const leaveRef = React.useRef(null);
 
   const myPid  = sbGetMyPresId();
   const myName = plurskyLocalName() || "Me";
@@ -3282,8 +4106,7 @@ function CrewCard({ state }) {
     const joinName = plurskyLocalName() || "Me";
     setCode(newCode);
     try { localStorage.setItem("plursky_group_code", newCode); } catch {}
-    if (leaveRef.current) leaveRef.current();
-    leaveRef.current = sbGroupJoin(newCode, { pid: myPid, name: joinName, artistIds: savedInLineup(state.saved) }, setMembers);
+    sbCrewJoin(newCode, { pid: myPid, name: joinName, artistIds: savedInLineup(state.saved) });
     setJoined(true);
     setJoining(false);
     setCodeInput("");
@@ -3293,29 +4116,32 @@ function CrewCard({ state }) {
     sbPresenceRefresh();
   };
 
+  const cardRef = React.useRef(null);
   React.useEffect(() => {
-    if (joined) sbGroupUpdate(code, { pid: myPid, name: myName, artistIds: savedInLineup(state.saved) });
-  }, [state.saved.join(","), joined]);
-
-  // Auto-join when arriving via a `?crew=CODE` share link. App.jsx flags it,
-  // CrewCard consumes the flag once on mount.
-  React.useEffect(() => {
-    let pending = null;
-    try { pending = localStorage.getItem("plursky_crew_autojoin"); } catch {}
-    if (pending && configured) {
-      try { localStorage.removeItem("plursky_crew_autojoin"); } catch {}
-      joinCrew(code);
-    }
+    if (!_crewCardAsked) return;
+    _crewCardAsked = false;
+    cardRef.current?.scrollIntoView?.({ block: "center" });
   }, []);
 
-  React.useEffect(() => () => { if (leaveRef.current) leaveRef.current(); }, []);
+  // A `?crew=CODE` link leaves its code here (app.jsx). Joining shows this
+  // person's name and picks to that crew, so the link asks and they decide.
+  const [invite, setInvite] = React.useState(() => {
+    try { return (configured && localStorage.getItem("plursky_crew_invite_v1")) || null; } catch { return null; }
+  });
+  const inviteRef = React.useRef(null);
+  React.useEffect(() => { if (invite) inviteRef.current?.scrollIntoView?.({ block: "center" }); }, []);
+  const answerInvite = (yes) => {
+    try { localStorage.removeItem("plursky_crew_invite_v1"); } catch {}
+    setInvite(null);
+    if (yes) joinCrew(invite);
+  };
 
   React.useEffect(() => {
     (async () => {
       try {
-        const db = await new Promise((res, rej) => { const r = indexedDB.open("plursky_memories", 1); r.onsuccess = e => res(e.target.result); r.onerror = e => rej(e.target.error); r.onupgradeneeded = e => { if (!e.target.result.objectStoreNames.contains("photos")) e.target.result.createObjectStore("photos", { keyPath: "id" }); }; });
-        const r = db.transaction("photos", "readonly").objectStore("photos").get("crew_totem");
-        r.onsuccess = () => { if (r.result?.blob) setTotemUrl(URL.createObjectURL(r.result.blob)); };
+        await _claimTotem();
+        const kept = await _totem(s => s.get(_totemId()));
+        if (kept?.blob) setTotemUrl(URL.createObjectURL(kept.blob));
       } catch {}
     })();
   }, []);
@@ -3332,9 +4158,7 @@ function CrewCard({ state }) {
     ctx.drawImage(img, (256 - dw) / 2, (256 - dh) / 2, dw, dh);
     const blob = await new Promise(r => canvas.toBlob(r, "image/jpeg", 0.85));
     try {
-      const db = await new Promise((res, rej) => { const r = indexedDB.open("plursky_memories", 1); r.onsuccess = e => res(e.target.result); r.onerror = e => rej(e.target.error); });
-      const tx = db.transaction("photos", "readwrite");
-      tx.objectStore("photos").put({ id: "crew_totem", blob, createdAt: Date.now() });
+      await _totem(s => s.put({ id: _totemId(), blob, createdAt: Date.now() }));
     } catch {}
     setTotemUrl(URL.createObjectURL(blob));
   };
@@ -3344,10 +4168,10 @@ function CrewCard({ state }) {
   if (!configured) return null;
 
   return (
-    <div style={{ marginTop: 28 }}>
-      <button onClick={() => setExpanded(e => !e)} style={{
-        display: "flex", alignItems: "baseline", justifyContent: "space-between",
-        width: "100%", marginBottom: expanded ? 10 : 0,
+    <div ref={cardRef} style={{ marginTop: 17 }}>
+      <button onClick={() => setExpanded(e => !e)} aria-expanded={expanded} style={{
+        display: "flex", alignItems: "center", justifyContent: "space-between",
+        width: "100%", minHeight: 44, marginBottom: expanded ? 4 : 0,
         background: "transparent", border: "none", padding: 0, cursor: "pointer",
         textAlign: "left", color: "var(--ink)",
       }}>
@@ -3363,13 +4187,32 @@ function CrewCard({ state }) {
         </div>
       </button>
 
+      {invite && (
+        <div ref={inviteRef} role="group" aria-label="Crew invitation" style={{ marginTop: 10, marginBottom: 10, padding: "15px 14px", borderRadius: "var(--rad-md)", background: "var(--paper)", border: "1px solid var(--line-2)" }}>
+          <div className="serif" style={{ fontSize: 18, color: "var(--ink)" }}>Join crew {invite.slice(0, 6)}?</div>
+          <div style={{ fontSize: 14, color: "var(--ink-2)", lineHeight: 1.43, margin: "4px 0 12px" }}>
+            Everyone in it will see your name and saved sets, and your spot on the map when you share it. Join only if you know who sent the link.
+          </div>
+          <div style={{ display: "flex", gap: 8 }}>
+            <button onClick={() => answerInvite(true)} style={{
+              flex: 1, minHeight: 44, background: "var(--ink)", color: "var(--paper)", border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
+              fontFamily: "Geist Mono, monospace", fontSize: 11, letterSpacing: 1.2, fontWeight: 700,
+            }}>JOIN CREW</button>
+            <button onClick={() => answerInvite(false)} style={{
+              flex: 1, minHeight: 44, background: "transparent", color: "var(--ink-2)", border: "1px solid var(--line-2)", borderRadius: "var(--rad-sm)", cursor: "pointer",
+              fontFamily: "Geist Mono, monospace", fontSize: 11, letterSpacing: 1.2,
+            }}>NOT NOW</button>
+          </div>
+        </div>
+      )}
+
       {!expanded ? null : !joined ? (
         <div style={{ padding: "15px 14px", borderRadius: "var(--rad-md)", background: "var(--paper)", border: "1px solid var(--line)" }}>
           <div style={{ fontSize: 14, color: "var(--ink-2)", lineHeight: 1.43, marginBottom: 14 }}>
-            Share a crew code with friends. When they join, you'll see which sets overlap — and the lineup shows crew badges.
+            Share a crew code with friends. When they join, you'll see which sets overlap, and the lineup shows who saved each one.
           </div>
           <button onClick={() => joinCrew(code)} style={{
-            width: "100%", padding: "11px", background: "var(--ink)", color: "var(--paper)",
+            width: "100%", minHeight: 44, padding: "11px", background: "var(--ink)", color: "var(--paper)",
             border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
             fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
             marginBottom: 8,
@@ -3391,7 +4234,7 @@ function CrewCard({ state }) {
                 }}
               />
               <button onClick={() => joinCrew(codeInput)} style={{
-                padding: "9px 14px",
+                minHeight: 44, padding: "9px 14px",
                 background: codeInput.length >= 4 ? "var(--ember)" : "var(--paper-2)",
                 color: codeInput.length >= 4 ? "var(--ink)" : "var(--ink-2)",
                 border: "none", borderRadius: "var(--rad-sm)", cursor: "pointer",
@@ -3400,7 +4243,7 @@ function CrewCard({ state }) {
             </div>
           ) : (
             <button onClick={() => setJoining(true)} style={{
-              width: "100%", padding: "9px", background: "transparent",
+              width: "100%", minHeight: 44, padding: "9px", background: "transparent",
               border: "1px solid var(--line-2)", borderRadius: "var(--rad-sm)", cursor: "pointer",
               color: "var(--ink-2)", fontFamily: "Geist Mono, monospace",
               fontSize: 9.5, letterSpacing: 1.2,
@@ -3444,7 +4287,7 @@ function CrewCard({ state }) {
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
               transition: "all .15s",
             }}>{copied ? "✓" : "↗ SHARE"}</button>
-            <button onClick={() => { if (leaveRef.current) leaveRef.current(); setJoined(false); setMembers(new Map()); }} style={{
+            <button onClick={() => { sbCrewLeave(); setJoined(false); }} style={{
               background: "rgba(var(--ink-rgb),0.08)", border: "none", borderRadius: 8,
               padding: "7px 11px", cursor: "pointer", color: "var(--text-3)",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2,
@@ -3706,17 +4549,17 @@ async function sbDownloadMomentMedia(photoId) {
 
 Object.assign(window, {
   sbUploadMomentMedia, sbDownloadMomentMedia,
-  AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbOnAuthChange,
-  sbMarkRemoved, sbClearRemoved, sbPushMoments, sbMarkMomentsRemoved,
+  AccountCard, sbSignInWithSpotify, sbSignInWithApple, sbDeleteAccount, sbSignOut, sbGetUser, sbPush, sbPull, sbUseCloudState, sbMergeCloud, sbOnAuthChange,
+  sbNoteSavedChange, sbMarkSaved, sbMarkRemoved, sbPushMoments, sbMarkMomentsRemoved, _accountMoments, _stillTheirs, sbPageLeaving: () => _leaving,
   sbGetArtistSaveCounts,
   sbPresenceJoin, sbPresenceUpdate, sbPresenceLeave, sbPresenceRefresh, sbOnPresenceChange,
-  sbGetMyPresId, sbGetPresSnap, sbFindByPingCode,
+  sbGetMyPresId, sbGetPresSnap,
   sbBroadcastRally, sbClearRally, sbOnRally,
   FriendsCard, CrewCard,
-  sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, sbGetCrewCount,
+  sbGetOrCreateGroupCode, sbGroupJoin, sbGroupLeave, sbGroupUpdate, crewSavedLine, useCrewMembers, sbCrewJoined, sbCrewJoin, sbCrewLeave, sbCrewSendCode, sbBeaconNote, useCrewMembership,
   sbCrewFetchMessages, sbCrewSendMessage, sbCrewSubscribeMessages,
   sbCrewReportMessage, sbGetBlockedPids, sbIsBlocked, sbBlockPid, sbUnblockPid,
-  sbDMRoomCode, sbDMFetchMessages, sbDMSend, sbDMSubscribe,
+  sbDMRoomCode, sbDMThread, sbDMSend, sbDMId, sbDMReady,
   sbOutboxList, sbOutboxDrain, sbOutboxInit,
   sbGenerateShareToken, sbLiveShareStart, sbLiveShareUpdate, sbLiveShareStop, sbLiveShareFetch,
   joinStagePresence, leaveStagePresence,

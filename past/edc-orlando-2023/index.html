@@ -18,8 +18,7 @@
 <meta name="theme-color" content="#151C1D">
 <style>
   :root { color-scheme:dark; --paper:#151C1D; --paper-2:#1E2829; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF; --line:rgba(242,243,235,.15); --signal:#88D7C8; --flare:#FFC545;
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap; src:url(/fonts/sora-latin.woff2) format("woff2"); }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; } html { background:var(--paper); -webkit-text-size-adjust:100%; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
   a { color:var(--signal); text-underline-offset:3px; }
@@ -41,12 +40,38 @@
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
   .also { display:block; color:var(--text-3); font-size:12px; }
+  /* The index: each festival a name you can spot; its years unfold below it. */
+  ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
+  ul.fests .yrs { display:grid; grid-template-columns:repeat(auto-fill,minmax(54px,1fr)); gap:0 4px; padding:10px 0; } ul.fests .yrs a { display:flex; align-items:center; min-height:44px; color:var(--ink); font-size:16px; font-variant-numeric:tabular-nums; text-decoration:none; } ul.fests .yrs a:hover { color:var(--signal); text-decoration:underline; } ul.fests .note { margin:0 0 18px; }
   ul.years { display:flex; flex-wrap:wrap; gap:8px; } ul.years li a, ul.years li strong { display:inline-flex; min-height:40px; align-items:center; padding:0 12px; border:1px solid var(--line); border-radius:4px; text-decoration:none; font-variant-numeric:tabular-nums; }
   ul.years li strong { border-color:var(--signal); color:var(--signal); } ul.years li a.next { border-color:var(--flare); color:var(--flare); }
+  .shared { margin:14px 0 0; font-size:15px; }
   ul.src li { padding:4px 0; font-size:14px; word-break:break-word; }
-  ul.fests > li { padding:14px 0; border-bottom:1px solid var(--line); } ul.fests .yrs { margin-top:6px; font-size:14px; line-height:2; } ul.fests .yrs a { margin-right:10px; font-variant-numeric:tabular-nums; }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   footer { margin-top:48px; padding:18px 0 32px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; } footer a { color:var(--text-2); }
 </style>
+<link rel="stylesheet" href="/night.css">
+<style>.hero { --scene:url(/night-morning.webp); }</style>
 <script type="application/ld+json">
 [
   {
@@ -78,6 +103,7 @@
     "@type": "MusicEvent",
     "name": "EDC Orlando 2023",
     "url": "https://plursky.com/past/edc-orlando-2023/",
+    "description": "EDC Orlando 2023 set times: 170 sets on 6 stages at Tinker Field, Nov 10–12, 2023. Every day and stage, with Jamie Jones, ARMIN VAN BUUREN and LOCO DICE.",
     "startDate": "2023-11-10",
     "endDate": "2023-11-12",
     "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -199,15 +225,24 @@
   <span class="stamp">Past edition</span>
   <h1>EDC Orlando 2023</h1>
   <p class="meta">Nov 10–12, 2023 · Tinker Field</p>
-  <p class="intro">EDC Orlando 2023 set times and lineup: 170 sets on 6 stages at Tinker Field, Nov 10–12, 2023. The day, stage and time of each set are as the festival's official schedule printed them.</p>
+  <p class="intro">EDC Orlando 2023 set times and lineup: 170 sets on 6 stages at Tinker Field, Nov 10–12, 2023, with <a href="/artists/jamie-jones/">Jamie Jones</a>, <a href="/artists/armin-van-buuren/">ARMIN VAN BUUREN</a> and <a href="/artists/loco-dice/">LOCO DICE</a>. The day, stage and time of each set are as the festival's official schedule printed them.</p>
   <div class="ctas"><a class="btn" href="/?tab=past&amp;edition=edc-orlando-2023">Open EDC Orlando 2023 in Plursky</a><a class="btn ghost" href="/f/edc-orlando-2027/">EDC Orlando 2027</a></div>
 </div></div>
 <div class="wrap">
   <section aria-labelledby="sched-h">
     <h2 id="sched-h">EDC Orlando 2023 set times</h2>
     <p class="note">170 sets on 6 stages. All times local (New York time).</p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" open>
+    <summary>
     <h3 id="day-1">Friday, November 10</h3>
+    <span class="n">55 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-10T13:00">13:00 – 14:12</time><span><a href="/artists/avello/">AVELLO</a><span class="also">Also here 2022, 2026</span></span></li>
       <li><time datetime="2023-11-10T14:12">14:12 – 15:27</time><span><a href="/artists/dj-icey/">DJ Icey</a><span class="also">Also here 2012</span></span></li>
@@ -219,7 +254,12 @@
       <li><time datetime="2023-11-10T21:14">21:14 – 22:29</time><span><a href="/artists/gryffin/">Gryffin</a><span class="also">Also here 2018, 2025</span></span></li>
       <li><time datetime="2023-11-10T22:32">22:32 – 23:57</time><span><a href="/artists/kaskade/">Kaskade</a><span class="also">Also here 2013, 2015, 2018, 2021, 2024, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-10T13:00">13:00 – 14:15</time><span><a href="/artists/celo/">CELO</a><span class="also">Also here 2021, 2022</span></span></li>
       <li><time datetime="2023-11-10T14:15">14:15 – 15:15</time><span><a href="/artists/black-carl/">Black Carl!</a></span></li>
@@ -232,7 +272,12 @@
       <li><time datetime="2023-11-10T21:30">21:30 – 22:45</time><span><a href="/artists/kayzo/">Kayzo</a><span class="also">Also here 2016, 2018, 2021</span></span></li>
       <li><time datetime="2023-11-10T22:45">22:45 – 00:00</time><span><a href="/artists/subtronics/">Subtronics</a><span class="also">Also here 2021, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-10T13:00">13:00 – 14:30</time><span><a href="/artists/thunderpony/">Thunderpony</a></span></li>
       <li><time datetime="2023-11-10T14:30">14:30 – 15:45</time><span><a href="/artists/chelina-manuhutu/">Chelina Manuhutu</a></span></li>
@@ -240,9 +285,14 @@
       <li><time datetime="2023-11-10T17:00">17:00 – 18:30</time><span><a href="/artists/pawsa/">PAWSA</a></span></li>
       <li><time datetime="2023-11-10T18:30">18:30 – 20:00</time><span><a href="/artists/paco-osuna/">Paco Osuna</a><span class="also">Also here 2013, 2018</span></span></li>
       <li><time datetime="2023-11-10T20:00">20:00 – 22:00</time><span><a href="/artists/marco-carola/">Marco Carola</a></span></li>
-      <li><time datetime="2023-11-10T22:00">22:00 – 00:00</time><span><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2013, 2016, 2017, 2018</span></span></li>
+      <li><time datetime="2023-11-10T22:00">22:00 – 00:00</time><span><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2013, 2016–2018</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-10T13:00">13:00 – 14:30</time><span><a href="/artists/rachep/">RachEP</a></span></li>
       <li><time datetime="2023-11-10T14:30">14:30 – 15:30</time><span><a href="/artists/majestic/">Majestic</a></span></li>
@@ -254,7 +304,12 @@
       <li><time datetime="2023-11-10T21:15">21:15 – 22:30</time><span><a href="/artists/hugel/">Hugel</a></span></li>
       <li><time datetime="2023-11-10T22:30">22:30 – 00:00</time><span><a href="/artists/dombresky/">Dombresky</a><span class="also">Also here 2018, 2019, 2021, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Rynobus Art Car</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-10T13:00">13:00 – 14:00</time><span>J.V.O</span></li>
       <li><time datetime="2023-11-10T14:00">14:00 – 15:00</time><span><a href="/artists/letha-blake/">Letha Blake</a><span class="also">Also here 2022</span></span></li>
@@ -268,7 +323,12 @@
       <li><time datetime="2023-11-10T22:00">22:00 – 23:00</time><span><a href="/artists/bryan-softwell/">Bryan Softwell</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2023-11-10T23:00">23:00 – 00:00</time><span><a href="/artists/sam-wolfe/">Sam Wolfe</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Anniversary Art Car</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-10T13:00">13:00 – 14:00</time><span>Parker Page</span></li>
       <li><time datetime="2023-11-10T14:00">14:00 – 15:00</time><span>Atnarko</span></li>
@@ -280,10 +340,20 @@
       <li><time datetime="2023-11-10T20:45">20:45 – 22:00</time><span>Bunny of Rabbit in the Moon (DJ Set)</span></li>
       <li><time datetime="2023-11-10T22:00">22:00 – 00:00</time><span><a href="/artists/robbie-rivera/">Robbie Rivera</a></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-2">Saturday, November 11</h3>
+    <span class="n">57 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
-      <li><time datetime="2023-11-11T13:00">13:00 – 14:12</time><span><a href="/artists/carlos-mendoza/">CARLOS MENDOZA</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2025</span></span></li>
+      <li><time datetime="2023-11-11T13:00">13:00 – 14:12</time><span><a href="/artists/carlos-mendoza/">CARLOS MENDOZA</a><span class="also">Also here 2015–2019, 2025</span></span></li>
       <li><time datetime="2023-11-11T14:12">14:12 – 15:27</time><span><a href="/artists/carola/">CAROLA</a><span class="also">Also here 2024</span></span></li>
       <li><time datetime="2023-11-11T15:27">15:27 – 17:27</time><span><a href="/artists/ship-wrek/">SHIP WREK</a></span></li>
       <li><time datetime="2023-11-11T16:27">16:27 – 17:27</time><span><a href="/artists/deorro/">DEORRO</a><span class="also">Also here 2019, 2024, 2026</span></span></li>
@@ -293,7 +363,12 @@
       <li><time datetime="2023-11-11T21:14">21:14 – 22:29</time><span><a href="/artists/armin-van-buuren/">ARMIN VAN BUUREN</a><span class="also">Also here 2012, 2017, 2021, 2025</span></span></li>
       <li><time datetime="2023-11-11T22:32">22:32 – 23:57</time><span><a href="/artists/zedd/">ZEDD</a><span class="also">Also here 2017, 2021, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-11T13:00">13:00 – 14:00</time><span>FURY WITH MC DINO<span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2023-11-11T14:00">14:00 – 15:00</time><span><a href="/artists/sara-benyo/">SARA BENYO</a><span class="also">Also here 2022</span></span></li>
@@ -307,7 +382,12 @@
       <li><time datetime="2023-11-11T22:00">22:00 – 23:00</time><span><a href="/artists/liquid-stranger/">LIQUID STRANGER</a><span class="also">Also here 2011, 2012, 2021</span></span></li>
       <li><time datetime="2023-11-11T23:00">23:00 – 00:00</time><span><a href="/artists/excision/">EXCISION</a><span class="also">Also here 2013, 2015, 2017, 2019, 2021, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-11T13:00">13:00 – 14:00</time><span><a href="/artists/miguelle-and-tons/">MIGUELLE &amp; TONS</a><span class="also">Also here 2026</span></span></li>
       <li><time datetime="2023-11-11T14:00">14:00 – 15:00</time><span><a href="/artists/tini-gessler/">TINI GESSLER</a></span></li>
@@ -318,7 +398,12 @@
       <li><time datetime="2023-11-11T20:15">20:15 – 22:00</time><span><a href="/artists/loco-dice/">LOCO DICE</a><span class="also">Also here 2012, 2019</span></span></li>
       <li><time datetime="2023-11-11T22:00">22:00 – 00:00</time><span><a href="/artists/dom-dolla/">DOM DOLLA</a><span class="also">Also here 2021, 2025</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-11T13:00">13:00 – 14:30</time><span><a href="/artists/edgar-v/">EDGAR V</a><span class="also">Also here 2016, 2018, 2019, 2021, 2022, 2024, 2025</span></span></li>
       <li><time datetime="2023-11-11T14:30">14:30 – 15:30</time><span><a href="/artists/baby-weight/">BABY WEIGHT</a></span></li>
@@ -330,7 +415,12 @@
       <li><time datetime="2023-11-11T21:00">21:00 – 22:15</time><span><a href="/artists/mau-p/">MAU P</a><span class="also">Also here 2024, 2026</span></span></li>
       <li><time datetime="2023-11-11T22:15">22:15 – 00:00</time><span><a href="/artists/yotto/">YOTTO</a><span class="also">Also here 2019</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Rynobus Art Car</h4>
+    <span class="n">11 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-11T13:00">13:00 – 14:00</time><span>VIBE LINK</span></li>
       <li><time datetime="2023-11-11T14:00">14:00 – 15:00</time><span><a href="/artists/wyllo/">WYLLO</a></span></li>
@@ -344,7 +434,12 @@
       <li><time datetime="2023-11-11T22:00">22:00 – 23:00</time><span>CRANKDAT PRESENTS: SHAKEDAT</span></li>
       <li><time datetime="2023-11-11T23:00">23:00 – 00:00</time><span><a href="/artists/ruvlo/">RUVLO</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Anniversary Art Car</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-11T13:00">13:00 – 14:15</time><span>SST</span></li>
       <li><time datetime="2023-11-11T14:15">14:15 – 15:30</time><span>KADILAK W/MC FREAK</span></li>
@@ -356,8 +451,18 @@
       <li><time datetime="2023-11-11T21:45">21:45 – 22:45</time><span>ODI</span></li>
       <li><time datetime="2023-11-11T22:45">22:45 – 00:00</time><span><a href="/artists/ak1200/">AK1200</a><span class="also">Also here 2011, 2012</span></span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day">
+    <summary>
     <h3 id="day-3">Sunday, November 12</h3>
+    <span class="n">58 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-12T13:00">13:00 – 14:32</time><span><a href="/artists/baggi/">Baggi</a><span class="also">Also here 2016, 2017, 2024, 2025</span></span></li>
       <li><time datetime="2023-11-12T14:32">14:32 – 15:32</time><span><a href="/artists/gem-and-tauri/">Gem &amp; Tauri</a></span></li>
@@ -369,7 +474,12 @@
       <li><time datetime="2023-11-12T21:14">21:14 – 22:29</time><span>Afroki (Afrojack B2B Steve Aoki)</span></li>
       <li><time datetime="2023-11-12T22:32">22:32 – 23:57</time><span><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="also">Also here 2016</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-12T13:00">13:00 – 14:30</time><span>hypernaut</span></li>
       <li><time datetime="2023-11-12T14:30">14:30 – 15:30</time><span><a href="/artists/modapit/">Modapit</a></span></li>
@@ -382,7 +492,12 @@
       <li><time datetime="2023-11-12T21:50">21:50 – 22:55</time><span><a href="/artists/seven-lions/">Seven Lions</a><span class="also">Also here 2013, 2015, 2017, 2019, 2021</span></span></li>
       <li><time datetime="2023-11-12T22:55">22:55 – 00:00</time><span><a href="/artists/alison-wonderland/">Alison Wonderland</a><span class="also">Also here 2015, 2016, 2018, 2019, 2022, 2024, 2026</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-12T13:00">13:00 – 14:30</time><span><a href="/artists/slugg/">Slugg</a><span class="also">Also here 2021, 2025</span></span></li>
       <li><time datetime="2023-11-12T14:30">14:30 – 16:00</time><span><a href="/artists/azzecca/">Azzecca</a><span class="also">Also here 2026</span></span></li>
@@ -392,7 +507,12 @@
       <li><time datetime="2023-11-12T20:30">20:30 – 22:00</time><span><a href="/artists/gorgon-city/">Gorgon City</a><span class="also">Also here 2015, 2019, 2025</span></span></li>
       <li><time datetime="2023-11-12T22:00">22:00 – 00:00</time><span><a href="/artists/fisher/">Fisher</a><span class="also">Also here 2019, 2024</span></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">10 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-12T13:00">13:00 – 14:00</time><span><a href="/artists/luccio/">Luccio</a><span class="also">Also here 2017, 2021, 2024</span></span></li>
       <li><time datetime="2023-11-12T14:00">14:00 – 15:00</time><span><a href="/artists/adam-scott/">Adam Scott</a><span class="also">Also here 2016</span></span></li>
@@ -405,7 +525,12 @@
       <li><time datetime="2023-11-12T21:45">21:45 – 23:00</time><span>Ben Nicky presents Emotional Havoc</span></li>
       <li><time datetime="2023-11-12T23:00">23:00 – 00:00</time><span><a href="/artists/blastoyz/">Blastoyz</a></span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Rynobus Art Car</h4>
+    <span class="n">14 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-12T13:00">13:00 – 13:45</time><span>Dmoney</span></li>
       <li><time datetime="2023-11-12T13:45">13:45 – 14:30</time><span>Dave London</span></li>
@@ -422,7 +547,12 @@
       <li><time datetime="2023-11-12T22:15">22:15 – 23:15</time><span>Monk</span></li>
       <li><time datetime="2023-11-12T23:15">23:15 – 00:00</time><span>Si-Dog B2B Sweet Charlie</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Anniversary Art Car</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li><time datetime="2023-11-12T13:00">13:00 – 14:30</time><span><a href="/artists/taylor-kade/">Taylor Kade</a><span class="also">Also here 2022</span></span></li>
       <li><time datetime="2023-11-12T14:30">14:30 – 15:45</time><span><a href="/artists/taylor-jaymin/">Taylor Jaymin</a><span class="also">Also here 2022</span></span></li>
@@ -433,6 +563,8 @@
       <li><time datetime="2023-11-12T22:00">22:00 – 23:00</time><span>Disco Wrek (Disco Lines B2B Ship Wrek)</span></li>
       <li><time datetime="2023-11-12T23:00">23:00 – 00:00</time><span>X &amp; Ivy</span></li>
     </ul>
+    </details>
+    </details>
   </section>
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">EDC Orlando 2023 lineup</h2>
@@ -450,6 +582,10 @@
       <li>Anabel Englund (Sunset Set)</li>
       <li><a href="/artists/anfisa-letyago/">Anfisa Letyago</a></li>
       <li><a href="/artists/armin-van-buuren/">ARMIN VAN BUUREN</a><span class="also">Also here 2012, 2017, 2021, 2025</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show the other 156 acts</summary>
+    <ul class="acts">
       <li><a href="/artists/armnhmr/">ARMNHMR</a><span class="also">Also here 2022</span></li>
       <li><a href="/artists/atliens/">ATLiens</a><span class="also">Also here 2019, 2021, 2026</span></li>
       <li>Atnarko</li>
@@ -471,7 +607,7 @@
       <li><a href="/artists/bryan-softwell/">Bryan Softwell</a><span class="also">Also here 2026</span></li>
       <li>Bunny of Rabbit in the Moon (DJ Set)</li>
       <li><a href="/artists/carlita/">Carlita</a></li>
-      <li><a href="/artists/carlos-mendoza/">CARLOS MENDOZA</a><span class="also">Also here 2015, 2016, 2017, 2018, 2019, 2025</span></li>
+      <li><a href="/artists/carlos-mendoza/">CARLOS MENDOZA</a><span class="also">Also here 2015–2019, 2025</span></li>
       <li><a href="/artists/carola/">CAROLA</a><span class="also">Also here 2024</span></li>
       <li><a href="/artists/celo/">CELO</a><span class="also">Also here 2021, 2022</span></li>
       <li><a href="/artists/charly-jordan/">Charly Jordan</a></li>
@@ -525,7 +661,7 @@
       <li>hypernaut</li>
       <li>J.V.O</li>
       <li><a href="/artists/james-hype/">JAMES HYPE</a><span class="also">Also here 2022, 2025</span></li>
-      <li><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2013, 2016, 2017, 2018</span></li>
+      <li><a href="/artists/jamie-jones/">Jamie Jones</a><span class="also">Also here 2013, 2016–2018</span></li>
       <li><a href="/artists/jantsen/">JANTSEN</a></li>
       <li><a href="/artists/jorza/">Jorza</a></li>
       <li><a href="/artists/joyryde/">JOYRYDE</a><span class="also">Also here 2017, 2018, 2021</span></li>
@@ -607,20 +743,21 @@
       <li><a href="/artists/yotto/">YOTTO</a><span class="also">Also here 2019</span></li>
       <li><a href="/artists/zedd/">ZEDD</a><span class="also">Also here 2017, 2021, 2025</span></li>
     </ul>
+    </details>
   </section>
   <section aria-labelledby="regs-h">
     <h2 id="regs-h">Regulars on the 2023 bill</h2>
     <p class="note">Acts from this lineup with the most other years at EDC Orlando in Plursky's archive.</p>
     <ul class="regs">
-      <li><a href="/artists/alison-wonderland/">Alison Wonderland</a> <span class="note">8 years: 2015, 2016, 2018, 2019, 2022, 2023, 2024, 2026</span></li>
-      <li><a href="/artists/edgar-v/">EDGAR V</a> <span class="note">8 years: 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025</span></li>
-      <li><a href="/artists/carlos-mendoza/">CARLOS MENDOZA</a> <span class="note">7 years: 2015, 2016, 2017, 2018, 2019, 2023, 2025</span></li>
+      <li><a href="/artists/alison-wonderland/">Alison Wonderland</a> <span class="note">8 years: 2015, 2016, 2018, 2019, 2022–2024, 2026</span></li>
+      <li><a href="/artists/edgar-v/">EDGAR V</a> <span class="note">8 years: 2016, 2018, 2019, 2021–2025</span></li>
+      <li><a href="/artists/carlos-mendoza/">CARLOS MENDOZA</a> <span class="note">7 years: 2015–2019, 2023, 2025</span></li>
       <li><a href="/artists/excision/">EXCISION</a> <span class="note">7 years: 2013, 2015, 2017, 2019, 2021, 2023, 2025</span></li>
       <li><a href="/artists/kaskade/">Kaskade</a> <span class="note">7 years: 2013, 2015, 2018, 2021, 2023, 2024, 2026</span></li>
       <li><a href="/artists/seven-lions/">Seven Lions</a> <span class="note">6 years: 2013, 2015, 2017, 2019, 2021, 2023</span></li>
       <li><a href="/artists/sloth/">SLOTH</a> <span class="note">6 years: 2018, 2019, 2021, 2023, 2024, 2026</span></li>
       <li><a href="/artists/armin-van-buuren/">ARMIN VAN BUUREN</a> <span class="note">5 years: 2012, 2017, 2021, 2023, 2025</span></li>
-      <li><a href="/artists/baggi/">Baggi</a> <span class="note">5 years: 2016, 2017, 2023, 2024, 2025</span></li>
+      <li><a href="/artists/baggi/">Baggi</a> <span class="note">5 years: 2016, 2017, 2023–2025</span></li>
       <li><a href="/artists/dombresky/">Dombresky</a> <span class="note">5 years: 2018, 2019, 2021, 2023, 2025</span></li>
     </ul>
   </section>
@@ -644,10 +781,12 @@
       <li><a href="/past/edc-orlando-2012/">2012</a></li>
       <li><a href="/past/edc-orlando-2011/">2011</a></li>
     </ul>
+    <p class="shared"><strong>25 of the 168 acts</strong> are on the <a href="/past/edc-orlando-2022/">2022 bill</a> too: 2AR, <a href="/artists/alan-walker/">Alan Walker</a>, <a href="/artists/alison-wonderland/">Alison Wonderland</a>, <a href="/artists/alok/">Alok</a>, <a href="/artists/armnhmr/">ARMNHMR</a>, <a href="/artists/audiotrap/">Audiotrap</a>, <a href="/artists/avello/">AVELLO</a>, <a href="/artists/ben-sterling/">BEN STERLING</a> and 17 more.</p>
+    <p class="shared"><strong>20 of the 168 acts</strong> are on the <a href="/past/edc-orlando-2024/">2024 bill</a> too: Afroki (Afrojack B2B Steve Aoki), Alesso (Sunset Set), <a href="/artists/alison-wonderland/">Alison Wonderland</a>, <a href="/artists/baggi/">Baggi</a>, BLOND:ISH B2B DENNIS CRUZ, <a href="/artists/carola/">CAROLA</a>, <a href="/artists/deorro/">DEORRO</a>, Dillon Francis B2B Valentino Khan and 12 more.</p>
   </section>
   <section aria-labelledby="src-h">
     <h2 id="src-h">Sources</h2>
-    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them. Latest official source 2023-11-30.</p>
+    <p class="note">The day, stage and time of each set are as the festival's official schedule printed them.</p>
     <ul class="src">
       <li><a href="https://web.archive.org/web/20231130025626/https://orlando.electricdaisycarnival.com/lineup/set-times/" rel="nofollow noopener">Archived official page</a></li>
       <li><a href="https://web.archive.org/web/20231117232412/https://orlando.electricdaisycarnival.com/lineup/set-times/day-3/" rel="nofollow noopener">Archived official page</a></li>
@@ -657,7 +796,27 @@
   <p class="note">In Plursky, Past Festivals keeps this edition with the sets you saw and the photos you took there.</p>
 </div>
 </main>
-<footer class="wrap"><p>Last updated <time datetime="2026-12-23">2026-12-23</time>.</p><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<footer class="wrap"><p><a href="/past/">All past festivals</a> · <a href="/welcome/#festivals">Upcoming festivals</a> · <a href="/artists/">Artists</a></p></footer>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

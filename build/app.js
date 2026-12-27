@@ -124,6 +124,10 @@ function OnbSchedulePreview() {
     }) : React.createElement("path", {
       d: "M12 5 V19 M5 12 H19"
     })))));
+  }), React.createElement(PhotoCreditLink, {
+    style: {
+      padding: 0
+    }
   }));
 }
 function OnbCardPreview({
@@ -148,8 +152,7 @@ function OnbCardPreview({
           setCards(prev => ({
             ...prev,
             [i]: {
-              url: u,
-              credit: c._photoCredit || null
+              url: u
             }
           }));
         },
@@ -168,18 +171,10 @@ function OnbCardPreview({
       });
     };
   }, []);
-  return React.createElement("div", {
-    style: {
-      display: "flex",
-      justifyContent: "center",
-      gap: 8
-    }
+  return React.createElement("div", null, React.createElement("div", {
+    className: count === 1 ? "onb-card" : "onb-fan"
   }, artists.slice(0, count).map((a, i) => React.createElement("div", {
-    key: a.id,
-    style: {
-      width: count === 1 ? "72%" : "31%",
-      minWidth: 0
-    }
+    key: a.id
   }, React.createElement("div", {
     style: {
       aspectRatio: "4 / 5",
@@ -195,14 +190,7 @@ function OnbCardPreview({
       height: "100%",
       display: "block"
     }
-  })), cards[i]?.credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-    "data-onb-photo-credit": "1",
-    credit: cards[i].credit,
-    style: {
-      marginTop: 4,
-      overflowWrap: "anywhere"
-    }
-  }))));
+  }))))), React.createElement(PhotoCreditLink, null));
 }
 function OnbEditorialPlan({
   heads
@@ -517,10 +505,10 @@ function OnboardingModal({
   var scanFirst = page === "scan";
   var story = typeof page === "number" && page < 3;
   var cur = PAGES[story ? page : 2];
-  var term = q.trim().toLowerCase();
+  var term = q.trim();
   var now = Date.now();
   var upcoming = FESTIVALS_REGISTRY.filter(f => (f.config.endMs || 0) >= now).sort((a, b) => (a.config.startMs || 0) - (b.config.startMs || 0));
-  var list = upcoming.filter(f => !term || `${f.config.name} ${f.config.location}`.toLowerCase().includes(term));
+  var list = upcoming.filter(f => !term || billedNameMatches(`${f.config.name} ${f.config.location}`, term));
   var openNow = !FESTIVAL_CONFIG.endMs || FESTIVAL_CONFIG.endMs >= now;
   var fallback = openNow ? null : upcoming.find(f => typeof landingCanEnter === "function" ? landingCanEnter(f, now, !!window._isPlusSub?.()) : f.available) || null;
   return React.createElement("div", {
@@ -539,7 +527,7 @@ function OnboardingModal({
       paddingBottom: "env(safe-area-inset-bottom, 0px)",
       animation: "fadeIn .25s"
     },
-    className: page === 0 ? "onb-editorial-modal media-scope" : ""
+    className: page === 0 ? "onb-editorial-modal media-scope" : story ? `onb-story onb-story-${page} media-scope` : ""
   }, React.createElement("div", {
     className: page === 0 ? "onb-editorial-top" : "",
     style: {
@@ -884,25 +872,19 @@ function SearchModal({
     return () => document.removeEventListener("keydown", onKey);
   }, [onClose]);
   var query = q.trim().toLowerCase();
-  var DAY_MAP = {
-    fri: 1,
-    friday: 1,
-    "day 1": 1,
-    sat: 2,
-    saturday: 2,
-    "day 2": 2,
-    sun: 3,
-    sunday: 3,
-    "day 3": 3
-  };
-  var dayFilter = DAY_MAP[query];
+  var dayName = n => String(FESTIVAL_CONFIG.dayDates?.[n]?.name || "").split(/[ ,]/)[0];
+  var weekdays = DAYS.map(d => ({
+    n: d.n,
+    name: dayName(d.n)
+  })).filter(d => /day$/i.test(d.name));
+  var dayHits = weekdays.filter(d => [d.name.toLowerCase(), d.name.slice(0, 3).toLowerCase(), `day ${d.n}`].includes(query)).map(d => d.n);
   var results = query.length === 0 ? [] : activeLineup().filter(a => {
-    if (dayFilter) return a.day === dayFilter;
+    if (dayHits.length) return dayHits.includes(a.day);
     var stage = STAGES.find(s => s.id === a.stage);
-    return a.name.toLowerCase().includes(query) || a.genre.toLowerCase().includes(query) || (stage?.name || "").toLowerCase().includes(query) || (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) || (stage?.vibe || "").toLowerCase().includes(query) || ["legend", "legendary", "sunrise", "b2b"].includes(query) && isLegendary(a);
+    return billedNameMatches(a.name, query) || billedNameMatches(a.genre, query) || billedNameMatches(stage?.name, query) || (stage?.short || "").toLowerCase().includes(query) || (stage?.code || "").toLowerCase().includes(query) || (stage?.vibe || "").toLowerCase().includes(query) || ["legend", "legendary", "sunrise", "b2b"].includes(query) && isLegendary(a);
   }).sort((a, b) => {
-    var aStart = a.name.toLowerCase().startsWith(query);
-    var bStart = b.name.toLowerCase().startsWith(query);
+    var aStart = billedNameRank(a.name, query) >= 80;
+    var bStart = billedNameRank(b.name, query) >= 80;
     if (aStart !== bStart) return aStart ? -1 : 1;
     if (a.day !== b.day) return a.day - b.day;
     return toNightMin(a.start) - toNightMin(b.start);
@@ -913,10 +895,10 @@ function SearchModal({
   }, {
     label: "Sunrise sets",
     q: "sunrise"
-  }, {
-    label: "Kinetic Field",
-    q: "kinetic"
-  }, {
+  }, ...STAGES.filter(s => s.id === FESTIVAL_CONFIG.mainStageId).map(s => ({
+    label: s.name,
+    q: s.name.toLowerCase()
+  })), {
     label: "Tech House",
     q: "tech house"
   }, {
@@ -925,22 +907,13 @@ function SearchModal({
   }, {
     label: "Trance",
     q: "trance"
-  }, {
-    label: "Friday",
-    q: "fri"
-  }, {
-    label: "Saturday",
-    q: "sat"
-  }, {
-    label: "Sunday",
-    q: "sun"
-  }];
-  var DAY_LABEL = {
-    1: "FRI",
-    2: "SAT",
-    3: "SUN"
-  };
+  }, ...[...new Set(weekdays.map(d => d.name))].map(name => ({
+    label: name,
+    q: name.toLowerCase()
+  }))];
+  var faces = React.useMemo(() => _onbHeadliners(6, a => !!getPermanentArtistImage(a.name)), []);
   return React.createElement("div", {
+    "data-search": true,
     style: {
       position: "fixed",
       inset: 0,
@@ -996,6 +969,7 @@ function SearchModal({
     }
   }), q && React.createElement("button", {
     onClick: () => setQ(""),
+    className: "hit",
     style: {
       background: "var(--paper-2)",
       border: "none",
@@ -1012,6 +986,7 @@ function SearchModal({
     "aria-label": "Clear"
   }, "×"), React.createElement("button", {
     onClick: onClose,
+    className: "hit",
     style: {
       background: "transparent",
       border: "none",
@@ -1055,6 +1030,7 @@ function SearchModal({
       background: "var(--paper-2)",
       border: "1px solid var(--line-2)",
       borderRadius: 999,
+      minHeight: 36,
       padding: "6px 14px",
       cursor: "pointer",
       fontFamily: "Geist Mono, monospace",
@@ -1085,23 +1061,20 @@ function SearchModal({
       },
       style: {
         display: "flex",
-        gap: 10,
-        padding: "8px 0",
+        gap: 12,
+        padding: "9px 0",
         width: "100%",
+        minHeight: 60,
+        border: "none",
         borderBottom: "1px solid var(--line)",
         background: "transparent",
         cursor: "pointer",
         textAlign: "left",
         alignItems: "center"
       }
-    }, React.createElement("span", {
-      style: {
-        width: 6,
-        height: 6,
-        borderRadius: 6,
-        background: "var(--text-3)",
-        flexShrink: 0
-      }
+    }, React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 42
     }), React.createElement("div", {
       style: {
         flex: 1,
@@ -1137,7 +1110,30 @@ function SearchModal({
       padding: "8px 0",
       textAlign: "center"
     }
-  }, "+", saved.length - 6, " MORE"))) : results.length === 0 ? React.createElement("div", {
+  }, "+", saved.length - 6, " MORE")), faces.length >= 3 && React.createElement("section", {
+    "data-search-faces": true,
+    "aria-labelledby": "search-faces-h",
+    style: {
+      marginTop: saved.length ? 22 : 0
+    }
+  }, React.createElement("h2", {
+    id: "search-faces-h",
+    className: "duo-title",
+    style: {
+      margin: "0 0 10px",
+      fontSize: 20
+    }
+  }, "Big names here"), React.createElement("div", {
+    className: "vx-grid3"
+  }, faces.slice(0, faces.length - faces.length % 3).map(a => React.createElement(VxFaceTile, {
+    key: a.id,
+    name: a.name,
+    sub: a.genre,
+    onClick: () => {
+      onSelectArtist(a.id);
+      onClose();
+    }
+  }))))) : results.length === 0 ? React.createElement("div", {
     style: {
       padding: 48,
       textAlign: "center"
@@ -1182,9 +1178,8 @@ function SearchModal({
       },
       style: {
         display: "flex",
-        gap: 10,
+        gap: 12,
         padding: "10px 16px",
-        borderBottom: "1px solid var(--line)",
         width: "100%",
         background: "transparent",
         cursor: "pointer",
@@ -1194,14 +1189,12 @@ function SearchModal({
         borderBottom: "1px solid var(--line)",
         animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined
       }
-    }, React.createElement("div", {
-      style: {
-        width: 4,
-        alignSelf: "stretch",
-        background: "var(--line-2)",
-        borderRadius: 3,
-        flexShrink: 0
-      }
+    }, ri < 40 ? React.createElement(DuoAvatar, {
+      name: a.name,
+      size: 44
+    }) : React.createElement(_ArtFace, {
+      name: a.name,
+      size: 44
     }), React.createElement("div", {
       style: {
         flex: 1,
@@ -1264,7 +1257,7 @@ function SearchModal({
         letterSpacing: 1,
         color: "var(--muted)"
       }
-    }, DAY_LABEL[a.day], " ", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end))), React.createElement("span", {
+    }, dayName(a.day).slice(0, 3).toUpperCase(), " ", setTimesUnconfirmed(a) ? SET_TIMES_UNCONFIRMED : React.createElement(React.Fragment, null, fmt12(a.start), "–", fmt12(a.end))), React.createElement("span", {
       style: {
         color: "var(--muted)"
       }
@@ -1288,7 +1281,7 @@ function SearchModal({
     }, React.createElement("path", {
       d: "M9 18 L15 12 L9 6"
     })));
-  }))));
+  })), React.createElement(PhotoCreditLink, null)));
 }
 var TOAST_LAYER_Z = 10100;
 var TOAST_ERROR_MS = 6000;
@@ -1385,9 +1378,70 @@ function ToastHost() {
     }
   }, msg.actionLabel)));
 }
+var SET_SOON_MIN = 5;
+var _setSoonSaid = new Set();
+function savedSetsStartingSoon(savedIds, now = Date.now()) {
+  var pushed = [];
+  try {
+    pushed = JSON.parse(localStorage.getItem(_REMINDERS_KEY) || "[]").filter(p => p?.leadMin === SET_SOON_MIN).map(p => p.id);
+  } catch {}
+  return activeLineup(savedIds).filter(a => savedIds.includes(a.id) && !_setSoonSaid.has(a.id) && !pushed.includes(a.id)).map(a => {
+    if (setTimeStatus(a) !== "confirmed") return null;
+    var w = attendWindow(a, undefined, savedIds),
+      late = !!w?.partial;
+    var at = _artistStartMs(late ? {
+        ...a,
+        start: w.start
+      } : a),
+      min = at ? Math.ceil((at - now) / 60000) : 0;
+    return min > 0 && min <= SET_SOON_MIN ? {
+      a,
+      min,
+      late
+    } : null;
+  }).filter(Boolean);
+}
+function useSetSoonNotice(state, setState) {
+  var saved = state.saved.join(",");
+  React.useEffect(() => {
+    if ((state.tab === "home" || state.tab === "landing") && !state.artist) return;
+    var tick = () => {
+      if (document.visibilityState === "hidden" || typeof window.plurskyToast !== "function") return;
+      var soon = savedSetsStartingSoon(saved ? saved.split(",") : []);
+      if (!soon.length) return;
+      soon.forEach(x => _setSoonSaid.add(x.a.id));
+      var {
+          a,
+          min,
+          late
+        } = soon[0],
+        stage = STAGES.find(s => s.id === a.stage)?.name;
+      window.plurskyToast(soon.length > 1 ? `${soon.map(x => x.a.name).join(" and ")} start within ${Math.max(...soon.map(x => x.min))} min` : `${a.name} ${late ? "is your next stop" : "starts"} in ${min} min${stage ? ` · ${stage}` : ""}`, {
+        duration: 12000,
+        defer: true,
+        actionLabel: soon.length > 1 ? "My plan" : "View",
+        onAction: () => soon.length > 1 ? setState(s => ({
+          ...s,
+          tab: "home",
+          artist: null
+        })) : setState(s => ({
+          ...s,
+          artist: a.id
+        }))
+      });
+    };
+    tick();
+    var t = setInterval(tick, 20000);
+    document.addEventListener("visibilitychange", tick);
+    return () => {
+      clearInterval(t);
+      document.removeEventListener("visibilitychange", tick);
+    };
+  }, [saved, state.tab, state.artist, setState]);
+}
 var _PLK_NAV_KEY = "plursky_nav_v1";
 var _PLK_ROUTE_PARAMS = ["f", "festival", "tab", "artist", "edition", "stage", "day", "lineup", "from", "crew"];
-var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"];
+var _PLK_LINK_TABS = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists", "recap"];
 function _plkNavRead() {
   try {
     var a = JSON.parse(sessionStorage.getItem(_PLK_NAV_KEY) || "[]");
@@ -1478,6 +1532,10 @@ function plurskyNavTo(url, replace) {
   }
   if (replace) _plkNavReplace(url);else _plkNavPush(url);
 }
+function _navStackAfter(stack, tab, artist) {
+  var last = stack[stack.length - 1];
+  return last && last.tab === tab && (last.artist || null) === artist ? stack.slice(0, -1) : [];
+}
 function App() {
   var [showOnboarding, setShowOnboarding] = React.useState(() => {
     try {
@@ -1547,7 +1605,7 @@ function App() {
     perm: notifPerm,
     showLocal
   } = useNotifications();
-  var [state, setState] = React.useState(() => {
+  var [state, setStateRaw] = React.useState(() => {
     var saved;
     try {
       var raw = localStorage.getItem(_SAVED_KEY);
@@ -1592,7 +1650,7 @@ function App() {
     var dlFrom = params.get("from");
     var dlCrew = params.get("crew");
     var validArtist = dlArtist && ARTISTS.find(a => a.id === dlArtist) ? dlArtist : null;
-    var validTab = ["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"].includes(dlTab) ? dlTab : null;
+    var validTab = _PLK_LINK_TABS.includes(dlTab) ? dlTab : null;
     var dlEdition = params.get("edition");
     var validEdition = validTab === "past" && /^[a-z0-9-]+-\d{4}$/.test(dlEdition || "") ? dlEdition : null;
     var validStage = dlStage && STAGES.find(s => s.id === dlStage || (s.code || s.short || "").toLowerCase() === dlStage.toLowerCase()) ? dlStage : null;
@@ -1600,17 +1658,9 @@ function App() {
     var validFriendIds = dlLineup ? dlLineup.split(",").map(s => s.trim()).filter(id => ARTISTS.find(a => a.id === id)) : [];
     var validFrom = (dlFrom || "").slice(0, 24).replace(/[^a-zA-Z0-9 _.-]/g, "") || null;
     var validCrew = (dlCrew || "").trim().toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12) || null;
-    if (validCrew) {
-      try {
-        localStorage.setItem("plursky_group_code", validCrew);
-      } catch {}
-      try {
-        localStorage.setItem("plursky_crew_autojoin", "1");
-      } catch {}
-      try {
-        window.sbPresenceRefresh?.();
-      } catch {}
-    }
+    if (validCrew) try {
+      localStorage.setItem("plursky_crew_invite_v1", validCrew);
+    } catch {}
     if (dlArtist || dlTab || dlStage || dlDay || dlLineup || dlFrom || dlCrew) {
       try {
         history.replaceState(history.state, "", window.location.pathname);
@@ -1647,11 +1697,26 @@ function App() {
       _navStack: []
     };
   });
+  var pastSaved = React.useRef(new WeakSet()).current;
+  var setState = React.useCallback(next => setStateRaw(cur => {
+    var out = typeof next === "function" ? next(cur) : next;
+    pastSaved.add(cur.saved);
+    return out.saved !== cur.saved && pastSaved.has(out.saved) ? {
+      ...out,
+      saved: cur.saved
+    } : out;
+  }), []);
+  var savedBefore = React.useRef(state.saved);
   React.useEffect(() => {
+    try {
+      window.sbNoteSavedChange?.(savedBefore.current, state.saved);
+    } catch {}
+    savedBefore.current = state.saved;
     try {
       localStorage.setItem(_SAVED_KEY, JSON.stringify(state.saved));
     } catch {}
   }, [state.saved]);
+  useCrewMembership(state.saved);
   React.useEffect(() => {
     var applyUrlParams = rawUrl => {
       try {
@@ -1659,7 +1724,7 @@ function App() {
         var raw = u.search || (u.hash?.startsWith("#?") ? u.hash.slice(1) : "");
         var params = new URLSearchParams(raw);
         var tab = params.get("tab");
-        if (["home", "map", "lineup", "spotify", "me", "memories", "past", "artists"].includes(tab)) {
+        if (_PLK_LINK_TABS.includes(tab)) {
           var edition = params.get("edition");
           var pastEdition = tab === "past" && /^[a-z0-9-]+-\d{4}$/.test(edition || "") ? edition : null;
           setState(prev => ({
@@ -1701,16 +1766,6 @@ function App() {
       delete window.plurskyApplyUrlParams;
     };
   }, []);
-  React.useEffect(() => {
-    if (!state.saved.length) return;
-    var id = setTimeout(async () => {
-      try {
-        var user = await window.sbGetUser?.();
-        if (user) await window.sbPush?.(state.saved);
-      } catch {}
-    }, 3000);
-    return () => clearTimeout(id);
-  }, [state.saved.join(",")]);
   var _pushNav = React.useCallback(next => {
     setState(prev => ({
       ...prev,
@@ -1726,9 +1781,13 @@ function App() {
     setState(prev => {
       var stack = [...(prev._navStack || [])];
       var entry = stack.pop();
-      if (!entry) return {
+      if (!entry) return prev.artist ? {
         ...prev,
         artist: null
+      } : {
+        ...prev,
+        tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me",
+        pastEdition: null
       };
       return {
         ...prev,
@@ -1788,6 +1847,7 @@ function App() {
         ...p,
         tab: nextTab,
         artist: nextArtist,
+        _navStack: _navStackAfter(p._navStack || [], nextTab, nextArtist),
         ...(nextTab === "past" ? {
           pastEdition: nextEdition,
           pastBefore: nextEdition && p.pastEdition && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null
@@ -1841,18 +1901,25 @@ function App() {
     pruneAlertsKept(state.saved);
     if (notifPerm === "granted") scheduleReminders(state, showLocal);
   }, [state.saved.join(","), notifPerm, attendV]);
+  useSetSoonNotice(state, setState);
+  React.useEffect(() => {
+    if (!window.sbUseCloudState) return;
+    window.sbUseCloudState(setState);
+    var merge = () => window.sbGetUser().then(u => u && window.sbMergeCloud(u)).catch(() => {});
+    merge();
+    var send = () => window.sbPushMoments?.()?.catch?.(() => {});
+    window.addEventListener("online", send);
+    return () => window.removeEventListener("online", send);
+  }, []);
   React.useEffect(() => {
     var cancelled = false;
     var t = setTimeout(async () => {
       if (cancelled) return;
       try {
         var user = window.sbGetUser ? await window.sbGetUser() : null;
+        if (cancelled) return;
         if (user && window.sbPush) {
-          var notes = {};
-          try {
-            notes = JSON.parse(localStorage.getItem("artist_notes_v1") || "{}");
-          } catch {}
-          await window.sbPush(state.saved, notes);
+          await window.sbPush(state.saved);
         } else if (state.saved.length) {
           var seen = (() => {
             try {
@@ -1976,7 +2043,8 @@ function App() {
       onChange: t => setState({
         ...state,
         tab: t,
-        artist: null
+        artist: null,
+        _navStack: []
       })
     });
   })()), typeof ScheduleWatch === "function" && React.createElement(ScheduleWatch, {
@@ -2020,6 +2088,11 @@ styleTag.textContent = `
   @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
   button:active { opacity: 0.75; }
+  /* A small button with a full 44px finger target: looks the same, taps easier. */
+  /* The map's credits button sits above the search sheet, not under it. */
+  [data-wide="full"] .maplibregl-ctrl-bottom-right { bottom: 128px; }
+  .hit { position: relative; }
+  .hit::after { content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
   @keyframes confetti-fall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
 `;
 document.head.appendChild(styleTag);
@@ -2195,12 +2268,13 @@ function SetStartingCinematic() {
   } = show;
   var vfx = _genreToVfx(a.genre);
   return React.createElement("div", {
+    className: "media-scope",
     style: {
       position: "fixed",
       inset: 0,
       zIndex: 9998,
       background: "rgba(var(--shade-rgb),0.92)",
-      color: "var(--ink)",
+      color: "var(--media-ink)",
       display: "flex",
       flexDirection: "column",
       alignItems: "center",
@@ -2228,7 +2302,7 @@ function SetStartingCinematic() {
     style: {
       fontSize: 10,
       letterSpacing: 3,
-      color: "var(--signal-ink)",
+      color: "var(--media-ink)",
       fontWeight: 800,
       marginBottom: 12,
       animation: "vfx-pulse 1.5s ease-in-out infinite"

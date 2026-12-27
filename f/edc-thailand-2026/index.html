@@ -20,16 +20,16 @@
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#151C1D">
 <meta name="color-scheme" content="dark">
-<link rel="preload" href="/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  /* The app's Today print, as on /welcome/: Sora, charcoal paper, signal teal,
+  /* The app's Today print, as on /welcome/: Chivo and Geologica, charcoal paper, signal teal,
      flare labels, the festival's own accent on the rule and the hero glow.
      The older role names (--ember, --panel, --muted, --acc …) are kept as
      aliases so the shared blocks (day-after, stage programming) need no edit. */
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin.woff2) format("woff2"); unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
-  @font-face { font-family:Sora; font-style:normal; font-weight:400 600; font-display:swap;
-               src:url(/fonts/sora-latin-ext.woff2) format("woff2"); unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Chivo;font-style:normal;font-weight:600 900;font-display:swap;src:url(/fonts/chivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+  @font-face{font-family:Geologica;font-style:normal;font-weight:300 700;font-display:swap;src:url(/fonts/geologica-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
   :root { color-scheme:dark;
           --paper:#151C1D; --paper-2:#1E2829; --paper-3:#273334; --ink:#F2F3EB; --text-2:#B9C4BE; --text-3:#A6B4AF;
           --line:rgba(242,243,235,.15); --line-2:rgba(242,243,235,.25); --signal:#88D7C8; --on-signal:#152624;
@@ -37,7 +37,7 @@
           --cream:#F1E8D6; --cream-ink:#1A1814; --cream-2:#4A453B;
           --bg:var(--paper); --panel:var(--paper-2); --muted:var(--text-2); --ember:var(--signal);
           --acc:var(--signal); --on-acc:var(--on-signal); --target:rgba(136,215,200,.14);
-          --f-ui:Sora,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
+          --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'SF Pro Text','Helvetica Neue',system-ui,sans-serif; }
   * { box-sizing:border-box; }
   html { background:var(--paper); -webkit-text-size-adjust:100%; scroll-padding-top:128px; }
   body { margin:0; background:var(--paper); color:var(--ink); font:400 16px/1.6 var(--f-ui); -webkit-font-smoothing:antialiased; overflow-x:hidden; }
@@ -47,7 +47,7 @@
   /* header, as on /welcome/ */
   .top { position:sticky; top:0; z-index:20; background:var(--paper); padding-top:env(safe-area-inset-top,0px); }
   .top .wrap { display:flex; align-items:center; gap:16px; min-height:60px; }
-  .wordmark { color:var(--ink); font-weight:600; font-size:14px; letter-spacing:.14em; text-decoration:none; }
+  .wordmark { color:var(--ink); font:800 19px/1 Chivo,sans-serif; letter-spacing:-.02em; text-decoration:none; }
   .wordmark sup { font-size:8px; letter-spacing:0; margin-left:2px; }
   .top nav { margin-left:auto; display:flex; align-items:center; gap:22px; }
   .top nav a.lnk { color:var(--text-2); text-decoration:none; font-size:12px; font-weight:500; letter-spacing:.12em; text-transform:uppercase; }
@@ -55,8 +55,8 @@
   .rule { height:4px; background:linear-gradient(90deg, var(--fest) 0 46%, var(--flare) 46% 64%, var(--coral) 64% 82%, var(--signal) 82%); }
   .btn { display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:0 16px; border-radius:4px; border:1px solid var(--line-2);
          color:var(--ink); text-decoration:none; font-weight:600; font-size:13px; white-space:nowrap; }
-  .btn.primary { background:var(--signal); border-color:var(--signal); color:var(--on-signal); }
-  .btn.primary:hover { background:#A3E2D6; border-color:#A3E2D6; }
+  .btn.primary { background:#F5F3ED; border-color:#F5F3ED; color:#151C1D; }
+  .btn.primary:hover { background:#fff; border-color:#fff; }
   /* hero */
   .hero { position:relative; padding:20px 0 28px; border-bottom:1px solid var(--line); }
   /* The poster: 1980s Japanese print, as Jake asked (2026-12-04). Cream
@@ -89,7 +89,7 @@
   /* the bill: the lineup as a poster wall */
   .bill { text-align:center; }
   .bill h2 { text-align:left; }
-  .bill-row { margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
+  .bill-row { font-family:Chivo,sans-serif; margin:10px auto 0; max-width:30ch; line-height:1.12; text-wrap:balance; font-weight:600; letter-spacing:-.02em; text-transform:uppercase; }
   .bill-row a { color:var(--ink); text-decoration:none; }
   .bill-row a:hover { color:var(--fest); }
   .bill-row .dot { color:var(--fest); font-size:.45em; vertical-align:.35em; }
@@ -108,7 +108,8 @@
                        background:color-mix(in srgb, var(--fest) 22%, var(--cream));
                        background-image:linear-gradient(color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px), linear-gradient(90deg, color-mix(in srgb, var(--fest) 70%, transparent) 2px, transparent 2px);
                        background-size:36px 22px; }
-  .poster-copy { padding:20px 18px 22px; }
+  .poster-copy { padding:20px 18px 22px; min-width:0; }
+  .poster-copy h1 { font-size:clamp(34px,10.4vw,56px); overflow-wrap:anywhere; }
   .poster h1 { color:var(--cream-ink); }
   .poster .meta, .poster .checked { color:var(--cream-2); }
   .poster .chip { border-color:var(--cream-ink); color:var(--cream-ink); }
@@ -128,11 +129,12 @@
     .poster-art .hills { bottom:96px; height:90px; }
     .poster-art .floor { height:140px; }
     .poster-art .bigyear { font-size:132px; left:auto; right:46px; bottom:-14px; color:var(--cream); -webkit-text-stroke:3px var(--cream-ink); text-shadow:6px 6px 0 var(--fest); }
-    .poster-copy { padding:30px 28px 28px; align-self:center; }
+    .poster-copy { padding:30px 28px 28px; align-self:center; min-width:0; }
+    .poster-copy h1 { font-size:clamp(38px,4.6vw,56px); overflow-wrap:anywhere; }
   }
   nav.crumbs { font-size:12px; color:var(--text-3); margin:0 0 18px; letter-spacing:.04em; }
   nav.crumbs a { color:var(--text-3); }
-  h1 { font-size:clamp(32px,6.4vw,56px); font-weight:600; line-height:1.04; letter-spacing:-.02em; margin:0 0 14px; text-wrap:balance; }
+  h1 { font-family:Chivo,sans-serif; font-size:clamp(38px,7.4vw,68px); font-weight:800; line-height:1; letter-spacing:-.035em; margin:0 0 14px; text-wrap:balance; }
   .meta { color:var(--text-2); margin:0 0 14px; font-size:15px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 10px; }
   .chip { display:inline-flex; align-items:center; padding:3px 10px; border-radius:999px; border:1px solid var(--line-2);
           color:var(--ink); font-size:11px; font-weight:600; letter-spacing:.12em; text-transform:uppercase; line-height:1.5; }
@@ -152,11 +154,10 @@
   nav.jumps a:hover { color:var(--ink); border-color:var(--line-2); }
   main { padding-bottom:64px; }
   main > section, main > nav.other { scroll-margin-top:128px; }
-  h2 { font-size:clamp(21px,3vw,26px); font-weight:600; letter-spacing:-.01em; line-height:1.2; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
+  h2 { font-family:Chivo,sans-serif; font-size:clamp(28px,5.4vw,44px); font-weight:800; letter-spacing:-.03em; line-height:1.05; margin:48px 0 10px; padding-top:22px; border-top:1px solid var(--line); scroll-margin-top:128px; }
   main > .wrap { counter-reset:sec; }
-  h2::before { content:counter(sec, decimal-leading-zero); counter-increment:sec; display:table; font-size:11px; font-weight:600; letter-spacing:.18em;
-               color:#1A1814; background:var(--flare); padding:2px 8px; border-radius:2px; margin:0 0 12px; }
-  h3 { font-size:19px; font-weight:600; letter-spacing:-.01em; margin:36px 0 6px; }
+  h2::before { content:none; }
+  h3 { font-family:Chivo,sans-serif; font-size:21px; font-weight:800; letter-spacing:-.01em; margin:36px 0 6px; }
   h4 { font-size:12px; font-weight:600; margin:22px 0 4px; color:var(--flare); text-transform:uppercase; letter-spacing:.12em; }
   h5 { font-size:11px; font-weight:500; margin:14px 0 4px; color:var(--text-3); text-transform:uppercase; letter-spacing:.12em; }
   .note { color:var(--text-2); font-size:14px; }
@@ -224,11 +225,13 @@
   ul.ribbon li.gap a.src { display:inline; font-size:13px; font-weight:500; color:var(--signal); text-decoration:underline; }
   @media (min-width:720px) { ul.ribbon { grid-auto-flow:row; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); overflow:visible; } }
   /* What we know: a grid of facts, each a label over its value. */
-  dl.facts { margin:14px 0 0; display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden; }
-  dl.facts > div { background:var(--paper); padding:12px 14px 14px; }
-  dl.facts dt { font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--flare); margin:0 0 4px; }
-  dl.facts dd { margin:0; font-size:15px; color:var(--ink); overflow-wrap:anywhere; }
-  dl.facts dd .sub { display:block; color:var(--text-2); font-size:13px; }
+  dl.facts { margin:18px 0 0; display:grid; grid-template-columns:1fr 1fr; gap:0 24px; }
+  @media (min-width:760px) { dl.facts { grid-template-columns:repeat(3,1fr); gap:0 40px; } }
+  dl.facts > div { border-top:1px solid var(--line); padding:14px 0 18px; }
+  dl.facts dt { font-size:14px; color:var(--text-2); margin:0 0 3px; }
+  dl.facts dd { margin:0; font:800 19px/1.25 var(--f-title,Chivo),sans-serif; letter-spacing:-.01em; color:var(--ink); overflow-wrap:anywhere; }
+  dl.facts dd a { color:var(--ink); text-decoration-color:var(--signal); text-decoration-thickness:1px; }
+  dl.facts dd .sub { display:block; color:var(--text-2); font:400 13px/1.45 var(--f-ui,Geologica),sans-serif; letter-spacing:0; }
   /* The regulars: a numbered bill, each with a dot per year on record. */
   ol.regulars { list-style:none; padding:0; margin:14px 0 0; }
   ol.regulars li { display:grid; grid-template-columns:52px 1fr; grid-template-rows:auto auto; gap:2px 12px; padding:12px 0; border-bottom:1px solid var(--line); }
@@ -245,7 +248,7 @@
   .stats p { margin:0; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:4px; padding:12px 14px; }
   .stats b { display:block; font-size:36px; line-height:1.05; font-weight:600; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
   .stats span { color:var(--text-2); font-size:13px; }
-  ol.bars { list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
+  ol.bars { position:relative; list-style:none; padding:0; margin:12px 0 0; display:flex; align-items:stretch; gap:4px; height:200px; overflow-x:auto; }
   ol.bars li { flex:1 0 24px; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; color:var(--text-2); }
   ol.bars li > a { flex:1; align-self:stretch; display:flex; flex-direction:column; justify-content:flex-end; align-items:center; text-decoration:none; color:var(--text-2); }
   ol.bars .b { width:100%; height:calc(150px * var(--p, 0)); background:linear-gradient(var(--fest), color-mix(in srgb, var(--fest) 55%, var(--coral))); border-radius:2px 2px 0 0; }
@@ -270,9 +273,27 @@
   section.sources ul { padding-left:18px; font-size:13px; color:var(--text-2); overflow-wrap:anywhere; }
   footer { margin-top:48px; padding-top:18px; border-top:1px solid var(--line); color:var(--text-2); font-size:14px; }
   footer a { color:var(--text-2); }
-  details.more { margin:4px 0 0; }
-  details.more > summary { cursor:pointer; color:var(--signal); font-weight:600; font-size:14px; padding:10px 0; min-height:44px; display:flex; align-items:center; }
-  details.more[open] > summary { color:var(--text-2); }
+  details.fold > summary { cursor:pointer; list-style:none; display:flex; align-items:center; gap:12px; border-bottom:1px solid var(--line); }
+  details.fold > summary::-webkit-details-marker, details.more > summary::-webkit-details-marker { display:none; }
+  details.fold > summary > :is(h3,h4,h5) { margin:0; min-width:0; overflow-wrap:anywhere; }
+  details.fold > summary .n { margin-left:auto; flex:none; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  details.fold > summary::after, details.more > summary::after { content:"+"; flex:none; width:16px; text-align:center; color:var(--text-2); font-size:24px; font-weight:400; line-height:1; }
+  details.fold[open] > summary::after, details.more[open] > summary::after { content:"\2212"; }
+  details.day > summary { min-height:60px; }
+  details.day > summary > :is(h3,h4) { font:800 21px/1.2 var(--f-title,Chivo),sans-serif; letter-spacing:-.015em; text-transform:none; color:var(--ink); }
+  details.day[open] { margin-bottom:20px; }
+  details.stage > summary { min-height:50px; }
+  details.stage > summary > :is(h4,h5) { font-size:15px; font-weight:600; letter-spacing:0; text-transform:none; color:var(--ink); }
+  details.stage[open] { margin-bottom:12px; }
+  details.stage[open] > summary > :is(h4,h5) { color:var(--signal); }
+  details.stage > ul.sets { border-top:0; margin-top:0; }
+  details.more > summary { list-style:none; cursor:pointer; display:flex; align-items:center; gap:12px; min-height:48px; color:var(--signal); font-weight:600; font-size:15px; }
+  details.more > summary::after { margin-left:auto; }
+  .find { margin:14px 0 6px; } .find[hidden], .sets li[hidden], details.fold[hidden] { display:none !important; }
+  .find label > span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  .find input { width:100%; max-width:420px; min-height:48px; padding:0 14px; border:1px solid var(--line-2,rgba(242,243,235,.3)); border-radius:4px; background:var(--paper-2); color:var(--ink); font:inherit; font-size:16px; }
+  .find input::placeholder { color:var(--text-2); opacity:1; }
+  .find .found { display:block; min-height:22px; margin-top:4px; color:var(--text-2); font-size:14px; }
   section.watch .embed { margin:16px 0 20px; }
   section.watch .yt { position:relative; aspect-ratio:16/9; width:100%; min-height:200px; background:var(--panel); border-radius:8px; overflow:hidden; }
   section.watch .yt iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
@@ -291,10 +312,11 @@
      date, one button and the notice; nothing from Instagram or X is requested.
      The blockquote stays empty and hidden until the tap fills it. */
   section.watch blockquote.tap-embed { display:none; }
-  section.watch .embed-tap { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:16px; max-width:540px; box-sizing:border-box; }
-  section.watch .embed-what { color:var(--ink); font-size:15px; font-weight:600; margin:0 0 10px; }
-  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; cursor:pointer; }
-  section.watch .embed-tap-note { color:var(--text-2); font-size:13px; margin:8px 0 0; }
+  section.watch .embed-tap { display:grid; gap:10px 16px; align-items:center; justify-items:start; border-top:1px solid var(--line-2,var(--line)); padding:16px 0 0; max-width:540px; box-sizing:border-box; }
+  section.watch .embed-what { color:var(--ink); font-size:16px; line-height:1.35; font-weight:600; margin:0; text-wrap:balance; }
+  section.watch .embed-load { min-height:44px; padding:10px 16px; border-radius:4px; border:1px solid var(--signal); background:transparent; color:var(--signal); font:inherit; font-weight:600; font-size:15px; white-space:nowrap; cursor:pointer; }
+  @media (min-width:560px) { section.watch .embed-tap { grid-template-columns:minmax(0,1fr) auto; } }
+  section.watch .embed-tap-note { grid-column:1/-1; color:var(--text-2); font-size:13px; margin:0; }
   section.watch figure.tapped .embed-tap { display:none; }
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
@@ -968,7 +990,7 @@
       "name": "Have the EDC Thailand 2026 set times been announced?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The published EDC Thailand 2026 timetable is on this page, day by day and stage by stage, from the official times confirmed 2026-12-13."
+        "text": "Yes. The published EDC Thailand 2026 timetable is on this page, day by day and stage by stage, from the official times."
       }
     },
     {
@@ -1035,7 +1057,6 @@
   <h1>EDC Thailand 2026</h1>
   <p class="meta"><span class="chip chip-past">Past</span>Dec 18–20, 2026 · Rhythm Park · Phuket, Thailand</p>
   <p class="tag">Under the Electric Sky in Phuket</p>
-  <p class="checked">Sources last checked on <time datetime="2026-12-13">2026-12-13</time>.</p>
   <p class="go"><a class="btn primary" href="/?f=edc-thailand-2026&amp;tab=memories">Relive it in Plursky</a><a class="btn" href="#schedule-h">See the set times</a></p>
    </div>
   </div>
@@ -1048,8 +1069,8 @@
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing EDC Thailand 2026</h2>
     <p class="bill-row bill-xl"><a href="/artists/dom-dolla/">Dom Dolla</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/kaskade/">Kaskade</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/subtronics/">Subtronics (Sunset Set)</a></p>
-    <p class="bill-row bill-lg"><a href="/artists/tiesto/">Tiësto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/martin-garrix/">Martin Garrix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-snake/">DJ Snake</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jamie-jones/">Jamie Jones</a></p>
-    <p class="bill-row bill-md"><a href="/artists/loco-dice/">Loco Dice</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/above-and-beyond/">Above &amp; Beyond</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/paul-van-dyk/">Paul van Dyk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andrew-rayel/">Andrew Rayel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/atliens/">ATLiens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-angello/">Steve Angello</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/camelphat/">CamelPhat</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/james-hype/">James Hype</a></p>
+    <p class="bill-row bill-lg"><a href="/artists/tiesto/">Tiësto</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/martin-garrix/">Martin Garrix</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/dj-snake/">DJ Snake</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/loco-dice/">Loco Dice</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/jamie-jones/">Jamie Jones</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/coone/">Coone</a></p>
+    <p class="bill-row bill-md"><a href="/artists/da-tweekaz/">Da Tweekaz</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/charlotte-de-witte/">Charlotte de Witte</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/above-and-beyond/">Above &amp; Beyond</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andy-c/">Andy C</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/andrew-rayel/">Andrew Rayel</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/i-hate-models/">I Hate Models</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/paul-van-dyk/">Paul van Dyk</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/atliens/">ATLiens</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/mau-p/">Mau P</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/steve-angello/">Steve Angello</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/james-hype/">James Hype</a>&nbsp;<span class="dot" aria-hidden="true">●</span> <a href="/artists/camelphat/">CamelPhat</a></p>
     <p class="bill-more"><a href="#lineup-h">+ 105 billed sets more in the full lineup</a></p>
     <p class="note">Acts that headlined festivals on Plursky within two years of 2026 lead. The rest are sized by how many festival editions on Plursky list each act, not the festival's own billing order.</p>
   </section>
@@ -1072,7 +1093,7 @@
       <dt>When and where is EDC Thailand 2026?</dt>
       <dd>EDC Thailand 2026 takes place Dec 18–20, 2026 at Rhythm Park · Phuket, Thailand.</dd>
       <dt>Have the EDC Thailand 2026 set times been announced?</dt>
-      <dd>Yes. The published EDC Thailand 2026 timetable is on this page, day by day and stage by stage, from the official times confirmed 2026-12-13.</dd>
+      <dd>Yes. The published EDC Thailand 2026 timetable is on this page, day by day and stage by stage, from the official times.</dd>
       <dt>Who is playing EDC Thailand 2026?</dt>
       <dd>126 billed sets are in the published EDC Thailand 2026 lineup, and every one of them is listed on this page.</dd>
       <dt>How many stages does EDC Thailand 2026 have?</dt>
@@ -1083,10 +1104,19 @@
 
   <section aria-labelledby="schedule-h">
     <h2 id="schedule-h">EDC Thailand 2026 schedule &amp; set times</h2>
-    <p class="note">Official set times, confirmed 2026-12-13. All times local (ICT).</p>
+    <p class="note">Official set times. All times local (ICT).</p>
     <p class="cal-links"><a href="webcal://plursky.com/f/edc-thailand-2026/schedule.ics">Subscribe to every set in your calendar</a> <a href="/f/edc-thailand-2026/schedule.ics" download>Download .ics</a></p>
+    <p class="find" hidden><label><span>Find a set</span><input type="search" autocomplete="off" enterkeyhint="search" placeholder="Artist or stage"></label><span class="found" role="status"></span></p>
+    <details class="fold day" data-ymd="2026-12-18" open>
+    <summary>
     <h3>Friday, December 18</h3>
+    <span class="n">41 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-hanky"><time datetime="2026-12-18T15:30">15:30 – 17:09</time> <span>Hanky</span></li>
       <li id="set-edcth-sabai"><time datetime="2026-12-18T17:09">17:09 – 18:09</time> <span>SABAI</span></li>
@@ -1096,7 +1126,12 @@
       <li id="set-edcth-dom-dolla"><time datetime="2026-12-18T21:24">21:24 – 22:54</time> <span>Dom Dolla</span></li>
       <li id="set-edcth-charlotte-de-witte"><time datetime="2026-12-18T23:02">23:02 – 00:30</time> <span>Charlotte de Witte</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-nghtshift"><time datetime="2026-12-18T15:30">15:30 – 17:05</time> <span>Nghtshift</span></li>
       <li id="set-edcth-kamiko"><time datetime="2026-12-18T17:05">17:05 – 18:10</time> <span>Kamiko</span></li>
@@ -1107,7 +1142,12 @@
       <li id="set-edcth-atliens"><time datetime="2026-12-18T22:10">22:10 – 23:10</time> <span>ATLiens</span></li>
       <li id="set-edcth-leveltronics-subtronics-b2b-level-up"><time datetime="2026-12-18T23:15">23:15 – 00:30</time> <span>Leveltronics (Subtronics B2B Level Up)</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">5 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-ana-rova"><time datetime="2026-12-18T15:30">15:30 – 18:30</time> <span>Ana Rova</span></li>
       <li id="set-edcth-and-friends"><time datetime="2026-12-18T18:30">18:30 – 20:00</time> <span>&amp;friends</span></li>
@@ -1115,7 +1155,12 @@
       <li id="set-edcth-camelphat"><time datetime="2026-12-18T21:30">21:30 – 23:00</time> <span>CamelPhat</span></li>
       <li id="set-edcth-whomadewho-b2b-rafael"><time datetime="2026-12-18T23:00">23:00 – 02:00</time> <span>WhoMadeWho B2B Rafael</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-guide"><time datetime="2026-12-18T15:30">15:30 – 17:00</time> <span>Guide</span></li>
       <li id="set-edcth-coop"><time datetime="2026-12-18T17:00">17:00 – 18:00</time> <span>Coop</span></li>
@@ -1125,7 +1170,12 @@
       <li id="set-edcth-korolova"><time datetime="2026-12-18T21:45">21:45 – 23:00</time> <span>Korolova</span></li>
       <li id="set-edcth-odd-mob"><time datetime="2026-12-18T23:00">23:00 – 00:30</time> <span>Odd Mob</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Bionic Jungle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-jwp"><time datetime="2026-12-18T15:30">15:30 – 17:15</time> <span>JWP.</span></li>
       <li id="set-edcth-pnny-collective"><time datetime="2026-12-18T17:15">17:15 – 18:30</time> <span>Pnny Collective</span></li>
@@ -1134,7 +1184,12 @@
       <li id="set-edcth-adiel-b2b-anne"><time datetime="2026-12-18T21:30">21:30 – 23:00</time> <span>Adiel B2B Annē</span></li>
       <li id="set-edcth-noise-mafia-b2b-afem-syko"><time datetime="2026-12-18T23:00">23:00 – 00:30</time> <span>Noise Mafia B2B Afem Syko</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Boombox Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-b-set-b2b-ex-dee"><time datetime="2026-12-18T16:00">16:00 – 17:15</time> <span>B-Set B2B Ex-Dee</span></li>
       <li id="set-edcth-sean-fortune"><time datetime="2026-12-18T17:15">17:15 – 18:30</time> <span>Sean Fortune</span></li>
@@ -1145,8 +1200,18 @@
       <li id="set-edcth-siren-th"><time datetime="2026-12-18T22:30">22:30 – 23:30</time> <span>Siren (TH)</span></li>
       <li id="set-edcth-tini-space"><time datetime="2026-12-18T23:30">23:30 – 00:30</time> <span>Tini Space</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-12-19">
+    <summary>
     <h3>Saturday, December 19</h3>
+    <span class="n">43 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-am-not-joy"><time datetime="2026-12-19T15:30">15:30 – 17:15</time> <span>Am Not Joy</span></li>
       <li id="set-edcth-kikie"><time datetime="2026-12-19T17:15">17:15 – 18:30</time> <span>Kikie</span></li>
@@ -1156,7 +1221,12 @@
       <li id="set-edcth-mau-p"><time datetime="2026-12-19T21:44">21:44 – 23:04</time> <span>Mau P</span></li>
       <li id="set-edcth-martin-garrix"><time datetime="2026-12-19T23:12">23:12 – 00:30</time> <span>Martin Garrix</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-jaidee"><time datetime="2026-12-19T15:30">15:30 – 17:00</time> <span>Jaidee</span></li>
       <li id="set-edcth-kaku"><time datetime="2026-12-19T17:00">17:00 – 18:15</time> <span>Kaku</span></li>
@@ -1166,7 +1236,12 @@
       <li id="set-edcth-restricted"><time datetime="2026-12-19T21:45">21:45 – 23:00</time> <span>Restricted</span></li>
       <li id="set-edcth-i-hate-models"><time datetime="2026-12-19T23:00">23:00 – 00:30</time> <span>I Hate Models</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-noon"><time datetime="2026-12-19T15:30">15:30 – 17:15</time> <span>NOON</span></li>
       <li id="set-edcth-nakadia"><time datetime="2026-12-19T17:15">17:15 – 18:30</time> <span>Nakadia</span></li>
@@ -1175,7 +1250,12 @@
       <li id="set-edcth-vtss"><time datetime="2026-12-19T21:30">21:30 – 23:00</time> <span>VTSS</span></li>
       <li id="set-edcth-afem-syko-b2b-funk-tribu"><time datetime="2026-12-19T23:00">23:00 – 00:30</time> <span>Afem Syko B2B Funk Tribu</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-thanac"><time datetime="2026-12-19T15:30">15:30 – 17:00</time> <span>Thanac</span></li>
       <li id="set-edcth-daxson"><time datetime="2026-12-19T17:00">17:00 – 18:00</time> <span>Daxson</span></li>
@@ -1186,7 +1266,12 @@
       <li id="set-edcth-hannah-laing"><time datetime="2026-12-19T22:00">22:00 – 23:15</time> <span>Hannah Laing</span></li>
       <li id="set-edcth-marlo"><time datetime="2026-12-19T23:15">23:15 – 00:30</time> <span>MaRLo</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Bionic Jungle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-ekanan"><time datetime="2026-12-19T15:30">15:30 – 17:15</time> <span>Ekanan</span></li>
       <li id="set-edcth-gudfella"><time datetime="2026-12-19T17:15">17:15 – 18:30</time> <span>GUDFELLA</span></li>
@@ -1195,7 +1280,12 @@
       <li id="set-edcth-rafael"><time datetime="2026-12-19T21:30">21:30 – 23:00</time> <span>Rafael</span></li>
       <li id="set-edcth-chasewest"><time datetime="2026-12-19T23:00">23:00 – 00:30</time> <span>ChaseWest</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Boombox Stage</h4>
+    <span class="n">9 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-lee-on"><time datetime="2026-12-19T16:00">16:00 – 17:10</time> <span>LEE:ON</span></li>
       <li id="set-edcth-n-sense"><time datetime="2026-12-19T17:10">17:10 – 18:05</time> <span>NØ Sense</span></li>
@@ -1207,8 +1297,18 @@
       <li id="set-edcth-yann-lawyer"><time datetime="2026-12-19T22:40">22:40 – 23:35</time> <span>Yann Lawyer</span></li>
       <li id="set-edcth-sam-linden"><time datetime="2026-12-19T23:35">23:35 – 00:30</time> <span>Sam Linden</span></li>
     </ul>
+    </details>
+    </details>
+    <details class="fold day" data-ymd="2026-12-20">
+    <summary>
     <h3>Sunday, December 20</h3>
+    <span class="n">42 sets</span>
+    </summary>
+    <details class="fold stage">
+    <summary>
     <h4>Kinetic Field</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-bravery"><time datetime="2026-12-20T15:30">15:30 – 17:10</time> <span>Bravery</span></li>
       <li id="set-edcth-juntaro"><time datetime="2026-12-20T17:10">17:10 – 18:24</time> <span>Juntaro</span></li>
@@ -1218,7 +1318,12 @@
       <li id="set-edcth-green-velvet-b2b-steve-angello"><time datetime="2026-12-20T21:39">21:39 – 23:09</time> <span>Steve Angello</span></li>
       <li id="set-edcth-dj-snake"><time datetime="2026-12-20T23:17">23:17 – 00:30</time> <span>DJ Snake</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Circuit Grounds</h4>
+    <span class="n">7 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-sundaysundae"><time datetime="2026-12-20T15:30">15:30 – 17:00</time> <span>SundaySundae</span></li>
       <li id="set-edcth-osmosis-jones"><time datetime="2026-12-20T17:00">17:00 – 18:15</time> <span>Osmosis Jones</span></li>
@@ -1228,7 +1333,12 @@
       <li id="set-edcth-max-styler"><time datetime="2026-12-20T22:00">22:00 – 23:15</time> <span>Max Styler</span></li>
       <li id="set-edcth-tiesto"><time datetime="2026-12-20T23:15">23:15 – 00:30</time> <span>Tiësto</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Neon Garden</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-mr-sour-b2b-sacha-muki"><time datetime="2026-12-20T15:30">15:30 – 17:15</time> <span>Mr. Sour B2B Sacha Muki</span></li>
       <li id="set-edcth-fifi"><time datetime="2026-12-20T17:15">17:15 – 18:30</time> <span>FIFI</span></li>
@@ -1237,7 +1347,12 @@
       <li id="set-edcth-loco-dice"><time datetime="2026-12-20T21:30">21:30 – 23:00</time> <span>Loco Dice</span></li>
       <li id="set-edcth-jamie-jones"><time datetime="2026-12-20T23:00">23:00 – 00:30</time> <span>Jamie Jones</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Stereo Bloom</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-sihk"><time datetime="2026-12-20T15:30">15:30 – 17:15</time> <span>Sihk</span></li>
       <li id="set-edcth-anderex"><time datetime="2026-12-20T17:15">17:15 – 18:30</time> <span>Anderex</span></li>
@@ -1248,7 +1363,12 @@
       <li id="set-edcth-da-tweekaz"><time datetime="2026-12-20T22:30">22:30 – 23:30</time> <span>Da Tweekaz</span></li>
       <li id="set-edcth-lil-texas"><time datetime="2026-12-20T23:30">23:30 – 00:30</time> <span>Lil Texas</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Bionic Jungle</h4>
+    <span class="n">6 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-oxyboy"><time datetime="2026-12-20T15:30">15:30 – 17:15</time> <span>Oxyboy</span></li>
       <li id="set-edcth-genji"><time datetime="2026-12-20T17:15">17:15 – 18:30</time> <span>Genji</span></li>
@@ -1257,7 +1377,12 @@
       <li id="set-edcth-noise-mafia-b2b-supergloss"><time datetime="2026-12-20T21:30">21:30 – 22:00</time> <span>Noise Mafia B2B Supergloss</span></li>
       <li id="set-edcth-clara-cuve"><time datetime="2026-12-20T23:00">23:00 – 00:30</time> <span>Clara Cuvé</span></li>
     </ul>
+    </details>
+    <details class="fold stage">
+    <summary>
     <h4>Boombox Stage</h4>
+    <span class="n">8 sets</span>
+    </summary>
     <ul class="sets">
       <li id="set-edcth-sweetheatt"><time datetime="2026-12-20T16:00">16:00 – 17:15</time> <span>Sweetheatt</span></li>
       <li id="set-edcth-nobiblack"><time datetime="2026-12-20T17:15">17:15 – 18:30</time> <span>Nobiblack</span></li>
@@ -1268,6 +1393,8 @@
       <li id="set-edcth-anti-headliner"><time datetime="2026-12-20T22:30">22:30 – 23:30</time> <span>Anti Headliner</span></li>
       <li id="set-edcth-brenda"><time datetime="2026-12-20T23:30">23:30 – 00:30</time> <span>Brenda</span></li>
     </ul>
+    </details>
+    </details>
   </section>
 
   <section aria-labelledby="lineup-h">
@@ -1284,20 +1411,20 @@
       <li><a class="act" href="/artists/ana-rova/">Ana Rova</a> <span class="slots">Fri, Dec 18 · Neon Garden · <a href="#set-edcth-ana-rova">15:30</a></span></li>
       <li><a class="act" href="/artists/anderex/">Anderex</a> <span class="slots">Sun, Dec 20 · Stereo Bloom · <a href="#set-edcth-anderex">17:15</a></span></li>
       <li><a class="act" href="/artists/andrew-rayel/">Andrew Rayel</a> <span class="slots">Sat, Dec 19 · Stereo Bloom · <a href="#set-edcth-andrew-rayel">20:00</a></span></li>
-      <li><a class="act" href="/artists/andy-c/">Andy C</a> <span class="slots">Fri, Dec 18 · Circuit Grounds · <a href="#set-edcth-andy-c">21:10</a></span></li>
-      <li><a class="act" href="/artists/anti-headliner/">Anti Headliner</a> <span class="slots">Sun, Dec 20 · Boombox Stage · <a href="#set-edcth-anti-headliner">22:30</a></span></li>
-      <li><a class="act" href="/artists/atliens/">ATLiens</a> <span class="slots">Fri, Dec 18 · Circuit Grounds · <a href="#set-edcth-atliens">22:10</a></span></li>
-      <li><span class="act">B-Set B2B Ex-Dee</span> <span class="slots"><a href="/artists/b-set/">B-Set</a>, <a href="/artists/ex-dee/">Ex-Dee</a></span> <span class="slots">Fri, Dec 18 · Boombox Stage · <a href="#set-edcth-b-set-b2b-ex-dee">16:00</a></span></li>
-      <li><a class="act" href="/artists/baiyia/">Baiyia</a> <span class="slots">Fri, Dec 18 · Boombox Stage · <a href="#set-edcth-baiyia">20:30</a></span></li>
-      <li><a class="act" href="/artists/barbara-lago/">Barbara Lago</a> <span class="slots">Fri, Dec 18 · Bionic Jungle · <a href="#set-edcth-barbara-lago">20:00</a></span></li>
-      <li><a class="act" href="/artists/basstripper/">Basstripper</a> <span class="slots">Fri, Dec 18 · Circuit Grounds · <a href="#set-edcth-basstripper">19:10</a></span></li>
-      <li><a class="act" href="/artists/bazerx/">BAZERX</a> <span class="slots">Fri, Dec 18 · Boombox Stage · <a href="#set-edcth-bazerx">18:30</a></span></li>
-      <li><span class="act">Bella Claxton B2B Kyle Starkey</span> <span class="slots"><a href="/artists/bella-claxton/">Bella Claxton</a>, <a href="/artists/kyle-starkey/">Kyle Starkey</a></span> <span class="slots">Sun, Dec 20 · Bionic Jungle · <a href="#set-edcth-bella-claxton-b2b-kyle-starkey">18:30</a></span></li>
-      <li><a class="act" href="/artists/bravery/">Bravery</a> <span class="slots">Sun, Dec 20 · Kinetic Field · <a href="#set-edcth-bravery">15:30</a></span></li>
     </ul>
     <details class="more">
       <summary>Show all 126 billed sets</summary>
       <ul class="lineup">
+        <li><a class="act" href="/artists/andy-c/">Andy C</a> <span class="slots">Fri, Dec 18 · Circuit Grounds · <a href="#set-edcth-andy-c">21:10</a></span></li>
+        <li><a class="act" href="/artists/anti-headliner/">Anti Headliner</a> <span class="slots">Sun, Dec 20 · Boombox Stage · <a href="#set-edcth-anti-headliner">22:30</a></span></li>
+        <li><a class="act" href="/artists/atliens/">ATLiens</a> <span class="slots">Fri, Dec 18 · Circuit Grounds · <a href="#set-edcth-atliens">22:10</a></span></li>
+        <li><span class="act">B-Set B2B Ex-Dee</span> <span class="slots"><a href="/artists/b-set/">B-Set</a>, <a href="/artists/ex-dee/">Ex-Dee</a></span> <span class="slots">Fri, Dec 18 · Boombox Stage · <a href="#set-edcth-b-set-b2b-ex-dee">16:00</a></span></li>
+        <li><a class="act" href="/artists/baiyia/">Baiyia</a> <span class="slots">Fri, Dec 18 · Boombox Stage · <a href="#set-edcth-baiyia">20:30</a></span></li>
+        <li><a class="act" href="/artists/barbara-lago/">Barbara Lago</a> <span class="slots">Fri, Dec 18 · Bionic Jungle · <a href="#set-edcth-barbara-lago">20:00</a></span></li>
+        <li><a class="act" href="/artists/basstripper/">Basstripper</a> <span class="slots">Fri, Dec 18 · Circuit Grounds · <a href="#set-edcth-basstripper">19:10</a></span></li>
+        <li><a class="act" href="/artists/bazerx/">BAZERX</a> <span class="slots">Fri, Dec 18 · Boombox Stage · <a href="#set-edcth-bazerx">18:30</a></span></li>
+        <li><span class="act">Bella Claxton B2B Kyle Starkey</span> <span class="slots"><a href="/artists/bella-claxton/">Bella Claxton</a>, <a href="/artists/kyle-starkey/">Kyle Starkey</a></span> <span class="slots">Sun, Dec 20 · Bionic Jungle · <a href="#set-edcth-bella-claxton-b2b-kyle-starkey">18:30</a></span></li>
+        <li><a class="act" href="/artists/bravery/">Bravery</a> <span class="slots">Sun, Dec 20 · Kinetic Field · <a href="#set-edcth-bravery">15:30</a></span></li>
         <li><a class="act" href="/artists/brenda/">Brenda</a> <span class="slots">Sun, Dec 20 · Boombox Stage · <a href="#set-edcth-brenda">23:30</a></span></li>
         <li><a class="act" href="/artists/camelphat/">CamelPhat</a> <span class="slots">Fri, Dec 18 · Neon Garden · <a href="#set-edcth-camelphat">21:30</a></span></li>
         <li><a class="act" href="/artists/carta/">Carta</a> <span class="slots">Sun, Dec 20 · Kinetic Field · <a href="#set-edcth-carta">18:24</a></span></li>
@@ -1425,7 +1552,8 @@
     <h2 id="past-h">EDC Thailand through the years</h2>
     <p class="note">1 year on Plursky, back to 2025. Pick a year to see its lineup and set times.</p>
     <ul class="ribbon">
-      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/edc-thailand-2025/">EDC Thailand 2025</a><span class="sep"> — </span>Jan 17–19, 2025, 111 acts, 112 sets, set times from Clashfinder (fan-made)</li>
+      <li class="now"><span class="yr" aria-hidden="true">2027</span><a href="/f/edc-thailand-2027/">EDC Thailand 2027</a> <span class="chip">Next</span> Dec 17–19, 2027</li>
+      <li><span class="yr" aria-hidden="true">2025</span><a href="/past/edc-thailand-2025/">EDC Thailand 2025</a><span class="sep"> — </span>Jan 17–19, 2025, 111 acts, 112 sets</li>
     </ul>
     <p class="note">Each year's page opens that edition in Past Festivals in Plursky.</p>
   </section>
@@ -1439,7 +1567,7 @@
     </p>
     <figure class="appqr"><img src="/app-qr.svg" width="112" height="112" loading="lazy" decoding="async" alt="QR code that opens Plursky on the App Store"><figcaption>On a computer? Point your iPhone camera here to get the app.</figcaption></figure>
     <p class="note">Plursky is a free festival companion — build a personal schedule from the lineup, meet your crew, and turn the weekend into a shareable recap.</p>
-    <p><a href="/?f=edc-thailand-2026&amp;tab=memories">Your EDC Thailand 2026 Memories in Plursky</a></p>
+    <p><a href="/?f=edc-thailand-2026&amp;tab=memories">Your EDC Thailand 2026 Memories in Plursky</a> · Next edition: <a href="/f/edc-thailand-2027/">EDC Thailand 2027</a></p>
   </section>
 
   <nav class="other" aria-labelledby="other-h">
@@ -1450,6 +1578,10 @@
       <li style="--c:#f59e0b"><a href="/f/tomorrowland-thailand-2026/">Tomorrowland Thailand 2026</a><span>Dec 11–13, 2026</span><span>Wisdom Valley</span></li>
       <li style="--c:#ff2d95"><a href="/f/jackpot-2026/">Jackpot Festival 2026</a><span>Dec 26–27, 2026</span><span>The Llama Lot</span></li>
       <li style="--c:#e879f9"><a href="/f/decadence-arizona-2026/">Decadence Arizona 2026</a><span>Dec 30–31, 2026</span><span>Phoenix Raceway</span></li>
+    </ul>
+    <details class="more">
+    <summary>Show 6 more</summary>
+    <ul class="cards">
       <li style="--c:#d946ef"><a href="/f/decadence-colorado-2026/">Decadence Colorado 2026</a><span>Dec 30–31, 2026</span><span>Colorado Convention Center</span></li>
       <li style="--c:#f59e0b"><a href="/f/lights-all-night-2026/">Lights All Night 2026</a><span>Dec 30–31, 2026</span><span>Fair Park</span></li>
       <li style="--c:#60a5fa"><a href="/f/countdown-nye-2026/">Countdown NYE 2026</a><span>Dec 31, 2026 – Jan 1, 2027</span><span>NOS Events Center</span></li>
@@ -1458,18 +1590,19 @@
     <h3>Also in Asia</h3>
     <ul class="cards">
       <li style="--c:#f97316"><a href="/f/lollapalooza-india-2027/">Lollapalooza India 2027</a><span>Jan 23–24, 2027</span><span>Mahalaxmi Race Course</span></li>
+      <li style="--c:#2dd4bf"><a href="/f/edc-thailand-2027/">EDC Thailand 2027</a><span>Dec 17–19, 2027</span><span>Rhythm Park</span></li>
     </ul>
+    </details>
     <p class="note"><a href="/f/">See every festival on Plursky</a></p>
   </nav>
 
   <section class="sources" aria-labelledby="sources-h">
     <h2 id="sources-h">Sources</h2>
     <ul>
-      <li>Official site: <a href="https://thailand.edc.com/en/" rel="noopener">https://thailand.edc.com/en/</a> (read 2026-11-22)</li>
-      <li>Lineup: <a href="https://thailand.edc.com/en/lineup/" rel="noopener">https://thailand.edc.com/en/lineup/</a> (official, read 2026-12-13)</li>
-      <li>Set times: <a href="https://thailand.edc.com/en/set-times/" rel="noopener">https://thailand.edc.com/en/set-times/</a> (official, checked 2026-12-13)</li>
+      <li>Official site: <a href="https://thailand.edc.com/en/" rel="noopener">https://thailand.edc.com/en/</a></li>
+      <li>Lineup: <a href="https://thailand.edc.com/en/lineup/" rel="noopener">https://thailand.edc.com/en/lineup/</a> (official)</li>
+      <li>Set times: <a href="https://thailand.edc.com/en/set-times/" rel="noopener">https://thailand.edc.com/en/set-times/</a> (official)</li>
     </ul>
-    <p class="note">Last updated <time class="updated" datetime="2026-12-23">2026-12-23</time>.</p>
   </section>
 
   <footer>
@@ -1477,6 +1610,26 @@
   </footer>
 </div>
 </main>
+<script>(function(){
+function reveal(){var id;try{id=decodeURIComponent(location.hash.slice(1));}catch(e){return;}var t=id&&document.getElementById(id);if(!t)return;var d=t.closest('details'),any=d&&!d.open;for(;d;d=d.parentElement.closest('details'))d.open=true;d=t.matches('li')&&t.querySelector('details');if(d){any=!d.open;d.open=true;}if(any)t.scrollIntoView();}
+addEventListener('hashchange',reveal);
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash)reveal();});
+var n=new Date(Date.now()-288e5),y=n.getFullYear()+'-'+('0'+(n.getMonth()+1)).slice(-2)+'-'+('0'+n.getDate()).slice(-2),now=document.querySelector('details.day[data-ymd="'+y+'"]');
+if(now){document.querySelectorAll('details.day').forEach(function(d){d.open=d===now;});}
+reveal();
+var plain=function(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();};
+document.querySelectorAll('.find').forEach(function(box){
+var sec=box.closest('section'),inp=box.querySelector('input'),out=box.querySelector('.found'),folds=[].slice.call(sec.querySelectorAll('details.fold')),rows=[].slice.call(sec.querySelectorAll('ul.sets li')),was=null;
+rows.forEach(function(li){var st=li.closest('details.stage'),h=st&&st.querySelector('summary > :first-child');li._t=plain(li.lastElementChild.textContent+' '+(h?h.textContent:''));});
+box.hidden=false;
+inp.addEventListener('input',function(){var q=plain(inp.value);
+if(q.length<2){if(was){folds.forEach(function(d,i){d.hidden=false;d.open=was[i];});rows.forEach(function(li){li.hidden=false;});was=null;}out.textContent='';return;}
+if(!was)was=folds.map(function(d){return d.open;});
+var hits=0;rows.forEach(function(li){li.hidden=li._t.indexOf(q)<0;if(!li.hidden)hits++;});
+folds.forEach(function(d){d.hidden=!d.querySelector('ul.sets li:not([hidden])');d.open=!d.hidden;});
+out.textContent=hits?hits+(hits===1?' set':' sets'):'No set by that name here.';});
+});
+})();</script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>

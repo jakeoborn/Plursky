@@ -61,6 +61,17 @@ function _artDay(ymd, weekday) {
     return ymd;
   }
 }
+function _artDatesOnly(festId, ymd) {
+  var cfg = typeof _DATA_SETS !== "undefined" ? _DATA_SETS[festId]?.config : null;
+  var days = Object.values(cfg?.dayDates || {});
+  if (!cfg?.dates || ymd && !(days.length === 1 && days[0]?.short === "TBA")) return null;
+  return cfg.dates.replace(/, \d{4}$/, "");
+}
+function _artWhen(festId, ymd, also) {
+  var dates = _artDatesOnly(festId, ymd);
+  if (dates) return `${dates} (day TBA)`;
+  return ymd ? _artDay(ymd, true) + (also ? ` and ${_artDay(also, true)}` : "") : "Date to be announced";
+}
 function _artLetter(a) {
   var c = _artFold(a.n)[0] || "#";
   return /[a-z]/.test(c) ? c.toUpperCase() : "#";
@@ -71,7 +82,7 @@ function _artMeta(a, fests, today) {
   var brands = new Set(a.b.map(b => fests[b[0]].brand));
   var parts = [`${brands.size} festival${brands.size === 1 ? "" : "s"}`];
   var next = a.b.find(b => _artUpcoming(b, today));
-  if (next) parts.push(`next: ${_artFestShort(fests[next[0]].name)}, ${_artDay(_artUpcoming(next, today))}`);else {
+  if (next) parts.push(`next: ${_artFestShort(fests[next[0]].name)}, ${_artDatesOnly(fests[next[0]].id, next[1]) || _artDay(_artUpcoming(next, today))}`);else {
     var last = [...a.b].reverse().find(b => b[1]);
     if (last) parts.push(`last: ${_artFestShort(fests[last[0]].name)} ${last[1].slice(0, 4)}`);
   }
@@ -86,6 +97,90 @@ function _artSecond(a) {
   if (a.m) return a.m.join(" · ");
   if (a.p) return `Also plays as ${a.p.join(", ")}`;
   return null;
+}
+function useClimbing() {
+  var [res] = _useArtSlice("data/artists/climbing.json");
+  return res.status === "ready" ? res.data : null;
+}
+function _climbSlot(pos, of) {
+  if (pos === of) return "Last set";
+  if (pos === 1) return "First set";
+  if (pos === of - 1) return "Next to last set";
+  var t = pos % 100;
+  return `${pos}${t > 10 && t < 14 ? "th" : ["th", "st", "nd", "rd"][pos % 10] || "th"} of ${of} sets`;
+}
+function _ClimbLines({
+  act
+}) {
+  return [act.then, act.latest].map(([fest, stage,, pos, of], i) => React.createElement("span", {
+    key: i,
+    className: `climb-line${i ? " later" : ""}`
+  }, React.createElement("b", null, _climbSlot(pos, of)), " on ", stage, ", ", fest));
+}
+function ClimbingRow({
+  act,
+  onOpen
+}) {
+  return React.createElement("button", {
+    className: "climb-row",
+    "data-climbing-row": true,
+    onClick: onOpen
+  }, React.createElement(_ArtFace, {
+    name: act.n,
+    size: 44
+  }), React.createElement("span", {
+    style: {
+      flex: 1,
+      minWidth: 0
+    }
+  }, React.createElement("span", {
+    className: "duo-body",
+    style: {
+      display: "block",
+      fontWeight: 600,
+      overflowWrap: "anywhere"
+    }
+  }, act.n), React.createElement(_ClimbLines, {
+    act: act
+  })));
+}
+function LineupClimbing({
+  dayActs,
+  onOpen
+}) {
+  var data = useClimbing(),
+    at = data && data.at[FESTIVAL_CONFIG.id];
+  if (!at) return null;
+  var rows = [],
+    seen = new Set();
+  for (var a of dayActs) for (var k of at[a.id] || []) if (!seen.has(k)) {
+    seen.add(k);
+    rows.push({
+      k,
+      id: a.id
+    });
+  }
+  if (!rows.length) return null;
+  return React.createElement("section", {
+    "data-lineup-climbing": true,
+    "aria-labelledby": "lineup-climb-h",
+    style: {
+      margin: "16px 0 24px"
+    }
+  }, React.createElement("h2", {
+    id: "lineup-climb-h",
+    className: "duo-sect",
+    style: {
+      margin: 0,
+      padding: "4px 0 0"
+    }
+  }, "Climbing now"), React.createElement("p", {
+    className: "climb-note"
+  }, "Newer artists getting later sets. A pattern, not a prediction."), rows.map(r => React.createElement(ClimbingRow, {
+    key: r.k,
+    act: data.acts[r.k],
+    onOpen: () => onOpen(r.id)
+  })));
 }
 function _ArtFace({
   name,
@@ -133,11 +228,63 @@ function ArtistsDirectoryScreen({
       if (fi >= 0 && !a.b.some(b => b[0] === fi)) return false;
       if (fq && a.k !== fk && ![a.n, ...(a.m || []), ...(a.p || [])].some(s => _artFold(s).includes(fq) || old.has(s) && _artFold(old.get(s)).includes(fq))) return false;
       return true;
-    }).sort((x, y) => _artFold(x.n).localeCompare(_artFold(y.n)));
+    }).sort((x, y) => +(_artLetter(x) === "#") - +(_artLetter(y) === "#") || _artFold(x.n).localeCompare(_artFold(y.n)));
   }, [data, q, playing, fest, today, year]);
+  var lead = React.useMemo(() => {
+    if (!data) return null;
+    var _loop = function (y) {
+        var acts = [];
+        for (var a of data.artists) {
+          if (a.pending) continue;
+          var at = new Set(a.b.filter(b => ((b[1] || "").slice(0, 4) || String(data.festivals[b[0]].year || "")) === y).map(b => b[0]));
+          if (at.size > 2) acts.push({
+            a,
+            n: at.size
+          });
+        }
+        acts.sort((p, r) => r.n - p.n || p.a.n.localeCompare(r.a.n));
+        var top = [];
+        for (var x of acts) {
+          if (getPermanentArtistImage(x.a.n)) top.push(x);
+          if (top.length === 6) break;
+        }
+        if (top.length === 6) return {
+          v: {
+            year: y,
+            top
+          }
+        };
+      },
+      _ret;
+    for (var y of [year, String(+year - 1)]) {
+      _ret = _loop(y);
+      if (_ret) return _ret.v;
+    }
+    return null;
+  }, [data, year]);
+  var browsing = !q.trim() && !playing && fest === "";
+  var climbData = useClimbing();
+  var climbers = React.useMemo(() => {
+    if (!data || !climbData) return [];
+    var by = new Map(data.artists.map(a => [a.k, a]));
+    return Object.entries(climbData.acts).filter(([k]) => by.has(k)).map(([k, act]) => ({
+      a: by.get(k),
+      act
+    }));
+  }, [data, climbData]);
   var items = React.useMemo(() => {
     var out = [];
     var cur = null;
+    if (browsing && lead) out.push({
+      t: "f",
+      key: "f:lead",
+      lead
+    });
+    if (browsing && climbers.length) out.push({
+      t: "c",
+      key: "c:climb",
+      climbers
+    });
     for (var a of list) {
       var L = _artLetter(a);
       if (L !== cur) {
@@ -155,7 +302,7 @@ function ArtistsDirectoryScreen({
       });
     }
     return out;
-  }, [list]);
+  }, [list, browsing, lead, climbers]);
   var back = () => {
     if (window._popNav) window._popNav();else setState(s => ({
       ...s,
@@ -170,7 +317,7 @@ function ArtistsDirectoryScreen({
     i,
     f
   })).sort((x, y) => (y.f.year || 0) - (x.f.year || 0) || x.f.name.localeCompare(y.f.name));
-  return React.createElement(Screen, null, React.createElement(_HistHeader, {
+  return React.createElement(ScreenFrame, null, React.createElement(_HistHeader, {
     title: "Artists",
     sub: fest === "" ? "Across every festival" : "At one festival",
     onBack: back
@@ -238,10 +385,21 @@ function ArtistsDirectoryScreen({
     key: f.id,
     value: String(i)
   }, f.name))))), data && React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "space-between",
+      minHeight: 44
+    }
+  }, React.createElement("div", {
     className: "duo-data-s duo-ink3",
     "data-artists-count": true,
     "aria-live": "polite"
-  }, list.length.toLocaleString("en-US"), " ", list.length === 1 ? "artist" : "artists")), res.status !== "ready" ? React.createElement(_HistStatus, {
+  }, list.length.toLocaleString("en-US"), " ", list.length === 1 ? "artist" : "artists"), React.createElement(PhotoCreditLink, {
+    style: {
+      padding: 0
+    }
+  }))), res.status !== "ready" ? React.createElement(_HistStatus, {
     res: res,
     retry: retry,
     what: "artists"
@@ -267,8 +425,11 @@ function ArtistsDirectoryScreen({
 }
 var _ART_EST = {
   h: 40,
-  r: 72
+  r: 72,
+  f: 400,
+  c: 400
 };
+var _CLIMB_SHOWN = 3;
 function _ArtistsWindow({
   items,
   fests,
@@ -282,6 +443,7 @@ function _ArtistsWindow({
     top: 0,
     h: 800
   });
+  var [allClimb, setAllClimb] = React.useState(false);
   var offsets = React.useMemo(() => {
     var o = new Float64Array(items.length + 1);
     for (var i = 0; i < items.length; i++) o[i + 1] = o[i] + (heights.current.get(items[i].key) ?? _ART_EST[items[i].t]);
@@ -399,6 +561,69 @@ function _ArtistsWindow({
       left: 0,
       right: 0
     };
+    if (it.t === "f") return React.createElement("section", {
+      key: it.key,
+      "data-dir-item": it.key,
+      "data-dir-index": i,
+      "data-artists-lead": true,
+      "aria-labelledby": "art-lead-h",
+      style: {
+        ...pos,
+        padding: "8px 36px 16px 20px",
+        boxSizing: "border-box"
+      }
+    }, React.createElement("h2", {
+      id: "art-lead-h",
+      className: "duo-title",
+      style: {
+        margin: "0 0 10px",
+        fontSize: 22
+      }
+    }, "Most booked in ", it.lead.year), React.createElement("div", {
+      className: "vx-mosaic"
+    }, it.lead.top.map(({
+      a,
+      n
+    }, k) => React.createElement(VxFaceTile, {
+      key: a.k,
+      big: k === 0,
+      name: a.n,
+      sub: `${n} lineups`,
+      onClick: () => onOpen(a)
+    }))));
+    if (it.t === "c") return React.createElement("section", {
+      key: it.key,
+      "data-dir-item": it.key,
+      "data-dir-index": i,
+      "data-artists-climbing": true,
+      "aria-labelledby": "art-climb-h",
+      style: {
+        ...pos,
+        padding: "8px 36px 8px 20px",
+        boxSizing: "border-box"
+      }
+    }, React.createElement("h2", {
+      id: "art-climb-h",
+      className: "duo-title",
+      style: {
+        margin: 0,
+        fontSize: 22
+      }
+    }, "Climbing now"), React.createElement("p", {
+      className: "climb-note"
+    }, "Newer artists getting later sets. A pattern, not a prediction."), (allClimb ? it.climbers : it.climbers.slice(0, _CLIMB_SHOWN)).map(({
+      a,
+      act
+    }) => React.createElement(ClimbingRow, {
+      key: a.k,
+      act: act,
+      onOpen: () => onOpen(a)
+    })), it.climbers.length > _CLIMB_SHOWN && React.createElement("button", {
+      className: "climb-more",
+      "data-climbing-more": true,
+      "aria-expanded": allClimb,
+      onClick: () => setAllClimb(v => !v)
+    }, allClimb ? "Show fewer" : `Show all ${it.climbers.length}`));
     if (it.t === "h") return React.createElement("h2", {
       key: it.key,
       "data-dir-item": it.key,
@@ -577,7 +802,7 @@ function _ArtistBillingsSheet({
   }, y), a.b.filter(b => ((b[1] || "").slice(0, 4) || String(fests[b[0]].year || "")) === y).slice().reverse().map((b, i) => {
     var f = fests[b[0]];
     var can = b[7] && f.id === activeId || !b[7];
-    var when = [b[1] ? _artDay(b[1], true) + (b[8] ? ` and ${_artDay(b[8], true)}` : "") : "Date to be announced", b[3] && typeof fmt12 === "function" ? fmt12(b[3]) : b[3]].filter(Boolean).join(" · ");
+    var when = [_artWhen(f.id, b[1], b[8]), b[3] && typeof fmt12 === "function" ? fmt12(b[3]) : b[3]].filter(Boolean).join(" · ");
     var where = [b[2], b[4]].filter(Boolean).join(" · ");
     var body = React.createElement("span", {
       style: {
@@ -656,18 +881,6 @@ function _ArtistBillingsSheet({
 var _crYear = (x, fests) => (x[2] || "").slice(0, 4) || String(fests[x[1]].year || "");
 var _crTime = t => t && typeof fmt12 === "function" ? fmt12(t) : t;
 var _crWhen = x => x[4] ? _crTime(x[4]) : x[15] ? `on a bill from ${_crTime(x[15])}` : x[15] === 0 ? "published times differ" : "time TBA";
-function _crPublished(ymd) {
-  try {
-    return new Date(`${ymd}T12:00:00Z`).toLocaleDateString("en-US", {
-      timeZone: "UTC",
-      month: "short",
-      day: "numeric",
-      year: "numeric"
-    });
-  } catch {
-    return ymd;
-  }
-}
 var _crIsPartnerRole = x => x[7] === "b2b" || x[7] === "cobilled";
 function useArtistCareer(festivalId, artistId, name) {
   var [res] = _useArtSlice(_ART_CAREER_URL);
@@ -698,7 +911,7 @@ function _careerModel(c, fests, today) {
     var mine = bs.filter(x => fests[x[1]].brand === br);
     var ys = [...new Set(mine.map(year))].sort(),
       moves = [];
-    var _loop = function (i) {
+    var _loop2 = function (i) {
       var from = mine.filter(x => year(x) === ys[i - 1]).slice(-1)[0],
         to = mine.find(x => year(x) === ys[i]);
       var timed = !!(from[4] && to[4]);
@@ -709,7 +922,7 @@ function _careerModel(c, fests, today) {
       });
     };
     for (var i = 1; i < ys.length; i++) {
-      _loop(i);
+      _loop2(i);
     }
     return {
       br,
@@ -722,13 +935,6 @@ function _careerModel(c, fests, today) {
   facts.push({
     ids: [bs[0][0]],
     text: `First on a lineup in our records: ${fests[bs[0][1]].name}`
-  });
-  if (years.length > 1) facts.push({
-    ids: bs.map(x => x[0]),
-    text: years.map(y => {
-      var n = new Set(bs.filter(x => year(x) === y).map(x => x[1])).size;
-      return `${y}: ${n} festival${n === 1 ? "" : "s"}`;
-    }).join(" → ")
   });
   var closed = new Map();
   for (var _x of bs) if (_x[8] === true && _x[3]) {
@@ -814,7 +1020,7 @@ function _CareerNode({
     strokeWidth: "2"
   }));
 }
-var _crAxisLabel = (y, i, n) => n > 10 && i % 2 === 1 && i !== n - 1 ? "" : n > 6 ? `’${y.slice(2)}` : y;
+var _crAxisLabel = (y, i, n) => n > 10 && i % 2 === 1 && i !== n - 1 ? "" : n > 4 ? `’${y.slice(2)}` : y;
 function _crSpan(years) {
   var a = +years[0],
     z = +years[years.length - 1];
@@ -832,6 +1038,9 @@ function _CareerLadder({
     cols = `repeat(${n}, minmax(0, 1fr))`;
   var side = n <= 8;
   var [showMoves, setShowMoves] = React.useState(false);
+  var [showAll, setShowAll] = React.useState(false);
+  var long = m.ladder.length > 8;
+  var lead = new Set(long ? m.ladder.map((r, i) => [r, i, r.cells.flat().length]).sort((p, q) => q[2] - p[2] || p[1] - q[1]).slice(0, 6).map(p => p[0]) : m.ladder);
   var moveCount = m.ladder.reduce((t, r) => t + r.moves.length, 0);
   var cellsOf = row => axis.map(y => {
     var i = m.years.indexOf(y);
@@ -894,7 +1103,10 @@ function _CareerLadder({
   }, _crAxisLabel(y, i, n))))), m.ladder.map(row => React.createElement("div", {
     key: row.br,
     "data-ladder-row": row.br,
-    className: "cr-row"
+    className: "cr-row",
+    style: {
+      display: showAll || lead.has(row) ? undefined : "none"
+    }
   }, React.createElement("div", {
     className: "cr-name"
   }, row.label), track(row), row.moves.map(mv => React.createElement("div", {
@@ -905,7 +1117,12 @@ function _CareerLadder({
     style: {
       display: showMoves ? "block" : "none"
     }
-  }, mv.text)))), n > 1 && React.createElement("div", {
+  }, mv.text)))), long && React.createElement("button", {
+    "data-career-all": true,
+    "aria-expanded": showAll,
+    onClick: () => setShowAll(v => !v),
+    className: "cr-toggle"
+  }, showAll ? "Show fewer festivals" : `Show all ${m.ladder.length} festivals`), n > 1 && React.createElement("div", {
     "aria-hidden": "true",
     className: "cr-row cr-bars-row"
   }, React.createElement("div", {
@@ -1023,6 +1240,27 @@ function _CareerYear({
     d: "M9 6 L15 12 L9 18"
   })), y, " · ", rows.length, " ", rows.length === 1 ? "billing" : "billings"), open && rows.slice().reverse().map(row));
 }
+function _CareerFacts({
+  facts
+}) {
+  var [all, setAll] = React.useState(false);
+  var closing = f => f.text.startsWith("Closed ");
+  var list = [...facts.filter(f => !closing(f)), ...facts.filter(closing).reverse()];
+  var shown = all || list.length <= 5 ? list : list.slice(0, 4);
+  return React.createElement("div", {
+    className: "cr-facts"
+  }, shown.map(f => React.createElement("p", {
+    key: f.text,
+    "data-claim": "fact",
+    "data-billings": f.ids.join(" "),
+    className: "cr-fact"
+  }, f.text)), list.length > 5 && React.createElement("button", {
+    "data-career-facts-toggle": true,
+    "aria-expanded": all,
+    onClick: () => setAll(v => !v),
+    className: "cr-toggle"
+  }, all ? "Show fewer" : `Show all ${list.length} highlights`));
+}
 function ArtistCareer({
   part,
   festivalId,
@@ -1032,6 +1270,7 @@ function ArtistCareer({
 }) {
   var career = useArtistCareer(festivalId, artistId, name);
   var [sheet, setSheet] = React.useState(null);
+  var climbs = useClimbing();
   if (!career) return null;
   var {
     c,
@@ -1076,7 +1315,20 @@ function ArtistCareer({
       style: {
         padding: "4px 0 6px"
       }
-    }, "Career in our records"), c.b.length === 1 ? React.createElement("div", {
+    }, "Career in our records"), climbs && climbs.acts[career.key] && React.createElement("div", {
+      "data-artist-climbing": true,
+      className: "climb-card"
+    }, React.createElement("span", {
+      className: "duo-body",
+      style: {
+        display: "block",
+        fontWeight: 600
+      }
+    }, "Climbing now"), React.createElement(_ClimbLines, {
+      act: climbs.acts[career.key]
+    }), React.createElement("p", {
+      className: "climb-note"
+    }, "Their sets have been getting later. A pattern, not a prediction.")), c.b.length === 1 ? React.createElement("div", {
       "data-career-single": true,
       style: {
         display: "flex",
@@ -1093,21 +1345,16 @@ function ArtistCareer({
     }, m.facts[0].text)) : React.createElement(React.Fragment, null, React.createElement(_CareerLadder, {
       m: m,
       fests: fests
-    }), React.createElement("div", {
-      className: "cr-facts"
-    }, m.facts.map(f => React.createElement("p", {
-      key: f.text,
-      "data-claim": "fact",
-      "data-billings": f.ids.join(" "),
-      className: "cr-fact"
-    }, f.text)))));
+    }), React.createElement(_CareerFacts, {
+      facts: m.facts
+    })));
   }
   var row = (x, i) => {
     var f = fests[x[1]],
       live = x[13];
     var can = live && f.id === festivalId && live !== artistId || !live;
-    var when = x[2] ? _artDay(x[2], true) + (x[14] ? ` and ${_artDay(x[14], true)}` : "") : "Date to be announced";
-    var line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && `as published ${_crPublished(x[11])}`].filter(Boolean).join(" · ");
+    var when = _artWhen(f.id, x[2], x[14]);
+    var line = [when, x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
     var with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
     var body = React.createElement("span", {
       style: {
@@ -1182,10 +1429,41 @@ function ArtistCareer({
       style: st
     }, body);
   };
+  var card = (x, i) => {
+    var f = fests[x[1]],
+      live = x[13];
+    var can = live && f.id === festivalId && live !== artistId || !live;
+    var line = [_artWhen(f.id, x[2], x[14]), x[3] || "stage TBA", _crWhen(x), x[6], x[11] && "as published"].filter(Boolean).join(" · ");
+    var with_ = _crIsPartnerRole(x) && x[10].length ? `${x[7] === "b2b" ? "B2B with" : "With"} ${x[10].map(nameOf).join(", ")}` : null;
+    var body = React.createElement(React.Fragment, null, React.createElement(_HistPhoto, {
+      series: f.id.replace(/-\d{4}$/, ""),
+      year: f.year
+    }), React.createElement("span", {
+      className: "vx-text"
+    }, React.createElement("b", null, f.name), React.createElement("span", {
+      "data-claim": "billing",
+      "data-billings": x[0]
+    }, line), with_ && React.createElement("span", {
+      "data-claim": "partners",
+      "data-billings": x[0]
+    }, with_)));
+    return can ? React.createElement("button", {
+      type: "button",
+      key: i,
+      className: "vx-tile",
+      "data-career-billing": x[0],
+      onClick: () => _artOpenBilling(f, live, setState)
+    }, body) : React.createElement("div", {
+      key: i,
+      className: "vx-tile",
+      "data-career-billing": x[0]
+    }, body);
+  };
+  var upcoming = m && c.b.length > 1 ? m.upcoming : [];
   var yearsDesc = [...new Set(c.b.map(x => _crYear(x, fests)))].sort().reverse();
   return React.createElement("div", {
     "data-artist-career-detail": true
-  }, m && m.upcoming.length > 0 && c.b.length > 1 && React.createElement("section", {
+  }, upcoming.length > 0 && React.createElement("section", {
     "data-career-upcoming": true,
     style: {
       marginBottom: 18
@@ -1195,7 +1473,12 @@ function ArtistCareer({
     style: {
       padding: "4px 0 2px"
     }
-  }, "Coming up"), m.upcoming.map(row)), React.createElement("section", {
+  }, "Coming up"), React.createElement("div", {
+    className: "vx-next",
+    role: "group",
+    "aria-label": "Coming up",
+    tabIndex: 0
+  }, upcoming.map(card))), React.createElement("section", {
     "data-career-years": true,
     style: {
       marginBottom: 18
@@ -1210,7 +1493,7 @@ function ArtistCareer({
     y: y,
     rows: c.b.filter(x => _crYear(x, fests) === y),
     row: row,
-    startOpen: i === 0
+    startOpen: i === 0 && !upcoming.length
   }))), m && m.partners.length > 0 && React.createElement("section", {
     "data-career-partners": true,
     style: {
