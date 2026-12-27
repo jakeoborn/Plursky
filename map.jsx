@@ -2312,6 +2312,7 @@ function MapScreen({ state, setState }) {
         };
       }).filter(Boolean);
   }, [crewSnap, myPresId]);
+  const openCrewChat = (f) => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y, stageId: f.stageId, ts: f.ts });
 
   // Cluster crew by stage; surface the biggest gathering (>=2) as a nudge.
   // Serendipity layer that complements the active rally — "5 of your crew
@@ -2334,6 +2335,8 @@ function MapScreen({ state, setState }) {
     }
     return best;
   }, [crewFriends]);
+  const clusterSig = crewCluster ? `${crewCluster.stage.id}:${crewCluster.members.length}` : null;
+  const crewBanner = !!(rallyStage || meetMode || (crewCluster && clusterSig !== clusterDismissed));
 
   // Persist shareState whenever it changes (or clear it when nulled).
   React.useEffect(() => {
@@ -2521,7 +2524,8 @@ function MapScreen({ state, setState }) {
         {/* ── Top-right icon column — GPS toggle + Layers menu. Glass
             background so it reads over any map style. */}
         <div style={{
-          position: "absolute", top: 12, right: 10, zIndex: 4,
+          // A crew banner lies over the top of the map: the buttons wait below it.
+          position: "absolute", top: crewBanner ? "calc(64px + env(safe-area-inset-top, 0px))" : 12, right: 10, zIndex: 4,
           display: "flex", flexDirection: "column", alignItems: "flex-end", gap: 6,
         }}>
           {/* The locate button (L7). Off, it says what it does — "Show me on
@@ -2876,10 +2880,11 @@ function MapScreen({ state, setState }) {
                       const unread = unreadCount(f.id);
                       return (
                         <button key={f.id} onClick={() => setChatFriend(f)} aria-label={`Chat with ${f.name}`} style={{
-                          position: "relative", flexShrink: 0, width: 22, height: 22,
-                          borderRadius: 22, background: f.avatarTone, border: "1.5px solid var(--ink)",
-                          padding: 0, cursor: "pointer",
+                          position: "relative", flexShrink: 0, width: 36, height: 36,
+                          borderRadius: 36, background: f.avatarTone, border: "1.5px solid var(--ink)",
+                          padding: 0, cursor: "pointer", color: "rgb(var(--shade-rgb))", font: "650 14px/1 var(--f-ui)",
                         }}>
+                          {(f.name || "?")[0].toUpperCase()}
                           {unread > 0 && <span style={{
                             position: "absolute", top: -3, right: -3,
                             width: 8, height: 8, borderRadius: 8,
@@ -2889,14 +2894,12 @@ function MapScreen({ state, setState }) {
                       );
                     })}
                     {crewFriends.map(f => (
-                      <button key={f.id} onClick={() => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y })} aria-label={`Chat with ${f.name}`} style={{
-                        flexShrink: 0, width: 22, height: 22, borderRadius: 22,
+                      <button key={f.id} onClick={() => openCrewChat(f)} aria-label={`Chat with ${f.name}`} style={{
+                        flexShrink: 0, width: 36, height: 36, borderRadius: 36,
                         background: `${f.color}44`, border: `1.5px solid ${f.color}`,
-                        padding: 0, cursor: "pointer", position: "relative",
+                        padding: 0, cursor: "pointer", color: "var(--ink)", font: "650 14px/1 var(--f-ui)",
                       }}>
-                        <span style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                          <span style={{ width: 6, height: 6, borderRadius: 6, background: f.color, animation: "pulse 1.6s infinite" }}/>
-                        </span>
+                        {(f.name || "?")[0].toUpperCase()}
                       </button>
                     ))}
                   </div>
@@ -3093,10 +3096,10 @@ function MapScreen({ state, setState }) {
                         const age = minsAgo == null ? "" : minsAgo < 1 ? " · now" : ` · ${minsAgo}m`;
                         return (
                           <button key={f.id}
-                            onClick={() => setChatFriend({ id: f.id, presId: f.id, dm: f.dm, name: f.name, avatarTone: f.color, x: f.x, y: f.y })}
+                            onClick={() => openCrewChat(f)}
                             style={{
                               flexShrink: 0, display: "flex", alignItems: "center", gap: 5,
-                              padding: "3px 8px 3px 5px", borderRadius: 999,
+                              minHeight: 36, padding: "3px 10px 3px 8px", borderRadius: 999,
                               background: `${f.color}22`, border: `1px solid ${f.color}`,
                               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 0.4, fontWeight: 600,
                               color: "var(--ink)", cursor: "pointer",
@@ -3239,11 +3242,11 @@ function MapScreen({ state, setState }) {
               setMeetMode(true);
               setMeet({ x: rallyStage.x, y: rallyStage.y, label: incomingRally.label, stageId: rallyStage.id, isRally: true });
               setIncomingRally(null);
-            }} className="mono" style={{
+            }} className="mono hit" style={{
               background: "var(--ink)", color: "var(--on-ink-accent)", border: "none", borderRadius: 999,
               padding: "6px 13px", cursor: "pointer", fontSize: 9, letterSpacing: 1.2, fontWeight: 800, flexShrink: 0,
             }}>HEAD OVER</button>
-            <button onClick={() => { dismissedRallyRef.current.add(incomingRally.rallyId); setIncomingRally(null); }} aria-label="Dismiss" style={{
+            <button onClick={() => { dismissedRallyRef.current.add(incomingRally.rallyId); setIncomingRally(null); }} aria-label="Dismiss" className="hit" style={{
               background: "rgba(var(--shade-rgb),0.2)", color: "var(--on-signal)", border: "none", borderRadius: 999,
               width: 26, height: 26, cursor: "pointer", fontSize: 12, flexShrink: 0,
             }}>✕</button>
@@ -3253,7 +3256,7 @@ function MapScreen({ state, setState }) {
         {/* "Crew gathered here" — serendipity nudge when >=2 crew share a stage */}
         {(() => {
           if (!crewCluster || meetMode || rallyStage) return null;
-          const sig = `${crewCluster.stage.id}:${crewCluster.members.length}`;
+          const sig = clusterSig;
           if (sig === clusterDismissed) return null;
           const headOver = () => {
             setMeetMode(true);
@@ -3284,7 +3287,7 @@ function MapScreen({ state, setState }) {
                   {crewCluster.members.length} of your crew at {crewCluster.stage.name}
                 </span>
               </span>
-              <button onClick={headOver} className="mono" style={{
+              <button onClick={headOver} className="mono hit" style={{
                 background: "var(--ink)", color: "var(--on-ink-accent)", border: "none", borderRadius: 999,
                 padding: "6px 13px", cursor: "pointer", fontSize: 9, letterSpacing: 1.2, fontWeight: 800, flexShrink: 0,
               }}>HEAD OVER</button>
@@ -3430,6 +3433,9 @@ function MapScreen({ state, setState }) {
             setMeetMode(true);
             setMeetGroup([chatFriend.id]);
             const f = friends.find(fr => fr.id === chatFriend.id);
+            // A crewmate shares a stage, not a spot: meet them there.
+            const at = !f && chatFriend.stageId ? STAGES.find(st => st.id === chatFriend.stageId) : null;
+            if (at) setMeet({ x: at.x, y: at.y, label: at.name, stageId: at.id });
             if (f) setMeet({ x: (avatar.x + f.x) / 2, y: (avatar.y + f.y) / 2, label: `Meet ${f.name}` });
             setChatFriend(null);
           }}
@@ -7751,9 +7757,10 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
     if (scrollerRef.current) scrollerRef.current.scrollTop = scrollerRef.current.scrollHeight;
   }, [thread, typing]);
 
-  const friendStage = STAGES.find(s => s.id === (friendStatus(friend.id)?.stage));
-  const status = friendStatus(friend.id);
-  const statusAge = status ? Math.round((Date.now() - status.ts) / 60000) : null;
+  // A crewmate's stage comes with their share, a demo friend's from their status.
+  const status = friend.stageId ? { stage: friend.stageId, ts: friend.ts } : friendStatus(friend.id);
+  const friendStage = STAGES.find(s => s.id === status?.stage);
+  const statusAge = status?.ts ? Math.round((Date.now() - status.ts) / 60000) : 0;
 
   const send = async (text) => {
     const trimmed = text.trim();
@@ -7792,9 +7799,11 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
   const sendNativeSMS = async () => {
     const text = `(via Plursky) at ${avatarStage ? STAGES.find(s => s.id === avatarStage)?.name : FESTIVAL_CONFIG.shortName || FESTIVAL_CONFIG.name} — meet up?`;
     if (navigator.share) {
-      try { await navigator.share({ text, title: `to ${friend.name}` }); return; } catch {}
+      try { await navigator.share({ text, title: `to ${friend.name}` }); return; }
+      catch (e) { if (e?.name === "AbortError") return; }
     }
-    try { await navigator.clipboard.writeText(text); } catch {}
+    try { await navigator.clipboard.writeText(text); window.plurskyToast?.("Message copied. Paste it into a text."); }
+    catch { window.plurskyToast?.("Couldn't copy the message.", { error: true }); }
   };
 
   const fmtTime = (ts) => {
@@ -7819,7 +7828,7 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
         }}>
           <div style={{
             width: 42, height: 42, borderRadius: 42, background: friend.avatarTone,
-            color: "var(--paper)", display: "flex", alignItems: "center", justifyContent: "center",
+            color: "rgb(var(--shade-rgb))", display: "flex", alignItems: "center", justifyContent: "center",
             fontFamily: "Instrument Serif, serif", fontSize: 20, position: "relative", flexShrink: 0,
           }}>
             {friend.name[0]}
@@ -7835,24 +7844,21 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
             <div className="serif" style={{ fontSize: 22, lineHeight: 1 }}>{friend.name}</div>
             <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 3, textTransform: "uppercase", display: "flex", alignItems: "center", gap: 6 }}>
               {friendStage
-                ? `${friendStage.name} · ${statusAge}m AGO`
-                : "STATUS UNKNOWN"}
-              {isRealDM && (
-                <span style={{ color: "var(--success)", letterSpacing: 1 }}>● LIVE</span>
-              )}
+                ? `${friendStage.name} · ${statusAge < 1 ? "just now" : `${statusAge}m ago`}`
+                : "Stage not shared"}
             </div>
           </div>
-          <button onClick={onSwitchToMeet} title="Meet here" style={{
+          <button onClick={onSwitchToMeet} title="Meet here" className="hit" style={{
             background: "transparent", border: "1px solid var(--line-2)", color: "var(--ink)",
             borderRadius: 999, padding: "7px 10px", cursor: "pointer",
             fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
           }}>📍 MEET</button>
-          <button onClick={sendNativeSMS} title="Open in Messages" style={{
+          <button onClick={sendNativeSMS} title="Share where you are" className="hit" style={{
             background: "transparent", border: "1px solid var(--line-2)", color: "var(--ink)",
             borderRadius: 999, padding: "7px 10px", cursor: "pointer",
             fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
           }}>SMS</button>
-          <button onClick={onClose} aria-label="Close" style={{
+          <button onClick={onClose} aria-label="Close" className="hit" style={{
             background: "transparent", border: "none", cursor: "pointer",
             color: "var(--muted)", padding: 4, fontSize: 22, lineHeight: 1,
           }}>×</button>
@@ -7947,7 +7953,8 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
         }}>
           {(() => {
             const myStage = avatarStage ? STAGES.find(s => s.id === avatarStage) : null;
-            const friendStage = friend?.stage ? STAGES.find(s => s.id === friend.stage) : null;
+            const at = friend?.stage || friend?.stageId;
+            const friendStage = at ? STAGES.find(s => s.id === at) : null;
             const nextSavedSet = saved && saved.length ? findNextSavedSet(saved) : null;
             const smart = buildSmartReplies({ myStage, friendStage, nextSavedSet });
             const all = [...smart, ...QUICK_REPLIES];
@@ -7983,12 +7990,12 @@ function MessageDrawer({ friend, myPresId, avatarStage, saved = [], onClose, onS
             style={{
               flex: 1, padding: "10px 14px", borderRadius: 999,
               background: "var(--paper-2)", border: "1px solid var(--line)",
-              fontFamily: "Geist, sans-serif", fontSize: 14,
+              fontFamily: "Geist, sans-serif", fontSize: 16, minWidth: 0,
               color: "var(--ink)", outline: "none",
             }}
           />
           <button onClick={() => send(draft)} disabled={!draft.trim()} aria-label="Send message" style={{
-            width: 38, height: 38, borderRadius: 38,
+            width: 44, height: 44, borderRadius: 44, flexShrink: 0,
             background: draft.trim() ? "var(--ember)" : "var(--line-2)",
             color: "var(--ink)", border: "none",
             cursor: draft.trim() ? "pointer" : "default",
