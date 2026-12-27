@@ -58,6 +58,7 @@
   {"id": "8f766fff0a", "commit": "8f766fff0a", "what": "clips tagged to the wrong headliner", "guards": ["test:replay-photo-albums"]},
   {"id": "b35151b22f", "commit": "b35151b22f", "what": "every festival's picture was saved as my-edc-2026.png", "guards": ["lint:plursky/no-festival-literal"]},
   {"id": "b35151b22fb", "commit": "b35151b22f", "what": "muted text too faint in every theme", "guards": ["test:test-appearance", "test:test-memories-a11y"]},
+  {"id": "music-empty-picks", "commit": "this change", "what": "Music showed a heading with nothing under it for a festival whose lineup has no tiers, and search called its first names in the alphabet the big names", "guards": ["test:test-photo-pages"]},
   {"id": "241ef3cbe9", "commit": "241ef3cbe9", "what": "Weekend 2 crashed the lineup: hooks inside a loop", "guards": ["lint:react-hooks/rules-of-hooks"]},
   {"id": "b7c3d91ceb", "commit": "b7c3d91ceb", "what": "one festival's memories shown under another", "guards": ["test:test-festival-migration"]},
   {"id": "dee72549f2", "commit": "dee72549f2", "what": "Shazam never matched a saved clip", "guards": [], "why": "Apple's matcher runs only on a device"},
@@ -264,7 +265,6 @@
   {"id": "back-origin", "commit": "this change", "what": "an artist opened from Music or the Map went back to Today", "guards": ["test:test-past-breakages"]},
   {"id": "silent-switch", "commit": "this change", "what": "the map's Reminders and Compass switches did nothing without saying why", "guards": ["test:test-past-breakages"]},
   {"id": "share-closed", "commit": "this change", "what": "closing the share sheet on four recap cards saved a file anyway, and a download gave no sign", "guards": ["test:test-past-breakages"]},
-  {"id": "live-card-ink", "commit": "this change", "what": "words on the Go live card were nearly invisible", "guards": ["test:test-past-breakages"]},
-  {"id": "music-empty-picks", "commit": "this change", "what": "Music showed a heading with nothing under it for a festival whose lineup has no tiers, and search called its first names in the alphabet the big names", "guards": ["test:test-photo-pages"]}
+  {"id": "live-card-ink", "commit": "this change", "what": "words on the Go live card were nearly invisible", "guards": ["test:test-past-breakages"]}
  ]
 }
