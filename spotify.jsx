@@ -5969,12 +5969,16 @@ function _NightMap({ moments, onPinTap }) {
       {/* 38px tall before v341, under the 44 floor. A pin leads and the action is
           in words: as a bare row with a small arrow, people missed it. */}
       <button onClick={() => setOpen(o => !o)} aria-expanded={open} className="duo-card" style={{
-        display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10,
-        width: "100%", minHeight: 48, padding: "0 16px",
+        display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "2px 10px",
+        width: "100%", minHeight: 48, padding: "6px 16px",
         border: "none", color: "var(--ink)", cursor: "pointer",
       }}>
-        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--acc-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
-        <span className="duo-body-s" style={{ flex: 1, minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15, fontWeight: 600 }}>Where this night happened</span>
+        {/* The width is in em so large text sends "Show map" to its own line
+            instead of squeezing these words until they break. */}
+        <span className="duo-body-s" style={{ flex: "1 1 9em", minWidth: 0, overflowWrap: "anywhere", textAlign: "left", fontSize: 15, fontWeight: 600 }}>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--acc-ink)" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" style={{ verticalAlign: "-4px", marginRight: 10 }}><path d="M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>
+          Where this night happened
+        </span>
         <span className="duo-body-s" style={{ flexShrink: 0, color: "var(--acc-ink)", fontWeight: 650 }}>{open ? "Hide" : "Show map"}</span>
       </button>
       {open && <div style={{ marginTop: 8 }}><MemoriesMapTab moments={moments} onPinTap={onPinTap} /></div>}

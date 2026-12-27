@@ -9157,13 +9157,24 @@ function _NightMap({
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      gap: 10,
+      flexWrap: "wrap",
+      gap: "2px 10px",
       width: "100%",
       minHeight: 48,
-      padding: "0 16px",
+      padding: "6px 16px",
       border: "none",
       color: "var(--ink)",
       cursor: "pointer"
+    }
+  }, React.createElement("span", {
+    className: "duo-body-s",
+    style: {
+      flex: "1 1 9em",
+      minWidth: 0,
+      overflowWrap: "anywhere",
+      textAlign: "left",
+      fontSize: 15,
+      fontWeight: 600
     }
   }, React.createElement("svg", {
     "aria-hidden": "true",
@@ -9176,7 +9187,8 @@ function _NightMap({
     strokeLinecap: "round",
     strokeLinejoin: "round",
     style: {
-      flexShrink: 0
+      verticalAlign: "-4px",
+      marginRight: 10
     }
   }, React.createElement("path", {
     d: "M12 21 C8 16.5 5.5 13.2 5.5 9.8 A6.5 6.5 0 0 1 18.5 9.8 C18.5 13.2 16 16.5 12 21 Z"
@@ -9184,17 +9196,7 @@ function _NightMap({
     cx: "12",
     cy: "9.8",
     r: "2.3"
-  })), React.createElement("span", {
-    className: "duo-body-s",
-    style: {
-      flex: 1,
-      minWidth: 0,
-      overflowWrap: "anywhere",
-      textAlign: "left",
-      fontSize: 15,
-      fontWeight: 600
-    }
-  }, "Where this night happened"), React.createElement("span", {
+  })), "Where this night happened"), React.createElement("span", {
     className: "duo-body-s",
     style: {
       flexShrink: 0,
