@@ -27,7 +27,7 @@ import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
 import { loadDayAfter, assertDayAfter, selectDayAfter, dayAfterSection, DAY_AFTER_CSS } from './lib/day-after.mjs';
 import { appStoreHref, festivalCt, appBannerMeta } from './lib/app-store-link.mjs';
-import { pastPageIds } from './lib/past-pages.mjs';
+import { pastPageIds, SHORT_NAMES } from './lib/past-pages.mjs';
 import { nightClosers, notAct, headsNear } from './historical/night-closers.mjs';
 import { loadGallery, galleryFor, seriesOf } from './lib/festival-gallery.mjs';
 
@@ -1182,6 +1182,9 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const year = (cfg.name.match(/\b(20\d{2})$/) || [])[1];
   const titleDates = dates ? String(cfg.dates || '').replace(year ? new RegExp(`,? ${year}$`) : /$^/, '') : '';
   const sections = promised.join(', ').replace(/, ([^,]*)$/, ' &amp; $1');
+  // "Djakarta Warehouse Project (DWP) 2026": the short name people type, once.
+  const short = SHORT_NAMES[id.replace(/-20\d{2}$/, '')];
+  const titleName = esc(short && year ? cfg.name.replace(year, `(${short}) ${year}`) : cfg.name);
   const titleTail = hasTimes ? sections
     : names.length ? `${sections}: ${billedN(cfg, names.length)}${titleDates ? `, ${esc(titleDates)}` : ''}`
       : titleDates ? `${mapHtml ? 'Dates &amp; Map' : 'Dates'}: ${esc(titleDates)}`
@@ -1331,18 +1334,18 @@ ${mainHtml}`;
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>${esc(cfg.name)} — ${titleTail} · Plursky</title>
+<title>${titleName} — ${titleTail} · Plursky</title>
 <meta name="description" content="${esc(desc)}">
 ${indexable ? '' : '<meta name="robots" content="noindex">\n'}<link rel="canonical" href="${url}">
 ${appBannerMeta(festivalCt(id))}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Plursky">
-<meta property="og:title" content="${esc(cfg.name)} — ${titleTail}">
+<meta property="og:title" content="${titleName} — ${titleTail}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:image" content="${ORIGIN}/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${esc(cfg.name)} — ${titleTail}">
+<meta name="twitter:title" content="${titleName} — ${titleTail}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${ORIGIN}/og-card.png">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
