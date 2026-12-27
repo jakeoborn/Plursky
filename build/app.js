@@ -905,7 +905,7 @@ function SearchModal({
     label: name,
     q: name.toLowerCase()
   }))];
-  var faces = React.useMemo(() => _onbHeadliners(6, a => !!getPermanentArtistImage(a.name)), []);
+  var faces = useBigNames(6) || [];
   return React.createElement("div", {
     "data-search": true,
     style: {
@@ -1122,7 +1122,7 @@ function SearchModal({
   }, faces.slice(0, faces.length - faces.length % 3).map(a => React.createElement(VxFaceTile, {
     key: a.id,
     name: a.name,
-    sub: a.genre,
+    sub: bigNameGenre(a),
     onClick: () => {
       onSelectArtist(a.id);
       onClose();

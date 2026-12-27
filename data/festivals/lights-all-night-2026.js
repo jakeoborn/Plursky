@@ -97,7 +97,7 @@
     mk("lan-tiesto", "Tiësto", 1),
     mk("lan-william-black", "William Black", 1),
     mk("lan-ydg", "YDG", 2),
-    mk("lan-yousuke-yuk1matsu", "YØU$UKE YUK1MAT$U", 2),
+    mk("lan-yousuke-yuk1matsu", "¥ØU$UK€ ¥UK1MAT$U", 2),
     // Local support (poster’s locals rows), tier 1 (the opener tier).
     mk("lan-cjfnctn", "CJFNCTN", 1, 1),
     mk("lan-digital-dre", "DIGITAL DRE", 1, 1),

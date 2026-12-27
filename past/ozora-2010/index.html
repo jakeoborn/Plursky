@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,91 +232,91 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">O.Z.O.R.A. Festival 2010 lineup</h2>
-    <p class="note">79 acts, A to Z.</p>
+    <p class="note">79 acts, A to Z. The stage beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li>Absolum</li>
-      <li><a href="/artists/ace-ventura/">Ace Ventura</a><span class="also">Also here 2011–2014, 2016, 2018, 2019, 2022, 2024–2026</span></li>
-      <li>AddSimeon<span class="also">Also here 2011</span></li>
-      <li>Aes Dana<span class="also">Also here 2011, 2018, 2025</span></li>
-      <li>Alpha</li>
-      <li>Ancient Core<span class="also">Also here 2011</span></li>
-      <li>Andromeda</li>
-      <li>Antidote<span class="also">Also here 2011</span></li>
-      <li>Asura<span class="also">Also here 2011, 2018, 2025</span></li>
-      <li>Atriohm<span class="also">Also here 2012, 2015, 2022</span></li>
-      <li>Blue Planet Corporation<span class="also">Also here 2025, 2026</span></li>
-      <li><a href="/artists/burn-in-noise/">Burn in Noise</a><span class="also">Also here 2012, 2015, 2016, 2019, 2022, 2025</span></li>
-      <li>California Sunshine</li>
-      <li>Carbon Based Lifeforms<span class="also">Also here 2011, 2013</span></li>
-      <li>Cell<span class="also">Also here 2011, 2018</span></li>
-      <li>ChillinBerlin</li>
-      <li>Christof</li>
-      <li>Circular<span class="also">Also here 2011</span></li>
-      <li>Cosmo Circle<span class="also">Also here 2011</span></li>
-      <li>Dark Side<span class="also">Also here 2011</span></li>
-      <li>Dave Arc-i<span class="also">Also here 2011</span></li>
-      <li>Dick Trevor<span class="also">Also here 2012–2014, 2018</span></li>
-      <li>Dickster<span class="also">Also here 2015, 2016, 2022–2025</span></li>
-      <li><a href="/artists/dimitri/">Dimitri</a><span class="also">Also here 2011</span></li>
-      <li><a href="/artists/doc/">Doc</a><span class="also">Also here 2012, 2018</span></li>
-      <li>Driss<span class="also">Also here 2011</span></li>
-      <li>Edoardo<span class="also">Also here 2011, 2012</span></li>
-      <li>Etnica dj set</li>
-      <li>Fearsome Engine<span class="also">Also here 2011</span></li>
-      <li>Giuseppe<span class="also">Also here 2012, 2013, 2016, 2018, 2024</span></li>
+      <li>Absolum<span class="on">Main Stage</span></li>
+      <li><a href="/artists/ace-ventura/">Ace Ventura</a><span class="on">Main Stage</span><span class="also">Also here 2011–2014, 2016, 2018, 2019, 2022, 2024–2026</span></li>
+      <li>AddSimeon<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Aes Dana<span class="on">Chill Stage</span><span class="also">Also here 2011, 2018, 2025</span></li>
+      <li>Alpha<span class="on">Main Stage</span></li>
+      <li>Ancient Core<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Andromeda<span class="on">Main Stage</span></li>
+      <li>Antidote<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Asura<span class="on">Chill Stage</span><span class="also">Also here 2011, 2018, 2025</span></li>
+      <li>Atriohm<span class="on">Main Stage</span><span class="also">Also here 2012, 2015, 2022</span></li>
+      <li>Blue Planet Corporation<span class="on">Main Stage; Chill Stage</span><span class="also">Also here 2025, 2026</span></li>
+      <li><a href="/artists/burn-in-noise/">Burn in Noise</a><span class="on">Main Stage</span><span class="also">Also here 2012, 2015, 2016, 2019, 2022, 2025</span></li>
+      <li>California Sunshine<span class="on">Main Stage</span></li>
+      <li>Carbon Based Lifeforms<span class="on">Chill Stage</span><span class="also">Also here 2011, 2013</span></li>
+      <li>Cell<span class="on">Chill Stage</span><span class="also">Also here 2011, 2018</span></li>
+      <li>ChillinBerlin<span class="on">Chill Stage</span></li>
+      <li>Christof<span class="on">Main Stage</span></li>
+      <li>Circular<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Cosmo Circle<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Dark Side<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Dave Arc-i<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Dick Trevor<span class="on">Main Stage</span><span class="also">Also here 2012–2014, 2018</span></li>
+      <li>Dickster<span class="on">Main Stage</span><span class="also">Also here 2015, 2016, 2022–2025</span></li>
+      <li><a href="/artists/dimitri/">Dimitri</a><span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li><a href="/artists/doc/">Doc</a><span class="on">Main Stage</span><span class="also">Also here 2012, 2018</span></li>
+      <li>Driss<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Edoardo<span class="on">Main Stage</span><span class="also">Also here 2011, 2012</span></li>
+      <li>Etnica dj set<span class="on">Main Stage</span></li>
+      <li>Fearsome Engine<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Giuseppe<span class="on">Main Stage</span><span class="also">Also here 2012, 2013, 2016, 2018, 2024</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 49 acts</summary>
     <ul class="acts">
-      <li>Gorgo<span class="also">Also here 2011, 2014–2016</span></li>
-      <li>Green Nuns of Revolution</li>
-      <li>H.U.V.A. Network<span class="also">Also here 2011</span></li>
-      <li>Iaindub<span class="also">Also here 2011</span></li>
-      <li>Irgum Burgum</li>
-      <li>Jirzij</li>
-      <li>Kraak<span class="also">Also here 2011</span></li>
-      <li>Krama<span class="also">Also here 2011</span></li>
-      <li>Kristian</li>
-      <li>L’Elf</li>
-      <li>Laughing Buddha dj set</li>
-      <li><a href="/artists/liquid-soul/">Liquid Soul</a><span class="also">Also here 2019, 2025</span></li>
-      <li>Logic Bomb<span class="also">Also here 2011, 2016</span></li>
-      <li>Lucas<span class="also">Also here 2011, 2013, 2016</span></li>
-      <li>Man With No Name<span class="also">Also here 2011, 2018, 2022, 2024, 2025</span></li>
-      <li>Mr. Peculiar</li>
-      <li>Nanda<span class="also">Also here 2011</span></li>
-      <li>Oleg<span class="also">Also here 2011</span></li>
-      <li>Orestis<span class="also">Also here 2011, 2018</span></li>
-      <li>Ott<span class="also">Also here 2011, 2015, 2016, 2024</span></li>
-      <li><a href="/artists/penta/">Penta</a><span class="also">Also here 2011, 2015, 2018</span></li>
-      <li>Peter Didjital<span class="also">Also here 2011, 2013</span></li>
-      <li>Pleiadians<span class="also">Also here 2011</span></li>
-      <li>Prometheus<span class="also">Also here 2011, 2015, 2016, 2024, 2025</span></li>
-      <li>Protoculture<span class="also">Also here 2011</span></li>
-      <li>Psykovsky<span class="also">Also here 2012</span></li>
-      <li>Ragen</li>
-      <li>S&gt;Range</li>
-      <li>Sensient<span class="also">Also here 2011–2013, 2023</span></li>
-      <li>Sensifeel<span class="also">Also here 2011</span></li>
-      <li>Sensifeel dj set</li>
-      <li>Shane Gobi<span class="also">Also here 2011, 2016</span></li>
-      <li><a href="/artists/shpongle/">Shpongle</a><span class="also">Also here 2013, 2016, 2022, 2025</span></li>
-      <li>Slater<span class="also">Also here 2011, 2012</span></li>
-      <li>Solar Fields<span class="also">Also here 2011, 2013</span></li>
-      <li>Soul Surfer<span class="also">Also here 2011</span></li>
-      <li>SubConciousmind</li>
-      <li>Sun Control Species<span class="also">Also here 2012</span></li>
-      <li>Swarup<span class="also">Also here 2012</span></li>
-      <li>Transwave<span class="also">Also here 2011</span></li>
-      <li>Tripswitch<span class="also">Also here 2011–2014</span></li>
-      <li><a href="/artists/tristan/">Tristan</a><span class="also">Also here 2011–2014, 2016, 2018, 2022–2026</span></li>
-      <li>Tsubi<span class="also">Also here 2011, 2014–2016, 2022, 2024, 2026</span></li>
-      <li>U-Recken<span class="also">Also here 2011</span></li>
-      <li>Union Jack<span class="also">Also here 2011</span></li>
-      <li>Vibrasphere</li>
-      <li>Wizzy Noise</li>
-      <li>Xenomorph<span class="also">Also here 2023</span></li>
-      <li>Younger Brother<span class="also">Also here 2016, 2025</span></li>
+      <li>Gorgo<span class="on">Main Stage</span><span class="also">Also here 2011, 2014–2016</span></li>
+      <li>Green Nuns of Revolution<span class="on">Main Stage</span></li>
+      <li>H.U.V.A. Network<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Iaindub<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Irgum Burgum<span class="on">Main Stage</span></li>
+      <li>Jirzij<span class="on">Main Stage</span></li>
+      <li>Kraak<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Krama<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Kristian<span class="on">Main Stage</span></li>
+      <li>L’Elf<span class="on">Main Stage</span></li>
+      <li>Laughing Buddha dj set<span class="on">Main Stage</span></li>
+      <li><a href="/artists/liquid-soul/">Liquid Soul</a><span class="on">Main Stage</span><span class="also">Also here 2019, 2025</span></li>
+      <li>Logic Bomb<span class="on">Main Stage</span><span class="also">Also here 2011, 2016</span></li>
+      <li>Lucas<span class="on">Main Stage</span><span class="also">Also here 2011, 2013, 2016</span></li>
+      <li>Man With No Name<span class="on">Main Stage</span><span class="also">Also here 2011, 2018, 2022, 2024, 2025</span></li>
+      <li>Mr. Peculiar<span class="on">Main Stage</span></li>
+      <li>Nanda<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>Oleg<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Orestis<span class="on">Main Stage</span><span class="also">Also here 2011, 2018</span></li>
+      <li>Ott<span class="on">Chill Stage</span><span class="also">Also here 2011, 2015, 2016, 2024</span></li>
+      <li><a href="/artists/penta/">Penta</a><span class="on">Main Stage</span><span class="also">Also here 2011, 2015, 2018</span></li>
+      <li>Peter Didjital<span class="on">Main Stage</span><span class="also">Also here 2011, 2013</span></li>
+      <li>Pleiadians<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Prometheus<span class="on">Main Stage</span><span class="also">Also here 2011, 2015, 2016, 2024, 2025</span></li>
+      <li>Protoculture<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Psykovsky<span class="on">Main Stage</span><span class="also">Also here 2012</span></li>
+      <li>Ragen<span class="on">Main Stage</span></li>
+      <li>S&gt;Range<span class="on">Main Stage</span></li>
+      <li>Sensient<span class="on">Main Stage</span><span class="also">Also here 2011–2013, 2023</span></li>
+      <li>Sensifeel<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Sensifeel dj set<span class="on">Main Stage</span></li>
+      <li>Shane Gobi<span class="on">Main Stage</span><span class="also">Also here 2011, 2016</span></li>
+      <li><a href="/artists/shpongle/">Shpongle</a><span class="on">Main Stage</span><span class="also">Also here 2013, 2016, 2022, 2025</span></li>
+      <li>Slater<span class="on">Main Stage</span><span class="also">Also here 2011, 2012</span></li>
+      <li>Solar Fields<span class="on">Main Stage; Chill Stage</span><span class="also">Also here 2011, 2013</span></li>
+      <li>Soul Surfer<span class="on">Chill Stage</span><span class="also">Also here 2011</span></li>
+      <li>SubConciousmind<span class="on">Main Stage</span></li>
+      <li>Sun Control Species<span class="on">Main Stage</span><span class="also">Also here 2012</span></li>
+      <li>Swarup<span class="on">Main Stage</span><span class="also">Also here 2012</span></li>
+      <li>Transwave<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Tripswitch<span class="on">Chill Stage</span><span class="also">Also here 2011–2014</span></li>
+      <li><a href="/artists/tristan/">Tristan</a><span class="on">Main Stage</span><span class="also">Also here 2011–2014, 2016, 2018, 2022–2026</span></li>
+      <li>Tsubi<span class="on">Main Stage</span><span class="also">Also here 2011, 2014–2016, 2022, 2024, 2026</span></li>
+      <li>U-Recken<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Union Jack<span class="on">Main Stage</span><span class="also">Also here 2011</span></li>
+      <li>Vibrasphere<span class="on">Main Stage; Chill Stage</span></li>
+      <li>Wizzy Noise<span class="on">Main Stage</span></li>
+      <li>Xenomorph<span class="on">Main Stage</span><span class="also">Also here 2023</span></li>
+      <li>Younger Brother<span class="on">Main Stage</span><span class="also">Also here 2016, 2025</span></li>
     </ul>
     </details>
   </section>

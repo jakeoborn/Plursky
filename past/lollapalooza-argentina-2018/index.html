@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,69 +232,69 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Lollapalooza Argentina 2018 lineup</h2>
-    <p class="note">57 acts, A to Z.</p>
+    <p class="note">57 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li><a href="/artists/1915/">1915</a><span class="also">Also here 2019, 2023</span></li>
-      <li><a href="/artists/alison-wonderland/">ALISON WONDERLAND</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/anderson-paak/">ANDERSON.PAAK</a></li>
-      <li><a href="/artists/bambi/">BAMBI</a><span class="also">Also here 2019</span></li>
-      <li>BARCO</li>
-      <li>BATALLA DE GALLOS</li>
-      <li><a href="/artists/camila-cabello/">CAMILA CABELLO</a></li>
-      <li><a href="/artists/chance-the-rapper/">CHANCE THE RAPPER</a></li>
-      <li>CLUB Z</li>
-      <li>DAMAS GRATIS</li>
-      <li>DANTE SPINETTA</li>
-      <li><a href="/artists/deorro/">DEORRO</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/dj-snake/">DJ SNAKE</a><span class="also">Also here 2015</span></li>
-      <li><a href="/artists/dj-who/">DJ WHO</a></li>
-      <li><a href="/artists/dvbbs/">DVBBS</a></li>
-      <li>EL JARDÍN DE ORDOÑEZ</li>
-      <li>HALPE</li>
-      <li><a href="/artists/hardwell/">HARDWELL</a></li>
-      <li><a href="/artists/imagine-dragons/">IMAGINE DRAGONS</a><span class="also">Also here 2014</span></li>
-      <li>INDIOS</li>
-      <li>JAKOB OGAWA</li>
-      <li><a href="/artists/jesse-baez/">JESSE BAEZ</a></li>
-      <li><a href="/artists/kaleo/">KALEO</a></li>
-      <li><a href="/artists/khalid/">KHALID</a></li>
-      <li><a href="/artists/lana-del-rey/">LANA DEL REY</a></li>
-      <li>LAS PELOTAS</li>
-      <li><a href="/artists/liam-gallagher/">LIAM GALLAGHER</a></li>
-      <li>LOS MEJORES SE ACABARON</li>
-      <li><a href="/artists/louis-the-child/">LOUIS THE CHILD</a></li>
-      <li>LUCA BOCCI<span class="also">Also here 2024</span></li>
+      <li><a href="/artists/1915/">1915</a><span class="on">Friday, MAIN STAGE 2</span><span class="also">Also here 2019, 2023</span></li>
+      <li><a href="/artists/alison-wonderland/">ALISON WONDERLAND</a><span class="on">Friday, PERRY´S</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/anderson-paak/">ANDERSON.PAAK</a><span class="on">Friday, MAIN STAGE 1</span></li>
+      <li><a href="/artists/bambi/">BAMBI</a><span class="on">Saturday, MAIN STAGE 1</span><span class="also">Also here 2019</span></li>
+      <li>BARCO<span class="on">Saturday, MAIN STAGE 2</span></li>
+      <li>BATALLA DE GALLOS<span class="on">Friday, PERRY´S; Saturday, PERRY´S</span></li>
+      <li><a href="/artists/camila-cabello/">CAMILA CABELLO</a><span class="on">Friday, ALTERNATIVE</span></li>
+      <li><a href="/artists/chance-the-rapper/">CHANCE THE RAPPER</a><span class="on">Friday, MAIN STAGE 1</span></li>
+      <li>CLUB Z<span class="on">Friday, MAIN STAGE 1</span></li>
+      <li>DAMAS GRATIS<span class="on">Saturday, MAIN STAGE 2</span></li>
+      <li>DANTE SPINETTA<span class="on">Friday, MAIN STAGE 1</span></li>
+      <li><a href="/artists/deorro/">DEORRO</a><span class="on">Saturday, PERRY´S</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/dj-snake/">DJ SNAKE</a><span class="on">Saturday, MAIN STAGE 2</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/dj-who/">DJ WHO</a><span class="on">Friday, PERRY´S</span></li>
+      <li><a href="/artists/dvbbs/">DVBBS</a><span class="on">Friday, PERRY´S</span></li>
+      <li>EL JARDÍN DE ORDOÑEZ<span class="on">Friday, ALTERNATIVE</span></li>
+      <li>HALPE<span class="on">Saturday, PERRY´S</span></li>
+      <li><a href="/artists/hardwell/">HARDWELL</a><span class="on">Friday, MAIN STAGE 2</span></li>
+      <li><a href="/artists/imagine-dragons/">IMAGINE DRAGONS</a><span class="on">Friday, MAIN STAGE 2</span><span class="also">Also here 2014</span></li>
+      <li>INDIOS<span class="on">Friday, MAIN STAGE 2</span></li>
+      <li>JAKOB OGAWA<span class="on">Friday, MAIN STAGE 1</span></li>
+      <li><a href="/artists/jesse-baez/">JESSE BAEZ</a><span class="on">Saturday, ALTERNATIVE</span></li>
+      <li><a href="/artists/kaleo/">KALEO</a><span class="on">Saturday, MAIN STAGE 2</span></li>
+      <li><a href="/artists/khalid/">KHALID</a><span class="on">Saturday, MAIN STAGE 2</span></li>
+      <li><a href="/artists/lana-del-rey/">LANA DEL REY</a><span class="on">Saturday, MAIN STAGE 2</span></li>
+      <li>LAS PELOTAS<span class="on">Friday, MAIN STAGE 2</span></li>
+      <li><a href="/artists/liam-gallagher/">LIAM GALLAGHER</a><span class="on">Saturday, MAIN STAGE 1</span></li>
+      <li>LOS MEJORES SE ACABARON<span class="on">Saturday, MAIN STAGE 2</span></li>
+      <li><a href="/artists/louis-the-child/">LOUIS THE CHILD</a><span class="on">Saturday, PERRY´S</span></li>
+      <li>LUCA BOCCI<span class="on">Saturday, ALTERNATIVE</span><span class="also">Also here 2024</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 27 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/mac-demarco/">MAC DEMARCO</a></li>
-      <li><a href="/artists/mac-miller/">MAC MILLER</a></li>
-      <li><a href="/artists/marilina-bertoldi/">MARILINA BERTOLDI</a><span class="also">Also here 2023</span></li>
-      <li>METRO LIVE<span class="also">Also here 2019</span></li>
-      <li><a href="/artists/metronomy/">METRONOMY</a></li>
-      <li>MI AMIGO INVENCIBLE</li>
-      <li><a href="/artists/militantes-del-climax/">MILITANTES DEL CLÍMAX</a><span class="also">Also here 2026</span></li>
-      <li>MIRANDA!<span class="also">Also here 2024</span></li>
-      <li>MITÚ</li>
-      <li>NENE ALMÍBAR</li>
-      <li><a href="/artists/nghtmre/">NGHTMRE</a></li>
-      <li><a href="/artists/oh-wonder/">OH WONDER</a></li>
-      <li><a href="/artists/oriana/">ORIANA</a></li>
-      <li><a href="/artists/red-hot-chili-peppers/">RED HOT CHILI PEPPERS</a><span class="also">Also here 2014</span></li>
-      <li><a href="/artists/royal-blood/">ROYAL BLOOD</a></li>
-      <li>SATÉLITE 23</li>
-      <li><a href="/artists/shiba-san/">SHIBA SAN</a></li>
-      <li><a href="/artists/spoon/">SPOON</a></li>
-      <li><a href="/artists/tash-sultana/">TASH SULTANA</a></li>
-      <li><a href="/artists/the-killers/">THE KILLERS</a></li>
-      <li><a href="/artists/the-neighbourhood/">THE NEIGHBOURHOOD</a></li>
-      <li>VALDES</li>
-      <li><a href="/artists/what-so-not/">WHAT SO NOT</a></li>
-      <li>WHETAN</li>
-      <li><a href="/artists/wiz-khalifa/">WIZ KHALIFA</a></li>
-      <li><a href="/artists/yellow-claw/">YELLOW CLAW</a></li>
-      <li><a href="/artists/zara-larsson/">ZARA LARSSON</a></li>
+      <li><a href="/artists/mac-demarco/">MAC DEMARCO</a><span class="on">Saturday, ALTERNATIVE</span></li>
+      <li><a href="/artists/mac-miller/">MAC MILLER</a><span class="on">Saturday, ALTERNATIVE</span></li>
+      <li><a href="/artists/marilina-bertoldi/">MARILINA BERTOLDI</a><span class="on">Saturday, MAIN STAGE 1</span><span class="also">Also here 2023</span></li>
+      <li>METRO LIVE<span class="on">Saturday, PERRY´S</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/metronomy/">METRONOMY</a><span class="on">Saturday, MAIN STAGE 1</span></li>
+      <li>MI AMIGO INVENCIBLE<span class="on">Friday, ALTERNATIVE</span></li>
+      <li><a href="/artists/militantes-del-climax/">MILITANTES DEL CLÍMAX</a><span class="on">Friday, ALTERNATIVE</span><span class="also">Also here 2026</span></li>
+      <li>MIRANDA!<span class="on">Friday, MAIN STAGE 2</span><span class="also">Also here 2024</span></li>
+      <li>MITÚ<span class="on">Friday, PERRY´S</span></li>
+      <li>NENE ALMÍBAR<span class="on">Saturday, ALTERNATIVE</span></li>
+      <li><a href="/artists/nghtmre/">NGHTMRE</a><span class="on">Saturday, PERRY´S</span></li>
+      <li><a href="/artists/oh-wonder/">OH WONDER</a><span class="on">Friday, ALTERNATIVE</span></li>
+      <li><a href="/artists/oriana/">ORIANA</a><span class="on">Saturday, PERRY´S</span></li>
+      <li><a href="/artists/red-hot-chili-peppers/">RED HOT CHILI PEPPERS</a><span class="on">Friday, MAIN STAGE 1</span><span class="also">Also here 2014</span></li>
+      <li><a href="/artists/royal-blood/">ROYAL BLOOD</a><span class="on">Friday, MAIN STAGE 2</span></li>
+      <li>SATÉLITE 23<span class="on">Friday, PERRY´S</span></li>
+      <li><a href="/artists/shiba-san/">SHIBA SAN</a><span class="on">Friday, PERRY´S</span></li>
+      <li><a href="/artists/spoon/">SPOON</a><span class="on">Friday, ALTERNATIVE</span></li>
+      <li><a href="/artists/tash-sultana/">TASH SULTANA</a><span class="on">Saturday, ALTERNATIVE</span></li>
+      <li><a href="/artists/the-killers/">THE KILLERS</a><span class="on">Saturday, MAIN STAGE 1</span></li>
+      <li><a href="/artists/the-neighbourhood/">THE NEIGHBOURHOOD</a><span class="on">Saturday, MAIN STAGE 1</span></li>
+      <li>VALDES<span class="on">Friday, PERRY´S</span></li>
+      <li><a href="/artists/what-so-not/">WHAT SO NOT</a><span class="on">Friday, PERRY´S</span></li>
+      <li>WHETAN<span class="on">Saturday, PERRY´S</span></li>
+      <li><a href="/artists/wiz-khalifa/">WIZ KHALIFA</a><span class="on">Saturday, ALTERNATIVE</span></li>
+      <li><a href="/artists/yellow-claw/">YELLOW CLAW</a><span class="on">Saturday, PERRY´S</span></li>
+      <li><a href="/artists/zara-larsson/">ZARA LARSSON</a><span class="on">Friday, ALTERNATIVE</span></li>
     </ul>
     </details>
   </section>

@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,36 +232,36 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Djakarta Warehouse Project 2013 lineup</h2>
-    <p class="note">28 acts, A to Z.</p>
+    <p class="note">28 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li>Aay &amp; Joyo</li>
-      <li>Adith – Rummy</li>
-      <li><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2018, 2023</span></li>
-      <li><a href="/artists/angger-dimas/">Angger Dimas</a><span class="also">Also here 2012</span></li>
-      <li>Anton &amp; Hogi Wirjono</li>
-      <li><a href="/artists/arty/">Arty</a></li>
-      <li>Bone</li>
-      <li>Breakboat</li>
-      <li>Creme De La Creme<span class="also">Also here 2014</span></li>
-      <li>D.U.A</li>
-      <li><a href="/artists/david-guetta/">David Guetta</a><span class="also">Also here 2023</span></li>
-      <li>Dhunno</li>
-      <li><a href="/artists/dipha-barus/">Dipha Barus</a><span class="also">Also here 2015, 2016, 2018, 2022–2025</span></li>
-      <li><a href="/artists/flight-facilities/">Flight Facilities</a></li>
-      <li>Justeen &amp; Sliqq</li>
-      <li>Leamitre</li>
-      <li><a href="/artists/madeon/">Madeon</a></li>
-      <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="also">Also here 2019</span></li>
-      <li>Mjolnir</li>
-      <li>Riri Mestica</li>
-      <li>Schuldtz &amp; Eve</li>
-      <li><a href="/artists/seth-troxler/">Seth Troxler</a></li>
-      <li><a href="/artists/showtek/">Showtek</a><span class="also">Also here 2014, 2018</span></li>
-      <li>Smile Commanders</li>
-      <li><a href="/artists/solomun/">Solomun</a></li>
-      <li><a href="/artists/w-and-w/">W&amp;W</a><span class="also">Also here 2016, 2024</span></li>
-      <li><a href="/artists/yasmin/">Yasmin</a></li>
-      <li><a href="/artists/zedd/">Zedd</a><span class="also">Also here 2016, 2019, 2022, 2024</span></li>
+      <li>Aay &amp; Joyo<span class="on">Friday, Garudha Ice Land</span></li>
+      <li>Adith – Rummy<span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/alesso/">Alesso</a><span class="on">Friday, Garudha Ice Land</span><span class="also">Also here 2018, 2023</span></li>
+      <li><a href="/artists/angger-dimas/">Angger Dimas</a><span class="on">Friday, Garudha Ice Land</span><span class="also">Also here 2012</span></li>
+      <li>Anton &amp; Hogi Wirjono<span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/arty/">Arty</a><span class="on">Friday, Cosmic Station</span></li>
+      <li>Bone<span class="on">Friday, Garudha Ice Land</span></li>
+      <li>Breakboat<span class="on">Friday, Neon Jungle</span></li>
+      <li>Creme De La Creme<span class="on">Friday, Garudha Ice Land</span><span class="also">Also here 2014</span></li>
+      <li>D.U.A<span class="on">Friday, Cosmic Station</span></li>
+      <li><a href="/artists/david-guetta/">David Guetta</a><span class="on">Friday, Garudha Ice Land</span><span class="also">Also here 2023</span></li>
+      <li>Dhunno<span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/dipha-barus/">Dipha Barus</a><span class="on">Friday, Cosmic Station</span><span class="also">Also here 2015, 2016, 2018, 2022–2025</span></li>
+      <li><a href="/artists/flight-facilities/">Flight Facilities</a><span class="on">Friday, Neon Jungle</span></li>
+      <li>Justeen &amp; Sliqq<span class="on">Friday, Cosmic Station</span></li>
+      <li>Leamitre<span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/madeon/">Madeon</a><span class="on">Friday, Cosmic Station</span></li>
+      <li><a href="/artists/martin-solveig/">Martin Solveig</a><span class="on">Friday, Garudha Ice Land</span><span class="also">Also here 2019</span></li>
+      <li>Mjolnir<span class="on">Friday, Cosmic Station</span></li>
+      <li>Riri Mestica<span class="on">Friday, Cosmic Station</span></li>
+      <li>Schuldtz &amp; Eve<span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/seth-troxler/">Seth Troxler</a><span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/showtek/">Showtek</a><span class="on">Friday, Cosmic Station</span><span class="also">Also here 2014, 2018</span></li>
+      <li>Smile Commanders<span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/solomun/">Solomun</a><span class="on">Friday, Neon Jungle</span></li>
+      <li><a href="/artists/w-and-w/">W&amp;W</a><span class="on">Friday, Cosmic Station</span><span class="also">Also here 2016, 2024</span></li>
+      <li><a href="/artists/yasmin/">Yasmin</a><span class="on">Friday, Garudha Ice Land</span></li>
+      <li><a href="/artists/zedd/">Zedd</a><span class="on">Friday, Garudha Ice Land</span><span class="also">Also here 2016, 2019, 2022, 2024</span></li>
     </ul>
   </section>
   <section aria-labelledby="regs-h">

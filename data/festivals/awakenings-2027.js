@@ -2,11 +2,10 @@
 // AWAKENINGS FESTIVAL 2027 — Hilvarenbeek, Netherlands
 // Fri Jul 9 – Sun Jul 11, 2027
 // ═══════════════════════════════════════════════════════════════════════
-// LINEUP ONLY, GATED (available: false). Was a gated preview in data.jsx.
-// The billings are official; stages, set times, hours, a 2027 map, sun times
-// and a site GPS point are NOT published here and none are invented below.
-// Switching it on in the app is a flip: its own PR, on Jake's word (AGENTS.md
-// "Festival flips").
+// LINEUP ONLY, OPEN (available + scheduleTBA; Jake 2026-12-26 said yes to
+// showing the 2027 festivals in the app, lineup only).
+// The billings are official; stages, set times, hours, a 2027 map and sun
+// times are NOT published here and none are invented below.
 //
 // ── SOURCE ──
 // The organizer's 2027 event page, read 2026-12-23: "Friday July 09 2027 -
@@ -25,7 +24,8 @@
 // the first day 00:00 local, endMs the morning after the last day 06:00 local:
 // calendar bounds, NOT published hours. Dates as the gated preview had them
 // (read 2026-11-11) and as the page above prints them.
-// NO GPS: no published site point yet; add one with its source before a flip.
+// VENUE: awakenings.com/en/customer-support, read 2026-12-27: "Awakenings Festival 2027 ... at Hilvarenbeek", campsite "at the Beekse Bergen".
+// GPS is that venue's row in data/historical/scan-calendar/venues.tsv.
 // NO WEATHER: api.weather.gov covers the US only.
 (function () {
   "use strict";
@@ -69,7 +69,7 @@
   const CONFIG = {
     id: "awakenings-2027",
     lineupSource: { url: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", observedAt: "2026-12-23", official: true },
-    officialEvent: { website: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", observedAt: "2026-11-11" },
+    officialEvent: { website: "https://www.awakenings.com/en/events/2027/07/awakenings-festival-2027/399344/", tickets: "https://shop.awakenings.com/en/awakenings-festival-2027", observedAt: "2026-11-11" },
     name: "Awakenings Festival 2027",
     shortName: "Awakenings",
     brand: "Awakenings",
@@ -90,7 +90,10 @@
       2: { y: 2027, m: 6, d: 10, name: "Saturday", short: "SAT", midnightUtc: Date.UTC(2027, 6, 10, -OFF, 0, 0) },
       3: { y: 2027, m: 6, d: 11, name: "Sunday", short: "SUN", midnightUtc: Date.UTC(2027, 6, 11, -OFF, 0, 0) },
     },
-    venue: { name: "Hilvarenbeek", address: "Hilvarenbeek, Netherlands" },
+    // The venue's point, NOT a stage or map position. The app reads it for
+    // on-site checks and the map's centre.
+    gps: { lat: 51.519444, lng: 5.109444, onSiteRadiusMi: 1.5 },
+    venue: { name: "Beekse Bergen", address: "Beekse Bergen 1, Hilvarenbeek, Netherlands" },
     weatherEndpoint: null,
     mainStageId: null,
     mapMode: "real",
@@ -101,7 +104,7 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["awakenings-2027"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    // Gated: the lineup feeds the /f/ page and artist pages; the app picker waits for a flip PR.
-    registry: { available: false, accent: "#e5e7eb", emoji: "🌘", region: "Europe" },
+    // Open as lineup-only: available + scheduleTBA, no set times.
+    registry: { available: true, scheduleTBA: true, accent: "#e5e7eb", emoji: "🌘", region: "Europe" },
   };
 })();

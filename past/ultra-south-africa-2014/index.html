@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,51 +232,51 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">Ultra South Africa 2014 lineup</h2>
-    <p class="note">39 acts, A to Z.</p>
+    <p class="note">39 acts, A to Z. The day and stage beside an act are as the lineup printed them.</p>
     <ul class="acts">
-      <li>2lani the warrior</li>
-      <li><a href="/artists/afrojack/">Afrojack</a><span class="also">Also here 2016, 2018, 2020, 2024, 2026</span></li>
-      <li><a href="/artists/alesso/">Alesso</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/black-coffee/">Black Coffee</a><span class="also">Also here 2015–2020</span></li>
-      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a></li>
-      <li><a href="/artists/claude-von-stroke/">Claude Von Stroke</a></li>
-      <li>Crazy White Boy<span class="also">Also here 2017, 2018</span></li>
-      <li>Cuebar</li>
-      <li>DJ Franky</li>
-      <li>Elrico Marx</li>
-      <li>Essential Groove</li>
-      <li>FeU<span class="also">Also here 2018</span></li>
-      <li><a href="/artists/goldfish/">Goldfish</a><span class="also">Also here 2015, 2016, 2023</span></li>
-      <li>Haezer</li>
-      <li>Harael Salkow<span class="also">Also here 2015</span></li>
-      <li>Household Funk<span class="also">Also here 2015–2017</span></li>
-      <li>Kid Fonque<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/krewella/">Krewella</a></li>
-      <li>Kyle Worde<span class="also">Also here 2015, 2018</span></li>
-      <li>Mark Stent VS Royal K</li>
-      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="also">Also here 2015, 2017, 2019, 2025</span></li>
-      <li>Mi Casa</li>
-      <li>Nick Essential<span class="also">Also here 2015</span></li>
-      <li><a href="/artists/nicky-romero/">Nicky Romero</a></li>
-      <li>Nilesh VS Kyle Cassim</li>
-      <li>pat la funk VS mike delicious</li>
-      <li>Phat Jack<span class="also">Also here 2015</span></li>
-      <li>Pimp Squad<span class="also">Also here 2015</span></li>
-      <li>Ricardo Da Costa<span class="also">Also here 2015, 2017, 2018</span></li>
-      <li>Rocca &amp; Martini<span class="also">Also here 2015</span></li>
+      <li>2lani the warrior<span class="on">Saturday, Soul Candi Stage</span></li>
+      <li><a href="/artists/afrojack/">Afrojack</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2016, 2018, 2020, 2024, 2026</span></li>
+      <li><a href="/artists/alesso/">Alesso</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/black-coffee/">Black Coffee</a><span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2015–2020</span></li>
+      <li><a href="/artists/blasterjaxx/">Blasterjaxx</a><span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/claude-von-stroke/">Claude Von Stroke</a><span class="on">Saturday, Soul Candi Stage</span></li>
+      <li>Crazy White Boy<span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2017, 2018</span></li>
+      <li>Cuebar<span class="on">Saturday, Soul Candi Stage</span></li>
+      <li>DJ Franky<span class="on">Saturday, Soul Candi Stage</span></li>
+      <li>Elrico Marx<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Essential Groove<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>FeU<span class="on">Saturday, Main Stage</span><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/goldfish/">Goldfish</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2015, 2016, 2023</span></li>
+      <li>Haezer<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Harael Salkow<span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2015</span></li>
+      <li>Household Funk<span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2015–2017</span></li>
+      <li>Kid Fonque<span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/krewella/">Krewella</a><span class="on">Saturday, Main Stage</span></li>
+      <li>Kyle Worde<span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2015, 2018</span></li>
+      <li>Mark Stent VS Royal K<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li><a href="/artists/martin-garrix/">Martin Garrix</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2015, 2017, 2019, 2025</span></li>
+      <li>Mi Casa<span class="on">Saturday, Soul Candi Stage</span></li>
+      <li>Nick Essential<span class="on">Saturday, Nicci Beach Stage</span><span class="also">Also here 2015</span></li>
+      <li><a href="/artists/nicky-romero/">Nicky Romero</a><span class="on">Saturday, Main Stage</span></li>
+      <li>Nilesh VS Kyle Cassim<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>pat la funk VS mike delicious<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Phat Jack<span class="on">Saturday, Soul Candi Stage</span><span class="also">Also here 2015</span></li>
+      <li>Pimp Squad<span class="on">Saturday, Nicci Beach Stage</span><span class="also">Also here 2015</span></li>
+      <li>Ricardo Da Costa<span class="on">Saturday, Nicci Beach Stage</span><span class="also">Also here 2015, 2017, 2018</span></li>
+      <li>Rocca &amp; Martini<span class="on">Saturday, Nicci Beach Stage</span><span class="also">Also here 2015</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 9 acts</summary>
     <ul class="acts">
-      <li>Roger Goode<span class="also">Also here 2015, 2016, 2019, 2020, 2024</span></li>
-      <li>Ryan Dent VS Lady Lea</li>
-      <li>Tashy</li>
-      <li><a href="/artists/tiesto/">Tiësto</a><span class="also">Also here 2016</span></li>
-      <li>Tommy D VS Pretty Filthy</li>
-      <li>Tony Cha Cha</li>
-      <li>Vimo VS Roger Dlux</li>
-      <li>Vinny da Vinci</li>
-      <li><a href="/artists/w-and-w/">W &amp; W</a><span class="also">Also here 2024</span></li>
+      <li>Roger Goode<span class="on">Saturday, Main Stage</span><span class="also">Also here 2015, 2016, 2019, 2020, 2024</span></li>
+      <li>Ryan Dent VS Lady Lea<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Tashy<span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/tiesto/">Tiësto</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2016</span></li>
+      <li>Tommy D VS Pretty Filthy<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Tony Cha Cha<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Vimo VS Roger Dlux<span class="on">Saturday, Nicci Beach Stage</span></li>
+      <li>Vinny da Vinci<span class="on">Saturday, Main Stage</span></li>
+      <li><a href="/artists/w-and-w/">W &amp; W</a><span class="on">Saturday, Main Stage</span><span class="also">Also here 2024</span></li>
     </ul>
     </details>
   </section>

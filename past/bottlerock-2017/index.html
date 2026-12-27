@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,97 +232,97 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">BottleRock Napa Valley 2017 lineup</h2>
-    <p class="note">85 acts, A to Z.</p>
+    <p class="note">85 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li>888</li>
-      <li><a href="/artists/a-r-i-z-o-n-a/">A R I Z O N A</a></li>
-      <li>Alec Lee</li>
-      <li><a href="/artists/alunageorge/">AlunaGeorge</a></li>
-      <li>Andra Day</li>
-      <li>Ani DiFranco</li>
-      <li><a href="/artists/bad-suns/">Bad Suns</a></li>
-      <li><a href="/artists/band-of-horses/">Band of Horses</a></li>
-      <li><a href="/artists/barns-courtney/">Barns Courtney</a></li>
-      <li>Baskery</li>
-      <li><a href="/artists/ben-harper-and-the-innocent-criminals/">Ben Harper &amp; The Innocent Criminals</a></li>
-      <li><a href="/artists/bishop-briggs/">Bishop Briggs</a><span class="also">Also here 2019</span></li>
-      <li><a href="/artists/bob-moses/">Bob Moses</a></li>
-      <li><a href="/artists/catfish-and-the-bottlemen/">Catfish and the Bottlemen</a></li>
-      <li><a href="/artists/charles-bradley-and-his-extraordinaires/">Charles Bradley &amp; His Extraordinaires</a></li>
-      <li><a href="/artists/chris-shiflett/">Chris Shiflett</a><span class="also">Also here 2024</span></li>
-      <li><a href="/artists/city-of-the-sun/">City of the Sun</a></li>
-      <li><a href="/artists/cobi/">Cobi</a></li>
-      <li><a href="/artists/con-brio/">Con Brio</a><span class="also">Also here 2015, 2019, 2024</span></li>
-      <li>Corey Harper</li>
-      <li><a href="/artists/day-wave/">Day Wave</a></li>
-      <li><a href="/artists/dirty-heads/">Dirty Heads</a></li>
-      <li>Doobie Decibel System</li>
-      <li><a href="/artists/dreamers/">DREAMERS</a></li>
-      <li><a href="/artists/elephant-revival/">Elephant Revival</a></li>
-      <li><a href="/artists/fitz-and-the-tantrums/">Fitz &amp; The Tantrums</a></li>
-      <li><a href="/artists/foo-fighters/">Foo Fighters</a><span class="also">Also here 2021, 2026</span></li>
-      <li><a href="/artists/frightened-rabbit/">Frightened Rabbit</a></li>
-      <li><a href="/artists/galactic/">Galactic</a></li>
-      <li><a href="/artists/gavin-degraw/">Gavin DeGraw</a></li>
+      <li>888<span class="on">Saturday</span></li>
+      <li><a href="/artists/a-r-i-z-o-n-a/">A R I Z O N A</a><span class="on">Sunday</span></li>
+      <li>Alec Lee<span class="on">Sunday</span></li>
+      <li><a href="/artists/alunageorge/">AlunaGeorge</a><span class="on">Saturday</span></li>
+      <li>Andra Day<span class="on">Saturday</span></li>
+      <li>Ani DiFranco<span class="on">Saturday</span></li>
+      <li><a href="/artists/bad-suns/">Bad Suns</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/band-of-horses/">Band of Horses</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/barns-courtney/">Barns Courtney</a><span class="on">Friday</span></li>
+      <li>Baskery<span class="on">Sunday</span></li>
+      <li><a href="/artists/ben-harper-and-the-innocent-criminals/">Ben Harper &amp; The Innocent Criminals</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/bishop-briggs/">Bishop Briggs</a><span class="on">Saturday</span><span class="also">Also here 2019</span></li>
+      <li><a href="/artists/bob-moses/">Bob Moses</a><span class="on">Friday</span></li>
+      <li><a href="/artists/catfish-and-the-bottlemen/">Catfish and the Bottlemen</a><span class="on">Friday</span></li>
+      <li><a href="/artists/charles-bradley-and-his-extraordinaires/">Charles Bradley &amp; His Extraordinaires</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/chris-shiflett/">Chris Shiflett</a><span class="on">Saturday</span><span class="also">Also here 2024</span></li>
+      <li><a href="/artists/city-of-the-sun/">City of the Sun</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/cobi/">Cobi</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/con-brio/">Con Brio</a><span class="on">Sunday</span><span class="also">Also here 2015, 2019, 2024</span></li>
+      <li>Corey Harper<span class="on">Saturday</span></li>
+      <li><a href="/artists/day-wave/">Day Wave</a><span class="on">Friday</span></li>
+      <li><a href="/artists/dirty-heads/">Dirty Heads</a><span class="on">Saturday</span></li>
+      <li>Doobie Decibel System<span class="on">Friday</span></li>
+      <li><a href="/artists/dreamers/">DREAMERS</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/elephant-revival/">Elephant Revival</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/fitz-and-the-tantrums/">Fitz &amp; The Tantrums</a><span class="on">Friday</span></li>
+      <li><a href="/artists/foo-fighters/">Foo Fighters</a><span class="on">Sunday</span><span class="also">Also here 2021, 2026</span></li>
+      <li><a href="/artists/frightened-rabbit/">Frightened Rabbit</a><span class="on">Friday</span></li>
+      <li><a href="/artists/galactic/">Galactic</a><span class="on">Friday</span></li>
+      <li><a href="/artists/gavin-degraw/">Gavin DeGraw</a><span class="on">Sunday</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 55 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/giraffage/">Giraffage</a></li>
-      <li>gnash</li>
-      <li>Hibbity Dibbity</li>
-      <li><a href="/artists/highly-suspect/">Highly Suspect</a></li>
-      <li><a href="/artists/hippo-campus/">Hippo Campus</a></li>
-      <li>HIRIE</li>
-      <li><a href="/artists/hiss-golden-messenger/">Hiss Golden Messenger</a></li>
-      <li>House of Pain</li>
-      <li>James Hersey</li>
-      <li>Jessica Childress</li>
-      <li><a href="/artists/jessica-hernandez-and-the-deltas/">Jessica Hernandez &amp; The Deltas</a></li>
-      <li>Josh Kelley</li>
-      <li><a href="/artists/judah-and-the-lion/">Judah &amp; The Lion</a></li>
-      <li>Kadin Yeahmon</li>
-      <li>La Santa Cecilia</li>
-      <li><a href="/artists/lewis-del-mar/">Lewis Del Mar</a></li>
-      <li><a href="/artists/little-hurricane/">little hurricane</a></li>
-      <li><a href="/artists/live/">Live</a></li>
-      <li><a href="/artists/macklemore-and-ryan-lewis/">Macklemore &amp; Ryan Lewis</a></li>
-      <li><a href="/artists/maroon-5/">Maroon 5</a></li>
-      <li>Marty O’Reilly &amp; The Old Soul Orchestra<span class="also">Also here 2018</span></li>
-      <li><a href="/artists/mavis-staples/">Mavis Staples</a><span class="also">Also here 2013, 2021</span></li>
-      <li><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022</span></li>
-      <li><a href="/artists/modest-mouse/">Modest Mouse</a></li>
-      <li>Napa Youth Symphony</li>
-      <li>Pacific Radio<span class="also">Also here 2021</span></li>
-      <li>Parade of Lights</li>
-      <li>PARTYBABY</li>
-      <li><a href="/artists/pell/">Pell</a></li>
-      <li>Prinze George</li>
-      <li>Run River North</li>
-      <li>Saint Mesa</li>
-      <li><a href="/artists/saint-motel/">Saint Motel</a></li>
-      <li>Secure The Sun</li>
-      <li>Serf and James</li>
-      <li>Silverado Pickups<span class="also">Also here 2015, 2016, 2021</span></li>
-      <li><a href="/artists/silversun-pickups/">Silversun Pickups</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/st-lucia/">St. Lucia</a></li>
-      <li>SWMRS</li>
-      <li>The Barr Brothers</li>
-      <li><a href="/artists/the-california-honeydrops/">The California Honeydrops</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/the-devil-makes-three/">The Devil Makes Three</a></li>
-      <li><a href="/artists/the-helmets/">The Helmets</a><span class="also">Also here 2016</span></li>
-      <li>The Heydaze</li>
-      <li><a href="/artists/the-naked-and-famous/">The Naked and Famous</a></li>
-      <li>The Redwoods Revue</li>
-      <li><a href="/artists/the-roots/">The Roots</a></li>
-      <li><a href="/artists/the-shelters/">The Shelters</a></li>
-      <li>The Staves</li>
-      <li><a href="/artists/the-strumbellas/">The Strumbellas</a></li>
-      <li><a href="/artists/tom-petty-and-the-heartbreakers/">Tom Petty &amp; The Heartbreakers</a></li>
-      <li><a href="/artists/tracksuit-wedding/">Tracksuit Wedding</a></li>
-      <li>Troubadour 77</li>
-      <li>Warren G<span class="also">Also here 2022</span></li>
-      <li>WILD</li>
+      <li><a href="/artists/giraffage/">Giraffage</a><span class="on">Sunday</span></li>
+      <li>gnash<span class="on">Friday</span></li>
+      <li>Hibbity Dibbity<span class="on">Friday</span></li>
+      <li><a href="/artists/highly-suspect/">Highly Suspect</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/hippo-campus/">Hippo Campus</a><span class="on">Sunday</span></li>
+      <li>HIRIE<span class="on">Friday</span></li>
+      <li><a href="/artists/hiss-golden-messenger/">Hiss Golden Messenger</a><span class="on">Friday</span></li>
+      <li>House of Pain<span class="on">Saturday</span></li>
+      <li>James Hersey<span class="on">Saturday</span></li>
+      <li>Jessica Childress<span class="on">Friday</span></li>
+      <li><a href="/artists/jessica-hernandez-and-the-deltas/">Jessica Hernandez &amp; The Deltas</a><span class="on">Friday</span></li>
+      <li>Josh Kelley<span class="on">Friday</span></li>
+      <li><a href="/artists/judah-and-the-lion/">Judah &amp; The Lion</a><span class="on">Saturday</span></li>
+      <li>Kadin Yeahmon<span class="on">Saturday</span></li>
+      <li>La Santa Cecilia<span class="on">Friday</span></li>
+      <li><a href="/artists/lewis-del-mar/">Lewis Del Mar</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/little-hurricane/">little hurricane</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/live/">Live</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/macklemore-and-ryan-lewis/">Macklemore &amp; Ryan Lewis</a><span class="on">Friday</span></li>
+      <li><a href="/artists/maroon-5/">Maroon 5</a><span class="on">Friday</span></li>
+      <li>Marty O’Reilly &amp; The Old Soul Orchestra<span class="on">Saturday</span><span class="also">Also here 2018</span></li>
+      <li><a href="/artists/mavis-staples/">Mavis Staples</a><span class="on">Saturday</span><span class="also">Also here 2013, 2021</span></li>
+      <li><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="on">Saturday</span><span class="also">Also here 2013, 2015, 2016, 2018, 2019, 2022</span></li>
+      <li><a href="/artists/modest-mouse/">Modest Mouse</a><span class="on">Friday</span></li>
+      <li>Napa Youth Symphony<span class="on">Saturday</span></li>
+      <li>Pacific Radio<span class="on">Sunday</span><span class="also">Also here 2021</span></li>
+      <li>Parade of Lights<span class="on">Sunday</span></li>
+      <li>PARTYBABY<span class="on">Friday</span></li>
+      <li><a href="/artists/pell/">Pell</a><span class="on">Saturday</span></li>
+      <li>Prinze George<span class="on">Saturday</span></li>
+      <li>Run River North<span class="on">Saturday</span></li>
+      <li>Saint Mesa<span class="on">Saturday</span></li>
+      <li><a href="/artists/saint-motel/">Saint Motel</a><span class="on">Friday</span></li>
+      <li>Secure The Sun<span class="on">Friday</span></li>
+      <li>Serf and James<span class="on">Friday</span></li>
+      <li>Silverado Pickups<span class="on">Saturday</span><span class="also">Also here 2015, 2016, 2021</span></li>
+      <li><a href="/artists/silversun-pickups/">Silversun Pickups</a><span class="on">Friday</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/st-lucia/">St. Lucia</a><span class="on">Sunday</span></li>
+      <li>SWMRS<span class="on">Sunday</span></li>
+      <li>The Barr Brothers<span class="on">Saturday</span></li>
+      <li><a href="/artists/the-california-honeydrops/">The California Honeydrops</a><span class="on">Friday</span><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/the-devil-makes-three/">The Devil Makes Three</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/the-helmets/">The Helmets</a><span class="on">Sunday</span><span class="also">Also here 2016</span></li>
+      <li>The Heydaze<span class="on">Friday</span></li>
+      <li><a href="/artists/the-naked-and-famous/">The Naked and Famous</a><span class="on">Sunday</span></li>
+      <li>The Redwoods Revue<span class="on">Sunday</span></li>
+      <li><a href="/artists/the-roots/">The Roots</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/the-shelters/">The Shelters</a><span class="on">Saturday</span></li>
+      <li>The Staves<span class="on">Friday</span></li>
+      <li><a href="/artists/the-strumbellas/">The Strumbellas</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/tom-petty-and-the-heartbreakers/">Tom Petty &amp; The Heartbreakers</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/tracksuit-wedding/">Tracksuit Wedding</a><span class="on">Sunday</span></li>
+      <li>Troubadour 77<span class="on">Friday</span></li>
+      <li>Warren G<span class="on">Friday</span><span class="also">Also here 2022</span></li>
+      <li>WILD<span class="on">Friday</span></li>
     </ul>
     </details>
   </section>

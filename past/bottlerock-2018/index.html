@@ -39,6 +39,7 @@
   ul.sets, ul.acts, ul.years, ul.regs, ul.src, ul.fests { padding-left:0; list-style:none; margin:0; }
   ul.sets li { display:flex; gap:12px; padding:5px 0; border-bottom:1px solid var(--line); } ul.sets time.untimed { color:var(--text-3); } ul.sets time { flex:0 0 112px; color:var(--text-2); font-variant-numeric:tabular-nums; font-size:14px; padding-top:1px; }
   ul.acts { columns:2 240px; column-gap:28px; } ul.acts li, ul.regs li { padding:4px 0; break-inside:avoid; }
+  .on { display:block; color:var(--text-2); font-size:13px; }
   .also { display:block; color:var(--text-3); font-size:12px; }
   /* The index: each festival a name you can spot; its years unfold below it. */
   ul.fests { margin-top:20px; } ul.fests > li { scroll-margin-top:16px; } ul.fests summary { min-height:64px; padding:10px 0; } ul.fests strong { min-width:0; font:800 clamp(20px,5.4vw,26px)/1.12 var(--f-title); letter-spacing:-.02em; }
@@ -231,98 +232,98 @@
 <div class="wrap">
   <section aria-labelledby="lineup-h">
     <h2 id="lineup-h">BottleRock Napa Valley 2018 lineup</h2>
-    <p class="note">86 acts, A to Z.</p>
+    <p class="note">86 acts, A to Z. The day beside an act is as the lineup printed it.</p>
     <ul class="acts">
-      <li><a href="/artists/alex-lahey/">Alex Lahey</a></li>
-      <li><a href="/artists/alice-merton/">Alice Merton</a></li>
-      <li><a href="/artists/allan-rayman/">Allan Rayman</a></li>
-      <li><a href="/artists/allen-stone/">Allen Stone</a><span class="also">Also here 2013, 2025</span></li>
-      <li><a href="/artists/amy-shark/">Amy Shark</a></li>
-      <li>Anchor + Bell</li>
-      <li>ayokay</li>
-      <li><a href="/artists/billy-idol/">Billy Idol</a></li>
-      <li>Billy Raffoul</li>
-      <li><a href="/artists/bleachers/">Bleachers</a><span class="also">Also here 2022</span></li>
-      <li><a href="/artists/bomba-estereo/">Bomba Estéreo</a></li>
-      <li><a href="/artists/bruno-mars/">Bruno Mars</a></li>
-      <li><a href="/artists/caitlyn-smith/">Caitlyn Smith</a></li>
-      <li><a href="/artists/coin/">COIN</a></li>
-      <li>Dan Luke and The Raid</li>
-      <li>Dani Bell &amp; The Tarantist</li>
-      <li>David Luning</li>
-      <li><a href="/artists/dean-lewis/">Dean Lewis</a></li>
-      <li>Dhani Harrison</li>
-      <li><a href="/artists/durand-jones-and-the-indications/">Durand Jones &amp; The Indications</a></li>
-      <li>E-40<span class="also">Also here 2025</span></li>
-      <li>Earth, Wind &amp; Fire</li>
-      <li>Ethan Tucker</li>
-      <li><a href="/artists/flor/">flor</a></li>
-      <li>Ghost of Paul Revere</li>
-      <li><a href="/artists/halsey/">Halsey</a></li>
-      <li>Hamish Anderson</li>
-      <li>Hundred Handed</li>
-      <li>Incubus</li>
-      <li><a href="/artists/j-roddy-walston-and-the-business/">J. Roddy Walston And The Business</a></li>
+      <li><a href="/artists/alex-lahey/">Alex Lahey</a><span class="on">Friday</span></li>
+      <li><a href="/artists/alice-merton/">Alice Merton</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/allan-rayman/">Allan Rayman</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/allen-stone/">Allen Stone</a><span class="on">Sunday</span><span class="also">Also here 2013, 2025</span></li>
+      <li><a href="/artists/amy-shark/">Amy Shark</a><span class="on">Sunday</span></li>
+      <li>Anchor + Bell<span class="on">Saturday</span></li>
+      <li>ayokay<span class="on">Saturday</span></li>
+      <li><a href="/artists/billy-idol/">Billy Idol</a><span class="on">Saturday</span></li>
+      <li>Billy Raffoul<span class="on">Friday</span></li>
+      <li><a href="/artists/bleachers/">Bleachers</a><span class="on">Saturday</span><span class="also">Also here 2022</span></li>
+      <li><a href="/artists/bomba-estereo/">Bomba Estéreo</a><span class="on">Friday</span></li>
+      <li><a href="/artists/bruno-mars/">Bruno Mars</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/caitlyn-smith/">Caitlyn Smith</a><span class="on">Friday</span></li>
+      <li><a href="/artists/coin/">COIN</a><span class="on">Friday</span></li>
+      <li>Dan Luke and The Raid<span class="on">Saturday</span></li>
+      <li>Dani Bell &amp; The Tarantist<span class="on">Saturday</span></li>
+      <li>David Luning<span class="on">Friday</span></li>
+      <li><a href="/artists/dean-lewis/">Dean Lewis</a><span class="on">Sunday</span></li>
+      <li>Dhani Harrison<span class="on">Saturday</span></li>
+      <li><a href="/artists/durand-jones-and-the-indications/">Durand Jones &amp; The Indications</a><span class="on">Sunday</span></li>
+      <li>E-40<span class="on">Saturday</span><span class="also">Also here 2025</span></li>
+      <li>Earth, Wind &amp; Fire<span class="on">Friday</span></li>
+      <li>Ethan Tucker<span class="on">Sunday</span></li>
+      <li><a href="/artists/flor/">flor</a><span class="on">Friday</span></li>
+      <li>Ghost of Paul Revere<span class="on">Saturday</span></li>
+      <li><a href="/artists/halsey/">Halsey</a><span class="on">Sunday</span></li>
+      <li>Hamish Anderson<span class="on">Saturday</span></li>
+      <li>Hundred Handed<span class="on">Friday</span></li>
+      <li>Incubus<span class="on">Friday</span></li>
+      <li><a href="/artists/j-roddy-walston-and-the-business/">J. Roddy Walston And The Business</a><span class="on">Sunday</span></li>
     </ul>
     <details class="more">
     <summary>Show the other 56 acts</summary>
     <ul class="acts">
-      <li><a href="/artists/jacob-banks/">Jacob Banks</a></li>
-      <li>Jon and Roy</li>
-      <li><a href="/artists/jukebox-the-ghost/">Jukebox the Ghost</a></li>
-      <li><a href="/artists/lake-street-dive/">Lake Street Dive</a></li>
-      <li><a href="/artists/lany/">LANY</a></li>
-      <li>Liz Huett</li>
-      <li>Low Cut Connie</li>
-      <li>Lukas Nelson &amp; Promise of the Real</li>
-      <li>MAGIC GIANT</li>
-      <li><a href="/artists/manchester-orchestra/">Manchester Orchestra</a></li>
-      <li>Marty O’Reilly &amp; The Old Soul Orchestra<span class="also">Also here 2017</span></li>
-      <li><a href="/artists/matt-maeson/">Matt Maeson</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="also">Also here 2013, 2015–2017, 2019, 2022</span></li>
-      <li>Mike D (DJ set)</li>
-      <li><a href="/artists/missio/">MISSIO</a></li>
-      <li><a href="/artists/mondo-cozmo/">Mondo Cozmo</a><span class="also">Also here 2021, 2024</span></li>
-      <li><a href="/artists/moonalice/">Moonalice</a><span class="also">Also here 2013–2016, 2019, 2022–2025</span></li>
-      <li><a href="/artists/mt-joy/">Mt. Joy</a><span class="also">Also here 2026</span></li>
-      <li><a href="/artists/muse/">Muse</a></li>
-      <li><a href="/artists/nahko-and-medicine-for-the-people/">Nahko and Medicine for the People</a></li>
-      <li><a href="/artists/napa-valley-youth-symphony/">Napa Valley Youth Symphony</a><span class="also">Also here 2014, 2016, 2019, 2021–2026</span></li>
-      <li><a href="/artists/natalia-lafourcade/">Natalia Lafourcade</a></li>
-      <li><a href="/artists/new-politics/">New Politics</a></li>
-      <li><a href="/artists/nombe/">NoMBe</a></li>
-      <li><a href="/artists/oh-wonder/">Oh Wonder</a></li>
-      <li><a href="/artists/phantogram/">Phantogram</a><span class="also">Also here 2023</span></li>
-      <li>Pokey LaFarge</li>
-      <li><a href="/artists/pony-bradshaw/">Pony Bradshaw</a></li>
-      <li>RIVVRS</li>
-      <li>Sanho The Indian</li>
-      <li><a href="/artists/shakey-graves/">Shakey Graves</a></li>
-      <li>Snoop Dogg<span class="also">Also here 2015</span></li>
-      <li>SOJA</li>
-      <li><a href="/artists/st-paul-and-the-broken-bones/">St. Paul &amp; The Broken Bones</a></li>
-      <li><a href="/artists/tank-and-the-bangas/">Tank and The Bangas</a></li>
-      <li><a href="/artists/the-aces/">The Aces</a></li>
-      <li><a href="/artists/the-alive/">The Alive</a><span class="also">Also here 2019, 2021–2026</span></li>
-      <li>The Brevet</li>
-      <li><a href="/artists/the-chainsmokers/">The Chainsmokers</a></li>
-      <li><a href="/artists/the-districts/">The Districts</a></li>
-      <li><a href="/artists/the-head-and-the-heart/">The Head and the Heart</a></li>
-      <li><a href="/artists/the-killers/">The Killers</a></li>
-      <li>The Knitts</li>
-      <li><a href="/artists/the-motet/">The Motet</a></li>
-      <li>The Night Game</li>
-      <li><a href="/artists/the-record-company/">The Record Company</a><span class="also">Also here 2015, 2024</span></li>
-      <li><a href="/artists/the-revivalists/">The Revivalists</a></li>
-      <li><a href="/artists/the-silverado-pickups/">The Silverado Pickups</a><span class="also">Also here 2013, 2014, 2019, 2022–2026</span></li>
-      <li><a href="/artists/the-struts/">The Struts</a><span class="also">Also here 2016, 2023</span></li>
-      <li>The White Panda<span class="also">Also here 2016</span></li>
-      <li><a href="/artists/the-wrecks/">The Wrecks</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/thievery-corporation/">Thievery Corporation</a><span class="also">Also here 2023</span></li>
-      <li><a href="/artists/tommy-odetto/">Tommy Odetto</a></li>
-      <li><a href="/artists/trombone-shorty-and-orleans-avenue/">Trombone Shorty &amp; Orleans Avenue</a></li>
-      <li><a href="/artists/watsky/">Watsky</a></li>
-      <li><a href="/artists/welshly-arms/">Welshly Arms</a></li>
+      <li><a href="/artists/jacob-banks/">Jacob Banks</a><span class="on">Saturday</span></li>
+      <li>Jon and Roy<span class="on">Sunday</span></li>
+      <li><a href="/artists/jukebox-the-ghost/">Jukebox the Ghost</a><span class="on">Friday</span></li>
+      <li><a href="/artists/lake-street-dive/">Lake Street Dive</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/lany/">LANY</a><span class="on">Friday</span></li>
+      <li>Liz Huett<span class="on">Sunday</span></li>
+      <li>Low Cut Connie<span class="on">Saturday</span></li>
+      <li>Lukas Nelson &amp; Promise of the Real<span class="on">Saturday</span></li>
+      <li>MAGIC GIANT<span class="on">Sunday</span></li>
+      <li><a href="/artists/manchester-orchestra/">Manchester Orchestra</a><span class="on">Sunday</span></li>
+      <li>Marty O’Reilly &amp; The Old Soul Orchestra<span class="on">Sunday</span><span class="also">Also here 2017</span></li>
+      <li><a href="/artists/matt-maeson/">Matt Maeson</a><span class="on">Saturday</span><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/michael-franti-and-spearhead/">Michael Franti &amp; Spearhead</a><span class="on">Saturday</span><span class="also">Also here 2013, 2015–2017, 2019, 2022</span></li>
+      <li>Mike D (DJ set)<span class="on">Friday</span></li>
+      <li><a href="/artists/missio/">MISSIO</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/mondo-cozmo/">Mondo Cozmo</a><span class="on">Sunday</span><span class="also">Also here 2021, 2024</span></li>
+      <li><a href="/artists/moonalice/">Moonalice</a><span class="on">Friday</span><span class="also">Also here 2013–2016, 2019, 2022–2025</span></li>
+      <li><a href="/artists/mt-joy/">Mt. Joy</a><span class="on">Sunday</span><span class="also">Also here 2026</span></li>
+      <li><a href="/artists/muse/">Muse</a><span class="on">Friday</span></li>
+      <li><a href="/artists/nahko-and-medicine-for-the-people/">Nahko and Medicine for the People</a><span class="on">Friday</span></li>
+      <li><a href="/artists/napa-valley-youth-symphony/">Napa Valley Youth Symphony</a><span class="on">Saturday</span><span class="also">Also here 2014, 2016, 2019, 2021–2026</span></li>
+      <li><a href="/artists/natalia-lafourcade/">Natalia Lafourcade</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/new-politics/">New Politics</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/nombe/">NoMBe</a><span class="on">Friday</span></li>
+      <li><a href="/artists/oh-wonder/">Oh Wonder</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/phantogram/">Phantogram</a><span class="on">Friday</span><span class="also">Also here 2023</span></li>
+      <li>Pokey LaFarge<span class="on">Saturday</span></li>
+      <li><a href="/artists/pony-bradshaw/">Pony Bradshaw</a><span class="on">Friday</span></li>
+      <li>RIVVRS<span class="on">Friday</span></li>
+      <li>Sanho The Indian<span class="on">Friday</span></li>
+      <li><a href="/artists/shakey-graves/">Shakey Graves</a><span class="on">Friday</span></li>
+      <li>Snoop Dogg<span class="on">Saturday</span><span class="also">Also here 2015</span></li>
+      <li>SOJA<span class="on">Sunday</span></li>
+      <li><a href="/artists/st-paul-and-the-broken-bones/">St. Paul &amp; The Broken Bones</a><span class="on">Friday</span></li>
+      <li><a href="/artists/tank-and-the-bangas/">Tank and The Bangas</a><span class="on">Friday</span></li>
+      <li><a href="/artists/the-aces/">The Aces</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/the-alive/">The Alive</a><span class="on">Saturday</span><span class="also">Also here 2019, 2021–2026</span></li>
+      <li>The Brevet<span class="on">Sunday</span></li>
+      <li><a href="/artists/the-chainsmokers/">The Chainsmokers</a><span class="on">Friday</span></li>
+      <li><a href="/artists/the-districts/">The Districts</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/the-head-and-the-heart/">The Head and the Heart</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/the-killers/">The Killers</a><span class="on">Saturday</span></li>
+      <li>The Knitts<span class="on">Friday</span></li>
+      <li><a href="/artists/the-motet/">The Motet</a><span class="on">Sunday</span></li>
+      <li>The Night Game<span class="on">Saturday</span></li>
+      <li><a href="/artists/the-record-company/">The Record Company</a><span class="on">Saturday</span><span class="also">Also here 2015, 2024</span></li>
+      <li><a href="/artists/the-revivalists/">The Revivalists</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/the-silverado-pickups/">The Silverado Pickups</a><span class="on">Sunday</span><span class="also">Also here 2013, 2014, 2019, 2022–2026</span></li>
+      <li><a href="/artists/the-struts/">The Struts</a><span class="on">Friday</span><span class="also">Also here 2016, 2023</span></li>
+      <li>The White Panda<span class="on">Sunday</span><span class="also">Also here 2016</span></li>
+      <li><a href="/artists/the-wrecks/">The Wrecks</a><span class="on">Sunday</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/thievery-corporation/">Thievery Corporation</a><span class="on">Sunday</span><span class="also">Also here 2023</span></li>
+      <li><a href="/artists/tommy-odetto/">Tommy Odetto</a><span class="on">Saturday</span></li>
+      <li><a href="/artists/trombone-shorty-and-orleans-avenue/">Trombone Shorty &amp; Orleans Avenue</a><span class="on">Friday</span></li>
+      <li><a href="/artists/watsky/">Watsky</a><span class="on">Sunday</span></li>
+      <li><a href="/artists/welshly-arms/">Welshly Arms</a><span class="on">Friday</span></li>
     </ul>
     </details>
   </section>

@@ -20,11 +20,14 @@
 // just the instance — a future field added to the renderer cannot silently
 // leave lastmod frozen.
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, mkdtempSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
+import { pastSetHours } from './lib/festival-page-data.mjs';
 import {
+  fingerprintInput,
   festivalFingerprint, templateFingerprint,
   FINGERPRINTED_CONFIG_FIELDS, FINGERPRINTED_ENTRY_FIELDS,
   EXCLUDED_CONFIG_FIELDS, EXCLUDED_ENTRY_FIELDS,
@@ -363,6 +366,25 @@ if (landed !== 1) {
 for (const needle of ["fileFp('first/index.html')", "fileFp('birthday/index.html')", "fileFp('about.html')", "fileFp('terms.html')", "fileFp('privacy.html')", 'fp(idx)']) {
   if (gen.includes(needle)) pass(`non-festival url hashed from file content — ${needle}`);
   else fail(`the generator no longer hashes a non-festival url via ${needle} — re-prove template isolation`);
+}
+
+// ── An earlier year's set hours ───────────────────────────────────────
+// A page with no times of its own prints the hours of a recent year. Correct
+// one end in a copy of that archive: the page's hours input must move.
+{
+  const e = REG.find(x => fingerprintInput(x, deps(DS)).pastSetHours && pastSetHours(x.config.id).some(r => r[2].length));
+  if (!e) fail('no festival page takes hours from an earlier year: that input never ran');
+  else {
+    const id = e.config.id, was = pastSetHours(id).find(r => r[2].length)[0], tmp = mkdtempSync(path.join(tmpdir(), 'plk-hours-'));
+    const from = path.join(root, 'data/historical'), to = path.join(tmp, 'data/historical');
+    mkdirSync(path.join(to, 'editions'), { recursive: true });
+    writeFileSync(path.join(to, 'index.json'), readFileSync(path.join(from, 'index.json')));
+    const put = edit => { const ed = JSON.parse(readFileSync(path.join(from, 'editions', `${was}.json`), 'utf8')); edit(ed); writeFileSync(path.join(to, 'editions', `${was}.json`), JSON.stringify(ed)); return JSON.stringify(pastSetHours(id, tmp)); };
+    const same = put(() => {}), moved = put(ed => { ed.sets[0].end = '23:59'; });
+    rmSync(tmp, { recursive: true, force: true });
+    if (same === moved) fail(`${id}: a corrected end in ${was} does not move its hours input`);
+    else pass(`${id}: a corrected end in ${was} moves its hours input`);
+  }
 }
 
 // ── Verdict ───────────────────────────────────────────────────────────
