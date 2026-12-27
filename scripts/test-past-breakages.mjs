@@ -13,6 +13,8 @@
 //   spelling   "tiesto" finds Tiësto and "above and beyond" finds Above & Beyond
 //   covered    nothing floats over a paywall button (#101) or the last row of a tab
 //   return     coming back from an artist keeps the chosen day
+//   back       Back always goes somewhere: from a link, after a tab tap, and to the screen an artist was opened from
+//   taps       a control that cannot do its job says why; small buttons take a whole fingertip
 //   live       My plan on a live night keeps Share in reach (#540)
 //   grid       the first hour is not under the stage names (#553)
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
@@ -425,6 +427,84 @@ const CASES = {
     await page.waitForTimeout(600);
     check(/^SAT/.test(before || "") && (await tab()) === before, `return: back from an artist the day is "${await tab()}", not "${before}"`);
     await page.context().close();
+  },
+
+  async back() {
+    const fid = "edc-lv-2026", settle = p => p.waitForTimeout(500);
+    const shown = p => p.evaluate(() => new URLSearchParams(location.search).get("tab") || "home");
+    for (const tab of ["artists", "past", "recap"]) {
+      const page = await open(fid, { tab });
+      await page.locator('button[aria-label="Back"]').first().click(); await settle(page);
+      check(await shown(page) === "me", `back: Back on ${tab}, opened from a link, went to "${await shown(page)}"`);
+      await page.context().close();
+    }
+    const page = await open(fid, { tab: "me" });
+    const stray = () => page.locator('button[aria-label="Go back"], button[aria-label="Back"]').count();
+    const tap = async name => { await page.evaluate(n => [...document.querySelectorAll("button")].find(b => b.innerText.trim() === n).click(), name); await settle(page); };
+    await page.evaluate(() => window._pushNav({ tab: "artists" })); await settle(page);
+    await tap("Lineup");
+    check(await stray() === 0, "back: a tab tap left a back arrow on Lineup");
+    await tap("Me");
+    await page.evaluate(() => window._pushNav({ tab: "artists" })); await settle(page);
+    await page.goBack(); await settle(page); await tap("Lineup");
+    check(await stray() === 0, "back: the browser's Back left a back arrow on Lineup");
+    await page.context().close();
+    const music = await open(fid, { tab: "spotify" });
+    await music.locator('[role="button"][aria-label]').first().click(); await settle(music);
+    check(/artist=/.test(music.url()), "back: a pick on Music did not open its artist");
+    await music.locator('button[aria-label="Back"]').first().click(); await settle(music);
+    check(await shown(music) === "spotify", `back: an artist opened from Music went back to "${await shown(music)}"`);
+    await music.context().close();
+  },
+
+  async taps() {
+    const fid = "edc-lv-2026", said = p => p.evaluate(() => [...document.querySelectorAll('[role="status"]')].map(e => e.innerText).join(" "));
+    const page = await open(fid, { tab: "map", storage: { plursky_use_realmap: "0" } });
+    const more = page.getByRole("button", { name: "More options" });
+    await more.waitFor();
+    const reach = await more.evaluate(b => { const r = b.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2; return [-20, 20].every(d => b === document.elementFromPoint(x, y + d) && b === document.elementFromPoint(x + d, y)); });
+    check(reach, "taps: the map's More button takes less than a 40px fingertip");
+    await more.click();
+    check(await page.getByText("Rideshare").count() === 1, "taps: More options did not open");
+    await page.keyboard.press("Escape"); await page.waitForTimeout(200);
+    check(await page.getByText("Rideshare").count() === 0, "taps: Escape left the map menu open");
+    await page.evaluate(() => { Object.defineProperty(window, "Notification", { value: undefined, configurable: true }); });
+    await page.getByRole("button", { name: "Map layers" }).click();
+    await page.getByRole("button", { name: "Reminders" }).click(); await page.waitForTimeout(200);
+    check(/reminders are in Me/i.test(await said(page)), "taps: the map's Reminders switch did nothing and did not say why");
+    await page.context().close();
+    // A closed share sheet is a no, not a download; a download says so.
+    const art = await open(fid);
+    const r = await art.evaluate(async () => {
+      const c = document.createElement("canvas"); c.width = c.height = 4;
+      const blob = await new Promise(res => c.toBlob(res));
+      let saved = 0; HTMLAnchorElement.prototype.click = function () { if (this.download) saved++; };
+      navigator.canShare = () => true;
+      navigator.share = async () => { throw new DOMException("closed", "AbortError"); };
+      window._renderFestivalPassport = async () => c;
+      const shared = await window._shareFestivalPassport({ saved: [] });
+      const afterClose = saved;
+      navigator.canShare = () => false;
+      await _shareBlobAsImage(blob, { filename: "x.png", title: "x" });
+      return { shared, afterClose, saved };
+    });
+    await art.waitForTimeout(200);
+    check(r.shared === false && r.afterClose === 0, `taps: closing the share sheet still saved a file ${JSON.stringify(r)}`);
+    check(r.saved === 1 && /saved to your downloads/i.test(await said(art)), "taps: a download gave no sign of itself");
+    // The live card is inverted: its words must read on it, in both modes.
+    await art.context().close();
+    for (const mode of ["dark", "light"]) {
+      const me = await open(fid, { tab: "me", storage: { "plursky.appearance": mode, plursky_display_name: "Sam" } });
+      await me.getByRole("button", { name: "Go live" }).click(); await me.waitForTimeout(500);
+      const low = await me.evaluate(() => {
+        const lum = c => { const [r, g, b] = c.match(/[\d.]+/g).slice(0, 3).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+        const label = [...document.querySelectorAll(".duo-label")].find(e => /current stage/i.test(e.textContent));
+        const card = label.parentElement.parentElement, bg = lum(getComputedStyle(card).backgroundColor);
+        return [label, ...card.querySelectorAll(".duo-headline, .duo-body-s")].map(e => { const f = lum(getComputedStyle(e).color); return (Math.max(f, bg) + .05) / (Math.min(f, bg) + .05); }).filter(x => x < 4.5).length;
+      });
+      check(low === 0, `taps: ${low} lines on the live card are hard to read in ${mode}`);
+      await me.context().close();
+    }
   },
 
   async live() {

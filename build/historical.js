@@ -585,7 +585,7 @@ function _HistCareer({
       className: "hist-pass-claim"
     }, "festival years, 2016 to 2025")), React.createElement("div", {
       className: "hist-stamps"
-    }, [["EDC Las Vegas", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Tomorrowland", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => React.createElement("div", {
+    }, [["EDC Mexico", 2019, "212 photos · 9 acts"], ["Ultra Miami", 2016, "48 photos"], ["Coachella", 2025, "130 photos · 6 acts"]].map(([f, y, c]) => React.createElement("div", {
       key: y,
       className: "hist-stamp-cell"
     }, React.createElement("span", {

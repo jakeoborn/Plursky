@@ -969,6 +969,7 @@ function SearchModal({
     }
   }), q && React.createElement("button", {
     onClick: () => setQ(""),
+    className: "hit",
     style: {
       background: "var(--paper-2)",
       border: "none",
@@ -985,6 +986,7 @@ function SearchModal({
     "aria-label": "Clear"
   }, "×"), React.createElement("button", {
     onClick: onClose,
+    className: "hit",
     style: {
       background: "transparent",
       border: "none",
@@ -1028,6 +1030,7 @@ function SearchModal({
       background: "var(--paper-2)",
       border: "1px solid var(--line-2)",
       borderRadius: 999,
+      minHeight: 36,
       padding: "6px 14px",
       cursor: "pointer",
       fontFamily: "Geist Mono, monospace",
@@ -1529,6 +1532,10 @@ function plurskyNavTo(url, replace) {
   }
   if (replace) _plkNavReplace(url);else _plkNavPush(url);
 }
+function _navStackAfter(stack, tab, artist) {
+  var last = stack[stack.length - 1];
+  return last && last.tab === tab && (last.artist || null) === artist ? stack.slice(0, -1) : [];
+}
 function App() {
   var [showOnboarding, setShowOnboarding] = React.useState(() => {
     try {
@@ -1774,9 +1781,13 @@ function App() {
     setState(prev => {
       var stack = [...(prev._navStack || [])];
       var entry = stack.pop();
-      if (!entry) return {
+      if (!entry) return prev.artist ? {
         ...prev,
         artist: null
+      } : {
+        ...prev,
+        tab: ["home", "lineup", "map", "me"].includes(prev.tab) ? "home" : "me",
+        pastEdition: null
       };
       return {
         ...prev,
@@ -1836,6 +1847,7 @@ function App() {
         ...p,
         tab: nextTab,
         artist: nextArtist,
+        _navStack: _navStackAfter(p._navStack || [], nextTab, nextArtist),
         ...(nextTab === "past" ? {
           pastEdition: nextEdition,
           pastBefore: nextEdition && p.pastEdition && nextEdition.replace(/-\d{4}$/, "") === p.pastEdition.replace(/-\d{4}$/, "") ? p.pastBefore : null
@@ -2031,7 +2043,8 @@ function App() {
       onChange: t => setState({
         ...state,
         tab: t,
-        artist: null
+        artist: null,
+        _navStack: []
       })
     });
   })()), typeof ScheduleWatch === "function" && React.createElement(ScheduleWatch, {
@@ -2075,6 +2088,11 @@ styleTag.textContent = `
   @keyframes slideUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
   @keyframes sheetUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
   button:active { opacity: 0.75; }
+  /* A small button with a full 44px finger target: looks the same, taps easier. */
+  /* The map's credits button sits above the search sheet, not under it. */
+  [data-wide="full"] .maplibregl-ctrl-bottom-right { bottom: 128px; }
+  .hit { position: relative; }
+  .hit::after { content: ""; position: absolute; top: 50%; left: 50%; width: max(100%, 44px); height: max(100%, 44px); transform: translate(-50%, -50%); }
   @keyframes confetti-fall { 0% { transform: translateY(-10px) rotate(0deg); opacity: 1; } 100% { transform: translateY(100vh) rotate(720deg); opacity: 0; } }
 `;
 document.head.appendChild(styleTag);

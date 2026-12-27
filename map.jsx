@@ -2122,6 +2122,21 @@ function MapScreen({ state, setState }) {
   const [compassHeading, setCompassHeading] = React.useState(0);
   const [compassStatus, setCompassStatus] = React.useState("off"); // off/locating/live/denied/unavailable
 
+  // Allowed but silent (a computer, a phone with no compass): say so, and let
+  // the switch go back to off.
+  React.useEffect(() => {
+    if (compassStatus === "denied") window.plurskyToast?.("Compass access is off. Allow motion access to turn the map with you.", { error: true });
+    if (compassStatus === "unavailable") window.plurskyToast?.("This device has no compass.");
+    if (compassStatus !== "locating") return;
+    const t = setTimeout(() => { setCompass(false); setCompassStatus("unavailable"); }, 4000);
+    return () => clearTimeout(t);
+  }, [compassStatus]);
+  // Escape closes the menu that is open, then leaves meet mode.
+  useEscapeToClose(() => {
+    if (moreOpen) setMoreOpen(false);
+    else if (menuOpen) setMenuOpen(false);
+    else if (meetMode) clearMeet();
+  });
   const enableCompass = React.useCallback(async () => {
     if (typeof DeviceOrientationEvent === "undefined") {
       setCompassStatus("unavailable"); return;
@@ -2618,8 +2633,12 @@ function MapScreen({ state, setState }) {
                 { id: "notify", label: "Reminders",
                   active: notifyEnabled,
                   onToggle: async () => {
-                    if (typeof Notification === "undefined") return;
-                    if (Notification.permission === "denied") return;
+                    // A switch that cannot turn on says why and where to go.
+                    if (typeof Notification === "undefined" || Notification.permission === "denied") {
+                      window.plurskyToast?.(typeof Notification === "undefined" ? "Set reminders are in Me, under Settings." : "Notifications are blocked. Allow them in your browser’s settings for this site.",
+                        { duration: 6000, actionLabel: "Open Me", onAction: () => setState(s => ({ ...s, tab: "me", artist: null })) });
+                      return;
+                    }
                     if (notifyEnabled) { writeNotifyEnabled(false); setNotifyEnabled(false); return; }
                     let perm = Notification.permission;
                     if (perm === "default") {
@@ -2881,7 +2900,7 @@ function MapScreen({ state, setState }) {
                       </button>
                     ))}
                   </div>
-                  <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} style={{
+                  <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} className="hit" style={{
                     background: "var(--paper-2)", border: "1px solid var(--line-2)",
                     borderRadius: 999, width: 40, height: 34, padding: 0,
                     cursor: "pointer", flexShrink: 0, fontSize: 16, fontWeight: 700,
@@ -3030,7 +3049,7 @@ function MapScreen({ state, setState }) {
                     }} className="duo-chip" aria-pressed={meetMode}><span>
                       <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">{meetMode ? <path d="M6 6 L18 18 M18 6 L6 18"/> : <><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.3c2.6-.4 4.9 1.2 5.6 4.2"/></>}</svg>
                       {meetMode ? "Cancel" : "Meet up"}</span></button>
-                    <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} style={{
+                    <button onClick={() => setMoreOpen(o => !o)} aria-label="More options" aria-pressed={moreOpen} className="hit" style={{
                       background: moreOpen ? "var(--ink)" : "var(--paper-2)",
                       color: moreOpen ? "var(--paper)" : "var(--ink)",
                       border: moreOpen ? "none" : "1px solid var(--line-2)",
@@ -3179,7 +3198,7 @@ function MapScreen({ state, setState }) {
                   stageId: meetTarget.stageId || _nearestStageId(meetTarget.x, meetTarget.y),
                 });
                 if (ok) setRallySent(true);
-              }} disabled={rallySent} style={{
+              }} disabled={rallySent} className="hit" style={{
                 background: rallySent ? "rgba(var(--ink-rgb),0.25)" : "var(--ink)",
                 color: rallySent ? "var(--ink)" : "var(--ember-ink)",
                 border: "none", borderRadius: 999, padding: "5px 12px",
@@ -3187,7 +3206,7 @@ function MapScreen({ state, setState }) {
                 fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 800,
               }}>{rallySent ? "✓ CREW PINGED" : "📣 RALLY CREW"}</button>
             )}
-            <button onClick={clearMeet} style={{
+            <button onClick={clearMeet} className="hit" style={{
               background: "rgba(var(--ink-rgb),0.2)", border: "none", borderRadius: 999,
               padding: "5px 12px", color: "var(--ink)", cursor: "pointer",
               fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.2, fontWeight: 700,
@@ -3269,7 +3288,7 @@ function MapScreen({ state, setState }) {
                 background: "var(--ink)", color: "var(--on-ink-accent)", border: "none", borderRadius: 999,
                 padding: "6px 13px", cursor: "pointer", fontSize: 9, letterSpacing: 1.2, fontWeight: 800, flexShrink: 0,
               }}>HEAD OVER</button>
-              <button onClick={() => setClusterDismissed(sig)} aria-label="Dismiss" style={{
+              <button onClick={() => setClusterDismissed(sig)} aria-label="Dismiss" className="hit" style={{
                 background: "rgba(var(--shade-rgb),0.2)", color: "var(--on-signal)", border: "none", borderRadius: 999,
                 width: 26, height: 26, cursor: "pointer", fontSize: 12, flexShrink: 0,
               }}>✕</button>
@@ -3295,7 +3314,7 @@ function MapScreen({ state, setState }) {
                 meetMode={meetMode} meetTarget={meetTarget} friends={friends} meetGroup={meetGroup} avatar={avatar}
                 onClose={() => setSelectedStage(null)}
                 onCancelMeet={clearMeet}
-                onOpenArtist={(id) => setState({ ...state, tab: "home", artist: id })}
+                onOpenArtist={(id) => setState({ ...state, artist: id })}
                 onGoHere={canRouteToStage ? goToStage : null}
                 stageSaved={stage ? savedStages.has(stage.id) : false}
                 onToggleSave={toggleSavedStage}
@@ -3320,7 +3339,7 @@ function MapScreen({ state, setState }) {
             }}>
               <button data-map-invite onClick={() => { setMoreOpen(false); openCrewCard(setState); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px", background: "transparent", border: "none",
+                minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
                 <span aria-hidden="true" style={{ fontSize: 14, width: 18 }}>◉</span>
@@ -3328,13 +3347,13 @@ function MapScreen({ state, setState }) {
               </button>
               <button onClick={() => { setShareOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px",
+                minHeight: 44, padding: "9px 11px",
                 background: isSharing ? "rgba(var(--signal-rgb),0.10)" : "transparent",
                 border: "none", borderRadius: 8, cursor: "pointer",
                 color: "var(--ink)", textAlign: "left",
               }}>
                 <span style={{
-                  width: 14, height: 14, borderRadius: 14,
+                  width: 14, height: 14, margin: "0 2px", borderRadius: 14,
                   background: isSharing ? "var(--success)" : "var(--line-2)",
                   animation: isSharing ? "pulse 1.6s infinite" : "none",
                 }}/>
@@ -3350,7 +3369,7 @@ function MapScreen({ state, setState }) {
                 return (
                   <button onClick={() => { setIAmAtOpen(true); setMoreOpen(false); }} style={{
                     width: "100%", display: "flex", alignItems: "center", gap: 10,
-                    padding: "9px 11px", background: "transparent", border: "none",
+                    minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                     borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
                   }}>
                     <span style={{ fontSize: 14, width: 18 }}>📍</span>
@@ -3364,7 +3383,7 @@ function MapScreen({ state, setState }) {
               })()}
               <button onClick={() => { setMeetupsOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px", background: "transparent", border: "none",
+                minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
                 <span style={{ fontSize: 14, width: 18 }}>🗓</span>
@@ -3375,17 +3394,17 @@ function MapScreen({ state, setState }) {
               </button>
               <button onClick={() => { setRideshareOpen(true); setMoreOpen(false); }} style={{
                 width: "100%", display: "flex", alignItems: "center", gap: 10,
-                padding: "9px 11px", background: "transparent", border: "none",
+                minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                 borderRadius: 8, cursor: "pointer", color: "var(--ink)", textAlign: "left",
               }}>
                 <span style={{ fontSize: 14, width: 18 }}>🚗</span>
                 <span style={{ fontFamily: "Geist", fontSize: 13, fontWeight: 500, flex: 1 }}>Rideshare</span>
-                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>UBER / LYFT</span>
+                <span className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)", fontWeight: 700 }}>{FESTIVAL_CONFIG.rideshareGps ? "UBER / LYFT" : "SOON"}</span>
               </button>
               {surveyOn && (
                 <button onClick={() => { setSurveyOpen(true); setMoreOpen(false); }} style={{
                   width: "100%", display: "flex", alignItems: "center", gap: 10,
-                  padding: "9px 11px", background: "transparent", border: "none",
+                  minHeight: 44, padding: "9px 11px", background: "transparent", border: "none",
                   borderTop: "1px solid var(--line)", borderRadius: 8,
                   cursor: "pointer", color: "var(--ink)", textAlign: "left",
                 }}>
@@ -3463,7 +3482,7 @@ function MapScreen({ state, setState }) {
           showNight
           onClose={() => setPinView(null)}
           onIndexChange={(i) => setPinView(v => v ? { ...v, index: i } : v)}
-          onArtistClick={(id) => { setPinView(null); setState({ ...state, tab: "home", artist: id }); }}
+          onArtistClick={(id) => { setPinView(null); setState({ ...state, artist: id }); }}
           onUpdate={(mom, patch) => {
             try {
               const all = _readMoments();
@@ -6074,8 +6093,12 @@ function RealMap({
           "loading" curtain on top of an already-painting map was noise.
           Errors still show the {err} block below.) */}
       {err && (
+        // A card of its own: the venue outline and its name are drawn even when
+        // the tiles fail, and ran through bare text.
         <div style={{
-          position: "absolute", inset: 0,
+          position: "absolute", top: "44%", left: "50%", transform: "translate(-50%, -50%)", zIndex: 3,
+          width: "min(300px, calc(100% - 40px))", boxSizing: "border-box",
+          background: "var(--s1)", borderRadius: "var(--rad-md)", boxShadow: "var(--e2)",
           display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
           color: "var(--ink-2)",
           fontFamily: "'Geist Mono',monospace", fontSize: 10, letterSpacing: 1.3,
@@ -7016,7 +7039,7 @@ function TopDownMap({ avatar, heading, friends, stages, saved = [], showLabels =
         {!avatar.unplaced && <div data-avatar-label style={{
           position: "absolute", left: `${avatar.x}%`, top: `${mapY(avatar.y)}%`,
           transform: `translate(-50%, -22px)${counterRot}`,
-          background: "rgba(var(--signal-rgb),0.95)", color: "var(--ink)",
+          background: "rgba(var(--signal-rgb),0.95)", color: "var(--on-signal)",
           padding: "2px 8px", borderRadius: 999,
           fontFamily: "Geist Mono, monospace", fontSize: 9, letterSpacing: 1.3, fontWeight: 700,
           pointerEvents: "none", boxShadow: "0 3px 10px rgba(var(--signal-rgb),0.45)",

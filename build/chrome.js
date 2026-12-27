@@ -2913,7 +2913,9 @@ function NotificationsCard({
     return React.createElement("button", {
       key: m,
       onClick: () => onPickLead(m),
-      className: "mono",
+      "aria-label": `${m} minutes before`,
+      "aria-pressed": on,
+      className: "mono hit",
       style: {
         padding: "4px 9px",
         borderRadius: 999,
@@ -3829,6 +3831,7 @@ function FestivalSwitcher({
       }
     }, "Switching reloads the app with that festival's lineup and map.", festivalPhotoCredits().length > 0 && React.createElement(React.Fragment, null, " ", React.createElement("button", {
       "data-photo-credits-open": "1",
+      className: "hit",
       onClick: () => setCreditsOpen(true),
       style: {
         background: "none",
