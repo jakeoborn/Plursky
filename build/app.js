@@ -864,13 +864,7 @@ function SearchModal({
   React.useEffect(() => {
     setTimeout(() => inputRef.current?.focus(), 60);
   }, []);
-  React.useEffect(() => {
-    var onKey = e => {
-      if (e.key === "Escape") onClose();
-    };
-    document.addEventListener("keydown", onKey);
-    return () => document.removeEventListener("keydown", onKey);
-  }, [onClose]);
+  useEscapeToClose(onClose);
   var query = q.trim().toLowerCase();
   var dayName = n => String(FESTIVAL_CONFIG.dayDates?.[n]?.name || "").split(/[ ,]/)[0];
   var weekdays = DAYS.map(d => ({

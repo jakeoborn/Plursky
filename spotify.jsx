@@ -2893,9 +2893,9 @@ function MomentLightbox({ moments, index, onClose, onIndexChange, onArtistClick,
     try { window.plurskyHaptic?.("MEDIUM"); } catch {}
   };
 
+  useEscapeToClose(onClose);
   React.useEffect(() => {
     const onKey = (e) => {
-      if (e.key === "Escape") onClose();
       if (e.key === "ArrowRight" && index < moments.length - 1) onIndexChange(index + 1);
       if (e.key === "ArrowLeft" && index > 0) onIndexChange(index - 1);
     };
@@ -4580,6 +4580,7 @@ function _ReviewThumb({ moment }) {
 // (saved ones starred), a search, the stages for "stage known, set unknown",
 // and an explicit Unknown. Nothing is pre-selected on weak confidence.
 function _ReviewPicker({ moments, onClose, onApply }) {
+  useEscapeToClose(onClose);
   const first = moments[0];
   const { fid, cfg, stages } = _momentFestival(first);
   const [night, setNight] = React.useState(first.night);
@@ -4650,6 +4651,7 @@ function _ReviewPicker({ moments, onClose, onApply }) {
 }
 
 function ImportReview({ results, moments, onClose, onPatch, onMove }) {
+  useEscapeToClose(onClose);
   const byId = React.useMemo(() => {
     const m = {};
     for (const night of Object.keys(moments || {})) {
@@ -5060,9 +5062,9 @@ function MemoryReel({ moments, festival, nightLabel, night, onClose, onOpenArtis
     return () => { stop = true; cancelAnimationFrame(raf); };
   }, [idx, ended, dur]);
 
+  useEscapeToClose(onClose);
   React.useEffect(() => {
     const onKey = (e) => {
-      if (e.key === "Escape") onClose();
       if (e.key === "ArrowRight") advanceRef.current();
       if (e.key === "ArrowLeft") setIdx(i => Math.max(0, i - 1));
     };
@@ -10608,6 +10610,7 @@ try { _initRevenueCat(); } catch {}
 // unreachable. On 2026-09-07 that cut RESTORE PURCHASE (Guideline 3.1.1) in
 // half in an iPhone-compat window on iPad; this scrolls instead.
 function PlusSheet({ feature, onClose }) {
+  useEscapeToClose(onClose);
   const stop = e => e.stopPropagation();
   // Benefits first, then a plain StoreKit screen. The step lives here so the
   // payoff shows only on the first screen and the second one stays plain.
@@ -12897,6 +12900,7 @@ const _CHECKIN_SONG_TEXT = {
 };
 
 function LiveCheckinSheet({ st, onPick, onSave, onCancel }) {
+  useEscapeToClose(onCancel);
   const { cfg, res, song, sel } = st;
   const [choosing, setChoosing] = React.useState(res.basis === "choose" && res.active.length > 1);
   const stages = ((window._DATA_SETS || {})[cfg.id] || {}).stages || window.STAGES || [];
