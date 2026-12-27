@@ -1309,3 +1309,16 @@ decides:
   page or graphic captured after the event is still a schedule.
 
 Anything else is `scheduled_unverified`, with the reason in `note`.
+
+## Years with no set times yet
+
+After adding a past year, run `node scripts/test-artist-facts.mjs`. A new, earlier billing can break two rules of
+`data/artists/facts.json`: an act that is now under review gets no facts, and a "first release" later than the act's
+first lineup is dropped. Remove those entries there; `build-artist-facts.mjs` applies the same rules when it is next run.
+
+`no-set-times.json` gives the reason for every `lineup_only` edition: the
+timetable is only a picture, only part of it was found, its site asks AI
+agents not to read it, another work item has it, or searches found nothing.
+A new lineup-only year needs an entry, and a year that gets its times leaves
+the list; `scripts/test-historical-editions.mjs` checks both. Before searching
+for a year again, read its entry.

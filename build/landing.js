@@ -861,13 +861,6 @@ function LandingSpotlight({
     var rec = festivalArtFor(c.id);
     var when = _spotlightWhen(f, now);
     var spotTitle = String(c.name || c.shortName || "").replace(/\s+(19|20)\d{2}$/, "");
-    var credit = rec.author && rec.licenseId && rec.licenseUrl ? {
-      author: rec.author,
-      sourceUrl: rec.sourcePage,
-      license: rec.licenseId,
-      licenseUrl: rec.licenseUrl,
-      changes: rec.changes
-    } : null;
     return React.createElement("div", {
       key: c.id,
       className: "spot-item",
@@ -899,15 +892,7 @@ function LandingSpotlight({
       className: `spot-name${spotTitle.length > 16 ? " long" : ""}`
     }, spotTitle), React.createElement("span", {
       className: "spot-meta"
-    }, c.location, c.dates ? " · " + c.dates : ""))), credit && typeof PhotoCredit === "function" && React.createElement(PhotoCredit, {
-      className: "spot-credit",
-      credit: credit,
-      style: {
-        padding: "0 2px",
-        lineHeight: 1.35,
-        overflowWrap: "anywhere"
-      }
-    }));
+    }, c.location, c.dates ? " · " + c.dates : ""))));
   })));
 }
 var GET_APP_DISMISS_KEY = "plursky_get_app_dismissed_at";
@@ -1185,6 +1170,9 @@ function GeneralLandingScreen({
       ...(typeof npSchemeVars === "function" ? npSchemeVars() : {})
     }
   }, React.createElement("div", {
+    className: "np-clock",
+    "aria-hidden": "true"
+  }), React.createElement("div", {
     className: "lp-sheet"
   }, React.createElement(LandingNight, null, React.createElement("header", {
     className: "np-head lp-head"
@@ -1325,6 +1313,11 @@ function GeneralLandingScreen({
     target: "_blank",
     rel: "noopener noreferrer"
   }, "Terms"), React.createElement("a", {
+    href: "https://plursky.com/photo-credits.html",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "data-photo-credits-link": true
+  }, "Photo credits"), React.createElement("a", {
     href: "mailto:hello@plursky.com"
   }, "Contact")), React.createElement("span", {
     className: "np-mono"

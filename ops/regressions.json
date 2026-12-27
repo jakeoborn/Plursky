@@ -233,6 +233,8 @@
   {"id": "live-6", "commit": "this change", "what": "searching a weekday found another day", "guards": ["lint:plursky/no-festival-literal", "test:test-past-breakages"]},
   {"id": "live-7", "commit": "this change", "what": "set-starting screen and photo buttons unreadable in Light", "guards": ["lint:plursky/no-fixed-ink"]},
   {"id": "live-8", "commit": "this change", "what": "the first tap back to the opening map style did nothing", "guards": ["test:test-past-breakages"]},
-  {"id": "msg-1", "commit": "this change", "what": "a waiting message was dropped when the server answered with a setup error", "guards": ["test:test-private-messages"]}
+  {"id": "msg-1", "commit": "this change", "what": "a waiting message was dropped when the server answered with a setup error", "guards": ["test:test-private-messages"]},
+  {"id": "setlist-200", "commit": "this change", "what": "a Wi-Fi login page or proxy error read as \"no setlists\" for a day", "guards": ["test:test-setlist-404"]},
+  {"id": "wellness-ink", "commit": "this change", "what": "wellness panel readings nearly invisible in Light", "guards": ["test:test-past-breakages"]}
  ]
 }

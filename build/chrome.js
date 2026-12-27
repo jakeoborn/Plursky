@@ -520,11 +520,14 @@ function photoLookupName(name) {
   s = s.replace(/\s*\((?:.*\bsets?\b.*|live|djs?|detox|in the round|[^()]*\bclassics\b[^()]*)\)\s*$/i, "").replace(/\s+(?:pres\.?|presents)\s+(?!:).+$/i, "").replace(/(\S)\s+(?:live|dj set)$/i, "$1").trim();
   return s || raw;
 }
-function getPermanentArtistImage(name) {
+function permanentArtistKey(name) {
   var K = window.PlurskyArtistKey,
     all = window.PLURSKY_ARTIST_PHOTOS;
   var plain = /\bclassics\b/i.test(name || "") ? name : photoLookupName(name);
-  var rec = all?.[K.artistKey(name || "")] || all?.[K.artistKey(plain || "")];
+  return [name, plain].map(n => K.artistKey(n || "")).find(k => all?.[k]) || "";
+}
+function getPermanentArtistImage(name) {
+  var rec = window.PLURSKY_ARTIST_PHOTOS?.[permanentArtistKey(name)];
   if (!rec || !["commons", "press-kit", "official"].includes(rec.source) || !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") || !rec.author || !rec.sourceUrl) return null;
   if (rec.source === "official" ? !rec.publisher : !rec.license || !rec.licenseUrl) return null;
   if (rec.online && !(typeof location === "undefined" || /^https?:$/.test(location.protocol))) return {
@@ -3283,48 +3286,11 @@ var _photoCreditLink = {
   textDecoration: "underline",
   textUnderlineOffset: 2
 };
-function artistPhotoCredit(rec, changes = "Cropped") {
-  if (!rec || !rec.author || !rec.sourceUrl) return null;
-  if (rec.source === "official") return rec.publisher ? {
-    official: true,
-    author: rec.author,
-    sourceUrl: rec.sourceUrl,
-    via: rec.photographer ? rec.publisher : null,
-    changes
-  } : null;
-  if (!["commons", "press-kit"].includes(rec.source) || !rec.license || !rec.licenseUrl) return null;
-  return {
-    author: rec.author,
-    sourceUrl: rec.sourceUrl,
-    license: rec.license,
-    licenseUrl: rec.licenseUrl,
-    changes
-  };
-}
 function PhotoCredit({
   credit,
   style,
   ...rest
 }) {
-  if (credit && credit.official && credit.author && credit.sourceUrl) {
-    var _changes = credit.changes || "";
-    var label = credit.via ? "Photo credit: " + credit.author + ", via " + credit.via : "Photo source: " + credit.author;
-    return React.createElement("div", {
-      "aria-label": label + (_changes ? ", " + _changes.toLowerCase() : ""),
-      ...rest,
-      style: {
-        fontSize: "var(--fs-label)",
-        lineHeight: "16px",
-        color: "var(--text-3)",
-        ...style
-      }
-    }, credit.via ? null : "Source: ", React.createElement("a", {
-      href: credit.sourceUrl,
-      target: "_blank",
-      rel: "noopener noreferrer",
-      style: _photoCreditLink
-    }, credit.author), credit.via ? " · via " + credit.via : "", _changes ? " · " + _changes : "");
-  }
   if (!credit || !credit.author || !credit.sourceUrl || !credit.license || !credit.licenseUrl) return null;
   var lic = photoLicenseLabel(credit.license),
     changes = credit.changes || "";
@@ -3348,6 +3314,35 @@ function PhotoCredit({
     rel: "noopener noreferrer",
     style: _photoCreditLink
   }, lic), changes ? " · " + changes : "");
+}
+function PhotoCreditLink({
+  artist = null,
+  style = {}
+}) {
+  var rec = artist ? getPermanentArtistImage(artist) : null;
+  var hash = rec ? "#a-" + permanentArtistKey(artist) : "";
+  return React.createElement("div", {
+    style: {
+      textAlign: "center",
+      padding: "8px 0 4px",
+      ...style
+    }
+  }, React.createElement("a", {
+    href: "https://plursky.com/photo-credits.html" + hash,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "data-photo-credits-link": true,
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      minHeight: 44,
+      padding: "0 12px",
+      font: "400 13px/1.3 var(--f-ui)",
+      color: "var(--ink-2)",
+      textDecoration: "underline",
+      textUnderlineOffset: 2
+    }
+  }, rec ? "Photo credit" : "Photo credits"));
 }
 function festivalPhotoCredits() {
   var art = window.PLURSKY_FESTIVAL_ART || {};
@@ -5631,6 +5626,7 @@ Object.assign(window, {
   getShareableArtistImage,
   putArtistImage,
   putArtistImages,
+  PhotoCreditLink,
   SpotifyFullLogo,
   SpotifyPhotoCredit,
   SPOTIFY_IMAGE_TTL_MS,

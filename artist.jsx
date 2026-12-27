@@ -45,6 +45,14 @@ const _SL_TTL = 24 * 3600000; // cache 24 h
 function _slUpstreamNoResult(body) {
   return !!body && typeof body === "object" && body.code === 404 && body.status === "Not Found";
 }
+// setlist.fm's own result body, as the proxy passes it through (read live
+// 2026-12-19): {"type":"setlists","itemsPerPage":20,"page":1,"total":…,
+// "setlist":[…]}. An artist with none is the 404 above, never a 200, so a 200
+// without this shape (a captive-portal page, a proxy error object, {}) is not
+// a result: it must not cache as "no setlists" for 24 h.
+function _slUpstreamSetlists(body) {
+  return !!body && typeof body === "object" && body.type === "setlists" && Array.isArray(body.setlist);
+}
 // v2 cache key — invalidates the empty `[]` arrays stale clients wrote
 // while the direct fetch was CORS-failing.
 async function fetchSetlists(artistName) {
@@ -89,11 +97,15 @@ async function fetchSetlists(artistName) {
       }
     }
     if (!res.ok) { const e = new Error("api"); e._retry = true; throw e; }
-    const json = await res.json();
+    // A 200 counts only with setlist.fm's shape; a non-JSON or foreign body is
+    // a retryable error with no cache write.
+    let json = null;
+    try { json = await res.json(); } catch {}
+    if (!_slUpstreamSetlists(json)) throw Object.assign(new Error("shape"), { _retry: true });
     // Prefer setlists with songs (they're more useful), but accept gig-only
     // entries too. Sort with-songs first so the section leads with the
     // richest data, then top up with venue-only entries to fill the slot.
-    const all = json.setlist || [];
+    const all = json.setlist;
     const withSongs = all.filter(s => (s.sets?.set || []).some(set => (set.song || []).length > 0));
     const venueOnly = all.filter(s => !(s.sets?.set || []).some(set => (set.song || []).length > 0));
     const lists = [...withSongs.slice(0, 3), ...venueOnly.slice(0, Math.max(0, 5 - withSongs.length))].slice(0, 5);
@@ -223,9 +235,18 @@ async function fetchYouTubeSet(artistName) {
 // Free public API — no key required.
 const _MC_TTL = 24 * 3600000;
 
+const _mixWords = t => ` ${String(t || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/ø/g, "o").replace(/\$/g, "s").replace(/&/g, " and ").replace(/[^\p{L}\p{N}]+/gu, " ").trim()} `;
+function _mixNames(item, artistName) {
+  const n = _mixWords(artistName), user = (item && item.user) || {};
+  if (!n.trim()) return false;
+  // An uploader may close the name up ("ChrisLake"); only the whole of it counts.
+  const joined = t => _mixWords(t).replace(/ /g, "");
+  return _mixWords(item && item.name).includes(n) || _mixWords(user.name).includes(n)
+    || joined(user.name) === joined(artistName) || joined(user.username) === joined(artistName);
+}
 async function fetchMixcloud(artistName) {
   artistName = _lookupName(artistName);
-  const cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v2`;
+  const cacheKey = `mc_${artistName.toLowerCase().replace(/\W+/g, "_")}_v3`;
   try {
     const c = JSON.parse(localStorage.getItem(cacheKey) || "null");
     if (c && Date.now() - c.fetchedAt < _MC_TTL) return c.data;
@@ -240,7 +261,10 @@ async function fetchMixcloud(artistName) {
     const _brand = (FESTIVAL_CONFIG.brand || "").toLowerCase();
     const _loc = (FESTIVAL_CONFIG.locationShort || "").toLowerCase();
     let items = await fetchItems(`${artistName} ${FESTIVAL_CONFIG.brand || "festival"}`);
-    if (!items.length) items = await fetchItems(artistName);
+    // Mixcloud's search is loose: "Kofla" also returns "Dj Kofland". Keep only
+    // mixes whose title or uploader has the artist's whole name.
+    items = items.filter(it => _mixNames(it, artistName));
+    if (!items.length) items = (await fetchItems(artistName)).filter(it => _mixNames(it, artistName));
     if (!items.length) return [];
     const an = artistName.toLowerCase();
     const now = Date.now();
@@ -1473,7 +1497,7 @@ function _ArtistScreenBody({ a, state, setState }) {
           down (fitWords, chrome.jsx) instead of clipping; "UNDERWORLD" at 40px
           ran past the 320 hero. */}
       <div className="serif" data-fit-words data-fit-min="28" data-artist-hero-name data-artist-hero-label="name" style={{
-        fontSize: isB2B ? 32 : 40, fontWeight: 600, lineHeight: 1.05, letterSpacing: "-0.05em",
+        fontSize: a.name.length > 40 ? 30 : isB2B ? 34 : a.name.length > 24 ? 40 : 52, fontWeight: 600, lineHeight: 1, letterSpacing: "-0.05em",
       }}>{a.name}</div>
     </>
   );
@@ -1519,7 +1543,11 @@ function _ArtistScreenBody({ a, state, setState }) {
         </div>
       ) : (
       <div className="media-scope" data-artist-hero={heroPhoto ? "photo" : "gradient"} data-photo-status={heroPhotoMachine.status} style={{
-        height: 300, position: "relative",
+        // The name is in flow, below the 76px the controls take: a very long
+        // billing makes the hero taller instead of running under them.
+        minHeight: heroPhoto ? "clamp(300px, 54vh, 470px)" : 300, position: "relative",
+        boxSizing: "border-box", paddingTop: 84,
+        display: "flex", flexDirection: "column", justifyContent: "flex-end",
         overflow: "hidden",
         color: "var(--ink)",
       }}>
@@ -1532,25 +1560,13 @@ function _ArtistScreenBody({ a, state, setState }) {
           backgroundColor: "var(--media-ground)",
           backgroundImage: heroPhoto
             ? `url(${heroPhoto})`
-            : `linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
+            : `url(/night-booth.webp), linear-gradient(160deg, var(--media-ground) 0%, rgba(var(--signal-rgb),0.27) 40%, var(--media-ground) 100%)`,
           backgroundSize: "cover",
-          backgroundPosition: "center 20%",
+          backgroundPosition: heroPhoto ? "center 20%" : "82% 60%",
           transform: `translateY(${heroParallax}px)`,
           willChange: "transform",
         }}/>
         {heroPhoto && <ArtistAtmosphere genre={a.genre} stageColor={"var(--signal)"} tier={a.tier} />}
-        {!heroPhoto && (
-          <div style={{
-            position: "absolute", inset: 0, overflow: "hidden", pointerEvents: "none", zIndex: 1,
-          }}>
-            <div style={{
-              position: "absolute", top: "30%", left: "50%", transform: "translate(-50%, -50%)",
-              width: 180, height: 180, borderRadius: "50%",
-              background: `radial-gradient(circle, rgba(var(--signal-rgb),0.19), transparent 70%)`,
-              animation: "vfx-pulse 4s ease-in-out infinite",
-            }}/>
-          </div>
-        )}
         {a.tier === 3 && heroPhoto && <PyroStarburst color={"var(--signal)"} />}
         <div style={{
           position: "absolute", inset: 0, zIndex: 2,
@@ -1571,20 +1587,10 @@ function _ArtistScreenBody({ a, state, setState }) {
             improve legibility by darkening the scrim dimmed the text by the
             same amount — proven by painting the scrim solid green and
             watching the name go green with it. */}
-        <div style={{ position: "absolute", bottom: 16, left: 18, right: 18, zIndex: 3 }}>
+        <div style={{ position: "relative", padding: "0 18px 16px", minWidth: 0, zIndex: 3 }}>
           {heroNameInner(true)}
         </div>
       </div>
-      )}
-
-      {/* Licensed photo credit, a caption directly under the photo it
-          credits: label type (11px floor) in --text-3, links underlined in
-          the same colour. The author links to the source page, the license
-          name to its deed; "Cropped" is the change notice. One line at 320:
-          the ledger caps author length (scripts/lib/artist-photo-ledger.mjs). */}
-      {heroCacheRec && artistPhotoCredit(heroCacheRec) && (
-        <PhotoCredit data-artist-photo-credit="1" style={{ padding: "8px 18px 0", whiteSpace: "nowrap" }}
-          credit={artistPhotoCredit(heroCacheRec)} />
       )}
 
       {/* B2B artist tabs — one per individual artist */}
@@ -1606,9 +1612,6 @@ function _ArtistScreenBody({ a, state, setState }) {
       )}
 
       <div style={{ padding: "18px 20px 24px" }}>
-        {/* The career arc opens the body (B6 spec §4): this act's history on
-            festival lineups, from the career slice (artists.jsx). */}
-        {typeof ArtistCareer === "function" && <ArtistCareer part="arc" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
         {/* Stage & time: the board's set card. Lifted while the set is on,
             with minutes left and progress (Today's math); otherwise the day
             and the clock. A billed act no official schedule has placed
@@ -1709,6 +1712,9 @@ function _ArtistScreenBody({ a, state, setState }) {
           );
         })()}
 
+        {/* The career follows the set itself (when and where they play is what a
+            fan opens this page for): this act's history on festival lineups, from the career slice (artists.jsx). */}
+        {typeof ArtistCareer === "function" && <ArtistCareer part="arc" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
         {/* The rest of the career: coming up, year by year, partners, shared lineups. */}
         {typeof ArtistCareer === "function" && <ArtistCareer part="detail" festivalId={FESTIVAL_CONFIG.id} artistId={a.id} name={activeName} setState={setState} />}
 
@@ -2602,6 +2608,7 @@ function _ArtistScreenBody({ a, state, setState }) {
           </div>
         </div>}
 
+        <PhotoCreditLink artist={activeName} />
       </div>
       </ScrollBody>
 

@@ -1,25 +1,25 @@
 {
   "id": "bumbershoot-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
     "kind": "press",
-    "site": "seattlemet.com",
-    "url": "https://www.seattlemet.com/arts-and-culture/2012/05/tony-bennett-and-skrillex-headline-bumbershoot-may-2012",
-    "title": "Tony Bennett and Skrillex Headline Bumbershoot",
-    "publisher": "Seattle Met",
-    "published": "2012-05-08",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "site": "thestranger.com",
+    "url": "https://www.thestranger.com/pullout/bumbershoot-the-music-14595701/",
+    "title": "The Stranger’s 2012 Bumbershoot Guide!",
+    "publisher": "The Stranger",
+    "published": "2012-08-29",
+    "fetchedAt": "2026-12-26",
+    "fetchedVia": "http",
     "scope": "full",
-    "sha256": "a23bb36f91a69ac3b564cb8d2e5824f59a9b80634ba38669fac8faa042a9b26f",
-    "bytes": 2823
+    "sha256": "8127327ada3d57bc2fb2cb47d34ecd211eec1a16a7d4d024c146119d1c64290a",
+    "bytes": 85855
   },
   "printed": {
     "days": {
-      "1": "Sept 1 (Sat)",
-      "2": "Sept 2 (Sun)",
-      "3": "Sept 3 (Mon)"
+      "1": "Sat",
+      "2": "Sun",
+      "3": "Mon"
     }
   },
   "datesFrom": {
@@ -31,11 +31,66 @@
     "evidence": "https://www.seattletimes.com/entertainment/bumbershoot-day-3-big-crowds-great-weather-gotye-skrillex/",
     "published": "2012-09-04"
   },
-  "note": "The music lineup by day as announced on 8 May 2012 ('as of today'); acts added later, Gotye among them, are not shown. The article runs Lights and Rebirth Brass Band together without a slash; they are listed as two acts.",
-  "verified": {
-    "billings": 88,
-    "inSourceText": true
+  "note": "Each act’s preview prints its day, start time and stage, with no end time. Only the music section is listed; the comedy, theater, film, words and visual art sections are left out.",
+  "excluded": [
+    {
+      "day": 2,
+      "stage": "Fountain Lawn",
+      "start": "12:15",
+      "end": null,
+      "billing": "Tacocat",
+      "why": "the guide prints Tacocat on Sunday at 12:15 p.m. on the Fountain Lawn, fifteen minutes into Gold Leaves on the same stage, while the lineup bills them on Saturday; the printed day looks wrong, so the time is left out and the billing is kept from the lineup"
+    }
+  ],
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "sameAs": {
+      "Nude": "Nude Pop",
+      "Star Anna": "Star Anna and the Laughing Dogs"
+    },
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "seattlemet.com",
+        "url": "https://www.seattlemet.com/arts-and-culture/2012/05/tony-bennett-and-skrillex-headline-bumbershoot-may-2012",
+        "title": "Tony Bennett and Skrillex Headline Bumbershoot",
+        "publisher": "Seattle Met",
+        "published": "2012-05-08",
+        "fetchedAt": "2026-12-02",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "a23bb36f91a69ac3b564cb8d2e5824f59a9b80634ba38669fac8faa042a9b26f",
+        "bytes": 2823
+      },
+      "dates": "2012-09-01..2012-09-03",
+      "sheetSha256": "92e49d91396dfde1b5054e51d41704d989584618c7be26b54014cfe3e0c95352"
+    },
+    "acts": [
+      {
+        "billing": "The Greenhornes with very special guest Eric Burdon",
+        "day": 2
+      }
+    ],
+    "notPlaced": [
+      {
+        "billing": "Tacocat",
+        "why": "the registry excludes it"
+      }
+    ]
   },
-  "stageOrder": [],
+  "verified": {
+    "billings": 108,
+    "inSourceText": true,
+    "sets": 108
+  },
+  "stageOrder": [
+    "Promenade",
+    "Fisher Green",
+    "KeyArena",
+    "Exhibition Hall",
+    "Fountain Lawn",
+    "Mural Amphitheater",
+    "No set time found"
+  ],
   "dropped": []
 }

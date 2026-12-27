@@ -784,6 +784,20 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "bumbershoot-2012:d2:mural-amphitheater:1545:harmonica-house-party-with-lee-oskar-and-magic-dick",
+  "printed": "Harmonica House Party with Lee Oskar and Magic Dick",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: the billing is a named show with two players, and no first-party page rules how it splits, so it is neither split nor credited to them."
+ },
+ {
+  "id": "bumbershoot-2012:d2:no-set-time-found:billed:the-greenhornes-with-very-special-guest-eric-burdon",
+  "printed": "The Greenhornes with very special guest Eric Burdon",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: the lineup names a guest inside the billing, and no first-party page rules it, so it is neither split nor credited to Eric Burdon."
+ },
+ {
   "id": "bumbershoot-2013:d1:mural-amphitheatre:1310:ernie-watts-with-new-stories",
   "printed": "Ernie Watts with New Stories",
   "reason": "feat / with billing",
@@ -5691,6 +5705,13 @@
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "sunset-on-the-river-2016:d2:horizon-stage:1400:moving-castle-dirty-chocolate-robokid-yung-wall-street",
+  "printed": "Moving Castle (Dirty Chocolate, Robokid, Yung Wall Street)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "Left as printed, one act: the parenthetical names who plays the label takeover, but no first-party page rules how the billing splits, so it is neither split nor credited to them."
+ },
+ {
   "id": "sunset-on-the-river-2022:d3:sunset-stage:1640:bonnie-x-clyde",
   "printed": "Bonnie X Clyde",
   "reason": "\"x\" billing whose sides are not both known acts",
@@ -6193,6 +6214,13 @@
   "reason": "parenthetical is not a known set tag",
   "pending": true,
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "sziget-2023:d1:nagyszinpad:2115:florence-the-machine",
+  "printed": "Florence + the Machine",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
   "id": "sziget-2025:d1:the-club-by-don-julio:2200:budai-house-clique-colbora-hoffmann",
@@ -7735,6 +7763,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:jks",
+  "printed": "JKS",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at Sziget 2023 (from a magazine's schedule) and at another festival brand. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
+ },
+ {
   "id": "key:bec",
   "printed": "BEC",
   "reason": "very short name billed at more than one festival brand",
@@ -7880,6 +7915,13 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:low",
+  "printed": "Low",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at Bumbershoot 2012 (from a newspaper's guide) and at Primavera Sound. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
   "id": "key:aer",
@@ -8503,6 +8545,13 @@
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:txc",
+  "printed": "TxC",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at Sziget 2023 (from a magazine's schedule) and at another festival brand. Not merged into one arc until a first-party link shows it is the same act; the billings render separately."
  },
  {
   "id": "key:dbn",

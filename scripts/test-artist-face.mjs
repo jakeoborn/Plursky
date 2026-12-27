@@ -101,6 +101,16 @@ try {
     }
     await r.ctx.close();
   }
+  // A long one-word name stays on one line beside the photo's place, tablet up.
+  const longK = dirs.filter(k => /class="tile" data-face=/.test(page0(k))).map(k => [k, +(/--w:(\d+)/.exec(page0(k))?.[1] || 0)]).filter(([, w]) => w >= 12 && w <= 16).sort((a, b) => b[1] - a[1])[0]?.[0];
+  check(longK, 'no long one-word name to test');
+  for (const width of [768, 900, 1040]) {
+    const page = await browser.newPage({ viewport: { width, height: 844 } });
+    await page.goto(`http://127.0.0.1:${port}/artists/${longK}/`); await page.evaluate(() => document.fonts.ready);
+    const cut = await page.evaluate(() => { const t = document.querySelector('h1').firstChild; return [...t.data.matchAll(/\S+/g)].some(m => { const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length); return new Set([...r.getClientRects()].map(b => Math.round(b.top))).size > 1; }); });
+    check(!cut, `[${longK} at ${width}] the name breaks inside a word`);
+    await page.close();
+  }
   const quiet = await open(A, hit, { tests: false });
   check(quiet.asked === 0 && quiet.tile, 'an automated browser asked for a photo');
   await quiet.ctx.close();

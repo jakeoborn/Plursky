@@ -3029,6 +3029,32 @@
      ],
      "joins": [],
      "mainStage": null
+    },
+    {
+     "id": "bumbershoot:promenade",
+     "names": [
+      {
+       "printed": "Promenade",
+       "editions": [
+        "bumbershoot-2012"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "bumbershoot:mural-amphitheater",
+     "names": [
+      {
+       "printed": "Mural Amphitheater",
+       "editions": [
+        "bumbershoot-2012"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
     }
    ]
   },
@@ -20770,6 +20796,45 @@
        "printed": "House of Hungarian Music - Classical, Opera, and Jazz Stage",
        "editions": [
         "sziget-2018"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:nagyszinpad",
+     "names": [
+      {
+       "printed": "Nagyszínpad",
+       "editions": [
+        "sziget-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:samsung-party-arena",
+     "names": [
+      {
+       "printed": "Samsung Party Arena",
+       "editions": [
+        "sziget-2023"
+       ]
+      }
+     ],
+     "joins": [],
+     "mainStage": null
+    },
+    {
+     "id": "sziget:ticketswap-colosseum",
+     "names": [
+      {
+       "printed": "TicketSwap Colosseum",
+       "editions": [
+        "sziget-2023"
        ]
       }
      ],

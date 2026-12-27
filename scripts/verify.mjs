@@ -3285,6 +3285,18 @@ for (const [script, label] of [
     fail(`landing night failed${detail ? ` — ${detail}` : ""}`);
   }
 }
+// The web pages open on the same field. Same method: the pixels behind each line.
+{
+  console.log("▸ Night pages — text on the scenes, titles, posters and fonts on 16 pages");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-night-pages.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`night pages failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
 // Item 6: festival list rows carry official art from the festival-art ledger
 // (or a tile in the festival's own accent) and a right-aligned state chip.
 {
@@ -4270,6 +4282,9 @@ for (const [label, file] of [
     // The career look-back: every time, move and count traced to the rows.
     process.stdout.write(execFileSync(process.execPath, ["scripts/test-career-lookback.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
+    // Releases and background: every fact traced to data/artists/facts.json.
+    process.stdout.write(execFileSync(process.execPath, ["scripts/test-artist-facts.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
   } catch (e) {
     const detail = gateDetail(e);
     fail(`artist pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
@@ -4393,6 +4408,21 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`genre pages failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
+  }
+}
+
+// ── 1z-b8e2. Photo credits page ──────────────────────────────────────────
+// Pictures carry no credit line, so photo-credits.html must name every
+// photographer, source and licence the three photo ledgers hold.
+{
+  console.log("▸ Photo credits gate — every shown photo has its row, no line on a picture");
+  try {
+    execFileSync(process.execPath, ["scripts/gen-photo-credits.mjs", "--check"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    const out = execFileSync(process.execPath, ["scripts/test-photo-credits.mjs"], { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`photo credits failed${detail ? ` — ${detail.split("\n").slice(0, 6).join(" | ")}` : ""}`);
   }
 }
 

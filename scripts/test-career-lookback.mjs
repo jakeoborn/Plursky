@@ -17,7 +17,7 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { nightMinutes, lookback, stageFold, clock, span } from './lib/career-lookback.mjs';
+import { nightMinutes, lookback, stageFold, clock, span, brandContext, runText, BRAND_COUNTRY } from './lib/career-lookback.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const careers = JSON.parse(readFileSync(join(ROOT, 'data/artists/careers.json'), 'utf8'));
@@ -42,6 +42,18 @@ expect(L.played.length === 2, 'an upcoming row was counted as played');
 expect(L.facts.find(f => f.k === 'latest')?.ids[0] === 'b', 'latest start is not the after-midnight set');
 expect(L.festivals[0]?.steps[1]?.move?.shift === 270 && L.festivals[0].steps[1].move.stageChange === true, 'the 2022 → 2023 move is wrong');
 expect(L.facts.find(f => f.k === 'closing')?.value === '1 time', 'closing count');
+
+// How a run compares: an upcoming year is not a timetable held, a tie of two is "level", and every series names its country.
+{
+  const G = [2020, 2021, 2022, 2023, 2024].map(y => ({ id: `y-${y}`, brand: 'y', name: `Y ${y}`, year: y })), all = [0, 1, 2, 3].map(i => row(`r${i}`, i, `${2020 + i}-05-01`, 'Main', '21:00'));
+  const run = (arts, k) => lookback(arts[k].b, G, '2024-01-01', brandContext({ festivals: G, artists: arts }, '2024-01-01')).festivals[0].run;
+  const up = row('u', 4, '2024-05-01', 'Main', '21:00');
+  const alone = { a: { n: 'A', b: [...all, up] }, b: { n: 'B', b: all.slice(1) } };
+  expect(runText(run(alone, 'a')) === 'on all 4 timetables Plursky has since 2020, more years there than any other act', `run wording: ${runText(run(alone, 'a'))}`);
+  expect(run(alone, 'b').record === null, 'three years counted as a record');
+  expect(run({ ...alone, b: { n: 'B', b: all } }, 'a').record === 'level', 'a tie of two is not "level"');
+}
+for (const f of careers.festivals) if (!(f.brand in BRAND_COUNTRY)) fail(`${f.brand}: no country in BRAND_COUNTRY (career-lookback.mjs)`); else ok();
 
 // ── Pages ────────────────────────────────────────────────────────────
 const BAD = /\b(headlin\w*|biggest|debut\w*|first ever|best)\b/i;
@@ -69,6 +81,9 @@ function checkPage(k, html) {
   const closes = rows.filter(({ r }) => r[8] === true).length;
   const cl = sec.match(/data-fact="closing"><dt>[^<]*<\/dt><dd>(\d+) times?<\/dd>/);
   if ((cl ? +cl[1] : 0) !== closes) out.push(`${k}: closed the stage ${cl ? cl[1] : 0}, the rows say ${closes}`);
+  const lands = new Set(rows.map(({ f }) => BRAND_COUNTRY[f.brand]).filter(Boolean)).size;
+  const cn = sec.match(/data-fact="countries"><dt>[^<]*<\/dt><dd>(\d+)<\/dd>/);
+  if ((cn ? +cn[1] : 0) !== (lands >= 3 ? lands : 0)) out.push(`${k}: ${cn ? cn[1] : 0} festival countries, the rows say ${lands}`);
   const years = new Set(timed.map(({ f }) => f.year));
   if ((years.size >= 2) !== /<figure class="chart"/.test(sec)) out.push(`${k}: chart shown ${/<figure class="chart"/.test(sec)} with ${years.size} timed years`);
   if (/<ul class="sets">/.test(sec)) out.push(`${k}: the look-back uses the billing-row list markup`);
@@ -118,6 +133,7 @@ const mapK = pick(h => /<figure class="cmap/.test(h) && /<span class="m timed"/.
 const mutants = [
   ['a wrong latest start', chartK, h => h.replace(/(data-fact="latest"><dt>[^<]*<\/dt><dd>)[^<]*/, '$111:11 AM')],
   ['an inflated closing count', chartK, h => h.replace(/(data-fact="closing"><dt>[^<]*<\/dt><dd>)(\d+)/, (x, p, n) => `${p}${+n + 1}`)],
+  ['an inflated country count', pick(h => /data-fact="countries"/.test(h)), h => h.replace(/(data-fact="countries"><dt>[^<]*<\/dt><dd>)(\d+)/, (x, p, n) => `${p}${+n + 1}`)],
   ['the word "headlined"', lookK, h => h.replace('<h2 id="look-h">Career look-back</h2>', '<h2 id="look-h">Career look-back</h2><p>Headlined the main stage.</p>')],
   ['the chart dropped', chartK, h => h.replace(/<figure class="chart"[\s\S]*?<\/figure>/, '')],
   ['a timed year marked as a closing slot', mapK, h => h.replace(/<span class="m timed"/, '<span class="m close"')],
