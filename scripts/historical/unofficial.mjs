@@ -32,11 +32,11 @@ export const sourceDir = (id, method = METHOD) => join(CACHE_DIR, method === SCH
 
 // What a source is, and how the app names it. `label` reads after "From".
 export const KINDS = {
-  fan_timetable: { label: site => `a fan-made timetable on ${site}`, short: site => `${site} (fan-made)` },
+  fan_timetable: { label: site => `a fan-made timetable on ${site}`, short: site => site },
   press: { label: site => `an article on ${site}`, short: site => site },
   wikipedia: { label: () => "Wikipedia", short: () => "Wikipedia" },
   social: { label: site => `a post on ${site}`, short: site => site },
-  poster: { label: site => `a lineup poster found on ${site}`, short: site => `${site} (poster)` },
+  poster: { label: site => `a lineup poster found on ${site}`, short: site => site },
   // The festival's own timetable page, read as it is now rather than from an
   // archived capture (set times only).
   festival_site: { label: (site, src) => `the festival's own timetable on ${site}, read in ${String(src?.fetchedAt || "").slice(0, 4)}`, short: (site, src) => `${site}, read in ${String(src?.fetchedAt || "").slice(0, 4)}` },
