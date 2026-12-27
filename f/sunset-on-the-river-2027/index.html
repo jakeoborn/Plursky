@@ -321,6 +321,21 @@
   section.watch .embed-sp iframe { display:block; border:0; border-radius:8px; min-height:352px; }
   section.watch .embed-cap { color:var(--text-2); font-size:13px; margin:6px 0 0; }
   @media (max-width:640px) { .top nav a.lnk { display:none; } .hero { padding-top:20px; } .hero .go .btn { flex:1 1 140px; padding:0 14px; } }
+  /* the insider's guide: play button, progress, the words */
+  section.guide .player { display:flex; align-items:center; gap:16px; margin:14px 0 0; padding:14px 16px; background:var(--paper-2); border:1px solid var(--line); border-left:4px solid var(--fest); border-radius:8px; }
+  section.guide .player[hidden] { display:none; }
+  section.guide .play { flex:0 0 auto; display:inline-flex; align-items:center; gap:10px; min-height:52px; padding:0 20px; border:0; border-radius:4px; background:#F5F3ED; color:#151C1D; font:600 16px/1.2 var(--f-ui); cursor:pointer; }
+  section.guide .play:hover { background:#fff; }
+  section.guide .play svg { width:18px; height:18px; fill:currentColor; }
+  section.guide .play .pause, section.guide .playing .play .start { display:none; }
+  section.guide .playing .play .pause { display:block; }
+  section.guide .seek { flex:1 1 auto; min-width:0; height:44px; margin:0; accent-color:var(--signal); cursor:pointer; }
+  section.guide .time { flex:0 0 auto; color:var(--text-2); font-size:14px; font-variant-numeric:tabular-nums; }
+  section.guide audio { width:100%; margin-top:14px; }
+  section.guide details { margin-top:12px; }
+  section.guide summary { cursor:pointer; min-height:44px; display:flex; align-items:center; color:var(--signal); font-weight:600; }
+  section.guide .words p { max-width:62ch; margin:0 0 12px; }
+  @media (max-width:420px) { section.guide .player { flex-wrap:wrap; } section.guide .play { flex:1 1 100%; justify-content:center; } }
 </style>
 <script type="application/ld+json">
 {
@@ -530,8 +545,38 @@ two.parentNode.insertBefore(twenty, two);
 </div>
 <script>(function(){var el=document.querySelector('.countdown');if(!el)return;var p=el.getAttribute('data-start').split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);var t=new Date();t.setHours(0,0,0,0);var n=Math.round((d-t)/864e5);if(!(n>0))return;el.innerHTML='<b>'+n+'</b> day'+(n===1?'':'s')+' to go';el.hidden=false;})();</script>
 
-<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
+<nav class="jumps" aria-label="On this page"><div class="wrap"><a href="#guide-h">Listen</a><a href="#lineup-h">Lineup</a><a href="#regulars-h">Regulars</a><a href="#past-h">Past years</a><a href="#numbers-h">Numbers</a><a href="#stay-h">Stay</a></div></nav>
 <div class="wrap">
+
+  <section class="guide" aria-labelledby="guide-h">
+    <h2 id="guide-h">The insider's guide</h2>
+    <p>The sets to plan around, the ones to watch and where to stand at Sunset On The River 2027.</p>
+    <div class="player" hidden>
+      <button type="button" class="play"><svg class="start" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l15 9-15 9z"/></svg><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg><span class="label">Listen</span></button>
+      <input class="seek" type="range" min="0" max="86" step="1" value="0" aria-label="Position in the guide">
+      <span class="time" aria-hidden="true">1:26</span>
+    </div>
+    <audio controls preload="none" src="/audio/guides/sunset-on-the-river-2027.mp3"></audio>
+    <details>
+      <summary>Read it instead</summary>
+      <div class="words">
+        <p>Okay, Sunset On The River, in Tampa. Here's what I'd tell a friend.</p>
+        <p>You might know this one as Sunset Music Festival. New name, new season, and a much smaller home, right on the river downtown. No more baking in a stadium parking lot in May.</p>
+        <p>For the big singalong, it's Alesso and Lost Frequencies. For the party, it's Alok and Disco Lines. That's a lot of names you know for a park this size.</p>
+        <p>But the set I'd plan around is TOKiMONSTA. After brain surgery, she couldn't make sense of music at all. She learned it back, made an album, and it got a Grammy nomination. And she's a brilliant DJ. Go and dance to that.</p>
+        <p>Now, the ones to watch. OMNOM. Weird, wobbly house music, from Los Angeles. Two festival lineups in 2025. Nine in 2026.</p>
+        <p>Westend is right there with him. Two, then eight. If you like chunky house, that's your night sorted.</p>
+        <p>And get there early for the smaller names. With sixteen acts on the bill, you can actually see nearly everybody. That almost never happens.</p>
+        <p>Now, the practical stuff. It's twenty-one and over, so bring your ID. It runs from the afternoon until eleven, so you'll get a proper sunset.</p>
+        <p>The park is just across the water from the Straz Center. There's a water taxi stop at the north end, so check if it's running. It beats sitting in traffic.</p>
+        <p>And bring a layer. It's February, and you're next to a river.</p>
+        <p>Save your artists on Plursky now, so when set times drop, you'll spot your clashes first.</p>
+        <p class="note">Sources: <a href="https://edmidentity.com/2026/11/12/sunset-on-the-river-2027-lineup/" rel="noopener">EDM Identity</a>, <a href="https://thatssotampa.com/sunset-on-the-river-tampa/" rel="noopener">That's So Tampa</a>, <a href="https://www.tampa.gov/riverfrontpark" rel="noopener">City of Tampa</a>, <a href="https://www.grammy.com/news/meet-first-time-grammy-nominee-tokimonsta-authenticity-why-lune-rouge-celebration-life" rel="noopener">Grammy.com</a>, <a href="https://omnom.squarespace.com/bio" rel="noopener">OMNOM</a>. Lineup counts are Plursky's own.</p>
+      </div>
+    </details>
+    <p class="note">Read by an AI voice.</p>
+  </section>
+<script>(function(){var s=document.querySelector('section.guide');if(!s)return;var a=s.querySelector('audio'),p=s.querySelector('.player'),b=s.querySelector('.play'),l=b.querySelector('.label'),r=s.querySelector('.seek'),t=s.querySelector('.time'),n=+r.max;function c(x){x=Math.floor(x);return Math.floor(x/60)+':'+('0'+x%60).slice(-2)}function u(){r.value=a.currentTime;r.setAttribute('aria-valuetext',c(a.currentTime)+' of '+c(n));t.textContent=a.currentTime?c(a.currentTime)+' / '+c(n):c(n)}function st(){var on=!a.paused&&!a.ended;p.classList.toggle('playing',on);l.textContent=on?'Pause':a.currentTime&&!a.ended?'Resume':'Listen'}a.controls=false;a.hidden=true;p.hidden=false;b.addEventListener('click',function(){if(a.paused){var q=a.play();if(q)q.catch(function(){a.hidden=false;a.controls=true})}else a.pause()});r.addEventListener('input',function(){a.currentTime=+r.value;u()});['play','pause','ended'].forEach(function(e){a.addEventListener(e,st)});a.addEventListener('timeupdate',u);u()})();</script>
 
   <section class="bill" aria-labelledby="bill-h">
     <h2 id="bill-h">Who's playing Sunset On The River 2027</h2>
