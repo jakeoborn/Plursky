@@ -142,7 +142,9 @@ function usePastEditionIndex() {
 // library, so a lineup with no tiers yet does not open on its first names in
 // the alphabet. null until the library answers, so tiles never reshuffle.
 const bigNameGenre = a => /[a-z]/i.test(a.genre || "") ? a.genre : "";
-function useBigNames(n) {
+// withoutPhotos: also acts with no reviewed photo, for a list nobody sees as
+// tiles (the lineup playlist).
+function useBigNames(n, withoutPhotos) {
   const [res] = useHistorical("index.json");
   const lineup = activeLineup();
   return React.useMemo(() => {
@@ -152,11 +154,11 @@ function useBigNames(n) {
     const seen = new Set(), score = a => led.get(a.name.toLowerCase()) || 0;
     return lineup.filter(a => {
       const k = String(a.name || "").toLowerCase();
-      if (!k || seen.has(k) || !getPermanentArtistImage(a.name)) return false;
+      if (!k || seen.has(k) || (!withoutPhotos && !getPermanentArtistImage(a.name))) return false;
       seen.add(k);
       return true;
     }).sort((a, b) => (b.tier || 0) - (a.tier || 0) || score(b) - score(a)).slice(0, n);
-  }, [res, lineup, n]);
+  }, [res, lineup, n, withoutPhotos]);
 }
 
 // before: the year of the festival it was opened from, when it was opened as

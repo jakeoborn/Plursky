@@ -156,6 +156,12 @@ try {
   const only=await page.evaluate(async()=>{localStorage.setItem('am_user_token','t');return createAppleMusicPlaylist({saved:[]},{soundtrack:true});});
   check('soundtrack: songs from moments are enough with no set saved',only.ok&&only.songsMatched===1,JSON.stringify(only));
 
+  // 2b. Nothing saved: the lineup itself, in the order given.
+  await page.evaluate(()=>{window.ARTISTS[0].name='Lorde';window.ARTISTS[1].name='ALPHA';window.ARTISTS[1].tier=3;});
+  const bill=await page.evaluate(async([a,b])=>{localStorage.setItem('am_user_token','t');return createAppleMusicPlaylist({saved:[]},{source:'lineup',ids:[b,a]});},setup.saved);
+  check('lineup: a playlist with nothing saved, best known acts first',bill.ok&&posted.relationships.tracks.data.map(t=>t.id).join(',')==='a1,a2,a3,l0'&&/Lineup$/.test(posted.attributes.name)&&/2 acts on the lineup/.test(posted.attributes.description),JSON.stringify(posted.attributes));
+  await page.evaluate(()=>{window.ARTISTS[0].name='ALPHA';window.ARTISTS[1].name='NOMATCH';window.ARTISTS[1].tier=1;});
+
   // 3. Failures each carry a user-facing sentence with the reason.
   r=await run('create500');
   check('create 500: reason + Apple detail reach the user',r.reason==='create_fail'&&/500/.test(r.userMessage)&&/Upstream unavailable/.test(r.userMessage),r.userMessage);

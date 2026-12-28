@@ -462,8 +462,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     ...devHeaders,
     "Music-User-Token": ut
   };
-  var source = opts.source === "attended" ? "attended" : "saved";
-  var sourceIds = source === "attended" ? Object.values(window.getAllAttended?.() || {}).flat() : state.saved || [];
+  var source = opts.source === "attended" || opts.source === "lineup" ? opts.source : "saved";
+  var sourceIds = source === "attended" ? Object.values(window.getAllAttended?.() || {}).flat() : source === "lineup" ? opts.ids || [] : state.saved || [];
   var saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
   var momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
   if (!saved.length && !momentSongs.length) return {
@@ -475,8 +475,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     var h = parseInt(hhmm);
     return h < 6 ? h + 24 : h;
   };
-  var sorted = [...saved].sort((a, b) => a.day !== b.day ? a.day - b.day : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start) : window.compareSetsByTime(a, b, STAGES));
-  var trackLimit = tier => tier === 3 ? 5 : tier === 2 ? 4 : 3;
+  var sorted = source === "lineup" ? saved : [...saved].sort((a, b) => a.day !== b.day ? a.day - b.day : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start) : window.compareSetsByTime(a, b, STAGES));
+  var trackLimit = tier => source === "lineup" ? 3 : tier === 3 ? 5 : tier === 2 ? 4 : 3;
   var storefront = "us";
   try {
     var sr = await fetch("https://api.music.apple.com/v1/me/storefront", {
@@ -650,7 +650,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   };
   prog("Creating playlist…");
   var CFG = window.FESTIVAL_CONFIG || {};
-  var setCount = `${saved.length} set${saved.length === 1 ? "" : "s"}`;
+  var setCount = source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   var dateStr = new Date().toLocaleDateString("en-US", {
     month: "short",
     day: "numeric"
@@ -666,7 +666,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       },
       body: JSON.stringify({
         attributes: {
-          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — Plursky`,
+          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — ${source === "lineup" ? "Lineup" : "Plursky"}`,
           description: opts.soundtrack ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}` : `${setCount} · built with Plursky · ${dateStr}`
         },
         relationships: {

@@ -204,7 +204,7 @@ function usePastEditionIndex() {
   return res.status === "ready" ? res.data : null;
 }
 var bigNameGenre = a => /[a-z]/i.test(a.genre || "") ? a.genre : "";
-function useBigNames(n) {
+function useBigNames(n, withoutPhotos) {
   var [res] = useHistorical("index.json");
   var lineup = activeLineup();
   return React.useMemo(() => {
@@ -218,11 +218,11 @@ function useBigNames(n) {
       score = a => led.get(a.name.toLowerCase()) || 0;
     return lineup.filter(a => {
       var k = String(a.name || "").toLowerCase();
-      if (!k || seen.has(k) || !getPermanentArtistImage(a.name)) return false;
+      if (!k || seen.has(k) || !withoutPhotos && !getPermanentArtistImage(a.name)) return false;
       seen.add(k);
       return true;
     }).sort((a, b) => (b.tier || 0) - (a.tier || 0) || score(b) - score(a)).slice(0, n);
-  }, [res, lineup, n]);
+  }, [res, lineup, n, withoutPhotos]);
 }
 function openPastEdition(id, before) {
   (window._pushNav || (() => {}))({
