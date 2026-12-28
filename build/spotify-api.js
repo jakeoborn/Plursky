@@ -403,6 +403,14 @@ function _playlistSetOrder(sets) {
   return [...sets].sort((a, b) => a.day !== b.day ? a.day - b.day : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start) : window.compareSetsByTime(a, b, STAGES));
 }
 var _playlistTracksFor = tier => tier === 3 ? 5 : tier === 2 ? 4 : 3;
+function _amOpensLibraryOnly() {
+  return _amNative() || /iPhone|iPad|iPod/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
+}
+var _amOpenTarget = url => _amOpensLibraryOnly() ? "music://music.apple.com/library" : url;
+function openAppleMusicPlaylist(url) {
+  var target = _amOpenTarget(url);
+  if (target !== url) window.location.href = target;else window.open(url, "_blank", "noopener");
+}
 async function createAppleMusicPlaylist(state, opts = {}) {
   var r = await _createAppleMusicPlaylist(state, opts);
   if (!r.ok) r.userMessage = appleMusicFailureMessage(r);
@@ -660,6 +668,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     day: "numeric"
   });
   if (_amStale(epoch)) return disconnected;
+  var name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : source === "lineup" ? "Lineup" : "Plursky"}`;
   var res;
   try {
     res = await fetch("https://api.music.apple.com/v1/me/library/playlists", {
@@ -670,7 +679,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       },
       body: JSON.stringify({
         attributes: {
-          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — ${source === "lineup" ? "Lineup" : "Plursky"}`,
+          name,
           description: opts.soundtrack ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}` : `${setCount} · built with Plursky · ${dateStr}`
         },
         relationships: {
@@ -734,7 +743,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     skipped,
     songsMatched,
     id,
-    url
+    url,
+    name
   };
 }
 if (window.Capacitor?.isNativePlatform()) {
@@ -1564,6 +1574,7 @@ Object.assign(window, {
   connectAppleMusic,
   disconnectAppleMusic,
   createAppleMusicPlaylist,
+  openAppleMusicPlaylist,
   appleMusicFailureMessage,
   _amPickArtistSongs,
   _amPickArtist,

@@ -13153,12 +13153,13 @@ function AppleMusicPlaylistButton({
   var onClick = () => {
     if (status === "working") return;
     if (status === "done" && result?.url) {
-      window.open(result.url, "_blank", "noopener");
+      openAppleMusicPlaylist(result.url);
       return;
     }
     window.plurskyHaptic?.("MEDIUM");
     run();
   };
+  var libraryOnly = _amOpensLibraryOnly();
   var label,
     bg = "rgba(var(--apple-music-rgb),0.14)",
     color = "var(--ink)",
@@ -13167,7 +13168,7 @@ function AppleMusicPlaylistButton({
     label = prog ? `Building · ${prog}` : "Building…";
   } else if (status === "done") {
     var sm = result?.songsMatched || 0;
-    var open = result?.url ? " — open ↗" : "";
+    var open = !result?.url ? "" : libraryOnly ? " — open your library ↗" : " — open ↗";
     var acts = n => `${n} act${n === 1 ? "" : "s"}`;
     var miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "") + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
     label = soundtrack && sm > 0 ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}` : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
@@ -13182,7 +13183,7 @@ function AppleMusicPlaylistButton({
   } else {
     label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
-  return React.createElement("button", {
+  return React.createElement(React.Fragment, null, React.createElement("button", {
     onClick: onClick,
     disabled: status === "working",
     style: {
@@ -13201,7 +13202,16 @@ function AppleMusicPlaylistButton({
       fontWeight: 700,
       transition: "all .2s"
     }
-  }, label);
+  }, label), status === "done" && libraryOnly && result?.name && React.createElement("div", {
+    "data-playlist-where": true,
+    style: {
+      flexBasis: "100%",
+      marginTop: 8,
+      fontSize: 13,
+      lineHeight: 1.45,
+      color: "var(--muted)"
+    }
+  }, "It's called “", result.name, "”. In Apple Music, tap Library, then Playlists."));
 }
 var ARCHIVE_KEY = "plursky_festival_archive_v1";
 function _readArchive() {
