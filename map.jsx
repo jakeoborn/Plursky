@@ -2840,7 +2840,7 @@ function MapScreen({ state, setState }) {
                     onFocus={() => setSearchSheetExpanded(true)}
                     onChange={(e) => setSearch(e.target.value)}
                     style={{
-                      flex: 1, minWidth: 0, background: "transparent", border: "none", outline: "none",
+                      flex: 1, minWidth: 0, minHeight: 44, background: "transparent", border: "none", outline: "none",
                       color: "var(--ink)", font: "400 16px/1.2 var(--f-ui)",
                     }}
                   />
@@ -6083,7 +6083,7 @@ function RealMap({
         {Object.entries(REAL_MAP_STYLES).map(([k, cfg]) => {
           const on = styleKey === k;
           return (
-            <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} style={{
+            <button key={k} aria-pressed={on} onClick={() => pickStyle(k)} className="hit" style={{
               background: on ? "var(--acc)" : "transparent",
               color: on ? "var(--on-acc)" : "var(--ink)", border: "none",
               padding: "0 14px", minHeight: 36, borderRadius: 999,

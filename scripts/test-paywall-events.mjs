@@ -82,7 +82,7 @@ async function run(sbBuild, sbSrc, spBuild) {
   const on = load(ON(sbBuild));
   check(on.on === true, "positive control: the flipped build reads the flag as true");
   await on.log("offer_shown", { surface: "cloud backup" });
-  await on.log("offer_accept", { surface: "Wrapped export", productId: "plursky_season_pass_2026" });
+  await on.log("offer_accept", { surface: "Story export", productId: "plursky_season_pass_2026" });
   check(on.inserts.length === 2, `flag on: two valid events send two rows (saw ${on.inserts.length})`);
   for (const { table, row } of on.inserts) {
     check(table === "paywall_events", `row goes to paywall_events (got ${table})`);
@@ -91,7 +91,7 @@ async function run(sbBuild, sbSrc, spBuild) {
   }
   const [shown, accept] = on.inserts.map(i => i.row);
   check(shown?.surface === "cloud_backup" && shown?.product_id === null, "surface is slugged; absent product stays null");
-  check(accept?.surface === "wrapped_export" && accept?.product_id === "plursky_season_pass_2026", "accept carries its product id");
+  check(accept?.surface === "story_export" && accept?.product_id === "plursky_season_pass_2026", "accept carries its product id");
   check(shown?.platform === "web" && shown?.app_version === APP_VERSION, `platform web off-native, app_version ${APP_VERSION}`);
   check(load(ON(sbBuild), { native: true }).row("offer_shown", { surface: "x" })?.platform === "ios", "platform ios on native");
 

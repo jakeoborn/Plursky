@@ -1486,7 +1486,6 @@ function _ArtistScreenBody({
       live = false;
     };
   }, [a.id, activeB2B]);
-  var [spotifyStats, setSpotifyStats] = React.useState(null);
   var [saveCount, setSaveCount] = React.useState(null);
   React.useEffect(() => {
     setSaveCount(null);
@@ -1496,25 +1495,11 @@ function _ArtistScreenBody({
   }, [a.id]);
   React.useEffect(() => {
     if (nameLookupHeld(lookupName)) {
-      setSpotifyStats(null);
       heroPhotoMachine.report(null);
       return;
     }
-    var hasCachedStats = false;
-    try {
-      var cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
-      var cached = cache[activeName.toLowerCase()];
-      if (cached) {
-        setSpotifyStats(cached);
-        hasCachedStats = true;
-      } else setSpotifyStats(null);
-    } catch {
-      setSpotifyStats(null);
-    }
-    var ln = activeName.toLowerCase();
-    if (heroCacheRec && hasCachedStats) return;
+    if (heroCacheRec) return;
     if (!localStorage.getItem("spotify_token") && !localStorage.getItem("spotify_refresh_token")) {
-      if (heroCacheRec) return;
       var live = true;
       var viaProxy = typeof _fetchProxyPhoto === "function" ? _fetchProxyPhoto(lookupName) : Promise.resolve(null);
       viaProxy.then(hit => {
@@ -1531,7 +1516,7 @@ function _ArtistScreenBody({
     var ctrl = new AbortController();
     getValidToken().then(token => {
       if (!token) {
-        if (!heroCacheRec) heroPhotoMachine.noLookup();
+        heroPhotoMachine.noLookup();
         return;
       }
       fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
@@ -1539,129 +1524,24 @@ function _ArtistScreenBody({
           Authorization: "Bearer " + token
         },
         signal: ctrl.signal
-      }).then(r => r.ok ? r.json() : null).then(async d => {
+      }).then(r => r.ok ? r.json() : null).then(d => {
         var items = d?.artists?.items || [];
         var match = (typeof _spotifyExactArtist === "function" ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName)) : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
-        if (!match) {
-          if (!heroCacheRec) heroPhotoMachine.report(null);
-          return;
-        }
-        if (!heroCacheRec) {
-          var img = match?.images?.[0]?.url || null;
-          heroPhotoMachine.report(img);
-          if (img) putArtistImage(activeName, img, "spotify", {
-            spotifyId: match.id
-          });
-        }
-        var topTrackNames = [];
-        try {
-          var tr = await fetch(`https://api.spotify.com/v1/artists/${match.id}/top-tracks?market=US`, {
-            headers: {
-              Authorization: "Bearer " + token
-            },
-            signal: ctrl.signal
-          });
-          if (tr.ok) {
-            var tj = await tr.json();
-            topTrackNames = (tj.tracks || []).map(t => t.name.toLowerCase());
-          }
-        } catch {}
-        var stats = {
-          popularity: match.popularity || 0,
-          followers: match.followers?.total || 0,
-          genres: match.genres || [],
-          topTrackNames,
-          spotifyId: match.id || null
-        };
-        setSpotifyStats(stats);
-        try {
-          var _cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
-          _cache[ln] = stats;
-          localStorage.setItem("spotify_artist_data_v1", JSON.stringify(_cache));
-        } catch {}
+        var img = match?.images?.[0]?.url || null;
+        heroPhotoMachine.report(img);
+        if (img) putArtistImage(activeName, img, "spotify", {
+          spotifyId: match.id
+        });
       }).catch(e => {
         if (e?.name !== "AbortError") heroPhotoMachine.fail();
       });
     });
     return () => ctrl.abort();
   }, [a.id, activeB2B]);
-  var audioRef = React.useRef(null);
-  var [preview, setPreview] = React.useState(null);
-  var [playing, setPlaying] = React.useState(false);
-  var [waveHeights, setWaveHeights] = React.useState([5, 9, 14, 10, 18, 13, 8, 15, 18, 11, 6]);
-  var isSpotifyConnected = () => {
-    var token = localStorage.getItem("spotify_token");
-    var expires = localStorage.getItem("spotify_expires");
-    return !!(token && expires && Date.now() < parseInt(expires));
-  };
-  var previewVisit = React.useRef(null);
-  React.useEffect(() => {
-    previewVisit.current = {};
-    setPreview(null);
-    setPlaying(false);
-    return () => {
-      previewVisit.current = null;
-      var audio = audioRef.current;
-      if (audio) {
-        var vol = audio.volume;
-        var fade = setInterval(() => {
-          vol -= 0.15;
-          if (vol <= 0) {
-            clearInterval(fade);
-            audio.pause();
-            audio.volume = 1;
-          } else audio.volume = vol;
-        }, 30);
-        audioRef.current = null;
-      }
-    };
-  }, [a.id, activeB2B]);
-  React.useEffect(() => {
-    if (!playing) {
-      setWaveHeights([5, 9, 14, 10, 18, 13, 8, 15, 18, 11, 6]);
-      return;
-    }
-    var id = setInterval(() => {
-      setWaveHeights(prev => prev.map(h => Math.max(3, Math.min(20, h + (Math.random() - 0.5) * 7))));
-    }, 120);
-    return () => clearInterval(id);
-  }, [playing]);
-  var handlePreview = async () => {
-    if (!isSpotifyConnected()) return;
-    if (preview === "loading" || preview === "none") return;
-    if (nameLookupHeld(lookupName)) {
-      setPreview("none");
-      return;
-    }
-    if (!preview) {
-      setPreview("loading");
-      var visit = previewVisit.current;
-      var result = await fetchPreviewUrl(lookupName);
-      if (!visit || previewVisit.current !== visit) return;
-      if (!result) {
-        setPreview("none");
-        return;
-      }
-      setPreview(result);
-      audioRef.current = new Audio(result.url);
-      audioRef.current.onended = () => setPlaying(false);
-      audioRef.current.play();
-      setPlaying(true);
-      return;
-    }
-    if (playing) {
-      audioRef.current.pause();
-      setPlaying(false);
-    } else {
-      audioRef.current.play();
-      setPlaying(true);
-    }
-  };
-  var connected = isSpotifyConnected();
   var [heroParallax, setHeroParallax] = React.useState(0);
   var scrollBodyRef = React.useRef(null);
   var spotifyHero = !!heroPhoto && heroSource === "spotify";
-  var spotifyArtistId = heroCacheRec?.spotifyId || spotifyStats?.spotifyId || null;
+  var spotifyArtistId = heroCacheRec?.spotifyId || null;
   var spotifyArtistUrl = spotifyArtistId ? "https://open.spotify.com/artist/" + spotifyArtistId : "https://open.spotify.com/search/" + encodeURIComponent(lookupName) + "/artists";
   var heroControls = backed => React.createElement(React.Fragment, null, React.createElement("button", {
     onClick: () => window._popNav ? window._popNav() : setState({
@@ -1670,6 +1550,7 @@ function _ArtistScreenBody({
     }),
     "aria-label": "Back",
     "data-artist-hero-label": "back",
+    className: "hit",
     style: {
       position: "absolute",
       top: 14,
@@ -1700,60 +1581,7 @@ function _ArtistScreenBody({
       alignItems: "center",
       justifyContent: "flex-end"
     }
-  }, connected && preview !== "none" && React.createElement("button", {
-    onClick: handlePreview,
-    style: {
-      display: "inline-flex",
-      alignItems: "center",
-      gap: 5,
-      background: playing ? "var(--ember)" : backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.18)",
-      backdropFilter: "blur(8px)",
-      border: "1px solid rgba(var(--ink-rgb),0.3)",
-      color: "var(--ink)",
-      cursor: "pointer",
-      borderRadius: 999,
-      padding: "5px 10px",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 9,
-      letterSpacing: 1.2,
-      fontWeight: 700,
-      whiteSpace: "nowrap"
-    }
-  }, preview === "loading" ? React.createElement("span", {
-    style: {
-      width: 8,
-      height: 8,
-      borderRadius: "50%",
-      border: "1.5px solid rgba(var(--ink-rgb),0.4)",
-      borderTopColor: "var(--ink)",
-      animation: "spin 0.75s linear infinite",
-      display: "inline-block"
-    }
-  }) : playing ? React.createElement("svg", {
-    width: "9",
-    height: "9",
-    viewBox: "0 0 24 24",
-    fill: "var(--ink)"
-  }, React.createElement("rect", {
-    x: "6",
-    y: "4",
-    width: "4",
-    height: "16",
-    rx: "1"
-  }), React.createElement("rect", {
-    x: "14",
-    y: "4",
-    width: "4",
-    height: "16",
-    rx: "1"
-  })) : React.createElement("svg", {
-    width: "9",
-    height: "9",
-    viewBox: "0 0 24 24",
-    fill: "var(--ink)"
-  }, React.createElement("path", {
-    d: "M8 5 L19 12 L8 19 Z"
-  })), "PREVIEW"), React.createElement(Pill, {
+  }, React.createElement(Pill, {
     tone: "outline",
     style: {
       background: backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.15)",
@@ -2163,14 +1991,6 @@ function _ArtistScreenBody({
       label: "GOING",
       value: _fmtCount(saveCount)
     });
-    if (spotifyStats?.followers > 0) cells.push({
-      label: "FOLLOWERS",
-      value: _fmtCount(spotifyStats.followers)
-    });
-    if (spotifyStats?.popularity > 0) cells.push({
-      label: "POPULARITY",
-      value: spotifyStats.popularity
-    });
     if (cells.length === 0) return null;
     return React.createElement("div", {
       className: "duo-card",
@@ -2257,14 +2077,14 @@ function _ArtistScreenBody({
   }), React.createElement("div", {
     style: {
       display: "flex",
-      gap: 6,
+      gap: "8px 6px",
       marginBottom: 18,
       flexWrap: "wrap"
     }
   }, [{
     label: "Spotify",
     dot: "var(--spotify)",
-    url: spotifyStats?.spotifyId ? `https://open.spotify.com/artist/${spotifyStats.spotifyId}` : `https://open.spotify.com/search/${encodeURIComponent(lookupName)}/artists`
+    url: spotifyArtistUrl
   }, {
     label: "SoundCloud",
     dot: "var(--brand-soundcloud)",
@@ -2288,6 +2108,7 @@ function _ArtistScreenBody({
   }) => React.createElement("a", {
     key: label,
     "data-artist-link": label,
+    className: "hit",
     href: url,
     target: "_blank",
     rel: "noopener noreferrer",
@@ -2450,91 +2271,7 @@ function _ArtistScreenBody({
         textAlign: "center"
       }
     }, "SOURCE: 1001TRACKLISTS ↗"));
-  })(), connected && spotifyStats && (spotifyStats.popularity > 0 || spotifyStats.followers > 0) && React.createElement("div", {
-    style: {
-      marginBottom: 18
-    }
-  }, React.createElement("div", {
-    style: {
-      background: "var(--paper-2)",
-      border: "1px solid var(--line)",
-      borderRadius: 14,
-      padding: "14px 16px",
-      marginBottom: 8
-    }
-  }, spotifyStats.popularity > 0 && React.createElement("div", {
-    style: {
-      marginBottom: spotifyStats.followers > 0 ? 12 : 0
-    }
-  }, React.createElement("div", {
-    style: {
-      display: "flex",
-      justifyContent: "space-between",
-      marginBottom: 5
-    }
-  }, React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 8,
-      letterSpacing: 1.4,
-      color: "var(--muted)"
-    }
-  }, "POPULARITY"), React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      fontWeight: 700
-    }
-  }, spotifyStats.popularity, " / 100")), React.createElement("div", {
-    style: {
-      height: 5,
-      background: "var(--line-2)",
-      borderRadius: 5,
-      overflow: "hidden"
-    }
-  }, React.createElement("div", {
-    style: {
-      height: "100%",
-      width: `${spotifyStats.popularity}%`,
-      background: `linear-gradient(90deg, rgba(var(--signal-rgb),0.53), var(--signal))`,
-      borderRadius: 5,
-      transition: "width 0.8s ease"
-    }
-  }))), spotifyStats.followers > 0 && React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "baseline",
-      gap: 6
-    }
-  }, React.createElement("span", {
-    "data-artist-stat": true,
-    className: "duo-headline",
-    style: {
-      letterSpacing: -0.5,
-      color: "var(--acc-ink)"
-    }
-  }, _fmtCount(spotifyStats.followers)), React.createElement("span", {
-    className: "mono",
-    style: {
-      fontSize: 8,
-      letterSpacing: 1.3,
-      color: "var(--ink-2)"
-    }
-  }, "SPOTIFY FOLLOWERS"))), spotifyStats.genres?.length > 0 && React.createElement("div", {
-    style: {
-      display: "flex",
-      flexWrap: "wrap",
-      gap: 6
-    }
-  }, spotifyStats.genres.slice(0, 5).map(g => React.createElement("span", {
-    key: g,
-    "data-artist-chip": true,
-    className: "mono",
-    style: {
-      ..._ACCENT_CHIP,
-      letterSpacing: 1
-    }
-  }, g.toUpperCase())))), LASTFM_KEY && lfm === undefined && React.createElement("div", {
+  })(), LASTFM_KEY && lfm === undefined && React.createElement("div", {
     style: {
       marginBottom: 18
     }
@@ -2940,6 +2677,7 @@ function _ArtistScreenBody({
       href: mcSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
+      className: "hit",
       style: {
         fontFamily: "Geist Mono, monospace",
         fontSize: 8,
@@ -3347,6 +3085,7 @@ function _ArtistScreenBody({
     href: tmAffiliateUrl(ev.url, "artist_shows"),
     target: "_blank",
     "data-plk-ticket": "ticketmaster",
+    className: "hit",
     rel: tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer",
     style: {
       flexShrink: 0,
@@ -3521,6 +3260,7 @@ function _ArtistScreenBody({
       href: sl.url,
       target: "_blank",
       rel: "noopener noreferrer",
+      className: "hit",
       style: {
         fontFamily: "Geist Mono, monospace",
         fontSize: 8,
@@ -3548,7 +3288,7 @@ function _ArtistScreenBody({
       }
     }, displaySongs.map((song, si) => {
       var sn = song.name?.toLowerCase();
-      var isBanger = spotifyStats?.topTrackNames?.includes(sn) || lfm?.topTrackNames?.includes(sn);
+      var isBanger = lfm?.topTrackNames?.includes(sn);
       return React.createElement("div", {
         key: si,
         style: {
@@ -3648,106 +3388,7 @@ function _ArtistScreenBody({
       color: "var(--ink)",
       outline: "none"
     }
-  })), connected && React.createElement("div", {
-    style: {
-      background: "var(--ink)",
-      color: "var(--paper)",
-      borderRadius: 16,
-      padding: 14,
-      marginBottom: 16,
-      display: "flex",
-      alignItems: "center",
-      gap: 12
-    }
-  }, React.createElement("button", {
-    onClick: handlePreview,
-    "aria-label": playing ? "Pause preview" : "Play preview",
-    "aria-pressed": playing,
-    style: {
-      width: 44,
-      height: 44,
-      borderRadius: 44,
-      border: "none",
-      background: !connected ? "rgba(var(--ink-rgb),0.1)" : playing ? "var(--ember)" : "#1DB954",
-      cursor: connected && preview !== "none" ? "pointer" : "default",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "center",
-      flexShrink: 0,
-      transition: "background 0.2s"
-    }
-  }, preview === "loading" ? React.createElement("div", {
-    style: {
-      width: 16,
-      height: 16,
-      borderRadius: "50%",
-      border: "2px solid rgba(var(--ink-rgb),0.35)",
-      borderTopColor: "var(--ink)",
-      animation: "spin 0.75s linear infinite"
-    }
-  }) : playing ? React.createElement("svg", {
-    width: "14",
-    height: "14",
-    viewBox: "0 0 24 24",
-    fill: "var(--ink)"
-  }, React.createElement("rect", {
-    x: "5",
-    y: "4",
-    width: "4",
-    height: "16",
-    rx: "1"
-  }), React.createElement("rect", {
-    x: "15",
-    y: "4",
-    width: "4",
-    height: "16",
-    rx: "1"
-  })) : React.createElement("svg", {
-    width: "16",
-    height: "16",
-    viewBox: "0 0 24 24",
-    fill: "var(--ink)"
-  }, React.createElement("path", {
-    d: "M8 5 L19 12 L8 19 Z"
-  }))), React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 16,
-      lineHeight: 1.1
-    }
-  }, preview && typeof preview === "object" ? preview.name : "30-sec Preview"), React.createElement("div", {
-    className: "mono",
-    "data-preview-status": true,
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.2,
-      color: "var(--paper)",
-      opacity: 0.72,
-      marginTop: 3
-    }
-  }, preview === "none" ? "NO PREVIEW AVAILABLE" : preview === "loading" ? "LOADING…" : playing ? "PLAYING · VIA SPOTIFY" : "TAP TO PLAY · 30 SEC")), React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 2,
-      height: 22,
-      flexShrink: 0
-    }
-  }, waveHeights.map((h, i) => React.createElement("div", {
-    key: i,
-    style: {
-      width: 2.5,
-      height: h,
-      background: playing ? i % 2 === 0 ? "var(--ember)" : "#f59a36" : connected ? "#1DB954" : "rgba(var(--ink-rgb),0.2)",
-      borderRadius: 2,
-      transition: "height 0.12s ease, background 0.3s"
-    }
-  })))), React.createElement(PhotoCreditLink, {
+  })), React.createElement(PhotoCreditLink, {
     artist: activeName
   }))), React.createElement("div", {
     style: {

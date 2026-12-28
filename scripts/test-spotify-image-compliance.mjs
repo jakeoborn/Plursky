@@ -15,19 +15,15 @@
 //      Spotify. With no Spotify image, the hero falls to the gradient: no
 //      photo, no source label.
 //   4. A Spotify image expires while the app stays open: storage, the hero
-//      and a mounted useArtistPhoto all let it go at 24 h, whether it came
+//      and a mounted reader all let it go at 24 h, whether it came
 //      from the cache or was fetched in this session.
 //   6. A listener with no Spotify account gets the photo through Plursky's
 //      spotify-artist-image function: the hero shows it with the full logo
 //      linking to that artist, no api.spotify.com call is made without a
 //      token, and once the function answers "not set up" (503) the faces stop
 //      asking for the rest of the session.
-//   5. Song previews are Spotify only (lane ruling 2026-09-24: the iTunes
-//      Search API's previews may only promote store content next to a store
-//      badge). No iTunes call in any app code; old "itunes" preview_urls_v1
-//      entries are pruned at boot and never returned; fetchPreviewUrl never
-//      fetches iTunes; the artist screen shows NO PREVIEW AVAILABLE when
-//      Spotify has none, and plays a Spotify preview when it has one.
+//   5. No song previews from any service: no iTunes call in any app code, and
+//      previews and artist numbers an older version kept are cleared at boot.
 // Images are generated in-page as data: URLs; every artist-image network
 // lookup is stubbed empty, so no refetch can fill a gap the test expects.
 import { chromium } from 'playwright';
@@ -73,14 +69,10 @@ for (const f of readdirSync('.').filter(f => f.endsWith('.jsx'))) {
   check(/_ARTIST_IMAGE_SOURCES = \["spotify"\];/.test(code['chrome.jsx']), 'the cache allows a source other than spotify');
   const itunesAny = app.filter(f => /itunes\.apple\.com/i.test(code[f]));
   check(itunesAny.length === 0, `the iTunes Search API is still called (song previews?) in ${itunesAny.join(', ')}`);
-  check(/source: "spotify"/.test(code['spotify-api.jsx']), 'control: fetchPreviewUrl no longer records a Spotify source');
-  // Spotify is no longer offered as a connection: nothing outside the API
-  // file starts its sign-in, and no screen asks anyone to connect it. A
-  // listener who linked it before keeps a Disconnect.
+  // The one screen that starts the sign-in is Music, behind
+  // spotifyConnectOffered (test-spotify-playlist runs both sides of it).
   const connectCalls = app.filter(f => f !== 'spotify-api.jsx' && /\bstartSpotifyAuth\s*\(/.test(code[f]));
-  check(connectCalls.length === 0, `Spotify sign-in is still started from ${connectCalls.join(', ')}`);
-  const connectCopy = app.filter(f => /["'`>][^"'`<]*\b(re)?connect spotify\b/i.test(code[f]));
-  check(connectCopy.length === 0, `a screen still asks to connect Spotify in ${connectCopy.join(', ')}`);
+  check(connectCalls.join() === 'spotify.jsx', `Spotify sign-in is started from ${connectCalls.join(', ') || 'nowhere'}, expected only spotify.jsx`);
   check(/function startSpotifyAuth\s*\(/.test(code['spotify-api.jsx']), 'control: startSpotifyAuth is not defined where this check looks');
 }
 
@@ -316,16 +308,16 @@ try {
     const img = await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 60; c.height = 40; c.getContext('2d').fillRect(0, 0, 60, 40); return c.toDataURL('image/png'); });
     await page.evaluate(({ name, img, DAY }) => localStorage.setItem('artist_images_v1', JSON.stringify({ [name.toLowerCase()]: { url: img, source: 'spotify', fetchedAt: Date.now() - DAY + 2500, spotifyId: 'EXP' } })), { name: artist.name, img, DAY });
     await page.goto(`http://127.0.0.1:${PORT}/index.html?artist=${encodeURIComponent(artist.id)}`, { waitUntil: 'domcontentloaded' });
-    await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]') && typeof useArtistPhoto === 'function', null, { timeout: 60000 });
-    // A mounted useArtistPhoto consumer, the hook ArtistSwatch uses.
+    await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]') && typeof useArtistPhotoMachine === 'function', null, { timeout: 60000 });
+    // A second mounted reader of the photo machine, beside the hero.
     await page.evaluate(name => {
       const el = document.createElement('div'); el.id = 'photo-probe-root'; document.body.appendChild(el);
-      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhoto(name); return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
+      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhotoMachine(name).url; return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
     }, artist.name);
     await sleep(300);
     const before = await page.evaluate(() => ({ hero: !!document.querySelector('[data-hero="spotify"]'), probe: document.getElementById('photo-probe')?.dataset.p }));
     check(before.hero, '[expiry, cached] control: the Spotify hero was not showing before the entry expired');
-    check(before.probe === 'img', '[expiry, cached] control: useArtistPhoto had no image before the entry expired');
+    check(before.probe === 'img', '[expiry, cached] control: the second reader had no image before the entry expired');
     await sleep(3200);
     const after = await page.evaluate(() => ({
       hero: !!document.querySelector('[data-hero="spotify"]'),
@@ -334,7 +326,7 @@ try {
     }));
     check(after.stored === 0, '[expiry, cached] the Spotify entry is still in storage after 24 h with the app open');
     check(!after.hero, '[expiry, cached] the artist hero still shows the Spotify image after 24 h with the app open');
-    check(after.probe === '', '[expiry, cached] a mounted useArtistPhoto still holds the Spotify image after 24 h');
+    check(after.probe === '', '[expiry, cached] a mounted reader still holds the Spotify image after 24 h');
     await ctx.close();
   }
   // (b) Fetched in this session (the hero's own Spotify search), then the
@@ -351,7 +343,7 @@ try {
     // refetch cannot put the old image back. Other faces on the page (the
     // stage-night neighbours) search too and never get it. Two consumers
     // search for the artist: the hero's own fetch and the strip's photo
-    // queue (useArtistPhoto for the artist's own face), and which asks
+    // queue (another reader of the same act), and which asks
     // first depends on which neighbours already hold a ledger portrait, so
     // the stub must not assume the hero's search is the first one.
     let served = 0, hit = false, expired = false;
@@ -400,7 +392,7 @@ try {
   }
   // (c) f24: the strip's photo queue caches the artist AFTER the hero mounted
   // and the hero's own search came back empty. The hero and a mounted
-  // useArtistPhoto must re-read the store and show the entry, with no second
+  // reader must re-read the store and show the entry, with no second
   // search for the artist; a write for another artist must not reach them.
   {
     const ctx = await newCtx(393, null);
@@ -420,7 +412,7 @@ try {
     await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]') && typeof putArtistImage === 'function', null, { timeout: 60000 });
     await page.evaluate(name => {
       const el = document.createElement('div'); el.id = 'photo-probe-root'; document.body.appendChild(el);
-      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhoto(name); return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
+      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhotoMachine(name).url; return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
     }, artist.name);
     await sleep(1500);
     const read = () => page.evaluate(() => ({ hero: !!document.querySelector('[data-hero="spotify"]'), probe: document.getElementById('photo-probe')?.dataset.p }));
@@ -435,7 +427,7 @@ try {
     await sleep(300);
     const after = await read();
     check(after.hero, '[f24] the hero ignores a cache entry written after it mounted (the strip queue asked first)');
-    check(after.probe === 'img', '[f24] a mounted useArtistPhoto ignores a cache entry written after it mounted');
+    check(after.probe === 'img', '[f24] a mounted reader ignores a cache entry written after it mounted');
     check(mine === searched, `[f24] the write set off another search for the artist (${searched} → ${mine})`);
     await ctx.close();
   }
@@ -470,130 +462,80 @@ try {
     await page.close(); mode = 'off'; asked = 0;
     const page2 = await ctx.newPage(); await boot(page2);
     await page2.evaluate(() => localStorage.setItem('artist_images_v1', '{}'));
-    // Six faces with no stored photo ask through the photo queue at once.
-    const faces = await page2.evaluate(() => {
-      const names = window.ARTISTS.filter(x => !getPermanentArtistImage(x.name)).slice(0, 6).map(x => x.name);
-      const el = document.createElement('div'); document.body.appendChild(el);
-      ReactDOM.createRoot(el).render(React.createElement(React.Fragment, null, names.map(n =>
-        React.createElement(function Probe() { useArtistPhoto(n); return null; }, { key: n }))));
+    // Six artist pages' worth of asks, one after the other.
+    const faces = await page2.evaluate(async () => {
+      const names = window.ARTISTS.filter(x => !getPermanentArtistImage(x.name) && !nameLookupHeld(x.name)).slice(0, 6).map(x => x.name);
+      for (const n of names) await _fetchProxyPhoto(n);
       return names.length;
     });
-    await sleep(3000);
     const after = await page2.evaluate(async () => (await _fetchProxyPhoto('Plursky Probe Name')) === null && !_photoProxyUsable());
-    check(faces === 6 && asked === 1 && after, `[proxy] after a 503 the faces kept asking the function (${asked} asks for ${faces} faces; off: ${after})`);
+    check(faces === 6 && asked === 1 && after, `[proxy] after a 503 the app kept asking the function (${asked} asks for ${faces} artists; off: ${after})`);
     await ctx.close();
   }
 
-  // ── 5. Song previews: Spotify only ────────────────────────────────────────
+  // ── 5. Nothing an older version kept survives a boot, and nothing plays ───
   {
-    const SP = 'https://p.scdn.co/mp3-preview/plursky-test';
-    const IT = 'https://audio-ssl.itunes.apple.com/itunes-assets/test.m4a';
     const ctx = await newCtx(393, null);
-    await ctx.addInitScript(({ IT, SP }) => {
-      if (sessionStorage.getItem('seeded_previews')) return;
-      sessionStorage.setItem('seeded_previews', '1');
-      localStorage.setItem('preview_urls_v1', JSON.stringify({
-        'old itunes':   { url: IT, name: 'Old', source: 'itunes' },
-        'no source':    { url: IT, name: 'Bare' },
-        'kept spotify': { url: SP, name: 'Kept', source: 'spotify' },
-      }));
-    }, { IT, SP });
     await ctx.addInitScript(() => {
-      window.__played = [];
-      HTMLMediaElement.prototype.play = function () { window.__played.push(this.src); return Promise.resolve(); };
+      if (sessionStorage.getItem('seeded_old')) return;
+      sessionStorage.setItem('seeded_old', '1');
+      localStorage.setItem('preview_urls_v1', JSON.stringify({ x: { url: 'https://p.scdn.co/mp3-preview/x', name: 'x', source: 'spotify' } }));
+      localStorage.setItem('spotify_artist_data_v1', JSON.stringify({ x: { popularity: 50, followers: 9 } }));
+      localStorage.setItem('spotify_profile', JSON.stringify({ id: 'u', name: 'U', email: 'u@example.com', image: null, country: 'US', product: 'premium' }));
     });
     const page = await ctx.newPage();
-    const itunesReqs = []; let trackMode = 'none'; let trackSearches = 0;
-    page.on('request', r => { if (/itunes\.apple\.com|mzstatic\.com/.test(r.url())) itunesReqs.push(r.url()); });
-    await page.route(/api\.spotify\.com\/v1\/search/, r => {
-      if (!/type=track/.test(r.request().url())) return r.fulfill({ status: 200, contentType: 'application/json', body: '{}' });
-      trackSearches++;
-      const items = trackMode === 'preview'
-        ? [{ name: 'Test Song', preview_url: SP, artists: [{ name: 'x' }] }]
-        : [{ name: 'No Preview Song', preview_url: null, artists: [{ name: 'x' }] }];
-      return r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify({ tracks: { items } }) });
-    });
     await boot(page);
+    const left = await page.evaluate(() => ({ previews: localStorage.getItem('preview_urls_v1'), stats: localStorage.getItem('spotify_artist_data_v1'), profile: JSON.parse(localStorage.getItem('spotify_profile') || 'null') }));
+    check(left.previews === null && left.stats === null, `boot kept old Spotify previews or artist numbers (${JSON.stringify(left)})`);
+    check(left.profile?.name === 'U' && Object.keys(left.profile).sort().join() === 'id,image,name', `boot kept more of the Spotify profile than id, name and picture (${JSON.stringify(left.profile)})`);
+    const artist = await page.evaluate(() => window.ARTISTS.find(x => x.start && !/\bb2b\b/i.test(x.name)).id);
+    await page.evaluate(id => window._pushNav({ artist: id }), artist); await sleep(800);
+    check(await page.locator('[aria-label="Play preview"]').count() === 0, 'an artist page offers a song preview');
 
-    // 5a. Boot prune.
-    const pruned = await page.evaluate(() => JSON.parse(localStorage.getItem('preview_urls_v1') || '{}'));
-    check(!('old itunes' in pruned), 'boot prune kept an iTunes song preview in preview_urls_v1');
-    check(!('no source' in pruned), 'boot prune kept a preview entry with no source');
-    check(pruned['kept spotify']?.url === SP, 'control: boot prune dropped a Spotify preview');
+    // Lists never show a Spotify photo, even one the artist page has stored:
+    // a small face has no room for the logo and the link to that artist.
+    const faces = await page.evaluate(async (img) => {
+      const n = 'Plursky Small Face', own = window.ARTISTS.map(a => a.name).find(x => getPermanentArtistImage(x));
+      putArtistImage(n, img, 'spotify', { spotifyId: 'x' });
+      const host = document.body.appendChild(document.createElement('div'));
+      const pair = name => [React.createElement(DuoFace, { key: name + 1, name, size: 42 }), React.createElement(ArtistSwatch, { key: name + 2, artist: { name }, size: 48 })];
+      ReactDOM.createRoot(host).render(React.createElement('div', null, React.createElement('p', null, pair(n)), own && React.createElement('section', null, pair(own))));
+      await new Promise(r => setTimeout(r, 500));
+      return { stored: getArtistImage(n)?.source, spotify: host.querySelectorAll('p img').length, own: host.querySelectorAll('section img').length };
+    }, 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==');
+    check(faces.stored === 'spotify' && faces.own === 2, `control: no stored Spotify photo, or our own photo is missing from small faces (${JSON.stringify(faces)})`);
+    check(faces.spotify === 0, `a list face shows a Spotify photo (${faces.spotify})`);
 
-    // 5b. fetchPreviewUrl.
-    const r = await page.evaluate(async ({ IT }) => {
-      const out = {};
-      const cache = () => JSON.parse(localStorage.getItem('preview_urls_v1') || '{}');
-      // An iTunes entry written after boot (e.g. by an older tab) is still refused.
-      localStorage.setItem('preview_urls_v1', JSON.stringify({ ...cache(), 'late itunes': { url: IT, name: 'Late', source: 'itunes' } }));
-      out.late = await fetchPreviewUrl('Late Itunes');
-      out.lateCached = 'late itunes' in cache();
-      out.kept = await fetchPreviewUrl('Kept Spotify');
-      localStorage.removeItem('spotify_token');
-      out.noToken = await fetchPreviewUrl('Nobody Here');
-      localStorage.setItem('spotify_token', 'test-token');
-      out.noPreview = await fetchPreviewUrl('Silent Artist');
-      out.noPreviewCached = 'silent artist' in cache();
-      return out;
-    }, { IT });
-    check(r.late === null, `fetchPreviewUrl returned a cached iTunes preview (${JSON.stringify(r.late)})`);
-    check(!r.lateCached, 'fetchPreviewUrl left an iTunes entry in preview_urls_v1');
-    check(r.kept?.url === SP && r.kept?.source === 'spotify', 'control: a cached Spotify preview was not returned');
-    check(r.noToken === null, 'fetchPreviewUrl found a preview with no Spotify connection');
-    check(r.noPreview === null, 'fetchPreviewUrl found a preview when Spotify has none');
-    check(!r.noPreviewCached, 'fetchPreviewUrl cached a missing preview');
-    trackMode = 'preview';
-    const found = await page.evaluate(async () => ({ res: await fetchPreviewUrl('Loud Artist'), cached: JSON.parse(localStorage.getItem('preview_urls_v1') || '{}')['loud artist'] || null }));
-    check(found.res?.url === SP && found.res?.source === 'spotify' && found.cached?.source === 'spotify', `control: a Spotify preview was not found and cached (${JSON.stringify(found)})`);
-    check(trackSearches >= 2, `control: Spotify track search was not reached (${trackSearches})`);
-
-    // 5c. The artist screen's preview row. Fresh artist each state; the
-    // cache is cleared so every state asks Spotify.
-    const artist = await page.evaluate(() => { const a = window.ARTISTS.find(x => x.start && !/\bb2b\b/i.test(x.name)); return { id: a.id, name: a.name }; });
-    const state = async (mode, connected) => {
-      trackMode = mode;
-      await page.evaluate((connected) => {
-        localStorage.setItem('preview_urls_v1', '{}');
-        if (connected) { localStorage.setItem('spotify_token', 'test-token'); localStorage.setItem('spotify_expires', String(Date.now() + 3600000)); }
-        else { localStorage.removeItem('spotify_token'); localStorage.removeItem('spotify_expires'); }
-      }, connected);
-      await page.goto(`http://127.0.0.1:${PORT}/index.html?artist=${encodeURIComponent(artist.id)}`, { waitUntil: 'domcontentloaded' });
-      if (!connected) {
-        // No connection is offered, so the row is not drawn at all. Wait for
-        // the artist's own screen (its name) before reading what is there.
-        await page.waitForFunction(n => document.body.innerText.toLowerCase().includes(n.toLowerCase()), artist.name, { timeout: 60000 });
-        await sleep(600);
-        return page.evaluate(() => ({ text: document.body.innerText, played: window.__played.slice(), row: !!document.querySelector('[aria-label="Play preview"], [data-preview-status]') }));
-      }
-      await page.waitForFunction(() => !!document.querySelector('[aria-label="Play preview"]'), null, { timeout: 60000 });
-      await page.click('[aria-label="Play preview"]');
-      await sleep(600);
-      return page.evaluate(() => {
-        // The status line must be readable on the (inverted) card: its colour
-        // differs from the nearest painted background by a real luminance gap.
-        const el = document.querySelector('[data-preview-status]');
-        const rgb = c => (c.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
-        const lum = ([r, g, b]) => [r, g, b].map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }).reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0);
-        let bgEl = el; while (bgEl && /rgba\(0, 0, 0, 0\)|transparent/.test(getComputedStyle(bgEl).backgroundColor)) bgEl = bgEl.parentElement;
-        // Composite the line's opacity over the card, as the browser paints it.
-        const a = Number(getComputedStyle(el).opacity), bgc = rgb(getComputedStyle(bgEl).backgroundColor);
-        const fgc = rgb(getComputedStyle(el).color).map((v, i) => a * v + (1 - a) * bgc[i]);
-        const fg = lum(fgc), bg = lum(bgc);
-        const ratio = (Math.max(fg, bg) + 0.05) / (Math.min(fg, bg) + 0.05);
-        return { text: document.body.innerText, played: window.__played.slice(), status: el?.innerText || '', ratio };
+    // Disconnect while the scan is still out: its late answer saves nothing.
+    // The control lets the same scan finish and must see it save.
+    const late = async (disconnect) => {
+      let asked = 0;
+      await page.unroute(/api\.spotify\.com/).catch(() => {});
+      await page.route(/api\.spotify\.com/, async r => {
+        asked++;
+        const name = await page.evaluate(() => window.ARTISTS[0].name);
+        await sleep(1500);
+        const items = [{ id: 's1', name, genres: [], images: [] }];
+        await r.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(/top\/artists/.test(r.request().url()) ? { items } : /following/.test(r.request().url()) ? { artists: { items: [] } } : { items: [] }) }).catch(() => {});
       });
+      await page.evaluate(() => {
+        localStorage.setItem('spotify_token', 't'); localStorage.setItem('spotify_expires', String(Date.now() + 3600000));
+        localStorage.removeItem('spotify_matched_ids_v1');
+        window._pushNav({ artist: null, tab: 'spotify', spotifyConnected: true });
+      });
+      const button = page.getByRole('button', { name: 'Disconnect Spotify' });
+      await button.waitFor({ timeout: 10000 });
+      while (!asked) await sleep(50);
+      if (disconnect) await button.click();
+      await sleep(4500);
+      const kept = await page.evaluate(() => localStorage.getItem('spotify_matched_ids_v1'));
+      if (!disconnect) await button.click();
+      await page.evaluate(() => window._pushNav({ tab: 'me' })); await sleep(300);
+      return kept;
     };
-    const none = await state('none', true);
-    check(none.status === 'NO PREVIEW AVAILABLE', `[artist] Spotify has no preview, but the status line says "${none.status}"`);
-    check(none.ratio >= 4.5, `[artist] the preview status line is unreadable on its card (contrast ${none.ratio.toFixed(2)}:1, need 4.5)`);
-    check(none.played.length === 0, `[artist] audio played with no Spotify preview: ${none.played.join(', ')}`);
-    const off = await state('preview', false);
-    check(!off.row && !/CONNECT SPOTIFY/i.test(off.text) && off.played.length === 0, `[artist] with Spotify disconnected, the preview row must be absent, ask nobody to connect and play nothing (row ${off.row}, played ${off.played.length})`);
-    const on = await state('preview', true);
-    check(on.played.length === 1 && on.played[0] === SP, `[artist] control: the Spotify preview did not play (${on.played.join(', ')})`);
-    check(/PLAYING · VIA SPOTIFY/.test(on.text), '[artist] control: the playing Spotify preview is not labelled VIA SPOTIFY');
-    check(itunesReqs.length === 0, `iTunes was requested: ${itunesReqs.slice(0, 3).join(', ')}`);
+    const finished = await late(false), cut = await late(true);
+    check(!!finished && finished !== '[]', `control: a finished scan saved no matches (${finished})`);
+    check(cut === null, `a scan that finished after Disconnect saved its matches again (${cut})`);
     await ctx.close();
   }
   await browser.close();

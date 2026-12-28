@@ -671,26 +671,6 @@ try {
     if (k && /^tadb_.+_v\d+$/.test(k)) localStorage.removeItem(k);
   }
 } catch {}
-function _previewPlayable(e) {
-  return !!e && e.source === "spotify" && typeof e.url === "string" && /^https:\/\//.test(e.url);
-}
-function _prunePreviewCache() {
-  try {
-    var raw = localStorage.getItem("preview_urls_v1");
-    if (!raw) return {};
-    var all = JSON.parse(raw) || {};
-    var kept = {};
-    for (var _k of Object.keys(all)) if (_previewPlayable(all[_k])) kept[_k] = all[_k];
-    if (Object.keys(kept).length !== Object.keys(all).length) localStorage.setItem("preview_urls_v1", JSON.stringify(kept));
-    return kept;
-  } catch {
-    try {
-      localStorage.removeItem("preview_urls_v1");
-    } catch {}
-    return {};
-  }
-}
-_prunePreviewCache();
 function SpotifyFullLogo({
   height = 21,
   title = "Spotify"
@@ -715,45 +695,6 @@ function SpotifyFullLogo({
     d: "m803.56,98.29c.82-.6,1.23-1.4,1.23-2.39s-.4-1.83-1.2-2.43c-.8-.6-1.96-.9-3.48-.9h-5.36v11.2h2.59v-4.45h1.41l3.41,4.45h3.18l-3.73-4.72c.79-.15,1.46-.4,1.96-.77Zm-3.86-.99h-2.36v-2.74h2.45c.73,0,1.29.11,1.68.34.39.23.59.58.59,1.06,0,.45-.21.79-.61,1.01-.41.23-.99.34-1.75.34Z"
   }));
 }
-function SpotifyPhotoCredit({
-  names
-}) {
-  var list = (names || []).filter(Boolean);
-  var has = () => list.some(n => getArtistImage(n)?.source === "spotify");
-  var [show, setShow] = React.useState(has);
-  var sig = list.join("|");
-  React.useEffect(() => {
-    setShow(has());
-    var on = () => setShow(has());
-    window.addEventListener(ARTIST_IMAGES_WRITTEN, on);
-    window.addEventListener(ARTIST_IMAGES_EXPIRED, on);
-    return () => {
-      window.removeEventListener(ARTIST_IMAGES_WRITTEN, on);
-      window.removeEventListener(ARTIST_IMAGES_EXPIRED, on);
-    };
-  }, [sig]);
-  if (!show) return null;
-  return React.createElement("a", {
-    href: "https://open.spotify.com",
-    target: "_blank",
-    rel: "noopener noreferrer",
-    "data-spotify-attribution": "list",
-    "aria-label": "Artist photos from Spotify",
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 8,
-      padding: "14px 0 6px",
-      color: "var(--ink-2)",
-      fontSize: 12,
-      textDecoration: "none"
-    }
-  }, React.createElement("span", null, "Artist photos from"), React.createElement(SpotifyFullLogo, {
-    height: 21
-  }));
-}
-var _photoQueue = [];
-var _photoActive = false;
 var SPOTIFY_PHOTO_PROXY_URL = "https://pzoijbqsbbwyuyjinjtj.functions.supabase.co/spotify-artist-image";
 var _photoProxyOff = false;
 var _photoProxyPausedUntil = 0;
@@ -816,51 +757,6 @@ function _fetchProxyPhoto(billed) {
       spotifyId: d.spotifyId || null
     };
   }).catch(() => null);
-}
-function _drainPhotoQueue() {
-  if (_photoActive || !_photoQueue.length) return;
-  _photoActive = true;
-  var {
-    name,
-    resolve
-  } = _photoQueue.shift();
-  var next = () => {
-    _photoActive = false;
-    setTimeout(_drainPhotoQueue, 150);
-  };
-  if (!_spotifyTokenValid()) {
-    if (!_photoProxyUsable()) {
-      _photoActive = false;
-      resolve(null);
-      _drainPhotoQueue();
-      return;
-    }
-    _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
-    return;
-  }
-  var look = photoLookupName(name);
-  fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`, {
-    headers: {
-      Authorization: "Bearer " + localStorage.getItem("spotify_token")
-    }
-  }).then(r => r.ok ? r.json() : null).then(d => {
-    var match = _spotifyExactArtist(d?.artists?.items, look);
-    var img = match?.images?.[0]?.url || null;
-    if (img) putArtistImage(name, img, "spotify", {
-      spotifyId: match.id
-    });
-    resolve(img);
-  }).catch(() => resolve(null)).finally(next);
-}
-function _queuePhoto(name) {
-  if (nameLookupHeld(name)) return Promise.resolve(null);
-  return new Promise(resolve => {
-    _photoQueue.push({
-      name,
-      resolve
-    });
-    _drainPhotoQueue();
-  });
 }
 var ARTIST_PHOTO_EVENTS = ["MOUNT", "PARAM_CHANGE", "CACHE_HIT", "CACHE_MISS", "FETCH_RESOLVE", "FETCH_MISS", "FETCH_REJECT", "CACHE_WRITTEN", "CACHE_EXPIRED", "RETRY", "ONLINE", "UNMOUNT"];
 var _apEmpty = ctx => ({
@@ -1115,20 +1011,15 @@ function useArtistPhotoMachine(name, {
     noLookup
   };
 }
-function useArtistPhoto(name) {
-  return useArtistPhotoMachine(name, {
-    lookup: _queuePhoto,
-    canFetch: () => _spotifyTokenValid() || _photoProxyUsable()
-  }).url;
-}
 function ArtistSwatch({
   artist,
   size = 44
 }) {
-  var photo = useArtistPhoto(artist.name);
-  var rec = getArtistImage(artist.name);
+  var rec = getPermanentArtistImage(artist.name);
+  var photo = rec && rec.url;
   var initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return React.createElement("div", {
+    "data-photo-source": rec ? rec.source : "initials",
     style: {
       width: size,
       height: size,
@@ -1155,7 +1046,7 @@ function ArtistSwatch({
       height: "100%",
       objectFit: "cover",
       objectPosition: "center 15%",
-      ...(rec && rec.url === photo ? artistFaceStyle(rec) : null)
+      ...artistFaceStyle(rec)
     }
   }) : initials);
 }
@@ -1430,8 +1321,8 @@ function DuoFace({
   className = "",
   tone = (null)
 }) {
-  var resolved = useArtistPhoto(name);
-  var rec = getArtistImage(name);
+  var rec = getPermanentArtistImage(name);
+  var resolved = rec && rec.url;
   var [failed, setFailed] = React.useState(null);
   var photo = resolved && resolved !== failed ? resolved : null;
   return React.createElement("span", {
@@ -1454,7 +1345,7 @@ function DuoFace({
   }, photo ? React.createElement("img", {
     src: photo,
     alt: "",
-    style: rec && rec.url === photo ? artistFaceStyle(rec) : null,
+    style: artistFaceStyle(rec),
     onError: () => setFailed(photo)
   }) : _duoInitials(name));
 }
@@ -2477,7 +2368,7 @@ function _setPersonWeekend(cfg, evidence) {
   var w1 = 0,
     w2 = 0;
   for (var runs of Object.values(evidence || {})) for (var r of runs || []) if (r.from >= cut) w2++;else w1++;
-  for (var _k2 of Object.values(getSetSummary(cfg.id) || {})) if (_k2 && _k2.weekend === "W2") w2++;else if (_k2 && _k2.weekend === "W1") w1++;
+  for (var _k of Object.values(getSetSummary(cfg.id) || {})) if (_k && _k.weekend === "W2") w2++;else if (_k && _k.weekend === "W1") w1++;
   if (w1 !== w2) return w2 > w1 ? "W2" : "W1";
   var chosen = typeof chosenWeekend === "function" ? chosenWeekend(cfg) : null;
   if (chosen) return chosen;
@@ -2516,7 +2407,7 @@ function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
       var v = attendanceVerdict(a, iv, c);
       if (v.verdict === "none") continue;
       var row = {};
-      for (var _k3 of _SET_SUMMARY_FIELDS) if (v[_k3] !== undefined) row[_k3] = v[_k3];
+      for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];
       var wk = _setEvidenceWeekend(a, c, iv[a.stage]);
       if (wk) row.weekend = wk;
       out[a.id] = row;
@@ -2555,14 +2446,14 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (manual === "absent") return null;
   var kept = !manual && getSetSummary(cfg.id);
   if (kept && kept[a.id]) {
-    var _k4 = kept[a.id];
+    var _k3 = kept[a.id];
     return {
-      ..._k4,
+      ..._k3,
       span: null,
       manual: null,
       kept: true,
-      label: attendanceVerdictLabel(_k4),
-      receipt: attendanceReceipt(_k4)
+      label: attendanceVerdictLabel(_k3),
+      receipt: attendanceReceipt(_k3)
     };
   }
   var iv = setTrackEvidence(cfg);
@@ -6276,7 +6167,6 @@ Object.assign(window, {
   ArtistSwatch,
   Wordmark,
   photoLookupName,
-  useArtistPhoto,
   useArtistPhotoMachine,
   ARTIST_PHOTO_MACHINE,
   artistFaceStyle,
@@ -6287,7 +6177,6 @@ Object.assign(window, {
   putArtistImages,
   PhotoCreditLink,
   SpotifyFullLogo,
-  SpotifyPhotoCredit,
   SPOTIFY_IMAGE_TTL_MS,
   _fetchProxyPhoto,
   nameLookupHeld,

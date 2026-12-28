@@ -431,7 +431,7 @@ async function _saveCanvasImage(canvas, { filename, title }) {
 }
 
 // ── FESTIVAL YEAR CARD (v226 · integrations #6) ─────────────────────
-// Spotify-Wrapped-style ANNUAL share card: aggregates every festival
+// ANNUAL share card: aggregates every festival
 // attended this year (archive snapshots + the live festival) into one
 // 1080×1920 story-format image. Modeled on Goodreads "Year in Books"
 // (annual stat card) + the existing weekend card's visual system so the
@@ -936,27 +936,6 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
     ctx.textAlign = "left";
   }
 
-  // W4: Spotify listening overlay
-  if (_isPlusSub() && artist) {
-    const cache = window._spotifyArtistCache || {};
-    const entry = cache[artist.name?.toLowerCase()];
-    const playCount = entry?.playCount || entry?.topTrackPop;
-    if (playCount) {
-      const fadeOverlay = Math.min(1, Math.max(0, (segProgress - 0.2) * 3));
-      ctx.globalAlpha = fadeOverlay * 0.9;
-      ctx.fillStyle = "rgba(0,0,0,0.5)";
-      const pillW = 320, pillH = 36, pillX = 60, pillY = 60;
-      ctx.beginPath();
-      ctx.roundRect(pillX, pillY, pillW, pillH, pillH / 2);
-      ctx.fill();
-      ctx.fillStyle = "#1DB954";
-      ctx.font = "700 11px 'Geist Mono', monospace";
-      ctx.textAlign = "left";
-      ctx.fillText(`♫ YOU'VE PLAYED THIS ARTIST ${playCount}× ON SPOTIFY`, pillX + 16, pillY + 23);
-      ctx.globalAlpha = 1;
-    }
-  }
-
   if (!_isPlusSub()) {
     ctx.save();
     ctx.translate(W / 2, H / 2);
@@ -1152,7 +1131,7 @@ async function _shareScopedRecap({ scope, artist, night, moments, audioUrl, temp
   });
 }
 
-async function _shareRecapVideo({ moments, audioUrl, template, title, subtitle, accent, recap, format }) {
+async function _shareRecapVideo({ moments, audioUrl = null, template, title, subtitle, accent, recap, format }) {
   const gate = _canShare(); if (!gate.allowed) { _showShareLimitToast(); return false; }
   _videoProgress(true, 0);
   let blob, unplayable = 0, loaded = null;   // null: it broke before counting
@@ -2048,9 +2027,6 @@ async function _renderCrewComparison(myName, myState, otherName, otherArtistIds)
   const myTopStage = _topStageFor(mySaved, artists, stages);
   const theirTopStage = _topStageFor(theirSaved, artists, stages);
 
-  const myGem = _hiddenGemFor(mySaved, artists);
-  const theirGem = _hiddenGemFor(theirSaved, artists);
-
   const midX = W / 2;
   const colL = W * 0.25, colR = W * 0.75;
 
@@ -2070,7 +2046,6 @@ async function _renderCrewComparison(myName, myState, otherName, otherArtistIds)
     { label: "IN COMMON", left: `${overlap.length}`, right: `${overlap.length}`, highlight: true },
     { label: "UNIQUE PICKS", left: `${myOnly.length}`, right: `${theirOnly.length}` },
     { label: "TOP STAGE", left: myTopStage?.name?.toUpperCase() || "—", right: theirTopStage?.name?.toUpperCase() || "—" },
-    { label: "HIDDEN GEM", left: myGem || "—", right: theirGem || "—" },
   ];
 
   let rowY = 400;
@@ -2134,17 +2109,6 @@ function _topStageFor(savedIds, artists, stages) {
   let topId = null, topN = 0;
   for (const [sid, n] of counts) { if (n > topN) { topId = sid; topN = n; } }
   return topId ? stages.find(s => s.id === topId) : null;
-}
-
-function _hiddenGemFor(savedIds, artists) {
-  let gem = null, lowestPop = Infinity;
-  for (const id of savedIds) {
-    const a = artists.find(x => x.id === id);
-    if (!a) continue;
-    const pop = a.spotifyPop ?? a.popularity ?? 50;
-    if (pop < lowestPop) { lowestPop = pop; gem = a.name; }
-  }
-  return gem;
 }
 
 async function _shareCrewComparison(myName, myState, otherName, otherArtistIds) {

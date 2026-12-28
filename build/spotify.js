@@ -5,8 +5,6 @@ function SpotifyScreen({
   var connected = state.spotifyConnected;
   var [spotifyArtists, setSpotifyArtists] = React.useState(null);
   var [saveFlash, setSaveFlash] = React.useState(false);
-  var [playlistCount, setPlaylistCount] = React.useState(null);
-  var [showAllArtists, setShowAllArtists] = React.useState(false);
   var [scanProgress, setScanProgress] = React.useState("");
   var [amConnected, setAmConnected] = React.useState(() => !!localStorage.getItem("am_user_token"));
   var [amArtists, setAmArtists] = React.useState(null);
@@ -15,20 +13,20 @@ function SpotifyScreen({
   React.useEffect(() => {
     if (!connected) {
       setSpotifyArtists([]);
-      setPlaylistCount(null);
       setScanProgress("");
       return;
     }
+    var epoch = _spotifyEpoch;
     fetchSpotifyTopArtists(msg => setScanProgress(msg)).then(artists => {
+      if (epoch !== _spotifyEpoch) return;
       setScanProgress("");
       if (artists === null) {
-        setState({
-          ...state,
+        setState(s => ({
+          ...s,
           spotifyConnected: false
-        });
+        }));
       } else {
         setSpotifyArtists(artists);
-        setPlaylistCount(artists._playlistCount ?? null);
         try {
           var ids = matchLineupArtists(artists).map(a => a._realId || a.id);
           localStorage.setItem('spotify_matched_ids_v1', JSON.stringify(ids));
@@ -81,17 +79,13 @@ function SpotifyScreen({
   };
   var amMatched = amArtists ? matchLineupArtists(amArtists) : [];
   var matched = matchLineupArtists(spotifyArtists);
-  var {
-    topGenres,
-    stageRecs
-  } = spotifyArtists?.length ? analyzeGenres(spotifyArtists) : {
-    topGenres: [],
-    stageRecs: []
-  };
-  var maxCount = topGenres[0]?.count || 1;
-  var discoveries = spotifyArtists?.length ? getDiscoveries(spotifyArtists, matched, state.saved, 8) : [];
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   var bigNames = useBigNames(6);
+  var headliners = useBigNames(30, true) || [];
+  var lineupPicks = headliners.map(a => a.id);
+  var tasteNames = headliners.filter(a => _amActs(a.name).length === 1 && !_amJointActs(a.name).length && !nameLookupHeld(a.name));
+  var hasSaved = savedInLineup(state.saved).length > 0;
+  var hasSongs = (window._collectMomentSongs?.() || []).length > 0;
   var faces = matched.length || connected && spotifyArtists === null ? [] : bigNames || [];
   var tiles = faces.length === 6 ? faces : faces.slice(0, 3);
   var showTiles = tiles.length >= 3;
@@ -119,7 +113,8 @@ function SpotifyScreen({
     style: {
       padding: "10px 20px 94px"
     }
-  }, (connected || savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && React.createElement("div", {
+  }, APPLE_DEV_TOKEN && (hasSaved || hasSongs || lineupPicks.length > 0) && React.createElement("div", {
+    "data-soundtrack-card": true,
     style: {
       borderRadius: 20,
       padding: 20,
@@ -131,114 +126,43 @@ function SpotifyScreen({
     }
   }, React.createElement(SoundtrackBand, {
     saved: state.saved
-  }), connected && React.createElement("svg", {
-    width: "36",
-    height: "36",
-    viewBox: "0 0 24 24",
-    style: {
-      position: "absolute",
-      top: 16,
-      right: 16
-    }
-  }, React.createElement("circle", {
-    cx: "12",
-    cy: "12",
-    r: "11",
-    fill: "var(--spotify)"
-  }), React.createElement("path", {
-    d: "M6 10 Q12 8 18 11",
-    stroke: "var(--paper)",
-    strokeWidth: "1.6",
-    strokeLinecap: "round",
-    fill: "none"
-  }), React.createElement("path", {
-    d: "M7 13 Q12 11.5 17 14",
-    stroke: "var(--paper)",
-    strokeWidth: "1.4",
-    strokeLinecap: "round",
-    fill: "none"
-  }), React.createElement("path", {
-    d: "M8 15.8 Q12 14.5 16 16.5",
-    stroke: "var(--paper)",
-    strokeWidth: "1.2",
-    strokeLinecap: "round",
-    fill: "none"
-  })), React.createElement("div", {
+  }), React.createElement("div", {
     className: "duo-label duo-ink2",
     style: {
       marginBottom: 8,
       maxWidth: "calc(100% - 48px)"
     }
-  }, connected ? "SPOTIFY CONNECTED" : "YOUR SOUNDTRACK"), React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 24,
-      lineHeight: 1.05,
-      letterSpacing: -0.3,
-      marginBottom: 10,
-      maxWidth: "78%"
-    }
-  }, connected ? React.createElement(React.Fragment, null, "Your lineup is ", React.createElement("span", {
-    style: {
-      fontStyle: "italic"
-    }
-  }, "personalised")) : React.createElement(React.Fragment, null, "Your saved sets, as a ", React.createElement("span", {
-    style: {
-      fontStyle: "italic"
-    }
-  }, "playlist"))), React.createElement("div", {
+  }, "YOUR SOUNDTRACK"), React.createElement(TasteMix, {
+    key: FESTIVAL_CONFIG.id,
+    state: state,
+    setState: setState,
+    library: amArtists,
+    suggestions: tasteNames
+  }), React.createElement("div", {
     style: {
       fontSize: 14,
-      opacity: 0.75,
+      color: "var(--muted)",
       lineHeight: 1.5,
-      marginBottom: 16
+      margin: "20px 0 10px",
+      paddingTop: 16,
+      borderTop: "1px solid var(--line)"
     }
-  }, connected ? matched.length ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.` : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below." : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."), React.createElement("div", {
+  }, hasSaved || hasSongs ? "Or a playlist of the sets you saved, the songs found in your moments, or the lineup's big names." : "Or a playlist of the lineup's big names."), React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
       flexWrap: "wrap"
     }
-  }, connected && matched.length > 0 && React.createElement("button", {
-    onClick: handleSaveAll,
-    style: {
-      background: saveFlash ? "var(--signal)" : "var(--spotify)",
-      color: saveFlash ? "var(--on-signal)" : "var(--on-spotify)",
-      border: "none",
-      borderRadius: 999,
-      padding: "10px 16px",
-      cursor: "pointer",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 600,
-      transition: "background 0.3s"
-    }
-  }, saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`), savedInLineup(state.saved).length > 0 && React.createElement(AppleMusicPlaylistButton, {
+  }, hasSaved && React.createElement(AppleMusicPlaylistButton, {
     state: state
-  }), (window._collectMomentSongs?.() || []).length > 0 && React.createElement(AppleMusicPlaylistButton, {
+  }), hasSongs && React.createElement(AppleMusicPlaylistButton, {
     state: state,
     soundtrack: true
-  }), connected && React.createElement("button", {
-    onClick: () => disconnectSpotify(setState, state),
-    style: {
-      background: "rgba(var(--spotify-rgb),0.2)",
-      color: "var(--ink)",
-      border: "1px solid rgba(var(--spotify-rgb),0.5)",
-      borderRadius: 999,
-      padding: "10px 16px",
-      cursor: "pointer",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 500,
-      transition: "all 0.3s var(--ease-spring)",
-      animation: spotifyArtists === null ? "savePop 1.2s ease-in-out infinite" : undefined
-    }
-  }, spotifyArtists === null ? "Loading…" : "Disconnect Spotify"))), connected && React.createElement(FollowedNudge, {
+  }), lineupPicks.length > 0 && React.createElement(AppleMusicPlaylistButton, {
+    key: FESTIVAL_CONFIG.id,
     state: state,
-    setState: setState
-  }), APPLE_DEV_TOKEN && React.createElement("div", {
+    lineupIds: lineupPicks
+  }))), APPLE_DEV_TOKEN && React.createElement("div", {
     style: {
       borderRadius: 20,
       padding: 20,
@@ -310,7 +234,7 @@ function SpotifyScreen({
       lineHeight: 1.5,
       marginBottom: 14
     }
-  }, "Scan your Apple Music library to find which artists you already know and love."), amError && React.createElement("div", {
+  }, "Plursky reads the artists in your library, the songs you played lately and the playlists you made, to match acts to your taste. It stays on this device."), amError && React.createElement("div", {
     style: {
       fontSize: 13,
       color: "var(--alert)",
@@ -331,7 +255,14 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       fontWeight: 600
     }
-  }, amLoading ? "Connecting…" : "Connect Apple Music")), amConnected && amError && React.createElement("div", {
+  }, amLoading ? "Connecting…" : "Connect Apple Music")), amConnected && !amError && amArtists && amMatched.length === 0 && React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginBottom: 14
+    }
+  }, "No artist in your Apple Music library is on this lineup. You can still build a playlist above."), amConnected && amError && React.createElement("div", {
     style: {
       fontSize: 13,
       color: "var(--text-2)",
@@ -383,219 +314,162 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       opacity: 0.6
     }
-  }, "LOADING LIBRARY…")), connected && spotifyArtists !== null && React.createElement("div", {
+  }, "LOADING LIBRARY…")), !connected && spotifyConnectOffered() && React.createElement("div", {
+    "data-spotify-card": "connect",
     style: {
-      borderRadius: 16,
-      padding: "14px 16px",
-      marginBottom: 20,
+      borderRadius: 20,
+      padding: 20,
       background: "var(--paper-2)",
-      border: "1px solid var(--line)"
+      color: "var(--ink)",
+      marginBottom: 20
     }
-  }, React.createElement("div", {
+  }, React.createElement("a", {
+    href: "https://open.spotify.com",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": "Open Spotify",
     style: {
-      display: "flex",
+      display: "inline-flex",
       alignItems: "center",
-      justifyContent: "space-between",
-      marginBottom: 8
+      minHeight: 44,
+      color: "var(--ink)"
     }
-  }, React.createElement("div", null, React.createElement("div", {
+  }, React.createElement(SpotifyFullLogo, null)), React.createElement("div", {
     className: "serif",
     style: {
-      fontSize: 20,
-      lineHeight: 1,
-      letterSpacing: -0.3
+      fontSize: 24,
+      lineHeight: 1.05,
+      letterSpacing: -0.3,
+      margin: "4px 0 10px"
     }
-  }, "Harmony score"), React.createElement("div", {
-    className: "mono",
+  }, "See who you ", React.createElement("span", {
     style: {
-      fontSize: 9,
-      letterSpacing: 1.3,
-      color: "var(--muted)",
-      marginTop: 3
+      fontStyle: "italic"
     }
-  }, "YOUR SPOTIFY VS THE LINEUP")), React.createElement("div", {
-    className: "serif",
+  }, "already know")), React.createElement("div", {
     style: {
-      fontSize: 42,
-      lineHeight: 1,
-      letterSpacing: -1.5
+      fontSize: 14,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginBottom: 16
     }
-  }, Math.round(matched.length / ARTISTS.length * 100), React.createElement("span", {
+  }, "Plursky checks this lineup against your top artists, Liked Songs and the artists you follow. It can also save your sets as a private playlist."), React.createElement("button", {
+    onClick: () => startSpotifyAuth(),
     style: {
-      fontSize: 22,
-      opacity: 0.45
+      background: "var(--spotify)",
+      color: "var(--on-spotify)",
+      border: "none",
+      borderRadius: "var(--rad-sm)",
+      padding: "10px 18px",
+      minHeight: 44,
+      cursor: "pointer",
+      fontFamily: "var(--f-ui)",
+      fontSize: 13,
+      lineHeight: 1.2,
+      letterSpacing: "0.02em",
+      fontWeight: 650
     }
-  }, "%"))), React.createElement("div", {
-    style: {
-      height: 6,
-      background: "var(--line)",
-      borderRadius: 6,
-      overflow: "hidden",
-      marginBottom: 8
-    }
-  }, React.createElement("div", {
-    style: {
-      width: `${Math.round(matched.length / ARTISTS.length * 100)}%`,
-      height: "100%",
-      background: "var(--signal)",
-      borderRadius: 6,
-      transition: "width 0.8s ease"
-    }
-  })), React.createElement("div", {
+  }, "Connect Spotify"), React.createElement("div", {
     style: {
       fontSize: 12,
-      color: "var(--muted)",
-      lineHeight: 1.5
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginTop: 10
     }
-  }, matched.length, " of ", ARTISTS.length, " artists match your Spotify — scanned across top, recent, liked & playlists.")), connected && topGenres.length > 0 && React.createElement("div", {
+  }, "What we read stays on this device. Disconnect any time to delete it. ", React.createElement("a", {
+    href: "./privacy.html",
     style: {
-      marginBottom: 22
+      color: "inherit"
     }
-  }, React.createElement("div", {
-    className: "serif",
+  }, "Privacy"))), connected && React.createElement("div", {
+    "data-spotify-card": true,
     style: {
-      fontSize: 22,
-      letterSpacing: -0.3,
-      marginBottom: 3
-    }
-  }, "Your music DNA"), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.3,
-      color: "var(--muted)",
-      marginBottom: 14
-    }
-  }, "FROM YOUR SPOTIFY TOP 50 ARTISTS"), topGenres.map(({
-    genre,
-    count
-  }) => {
-    var pct = Math.round(count / maxCount * 100);
-    var barColor = "var(--ember)";
-    var _loop = function (sid) {
-      if (keywords.some(k => genre.includes(k))) {
-        barColor = STAGES.find(s => s.id === sid)?.color || barColor;
-        return 1;
-      }
-    };
-    for (var [sid, keywords] of Object.entries(STAGE_GENRES)) {
-      if (_loop(sid)) break;
-    }
-    return React.createElement("div", {
-      key: genre,
-      style: {
-        marginBottom: 10
-      }
-    }, React.createElement("div", {
-      style: {
-        display: "flex",
-        justifyContent: "space-between",
-        marginBottom: 5
-      }
-    }, React.createElement("span", {
-      style: {
-        fontSize: 13,
-        textTransform: "capitalize",
-        color: "var(--ink)"
-      }
-    }, genre), React.createElement("span", {
-      className: "mono",
-      style: {
-        fontSize: 10,
-        letterSpacing: 0.8,
-        color: "var(--muted)"
-      }
-    }, pct, "%")), React.createElement("div", {
-      style: {
-        height: 5,
-        background: "var(--line)",
-        borderRadius: 5,
-        overflow: "hidden"
-      }
-    }, React.createElement("div", {
-      style: {
-        width: `${pct}%`,
-        height: "100%",
-        background: barColor,
-        borderRadius: 5,
-        transition: "width 0.7s ease"
-      }
-    })));
-  })), connected && stageRecs.length > 0 && React.createElement("div", {
-    style: {
-      marginBottom: 22
-    }
-  }, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 22,
-      letterSpacing: -0.3,
-      marginBottom: 3
-    }
-  }, "Best stages for you"), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.3,
-      color: "var(--muted)",
-      marginBottom: 14
-    }
-  }, "BASED ON YOUR GENRE TASTE"), stageRecs.map(({
-    stage,
-    pct
-  }) => React.createElement("div", {
-    key: stage.id,
-    style: {
-      padding: "12px 14px",
-      borderRadius: 12,
-      marginBottom: 8,
+      borderRadius: 20,
+      padding: 20,
       background: "var(--paper-2)",
-      borderLeft: "3px solid var(--line-2)"
+      color: "var(--ink)",
+      marginBottom: 20
     }
-  }, React.createElement("div", {
+  }, React.createElement("a", {
+    href: "https://open.spotify.com",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": "Open Spotify",
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      minHeight: 44,
+      color: "var(--ink)"
+    }
+  }, React.createElement(SpotifyFullLogo, null)), React.createElement("div", {
+    className: "serif",
+    style: {
+      fontSize: 24,
+      lineHeight: 1.05,
+      letterSpacing: -0.3,
+      margin: "4px 0 10px"
+    }
+  }, matched.length ? React.createElement(React.Fragment, null, matched.length, " artist", matched.length === 1 ? "" : "s", " you ", React.createElement("span", {
+    style: {
+      fontStyle: "italic"
+    }
+  }, "know")) : spotifyArtists === null ? "Loading your artists…" : "No matches yet"), React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginBottom: 16
+    }
+  }, matched.length || spotifyArtists === null ? "On this lineup, from your top artists, Liked Songs and the artists you follow." : "Nobody on this lineup is in your top artists, Liked Songs or follows."), React.createElement("div", {
     style: {
       display: "flex",
-      justifyContent: "space-between",
-      alignItems: "center",
-      marginBottom: 6
+      gap: 8,
+      flexWrap: "wrap"
     }
-  }, React.createElement("div", {
-    className: "serif",
+  }, matched.length > 0 && React.createElement("button", {
+    onClick: handleSaveAll,
     style: {
-      fontSize: 18,
-      lineHeight: 1
-    }
-  }, stage.name), React.createElement("div", {
-    className: "mono",
-    style: {
+      background: saveFlash ? "var(--signal)" : "var(--spotify)",
+      color: saveFlash ? "var(--on-signal)" : "var(--on-spotify)",
+      border: "none",
+      borderRadius: 999,
+      padding: "10px 16px",
+      minHeight: 44,
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
       fontSize: 10,
       letterSpacing: 1.2,
-      color: "var(--signal-ink)",
-      fontWeight: 700
+      fontWeight: 600,
+      transition: "background 0.3s"
     }
-  }, pct, "% MATCH")), React.createElement("div", {
+  }, saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`), hasSaved && spotifyConnectOffered() && React.createElement(SpotifyPlaylistButton, {
+    state: state
+  }), React.createElement("button", {
+    onClick: () => disconnectSpotify(setState),
     style: {
-      height: 3,
-      background: "var(--line)",
-      borderRadius: 3,
-      overflow: "hidden",
-      marginBottom: 6
+      background: "transparent",
+      color: "var(--ink)",
+      border: "1px solid var(--line-2)",
+      borderRadius: 999,
+      padding: "10px 16px",
+      minHeight: 44,
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 10,
+      letterSpacing: 1.2,
+      fontWeight: 500
     }
-  }, React.createElement("div", {
+  }, "Disconnect Spotify")), React.createElement("div", {
     style: {
-      width: `${pct}%`,
-      height: "100%",
-      background: "var(--signal)",
-      borderRadius: 3
+      fontSize: 12,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginTop: 10
     }
-  })), stage.desc && React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1,
-      color: "var(--muted)"
-    }
-  }, stage.desc.toUpperCase())))), showTiles ? React.createElement("section", {
+  }, "Disconnecting deletes the Spotify data Plursky keeps on this device.")), connected && React.createElement(FollowedNudge, {
+    state: state,
+    setState: setState
+  }), showTiles ? React.createElement("section", {
     "data-music-faces": true,
     "aria-labelledby": "music-faces-h"
   }, React.createElement("h2", {
@@ -631,7 +505,7 @@ function SpotifyScreen({
       color: "var(--muted)",
       marginBottom: 14
     }
-  }, connected && matched.length ? "FROM YOUR SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…" : "HEADLINERS · TAP + TO SAVE")), connected && spotifyArtists === null && React.createElement("div", {
+  }, connected && matched.length ? "ON THIS LINEUP, FROM SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…" : "HEADLINERS · TAP + TO SAVE")), connected && spotifyArtists === null && React.createElement("div", {
     style: {
       marginBottom: 14
     }
@@ -747,176 +621,7 @@ function SpotifyScreen({
         justifyContent: "center"
       }
     }, isSaved ? "✓" : "+"));
-  }), connected && discoveries.length > 0 && React.createElement(React.Fragment, null, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 22,
-      letterSpacing: -0.3,
-      marginTop: 24,
-      marginBottom: 3
-    }
-  }, "Recommended for you"), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.3,
-      color: "var(--muted)",
-      marginBottom: 14
-    }
-  }, "ARTISTS THAT MATCH YOUR TASTE · NOT IN YOUR TOP YET"), discoveries.map(a => {
-    var stg = STAGES.find(s => s.id === a.stage);
-    var isSaved = state.saved.includes(a.id);
-    return React.createElement("div", {
-      key: a.id,
-      style: {
-        display: "flex",
-        alignItems: "center",
-        gap: 12,
-        padding: "10px 0",
-        borderBottom: "1px solid var(--line)"
-      }
-    }, React.createElement(ArtistSwatch, {
-      artist: a,
-      size: 48
-    }), React.createElement("div", {
-      role: "button",
-      tabIndex: 0,
-      "aria-label": a.name,
-      style: {
-        flex: 1,
-        minWidth: 0,
-        cursor: "pointer"
-      },
-      onKeyDown: e => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          e.currentTarget.click();
-        }
-      },
-      onClick: () => setState({
-        ...state,
-        artist: a.id
-      })
-    }, React.createElement("div", {
-      className: "serif",
-      style: {
-        fontSize: 18,
-        lineHeight: 1.1
-      }
-    }, a.name), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        letterSpacing: 1.2,
-        color: "var(--muted)",
-        marginTop: 2,
-        textTransform: "uppercase"
-      }
-    }, stg?.name || "Stage TBA", " · DAY ", a.day, " · ", setTimeLabel(a)), a._reason && React.createElement("div", {
-      style: {
-        fontSize: 10,
-        fontStyle: "italic",
-        color: "var(--horizon)",
-        marginTop: 3,
-        lineHeight: 1.3
-      }
-    }, a._reason)), React.createElement("button", {
-      onClick: () => toggleSave(state, setState, a.id),
-      className: "hit",
-      "aria-pressed": isSaved,
-      "aria-label": isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`,
-      style: {
-        width: 34,
-        height: 34,
-        borderRadius: 34,
-        background: isSaved ? "var(--ember)" : "transparent",
-        color: isSaved ? "var(--ink)" : "var(--ink)",
-        border: isSaved ? "none" : "1px solid var(--line-2)",
-        cursor: "pointer",
-        fontSize: 18,
-        fontWeight: 300,
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "center"
-      }
-    }, isSaved ? "✓" : "+"));
-  })), connected && spotifyArtists !== null && spotifyArtists.length > 0 && React.createElement("div", {
-    style: {
-      marginTop: 28,
-      marginBottom: 8
-    }
-  }, React.createElement("button", {
-    onClick: () => setShowAllArtists(v => !v),
-    style: {
-      width: "100%",
-      textAlign: "left",
-      background: "none",
-      border: "none",
-      padding: 0,
-      cursor: "pointer",
-      display: "flex",
-      alignItems: "center",
-      justifyContent: "space-between"
-    }
-  }, React.createElement("div", null, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 22,
-      letterSpacing: -0.3
-    }
-  }, "Your scanned artists"), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.3,
-      color: "var(--muted)",
-      marginTop: 3
-    }
-  }, spotifyArtists.length, " ARTISTS FROM YOUR SPOTIFY")), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      color: "var(--muted)",
-      letterSpacing: 1
-    }
-  }, showAllArtists ? "▲ HIDE" : "▼ SHOW")), showAllArtists && React.createElement("div", {
-    style: {
-      marginTop: 14
-    }
-  }, [...spotifyArtists].sort((a, b) => a.name.localeCompare(b.name)).map((a, i) => {
-    var srcLabel = a._source === "top" ? "TOP" : a._source === "recent" ? "RECENT" : a._source === "saved" ? "LIKED" : "PLAYLIST";
-    var srcColor = a._source === "top" ? "var(--ember)" : a._source === "recent" ? "var(--horizon)" : a._source === "saved" ? "#34d399" : "var(--muted)";
-    var isEdc = ARTISTS.some(e => e.name.toLowerCase() === a.name.toLowerCase());
-    return React.createElement("div", {
-      key: a.id || i,
-      style: {
-        display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        padding: "7px 0",
-        borderBottom: "1px solid var(--line)"
-      }
-    }, React.createElement("div", {
-      style: {
-        fontSize: 14,
-        color: isEdc ? "var(--ink)" : "var(--muted)",
-        fontWeight: isEdc ? 500 : 400
-      }
-    }, a.name, isEdc && React.createElement("span", {
-      style: {
-        fontSize: 10,
-        color: "var(--ember-ink)",
-        marginLeft: 6
-      }
-    }, "· ✓")), React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 9,
-        letterSpacing: 1,
-        color: srcColor
-      }
-    }, srcLabel));
-  }))), React.createElement(PhotoCreditLink, {
+  }), React.createElement(PhotoCreditLink, {
     style: {
       paddingTop: 20
     }
@@ -3851,12 +3556,12 @@ function _lineupArtistsFromShazam(shazamArtist) {
 }
 function _slotsForShazamArtist(shazamArtist) {
   var out = [];
-  var _loop2 = function (a) {
+  var _loop = function (a) {
     var all = typeof ARTISTS !== "undefined" ? ARTISTS : window.ARTISTS || [];
     for (var slot of all.filter(x => x.id === a.id)) out.push(slot);
   };
   for (var a of _lineupArtistsFromShazam(shazamArtist)) {
-    _loop2(a);
+    _loop(a);
   }
   return out;
 }
@@ -6377,14 +6082,14 @@ function _retagOptionsFor(m, query) {
   var playing = t != null ? all.filter(a => toNightMin(a.start) <= t && t < toNightMin(a.end)) : [];
   var rank = new Map((m.tagAlternatives || []).map((id, i) => [id, i]));
   var base = (playing.length ? playing : all).slice();
-  var _loop3 = function (id) {
+  var _loop2 = function (id) {
     if (!base.some(a => a.id === id)) {
       var a = lineup.find(x => x.id === id);
       if (a) base.push(a);
     }
   };
   for (var id of rank.keys()) {
-    _loop3(id);
+    _loop2(id);
   }
   var r = a => rank.has(a.id) ? rank.get(a.id) : 1e6;
   return base.sort((a, b) => r(a) - r(b) || toNightMin(a.start) - toNightMin(b.start));
@@ -8546,7 +8251,7 @@ function MemoriesMapLens({
   } = React.useMemo(() => {
     var byStage = new Map();
     var unplaced = 0;
-    var _loop4 = function (m) {
+    var _loop3 = function (m) {
         if (!m.photoId) return 0;
         var stageId = null;
         if (m.parsedGps && typeof gpsToMap === "function") {
@@ -8565,7 +8270,7 @@ function MemoriesMapLens({
       },
       _ret;
     for (var m of moments || []) {
-      _ret = _loop4(m);
+      _ret = _loop3(m);
       if (_ret === 0) continue;
     }
     var pins = [...byStage.entries()].map(([id, items]) => ({
@@ -9911,7 +9616,7 @@ function MemoriesScreen({
     var allNights = Object.keys(window.FESTIVAL_CONFIG?.dayDates || {}).map(Number).sort((a, b) => a - b);
     var fallbackNight = window.NOW?.day && allNights.includes(window.NOW.day) ? window.NOW.day : allNights[allNights.length - 1] || 1;
     var skippedDupes = 0;
-    var _loop5 = async function (i) {
+    var _loop4 = async function (i) {
       var f = files[i];
       var reading = false;
       try {
@@ -10112,7 +9817,7 @@ function MemoriesScreen({
       });
     };
     for (var i = 0; i < files.length; i++) {
-      if (await _loop5(i)) continue;
+      if (await _loop4(i)) continue;
     }
     _writeMoments(current);
     setAll({
@@ -10389,7 +10094,7 @@ function MemoriesScreen({
       var imported = 0,
         unreadable = 0,
         done = 0;
-      var _loop6 = async function () {
+      var _loop5 = async function () {
         setScan({
           phase: "importing",
           done,
@@ -10418,7 +10123,7 @@ function MemoriesScreen({
         })?.catch?.(() => {});
       };
       for (var chunk of chunks) {
-        if (await _loop6()) continue;
+        if (await _loop5()) continue;
       }
       setScan({
         phase: "done",
@@ -10496,7 +10201,7 @@ function MemoriesScreen({
       var byEdition = [];
       for (var f of found) {
         var got = 0;
-        var _loop7 = async function () {
+        var _loop6 = async function () {
           setPastScan({
             phase: "importing",
             done,
@@ -10527,7 +10232,7 @@ function MemoriesScreen({
           })?.catch?.(() => {});
         };
         for (var chunk of _scanChunks(f.keep)) {
-          if (await _loop7()) continue;
+          if (await _loop6()) continue;
         }
         if (got) byEdition.push({
           id: f.t.entry.id,
@@ -12923,7 +12628,7 @@ function MeScreen({
     style: {
       marginTop: 2
     }
-  }, state.spotifyConnected ? "Top artists and discoveries" : "Apple Music matches and playlists")), React.createElement("svg", {
+  }, state.spotifyConnected ? "Your Spotify matches and playlists" : "Apple Music matches and playlists")), React.createElement("svg", {
     "aria-hidden": "true",
     width: "13",
     height: "13",
@@ -13269,7 +12974,7 @@ function FollowedNudge({
       minWidth: 0,
       fontSize: 15
     }
-  }, "You follow ", followed.length, " ", FESTIVAL_CONFIG.brand || "", " act", followed.length > 1 ? "s" : "", " not in your lineup")), React.createElement("div", {
+  }, "On Spotify you follow ", followed.length, " ", FESTIVAL_CONFIG.brand || "", " act", followed.length > 1 ? "s" : "", " not in your lineup")), React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
@@ -13352,9 +13057,67 @@ function FollowedNudge({
     })))));
   })));
 }
+function SpotifyPlaylistButton({
+  state
+}) {
+  var [phase, setPhase] = React.useState("idle");
+  var [result, setResult] = React.useState(null);
+  var [prog, setProg] = React.useState("");
+  var sets = savedInLineup(state.saved).join("|");
+  var [builtFor, setBuiltFor] = React.useState("");
+  var status = phase === "working" || builtFor === sets ? phase : "idle";
+  var onClick = async () => {
+    if (status === "working") return;
+    if (status === "done") {
+      window.open(result.url, "_blank", "noopener");
+      return;
+    }
+    if (status === "err" && result?.reason === "reconnect") {
+      startSpotifyAuth();
+      return;
+    }
+    window.plurskyHaptic?.("MEDIUM");
+    setPhase("working");
+    setProg("");
+    setBuiltFor(sets);
+    var r = await createSpotifyPlaylist(state, {
+      onProgress: setProg
+    });
+    setResult(r);
+    setPhase(r.ok ? "done" : "err");
+  };
+  var acts = n => `${n} act${n === 1 ? "" : "s"}`;
+  var label = status === "working" ? prog || "Building…" : status === "done" ? `✓ ${result.added} song${result.added === 1 ? "" : "s"} in a private playlist` + (result.missed ? ` · ${acts(result.missed)} not found on Spotify` : "") + (result.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "") + " · Open Spotify" : status === "err" ? result.userMessage : "Save my sets as a playlist";
+  return React.createElement("button", {
+    onClick: onClick,
+    disabled: status === "working",
+    "data-spotify-playlist": status,
+    "aria-live": "polite",
+    style: {
+      background: status === "err" ? "rgba(var(--alert-rgb),0.16)" : "transparent",
+      color: "var(--ink)",
+      border: `1px solid ${status === "err" ? "var(--alert)" : "var(--spotify)"}`,
+      borderRadius: "var(--rad-sm)",
+      padding: "10px 16px",
+      minHeight: 44,
+      maxWidth: "100%",
+      textAlign: "left",
+      overflowWrap: "anywhere",
+      cursor: status === "working" ? "wait" : "pointer",
+      fontFamily: "var(--f-ui)",
+      fontSize: 13,
+      lineHeight: 1.2,
+      letterSpacing: "0.02em",
+      fontWeight: 650
+    }
+  }, label);
+}
 function AppleMusicPlaylistButton({
   state,
-  soundtrack
+  soundtrack,
+  lineupIds = null,
+  taste = null,
+  onMix = null
 }) {
   var [status, setStatus] = React.useState("idle");
   var [result, setResult] = React.useState(null);
@@ -13366,10 +13129,18 @@ function AppleMusicPlaylistButton({
     try {
       var r = await createAppleMusicPlaylist(state, {
         soundtrack,
+        ...(lineupIds ? {
+          source: "lineup",
+          ids: lineupIds
+        } : taste ? {
+          source: "taste",
+          ...taste
+        } : {}),
         onProgress: setProg
       });
       setResult(r);
       setStatus(r.ok ? "done" : "err");
+      if (r.ok && r.mix) onMix?.(r.mix);
     } catch (e) {
       var _r2 = {
         ok: false,
@@ -13387,12 +13158,13 @@ function AppleMusicPlaylistButton({
   var onClick = () => {
     if (status === "working") return;
     if (status === "done" && result?.url) {
-      window.open(result.url, "_blank", "noopener");
+      openAppleMusicPlaylist(result.url);
       return;
     }
     window.plurskyHaptic?.("MEDIUM");
     run();
   };
+  var libraryOnly = _amOpensLibraryOnly();
   var label,
     bg = "rgba(var(--apple-music-rgb),0.14)",
     color = "var(--ink)",
@@ -13401,10 +13173,10 @@ function AppleMusicPlaylistButton({
     label = prog ? `Building · ${prog}` : "Building…";
   } else if (status === "done") {
     var sm = result?.songsMatched || 0;
-    var open = result?.url ? " — open ↗" : "";
+    var open = !result?.url ? "" : libraryOnly ? " — open your library ↗" : " — open ↗";
     var acts = n => `${n} act${n === 1 ? "" : "s"}`;
     var miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "") + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
-    label = soundtrack && sm > 0 ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}` : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
+    label = result?.mix ? `✓ ${result.added} songs, ${acts(result.mix.newActs)} new to you${open}` : soundtrack && sm > 0 ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}` : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
     bg = "var(--apple-music)";
     color = "var(--on-apple-music)";
     border = "none";
@@ -13414,9 +13186,9 @@ function AppleMusicPlaylistButton({
     color = "var(--ink)";
     border = "1px solid var(--alert)";
   } else {
-    label = soundtrack ? "Soundtrack to Apple Music" : "Build Apple Music playlist";
+    label = soundtrack ? "Soundtrack to Apple Music" : taste ? "Build my mix" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
-  return React.createElement("button", {
+  return React.createElement(React.Fragment, null, React.createElement("button", {
     onClick: onClick,
     disabled: status === "working",
     style: {
@@ -13435,7 +13207,22 @@ function AppleMusicPlaylistButton({
       fontWeight: 700,
       transition: "all .2s"
     }
-  }, label);
+  }, label), status === "done" && taste && React.createElement("button", {
+    className: "duo-chip",
+    onClick: () => {
+      window.plurskyHaptic?.("MEDIUM");
+      run();
+    }
+  }, React.createElement("span", null, "Build a different mix")), status === "done" && libraryOnly && result?.name && React.createElement("div", {
+    "data-playlist-where": true,
+    style: {
+      flexBasis: "100%",
+      marginTop: 8,
+      fontSize: 13,
+      lineHeight: 1.45,
+      color: "var(--muted)"
+    }
+  }, "It's called “", result.name, "”. In Apple Music, tap Library, then Playlists."));
 }
 var ARCHIVE_KEY = "plursky_festival_archive_v1";
 function _readArchive() {
@@ -13535,12 +13322,12 @@ function _recoverCurrentVideoMomentsFromArchive() {
         changed = true;
       }
     }
-    var _loop8 = function (move) {
+    var _loop7 = function (move) {
       all[move.from] = (all[move.from] || []).filter(m => m !== move.moment);
       all[move.to] = [...(all[move.to] || []), move.moment];
     };
     for (var move of moves) {
-      _loop8(move);
+      _loop7(move);
     }
     if (changed) _writeMoments(all);
   } catch {}
@@ -13634,13 +13421,13 @@ function _restampMoment(m, bucket, festivalId, night, source) {
   } : null;
 }
 function _applyMomentMoves(moments, moves) {
-  var _loop9 = function (move) {
+  var _loop8 = function (move) {
     moments[move.from] = (moments[move.from] || []).filter(x => x !== move.moment);
     if (!moments[move.from].length) delete moments[move.from];
     moments[move.to] = [...(moments[move.to] || []), move.moment];
   };
   for (var move of moves) {
-    _loop9(move);
+    _loop8(move);
   }
 }
 function _festivalConflictSettled(m) {
@@ -13656,7 +13443,7 @@ function _settleFestivalReview(all, momentId, action, targetId) {
   var next = {
     ...(all || {})
   };
-  var _loop0 = function () {
+  var _loop9 = function () {
       var arr = next[bucket];
       if (!Array.isArray(arr)) return 0;
       var i = arr.findIndex(x => x && x.id === momentId);
@@ -13697,7 +13484,7 @@ function _settleFestivalReview(all, momentId, action, targetId) {
     },
     _ret2;
   for (var bucket of Object.keys(next)) {
-    _ret2 = _loop0();
+    _ret2 = _loop9();
     if (_ret2 === 0) continue;
     if (_ret2) return _ret2.v;
   }
@@ -13897,23 +13684,6 @@ function _computeRecap(state) {
     var h = a.start ? Number(a.start.split(":")[0]) : -1;
     return h >= 4 && h <= 8;
   });
-  var hiddenGem = null;
-  var topByPop = null;
-  try {
-    var cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
-    var annotated = caughtArtists.map(a => {
-      var c = nameLookupHeld(a.name) ? null : cache[a.name.toLowerCase()];
-      return c?.popularity > 0 ? {
-        ...a,
-        _pop: c.popularity
-      } : null;
-    }).filter(Boolean);
-    if (annotated.length) {
-      annotated.sort((x, y) => x._pop - y._pop);
-      hiddenGem = annotated[0];
-      topByPop = annotated[annotated.length - 1];
-    }
-  } catch {}
   var allMoments = Object.values(moments).flat();
   var photoMoments = allMoments.filter(m => m.photoId);
   var videoMoments = allMoments.filter(m => m.kind === "video");
@@ -13960,8 +13730,6 @@ function _computeRecap(state) {
     headlinersCaught: headlinersCaught.length,
     headlinerNames,
     sunriseSetsCount: sunriseSets.length,
-    hiddenGem,
-    topByPop,
     momentsCount: allMoments.length,
     photosCount: photoMoments.length,
     videosCount: videoMoments.length,
@@ -14015,7 +13783,7 @@ function _fmtHrsMin(mins) {
 }
 function _aggregateSoundtrack(moments) {
   var songMap = {};
-  var _loop1 = function (m) {
+  var _loop0 = function (m) {
       if (!m.artistId || !m.takenAt) return 0;
       var {
         fid,
@@ -14038,12 +13806,12 @@ function _aggregateSoundtrack(moments) {
     },
     _ret3;
   for (var m of Object.values(moments)) {
-    _ret3 = _loop1(m);
+    _ret3 = _loop0(m);
     if (_ret3 === 0) continue;
   }
   return Object.values(songMap).sort((a, b) => b.count - a.count);
 }
-function WrappedStory({
+function FestivalStory({
   recap,
   onClose
 }) {
@@ -14058,7 +13826,7 @@ function WrappedStory({
     c.push({
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: _festivalYearKicker(CFG),
-      headline: React.createElement(React.Fragment, null, "Your ", React.createElement("em", null, "Wrapped")),
+      headline: React.createElement(React.Fragment, null, "Your ", React.createElement("em", null, "Story")),
       sub: [n(recap.setsCount, "set"), n(recap.nights, "night"), stages].filter(Boolean).join(" · ")
     });
     if (recap.setsCount > 0) c.push({
@@ -14101,12 +13869,6 @@ function WrappedStory({
       headline: React.createElement(React.Fragment, null, recap.sunriseSetsCount, " sunrise set", recap.sunriseSetsCount > 1 ? "s" : ""),
       sub: recap.lastSet ? `Last set ended at ${window.fmt12?.(recap.lastSet.end) || recap.lastSet.end}` : ""
     });
-    if (recap.hiddenGem) c.push({
-      bg: "linear-gradient(155deg, #0a0618 0%, #7b3d9a 100%)",
-      kicker: "YOUR HIDDEN GEM",
-      headline: React.createElement(React.Fragment, null, recap.hiddenGem.name),
-      sub: `Only ${recap.hiddenGem._pop}% mainstream — you found something special`
-    });
     if (recap.momentsCount > 0) c.push({
       bg: heroUrl ? `linear-gradient(155deg, rgba(10,6,24,0.8) 0%, rgba(109,40,217,0.7) 100%), url(${heroUrl}) center/cover` : "linear-gradient(155deg, #0a0618 0%, #6D28D9 100%)",
       kicker: "MEMORIES CAPTURED",
@@ -14115,7 +13877,7 @@ function WrappedStory({
     });
     var soundtrack = _aggregateSoundtrack(_readMoments());
     if (soundtrack.length > 0) c.push({
-      bg: "linear-gradient(155deg, #0a0618 0%, #1DB954 100%)",
+      bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 100%)",
       kicker: "YOUR SOUNDTRACK",
       headline: React.createElement(React.Fragment, null, soundtrack.length, " ", React.createElement("span", {
         style: {
@@ -14181,6 +13943,7 @@ function WrappedStory({
     } catch {}
   };
   return React.createElement("div", {
+    className: "media-scope",
     style: {
       position: "fixed",
       inset: 0,
@@ -14190,7 +13953,7 @@ function WrappedStory({
       flexDirection: "column"
     }
   }, plusOpen && React.createElement(PlusSheet, {
-    feature: "Wrapped export",
+    feature: "Story export",
     onClose: () => setPlusOpen(false)
   }), React.createElement("div", {
     style: {
@@ -14300,7 +14063,7 @@ function WrappedStory({
       cursor: "pointer",
       boxShadow: "0 4px 20px rgba(var(--signal-rgb),0.4)"
     }
-  }, "CLOSE WRAPPED") : React.createElement("button", {
+  }, "CLOSE STORY") : React.createElement("button", {
     onClick: handleExport,
     className: "mono",
     style: {
@@ -15671,7 +15434,7 @@ function PlusGate({
       setBusy(false);
     }
   };
-  var _PLUS_BENEFITS = [["Full-quality exports", "1080p, no watermark, unlimited shares"], ["Cloud backup", "Your photos and clips, restored on any device"], ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"], ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"]];
+  var _PLUS_BENEFITS = [["Full-quality exports", "1080p, no watermark, unlimited shares"], ["Cloud backup", "Your photos and clips, restored on any device"], ["Every card and recap", "Set-card exports and premium recap styles"], ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"]];
   var isNative = !!window.Capacitor?.isNativePlatform?.();
   var priceOf = id => live && live[id] || null;
   var PLANS = [{
@@ -16626,7 +16389,7 @@ function HeroCards({
     var live = true;
     var want = [page, page + 1, page - 1].filter(i => i >= 0 && i < artists.length).map(i => artists[i]).filter(a => !cards[a.id]);
     (async () => {
-      var _loop10 = async function (a) {
+      var _loop1 = async function (a) {
           var canvas = await _renderHeroCard(a).catch(() => null);
           if (!live || !canvas) return 0;
           var blob = await new Promise(r => canvas.toBlob(r, "image/png"));
@@ -16643,7 +16406,7 @@ function HeroCards({
         },
         _ret4;
       for (var a of want) {
-        _ret4 = await _loop10(a);
+        _ret4 = await _loop1(a);
         if (_ret4 === 0) continue;
       }
     })();
@@ -16788,45 +16551,6 @@ function _RecapVideoCard({
   var [vidPlusOpen, setVidPlusOpen] = React.useState(false);
   var [vidFormat, setVidFormat] = React.useState("story");
   var [vidState, setVidState] = React.useState("idle");
-  var [trackQuery, setTrackQuery] = React.useState("");
-  var [trackResults, setTrackResults] = React.useState([]);
-  var [selectedTrack, setSelectedTrack] = React.useState(null);
-  var [previewAudio, setPreviewAudio] = React.useState(null);
-  var [searching, setSearching] = React.useState(false);
-  var searchTracks = async q => {
-    if (!q || q.length < 2) {
-      setTrackResults([]);
-      return;
-    }
-    setSearching(true);
-    try {
-      var token = localStorage.getItem("spotify_token");
-      if (token) {
-        var res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, {
-          headers: {
-            Authorization: `Bearer ${token}`
-          }
-        });
-        if (res.ok) {
-          var d = await res.json();
-          setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
-        }
-      } else {
-        setTrackResults([]);
-      }
-    } catch {}
-    setSearching(false);
-  };
-  var togglePreview = url => {
-    if (previewAudio) {
-      previewAudio.pause();
-      setPreviewAudio(null);
-    }
-    if (previewAudio?.src === url) return;
-    var a = new Audio(url);
-    a.play().catch(() => {});
-    setPreviewAudio(a);
-  };
   return React.createElement(RecapCard, {
     kicker: "RECAP VIDEO",
     paper: "#1a120d",
@@ -16870,7 +16594,7 @@ function _RecapVideoCard({
       }
     }, t === "highlight" ? "HIGHLIGHT REEL" : t === "diary" ? "🔒 FESTIVAL DIARY" : "🔒 DAY IN THE LIFE", locked ? "" : "");
   })), vidPlusOpen && React.createElement(PlusSheet, {
-    feature: typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles",
+    feature: "premium video styles",
     onClose: () => setVidPlusOpen(false)
   }), React.createElement("div", {
     className: "mono",
@@ -16880,7 +16604,7 @@ function _RecapVideoCard({
       marginTop: 8,
       letterSpacing: 1
     }
-  }, vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."), React.createElement("div", {
+  }, vidTemplate === "highlight" ? "Fast cuts of your best moments." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."), React.createElement("div", {
     style: {
       display: "flex",
       gap: 6,
@@ -16909,215 +16633,17 @@ function _RecapVideoCard({
       color: "var(--text-3)",
       letterSpacing: 1
     }
-  }, vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED")), React.createElement("div", {
-    style: {
-      marginTop: 14
-    }
-  }, React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.2,
-      color: "var(--text-3)",
-      marginBottom: 6
-    }
-  }, selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"), !_isPlusSub() && !selectedTrack ? React.createElement("button", {
-    "data-plus-soundtrack": true,
-    onClick: () => setVidPlusOpen("custom soundtrack"),
-    className: "mono",
-    style: {
-      display: "block",
-      width: "100%",
-      minHeight: 44,
-      padding: "8px 12px",
-      borderRadius: 10,
-      background: "rgba(var(--ink-rgb),0.04)",
-      border: "1px solid rgba(var(--ink-rgb),0.08)",
-      color: "var(--text-2)",
-      fontSize: 10,
-      textAlign: "center",
-      cursor: "pointer",
-      fontFamily: "inherit"
-    }
-  }, "Pick your own soundtrack with Plursky+ ›") : selectedTrack ? React.createElement("div", {
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 10,
-      padding: "8px 10px",
-      borderRadius: 10,
-      background: "rgba(var(--signal-rgb),0.2)"
-    }
-  }, selectedTrack.album?.images?.[0]?.url && React.createElement("img", {
-    src: selectedTrack.album.images[0].url,
-    alt: "",
-    style: {
-      width: 32,
-      height: 32,
-      borderRadius: 6
-    }
-  }), React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    style: {
-      fontSize: 13,
-      color: "var(--ink)",
-      whiteSpace: "nowrap",
-      overflow: "hidden",
-      textOverflow: "ellipsis"
-    }
-  }, selectedTrack.name), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      color: "var(--text-3)"
-    }
-  }, selectedTrack.artists?.[0]?.name)), React.createElement("button", {
-    onClick: () => {
-      setSelectedTrack(null);
-      if (previewAudio) {
-        previewAudio.pause();
-        setPreviewAudio(null);
-      }
-    },
-    "aria-label": "Remove song",
-    className: "mono",
-    style: {
-      background: "none",
-      border: "none",
-      color: "var(--text-3)",
-      cursor: "pointer",
-      fontSize: 14,
-      padding: "4px"
-    }
-  }, "×")) : !localStorage.getItem("spotify_token") ? React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      letterSpacing: 1.2,
-      color: "var(--text-3)"
-    }
-  }, "SONG SEARCH IS OFF FOR NOW") : React.createElement(React.Fragment, null, React.createElement("input", {
-    type: "text",
-    value: trackQuery,
-    onChange: e => {
-      setTrackQuery(e.target.value);
-      searchTracks(e.target.value);
-    },
-    placeholder: "Search for a song…",
-    style: {
-      width: "100%",
-      padding: "8px 12px",
-      borderRadius: 10,
-      background: "rgba(var(--ink-rgb),0.08)",
-      border: "1px solid rgba(var(--ink-rgb),0.1)",
-      color: "var(--ink)",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      outline: "none"
-    }
-  }), trackResults.length > 0 && React.createElement("div", {
-    style: {
-      marginTop: 6,
-      display: "flex",
-      flexDirection: "column",
-      gap: 4
-    }
-  }, trackResults.map((tr, i) => React.createElement("button", {
-    key: i,
-    onClick: () => {
-      setSelectedTrack(tr);
-      setTrackResults([]);
-      setTrackQuery("");
-      togglePreview(tr.preview_url);
-    },
-    style: {
-      display: "flex",
-      alignItems: "center",
-      gap: 8,
-      padding: "6px 8px",
-      borderRadius: 8,
-      background: "rgba(var(--ink-rgb),0.05)",
-      border: "none",
-      cursor: "pointer",
-      textAlign: "left",
-      width: "100%"
-    }
-  }, tr.album?.images?.[0]?.url && React.createElement("img", {
-    src: tr.album.images[0].url,
-    alt: "",
-    style: {
-      width: 28,
-      height: 28,
-      borderRadius: 4
-    }
-  }), React.createElement("div", {
-    style: {
-      flex: 1,
-      minWidth: 0
-    }
-  }, React.createElement("div", {
-    style: {
-      fontSize: 12,
-      color: "var(--ink)",
-      whiteSpace: "nowrap",
-      overflow: "hidden",
-      textOverflow: "ellipsis"
-    }
-  }, tr.name), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 8,
-      color: "var(--text-3)"
-    }
-  }, tr.artists?.[0]?.name)), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 8,
-      color: "var(--signal-ink)"
-    }
-  }, "▶")))), searching && React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 9,
-      color: "var(--text-3)",
-      marginTop: 4
-    }
-  }, "Searching…"))), React.createElement("button", {
+  }, vidFormat === "story" ? "FOR IG STORIES · TIKTOK" : "FOR THE FEED")), React.createElement("button", {
     disabled: vidState === "rendering",
     onClick: async () => {
-      if (previewAudio) {
-        previewAudio.pause();
-        setPreviewAudio(null);
-      }
       setVidState("rendering");
       var all = [];
       try {
         var raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
         for (var n of Object.keys(raw)) for (var m of raw[n] || []) all.push(m);
       } catch {}
-      var audioUrl = selectedTrack?.preview_url || null;
-      if (!audioUrl) {
-        try {
-          var mine = (window._collectMomentSongs?.() || [])[0];
-          if (mine) {
-            var r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim());
-            audioUrl = r?.url;
-          }
-        } catch {}
-      }
-      if (!audioUrl && recap.topByPop?.name) {
-        try {
-          var _r3 = await fetchPreviewUrl(recap.topByPop.name);
-          audioUrl = _r3?.url;
-        } catch {}
-      }
       await window._shareRecapVideo?.({
         moments: all,
-        audioUrl,
         template: vidTemplate,
         format: vidFormat,
         recap,
@@ -17221,7 +16747,7 @@ function RecapScreen({
   }, [state]);
   var CFG = window.FESTIVAL_CONFIG || {};
   var fmt12 = window.fmt12 || (t => t);
-  var [wrappedOpen, setWrappedOpen] = React.useState(false);
+  var [storyOpen, setStoryOpen] = React.useState(false);
   var [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
   var [accentPlusOpen, setAccentPlusOpen] = React.useState(false);
   var [archivePlusOpen, setArchivePlusOpen] = React.useState(false);
@@ -17499,7 +17025,7 @@ function RecapScreen({
       marginTop: 14
     }
   }, "Set tracking timed ", [recap.tracked.full ? `${recap.tracked.full} full set${recap.tracked.full === 1 ? "" : "s"}` : "", recap.tracked.partial ? `${recap.tracked.partial} part set${recap.tracked.partial === 1 ? "" : "s"}` : ""].filter(Boolean).join(" and "), ", while Plursky was open.")), recap.setsCount > 0 && React.createElement("button", {
-    onClick: () => setWrappedOpen(true),
+    onClick: () => setStoryOpen(true),
     style: {
       width: "100%",
       padding: "16px 20px",
@@ -17523,7 +17049,7 @@ function RecapScreen({
       fontSize: 20,
       lineHeight: 1.1
     }
-  }, "Your ", React.createElement("em", null, "Wrapped")), React.createElement("div", {
+  }, "Your ", React.createElement("em", null, "Story")), React.createElement("div", {
     className: "mono",
     style: {
       fontSize: 8,
@@ -17551,7 +17077,7 @@ function RecapScreen({
       }
     }, React.createElement("span", {
       style: {
-        color: "var(--spotify)"
+        color: "var(--signal-ink)"
       }
     }, soundtrack.length), " songs were playing when you took photos"), React.createElement("div", {
       style: {
@@ -17594,7 +17120,7 @@ function RecapScreen({
       style: {
         fontSize: 8,
         letterSpacing: 0.8,
-        color: "var(--spotify)",
+        color: "var(--signal-ink)",
         fontWeight: 700,
         flexShrink: 0,
         marginLeft: 8
@@ -17752,32 +17278,7 @@ function RecapScreen({
       color: "var(--flare)",
       fontStyle: "italic"
     }
-  }, "Respect."))), recap.hiddenGem && React.createElement(RecapCard, {
-    half: true,
-    kicker: "HIDDEN GEM",
-    paper: "var(--paper)"
-  }, React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 21,
-      lineHeight: 1.14,
-      letterSpacing: -0.3
-    }
-  }, "Most under-the-radar artist you saw:", " ", React.createElement("span", {
-    style: {
-      fontStyle: "italic",
-      color: "var(--horizon)"
-    }
-  }, recap.hiddenGem.name), "."), React.createElement("div", {
-    className: "mono",
-    style: {
-      fontSize: 10,
-      letterSpacing: 1,
-      color: "var(--muted)",
-      marginTop: 10,
-      fontWeight: 600
-    }
-  }, "SPOTIFY POPULARITY ", recap.hiddenGem._pop, " / 100")), recap.stagesVisitedCount > 0 && React.createElement(RecapCard, {
+  }, "Respect."))), recap.stagesVisitedCount > 0 && React.createElement(RecapCard, {
     kicker: `STAGES VISITED · ${recap.stagesVisitedCount} OF ${(window.STAGES || []).length}`
   }, React.createElement("div", {
     className: "serif",
@@ -18131,131 +17632,7 @@ function RecapScreen({
       marginTop: 4,
       letterSpacing: 1
     }
-  }, recap.vibeScore >= 70 ? "YOU CHASED THE DROPS ALL WEEKEND" : recap.vibeScore >= 40 ? "MIX OF ENERGY + CHILL" : "YOU FOUND THE QUIET CORNERS")))), (() => {
-    var discoveries = [];
-    try {
-      var raw = localStorage.getItem("spotify_matched_v1");
-      var spotifyArtists = JSON.parse(localStorage.getItem("spotify_top_artists_v1") || "null");
-      var matched = raw ? JSON.parse(raw) : [];
-      if (spotifyArtists?.length) discoveries = getDiscoveries(spotifyArtists, matched, state.saved, 5);
-    } catch {}
-    if (!discoveries.length) return null;
-    var freeLimit = 2;
-    var showAll = _isPlusSub();
-    var visible = showAll ? discoveries : discoveries.slice(0, freeLimit);
-    return React.createElement(RecapCard, {
-      kicker: "HIDDEN GEMS — AI PICKS FOR YOU",
-      paper: "var(--night)",
-      accent: "#fff"
-    }, React.createElement("div", {
-      className: "serif",
-      style: {
-        fontSize: 22,
-        lineHeight: 1.1,
-        color: "var(--ink)",
-        marginBottom: 12
-      }
-    }, "Artists you'd ", React.createElement("em", {
-      style: {
-        color: "var(--signal-ink)"
-      }
-    }, "love")), React.createElement("div", {
-      style: {
-        display: "flex",
-        flexDirection: "column",
-        gap: 8
-      }
-    }, visible.map((a, i) => {
-      var stage = STAGES.find(s => s.id === a.stage);
-      var isSaved = (state.saved || []).includes(a.id);
-      return React.createElement("div", {
-        key: a.id,
-        style: {
-          display: "flex",
-          alignItems: "center",
-          gap: 10,
-          padding: "10px 12px",
-          borderRadius: 10,
-          background: "rgba(var(--ink-rgb),0.06)",
-          border: "1px solid rgba(var(--ink-rgb),0.08)"
-        }
-      }, React.createElement("div", {
-        style: {
-          width: 28,
-          height: 28,
-          borderRadius: "50%",
-          flexShrink: 0,
-          background: "var(--signal)",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          fontSize: 12,
-          color: "var(--on-signal)",
-          fontWeight: 700
-        }
-      }, i + 1), React.createElement("div", {
-        style: {
-          flex: 1,
-          minWidth: 0
-        }
-      }, React.createElement("div", {
-        style: {
-          fontSize: 13,
-          fontWeight: 600,
-          color: "var(--ink)",
-          whiteSpace: "nowrap",
-          overflow: "hidden",
-          textOverflow: "ellipsis"
-        }
-      }, a.name), React.createElement("div", {
-        className: "mono",
-        style: {
-          fontSize: 8,
-          letterSpacing: 1,
-          color: "var(--text-3)",
-          marginTop: 2
-        }
-      }, a._reason || stage?.name || "", " · ", FESTIVAL_CONFIG.dayDates?.[a.day]?.short || "", " ", window.fmt12?.(a.start) || a.start)), React.createElement("button", {
-        onClick: () => {
-          if (isSaved) return;
-          setState(s => ({
-            ...s,
-            saved: [...new Set([...s.saved, a.id])]
-          }));
-          try {
-            window.plurskyHaptic?.("LIGHT");
-          } catch {}
-        },
-        className: "mono",
-        style: {
-          padding: "5px 10px",
-          borderRadius: 999,
-          flexShrink: 0,
-          background: isSaved ? "rgba(var(--signal-rgb),0.3)" : "rgba(var(--signal-rgb),0.2)",
-          border: isSaved ? "1px solid rgba(var(--signal-rgb),0.5)" : "1px solid rgba(var(--signal-rgb),0.4)",
-          color: isSaved ? "var(--signal-ink)" : "var(--signal-ink)",
-          fontSize: 8,
-          letterSpacing: 1.2,
-          fontWeight: 700,
-          cursor: "pointer"
-        }
-      }, isSaved ? "✓ SAVED" : "+ SAVE"));
-    }), !showAll && discoveries.length > freeLimit && React.createElement(PlusGate, {
-      feature: "all hidden gems"
-    }, React.createElement("div", {
-      style: {
-        padding: 20,
-        textAlign: "center"
-      }
-    }, React.createElement("div", {
-      className: "mono",
-      style: {
-        fontSize: 10,
-        color: "var(--text-3)",
-        letterSpacing: 1.2
-      }
-    }, "+", discoveries.length - freeLimit, " MORE PICKS WAITING")))));
-  })(), crewStats?.total > 0 && React.createElement(RecapCard, {
+  }, recap.vibeScore >= 70 ? "YOU CHASED THE DROPS ALL WEEKEND" : recap.vibeScore >= 40 ? "MIX OF ENERGY + CHILL" : "YOU FOUND THE QUIET CORNERS")))), crewStats?.total > 0 && React.createElement(RecapCard, {
     kicker: "CREW COMPATIBILITY",
     paper: "var(--paper)"
   }, React.createElement("div", {
@@ -18749,9 +18126,9 @@ function RecapScreen({
       marginTop: 10,
       fontWeight: 600
     }
-  }, "PLURSKY · ", CFG.year || "")), React.createElement(PhotoCreditLink, null)), wrappedOpen && React.createElement(WrappedStory, {
+  }, "PLURSKY · ", CFG.year || "")), React.createElement(PhotoCreditLink, null)), storyOpen && React.createElement(FestivalStory, {
     recap: recap,
-    onClose: () => setWrappedOpen(false)
+    onClose: () => setStoryOpen(false)
   }));
 }
 var LIVE_CHECKIN_TRIAL_KEY = "plursky_live_checkin_trial_v1";
@@ -18869,7 +18246,7 @@ function _checkinChoices(cfg, artists, atMs, night, firstStage) {
     });
   }
   var groups = [];
-  var _loop11 = function (rows) {
+  var _loop10 = function (rows) {
     rows.sort((x, y) => x.s - y.s);
     var i = rows.findIndex(r => r.now);
     var pick = i >= 0 ? rows.slice(Math.max(0, i - 1), i + 2) : (() => {
@@ -18883,7 +18260,7 @@ function _checkinChoices(cfg, artists, atMs, night, firstStage) {
     });
   };
   for (var [stageId, rows] of byStage) {
-    _loop11(rows);
+    _loop10(rows);
   }
   return groups.sort((x, y) => (y.stageId === firstStage) - (x.stageId === firstStage) || y.live - x.live);
 }

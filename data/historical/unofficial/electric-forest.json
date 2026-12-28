@@ -49,7 +49,15 @@
         "2025-06-22",
         "Sunday"
       ]
-    ]
+    ],
+    "publicationExclusions": {
+      "why": "A daytime yoga class on the Tripolee stage, not a billed music set.",
+      "sets": [
+        { "day": 2, "stage": "Tripolee", "start": "11:30", "billing": "YOGA" },
+        { "day": 3, "stage": "Tripolee", "start": "12:30", "billing": "YOGA" },
+        { "day": 4, "stage": "Tripolee", "start": "12:30", "billing": "YOGA" }
+      ]
+    }
   },
   "electric-forest-2024": {
     "festivalId": "electric-forest",
@@ -75,7 +83,15 @@
         "2024-06-23",
         "Sunday"
       ]
-    ]
+    ],
+    "publicationExclusions": {
+      "why": "A daytime yoga class on the Tripolee stage, not a billed music set.",
+      "sets": [
+        { "day": 2, "stage": "Tripolee", "start": "12:00", "billing": "Yoga" },
+        { "day": 3, "stage": "Tripolee", "start": "12:00", "billing": "Yoga" },
+        { "day": 4, "stage": "Tripolee", "start": "12:00", "billing": "Yoga" }
+      ]
+    }
   },
   "electric-forest-2023": {
     "festivalId": "electric-forest",
@@ -110,12 +126,22 @@
       "why": "A talk and a wellness session, not billed music sets."
     },
     "publicationExclusions": {
-      "why": "Talk, guided meditation and yoga sessions, not billed music sets.",
+      "why": "Talks, workshops, a meet-up, guided meditation and yoga sessions, not billed music sets.",
       "sets": [
         { "day": 1, "stage": "The Brainery", "start": "11:30", "billing": "Wally Talks: The Health of the Forest" },
+        { "day": 1, "stage": "The Brainery", "start": "12:15", "billing": "Polyamory 101" },
+        { "day": 1, "stage": "The Brainery", "start": "14:15", "billing": "Reddit Meet-up" },
+        { "day": 1, "stage": "The Brainery", "start": "15:15", "billing": "Color Meditation: Spirit Painting" },
+        { "day": 2, "stage": "The Brainery", "start": "12:00", "billing": "Erotic Blueprint Experience" },
         { "day": 2, "stage": "Tripolee", "start": "12:00", "billing": "YOGA" },
+        { "day": 3, "stage": "The Brainery", "start": "10:30", "billing": "Somatic Therapy for Neck and Shoulders" },
         { "day": 3, "stage": "The Brainery", "start": "11:30", "billing": "Guided Meditation & Breathwork to Energize & Connect" },
+        { "day": 3, "stage": "The Brainery", "start": "12:15", "billing": "Accepting Neurodiversity" },
         { "day": 3, "stage": "Tripolee", "start": "12:00", "billing": "YOGA" },
+        { "day": 4, "stage": "The Brainery", "start": "10:30", "billing": "Progressive Muscle Relaxation & Guided Meditation" },
+        { "day": 4, "stage": "The Brainery", "start": "11:30", "billing": "Her Forest Pres. Menstrual Cycle Literacy" },
+        { "day": 4, "stage": "The Brainery", "start": "12:45", "billing": "Creating Collage" },
+        { "day": 4, "stage": "The Brainery", "start": "14:00", "billing": "Sweets Kendama Jam" },
         { "day": 4, "stage": "Tripolee", "start": "12:00", "billing": "YOGA" }
       ]
     }

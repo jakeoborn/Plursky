@@ -385,6 +385,7 @@ const LOCAL = [
   `./build/artist.js?v=${APP_VER}`,
   `./build/photo-tag.js?v=${APP_VER}`,
   `./build/spotify-api.js?v=${APP_VER}`,
+  `./build/taste-mix.js?v=${APP_VER}`,
   `./build/recap-engine.js?v=${APP_VER}`,
   `./build/historical.js?v=${APP_VER}`,
   `./build/artists.js?v=${APP_VER}`,

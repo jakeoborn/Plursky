@@ -1183,10 +1183,7 @@ function SearchModal({
         borderBottom: "1px solid var(--line)",
         animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined
       }
-    }, ri < 40 ? React.createElement(DuoAvatar, {
-      name: a.name,
-      size: 44
-    }) : React.createElement(_ArtFace, {
+    }, React.createElement(DuoAvatar, {
       name: a.name,
       size: 44
     }), React.createElement("div", {

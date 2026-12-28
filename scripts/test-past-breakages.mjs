@@ -15,6 +15,7 @@
 //   return     coming back from an artist keeps the chosen day
 //   back       Back always goes somewhere: from a link, after a tab tap, and to the screen an artist was opened from
 //   taps       a control that cannot do its job says why; small buttons take a whole fingertip
+//   targets    every control on the main screens takes a finger, 28px at the very least; main links take 44
 //   live       My plan on a live night keeps Share in reach (#540)
 //   grid       the first hour is not under the stage names (#553)
 //   toast      a nudge waits for the message on screen instead of wiping it (#196)
@@ -301,10 +302,10 @@ const CASES = {
     // Genres that are known read as words, never as an object.
     await page.evaluate(ids => ids.forEach(id => { ARTISTS.find(a => a.id === id).genre = "Dubstep"; }), ids);
     await go("me"); await go("recap");
-    await page.getByText("Your Wrapped").first().click().catch(() => {});
+    await page.getByText("Your Story").first().click().catch(() => {});
     const seen = [];
     for (let i = 0; i < 6; i++) { await page.waitForTimeout(150); seen.push(await text(page)); await page.mouse.click(330, 500); }
-    check(seen.some(t => /top genre/i.test(t)) && !seen.some(t => /\[object/i.test(t)), "recap: Wrapped's genre card prints [object Object]");
+    check(seen.some(t => /top genre/i.test(t)) && !seen.some(t => /\[object/i.test(t)), "recap: the story's genre card prints [object Object]");
     check(!page.errors.length, `recap: ${page.errors[0]}`);
     // A festival that never published times: no crash, no "0m on dancefloors".
     await page.evaluate(ids => ids.forEach(id => { const a = ARTISTS.find(x => x.id === id); a.start = ""; a.end = ""; }), ids);
@@ -455,6 +456,34 @@ const CASES = {
     await music.locator('button[aria-label="Back"]').first().click(); await settle(music);
     check(await shown(music) === "spotify", `back: an artist opened from Music went back to "${await shown(music)}"`);
     await music.context().close();
+  },
+
+  async targets() {
+    // DESIGN.md, section 1. The stage chart and the A to Z strip are its two exceptions.
+    for (const [tab, exact] of [["artist", '[data-artist-link],[data-artist-hero-label="back"]'], ["map", '[data-realmap-style-switch] button,input[placeholder^="Search stages"]'], ["memories", "button"], ["me", ".duo-seg>button"], ["lineup", ".duo-chip"]]) {
+      const page = await open("edc-lv-2026", tab === "artist" ? {} : { tab });
+      if (tab === "artist") await page.evaluate(() => window._pushNav && location.assign("?f=edc-lv-2026&artist=k1"));
+      await page.waitForSelector(exact, { timeout: 60000 }); await page.waitForTimeout(800);
+      const { small, short, seen } = await page.evaluate(exact => {
+        const small = [], short = []; let seen = 0;
+        const controls = [...document.querySelectorAll("button,a[href],input,[role=tab],[role=switch]")].filter(e => e.checkVisibility({ visibilityProperty: true }) && e.getBoundingClientRect().width > 1);
+        for (const e of new Set([...document.querySelectorAll(exact), ...controls.slice(0, 60)])) {
+          if (e.closest("[data-lineup-overview]")) continue;
+          e.scrollIntoView({ block: "center", inline: "center" });
+          const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2;
+          const own = (dx, dy) => { const h = document.elementFromPoint(x + dx, y + dy); return !!h && (h === e || e.contains(h)); };
+          if (!own(0, 0)) continue;
+          seen++;
+          const takes = n => [-n, n].every(d => own(0, d) && own(d, 0)), name = (e.getAttribute("aria-label") || e.innerText || e.placeholder || e.tagName).trim().slice(0, 30);
+          if (!takes(13)) small.push(name); else if (e.matches(exact) && !takes(20)) short.push(name);
+        }
+        return { small, short, seen };
+      }, exact);
+      check(seen > 0, `targets: nothing to tap was found on ${tab}`);
+      check(!small.length, `targets: under 28px on ${tab}: ${small.join(", ")}`);
+      check(!short.length, `targets: under 44px on ${tab}: ${short.join(", ")}`);
+      await page.context().close();
+    }
   },
 
   async taps() {

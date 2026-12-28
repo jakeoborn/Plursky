@@ -163,8 +163,9 @@ try {
   const shot = async (page, name) => { if (SHOTS) { await sleep(300); await page.screenshot({ path: join(SHOTS, `${name}.png`) }); } };
   const LIVE = { native: true, rescueOffering: true, promo: true, price: "$9.99" };
   // Mounts the real PlusGate with its default (inline) layout, the way the
-  // trading-cards export and hidden-gems screens do, into its own host.
-  const INLINE = ["trading cards export", "all hidden gems"];
+  // trading-cards export does, into its own host. The second name stands for
+  // any later inline gate, to tell two gates' events apart.
+  const INLINE = ["trading cards export", "a second inline gate"];
   const inlineHost = page => page.locator("#inline-gate-host");
   const mountInline = async (page, feature) => {
     await page.evaluate(f => {
@@ -244,7 +245,7 @@ try {
   // ── only the Plus sheet counts as a paywall view ──
   {
     const src = await (await fetch(`http://127.0.0.1:${PORT}/spotify.jsx`)).text();
-    ok(INLINE.every(f => src.includes(`<PlusGate feature="${f}">`)), "an inline gate call site changed; the inline-mount scenarios no longer mirror production");
+    ok(src.includes(`<PlusGate feature="${INLINE[0]}">`), "an inline gate call site changed; the inline-mount scenarios no longer mirror production");
   }
   {
     // a. two inline mounts leave the user ineligible

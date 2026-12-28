@@ -1,0 +1,242 @@
+#!/usr/bin/env python3
+"""Plays Plursky's practice walk to a real iPhone from a Mac, so nobody has to walk.
+
+The phone sits locked on a desk while its system location follows the walk that
+PRACTICE_SETS in chrome.jsx expects. Nothing attaches to Plursky: a debugger
+would stop iOS from suspending the app, and the locked-phone result would mean
+nothing. Never start Plursky from Xcode for this; open it from the Home Screen.
+
+    python3 -m venv /tmp/desk-walk && /tmp/desk-walk/bin/pip install pymobiledevice3==11.84.0
+    /tmp/desk-walk/bin/python scripts/field/desk-walk.py     # rm -r /tmp/desk-walk after
+    python3 scripts/field/desk-walk.py --simulator <udid>    # same walk, simulator
+    python3 scripts/field/desk-walk.py --print               # the route, no phone
+
+Needs a cable, a phone that trusts this Mac, and Developer Mode on. While it
+runs, every app on the phone sees the pretend location, Find My included. The
+real one is put back when this ends or is stopped with Ctrl+C. After a crash or
+a pulled cable, plug in and run this with --clear, or restart the phone.
+"""
+import argparse
+import asyncio
+import contextlib
+import math
+import random
+import subprocess
+import sys
+import threading
+from datetime import datetime, timedelta
+
+# Open desert beside a race track, so no one's home or venue is in the repo.
+PLACES = {
+    "A": (36.27220, -115.01060),
+    "B": (36.27337, -115.01060),
+    "C": (36.27220, -115.00915),
+    "away": (36.26900, -115.01060),
+}
+# (minutes after the first set starts, where), walked in a straight line between.
+WALK = [
+    (0, "A"), (31, "A"), (34, "B"), (50, "B"), (56, "away"), (72, "away"),
+    (77, "C"), (78, "C"), (83, "away"), (101, "away"), (105, "A"), (127, "A"),
+]
+END_MIN = WALK[-1][0]
+SEND_EVERY_S = 2       # a phone standing still still reports fresh fixes
+JITTER_M = 3
+LOST_AFTER_S = 60
+
+
+def position(minute):
+    """Where the walker is at a minute, before jitter."""
+    if minute <= WALK[0][0]:
+        return PLACES[WALK[0][1]]
+    for (m0, p0), (m1, p1) in zip(WALK, WALK[1:]):
+        if minute <= m1:
+            f = (minute - m0) / (m1 - m0)
+            a, b = PLACES[p0], PLACES[p1]
+            return a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f
+    return PLACES[WALK[-1][1]]
+
+
+def jitter(at):
+    lat, lng = at
+    return (
+        lat + random.gauss(0, JITTER_M) / 111_320,
+        lng + random.gauss(0, JITTER_M) / (111_320 * math.cos(math.radians(lat))),
+    )
+
+
+class Simulator:
+    def __init__(self, udid):
+        self.udid = udid
+
+    async def _location(self, *args):
+        # No stdin: the prompts own it. Not subprocess.run: a stuck simctl would stop the whole script.
+        p = await asyncio.create_subprocess_exec(
+            "xcrun", "simctl", "location", self.udid, *args, stdin=asyncio.subprocess.DEVNULL)
+        try:
+            code = await asyncio.wait_for(p.wait(), 30)
+        finally:
+            # Stopped halfway: a late "set" must not land after the final "clear".
+            if p.returncode is None:
+                p.kill()
+                await p.wait()
+        if code:
+            raise RuntimeError(f"simctl location ended with {code}")
+
+    async def set(self, lat, lng):
+        await self._location("set", f"{lat:.6f},{lng:.6f}")
+
+    async def clear(self):
+        await self._location("clear")
+
+
+@contextlib.asynccontextmanager
+async def phone():
+    from pymobiledevice3.remote.rsd_tunnel import PreferredRsdTunnel
+    from pymobiledevice3.services.dvt.instruments.dvt_provider import DvtProvider
+    from pymobiledevice3.services.dvt.instruments.location_simulation import LocationSimulation
+
+    async with contextlib.AsyncExitStack() as stack:
+        try:
+            rsd = await stack.enter_async_context(PreferredRsdTunnel(serial=None))
+            dvt = await stack.enter_async_context(DvtProvider(rsd))
+            loc = await stack.enter_async_context(LocationSimulation(dvt))
+        except Exception as e:
+            sys.exit(f"Couldn't reach the phone ({type(e).__name__}). Plug it in, unlock it, tap Trust, and turn on "
+                     "Developer Mode in Settings, Privacy & Security.\nIf Developer Mode isn't listed there, run "
+                     "`pymobiledevice3 amfi reveal-developer-mode` with the phone plugged in.")
+        print(f"Connected to an iPhone on iOS {rsd.product_version}.")
+        yield loc
+
+
+@contextlib.asynccontextmanager
+async def simulator(udid):
+    yield Simulator(udid)
+
+
+async def ask(text):
+    """input() on a daemon thread, so losing the phone can end the script while it waits."""
+    loop = asyncio.get_running_loop()
+    answer = loop.create_future()
+
+    def finish(line, error):
+        if answer.done():
+            return
+        if error:
+            answer.set_exception(error)
+        else:
+            answer.set_result(line.strip())
+
+    def read():
+        line, error = "", None
+        try:
+            line = input(text)
+        except EOFError:
+            error = RuntimeError("no keyboard to read from")
+        with contextlib.suppress(RuntimeError):    # the loop has already closed
+            loop.call_soon_threadsafe(finish, line, error)
+
+    threading.Thread(target=read, daemon=True).start()
+    return await answer
+
+
+def first_set_at(text, now):
+    t = datetime.strptime(text, "%H:%M")
+    at = now.replace(hour=t.hour, minute=t.minute, second=0, microsecond=0)
+    if at < now - timedelta(minutes=1):
+        at += timedelta(days=1)
+    return at
+
+
+class Walker:
+    """Keeps sending the current place; `where` is swapped as the walk goes on."""
+
+    def __init__(self, target):
+        self.target = target
+        self.where = lambda: PLACES["A"]
+        self.sent = 0
+        self.worst_gap = 0.0
+        self.last = None
+
+    async def run(self):
+        loop = asyncio.get_running_loop()
+        while True:
+            await asyncio.wait_for(self.target.set(*jitter(self.where())), LOST_AFTER_S)
+            now = loop.time()
+            if self.last is not None:
+                self.worst_gap = max(self.worst_gap, now - self.last)
+            self.last = now
+            self.sent += 1
+            await asyncio.sleep(SEND_EVERY_S)
+
+
+async def steps(walker):
+    print("On the phone, open the practice walk (plursky.com/tester/ has the button).")
+    for name in ("A", "B", "C"):
+        walker.where = lambda name=name: PLACES[name]
+        await ask(f"Wait 5 seconds, tap \"I'm here\" for Stage {name}. When it says Placed, press Return. ")
+    walker.where = lambda: PLACES["A"]
+    while True:
+        text = await ask("Tap Start. Type when the first set starts, in 24-hour time (like 21:45): ")
+        try:
+            start = first_set_at(text, datetime.now())
+        except ValueError:
+            print("That isn't a time like 21:45.")
+            continue
+        wait = start - datetime.now()
+        # A walk that would cross 08:00 waits for it (practiceWalkStart in chrome.jsx).
+        if wait < timedelta(minutes=7) or (start.hour, start.minute) == (8, 0) and wait < timedelta(minutes=END_MIN):
+            break
+        print("The first set starts about 5 minutes after Start, or at 08:00 for an early-morning walk. "
+              "Check the time on the phone.")
+    walker.worst_gap = 0.0
+    walker.where = lambda: position((datetime.now() - start).total_seconds() / 60)
+    end = start + timedelta(minutes=END_MIN)
+    print(f"Lock the phone and leave it until {end:%H:%M}. Keep the cable in and this window open.")
+    while (left := (end - datetime.now()).total_seconds()) > 0:
+        await asyncio.sleep(min(left, 600))
+        print(f"  {datetime.now():%H:%M}  {walker.sent} places sent, longest gap {walker.worst_gap:.0f} s", flush=True)
+    await ask("Done. Unlock, open Plursky, tap Copy results, then press Return to give the phone its real location back. ")
+
+
+async def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--simulator", metavar="UDID")
+    ap.add_argument("--print", action="store_true", dest="show")
+    ap.add_argument("--clear", action="store_true", help="give the phone its real location back, and stop")
+    args = ap.parse_args()
+    if args.show:
+        for minute, place in WALK:
+            print(f"{minute:>4} min  {place:<5} {PLACES[place][0]:.5f}, {PLACES[place][1]:.5f}")
+        return 0
+
+    awake = subprocess.Popen(["caffeinate", "-i"]) if sys.platform == "darwin" else None
+    try:
+        async with (simulator(args.simulator) if args.simulator else phone()) as target:
+            if args.clear:
+                await target.clear()
+                print("The phone is back on its real location.")
+                return 0
+            walker = Walker(target)
+            sending = asyncio.create_task(walker.run())
+            walking = asyncio.create_task(steps(walker))
+            try:
+                await asyncio.wait({sending, walking}, return_when=asyncio.FIRST_COMPLETED)
+                if sending.done():
+                    print(f"\nLost the phone ({type(sending.exception()).__name__}), so this walk doesn't count. "
+                          "Check the cable, run this with --clear, and start again.")
+                    walking.cancel()
+                    return 1
+                walking.result()
+            finally:
+                sending.cancel()
+                await asyncio.wait({sending})
+                with contextlib.suppress(Exception):
+                    await asyncio.wait_for(target.clear(), 10)
+    finally:
+        if awake:
+            awake.terminate()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(asyncio.run(main()))

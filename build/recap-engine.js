@@ -1005,28 +1005,6 @@ function _renderVideoFrame(ctx, W, H, t, timeline, chrome, tmpl) {
     });
     ctx.textAlign = "left";
   }
-  if (_isPlusSub() && artist) {
-    var cache = window._spotifyArtistCache || {};
-    var entry = cache[artist.name?.toLowerCase()];
-    var playCount = entry?.playCount || entry?.topTrackPop;
-    if (playCount) {
-      var fadeOverlay = Math.min(1, Math.max(0, (segProgress - 0.2) * 3));
-      ctx.globalAlpha = fadeOverlay * 0.9;
-      ctx.fillStyle = "rgba(0,0,0,0.5)";
-      var pillW = 320,
-        pillH = 36,
-        pillX = 60,
-        pillY = 60;
-      ctx.beginPath();
-      ctx.roundRect(pillX, pillY, pillW, pillH, pillH / 2);
-      ctx.fill();
-      ctx.fillStyle = "#1DB954";
-      ctx.font = "700 11px 'Geist Mono', monospace";
-      ctx.textAlign = "left";
-      ctx.fillText(`♫ YOU'VE PLAYED THIS ARTIST ${playCount}× ON SPOTIFY`, pillX + 16, pillY + 23);
-      ctx.globalAlpha = 1;
-    }
-  }
   if (!_isPlusSub()) {
     ctx.save();
     ctx.translate(W / 2, H / 2);
@@ -1294,7 +1272,7 @@ async function _shareScopedRecap({
 }
 async function _shareRecapVideo({
   moments,
-  audioUrl,
+  audioUrl = null,
   template,
   title,
   subtitle,
@@ -2419,8 +2397,6 @@ async function _renderCrewComparison(myName, myState, otherName, otherArtistIds)
   var stages = window.STAGES || [];
   var myTopStage = _topStageFor(mySaved, artists, stages);
   var theirTopStage = _topStageFor(theirSaved, artists, stages);
-  var myGem = _hiddenGemFor(mySaved, artists);
-  var theirGem = _hiddenGemFor(theirSaved, artists);
   var midX = W / 2;
   var colL = W * 0.25,
     colR = W * 0.75;
@@ -2459,10 +2435,6 @@ async function _renderCrewComparison(myName, myState, otherName, otherArtistIds)
     label: "TOP STAGE",
     left: myTopStage?.name?.toUpperCase() || "—",
     right: theirTopStage?.name?.toUpperCase() || "—"
-  }, {
-    label: "HIDDEN GEM",
-    left: myGem || "—",
-    right: theirGem || "—"
   }];
   var rowY = 400;
   rows.forEach(row => {
@@ -2544,23 +2516,6 @@ function _topStageFor(savedIds, artists, stages) {
     }
   }
   return topId ? stages.find(s => s.id === topId) : null;
-}
-function _hiddenGemFor(savedIds, artists) {
-  var gem = null,
-    lowestPop = Infinity;
-  var _loop4 = function (id) {
-    var a = artists.find(x => x.id === id);
-    if (!a) return 1;
-    var pop = a.spotifyPop ?? a.popularity ?? 50;
-    if (pop < lowestPop) {
-      lowestPop = pop;
-      gem = a.name;
-    }
-  };
-  for (var id of savedIds) {
-    if (_loop4(id)) continue;
-  }
-  return gem;
 }
 async function _shareCrewComparison(myName, myState, otherName, otherArtistIds) {
   var gate = _canShare();

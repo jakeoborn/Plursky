@@ -254,7 +254,7 @@ export function recheckRemovals(ledger, dropped) {
 }
 // Templates and categories for up to 50 file titles per request, following
 // the API's continuation (one busy page can spill the 500-row limit).
-async function flagPages(titles) {
+export async function flagPages(titles) {
   const out = new Map();
   for (let i = 0; i < titles.length; i += 50) {
     let cont = {};
@@ -367,7 +367,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // User-Agent gets 10 requests a minute. Every Wikimedia request goes through
 // here, one at a time, at least GAP ms apart, honouring Retry-After.
 let GAP = 6500, nextAt = 0;
-async function wmFetch(url) {
+export async function wmFetch(url) {
   let last = '';
   for (let i = 0; i < 6; i++) {
     const wait = nextAt - Date.now();
@@ -386,7 +386,7 @@ async function wmFetch(url) {
   }
   throw new Error('request failed (' + last + '): ' + url.slice(0, 120));
 }
-async function api(base, params) {
+export async function api(base, params) {
   let url = base + '?' + new URLSearchParams({ format: 'json', maxlag: '20', ...params });
   // maxlag: the servers ask bots to pause while replication is behind. Reads
   // here use 20 s, since Wikidata's lag often sits near 10 s for long spells.
@@ -403,7 +403,7 @@ async function api(base, params) {
   throw new Error('maxlag persisted: ' + url.slice(0, 120));
 }
 const WD = 'https://www.wikidata.org/w/api.php';
-const COMMONS = 'https://commons.wikimedia.org/w/api.php';
+export const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 
 const WDQS = 'https://query.wikidata.org/sparql';
 // Candidate items for many names at once: anything with a music database id
@@ -510,14 +510,15 @@ async function recheck(args) {
     writeFileSync(LEDGER, JSON.stringify(out.ledger, null, 2) + '\n');
     for (const a of out.unlink) { try { unlinkSync(join(ROOT, a)); } catch {} }
   }
-  const report = { ranAt: new Date().toISOString(), scope: 'recheck', checked: pipeline.length, commonsChecked: commonsRows.length, dropped: dropped.length,
+  const report = { ranAt: new Date().toISOString(), scope: 'recheck', checked: pipeline.length, commonsChecked: commonsRows.length,
+    commonsUnread: commonsRows.filter(r => !flags.get(fileTitleOf(r.sourceUrl))).map(r => r.artist), dropped: dropped.length,
     byReason: dropped.reduce((m, d) => (m[d.reason] = (m[d.reason] || 0) + 1, m), {}), rows: dropped,
     // Heuristic matches on rows already in the ledger: a person looks, nothing is removed.
     review,
     // Every row's item description, so a person can look the faces over.
     kept: kept.filter(k => !dropped.some(d => d.wikidata === k.wikidata && d.artist === k.artist)) };
   if (args.report) { mkdirSync(dirname(join(ROOT, args.report)), { recursive: true }); writeFileSync(join(ROOT, args.report), JSON.stringify(report, null, 1) + '\n'); }
-  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages, dropped ${report.dropped} ${JSON.stringify(report.byReason)}, ${review.length} for review (not removed)`);
+  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages (${report.commonsUnread.length} not read), dropped ${report.dropped} ${JSON.stringify(report.byReason)}, ${review.length} for review (not removed)`);
 }
 
 async function main() {

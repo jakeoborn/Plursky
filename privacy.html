@@ -49,10 +49,11 @@
   collect the minimum personal data needed for the app to work, and we
   never sell it. This page explains exactly what gets stored, where, and why.
 </p>
+<p>Plursky is operated by Dim Hour LLC, which is responsible for the data described here.</p>
 
 <h2>What we collect</h2>
 
-<p><strong>Account data.</strong> If you sign in (Apple or Spotify), our backend (Supabase) stores:</p>
+<p><strong>Account data.</strong> If you sign in with Apple, our backend (Supabase) stores:</p>
 <ul>
   <li>The unique user ID from the provider you sign in with.</li>
   <li>Your display name (only if you provide one).</li>
@@ -65,12 +66,9 @@
   <li>Your local display name, crew code, and friend-share preferences.</li>
 </ul>
 
-<p><strong>Spotify data (only if you connect Spotify).</strong> We use Spotify's standard OAuth. Plursky reads:</p>
-<ul>
-  <li>Your top artists, followed artists, saved tracks, recent listening, and the artists in your playlists — to match the EDC lineup against your taste.</li>
-  <li>Your Spotify profile (display name, country, premium status, avatar) — shown only to you in-app.</li>
-</ul>
-<p>Plursky only reads from Spotify. It never creates, edits or writes to your Spotify playlists or anything else in your Spotify account. Your Spotify access token lives in your browser's local storage — it never leaves your device except to talk directly to Spotify.</p>
+<p><strong>Spotify data (only if you connect Spotify).</strong> Plursky reads your top artists, Liked Songs and followed artists, to show which acts on a lineup you already know. It also reads your Spotify ID, name and picture. This data and your Spotify sign-in stay on your device and go only to Spotify, never to our servers.</p>
+<p>If you tap the button to save a playlist, Plursky creates one private playlist in your Spotify account from the sets you saved. It never changes your other playlists.</p>
+<p>To disconnect, open Music and tap Disconnect Spotify. That deletes the Spotify data Plursky keeps on your device straight away. You can also remove Plursky's access on your Spotify account's Apps page. If you have questions, or want us to delete anything, write to <a href="mailto:hello@plursky.com">hello@plursky.com</a> and we'll do it within 5 days.</p>
 
 <p><strong>Location.</strong> If you open the Map tab and grant permission, your device's GPS coordinates are used <em>only</em> on the device to draw your dot on the venue map. Coordinates are <strong>never sent to our servers</strong>, never logged, never shared with anyone — not even your crew. One exception path, by your choice only: if you enable cloud backup for Moments, the photo/video files you back up are stored as captured, including any location metadata embedded in the file itself (see "Moments" below).</p>
 
@@ -88,7 +86,7 @@
 
 <p><strong>Microphone & song recognition.</strong> Plursky only listens when you explicitly start Shazam ("CATCH THIS SONG" live listen, or identifying a song in a video you added). Recognition happens through Apple's Shazam service: an acoustic fingerprint (not a recording of your voice or the venue) is matched against Apple's catalog. We never receive or store the audio itself; we store only the result (song title + artist) and only for that moment.</p>
 
-<p><strong>Apple Music (only if you connect Apple Music).</strong> MusicKit runs on your device. Plursky reads your library's <em>artists list</em> and your storefront region — to match the lineup against your taste — and writes one or more playlists only when you tap the build button. Your Apple Music tokens live on your device; they never pass through our servers.</p>
+<p><strong>Apple Music (only if you connect Apple Music).</strong> MusicKit runs on your device. Plursky reads your library's <em>artists list</em>, the songs you played recently, the songs in playlists you made, and your storefront region — to match the lineup against your taste — and writes one or more playlists only when you tap the build button. What it reads is used on your device and never sent to our servers. Your Apple Music tokens live on your device; they never pass through our servers.</p>
 
 <p><strong>Plursky+ (paid features).</strong> Purchases are handled by Apple's App Store and RevenueCat. When you buy or restore Plursky+, RevenueCat stores a purchase identifier for your app install so we know what you're entitled to (backup of photos/videos is the Plus feature today). We never see, process, or store your card number, Apple ID payment details, or billing address. The app is otherwise free.</p>
 
@@ -101,6 +99,9 @@
   <li>No passive listening or recording: the microphone and camera/gallery open only when you deliberately start Shazam or add a moment.</li>
   <li>No card or payment details — Apple and RevenueCat handle purchases end to end.</li>
 </ul>
+
+<h2>Cookies</h2>
+<p>Spotify's embedded player and the other services named on this page may set their own cookies when their content loads. You can block or delete cookies in your browser's settings.</p>
 
 <h2 id="ads">Ads on plursky.com</h2>
 <p>There are no ads on Plursky today. We plan to show ads from Google on the website, plursky.com, and this is what will apply once they're on:</p>

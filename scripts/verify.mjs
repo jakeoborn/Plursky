@@ -2845,14 +2845,42 @@ for (const [script, label] of [
 // requested and no source writes to the Spotify Web API. Apple Music keeps its
 // playlist builder, and the read scopes the listening import needs stay.
 {
-  console.log("▸ Spotify read-only gate — no playlist-modify scope, no Spotify write call");
+  console.log("▸ Spotify playlist write gate — one private playlist, nothing else written");
   try {
     const out = execFileSync(process.execPath, ["scripts/test-no-spotify-playlist-write.mjs"],
       { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
     process.stdout.write(out);
   } catch (e) {
     const detail = gateDetail(e);
-    fail(`spotify read-only gate failed${detail ? ` — ${detail}` : ""}`);
+    fail(`spotify playlist write gate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b0. Spotify's Developer Policy, the parts code can break ───────────
+// What a Spotify review refuses an app for: their "Wrapped" name, songs or
+// previews put to video, their numbers kept or turned into scores, more
+// permissions than are used, and data that outlives a disconnect.
+{
+  console.log("▸ Spotify playlist gate — preview link, one private playlist, exact artists, permission, disconnect");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-spotify-playlist.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"], timeout: 180000 });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`spotify playlist gate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+{
+  console.log("▸ Spotify policy gate — no Wrapped, no previews, no stats kept, smallest scopes, disconnect deletes");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-spotify-policy.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`spotify policy gate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
@@ -2870,6 +2898,19 @@ for (const [script, label] of [
   } catch (e) {
     const detail = gateDetail(e);
     fail(`apple music native gate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── 1z-b1b. The taste playlist picks acts and songs by its rules ──────────
+{
+  console.log("▸ Taste mix gate — new acts near each favorite, no guessed names, best songs, order, a different mix next time");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-taste-mix.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`taste mix gate failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 
