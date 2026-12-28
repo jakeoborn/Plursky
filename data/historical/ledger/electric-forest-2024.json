@@ -58,5 +58,33 @@
     "Sherwood Court",
     "Carousel Club"
   ],
-  "dropped": []
+  "dropped": [
+    {
+      "day": 2,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Yoga",
+      "category": "activity",
+      "reason": "A daytime yoga class on the Tripolee stage, not a billed music set."
+    },
+    {
+      "day": 3,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:10",
+      "billing": "Yoga",
+      "category": "activity",
+      "reason": "A daytime yoga class on the Tripolee stage, not a billed music set."
+    },
+    {
+      "day": 4,
+      "stage": "Tripolee",
+      "start": "12:00",
+      "end": "13:15",
+      "billing": "Yoga",
+      "category": "activity",
+      "reason": "A daytime yoga class on the Tripolee stage, not a billed music set."
+    }
+  ]
 }
