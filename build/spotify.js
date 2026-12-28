@@ -317,7 +317,73 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       opacity: 0.6
     }
-  }, "LOADING LIBRARY…")), connected && React.createElement("div", {
+  }, "LOADING LIBRARY…")), !connected && spotifyConnectOffered() && React.createElement("div", {
+    "data-spotify-card": "connect",
+    style: {
+      borderRadius: 20,
+      padding: 20,
+      background: "var(--paper-2)",
+      color: "var(--ink)",
+      marginBottom: 20
+    }
+  }, React.createElement("a", {
+    href: "https://open.spotify.com",
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": "Open Spotify",
+    style: {
+      display: "inline-flex",
+      alignItems: "center",
+      minHeight: 44,
+      color: "var(--ink)"
+    }
+  }, React.createElement(SpotifyFullLogo, null)), React.createElement("div", {
+    className: "serif",
+    style: {
+      fontSize: 24,
+      lineHeight: 1.05,
+      letterSpacing: -0.3,
+      margin: "4px 0 10px"
+    }
+  }, "See who you ", React.createElement("span", {
+    style: {
+      fontStyle: "italic"
+    }
+  }, "already know")), React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginBottom: 16
+    }
+  }, "Plursky checks this lineup against your top artists, Liked Songs and the artists you follow. It can also save your sets as a private playlist."), React.createElement("button", {
+    onClick: () => startSpotifyAuth(),
+    style: {
+      background: "var(--spotify)",
+      color: "var(--on-spotify)",
+      border: "none",
+      borderRadius: 999,
+      padding: "10px 18px",
+      minHeight: 44,
+      cursor: "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 12,
+      letterSpacing: 0.6,
+      fontWeight: 600
+    }
+  }, "Connect Spotify"), React.createElement("div", {
+    style: {
+      fontSize: 12,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginTop: 10
+    }
+  }, "What we read stays on this device. Disconnect any time to delete it. ", React.createElement("a", {
+    href: "./privacy.html",
+    style: {
+      color: "inherit"
+    }
+  }, "Privacy"))), connected && React.createElement("div", {
     "data-spotify-card": true,
     style: {
       borderRadius: 20,
@@ -378,7 +444,9 @@ function SpotifyScreen({
       fontWeight: 600,
       transition: "background 0.3s"
     }
-  }, saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`), React.createElement("button", {
+  }, saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`), hasSaved && spotifyConnectOffered() && React.createElement(SpotifyPlaylistButton, {
+    state: state
+  }), React.createElement("button", {
     onClick: () => disconnectSpotify(setState),
     style: {
       background: "transparent",
@@ -400,7 +468,7 @@ function SpotifyScreen({
       lineHeight: 1.5,
       marginTop: 10
     }
-  }, "Disconnecting deletes the Spotify data Plursky keeps on this phone.")), connected && React.createElement(FollowedNudge, {
+  }, "Disconnecting deletes the Spotify data Plursky keeps on this device.")), connected && React.createElement(FollowedNudge, {
     state: state,
     setState: setState
   }), showTiles ? React.createElement("section", {
@@ -12990,6 +13058,60 @@ function FollowedNudge({
       d: "M12 5v14M5 12h14"
     })))));
   })));
+}
+function SpotifyPlaylistButton({
+  state
+}) {
+  var [phase, setPhase] = React.useState("idle");
+  var [result, setResult] = React.useState(null);
+  var [prog, setProg] = React.useState("");
+  var sets = savedInLineup(state.saved).join("|");
+  var [builtFor, setBuiltFor] = React.useState("");
+  var status = phase === "working" || builtFor === sets ? phase : "idle";
+  var onClick = async () => {
+    if (status === "working") return;
+    if (status === "done") {
+      window.open(result.url, "_blank", "noopener");
+      return;
+    }
+    if (status === "err" && result?.reason === "reconnect") {
+      startSpotifyAuth();
+      return;
+    }
+    window.plurskyHaptic?.("MEDIUM");
+    setPhase("working");
+    setProg("");
+    setBuiltFor(sets);
+    var r = await createSpotifyPlaylist(state, {
+      onProgress: setProg
+    });
+    setResult(r);
+    setPhase(r.ok ? "done" : "err");
+  };
+  var acts = n => `${n} act${n === 1 ? "" : "s"}`;
+  var label = status === "working" ? prog || "Building…" : status === "done" ? `✓ ${result.added} song${result.added === 1 ? "" : "s"} in a private playlist` + (result.missed ? ` · ${acts(result.missed)} not found on Spotify` : "") + (result.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "") + " · Open Spotify" : status === "err" ? result.userMessage : "Save my sets as a playlist";
+  return React.createElement("button", {
+    onClick: onClick,
+    disabled: status === "working",
+    "data-spotify-playlist": status,
+    "aria-live": "polite",
+    style: {
+      background: status === "err" ? "rgba(var(--alert-rgb),0.16)" : "transparent",
+      color: "var(--ink)",
+      border: `1px solid ${status === "err" ? "var(--alert)" : "var(--spotify)"}`,
+      borderRadius: status === "err" || status === "done" ? 14 : 999,
+      padding: "10px 16px",
+      minHeight: 44,
+      maxWidth: "100%",
+      textAlign: "left",
+      overflowWrap: "anywhere",
+      cursor: status === "working" ? "wait" : "pointer",
+      fontFamily: "Geist Mono, monospace",
+      fontSize: 10,
+      letterSpacing: 1.2,
+      fontWeight: 600
+    }
+  }, label);
 }
 function AppleMusicPlaylistButton({
   state,
