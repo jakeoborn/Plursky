@@ -470,9 +470,12 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const devHeaders  = { Authorization: `Bearer ${_amDevToken()}` };
   const userHeaders = { ...devHeaders, "Music-User-Token": ut };
 
-  const source = opts.source === "attended" ? "attended" : "saved";
+  // "lineup": Plursky's own pick of the bill (opts.ids, best known first), for
+  // a listener with no saved sets and an empty Apple Music library.
+  const source = opts.source === "attended" || opts.source === "lineup" ? opts.source : "saved";
   const sourceIds = source === "attended"
     ? Object.values(window.getAllAttended?.() || {}).flat()
+    : source === "lineup" ? (opts.ids || [])
     : (state.saved || []);
   const saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
   // Songs found in moments make a soundtrack by themselves, with no set saved.
@@ -482,12 +485,12 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const timeKey = hhmm => { const h = parseInt(hhmm); return h < 6 ? h + 24 : h; };
   // Timed sets keep their hour order; an untimed one (NaN here before, an
   // inconsistent comparator) goes after them via the shared rule.
-  const sorted = [...saved].sort((a, b) =>
+  const sorted = source === "lineup" ? saved : [...saved].sort((a, b) =>
     a.day !== b.day ? a.day - b.day
       : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start)
       : window.compareSetsByTime(a, b, STAGES)
   );
-  const trackLimit = tier => tier === 3 ? 5 : tier === 2 ? 4 : 3;
+  const trackLimit = tier => source === "lineup" ? 3 : tier === 3 ? 5 : tier === 2 ? 4 : 3;
 
   // Storefront drives which catalog we search; default to US if lookup fails.
   let storefront = "us";
@@ -590,7 +593,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
 
   prog("Creating playlist…");
   const CFG = window.FESTIVAL_CONFIG || {};
-  const setCount = `${saved.length} set${saved.length === 1 ? "" : "s"}`;
+  const setCount = source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   const dateStr = new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" });
   // The track searches above await; a DISCONNECT during them stops the write.
   if (_amStale(epoch)) return disconnected;
@@ -601,7 +604,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       headers: { ...userHeaders, "Content-Type": "application/json" },
       body: JSON.stringify({
         attributes: {
-          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — Plursky`,
+          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — ${source === "lineup" ? "Lineup" : "Plursky"}`,
           description: opts.soundtrack
             ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}`
             : `${setCount} · built with Plursky · ${dateStr}`,
