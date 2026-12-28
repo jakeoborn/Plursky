@@ -11,6 +11,7 @@
 //   names.json  [{ "key", "name", "q" }]   q = the words to search for
 //   picks.json  [{ "key", "name", "title" }]  title = "File:…", one or more per act
 //   --offset N --limit N   a slice of the list   --out <path>   where to write
+//   --minutes N   stop collecting after N minutes and save (240)
 // Wikimedia allows about ten requests a minute, so this runs in GitHub Actions
 // (.github/workflows/commons-photos.yml, args starting `search`).
 import { readFileSync, writeFileSync, mkdirSync, unlinkSync, existsSync } from 'node:fs';
@@ -45,9 +46,12 @@ export function candidate(q, page) {
 
 const fileInfo = titles => api(COMMONS, { action: 'query', titles: titles.join('|'), prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(WIDTH) });
 
-async function collect(rows, out) {
-  const found = [];
+async function collect(rows, out, minutes) {
+  const found = [], stopAt = Date.now() + minutes * 60000;
+  mkdirSync(dirname(out), { recursive: true });
   for (const r of rows) {
+    // A busy day must not cost the work done so far: stop in time to save it.
+    if (Date.now() > stopAt) { console.log(`out of time after ${found.length} of ${rows.length}`); break; }
     // The file details of one search can come in several answers (the API's
     // `continue`), and a refused search says so in `error`, not in the status.
     const q = { action: 'query', generator: 'search', gsrsearch: `"${r.q.replace(/"/g, '')}" filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50',
@@ -57,7 +61,7 @@ async function collect(rows, out) {
     for (let n = 0; n < 5 && cont; n++) {
       let j = await api(COMMONS, { ...q, ...cont });
       // The search answers "too busy" to many requests: wait and ask again.
-      for (let t = 1; t <= 8 && /too-busy|ratelimited|timed-?out/.test(j.error?.code || ''); t++) {
+      for (let t = 1; t <= 4 && /too-busy|ratelimited|timed-?out/.test(j.error?.code || ''); t++) {
         await new Promise(done => setTimeout(done, Math.min(60, 10 * t) * 1000));
         j = await api(COMMONS, { ...q, ...cont });
       }
@@ -71,7 +75,6 @@ async function collect(rows, out) {
     found.push({ ...r, hits: pages.length, ...(problem ? { problem } : {}), files });
     if (found.length % 25 === 0) console.log(`${found.length}/${rows.length}, ${found.filter(f => f.files.length).length} with candidates`);
   }
-  mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, JSON.stringify(found, null, 1) + '\n');
 }
 
@@ -124,11 +127,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const a = {}, argv = process.argv.slice(2);
   for (let i = 0; i < argv.length; i += 2) {
     const k = argv[i].replace(/^--/, '');
-    if (!['collect', 'thumbs', 'add', 'offset', 'limit', 'out'].includes(k) || argv[i + 1] === undefined) throw new Error('unknown or empty option ' + argv[i]);
+    if (!['collect', 'thumbs', 'add', 'offset', 'limit', 'out', 'minutes'].includes(k) || argv[i + 1] === undefined) throw new Error('unknown or empty option ' + argv[i]);
     a[k] = argv[i + 1];
   }
   const file = a.collect || a.thumbs || a.add;
   if (!file || (!a.add && !a.out)) throw new Error('pass --collect, --thumbs (both with --out) or --add');
   const rows = JSON.parse(readFileSync(join(ROOT, file), 'utf8')).slice(+a.offset || 0, a.limit ? (+a.offset || 0) + +a.limit : undefined);
-  await (a.collect ? collect(rows, join(ROOT, a.out)) : a.thumbs ? thumbs(rows, join(ROOT, a.out)) : add(rows));
+  await (a.collect ? collect(rows, join(ROOT, a.out), +a.minutes || 240) : a.thumbs ? thumbs(rows, join(ROOT, a.out)) : add(rows));
 }
