@@ -322,13 +322,7 @@ function checkPage(entry, html, { verified }) {
         if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener" data-plk-ticket="official">`)) out.push('offers claims a price or stock the Tickets cell does not show');
       } else if (/<div><dt>Tickets<\/dt><dd>[^\n]*<span class="sub">(?:<a [^>]*>Sold out|[^<]*, <a [^>]*>ticket page)/.test(html)) out.push('Tickets cell shows a price or stock the offers markup does not carry');
       if (!html.includes(`<a href="${ev.offers.url}"`)) out.push('offers names a ticket link the page does not show');
-<<<<<<< HEAD
-      // Noon UTC the day after, not midnight: a US last night is still playing at
-      // midnight UTC, and the page's refresh (page-freshness) runs at 06:15.
-      if (daysLeft < -1.5) out.push('offers on an edition that has ended');
-=======
       if (daysLeft < -2) out.push('offers on an edition that has ended');
->>>>>>> 31851163b5ac2411faa770eaf7387cb04b256c62
     } else if (tix && /^https:/.test(tix) && daysLeft > 1) {
       out.push(`ticket link ${tix} is in the data but the upcoming edition has no offers`);
     }
