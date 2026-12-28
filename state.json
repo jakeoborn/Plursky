@@ -31,7 +31,7 @@
    "checkedAt": "2026-12-27T23:27:41.477Z"
   },
   "lollapalooza-india-2027": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "boom-festival-2027": {
    "checkedAt": "2026-12-27T23:27:41.477Z"
@@ -103,7 +103,7 @@
    "checkedAt": "2026-12-27T23:27:41.477Z"
   },
   "decadence-arizona-2026": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "coachella-2027": {
    "checkedAt": "2026-12-27T13:27:20.361Z"
@@ -112,7 +112,7 @@
    "checkedAt": "2026-12-27T19:27:21.659Z"
   },
   "lights-all-night-2026": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "lost-in-dreams-2027": {
    "checkedAt": "2026-12-27T23:27:41.477Z"
@@ -124,7 +124,7 @@
    "checkedAt": "2026-12-27T19:27:21.659Z"
   },
   "decadence-colorado-2026": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "tomorrowland-winter-2027": {
    "checkedAt": "2026-12-27T19:27:21.659Z"
@@ -151,7 +151,7 @@
    "checkedAt": "2026-12-27T23:27:41.477Z"
   },
   "countdown-nye-2026": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "lightning-in-a-bottle-2027": {
    "checkedAt": "2026-12-27T13:27:20.361Z"
@@ -163,10 +163,10 @@
    "checkedAt": "2026-12-27T23:27:41.477Z"
   },
   "groove-cruise-2027": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "day-zero-tulum-2027": {
-   "checkedAt": "2026-12-27T23:27:41.477Z"
+   "checkedAt": "2026-12-28T00:46:00.048Z"
   },
   "forbidden-kingdom-2027": {
    "checkedAt": "2026-12-27T13:27:20.361Z"
@@ -830,10 +830,20 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [
+    "Lolla-hero-CH2KTmli.png",
+    "Lolla-hero-mobile-D1GJYxRP.png",
+    "footer-mountains-SO6EREkg.png",
+    "scroll-1-eUvlmjVz.webp",
+    "scroll-2-BCt4orLd.webp",
+    "scroll-3-BtptOnP5.webp",
+    "thumbnail-DzBR03p9.webp"
+   ],
    "words": 0,
    "textHash": "da39a3ee5e6b",
+   "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "boom-festival-2027 https://www.boomfestival.org/": {
@@ -1982,10 +1992,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 606,
    "textHash": "8fe73f5815f4",
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "ilesoniq-2027 https://ilesoniq.com/en/lineup": {
@@ -2189,10 +2200,14 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [
+    "dac358a4-lan-lineup-day-locals-sizes-v4lan-lineup-11x17-1.jpg"
+   ],
    "words": 259,
    "textHash": "ae34df97afbd",
+   "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "lost-in-dreams-2027 https://www.lostindreamsfestival.com/lineup/": {
@@ -2395,10 +2410,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 586,
    "textHash": "e0bab69c3d97",
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "lollapalooza-brasil-2027 https://www.lollapaloozabr.com/": {
@@ -2525,10 +2541,13 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [
+    "Decadence2026_LineupAdditions.jpg"
+   ],
    "words": 182,
    "textHash": "339200d91db9",
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "tomorrowland-winter-2027 https://winter.tomorrowland.com/en/line-up/": {
@@ -3567,10 +3586,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 646,
    "textHash": "99ba68a3cbb0",
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "lost-in-dreams-2027 https://www.lostindreamsfestival.com/lineup/set-times/": {
@@ -4588,10 +4608,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 19901,
    "textHash": "09a7256c6949",
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "time-warp-2027 https://www.time-warp.de/germany/mannheim/": {
@@ -4784,10 +4805,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 993,
    "textHash": "daad9b51d400",
    "lastStatus": 200,
-   "readAt": "2026-12-27T23:27:41.477Z",
+   "readAt": "2026-12-28T00:46:00.048Z",
    "fails": 0
   },
   "forbidden-kingdom-2027 https://www.forbiddenkingdomfestival.com/lineup/": {
@@ -5990,7 +6012,159 @@
    "lastStatus": 200,
    "readAt": "2026-12-27T19:27:21.659Z",
    "fails": 0
+  },
+  "lights-all-night-2026 https://lightsallnight.com/": {
+   "reader": 2,
+   "hits": [],
+   "unclear": [
+    "Seconds"
+   ],
+   "single": [],
+   "own": [],
+   "times": 0,
+   "timesHash": null,
+   "years": {
+    "2025": 0,
+    "2026": 3,
+    "2027": 0
+   },
+   "title": "lights all night 2026 in dallas texas",
+   "heads": [
+    "lights all night 2026 in dallas texas",
+    "unforgettable lineup",
+    "celebrate with us",
+    "subscribe",
+    "nye memories",
+    "ambassador program",
+    "earn rewards"
+   ],
+   "soon": false,
+   "epochDays": [],
+   "activeDay": null,
+   "posters": [
+    "dac358a4-lan-lineup-day-locals-sizes-v4lan-lineup-11x17-1.jpg"
+   ],
+   "words": 232,
+   "textHash": "59f51c4fccc6",
+   "pictured": true,
+   "lastStatus": 200,
+   "readAt": "2026-12-28T00:46:00.048Z",
+   "fails": 0
+  },
+  "decadence-colorado-2026 https://decadencenye.com/": {
+   "reader": 2,
+   "hits": [],
+   "unclear": [
+    "Copyright"
+   ],
+   "single": [],
+   "own": [],
+   "times": 0,
+   "timesHash": null,
+   "years": {
+    "2025": 0,
+    "2026": 2,
+    "2027": 0
+   },
+   "title": "decadence nye 2026",
+   "heads": [
+    "decadence nye 2026",
+    "in alphabetical order",
+    "america s biggest new years celebration"
+   ],
+   "soon": false,
+   "epochDays": [],
+   "activeDay": null,
+   "posters": [
+    "Decadence2026_LineupAdditions.png"
+   ],
+   "words": 87,
+   "textHash": "80237cb8863a",
+   "pictured": true,
+   "lastStatus": 200,
+   "readAt": "2026-12-28T00:46:00.048Z",
+   "fails": 0
+  },
+  "lights-all-night-2026 https://lightsallnight.com/guide": {
+   "reader": 2,
+   "hits": [
+    "The Form"
+   ],
+   "unclear": [
+    "Balls",
+    "Health",
+    "Merchandise",
+    "Noodles",
+    "Pepper",
+    "Pocket",
+    "Required",
+    "Spray",
+    "TOTEM",
+    "Wednesday"
+   ],
+   "single": [],
+   "own": [],
+   "times": 14,
+   "timesHash": "06d6700ee4c6",
+   "years": {
+    "2025": 1,
+    "2026": 4,
+    "2027": 1
+   },
+   "title": "guide lights all night 2026",
+   "heads": [
+    "guide lights all night 2026",
+    "guide",
+    "welcome",
+    "hours",
+    "tickets",
+    "lineup",
+    "location",
+    "ada accessibility",
+    "safety",
+    "guidelines",
+    "ages",
+    "weather",
+    "code of conduct",
+    "security",
+    "zero tolerance",
+    "safety medical",
+    "ticket transfers",
+    "item policy",
+    "acceptable",
+    "prohibited",
+    "totems",
+    "essentials",
+    "identification",
+    "accepted",
+    "rejected",
+    "amenities",
+    "refreshments",
+    "vendor village",
+    "outlet",
+    "water refill stations",
+    "alcohol",
+    "lockers",
+    "merchandise",
+    "lost found",
+    "lose something",
+    "day 1 wednesday",
+    "day 2 thursday",
+    "after",
+    "accessibility",
+    "an inclusive experience"
+   ],
+   "soon": false,
+   "epochDays": [],
+   "activeDay": null,
+   "posters": [],
+   "words": 2957,
+   "textHash": "fbde9bb56c79",
+   "pictured": true,
+   "lastStatus": 200,
+   "readAt": "2026-12-28T00:46:00.048Z",
+   "fails": 0
   }
  },
- "lastRun": "2026-12-27T23:27:41.477Z"
+ "lastRun": "2026-12-28T00:46:00.048Z"
 }
