@@ -55,7 +55,12 @@ async function collect(rows, out) {
     const byTitle = new Map();
     let cont = {}, problem = null;
     for (let n = 0; n < 5 && cont; n++) {
-      const j = await api(COMMONS, { ...q, ...cont });
+      let j = await api(COMMONS, { ...q, ...cont });
+      // The search answers "too busy" to many requests: wait and ask again.
+      for (let t = 1; t <= 8 && /too-busy|ratelimited|timed-?out/.test(j.error?.code || ''); t++) {
+        await new Promise(done => setTimeout(done, Math.min(60, 10 * t) * 1000));
+        j = await api(COMMONS, { ...q, ...cont });
+      }
       if (j.error || j.warnings) problem = JSON.stringify(j.error || j.warnings).slice(0, 200);
       for (const p of Object.values(j.query?.pages || {})) byTitle.set(p.title, { ...byTitle.get(p.title), ...p });
       cont = j.continue && !j.continue.gsroffset ? j.continue : null;
