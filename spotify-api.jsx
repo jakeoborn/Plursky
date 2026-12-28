@@ -481,17 +481,20 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const devHeaders  = { Authorization: `Bearer ${_amDevToken()}` };
   const userHeaders = { ...devHeaders, "Music-User-Token": ut };
 
-  const source = opts.source === "attended" ? "attended" : "saved";
+  // "lineup": Plursky's own pick of the bill (opts.ids, best known first), for
+  // a listener with no saved sets and an empty Apple Music library.
+  const source = opts.source === "attended" || opts.source === "lineup" ? opts.source : "saved";
   const sourceIds = source === "attended"
     ? Object.values(window.getAllAttended?.() || {}).flat()
+    : source === "lineup" ? (opts.ids || [])
     : (state.saved || []);
   const saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
   // Songs found in moments make a soundtrack by themselves, with no set saved.
   const momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
   if (!saved.length && !momentSongs.length) return { ok: false, reason: "empty", source };
 
-  const sorted = _playlistSetOrder(saved);
-  const trackLimit = _playlistTracksFor;
+  const sorted = source === "lineup" ? saved : _playlistSetOrder(saved);
+  const trackLimit = tier => source === "lineup" ? 3 : _playlistTracksFor(tier);
 
   // Storefront drives which catalog we search; default to US if lookup fails.
   let storefront = "us";
@@ -594,7 +597,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
 
   prog("Creating playlist…");
   const CFG = window.FESTIVAL_CONFIG || {};
-  const setCount = `${saved.length} set${saved.length === 1 ? "" : "s"}`;
+  const setCount = source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   const dateStr = new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" });
   // The track searches above await; a DISCONNECT during them stops the write.
   if (_amStale(epoch)) return disconnected;
@@ -605,7 +608,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       headers: { ...userHeaders, "Content-Type": "application/json" },
       body: JSON.stringify({
         attributes: {
-          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — Plursky`,
+          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — ${source === "lineup" ? "Lineup" : "Plursky"}`,
           description: opts.soundtrack
             ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}`
             : `${setCount} · built with Plursky · ${dateStr}`,

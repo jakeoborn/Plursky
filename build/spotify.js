@@ -81,6 +81,9 @@ function SpotifyScreen({
   var matched = matchLineupArtists(spotifyArtists);
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   var bigNames = useBigNames(6);
+  var lineupPicks = (useBigNames(30, true) || []).map(a => a.id);
+  var hasSaved = savedInLineup(state.saved).length > 0;
+  var hasSongs = (window._collectMomentSongs?.() || []).length > 0;
   var faces = matched.length || connected && spotifyArtists === null ? [] : bigNames || [];
   var tiles = faces.length === 6 ? faces : faces.slice(0, 3);
   var showTiles = tiles.length >= 3;
@@ -108,7 +111,8 @@ function SpotifyScreen({
     style: {
       padding: "10px 20px 94px"
     }
-  }, (savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && React.createElement("div", {
+  }, APPLE_DEV_TOKEN && (hasSaved || hasSongs || lineupPicks.length > 0) && React.createElement("div", {
+    "data-soundtrack-card": true,
     style: {
       borderRadius: 20,
       padding: 20,
@@ -135,7 +139,7 @@ function SpotifyScreen({
       marginBottom: 10,
       maxWidth: "78%"
     }
-  }, "Your saved sets, as a ", React.createElement("span", {
+  }, hasSaved ? "Your saved sets" : hasSongs ? "Your songs" : "The lineup", ", as a ", React.createElement("span", {
     style: {
       fontStyle: "italic"
     }
@@ -146,17 +150,21 @@ function SpotifyScreen({
       lineHeight: 1.5,
       marginBottom: 16
     }
-  }, "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."), React.createElement("div", {
+  }, hasSaved || hasSongs ? "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist." : `Plursky picks songs by ${lineupPicks.length} acts on the ${FESTIVAL_CONFIG.shortName || "festival"} lineup and adds the playlist to your Apple Music.`, " ", "You need an Apple Music subscription."), React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
       flexWrap: "wrap"
     }
-  }, savedInLineup(state.saved).length > 0 && React.createElement(AppleMusicPlaylistButton, {
+  }, hasSaved && React.createElement(AppleMusicPlaylistButton, {
     state: state
-  }), (window._collectMomentSongs?.() || []).length > 0 && React.createElement(AppleMusicPlaylistButton, {
+  }), hasSongs && React.createElement(AppleMusicPlaylistButton, {
     state: state,
     soundtrack: true
+  }), lineupPicks.length > 0 && React.createElement(AppleMusicPlaylistButton, {
+    key: FESTIVAL_CONFIG.id,
+    state: state,
+    lineupIds: lineupPicks
   }))), APPLE_DEV_TOKEN && React.createElement("div", {
     style: {
       borderRadius: 20,
@@ -250,7 +258,14 @@ function SpotifyScreen({
       letterSpacing: 1.2,
       fontWeight: 600
     }
-  }, amLoading ? "Connecting…" : "Connect Apple Music")), amConnected && amError && React.createElement("div", {
+  }, amLoading ? "Connecting…" : "Connect Apple Music")), amConnected && !amError && amArtists && amMatched.length === 0 && React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "var(--text-2)",
+      lineHeight: 1.5,
+      marginBottom: 14
+    }
+  }, "No artist in your Apple Music library is on this lineup. You can still build a playlist above."), amConnected && amError && React.createElement("div", {
     style: {
       fontSize: 13,
       color: "var(--text-2)",
@@ -429,7 +444,7 @@ function SpotifyScreen({
       fontWeight: 600,
       transition: "background 0.3s"
     }
-  }, saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`), savedInLineup(state.saved).length > 0 && spotifyConnectOffered() && React.createElement(SpotifyPlaylistButton, {
+  }, saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`), hasSaved && spotifyConnectOffered() && React.createElement(SpotifyPlaylistButton, {
     state: state
   }), React.createElement("button", {
     onClick: () => disconnectSpotify(setState),
@@ -13100,7 +13115,8 @@ function SpotifyPlaylistButton({
 }
 function AppleMusicPlaylistButton({
   state,
-  soundtrack
+  soundtrack,
+  lineupIds = null
 }) {
   var [status, setStatus] = React.useState("idle");
   var [result, setResult] = React.useState(null);
@@ -13112,6 +13128,10 @@ function AppleMusicPlaylistButton({
     try {
       var r = await createAppleMusicPlaylist(state, {
         soundtrack,
+        ...(lineupIds ? {
+          source: "lineup",
+          ids: lineupIds
+        } : {}),
         onProgress: setProg
       });
       setResult(r);
@@ -13160,7 +13180,7 @@ function AppleMusicPlaylistButton({
     color = "var(--ink)";
     border = "1px solid var(--alert)";
   } else {
-    label = soundtrack ? "Soundtrack to Apple Music" : "Build Apple Music playlist";
+    label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
   return React.createElement("button", {
     onClick: onClick,

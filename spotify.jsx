@@ -83,6 +83,11 @@ function SpotifyScreen({ state, setState }) {
   // No matches yet: the bill's big names, as photos. The plain rows stay for a
   // lineup with too few reviewed photos to fill the tiles.
   const bigNames    = useBigNames(6);
+  // What the lineup playlist asks Apple for: enough of the bill to fill an
+  // evening, few enough that Apple's catalog answers in under a minute.
+  const lineupPicks = (useBigNames(30, true) || []).map(a => a.id);
+  const hasSaved    = savedInLineup(state.saved).length > 0;
+  const hasSongs    = (window._collectMomentSongs?.() || []).length > 0;
   const faces       = matched.length || (connected && spotifyArtists === null) ? [] : bigNames || [];
   const tiles       = faces.length === 6 ? faces : faces.slice(0, 3);
   const showTiles   = tiles.length >= 3;
@@ -105,9 +110,11 @@ function SpotifyScreen({ state, setState }) {
       <ScrollBody data-duo-music style={{ padding: "10px 20px 94px" }}>
 
         {/* ── Soundtrack card ─────────────────────────────── */}
-        {/* Shown only when there is a playlist to build, from saved sets or
-            from songs found in their moments. */}
-        {(savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && <div style={{
+        {/* Always a playlist to build: from saved sets, from songs found in
+            their moments, or from the lineup itself. It used to need one of the
+            first two, so someone with neither connected Apple Music and found
+            nothing to do with it. */}
+        {APPLE_DEV_TOKEN && (hasSaved || hasSongs || lineupPicks.length > 0) && <div data-soundtrack-card style={{
           borderRadius: 20, padding: 20,
           background: "var(--paper-2)",
           color: "var(--ink)", marginBottom: 20,
@@ -118,20 +125,24 @@ function SpotifyScreen({ state, setState }) {
             YOUR SOUNDTRACK
           </div>
           <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 10, maxWidth: "78%" }}>
-            Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span>
+            {hasSaved ? "Your saved sets" : hasSongs ? "Your songs" : "The lineup"}, as a <span style={{ fontStyle: "italic" }}>playlist</span>
           </div>
           <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 16 }}>
-            Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist.
+            {hasSaved || hasSongs
+              ? "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."
+              : `Plursky picks songs by ${lineupPicks.length} acts on the ${FESTIVAL_CONFIG.shortName || "festival"} lineup and adds the playlist to your Apple Music.`}
+            {" "}You need an Apple Music subscription.
           </div>
 
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-            {savedInLineup(state.saved).length > 0 && <AppleMusicPlaylistButton state={state} />}
+            {hasSaved && <AppleMusicPlaylistButton state={state} />}
             {/* "Your Weekend Soundtrack" — appears once Shazam has confirmed
                 songs in your moments: the real tracks you were there for,
                 built as an Apple Music playlist. */}
-            {(window._collectMomentSongs?.() || []).length > 0 && (
+            {hasSongs && (
               <AppleMusicPlaylistButton state={state} soundtrack />
             )}
+            {lineupPicks.length > 0 && <AppleMusicPlaylistButton key={FESTIVAL_CONFIG.id} state={state} lineupIds={lineupPicks} />}
           </div>
         </div>}
 
@@ -181,6 +192,11 @@ function SpotifyScreen({ state, setState }) {
             </>
           )}
 
+          {amConnected && !amError && amArtists && amMatched.length === 0 && (
+            <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14 }}>
+              No artist in your Apple Music library is on this lineup. You can still build a playlist above.
+            </div>
+          )}
           {amConnected && amError && (
             <div style={{ fontSize: 13, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 12 }}>{amError}</div>
           )}
@@ -265,7 +281,7 @@ function SpotifyScreen({ state, setState }) {
                 {saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`}
               </button>
             )}
-            {savedInLineup(state.saved).length > 0 && spotifyConnectOffered() && <SpotifyPlaylistButton state={state} />}
+            {hasSaved && spotifyConnectOffered() && <SpotifyPlaylistButton state={state} />}
             <button onClick={() => disconnectSpotify(setState)} style={{
               background: "transparent", color: "var(--ink)",
               border: "1px solid var(--line-2)",
@@ -8762,7 +8778,7 @@ function SpotifyPlaylistButton({ state }) {
 // Apple Music playlist builder.
 // Renders nothing until APPLE_DEV_TOKEN is configured (see spotify-api.jsx),
 // so it's invisible until Apple Music is wired up.
-function AppleMusicPlaylistButton({ state, soundtrack }) {
+function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
   const [status, setStatus] = React.useState("idle"); // idle | working | done | err
   const [result, setResult] = React.useState(null);
   const [prog, setProg]     = React.useState("");
@@ -8771,7 +8787,7 @@ function AppleMusicPlaylistButton({ state, soundtrack }) {
   const run = async () => {
     setStatus("working"); setProg("");
     try {
-      const r = await createAppleMusicPlaylist(state, { soundtrack, onProgress: setProg });
+      const r = await createAppleMusicPlaylist(state, { soundtrack, ...(lineupIds ? { source: "lineup", ids: lineupIds } : {}), onProgress: setProg });
       setResult(r);
       setStatus(r.ok ? "done" : "err");
     } catch (e) {
@@ -8810,7 +8826,7 @@ function AppleMusicPlaylistButton({ state, soundtrack }) {
     label = result?.userMessage || appleMusicFailureMessage(result) || "Apple Music playlist failed";
     bg = "rgba(var(--alert-rgb),0.16)"; color = "var(--ink)"; border = "1px solid var(--alert)";
   } else {
-    label = soundtrack ? "Soundtrack to Apple Music" : "Build Apple Music playlist";
+    label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
 
   return (

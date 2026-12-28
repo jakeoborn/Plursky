@@ -163,6 +163,8 @@ const jobs = {
     const names = await music.page.locator('[data-music-faces] .duo-name').allTextContents();
     ok(names.includes('Tiësto') && names.includes('Martin Garrix'), `${tag}: Music opens on ${names.join(', ')}`);
     ok(!/—/.test(await music.page.locator('[data-music-faces]').textContent()), `${tag}: a tile prints a dash for a genre`);
+    // Nothing saved: the playlist is still there to build, from the lineup.
+    ok(await music.page.locator('[data-soundtrack-card] button', { hasText: 'Build lineup playlist' }).count() === 1, `${tag}: no lineup playlist to build with nothing saved`);
     await music.done(tag);
     const recap = await open(`?f=${id}&tab=recap`, { fid: id, width });
     await recap.page.locator('[data-recap-empty] [data-recap-lineup]').waitFor({ timeout: 20000 });
