@@ -505,7 +505,8 @@ async function tasteSimilar(p) {
   }
 }
 function _tasteLibrary(library, plays) {
-  var ours = new Set((plays?.ours || []).map(_amNorm));
+  var brought = _amIntroduced(),
+    ours = new Set((plays?.ours || []).map(_amNorm).filter(n => brought.has(n)));
   return ours.size ? library.filter(a => !ours.has(_amNorm(a.name))) : library;
 }
 async function tasteMixFor(state, opts) {

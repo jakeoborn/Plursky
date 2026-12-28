@@ -255,7 +255,13 @@ async function fetchAppleMusicArtists() {
           });
         }
       });
-      if (!json.next || items.length < 100) break;
+      if (!json.next || items.length < 100) {
+        if (!_amStale(epoch)) _amLibrarySeen = {
+          epoch,
+          names: new Set(artists.map(a => _amNorm(a.name)))
+        };
+        break;
+      }
       offset += 100;
     }
     return artists;
@@ -264,6 +270,24 @@ async function fetchAppleMusicArtists() {
   }
 }
 var _amPlaysAsked = null;
+var _amLibrarySeen = null;
+var AM_INTRODUCED_KEY = "plursky_am_introduced_v1";
+function _amIntroduced() {
+  try {
+    var l = JSON.parse(localStorage.getItem(AM_INTRODUCED_KEY) || "[]");
+    return new Set(Array.isArray(l) ? l : []);
+  } catch {
+    return new Set();
+  }
+}
+function _amRememberIntroduced(names) {
+  if (_amLibrarySeen?.epoch !== _amEpoch) return;
+  var all = _amIntroduced();
+  for (var n of names.map(_amNorm)) if (n && !_amLibrarySeen.names.has(n)) all.add(n);
+  try {
+    localStorage.setItem(AM_INTRODUCED_KEY, JSON.stringify([...all].slice(-400)));
+  } catch {}
+}
 function fetchAppleMusicPlays() {
   var ut = localStorage.getItem("am_user_token");
   if (!ut) return Promise.resolve(null);
@@ -290,6 +314,7 @@ async function _amReadPlays() {
   var ut = localStorage.getItem("am_user_token");
   if (!ut || !APPLE_DEV_TOKEN || _amStale(epoch)) return null;
   var get = async path => {
+    if (_amStale(epoch)) return null;
     var r = await fetch(`https://api.music.apple.com/v1/${path}`, {
       headers: {
         Authorization: `Bearer ${_amDevToken()}`,
@@ -852,6 +877,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   var url = id ? `https://music.apple.com/library/playlist/${id}` : null;
   _amPlaysAsked = null;
   if (mix) rememberTasteMix(mix);
+  _amRememberIntroduced(mix ? mix.acts.filter(a => a.isNew).map(a => a.name) : source === "lineup" ? sorted.flatMap(a => _amActs(a.name)) : []);
   return {
     ok: true,
     service: "apple",

@@ -215,7 +215,14 @@ try {
     if(u.includes('/songs?ids='))return r.fulfill(J({data:[credit('s1',['ar6','ALPHA']),credit('s2',['ar5','Lorde'])]}));
     return r.fallback();};
   await ctx.route(/api\.music\.apple\.com/,onPlays);
-  await page.evaluate(()=>{_amPlaysAsked=null;}); posted=null; const pl=await page.evaluate(async()=>({plays:await fetchAppleMusicPlays(),made:await createAppleMusicPlaylist({saved:[]},{source:'taste',picks:[],library:[{name:'Lorde'}]})}));
+  await page.evaluate(()=>{_amPlaysAsked=null;}); posted=null; const pl=await page.evaluate(async()=>({plays:await fetchAppleMusicPlays(),had:_tasteLibrary([{name:'Lorde'}],await fetchAppleMusicPlays()).length,_:localStorage.setItem('plursky_am_introduced_v1','["lorde"]'),made:await createAppleMusicPlaylist({saved:[]},{source:'taste',picks:[],library:[{name:'Lorde'}]})}));
+  // Disconnecting while a playlist is read sends nothing more.
+  let after=0,cut=false; const onCut=async r=>{const u=r.request().url(); if(u.includes('/p.')){ if(cut)after++; else {cut=true;await page.evaluate(()=>{_amEpoch++;});} } else if(cut)after++; return onPlays(r);};
+  await ctx.unroute(/api\.music\.apple\.com/,onPlays); await ctx.route(/api\.music\.apple\.com/,onCut);
+  const gone=await page.evaluate(()=>{_amPlaysAsked=null;return fetchAppleMusicPlays();});
+  await ctx.unroute(/api\.music\.apple\.com/,onCut); await ctx.route(/api\.music\.apple\.com/,onPlays);
+  check('taste: disconnecting stops the reads',cut&&gone===null&&after===0,String(after));
+  check('taste: an artist the library already had stays in it',pl.had===1,String(pl.had));
   await ctx.unroute(/api\.music\.apple\.com/,onPlays); await page.evaluate(()=>{_amPlaysAsked=null;});
   check('taste: what they play is their taste, a playlist of ours is not',pl.plays?.artists.map(a=>a.name+a.id).join()==='ALPHAar6'&&pl.plays.ours.join()==='Lorde',JSON.stringify(pl.plays));
   check('taste: plays alone build a mix, and our own earlier pick is still new to them',pl.made.ok&&pl.made.mix.newActs===1&&/You play them/.test(pl.made.mix.acts.map(a=>a.reason).join()),JSON.stringify(pl.made.userMessage||pl.made.mix?.acts.map(a=>[a.name,a.reason])));

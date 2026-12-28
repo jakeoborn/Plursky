@@ -1202,7 +1202,7 @@ const _STORAGE_KEY_CLASSES = {
   // through plursky_attended_v2.
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_set_practice_*", "plursky_stage_calib_*"],
   cache: [
-    "artist_images_v*", "spotify_matched_ids_v1", "plursky_taste_last_v1",
+    "artist_images_v*", "spotify_matched_ids_v1", "plursky_taste_last_v1", "plursky_am_introduced_v1",
     "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [
