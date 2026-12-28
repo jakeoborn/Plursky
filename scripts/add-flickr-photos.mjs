@@ -51,14 +51,14 @@ async function main() {
     if (p.license && p.license !== lic.license) { refuse(`license was ${p.license}, now ${lic.license}`); continue; }
     const author = String(info.author_name || '').replace(/\s+/g, ' ').trim(), asset = `artist-photos/${key}.webp`, to = join(ROOT, asset);
     if (existsSync(to)) { refuse('file exists'); continue; }
-    const img = await fetch(info.url.replace(/(_[a-z])?\.jpg$/, '.jpg'), { headers: { 'User-Agent': UA } }).catch(() => null);
+    const img = await fetch(info.url, { headers: { 'User-Agent': UA } }).catch(() => null);
     if (!img?.ok) { refuse(`photo did not load (${img?.status})`); continue; }
     writeFileSync(to + '.src', Buffer.from(await img.arrayBuffer()));
-    try { execFileSync('cwebp', ['-quiet', '-q', '78', '-metadata', 'none', to + '.src', '-o', to]); } finally { unlinkSync(to + '.src'); }
+    try { execFileSync('cwebp', ['-quiet', '-q', '78', ...(info.width > info.height ? ['-resize', '500', '0'] : ['-resize', '0', '500']), '-metadata', 'none', to + '.src', '-o', to]); } finally { unlinkSync(to + '.src'); }
     const row = { artist: p.name, author, source: 'flickr', ...lic, sourceUrl: p.page.replace(/\/?$/, '/'),
       reviewedBy: 'Flickr search: chosen by eye' + (reviewer ? ` (${reviewer})` : ''), reviewedAt: new Date().toISOString(), allowExport: false, asset,
       sha256: createHash('sha256').update(readFileSync(to)).digest('hex'),
-      changes: 'Flickr 500px size, converted to WebP. Display may crop and overlay.', online: true };
+      changes: 'Flickr photo resized to 500px and converted to WebP. Display may crop and overlay.', online: true };
     try { validatePhoto(row, ROOT); } catch (e) { unlinkSync(to); refuse(e.message); continue; }
     ledger.push(row); have.add(key); added++;
   }
