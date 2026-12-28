@@ -278,6 +278,61 @@ async function fetchAppleMusicArtists() {
   } catch { return []; }
 }
 
+// What the listener plays: up to 50 songs played lately and the first songs of
+// the playlists they made. Apple's catalog says who each song is by, so an act
+// comes with its Apple Music id and no name is guessed. Songs in a playlist we
+// built say nothing about taste: `ours` names the acts only those brought in.
+// { artists: [{ name, id }], known: [name], ours: [name] }, or null when Apple
+// won't say; a mix then goes by everything else.
+let _amPlaysAsked = null;
+function fetchAppleMusicPlays() {
+  const ut = localStorage.getItem("am_user_token");
+  if (!ut) return Promise.resolve(null);
+  if (_amPlaysAsked?.epoch !== _amEpoch || _amPlaysAsked.ut !== ut) {
+    const asked = { epoch: _amEpoch, ut, got: _amReadPlays().catch(() => null) };
+    _amPlaysAsked = asked;
+    asked.got.then(got => { if (!got && _amPlaysAsked === asked) _amPlaysAsked = null; });
+  }
+  return _amPlaysAsked.got;
+}
+async function _amReadPlays() {
+  const epoch = _amEpoch;
+  if (_amNative()) { try { await _amNativeTokens(false); } catch {} }
+  const ut = localStorage.getItem("am_user_token");
+  if (!ut || !APPLE_DEV_TOKEN || _amStale(epoch)) return null;
+  const get = async path => {
+    const r = await fetch(`https://api.music.apple.com/v1/${path}`, { headers: { Authorization: `Bearer ${_amDevToken()}`, "Music-User-Token": ut } });
+    return r.ok && !_amStale(epoch) ? (await r.json()).data || [] : null;
+  };
+  const songId = s => s?.type === "songs" ? s.id : s?.attributes?.playParams?.catalogId;
+  const [lately, before, lists] = await Promise.all([get("me/recent/played/tracks?types=songs&limit=30"), get("me/recent/played/tracks?types=songs&limit=20&offset=30"), get("me/library/playlists?limit=100")]);
+  if (!lately && !lists) return null;
+  const text = p => `${p.attributes?.description?.standard || ""} ${p.attributes?.description?.short || ""}`;
+  const isOurs = p => /built with plursky/i.test(text(p));
+  const newest = (lists || []).filter(p => p.attributes?.canEdit).sort((a, b) => String(b.attributes.dateAdded || "").localeCompare(String(a.attributes.dateAdded || "")));
+  const read = [...newest.filter(p => !isOurs(p)).slice(0, 5), ...newest.filter(isOurs).slice(0, 3)];
+  const played = new Set([...(lately || []), ...(before || [])].map(songId).filter(Boolean)), kept = new Set(), built = new Set();
+  for (const p of read) for (const s of (await get(`me/library/playlists/${encodeURIComponent(p.id)}/tracks?limit=100`)) || []) { const id = songId(s); if (id) (isOurs(p) ? built : kept).add(id); }
+  const ids = [...new Set([...played, ...[...kept].slice(0, 200), ...[...built].slice(0, 200)])];
+  const by = new Map(), known = new Set(), ours = new Set();
+  for (let i = 0; i < ids.length; i += 100) {
+    for (const song of (await get(`catalog/us/songs?ids=${ids.slice(i, i + 100).join(",")}&include=artists&fields[songs]=name,artists`)) || []) {
+      for (const a of song.relationships?.artists?.data || []) {
+        const name = a.attributes?.name;
+        if (!name) continue;
+        if (!played.has(song.id) && !kept.has(song.id)) { ours.add(name); continue; }
+        known.add(name);
+        if (built.has(song.id) && !kept.has(song.id)) continue;
+        const e = by.get(a.id) || { name, id: a.id, n: 0 };
+        e.n += (played.has(song.id) ? 2 : 0) + (kept.has(song.id) ? 1 : 0);
+        by.set(a.id, e);
+      }
+    }
+  }
+  if (_amStale(epoch)) return null;
+  return { artists: [...by.values()].sort((a, b) => b.n - a.n).map(({ name, id }) => ({ name, id })), known: [...known], ours: [...ours].filter(n => !known.has(n)) };
+}
+
 function _appleMusicConfigured() { return !!APPLE_DEV_TOKEN; }
 
 // "Your Weekend Soundtrack" source — the exact songs Shazam confirmed in the
@@ -668,6 +723,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   try { const j = await res.json(); id = j.data?.[0]?.id || null; } catch {}
   // The web player opens this; iPhone and iPad cannot (openAppleMusicPlaylist).
   const url = id ? `https://music.apple.com/library/playlist/${id}` : null;
+  _amPlaysAsked = null; // the new playlist is one of ours: read again next time
   if (mix) rememberTasteMix(mix);
   return { ok: true, service: "apple", mix, added: tracks.length, missed, unchecked, skipped, songsMatched, id, url, name };
 }

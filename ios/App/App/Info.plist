@@ -70,7 +70,7 @@
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Plursky saves the schedules, collages and recap videos you choose to save to your photo library.</string>
 	<key>NSAppleMusicUsageDescription</key>
-	<string>Plursky uses Apple Music to build playlists from the sets you save and the songs you caught at the festival.</string>
+	<string>Plursky uses Apple Music to build playlists from the sets you save and the songs you caught at the festival, and to match acts to the music you play.</string>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Plursky uses the microphone with ShazamKit to identify the song currently playing at the stage.</string>
 	<key>ITSAppUsesNonExemptEncryption</key>

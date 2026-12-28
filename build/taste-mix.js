@@ -7,6 +7,7 @@ var TASTE_TURNS = 0.6;
 var TASTE_BACK = 0.05;
 var TASTE_WEIGHT = {
   pick: 1,
+  played: 0.9,
   saved: 0.8,
   saw: 0.8,
   library: 0.4
@@ -16,12 +17,13 @@ var TASTE_CAP = {
   pick: 12,
   saved: 10,
   saw: 6,
+  played: 12,
   library: 10
 };
 function tasteSeeds(lists) {
   var seen = new Set(),
     out = [];
-  for (var kind of ["pick", "saved", "saw", "library"]) {
+  for (var kind of ["pick", "saved", "saw", "played", "library"]) {
     var n = 0;
     for (var x of lists[kind] || []) {
       for (var name of _amActs(typeof x === "string" ? x : x.name)) {
@@ -33,7 +35,7 @@ function tasteSeeds(lists) {
           name,
           key,
           kind,
-          id: kind === "pick" && x.id || null,
+          id: (kind === "pick" || kind === "played") && x.id || null,
           weight: TASTE_WEIGHT[kind]
         });
       }
@@ -367,6 +369,7 @@ async function tasteMixPlan(ask) {
       pick: "One of your favorites",
       saved: "You saved them",
       saw: "You saw them",
+      played: "You play them on Apple Music",
       library: "In your Apple Music library"
     }[a.seed.kind]
   });
@@ -501,10 +504,15 @@ async function tasteSimilar(p) {
     return [];
   }
 }
+function _tasteLibrary(library, plays) {
+  var ours = new Set((plays?.ours || []).map(_amNorm));
+  return ours.size ? library.filter(a => !ours.has(_amNorm(a.name))) : library;
+}
 async function tasteMixFor(state, opts) {
   var {
     picks = [],
     library = null,
+    plays: given = null,
     bigNames = [],
     catalog,
     onStep
@@ -513,7 +521,8 @@ async function tasteMixFor(state, opts) {
     saved,
     saw
   } = _tasteOwnSets(state);
-  var lib = library || (await fetchAppleMusicArtists()) || [];
+  var plays = given || (await fetchAppleMusicPlays());
+  var lib = _tasteLibrary(library || (await fetchAppleMusicArtists()) || [], plays);
   var here = matchLineupArtists(lib),
     rest = lib.filter(x => x.name);
   var some = rest.filter((_, i) => i % Math.max(1, Math.floor(rest.length / 8)) === 0);
@@ -521,6 +530,7 @@ async function tasteMixFor(state, opts) {
     pick: [...picks].reverse(),
     saved,
     saw,
+    played: plays?.artists,
     library: [...here, ...some]
   });
   if (!seeds.length) return {
@@ -536,7 +546,7 @@ async function tasteMixFor(state, opts) {
     onStep,
     bigNames,
     lineup: ARTISTS,
-    knownNames: [...picks, ...lib, ...saved, ...saw].flatMap(a => _amActs(a.name)),
+    knownNames: [...[...picks, ...lib, ...saved, ...saw].flatMap(a => _amActs(a.name)), ...(plays?.known || [])],
     last: _readTasteLast()[window.FESTIVAL_CONFIG?.id] || {}
   });
 }
@@ -558,7 +568,19 @@ function TasteMix({
   var [all, setAll] = React.useState(false);
   var [note, setNote] = React.useState("");
   var own = _tasteOwnSets(state);
-  var known = picks.length || own.saved.length || own.saw.length || library?.length;
+  var [plays, setPlays] = React.useState(null);
+  var connected = library !== null;
+  React.useEffect(() => {
+    var off = false;
+    if (!connected) setPlays(null);else fetchAppleMusicPlays().then(p => {
+      if (!off) setPlays(p);
+    });
+    return () => {
+      off = true;
+    };
+  }, [connected]);
+  var lib = library && _tasteLibrary(library, plays);
+  var known = picks.length || own.saved.length || own.saw.length || plays?.artists.length || lib?.length;
   var [open, setOpen] = React.useState(!known);
   var starters = React.useMemo(() => tasteStarters(suggestions), [suggestions]);
   var [tiles, setTiles] = React.useState([]);
@@ -658,7 +680,7 @@ function TasteMix({
   var fresh = (mix?.acts || []).filter(a => a.isNew);
   var many = tasteNameList(q);
   var count = (n, one) => n ? `${n} ${one}${n === 1 ? "" : "s"}` : "";
-  var have = [count(own.saved.length, "act") && `${count(own.saved.length, "act")} you saved`, own.saw.length && `${count(own.saw.length, "act")} you saw`, library?.length && `${count(library.length, "artist")} in your Apple Music library`].filter(Boolean);
+  var have = [count(own.saved.length, "act") && `${count(own.saved.length, "act")} you saved`, own.saw.length && `${count(own.saw.length, "act")} you saw`, plays?.artists.length && `${count(plays.artists.length, "artist")} you play on Apple Music`, lib?.length && `${count(lib.length, "artist")} in your Apple Music library`].filter(Boolean);
   return React.createElement("div", {
     "data-taste-mix": true
   }, React.createElement("div", {
@@ -722,6 +744,7 @@ function TasteMix({
     taste: {
       picks,
       library,
+      plays,
       bigNames: suggestions.slice(0, 8).map(a => a.name)
     },
     onMix: m => {

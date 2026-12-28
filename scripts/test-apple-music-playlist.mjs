@@ -204,6 +204,21 @@ try {
     posted=null; const s1=await page.evaluate(([state,library])=>createAppleMusicPlaylist(state,{source:'taste',picks:[],library}),[state,library]);
     check(`taste: ${from} is enough to start`,s1.ok&&s1.mix.newActs===1&&posted.relationships.tracks.data.map(t=>t.id).sort().join(',')==='a1,l0',JSON.stringify(s1.userMessage||s1.mix?.acts.map(a=>a.name)));
   }
+  // What they play counts, with nothing tapped; a playlist we built does not.
+  const J=o=>({status:200,contentType:'application/json',body:JSON.stringify(o)}), credit=(id,...by)=>({id,type:'songs',attributes:{name:id},relationships:{artists:{data:by.map(([i,name])=>({id:i,type:'artists',attributes:{name}}))}}});
+  const kept=id=>({id:'i.'+id,type:'library-songs',attributes:{playParams:{catalogId:id}}}), list=(id,standard)=>({id,type:'library-playlists',attributes:{canEdit:true,name:id,...(standard?{description:{standard}}:{})}});
+  const onPlays=r=>{const u=r.request().url();
+    if(u.includes('recent/played'))return r.fulfill(J({data:u.includes('offset')?[]:[{id:'s1',type:'songs'}]}));
+    if(u.includes('/p.mine/'))return r.fulfill(J({data:[kept('s1')]}));
+    if(u.includes('/p.ours/'))return r.fulfill(J({data:[kept('s2')]}));
+    if(u.includes('/me/library/playlists')&&r.request().method()==='GET')return r.fulfill(J({data:[list('p.mine'),list('p.ours','28 acts · built with Plursky · Dec 28')]}));
+    if(u.includes('/songs?ids='))return r.fulfill(J({data:[credit('s1',['ar6','ALPHA']),credit('s2',['ar5','Lorde'])]}));
+    return r.fallback();};
+  await ctx.route(/api\.music\.apple\.com/,onPlays);
+  await page.evaluate(()=>{_amPlaysAsked=null;}); posted=null; const pl=await page.evaluate(async()=>({plays:await fetchAppleMusicPlays(),made:await createAppleMusicPlaylist({saved:[]},{source:'taste',picks:[],library:[{name:'Lorde'}]})}));
+  await ctx.unroute(/api\.music\.apple\.com/,onPlays); await page.evaluate(()=>{_amPlaysAsked=null;});
+  check('taste: what they play is their taste, a playlist of ours is not',pl.plays?.artists.map(a=>a.name+a.id).join()==='ALPHAar6'&&pl.plays.ours.join()==='Lorde',JSON.stringify(pl.plays));
+  check('taste: plays alone build a mix, and our own earlier pick is still new to them',pl.made.ok&&pl.made.mix.newActs===1&&/You play them/.test(pl.made.mix.acts.map(a=>a.reason).join()),JSON.stringify(pl.made.userMessage||pl.made.mix?.acts.map(a=>[a.name,a.reason])));
   const own=await page.evaluate(([held,seen])=>{const was=[window.nameLookupHeld,window.getAllAttended];window.nameLookupHeld=n=>n==='Lorde';window.getAllAttended=()=>({1:[seen,held]});localStorage.removeItem('plursky_attended_v2');
     const o=_tasteOwnSets({saved:[held]});[window.nameLookupHeld,window.getAllAttended]=was;return {saved:o.saved.length,saw:o.saw.map(a=>a.name).join()};},setup.saved);
   check('taste: a set they saw counts, an unlinked act never does',own.saved===0&&own.saw==='ALPHA',JSON.stringify(own));
