@@ -101,13 +101,16 @@ async function thumbs(picks, out) {
   writeFileSync(join(out, 'picks.json'), JSON.stringify(picks) + '\n');
 }
 
+// An unread page is not a clean one: Commons may be asking to delete the file.
+export const addFlag = page => page ? commonsFlag(page) : { reason: 'commons-flags-unread', detail: 'run it again' };
+
 async function add(picks) {
   const ledger = JSON.parse(readFileSync(LEDGER, 'utf8')), have = new Set(ledger.map(r => artistKey(r.artist)));
   const titles = picks.map(p => p.title), pages = await pagesOf(titles), flags = await flagPages(titles);
   for (const p of picks) {
     if (have.has(artistKey(p.name))) { console.log('already has a photo:', p.name); continue; }
     const page = pages.get(p.title), md = page?.imageinfo?.[0]?.extmetadata || {};
-    const lic = mapLicense(md.LicenseShortName?.value), author = cleanAuthor(md.Artist?.value), flag = commonsFlag(flags.get(p.title.replace(/^File:/, '')));
+    const lic = mapLicense(md.LicenseShortName?.value), author = cleanAuthor(md.Artist?.value), flag = addFlag(flags.get(p.title.replace(/^File:/, '')));
     if (!lic || !author || flag) { console.log('refused:', p.name, p.title, flag ? `${flag.reason} ${flag.detail}` : 'license or credit'); continue; }
     const asset = `artist-photos/${artistKey(p.name)}.webp`;
     if (existsSync(join(ROOT, asset))) { console.log('file exists:', asset); continue; }

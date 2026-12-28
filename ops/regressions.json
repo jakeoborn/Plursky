@@ -301,6 +301,7 @@
   {"id": "spotify-faces-in-lists", "commit": "this change", "what": "lists showed Spotify's artist photos without its logo or a link to the artist, and overlapped them for B2B sets", "guards": ["verify:Spotify image gate"]},
   {"id": "library-match-part-names", "commit": "this change", "what": "library matching took part of a name for the whole, so liking \"Ye\" matched Yellow Claw", "guards": ["verify:Spotify playlist gate"]},
   {"id": "ef-programme-as-acts", "commit": "this change", "what": "Electric Forest 2023 to 2025 listed yoga classes, talks and workshops as artists with sets", "guards": ["verify:Historical-editions gate"]},
-  {"id": "festival-page-utc-today", "commit": "this change", "what": "a page rebuilt during a US festival's last night used the UTC date, said the festival was past and took its ticket links down", "guards": ["verify:Page status"]}
+  {"id": "festival-page-utc-today", "commit": "this change", "what": "a page rebuilt during a US festival's last night used the UTC date, said the festival was past and took its ticket links down", "guards": ["verify:Page status"]},
+  {"id": "commons-flags-unread-by-name", "commit": "this change", "what": "adding a photo by name took it as clean when Commons' deletion and permission flags could not be read", "guards": ["test:test-commons-photos"]}
  ]
 }

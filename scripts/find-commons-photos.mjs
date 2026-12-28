@@ -510,14 +510,15 @@ async function recheck(args) {
     writeFileSync(LEDGER, JSON.stringify(out.ledger, null, 2) + '\n');
     for (const a of out.unlink) { try { unlinkSync(join(ROOT, a)); } catch {} }
   }
-  const report = { ranAt: new Date().toISOString(), scope: 'recheck', checked: pipeline.length, commonsChecked: commonsRows.length, dropped: dropped.length,
+  const report = { ranAt: new Date().toISOString(), scope: 'recheck', checked: pipeline.length, commonsChecked: commonsRows.length,
+    commonsUnread: commonsRows.filter(r => !flags.get(fileTitleOf(r.sourceUrl))).map(r => r.artist), dropped: dropped.length,
     byReason: dropped.reduce((m, d) => (m[d.reason] = (m[d.reason] || 0) + 1, m), {}), rows: dropped,
     // Heuristic matches on rows already in the ledger: a person looks, nothing is removed.
     review,
     // Every row's item description, so a person can look the faces over.
     kept: kept.filter(k => !dropped.some(d => d.wikidata === k.wikidata && d.artist === k.artist)) };
   if (args.report) { mkdirSync(dirname(join(ROOT, args.report)), { recursive: true }); writeFileSync(join(ROOT, args.report), JSON.stringify(report, null, 1) + '\n'); }
-  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages, dropped ${report.dropped} ${JSON.stringify(report.byReason)}, ${review.length} for review (not removed)`);
+  console.log(`[commons] recheck: ${report.checked} pipeline rows, ${report.commonsChecked} Commons pages (${report.commonsUnread.length} not read), dropped ${report.dropped} ${JSON.stringify(report.byReason)}, ${review.length} for review (not removed)`);
 }
 
 async function main() {

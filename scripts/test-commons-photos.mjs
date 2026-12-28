@@ -4,7 +4,7 @@
 // initials, so each rule has a case that must be refused.
 import assert from 'node:assert/strict';
 import { pickEntity, isMusicAct, namesBilling, mapLicense, cleanAuthor, commonsFlag, recheckAction, partitionCommonsRows, recheckRemovals, ruleDrop, parseArgs, wrongEra, firstBilledYear, spotifyIdOf, nameForms } from './find-commons-photos.mjs';
-import { candidate } from './search-commons-photos.mjs';
+import { candidate, addFlag } from './search-commons-photos.mjs';
 
 let checks = 0;
 const ok = (v, m) => { checks++; assert.ok(v, m); };
@@ -230,6 +230,7 @@ eq(cleanAuthor(''), null, 'empty refused');
 
 { // Search by name: the whole name, an open license and a credit, or it is not shown.
   const v = value => ({ value }), pg = (title, extra = {}, mime = 'image/jpeg') => ({ title, imageinfo: [{ mime, width: 900, height: 600, extmetadata: { LicenseShortName: v('CC BY-SA 4.0'), Artist: v('Ana'), ...extra } }] });
+  eq(addFlag(undefined)?.reason, 'commons-flags-unread', 'flags that could not be read refuse the photo');
   eq(candidate('Tiësto', pg('File:Tiesto live.jpg'))?.where, 'title', 'accents do not matter');
   eq(candidate('GRiZ', pg('File:Grizzly bear.jpg')), null, 'part of a longer word is not the name');
   eq(candidate('DJ Diesel', pg('File:Shaq 2018.jpg', { ImageDescription: v('Shaq, as <b>DJ Diesel</b>, performs') }))?.where, 'text', 'a caption names the act');
