@@ -228,10 +228,30 @@ function SpotifyScreen({ state, setState }) {
         </div>}
 
         {/* ── Spotify card ────────────────────────────────── */}
-        {/* Spotify is no longer offered as a connection. A listener who
-            linked it before keeps their matches and can disconnect here.
-            Its content stays together under its own logo, apart from Apple
-            Music's (Spotify's design rules). */}
+        {/* Offered to everyone once Spotify approves the app; until then only
+            through the preview link (spotifyConnectOffered). Its content stays
+            together under its own logo, apart from Apple Music's (Spotify's
+            design rules). */}
+        {!connected && spotifyConnectOffered() && <div data-spotify-card="connect" style={{
+          borderRadius: 20, padding: 20, background: "var(--paper-2)", color: "var(--ink)", marginBottom: 20,
+        }}>
+          <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" aria-label="Open Spotify"
+            style={{ display: "inline-flex", alignItems: "center", minHeight: 44, color: "var(--ink)" }}><SpotifyFullLogo /></a>
+          <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, margin: "4px 0 10px" }}>
+            See who you <span style={{ fontStyle: "italic" }}>already know</span>
+          </div>
+          <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 16 }}>
+            Plursky checks this lineup against your top artists, Liked Songs and the artists you follow. It can also save your sets as a private playlist.
+          </div>
+          <button onClick={() => startSpotifyAuth()} style={{
+            background: "var(--spotify)", color: "var(--on-spotify)", border: "none", borderRadius: "var(--rad-sm)",
+            padding: "10px 18px", minHeight: 44, cursor: "pointer",
+            fontFamily: "var(--f-ui)", fontSize: 13, lineHeight: 1.2, letterSpacing: "0.02em", fontWeight: 650,
+          }}>Connect Spotify</button>
+          <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginTop: 10 }}>
+            What we read stays on this device. Disconnect any time to delete it. <a href="./privacy.html" style={{ color: "inherit" }}>Privacy</a>
+          </div>
+        </div>}
         {connected && <div data-spotify-card style={{
           borderRadius: 20, padding: 20,
           background: "var(--paper-2)",
@@ -261,6 +281,7 @@ function SpotifyScreen({ state, setState }) {
                 {saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`}
               </button>
             )}
+            {hasSaved && spotifyConnectOffered() && <SpotifyPlaylistButton state={state} />}
             <button onClick={() => disconnectSpotify(setState)} style={{
               background: "transparent", color: "var(--ink)",
               border: "1px solid var(--line-2)",
@@ -269,7 +290,7 @@ function SpotifyScreen({ state, setState }) {
             }}>Disconnect Spotify</button>
           </div>
           <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginTop: 10 }}>
-            Disconnecting deletes the Spotify data Plursky keeps on this phone.
+            Disconnecting deletes the Spotify data Plursky keeps on this device.
           </div>
         </div>}
 
@@ -8719,8 +8740,44 @@ function FollowedNudge({ state, setState }) {
   );
 }
 
-// Apple Music playlist builder. The only playlist Plursky builds: Spotify is
-// read-only here (listening import and artist photos).
+// Spotify playlist builder: one private playlist, from the saved sets.
+function SpotifyPlaylistButton({ state }) {
+  const [phase, setPhase]   = React.useState("idle"); // idle | working | done | err
+  const [result, setResult] = React.useState(null);
+  const [prog, setProg]     = React.useState("");
+  const sets = savedInLineup(state.saved).join("|");
+  // Other sets saved since the tap, even while it was building: the finished
+  // playlist is no longer this lineup, so the button offers a new one.
+  const [builtFor, setBuiltFor] = React.useState("");
+  const status = phase === "working" || builtFor === sets ? phase : "idle";
+  const onClick = async () => {
+    if (status === "working") return;
+    if (status === "done") { window.open(result.url, "_blank", "noopener"); return; }
+    if (status === "err" && result?.reason === "reconnect") { startSpotifyAuth(); return; }
+    window.plurskyHaptic?.("MEDIUM");
+    setPhase("working"); setProg(""); setBuiltFor(sets);
+    const r = await createSpotifyPlaylist(state, { onProgress: setProg });
+    setResult(r); setPhase(r.ok ? "done" : "err");
+  };
+  const acts = n => `${n} act${n === 1 ? "" : "s"}`;
+  const label = status === "working" ? (prog || "Building…")
+    : status === "done" ? `✓ ${result.added} song${result.added === 1 ? "" : "s"} in a private playlist`
+        + (result.missed ? ` · ${acts(result.missed)} not found on Spotify` : "")
+        + (result.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "") + " · Open Spotify"
+    : status === "err" ? result.userMessage
+    : "Save my sets as a playlist";
+  return (
+    <button onClick={onClick} disabled={status === "working"} data-spotify-playlist={status} aria-live="polite" style={{
+      background: status === "err" ? "rgba(var(--alert-rgb),0.16)" : "transparent", color: "var(--ink)",
+      border: `1px solid ${status === "err" ? "var(--alert)" : "var(--spotify)"}`,
+      borderRadius: "var(--rad-sm)", padding: "10px 16px", minHeight: 44,
+      maxWidth: "100%", textAlign: "left", overflowWrap: "anywhere", cursor: status === "working" ? "wait" : "pointer",
+      fontFamily: "var(--f-ui)", fontSize: 13, lineHeight: 1.2, letterSpacing: "0.02em", fontWeight: 650,
+    }}>{label}</button>
+  );
+}
+
+// Apple Music playlist builder.
 // Renders nothing until APPLE_DEV_TOKEN is configured (see spotify-api.jsx),
 // so it's invisible until Apple Music is wired up.
 function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
@@ -8746,10 +8803,11 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     if (status === "working") return;
     // When done, clicking opens the playlist in Apple Music (user-initiated,
     // so popup-safe).
-    if (status === "done" && result?.url) { window.open(result.url, "_blank", "noopener"); return; }
+    if (status === "done" && result?.url) { openAppleMusicPlaylist(result.url); return; }
     window.plurskyHaptic?.("MEDIUM"); run();
   };
 
+  const libraryOnly = _amOpensLibraryOnly();
   // Brand tint and border, readable ink (the brand red as 10px text on its own
   // tint fell under AA in both modes).
   let label, bg = "rgba(var(--apple-music-rgb),0.14)", color = "var(--ink)", border = "1px solid var(--apple-music)";
@@ -8757,7 +8815,7 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     label = prog ? `Building · ${prog}` : "Building…";
   } else if (status === "done") {
     const sm = result?.songsMatched || 0;
-    const open = result?.url ? " — open ↗" : "";
+    const open = !result?.url ? "" : libraryOnly ? " — open your library ↗" : " — open ↗";
     const acts = n => `${n} act${n === 1 ? "" : "s"}`;
     const miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "")
       + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
@@ -8774,7 +8832,7 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
 
-  return (
+  return (<>
     <button onClick={onClick} disabled={status === "working"} style={{
       background: bg, color, border, borderRadius: status === "err" ? 14 : 999, padding: "10px 16px",
       maxWidth: "100%", textAlign: "left", overflowWrap: "anywhere",
@@ -8782,7 +8840,12 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
       fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
       transition: "all .2s",
     }}>{label}</button>
-  );
+    {status === "done" && libraryOnly && result?.name && (
+      <div data-playlist-where style={{ flexBasis: "100%", marginTop: 8, fontSize: 13, lineHeight: 1.45, color: "var(--muted)" }}>
+        It's called “{result.name}”. In Apple Music, tap Library, then Playlists.
+      </div>
+    )}
+  </>);
 }
 
 

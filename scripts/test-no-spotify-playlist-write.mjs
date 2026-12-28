@@ -1,9 +1,10 @@
 #!/usr/bin/env node
-// Spotify is read-only in Plursky: it can't build playlists for us, so the
-// app keeps only what Spotify still gives (the listening import and artist
-// photos). This gate fails if any shipped source
-//   - requests a playlist-modify scope,
-//   - sends a non-GET request to the Spotify Web API (api.spotify.com), or
+// Plursky writes one thing to Spotify: a private playlist of the listener's own
+// saved sets, when they tap for it. That is what Spotify is asked to approve,
+// so this gate fails if any shipped source
+//   - requests the public playlist scope,
+//   - sends the Spotify Web API (api.spotify.com) any write other than the two
+//     POSTs that make that playlist, or makes it public, or
 //   - brings back a removed Spotify playlist builder by name.
 // Positive controls keep it honest: the read scopes the import needs are still
 // requested, and the Apple Music playlist POST is still
@@ -20,9 +21,9 @@ const files = execFileSync("git", ["ls-files", "*.jsx", "*.html", "build/*.js"],
   .split("\n").filter(f => f && !f.startsWith("ios/") && !f.startsWith("f/"));
 const src = Object.fromEntries(files.map(f => [f, readFileSync(join(ROOT, f), "utf8")]));
 
-// 1. No write scope, anywhere it could be requested from.
+// 1. No public-playlist scope, anywhere it could be requested from.
 for (const [f, s] of Object.entries(src)) {
-  s.split("\n").forEach((l, i) => { if (/playlist-modify-(public|private)/.test(l)) bad.push(`${f}:${i + 1} requests a playlist-modify scope`); });
+  s.split("\n").forEach((l, i) => { if (/playlist-modify-public/.test(l)) bad.push(`${f}:${i + 1} requests the public playlist scope`); });
 }
 
 // 2. No removed builder comes back under its old name.
@@ -115,7 +116,7 @@ function writesIn(units, globals) {
       const all = texts.join("\n");
       const host = /api\.spotify\.com/.test(all) ? "spotify" : /api\.music\.apple\.com/.test(all) ? "apple"
         : /https?:\/\//.test(all) && !unresolved ? "other" : "unknown";
-      found.push({ host, method, at: `${file}:${p.node.loc.start.line + lineOffset}` });
+      found.push({ host, method, url: texts[0], at: `${file}:${p.node.loc.start.line + lineOffset}` });
     },
   });
   return found;
@@ -133,7 +134,11 @@ for (const f of files) {
 }
 const globals = globalsOf(units);
 const writes = writesIn(units, globals);
-for (const w of writes.filter(w => w.host === "spotify")) bad.push(`${w.at} sends ${w.method} to the Spotify Web API`);
+const ALLOWED = ['POST "https://api.spotify.com/v1/me/playlists"', "POST `https://api.spotify.com/v1/playlists/${list.id}/items`"];
+const toSpotify = writes.filter(w => w.host === "spotify");
+for (const w of toSpotify) if (!ALLOWED.includes(`${w.method} ${w.url}`) || !w.at.startsWith("spotify-api.jsx:")) bad.push(`${w.at} sends ${w.method} ${w.url} to the Spotify Web API`);
+for (const a of ALLOWED) if (toSpotify.filter(w => `${w.method} ${w.url}` === a).length !== 1) bad.push(`expected exactly one ${a}`);
+if (!/v1\/me\/playlists", \{[\s\S]{0,400}?\bpublic: false,/.test(src["spotify-api.jsx"])) bad.push("the Spotify playlist is not created with public: false");
 for (const w of writes.filter(w => w.host === "unknown")) bad.push(`${w.at} sends ${w.method} to a URL this gate can't resolve (make the host traceable)`);
 
 // Detector self-test: each indirect form must be caught, and its GET twin must not.
@@ -165,8 +170,8 @@ if (!writes.some(w => w.host === "apple" && w.method === "POST"))
 if (!/function createAppleMusicPlaylist\(/.test(src["spotify-api.jsx"] || "")) bad.push("createAppleMusicPlaylist is gone (Apple Music keeps its playlist builder)");
 
 if (bad.length) {
-  console.log(`✗ spotify read-only: ${bad.length} problem(s)`);
+  console.log(`✗ spotify playlist writes: ${bad.length} problem(s)`);
   for (const b of bad) console.log(`  ✗ ${b}`);
   process.exit(1);
 }
-console.log(`✓ spotify read-only: ${files.length} files, no playlist-modify scope, 0 Spotify write calls (URLs traced through bindings and helper params; ${Object.keys(FIXTURES).length} indirect forms caught); read scopes kept; Apple Music POST still detected (${writes.filter(w => w.host === "apple").length} Apple write call(s))`);
+console.log(`✓ spotify playlist writes: ${files.length} files, no public playlist scope, only the private playlist's 2 calls (URLs traced through bindings and helper params; ${Object.keys(FIXTURES).length} indirect forms caught); read scopes kept; Apple Music POST still detected (${writes.filter(w => w.host === "apple").length} Apple write call(s))`);

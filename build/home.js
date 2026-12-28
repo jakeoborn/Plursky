@@ -1131,7 +1131,7 @@ function F1TonightHero({
   var stage = featured ? STAGES.find(s => s.id === featured.stage) : null;
   var stageAccent = stage?.color || "var(--ember)";
   var accent = now < FESTIVAL_START_MS && festivalAccent() || stageAccent;
-  var photo = useArtistPhoto(featured?.name || "");
+  var photo = getPermanentArtistImage(featured?.name || "")?.url;
   var preCd = isPreEvent ? preEventCountdown(savedIds) : null;
   var preDawn = !!preCd && preCd.days === 0 && beforeFestivalSunrise(now);
   var skyProgress = (() => {
@@ -1967,7 +1967,6 @@ function HomeScreen({
   var current = ARTISTS.find(a => a.id === NOW.currentArtistId) || null;
   var next = ARTISTS.find(a => a.id === NOW.nextArtistId) || null;
   var stageOf = id => STAGES.find(s => s.id === id);
-  var currentPhoto = useArtistPhoto(current?.name || "");
   useAttendVersion();
   var totalMin = current ? Math.max(1, toNightMin(current.end) - toNightMin(current.start)) : 90;
   var progress = current ? Math.min(1, NOW.elapsedMin / totalMin) : 0;
