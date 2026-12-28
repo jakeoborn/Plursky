@@ -50,7 +50,7 @@ const UA = 'ArtistCareerFacts/1.0 (artist career facts; low rate)';
 // The reviewed Wikidata item of each key.
 const itemOf = {};
 for (const r of json('data/artist-photos/ledger.json')) if (r.wikidata) itemOf[artistKey(r.artist)] = r.wikidata;
-for (const [k, v] of Object.entries(json('data/artist-photos/spotify-ids.json'))) itemOf[k] = v.wikidata;
+for (const [k, v] of Object.entries(json('data/artist-photos/spotify-ids.json'))) if (v.wikidata) itemOf[k] = v.wikidata;
 for (const k of Object.keys(itemOf)) if (HELD_ITEMS.has(itemOf[k])) delete itemOf[k];
 const ITEMS = new Set(Object.values(itemOf));
 

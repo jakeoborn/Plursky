@@ -8,6 +8,8 @@
 //      logo under it links to that artist. Nothing is saved in the browser.
 //   3. A page with our own licensed photo never asks Spotify.
 //   4. A set note never hides a photo; a note that tells namesakes apart stays.
+//   5. The artist an act is tied to comes from Wikidata or a MusicBrainz match,
+//      never from a name, and one Spotify artist never stands for two acts.
 // --shots <dir> saves the page with a photo, phone and desktop.
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
@@ -15,6 +17,7 @@ import { createServer } from 'node:net';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
 import { serverReady } from './lib/server-ready.mjs';
+import { merge, spotifyLinks } from './build-spotify-ids.mjs';
 import '../data/artist-key.js';
 
 let checks = 0; const bad = [];
@@ -33,6 +36,25 @@ const check = (ok, msg) => { checks++; if (!ok) bad.push(msg); };
     ['Live', 'Live'], ['Marian (BR)', 'Marian (BR)'], ['Port Zero presents: INFEKT', 'Port Zero presents: INFEKT'],
     ['MARLO [TECH ENERGY]', 'MARLO [TECH ENERGY]'], ['Hades x Persephone', 'Hades x Persephone'], ['Fisher', 'Fisher'], ['', ''],
   ]) check(look(billed) === want, `"${billed}" is looked up as "${look(billed)}", not "${want}"`);
+}
+
+// ── 5. Whose Spotify artist it is ──────────────────────────────────────────
+{
+  const [a, b, c, d] = ['a', 'b', 'c', 'd'].map(x => x.repeat(22)), url = (resource, ended) => ({ 'target-type': 'url', ended, url: { resource } });
+  check(spotifyLinks({ relations: [url(`https://open.spotify.com/artist/${a}`), url(`https://open.spotify.com/artist/${b}`, true), url(`https://open.spotify.com/album/${c}`), { 'target-type': 'artist' }] }).join() === a, 'a closed profile or an album was read as the artist');
+  const m = merge({ known: { id: a, wikidata: 'Q1' }, stale: { id: d, mb: 'gone' } },
+    { known: 'm1', fresh: 'm2', twinA: 'm3', twinB: 'm4', taken: 'm5', held: 'm2b', bare: 'm6' },
+    new Map([['m1', [b]], ['m2', [b, c]], ['m3', [d]], ['m4', [d]], ['m5', [a]], ['m2b', ['e'.repeat(22)]]]), new Set(['held']));
+  check(JSON.stringify(m.ids) === JSON.stringify({ fresh: { id: b, also: [c], mb: 'm2' }, known: { id: a, wikidata: 'Q1' } }), `the wrong acts got a Spotify artist: ${JSON.stringify(m.ids)}`);
+  check(m.shared.sort().join() === 'taken,twinA,twinB', 'one Spotify artist stands for two acts');
+  const ids = JSON.parse(readFileSync('data/artist-photos/spotify-ids.json', 'utf8')), held = new Set(JSON.parse(readFileSync('data/artist-photos/hold.json', 'utf8')).keys), seen = new Map();
+  check(Object.keys(ids).length > 7000, 'most Spotify links are gone');
+  for (const [k, v] of Object.entries(ids)) {
+    const all = [v.id, ...(v.also || [])];
+    if (!all.every(s => /^[A-Za-z0-9]{22}$/.test(s)) || !(v.wikidata || v.mb)) check(false, `${k}: a bad id, or no source for it`);
+    if (v.mb && held.has(k)) check(false, `${k} is held for a shared name and still has a Spotify artist`);
+    if (v.mb) for (const s of all) { if (seen.has(s)) check(false, `${k} and ${seen.get(s)} have the same Spotify artist`); seen.set(s, k); }
+  }
 }
 
 const port = await new Promise((res, rej) => { const s = createServer(); s.once('error', rej); s.listen(0, '127.0.0.1', () => { const p = s.address().port; s.close(() => res(p)); }); });
@@ -80,6 +102,7 @@ try {
   const hit = { url: IMG, spotifyId: A };
   for (const [what, known, answer, photo] of [
     ['the artist Wikidata names', A, hit, true],
+    ['one of the act\'s two profiles', `${B} ${A}`, hit, true],
     ['the only artist by that name', null, { ...hit, only: true }, true],
     ['another artist by that name', B, hit, false],
     ['another artist, though Spotify lists only one', B, { ...hit, only: true }, false],
