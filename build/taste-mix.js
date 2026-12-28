@@ -420,11 +420,86 @@ function rememberTasteMix(mix) {
   } catch {}
 }
 function _tasteOwnSets(state) {
-  var acts = ids => ids.map(id => ARTISTS.find(a => a.id === id)).filter(a => a && !nameLookupHeld(a.name));
-  return {
-    saved: acts(state.saved || []),
-    saw: acts(Object.values(getAllAttended()).flat())
+  var here = window.FESTIVAL_CONFIG?.id,
+    sets = _attendedDataSets(),
+    seen = getAttendedStore();
+  var acts = (ids, bill) => {
+    var by = new Map((bill || []).map(a => [a.id, a]));
+    return [...new Set(ids)].map(id => by.get(id)).filter(a => a && !a.unlinked && !nameLookupHeld(a.name));
   };
+  var own = {
+    saved: acts(state.saved || [], ARTISTS),
+    saw: acts(Object.values(getAllAttended()).flat(), ARTISTS)
+  };
+  for (var [fid, ds] of Object.entries(sets)) {
+    if (fid === here) continue;
+    var ids = _savedSetIds(fid);
+    if (ids.length) own.saved.push(...acts(ids, ds.artists));
+    if (seen[fid]) own.saw.push(...acts(Object.values(seen[fid]).flat(), ds.artists));
+  }
+  var once = list => {
+    var k = new Set();
+    return list.filter(a => !k.has(_amNorm(a.name)) && k.add(_amNorm(a.name)));
+  };
+  return {
+    saved: once(own.saved),
+    saw: once(own.saw)
+  };
+}
+function tasteNameList(text) {
+  var parts = String(text || "").split(/[\n\r\t,;•|]+/).map(x => x.replace(/^\s*(?:\d{1,3}[.)]\s+|[-*–]\s+)/, "").trim()).filter(x => x.length > 1 && x.length < 60 && !/https?:|\.com\//i.test(x));
+  var seen = new Set();
+  return parts.filter(x => {
+    var k = _amNorm(x);
+    return k && !seen.has(k) && seen.add(k);
+  }).slice(0, TASTE_PICKS_KEPT);
+}
+var TASTE_FACES = ["Chris Lake", "Charlotte de Witte", "Black Coffee", "Skrillex", "Armin van Buuren", "Fred again..", "Anyma", "John Summit", "Chase & Status", "Sara Landry", "ODESZA", "Peggy Gou", "WhoMadeWho", "Michael Bibi", "Amelie Lens", "Excision", "Above & Beyond", "Disclosure", "Mau P", "KI/KI", "Illenium", "Four Tet", "Wildstylez", "RÜFÜS DU SOL"];
+function tasteStarters(list) {
+  var face = n => !!getPermanentArtistImage(n),
+    seen = new Set(),
+    out = [];
+  var sounds = TASTE_FACES.filter(face),
+    bill = list.map(a => a.name).filter(face);
+  var add = n => {
+    var k = _amNorm(n || "");
+    if (k && !seen.has(k)) {
+      seen.add(k);
+      out.push({
+        name: n,
+        start: true
+      });
+    }
+  };
+  while (sounds.length || bill.length) {
+    add(sounds.shift());
+    add(sounds.shift());
+    add(bill.shift());
+  }
+  return out;
+}
+async function tasteSimilar(p) {
+  var get = async path => {
+    var r = await fetch(`https://api.music.apple.com/v1/catalog/us/${path}`, {
+      headers: {
+        Authorization: `Bearer ${_amDevToken()}`
+      }
+    });
+    return r.ok ? r.json() : null;
+  };
+  try {
+    var id = p.id || ((await get(`search?types=artists&limit=5&term=${encodeURIComponent(p.name)}`))?.results?.artists?.data || []).find(a => _amNorm(a.attributes?.name) === _amNorm(p.name))?.id;
+    if (!id) return [];
+    var list = (await get(`artists?ids=${id}&views=similar-artists`))?.data?.[0]?.views?.["similar-artists"]?.data || [];
+    var acts = list.filter(a => a.attributes?.name).map(a => ({
+      name: a.attributes.name,
+      id: a.id
+    }));
+    var face = a => !!getPermanentArtistImage(a.name);
+    return [...acts.filter(face), ...acts.filter(a => !face(a)).slice(0, 2)];
+  } catch {
+    return [];
+  }
 }
 async function tasteMixFor(state, opts) {
   var {
@@ -481,15 +556,79 @@ function TasteMix({
   var [hits, setHits] = React.useState(null);
   var [mix, setMix] = React.useState(null);
   var [all, setAll] = React.useState(false);
+  var [note, setNote] = React.useState("");
+  var own = _tasteOwnSets(state);
+  var known = picks.length || own.saved.length || own.saw.length || library?.length;
+  var [open, setOpen] = React.useState(!known);
+  var starters = React.useMemo(() => tasteStarters(suggestions), [suggestions]);
+  var [tiles, setTiles] = React.useState([]);
+  var [asking, setAsking] = React.useState(0);
   var has = name => picks.some(p => _amNorm(p.name) === _amNorm(name));
   var toggle = p => {
     var next = has(p.name) ? picks.filter(x => _amNorm(x.name) !== _amNorm(p.name)) : [...picks, p].slice(-TASTE_PICKS_KEPT);
     setPicks(next);
     writeTastePicks(next);
   };
+  var addAll = names => {
+    var add = names.filter(n => !has(n)).map(name => ({
+      name
+    }));
+    var next = [...picks, ...add].slice(-TASTE_PICKS_KEPT);
+    setPicks(next);
+    writeTastePicks(next);
+    setQ("");
+    setHits(null);
+    setNote(`Added ${add.length} name${add.length === 1 ? "" : "s"}.`);
+  };
+  var onPaste = e => {
+    var text = e.clipboardData?.getData("text") || "",
+      names = tasteNameList(text);
+    if (names.length > 1) {
+      e.preventDefault();
+      addAll(names);
+    } else if (/open\.spotify\.com|music\.apple\.com|spotify:/i.test(text)) {
+      e.preventDefault();
+      setNote("Plursky can't read a playlist from its link. Paste the artist names instead.");
+    }
+  };
+  var SHOWN = 9;
+  var taken = new Set([...picks, ...own.saved, ...own.saw].map(a => _amNorm(a.name)));
+  var takenNow = React.useRef(taken);
+  takenNow.current = taken;
+  var shown = tiles.length ? tiles : starters.filter(t => !taken.has(_amNorm(t.name))).slice(0, SHOWN);
+  var tapFace = async t => {
+    if (has(t.name)) return;
+    setNote("");
+    setTiles(shown);
+    setAsking(n => n + 1);
+    toggle({
+      name: t.name,
+      ...(t.id ? {
+        id: t.id
+      } : {})
+    });
+    var like = await tasteSimilar(t);
+    setTiles(now => {
+      var out = new Set([...takenNow.current, ...now.map(x => _amNorm(x.name))]);
+      var free = l => l.filter(x => !out.has(_amNorm(x.name)));
+      var near = free(like).slice(0, 3),
+        queue = [...near, ...(near.length ? [] : free(starters).slice(0, 1))];
+      var spots = [now.findIndex(x => x.name === t.name), ...now.map((x, i) => x.start && !takenNow.current.has(_amNorm(x.name)) ? i : -1).filter(i => i >= 0).reverse()];
+      var next = [...now];
+      for (var i of spots) if (i >= 0 && queue.length) next[i] = queue.shift();
+      return next;
+    });
+    setAsking(n => n - 1);
+  };
+  var others = () => {
+    var now = new Set(shown.map(x => _amNorm(x.name))),
+      rest = starters.filter(t => !taken.has(_amNorm(t.name)));
+    var fresh = rest.filter(t => !now.has(_amNorm(t.name)));
+    setTiles([...fresh, ...rest.filter(t => now.has(_amNorm(t.name)))].slice(0, SHOWN));
+  };
   React.useEffect(() => {
     var term = q.trim();
-    if (term.length < 2) {
+    if (term.length < 2 || tasteNameList(term).length > 1) {
       setHits(null);
       return;
     }
@@ -516,17 +655,10 @@ function TasteMix({
       clearTimeout(t);
     };
   }, [q]);
-  var offers = suggestions.filter(a => !has(a.name)).slice(0, Math.max(0, 8 - picks.length));
-  var chip = (p, on) => React.createElement("button", {
-    key: (on ? "on-" : "") + p.name,
-    className: "duo-chip",
-    "aria-pressed": on,
-    onClick: () => toggle(p),
-    "aria-label": on ? `Remove ${p.name} from your favorites` : `Add ${p.name} to your favorites`
-  }, React.createElement("span", null, p.name, on ? " ×" : ""));
   var fresh = (mix?.acts || []).filter(a => a.isNew);
-  var own = _tasteOwnSets(state);
-  var known = picks.length || own.saved.length || own.saw.length || library?.length;
+  var many = tasteNameList(q);
+  var count = (n, one) => n ? `${n} ${one}${n === 1 ? "" : "s"}` : "";
+  var have = [count(own.saved.length, "act") && `${count(own.saved.length, "act")} you saved`, own.saw.length && `${count(own.saw.length, "act")} you saw`, library?.length && `${count(library.length, "artist")} in your Apple Music library`].filter(Boolean);
   return React.createElement("div", {
     "data-taste-mix": true
   }, React.createElement("div", {
@@ -544,27 +676,122 @@ function TasteMix({
       lineHeight: 1.5,
       marginBottom: 12
     }
-  }, "Tap a few acts you love. Plursky finds who sounds like them on the ", FESTIVAL_CONFIG.shortName || "festival", " lineup and builds an Apple Music playlist. You need an Apple Music subscription."), React.createElement("div", {
+  }, known ? "Your taste is ready. Plursky finds new acts to match it" : "Tap a few acts you love. Plursky finds who sounds like them", " on the ", FESTIVAL_CONFIG.shortName || "festival", " lineup and builds an Apple Music playlist. You need an Apple Music subscription."), have.length > 0 && React.createElement("div", {
+    "data-taste-have": true,
+    style: {
+      fontSize: 14,
+      lineHeight: 1.5,
+      marginBottom: 8
+    }
+  }, "Already counted: ", have.length > 1 ? `${have.slice(0, -1).join(", ")} and ${have[have.length - 1]}` : have[0], "."), React.createElement("div", {
     "data-taste-picks": true,
     style: {
       display: "flex",
-      flexWrap: "wrap",
-      gap: "0 8px",
+      alignItems: "center",
+      gap: 8,
+      minHeight: 48,
+      overflowX: "auto",
+      scrollbarWidth: "none",
       marginBottom: 8
     }
-  }, picks.map(p => chip(p, true)), offers.map(a => chip({
-    name: a.name
-  }, false))), React.createElement("input", {
+  }, picks.length ? [...picks].reverse().map(p => React.createElement("button", {
+    key: p.name,
+    className: "duo-chip",
+    "aria-pressed": "true",
+    onClick: () => toggle(p),
+    style: {
+      flex: "0 0 auto"
+    },
+    "aria-label": `Remove ${p.name} from your favorites`
+  }, React.createElement("span", null, p.name, " ×"))) : React.createElement("span", {
+    style: {
+      fontSize: 14,
+      color: "var(--muted)"
+    }
+  }, have.length ? "Add favorites to sharpen it." : "Three or four taps are plenty.")), React.createElement("div", {
+    style: {
+      display: "flex",
+      gap: 8,
+      flexWrap: "wrap",
+      alignItems: "center",
+      minHeight: 48,
+      marginBottom: 14
+    }
+  }, known ? React.createElement(AppleMusicPlaylistButton, {
+    state: state,
+    taste: {
+      picks,
+      library,
+      bigNames: suggestions.slice(0, 8).map(a => a.name)
+    },
+    onMix: m => {
+      setMix(m);
+      setAll(false);
+      setOpen(false);
+    }
+  }) : React.createElement("button", {
+    className: "duo-chip",
+    disabled: true,
+    style: {
+      opacity: 0.5
+    }
+  }, React.createElement("span", null, "Build my mix"))), !open && React.createElement("button", {
+    className: "duo-chip",
+    onClick: () => setOpen(true)
+  }, React.createElement("span", null, "Add more favorites")), open && shown.length > 0 && React.createElement("div", {
+    "data-taste-faces": true,
+    className: "vx-grid3",
+    "aria-busy": asking > 0,
+    style: {
+      marginBottom: 8
+    }
+  }, shown.map(t => React.createElement(VxFaceTile, {
+    key: t.name,
+    name: t.name,
+    sub: has(t.name) ? "Added" : "",
+    "aria-label": `Add ${t.name} to your favorites`,
+    style: {
+      aspectRatio: 1,
+      opacity: has(t.name) ? 0.5 : 1
+    },
+    onClick: () => tapFace(t)
+  }))), open && starters.length > SHOWN && React.createElement("button", {
+    className: "duo-chip",
+    onClick: others,
+    style: {
+      marginBottom: 8
+    }
+  }, React.createElement("span", null, "Show other acts")), open && React.createElement("input", {
     value: q,
-    onChange: e => setQ(e.target.value),
+    onChange: e => {
+      setQ(e.target.value);
+      setNote("");
+    },
+    onPaste: onPaste,
     className: "duo-input",
-    placeholder: "Add any artist you love",
-    "aria-label": "Add any artist you love",
+    placeholder: "Type or paste artist names",
+    "aria-label": "Type or paste artist names",
+    onKeyDown: e => {
+      if (e.key === "Enter" && many.length > 1) addAll(many);
+    },
     style: {
       width: "100%",
       padding: "0 14px"
     }
-  }), hits === "down" && React.createElement("div", {
+  }), many.length > 1 && React.createElement("button", {
+    className: "duo-chip",
+    onClick: () => addAll(many),
+    style: {
+      marginTop: 8
+    }
+  }, React.createElement("span", null, "Add ", many.length, " names")), note && React.createElement("div", {
+    role: "status",
+    style: {
+      fontSize: 13,
+      color: "var(--muted)",
+      marginTop: 8
+    }
+  }, note), hits === "down" && React.createElement("div", {
     role: "status",
     style: {
       fontSize: 13,
@@ -615,30 +842,15 @@ function TasteMix({
       fontSize: 13,
       color: "var(--muted)"
     }
-  }, h.genre)))), React.createElement("div", {
-    style: {
-      display: "flex",
-      gap: 8,
-      flexWrap: "wrap",
-      marginTop: 14
-    }
-  }, known ? React.createElement(AppleMusicPlaylistButton, {
-    state: state,
-    taste: {
-      picks,
-      library,
-      bigNames: suggestions.slice(0, 8).map(a => a.name)
-    },
-    onMix: m => {
-      setMix(m);
-      setAll(false);
-    }
-  }) : React.createElement("div", {
+  }, h.genre)))), mix?.unclear?.length > 0 && React.createElement("div", {
+    role: "status",
     style: {
       fontSize: 13,
-      color: "var(--muted)"
+      color: "var(--muted)",
+      lineHeight: 1.45,
+      marginTop: 10
     }
-  }, "One favorite is enough to start.")), fresh.length > 0 && React.createElement("div", {
+  }, "Left out because Apple Music has no clear match: ", mix.unclear.slice(0, 6).join(", "), ". Type the name and tap the right artist to add them."), fresh.length > 0 && React.createElement("div", {
     "data-taste-why": true,
     style: {
       marginTop: 16
@@ -718,5 +930,7 @@ Object.assign(window, {
   tastePickSongs,
   tasteChain,
   tasteOrder,
+  tasteNameList,
+  tasteStarters,
   readTastePicks
 });

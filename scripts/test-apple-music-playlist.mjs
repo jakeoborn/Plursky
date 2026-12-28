@@ -186,7 +186,7 @@ try {
   // like them is in, with the reason on screen.
   await page.evaluate(()=>{localStorage.removeItem('plursky_taste_picks_v1');const d=document.createElement('div');d.id='am-taste';document.body.append(d);ReactDOM.createRoot(d).render(React.createElement(TasteMix,{state:{saved:[]},setState(){},library:[],suggestions:[]}));});
   const taste=page.locator('#am-taste');
-  check('taste: nothing to build before a favorite is tapped',await taste.getByText('Build my mix').count()===0);
+  check('taste: nothing to build before a favorite is tapped',await taste.locator('button:disabled',{hasText:'Build my mix'}).count()===1);
   await taste.locator('input').evaluate((i)=>{Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(i,'ALPHA');i.dispatchEvent(new Event('input',{bubbles:true}));});
   await taste.locator('[data-taste-hits] button').first().waitFor({state:'attached',timeout:10000});
   await taste.locator('[data-taste-hits] button').first().evaluate(b=>b.click());
@@ -204,9 +204,29 @@ try {
     posted=null; const s1=await page.evaluate(([state,library])=>createAppleMusicPlaylist(state,{source:'taste',picks:[],library}),[state,library]);
     check(`taste: ${from} is enough to start`,s1.ok&&s1.mix.newActs===1&&posted.relationships.tracks.data.map(t=>t.id).sort().join(',')==='a1,l0',JSON.stringify(s1.userMessage||s1.mix?.acts.map(a=>a.name)));
   }
-  const own=await page.evaluate(([held,seen])=>{const was=[window.nameLookupHeld,window.getAllAttended];window.nameLookupHeld=n=>n==='Lorde';window.getAllAttended=()=>({1:[seen,held]});
+  const own=await page.evaluate(([held,seen])=>{const was=[window.nameLookupHeld,window.getAllAttended];window.nameLookupHeld=n=>n==='Lorde';window.getAllAttended=()=>({1:[seen,held]});localStorage.removeItem('plursky_attended_v2');
     const o=_tasteOwnSets({saved:[held]});[window.nameLookupHeld,window.getAllAttended]=was;return {saved:o.saved.length,saw:o.saw.map(a=>a.name).join()};},setup.saved);
   check('taste: a set they saw counts, an unlinked act never does',own.saved===0&&own.saw==='ALPHA',JSON.stringify(own));
+  // Taste carries over: a set saved at another festival counts here.
+  const far=await page.evaluate(()=>{const [fid,ds]=Object.entries(_DATA_SETS).find(([id,d])=>id!==FESTIVAL_CONFIG.id&&d.artists.some(a=>!a.unlinked&&!nameLookupHeld(a.name)));
+    const a=ds.artists.find(a=>!a.unlinked&&!nameLookupHeld(a.name)),key=fid+'_saved_v1',was=localStorage.getItem(key);localStorage.setItem(key,JSON.stringify([a.id]));
+    const got=_tasteOwnSets({saved:[]}).saved.map(x=>x.name);if(was===null)localStorage.removeItem(key);else localStorage.setItem(key,was);return {want:a.name,got};});
+  check('taste: a set saved at another festival counts too',far.got.includes(far.want),JSON.stringify(far));
+  await taste.getByText('Add more favorites').evaluate(b=>b.click());
+  // A pasted column of names becomes favorites in one go; a playlist link says why it can't.
+  const paste=t=>taste.locator('input').evaluate((i,t)=>{const d=new DataTransfer();d.setData('text',t);i.dispatchEvent(new ClipboardEvent('paste',{clipboardData:d,bubbles:true,cancelable:true}));},t);
+  await paste('1. KETTAMA\n2. Prospa\n3. Cloonee');
+  await page.waitForTimeout(100);
+  check('taste: a pasted list adds every name',await page.evaluate(()=>readTastePicks().slice(-3).map(p=>p.name).join())==='KETTAMA,Prospa,Cloonee');
+  await paste('https://open.spotify.com/playlist/x');
+  await taste.getByText(/can't read a playlist from its link/).waitFor({state:'attached',timeout:3000}).then(()=>check('taste: a pasted playlist link says what to do',true),()=>check('taste: a pasted playlist link says what to do',false));
+  // One tap on a face is one favorite, and its place goes to someone like it.
+  await page.evaluate(()=>{localStorage.removeItem('plursky_taste_picks_v1');window._faceWas=window.getPermanentArtistImage;window.getPermanentArtistImage=n=>_faceWas(n==='ALPHA'?'Chris Lake':n);const d=document.createElement('div');d.id='am-faces';document.body.append(d);ReactDOM.createRoot(d).render(React.createElement(TasteMix,{state:{saved:[]},setState(){},library:[],suggestions:[{id:'x',name:'ALPHA',genre:'House'}]}));});
+  const faces=page.locator('#am-faces [data-taste-faces] button'),alpha=faces.filter({hasText:'ALPHA'});
+  await alpha.waitFor({state:'attached',timeout:5000});await alpha.evaluate(b=>b.click());
+  await page.locator('#am-faces [data-taste-faces] button[aria-label*="Lorde"]').waitFor({state:'attached',timeout:8000}).catch(()=>{});
+  check('taste: a tapped face is a favorite and brings up a similar act',(await page.evaluate(()=>readTastePicks().map(p=>p.name).join()))==='ALPHA'&&/Lorde/.test((await faces.allTextContents()).join()),(await faces.allTextContents()).join());
+  await page.evaluate(()=>{document.getElementById('am-faces').remove();window.getPermanentArtistImage=window._faceWas;});
   const none=await page.evaluate(()=>createAppleMusicPlaylist({saved:[]},{source:'taste',picks:[],library:[]}));
   check('taste: no favorite yet says what to do',none.reason==='no_taste'&&/Tap a few acts/.test(none.userMessage),none.userMessage);
   await page.evaluate(()=>{document.getElementById('am-taste').remove();localStorage.removeItem('plursky_taste_picks_v1');});

@@ -89,6 +89,10 @@ check(headliner.indexOf("Techno 0") !== 0 && headliner.length === 14, "a headlin
 const many = ctx.tasteSeeds({ pick: Array.from({ length: 30 }, (_, i) => `Fan ${i}`) });
 check(many.length === 12, "any number of favorites, a dozen asked about", String(many.length));
 
+const listed = ctx.tasteNameList("1. KETTAMA\n2) Prospa\n- Cloonee, KI/KI; kettama");
+check(listed.join("|") === "KETTAMA|Prospa|Cloonee|KI/KI", "a pasted list is names, once each", listed.join("|"));
+check(ctx.tasteNameList("Chase & Status").length === 1, "one name is not a list");
+
 // ── Whose name it is ──
 const famous = await plan({ pick: ["Famous"] });
 check(famous.seeds[0]?.id === "big", "a famous name shared by others means the one every song belongs to");
