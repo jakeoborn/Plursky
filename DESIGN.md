@@ -1,180 +1,131 @@
-# Plursky — Visual Design System
+# Plursky design guide
 
-A multi-festival companion app (EDC, ACL, and more).
+The one guide for how a Plursky screen looks and behaves. Read it before adding
+or restyling a screen. `npm run check` compares the values below with
+`index.html`, so a number here that stops being true fails the build
+(`scripts/test-design-guide.mjs`).
 
-> **This file is not the source of truth.** It was written on 2026-05-26, before
-> the dark/light rollout, and its palette and non-goals no longer describe the
-> app. Use these three sources, in this order:
->
-> | What | Where | Role |
-> |---|---|---|
-> | **Design guide** | [`docs/design/duo-rollout-ledger.md`](docs/design/duo-rollout-ledger.md) | The source of truth: token map (dark and light), contrast rulings, gap ledger. |
-> | **Implemented tokens and components** | [`index.html`](index.html) (`:root[data-mode="dark"]`, `:root[data-mode="light"]`, `.theme-field` rules) | What the app actually renders. If it disagrees with the guide, the code ships; fix one of them. |
-> | **Historical board** | [`design/system-exploration` @ `6524ccb`](https://github.com/jakeoborn/Plursky/tree/6524ccbdb5aebc7069081d09df910c527ed3a219/design/system-exploration) (`shared/duo-tokens.js`, `shared/duo.css`, `shared/duo.js`) | The selected dark/light exploration board the guide was mapped from. Reference only; do not copy values from it over the guide. |
->
-> Dark is the default mode and Light is a full mode of the same system; both are
-> gated by `scripts/test-appearance.mjs`. The sections below (typography,
-> spacing, radii, components, motion, iOS chrome) are pre-rollout observations
-> kept for history; where they disagree with the three sources above, those win.
+**What we follow.** The look is Plursky's own: charcoal and chalk, one teal
+accent, heavy Chivo titles, photos in front. The rules for comfort and
+legibility are Apple's [Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines),
+because Plursky ships as an iPhone app. We do not mix in Material, Fluent,
+Carbon, Atlassian or Ant Design: their spacing and component rules disagree with
+each other and with an iPhone.
 
----
+When two rules pull apart: Apple's legibility and touch rules win over looks,
+and this file wins over older notes.
 
-## Palette
+## 1. Rules every screen meets
 
-Moved. See the design guide's token map in
-[`docs/design/duo-rollout-ledger.md`](docs/design/duo-rollout-ledger.md) and the
-implemented values in [`index.html`](index.html). The May desert-dawn palette
-(paper, ink, ember) is retired; its legacy token names (`--paper`, `--ember`,
-`--dune` ...) survive only as aliases that follow the active mode.
-
----
-
-## Typography
-
-Two families, self-hosted in `fonts/` (SIL OFL), preloaded in `index.html` and
-precached in `sw.js`. In force since 2026-12-22:
-
-| Family | Role | How |
+| Rule | Plursky's number | Apple's |
 |---|---|---|
-| **Chivo** 800 | Titles only: screen titles, heroes, festival and artist display names, 17px and up. Never a label or a sentence. Tracking -0.02em | `var(--f-display)`, `var(--np-display)`, `.duo-hero`, `.duo-title` |
-| **Geologica** 400-700 | Everything people read: rows, buttons, labels, body, times and counts (tabular figures) | `var(--font-ui)`, `var(--f-ui)`, `var(--f-data)`; the default on `.ps-stage` |
+| Smallest text | 11px; anything people read in a sentence is 14px or more | [11 pt minimum, 17 pt default](https://developer.apple.com/design/human-interface-guidelines/typography) |
+| Finger target | 44 by 44px, even when the button looks smaller | [44 pt by default, 28 pt at the least](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
+| Text contrast | 4.5:1 in Dark and in Light, at every size | [4.5:1 up to 17 pt](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
+| Main buttons | One filled button in a view. The next choice is outlined, at the same size | [One or two; style, not size, marks the preferred one](https://developer.apple.com/design/human-interface-guidelines/buttons) |
+| Color | Never the only signal: add a word, a check or a shape | [Same](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
+| Gestures | Anything a swipe does, a visible button does too | [Same](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
+| Text size | Follows the iPhone setting to 135%. Text wraps, it is not cut off | [Support Dynamic Type, keep truncation low](https://developer.apple.com/design/human-interface-guidelines/typography) |
+| Motion | Stops with Reduce Motion | [Same](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
+| Tab bar | The four tabs and their labels stay put. An empty tab says why | [Same](https://developer.apple.com/design/human-interface-guidelines/tab-bars) |
 
-Older inline styles still name Geist, Geist Mono or Instrument Serif. The app
-ships neither Geist face: `.theme-field` rules in `index.html` remap them to
-Geologica. Do not add new ones. Exceptions, on purpose: Roman numerals in heroes
-keep Instrument Serif (`.roman`), and the shared poster canvas (`poster.jsx`)
-keeps Anton, Space Grotesk and Martian Mono.
+Text boxes are 16px or larger, or an iPhone browser zooms in on them.
 
-### Type scale (observed frequencies)
+**Exceptions, on purpose.** The Lineup stage chart's rows and the A to Z strip are
+shorter than 28px: they are dense indexes, and Filters and search do the same
+job at full size. Text drawn as part of a picture (map lettering, avatar
+initials, passport stamps) may go under 11px.
 
-| Size | Font | Use |
+## 2. Color
+
+Use the token, never the hex. Every token has a Dark and a Light value.
+
+| Token | Dark | Light | Use |
+|---|---|---|---|
+| `--paper` (`--bg`) | `#151C1D` | `#F5F3ED` | screen ground |
+| `--paper-2` (`--s2`) | `#1E2829` | `#EDEAE3` | cards, inputs |
+| `--paper-3` (`--s3`) | `#273334` | `#E7E4DC` | wells, tracks |
+| `--ink` | `#F2F3EB` | `#202323` | main text |
+| `--text-2` (`--ink-2`) | `#B9C4BE` | `#535B58` | second line |
+| `--text-3` (`--ink-3`) | `#A6B4AF` | `#5F6764` | small details |
+| `--signal` (`--acc`) | `#88D7C8` | `#14685F` | your plan, what is selected, the main button |
+| `--on-signal` (`--on-acc`) | `#152624` | `#FFFFFF` | text on the accent |
+| `--success` (`--live`) | `#3DF5A0` | `#00734E` | live now, and nothing else |
+| `--alert` (`--clash`) | `#FF7896` | `#C4174F` | clashes and errors |
+| `--warn` (`--sun`) | `#FFC545` | `#A84300` | sunrise and caution |
+
+- Lines are `--line`, stronger ones `--line-2`.
+- Words on a photo use `--media-ink` and `--media-ink-2` over a dark fade, in both modes.
+- Stage colors come from `stageLaneHue`. A festival's own accent is a thin rule, not a fill.
+- Today and the past-festival pages print in ink on paper (the `.np` block): the
+  same tokens, with square corners and no accent fill.
+- Old names (`--ember`, `--dune`, `--flare`, `--horizon`) still work. Don't use them in new code.
+
+## 3. Type
+
+Two families, self-hosted in `fonts/`:
+
+- **Chivo 800** for titles only: screen titles, heroes, festival and artist names. 17px and up.
+- **Geologica 400 to 700** for everything people read.
+
+Use a class before writing a size:
+
+| Class | Size | Use |
 |---|---|---|
-| 36–42 | Chivo | Page hero, error boundary |
-| 22    | Geologica 700 | Section heading ("Friends at EDC", "Crew Mode") |
-| 17–18 | Geologica 700 | Card title |
-| 13–15 | Geologica | Body copy, inputs |
-| 11–12 | Geologica | Secondary body, button labels |
-| 9–10  | **Mono caps** | Labels, "TAP TO CONNECT", "● 4 LIVE" — the dominant atom |
-| 7.5–8.5 | Mono caps | Tiny metadata under avatars |
+| `duo-hero` | 36px | hero |
+| `duo-title` | 28px | screen title |
+| `duo-headline` | 17px | card title, row name |
+| `duo-body` | 16px | sentences |
+| `duo-body-s` | 14px | second line |
+| `duo-data` | 14px | times and counts |
+| `duo-data-s` | 12px | small times and counts |
+| `duo-label` | 11px | short caps label, never a sentence |
 
-Mono caps always carry `letterSpacing: 1.1–1.4`. They are *written* in uppercase
-in JSX (not transformed via CSS) so the source reads like the screen.
+Don't name Geist, Geist Mono or Instrument Serif in new code. The app no longer
+has the Geist faces and swaps them out. Roman numerals (`.roman`) and the shared poster
+(`poster.jsx`) are the exceptions.
 
----
+## 4. Space and shape
 
-## Spacing
+- Space in steps of 4: **4, 8, 12, 16, 20, 24**. Screen edge 20, inside a card 16, between cards 12.
+- Corners: `--rad-xs` 6px, `--rad-sm` 12px (buttons, inputs), `--rad-md` 20px (cards, photo tiles), `--rad-lg` 28px (sheets), `--rad-pill` (chips).
 
-Even integers, mostly 2px increments. No formal scale token — just observed
-defaults that feel right.
+## 5. Use the part that exists
 
-| Px | Use |
+| Need | Use |
 |---|---|
-| 4   | Hairline gaps inside chips |
-| 6–8 | Gap between adjacent controls |
-| 10–12 | Card inner padding (compact) |
-| 14–16 | Card inner padding (normal) |
-| 20    | Card-to-card vertical rhythm |
-| 22–28 | Section break |
+| Main or second button | `FieldButton`, `kind="secondary"` for the outlined one; `.duo-btn pri` / `sec` inline |
+| Text button | `.duo-link` |
+| Filter or view switch | `.duo-chip` (selected is filled with ink) |
+| Two or three options | `.duo-seg` |
+| Day or section tabs | `.duo-tab` |
+| Save to plan | `.duo-add` |
+| Text box | `.duo-input` |
+| Card, well | `.duo-card`, `.duo-well` |
+| Sheet | `FieldSheet`, with `useEscapeToClose` |
+| Message | `plurskyToast` |
+| Photo tile, face tile | `.vx-tile`, `VxFaceTile` |
+| A small button that needs a 44px target | add class `hit` |
 
-Top-pad respects iOS safe area via `var(--top-pad)` → `env(safe-area-inset-top)`.
-Always add `viewport-fit=cover` to consume this.
+A button that can't do its job says why. Photos carry words only when their
+licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
 
----
+## 6. Motion
 
-## Border radii (by frequency, n = grep)
+Taps `--t-tap` (140ms), moves `--t-move` (280ms), easing `--ease-decay`. Changing
+tab is instant. Nothing bounces.
 
-| px | Count | Use |
-|---|---|---|
-| **999** | 100× | Pill buttons, avatars, chips |
-| **10**  | 40×  | Buttons, inputs |
-| **12**  | 35×  | Cards |
-| **14**  | 27×  | Larger cards / containers |
-| **8**   | 22×  | Small chips |
-| **16**  | 12×  | Hero cards, modals |
+## 7. Before calling a screen done
 
-Avoid 4–6 unless intentional (they read as "Material" / Android).
+1. Look at it at 393px and 320px wide, in Dark and in Light.
+2. Find the one main button. If two are filled, outline one.
+3. Tap every control. Read every line without leaning in.
+4. Run `npm run check`.
 
----
-
-## Components
-
-### Primary CTA button
-```jsx
-<button style={{
-  background: "var(--ember)", color: "#fff",
-  border: "none", borderRadius: 999, padding: "9px 14px",
-  fontFamily: "Geist Mono, monospace",
-  fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
-}}>GO LIVE</button>
-```
-
-### Secondary / outline button
-```jsx
-<button style={{
-  background: "transparent", border: "1px solid var(--line-2)",
-  borderRadius: 10, padding: "10px 14px",
-  fontFamily: "Geist Mono, monospace",
-  fontSize: 10, letterSpacing: 1.2, color: "var(--muted)",
-}}>SIGN OUT</button>
-```
-
-### Card
-```jsx
-<div style={{
-  background: "var(--paper-2)",     // or var(--paper) over paper-2 contexts
-  border: "1px solid var(--line)",  // omit when on paper-2
-  borderRadius: 14, padding: 16,
-}}>…</div>
-```
-
-### Mono label
-```jsx
-<div className="mono" style={{
-  fontSize: 9, letterSpacing: 1.3, color: "var(--muted)",
-}}>TAP TO PERSONALIZE</div>
-```
-
-### Status dot prefix
-Convention: a leading `●` in mono caps signals a real-time/live state.
-Color encodes the state — `var(--success)` for OK, `var(--ember)` for warning.
+Asking an AI for a screen? Point it at this file and name the parts from section 5.
+"Make it premium" gives it nothing to follow.
 
 ---
 
-## Motion
-
-- Transitions: `.15s` is the house default for hovers/state changes; `.2s` for
-  larger layout shifts; `.3s` for cross-screen.
-- Easing: browser default `ease` (no custom curves) — keeps things calm.
-- Animations: subtle bobs (`isoBob`, `lineupFlash`); never bouncy.
-- The frame **does not** use page transitions — tab switches are instant.
-
----
-
-## iOS chrome
-
-- On installed PWA / phone viewports (`<= 500px` or `display-mode: standalone`),
-  the iPhone bezel is **dropped** (v91) via `_useNakedFrame()`. Don't design
-  anything that depends on a visible frame.
-- A 22px sticky `StatusStrip` (v95) sits above every tab body showing local
-  day/time + offline + battery-saver badges. Stays out of modal overlays via
-  inset:0 covers.
-
----
-
-## Non-goals
-
-Moved to the design guide,
-[`docs/design/duo-rollout-ledger.md`](docs/design/duo-rollout-ledger.md). The
-May non-goals list is retired: dark mode is now the default.
-
----
-
-## When in doubt
-
-Grep first:
-```
-grep -h "fontSize:" *.jsx | sort | uniq -c | sort -rn | head
-grep -h "borderRadius:" *.jsx | sort | uniq -c | sort -rn | head
-```
-Match the modal frequency. If you genuinely need a new value, leave a comment
-explaining why this case warrants breaking the pattern.
+How the look got here: [`docs/design/duo-rollout-ledger.md`](docs/design/duo-rollout-ledger.md)
+(history; its purple palette is retired).

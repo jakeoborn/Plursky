@@ -20,6 +20,7 @@ const CHECKS = [
   ["festival data", ["scripts/check-festival-data.mjs"]],
   ["platform", ["scripts/check-platform.mjs"]],
   ["guardrails", ["scripts/test-guardrails.mjs"]],
+  ["design guide", ["scripts/test-design-guide.mjs"]],
 ];
 const run = ([name, args]) => new Promise(done => {
   let out = "";

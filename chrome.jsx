@@ -957,7 +957,7 @@ const fieldIconBtn = {
   color: "var(--ink)", cursor: "pointer",
 };
 
-// The one dominant action on a screen is kind="primary" (the purple fill).
+// The one dominant action on a screen is kind="primary" (the accent fill).
 function FieldButton({ children, onClick, kind = "primary", style, ...rest }) {
   const primary = kind === "primary";
   return (

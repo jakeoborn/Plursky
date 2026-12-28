@@ -2394,7 +2394,7 @@ function FriendsCard({
     }
   }, sharing ? (STAGES?.find(s => s.id === stageId)?.name || stageId) + " · live" : myName ? "You · tap Go live to share" : "Add a name, then go live to share")), React.createElement("button", {
     onClick: handleToggle,
-    className: "duo-btn",
+    className: "duo-btn hit",
     style: {
       background: sharing ? "var(--s3)" : "var(--acc)",
       color: sharing ? "var(--ink)" : "var(--on-acc)",

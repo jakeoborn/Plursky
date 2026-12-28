@@ -275,7 +275,7 @@
     --signal:#88D7C8; --signal-ink:#88D7C8; --on-signal:#152624;
     --ember:#88D7C8; --ember-ink:#88D7C8; --on-ember:#152624;
     /* inverse surfaces: text on an --ink fill (install / battery banners) */
-    --on-ink:#151C1D;--on-ink-2:#535B58;--on-ink-3:#626A67;--on-ink-flare:#B84A00;--on-ink-accent:#14685F;
+    --on-ink:#151C1D;--on-ink-2:#535B58;--on-ink-3:#5F6764;--on-ink-flare:#B84A00;--on-ink-accent:#14685F;
     --on-alert:#152624;--on-success:#152624;
     --alert:#FF7896; --warn:#FFC545; --success:#3DF5A0;
     --dune:#273334; --flare:#FFC545; --horizon:#88D7C8; --night:#151C1D; --dusk:#1A2223; --sky:#B9C4BE;
@@ -288,7 +288,7 @@
   }
   :root[data-mode="light"]{color-scheme:light;
     --paper:#F5F3ED; --paper-2:#EDEAE3; --paper-3:#E7E4DC;
-    --ink:#202323; --text-2:#535B58; --text-3:#626A67; --muted:#535B58;
+    --ink:#202323; --text-2:#535B58; --text-3:#5F6764; --muted:#535B58;
     --line:rgba(32,35,35,.15); --line-2:rgba(32,35,35,.25);
     --signal:#14685F; --signal-ink:#14685F; --on-signal:#FFFFFF;
     --ember:#14685F; --ember-ink:#14685F; --on-ember:#FFFFFF;
@@ -558,7 +558,8 @@
   .duo-input:focus-visible{box-shadow:0 0 0 2px var(--acc-ink)}
   /* Segmented control (two or three options in a well). */
   .duo-seg{display:flex;padding:3px;border-radius:var(--rad-pill);background:var(--s3)}
-  .duo-seg>button{flex:1;min-height:38px;border:0;border-radius:var(--rad-pill);background:none;color:var(--ink-2);font:600 14px/1 var(--f-ui);cursor:pointer}
+  .duo-seg>button::after{content:"";position:absolute;inset:-3px 0} /* the well's edge is part of the 44px target */
+  .duo-seg>button{position:relative;flex:1;min-height:38px;border:0;border-radius:var(--rad-pill);background:none;color:var(--ink-2);font:600 14px/1 var(--f-ui);cursor:pointer}
   .duo-seg>button[aria-pressed=true],.duo-seg>button[aria-checked=true]{background:var(--s1);color:var(--ink);box-shadow:0 0 0 1px var(--line-2),0 2px 6px -2px rgba(0,0,0,.25)}
   :where(.duo-btn,.duo-link,.duo-press,.duo-chip,.duo-tab,.duo-add,.duo-seg>button):focus-visible{outline:2px solid var(--acc-ink);outline-offset:2px}
   @media (prefers-reduced-motion:reduce){.duo-live>i{animation:none}.duo-btn{transition:none}}
@@ -576,7 +577,7 @@
      charcoal in Dark; the festival accent is a thin edition rule on the
      poster, never a fill. Adjust the print's colours here. */
   .np{--np-cream:#F5F3ED;--np-black:#202323;
-    --np-paper:var(--np-cream);--np-ink:var(--np-black);--np-ink-2:#535B58;--np-ink-3:#626A67;
+    --np-paper:var(--np-cream);--np-ink:var(--np-black);--np-ink-2:#535B58;--np-ink-3:#5F6764;
     --np-line:rgba(32,35,35,.15);--np-line-2:rgba(32,35,35,.25);--np-well:rgba(32,35,35,.06);
     --bg:var(--np-paper);--paper:var(--np-paper);--paper-2:var(--np-paper);--paper-3:var(--np-well);
     --s1:var(--np-paper);--s2:var(--np-paper);--s3:var(--np-well);
@@ -1029,6 +1030,8 @@
   .mem-first h2{margin:0;font:800 clamp(34px,10.4vw,46px)/1 var(--f-display,Chivo),Chivo,sans-serif;letter-spacing:-.035em}
   .mem-first p{margin:12px 0 18px;font-size:16px;line-height:1.45;color:#F5F3ED}
   .mem-first button{background:#F5F3ED!important;color:#151C1D!important;text-shadow:none;box-shadow:none!important}
+  /* The second choice is outlined, so one button is plainly the main one. */
+  .mem-first button[data-mem-mark-sets]{background:rgba(8,14,22,.55)!important;color:#F5F3ED!important;border-color:rgba(245,243,237,.6)!important}
   @media (min-width:900px){.lp-night .lp-top{padding:0}.lp-night .lp-top>.lp-hero{padding:16px 18px 28px}.lp-night .lp-top>.lp-ticket{margin:0;max-width:420px}.lp-night .lp-four .np-journey{display:block}}
   .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
   .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}

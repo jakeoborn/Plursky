@@ -1550,6 +1550,7 @@ function _ArtistScreenBody({
     }),
     "aria-label": "Back",
     "data-artist-hero-label": "back",
+    className: "hit",
     style: {
       position: "absolute",
       top: 14,
@@ -2076,7 +2077,7 @@ function _ArtistScreenBody({
   }), React.createElement("div", {
     style: {
       display: "flex",
-      gap: 6,
+      gap: "8px 6px",
       marginBottom: 18,
       flexWrap: "wrap"
     }
@@ -2107,6 +2108,7 @@ function _ArtistScreenBody({
   }) => React.createElement("a", {
     key: label,
     "data-artist-link": label,
+    className: "hit",
     href: url,
     target: "_blank",
     rel: "noopener noreferrer",
@@ -2675,6 +2677,7 @@ function _ArtistScreenBody({
       href: mcSearchUrl,
       target: "_blank",
       rel: "noopener noreferrer",
+      className: "hit",
       style: {
         fontFamily: "Geist Mono, monospace",
         fontSize: 8,
@@ -3082,6 +3085,7 @@ function _ArtistScreenBody({
     href: tmAffiliateUrl(ev.url, "artist_shows"),
     target: "_blank",
     "data-plk-ticket": "ticketmaster",
+    className: "hit",
     rel: tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer",
     style: {
       flexShrink: 0,
@@ -3256,6 +3260,7 @@ function _ArtistScreenBody({
       href: sl.url,
       target: "_blank",
       rel: "noopener noreferrer",
+      className: "hit",
       style: {
         fontFamily: "Geist Mono, monospace",
         fontSize: 8,

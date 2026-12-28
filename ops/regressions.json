@@ -291,6 +291,8 @@
   {"id": "watch-js-pages", "commit": "this change", "what": "the festival watch read 0 acts on lineup pages built in JavaScript, so it missed lineups already announced", "guards": ["verify:Festival watch gate"]},
   {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]},
   {"id": "watch-picture-bills", "commit": "this change", "what": "the festival watch could not see a new lineup or set-times poster on festivals that publish the bill as a picture", "guards": ["verify:Festival watch gate"]},
-  {"id": "offers-last-night-utc", "commit": "this change", "what": "the festival pages gate called a US festival ended at UTC midnight, while its last night was still running, and failed every pull request", "guards": ["verify:Festival pages gate"]}
+  {"id": "offers-last-night-utc", "commit": "this change", "what": "the festival pages gate called a US festival ended at UTC midnight, while its last night was still running, and failed every pull request", "guards": ["verify:Festival pages gate"]},
+  {"id": "tap-size-links", "commit": "this change", "what": "the setlist, ticket and mixtape links on artist pages, and the map's search box, took a 14 to 26px finger target", "guards": ["test:test-past-breakages"]},
+  {"id": "faint-small-gray", "commit": "this change", "what": "the small gray text read at 4.4:1 on wells in Light, under the 4.5:1 it needs", "guards": ["test:test-design-guide"]}
  ]
 }
