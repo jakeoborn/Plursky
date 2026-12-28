@@ -202,6 +202,9 @@ try {
     posted=null; const s1=await page.evaluate(([state,library])=>createAppleMusicPlaylist(state,{source:'taste',picks:[],library}),[state,library]);
     check(`taste: ${from} is enough to start`,s1.ok&&s1.mix.newActs===1&&posted.relationships.tracks.data.map(t=>t.id).sort().join(',')==='a1,l0',JSON.stringify(s1.userMessage||s1.mix?.acts.map(a=>a.name)));
   }
+  const own=await page.evaluate(([held,seen])=>{const was=[window.nameLookupHeld,window.getAllAttended];window.nameLookupHeld=n=>n==='Lorde';window.getAllAttended=()=>({1:[seen,held]});
+    const o=_tasteOwnSets({saved:[held]});[window.nameLookupHeld,window.getAllAttended]=was;return {saved:o.saved.length,saw:o.saw.map(a=>a.name).join()};},setup.saved);
+  check('taste: a set they saw counts, an unlinked act never does',own.saved===0&&own.saw==='ALPHA',JSON.stringify(own));
   const none=await page.evaluate(()=>createAppleMusicPlaylist({saved:[]},{source:'taste',picks:[],library:[]}));
   check('taste: no favorite yet says what to do',none.reason==='no_taste'&&/Tap a few acts/.test(none.userMessage),none.userMessage);
   await page.evaluate(()=>{document.getElementById('am-taste').remove();localStorage.removeItem('plursky_taste_picks_v1');});

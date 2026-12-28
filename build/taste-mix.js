@@ -415,6 +415,13 @@ function rememberTasteMix(mix) {
     localStorage.setItem(TASTE_LAST_KEY, JSON.stringify(all));
   } catch {}
 }
+function _tasteOwnSets(state) {
+  var acts = ids => ids.map(id => ARTISTS.find(a => a.id === id)).filter(a => a && !nameLookupHeld(a.name));
+  return {
+    saved: acts(state.saved || []),
+    saw: acts(Object.values(getAllAttended()).flat())
+  };
+}
 async function tasteMixFor(state, opts) {
   var {
     picks = [],
@@ -422,9 +429,10 @@ async function tasteMixFor(state, opts) {
     catalog,
     onStep
   } = opts;
-  var byId = id => ARTISTS.find(a => a.id === id);
-  var saved = (state.saved || []).map(byId).filter(Boolean);
-  var saw = Object.values(getAllAttended()).flat().map(byId).filter(Boolean);
+  var {
+    saved,
+    saw
+  } = _tasteOwnSets(state);
   var lib = library || (await fetchAppleMusicArtists()) || [];
   var here = matchLineupArtists(lib),
     rest = lib.filter(x => x.name);
@@ -511,7 +519,8 @@ function TasteMix({
     "aria-label": on ? `Remove ${p.name} from your favorites` : `Add ${p.name} to your favorites`
   }, React.createElement("span", null, p.name, on ? " ×" : ""));
   var fresh = (mix?.acts || []).filter(a => a.isNew);
-  var known = picks.length || (state.saved || []).some(id => ARTISTS.find(a => a.id === id)) || library?.length;
+  var own = _tasteOwnSets(state);
+  var known = picks.length || own.saved.length || own.saw.length || library?.length;
   return React.createElement("div", {
     "data-taste-mix": true
   }, React.createElement("div", {

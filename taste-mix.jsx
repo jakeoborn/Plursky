@@ -316,12 +316,17 @@ function rememberTasteMix(mix) {
   try { localStorage.setItem(TASTE_LAST_KEY, JSON.stringify(all)); } catch {}
 }
 
+// The sets that speak for the listener. An act we have not linked says nothing:
+// looking it up by name would find a stranger.
+function _tasteOwnSets(state) {
+  const acts = ids => ids.map(id => ARTISTS.find(a => a.id === id)).filter(a => a && !nameLookupHeld(a.name));
+  return { saved: acts(state.saved || []), saw: acts(Object.values(getAllAttended()).flat()) };
+}
+
 /** @param {any} state @param {any} opts */
 async function tasteMixFor(state, opts) {
   const { picks = [], library = null, catalog, onStep } = opts;
-  const byId = id => ARTISTS.find(a => a.id === id);
-  const saved = (state.saved || []).map(byId).filter(Boolean);
-  const saw = Object.values(getAllAttended()).flat().map(byId).filter(Boolean);
+  const { saved, saw } = _tasteOwnSets(state);
   const lib = library || (await fetchAppleMusicArtists()) || [];
   // A library can hold a thousand names. The ones playing here say most; the
   // rest are sampled evenly, since Apple lists them by the alphabet.
@@ -377,7 +382,8 @@ function TasteMix({ state, setState, library = null, suggestions = [] }) {
       aria-label={on ? `Remove ${p.name} from your favorites` : `Add ${p.name} to your favorites`}><span>{p.name}{on ? " ×" : ""}</span></button>
   );
   const fresh = (mix?.acts || []).filter(a => a.isNew);
-  const known = picks.length || (state.saved || []).some(id => ARTISTS.find(a => a.id === id)) || library?.length;
+  const own = _tasteOwnSets(state);
+  const known = picks.length || own.saved.length || own.saw.length || library?.length;
   return (
     <div data-taste-mix>
       <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 10 }}>New acts for your taste</div>
