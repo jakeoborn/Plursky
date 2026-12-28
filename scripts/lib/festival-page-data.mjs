@@ -253,6 +253,16 @@ export function hoursLine(h) {
 // runs every printed day. Read literally, the second day fell through to
 // "This weekend" while the festival was on.
 const _DAY_MS = 86400000;
+// The date a festival is on, at its own venue: until 6 AM there it is still the
+// night before. The UTC date called a US festival past at 4 PM on its last
+// afternoon, and took its ticket links down with the music still to come. A
+// festival with no time zone in its data yet reads as US West Coast, the last to
+// finish: a page a few hours slow is better than one that ends a night early.
+const NIGHT_ENDS_MS = 6 * 3600000;
+export function festivalToday(cfg, nowMs = Date.now()) {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: cfg?.tz || 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit' })
+    .format(new Date(nowMs - NIGHT_ENDS_MS));
+}
 export function pageStatus(dates, eventDays, today, dayBuckets) {
   if (today > dates.end) return 'past';
   let days = eventDays.filter(d => d >= dates.start && d <= dates.end).sort();

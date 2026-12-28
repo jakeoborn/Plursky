@@ -9,10 +9,11 @@
 //     Oct 5-8; Summerfest between its three runs).
 // The event days are computed here, independently of the generator, from
 // dayDates and the weekend shifts.
+import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
-import { pageStatus } from './lib/festival-page-data.mjs';
+import { pageStatus, festivalToday } from './lib/festival-page-data.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { REG, eventDates, weekendShifts } = loadRegistry(ROOT);
@@ -118,6 +119,23 @@ const spanOnly = (d, days, today) => (today > d.end ? 'past' : today >= d.start 
 const mLiteral = run(literal), mSpan = run(spanOnly);
 check(mLiteral.length > 0 && mLiteral.every(w => /iii-points|dreamstate|countdown/.test(w)), `mutation: without the single-bucket rule, second days read wrong (${mLiteral.length}: ${mLiteral[0] || 'none'})`);
 check(mSpan.some(w => /acl-2026 on 2026-10-0[5-8]/.test(w)), `mutation: live across the printed range puts ACL's gap week live (${mSpan.length}: ${mSpan.find(w => /acl/.test(w)) || 'none'})`);
+
+// The date is the venue's, and a night lasts until 6 AM there. Jackpot (Las
+// Vegas) runs Dec 26-27; its last sets end at 1 AM on Dec 28.
+{
+  const cfg = liveCfg('jackpot-2026'), at = (iso, day = festivalToday) => statusAt(pageStatus, cfg, day(cfg, Date.parse(iso)));
+  const NIGHT = [['2026-12-26T20:00:00Z', 'live'], ['2026-12-28T02:40:00Z', 'live'], ['2026-12-28T08:59:00Z', 'live'], ['2026-12-28T13:59:00Z', 'live'], ['2026-12-28T14:01:00Z', 'past']];
+  for (const [iso, want] of NIGHT) check(at(iso) === want, `jackpot-2026 at ${iso}: ${at(iso)}, want ${want}`);
+  const utc = (_, ms) => new Date(ms).toISOString().slice(0, 10);
+  check(at('2026-12-28T02:40:00Z', utc) === 'past', 'mutation: the UTC date ends the last night early');
+  check(festivalToday({ tz: 'Asia/Bangkok' }, Date.parse('2026-12-17T23:30:00Z')) === '2026-12-18', 'an Asian festival day starts on its own morning');
+  check(festivalToday({}, Date.parse('2026-12-28T09:00:00Z')) === '2026-12-27', 'no time zone yet: the night still counts');
+}
+// The generator must ask for that date, never its own UTC one.
+{
+  const gen = readFileSync(join(ROOT, 'scripts/gen-festival-pages.mjs'), 'utf8');
+  check(!/statusOf\([^)]*TODAY/.test(gen) && /today = festivalToday\(cfg, NOW_MS\)/.test(gen), 'gen-festival-pages reads the status on the festival\'s own date');
+}
 
 console.log(`  ${failed ? '✗' : '✓'}  page status: ${checks - failed}/${checks} checks (${total} pinned dates, ${single.length} single-bucket, 2 mutations)`);
 process.exit(failed ? 1 : 0);

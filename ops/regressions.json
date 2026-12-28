@@ -293,6 +293,7 @@
   {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]},
   {"id": "watch-picture-bills", "commit": "this change", "what": "the festival watch could not see a new lineup or set-times poster on festivals that publish the bill as a picture", "guards": ["verify:Festival watch gate"]},
   {"id": "offers-last-night-utc", "commit": "this change", "what": "the festival pages gate called a US festival ended at UTC midnight, while its last night was still running, and failed every pull request", "guards": ["verify:Festival pages gate"]},
-  {"id": "ef-programme-as-acts", "commit": "this change", "what": "Electric Forest 2023 to 2025 listed yoga classes, talks and workshops as artists with sets", "guards": ["verify:Historical-editions gate"]}
+  {"id": "ef-programme-as-acts", "commit": "this change", "what": "Electric Forest 2023 to 2025 listed yoga classes, talks and workshops as artists with sets", "guards": ["verify:Historical-editions gate"]},
+  {"id": "festival-page-utc-today", "commit": "this change", "what": "a page rebuilt during a US festival's last night used the UTC date, said the festival was past and took its ticket links down", "guards": ["verify:Page status"]}
  ]
 }

@@ -21,7 +21,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadRegistry } from './lib/load-registry.mjs';
 import { fp, festivalFingerprint } from './lib/sitemap-fingerprint.mjs';
-import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, lastYearsMap, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
+import { plateFor, pastYearsFor, pageIndexable, amenitySummary, isPlaceholderStage, hoursLine, editionHours, pageStatus, festivalToday, lastYearsMap, stageProgrammingFor, festivalStory, festivalFacts, officialScheduleLink, offerIsCurrent, offerPriceText } from './lib/festival-page-data.mjs';
 import { loadEmbedData, selectEmbeds, embedsSection, embedWindowStart } from './lib/official-embeds.mjs';
 import { artistPageKeys, performersByAct } from './lib/artist-pages.mjs';
 import { festivalIcs } from './lib/festival-ics.mjs';
@@ -199,7 +199,7 @@ function eventDaySet(cfg) {
   }
   return out;
 }
-function statusOf(cfg, today) {
+function statusOf(cfg, today = festivalToday(cfg, NOW_MS)) {
   const dates = eventDates(cfg);
   if (!dates) return null;
   return pageStatus(dates, [...eventDaySet(cfg)], today, Object.keys(cfg.dayDates || {}).length);
@@ -1249,7 +1249,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   const names = [...new Set(artists.map(a => a.name).filter(Boolean))].sort((a, b) => a.localeCompare(b));
   const dates = eventDates(cfg);
   const { venue, addr } = place(cfg, entry.region);
-  const status = statusOverride !== undefined ? statusOverride : statusOf(cfg, TODAY);
+  const status = statusOverride !== undefined ? statusOverride : statusOf(cfg);
   const isPast = status === 'past';
   const where = cfg.location || '';
   const hasTimes = scheduleActs(DS[id]?.artists).some(a => a.start && a.start !== '');
@@ -1333,7 +1333,7 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
   // sources list below, so the markup matches the page.
   const facts = isPast ? null : festivalFacts(id);
   const ticketsUrl = isPast ? null : httpsOr((cfg.officialEvent && cfg.officialEvent.tickets) || (facts && facts.tickets));
-  const offer = ticketsUrl && facts?.offer && (offerOverride !== undefined ? offerOverride : offerIsCurrent(facts.offer, TODAY)) ? facts.offer : null;
+  const offer = ticketsUrl && facts?.offer && (offerOverride !== undefined ? offerOverride : offerIsCurrent(facts.offer, festivalToday(cfg, NOW_MS))) ? facts.offer : null;
 
   const ld = {
     '@context': 'https://schema.org',
@@ -1954,8 +1954,8 @@ const pageClimbers = (entry, status) => climbersFor(CLIMBERS, entry.config.id, p
 const pageWithGuide = (entry, status, lastmod, offer) =>
   withGuide(withClimbing(stub(entry, status, lastmod, offer), entry.config.id, pageClimbers(entry, status)), entry.config.id, entry.config.name, pageGuide(entry, status));
 const festivalFp = (entry) => {
-  const base = festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY, NOW_MS });
-  const g = pageGuide(entry, statusOf(entry.config, TODAY)), up = pageClimbers(entry, statusOf(entry.config, TODAY));
+  const base = festivalFingerprint(entry, { DS, scheduleActs, eventDates, TODAY: festivalToday(entry.config, NOW_MS), NOW_MS });
+  const g = pageGuide(entry, statusOf(entry.config)), up = pageClimbers(entry, statusOf(entry.config));
   const own = g ? fp([base, g]) : base;
   return up.length ? fp([own, up]) : own;
 };
@@ -2004,7 +2004,7 @@ for (const entry of REG) {
   // The alternates are the same page under every other status chip — see the
   // two-modes note above: the chip moves with the calendar, not with a commit.
   // Ignored by --check-strict.
-  const status = statusOf(entry.config, TODAY);
+  const status = statusOf(entry.config);
   // A ticket price also leaves the page with the calendar (OFFER_DAYS after it
   // was read), so the PR check accepts the page with or without it too.
   const offerStates = festivalFacts(id)?.offer ? [true, false] : [undefined];
