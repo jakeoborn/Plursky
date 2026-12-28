@@ -271,7 +271,7 @@ async function fetchAppleMusicArtists() {
           artists.push({ name });
         }
       });
-      if (!json.next || items.length < 100) break;
+      if (!json.next || items.length < 100) { if (!_amStale(epoch)) _amLibrarySeen = { epoch, names: new Set(artists.map(a => _amNorm(a.name))) }; break; }
       offset += 100;
     }
     return artists;
@@ -285,6 +285,20 @@ async function fetchAppleMusicArtists() {
 // { artists: [{ name, id }], known: [name], ours: [name] }, or null when Apple
 // won't say; a mix then goes by everything else.
 let _amPlaysAsked = null;
+// Acts a playlist of ours brought to a library that did not hold them. Only
+// these may be taken out of it again: sitting in our playlist does not prove
+// the listener didn't have them before.
+let _amLibrarySeen = null; // { epoch, names }: the whole library, when it was read
+const AM_INTRODUCED_KEY = "plursky_am_introduced_v1";
+function _amIntroduced() {
+  try { const l = JSON.parse(localStorage.getItem(AM_INTRODUCED_KEY) || "[]"); return new Set(Array.isArray(l) ? l : []); } catch { return new Set(); }
+}
+function _amRememberIntroduced(names) {
+  if (_amLibrarySeen?.epoch !== _amEpoch) return;
+  const all = _amIntroduced();
+  for (const n of names.map(_amNorm)) if (n && !_amLibrarySeen.names.has(n)) all.add(n);
+  try { localStorage.setItem(AM_INTRODUCED_KEY, JSON.stringify([...all].slice(-400))); } catch {}
+}
 function fetchAppleMusicPlays() {
   const ut = localStorage.getItem("am_user_token");
   if (!ut) return Promise.resolve(null);
@@ -301,6 +315,8 @@ async function _amReadPlays() {
   const ut = localStorage.getItem("am_user_token");
   if (!ut || !APPLE_DEV_TOKEN || _amStale(epoch)) return null;
   const get = async path => {
+    // After a disconnect the sign-in we hold is not ours to use: ask nothing more.
+    if (_amStale(epoch)) return null;
     const r = await fetch(`https://api.music.apple.com/v1/${path}`, { headers: { Authorization: `Bearer ${_amDevToken()}`, "Music-User-Token": ut } });
     return r.ok && !_amStale(epoch) ? (await r.json()).data || [] : null;
   };
@@ -725,6 +741,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const url = id ? `https://music.apple.com/library/playlist/${id}` : null;
   _amPlaysAsked = null; // the new playlist is one of ours: read again next time
   if (mix) rememberTasteMix(mix);
+  _amRememberIntroduced(mix ? mix.acts.filter(a => a.isNew).map(a => a.name) : source === "lineup" ? sorted.flatMap(a => _amActs(a.name)) : []);
   return { ok: true, service: "apple", mix, added: tracks.length, missed, unchecked, skipped, songsMatched, id, url, name };
 }
 

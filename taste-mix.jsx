@@ -388,7 +388,7 @@ async function tasteSimilar(p) {
 // A library without the acts that only a playlist of ours put there: they were
 // our idea, not the listener's taste.
 function _tasteLibrary(library, plays) {
-  const ours = new Set((plays?.ours || []).map(_amNorm));
+  const brought = _amIntroduced(), ours = new Set((plays?.ours || []).map(_amNorm).filter(n => brought.has(n)));
   return ours.size ? library.filter(a => !ours.has(_amNorm(a.name))) : library;
 }
 

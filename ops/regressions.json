@@ -295,6 +295,8 @@
   {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]},
   {"id": "watch-picture-bills", "commit": "this change", "what": "the festival watch could not see a new lineup or set-times poster on festivals that publish the bill as a picture", "guards": ["verify:Festival watch gate"]},
   {"id": "taste-mix-own-sets", "commit": "9857b5b0ce", "what": "the taste playlist button stayed hidden for someone with only seen sets, and acts whose link is held back counted as taste", "guards": ["test:test-apple-music-playlist"]},
+  {"id": "taste-plays-disconnect", "commit": "58fb05e18b", "what": "Apple Music reads kept going for a moment after Disconnect", "guards": ["test:test-apple-music-playlist"]},
+  {"id": "taste-library-had-them", "commit": "58fb05e18b", "what": "an artist already in the library was suggested as new after a Plursky playlist held them", "guards": ["test:test-apple-music-playlist"]},
   {"id": "offers-last-night-utc", "commit": "this change", "what": "the festival pages gate called a US festival ended at UTC midnight, while its last night was still running, and failed every pull request", "guards": ["verify:Festival pages gate"]},
   {"id": "spotify-faces-in-lists", "commit": "this change", "what": "lists showed Spotify's artist photos without its logo or a link to the artist, and overlapped them for B2B sets", "guards": ["verify:Spotify image gate"]},
   {"id": "library-match-part-names", "commit": "this change", "what": "library matching took part of a name for the whole, so liking \"Ye\" matched Yellow Claw", "guards": ["verify:Spotify playlist gate"]},
