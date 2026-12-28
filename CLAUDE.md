@@ -24,7 +24,8 @@ A green `[build] dist/ ready` means files were copied, nothing more.
   served + headless Chrome), AND
 - a headless mount probe: load the full `index.html` script chain and assert
   `#root` has children (`root_children=1`) + key fns are `typeof function`.
-- For UI changes, render to a screenshot and actually look.
+- For UI changes, follow [DESIGN.md](DESIGN.md) (read it before adding or restyling a
+  screen), then render to a screenshot and actually look.
 
 ## 3. Web and iOS are separate trains
 Native bundles `dist/` locally (no `server.url`). Web/JS fixes reach

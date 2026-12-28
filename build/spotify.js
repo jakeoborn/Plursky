@@ -359,14 +359,15 @@ function SpotifyScreen({
       background: "var(--spotify)",
       color: "var(--on-spotify)",
       border: "none",
-      borderRadius: 999,
+      borderRadius: "var(--rad-sm)",
       padding: "10px 18px",
       minHeight: 44,
       cursor: "pointer",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 12,
-      letterSpacing: 0.6,
-      fontWeight: 600
+      fontFamily: "var(--f-ui)",
+      fontSize: 13,
+      lineHeight: 1.2,
+      letterSpacing: "0.02em",
+      fontWeight: 650
     }
   }, "Connect Spotify"), React.createElement("div", {
     style: {
@@ -13096,17 +13097,18 @@ function SpotifyPlaylistButton({
       background: status === "err" ? "rgba(var(--alert-rgb),0.16)" : "transparent",
       color: "var(--ink)",
       border: `1px solid ${status === "err" ? "var(--alert)" : "var(--spotify)"}`,
-      borderRadius: status === "err" || status === "done" ? 14 : 999,
+      borderRadius: "var(--rad-sm)",
       padding: "10px 16px",
       minHeight: 44,
       maxWidth: "100%",
       textAlign: "left",
       overflowWrap: "anywhere",
       cursor: status === "working" ? "wait" : "pointer",
-      fontFamily: "Geist Mono, monospace",
-      fontSize: 10,
-      letterSpacing: 1.2,
-      fontWeight: 600
+      fontFamily: "var(--f-ui)",
+      fontSize: 13,
+      lineHeight: 1.2,
+      letterSpacing: "0.02em",
+      fontWeight: 650
     }
   }, label);
 }

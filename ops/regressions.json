@@ -282,6 +282,8 @@
   {"id": "live-card-ink", "commit": "this change", "what": "words on the Go live card were nearly invisible", "guards": ["test:test-past-breakages"]},
   {"id": "escape-top", "commit": "this change", "what": "Escape did nothing on the Plursky+, offline map, schedule update, import review and check-in sheets", "guards": ["test:test-past-breakages"]},
   {"id": "share-twice", "commit": "this change", "what": "closing the iPhone share sheet on a crew picture, recap video, calendar or data export opened a second one", "guards": ["test:test-past-breakages"]},
+  {"id": "tap-size-links", "commit": "this change", "what": "the setlist, ticket and mixtape links on artist pages, and the map's search box, took a 14 to 26px finger target", "guards": ["test:test-past-breakages"]},
+  {"id": "faint-small-gray", "commit": "this change", "what": "the small gray text read at 4.4:1 on wells in Light, under the 4.5:1 it needs", "guards": ["test:test-design-guide"]},
   {"id": "crew-ink", "commit": "this change", "what": "Leave and the totem note on the crew card were nearly invisible, and its buttons were small", "guards": ["test:test-crew-membership"]},
   {"id": "crew-banner", "commit": "this change", "what": "the crew banner covered the map's locate button, and a crewmate's chat said their stage was unknown", "guards": ["test:test-crew-membership"]},
   {"id": "spotify-wrapped", "commit": "this change", "what": "the recap story used Spotify's trademark, Wrapped, as its own name", "guards": ["test:test-spotify-policy"]},

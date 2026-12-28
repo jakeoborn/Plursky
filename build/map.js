@@ -3625,6 +3625,7 @@ function MapScreen({
       style: {
         flex: 1,
         minWidth: 0,
+        minHeight: 44,
         background: "transparent",
         border: "none",
         outline: "none",
@@ -7807,6 +7808,7 @@ function RealMap({
       key: k,
       "aria-pressed": on,
       onClick: () => pickStyle(k),
+      className: "hit",
       style: {
         background: on ? "var(--acc)" : "transparent",
         color: on ? "var(--on-acc)" : "var(--ink)",

@@ -2093,7 +2093,7 @@ function FriendsCard({ state, setState }) {
                 : (myName ? "You · tap Go live to share" : "Add a name, then go live to share")}
             </div>
           </div>
-          <button onClick={handleToggle} className="duo-btn" style={{
+          <button onClick={handleToggle} className="duo-btn hit" style={{
             background: sharing ? "var(--s3)" : "var(--acc)",
             color: sharing ? "var(--ink)" : "var(--on-acc)",
             minHeight: 40, padding: "0 14px", fontSize: 14, flexShrink: 0,

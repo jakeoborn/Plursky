@@ -242,9 +242,9 @@ function SpotifyScreen({ state, setState }) {
             Plursky checks this lineup against your top artists, Liked Songs and the artists you follow. It can also save your sets as a private playlist.
           </div>
           <button onClick={() => startSpotifyAuth()} style={{
-            background: "var(--spotify)", color: "var(--on-spotify)", border: "none", borderRadius: 999,
+            background: "var(--spotify)", color: "var(--on-spotify)", border: "none", borderRadius: "var(--rad-sm)",
             padding: "10px 18px", minHeight: 44, cursor: "pointer",
-            fontFamily: "Geist Mono, monospace", fontSize: 12, letterSpacing: 0.6, fontWeight: 600,
+            fontFamily: "var(--f-ui)", fontSize: 13, lineHeight: 1.2, letterSpacing: "0.02em", fontWeight: 650,
           }}>Connect Spotify</button>
           <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginTop: 10 }}>
             What we read stays on this device. Disconnect any time to delete it. <a href="./privacy.html" style={{ color: "inherit" }}>Privacy</a>
@@ -8768,9 +8768,9 @@ function SpotifyPlaylistButton({ state }) {
     <button onClick={onClick} disabled={status === "working"} data-spotify-playlist={status} aria-live="polite" style={{
       background: status === "err" ? "rgba(var(--alert-rgb),0.16)" : "transparent", color: "var(--ink)",
       border: `1px solid ${status === "err" ? "var(--alert)" : "var(--spotify)"}`,
-      borderRadius: status === "err" || status === "done" ? 14 : 999, padding: "10px 16px", minHeight: 44,
+      borderRadius: "var(--rad-sm)", padding: "10px 16px", minHeight: 44,
       maxWidth: "100%", textAlign: "left", overflowWrap: "anywhere", cursor: status === "working" ? "wait" : "pointer",
-      fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 600,
+      fontFamily: "var(--f-ui)", fontSize: 13, lineHeight: 1.2, letterSpacing: "0.02em", fontWeight: 650,
     }}>{label}</button>
   );
 }

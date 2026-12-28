@@ -91,6 +91,7 @@ try {
     Object.assign(b, { name: 'BRAVO', tier: 1, day: 1, start: '23:00', end: '23:59' });
     Object.assign(c, { name: 'NOMATCH', tier: 1, day: 2, start: '20:00', end: '21:00' });
     Object.assign(d, { name: 'STRANGER', tier: 1, day: 2, start: '22:00', end: '23:00', unlinked: true });
+    window._DATA_SETS = { ...window._DATA_SETS };   // nameLookupHeld keeps its list per data set; the page may have asked before the renames
     localStorage.setItem('spotify_token', 't');
     localStorage.setItem('spotify_expires', String(Date.now() + 3600000));
     localStorage.setItem('spotify_auth_scopes', 'user-top-read playlist-modify-private');
