@@ -11,8 +11,9 @@ var TASTE_WEIGHT = {
   saw: 0.8,
   library: 0.4
 };
+var TASTE_PICKS_KEPT = 24;
 var TASTE_CAP = {
-  pick: 8,
+  pick: 12,
   saved: 10,
   saw: 6,
   library: 10
@@ -200,6 +201,7 @@ async function tasteMixPlan(ask) {
     seeds,
     lineup,
     knownNames = [],
+    bigNames = [],
     last = {},
     catalog
   } = ask;
@@ -302,11 +304,13 @@ async function tasteMixPlan(ask) {
   var pool = [...found.values()].filter(f => f.links.length && !twice.has(f.key));
   await load(pool.map(f => f.id).filter(id => !near.has(id)), "similar-artists");
   var best20 = new Map([...walks].map(([seed, w]) => [seed, [...w.values()].map(r => r.score).sort((a, b) => b - a).slice(0, 20).reduce((t, x) => t + x, 0) || 1]));
+  var big = new Set(bigNames.map(_amNorm));
   for (var _f of pool) {
     var _loop6 = async function (l) {
       var w = walks.get(l.seed);
       var back = (near.get(_f.id) || []).reduce((t, x) => t + (x.id === l.seed.id ? 1 : w.get(x.id)?.score || 0), 0) / best20.get(l.seed);
       l.share *= TASTE_BACK + Math.min(1, back);
+      if (big.has(_f.key)) l.share *= l.steps === 1 ? 0.6 : 0.2;
     };
     for (var l of _f.links) {
       await _loop6(l);
@@ -381,7 +385,7 @@ function tasteReason(f) {
   var direct = links.filter(l => l.steps === 1).slice(0, 2).map(l => l.seed.name);
   if (direct.length) return `Similar to ${direct.join(" and ")}`;
   var l = links[0];
-  return l.via && l.steps === 2 ? `Close to ${l.seed.name}, by way of ${l.via}` : `In the same circle as ${l.seed.name}`;
+  return l.via && l.steps === 2 ? `Close to ${l.seed.name}, by way of ${l.via.replace(/ \([A-Z]{2}\)$/, "")}` : `In the same circle as ${l.seed.name}`;
 }
 var TASTE_PICKS_KEY = "plursky_taste_picks_v1";
 var TASTE_LAST_KEY = "plursky_taste_last_v1";
@@ -426,6 +430,7 @@ async function tasteMixFor(state, opts) {
   var {
     picks = [],
     library = null,
+    bigNames = [],
     catalog,
     onStep
   } = opts;
@@ -438,7 +443,7 @@ async function tasteMixFor(state, opts) {
     rest = lib.filter(x => x.name);
   var some = rest.filter((_, i) => i % Math.max(1, Math.floor(rest.length / 8)) === 0);
   var seeds = tasteSeeds({
-    pick: picks,
+    pick: [...picks].reverse(),
     saved,
     saw,
     library: [...here, ...some]
@@ -454,8 +459,9 @@ async function tasteMixFor(state, opts) {
     seeds,
     catalog,
     onStep,
+    bigNames,
     lineup: ARTISTS,
-    knownNames: [...lib, ...saved, ...saw].flatMap(a => _amActs(a.name)),
+    knownNames: [...picks, ...lib, ...saved, ...saw].flatMap(a => _amActs(a.name)),
     last: _readTasteLast()[window.FESTIVAL_CONFIG?.id] || {}
   });
 }
@@ -477,7 +483,7 @@ function TasteMix({
   var [all, setAll] = React.useState(false);
   var has = name => picks.some(p => _amNorm(p.name) === _amNorm(name));
   var toggle = p => {
-    var next = has(p.name) ? picks.filter(x => _amNorm(x.name) !== _amNorm(p.name)) : [...picks, p].slice(-TASTE_CAP.pick);
+    var next = has(p.name) ? picks.filter(x => _amNorm(x.name) !== _amNorm(p.name)) : [...picks, p].slice(-TASTE_PICKS_KEPT);
     setPicks(next);
     writeTastePicks(next);
   };
@@ -617,11 +623,11 @@ function TasteMix({
       marginTop: 14
     }
   }, known ? React.createElement(AppleMusicPlaylistButton, {
-    key: picks.map(p => p.name).join("|"),
     state: state,
     taste: {
       picks,
-      library
+      library,
+      bigNames: suggestions.slice(0, 8).map(a => a.name)
     },
     onMix: m => {
       setMix(m);
@@ -642,22 +648,29 @@ function TasteMix({
     style: {
       marginBottom: 4
     }
-  }, "NEW TO YOU, AND WHY"), (all ? fresh : fresh.slice(0, 5)).map(a => React.createElement("button", {
+  }, "NEW TO YOU, AND WHY"), (all ? fresh : fresh.slice(0, 5)).map(a => React.createElement("div", {
     key: a.key,
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 8,
+      borderBottom: "1px solid var(--line)"
+    }
+  }, React.createElement("button", {
     onClick: () => setState(s => ({
       ...s,
       artist: a.act.id
     })),
     style: {
       display: "flex",
-      width: "100%",
+      flex: 1,
+      minWidth: 0,
       minHeight: 56,
       alignItems: "center",
       gap: 12,
       padding: "6px 0",
       background: "none",
       border: 0,
-      borderBottom: "1px solid var(--line)",
       color: "var(--ink)",
       font: "inherit",
       textAlign: "left",
@@ -683,7 +696,15 @@ function TasteMix({
       color: "var(--muted)",
       lineHeight: 1.35
     }
-  }, a.reason)))), fresh.length > 5 && !all && React.createElement("button", {
+  }, a.reason))), React.createElement("button", {
+    className: "duo-chip",
+    "aria-pressed": has(a.name),
+    "aria-label": `I already love ${a.name}`,
+    onClick: () => toggle({
+      name: a.name,
+      id: a.id
+    })
+  }, React.createElement("span", null, has(a.name) ? "Favorite" : "Know them")))), fresh.length > 5 && !all && React.createElement("button", {
     className: "duo-chip",
     onClick: () => setAll(true)
   }, React.createElement("span", null, "Show all ", fresh.length))));

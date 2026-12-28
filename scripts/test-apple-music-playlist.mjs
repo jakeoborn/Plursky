@@ -196,6 +196,8 @@ try {
   const why=await taste.locator('[data-taste-why]').innerText();
   check('taste: the similar act is in the playlist and says why',/Lorde/.test(why)&&/Similar to ALPHA/.test(why)&&posted.relationships.tracks.data.map(t=>t.id).sort().join(',')==='a1,l0',why);
   check('taste: the playlist says whose taste it is',/Your Taste$/.test(posted.attributes.name)&&/^1 act new to you, for fans of ALPHA · /.test(posted.attributes.description),JSON.stringify(posted.attributes));
+  await taste.getByText('Know them').evaluate(b=>b.click());
+  check('taste: an act they already know becomes a favorite',await page.evaluate(()=>readTastePicks().map(p=>p.name).join())==='ALPHA,Lorde'&&await taste.getByText(/open/).count()>0);
   check('taste: another mix can be built',await taste.getByText('Build a different mix').count()===1);
   // A saved set or a library name is a favorite too, and its lineup id is not Apple's.
   for(const [from,state,library] of [['a saved set',{saved:[setup.saved[1]]},[]],['the Apple Music library',{saved:[]},[{name:'ALPHA'}]]]){
