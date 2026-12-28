@@ -175,7 +175,7 @@ function SpotifyScreen({ state, setState }) {
           {!amConnected && (
             <>
               <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 14 }}>
-                Scan your Apple Music library to find which artists you already know and love.
+                Plursky reads the artists in your library, the songs you played lately and the playlists you made, to match acts to your taste. It stays on this device.
               </div>
               {amError && (
                 <div style={{ fontSize: 13, color: "var(--alert)", marginBottom: 8 }}>{amError}</div>

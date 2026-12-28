@@ -263,6 +263,93 @@ async function fetchAppleMusicArtists() {
     return [];
   }
 }
+var _amPlaysAsked = null;
+function fetchAppleMusicPlays() {
+  var ut = localStorage.getItem("am_user_token");
+  if (!ut) return Promise.resolve(null);
+  if (_amPlaysAsked?.epoch !== _amEpoch || _amPlaysAsked.ut !== ut) {
+    var asked = {
+      epoch: _amEpoch,
+      ut,
+      got: _amReadPlays().catch(() => null)
+    };
+    _amPlaysAsked = asked;
+    asked.got.then(got => {
+      if (!got && _amPlaysAsked === asked) _amPlaysAsked = null;
+    });
+  }
+  return _amPlaysAsked.got;
+}
+async function _amReadPlays() {
+  var epoch = _amEpoch;
+  if (_amNative()) {
+    try {
+      await _amNativeTokens(false);
+    } catch {}
+  }
+  var ut = localStorage.getItem("am_user_token");
+  if (!ut || !APPLE_DEV_TOKEN || _amStale(epoch)) return null;
+  var get = async path => {
+    var r = await fetch(`https://api.music.apple.com/v1/${path}`, {
+      headers: {
+        Authorization: `Bearer ${_amDevToken()}`,
+        "Music-User-Token": ut
+      }
+    });
+    return r.ok && !_amStale(epoch) ? (await r.json()).data || [] : null;
+  };
+  var songId = s => s?.type === "songs" ? s.id : s?.attributes?.playParams?.catalogId;
+  var [lately, before, lists] = await Promise.all([get("me/recent/played/tracks?types=songs&limit=30"), get("me/recent/played/tracks?types=songs&limit=20&offset=30"), get("me/library/playlists?limit=100")]);
+  if (!lately && !lists) return null;
+  var text = p => `${p.attributes?.description?.standard || ""} ${p.attributes?.description?.short || ""}`;
+  var isOurs = p => /built with plursky/i.test(text(p));
+  var newest = (lists || []).filter(p => p.attributes?.canEdit).sort((a, b) => String(b.attributes.dateAdded || "").localeCompare(String(a.attributes.dateAdded || "")));
+  var read = [...newest.filter(p => !isOurs(p)).slice(0, 5), ...newest.filter(isOurs).slice(0, 3)];
+  var played = new Set([...(lately || []), ...(before || [])].map(songId).filter(Boolean)),
+    kept = new Set(),
+    built = new Set();
+  for (var p of read) for (var s of (await get(`me/library/playlists/${encodeURIComponent(p.id)}/tracks?limit=100`)) || []) {
+    var id = songId(s);
+    if (id) (isOurs(p) ? built : kept).add(id);
+  }
+  var ids = [...new Set([...played, ...[...kept].slice(0, 200), ...[...built].slice(0, 200)])];
+  var by = new Map(),
+    known = new Set(),
+    ours = new Set();
+  for (var i = 0; i < ids.length; i += 100) {
+    for (var song of (await get(`catalog/us/songs?ids=${ids.slice(i, i + 100).join(",")}&include=artists&fields[songs]=name,artists`)) || []) {
+      for (var a of song.relationships?.artists?.data || []) {
+        var name = a.attributes?.name;
+        if (!name) continue;
+        if (!played.has(song.id) && !kept.has(song.id)) {
+          ours.add(name);
+          continue;
+        }
+        known.add(name);
+        if (built.has(song.id) && !kept.has(song.id)) continue;
+        var e = by.get(a.id) || {
+          name,
+          id: a.id,
+          n: 0
+        };
+        e.n += (played.has(song.id) ? 2 : 0) + (kept.has(song.id) ? 1 : 0);
+        by.set(a.id, e);
+      }
+    }
+  }
+  if (_amStale(epoch)) return null;
+  return {
+    artists: [...by.values()].sort((a, b) => b.n - a.n).map(({
+      name,
+      id
+    }) => ({
+      name,
+      id
+    })),
+    known: [...known],
+    ours: [...ours].filter(n => !known.has(n))
+  };
+}
 function _appleMusicConfigured() {
   return !!APPLE_DEV_TOKEN;
 }
@@ -763,6 +850,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     id = _j.data?.[0]?.id || null;
   } catch {}
   var url = id ? `https://music.apple.com/library/playlist/${id}` : null;
+  _amPlaysAsked = null;
   if (mix) rememberTasteMix(mix);
   return {
     ok: true,
