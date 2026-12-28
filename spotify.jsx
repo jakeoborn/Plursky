@@ -8746,10 +8746,11 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     if (status === "working") return;
     // When done, clicking opens the playlist in Apple Music (user-initiated,
     // so popup-safe).
-    if (status === "done" && result?.url) { window.open(result.url, "_blank", "noopener"); return; }
+    if (status === "done" && result?.url) { openAppleMusicPlaylist(result.url); return; }
     window.plurskyHaptic?.("MEDIUM"); run();
   };
 
+  const libraryOnly = _amOpensLibraryOnly();
   // Brand tint and border, readable ink (the brand red as 10px text on its own
   // tint fell under AA in both modes).
   let label, bg = "rgba(var(--apple-music-rgb),0.14)", color = "var(--ink)", border = "1px solid var(--apple-music)";
@@ -8757,7 +8758,7 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     label = prog ? `Building · ${prog}` : "Building…";
   } else if (status === "done") {
     const sm = result?.songsMatched || 0;
-    const open = result?.url ? " — open ↗" : "";
+    const open = !result?.url ? "" : libraryOnly ? " — open your library ↗" : " — open ↗";
     const acts = n => `${n} act${n === 1 ? "" : "s"}`;
     const miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "")
       + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
@@ -8774,7 +8775,7 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
 
-  return (
+  return (<>
     <button onClick={onClick} disabled={status === "working"} style={{
       background: bg, color, border, borderRadius: status === "err" ? 14 : 999, padding: "10px 16px",
       maxWidth: "100%", textAlign: "left", overflowWrap: "anywhere",
@@ -8782,7 +8783,12 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
       fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
       transition: "all .2s",
     }}>{label}</button>
-  );
+    {status === "done" && libraryOnly && result?.name && (
+      <div data-playlist-where style={{ flexBasis: "100%", marginTop: 8, fontSize: 13, lineHeight: 1.45, color: "var(--muted)" }}>
+        It's called “{result.name}”. In Apple Music, tap Library, then Playlists.
+      </div>
+    )}
+  </>);
 }
 
 

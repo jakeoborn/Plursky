@@ -125,6 +125,20 @@ try {
   await page.evaluate(()=>{window.nameLookupHeld=window.__held;});
   check('saved: playlist url returned',r.url==='https://music.apple.com/library/playlist/p.TEST123',r.url);
 
+  // The Music app on an iPhone or iPad cannot open one library playlist ("Item Not
+  // Available"), so there the button opens the Library and names the playlist.
+  const devices={iphone:['Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) CriOS/143.0 Mobile/15E148',5],ipad:['Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Version/26.1 Safari/605.1.15',5],mac:['Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) Version/26.1 Safari/605.1.15',0],android:['Mozilla/5.0 (Linux; Android 16) Chrome/143.0 Mobile',5]};
+  const opened=async([ua,touch])=>{
+    await page.evaluate(([ua,touch])=>{for(const [k,v] of [['userAgent',ua],['maxTouchPoints',touch]])Object.defineProperty(navigator,k,{value:v,configurable:true});},[ua,touch]);
+    await page.evaluate(saved=>{localStorage.setItem('am_user_token','t');document.getElementById('am-probe')?.remove();const d=document.createElement('div');d.id='am-probe';document.body.append(d);ReactDOM.createRoot(d).render(React.createElement(AppleMusicPlaylistButton,{state:{saved}}));},setup.saved);
+    await page.locator('#am-probe button').evaluate(b=>b.click());
+    await page.waitForFunction(()=>/✓/.test(document.querySelector('#am-probe button')?.textContent||''),null,{timeout:20000});
+    return {text:await page.locator('#am-probe').innerText(),target:await page.evaluate(url=>_amOpenTarget(url),r.url),name:posted.attributes.name};
+  };
+  for(const d of ['iphone','ipad']){ const o=await opened(devices[d]); check(`${d}: opens the Library and says which playlist to look for`,o.target==='music://music.apple.com/library'&&/open your library/.test(o.text)&&o.text.includes(`“${o.name}”`),JSON.stringify(o)); }
+  for(const d of ['mac','android']){ const o=await opened(devices[d]); check(`${d}: opens the playlist itself`,o.target===r.url&&/open ↗/.test(o.text)&&!/Library/.test(o.text),JSON.stringify(o)); }
+  await page.evaluate(()=>{delete navigator.userAgent;delete navigator.maxTouchPoints;document.getElementById('am-probe').remove();});
+
   // 1b. What Apple's real catalog did on 2026-12-27: a B2B searched as one name
   // finds nothing, and a short name's songs are buried under other acts'.
   const named=async(n0,n1='NOMATCH')=>{ await page.evaluate(([x,y])=>{window.ARTISTS[0].name=x;window.ARTISTS[1].name=y;},[n0,n1]); asked=[]; const out=await run('ok'); return {out,ids:(posted?.relationships?.tracks?.data||[]).map(t=>t.id).join(',')}; };

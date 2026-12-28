@@ -438,6 +438,25 @@ function appleMusicFailureMessage(r) {
 // is read-only here (listening import and artist photos). Every outcome is
 // logged with the [plursky:applemusic] tag (Xcode console on device, devtools
 // on web).
+// The Music app on iPhone and iPad takes every music.apple.com link but cannot
+// open one library playlist: it reads the id as a catalog one and answers "Item
+// Not Available". Its Library is as deep as a link goes
+// (developer.apple.com/forums/thread/692903), so open that and name the playlist.
+// An iPad's browser calls itself a Mac; the touch screen gives it away.
+function _amOpensLibraryOnly() {
+  return _amNative() || /iPhone|iPad|iPod/.test(navigator.userAgent)
+    || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+}
+
+const _amOpenTarget = url => _amOpensLibraryOnly() ? "music://music.apple.com/library" : url;
+
+function openAppleMusicPlaylist(url) {
+  const target = _amOpenTarget(url);
+  // The app opens over this page; a new tab would stay behind, blank.
+  if (target !== url) window.location.href = target;
+  else window.open(url, "_blank", "noopener");
+}
+
 async function createAppleMusicPlaylist(state, opts = {}) {
   const r = await _createAppleMusicPlaylist(state, opts);
   if (!r.ok) r.userMessage = appleMusicFailureMessage(r);
@@ -597,6 +616,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const dateStr = new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" });
   // The track searches above await; a DISCONNECT during them stops the write.
   if (_amStale(epoch)) return disconnected;
+  const name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : source === "lineup" ? "Lineup" : "Plursky"}`;
   let res;
   try {
     res = await fetch("https://api.music.apple.com/v1/me/library/playlists", {
@@ -604,7 +624,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       headers: { ...userHeaders, "Content-Type": "application/json" },
       body: JSON.stringify({
         attributes: {
-          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — ${source === "lineup" ? "Lineup" : "Plursky"}`,
+          name,
           description: opts.soundtrack
             ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}`
             : `${setCount} · built with Plursky · ${dateStr}`,
@@ -629,9 +649,9 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   }
   let id = null;
   try { const j = await res.json(); id = j.data?.[0]?.id || null; } catch {}
-  // Library-playlist deep link — opens the Music app on iOS, web player otherwise.
+  // The web player opens this; iPhone and iPad cannot (openAppleMusicPlaylist).
   const url = id ? `https://music.apple.com/library/playlist/${id}` : null;
-  return { ok: true, service: "apple", added: tracks.length, missed, unchecked, skipped, songsMatched, id, url };
+  return { ok: true, service: "apple", added: tracks.length, missed, unchecked, skipped, songsMatched, id, url, name };
 }
 
 // ShazamKit bridge — iOS only, auto-detects via Capacitor
@@ -1271,6 +1291,6 @@ function matchLineupArtists(spotifyArtists) {
 // the split, so existing call sites are unaffected.
 Object.assign(window, {
   startSpotifyAuth, ensureSpotifyProfile, getSpotifyProfileSync,
-  connectAppleMusic, disconnectAppleMusic, createAppleMusicPlaylist, appleMusicFailureMessage, _amPickArtistSongs, _amPickArtist, _amActs, _amJointActs, _amPickMomentSong, _appleMusicConfigured, _ensureMusicKitConfigured, _amNative,
+  connectAppleMusic, disconnectAppleMusic, createAppleMusicPlaylist, openAppleMusicPlaylist, appleMusicFailureMessage, _amPickArtistSongs, _amPickArtist, _amActs, _amJointActs, _amPickMomentSong, _appleMusicConfigured, _ensureMusicKitConfigured, _amNative,
   _collectMomentSongs,
 });
