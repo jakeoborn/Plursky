@@ -254,7 +254,7 @@ export function recheckRemovals(ledger, dropped) {
 }
 // Templates and categories for up to 50 file titles per request, following
 // the API's continuation (one busy page can spill the 500-row limit).
-async function flagPages(titles) {
+export async function flagPages(titles) {
   const out = new Map();
   for (let i = 0; i < titles.length; i += 50) {
     let cont = {};
@@ -367,7 +367,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 // User-Agent gets 10 requests a minute. Every Wikimedia request goes through
 // here, one at a time, at least GAP ms apart, honouring Retry-After.
 let GAP = 6500, nextAt = 0;
-async function wmFetch(url) {
+export async function wmFetch(url) {
   let last = '';
   for (let i = 0; i < 6; i++) {
     const wait = nextAt - Date.now();
@@ -386,7 +386,7 @@ async function wmFetch(url) {
   }
   throw new Error('request failed (' + last + '): ' + url.slice(0, 120));
 }
-async function api(base, params) {
+export async function api(base, params) {
   let url = base + '?' + new URLSearchParams({ format: 'json', maxlag: '20', ...params });
   // maxlag: the servers ask bots to pause while replication is behind. Reads
   // here use 20 s, since Wikidata's lag often sits near 10 s for long spells.
@@ -403,7 +403,7 @@ async function api(base, params) {
   throw new Error('maxlag persisted: ' + url.slice(0, 120));
 }
 const WD = 'https://www.wikidata.org/w/api.php';
-const COMMONS = 'https://commons.wikimedia.org/w/api.php';
+export const COMMONS = 'https://commons.wikimedia.org/w/api.php';
 
 const WDQS = 'https://query.wikidata.org/sparql';
 // Candidate items for many names at once: anything with a music database id
