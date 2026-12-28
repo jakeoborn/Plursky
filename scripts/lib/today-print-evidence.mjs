@@ -136,7 +136,7 @@ export const ledgerActs = (page) => page.evaluate(() => {
     if (!reachable(fid)) continue;
     for (const a of (set.artists || [])) {
       if (!a || !a.name) continue;
-      const parts = String(a.name).split(/\s+b2b\s+/i);
+      const parts = _b2bParts(a.name);   // the app's own split: "Wankdat (Crankdat B2B Wooli)" is one act
       parts.forEach((half, part) => { const row = led[key(half)]; if (row) out.push({ fid, id: a.id, billing: a.name, name: half.trim(), part, parts: parts.length, asset: row.asset }); });
     }
   }
