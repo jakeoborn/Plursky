@@ -32,7 +32,7 @@ function tasteSeeds(lists) {
           name,
           key,
           kind,
-          id: x.id || null,
+          id: kind === "pick" && x.id || null,
           weight: TASTE_WEIGHT[kind]
         });
       }

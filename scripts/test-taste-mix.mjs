@@ -92,6 +92,8 @@ check((await plan({ pick: ["Loud Name"] })).unclear.includes("Loud Name"), "a na
 lineup.pop();
 check((await plan({ pick: [{ name: "Loud Name", id: "dj" }] })).seeds[0].id === "dj", "a favorite chosen from the search keeps the artist that was tapped");
 
+check(ctx.tasteSeeds({ saved: [{ id: "edcmx27-fisher", name: "Fisher" }] })[0].id === null, "a saved set's own id is never sent to Apple as an artist's");
+
 // ── The order, and building again ──
 const ids = two.order.map(x => x.act.id);
 check(ids.every((x, i) => x !== ids[i + 1]), "an act never plays twice in a row");

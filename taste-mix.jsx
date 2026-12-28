@@ -40,7 +40,8 @@ function tasteSeeds(lists) {
         const key = _amNorm(name);
         if (!key || seen.has(key) || n >= TASTE_CAP[kind]) continue;
         seen.add(key); n++;
-        out.push({ name, key, kind, id: x.id || null, weight: TASTE_WEIGHT[kind] });
+        // Only a tapped favorite carries Apple Music's id; a saved set's is ours.
+        out.push({ name, key, kind, id: (kind === "pick" && x.id) || null, weight: TASTE_WEIGHT[kind] });
       }
     }
   }
