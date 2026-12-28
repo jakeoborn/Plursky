@@ -243,7 +243,10 @@
    "setTimes": [],
    "seen": {
     "https://lollaindia.com/": "0 known artists, 0 clock times, years none"
-   }
+   },
+   "everyImage": true,
+   "pinned": true,
+   "why": "its bill is a picture with a file name that says nothing"
   },
   "lollapalooza-argentina-2027": {
    "lineup": [
@@ -253,7 +256,10 @@
    "seen": {
     "https://www.lollapaloozaar.com/": "1 known artists, 0 clock times, years 2027×2",
     "https://www.lollapaloozaar.com/lineup": "0 known artists, 0 clock times, years 2027×1"
-   }
+   },
+   "everyImage": true,
+   "pinned": true,
+   "why": "its bill is a picture with a file name that says nothing"
   },
   "ultra-south-africa-2027": {
    "lineup": [
@@ -380,12 +386,15 @@
   },
   "veld-2027": {
    "lineup": [
-    "https://veld.frontgatetickets.com/"
+    "https://veld.frontgatetickets.com/",
+    "https://veldmusicfestival.com/"
    ],
    "setTimes": [],
    "seen": {
     "https://veld.frontgatetickets.com/": "9 known artists, 0 clock times, years 2025×2 2026×1 2027×4"
-   }
+   },
+   "pinned": true,
+   "why": "its bill is a picture, on the home page"
   },
   "ilesoniq-2027": {
    "lineup": [
@@ -472,13 +481,16 @@
   },
   "decadence-colorado-2026": {
    "lineup": [
-    "https://decadencenye.com/lineup/"
+    "https://decadencenye.com/lineup/",
+    "https://decadencenye.com/"
    ],
    "setTimes": [],
    "seen": {
     "https://decadencenye.com/": "1 known artists, 0 clock times, years 2026×2",
     "https://decadencenye.com/lineup/": "31 known artists, 0 clock times, years 2026×2"
-   }
+   },
+   "pinned": true,
+   "why": "posters go up on the home page first"
   },
   "countdown-nye-2026": {
    "lineup": [
@@ -492,13 +504,17 @@
   },
   "lights-all-night-2026": {
    "lineup": [
-    "https://lightsallnight.com/lineup"
+    "https://lightsallnight.com/lineup",
+    "https://lightsallnight.com/",
+    "https://lightsallnight.com/guide"
    ],
    "setTimes": [],
    "seen": {
     "https://lightsallnight.com/": "1 known artists, 0 clock times, years 2026×3",
     "https://lightsallnight.com/lineup": "3 known artists, 0 clock times, years 2026×1"
-   }
+   },
+   "pinned": true,
+   "why": "its bill is a picture; set times may come as one too, on any of these pages"
   },
   "decadence-arizona-2026": {
    "lineup": [
@@ -587,13 +603,16 @@
   },
   "lollapalooza-chile-2027": {
    "lineup": [
-    "https://lollapaloozacl.com/lineup/"
+    "https://lollapaloozacl.com/lineup/",
+    "https://lollapaloozacl.com/"
    ],
    "setTimes": [],
    "seen": {
     "https://lollapaloozacl.com/": "2 known artists, 0 clock times, years 2026×1 2027×3",
     "https://lollapaloozacl.com/lineup/": "1 known artists, 0 clock times, years 2026×1 2027×1"
-   }
+   },
+   "pinned": true,
+   "why": "its bill is a picture, on the home page"
   },
   "forbidden-kingdom-2027": {
    "lineup": [

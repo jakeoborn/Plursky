@@ -512,8 +512,25 @@ export function editionVerdict(ed, sig) {
 // a "before" to compare with (names would look added or dropped that never moved).
 export const READER = 2;
 
+// Lights All Night, VELD, Ubbi Dubbi and several Lollapaloozas print the whole bill as a picture,
+// so their pages hold no names to read. The picture's file name says what it is, and a new file is
+// news. `every` takes all pictures, for a site that names them nothing ("FEED.avif").
+const POSTER = /line[-_ ]?up|poster|cartaz|cartel|set[-_ ]?times?|schedule|timetable|horarios?/i;
+export function posterImages(html, every = false) {
+  const files = String(html).replace(/\\\//g, "/").match(/[^\s"'()<>\\,&?=]+\.(?:png|jpe?g|webp|avif)/gi) || [];
+  const out = new Set();
+  for (const f of files) {
+    let name = f.split("/").pop();
+    try { name = decodeURIComponent(name).split("/").pop(); } catch { /* not encoded */ }
+    // One picture in several sizes: WordPress "-768x1024", "-scaled"; Webflow "-p-1080".
+    name = name.replace(/(?:-\d{2,4}x\d{2,4}|-scaled|-p-\d{3,4})+(?=\.\w+$)/i, "");
+    if (every || POSTER.test(name)) out.add(name);
+  }
+  return [...out].sort().slice(0, 60);
+}
+
 // What one read of one page says.
-export function pageSignal(html, index, years) {
+export function pageSignal(html, index, years, everyImage = false) {
   const text = visibleText(html);
   const body = withoutPlayers(html), linked = linkedActs(body, index);
   const gone = new Set(), { hits, single, unclear: unsure } = readNames(withoutMenuLinks(body, index, linked, gone), index, linked);
@@ -530,6 +547,7 @@ export function pageSignal(html, index, years) {
     title: normWords(visibleText((/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html) || [])[1] || "")) || null,
     heads: pageHeads(html), soon: SOON.test(normWords(text)), epochDays,
     activeDay: (decode((/button-blocks--active"[^>]*>([^<]+)</.exec(html) || /href="[^"]*set-times\/day-1\/?"[^>]*>([^<]+)</.exec(html) || [])[1] || "").trim()) || null,
+    posters: posterImages(html, everyImage),
     words,
     textHash: createHash("sha1").update(normWords(text)).digest("hex").slice(0, 12),
   };
@@ -649,6 +667,12 @@ export function compareSignals(ed, url, prev, cur) {
     ev.push({ type: "set-times-published", url, firstSight: !prev, edition: verdict, times: cur.times, hits: cur.hits.length });
   if (ed.timed && prev && timetable && prev.times >= T.timesOn && prev.timesHash !== cur.timesHash)
     ev.push({ type: "set-times-changed", url, times: cur.times, before: prev.times });
+  // 4. A new lineup or set-times picture. A read saved before pictures were kept has nothing to compare.
+  // Nor has the first read in a browser, which shows pictures the plain page lacks.
+  if (prev?.posters && (prev.pictured || !cur.pictured)) {
+    const seen = new Set(prev.posters), added = (cur.posters || []).filter(f => !seen.has(f));
+    if (added.length) ev.push({ type: "poster-new", url, names: added });
+  }
   return ev;
 }
 

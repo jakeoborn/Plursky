@@ -112,6 +112,41 @@ const bundled = (ctx) => vm.runInContext("APPLE_DEV_TOKEN", ctx);
   console.log("  ✓ native connect: tokens stored, MusicKit JS skipped, native token on every call");
 }
 
+// ── 2b. Sync Library off: a refusal says so and keeps the sign-in ──────────
+{
+  const { ctx, store } = boot({ native: true, plugin: () => ({ ...authorized(), hasCloudLibraryEnabled: false }) });
+  const c = await ctx.connectAppleMusic();
+  check(c.ok && /Sync Library/.test(c.warning || ""), "connect warns that Sync Library is off");
+  const real = ctx.fetch;
+  ctx.fetch = async (u, o) => (o?.method === "POST" ? { ok: false, status: 403, json: async () => ({}) } : real(u, o));
+  const p = await ctx.createAppleMusicPlaylist({ saved: ["a1"] });
+  check(p.reason === "sync_off" && /Sync Library/.test(p.userMessage), `a refused playlist names Sync Library (got ${p.reason})`);
+  check(store.am_user_token === NATIVE_USER, "the working sign-in is kept");
+  ctx.fetch = async (u, o) => (String(u).includes("/me/library/artists") ? { ok: false, status: 403, json: async () => ({}) } : real(u, o));
+  const lib = await ctx.fetchAppleMusicArtists();
+  check(Array.isArray(lib) && store.am_user_token === NATIVE_USER, "the library read after connecting keeps it too");
+}
+
+// ── 2c. Web: a refused sign-in is forgotten by MusicKit JS too ─────────────
+// authorize() hands back MusicKit's own stored token, so clearing only ours
+// left "Tap to reconnect" failing forever with the same dead one.
+{
+  const { ctx, store } = boot({ native: false, hostname: "plursky.com", store: { am_user_token: "dead" } });
+  let cached = "dead";
+  const mk = { get musicUserToken() { return cached; }, authorize: async () => { cached = cached || "fresh"; }, unauthorize: async () => { cached = null; } };
+  ctx.MusicKit = { configure: async () => {}, getInstance: () => mk };
+  vm.runInContext("_mkReady = true", ctx);
+  const real = ctx.fetch;
+  ctx.fetch = async (u, o) => (String(u).includes("/me/") && o?.headers?.["Music-User-Token"] === "dead" ? { ok: false, status: 403, json: async () => ({}) } : real(u, o));
+  const first = await ctx.createAppleMusicPlaylist({ saved: ["a1"] });
+  check(first.reason === "reconnect", `the dead sign-in is refused (got ${first.reason})`);
+  await new Promise(r => setTimeout(r, 0));
+  const again = await ctx.createAppleMusicPlaylist({ saved: ["a1"] });
+  check(again.ok && store.am_user_token === "fresh", `tapping again signs in afresh and builds (got ${JSON.stringify(again)})`);
+  store.am_user_token = "dead";
+  check(await ctx.fetchAppleMusicArtists() === null && !("am_user_token" in store), "a library read refused with 403 ends the connection instead of showing 0 matches");
+}
+
 // ── 3. After a restart the builder recovers the native token silently ───────
 {
   // The store a real CONNECT leaves behind, carried into a fresh vm.
