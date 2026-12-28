@@ -27,7 +27,9 @@ const TASTE_TURNS = 0.6;
 // What an act is worth with no neighbor in common, against 1 more for all of them.
 const TASTE_BACK = 0.05;
 const TASTE_WEIGHT = { pick: 1, saved: 0.8, saw: 0.8, library: 0.4 };
-const TASTE_CAP = { pick: 8, saved: 10, saw: 6, library: 10 };
+// The newest favorites lead; older ones still count as known.
+const TASTE_PICKS_KEPT = 24;
+const TASTE_CAP = { pick: 12, saved: 10, saw: 6, library: 10 };
 
 // One list, one entry per artist, strongest word first; each kind capped, since
 // every name costs a request.
@@ -163,11 +165,11 @@ function tasteOrder(chain) {
 }
 
 // seeds: tasteSeeds(). lineup: the festival's acts. knownNames: everything the
-// listener already has. last: { acts, songs } of the mix before. catalog(path)
-// asks Apple Music's catalog.
+// listener already has. bigNames: the headliners. last: { acts, songs } of the
+// mix before. catalog(path) asks Apple Music's catalog.
 /** @param {any} ask */
 async function tasteMixPlan(ask) {
-  const { seeds, lineup, knownNames = [], last = {}, catalog } = ask;
+  const { seeds, lineup, knownNames = [], bigNames = [], last = {}, catalog } = ask;
   /** @type {(step: string) => void} */
   const onStep = ask.onStep || (() => {});
   const missing = e => { if (e.status === 404) return {}; throw e; };
@@ -250,10 +252,13 @@ async function tasteMixPlan(ask) {
   // is what tells them apart: are this act's own neighbors the favorite's too?
   await load(pool.map(f => f.id).filter(id => !near.has(id)), "similar-artists");
   const best20 = new Map([...walks].map(([seed, w]) => [seed, [...w.values()].map(r => r.score).sort((a, b) => b - a).slice(0, 20).reduce((t, x) => t + x, 0) || 1]));
+  const big = new Set(bigNames.map(_amNorm));
   for (const f of pool) for (const l of f.links) {
     const w = walks.get(l.seed);
     const back = (near.get(f.id) || []).reduce((t, x) => t + (x.id === l.seed.id ? 1 : w.get(x.id)?.score || 0), 0) / best20.get(l.seed);
     l.share *= TASTE_BACK + Math.min(1, back);
+    // Nobody needs a headliner discovered for them, least of all a distant one.
+    if (big.has(f.key)) l.share *= l.steps === 1 ? 0.6 : 0.2;
   }
 
   // Favorite by favorite: the more acts a favorite has brought, the less its
@@ -299,7 +304,7 @@ function tasteReason(f) {
   const direct = links.filter(l => l.steps === 1).slice(0, 2).map(l => l.seed.name);
   if (direct.length) return `Similar to ${direct.join(" and ")}`;
   const l = links[0];
-  return l.via && l.steps === 2 ? `Close to ${l.seed.name}, by way of ${l.via}` : `In the same circle as ${l.seed.name}`;
+  return l.via && l.steps === 2 ? `Close to ${l.seed.name}, by way of ${l.via.replace(/ \([A-Z]{2}\)$/, "")}` : `In the same circle as ${l.seed.name}`;
 }
 
 // ── What the app knows of the listener ───────────────────────
@@ -316,22 +321,84 @@ function rememberTasteMix(mix) {
   try { localStorage.setItem(TASTE_LAST_KEY, JSON.stringify(all)); } catch {}
 }
 
+// The sets that speak for the listener, this festival's first and then every
+// other one's: nobody tells us their taste twice. An act we have not linked says
+// nothing: looking it up by name would find a stranger.
+function _tasteOwnSets(state) {
+  const here = window.FESTIVAL_CONFIG?.id, sets = _attendedDataSets(), seen = getAttendedStore();
+  const acts = (ids, bill) => {
+    const by = new Map((bill || []).map(a => [a.id, a]));
+    return [...new Set(ids)].map(id => by.get(id)).filter(a => a && !a.unlinked && !nameLookupHeld(a.name));
+  };
+  const own = { saved: acts(state.saved || [], ARTISTS), saw: acts(Object.values(getAllAttended()).flat(), ARTISTS) };
+  for (const [fid, ds] of Object.entries(sets)) {
+    if (fid === here) continue;
+    const ids = _savedSetIds(fid);
+    if (ids.length) own.saved.push(...acts(ids, ds.artists));
+    if (seen[fid]) own.saw.push(...acts(Object.values(seen[fid]).flat(), ds.artists));
+  }
+  const once = list => { const k = new Set(); return list.filter(a => !k.has(_amNorm(a.name)) && k.add(_amNorm(a.name))); };
+  return { saved: once(own.saved), saw: once(own.saw) };
+}
+
+// "KETTAMA, Prospa" or a pasted column of names, numbered or not. A name alone
+// is not a list. Links hold no names we may read.
+function tasteNameList(text) {
+  const parts = String(text || "").split(/[\n\r\t,;•|]+/).map(x => x.replace(/^\s*(?:\d{1,3}[.)]\s+|[-*–]\s+)/, "").trim())
+    .filter(x => x.length > 1 && x.length < 60 && !/https?:|\.com\//i.test(x));
+  const seen = new Set();
+  return parts.filter(x => { const k = _amNorm(x); return k && !seen.has(k) && seen.add(k); }).slice(0, TASTE_PICKS_KEPT);
+}
+
+// The first faces: a way in for every sound, whoever plays here, with every
+// third place for one of this lineup's big names. The bill carries no genres to
+// sort by, so the sounds are named here, one of each before a second of any.
+const TASTE_FACES = [
+  "Chris Lake", "Charlotte de Witte", "Black Coffee", "Skrillex", "Armin van Buuren", "Fred again..",
+  "Anyma", "John Summit", "Chase & Status", "Sara Landry", "ODESZA", "Peggy Gou",
+  "WhoMadeWho", "Michael Bibi", "Amelie Lens", "Excision", "Above & Beyond", "Disclosure",
+  "Mau P", "KI/KI", "Illenium", "Four Tet", "Wildstylez", "RÜFÜS DU SOL",
+];
+function tasteStarters(list) {
+  const face = n => !!getPermanentArtistImage(n), seen = new Set(), out = [];
+  const sounds = TASTE_FACES.filter(face), bill = list.map(a => a.name).filter(face);
+  const add = n => { const k = _amNorm(n || ""); if (k && !seen.has(k)) { seen.add(k); out.push({ name: n, start: true }); } };
+  while (sounds.length || bill.length) { add(sounds.shift()); add(sounds.shift()); add(bill.shift()); }
+  return out;
+}
+
+// Who Apple Music says is like an act. [] when it can't tell.
+async function tasteSimilar(p) {
+  const get = async path => {
+    const r = await fetch(`https://api.music.apple.com/v1/catalog/us/${path}`, { headers: { Authorization: `Bearer ${_amDevToken()}` } });
+    return r.ok ? r.json() : null;
+  };
+  try {
+    const id = p.id || ((await get(`search?types=artists&limit=5&term=${encodeURIComponent(p.name)}`))?.results?.artists?.data || [])
+      .find(a => _amNorm(a.attributes?.name) === _amNorm(p.name))?.id;
+    if (!id) return [];
+    const list = (await get(`artists?ids=${id}&views=similar-artists`))?.data?.[0]?.views?.["similar-artists"]?.data || [];
+    const acts = list.filter(a => a.attributes?.name).map(a => ({ name: a.attributes.name, id: a.id }));
+    // Known faces first, and two names without a photo at most.
+    const face = a => !!getPermanentArtistImage(a.name);
+    return [...acts.filter(face), ...acts.filter(a => !face(a)).slice(0, 2)];
+  } catch { return []; }
+}
+
 /** @param {any} state @param {any} opts */
 async function tasteMixFor(state, opts) {
-  const { picks = [], library = null, catalog, onStep } = opts;
-  const byId = id => ARTISTS.find(a => a.id === id);
-  const saved = (state.saved || []).map(byId).filter(Boolean);
-  const saw = Object.values(getAllAttended()).flat().map(byId).filter(Boolean);
+  const { picks = [], library = null, bigNames = [], catalog, onStep } = opts;
+  const { saved, saw } = _tasteOwnSets(state);
   const lib = library || (await fetchAppleMusicArtists()) || [];
   // A library can hold a thousand names. The ones playing here say most; the
   // rest are sampled evenly, since Apple lists them by the alphabet.
   const here = matchLineupArtists(lib), rest = lib.filter(x => x.name);
   const some = rest.filter((_, i) => i % Math.max(1, Math.floor(rest.length / 8)) === 0);
-  const seeds = tasteSeeds({ pick: picks, saved, saw, library: [...here, ...some] });
+  const seeds = tasteSeeds({ pick: [...picks].reverse(), saved, saw, library: [...here, ...some] });
   if (!seeds.length) return { acts: [], order: [], newActs: 0, seeds: [], unclear: [] };
   return tasteMixPlan({
-    seeds, catalog, onStep, lineup: ARTISTS,
-    knownNames: [...lib, ...saved, ...saw].flatMap(a => _amActs(a.name)),
+    seeds, catalog, onStep, bigNames, lineup: ARTISTS,
+    knownNames: [...picks, ...lib, ...saved, ...saw].flatMap(a => _amActs(a.name)),
     last: _readTasteLast()[window.FESTIVAL_CONFIG?.id] || {},
   });
 }
@@ -350,16 +417,67 @@ function TasteMix({ state, setState, library = null, suggestions = [] }) {
   const [hits, setHits] = React.useState(null);
   const [mix, setMix] = React.useState(null);
   const [all, setAll] = React.useState(false);
+  const [note, setNote] = React.useState("");
+  const own = _tasteOwnSets(state);
+  const known = picks.length || own.saved.length || own.saw.length || library?.length;
+  // With a taste on file the button comes first and the faces wait behind a tap.
+  const [open, setOpen] = React.useState(!known);
+  const starters = React.useMemo(() => tasteStarters(suggestions), [suggestions]);
+  const [tiles, setTiles] = React.useState([]);
+  const [asking, setAsking] = React.useState(0);
   const has = name => picks.some(p => _amNorm(p.name) === _amNorm(name));
   const toggle = p => {
-    const next = has(p.name) ? picks.filter(x => _amNorm(x.name) !== _amNorm(p.name)) : [...picks, p].slice(-TASTE_CAP.pick);
+    const next = has(p.name) ? picks.filter(x => _amNorm(x.name) !== _amNorm(p.name)) : [...picks, p].slice(-TASTE_PICKS_KEPT);
     setPicks(next); writeTastePicks(next);
   };
+  const addAll = names => {
+    const add = names.filter(n => !has(n)).map(name => ({ name }));
+    const next = [...picks, ...add].slice(-TASTE_PICKS_KEPT);
+    setPicks(next); writeTastePicks(next); setQ(""); setHits(null);
+    setNote(`Added ${add.length} name${add.length === 1 ? "" : "s"}.`);
+  };
+  const onPaste = e => {
+    const text = e.clipboardData?.getData("text") || "", names = tasteNameList(text);
+    if (names.length > 1) { e.preventDefault(); addAll(names); }
+    else if (/open\.spotify\.com|music\.apple\.com|spotify:/i.test(text)) { e.preventDefault(); setNote("Plursky can't read a playlist from its link. Paste the artist names instead."); }
+  };
+
+  const SHOWN = 9;
+  const taken = new Set([...picks, ...own.saved, ...own.saw].map(a => _amNorm(a.name)));
+  const takenNow = React.useRef(taken);
+  takenNow.current = taken;
+  // The big names arrive a moment after the page does.
+  const shown = tiles.length ? tiles : starters.filter(t => !taken.has(_amNorm(t.name))).slice(0, SHOWN);
+  // A tapped face makes room for acts like it: its own place, and two places of
+  // starters nobody tapped. The other faces stay where they are, and tapping on
+  // never waits for Apple's answer.
+  const tapFace = async t => {
+    if (has(t.name)) return;
+    setNote(""); setTiles(shown); setAsking(n => n + 1);
+    toggle({ name: t.name, ...(t.id ? { id: t.id } : {}) });
+    const like = await tasteSimilar(t);
+    setTiles(now => {
+      const out = new Set([...takenNow.current, ...now.map(x => _amNorm(x.name))]);
+      const free = l => l.filter(x => !out.has(_amNorm(x.name)));
+      const near = free(like).slice(0, 3), queue = [...near, ...(near.length ? [] : free(starters).slice(0, 1))];
+      const spots = [now.findIndex(x => x.name === t.name), ...now.map((x, i) => (x.start && !takenNow.current.has(_amNorm(x.name)) ? i : -1)).filter(i => i >= 0).reverse()];
+      const next = [...now];
+      for (const i of spots) if (i >= 0 && queue.length) next[i] = queue.shift();
+      return next;
+    });
+    setAsking(n => n - 1);
+  };
+  const others = () => {
+    const now = new Set(shown.map(x => _amNorm(x.name))), rest = starters.filter(t => !taken.has(_amNorm(t.name)));
+    const fresh = rest.filter(t => !now.has(_amNorm(t.name)));
+    setTiles([...fresh, ...rest.filter(t => now.has(_amNorm(t.name)))].slice(0, SHOWN));
+  };
+
   // Any artist, not only this lineup: Apple Music's catalog answers, so the one
   // tapped is a known artist and no name has to be guessed.
   React.useEffect(() => {
     const term = q.trim();
-    if (term.length < 2) { setHits(null); return; }
+    if (term.length < 2 || tasteNameList(term).length > 1) { setHits(null); return; }
     let off = false;
     const t = setTimeout(async () => {
       try {
@@ -371,25 +489,41 @@ function TasteMix({ state, setState, library = null, suggestions = [] }) {
     return () => { off = true; clearTimeout(t); };
   }, [q]);
 
-  const offers = suggestions.filter(a => !has(a.name)).slice(0, Math.max(0, 8 - picks.length));
-  const chip = (p, on) => (
-    <button key={(on ? "on-" : "") + p.name} className="duo-chip" aria-pressed={on} onClick={() => toggle(p)}
-      aria-label={on ? `Remove ${p.name} from your favorites` : `Add ${p.name} to your favorites`}><span>{p.name}{on ? " ×" : ""}</span></button>
-  );
   const fresh = (mix?.acts || []).filter(a => a.isNew);
-  const known = picks.length || (state.saved || []).some(id => ARTISTS.find(a => a.id === id)) || library?.length;
+  const many = tasteNameList(q);
+  const count = (n, one) => n ? `${n} ${one}${n === 1 ? "" : "s"}` : "";
+  const have = [count(own.saved.length, "act") && `${count(own.saved.length, "act")} you saved`, own.saw.length && `${count(own.saw.length, "act")} you saw`,
+    library?.length && `${count(library.length, "artist")} in your Apple Music library`].filter(Boolean);
   return (
     <div data-taste-mix>
       <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 10 }}>New acts for your taste</div>
       <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 12 }}>
-        Tap a few acts you love. Plursky finds who sounds like them on the {FESTIVAL_CONFIG.shortName || "festival"} lineup and builds an Apple Music playlist. You need an Apple Music subscription.
+        {known ? "Your taste is ready. Plursky finds new acts to match it" : "Tap a few acts you love. Plursky finds who sounds like them"} on the {FESTIVAL_CONFIG.shortName || "festival"} lineup and builds an Apple Music playlist. You need an Apple Music subscription.
       </div>
-      <div data-taste-picks style={{ display: "flex", flexWrap: "wrap", gap: "0 8px", marginBottom: 8 }}>
-        {picks.map(p => chip(p, true))}
-        {offers.map(a => chip({ name: a.name }, false))}
+      {have.length > 0 && <div data-taste-have style={{ fontSize: 14, lineHeight: 1.5, marginBottom: 8 }}>
+        Already counted: {have.length > 1 ? `${have.slice(0, -1).join(", ")} and ${have[have.length - 1]}` : have[0]}.
+      </div>}
+      <div data-taste-picks style={{ display: "flex", alignItems: "center", gap: 8, minHeight: 48, overflowX: "auto", scrollbarWidth: "none", marginBottom: 8 }}>
+        {picks.length ? [...picks].reverse().map(p => (
+          <button key={p.name} className="duo-chip" aria-pressed="true" onClick={() => toggle(p)} style={{ flex: "0 0 auto" }}
+            aria-label={`Remove ${p.name} from your favorites`}><span>{p.name} ×</span></button>
+        )) : <span style={{ fontSize: 14, color: "var(--muted)" }}>{have.length ? "Add favorites to sharpen it." : "Three or four taps are plenty."}</span>}
       </div>
-      <input value={q} onChange={e => setQ(e.target.value)} className="duo-input" placeholder="Add any artist you love" aria-label="Add any artist you love"
-        style={{ width: "100%", padding: "0 14px" }} />
+      <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center", minHeight: 48, marginBottom: 14 }}>
+        {known ? <AppleMusicPlaylistButton state={state} taste={{ picks, library, bigNames: suggestions.slice(0, 8).map(a => a.name) }} onMix={m => { setMix(m); setAll(false); setOpen(false); }} />
+          : <button className="duo-chip" disabled style={{ opacity: 0.5 }}><span>Build my mix</span></button>}
+      </div>
+      {!open && <button className="duo-chip" onClick={() => setOpen(true)}><span>Add more favorites</span></button>}
+      {open && shown.length > 0 && <div data-taste-faces className="vx-grid3" aria-busy={asking > 0} style={{ marginBottom: 8 }}>
+        {shown.map(t => <VxFaceTile key={t.name} name={t.name} sub={has(t.name) ? "Added" : ""} aria-label={`Add ${t.name} to your favorites`}
+          style={{ aspectRatio: 1, opacity: has(t.name) ? 0.5 : 1 }} onClick={() => tapFace(t)} />)}
+      </div>}
+      {open && starters.length > SHOWN && <button className="duo-chip" onClick={others} style={{ marginBottom: 8 }}><span>Show other acts</span></button>}
+      {open && <input value={q} onChange={e => { setQ(e.target.value); setNote(""); }} onPaste={onPaste} className="duo-input" placeholder="Type or paste artist names" aria-label="Type or paste artist names"
+        onKeyDown={e => { if (e.key === "Enter" && many.length > 1) addAll(many); }}
+        style={{ width: "100%", padding: "0 14px" }} />}
+      {many.length > 1 && <button className="duo-chip" onClick={() => addAll(many)} style={{ marginTop: 8 }}><span>Add {many.length} names</span></button>}
+      {note && <div role="status" style={{ fontSize: 13, color: "var(--muted)", marginTop: 8 }}>{note}</div>}
       {hits === "down" && <div role="status" style={{ fontSize: 13, color: "var(--muted)", marginTop: 8 }}>Couldn't reach Apple Music's search. Try again in a moment.</div>}
       {Array.isArray(hits) && <div data-taste-hits style={{ marginTop: 4 }}>
         {!hits.length && <div role="status" style={{ fontSize: 13, color: "var(--muted)", padding: "8px 0" }}>No artist by that name on Apple Music.</div>}
@@ -400,23 +534,26 @@ function TasteMix({ state, setState, library = null, suggestions = [] }) {
           }}><span>{h.name}</span><span style={{ fontSize: 13, color: "var(--muted)" }}>{h.genre}</span></button>
         ))}
       </div>}
-      <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginTop: 14 }}>
-        {known ? <AppleMusicPlaylistButton key={picks.map(p => p.name).join("|")} state={state} taste={{ picks, library }} onMix={m => { setMix(m); setAll(false); }} />
-          : <div style={{ fontSize: 13, color: "var(--muted)" }}>One favorite is enough to start.</div>}
-      </div>
+      {mix?.unclear?.length > 0 && <div role="status" style={{ fontSize: 13, color: "var(--muted)", lineHeight: 1.45, marginTop: 10 }}>
+        Left out because Apple Music has no clear match: {mix.unclear.slice(0, 6).join(", ")}. Type the name and tap the right artist to add them.
+      </div>}
       {fresh.length > 0 && <div data-taste-why style={{ marginTop: 16 }}>
         <div className="duo-label duo-ink2" style={{ marginBottom: 4 }}>NEW TO YOU, AND WHY</div>
         {(all ? fresh : fresh.slice(0, 5)).map(a => (
-          <button key={a.key} onClick={() => setState(s => ({ ...s, artist: a.act.id }))} style={{
-            display: "flex", width: "100%", minHeight: 56, alignItems: "center", gap: 12, padding: "6px 0",
-            background: "none", border: 0, borderBottom: "1px solid var(--line)", color: "var(--ink)", font: "inherit", textAlign: "left", cursor: "pointer",
-          }}>
-            <ArtistSwatch artist={a.act} size={40} />
-            <span style={{ minWidth: 0 }}>
-              <span style={{ display: "block", fontSize: 15, fontWeight: 600 }}>{a.act.name}</span>
-              <span style={{ display: "block", fontSize: 13, color: "var(--muted)", lineHeight: 1.35 }}>{a.reason}</span>
-            </span>
-          </button>
+          <div key={a.key} style={{ display: "flex", alignItems: "center", gap: 8, borderBottom: "1px solid var(--line)" }}>
+            <button onClick={() => setState(s => ({ ...s, artist: a.act.id }))} style={{
+              display: "flex", flex: 1, minWidth: 0, minHeight: 56, alignItems: "center", gap: 12, padding: "6px 0",
+              background: "none", border: 0, color: "var(--ink)", font: "inherit", textAlign: "left", cursor: "pointer",
+            }}>
+              <ArtistSwatch artist={a.act} size={40} />
+              <span style={{ minWidth: 0 }}>
+                <span style={{ display: "block", fontSize: 15, fontWeight: 600 }}>{a.act.name}</span>
+                <span style={{ display: "block", fontSize: 13, color: "var(--muted)", lineHeight: 1.35 }}>{a.reason}</span>
+              </span>
+            </button>
+            {/* Already a fan: a favorite from now on, so the next mix finds someone else. */}
+            <button className="duo-chip" aria-pressed={has(a.name)} aria-label={`I already love ${a.name}`} onClick={() => toggle({ name: a.name, id: a.id })}><span>{has(a.name) ? "Favorite" : "Know them"}</span></button>
+          </div>
         ))}
         {fresh.length > 5 && !all && <button className="duo-chip" onClick={() => setAll(true)}><span>Show all {fresh.length}</span></button>}
       </div>}
@@ -424,4 +561,4 @@ function TasteMix({ state, setState, library = null, suggestions = [] }) {
   );
 }
 
-Object.assign(window, { TasteMix, tasteSeeds, tasteMixPlan, tasteMixFor, tasteMixNote, tastePickSongs, tasteChain, tasteOrder, readTastePicks });
+Object.assign(window, { TasteMix, tasteSeeds, tasteMixPlan, tasteMixFor, tasteMixNote, tastePickSongs, tasteChain, tasteOrder, tasteNameList, tasteStarters, readTastePicks });

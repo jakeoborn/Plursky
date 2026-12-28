@@ -84,6 +84,15 @@ check(one.acts.find(a => a.name === "Deep Cut")?.reason === "Close to Fav Techno
 check(one.acts.find(a => a.name === "Techno 0").reason === "Similar to Fav Techno", "a direct neighbor says who it is similar to");
 check(names(await plan({ pick: ["Nobody Near"] })).length === 0, "no act is called close when none is");
 
+const headliner = names(await plan({ pick: ["Fav Techno", "Fav Bass"] }, { bigNames: ["Techno 0"] }));
+check(headliner.indexOf("Techno 0") !== 0 && headliner.length === 14, "a headliner is not the first discovery", headliner.join(", "));
+const many = ctx.tasteSeeds({ pick: Array.from({ length: 30 }, (_, i) => `Fan ${i}`) });
+check(many.length === 12, "any number of favorites, a dozen asked about", String(many.length));
+
+const listed = ctx.tasteNameList("1. KETTAMA\n2) Prospa\n- Cloonee, KI/KI; kettama");
+check(listed.join("|") === "KETTAMA|Prospa|Cloonee|KI/KI", "a pasted list is names, once each", listed.join("|"));
+check(ctx.tasteNameList("Chase & Status").length === 1, "one name is not a list");
+
 // ── Whose name it is ──
 const famous = await plan({ pick: ["Famous"] });
 check(famous.seeds[0]?.id === "big", "a famous name shared by others means the one every song belongs to");
