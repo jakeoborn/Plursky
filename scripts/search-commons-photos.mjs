@@ -48,11 +48,22 @@ const fileInfo = titles => api(COMMONS, { action: 'query', titles: titles.join('
 async function collect(rows, out) {
   const found = [];
   for (const r of rows) {
-    const j = await api(COMMONS, { action: 'query', generator: 'search', gsrsearch: `"${r.q.replace(/"/g, '')}" filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50',
-      prop: 'imageinfo', iiprop: 'extmetadata|mime|size', iiextmetadatalanguage: 'en', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription|Categories|DateTimeOriginal' });
-    const pages = Object.values(j.query?.pages || {}).sort((a, b) => a.index - b.index);
+    // The file details of one search can come in several answers (the API's
+    // `continue`), and a refused search says so in `error`, not in the status.
+    const q = { action: 'query', generator: 'search', gsrsearch: `"${r.q.replace(/"/g, '')}" filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50',
+      prop: 'imageinfo', iiprop: 'extmetadata|mime|size', iiextmetadatalanguage: 'en', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription|Categories|DateTimeOriginal' };
+    const byTitle = new Map();
+    let cont = {}, problem = null;
+    for (let n = 0; n < 5 && cont; n++) {
+      const j = await api(COMMONS, { ...q, ...cont });
+      if (j.error || j.warnings) problem = JSON.stringify(j.error || j.warnings).slice(0, 200);
+      for (const p of Object.values(j.query?.pages || {})) byTitle.set(p.title, { ...byTitle.get(p.title), ...p });
+      cont = j.continue && !j.continue.gsroffset ? j.continue : null;
+    }
+    if (problem) console.log(`${r.q}: ${problem}`);
+    const pages = [...byTitle.values()].sort((x, y) => x.index - y.index);
     const files = pages.map(p => candidate(r.q, p)).filter(Boolean);
-    found.push({ ...r, hits: pages.length, files });
+    found.push({ ...r, hits: pages.length, ...(problem ? { problem } : {}), files });
     if (found.length % 25 === 0) console.log(`${found.length}/${rows.length}, ${found.filter(f => f.files.length).length} with candidates`);
   }
   mkdirSync(dirname(out), { recursive: true });

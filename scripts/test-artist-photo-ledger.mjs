@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { validateLedger } from './lib/artist-photo-ledger.mjs';
+import { flickrLicense } from './add-flickr-photos.mjs';
 const root = mkdtempSync(join(tmpdir(), 'artist-ledger-'));
 mkdirSync(join(root, 'artist-photos'));
 const asset = 'artist-photos/test-artist.png';
@@ -27,6 +28,13 @@ try {
     {source:'press-kit',license:'Press-Grant',sourceUrl:'https://www.instagram.com/p/test',grantUrl:'https://example.com/press',grantText:'Grant'},
   ]) { assert.throws(() => validateLedger([{...row,...patch}], root)); checks++; }
   assert.throws(() => validateLedger([row,row], root)); checks++;
+  // Flickr: the photo's own page and an open license, nothing else.
+  const flickr = {...row,source:'flickr',license:'CC-BY-2.0',licenseUrl:'https://creativecommons.org/licenses/by/2.0/',sourceUrl:'https://www.flickr.com/photos/fixture/123456/'};
+  ok(!!validateLedger([flickr],root), 'an openly licensed Flickr photo passes');
+  for (const patch of [{license:'CC-BY-NC-2.0'}, {license:'Press-Grant',grantUrl:'https://example.com/press',grantText:'Grant'}, {sourceUrl:'https://www.flickr.com/photos/fixture/'}, {sourceUrl:'https://live.staticflickr.com/1/2_b.jpg'}, {sourceUrl:'https://flickr.com.example/photos/fixture/123456/'}])
+    { assert.throws(() => validateLedger([{...flickr,...patch}], root)); checks++; }
+  ok(flickrLicense('https://creativecommons.org/licenses/by-sa/2.0/')?.license === 'CC-BY-SA-2.0' && flickrLicense('https://creativecommons.org/publicdomain/zero/1.0/')?.license === 'CC0-1.0', 'open Flickr licenses are read');
+  for (const u of ['https://creativecommons.org/licenses/by-nc/2.0/', 'https://creativecommons.org/licenses/by-nd/2.0/', 'https://creativecommons.org/licenses/by-nc-sa/4.0/', '', 'https://example.com/licenses/by/2.0/']) { assert.equal(flickrLicense(u), null); checks++; }
   const press = {...row,source:'press-kit',license:'Press-Grant',sourceUrl:'https://artist.example/press',grantUrl:'https://artist.example/press-terms',grantText:'Fixture grant permits permanent display and storage.'};
   ok(!!validateLedger([press],root), 'explicit press grant passes');
   ok(!!validateLedger([{...press,grantType:'press-page'}],root), 'press page is the default grant type');

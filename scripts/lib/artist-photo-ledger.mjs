@@ -107,11 +107,15 @@ export function validatePhoto(rec, root) {
   if (!rec || !cleanText(rec.artist) || !cleanText(rec.author)) fail('artist/author required');
   // The credit prints on one line under the hero; 32 characters fits 320px with margin.
   if (rec.author.length > 32) fail('author credit longer than 32 characters');
-  if (!['commons', 'press-kit', 'official'].includes(rec.source)) fail('source not permitted');
+  if (!['commons', 'flickr', 'press-kit', 'official'].includes(rec.source)) fail('source not permitted');
   if (!https(rec.sourceUrl) || (rec.source !== 'official' && (!licenses.has(rec.license) || !https(rec.licenseUrl)))) fail('license/source evidence required');
   if (!cleanText(rec.reviewedBy) || !/^\d{4}-\d{2}-\d{2}T/.test(rec.reviewedAt || '') || !Number.isFinite(Date.parse(rec.reviewedAt))) fail('review receipt required');
   if (rec.source === 'commons' && new URL(rec.sourceUrl).hostname !== 'commons.wikimedia.org') fail('Commons source mismatch');
   if (rec.source === 'commons' && rec.license === 'Press-Grant') fail('Commons license mismatch');
+  // A photographer's own Flickr upload under an open license (Creative Commons or public domain):
+  // the page is the photo's own, and the license is one of the open ones above.
+  if (rec.source === 'flickr' && !/^https:\/\/www\.flickr\.com\/photos\/[^/]+\/\d+\/?$/.test(rec.sourceUrl)) fail('Flickr source must be the photo page');
+  if (rec.source === 'flickr' && rec.license === 'Press-Grant') fail('Flickr license mismatch');
   if (rec.source === 'press-kit') validateGrant(rec, fail);
   if (rec.source === 'official') validateOfficial(rec, fail);
   else if (['publisher', 'publisherRole', 'roleEvidence', 'photographer', 'assetUrl', 'displayUse'].some(k => rec[k] !== undefined)) fail('only an official source carries official-publication fields');
