@@ -1,5 +1,5 @@
 {
- "note": "Acts a person matched by eye to a MusicBrainz artist, only to show the right Spotify photo (scripts/build-spotify-ids.mjs). Key to MusicBrainz id.",
+ "note": "Acts a person matched by eye, only to show the right Spotify photo (scripts/build-spotify-ids.mjs). confirm: key to MusicBrainz id. linked: the Spotify artist a promoter that books the act links from its own page for it.",
  "confirm": {
   "2charm": "72e3ce54-fd0c-4396-b5d5-bc749e660940",
   "33-below": "bfbf56a8-3de6-4389-8d57-d57428f5e80a",
@@ -298,5 +298,255 @@
   "zepelim-e-o-sopro-do-cao": "4dcb5ca4-71bd-4dee-8a4c-b322a665e699",
   "zoey808": "947d9aa7-3366-49d8-9127-6499d9b5ea87",
   "zuze": "4867a74e-e45f-4b8b-97f8-c2570635bdf9"
+ },
+ "linked": {
+  "9b49": {
+   "spotify": "0UFbEkC10vY6QJ9ytN4dg4",
+   "source": "https://www.insomniac.com/music/artists/9b49/"
+  },
+  "adalamoon": {
+   "spotify": "5UWvbKaUYy38G6HyKQXhpu",
+   "source": "https://www.insomniac.com/music/artists/adalamoon/"
+  },
+  "and-friends": {
+   "spotify": "0Z7zcsIphrPDnfZj9Ppqw0",
+   "source": "https://www.insomniac.com/music/artists/friends/"
+  },
+  "archie-hamilton": {
+   "spotify": "0DfYCARYRJ4vlSWlief3jv",
+   "source": "https://www.insomniac.com/music/artists/archie-hamilton/"
+  },
+  "arlo": {
+   "spotify": "2Ur1MpOU6IZEVyPvs2IBUW",
+   "source": "https://www.insomniac.com/music/artists/arlo/"
+  },
+  "awsumo": {
+   "spotify": "5Gi2KJXdtV5biO7CzhhmO1",
+   "source": "https://www.insomniac.com/music/artists/awsumo/"
+  },
+  "bagha": {
+   "spotify": "3NNinvt3V9x5qPOwQge1ON",
+   "source": "https://www.insomniac.com/music/artists/bagha/"
+  },
+  "bella-claxton": {
+   "spotify": "2imSh48JkQxpNcJr8ub8A7",
+   "source": "https://www.insomniac.com/music/artists/bella-claxton/"
+  },
+  "blaise-bracic": {
+   "spotify": "4r61NJYpoMYek97nrUPfvN",
+   "source": "https://www.insomniac.com/music/artists/blaise-bracic/"
+  },
+  "blossom": {
+   "spotify": "0FhgVFxDmcXH3blEWtt13V",
+   "source": "https://www.insomniac.com/music/artists/blossom/"
+  },
+  "bolo": {
+   "spotify": "4qaAcBXIagTIWYkJRlxYZ7",
+   "source": "https://www.insomniac.com/music/artists/bolo/"
+  },
+  "carola": {
+   "spotify": "1ms2l3rB6iHHxtPvR9kxgW",
+   "source": "https://www.insomniac.com/music/artists/carola/"
+  },
+  "cartel-de-los-hipopotamos": {
+   "spotify": "2Bz0aOoommb9sZdjIHLLyv",
+   "source": "https://www.insomniac.com/music/artists/cartel-de-los-hipopotamos/"
+  },
+  "champion": {
+   "spotify": "3cHya45cxGzLYIPg2LRCCR",
+   "source": "https://www.insomniac.com/music/artists/champion/"
+  },
+  "chelina-manuhutu": {
+   "spotify": "4IoT1ZwtqNYn1u7q9r62Sy",
+   "source": "https://www.insomniac.com/music/artists/chelina-manuhutu/"
+  },
+  "cirillo": {
+   "spotify": "1IuD1cimvvORvLFNGv6ygG",
+   "source": "https://www.insomniac.com/music/artists/cirillo/"
+  },
+  "deadmau5-retro5pective": {
+   "spotify": "2CIMQHirSU0MQqyYHq0eOx",
+   "source": "https://www.insomniac.com/music/artists/deadmau5/"
+  },
+  "deer-jade": {
+   "spotify": "0QJ6lXlYOHexjfIg4CQrgv",
+   "source": "https://www.insomniac.com/music/artists/deer-jade/"
+  },
+  "detox-unit": {
+   "spotify": "1avvbQAURNF8oTtXn40NHI",
+   "source": "https://www.insomniac.com/music/artists/detox-unit/"
+  },
+  "dj-mami": {
+   "spotify": "1K6cDuo2mI7CvYIxrRNeOP",
+   "source": "https://www.insomniac.com/music/artists/dj-mami/"
+  },
+  "dj-sash": {
+   "spotify": "5XTxV2ifoYkmNb13Gb6cKz",
+   "source": "https://www.insomniac.com/music/artists/dj-sash/"
+  },
+  "dj-stingray-313": {
+   "spotify": "7vZgYqMEApgWpMpXMSJj1o",
+   "source": "https://www.insomniac.com/music/artists/dj-stingray-313/"
+  },
+  "domina": {
+   "spotify": "2SaPpXmlY9agJpvlEbLMKD",
+   "source": "https://www.insomniac.com/music/artists/domina/"
+  },
+  "ella": {
+   "spotify": "2wP1AJJUJKhLk5k4agvujz",
+   "source": "https://www.insomniac.com/music/artists/ella/"
+  },
+  "elli-acula": {
+   "spotify": "4SttkjM3Nv9VUc7BNtJTQT",
+   "source": "https://www.insomniac.com/music/artists/elli-acula/"
+  },
+  "enzo-siragusa": {
+   "spotify": "3tXRNjxWCFyWyJdjMwtaSX",
+   "source": "https://www.insomniac.com/music/artists/enzo-siragusa/"
+  },
+  "fallon": {
+   "spotify": "73LVVE6OYOwlXlIJAFNJdR",
+   "source": "https://www.insomniac.com/music/artists/fallon/"
+  },
+  "fcukers-djs": {
+   "spotify": "3UtzOHYm3lQALkKzVD4wyO",
+   "source": "https://www.insomniac.com/music/artists/fcukers/"
+  },
+  "fernanda-pistelli": {
+   "spotify": "5igzfD3v4xlpL3Pap8zYek",
+   "source": "https://www.insomniac.com/music/artists/fernanda-pistelli/"
+  },
+  "fux-beat": {
+   "spotify": "6hftbcqGKIFB01XfseVMN1",
+   "source": "https://www.insomniac.com/music/artists/fux-beat/"
+  },
+  "hexx": {
+   "spotify": "5pbtSRuH6ZTb5LXawH3PKX",
+   "source": "https://www.insomniac.com/music/artists/hexx/"
+  },
+  "jay-ancor": {
+   "spotify": "5ibxpJ4mhEDkiAc7vIqznM",
+   "source": "https://www.insomniac.com/music/artists/jay-ancor/"
+  },
+  "jazzy": {
+   "spotify": "7zAAwgV5Wqmvpb4GzvlRkP",
+   "source": "https://www.insomniac.com/music/artists/jazzy/"
+  },
+  "joa": {
+   "spotify": "3rOSOkPQ5PHYOiR7mvLTMA",
+   "source": "https://www.insomniac.com/music/artists/joa/"
+  },
+  "jordy-medina": {
+   "spotify": "2x1b9kfFgo3WDrjUQFVNnX",
+   "source": "https://www.insomniac.com/music/artists/jordy-medina/"
+  },
+  "joust": {
+   "spotify": "39Jb76egd2GUtlbENj70V1",
+   "source": "https://www.insomniac.com/music/artists/joust/"
+  },
+  "kasia": {
+   "spotify": "7eHoBIirKPLD1FtgLZnjFV",
+   "source": "https://www.insomniac.com/music/artists/kasia/"
+  },
+  "luci": {
+   "spotify": "2eqKyzfDwncG8apOXQYCbt",
+   "source": "https://www.insomniac.com/music/artists/luci/"
+  },
+  "marron": {
+   "spotify": "0PJ0GLIwCcye8sDlinAhNc",
+   "source": "https://www.insomniac.com/music/artists/marron/"
+  },
+  "maylay": {
+   "spotify": "13RXh8qSl4tCe64cux2fQ2",
+   "source": "https://www.insomniac.com/music/artists/maylay/"
+  },
+  "mile32": {
+   "spotify": "4V2EkmRRF0qXqWKIQUkIop",
+   "source": "https://www.insomniac.com/music/artists/mile32/"
+  },
+  "mk": {
+   "spotify": "1yqxFtPHKcGcv6SXZNdyT9",
+   "source": "https://www.insomniac.com/music/artists/mk/"
+  },
+  "mk-marc-kinchen": {
+   "spotify": "1yqxFtPHKcGcv6SXZNdyT9",
+   "source": "https://www.insomniac.com/music/artists/mk/"
+  },
+  "neotek": {
+   "spotify": "44btqMHopGiWCGHMtFw3mv",
+   "source": "https://www.insomniac.com/music/artists/neotek/"
+  },
+  "ophion": {
+   "spotify": "3zRDpLv5Pwhgy08EwlS63n",
+   "source": "https://www.insomniac.com/music/artists/ophion/"
+  },
+  "postcard": {
+   "spotify": "5QpG84gIU4qExcd06OgLkw",
+   "source": "https://www.insomniac.com/music/artists/postcard/"
+  },
+  "rafael": {
+   "spotify": "3DHC2ZUVADRKLSmqPcqvc6",
+   "source": "https://www.insomniac.com/music/artists/rafael/"
+  },
+  "roi": {
+   "spotify": "3X9NFPrMHYe39NrNUGC9TI",
+   "source": "https://www.insomniac.com/music/artists/roi/"
+  },
+  "roz": {
+   "spotify": "0aULg7LximLNhI6lLzxcXI",
+   "source": "https://www.insomniac.com/music/artists/roz/"
+  },
+  "secret-echoes": {
+   "spotify": "5ErEUFju33yL0jk6AdT4j9",
+   "source": "https://www.insomniac.com/music/artists/secret-echoes/"
+  },
+  "supergloss": {
+   "spotify": "7uvZrAOASv4qg1VawEFR7Z",
+   "source": "https://www.insomniac.com/music/artists/supergloss/"
+  },
+  "the-masquerade": {
+   "spotify": "3A0QLUGgECmsWIQuVSZhJn",
+   "source": "https://www.insomniac.com/music/artists/the-masquerade/"
+  },
+  "tiffy-vera": {
+   "spotify": "0jUVqtJz5g4UnrFysOrbs0",
+   "source": "https://www.insomniac.com/music/artists/tiffy-vera/"
+  },
+  "tini": {
+   "spotify": "1u88vrRlJSMtOqP6ulmeCc",
+   "source": "https://www.insomniac.com/music/artists/tini/"
+  },
+  "vegas": {
+   "spotify": "5xk7F7RlG0tk0rsGmjFB7z",
+   "source": "https://www.insomniac.com/music/artists/vegas/"
+  },
+  "warlord": {
+   "spotify": "0XtHeAJ5i2P4T1tcHe7sxq",
+   "source": "https://www.insomniac.com/music/artists/warlord/"
+  },
+  "welker": {
+   "spotify": "2cKII1nypeEZZ1JsRSPs3t",
+   "source": "https://www.insomniac.com/music/artists/welker/"
+  },
+  "winson": {
+   "spotify": "2z9op9COiMU6QquVfY8HTN",
+   "source": "https://www.insomniac.com/music/artists/winson/"
+  },
+  "yamagucci": {
+   "spotify": "6EuSg8aungYTh6vNgL1EpG",
+   "source": "https://www.insomniac.com/music/artists/yamagucci/"
+  },
+  "ydg": {
+   "spotify": "286Ranmy5NZOVyIwNwAUE4",
+   "source": "https://www.insomniac.com/music/artists/ydg/"
+  },
+  "zero": {
+   "spotify": "6ocDQwCTkVro3cmejcF1DH",
+   "source": "https://www.insomniac.com/music/artists/zero/"
+  },
+  "zorza": {
+   "spotify": "3aAo0qwTvgRwURTzzQ3frr",
+   "source": "https://www.insomniac.com/music/artists/zorza/"
+  }
  }
 }
