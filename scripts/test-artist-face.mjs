@@ -10,6 +10,8 @@
 //   4. A set note never hides a photo; a note that tells namesakes apart stays.
 //   5. The artist an act is tied to comes from Wikidata or a MusicBrainz match,
 //      never from a name, and one Spotify artist never stands for two acts.
+//   6. Those pages offer the artist a way to send a photo (add-photo.html), and
+//      the email it opens holds the permission the page shows, word for word.
 // --shots <dir> saves the page with a photo, phone and desktop.
 import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
@@ -133,6 +135,26 @@ try {
     const cut = await page.evaluate(() => { const t = document.querySelector('h1').firstChild; return [...t.data.matchAll(/\S+/g)].some(m => { const r = document.createRange(); r.setStart(t, m.index); r.setEnd(t, m.index + m[0].length); return new Set([...r.getClientRects()].map(b => Math.round(b.top))).size > 1; }); });
     check(!cut, `[${longK} at ${width}] the name breaks inside a word`);
     await page.close();
+  }
+  // ── 6. "Add your photo" ──────────────────────────────────────────────────
+  {
+    const r = await open(null, { url: null });
+    const face = await r.page.locator('.tile').getAttribute('data-face'), link = r.page.locator('a[data-add-photo]');
+    check(await link.count() === 1 && await link.isVisible(), 'the page does not offer "Add your photo"');
+    check(await link.getAttribute('href') === `/add-photo.html#${encodeURIComponent(face)}`, 'the offer does not carry the artist');
+    await link.click(); await r.page.waitForURL('**/add-photo.html*');
+    const mail = p => p.evaluate(() => { const u = new URL(document.getElementById('mail').href); return { to: u.pathname, subject: u.searchParams.get('subject'), body: u.searchParams.get('body'), grant: document.getElementById('grant').textContent, act: document.querySelector('.act')?.textContent, html: document.querySelectorAll('.act *').length, pan: document.documentElement.scrollWidth - innerWidth }; });
+    const m = await mail(r.page);
+    check(m.to === 'hello@plursky.com' && m.act === face && m.subject.includes(face) && m.body.includes(`Artist: ${face}`), 'the email does not name the artist');
+    check(m.grant.length > 100 && m.body.includes(m.grant), 'the email leaves out the permission the page shows');
+    if (process.argv.includes('--shots')) await r.page.screenshot({ path: `${process.argv.at(-1)}/add-photo.png`, fullPage: true });
+    const odd = '<img src=x onerror=1> Beyoncé & Söhne ' + 'W'.repeat(90);
+    await r.page.goto('about:blank'); await r.page.goto(`http://127.0.0.1:${port}/add-photo.html#${encodeURIComponent(odd)}`);
+    const o = await mail(r.page);
+    check(o.act === odd.slice(0, 80) && o.html === 0 && o.pan <= 0, 'an odd name is not shown as plain text, or widens the page');
+    await r.page.goto('about:blank'); await r.page.goto(`http://127.0.0.1:${port}/add-photo.html#%E0%A4%A`);
+    check((await mail(r.page)).subject === 'Photo for my artist page on Plursky', 'a broken name stops the email');
+    await r.ctx.close();
   }
   const quiet = await open(A, hit, { tests: false });
   check(quiet.asked === 0 && quiet.tile, 'an automated browser asked for a photo');

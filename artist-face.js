@@ -31,6 +31,15 @@
     for (var k in attrs) n.setAttribute(k, attrs[k]);
     return n;
   }
+  // These are the pages with no photo of our own, so this is where the artist
+  // or their team can offer one (add-photo.html, by email).
+  var end = document.querySelector("main > .wrap");
+  if (end) {
+    var offer = el("p", { "class": "note" }), a = el("a", { href: "/add-photo.html#" + encodeURIComponent(name), rel: "nofollow", "data-add-photo": "" });
+    a.textContent = "Add your photo";
+    offer.append("Are you " + name + ", or on their team? ", a);
+    end.appendChild(offer);
+  }
   function show(d) {
     var href = "https://open.spotify.com/artist/" + d.spotifyId;
     var img = el("img", { alt: name, width: 160 });
