@@ -1178,7 +1178,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1",
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
-    "plursky_survey_v1", "wellness", "status_me",
+    "plursky_survey_v1", "plursky_taste_picks_v1", "wellness", "status_me",
     "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile",
     "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1",
     "plursky_share_count", "plursky_recap_visits_v1",
@@ -1202,7 +1202,7 @@ const _STORAGE_KEY_CLASSES = {
   // through plursky_attended_v2.
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_set_practice_*", "plursky_stage_calib_*"],
   cache: [
-    "artist_images_v*", "spotify_matched_ids_v1",
+    "artist_images_v*", "spotify_matched_ids_v1", "plursky_taste_last_v1",
     "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [

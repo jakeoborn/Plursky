@@ -36,6 +36,14 @@ try {
     const id=/artists\/([^/]+)\//.exec(r.request().url())[1];
     return r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({data:id==='ar1'?[song('u1','Born','SHORTNAME')]:id==='ar5'?[song('l0','Royals','Lorde')]:id==='ar6'?[song('a1','One','ALPHA')]:[song('x9','Wrong','LUCKY')]})});
   });
+  // Who sounds like whom, for the taste playlist: ALPHA and Lorde, each other.
+  await ctx.route(/api\.music\.apple\.com\/v1\/catalog\/us\/artists\?/,r=>{
+    const near=(id,name)=>({data:[{id,type:'artists',attributes:{name}}]});
+    const all={ar6:{...artist('ar6','ALPHA','Techno'),views:{'similar-artists':near('ar5','Lorde'),'top-songs':{data:[song('a1','One','ALPHA')]}}},ar5:{...artist('ar5','Lorde','House'),views:{'similar-artists':near('ar6','ALPHA'),'top-songs':{data:[song('l0','Royals','Lorde')]}}}};
+    const ids=new URL(r.request().url()).searchParams.get('ids').split(',');
+    return r.fulfill({status:200,contentType:'application/json',body:JSON.stringify({data:ids.map(i=>all[i]).filter(Boolean)})});
+  });
+  await ctx.route(/api\.music\.apple\.com\/v1\/me\/library\/artists/,r=>r.fulfill({status:200,contentType:'application/json',body:'{"data":[]}'}));
   await ctx.route(/api\.music\.apple\.com\/v1\/catalog\/us\/search/,r=>{
     if(mode==='search503') return r.fulfill({status:503,body:'{}'});
     if(busy>0){busy--;return r.fulfill({status:429,body:'{}'});}
@@ -174,6 +182,29 @@ try {
   await page.evaluate(()=>{window.ARTISTS[0].name='Lorde';window.ARTISTS[1].name='ALPHA';window.ARTISTS[1].tier=3;});
   const bill=await page.evaluate(async([a,b])=>{localStorage.setItem('am_user_token','t');return createAppleMusicPlaylist({saved:[]},{source:'lineup',ids:[b,a]});},setup.saved);
   check('lineup: a playlist with nothing saved, best known acts first',bill.ok&&posted.relationships.tracks.data.map(t=>t.id).join(',')==='a1,a2,a3,l0'&&/Lineup$/.test(posted.attributes.name)&&/2 acts on the lineup/.test(posted.attributes.description),JSON.stringify(posted.attributes));
+  // 2c. Taste: type a favorite, tap it, build. The act on the bill that sounds
+  // like them is in, with the reason on screen.
+  await page.evaluate(()=>{localStorage.removeItem('plursky_taste_picks_v1');const d=document.createElement('div');d.id='am-taste';document.body.append(d);ReactDOM.createRoot(d).render(React.createElement(TasteMix,{state:{saved:[]},setState(){},library:[],suggestions:[]}));});
+  const taste=page.locator('#am-taste');
+  check('taste: nothing to build before a favorite is tapped',await taste.getByText('Build my mix').count()===0);
+  await taste.locator('input').evaluate((i)=>{Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set.call(i,'ALPHA');i.dispatchEvent(new Event('input',{bubbles:true}));});
+  await taste.locator('[data-taste-hits] button').first().waitFor({state:'attached',timeout:10000});
+  await taste.locator('[data-taste-hits] button').first().evaluate(b=>b.click());
+  check('taste: the favorite is kept for next time',await page.evaluate(()=>localStorage.getItem('plursky_taste_picks_v1'))==='[{"name":"ALPHA","id":"ar6"}]');
+  posted=null; await taste.getByText('Build my mix').evaluate(b=>b.click());
+  await taste.locator('[data-taste-why]').waitFor({state:'attached',timeout:20000});
+  const why=await taste.locator('[data-taste-why]').innerText();
+  check('taste: the similar act is in the playlist and says why',/Lorde/.test(why)&&/Similar to ALPHA/.test(why)&&posted.relationships.tracks.data.map(t=>t.id).sort().join(',')==='a1,l0',why);
+  check('taste: the playlist says whose taste it is',/Your Taste$/.test(posted.attributes.name)&&/^1 act new to you, for fans of ALPHA · /.test(posted.attributes.description),JSON.stringify(posted.attributes));
+  check('taste: another mix can be built',await taste.getByText('Build a different mix').count()===1);
+  // A saved set or a library name is a favorite too, and its lineup id is not Apple's.
+  for(const [from,state,library] of [['a saved set',{saved:[setup.saved[1]]},[]],['the Apple Music library',{saved:[]},[{name:'ALPHA'}]]]){
+    posted=null; const s1=await page.evaluate(([state,library])=>createAppleMusicPlaylist(state,{source:'taste',picks:[],library}),[state,library]);
+    check(`taste: ${from} is enough to start`,s1.ok&&s1.mix.newActs===1&&posted.relationships.tracks.data.map(t=>t.id).sort().join(',')==='a1,l0',JSON.stringify(s1.userMessage||s1.mix?.acts.map(a=>a.name)));
+  }
+  const none=await page.evaluate(()=>createAppleMusicPlaylist({saved:[]},{source:'taste',picks:[],library:[]}));
+  check('taste: no favorite yet says what to do',none.reason==='no_taste'&&/Tap a few acts/.test(none.userMessage),none.userMessage);
+  await page.evaluate(()=>{document.getElementById('am-taste').remove();localStorage.removeItem('plursky_taste_picks_v1');});
   await page.evaluate(()=>{window.ARTISTS[0].name='ALPHA';window.ARTISTS[1].name='NOMATCH';window.ARTISTS[1].tier=1;});
 
   // 3. Failures each carry a user-facing sentence with the reason.
@@ -192,7 +223,7 @@ try {
   r=await page.evaluate(async()=>{ localStorage.setItem('am_user_token','t'); return createAppleMusicPlaylist({saved:[]},{}); });
   check('nothing saved: "Save sets first"',r.reason==='empty'&&/save sets/i.test(r.userMessage),r.userMessage);
   // Every reason the code can return has words.
-  const reasons=await page.evaluate(()=>['not_configured','not_connected','empty','sync_off','no_tracks','reconnect','create_fail','mystery'].map(reason=>appleMusicFailureMessage({ok:false,reason,skipped:[]})));
+  const reasons=await page.evaluate(()=>['not_configured','not_connected','empty','sync_off','no_tracks','reconnect','create_fail','no_taste','no_close','mystery'].map(reason=>appleMusicFailureMessage({ok:false,reason,skipped:[]})));
   check('every failure reason has a non-empty sentence',reasons.every(x=>x&&x.length>10),JSON.stringify(reasons));
   check('every outcome is logged with the [plursky:applemusic] tag',logs.filter(l=>/created|failed/.test(l)).length>=7,`${logs.length} log lines`);
   await browser.close();
