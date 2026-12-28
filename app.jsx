@@ -719,9 +719,7 @@ function SearchModal({ onClose, onSelectArtist, saved = [] }) {
                   alignItems: "center", border: "none", borderBottom: "1px solid var(--line)",
                   animation: ri < 12 ? `springIn 0.3s ease-out ${ri * 30}ms both` : undefined,
                 }}>
-                  {/* A weekday can match hundreds of sets: past the first screens
-                      a row uses the reviewed photo only, never a Spotify lookup. */}
-                  {ri < 40 ? <DuoAvatar name={a.name} size={44} /> : <_ArtFace name={a.name} size={44} />}
+                  <DuoAvatar name={a.name} size={44} />
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ display: "flex", alignItems: "baseline", gap: 6, flexWrap: "wrap" }}>
                       <span className="serif" style={{ fontSize: 20, lineHeight: 1.05, letterSpacing: -0.2 }}>{a.name}</span>
