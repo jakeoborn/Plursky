@@ -1307,7 +1307,7 @@ function _ArtistScreenBody({ a, state, setState }) {
   // the Spotify hero the controls sit on paper and keep the light glass.
   const heroControls = (backed) => (
     <>
-      <button onClick={() => window._popNav ? window._popNav() : setState({ ...state, artist: null })} aria-label="Back" data-artist-hero-label="back" style={{
+      <button onClick={() => window._popNav ? window._popNav() : setState({ ...state, artist: null })} aria-label="Back" data-artist-hero-label="back" className="hit" style={{
         position: "absolute", top: 14, left: 14, zIndex: 10,
         width: 38, height: 38, borderRadius: 38,
         background: backed ? "rgba(var(--shade-rgb),0.85)" : "rgba(var(--ink-rgb),0.18)", backdropFilter: "blur(8px)",
@@ -1656,7 +1656,7 @@ function _ArtistScreenBody({ a, state, setState }) {
 
         {/* Social search links — SPOTIFY goes to the artist's PAGE directly
             when the photo lookup gave the Spotify artist ID; falls back to the search-by-artist URL otherwise. */}
-        <div style={{ display: "flex", gap: 6, marginBottom: 18, flexWrap: "wrap" }}>
+        <div style={{ display: "flex", gap: "8px 6px", marginBottom: 18, flexWrap: "wrap" }}>
           {[
             { label: "Spotify", dot: "var(--spotify)", url: spotifyArtistUrl },
             { label: "SoundCloud", dot: "var(--brand-soundcloud)", url: `https://soundcloud.com/search?q=${encodeURIComponent(lookupName)}` },
@@ -1664,7 +1664,7 @@ function _ArtistScreenBody({ a, state, setState }) {
             { label: "Instagram", dot: "var(--brand-instagram)", url: `https://www.instagram.com/explore/tags/${encodeURIComponent(lookupName.replace(/\s+/g,"").toLowerCase())}` },
             { label: "𝕏", dot: "var(--ink)", url: `https://x.com/search?q=${encodeURIComponent(lookupName)}` },
           ].map(({ label, dot, url }) => (
-            <a key={label} data-artist-link={label} href={url} target="_blank" rel="noopener noreferrer" style={{
+            <a key={label} data-artist-link={label} className="hit" href={url} target="_blank" rel="noopener noreferrer" style={{
               display: "inline-flex", alignItems: "center", gap: 7, minHeight: 36,
               fontSize: 13, lineHeight: "18px", fontWeight: 600,
               padding: "0 12px", borderRadius: 999,
@@ -1996,7 +1996,7 @@ function _ArtistScreenBody({ a, state, setState }) {
                 </span>
                 {/* The header link only when there are sets above it; an empty
                     section's one row is already the search. */}
-                {Array.isArray(mcTracks) && mcTracks.length > 0 && <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" style={{
+                {Array.isArray(mcTracks) && mcTracks.length > 0 && <a href={mcSearchUrl} target="_blank" rel="noopener noreferrer" className="hit" style={{
                   fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
                   color: "var(--ink-2)", textDecoration: "none",
                 }}>SEARCH ↗</a>}
@@ -2202,7 +2202,7 @@ function _ArtistScreenBody({ a, state, setState }) {
 
                 {/* Ticket link (affiliate-wrapped only when TM_AFFILIATE_BASE is set) */}
                 {ev.url && (
-                  <a href={tmAffiliateUrl(ev.url, "artist_shows")} target="_blank" data-plk-ticket="ticketmaster"
+                  <a href={tmAffiliateUrl(ev.url, "artist_shows")} target="_blank" data-plk-ticket="ticketmaster" className="hit"
                     rel={tmAffiliateUrl(ev.url, "artist_shows") !== ev.url ? "sponsored noopener noreferrer" : "noopener noreferrer"} style={{
                     flexShrink: 0,
                     fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
@@ -2299,7 +2299,7 @@ function _ArtistScreenBody({ a, state, setState }) {
                       </div>
                     </div>
                     {sl.url && (
-                      <a href={sl.url} target="_blank" rel="noopener noreferrer" style={{
+                      <a href={sl.url} target="_blank" rel="noopener noreferrer" className="hit" style={{
                         fontFamily: "Geist Mono, monospace", fontSize: 8, letterSpacing: 1.1,
                         color: "var(--ink-2)", textDecoration: "none", flexShrink: 0, marginLeft: 8, marginTop: 2,
                       }}>SETLIST.FM ↗</a>

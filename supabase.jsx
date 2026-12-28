@@ -1178,7 +1178,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky_conflicts_kept_both_v1", "artist_notes_v1", "plursky_moments_v1", "plursky_import_log_v1",
     "plursky_festival_archive_v1", "plursky_recap_archive", "plursky_saved_festivals_v1", "plursky_saved_stages_v1",
     "plursky_map_mypins", "plursky_meetups_v1", "plursky_plan_links_v1", "reminders_v1", "plursky_schedule_watch_v1",
-    "plursky_survey_v1", "wellness", "status_me",
+    "plursky_survey_v1", "plursky_taste_picks_v1", "wellness", "status_me",
     "plursky_pid", "plursky_display_name", "plursky_apple_name", "user_name", "spotify_profile",
     "plursky_plus_active", "plursky_plus_events", "plursky_plus_renewal_v1",
     "plursky_share_count", "plursky_recap_visits_v1",
@@ -1202,7 +1202,7 @@ const _STORAGE_KEY_CLASSES = {
   // through plursky_attended_v2.
   device: ["plursky_set_intervals_*", "plursky_set_taps_*", "plursky_set_manual_*", "plursky_set_summary_*", "plursky_set_practice_*", "plursky_stage_calib_*"],
   cache: [
-    "artist_images_v*", "spotify_matched_ids_v1",
+    "artist_images_v*", "spotify_matched_ids_v1", "plursky_taste_last_v1", "plursky_am_introduced_v1",
     "setlist_*_v*", "yt_*_v2", "mc_*_v*", "lfm_*_v2", "tm_*_v1", "forecast_*", "forecast_hourly_*", "weather_cache", "sb_sc_*", "plursky_packs_v1", "plursky_packs_checked_at",
   ],
   internal: [
@@ -1210,7 +1210,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at",
     "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1",
     "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1",
-    "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
+    "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_spotify_preview", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
     "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1",
   ],
 };
@@ -2093,7 +2093,7 @@ function FriendsCard({ state, setState }) {
                 : (myName ? "You · tap Go live to share" : "Add a name, then go live to share")}
             </div>
           </div>
-          <button onClick={handleToggle} className="duo-btn" style={{
+          <button onClick={handleToggle} className="duo-btn hit" style={{
             background: sharing ? "var(--s3)" : "var(--acc)",
             color: sharing ? "var(--ink)" : "var(--on-acc)",
             minHeight: 40, padding: "0 14px", fontSize: 14, flexShrink: 0,

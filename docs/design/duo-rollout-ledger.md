@@ -1,5 +1,8 @@
 # Duo board rollout: token map and gap ledger
 
+> **History, not the guide.** The purple palette and the fonts below were replaced
+> (charcoal, chalk and teal; Chivo and Geologica). Follow [DESIGN.md](../../DESIGN.md).
+
 The selected dark/light board is `design/system-exploration` @ `6524ccb`
 (`shared/duo-tokens.js`, `shared/duo.css`, `shared/duo.js`, `dark/`, `white/`).
 Production base: `main` @ `5733224` (v388). No separate component spec existed

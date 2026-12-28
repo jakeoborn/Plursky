@@ -137,7 +137,7 @@ function guardProblem(g) {
   const [kind, name] = [g.split(":")[0], g.slice(g.indexOf(":") + 1)];
   if (LAYER[kind]) return runner.includes(LAYER[kind]) ? null : `${LAYER[kind]} is not run by check.mjs`;
   if (kind === "lint") return LINT[name] || ["error", 2].includes([rules[name]].flat()[0]) ? null : `lint rule ${name} is off`;
-  if (kind === "test") return !existsSync(path.join(ROOT, `scripts/${name}.mjs`)) ? `scripts/${name}.mjs is gone` : (verify + ci).includes(`${name}.mjs`) ? null : `scripts/${name}.mjs is not run by verify.mjs`;
+  if (kind === "test") return !existsSync(path.join(ROOT, `scripts/${name}.mjs`)) ? `scripts/${name}.mjs is gone` : (verify + ci + runner).includes(`${name}.mjs`) ? null : `scripts/${name}.mjs is run by neither verify.mjs nor check.mjs`;
   if (kind === "verify") return verify.includes(name) ? null : `verify.mjs has no gate saying "${name}"`;
   if (kind === "ci") return ci.includes(name) ? null : `sanity.yml has no "${name}"`;
   return `unknown kind of check: ${g}`;

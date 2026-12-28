@@ -255,13 +255,125 @@ async function fetchAppleMusicArtists() {
           });
         }
       });
-      if (!json.next || items.length < 100) break;
+      if (!json.next || items.length < 100) {
+        if (!_amStale(epoch)) _amLibrarySeen = {
+          epoch,
+          names: new Set(artists.map(a => _amNorm(a.name)))
+        };
+        break;
+      }
       offset += 100;
     }
     return artists;
   } catch {
     return [];
   }
+}
+var _amPlaysAsked = null;
+var _amLibrarySeen = null;
+var AM_INTRODUCED_KEY = "plursky_am_introduced_v1";
+function _amIntroduced() {
+  try {
+    var l = JSON.parse(localStorage.getItem(AM_INTRODUCED_KEY) || "[]");
+    return new Set(Array.isArray(l) ? l : []);
+  } catch {
+    return new Set();
+  }
+}
+function _amRememberIntroduced(names) {
+  if (_amLibrarySeen?.epoch !== _amEpoch) return;
+  var all = _amIntroduced();
+  for (var n of names.map(_amNorm)) if (n && !_amLibrarySeen.names.has(n)) all.add(n);
+  try {
+    localStorage.setItem(AM_INTRODUCED_KEY, JSON.stringify([...all].slice(-400)));
+  } catch {}
+}
+function fetchAppleMusicPlays() {
+  var ut = localStorage.getItem("am_user_token");
+  if (!ut) return Promise.resolve(null);
+  if (_amPlaysAsked?.epoch !== _amEpoch || _amPlaysAsked.ut !== ut) {
+    var asked = {
+      epoch: _amEpoch,
+      ut,
+      got: _amReadPlays().catch(() => null)
+    };
+    _amPlaysAsked = asked;
+    asked.got.then(got => {
+      if (!got && _amPlaysAsked === asked) _amPlaysAsked = null;
+    });
+  }
+  return _amPlaysAsked.got;
+}
+async function _amReadPlays() {
+  var epoch = _amEpoch;
+  if (_amNative()) {
+    try {
+      await _amNativeTokens(false);
+    } catch {}
+  }
+  var ut = localStorage.getItem("am_user_token");
+  if (!ut || !APPLE_DEV_TOKEN || _amStale(epoch)) return null;
+  var get = async path => {
+    if (_amStale(epoch)) return null;
+    var r = await fetch(`https://api.music.apple.com/v1/${path}`, {
+      headers: {
+        Authorization: `Bearer ${_amDevToken()}`,
+        "Music-User-Token": ut
+      }
+    });
+    return r.ok && !_amStale(epoch) ? (await r.json()).data || [] : null;
+  };
+  var songId = s => s?.type === "songs" ? s.id : s?.attributes?.playParams?.catalogId;
+  var [lately, before, lists] = await Promise.all([get("me/recent/played/tracks?types=songs&limit=30"), get("me/recent/played/tracks?types=songs&limit=20&offset=30"), get("me/library/playlists?limit=100")]);
+  if (!lately && !lists) return null;
+  var text = p => `${p.attributes?.description?.standard || ""} ${p.attributes?.description?.short || ""}`;
+  var isOurs = p => /built with plursky/i.test(text(p));
+  var newest = (lists || []).filter(p => p.attributes?.canEdit).sort((a, b) => String(b.attributes.dateAdded || "").localeCompare(String(a.attributes.dateAdded || "")));
+  var read = [...newest.filter(p => !isOurs(p)).slice(0, 5), ...newest.filter(isOurs).slice(0, 3)];
+  var played = new Set([...(lately || []), ...(before || [])].map(songId).filter(Boolean)),
+    kept = new Set(),
+    built = new Set();
+  for (var p of read) for (var s of (await get(`me/library/playlists/${encodeURIComponent(p.id)}/tracks?limit=100`)) || []) {
+    var id = songId(s);
+    if (id) (isOurs(p) ? built : kept).add(id);
+  }
+  var ids = [...new Set([...played, ...[...kept].slice(0, 200), ...[...built].slice(0, 200)])];
+  var by = new Map(),
+    known = new Set(),
+    ours = new Set();
+  for (var i = 0; i < ids.length; i += 100) {
+    for (var song of (await get(`catalog/us/songs?ids=${ids.slice(i, i + 100).join(",")}&include=artists&fields[songs]=name,artists`)) || []) {
+      for (var a of song.relationships?.artists?.data || []) {
+        var name = a.attributes?.name;
+        if (!name) continue;
+        if (!played.has(song.id) && !kept.has(song.id)) {
+          ours.add(name);
+          continue;
+        }
+        known.add(name);
+        if (built.has(song.id) && !kept.has(song.id)) continue;
+        var e = by.get(a.id) || {
+          name,
+          id: a.id,
+          n: 0
+        };
+        e.n += (played.has(song.id) ? 2 : 0) + (kept.has(song.id) ? 1 : 0);
+        by.set(a.id, e);
+      }
+    }
+  }
+  if (_amStale(epoch)) return null;
+  return {
+    artists: [...by.values()].sort((a, b) => b.n - a.n).map(({
+      name,
+      id
+    }) => ({
+      name,
+      id
+    })),
+    known: [...known],
+    ours: [...ours].filter(n => !known.has(n))
+  };
 }
 function _appleMusicConfigured() {
   return !!APPLE_DEV_TOKEN;
@@ -375,6 +487,10 @@ function _amLog(event, detail) {
 function appleMusicFailureMessage(r) {
   if (!r || r.ok) return "";
   switch (r.reason) {
+    case "no_taste":
+      return "Tap a few acts you love first.";
+    case "no_close":
+      return "Nobody on this lineup sounds close to those acts. Add a few more favorites.";
     case "not_configured":
       return "Apple Music isn't set up in this build.";
     case "not_connected":
@@ -394,6 +510,22 @@ function appleMusicFailureMessage(r) {
     default:
       return `Apple Music playlist failed (${r.reason || "unknown"}).`;
   }
+}
+function _playlistSetOrder(sets) {
+  var timeKey = hhmm => {
+    var h = parseInt(hhmm);
+    return h < 6 ? h + 24 : h;
+  };
+  return [...sets].sort((a, b) => a.day !== b.day ? a.day - b.day : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start) : window.compareSetsByTime(a, b, STAGES));
+}
+var _playlistTracksFor = tier => tier === 3 ? 5 : tier === 2 ? 4 : 3;
+function _amOpensLibraryOnly() {
+  return _amNative() || /iPhone|iPad|iPod/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1;
+}
+var _amOpenTarget = url => _amOpensLibraryOnly() ? "music://music.apple.com/library" : url;
+function openAppleMusicPlaylist(url) {
+  var target = _amOpenTarget(url);
+  if (target !== url) window.location.href = target;else window.open(url, "_blank", "noopener");
 }
 async function createAppleMusicPlaylist(state, opts = {}) {
   var r = await _createAppleMusicPlaylist(state, opts);
@@ -462,21 +594,17 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     ...devHeaders,
     "Music-User-Token": ut
   };
-  var source = opts.source === "attended" || opts.source === "lineup" ? opts.source : "saved";
+  var source = ["attended", "lineup", "taste"].includes(opts.source) ? opts.source : "saved";
   var sourceIds = source === "attended" ? Object.values(window.getAllAttended?.() || {}).flat() : source === "lineup" ? opts.ids || [] : state.saved || [];
   var saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
   var momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
-  if (!saved.length && !momentSongs.length) return {
+  if (source !== "taste" && !saved.length && !momentSongs.length) return {
     ok: false,
     reason: "empty",
     source
   };
-  var timeKey = hhmm => {
-    var h = parseInt(hhmm);
-    return h < 6 ? h + 24 : h;
-  };
-  var sorted = source === "lineup" ? saved : [...saved].sort((a, b) => a.day !== b.day ? a.day - b.day : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start) : window.compareSetsByTime(a, b, STAGES));
-  var trackLimit = tier => source === "lineup" ? 3 : tier === 3 ? 5 : tier === 2 ? 4 : 3;
+  var sorted = source === "lineup" ? saved : _playlistSetOrder(saved);
+  var trackLimit = tier => source === "lineup" ? 3 : _playlistTracksFor(tier);
   var storefront = "us";
   try {
     var sr = await fetch("https://api.music.apple.com/v1/me/storefront", {
@@ -549,7 +677,32 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     for (var i = 0; i < 25; i++) for (var p of pools) if (p[i]) out.push(p[i]);
     return out;
   };
-  var tracks = [];
+  var mix = null;
+  if (source === "taste") {
+    try {
+      mix = await tasteMixFor(state, {
+        ...opts,
+        catalog,
+        onStep: prog
+      });
+    } catch (e) {
+      if (e.status === "stale" || _amStale(epoch)) return disconnected;
+      return {
+        ok: false,
+        reason: "no_tracks",
+        searchFailed: true,
+        message: String(e?.message || e)
+      };
+    }
+    if (!mix.order.length) return {
+      ok: false,
+      reason: mix.seeds.length ? "no_close" : "no_taste"
+    };
+  }
+  var tracks = (mix?.order || []).map(x => ({
+    id: x.song.id,
+    type: "songs"
+  }));
   var seen = new Set();
   var skipped = [];
   var searchErrors = 0,
@@ -596,7 +749,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       }
     }
   }
-  for (var a of sorted) {
+  for (var a of mix ? [] : sorted) {
     if (nameLookupHeld(a.name)) {
       skipped.push({
         name: a.name,
@@ -650,12 +803,13 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   };
   prog("Creating playlist…");
   var CFG = window.FESTIVAL_CONFIG || {};
-  var setCount = source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
+  var setCount = mix ? tasteMixNote(mix) : source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   var dateStr = new Date().toLocaleDateString("en-US", {
     month: "short",
     day: "numeric"
   });
   if (_amStale(epoch)) return disconnected;
+  var name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : mix ? "Your Taste" : source === "lineup" ? "Lineup" : "Plursky"}`;
   var res;
   try {
     res = await fetch("https://api.music.apple.com/v1/me/library/playlists", {
@@ -666,7 +820,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       },
       body: JSON.stringify({
         attributes: {
-          name: opts.soundtrack ? `${CFG.shortName || "Festival"} — Your Weekend` : `${CFG.shortName || "Festival"} — ${source === "lineup" ? "Lineup" : "Plursky"}`,
+          name,
           description: opts.soundtrack ? `${songsMatched} song${songsMatched === 1 ? "" : "s"} you were there for${saved.length ? ` + ${setCount}` : ""} · built with Plursky · ${dateStr}` : `${setCount} · built with Plursky · ${dateStr}`
         },
         relationships: {
@@ -721,16 +875,21 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     id = _j.data?.[0]?.id || null;
   } catch {}
   var url = id ? `https://music.apple.com/library/playlist/${id}` : null;
+  _amPlaysAsked = null;
+  if (mix) rememberTasteMix(mix);
+  _amRememberIntroduced(mix ? mix.acts.filter(a => a.isNew).map(a => a.name) : source === "lineup" ? sorted.flatMap(a => _amActs(a.name)) : []);
   return {
     ok: true,
     service: "apple",
+    mix,
     added: tracks.length,
     missed,
     unchecked,
     skipped,
     songsMatched,
     id,
-    url
+    url,
+    name
   };
 }
 if (window.Capacitor?.isNativePlatform()) {
@@ -752,7 +911,7 @@ function _spotifyRedirectUri() {
   return _isNativeApp() ? SPOTIFY_REDIRECT_NATIVE : SPOTIFY_REDIRECT_WEB;
 }
 var SPOTIFY_REDIRECT = SPOTIFY_REDIRECT_WEB;
-var SPOTIFY_SCOPES = "user-top-read user-follow-read user-library-read";
+var SPOTIFY_SCOPES = "user-top-read user-follow-read user-library-read playlist-modify-private";
 function _randString(n) {
   var chars = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
   var out = "";
@@ -1164,7 +1323,7 @@ async function fetchFollowedEdcArtists(savedIds) {
   var token = await getValidToken();
   if (!token) return [];
   var savedNames = new Set(savedIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean).flatMap(a => _b2bParts(a.name).map(s => s.trim().toLowerCase())));
-  var followedLower = [];
+  var followed = new Set();
   var after = null;
   for (var page = 0; page < 4; page++) {
     try {
@@ -1177,20 +1336,19 @@ async function fetchFollowedEdcArtists(savedIds) {
       if (!res.ok) break;
       var json = await res.json();
       var items = json.artists?.items || [];
-      items.forEach(a => followedLower.push(a.name.toLowerCase()));
+      items.forEach(a => followed.add(_sameActKey(a.name)));
       after = json.artists?.cursors?.after;
       if (!after || items.length < 50) break;
     } catch {
       break;
     }
   }
-  if (!followedLower.length) return [];
+  if (!followed.size) return [];
   var result = [];
   var seen = new Set();
   ARTISTS.forEach(a => {
     if (seen.has(a.id) || nameLookupHeld(a.name)) return;
-    var parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
-    var follows = parts.some(p => followedLower.some(f => f === p || f.includes(p) || p.includes(f)));
+    var follows = _actIsAmong(a.name, followed);
     if (follows && !savedIds.includes(a.id)) {
       seen.add(a.id);
       result.push(a);
@@ -1319,28 +1477,249 @@ async function fetchSpotifyTopArtists(onProgress) {
     return [];
   }
 }
+function _sameActKey(name) {
+  var n = photoLookupName(String(name || ""));
+  return _spotifyNameKey(n) || n.trim().toLowerCase();
+}
+var _actIsAmong = (billed, keys) => [billed, ..._b2bParts(billed)].some(n => keys.has(_sameActKey(n)));
 function matchLineupArtists(spotifyArtists) {
   if (!spotifyArtists?.length) return [];
-  var names = spotifyArtists.map(a => a.name.toLowerCase());
+  var names = new Set(spotifyArtists.map(a => _sameActKey(a.name)));
   var result = [];
   var seen = new Set();
   ARTISTS.forEach(a => {
     if (seen.has(a.id) || nameLookupHeld(a.name)) return;
-    var parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
-    var matches = parts.some(part => names.some(n => part.includes(n) || n.includes(part)));
-    if (!matches) return;
+    if (!_actIsAmong(a.name, names)) return;
     seen.add(a.id);
     result.push(a);
   });
   return result;
 }
+var SPOTIFY_OPEN_TO_ALL = false;
+function _readSpotifyPreview() {
+  try {
+    var v = new URLSearchParams(window.location.search).get("spotify");
+    if (v === "preview") localStorage.setItem("plursky_spotify_preview", "1");
+    if (v === "off") localStorage.removeItem("plursky_spotify_preview");
+  } catch {}
+}
+if (typeof window !== "undefined") _readSpotifyPreview();
+function spotifyConnectOffered() {
+  if (SPOTIFY_OPEN_TO_ALL) return true;
+  try {
+    return localStorage.getItem("plursky_spotify_preview") === "1";
+  } catch {
+    return false;
+  }
+}
+function spotifyPlaylistFailureMessage(r) {
+  if (!r || r.ok) return "";
+  switch (r.reason) {
+    case "empty":
+      return "Save sets first.";
+    case "unlinked":
+      return "We haven't confirmed which artist profiles belong to the acts you saved.";
+    case "no_tracks":
+      return r.searchFailed ? "Couldn't reach Spotify. Check your connection and try again." : "Spotify has no songs for the acts you saved.";
+    case "reconnect":
+      return "Spotify needs your permission to add a playlist. Tap to connect again.";
+    case "disconnected":
+      return "Spotify is disconnected.";
+    case "items_fail":
+      return "Spotify made the playlist but didn't take the songs. Try again.";
+    default:
+      return `Spotify refused the playlist (${r.status || "network"}). Try again.`;
+  }
+}
+async function createSpotifyPlaylist(state, opts = {}) {
+  var r;
+  try {
+    r = await _createSpotifyPlaylist(state, opts);
+  } catch (e) {
+    r = {
+      ok: false,
+      reason: e?.reason || "create_fail",
+      status: e?.status
+    };
+  }
+  if (!r.ok) r.userMessage = spotifyPlaylistFailureMessage(r);
+  return r;
+}
+async function _createSpotifyPlaylist(state, opts) {
+  var epoch = _spotifyEpoch;
+  var stop = (reason, status) => {
+    throw Object.assign(new Error(reason), {
+      reason,
+      status
+    });
+  };
+  var live = () => {
+    if (epoch !== _spotifyEpoch) stop("disconnected");
+  };
+  var sets = _playlistSetOrder((state.saved || []).map(id => ARTISTS.find(a => a.id === id)).filter(Boolean));
+  if (!sets.length) return {
+    ok: false,
+    reason: "empty"
+  };
+  var granted = (localStorage.getItem("spotify_auth_scopes") || "").split(/\s+/);
+  if (!granted.includes("playlist-modify-private")) return {
+    ok: false,
+    reason: "reconnect"
+  };
+  var headers = async () => {
+    var token = await getValidToken();
+    live();
+    if (!token) stop("reconnect");
+    return {
+      Authorization: "Bearer " + token,
+      "Content-Type": "application/json"
+    };
+  };
+  var settle = async ask => {
+    var _loop3 = async function () {
+        var res = await ask(await headers());
+        live();
+        var wait = parseInt(res.headers.get("Retry-After")) || 1;
+        if (res.status !== 429 || attempt >= 3 || wait > 10) return {
+          v: res
+        };
+        await new Promise(done => setTimeout(done, wait * 1000));
+        live();
+      },
+      _ret3;
+    for (var attempt = 0;; attempt++) {
+      _ret3 = await _loop3();
+      if (_ret3) return _ret3.v;
+    }
+  };
+  var uris = [],
+    skipped = [];
+  var searches = 0,
+    searchErrors = 0;
+  var actSongs = async act => {
+    var q = encodeURIComponent(`artist:"${act.replace(/"/g, "")}"`);
+    var res = await settle(h => fetch(`https://api.spotify.com/v1/search?type=artist,track&limit=10&q=${q}`, {
+      headers: h
+    }));
+    if (res.status === 401) stop("reconnect", 401);
+    if (!res.ok) throw Object.assign(new Error("search"), {
+      search: true
+    });
+    var d = await res.json();
+    live();
+    var artist = _spotifyExactArtist(d.artists?.items, act);
+    return artist ? (d.tracks?.items || []).filter(t => t?.uri && (t.artists || []).some(a => a.id === artist.id)).map(t => t.uri) : [];
+  };
+  for (var set of sets) {
+    if (nameLookupHeld(set.name)) {
+      skipped.push({
+        name: set.name,
+        reason: "unlinked"
+      });
+      continue;
+    }
+    opts.onProgress?.(`Finding ${actDisplayName(set.name)}…`);
+    searches++;
+    try {
+      var pools = [];
+      for (var act of _amActs(set.name)) {
+        var own = await actSongs(act);
+        if (own.length) pools.push(own);else for (var part of _amJointActs(act)) pools.push(await actSongs(part));
+      }
+      var pool = [];
+      for (var i = 0; i < 10; i++) for (var p of pools) if (p[i] && !uris.includes(p[i]) && !pool.includes(p[i])) pool.push(p[i]);
+      if (pool.length) uris.push(...pool.slice(0, _playlistTracksFor(set.tier)));else skipped.push({
+        name: set.name,
+        reason: pools.some(p => p.length) ? "duplicates_only" : "no_match"
+      });
+    } catch (e) {
+      if (e.reason) throw e;
+      searchErrors++;
+      skipped.push({
+        name: set.name,
+        reason: "search_fail"
+      });
+    }
+  }
+  if (!uris.length && !searches) return {
+    ok: false,
+    reason: "unlinked",
+    skipped
+  };
+  if (!uris.length) return {
+    ok: false,
+    reason: "no_tracks",
+    skipped,
+    searchFailed: searchErrors === searches
+  };
+  opts.onProgress?.("Creating playlist…");
+  var n = sets.length;
+  var made = await settle(h => fetch("https://api.spotify.com/v1/me/playlists", {
+    method: "POST",
+    headers: h,
+    body: JSON.stringify({
+      name: `${window.FESTIVAL_CONFIG?.shortName || "Festival"} — Plursky`,
+      description: `From ${n} set${n === 1 ? "" : "s"} you saved in Plursky`,
+      public: false
+    })
+  }));
+  if (made.status === 401 || made.status === 403) return {
+    ok: false,
+    reason: "reconnect",
+    status: made.status,
+    skipped
+  };
+  if (!made.ok) return {
+    ok: false,
+    reason: "create_fail",
+    status: made.status,
+    skipped
+  };
+  var list = await made.json();
+  live();
+  var url = list.external_urls?.spotify || `https://open.spotify.com/playlist/${list.id}`;
+  var _loop4 = async function (_i3) {
+      var put = await settle(h => fetch(`https://api.spotify.com/v1/playlists/${list.id}/items`, {
+        method: "POST",
+        headers: h,
+        body: JSON.stringify({
+          uris: uris.slice(_i3, _i3 + 100)
+        })
+      }));
+      if (!put.ok) return {
+        v: {
+          ok: false,
+          reason: "items_fail",
+          status: put.status,
+          skipped,
+          url
+        }
+      };
+    },
+    _ret4;
+  for (var _i3 = 0; _i3 < uris.length; _i3 += 100) {
+    _ret4 = await _loop4(_i3);
+    if (_ret4) return _ret4.v;
+  }
+  return {
+    ok: true,
+    added: uris.length,
+    skipped,
+    url,
+    missed: skipped.filter(x => x.reason === "no_match").length,
+    unchecked: skipped.filter(x => x.reason === "search_fail").length
+  };
+}
 Object.assign(window, {
   startSpotifyAuth,
   ensureSpotifyProfile,
   getSpotifyProfileSync,
+  createSpotifyPlaylist,
+  spotifyConnectOffered,
   connectAppleMusic,
   disconnectAppleMusic,
   createAppleMusicPlaylist,
+  openAppleMusicPlaylist,
   appleMusicFailureMessage,
   _amPickArtistSongs,
   _amPickArtist,

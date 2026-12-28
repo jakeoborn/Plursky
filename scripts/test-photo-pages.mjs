@@ -165,6 +165,10 @@ const jobs = {
     ok(!/—/.test(await music.page.locator('[data-music-faces]').textContent()), `${tag}: a tile prints a dash for a genre`);
     // Nothing saved: the playlist is still there to build, from the lineup.
     ok(await music.page.locator('[data-soundtrack-card] button', { hasText: 'Build lineup playlist' }).count() === 1, `${tag}: no lineup playlist to build with nothing saved`);
+    // Favorites to tap, one name each, and any other artist by typing.
+    const chips = await music.page.locator('[data-taste-faces] button').allTextContents();
+    ok(chips.length === 9 && !chips.some(c => /b2b/i.test(c)) && await music.page.locator('[data-taste-mix] input').count() === 1, `${tag}: faces to tap: ${chips.join(', ')}`);
+    ok(await music.page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${tag}: Music scrolls sideways`);
     await music.done(tag);
     const recap = await open(`?f=${id}&tab=recap`, { fid: id, width });
     await recap.page.locator('[data-recap-empty] [data-recap-lineup]').waitFor({ timeout: 20000 });

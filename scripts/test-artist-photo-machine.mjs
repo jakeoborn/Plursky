@@ -171,7 +171,7 @@ try {
     window.__apRoot = ReactDOM.createRoot(el);
     window.__apRender = (name, other) => window.__apRoot.render(React.createElement(function Probe() {
       const p = useArtistPhotoMachine(name, { canFetch: () => true, lookup: n => new Promise(res => window.__ap.lookups.push({ n, res })) });
-      const q = useArtistPhoto(other);
+      const q = useArtistPhotoMachine(other).url;
       window.__ap.snaps.main = { status: p.status, url: p.url };
       return React.createElement('i', { id: 'ap-out', 'data-status': p.status, 'data-url': p.url || '', 'data-other': q || '' });
     }));
@@ -198,7 +198,7 @@ try {
   await sleep(150);
   const m3 = await read();
   check(m3.url === 'https://i.scdn.co/image/written', `a late lookup answer replaced the written photo (${m3.url})`);
-  // Name change re-asks: useArtistPhoto for a cached act, then another.
+  // Name change re-asks: the machine for a cached act, then another.
   const two = await page.evaluate(() => {
     const ok = x => x.start && !/\bb2b\b/i.test(x.name) && !getPermanentArtistImage(x.name);
     const [a, b] = window.ARTISTS.filter(ok).slice(5, 7).map(x => x.name);
@@ -212,8 +212,8 @@ try {
   await page.evaluate(({ name, b }) => window.__apRender(name, b), { name, b: two[1] });
   await sleep(150);
   const n2 = await read();
-  check(n1.other === 'https://i.scdn.co/image/first', `control: useArtistPhoto did not show the first act's cached photo (${n1.other})`);
-  check(n2.other === 'https://i.scdn.co/image/second', `useArtistPhoto kept the previous act's photo after the name changed (${n2.other})`);
+  check(n1.other === 'https://i.scdn.co/image/first', `control: the machine did not show the first act's cached photo (${n1.other})`);
+  check(n2.other === 'https://i.scdn.co/image/second', `the machine kept the previous act's photo after the name changed (${n2.other})`);
   // Unmount: later events are not accepted and nothing throws.
   await page.evaluate(() => window.__apRoot.unmount());
   await page.evaluate(n => { putArtistImage(n, 'https://i.scdn.co/image/after', 'spotify', { spotifyId: 'Z' }); window.dispatchEvent(new Event('online')); }, name);

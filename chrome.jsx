@@ -506,7 +506,7 @@ function _pruneArtistImageStore(store, now = Date.now()) {
   return changed;
 }
 
-// Tells mounted readers (the hero, useArtistPhoto) which names were just
+// Tells mounted readers (the artist hero) which names were just
 // written: the strip's photo queue can cache an artist after they mounted.
 const ARTIST_IMAGES_WRITTEN = "plursky:artist-images-written";
 // entries: [{ name, url, source, spotifyId? }]. ifAbsent: keep a showable
@@ -537,8 +537,8 @@ function putArtistImage(name, url, source, opts = {}) {
 }
 
 // Expiry while the app stays open: a timer fires when the oldest Spotify
-// entry turns 24 h, prunes storage, and tells mounted consumers (the hero,
-// useArtistPhoto) to drop what they hold, so a session left running for days
+// entry turns 24 h, prunes storage, and tells the mounted artist hero to
+// drop what it holds, so a session left running for days
 // never keeps showing a Spotify image past its TTL. iOS suspends timers in the
 // background, so a return to the foreground re-checks too.
 const ARTIST_IMAGES_EXPIRED = "plursky:artist-images-expired";
@@ -596,45 +596,14 @@ function SpotifyFullLogo({ height = 21, title = "Spotify" }) {
   );
 }
 
-// The credit under a list of faces: Spotify's policy wants its photos
-// attributed with its logo, and a 34 px face has no room for one, so a list
-// that shows any Spotify photo ends with this line (the artist hero carries
-// its own logo). Re-checks when a photo for one of the names is written.
-function SpotifyPhotoCredit({ names }) {
-  const list = (names || []).filter(Boolean);
-  const has = () => list.some(n => getArtistImage(n)?.source === "spotify");
-  const [show, setShow] = React.useState(has);
-  const sig = list.join("|");
-  React.useEffect(() => {
-    setShow(has());
-    const on = () => setShow(has());
-    window.addEventListener(ARTIST_IMAGES_WRITTEN, on);
-    window.addEventListener(ARTIST_IMAGES_EXPIRED, on);
-    return () => { window.removeEventListener(ARTIST_IMAGES_WRITTEN, on); window.removeEventListener(ARTIST_IMAGES_EXPIRED, on); };
-  }, [sig]);
-  if (!show) return null;
-  return (
-    <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" data-spotify-attribution="list"
-      aria-label="Artist photos from Spotify" style={{
-        display: "flex", alignItems: "center", gap: 8, padding: "14px 0 6px", color: "var(--ink-2)",
-        fontSize: 12, textDecoration: "none",
-      }}>
-      <span>Artist photos from</span><SpotifyFullLogo height={21} />
-    </a>
-  );
-}
-
-// ── Artist photo cache + rate-limited Spotify fetch ──────────
-// One fetch at a time, 150 ms apart — avoids Spotify 429s when
-// the full lineup loads. Reads localStorage cache first (instant).
-// A connected listener searches with their own token; everyone else asks
-// Plursky's spotify-artist-image function, which searches with the app's own
-// key (supabase/functions/spotify-artist-image). Both keep only an exact name
-// match, so a near name never borrows another act's face, and both store the
-// URL under the same 24 h Spotify rule.
-const _photoQueue = [];
-let   _photoActive = false;
-
+// ── Artist photo from Spotify ────────────────────────────────
+// Only the artist page asks for one: there it is shown whole, with Spotify's
+// logo linking to that artist (Spotify's policy wants both beside every photo,
+// and a 40 px face in a list has room for neither). Lists use our own reviewed
+// photos or initials. A connected listener searches with their own token;
+// everyone else asks Plursky's spotify-artist-image function, which searches
+// with the app's own key (supabase/functions/spotify-artist-image). Both keep
+// only an exact name match, and both store the URL under the 24 h Spotify rule.
 const SPOTIFY_PHOTO_PROXY_URL = "https://pzoijbqsbbwyuyjinjtj.functions.supabase.co/spotify-artist-image";
 // Off for the rest of the session once the function says it is not set up
 // (or is not deployed), and paused after a rate limit, so a full lineup does
@@ -703,35 +672,8 @@ function _fetchProxyPhoto(billed) {
   }).catch(() => null);
 }
 
-function _drainPhotoQueue() {
-  if (_photoActive || !_photoQueue.length) return;
-  _photoActive = true;
-  const { name, resolve } = _photoQueue.shift();
-  const next = () => { _photoActive = false; setTimeout(_drainPhotoQueue, 150); };
-  if (!_spotifyTokenValid()) {
-    if (!_photoProxyUsable()) { _photoActive = false; resolve(null); _drainPhotoQueue(); return; }
-    _fetchProxyPhoto(name).then(hit => resolve(hit ? hit.url : null)).finally(next);
-    return;
-  }
-  const look = photoLookupName(name);
-  fetch(
-    `https://api.spotify.com/v1/search?q=${encodeURIComponent(look)}&type=artist&limit=10`,
-    { headers: { Authorization: "Bearer " + localStorage.getItem("spotify_token") } }
-  ).then(r => r.ok ? r.json() : null).then(d => {
-    const match = _spotifyExactArtist(d?.artists?.items, look);
-    const img = match?.images?.[0]?.url || null;
-    if (img) putArtistImage(name, img, "spotify", { spotifyId: match.id });
-    resolve(img);
-  }).catch(() => resolve(null)).finally(next);
-}
-
-function _queuePhoto(name) {
-  if (nameLookupHeld(name)) return Promise.resolve(null);
-  return new Promise(resolve => { _photoQueue.push({ name, resolve }); _drainPhotoQueue(); });
-}
-
 // ── Artist photo machine ─────────────────────────────────────────────────────
-// One table for the swatch/strip hook and the artist hero, in useMomentMedia's
+// One table for the artist hero, in useMomentMedia's
 // vocabulary (spotify.jsx):
 //   none        no photo asked for: no name, or no way to look one up (no
 //               Spotify token, or a consumer that only looks up on mount).
@@ -743,8 +685,7 @@ function _queuePhoto(name) {
 //   offline     the lookup was REJECTED (not navigator.onLine). Retries on
 //               the browser's online event. The hero's search reaches it when
 //               the request itself fails; a missing token is not offline, it
-//               is none. The photo queue resolves null on a failed request,
-//               so the swatch ends in unavailable.
+//               is none.
 //   error       the store itself threw. Leaves on RETRY or a param change.
 // The machine subscribes to the cache's own events (ARTIST_IMAGES_WRITTEN for
 // this name, ARTIST_IMAGES_EXPIRED); a consumer never wires them. A lookup
@@ -892,26 +833,16 @@ function useArtistPhotoMachine(name, { key = name, lookup = null, canFetch = () 
   return { url: snap.ctx.url, status: snap.state, retry, rec: snap.ctx.rec, source: snap.ctx.source, report, fail, noLookup };
 }
 
-// The swatch/strip photo: a URL string or null, as its four callers expect.
-// Spotify (24 h rule) is the only lookup, through the photo queue: the
-// listener's own token when connected, Plursky's photo function otherwise.
-// With no photo the swatch keeps its gradient and initials.
-function useArtistPhoto(name) {
-  return useArtistPhotoMachine(name, { lookup: _queuePhoto, canFetch: () => _spotifyTokenValid() || _photoProxyUsable() }).url;
-}
-
-// Artist color swatch — shows Spotify headshot when available,
-// falls back to gradient + initials.
+// Artist swatch: our own reviewed photo, or initials. Never a Spotify photo
+// (artist page only).
 function ArtistSwatch({ artist, size = 44 }) {
-  const photo = useArtistPhoto(artist.name);
-  const rec = getArtistImage(artist.name);
-  // Spotify's artwork is shown whole, corners 4px at most, never in a circle.
-  const whole = !!photo && rec?.source === "spotify";
+  const rec = getPermanentArtistImage(artist.name);
+  const photo = rec && rec.url;
   // Letters and digits only: "Wooli (Sunset Set)" is "WS", not "W(".
   const initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return (
-    <div data-photo-source={photo ? (rec?.source || "") : "initials"} style={{
-      width: size, height: size, borderRadius: whole ? 4 : size,
+    <div data-photo-source={rec ? rec.source : "initials"} style={{
+      width: size, height: size, borderRadius: size,
       // Field Mode: a real photo, or a plain surface with initials. Never the
       // generated gradient in artist.img.
       background: "var(--paper-3)",
@@ -925,8 +856,7 @@ function ArtistSwatch({ artist, size = 44 }) {
       {photo
         ? <img src={photo} alt={artist.name} style={{
             position: "absolute", inset: 0, width: "100%", height: "100%",
-            objectFit: whole ? "contain" : "cover", objectPosition: whole ? "center" : "center 15%",
-            ...(!whole && rec && rec.url === photo ? artistFaceStyle(rec) : null),
+            objectFit: "cover", objectPosition: "center 15%", ...artistFaceStyle(rec),
           }}/>
         : initials}
     </div>
@@ -957,7 +887,7 @@ const fieldIconBtn = {
   color: "var(--ink)", cursor: "pointer",
 };
 
-// The one dominant action on a screen is kind="primary" (the purple fill).
+// The one dominant action on a screen is kind="primary" (the accent fill).
 function FieldButton({ children, onClick, kind = "primary", style, ...rest }) {
   const primary = kind === "primary";
   return (
@@ -1062,8 +992,8 @@ function FieldSheet({ title, eyebrow, footer, onClose, children }) {
 // shared pieces. Styles are the duo-* classes in index.html; every colour is
 // a mode token, so nothing here reads the mode.
 
-// An act's face: the artist's Spotify photo (transient, 24 h, via
-// useArtistPhoto) or their initials. A b2b is two whole faces overlapped in
+// An act's face: our own reviewed photo or their initials, never a Spotify
+// photo (artist page only). A b2b is two whole faces overlapped in
 // the same footprint; a 3+ chain shows its first two. ring: "on" = on your
 // plan, "cl" = in a clash.
 // Billings join members with "b2b", "with" or a spaced "+" ("Allen Watts +
@@ -1097,10 +1027,10 @@ function _duoFaceAccent() {
 // `tone` tints the initials with another colour than the festival's own (the
 // Lineup passes the stage's hue, so an act with no photo still says where).
 function DuoFace({ name, size, ring = "", style, className = "", tone = /** @type {string|null} */ (null) }) {
-  const resolved = useArtistPhoto(name);
-  const rec = getArtistImage(name);
-  // A URL is not bytes: offline, a ledger portrait the SW never cached (or a
-  // Spotify URL, which it never persists) fails to load. Remember the src that
+  const rec = getPermanentArtistImage(name);
+  const resolved = rec && rec.url;
+  // A URL is not bytes: offline, a ledger portrait the SW never cached fails
+  // to load. Remember the src that
   // failed and show initials for it, never a broken image (#329 review).
   const [failed, setFailed] = React.useState(null);
   const photo = resolved && resolved !== failed ? resolved : null;
@@ -1108,7 +1038,7 @@ function DuoFace({ name, size, ring = "", style, className = "", tone = /** @typ
     <span className={`duo-av ${ring} ${className}`.trim()} aria-hidden="true" data-face={name}
       data-photo-source={photo ? (rec?.source || "") : "initials"} data-tone={!photo && tone ? "" : undefined}
       style={{ ...(!photo && (tone || _duoFaceAccent()) ? { "--face-acc": tone || _duoFaceAccent() } : {}), ...(size ? { width: size, height: size, fontSize: Math.round(size * 0.32) } : {}), ...style }}>
-      {photo ? <img src={photo} alt="" style={rec && rec.url === photo && rec.source !== "spotify" ? artistFaceStyle(rec) : null} onError={() => setFailed(photo)} /> : _duoInitials(name)}
+      {photo ? <img src={photo} alt="" style={artistFaceStyle(rec)} onError={() => setFailed(photo)} /> : _duoInitials(name)}
     </span>
   );
 }
@@ -4507,8 +4437,8 @@ function plurskyHaptic(style = "LIGHT") {
 
 Object.assign(window, {
   ScreenFrame, ScrollBody, TopBar, TabBar, Pill, ArtistSwatch, Wordmark,
-  photoLookupName, useArtistPhoto, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistHeroPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
-  PhotoCreditLink, SpotifyFullLogo, SpotifyPhotoCredit, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
+  photoLookupName, useArtistPhotoMachine, ARTIST_PHOTO_MACHINE, artistFaceStyle, artistHeroPosition, getArtistImage, getShareableArtistImage, putArtistImage, putArtistImages,
+  PhotoCreditLink, SpotifyFullLogo, SPOTIFY_IMAGE_TTL_MS, _fetchProxyPhoto, nameLookupHeld, _photoProxyUsable, _spotifyExactArtist,
   useInstallPrompt, InstallBanner,
   useNotifications, NotificationsCard, scheduleReminders,
   getAllAttended, getAttendedStore, getAttendedForNight, getAttendedCount, markAttended, unmarkAttended,
