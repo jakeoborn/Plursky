@@ -2856,6 +2856,22 @@ for (const [script, label] of [
   }
 }
 
+// ── 1z-b0. Spotify's Developer Policy, the parts code can break ───────────
+// What a Spotify review refuses an app for: their "Wrapped" name, songs or
+// previews put to video, their numbers kept or turned into scores, more
+// permissions than are used, and data that outlives a disconnect.
+{
+  console.log("▸ Spotify policy gate — no Wrapped, no previews, no stats kept, smallest scopes, disconnect deletes");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-spotify-policy.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`spotify policy gate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-b1. Apple Music signs in natively in the iPhone app ────────────────
 // Inside the app the MusicKit web sign-in can't post back to
 // capacitor://localhost, so the AppleMusicNative plugin supplies both tokens.

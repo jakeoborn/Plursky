@@ -217,25 +217,7 @@ try {
   check(await late(fresh[0]), "control: a linked act's sheet shows its mix when the answer arrives");
   check(!(await late(fresh[1], held[1])), "an unlinked act never shows the previous act's late answer");
 
-  // Previews: one visit, one sound. Leaving stops it, and an answer from an
-  // earlier visit to the same act never starts by itself.
-  await page.evaluate(() => {
-    window.__sounds = [];
-    window.Audio = class { constructor(u) { this.on = false; this.volume = 1; window.__sounds.push(this); } play() { this.on = true; return Promise.resolve(); } pause() { this.on = false; } };
-    window.fetchPreviewUrl = n => new Promise(ok => setTimeout(() => ok({ url: "data:,", name: n }), 700));
-    localStorage.setItem("spotify_token", "test"); localStorage.setItem("spotify_expires", String(Date.now() + 3600000));
-  });
   const go = a => page.evaluate(id => window._pushNav({ artist: id }), a.id);
-  const sounding = () => page.evaluate(() => window.__sounds.filter(s => s.on).length);
-  const play = page.getByRole("button", { name: "Play preview" });
-  await go(fresh[2]); await play.click(); await page.waitForTimeout(1000);
-  check(await sounding() === 1, "control: the preview plays on a linked act");
-  await go(held[1]); await page.waitForTimeout(700);
-  await page.waitForFunction(() => !window.__sounds.some(s => s.on) && !document.querySelector('[aria-label="Pause preview"]'), null, { timeout: 8000 }).catch(() => {});
-  check(await sounding() === 0 && await page.getByRole("button", { name: "Pause preview" }).count() === 0, "moving to an unlinked act stops the preview and its Pause button");
-  await go(fresh[3]); await play.click(); await go(held[1]); await page.waitForTimeout(100); await go(fresh[3]); await page.waitForTimeout(1100);
-  check(await sounding() === 0, "an abandoned request does not start playing on the next visit");
-  await page.evaluate(() => { for (let i = 0; i < 5; i++) window._popNav(); localStorage.removeItem("spotify_token"); }); await page.waitForTimeout(300);
 
   // Last.fm's similar artists: a namesake is not the unlinked act.
   const similar = (a, names) => page.evaluate(([a, names]) => {
@@ -248,16 +230,11 @@ try {
   check(web === "1", `the similar-artists web links the linked act only (got ${web})`);
   await page.evaluate(() => window._popNav()); await page.waitForTimeout(300);
 
-  // The recap reads cached Spotify numbers by name, and the playlist message
-  // speaks only for acts it searched.
-  const words = await page.evaluate(([h, f]) => {
-    localStorage.setItem("spotify_artist_data_v1", JSON.stringify({ [h.name.toLowerCase()]: { popularity: 9 }, [f.name.toLowerCase()]: { popularity: 50 } }));
-    window.markAttended(String(h.day), h.id); window.markAttended(String(f.day), f.id);
-    const r = _computeRecap({ saved: [] });
+  // The playlist message speaks only for acts it searched.
+  const words = await page.evaluate(() => {
     const msg = skipped => appleMusicFailureMessage({ ok: false, reason: "no_tracks", skipped });
-    return { caught: r.caughtArtists?.length, gem: r.hiddenGem?.name, top: r.topByPop?.name, msg: msg([{ name: "Held", reason: "unlinked" }, { name: "Asked", reason: "no_match" }]), none: appleMusicFailureMessage({ ok: false, reason: "unlinked" }) };
-  }, [held[0], free[0]]);
-  check(words.gem === free[0].name && words.top === free[0].name, `the recap ignores a namesake's popularity (got ${JSON.stringify(words)})`);
+    return { msg: msg([{ name: "Held", reason: "unlinked" }, { name: "Asked", reason: "no_match" }]), none: appleMusicFailureMessage({ ok: false, reason: "unlinked" }) };
+  });
   check(/credited to Asked\.$/.test(words.msg) && /haven't confirmed/.test(words.none), `the playlist message names only acts it searched (got ${words.msg})`);
   check(errors.length === 0, `no page errors (got ${JSON.stringify(errors.slice(0, 3))})`);
   if (process.argv[2]) {   // screenshots, by hand only

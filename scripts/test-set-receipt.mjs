@@ -164,7 +164,8 @@ const MUT = [
   ["chrome", "delete runs[fid];", ""],
   ["chrome", "delete calib[fid];", ""],
   ["chrome", "|| !Array.isArray(ds.artists)", ""],
-  ["chrome", "for (var _k3 of _SET_SUMMARY_FIELDS) if (v[_k3] !== undefined) row[_k3] = v[_k3];", "Object.assign(row, v);"],
+  // The compiler numbers this loop's variable, so its name is read, not written here.
+  ["chrome", (CHROME.match(/for \(var (_k\d*) of _SET_SUMMARY_FIELDS\) if \(v\[\1\] !== undefined\) row\[\1\] = v\[\1\];/) || ["the summary field loop"])[0], "Object.assign(row, v);"],
   ["chrome", "if (kept && kept[a.id]) {", "if (false) {"],
   ["chrome", "delete kept[festivalId];", ""],
   ["chrome", "!kept[a.id] && !attended.has(a.id)", "!attended.has(a.id)"],

@@ -6,8 +6,6 @@ function SpotifyScreen({ state, setState }) {
   const connected = state.spotifyConnected;
   const [spotifyArtists,  setSpotifyArtists]  = React.useState(null);
   const [saveFlash,         setSaveFlash]         = React.useState(false);
-  const [playlistCount,     setPlaylistCount]     = React.useState(null);
-  const [showAllArtists,  setShowAllArtists]  = React.useState(false);
   const [scanProgress,    setScanProgress]    = React.useState("");
 
   // Apple Music state
@@ -17,13 +15,14 @@ function SpotifyScreen({ state, setState }) {
   const [amError,     setAmError]     = React.useState("");
 
   React.useEffect(() => {
-    if (!connected) { setSpotifyArtists([]); setPlaylistCount(null); setScanProgress(""); return; }
+    if (!connected) { setSpotifyArtists([]); setScanProgress(""); return; }
+    const epoch = _spotifyEpoch;
     fetchSpotifyTopArtists((msg) => setScanProgress(msg)).then(artists => {
+      if (epoch !== _spotifyEpoch) return;   // disconnected while the scan ran
       setScanProgress("");
-      if (artists === null) { setState({ ...state, spotifyConnected: false }); }
+      if (artists === null) { setState(s => ({ ...s, spotifyConnected: false })); }
       else {
         setSpotifyArtists(artists);
-        setPlaylistCount(artists._playlistCount ?? null);
         try {
           const ids = matchLineupArtists(artists).map(a => a._realId || a.id);
           localStorage.setItem('spotify_matched_ids_v1', JSON.stringify(ids));
@@ -80,13 +79,6 @@ function SpotifyScreen({ state, setState }) {
   const amMatched = amArtists ? matchLineupArtists(amArtists) : [];
 
   const matched  = matchLineupArtists(spotifyArtists);
-  const { topGenres, stageRecs } = spotifyArtists?.length
-    ? analyzeGenres(spotifyArtists)
-    : { topGenres: [], stageRecs: [] };
-  const maxCount    = topGenres[0]?.count || 1;
-  const discoveries = spotifyArtists?.length
-    ? getDiscoveries(spotifyArtists, matched, state.saved, 8)
-    : [];
   const fallback    = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   // No matches yet: the bill's big names, as photos. The plain rows stay for a
   // lineup with too few reviewed photos to fill the tiles.
@@ -113,52 +105,26 @@ function SpotifyScreen({ state, setState }) {
       <ScrollBody data-duo-music style={{ padding: "10px 20px 94px" }}>
 
         {/* ── Soundtrack card ─────────────────────────────── */}
-        {/* Spotify is no longer offered as a connection. A listener who
-            linked it before keeps their matches and can disconnect here;
-            everyone else sees this card only when there is a playlist to
-            build from saved sets or from songs found in their moments. */}
-        {(connected || savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && <div style={{
+        {/* Shown only when there is a playlist to build, from saved sets or
+            from songs found in their moments. */}
+        {(savedInLineup(state.saved).length > 0 || (window._collectMomentSongs?.() || []).length > 0) && <div style={{
           borderRadius: 20, padding: 20,
           background: "var(--paper-2)",
           color: "var(--ink)", marginBottom: 20,
           position: "relative", overflow: "hidden",
         }}>
           <SoundtrackBand saved={state.saved} />
-          {connected && <svg width="36" height="36" viewBox="0 0 24 24" style={{ position: "absolute", top: 16, right: 16 }}>
-            <circle cx="12" cy="12" r="11" fill="var(--spotify)"/>
-            <path d="M6 10 Q12 8 18 11" stroke="var(--paper)" strokeWidth="1.6" strokeLinecap="round" fill="none"/>
-            <path d="M7 13 Q12 11.5 17 14" stroke="var(--paper)" strokeWidth="1.4" strokeLinecap="round" fill="none"/>
-            <path d="M8 15.8 Q12 14.5 16 16.5" stroke="var(--paper)" strokeWidth="1.2" strokeLinecap="round" fill="none"/>
-          </svg>}
-
           <div className="duo-label duo-ink2" style={{ marginBottom: 8, maxWidth: "calc(100% - 48px)" }}>
-            {connected ? "SPOTIFY CONNECTED" : "YOUR SOUNDTRACK"}
+            YOUR SOUNDTRACK
           </div>
           <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 10, maxWidth: "78%" }}>
-            {connected
-              ? <>Your lineup is <span style={{ fontStyle: "italic" }}>personalised</span></>
-              : <>Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span></>}
+            Your saved sets, as a <span style={{ fontStyle: "italic" }}>playlist</span>
           </div>
           <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 16 }}>
-            {connected
-              ? matched.length
-                ? `${matched.length} artists match · scanned top, recent, liked songs${playlistCount > 0 ? ` + ${playlistCount} playlist${playlistCount === 1 ? "" : "s"}` : ""}.`
-                : spotifyArtists === null ? "Loading your taste…" : "No direct matches — showing genre-based picks below."
-              : "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."}
+            Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist.
           </div>
 
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
-            {connected && matched.length > 0 && (
-              <button onClick={handleSaveAll} style={{
-                background: saveFlash ? "var(--signal)" : "var(--spotify)",
-                color: saveFlash ? "var(--on-signal)" : "var(--on-spotify)", border: "none",
-                borderRadius: 999, padding: "10px 16px", cursor: "pointer",
-                fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 600,
-                transition: "background 0.3s",
-              }}>
-                {saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`}
-              </button>
-            )}
             {savedInLineup(state.saved).length > 0 && <AppleMusicPlaylistButton state={state} />}
             {/* "Your Weekend Soundtrack" — appears once Shazam has confirmed
                 songs in your moments: the real tracks you were there for,
@@ -166,24 +132,8 @@ function SpotifyScreen({ state, setState }) {
             {(window._collectMomentSongs?.() || []).length > 0 && (
               <AppleMusicPlaylistButton state={state} soundtrack />
             )}
-            {connected && <button
-              onClick={() => disconnectSpotify(setState, state)}
-              style={{
-                background: "rgba(var(--spotify-rgb),0.2)",
-                color: "var(--ink)",
-                border: "1px solid rgba(var(--spotify-rgb),0.5)",
-                borderRadius: 999, padding: "10px 16px", cursor: "pointer",
-                fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 500,
-                transition: "all 0.3s var(--ease-spring)",
-                animation: spotifyArtists === null ? "savePop 1.2s ease-in-out infinite" : undefined,
-              }}>
-              {spotifyArtists === null ? "Loading…" : "Disconnect Spotify"}
-            </button>}
           </div>
         </div>}
-
-        {/* ── Followed artists nudge ────────────────────── */}
-        {connected && <FollowedNudge state={state} setState={setState} />}
 
         {/* ── Apple Music card ──────────────────────────── */}
         {/* Hidden entirely until a dev token is wired — the previous
@@ -261,107 +211,54 @@ function SpotifyScreen({ state, setState }) {
           )}
         </div>}
 
-        {/* ── Harmony score ──────────────────────────────── */}
-        {connected && spotifyArtists !== null && (
-          <div style={{
-            borderRadius: 16, padding: "14px 16px", marginBottom: 20,
-            background: "var(--paper-2)", border: "1px solid var(--line)",
-          }}>
-            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 8 }}>
-              <div>
-                <div className="serif" style={{ fontSize: 20, lineHeight: 1, letterSpacing: -0.3 }}>Harmony score</div>
-                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginTop: 3 }}>
-                  YOUR SPOTIFY VS THE LINEUP
-                </div>
-              </div>
-              <div className="serif" style={{ fontSize: 42, lineHeight: 1, letterSpacing: -1.5 }}>
-                {Math.round(matched.length / ARTISTS.length * 100)}<span style={{ fontSize: 22, opacity: 0.45 }}>%</span>
-              </div>
-            </div>
-            <div style={{ height: 6, background: "var(--line)", borderRadius: 6, overflow: "hidden", marginBottom: 8 }}>
-              <div style={{
-                width: `${Math.round(matched.length / ARTISTS.length * 100)}%`, height: "100%",
-                background: "var(--signal)",
-                borderRadius: 6, transition: "width 0.8s ease",
-              }} />
-            </div>
-            <div style={{ fontSize: 12, color: "var(--muted)", lineHeight: 1.5 }}>
-              {matched.length} of {ARTISTS.length} artists match your Spotify — scanned across top, recent, liked &amp; playlists.
-            </div>
+        {/* ── Spotify card ────────────────────────────────── */}
+        {/* Spotify is no longer offered as a connection. A listener who
+            linked it before keeps their matches and can disconnect here.
+            Its content stays together under its own logo, apart from Apple
+            Music's (Spotify's design rules). */}
+        {connected && <div data-spotify-card style={{
+          borderRadius: 20, padding: 20,
+          background: "var(--paper-2)",
+          color: "var(--ink)", marginBottom: 20,
+        }}>
+          <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" aria-label="Open Spotify"
+            style={{ display: "inline-flex", alignItems: "center", minHeight: 44, color: "var(--ink)" }}><SpotifyFullLogo /></a>
+          <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, margin: "4px 0 10px" }}>
+            {matched.length
+              ? <>{matched.length} artist{matched.length === 1 ? "" : "s"} you <span style={{ fontStyle: "italic" }}>know</span></>
+              : spotifyArtists === null ? "Loading your artists…" : "No matches yet"}
           </div>
-        )}
-
-        {/* ── Genre DNA chart ────────────────────────────── */}
-        {connected && topGenres.length > 0 && (
-          <div style={{ marginBottom: 22 }}>
-            <div className="serif" style={{ fontSize: 22, letterSpacing: -0.3, marginBottom: 3 }}>Your music DNA</div>
-            <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginBottom: 14 }}>
-              FROM YOUR SPOTIFY TOP 50 ARTISTS
-            </div>
-            {topGenres.map(({ genre, count }) => {
-              const pct = Math.round((count / maxCount) * 100);
-              // Find matching stage color
-              let barColor = "var(--ember)";
-              for (const [sid, keywords] of Object.entries(STAGE_GENRES)) {
-                if (keywords.some(k => genre.includes(k))) {
-                  barColor = STAGES.find(s => s.id === sid)?.color || barColor;
-                  break;
-                }
-              }
-              return (
-                <div key={genre} style={{ marginBottom: 10 }}>
-                  <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 5 }}>
-                    <span style={{ fontSize: 13, textTransform: "capitalize", color: "var(--ink)" }}>{genre}</span>
-                    <span className="mono" style={{ fontSize: 10, letterSpacing: 0.8, color: "var(--muted)" }}>{pct}%</span>
-                  </div>
-                  <div style={{ height: 5, background: "var(--line)", borderRadius: 5, overflow: "hidden" }}>
-                    <div style={{
-                      width: `${pct}%`, height: "100%",
-                      background: barColor, borderRadius: 5,
-                      transition: "width 0.7s ease",
-                    }} />
-                  </div>
-                </div>
-              );
-            })}
+          <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 16 }}>
+            {matched.length || spotifyArtists === null
+              ? "On this lineup, from your top artists, Liked Songs and the artists you follow."
+              : "Nobody on this lineup is in your top artists, Liked Songs or follows."}
           </div>
-        )}
-
-        {/* ── Best stages for you ───────────────────────── */}
-        {connected && stageRecs.length > 0 && (
-          <div style={{ marginBottom: 22 }}>
-            <div className="serif" style={{ fontSize: 22, letterSpacing: -0.3, marginBottom: 3 }}>Best stages for you</div>
-            <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginBottom: 14 }}>
-              BASED ON YOUR GENRE TASTE
-            </div>
-            {stageRecs.map(({ stage, pct }) => (
-              <div key={stage.id} style={{
-                padding: "12px 14px", borderRadius: 12, marginBottom: 8,
-                background: "var(--paper-2)",
-                borderLeft: "3px solid var(--line-2)",
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
+            {matched.length > 0 && (
+              <button onClick={handleSaveAll} style={{
+                background: saveFlash ? "var(--signal)" : "var(--spotify)",
+                color: saveFlash ? "var(--on-signal)" : "var(--on-spotify)", border: "none",
+                borderRadius: 999, padding: "10px 16px", minHeight: 44, cursor: "pointer",
+                fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 600,
+                transition: "background 0.3s",
               }}>
-                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
-                  <div className="serif" style={{ fontSize: 18, lineHeight: 1 }}>{stage.name}</div>
-                  <div className="mono" style={{ fontSize: 10, letterSpacing: 1.2, color: "var(--signal-ink)", fontWeight: 700 }}>
-                    {pct}% MATCH
-                  </div>
-                </div>
-                <div style={{ height: 3, background: "var(--line)", borderRadius: 3, overflow: "hidden", marginBottom: 6 }}>
-                  <div style={{ width: `${pct}%`, height: "100%", background: "var(--signal)", borderRadius: 3 }} />
-                </div>
-                {/* Guarded like lineup.jsx:1115. `desc` is optional on a
-                    stage — a gated scaffold can ship stages before their
-                    programming is published, and this unguarded dereference
-                    would crash the whole match panel. */}
-                {stage.desc && (
-                  <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: "var(--muted)" }}>
-                    {stage.desc.toUpperCase()}
-                  </div>
-                )}
-              </div>
-            ))}
+                {saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`}
+              </button>
+            )}
+            <button onClick={() => disconnectSpotify(setState)} style={{
+              background: "transparent", color: "var(--ink)",
+              border: "1px solid var(--line-2)",
+              borderRadius: 999, padding: "10px 16px", minHeight: 44, cursor: "pointer",
+              fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 500,
+            }}>Disconnect Spotify</button>
           </div>
-        )}
+          <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginTop: 10 }}>
+            Disconnecting deletes the Spotify data Plursky keeps on this phone.
+          </div>
+        </div>}
+
+        {/* ── Followed artists nudge ────────────────────── */}
+        {connected && <FollowedNudge state={state} setState={setState} />}
 
         {/* ── Artist picks ──────────────────────────────── */}
         {showTiles ? (
@@ -376,7 +273,7 @@ function SpotifyScreen({ state, setState }) {
           {connected && matched.length ? "Your matches" : connected && spotifyArtists === null ? "Loading your matches" : "Top picks for you"}
         </div>
         <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginBottom: 14 }}>
-          {connected && matched.length ? "FROM YOUR SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? (scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…") : "HEADLINERS · TAP + TO SAVE"}
+          {connected && matched.length ? "ON THIS LINEUP, FROM SPOTIFY · TAP TO VIEW" : connected && spotifyArtists === null ? (scanProgress ? `SCANNING · ${scanProgress}` : "SCANNING YOUR LIBRARY…") : "HEADLINERS · TAP + TO SAVE"}
         </div>
         </>)}
 
@@ -425,98 +322,6 @@ function SpotifyScreen({ state, setState }) {
           );
         })}
 
-        {/* ── Discoveries: EDC artists you don't listen to yet, but should ── */}
-        {connected && discoveries.length > 0 && (
-          <>
-            <div className="serif" style={{ fontSize: 22, letterSpacing: -0.3, marginTop: 24, marginBottom: 3 }}>
-              Recommended for you
-            </div>
-            <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginBottom: 14 }}>
-              ARTISTS THAT MATCH YOUR TASTE · NOT IN YOUR TOP YET
-            </div>
-            {discoveries.map(a => {
-              const stg     = STAGES.find(s => s.id === a.stage);
-              const isSaved = state.saved.includes(a.id);
-              return (
-                <div key={a.id} style={{
-                  display: "flex", alignItems: "center", gap: 12,
-                  padding: "10px 0", borderBottom: "1px solid var(--line)",
-                }}>
-                  <ArtistSwatch artist={a} size={48} />
-                  <div role="button" tabIndex={0} aria-label={a.name} style={{ flex: 1, minWidth: 0, cursor: "pointer" }}
-                       onKeyDown={e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.click(); } }}
-                       onClick={() => setState({ ...state, artist: a.id })}>
-                    <div className="serif" style={{ fontSize: 18, lineHeight: 1.1 }}>{a.name}</div>
-                    <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--muted)", marginTop: 2, textTransform: "uppercase" }}>
-                      {stg?.name || "Stage TBA"} · DAY {a.day} · {setTimeLabel(a)}
-                    </div>
-                    {a._reason && (
-                      <div style={{ fontSize: 10, fontStyle: "italic", color: "var(--horizon)", marginTop: 3, lineHeight: 1.3 }}>
-                        {a._reason}
-                      </div>
-                    )}
-                  </div>
-                  <button onClick={() => toggleSave(state, setState, a.id)} className="hit" aria-pressed={isSaved} aria-label={isSaved ? `Remove ${a.name} from your lineup` : `Save ${a.name}`} style={{
-                    width: 34, height: 34, borderRadius: 34,
-                    background: isSaved ? "var(--ember)" : "transparent",
-                    color: isSaved ? "var(--ink)" : "var(--ink)",
-                    border: isSaved ? "none" : "1px solid var(--line-2)",
-                    cursor: "pointer", fontSize: 18, fontWeight: 300,
-                    display: "flex", alignItems: "center", justifyContent: "center",
-                  }}>{isSaved ? "✓" : "+"}</button>
-                </div>
-              );
-            })}
-          </>
-        )}
-
-        {/* ── All scanned artists ─────────────────────────── */}
-        {connected && spotifyArtists !== null && spotifyArtists.length > 0 && (
-          <div style={{ marginTop: 28, marginBottom: 8 }}>
-            <button
-              onClick={() => setShowAllArtists(v => !v)}
-              style={{
-                width: "100%", textAlign: "left", background: "none", border: "none",
-                padding: 0, cursor: "pointer", display: "flex", alignItems: "center",
-                justifyContent: "space-between",
-              }}>
-              <div>
-                <div className="serif" style={{ fontSize: 22, letterSpacing: -0.3 }}>
-                  Your scanned artists
-                </div>
-                <div className="mono" style={{ fontSize: 9, letterSpacing: 1.3, color: "var(--muted)", marginTop: 3 }}>
-                  {spotifyArtists.length} ARTISTS FROM YOUR SPOTIFY
-                </div>
-              </div>
-              <div className="mono" style={{ fontSize: 10, color: "var(--muted)", letterSpacing: 1 }}>
-                {showAllArtists ? "▲ HIDE" : "▼ SHOW"}
-              </div>
-            </button>
-
-            {showAllArtists && (
-              <div style={{ marginTop: 14 }}>
-                {[...spotifyArtists]
-                  .sort((a, b) => a.name.localeCompare(b.name))
-                  .map((a, i) => {
-                    const srcLabel = a._source === "top" ? "TOP" : a._source === "recent" ? "RECENT" : a._source === "saved" ? "LIKED" : "PLAYLIST";
-                    const srcColor = a._source === "top" ? "var(--ember)" : a._source === "recent" ? "var(--horizon)" : a._source === "saved" ? "#34d399" : "var(--muted)";
-                    const isEdc = ARTISTS.some(e => e.name.toLowerCase() === a.name.toLowerCase());
-                    return (
-                      <div key={a.id || i} style={{
-                        display: "flex", alignItems: "center", justifyContent: "space-between",
-                        padding: "7px 0", borderBottom: "1px solid var(--line)",
-                      }}>
-                        <div style={{ fontSize: 14, color: isEdc ? "var(--ink)" : "var(--muted)", fontWeight: isEdc ? 500 : 400 }}>
-                          {a.name}{isEdc && <span style={{ fontSize: 10, color: "var(--ember-ink)", marginLeft: 6 }}>· ✓</span>}
-                        </div>
-                        <div className="mono" style={{ fontSize: 9, letterSpacing: 1, color: srcColor }}>{srcLabel}</div>
-                      </div>
-                    );
-                  })}
-              </div>
-            )}
-          </div>
-        )}
         <PhotoCreditLink style={{ paddingTop: 20 }} />
       </ScrollBody>
     </ScreenFrame>
@@ -4037,7 +3842,7 @@ function _peakWindow(moments, windowMs) {
   return best;
 }
 
-// Spotify-Wrapped-style stat card for the peak window: the count, the clock
+// Stat card for the peak window: the count, the clock
 // range, a thumb strip, and a one-tap "relive" reel of just that stretch.
 function _clock12(ms) {
   const d = new Date(ms);
@@ -8401,7 +8206,7 @@ function MeScreen({ state, setState }) {
   // Plursky+ paywall overlay, opened from the always-visible row below.
   // App Review 2.1(b) rejected 1.12: every other paywall entry sits behind
   // content a fresh install does not have — cloud backup needs imported
-  // moments AND the MANAGE toggle, hidden gems needs a connected Spotify,
+  // moments AND the MANAGE toggle,
   // trading cards needs a saved lineup. A reviewer could reach none of
   // them, so the IAPs read as missing. This row is the unconditional one.
   const [plusOpen, setPlusOpen] = React.useState(false);
@@ -8592,8 +8397,8 @@ function MeScreen({ state, setState }) {
         </div>
 
         {/* ── Festival Recap entry (v145) ───────────────────────────
-            Spotify-Wrapped-style summary of the weekend — sets caught,
-            top stage, top genre, hidden gems. Lives behind a big card
+            Summary of the weekend — sets caught,
+            top stage, top genre. Lives behind a big card
             on Me so it's discoverable but optional. Only renders once
             the festival is over (otherwise the stats are noise). */}
         {typeof window.FESTIVAL_CONFIG?.endMs === "number" && Date.now() > window.FESTIVAL_CONFIG.endMs && (
@@ -8679,7 +8484,7 @@ function MeScreen({ state, setState }) {
                     {state.spotifyConnected ? "Music · matched" : "Music"}
                   </div>
                   <div className="duo-body-s duo-ink2" style={{ marginTop: 2 }}>
-                    {state.spotifyConnected ? "Top artists and discoveries" : "Apple Music matches and playlists"}
+                    {state.spotifyConnected ? "Your Spotify matches and playlists" : "Apple Music matches and playlists"}
                   </div>
                 </div>
                 <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--ink-3)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ flexShrink: 0 }}>
@@ -8865,7 +8670,7 @@ function FollowedNudge({ state, setState }) {
       <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
         <i aria-hidden="true" style={{ width: 8, height: 8, borderRadius: "50%", background: "var(--spotify)", flexShrink: 0 }} />
         <span className="duo-body-s" style={{ flex: 1, minWidth: 0, fontSize: 15 }}>
-          You follow {followed.length} {FESTIVAL_CONFIG.brand || ""} act{followed.length > 1 ? "s" : ""} not in your lineup
+          On Spotify you follow {followed.length} {FESTIVAL_CONFIG.brand || ""} act{followed.length > 1 ? "s" : ""} not in your lineup
         </span>
       </div>
       <div style={{ display: "flex", gap: 8, marginTop: 6, flexWrap: "wrap" }}>
@@ -9390,7 +9195,7 @@ if (typeof window !== "undefined") setTimeout(_recoverCurrentVideoMomentsFromArc
 
 // ── "Your Festival Year" (v226 · integrations #6) ─────────────
 // Cross-festival ANNUAL aggregate: archive snapshots + the live active
-// festival → one Wrapped-style summary. Lineups for non-active festivals
+// festival → one summary. Lineups for non-active festivals
 // resolve via the top-level data.jsx globals (everything is global across
 // <script type=text/babel> — see CLAUDE.md §5), so archived attended IDs
 // still map to artist names after a festival switch.
@@ -9474,7 +9279,7 @@ function _computeFestivalYear() {
 }
 
 // ── Festival Recap (v145) ─────────────────────────────────────
-// Spotify-Wrapped-style post-festival summary. Stitches together the
+// Post-festival summary. Stitches together the
 // attendance store (plursky_attended_v1), saved sets, Memories moments,
 // and any cached Spotify popularity stats into a series of full-bleed
 // cards that scroll vertically. No "tap to next" gesture — just a clean
@@ -9554,26 +9359,6 @@ function _computeRecap(state) {
     return h >= 4 && h <= 8;
   });
 
-  // Hidden gem: lowest Spotify popularity among the artists they caught
-  // (requires the spotify_artist_data_v1 cache that artist.jsx populates).
-  let hiddenGem = null;
-  let topByPop  = null;
-  try {
-    const cache = JSON.parse(localStorage.getItem("spotify_artist_data_v1") || "{}");
-    const annotated = caughtArtists
-      .map(a => {
-        // The cache is keyed by name: a namesake's numbers are not this act's.
-        const c = nameLookupHeld(a.name) ? null : cache[a.name.toLowerCase()];
-        return c?.popularity > 0 ? { ...a, _pop: c.popularity } : null;
-      })
-      .filter(Boolean);
-    if (annotated.length) {
-      annotated.sort((x, y) => x._pop - y._pop);
-      hiddenGem = annotated[0];
-      topByPop  = annotated[annotated.length - 1];
-    }
-  } catch {}
-
   // Memories
   const allMoments = Object.values(moments).flat();
   const photoMoments = allMoments.filter(m => m.photoId);
@@ -9643,7 +9428,6 @@ function _computeRecap(state) {
     headlinersCaught: headlinersCaught.length,
     headlinerNames,
     sunriseSetsCount: sunriseSets.length,
-    hiddenGem, topByPop,
     momentsCount: allMoments.length,
     photosCount:  photoMoments.length,
     videosCount:  videoMoments.length,
@@ -9725,8 +9509,8 @@ function _aggregateSoundtrack(moments) {
   return Object.values(songMap).sort((a, b) => b.count - a.count);
 }
 
-// ── Festival Wrapped — Spotify-style swipeable story ─────────────
-function WrappedStory({ recap, onClose }) {
+// ── Festival story: swipeable, full screen ─────────────
+function FestivalStory({ recap, onClose }) {
   const [idx, setIdx] = React.useState(0);
   const [plusOpen, setPlusOpen] = React.useState(false);
   const CFG = window.FESTIVAL_CONFIG || {};
@@ -9740,7 +9524,7 @@ function WrappedStory({ recap, onClose }) {
     c.push({
       bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 50%, #e85d2e 100%)",
       kicker: _festivalYearKicker(CFG),
-      headline: <>Your <em>Wrapped</em></>,
+      headline: <>Your <em>Story</em></>,
       sub: [n(recap.setsCount, "set"), n(recap.nights, "night"), stages].filter(Boolean).join(" · "),
     });
     if (recap.setsCount > 0) c.push({
@@ -9776,12 +9560,6 @@ function WrappedStory({ recap, onClose }) {
       headline: <>{recap.sunriseSetsCount} sunrise set{recap.sunriseSetsCount > 1 ? "s" : ""}</>,
       sub: recap.lastSet ? `Last set ended at ${window.fmt12?.(recap.lastSet.end) || recap.lastSet.end}` : "",
     });
-    if (recap.hiddenGem) c.push({
-      bg: "linear-gradient(155deg, #0a0618 0%, #7b3d9a 100%)",
-      kicker: "YOUR HIDDEN GEM",
-      headline: <>{recap.hiddenGem.name}</>,
-      sub: `Only ${recap.hiddenGem._pop}% mainstream — you found something special`,
-    });
     if (recap.momentsCount > 0) c.push({
       bg: heroUrl
         ? `linear-gradient(155deg, rgba(10,6,24,0.8) 0%, rgba(109,40,217,0.7) 100%), url(${heroUrl}) center/cover`
@@ -9792,7 +9570,7 @@ function WrappedStory({ recap, onClose }) {
     });
     const soundtrack = _aggregateSoundtrack(_readMoments());
     if (soundtrack.length > 0) c.push({
-      bg: "linear-gradient(155deg, #0a0618 0%, #1DB954 100%)",
+      bg: "linear-gradient(155deg, #0a0618 0%, #6D28D9 100%)",
       kicker: "YOUR SOUNDTRACK",
       headline: <>{soundtrack.length} <span style={{ fontSize: "0.5em" }}>songs captured</span></>,
       sub: soundtrack.slice(0, 3).map(s => s.song).join(" · "),
@@ -9838,12 +9616,13 @@ function WrappedStory({ recap, onClose }) {
     try { await _shareRecapCard(recap); } catch {}
   };
 
+  // Every card is a dark picture in both modes, so its words use media ink.
   return (
-    <div style={{
+    <div className="media-scope" style={{
       position: "fixed", inset: 0, zIndex: 9999,
       background: "var(--paper)", display: "flex", flexDirection: "column",
     }}>
-      {plusOpen && <PlusSheet feature="Wrapped export" onClose={() => setPlusOpen(false)} />}
+      {plusOpen && <PlusSheet feature="Story export" onClose={() => setPlusOpen(false)} />}
       <div style={{
         display: "flex", gap: 3, padding: "12px 16px 0",
         position: "absolute", top: 0, left: 0, right: 0, zIndex: 2,
@@ -9900,7 +9679,7 @@ function WrappedStory({ recap, onClose }) {
             background: "linear-gradient(135deg, var(--signal), var(--signal))",
             color: "var(--on-signal)", fontSize: 10, letterSpacing: 1.4, fontWeight: 700,
             cursor: "pointer", boxShadow: "0 4px 20px rgba(var(--signal-rgb),0.4)",
-          }}>CLOSE WRAPPED</button>
+          }}>CLOSE STORY</button>
         ) : (
           <button onClick={handleExport} className="mono" style={{
             padding: "10px 20px", borderRadius: 999,
@@ -10634,7 +10413,7 @@ try { _initRevenueCat(); } catch {}
 
 // The paywall as a sheet, opened at the point of intent (#115): a locked chip,
 // a locked export, a locked early-access festival. Portalled to <body> so no
-// caller's transform (the tilt cards), overflow or z-index (Wrapped is 9999)
+// caller's transform (the tilt cards), overflow or z-index (the story is 9999)
 // can clip or bury it. Clicks stop here — a portal still bubbles React events
 // through its owner, and the switcher's backdrop would close on them.
 // alignItems flex-start + margin "auto 0" on the card, NOT centre: a centred
@@ -10969,7 +10748,7 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
   const _PLUS_BENEFITS = [
     ["Full-quality exports", "1080p, no watermark, unlimited shares"],
     ["Cloud backup", "Your photos and clips, restored on any device"],
-    ["Every card and recap", "Set-card exports, premium recap styles and all Hidden Gems"],
+    ["Every card and recap", "Set-card exports and premium recap styles"],
     ["Offline maps + schedule alerts", "Festival maps saved for no signal, and a heads-up when a set you saved moves"],
   ];
 
@@ -10984,7 +10763,7 @@ function PlusGate({ children, feature, layout = "inline", step = "plans", onStep
   // 3.1.1), and #98's new error line had just made the column taller still.
   // Nothing about it was device-specific: a fixed 460 cannot hold content that
   // grows. Do NOT "simplify" this back to one absolute layer — the two inline
-  // callers (hidden gems, trading-cards export) pass REAL children whose
+  // callers (the trading-cards export) pass REAL children whose
   // height must still drive the box, so neither layer can be the sole sizer.
   // A grid cell takes the max, which is the only rule that serves both.
   const isNative = !!window.Capacitor?.isNativePlatform?.();
@@ -11293,7 +11072,7 @@ function _maybeAutoRatingPromptOnRecap() {
 
 
 // ── "Your Festival Year" card (v226 · integrations #6) ──────────────
-// Wrapped-style cross-festival annual aggregate. Modeled on Goodreads
+// Cross-festival annual aggregate. Modeled on Goodreads
 // "Year in Books" (annual stat card) + Opal "Let's recap" (dark card,
 // single share-story CTA). Only renders once there's ≥1 ARCHIVED festival
 // with data — with just the active festival it would duplicate the
@@ -11598,40 +11377,6 @@ function _RecapVideoCard({ recap, CFG }) {
   const [vidPlusOpen, setVidPlusOpen] = React.useState(false);
   const [vidFormat, setVidFormat] = React.useState("story");
   const [vidState, setVidState] = React.useState("idle");
-  const [trackQuery, setTrackQuery] = React.useState("");
-  const [trackResults, setTrackResults] = React.useState([]);
-  const [selectedTrack, setSelectedTrack] = React.useState(null);
-  const [previewAudio, setPreviewAudio] = React.useState(null);
-  const [searching, setSearching] = React.useState(false);
-
-  const searchTracks = async (q) => {
-    if (!q || q.length < 2) { setTrackResults([]); return; }
-    setSearching(true);
-    try {
-      const token = localStorage.getItem("spotify_token");
-      if (token) {
-        const res = await fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(q)}&type=track&limit=6`, { headers: { Authorization: `Bearer ${token}` } });
-        if (res.ok) {
-          const d = await res.json();
-          setTrackResults((d.tracks?.items || []).filter(t => t.preview_url).slice(0, 5));
-        }
-      } else {
-        // No iTunes fallback: its previews may only promote store
-        // content next to a store badge (see _previewPlayable).
-        setTrackResults([]);
-      }
-    } catch {}
-    setSearching(false);
-  };
-
-  const togglePreview = (url) => {
-    if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
-    if (previewAudio?.src === url) return;
-    const a = new Audio(url);
-    a.play().catch(() => {});
-    setPreviewAudio(a);
-  };
-
   return (
     <RecapCard kicker="RECAP VIDEO" paper="#1a120d" accent="#fff">
       <div className="serif" style={{ fontSize: 28, lineHeight: 1.05, color: "var(--ink)", letterSpacing: -0.3 }}>
@@ -11652,9 +11397,9 @@ function _RecapVideoCard({ recap, CFG }) {
           );
         })}
       </div>
-      {vidPlusOpen && <PlusSheet feature={typeof vidPlusOpen === "string" ? vidPlusOpen : "premium video styles"} onClose={() => setVidPlusOpen(false)} />}
+      {vidPlusOpen && <PlusSheet feature="premium video styles" onClose={() => setVidPlusOpen(false)} />}
       <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 8, letterSpacing: 1 }}>
-        {vidTemplate === "highlight" ? "Fast cuts synced to the beat — your best moments, drop by drop." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
+        {vidTemplate === "highlight" ? "Fast cuts of your best moments." : vidTemplate === "diary" ? "Slow, cinematic. Your weekend told as a story." : "Morning to sunrise — one continuous timeline."}
       </div>
 
       {/* Export format — story-first, modeled on Riveo/Lapse export
@@ -11675,94 +11420,18 @@ function _RecapVideoCard({ recap, CFG }) {
         </span>
       </div>
 
-      {/* Track picker — Plus-only custom music */}
-      <div style={{ marginTop: 14 }}>
-        <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)", marginBottom: 6 }}>
-          {selectedTrack ? "SOUNDTRACK" : _isPlusSub() ? "PICK A SONG (OPTIONAL)" : "🔒 CUSTOM SOUNDTRACK · PLURSKY+"}
-        </div>
-        {!_isPlusSub() && !selectedTrack ? (
-          // A button, not a note: a locked control must open the offer
-          // at the point of intent (#115), never dead-end.
-          <button data-plus-soundtrack onClick={() => setVidPlusOpen("custom soundtrack")} className="mono" style={{ display: "block", width: "100%", minHeight: 44, padding: "8px 12px", borderRadius: 10, background: "rgba(var(--ink-rgb),0.04)", border: "1px solid rgba(var(--ink-rgb),0.08)", color: "var(--text-2)", fontSize: 10, textAlign: "center", cursor: "pointer", fontFamily: "inherit" }}>
-            Pick your own soundtrack with Plursky+ ›
-          </button>
-        ) : selectedTrack ? (
-          <div style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 10px", borderRadius: 10, background: "rgba(var(--signal-rgb),0.2)" }}>
-            {selectedTrack.album?.images?.[0]?.url && (
-              <img src={selectedTrack.album.images[0].url} alt="" style={{ width: 32, height: 32, borderRadius: 6 }} />
-            )}
-            <div style={{ flex: 1, minWidth: 0 }}>
-              <div style={{ fontSize: 13, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{selectedTrack.name}</div>
-              <div className="mono" style={{ fontSize: 9, color: "var(--text-3)" }}>{selectedTrack.artists?.[0]?.name}</div>
-            </div>
-            <button onClick={() => { setSelectedTrack(null); if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); } }} aria-label="Remove song" className="mono" style={{
-              background: "none", border: "none", color: "var(--text-3)", cursor: "pointer", fontSize: 14, padding: "4px",
-            }}>×</button>
-          </div>
-        ) : !localStorage.getItem("spotify_token") ? (
-          // Song search runs on Spotify, which is no longer offered
-          // as a connection; say so rather than show a dead box.
-          <div className="mono" style={{ fontSize: 9, letterSpacing: 1.2, color: "var(--text-3)" }}>SONG SEARCH IS OFF FOR NOW</div>
-        ) : (
-          <>
-            <input
-              type="text" value={trackQuery}
-              onChange={e => { setTrackQuery(e.target.value); searchTracks(e.target.value); }}
-              placeholder="Search for a song…"
-              style={{
-                width: "100%", padding: "8px 12px", borderRadius: 10,
-                background: "rgba(var(--ink-rgb),0.08)", border: "1px solid rgba(var(--ink-rgb),0.1)",
-                color: "var(--ink)", fontFamily: "Geist Mono, monospace", fontSize: 10,
-                outline: "none",
-              }}
-            />
-            {trackResults.length > 0 && (
-              <div style={{ marginTop: 6, display: "flex", flexDirection: "column", gap: 4 }}>
-                {trackResults.map((tr, i) => (
-                  <button key={i} onClick={() => { setSelectedTrack(tr); setTrackResults([]); setTrackQuery(""); togglePreview(tr.preview_url); }} style={{
-                    display: "flex", alignItems: "center", gap: 8, padding: "6px 8px", borderRadius: 8,
-                    background: "rgba(var(--ink-rgb),0.05)", border: "none", cursor: "pointer", textAlign: "left", width: "100%",
-                  }}>
-                    {tr.album?.images?.[0]?.url && <img src={tr.album.images[0].url} alt="" style={{ width: 28, height: 28, borderRadius: 4 }} />}
-                    <div style={{ flex: 1, minWidth: 0 }}>
-                      <div style={{ fontSize: 12, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{tr.name}</div>
-                      <div className="mono" style={{ fontSize: 8, color: "var(--text-3)" }}>{tr.artists?.[0]?.name}</div>
-                    </div>
-                    <div className="mono" style={{ fontSize: 8, color: "var(--signal-ink)" }}>▶</div>
-                  </button>
-                ))}
-              </div>
-            )}
-            {searching && <div className="mono" style={{ fontSize: 9, color: "var(--text-3)", marginTop: 4 }}>Searching…</div>}
-          </>
-        )}
-      </div>
-
       <button
         disabled={vidState === "rendering"}
         onClick={async () => {
-          if (previewAudio) { previewAudio.pause(); setPreviewAudio(null); }
           setVidState("rendering");
           const all = [];
           try {
             const raw = JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}");
             for (const n of Object.keys(raw)) for (const m of (raw[n] || [])) all.push(m);
           } catch {}
-          let audioUrl = selectedTrack?.preview_url || null;
-          // #8: prefer a song you ACTUALLY heard (Shazam-confirmed in
-          // your moments) as the recap soundtrack — your real festival
-          // audio over a generic top track.
-          if (!audioUrl) {
-            try {
-              const mine = (window._collectMomentSongs?.() || [])[0];
-              if (mine) { const r = await fetchPreviewUrl(`${mine.artist} ${mine.title}`.trim()); audioUrl = r?.url; }
-            } catch {}
-          }
-          if (!audioUrl && recap.topByPop?.name) {
-            try { const r = await fetchPreviewUrl(recap.topByPop.name); audioUrl = r?.url; } catch {}
-          }
+          // No song: Spotify and Apple previews may not be put to video.
           await window._shareRecapVideo?.({
-            moments: all, audioUrl, template: vidTemplate, format: vidFormat, recap,
+            moments: all, template: vidTemplate, format: vidFormat, recap,
             title: "My Weekend",
             subtitle: `${(CFG.shortName || "FESTIVAL").toUpperCase()} · ${CFG.dates || ""}`,
             accent: "#6D28D9",
@@ -11827,7 +11496,7 @@ function RecapScreen({ state, setState }) {
   }, [state]);
   const CFG   = window.FESTIVAL_CONFIG || {};
   const fmt12 = window.fmt12 || ((t) => t);
-  const [wrappedOpen, setWrappedOpen] = React.useState(false);
+  const [storyOpen, setStoryOpen] = React.useState(false);
   // The paywall for the free extras' "remove the watermark" line (#115).
   const [extrasPlusOpen, setExtrasPlusOpen] = React.useState(false);
   const [accentPlusOpen, setAccentPlusOpen] = React.useState(false);
@@ -11987,9 +11656,9 @@ function RecapScreen({ state, setState }) {
           )}
         </div>
 
-        {/* WRAPPED CTA */}
+        {/* STORY CTA */}
         {recap.setsCount > 0 && (
-          <button onClick={() => setWrappedOpen(true)} style={{
+          <button onClick={() => setStoryOpen(true)} style={{
             width: "100%", padding: "16px 20px", marginBottom: 14,
             borderRadius: 16, border: "none", cursor: "pointer",
             background: "var(--signal)",
@@ -11997,7 +11666,7 @@ function RecapScreen({ state, setState }) {
           }}>
             <div style={{ textAlign: "left" }}>
               <div className="serif" style={{ fontSize: 20, lineHeight: 1.1 }}>
-                Your <em>Wrapped</em>
+                Your <em>Story</em>
               </div>
               <div className="mono" style={{ fontSize: 8, letterSpacing: 1.4, color: "var(--on-signal)", marginTop: 3, fontWeight: 700 }}>
                 SWIPE THROUGH YOUR FESTIVAL STORY
@@ -12014,7 +11683,7 @@ function RecapScreen({ state, setState }) {
           return (
             <RecapCard kicker="YOUR SOUNDTRACK">
               <div className="serif" style={{ fontSize: 28, lineHeight: 1.1, letterSpacing: -0.4, marginBottom: 10 }}>
-                <span style={{ color: "var(--spotify)" }}>{soundtrack.length}</span> songs were playing when you took photos
+                <span style={{ color: "var(--signal-ink)" }}>{soundtrack.length}</span> songs were playing when you took photos
               </div>
               <div style={{ marginTop: 8 }}>
                 {soundtrack.slice(0, 5).map((s, i) => (
@@ -12035,7 +11704,7 @@ function RecapScreen({ state, setState }) {
                       </div>
                     </div>
                     <div className="mono" style={{
-                      fontSize: 8, letterSpacing: 0.8, color: "var(--spotify)", fontWeight: 700, flexShrink: 0, marginLeft: 8,
+                      fontSize: 8, letterSpacing: 0.8, color: "var(--signal-ink)", fontWeight: 700, flexShrink: 0, marginLeft: 8,
                     }}>
                       {s.count} {s.count === 1 ? "PHOTO" : "PHOTOS"}
                     </div>
@@ -12115,19 +11784,6 @@ function RecapScreen({ state, setState }) {
             <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.4 }}>
               {recap.sunriseSetsCount === 1 ? "One sunrise set" : `${recap.sunriseSetsCount} sunrise sets`}.{" "}
               <span style={{ color: "var(--flare)", fontStyle: "italic" }}>Respect.</span>
-            </div>
-          </RecapCard>
-        )}
-
-        {/* HIDDEN GEM */}
-        {recap.hiddenGem && (
-          <RecapCard half kicker="HIDDEN GEM" paper="var(--paper)">
-            <div className="serif" style={{ fontSize: 21, lineHeight: 1.14, letterSpacing: -0.3 }}>
-              Most under-the-radar artist you saw:{" "}
-              <span style={{ fontStyle: "italic", color: "var(--horizon)" }}>{recap.hiddenGem.name}</span>.
-            </div>
-            <div className="mono" style={{ fontSize: 10, letterSpacing: 1, color: "var(--muted)", marginTop: 10, fontWeight: 600 }}>
-              SPOTIFY POPULARITY {recap.hiddenGem._pop} / 100
             </div>
           </RecapCard>
         )}
@@ -12320,74 +11976,6 @@ function RecapScreen({ state, setState }) {
             </div>
           </RecapCard>
         )}
-
-        {/* AI SET RECOMMENDER — HIDDEN GEMS */}
-        {(() => {
-          let discoveries = [];
-          try {
-            const raw = localStorage.getItem("spotify_matched_v1");
-            const spotifyArtists = JSON.parse(localStorage.getItem("spotify_top_artists_v1") || "null");
-            const matched = raw ? JSON.parse(raw) : [];
-            if (spotifyArtists?.length) discoveries = getDiscoveries(spotifyArtists, matched, state.saved, 5);
-          } catch {}
-          if (!discoveries.length) return null;
-          const freeLimit = 2;
-          const showAll = _isPlusSub();
-          const visible = showAll ? discoveries : discoveries.slice(0, freeLimit);
-          return (
-            <RecapCard kicker="HIDDEN GEMS — AI PICKS FOR YOU" paper="var(--night)" accent="#fff">
-              <div className="serif" style={{ fontSize: 22, lineHeight: 1.1, color: "var(--ink)", marginBottom: 12 }}>
-                Artists you'd <em style={{ color: "var(--signal-ink)" }}>love</em>
-              </div>
-              <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
-                {visible.map((a, i) => {
-                  const stage = STAGES.find(s => s.id === a.stage);
-                  const isSaved = (state.saved || []).includes(a.id);
-                  return (
-                    <div key={a.id} style={{
-                      display: "flex", alignItems: "center", gap: 10,
-                      padding: "10px 12px", borderRadius: 10,
-                      background: "rgba(var(--ink-rgb),0.06)", border: "1px solid rgba(var(--ink-rgb),0.08)",
-                    }}>
-                      <div style={{
-                        width: 28, height: 28, borderRadius: "50%", flexShrink: 0,
-                        background: "var(--signal)",
-                        display: "flex", alignItems: "center", justifyContent: "center",
-                        fontSize: 12, color: "var(--on-signal)", fontWeight: 700,
-                      }}>{i + 1}</div>
-                      <div style={{ flex: 1, minWidth: 0 }}>
-                        <div style={{ fontSize: 13, fontWeight: 600, color: "var(--ink)", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{a.name}</div>
-                        <div className="mono" style={{ fontSize: 8, letterSpacing: 1, color: "var(--text-3)", marginTop: 2 }}>
-                          {a._reason || (stage?.name || "")} · {FESTIVAL_CONFIG.dayDates?.[a.day]?.short || ""} {window.fmt12?.(a.start) || a.start}
-                        </div>
-                      </div>
-                      <button onClick={() => {
-                        if (isSaved) return;
-                        setState(s => ({ ...s, saved: [...new Set([...s.saved, a.id])] }));
-                        try { window.plurskyHaptic?.("LIGHT"); } catch {}
-                      }} className="mono" style={{
-                        padding: "5px 10px", borderRadius: 999, flexShrink: 0,
-                        background: isSaved ? "rgba(var(--signal-rgb),0.3)" : "rgba(var(--signal-rgb),0.2)",
-                        border: isSaved ? "1px solid rgba(var(--signal-rgb),0.5)" : "1px solid rgba(var(--signal-rgb),0.4)",
-                        color: isSaved ? "var(--signal-ink)" : "var(--signal-ink)",
-                        fontSize: 8, letterSpacing: 1.2, fontWeight: 700, cursor: "pointer",
-                      }}>{isSaved ? "✓ SAVED" : "+ SAVE"}</button>
-                    </div>
-                  );
-                })}
-                {!showAll && discoveries.length > freeLimit && (
-                  <PlusGate feature="all hidden gems">
-                    <div style={{ padding: 20, textAlign: "center" }}>
-                      <div className="mono" style={{ fontSize: 10, color: "var(--text-3)", letterSpacing: 1.2 }}>
-                        +{discoveries.length - freeLimit} MORE PICKS WAITING
-                      </div>
-                    </div>
-                  </PlusGate>
-                )}
-              </div>
-            </RecapCard>
-          );
-        })()}
 
         {/* CREW COMPATIBILITY */}
         {crewStats?.total > 0 && (
@@ -12628,7 +12216,7 @@ function RecapScreen({ state, setState }) {
         </RecapCard>
         <PhotoCreditLink />
       </ScrollBody>
-      {wrappedOpen && <WrappedStory recap={recap} onClose={() => setWrappedOpen(false)} />}
+      {storyOpen && <FestivalStory recap={recap} onClose={() => setStoryOpen(false)} />}
     </ScreenFrame>
   );
 }
@@ -13401,6 +12989,6 @@ Object.assign(window, {
   _getTracklistForArtist,
   // Spotify/Apple-Music API moved to spotify-api.jsx (startSpotifyAuth,
   // ensureSpotifyProfile, getSpotifyProfileSync, createAppleMusicPlaylist,
-  // fetchPreviewUrl). recap/share engine moved to recap-engine.jsx
+  // ...). recap/share engine moved to recap-engine.jsx
   // (_renderCollage/_shareRecapVideo/_share*Collage/DNA/Passport/etc.).
 });

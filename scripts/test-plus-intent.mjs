@@ -38,7 +38,6 @@ function check(S) {
 
   // 1. Locked surfaces are buttons that open the sheet.
   const sites = [
-    ["spotify", "data-plus-soundtrack", /setVidPlusOpen\(/],
     ["spotify", "data-plus-extras", /setExtrasPlusOpen\(true\)/],
     ["spotify", "data-plus-accent", /setAccentPlusOpen\(true\)/],
     ["spotify", "data-plus-archive", /setArchivePlusOpen\(true\)/],
@@ -63,7 +62,6 @@ function check(S) {
   need(!/video exports/i.test(S.spotify.slice(S.spotify.indexOf('kicker="YOUR STYLE"'), S.spotify.indexOf('kicker="YOUR STYLE"') + 900)), "spotify.jsx: the accent card claims video exports");
   need(/plusOpen && <PlusSheet feature="schedule alerts"/.test(S.lineup), "lineup.jsx: the Schedule Update sheet renders no PlusSheet");
   need(/plusOpen && <PlusSheet/.test(S.supabase), "supabase.jsx: CrewChat renders no PlusSheet");
-  need(!/Upgrade to Plursky\+ to pick your own soundtrack\s*<\/div>/.test(S.spotify), "spotify.jsx: the soundtrack lock is a static note again");
   need(!/UPGRADE TO REMOVE\s*<\/div>/.test(S.spotify), "spotify.jsx: the watermark line is a static note again");
   // Schedule Watch is the Plus feature, so the line shows to free users only.
   need(/!plus && typeof PlusSheet === "function" && \(st\.phase === "ready"/.test(S.lineup), "lineup.jsx: the Schedule Watch line is not limited to free users");
@@ -102,7 +100,6 @@ const swap = (key, from, to) => {
   return { ...SRC, [key]: SRC[key].replace(from, to) };
 };
 const mutants = [
-  ["soundtrack back to a div", swap("spotify", "<button data-plus-soundtrack", "<div data-plus-soundtrack")],
   ["extras line opens nothing", swap("spotify", "onClick={() => setExtrasPlusOpen(true)}", "onClick={() => {}}")],
   ["archive card hidden from free users", swap("spotify", "        {(() => {\n          const archive = _getRecapArchive();", "        {_isPlusSub() && (() => {\n          const archive = _getRecapArchive();")],
   ["accent card hidden from free users", swap("spotify", '        {(() => {\n          const SWATCHES', '        {_isPlusSub() && (() => {\n          const SWATCHES')],

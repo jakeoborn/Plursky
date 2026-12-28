@@ -298,8 +298,9 @@ function checkPage(entry, html, { verified }) {
     // offers: only the festival's own ticket link, printed on the page, and
     // only before the edition ends. A price, currency or stock only as the
     // reading in festival-facts.json `offer` says, and only beside the same
-    // words in the Tickets cell; never a sale date, range or other field. Days within one
-    // of the end date are not judged here (time zones).
+    // words in the Tickets cell; never a sale date, range or other field. The end date
+    // and the day after it are not judged here: daysLeft counts from the start of
+    // the end date in UTC, and the last night in the US runs past UTC midnight.
     // The festival's own ticket link, else the one read off its official
     // site into data/festival-facts.json.
     const tix = (cfg.officialEvent && cfg.officialEvent.tickets) || festivalFacts(cfg.id)?.tickets;
@@ -321,9 +322,13 @@ function checkPage(entry, html, { verified }) {
         if (!cell.includes(words) || !cell.includes(`<a href="${esc(rec.url)}" rel="noopener" data-plk-ticket="official">`)) out.push('offers claims a price or stock the Tickets cell does not show');
       } else if (/<div><dt>Tickets<\/dt><dd>[^\n]*<span class="sub">(?:<a [^>]*>Sold out|[^<]*, <a [^>]*>ticket page)/.test(html)) out.push('Tickets cell shows a price or stock the offers markup does not carry');
       if (!html.includes(`<a href="${ev.offers.url}"`)) out.push('offers names a ticket link the page does not show');
+<<<<<<< HEAD
       // Noon UTC the day after, not midnight: a US last night is still playing at
       // midnight UTC, and the page's refresh (page-freshness) runs at 06:15.
       if (daysLeft < -1.5) out.push('offers on an edition that has ended');
+=======
+      if (daysLeft < -2) out.push('offers on an edition that has ended');
+>>>>>>> 31851163b5ac2411faa770eaf7387cb04b256c62
     } else if (tix && /^https:/.test(tix) && daysLeft > 1) {
       out.push(`ticket link ${tix} is in the data but the upcoming edition has no offers`);
     }

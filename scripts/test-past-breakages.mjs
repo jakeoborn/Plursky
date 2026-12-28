@@ -301,10 +301,10 @@ const CASES = {
     // Genres that are known read as words, never as an object.
     await page.evaluate(ids => ids.forEach(id => { ARTISTS.find(a => a.id === id).genre = "Dubstep"; }), ids);
     await go("me"); await go("recap");
-    await page.getByText("Your Wrapped").first().click().catch(() => {});
+    await page.getByText("Your Story").first().click().catch(() => {});
     const seen = [];
     for (let i = 0; i < 6; i++) { await page.waitForTimeout(150); seen.push(await text(page)); await page.mouse.click(330, 500); }
-    check(seen.some(t => /top genre/i.test(t)) && !seen.some(t => /\[object/i.test(t)), "recap: Wrapped's genre card prints [object Object]");
+    check(seen.some(t => /top genre/i.test(t)) && !seen.some(t => /\[object/i.test(t)), "recap: the story's genre card prints [object Object]");
     check(!page.errors.length, `recap: ${page.errors[0]}`);
     // A festival that never published times: no crash, no "0m on dancefloors".
     await page.evaluate(ids => ids.forEach(id => { const a = ARTISTS.find(x => x.id === id); a.start = ""; a.end = ""; }), ids);
