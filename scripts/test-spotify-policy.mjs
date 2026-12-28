@@ -5,7 +5,7 @@
 //   2. No Spotify song or preview is played by us or put to video.
 //   3. Spotify's numbers (popularity, followers, genres, plays) are not read,
 //      kept, or turned into scores and profiles.
-//   4. Only the permissions the matching needs are asked for, and the stored
+//   4. Only the permissions the matching and the one playlist need are asked for, and the stored
 //      profile is id, name and picture.
 //   5. Disconnect deletes everything that came from Spotify, and the profile
 //      never goes to the account's cloud copy.
@@ -21,7 +21,7 @@ const app = readdirSync(ROOT).filter(f => f.endsWith(".jsx") || f === "callback.
 const code = src => src.split("\n").filter(l => !/^\s*(\/\/|\*|\/\*|\{\/\*)/.test(l)).join("\n");
 const SRC = Object.fromEntries(app.map(f => [f, code(read(f))]));
 
-const SCOPES = ["user-follow-read", "user-library-read", "user-top-read"];
+const SCOPES = ["playlist-modify-private", "user-follow-read", "user-library-read", "user-top-read"];
 const RULES = [
   ["the Wrapped name", /(["'`>][^"'`<\n]*\bwrapped\b[^"'`<\n]*["'`<])|<em>Wrapped/i, s => s.replace(/className="[^"]*"/g, ""), "x = <>Your <em>Wrapped</em></>"],
   ["a Spotify song preview", /preview_url\b(?!s)|fetchPreviewUrl|mp3-preview/, s => s, "const u = track.preview_url;"],

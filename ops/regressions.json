@@ -290,6 +290,8 @@
   {"id": "watch-js-pages", "commit": "this change", "what": "the festival watch read 0 acts on lineup pages built in JavaScript, so it missed lineups already announced", "guards": ["verify:Festival watch gate"]},
   {"id": "watch-word-names", "commit": "this change", "what": "the festival watch took menu words, stages and biographies for newly announced acts", "guards": ["verify:Festival watch gate"]},
   {"id": "watch-picture-bills", "commit": "this change", "what": "the festival watch could not see a new lineup or set-times poster on festivals that publish the bill as a picture", "guards": ["verify:Festival watch gate"]},
-  {"id": "offers-last-night-utc", "commit": "this change", "what": "the festival pages gate called a US festival ended at UTC midnight, while its last night was still running, and failed every pull request", "guards": ["verify:Festival pages gate"]}
+  {"id": "offers-last-night-utc", "commit": "this change", "what": "the festival pages gate called a US festival ended at UTC midnight, while its last night was still running, and failed every pull request", "guards": ["verify:Festival pages gate"]},
+  {"id": "spotify-faces-in-lists", "commit": "this change", "what": "lists showed Spotify's artist photos without its logo or a link to the artist, and overlapped them for B2B sets", "guards": ["verify:Spotify image gate"]},
+  {"id": "library-match-part-names", "commit": "this change", "what": "library matching took part of a name for the whole, so liking \"Ye\" matched Yellow Claw", "guards": ["verify:Spotify playlist gate"]}
  ]
 }

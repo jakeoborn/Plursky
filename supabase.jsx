@@ -1210,7 +1210,7 @@ const _STORAGE_KEY_CLASSES = {
     "plursky-debug", "plursky-debug-live", "plursky-device-id", "plursky_last_crash", "plursky_get_app_dismissed_at",
     "plursky_landing_migrated_v1", "plursky_live_checkin_seen_v1", "plursky_live_checkin_trial_v1",
     "plursky_rating_prompted_at", "plursky_rating_prompted_reason", "plursky_recap_seen_v1", "plursky_scan_diag_v1",
-    "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
+    "plursky_scan_seen_v1", "plursky_scope_migration_v80", "plursky_spotify_preview", "plursky_schedule_review_pending", "plursky_rescue_sandbox_v1",
     "am_native_connected_v1", "plursky_rescue_v1", "plursky_outbox_v1", "plursky_cloud_user_v1", "plursky_aside_v1*", "plursky_moments_unlinked_v1", "plursky_apple_pending_v1",
   ],
 };

@@ -15,7 +15,7 @@
 //      Spotify. With no Spotify image, the hero falls to the gradient: no
 //      photo, no source label.
 //   4. A Spotify image expires while the app stays open: storage, the hero
-//      and a mounted useArtistPhoto all let it go at 24 h, whether it came
+//      and a mounted reader all let it go at 24 h, whether it came
 //      from the cache or was fetched in this session.
 //   6. A listener with no Spotify account gets the photo through Plursky's
 //      spotify-artist-image function: the hero shows it with the full logo
@@ -69,13 +69,10 @@ for (const f of readdirSync('.').filter(f => f.endsWith('.jsx'))) {
   check(/_ARTIST_IMAGE_SOURCES = \["spotify"\];/.test(code['chrome.jsx']), 'the cache allows a source other than spotify');
   const itunesAny = app.filter(f => /itunes\.apple\.com/i.test(code[f]));
   check(itunesAny.length === 0, `the iTunes Search API is still called (song previews?) in ${itunesAny.join(', ')}`);
-  // Spotify is no longer offered as a connection: nothing outside the API
-  // file starts its sign-in, and no screen asks anyone to connect it. A
-  // listener who linked it before keeps a Disconnect.
+  // The one screen that starts the sign-in is Music, behind
+  // spotifyConnectOffered (test-spotify-playlist runs both sides of it).
   const connectCalls = app.filter(f => f !== 'spotify-api.jsx' && /\bstartSpotifyAuth\s*\(/.test(code[f]));
-  check(connectCalls.length === 0, `Spotify sign-in is still started from ${connectCalls.join(', ')}`);
-  const connectCopy = app.filter(f => /["'`>][^"'`<]*\b(re)?connect spotify\b/i.test(code[f]));
-  check(connectCopy.length === 0, `a screen still asks to connect Spotify in ${connectCopy.join(', ')}`);
+  check(connectCalls.join() === 'spotify.jsx', `Spotify sign-in is started from ${connectCalls.join(', ') || 'nowhere'}, expected only spotify.jsx`);
   check(/function startSpotifyAuth\s*\(/.test(code['spotify-api.jsx']), 'control: startSpotifyAuth is not defined where this check looks');
 }
 
@@ -311,16 +308,16 @@ try {
     const img = await page.evaluate(() => { const c = document.createElement('canvas'); c.width = 60; c.height = 40; c.getContext('2d').fillRect(0, 0, 60, 40); return c.toDataURL('image/png'); });
     await page.evaluate(({ name, img, DAY }) => localStorage.setItem('artist_images_v1', JSON.stringify({ [name.toLowerCase()]: { url: img, source: 'spotify', fetchedAt: Date.now() - DAY + 2500, spotifyId: 'EXP' } })), { name: artist.name, img, DAY });
     await page.goto(`http://127.0.0.1:${PORT}/index.html?artist=${encodeURIComponent(artist.id)}`, { waitUntil: 'domcontentloaded' });
-    await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]') && typeof useArtistPhoto === 'function', null, { timeout: 60000 });
-    // A mounted useArtistPhoto consumer, the hook ArtistSwatch uses.
+    await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]') && typeof useArtistPhotoMachine === 'function', null, { timeout: 60000 });
+    // A second mounted reader of the photo machine, beside the hero.
     await page.evaluate(name => {
       const el = document.createElement('div'); el.id = 'photo-probe-root'; document.body.appendChild(el);
-      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhoto(name); return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
+      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhotoMachine(name).url; return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
     }, artist.name);
     await sleep(300);
     const before = await page.evaluate(() => ({ hero: !!document.querySelector('[data-hero="spotify"]'), probe: document.getElementById('photo-probe')?.dataset.p }));
     check(before.hero, '[expiry, cached] control: the Spotify hero was not showing before the entry expired');
-    check(before.probe === 'img', '[expiry, cached] control: useArtistPhoto had no image before the entry expired');
+    check(before.probe === 'img', '[expiry, cached] control: the second reader had no image before the entry expired');
     await sleep(3200);
     const after = await page.evaluate(() => ({
       hero: !!document.querySelector('[data-hero="spotify"]'),
@@ -329,7 +326,7 @@ try {
     }));
     check(after.stored === 0, '[expiry, cached] the Spotify entry is still in storage after 24 h with the app open');
     check(!after.hero, '[expiry, cached] the artist hero still shows the Spotify image after 24 h with the app open');
-    check(after.probe === '', '[expiry, cached] a mounted useArtistPhoto still holds the Spotify image after 24 h');
+    check(after.probe === '', '[expiry, cached] a mounted reader still holds the Spotify image after 24 h');
     await ctx.close();
   }
   // (b) Fetched in this session (the hero's own Spotify search), then the
@@ -346,7 +343,7 @@ try {
     // refetch cannot put the old image back. Other faces on the page (the
     // stage-night neighbours) search too and never get it. Two consumers
     // search for the artist: the hero's own fetch and the strip's photo
-    // queue (useArtistPhoto for the artist's own face), and which asks
+    // queue (another reader of the same act), and which asks
     // first depends on which neighbours already hold a ledger portrait, so
     // the stub must not assume the hero's search is the first one.
     let served = 0, hit = false, expired = false;
@@ -395,7 +392,7 @@ try {
   }
   // (c) f24: the strip's photo queue caches the artist AFTER the hero mounted
   // and the hero's own search came back empty. The hero and a mounted
-  // useArtistPhoto must re-read the store and show the entry, with no second
+  // reader must re-read the store and show the entry, with no second
   // search for the artist; a write for another artist must not reach them.
   {
     const ctx = await newCtx(393, null);
@@ -415,7 +412,7 @@ try {
     await page.waitForFunction(() => !!document.querySelector('[aria-label="Back"]') && typeof putArtistImage === 'function', null, { timeout: 60000 });
     await page.evaluate(name => {
       const el = document.createElement('div'); el.id = 'photo-probe-root'; document.body.appendChild(el);
-      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhoto(name); return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
+      ReactDOM.createRoot(el).render(React.createElement(function Probe() { const p = useArtistPhotoMachine(name).url; return React.createElement('i', { id: 'photo-probe', 'data-p': p ? 'img' : '' }); }));
     }, artist.name);
     await sleep(1500);
     const read = () => page.evaluate(() => ({ hero: !!document.querySelector('[data-hero="spotify"]'), probe: document.getElementById('photo-probe')?.dataset.p }));
@@ -430,7 +427,7 @@ try {
     await sleep(300);
     const after = await read();
     check(after.hero, '[f24] the hero ignores a cache entry written after it mounted (the strip queue asked first)');
-    check(after.probe === 'img', '[f24] a mounted useArtistPhoto ignores a cache entry written after it mounted');
+    check(after.probe === 'img', '[f24] a mounted reader ignores a cache entry written after it mounted');
     check(mine === searched, `[f24] the write set off another search for the artist (${searched} → ${mine})`);
     await ctx.close();
   }
@@ -465,17 +462,14 @@ try {
     await page.close(); mode = 'off'; asked = 0;
     const page2 = await ctx.newPage(); await boot(page2);
     await page2.evaluate(() => localStorage.setItem('artist_images_v1', '{}'));
-    // Six faces with no stored photo ask through the photo queue at once.
-    const faces = await page2.evaluate(() => {
-      const names = window.ARTISTS.filter(x => !getPermanentArtistImage(x.name)).slice(0, 6).map(x => x.name);
-      const el = document.createElement('div'); document.body.appendChild(el);
-      ReactDOM.createRoot(el).render(React.createElement(React.Fragment, null, names.map(n =>
-        React.createElement(function Probe() { useArtistPhoto(n); return null; }, { key: n }))));
+    // Six artist pages' worth of asks, one after the other.
+    const faces = await page2.evaluate(async () => {
+      const names = window.ARTISTS.filter(x => !getPermanentArtistImage(x.name) && !nameLookupHeld(x.name)).slice(0, 6).map(x => x.name);
+      for (const n of names) await _fetchProxyPhoto(n);
       return names.length;
     });
-    await sleep(3000);
     const after = await page2.evaluate(async () => (await _fetchProxyPhoto('Plursky Probe Name')) === null && !_photoProxyUsable());
-    check(faces === 6 && asked === 1 && after, `[proxy] after a 503 the faces kept asking the function (${asked} asks for ${faces} faces; off: ${after})`);
+    check(faces === 6 && asked === 1 && after, `[proxy] after a 503 the app kept asking the function (${asked} asks for ${faces} artists; off: ${after})`);
     await ctx.close();
   }
 
@@ -498,17 +492,19 @@ try {
     await page.evaluate(id => window._pushNav({ artist: id }), artist); await sleep(800);
     check(await page.locator('[aria-label="Play preview"]').count() === 0, 'an artist page offers a song preview');
 
-    // Spotify's picture is whole and square-cornered in small faces too.
+    // Lists never show a Spotify photo, even one the artist page has stored:
+    // a small face has no room for the logo and the link to that artist.
     const faces = await page.evaluate(async (img) => {
-      const n = 'Plursky Square Face';
+      const n = 'Plursky Small Face', own = window.ARTISTS.map(a => a.name).find(x => getPermanentArtistImage(x));
       putArtistImage(n, img, 'spotify', { spotifyId: 'x' });
       const host = document.body.appendChild(document.createElement('div'));
-      ReactDOM.createRoot(host).render(React.createElement('div', null,
-        React.createElement(DuoFace, { name: n, size: 42 }), React.createElement(ArtistSwatch, { artist: { name: n }, size: 48 })));
+      const pair = name => [React.createElement(DuoFace, { key: name + 1, name, size: 42 }), React.createElement(ArtistSwatch, { key: name + 2, artist: { name }, size: 48 })];
+      ReactDOM.createRoot(host).render(React.createElement('div', null, React.createElement('p', null, pair(n)), own && React.createElement('section', null, pair(own))));
       await new Promise(r => setTimeout(r, 500));
-      return [...host.querySelectorAll('[data-photo-source="spotify"]')].map(e => ({ r: parseFloat(getComputedStyle(e).borderRadius), fit: getComputedStyle(e.querySelector('img')).objectFit }));
+      return { stored: getArtistImage(n)?.source, spotify: host.querySelectorAll('p img').length, own: host.querySelectorAll('section img').length };
     }, 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==');
-    check(faces.length === 2 && faces.every(f => f.r <= 4 && f.fit === 'contain'), `a small Spotify face is cropped or rounded (${JSON.stringify(faces)})`);
+    check(faces.stored === 'spotify' && faces.own === 2, `control: no stored Spotify photo, or our own photo is missing from small faces (${JSON.stringify(faces)})`);
+    check(faces.spotify === 0, `a list face shows a Spotify photo (${faces.spotify})`);
 
     // Disconnect while the scan is still out: its late answer saves nothing.
     // The control lets the same scan finish and must see it save.

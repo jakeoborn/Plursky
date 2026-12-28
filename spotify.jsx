@@ -212,10 +212,30 @@ function SpotifyScreen({ state, setState }) {
         </div>}
 
         {/* ── Spotify card ────────────────────────────────── */}
-        {/* Spotify is no longer offered as a connection. A listener who
-            linked it before keeps their matches and can disconnect here.
-            Its content stays together under its own logo, apart from Apple
-            Music's (Spotify's design rules). */}
+        {/* Offered to everyone once Spotify approves the app; until then only
+            through the preview link (spotifyConnectOffered). Its content stays
+            together under its own logo, apart from Apple Music's (Spotify's
+            design rules). */}
+        {!connected && spotifyConnectOffered() && <div data-spotify-card="connect" style={{
+          borderRadius: 20, padding: 20, background: "var(--paper-2)", color: "var(--ink)", marginBottom: 20,
+        }}>
+          <a href="https://open.spotify.com" target="_blank" rel="noopener noreferrer" aria-label="Open Spotify"
+            style={{ display: "inline-flex", alignItems: "center", minHeight: 44, color: "var(--ink)" }}><SpotifyFullLogo /></a>
+          <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, margin: "4px 0 10px" }}>
+            See who you <span style={{ fontStyle: "italic" }}>already know</span>
+          </div>
+          <div style={{ fontSize: 14, color: "var(--text-2)", lineHeight: 1.5, marginBottom: 16 }}>
+            Plursky checks this lineup against your top artists, Liked Songs and the artists you follow. It can also save your sets as a private playlist.
+          </div>
+          <button onClick={() => startSpotifyAuth()} style={{
+            background: "var(--spotify)", color: "var(--on-spotify)", border: "none", borderRadius: 999,
+            padding: "10px 18px", minHeight: 44, cursor: "pointer",
+            fontFamily: "Geist Mono, monospace", fontSize: 12, letterSpacing: 0.6, fontWeight: 600,
+          }}>Connect Spotify</button>
+          <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginTop: 10 }}>
+            What we read stays on this device. Disconnect any time to delete it. <a href="./privacy.html" style={{ color: "inherit" }}>Privacy</a>
+          </div>
+        </div>}
         {connected && <div data-spotify-card style={{
           borderRadius: 20, padding: 20,
           background: "var(--paper-2)",
@@ -245,6 +265,7 @@ function SpotifyScreen({ state, setState }) {
                 {saveFlash ? `Saved ${matched.length} artists` : `Save all ${matched.length} artists`}
               </button>
             )}
+            {savedInLineup(state.saved).length > 0 && spotifyConnectOffered() && <SpotifyPlaylistButton state={state} />}
             <button onClick={() => disconnectSpotify(setState)} style={{
               background: "transparent", color: "var(--ink)",
               border: "1px solid var(--line-2)",
@@ -253,7 +274,7 @@ function SpotifyScreen({ state, setState }) {
             }}>Disconnect Spotify</button>
           </div>
           <div style={{ fontSize: 12, color: "var(--text-2)", lineHeight: 1.5, marginTop: 10 }}>
-            Disconnecting deletes the Spotify data Plursky keeps on this phone.
+            Disconnecting deletes the Spotify data Plursky keeps on this device.
           </div>
         </div>}
 
@@ -8703,8 +8724,42 @@ function FollowedNudge({ state, setState }) {
   );
 }
 
-// Apple Music playlist builder. The only playlist Plursky builds: Spotify is
-// read-only here (listening import and artist photos).
+// Spotify playlist builder: one private playlist, from the saved sets.
+function SpotifyPlaylistButton({ state }) {
+  const [status, setStatus] = React.useState("idle"); // idle | working | done | err
+  const [result, setResult] = React.useState(null);
+  const [prog, setProg]     = React.useState("");
+  const sets = savedInLineup(state.saved).join("|");
+  // Other sets saved since: the finished playlist is no longer this lineup.
+  React.useEffect(() => { setStatus(s => s === "working" ? s : "idle"); }, [sets]);
+  const onClick = async () => {
+    if (status === "working") return;
+    if (status === "done") { window.open(result.url, "_blank", "noopener"); return; }
+    if (status === "err" && result?.reason === "reconnect") { startSpotifyAuth(); return; }
+    window.plurskyHaptic?.("MEDIUM");
+    setStatus("working"); setProg("");
+    const r = await createSpotifyPlaylist(state, { onProgress: setProg });
+    setResult(r); setStatus(r.ok ? "done" : "err");
+  };
+  const acts = n => `${n} act${n === 1 ? "" : "s"}`;
+  const label = status === "working" ? (prog || "Building…")
+    : status === "done" ? `✓ ${result.added} song${result.added === 1 ? "" : "s"} in a private playlist`
+        + (result.missed ? ` · ${acts(result.missed)} not found on Spotify` : "")
+        + (result.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "") + " · Open Spotify"
+    : status === "err" ? result.userMessage
+    : "Save my sets as a playlist";
+  return (
+    <button onClick={onClick} disabled={status === "working"} data-spotify-playlist={status} aria-live="polite" style={{
+      background: status === "err" ? "rgba(var(--alert-rgb),0.16)" : "transparent", color: "var(--ink)",
+      border: `1px solid ${status === "err" ? "var(--alert)" : "var(--spotify)"}`,
+      borderRadius: status === "err" || status === "done" ? 14 : 999, padding: "10px 16px", minHeight: 44,
+      maxWidth: "100%", textAlign: "left", overflowWrap: "anywhere", cursor: status === "working" ? "wait" : "pointer",
+      fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 600,
+    }}>{label}</button>
+  );
+}
+
+// Apple Music playlist builder.
 // Renders nothing until APPLE_DEV_TOKEN is configured (see spotify-api.jsx),
 // so it's invisible until Apple Music is wired up.
 function AppleMusicPlaylistButton({ state, soundtrack }) {

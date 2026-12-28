@@ -429,13 +429,24 @@ function appleMusicFailureMessage(r) {
   }
 }
 
+// The order a playlist follows, for either service: day, then hour. An untimed
+// set goes after the timed ones via the shared rule.
+function _playlistSetOrder(sets) {
+  const timeKey = hhmm => { const h = parseInt(hhmm); return h < 6 ? h + 24 : h; };
+  return [...sets].sort((a, b) =>
+    a.day !== b.day ? a.day - b.day
+      : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start)
+      : window.compareSetsByTime(a, b, STAGES)
+  );
+}
+const _playlistTracksFor = tier => tier === 3 ? 5 : tier === 2 ? 4 : 3;
+
 // Build an Apple Music playlist from saved/attended sets. The big win over
 // Spotify: the Apple Music API has NO Development-Mode 5-user cap and NO
 // playlist-creation block — any Apple Music subscriber can authorize and we
 // POST /me/library/playlists directly. Inert until APPLE_DEV_TOKEN is set
 // (see top of file). In set order, more tracks for higher-tier
-// acts. Apple Music is the only service Plursky writes a playlist to: Spotify
-// is read-only here (listening import and artist photos). Every outcome is
+// acts. Spotify's builder is createSpotifyPlaylist, below. Every outcome is
 // logged with the [plursky:applemusic] tag (Xcode console on device, devtools
 // on web).
 async function createAppleMusicPlaylist(state, opts = {}) {
@@ -479,15 +490,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
   if (!saved.length && !momentSongs.length) return { ok: false, reason: "empty", source };
 
-  const timeKey = hhmm => { const h = parseInt(hhmm); return h < 6 ? h + 24 : h; };
-  // Timed sets keep their hour order; an untimed one (NaN here before, an
-  // inconsistent comparator) goes after them via the shared rule.
-  const sorted = [...saved].sort((a, b) =>
-    a.day !== b.day ? a.day - b.day
-      : window.setTimingMin?.(a) && window.setTimingMin?.(b) ? timeKey(a.start) - timeKey(b.start)
-      : window.compareSetsByTime(a, b, STAGES)
-  );
-  const trackLimit = tier => tier === 3 ? 5 : tier === 2 ? 4 : 3;
+  const sorted = _playlistSetOrder(saved);
+  const trackLimit = _playlistTracksFor;
 
   // Storefront drives which catalog we search; default to US if lookup fails.
   let storefront = "us";
@@ -658,9 +662,10 @@ function _spotifyRedirectUri() {
 // Back-compat alias — pre-v132 code referenced SPOTIFY_REDIRECT directly.
 const SPOTIFY_REDIRECT = SPOTIFY_REDIRECT_WEB;
 // Only what matching needs (Spotify Developer Terms V.3: "only request the data
-// you need"). No email, country, plan, recent plays or playlist contents.
+// you need"), plus the one private playlist the listener asks for. No email,
+// country, plan, recent plays, or reading of anyone's playlists.
 // scripts/test-spotify-policy.mjs holds this list.
-const SPOTIFY_SCOPES = "user-top-read user-follow-read user-library-read";
+const SPOTIFY_SCOPES = "user-top-read user-follow-read user-library-read playlist-modify-private";
 
 // ── PKCE helpers ─────────────────────────────────────────────
 // crypto.getRandomValues is available everywhere we care about; if not we
@@ -1113,7 +1118,7 @@ async function fetchFollowedEdcArtists(savedIds) {
       .filter(Boolean)
       .flatMap(a => _b2bParts(a.name).map(s => s.trim().toLowerCase()))
   );
-  const followedLower = [];
+  const followed = new Set();
   let after = null;
   for (let page = 0; page < 4; page++) {
     try {
@@ -1122,19 +1127,18 @@ async function fetchFollowedEdcArtists(savedIds) {
       if (!res.ok) break;
       const json = await res.json();
       const items = json.artists?.items || [];
-      items.forEach(a => followedLower.push(a.name.toLowerCase()));
+      items.forEach(a => followed.add(_sameActKey(a.name)));
       after = json.artists?.cursors?.after;
       if (!after || items.length < 50) break;
     } catch { break; }
   }
-  if (!followedLower.length) return [];
+  if (!followed.size) return [];
   const result = [];
   const seen = new Set();
   ARTISTS.forEach(a => {
     // A name in the listener's library says nothing about an unlinked act.
     if (seen.has(a.id) || nameLookupHeld(a.name)) return;
-    const parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
-    const follows = parts.some(p => followedLower.some(f => f === p || f.includes(p) || p.includes(f)));
+    const follows = _actIsAmong(a.name, followed);
     if (follows && !savedIds.includes(a.id)) { seen.add(a.id); result.push(a); }
   });
   return result;
@@ -1241,6 +1245,16 @@ async function fetchSpotifyTopArtists(onProgress) {
   }
 }
 
+// The same act under two spellings: accents, case, punctuation and a set note
+// ("Goldie live") aside. Never part of a name: "Ye" is not Yellow Claw. A name
+// with no Latin letters is compared as written.
+function _sameActKey(name) {
+  const n = photoLookupName(String(name || ""));
+  return _spotifyNameKey(n) || n.trim().toLowerCase();
+}
+// The billed name itself, or either side of a B2B.
+const _actIsAmong = (billed, keys) => [billed, ..._b2bParts(billed)].some(n => keys.has(_sameActKey(n)));
+
 // Match Spotify artist names against the EDC lineup.
 // B2B entries ("A b2b B") are kept as a single entry — the full compound
 // set shows in the matched list. Matching fires if ANY individual part of
@@ -1248,26 +1262,163 @@ async function fetchSpotifyTopArtists(onProgress) {
 // Ki/Ki" surfaces if you follow Peggy Gou.
 function matchLineupArtists(spotifyArtists) {
   if (!spotifyArtists?.length) return [];
-  const names = spotifyArtists.map(a => a.name.toLowerCase());
+  const names = new Set(spotifyArtists.map(a => _sameActKey(a.name)));
   const result = [];
   const seen   = new Set();
 
   ARTISTS.forEach(a => {
     // A name in the listener's library says nothing about an unlinked act.
     if (seen.has(a.id) || nameLookupHeld(a.name)) return;
-    const parts = _b2bParts(a.name).map(s => s.trim().toLowerCase());
-    const matches = parts.some(part => names.some(n => part.includes(n) || n.includes(part)));
-    if (!matches) return;
+    if (!_actIsAmong(a.name, names)) return;
     seen.add(a.id);
     result.push(a);
   });
   return result;
 }
 
+// ── Spotify, while Spotify reviews the app ────────────────────────────────────
+// Until Spotify approves the Business application, only the owner and five
+// named people can connect, so the Connect button is not shown to everyone.
+// plursky.com/?spotify=preview turns it on in that browser, which is how
+// Spotify's reviewer reaches it. Set SPOTIFY_OPEN_TO_ALL once approved.
+const SPOTIFY_OPEN_TO_ALL = false;
+function _readSpotifyPreview() {
+  try {
+    const v = new URLSearchParams(window.location.search).get("spotify");
+    if (v === "preview") localStorage.setItem("plursky_spotify_preview", "1");
+    if (v === "off") localStorage.removeItem("plursky_spotify_preview");
+  } catch {}
+}
+if (typeof window !== "undefined") _readSpotifyPreview();
+function spotifyConnectOffered() {
+  if (SPOTIFY_OPEN_TO_ALL) return true;
+  try { return localStorage.getItem("plursky_spotify_preview") === "1"; } catch { return false; }
+}
+
+// ── Spotify playlist ──────────────────────────────────────────────────────────
+// One private playlist in the listener's own account, from the sets they saved,
+// only when they tap the button. These two POSTs are the only things Plursky
+// ever writes to Spotify (scripts/test-no-spotify-playlist-write.mjs).
+function spotifyPlaylistFailureMessage(r) {
+  if (!r || r.ok) return "";
+  switch (r.reason) {
+    case "empty":     return "Save sets first.";
+    case "unlinked":  return "We haven't confirmed which artist profiles belong to the acts you saved.";
+    case "no_tracks": return r.searchFailed ? "Couldn't reach Spotify. Check your connection and try again."
+      : "Spotify has no songs for the acts you saved.";
+    case "reconnect": return "Spotify needs your permission to add a playlist. Tap to connect again.";
+    case "disconnected": return "Spotify is disconnected.";
+    case "items_fail": return "Spotify made the playlist but didn't take the songs. Try again.";
+    default:          return `Spotify refused the playlist (${r.status || "network"}). Try again.`;
+  }
+}
+async function createSpotifyPlaylist(state, opts = {}) {
+  /** @type {any} */
+  let r;
+  try { r = await _createSpotifyPlaylist(state, opts); }
+  catch (e) { r = { ok: false, reason: e?.reason || "create_fail", status: e?.status }; }
+  if (!r.ok) r.userMessage = spotifyPlaylistFailureMessage(r);
+  return r;
+}
+async function _createSpotifyPlaylist(state, opts) {
+  const epoch = _spotifyEpoch;
+  const stop = (reason, status) => { throw Object.assign(new Error(reason), { reason, status }); };
+  const live = () => { if (epoch !== _spotifyEpoch) stop("disconnected"); };
+  const sets = _playlistSetOrder((state.saved || []).map(id => ARTISTS.find(a => a.id === id)).filter(Boolean));
+  if (!sets.length) return { ok: false, reason: "empty" };
+  // Connected before playlists existed: that permission was never asked for.
+  const granted = (localStorage.getItem("spotify_auth_scopes") || "").split(/\s+/);
+  if (!granted.includes("playlist-modify-private")) return { ok: false, reason: "reconnect" };
+  const headers = async () => {
+    const token = await getValidToken();
+    live();
+    if (!token) stop("reconnect");
+    return { Authorization: "Bearer " + token, "Content-Type": "application/json" };
+  };
+  // Spotify answers 429 with the seconds to wait. A long wait is an answer, not
+  // something to sit through.
+  const settle = async (ask) => {
+    for (let attempt = 0; ; attempt++) {
+      const res = await ask(await headers());
+      live();
+      const wait = parseInt(res.headers.get("Retry-After")) || 1;
+      if (res.status !== 429 || attempt >= 3 || wait > 10) return res;
+      await new Promise(done => setTimeout(done, wait * 1000));
+      live();
+    }
+  };
+
+  const uris = [], skipped = [];
+  let searches = 0, searchErrors = 0;
+  // The artist with exactly this name, then only songs credited to that artist:
+  // a near name or a cover never gets in.
+  const actSongs = async (act) => {
+    const q = encodeURIComponent(`artist:"${act.replace(/"/g, "")}"`);
+    const res = await settle(h => fetch(`https://api.spotify.com/v1/search?type=artist,track&limit=10&q=${q}`, { headers: h }));
+    if (res.status === 401) stop("reconnect", 401);
+    if (!res.ok) throw Object.assign(new Error("search"), { search: true });
+    const d = await res.json();
+    live();
+    const artist = _spotifyExactArtist(d.artists?.items, act);
+    return artist ? (d.tracks?.items || []).filter(t => t?.uri && (t.artists || []).some(a => a.id === artist.id)).map(t => t.uri) : [];
+  };
+  for (const set of sets) {
+    if (nameLookupHeld(set.name)) { skipped.push({ name: set.name, reason: "unlinked" }); continue; }
+    opts.onProgress?.(`Finding ${actDisplayName(set.name)}…`);
+    searches++;
+    try {
+      const pools = [];
+      for (const act of _amActs(set.name)) {
+        const own = await actSongs(act);
+        if (own.length) pools.push(own);
+        else for (const part of _amJointActs(act)) pools.push(await actSongs(part));
+      }
+      // The acts of a B2B take turns.
+      const pool = [];
+      for (let i = 0; i < 10; i++) for (const p of pools) if (p[i] && !uris.includes(p[i]) && !pool.includes(p[i])) pool.push(p[i]);
+      if (pool.length) uris.push(...pool.slice(0, _playlistTracksFor(set.tier)));
+      else skipped.push({ name: set.name, reason: pools.some(p => p.length) ? "duplicates_only" : "no_match" });
+    } catch (e) {
+      if (e.reason) throw e;
+      searchErrors++;
+      skipped.push({ name: set.name, reason: "search_fail" });
+    }
+  }
+  if (!uris.length && !searches) return { ok: false, reason: "unlinked", skipped };
+  if (!uris.length) return { ok: false, reason: "no_tracks", skipped, searchFailed: searchErrors === searches };
+
+  opts.onProgress?.("Creating playlist…");
+  const n = sets.length;
+  const made = await settle(h => fetch("https://api.spotify.com/v1/me/playlists", {
+    method: "POST", headers: h,
+    body: JSON.stringify({
+      name: `${window.FESTIVAL_CONFIG?.shortName || "Festival"} — Plursky`,
+      description: `From ${n} set${n === 1 ? "" : "s"} you saved in Plursky`,
+      public: false,
+    }),
+  }));
+  if (made.status === 401 || made.status === 403) return { ok: false, reason: "reconnect", status: made.status, skipped };
+  if (!made.ok) return { ok: false, reason: "create_fail", status: made.status, skipped };
+  const list = await made.json();
+  live();
+  const url = list.external_urls?.spotify || `https://open.spotify.com/playlist/${list.id}`;
+  for (let i = 0; i < uris.length; i += 100) {
+    const put = await settle(h => fetch(`https://api.spotify.com/v1/playlists/${list.id}/items`, {
+      method: "POST", headers: h, body: JSON.stringify({ uris: uris.slice(i, i + 100) }),
+    }));
+    if (!put.ok) return { ok: false, reason: "items_fail", status: put.status, skipped, url };
+  }
+  return {
+    ok: true, added: uris.length, skipped, url,
+    missed: skipped.filter(x => x.reason === "no_match").length,
+    unchecked: skipped.filter(x => x.reason === "search_fail").length,
+  };
+}
+
 // Window exports — same set spotify.jsx exported for this cluster before
 // the split, so existing call sites are unaffected.
 Object.assign(window, {
-  startSpotifyAuth, ensureSpotifyProfile, getSpotifyProfileSync,
+  startSpotifyAuth, ensureSpotifyProfile, getSpotifyProfileSync, createSpotifyPlaylist, spotifyConnectOffered,
   connectAppleMusic, disconnectAppleMusic, createAppleMusicPlaylist, appleMusicFailureMessage, _amPickArtistSongs, _amPickArtist, _amActs, _amJointActs, _amPickMomentSong, _appleMusicConfigured, _ensureMusicKitConfigured, _amNative,
   _collectMomentSongs,
 });
