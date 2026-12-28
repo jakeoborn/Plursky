@@ -4,13 +4,12 @@
 //
 // Pure logic, no React components: Apple Music (MusicKit) connect/fetch,
 // Spotify PKCE auth + token refresh + profile, Spotify data fetching
-// (top artists / followed / preview URLs), and lineup matching + genre
-// analysis + discovery scoring.
+// (top artists / followed / Liked Songs), and lineup matching.
 //
 // Cross-file contract (unchanged): top-level decls are global across these
 // babel scripts, so bare call sites in app/artist/supabase
 // (startSpotifyAuth, getValidToken, getSpotifyProfileSync,
-// ensureSpotifyProfile, fetchPreviewUrl) resolve at runtime regardless of
+// ensureSpotifyProfile) resolve at runtime regardless of
 // load order. window-exported names below match what spotify.jsx exported
 // for this cluster before the split. Loaded before spotify.jsx.
 // ─────────────────────────────────────────────────────────────────
@@ -658,20 +657,10 @@ function _spotifyRedirectUri() {
 }
 // Back-compat alias — pre-v132 code referenced SPOTIFY_REDIRECT directly.
 const SPOTIFY_REDIRECT = SPOTIFY_REDIRECT_WEB;
-const SPOTIFY_SCOPES    = "user-top-read user-read-recently-played user-library-read user-read-private user-read-email user-follow-read playlist-read-private";
-
-// Genre keywords → EDC stage affinity
-const STAGE_GENRES = {
-  kinetic:  ["big room", "progressive house", "electro house", "edm", "dutch", "future house", "pop dance"],
-  cosmic:   ["melodic bass", "future bass", "breakbeat", "big beat", "melodic", "indie electronic"],
-  circuit:  ["techno", "melodic techno", "minimal techno", "industrial techno", "dark techno", "detroit techno"],
-  neon:     ["house", "deep house", "afro house", "acid house", "organic house", "microhouse"],
-  quantum:  ["trance", "psytrance", "uplifting trance", "vocal trance", "progressive trance", "goa"],
-  stereo:   ["tech house", "bass house", "slap house", "uk house", "underground"],
-  bionic:   ["indie dance", "nu disco", "french house", "electro", "uk garage", "disco"],
-  basspod:  ["dubstep", "riddim", "uk bass", "brostep", "drum and bass", "dnb", "liquid dnb", "bass music"],
-  waste:    ["hardstyle", "hardcore", "uptempo", "hard dance", "gabber", "rawstyle"],
-};
+// Only what matching needs (Spotify Developer Terms V.3: "only request the data
+// you need"). No email, country, plan, recent plays or playlist contents.
+// scripts/test-spotify-policy.mjs holds this list.
+const SPOTIFY_SCOPES = "user-top-read user-follow-read user-library-read";
 
 // ── PKCE helpers ─────────────────────────────────────────────
 // crypto.getRandomValues is available everywhere we care about; if not we
@@ -853,10 +842,7 @@ async function _spotifyExchangeCode(code, redirectUri) {
         localStorage.setItem("spotify_profile", JSON.stringify({
           id: p.id,
           name: p.display_name || null,
-          email: p.email || null,
           image: p.images?.[0]?.url || null,
-          country: p.country || null,
-          product: p.product || null,
         }));
       }
     } catch {}
@@ -1019,18 +1005,35 @@ function startSpotifyAuth() {
     });
 }
 
-function disconnectSpotify(setState, state) {
+// Everything Plursky keeps that came from Spotify. Disconnecting removes all of
+// it (Developer Terms V.8: delete the person's Spotify data once they
+// disconnect), not only the tokens.
+const _SPOTIFY_DATA_KEYS = ["spotify_token", "spotify_refresh_token", "spotify_expires", "spotify_profile",
+  "spotify_auth_scopes", "spotify_matched_ids_v1", "spotify_matched_v1", "spotify_top_artists_v1",
+  "spotify_artist_data_v1", "preview_urls_v1"];
+// Goes up at each disconnect. A request that was already out checks it before it
+// saves, so a late answer can't put deleted data back.
+let _spotifyEpoch = 0;
+function disconnectSpotify(setState) {
+  _spotifyEpoch++;
   // Keep spotify_pkce_verifier — startSpotifyAuth() may be called immediately
   // after disconnect (reconnect flow) and still needs the pre-warmed verifier.
   // callback.html removes it after a successful token exchange.
-  ["spotify_token","spotify_refresh_token","spotify_expires","spotify_profile",
-   "spotify_auth_scopes"]
-    .forEach(k => localStorage.removeItem(k));
-  // Drop cached scan results — stale data with old (limited) scopes would
-  // otherwise persist and the user wouldn't see the playlist-matched artists
-  // appear after reconnecting with the broader scope set.
-  setState({ ...state, spotifyConnected: false, spotifyProfile: null });
+  for (const k of _SPOTIFY_DATA_KEYS) { try { localStorage.removeItem(k); } catch {} }
+  setState(s => ({ ...s, spotifyConnected: false, spotifyProfile: null }));
 }
+// Left by older versions: numbers and song previews kept without an end date,
+// and profile fields Plursky no longer reads. Cleared once at load.
+function _dropOldSpotifyData() {
+  try {
+    for (const k of ["spotify_matched_v1", "spotify_top_artists_v1", "spotify_artist_data_v1", "preview_urls_v1"]) localStorage.removeItem(k);
+    const p = JSON.parse(localStorage.getItem("spotify_profile") || "null");
+    if (p && ("email" in p || "country" in p || "product" in p)) {
+      localStorage.setItem("spotify_profile", JSON.stringify({ id: p.id, name: p.name || null, image: p.image || null }));
+    }
+  } catch {}
+}
+if (typeof window !== "undefined") _dropOldSpotifyData();
 
 // Returns a valid access token, silently refreshing via the refresh token if expired.
 // Returns null if no token and no refresh token (user must reconnect).
@@ -1040,6 +1043,7 @@ async function getValidToken() {
   if (token && expires && Date.now() < parseInt(expires) - 60000) return token;
   const refreshToken = localStorage.getItem("spotify_refresh_token");
   if (!refreshToken) return null;
+  const epoch = _spotifyEpoch;
   try {
     const res = await fetch("https://accounts.spotify.com/api/token", {
       method: "POST",
@@ -1052,7 +1056,7 @@ async function getValidToken() {
     });
     if (!res.ok) return null;
     const data = await res.json();
-    if (!data.access_token) return null;
+    if (!data.access_token || epoch !== _spotifyEpoch) return null;
     localStorage.setItem("spotify_token",   data.access_token);
     localStorage.setItem("spotify_expires", Date.now() + data.expires_in * 1000);
     if (data.refresh_token) localStorage.setItem("spotify_refresh_token", data.refresh_token);
@@ -1075,6 +1079,7 @@ function getSpotifyProfileSync() {
 async function ensureSpotifyProfile() {
   const cached = getSpotifyProfileSync();
   if (cached) return cached;
+  const epoch = _spotifyEpoch;
   const token = await getValidToken();
   if (!token) return null;
   try {
@@ -1083,48 +1088,15 @@ async function ensureSpotifyProfile() {
     });
     if (!res.ok) return null;
     const p = await res.json();
+    if (epoch !== _spotifyEpoch) return null;
     const prof = {
       id: p.id,
       name: p.display_name || null,
-      email: p.email || null,
       image: p.images?.[0]?.url || null,
-      country: p.country || null,
-      product: p.product || null,
     };
     localStorage.setItem("spotify_profile", JSON.stringify(prof));
     return prof;
   } catch { return null; }
-}
-
-// Pick the right artist when Spotify returns multiple name collisions.
-// E.g. "Westend" (EDC tech-house DJ) vs "Westend" (rock band). Strategy:
-// exact-name matches first; among those, prefer electronic genres; tie-break
-// by Spotify popularity. Falls back to substring matches if no exact hit.
-const _ELECTRONIC_HINTS = ["electronic","dance","edm","house","techno","trance","dubstep","bass","garage","hardstyle","breakbeat","trap","electro","club","rave","tech","ambient","downtempo","progressive","jungle","phonk","riddim","dnb","drum and bass","drum & bass","psytrance","synthwave","moombahton","nu-disco","disco","hardcore","dance-pop"];
-function _isElectronicArtist(a) {
-  const gs = a?.genres || [];
-  if (gs.length === 0) return false;
-  return gs.some(g => {
-    const lower = String(g).toLowerCase();
-    return _ELECTRONIC_HINTS.some(k => lower.includes(k));
-  });
-}
-function _pickArtistMatch(items, ln) {
-  if (!items || items.length === 0) return null;
-  const byPop = arr => [...arr].sort((a, b) => (b.popularity || 0) - (a.popularity || 0));
-  const exact = items.filter(a => a.name.toLowerCase() === ln);
-  if (exact.length) {
-    const elec = exact.filter(_isElectronicArtist);
-    return (elec.length ? byPop(elec) : byPop(exact))[0];
-  }
-  const partial = items.filter(a =>
-    a.name.toLowerCase().includes(ln) || ln.includes(a.name.toLowerCase())
-  );
-  if (partial.length) {
-    const elec = partial.filter(_isElectronicArtist);
-    return (elec.length ? byPop(elec) : byPop(partial))[0];
-  }
-  return null;
 }
 
 // Returns full artist objects (with .genres array, deduped across all 3 time ranges,
@@ -1170,6 +1142,7 @@ async function fetchFollowedEdcArtists(savedIds) {
 
 async function fetchSpotifyTopArtists(onProgress) {
   const _progress = (msg) => { try { onProgress?.(msg); } catch {} };
+  const epoch = _spotifyEpoch;
   const token = await getValidToken();
   if (!token) return [];
   const ranges = [
@@ -1201,12 +1174,13 @@ async function fetchSpotifyTopArtists(onProgress) {
     });
     const top = Array.from(byId.values()).sort((a, b) => b._score - a._score);
 
+    if (epoch !== _spotifyEpoch) return [];
+
     // Persist artist images keyed by lowercase name for ArtistScreen hero
     putArtistImages(top.map(a => ({ name: a.name, url: a.images?.[0]?.url, source: "spotify", spotifyId: a.id })));
 
-    // Also pull recently-played + Liked Songs so artists you've played even
-    // once (but aren't in your top 50) get matched against the lineup.
-    // Charlotte de Witte / one-off plays were invisible before this.
+    // Liked Songs and followed artists too, so an act outside your top 50 is
+    // still matched against the lineup.
     const seen = new Set(top.map(a => a.id));
     const extras = [];
     const pull = async (url, sourceTag, baseScore) => {
@@ -1224,8 +1198,6 @@ async function fetchSpotifyTopArtists(onProgress) {
       } catch {}
     };
     _progress("LIKED SONGS + FOLLOWING");
-    // Pull recently-played (max 50) + first 6 pages of liked songs (300 tracks).
-    // More pages → more EDM artists who appear only a few times in the library.
     // Followed artists — cursor-paginated, different shape from track-based pulls.
     // An artist you follow but never play (e.g. you like an EDM act's posts but
     // listen to other genres at home) was invisible to the matcher before this.
@@ -1249,7 +1221,6 @@ async function fetchSpotifyTopArtists(onProgress) {
       }
     };
     await Promise.all([
-      pull("https://api.spotify.com/v1/me/player/recently-played?limit=50", "recent", 60),
       pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=0",   "saved", 40),
       pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=50",  "saved", 35),
       pull("https://api.spotify.com/v1/me/tracks?limit=50&offset=100", "saved", 30),
@@ -1263,167 +1234,11 @@ async function fetchSpotifyTopArtists(onProgress) {
       pullFollowing(),
     ]);
 
-    _progress("SCANNING PLAYLISTS");
-    // Walk ALL playlists (owned + followed) — paginate both the playlist list
-    // and each playlist's tracks so a 1000-song playlist is fully scanned.
-    // _playlistCount stays 0 if the scope or token blocks the list endpoint.
-    // _playlistScanOk is true only if the endpoint responded with HTTP 2xx at
-    // least once — distinguishes "0 playlists" from "API call failed".
-    // Scope pre-check: if the stored auth scopes (written by _buildSpotifyAuthUrl
-    // since v54) don't include playlist-read-private, surface the banner now
-    // rather than letting the scan silently return an empty playlist list.
-    const _storedScopes = (() => { try { return localStorage.getItem("spotify_auth_scopes") || ""; } catch { return ""; } })();
-    const _missingScopeRecord = _storedScopes !== "" && !_storedScopes.includes("playlist-read-private");
-    let _playlistCount = 0;
-    let _playlistScanOk = _missingScopeRecord ? false : false; // stays false until first HTTP 2xx
-    // Retry helper — Spotify throttles bursty token traffic with 429.
-    // Treating 429 as "scan failed" surfaces a misleading reconnect banner,
-    // so retry up to 3 times honoring Retry-After before giving up.
-    const fetchPlaylistsWithRetry = async (url) => {
-      for (let attempt = 0; attempt < 3; attempt++) {
-        const r = await fetch(url, { headers: { Authorization: "Bearer " + token } });
-        if (r.status !== 429) return r;
-        const retryAfter = parseInt(r.headers.get("Retry-After") || "2");
-        const wait = Math.min(retryAfter * 1000, 4000) + attempt * 500;
-        if (attempt < 2) await new Promise(res => setTimeout(res, wait));
-      }
-      return null;
-    };
-    try {
-      // Fetch every playlist the user has (paginate the list — max 50 per page)
-      const allPlaylists = [];
-      let plOffset = 0;
-      while (true) {
-        const plRes = await fetchPlaylistsWithRetry(
-          `https://api.spotify.com/v1/me/playlists?limit=50&offset=${plOffset}`
-        );
-        if (!plRes || !plRes.ok) break;
-        _playlistScanOk = true;
-        const plData = await plRes.json();
-        const items = (plData.items || []).filter(p => p?.id);
-        allPlaylists.push(...items);
-        if (items.length < 50 || !plData.next) break;
-        plOffset += 50;
-      }
-      _playlistCount = allPlaylists.length;
-
-      // Per-playlist: paginate every track page (100 tracks at a time)
-      // No `fields=` param — avoids comma encoding bugs that break `next`
-      const fetchPl = async (pl) => {
-        try {
-          let offset = 0;
-          while (true) {
-            const tr = await fetchPlaylistsWithRetry(
-              `https://api.spotify.com/v1/playlists/${pl.id}/tracks?limit=100&offset=${offset}`
-            );
-            if (!tr || !tr.ok) break;
-            const td = await tr.json();
-            const items = td.items || [];
-            items.forEach(item => {
-              // Primary track artists
-              (item.track?.artists || []).forEach(a => {
-                if (!a?.id || seen.has(a.id)) return;
-                seen.add(a.id);
-                extras.push({ id: a.id, name: a.name, genres: [], _score: 25, _source: "playlist" });
-              });
-              // Remix / edit credits buried in the track title:
-              // "Song (Layton Giordani Remix)" → extract "Layton Giordani".
-              // EDM labels often credit remixers only in the title, not as a
-              // track artist — this catches them.
-              const title = item.track?.name || "";
-              // Spotify formats remix credits three ways: "(Name Remix)",
-              // "[Name Remix]", or " - Name Remix" (dash with no parens, e.g.
-              // "Drinkee - Sofi Tukker Remix"). All three covered below.
-              const rxMatch = title.match(/\(\s*([^)]+?)\s+(?:Remix|Edit|Mix|Rework|Bootleg|Flip|VIP)\s*\)/i)
-                           || title.match(/\[\s*([^\]]+?)\s+(?:Remix|Edit|Mix|Rework|Bootleg|Flip|VIP)\s*\]/i)
-                           || title.match(/\s[-–—]\s+([^-–—]+?)\s+(?:Remix|Edit|Mix|Rework|Bootleg|Flip|VIP)\s*$/i);
-              if (rxMatch) {
-                const remixerRaw = rxMatch[1].trim();
-                // A track can have a compound remixer credit like "A & B" — split on & / x / vs
-                remixerRaw.split(/\s*[&,]\s*|\s+(?:x|vs\.?)\s+/i).forEach(rName => {
-                  const n = rName.trim();
-                  if (!n || seen.has("remix_" + n.toLowerCase())) return;
-                  seen.add("remix_" + n.toLowerCase());
-                  extras.push({ id: "remix_" + n.toLowerCase(), name: n, genres: [], _score: 20, _source: "playlist" });
-                });
-              }
-            });
-            // Stop when we received fewer than a full page, or Spotify says no more
-            if (items.length < 100 || !td.next) break;
-            offset += 100;
-          }
-        } catch {}
-      };
-
-      // 6-wide concurrency keeps us under Spotify's rate limit
-      for (let i = 0; i < allPlaylists.length; i += 6) {
-        _progress(`PLAYLIST ${Math.min(i + 6, allPlaylists.length)}/${allPlaylists.length}`);
-        await Promise.all(allPlaylists.slice(i, i + 6).map(fetchPl));
-      }
-    } catch {}
-
     const result = [...top, ...extras];
-    result._playlistCount = _playlistCount;
-    result._playlistScanOk = _playlistScanOk;
-
-    // S1: Cache artist scores for video overlay + artist card stats
-    const cache = {};
-    result.forEach(a => {
-      if (a.name) cache[a.name.toLowerCase()] = { score: a._score || 0, playCount: Math.round((a._score || 0) / 3), source: a._source || "top" };
-    });
-    window._spotifyArtistCache = cache;
-
     return result;
   } catch {
     return [];
   }
-}
-
-// Search Spotify for a 30-sec preview URL for a given artist name.
-// Spotify deprecated `preview_url` for new apps in late 2024, so many tracks
-// return null; then there is no preview (the artist screen says NO PREVIEW
-// AVAILABLE). There is deliberately no iTunes fallback: its previews may only
-// promote store content next to a store badge. See _previewPlayable (chrome.jsx).
-async function fetchPreviewUrl(artistName) {
-  if (nameLookupHeld(artistName)) return null;
-  artistName = typeof _lookupName === "function" ? _lookupName(artistName) : artistName;  // artist.jsx
-  const cacheKey = "preview_urls_v1";
-  const cached = _prunePreviewCache()[artistName.toLowerCase()];  // Spotify entries only
-  if (cached) return cached;
-
-  const _cachePreview = (result) => {
-    if (!_previewPlayable(result)) return null;
-    try {
-      const cached = _prunePreviewCache();
-      cached[artistName.toLowerCase()] = result;
-      localStorage.setItem(cacheKey, JSON.stringify(cached));
-    } catch {}
-    return result;
-  };
-
-  const token = localStorage.getItem("spotify_token");
-  const firstWord = artistName.toLowerCase().split(" ")[0];
-
-  if (token) {
-    try {
-      const q   = encodeURIComponent(artistName);
-      const res = await fetch(
-        `https://api.spotify.com/v1/search?q=${q}&type=track&limit=10`,
-        { headers: { Authorization: `Bearer ${token}` } }
-      );
-      if (res.ok) {
-        const data   = await res.json();
-        const tracks = data.tracks?.items || [];
-        const first  = tracks.find(t =>
-          t.preview_url &&
-          t.artists.some(a => a.name.toLowerCase().includes(firstWord))
-        ) || tracks.find(t => t.preview_url);
-        if (first) return _cachePreview({ url: first.preview_url, name: first.name, source: "spotify" });
-      }
-    } catch {}
-  }
-
-  return null;
 }
 
 // Match Spotify artist names against the EDC lineup.
@@ -1449,87 +1264,10 @@ function matchLineupArtists(spotifyArtists) {
   return result;
 }
 
-// Count genre frequencies and score each EDC stage
-function analyzeGenres(spotifyArtists) {
-  const counts = {};
-  spotifyArtists.forEach(artist => {
-    (artist.genres || []).forEach(g => { counts[g] = (counts[g] || 0) + 1; });
-  });
-
-  const stageScores = {};
-  STAGES.forEach(s => { stageScores[s.id] = 0; });
-  Object.entries(counts).forEach(([genre, count]) => {
-    Object.entries(STAGE_GENRES).forEach(([sid, keywords]) => {
-      if (keywords.some(k => genre.includes(k))) {
-        stageScores[sid] = (stageScores[sid] || 0) + count;
-      }
-    });
-  });
-
-  const maxScore = Math.max(...Object.values(stageScores), 1);
-  const topGenres = Object.entries(counts)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 6)
-    .map(([genre, count]) => ({ genre, count }));
-  const stageRecs = Object.entries(stageScores)
-    .filter(([, score]) => score > 0)
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 3)
-    .map(([id, score]) => ({
-      stage: STAGES.find(s => s.id === id),
-      pct:   Math.round((score / maxScore) * 100),
-    }));
-
-  return { topGenres, stageRecs };
-}
-
-// EDC artists you'd probably love but aren't already in your Spotify top.
-// Scored by stage affinity (your genre profile → stage weights) + tier bonus.
-function getDiscoveries(spotifyArtists, matched, savedIds, max = 8) {
-  if (!spotifyArtists?.length) return [];
-  // Use real IDs (strip B2B virtual suffix) so matched B2B halves don't leak
-  // into the discovery list under the original compound entry ID.
-  const matchedIds = new Set((matched || []).map(a => a._realId || a.id));
-  const savedSet   = new Set(savedIds || []);
-  // Stage profile: count how many of your top artist genres map to each EDC stage.
-  const stageProfile = {};
-  STAGES.forEach(s => { stageProfile[s.id] = 0; });
-  spotifyArtists.forEach(a => {
-    (a.genres || []).forEach(g => {
-      Object.entries(STAGE_GENRES).forEach(([sid, kws]) => {
-        if (kws.some(k => g.includes(k))) stageProfile[sid] += 1;
-      });
-    });
-  });
-  const total = Math.max(1, Object.values(stageProfile).reduce((a, b) => a + b, 0));
-  // Identify the user's strongest stage so we can call it out by name in the
-  // recommendation reason ("matches your top stage").
-  const ranked = Object.entries(stageProfile).sort((a, b) => b[1] - a[1]);
-  const topStageId = ranked[0]?.[1] > 0 ? ranked[0][0] : null;
-  const scored = ARTISTS
-    .filter(a => !matchedIds.has(a.id) && !savedSet.has(a.id) && a.tier >= 2)
-    .map(a => {
-      const stageWeight = (stageProfile[a.stage] || 0) / total;
-      const tierBonus   = a.tier * 0.5; // light nudge toward primetime/headliner picks
-      const stage       = STAGES.find(s => s.id === a.stage);
-      const stageShort  = stage?.short || stage?.name || a.stage;
-      let reason;
-      if (a.stage === topStageId && stageWeight > 0) reason = `Your top stage · ${stageShort}`;
-      else if (stageWeight > 0)                     reason = `Matches your ${stageShort} taste`;
-      else                                           reason = null;
-      return { artist: { ...a, _reason: reason }, score: stageWeight * 100 + tierBonus };
-    });
-  // Only surface picks with a real genre-fit reason — random "headliner you
-  // haven't heard" suggestions assumed unfamiliarity that wasn't there.
-  const meaningful = scored.filter(s => s.artist._reason);
-  return meaningful.sort((a, b) => b.score - a.score).slice(0, max).map(s => s.artist);
-}
-
 // Window exports — same set spotify.jsx exported for this cluster before
 // the split, so existing call sites are unaffected.
 Object.assign(window, {
   startSpotifyAuth, ensureSpotifyProfile, getSpotifyProfileSync,
-  fetchPreviewUrl,
   connectAppleMusic, disconnectAppleMusic, createAppleMusicPlaylist, appleMusicFailureMessage, _amPickArtistSongs, _amPickArtist, _amActs, _amJointActs, _amPickMomentSong, _appleMusicConfigured, _ensureMusicKitConfigured, _amNative,
   _collectMomentSongs,
 });

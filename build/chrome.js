@@ -671,26 +671,6 @@ try {
     if (k && /^tadb_.+_v\d+$/.test(k)) localStorage.removeItem(k);
   }
 } catch {}
-function _previewPlayable(e) {
-  return !!e && e.source === "spotify" && typeof e.url === "string" && /^https:\/\//.test(e.url);
-}
-function _prunePreviewCache() {
-  try {
-    var raw = localStorage.getItem("preview_urls_v1");
-    if (!raw) return {};
-    var all = JSON.parse(raw) || {};
-    var kept = {};
-    for (var _k of Object.keys(all)) if (_previewPlayable(all[_k])) kept[_k] = all[_k];
-    if (Object.keys(kept).length !== Object.keys(all).length) localStorage.setItem("preview_urls_v1", JSON.stringify(kept));
-    return kept;
-  } catch {
-    try {
-      localStorage.removeItem("preview_urls_v1");
-    } catch {}
-    return {};
-  }
-}
-_prunePreviewCache();
 function SpotifyFullLogo({
   height = 21,
   title = "Spotify"
@@ -1127,12 +1107,14 @@ function ArtistSwatch({
 }) {
   var photo = useArtistPhoto(artist.name);
   var rec = getArtistImage(artist.name);
+  var whole = !!photo && rec?.source === "spotify";
   var initials = artist.name.split(/\s+/).map(w => (w.match(/[A-Za-z0-9]/) || [""])[0]).filter(Boolean).slice(0, 2).join("").toUpperCase();
   return React.createElement("div", {
+    "data-photo-source": photo ? rec?.source || "" : "initials",
     style: {
       width: size,
       height: size,
-      borderRadius: size,
+      borderRadius: whole ? 4 : size,
       background: "var(--paper-3)",
       color: "var(--text-2)",
       display: "flex",
@@ -1153,9 +1135,9 @@ function ArtistSwatch({
       inset: 0,
       width: "100%",
       height: "100%",
-      objectFit: "cover",
-      objectPosition: "center 15%",
-      ...(rec && rec.url === photo ? artistFaceStyle(rec) : null)
+      objectFit: whole ? "contain" : "cover",
+      objectPosition: whole ? "center" : "center 15%",
+      ...(!whole && rec && rec.url === photo ? artistFaceStyle(rec) : null)
     }
   }) : initials);
 }
@@ -1454,7 +1436,7 @@ function DuoFace({
   }, photo ? React.createElement("img", {
     src: photo,
     alt: "",
-    style: rec && rec.url === photo ? artistFaceStyle(rec) : null,
+    style: rec && rec.url === photo && rec.source !== "spotify" ? artistFaceStyle(rec) : null,
     onError: () => setFailed(photo)
   }) : _duoInitials(name));
 }
@@ -2477,7 +2459,7 @@ function _setPersonWeekend(cfg, evidence) {
   var w1 = 0,
     w2 = 0;
   for (var runs of Object.values(evidence || {})) for (var r of runs || []) if (r.from >= cut) w2++;else w1++;
-  for (var _k2 of Object.values(getSetSummary(cfg.id) || {})) if (_k2 && _k2.weekend === "W2") w2++;else if (_k2 && _k2.weekend === "W1") w1++;
+  for (var _k of Object.values(getSetSummary(cfg.id) || {})) if (_k && _k.weekend === "W2") w2++;else if (_k && _k.weekend === "W1") w1++;
   if (w1 !== w2) return w2 > w1 ? "W2" : "W1";
   var chosen = typeof chosenWeekend === "function" ? chosenWeekend(cfg) : null;
   if (chosen) return chosen;
@@ -2516,7 +2498,7 @@ function setTrackRetain(nowMs = Date.now(), sets = _attendedDataSets()) {
       var v = attendanceVerdict(a, iv, c);
       if (v.verdict === "none") continue;
       var row = {};
-      for (var _k3 of _SET_SUMMARY_FIELDS) if (v[_k3] !== undefined) row[_k3] = v[_k3];
+      for (var _k2 of _SET_SUMMARY_FIELDS) if (v[_k2] !== undefined) row[_k2] = v[_k2];
       var wk = _setEvidenceWeekend(a, c, iv[a.stage]);
       if (wk) row.weekend = wk;
       out[a.id] = row;
@@ -2555,14 +2537,14 @@ function setTrackVerdict(a, cfg = window.FESTIVAL_CONFIG) {
   if (manual === "absent") return null;
   var kept = !manual && getSetSummary(cfg.id);
   if (kept && kept[a.id]) {
-    var _k4 = kept[a.id];
+    var _k3 = kept[a.id];
     return {
-      ..._k4,
+      ..._k3,
       span: null,
       manual: null,
       kept: true,
-      label: attendanceVerdictLabel(_k4),
-      receipt: attendanceReceipt(_k4)
+      label: attendanceVerdictLabel(_k3),
+      receipt: attendanceReceipt(_k3)
     };
   }
   var iv = setTrackEvidence(cfg);
