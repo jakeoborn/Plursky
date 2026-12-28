@@ -48,11 +48,12 @@ try {
   await ctx.route(/(api|accounts)\.spotify\.com/, async r => {
     const q = r.request(), u = new URL(q.url()), json = (status, body, headers = {}) => r.fulfill({ status, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Expose-Headers': 'Retry-After', ...headers }, body: JSON.stringify(body) }).catch(() => {});
     if (q.method() === 'OPTIONS') return r.fulfill({ status: 204, headers: { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': '*', 'Access-Control-Allow-Methods': '*' } });
-    calls.push({ method: q.method(), path: u.pathname, body: q.postDataJSON?.() ?? null, act: /artist:"(.*)"/.exec(u.searchParams.get('q') || '')?.[1] });
+    const act = /artist:"(.*)"/.exec(u.searchParams.get('q') || '')?.[1];
+    calls.push({ method: q.method(), path: u.pathname, body: q.postDataJSON?.() ?? null, act });
     if (u.pathname === '/v1/search') {
       if (slow-- > 0) return json(429, {}, { 'Retry-After': '1' });
       if (hold) await hold;
-      const c = CATALOG[calls.at(-1).act] || { artists: [], tracks: [] };
+      const c = CATALOG[act] || { artists: [], tracks: [] };
       return json(200, { artists: { items: c.artists }, tracks: { items: c.tracks } });
     }
     if (q.method() === 'POST' && u.pathname === '/v1/me/playlists') return json(201, { id: 'PL1', external_urls: { spotify: 'https://open.spotify.com/playlist/PL1' } });
@@ -155,7 +156,7 @@ try {
   check(await button.getAttribute('data-spotify-playlist') === 'idle', 'other saved sets leave the old playlist on the button');
   hold = new Promise(z => { release = z; }); calls = [];
   await button.click();
-  while (!calls.length) await new Promise(z => setTimeout(z, 30));
+  while (!calls.some(c => c.act)) await new Promise(z => setTimeout(z, 30));
   await save(ids);
   check(await button.getAttribute('data-spotify-playlist') === 'working', 'control: the sets were not saved during the build');
   release(); hold = null;
