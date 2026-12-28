@@ -43,6 +43,9 @@ on:
     # the top of the hour is the most contended slot, which is where skipped
     # runs come from.
     - cron: '15 6 * * *'
+    # And once US last nights are over (6 AM Pacific at the latest). At 06:15
+    # UTC they are still playing, so their pages rightly still say so.
+    - cron: '15 14 * * *'
   # So it can be proved on demand instead of waiting a day to find out whether
   # it works — and so a flip can be re-checked immediately after merging.
   workflow_dispatch:

@@ -864499,54 +864499,6 @@
   "mainStage": null
  },
  {
-  "id": "electric-forest-2023:d1:the-brainery:1215:polyamory-101",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-22",
-  "day": 1,
-  "stage": "The Brainery",
-  "start": "12:15",
-  "end": "13:15",
-  "printed": "Polyamory 101",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "polyamory-101",
-    "role": "performer"
-   }
-  ],
-  "act": "polyamory-101",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d1:the-brainery:1415:reddit-meet-up",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-22",
-  "day": 1,
-  "stage": "The Brainery",
-  "start": "14:15",
-  "end": "14:45",
-  "printed": "Reddit Meet-up",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "reddit-meet-up",
-    "role": "performer"
-   }
-  ],
-  "act": "reddit-meet-up",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
   "id": "electric-forest-2023:d1:the-brainery:0300:sethward-s-show-and-tell-spectacular",
   "source": "edition",
   "festivalId": "electric-forest-2023",
@@ -865455,30 +865407,6 @@
    }
   ],
   "act": "morning-mindfulness-guided-mediation-journey",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d2:the-brainery:1200:erotic-blueprint-experience",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-23",
-  "day": 2,
-  "stage": "The Brainery",
-  "start": "12:00",
-  "end": "13:00",
-  "printed": "Erotic Blueprint Experience",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "erotic-blueprint-experience",
-    "role": "performer"
-   }
-  ],
-  "act": "erotic-blueprint-experience",
   "closing": false,
   "stageLineage": "electric-forest:the-brainery",
   "mainStage": null
@@ -866570,54 +866498,6 @@
   "mainStage": null
  },
  {
-  "id": "electric-forest-2023:d3:the-brainery:1030:somatic-therapy-for-neck-and-shoulders",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-24",
-  "day": 3,
-  "stage": "The Brainery",
-  "start": "10:30",
-  "end": "11:15",
-  "printed": "Somatic Therapy for Neck and Shoulders",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "somatic-therapy-for-neck-and-shoulders",
-    "role": "performer"
-   }
-  ],
-  "act": "somatic-therapy-for-neck-and-shoulders",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d3:the-brainery:1215:accepting-neurodiversity",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-24",
-  "day": 3,
-  "stage": "The Brainery",
-  "start": "12:15",
-  "end": "13:00",
-  "printed": "Accepting Neurodiversity",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "accepting-neurodiversity",
-    "role": "performer"
-   }
-  ],
-  "act": "accepting-neurodiversity",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
   "id": "electric-forest-2023:d3:the-brainery:0300:sethward-s-show-and-tell-spectacular",
   "source": "edition",
   "festivalId": "electric-forest-2023",
@@ -867481,78 +867361,6 @@
   "act": "rezz",
   "closing": true,
   "stageLineage": "electric-forest:sherwood-court",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d4:the-brainery:1130:her-forest-pres-menstrual-cycle-literacy",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-25",
-  "day": 4,
-  "stage": "The Brainery",
-  "start": "11:30",
-  "end": "12:15",
-  "printed": "Her Forest Pres. Menstrual Cycle Literacy",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "menstrual-cycle-literacy",
-    "role": "project"
-   }
-  ],
-  "act": "her-forest-pres-menstrual-cycle-literacy",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d4:the-brainery:1245:creating-collage",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-25",
-  "day": 4,
-  "stage": "The Brainery",
-  "start": "12:45",
-  "end": "13:45",
-  "printed": "Creating Collage",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "creating-collage",
-    "role": "performer"
-   }
-  ],
-  "act": "creating-collage",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
-  "mainStage": null
- },
- {
-  "id": "electric-forest-2023:d4:the-brainery:1400:sweets-kendama-jam",
-  "source": "edition",
-  "festivalId": "electric-forest-2023",
-  "festivalBrand": "electric-forest",
-  "year": 2023,
-  "date": "2023-06-25",
-  "day": 4,
-  "stage": "The Brainery",
-  "start": "14:00",
-  "end": "15:00",
-  "printed": "Sweets Kendama Jam",
-  "setTag": null,
-  "performers": [
-   {
-    "key": "sweets-kendama-jam",
-    "role": "performer"
-   }
-  ],
-  "act": "sweets-kendama-jam",
-  "closing": false,
-  "stageLineage": "electric-forest:the-brainery",
   "mainStage": null
  },
  {
