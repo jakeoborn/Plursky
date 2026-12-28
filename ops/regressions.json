@@ -71,6 +71,8 @@
   {"id": "1dc6749646", "commit": "1dc6749646", "what": "Apple Music connect blocked as a popup", "guards": [], "why": "Only a real Safari enforces the tap rule"},
   {"id": "apple-playlist-missing-acts", "commit": "this change", "what": "Apple Music playlists left out every B2B and short-named act, and blamed Apple Music when it only asked us to slow down", "guards": ["test:test-apple-music-playlist"]},
   {"id": "apple-reconnect-loop", "commit": "this change", "what": "reconnecting an expired Apple Music sign-in reused the same dead sign-in", "guards": ["test:test-apple-music-native"]},
+  {"id": "apple-playlist-dead-link", "commit": "this change", "what": "on iPhone the finished playlist's link opened Apple Music on Item Not Available: the app cannot open one library playlist, only the Library", "guards": ["test:test-apple-music-playlist"]},
+  {"id": "apple-no-playlist-button", "commit": "this change", "what": "with no saved sets, Music connected Apple Music and then offered no playlist to build", "guards": ["test:test-photo-pages", "test:test-apple-music-playlist"]},
   {"id": "c9496cf0e0", "commit": "c9496cf0e0", "what": "EDC badges shown at ACL", "guards": ["lint:plursky/no-festival-literal"]},
   {"id": "d346b3c92b", "commit": "d346b3c92b", "what": "a third festival showed another festival's days and names", "guards": ["test:test-attended-scope"]},
   {"id": "c029c7e321", "commit": "c029c7e321", "what": "partial Coachella archives labelled complete", "guards": ["test:test-historical-editions"]},
