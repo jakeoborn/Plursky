@@ -61,7 +61,7 @@ const { artistKey } = globalThis.PlurskyArtistKey;
 const PHOTOS = (() => { const w = {}; w.window = w; vm.runInNewContext(readFileSync(path.join(ROOT, 'data/artist-photos.js'), 'utf8'), w); return w.PLURSKY_ARTIST_PHOTOS; })();
 const LINEUPS = new Map(JSON.parse(readFileSync(path.join(ROOT, 'data/artists/directory.json'), 'utf8')).artists.map(a => [a.k, new Set(a.b.map(b => b[0])).size]));
 const facesOf = k => [...new Set([...tally.get(k).values()].flatMap(s => [...s]))].map(name => ({ name, key: artistKey(name) }))
-  .map(a => ({ ...a, p: PHOTOS[a.key], n: LINEUPS.get(a.key) || 0 })).filter(a => ['commons', 'flickr'].includes(a.p?.source) && a.p.face && a.p.asset && a.p.author)
+  .map(a => ({ ...a, p: PHOTOS[a.key], n: LINEUPS.get(a.key) || 0 })).filter(a => a.p?.source === 'commons' && a.p.face && a.p.asset && a.p.author)
   .sort((x, y) => y.n - x.n || x.name.localeCompare(y.name));
 const img = p => `<img src="/${esc(p.asset)}" alt="" width="240" height="240" loading="lazy" decoding="async" style="object-position:${Math.round((p.face[0] + p.face[2] / 2) * 100)}% ${Math.round((p.face[1] + p.face[3] / 2) * 100)}%">`;
 const shown = new Set(), FACE = new Map();

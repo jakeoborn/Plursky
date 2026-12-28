@@ -429,7 +429,7 @@ function permanentArtistKey(name) {
 }
 function getPermanentArtistImage(name) {
   const rec = window.PLURSKY_ARTIST_PHOTOS?.[permanentArtistKey(name)];
-  if (!rec || !["commons", "flickr", "press-kit", "official"].includes(rec.source) ||
+  if (!rec || !["commons", "press-kit", "official"].includes(rec.source) ||
       !/^\.\/artist-photos\/[a-z0-9][a-z0-9_-]*\.(webp|png|jpg)$/.test(rec.url || "") ||
       !rec.author || !rec.sourceUrl) return null;
   // An official publication has no licence (the page is not a grant); every other source does.

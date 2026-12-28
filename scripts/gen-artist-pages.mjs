@@ -579,7 +579,7 @@ function indexPage() {
   }
   const order = [...groups.keys()].sort((x, y) => (x === '#') - (y === '#') || x.localeCompare(y));
   // The faces billed at the most editions, from the openly licensed photos.
-  const wall = pages.map(k => [k, photoFor(k)]).filter(([, p]) => p?.face && ['commons', 'flickr'].includes(p.source))
+  const wall = pages.map(k => [k, photoFor(k)]).filter(([, p]) => p?.face && p.source === 'commons')
     .sort((x, y) => edCount.get(y[0]) - edCount.get(x[0]) || x[0].localeCompare(y[0])).slice(0, 12);
   const wallHtml = `  <section aria-labelledby="wall-h">
     <h2 id="wall-h">On the most lineups</h2>
