@@ -8742,20 +8742,22 @@ function FollowedNudge({ state, setState }) {
 
 // Spotify playlist builder: one private playlist, from the saved sets.
 function SpotifyPlaylistButton({ state }) {
-  const [status, setStatus] = React.useState("idle"); // idle | working | done | err
+  const [phase, setPhase]   = React.useState("idle"); // idle | working | done | err
   const [result, setResult] = React.useState(null);
   const [prog, setProg]     = React.useState("");
   const sets = savedInLineup(state.saved).join("|");
-  // Other sets saved since: the finished playlist is no longer this lineup.
-  React.useEffect(() => { setStatus(s => s === "working" ? s : "idle"); }, [sets]);
+  // Other sets saved since the tap, even while it was building: the finished
+  // playlist is no longer this lineup, so the button offers a new one.
+  const [builtFor, setBuiltFor] = React.useState("");
+  const status = phase === "working" || builtFor === sets ? phase : "idle";
   const onClick = async () => {
     if (status === "working") return;
     if (status === "done") { window.open(result.url, "_blank", "noopener"); return; }
     if (status === "err" && result?.reason === "reconnect") { startSpotifyAuth(); return; }
     window.plurskyHaptic?.("MEDIUM");
-    setStatus("working"); setProg("");
+    setPhase("working"); setProg(""); setBuiltFor(sets);
     const r = await createSpotifyPlaylist(state, { onProgress: setProg });
-    setResult(r); setStatus(r.ok ? "done" : "err");
+    setResult(r); setPhase(r.ok ? "done" : "err");
   };
   const acts = n => `${n} act${n === 1 ? "" : "s"}`;
   const label = status === "working" ? (prog || "Building…")

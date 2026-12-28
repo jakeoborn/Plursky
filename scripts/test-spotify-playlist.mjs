@@ -149,6 +149,18 @@ try {
   await page.locator('[data-spotify-playlist="done"]').waitFor({ timeout: 15000 }).catch(() => {});
   check(/^✓ 6 songs in a private playlist · 1 act not found on Spotify/.test(await button.innerText()), `after the tap the button says "${await button.innerText()}"`);
   if (SHOTS) await page.locator('[data-spotify-card]').screenshot({ path: `${SHOTS}/playlist.png` });
+  // Sets saved while it builds: the finished playlist lacks them.
+  const save = saved => page.evaluate(saved => window._pushNav({ saved }), saved);
+  await save(ids.slice(0, 2));
+  check(await button.getAttribute('data-spotify-playlist') === 'idle', 'other saved sets leave the old playlist on the button');
+  hold = new Promise(z => { release = z; }); calls = [];
+  await button.click();
+  while (!calls.length) await new Promise(z => setTimeout(z, 30));
+  await save(ids);
+  check(await button.getAttribute('data-spotify-playlist') === 'working', 'control: the sets were not saved during the build');
+  release(); hold = null;
+  await page.locator('[data-spotify-playlist]:not([data-spotify-playlist="working"])').waitFor({ timeout: 15000 }).catch(() => {});
+  check(await button.getAttribute('data-spotify-playlist') === 'idle' && writes().length === 2, 'sets saved during the build: the button opens a playlist without them');
   await browser.close();
 } finally { server.kill(); }
 if (bad.length) { console.log(`✗ spotify playlist: ${bad.length} of ${checks} checks failed`); for (const b of bad) console.log(`  ✗ ${b}`); process.exit(1); }

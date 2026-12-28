@@ -13062,13 +13062,12 @@ function FollowedNudge({
 function SpotifyPlaylistButton({
   state
 }) {
-  var [status, setStatus] = React.useState("idle");
+  var [phase, setPhase] = React.useState("idle");
   var [result, setResult] = React.useState(null);
   var [prog, setProg] = React.useState("");
   var sets = savedInLineup(state.saved).join("|");
-  React.useEffect(() => {
-    setStatus(s => s === "working" ? s : "idle");
-  }, [sets]);
+  var [builtFor, setBuiltFor] = React.useState("");
+  var status = phase === "working" || builtFor === sets ? phase : "idle";
   var onClick = async () => {
     if (status === "working") return;
     if (status === "done") {
@@ -13080,13 +13079,14 @@ function SpotifyPlaylistButton({
       return;
     }
     window.plurskyHaptic?.("MEDIUM");
-    setStatus("working");
+    setPhase("working");
     setProg("");
+    setBuiltFor(sets);
     var r = await createSpotifyPlaylist(state, {
       onProgress: setProg
     });
     setResult(r);
-    setStatus(r.ok ? "done" : "err");
+    setPhase(r.ok ? "done" : "err");
   };
   var acts = n => `${n} act${n === 1 ? "" : "s"}`;
   var label = status === "working" ? prog || "Building…" : status === "done" ? `✓ ${result.added} song${result.added === 1 ? "" : "s"} in a private playlist` + (result.missed ? ` · ${acts(result.missed)} not found on Spotify` : "") + (result.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "") + " · Open Spotify" : status === "err" ? result.userMessage : "Save my sets as a playlist";
