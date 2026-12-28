@@ -19,10 +19,10 @@
    "checkedAt": "2026-12-28T01:27:49.575Z"
   },
   "untold-2027": {
-   "checkedAt": "2026-12-27T14:27:25.280Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "bass-coast-2027": {
-   "checkedAt": "2026-12-27T14:27:25.280Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "ultra-miami-2027": {
    "checkedAt": "2026-12-27T21:27:18.420Z"
@@ -31,7 +31,7 @@
    "checkedAt": "2026-12-27T23:27:41.477Z"
   },
   "lollapalooza-india-2027": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "boom-festival-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
@@ -103,7 +103,7 @@
    "checkedAt": "2026-12-28T01:27:49.575Z"
   },
   "decadence-arizona-2026": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "coachella-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
@@ -112,7 +112,7 @@
    "checkedAt": "2026-12-27T19:27:21.659Z"
   },
   "lights-all-night-2026": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "lost-in-dreams-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
@@ -124,7 +124,7 @@
    "checkedAt": "2026-12-28T01:27:49.575Z"
   },
   "decadence-colorado-2026": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "tomorrowland-winter-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
@@ -145,13 +145,13 @@
    "checkedAt": "2026-12-28T01:27:49.575Z"
   },
   "world-club-dome-2027": {
-   "checkedAt": "2026-12-27T14:27:25.280Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "beyond-wonderland-socal-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
   },
   "countdown-nye-2026": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "lightning-in-a-bottle-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
@@ -163,10 +163,10 @@
    "checkedAt": "2026-12-28T01:27:49.575Z"
   },
   "groove-cruise-2027": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "day-zero-tulum-2027": {
-   "checkedAt": "2026-12-28T00:46:00.048Z"
+   "checkedAt": "2026-12-28T02:31:42.304Z"
   },
   "forbidden-kingdom-2027": {
    "checkedAt": "2026-12-28T01:27:49.575Z"
@@ -496,32 +496,34 @@
    "fails": 0
   },
   "untold-2027 https://untold.com/artists": {
+   "reader": 2,
    "hits": [
-    "&friends",
     "¥ØU$UK€ ¥UK1MAT$U",
     "Alan Walker",
     "Alchemy",
-    "Alexandra",
     "Alexandra Capitanescu",
-    "Boris",
     "Boris Brejcha",
     "DJ Snake",
     "Grasu XXL",
-    "GUESS",
     "Guess Who",
     "Holy Priest",
     "Mahmut Orhan",
-    "Marko",
     "Marko Glass x Bvcovia",
     "Padre Guilherme",
     "Pitbull",
     "Satra B.E.N.Z.",
-    "The Collection",
     "Theo Rose",
-    "Timmy Trumpet",
+    "Timmy Trumpet"
+   ],
+   "unclear": [
     "Universe",
     "Untold"
    ],
+   "single": [
+    "Alchemy",
+    "Pitbull"
+   ],
+   "own": [],
    "times": 0,
    "timesHash": null,
    "years": {
@@ -538,54 +540,36 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 361,
    "textHash": "62d02d4e8c95",
    "lastStatus": 200,
-   "readAt": "2026-12-27T14:27:25.280Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "bass-coast-2027 https://basscoast.ca/": {
+   "reader": 2,
    "hits": [
     "1morning",
     "1Tbsp",
     "Ahadadream",
-    "Align",
     "Alix Perez",
-    "Animate",
-    "Animation",
-    "Audio",
     "Carré",
     "Conducta",
-    "Const",
-    "Delete",
     "DJ Swisha",
-    "ENTER.",
-    "Ethos",
-    "Header",
     "Identified Patient",
     "Justin Martin",
     "Jyoty",
-    "Kinetic",
     "Ladymonix",
     "Lamsi",
-    "Lazy Syrup",
     "Lazy Syrup Orchestra",
-    "Librarian",
-    "Limited",
     "Machinedrum",
     "Madam X",
-    "MARTIN",
-    "Movement",
     "Musclecars",
     "Numa Crew",
     "Oppidan",
-    "Overflow",
-    "Peoples",
     "Player Dave",
-    "Riverside",
     "Saturna",
-    "Seconds",
-    "Share",
     "SkiiTour",
     "Sully",
     "The Funk Hunters",
@@ -593,6 +577,31 @@
     "Verraco",
     "VNSSA"
    ],
+   "unclear": [
+    "Audio",
+    "Const",
+    "Ethos",
+    "Movement"
+   ],
+   "single": [
+    "1morning",
+    "1Tbsp",
+    "Ahadadream",
+    "Carré",
+    "Conducta",
+    "Jyoty",
+    "Ladymonix",
+    "Lamsi",
+    "Machinedrum",
+    "Musclecars",
+    "Oppidan",
+    "Saturna",
+    "SkiiTour",
+    "Sully",
+    "Verraco",
+    "VNSSA"
+   ],
+   "own": [],
    "times": 0,
    "timesHash": null,
    "years": {
@@ -638,10 +647,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 2374,
-   "textHash": "76c885de99ce",
+   "textHash": "fbb45dbc28f8",
    "lastStatus": 200,
-   "readAt": "2026-12-27T14:27:25.280Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "ultra-miami-2027 https://ultramusicfestival.com/lineup": {
@@ -872,7 +882,7 @@
    "textHash": "da39a3ee5e6b",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "boom-festival-2027 https://www.boomfestival.org/": {
@@ -2084,7 +2094,7 @@
    "words": 606,
    "textHash": "8fe73f5815f4",
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "ilesoniq-2027 https://ilesoniq.com/en/lineup": {
@@ -2505,7 +2515,7 @@
    "textHash": "ae34df97afbd",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "lost-in-dreams-2027 https://www.lostindreamsfestival.com/lineup/": {
@@ -2723,7 +2733,7 @@
    "words": 586,
    "textHash": "e0bab69c3d97",
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "lollapalooza-brasil-2027 https://www.lollapaloozabr.com/": {
@@ -2866,7 +2876,7 @@
    "words": 182,
    "textHash": "339200d91db9",
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "tomorrowland-winter-2027 https://winter.tomorrowland.com/en/line-up/": {
@@ -3433,12 +3443,11 @@
    "fails": 0
   },
   "world-club-dome-2027 https://worldclubdome.com/de/lineup": {
+   "reader": 2,
    "hits": [
     "Anime",
     "Anna Reusch",
-    "Bausa",
     "Big Tim",
-    "Boris",
     "Boris Brejcha",
     "Caro van Ee",
     "Cascada",
@@ -3471,16 +3480,39 @@
     "Saika",
     "Schrotthagen",
     "Sickmode",
-    "SUB ZERO",
     "Sub Zero Project",
     "Teletimmy",
     "The Bausa",
     "The Straikerz",
     "Unicorn on K",
-    "Unreal",
     "Winson",
     "Yann Hendriksen"
    ],
+   "unclear": [
+    "Unreal"
+   ],
+   "single": [
+    "Anime",
+    "Cascada",
+    "Davyboi",
+    "Kheli",
+    "Klangkuenstler",
+    "Kobosil",
+    "Kotorri",
+    "Krowdexx",
+    "Lavinia",
+    "Lokimitdermaske",
+    "Mandy",
+    "Nachtigaller",
+    "Paraçek",
+    "Prada2000",
+    "Saika",
+    "Schrotthagen",
+    "Sickmode",
+    "Teletimmy",
+    "Winson"
+   ],
+   "own": [],
    "times": 0,
    "timesHash": null,
    "years": {
@@ -3532,10 +3564,11 @@
    "soon": false,
    "epochDays": [],
    "activeDay": null,
+   "posters": [],
    "words": 267,
-   "textHash": "13fb29cc25df",
+   "textHash": "504218de2f86",
    "lastStatus": 200,
-   "readAt": "2026-12-27T14:27:25.280Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "ilesoniq-2027 https://ilesoniq.com/en/en/lineup": {
@@ -3972,7 +4005,7 @@
    "words": 646,
    "textHash": "99ba68a3cbb0",
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "lost-in-dreams-2027 https://www.lostindreamsfestival.com/lineup/set-times/": {
@@ -5113,7 +5146,7 @@
    "words": 19901,
    "textHash": "09a7256c6949",
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "time-warp-2027 https://www.time-warp.de/germany/mannheim/": {
@@ -5328,7 +5361,7 @@
    "words": 993,
    "textHash": "daad9b51d400",
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "forbidden-kingdom-2027 https://www.forbiddenkingdomfestival.com/lineup/": {
@@ -6784,7 +6817,7 @@
    "textHash": "59f51c4fccc6",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "decadence-colorado-2026 https://decadencenye.com/": {
@@ -6818,7 +6851,7 @@
    "textHash": "80237cb8863a",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "lights-all-night-2026 https://lightsallnight.com/guide": {
@@ -6898,7 +6931,7 @@
    "textHash": "fbde9bb56c79",
    "pictured": true,
    "lastStatus": 200,
-   "readAt": "2026-12-28T00:46:00.048Z",
+   "readAt": "2026-12-28T02:31:42.304Z",
    "fails": 0
   },
   "lollapalooza-chile-2027 https://lollapaloozacl.com/": {
@@ -6963,5 +6996,5 @@
    "fails": 0
   }
  },
- "lastRun": "2026-12-28T01:27:49.575Z"
+ "lastRun": "2026-12-28T02:31:42.304Z"
 }
