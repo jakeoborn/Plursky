@@ -85,7 +85,10 @@ function SpotifyScreen({ state, setState }) {
   const bigNames    = useBigNames(6);
   // What the lineup playlist asks Apple for: enough of the bill to fill an
   // evening, few enough that Apple's catalog answers in under a minute.
-  const lineupPicks = (useBigNames(30, true) || []).map(a => a.id);
+  const headliners  = useBigNames(30, true) || [];
+  const lineupPicks = headliners.map(a => a.id);
+  // To tap as favorites: names one artist answers to, so not a B2B billing.
+  const tasteNames  = headliners.filter(a => _amActs(a.name).length === 1 && !_amJointActs(a.name).length && !nameLookupHeld(a.name));
   const hasSaved    = savedInLineup(state.saved).length > 0;
   const hasSongs    = (window._collectMomentSongs?.() || []).length > 0;
   const faces       = matched.length || (connected && spotifyArtists === null) ? [] : bigNames || [];
@@ -124,14 +127,9 @@ function SpotifyScreen({ state, setState }) {
           <div className="duo-label duo-ink2" style={{ marginBottom: 8, maxWidth: "calc(100% - 48px)" }}>
             YOUR SOUNDTRACK
           </div>
-          <div className="serif" style={{ fontSize: 24, lineHeight: 1.05, letterSpacing: -0.3, marginBottom: 10, maxWidth: "78%" }}>
-            {hasSaved ? "Your saved sets" : hasSongs ? "Your songs" : "The lineup"}, as a <span style={{ fontStyle: "italic" }}>playlist</span>
-          </div>
-          <div style={{ fontSize: 14, opacity: 0.75, lineHeight: 1.5, marginBottom: 16 }}>
-            {hasSaved || hasSongs
-              ? "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist."
-              : `Plursky picks songs by ${lineupPicks.length} acts on the ${FESTIVAL_CONFIG.shortName || "festival"} lineup and adds the playlist to your Apple Music.`}
-            {" "}You need an Apple Music subscription.
+          <TasteMix key={FESTIVAL_CONFIG.id} state={state} setState={setState} library={amArtists} suggestions={tasteNames} />
+          <div style={{ fontSize: 14, color: "var(--muted)", lineHeight: 1.5, margin: "20px 0 10px", paddingTop: 16, borderTop: "1px solid var(--line)" }}>
+            {hasSaved || hasSongs ? "Or a playlist of the sets you saved, the songs found in your moments, or the lineup's big names." : "Or a playlist of the lineup's big names."}
           </div>
 
           <div style={{ display: "flex", gap: 8, flexWrap: "wrap" }}>
@@ -8723,7 +8721,8 @@ function FollowedNudge({ state, setState }) {
 // read-only here (listening import and artist photos).
 // Renders nothing until APPLE_DEV_TOKEN is configured (see spotify-api.jsx),
 // so it's invisible until Apple Music is wired up.
-function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
+/** @param {any} props */
+function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null, taste = null, onMix = null }) {
   const [status, setStatus] = React.useState("idle"); // idle | working | done | err
   const [result, setResult] = React.useState(null);
   const [prog, setProg]     = React.useState("");
@@ -8732,9 +8731,10 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
   const run = async () => {
     setStatus("working"); setProg("");
     try {
-      const r = await createAppleMusicPlaylist(state, { soundtrack, ...(lineupIds ? { source: "lineup", ids: lineupIds } : {}), onProgress: setProg });
+      const r = await createAppleMusicPlaylist(state, { soundtrack, ...(lineupIds ? { source: "lineup", ids: lineupIds } : taste ? { source: "taste", ...taste } : {}), onProgress: setProg });
       setResult(r);
       setStatus(r.ok ? "done" : "err");
+      if (r.ok && r.mix) onMix?.(r.mix);
     } catch (e) {
       const r = { ok: false, reason: "create_fail", message: String(e?.message || e) };
       r.userMessage = appleMusicFailureMessage(r);
@@ -8762,7 +8762,8 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     const acts = n => `${n} act${n === 1 ? "" : "s"}`;
     const miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "")
       + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
-    label = soundtrack && sm > 0
+    label = result?.mix ? `✓ ${result.added} songs, ${acts(result.mix.newActs)} new to you${open}`
+      : soundtrack && sm > 0
       ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}`
       : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
     bg = "var(--apple-music)"; color = "var(--on-apple-music)"; border = "none";
@@ -8772,7 +8773,7 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
     label = result?.userMessage || appleMusicFailureMessage(result) || "Apple Music playlist failed";
     bg = "rgba(var(--alert-rgb),0.16)"; color = "var(--ink)"; border = "1px solid var(--alert)";
   } else {
-    label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
+    label = soundtrack ? "Soundtrack to Apple Music" : taste ? "Build my mix" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
 
   return (<>
@@ -8783,6 +8784,7 @@ function AppleMusicPlaylistButton({ state, soundtrack, lineupIds = null }) {
       fontFamily: "Geist Mono, monospace", fontSize: 10, letterSpacing: 1.2, fontWeight: 700,
       transition: "all .2s",
     }}>{label}</button>
+    {status === "done" && taste && <button className="duo-chip" onClick={() => { window.plurskyHaptic?.("MEDIUM"); run(); }}><span>Build a different mix</span></button>}
     {status === "done" && libraryOnly && result?.name && (
       <div data-playlist-where style={{ flexBasis: "100%", marginTop: 8, fontSize: 13, lineHeight: 1.45, color: "var(--muted)" }}>
         It's called “{result.name}”. In Apple Music, tap Library, then Playlists.

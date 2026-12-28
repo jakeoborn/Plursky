@@ -413,6 +413,8 @@ function _amLog(event, detail) {
 function appleMusicFailureMessage(r) {
   if (!r || r.ok) return "";
   switch (r.reason) {
+    case "no_taste": return "Tap a few acts you love first.";
+    case "no_close": return "Nobody on this lineup sounds close to those acts. Add a few more favorites.";
     case "not_configured": return "Apple Music isn't set up in this build.";
     case "not_connected":  return r.message || "Apple Music isn't connected. Tap to connect.";
     case "empty":          return r.source === "attended" ? "No sets marked as caught at this festival yet." : "Save sets first.";
@@ -491,7 +493,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
 
   // "lineup": Plursky's own pick of the bill (opts.ids, best known first), for
   // a listener with no saved sets and an empty Apple Music library.
-  const source = opts.source === "attended" || opts.source === "lineup" ? opts.source : "saved";
+  // "taste": acts on the bill that sound like the listener's favorites (taste-mix.jsx).
+  const source = ["attended", "lineup", "taste"].includes(opts.source) ? opts.source : "saved";
   const sourceIds = source === "attended"
     ? Object.values(window.getAllAttended?.() || {}).flat()
     : source === "lineup" ? (opts.ids || [])
@@ -499,7 +502,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   const saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
   // Songs found in moments make a soundtrack by themselves, with no set saved.
   const momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
-  if (!saved.length && !momentSongs.length) return { ok: false, reason: "empty", source };
+  if (source !== "taste" && !saved.length && !momentSongs.length) return { ok: false, reason: "empty", source };
 
   const timeKey = hhmm => { const h = parseInt(hhmm); return h < 6 ? h + 24 : h; };
   // Timed sets keep their hour order; an untimed one (NaN here before, an
@@ -566,7 +569,17 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     return out;
   };
 
-  const tracks = [];
+  let mix = null;
+  if (source === "taste") {
+    try { mix = await tasteMixFor(state, { ...opts, catalog, onStep: prog }); }
+    catch (e) {
+      if (e.status === "stale" || _amStale(epoch)) return disconnected;
+      return { ok: false, reason: "no_tracks", searchFailed: true, message: String(e?.message || e) };
+    }
+    if (!mix.order.length) return { ok: false, reason: mix.seeds.length ? "no_close" : "no_taste" };
+  }
+
+  const tracks = (mix?.order || []).map(x => ({ id: x.song.id, type: "songs" }));
   const seen = new Set();
   const skipped = [];          // [{ name, kind: "act"|"song", reason }]
   let searchErrors = 0, searches = 0;
@@ -589,7 +602,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   }
 
   // Resolve each saved artist to catalog song IDs, kept in set order.
-  for (const a of sorted) {
+  for (const a of mix ? [] : sorted) {
     if (nameLookupHeld(a.name)) { skipped.push({ name: a.name, kind: "act", reason: "unlinked" }); continue; }
     prog(`Finding ${a.name}…`);
     searches++;
@@ -612,11 +625,11 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
 
   prog("Creating playlist…");
   const CFG = window.FESTIVAL_CONFIG || {};
-  const setCount = source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
+  const setCount = mix ? tasteMixNote(mix) : source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   const dateStr = new Date().toLocaleDateString("en-US", { month: "short", day: "numeric" });
   // The track searches above await; a DISCONNECT during them stops the write.
   if (_amStale(epoch)) return disconnected;
-  const name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : source === "lineup" ? "Lineup" : "Plursky"}`;
+  const name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : mix ? "Your Taste" : source === "lineup" ? "Lineup" : "Plursky"}`;
   let res;
   try {
     res = await fetch("https://api.music.apple.com/v1/me/library/playlists", {
@@ -651,7 +664,8 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   try { const j = await res.json(); id = j.data?.[0]?.id || null; } catch {}
   // The web player opens this; iPhone and iPad cannot (openAppleMusicPlaylist).
   const url = id ? `https://music.apple.com/library/playlist/${id}` : null;
-  return { ok: true, service: "apple", added: tracks.length, missed, unchecked, skipped, songsMatched, id, url, name };
+  if (mix) rememberTasteMix(mix);
+  return { ok: true, service: "apple", mix, added: tracks.length, missed, unchecked, skipped, songsMatched, id, url, name };
 }
 
 // ShazamKit bridge — iOS only, auto-detects via Capacitor

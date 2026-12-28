@@ -81,7 +81,9 @@ function SpotifyScreen({
   var matched = matchLineupArtists(spotifyArtists);
   var fallback = ARTISTS.filter(a => a.tier === 3).slice(0, 8);
   var bigNames = useBigNames(6);
-  var lineupPicks = (useBigNames(30, true) || []).map(a => a.id);
+  var headliners = useBigNames(30, true) || [];
+  var lineupPicks = headliners.map(a => a.id);
+  var tasteNames = headliners.filter(a => _amActs(a.name).length === 1 && !_amJointActs(a.name).length && !nameLookupHeld(a.name));
   var hasSaved = savedInLineup(state.saved).length > 0;
   var hasSongs = (window._collectMomentSongs?.() || []).length > 0;
   var faces = matched.length || connected && spotifyArtists === null ? [] : bigNames || [];
@@ -130,27 +132,22 @@ function SpotifyScreen({
       marginBottom: 8,
       maxWidth: "calc(100% - 48px)"
     }
-  }, "YOUR SOUNDTRACK"), React.createElement("div", {
-    className: "serif",
-    style: {
-      fontSize: 24,
-      lineHeight: 1.05,
-      letterSpacing: -0.3,
-      marginBottom: 10,
-      maxWidth: "78%"
-    }
-  }, hasSaved ? "Your saved sets" : hasSongs ? "Your songs" : "The lineup", ", as a ", React.createElement("span", {
-    style: {
-      fontStyle: "italic"
-    }
-  }, "playlist")), React.createElement("div", {
+  }, "YOUR SOUNDTRACK"), React.createElement(TasteMix, {
+    key: FESTIVAL_CONFIG.id,
+    state: state,
+    setState: setState,
+    library: amArtists,
+    suggestions: tasteNames
+  }), React.createElement("div", {
     style: {
       fontSize: 14,
-      opacity: 0.75,
+      color: "var(--muted)",
       lineHeight: 1.5,
-      marginBottom: 16
+      margin: "20px 0 10px",
+      paddingTop: 16,
+      borderTop: "1px solid var(--line)"
     }
-  }, hasSaved || hasSongs ? "Turn the sets you saved, and the songs found in your moments, into an Apple Music playlist." : `Plursky picks songs by ${lineupPicks.length} acts on the ${FESTIVAL_CONFIG.shortName || "festival"} lineup and adds the playlist to your Apple Music.`, " ", "You need an Apple Music subscription."), React.createElement("div", {
+  }, hasSaved || hasSongs ? "Or a playlist of the sets you saved, the songs found in your moments, or the lineup's big names." : "Or a playlist of the lineup's big names."), React.createElement("div", {
     style: {
       display: "flex",
       gap: 8,
@@ -12994,7 +12991,9 @@ function FollowedNudge({
 function AppleMusicPlaylistButton({
   state,
   soundtrack,
-  lineupIds = null
+  lineupIds = null,
+  taste = null,
+  onMix = null
 }) {
   var [status, setStatus] = React.useState("idle");
   var [result, setResult] = React.useState(null);
@@ -13009,11 +13008,15 @@ function AppleMusicPlaylistButton({
         ...(lineupIds ? {
           source: "lineup",
           ids: lineupIds
+        } : taste ? {
+          source: "taste",
+          ...taste
         } : {}),
         onProgress: setProg
       });
       setResult(r);
       setStatus(r.ok ? "done" : "err");
+      if (r.ok && r.mix) onMix?.(r.mix);
     } catch (e) {
       var _r2 = {
         ok: false,
@@ -13049,7 +13052,7 @@ function AppleMusicPlaylistButton({
     var open = !result?.url ? "" : libraryOnly ? " — open your library ↗" : " — open ↗";
     var acts = n => `${n} act${n === 1 ? "" : "s"}`;
     var miss = (result?.missed ? ` · ${acts(result.missed)} not found on Apple Music` : "") + (result?.unchecked ? ` · ${acts(result.unchecked)} couldn't be checked` : "");
-    label = soundtrack && sm > 0 ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}` : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
+    label = result?.mix ? `✓ ${result.added} songs, ${acts(result.mix.newActs)} new to you${open}` : soundtrack && sm > 0 ? `✓ ${sm} of your songs + ${result?.added - sm} more${miss}${open}` : `✓ ${result?.added} tracks in Apple Music${miss}${open}`;
     bg = "var(--apple-music)";
     color = "var(--on-apple-music)";
     border = "none";
@@ -13059,7 +13062,7 @@ function AppleMusicPlaylistButton({
     color = "var(--ink)";
     border = "1px solid var(--alert)";
   } else {
-    label = soundtrack ? "Soundtrack to Apple Music" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
+    label = soundtrack ? "Soundtrack to Apple Music" : taste ? "Build my mix" : lineupIds ? "Build lineup playlist" : "Build Apple Music playlist";
   }
   return React.createElement(React.Fragment, null, React.createElement("button", {
     onClick: onClick,
@@ -13080,7 +13083,13 @@ function AppleMusicPlaylistButton({
       fontWeight: 700,
       transition: "all .2s"
     }
-  }, label), status === "done" && libraryOnly && result?.name && React.createElement("div", {
+  }, label), status === "done" && taste && React.createElement("button", {
+    className: "duo-chip",
+    onClick: () => {
+      window.plurskyHaptic?.("MEDIUM");
+      run();
+    }
+  }, React.createElement("span", null, "Build a different mix")), status === "done" && libraryOnly && result?.name && React.createElement("div", {
     "data-playlist-where": true,
     style: {
       flexBasis: "100%",

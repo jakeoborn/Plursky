@@ -2889,6 +2889,19 @@ for (const [script, label] of [
   }
 }
 
+// ── 1z-b1b. The taste playlist picks acts and songs by its rules ──────────
+{
+  console.log("▸ Taste mix gate — new acts near each favorite, no guessed names, best songs, order, a different mix next time");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/test-taste-mix.mjs"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`taste mix gate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
 // ── 1z-b2. Schedule Sync diff engine ──────────────────────────────────────
 // diffSchedule reports each change kind exactly, TBA and null stages are
 // values, DST nights resolve to the real instant, every live festival's

@@ -375,6 +375,10 @@ function _amLog(event, detail) {
 function appleMusicFailureMessage(r) {
   if (!r || r.ok) return "";
   switch (r.reason) {
+    case "no_taste":
+      return "Tap a few acts you love first.";
+    case "no_close":
+      return "Nobody on this lineup sounds close to those acts. Add a few more favorites.";
     case "not_configured":
       return "Apple Music isn't set up in this build.";
     case "not_connected":
@@ -470,11 +474,11 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     ...devHeaders,
     "Music-User-Token": ut
   };
-  var source = opts.source === "attended" || opts.source === "lineup" ? opts.source : "saved";
+  var source = ["attended", "lineup", "taste"].includes(opts.source) ? opts.source : "saved";
   var sourceIds = source === "attended" ? Object.values(window.getAllAttended?.() || {}).flat() : source === "lineup" ? opts.ids || [] : state.saved || [];
   var saved = sourceIds.map(id => ARTISTS.find(a => a.id === id)).filter(Boolean);
   var momentSongs = opts.soundtrack ? _collectMomentSongs() : [];
-  if (!saved.length && !momentSongs.length) return {
+  if (source !== "taste" && !saved.length && !momentSongs.length) return {
     ok: false,
     reason: "empty",
     source
@@ -557,7 +561,32 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     for (var i = 0; i < 25; i++) for (var p of pools) if (p[i]) out.push(p[i]);
     return out;
   };
-  var tracks = [];
+  var mix = null;
+  if (source === "taste") {
+    try {
+      mix = await tasteMixFor(state, {
+        ...opts,
+        catalog,
+        onStep: prog
+      });
+    } catch (e) {
+      if (e.status === "stale" || _amStale(epoch)) return disconnected;
+      return {
+        ok: false,
+        reason: "no_tracks",
+        searchFailed: true,
+        message: String(e?.message || e)
+      };
+    }
+    if (!mix.order.length) return {
+      ok: false,
+      reason: mix.seeds.length ? "no_close" : "no_taste"
+    };
+  }
+  var tracks = (mix?.order || []).map(x => ({
+    id: x.song.id,
+    type: "songs"
+  }));
   var seen = new Set();
   var skipped = [];
   var searchErrors = 0,
@@ -604,7 +633,7 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
       }
     }
   }
-  for (var a of sorted) {
+  for (var a of mix ? [] : sorted) {
     if (nameLookupHeld(a.name)) {
       skipped.push({
         name: a.name,
@@ -658,13 +687,13 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
   };
   prog("Creating playlist…");
   var CFG = window.FESTIVAL_CONFIG || {};
-  var setCount = source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
+  var setCount = mix ? tasteMixNote(mix) : source === "lineup" ? `Songs from ${sorted.length} acts on the lineup` : `${saved.length} set${saved.length === 1 ? "" : "s"}`;
   var dateStr = new Date().toLocaleDateString("en-US", {
     month: "short",
     day: "numeric"
   });
   if (_amStale(epoch)) return disconnected;
-  var name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : source === "lineup" ? "Lineup" : "Plursky"}`;
+  var name = `${CFG.shortName || "Festival"} — ${opts.soundtrack ? "Your Weekend" : mix ? "Your Taste" : source === "lineup" ? "Lineup" : "Plursky"}`;
   var res;
   try {
     res = await fetch("https://api.music.apple.com/v1/me/library/playlists", {
@@ -730,9 +759,11 @@ async function _createAppleMusicPlaylist(state, opts = {}) {
     id = _j.data?.[0]?.id || null;
   } catch {}
   var url = id ? `https://music.apple.com/library/playlist/${id}` : null;
+  if (mix) rememberTasteMix(mix);
   return {
     ok: true,
     service: "apple",
+    mix,
     added: tracks.length,
     missed,
     unchecked,
