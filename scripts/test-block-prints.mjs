@@ -103,6 +103,15 @@ const jobs = [
     await ctx.close();
   }),
   // Home during a festival's night takes the night sky too.
+  // The first screen on an iPhone: its button is whole and clear of the home indicator.
+  ...[[375, 812], [393, 852], [430, 932]].map(([width, height]) => async () => {
+    const { ctx, page } = await open({ at: '2026-12-24T18:00:00Z', width, height });
+    await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
+    await page.waitForTimeout(300);
+    const end = await page.evaluate(() => { const b = document.querySelector('.pk .lp-go'); return b ? Math.round(b.getBoundingClientRect().bottom) : null; });
+    check(end !== null && end <= height - 34, `${width}x${height} iPhone: the first screen's button ends at ${end}px of ${height}, under the home indicator or past the edge`);
+    await ctx.close();
+  }),
   async () => { const { ctx, s } = await open({ at: '2026-12-31T05:00:00Z' }); check(s.sky === 'night' && /happening now/.test(s.text), `Home at 11 PM in Dallas: ${s.sky}, "${s.text.slice(0, 80)}"`); await ctx.close(); },
   // No print: the photo. No photo either, or a lost file: the crowd.
   async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-arizona-2026' }); check(s.scene === 'photo' && s.loaded, `a festival with a photo and no print shows ${s.scene}`); await ctx.close(); },
