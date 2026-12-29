@@ -568,8 +568,8 @@ if (fdata.length) {
   const pmods = FESTIVAL_MODULES
     .map(f => readFileSync(join(ROOT, "data", "festivals", f), "utf8")).join("\n");
   vm.runInContext(pmods + "\n" + readFileSync(join(ROOT, "data.jsx"), "utf8") +
-    "\n;__o={REG:FESTIVALS_REGISTRY};", ctx);
-  const PREG = ctx.__o.REG || [];
+    "\n;__o={REG:FESTIVALS_REGISTRY,DS:_DATA_SETS};", ctx);
+  const PREG = ctx.__o.REG || [], PDS = ctx.__o.DS || {};
   let mbad = 0, mseen = 0;
   for (const f of PREG) {
     const cfg = f.config || f;
@@ -614,6 +614,22 @@ if (fdata.length) {
     if (!Array.isArray(g.bounds) || g.bounds.length !== 4 || [B.w, B.s, B.e, B.n].some((v, i) => Math.abs(v - g.bounds[i]) > 1e-7)) why.push("bounds differ from the build");
     if (g.rmsM !== O.rmsM || g.looRmsM !== O.looRmsM) why.push(`rms ${g.rmsM}/${g.looRmsM} != built ${O.rmsM}/${O.looRmsM}`);
     if (g.model !== T.model) why.push(`model ${g.model} != ${T.model}`);
+    // Stage pins (Jake, 2026-12-29: each map must "match the map graphic
+    // overlayed on top of actual cooridinates"). A pin stands where the fitted
+    // art draws that stage: from mapGeoref.stages, or, where the anchors are the
+    // pins, from gpsAnchors. Either way it is the build's own number.
+    if (O.stages) {
+      // Every placed stage is on the fitted map. One the map does not draw
+      // (Escape's two new 2026 stages on its 2025 map) carries no x/y either.
+      const all = PDS[id]?.stages || [];
+      for (const s of all) if (Number.isFinite(s.x) && !O.stages[s.id]) why.push(`${s.id} is placed but not on the fitted map`);
+      for (const sid of Object.keys(O.stages)) if (!all.some(s => s.id === sid)) why.push(`${sid} on the fitted map is not a stage of the festival`);
+      const pins = g.stages || Object.fromEntries((cfg.gpsAnchors || []).map(a => [a.stageId, [a.lat, a.lng]]));
+      for (const [sid, ll] of Object.entries(O.stages)) {
+        const p = pins[sid];
+        if (!p || Math.abs(p[0] - ll[0]) > 1e-6 || Math.abs(p[1] - ll[1]) > 1e-6) why.push(`${sid} is pinned at ${p}, drawn at ${ll}`);
+      }
+    } else if (g.stages) why.push("pins stages the ties file never placed");
     // An approximate fit (Jake, 2026-11-12) is a choice made in the ties file and
     // measured by the build; the config may not claim or drop it on its own.
     if ((g.approximate === true) !== (O.approximate === true) || (O.approximate === true) !== (T.approximate === true)) why.push(`approximate ${g.approximate} != built ${O.approximate} / ties ${T.approximate}`);
@@ -1765,25 +1781,9 @@ const REGISTRATION_TOL_M = 25;
   // derive-then-assert circularity that let the main stage sit on the track
   // banking for months. A gate you widen until it passes tests nothing.
   const ANCHORS_PENDING_GROUND_TRUTH = {
-    "edc-lv-2026": {
-      // Provisional by founder decision (2026-08-29): do NOT nudge these
-      // inside the oval to satisfy the gate. kinetic and cosmic are two of
-      // the three anchors the affine basis is solved from, so moving them
-      // re-derives the six dependent anchors and manufactures precision
-      // nobody measured. They stay put until a real geo source exists.
-      stageIds: ["kinetic", "cosmic", "bionic"],
-      // SPEC-192 ws2, option A (2026-11-11): all nine EDC LV positions stay
-      // poster-read and provisional, and this date is when they must be
-      // re-measured: before EDC LV 2027 opens. On it the gate goes red and
-      // someone measures them or re-dates this deliberately, with a reason.
-      recheckBy: "2027-05-01",
-      note:
-        "3 of 9 anchors sit outside the LVMS oval (kinetic 16 m, cosmic 95 m, " +
-        "bionic 152 m). They were derived from poster space, which does not " +
-        "register to the world; no satellite capture of a finished EDC build " +
-        "exists to re-measure from. Held PROVISIONAL pending a real geo " +
-        "source — see ~/Plursky-private/EDC-MAP-REGISTRATION-2026-08-28.md",
-    },
+    // Empty since 2026-12-29. EDC LV was here (kinetic, cosmic, bionic outside
+    // the oval) until its positions came from the official map's fit to the
+    // speedway instead of three poster reads; all nine are inside now.
   };
   const inside = (lat, lng, poly) => {
     let c = false;
@@ -5186,6 +5186,19 @@ for (const [label, file] of [["contract", "scripts/test-public-plan-share.mjs"],
   } catch (e) {
     const detail = gateDetail(e);
     fail(`Ultra plate failed${detail ? ` — ${detail}` : ""}`);
+  }
+}
+
+// ── Lollapalooza and Outside Lands 2026: the same rule for their plates ──
+{
+  console.log("▸ Park plate gate — lolla-2026.svg, osl-2026.svg and their x/y are the projection of the official maps");
+  try {
+    const out = execFileSync(process.execPath, ["scripts/build-park-maps-2026.mjs", "--check"],
+      { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
+    process.stdout.write(out);
+  } catch (e) {
+    const detail = gateDetail(e);
+    fail(`Park plates failed${detail ? ` — ${detail}` : ""}`);
   }
 }
 

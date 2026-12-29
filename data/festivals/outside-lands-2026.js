@@ -16,8 +16,7 @@
 // SOURCE hours: gates 11am, music noon-10pm — SF Chronicle 2026 festival guide.
 //   No hours field: sfoutsidelands.com/info prints no hours as of 2026-09-24 (the
 //   festival is over), and press is not a source for the page. Lane ruling 2026-09-24.
-// SOURCE stage positions: OpenStreetMap — Polo Field, Hellman Hollow, Lindley Meadow and
-//   Marx Meadow are measured features; SOMA, Dolores’ and Duboce Triangle are by hand.
+// SOURCE stage positions: the official 2026 patron map (see SPATIAL MODEL).
 //
 // Death Cab for Cutie plays TWICE on Sunday (12:40 Sutro, then 8:25 Sutro performing
 // "Plans" in full). Both are in the data; it is not a duplicate row.
@@ -25,55 +24,69 @@
 // HYPERBEAM"; read as 8:25-9:55, consistent with every other SOMA closing slot.
 //
 // SPATIAL MODEL — read this before moving any coordinate.
-// Each stage carries ONE authored position: its real-world lat/lng. The 0-100
-// grid x/y below is DERIVED from that lat/lng against `footprint`, and
-// gpsAnchors is the same lat/lng echoed back. So feeding any anchor through
-// map.jsx's gpsToMap() returns that stage's own x/y exactly — the map art and
-// the pin layer cannot drift apart, because they are the same transform.
-// (EDC LV and ACL were authored the other way round — art and pins registered
-// independently — and both had stages tens of metres out. Don't repeat it.)
-// Positions marked "prov" are placed from the published site layout and are
-// NOT satellite-verified; "osm" are measured OpenStreetMap features.
-// Round-trip residual for this festival: 0.033 grid units (~0.4 m),
-// which is entirely the cost of printing x/y to one decimal for readability.
+// Stage positions are read off the festival's own 2026 patron map: each stage's
+// drawn structure (pixels in map-sources/outside-lands-2026-geo-ties.json) goes through the
+// map's measured fit to OpenStreetMap streets (rms 13.4 m) to a lat/lng. That is
+// gpsAnchors. Grid x/y, amenities and osl-2026.svg are one north-up projection
+// of the same points (scripts/build-park-maps-2026.mjs). Never hand-edit them.
+// Until 2026-12-29 they were placed by hand from a written description and stood
+// up to 399 m from where the festival's map draws them.
 (function () {
   "use strict";
 
   const STAGES = [
     { id: "landsend",  name: "Lands End", short: "LANDS END", color: "#22c55e",
-      x: 22.8, y: 64.1, size: 1.7, desc: "Polo Field · headliners",
+      x: 10.8, y: 67.4, size: 1.7, desc: "Polo Field · headliners",
       vibe: "The Polo Field", vibeNote: "The big one. Fog rolls in about the time the headliner does, and it never stops being the point.", peak: "17:00–22:00" },
     { id: "twinpeaks", name: "Twin Peaks", short: "TWIN PEAKS", color: "#38bdf8",
-      x: 72.6, y: 51.6, size: 1.4, desc: "Hellman Hollow · co-headliners",
+      x: 88.9, y: 46.1, size: 1.4, desc: "East Hellman Hollow · co-headliners",
       vibe: "The Hollow", vibeNote: "Natural bowl, trees on three sides, and the best sound at the festival if you stand halfway up.", peak: "17:00–22:00" },
     { id: "sutro",     name: "Sutro", short: "SUTRO", color: "#a855f7",
-      x: 39.1, y: 34.9, size: 1.3, desc: "Lindley Meadow · rock + indie",
+      x: 22.9, y: 46.5, size: 1.3, desc: "Lindley Meadow · rock + indie",
       vibe: "Guitar Meadow", vibeNote: "Turnstile, Modest Mouse, PinkPantheress. Sutro is where the weekend's loudest hour usually happens.", peak: "17:00–22:00" },
     { id: "panhandle", name: "Panhandle", short: "PANHANDLE", color: "#fbbf24",
-      x: 78.5, y: 25.2, size: 0.95, desc: "Marx Meadow · rising acts",
+      x: 70.9, y: 47.3, size: 0.95, desc: "Hellman Hollow · rising acts",
       vibe: "Forty Minutes Each", vibeNote: "Short sets, small crowd, actual grass to sit on. The best place to find your next favourite band.", peak: "13:00–20:00" },
     { id: "soma",      name: "SOMA Tent", short: "SOMA", color: "#ec4899",
-      x: 85.9, y: 42.7, size: 1.1, desc: "East · electronic tent",
+      x: 80.6, y: 32.3, size: 1.1, desc: "Marx Meadow · electronic tent",
       vibe: "Inside the Tent", vibeNote: "Ninety-minute DJ sets back to back from noon. Dark, loud, and ten degrees warmer than the rest of the park.", peak: "16:00–22:00" },
     { id: "dolores",   name: "Dolores'", short: "DOLORES'", color: "#f472b6",
-      x: 59.9, y: 32, size: 0.8, desc: "Dolores' x Hot Goth GF · comedy + drag",
+      x: 38.1, y: 61.9, size: 0.8, desc: "East end of the Polo Field · comedy + drag",
       vibe: "The Best Bad Idea", vibeNote: "Drag, comedy, a pole show and a singalong. San Francisco's stage, and nobody else could run it.", peak: "14:00–20:00" },
     { id: "duboce",    name: "Duboce Triangle", short: "DUBOCE", color: "#14b8a6",
-      x: 49.3, y: 53.3, size: 0.7, desc: "DJ sets + surprise guests",
+      x: 45.9, y: 53.6, size: 0.7, desc: "McLaren Pass · DJ sets + surprise guests",
       vibe: "Thirty-Minute Drops", vibeNote: "Half-hour DJ sets from acts who played a real stage earlier. Check it on the way between the big two.", peak: "14:00–20:00" },
   ];
 
+  // Icons on the official patron map, carried to the ground by its fit. `plate`
+  // names the icon in the ties file; x/y come from scripts/build-park-maps-2026.mjs.
   const AMENITIES = [
-    { id: "osl1", type: "water", label: "Hydration Station", x: 28.2, y: 57.3 },
-    { id: "osl2", type: "water", label: "Hydration Station", x: 66.9, y: 46.7 },
-    { id: "osl3", type: "med", label: "Medical", x: 31.7, y: 66.7 },
-    { id: "osl4", type: "med", label: "Medical", x: 70.4, y: 40 },
-    { id: "osl5", type: "toilet", label: "Restrooms", x: 19, y: 58.7 },
-    { id: "osl6", type: "toilet", label: "Restrooms", x: 49.3, y: 40 },
-    { id: "osl7", type: "toilet", label: "Restrooms", x: 76.1, y: 29.3 },
-    { id: "osl8", type: "food", label: "Taste of the Bay Area", x: 42.3, y: 42.7 },
-    { id: "osl9", type: "food", label: "Wine Lands", x: 56.3, y: 36 },
-    { id: "osl10", type: "info", label: "Info / Lost & Found", x: 19.7, y: 69.3 },
+    { id: "osl1", type: "water", label: "Hydration Station", x: 36.3, y: 49.9, plate: "water1" },
+    { id: "osl2", type: "water", label: "Hydration Station", x: 49.6, y: 40, plate: "water2" },
+    { id: "osl3", type: "water", label: "Hydration Station", x: 68.2, y: 38.6, plate: "water3" },
+    { id: "osl4", type: "water", label: "Hydration Station", x: 78.9, y: 49.3, plate: "water4" },
+    { id: "osl5", type: "water", label: "Hydration Station", x: 25.2, y: 73.5, plate: "water5" },
+    { id: "osl6", type: "med", label: "Medical", x: 23.2, y: 57.6, plate: "med1" },
+    { id: "osl7", type: "med", label: "Medical", x: 72.3, y: 44.1, plate: "med2" },
+    { id: "osl8", type: "toilet", label: "Restrooms", x: 31.9, y: 46, plate: "toilet1" },
+    { id: "osl9", type: "toilet", label: "Restrooms", x: 39.7, y: 47.6, plate: "toilet2" },
+    { id: "osl10", type: "toilet", label: "Restrooms", x: 31.6, y: 51.2, plate: "toilet3" },
+    { id: "osl11", type: "toilet", label: "Restrooms", x: 42.5, y: 54.2, plate: "toilet4" },
+    { id: "osl12", type: "toilet", label: "Restrooms", x: 58.4, y: 42.6, plate: "toilet5" },
+    { id: "osl13", type: "toilet", label: "Restrooms", x: 55, y: 39.6, plate: "toilet6" },
+    { id: "osl14", type: "toilet", label: "Restrooms", x: 67.7, y: 37.5, plate: "toilet7" },
+    { id: "osl15", type: "toilet", label: "Restrooms", x: 78.1, y: 45.5, plate: "toilet8" },
+    { id: "osl16", type: "toilet", label: "Restrooms", x: 74.3, y: 47.2, plate: "toilet9" },
+    { id: "osl17", type: "toilet", label: "Restrooms", x: 79.7, y: 53.7, plate: "toilet10" },
+    { id: "osl18", type: "toilet", label: "Restrooms", x: 46.6, y: 61.7, plate: "toilet11" },
+    { id: "osl19", type: "toilet", label: "Restrooms", x: 34.4, y: 66.9, plate: "toilet12" },
+    { id: "osl20", type: "toilet", label: "Restrooms", x: 32.7, y: 74.3, plate: "toilet13" },
+    { id: "osl21", type: "toilet", label: "Restrooms", x: 15.8, y: 51.3, plate: "toilet14" },
+    { id: "osl22", type: "food", label: "Beer Lands", x: 36.2, y: 56.4, plate: "beer1" },
+    { id: "osl23", type: "food", label: "Wine Lands", x: 49.8, y: 49.3, plate: "wine1" },
+    { id: "osl24", type: "locker", label: "Lockers", x: 57.7, y: 43.6, plate: "locker1" },
+    { id: "osl25", type: "locker", label: "Lockers", x: 53.7, y: 57.3, plate: "locker2" },
+    { id: "osl26", type: "locker", label: "Lockers", x: 66.5, y: 40.3, plate: "locker3" },
   ];
 
   // tier: 3 = headline slot (19:00+), 2 = prime (16:00–18:59), 1 = earlier.
@@ -302,23 +315,25 @@
       festivalBounds: { north: 37.773, south: 37.7655,
                         west: -122.496, east: -122.4818 },
     },
-    // Every anchor is the stage's own authored lat/lng, so the affine in
-    // map.jsx reproduces each stage's x/y exactly. Verified by scripts/verify.mjs.
+    // Where the official patron map draws each stage, through its measured fit to
+    // OpenStreetMap streets (output.stages of the ties file named in mapGeoref).
+    // Not hand-placed: re-run scripts/build-geo-plate.py, then
+    // scripts/build-park-maps-2026.mjs, whose --check compares all three.
     gpsAnchors: [
       // Ordered so the leading triple spans the largest triangle — map.jsx's
       // _solveMapAffine reads only the first three, and a thin triple is unstable.
-      { stageId: "landsend",      lat: 37.76819, lng: -122.49276, src: "osm" },
-      { stageId: "sutro",         lat: 37.77038, lng: -122.49045, src: "osm" },
-      { stageId: "soma",          lat: 37.76980, lng: -122.48380, src: "prov" },
-      { stageId: "twinpeaks",     lat: 37.76913, lng: -122.48569, src: "osm" },
-      { stageId: "panhandle",     lat: 37.77111, lng: -122.48485, src: "osm" },
-      { stageId: "dolores",       lat: 37.77060, lng: -122.48750, src: "prov" },
-      { stageId: "duboce",        lat: 37.76900, lng: -122.48900, src: "prov" },
+      { stageId: "landsend",      lat: 37.767465, lng: -122.494798, src: "osm" },
+      { stageId: "sutro",         lat: 37.769909, lng: -122.493009, src: "osm" },
+      { stageId: "twinpeaks",     lat: 37.769955, lng: -122.48324, src: "osm" },
+      { stageId: "panhandle",     lat: 37.769818, lng: -122.485909, src: "osm" },
+      { stageId: "soma",          lat: 37.771569, lng: -122.484475, src: "osm" },
+      { stageId: "dolores",       lat: 37.768108, lng: -122.490763, src: "osm" },
+      { stageId: "duboce",        lat: 37.769081, lng: -122.489599, src: "osm" },
     ],
     weatherEndpoint: "https://api.weather.gov/points/37.77,-122.49",
     mainStageId: "landsend",
-    // Generated abstract overlay, authored in the same 0-100 frame as the
-    // stages above; the poster view and the stage pins use it.
+    // Generated ground plate (scripts/build-park-maps-2026.mjs), projected in the
+    // same 0-100 frame as the stages above; the poster view and the pins use it.
     // The real map lays the festival's OWN map (Jake, 2026-11-11: "let's just
     // use the map we do it for other festivals"), fitted to the streets by
     // map-sources/outside-lands-2026-geo-ties.json from https://sfoutsidelands.com/assets/maps/ol26-patron-map_73026.pdf

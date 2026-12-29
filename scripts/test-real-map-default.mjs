@@ -3,9 +3,10 @@
 // over it (#313). The four older visual gates pin the drawn art map
 // ("plursky_use_realmap" = "0"), so this is the gate that looks at what a user
 // actually opens. Instinct's #313 review, all six points:
-//   1. Pins only where geometry is checked: Summerfest pins its stages; Ultra
-//      (unchecked anchors, art up to 387 m off) and III Points (no anchors)
-//      pin none and read NO STAGE PINS.
+//   1. Pins only where something real places them: checked geometry (Summerfest)
+//      or the festival's own map fitted to the ground (III Points, ACL; Jake,
+//      2026-12-29), each on its own drawing. Nocturnal has neither: no pins,
+//      and it reads NO STAGE PINS.
 //   2. The + / − / Reset column moves the real map's camera.
 //   3. A failed overlay stays off: styledata re-runs the layer setup, and the
 //      overlay must not re-add itself after an error. (Control first: with no
@@ -15,7 +16,7 @@
 //   5. Water / Medical chips exist on the real map where amenities are placed,
 //      and the chip shows exactly that amenity type.
 //   6. (this file) a rendered check of the default path, in verify.
-//   7. Nothing pins, routes or navigates to a poster coordinate: on Ultra a
+//   7. Nothing pins, routes or navigates to a poster coordinate: on Nocturnal a
 //      crew member sharing only a stage gets no marker, meet-at-stage (crew
 //      HEAD OVER) and a rally (a stage id, no position) are text-only with no meet pin
 //      and no route, and a saved stage offers no GO HERE. Summerfest is the
@@ -49,6 +50,8 @@ const BLANK_STYLE = JSON.stringify({ version: 8, sources: {}, layers: [{ id: "bg
 
 // The map is a during-festival tab, so each case pins the clock inside its festival.
 const tag0 = C => C.fix ? `${C.fid}@${C.fix.stage}` : C.fid;
+// `pins`: stages are pinned. `checked`: pinned by checked geometry, which also
+// places amenities and the demo dot (default: same as pins).
 const CASES = [
   { fid: "summerfest-2026",  at: "2026-06-19T23:00:00Z", pins: true,  overlay: "checked", georef: true },
   // Outside Lands is wide east-west: its edge stages are where a pan limit
@@ -61,14 +64,16 @@ const CASES = [
   // (scripts/build-ultra-map-2026.mjs), so its geometry is checked and it pins.
   { fid: "ultra-miami-2026", at: "2026-03-28T23:00:00Z", pins: true, overlay: "checked", georef: true },
   // III Points' official art is fitted to the streets (map-sources/iii-points-2026-geo-ties.json):
-  // the warped plate is drawn at its measured bounds, still with no stage pins.
-  { fid: "iii-points-2026",  at: "2026-10-17T02:00:00Z", pins: false, overlay: "fitted", w: 320 },
+  // the warped plate is drawn at its measured bounds, each stage pinned on its drawing.
+  { fid: "iii-points-2026",  at: "2026-10-17T02:00:00Z", pins: true, checked: false, overlay: "fitted", w: 320 },
   // ACL: no venue box or footprint, and its configured centre is off the park.
   // ACL's official art is laid on Zilker Park as an APPROXIMATE fit (Jake,
   // 2026-11-12, map-sources/acl-2026-geo-ties.json): pinned at every tie.
-  { fid: "acl-2026",         at: "2026-10-10T22:00:00Z", pins: false, overlay: "fitted", approx: true, fix: { stage: "amex",   latitude: 30.267233, longitude: -97.763236 } },
-  { fid: "acl-2026",         at: "2026-10-10T22:00:00Z", pins: false, overlay: "fitted", approx: true, fix: { stage: "miller", latitude: 30.269017, longitude: -97.769316 }, only: "fix" },
-];
+  { fid: "acl-2026",         at: "2026-10-10T22:00:00Z", pins: true, checked: false, overlay: "fitted", approx: true, fix: { stage: "amex",   latitude: 30.267233, longitude: -97.763236 } },
+  { fid: "acl-2026",         at: "2026-10-10T22:00:00Z", pins: true, checked: false, overlay: "fitted", approx: true, fix: { stage: "miller", latitude: 30.269017, longitude: -97.769316 }, only: "fix" },
+  // No official layout published, nothing fitted: the no-pin case.
+  { fid: "nocturnal-wonderland-2026", at: "2026-09-20T03:00:00Z", pins: false, overlay: "none" },
+].map(c => ({ checked: c.pins, ...c }));
 try {
   await serverReady(`http://127.0.0.1:${PORT}/index.html`);
   const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
@@ -120,6 +125,15 @@ try {
       const container = map.getContainer().getBoundingClientRect();
       return {
         posture: document.querySelector("[data-map-posture]")?.innerText.trim(),
+        // Pins against the drawing: the fitted art's own stage spots, else the anchors.
+        offDrawing: pills.map(p => {
+          const id = names.get(p.textContent.trim()), a = (window.FESTIVAL_CONFIG.gpsAnchors || []).find(g => g.stageId === id);
+          const ll = window.ART_GEOREF?.stages?.[id] || (a && [a.lat, a.lng]);
+          if (!ll) return `${id} (drawn nowhere)`;
+          const q = map.project([ll[1], ll[0]]), b = p.getBoundingClientRect();
+          const dx = (b.left + b.right) / 2 - container.left - q.x, dy = q.y - ((b.top + b.bottom) / 2 - container.top);
+          return Math.abs(dx) < 3 && dy > -4 && dy < 60 ? null : `${id} (${Math.round(dx)},${Math.round(dy)} px)`;
+        }).filter(Boolean),
         // The title's TEXT extent: a shrunk h1 box can hide text overflowing it.
         title: (t => { if (!t) return null; const rg = document.createRange(); rg.selectNodeContents(t); const b = rg.getBoundingClientRect(); return { l: b.left, t: b.top, r: b.right, b: b.bottom }; })(document.querySelector("[data-map-header] h1")),
         postureBox: (t => t ? box(t) : null)(document.querySelector("[data-map-posture]")),
@@ -169,7 +183,7 @@ try {
     const gpsOff = () => page.waitForFunction(() => /^Show me on the map/.test(document.querySelector('button[data-map-locate]')?.innerText.trim() || ""), null, { timeout: 15000 }).catch(() => {});
     if (!C.fix) {
       const you0 = await you();
-      check(you0 === (C.pins ? "shown" : "hidden"), `${C.fid}: demo "you" dot with no fix is ${you0} (want ${C.pins ? "shown" : "hidden"})`);
+      check(you0 === (C.checked ? "shown" : "hidden"), `${C.fid}: demo "you" dot with no fix is ${you0} (want ${C.checked ? "shown" : "hidden"})`);
     } else {
       // 8: a real fix on a measured stage reads on-site, and its dot shows.
       // A fresh fix right before reading: Chrome's watchPosition raises TIMEOUT
@@ -191,15 +205,16 @@ try {
     if (C.only === "fix") { check(!errors.length, `${tag0(C)}: no page errors (${errors.slice(0, 2).join(" | ")})`); await ctx.close(); continue; }
     // 1. pins
     if (C.pins) {
-      check(r.pills === r.stages && r.stages > 0, `${tag}: checked geometry pins all ${r.stages} stages (got ${r.pills})`);
-      check(r.posture === "OFFICIAL MAP", `${tag}: posture "${r.posture}", expected OFFICIAL MAP`);
+      check(r.pills === r.stages && r.stages > 0, `${tag}: pins all ${r.stages} stages (got ${r.pills})`);
+      const want = C.approx ? "APPROX MAP" : "OFFICIAL MAP";
+      check(r.posture === want, `${tag}: posture "${r.posture}", expected ${want}`);
+      check(r.offDrawing.length === 0, `${tag}: pinned off their own drawing: ${r.offDrawing.join(", ")}`);
+      if (!C.checked) check(r.dots === 0, `${tag}: no amenity dots from poster positions (got ${r.dots})`);
     } else {
       check(r.pills === 0, `${tag}: pins OFF (got ${r.pills} stage pills)`);
       check(r.dots === 0, `${tag}: no amenity dots from poster positions (got ${r.dots})`);
       check(/NO STAGE PINS/.test(r.posture || ""), `${tag}: posture "${r.posture}" must read NO STAGE PINS`);
       if (C.overlay === "unchecked") check(/NOT TO SCALE/.test(r.posture || ""), `${tag}: unchecked art says NOT TO SCALE ("${r.posture}")`);
-      if (C.overlay === "fitted" && !C.approx) check(r.posture === "OFFICIAL MAP · NO STAGE PINS", `${tag}: fitted art reads OFFICIAL MAP · NO STAGE PINS ("${r.posture}")`);
-      if (C.overlay === "fitted" && C.approx) check(r.posture === "APPROX MAP · NO STAGE PINS", `${tag}: approximate fitted art reads APPROX MAP · NO STAGE PINS ("${r.posture}")`);
     }
     const clash = r.title && r.postureBox && r.title.l < r.postureBox.r && r.title.r > r.postureBox.l && r.title.t < r.postureBox.b && r.title.b > r.postureBox.t;
     check(!clash, `${tag}: posture label prints over the "Map" title at ${C.w || 393} pt`);
@@ -233,10 +248,10 @@ try {
       check(inView.length === r.shown.length, `${tag}: ${r.shown.length - inView.length} shown stage name(s) cut off at the map's edge`);
     }
     // 5. chips
-    const wantChips = C.pins ? ["water", "med"].filter(t => r.amen[t]) : [];
-    check(C.pins ? wantChips.length === 2 : true, `${tag}: fixture has Water and Medical (${JSON.stringify(r.amen)})`);
+    const wantChips = C.checked ? ["water", "med"].filter(t => r.amen[t]) : [];
+    check(C.checked ? wantChips.length === 2 : true, `${tag}: fixture has Water and Medical (${JSON.stringify(r.amen)})`);
     for (const t of ["water", "med"]) check(r.chips.includes(t) === wantChips.includes(t), `${tag}: ${t} chip ${r.chips.includes(t) ? "shown" : "missing"} (chips ${r.chips.join(",")})`);
-    if (C.pins) {
+    if (C.checked) {
       const visDots = () => page.evaluate(() => [...document.querySelectorAll("[data-realmap-amenity]")].filter(e => e.style.display !== "none").map(e => e.getAttribute("data-realmap-amenity")));
       check((await visDots()).length === 0, `${tag}: amenity dots hidden on the Stages chip`);
       for (const t of ["water", "med"]) {
@@ -314,10 +329,11 @@ try {
       const card = await page.evaluate(() => { const t = document.body.innerText; const i = t.indexOf("MAP UNAVAILABLE"); return i < 0 ? null : t.slice(i, i + 160); });
       check(!card, `${tag}: a failed overlay puts no error card over the map (${card})`);
     }
-    // 7. targets from poster art: none on unchecked festivals; Summerfest is the control.
-    // III Points is the unchecked case (Ultra was, until its 2026-12-09 redraw).
-    if (C.fid === "summerfest-2026" || C.fid === "iii-points-2026") {
-      const want = C.pins;   // checked geometry places; unchecked must not
+    // 7. targets from poster art: none where nothing places the stages (Nocturnal);
+    // Summerfest is the control, III Points the fitted case.
+    if (C.fid === "summerfest-2026" || C.fid === "iii-points-2026" || C.fid === "nocturnal-wonderland-2026") {
+      const want = C.pins;       // a real place for the stage, or text only
+      const line = C.checked;    // both ends placed: the demo dot needs checked geometry
       const st = await page.evaluate(() => window.__gateStage);
       const state = () => page.evaluate(() => {
         const map = window.__plurskyRealMap, ms = [...document.querySelectorAll(".maplibregl-marker")];
@@ -345,7 +361,7 @@ try {
         await head.first().click(); await page.waitForTimeout(500);
         const m = await state();
         check(want ? m.halos === base.halos + 1 : m.halos === base.halos, `${tag}: meet-at-stage pin ${m.halos - base.halos} (want ${want ? 1 : 0})`);
-        check(want ? m.route === 2 : m.route === 0, `${tag}: meet-at-stage route has ${m.route} points (want ${want ? 2 : 0})`);
+        check(line ? m.route === 2 : m.route === 0, `${tag}: meet-at-stage route has ${m.route} points (want ${line ? 2 : 0})`);
         check(m.textOnly === !want, `${tag}: meet-at-stage card text-only = ${m.textOnly}`);
         if (!want) {
           check(m.sheet.includes(st.name) && !/Unsurveyed|ETA|ROUTE PREVIEW|LIVE/i.test(m.sheet), `${tag}: text-only card names the stage, no ETA/route/Unsurveyed ("${m.sheet.replace(/\s+/g, " ").slice(0, 120)}")`);
@@ -361,7 +377,7 @@ try {
         await rh.first().click(); await page.waitForTimeout(500);
         const m = await state();
         check(want ? m.halos === base.halos + 1 : m.halos === base.halos, `${tag}: rally pin ${m.halos - base.halos} (want ${want ? 1 : 0})`);
-        check(want ? m.route === 2 : m.route === 0, `${tag}: rally route has ${m.route} points (want ${want ? 2 : 0})`);
+        check(line ? m.route === 2 : m.route === 0, `${tag}: rally route has ${m.route} points (want ${line ? 2 : 0})`);
         check(m.textOnly === !want, `${tag}: rally card text-only = ${m.textOnly}`);
         await page.locator("button", { hasText: "CANCEL" }).first().click().catch(() => {}); await page.waitForTimeout(300);
       } else check(false, `${tag}: rally banner never offered HEAD OVER`);
@@ -379,7 +395,7 @@ try {
           check(/Routing to/i.test(await page.evaluate(() => document.body.innerText)), `${tag}: control — GO HERE routes`);
         }
         const s2 = await state();
-        check(want ? s2.route === 2 : s2.route === 0, `${tag}: selected stage route has ${s2.route} points (want ${want ? 2 : 0})`);
+        check(line ? s2.route === 2 : s2.route === 0, `${tag}: selected stage route has ${s2.route} points (want ${line ? 2 : 0})`);
       }
     }
     check(!errors.length, `${tag}: no page errors (${errors.slice(0, 2).join(" | ")})`);

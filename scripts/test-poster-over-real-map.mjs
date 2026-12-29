@@ -17,15 +17,17 @@
 //      review, Instinct's lane: "Stage pins OFF on unchecked festivals ... pins
 //      off, full stop." An unchecked affine still turns poster art into
 //      coordinates (Ultra's landed up to 387 m off before its 2026-12-09
-//      redraw), so ACL, Gov Ball, EDC LV and EDC Orlando read NO STAGE PINS
-//      exactly like III Points. With
-//      no affine at all mapToGps() returns the venue centre.
+//      redraw), and with no affine at all mapToGps() returns the venue centre.
+//      A FITTED festival pins each stage where its fitted art draws it
+//      (mapGeoref.stages, built by build-geo-plate.py; Jake, 2026-12-29: each
+//      map must "match the map graphic overlayed on top of actual
+//      cooridinates"), never from its x/y; landmarks and amenities stay off.
 //   3. MapScreen hands RealMap the tier's stages and poster; the poster's
 //      opacity follows the tier; the posture label names it.
 //   4. The real map is on unless the user chose the art map ("0"), or it
 //      failed this session; a failure never erases the user's own choice.
 //   5. (#313 item 7) No TARGET from poster art on the real map: every stage's
-//      x/y on an unchecked festival gives _realMapTarget() null (no meet pin,
+//      x/y on an unchecked festival (a stage id with a fitted spot aside) gives _realMapTarget() null (no meet pin,
 //      crew marker or route end), and _meetTargetFor() turns a stage / midpoint
 //      / rally without lat/lng into a text-only target with no position. Raw
 //      GPS still places; checked festivals still place their stages.
@@ -79,7 +81,7 @@ function load(fid, mapSrc = MAP) {
     placesChecked: REAL_MAP_PLACES_CHECKED, realAmenities: REAL_MAP_AMENITIES, amenities: AMENITIES,
     unchecked: POSTER_OPACITY_UNCHECKED, fittedOpacity: POSTER_OPACITY_FITTED, cfg: FESTIVAL_CONFIG, stagesAll: STAGES,
     artGeorefFor, artGeoref: ART_GEOREF, officialSrc: OFFICIAL_MAP_SRC, maxRms: ARTFIT_MAX_RMS_M, maxApproxRms: ARTFIT_APPROX_MAX_RMS_M,
-    _realMapTarget, _meetTargetFor, _groundsLngLats, _showYou, distMiles })`, ctx);
+    _realMapTarget, _meetTargetFor, _groundsLngLats, _showYou, distMiles, _stageGps })`, ctx);
 }
 
 // Today's answer. A festival moves up ONLY by measured anchors (first-party
@@ -91,7 +93,7 @@ const EXPECTED = {
   unchecked: [],
   // The festival's own art fitted to the ground by street ties
   // (scripts/build-geo-plate.py, map-sources/<id>-geo-ties.json). The ART is
-  // placed; stages are not, so these still pin nothing.
+  // placed, and the same fit places each drawn stage (mapGeoref.stages).
   // Jake, 2026-11-12: "let's try to get each map overlayed on top of the real
   // ground" added Ultra, EDC LV, Dreamstate and CRSSD (CRSSD keeps its real
   // basemap and lays its fitted art on it). Jake, 2026-11-12: "I think we can
@@ -160,7 +162,17 @@ function fleet(mapSrc) {
       ok(A.realAmenities.length === A.amenities.length && A.amenities.some(a => a.type === "water") && A.amenities.some(a => a.type === "med"),
         `${id}: checked, so Water and Medical are on the real map (${A.realAmenities.length}/${A.amenities.length} amenities)`);
     } else {
-      ok(A.realStages.length === 0, `${id}: ${A.affine ? "unchecked anchors" : "no affine"}, so the real map pins NO stages (got ${A.realStages.length})`);
+      const drawn = A.artGeoref?.stages || {};
+      // Escape lays its 2025 map, which draws five of its seven 2026 stages: the
+      // other two have no position anywhere and stay unpinned.
+      const n0 = id === "escape-halloween-2026" ? 5 : A.stagesAll.length;
+      ok(A.realStages.length === n0 && n0 > 0, `${id}: fitted, so the real map pins all ${n0} drawn stages (got ${A.realStages.length})`);
+      const [w, s, e, n] = A.artGeoref?.bounds || [];
+      for (const st of A.realStages) {
+        const at = A._stageGps(st), d = drawn[st.id];
+        ok(d && at.lat === d[0] && at.lng === d[1], `${id}/${st.id}: pinned at ${at.lat},${at.lng}, the fitted art draws it at ${d}`);
+        ok(at.lat > s && at.lat < n && at.lng > w && at.lng < e, `${id}/${st.id}: pinned off its own map`);
+      }
       ok(A.realAmenities.length === 0, `${id}: not checked, so no amenity dots from poster positions (got ${A.realAmenities.length})`);
     }
   }
@@ -180,8 +192,9 @@ const SRC = [
   ["a failed real map holds for the session", /sessionStorage\.getItem\("plursky_realmap_failed"\) === "1"\) return false/],
   ["a failure does not erase the user's choice", s => !/removeItem\("plursky_use_realmap"\)/.test(s)],
   ["the toggle records both choices", /setItem\("plursky_use_realmap", v \? "1" : "0"\)/],
-  ["posture: unplaced pins on the real map read NO STAGE PINS", /REAL_MAP_ONLY \|\| useRealMap && !REAL_MAP_PLACES_CHECKED \? useRealMap && POSTER_TIER === "fitted" \? ART_GEOREF && ART_GEOREF\.approximate \? "APPROX MAP · NO STAGE PINS" : "OFFICIAL MAP · NO STAGE PINS" : useRealMap && POSTER_TIER === "unchecked" \? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS"/],
+  ["posture: unplaced pins on the real map read NO STAGE PINS", /REAL_MAP_ONLY \|\| useRealMap && !REAL_MAP_PLACES_CHECKED \? useRealMap && POSTER_TIER === "fitted" \? \(ART_GEOREF && ART_GEOREF\.approximate \? "APPROX MAP" : "OFFICIAL MAP"\) \+ \(REAL_MAP_STAGES\.length \? "" : " · NO STAGE PINS"\) : useRealMap && POSTER_TIER === "unchecked" \? "NOT TO SCALE · NO STAGE PINS" : "VENUE MAP · NO STAGE PINS"/],
   ["landmarks need checked placement", /SUB_LANDMARKS = REAL_MAP_PLACES_CHECKED \?/],
+  ["the route ends on the drawn stage", /picked \? \{\s*x: picked\.x,\s*y: picked\.y,\s*stageId: picked\.id\s*\} : null/],
   ["RealMap gets the checked amenities", /amenities:\s*REAL_MAP_AMENITIES/],
   ["Water/Medical chips follow the map on screen", /has = t => mapAmenities\.some/],
   ["the real map's zoom buttons drive the real map", s => /zoomIn = \(\) => useRealMap \? realMapCtl\.current\?\.zoomIn\(\)/.test(s) && /zoomOut = \(\) => useRealMap \? realMapCtl\.current\?\.zoomOut\(\)/.test(s) && /controlRef:\s*realMapCtl/.test(s)],
@@ -209,11 +222,13 @@ function targets(mapSrc = MAP) {
     // A festival with no stage x/y at all gets a forced grid point (it would land on the venue centre).
     let st = P.stagesAll.filter(s => Number.isFinite(s.x) && Number.isFinite(s.y));
     if (!st.length) st = [{ id: "grid-centre", name: "Main Room", x: 50, y: 50 }];
-    const leaked = st.filter(s => P._realMapTarget({ x: s.x, y: s.y }) || P._realMapTarget({ x: s.x, y: s.y, stageId: s.id, label: s.name }));
+    const leaked = st.filter(s => P._realMapTarget({ x: s.x, y: s.y }) || P._realMapTarget({ x: s.x, y: s.y, stageId: "no-such-stage", label: s.name }));
     if (leaked.length) out.push(`${fid}: poster x/y reaches a real-map target (${leaked.map(s => s.id).join(",")})`);
     if (st[0]) {
-      const m = P._meetTargetFor({ x: st[0].x, y: st[0].y, label: st[0].name, stageId: st[0].id }, true);
-      if (!m || !m.textOnly || "x" in m || "y" in m || m.label !== st[0].name) out.push(`${fid}: meet at a stage is not text-only on the real map (${JSON.stringify(m)})`);
+      const m = P._meetTargetFor({ x: st[0].x, y: st[0].y, label: st[0].name }, true);
+      if (!m || !m.textOnly || "x" in m || "y" in m || m.label !== st[0].name) out.push(`${fid}: a target with only a poster position is not text-only on the real map (${JSON.stringify(m)})`);
+      const d = P.artGeoref?.stages?.[st[0].id] || [], at = P._realMapTarget({ x: st[0].x, y: st[0].y, stageId: st[0].id });
+      if (!at || at.lat !== d[0] || at.lng !== d[1]) out.push(`${fid}: meet at ${st[0].id} stands at ${JSON.stringify(at)}, the fitted art draws it at ${d}`);
       const mid = P._meetTargetFor({ x: 50, y: 50, label: "Meet Ava" }, true);
       if (!mid?.textOnly) out.push(`${fid}: a grid midpoint keeps a position on the real map`);
       const drawn = P._meetTargetFor({ x: st[0].x, y: st[0].y, label: st[0].name }, false);
@@ -294,8 +309,10 @@ const MUT = [
   ["approximate art reads OFFICIAL MAP", "ART_GEOREF.approximate ? \"APPROX MAP", "false ? \"APPROX MAP", "src"],
   ["fitted art placed through the stage affine", "coordinates = ART_GEOREF ? _geoPlateCorners(ART_GEOREF) :", "coordinates = false ? _geoPlateCorners(ART_GEOREF) :", "src"],
   ["fitted art loads the raw poster", "OFFICIAL_MAP_SRC = ART_GEOREF ? ART_GEOREF.image : FESTIVAL_CONFIG.mapImage;", "OFFICIAL_MAP_SRC = FESTIVAL_CONFIG.mapImage;", "fleet"],
-  ["no-affine festivals pin every stage", "REAL_MAP_STAGES = REAL_MAP_PLACES_CHECKED ? PLACED_STAGES : [];", "REAL_MAP_STAGES = PLACED_STAGES;", "fleet"],
-  ["unchecked anchors pin stages (the #313 head)", "REAL_MAP_STAGES = REAL_MAP_PLACES_CHECKED ? PLACED_STAGES : [];", "REAL_MAP_STAGES = MAP_AFFINE ? PLACED_STAGES : [];", "fleet"],
+  ["fitted pins follow the poster x/y", "return _fittedStageGps(s.id) || mapToGps(s.x, s.y);", "return mapToGps(s.x, s.y);", "fleet"],
+  ["fitted festivals pin nothing again", ".filter(s => !!_fittedStageGps(s.id))", ".filter(s => false)", "fleet"],
+  ["meet at a fitted stage goes text-only", "if (drawn) return drawn;", "", "targets"],
+  ["the route end ignores the drawn stage", "stageId: picked.id", "stageId: null", "src"],
   ["placement ignores verification", "REAL_MAP_PLACES_CHECKED = !!MAP_AFFINE && !!MAP_REGISTRATION_SOURCED;", "REAL_MAP_PLACES_CHECKED = !!MAP_AFFINE;", "fleet"],
   ["amenities pinned from unchecked art", "REAL_MAP_AMENITIES = REAL_MAP_PLACES_CHECKED &&", "REAL_MAP_AMENITIES = true &&", "fleet"],
   ["RealMap gets no amenities", "amenities: REAL_MAP_AMENITIES", "amenities: []", "src"],

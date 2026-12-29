@@ -131,6 +131,36 @@
       "lng": -80.185241
     }
   ],
+  "stages": {
+    "main": [
+      830,
+      287
+    ],
+    "worldwide": [
+      677,
+      460
+    ],
+    "megastructure": [
+      465,
+      481
+    ],
+    "cove": [
+      647,
+      187
+    ],
+    "live": [
+      623,
+      297
+    ],
+    "oasis": [
+      1065,
+      217
+    ],
+    "umfradio": [
+      1075,
+      305
+    ]
+  },
   "output": {
     "image": "geo-maps/ultra-miami-2026.webp",
     "size": [
@@ -164,6 +194,36 @@
       "Bay seawall at SE 1st St line": 0.0
     },
     "checksM": {},
+    "stages": {
+      "main": [
+        25.774767,
+        -80.185816
+      ],
+      "worldwide": [
+        25.77583,
+        -80.187162
+      ],
+      "megastructure": [
+        25.777241,
+        -80.187349
+      ],
+      "cove": [
+        25.776066,
+        -80.185181
+      ],
+      "live": [
+        25.776255,
+        -80.186059
+      ],
+      "oasis": [
+        25.773119,
+        -80.185453
+      ],
+      "umfradio": [
+        25.773087,
+        -80.186026
+      ]
+    },
     "inputsSha256": "36a69d9bb5503ebf9deec748c709e9e14ca371d2a880210325e1b47e865b9810",
     "plateSha256": "4a1fa5b879d1cf2933180a21b442737d2097932fa7c9bf380a37a3b203c37f51",
     "sha256": "a86d2103e3bb66460ac578c78a8e0f36996823069fc83e40cef86233f324a24b"

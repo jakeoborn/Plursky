@@ -4,7 +4,7 @@
   "model": "tps",
   "smoothing": 0,
   "measuredAt": "2026-11-12",
-  "method": "The plate is the app's mapImage, a crop of the official ACL Fest 2026 festival map (the legend panel of map-sources/acl-map-2026-source.png removed); a stylised top-down, north-up illustration of Zilker Park with the Great Lawn drawn enlarged. Ties are road junctions and bends the art draws (Stratford Dr, Lou Neff Rd loop, Barton Springs Rd, Andrew Zilker Rd, William Barton Dr, Azie Morton Rd, Sterzing St, Toomey Rd), the Barton Springs Rd bridge and the land tip at the Barton Creek mouth. Art pixels were read on zoomed grids and from a road-colour mask of the art; ground points are OSM nodes (bridge = mean of its four deck corner nodes). No stage, tent, gate or box office was used.",
+  "method": "The plate is the app's mapImage, a crop of the official ACL Fest 2026 festival map (the legend panel of map-sources/acl-map-2026-source.png removed); a stylised top-down, north-up illustration of Zilker Park with the Great Lawn drawn enlarged. Ties are road junctions and bends the art draws (Stratford Dr, Lou Neff Rd loop, Barton Springs Rd, Andrew Zilker Rd, William Barton Dr, Azie Morton Rd, Sterzing St, Toomey Rd), the Barton Springs Rd bridge and the land tip at the Barton Creek mouth. Art pixels were read on zoomed grids and from a road-colour mask of the art; ground points are OSM nodes (bridge = mean of its four deck corner nodes). No tent, gate or box office was used. The seven stage structures were added as ties on 2026-12-29: unlike every other festival's, their ground positions are measured (satellite reads, gpsAnchors), so the art bends to put each drawn stage on its real spot.",
   "artPolygon": [
     [
       140,
@@ -199,25 +199,111 @@
       "lat": 30.2650038,
       "lng": -97.7653372,
       "ref": "mean of OSM nodes 13314559735, 13314559737, 13314559738, 13314559739"
+    },
+    {
+      "name": "amex stage structure",
+      "px": 1546,
+      "py": 881,
+      "lat": 30.267233,
+      "lng": -97.763236,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
+    },
+    {
+      "name": "miller stage structure",
+      "px": 554,
+      "py": 455,
+      "lat": 30.269017,
+      "lng": -97.769316,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
+    },
+    {
+      "name": "tmobile stage structure",
+      "px": 256,
+      "py": 685,
+      "lat": 30.268021,
+      "lng": -97.770282,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
+    },
+    {
+      "name": "snapchat stage structure",
+      "px": 907,
+      "py": 930,
+      "lat": 30.266712,
+      "lng": -97.76654,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
+    },
+    {
+      "name": "titos stage structure",
+      "px": 1188,
+      "py": 641,
+      "lat": 30.267785,
+      "lng": -97.765064,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
+    },
+    {
+      "name": "bmi stage structure",
+      "px": 515,
+      "py": 1001,
+      "lat": 30.266537,
+      "lng": -97.769236,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
+    },
+    {
+      "name": "beatbox stage structure",
+      "px": 491,
+      "py": 1287,
+      "lat": 30.265399,
+      "lng": -97.768634,
+      "ref": "gpsAnchors: 2023 satellite read, assumed for 2026"
     }
   ],
   "approximate": true,
+  "stages": {
+    "amex": [
+      1546,
+      881
+    ],
+    "snapchat": [
+      907,
+      930
+    ],
+    "titos": [
+      1188,
+      641
+    ],
+    "miller": [
+      554,
+      455
+    ],
+    "tmobile": [
+      256,
+      685
+    ],
+    "bmi": [
+      515,
+      1001
+    ],
+    "beatbox": [
+      491,
+      1287
+    ]
+  },
   "output": {
     "image": "geo-maps/acl-2026.webp",
     "size": [
-      1774,
-      1422
+      2048,
+      1609
     ],
-    "metresPerPixel": 0.595,
+    "metresPerPixel": 0.528,
     "bounds": {
-      "w": -97.7722556,
-      "s": 30.2628479,
-      "e": -97.7612848,
-      "n": 30.2704815
+      "w": -97.7725195,
+      "s": 30.2628848,
+      "e": -97.7612792,
+      "n": 30.2705496
     },
-    "rmsM": 51.6,
-    "worstM": 116.5,
-    "looRmsM": 51.6,
+    "rmsM": 48.7,
+    "worstM": 107.5,
+    "looRmsM": 48.7,
     "residualsM": {
       "Stratford Dr x Lou Neff Rd (NW corner)": 0.0,
       "Stratford Dr x Barton Springs Rd": 0.0,
@@ -234,12 +320,49 @@
       "Azie Morton Rd x Barton Springs Rd": 0.0,
       "Barton Springs Rd x Sterzing St": 0.0,
       "Sterzing St x Toomey Rd": 0.0,
-      "Barton Springs Rd bridge over Barton Creek (centre)": 0.0
+      "Barton Springs Rd bridge over Barton Creek (centre)": 0.0,
+      "amex stage structure": 0.0,
+      "miller stage structure": 0.0,
+      "tmobile stage structure": 0.0,
+      "snapchat stage structure": 0.0,
+      "titos stage structure": 0.0,
+      "bmi stage structure": 0.0,
+      "beatbox stage structure": 0.0
     },
     "checksM": {},
-    "inputsSha256": "0d41acd2e5253c7e37525c50dac3a3d3cb35c05c445a52828355190432b6d30d",
+    "stages": {
+      "amex": [
+        30.267233,
+        -97.763236
+      ],
+      "snapchat": [
+        30.266712,
+        -97.76654
+      ],
+      "titos": [
+        30.267785,
+        -97.765064
+      ],
+      "miller": [
+        30.269017,
+        -97.769316
+      ],
+      "tmobile": [
+        30.268021,
+        -97.770282
+      ],
+      "bmi": [
+        30.266537,
+        -97.769236
+      ],
+      "beatbox": [
+        30.265399,
+        -97.768634
+      ]
+    },
+    "inputsSha256": "5dc8bfca73d16881b42abd8f55711664d547866a65bf64120c7b666542ad4a13",
     "approximate": true,
     "plateSha256": "d6e59ca186b624367c4f3185178ab656888b38eadf9e4d57cf943361e0560856",
-    "sha256": "75778477efd05e14213f6247188c85f6c855574de75b64fc12a0abb392889be0"
+    "sha256": "64a20e43f389a70e79a51d63be720884c301c3ae5452ae205f59455f76dd71da"
   }
 }

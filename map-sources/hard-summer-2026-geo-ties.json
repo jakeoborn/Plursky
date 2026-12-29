@@ -68,6 +68,36 @@
       "lng": -118.3388972
     }
   ],
+  "stages": {
+    "hard": [
+      117,
+      45
+    ],
+    "harder": [
+      297,
+      694
+    ],
+    "green": [
+      109,
+      325
+    ],
+    "purple": [
+      354,
+      72
+    ],
+    "pink": [
+      435,
+      85
+    ],
+    "icecream": [
+      346,
+      306
+    ],
+    "beatbox": [
+      516,
+      471
+    ]
+  },
   "output": {
     "image": "geo-maps/hard-summer-2026.webp",
     "size": [
@@ -94,6 +124,36 @@
     "checksM": {
       "SoFi Stadium (OSM outline mean)": 15.0,
       "Rivers Lake (OSM outline mean)": 24.5
+    },
+    "stages": {
+      "hard": [
+        33.956516,
+        -118.343553
+      ],
+      "harder": [
+        33.949402,
+        -118.341172
+      ],
+      "green": [
+        33.953422,
+        -118.343652
+      ],
+      "purple": [
+        33.956286,
+        -118.340434
+      ],
+      "pink": [
+        33.956166,
+        -118.339368
+      ],
+      "icecream": [
+        33.9537,
+        -118.340535
+      ],
+      "beatbox": [
+        33.951928,
+        -118.338295
+      ]
     },
     "inputsSha256": "7261db28b4a32cab4d24ce1a9813eec722090d3d683070d6e9590acd29ca8851",
     "plateSha256": "838c37afcc0d9101d59f5edec1f7e91c0f0b7372faf645f149d28af97fe42696",

@@ -138,48 +138,48 @@ var FESTIVAL_CONFIG = {
   },
   gpsAnchors: [{
     stageId: "kinetic",
-    lat: 36.27512,
-    lng: -115.01180,
+    lat: 36.275107,
+    lng: -115.006976,
     src: "poster"
   }, {
     stageId: "cosmic",
-    lat: 36.27370,
-    lng: -115.01480,
+    lat: 36.273521,
+    lng: -115.012157,
     src: "poster"
   }, {
     stageId: "basspod",
-    lat: 36.27075,
-    lng: -115.01230,
+    lat: 36.270132,
+    lng: -115.014051,
     src: "poster"
   }, {
     stageId: "quantum",
-    lat: 36.27433,
-    lng: -115.01026,
+    lat: 36.27249,
+    lng: -115.006995,
     src: "poster"
   }, {
     stageId: "bionic",
-    lat: 36.27544,
-    lng: -115.01386,
+    lat: 36.274967,
+    lng: -115.010409,
     src: "poster"
   }, {
     stageId: "stereo",
-    lat: 36.27404,
-    lng: -115.01285,
+    lat: 36.27403,
+    lng: -115.009522,
     src: "poster"
   }, {
     stageId: "neon",
-    lat: 36.27218,
-    lng: -115.01010,
+    lat: 36.271779,
+    lng: -115.008649,
     src: "poster"
   }, {
     stageId: "waste",
-    lat: 36.27179,
-    lng: -115.01366,
+    lat: 36.272207,
+    lng: -115.013838,
     src: "poster"
   }, {
     stageId: "circuit",
-    lat: 36.27088,
-    lng: -115.01068,
+    lat: 36.269341,
+    lng: -115.011624,
     src: "poster"
   }],
   crowdAnchors: [{
@@ -234,7 +234,18 @@ var FESTIVAL_CONFIG = {
     model: "tps",
     ties: "map-sources/edc-lv-2026-geo-ties.json",
     rmsM: 13.2,
-    looRmsM: 13.2
+    looRmsM: 13.2,
+    stages: {
+      kinetic: [36.275107, -115.006976],
+      cosmic: [36.273521, -115.012157],
+      bionic: [36.274967, -115.010409],
+      stereo: [36.27403, -115.009522],
+      quantum: [36.27249, -115.006995],
+      neon: [36.271779, -115.008649],
+      waste: [36.272207, -115.013838],
+      basspod: [36.270132, -115.014051],
+      circuit: [36.269341, -115.011624]
+    }
   },
   mapSource: {
     url: "https://lasvegas.edc.com/festival-map/",
@@ -1415,7 +1426,14 @@ var FESTIVALS_REGISTRY = [{
       model: "affine",
       ties: "map-sources/edc-orlando-2026-geo-ties.json",
       rmsM: 9.5,
-      looRmsM: 41.3
+      looRmsM: 41.3,
+      stages: {
+        kinetic: [28.536981, -81.40004],
+        circuit: [28.539879, -81.404654],
+        neon: [28.539233, -81.398574],
+        stereo: [28.536714, -81.404781],
+        bacardi: [28.535824, -81.402511]
+      }
     },
     mapStyle: "image-overlay",
     mapTheme: "park",
@@ -1588,12 +1606,21 @@ var FESTIVALS_REGISTRY = [{
     mapImage: "acl-park-2026.webp",
     mapGeoref: {
       image: "geo-maps/acl-2026.webp",
-      bounds: [-97.7722556, 30.2628479, -97.7612848, 30.2704815],
+      bounds: [-97.7725195, 30.2628848, -97.7612792, 30.2705496],
       model: "tps",
       ties: "map-sources/acl-2026-geo-ties.json",
-      rmsM: 51.6,
-      looRmsM: 51.6,
-      approximate: true
+      rmsM: 48.7,
+      looRmsM: 48.7,
+      approximate: true,
+      stages: {
+        amex: [30.267233, -97.763236],
+        snapchat: [30.266712, -97.76654],
+        titos: [30.267785, -97.765064],
+        miller: [30.269017, -97.769316],
+        tmobile: [30.268021, -97.770282],
+        bmi: [30.266537, -97.769236],
+        beatbox: [30.265399, -97.768634]
+      }
     },
     mapSource: {
       url: "https://support.aclfestival.com/hc/en-us/articles/4405399774484-Festival-Map",

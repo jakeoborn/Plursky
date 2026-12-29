@@ -184,50 +184,30 @@ const FESTIVAL_CONFIG = {
     ],
   },
 
-  // ⚠ PROVISIONAL anchors — pending official 2026 EDC site map
-  // (Insomniac typically releases ~2 weeks before the festival).
-  // Update these once the 2026 map drops; the affine transform in
-  // map.jsx auto-retunes the whole GPS→SVG projection.
-  //
-  // Three anchors (kinetic / cosmic / basspod) were measured during
-  // pre-festival site reconnaissance and define the SVG↔GPS affine
-  // transform. The other six (quantum / bionic / stereo / neon / waste
-  // / circuit) are DERIVED from that transform using their SVG layout
-  // coordinates — they snap cleanly to the same projection so adding
-  // them doesn't shift any existing math, but it gives the off-stage
-  // detector (_matchArtistForPhoto in photo-tag.jsx) a tight reference
-  // point near every stage instead of only three. Threshold drops
-  // 150m → 80m as a result.
-  //
-  // Verify by overlaying these on Google Maps satellite view of the
-  // Las Vegas Motor Speedway infield — each anchor should land at
-  // its stage's apparent center on a previous EDC's footprint
-  // (Insomniac re-uses similar layouts year-over-year).
+  // Where the official 2026 festival map draws each stage, on the ground:
+  // output.stages of map-sources/edc-lv-2026-geo-ties.json, the map's thin-plate
+  // fit to 30 measured points of the speedway (leave-one-out 13 m). verify.mjs
+  // compares the two. All nine fall inside the surveyed oval, and the two crowd
+  // points measured below stand 95-130 m in front of their stages, as a crowd does.
+  // Before 2026-12-29 these were solved from three poster reads and stood
+  // 49-433 m off (kinetic at the wrong end of the straight).
+  // src stays "poster": read off the festival's map, not surveyed on site, so
+  // distances and automatic attendance still do not use them.
   gpsAnchors: [
-    // Calibrated (do not move without re-deriving the others)
-    { stageId: "kinetic", lat: 36.27512, lng: -115.01180, src: "poster" },
-    { stageId: "cosmic",  lat: 36.27370, lng: -115.01480, src: "poster" },
-    { stageId: "basspod", lat: 36.27075, lng: -115.01230, src: "poster" },
-    // Derived from the SVG layout via the kinetic/cosmic/basspod affine.
-    // RE-DERIVED 2026-08-27: these were labelled "derived" but did not
-    // actually satisfy the affine. Feeding each stored anchor back through
-    // gpsToMap() should return that stage's own x/y; `neon` came back 6.85
-    // grid units out (~85 m on this footprint) — a typo'd longitude, not
-    // rounding. It matters beyond the map: photo-tag.jsx attributes photos
-    // to a stage by comparing EXIF GPS against these anchors, so a stage
-    // sitting 85 m from where the app thinks it is mis-tags the photos
-    // taken at it. The rest moved <1 unit (4-decimal rounding, now 5).
-    { stageId: "quantum", lat: 36.27433, lng: -115.01026, src: "poster" },
-    { stageId: "bionic",  lat: 36.27544, lng: -115.01386, src: "poster" },
-    { stageId: "stereo",  lat: 36.27404, lng: -115.01285, src: "poster" },
-    { stageId: "neon",    lat: 36.27218, lng: -115.01010, src: "poster" },
-    { stageId: "waste",   lat: 36.27179, lng: -115.01366, src: "poster" },
-    { stageId: "circuit", lat: 36.27088, lng: -115.01068, src: "poster" },
+    // The first three are the affine basis for the flat art (map.jsx).
+    { stageId: "kinetic", lat: 36.275107, lng: -115.006976, src: "poster" },
+    { stageId: "cosmic",  lat: 36.273521, lng: -115.012157, src: "poster" },
+    { stageId: "basspod", lat: 36.270132, lng: -115.014051, src: "poster" },
+    { stageId: "quantum", lat: 36.27249, lng: -115.006995, src: "poster" },
+    { stageId: "bionic",  lat: 36.274967, lng: -115.010409, src: "poster" },
+    { stageId: "stereo",  lat: 36.27403, lng: -115.009522, src: "poster" },
+    { stageId: "neon",    lat: 36.271779, lng: -115.008649, src: "poster" },
+    { stageId: "waste",   lat: 36.272207, lng: -115.013838, src: "poster" },
+    { stageId: "circuit", lat: 36.269341, lng: -115.011624, src: "poster" },
   ],
 
   // ── Crowd anchors (MEASURED — the tagger reads these, the map does not) ──
-  // gpsAnchors above are POSTER-derived: they answer "where did the artist
-  // draw this stage", and three of the nine fall outside the real speedway.
+  // gpsAnchors above answer "where does the festival's map draw this stage".
   // These answer a different question — "where does a person STAND to watch
   // this stage" — and they come from replaying real camera-roll GPS against
   // the lineup. The tagger, live stage detection and presence all compare a
@@ -258,14 +238,13 @@ const FESTIVAL_CONFIG = {
   // centroids straight in. The gate also requires each anchor to fall inside
   // venue.footprint.
   crowdAnchors: [
-    // 438 m ESE of the poster pin. n=11 over TWO nights and the centroid moved
+    // 130 m south of the drawn stage, on its floor. n=11 over TWO nights and the centroid moved
     // 5.7 m when the second night was added — an independent night agreeing to
     // within six metres is what makes this a measurement and not an anecdote.
     { stageId: "kinetic", lat: 36.27395, lng: -115.00714, n: 11, nights: 2,
       spreadM: 85, soleSetInWindow: true, measuredAt: "2026-08-29",
       source: "jake-edc2026-batch1+2" },
-    // Agrees with its poster pin to 100 m, so this one changes little — kept
-    // for uniformity and because it is the only pin independently validated.
+    // About 90 m from its drawn stage.
     { stageId: "circuit", lat: 36.27003, lng: -115.01105, n: 6, nights: 1,
       spreadM: 20, soleSetInWindow: true, measuredAt: "2026-08-29",
       source: "jake-edc2026-batch2" },
@@ -321,7 +300,11 @@ const FESTIVAL_CONFIG = {
   // real ground"): scripts/build-geo-plate.py over map-sources/edc-lv-2026-geo-ties.json.
   // The real map lays this plate down at its bounds; stages stay pending.
   mapGeoref: { image: "geo-maps/edc-lv-2026.webp", bounds: [-115.0149509, 36.2686557, -115.0055499, 36.2757255], model: "tps",
-               ties: "map-sources/edc-lv-2026-geo-ties.json", rmsM: 13.2, looRmsM: 13.2 },
+               ties: "map-sources/edc-lv-2026-geo-ties.json", rmsM: 13.2, looRmsM: 13.2,
+               // Where the fitted art draws each stage (output.stages of the ties file).
+               stages: { kinetic: [36.275107, -115.006976], cosmic: [36.273521, -115.012157], bionic: [36.274967, -115.010409],
+                         stereo: [36.27403, -115.009522], quantum: [36.27249, -115.006995], neon: [36.271779, -115.008649],
+                         waste: [36.272207, -115.013838], basspod: [36.270132, -115.014051], circuit: [36.269341, -115.011624] } },
 
   // The festival's OWN map page, linked (never embedded) by the /f/ page:
   // official publication is provenance, not reuse rights. mapYear is the
@@ -1489,7 +1472,10 @@ const FESTIVALS_REGISTRY = [
       // anchors): scripts/build-geo-plate.py over map-sources/edc-orlando-2026-geo-ties.json.
       // The real map lays this plate down at its bounds; stages stay pending.
       mapGeoref: { image: "geo-maps/edc-orlando-2026.webp", bounds: [-81.4059882, 28.5347911, -81.397489, 28.5411997], model: "affine",
-                   ties: "map-sources/edc-orlando-2026-geo-ties.json", rmsM: 9.5, looRmsM: 41.3 },
+                   ties: "map-sources/edc-orlando-2026-geo-ties.json", rmsM: 9.5, looRmsM: 41.3,
+                   // Where the fitted art draws each stage (output.stages of the ties file).
+                   stages: { kinetic: [28.536981, -81.40004], circuit: [28.539879, -81.404654], neon: [28.539233, -81.398574],
+                             stereo: [28.536714, -81.404781], bacardi: [28.535824, -81.402511] } },
       mapStyle: "image-overlay",
       mapTheme: "park",
       weatherEndpoint: "https://api.weather.gov/points/28.54,-81.41",
@@ -1709,8 +1695,12 @@ const FESTIVALS_REGISTRY = [
       // measured road, path and shoreline tie (Jake, 2026-11-12: "I think we can make it work with event map over the location it's being held at").
       // The art is out of proportion, ~52 m between ties: an APPROXIMATE fit,
       // labelled so. scripts/build-geo-plate.py over map-sources/acl-2026-geo-ties.json.
-      mapGeoref: { image: "geo-maps/acl-2026.webp", bounds: [-97.7722556, 30.2628479, -97.7612848, 30.2704815], model: "tps",
-                   ties: "map-sources/acl-2026-geo-ties.json", rmsM: 51.6, looRmsM: 51.6, approximate: true },
+      mapGeoref: { image: "geo-maps/acl-2026.webp", bounds: [-97.7725195, 30.2628848, -97.7612792, 30.2705496], model: "tps",
+                   ties: "map-sources/acl-2026-geo-ties.json", rmsM: 48.7, looRmsM: 48.7, approximate: true,
+                   // Where the fitted art draws each stage (output.stages of the ties file).
+                   stages: { amex: [30.267233, -97.763236], snapchat: [30.266712, -97.76654], titos: [30.267785, -97.765064],
+                             miller: [30.269017, -97.769316], tmobile: [30.268021, -97.770282], bmi: [30.266537, -97.769236],
+                             beatbox: [30.265399, -97.768634] } },
 
       // The festival's OWN map page, linked (never embedded) by the /f/ page:
       // official publication is provenance, not reuse rights. mapYear is the

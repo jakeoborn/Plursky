@@ -440,7 +440,9 @@
     // map-sources/crssd-fall-2026-geo-ties.json from https://www.crssdfest.com/wp-content/uploads/Map-IG-Post-4x5-1.jpg
     // It places the art only: no stage pins, no distances, mapMode stays "real".
     mapGeoref: { image: "geo-maps/crssd-fall-2026.webp", bounds: [-117.1733317, 32.7191649, -117.1705385, 32.724466], model: "tps",
-                 ties: "map-sources/crssd-fall-2026-geo-ties.json", rmsM: 9.7, looRmsM: 9.7 },
+                 ties: "map-sources/crssd-fall-2026-geo-ties.json", rmsM: 9.7, looRmsM: 9.7,
+                 // Where the fitted art draws each stage (output.stages of the ties file).
+                 stages: { oceanview: [32.724177, -117.172837], palms: [32.720202, -117.172557], citysteps: [32.721225, -117.1725] } },
 
     // The festival's OWN map page, linked (never embedded) by the /f/ page:
     // official publication is provenance, not reuse rights. mapYear is the

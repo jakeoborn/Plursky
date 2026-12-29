@@ -402,7 +402,11 @@
     // anchors): scripts/build-geo-plate.py over map-sources/hard-summer-2026-geo-ties.json.
     // The real map lays this plate down at its bounds; stages stay pending.
     mapGeoref: { image: "geo-maps/hard-summer-2026.webp", bounds: [-118.3450929, 33.9478585, -118.3342093, 33.957218], model: "affine",
-                 ties: "map-sources/hard-summer-2026-geo-ties.json", rmsM: 3.8, looRmsM: 21.8 },
+                 ties: "map-sources/hard-summer-2026-geo-ties.json", rmsM: 3.8, looRmsM: 21.8,
+                 // Where the fitted art draws each stage (output.stages of the ties file).
+                 stages: { hard: [33.956516, -118.343553], harder: [33.949402, -118.341172], green: [33.953422, -118.343652],
+                           purple: [33.956286, -118.340434], pink: [33.956166, -118.339368], icecream: [33.9537, -118.340535],
+                           beatbox: [33.951928, -118.338295] } },
 
     // The festival's OWN map page, linked (never embedded) by the /f/ page:
     // official publication is provenance, not reuse rights. mapYear is the

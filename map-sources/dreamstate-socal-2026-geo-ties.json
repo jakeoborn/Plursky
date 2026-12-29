@@ -248,6 +248,28 @@
       "ref": "OSM way 439768917 (funnel, mean of nodes)"
     }
   ],
+  "stages": {
+    "sequence": [
+      135,
+      240
+    ],
+    "void": [
+      470,
+      690
+    ],
+    "vision": [
+      643,
+      575
+    ],
+    "dream": [
+      990,
+      770
+    ],
+    "beatbox-art-car": [
+      437,
+      472
+    ]
+  },
   "output": {
     "image": "geo-maps/dreamstate-socal-2026.webp",
     "size": [
@@ -282,6 +304,28 @@
       "Funnel 3 (aft), ground point below drawn base": 2.6
     },
     "checksM": {},
+    "stages": {
+      "sequence": [
+        33.755061,
+        -118.195269
+      ],
+      "void": [
+        33.752209,
+        -118.19295
+      ],
+      "vision": [
+        33.753023,
+        -118.191755
+      ],
+      "dream": [
+        33.75148,
+        -118.188631
+      ],
+      "beatbox-art-car": [
+        33.753696,
+        -118.19329
+      ]
+    },
     "inputsSha256": "c67427096468ab5e1d5f3b32af4ef32f12fc7628625a4173ea3c29912e81761d",
     "plateSha256": "619bf0bb0fe79dc489957cb4bd5a2795b828dc858d7517229d7034567fa189a0",
     "sha256": "390f3adf53a50a99463fba6ce01611a008414264b1de96f4f5de30d25eb9bbc7"

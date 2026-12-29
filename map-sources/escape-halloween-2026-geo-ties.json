@@ -238,6 +238,28 @@
     }
   ],
   "approximate": true,
+  "stages": {
+    "big-top": [
+      250,
+      690
+    ],
+    "feeding-grounds": [
+      395,
+      270
+    ],
+    "warehouse": [
+      675,
+      570
+    ],
+    "sewer-district": [
+      895,
+      620
+    ],
+    "cage": [
+      180,
+      260
+    ]
+  },
   "output": {
     "image": "geo-maps/escape-halloween-2026.webp",
     "size": [
@@ -279,6 +301,28 @@
       "Boulevard of Bones north end T (road end at EE exit)": 0.0
     },
     "checksM": {},
+    "stages": {
+      "big-top": [
+        34.091285,
+        -117.293133
+      ],
+      "feeding-grounds": [
+        34.089856,
+        -117.290464
+      ],
+      "warehouse": [
+        34.088147,
+        -117.292284
+      ],
+      "sewer-district": [
+        34.086583,
+        -117.292351
+      ],
+      "cage": [
+        34.090869,
+        -117.290369
+      ]
+    },
     "inputsSha256": "be74188a458abfb665a86682a752f4740d460786701df993b37204bdbde5f908",
     "approximate": true,
     "plateSha256": "36123dcab173ba342101d067dc557cf2b35d91ddc2debab536f9574ff83d7621",

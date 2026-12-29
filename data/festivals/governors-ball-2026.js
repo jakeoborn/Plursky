@@ -260,7 +260,9 @@
     // art is out of proportion, ~41 m between ties: an APPROXIMATE fit,
     // labelled so. scripts/build-geo-plate.py over the ties file below.
     mapGeoref: { image: "geo-maps/governors-ball-2026.webp", bounds: [-73.8467699, 40.7415363, -73.8365255, 40.7489711], model: "tps",
-                 ties: "map-sources/governors-ball-2026-geo-ties.json", rmsM: 41.3, looRmsM: 41.3, approximate: true },
+                 ties: "map-sources/governors-ball-2026-geo-ties.json", rmsM: 41.3, looRmsM: 41.3, approximate: true,
+                 // Where the fitted art draws each stage (output.stages of the ties file).
+                 stages: { verizon: [40.744344, -73.843278], snapchat: [40.742696, -73.842329], grove: [40.74676, -73.841353] } },
   };
 
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};

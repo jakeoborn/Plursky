@@ -31,10 +31,16 @@ What this does, per festival:
   4. Writes the result block back into the ties file and prints the
      `mapGeoref` block for the festival config.
 
+  5. Carries each stage the art draws (`stages`: art pixels at the foot of the
+     drawn stage) through the same fit to a lat/lng, written to
+     output.stages (Jake, 2026-12-29: each map has to "match the map graphic
+     overlayed on top of actual cooridinates"). The real map pins stages
+     there, so a pin always stands on its own drawing.
+
 What a fit is and is not: residuals measure how well the ART agrees with the
-ground at the ties. Art is not to scale, so the fit places the art; it does
-not place stages. Stage pins, distance readouts and photo auto-tagging keep
-following gpsAnchors and the gates in scripts/verify.mjs, unchanged.
+ground at the ties. A stage position is as good as that rms, no better.
+Distance readouts and photo auto-tagging keep following gpsAnchors and the
+gates in scripts/verify.mjs, unchanged.
 
   python3 scripts/build-geo-plate.py build <festivalId> [...]   # fit + warp + write
   python3 scripts/build-geo-plate.py build --all
@@ -186,6 +192,15 @@ def solve(T):
     return frame, M, res, loo, checks
 
 
+def stage_spots(T, frame, M, key="stages"):
+    """Where the fitted art draws each stage (or amenity): id -> [lat, lng]."""
+    out = {}
+    for sid, (px, py) in T.get(key, {}).items():
+        lat, lng = frame.ll(*M(np.array([[px, py]], float))[0])
+        out[sid] = [round(float(lat), 6), round(float(lng), 6)]
+    return out
+
+
 def reported_rms(model, res, loo):
     """The rms the app gates on. A spline hits its own ties by construction,
     so for tps only the leave-one-out error says how well the art agrees."""
@@ -267,6 +282,7 @@ def build(fid):
         "looRmsM": round(float(np.sqrt(np.mean(np.square(loo)))), 1) if loo else None,
         "residualsM": {t["name"]: round(float(r), 1) for t, r in zip(T["ties"], res)},
         "checksM": {c["name"]: c["metres"] for c in checks},
+        **({k: stage_spots(T, frame, M, k) for k in ("stages", "amenities") if T.get(k)}),
         "inputsSha256": inputs_sha256(T),
         **({"approximate": True} if T.get("approximate") else {}),
         "plateSha256": sha256(os.path.join(ROOT, T["plate"])),
@@ -284,6 +300,7 @@ def build(fid):
           % (json.dumps(out_rel), b["w"], b["s"], b["e"], b["n"], json.dumps(T["model"]),
              json.dumps(f"map-sources/{fid}-geo-ties.json"), out["rmsM"], json.dumps(out["looRmsM"]),
              ", approximate: true" if T.get("approximate") else ""))
+    if out.get("stages"): print("  stages: { %s }" % ", ".join(f"{json.dumps(k)}: [{v[0]}, {v[1]}]" for k, v in out["stages"].items()))
 
 
 def check():
@@ -299,6 +316,11 @@ def check():
         rms = reported_rms(T["model"], res, loo)
         if rms is None or abs(rms - out["rmsM"]) > 0.11:
             print(f"  ✗ {fid}: ties changed since the build (rms now {rms} m)"); bad += 1; continue
+        moved = [key for key in ("stages", "amenities")
+                 for now, was in [(stage_spots(T, frame, M, key), out.get(key, {}))]
+                 if now.keys() != was.keys() or any(abs(a - b) > 2e-6 for k in now for a, b in zip(now[k], was[k]))]
+        if moved:
+            print(f"  ✗ {fid}: {' and '.join(moved)} pixels changed since the build"); bad += 1; continue
         if sha256(os.path.join(ROOT, T["plate"])) != out["plateSha256"]:
             print(f"  ✗ {fid}: plate {T['plate']} changed since the build"); bad += 1; continue
         if not os.path.exists(os.path.join(ROOT, out["image"])) or sha256(os.path.join(ROOT, out["image"])) != out["sha256"]:
