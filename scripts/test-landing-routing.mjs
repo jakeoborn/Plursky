@@ -435,6 +435,32 @@ try {
     await ctx.close();
   }
 
+  // ── 7d. Me follows the festival Home shows; a restore updates Review ─────
+  {
+    const { ctx, page } = await open(browser, { init: { active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
+      plursky_saved_festivals_v1: JSON.stringify({ v: 1, ids: ['edc-orlando-2026'] }) }});
+    check(await page.locator('.hh-review').count() === 0, 'review: no row while nothing needs it');
+    await page.evaluate(() => { localStorage.setItem('plursky_moments_v1', JSON.stringify({ 1: [{ id: 'g1', night: 1, photoId: 'p', _fingerprint: 'fp_g1.jpg', kind: 'photo', artistId: null, takenAt: '2026-05-16T05:30:00.000Z', createdAt: 1, festivalId: 'edc-lv-2026', festivalAttribution: 'unresolved' }] }));
+      window.dispatchEvent(new CustomEvent('plursky-moments-change')); });
+    await sleep(400);
+    check(/1 memory is not confirmed/.test(await text(page)), 'review: memories restored while Home is open show the Review row');
+    await page.evaluate(() => [...document.querySelectorAll('button.ps-tab')].find(b => b.textContent.trim() === 'Me').click());
+    const sw = await waitForSwitch(page, 'edc-orlando-2026');
+    await sleep(900);   // boot reads the address, clears it, then writes the screen's own
+    sw.url = await page.evaluate(() => location.search);
+    check(sw.ok && /tab=me/.test(sw.url), `Me opens for the festival Home shows (${JSON.stringify(sw)})`);
+    await ctx.close();
+  }
+  {
+    // A suggestion is not yours: Me opens as it was, switching nothing.
+    const { ctx, page } = await open(browser, { init: { active_festival_id: 'edc-lv-2026', active_festival_explicit: '1' }});
+    await page.evaluate(() => [...document.querySelectorAll('button.ps-tab')].find(b => b.textContent.trim() === 'Me').click());
+    await sleep(1200);
+    const r = await page.evaluate(() => ({ id: localStorage.getItem('active_festival_id'), q: location.search }));
+    check(r.id === 'edc-lv-2026' && /tab=me/.test(r.q), `Me from a suggested festival switches nothing (${JSON.stringify(r)})`);
+    await ctx.close();
+  }
+
   // ── 8. Early access obeys entitlement in the RUNNING app ─────────────────
   // No registry entry carries previewOnly today, so the fixture makes one,
   // otherwise this whole policy is untested until the day it first ships.

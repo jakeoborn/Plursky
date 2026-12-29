@@ -223,6 +223,9 @@ function homeOpen(item, tab, setState) {
     if (last) openPastEdition(last.id);else landingOpenFestivalPage(id);
   }).catch(() => landingOpenFestivalPage(id));
 }
+function homeOwnsMe(item) {
+  return !!item && item.kind !== "peek" && !!item.entry && landingCanEnter(item.entry, Date.now(), !!window._isPlusSub?.()) && festivalCanBeActive(item.entry);
+}
 function _homePhotos(series, id, year) {
   var art = window.PLURSKY_FESTIVAL_ART || {};
   var ids = [id, ...Object.keys(art).filter(k => _homeSeries(k) === series).sort().reverse()].filter(k => k && art[k]);
@@ -452,13 +455,11 @@ function HomeHub({
     artist: null,
     findMode: mode
   }));
-  var orphans = React.useMemo(() => {
-    try {
-      var u = unattributedMoments(_readMoments());
-      return (typeof _dedupeByMedia === "function" ? _dedupeByMedia(u) : u).length;
-    } catch {
-      return 0;
-    }
+  var [orphans, setOrphans] = React.useState(_homeUnsettled);
+  React.useEffect(() => {
+    var on = () => setOrphans(_homeUnsettled());
+    window.addEventListener("plursky-moments-change", on);
+    return () => window.removeEventListener("plursky-moments-change", on);
   }, []);
   if (state.plusOffer && typeof PlusSheet === "function") {
     return React.createElement(PlusSheet, {
@@ -561,6 +562,14 @@ function HomeHub({
   }, "Photo credits"), React.createElement("a", {
     href: "mailto:hello@plursky.com"
   }, "Contact")))));
+}
+function _homeUnsettled() {
+  try {
+    var u = unattributedMoments(_readMoments());
+    return (typeof _dedupeByMedia === "function" ? _dedupeByMedia(u) : u).length;
+  } catch {
+    return 0;
+  }
 }
 function _homeOpenUnsettled(setState) {
   var activeId = FESTIVAL_CONFIG.id,

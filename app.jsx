@@ -1237,6 +1237,7 @@ function App() {
             if (t === "landing" || t === "find") setState(s => ({ ...s, tab: t, artist: null, _navStack: [] }));
             else if (t === "home") setState(s => ({ ...s, artist: null, _navStack: [], ...(general ? { tab: "landing" } : homeTabTarget()) }));
             else if (shown && ["lineup", "map", "memories", "spotify"].includes(t)) homeOpen(shown, t, setState);
+            else if (t === "me" && homeOwnsMe(shown)) homeOpen(shown, t, setState);
             else setState(s => ({ ...s, tab: t, artist: null, _navStack: [] }));
           };
           return (

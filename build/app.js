@@ -1623,7 +1623,7 @@ function App() {
         ...(general ? {
           tab: "landing"
         } : homeTabTarget())
-      }));else if (shown && ["lineup", "map", "memories", "spotify"].includes(t)) homeOpen(shown, t, setState);else setState(s => ({
+      }));else if (shown && ["lineup", "map", "memories", "spotify"].includes(t)) homeOpen(shown, t, setState);else if (t === "me" && homeOwnsMe(shown)) homeOpen(shown, t, setState);else setState(s => ({
         ...s,
         tab: t,
         artist: null,

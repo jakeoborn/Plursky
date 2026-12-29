@@ -181,6 +181,13 @@ function homeOpen(item, tab, setState) {
   }).catch(() => landingOpenFestivalPage(id));
 }
 
+// Me follows the festival Home shows when it is one of yours and can be opened.
+// Me also holds the account and settings, so it must open whatever Home shows:
+// a suggestion, or a festival with no lineup yet, leaves the open one in place.
+function homeOwnsMe(item) {
+  return !!item && item.kind !== "peek" && !!item.entry && landingCanEnter(item.entry, Date.now(), !!window._isPlusSub?.()) && festivalCanBeActive(item.entry);
+}
+
 // ── Pictures ───────────────────────────────────────────────────────────────
 // A real photo of the festival first: its own card, then its open gallery. The
 // app's night scene stands in when there is none, never another festival.
@@ -300,9 +307,10 @@ function HomeHub({ state, setState }) {
   const bodyRef = React.useRef(null);
   const pick = key => { setState(s => ({ ...s, homePick: key })); try { bodyRef.current.scrollTo({ top: 0 }); } catch {} };
   const find = mode => setState(s => ({ ...s, tab: "find", artist: null, findMode: mode }));
-  const orphans = React.useMemo(() => {
-    try { const u = unattributedMoments(_readMoments()); return (typeof _dedupeByMedia === "function" ? _dedupeByMedia(u) : u).length; } catch { return 0; }
-  }, []);
+  // Counted again when the moment store changes: a backup can restore
+  // memories while Home is open.
+  const [orphans, setOrphans] = React.useState(_homeUnsettled);
+  React.useEffect(() => { const on = () => setOrphans(_homeUnsettled()); window.addEventListener("plursky-moments-change", on); return () => window.removeEventListener("plursky-moments-change", on); }, []);
   if (state.plusOffer && typeof PlusSheet === "function") {
     return <PlusSheet feature="early festival access" onClose={() => setState(s => ({ ...s, plusOffer: false }))} />;
   }
@@ -352,6 +360,10 @@ function HomeHub({ state, setState }) {
   );
 }
 
+// How many of your photos are not settled on a festival yet, each counted once.
+function _homeUnsettled() {
+  try { const u = unattributedMoments(_readMoments()); return (typeof _dedupeByMedia === "function" ? _dedupeByMedia(u) : u).length; } catch { return 0; }
+}
 // "Review" opens where the counted records ARE: Memories is scoped to one
 // festival, so go to the one holding the most of them.
 function _homeOpenUnsettled(setState) {
