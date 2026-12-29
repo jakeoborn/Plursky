@@ -270,7 +270,7 @@
     img: "linear-gradient(135deg, #06b6d4, #07031a)",
     bio: STAGE_OF[id]
       ? `Playing Countdown NYE 2026, listed at ${stageNames(STAGE_OF[id])}. Set time is not published yet.`
-      : "Playing Countdown NYE 2026 according to its poster. The festival's lineup page did not list this act on December 27, 2026.",
+      : "Playing Countdown NYE 2026 according to its poster. The festival's lineup and set-times pages did not list this act on December 28, 2026.",
     provisional: true,
     ...(unlinked ? { unlinked } : {}),
   });
@@ -433,9 +433,23 @@
     policies: { minimumAge: 18, alcoholAge: 21 },
   };
 
+  // 33 Below is billed on the poster and on no official list since: a declared
+  // blank, not a half-filled schedule.
+  const TIME_EVIDENCE = {
+    "cdny-33-below": {
+      status: "unresolved",
+      disputed: ["start", "end"],
+      sources: [
+        { url: "https://d3vhc53cl8e8km.cloudfront.net/hello-staging/wp-content/uploads/sites/59/2026/09/21114928/lineup.png", observedAt: "2026-09-21", says: "Billed on the poster." },
+        { url: "https://countdownnye.com/set-times/", observedAt: "2026-12-28", says: "No set on either night." },
+      ],
+      reason: "The poster bills this act and the official set times list no set for it.",
+    },
+  };
+
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["countdown-nye-2026"] = {
-    config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
+    config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES, timeEvidence: TIME_EVIDENCE,
     registry: { available: true, scheduleTBA: false, accent: "#60a5fa", emoji: "🎆", region: "North America" },
   };
 })();
