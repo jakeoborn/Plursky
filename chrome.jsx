@@ -75,22 +75,21 @@ function usePlurskyWide() {
 }
 window.usePlurskyWide = usePlurskyWide;
 
-function TabBar({ active, onChange, current, railOnly }) {
+function TabBar({ active, onChange, current, railOnly, postFest, festival }) {
   const wide = usePlurskyWide();
   // Post-festival, the Map loses utility (you're not navigating stages
   // anymore) while Memories becomes the reason to keep the app. Swap the
   // Map tab for Memories once the festival ends — the lifecycle pivot from
   // live wayfinding to the rewatch loop.
-  const isPostFestival = (() => {
-    try { return Date.now() > (window.FESTIVAL_CONFIG?.endMs || Infinity); } catch { return false; }
-  })();
+  // postFest comes from App: on Home it is about the festival Home shows.
+  const isPostFestival = !!postFest;
   const tabs = isPostFestival ? [
-    { id: "home",     label: "Today",    icon: HomeIcon },
+    { id: "home",     label: "Home",     icon: HomeIcon },
     { id: "lineup",   label: "Lineup",   icon: LineupIcon },
     { id: "memories", label: "Memories", icon: MemoriesIcon },
     { id: "me",       label: "Me",       icon: MeIcon },
   ] : [
-    { id: "home",    label: "Today",  icon: HomeIcon },
+    { id: "home",    label: "Home",   icon: HomeIcon },
     { id: "lineup",  label: "Lineup", icon: LineupIcon },
     { id: "map",     label: "Map",    icon: MapIcon },
     { id: "me",      label: "Me",     icon: MeIcon },
@@ -129,10 +128,10 @@ function TabBar({ active, onChange, current, railOnly }) {
           side rail: these head and foot blocks are display:none on a phone
           and only appear in the rail. */}
       {wide && <div className="ps-rail-only ps-rail-head">
-        <div className="ps-rail-brand">Plursky</div>
-        <div className="ps-rail-fest">{(window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName)) || ""}</div>
-        <button type="button" className="ps-rail-all" onClick={() => { haptic.light(); onChange("landing"); }}>
-          <span aria-hidden="true">←</span> All festivals
+        <div className="ps-rail-brand"><PlurskyLogo height={26} /></div>
+        <div className="ps-rail-fest">{festival || (window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName)) || ""}</div>
+        <button type="button" className="ps-rail-all" onClick={() => { haptic.light(); onChange("find"); }}>
+          Find a festival
         </button>
       </div>}
       {tabs.map(t => {
@@ -225,7 +224,7 @@ const stroke = (on) => ({
 const _tabIcon = (d) => function TabIcon({ on }) {
   return <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" style={stroke(on)}><path d={d} /></svg>;
 };
-const HomeIcon = _tabIcon("M12 20 3.5 9 M12 20 8.5 5 M12 20 15.5 5 M12 20 20.5 9 M9 20h6");
+const HomeIcon = _tabIcon("M4 11 12 4l8 7v8.5a.5.5 0 0 1-.5.5H15v-6H9v6H4.5a.5.5 0 0 1-.5-.5z");
 const LineupIcon = _tabIcon("M4 6h16 M4 12h11 M4 18h14");
 const MapIcon = _tabIcon("M9 4 3 6.2v13.8l6-2.2 6 2.2 6-2.2V4l-6 2.2L9 4z M9 4v13.8 M15 6.2V20");
 const MeIcon = _tabIcon("M12 12.5a4.25 4.25 0 1 0 0-8.5 4.25 4.25 0 0 0 0 8.5z M4.5 20.5c1.4-3.7 4.3-5.6 7.5-5.6s6.1 1.9 7.5 5.6");

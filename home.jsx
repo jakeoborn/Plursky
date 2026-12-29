@@ -1769,6 +1769,8 @@ function HomeScreen({ state, setState }) {
           ? <NpStrip status={duoNightLabel()} startsAt={startsAt} tba={tba} sunrise={duoSunrise()} live={liveCount} />
           : <NpPoster />}
       </div>
+      {/* While it is on, this page is Home, so it carries the row of your festivals. */}
+      {isLive && <HomeRailLive setState={setState} />}
 
       {isPostFestival && (
         <div style={boardGap}>

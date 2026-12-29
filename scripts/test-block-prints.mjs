@@ -62,38 +62,20 @@ async function open({ at, fid = null, width = 393, height = 852, scheme = 'light
   }, { fid, scheme });
   const page = await ctx.newPage();
   page.on('pageerror', e => check(false, `page error: ${e.message}`));
-  await page.goto(`${BASE}/index.html${fid ? '?tab=home' : ''}`, { waitUntil: 'domcontentloaded' });
-  await page.waitForSelector(fid ? '[data-night-print] .pk' : '[data-landing-hero]', { timeout: 60000 });
+  await page.goto(`${BASE}/index.html${'?tab=home'}`, { waitUntil: 'domcontentloaded' });
+  await page.waitForSelector('[data-night-print] .pk', { timeout: 60000 });
   if (top) await page.evaluate(t => document.documentElement.style.setProperty('--top-pad', `${t}px`), top);
   await page.clock.runFor(1200); await page.waitForTimeout(300);
   const s = await page.evaluate(() => {
     const pk = document.querySelector('.pk'), scene = pk.querySelector('.pk-scene'), img = scene && scene.querySelector('img');
     const sc = pk.closest('.np'), over = [...pk.querySelectorAll('h1,h2,p,b,dd,dt,span,button')].filter(e => e.textContent.trim() && e.getBoundingClientRect().right > innerWidth + 1).map(e => e.textContent.trim().slice(0, 30));
-    const go = pk.querySelector('.lp-go');
     return { sky: pk.dataset.sky, scene: scene && scene.dataset.printScene, src: img && img.getAttribute('src'), loaded: [...pk.querySelectorAll('.pk-scene img')].every(i => i.naturalWidth), art: pk.querySelector('.pk-place [data-print-scene]')?.dataset.printScene, text: pk.innerText.replace(/\s+/g, ' '), over, pans: sc.scrollWidth > sc.clientWidth + 1,
-      top: Math.round(pk.getBoundingClientRect().top - sc.getBoundingClientRect().top), go: go && go.getBoundingClientRect().height, bottom: go && Math.round(go.getBoundingClientRect().bottom) };
+      top: Math.round(pk.getBoundingClientRect().top - sc.getBoundingClientRect().top) };
   });
   return { ctx, page, s };
 }
 
 const jobs = [
-  // Home: the next festival leads, at each phone width and on a desktop.
-  ...[320, 375, 430, 1280].map(width => async () => {
-    const { ctx, s, page } = await open({ at: '2026-12-28T18:00:00Z', width, height: width > 900 ? 800 : 852, scheme: width === 375 ? 'dark' : 'light' });
-    check(s.sky === 'red' && s.scene === 'photo' && /lights-all-night/.test(s.src) && s.loaded, `${width}px Home: the festival's photo under its red sky (${s.sky}, ${s.scene}, loaded ${s.loaded})`);
-    check(/days to go 2/.test(s.text), `${width}px Home: the days to go read "${s.text.slice(0, 120)}"`);
-    check(!s.over.length && !s.pans, `${width}px Home: past the edge: ${s.over.join(' | ')}`);
-    check(s.go >= 44 && s.bottom <= 852, `${width}px Home: the Plan button is ${s.go}px tall, ending at ${s.bottom}`);
-    if (width === 375) {
-      check(await page.locator('[data-landing-spot]').count() >= 3, 'Coming up lists the festivals after it');
-      check(await page.locator('[data-landing-spot="lights-all-night-2026"]').count() === 0, 'Coming up does not repeat the festival above it');
-      await page.locator('[data-np-step="gallery"]').scrollIntoViewIfNeeded();
-      check(await page.locator('[data-np-step="gallery"]').isVisible(), 'the four steps are there');
-      await page.evaluate(() => document.fonts.ready);
-    }
-    await ctx.close();
-  }),
-  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', top: 59 }); check(s.top === 0, `with a notch the sky starts ${s.top}px from the top`); await ctx.close(); },
   // Today: the sky and the words follow the festival's clock (EDC Las Vegas, UTC-7).
   ...[['2026-05-01T18:00:00Z', 'pink', /days to go/], ['2026-05-16T02:20:00Z', 'pink', /7 in the evening\./], ['2026-05-16T08:05:00Z', 'night', /1 in the morning\./], ['2026-05-16T12:05:00Z', 'sunrise', /Sunrise set\./], ['2026-06-20T18:00:00Z', 'pink', /That's a wrap/]].map(([at, sky, words], i) => async () => {
     const { ctx, s, page } = await open({ at, fid: 'edc-lv-2026', scheme: i % 2 ? 'dark' : 'light' });
@@ -104,17 +86,6 @@ const jobs = [
     }
     await ctx.close();
   }),
-  // Home during a festival's night takes the night sky too.
-  // The first screen on an iPhone: its button is whole and clear of the home indicator.
-  ...[[375, 812], [393, 852], [430, 932]].map(([width, height]) => async () => {
-    const { ctx, page } = await open({ at: '2026-12-24T18:00:00Z', width, height });
-    await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
-    await page.waitForTimeout(300);
-    const end = await page.evaluate(() => { const b = document.querySelector('.pk .lp-go'); return b ? Math.round(b.getBoundingClientRect().bottom) : null; });
-    check(end !== null && end <= height - 34, `${width}x${height} iPhone: the first screen's button ends at ${end}px of ${height}, under the home indicator or past the edge`);
-    await ctx.close();
-  }),
-  async () => { const { ctx, s } = await open({ at: '2026-12-31T05:00:00Z' }); check(s.sky === 'night' && /happening now/.test(s.text), `Home at 11 PM in Dallas: ${s.sky}, "${s.text.slice(0, 80)}"`); await ctx.close(); },
   // A lost photo or print falls to the next picture, and the print never repeats the photo.
   async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026' }); check(s.scene === 'photo' && s.art === 'decadence-colorado' && s.sky === 'teal' && s.loaded, `Decadence Colorado shows ${s.scene} over ${s.art} under ${s.sky}`); await ctx.close(); },
   async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026', block: '**/festival-art/decadence-colorado-2026.webp' }); check(s.scene === 'decadence-colorado' && s.loaded, `a lost photo falls back to ${s.scene}`); await ctx.close(); },

@@ -6,10 +6,10 @@
 //   and FestivalThumb reads art only through the ledger.
 //   Coverage: every festival live or starting within 90 days of the pinned
 //   date has a tile, or a named fallback reason.
-//   Rendered (General Home, Sat Oct 17 2026, 390 and 320, Dark and Light):
-//   ledger festivals show their tile, the rest a tile in their own registry
-//   accent; every row has a right-aligned chip of the right kind; chip text is
-//   AA (4.5:1); names are whole; no sideways pan.
+//   Rendered (Find a festival, Sat Oct 17 2026, 390, 320 and 1280, Dark and
+//   Light): every festival to come has a picture that loads, a whole name on
+//   at most two lines (three at 320), a date, and a "going" button of at least 44 px; no
+//   sideways pan. The state chips that were here went with the old list.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
 import { createServer } from "node:net";
@@ -30,7 +30,7 @@ const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 570 * 1024;   // 83 tiles at ~6.7 
 // why.
 const FALLBACK = {   // 2026-12-18: FVDED and EDC Orlando 2027 got festival-site art on Jake's pick
 };
-// Sat Oct 17, 4 pm ET: III Points is live, so all three chip kinds are on the page.
+// Sat Oct 17, 4 pm ET: III Points is live.
 const AT = "2026-10-17T20:00:00Z";
 
 // ── Ledger ──────────────────────────────────────────────────────────────
@@ -87,13 +87,10 @@ check(!/mapImage|festival-art\/[a-z]/.test(thumb), "FestivalThumb names no map i
 const reservePort = () => new Promise((res, rej) => { const s = createServer(); s.once("error", rej); s.listen(0, "127.0.0.1", () => { const a = s.address(); s.close(e => e ? rej(e) : res(a.port)); }); });
 const PORT = await reservePort();
 const server = spawn("python3", ["-m", "http.server", String(PORT), "--bind", "127.0.0.1"], { cwd: ROOT, stdio: "ignore" });
-const lum = (rgb) => { const c = rgb.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; };
-const ratio = (a, b) => { const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p); return (x + 0.05) / (y + 0.05); };
 try {
   await serverReady(`http://127.0.0.1:${PORT}/index.html`);
   const executablePath = ["/opt/google/chrome/chrome", "/usr/bin/google-chrome", "/usr/bin/chromium"].find(existsSync);
   const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
-  const kindsSeen = new Set();
   for (const mode of ["dark", "light"]) for (const w of [390, 320, 1280]) {
     const tag = `${mode} ${w}`;
     const ctx = await browser.newContext({ serviceWorkers: "block", viewport: { width: w, height: 900 } });
@@ -105,9 +102,9 @@ try {
     }, mode);
     const page = await ctx.newPage();
     const errors = []; page.on("pageerror", e => errors.push(e.message));
-    await page.goto(`http://127.0.0.1:${PORT}/index.html`, { waitUntil: "domcontentloaded" });
+    await page.goto(`http://127.0.0.1:${PORT}/index.html?tab=find`, { waitUntil: "domcontentloaded" });
     const ok = await page.waitForSelector("[data-landing-row]", { timeout: 60000 }).then(() => true, () => false);
-    check(ok, `${tag}: General Home lists festival rows`);
+    check(ok, `${tag}: Find lists festivals`);
     const unnamed = await page.evaluate(() => (typeof festivalPhotoCredits === "function" ? festivalPhotoCredits() : [{ id: "no festivalPhotoCredits" }]).filter(c => !c.name || c.name === c.id).map(c => c.id));
     check(unnamed.length === 0, `${tag}: every Photo credits row names its festival (unnamed: ${unnamed.join(", ")})`);
     if (!ok) { await ctx.close(); continue; }
@@ -118,69 +115,39 @@ try {
     // sets 2). Read the name's own first family and wait for it.
     const face = await page.evaluate(async () => {
       await document.fonts.ready;
-      const n = document.querySelector("[data-landing-row] [data-fit-words]");
+      const n = document.querySelector("[data-landing-row] .vx-text b");
       const cs = n && getComputedStyle(n);
       const fam = cs ? cs.fontFamily.split(",")[0].trim().replace(/^["']|["']$/g, "") : "";
       return { fam, loaded: !!fam && document.fonts.check(`${cs.fontWeight} ${cs.fontSize} "${fam}"`) };
     });
     check(face.loaded, `${tag}: the names' face (${face.fam}) is loaded before the rows are measured`);
     await page.clock.runFor(400); await page.waitForTimeout(300);
-    const res = await page.evaluate(({ AT, FALLBACK }) => {
-      const now = Date.parse(AT), horizon = now + 90 * 864e5;
-      const rgb = (s) => (s.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
-      const bgOf = (el) => { for (let e = el; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor; const m = c.match(/[\d.]+/g); if (m && (m.length < 4 || +m[3] > 0.5)) return rgb(c); } return [255, 255, 255]; };
-      const rows = [...document.querySelectorAll("[data-landing-row]")].map(row => {
-        const id = row.getAttribute("data-landing-row");
-        const entry = (window.FESTIVALS_REGISTRY || []).find(f => f.config.id === id);
-        const thumb = row.querySelector("[data-festival-thumb]"), chip = row.querySelector("[data-landing-chip]");
-        const name = row.querySelector("[data-fit-words]");
-        const rb = row.getBoundingClientRect(), cb = chip?.getBoundingClientRect(), tb = thumb?.getBoundingClientRect();
-        const img = thumb?.querySelector("img");
-        const cs = chip ? getComputedStyle(chip) : null;
-        return {
-          id, disabled: row.disabled, art: thumb?.getAttribute("data-art"), imgOk: !!img && img.complete && img.naturalWidth === 168,
-          src: img?.getAttribute("src") || "", tileW: tb ? Math.round(tb.width) : 0,
-          radius: thumb ? getComputedStyle(thumb).borderTopLeftRadius : "",
-          chip: chip?.getAttribute("data-landing-chip"), chipText: chip?.textContent || "",
-          chipRight: cb ? rb.right - cb.right <= 1 : false, chipInside: cb ? cb.left >= (tb?.right || 0) : false,
-          chipFg: cs ? rgb(cs.color) : null, chipBg: chip ? bgOf(chip) : null,
-          nameWhole: name ? name.scrollWidth <= name.clientWidth + 1 : false,
-          // Jake 2026-10-18: one line, or at most two, at 320 / 390 / desktop.
-          nameLines: name ? Math.round(name.getBoundingClientRect().height / parseFloat(getComputedStyle(name).lineHeight)) : 0,
-          chipLines: cs ? Math.round((cb.height - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom) - parseFloat(cs.borderTopWidth) - parseFloat(cs.borderBottomWidth)) / parseFloat(cs.lineHeight)) : 0,
-          accent: entry?.accent || null,
-          window: !!entry && (entry.config.startMs <= horizon && entry.config.endMs >= now),
-          hasLedger: !!window.PLURSKY_FESTIVAL_ART?.[id],
-        };
-      });
-      return { rows, hscroll: document.documentElement.scrollWidth > innerWidth };
-    }, { AT, FALLBACK });
-    check(res.rows.length >= 10, `${tag}: rows rendered (${res.rows.length})`);
+    // Pictures load as they come near: walk the list once.
+    await page.evaluate(() => document.querySelectorAll("[data-landing-row] img").forEach(i => { i.loading = "eager"; }));
+    await page.waitForFunction(() => [...document.querySelectorAll("[data-landing-row] img")].every(i => i.complete && i.naturalWidth > 0), null, { timeout: 40000 }).catch(() => {});
+    const res = await page.evaluate(() => ({
+      hscroll: document.documentElement.scrollWidth > innerWidth,
+      rows: [...document.querySelectorAll("[data-landing-row]")].map(row => {
+        const id = row.getAttribute("data-landing-row"), img = row.querySelector("img"), name = row.querySelector(".vx-text b"), m = row.querySelector("[data-home-mark]").getBoundingClientRect(), tile = row.getBoundingClientRect(), text = row.querySelector(".vx-text").getBoundingClientRect();
+        return { id, imgOk: img.complete && img.naturalWidth > 0, src: img.getAttribute("src"), when: row.querySelector(".vx-text b+span")?.textContent || "",
+          whole: name.scrollWidth <= name.clientWidth + 1 && text.top >= tile.top && text.bottom <= tile.bottom + 1, lines: Math.round(name.getBoundingClientRect().height / parseFloat(getComputedStyle(name).lineHeight)),
+          mark: Math.min(m.width, m.height), hasLedger: !!window.PLURSKY_FESTIVAL_ART?.[id] };
+      }) }));
+    check(res.rows.length >= 10, `${tag}: festivals listed (${res.rows.length})`);
     check(!res.hscroll, `${tag}: no sideways pan`);
     for (const r of res.rows) {
-      kindsSeen.add(r.chip);
-      // The landing's list is in the ticket's print: square (2 px) photos.
-      check(r.tileW === 56 && r.radius === "2px", `${tag}: ${r.id}: 56 px tile, 2 px print corner (${r.tileW}, ${r.radius})`);
-      if (r.hasLedger) check(r.art === "ledger" && r.imgOk && r.src.includes(`tiles/${r.id}.webp`), `${tag}: ${r.id}: shows its ledger tile (${r.art}, ${r.src})`);
-      else check(r.art === (r.accent ? "tinted" : "plain"), `${tag}: ${r.id}: no art, so the tile is tinted in its own accent (${r.art})`);
-      check(["fill", "accent", "neutral"].includes(r.chip) && r.chipText.length > 0, `${tag}: ${r.id}: has a state chip (${r.chip} "${r.chipText}")`);
-      check(r.chipRight && r.chipInside, `${tag}: ${r.id}: the chip sits at the row's right edge`);
-      const cr = r.chipFg && r.chipBg ? ratio(r.chipFg, r.chipBg) : 0;
-      check(cr >= 4.5, `${tag}: ${r.id}: chip text is AA (${cr.toFixed(2)}:1)`);
-      check(r.nameWhole, `${tag}: ${r.id}: the name is whole`);
-      check(r.nameLines >= 1 && r.nameLines <= 2, `${tag}: ${r.id}: the name takes one or two lines (${r.nameLines})`);
-      check(r.chipLines >= 1 && r.chipLines <= 2, `${tag}: ${r.id}: the chip takes one or two lines (${r.chipLines})`);
+      check(r.imgOk, `${tag}: ${r.id}: its picture loads (${r.src})`);
+      check(r.whole, `${tag}: ${r.id}: the name is whole and inside the tile`);
+      // Two columns leave 119 px at 320: "Beyond Wonderland at The Gorge" needs three.
+      check(r.lines >= 1 && r.lines <= (w === 320 ? 3 : 2), `${tag}: ${r.id}: the name takes at most ${w === 320 ? "three" : "two"} lines (${r.lines})`);
+      check(r.when.length > 0, `${tag}: ${r.id}: says when`);
+      check(r.mark >= 44, `${tag}: ${r.id}: the "going" button is ${r.mark} px`);
       check(r.hasLedger || FALLBACK[r.id], `${tag}: ${r.id}: every listed festival has its art (or a named fallback)`);
     }
-    const st = (chip) => res.rows.find(r => r.chip === chip);
-    check(res.rows.some(r => r.chipText === "Lineup out" && r.chip === "accent"), `${tag}: "Lineup out" draws as the accent outline`);
-    check(res.rows.some(r => r.chipText === "Lineup soon" && r.chip === "neutral"), `${tag}: "Lineup soon" draws neutral`);
-    check(res.rows.every(r => !r.disabled), `${tag}: no row is a dead end (a festival not open yet opens its own page)`);
     check(!errors.length, `${tag}: no page errors (${errors.slice(0, 2).join(" | ")})`);
     await ctx.close();
   }
-  check(kindsSeen.has("fill") && kindsSeen.has("accent") && kindsSeen.has("neutral"), `all three chip kinds render (${[...kindsSeen].join(", ")})`);
   await browser.close();
 } finally { server.kill(); }
 if (failed) { console.log(`✗ festival art: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ festival art: ${checks} checks (official tiles from the ledger, tinted fallbacks, state chips AA, names and chips at most two lines, 390, 320 and 1280, both modes)`);
+console.log(`✓ festival art: ${checks} checks (official art from the ledger, every picture loads, names whole on at most two lines (three at 320), 390, 320 and 1280, both modes)`);

@@ -2319,7 +2319,9 @@ function HomeScreen({
     tba: tba,
     sunrise: duoSunrise(),
     live: liveCount
-  }) : React.createElement(NpPoster, null)), isPostFestival && React.createElement("div", {
+  }) : React.createElement(NpPoster, null)), isLive && React.createElement(HomeRailLive, {
+    setState: setState
+  }), isPostFestival && React.createElement("div", {
     style: boardGap
   }, React.createElement("div", {
     style: {
