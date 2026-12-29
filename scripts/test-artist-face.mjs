@@ -77,19 +77,14 @@ try {
   const A = 'A'.repeat(22), B = 'B'.repeat(22), IMG = 'https://i.scdn.co/image/abc123';
   // A 300 x 200 picture: a crop to a square would show in its shape.
   const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200"><rect width="300" height="200" fill="#c84"/></svg>';
-  const open = async (known, answer, { width = 390, tests = true, pages = {} } = {}) => {
+  const open = async (known, answer, { width = 390, tests = true } = {}) => {
     const ctx = await browser.newContext({ viewport: { width, height: 844 }, serviceWorkers: 'block' });
     if (tests) await ctx.addInitScript(() => { window.__plurskyFaceInTests = true; });
-    let asked = 0, read = 0;
+    let asked = 0;
     await ctx.route(u => u.hostname !== '127.0.0.1', r => {
       const u = r.request().url();
-      if (u.startsWith('https://open.spotify.com/oembed')) {
-        read++;
-        const id = new URL(u).searchParams.get('url').split('/').pop();
-        return r.fulfill({ status: id in pages ? 200 : 404, contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' }, body: JSON.stringify(pages[id] || {}) });
-      }
       if (/spotify-artist-image/.test(u)) { asked++; return r.fulfill({ ...(answer.status ? answer : { status: 200, body: JSON.stringify(answer) }), contentType: 'application/json', headers: { 'Access-Control-Allow-Origin': '*' } }); }
-      if (/^https:\/\/(i\.scdn\.co|image-cdn-fa\.spotifycdn\.com)\//.test(u)) return r.fulfill({ status: 200, contentType: 'image/svg+xml', body: svg });
+      if (u.startsWith('https://i.scdn.co/')) return r.fulfill({ status: 200, contentType: 'image/svg+xml', body: svg });
       return r.abort();
     });
     await ctx.route(`**/artists/${faceK}/`, r => r.fulfill({ contentType: 'text/html',
@@ -105,7 +100,7 @@ try {
         href: l?.href, logo: s?.width || 0, below: s && r ? s.top >= r.bottom : false,
         saved: localStorage.length + sessionStorage.length, pan: document.documentElement.scrollWidth - innerWidth };
     });
-    return { ...got, asked, read, page, ctx };
+    return { ...got, asked, page, ctx };
   };
   const hit = { url: IMG, spotifyId: A };
   for (const [what, known, answer, photo] of [
@@ -130,19 +125,6 @@ try {
       check(r.href === `https://open.spotify.com/artist/${A}` && r.logo >= 70, `[${what}] the Spotify logo is missing, small or links elsewhere (${r.href}, ${r.logo}px)`);
       check(r.pan <= 0, `[${what}] the page scrolls sideways`);
     }
-    await r.ctx.close();
-  }
-  // An act whose Spotify page is known is read from that page, not searched by name.
-  const CDN = 'https://image-cdn-fa.spotifycdn.com/image/abc123', namesake = { url: IMG, spotifyId: 'C'.repeat(22), only: true };
-  for (const [what, known, pages, photo, asked, read] of [
-    ['its page has a photo, a namesake ranks first', A, { [A]: { thumbnail_url: CDN } }, A, 0, 1],
-    ['only its second profile has a photo', `${B} ${A}`, { [B]: { thumbnail_url: null }, [A]: { thumbnail_url: CDN } }, A, 0, 2],
-    ['its page points at another server', A, { [A]: { thumbnail_url: 'https://example.com/image/abc123' } }, null, 1, 1],
-    ['no known page', null, {}, namesake.spotifyId, 1, 0],
-  ]) {
-    const r = await open(known, namesake, { pages });
-    check(r.asked === asked && r.read === read, `[${what}] ${r.asked} name lookups and ${r.read} page reads, not ${asked} and ${read}`);
-    check(photo ? r.photo && r.href === `https://open.spotify.com/artist/${photo}` : !r.photo, `[${what}] showed ${r.href || 'no photo'}`);
     await r.ctx.close();
   }
   // A long one-word name stays on one line beside the photo's place, tablet up.
