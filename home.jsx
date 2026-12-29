@@ -1719,9 +1719,6 @@ function HomeScreen({ state, setState }) {
   const savedRows = activeLineup(savedIds).filter(a => savedIds.includes(a.id))
     .sort((a, b) => ((a.day ?? 99) - (b.day ?? 99)) || ((a.start ? toNightMin(a.start) : 9999) - (b.start ? toNightMin(b.start) : 9999)));
   const liveCount = liveStrip.filter(s => s.artist).length;
-  const stampText = countdown
-    ? (countdown.days > 0 && countdown.calDays > 0 ? `IN ${countdown.calDays} DAY${countdown.calDays === 1 ? "" : "S"}` : countdown.days > 0 ? `IN ${countdown.days} DAY${countdown.days === 1 ? "" : "S"}` : countdown.hours > 0 ? `IN ${countdown.hours} HR` : `IN ${countdown.mins} MIN`)
-    : "";
   const steps = [
     { id: "people", title: ["Pick your", "people."], aria: "Pick your people: open the lineup",
       sub: isPostFestival ? (savedIds.length ? `${savedIds.length} picked. See who you caught.` : "The artists you came for.") : savedIds.length ? `${savedIds.length} picked. Find more.` : "Find the artists you came for.",
@@ -1761,16 +1758,17 @@ function HomeScreen({ state, setState }) {
       {/* One composed print column on a wide screen, never a stretched
           phone screenshot: the sheet keeps its gutters and its rules. */}
       <div style={{ maxWidth: 720, margin: "0 auto" }}>
+      {/* One sky over the head and the poster: the festival's own colour, ink at
+          night and gold at sunrise while it is running. */}
+      <div className="pk" data-sky={(isLive && NOW.night != null && printHour(FESTIVAL_CONFIG)) || festivalPrint(FESTIVAL_CONFIG.id).sky}>
       <NpHead online={online} offline={offline} onToggleOffline={() => setOffline(o => !o)}
         unread={unread} onAlerts={() => setAlertsOpen(true)} onSearch={() => window.plurskyOpenSearch?.()} />
-
-      {/* After the festival the full poster stays (photo, stamp, rail), so an
-          ended festival looks like every other festival, not a stub. */}
       {isPostFestival
-        ? <NpPoster countdown={null} status="ENDED" stampText={`ENDED ${FESTIVAL_CONFIG.year || ""}`.trim()} fold="THAT'S A WRAP" foldRight={npNoBreak(FESTIVAL_CONFIG.dates)} />
+        ? <NpPoster ended />
         : isLive
-          ? <NpStrip status={duoNightLabel().toUpperCase()} fold={startsAt ? `STARTS ${startsAt}` : "YOUR NIGHT IS ON"} foldRight={FESTIVAL_CONFIG.dates} sunrise={duoSunrise()} />
-          : <NpPoster countdown={countdown} stampText={stampText} fold="YOUR NIGHT STARTS HERE" foldRight="↓" />}
+          ? <NpStrip status={duoNightLabel()} startsAt={startsAt} tba={tba} sunrise={duoSunrise()} live={liveCount} />
+          : <NpPoster />}
+      </div>
 
       {isPostFestival && (
         <div style={boardGap}>
@@ -2992,20 +2990,6 @@ function festivalPops(cfg) {
     if (fp.acc2) root.style.setProperty("--fp-acc2", fp.acc2);
   } catch (e) {}
 })();
-// The festival's name as poster words: the edition year drops (the meta line
-// carries it), and a word that is a Roman numeral (III Points) is set in the
-// serif, as the festival sets it. Never forced on another name.
-function npWords(name) {
-  return duoFestivalName(name).split(/\s+/).filter(Boolean)
-    .map(w => ({ w, roman: /^[IVX]{2,}$/.test(w) }));
-}
-// Small print on the accent: directly when the pair passes 4.5:1, else on an
-// ink chip so the metadata is never the one thing that fails.
-function npMeta(sk, extra) {
-  // The poster is paper with a thin accent rule, so its small print is the
-  // sheet's secondary ink (AA on both papers), never set on the accent.
-  return { className: "np-mono", style: extra };
-}
 function NpTool({ label, pressed, on, onClick, children }) {
   return (
     <button type="button" className="np-tool" onClick={onClick} aria-label={label} aria-pressed={pressed}
@@ -3085,33 +3069,6 @@ function NpTitle({ word, className, children }) {
     </>
   );
 }
-// Before the festival: the full poster. Identity (real name, location,
-// dates), the countdown stamp, a barcode as print decoration, then the fold.
-// The rail down the right edge prints the venue when it fits its box (at 10px, then
-// 9px); when it does not (a one-line name leaves a short box) there is no rail and the
-// venue prints under the dates. Never an ellipsis: a ticket does not trim its own venue.
-// The box follows the fitted title, so the pick re-runs on resize.
-function useRailFit(ref, venue, city) {
-  const [fit, setFit] = React.useState(null);
-  React.useLayoutEffect(() => {
-    const el = ref.current; if (!el) return undefined;
-    const run = () => {
-      const tries = [[venue, 10], [venue, 9]].filter(t => t[0]);
-      let pick = null;
-      for (const [text, size] of tries) {
-        el.textContent = text; el.style.fontSize = size + "px";
-        if (el.scrollHeight <= el.clientHeight + 1) { pick = { text, size }; break; }
-      }
-      if (!pick) { el.textContent = ""; }
-      setFit(prev => { const next = pick || { text: "", size: 0 }; return prev && prev.text === next.text && prev.size === next.size ? prev : next; });
-    };
-    run();
-    const ro = typeof ResizeObserver === "function" ? new ResizeObserver(run) : null;
-    if (ro) ro.observe(el.parentElement);
-    return () => { if (ro) ro.disconnect(); };
-  }, [venue, city]);
-  return fit;
-}
 // A date range never breaks inside itself: a word joiner on both sides of its dash.
 function npNoBreak(s) { return String(s || "").replace(/(\d)\s*([\u2013\u2014-])\s*(\d)/g, (m, a, d, b) => a + "\u2060" + d + "\u2060" + b).replace(/([A-Za-z]{3,})\s(\d)/g, "$1\u00a0$2"); }
 // The barcode is seeded from the edition id, so each ticket prints its own bars.
@@ -3126,81 +3083,101 @@ function npBarcode(id) {
   }
   return `linear-gradient(90deg, ${stops.join(", ")})`;
 }
-function NpPoster({ countdown, stampText, fold, foldRight, status }) {
-  const sk = npAccent();
-  const words = npWords(FESTIVAL_CONFIG.name);
-  const tone = sk ? { "--np-rule": sk.acc } : {};
-  const meta = npMeta(sk);
-  const railRef = React.useRef(null);
-  const city = (String(FESTIVAL_CONFIG.location || "").split(" · ").pop() || "").trim() || null;
-  const rail = useRailFit(railRef, FESTIVAL_CONFIG.locationShort || null, city);
-  const place = rail && !rail.text ? (FESTIVAL_CONFIG.locationShort || city) : null;
-  return (
-    <section className="np-poster" data-np-poster data-np-accent={sk ? sk.acc : "none"} style={tone}>
-      <div className="np-meta">
-        <span {...meta}>EDITION {FESTIVAL_CONFIG.year || ""}</span>
-        <span {...npMeta(sk, { whiteSpace: "nowrap" })}>{status || (countdown ? "PRE\u2011FESTIVAL" : "FESTIVAL")}</span>
-      </div>
-      <div className="np-titlebox">
-        {(FESTIVAL_CONFIG.locationShort || city) && <div ref={railRef} className="np-rot np-mono" aria-hidden="true" data-np-rail={rail ? (rail.text ? "on" : "off") : "measuring"} style={rail && !rail.text ? { visibility: "hidden" } : undefined} />}
-        <NpTitle className="np-title">
-          <h1 className="np-word" data-fit-words data-fit-min="32">
-            {words.map((x, i) => <React.Fragment key={i}>{i ? " " : ""}<span className={x.roman ? "np-roman" : undefined}>{x.w}</span></React.Fragment>)}
-          </h1>
-        </NpTitle>
-      </div>
-      <div className="np-foot">
-        <div>
-          <div {...npMeta(sk, { display: "inline-block" })}>{npNoBreak(FESTIVAL_CONFIG.dates)}</div>
-          {place && <div className="np-mono" style={{ marginTop: 6 }}>{place}</div>}
-          <div className="np-barcode" aria-hidden="true" style={{ background: npBarcode(FESTIVAL_CONFIG.id) }} />
-        </div>
-        <div className="np-stamp" data-np-stamp aria-label={stampText.replace(/\s+/g, " ")}>{stampText}</div>
-      </div>
-      <NpPhoto />
-      <div className="np-cut" data-np-cut><b>{fold}</b><span>{foldRight}</span></div>
-    </section>
-  );
+// The festival's name, its year dropped. A Roman numeral (III Points) is set in
+// a serif, as the festival sets it: three sans capitals read as "lll".
+function NpName({ name }) {
+  // Only the numeral gets its own element, so the fit sizes the rest as one line of type.
+  return duoFestivalName(name).split(/\s+/).filter(Boolean).map((w, i) => {
+    const lead = i ? " " : "";
+    return /^[IVX]{2,}$/.test(w) ? <React.Fragment key={i}>{lead}<span className="np-roman">{w}</span></React.Fragment> : lead + w;
+  });
 }
-// The festival's own photo across the poster, above the fold (Jake, Nov 13:
-// "design looks weak need photos"). Same ledger frame as the switcher card
-// (data/festival-art.js); a festival with no card keeps the type-only poster.
-// Its photographer is named on photo-credits.html, not on the frame.
-function NpPhoto() {
-  const rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
-  const [failed, setFailed] = React.useState(false);
-  if (!rec || !rec.card || !/^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card) || failed) return null;
+// The festival's name, when and where, its place as a block print, then the ink
+// band: the days to go before it, "That's a wrap" after.
+function NpPoster({ ended = false }) {
+  const cfg = FESTIVAL_CONFIG;
+  const city = (String(cfg.location || "").split(" · ").pop() || "").trim() || null;
+  const place = [cfg.locationShort, city].filter((x, i, a) => x && a.indexOf(x) === i).join(", ");
+  const m = !ended && typeof posterCountdownModel === "function" ? posterCountdownModel({ config: cfg }, Date.now()) : null;
   return (
-    <figure className="np-photo" data-np-photo>
-      <img src={`./${rec.card}`} alt="" decoding="async" onError={() => setFailed(true)} />
-    </figure>
-  );
-}
-// On the night and after: the poster compresses into an edition strip, so
-// the live plan and the stage board lead. Same accent, same fold.
-function NpStrip({ status, fold, foldRight, sunrise }) {
-  const sk = npAccent();
-  const tone = sk ? { "--np-rule": sk.acc } : {};
-  const meta = npMeta(sk);
-  return (
-    <section className="np-poster" data-np-strip data-np-accent={sk ? sk.acc : "none"} style={{ ...tone, paddingTop: 16 }}>
-      <div className="np-meta">
-        <span {...meta}>EDITION {FESTIVAL_CONFIG.year || ""}</span>
-        <span {...npMeta(sk, { whiteSpace: "nowrap", textAlign: "right" })}>{status}</span>
-      </div>
-      <NpTitle className="np-title" >
-        <h1 className="np-strip-word" data-fit-words data-fit-min="20" style={{ margin: "14px 0 16px" }}>{duoFestivalName(FESTIVAL_CONFIG.name)}</h1>
+    <section className="np-poster pk-poster" data-np-poster>
+      <NpTitle className="np-title">
+        <h1 className="np-word" data-fit-words data-fit-min="32"><NpName name={cfg.name} /></h1>
       </NpTitle>
-      <div className="np-cut" data-np-cut>
-        <b>{fold}</b>
-        {sunrise
-          ? <span className="duo-sun" style={{ display: "inline-flex", alignItems: "center", gap: 6, color: "inherit" }}>
-              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M12 2.5v2 M12 19.5v2 M2.5 12h2 M19.5 12h2 M5.3 5.3l1.4 1.4 M17.3 17.3l1.4 1.4 M5.3 18.7l1.4-1.4 M17.3 6.7l1.4-1.4"/></svg>
-              SUNRISE {sunrise}
-            </span>
-          : <span>{foldRight}</span>}
+      <p className="pk-when">{npNoBreak(cfg.dates)}{place ? <> · <span>{place}</span></> : null}</p>
+      <PrintScene id={cfg.id} eager />
+      <div className="np-cut pk-band" data-np-cut>
+        {ended ? <b className="pk-wrap">That's a wrap.</b> : m ? <PrintCount m={m} /> : null}
       </div>
     </section>
+  );
+}
+// "2 days to go", or the clock's cells inside the last day.
+function PrintCount({ m }) {
+  const cells = m.phase === "live" ? [[m.cells && m.cells.length ? "happening now" : "live", `Day ${m.big}`]] : m.cells && m.cells.length ? m.cells : [[m.unit, m.big]];
+  return (
+    <dl className="pk-count" data-np-stamp aria-label={m.caption}>
+      {cells.map(([k, v]) => <div key={k}><dt>{String(k).toLowerCase()}</dt><dd>{v}</dd></div>)}
+    </dl>
+  );
+}
+// The hour in words, on the festival's clock: "1 in the morning."
+function npHourWords(t) {
+  const [h0, m] = String(t || "").split(":").map(Number);
+  if (!isFinite(h0) || !isFinite(m)) return "Tonight.";
+  const almost = m >= 45, h = (h0 + (almost ? 1 : 0)) % 24, n = h % 12 || 12;
+  const pre = almost ? "Almost " : "";
+  if (h === 0) return almost ? "Almost midnight." : m < 15 ? "Midnight." : "Past midnight.";
+  if (h === 12) return almost ? "Almost noon." : m < 15 ? "Noon." : "Past noon.";
+  return `${pre}${n} ${h < 12 ? "in the morning" : h < 18 ? "in the afternoon" : h < 21 ? "in the evening" : "at night"}.`;
+}
+// On the night: the hour, what is on, and the night itself. Each bar is how
+// many stages are playing then, from tonight's own set times.
+function NpStrip({ status, startsAt, tba, sunrise, live }) {
+  const hour = printHour(FESTIVAL_CONFIG);
+  const next = !live && !startsAt && !tba && liveAcrossStages().map(s => s.upcoming).filter(Boolean)
+    .sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
+  const line = startsAt ? `Starts ${startsAt}` : tba ? "Set times aren't out yet"
+    : live ? `${live} set${live === 1 ? "" : "s"} playing right now` : next ? `Next set at ${fmt12(next.start)}` : "The music is over for tonight";
+  return (
+    <section className="np-poster pk-poster pk-live" data-np-strip>
+      <NpTitle className="np-title">
+        <h1 className="np-strip-word" data-fit-words data-fit-min="18"><NpName name={FESTIVAL_CONFIG.name} /></h1>
+      </NpTitle>
+      <p className="pk-now" data-fit-words data-fit-min="32">{hour === "sunrise" && live ? "Sunrise set." : npHourWords(NOW.time)}</p>
+      <p className="pk-when">{line}</p>
+      <PrintScene id={FESTIVAL_CONFIG.id} eager />
+      <div className="np-cut pk-band" data-np-cut>
+        <div className="pk-row"><b>{status.replace(/\b([A-Z])([A-Z]{2})\b/g, (m, a, b) => a + b.toLowerCase())}</b>{sunrise && <span className="duo-sun">Sunrise {sunrise} AM</span>}</div>
+        <NpNightBars />
+      </div>
+    </section>
+  );
+}
+function NpNightBars() {
+  const night = NOW.night;
+  if (night == null) return null;
+  const sets = activeLineup().filter(a => a.day === night && a.start && a.end)
+    .map(a => [toNightMin(a.start), toNightMin(a.end)]).filter(([s, e]) => e > s);
+  if (sets.length < 4) return null;
+  const from = Math.min(...sets.map(s => s[0])), to = Math.max(...sets.map(s => s[1])), N = 40, step = (to - from) / N;
+  if (to - from < 120) return null;
+  const st = FESTIVAL_CONFIG.sunTimes || {};
+  const at = (t, d) => { const m = _hhmmMin(t); return m == null ? d : m; };
+  const down = at((st[night] || st[1] || {}).set, 1170), up = 1440 + at((st[night + 1] || st[night] || st[1] || {}).rise, 390);
+  const count = Array.from({ length: N }, (_, i) => { const t = from + (i + .5) * step; return sets.filter(([s, e]) => s <= t && t < e).length; });
+  const top = Math.max(...count, 1), now = toNightMin(NOW.time), here = Math.floor((now - from) / step);
+  const label = (t) => fmt12(`${String(Math.floor(t / 60) % 24).padStart(2, "0")}:00`).replace(":00", "");
+  const first = Math.ceil(from / 60), last = Math.floor(to / 60), every = Math.max(1, Math.ceil((last - first) / 3));
+  const hours = []; for (let h = first; h <= last; h += every) hours.push(h * 60);
+  return (
+    <div className="pk-night" data-np-night-bars role="img" aria-label={`Tonight's sets run from ${label(from)} to ${label(to)}`}>
+      <div className="pk-bars">{count.map((c, i) => {
+        const t = from + (i + .5) * step;
+        return <i key={i} className={i === here ? "now" : t < down ? "day" : t > up - 50 ? "dawn" : undefined} style={{ height: `${i === here ? 100 : 12 + 70 * c / top}%` }} />;
+      })}</div>
+      <div className="pk-hours">{hours.map(t => <span key={t} style={{ left: `${(t - from) / (to - from) * 100}%` }}>{label(t)}</span>)}</div>
+    </div>
   );
 }
 // Nothing saved yet: the claim and the one action. The count is the real

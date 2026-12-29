@@ -462,26 +462,21 @@
   .spot-item{flex:0 0 min(78%,340px);scroll-snap-align:start;min-width:min-content;animation:spotIn .45s ease-out both}
   /* Opacity only: a moving card would put every caption box somewhere else from one frame to the next. */
   @keyframes spotIn{from{opacity:0}to{opacity:1}}
-  /* The card is never narrower than its longest word and grows taller with its words (large type): only .spot-media clips. */
-  .spot-card{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;box-sizing:border-box;width:100%;aspect-ratio:4/5;padding:0;border:0;border-radius:20px;background:#1C1B19;cursor:pointer;text-align:left;font:inherit;color:var(--media-ink);box-shadow:0 10px 30px -12px rgba(0,0,0,.45);transition:transform .18s ease}
+  /* The card: its print or photo under its own sky, then the words on ink. It grows with its words (large type). */
+  .spot-card{position:relative;display:flex;flex-direction:column;align-items:stretch;box-sizing:border-box;width:100%;height:100%;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;font:inherit;transition:transform .18s ease}
   .spot-card:active{transform:scale(.975)}
   .spot-card:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
-  .spot-media{position:absolute;inset:0;overflow:hidden;border-radius:inherit}
-  .spot-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
-  .spot-card:hover .spot-media>img{transform:scale(1.09)}
-  .spot-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 28%,rgba(0,0,0,0) 45%,rgba(0,0,0,.82) 100%)}
-  .spot-when{position:relative;margin:12px 12px 0;display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:rgba(10,10,10,.72);font:600 12px/1.2 var(--f-ui);letter-spacing:.02em}
-  /* On a photo the pill keeps one look in both modes (--media-ink) on a near-solid dark fill, so white holds AA over any photo (a blur-only pill read 2:1 over a bright green one); only the dot is live green (no glow: it would bleed under the words), and LIVE green only ever means live. */
-  .spot-when{color:var(--media-ink)}
+  .spot-card>.pk-scene{flex:none;aspect-ratio:1.5;padding-top:26px}
+  .spot-card>.pk-photo{padding-top:0}.spot-card>.pk-crowd{padding-top:60px}
+  .spot-when{position:absolute;top:10px;left:10px;max-width:calc(100% - 20px);box-sizing:border-box;display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;background:#11282B;color:#FFF0D0;font:600 13px/1.3 var(--f-ui)}
   .spot-when>i{width:7px;height:7px;border-radius:50%;background:#3DF5A0;animation:duo-breathe 1.6s ease-in-out infinite}
-  @media (prefers-reduced-motion:reduce){.spot-when>i,.me-pass-stamp>i{animation:none}.spot-item{animation:none}.spot-media>img{transition:none}}
+  @media (prefers-reduced-motion:reduce){.spot-when>i,.me-pass-stamp>i{animation:none}.spot-item{animation:none}}
   /* First-run hero: the sun-over-the-crowd print (OnbScanArt, app.jsx). */
   .onb-sun{flex:1;min-height:0;display:flex;align-items:flex-end;justify-content:center;padding:12px 26px 6px 20px}
   .onb-sun>img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:5px 5px 0 var(--acc)}
-  .spot-text{position:relative;align-self:stretch;margin-top:24px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:4px}
-  .spot-name{font:800 28px/1.05 var(--f-display);letter-spacing:-.02em;text-transform:uppercase;overflow-wrap:break-word;text-wrap:balance;text-shadow:0 2px 12px rgba(0,0,0,.35)}
-  .spot-name.long{font-size:28px;line-height:1.04}
-  .spot-meta{font:500 13px/1.35 var(--f-ui);color:var(--media-ink-2)}
+  .spot-text{flex:1;padding:14px 16px 16px;display:flex;flex-direction:column;gap:3px;background:#11282B;color:#FFF0D0}
+  .spot-name{font:800 24px/1.08 var(--f-display);letter-spacing:-.02em;overflow-wrap:break-word;margin-bottom:4px}
+  .spot-meta{font:500 14px/1.35 var(--f-ui)}
   /* Each credit link is a full 44px target, at any type size. */
   /* "Climbing now" (artists.jsx): an earlier slot, then a later one. */
   .climb-row{display:flex;align-items:center;gap:12px;width:100%;min-height:64px;padding:10px 0;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--ink);text-align:left;font:inherit;cursor:pointer}
@@ -602,7 +597,6 @@
   /* stage and time as two tokens with a gap, so no separator ever ends a line */
   .np-pair{display:flex;flex-wrap:wrap;gap:0 10px}
   /* the neutral sheet draws its perforation in ink (cream in Dark), or it vanishes on paper */
-  .np-poster[data-np-accent="none"] .np-cut{border-top-color:var(--np-ink)}
   :root[data-mode="dark"] .np{--np-band-acc:var(--np-paper);--np-paper:#151C1D;--np-ink:#F2F3EB;--np-ink-2:#B9C4BE;--np-ink-3:#A6B4AF;
     --np-line:rgba(242,243,235,.15);--np-line-2:rgba(242,243,235,.25);--np-well:rgba(242,243,235,.07);
     --acc-08:rgba(242,243,235,.05);--acc-14:rgba(242,243,235,.09);--acc-30:rgba(242,243,235,.22);--acc-55:rgba(242,243,235,.42);--acc-wash:#273334;--scrim:rgba(0,0,0,.65);--signal-rgb:242,243,235;
@@ -612,8 +606,6 @@
      14/1.55. A word that still cannot fit its line steps down through the
      fit observer (data-fit-words) rather than breaking inside itself. */
   .np-word{font-family:var(--np-display);font-weight:800;font-size:clamp(44px,13.8vw,56px);line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;margin:0;overflow-wrap:normal}
-  .np-word>span{display:block}
-  .np-word .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700;font-size:1.72em;line-height:.82;letter-spacing:-.06em;margin-bottom:.06em}
   .np-strip-word{font-family:var(--np-display);font-weight:800;font-size:clamp(26px,9vw,29px);line-height:1.08;letter-spacing:-.02em;text-transform:uppercase;margin:0;overflow-wrap:normal}
   .np-claim{font-family:var(--np-display);font-weight:800;font-size:clamp(36px,11.3vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;overflow-wrap:normal}
   .np-jt{font-family:var(--np-display);font-weight:800;font-size:clamp(27px,8.5vw,33px);line-height:1.1;letter-spacing:-.02em;margin:0;overflow-wrap:normal}
@@ -807,9 +799,6 @@
     .hist-week-row{padding-left:28px;padding-right:28px;scroll-padding:0 28px}
     .hist-libtools{padding:10px 28px}
   }
-  /* The festival photo, full bleed between the poster's foot and the fold. */
-  .np-photo{position:relative;margin:0 -18px;aspect-ratio:16/9;overflow:hidden;background:#1C1B19}
-  .np-photo>img{display:block;width:100%;height:100%;object-fit:cover;animation:fadeIn .4s}
   /* The claim block and the saved list under the fold. */
   .np-block{padding:25px 18px;border-bottom:1px solid var(--np-ink)}
   .np-block .np-body{margin-top:20px;max-width:288px}
@@ -934,18 +923,10 @@
   html [data-switcher-print] .midnight-festival-grid>button>div:first-child{border-radius:2px!important}
   .lp-word{font-family:var(--np-display);font-weight:800;font-size:clamp(54px,18vw,120px);line-height:1.02;letter-spacing:-.02em;text-transform:uppercase;margin:34px 0 0 -.04em;overflow-wrap:normal}
   .lp-lede{margin-top:18px;max-width:40ch;color:var(--np-ink-2)}
-  .lp-ticket{margin:0 18px 30px;border:1px solid var(--np-ink);border-top:3px solid var(--np-rule,var(--np-ink))}
   .lp-tname{font-family:var(--np-display);font-weight:800;font-size:clamp(34px,11vw,54px);line-height:1;letter-spacing:-.02em;text-transform:uppercase;margin:28px 0 12px;overflow-wrap:normal}
-  .lp-tname .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700}
-  .lp-tmeta{color:var(--np-ink-2);margin-bottom:20px}
-  .lp-cells{display:flex!important;flex-wrap:wrap;margin:0 0 18px}.lp-cells>div{flex:1 0 auto}
-  .lp-cells dd{font-size:clamp(26px,8.6vw,40px)}
-  .lp-tphoto{aspect-ratio:2/1}
   .lp-go{width:calc(100% + 36px);box-sizing:border-box;min-height:56px;border-left:0;border-right:0;border-bottom:0;cursor:pointer;text-align:left;font:600 13px/1.3 var(--f-data);letter-spacing:.05em;text-transform:uppercase}
   .lp-go>span{flex:none;font-size:22px;line-height:1}
   .lp-go:focus-visible{outline:2px solid var(--np-ink);outline-offset:2px}
-  :root[data-fest-pop] .lp .np-cut{background:var(--np-ink);color:var(--np-paper);border-top-color:var(--np-paper)}
-  :root[data-fest-pop] .lp .np-cut>b{color:var(--np-paper)}
   .lp-sect{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin:8px 0 0;padding:16px 18px 6px;border-top:1px solid var(--np-ink)}
   .lp-sect>h2{flex:1 1 auto;margin:0;min-width:0;font:800 21px/1.15 var(--np-display);letter-spacing:-.02em;text-transform:uppercase}
   .lp-sect>.np-mono{flex:0 1 auto;color:var(--np-ink-2);text-align:right}
@@ -959,63 +940,78 @@
   .lp-app-x{position:absolute;top:0;right:0;width:44px;height:44px;padding:0;background:none;border:0;color:var(--np-ink-2);font-size:22px;line-height:1;cursor:pointer}
   .lp-spot{margin-top:22px}
   .lp-spot .spot-rail{padding:12px 18px 6px;scroll-padding:0 18px}
-  .lp .spot-card{border-radius:2px;box-shadow:none}
-  .lp .spot-name{font:800 30px/1 var(--np-display);letter-spacing:-.02em;text-shadow:none}
-  .lp .spot-name.long{font-size:24px;line-height:1.02}
-  .lp .spot-when{border-radius:2px;font:500 11px/1.4 var(--f-data);letter-spacing:.06em;text-transform:uppercase}
-  .lp .spot-meta{font:500 11px/1.45 var(--f-data);letter-spacing:.04em;text-transform:uppercase}
   /* Behind the iPhone's clock: what scrolls under it is blurred away. Sticky counts from inside the scroller's own padding. */
   .np-clock{display:flow-root;position:sticky;top:calc(-1 * (var(--top-pad,0px) + 4px));height:0;margin:calc(-1 * (var(--top-pad,0px) + 4px)) 0 calc(var(--top-pad,0px) + 4px);z-index:40;pointer-events:none}
   .np-clock::before{content:"";position:absolute;inset:0 0 auto;height:calc(var(--top-pad,0px) * 1.25);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);-webkit-mask-image:linear-gradient(#000 72%,transparent);mask-image:linear-gradient(#000 72%,transparent)}
-  /* One night: the pinned field and the type that scrolls over it. The
-     picture is dark in both modes, so everything on it is chalk. */
-  .lp-night{position:relative;--peak:0;--dawn:0;background:#0B1420;--np-ink:#F5F3ED;--np-ink-2:rgba(245,243,237,.86);--np-paper:#10181C;color:#F5F3ED;margin-top:calc(-1 * (var(--top-pad,0px) + 4px))}
-  /* The frame ends the picture with the scene; the offset undoes the scroller's own top padding, so it reaches under the status bar. */
-  .lp-frame{position:absolute;inset:0;pointer-events:none}
-  .lp-sky{position:sticky;top:calc(-1 * (var(--top-pad,0px) + 4px));height:100vh;height:100dvh;overflow:hidden;pointer-events:none}
-  .lp-sky>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 100%}
-  .lp-sky>video{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover;object-position:60% 100%;opacity:0;transition:opacity .6s ease}
-  .lp-sky>img:nth-last-of-type(2){z-index:2;opacity:var(--peak)}
-  .lp-sky>img:last-of-type{z-index:4;opacity:var(--dawn)}
-  /* The midnight glow is the brightest thing words pass over: hold it back while it shows. */
-  .lp-sky::before{content:"";position:absolute;inset:0;z-index:3;opacity:var(--peak);background:linear-gradient(180deg,transparent 40%,rgba(8,8,24,.42) 62%,rgba(8,8,24,.46) 78%,transparent)}
-  .lp-sky::after{z-index:5}
-  .lp-sky::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,22,.36),rgba(8,14,22,.1) 36%,rgba(8,14,22,.3) 72%,rgba(8,14,22,.5))}
-  .lp-over{position:relative;text-shadow:0 0 14px rgba(8,14,22,.6),0 1px 3px rgba(8,14,22,.45);padding-top:calc(var(--top-pad,0px) + 4px)}
-  .lp-night .lp-head{border-bottom:0}
-  .lp-night .lp-mark{font:800 19px/1 var(--np-display);letter-spacing:-.02em}
-  .lp-night .lp-mark::after{font-size:.5em;vertical-align:.7em}
-  .lp-night .lp-count{font:500 14px/1.3 var(--f-ui);padding-right:10px}
-  .lp-night .lp-top{min-height:calc(100dvh - 76px - var(--top-pad,0px) - env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:space-between}
-  .lp-night .lp-word{font-size:clamp(56px,19.4vw,132px);line-height:1;letter-spacing:-.035em;margin-top:22px;text-transform:none}
-  .lp-night .lp-lede{font-size:17px;margin-top:20px}
-  .lp-night .lp-ticket{border:0;background:none;margin:0;padding:0 18px 20px;overflow:visible}
-  .lp-night .lp-ticket>.np-meta{display:none}
-  .lp-night .lp-tname{font-size:clamp(30px,9.4vw,46px);text-transform:none;margin:0 0 6px}
-  .lp-night .lp-tmeta{font:500 15px/1.4 var(--f-ui);letter-spacing:0;text-transform:none;margin-bottom:14px}
-  .lp-night .lp-go{width:100%;margin:0;border:0;border-radius:4px;background:#F5F3ED!important;color:#151C1D!important;text-shadow:none;font:700 17px/1.2 var(--f-ui);letter-spacing:0;text-transform:none}
-  .lp-night .lp-go>b{color:#151C1D!important}
-  .lp-night .lp-tphoto{display:none}
-  .lp-night .lp-cells{border-top:0;margin:0 0 16px}
-  .lp-night .lp-cells{gap:4px 22px}
-  .lp-night .lp-cells>div{flex:0 1 auto;max-width:100%;min-width:0;padding:0;display:flex;flex-flow:row-reverse wrap-reverse;justify-content:flex-end;align-items:baseline;gap:8px;border:0}
-  .lp-night .lp-cells dt{font:500 17px/1 var(--f-ui);letter-spacing:0;text-transform:lowercase;color:#F5F3ED}
-  .lp-night .lp-cells dd{margin:0;font-size:clamp(44px,15vw,72px)}
-  .lp-night .lp-cells>div:not(:only-child) dd{font-size:clamp(30px,10vw,46px)}
-  .lp-night .lp-sect{border-top:0;padding-top:72px;display:block}
-  .lp-night .lp-sect>h2{font-size:17px;text-transform:none;letter-spacing:-.01em}
-  .lp-night .lp-sect>.np-mono{display:none}
-  .lp-night .np-j,.lp-night .np-j3>.np-j{display:block;border-bottom:0;padding:34px 0!important;min-height:36vh}
-  .lp-night .np-j3{margin:0;color:inherit}
-  .lp-night .np-j3-plate,.lp-night .np-idx{display:none}
-  .lp-night .np-j,.lp-night .np-j3>.np-j{position:relative;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;box-sizing:border-box}
-  .lp-night .np-arrow{position:absolute;right:0;top:40px;font-size:30px}
-  /* The last step gets the sunrise to itself: a full screen, its words low on the field. */
-  .lp-night .np-journey>.np-j:last-child{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:44px!important}
-  .lp-night .np-journey>.np-j:last-child .np-arrow{top:auto;bottom:112px}
-  .lp-night .np-jt{font-size:clamp(46px,14.6vw,84px);line-height:1;letter-spacing:-.035em}
-  .lp-night .np-j p{font-size:17px;line-height:1.45;margin-top:14px;color:#F5F3ED}
-  .lp-night+.lp-app{margin-top:24px}
+  /* Block prints (2026-12-29): one flat sky, a cut-out print standing on it, and
+     an ink band under the crowd. data-sky picks the colour: the festival's own by
+     day, ink at night, gold at sunrise (printHour, chrome.jsx). Each sky and its
+     words measure 4.5:1 or better. The same in Light and Dark: it is a picture. */
+  .pk{--sky:#C73B1D;--on-sky:#FFF0D0;--pk-ink:#11282B;--pk-cream:#FFF0D0;--np-paper:var(--sky);--np-ink:var(--on-sky);--np-ink-2:var(--on-sky);background:var(--sky);color:var(--on-sky)}
+  .pk[data-sky="pink"]{--sky:#C9285A}.pk[data-sky="orange"]{--sky:#B14B16}.pk[data-sky="teal"]{--sky:#0B746F}
+  .pk[data-sky="night"]{--sky:#11282B}.pk[data-sky="sunrise"]{--sky:#F6B53C;--on-sky:#11282B}
+  .np>.pk,.np .pk:not(.spot-card){margin-top:calc(-1 * (var(--top-pad,0px) + 4px));padding-top:calc(var(--top-pad,0px) + 4px)}
+  .pk-scene{position:relative;margin:0;aspect-ratio:1.6;overflow:hidden}
+  .pk-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+  .pk-photo img{object-position:50% 40%}
+  .pk-crowd{aspect-ratio:2.1}.pk-crowd img{object-position:12% 100%}
+  .pk .pk-poster{padding:0;border-top:0;background:none}
+  .pk-poster>:is(.np-title,.pk-now,.pk-when),.pk-home>.lp-ticket>:is(.lp-tname,.pk-when){padding:0 20px;box-sizing:border-box}
+  .pk .np-word{padding-right:0;text-transform:none;font-size:clamp(48px,14.4vw,60px);line-height:1;margin:14px 0 0;text-wrap:balance}
+  /* The logo's sun is orange; on the red family of skies it turns gold. */
+  .pk:is([data-sky="red"],[data-sky="pink"],[data-sky="orange"]) [data-plursky-logo] circle{fill:#F6B53C}
+  .pk .np-roman{font-family:Georgia,"Times New Roman",serif;font-weight:700}
+  .pk-when{margin:12px 0 22px;font:500 16px/1.4 var(--f-ui)}
+  .pk-when>span{white-space:normal}
+  .pk .np-strip-word{text-transform:none;font-size:22px;margin:8px 0 0}
+  .pk-now{margin:4px 0 0;font:800 clamp(40px,12.6vw,54px)/1 var(--np-display);letter-spacing:-.025em}
+  .pk-live>.pk-when{margin:10px 0 18px}
+  .pk-live>.pk-scene{aspect-ratio:2}
+  .pk .pk-band,:root[data-fest-pop] .pk .pk-band{display:block;margin:0;padding:16px 20px 20px;background:var(--pk-ink);color:var(--pk-cream);border:0;font:500 15px/1.35 var(--f-ui);letter-spacing:0;text-transform:none}
+  .pk .pk-band b,:root[data-fest-pop] .pk .pk-band b{color:inherit}
+  .pk-row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 14px;font-weight:600}
+  .pk-row .duo-sun{color:#F6B53C}
+  .pk-wrap{font:800 clamp(28px,9vw,36px)/1.05 var(--np-display);letter-spacing:-.02em}
+  .pk-count{display:flex;flex-wrap:wrap;gap:4px 22px;margin:0}
+  .pk-count>div{display:flex;flex-flow:row-reverse wrap-reverse;justify-content:flex-end;align-items:baseline;gap:0 10px;min-width:0}
+  .pk-count dt{font:500 17px/1.2 var(--f-ui)}
+  .pk-count dd{margin:0;font:800 clamp(40px,12vw,48px)/1 var(--np-display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+  .pk-count>div:not(:only-child) dd{font-size:clamp(28px,9vw,38px)}
+  .pk-bars{display:flex;gap:2px;align-items:flex-end;height:40px;margin-top:14px}
+  .pk-bars>i{flex:1;min-width:0;background:#3F8A82}
+  .pk-bars>i.day{background:#E0567F}.pk-bars>i.dawn{background:#F6B53C}.pk-bars>i.now{background:#FFF0D0}
+  .pk-hours{position:relative;height:1.4em;margin-top:6px;font:500 12px/1.4 var(--f-ui)}
+  .pk-hours>span{position:absolute;white-space:nowrap;transform:translateX(-50%)}
+  .pk-hours>span:first-child{transform:none}.pk-hours>span:last-child{transform:translateX(-100%)}
+  /* Home: the same print, larger, with the way in on the ink. */
+  .pk .lp-head{border-bottom:0;padding-left:20px}
+  .pk .lp-count{font:500 14px/1.3 var(--f-ui);padding-right:12px}
+  .pk .lp-ticket{margin:0;border:0}
+  .pk .lp-tname{text-transform:none;font-size:clamp(50px,15.4vw,64px);line-height:1;letter-spacing:-.025em;margin:16px 0 0;text-wrap:balance}
+  .pk .lp-hero{padding:14px 20px 40px}
+  .pk .lp-word{text-transform:none;font-size:clamp(54px,17vw,96px);line-height:1;margin:14px 0 0}
+  .pk .lp-lede{font-size:17px}
+  .pk .lp-go{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:56px;margin:16px 0 0;padding:14px 18px;border:0;border-radius:12px;background:var(--pk-cream);color:var(--pk-ink);font:600 17px/1.25 var(--f-ui);letter-spacing:0;text-transform:none}
+  .pk .lp-go:focus-visible{outline-color:var(--pk-cream)}
+  .pk+.lp-app{margin-top:20px}
+  .lp-four{background:#11282B;color:#FFF0D0;--np-ink:#FFF0D0;--np-ink-2:#FFF0D0;--np-paper:#11282B;margin-top:28px}
+  .lp-four>.lp-sect{border-top:0;padding:28px 20px 4px}
+  .lp-four>.lp-sect>h2{text-transform:none;font-size:26px}
+  .lp-four .np-j3-plate{display:none}
+  .lp-four .np-j3{margin:0;color:inherit}
+  .lp-four .np-j,.lp-four .np-j3>.np-j{padding:20px 0!important;border-bottom:1px solid rgba(255,240,208,.25)}
+  .lp-four .np-journey>:last-child{border-bottom:0}
+  .lp-four+.lp-sect{border-top:0;margin-top:14px}
+  @media (min-width:900px){
+    .pk-home>.lp-ticket>:is(.lp-tname,.pk-when){padding:0 28px}
+    .pk-home>.lp-head{padding-left:28px}
+    .pk-home .lp-tname{font-size:88px}
+    .pk-home .pk-when{font-size:20px}
+    .pk-home .pk-scene{aspect-ratio:auto;height:min(44vh,440px)}
+    .pk-home .pk-scene>picture>img{object-position:100% 0!important}
+    .pk-home .pk-band{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:20px 28px}
+    .pk-home .lp-go{width:auto;min-width:320px;margin:0}
+  }
   /* Memories before the first photo: prints pegged to the ribbons at sunrise, the same field as Home. */
   .day-n{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;box-sizing:border-box;border-radius:10px;background:var(--acc);color:var(--on-acc);font:700 12px/1 var(--f-ui);font-variant-numeric:tabular-nums}
   .day-n.clash{background:none;box-shadow:inset 0 0 0 1.5px var(--clash);color:var(--clash)}
@@ -1029,7 +1025,6 @@
   .mem-first button{background:#F5F3ED!important;color:#151C1D!important;text-shadow:none;box-shadow:none!important}
   /* The second choice is outlined, so one button is plainly the main one. */
   .mem-first button[data-mem-mark-sets]{background:rgba(8,14,22,.55)!important;color:#F5F3ED!important;border-color:rgba(245,243,237,.6)!important}
-  @media (min-width:900px){.lp-night .lp-top{padding:0}.lp-night .lp-top>.lp-hero{padding:16px 18px 28px}.lp-night .lp-top>.lp-ticket{margin:0;max-width:420px}.lp-night .lp-four .np-journey{display:block}}
   .lp-empty{color:var(--np-ink-2);padding:12px 0 4px}
   .lp-review{display:block;width:100%;margin-top:12px;min-height:44px;padding:10px 14px;text-align:left;border:1px solid var(--warn);border-radius:2px;background:none;color:var(--warn);font:600 14px/1.35 var(--f-ui);cursor:pointer}
   .lp-world{margin-top:12px;border:1px solid var(--np-line-2);border-radius:2px}

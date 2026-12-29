@@ -18,7 +18,7 @@
 
 export const PRINT_FONT_SAMPLES = [
   // selector, the face it must render with
-  ['.np-word > span:not(.np-roman), .np-strip-word', 'Chivo'], // the Roman numeral is set in a serif by design
+  ['.np-word:not(:has(.np-roman)), .np-strip-word:not(:has(.np-roman))', 'Chivo'], // the Roman numeral is set in a serif by design
   ['.np-claim > span, .np-claim', 'Chivo'],
   ['.np-jt > span', 'Chivo'],
   ['.np-mono', 'Geologica'],
@@ -26,7 +26,7 @@ export const PRINT_FONT_SAMPLES = [
   ['[data-duo-stages] .duo-name, [data-duo-plan] .duo-name, [data-np-saved] .duo-name', 'Geologica'],
   ['.np-link > *:first-child', 'Geologica'],
   ['.np-act > span', 'Geologica'],
-  ['.np-cut > b, .np-cut', 'Geologica'],
+  ['.np-cut .pk-row > b, .np-cut dt', 'Geologica'],
 ];
 export const HERO_FONT_SAMPLES = [
   ['[data-artist-hero-name]', 'Chivo'],

@@ -3045,6 +3045,94 @@ function festivalArtFor(id) {
   var rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
+var FESTIVAL_PRINTS = {
+  "lights-all-night": {
+    art: "fairpark",
+    wide: true,
+    sky: "red",
+    focus: "50%"
+  },
+  "edc-lv": {
+    art: "speedway",
+    sky: "pink",
+    focus: "62%"
+  },
+  "ultra-miami": {
+    art: "bay",
+    sky: "teal",
+    focus: "50%"
+  },
+  "coachella": {
+    art: "desert",
+    sky: "orange",
+    focus: "30%"
+  }
+};
+var PRINT_SKIES = ["red", "teal", "orange", "pink"];
+function festivalPrint(id) {
+  var series = String(id || "").replace(/-\d{4}$/, "");
+  var p = FESTIVAL_PRINTS[series];
+  if (p) return {
+    ...p,
+    src: `./festival-prints/${p.art}.webp`,
+    wideSrc: p.wide ? `./festival-prints/${p.art}-wide.webp` : null
+  };
+  var h = 0;
+  for (var ch of series) h = h * 31 + ch.charCodeAt(0) >>> 0;
+  return {
+    art: null,
+    sky: PRINT_SKIES[h % PRINT_SKIES.length],
+    src: null,
+    wideSrc: null
+  };
+}
+function printHour(cfg, nowMs = Date.now()) {
+  if (!cfg) return "";
+  var st = cfg.sunTimes && cfg.sunTimes[1] || {};
+  var min = (t, d) => {
+    var m = /^(\d{1,2}):(\d{2})$/.exec(t || "");
+    return m ? +m[1] * 60 + +m[2] : d;
+  };
+  var rise = min(st.rise, 390),
+    set = min(st.set, 1170);
+  var local = new Date(nowMs + (cfg.utcOffsetHours || 0) * 3600000);
+  var m = local.getUTCHours() * 60 + local.getUTCMinutes();
+  if (m >= rise - 50 && m < rise + 90) return "sunrise";
+  return m >= set + 30 || m < rise ? "night" : "";
+}
+function PrintScene({
+  id,
+  eager = false,
+  wide = false
+}) {
+  var print = festivalPrint(id);
+  var rec = festivalArtFor(id);
+  var photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? `./${rec.card}` : null;
+  var [failed, setFailed] = React.useState(0);
+  React.useEffect(() => setFailed(0), [id]);
+  var crowd = "./festival-prints/crowd.webp";
+  var src = [print.src, photo, crowd].filter(Boolean)[failed];
+  if (!src) return null;
+  var isPrint = src === print.src;
+  var img = React.createElement("img", {
+    src: src,
+    alt: "",
+    decoding: "async",
+    loading: eager ? "eager" : "lazy",
+    onError: () => setFailed(n => n + 1),
+    style: isPrint && print.focus ? {
+      objectPosition: `${print.focus} 0`
+    } : undefined
+  });
+  return React.createElement("figure", {
+    className: `pk-scene${isPrint ? "" : src === crowd ? " pk-crowd" : " pk-photo"}`,
+    "data-print-scene": isPrint ? print.art : src === crowd ? "crowd" : "photo",
+    "aria-hidden": "true"
+  }, isPrint && wide && print.wideSrc ? React.createElement("picture", null, React.createElement("source", {
+    media: "(min-width:900px)",
+    srcSet: print.wideSrc
+  }), img) : img);
+}
 var ME_ROW_ICONS = {
   star: React.createElement("path", {
     d: "M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"
