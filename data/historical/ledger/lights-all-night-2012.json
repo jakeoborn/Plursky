@@ -1,26 +1,56 @@
 {
   "id": "lights-all-night-2012",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
+    "kind": "schedule_graphic",
     "site": "electronicmidwest.com",
-    "url": "https://electronicmidwest.com/news/dallas-nye-festival-lights-night-announces-2012-phase-lineup/",
-    "title": "Dallas NYE Festival, Lights All Night, announces 2012 phase one lineup",
+    "url": "https://electronicmidwest.com/news/lights-night-schedule-upsets-attendees-set-times-leaked/",
+    "title": "Lights All Night schedule upsets some attendees, set times leaked",
     "publisher": "Electronic Midwest",
-    "published": "2012-09-19",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "8b8a9eac1232bcf2d0d7d4f1eac3c7d08ff4365eccdc197fddf8eb43901f3bf1",
-    "bytes": 1639
+    "published": "2012-12-24",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "20b6a8baf33f1297aa3f3785fe8e01a6604f6b1c04817b28d162713ad2889acd",
+    "bytes": 2994,
+    "images": [
+      {
+        "url": "https://www.electronicmidwest.com/wp-content/uploads/2012/12/8LvHQ.jpg",
+        "width": 768,
+        "height": 960
+      },
+      {
+        "url": "https://www.electronicmidwest.com/wp-content/uploads/2012/12/deKkf.jpg",
+        "width": 772,
+        "height": 960
+      },
+      {
+        "url": "https://www.electronicmidwest.com/wp-content/uploads/2012/12/HHh14.jpg",
+        "width": 767,
+        "height": 960
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:21:35Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:32:53Z",
+        "zoom": 2.6
+      }
+    ],
+    "read2Sha256": "41a517bbdfce0d547b3a03c7687f75fc4fcf1a6861381def3db154af4ab0d2ec",
+    "heldOut": "Slots with no act named yet are not listed."
   },
   "printed": {
     "days": {
-      "1": "Saturday, Dec. 29",
-      "2": "Sun., Dec. 30",
-      "3": "New Year’s Eve, Dec. 31"
-    }
+      "1": "Saturday",
+      "2": "Sunday",
+      "3": "Monday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -31,15 +61,16 @@
     "evidence": "http://electricghostpunk.blogspot.com/2013/01/new-years-eve-coverage-lights-all-night.html",
     "published": "2013-01-29"
   },
-  "note": "Phase-one lineup by day and stage announced 19 September 2012; later additions (Baauer, Herobust, Tritonal, Krewella and others) are not in it. Names kept as printed, including the typos 'Clavin Harris' and 'Minnensota'. Ticket paragraph trimmed from the saved text.",
   "verified": {
-    "billings": 45,
-    "inSourceText": true
+    "billings": 79,
+    "inSourceText": true,
+    "sets": 79
   },
   "stageOrder": [
     "Main Stage",
-    "The Hanger",
-    "The Club @ LAN"
+    "Hanger Stage",
+    "Club @ LAN",
+    "Fountain Stage"
   ],
   "dropped": []
 }

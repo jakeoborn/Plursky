@@ -1,24 +1,43 @@
 {
   "id": "decadence-colorado-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "jambase.com",
-    "url": "https://www.jambase.com/festival/decadence-nye-2015",
-    "title": "Decadence NYE 2015",
-    "publisher": "JamBase",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "thissongslaps.com",
+    "url": "https://www.thissongslaps.com/2015/12/6-acts-wont-want-miss-decadence-set-times/",
+    "title": "6 Acts You Wont Want To Miss At Decadence + Set Times",
+    "publisher": "This Song Slaps",
+    "published": "2015-12-29",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "3eb98efff350aeb70b3f25425ff657e2604d210460f8596b5b1636e9ee9a9ca6",
-    "bytes": 549
+    "sha256": "f859981ee630f4dac394d344c33966a9da01e3eed5b86f71fee60f21238a3edd",
+    "bytes": 915,
+    "image": {
+      "url": "https://www.thissongslaps.com/wp-content/uploads/2015/12/set-times-deca.jpg",
+      "width": 960,
+      "height": 960
+    },
+    "reads": [
+      {
+        "at": "2026-12-29T21:21:35Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:32:53Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "12a365e1235397ffb9079a986a1058e6e4d40f5f204f9677a722a3b1b0a54924",
+    "heldOut": "The silent disco garden, where two acts played at a time, and one unnamed Thursday slot are not listed."
   },
   "printed": {
     "days": {
-      "1": "Dec 30, 2015",
-      "2": "Dec 31, 2015"
-    }
+      "1": "Wednesday",
+      "2": "Thursday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -29,11 +48,14 @@
     "evidence": "https://web.archive.org/web/20151229213414/http://decadencenye.com/co/artist-set-times/",
     "published": "2015-12-29"
   },
-  "note": "JamBase festival listing page (no publication date) with the headline lineup by day; local support acts are not listed.",
   "verified": {
-    "billings": 23,
-    "inSourceText": true
+    "billings": 25,
+    "inSourceText": true,
+    "sets": 25
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "City Hall",
+    "Spaceport"
+  ],
   "dropped": []
 }

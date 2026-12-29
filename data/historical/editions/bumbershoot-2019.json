@@ -5,8 +5,7 @@
  "year": 2019,
  "timezone": "America/Los_Angeles",
  "rolloverHour": 6,
- "completeness": "lineup_only",
- "undated": true,
+ "completeness": "complete_schedule",
  "days": [
   {
    "day": 1,
@@ -24,43 +23,44 @@
    "label": "Sunday"
   }
  ],
- "stages": [],
+ "stages": [
+  {
+   "id": "bumbershoot-2019:main-stage",
+   "name": "Main Stage"
+  },
+  {
+   "id": "bumbershoot-2019:fisher-green-stage",
+   "name": "Fisher Green Stage"
+  },
+  {
+   "id": "bumbershoot-2019:mural-amphitheatre",
+   "name": "Mural Amphitheatre"
+  },
+  {
+   "id": "bumbershoot-2019:mopop-stage",
+   "name": "MoPOP Stage"
+  },
+  {
+   "id": "bumbershoot-2019:no-set-time-found",
+   "name": "No set time found"
+  }
+ ],
  "artists": [
   {
-   "id": "bumbershoot-2019:tyler",
-   "name": "Tyler",
-   "key": "tyler",
+   "id": "bumbershoot-2019:morgxn",
+   "name": "Morgxn",
+   "key": "morgxn",
    "performers": [
-    "tyler"
-   ],
-   "appearances": []
+    "morgxn"
+   ]
   },
   {
-   "id": "bumbershoot-2019:the-creator",
-   "name": "The Creator",
-   "key": "the-creator",
+   "id": "bumbershoot-2019:sob-x-rbe",
+   "name": "SOB x RBE",
+   "key": "sob-x-rbe",
    "performers": [
-    "the-creator"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:hippie-sabotage",
-   "name": "Hippie Sabotage",
-   "key": "hippie-sabotage",
-   "performers": [
-    "hippie-sabotage"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:alina-baraz",
-   "name": "Alina Baraz",
-   "key": "alina-baraz",
-   "performers": [
-    "alina-baraz"
-   ],
-   "appearances": []
+    "sob-x-rbe"
+   ]
   },
   {
    "id": "bumbershoot-2019:snow-tha-product",
@@ -68,98 +68,15 @@
    "key": "snow-tha-product",
    "performers": [
     "snow-tha-product"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:sob-xx-rbe",
-   "name": "SOB xX RBE",
-   "key": "sob-xx-rbe",
+   "id": "bumbershoot-2019:tyler-the-creator",
+   "name": "Tyler, The Creator",
+   "key": "tyler-the-creator",
    "performers": [
-    "sob-xx-rbe"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:bryce-vine",
-   "name": "Bryce Vine",
-   "key": "bryce-vine",
-   "performers": [
-    "bryce-vine"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:sol",
-   "name": "SOL",
-   "key": "sol",
-   "performers": [
-    "sol"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:flora-cash",
-   "name": "Flora Cash",
-   "key": "flora-cash",
-   "performers": [
-    "flora-cash"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:madison-beer",
-   "name": "Madison Beer",
-   "key": "madison-beer",
-   "performers": [
-    "madison-beer"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:the-dip",
-   "name": "The Dip",
-   "key": "the-dip",
-   "performers": [
-    "the-dip"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:shaed",
-   "name": "Shaed",
-   "key": "shaed",
-   "performers": [
-    "shaed"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:morgxn",
-   "name": "Morgxn",
-   "key": "morgxn",
-   "performers": [
-    "morgxn"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:y-la-bamba",
-   "name": "Y La Bamba",
-   "key": "y-la-bamba",
-   "performers": [
-    "y-la-bamba"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:evan-konrad",
-   "name": "Evan Konrad",
-   "key": "evan-konrad",
-   "performers": [
-    "evan-konrad"
-   ],
-   "appearances": []
+    "tyler-the-creator"
+   ]
   },
   {
    "id": "bumbershoot-2019:jagwar-twin",
@@ -167,35 +84,79 @@
    "key": "jagwar-twin",
    "performers": [
     "jagwar-twin"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:school-of-rock-seattle",
-   "name": "School of Rock Seattle",
-   "key": "school-of-rock-seattle",
+   "id": "bumbershoot-2019:bryce-vine",
+   "name": "Bryce Vine",
+   "key": "bryce-vine",
    "performers": [
-    "school-of-rock-seattle"
-   ],
-   "appearances": []
+    "bryce-vine"
+   ]
   },
   {
-   "id": "bumbershoot-2019:tourist-company",
-   "name": "Tourist Company",
-   "key": "tourist-company",
+   "id": "bumbershoot-2019:sol",
+   "name": "SOL",
+   "key": "sol",
    "performers": [
-    "tourist-company"
-   ],
-   "appearances": []
+    "sol"
+   ]
   },
   {
-   "id": "bumbershoot-2019:art-d-ecco",
-   "name": "Art D’Ecco",
-   "key": "art-d-ecco",
+   "id": "bumbershoot-2019:school-of-rock",
+   "name": "School of Rock",
+   "key": "school-of-rock",
    "performers": [
-    "art-d-ecco"
-   ],
-   "appearances": []
+    "school-of-rock"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:evan-konrad",
+   "name": "Evan Konrad",
+   "key": "evan-konrad",
+   "performers": [
+    "evan-konrad"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:flora-cash",
+   "name": "Flora Cash",
+   "key": "flora-cash",
+   "performers": [
+    "flora-cash"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:shaed",
+   "name": "Shaed",
+   "key": "shaed",
+   "performers": [
+    "shaed"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:y-la-bamba",
+   "name": "Y La Bamba",
+   "key": "y-la-bamba",
+   "performers": [
+    "y-la-bamba"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:the-dip",
+   "name": "The Dip",
+   "key": "the-dip",
+   "performers": [
+    "the-dip"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:nestra",
+   "name": "Nësträ",
+   "key": "nestra",
+   "performers": [
+    "nestra"
+   ]
   },
   {
    "id": "bumbershoot-2019:laza",
@@ -203,116 +164,23 @@
    "key": "laza",
    "performers": [
     "laza"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:the-lumineers",
-   "name": "The Lumineers",
-   "key": "the-lumineers",
+   "id": "bumbershoot-2019:tourist-company",
+   "name": "Tourist Company",
+   "key": "tourist-company",
    "performers": [
-    "the-lumineers"
-   ],
-   "appearances": []
+    "tourist-company"
+   ]
   },
   {
-   "id": "bumbershoot-2019:h-e-r",
-   "name": "H.E.R.",
-   "key": "h-e-r",
+   "id": "bumbershoot-2019:art-d-ecco",
+   "name": "Art D’Ecco",
+   "key": "art-d-ecco",
    "performers": [
-    "h-e-r"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:jai-wolf",
-   "name": "Jai Wolf",
-   "key": "jai-wolf",
-   "performers": [
-    "jai-wolf"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:lp",
-   "name": "LP",
-   "key": "lp",
-   "performers": [
-    "lp"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:carly-rae-jepsen",
-   "name": "Carly Rae Jepsen",
-   "key": "carly-rae-jepsen",
-   "performers": [
-    "carly-rae-jepsen"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:summer-walker",
-   "name": "Summer Walker",
-   "key": "summer-walker",
-   "performers": [
-    "summer-walker"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:rival-sons",
-   "name": "Rival Sons",
-   "key": "rival-sons",
-   "performers": [
-    "rival-sons"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:a-r-i-z-o-n-a",
-   "name": "A R I Z O N A",
-   "key": "a-r-i-z-o-n-a",
-   "performers": [
-    "a-r-i-z-o-n-a"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:alec-benjamin",
-   "name": "Alec Benjamin",
-   "key": "alec-benjamin",
-   "performers": [
-    "alec-benjamin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:coin",
-   "name": "Coin",
-   "key": "coin",
-   "performers": [
-    "coin"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:matt-maeson",
-   "name": "Matt Maeson",
-   "key": "matt-maeson",
-   "performers": [
-    "matt-maeson"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:two-feet",
-   "name": "Two Feet",
-   "key": "two-feet",
-   "performers": [
-    "two-feet"
-   ],
-   "appearances": []
+    "art-d-ecco"
+   ]
   },
   {
    "id": "bumbershoot-2019:donna-missal",
@@ -320,35 +188,39 @@
    "key": "donna-missal",
    "performers": [
     "donna-missal"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:half-alive",
-   "name": "half*alive",
-   "key": "half-alive",
+   "id": "bumbershoot-2019:summer-walker",
+   "name": "Summer Walker",
+   "key": "summer-walker",
    "performers": [
-    "half-alive"
-   ],
-   "appearances": []
+    "summer-walker"
+   ]
   },
   {
-   "id": "bumbershoot-2019:alex-lahey",
-   "name": "Alex Lahey",
-   "key": "alex-lahey",
+   "id": "bumbershoot-2019:carly-rae-jepsen",
+   "name": "Carly Rae Jepsen",
+   "key": "carly-rae-jepsen",
    "performers": [
-    "alex-lahey"
-   ],
-   "appearances": []
+    "carly-rae-jepsen"
+   ]
   },
   {
-   "id": "bumbershoot-2019:jasiah",
-   "name": "Jasiah",
-   "key": "jasiah",
+   "id": "bumbershoot-2019:h-e-r",
+   "name": "H.E.R.",
+   "key": "h-e-r",
    "performers": [
-    "jasiah"
-   ],
-   "appearances": []
+    "h-e-r"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:the-lumineers",
+   "name": "The Lumineers",
+   "key": "the-lumineers",
+   "performers": [
+    "the-lumineers"
+   ]
   },
   {
    "id": "bumbershoot-2019:the-blue-stones",
@@ -356,17 +228,95 @@
    "key": "the-blue-stones",
    "performers": [
     "the-blue-stones"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:snotty-nose-rez-kids",
-   "name": "Snotty Nose Rez Kids",
-   "key": "snotty-nose-rez-kids",
+   "id": "bumbershoot-2019:half-alive",
+   "name": "half*alive",
+   "key": "half-alive",
    "performers": [
-    "snotty-nose-rez-kids"
-   ],
-   "appearances": []
+    "half-alive"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:a-r-i-z-o-n-a",
+   "name": "A R I Z O N A",
+   "key": "a-r-i-z-o-n-a",
+   "performers": [
+    "a-r-i-z-o-n-a"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:lp",
+   "name": "LP",
+   "key": "lp",
+   "performers": [
+    "lp"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:rival-sons",
+   "name": "Rival Sons",
+   "key": "rival-sons",
+   "performers": [
+    "rival-sons"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:jai-wolf",
+   "name": "Jai Wolf",
+   "key": "jai-wolf",
+   "performers": [
+    "jai-wolf"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:jasiah",
+   "name": "Jasiah",
+   "key": "jasiah",
+   "performers": [
+    "jasiah"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:alex-lahey",
+   "name": "Alex Lahey",
+   "key": "alex-lahey",
+   "performers": [
+    "alex-lahey"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:matt-maeson",
+   "name": "Matt Maeson",
+   "key": "matt-maeson",
+   "performers": [
+    "matt-maeson"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:two-feet",
+   "name": "Two Feet",
+   "key": "two-feet",
+   "performers": [
+    "two-feet"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:alec-benjamin",
+   "name": "Alec Benjamin",
+   "key": "alec-benjamin",
+   "performers": [
+    "alec-benjamin"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:coin",
+   "name": "Coin",
+   "key": "coin",
+   "performers": [
+    "coin"
+   ]
   },
   {
    "id": "bumbershoot-2019:alex-cade",
@@ -374,17 +324,7 @@
    "key": "alex-cade",
    "performers": [
     "alex-cade"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:i-u",
-   "name": "I///U",
-   "key": "i-u",
-   "performers": [
-    "i-u"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "bumbershoot-2019:baja-boy",
@@ -392,107 +332,23 @@
    "key": "baja-boy",
    "performers": [
     "baja-boy"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:rezz",
-   "name": "REZZ",
-   "key": "rezz",
+   "id": "bumbershoot-2019:i-u",
+   "name": "I///U",
+   "key": "i-u",
    "performers": [
-    "rezz"
-   ],
-   "appearances": []
+    "i-u"
+   ]
   },
   {
-   "id": "bumbershoot-2019:louis-the-child",
-   "name": "Louis The Child",
-   "key": "louis-the-child",
+   "id": "bumbershoot-2019:snotty-nose-rez-kids",
+   "name": "Snotty Nose Rez Kids",
+   "key": "snotty-nose-rez-kids",
    "performers": [
-    "louis-the-child"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:taking-back-sunday",
-   "name": "Taking Back Sunday",
-   "key": "taking-back-sunday",
-   "performers": [
-    "taking-back-sunday"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:clairo",
-   "name": "Clairo",
-   "key": "clairo",
-   "performers": [
-    "clairo"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:bob-moses",
-   "name": "Bob Moses",
-   "key": "bob-moses",
-   "performers": [
-    "bob-moses"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:reignwolf",
-   "name": "Reignwolf",
-   "key": "reignwolf",
-   "performers": [
-    "reignwolf"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:gallant",
-   "name": "Gallant",
-   "key": "gallant",
-   "performers": [
-    "gallant"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:bea-miller",
-   "name": "Bea Miller",
-   "key": "bea-miller",
-   "performers": [
-    "bea-miller"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:the-midnight",
-   "name": "The Midnight",
-   "key": "the-midnight",
-   "performers": [
-    "the-midnight"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:kiana-lede",
-   "name": "Kiana Ledé",
-   "key": "kiana-lede",
-   "performers": [
-    "kiana-lede"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:pink-sweat",
-   "name": "Pink Sweat$",
-   "key": "pink-sweat",
-   "performers": [
-    "pink-sweat"
-   ],
-   "appearances": []
+    "snotty-nose-rez-kids"
+   ]
   },
   {
    "id": "bumbershoot-2019:the-aces",
@@ -500,44 +356,39 @@
    "key": "the-aces",
    "performers": [
     "the-aces"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:nothing-nowhere",
-   "name": "nothing,nowhere.",
-   "key": "nothing-nowhere",
+   "id": "bumbershoot-2019:kiana-lede",
+   "name": "Kiana Ledé",
+   "key": "kiana-lede",
    "performers": [
-    "nothing-nowhere"
-   ],
-   "appearances": []
+    "kiana-lede"
+   ]
   },
   {
-   "id": "bumbershoot-2019:manatee-commune",
-   "name": "Manatee Commune",
-   "key": "manatee-commune",
+   "id": "bumbershoot-2019:clairo",
+   "name": "Clairo",
+   "key": "clairo",
    "performers": [
-    "manatee-commune"
-   ],
-   "appearances": []
+    "clairo"
+   ]
   },
   {
-   "id": "bumbershoot-2019:kolars",
-   "name": "Kolars",
-   "key": "kolars",
+   "id": "bumbershoot-2019:louis-the-child",
+   "name": "Louis The Child",
+   "key": "louis-the-child",
    "performers": [
-    "kolars"
-   ],
-   "appearances": []
+    "louis-the-child"
+   ]
   },
   {
-   "id": "bumbershoot-2019:ryland-james",
-   "name": "Ryland James",
-   "key": "ryland-james",
+   "id": "bumbershoot-2019:rezz",
+   "name": "REZZ",
+   "key": "rezz",
    "performers": [
-    "ryland-james"
-   ],
-   "appearances": []
+    "rezz"
+   ]
   },
   {
    "id": "bumbershoot-2019:dj-scheme",
@@ -545,17 +396,95 @@
    "key": "dj-scheme",
    "performers": [
     "dj-scheme"
-   ],
-   "appearances": []
+   ]
   },
   {
-   "id": "bumbershoot-2019:emily-rowed",
-   "name": "Emily Rowed",
-   "key": "emily-rowed",
+   "id": "bumbershoot-2019:pink-sweat",
+   "name": "Pink Sweat$",
+   "key": "pink-sweat",
    "performers": [
-    "emily-rowed"
-   ],
-   "appearances": []
+    "pink-sweat"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:gallant",
+   "name": "Gallant",
+   "key": "gallant",
+   "performers": [
+    "gallant"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:bob-moses",
+   "name": "Bob Moses",
+   "key": "bob-moses",
+   "performers": [
+    "bob-moses"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:reignwolf",
+   "name": "Reignwolf",
+   "key": "reignwolf",
+   "performers": [
+    "reignwolf"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:taking-back-sunday",
+   "name": "Taking Back Sunday",
+   "key": "taking-back-sunday",
+   "performers": [
+    "taking-back-sunday"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:kolars",
+   "name": "Kolars",
+   "key": "kolars",
+   "performers": [
+    "kolars"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:ryland-james",
+   "name": "Ryland James",
+   "key": "ryland-james",
+   "performers": [
+    "ryland-james"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:nothing-nowhere",
+   "name": "nothing,nowhere.",
+   "key": "nothing-nowhere",
+   "performers": [
+    "nothing-nowhere"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:manatee-commune",
+   "name": "Manatee Commune",
+   "key": "manatee-commune",
+   "performers": [
+    "manatee-commune"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:bea-miller",
+   "name": "Bea Miller",
+   "key": "bea-miller",
+   "performers": [
+    "bea-miller"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:the-midnight",
+   "name": "The Midnight",
+   "key": "the-midnight",
+   "performers": [
+    "the-midnight"
+   ]
   },
   {
    "id": "bumbershoot-2019:fuzz-mutt",
@@ -563,17 +492,7 @@
    "key": "fuzz-mutt",
    "performers": [
     "fuzz-mutt"
-   ],
-   "appearances": []
-  },
-  {
-   "id": "bumbershoot-2019:tracksuit-wedding",
-   "name": "Tracksuit Wedding",
-   "key": "tracksuit-wedding",
-   "performers": [
-    "tracksuit-wedding"
-   ],
-   "appearances": []
+   ]
   },
   {
    "id": "bumbershoot-2019:l-a-edwards",
@@ -581,34 +500,601 @@
    "key": "l-a-edwards",
    "performers": [
     "l-a-edwards"
-   ],
-   "appearances": []
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:tracksuit-wedding",
+   "name": "Tracksuit Wedding",
+   "key": "tracksuit-wedding",
+   "performers": [
+    "tracksuit-wedding"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:emily-rowed",
+   "name": "Emily Rowed",
+   "key": "emily-rowed",
+   "performers": [
+    "emily-rowed"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:hippie-sabotage",
+   "name": "Hippie Sabotage",
+   "key": "hippie-sabotage",
+   "performers": [
+    "hippie-sabotage"
+   ]
+  },
+  {
+   "id": "bumbershoot-2019:madison-beer",
+   "name": "Madison Beer",
+   "key": "madison-beer",
+   "performers": [
+    "madison-beer"
+   ]
   }
  ],
- "sets": [],
+ "sets": [
+  {
+   "id": "bumbershoot-2019:d1:main-stage:1600:morgxn",
+   "artistId": "bumbershoot-2019:morgxn",
+   "day": 1,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "16:00",
+   "end": "16:35"
+  },
+  {
+   "id": "bumbershoot-2019:d1:main-stage:1655:sob-x-rbe",
+   "artistId": "bumbershoot-2019:sob-x-rbe",
+   "day": 1,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "16:55",
+   "end": "17:35"
+  },
+  {
+   "id": "bumbershoot-2019:d1:main-stage:1805:snow-tha-product",
+   "artistId": "bumbershoot-2019:snow-tha-product",
+   "day": 1,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "18:05",
+   "end": "19:05"
+  },
+  {
+   "id": "bumbershoot-2019:d1:main-stage:2135:tyler-the-creator",
+   "artistId": "bumbershoot-2019:tyler-the-creator",
+   "day": 1,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "21:35",
+   "end": "22:50"
+  },
+  {
+   "id": "bumbershoot-2019:d1:fisher-green-stage:1540:jagwar-twin",
+   "artistId": "bumbershoot-2019:jagwar-twin",
+   "day": 1,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "15:40",
+   "end": "16:20"
+  },
+  {
+   "id": "bumbershoot-2019:d1:fisher-green-stage:1750:bryce-vine",
+   "artistId": "bumbershoot-2019:bryce-vine",
+   "day": 1,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "17:50",
+   "end": "18:30"
+  },
+  {
+   "id": "bumbershoot-2019:d1:fisher-green-stage:1855:sol",
+   "artistId": "bumbershoot-2019:sol",
+   "day": 1,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "18:55",
+   "end": "19:45"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mural-amphitheatre:1510:school-of-rock",
+   "artistId": "bumbershoot-2019:school-of-rock",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "15:10",
+   "end": "15:40"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mural-amphitheatre:1605:evan-konrad",
+   "artistId": "bumbershoot-2019:evan-konrad",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "16:05",
+   "end": "16:35"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mural-amphitheatre:1705:flora-cash",
+   "artistId": "bumbershoot-2019:flora-cash",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "17:05",
+   "end": "17:50"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mural-amphitheatre:1820:shaed",
+   "artistId": "bumbershoot-2019:shaed",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "18:20",
+   "end": "19:05"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mural-amphitheatre:1935:y-la-bamba",
+   "artistId": "bumbershoot-2019:y-la-bamba",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "19:35",
+   "end": "20:20"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mural-amphitheatre:2050:the-dip",
+   "artistId": "bumbershoot-2019:the-dip",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mopop-stage:1515:nestra",
+   "artistId": "bumbershoot-2019:nestra",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mopop-stage:1600:laza",
+   "artistId": "bumbershoot-2019:laza",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mopop-stage:1700:tourist-company",
+   "artistId": "bumbershoot-2019:tourist-company",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "bumbershoot-2019:d1:mopop-stage:1800:art-d-ecco",
+   "artistId": "bumbershoot-2019:art-d-ecco",
+   "day": 1,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "bumbershoot-2019:d2:main-stage:1515:donna-missal",
+   "artistId": "bumbershoot-2019:donna-missal",
+   "day": 2,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2019:d2:main-stage:1630:summer-walker",
+   "artistId": "bumbershoot-2019:summer-walker",
+   "day": 2,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "16:30",
+   "end": "17:10"
+  },
+  {
+   "id": "bumbershoot-2019:d2:main-stage:1745:carly-rae-jepsen",
+   "artistId": "bumbershoot-2019:carly-rae-jepsen",
+   "day": 2,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "17:45",
+   "end": "18:40"
+  },
+  {
+   "id": "bumbershoot-2019:d2:main-stage:1920:h-e-r",
+   "artistId": "bumbershoot-2019:h-e-r",
+   "day": 2,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "19:20",
+   "end": "20:20"
+  },
+  {
+   "id": "bumbershoot-2019:d2:main-stage:2120:the-lumineers",
+   "artistId": "bumbershoot-2019:the-lumineers",
+   "day": 2,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "21:20",
+   "end": "22:50"
+  },
+  {
+   "id": "bumbershoot-2019:d2:fisher-green-stage:1510:the-blue-stones",
+   "artistId": "bumbershoot-2019:the-blue-stones",
+   "day": 2,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "15:10",
+   "end": "15:50"
+  },
+  {
+   "id": "bumbershoot-2019:d2:fisher-green-stage:1620:half-alive",
+   "artistId": "bumbershoot-2019:half-alive",
+   "day": 2,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "16:20",
+   "end": "17:00"
+  },
+  {
+   "id": "bumbershoot-2019:d2:fisher-green-stage:1730:a-r-i-z-o-n-a",
+   "artistId": "bumbershoot-2019:a-r-i-z-o-n-a",
+   "day": 2,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "17:30",
+   "end": "18:10"
+  },
+  {
+   "id": "bumbershoot-2019:d2:fisher-green-stage:1840:lp",
+   "artistId": "bumbershoot-2019:lp",
+   "day": 2,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "18:40",
+   "end": "19:30"
+  },
+  {
+   "id": "bumbershoot-2019:d2:fisher-green-stage:2000:rival-sons",
+   "artistId": "bumbershoot-2019:rival-sons",
+   "day": 2,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "20:00",
+   "end": "21:00"
+  },
+  {
+   "id": "bumbershoot-2019:d2:fisher-green-stage:2145:jai-wolf",
+   "artistId": "bumbershoot-2019:jai-wolf",
+   "day": 2,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "21:45",
+   "end": "23:00"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mural-amphitheatre:1515:jasiah",
+   "artistId": "bumbershoot-2019:jasiah",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mural-amphitheatre:1610:alex-lahey",
+   "artistId": "bumbershoot-2019:alex-lahey",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "16:10",
+   "end": "16:40"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mural-amphitheatre:1705:matt-maeson",
+   "artistId": "bumbershoot-2019:matt-maeson",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "17:05",
+   "end": "17:50"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mural-amphitheatre:1820:two-feet",
+   "artistId": "bumbershoot-2019:two-feet",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "18:20",
+   "end": "19:05"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mural-amphitheatre:1935:alec-benjamin",
+   "artistId": "bumbershoot-2019:alec-benjamin",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "19:35",
+   "end": "20:20"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mural-amphitheatre:2050:coin",
+   "artistId": "bumbershoot-2019:coin",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mopop-stage:1515:alex-cade",
+   "artistId": "bumbershoot-2019:alex-cade",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mopop-stage:1600:baja-boy",
+   "artistId": "bumbershoot-2019:baja-boy",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mopop-stage:1700:i-u",
+   "artistId": "bumbershoot-2019:i-u",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "bumbershoot-2019:d2:mopop-stage:1800:snotty-nose-rez-kids",
+   "artistId": "bumbershoot-2019:snotty-nose-rez-kids",
+   "day": 2,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "bumbershoot-2019:d3:main-stage:1515:the-aces",
+   "artistId": "bumbershoot-2019:the-aces",
+   "day": 3,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "15:15",
+   "end": "16:00"
+  },
+  {
+   "id": "bumbershoot-2019:d3:main-stage:1630:kiana-lede",
+   "artistId": "bumbershoot-2019:kiana-lede",
+   "day": 3,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "16:30",
+   "end": "17:15"
+  },
+  {
+   "id": "bumbershoot-2019:d3:main-stage:1745:clairo",
+   "artistId": "bumbershoot-2019:clairo",
+   "day": 3,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "17:45",
+   "end": "18:45"
+  },
+  {
+   "id": "bumbershoot-2019:d3:main-stage:1935:louis-the-child",
+   "artistId": "bumbershoot-2019:louis-the-child",
+   "day": 3,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "19:35",
+   "end": "20:35"
+  },
+  {
+   "id": "bumbershoot-2019:d3:main-stage:2135:rezz",
+   "artistId": "bumbershoot-2019:rezz",
+   "day": 3,
+   "stageId": "bumbershoot-2019:main-stage",
+   "start": "21:35",
+   "end": "22:50"
+  },
+  {
+   "id": "bumbershoot-2019:d3:fisher-green-stage:1520:dj-scheme",
+   "artistId": "bumbershoot-2019:dj-scheme",
+   "day": 3,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "15:20",
+   "end": "15:50"
+  },
+  {
+   "id": "bumbershoot-2019:d3:fisher-green-stage:1605:pink-sweat",
+   "artistId": "bumbershoot-2019:pink-sweat",
+   "day": 3,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "16:05",
+   "end": "16:45"
+  },
+  {
+   "id": "bumbershoot-2019:d3:fisher-green-stage:1700:gallant",
+   "artistId": "bumbershoot-2019:gallant",
+   "day": 3,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "17:00",
+   "end": "17:40"
+  },
+  {
+   "id": "bumbershoot-2019:d3:fisher-green-stage:1810:bob-moses",
+   "artistId": "bumbershoot-2019:bob-moses",
+   "day": 3,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "18:10",
+   "end": "18:55"
+  },
+  {
+   "id": "bumbershoot-2019:d3:fisher-green-stage:1925:reignwolf",
+   "artistId": "bumbershoot-2019:reignwolf",
+   "day": 3,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "19:25",
+   "end": "20:15"
+  },
+  {
+   "id": "bumbershoot-2019:d3:fisher-green-stage:2045:taking-back-sunday",
+   "artistId": "bumbershoot-2019:taking-back-sunday",
+   "day": 3,
+   "stageId": "bumbershoot-2019:fisher-green-stage",
+   "start": "20:45",
+   "end": "22:00"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mural-amphitheatre:1505:kolars",
+   "artistId": "bumbershoot-2019:kolars",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "15:05",
+   "end": "15:35"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mural-amphitheatre:1605:ryland-james",
+   "artistId": "bumbershoot-2019:ryland-james",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "16:05",
+   "end": "16:35"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mural-amphitheatre:1705:nothing-nowhere",
+   "artistId": "bumbershoot-2019:nothing-nowhere",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "17:05",
+   "end": "17:50"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mural-amphitheatre:1820:manatee-commune",
+   "artistId": "bumbershoot-2019:manatee-commune",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "18:20",
+   "end": "19:05"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mural-amphitheatre:1935:bea-miller",
+   "artistId": "bumbershoot-2019:bea-miller",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "19:35",
+   "end": "20:20"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mural-amphitheatre:2050:the-midnight",
+   "artistId": "bumbershoot-2019:the-midnight",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mural-amphitheatre",
+   "start": "20:50",
+   "end": "21:50"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mopop-stage:1515:fuzz-mutt",
+   "artistId": "bumbershoot-2019:fuzz-mutt",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "15:15",
+   "end": "15:45"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mopop-stage:1600:l-a-edwards",
+   "artistId": "bumbershoot-2019:l-a-edwards",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "16:00",
+   "end": "16:45"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mopop-stage:1700:tracksuit-wedding",
+   "artistId": "bumbershoot-2019:tracksuit-wedding",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "17:00",
+   "end": "17:45"
+  },
+  {
+   "id": "bumbershoot-2019:d3:mopop-stage:1800:emily-rowed",
+   "artistId": "bumbershoot-2019:emily-rowed",
+   "day": 3,
+   "stageId": "bumbershoot-2019:mopop-stage",
+   "start": "18:00",
+   "end": "19:00"
+  },
+  {
+   "id": "bumbershoot-2019:d1:no-set-time-found:billed:hippie-sabotage",
+   "artistId": "bumbershoot-2019:hippie-sabotage",
+   "day": 1,
+   "stageId": "bumbershoot-2019:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  },
+  {
+   "id": "bumbershoot-2019:d1:no-set-time-found:billed:madison-beer",
+   "artistId": "bumbershoot-2019:madison-beer",
+   "day": 1,
+   "stageId": "bumbershoot-2019:no-set-time-found",
+   "start": null,
+   "end": null,
+   "billedOnly": true
+  }
+ ],
  "provenance": {
-  "extractionMethod": "unofficial_lineup",
+  "extractionMethod": "unofficial_schedule",
   "unofficial": true,
   "source": {
-   "kind": "press",
-   "site": "ultra5280.com",
-   "url": "https://www.ultra5280.com/music/2019/6/22/bumbershoot-day-lineups-announced",
-   "title": "Bumbershoot Day Lineups Announced",
-   "publisher": "Ultra5280",
-   "published": "2019-06-22",
-   "fetchedAt": "2026-12-02",
-   "fetchedVia": "exa",
+   "kind": "schedule_graphic",
+   "site": "brooklynvegan.com",
+   "url": "https://www.brooklynvegan.com/bumbershoot-2019-announces-set-times/",
+   "title": "Bumbershoot 2019 announces set times",
+   "publisher": "BrooklynVegan",
+   "published": "2019-08-09",
+   "fetchedAt": "2026-12-29",
+   "fetchedVia": "browser",
    "scope": "full",
-   "sha256": "e5967d2f7775191ac4a5b9ff0f1903df853e847bf8194b19a30084a465ed0a2f",
-   "bytes": 2538
+   "sha256": "cd6f62f19c12b7255d0b9d29bc141ec5dbdbe104659794a4706b1a1621e0e467",
+   "bytes": 2708,
+   "images": [
+    {
+     "url": "https://cdn.shopify.com/s/files/1/0521/6023/3669/files/bumbershoot-2019-friday.jpg?v=1787821336",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "url": "https://cdn.shopify.com/s/files/1/0521/6023/3669/files/bumbershoot-2019-saturday.jpg?v=1787821336",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "url": "https://cdn.shopify.com/s/files/1/0521/6023/3669/files/bumbershoot-2019-sunday.jpg?v=1787821336",
+     "width": 960,
+     "height": 960
+    }
+   ],
+   "reads": [
+    {
+     "at": "2026-12-29T21:28:20Z",
+     "zoom": 2
+    },
+    {
+     "at": "2026-12-29T21:36:34Z",
+     "zoom": 2
+    }
+   ],
+   "read2Sha256": "e799e1b422c4efb183142417fc902249713cde5910df69ee6cab7ffe067b3509",
+   "heldOut": "Lizzo and Alina Baraz cancelled, and Hippie Sabotage moved to another stage on Friday; their first times are not listed."
   },
   "captures": [
    {
-    "page": "lineup",
-    "url": "https://www.ultra5280.com/music/2019/6/22/bumbershoot-day-lineups-announced",
-    "fetchedAt": "2026-12-02",
-    "sha256": "e5967d2f7775191ac4a5b9ff0f1903df853e847bf8194b19a30084a465ed0a2f"
+    "page": "schedule",
+    "url": "https://www.brooklynvegan.com/bumbershoot-2019-announces-set-times/",
+    "fetchedAt": "2026-12-29",
+    "sha256": "cd6f62f19c12b7255d0b9d29bc141ec5dbdbe104659794a4706b1a1621e0e467"
    }
-  ]
+  ],
+  "billedWithoutTime": {
+   "lineupSource": {
+    "kind": "press",
+    "site": "ultra5280.com",
+    "url": "https://www.ultra5280.com/music/2019/6/22/bumbershoot-day-lineups-announced",
+    "title": "Bumbershoot Day Lineups Announced",
+    "publisher": "Ultra5280",
+    "published": "2019-06-22",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "curl",
+    "scope": "full",
+    "sha256": "886757e2e6d163e947d43bd7813ba4890535bf479ecef16401b349d131e755ca",
+    "bytes": 4165
+   },
+   "acts": 2
+  }
  }
 }

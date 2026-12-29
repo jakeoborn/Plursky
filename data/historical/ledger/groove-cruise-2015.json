@@ -1,22 +1,62 @@
 {
   "id": "groove-cruise-2015",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
+    "kind": "schedule_graphic",
     "site": "groovecruisechris.com",
-    "url": "https://www.groovecruisechris.com/groove-cruise-miami-2015-lineup-40-artists-announced/",
-    "title": "Groove Cruise Miami 2015 Lineup - 40+ Artists Announced!",
+    "url": "https://www.groovecruisechris.com/set-times-released-gcmia-2015/",
+    "title": "Set Times Released for GCMIA 2015",
     "publisher": "Groove Cruise Chris",
-    "published": "2014-11-11",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "7c28430a058de0da0d09c68a5fed47505558995f54c22c73bd6ef6162fb524be",
-    "bytes": 1304
+    "published": "2015-01-26",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "12536ea92255a1da1284c10312750cd886a23671e6000ed823427daac8c65b47",
+    "bytes": 3006,
+    "images": [
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/wednesday-set-times-groove-cruise-miami-2015.jpg",
+        "width": 1224,
+        "height": 792
+      },
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/thursday-set-times-groove-cruise-miami-2015.jpg",
+        "width": 1224,
+        "height": 792
+      },
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/friday-set-times-groove-cruise-miami-2015.jpg",
+        "width": 1224,
+        "height": 792
+      },
+      {
+        "url": "https://www.groovecruisechris.com/wp-content/uploads/2015/01/saturday-set-times-groove-cruise-miami-2015.jpg",
+        "width": 1224,
+        "height": 792
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:24:15Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:33:52Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "4f453c75d4f3421f622f239252fb59c74d19b317621de468048a536290e3488b",
+    "heldOut": "Two Main Pool sunrise sets run into the next day's music, so they are given here: Cocodrills, Friday 7 to 11 AM, and Carlo Lio B2B Nathan Barato, Saturday 4 to 11 AM. Benjamin Boom and Kalendr were billed, but no set time was found for them."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Wednesday",
+      "2": "Thursday",
+      "3": "Friday",
+      "4": "Saturday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +67,22 @@
     "evidence": "https://archive.rabbitsblack.com/a-review-and-recap-of-groove-cruise-miami-xi-thanks-for-the-memories/",
     "published": "2015-02-06"
   },
-  "note": "Fan blog post (not run by the organizers) printing the alphabetical lineup announced in November 2014 as one run-on list, with no days; press at the time said more artists were still to be announced, so this is a partial list. Saved text trimmed of discount-code and later-sailing paragraphs.",
+  "emptyDays": [
+    "2015-02-01"
+  ],
   "verified": {
-    "billings": 38,
-    "inSourceText": true
+    "billings": 45,
+    "inSourceText": true,
+    "sets": 83
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Pool",
+    "Theatre",
+    "Atrium",
+    "Casino",
+    "Spinnaker",
+    "Great Stirrup Cay",
+    "Bliss"
+  ],
   "dropped": []
 }

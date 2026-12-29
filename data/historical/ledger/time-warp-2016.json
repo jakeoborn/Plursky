@@ -1,49 +1,66 @@
 {
   "id": "time-warp-2016",
-  "method": "official_lineup_html",
-  "official": "http://www.time-warp.de/germany/line-up/index_eng.html",
-  "format": "timewarp-classic",
-  "window": {
-    "from": "20160303",
-    "to": "20160402",
-    "why": "the page prints the edition's night only until it has happened: the month before it"
-  },
-  "chosen": "20160316151418",
-  "archivedUrl": "https://web.archive.org/web/20160316151418/http://www.time-warp.de/germany/line-up/index_eng.html",
-  "sha256": "137a8d8697798a4fa57a86fe5a8e3b02312e62468b65cf3f4a3effb52cb05f2d",
-  "title": "Line-Up",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20160304050444",
-      "notFiled": "relay: capture 20160304050444 of http://www.time-warp.de/germany/line-up/index_eng.html was not filed",
-      "valid": false,
-      "billings": 0
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "schedule_graphic",
+    "site": "fazemag.de",
+    "url": "https://www.fazemag.de/time-warp-2016-hier-ist-der-timetable/",
+    "title": "Time Warp 2016 – hier ist der Timetable!",
+    "publisher": "FAZEmag",
+    "published": "2016-03-15",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "eeeeabeb2f69365021a085b95740cd4ceef43e99767a14adc6bf3bb96705f74c",
+    "bytes": 1429,
+    "image": {
+      "url": "https://i0.wp.com/www.fazemag.de/wp-content/uploads/2021/12/timewarp.jpg?ssl=1",
+      "width": 681,
+      "height": 960
     },
-    {
-      "captureTimestamp": "20160316151418",
-      "archivedUrl": "https://web.archive.org/web/20160316151418/http://www.time-warp.de/germany/line-up/index_eng.html",
-      "sha256": "137a8d8697798a4fa57a86fe5a8e3b02312e62468b65cf3f4a3effb52cb05f2d",
-      "bytes": 22377,
-      "via": "firecrawl",
-      "title": "Line-Up",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Saturday 2 April 2016"
-      ],
-      "printed": {
-        "edition": "Germany",
-        "dates": "02 Apr 2016",
-        "city": "Germany",
-        "lists": [
-          "In alphabetical order"
-        ]
+    "reads": [
+      {
+        "at": "2026-12-29T21:21:10Z",
+        "zoom": 2
       },
-      "billings": 40
-    }
+      {
+        "at": "2026-12-29T21:29:38Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "8a27d44ca06303db866e28a682f3ee83f904134a2fe5f0ba692240f4a91cc9da"
+  },
+  "printed": {
+    "days": {
+      "1": "Saturday"
+    },
+    "heldOutRows": []
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-04-02..2016-04-03",
+    "evidence": "https://nacht-hell.de/2016/04/04/in-der-time-warp-zeitschleife-2/",
+    "published": "2016-04-04"
+  },
+  "emptyDays": [
+    "2016-04-03"
+  ],
+  "verified": {
+    "billings": 40,
+    "inSourceText": true,
+    "sets": 40
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Floor 6"
   ],
   "dropped": []
 }
