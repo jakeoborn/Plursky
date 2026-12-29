@@ -1,22 +1,56 @@
 {
   "id": "medusa-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "lasprovincias.es",
-    "url": "https://www.lasprovincias.es/culturas/musica/cartel-medusa-2019-20190807165657-nt.html",
-    "title": "Cartel Medusa 2019: horarios por escenarios y quien actúa en Cullera",
-    "publisher": "Las Provincias",
-    "published": "2019-08-07",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "houseandujar.com",
+    "url": "https://houseandujar.com/2019/08/04/horarios-medusa-festival-2019/",
+    "title": "Horarios Medusa Festival 2019",
+    "publisher": "House Andujar",
+    "published": "2019-08-04",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "ad7e2fc34387555bd77a2a62a7e39ea481f14e694a4b16aad38c6280d41ce688",
-    "bytes": 5740
+    "sha256": "57101bb204e85a8eafdbabe9b2fb1ea21233fb6607b61f97f2b0c7959fa12f22",
+    "bytes": 4543,
+    "images": [
+      {
+        "url": "https://houseandujar.com/wp-content/uploads/2019/08/viernes.png",
+        "width": 655,
+        "height": 928
+      },
+      {
+        "url": "https://houseandujar.com/wp-content/uploads/2019/08/sabado.png",
+        "width": 655,
+        "height": 927
+      },
+      {
+        "url": "https://houseandujar.com/wp-content/uploads/2019/08/horario-domingo.png",
+        "width": 682,
+        "height": 968
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:54:23Z",
+        "zoom": 3
+      },
+      {
+        "at": "2026-12-29T21:55:19Z",
+        "zoom": 4
+      }
+    ],
+    "read2Sha256": "ca423023db35a5dae88532365b0f93e3001bd122abd3952f3ac658fcb9a3e19c",
+    "heldOut": "Bigtopo and Omar Díaz on Friday and Victor Fletcher on Sunday have unclear times, and one Sunday evening act on the main stage could not be named, so they are not listed with a time."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,10 +61,10 @@
     "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-deja-impacto-mas-25-millones-euros-cullera-20190812144503.html",
     "published": "2019-08-12"
   },
-  "note": "Las Provincias article printing the timetable of the five stages for the three main days, as published on 7 August 2019; the day blocks carry no day names, so acts are listed by stage without days, and set times are not recorded. Warm-up slots and opening and closing ceremonies are left out, and acts joined by + are listed separately.",
   "verified": {
-    "billings": 119,
-    "inSourceText": true
+    "billings": 134,
+    "inSourceText": true,
+    "sets": 136
   },
   "stageOrder": [
     "Queen's Castle",

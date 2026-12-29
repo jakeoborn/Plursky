@@ -1,55 +1,66 @@
 {
   "id": "time-warp-2015",
-  "method": "official_lineup_html",
-  "official": "http://www.time-warp.de/germany/line-up/index_eng.html",
-  "format": "timewarp-classic",
-  "window": {
-    "from": "20150306",
-    "to": "20150405",
-    "why": "the page prints the edition's night only until it has happened: the month before it"
-  },
-  "chosen": "20150403145418",
-  "archivedUrl": "https://web.archive.org/web/20150403145418/http://www.time-warp.de/germany/line-up/index_eng.html",
-  "sha256": "d8fd5c2f57aeb96e16788c4d8e84aa481c4a46cc41f4f359df535ce784a482d9",
-  "title": "Line-Up",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20150306030317",
-      "notFiled": "relay: capture 20150306030317 of http://www.time-warp.de/germany/line-up/index_eng.html was not filed",
-      "valid": false,
-      "billings": 0
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "schedule_graphic",
+    "site": "fazemag.de",
+    "url": "https://www.fazemag.de/time-warp-2015-hier-ist-der-timetable/",
+    "title": "Time Warp 2015 – hier ist der Timetable!",
+    "publisher": "FAZEmag",
+    "published": "2015-04-01",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "6cc3d62eafc954a38603b55cb7df54ab29e2319794d98f798728e1a8dee5d059",
+    "bytes": 1410,
+    "image": {
+      "url": "https://i0.wp.com/www.fazemag.de/wp-content/uploads/2021/12/timewarp_timetable-632x886-1.jpg?ssl=1",
+      "width": 632,
+      "height": 886
     },
-    {
-      "captureTimestamp": "20150330075242",
-      "notFiled": "relay: capture 20150330075242 of http://www.time-warp.de/germany/line-up/index_eng.html was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20150403145418",
-      "archivedUrl": "https://web.archive.org/web/20150403145418/http://www.time-warp.de/germany/line-up/index_eng.html",
-      "sha256": "d8fd5c2f57aeb96e16788c4d8e84aa481c4a46cc41f4f359df535ce784a482d9",
-      "bytes": 23002,
-      "via": "firecrawl",
-      "title": "Line-Up",
-      "titled": true,
-      "dated": true,
-      "valid": true,
-      "days": [
-        "Sunday 5 April 2015"
-      ],
-      "printed": {
-        "edition": "Germany",
-        "dates": "05 Apr 2015",
-        "city": "Germany",
-        "lists": [
-          "In alphabetical order"
-        ]
+    "reads": [
+      {
+        "at": "2026-12-29T21:21:10Z",
+        "zoom": 2
       },
-      "billings": 39
-    }
+      {
+        "at": "2026-12-29T21:29:38Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "f233d6f46b1fc8606c8a574670c66dc51bd5831df73bfa48508607352671d5ee"
+  },
+  "printed": {
+    "days": {
+      "1": "Sunday"
+    },
+    "heldOutRows": []
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "time-warp",
+    "year": 2015,
+    "lifecycle": "occurred",
+    "dates": "2015-04-05..2015-04-06",
+    "evidence": "https://www.musikwoche.de/live/17000-besucher-kamen-zur-mannheimer-time-warp-ed20f29b5a94598a7f2b566b5d2525ba",
+    "published": "2015-04-07"
+  },
+  "emptyDays": [
+    "2015-04-06"
+  ],
+  "verified": {
+    "billings": 39,
+    "inSourceText": true,
+    "sets": 39
+  },
+  "stageOrder": [
+    "Floor 1",
+    "Floor 2",
+    "Floor 3",
+    "Floor 4",
+    "Floor 5",
+    "Floor 6"
   ],
   "dropped": []
 }
