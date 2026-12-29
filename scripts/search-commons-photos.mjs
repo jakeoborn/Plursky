@@ -6,9 +6,12 @@
 //   --thumbs  <picks.json>   fetch the shortlisted files, to be looked at
 //   --add     <picks.json>   add the ones a person confirmed to the ledger
 // Every file keeps the ledger's rules: an admitted license, a usable credit,
-// no deletion or permission flag on its Commons page, not a logo.
+// no deletion or permission flag on its Commons page, not a logo. Quality rules:
+// scripts/lib/photo-quality.mjs.
 //
-//   names.json  [{ "key", "name", "q" }]   q = the words to search for
+//   names.json  [{ "key", "name", "q" }]   q = the words to search for, or with
+//               "file": a Commons file of the act: its categories named after the
+//               act are read instead, which spares Commons' (often busy) search
 //   picks.json  [{ "key", "name", "title" }]  title = "File:…", one or more per act
 //   --offset N --limit N   a slice of the list   --out <path>   where to write
 //   --minutes N   stop collecting after N minutes and save (240)
@@ -16,17 +19,16 @@
 // (.github/workflows/commons-photos.yml, args starting `search`).
 import { readFileSync, writeFileSync, mkdirSync, unlinkSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import '../data/artist-key.js';
 import { validatePhoto } from './lib/artist-photo-ledger.mjs';
+import { WIDTH, isRejected, bigEnough, toWebp } from './lib/photo-quality.mjs';
 import { api, wmFetch, flagPages, commonsFlag, mapLicense, cleanAuthor, COMMONS } from './find-commons-photos.mjs';
 
 const { artistKey } = globalThis.PlurskyArtistKey;
 const ROOT = fileURLToPath(new URL('../', import.meta.url));
 const LEDGER = join(ROOT, 'data/artist-photos/ledger.json');
-const WIDTH = 500;
 const text = html => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;|&#\d+;/gi, ' ').replace(/\s+/g, ' ').trim();
 const squash = s => ` ${String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ø/g, 'o').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()} `;
 
@@ -34,7 +36,7 @@ const squash = s => ` ${String(s).normalize('NFKD').replace(/[\u0300-\u036f]/g, 
 // not take it or the act's whole name is nowhere on it.
 export function candidate(q, page) {
   const ii = page.imageinfo?.[0], md = ii?.extmetadata || {};
-  if (!ii || !/^image\/(jpeg|png|webp|tiff)$/.test(ii.mime || '') || Math.min(ii.width, ii.height) < 200) return null;
+  if (!ii || !/^image\/(jpeg|png|webp|tiff)$/.test(ii.mime || '') || !bigEnough(ii.width, ii.height) || isRejected(page.title)) return null;
   const lic = mapLicense(md.LicenseShortName?.value), author = cleanAuthor(md.Artist?.value);
   if (!lic || !author) return null;
   const title = page.title, desc = text(md.ImageDescription?.value).slice(0, 300), cats = String(md.Categories?.value || '').split('|');
@@ -46,16 +48,57 @@ export function candidate(q, page) {
 
 const fileInfo = titles => api(COMMONS, { action: 'query', titles: titles.join('|'), prop: 'imageinfo', iiprop: 'url|extmetadata|mime|size', iiurlwidth: String(WIDTH) });
 
+const DETAILS = { prop: 'imageinfo', iiprop: 'extmetadata|mime|size', iiextmetadatalanguage: 'en', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription|Categories|DateTimeOriginal' };
+// The categories named after the act that its known file sits in.
+async function categoriesOf(rows) {
+  const by = new Map(rows.map(r => [r.key, []])), files = rows.filter(r => r.file);
+  for (let i = 0; i < files.length; i += 50) {
+    const part = files.slice(i, i + 50), q = { action: 'query', titles: [...new Set(part.map(r => 'File:' + r.file))].join('|'), prop: 'categories', cllimit: '500', clshow: '!hidden' };
+    for (let cont = {}; cont;) {
+      const j = await api(COMMONS, { ...q, ...cont });
+      for (const p of Object.values(j.query?.pages || {})) for (const r of part) if ('File:' + r.file === p.title)
+        by.get(r.key).push(...(p.categories || []).map(c => c.title).filter(c => squash(c.replace(/^Category:/, '')).includes(squash(r.q))));
+      cont = j.continue || null;
+    }
+  }
+  return by;
+}
+// Every file in those categories and in up to six of their own named after the act.
+async function filesIn(q, cats) {
+  const pages = new Map(), todo = [...new Set(cats)], seen = new Set();
+  while (todo.length && seen.size < 7) {
+    const cat = todo.shift();
+    if (seen.has(cat)) continue;
+    seen.add(cat);
+    const j = await api(COMMONS, { action: 'query', generator: 'categorymembers', gcmtitle: cat, gcmtype: 'file|subcat', gcmlimit: '100', gcmsort: 'timestamp', gcmdir: 'desc', ...DETAILS });
+    let k = j;
+    for (let n = 0; ; n++) {
+      for (const p of Object.values(k.query?.pages || {})) {
+        if (p.ns === 14) { if (squash(p.title).includes(squash(q))) todo.push(p.title); } else pages.set(p.title, { ...pages.get(p.title), ...p });
+      }
+      if (n > 3 || !k.continue || k.continue.gcmcontinue) break;
+      k = await api(COMMONS, { action: 'query', generator: 'categorymembers', gcmtitle: cat, gcmtype: 'file|subcat', gcmlimit: '100', gcmsort: 'timestamp', gcmdir: 'desc', ...DETAILS, ...k.continue });
+    }
+  }
+  return [...pages.values()];
+}
+
 async function collect(rows, out, minutes) {
   const found = [], stopAt = Date.now() + minutes * 60000;
   mkdirSync(dirname(out), { recursive: true });
+  const cats = await categoriesOf(rows);
   for (const r of rows) {
     // A busy day must not cost the work done so far: stop in time to save it.
     if (Date.now() > stopAt) { console.log(`out of time after ${found.length} of ${rows.length}`); break; }
+    if (r.file) {
+      const pages = cats.get(r.key).length ? await filesIn(r.q, cats.get(r.key)) : [];
+      found.push({ ...r, hits: pages.length, cats: cats.get(r.key).slice(0, 4), files: pages.map(p => candidate(r.q, p)).filter(Boolean) });
+      if (found.length % 25 === 0) { console.log(`${found.length}/${rows.length}, ${found.filter(f => f.files.length).length} with candidates`); writeFileSync(out, JSON.stringify(found, null, 1) + '\n'); }
+      continue;
+    }
     // The file details of one search can come in several answers (the API's
     // `continue`), and a refused search says so in `error`, not in the status.
-    const q = { action: 'query', generator: 'search', gsrsearch: `"${r.q.replace(/"/g, '')}" filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50',
-      prop: 'imageinfo', iiprop: 'extmetadata|mime|size', iiextmetadatalanguage: 'en', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription|Categories|DateTimeOriginal' };
+    const q = { action: 'query', generator: 'search', gsrsearch: `"${r.q.replace(/"/g, '')}" filetype:bitmap`, gsrnamespace: '6', gsrlimit: '50', ...DETAILS };
     const byTitle = new Map();
     let cont = {}, problem = null;
     for (let n = 0; n < 5 && cont; n++) {
@@ -80,9 +123,9 @@ async function collect(rows, out, minutes) {
 
 async function fetchThumb(title, page, to) {
   const res = await wmFetch(page.imageinfo[0].thumburl || page.imageinfo[0].url);
-  const tmp = to + '.src';
+  const tmp = to + '.src', ii = page.imageinfo[0];
   writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
-  try { execFileSync('cwebp', ['-quiet', '-q', '78', '-metadata', 'none', tmp, '-o', to]); } finally { unlinkSync(tmp); }
+  toWebp(tmp, to, ii.thumbwidth || ii.width, ii.thumbheight || ii.height);
 }
 async function pagesOf(titles) {
   const all = new Map();
@@ -112,6 +155,7 @@ async function add(picks) {
     const page = pages.get(p.title), md = page?.imageinfo?.[0]?.extmetadata || {};
     const lic = mapLicense(md.LicenseShortName?.value), author = cleanAuthor(md.Artist?.value), flag = addFlag(flags.get(p.title.replace(/^File:/, '')));
     if (!lic || !author || flag) { console.log('refused:', p.name, p.title, flag ? `${flag.reason} ${flag.detail}` : 'license or credit'); continue; }
+    if (isRejected(p.title) || !bigEnough(page.imageinfo[0].width, page.imageinfo[0].height)) { console.log('refused:', p.name, p.title, 'turned down before, or too small'); continue; }
     const asset = `artist-photos/${artistKey(p.name)}.webp`;
     if (existsSync(join(ROOT, asset))) { console.log('file exists:', asset); continue; }
     try { await fetchThumb(p.title, page, join(ROOT, asset)); } catch (e) { console.log('failed', p.title, e.message); continue; }

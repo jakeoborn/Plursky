@@ -22,6 +22,7 @@ const problems = []; let checks = 0;
 const check = (ok, msg) => { checks++; if (!ok) problems.push(msg); };
 const reservePort = () => new Promise((resolve, reject) => { const s = createServer(); s.once('error', reject); s.listen(0, '127.0.0.1', () => { const a = s.address(); s.close(e => e ? reject(e) : resolve(a.port)); }); });
 const DIR = JSON.parse(readFileSync('data/artists/directory.json', 'utf8'));
+const HAS_PHOTO = readFileSync('data/artist-photos.js', 'utf8').includes('\n"chris-stussy":');
 const AT = '2026-10-06T17:00:00Z';
 const WIDE = process.env.AD_FONT || null;
 
@@ -146,7 +147,7 @@ try {
       check(await page.evaluate(() => !document.querySelector('[data-artist-sheet]')), `${tag}: control: the sheet closed`);
       await page.fill('input[aria-label="Search artists"]', 'stussy'); await page.clock.runFor(200); await page.waitForTimeout(150);
       const found = await page.evaluate(() => [...document.querySelectorAll('[data-artist-row]')].map(r => ({ k: r.dataset.artistRow, text: r.textContent, img: !!r.querySelector('img') })));
-      check(found.some(r => r.k === 'chris-stussy' && r.text.includes('Chris Stassy') && r.img), `${tag}: searching the old name does not show the renamed act with its photo: ${JSON.stringify(found)}`);
+      check(found.some(r => r.k === 'chris-stussy' && r.text.includes('Chris Stassy') && r.img === HAS_PHOTO), `${tag}: searching the old name does not show the renamed act with the photo it has: ${JSON.stringify(found)}`);
       check(renamed.p.length > 0 && found.length >= 1 + renamed.p.length, `${tag}: searching the old name misses the act's projects (${renamed.p.join(', ')}): ${JSON.stringify(found.map(r => r.k))}`);
       const poAll = DIR.artists.filter(a => !a.b.length && a.p).length;
       check(poAll > 0, `control: ${poAll} parents-only records`);
