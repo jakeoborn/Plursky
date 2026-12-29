@@ -19,7 +19,7 @@
 // artist claimed by two acts goes to neither, unless a person checked them: two
 // billings can be one act ("MK" and "MK (Marc Kinchen)").
 import { createReadStream, createWriteStream, readFileSync, writeFileSync } from 'node:fs';
-import { spawn } from 'node:child_process';
+import { execFileSync, spawn } from 'node:child_process';
 import readline from 'node:readline';
 import { pathToFileURL } from 'node:url';
 
@@ -78,5 +78,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   for await (const l of readline.createInterface({ input: createReadStream(cache), crlfDelay: Infinity })) if (l) { const a = JSON.parse(l); if (a.sp?.length) links.set(a.id, a.sp); }
   const checked = json('data/artist-photos/spotify-confirm.json'), before = json(FILE), { ids, shared } = merge(before, matchesNow(), links, stillHeld(json('data/artist-photos/hold.json').keys, checked.confirm), checked.linked);
   writeFileSync(FILE, JSON.stringify(ids, null, 1) + '\n');
+  execFileSync(process.execPath, ['scripts/gen-spotify-id-slices.mjs'], { stdio: 'inherit' }); // the app's copy
   console.log(`${Object.keys(ids).length} acts with a Spotify link (was ${Object.keys(before).length}); ${shared.length} left out because two acts claim one artist`);
 }

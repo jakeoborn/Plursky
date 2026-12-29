@@ -1259,8 +1259,8 @@ function _ArtistScreenBody({ a, state, setState }) {
     // numbers are not shown or kept (Developer Terms IV.3 and Policy III.13).
     if (nameLookupHeld(lookupName)) { heroPhotoMachine.report(null); return; }
     if (heroCacheRec) return;
-    // A disconnected listener gets the photo from Plursky's photo function
-    // (Spotify, exact name, 24 h).
+    // A disconnected listener gets the photo without an account: the act's exact
+    // Spotify artist, or its name through Plursky's photo function (24 h).
     if (!localStorage.getItem("spotify_token") && !localStorage.getItem("spotify_refresh_token")) {
       let live = true;
       const viaProxy = typeof _fetchProxyPhoto === "function" ? _fetchProxyPhoto(lookupName) : Promise.resolve(null);
@@ -1276,14 +1276,20 @@ function _ArtistScreenBody({ a, state, setState }) {
     // The hero machine must not wait in loading: no token means no lookup
     // could be made (none); a failed request below is offline.
     if (!token) { heroPhotoMachine.noLookup(); return; }
-    fetch(`https://api.spotify.com/v1/search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`, {
-      headers: { Authorization: "Bearer " + token }, signal: ctrl.signal,
-    }).then(r => r.ok ? r.json() : null).then(d => {
-      const items = d?.artists?.items || [];
-      // Exact name only (chrome.jsx): a near name is another act's face.
-      const match = (typeof _spotifyExactArtist === "function"
-        ? _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName))
-        : items.find(x => x.name.toLowerCase() === activeName.toLowerCase())) || null;
+    const ask = path => fetch("https://api.spotify.com/v1/" + path, { headers: { Authorization: "Bearer " + token }, signal: ctrl.signal })
+      .then(r => r.ok ? r.json() : null);
+    // The exact artist's own record, each profile in turn until one has a photo.
+    const byId = ids => !ids.length ? Promise.resolve(null)
+      : ask("artists/" + ids[0]).then(x => x?.images?.[0]?.url ? x : byId(ids.slice(1)));
+    knownSpotifyIds(lookupName).then(({ ids, held }) => {
+      if (held) return null;
+      if (ids.length) return byId(ids);
+      return ask(`search?q=${encodeURIComponent(photoLookupName(lookupName))}&type=artist&limit=10`).then(d => {
+        const items = d?.artists?.items || [];
+        // Exact name only (chrome.jsx): a near name is another act's face.
+        return _spotifyExactArtist(items, lookupName) || _spotifyExactArtist(items, photoLookupName(lookupName));
+      });
+    }).then(match => {
       const img = match?.images?.[0]?.url || null;
       heroPhotoMachine.report(img);
       if (img) putArtistImage(activeName, img, "spotify", { spotifyId: match.id });
