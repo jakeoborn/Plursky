@@ -19036,7 +19036,7 @@ function NowPlayingBar() {
         "--success": "#3DF5A0",
         "--on-success": "#152624",
         position: "fixed",
-        bottom: 64,
+        bottom: "calc(64px + max(10px, env(safe-area-inset-bottom, 0px)))",
         left: 8,
         right: 8,
         zIndex: 900,

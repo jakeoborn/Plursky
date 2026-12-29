@@ -12918,7 +12918,7 @@ function NowPlayingBar() {
     // Always a dark bar, so its text and accents keep the dark mode's colors.
     <div className="media-scope" data-live-bar style={{
       "--signal-ink": "#88D7C8", "--signal-rgb": "136,215,200", "--success": "#3DF5A0", "--on-success": "#152624",
-      position: "fixed", bottom: 64, left: 8, right: 8, zIndex: 900,
+      position: "fixed", bottom: "calc(64px + max(10px, env(safe-area-inset-bottom, 0px)))", left: 8, right: 8, zIndex: 900,
       borderRadius: 16, overflow: "hidden",
       background: "rgba(var(--shade-rgb),0.92)",
       backdropFilter: "blur(20px)", WebkitBackdropFilter: "blur(20px)",

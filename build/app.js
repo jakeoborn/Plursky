@@ -1325,7 +1325,7 @@ function ToastHost() {
       position: "absolute",
       left: 0,
       right: 0,
-      bottom: 80,
+      bottom: "calc(70px + max(10px, env(safe-area-inset-bottom, 0px)))",
       zIndex: TOAST_LAYER_Z,
       display: "flex",
       justifyContent: "center",

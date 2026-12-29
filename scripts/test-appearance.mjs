@@ -559,6 +559,12 @@ try {
       const low = [...a.fails, ...(await mediaContrast(page, a.mediaBoxes))].filter(f => inBar(f.t));
       check(!low.length, `live bar (${pick}): ${low.map(f => `"${f.t}" ${f.cr}:1`).join(', ')}`);
     }
+    // On an iPhone the tab bar is taller by the home indicator's space.
+    const cdp = await ctx.newCDPSession(page);
+    await cdp.send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
+    await page.waitForTimeout(200);
+    const over = await page.evaluate(() => { const b = document.querySelector('[data-live-bar]')?.getBoundingClientRect(), t = document.querySelector('.ps-tabbar')?.getBoundingClientRect(); return b && t ? { by: Math.round(b.bottom - t.top), tab: Math.round(t.height) } : null; });
+    check(over && over.tab >= 80 && over.by <= 0, `live bar (${pick}): with a home indicator it covers the tab bar (${JSON.stringify(over)})`);
     await ctx.close();
   }
 

@@ -129,6 +129,15 @@ async function behaviour() {
   const still = await open(393, 852, 'dark');
   check(await still.page.$('.lp-sky video') === null, 'no film under Reduce Motion');
   await still.ctx.close();
+  // The first screen on an iPhone: its button is whole and clear of the home indicator.
+  for (const [w, h] of [[393, 852], [430, 932]]) {
+    const { ctx, page } = await open(w, h, 'light');
+    await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
+    await page.waitForTimeout(300);
+    const end = await page.evaluate(() => { const b = [...document.querySelectorAll('.lp-top button, .lp-top a')].pop(); return b ? Math.round(b.getBoundingClientRect().bottom) : null; });
+    check(end !== null && end <= h - 34, `${w}x${h} iPhone: the first screen's button ends at ${end}px of ${h}, under the home indicator or past the edge`);
+    await ctx.close();
+  }
   for (const w of [320, 375, 430]) {
     const x = await open(w, 640, 'light');
     const over = await x.page.evaluate(() => { const n = document.querySelector('.lp-over'); return [...n.querySelectorAll('h2,h3,p,b,dd,dt,div,span')].filter(e => e.textContent.trim() && !e.closest('[aria-hidden=true]') && e.getBoundingClientRect().right > innerWidth + 1).map(e => e.textContent.trim().slice(0, 30)); });

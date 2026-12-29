@@ -796,7 +796,7 @@ function ToastHost() {
   const hasAction = msg.actionLabel && typeof msg.onAction === "function";
   return (
     <div style={{
-      position: "absolute", left: 0, right: 0, bottom: 80, zIndex: TOAST_LAYER_Z,
+      position: "absolute", left: 0, right: 0, bottom: "calc(70px + max(10px, env(safe-area-inset-bottom, 0px)))", zIndex: TOAST_LAYER_Z,
       display: "flex", justifyContent: "center", pointerEvents: "none", padding: "0 16px",
     }}>
       {/* Board toast: an elevated card in SF that WRAPS. The old one-line
