@@ -2389,7 +2389,7 @@ function LineupScreen({
     }));
   })(), gridLead && (() => {
     var dayMeta = DAYS.find(x => x.n === day);
-    var dayArt = lineupFor(weekendFilter).filter(a => a.day === day).filter(a => weekendFilter === "all" || a.weekend === weekendFilter || a.weekend === "both");
+    var dayArt = lineupFor(weekendFilter).filter(a => a.day === day);
     return React.createElement("div", {
       ref: el => {
         gridSectionRefs.current[day] = el;
