@@ -36,25 +36,14 @@ import { loadRegistry } from "./lib/load-registry.mjs";
 
 const ROOT = process.cwd();
 const H = p => JSON.parse(readFileSync(join(ROOT, "data/historical", p), "utf8"));
-// What a look-back may claim about its source, stated here and not read from
-// the generator: a Wayback capture is "archived"; an official_sources edition
-// can date from a re-hosted graphic's publish date, so it says "latest source".
-// A record read elsewhere (a timetable site, an article) claims nothing here:
-// its source is on the year's own page and in the app's (i) sheet (Jake, 2026-12-27).
-const wording = ed => ed.provenance?.unofficial ? { page: ed.provenance.source?.kind === "festival_site" ? "From the festival's own timetable" : null }
-  : ed.provenance?.extractionMethod === "official_sources"
-  ? { page: "From official sources" } : { page: "Official source archived" };
-// A live_dataset edition is the schedule the app itself showed during the
-// festival: it was read, not archived, and its source may be a third-party
-// site. Its read date can be a whole day or only a month ("May 2026").
-const live = ed => ed.provenance?.extractionMethod === "live_dataset" ? (() => {
-  const s = ed.provenance.sources?.scheduleSource || {};
-  let site = ""; try { site = new URL(s.url).hostname.replace(/^www\./, ""); } catch {}
-  return { official: s.official === true, site };
-})() : null;
-// The app's header: "Official" only for a schedule read from the festival
-// itself, and never where a record was read (that is in the (i) sheet).
-const frozenLabel = (ed, year) => `${ed.provenance?.unofficial || live(ed) ? "" : "Official "}${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"}${ed.completeness === "selected_stages" ? " · some stages" : ""}`;
+// Set times never say where they were read, and are never called official
+// (Jake, 2026-12-29). Only a lineup with no set times, read from the festival
+// itself, carries a label: a Wayback capture is "archived"; an official_sources
+// edition can date from a re-hosted graphic, so it says "from official sources".
+const wording = ed => ed.provenance?.unofficial || ed.completeness !== "lineup_only" ? null
+  : ed.provenance?.extractionMethod === "official_sources" ? "From official sources." : "Official source archived.";
+// The app's header: "Official" only for a lineup read from the festival itself.
+const frozenLabel = (ed, year) => `${ed.completeness === "lineup_only" && !ed.provenance?.unofficial ? "Official " : ""}${year} ${ed.completeness === "lineup_only" ? "lineup" : "schedule"}${ed.completeness === "selected_stages" ? " · some stages" : ""}`;
 const INDEX = H("index.json");
 const SHOTS = process.env.PLURSKY_PAST_SHOTS;
 if (SHOTS) mkdirSync(SHOTS, { recursive: true });
@@ -91,8 +80,8 @@ for (const f of REG) {
     // The past-years row, or the look-back panel's date line when it leads.
     const li = (new RegExp(`<li>(?:<span class="yr" aria-hidden="true">\\d{4}</span>)?<a href="(?:/\\?tab=past&amp;edition=${e.id}|/past/${e.id}/)">[^\\n]*`).exec(html) || [])[0]
       || html.split("\n").find(l => l.includes(`chip-past">Past edition</span>${e.name} · `)) || "";
-    const n = H(`editions/${e.id}.json`).days.length, note = `(the source listed ${n} of the ${n + empty} days)`;
-    ok(empty ? li.includes(note) : !li.includes("(the source listed"), `/f/${id}/ ${e.id}: ${empty ? `missing "${note}"` : "claims a partial source with no empty day"}`);
+    const n = H(`editions/${e.id}.json`).days.length, note = `(${n} of the ${n + empty} days listed)`;
+    ok(empty ? li.includes(note) : !li.includes("days listed)"), `/f/${id}/ ${e.id}: ${empty ? `missing "${note}"` : "claims a partial source with no empty day"}`);
     if (empty) partial++;
   }
   const lb = !f.available ? lookBackOf(id) : null;
@@ -103,14 +92,12 @@ for (const f of REG) {
   ok(section.includes(`Look back: ${lb.year}</h2>`), `/f/${id}/ look-back is not headed "Look back: ${lb.year}"`);
   ok(section.includes(`<span class="chip chip-past">Past edition</span>${lb.name}`), `/f/${id}/ look-back does not name ${lb.name} as a Past edition`);
   ok(section.includes(`href="/?tab=past&amp;edition=${lb.id}"`), `/f/${id}/ look-back does not link to ${lb.id}`);
-  const lbEd = H(`editions/${lb.id}.json`), lv = live(lbEd), src = sourceDate(lbEd);
+  const lbEd = H(`editions/${lb.id}.json`), src = sourceDate(lbEd);
   const NAMED = /clashfinder|tryhumble|fan-made|unofficial/i;
   ok(!NAMED.test(html.replace(/<script[\s\S]*?<\/script>/g, "")), `/f/${id}/ names a past year's timetable source`);
-  const want = lv ? `the schedule Plursky showed during the festival, read from ${lv.official ? "the festival's own schedule" : lv.site}.`
-    : src && wording(lbEd).page && `${wording(lbEd).page}.`;
+  const want = src && wording(lbEd);
   ok(!/\b(read|checked|archived|source) (on )?[A-Z][a-z]{2} \d/.test(section), `/f/${id}/ look-back prints the day its source was read`);
   ok(want ? section.includes(want) : !/official/i.test(section), `/f/${id}/ look-back says the wrong thing about its source (want ${want || "no claim"})`);
-  if (lv) ok(!/archived|Official source/.test(section), `/f/${id}/ look-back calls a schedule read during the festival archived or official`);
   ok(lb.completeness === "lineup_only" ? section.includes("Set times not verified for this edition") : section.includes(`${lb.counts.sets} sets on ${lb.counts.stages} stages`),
     `/f/${id}/ look-back misstates what the ${lb.year} record holds`);
   ok(html.indexOf('class="lookback"') < html.indexOf('id="answers-h"'), `/f/${id}/ look-back is not the first thing after the header`);

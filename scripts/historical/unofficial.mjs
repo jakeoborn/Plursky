@@ -63,8 +63,8 @@ export const SCHEDULE_ONLY_KINDS = ["festival_site", "schedule_graphic"];
 //   read2.txt   the second reading, in the same columns;
 //   rows.tsv    exactly the rows the two readings agree on, nothing else.
 // A slot the readings disagree on is held out; source.json's `heldOut` says
-// in a sentence which slots are missing, and that sentence is shown wherever
-// the year's source is named, so a missing slot never reads as if it never
+// in a sentence which slots are missing, and that sentence is shown on the
+// year's page and in the app, so a missing slot never reads as if it never
 // happened. source.json also names the picture (`image`: https address,
 // width, height; or `images`, one a day) and both readings (`reads`: when, and how far zoomed).
 const ISO_AT = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2})?Z$/;
