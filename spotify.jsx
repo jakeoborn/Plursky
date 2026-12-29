@@ -412,7 +412,7 @@ function SoundtrackBand({ saved }) {
     <div className="vx-band" data-soundtrack-band={faces.length >= 3 ? faces.length : 0} aria-hidden="true">
       {faces.length >= 3
         ? faces.map(({ id, rec }) => <span key={id}><img src={rec.url} alt="" loading="lazy" decoding="async" style={artistFaceStyle(rec)} /></span>)
-        : <span className="pk" data-sky={festivalPrint(FESTIVAL_CONFIG.id).sky}><PrintScene id="" /></span>}
+        : <span className="pk" data-sky={festivalPrint(FESTIVAL_CONFIG.id).sky}><PrintScene id={FESTIVAL_CONFIG.id} photo /></span>}
     </div>
   );
 }

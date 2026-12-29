@@ -122,14 +122,20 @@ licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
 - While a festival you are going to is on, its own page is Home.
 
 **The block print** opens every festival's own page (`.pk` in `index.html`,
-`festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a
-picture with its sky cut out, an ink band under it.
+`festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a real
+photo of the festival, then its print, a picture of the place with its sky cut out.
+
+- **The photo leads.** Every listed festival has a real photo (`festivalPhotos`). A print
+  is the extra touch under it: there the days to go stand in the sky above it.
+- **A print is a real place and nothing else**: its landmark or skyline, recognisable at a
+  glance. No crowds, stages, props, words or invented buildings, and no scene shared
+  by two festivals. If a print falls short, leave it out; the photo stands alone.
 
 - The sky is a colour, never a gradient or a photo: red, pink, orange or teal by
   festival, ink at night, gold at sunrise, on the festival's own clock.
 - Words sit on the flat sky or the ink band, never on the picture.
 - It looks the same in Light and Dark. Titles keep their capitals ("Lights All Night").
-- A festival with no print shows its photo there, and the crowd when it has neither.
+- A picture that cannot load gives way to the festival's next one, or to flat sky.
 - Every other festival screen wears the same sky on its clock line and title:
   class `pk-top` on the header block, inside the frame's `.pk-frame[data-sky]`.
   Tools under it (lists, charts, the map) stay on paper. Past festivals is always night.

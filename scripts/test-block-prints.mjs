@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Home and Today stand on a block print: a flat sky in CSS, a picture with its
+// Every festival leads with a real photo of it, over its own block print: a flat sky in CSS, a picture with its
 // sky cut out, an ink band. This checks that every print file ships and really
 // is see-through, that words read on every sky, that the sky follows the
 // festival's own clock, and that a missing picture falls back instead of leaving a hole.
@@ -16,13 +16,15 @@ const check = (c, m) => { n++; if (!c) { bad++; console.log(`  ✗ ${m}`); } };
 
 // Files, precache and the native bundle.
 const chrome = fs.readFileSync(path.join(ROOT, 'chrome.jsx'), 'utf8'), sw = fs.readFileSync(path.join(ROOT, 'sw.js'), 'utf8');
-const arts = [...chrome.matchAll(/\{ art: "([a-z-]+)",( wide: true,)?/g)].flatMap(m => m[2] ? [m[1], `${m[1]}-wide`] : [m[1]]).concat('crowd');
+const bySky = /PRINTS_BY_SKY = \{([\s\S]*?)\n\};/.exec(chrome)?.[1] || '';
+const listed = [...bySky.matchAll(/`([^`]+)`/g)].flatMap(m => m[1].trim().split(/\s+/)).map(n => n.split(':'));
+const arts = listed.filter(n => n[1]).map(n => n[0]);
 const files = fs.readdirSync(path.join(ROOT, 'festival-prints')).filter(f => f.endsWith('.webp')).map(f => f.slice(0, -5));
-check(arts.length >= 5, 'the print map was read');
-for (const a of arts) {
-  check(files.includes(a), `festival-prints/${a}.webp is missing`);
-  check(sw.includes(`'./festival-prints/${a}.webp'`), `sw.js does not keep ${a}.webp for offline`);
-}
+check(listed.length >= 77 && arts.length >= 40, `the print map was read (${listed.length} festivals, ${arts.length} prints)`);
+check(new Set(listed.map(n => n[0])).size === listed.length, 'a festival is listed under two skies');
+for (const a of arts) check(files.includes(a), `festival-prints/${a}.webp is missing`);
+for (const m of sw.matchAll(/'\.\/festival-prints\/([\w-]+)\.webp'/g)) check(files.includes(m[1]), `sw.js keeps ${m[1]}.webp, which is gone`);
+for (const m of fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').matchAll(/festival-prints\/([\w-]+)\.webp/g)) check(files.includes(m[1]) && sw.includes(`'./festival-prints/${m[1]}.webp'`), `index.html shows ${m[1]}.webp, which must exist and be kept for offline`);
 for (const f of files) {
   check(arts.includes(f), `festival-prints/${f}.webp is not used`);
   check(fs.statSync(path.join(ROOT, 'festival-prints', `${f}.webp`)).size <= 200 * 1024, `${f}.webp is over 200 KB`);
@@ -67,7 +69,7 @@ async function open({ at, fid = null, width = 393, height = 852, scheme = 'light
   const s = await page.evaluate(() => {
     const pk = document.querySelector('.pk'), scene = pk.querySelector('.pk-scene'), img = scene && scene.querySelector('img');
     const sc = pk.closest('.np'), over = [...pk.querySelectorAll('h1,h2,p,b,dd,dt,span,button')].filter(e => e.textContent.trim() && e.getBoundingClientRect().right > innerWidth + 1).map(e => e.textContent.trim().slice(0, 30));
-        return { sky: pk.dataset.sky, scene: scene && scene.dataset.printScene, loaded: !!(img && img.naturalWidth), text: pk.innerText.replace(/\s+/g, ' '), over, pans: sc.scrollWidth > sc.clientWidth + 1,
+    return { sky: pk.dataset.sky, scene: scene && scene.dataset.printScene, src: img && img.getAttribute('src'), loaded: [...pk.querySelectorAll('.pk-scene img')].every(i => i.naturalWidth), art: pk.querySelector('.pk-place [data-print-scene]')?.dataset.printScene, text: pk.innerText.replace(/\s+/g, ' '), over, pans: sc.scrollWidth > sc.clientWidth + 1,
       top: Math.round(pk.getBoundingClientRect().top - sc.getBoundingClientRect().top) };
   });
   return { ctx, page, s };
@@ -77,22 +79,31 @@ const jobs = [
   // Today: the sky and the words follow the festival's clock (EDC Las Vegas, UTC-7).
   ...[['2026-05-01T18:00:00Z', 'pink', /days to go/], ['2026-05-16T02:20:00Z', 'pink', /7 in the evening\./], ['2026-05-16T08:05:00Z', 'night', /1 in the morning\./], ['2026-05-16T12:05:00Z', 'sunrise', /Sunrise set\./], ['2026-06-20T18:00:00Z', 'pink', /That's a wrap/]].map(([at, sky, words], i) => async () => {
     const { ctx, s, page } = await open({ at, fid: 'edc-lv-2026', scheme: i % 2 ? 'dark' : 'light' });
-    check(s.sky === sky && words.test(s.text) && s.scene === 'speedway' && s.loaded, `Today at ${at}: sky ${s.sky} (want ${sky}), "${s.text.slice(0, 90)}"`);
+    check(s.sky === sky && words.test(s.text) && s.scene === 'photo' && s.art === undefined && s.loaded, `Today at ${at}: sky ${s.sky} (want ${sky}), "${s.text.slice(0, 90)}"`);
     if (sky === 'night') {
       check(/\d sets playing right now/.test(s.text), 'the night says how many sets are on');
       check(await page.locator('[data-np-night-bars] .now').count() === 1, 'one bar marks this moment');
     }
     await ctx.close();
   }),
-  // No print: the photo. No photo either, or a lost file: the crowd.
-  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-arizona-2026' }); check(s.scene === 'photo' && s.loaded, `a festival with a photo and no print shows ${s.scene}`); await ctx.close(); },
-  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026' }); check(s.scene === 'crowd' && s.loaded, `a festival with neither shows ${s.scene}`); await ctx.close(); },
-  async () => { const { ctx, s } = await open({ at: '2026-12-28T18:00:00Z', fid: 'lights-all-night-2026', block: '**/festival-prints/fairpark.webp' }); check(s.scene === 'photo' && s.loaded, `a lost print falls back to ${s.scene}`); await ctx.close(); },
+  // A lost photo or print falls to the next picture, and the print never repeats the photo.
+  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026' }); check(s.scene === 'photo' && s.art === 'decadence-colorado' && s.sky === 'teal' && s.loaded, `Decadence Colorado shows ${s.scene} over ${s.art} under ${s.sky}`); await ctx.close(); },
+  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026', block: '**/festival-art/decadence-colorado-2026.webp' }); check(s.scene === 'decadence-colorado' && s.loaded, `a lost photo falls back to ${s.scene}`); await ctx.close(); },
+  async () => { const { ctx, s } = await open({ at: '2026-12-24T18:00:00Z', fid: 'decadence-colorado-2026', block: '**/festival-prints/decadence-colorado.webp' }); check(s.scene === 'photo' && s.art === undefined && s.loaded, `a lost print leaves ${s.art}`); await ctx.close(); },
+  // Every listed festival has a real photo; one with no print of its own keeps the photo alone.
   async () => {
-    const ctx = await browser.newContext(); const page = await ctx.newPage(); await page.goto(`${BASE}/festival-prints/crowd.webp`);
+    const { ctx, page } = await open({ at: '2026-12-24T18:00:00Z', fid: 'edc-lv-2026' });
+    const gaps = await page.evaluate(() => window.FESTIVALS_REGISTRY.map(e => e.config.id).filter(id => !festivalPhotos(id).length));
+    check(gaps.length === 0, `no photo: ${gaps.join(', ')}`);
+    await ctx.close();
+  },
+  async () => {
+    const ctx = await browser.newContext(); const page = await ctx.newPage(); await page.goto(`${BASE}/festival-prints/acl.webp`);
     for (const f of files) {
-      const clear = await page.evaluate(async src => { const i = new Image(); i.src = src; await i.decode(); const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; const g = c.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, i.width, 12).data; let k = 0; for (let p = 3; p < d.length; p += 4) if (d[p] < 20) k++; return k / (d.length / 4); }, `/festival-prints/${f}.webp`);
+      const [clear, ratio] = await page.evaluate(async src => { const i = new Image(); i.src = src; await i.decode(); const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; const g = c.getContext('2d'); g.drawImage(i, 0, 0); const d = g.getImageData(0, 0, i.width, 12).data; let k = 0; for (let p = 3; p < d.length; p += 4) if (d[p] < 20) k++; return [k / (d.length / 4), i.width / i.height]; }, `/festival-prints/${f}.webp`);
       check(clear > 0.5, `${f}.webp has no clear sky at the top (${Math.round(clear * 100)}%)`);
+      const said = +(listed.find(n => n[0] === f) || [])[1];
+      check(Math.abs(said - ratio) < 0.02 && ratio >= 2.1, `${f}.webp is ${ratio.toFixed(2)} wide, PRINTS_BY_SKY says ${said}`);
     }
     await ctx.close();
   },

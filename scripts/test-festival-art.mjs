@@ -24,13 +24,11 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 let checks = 0, failed = 0;
 const check = (ok, msg) => { checks++; if (!ok) { failed++; console.log(`  ✗  ${msg}`); } };
 
-const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 540 * 1024;   // 80 tiles at ~6.7 KB (2026-12-13: five 2027 editions got Commons or 2026 art; was 492 KiB for 75, 484 for 72, 432 for 55)
+const TILE_BUDGET = 16 * 1024, TOTAL_BUDGET = 570 * 1024;   // 83 tiles at ~6.7 KB (2026-12-29: Jackpot and EDC Thailand 2027 joined, and photos replaced flat key art; was 540 KiB for 80. 2026-12-13: five 2027 editions got Commons or 2026 art; was 492 KiB for 75, 484 for 72, 432 for 55)
 // Every listed festival carries art (Jake 2026-10-18: "a visual based app,
 // lots of photos"). A festival allowed the tinted letter tile goes here, with
 // why.
 const FALLBACK = {   // 2026-12-18: FVDED and EDC Orlando 2027 got festival-site art on Jake's pick
-  'jackpot-2026': 'no photo cleared for reuse yet (2026-12-23); shows the letter tile until one is',
-  'edc-thailand-2027': 'no photo picked for 2027 yet (2026-12-24); shows the letter tile until one is',
 };
 // Sat Oct 17, 4 pm ET: III Points is live.
 const AT = "2026-10-17T20:00:00Z";

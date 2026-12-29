@@ -192,11 +192,8 @@ function homeOwnsMe(item) {
 // A real photo of the festival first: its own card, then its open gallery. The
 // app's night scene stands in when there is none, never another festival.
 function _homePhotos(series, id, year) {
-  const art = window.PLURSKY_FESTIVAL_ART || {};
-  const ids = [id, ...Object.keys(art).filter(k => _homeSeries(k) === series).sort().reverse()].filter(k => k && art[k]);
-  const card = kind => { const k = ids.find(x => (art[x].kind === "photo") === kind); const r = k && festivalArtFor(k); return r && r.card ? `./${r.card}` : null; };
-  const pic = typeof festivalPhotoFor === "function" ? festivalPhotoFor(series, year) : null;
-  return [card(true), pic && pic.src, card(false), "./night-fog.webp"].filter(Boolean);
+  const pic = typeof festivalPhotoFor === "function" ? festivalPhotoFor(series, year) : null, art = festivalArtFor(id);
+  return [...festivalPhotos(id), pic && pic.src, art && art.card ? `./${art.card}` : null, "./night-fog.webp"].filter(Boolean);
 }
 function HomePhoto({ item, eager }) {
   const list = _homePhotos(item.series, item.id, item.year);

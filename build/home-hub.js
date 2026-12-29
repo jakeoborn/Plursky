@@ -227,15 +227,9 @@ function homeOwnsMe(item) {
   return !!item && item.kind !== "peek" && !!item.entry && landingCanEnter(item.entry, Date.now(), !!window._isPlusSub?.()) && festivalCanBeActive(item.entry);
 }
 function _homePhotos(series, id, year) {
-  var art = window.PLURSKY_FESTIVAL_ART || {};
-  var ids = [id, ...Object.keys(art).filter(k => _homeSeries(k) === series).sort().reverse()].filter(k => k && art[k]);
-  var card = kind => {
-    var k = ids.find(x => art[x].kind === "photo" === kind);
-    var r = k && festivalArtFor(k);
-    return r && r.card ? `./${r.card}` : null;
-  };
-  var pic = typeof festivalPhotoFor === "function" ? festivalPhotoFor(series, year) : null;
-  return [card(true), pic && pic.src, card(false), "./night-fog.webp"].filter(Boolean);
+  var pic = typeof festivalPhotoFor === "function" ? festivalPhotoFor(series, year) : null,
+    art = festivalArtFor(id);
+  return [...festivalPhotos(id), pic && pic.src, art && art.card ? `./${art.card}` : null, "./night-fog.webp"].filter(Boolean);
 }
 function HomePhoto({
   item,
