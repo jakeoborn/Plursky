@@ -4,9 +4,9 @@
 //   - exactly the editions pastPageIds() names have a page, and no other;
 //   - each page's schedule lists every set the edition file holds (day,
 //     stage, start), and its lineup every act, so nothing is dropped or added;
-//   - the source is said in the intro: an unofficial source by name, and a
-//     lineup-only edition says set times were not verified and prints no
-//     schedule;
+//   - a year with set times never says where they were read and never calls
+//     them official; a lineup-only edition links its lineup source, says set
+//     times were not verified and prints no schedule;
 //   - canonical, h1 and title name the edition; every internal link lands on
 //     a file on disk; each page opens its edition in Plursky;
 //   - sitemap-past.xml lists exactly the pages in search + the index, robots.txt points
@@ -32,6 +32,21 @@ check(want.size > 700, `only ${want.size} editions qualify for a page`);
 for (const id of want) check(dirs.has(id), `${id} qualifies but has no page`);
 for (const d of dirs) check(want.has(d), `past/${d}/ is not an edition that qualifies`);
 
+// Everything the record says about where its set times were read: each link, and
+// the words that would name a source or call the times official.
+function sourceSaid(ed, html) {
+  const out = [], pv = ed.provenance || {};
+  const urls = [pv.source?.url, pv.official, pv.sources?.scheduleSource?.url, pv.billedWithoutTime?.lineupSource?.url,
+    ...(pv.captures || []).flatMap(c => [c.archivedUrl, c.imageArchivedUrl, c.pageArchivedUrl, c.url, c.pageUrl, c.foundAt]), ...(ed.notes || []).flatMap(n => [n.report, n.source])];
+  const hrefs = new Set([...html.matchAll(/href="([^"]+)"/g)].map(m => unesc(m[1])));
+  for (const u of urls) if (u && hrefs.has(u)) out.push(`links ${u}, where the set times were read`);
+  if (html.includes('id="src-h"')) out.push('a year with set times has a source section');
+  const said = html.slice(html.indexOf('<main>')).replace(/<li>[\s\S]*?<\/li>/g, ' ').replace(/<[^>]+>/g, ' ');
+  const word = /clashfinder|community source|official (schedule|set times|timetable|times)|own timetable|\b(set times|schedule|timetable|times?|stage|set) (are |is |was |were )?(read )?from\b|the source\b|wayback machine/i.exec(said);
+  if (word) out.push(`says where its set times were read: "${word[0]}"`);
+  return out;
+}
+
 function problems(row, html) {
   const out = [];
   const ed = H(`editions/${row.id}.json`);
@@ -56,16 +71,18 @@ function problems(row, html) {
   }
   if (!html.includes(`href="/?tab=past&amp;edition=${row.id}"`)) out.push('no Open in Plursky link');
   const intro = (/<p class="intro">([\s\S]*?)<\/p>/.exec(html) || [])[1] || '';
-  // Jake, 2026-12-27: the source is credited in the Sources section and nowhere above it.
+  // Jake, 2026-12-29: "remove any recognition of where we got timetables". A
+  // lineup-only year credits its lineup source in one section and nowhere above it.
   const srcAt = html.indexOf('<section aria-labelledby="src-h">');
-  if (row.unofficialSource) {
+  if (timed) out.push(...sourceSaid(ed, html));
+  else if (row.unofficialSource) {
     const name = esc(row.unofficialSource.name), above = html.slice(html.indexOf('<main>'), srcAt).replace(/<[^>]+>/g, ' ');
-    if (srcAt < 0 || !html.slice(srcAt).includes(name)) out.push(`Sources does not name ${row.unofficialSource.name}`);
-    if (above.includes(name)) out.push(`names ${row.unofficialSource.name} above Sources`);
-    if (row.unofficialSource.kind !== 'festival_site' && row.unofficialSource.kind !== 'schedule_graphic' && /official schedule printed|official lineup/i.test(intro)) out.push('intro calls a schedule read elsewhere official');
+    if (srcAt < 0 || !html.slice(srcAt).includes(name)) out.push(`Lineup source does not name ${row.unofficialSource.name}`);
+    if (above.includes(name)) out.push(`names ${row.unofficialSource.name} above Lineup source`);
+    if (/official lineup/i.test(intro)) out.push('intro calls a lineup read elsewhere official');
   }
   if (/fan-made/i.test(html)) out.push('page says "fan-made"');
-  // Jake, 2026-12-11: "Don't say unofficial". The source is named, the word never shown.
+  // Jake, 2026-12-11: "Don't say unofficial". The word is never shown.
   if (/unofficial/i.test(html)) out.push('page says "unofficial"');
   if (!timed && !intro.includes('Set times were not verified')) out.push('lineup-only intro does not say set times were not verified');
   if (!timed && html.includes('id="sched-h"')) out.push('lineup-only page prints a schedule');
@@ -206,8 +223,9 @@ if (sample) {
   const [row, html] = sample;
   const MUTANTS = [
     ['a dropped set', h => h.replace(/\n      <li><time [^\n]*/, '')],
-    ['the source unnamed', h => { const at = h.indexOf('id="src-h"'); return h.slice(0, at) + h.slice(at).replaceAll(row.unofficialSource.name, 'a source'); }],
-    ['the source named in the intro', h => h.replace('<p class="intro">', `<p class="intro">From ${row.unofficialSource.name}. `)],
+    ['the timetable linked', h => h.replace('</main>', `<a href="${H(`editions/${row.id}.json`).provenance.source.url.replace(/&/g, '&amp;')}">x</a></main>`)],
+    ['the timetable named', h => h.replace('<p class="intro">', '<p class="intro">The day, stage and time of each set are from Clashfinder. ')],
+    ['the times called official', h => h.replace('<p class="intro">', "<p class=\"intro\">As the festival's official schedule printed them. ")],
     ['a dropped act', h => h.replace(/(<section aria-labelledby="lineup-h">[\s\S]*?)\n      <li>[^\n]*/, '$1')],
     ['the word unofficial', h => h.replace('<p class="intro">', '<p class="intro">Unofficial. ')],
     ['a dead link', h => h.replace('href="/past/"', 'href="/pasts/"')],
@@ -224,15 +242,6 @@ if (sample) {
   const cf = byId.get('creamfields-2011'), ch = readFileSync(join(ROOT, 'past/creamfields-2011/index.html'), 'utf8');
   check(problems(cf, ch.replace('<span class="on">Sunday, Cream</span>', '')).length > 0, 'mutation not caught: a printed day and stage left out');
   check(problems(cf, ch.replace('<span class="on">Sunday, Cream</span>', '<span class="on">Saturday, Cream</span>')).length > 0, 'mutation not caught: a wrong day beside an act');
-}
-{ // Every report a note rests on is linked on its page.
-  let n = 0;
-  for (const row of idx) { const f = join(ROOT, 'past', row.id, 'index.html'), ep = join(ROOT, 'data/historical/editions', `${row.id}.json`);
-    if (!existsSync(f) || !existsSync(ep)) continue;
-    const reps = (JSON.parse(readFileSync(ep, 'utf8')).notes || []).map(x => x.report).filter(Boolean); if (!reps.length) continue;
-    const html = readFileSync(f, 'utf8');
-    for (const r of reps) { n++; check(html.includes(`href="${r}"`), `${row.id}: a note rests on ${r}, which the page does not link`); } }
-  check(n >= 8, `expected the Summerfest reports, found ${n}`);
 }
 { // A shared bill's start shown as each act's own time must fail.
   const row = idx.find(r => r.id === 'summerfest-2022'), html = row && readFileSync(join(ROOT, 'past', row.id, 'index.html'), 'utf8');
@@ -269,4 +278,4 @@ if (sample) {
 }
 
 if (failed) { console.log(`✗ past pages: ${failed} of ${checks} checks failed`); process.exit(1); }
-console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, sources named, links resolve, sitemap + robots, festival pages link them; 15 mutations caught)`);
+console.log(`✓ past pages: ${checks} checks (${dirs.size} edition pages, every set and act, no timetable source named, links resolve, sitemap + robots, festival pages link them; 16 mutations caught)`);

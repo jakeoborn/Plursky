@@ -59,10 +59,10 @@ export function sourceDate(edition) {
     return /^\d{4}-\d{2}-\d{2}$/.test(at) ? { date: at, label: null } : null;
   }
   const latest = pv.extractionMethod === 'official_sources';
-  // A lineup or timetable read elsewhere claims nothing here: the edition's own
-  // page lists where it was read, under Sources (Jake, 2026-12-27).
+  // Set times never say where they were read (Jake, 2026-12-29); only a lineup
+  // read from the festival itself carries a label.
   return { date: `${ts.slice(0, 4)}-${ts.slice(4, 6)}-${ts.slice(6, 8)}`,
-    label: pv.unofficial ? (pv.source?.kind === 'festival_site' ? 'From the festival\'s own timetable' : null) : latest ? 'From official sources' : 'Official source archived' };
+    label: pv.unofficial || edition.completeness !== 'lineup_only' ? null : latest ? 'From official sources' : 'Official source archived' };
 }
 
 function emptyDaysOf(id, root) {
@@ -105,7 +105,7 @@ export function pastEditionsFor(id, root = ROOT) {
         // Only such an edition adds the key, so every other page keeps its fp.
         ...(e.missingStages && { missingStages: e.missingStages }),
         // An unofficial lineup names its source; only such an edition adds the key.
-        ...(e.unofficialSource && { unofficial: e.unofficialSource.name, ...(e.unofficialSource.kind === 'festival_site' && { ownSite: true }) }),
+        ...(e.unofficialSource && { unofficial: e.unofficialSource.name }),
         // A 2026 edition kept from the app's own live schedule; only such an
         // edition adds the key.
         ...(e.liveSource && { liveSource: e.liveSource }),

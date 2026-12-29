@@ -208,7 +208,8 @@ function statusOf(cfg, today = festivalToday(cfg, NOW_MS)) {
 // The schedule grid: the same acts schedule.json ships, grouped (weekend,)
 // day, then stage, rendered INLINE at build time (never client-fetched)
 // because these stubs are the only HTML a crawler sees. Source honesty mirrors
-// the data: an unofficial scheduleSource says so on the page rather than
+// the data: a schedule is never called official, and the page does not say
+// where it was read (Jake, 2026-12-29), rather than
 // letting the page overclaim.
 function scheduleGrid(entry, dates, blocks) {
   const cfg = entry.config;
@@ -261,12 +262,8 @@ function scheduleGrid(entry, dates, blocks) {
       return fold({ kind: 'day', head, count: dayActs.length, body: dayBody, open, ymd });
     }).join('\n');
   }).filter(Boolean).join('\n');
-  const src = cfg.scheduleSource;
-  const srcNote = src && src.official === true
-    ? 'Official set times.'
-    // Bounded to OUR provenance and OUR behaviour. "the moment it drops" said the
-    // official grid had not dropped — a publisher-state claim we cannot source.
-    : 'Set times gathered from community sources. Plursky shows the official schedule once it has one.';
+  // Never where the times were read, official or not (Jake, 2026-12-29).
+  const srcNote = 'Set times can change on the day.';
   return `
   <section aria-labelledby="schedule-h">
     <h2 id="schedule-h">${esc(cfg.name)} schedule &amp; set times</h2>
@@ -304,9 +301,8 @@ function stageProgrammingSection(entry) {
   return `
   <section aria-labelledby="stage-programming-h" class="stage-programming">
     <h2 id="stage-programming-h">Friday &amp; Saturday stage schedules</h2>
-    <p class="note">Set times from III Points' official "Updated set times for the weekend" grids, published October 16 on the festival's Instagram. Both days, 13 stages and 231 intervals. The Saturday RC95 close reflects that update: Charlotte de Witte 1:30 – 2:45 AM, then 999999999 2:45 – 4:00 AM.</p>
+    <p class="note">Both days, 13 stages and 231 sets, including the October 16 update. The Saturday RC95 close reflects it: Charlotte de Witte 1:30 – 2:45 AM, then 999999999 2:45 – 4:00 AM.</p>
     <p class="note">Times are local to Miami (EDT). Midnight belongs to the preceding festival night: Friday 12:00 AM is early Saturday; Saturday 12:00 AM is early Sunday. The venue map is still pending.</p>
-    <p class="note"><a href="${esc(data.source.url)}">III Points on Instagram</a> · source: official III Points "Updated set times for the weekend" grid</p>
 ${[1,2].map(day => `    <h3>${day === 1 ? 'Friday, October 16' : 'Saturday, October 17'}</h3>
 ` + data.stages.map(stage => {
     const block = stage.days.find(d => d.day === day);
@@ -769,10 +765,7 @@ function editionSummary(e) {
   return e.lineupOnly
     ? e.unofficial ? `${actsN(e.artists)}. Set times not verified for this edition.`
       : `${actsN(e.artists)} from the official lineup. Set times not verified for this edition.`
-    : e.unofficial && e.ownSite ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time from the festival's own timetable.`
-    : e.unofficial ? `${e.sets} sets on ${e.stages} stages, with the day, stage and time of each.`
-    : e.liveSource ? `${e.sets} sets on ${e.stages} stages, the schedule Plursky showed during the festival, read from ${e.liveSource.official ? "the festival's own schedule" : esc(e.liveSource.site)}.`
-    : `${e.sets} sets on ${e.stages} stages, with the day, stage and time the festival's official schedule printed.${e.missingStages ? ` Selected stages: the official schedule also listed ${missingList(e.missingStages)}, not included yet.` : ''}`;
+    : `${e.sets} sets on ${e.stages} stages, with the day, stage and time of each.${e.missingStages ? ` Some stages only: set times for ${missingList(e.missingStages)} are not included yet.` : ''}`;
 }
 
 // A festival not open in Plursky yet (a gated entry, usually next year's)
@@ -780,8 +773,8 @@ function editionSummary(e) {
 // past edition, with its own dates and the date of its source (sourceDate), and
 // kept apart from everything this page says about the upcoming edition.
 // A dates-only year (no lineup in the library yet) is never the look-back.
-// A source that listed acts for only part of the run says so beside the dates.
-const listedNote = (e) => e.listedDays ? ` (the source listed ${e.listedDays.n} of the ${e.listedDays.of} days)` : '';
+// An edition with acts for only part of the run says so beside the dates.
+const listedNote = (e) => e.listedDays ? ` (${e.listedDays.n} of the ${e.listedDays.of} days listed)` : '';
 const lookBackOf = (entry, editions) => entry.available ? null : editions.find(e => !e.datesOnly) || null;
 // Photos: the series' openly licensed gallery (data/festival-gallery.js),
 // each with its author, licence and Commons page under it. Never
@@ -1060,9 +1053,8 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
   // so "yes, times are published" and an actual grid can never disagree. A
   // festival with no times gets the honest answer, not a softer one.
   if (stageProgrammingFor(cfg.id)?.scope === 'official-set-times') {
-    items.push({q: `Have the ${cfg.name} set times been announced?`, a: 'Yes. Both days of the stage timetable are on this page: 231 sets on 13 stages, from III Points\' official updated set-time grids published October 16.'});
+    items.push({q: `Have the ${cfg.name} set times been announced?`, a: 'Yes. Both days of the stage timetable are on this page: 231 sets on 13 stages, including the October 16 update.'});
   } else if (hasTimes) {
-    const src = cfg.scheduleSource;
     // "full" only when every billed act has a time; otherwise say what is here (f56).
     // cfg.stageScope festivals may have programming outside the published grid,
     // so even a complete grid is "the published timetable", never "the full
@@ -1070,12 +1062,9 @@ function faqItems(entry, { names, hasTimes, allTimed, stages, blocks, plate, lea
     const schedLead = allTimed ? (cfg.stageScope ? `The published ${cfg.name} timetable is` : `The full ${cfg.name} schedule is`) : `The ${cfg.name} set times Plursky has are`;
     items.push({
       q: `Have the ${cfg.name} set times been announced?`,
-      a: src && src.official === true
-        ? `Yes. ${schedLead} on this page, day by day and stage by stage, from the official times.`
-        // Stops at where OUR times came from. "until the official grid is
-        // published" asserted the publisher had not published one — the same
-        // defect class as reporting our data absence as their silence.
-        : `Yes. ${schedLead} on this page, day by day and stage by stage, gathered from community sources.`,
+      // Never where the times were read, and never what the festival has or
+      // has not published.
+      a: `Yes. ${schedLead} on this page, day by day and stage by stage.`,
     });
   } else if (names.length) {
     // NEUTRAL BY REQUIREMENT. `hasTimes === false` proves only that Plursky has
@@ -1401,7 +1390,8 @@ function stub(entry, statusOverride, lastmod, offerOverride) {
     // (III Points listed 218 acts citing nothing); a festival whose set times
     // came from the same page is already cited by the Set times row.
     cfg.lineupSource && cfg.lineupSource.url && `      <li>Lineup: <a href="${esc(cfg.lineupSource.url)}" rel="noopener">${esc(cfg.lineupSource.url)}</a> (${cfg.lineupSource.official === true ? 'official' : 'community source'})</li>`,
-    src && src.url && `      <li>Set times: <a href="${esc(src.url)}" rel="noopener">${esc(src.url)}</a> (${src.official === true ? 'official' : 'community source'})</li>`,
+    // Set times on this page never say where they were read (Jake, 2026-12-29);
+    // a festival Plursky has no times for still links the festival's own.
     !hasTimes && officialTimes && `      <li>Set times: <a href="${esc(officialTimes.url)}" rel="noopener">${esc(officialTimes.url)}</a> (official)</li>`,
     cfg.mapSource && cfg.mapSource.url && `      <li>Map: <a href="${esc(cfg.mapSource.url)}" rel="noopener">${esc(cfg.mapSource.url)}</a> (official)</li>`,
     editionHours(cfg)?.url && `      <li>Hours: <a href="${esc(cfg.hours.url)}" rel="noopener">${esc(cfg.hours.url)}</a> (official)</li>`,
@@ -2256,7 +2246,7 @@ ${live.map(line).join('\n')}
 - [Festival genres](${ORIGIN}/genres/): artists grouped by genre
 - [Who did you see first?](${ORIGIN}/first/): pick the festivals you went to and see which artists played them early, before they closed the stage
 - [Who played on your birthday?](${ORIGIN}/birthday/): pick a date and see who had the last set of the night at festivals that day, back to 2010
-- [Past festivals](${ORIGIN}/past/): earlier years of each festival, with the lineup, set times where published, and the source
+- [Past festivals](${ORIGIN}/past/): earlier years of each festival, with the lineup, and set times where Plursky has them
 
 ## Optional
 

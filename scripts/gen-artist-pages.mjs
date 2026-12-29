@@ -258,9 +258,11 @@ function artistPage(key) {
   const festBlock = f => {
     const e = cfgOf.get(f.id), cfg = e?.config || {};
     const rows = now.filter(b => b.fest.id === f.id);
-    const src = cfg.scheduleSource || cfg.lineupSource;
+    // Set times never say where they were read (Jake, 2026-12-29); an act with
+    // only a lineup billing still links the lineup.
+    const src = rows.some(b => b.start) ? null : cfg.lineupSource;
     const srcLine = src?.url
-      ? `${cfg.scheduleSource?.url && rows.some(b => b.start) ? 'Set times' : 'Lineup'} from <a href="${esc(src.url)}" rel="noopener">${src.official === true ? 'the official site' : 'a community source'}</a>.`
+      ? `Lineup from <a href="${esc(src.url)}" rel="noopener">${src.official === true ? 'the official site' : 'a community source'}</a>.`
       : '';
     const head = hasFestPage(f.id) ? `<a href="/f/${esc(f.id)}/">${esc(f.name)}</a>` : esc(f.name);
     return `    <h3>${head}</h3>
@@ -341,7 +343,7 @@ ${r.was ? `  <p class="note">Formerly billed as ${esc(r.was)}.</p>\n` : ''}${fac
   </div></div>
 </div></div>
 <div class="wrap">
-${seasonHtml}${look}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as they were printed at the time. Each year's page lists where its times come from under Sources. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
+${seasonHtml}${look}${facts ? musicHtml(name, facts, L) : ''}${history ? `  <section aria-labelledby="hist-h">\n    <h2 id="hist-h">Festival history in Plursky's records</h2>\n${history}  </section>\n` : ''}${partners.length ? `  <section aria-labelledby="with-h">\n    <h2 id="with-h">Billed with</h2>\n    <ul class="partners">\n${partners.map(([k, n]) => `      <li>${link(k)} <span class="note">${n} set${n === 1 ? '' : 's'}</span></li>`).join('\n')}\n    </ul>\n  </section>\n` : ''}${matesHtml}${archived ? `  <p class="note foot">Past schedules are shown as they were printed at the time. They may differ from what was played on the night.</p>\n` : ''}  <footer><p><a href="/artists/">All artists</a> · <a href="/welcome/#festivals">All festivals</a> · <a href="${appStoreHref('web-artist')}">Get the app</a>${photo ? ` · <a href="/photo-credits.html#a-${esc(key)}">Photo credit</a>` : ''}</p></footer>
 </div>
 </main>`;
   return { title, desc, url, ld: [ld, crumbs], body, listed: pageListed(a, careers.festivals) };
@@ -479,7 +481,7 @@ ${L.facts.map(f => `      <div data-fact="${f.k}"><dt>${esc(f.label)}</dt><dd>${
   // The map above already gives each festival and year; the full timelines open on request.
   const n = L.festivals.length;
   const fests = n ? `    <details class="more"><summary>Year by year at ${n === 1 ? esc(L.festivals[0].name) : `${n} festivals`}</summary>
-    <p class="note">Each year's stages and start times. The arrow compares that year's latest set with the year before's. Times are as each source printed them, in the festival's own time zone.</p>
+    <p class="note">Each year's stages and start times. The arrow compares that year's latest set with the year before's. Times are in the festival's own time zone.</p>
     <div class="fests">
 ${L.festivals.map(festTimeline).join('')}    </div>
     </details>

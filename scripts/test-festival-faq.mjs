@@ -43,11 +43,10 @@ const BANNED_PUBLISHER_CLAIMS = [
 ];
 const NO_TIMES_HEAD = 'Plursky does not have set times for ';
 const NO_TIMES_TAIL = ' The announced lineup is listed on this page; the schedule will appear here when it is available.';
-// A page whose schedule note names community provenance must keep its set-times
-// answer bounded to that provenance.
-const COMMUNITY_NOTE = 'Set times gathered from community sources.';
-const COMMUNITY_TAIL = ', gathered from community sources.';
-let neutralSeen = 0, communitySeen = 0, countSeen = 0;
+// A page with set times never says where they were read and never calls them
+// official (Jake, 2026-12-29).
+const SOURCE_SAID = /community sources?|official (set )?times|official schedule|clashfinder|set times from/i;
+let neutralSeen = 0, timedSeen = 0, countSeen = 0;
 
 const decode = (s) => String(s)
   .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
@@ -92,7 +91,6 @@ for (const id of pages) {
 
   const hasSchedule = /id="schedule-h"/.test(html);
   const hasStages = /id="stages-h"/.test(html);
-  const isCommunity = text.includes(COMMUNITY_NOTE);
 
   // The rule is about the PAGE, not only its structured data. Sweeping the
   // rendered text as well means a publisher-state claim in ordinary prose — a
@@ -132,17 +130,8 @@ for (const id of pages) {
       if (/^Yes\./.test(answer)) {
         if (!hasSchedule) fail(`${id}: claims set times are published with no rendered schedule grid`);
         else ok();
-        // A community-sourced answer may say where OUR times came from. It may
-        // not go on to characterise the publisher's own grid.
-        if (isCommunity) {
-          if (!answer.endsWith(COMMUNITY_TAIL)) {
-            fail(`${id}: the community-sourced answer must stop at its own provenance — got "…${answer.slice(-80)}"`);
-          } else { ok(); communitySeen++; }
-        } else if (/community sources/i.test(answer)) {
-          // The reverse drift: the schedule note went official and an answer
-          // kept the old provenance (III Points, 2026-10-07).
-          fail(`${id}: the schedule is not community-sourced, but the set-times answer says "community sources"`);
-        } else ok();
+        if (SOURCE_SAID.test(answer)) fail(`${id}: the set-times answer says where the times were read — "${answer.slice(0, 160)}"`);
+        else { ok(); timedSeen++; }
       } else {
         if (hasSchedule) fail(`${id}: gives the no-ingested-times answer while rendering a schedule grid`);
         else ok();
@@ -176,10 +165,10 @@ if (!neutralSeen) {
   fail('no page exercised the neutral no-ingested-times branch — the neutrality rule is UNPROVEN, not satisfied');
 } else ok();
 
-// Same control for the community-sourced branch: if no page reaches it, the
-// source-bound above passed only because it never ran.
-if (!communitySeen) {
-  fail('no page exercised the community-sourced branch — its source-bound is UNPROVEN, not satisfied');
+// Same control for the answers with set times: if no page has one, the
+// no-source rule above passed only because it never ran.
+if (!timedSeen) {
+  fail('no page answered with set times — the no-source rule is UNPROVEN, not satisfied');
 } else ok();
 
 // The by-day answer and the search description name acts. Each must sit in the

@@ -328,12 +328,15 @@ function checkPage(entry, html, { verified }) {
     }
   }
 
-  // Sources: a page that lists acts names where they came from. Lineup-only
-  // festivals had no Sources row at all (III Points listed 218 acts citing
-  // nothing), so a lineup needs a Lineup row or a Set times row.
+  // Sources: a page that lists acts and no set times names where the lineup came
+  // from. A page with set times never says where they were read, and never calls
+  // them official (Jake, 2026-12-29).
   const sources = section(html, 'sources-h') || '';
   const cites = (label) => new RegExp(`<li>${label}: <a href="https?://`).test(sources);
-  if (names.length && !cites('Lineup') && !cites('Set times')) out.push('lists acts but Sources names no lineup or set-times source');
+  const timesHere = !!section(html, 'schedule-h');
+  if (names.length && !timesHere && !cites('Lineup') && !cites('Set times')) out.push('lists acts but Sources names no lineup or set-times source');
+  if (timesHere && cites('Set times')) out.push('Sources names where the set times were read');
+  if (timesHere && /set times (gathered )?from |official set times|community source/i.test(section(html, 'schedule-h'))) out.push('the schedule says where its set times were read');
   // A preview with no lineup still points at the festival itself: its OWN
   // site, not merely some external link. Once Watch & listen carries
   // Instagram/X links, "any external link" stopped meaning "the festival".
@@ -454,7 +457,7 @@ const mutants = [
   ['a walk-time sentence on unverified geometry', unverified, (h) => h.replace('</main>', `${WALK}\n</main>`), false],
   // A lineup-only page losing its only source line, and a preview losing its
   // only official link.
-  ['an acts page with both source rows dropped', byId('iii-points-2026'), (h) => h.replace(/\n\s*<li>(?:Lineup|Set times): [^\n]*<\/li>/g, ''), false],
+  ['a lineup page with its source row dropped', REG.find(e => { const h = pageOf(e.config.id); return h.includes('<li>Lineup: ') && !h.includes('id="schedule-h"'); }), (h) => h.replace(/\n\s*<li>(?:Lineup|Set times): [^\n]*<\/li>/g, ''), false],
   ['an empty preview with its official links dropped', byId('coachella-2027'), (h) => h.replace(/<a href="https:\/\/www\.coachella\.com\/[^"]*"[^>]*>[^<]*<\/a>/g, 'coachella'), false], // site AND maps page
   // A lineup-only past edition relabelled with the zero its sets list happens to hold.
   ['a lineup-only past edition shown as "0 sets"', byId('nocturnal-wonderland-2026'), (h) => h.replace(', set times not verified</li>', ', 0 sets</li>'), false],
@@ -482,6 +485,8 @@ const mutants = [
   ['offers dropped on an upcoming edition with a ticket link', withOffers, (h) => editEvent(h, e => { delete e.offers; }), false],
   ['offers on an edition that has ended', endedWithTickets, (h) => editEvent(h, e => { e.offers = { '@type': 'Offer', url: endedWithTickets.config.officialEvent.tickets }; }), false],
   ['the old "Sources last checked on" line back', withLineup, (h) => h.replace('<h1>', '<p>Sources last checked on 2026-12-04.</p><h1>'), false],
+  ['a Set times row back under Sources', REG.find(e => pageOf(e.config.id).includes('id="schedule-h"')), (h) => h.replace(/(id="sources-h">Sources<\/h2>\n\s*<ul>)/, '$1\n      <li>Set times: <a href="https://example.com/">x</a> (community source)</li>'), false],
+  ['a schedule called official', REG.find(e => pageOf(e.config.id).includes('id="schedule-h"')), (h) => h.replace(/(id="schedule-h">[^\n]*\n\s*<p class="note">)/, '$1Official set times. '), false],
   ['a check date back on a Sources row', withLineup, (h) => h.replace('(official)', '(official, checked 2026-12-04)'), false],
   // f56: the act count and the "full" claims.
   ['the act count printed as "artists"', withLineup, (h) => h.replace(/(\d+) acts announced/, '$1 artists announced'), false],
