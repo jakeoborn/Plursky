@@ -118,26 +118,34 @@ async function selfTest() {
   const brokenOk = (c, m) => { broken++; ok(c, `BROKEN FIXTURE: ${m}`); };
   const quiet = [];
   const W = [{ id: "countdown-nye-2026", url }];
+  // A copy of the data file with the switch set either way, so the probe cases
+  // hold whether or not the real festival's times are in yet.
+  const { mkdirSync, writeFileSync } = await import("node:fs");
+  const real = readFileSync(join(ROOT, "data", "festivals", "countdown-nye-2026.js"), "utf8");
+  const rootWith = tba => {
+    const dir = mkdtempSync(join(tmpdir(), "settimes-root-"));
+    mkdirSync(join(dir, "data", "festivals"), { recursive: true });
+    writeFileSync(join(dir, "data", "festivals", "countdown-nye-2026.js"), real.replace(/scheduleTBA: (true|false)/, `scheduleTBA: ${tba}`));
+    return dir;
+  };
+  const pending = rootWith(true), imported = rootWith(false);
+  const run = () => runWatches(W, { root: pending, log: x => quiet.push(x) });
   try {
     ok(verdict(3) === "pending" && verdict(0) === "live" && verdict(1) === "error" && verdict(-1) === "error", "verdict table");
-    ok(scheduleTBA("countdown-nye-2026") === true, "Countdown is not pending in its data file; the watch would never arm");
-    mode = "404";      ok((await runWatches(W, { log: x => quiet.push(x) })) === 0, "unpublished page (404) turned red");
+    ok(scheduleTBA("countdown-nye-2026", pending) === true && scheduleTBA("countdown-nye-2026", imported) === false, "the scheduleTBA switch is not read from the data file");
+    mode = "404";      ok((await run()) === 0, "unpublished page (404) turned red");
     // Deliberately broken fixtures: each must turn the step red.
-    mode = "live";     brokenOk((await runWatches(W, { log: x => quiet.push(x) })) === 1, "published set times stayed green");
+    mode = "live";     brokenOk((await run()) === 1, "published set times stayed green");
     ok(quiet.some(l => /OFFICIAL SET TIMES ARE LIVE/.test(l)), "the live line is not printed");
-    mode = "500";      brokenOk((await runWatches(W, { log: x => quiet.push(x) })) === 1, "a site error read as pending");
-    mode = "relayout"; brokenOk((await runWatches(W, { log: x => quiet.push(x) })) === 1, "a published page that does not parse read as pending");
+    mode = "500";      brokenOk((await run()) === 1, "a site error read as pending");
+    mode = "relayout"; brokenOk((await run()) === 1, "a published page that does not parse read as pending");
     // Disarm: a festival whose data says the times are in is not probed at all.
-    const fake = mkdtempSync(join(tmpdir(), "settimes-root-"));
-    try {
-      const src = readFileSync(join(ROOT, "data", "festivals", "countdown-nye-2026.js"), "utf8").replace("scheduleTBA: true", "scheduleTBA: false");
-      const { mkdirSync, writeFileSync } = await import("node:fs");
-      mkdirSync(join(fake, "data", "festivals"), { recursive: true });
-      writeFileSync(join(fake, "data", "festivals", "countdown-nye-2026.js"), src);
-      mode = "live";
-      ok(src.includes("scheduleTBA: false") && (await runWatches(W, { root: fake, log: x => quiet.push(x) })) === 0, "an imported festival is still watched");
-    } finally { rmSync(fake, { recursive: true, force: true }); }
-  } finally { srv.close(); }
+    mode = "live";
+    ok((await runWatches(W, { root: imported, log: x => quiet.push(x) })) === 0, "an imported festival is still watched");
+  } finally {
+    srv.close();
+    for (const dir of [pending, imported]) rmSync(dir, { recursive: true, force: true });
+  }
   for (const f of fails) console.log(`  ✗  ${f}`);
   console.log(`${fails.length ? "✗" : "✓"} set-times watch: ${checks - fails.length}/${checks} checks, ${broken - fails.filter(f => f.startsWith("BROKEN")).length}/${broken} broken fixtures turn it red`);
   return fails.length ? 1 : 0;
