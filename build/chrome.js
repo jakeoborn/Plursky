@@ -3084,45 +3084,43 @@ function festivalArtFor(id) {
   var rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
-var FESTIVAL_PRINTS = {
-  "lights-all-night": {
-    art: "fairpark",
-    wide: true,
-    sky: "red",
-    focus: "50%"
-  },
-  "edc-lv": {
-    art: "speedway",
-    sky: "pink",
-    focus: "62%"
-  },
-  "ultra-miami": {
-    art: "bay",
-    sky: "teal",
-    focus: "50%"
-  },
-  "coachella": {
-    art: "desert",
-    sky: "orange",
-    focus: "30%"
-  }
+var PRINTS_BY_SKY = {
+  red: `bass-canyon defqon1 dwp:2.27 electric-love:4.33 feq:4.04 forbidden-kingdom governors-ball:4.82
+    groove-cruise:2.2 hard-summer:4.0 ilesoniq:3.24 jackpot:3.59 lights-all-night:3.54 lollapalooza-chile:3.79
+    portola:6.19 sonar:3.49 suenos sziget:4.41 time-warp untold:3.31`,
+  teal: `bass-coast beyond-wonderland-socal bumbershoot:2.99 creamfields crssd-fall:3.42 das-energi:2.21
+    day-zero-tulum decadence-colorado:2.78 dreamstate-socal:4.92 lollapalooza:4.58 lollapalooza-argentina:3.47
+    lost-in-dreams:4.86 lost-lands:5.94 summerfest:3.82 tomorrowland-brasil tomorrowland-thailand:2.46
+    tomorrowland-winter:5.02 ultra-europe:3.39 ultra-miami wobbleland`,
+  orange: `acl:2.27 arc:2.29 awakenings beyond-wonderland-midwest boom-festival:2.77 coachella decadence-arizona:2.2
+    edc-orlando escape-halloween:4.14 fvded:4.55 kappa-futurfestival:2.48 lollapalooza-brasil lollapalooza-india
+    movement:5.04 outside-lands:3.87 sunset-on-the-river:3.92 ubbi-dubbi:4.0 ultra-south-africa:5.97 wasteland`,
+  pink: `beyond-wonderland-gorge bottlerock:2.2 countdown-nye edc-lv edc-mexico edc-thailand electric-forest
+    iii-points lightning-in-a-bottle medusa:4.18 mysteryland:3.34 nocturnal-wonderland ozora parookaville
+    primavera-sound:4.96 project-glow:2.5 shambhala tomorrowland veld:3.03 world-club-dome:4.15`
 };
+var FESTIVAL_PRINTS = {};
+for (var [sky, names] of Object.entries(PRINTS_BY_SKY)) for (var n of names.trim().split(/\s+/)) {
+  var [name, ratio] = n.split(":");
+  FESTIVAL_PRINTS[name] = {
+    art: ratio ? name : null,
+    ratio: +ratio || null,
+    sky,
+    src: ratio ? `./festival-prints/${name}.webp` : null
+  };
+}
 var PRINT_SKIES = ["red", "teal", "orange", "pink"];
 function festivalPrint(id) {
   var series = String(id || "").replace(/-\d{4}$/, "");
   var p = FESTIVAL_PRINTS[series];
-  if (p) return {
-    ...p,
-    src: `./festival-prints/${p.art}.webp`,
-    wideSrc: p.wide ? `./festival-prints/${p.art}-wide.webp` : null
-  };
+  if (p) return p;
   var h = 0;
   for (var ch of series) h = h * 31 + ch.charCodeAt(0) >>> 0;
   return {
     art: null,
+    ratio: null,
     sky: PRINT_SKIES[h % PRINT_SKIES.length],
-    src: null,
-    wideSrc: null
+    src: null
   };
 }
 function printHour(cfg, nowMs = Date.now()) {
@@ -3195,38 +3193,59 @@ function useNativeClockColor(sky, screen) {
     };
   }, [sky, screen]);
 }
+var FESTIVAL_LEAD_PHOTO = {
+  "medusa": 1,
+  "veld": 1,
+  "sziget": 1,
+  "bumbershoot": 1,
+  "bottlerock": 1,
+  "sonar": 1,
+  "ilesoniq": 1,
+  "lollapalooza-brasil": 1,
+  "primavera-sound": 6,
+  "summerfest": 3,
+  "world-club-dome": 1,
+  "edc-lv-2027": 1
+};
+function festivalPhotos(id) {
+  var series = String(id || "").replace(/-\d{4}$/, ""),
+    art = window.PLURSKY_FESTIVAL_ART || {};
+  var card = k => {
+    var r = art[k];
+    return r && r.kind === "photo" && /^festival-art\/[a-z0-9-]+\.webp$/.test(r.card || "") ? `./${r.card}` : null;
+  };
+  var editions = Object.keys(art).filter(k => k !== id && k.replace(/-\d{4}$/, "") === series).sort().reverse();
+  var pics = typeof festivalGalleryFor === "function" ? festivalGalleryFor(id) : [];
+  var shot = n => pics[n - 1] ? festivalGallerySrc(pics[n - 1].file) : null;
+  return [...new Set([shot(FESTIVAL_LEAD_PHOTO[id] || FESTIVAL_LEAD_PHOTO[series] || 0), card(id), ...editions.map(card), shot(1)].filter(Boolean))];
+}
 function PrintScene({
   id,
   eager = false,
-  wide = false
+  photo = false,
+  art = false
 }) {
-  var print = festivalPrint(id);
-  var rec = festivalArtFor(id);
-  var photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? `./${rec.card}` : null;
+  var print = festivalPrint(id),
+    photos = festivalPhotos(id);
   var [failed, setFailed] = React.useState(0);
   React.useEffect(() => setFailed(0), [id]);
-  var crowd = "./festival-prints/crowd.webp";
-  var src = [print.src, photo, crowd].filter(Boolean)[failed];
+  var src = (photo ? [...photos, print.src] : [print.src, ...(art ? [] : photos)]).filter(Boolean)[failed];
   if (!src) return null;
   var isPrint = src === print.src;
-  var img = React.createElement("img", {
+  return React.createElement("figure", {
+    className: `pk-scene${isPrint ? "" : " pk-photo"}`,
+    style: isPrint ? {
+      "--ar": print.ratio
+    } : undefined,
+    "data-print-scene": isPrint ? print.art : "photo",
+    "aria-hidden": "true"
+  }, React.createElement("img", {
     src: src,
     alt: "",
     decoding: "async",
     loading: eager ? "eager" : "lazy",
-    onError: () => setFailed(n => n + 1),
-    style: isPrint && print.focus ? {
-      objectPosition: `${print.focus} 0`
-    } : undefined
-  });
-  return React.createElement("figure", {
-    className: `pk-scene${isPrint ? "" : src === crowd ? " pk-crowd" : " pk-photo"}`,
-    "data-print-scene": isPrint ? print.art : src === crowd ? "crowd" : "photo",
-    "aria-hidden": "true"
-  }, isPrint && wide && print.wideSrc ? React.createElement("picture", null, React.createElement("source", {
-    media: "(min-width:900px)",
-    srcSet: print.wideSrc
-  }), img) : img);
+    onError: () => setFailed(n => n + 1)
+  }));
 }
 var ME_ROW_ICONS = {
   star: React.createElement("path", {
@@ -4988,12 +5007,12 @@ async function practiceWalkPlace(stageId) {
     status: "coarse"
   };
   var p = _practiceRead();
-  for (var [id, name] of PRACTICE_STAGES) {
+  for (var [id, _name] of PRACTICE_STAGES) {
     var s = id !== stageId && p.spots[id];
     var m = s ? Math.round(_haversineMeters(fix.lat, fix.lng, s.lat, s.lng)) : Infinity;
     if (m < PRACTICE_MIN_APART_M) return {
       status: "close",
-      name,
+      name: _name,
       more: PRACTICE_MIN_APART_M - m
     };
   }
@@ -5432,7 +5451,7 @@ function yourWeekendNights(rows, cfg) {
     if (_ret2 === 0) continue;
   }
   var out = [...nights.values()];
-  for (var n of out) n.sets.sort((x, y) => (x.startMs ?? Infinity) - (y.startMs ?? Infinity) || String(x.id).localeCompare(String(y.id)));
+  for (var _n of out) _n.sets.sort((x, y) => (x.startMs ?? Infinity) - (y.startMs ?? Infinity) || String(x.id).localeCompare(String(y.id)));
   return out.sort((x, y) => x.sortMs - y.sortMs || x.day - y.day);
 }
 function YourWeekendSheet({
@@ -5880,7 +5899,7 @@ function useFitNames(root) {
         if (target === probe.current) fitNames(el(), true);else fitName(target);
       }
     });
-    for (var n of r.querySelectorAll("[data-fit-name]")) ro.current.observe(n);
+    for (var _n2 of r.querySelectorAll("[data-fit-name]")) ro.current.observe(_n2);
     if (!probe.current || !r.contains(probe.current)) {
       var p = document.createElement("span");
       p.setAttribute("aria-hidden", "true");
@@ -5912,7 +5931,7 @@ function _fitSize(el, px) {
 function fitWords(el) {
   var nodes = [el, ...el.querySelectorAll("*")];
   var trs = nodes.map(n => [n.style.getPropertyValue("transition"), n.style.getPropertyPriority("transition")]);
-  for (var n of nodes) n.style.setProperty("transition", "none", "important");
+  for (var _n3 of nodes) _n3.style.setProperty("transition", "none", "important");
   var done = () => {
     nodes.forEach((n, i) => {
       if (trs[i][0]) n.style.setProperty("transition", trs[i][0], trs[i][1]);else n.style.removeProperty("transition");
@@ -5930,10 +5949,10 @@ function fitWords(el) {
   var words = [];
   var tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
   while (tw.nextNode()) {
-    var _n = tw.currentNode;
+    var _n4 = tw.currentNode;
     var re = /[^\s\-‐-—\/·]+/g;
     var m = void 0;
-    while (m = re.exec(_n.data)) words.push([_n, m.index, m.index + m[0].length]);
+    while (m = re.exec(_n4.data)) words.push([_n4, m.index, m.index + m[0].length]);
   }
   var pad = parseFloat(cs.paddingLeft) + parseFloat(cs.paddingRight);
   var broken = () => {
@@ -5979,10 +5998,10 @@ function fitWords(el) {
 }
 function fitWordGroups(r) {
   var groups = {};
-  for (var n of r.querySelectorAll("[data-fit-group]")) (groups[n.dataset.fitGroup] ||= []).push(n);
+  for (var _n5 of r.querySelectorAll("[data-fit-group]")) (groups[_n5.dataset.fitGroup] ||= []).push(_n5);
   for (var g of Object.values(groups)) {
     var size = Math.min(...g.map(n => _givenPx(n)));
-    for (var _n2 of g) if (Math.abs(_givenPx(_n2) - size) > 0.1) _fitSize(_n2, size);
+    for (var _n6 of g) if (Math.abs(_givenPx(_n6) - size) > 0.1) _fitSize(_n6, size);
   }
 }
 if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationObserver !== "undefined") {
@@ -5996,22 +6015,22 @@ if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationO
   var fitIn = (node, all) => {
     var list = node.matches && node.matches(_FIT_WORDS) ? [node] : [];
     if (node.querySelectorAll) list.push(...node.querySelectorAll(_FIT_WORDS));
-    for (var n of list) {
-      if (all) n.dataset.fitKey = "";
-      fitWords(n);
-      ro && ro.observe(n);
+    for (var _n7 of list) {
+      if (all) _n7.dataset.fitKey = "";
+      fitWords(_n7);
+      ro && ro.observe(_n7);
     }
   };
   var settle = () => {
     var all = [...document.body.querySelectorAll(_FIT_WORDS)];
-    for (var n of all) {
-      n.dataset.fitKey = "";
-      if (n.dataset.fitSet != null && n.dataset.fitBase != null && parseFloat(n.dataset.fitSet) !== parseFloat(n.dataset.fitBase)) _fitSize(n, parseFloat(n.dataset.fitBase));
-      if (n.style.overflowWrap) n.style.overflowWrap = "";
+    for (var _n8 of all) {
+      _n8.dataset.fitKey = "";
+      if (_n8.dataset.fitSet != null && _n8.dataset.fitBase != null && parseFloat(_n8.dataset.fitSet) !== parseFloat(_n8.dataset.fitBase)) _fitSize(_n8, parseFloat(_n8.dataset.fitBase));
+      if (_n8.style.overflowWrap) _n8.style.overflowWrap = "";
     }
-    for (var _n3 of all) {
-      fitWords(_n3);
-      ro && ro.observe(_n3);
+    for (var _n9 of all) {
+      fitWords(_n9);
+      ro && ro.observe(_n9);
     }
     fitWordGroups(document);
   };
@@ -6027,12 +6046,12 @@ if (typeof window !== "undefined" && !window._fitWordsInited && typeof MutationO
     new MutationObserver(records => {
       var touched = new Set();
       for (var r of records) {
-        for (var n of r.addedNodes) if (n.nodeType === 1) touched.add(n);
+        for (var _n0 of r.addedNodes) if (_n0.nodeType === 1) touched.add(_n0);
         var host = r.target.nodeType === 1 ? r.target : r.target.parentElement;
         var fit = host && host.closest && host.closest(_FIT_WORDS);
         if (fit) touched.add(fit);
       }
-      for (var _n4 of touched) if (_n4.isConnected) fitIn(_n4);
+      for (var _n1 of touched) if (_n1.isConnected) fitIn(_n1);
       if (touched.size) {
         fitWordGroups(document);
         settleSoon();

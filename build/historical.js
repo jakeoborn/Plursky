@@ -874,8 +874,9 @@ function _HistLibrary({
   }, "Past festivals"), React.createElement("p", {
     className: "hist-libintro"
   }, "Every lineup and set time we could find", first ? `, ${first} to ${allYears[0]}` : "", ".")), React.createElement(PrintScene, {
-    id: "",
-    eager: true
+    id: "edc-lv-2026",
+    eager: true,
+    photo: true
   }), res.status === "ready" && React.createElement("dl", {
     className: "hist-stats",
     "data-library-stats": true

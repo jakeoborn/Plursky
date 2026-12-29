@@ -689,7 +689,7 @@ function LandingSpotlight({ ordered, now, plus, onEnter, skip }) {
                 data-sky={festivalPrint(c.id).sky}
                 onClick={() => onEnter(c.id)}
                 aria-label={`${c.name}. ${when.label}. ${c.location || ""}`}>
-                <PrintScene id={c.id} eager={i < 2} />
+                <PrintScene id={c.id} eager={i < 2} photo />
                 <span className="spot-text">
                   <span className="spot-name">{spotTitle}</span>
                   <span className="spot-meta">{npNoBreak(c.dates || "")}</span>
@@ -1095,7 +1095,7 @@ function LandingNextUp({ target, onEnter }) {
     <section className="lp-ticket" data-landing-countdown={c.id} aria-label={`${eyebrow}: ${c.name}`}>
       <h2 className="lp-tname" data-fit-words data-fit-min="34"><NpName name={c.name} /></h2>
       <p className="pk-when">{npNoBreak(c.dates || "")}{m.place ? <> · <span>{m.place}</span></> : null}</p>
-      <PrintScene id={c.id} eager wide />
+      <PrintScene id={c.id} eager photo />
       <div className="pk-band lp-band">
         <PrintCount m={m} />
         <button type="button" className="lp-go" onClick={() => onEnter(c.id)}>
