@@ -3,6 +3,8 @@
 // without a photo: search Wikimedia Commons' own files for the act's name.
 // A name in a caption proves little, so nothing here is automatic:
 //   --collect <names.json>   list each act's candidate files (reads only)
+//   --shortlist <names.json> the same, plus small previews of the likeliest files,
+//                            for a person to look at (kept out of the repo)
 //   --thumbs  <picks.json>   fetch the shortlisted files, to be looked at
 //   --add     <picks.json>   add the ones a person confirmed to the ledger
 // Every file keeps the ledger's rules: an admitted license, a usable credit,
@@ -83,7 +85,44 @@ async function filesIn(q, cats) {
   return [...pages.values()];
 }
 
-async function collect(rows, out, minutes) {
+// Which files to look at first: recent, close-up, sharp enough to fill a page.
+export function likely(f, q) {
+  const y = +(/(?:19|20)\d\d/.exec(f.date || '') || /20\d\d/.exec(f.title) || [2010])[0];
+  const t = (f.title + ' ' + f.desc).toLowerCase(), r = f.h / f.w;
+  return (y - 2010) * 0.35 + (f.where === 'title' ? 2 : 0) + (r > 1.1 && r < 1.7 ? 2 : 0) + (Math.min(f.w, f.h) >= 1500 ? 1 : 0)
+    + (/portrait|cropped|crop\b|headshot|press|interview/.test(t) ? 2 : 0)
+    - (/logo|stage|crowd|audience|fans|poster|setlist|sign|album|cover|festival ground|fireworks|screen/.test(t) ? 2 : 0)
+    - (/\band\b|&| with /.test(f.title.toLowerCase().replace(q.toLowerCase(), '')) ? 1 : 0);
+}
+// At most two from one shoot, so that one bad night cannot fill the list.
+export function shortlisted(files, q, n = 5) {
+  const from = new Map();
+  return [...files].sort((a, b) => likely(b, q) - likely(a, q)).filter(f => {
+    const k = f.date.slice(0, 10) + '|' + f.author, seen = from.get(k) || 0;
+    from.set(k, seen + 1);
+    return seen < 2;
+  }).slice(0, n);
+}
+async function preview(title, to) {
+  const t = title.replace(/^File:/, '').replace(/ /g, '_'), h = createHash('md5').update(t).digest('hex'), e = encodeURIComponent(t);
+  const res = await wmFetch(`https://upload.wikimedia.org/wikipedia/commons/thumb/${h[0]}/${h.slice(0, 2)}/${e}/500px-${e}${/\.tiff?$/i.test(t) ? '.jpg' : ''}`);
+  writeFileSync(to, Buffer.from(await res.arrayBuffer()));
+}
+async function shortlist(rows, out, minutes) {
+  const dir = dirname(out);
+  mkdirSync(dir, { recursive: true });
+  await collect(rows, out, minutes, async row => {
+    row.shown = [];
+    for (const f of shortlisted(row.files, row.q)) {
+      const img = `${row.key}--${row.shown.length}.img`;
+      try { await preview(f.title, join(dir, img)); row.shown.push({ title: f.title, img }); } catch (e) { console.log('no preview', f.title, e.message); }
+    }
+    row.total = row.files.length;
+    row.files = row.files.filter(f => row.shown.some(x => x.title === f.title));
+  });
+}
+
+async function collect(rows, out, minutes, each = async () => {}) {
   const found = [], stopAt = Date.now() + minutes * 60000;
   mkdirSync(dirname(out), { recursive: true });
   const cats = await categoriesOf(rows);
@@ -93,6 +132,7 @@ async function collect(rows, out, minutes) {
     if (r.file) {
       const pages = cats.get(r.key).length ? await filesIn(r.q, cats.get(r.key)) : [];
       found.push({ ...r, hits: pages.length, cats: cats.get(r.key).slice(0, 4), files: pages.map(p => candidate(r.q, p)).filter(Boolean) });
+      await each(found.at(-1));
       if (found.length % 25 === 0) { console.log(`${found.length}/${rows.length}, ${found.filter(f => f.files.length).length} with candidates`); writeFileSync(out, JSON.stringify(found, null, 1) + '\n'); }
       continue;
     }
@@ -116,6 +156,7 @@ async function collect(rows, out, minutes) {
     const pages = [...byTitle.values()].sort((x, y) => x.index - y.index);
     const files = pages.map(p => candidate(r.q, p)).filter(Boolean);
     found.push({ ...r, hits: pages.length, ...(problem ? { problem } : {}), files });
+    await each(found.at(-1));
     if (found.length % 25 === 0) console.log(`${found.length}/${rows.length}, ${found.filter(f => f.files.length).length} with candidates`);
   }
   writeFileSync(out, JSON.stringify(found, null, 1) + '\n');
@@ -174,11 +215,11 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const a = {}, argv = process.argv.slice(2);
   for (let i = 0; i < argv.length; i += 2) {
     const k = argv[i].replace(/^--/, '');
-    if (!['collect', 'thumbs', 'add', 'offset', 'limit', 'out', 'minutes'].includes(k) || argv[i + 1] === undefined) throw new Error('unknown or empty option ' + argv[i]);
+    if (!['collect', 'shortlist', 'thumbs', 'add', 'offset', 'limit', 'out', 'minutes'].includes(k) || argv[i + 1] === undefined) throw new Error('unknown or empty option ' + argv[i]);
     a[k] = argv[i + 1];
   }
-  const file = a.collect || a.thumbs || a.add;
-  if (!file || (!a.add && !a.out)) throw new Error('pass --collect, --thumbs (both with --out) or --add');
+  const file = a.collect || a.shortlist || a.thumbs || a.add;
+  if (!file || (!a.add && !a.out)) throw new Error('pass --collect, --shortlist, --thumbs (all with --out) or --add');
   const rows = JSON.parse(readFileSync(join(ROOT, file), 'utf8')).slice(+a.offset || 0, a.limit ? (+a.offset || 0) + +a.limit : undefined);
-  await (a.collect ? collect(rows, join(ROOT, a.out), +a.minutes || 240) : a.thumbs ? thumbs(rows, join(ROOT, a.out)) : add(rows));
+  await (a.collect ? collect(rows, join(ROOT, a.out), +a.minutes || 240) : a.shortlist ? shortlist(rows, join(ROOT, a.out), +a.minutes || 240) : a.thumbs ? thumbs(rows, join(ROOT, a.out)) : add(rows));
 }

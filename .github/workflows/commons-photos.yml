@@ -25,7 +25,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: commons-photos-${{ github.ref }}
+  group: commons-photos-${{ github.ref }}${{ startsWith(github.event.inputs.args, 'shortlist ') && '-shortlist' || '' }}
   cancel-in-progress: false
 
 jobs:
@@ -77,6 +77,37 @@ jobs:
           if git diff --cached --quiet; then echo "nothing new"; exit 0; fi
           git commit -m "data(photos): sharper copies"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+  # args `shortlist <names.json>`: candidate files and small previews for a
+  # person to look at, 100 acts at a time and one part after the other. The
+  # previews are a download of the run (three weeks), never a commit.
+  shortlist:
+    if: startsWith(github.event.inputs.args, 'shortlist ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    permissions:
+      contents: read
+    strategy:
+      max-parallel: 1
+      fail-fast: false
+      matrix:
+        from: [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1100, 1200, 1300]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Candidates and previews
+        env:
+          INPUT_ARGS: ${{ github.event.inputs.args }}
+        run: |
+          case "$INPUT_ARGS" in *[\;\&\|\`\$\(\)\<\>]*) echo "unexpected characters in args"; exit 1;; esac
+          node scripts/search-commons-photos.mjs --shortlist ${INPUT_ARGS#shortlist } --offset ${{ matrix.from }} --limit 100 --minutes 300 --out shortlist/list.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shortlist-${{ matrix.from }}
+          path: shortlist
+          retention-days: 21
   # args `search --collect|--thumbs|--add …`: scripts/search-commons-photos.mjs,
   # the by-name search a person reviews. Results land on the branch that asked.
   search:
@@ -105,7 +136,7 @@ jobs:
           git commit -m "data(photos): Commons search by name"
           for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
   run:
-    if: github.event.inputs.args != '--faces' && !startsWith(github.event.inputs.args, 'search ') && !startsWith(github.event.inputs.args, 'sharpen')
+    if: github.event.inputs.args != '--faces' && !startsWith(github.event.inputs.args, 'search ') && !startsWith(github.event.inputs.args, 'sharpen') && !startsWith(github.event.inputs.args, 'shortlist ')
     runs-on: ubuntu-latest
     timeout-minutes: 330
     steps:
