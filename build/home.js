@@ -4857,7 +4857,7 @@ function NpStrip({
 }) {
   var hour = printHour(FESTIVAL_CONFIG);
   var next = !live && !startsAt && !tba && liveAcrossStages().map(s => s.upcoming).filter(Boolean).sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
-  var line = tba ? "Set times aren't out yet." : startsAt ? `Music starts at ${startsAt}.` : live ? `${live} set${live === 1 ? "" : "s"} playing right now` : next ? `Next set at ${fmt12(next.start)}` : "The music is over for tonight.";
+  var line = startsAt ? `Starts ${startsAt}` : tba ? "Set times aren't out yet" : live ? `${live} set${live === 1 ? "" : "s"} playing right now` : next ? `Next set at ${fmt12(next.start)}` : "The music is over for tonight";
   return React.createElement("section", {
     className: "np-poster pk-poster pk-live",
     "data-np-strip": true

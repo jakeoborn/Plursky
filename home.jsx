@@ -3135,8 +3135,8 @@ function NpStrip({ status, startsAt, tba, sunrise, live }) {
   const hour = printHour(FESTIVAL_CONFIG);
   const next = !live && !startsAt && !tba && liveAcrossStages().map(s => s.upcoming).filter(Boolean)
     .sort((a, b) => toNightMin(a.start) - toNightMin(b.start))[0];
-  const line = tba ? "Set times aren't out yet." : startsAt ? `Music starts at ${startsAt}.`
-    : live ? `${live} set${live === 1 ? "" : "s"} playing right now` : next ? `Next set at ${fmt12(next.start)}` : "The music is over for tonight.";
+  const line = startsAt ? `Starts ${startsAt}` : tba ? "Set times aren't out yet"
+    : live ? `${live} set${live === 1 ? "" : "s"} playing right now` : next ? `Next set at ${fmt12(next.start)}` : "The music is over for tonight";
   return (
     <section className="np-poster pk-poster pk-live" data-np-strip>
       <NpTitle className="np-title">
