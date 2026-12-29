@@ -243,7 +243,7 @@ try {
   await paste('https://open.spotify.com/playlist/x');
   await taste.getByText(/can't read a playlist from its link/).waitFor({state:'attached',timeout:3000}).then(()=>check('taste: a pasted playlist link says what to do',true),()=>check('taste: a pasted playlist link says what to do',false));
   // One tap on a face is one favorite, and its place goes to someone like it.
-  await page.evaluate(()=>{localStorage.removeItem('plursky_taste_picks_v1');window._faceWas=window.getPermanentArtistImage;window.getPermanentArtistImage=n=>_faceWas(n==='ALPHA'?'Chris Lake':n);const d=document.createElement('div');d.id='am-faces';document.body.append(d);ReactDOM.createRoot(d).render(React.createElement(TasteMix,{state:{saved:[]},setState(){},library:[],suggestions:[{id:'x',name:'ALPHA',genre:'House'}]}));});
+  await page.evaluate(()=>{localStorage.removeItem('plursky_taste_picks_v1');window._faceWas=window.getPermanentArtistImage;window.getPermanentArtistImage=n=>_faceWas(n==='ALPHA'?'Dom Dolla':n);const d=document.createElement('div');d.id='am-faces';document.body.append(d);ReactDOM.createRoot(d).render(React.createElement(TasteMix,{state:{saved:[]},setState(){},library:[],suggestions:[{id:'x',name:'ALPHA',genre:'House'}]}));});
   const faces=page.locator('#am-faces [data-taste-faces] button'),alpha=faces.filter({hasText:'ALPHA'});
   await alpha.waitFor({state:'attached',timeout:5000});await alpha.evaluate(b=>b.click());
   await page.locator('#am-faces [data-taste-faces] button[aria-label*="Lorde"]').waitFor({state:'attached',timeout:8000}).catch(()=>{});
