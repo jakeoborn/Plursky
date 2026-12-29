@@ -63816,8 +63816,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "22:15",
+  "end": "23:30",
   "printed": "ACRAZE",
   "setTag": null,
   "performers": [
@@ -63827,7 +63827,7 @@
    }
   ],
   "act": "acraze",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -63840,8 +63840,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "19:50",
+  "end": "20:50",
   "printed": "AHEE",
   "setTag": null,
   "performers": [
@@ -63851,7 +63851,7 @@
    }
   ],
   "act": "ahee",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -63864,8 +63864,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "23:30",
+  "end": "00:45",
   "printed": "Alesso",
   "setTag": null,
   "performers": [
@@ -63875,7 +63875,7 @@
    }
   ],
   "act": "alesso",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -63888,8 +63888,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "21:15",
+  "end": "22:40",
   "printed": "Archie Hamilton",
   "setTag": null,
   "performers": [
@@ -63899,7 +63899,7 @@
    }
   ],
   "act": "archie-hamilton",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -63912,8 +63912,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Arlo",
   "setTag": null,
   "performers": [
@@ -63923,7 +63923,7 @@
    }
   ],
   "act": "arlo",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -63936,8 +63936,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "16:50",
+  "end": "17:50",
   "printed": "AYCH",
   "setTag": null,
   "performers": [
@@ -63947,7 +63947,7 @@
    }
   ],
   "act": "aych",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -63960,8 +63960,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Baauer",
   "setTag": null,
   "performers": [
@@ -63971,7 +63971,7 @@
    }
   ],
   "act": "baauer",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -63984,8 +63984,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:25",
   "printed": "Blaise Bracic",
   "setTag": null,
   "performers": [
@@ -63995,7 +63995,7 @@
    }
   ],
   "act": "blaise-bracic",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64008,8 +64008,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:00",
   "printed": "borne",
   "setTag": null,
   "performers": [
@@ -64019,7 +64019,7 @@
    }
   ],
   "act": "borne",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64032,8 +64032,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:00",
   "printed": "Brandon",
   "setTag": null,
   "performers": [
@@ -64043,7 +64043,7 @@
    }
   ],
   "act": "brandon",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64056,8 +64056,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "22:15",
+  "end": "23:30",
   "printed": "BUNT.",
   "setTag": null,
   "performers": [
@@ -64067,7 +64067,7 @@
    }
   ],
   "act": "bunt",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64080,8 +64080,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "19:50",
+  "end": "21:15",
   "printed": "Bushbaby",
   "setTag": null,
   "performers": [
@@ -64091,7 +64091,7 @@
    }
   ],
   "act": "bushbaby",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64104,8 +64104,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "16:50",
   "printed": "CHOZEN",
   "setTag": null,
   "performers": [
@@ -64115,7 +64115,7 @@
    }
   ],
   "act": "chozen",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64128,8 +64128,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "16:50",
   "printed": "Crumb Pit",
   "setTag": null,
   "performers": [
@@ -64139,7 +64139,7 @@
    }
   ],
   "act": "crumb-pit",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64152,8 +64152,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "01:00",
+  "end": "02:00",
   "printed": "Deathpact",
   "setTag": null,
   "performers": [
@@ -64163,7 +64163,7 @@
    }
   ],
   "act": "deathpact",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64176,8 +64176,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "22:50",
+  "end": "23:50",
   "printed": "DJ Diesel",
   "setTag": null,
   "performers": [
@@ -64187,7 +64187,7 @@
    }
   ],
   "act": "dj-diesel",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64200,8 +64200,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:25",
   "printed": "DJ Guestlist",
   "setTag": null,
   "performers": [
@@ -64211,7 +64211,7 @@
    }
   ],
   "act": "dj-guestlist",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64224,8 +64224,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "00:45",
+  "end": "02:00",
   "printed": "DJ Snake",
   "setTag": null,
   "performers": [
@@ -64235,7 +64235,7 @@
    }
   ],
   "act": "dj-snake",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64248,8 +64248,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "22:40",
+  "end": "00:10",
   "printed": "DØMINA",
   "setTag": null,
   "performers": [
@@ -64259,7 +64259,7 @@
    }
   ],
   "act": "domina",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64272,8 +64272,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "ECCHI.MP4",
   "setTag": null,
   "performers": [
@@ -64283,7 +64283,7 @@
    }
   ],
   "act": "ecchi-mp4",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64296,8 +64296,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "ESSE",
   "setTag": null,
   "performers": [
@@ -64307,7 +64307,7 @@
    }
   ],
   "act": "esse",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64320,8 +64320,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "21:00",
+  "end": "22:15",
   "printed": "Flosstradamus",
   "setTag": null,
   "performers": [
@@ -64331,7 +64331,7 @@
    }
   ],
   "act": "flosstradamus",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64344,8 +64344,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "20:50",
+  "end": "21:50",
   "printed": "Ghengar",
   "setTag": null,
   "performers": [
@@ -64355,7 +64355,7 @@
    }
   ],
   "act": "ghengar",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64368,8 +64368,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "21:00",
+  "end": "22:15",
   "printed": "Gordo",
   "setTag": null,
   "performers": [
@@ -64379,7 +64379,7 @@
    }
   ],
   "act": "gordo",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64392,8 +64392,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "19:50",
+  "end": "20:50",
   "printed": "GorillaT",
   "setTag": null,
   "performers": [
@@ -64403,7 +64403,7 @@
    }
   ],
   "act": "gorillat",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64416,8 +64416,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "00:10",
+  "end": "01:40",
   "printed": "GRAVEDGR",
   "setTag": null,
   "performers": [
@@ -64427,7 +64427,7 @@
    }
   ],
   "act": "gravedgr",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64440,8 +64440,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "16:50",
+  "end": "17:50",
   "printed": "Green Matter",
   "setTag": null,
   "performers": [
@@ -64451,7 +64451,7 @@
    }
   ],
   "act": "green-matter",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64464,8 +64464,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "18:50",
+  "end": "19:50",
   "printed": "HEYZ B2B Tynan",
   "setTag": null,
   "performers": [
@@ -64479,7 +64479,7 @@
    }
   ],
   "act": "heyz-b2b-tynan",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64492,8 +64492,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "20:00",
+  "end": "21:00",
   "printed": "Hills",
   "setTag": null,
   "performers": [
@@ -64503,7 +64503,7 @@
    }
   ],
   "act": "hills",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64516,8 +64516,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "21:50",
+  "end": "22:50",
   "printed": "HOL!",
   "setTag": null,
   "performers": [
@@ -64527,7 +64527,7 @@
    }
   ],
   "act": "hol",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64540,8 +64540,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Jaden Bojsen",
   "setTag": null,
   "performers": [
@@ -64551,7 +64551,7 @@
    }
   ],
   "act": "jaden-bojsen",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64564,8 +64564,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "22:10",
+  "end": "23:25",
   "printed": "James Hype",
   "setTag": null,
   "performers": [
@@ -64575,7 +64575,7 @@
    }
   ],
   "act": "james-hype",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64588,8 +64588,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "21:50",
+  "end": "22:50",
   "printed": "Jessica Audiffred",
   "setTag": null,
   "performers": [
@@ -64599,7 +64599,7 @@
    }
   ],
   "act": "jessica-audiffred",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64612,8 +64612,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:00",
   "printed": "Jev",
   "setTag": null,
   "performers": [
@@ -64623,7 +64623,7 @@
    }
   ],
   "act": "jev",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64636,8 +64636,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "22:40",
+  "end": "00:10",
   "printed": "Joshwa",
   "setTag": null,
   "performers": [
@@ -64647,7 +64647,7 @@
    }
   ],
   "act": "joshwa",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64660,8 +64660,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "Kelland",
   "setTag": null,
   "performers": [
@@ -64671,7 +64671,7 @@
    }
   ],
   "act": "kelland",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64684,8 +64684,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "KHROME",
   "setTag": null,
   "performers": [
@@ -64695,7 +64695,7 @@
    }
   ],
   "act": "khrome",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64708,8 +64708,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "21:15",
+  "end": "22:40",
   "printed": "Kloud",
   "setTag": null,
   "performers": [
@@ -64719,7 +64719,7 @@
    }
   ],
   "act": "kloud",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64732,8 +64732,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "18:00",
+  "end": "19:00",
   "printed": "Lavern",
   "setTag": null,
   "performers": [
@@ -64743,7 +64743,7 @@
    }
   ],
   "act": "lavern",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64756,8 +64756,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "20:00",
+  "end": "21:00",
   "printed": "Loud Luxury",
   "setTag": null,
   "performers": [
@@ -64767,7 +64767,7 @@
    }
   ],
   "act": "loud-luxury",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64780,8 +64780,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "17:50",
+  "end": "18:50",
   "printed": "Lucky",
   "setTag": null,
   "performers": [
@@ -64791,7 +64791,7 @@
    }
   ],
   "act": "lucky",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64804,8 +64804,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "23:50",
+  "end": "00:50",
   "printed": "LYNY B2B Peekaboo",
   "setTag": null,
   "performers": [
@@ -64819,7 +64819,7 @@
    }
   ],
   "act": "lyny-b2b-peekaboo",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64832,8 +64832,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "18:30",
+  "end": "20:00",
   "printed": "Lyøn",
   "setTag": null,
   "performers": [
@@ -64843,7 +64843,7 @@
    }
   ],
   "act": "lyon",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -64856,8 +64856,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "17:50",
+  "end": "18:50",
   "printed": "MADVKTM",
   "setTag": null,
   "performers": [
@@ -64867,7 +64867,7 @@
    }
   ],
   "act": "madvktm",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -64880,8 +64880,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "00:45",
+  "end": "02:00",
   "printed": "Marshmello",
   "setTag": null,
   "performers": [
@@ -64891,7 +64891,7 @@
    }
   ],
   "act": "marshmello",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -64904,8 +64904,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "00:45",
+  "end": "02:00",
   "printed": "Matroda",
   "setTag": null,
   "performers": [
@@ -64915,7 +64915,7 @@
    }
   ],
   "act": "matroda",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64928,8 +64928,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "19:50",
+  "end": "21:15",
   "printed": "Mija B2B sim0ne",
   "setTag": null,
   "performers": [
@@ -64943,7 +64943,7 @@
    }
   ],
   "act": "mija-b2b-sim0ne",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -64956,8 +64956,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "22:15",
+  "end": "23:30",
   "printed": "NGHTMRE",
   "setTag": null,
   "performers": [
@@ -64967,7 +64967,7 @@
    }
   ],
   "act": "nghtmre",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -64980,8 +64980,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "18:25",
+  "end": "19:50",
   "printed": "Noise Mafia",
   "setTag": null,
   "performers": [
@@ -64991,7 +64991,7 @@
    }
   ],
   "act": "noise-mafia",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -65004,8 +65004,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "00:50",
+  "end": "02:00",
   "printed": "Of The Trees",
   "setTag": null,
   "performers": [
@@ -65015,7 +65015,7 @@
    }
   ],
   "act": "of-the-trees",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -65028,8 +65028,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "21:00",
+  "end": "22:15",
   "printed": "Oliver Heldens",
   "setTag": null,
   "performers": [
@@ -65039,7 +65039,7 @@
    }
   ],
   "act": "oliver-heldens",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65052,8 +65052,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "20:00",
+  "end": "21:00",
   "printed": "R3HAB",
   "setTag": null,
   "performers": [
@@ -65063,7 +65063,7 @@
    }
   ],
   "act": "r3hab",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65076,8 +65076,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "00:10",
+  "end": "01:40",
   "printed": "Ranger Trucco",
   "setTag": null,
   "performers": [
@@ -65087,7 +65087,7 @@
    }
   ],
   "act": "ranger-trucco",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -65100,8 +65100,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Rinzen",
   "setTag": null,
   "performers": [
@@ -65111,7 +65111,7 @@
    }
   ],
   "act": "rinzen",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65124,8 +65124,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "21:00",
+  "end": "22:10",
   "printed": "RØZ",
   "setTag": null,
   "performers": [
@@ -65135,7 +65135,7 @@
    }
   ],
   "act": "roz",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65148,8 +65148,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "00:45",
+  "end": "02:00",
   "printed": "Seven Lions",
   "setTag": null,
   "performers": [
@@ -65159,7 +65159,7 @@
    }
   ],
   "act": "seven-lions",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65172,8 +65172,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "SINCERA",
   "setTag": null,
   "performers": [
@@ -65183,7 +65183,7 @@
    }
   ],
   "act": "sincera",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -65196,8 +65196,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:00",
   "printed": "Skilah",
   "setTag": null,
   "performers": [
@@ -65207,7 +65207,7 @@
    }
   ],
   "act": "skilah",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65220,8 +65220,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "18:50",
+  "end": "19:50",
   "printed": "Smoakland",
   "setTag": null,
   "performers": [
@@ -65231,7 +65231,7 @@
    }
   ],
   "act": "smoakland",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -65244,8 +65244,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "22:50",
+  "end": "23:50",
   "printed": "Space Laces",
   "setTag": null,
   "performers": [
@@ -65255,7 +65255,7 @@
    }
   ],
   "act": "space-laces",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -65268,8 +65268,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "23:30",
+  "end": "00:45",
   "printed": "Subtronics",
   "setTag": null,
   "performers": [
@@ -65279,7 +65279,7 @@
    }
   ],
   "act": "subtronics",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65292,8 +65292,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "23:50",
+  "end": "01:00",
   "printed": "S.Y.N (Svdden Death, yvm3, NIMDA)",
   "setTag": null,
   "performers": [
@@ -65303,7 +65303,7 @@
    }
   ],
   "act": "s-y-n-svdden-death-yvm3-nimda",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -65316,8 +65316,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Taiki Nulight",
   "setTag": null,
   "performers": [
@@ -65327,7 +65327,7 @@
    }
   ],
   "act": "taiki-nulight",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65340,8 +65340,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Tchami",
   "setTag": null,
   "performers": [
@@ -65351,7 +65351,7 @@
    }
   ],
   "act": "tchami",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65364,8 +65364,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Twilight Zone",
-  "start": null,
-  "end": null,
+  "start": "18:25",
+  "end": "19:50",
   "printed": "TOBEHONEST",
   "setTag": null,
   "performers": [
@@ -65375,7 +65375,7 @@
    }
   ],
   "act": "tobehonest",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:twilight-zone",
   "mainStage": null
  },
@@ -65388,8 +65388,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "20:00",
+  "end": "21:00",
   "printed": "TOKiMONSTA",
   "setTag": null,
   "performers": [
@@ -65399,7 +65399,7 @@
    }
   ],
   "act": "tokimonsta",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65412,8 +65412,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "23:30",
+  "end": "00:45",
   "printed": "TroyBoi",
   "setTag": null,
   "performers": [
@@ -65423,7 +65423,7 @@
    }
   ],
   "act": "troyboi",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65436,8 +65436,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Nebula",
-  "start": null,
-  "end": null,
+  "start": "23:30",
+  "end": "00:45",
   "printed": "Walker & Royce",
   "setTag": null,
   "performers": [
@@ -65447,7 +65447,7 @@
    }
   ],
   "act": "walker-and-royce",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:nebula",
   "mainStage": null
  },
@@ -65460,8 +65460,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "19:00",
+  "end": "20:00",
   "printed": "Wax Motif",
   "setTag": null,
   "performers": [
@@ -65471,7 +65471,7 @@
    }
   ],
   "act": "wax-motif",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65484,8 +65484,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Area 51",
-  "start": null,
-  "end": null,
+  "start": "20:50",
+  "end": "21:50",
   "printed": "Zingara",
   "setTag": null,
   "performers": [
@@ -65495,7 +65495,7 @@
    }
   ],
   "act": "zingara",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:area-51",
   "mainStage": null
  },
@@ -65508,8 +65508,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "23:00",
+  "end": "00:30",
   "printed": "Awsumo",
   "setTag": null,
   "performers": [
@@ -65519,7 +65519,7 @@
    }
   ],
   "act": "awsumo",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -65532,8 +65532,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:30",
   "printed": "Cardo",
   "setTag": null,
   "performers": [
@@ -65543,7 +65543,7 @@
    }
   ],
   "act": "cardo",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -65556,8 +65556,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "18:30",
+  "end": "20:00",
   "printed": "CHVPMAN",
   "setTag": null,
   "performers": [
@@ -65567,7 +65567,7 @@
    }
   ],
   "act": "chvpman",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -65580,8 +65580,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "00:30",
+  "end": "02:00",
   "printed": "ELLA",
   "setTag": null,
   "performers": [
@@ -65591,7 +65591,7 @@
    }
   ],
   "act": "ella",
-  "closing": null,
+  "closing": true,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -65604,8 +65604,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "The Mothership",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "NICK ROSE",
   "setTag": null,
   "performers": [
@@ -65615,7 +65615,7 @@
    }
   ],
   "act": "nick-rose",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:the-mothership",
   "mainStage": null
  },
@@ -65628,8 +65628,8 @@
   "date": "2026-12-31",
   "day": 1,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "20:00",
+  "end": "21:30",
   "printed": "Valentina Soto",
   "setTag": null,
   "performers": [
@@ -65639,7 +65639,7 @@
    }
   ],
   "act": "valentina-soto",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -65652,8 +65652,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "17:00",
+  "end": "18:30",
   "printed": "JRuiz",
   "setTag": null,
   "performers": [
@@ -65663,7 +65663,7 @@
    }
   ],
   "act": "jruiz",
-  "closing": null,
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },
@@ -65676,8 +65676,8 @@
   "date": "2027-01-01",
   "day": 2,
   "stage": "Beatbox Stage",
-  "start": null,
-  "end": null,
+  "start": "16:00",
+  "end": "17:00",
   "printed": "Ronald",
   "setTag": null,
   "performers": [
@@ -65687,7 +65687,127 @@
    }
   ],
   "act": "ronald",
-  "closing": null,
+  "closing": false,
+  "stageLineage": "countdown-nye:beatbox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-esse-2",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2026-12-31",
+  "day": 1,
+  "stage": "Beatbox Stage",
+  "start": "21:30",
+  "end": "23:00",
+  "printed": "ESSE",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "esse",
+    "role": "performer"
+   }
+  ],
+  "act": "esse",
+  "closing": false,
+  "stageLineage": "countdown-nye:beatbox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-ecchi-mp4-2",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": "Beatbox Stage",
+  "start": "21:30",
+  "end": "23:00",
+  "printed": "ECCHI.MP4",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "ecchi-mp4",
+    "role": "performer"
+   }
+  ],
+  "act": "ecchi-mp4",
+  "closing": false,
+  "stageLineage": "countdown-nye:beatbox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-jev-2",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": "Beatbox Stage",
+  "start": "00:30",
+  "end": "02:00",
+  "printed": "Jev",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "jev",
+    "role": "performer"
+   }
+  ],
+  "act": "jev",
+  "closing": true,
+  "stageLineage": "countdown-nye:beatbox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-kelland-2",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": "Beatbox Stage",
+  "start": "23:00",
+  "end": "00:30",
+  "printed": "Kelland",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "kelland",
+    "role": "performer"
+   }
+  ],
+  "act": "kelland",
+  "closing": false,
+  "stageLineage": "countdown-nye:beatbox-stage",
+  "mainStage": null
+ },
+ {
+  "id": "countdown-nye-2026:cdny-sincera-2",
+  "source": "live",
+  "festivalId": "countdown-nye-2026",
+  "festivalBrand": "countdown-nye",
+  "year": 2026,
+  "date": "2027-01-01",
+  "day": 2,
+  "stage": "Beatbox Stage",
+  "start": "20:00",
+  "end": "21:30",
+  "printed": "SINCERA",
+  "setTag": null,
+  "performers": [
+   {
+    "key": "sincera",
+    "role": "performer"
+   }
+  ],
+  "act": "sincera",
+  "closing": false,
   "stageLineage": "countdown-nye:beatbox-stage",
   "mainStage": null
  },

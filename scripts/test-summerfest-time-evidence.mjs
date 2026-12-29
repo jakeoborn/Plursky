@@ -96,7 +96,10 @@ for (const id of SOR) {
 }
 const halfTimed = Object.entries(RAW).flatMap(([fid, d]) => (d.artists || []).filter(partial).map(a => `${fid}/${a.id}`));
 check(!halfTimed.length, `A. no act in any edition is half-timed (${halfTimed.slice(0, 5).join(", ")})`);
-const others = Object.entries(NOW.DS).filter(([fid, d]) => fid !== FID && ((d.artists || []).some(a => a.timeEvidence) || d.timeEvidence)).map(([f]) => f);
+// Countdown NYE 2026 declares one: 33 Below is on its poster and not on its
+// set times. Only that act; any other record there still fails here.
+const declared = { "countdown-nye-2026": "cdny-33-below" };
+const others = Object.entries(NOW.DS).filter(([fid, d]) => fid !== FID && ((d.artists || []).some(a => a.timeEvidence && a.id !== declared[fid]) || Object.keys(d.timeEvidence || {}).some(id => id !== declared[fid]))).map(([f]) => f);
 check(!others.length, `A. no other edition carries a time record (${others.join(", ")})`);
 const sfTimed = sf.artists.filter(a => a.start && a.end);
 const tierOff = sfTimed.filter(a => a.tier !== ruleTier(a.start)).map(a => a.id);
