@@ -1,23 +1,26 @@
 # Block prints
 
-Pictures of the places festivals happen, made for Plursky with an image model
-(text prompts, with two of our own prints as the style reference; no
-festival photo, logo or stage design went in). They show the place, not an
-event: the stages, crowds and totems are invented.
+The skyline or landmark of the place a festival happens, made for Plursky with an
+image model (GPT Image through ElevenLabs, and Gemini Nano Banana 3), from text prompts with
+our own prints as the style reference. No festival photo, logo or stage design went in.
 
-| File | Place | Used by |
-|---|---|---|
-| fairpark.webp, fairpark-wide.webp | Fair Park, Dallas | Lights All Night |
-| speedway.webp | Las Vegas Motor Speedway | EDC Las Vegas |
-| bay.webp | Biscayne Bay, Miami | Ultra Miami |
-| desert.webp | Indio, California | Coachella |
-| crowd.webp | nowhere: the crowd cut from speedway.webp | any festival with no print and no photo |
+Each file is named after its festival, without the year, and listed under its sky in
+`PRINTS_BY_SKY` in chrome.jsx as `name:width/height`. A name with no number has no print:
+none was good enough, and the festival's real photo stands alone.
+
+The pictures were first drawn as whole festival scenes. The same crowd, stage and props
+kept coming back from one festival to the next, so on 2026-12-29 each was cut down
+to its real place, and 31 that had no recognisable one were dropped.
+
+**What passes:** a real landmark drawn right, that you could name without the title.
+**What does not:** crowds, stages, light beams, props on poles, words, invented
+buildings, blurred or repaired patches, a scene another festival already has.
 
 The sky is transparent, so the page's own colour is the sky (`.pk` in
 index.html, `festivalPrint` and `printHour` in chrome.jsx). One file serves day,
 night and sunrise.
 
-To add one: draw the scene on a single flat sky, cut the sky out, save about
-1100 px wide under 200 KB, add it to `FESTIVAL_PRINTS` in chrome.jsx and to the
-precache list in sw.js. No words, logos, real stage designs or recognisable
-people in the picture. `node scripts/test-block-prints.mjs` checks the rest.
+To add one: draw the place on a single flat sky, cut the sky out, crop to the
+skyline (at least 2.1 times as wide as tall, up to 1200 px wide, under 200 KB), look at it at full size
+on its own sky and on night ink, then list it. It is kept for offline once shown.
+`node scripts/test-block-prints.mjs` checks the rest.

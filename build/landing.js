@@ -874,7 +874,8 @@ function LandingSpotlight({
       "aria-label": `${c.name}. ${when.label}. ${c.location || ""}`
     }, React.createElement(PrintScene, {
       id: c.id,
-      eager: i < 2
+      eager: i < 2,
+      photo: true
     }), React.createElement("span", {
       className: "spot-text"
     }, React.createElement("span", {
@@ -1377,7 +1378,7 @@ function LandingNextUp({
   }, npNoBreak(c.dates || ""), m.place ? React.createElement(React.Fragment, null, " · ", React.createElement("span", null, m.place)) : null), React.createElement(PrintScene, {
     id: c.id,
     eager: true,
-    wide: true
+    photo: true
   }), React.createElement("div", {
     className: "pk-band lp-band"
   }, React.createElement(PrintCount, {
