@@ -1177,6 +1177,8 @@ export const PRINTED_NON_LATIN = {
   // The Cyrillic Я is the act's own styling, as the fan timetable printed it.
   "primavera-sound-2026": ["GЯEG"],
   "beyond-wonderland-socal-2026": ["Cntrl Alt DΞLΞTΞ"],
+  // The Cyrillic Я is the act's own styling (Crispy), as the fan timetable printed it.
+  "groove-cruise-2023": ["CRUCIAL B/CЯISPY"],
   // The Greek Λ is the act's own styling of MAGNVZ, as the fan timetable printed it.
   "defqon1-2024": ["MΛGNVZ"],
   // Read by eye on the official graphic (review/escape-halloween-2024.json).
