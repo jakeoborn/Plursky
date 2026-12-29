@@ -90,8 +90,8 @@ try {
             const A = window.__ap, root = document.documentElement;
             const p = window.FESTIVAL_CONFIG?.print || {};
             const fp = typeof window.festivalPops === 'function' ? window.festivalPops() : null;
-            const poster = document.querySelector('[data-np-poster]'), cut = poster?.querySelector('.np-cut'), stamp = poster?.querySelector('.np-stamp');
-            const cutText = cut ? [...cut.querySelectorAll('b, span')].filter(e => e.textContent.trim()) : [];
+            const poster = document.querySelector('[data-np-poster]'), cut = poster?.querySelector('.np-cut');
+            const cutText = cut ? [...cut.querySelectorAll('b, span, dt, dd')].filter(e => e.textContent.trim()) : [];
             const eyebrow = document.querySelector('[data-np-claim] > .np-mono, [data-np-saved] > div:first-child > .np-mono');
             const ecs = eyebrow && getComputedStyle(eyebrow);
             return {
@@ -100,28 +100,20 @@ try {
               varAcc2: getComputedStyle(root).getPropertyValue('--fp-acc2').trim(),
               ledger: { acc: p.accent || null, acc2: p.accent2 || null, accRgb: p.accent ? A.rgb(p.accent) : null, acc2Rgb: p.accent2 ? A.rgb(p.accent2) : null, pops: p.pops === true },
               fp,
-              posterBg: poster && getComputedStyle(poster).backgroundColor, paper: getComputedStyle(document.querySelector('[data-night-print]')).backgroundColor,
-              ruleW: poster && parseFloat(getComputedStyle(poster).borderTopWidth), ruleC: poster && getComputedStyle(poster).borderTopColor,
               cutBg: cut && getComputedStyle(cut).backgroundColor,
               cutAA: cutText.map(e => ({ t: e.textContent.trim().slice(0, 30), r: A.ratio(getComputedStyle(e).color, A.bg(e)) })),
-              stampBg: stamp && getComputedStyle(stamp).backgroundColor,
-              stampAA: stamp ? A.ratio(getComputedStyle(stamp).color, A.bg(stamp)) : null,
               eyebrow: eyebrow ? { text: eyebrow.textContent.trim(), deco: ecs.textDecorationLine, decoC: ecs.textDecorationColor, color: ecs.color, aa: A.ratio(ecs.color, A.bg(eyebrow)) } : null,
             };
           });
           check(t.fid === fid, `${tag}: mounted ${t.fid}, want ${fid}`);
           check(t.mode === pick, `${tag}: mode is ${t.mode}`);
-          check(t.posterBg === t.paper, `${tag}: the poster is ${t.posterBg}, the sheet ${t.paper} (the base stays the paper)`);
-          check(t.ruleW > 0 && t.ruleW <= 4 && t.ruleC === t.ledger.accRgb, `${tag}: poster rule ${t.ruleW}px ${t.ruleC} (want the ledger accent ${t.ledger.accRgb}, ≤4px)`);
+          // The hero is the festival's block print, the same ink band for everyone (2026-12-29); the pops live below it.
+          check(t.cutBg === 'rgb(17, 40, 43)' && t.cutAA.length > 0 && t.cutAA.every(x => x.r >= 4.5), `${tag}: the hero's band is ${t.cutBg}, words ${JSON.stringify(t.cutAA)} (want ink #11282B, ≥4.5)`);
           if (pops) {
             check(t.ledger.pops, `${tag}: the ledger row does not opt in (print.pops)`);
             check(t.attr === 'on', `${tag}: <html data-fest-pop> is ${t.attr}, want "on"`);
             check(!!t.fp && t.fp.acc === t.ledger.acc, `${tag}: festivalPops() gives ${JSON.stringify(t.fp)}, ledger accent ${t.ledger.acc}`);
             check(t.varAcc.toUpperCase() === String(t.ledger.acc).toUpperCase(), `${tag}: --fp-acc is "${t.varAcc}", ledger ${t.ledger.acc}`);
-            check(t.cutBg === t.ledger.accRgb, `${tag}: the hero fold band is ${t.cutBg}, want the accent fill ${t.ledger.accRgb}`);
-            check(t.cutAA.length > 0 && t.cutAA.every(x => x.r >= 4.5), `${tag}: fold band text on the accent: ${JSON.stringify(t.cutAA)} (want ≥4.5)`);
-            check(t.stampBg === (t.ledger.acc2Rgb || t.ledger.accRgb), `${tag}: the stamp is ${t.stampBg}, want the second accent ${t.ledger.acc2Rgb}`);
-            check(t.stampAA >= 4.5, `${tag}: stamp text on the accent reads ${t.stampAA?.toFixed(2)}:1 (want ≥4.5)`);
             check(t.eyebrow && /underline/.test(t.eyebrow.deco) && t.eyebrow.decoC === t.ledger.accRgb, `${tag}: the section eyebrow is not ruled in the accent: ${JSON.stringify(t.eyebrow)}`);
             check(t.eyebrow && t.eyebrow.aa >= 4.5, `${tag}: the section eyebrow reads ${t.eyebrow?.aa?.toFixed(2)}:1 on its sheet (want ≥4.5)`);
             if (pick === 'light') check(t.eyebrow && t.eyebrow.color === INK.light, `${tag}: in Light the eyebrow must stay ink (yellow on chalk fails), is ${t.eyebrow?.color}`);
@@ -129,8 +121,6 @@ try {
             check(!t.ledger.pops, `${tag}: the control's ledger row opts in`);
             check(t.attr == null, `${tag}: <html data-fest-pop> is ${t.attr} on a festival that does not opt in`);
             check(t.fp == null, `${tag}: festivalPops() is ${JSON.stringify(t.fp)} on a festival that does not opt in`);
-            check(t.cutBg === INK[pick], `${tag}: the fold band is ${t.cutBg}, want the base ink ${INK[pick]}`);
-            check(t.stampBg === 'rgba(0, 0, 0, 0)', `${tag}: the stamp is filled ${t.stampBg} on the base`);
             check(t.eyebrow && t.eyebrow.deco === 'none', `${tag}: the base eyebrow is decorated: ${JSON.stringify(t.eyebrow)}`);
           }
 

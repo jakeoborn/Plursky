@@ -2463,6 +2463,58 @@ function festivalArtFor(id) {
   const rec = id && window.PLURSKY_FESTIVAL_ART?.[id];
   return rec && /^festival-art\/tiles\/[a-z0-9-]+\.webp$/.test(rec.tile || "") && rec.sourcePage ? rec : null;
 }
+// Block prints of the places festivals happen, made for Plursky (festival-prints/,
+// how they are made: festival-prints/README.md). The sky is cut out of each picture,
+// so the page's own colour is the sky: the festival's by day, ink at night, gold at
+// sunrise. Keyed by series, so every edition shares its place. A festival with no
+// print yet keeps the layout, with its photo where the scene would be, or the crowd
+// alone when it has no photo either.
+const FESTIVAL_PRINTS = {
+  "lights-all-night": { art: "fairpark", wide: true, sky: "red", focus: "50%" },
+  "edc-lv": { art: "speedway", sky: "pink", focus: "62%" },
+  "ultra-miami": { art: "bay", sky: "teal", focus: "50%" },
+  "coachella": { art: "desert", sky: "orange", focus: "30%" },
+};
+const PRINT_SKIES = ["red", "teal", "orange", "pink"];
+function festivalPrint(id) {
+  const series = String(id || "").replace(/-\d{4}$/, "");
+  const p = FESTIVAL_PRINTS[series];
+  if (p) return { ...p, src: `./festival-prints/${p.art}.webp`, wideSrc: p.wide ? `./festival-prints/${p.art}-wide.webp` : null };
+  let h = 0;
+  for (const ch of series) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return { art: null, sky: PRINT_SKIES[h % PRINT_SKIES.length], src: null, wideSrc: null };
+}
+// Which sky a running festival is under, on its own clock: "" by day (its own
+// colour), "night" once the sun is down, "sunrise" around dawn. Festivals with
+// no sun data get an ordinary evening and morning.
+function printHour(cfg, nowMs = Date.now()) {
+  if (!cfg) return "";
+  const st = (cfg.sunTimes && cfg.sunTimes[1]) || {};
+  const min = (t, d) => { const m = /^(\d{1,2}):(\d{2})$/.exec(t || ""); return m ? +m[1] * 60 + +m[2] : d; };
+  const rise = min(st.rise, 390), set = min(st.set, 1170);
+  const local = new Date(nowMs + (cfg.utcOffsetHours || 0) * 3600000);
+  const m = local.getUTCHours() * 60 + local.getUTCMinutes();
+  if (m >= rise - 50 && m < rise + 90) return "sunrise";
+  return m >= set + 30 || m < rise ? "night" : "";
+}
+function PrintScene({ id, eager = false, wide = false }) {
+  const print = festivalPrint(id);
+  const rec = festivalArtFor(id);
+  const photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") ? `./${rec.card}` : null;
+  const [failed, setFailed] = React.useState(0);
+  React.useEffect(() => setFailed(0), [id]);
+  const crowd = "./festival-prints/crowd.webp";
+  const src = [print.src, photo, crowd].filter(Boolean)[failed];
+  if (!src) return null;
+  const isPrint = src === print.src;
+  const img = <img src={src} alt="" decoding="async" loading={eager ? "eager" : "lazy"} onError={() => setFailed(n => n + 1)}
+    style={isPrint && print.focus ? { objectPosition: `${print.focus} 0` } : undefined} />;
+  return (
+    <figure className={`pk-scene${isPrint ? "" : src === crowd ? " pk-crowd" : " pk-photo"}`} data-print-scene={isPrint ? print.art : src === crowd ? "crowd" : "photo"} aria-hidden="true">
+      {isPrint && wide && print.wideSrc ? <picture><source media="(min-width:900px)" srcSet={print.wideSrc} />{img}</picture> : img}
+    </figure>
+  );
+}
 // One row shape for Me's list (Save, All festivals, Artists, Music): a
 // round icon well, the title over its line, a chevron. The rows had grown
 // three looks, two of them a bare text glyph (☆, ⌂) beside drawn icons.
