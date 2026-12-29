@@ -374,6 +374,10 @@ const out = build();
     'sonar-2014:d1:despacio:1530:despacio-james-murphy-2manydjs',
     'sonar-2014:d2:despacio:1530:despacio-james-murphy-2manydjs',
     'sonar-2014:d3:despacio:1530:despacio-james-murphy-2manydjs',
+    // An unofficial set-times page's row (festivaldust.com, Lights All Night 2023): no first-party page of its own.
+    'lights-all-night-2023:d1:the-lonestar:2330:sultan-shepard',
+    // Fan timetable row (Clashfinder ultra13, Ultra Miami 2013): the same printing as the ruled "Wolf + Lamb vs. Soul Clap".
+    'ultra-miami-2013:d3:bayfront-stage:1330:wolf-lamb-vs-soul-clap',
   ]);
   {
     const rulingOf = new Map((ov.billing || []).map(o => [o.printed, [].concat(o.source)]));

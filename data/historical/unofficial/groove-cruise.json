@@ -346,9 +346,8 @@
     "name": "Groove Cruise Miami 2023",
     "year": 2023,
     "timezone": "America/New_York",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "rolloverHour": 10,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2023-01-19",
@@ -365,21 +364,667 @@
       [
         "2023-01-22",
         "Sunday"
-      ],
-      [
-        "2023-01-23",
-        "Monday"
       ]
-    ]
+    ],
+    "exclude": {
+      "sets": [
+        {
+          "day": 1,
+          "stage": "DECK 04 - MARTINI BAR",
+          "start": "20:00",
+          "billing": "FRICK FRACK BLACKJACK",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "23:11",
+          "billing": "MARTIAN CIRCUS 5d EXPERIENCE",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "05:00",
+          "billing": "5d SOUND HEALING",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 05 - SUSHI ON FIVE",
+          "start": "20:00",
+          "billing": "DINNER WITH ANTHONY ATTALLA",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "17:00",
+          "billing": "FAKE SCAVENGER HUNT WITH DEEPFAKE",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 10 - SOLARIUM",
+          "start": "00:00",
+          "billing": "DEEP DESERT HOUSE MUSIC, YOGA - MEDITATION, WATER - AROMA THERAPY, TEA - FRUITS BAR, GUIDED ECSTATIC DANCE, BUFFER THERAPY",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "16:30",
+          "billing": "VIRGIN MEET UP - GC CUPID, LOUREEN MORENO",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "17:00",
+          "billing": "SPEED FRIENDING FT. SHANNON WILLIAMS - - GC CUPID, LOUREEN MORENO",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "DAILY THEMES",
+          "start": "10:00",
+          "billing": "REPRESENT",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 1,
+          "stage": "DAILY THEMES",
+          "start": "20:00",
+          "billing": "HEROES VS VILLAINS",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 03 - TUSCAN GRILLE",
+          "start": "11:30",
+          "billing": "OVER THE RAINBOW DRAG BRUNCH",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 03 - TUSCAN GRILLE",
+          "start": "19:00",
+          "billing": "DINNER WITH AMIDY - CRYSTAL SKIES",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - MARTINI BAR",
+          "start": "18:00",
+          "billing": "PUB CRAWL WITH PARTY CIARAN - CIARAN MCAULEY",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - MARTINI BAR",
+          "start": "20:00",
+          "billing": "FRICK FRACK BLACKJACK",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "12:00",
+          "billing": "WHEN THE MUSIC STOPS \"THE POWER OF JOURNALING WORKSHOP\" SPEAKER HONEY - JOSH C. DONALDSON",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "13:00",
+          "billing": "WHISKEY TASTING LAST HEROES",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "14:00",
+          "billing": "RED LIGHT / GREEN LIGHT CROATIA SQUAD",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "17:00",
+          "billing": "CELEBRATION OF LIFE",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "18:00",
+          "billing": "SHUFFLE WORKSHOP - LIZZIE CURIOUS, THE SUITED SHUFFLER, JUSTIN CORBO",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "20:30",
+          "billing": "WINE TASTING - ANTHONY ATTALLA - CASMALIA",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "23:11",
+          "billing": "MARTIAN CIRCUS 5d EXPERIENCE",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "05:00",
+          "billing": "5d SOUND HEALING",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 05 - SUSHI ON FIVE",
+          "start": "19:00",
+          "billing": "DINNER WITH MARKUS SCHULZ",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "12:00",
+          "billing": "BATTLES OF THE PADDLES TOURNAMENT WITH GIOLI & ASSIA",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "14:00",
+          "billing": "BEER PONG - BRYAN LUBLINER",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "15:30",
+          "billing": "EGG DROP CHALLENGE - FAIRLANE",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "16:30",
+          "billing": "BATTLES OF THE PADDLES TOURNAMENT WITH GRUM & NIFRA",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 10 - SOLARIUM",
+          "start": "00:00",
+          "billing": "DEEP DESERT HOUSE MUSIC, YOGA - MEDITATION, WATER - AROMA THERAPY, TEA - FRUITS BAR, GUIDED ECSTATIC DANCE, BUFFER THERAPY",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 10 - SUNSET BAR",
+          "start": "18:00",
+          "billing": "PIZZA PARTY - KRISTINA SKY",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 11 - LE PETIT CHEF",
+          "start": "19:30",
+          "billing": "DINNER WITH SPEAKER HONEY",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "12:00",
+          "billing": "GROOVE CRUISE X NEON OWL PRESENTS OPEN DOOR SESSIONS: MUSIC INDUSTRY PANEL",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "13:30",
+          "billing": "GROOVE CRUISE X NEON OWL PRESENTS OPEN DOOR SESSIONS: BEHIND THE ARTIST",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "14:30",
+          "billing": "GROOVE CRUISE X NEON OWL PRESENTS OPEN DOOR SESSIONS: NETWORK SPEED DATING - INDUSTRY CONNECTIONS",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "15:30",
+          "billing": "GROOVE CRUISE X NEON OWL PRESENTS OPEN DOOR SESSIONS: DEMO LISTENING PARTY",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "12:00",
+          "billing": "DRUM TUTORIAL BAM BAM BUDDHA OF DRUMS OF THE SUN",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "13:00",
+          "billing": "RING TOSS CHALLENGE WITH DENZO & ZOF",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "14:00",
+          "billing": "CRUSHER CAMP FT. KEITH CHRISTOPHER",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "15:00",
+          "billing": "DUCK DUCK TWERK -SCOOTER",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 12 - SPORTS COURT",
+          "start": "13:30",
+          "billing": "BASKETBALL WITH KAIVON, WILLIAM BLACK, NOSTALGIX, GRUBE, HOVSEPIAN",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DECK 12 - SUNDECK AT RETREAT ACTIVITY",
+          "start": "10:00",
+          "billing": "YOGA WITH HANA",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "DAILY THEMES",
+          "start": "10:00",
+          "billing": "OVER THE RAINBOW",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 2,
+          "stage": "DAILY THEMES",
+          "start": "20:00",
+          "billing": "GLOW THE F'UP",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 03 - TUSCAN GRILLE",
+          "start": "20:30",
+          "billing": "DINNER WITH SCOTTY BOY",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 03 - WHET FOUNDATION",
+          "start": "08:00",
+          "billing": "WHET FOUNDATION - DESTINATION DONATION EXPERIENCE",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 04 - CASINO",
+          "start": "19:00",
+          "billing": "POKER TOURNAMENT - EDX, SHIP WREK, DAXSON",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 04 - MARTINI BAR",
+          "start": "20:00",
+          "billing": "FRICK FRACK BLACKJACK",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "16:00",
+          "billing": "FRIENDS OF BILL MEET UP",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "23:11",
+          "billing": "MARTIAN CIRCUS 5d EXPERIENCE",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 05 - CELLAR MASTERS",
+          "start": "05:00",
+          "billing": "5d SOUND HEALING",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 05 - SUSHI ON FIVE",
+          "start": "19:00",
+          "billing": "DINNER WITH AUTOGRAF",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 10 - SOLARIUM",
+          "start": "00:00",
+          "billing": "DEEP DESERT HOUSE MUSIC, YOGA - MEDITATION, WATER - AROMA THERAPY, TEA - FRUITS BAR, GUIDED ECSTATIC DANCE, BUFFER THERAPY",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 11 - LE PETIT CHEF",
+          "start": "19:30",
+          "billing": "DINNER WITH BEUKEMA FAMILY",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "18:00",
+          "billing": "KARAOKE - ADAM SCOTT",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "DAILY THEMES",
+          "start": "09:00",
+          "billing": "GET LEI'D",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 3,
+          "stage": "DAILY THEMES",
+          "start": "20:00",
+          "billing": "SATURDAY NIGHT FEVER",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 3,
+          "stage": "NFL Divisional Round",
+          "start": "16:30",
+          "billing": "Jacksonville Jaguars at Kansas City Chiefs - NBC",
+          "why": "An NFL playoff game shown on board, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "NFL Divisional Round",
+          "start": "20:15",
+          "billing": "New York Giants at Philadelphia Eagles - FOX",
+          "why": "An NFL playoff game shown on board, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 03 - TUSCAN GRILLE",
+          "start": "19:00",
+          "billing": "DINNER WITH DOC BROWN - KRISTINA SKY",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - MARTINI BAR",
+          "start": "16:30",
+          "billing": "TEQUILA TASTING - FISHERMAN - LAVELLE",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - MARTINI BAR",
+          "start": "20:00",
+          "billing": "FRICK FRACK BLACKJACK",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "12:00",
+          "billing": "WHEN THE MUSIC STOPS \"NIGHTLIFE AND THE STRUGGLE OF BALANCE\" ARTIST PANEL NOSTALGIX, BAGGI, ALLEY KAY",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "13:00",
+          "billing": "WHEN THE MUSIC STOP \"FEEL HEARD\" LISTENING WORKSHOP JOSH C. DONALDSON",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "15:00",
+          "billing": "SHUFFLE WORKSHOP THE SUITED SHUFFLER - JUSTIN CORBO",
+          "why": "A talk, workshop, meet-up or charity session, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "18:00",
+          "billing": "SHOT ROULETTE - CHAPTER - VERSE",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 04 - RENDEZVOUS ACTIVITY",
+          "start": "20:00",
+          "billing": "WINE TASTING - MARKUS SCHULZ",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "12:00",
+          "billing": "GIANT CONNECT FOUR - COCODRILLS",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "13:30",
+          "billing": "TWISTED TWISTER WITH AUTOGRAF & MONIKA SANTUCCI",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "14:30",
+          "billing": "BATTLES OF THE PADDLES TOURNAMENT - MATRODA",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "15:30",
+          "billing": "BATTLES OF THE PADDLES TOURNAMENT WITH RANGER TRUCCO & SPEAKER HONEY",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 10 - MAIN POOL ACTIVITY",
+          "start": "16:30",
+          "billing": "BEER OLYMPICS WITH BIJOU, SHIP WREK, N3WPORT",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 10 - SOLARIUM",
+          "start": "00:00",
+          "billing": "DEEP DESERT HOUSE MUSIC, YOGA - MEDITATION, WATER - AROMA THERAPY, TEA - FRUITS BAR, GUIDED ECSTATIC DANCE, BUFFER THERAPY",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 11 - LE PETIT CHEF",
+          "start": "19:30",
+          "billing": "DINNER WITH ADAM SCOTT & DRUMS OF THE SUN",
+          "why": "A meal, tasting or social with guests, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "14:00",
+          "billing": "UNLEARN TRIVIA - DOC BROWN",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "16:00",
+          "billing": "GROOVE CRUISE SPELLING BEE -TRANCE JESUS",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 11 - SKY LOUNGE ACTIVITY",
+          "start": "17:00",
+          "billing": "CRUISE QUEENS DRAG SHOW",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "13:00",
+          "billing": "CORN HOLE TOURNAMENT -BLASTOYZ",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "14:00",
+          "billing": "HOT ONES CHALLENGE WITH DILLION NATHANIEL & KYLE WALKER",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 12 - ROOFTOP TERRACE ACTIVITY",
+          "start": "15:00",
+          "billing": "GIANT JENGA - GENE FARRIS",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 12 - SPORTS COURT",
+          "start": "12:00",
+          "billing": "DODGEBALL WITH BIJOU, CRYSTAL SKIES, DRUMS OF THE SUN",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DECK 12 - SUNDECK AT RETREAT ACTIVITY",
+          "start": "10:00",
+          "billing": "YOGA - AUTOGRAF",
+          "why": "A wellness or immersive session, not a billed set."
+        },
+        {
+          "day": 4,
+          "stage": "DAILY THEMES",
+          "start": "10:00",
+          "billing": "ANYTHING BUT CLOTHES",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 4,
+          "stage": "DAILY THEMES",
+          "start": "20:00",
+          "billing": "ROMAN STREETS TOGA BEATS",
+          "why": "The day's costume theme, not a set."
+        },
+        {
+          "day": 4,
+          "stage": "NFL Divisional Round",
+          "start": "15:00",
+          "billing": "Cincinnati Bengals at Buffalo Bills - CBS",
+          "why": "An NFL playoff game shown on board, not a performance."
+        },
+        {
+          "day": 4,
+          "stage": "NFL Divisional Round",
+          "start": "18:30",
+          "billing": "Dallas Cowboys at San Francisco 49ers - FOX",
+          "why": "An NFL playoff game shown on board, not a performance."
+        }
+      ]
+    },
+    "publicationExclusions": {
+      "why": "Shore excursions, games, a yoga session and themed hours that name no performer, not billed sets.",
+      "sets": [
+        {
+          "day": 2,
+          "stage": "DECK 04 - RENDEZVOUS",
+          "start": "15:00",
+          "billing": "GREAT BINGO REVIVAL"
+        },
+        {
+          "day": 3,
+          "stage": "DECK 11 - SKY LOUNGE",
+          "start": "01:00",
+          "billing": "GREAT BINGO REVIVAL"
+        },
+        {
+          "day": 3,
+          "stage": "DECK 12 - SUNDECK AT RETREAT ACTIVITY",
+          "start": "17:00",
+          "billing": "SUNSET YOGA DJ SET - EKONOVAH"
+        },
+        {
+          "day": 3,
+          "stage": "LABADEE",
+          "start": "09:30",
+          "billing": "LABADEE WAVE JET SKI TOUR - KAIVON"
+        },
+        {
+          "day": 3,
+          "stage": "LABADEE",
+          "start": "10:15",
+          "billing": "SANDBAR ISLAND GETAWAY - AMIDY"
+        },
+        {
+          "day": 3,
+          "stage": "LABADEE",
+          "start": "10:30",
+          "billing": "LABADEE WAVE JET SKI TOUR - CRYSTAL SKIES"
+        },
+        {
+          "day": 3,
+          "stage": "LABADEE",
+          "start": "10:30",
+          "billing": "DRAGON'S BREATH FLIGHT LINE - STAR SEED"
+        },
+        {
+          "day": 3,
+          "stage": "LABADEE",
+          "start": "10:30",
+          "billing": "DRAGON'S TAIL ROLLER COASTER - GENIX"
+        },
+        {
+          "day": 3,
+          "stage": "LABADEE",
+          "start": "10:30",
+          "billing": "DRAGON'S SPLASH WATER SLIDE - PARALEVEN"
+        }
+      ]
+    }
   },
   "groove-cruise-2024": {
     "festivalId": "groove-cruise",
     "name": "Groove Cruise Miami 2024",
     "year": 2024,
     "timezone": "America/New_York",
-    "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "rolloverHour": 10,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2024-01-24",
@@ -396,12 +1041,435 @@
       [
         "2024-01-27",
         "Saturday"
-      ],
-      [
-        "2024-01-28",
-        "Sunday"
       ]
-    ]
+    ],
+    "exclude": {
+      "sets": [
+        {
+          "day": 1,
+          "stage": "Deck 6 Activities",
+          "start": "15:00",
+          "billing": "Virgin Meet Up",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "Deck 6 Activities",
+          "start": "16:00",
+          "billing": "Friends of Bill Meet Up",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "Deck 6 Activities",
+          "start": "16:30",
+          "billing": "Military Meet Up",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "Casino Deck 7 Activities",
+          "start": "19:00",
+          "billing": "Frick Frack Blackjack",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "Main Pool Deck 16 Activities",
+          "start": "17:00",
+          "billing": "Fake Scavenger Hunt (5:00), Craft Bar (5:00), and Sail Away GCFAM Group Photo (5:25 PM)",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "Main Pool Deck 16 Activities",
+          "start": "20:30",
+          "billing": "Kelly Bender + Eric Osterritter Wedding",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "Le Bistro Deck 17 Activities",
+          "start": "19:30",
+          "billing": "Dinner with Anthony Attalla",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 1,
+          "stage": "Deck 18 Activities",
+          "start": "19:30",
+          "billing": "Laser Tag with Haliene",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "10:00",
+          "billing": "Intention Setting Workshop",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "10:30",
+          "billing": "Resistance Stretching",
+          "why": "A wellness session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "17:30",
+          "billing": "Yoga with Janet Love",
+          "why": "A wellness session, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "11:00",
+          "billing": "LBGTQ+ Meet Up",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "12:00",
+          "billing": "When the Must Stops Mindfulness Workshop",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "13:30",
+          "billing": "Music Industry Panel",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "15:00",
+          "billing": "Demo Listening Party (Texas Smokehouse), Shuffle Workshop (The Social)",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "16:00",
+          "billing": "Crusher Camp",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "17:00",
+          "billing": "Mario Kart",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "18:00",
+          "billing": "So You Think You Can Laugh",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 6 Activities",
+          "start": "19:00",
+          "billing": "Dinner with Gem & Tauri (Teppanyaki), Comedy Show (The Social)",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Casino Deck 7 Activities",
+          "start": "11:30",
+          "billing": "Electric Drag Brunch",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Casino Deck 7 Activities",
+          "start": "18:00",
+          "billing": "Roulette Tournament",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Casino Deck 7 Activities",
+          "start": "19:00",
+          "billing": "Blackjack Tournament",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Casino Deck 7 Activities",
+          "start": "20:00",
+          "billing": "Frick Frack Blackjack",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "13:00",
+          "billing": "Unlearn Trivia",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "14:00",
+          "billing": "Hot Ones Challenge",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "15:00",
+          "billing": "Bar Crawl",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "16:00",
+          "billing": "Whiskey Tasting",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "17:00",
+          "billing": "Tequila Tasting",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "18:00",
+          "billing": "Karaoke",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 8 Activities",
+          "start": "19:00",
+          "billing": "Dinner with Beukema Family at Ocean Blue (7:00 PM), Wine Tasting with Anthony Attalla & Casmalia (8:00 PM)",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Main Pool Deck 16 Activities",
+          "start": "12:00",
+          "billing": "Battles of the Paddles Tournament",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Main Pool Deck 16 Activities",
+          "start": "13:00",
+          "billing": "Twisted Twister",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Main Pool Deck 16 Activities",
+          "start": "13:30",
+          "billing": "Giant Jenga",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Main Pool Deck 16 Activities",
+          "start": "14:00",
+          "billing": "Cornhole Tournament, Craft Bar, and Beer Olympics",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 18 Activities",
+          "start": "15:00",
+          "billing": "Go Karts Sirens Echo Cup",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "Deck 18 Activities",
+          "start": "20:00",
+          "billing": "Go Karts Rising Tides Cup",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "10:00",
+          "billing": "Yoga",
+          "why": "A wellness session, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "11:30",
+          "billing": "Buffer Brunch",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "15:00",
+          "billing": "Yoga",
+          "why": "A wellness session, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "23:00",
+          "billing": "Yoga",
+          "why": "A wellness session, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "00:00",
+          "billing": "Sounds by Kaheal (12:00 AM), Tarot Reading (1:00 AM)",
+          "why": "Two items printed as one row (a DJ slot and a tarot reading), not a single billing."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 6 Activities",
+          "start": "11:00",
+          "billing": "Vision Board Crafting",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 6 Activities",
+          "start": "12:00",
+          "billing": "When The Music Stops",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 6 Activities",
+          "start": "13:00",
+          "billing": "The Great Bingo Revival (The Social 1:00 PM), Behind the Artists (Q 1:30)",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 6 Activities",
+          "start": "15:00",
+          "billing": "Shuffle Workshops",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 6 Activities",
+          "start": "16:00",
+          "billing": "Super Smash Bros Tournament (The Social), Jeopardy (Q 4:30 PM)",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 6 Activities",
+          "start": "17:00",
+          "billing": "NBA 2K Tournament (The Social), Dinner Sirens Echo 3 (Q, 5:30 PM)",
+          "why": "A meal, tasting, wedding or social with guests, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Casino Deck 7 Activities",
+          "start": "14:00",
+          "billing": "Scooter's Scratch Academy",
+          "why": "A talk, workshop or meet-up, not a performance."
+        },
+        {
+          "day": 3,
+          "stage": "Deck 8 Activities",
+          "start": "14:00",
+          "billing": "Balloon Popping Relay Race",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 1,
+          "stage": "Main Pool Deck 16 Artists",
+          "start": "06:00",
+          "billing": "Kyle Walker b2b Ranger Trucco (Tech House)",
+          "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 2,
+          "stage": "Main Pool Deck 16 Artists",
+          "start": "06:00",
+          "billing": "Kyle Walker b2b Ranger Trucco (Tech House)",
+          "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 2,
+          "stage": "Main Pool Deck 16 Artists",
+          "start": "07:00",
+          "billing": "Doc Brown (Tech House)",
+          "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 3,
+          "stage": "Main Pool Deck 16 Artists",
+          "start": "07:00",
+          "billing": "Doc Brown (Tech House)",
+          "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 3,
+          "stage": "Main Pool Deck 16 Artists",
+          "start": "07:00",
+          "billing": "Gene Farris (House/Tech House)",
+          "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 4,
+          "stage": "Main Pool Deck 16 Artists",
+          "start": "07:00",
+          "billing": "Gene Farris (House/Tech House)",
+          "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+        },
+        {
+          "day": 1,
+          "stage": "A-List Deck 8 Artists",
+          "start": "22:00",
+          "billing": "Martian Circus (Fashion Show 12-12:20 AM)",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 2,
+          "stage": "A-List Deck 8 Artists",
+          "start": "00:00",
+          "billing": "Martian Circus (Fashion Show 12-12:20 AM)",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        },
+        {
+          "day": 3,
+          "stage": "A-List Deck 8 Artists",
+          "start": "22:00",
+          "billing": "Martian Circus (Fashion Show 12-12:20 AM)",
+          "why": "A deck game, contest, sport or show, not a billed set."
+        }
+      ]
+    },
+    "publicationExclusions": {
+      "why": "A social hour and a yoga session, not billed sets.",
+      "sets": [
+        {
+          "day": 1,
+          "stage": "Q Texas Smokehouse Deck 6 Artists",
+          "start": "18:30",
+          "billing": "Speed Friending"
+        },
+        {
+          "day": 2,
+          "stage": "Observation Lounge Deck 15 Artists and Activities",
+          "start": "15:00",
+          "billing": "Yoga DJ Kaheal & Friends"
+        }
+      ]
+    }
   },
   "groove-cruise-2025": {
     "festivalId": "groove-cruise",

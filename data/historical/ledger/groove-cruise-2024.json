@@ -1,22 +1,28 @@
 {
   "id": "groove-cruise-2024",
-  "method": "unofficial_lineup",
-  "format": "rows",
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
   "source": {
-    "kind": "press",
-    "site": "mp3-mag.com",
-    "url": "https://mp3-mag.com/groove-cruise-celebrates-20-years-with-star-studded-lineup-including-john-summit-diplo-more/",
-    "title": "Groove Cruise Celebrates 20 Years with Star-Studded Lineup Including John Summit, Diplo & More",
-    "publisher": "MP3 MAG",
-    "published": "2023-04-14",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/groovecruise2024/",
+    "title": "Groove Cruise 2024",
+    "edited": "2024-01-19",
+    "fetchedAt": "2026-12-21",
+    "fetchedVia": "firecrawl",
     "scope": "full",
-    "sha256": "c9ad71aa999a04a06d7c7c0036549a2d5842433cd14971f6aeba13f7ef01984e",
-    "bytes": 2306
+    "sha256": "c980377af1199de47cf2ac08ef72fa12e0f06cdfdf28c6586f6ebbe1bb2c6f9a",
+    "bytes": 17238
   },
   "printed": {
-    "days": null
+    "title": "Groove Cruise 2024",
+    "days": [
+      "Wednesday 24th January",
+      "Thursday 25th January",
+      "Friday 26th January",
+      "Saturday 27th January"
+    ],
+    "clock": "24-hour"
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +33,674 @@
     "evidence": "https://uproxx.com/life/groove-cruise-20-anniversary-review/",
     "published": "2024-02-09"
   },
-  "note": "Full A-Z lineup (headliners, support, additional support) as announced in April 2023, with no days. Names are printed in capitals and are given in ordinary case with spelling as printed ('Tiesto', 'Pig&Dan'); 'Diplo presents Higher Ground' and 'John Summit presents Off The Grid' are kept as Diplo and John Summit (the takeovers are their own sets). Marie Vaunt and Max Styler are printed in two tiers and counted once. 'CЯISPY' is left out because it is billed with a Cyrillic look-alike letter. Saved text trimmed of an embedded social post and site navigation.",
+  "emptyDays": [
+    "2024-01-28"
+  ],
+  "excluded": [
+    {
+      "day": 1,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Kyle Walker b2b Ranger Trucco (Tech House)",
+      "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 1,
+      "stage": "A-List Deck 8 Artists",
+      "start": "22:00",
+      "end": "04:00",
+      "billing": "Martian Circus (Fashion Show 12-12:20 AM)",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 1,
+      "stage": "Deck 6 Activities",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Virgin Meet Up",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 1,
+      "stage": "Deck 6 Activities",
+      "start": "16:00",
+      "end": "16:30",
+      "billing": "Friends of Bill Meet Up",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 1,
+      "stage": "Deck 6 Activities",
+      "start": "16:30",
+      "end": "17:00",
+      "billing": "Military Meet Up",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 1,
+      "stage": "Casino Deck 7 Activities",
+      "start": "19:00",
+      "end": "22:00",
+      "billing": "Frick Frack Blackjack",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 1,
+      "stage": "Main Pool Deck 16 Activities",
+      "start": "17:00",
+      "end": "20:00",
+      "billing": "Fake Scavenger Hunt (5:00), Craft Bar (5:00), and Sail Away GCFAM Group Photo (5:25 PM)",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 1,
+      "stage": "Main Pool Deck 16 Activities",
+      "start": "20:30",
+      "end": "23:35",
+      "billing": "Kelly Bender + Eric Osterritter Wedding",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 1,
+      "stage": "Le Bistro Deck 17 Activities",
+      "start": "19:30",
+      "end": "21:30",
+      "billing": "Dinner with Anthony Attalla",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 1,
+      "stage": "Deck 18 Activities",
+      "start": "19:30",
+      "end": "21:30",
+      "billing": "Laser Tag with Haliene",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "06:00",
+      "end": "10:00",
+      "billing": "Kyle Walker b2b Ranger Trucco (Tech House)",
+      "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 2,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "Doc Brown (Tech House)",
+      "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 2,
+      "stage": "A-List Deck 8 Artists",
+      "start": "00:00",
+      "end": "06:00",
+      "billing": "Martian Circus (Fashion Show 12-12:20 AM)",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "10:00",
+      "end": "10:30",
+      "billing": "Intention Setting Workshop",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "10:30",
+      "end": "11:00",
+      "billing": "Resistance Stretching",
+      "why": "A wellness session, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "17:30",
+      "end": "18:30",
+      "billing": "Yoga with Janet Love",
+      "why": "A wellness session, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "LBGTQ+ Meet Up",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "When the Must Stops Mindfulness Workshop",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "13:30",
+      "end": "14:30",
+      "billing": "Music Industry Panel",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Demo Listening Party (Texas Smokehouse), Shuffle Workshop (The Social)",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Crusher Camp",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Mario Kart",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "So You Think You Can Laugh",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 6 Activities",
+      "start": "19:00",
+      "end": "21:00",
+      "billing": "Dinner with Gem & Tauri (Teppanyaki), Comedy Show (The Social)",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Casino Deck 7 Activities",
+      "start": "11:30",
+      "end": "13:30",
+      "billing": "Electric Drag Brunch",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Casino Deck 7 Activities",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Roulette Tournament",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Casino Deck 7 Activities",
+      "start": "19:00",
+      "end": "20:00",
+      "billing": "Blackjack Tournament",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Casino Deck 7 Activities",
+      "start": "20:00",
+      "end": "23:00",
+      "billing": "Frick Frack Blackjack",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "Unlearn Trivia",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Hot Ones Challenge",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Bar Crawl",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Whiskey Tasting",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "Tequila Tasting",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "18:00",
+      "end": "19:00",
+      "billing": "Karaoke",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 8 Activities",
+      "start": "19:00",
+      "end": "22:00",
+      "billing": "Dinner with Beukema Family at Ocean Blue (7:00 PM), Wine Tasting with Anthony Attalla & Casmalia (8:00 PM)",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Main Pool Deck 16 Activities",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "Battles of the Paddles Tournament",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Main Pool Deck 16 Activities",
+      "start": "13:00",
+      "end": "13:30",
+      "billing": "Twisted Twister",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Main Pool Deck 16 Activities",
+      "start": "13:30",
+      "end": "14:00",
+      "billing": "Giant Jenga",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Main Pool Deck 16 Activities",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Cornhole Tournament, Craft Bar, and Beer Olympics",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 18 Activities",
+      "start": "15:00",
+      "end": "17:00",
+      "billing": "Go Karts Sirens Echo Cup",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 2,
+      "stage": "Deck 18 Activities",
+      "start": "20:00",
+      "end": "22:00",
+      "billing": "Go Karts Rising Tides Cup",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "Doc Brown (Tech House)",
+      "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 3,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "Gene Farris (House/Tech House)",
+      "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    },
+    {
+      "day": 3,
+      "stage": "A-List Deck 8 Artists",
+      "start": "22:00",
+      "end": "04:00",
+      "billing": "Martian Circus (Fashion Show 12-12:20 AM)",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "10:00",
+      "end": "11:00",
+      "billing": "Yoga",
+      "why": "A wellness session, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "11:30",
+      "end": "12:30",
+      "billing": "Buffer Brunch",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Yoga",
+      "why": "A wellness session, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "23:00",
+      "end": "00:00",
+      "billing": "Yoga",
+      "why": "A wellness session, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "00:00",
+      "end": "05:00",
+      "billing": "Sounds by Kaheal (12:00 AM), Tarot Reading (1:00 AM)",
+      "why": "Two items printed as one row (a DJ slot and a tarot reading), not a single billing."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 6 Activities",
+      "start": "11:00",
+      "end": "12:00",
+      "billing": "Vision Board Crafting",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 6 Activities",
+      "start": "12:00",
+      "end": "13:00",
+      "billing": "When The Music Stops",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 6 Activities",
+      "start": "13:00",
+      "end": "14:00",
+      "billing": "The Great Bingo Revival (The Social 1:00 PM), Behind the Artists (Q 1:30)",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 6 Activities",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Shuffle Workshops",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 6 Activities",
+      "start": "16:00",
+      "end": "17:00",
+      "billing": "Super Smash Bros Tournament (The Social), Jeopardy (Q 4:30 PM)",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 6 Activities",
+      "start": "17:00",
+      "end": "18:00",
+      "billing": "NBA 2K Tournament (The Social), Dinner Sirens Echo 3 (Q, 5:30 PM)",
+      "why": "A meal, tasting, wedding or social with guests, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Casino Deck 7 Activities",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Scooter's Scratch Academy",
+      "why": "A talk, workshop or meet-up, not a performance."
+    },
+    {
+      "day": 3,
+      "stage": "Deck 8 Activities",
+      "start": "14:00",
+      "end": "15:00",
+      "billing": "Balloon Popping Relay Race",
+      "why": "A deck game, contest, sport or show, not a billed set."
+    },
+    {
+      "day": 4,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "07:00",
+      "end": "12:00",
+      "billing": "Gene Farris (House/Tech House)",
+      "why": "A sunrise set into the morning crosses the ship's day line: the timetable prints it under two days, and a set that starts before the night's 10:00 rollover and ends after it cannot be placed on one night."
+    }
+  ],
   "verified": {
-    "billings": 70,
-    "inSourceText": true
+    "billings": 170,
+    "inSourceText": true,
+    "sets": 262
   },
-  "stageOrder": [],
-  "dropped": []
+  "stageOrder": [
+    "Main Pool Deck 16 Artists",
+    "Theatre Deck 7 Artists",
+    "Atrium Deck 6 Artists",
+    "The Social Deck 6 Artists",
+    "The Cavern Deck 8 Artists",
+    "Q Texas Smokehouse Deck 6 Artists",
+    "Casino Deck 7 Artists",
+    "Laser Tag Silent Disco Deck 18 Artists",
+    "A-List Deck 8 Artists",
+    "Observation Lounge Deck 15 Artists and Activities",
+    "Great Stirrup Cay Stage 1",
+    "Great Stirrup Cay Stage 2"
+  ],
+  "dropped": [
+    {
+      "day": 1,
+      "stage": "Main Pool Deck 16 Artists",
+      "start": "03:00",
+      "end": "04:30",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 1,
+      "stage": "The Cavern Deck 8 Artists",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Special Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 1,
+      "stage": "Q Texas Smokehouse Deck 6 Artists",
+      "start": "18:30",
+      "end": "19:30",
+      "billing": "Speed Friending",
+      "category": "activity",
+      "reason": "A social hour and a yoga session, not billed sets."
+    },
+    {
+      "day": 1,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Final Boss | Tommy Nox",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Abstrakt.Digital | Kiko",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "See You In Maui | Crucial B",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 1,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Cheska | Inthedark",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "Revilo | Danny Dextrose",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Mr Pickle | Carlitorealm",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "JCruz | K20",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Shrugs | Celestial Dreamers",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 2,
+      "stage": "Observation Lounge Deck 15 Artists and Activities",
+      "start": "15:00",
+      "end": "16:00",
+      "billing": "Yoga DJ Kaheal & Friends",
+      "category": "activity",
+      "reason": "A social hour and a yoga session, not billed sets."
+    },
+    {
+      "day": 3,
+      "stage": "The Social Deck 6 Artists",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "The Cavern Deck 8 Artists",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Casino Deck 7 Artists",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    },
+    {
+      "day": 3,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "00:00",
+      "end": "01:00",
+      "billing": "MattyG | MXMO",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "01:00",
+      "end": "02:00",
+      "billing": "Viper | Dubyes",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Shifta | Shaman",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 3,
+      "stage": "Laser Tag Silent Disco Deck 18 Artists",
+      "start": "03:00",
+      "end": "04:00",
+      "billing": "Romeo | Electro-Cute",
+      "category": "operational",
+      "reason": "operational programming, not a billed performance"
+    },
+    {
+      "day": 4,
+      "stage": "Casino Deck 7 Artists",
+      "start": "02:00",
+      "end": "03:00",
+      "billing": "Surprise Guest",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
+    }
+  ]
 }
