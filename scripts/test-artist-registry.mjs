@@ -94,7 +94,9 @@ const out = build();
     check(k === K.artistKey(was) && registry.some(r => r.key === k), `${now} and ${was} are not one artist (${k})`);
     check(!registry.some(r => r.key === K.printedKey(K.splitSetTag(now).name)), `${now} still has a record of its own`);
   }
-  check(photos.some(p => K.artistKey(p.artist) === K.artistKey('Chris Stassy')), 'the renamed act finds no photo under its new name');
+  // His photo, or the note that a person turned it down (rejected.json), is found under the new name.
+  const turnedDown = Object.values(JSON.parse(readFileSync('data/artist-photos/rejected.json', 'utf8')).files);
+  check([...photos.map(p => p.artist), ...turnedDown].some(n => K.artistKey(n) === K.artistKey('Chris Stassy')), 'the renamed act finds no photo under its new name');
   for (const id of ['awakenings-2027:awk27-chris-stassy', 'creamfields-2027:cream27-brutalismus3000']) {
     const b = billings.find(x => x.id === id);
     check(b && b.performers.some(x => x.key === K.artistKey(b.printed)), `${id}: the career lookup finds no performer by the printed name`);
