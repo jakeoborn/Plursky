@@ -1031,9 +1031,6 @@ function LineupHeadliners({
   dayLabel,
   onOpen
 }) {
-  var rec = typeof festivalArtFor === "function" ? festivalArtFor(FESTIVAL_CONFIG.id) : null;
-  var [failed, setFailed] = React.useState(false);
-  var photo = rec && /^festival-art\/[a-z0-9-]+\.webp$/.test(rec.card || "") && !failed ? rec.card : null;
   var word = billed ? topTierLabel(acts.length > 1) : "Closing the night";
   return React.createElement("section", {
     "data-lineup-headliners": true,
@@ -1042,18 +1039,9 @@ function LineupHeadliners({
       margin: "8px 0 12px"
     }
   }, React.createElement("div", {
-    className: `lh-card${photo ? "" : " plain"}`
-  }, photo && React.createElement("span", {
-    className: "lh-media",
-    "aria-hidden": "true"
-  }, React.createElement("img", {
-    src: `./${photo}`,
-    alt: "",
-    decoding: "async",
-    onError: () => setFailed(true)
-  }), React.createElement("span", {
-    className: "lh-scrim"
-  })), React.createElement("span", {
+    className: "lh-card pk",
+    "data-sky": festivalPrint(FESTIVAL_CONFIG.id).sky
+  }, React.createElement("span", {
     className: "lh-eyebrow"
   }, dayLabel, " · ", word), React.createElement("ol", {
     className: "lh-list"
@@ -1072,7 +1060,9 @@ function LineupHeadliners({
     }, actDisplayName(a.name)), React.createElement("span", {
       className: "lh-meta"
     }, [when, stage].filter(Boolean).join(" · "))));
-  }))));
+  })), React.createElement(PrintScene, {
+    id: FESTIVAL_CONFIG.id
+  })));
 }
 function _lineupScroller() {
   return document.querySelector("[data-grid-scroll]") || document.querySelector("[data-lineup-scroll]");
@@ -2019,8 +2009,9 @@ function LineupScreen({
     }
   }, React.createElement("div", {
     "data-lineup-header": true,
+    className: "pk-top",
     style: {
-      padding: "8px 8px 4px 20px",
+      padding: "8px 8px 10px 20px",
       display: "flex",
       alignItems: "center",
       gap: 4

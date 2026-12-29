@@ -124,13 +124,7 @@ const LOCAL = [
   './acl-park-2026.webp',
   './iiip-map-2026.webp',
   './edc-map-2026.jpg',
-  './onboarding-crowd-unsplash.jpg',
-  './night-dusk.webp',
-  './night-peak.webp',
-  './night-dawn.webp',
-  './night-prints.webp',
   './night-booth.webp',
-  './night-speakers.webp',
   './edco-tinker-2026.webp',
   './dreamstate-socal-2026-map.webp',
   // Official map art fitted to each venue (scripts/build-geo-plate.py).

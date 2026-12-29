@@ -2467,7 +2467,7 @@ function MapScreen({ state, setState }) {
       {/* The board's header: the title, where this map comes from (the same
           posture label as before) and, when location is denied, one line
           that says so. On solid ground, never floating on the artwork. */}
-      <div data-map-header style={{ flexShrink: 0, padding: "8px 16px 10px 20px", display: "flex", alignItems: "center", flexWrap: "wrap", columnGap: 10, rowGap: 2, background: "var(--paper)" }}>
+      <div data-map-header className="pk-top" style={{ flexShrink: 0, padding: "8px 16px 10px 20px", display: "flex", alignItems: "center", flexWrap: "wrap", columnGap: 10, rowGap: 2, background: "var(--paper)" }}>
         {state._navStack?.length > 0 && (
           <button onClick={() => window._popNav?.()} aria-label="Back" style={{ ...fieldIconBtn, marginLeft: -12 }}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>

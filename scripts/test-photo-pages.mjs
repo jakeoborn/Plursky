@@ -153,7 +153,7 @@ const jobs = {
     await done(tag);
   },
   // A lineup with no tiers still fills Music, with names people know first;
-  // an empty Recap is a photo with one way on.
+  // an empty Recap is a print with one way on.
   async empties(width) {
     const id = 'edc-mexico-2027', tag = `empties @${width}`;
     const music = await open(`?f=${id}&tab=spotify`, { fid: id, width });
@@ -172,7 +172,7 @@ const jobs = {
     await music.done(tag);
     const recap = await open(`?f=${id}&tab=recap`, { fid: id, width });
     await recap.page.locator('[data-recap-empty] [data-recap-lineup]').waitFor({ timeout: 20000 });
-    ok(await recap.page.evaluate(() => { const e = document.querySelector('[data-recap-empty]'), b = e.querySelector('button').getBoundingClientRect(); return /night-dawn/.test(getComputedStyle(e).backgroundImage) && b.bottom < innerHeight && document.documentElement.scrollWidth <= innerWidth; }), `${tag}: the empty Recap has no photo, or its button is off the screen`);
+    ok(await recap.page.evaluate(() => { const e = document.querySelector('[data-recap-empty]'), b = e.querySelector('button').getBoundingClientRect(); return e.dataset.sky === 'sunrise' && !!e.querySelector('[data-print-scene] img') && b.bottom < innerHeight && document.documentElement.scrollWidth <= innerWidth; }), `${tag}: the empty Recap has no photo, or its button is off the screen`);
     await recap.done(tag);
   },
   async guide(width) {

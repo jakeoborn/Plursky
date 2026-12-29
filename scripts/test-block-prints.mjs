@@ -131,6 +131,25 @@ const jobs = [
     check(JSON.stringify(got) === JSON.stringify(['Midnight.', 'Past midnight.', 'Almost 1 in the morning.', '1 in the morning.', 'Almost 6 in the morning.', 'Noon.', '4 in the afternoon.', '7 in the evening.', '9 at night.', 'Almost midnight.']), `the hour in words: ${got.join(' ')}`);
     await ctx.close();
   },
+  // Every other festival screen wears the same sky on its clock line and title,
+  // and tells the iPhone's own clock which colour to be.
+  ...[['2026-12-24T18:00:00Z', 'edc-lv-2026', 'pink', 'light'], ['2026-05-17T06:00:00Z', 'edc-lv-2026', 'night', 'light'], ['2026-05-17T12:40:00Z', 'edc-lv-2026', 'sunrise', 'dark']].map(([at, fid, sky, clock]) => async () => {
+    const { ctx, page } = await open({ at, fid, scheme: clock === 'dark' ? 'dark' : 'light' });
+    await page.evaluate(() => { window.__clock = []; window.Capacitor = { ...window.Capacitor, Plugins: { ...window.Capacitor?.Plugins, Appearance: { setStyle: async () => {}, setClock: async a => { window.__clock.push(a.color); } } } }; });
+    for (const tab of ['lineup', 'map', 'me', 'artists', 'memories', 'recap', 'spotify', 'past']) {
+      await page.evaluate(tab => window._pushNav({ tab, artist: null }), tab);
+      await page.waitForFunction(() => document.querySelectorAll('.pk-frame .pk-top').length >= 2, null, { timeout: 20000 }).catch(() => {});
+      await page.clock.runFor(800); await page.waitForTimeout(120);
+      const r = await page.evaluate(() => { const f = document.querySelector('.pk-frame'), tops = [...document.querySelectorAll('.pk-top')], cs = f && getComputedStyle(f);
+        const px = c => { const d = document.createElement('i'); d.style.color = c; document.body.append(d); const v = getComputedStyle(d).color; d.remove(); return v; };
+        const on = f && px(cs.getPropertyValue('--on-sky')), sky = f && px(cs.getPropertyValue('--sky'));
+        return { sky: f && f.dataset.sky, tops: tops.length, flat: tops.every(t => getComputedStyle(t).backgroundColor === sky), words: tops.every(t => [...t.querySelectorAll('h1,.duo-label,[data-status-clock],.np-mono')].every(e => getComputedStyle(e).color === on)), clock: window.__clock.at(-1), pans: document.documentElement.scrollWidth > innerWidth }; });
+      const want = tab === 'past' ? 'night' : sky;
+      check(r.sky === want && r.tops >= 2 && r.flat && r.words && !r.pans, `${tab} at ${at}: ${JSON.stringify(r)}`);
+      check(r.clock === (tab === 'past' ? 'light' : clock), `${tab} at ${at}: the iPhone clock is ${r.clock}`);
+    }
+    await ctx.close();
+  }),
 ];
 try {
   await Promise.all(Array.from({ length: 4 }, async () => { while (jobs.length) await jobs.shift()(); }));

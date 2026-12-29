@@ -109,8 +109,9 @@ function _HistHeader({
   right
 }) {
   return React.createElement("div", {
+    className: "pk-top",
     style: {
-      padding: "8px 8px 0 8px",
+      padding: "8px 8px 12px 8px",
       display: "flex",
       alignItems: "flex-start",
       gap: 4
@@ -832,13 +833,12 @@ function _HistLibrary({
       block: "start"
     });
   };
-  var barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
   var n = v => v.toLocaleString("en-US");
   return React.createElement(ScreenFrame, null, React.createElement("div", {
     className: "np hist-page",
     "data-past-library": true
   }, React.createElement("div", {
-    className: "hist-bar"
+    className: "hist-bar pk-top"
   }, React.createElement("button", {
     onClick: () => _histBack(state, setState),
     "aria-label": "Back",
@@ -864,27 +864,19 @@ function _HistLibrary({
   }, React.createElement("div", {
     className: "hist-sheet"
   }, React.createElement("div", {
-    className: "np-poster hist-cover hist-libcover",
+    className: "np-poster hist-cover hist-libcover pk",
+    "data-sky": "night",
     "data-library-cover": true
   }, React.createElement("div", {
-    className: "np-meta"
-  }, React.createElement("div", null, React.createElement("div", {
-    className: "np-mono"
-  }, "Plursky archive"), first && React.createElement("div", {
-    className: "np-mono",
-    style: {
-      marginTop: 2
-    }
-  }, first, "–", allYears[0])), first && React.createElement("div", {
-    className: "np-stamp",
-    "aria-hidden": "true"
-  }, "Since", React.createElement("br", null), first)), React.createElement("div", {
     className: "hist-titlebox"
   }, React.createElement("h1", {
     className: "hist-fname hist-libname"
   }, "Past festivals"), React.createElement("p", {
     className: "hist-libintro"
-  }, "Every lineup and set time we could find.")), res.status === "ready" && React.createElement("dl", {
+  }, "Every lineup and set time we could find", first ? `, ${first} to ${allYears[0]}` : "", ".")), React.createElement(PrintScene, {
+    id: "",
+    eager: true
+  }), res.status === "ready" && React.createElement("dl", {
     className: "hist-stats",
     "data-library-stats": true
   }, React.createElement("div", null, React.createElement("dt", {
@@ -893,17 +885,7 @@ function _HistLibrary({
     className: "np-mono"
   }, "Festivals"), React.createElement("dd", null, n(festivals))), React.createElement("div", null, React.createElement("dt", {
     className: "np-mono"
-  }, "With set times"), React.createElement("dd", null, n(timed)))), React.createElement("div", {
-    className: "np-foot hist-foot"
-  }, React.createElement("div", {
-    className: "np-barcode",
-    "aria-hidden": "true",
-    style: barcode ? {
-      background: barcode
-    } : undefined
-  }), React.createElement("div", {
-    className: "np-mono"
-  }, "■ set times · □ lineup"))), res.status !== "ready" && React.createElement("div", {
+  }, "With set times"), React.createElement("dd", null, n(timed))))), res.status !== "ready" && React.createElement("div", {
     style: {
       padding: "0 20px"
     }
@@ -2195,7 +2177,7 @@ function _HistEdition({
     className: "np hist-page",
     "data-past-edition": meta.id
   }, React.createElement("div", {
-    className: "hist-bar"
+    className: "hist-bar pk-top"
   }, React.createElement("button", {
     onClick: back,
     "aria-label": "Back",

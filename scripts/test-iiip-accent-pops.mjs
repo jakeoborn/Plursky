@@ -139,7 +139,7 @@ try {
             check(m.selBg === t.ledger.accRgb, `${tag}: the selected map chip is ${m.selBg}, want the accent ${t.ledger.accRgb}`);
           } else {
             check(m.shadow === 'none', `${tag}: the base map header has a shadow ${m.shadow}`);
-            check(m.selBg === INK[pick], `${tag}: the base selected map chip is ${m.selBg}, want ink ${INK[pick]}`);
+            check(m.selBg === 'rgb(255, 240, 208)', `${tag}: the base selected map chip is ${m.selBg}, want the cream of the words on the sky`);
           }
 
           // ── Stage chips: the open lineup header's stage rows (one stage picked), then

@@ -2498,6 +2498,39 @@ function printHour(cfg, nowMs = Date.now()) {
   if (m >= rise - 50 && m < rise + 90) return "sunrise";
   return m >= set + 30 || m < rise ? "night" : "";
 }
+// The sky a festival's screens wear right now: its own colour, except on a
+// night it is running, when it follows the sun.
+function printHourSky(cfg) {
+  if (!cfg) return "red";
+  const now = Date.now();
+  const on = cfg.startMs && cfg.endMs && now >= cfg.startMs && now <= cfg.endMs;
+  return (on && printHour(cfg, now)) || festivalPrint(cfg.id).sky;
+}
+// The iPhone's own clock and battery sit on the sky, and follow Light and Dark
+// unless told: cream words on a dark sky, dark ones on gold and on paper.
+// `sky` is the frame's; Home and Today are read from the print on screen,
+// until it scrolls away. Older builds have no setClock and stay as they were.
+function useNativeClockColor(sky, screen) {
+  React.useEffect(() => {
+    const set = window.Capacitor?.Plugins?.Appearance?.setClock;
+    if (!set) return undefined;
+    let last = null, raf = 0;
+    const read = () => {
+      raf = 0;
+      const pk = sky ? null : document.querySelector(".np .pk[data-sky]");
+      const s = sky || (pk && pk.getBoundingClientRect().bottom > 60 ? pk.dataset.sky : null);
+      const color = !s ? "auto" : s === "sunrise" ? "dark" : "light";
+      if (color === last) return;
+      last = color;
+      try { Promise.resolve(set({ color })).catch(() => {}); } catch {}
+    };
+    const soon = () => { if (!raf) raf = requestAnimationFrame(read); };
+    soon();
+    const t = setTimeout(soon, 400);
+    document.addEventListener("scroll", soon, { capture: true, passive: true });
+    return () => { clearTimeout(t); cancelAnimationFrame(raf); document.removeEventListener("scroll", soon, { capture: true }); };
+  }, [sky, screen]);
+}
 function PrintScene({ id, eager = false, wide = false }) {
   const print = festivalPrint(id);
   const rec = festivalArtFor(id);
@@ -4403,7 +4436,7 @@ function StatusStrip() {
 
   return (
     // Field Mode: quiet 12pt status in tabular figures, on the shell colour.
-    <div style={{
+    <div className="pk-top" style={{
       flexShrink: 0,
       // minHeight, not height: a fixed 24px box let a scaled clock spill out
       // of the strip and print over the screen title underneath it.

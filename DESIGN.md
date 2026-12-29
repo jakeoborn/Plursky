@@ -119,6 +119,11 @@ picture with its sky cut out, an ink band under it.
 - Words sit on the flat sky or the ink band, never on the picture.
 - It looks the same in Light and Dark. Titles keep their capitals ("Lights All Night").
 - A festival with no print shows its photo there, and the crowd when it has neither.
+- Every other festival screen wears the same sky on its clock line and title:
+  class `pk-top` on the header block, inside the frame's `.pk-frame[data-sky]`.
+  Tools under it (lists, charts, the map) stay on paper. Past festivals is always night.
+- A card that opens a screen (the day's headliners, the pass on Me, an empty Memories
+  or Recap) is `.pk`: words on the sky, `<PrintScene>`, then an ink band for the button.
 - Artists keep photos. Adding a print: `festival-prints/README.md`.
 
 ### The logo

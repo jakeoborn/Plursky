@@ -17,7 +17,8 @@ public class AppearancePlugin: CAPPlugin, CAPBridgedPlugin {
     public let identifier = "AppearancePlugin"
     public let jsName = "Appearance"
     public let pluginMethods: [CAPPluginMethod] = [
-        CAPPluginMethod(name: "setStyle", returnType: CAPPluginReturnPromise)
+        CAPPluginMethod(name: "setStyle", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "setClock", returnType: CAPPluginReturnPromise)
     ]
 
     @objc func setStyle(_ call: CAPPluginCall) {
@@ -33,6 +34,21 @@ public class AppearancePlugin: CAPPlugin, CAPBridgedPlugin {
                 for window in windowScene.windows { window.overrideUserInterfaceStyle = style }
             }
             self.bridge?.viewController?.setNeedsStatusBarAppearanceUpdate()
+            call.resolve()
+        }
+    }
+
+    // The clock and battery over a coloured top: "light" on a dark sky, "dark"
+    // on gold, anything else follows Light and Dark (useNativeClockColor).
+    @objc func setClock(_ call: CAPPluginCall) {
+        let color: UIStatusBarStyle
+        switch call.getString("color") {
+        case "light": color = .lightContent
+        case "dark": color = .darkContent
+        default: color = .default
+        }
+        DispatchQueue.main.async {
+            self.bridge?.statusBarStyle = color
             call.resolve()
         }
     }

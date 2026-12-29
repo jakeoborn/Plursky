@@ -83,7 +83,7 @@ function _histBack(state, setState) {
 
 function _HistHeader({ title, sub, onBack, right }) {
   return (
-    <div style={{ padding: "8px 8px 0 8px", display: "flex", alignItems: "flex-start", gap: 4 }}>
+    <div className="pk-top" style={{ padding: "8px 8px 12px 8px", display: "flex", alignItems: "flex-start", gap: 4 }}>
       <button onClick={onBack} aria-label="Back" style={fieldIconBtn}>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>
       </button>
@@ -606,12 +606,11 @@ function _HistLibrary({ state, setState }) {
     if (bar) el.style.scrollMarginTop = `${bar.offsetHeight + 4}px`;
     el.scrollIntoView({ block: "start" });
   };
-  const barcode = typeof npBarcode === "function" ? npBarcode("plursky-archive") : undefined;
   const n = v => v.toLocaleString("en-US");
   return (
     <ScreenFrame>
       <div className="np hist-page" data-past-library>
-        <div className="hist-bar">
+        <div className="hist-bar pk-top">
           <button onClick={() => _histBack(state, setState)} aria-label="Back" style={fieldIconBtn}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>
           </button>
@@ -619,18 +618,12 @@ function _HistLibrary({ state, setState }) {
         </div>
         <ScrollBody style={{ position: "relative", padding: "0 0 94px" }}>
           <div className="hist-sheet">
-            <div className="np-poster hist-cover hist-libcover" data-library-cover>
-              <div className="np-meta">
-                <div>
-                  <div className="np-mono">Plursky archive</div>
-                  {first && <div className="np-mono" style={{ marginTop: 2 }}>{first}–{allYears[0]}</div>}
-                </div>
-                {first && <div className="np-stamp" aria-hidden="true">Since<br />{first}</div>}
-              </div>
+            <div className="np-poster hist-cover hist-libcover pk" data-sky="night" data-library-cover>
               <div className="hist-titlebox">
                 <h1 className="hist-fname hist-libname">Past festivals</h1>
-                <p className="hist-libintro">Every lineup and set time we could find.</p>
+                <p className="hist-libintro">Every lineup and set time we could find{first ? `, ${first} to ${allYears[0]}` : ""}.</p>
               </div>
+              <PrintScene id="" eager />
               {res.status === "ready" && (
                 <dl className="hist-stats" data-library-stats>
                   <div><dt className="np-mono">Festival years</dt><dd>{n(editions.length)}</dd></div>
@@ -638,10 +631,6 @@ function _HistLibrary({ state, setState }) {
                   <div><dt className="np-mono">With set times</dt><dd>{n(timed)}</dd></div>
                 </dl>
               )}
-              <div className="np-foot hist-foot">
-                <div className="np-barcode" aria-hidden="true" style={barcode ? { background: barcode } : undefined} />
-                <div className="np-mono">■ set times · □ lineup</div>
-              </div>
             </div>
 
             {res.status !== "ready" && <div style={{ padding: "0 20px" }}><_HistStatus res={res} retry={retry} what="past festivals" /></div>}
@@ -1446,7 +1435,7 @@ function _HistEdition({ meta, back, years = [], go = () => {}, archiveSize = 0, 
   return (
     <ScreenFrame>
       <div className="np hist-page" data-past-edition={meta.id}>
-        <div className="hist-bar">
+        <div className="hist-bar pk-top">
           <button onClick={back} aria-label="Back" style={fieldIconBtn}>
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M15 6 L9 12 L15 18"/></svg>
           </button>

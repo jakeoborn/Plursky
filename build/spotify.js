@@ -101,6 +101,7 @@ function SpotifyScreen({
   return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
+    className: "pk-top",
     style: {
       padding: "8px 0"
     }
@@ -792,11 +793,11 @@ function SoundtrackBand({
     loading: "lazy",
     decoding: "async",
     style: artistFaceStyle(rec)
-  }))) : React.createElement("span", null, React.createElement("img", {
-    src: "./night-speakers.webp",
-    alt: "",
-    loading: "lazy",
-    decoding: "async"
+  }))) : React.createElement("span", {
+    className: "pk",
+    "data-sky": festivalPrint(FESTIVAL_CONFIG.id).sky
+  }, React.createElement(PrintScene, {
+    id: ""
   })));
 }
 function SafetyCards({
@@ -10708,6 +10709,7 @@ function MemoriesScreen({
       padding: "0 20px calc(94px + env(safe-area-inset-bottom, 0px))"
     }
   }, React.createElement("div", {
+    className: "pk-top",
     style: {
       margin: "0 -20px"
     }
@@ -11378,8 +11380,14 @@ function MemoriesScreen({
     feature: "cloud backup",
     onClose: () => setShowPlus(false)
   }), totalCount === 0 && attendedTotal === 0 && React.createElement("div", {
-    className: "mem-first"
-  }, React.createElement("h2", null, "Your weekend, remembered"), React.createElement("p", null, _memoriesImportCopy(pickerAvailable, scanAvailable).invite), pickerAvailable ? React.createElement(FieldButton, {
+    className: "mem-first pk",
+    "data-sky": festivalPrint(FESTIVAL_CONFIG.id).sky
+  }, React.createElement("h2", null, "Your weekend, remembered"), React.createElement("p", null, _memoriesImportCopy(pickerAvailable, scanAvailable).invite), React.createElement(PrintScene, {
+    id: FESTIVAL_CONFIG.id,
+    eager: true
+  }), React.createElement("div", {
+    className: "pk-band"
+  }, pickerAvailable ? React.createElement(FieldButton, {
     onClick: handlePickClick
   }, "Import from camera roll") : React.createElement("p", null, "The sets you mark as seen still build your library and your recap."), caughtSetsAsk(state.saved).length > 0 && React.createElement(FieldButton, {
     "data-mem-mark-sets": true,
@@ -11392,7 +11400,7 @@ function MemoriesScreen({
       tab: "recap",
       artist: null
     }))
-  }, "Mark the sets you saw")), totalCount === 0 && attendedTotal > 0 && React.createElement("div", {
+  }, "Mark the sets you saw"))), totalCount === 0 && attendedTotal > 0 && React.createElement("div", {
     style: {
       marginTop: 16
     }
@@ -12163,12 +12171,10 @@ function MeScreen({
   var passLive = !!NOW.night && !_mePostFest;
   var _fname = (_cfg.shortName || _cfg.brand || "").toUpperCase();
   var tagline = passLive ? `DAY ${NOW.night} OF ${_fname}` : `${_fname}${_cfg.dates ? ` · ${_cfg.dates.toUpperCase()}` : ""}`;
-  var _passRec = typeof festivalArtFor === "function" ? festivalArtFor(_cfg.id) : null;
-  var [passFailed, setPassFailed] = React.useState(false);
-  var passPhoto = _passRec && /^festival-art\/[a-z0-9-]+\.webp$/.test(_passRec.card || "") && !passFailed ? _passRec.card : null;
   return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
+    className: "pk-top",
     style: {
       padding: "8px 0"
     }
@@ -12188,22 +12194,16 @@ function MeScreen({
       margin: "4px 0 16px"
     }
   }, React.createElement("div", {
-    className: `me-pass${passPhoto ? "" : " plain"}`
-  }, passPhoto && React.createElement("span", {
-    className: "me-pass-media",
-    "aria-hidden": "true"
-  }, React.createElement("img", {
-    src: `./${passPhoto}`,
-    alt: "",
-    decoding: "async",
-    onError: () => setPassFailed(true)
-  }), React.createElement("span", {
-    className: "me-pass-scrim"
-  })), React.createElement("span", {
+    className: "me-pass pk",
+    "data-sky": festivalPrint(_cfg.id).sky
+  }, React.createElement("span", {
     className: "me-pass-stamp"
   }, passLive && React.createElement("i", {
     "aria-hidden": "true"
-  }), React.createElement("span", null, tagline)), React.createElement("div", {
+  }), React.createElement("span", null, tagline)), React.createElement(PrintScene, {
+    id: _cfg.id,
+    eager: true
+  }), React.createElement("div", {
     className: "me-pass-who"
   }, React.createElement("div", {
     onClick: profile ? undefined : promptName,
@@ -16683,9 +16683,18 @@ function RecapStart({
   }, []);
   if (!nights.length) {
     return React.createElement("div", {
-      className: "mem-first recap-first",
-      "data-recap-empty": true
-    }, React.createElement("h2", null, "Your recap starts here"), React.createElement("p", null, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."), React.createElement(FieldButton, {
+      className: "mem-first recap-first pk",
+      "data-sky": "sunrise",
+      "data-recap-empty": true,
+      style: {
+        marginTop: -10
+      }
+    }, React.createElement("h2", null, "Your recap starts here"), React.createElement("p", null, "Save the acts you want to see. After they play, mark the ones you caught here and your recap fills in."), React.createElement(PrintScene, {
+      id: FESTIVAL_CONFIG.id,
+      eager: true
+    }), React.createElement("div", {
+      className: "pk-band"
+    }, React.createElement(FieldButton, {
       "data-recap-lineup": true,
       onClick: () => setState(s => ({
         ...s,
@@ -16693,7 +16702,7 @@ function RecapStart({
         artist: null,
         _navStack: []
       }))
-    }, "Open the lineup"));
+    }, "Open the lineup")));
   }
   return React.createElement("div", {
     "data-recap-start": true,
@@ -16807,11 +16816,12 @@ function RecapScreen({
     return React.createElement(ScreenFrame, {
       bg: "var(--paper)"
     }, React.createElement("div", {
+      className: "pk-top",
       style: {
-        padding: "8px 20px",
+        padding: "8px 20px 8px 8px",
         display: "flex",
         alignItems: "center",
-        gap: 10
+        gap: 0
       }
     }, React.createElement("button", {
       onClick: back,
@@ -16857,12 +16867,12 @@ function RecapScreen({
   return React.createElement(ScreenFrame, {
     bg: "var(--paper)"
   }, React.createElement("div", {
+    className: "pk-top",
     style: {
-      padding: "8px 20px",
+      padding: "8px 20px 8px 8px",
       display: "flex",
       alignItems: "center",
-      gap: 10,
-      background: "var(--paper)"
+      gap: 0
     }
   }, React.createElement("button", {
     onClick: back,
