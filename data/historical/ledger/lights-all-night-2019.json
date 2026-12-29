@@ -1,22 +1,50 @@
 {
   "id": "lights-all-night-2019",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2019/08/21/lights-all-night-2019-lineup/",
-    "title": "Lights All Night Celebrates 10 Years With A Stacked Phase 1 Lineup",
-    "publisher": "EDM Identity",
-    "published": "2019-08-21",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "a169de338328999a9817f547ceaf8d0a9956eedfa3969bf79006368f76481970",
-    "bytes": 1359
+    "kind": "schedule_graphic",
+    "site": "thissongslaps.com",
+    "url": "https://www.thissongslaps.com/2019/12/lights-all-night-have-revealed-the-set-times/",
+    "title": "Lights All Night Have Revealed The Set Times",
+    "publisher": "This Song Slaps",
+    "published": "2019-12-09",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "cc6a83b833e0441b4365c9824d1b26b40a0888deae20a1a849133dffe50f8afb",
+    "bytes": 2167,
+    "images": [
+      {
+        "url": "https://www.thissongslaps.com/wp-content/uploads/2019/12/022C47DB-8C53-4DF9-8DC8-0CD9F9915E7D.jpeg",
+        "width": 2000,
+        "height": 2000
+      },
+      {
+        "url": "https://www.thissongslaps.com/wp-content/uploads/2019/12/39AF0BD7-7D57-469A-B095-81B3619699AA.jpeg",
+        "width": 2000,
+        "height": 2000
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:40:19Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:31:12Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "bdfd333eef777189eed9920dbcdac226e5961b26d5c68bacebcc737ac0970295",
+    "heldOut": "Three closing back-to-back slots (Nightbass, Gravedancer and Aux Spot) name no acts and are not listed."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +55,17 @@
     "evidence": "https://www.electricfeels.com/2020/01/06/lights-all-night-new-years-celebration-draws-35000-attendees-featuring-skrillex-more/",
     "published": "2020-01-06"
   },
-  "note": "The phase-one lineup as announced on 21 August 2019; only the four headliners are given days, so the edition is listed without days. Later additions (Subtronics, Liquid Stranger, Yung Bae and others) are not shown. Text saved from the search result's extract of the article.",
   "verified": {
-    "billings": 28,
-    "inSourceText": true
+    "billings": 57,
+    "inSourceText": true,
+    "sets": 57
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Supernova",
+    "Intergalactic",
+    "Planet Prime",
+    "Galaxy Disco",
+    "Space Station"
+  ],
   "dropped": []
 }

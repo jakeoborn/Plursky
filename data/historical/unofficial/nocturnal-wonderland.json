@@ -83,5 +83,63 @@
       "Zach Hill": "Zack Hill"
     },
     "billingSpellingsWhy": "The graphics print \"Coon\", \"Pulsator\" and \"Zach Hill\" for the acts the festival's own lineup page bills as Coone, Pulsatorz and Zack Hill; each is one letter off."
+  },
+  "nocturnal-wonderland-2015": {
+    "festivalId": "nocturnal-wonderland",
+    "name": "Nocturnal Wonderland 2015",
+    "year": 2015,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "dates": [
+      [
+        "2015-09-04",
+        "Friday"
+      ],
+      [
+        "2015-09-05",
+        "Saturday"
+      ],
+      [
+        "2015-09-06",
+        "Sunday"
+      ]
+    ],
+    "method": "unofficial_schedule",
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
+    },
+    "billingSpellings": {
+      "Kieza": "Kiesza",
+      "Graham Franke": "Graham Funke",
+      "Lane B": "Lane 8",
+      "Severyn": "Sevryn",
+      "Oscar De Grouch": "Oscar Da Grouch"
+    },
+    "billingSpellingsWhy": "The timetable misspells these names by a letter or two; each is the act the festival's own lineup bills."
+  },
+  "nocturnal-wonderland-2023": {
+    "festivalId": "nocturnal-wonderland",
+    "name": "Nocturnal Wonderland 2023",
+    "year": 2023,
+    "timezone": "America/Los_Angeles",
+    "rolloverHour": 6,
+    "dates": [
+      [
+        "2023-09-16",
+        "Saturday"
+      ],
+      [
+        "2023-09-17",
+        "Sunday"
+      ]
+    ],
+    "method": "unofficial_schedule",
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time."
+    },
+    "billingSpellings": {
+      "Benny Benassi (Sunet Set)": "Benny Benassi (Sunset Set)"
+    },
+    "billingSpellingsWhy": "The timetable misspells these names by a letter or two; each is the act the festival's own lineup bills."
   }
 }

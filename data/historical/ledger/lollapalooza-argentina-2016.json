@@ -1,88 +1,92 @@
 {
   "id": "lollapalooza-argentina-2016",
-  "method": "official_lineup_html",
-  "format": "lollaar-por-dia",
-  "official": "http://www.lollapaloozaar.com/lineup-2016-diario/",
-  "window": [
-    "20160101",
-    "20160319"
-  ],
-  "chosen": "20160318163434",
-  "archivedUrl": "https://web.archive.org/web/20160318163434/http://www.lollapaloozaar.com/lineup-2016-diario/",
-  "sha256": "bb6491b4c248b07d8a33c70dbcaf373c19866a000b3f3f3fa471838918945013",
-  "title": "Lineup 2016 por día | Lollapalooza Argentina 2016",
-  "relayedVia": "firecrawl",
-  "stageOrder": [],
-  "considered": [
-    {
-      "captureTimestamp": "20160111065430",
-      "notFiled": "relay: capture 20160111065430 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
+  "method": "unofficial_schedule",
+  "format": "rows",
+  "source": {
+    "kind": "schedule_graphic",
+    "site": "indiehoy.com",
+    "url": "https://indiehoy.com/noticias/lollapalooza-argentina-2016-estos-los-horarios/",
+    "title": "Lollapalooza Argentina 2016: Estos son los horarios",
+    "publisher": "Indie Hoy",
+    "published": "2016-03-04",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "07816846972120ce9528dc3ba68816508539a5247268bc44c849a83302708908",
+    "bytes": 1956,
+    "image": {
+      "url": "https://indiehoy.com/wp-content/uploads/2016/03/horarios.jpg",
+      "width": 840,
+      "height": 840
     },
-    {
-      "captureTimestamp": "20160128175604",
-      "notFiled": "relay: capture 20160128175604 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160129150223",
-      "notFiled": "relay: capture 20160129150223 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160208064557",
-      "notFiled": "relay: capture 20160208064557 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160214224328",
-      "notFiled": "relay: capture 20160214224328 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160227180528",
-      "notFiled": "relay: capture 20160227180528 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160310044132",
-      "notFiled": "relay: capture 20160310044132 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160311020554",
-      "notFiled": "relay: capture 20160311020554 of http://www.lollapaloozaar.com/lineup-2016-diario/ was not filed",
-      "valid": false,
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20160318163434",
-      "archivedUrl": "https://web.archive.org/web/20160318163434/http://www.lollapaloozaar.com/lineup-2016-diario/",
-      "sha256": "bb6491b4c248b07d8a33c70dbcaf373c19866a000b3f3f3fa471838918945013",
-      "bytes": 110795,
-      "via": "firecrawl",
-      "title": "Lineup 2016 por día | Lollapalooza Argentina 2016",
-      "valid": true,
-      "days": [
-        "Friday 18 March 2016",
-        "Saturday 19 March 2016"
-      ],
-      "printed": {
-        "dates": "18 y 19 de marzo de 2016. Hipódromo de San Isidro.",
-        "lists": [
-          "Viernes 18",
-          "Sabado 19"
-        ]
+    "reads": [
+      {
+        "at": "2026-12-29T21:22:08Z",
+        "zoom": 2
       },
-      "billings": 51
-    }
+      {
+        "at": "2026-12-29T21:32:53Z",
+        "zoom": 2.2
+      }
+    ],
+    "read2Sha256": "0ef06f1d3ff09d1493936e7f22f596c54ab678c89cd9f4ddd568016b4361d49f",
+    "heldOut": "Flosstradamus on Friday and Zeds Dead on Saturday have unclear times and are not listed with one."
+  },
+  "printed": {
+    "days": {
+      "1": "Friday",
+      "2": "Saturday"
+    },
+    "heldOutRows": []
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "lollapalooza-argentina",
+    "year": 2016,
+    "lifecycle": "occurred",
+    "dates": "2016-03-18..2016-03-19",
+    "evidence": "https://www.lanacion.com.ar/sociedad/lollapalooza-convoco-a-170000-fanaticos-en-el-festival-mas-importante-de-la-argentina-nid1882248/",
+    "published": "2016-03-22"
+  },
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "lollapaloozaar.com",
+        "url": "https://web.archive.org/web/20160318163434/http://www.lollapaloozaar.com/lineup-2016-diario/",
+        "title": "Lineup 2016 por día | Lollapalooza Argentina 2016",
+        "publisher": "lollapaloozaar.com",
+        "archivedAt": "2016-03-18",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "bb6491b4c248b07d8a33c70dbcaf373c19866a000b3f3f3fa471838918945013"
+      },
+      "dates": "2016-03-18..2016-03-19",
+      "sheetSha256": "1cf2e0e88a498f7c065d9b44467790af9d544f5fe49acd292a627f85f6059607"
+    },
+    "acts": [
+      {
+        "billing": "Flosstradamus",
+        "day": 1
+      },
+      {
+        "billing": "Zeds Dead",
+        "day": 2
+      }
+    ]
+  },
+  "verified": {
+    "billings": 49,
+    "inSourceText": true,
+    "sets": 49
+  },
+  "stageOrder": [
+    "Main Stage 1",
+    "Main Stage 2",
+    "Alternative",
+    "Perry's",
+    "No set time found"
   ],
   "dropped": []
 }

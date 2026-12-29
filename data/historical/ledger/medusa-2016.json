@@ -1,22 +1,55 @@
 {
   "id": "medusa-2016",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "wikipedia",
-    "site": "es.wikipedia.org",
-    "url": "https://es.wikipedia.org/wiki/Medusa_Sunbeach_Festival",
-    "title": "Medusa Sunbeach Festival",
-    "publisher": "Wikipedia (es)",
-    "published": "2026-11-09",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "dodmagazine.es",
+    "url": "https://www.dodmagazine.es/horarios-del-medusa-sunbeach-festival-2016/",
+    "title": "Horarios del Medusa Sunbeach Festival 2016",
+    "publisher": "DOD Magazine",
+    "published": "2016-08-02",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "581887cbcc585fb3f0c0595106dfaf977be4621ccab00fe758936c5bf0e8de47",
-    "bytes": 63052
+    "sha256": "cbbf6784b941458879368f880f59d9ac07ef67b1c2345d411d0ec0465d487328",
+    "bytes": 4619,
+    "images": [
+      {
+        "url": "https://www.dodmagazine.es/wp-content/uploads/2016/08/horarios-viernes-medusa-festival.jpg",
+        "width": 528,
+        "height": 750
+      },
+      {
+        "url": "https://www.dodmagazine.es/wp-content/uploads/2016/08/horarios-sabado-medusa-festival.jpg",
+        "width": 528,
+        "height": 750
+      },
+      {
+        "url": "https://www.dodmagazine.es/wp-content/uploads/2016/08/horarios-domingo-medusa-festival.jpg",
+        "width": 528,
+        "height": 750
+      }
+    ],
+    "reads": [
+      {
+        "at": "2026-12-29T21:22:35Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:33:52Z",
+        "zoom": 2.4
+      }
+    ],
+    "read2Sha256": "577f99d982376e681a03eb059c0a887ca57ec7e33e24b4131b8bf69fd87e40dd"
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,17 +60,21 @@
     "evidence": "https://www.europapress.es/comunitat-valenciana/noticia-medusa-sunbeach-festival-deja-impacto-18-millones-euros-cullera-20160816130916.html",
     "published": "2016-08-16"
   },
-  "note": "Spanish Wikipedia article on the festival, whose table for 2016 lists the acts by stage without days; acts the table repeats on a stage are kept once.",
+  "billingSpellings": {
+    "Martin Garix": "Martin Garrix"
+  },
+  "billingSpellingsWhy": "The timetable misspells Martin Garrix by a letter; the lineup bills the act as spelled here.",
   "verified": {
-    "billings": 139,
-    "inSourceText": true
+    "billings": 136,
+    "inSourceText": true,
+    "sets": 143
   },
   "stageOrder": [
-    "Atlantis Edm stage",
-    "Undersea Techno stage",
-    "Oceanic Indie stage",
-    "Rainbow tent Remember",
-    "Sunshine tent Trap, Dubstep, Hard Techno"
+    "Atlantis",
+    "Undersea",
+    "Sunshine Tent",
+    "Oceanic",
+    "Rainbow Tent"
   ],
   "dropped": []
 }

@@ -1,108 +1,201 @@
 {
   "id": "nocturnal-wonderland-2023",
-  "method": "official_lineup_html",
-  "official": "https://www.nocturnalwonderland.com/lineup/",
-  "chosen": "20231201232511",
-  "archivedUrl": "https://web.archive.org/web/20231201232511/https://www.nocturnalwonderland.com/lineup/",
-  "sha256": "deef5dd2820d578afd43091832c1f7e86af602e9584f32df289755b2275bf527",
-  "title": "Lineup – Nocturnal Wonderland 2023",
-  "relayedVia": "firecrawl",
-  "tabs": [
-    "Alphabetical 82",
-    "By Day 82"
+  "method": "unofficial_schedule",
+  "format": "clashfinder",
+  "source": {
+    "kind": "fan_timetable",
+    "site": "clashfinder.com",
+    "url": "https://clashfinder.com/m/nocturnal2023/",
+    "title": "Nocturnal Wonderland 2023",
+    "edited": "2023-09-12",
+    "fetchedAt": "2026-12-21",
+    "fetchedVia": "firecrawl",
+    "scope": "full",
+    "sha256": "22eaf5305d40c1c9c520f39288b0bddc335b9bb87ccf5cf67fbcc2d27144ea6a",
+    "bytes": 4301,
+    "publisher": "Clashfinder (fan-made)"
+  },
+  "printed": {
+    "title": "Nocturnal Wonderland 2023",
+    "days": [
+      "Saturday 16th September",
+      "Sunday 17th September"
+    ],
+    "clock": "24-hour"
+  },
+  "datesFrom": {
+    "census": "data/historical/census/coverage-2010-2026.tsv",
+    "family": "nocturnal-wonderland",
+    "year": 2023,
+    "lifecycle": "scheduled_unverified",
+    "dates": "2023-09-16..2023-09-17",
+    "evidence": "https://web.archive.org/web/20230930180930/https://www.nocturnalwonderland.com/lineup/",
+    "published": "2023-09-30"
+  },
+  "billingSpellings": {
+    "Benny Benassi (Sunet Set)": "Benny Benassi (Sunset Set)"
+  },
+  "billingSpellingsWhy": "The timetable misspells these names by a letter or two; each is the act the festival's own lineup bills.",
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the festival's own lineup page billed; they are kept from that page with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "festival_site",
+        "site": "nocturnalwonderland.com",
+        "url": "https://web.archive.org/web/20231201232511/https://www.nocturnalwonderland.com/lineup/",
+        "title": "Lineup – Nocturnal Wonderland 2023",
+        "publisher": "nocturnalwonderland.com",
+        "archivedAt": "2023-12-01",
+        "fetchedVia": "wayback",
+        "scope": "full",
+        "sha256": "deef5dd2820d578afd43091832c1f7e86af602e9584f32df289755b2275bf527"
+      },
+      "dates": "2023-09-16..2023-09-17",
+      "sheetSha256": "8f3ba77199d6697080593a0d1009851ef4601b6fd70a3d207027dbd664514327"
+    },
+    "acts": [
+      {
+        "billing": "APX1",
+        "day": 1
+      },
+      {
+        "billing": "Brandon Elliot",
+        "day": 1
+      },
+      {
+        "billing": "Bunny (from Rabbit in the Moon)",
+        "day": 1
+      },
+      {
+        "billing": "Candl",
+        "day": 1
+      },
+      {
+        "billing": "D1al A Fr3ak",
+        "day": 1
+      },
+      {
+        "billing": "DJ Reza",
+        "day": 2
+      },
+      {
+        "billing": "Donald Glaude",
+        "day": 2
+      },
+      {
+        "billing": "El Monk",
+        "day": 2
+      },
+      {
+        "billing": "FlashGang",
+        "day": 1
+      },
+      {
+        "billing": "Fractured LA (Oscure, Fester & Eva)",
+        "day": 1
+      },
+      {
+        "billing": "Jason Blakemore aka DJ Trance",
+        "day": 2
+      },
+      {
+        "billing": "John Jose",
+        "day": 1
+      },
+      {
+        "billing": "JS2 (J. Splat B2B Daemia)",
+        "day": 1
+      },
+      {
+        "billing": "Lady Sinclair",
+        "day": 2
+      },
+      {
+        "billing": "Lenny V",
+        "day": 2
+      },
+      {
+        "billing": "Louis Love",
+        "day": 2
+      },
+      {
+        "billing": "Lush",
+        "day": 2
+      },
+      {
+        "billing": "Moni",
+        "day": 2
+      },
+      {
+        "billing": "Randall Randall",
+        "day": 1
+      },
+      {
+        "billing": "Rosson \"Play Me Records\"",
+        "day": 1
+      },
+      {
+        "billing": "Roy Wilkins",
+        "day": 2
+      },
+      {
+        "billing": "Ruff Hauser",
+        "day": 2
+      },
+      {
+        "billing": "Ruff Hauser & Brandon Elliot (Drum & Bass)",
+        "day": 2
+      },
+      {
+        "billing": "Scooba",
+        "day": 1
+      },
+      {
+        "billing": "Shapeshftr",
+        "day": 2
+      },
+      {
+        "billing": "Skonka",
+        "day": 2
+      },
+      {
+        "billing": "SKYE",
+        "day": 1
+      },
+      {
+        "billing": "Thee-O",
+        "day": 2
+      },
+      {
+        "billing": "Trice",
+        "day": 1
+      },
+      {
+        "billing": "Zack Hill aka Jughead",
+        "day": 2
+      }
+    ]
+  },
+  "verified": {
+    "billings": 53,
+    "inSourceText": true,
+    "sets": 53
+  },
+  "stageOrder": [
+    "Wolves Den",
+    "Labyrinth",
+    "Sunken Garden",
+    "No set time found"
   ],
-  "stageOrder": [],
-  "crossTab": [],
-  "considered": [
+  "dropped": [
     {
-      "captureTimestamp": "20230203204902",
-      "archivedUrl": "https://web.archive.org/web/20230203204902/https://www.nocturnalwonderland.com/lineup/",
-      "sha256": "8a1465a33d04dda8cf32847bcfd6e1ff3527b33e7124dd76d7770400735e4a35",
-      "bytes": 114800,
-      "via": "firecrawl",
-      "title": "Lineup – Nocturnal Wonderland 2022",
-      "valid": false,
-      "titled": false,
-      "dated": false,
-      "days": [
-        "Saturday, September 17 ✗",
-        "Sunday, September 18 ✗"
-      ],
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20230322033833",
-      "archivedUrl": "https://web.archive.org/web/20230322033833/https://www.nocturnalwonderland.com/lineup/",
-      "sha256": "7cc824760707404809a570d7d086d46976208c7cd54bd025b0a669f0f9b8770c",
-      "bytes": 114792,
-      "via": "firecrawl",
-      "title": "Lineup – Nocturnal Wonderland 2022",
-      "valid": false,
-      "titled": false,
-      "dated": false,
-      "days": [
-        "Saturday, September 17 ✗",
-        "Sunday, September 18 ✗"
-      ],
-      "billings": 0
-    },
-    {
-      "captureTimestamp": "20230930180930",
-      "archivedUrl": "https://web.archive.org/web/20230930180930/https://www.nocturnalwonderland.com/lineup/",
-      "sha256": "f44b76fadad2ff596db7d30fde3bb242ee9a2b08f05f9287693fe79ad99416f0",
-      "bytes": 133357,
-      "via": "firecrawl",
-      "title": "Lineup – Nocturnal Wonderland 2023",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Saturday, September 16",
-        "Sunday, September 17"
-      ],
-      "billings": 82,
-      "diffVsChosen": [
-        "added by the final: DJ Reza",
-        "removed by the final: Reza"
-      ]
-    },
-    {
-      "captureTimestamp": "20231004002956",
-      "archivedUrl": "https://web.archive.org/web/20231004002956/https://www.nocturnalwonderland.com/lineup/",
-      "sha256": "1d77e4a3ef1796b2665067c8262b99bba86fb4ab7145f4fcef2eee7c4ec5e22a",
-      "bytes": 133357,
-      "via": "firecrawl",
-      "title": "Lineup – Nocturnal Wonderland 2023",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Saturday, September 16",
-        "Sunday, September 17"
-      ],
-      "billings": 82,
-      "diffVsChosen": [
-        "added by the final: DJ Reza",
-        "removed by the final: Reza"
-      ]
-    },
-    {
-      "captureTimestamp": "20231201232511",
-      "archivedUrl": "https://web.archive.org/web/20231201232511/https://www.nocturnalwonderland.com/lineup/",
-      "sha256": "deef5dd2820d578afd43091832c1f7e86af602e9584f32df289755b2275bf527",
-      "bytes": 132631,
-      "via": "firecrawl",
-      "title": "Lineup – Nocturnal Wonderland 2023",
-      "valid": true,
-      "titled": true,
-      "dated": true,
-      "days": [
-        "Saturday, September 16",
-        "Sunday, September 17"
-      ],
-      "billings": 82,
-      "diffVsChosen": []
+      "day": 2,
+      "stage": "Wolves Den",
+      "start": "15:00",
+      "end": "15:50",
+      "billing": "Discovery Project Winner",
+      "category": "unnamed-slot",
+      "reason": "unnamed slot: no performer was billed"
     }
-  ],
-  "dropped": []
+  ]
 }

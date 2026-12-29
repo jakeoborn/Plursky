@@ -197,26 +197,15 @@ if (base && edc) {
     mustFail("an Electric Forest 2016 act given a day the page never printed", m => { m.artists[0].appearances.push({ day: 1 }); }, ef16, () => {}, /undated lineup, but an artist carries a day/);
     mustFail("an Electric Forest 2016 lineup without its no-days note", m => { m.notes = []; }, ef16, () => {}, /notes differ|printed no days/);
   }
-  // Time Warp 2014-2018 shared one address, so each year's capture must be
-  // from that year, and on the festival's own site. (2018 has since gained a
-  // fan timetable's set times, so 2016 stands in for the shared address.)
-  const tw16 = editions["time-warp-2016"];
-  if (tw16) {
+  // Time Warp 2025: its capture must be from that year and on the festival's
+  // own site. (2014-2019 shared one address and held this control until they
+  // gained set times.)
+  const tw25 = editions["time-warp-2025"];
+  ok(tw25?.completeness === "lineup_only", "time-warp-2025: no longer a lineup edition; move this control to one that is");
+  if (tw25?.completeness === "lineup_only") {
     const twCap = m => m.provenance.captures[0];
-    mustFail("a Time Warp 2016 lineup read off a 2017 capture of the shared address", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2016", "/web/2017"); c.captureTimestamp = c.captureTimestamp.replace(/^2016/, "2017"); }, tw16, () => {}, /is not from 2016/);
-    mustFail("a Time Warp 2016 lineup off another site", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("www.time-warp.de", "www.timewarp-tickets.de"); }, tw16);
-  }
-  // Lollapalooza Argentina 2016: the lineup is a capture of the
-  // festival's own site from the edition's year; another year or another site
-  // may not pass. (Every Lollapalooza Brasil and Chile year, and Argentina 2015, now has set times.)
-  for (const [id, other] of [["lollapalooza-argentina-2016", "www.lollapaloozacl.com"]]) {
-    const e = editions[id];
-    if (!e) continue;
-    const cap = m => m.provenance.captures[0], y = String(e.year);
-    mustFail(`a ${e.name} lineup captured the year before`, m => { const c = cap(m); c.archivedUrl = c.archivedUrl.replace(`/web/${y}`, `/web/${y - 1}`); c.captureTimestamp = c.captureTimestamp.replace(new RegExp(`^${y}`), String(y - 1)); }, e, () => {}, new RegExp(`is not from ${y}`));
-    mustFail(`a ${e.name} lineup read off the other country's site`, m => { const c = cap(m); c.archivedUrl = c.archivedUrl.replace(/www\.lollapalooza(cl|ar)\.com/, other); }, e, () => {}, new RegExp(`not an official ${e.festivalId} property`));
-    mustFail(`a ${e.name} day moved off its date`, m => { m.days[1].date = `${y}-04-30`; }, e);
-    mustFail(`a ${e.name} act dropped`, m => { m.artists.pop(); }, e, undefined, /artists, locked/);
+    mustFail("a Time Warp 2025 lineup read off a 2026 capture", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2025", "/web/2026"); c.captureTimestamp = c.captureTimestamp.replace(/^2025/, "2026"); }, tw25, () => {}, /is not from 2025/);
+    mustFail("a Time Warp 2025 lineup off another site", m => { const c = twCap(m); c.archivedUrl = c.archivedUrl.replace("www.time-warp.de", "www.timewarp-tickets.de"); }, tw25);
   }
   // Awakenings 2012: its set times are the festival's own page on
   // awakenings.com, read as it is now, and its one day is the date it prints.
@@ -248,6 +237,19 @@ if (base && edc) {
     mustFail("a Creamfields 2022 lineup captured the next summer", m => { const c = cfCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2022", "/web/2023"); c.captureTimestamp = c.captureTimestamp.replace(/^2022/, "2023"); }, cf22, () => {}, /is not from 2022/);
     mustFail("a Creamfields 2022 day moved off its date", m => { m.days[0].date = "2022-08-24"; }, cf22);
     mustFail("a Creamfields 2022 act dropped", m => { m.artists.pop(); }, cf22, undefined, /artists, locked/);
+  }
+  // BottleRock 2015: its own artists page, captured in 2015 on the festival's
+  // own domain; no other site or year may pass, no day may move and no act may
+  // go. (Lollapalooza Argentina 2016 held this control until it
+  // gained set times.)
+  const br15 = editions["bottlerock-2015"];
+  ok(br15?.completeness === "lineup_only", "bottlerock-2015: no longer a lineup edition; move this control to one that is");
+  if (br15?.completeness === "lineup_only") {
+    const brCap = m => m.provenance.captures[0];
+    mustFail("a BottleRock 2015 lineup read off another site", m => { const c = brCap(m); c.archivedUrl = c.archivedUrl.replace("www.bottlerocknapavalley.com", "www.bottlerock-fans.com"); }, br15, () => {}, /not an official bottlerock property/);
+    mustFail("a BottleRock 2015 lineup captured the year before", m => { const c = brCap(m); c.archivedUrl = c.archivedUrl.replace("/web/2015", "/web/2014"); c.captureTimestamp = c.captureTimestamp.replace(/^2015/, "2014"); }, br15, () => {}, /is not from 2015/);
+    mustFail("a BottleRock 2015 day moved off its date", m => { m.days[1].date = "2015-04-30"; }, br15);
+    mustFail("a BottleRock 2015 act dropped", m => { m.artists.pop(); }, br15, undefined, /artists, locked/);
   }
   // BottleRock 2017: its own 2017 Artists page, captured in 2017 on the
   // festival's own domain; no other site, year or date may pass.
@@ -1996,7 +1998,7 @@ if (base && edc) {
 // An edition that is valid as lineup_only must be accepted without times.
 if (base) {
   // A lineup page with no By Stage tab (Dreamstate, EDC Orlando): days, no stages.
-  const noc = editions["nocturnal-wonderland-2023"];
+  const noc = editions["escape-halloween-2015"];
   if (noc) {
     const lo = clone(noc);
     lo.stages = []; lo.artists.forEach(a => a.appearances.forEach(x => delete x.stageId));
@@ -2452,15 +2454,15 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
 // ── 3b. lineup-only editions (official lineup page, no times) ──
 {
   const lineups = Object.values(editions).filter(e => e.completeness === "lineup_only");
-  // Nocturnal Wonderland 2023 survives only as a lineup page (Nocturnal 2025
-  // and Beyond SoCal 2024 and 2025 have since gained a fan timetable's set times). Escape, EDC
+  // Escape Halloween 2015 survives only as a lineup page (Nocturnal 2023 and
+  // 2025 and Beyond SoCal 2024 and 2025 have since gained a fan timetable's set times). Escape 2025, EDC
   // Orlando and Dreamstate 2025 have complete official schedules
   // (#368/#369/#371); a lineup page must never replace them.
   // Every other lineup edition is one registered as official_lineup_html in
   // editions.mjs (the 2010-2025 backfill); nothing else may be lineup_only.
-  const LINEUP_2025 = ["nocturnal-wonderland-2023"];
+  const LINEUP_LOCKED = ["escape-halloween-2015"];
   const LINEUP_ALL = Object.keys(EDITIONS).filter(id => ["official_lineup_html", UNOFFICIAL_METHOD].includes(EDITIONS[id].method) && editions[id]).sort();
-  for (const id of LINEUP_2025) ok(LINEUP_ALL.includes(id), `${id}: no longer a lineup edition`);
+  for (const id of LINEUP_LOCKED) ok(LINEUP_ALL.includes(id), `${id}: no longer a lineup edition`);
   ok(JSON.stringify(lineups.map(e => e.id).sort()) === JSON.stringify(LINEUP_ALL), `expected the lineup editions ${LINEUP_ALL.join(", ")}, found ${lineups.map(e => e.id).join(", ") || "none"}`);
   for (const id of ["escape-halloween-2025", "edc-orlando-2025", "dreamstate-socal-2025"])
     ok(editions[id]?.completeness === "complete_schedule" && editions[id].sets.length > 0, `${id}: downgraded to ${editions[id]?.completeness} with ${editions[id]?.sets?.length} sets`);
@@ -2477,7 +2479,7 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     } else ok(led.chosen === led.considered.filter(c => c.valid && c.billings).at(-1)?.captureTimestamp, `${e.id}: the chosen capture is not the latest one that proves the edition`);
     ok(JSON.stringify(e.stages.map(s => s.name)) === JSON.stringify(led.stageOrder || []), `${e.id}: stages are not in the order the By Stage tab printed (${e.stages.map(s => s.name).join(", ")})`);
   }
-  const noc = editions["nocturnal-wonderland-2023"];
+  const noc = editions["escape-halloween-2015"];
   if (noc) {
     mustFail("a lineup edition gains a set", m => { m.sets.push({ id: `${m.id}:d1:x:2000:y`, artistId: m.artists[0].id, day: 1, stageId: m.stages[0]?.id ?? `${m.id}:main`, start: "20:00", end: "21:00" }); }, noc, undefined, /no sets/);
     mustFail("a lineup appearance gains a time", m => { m.artists[0].appearances[0].start = "20:00"; }, noc, undefined, /other than a day and a stage/);
@@ -2487,8 +2489,8 @@ ok(instant("2025-05-16", "04:13", 12, -420) === "2025-05-17T11:13:00.000Z",
     mustFail("a lineup artist removed", m => { m.artists.pop(); }, noc, undefined, /artists, locked/);
     mustFail("a lineup day's appearance removed", m => { const a = m.artists.find(x => x.appearances.some(y => y.day === 2)); a.appearances = a.appearances.filter(y => y.day !== 2); }, noc, undefined, /appearances per day/);
     mustFail("a lineup page promoted to a complete schedule", m => { m.completeness = "complete_schedule"; }, noc, undefined, /cannot make a complete_schedule/);
-    mustFail("a lineup capture from a non-official host", m => { m.provenance.captures[0].archivedUrl = "https://web.archive.org/web/20230915035054/https://www.clashfinder.com/s/nocturnal2023/"; }, noc, undefined, /not an official/);
-    mustFail("a lineup capture from the wrong year", m => { m.provenance.captures[0].archivedUrl = m.provenance.captures[0].archivedUrl.replace("/web/2023", "/web/2022"); }, noc, undefined, /not from 2023/);
+    mustFail("a lineup capture from a non-official host", m => { m.provenance.captures[0].archivedUrl = "https://web.archive.org/web/20151030035054/https://www.clashfinder.com/s/escape2015/"; }, noc, undefined, /not an official/);
+    mustFail("a lineup capture from the wrong year", m => { m.provenance.captures[0].archivedUrl = m.provenance.captures[0].archivedUrl.replace("/web/2015", "/web/2014"); }, noc, undefined, /not from 2015/);
     mustFail("Special Guest back in a lineup", m => { m.artists.push({ id: `${m.id}:special-guest`, name: "Special Guest", key: "special-guest", performers: ["special-guest"], appearances: [{ day: 1 }] }); }, noc, undefined, /: dropped /);
   }
 

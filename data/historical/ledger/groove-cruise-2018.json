@@ -1,22 +1,44 @@
 {
   "id": "groove-cruise-2018",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "edmidentity.com",
-    "url": "https://edmidentity.com/2017/08/30/groove-cruise-miami-2018-phase-1-lineup/",
-    "title": "Groove Cruise Miami 2018 | Phase 1 Lineup",
-    "publisher": "EDM Identity",
-    "published": "2017-08-30",
-    "fetchedAt": "2026-12-02",
-    "fetchedVia": "exa",
-    "scope": "partial",
-    "sha256": "d500a41da3d07152bda93fdeaa9f9d4915ebb240eedadbde8d6a422d4f784f97",
-    "bytes": 1863
+    "kind": "schedule_graphic",
+    "site": "groovecruisechris.com",
+    "url": "https://www.groovecruisechris.com/groove-cruise-miami-2018-set-times/",
+    "title": "Groove Cruise Miami 2018 set times, pre-party lineup, and more",
+    "publisher": "Groove Cruise Chris",
+    "published": "2018-01-22",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
+    "scope": "full",
+    "sha256": "07149ec6d27727ed703d1ea40ca684bec4637416aa3985a111bb6a6f264567ed",
+    "bytes": 5176,
+    "image": {
+      "url": "https://www.groovecruisechris.com/wp-content/uploads/2018/01/groove-cruise-miami-2018-set-times.jpg",
+      "width": 1280,
+      "height": 1646
+    },
+    "reads": [
+      {
+        "at": "2026-12-29T21:25:56Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:34:47Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "40655b0d095bbff2e2454eafb821abfc4e74269d8665c6a018e37cb7f22e85e5",
+    "heldOut": "Two sunrise sets run into the next day's music, so they are given here: SNBRN, Saturday 7 to 10 AM, and Detlef, Sunday 8 to 11 AM. One back-to-back slot that names no acts is not listed. Adina Butar and Danyelino were billed, but no set time was found for them."
   },
   "printed": {
-    "days": null
+    "days": {
+      "1": "Friday",
+      "2": "Saturday",
+      "3": "Sunday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -27,11 +49,27 @@
     "evidence": "https://www.billboard.com/music/music-news/groove-cruise-miami-2018-recap-8098362/",
     "published": "2018-02-05"
   },
-  "note": "Phase-one lineup (headliners, special guests, support), with no days; phase-two additions such as Cosmic Gate and Felix Cartal are not in it. 'Anthony Atalla' kept as printed. Branded label stages are not counted as acts. Saved text trimmed of a link to an earlier review.",
+  "emptyDays": [
+    "2018-01-29"
+  ],
   "verified": {
-    "billings": 47,
-    "inSourceText": true
+    "billings": 71,
+    "inSourceText": true,
+    "sets": 125
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Main Pool",
+    "Orpheum Theater",
+    "Spotlight Lounge",
+    "Casino Royale",
+    "Viking Lounge",
+    "Centrum Atrium",
+    "Boleros Lounge",
+    "CocoCay Water Sports Beach",
+    "CocoCay Coconut Willies",
+    "Solarium",
+    "Fort Charlotte Stage 1",
+    "Fort Charlotte Stage 2"
+  ],
   "dropped": []
 }
