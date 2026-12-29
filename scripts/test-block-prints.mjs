@@ -131,6 +131,23 @@ const jobs = [
     check(JSON.stringify(got) === JSON.stringify(['Midnight.', 'Past midnight.', 'Almost 1 in the morning.', '1 in the morning.', 'Almost 6 in the morning.', 'Noon.', '4 in the afternoon.', '7 in the evening.', '9 at night.', 'Almost midnight.']), `the hour in words: ${got.join(' ')}`);
     await ctx.close();
   },
+  // Left open across sunrise, the sky and the iPhone's clock turn by themselves.
+  async () => {
+    const { ctx, page } = await open({ at: '2026-05-17T10:00:00Z', fid: 'edc-lv-2026' });
+    await page.evaluate(() => { window.Capacitor = { ...window.Capacitor, Plugins: { ...window.Capacitor?.Plugins, Appearance: { setStyle: async () => {}, setClock: async a => { window.__clock = a.color; } } } }; });
+    const read = () => page.evaluate(() => ({ sky: document.querySelector('.pk-frame, .np .pk[data-sky]')?.dataset.sky, clock: window.__clock }));
+    for (const [tab, at] of [['lineup', '2026-05-17T10:00:00Z'], ['home', '2026-05-17T10:00:00Z']]) {
+      await page.clock.setSystemTime(new Date(at));
+      await page.evaluate(tab => window._pushNav({ tab, artist: null }), tab);
+      await page.clock.runFor(61000); await page.waitForTimeout(400);
+      const before = await read();
+      await page.clock.setSystemTime(new Date(at.replace('T10:00', 'T12:40')));
+      await page.clock.runFor(61000); await page.waitForTimeout(400);
+      const after = await read();
+      check(before.sky === 'night' && before.clock === 'light' && after.sky === 'sunrise' && after.clock === 'dark', `${tab} left open across sunrise: ${JSON.stringify(before)} then ${JSON.stringify(after)}`);
+    }
+    await ctx.close();
+  },
   // Every other festival screen wears the same sky on its clock line and title,
   // and tells the iPhone's own clock which colour to be.
   ...[['2026-12-24T18:00:00Z', 'edc-lv-2026', 'pink', 'light'], ['2026-05-17T06:00:00Z', 'edc-lv-2026', 'night', 'light'], ['2026-05-17T12:40:00Z', 'edc-lv-2026', 'sunrise', 'dark']].map(([at, fid, sky, clock]) => async () => {

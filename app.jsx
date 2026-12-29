@@ -1458,7 +1458,8 @@ function App() {
   // Every festival screen but Today (which has its own print) wears the
   // festival's sky across the top: the clock line and the title.
   const skyTop = !state.artist && state.tab !== "home" && state.tab !== "landing";
-  const sky = !skyTop ? null : state.tab === "past" ? "night" : printHourSky(FESTIVAL_CONFIG);
+  const skyNow = useSky(FESTIVAL_CONFIG);
+  const sky = !skyTop ? null : state.tab === "past" ? "night" : skyNow;
   useNativeClockColor(sky, `${state.tab}|${state.artist || ""}`);
 
   return (

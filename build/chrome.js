@@ -3103,6 +3103,17 @@ function printHourSky(cfg) {
   var on = cfg.startMs && cfg.endMs && now >= cfg.startMs && now <= cfg.endMs;
   return on && printHour(cfg, now) || festivalPrint(cfg.id).sky;
 }
+function useSky(cfg) {
+  var sky = printHourSky(cfg);
+  var [, redraw] = React.useState(0);
+  React.useEffect(() => {
+    var t = setInterval(() => {
+      if (printHourSky(cfg) !== sky) redraw(n => n + 1);
+    }, 30000);
+    return () => clearInterval(t);
+  }, [cfg, sky]);
+  return sky;
+}
 function useNativeClockColor(sky, screen) {
   React.useEffect(() => {
     var set = window.Capacitor?.Plugins?.Appearance?.setClock;
@@ -3127,12 +3138,14 @@ function useNativeClockColor(sky, screen) {
     };
     soon();
     var t = setTimeout(soon, 400);
+    var tick = setInterval(soon, 30000);
     document.addEventListener("scroll", soon, {
       capture: true,
       passive: true
     });
     return () => {
       clearTimeout(t);
+      clearInterval(tick);
       cancelAnimationFrame(raf);
       document.removeEventListener("scroll", soon, {
         capture: true

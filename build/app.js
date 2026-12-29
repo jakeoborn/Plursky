@@ -1993,7 +1993,8 @@ function App() {
   });
   var statusBarStyle = state.tab === "map" && !state.artist ? "light" : "dark";
   var skyTop = !state.artist && state.tab !== "home" && state.tab !== "landing";
-  var sky = !skyTop ? null : state.tab === "past" ? "night" : printHourSky(FESTIVAL_CONFIG);
+  var skyNow = useSky(FESTIVAL_CONFIG);
+  var sky = !skyTop ? null : state.tab === "past" ? "night" : skyNow;
   useNativeClockColor(sky, `${state.tab}|${state.artist || ""}`);
   return React.createElement(IOSDevice, {
     dark: statusBarStyle === "light"

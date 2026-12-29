@@ -2506,6 +2506,17 @@ function printHourSky(cfg) {
   const on = cfg.startMs && cfg.endMs && now >= cfg.startMs && now <= cfg.endMs;
   return (on && printHour(cfg, now)) || festivalPrint(cfg.id).sky;
 }
+// The same, kept current: a phone left open on one screen sees the sun go down.
+// Only a changed sky draws the app again.
+function useSky(cfg) {
+  const sky = printHourSky(cfg);
+  const [, redraw] = React.useState(0);
+  React.useEffect(() => {
+    const t = setInterval(() => { if (printHourSky(cfg) !== sky) redraw(n => n + 1); }, 30000);
+    return () => clearInterval(t);
+  }, [cfg, sky]);
+  return sky;
+}
 // The iPhone's own clock and battery sit on the sky, and follow Light and Dark
 // unless told: cream words on a dark sky, dark ones on gold and on paper.
 // `sky` is the frame's; Home and Today are read from the print on screen,
@@ -2527,8 +2538,9 @@ function useNativeClockColor(sky, screen) {
     const soon = () => { if (!raf) raf = requestAnimationFrame(read); };
     soon();
     const t = setTimeout(soon, 400);
+    const tick = setInterval(soon, 30000);   // the sky turns with nobody touching the screen
     document.addEventListener("scroll", soon, { capture: true, passive: true });
-    return () => { clearTimeout(t); cancelAnimationFrame(raf); document.removeEventListener("scroll", soon, { capture: true }); };
+    return () => { clearTimeout(t); clearInterval(tick); cancelAnimationFrame(raf); document.removeEventListener("scroll", soon, { capture: true }); };
   }, [sky, screen]);
 }
 function PrintScene({ id, eager = false, wide = false }) {
