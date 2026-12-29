@@ -59,9 +59,16 @@
 // RE-READ 2026-12-19 (cache-busted): the same 10 new names and 33 Below
 // still absent; nothing else changed since Dec 17.
 //
-// NOT PUBLISHED: set times, stage positions and the 2026 map (/map/ still
-// shows 2025's). Every act sits on its night and stage, untimed.
-// The app uses real basemap tiles and the surveyed venue footprint.
+// SOURCE set times: countdownnye.com/set-times/ (Dec 31) and
+// /set-times/day-2/ (Jan 1), read 2026-12-28: 84 sets, 42 a night on five
+// stages, 4 PM to 2 AM. Read with scripts/fetch-insomniac-settimes.mjs and
+// written with scripts/import-set-times.mjs. ESSE (Dec 31) and ECCHI.MP4, Jev,
+// Kelland and SINCERA (Jan 1) play twice, so each has a second row ("-2").
+// 33 Below is not on the schedule and keeps no time.
+//
+// NOT PUBLISHED: stage positions and the 2026 map (/map/ still showed 2025's
+// on 2026-12-27). The app uses real basemap tiles and the surveyed venue
+// footprint.
 (function () {
   "use strict";
 
@@ -72,8 +79,7 @@
     { id: "nebula", name: "Nebula", short: "NEBULA", color: "#F472B6", size: 1 },
     { id: "area51", name: "Area 51", short: "AREA 51", color: "#4ADE80", size: 1 },
     { id: "twilight", name: "Twilight Zone", short: "TWILIGHT", color: "#60A5FA", size: 1 },
-    { id: "beatbox", name: "Beatbox Stage", short: "BEATBOX", color: "#FBBF24", size: 1,
-      desc: "Also lists ECCHI.MP4, ESSE, Jev, Kelland and SINCERA" },
+    { id: "beatbox", name: "Beatbox Stage", short: "BEATBOX", color: "#FBBF24", size: 1 },
   ];
   const AMENITIES = [];
   // Stage per act from countdownnye.com/lineup/ "By Stage", read 2026-12-27:
@@ -162,7 +168,95 @@
     "cdny-zingara": ["area51"],
   };
   const stageNames = ids => STAGES.filter(s => ids.includes(s.id)).map(s => s.name).join(" and ");
-  const SCHEDULE = {};
+  const SCHEDULE = {
+    // SCHEDULE:BEGIN countdown-nye-2026
+    // source: https://countdownnye.com/set-times/ · imported 2026-12-29 · 84 of 85 acts
+    "cdny-nick-rose": ["mothership", "16:00", "17:00"],  // NICK ROSE
+    "cdny-skilah": ["mothership", "17:00", "18:00"],  // Skilah
+    "cdny-lavern": ["mothership", "18:00", "19:00"],  // Lavern
+    "cdny-tchami": ["mothership", "19:00", "20:00"],  // Tchami
+    "cdny-r3hab": ["mothership", "20:00", "21:00"],  // R3HAB
+    "cdny-rz": ["mothership", "21:00", "22:10"],  // RØZ
+    "cdny-james-hype": ["mothership", "22:10", "23:25"],  // James Hype
+    "cdny-subtronics": ["mothership", "23:30", "00:45"],  // Subtronics
+    "cdny-dj-snake": ["mothership", "00:45", "02:00"],  // DJ Snake
+    "cdny-esse": ["nebula", "16:00", "17:00"],  // ESSE
+    "cdny-brandon": ["nebula", "17:00", "18:00"],  // Brandon
+    "cdny-jaden-bojsen": ["nebula", "18:00", "19:00"],  // Jaden Bojsen
+    "cdny-rinzen": ["nebula", "19:00", "20:00"],  // Rinzen
+    "cdny-hills": ["nebula", "20:00", "21:00"],  // Hills
+    "cdny-oliver-heldens": ["nebula", "21:00", "22:15"],  // Oliver Heldens
+    "cdny-acraze": ["nebula", "22:15", "23:30"],  // ACRAZE
+    "cdny-walker-and-royce": ["nebula", "23:30", "00:45"],  // Walker & Royce
+    "cdny-matroda": ["nebula", "00:45", "02:00"],  // Matroda
+    "cdny-crumb-pit": ["area51", "16:00", "16:50"],  // Crumb Pit
+    "cdny-green-matter": ["area51", "16:50", "17:50"],  // Green Matter
+    "cdny-lucky": ["area51", "17:50", "18:50"],  // Lucky
+    "cdny-smoakland": ["area51", "18:50", "19:50"],  // Smoakland
+    "cdny-ahee": ["area51", "19:50", "20:50"],  // AHEE
+    "cdny-zingara": ["area51", "20:50", "21:50"],  // Zingara
+    "cdny-hol": ["area51", "21:50", "22:50"],  // HOL!
+    "cdny-dj-diesel": ["area51", "22:50", "23:50"],  // DJ Diesel
+    "cdny-s-y-n-svdden-death-yvm3-nimda": ["area51", "23:50", "01:00"],  // S.Y.N (Svdden Death, yvm3, NIMDA)
+    "cdny-deathpact": ["area51", "01:00", "02:00"],  // Deathpact
+    "cdny-khrome": ["twilight", "16:00", "17:00"],  // KHROME
+    "cdny-dj-guestlist": ["twilight", "17:00", "18:25"],  // DJ Guestlist
+    "cdny-noise-mafia": ["twilight", "18:25", "19:50"],  // Noise Mafia
+    "cdny-mija-b2b-sim0ne": ["twilight", "19:50", "21:15"],  // Mija B2B sim0ne
+    "cdny-kloud": ["twilight", "21:15", "22:40"],  // Kloud
+    "cdny-dmina": ["twilight", "22:40", "00:10"],  // DØMINA
+    "cdny-gravedgr": ["twilight", "00:10", "01:40"],  // GRAVEDGR
+    "cdny-nar": ["beatbox", "16:00", "17:00"],  // NAR
+    "cdny-cardo": ["beatbox", "17:00", "18:30"],  // Cardo
+    "cdny-chvpman": ["beatbox", "18:30", "20:00"],  // CHVPMAN
+    "cdny-valentina-soto": ["beatbox", "20:00", "21:30"],  // Valentina Soto
+    "cdny-esse-2": ["beatbox", "21:30", "23:00"],  // ESSE
+    "cdny-awsumo": ["beatbox", "23:00", "00:30"],  // Awsumo
+    "cdny-ella": ["beatbox", "00:30", "02:00"],  // ELLA
+    "cdny-kelland": ["mothership", "16:00", "17:00"],  // Kelland
+    "cdny-jev": ["mothership", "17:00", "18:00"],  // Jev
+    "cdny-arlo": ["mothership", "18:00", "19:00"],  // Arlo
+    "cdny-wax-motif": ["mothership", "19:00", "20:00"],  // Wax Motif
+    "cdny-loud-luxury": ["mothership", "20:00", "21:00"],  // Loud Luxury
+    "cdny-gordo": ["mothership", "21:00", "22:15"],  // Gordo
+    "cdny-bunt": ["mothership", "22:15", "23:30"],  // BUNT.
+    "cdny-alesso": ["mothership", "23:30", "00:45"],  // Alesso
+    "cdny-marshmello": ["mothership", "00:45", "02:00"],  // Marshmello
+    "cdny-ecchi-mp4": ["nebula", "16:00", "17:00"],  // ECCHI.MP4
+    "cdny-borne": ["nebula", "17:00", "18:00"],  // borne
+    "cdny-baauer": ["nebula", "18:00", "19:00"],  // Baauer
+    "cdny-taiki-nulight": ["nebula", "19:00", "20:00"],  // Taiki Nulight
+    "cdny-tokimonsta": ["nebula", "20:00", "21:00"],  // TOKiMONSTA
+    "cdny-flosstradamus": ["nebula", "21:00", "22:15"],  // Flosstradamus
+    "cdny-nghtmre": ["nebula", "22:15", "23:30"],  // NGHTMRE
+    "cdny-troyboi": ["nebula", "23:30", "00:45"],  // TroyBoi
+    "cdny-seven-lions": ["nebula", "00:45", "02:00"],  // Seven Lions
+    "cdny-chozen": ["area51", "16:00", "16:50"],  // CHOZEN
+    "cdny-aych": ["area51", "16:50", "17:50"],  // AYCH
+    "cdny-madvktm": ["area51", "17:50", "18:50"],  // MADVKTM
+    "cdny-heyz-b2b-tynan": ["area51", "18:50", "19:50"],  // HEYZ B2B Tynan
+    "cdny-gorillat": ["area51", "19:50", "20:50"],  // GorillaT
+    "cdny-ghengar": ["area51", "20:50", "21:50"],  // Ghengar
+    "cdny-jessica-audiffred": ["area51", "21:50", "22:50"],  // Jessica Audiffred
+    "cdny-space-laces": ["area51", "22:50", "23:50"],  // Space Laces
+    "cdny-lyny-b2b-peekaboo": ["area51", "23:50", "00:50"],  // LYNY B2B Peekaboo
+    "cdny-of-the-trees": ["area51", "00:50", "02:00"],  // Of The Trees
+    "cdny-sincera": ["twilight", "16:00", "17:00"],  // SINCERA
+    "cdny-blaise-bracic": ["twilight", "17:00", "18:25"],  // Blaise Bracic
+    "cdny-tobehonest": ["twilight", "18:25", "19:50"],  // TOBEHONEST
+    "cdny-bushbaby": ["twilight", "19:50", "21:15"],  // Bushbaby
+    "cdny-archie-hamilton": ["twilight", "21:15", "22:40"],  // Archie Hamilton
+    "cdny-joshwa": ["twilight", "22:40", "00:10"],  // Joshwa
+    "cdny-ranger-trucco": ["twilight", "00:10", "01:40"],  // Ranger Trucco
+    "cdny-ronald": ["beatbox", "16:00", "17:00"],  // Ronald
+    "cdny-jruiz": ["beatbox", "17:00", "18:30"],  // JRuiz
+    "cdny-lyon": ["beatbox", "18:30", "20:00"],  // Lyøn
+    "cdny-sincera-2": ["beatbox", "20:00", "21:30"],  // SINCERA
+    "cdny-ecchi-mp4-2": ["beatbox", "21:30", "23:00"],  // ECCHI.MP4
+    "cdny-kelland-2": ["beatbox", "23:00", "00:30"],  // Kelland
+    "cdny-jev-2": ["beatbox", "00:30", "02:00"],  // Jev
+    // SCHEDULE:END
+  };
   const scheduled = act => {
     const s = SCHEDULE[act.id];
     if (!s) return act;
@@ -267,6 +361,13 @@
     mk("cdny-valentina-soto", "Valentina Soto", 1, true),
     mk("cdny-jruiz", "JRuiz", 2, true),
     mk("cdny-ronald", "Ronald", 2, true),
+    // Second sets (see SOURCE set times). Lineup order matters: the importer
+    // gives an act's earlier set to its first row.
+    mk("cdny-esse-2", "ESSE", 1),
+    mk("cdny-ecchi-mp4-2", "ECCHI.MP4", 2),
+    mk("cdny-jev-2", "Jev", 2),
+    mk("cdny-kelland-2", "Kelland", 2),
+    mk("cdny-sincera-2", "SINCERA", 2),
   ];
 
   const CONFIG = {
@@ -335,6 +436,6 @@
   window.PLURSKY_FESTIVALS = window.PLURSKY_FESTIVALS || {};
   window.PLURSKY_FESTIVALS["countdown-nye-2026"] = {
     config: CONFIG, stages: STAGES, artists: ARTISTS, amenities: AMENITIES,
-    registry: { available: true, scheduleTBA: true, accent: "#60a5fa", emoji: "🎆", region: "North America" },
+    registry: { available: true, scheduleTBA: false, accent: "#60a5fa", emoji: "🎆", region: "North America" },
   };
 })();
