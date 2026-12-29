@@ -1455,6 +1455,12 @@ function App() {
 
   // status bar tint — dark pane on map, light elsewhere
   const statusBarStyle = state.tab === "map" && !state.artist ? "light" : "dark";
+  // Every festival screen but Today (which has its own print) wears the
+  // festival's sky across the top: the clock line and the title.
+  const skyTop = !state.artist && state.tab !== "home" && state.tab !== "landing";
+  const skyNow = useSky(FESTIVAL_CONFIG);
+  const sky = !skyTop ? null : state.tab === "past" ? "night" : skyNow;
+  useNativeClockColor(sky, `${state.tab}|${state.artist || ""}`);
 
   return (
     <IOSDevice dark={statusBarStyle === "light"}>
@@ -1462,7 +1468,7 @@ function App() {
           own live/offline status, so it skips the top inset and the strip. */}
       {/* On Today the frame carries the print scope, so the tab bar takes the sheet
           (cream / ink, an ink rule and indicator) instead of the board's chrome. */}
-      <div className={[(state.tab === "home" && !state.artist) || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" ")} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: (state.tab === "home" && !state.artist) || state.tab === "landing" ? 0 : "var(--top-pad, 54px)" }}>
+      <div className={[(state.tab === "home" && !state.artist) || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : "", skyTop ? "pk-frame" : ""].filter(Boolean).join(" ")} data-sky={sky || undefined} data-top={state.tab === "map" ? "wide" : undefined} style={{ position: "absolute", inset: 0, display: "flex", flexDirection: "column", paddingTop: (state.tab === "home" && !state.artist) || state.tab === "landing" ? 0 : "var(--top-pad, 54px)" }}>
         {/* StatusStrip reads the ACTIVE festival's live/offline state, so it
             is festival-scoped chrome and stays off General Home. */}
         {!(state.tab === "home" && !state.artist) && state.tab !== "landing" && <StatusStrip />}

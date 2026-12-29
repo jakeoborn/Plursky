@@ -3139,6 +3139,62 @@ function printHour(cfg, nowMs = Date.now()) {
   if (m >= rise - 50 && m < rise + 90) return "sunrise";
   return m >= set + 30 || m < rise ? "night" : "";
 }
+function printHourSky(cfg) {
+  if (!cfg) return "red";
+  var now = Date.now();
+  var on = cfg.startMs && cfg.endMs && now >= cfg.startMs && now <= cfg.endMs;
+  return on && printHour(cfg, now) || festivalPrint(cfg.id).sky;
+}
+function useSky(cfg) {
+  var sky = printHourSky(cfg);
+  var [, redraw] = React.useState(0);
+  React.useEffect(() => {
+    var t = setInterval(() => {
+      if (printHourSky(cfg) !== sky) redraw(n => n + 1);
+    }, 30000);
+    return () => clearInterval(t);
+  }, [cfg, sky]);
+  return sky;
+}
+function useNativeClockColor(sky, screen) {
+  React.useEffect(() => {
+    var set = window.Capacitor?.Plugins?.Appearance?.setClock;
+    if (!set) return undefined;
+    var last = null,
+      raf = 0;
+    var read = () => {
+      raf = 0;
+      var pk = sky ? null : document.querySelector(".np .pk[data-sky]");
+      var s = sky || (pk && pk.getBoundingClientRect().bottom > 60 ? pk.dataset.sky : null);
+      var color = !s ? "auto" : s === "sunrise" ? "dark" : "light";
+      if (color === last) return;
+      last = color;
+      try {
+        Promise.resolve(set({
+          color
+        })).catch(() => {});
+      } catch {}
+    };
+    var soon = () => {
+      if (!raf) raf = requestAnimationFrame(read);
+    };
+    soon();
+    var t = setTimeout(soon, 400);
+    var tick = setInterval(soon, 30000);
+    document.addEventListener("scroll", soon, {
+      capture: true,
+      passive: true
+    });
+    return () => {
+      clearTimeout(t);
+      clearInterval(tick);
+      cancelAnimationFrame(raf);
+      document.removeEventListener("scroll", soon, {
+        capture: true
+      });
+    };
+  }, [sky, screen]);
+}
 function PrintScene({
   id,
   eager = false,
@@ -6143,6 +6199,7 @@ function StatusStrip() {
     away
   } = _statusClock(Date.now(), window.FESTIVAL_CONFIG?.tz);
   return (React.createElement("div", {
+      className: "pk-top",
       style: {
         flexShrink: 0,
         minHeight: 24,

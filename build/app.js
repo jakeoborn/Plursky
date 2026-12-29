@@ -1992,10 +1992,16 @@ function App() {
     setState: setState
   });
   var statusBarStyle = state.tab === "map" && !state.artist ? "light" : "dark";
+  var skyTop = !state.artist && state.tab !== "home" && state.tab !== "landing";
+  var skyNow = useSky(FESTIVAL_CONFIG);
+  var sky = !skyTop ? null : state.tab === "past" ? "night" : skyNow;
+  useNativeClockColor(sky, `${state.tab}|${state.artist || ""}`);
   return React.createElement(IOSDevice, {
     dark: statusBarStyle === "light"
   }, React.createElement("div", {
-    className: [state.tab === "home" && !state.artist || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : ""].filter(Boolean).join(" "),
+    className: [state.tab === "home" && !state.artist || state.tab === "landing" ? "np" : "", "ps-frame", state.tab !== "landing" ? "ps-has-rail" : "", skyTop ? "pk-frame" : ""].filter(Boolean).join(" "),
+    "data-sky": sky || undefined,
+    "data-top": state.tab === "map" ? "wide" : undefined,
     style: {
       position: "absolute",
       inset: 0,
