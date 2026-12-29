@@ -200,12 +200,19 @@ class Walker:
         """Sends until cancelled. Returns why, once the phone has been gone too long."""
         loop = asyncio.get_running_loop()
         lost_at = None
+
+        def too_long():
+            return lost_at is not None and loop.time() - lost_at > (MAX_LOST_WALK_S if self.on_walk else MAX_LOST_BEFORE_S)
+
         while True:
             before = self.sent
             task, tried = asyncio.create_task(self._session()), loop.time()
             try:
                 while not task.done():
                     await asyncio.wait({task}, timeout=1)
+                    # Checked before a comeback is accepted: a phone back too late is still too late.
+                    if too_long():
+                        break
                     if self.sent > before and lost_at is not None:
                         print(f"  {datetime.now():%H:%M:%S}  Reached the phone again after {loop.time() - lost_at:.0f} s.", flush=True)
                         lost_at = None
@@ -221,7 +228,7 @@ class Walker:
                 lost_at = self.last
                 print(f"\n  {datetime.now():%H:%M:%S}  Lost the phone ({type(error).__name__ if error else 'no answer'}). "
                       "Check the cable; trying again.", flush=True)
-            if loop.time() - lost_at > (MAX_LOST_WALK_S if self.on_walk else MAX_LOST_BEFORE_S):
+            if too_long():
                 return ("The phone was gone too long" + (", so this walk doesn't count" if self.on_walk else "") +
                         ". Check the cable, run this with --clear, and start again.")
             await asyncio.sleep(RETRY_S)
