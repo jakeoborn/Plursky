@@ -71,10 +71,11 @@ const PHOTOS = photoCtx.window.PLURSKY_ARTIST_PHOTOS || {};
 // one by that name.
 const SPOTIFY_IDS = JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/spotify-ids.json'), 'utf8'));
 // Acts a festival lists as unlinked (chrome.jsx nameLookupHeld): never looked up by name.
-// Nor are the billings a person found to share a better-known act's name (hold.json).
+// Nor are the billings a person found to share a better-known act's name (hold.json),
+// until someone matches the exact act (then its page waits for that id, never a name).
 const HELD = new Set([
   ...Object.values(DS).flatMap(d => (d.artists || []).filter(a => a.unlinked).map(a => artistKey(a.name))),
-  ...JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/hold.json'), 'utf8')).keys,
+  ...JSON.parse(readFileSync(path.join(ROOT, 'data/artist-photos/hold.json'), 'utf8')).keys.filter(k => !SPOTIFY_IDS[k]),
 ]);
 const FACTS = JSON.parse(readFileSync(path.join(ROOT, 'data/artists/facts.json'), 'utf8')).artists;
 const hasFestPage = id => existsSync(path.join(ROOT, 'f', id, 'index.html'));

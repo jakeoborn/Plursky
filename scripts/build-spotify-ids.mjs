@@ -32,6 +32,9 @@ export const spotifyLinks = a => [...new Set((a.relations || [])
   .filter(r => r['target-type'] === 'url' && !r.ended)
   .map(r => /^https?:\/\/open\.spotify\.com\/artist\/([A-Za-z0-9]{22})\/?$/.exec(r.url.resource)?.[1]).filter(Boolean))];
 
+/** hold.json's shared names, less those a person has since matched to the exact act. */
+export const stillHeld = (keys, confirm) => new Set(keys.filter(k => !confirm[k]));
+
 /**
  * `ids` with a link for every matched act that had none. `links`: MusicBrainz id
  * to Spotify ids. `linked`: key to { spotify, source }, checked by a person.
@@ -73,7 +76,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   if (arg('--extract')) await extract(arg('--extract'), cache);
   const links = new Map();
   for await (const l of readline.createInterface({ input: createReadStream(cache), crlfDelay: Infinity })) if (l) { const a = JSON.parse(l); if (a.sp?.length) links.set(a.id, a.sp); }
-  const before = json(FILE), { ids, shared } = merge(before, matchesNow(), links, new Set(json('data/artist-photos/hold.json').keys), json('data/artist-photos/spotify-confirm.json').linked);
+  const checked = json('data/artist-photos/spotify-confirm.json'), before = json(FILE), { ids, shared } = merge(before, matchesNow(), links, stillHeld(json('data/artist-photos/hold.json').keys, checked.confirm), checked.linked);
   writeFileSync(FILE, JSON.stringify(ids, null, 1) + '\n');
   console.log(`${Object.keys(ids).length} acts with a Spotify link (was ${Object.keys(before).length}); ${shared.length} left out because two acts claim one artist`);
 }
