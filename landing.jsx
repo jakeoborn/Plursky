@@ -960,7 +960,7 @@ function GeneralLandingScreen({ state, setState }) {
         <div className="lp-sheet">
         <div className="pk pk-home" data-landing-hero data-sky={heroSky}>
         <header className="np-head lp-head">
-          <h1 className="np-mono-m lp-mark">Plursky</h1>
+          <h1 className="lp-mark"><PlurskyLogo height={26} /></h1>
           <span className="lp-count">{upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`}</span>
         </header>
 

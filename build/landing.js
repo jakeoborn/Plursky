@@ -1178,8 +1178,10 @@ function GeneralLandingScreen({
   }, React.createElement("header", {
     className: "np-head lp-head"
   }, React.createElement("h1", {
-    className: "np-mono-m lp-mark"
-  }, "Plursky"), React.createElement("span", {
+    className: "lp-mark"
+  }, React.createElement(PlurskyLogo, {
+    height: 26
+  })), React.createElement("span", {
     className: "lp-count"
   }, upcomingCount ? `${upcomingCount} festivals coming up` : `${registry.length} festivals`)), countdown ? React.createElement(LandingNextUp, {
     target: countdown,

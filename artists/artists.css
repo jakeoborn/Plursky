@@ -155,8 +155,11 @@ footer a { color:var(--text-2); }
 :root { --f-ui:Geologica,-apple-system,BlinkMacSystemFont,'Helvetica Neue',system-ui,sans-serif; --f-title:Chivo,Geologica,'Helvetica Neue',system-ui,sans-serif; }
 body { font-family:var(--f-ui); }
 .top { background:#0B1420; border-bottom:0; }
-.wordmark { font:800 19px/1 var(--f-title); letter-spacing:-.02em; }
-.wordmark sup { font-size:.5em; vertical-align:.7em; }
+/* The logo: letters take the text color, the sun its own (--logo-sun on warm skies). Shapes: logo-word.svg. */
+.wordmark { display:inline-block; position:relative; flex:none; width:96px; aspect-ratio:1000/261.8; font-size:0; letter-spacing:0; }
+.wordmark sup { display:none; }
+.wordmark::before { content:""; position:absolute; inset:0; background:currentColor; -webkit-mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; mask:url(/logo-word.svg) 0 0/100% 100% no-repeat; }
+.wordmark::after { content:""; position:absolute; left:4.27%; top:33.35%; width:6.40%; aspect-ratio:1; border-radius:50%; background:var(--logo-sun,#EE5430); }
 .btn, .btn.primary { background:#F5F3ED; border-color:#F5F3ED; color:#151C1D; font-weight:700; }
 .btn.ghost, .go .btn:not(.primary) { background:rgba(11,20,32,.55); border:1px solid rgba(245,243,237,.5); color:#F5F3ED; }
 /* The words stand on the night sky; the scene sits below them, always whole. */
