@@ -63,6 +63,7 @@ async function open(browser, { url = BASE, init = {}, width = 393, at = AT } = {
   await sleep(900);
   return { ctx, page };
 }
+const onHome = (page) => page.evaluate(() => !!document.querySelector('[data-home-hub]'));
 const text = (page) => page.evaluate(() => document.body.innerText);
 
 // Waits for a festival switch to FINISH, not for its first side effect.
@@ -109,15 +110,13 @@ try {
   const executablePath = ['/opt/google/chrome/chrome', '/usr/bin/google-chrome', '/usr/bin/chromium'].find(existsSync);
   const browser = await chromium.launch({ headless: true, ...(executablePath ? { executablePath } : {}) });
 
-  // ── 0. The Next up card prints a countdown figure before a festival too ───
-  // At AT a festival is live, where the card always has cells. Eight days
-  // before the next one it has the calendar count and nothing else to show.
+  // ── 0. With nothing marked, Home offers the next festival and says when ───
   {
     const { ctx, page } = await open(browser, { at: '2026-12-22T18:00:00Z' });
-    const card = await page.evaluate(() => { const dl = document.querySelector('[data-landing-countdown] dl');
-      return dl && { label: dl.getAttribute('aria-label'), cells: [...dl.querySelectorAll('dd')].map(e => e.textContent.trim()) }; });
-    check(card && /starts in \d+ days/.test(card.label), `next up: this clock is days before a festival (got ${JSON.stringify(card)})`);
-    check(card && card.cells.length > 0 && card.cells.every(Boolean), `next up: the card shows a countdown figure (got ${JSON.stringify(card)})`);
+    const lead = await page.evaluate(() => { const e = document.querySelector('[data-home-pick]');
+      return e && { kind: e.dataset.homeKind, chip: e.querySelector('.hh-chip').textContent, cta: e.querySelector('[data-home-cta]').textContent }; });
+    check(lead && lead.kind === 'peek' && /^(In )?\d+ days|days/i.test(lead.chip), `next up: this clock is days before a festival (got ${JSON.stringify(lead)})`);
+    check(lead && /going/i.test(lead.cta), `next up: its button marks it, it does not assume you are going (got ${JSON.stringify(lead)})`);
     await ctx.close();
   }
 
@@ -128,27 +127,22 @@ try {
       plursky_landing_migrated_v1: null, plursky_saved_festivals_v1: null,
     }});
     const t = await text(page);
-    check(/browse festivals/i.test(t), 'root: General Home renders (Browse festivals)');
-    check(/saved festivals/i.test(t), 'root: the saved-festivals section is first');
-    // A stored active festival must NOT have opened that festival.
-    check(!/Happening now at|Set times|Your weekend, remembered/.test(t) || /browse festivals/i.test(t),
-      'root: a stored active festival did not auto-open its scoped screen');
-    // No festival-scoped chrome may mount underneath as a fallback.
-    const tabbar = await page.evaluate(() => [...document.querySelectorAll('button')]
-      .filter(b => /^(Today|Lineup|Map|Me|Memories)$/.test((b.textContent || '').trim())).length);
-    check(tabbar === 0, `root: no festival-scoped bottom nav mounts on General Home (found ${tabbar})`);
+    check(await onHome(page), 'root: Home renders');
+    check(!/Happening now at|Set times|Your weekend, remembered/.test(t), 'root: a stored active festival did not auto-open its scoped screen');
+    // The four tabs are on every screen, Home included, and Home is the lit one.
+    const tabs = await page.evaluate(() => [...document.querySelectorAll('button.ps-tab')].map(b => (b.textContent || '').trim() + (b.getAttribute('aria-current') ? '*' : '')));
+    check(tabs.length >= 4 && tabs[0] === 'Home*' && tabs[1] === 'Lineup', `root: the bottom tabs are on Home, with Home lit (${tabs.join(', ')})`);
+    const long = await page.evaluate(() => { const b = document.querySelector('[data-home-hub]'); return b.scrollHeight / b.clientHeight; });
+    check(long < 1.6, `root: Home stays about one screen long (${long.toFixed(2)} screens)`);
     // The migration must not have invented a saved festival.
     const savedAfter = await page.evaluate(() => localStorage.getItem('plursky_saved_festivals_v1'));
     check(!savedAfter || JSON.parse(savedAfter).ids.length === 0,
       `root: migration auto-saved nothing (${savedAfter})`);
-    // Every registry entry reachable exactly once in Browse.
-    const rows = await page.evaluate(() => {
-      const ids = (window.FESTIVALS_REGISTRY || []).map(f => f.config.name);
-      const body = document.body.innerText;
-      return ids.map(n => ({ n, hits: body.split(n).length - 1 }));
-    });
-    const missing = rows.filter(r => r.hits === 0).map(r => r.n);
-    check(missing.length === 0, `browse: every registry festival is listed (missing: ${missing.join(', ') || 'none'})`);
+    // Every festival still to come is one tap away, in Find.
+    await page.click('[data-home-all]'); await sleep(500);
+    const missing = await page.evaluate(() => (window.FESTIVALS_REGISTRY || []).filter(f => _festivalPhase(f, Date.now()) !== 'ended')
+      .filter(f => !document.querySelector(`[data-landing-row="${f.config.id}"]`)).map(f => f.config.name));
+    check(missing.length === 0, `find: every festival to come is listed (missing: ${missing.join(', ') || 'none'})`);
     await ctx.close();
   }
 
@@ -158,7 +152,7 @@ try {
       active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
     }});
     const t = await text(page);
-    check(!/browse festivals/i.test(t), '?tab=memories: does NOT land on General Home');
+    check(!(await onHome(page)), '?tab=memories: does NOT land on General Home');
     check(/Memories/i.test(t), '?tab=memories: lands on Memories');
     await ctx.close();
   }
@@ -170,7 +164,7 @@ try {
     const sw = await waitForSwitch(page, 'acl-2026');
     check(sw.ok, `?f=acl-2026: enters the named festival (${JSON.stringify(sw)})`);
     const t = await text(page);
-    check(!/browse festivals/i.test(t), '?f=: a named festival wins over General Home');
+    check(!(await onHome(page)), '?f=: a named festival wins over General Home');
     await ctx.close();
   }
 
@@ -180,12 +174,11 @@ try {
       active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
       plursky_saved_festivals_v1: null, plursky_landing_migrated_v1: null,
     }});
-    // Tap the first enterable festival row on Browse.
+    // Look at EDC Las Vegas from Find, then open its page from Home.
     const before = await page.evaluate(() => localStorage.getItem('active_festival_id'));
-    await page.evaluate(() => {
-      const b = [...document.querySelectorAll('button')].find(x => /^EDC Las Vegas/.test((x.innerText || '').trim()) && !x.disabled);
-      if (b) b.click();
-    });
+    await page.evaluate(() => window._pushNav({ tab: 'landing', homePick: 'id:edc-lv-2026' })); await sleep(400);
+    check(await page.evaluate(() => document.querySelector('[data-home-pick]')?.dataset.homePick) === 'id:edc-lv-2026', 'Home shows the festival you tapped');
+    await page.click('[data-home-act="memories"]');
     await sleep(700);
     const saved = await page.evaluate(() => localStorage.getItem('plursky_saved_festivals_v1'));
     check(!saved || JSON.parse(saved).ids.length === 0,
@@ -214,7 +207,7 @@ try {
       `save: saving a festival does not change artist selections (${artists})`);
     // Saving does not navigate away from the festival page.
     const t = await text(page);
-    check(!/browse festivals/i.test(t), 'save: saving does not force navigation to General Home');
+    check(!(await onHome(page)), 'save: saving does not force navigation to General Home');
     await ctx.close();
   }
 
@@ -375,10 +368,9 @@ try {
     await ctx.close();
   }
 
-  // ── 7. Onboarding ends INSIDE a festival, never back at the chooser ──────
-  // Picking a festival is the last thing first-run asks. Answering it and
-  // being handed the same question again is the failure this covers, on both
-  // paths: the active festival (no reload) and a different one (reload).
+  // ── 7. Onboarding ends on Home with your marks on it ─────────────────────
+  // Picking festivals is the last thing first-run asks. The answers must be
+  // there on the next screen, and nothing may be marked that was not tapped.
   // EVERY query here is scoped INSIDE the modal. The wizard renders OVER
   // General Home, which has its own row per festival with the same label, and
   // a document-wide querySelectorAll finds the landing's row first — so an
@@ -389,63 +381,34 @@ try {
   const finishOnboarding = async (page, pick) => {
     const inDialog = await page.evaluate((sel) => !!document.querySelector(sel), DLG);
     check(inDialog, 'onboarding: the wizard dialog is on screen before the harness drives it');
-    // The scan screen (on the web it points to the app), three story pages,
-    // then the festival list.
-    await page.evaluate((sel) => {
-      const d = document.querySelector(sel); if (!d) return;
-      d.querySelector('[data-onb-scan-skip]')?.click();
-    }, DLG);
-    await sleep(300);
-    await page.evaluate((sel) => {
-      const d = document.querySelector(sel); if (!d) return;
-      const b = [...d.querySelectorAll('button')].find(e => (e.textContent || '').trim() === 'Skip');
-      if (b) b.click();
-    }, DLG);
-    await sleep(500);
-    // Match the row by the name the REGISTRY prints, never by a short name a
-    // human would use: acl-2026 renders "Austin City Limits 2026", and a
-    // harness matching /ACL/ silently clicks nothing and grades a screen the
-    // user never reached.
-    const clicked = await page.evaluate(({ id, sel }) => {
-      const d = document.querySelector(sel);
-      if (!d) return null;
-      const btns = [...d.querySelectorAll('button')];
-      if (!id) {
-        const b = btns.find(e => /^Continue with /.test((e.textContent || '').trim()));
-        if (b) { b.click(); return 'continue'; }
-        return null;
-      }
-      const entry = (window.FESTIVALS_REGISTRY || []).find(f => f.config.id === id);
-      if (!entry) return null;
-      const b = btns.find(e => (e.textContent || '').includes(entry.config.name));
-      if (!b || b.disabled) return null;
-      b.click();
-      return entry.config.name;
+    const clicked = await page.evaluate(async ({ id, sel }) => {
+      const tap = async q => { const b = document.querySelector(`${sel} ${q}`); if (!b) return false; b.click(); await new Promise(r => setTimeout(r, 250)); return true; };
+      if (!(await tap('[data-onb-start]')) || !(await tap('[data-onb-next]'))) return null;
+      if (id && !(await tap(`[data-home-mark="id:${id}"]`))) { await tap('[data-onb-all]'); if (!(await tap(`[data-home-mark="id:${id}"]`))) return null; }
+      return (await tap('[data-onb-done]')) ? id || 'none' : null;
     }, { id: pick, sel: DLG });
-    check(!!clicked, `onboarding: the festival row for ${pick || 'the active festival'} was found and tapped`);
+    check(!!clicked, `onboarding: the festival row for ${pick || 'the active festival'} was found and marked, and Done was pressed`);
     await sleep(1200);
   };
   {
-    // The "same festival" path needs a festival still open at the pinned
-    // clock: on an ended one the button offers the next open festival
-    // instead (and switches to it), which the next block covers.
-    const { ctx, page } = await open(browser, { init: {
-      __onboarding: '1', active_festival_id: 'edc-orlando-2026', active_festival_explicit: '1',
-    }});
+    const { ctx, page } = await open(browser, { init: { __onboarding: '1' }});
     const t0 = await text(page);
-    check(/find your festival memories|plan the night|your night|where are you raving|1 of 3/i.test(t0),
-      `onboarding: first run shows the wizard (saw ${JSON.stringify(t0.slice(0, 60))})`);
-    await finishOnboarding(page, null);   // "Continue with EDC Orlando"
-    const t = await text(page);
-    check(!/browse festivals/i.test(t),
-      'onboarding (same festival): does NOT hand the user back to the chooser');
-    const nav = await page.evaluate(() => [...document.querySelectorAll('button')]
-      .filter(b => /^(Today|Lineup|Map|Me|Memories)$/.test((b.textContent || '').trim())).length);
-    check(nav > 0, `onboarding (same festival): lands inside the festival, bottom nav mounted (found ${nav})`);
-    const wiz = await page.evaluate((sel) => !!document.querySelector(sel), DLG);
-    check(!wiz, 'onboarding (same festival): the wizard is dismissed, not still sitting over the screen');
-    const onb = await page.evaluate(() => localStorage.getItem('onboarded'));
-    check(onb === 'v1', `onboarding (same festival): first run is recorded as done (onboarded=${onb})`);
+    check(/all your festivals/i.test(t0), `onboarding: first run shows the wizard (saw ${JSON.stringify(t0.slice(0, 60))})`);
+    await finishOnboarding(page, 'edc-orlando-2026');
+    const r = await page.evaluate((sel) => ({ wiz: !!document.querySelector(sel), onb: localStorage.getItem('onboarded'),
+      saved: JSON.parse(localStorage.getItem('plursky_saved_festivals_v1') || '{}').ids, been: Object.keys(JSON.parse(localStorage.getItem('plursky_been_festivals_v1') || '{}').years || {}),
+      pick: document.querySelector('[data-home-pick]')?.dataset.homePick, kind: document.querySelector('[data-home-pick]')?.dataset.homeKind, tabs: document.querySelectorAll('button.ps-tab').length }), DLG);
+    check(!r.wiz && r.onb === 'v1', `onboarding: the wizard is dismissed and recorded as done (${JSON.stringify(r)})`);
+    check(r.pick === 'id:edc-orlando-2026' && r.kind === 'going' && r.tabs >= 4, `onboarding: Home opens on the festival you picked, with the tabs (${JSON.stringify(r)})`);
+    check(JSON.stringify(r.saved) === '["edc-orlando-2026"]' && r.been.length === 0, `onboarding: only what was tapped is marked (${JSON.stringify(r)})`);
+    await ctx.close();
+  }
+  {
+    // "Just look around" marks nothing and still opens Home.
+    const { ctx, page } = await open(browser, { init: { __onboarding: '1' }});
+    await page.click(`${DLG} [data-onb-skip]`); await sleep(500);
+    const r = await page.evaluate(() => ({ ids: (JSON.parse(localStorage.getItem('plursky_saved_festivals_v1') || '{}').ids || []).length, items: document.querySelector('[data-home-rail]')?.dataset.homeRail, kind: document.querySelector('[data-home-pick]')?.dataset.homeKind }));
+    check(r.ids === 0 && r.items === '0' && r.kind === 'peek', `onboarding (look around): nothing is marked, Home suggests the next festival (${JSON.stringify(r)})`);
     await ctx.close();
   }
   {
@@ -457,225 +420,52 @@ try {
     await finishOnboarding(page, null);
     const t = await text(page);
     // The library's cover line; Today never shows it.
-    check(/every lineup and set time we could find/i.test(t) && !/browse festivals/i.test(t),
+    check(/every lineup and set time we could find/i.test(t) && !(await onHome(page)),
       `onboarding (?tab=past): lands on Past festivals after the wizard (saw ${JSON.stringify(t.slice(0, 80))})`);
     check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past): the wizard is dismissed');
     await ctx.close();
   }
   {
-    // An ended active festival is never the button's offer: EDC Las Vegas
-    // closed in May, so at the pinned clock the button names an open one.
-    const { ctx, page } = await open(browser, { init: {
-      __onboarding: '1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
-    }});
-    await page.evaluate((sel) => document.querySelector(sel)?.querySelector('[data-onb-scan-skip]')?.click(), DLG);
-    await sleep(300);
-    await page.evaluate((sel) => {
-      const d = document.querySelector(sel); if (!d) return;
-      const b = [...d.querySelectorAll('button')].find(e => (e.textContent || '').trim() === 'Skip');
-      if (b) b.click();
-    }, DLG);
-    await sleep(500);
-    const label = await page.evaluate((sel) => {
-      const d = document.querySelector(sel);
-      const b = d && [...d.querySelectorAll('button')].find(e => /^Continue with /.test((e.textContent || '').trim()));
-      return b ? b.textContent.trim() : null;
-    }, DLG);
-    check(!!label && !/Las Vegas|EDC LV/i.test(label),
-      `onboarding (ended festival): the button offers an open festival, not the ended one (${JSON.stringify(label)})`);
-    await ctx.close();
-  }
-  {
-    const { ctx, page } = await open(browser, { init: {
-      __onboarding: '1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
-    }});
-    await finishOnboarding(page, 'acl-2026');
-    const sw = await waitForSwitch(page, 'acl-2026');
-    check(sw.ok, `onboarding (different festival): switches to the chosen festival (${JSON.stringify(sw)})`);
-    const t = await text(page);
-    check(!/browse festivals/i.test(t),
-      'onboarding (different festival): the reload lands INSIDE it, not back on the chooser');
-    const nav = await page.evaluate(() => [...document.querySelectorAll('button')]
-      .filter(b => /^(Today|Lineup|Map|Me|Memories)$/.test((b.textContent || '').trim())).length);
-    check(nav > 0, `onboarding (different festival): bottom nav mounted (found ${nav})`);
-    const wiz = await page.evaluate((sel) => !!document.querySelector(sel), DLG);
-    check(!wiz, 'onboarding (different festival): the reload does NOT ask the same question again');
-    const onb = await page.evaluate(() => localStorage.getItem('onboarded'));
-    check(onb === 'v1', `onboarding (different festival): first run is recorded as done (onboarded=${onb})`);
-    await ctx.close();
-  }
-  {
-    // A /past/ page's "Open in Plursky" names one edition. Picking another
-    // festival in the wizard reloads the app; the edition must ride along,
-    // since the Past library is the same whichever festival is open.
-    const { ctx, page } = await open(browser, { url: `${BASE}?tab=past&edition=acl-2019`, init: {
-      __onboarding: '1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
-    }});
-    await finishOnboarding(page, 'acl-2026');
-    const sw = await waitForSwitch(page, 'acl-2026');
-    check(sw.ok, `onboarding (?tab=past&edition, different festival): switches (${JSON.stringify(sw)})`);
+    // A /past/ page's "Open in Plursky" names one edition: it survives a pick.
+    const { ctx, page } = await open(browser, { url: `${BASE}?tab=past&edition=acl-2019`, init: { __onboarding: '1' }});
+    await finishOnboarding(page, 'edc-orlando-2026');
     const q = await page.evaluate(() => window.location.search);
-    check(/[?&]tab=past\b/.test(q) && /[?&]edition=acl-2019\b/.test(q),
-      `onboarding (?tab=past&edition, different festival): the reload keeps the edition (address ${JSON.stringify(q)})`);
-    check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past&edition, different festival): the wizard is dismissed');
-    await ctx.close();
-  }
-
-  // ── 7c. Onboarding uses the SAME entitlement policy as everywhere else ───
-  // A subscriber reinstalling the app must still be able to pick the
-  // early-access festival they paid for. Onboarding disabled it for everyone,
-  // which is the landing's old bug in the one place a returning subscriber
-  // meets it first. The registry carries no preview-only entry today, so the
-  // fixture makes one before the list paints.
-  for (const [label, isPlus, wantEnabled] of [['free', false, false], ['Plus', true, true]]) {
-    const { ctx, page } = await open(browser, { init: {
-      __onboarding: '1', active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
-    }});
-    const marked = await page.evaluate((plus) => {
-      const e = (window.FESTIVALS_REGISTRY || []).find(f => f.config.id === 'acl-2026');
-      if (!e) return null;
-      e.available = false; e.previewOnly = true;
-      window._isPlusSub = () => plus;
-      return e.config.name;
-    }, isPlus);
-    check(!!marked, `onboarding (${label}): the fixture marked a row preview-only`);
-    await page.evaluate((sel) => {
-      const d = document.querySelector(sel); if (!d) return;
-      d.querySelector('[data-onb-scan-skip]')?.click();
-    }, DLG);
-    await sleep(300);
-    await page.evaluate((sel) => {
-      const d = document.querySelector(sel); if (!d) return;
-      const b = [...d.querySelectorAll('button')].find(e => (e.textContent || '').trim() === 'Skip');
-      if (b) b.click();
-    }, DLG);
-    await sleep(600);
-    const row = await page.evaluate(({ name, sel }) => {
-      const d = document.querySelector(sel); if (!d) return null;
-      const b = [...d.querySelectorAll('button')].find(e => (e.textContent || '').includes(name));
-      return b ? { disabled: b.disabled, text: (b.textContent || '').trim() } : null;
-    }, { name: marked, sel: DLG });
-    check(row && row.disabled === !wantEnabled,
-      `onboarding (${label}): the early-access row is ${wantEnabled ? 'pickable' : 'not pickable'} (${JSON.stringify(row)})`);
-    if (!wantEnabled) {
-      check(row && /plursky\+/i.test(row.text),
-        `onboarding (free): the row says what it would take (${row && row.text})`);
-    }
+    check(/[?&]tab=past\b/.test(q) && /[?&]edition=acl-2019\b/.test(q), `onboarding (?tab=past&edition): the edition is kept (address ${JSON.stringify(q)})`);
+    check(!(await page.evaluate((sel) => !!document.querySelector(sel), DLG)), 'onboarding (?tab=past&edition): the wizard is dismissed');
     await ctx.close();
   }
 
   // ── 8. Early access obeys entitlement in the RUNNING app ─────────────────
-  // No registry entry carries previewOnly today, so the fixture makes one —
+  // No registry entry carries previewOnly today, so the fixture makes one,
   // otherwise this whole policy is untested until the day it first ships.
-  {
-    const { ctx, page } = await open(browser, { init: {
-      active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
-    }});
-    const asPreview = (plus) => page.evaluate((isPlus) => {
-      const e = (window.FESTIVALS_REGISTRY || []).find(f => f.config.id === 'acl-2026');
-      if (!e) return null;
-      e.available = false; e.previewOnly = true;
-      window._isPlusSub = () => isPlus;
-      // Entitlement changes announce themselves (see _setPlusSub); the saved
-      // event re-renders for the registry edit when entitlement is unchanged.
-      window.dispatchEvent(new CustomEvent('plursky-plus-change'));
-      window.dispatchEvent(new CustomEvent('plursky-saved-festivals-change'));
-      return e.config.name;
-    }, plus);
-    const name = await asPreview(false);
-    check(!!name, 'early access: the fixture found a registry row to mark preview-only');
-    await sleep(500);
-    const free = await page.evaluate((n) => {
-      const b = [...document.querySelectorAll('button')].find(e => (e.getAttribute('aria-label') || '').startsWith(n + '.'));
-      return b ? { disabled: b.disabled, label: b.getAttribute('aria-label') } : null;
-    }, name);
-    check(free && !free.disabled,
-      `early access (free): the row is tappable so the offer is reachable (${JSON.stringify(free)})`);
-    check(free && /plursky\+/i.test(free.label),
-      `early access (free): the row names the offer (${free && free.label})`);
-    // Tapping it must open the offer and must NOT switch the festival.
-    await page.evaluate((n) => {
-      const b = [...document.querySelectorAll('button')].find(e => (e.getAttribute('aria-label') || '').startsWith(n + '.'));
-      if (b) b.click();
-    }, name);
-    await sleep(700);
-    const after = await text(page);
-    const stillEdc = await page.evaluate(() => localStorage.getItem('active_festival_id'));
-    check(stillEdc === 'edc-lv-2026',
-      `early access (free): tapping it did NOT enter the festival (active=${stillEdc})`);
-    check(/plursky\+/i.test(after),
-      'early access (free): tapping it opens the Plursky+ offer instead of a dead end');
-    await ctx.close();
-  }
-
-  // ── 8b. The enter handler re-checks, it does not trust the paint ─────────
-  // Filtering `primary` is the outer lock. This is the inner one, and it is
-  // the one that matters when eligibility changes between the paint and the
-  // tap — a subscription lapsing, or a festival being gated while the screen
-  // sits open. The fixture reproduces that by flipping the registry WITHOUT
-  // re-rendering, so the button on screen is the stale one the user taps.
-  {
-    const { ctx, page } = await open(browser, { init: {
-      active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
-      plursky_saved_festivals_v1: JSON.stringify({ v: 1, ids: ['acl-2026'] }),
-    }});
-    const primary = await page.evaluate(() => {
-      const b = [...document.querySelectorAll('button')]
-        .find(e => /^(Open|Plan) Austin City Limits/.test((e.textContent || '').trim().replace(/\n[\s\S]*/, '')));
-      return b ? (b.textContent || '').trim().split('\n')[0] : null;
-    });
-    check(!!primary, `enter guard: the saved festival really is the primary action first (saw ${JSON.stringify(primary)})`);
-    // Flip it to gated WITHOUT dispatching the re-render event.
-    await page.evaluate(() => {
-      const e = (window.FESTIVALS_REGISTRY || []).find(f => f.config.id === 'acl-2026');
-      if (e) { e.available = false; e.previewOnly = true; }
-      window._isPlusSub = () => false;
-    });
-    await page.evaluate(() => {
-      const b = [...document.querySelectorAll('button')]
-        .find(e => /^(Open|Plan) Austin City Limits/.test((e.textContent || '').trim().replace(/\n[\s\S]*/, '')));
-      if (b) b.click();
-    });
-    await sleep(800);
-    const active = await page.evaluate(() => localStorage.getItem('active_festival_id'));
-    check(active === 'edc-lv-2026',
-      `enter guard: a stale primary button cannot walk into a now-gated festival (active=${active})`);
-    check(/plursky\+/i.test(await text(page)),
-      'enter guard: it offers the upgrade instead of silently doing nothing');
-    await ctx.close();
-  }
-
-  // ── 8c. A restored/lapsed entitlement repaints the landing ───────────────
-  // RevenueCat answers after the first paint. The landing read _isPlusSub()
-  // once, so a restored subscriber stayed locked out until the next launch.
-  // Uses the REAL _setPlusSub — no stub — so the event it fires is the one
-  // production fires.
+  // Marking such a festival is free; opening it is not. The lock is in
+  // homeOpen, so it also holds when the festival is gated between the paint
+  // and the tap (8b), and a purchase or a lapse repaints Home (8c, through the
+  // real _setPlusSub).
   {
     const { ctx, page } = await open(browser, { init: {
       active_festival_id: 'edc-lv-2026', active_festival_explicit: '1', plursky_plus_active: '0',
+      plursky_saved_festivals_v1: JSON.stringify({ v: 1, ids: ['edc-orlando-2026'] }),
     }});
-    const name = await page.evaluate(() => {
-      const e = (window.FESTIVALS_REGISTRY || []).find(f => f.config.id === 'acl-2026');
-      if (!e) return null;
-      e.available = false; e.previewOnly = true;
-      window.dispatchEvent(new CustomEvent('plursky-saved-festivals-change'));
-      return e.config.name;
-    });
-    await sleep(400);
-    const label = () => page.evaluate((n) => {
-      const b = [...document.querySelectorAll('button')].find(e => (e.getAttribute('aria-label') || '').startsWith(n + '.'));
-      return b ? b.getAttribute('aria-label') : null;
-    }, name);
-    const before = await label();
-    check(before && /plursky\+/i.test(before), `entitlement: free paint offers Plursky+ (${before})`);
-    await page.evaluate(() => window._setPlusSub(true));
-    await sleep(400);
-    const after = await label();
-    check(after && !/plursky\+/i.test(after), `entitlement: a restored purchase unlocks the row without a relaunch (${after})`);
-    await page.evaluate(() => window._setPlusSub(false));
-    await sleep(400);
-    const lapsed = await label();
-    check(lapsed && /plursky\+/i.test(lapsed), `entitlement: a lapse re-locks it (${lapsed})`);
+    const cta = () => page.evaluate(() => { const e = document.querySelector('[data-home-cta]'); return e && e.textContent; });
+    check(await cta() === 'Pick your sets', `early access: before the gate the button is ordinary (${await cta()})`);
+    const gate = repaint => page.evaluate((r) => { const e = window.FESTIVALS_REGISTRY.find(f => f.config.id === 'edc-orlando-2026');
+      e.available = false; e.previewOnly = true; if (r) window.dispatchEvent(new CustomEvent('plursky-plus-change')); }, repaint);
+    await gate(false);   // the painted button is now stale
+    await page.click('[data-home-cta]'); await sleep(700);
+    const active = () => page.evaluate(() => localStorage.getItem('active_festival_id'));
+    check(await active() === 'edc-lv-2026', `enter guard: a stale button cannot walk into a now-gated festival (active=${await active()})`);
+    check(/plursky\+/i.test(await text(page)), 'enter guard: it offers the upgrade instead of doing nothing');
+    await page.evaluate(() => window._pushNav({ tab: 'landing', plusOffer: false })); await sleep(300);
+    await gate(true); await sleep(300);
+    check(/plursky\+/i.test(await cta() || ''), `early access (free): the button names the offer (${await cta()})`);
+    await page.evaluate(() => window._setPlusSub(true)); await sleep(400);
+    check(await cta() === 'Pick your sets', `entitlement: a restored purchase unlocks it without a relaunch (${await cta()})`);
+    await page.evaluate(() => window._setPlusSub(false)); await sleep(400);
+    check(/plursky\+/i.test(await cta() || ''), `entitlement: a lapse re-locks it (${await cta()})`);
+    await page.evaluate(() => window._pushNav({ tab: 'find' })); await sleep(400);
+    const row = await page.evaluate(() => { const b = document.querySelector('[data-landing-row="edc-orlando-2026"] [data-home-open]'); return b && { off: b.disabled, label: b.getAttribute('aria-label') }; });
+    check(row && !row.off && /plursky\+/i.test(row.label), `early access (free): Find says what it takes and stays tappable (${JSON.stringify(row)})`);
     await ctx.close();
   }
 
@@ -694,14 +484,14 @@ try {
       const { ctx, page } = await open(browser, { url: `${BASE}${qs}`, init: {
         active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
       }});
-      check(/browse festivals/i.test(await text(page)), `bad link ${qs}: lands on General Home, not a festival`);
+      check(await onHome(page), `bad link ${qs}: lands on General Home, not a festival`);
       await ctx.close();
     }
     // Control: a VALID tab link still goes straight in.
     const { ctx, page } = await open(browser, { url: `${BASE}?tab=lineup`, init: {
       active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
     }});
-    check(!/browse festivals/i.test(await text(page)), 'bad links control: ?tab=lineup still opens the festival');
+    check(!(await onHome(page)), 'bad links control: ?tab=lineup still opens the festival');
     await ctx.close();
   }
 
@@ -749,9 +539,24 @@ try {
     await ctx.close();
   }
 
+  // ── 6a. The main button is whole on the first screen, above the tabs and an
+  // iPhone's home indicator, on Home and on the first visit.
+  for (const [width, height] of [[320, 568], [375, 667], [393, 852]]) for (const first of [false, true]) {
+    const { ctx, page } = await open(browser, { init: first ? { __onboarding: '1' } : { plursky_saved_festivals_v1: JSON.stringify({ v: 1, ids: ['edc-orlando-2026'] }) }, width });
+    await page.setViewportSize({ width, height });
+    if (height > 800) await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride', { insets: { top: 59, bottom: 34 } });
+    await sleep(400);
+    const r = await page.evaluate(f => { const d = document.querySelector('[role=dialog]'), b = [...document.querySelectorAll(f ? '[data-onb-skip]' : '[data-home-cta]')].pop().getBoundingClientRect();
+      return { bottom: Math.round(b.bottom), h: Math.round(b.height), limit: f ? innerHeight : Math.round(document.querySelector('button.ps-tab').getBoundingClientRect().top), dialog: !!d }; }, first);
+    const limit = first && height > 800 ? height - 34 : r.limit;
+    check(r.h >= 44 && r.bottom <= limit && r.dialog === first, `${width}x${height} ${first ? 'first visit' : 'Home'}: the main button ends at ${r.bottom}px of ${limit}`);
+    await ctx.close();
+  }
+
   // ── 6. 320px: no horizontal pan on either surface ────────────────────────
   for (const [label, url, init] of [
-    ['General Home', BASE, { active_festival_id: 'edc-lv-2026', active_festival_explicit: '1' }],
+    ['Find', `${BASE}?tab=find`, { active_festival_id: 'edc-lv-2026' }],
+    ['Home', BASE, { active_festival_id: 'edc-lv-2026', active_festival_explicit: '1' }],
     ['Memories', `${BASE}?tab=memories`, { active_festival_id: 'edc-lv-2026', active_festival_explicit: '1',
       plursky_last_festival_id: 'edc-lv-2026', 'edc-lv-2026_saved_v1': JSON.stringify(['n4']),
       plursky_moments_v1: seed('edc-lv-2026', 'n4'), plursky_memories_view_v1: 'library' }],

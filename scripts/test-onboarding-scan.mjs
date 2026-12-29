@@ -5,6 +5,8 @@
 // as 1st thing they do", "Yes add photos and videos". A fresh install opens
 // on a screen that offers to look through the photo library for every
 // festival since 2010 (the same finder as Memories' "Scan past festivals").
+// Since 2026-12-29 the first run is welcome, "Where have you been?", "Where are
+// you going next?", and the scan is the first thing the "been" page offers.
 //
 // This drives the REAL app in headless Chrome. Only native plugins are
 // stubbed: PhotoScan lists a fake library and exports canvas JPEGs. ACL 2026
@@ -12,14 +14,13 @@
 // photos, one 3 km away, and one photo from a calendar-only year (picked from
 // the data by scripts/lib/calendar-only-fixture.mjs, as the backfill keeps
 // adding lineups).
-//   found    the first screen is the scan; "Scan" finds 2 festivals and 3
-//            shots; "Add them to Memories" lands in Memories and imports all
+//   found    "Find them in my photos" finds 2 festivals and 3 shots; both are
+//            marked as been, and finishing lands in Memories and imports all
 //            3 on the past-scan card, asking iOS for access exactly once
-//   empty    nothing found: straight to "Where are you raving next?", no
-//            "no photos" dead end
-//   denied   access refused: straight to the festival list
-//   skip     "Skip for now" never asks for access and goes to the list
-//   web      no library: the screen points to the iPhone app, then the story
+//   empty    nothing found: back to the festivals to tap, and it says so
+//   denied   access refused: back to the festivals to tap
+//   skip     tapping through never asks for access
+//   web      no library: the same place points to the iPhone app
 // Mutants on the served build must each turn the run red.
 import { chromium } from "playwright";
 import { spawn } from "node:child_process";
@@ -44,9 +45,10 @@ const server = spawn("python3", ["-m", "http.server", String(PORT), "--bind", "1
 const SRC = {
   app: readFileSync("build/app.js", "utf8"),
   spotify: readFileSync("build/spotify.js", "utf8"),
+  hub: readFileSync("build/home-hub.js", "utf8"),
   photoTag: readFileSync("build/photo-tag.js", "utf8"),
 };
-const FILES = { app: "app", spotify: "spotify", photoTag: "photo-tag" };
+const FILES = { hub: "home-hub", app: "app", spotify: "spotify", photoTag: "photo-tag" };
 const SHOT = process.env.ONB_SCAN_SHOT || "";
 const DLG = '[role=dialog][aria-label="Welcome to Plursky"]';
 const APP_STORE = "https://apps.apple.com/us/app/plursky-live/id6768888507";
@@ -94,13 +96,16 @@ async function scenario(browser, build, { name, native = true, access = "authori
     await page.goto(`http://127.0.0.1:${PORT}${path}`, { waitUntil: "domcontentloaded" });
     await page.waitForFunction(() => window.FESTIVAL_CONFIG?.id === "acl-2026" && Array.isArray(window.ARTISTS) && window.ARTISTS.length > 0, null, { timeout: 30000 });
     await page.locator(DLG).waitFor({ timeout: 20000 });
-    const first = await page.evaluate((sel) => document.querySelector(sel)?.querySelector("[data-onb-scan]")?.getAttribute("data-onb-scan") || null, DLG);
-    t(first === "ask", `${name}: the first screen is not the scan (data-onb-scan=${first})`);
+    t(await page.getAttribute(DLG, "data-onb") === "welcome", `${name}: the first run does not open on the welcome page`);
+    await page.locator("[data-onb-start]").click();
+    await page.locator('[data-onb="been"] [data-home-mark]').first().waitFor({ timeout: 30000 });
+    const order = await page.evaluate(() => { const a = document.querySelector(".hh-scan"), b = document.querySelector(".hh-grid"); return !!a && a.getBoundingClientRect().bottom <= b.getBoundingClientRect().top; });
+    t(order, `${name}: the photo scan is not offered above the festivals`);
     const dlgText = () => page.evaluate((sel) => document.querySelector(sel)?.innerText || "", DLG);
     const shot = async (label) => { if (shots && SHOT) await page.screenshot({ path: `${SHOT}/onb-scan-${label}-393.png` }); };
     await shot(`${name}-ask`);
     const toList = async () => {
-      await page.waitForFunction((sel) => /Where are you raving next\?/.test(document.querySelector(sel)?.innerText || ""), DLG, { timeout: 60000 }).catch(() => {});
+      await page.locator('[data-onb="been"] [data-home-mark]').first().waitFor({ timeout: 60000 }).catch(() => {});
       return dlgText();
     };
 
@@ -108,21 +113,6 @@ async function scenario(browser, build, { name, native = true, access = "authori
       const href = await page.locator("[data-onb-scan-app]").getAttribute("href").catch(() => null);
       t(href === APP_STORE, `${name}: the scan screen does not point to the iPhone app (href ${href})`);
       t((await page.locator("[data-onb-scan-start]").count()) === 0, `${name}: the web offers a scan it cannot run`);
-      await page.locator("[data-onb-scan-skip]").click();
-      await page.waitForTimeout(400);
-      const txt = await dlgText();
-      // The story's first page is the editorial plan page (#250), not the old "1 / 3".
-      t(/01 \/ THE PLAN/.test(txt) && /Your night\./.test(txt), `${name}: "Continue on the web" did not open the story ("${txt.slice(0, 80)}")`);
-      // The cards show the photo alone: photographers are named on
-      // photo-credits.html (test-photo-credits.mjs), never under a card.
-      const faces = await page.evaluate(() => _onbHeadliners(3).map(a => getPermanentArtistImage(a.name)?.author || null));
-      t(faces.some(Boolean), `${name}: no story card uses a ledger portrait, so the no-credit check would prove nothing (${JSON.stringify(faces)})`);
-      for (const [pg, count] of [[2, 1], [3, 3]]) {
-        await page.getByRole("button", { name: "Continue", exact: true }).click();
-        await page.waitForFunction(([sel, k]) => document.querySelector(sel)?.querySelectorAll('img[alt$="set card"]').length >= k, [DLG, count], { timeout: 20000 }).catch(() => {});
-        const got = await page.$$eval(DLG, els => els.map(e => e.textContent).join(" "));
-        t(!faces.slice(0, count).some(a => a && got.includes(a)), `${name}: page ${pg} prints a photographer under a card`);
-      }
       t(errs.length === 0, `${name}: page errors ${errs.slice(0, 2).join(" | ")}`);
       return;
     }
@@ -157,9 +147,10 @@ async function scenario(browser, build, { name, native = true, access = "authori
     }
 
     if (name === "skip") {
-      await page.locator("[data-onb-scan-skip]").click();
-      const txt = await toList();
-      t(/Where are you raving next\?/.test(txt), `${name}: skip did not reach the festival list ("${txt.slice(0, 80)}")`);
+      await page.locator("[data-onb-next]").click();
+      await page.locator("[data-onb-done]").click();
+      await page.locator("[data-home-hub]").waitFor({ timeout: 20000 }).catch(() => {});
+      t(await page.locator("[data-home-hub]").count() === 1 && await page.locator(DLG).count() === 0, `${name}: tapping through did not reach Home`);
       t(await page.evaluate(() => window.__access) === 0, `${name}: skipping still asked for photo access`);
       t(errs.length === 0, `${name}: page errors ${errs.slice(0, 2).join(" | ")}`);
       return;
@@ -178,10 +169,16 @@ async function scenario(browser, build, { name, native = true, access = "authori
       t(w <= 393, `${name}: found screen scrolls sideways (${w})`);
       await shot(name);
       await page.locator("[data-onb-scan-add]").click();
+      await page.locator('[data-onb="been"]').waitFor({ timeout: 20000 });
+      const been = await page.evaluate(() => JSON.parse(localStorage.getItem("plursky_been_festivals_v1") || "{}").years || {});
+      const wantBeen = ["lollapalooza-2025", CAL.id].every(id => (been[id.slice(0, -5)] || []).includes(+id.slice(-4)));
+      t(wantBeen && Object.keys(been).length === 2, `${name}: the found years are not marked as been (${JSON.stringify(been)})`);
+      await page.locator("[data-onb-next]").click();
+      await page.locator("[data-onb-done]").click();
       await page.waitForFunction(() => /Imported \d+ from past|No new photos from past|Couldn.t finish/.test(document.querySelector("[data-scan-past-card]")?.textContent || ""), null, { timeout: 120000 }).catch(() => {});
       const card = (await page.locator("[data-scan-past-card]").textContent().catch(() => "")) || "";
       t(/Imported 3 from past festivals/.test(card), `${name}: Memories card says "${card.slice(0, 160)}"`);
-      t(await page.locator(DLG).count() === 0, `${name}: the welcome dialog is still up after "Add them to Memories"`);
+      t(await page.locator(DLG).count() === 0, `${name}: the welcome dialog is still up after finishing`);
       t(await page.evaluate(() => window.__access) === 1, `${name}: photo access asked ${await page.evaluate(() => window.__access)} times (want 1)`);
       t(await page.evaluate(() => localStorage.getItem("onboarded")) === "v1", `${name}: first run not recorded as done`);
       const moments = await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem("plursky_moments_v1") || "{}")).flat());
@@ -198,8 +195,8 @@ async function scenario(browser, build, { name, native = true, access = "authori
       t(line.photos === 2 && line.videos === 1 && line.first === "b-2022", `summary: ${JSON.stringify(line)} (want 2 photos, 1 video, newest first)`);
     } else {
       const txt = await toList();
-      t(/Where are you raving next\?/.test(txt), `${name}: did not go straight to the festival list ("${txt.replace(/\s+/g, " ").slice(0, 120)}")`);
-      t(!/No new photos|No photos|nothing found/i.test(txt), `${name}: a "no photos" dead end is shown`);
+      t(/Where have you been\?/.test(txt), `${name}: did not go straight to the festival list ("${txt.replace(/\s+/g, " ").slice(0, 120)}")`);
+      if (name === "empty") t(/No festival photos found/.test(await page.evaluate(() => document.body.innerText)), `${name}: nothing says the scan came back empty`);
       t(await page.evaluate(() => window.__access) === 1, `${name}: photo access asked ${await page.evaluate(() => window.__access)} times (want 1)`);
       await shot(name);
     }
@@ -243,8 +240,8 @@ try {
   // Each mutant runs only the scenario that should catch it, so the gate stays
   // inside its time budget.
   const MUTANTS = [
-    ["story first, scan not first", mut("app", 'React.useState("scan")', "React.useState(0)"), ["skip"]],
-    ["nothing found leaves the user on the scan screen", mut("app", /if \(!sum\.total\) \{\s*onNext\(\);\s*return;\s*\}/, "if (!sum.total) { return; }"), ["empty"]],
+    ["the scan is never offered", mut("hub", /isBeen && !found\.current && \(native/, "false && (native"), ["skip"]],
+    ["nothing found leaves the user on the scan screen", mut("app", /(if \(!sum\.total\) \{[^}]*?)onNext\(\);\s*return;\s*\}/, "$1return; }"), ["empty"]],
     ["Memories ignores what the first run found", mut("spotify", "var handed = _pastScanHandoffTake();", "var handed = null;"), ["found"]],
     ["Memories does not import on arrival", mut("spotify", /onHandoff\(\);\s*window\.addEventListener/, "window.addEventListener"), ["found"]],
     ["an open Memories screen is not told", mut("photoTag", 'if (result) window.dispatchEvent(new Event("plursky:past-scan-handoff"));', ""), ["found-on-memories"]],

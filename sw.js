@@ -95,8 +95,6 @@ const LOCAL = [
   `./data/festival-gallery.js?v=${APP_VER}`,
   // Each festival's own safety page (Me tab, Safety & care).
   `./data/festival-safety.js?v=${APP_VER}`,
-  // General Home's dotted world (scripts/gen-world-dots.mjs).
-  `./data/world-dots.js?v=${APP_VER}`,
   // Public plan-share payload contract (#74): the in-app link builds through it.
   `./data/plan-share-contract.js?v=${APP_VER}`,
   // Ground plates (mapImage targets). Not every festival module has one: ARC,
@@ -391,6 +389,7 @@ const LOCAL = [
   `./build/historical.js?v=${APP_VER}`,
   `./build/artists.js?v=${APP_VER}`,
   `./build/landing.js?v=${APP_VER}`,
+  `./build/home-hub.js?v=${APP_VER}`,
   `./build/poster.js?v=${APP_VER}`,
   `./build/spotify.js?v=${APP_VER}`,
   `./build/app.js?v=${APP_VER}`,

@@ -27,7 +27,7 @@ and this file wins over older notes.
 | Gestures | Anything a swipe does, a visible button does too | [Same](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
 | Text size | Follows the iPhone setting to 135%. Text wraps, it is not cut off | [Support Dynamic Type, keep truncation low](https://developer.apple.com/design/human-interface-guidelines/typography) |
 | Motion | Stops with Reduce Motion | [Same](https://developer.apple.com/design/human-interface-guidelines/accessibility) |
-| Tab bar | The four tabs and their labels stay put. An empty tab says why | [Same](https://developer.apple.com/design/human-interface-guidelines/tab-bars) |
+| Tab bar | The same four tabs on every screen, Home included, and their labels stay put. An empty tab says why | [Same](https://developer.apple.com/design/human-interface-guidelines/tab-bars) |
 
 Text boxes are 16px or larger, or an iPhone browser zooms in on them.
 
@@ -57,7 +57,7 @@ Use the token, never the hex. Every token has a Dark and a Light value.
 - Lines are `--line`, stronger ones `--line-2`.
 - Words on a photo use `--media-ink` and `--media-ink-2` over a dark fade, in both modes.
 - Stage colors come from `stageLaneHue`. A festival's own accent is a thin rule, not a fill.
-- Today and the past-festival pages print in ink on paper (the `.np` block): the
+- A festival's own page and the past-festival pages print in ink on paper (the `.np` block): the
   same tokens, with square corners and no accent fill.
 - Old names (`--ember`, `--dune`, `--flare`, `--horizon`) still work. Don't use them in new code.
 
@@ -110,7 +110,18 @@ has the Geist faces and swaps them out. Roman numerals (`.roman`) and the shared
 A button that can't do its job says why. Photos carry words only when their
 licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
 
-**The block print** opens Home and every festival's Today (`.pk` in `index.html`,
+**Home and Find** (`home-hub.jsx`, styles `.hh-*`) are the way in to everything.
+
+- Home is about one screen: the row of your festivals, one of them open on a real
+  photo with one filled button, four shortcuts, then Coming up. Anything longer
+  gets its own screen. Find holds the whole list.
+- Two marks, made only by the person. **Going** is teal, **Been** is gold, each
+  with a check and a word, never color alone. Use `HomeTile` wherever a festival
+  can be marked, and `readSavedFestivals` / `readBeenFestivals` to read them.
+- Looking at a festival on Home does not open it. `homeOpen` is the one door in.
+- While a festival you are going to is on, its own page is Home.
+
+**The block print** opens every festival's own page (`.pk` in `index.html`,
 `festivalPrint`, `printHour` and `PrintScene` in `chrome.jsx`): one flat sky, a
 picture with its sky cut out, an ink band under it.
 

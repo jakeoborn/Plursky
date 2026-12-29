@@ -39,7 +39,8 @@ const SCREENS = [
   { name: 'me', q: '?tab=me', grows: '.duo-body-s, h1' },
   { name: 'artist', q: '?artist=k1', grows: '.cr-row, .duo-headline, .duo-body-s' },
   { name: 'past', q: '?tab=past', grows: '.np-body, .np-mono' },
-  { name: 'landing', q: '?landing=1', grows: '.pk-home .pk-when', landing: true },
+  { name: 'landing', q: '?landing=1', grows: '.hh-tiles b', landing: true },
+  { name: 'find', q: '?tab=find', grows: '.hh-tile b', landing: true },
   { name: 'today, tickets on sale', q: '?tab=home&f=edc-lv-2027', grows: '.np-mono, .np-mono-m, .np-body', fest: 'edc-lv-2027', now: '2026-12-27T18:00:00Z' },
 ];
 

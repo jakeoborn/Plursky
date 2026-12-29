@@ -99,19 +99,15 @@ function TabBar({
   active,
   onChange,
   current,
-  railOnly
+  railOnly,
+  postFest,
+  festival
 }) {
   var wide = usePlurskyWide();
-  var isPostFestival = (() => {
-    try {
-      return Date.now() > (window.FESTIVAL_CONFIG?.endMs || Infinity);
-    } catch {
-      return false;
-    }
-  })();
+  var isPostFestival = !!postFest;
   var tabs = isPostFestival ? [{
     id: "home",
-    label: "Today",
+    label: "Home",
     icon: HomeIcon
   }, {
     id: "lineup",
@@ -127,7 +123,7 @@ function TabBar({
     icon: MeIcon
   }] : [{
     id: "home",
-    label: "Today",
+    label: "Home",
     icon: HomeIcon
   }, {
     id: "lineup",
@@ -185,18 +181,18 @@ function TabBar({
     className: "ps-rail-only ps-rail-head"
   }, React.createElement("div", {
     className: "ps-rail-brand"
-  }, "Plursky"), React.createElement("div", {
+  }, React.createElement(PlurskyLogo, {
+    height: 26
+  })), React.createElement("div", {
     className: "ps-rail-fest"
-  }, window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName) || ""), React.createElement("button", {
+  }, festival || window.FESTIVAL_CONFIG && (window.FESTIVAL_CONFIG.name || window.FESTIVAL_CONFIG.shortName) || ""), React.createElement("button", {
     type: "button",
     className: "ps-rail-all",
     onClick: () => {
       haptic.light();
-      onChange("landing");
+      onChange("find");
     }
-  }, React.createElement("span", {
-    "aria-hidden": "true"
-  }, "←"), " All festivals")), tabs.map(t => {
+  }, "Find a festival")), tabs.map(t => {
     var Icon = t.icon;
     var on = active === t.id;
     return React.createElement("button", {
@@ -339,7 +335,7 @@ var _tabIcon = d => function TabIcon({
     d: d
   }));
 };
-var HomeIcon = _tabIcon("M12 20 3.5 9 M12 20 8.5 5 M12 20 15.5 5 M12 20 20.5 9 M9 20h6");
+var HomeIcon = _tabIcon("M4 11 12 4l8 7v8.5a.5.5 0 0 1-.5.5H15v-6H9v6H4.5a.5.5 0 0 1-.5-.5z");
 var LineupIcon = _tabIcon("M4 6h16 M4 12h11 M4 18h14");
 var MapIcon = _tabIcon("M9 4 3 6.2v13.8l6-2.2 6 2.2 6-2.2V4l-6 2.2L9 4z M9 4v13.8 M15 6.2V20");
 var MeIcon = _tabIcon("M12 12.5a4.25 4.25 0 1 0 0-8.5 4.25 4.25 0 0 0 0 8.5z M4.5 20.5c1.4-3.7 4.3-5.6 7.5-5.6s6.1 1.9 7.5 5.6");
