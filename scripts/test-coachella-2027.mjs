@@ -10,7 +10,7 @@
 //     "Coachella" placeholders never enter the data
 //   - two weekends in America/Los_Angeles: Apr 9-11 and Apr 16-18 are event
 //     days, Apr 12-15 never are, and nothing in the gap is "live"
-//   - every act plays both weekends with ONE id (no double count)
+//   - every act plays both weekends with ONE id (no double count), except Anni Noya: W1
 //   - open lineup-only: available + scheduleTBA (no set times), never the default festival
 // Then each MUTATION below breaks one protected behaviour and the same checks
 // must catch it; a gate that stays green under its mutation fails the run.
@@ -63,6 +63,8 @@ function check(modSrc, dataSrc) {
   const by = d => acts.filter(a => a.day === d).length;
   const split = `${by(1)}/${by(2)}/${by(3)}/${acts.filter(a => a.day == null).length}`;
   if (split !== "54/52/48/1") bad.push(`day split ${split}, want 54/52/48/1`);
+  const one = acts.filter(a => a.weekend).map(a => `${a.id}:${a.weekend}`).join();
+  if (one !== "coa27-anni-noya:W1") bad.push(`one-weekend acts "${one}", want only Anni Noya on W1`);
   if (acts.some(a => /^noya$/i.test(a.name))) bad.push("NOYA (feed-only, object id -1) was imported");
   const jn = acts.find(a => a.name === "Jakob Nowell and THE CASTLE");
   if (!jn || jn.day != null) bad.push("Jakob Nowell and THE CASTLE must be one act with day: null (sources disagree)");
@@ -72,7 +74,7 @@ function check(modSrc, dataSrc) {
   for (const a of acts) {
     if (a.start || a.end) { bad.push(`${a.id} carries a time ${a.start}-${a.end}`); break; }
     if (a.stage != null) { bad.push(`${a.id} carries a stage ${a.stage}`); break; }
-    if (a.weekend != null) { bad.push(`${a.id} is tagged weekend ${a.weekend}; every act plays both`); break; }
+    if (a.id !== "coa27-anni-noya" && a.weekend != null) { bad.push(`${a.id} is tagged weekend ${a.weekend}; only Anni Noya plays one`); break; }
   }
   if (ds.stages.length) bad.push(`${ds.stages.length} stages; none are published`);
   if (c.sunTimes) bad.push("sunTimes present; none are published");
@@ -106,7 +108,7 @@ function check(modSrc, dataSrc) {
   if (ws.W1 !== localMidnight(3, 9) || ws.W2 !== localMidnight(3, 16))
     bad.push("weekendStartMs is not Apr 9 / Apr 16 local midnight");
   const w1 = acts.filter(a => o.plays(a, "W1")).length, w2 = acts.filter(a => o.plays(a, "W2")).length;
-  if (w1 !== 155 || w2 !== 155) bad.push(`W1 ${w1} / W2 ${w2} acts, want 155 each`);
+  if (w1 !== 155 || w2 !== 154) bad.push(`W1 ${w1} / W2 ${w2} acts, want 155 / 154`);
 
   // Saved identity survives a source reorder and one act leaving: a saved id
   // names the same billing in the reordered module, and the removed act's id

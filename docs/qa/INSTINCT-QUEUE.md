@@ -159,7 +159,7 @@ from `_DATA_SETS`. Ordered by start date; entries without one sort last.
 | VELD Music Festival 2027 | `veld-2027` | Jul 30 – Aug 1, 2027 | 52 | 0 | 52 | 0 | live |
 | Untold 2027 | `untold-2027` | Aug 5–8, 2027 | 18 | 0 | 0 | 3 | live |
 | Sziget 2027 | `sziget-2027` | Aug 10–14, 2027 | 42 | 0 | 42 | 0 | live |
-| Creamfields 2027 | `creamfields-2027` | Aug 26–29, 2027 | 68 | 0 | 68 | 0 | live |
+| Creamfields 2027 | `creamfields-2027` | Aug 26–29, 2027 | 84 | 0 | 84 | 0 | live |
 <!-- festival-status:end -->
 
 ### Ordering (Jake, 2026-09-12)
