@@ -2766,6 +2766,9 @@ function _weekendShiftMs(cfg, nowMs, savedIds) {
 // means not chosen yet, and the lineup ASKS. A festival whose acts are tagged
 // per weekend (ACL) is not a choice festival: nothing writes the key for it,
 // so the clock-then-majority resolver above is unchanged there.
+// A few one-weekend acts on a bill that otherwise repeats (Coachella 2027's
+// Anni Noya, weekend one only) leave it a choice festival: fewer than one act
+// in ten. The other weekend's list just does not show them.
 // One saved id = one billing on whichever weekend is chosen: switching the
 // weekend never adds, drops or duplicates a save.
 function weekendIsUsersChoice(cfg, artists) {
@@ -2773,7 +2776,8 @@ function weekendIsUsersChoice(cfg, artists) {
   const w = c && c.weekendStartMs;
   if (c.untimedShortlist === false || !w || typeof w.W1 !== "number" || typeof w.W2 !== "number") return false;
   const arts = artists || ((typeof _DATA_SETS !== "undefined" && _DATA_SETS[c.id]) || {}).artists || [];
-  return arts.length > 0 && arts.every(a => !a.weekend || a.weekend === "both");
+  const oneOnly = arts.filter(a => a.weekend && a.weekend !== "both").length;
+  return arts.length > 0 && oneOnly * 10 < arts.length;
 }
 function chosenWeekend(cfg) {
   const c = cfg || (typeof window !== "undefined" && window.FESTIVAL_CONFIG) || FESTIVAL_CONFIG;

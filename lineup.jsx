@@ -731,8 +731,8 @@ function LineupScreen({ state, setState }) {
   const [genreFilter, setGenreFilter] = React.useState("all");
   // Sort: time (chronological), tier (headliners first), stage (grouped by stage order)
   const [sortBy, setSortBy] = React.useState("time");
-  // A choice festival (every act plays both weekends, Coachella 2027) has
-  // weekends too, but nothing in the lineup tags them: the user picks one.
+  // A choice festival (nearly every act plays both weekends, Coachella 2027) has
+  // weekends too, but the lineup cannot say which: the user picks one.
   const _wkChoice = weekendIsUsersChoice();
   const hasWeekends = _wkChoice || ARTISTS.some(a => a.weekend && a.weekend !== "both");
   // Two-weekend festivals: pick a weekend (no "Both" — it stacked W1/W2 acts in
@@ -1575,7 +1575,7 @@ function LineupScreen({ state, setState }) {
       </div>
 
       {/* Weekend toggle, only for multi-weekend festivals like ACL. On a
-          choice festival (every act plays both weekends) it carries each
+          choice festival (nearly every act plays both) it carries each
           weekend's dates and, until one is picked, asks. */}
       {hasWeekends && _wkChoice && weekendFilter === "all" && (
         <div data-weekend-ask className="duo-body-s duo-ink2" style={{ margin: "0 20px 6px", fontWeight: 500 }}>Which weekend are you going?</div>
@@ -1713,8 +1713,7 @@ function LineupScreen({ state, setState }) {
           // (e.g. Skrillex W1 vs Kings of Leon W2 on amex) would stack and
           // collide. "Both" sets always show.
           const dayArt  = lineupFor(weekendFilter)
-            .filter(a => a.day === day)
-            .filter(a => weekendFilter === "all" || a.weekend === weekendFilter || a.weekend === "both");
+            .filter(a => a.day === day);
           return (
             <div
               ref={el => { gridSectionRefs.current[day] = el; }}

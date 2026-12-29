@@ -306,6 +306,7 @@
   {"id": "commons-flags-unread-by-name", "commit": "this change", "what": "adding a photo by name took it as clean when Commons' deletion and permission flags could not be read", "guards": ["test:test-commons-photos"]},
   {"id": "live-bar-dark-on-dark", "commit": "this change", "what": "the live bar's act name was dark on dark in Light mode", "guards": ["test:test-appearance"]},
   {"id": "live-bar-over-tabs", "commit": "this change", "what": "on iPhones the live bar covered the top of the tab bar", "guards": ["test:test-appearance"]},
-  {"id": "landing-button-cut", "commit": "this change", "what": "on iPhones the first screen's button ran off the bottom edge", "guards": ["test:test-block-prints"]}
+  {"id": "landing-button-cut", "commit": "this change", "what": "on iPhones the first screen's button ran off the bottom edge", "guards": ["test:test-block-prints"]},
+  {"id": "one-weekend-act-ends-choice", "commit": "this change", "what": "one act playing a single weekend stopped Coachella asking which weekend you are going to", "guards": ["test:test-coachella-shortlist"]}
  ]
 }
