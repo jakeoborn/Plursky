@@ -176,7 +176,8 @@ try {
     // A heading set as stacked poster words (Today's print) reads back with
     // line breaks and in caps; it is still the festival's name.
     const norm = (t) => t.replace(/\s+/g, ' ').trim().toLowerCase();
-    const h1 = [...document.querySelectorAll('h1')].filter(h => h.getClientRects().length).map(h => norm(h.innerText));
+    const h1 = [...document.querySelectorAll('h1')].filter(h => h.getClientRects().length)
+      .map(h => norm(h.innerText || h.querySelector('[aria-label]')?.getAttribute('aria-label') || '')); // the landing heading is the logo
     const tab = (document.querySelector('[aria-current=page]')?.innerText || '').trim();
     const artist = is.artist ? (window.ARTISTS || []).find(a => a.id === is.artist)?.name : null;
     const photo = [...document.querySelectorAll('body *')].some(e => /url\("?blob:/.test(getComputedStyle(e).backgroundImage));
