@@ -1,25 +1,43 @@
 {
   "id": "escape-halloween-2014",
-  "method": "unofficial_lineup",
+  "method": "unofficial_schedule",
   "format": "rows",
   "source": {
-    "kind": "press",
-    "site": "pressenterprise.com",
-    "url": "https://www.pressenterprise.com/2014/09/02/san-bernardino-insomniac-announces-lineup-for-escape-all-hallows-eve/",
-    "title": "SAN BERNARDINO: Insomniac announces lineup for Escape All Hallows’ Eve",
-    "publisher": "Press Enterprise",
-    "published": "2014-09-02",
-    "fetchedAt": "2026-12-03",
-    "fetchedVia": "exa",
+    "kind": "schedule_graphic",
+    "site": "orangecountyedm.com",
+    "url": "https://orangecountyedm.com/2014/10/28/escape-all-hallows-eve-2014-set-times/",
+    "title": "Escape: All Hallows' Eve 2014 Set Times",
+    "publisher": "Orange County EDM",
+    "published": "2014-10-29",
+    "fetchedAt": "2026-12-29",
+    "fetchedVia": "browser",
     "scope": "full",
-    "sha256": "2cebc6decb10b05b39117d37567dd025eea6344e893e6c2fc6020b31ac4f5d87",
-    "bytes": 2737
+    "sha256": "b81dc80974933e57ae01a7652cd95c38e1565ea8811134939799df31bc63ae63",
+    "bytes": 4038,
+    "image": {
+      "url": "https://orangecountyedm-com.b-cdn.net/wp-content/uploads/2014/10/2014_escape_set_times_r05_8.5x11.jpg",
+      "width": 2550,
+      "height": 3300
+    },
+    "reads": [
+      {
+        "at": "2026-12-29T21:29:33Z",
+        "zoom": 2
+      },
+      {
+        "at": "2026-12-29T21:38:06Z",
+        "zoom": 2
+      }
+    ],
+    "read2Sha256": "276ba0a0cba5183f09cf7a676f079a8bbfc65e8bff311e3a626f304e70b7de8b",
+    "heldOut": "Two opening slots with no act named yet are not listed."
   },
   "printed": {
     "days": {
-      "1": "Lineup for Friday, Oct. 31",
-      "2": "Lineup for Saturday, Nov. 1"
-    }
+      "1": "Friday",
+      "2": "Saturday"
+    },
+    "heldOutRows": []
   },
   "datesFrom": {
     "census": "data/historical/census/coverage-2010-2026.tsv",
@@ -30,14 +48,60 @@
     "evidence": "https://www.vice.com/en/article/we-survived-the-2014-los-angeles-halloween-weekender/",
     "published": "2014-11-03"
   },
-  "note": "The Friday and Saturday lineups as printed on 2 September 2014, without stages; later changes are not shown. The Bassrush Experience showcase, which names no act, is left out; Richie Hawtin presents ENTER. is listed on both days as printed.",
-  "spellings": {
-    "Richie Hawtin Presents ENTER.": "Richie Hawtin presents ENTER."
+  "billedWithoutTime": {
+    "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time.",
+    "lineup": {
+      "source": {
+        "kind": "press",
+        "site": "pressenterprise.com",
+        "url": "https://www.pressenterprise.com/2014/09/02/san-bernardino-insomniac-announces-lineup-for-escape-all-hallows-eve/",
+        "title": "SAN BERNARDINO: Insomniac announces lineup for Escape All Hallows’ Eve",
+        "publisher": "Press Enterprise",
+        "published": "2014-09-02",
+        "fetchedAt": "2026-12-03",
+        "fetchedVia": "exa",
+        "scope": "full",
+        "sha256": "2cebc6decb10b05b39117d37567dd025eea6344e893e6c2fc6020b31ac4f5d87",
+        "bytes": 2737
+      },
+      "dates": "2014-10-31..2014-11-01",
+      "sheetSha256": "771f8df9a0a673ecb080ac3a69479dcfbc92ac9ba19cec38ec31c87ef8e844bb"
+    },
+    "acts": [
+      {
+        "billing": "Fury + MC DINO",
+        "day": 1
+      },
+      {
+        "billing": "Orjan Nilsen",
+        "day": 1
+      },
+      {
+        "billing": "Sigma",
+        "day": 1
+      },
+      {
+        "billing": "Avicii",
+        "day": 2
+      },
+      {
+        "billing": "Dj Tennis",
+        "day": 2
+      }
+    ]
   },
   "verified": {
-    "billings": 68,
-    "inSourceText": true
+    "billings": 87,
+    "inSourceText": true,
+    "sets": 89
   },
-  "stageOrder": [],
+  "stageOrder": [
+    "Slaughterhouse",
+    "The Chopping Block",
+    "Ghouls' Graveyard",
+    "Cannibals' Tea Party",
+    "The Bayou Voodoo Mansion",
+    "No set time found"
+  ],
   "dropped": []
 }

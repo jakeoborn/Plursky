@@ -247,8 +247,7 @@
     "year": 2019,
     "timezone": "America/Los_Angeles",
     "rolloverHour": 6,
-    "method": "unofficial_lineup",
-    "undated": true,
+    "method": "unofficial_schedule",
     "dates": [
       [
         "2019-08-30",
@@ -262,7 +261,22 @@
         "2019-09-01",
         "Sunday"
       ]
-    ]
+    ],
+    "billedWithoutTime": {
+      "why": "The timetable leaves out some acts the lineup billed; they are kept from the lineup with no set time."
+    },
+    "publicationExclusions": {
+      "category": "did-not-play",
+      "why": "Alina Baraz dropped out before the festival.",
+      "sets": [
+        {
+          "day": 1,
+          "stage": "No set time found",
+          "start": "",
+          "billing": "Alina Baraz"
+        }
+      ]
+    }
   },
   "bumbershoot-2023": {
     "festivalId": "bumbershoot",

@@ -833,6 +833,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "bumbershoot-2019:d1:main-stage:1655:sob-x-rbe",
+  "printed": "SOB x RBE",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"x\" is not sourced (it can be one name: never split on \"x\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "coachella-2011:d2:outdoor:1355:thao-with-the-get-down-stay-down",
   "printed": "Thao with the Get Down Stay Down",
   "reason": "feat / with billing",
@@ -1398,6 +1405,20 @@
   "reason": "feat / with billing",
   "pending": true,
   "why": "Label showcase billing: one slot under the label's name, kept as printed."
+ },
+ {
+  "id": "defqon1-2013:d1:blue:2000:we-r-brennan-heart-code-black-and-toneshifterz",
+  "printed": "We R (Brennan Heart, Code Black & Toneshifterz)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "The name of a joint act with its members in brackets: kept as the festival printed it."
+ },
+ {
+  "id": "defqon1-2013:d2:green:1700:mark-with-a-k",
+  "printed": "Mark With A K",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
   "id": "defqon1-2014:d2:after:0300:endymion-ft-murda",
@@ -2758,6 +2779,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "escape-halloween-2014:d1:no-set-time-found:billed:fury-mc-dino",
+  "printed": "Fury + MC DINO",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Joint billing: kept as printed."
+ },
+ {
   "id": "escape-halloween-2021:d2:psycho-circus:1830:machinedrum-holly",
   "printed": "Machinedrum + Holly",
   "reason": "\"+\" billing",
@@ -2819,6 +2847,55 @@
   "reason": "parenthetical is not a known set tag",
   "pending": true,
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "groove-cruise-2018:d2:orpheum-theater:0300:bonnie-x-clyde",
+  "printed": "Bonnie X Clyde",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "groove-cruise-2018:d2:cococay-water-sports-beach:1330:cosmic-gate-w-emma-hewitt",
+  "printed": "Cosmic Gate w/ Emma Hewitt",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Joint billing: kept as printed."
+ },
+ {
+  "id": "groove-cruise-2018:d3:fort-charlotte-stage-2:1415:bonnie-x-clyde",
+  "printed": "Bonnie X Clyde",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "groove-cruise-2019:d1:rooftop-terrace:0400:mk-marc-kinchen",
+  "printed": "MK (Marc Kinchen)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "groove-cruise-2019:d2:main-pool:1800:mk-marc-kinchen",
+  "printed": "MK (Marc Kinchen)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
+ },
+ {
+  "id": "groove-cruise-2019:d2:rooftop-terrace:2030:dose-x-ronnie-lopez",
+  "printed": "Dose x Ronnie Lopez",
+  "reason": "\"x\" billing whose sides are not both known acts",
+  "pending": true,
+  "why": "Joint billing: neither side is a known act yet, so it is kept as printed."
+ },
+ {
+  "id": "groove-cruise-2019:d4:rooftop-terrace:1630:scotty-boy-w-bam-bam-buddha",
+  "printed": "Scotty Boy w/ Bam Bam Buddha",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Joint billing: kept as printed."
  },
  {
   "id": "groove-cruise-2023:d1:deck-10-main-pool:2100:adam-scott-eurodance-classics",
@@ -3689,6 +3766,13 @@
   "why": "Left as printed: the parenthetical is not sourced as a name the act uses elsewhere (the Bunny (Rabbit in the Moon) rule), so the billing is neither merged with the bare name nor credited to anything the parenthetical names."
  },
  {
+  "id": "lollapalooza-argentina-2016:d2:main-stage-1:2200:florence-the-machine",
+  "printed": "Florence + The Machine",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
+ },
+ {
   "id": "lollapalooza-argentina-2025:d1:escenario-perry-s:1630:spreen-x-matute",
   "printed": "Spreen x matute",
   "reason": "\"x\" billing whose sides are not both known acts",
@@ -3967,6 +4051,34 @@
   "reason": "parenthetical names people",
   "pending": true,
   "why": "Left as printed, one act: the parenthetical names who is in it, but no first-party page rules how the billing splits, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
+ },
+ {
+  "id": "medusa-2019:d1:symphony:2200:noemy-feat-abel-the-kid",
+  "printed": "Noemy Feat Abel the Kid",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Joint billing of separate acts, kept as printed until a first-party page confirms each one."
+ },
+ {
+  "id": "medusa-2019:d1:symphony:0110:javi-boss-versus",
+  "printed": "Javi Boss + Versus",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Joint billing of separate acts, kept as printed until a first-party page confirms each one."
+ },
+ {
+  "id": "medusa-2019:d2:symphony:0210:miguel-serna-lasgo",
+  "printed": "Miguel Serna + Lasgo",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Joint billing of separate acts, kept as printed until a first-party page confirms each one."
+ },
+ {
+  "id": "medusa-2019:d2:symphony:0630:head-hornys-miguel-serna-ismael-lora",
+  "printed": "Head Hornys + Miguel Serna + Ismael Lora",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Joint billing of separate acts, kept as printed until a first-party page confirms each one."
  },
  {
   "id": "movement-2010:d1:red-bull-stage:1500:sinistarr-w-mc-teddy-and-bombscare",
@@ -4263,6 +4375,13 @@
   "why": "Left as printed, one act: who is behind the \"+\" or \"x\" is not sourced (it can be one name: never split on \"+\"). Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "nocturnal-wonderland-2015:d1:queen-s-grounds:2300:andy-c-armanni-reign",
+  "printed": "Andy C + Armanni Reign",
+  "reason": "\"+\" billing",
+  "pending": true,
+  "why": "Joint billing of separate acts, kept as printed until a first-party page confirms each one."
+ },
+ {
   "id": "nocturnal-wonderland-2016:d1:upside-down-house:1715:chips-x-ahoy-hype-turner",
   "printed": "Chips X Ahoy, Hype Turner",
   "reason": "\"x\" billing whose sides are not both known acts",
@@ -4289,6 +4408,34 @@
   "reason": "parenthetical is not a known set tag",
   "pending": true,
   "why": "Left as printed: whether this is a Rabbit in the Moon member's set or a separate act is not sourced, so it is neither merged nor credited to Rabbit in the Moon."
+ },
+ {
+  "id": "nocturnal-wonderland-2023:d1:no-set-time-found:billed:bunny-from-rabbit-in-the-moon",
+  "printed": "Bunny (from Rabbit in the Moon)",
+  "reason": "parenthetical is not a known set tag",
+  "pending": true,
+  "why": "The parenthesis names people or an alias, not a set type; kept as printed until a first-party page confirms who it is."
+ },
+ {
+  "id": "nocturnal-wonderland-2023:d1:no-set-time-found:billed:fractured-la-oscure-fester-and-eva",
+  "printed": "Fractured LA (Oscure, Fester & Eva)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "The parenthesis names people or an alias, not a set type; kept as printed until a first-party page confirms who it is."
+ },
+ {
+  "id": "nocturnal-wonderland-2023:d1:no-set-time-found:billed:js2-j-splat-b2b-daemia",
+  "printed": "JS2 (J. Splat B2B Daemia)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "The parenthesis names people or an alias, not a set type; kept as printed until a first-party page confirms who it is."
+ },
+ {
+  "id": "nocturnal-wonderland-2023:d2:no-set-time-found:billed:ruff-hauser-and-brandon-elliot-drum-and-bass",
+  "printed": "Ruff Hauser & Brandon Elliot (Drum & Bass)",
+  "reason": "parenthetical names people",
+  "pending": true,
+  "why": "The parenthesis names people or an alias, not a set type; kept as printed until a first-party page confirms who it is."
  },
  {
   "id": "outside-lands-2018:d2:lands-end:2025:florence-the-machine",
@@ -6314,6 +6461,13 @@
   "why": "Left as printed, one act: who is behind the \"feat.\" or \"with\" is not sourced, so it is neither split nor credited to them. Renders as its own billing until a first-party page rules it."
  },
  {
+  "id": "time-warp-2015:d1:floor-6:0030:aka-aka-feat-thalstroem",
+  "printed": "AKA AKA feat. Thalstroem",
+  "reason": "feat / with billing",
+  "pending": true,
+  "why": "Joint billing: kept as printed."
+ },
+ {
   "id": "time-warp-2024:d2:floor-5:0730:seth-troxler-b2b-golfos-dennis-cruz-b2b-pawsa",
   "printed": "SETH TROXLER B2B GOLFOS (DENNIS CRUZ B2B PAWSA)",
   "reason": "parenthetical names people",
@@ -7840,6 +7994,13 @@
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
  },
  {
+  "id": "key:h-e-r",
+  "printed": "H.E.R.",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:ceu",
   "printed": "Ceu",
   "reason": "very short name billed at more than one festival brand",
@@ -7926,13 +8087,6 @@
  {
   "id": "key:sir",
   "printed": "SiR",
-  "reason": "very short name billed at more than one festival brand",
-  "pending": true,
-  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
- },
- {
-  "id": "key:h-e-r",
-  "printed": "H.E.R.",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -8148,6 +8302,13 @@
   "why": "Short name billed at more than one festival brand (EDC Las Vegas 2022, Ultra Miami 2023). EDC prints it as \"Kaskade & deadmau5 present Kx5\" and Ultra as Kx5 alone; both read as one act, so the key stays one, and no claim is made about the act behind the Ultra billing."
  },
  {
+  "id": "key:r-a-w",
+  "printed": "R.A.W.",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
   "id": "key:zof",
   "printed": "ZOF",
   "reason": "very short name billed at more than one festival brand",
@@ -8178,6 +8339,13 @@
  {
   "id": "key:oly",
   "printed": "OLY",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:alx",
+  "printed": "ALX",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
@@ -8325,6 +8493,13 @@
  {
   "id": "key:anz",
   "printed": "ANZ",
+  "reason": "very short name billed at more than one festival brand",
+  "pending": true,
+  "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
+ },
+ {
+  "id": "key:d-v-s",
+  "printed": "D.V.S.",
   "reason": "very short name billed at more than one festival brand",
   "pending": true,
   "why": "Short name billed at more than one festival brand: no first-party link yet shows they are the same act. The billings render separately until one does."
