@@ -110,6 +110,17 @@ has the Geist faces and swaps them out. Roman numerals (`.roman`) and the shared
 A button that can't do its job says why. Photos carry words only when their
 licence allows it: `VxFaceTile` and `festivalPhotoFor` handle that.
 
+### The logo
+
+"plursky" in lowercase with a sun in the p. In the app use
+`<PlurskyLogo height={24} />`; web pages use `.wordmark`, which draws
+`logo-word.svg`. Never type the name in a font in its place.
+
+- The letters take the text color around them. The sun is `#EE5430`, or
+  `#F6B53C` (pass `sun`, or set `--logo-sun`) on a red, orange or pink sky.
+- One logo per screen, top left, 20px tall or more. No shadow, outline or tilt.
+- `logo-mark.svg` is the app icon: the p alone, on cream.
+
 ## 6. Motion
 
 Taps `--t-tap` (140ms), moves `--t-move` (280ms), easing `--ease-decay`. Changing
