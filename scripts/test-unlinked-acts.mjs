@@ -33,6 +33,8 @@ try {
     asked.push(decodeURIComponent(r.request().url()));
     r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ url: FACE, spotifyId: STUB_ID }) });
   });
+  // Every act reads as one nobody has matched yet, so each lookup goes by name.
+  await ctx.route("**/data/artists/spotify-ids/*.json", r => r.fulfill({ status: 200, contentType: "application/json", body: "{}" }));
   await ctx.addInitScript(fid => {
     window.__plurskyPhotoProxyInTests = true;
     for (const [k, v] of Object.entries({ onboarded: "v1", active_festival_id: fid, active_festival_explicit: "1", cloud_nudge_seen: "1" })) localStorage.setItem(k, v);

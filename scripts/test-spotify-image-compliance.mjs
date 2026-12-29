@@ -30,6 +30,7 @@ import { chromium } from 'playwright';
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:net';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import '../data/artist-key.js';
 import { serverReady } from './lib/server-ready.mjs';
 import { wireVendor } from './lib/vendor-cdn.mjs';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -96,6 +97,9 @@ try {
     }, { FEST, seed });
     // No lookup may refill the cache behind the test's back.
     await ctx.route(/api\.spotify\.com|itunes\.apple\.com|theaudiodb\.com/, r => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' }));
+    // Every act reads as one nobody has matched yet, so lookups go by name;
+    // section 7 gives acts their own Spotify artists.
+    await ctx.route('**/data/artists/spotify-ids/*.json', r => r.fulfill({ status: 200, contentType: 'application/json', body: '{}' }));
     return ctx;
   };
   const boot = async (page, qs = '') => {
@@ -470,6 +474,46 @@ try {
     });
     const after = await page2.evaluate(async () => (await _fetchProxyPhoto('Plursky Probe Name')) === null && !_photoProxyUsable());
     check(faces === 6 && asked === 1 && after, `[proxy] after a 503 the app kept asking the function (${asked} asks for ${faces} artists; off: ${after})`);
+    await ctx.close();
+  }
+
+  // ── 7. An act whose Spotify artist is known is asked for by that artist ────
+  // A namesake ranks first in every search by name and must never show.
+  for (const token of [false, true]) {
+    const A = 'A'.repeat(22), B = 'B'.repeat(22), N = 'N'.repeat(22), CDN = 'https://image-cdn-fa.spotifycdn.com/image/', by = token ? 'own token' : 'no account';
+    const ctx = await newCtx(393, null);
+    await ctx.addInitScript(({ token, DAY }) => { window.__plurskyPhotoProxyInTests = true; if (token) { localStorage.setItem('spotify_token', 't'); localStorage.setItem('spotify_expires', String(Date.now() + 10 * DAY)); } }, { token, DAY });
+    let ids = '', photos = {}, named = 0, read = [], refuse = false;
+    const key = n => globalThis.PlurskyArtistKey.artistKey(n), svg = '<svg xmlns="http://www.w3.org/2000/svg" width="60" height="40"/>';
+    const cors = { 'Access-Control-Allow-Origin': '*' }, send = (r, body, status = 200) => r.fulfill({ status, contentType: 'application/json', headers: cors, body: JSON.stringify(body) });
+    const page = await ctx.newPage(); await boot(page);
+    const artist = await page.evaluate(() => { const a = window.ARTISTS.find(x => x.start && !/\bb2b\b|\(/i.test(x.name) && !getPermanentArtistImage(x.name) && !nameLookupHeld(x.name)); return { id: a.id, name: a.name }; });
+    await ctx.route('**/data/artists/spotify-ids/*.json', r => send(r, { [key(artist.name)]: ids }));
+    await ctx.route(/image-cdn-fa\.spotifycdn\.com|i\.scdn\.co/, r => r.fulfill({ status: 200, contentType: 'image/svg+xml', body: svg }));
+    await ctx.route(/open\.spotify\.com\/oembed/, r => { const id = new URL(r.request().url()).searchParams.get('url').split('/').pop(); read.push(id); return refuse ? send(r, {}, 500) : send(r, { thumbnail_url: photos[id] || null }); });
+    await ctx.route(/spotify-artist-image/, r => { named++; return send(r, { url: 'https://i.scdn.co/image/abc', spotifyId: N }); });
+    await ctx.route(/api\.spotify\.com\/v1\//, r => {
+      const u = new URL(r.request().url()), id = /\/artists\/(\w+)$/.exec(u.pathname)?.[1];
+      if (id) { read.push(id); return send(r, { id, name: 'x', images: photos[id] ? [{ url: photos[id] }] : [] }); }
+      named++; return send(r, { artists: { items: [{ id: N, name: artist.name, images: [{ url: 'https://i.scdn.co/image/abc' }] }] } });
+    });
+    for (const [what, set, want, reads] of [
+      ['its page has a photo', { ids: A, photos: { [A]: CDN + 'a1' } }, A, A],
+      ['only its second profile has a photo', { ids: `${B} ${A}`, photos: { [A]: CDN + 'a1' } }, A, `${B},${A}`],
+      ['Spotify has no photo of it', { ids: A, photos: {} }, null, A],
+      ['its name is held for a namesake', { ids: '', photos: {} }, null, ''],
+      ...(token ? [] : [['Spotify points at another server', { ids: A, photos: { [A]: 'https://example.com/image/a1' } }, null, A], ['Spotify does not answer', { ids: A, photos: {}, refuse: true }, null, A]]),
+    ]) {
+      ({ ids, photos, refuse = false } = set); named = 0; read = [];
+      await page.evaluate(() => localStorage.setItem('artist_images_v1', '{}'));
+      await page.goto(`http://127.0.0.1:${PORT}/index.html?artist=${encodeURIComponent(artist.id)}`, { waitUntil: 'domcontentloaded' });
+      await page.waitForFunction(w => w ? !!document.querySelector('[data-hero="spotify"]') : document.querySelector('[data-artist-hero]')?.dataset.photoStatus === 'unavailable', want, { timeout: 20000 }).catch(() => {});
+      const got = await page.evaluate(() => ({ link: document.querySelector('[data-hero="spotify"] [data-spotify-attribution]')?.getAttribute('href') || '', status: document.querySelector('[data-artist-hero]')?.dataset.photoStatus || '' }));
+      check(want ? got.link === `https://open.spotify.com/artist/${want}` : !got.link && got.status === 'unavailable', `[exact artist, ${by}: ${what}] showed ${got.link || 'no photo'} (${got.status})`);
+      check(read.join() === reads, `[exact artist, ${by}: ${what}] read ${read.join() || 'no artist'}, not ${reads || 'none'}`);
+      if (want || !ids || token) check(named === 0, `[exact artist, ${by}: ${what}] searched by name ${named} time(s)`);
+      else check(named > 0, `[exact artist, ${by}: ${what}] control: the name was never tried, so the namesake was never refused`);
+    }
     await ctx.close();
   }
 

@@ -307,6 +307,7 @@
   {"id": "live-bar-dark-on-dark", "commit": "this change", "what": "the live bar's act name was dark on dark in Light mode", "guards": ["test:test-appearance"]},
   {"id": "live-bar-over-tabs", "commit": "this change", "what": "on iPhones the live bar covered the top of the tab bar", "guards": ["test:test-appearance"]},
   {"id": "landing-button-cut", "commit": "this change", "what": "on iPhones the first screen's button ran off the bottom edge", "guards": ["test:test-block-prints"]},
-  {"id": "spotify-photo-namesake", "commit": "this change", "what": "an artist page showed no Spotify photo when a namesake ranked first in the search by name", "guards": ["test:test-artist-face"]}
+  {"id": "spotify-photo-namesake", "commit": "this change", "what": "an artist page showed no Spotify photo when a namesake ranked first in the search by name", "guards": ["test:test-artist-face"]},
+  {"id": "app-photo-namesake", "commit": "this change", "what": "the app's artist page looked its Spotify photo up by name, so a namesake could hide the act's photo or show in its place", "guards": ["test:test-spotify-image-compliance"]}
  ]
 }

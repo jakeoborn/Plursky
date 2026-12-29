@@ -14,7 +14,7 @@
 //      the email it opens holds the permission the page shows, word for word.
 // --shots <dir> saves the page with a photo, phone and desktop.
 import { chromium } from 'playwright';
-import { spawn } from 'node:child_process';
+import { spawn, spawnSync } from 'node:child_process';
 import { createServer } from 'node:net';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
@@ -52,6 +52,8 @@ const check = (ok, msg) => { checks++; if (!ok) bad.push(msg); };
   check([...stillHeld(['a', 'b'], { b: 'm1' })].join() === 'a', 'a matched act is still held for its shared name');
   const ids = JSON.parse(readFileSync('data/artist-photos/spotify-ids.json', 'utf8')), held = stillHeld(JSON.parse(readFileSync('data/artist-photos/hold.json', 'utf8')).keys, JSON.parse(readFileSync('data/artist-photos/spotify-confirm.json', 'utf8')).confirm), seen = new Map();
   check(Object.keys(ids).length > 7000, 'most Spotify links are gone');
+  const slices = spawnSync(process.execPath, ['scripts/gen-spotify-id-slices.mjs', '--check'], { encoding: 'utf8' });
+  check(slices.status === 0, `the app's copy of the Spotify artists: ${slices.stderr.trim()}`);
   for (const [k, v] of Object.entries(ids)) {
     const all = [v.id, ...(v.also || [])];
     if (!all.every(s => /^[A-Za-z0-9]{22}$/.test(s)) || !(v.wikidata || v.mb || /^https:\/\//.test(v.source))) check(false, `${k}: a bad id, or no source for it`);
