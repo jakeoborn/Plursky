@@ -77,6 +77,16 @@ for (const f of readdirSync('.').filter(f => f.endsWith('.jsx'))) {
   check(/function startSpotifyAuth\s*\(/.test(code['spotify-api.jsx']), 'control: startSpotifyAuth is not defined where this check looks');
 }
 
+// ── Static: the service worker keeps no Spotify photo or photo address ───────
+// Its copies have no expiry, so one there would outlive the 24 hours.
+{
+  const fn = /function isPassThrough\(url\) \{[\s\S]*?\n\}/.exec(readFileSync('sw.js', 'utf8'))?.[0];
+  const pass = new Function(`${fn}; return isPassThrough;`)();
+  for (const u of ['https://open.spotify.com/oembed?url=https%3A%2F%2Fopen.spotify.com%2Fartist%2Fx', 'https://i.scdn.co/image/abc', 'https://image-cdn-fa.spotifycdn.com/image/abc', 'https://api.spotify.com/v1/artists/x', 'https://pzoijbqsbbwyuyjinjtj.functions.supabase.co/spotify-artist-image?name=x'])
+    check(pass(u) === true, `the service worker saves ${u}`);
+  check(pass('https://plursky.com/data/artists/spotify-ids/a.json') === false, 'control: the service worker saves nothing of our own');
+}
+
 const PORT = await reservePort();
 const server = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: process.cwd(), stdio: 'ignore' });
 try {
